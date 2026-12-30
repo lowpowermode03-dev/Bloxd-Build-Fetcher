@@ -1,93 +1,93 @@
 export const id = 321;
 export const ids = [321];
 export const modules = {
-  42440: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => Km,
-      g: () => em,
-      j: () => ym
+  42847: (DD, ED, aD) => {
+    aD.d(ED, {
+      c: () => ID,
+      e: () => yD,
+      h: () => uD
     });
-    var am = Qm(5268);
+    var cD = aD(5182);
 
-    function Xm(mm) {
-      return Number.isInteger(mm) && mm > 0 && mm <= am.q
+    function mD(DD) {
+      return Number.isInteger(DD) && DD > 0 && DD <= cD.q
     }
 
-    function Om(mm, xm, Qm, Om) {
-      const Ym = (0, am.fb)(xm);
-      return void 0 === xm.reward || Om && Xm(xm.reward) || Ym.push(`reward must be an integer 1-${am.q}, in a set with a reward`), (0, am.db)(mm) || Ym.push(`id must match ${am.h} and not be a prototype key`), xm.progress && (Object.hasOwn(Qm, xm.progress.counter) || Ym.push(`progress counter "${xm.progress.counter}" is not declared`), (0, am.eb)(xm.progress.target, am.A) || Ym.push(`progress target must be an integer ${am.A}-${am.p}`)), void 0 === xm.xp || Number.isInteger(xm.xp) && xm.xp > 0 && xm.xp <= am.u || Ym.push(`xp must be an integer 1-${am.u}`), void 0 === xm.category || am.d.includes(xm.category) || Ym.push(`category must be one of ${am.d.join(", ")}`), void 0 !== xm.addedAt && Number.isNaN(Date.parse(xm.addedAt)) && Ym.push("addedAt must be an ISO date"), gm(xm.retiresAt) || Ym.push(nm), Ym.map((xm => `${mm}: ${xm}`))
+    function kD(DD, ED, aD, kD) {
+      const nD = (0, cD.mb)(ED);
+      return void 0 === ED.reward || kD && mD(ED.reward) || nD.push(`reward must be an integer 1-${cD.q}, in a set with a reward`), (0, cD.hb)(DD) || nD.push(`id must match ${cD.h} and not be a prototype key`), ED.progress && (Object.hasOwn(aD, ED.progress.counter) || nD.push(`progress counter "${ED.progress.counter}" is not declared`), (0, cD.jb)(ED.progress.target, cD.E) || nD.push(`progress target must be an integer ${cD.E}-${cD.p}`)), void 0 === ED.xp || Number.isInteger(ED.xp) && ED.xp > 0 && ED.xp <= cD.u || nD.push(`xp must be an integer 1-${cD.u}`), void 0 === ED.category || cD.d.includes(ED.category) || nD.push(`category must be one of ${cD.d.join(", ")}`), void 0 !== ED.addedAt && Number.isNaN(Date.parse(ED.addedAt)) && nD.push("addedAt must be an ISO date"), vD(ED.retiresAt) || nD.push(TD), nD.map((ED => `${DD}: ${ED}`))
     }
-    const nm = "retiresAt must be an ISO time with a time zone, such as 2026-12-14T16:00:00Z";
+    const TD = "retiresAt must be an ISO time with a time zone, such as 2026-12-14T16:00:00Z";
 
-    function gm(mm) {
-      return void 0 === mm || /(Z|[+-]\d\d:\d\d)$/.test(mm) && !Number.isNaN(Date.parse(mm))
+    function vD(DD) {
+      return void 0 === DD || /(Z|[+-]\d\d:\d\d)$/.test(DD) && !Number.isNaN(Date.parse(DD))
     }
 
-    function Ym(mm, xm) {
-      return void 0 === xm || void 0 !== mm.retiresAt && Date.parse(mm.retiresAt) <= Date.parse(xm) ? mm : {
-        ...mm,
-        retiresAt: xm
+    function nD(DD, ED) {
+      return void 0 === ED || void 0 !== DD.retiresAt && Date.parse(DD.retiresAt) <= Date.parse(ED) ? DD : {
+        ...DD,
+        retiresAt: ED
       }
     }
-    const cm = function(mm) {
-        var xm, Qm, cm, Km, ym;
-        const em = null !== (xm = mm.counters) && void 0 !== xm ? xm : {},
-          Fm = function(mm) {
-            const xm = [],
-              Qm = mm.scope === am._;
-            (0, am.db)(mm.scope) || xm.push(`scope must match ${am.h} and not be a prototype key`), Qm !== (mm.games === am.v) ? xm.push(`games is "${am.v}" exactly for the ${am._} set`) : 0 === mm.games.length && xm.push("games must list at least one analytics id"), Number.isNaN(Date.parse(mm.launchedAt)) && xm.push("launchedAt must be an ISO date"), gm(mm.retiresAt) || xm.push(nm), void 0 === mm.killsPerVictim || Number.isInteger(mm.killsPerVictim) && mm.killsPerVictim > 0 || xm.push("killsPerVictim must be a positive integer");
+    const sD = function(DD) {
+        var ED, aD, sD, ID, uD;
+        const yD = null !== (ED = DD.counters) && void 0 !== ED ? ED : {},
+          SD = function(DD) {
+            const ED = [],
+              aD = DD.scope === cD.db;
+            (0, cD.hb)(DD.scope) || ED.push(`scope must match ${cD.h} and not be a prototype key`), aD !== (DD.games === cD.x) ? ED.push(`games is "${cD.x}" exactly for the ${cD.db} set`) : 0 === DD.games.length && ED.push("games must list at least one analytics id"), Number.isNaN(Date.parse(DD.launchedAt)) && ED.push("launchedAt must be an ISO date"), vD(DD.retiresAt) || ED.push(TD), void 0 === DD.killsPerVictim || Number.isInteger(DD.killsPerVictim) && DD.killsPerVictim > 0 || ED.push("killsPerVictim must be a positive integer");
             const {
-              seedVersion: Xm = null
-            } = mm;
-            null === Xm || Number.isInteger(Xm) && Xm > 0 || xm.push("seedVersion must be a positive integer");
-            for (const Om in mm.counters) {
-              (0, am.db)(Om) || xm.push(`counter ${Om} must match ${am.h} and not be a prototype key`);
+              seedVersion: mD = null
+            } = DD;
+            null === mD || Number.isInteger(mD) && mD > 0 || ED.push("seedVersion must be a positive integer");
+            for (const kD in DD.counters) {
+              (0, cD.hb)(kD) || ED.push(`counter ${kD} must match ${cD.h} and not be a prototype key`);
               const {
-                kind: Xm = "sum",
-                mirrorsStat: nm,
-                mirrorsMatch: gm,
-                maxPerMinute: Ym,
-                burstMinutes: cm,
-                counts: Km,
-                skipsCreative: ym,
-                showsMaxPerMinute: em
-              } = mm.counters[Om];
-              ym && !Qm && xm.push(`counter ${Om}: only the ${am._} set's counters skip creative (achievementsPlugin)`), "derived" !== Xm || Qm && am.x.includes(Om) || xm.push(`counter ${Om}: only the ${am._} set has derived counters, named ${am.x.join(", ")}`), void 0 === nm || !Qm && "derived" !== Xm && 0 !== nm.length || xm.push(`counter ${Om}: only a game set's stored counters mirror a stat`), void 0 === gm || !Qm && "sum" === Xm && "won" === gm === ("matchResults" === Km) || xm.push(`counter ${Om}: only a game set's "sum" counters mirror matches, and "won" exactly with counts "matchResults"`), (void 0 === Ym ? Qm && "sum" === Xm : "sum" !== Xm || !(Number.isInteger(Ym) && Ym > 0)) && xm.push(`counter ${Om}: the ${am._} set's "sum" counters, and only "sum" ones, have a positive integer maxPerMinute`), void 0 === cm || void 0 !== Ym && Number.isInteger(cm) && cm >= 1 || xm.push(`counter ${Om}: only a counter with a maxPerMinute has burstMinutes, a positive integer`), em && void 0 === Ym && xm.push(`counter ${Om}: only a counter with a maxPerMinute shows it`), void 0 !== Km && "sum" !== Xm && xm.push(`counter ${Om}: only a "sum" counter counts events`)
+                kind: mD = "sum",
+                mirrorsStat: TD,
+                mirrorsMatch: vD,
+                maxPerMinute: nD,
+                burstMinutes: sD,
+                counts: ID,
+                skipsCreative: uD,
+                showsMaxPerMinute: yD
+              } = DD.counters[kD];
+              uD && !aD && ED.push(`counter ${kD}: only the ${cD.db} set's counters skip creative (achievementsPlugin)`), "derived" !== mD || aD && cD.A.includes(kD) || ED.push(`counter ${kD}: only the ${cD.db} set has derived counters, named ${cD.A.join(", ")}`), void 0 === TD || !aD && "derived" !== mD && 0 !== TD.length || ED.push(`counter ${kD}: only a game set's stored counters mirror a stat`), void 0 === vD || !aD && "sum" === mD && "won" === vD === ("matchResults" === ID) || ED.push(`counter ${kD}: only a game set's "sum" counters mirror matches, and "won" exactly with counts "matchResults"`), (void 0 === nD ? aD && "sum" === mD : "sum" !== mD || !(Number.isInteger(nD) && nD > 0)) && ED.push(`counter ${kD}: the ${cD.db} set's "sum" counters, and only "sum" ones, have a positive integer maxPerMinute`), void 0 === sD || void 0 !== nD && Number.isInteger(sD) && sD >= 1 || ED.push(`counter ${kD}: only a counter with a maxPerMinute has burstMinutes, a positive integer`), yD && void 0 === nD && ED.push(`counter ${kD}: only a counter with a maxPerMinute shows it`), void 0 !== ID && "sum" !== mD && ED.push(`counter ${kD}: only a "sum" counter counts events`)
             }
-            return xm
-          }(mm),
-          bm = null !== (Qm = mm.reward) && void 0 !== Qm ? Qm : null,
-          Vm = bm && function(mm, xm) {
-            return !xm && am.t.includes(mm.currency) && am.g.every((xm => {
-              var Qm;
-              return Xm(null === (Qm = mm.byDifficulty) || void 0 === Qm ? void 0 : Qm[xm])
+            return ED
+          }(DD),
+          CD = null !== (aD = DD.reward) && void 0 !== aD ? aD : null,
+          FD = CD && function(DD, ED) {
+            return !ED && cD.s.includes(DD.currency) && cD.e.every((ED => {
+              var aD;
+              return mD(null === (aD = DD.byDifficulty) || void 0 === aD ? void 0 : aD[ED])
             }))
-          }(bm, mm.scope === am._) ? bm : null;
-        null !== bm && null === Vm && Fm.push(`reward: only a game set pays one, in a known currency, an integer 1-${am.q} for each difficulty`);
-        const Dm = gm(mm.retiresAt) ? mm.retiresAt : void 0,
-          um = {};
-        for (const am in mm.achievements) {
-          const xm = Om(am, mm.achievements[am], em, null !== bm);
-          0 === xm.length && (um[am] = Ym(mm.achievements[am], Dm)), Fm.push(...xm)
+          }(CD, DD.scope === cD.db) ? CD : null;
+        null !== CD && null === FD && SD.push(`reward: only a game set pays one, in a known currency, an integer 1-${cD.q} for each difficulty`);
+        const jD = vD(DD.retiresAt) ? DD.retiresAt : void 0,
+          VD = {};
+        for (const cD in DD.achievements) {
+          const ED = kD(cD, DD.achievements[cD], yD, null !== CD);
+          0 === ED.length && (VD[cD] = nD(DD.achievements[cD], jD)), SD.push(...ED)
         }
-        if (Fm.length > 0) {
-          const xm = `Invalid achievement set "${mm.scope}":\n${Fm.join("\n")}`;
-          0, console.error(xm)
+        if (SD.length > 0) {
+          const ED = `Invalid achievement set "${DD.scope}":\n${SD.join("\n")}`;
+          0, console.error(ED)
         }
         return {
-          scope: mm.scope,
-          games: mm.games,
-          earnIn: null !== (cm = mm.earnIn) && void 0 !== cm ? cm : "publicLobbies",
-          seedVersion: null !== (Km = mm.seedVersion) && void 0 !== Km ? Km : null,
-          killsPerVictim: null !== (ym = mm.killsPerVictim) && void 0 !== ym ? ym : 3,
-          reward: Vm,
-          launchedAt: mm.launchedAt,
-          counters: em,
-          achievements: um
+          scope: DD.scope,
+          games: DD.games,
+          earnIn: null !== (sD = DD.earnIn) && void 0 !== sD ? sD : "publicLobbies",
+          seedVersion: null !== (ID = DD.seedVersion) && void 0 !== ID ? ID : null,
+          killsPerVictim: null !== (uD = DD.killsPerVictim) && void 0 !== uD ? uD : 3,
+          reward: FD,
+          launchedAt: DD.launchedAt,
+          counters: yD,
+          achievements: VD
         }
       }({
-        scope: am._,
-        games: am.v,
+        scope: cD.db,
+        games: cD.x,
         launchedAt: "2026-11-12",
         seedVersion: 3,
         counters: {
@@ -685,128 +685,128 @@ export const modules = {
           }
         }
       }),
-      Km = [{
-        set: cm
+      ID = [{
+        set: sD
       }],
-      ym = Km.map((mm => {
+      uD = ID.map((DD => {
         let {
-          set: xm
-        } = mm;
-        return xm.scope
+          set: ED
+        } = DD;
+        return ED.scope
       }));
 
-    function em(mm, xm) {
-      var Qm;
-      let am = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
-      const Xm = null === (Qm = Km.find((xm => xm.set.scope === mm))) || void 0 === Qm ? void 0 : Qm.set;
-      return void 0 !== Xm && Object.hasOwn("achievement" === am ? Xm.achievements : Xm.counters, xm)
+    function yD(DD, ED) {
+      var aD;
+      let cD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
+      const mD = null === (aD = ID.find((ED => ED.set.scope === DD))) || void 0 === aD ? void 0 : aD.set;
+      return void 0 !== mD && Object.hasOwn("achievement" === cD ? mD.achievements : mD.counters, ED)
     }
   },
-  42447: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => gm,
-      f: () => nm,
-      h: () => Ym,
-      j: () => Om
+  42852: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => vD,
+      g: () => TD,
+      h: () => nD,
+      k: () => kD
     });
-    var am = Qm(2067),
-      Xm = Qm(5268);
+    var cD = aD(2145),
+      mD = aD(5182);
 
-    function Om(mm) {
-      return null !== function(mm) {
-        return (0, am.f)(mm)
-      }(mm)
+    function kD(DD) {
+      return null !== function(DD) {
+        return (0, cD.g)(DD)
+      }(DD)
     }
 
-    function nm(mm, xm) {
-      return Om(xm) ? (0, Xm.X)(mm) : 0
+    function TD(DD, ED) {
+      return kD(ED) ? (0, mD._)(DD) : 0
     }
 
-    function gm(mm, xm, Qm) {
-      return null !== xm || nm(mm, Qm) > 0
+    function vD(DD, ED, aD) {
+      return null !== ED || TD(DD, aD) > 0
     }
 
-    function Ym(mm) {
-      let xm = null;
+    function nD(DD) {
+      let ED = null;
       for (const {
-          startsAtMs: Qm,
-          endsAtMs: Xm
+          startsAtMs: aD,
+          endsAtMs: mD
         }
-        of am.k)
-        for (const am of [Qm, Xm]) am > mm && (null === xm || am < xm) && (xm = am);
-      return xm
+        of cD.o)
+        for (const cD of [aD, mD]) cD > DD && (null === ED || cD < ED) && (ED = cD);
+      return ED
     }
   },
-  42432: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => gm,
-      f: () => Ym
+  42840: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => vD,
+      d: () => nD
     });
-    var am = Qm(5261),
-      Xm = Qm(5268),
-      Om = Qm(42440),
-      nm = Qm(42447);
-    class gm {
-      constructor(mm) {
-        this.sets = mm, this.globalSet = void 0, this.setByScope = new Map, this.setsByGame = new Map;
-        const xm = mm.filter((mm => mm.games === Xm.v));
-        if (1 !== xm.length) throw new Error(`Expected one global achievement set, got ${xm.length}`);
-        this.globalSet = xm[0];
-        for (const Qm of mm) this.add(Qm);
-        for (const Qm of this.setsByGame.values()) Qm.sort(((mm, xm) => mm.games.length - xm.games.length))
+    var cD = aD(5173),
+      mD = aD(5182),
+      kD = aD(42847),
+      TD = aD(42852);
+    class vD {
+      constructor(DD) {
+        this.sets = DD, this.globalSet = void 0, this.setByScope = new Map, this.setsByGame = new Map;
+        const ED = DD.filter((DD => DD.games === mD.x));
+        if (1 !== ED.length) throw new Error(`Expected one global achievement set, got ${ED.length}`);
+        this.globalSet = ED[0];
+        for (const aD of DD) this.add(aD);
+        for (const aD of this.setsByGame.values()) aD.sort(((DD, ED) => DD.games.length - ED.games.length))
       }
-      add(mm) {
-        if (this.setByScope.has(mm.scope) || (0, am.j)(mm.scope)) throw new Error(`Achievement set scope ${mm.scope} is taken by another set or reads as a custom game's`);
-        if (this.setByScope.set(mm.scope, mm), mm.games !== Xm.v)
-          for (const Qm of mm.games) {
-            var xm;
-            const am = null !== (xm = this.setsByGame.get(Qm)) && void 0 !== xm ? xm : [];
-            am.push(mm), this.setsByGame.set(Qm, am)
+      add(DD) {
+        if (this.setByScope.has(DD.scope) || (0, cD.j)(DD.scope)) throw new Error(`Achievement set scope ${DD.scope} is taken by another set or reads as a custom game's`);
+        if (this.setByScope.set(DD.scope, DD), DD.games !== mD.x)
+          for (const aD of DD.games) {
+            var ED;
+            const cD = null !== (ED = this.setsByGame.get(aD)) && void 0 !== ED ? ED : [];
+            cD.push(DD), this.setsByGame.set(aD, cD)
           }
       }
-      getAchievementSet(mm) {
-        var xm;
-        return null !== (xm = this.setByScope.get(mm)) && void 0 !== xm ? xm : null
+      getAchievementSet(DD) {
+        var ED;
+        return null !== (ED = this.setByScope.get(DD)) && void 0 !== ED ? ED : null
       }
-      getAchievementSetsForGame(mm) {
-        var xm;
-        return null !== (xm = this.setsByGame.get(mm)) && void 0 !== xm ? xm : []
+      getAchievementSetsForGame(DD) {
+        var ED;
+        return null !== (ED = this.setsByGame.get(DD)) && void 0 !== ED ? ED : []
       }
-      getModeKey(mm) {
-        var xm, Qm;
-        return null !== (xm = null === (Qm = this.getAchievementSetsForGame(mm)[0]) || void 0 === Qm ? void 0 : Qm.scope) && void 0 !== xm ? xm : mm
+      getModeKey(DD) {
+        var ED, aD;
+        return null !== (ED = null === (aD = this.getAchievementSetsForGame(DD)[0]) || void 0 === aD ? void 0 : aD.scope) && void 0 !== ED ? ED : DD
       }
-      getDefinition(mm) {
-        const xm = (0, am.m)(mm),
-          Qm = xm && this.getAchievementSet(xm.scope);
-        return Qm && Object.hasOwn(Qm.achievements, xm.name) ? Qm.achievements[xm.name] : null
+      getDefinition(DD) {
+        const ED = (0, cD.k)(DD),
+          aD = ED && this.getAchievementSet(ED.scope);
+        return aD && Object.hasOwn(aD.achievements, ED.name) ? aD.achievements[ED.name] : null
       }
-      getReward(mm) {
-        const xm = (0, am.m)(mm),
-          Qm = xm && this.getAchievementSet(xm.scope);
-        return Qm ? (0, Xm.R)(Qm, xm.name) : null
+      getReward(DD) {
+        const ED = (0, cD.k)(DD),
+          aD = ED && this.getAchievementSet(ED.scope);
+        return aD ? (0, mD.S)(aD, ED.name) : null
       }
-      givesClaimAt(mm, xm) {
-        const Qm = this.getDefinition(mm);
-        return null !== Qm && (0, nm.c)(Qm, this.getReward(mm), xm)
+      givesClaimAt(DD, ED) {
+        const aD = this.getDefinition(DD);
+        return null !== aD && (0, TD.e)(aD, this.getReward(DD), ED)
       }
-      isClaimableIn(mm, xm) {
-        var Qm;
-        if (null === this.getReward(mm)) return !0;
-        const Xm = null === (Qm = (0, am.m)(mm)) || void 0 === Qm ? void 0 : Qm.scope;
-        return void 0 !== Xm && xm.includes(Xm)
+      isClaimableIn(DD, ED) {
+        var aD;
+        if (null === this.getReward(DD)) return !0;
+        const mD = null === (aD = (0, cD.k)(DD)) || void 0 === aD ? void 0 : aD.scope;
+        return void 0 !== mD && ED.includes(mD)
       }
-      getKnownKeys(mm) {
-        return mm.filter((mm => null !== this.getDefinition(mm)))
+      getKnownKeys(DD) {
+        return DD.filter((DD => null !== this.getDefinition(DD)))
       }
     }
-    const Ym = new gm(Om.d.map((mm => {
+    const nD = new vD(kD.c.map((DD => {
       let {
-        set: xm
-      } = mm;
-      return xm
-    })).sort(((mm, xm) => Number(xm.games === Xm.v) - Number(mm.games === Xm.v) || (mm.scope < xm.scope ? -1 : mm.scope > xm.scope ? 1 : 0))))
+        set: ED
+      } = DD;
+      return ED
+    })).sort(((DD, ED) => Number(ED.games === mD.x) - Number(DD.games === mD.x) || (DD.scope < ED.scope ? -1 : DD.scope > ED.scope ? 1 : 0))))
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

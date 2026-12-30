@@ -1,320 +1,320 @@
 export const id = 328;
 export const ids = [328];
 export const modules = {
-  42552: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => Xm,
-      h: () => Om
+  42930: (DD, ED, aD) => {
+    aD.d(ED, {
+      d: () => mD,
+      h: () => kD
     });
-    const am = new WeakMap;
+    const cD = new WeakMap;
 
-    function Xm(mm, xm) {
-      return am.set(mm, xm), mm
+    function mD(DD, ED) {
+      return cD.set(DD, ED), DD
     }
 
-    function Om(mm) {
-      var xm;
-      return null !== (xm = am.get(mm)) && void 0 !== xm ? xm : null
+    function kD(DD) {
+      var ED;
+      return null !== (ED = cD.get(DD)) && void 0 !== ED ? ED : null
     }
   },
-  42556: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => gm
+  42934: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => vD
     });
-    let am = function(mm) {
-        return mm[mm.Linear = 0] = "Linear", mm[mm.CatmullRomSpline = 1] = "CatmullRomSpline", mm
+    let cD = function(DD) {
+        return DD[DD.Linear = 0] = "Linear", DD[DD.CatmullRomSpline = 1] = "CatmullRomSpline", DD
       }({}),
-      Xm = function(mm) {
-        return mm[mm.NoLoop = 0] = "NoLoop", mm[mm.LoopOnLastFrame = 1] = "LoopOnLastFrame", mm[mm.HoldOnLastFrame = 2] = "HoldOnLastFrame", mm
+      mD = function(DD) {
+        return DD[DD.NoLoop = 0] = "NoLoop", DD[DD.LoopOnLastFrame = 1] = "LoopOnLastFrame", DD[DD.HoldOnLastFrame = 2] = "HoldOnLastFrame", DD
       }({});
-    var Om = Qm(135),
-      nm = Qm(2651);
+    var kD = aD(148),
+      TD = aD(2722);
 
-    function gm(mm) {
-      if ("Um" in mm) return om.createAnimationScript(mm);
-      return new cm(mm).createAnimationScript()
+    function vD(DD) {
+      if ("BD" in DD) return PD.createAnimationScript(DD);
+      return new sD(DD).createAnimationScript()
     }
-    class Ym {
-      createAnimationScript(mm) {
+    class nD {
+      createAnimationScript(DD) {
         const {
-          Um: xm,
-          loop: Qm,
-          wm: am
-        } = mm;
+          BD: ED,
+          loop: aD,
+          RD: cD
+        } = DD;
         return {
-          Um: Math.round(xm),
-          Nm: this.createLoopMode(null !== Qm && void 0 !== Qm && Qm),
-          wm: this.createNodeSkeletonAnimationScript(null !== am && void 0 !== am ? am : null)
+          BD: Math.round(ED),
+          JD: this.createLoopMode(null !== aD && void 0 !== aD && aD),
+          RD: this.createNodeSkeletonAnimationScript(null !== cD && void 0 !== cD ? cD : null)
         }
       }
-      createLoopMode(mm) {
-        switch (mm) {
+      createLoopMode(DD) {
+        switch (DD) {
           case !1:
-            return Xm.NoLoop;
+            return mD.NoLoop;
           case !0:
-            return Xm.LoopOnLastFrame;
+            return mD.LoopOnLastFrame;
           case "hold-on-last-frame":
-            return Xm.HoldOnLastFrame
+            return mD.HoldOnLastFrame
         }
-        throw new Error(`Invalid loop mode schema: ${mm}`)
+        throw new Error(`Invalid loop mode schema: ${DD}`)
       }
-      createNodeSkeletonAnimationScript(mm) {
-        if (null === mm) return null;
-        const xm = {};
-        for (const Qm in mm) {
-          const am = mm[Qm];
-          xm[Qm] = this.createNodeAnimationScript(am)
+      createNodeSkeletonAnimationScript(DD) {
+        if (null === DD) return null;
+        const ED = {};
+        for (const aD in DD) {
+          const cD = DD[aD];
+          ED[aD] = this.createNodeAnimationScript(cD)
         }
-        return xm
+        return ED
       }
-      createNodeAnimationScript(mm) {
+      createNodeAnimationScript(DD) {
         const {
-          timeline: xm
-        } = mm, Qm = xm.filter((mm => Number.isFinite(mm.timeFraction)));
-        return Qm.sort(((mm, xm) => mm.timeFraction - xm.timeFraction)), {
-          rotation: this.createTimelineFromKeyframes(Qm, "rotation", em),
-          position: this.createTimelineFromKeyframes(Qm, "position", bm),
-          scale: this.createTimelineFromKeyframes(Qm, "scale", bm, Dm)
+          timeline: ED
+        } = DD, aD = ED.filter((DD => Number.isFinite(DD.timeFraction)));
+        return aD.sort(((DD, ED) => DD.timeFraction - ED.timeFraction)), {
+          rotation: this.createTimelineFromKeyframes(aD, "rotation", yD),
+          position: this.createTimelineFromKeyframes(aD, "position", CD),
+          scale: this.createTimelineFromKeyframes(aD, "scale", CD, jD)
         }
       }
-      createTimelineFromKeyframes(mm, xm, Qm) {
-        let am = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : mm => mm;
-        const Xm = [];
-        for (const cm of mm) {
-          const mm = cm[xm];
-          if (mm) {
-            const xm = this.createAnimationFrameWithoutPrecomputes(cm.timeFraction, mm, am);
-            Km(xm) && Xm.push(xm)
+      createTimelineFromKeyframes(DD, ED, aD) {
+        let cD = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : DD => DD;
+        const mD = [];
+        for (const sD of DD) {
+          const DD = sD[ED];
+          if (DD) {
+            const ED = this.createAnimationFrameWithoutPrecomputes(sD.timeFraction, DD, cD);
+            ID(ED) && mD.push(ED)
           }
         }
-        const Om = [];
-        for (let cm = 0; cm < Xm.length; cm++) {
-          var nm, gm, Ym;
-          const mm = Xm[cm],
-            xm = null !== (nm = Xm[cm - 1]) && void 0 !== nm ? nm : mm,
-            am = null !== (gm = Xm[cm + 1]) && void 0 !== gm ? gm : mm,
-            Km = null !== (Ym = Xm[cm + 2]) && void 0 !== Ym ? Ym : am;
-          Om.push({
-            ...mm,
-            ...Qm(xm.post, xm.timeFraction, mm.post, mm.timeFraction, am.pre, am.timeFraction, Km.pre, Km.timeFraction)
+        const kD = [];
+        for (let sD = 0; sD < mD.length; sD++) {
+          var TD, vD, nD;
+          const DD = mD[sD],
+            ED = null !== (TD = mD[sD - 1]) && void 0 !== TD ? TD : DD,
+            cD = null !== (vD = mD[sD + 1]) && void 0 !== vD ? vD : DD,
+            ID = null !== (nD = mD[sD + 2]) && void 0 !== nD ? nD : cD;
+          kD.push({
+            ...DD,
+            ...aD(ED.post, ED.timeFraction, DD.post, DD.timeFraction, cD.pre, cD.timeFraction, ID.pre, ID.timeFraction)
           })
         }
-        return Om
+        return kD
       }
-      createAnimationFrameWithoutPrecomputes(mm, xm, Qm) {
-        let am, Xm, Om = null;
-        var nm;
-        if ("object" === typeof xm && "point" in xm) Om = null !== (nm = xm.Bm) && void 0 !== nm ? nm : null, am = xm.point, Xm = xm.point;
-        else if ("object" === typeof xm && "pre" in xm) {
-          var gm;
-          Om = null !== (gm = xm.Bm) && void 0 !== gm ? gm : null, am = xm.pre, Xm = xm.post
-        } else am = xm, Xm = xm;
+      createAnimationFrameWithoutPrecomputes(DD, ED, aD) {
+        let cD, mD, kD = null;
+        var TD;
+        if ("object" === typeof ED && "point" in ED) kD = null !== (TD = ED.LD) && void 0 !== TD ? TD : null, cD = ED.point, mD = ED.point;
+        else if ("object" === typeof ED && "pre" in ED) {
+          var vD;
+          kD = null !== (vD = ED.LD) && void 0 !== vD ? vD : null, cD = ED.pre, mD = ED.post
+        } else cD = ED, mD = ED;
         return {
-          timeFraction: mm,
-          Bm: this.createLerpMode(Om),
-          pre: Qm(am),
-          post: Qm(Xm)
+          timeFraction: DD,
+          LD: this.createLerpMode(kD),
+          pre: aD(cD),
+          post: aD(mD)
         }
       }
-      createLerpMode(mm) {
-        return null === mm ? am.Linear : Ym.LERP_MODE_SCHEMA_MAPPING[mm]
+      createLerpMode(DD) {
+        return null === DD ? cD.Linear : nD.LERP_MODE_SCHEMA_MAPPING[DD]
       }
     }
-    Ym.LERP_MODE_SCHEMA_MAPPING = {
-      linear: am.Linear,
-      "catmull-rom-spline": am.CatmullRomSpline
+    nD.LERP_MODE_SCHEMA_MAPPING = {
+      linear: cD.Linear,
+      "catmull-rom-spline": cD.CatmullRomSpline
     };
-    class cm {
-      constructor(mm) {
-        this.animationSchema = mm
+    class sD {
+      constructor(DD) {
+        this.animationSchema = DD
       }
       createAnimationScript() {
         const {
-          animation_length: mm,
-          loop: xm,
-          bones: Qm
+          animation_length: DD,
+          loop: ED,
+          bones: aD
         } = this.animationSchema;
         return {
-          Um: Math.round(1e3 * mm),
-          Nm: this.createLoopMode(null !== xm && void 0 !== xm && xm),
-          wm: this.createNodeSkeletonAnimationScript(null !== Qm && void 0 !== Qm ? Qm : null)
+          BD: Math.round(1e3 * DD),
+          JD: this.createLoopMode(null !== ED && void 0 !== ED && ED),
+          RD: this.createNodeSkeletonAnimationScript(null !== aD && void 0 !== aD ? aD : null)
         }
       }
-      createLoopMode(mm) {
-        switch (mm) {
+      createLoopMode(DD) {
+        switch (DD) {
           case !1:
-            return Xm.NoLoop;
+            return mD.NoLoop;
           case !0:
-            return Xm.LoopOnLastFrame;
+            return mD.LoopOnLastFrame;
           case "hold_on_last_frame":
-            return Xm.HoldOnLastFrame
+            return mD.HoldOnLastFrame
         }
-        throw new Error(`Invalid Blockbench loop mode schema: ${mm}`)
+        throw new Error(`Invalid Blockbench loop mode schema: ${DD}`)
       }
-      createNodeSkeletonAnimationScript(mm) {
-        if (null === mm) return null;
-        const xm = {};
-        for (const Qm in mm) {
-          const am = mm[Qm];
-          xm[Qm] = this.createNodeAnimationScript(am)
+      createNodeSkeletonAnimationScript(DD) {
+        if (null === DD) return null;
+        const ED = {};
+        for (const aD in DD) {
+          const cD = DD[aD];
+          ED[aD] = this.createNodeAnimationScript(cD)
         }
-        return xm
+        return ED
       }
-      createNodeAnimationScript(mm) {
+      createNodeAnimationScript(DD) {
         const {
-          rotation: xm,
-          position: Qm,
-          scale: am
-        } = mm;
+          rotation: ED,
+          position: aD,
+          scale: cD
+        } = DD;
         return {
-          rotation: this.createAnimationTimeline(null !== xm && void 0 !== xm ? xm : null, Pm, em, !0),
-          position: this.createAnimationTimeline(null !== Qm && void 0 !== Qm ? Qm : null, Jm, bm, !1),
-          scale: this.createAnimationTimeline(null !== am && void 0 !== am ? am : null, Vm, bm, !1)
+          rotation: this.createAnimationTimeline(null !== ED && void 0 !== ED ? ED : null, eD, yD, !0),
+          position: this.createAnimationTimeline(null !== aD && void 0 !== aD ? aD : null, WD, CD, !1),
+          scale: this.createAnimationTimeline(null !== cD && void 0 !== cD ? cD : null, FD, CD, !1)
         }
       }
-      createAnimationTimeline(mm, xm, Qm, am) {
-        if (null === mm) return [];
-        (Array.isArray(mm) || "number" === typeof mm) && (mm = {
-          "0.0": mm
+      createAnimationTimeline(DD, ED, aD, cD) {
+        if (null === DD) return [];
+        (Array.isArray(DD) || "number" === typeof DD) && (DD = {
+          "0.0": DD
         });
-        const Xm = Object.entries(mm).map((mm => {
-          let [Qm, am] = mm;
-          const Xm = Number(Qm) / this.animationSchema.animation_length;
-          return this.createAnimationFrameWithoutPrecomputes(Xm, am, xm)
-        })).filter(Km);
-        Xm.sort(((mm, xm) => mm.timeFraction - xm.timeFraction)), am && function(mm) {
-          for (let xm = 1; xm < mm.length; xm++) {
-            const Qm = mm[xm - 1].post,
-              am = mm[xm],
-              Xm = Am(am.pre),
-              Om = Am(am.post),
-              nm = km(Qm, am.pre);
-            km(Qm, Xm) < nm && (mm[xm] = {
-              ...am,
-              pre: Xm,
-              post: Om
+        const mD = Object.entries(DD).map((DD => {
+          let [aD, cD] = DD;
+          const mD = Number(aD) / this.animationSchema.animation_length;
+          return this.createAnimationFrameWithoutPrecomputes(mD, cD, ED)
+        })).filter(ID);
+        mD.sort(((DD, ED) => DD.timeFraction - ED.timeFraction)), cD && function(DD) {
+          for (let ED = 1; ED < DD.length; ED++) {
+            const aD = DD[ED - 1].post,
+              cD = DD[ED],
+              mD = wD(cD.pre),
+              kD = wD(cD.post),
+              TD = AD(aD, cD.pre);
+            AD(aD, mD) < TD && (DD[ED] = {
+              ...cD,
+              pre: mD,
+              post: kD
             })
           }
-        }(Xm);
-        const Om = [];
-        for (let cm = 0; cm < Xm.length; cm++) {
-          var nm, gm, Ym;
-          const mm = Xm[cm],
-            xm = null !== (nm = Xm[cm - 1]) && void 0 !== nm ? nm : mm,
-            am = null !== (gm = Xm[cm + 1]) && void 0 !== gm ? gm : mm,
-            Km = null !== (Ym = Xm[cm + 2]) && void 0 !== Ym ? Ym : am;
-          Om.push({
-            ...mm,
-            ...Qm(xm.post, xm.timeFraction, mm.post, mm.timeFraction, am.pre, am.timeFraction, Km.pre, Km.timeFraction)
+        }(mD);
+        const kD = [];
+        for (let sD = 0; sD < mD.length; sD++) {
+          var TD, vD, nD;
+          const DD = mD[sD],
+            ED = null !== (TD = mD[sD - 1]) && void 0 !== TD ? TD : DD,
+            cD = null !== (vD = mD[sD + 1]) && void 0 !== vD ? vD : DD,
+            ID = null !== (nD = mD[sD + 2]) && void 0 !== nD ? nD : cD;
+          kD.push({
+            ...DD,
+            ...aD(ED.post, ED.timeFraction, DD.post, DD.timeFraction, cD.pre, cD.timeFraction, ID.pre, ID.timeFraction)
           })
         }
-        return Om
+        return kD
       }
-      createAnimationFrameWithoutPrecomputes(mm, xm, Qm) {
-        let am, Xm, Om = null;
-        if ("object" === typeof xm && "post" in xm) {
-          var nm;
-          Om = null !== (nm = xm.lerp_mode) && void 0 !== nm ? nm : null, Xm = Qm(xm.post), am = void 0 !== xm.pre ? Qm(xm.pre) : Xm
+      createAnimationFrameWithoutPrecomputes(DD, ED, aD) {
+        let cD, mD, kD = null;
+        if ("object" === typeof ED && "post" in ED) {
+          var TD;
+          kD = null !== (TD = ED.lerp_mode) && void 0 !== TD ? TD : null, mD = aD(ED.post), cD = void 0 !== ED.pre ? aD(ED.pre) : mD
         } else {
-          const mm = Qm(xm);
-          Xm = mm, am = mm
+          const DD = aD(ED);
+          mD = DD, cD = DD
         }
         return {
-          timeFraction: mm,
-          Bm: this.createLerpMode(Om),
-          pre: am,
-          post: Xm
+          timeFraction: DD,
+          LD: this.createLerpMode(kD),
+          pre: cD,
+          post: mD
         }
       }
-      createLerpMode(mm) {
-        return null === mm ? am.Linear : cm.LERP_MODE_SCHEMA_MAPPING[mm]
+      createLerpMode(DD) {
+        return null === DD ? cD.Linear : sD.LERP_MODE_SCHEMA_MAPPING[DD]
       }
     }
 
-    function Km(mm) {
-      return Number.isFinite(mm.timeFraction) && ym(mm.pre) && ym(mm.post)
+    function ID(DD) {
+      return Number.isFinite(DD.timeFraction) && uD(DD.pre) && uD(DD.post)
     }
 
-    function ym(mm) {
-      return Number.isFinite(mm[0]) && Number.isFinite(mm[1]) && Number.isFinite(mm[2])
+    function uD(DD) {
+      return Number.isFinite(DD[0]) && Number.isFinite(DD[1]) && Number.isFinite(DD[2])
     }
 
-    function em(mm, xm, Qm, am, Xm, Om, nm, gm) {
-      const Ym = Om - xm,
-        cm = Om - am,
-        Km = gm - am,
-        ym = [null, null, null];
-      for (let em = 0; em < ym.length; em++) ym[em] = Fm(mm[em], Qm[em], Xm[em], nm[em], Ym, Km);
+    function yD(DD, ED, aD, cD, mD, kD, TD, vD) {
+      const nD = kD - ED,
+        sD = kD - cD,
+        ID = vD - cD,
+        uD = [null, null, null];
+      for (let yD = 0; yD < uD.length; yD++) uD[yD] = SD(DD[yD], aD[yD], mD[yD], TD[yD], nD, ID);
       return {
-        pm: cm,
-        lm: ym
+        xD: sD,
+        iD: uD
       }
     }
 
-    function Fm(mm, xm, Qm, am, Xm, nm) {
+    function SD(DD, ED, aD, cD, mD, TD) {
       return {
-        im: Om.c.computeShortestRotation(mm, Qm) / Xm,
-        Wm: Om.c.computeShortestRotation(xm, am) / nm,
-        delta: Om.c.computeShortestRotation(xm, Qm)
+        fD: kD.c.computeShortestRotation(DD, aD) / mD,
+        lD: kD.c.computeShortestRotation(ED, cD) / TD,
+        delta: kD.c.computeShortestRotation(ED, aD)
       }
     }
 
-    function bm(mm, xm, Qm, am, Xm, Om, nm, gm) {
-      const Ym = Om - xm,
-        cm = Om - am,
-        Km = gm - am,
-        ym = [null, null, null];
-      for (let em = 0; em < ym.length; em++) ym[em] = {
-        im: (Xm[em] - mm[em]) / Ym,
-        Wm: (nm[em] - Qm[em]) / Km,
-        delta: Xm[em] - Qm[em]
+    function CD(DD, ED, aD, cD, mD, kD, TD, vD) {
+      const nD = kD - ED,
+        sD = kD - cD,
+        ID = vD - cD,
+        uD = [null, null, null];
+      for (let yD = 0; yD < uD.length; yD++) uD[yD] = {
+        fD: (mD[yD] - DD[yD]) / nD,
+        lD: (TD[yD] - aD[yD]) / ID,
+        delta: mD[yD] - aD[yD]
       };
       return {
-        pm: cm,
-        lm: ym
+        xD: sD,
+        iD: uD
       }
     }
 
-    function Vm(mm) {
-      return Dm("number" === typeof mm ? [mm, mm, mm] : mm)
+    function FD(DD) {
+      return jD("number" === typeof DD ? [DD, DD, DD] : DD)
     }
 
-    function Dm(mm) {
-      return [um(mm[0]), um(mm[1]), um(mm[2])]
+    function jD(DD) {
+      return [VD(DD[0]), VD(DD[1]), VD(DD[2])]
     }
 
-    function um(mm) {
-      return Number.isFinite(mm) ? Math.min(16, Math.max(-16, mm)) : mm
+    function VD(DD) {
+      return Number.isFinite(DD) ? Math.min(16, Math.max(-16, DD)) : DD
     }
 
-    function Pm(mm) {
-      const [xm, Qm, am] = mm, Xm = -(0, nm.g)(xm), gm = -(0, nm.g)(Qm), Ym = (0, nm.g)(am), cm = Om.c.quaternionFromEulerZYX(Xm, gm, Ym);
-      return Om.c.eulerYXZFromQuaternion(cm)
+    function eD(DD) {
+      const [ED, aD, cD] = DD, mD = -(0, TD.h)(ED), vD = -(0, TD.h)(aD), nD = (0, TD.h)(cD), sD = kD.c.quaternionFromEulerZYX(mD, vD, nD);
+      return kD.c.eulerYXZFromQuaternion(sD)
     }
-    cm.LERP_MODE_SCHEMA_MAPPING = {
-      linear: am.Linear,
-      catmullrom: am.CatmullRomSpline
+    sD.LERP_MODE_SCHEMA_MAPPING = {
+      linear: cD.Linear,
+      catmullrom: cD.CatmullRomSpline
     };
-    const tm = 1 / 16;
+    const bD = 1 / 16;
 
-    function Jm(mm) {
-      return [-mm[0] * tm, mm[1] * tm, mm[2] * tm]
+    function WD(DD) {
+      return [-DD[0] * bD, DD[1] * bD, DD[2] * bD]
     }
 
-    function Am(mm) {
-      const [xm, Qm, am] = mm;
-      return [xm >= 0 ? Math.PI - xm : -Math.PI - xm, Zm(Qm + Math.PI), Zm(am + Math.PI)]
+    function wD(DD) {
+      const [ED, aD, cD] = DD;
+      return [ED >= 0 ? Math.PI - ED : -Math.PI - ED, MD(aD + Math.PI), MD(cD + Math.PI)]
     }
 
-    function Zm(mm) {
-      return Om.c.mod(mm + Math.PI, 2 * Math.PI) - Math.PI
+    function MD(DD) {
+      return kD.c.mod(DD + Math.PI, 2 * Math.PI) - Math.PI
     }
 
-    function km(mm, xm) {
-      return Math.abs(Om.c.computeShortestRotation(mm[0], xm[0])) + Math.abs(Om.c.computeShortestRotation(mm[1], xm[1])) + Math.abs(Om.c.computeShortestRotation(mm[2], xm[2]))
+    function AD(DD, ED) {
+      return Math.abs(kD.c.computeShortestRotation(DD[0], ED[0])) + Math.abs(kD.c.computeShortestRotation(DD[1], ED[1])) + Math.abs(kD.c.computeShortestRotation(DD[2], ED[2]))
     }
-    const om = new Ym
+    const PD = new nD
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

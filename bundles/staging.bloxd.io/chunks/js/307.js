@@ -1,276 +1,276 @@
 export const id = 307;
 export const ids = [307];
 export const modules = {
-  41929: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => am,
-      h: () => Xm,
-      l: () => Om
+  42308: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => cD,
+      e: () => mD,
+      g: () => kD
     });
-    const am = 1024,
-      Xm = 1024 * am;
+    const cD = 1024,
+      mD = 1024 * cD;
 
-    function Om(mm) {
-      return (mm / Xm).toFixed(1)
+    function kD(DD) {
+      return (DD / mD).toFixed(1)
     }
   },
-  42204: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => dm,
-      g: () => qm,
-      j: () => jm,
-      m: () => Wm,
-      o: () => Im,
-      p: () => im,
-      s: () => lm
+  42564: (DD, ED, aD) => {
+    aD.d(ED, {
+      d: () => KD,
+      f: () => YD,
+      h: () => hD,
+      j: () => lD,
+      k: () => XD,
+      o: () => fD,
+      q: () => iD
     });
-    var am = Qm(898),
-      Xm = Qm(89),
-      Om = Qm(822),
-      nm = Qm(950),
-      gm = Qm(6602),
-      Ym = Qm(7523),
-      cm = Qm(1186),
-      Km = Qm(1610),
-      ym = Qm(7526),
-      em = Qm(3265),
-      Fm = Qm(7528),
-      bm = Qm(42212),
-      Vm = Qm(42219),
-      Dm = Qm(42221);
-    const um = 1048576,
-      Pm = 1024 * um,
-      tm = 400 * um,
-      Jm = 147456,
-      Am = .5,
-      Zm = 1.5 * Pm,
-      km = 768 * um,
-      om = 560 * um;
+    var cD = aD(879),
+      mD = aD(104),
+      kD = aD(806),
+      TD = aD(938),
+      vD = aD(6593),
+      nD = aD(7590),
+      sD = aD(1250),
+      ID = aD(1671),
+      uD = aD(7594),
+      yD = aD(3301),
+      SD = aD(7599),
+      CD = aD(42569),
+      FD = aD(42572),
+      jD = aD(42580);
+    const VD = 1048576,
+      eD = 1024 * VD,
+      bD = 400 * VD,
+      WD = 147456,
+      wD = .5,
+      MD = 1.5 * eD,
+      AD = 768 * VD,
+      PD = 560 * VD;
 
-    function Sm(mm, xm) {
+    function ND(DD, ED) {
       const {
-        os: Qm,
-        deviceMemory: am
-      } = mm;
-      if (mm.oldIosLowMem) return {
-        footprintBytes: om,
+        os: aD,
+        deviceMemory: cD
+      } = DD;
+      if (DD.oldIosLowMem) return {
+        footprintBytes: PD,
         basis: "ios-old",
         namesLimit: !0
       };
-      if ("ios" === Qm) switch ((0, nm.e)(mm)) {
+      if ("ios" === aD) switch ((0, TD.e)(DD)) {
         case "ipad_m":
           return {
-            footprintBytes: rm(bm.e, xm), basis: "ipad-m", namesLimit: !1
+            footprintBytes: tD(CD.d, ED), basis: "ipad-m", namesLimit: !1
           };
         case "ipad":
           return {
-            footprintBytes: km, basis: "ipad", namesLimit: !0
+            footprintBytes: AD, basis: "ipad", namesLimit: !0
           };
         case "iphone_6gb":
           return {
-            footprintBytes: Zm, basis: "iphone-6gb", namesLimit: !0
+            footprintBytes: MD, basis: "iphone-6gb", namesLimit: !0
           };
         case "iphone":
           return {
-            footprintBytes: km, basis: "iphone", namesLimit: !0
+            footprintBytes: AD, basis: "iphone", namesLimit: !0
           }
       }
-      return "number" === typeof am && Number.isFinite(am) && am > 0 ? {
-        footprintBytes: am * Pm * Am,
-        basis: `memory-${am}`,
+      return "number" === typeof cD && Number.isFinite(cD) && cD > 0 ? {
+        footprintBytes: cD * eD * wD,
+        basis: `memory-${cD}`,
         namesLimit: !0
-      } : "android" === Qm ? {
-        footprintBytes: km,
+      } : "android" === aD ? {
+        footprintBytes: AD,
         basis: "android",
         namesLimit: !0
       } : {
-        footprintBytes: rm(bm.j, xm),
+        footprintBytes: tD(CD.l, ED),
         basis: "unreported",
         namesLimit: !1
       }
     }
 
-    function Tm(mm) {
-      var xm;
-      return tm + (0, Vm.g)(null !== (xm = mm.jsFloor) && void 0 !== xm ? xm : null) - Vm.f
+    function GD(DD) {
+      var ED;
+      return bD + (0, FD.g)(null !== (ED = DD.jsFloor) && void 0 !== ED ? ED : null) - FD.f
     }
 
-    function rm(mm) {
-      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : tm) + mm * Jm
+    function tD(DD) {
+      return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bD) + DD * WD
     }
 
-    function dm() {
-      let mm = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Nm(),
-        xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Om.siteUsed;
-      if ("android" !== mm.os || "mobileAndroid" === xm) return !0;
+    function KD() {
+      let DD = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : JD(),
+        ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : kD.siteUsed;
+      if ("android" !== DD.os || "mobileAndroid" === ED) return !0;
       const {
-        footprintBytes: Qm,
-        basis: am
-      } = Sm(mm, Tm(mm));
-      return "android" === am || Qm > 2 * Pm
+        footprintBytes: aD,
+        basis: cD
+      } = ND(DD, GD(DD));
+      return "android" === cD || aD > 2 * eD
     }
 
-    function sm(mm, xm) {
-      const Qm = Math.min(mm, rm(bm.e, xm));
-      return xm + Math.max(0, Qm - xm) / 2
+    function HD(DD, ED) {
+      const aD = Math.min(DD, tD(CD.d, ED));
+      return ED + Math.max(0, aD - ED) / 2
     }
 
-    function Gm(mm, xm, Qm) {
-      var Xm, Om, nm, Ym;
-      let cm = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      const Km = Tm(mm);
+    function QD(DD, ED, aD) {
+      var mD, kD, TD, nD;
+      let sD = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      const ID = GD(DD);
       let {
-        footprintBytes: em,
-        basis: Vm,
-        namesLimit: Dm
-      } = Sm(mm, Km);
-      Qm && (em = sm(em, Km), Vm += "+killed", Dm = !0), null !== xm && rm(xm, Km) < em && (em = rm(xm, Km), Vm += "+learned", Dm = !0), Vm += (mm.x32 ? `+${Fm.c}` : "") + (0, ym.h)(null !== (Xm = mm.lowRam) && void 0 !== Xm ? Xm : null) + (0, gm.e)(null !== (Om = mm.jsFloor) && void 0 !== Om ? Om : null), cm && (em = sm(em, Km), Vm += "+refused", Dm = !0);
-      const um = function(mm) {
-          let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : tm;
-          const Qm = Math.floor((mm - xm) / Jm);
-          return Math.min(bm.e, Math.max(bm.i, Qm))
-        }(em, Km),
-        Pm = Dm && um < bm.e ? Math.min(um, bm.f) : um,
-        Am = (0, bm.q)(Pm);
+        footprintBytes: yD,
+        basis: FD,
+        namesLimit: jD
+      } = ND(DD, ID);
+      aD && (yD = HD(yD, ID), FD += "+killed", jD = !0), null !== ED && tD(ED, ID) < yD && (yD = tD(ED, ID), FD += "+learned", jD = !0), FD += (DD.x32 ? `+${SD.e}` : "") + (0, uD.f)(null !== (mD = DD.lowRam) && void 0 !== mD ? mD : null) + (0, vD.f)(null !== (kD = DD.jsFloor) && void 0 !== kD ? kD : null), sD && (yD = HD(yD, ID), FD += "+refused", jD = !0);
+      const VD = function(DD) {
+          let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : bD;
+          const aD = Math.floor((DD - ED) / WD);
+          return Math.min(CD.d, Math.max(CD.h, aD))
+        }(yD, ID),
+        eD = jD && VD < CD.d ? Math.min(VD, CD.g) : VD,
+        wD = (0, CD.n)(eD);
       return {
-        footprintBytes: em,
-        shedFootprintBytes: Dm ? Math.max(em, rm(Pm, Km)) : null,
-        chunkCap: Pm,
-        maxHorizDistance: null !== (nm = null === Am || void 0 === Am ? void 0 : Am.horizontal) && void 0 !== nm ? nm : am.g.maxChunkHorizAddDistance,
-        maxVertDistance: null !== (Ym = null === Am || void 0 === Am ? void 0 : Am.vertical) && void 0 !== Ym ? Ym : am.g.maxChunkVertAddDistance,
-        basis: Vm
+        footprintBytes: yD,
+        shedFootprintBytes: jD ? Math.max(yD, tD(eD, ID)) : null,
+        chunkCap: eD,
+        maxHorizDistance: null !== (TD = null === wD || void 0 === wD ? void 0 : wD.horizontal) && void 0 !== TD ? TD : cD.f.maxChunkHorizAddDistance,
+        maxVertDistance: null !== (nD = null === wD || void 0 === wD ? void 0 : wD.vertical) && void 0 !== nD ? nD : cD.f.maxChunkVertAddDistance,
+        basis: FD
       }
     }
-    let fm = null,
-      hm = null,
-      Um = null;
+    let rD = null,
+      qD = null,
+      BD = null;
 
-    function Nm() {
-      var mm, xm;
-      return fm ??= {
-        os: (0, Xm.getOperatingSystem)(),
+    function JD() {
+      var DD, ED;
+      return rD ??= {
+        os: (0, mD.getOperatingSystem)(),
         deviceMemory: navigator.deviceMemory,
-        ...(0, nm.f)(),
-        oldIosLowMem: (0, em.i)()
+        ...(0, TD.f)(),
+        oldIosLowMem: (0, yD.j)()
       }, {
-        ...fm,
-        x32: (0, Fm.m)(),
-        lowRam: null !== (mm = (0, ym.d)()) && void 0 !== mm ? mm : void 0,
-        jsFloor: null !== (xm = (0, gm.b)()) && void 0 !== xm ? xm : void 0
+        ...rD,
+        x32: (0, SD.r)(),
+        lowRam: null !== (DD = (0, uD.d)()) && void 0 !== DD ? DD : void 0,
+        jsFloor: null !== (ED = (0, vD.b)()) && void 0 !== ED ? ED : void 0
       }
     }
 
-    function wm() {
-      return Gm(Nm(), (0, Ym.h)(), (0, cm.X)("wasm").length > 0, lm())
+    function RD() {
+      return QD(JD(), (0, nD.f)(), (0, sD.Y)("wasm").length > 0, iD())
     }
 
-    function Im() {
-      return Um ??= (0, Dm.g)(Gm(Nm(), null, !1, lm()).chunkCap), Um
+    function XD() {
+      return BD ??= (0, jD.j)(QD(JD(), null, !1, iD()).chunkCap), BD
     }
-    const Em = "wasmMemoryRecord",
-      Bm = {
+    const oD = "wasmMemoryRecord",
+      LD = {
         halvedAt: null,
         reloadSpent: !1
       };
 
-    function pm() {
-      let mm = null;
+    function xD() {
+      let DD = null;
       try {
-        var xm;
-        mm = JSON.parse(null !== (xm = (0, Km.o)((0, Km.u)(), Em)) && void 0 !== xm ? xm : "null")
+        var ED;
+        DD = JSON.parse(null !== (ED = (0, ID.t)((0, ID.w)(), oD)) && void 0 !== ED ? ED : "null")
       } catch {
-        return Bm
+        return LD
       }
-      if ("object" !== typeof mm || null === mm) return Bm;
+      if ("object" !== typeof DD || null === DD) return LD;
       const {
-        halvedAt: Qm,
-        reloadSpent: am
-      } = mm;
+        halvedAt: aD,
+        reloadSpent: cD
+      } = DD;
       return {
-        halvedAt: "number" === typeof Qm && Number.isFinite(Qm) ? Qm : null,
-        reloadSpent: !0 === am
+        halvedAt: "number" === typeof aD && Number.isFinite(aD) ? aD : null,
+        reloadSpent: !0 === cD
       }
     }
 
-    function lm() {
-      return null !== pm().halvedAt
+    function iD() {
+      return null !== xD().halvedAt
     }
 
-    function Mm(mm) {
-      const xm = (0, Km.u)(),
-        Qm = JSON.stringify(mm);
+    function zD(DD) {
+      const ED = (0, ID.w)(),
+        aD = JSON.stringify(DD);
       try {
-        null === xm || void 0 === xm || xm.setItem(Em, Qm)
+        null === ED || void 0 === ED || ED.setItem(oD, aD)
       } catch {
         return !1
       }
-      return (0, Km.o)(xm, Em) === Qm
+      return (0, ID.t)(ED, oD) === aD
     }
 
-    function im() {
-      let mm = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Date.now(),
-        xm = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      const Qm = pm();
-      return null === Qm.halvedAt ? Mm({
-        halvedAt: mm,
-        reloadSpent: xm
-      }) ? (Um = null, hm = null, "halve") : (console.warn("[bloxd-wasm-client] the tab's memory record wouldn't keep: no further step"), "spent") : Qm.reloadSpent ? "spent" : Mm({
-        ...Qm,
+    function fD() {
+      let DD = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Date.now(),
+        ED = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      const aD = xD();
+      return null === aD.halvedAt ? zD({
+        halvedAt: DD,
+        reloadSpent: ED
+      }) ? (BD = null, qD = null, "halve") : (console.warn("[bloxd-wasm-client] the tab's memory record wouldn't keep: no further step"), "spent") : aD.reloadSpent ? "spent" : zD({
+        ...aD,
         reloadSpent: !0
       }) ? "reload" : (console.warn("[bloxd-wasm-client] the tab's memory record wouldn't keep: no further step"), "spent")
     }
 
-    function Wm() {
-      return hm ??= wm(), hm
+    function lD() {
+      return qD ??= RD(), qD
     }
 
-    function jm() {
-      var mm;
-      return (null !== (mm = hm) && void 0 !== mm ? mm : wm()).basis
+    function hD() {
+      var DD;
+      return (null !== (DD = qD) && void 0 !== DD ? DD : RD()).basis
     }
 
-    function qm(mm, xm) {
-      return mm.setChunkCap(xm.chunkCap)
+    function YD(DD, ED) {
+      return DD.setChunkCap(ED.chunkCap)
     }
   },
-  42219: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => ym,
-      f: () => nm,
-      g: () => Km,
-      k: () => cm
+  42572: (DD, ED, aD) => {
+    aD.d(ED, {
+      c: () => uD,
+      f: () => TD,
+      g: () => ID,
+      j: () => sD
     });
-    var am = Qm(41929);
-    const Xm = 216 * am.h,
-      Om = 92 * am.d,
-      nm = 64 * am.h,
-      gm = 136 * am.h,
-      Ym = 16 * am.h;
+    var cD = aD(42308);
+    const mD = 216 * cD.e,
+      kD = 92 * cD.b,
+      TD = 64 * cD.e,
+      vD = 136 * cD.e,
+      nD = 16 * cD.e;
 
-    function cm() {
-      var mm, xm;
-      return null !== (mm = null === (xm = performance.memory) || void 0 === xm ? void 0 : xm.iD) && void 0 !== mm ? mm : null
+    function sD() {
+      var DD, ED;
+      return null !== (DD = null === (ED = performance.memory) || void 0 === ED ? void 0 : ED.vW) && void 0 !== DD ? DD : null
     }
 
-    function Km(mm) {
-      return "floor" === mm ? gm : nm
+    function ID(DD) {
+      return "floor" === DD ? vD : TD
     }
-    class ym {
-      constructor(mm, xm) {
-        this.budgetBytes = mm, this.reads = xm, this.estimate = null, this.shedAt = null
+    class uD {
+      constructor(DD, ED) {
+        this.budgetBytes = DD, this.reads = ED, this.estimate = null, this.shedAt = null
       }
-      read(mm) {
-        var xm;
-        const Qm = this.reads.storedChunks(),
-          am = this.reads.gpuBytes(),
-          nm = Math.max(null !== (xm = this.reads.jsHeapBytes()) && void 0 !== xm ? xm : 0, this.reads.jsHeapFloorBytes),
-          gm = Xm + mm + nm + am + Qm * Om;
+      read(DD) {
+        var ED;
+        const aD = this.reads.storedChunks(),
+          cD = this.reads.gpuBytes(),
+          TD = Math.max(null !== (ED = this.reads.jsHeapBytes()) && void 0 !== ED ? ED : 0, this.reads.jsHeapFloorBytes),
+          vD = mD + DD + TD + cD + aD * kD;
         this.estimate = {
-          wasmBytes: mm,
-          jsHeapBytes: nm,
-          gpuBytes: am,
-          storedChunks: Qm,
-          totalBytes: gm
+          wasmBytes: DD,
+          jsHeapBytes: TD,
+          gpuBytes: cD,
+          storedChunks: aD,
+          totalBytes: vD
         }
       }
       last() {
@@ -278,36 +278,36 @@ export const modules = {
       }
       takeShed() {
         const {
-          estimate: mm,
-          budgetBytes: xm,
-          shedAt: Qm
+          estimate: DD,
+          budgetBytes: ED,
+          shedAt: aD
         } = this;
-        return !(null === mm || null === xm || mm.totalBytes < xm || null !== Qm && mm.totalBytes < Qm + Ym) && (this.shedAt = mm.totalBytes, !0)
+        return !(null === DD || null === ED || DD.totalBytes < ED || null !== aD && DD.totalBytes < aD + nD) && (this.shedAt = DD.totalBytes, !0)
       }
       describe() {
         const {
-          estimate: mm,
-          budgetBytes: xm
+          estimate: DD,
+          budgetBytes: ED
         } = this;
-        return null === mm ? null : `estimate ${(0,am.l)(mm.totalBytes)} MiB of budget ${null===xm?"none":(0,am.l)(xm)}: wasm ${(0,am.l)(mm.wasmBytes)} js ${(0,am.l)(mm.jsHeapBytes)} gpu ${(0,am.l)(mm.gpuBytes)} chunks ${mm.storedChunks}`
+        return null === DD ? null : `estimate ${(0,cD.g)(DD.totalBytes)} MiB of budget ${null===ED?"none":(0,cD.g)(ED)}: wasm ${(0,cD.g)(DD.wasmBytes)} js ${(0,cD.g)(DD.jsHeapBytes)} gpu ${(0,cD.g)(DD.gpuBytes)} chunks ${DD.storedChunks}`
       }
       snapshot() {
         const {
-          estimate: mm,
-          budgetBytes: xm
+          estimate: DD,
+          budgetBytes: ED
         } = this;
         return {
-          ...null === mm ? {} : {
-            footprintMiB: Number((0, am.l)(mm.totalBytes)),
-            footprintJsMiB: Number((0, am.l)(mm.jsHeapBytes)),
-            gpuMiB: Number((0, am.l)(mm.gpuBytes)),
-            storedChunks: mm.storedChunks
+          ...null === DD ? {} : {
+            footprintMiB: Number((0, cD.g)(DD.totalBytes)),
+            footprintJsMiB: Number((0, cD.g)(DD.jsHeapBytes)),
+            gpuMiB: Number((0, cD.g)(DD.gpuBytes)),
+            storedChunks: DD.storedChunks
           },
-          footprintBudgetMiB: null === xm ? -1 : Number((0, am.l)(xm))
+          footprintBudgetMiB: null === ED ? -1 : Number((0, cD.g)(ED))
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

@@ -1,788 +1,788 @@
 export const id = 286;
 export const ids = [284, 286];
 export const modules = {
-  42534: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      openTeamRace: () => rx,
-      showTeamRaceResult: () => dx
+  42912: (DD, ED, aD) => {
+    aD.r(ED), aD.d(ED, {
+      openTeamRace: () => tE,
+      showTeamRaceResult: () => KE
     });
-    Qm(5567), Qm(39939), Qm(39941);
-    var am = Qm(1349),
-      Xm = Qm.n(am),
-      Om = Qm(54),
-      nm = Qm(1469),
-      gm = Qm(1805),
-      Ym = Qm(6015),
-      cm = Qm(39467),
-      Km = Qm(39441),
-      ym = Qm(5440),
-      em = Qm(4907),
-      Fm = Qm(1835),
-      bm = Qm(4068),
-      Vm = Qm(1934),
-      Dm = Qm(1577),
-      um = Qm(1394),
-      Pm = Qm(5355),
-      tm = Qm(5364),
-      Jm = Qm(5508),
-      Am = Qm(1375);
+    aD(5479), aD(40260), aD(40263);
+    var cD = aD(1399),
+      mD = aD.n(cD),
+      kD = aD(70),
+      TD = aD(1522),
+      vD = aD(1870),
+      nD = aD(5972),
+      sD = aD(39774),
+      ID = aD(39753),
+      uD = aD(5362),
+      yD = aD(4813),
+      SD = aD(1911),
+      CD = aD(4070),
+      FD = aD(2012),
+      jD = aD(1642),
+      VD = aD(1454),
+      eD = aD(5279),
+      bD = aD(5288),
+      WD = aD(5418),
+      wD = aD(1435);
 
-    function Zm(mm) {
-      return (0, Pm.v)() >= mm.endsAtMs
+    function MD(DD) {
+      return (0, eD.A)() >= DD.endsAtMs
     }
 
-    function km(mm) {
+    function AD(DD) {
       let {
-        race: xm
-      } = mm;
+        race: ED
+      } = DD;
       const {
-        t: Qm,
-        selectedLanguage: am
-      } = (0, nm.A)();
-      if ((0, tm.g)(!0), Zm(xm)) {
-        const mm = (0, nm.f)(am.code, "teamRace:raceOver", xm.fixAtMs, {
+        t: aD,
+        selectedLanguage: cD
+      } = (0, TD.H)();
+      if ((0, bD.j)(!0), MD(ED)) {
+        const DD = (0, TD.d)(cD.code, "teamRace:raceOver", ED.fixAtMs, {
           day: "numeric",
           month: "short"
         });
-        return (0, Am.jsx)("span", {
+        return (0, wD.jsx)("span", {
           className: "TeamRaceOver SmallTextBold",
-          children: Qm("teamRace:raceOver", {
-            date: mm
+          children: aD("teamRace:raceOver", {
+            date: DD
           })
         })
       }
-      return (0, Am.jsxs)("span", {
+      return (0, wD.jsxs)("span", {
         className: "TeamRaceClock",
-        children: [(0, Am.jsx)(Fm.d, {
+        children: [(0, wD.jsx)(SD.e, {
           name: "hourglass"
-        }), (0, Am.jsx)(Jm.h, {
-          toTime: xm.endsAtMs,
+        }), (0, wD.jsx)(WD.d, {
+          toTime: ED.endsAtMs,
           short: !0,
-          now: Pm.v
+          now: eD.A
         })]
       })
     }
-    Qm(6084);
-    var om = Qm(2798),
-      Sm = Qm(4841),
-      Tm = Qm(5799),
-      rm = Qm(3062),
-      dm = Qm(2059),
-      sm = Qm(5025),
-      Gm = Qm(5862),
-      fm = Qm(4998),
-      hm = Qm(4893),
-      Um = Qm(39920),
-      Nm = Qm(4073),
-      wm = Qm(1955),
-      Im = Qm(7798);
+    aD(6046);
+    var PD = aD(2852),
+      ND = aD(4737),
+      GD = aD(5741),
+      tD = aD(3132),
+      KD = aD(2134),
+      HD = aD(4928),
+      QD = aD(5801),
+      rD = aD(4904),
+      qD = aD(4800),
+      BD = aD(40235),
+      JD = aD(4072),
+      RD = aD(2032),
+      XD = aD(7827);
 
-    function Em(mm, xm) {
-      return mm(`teamRace:team_${xm}`)
+    function oD(DD, ED) {
+      return DD(`teamRace:team_${ED}`)
     }
 
-    function Bm(mm) {
-      return `TeamRaceTeam-${mm}`
+    function LD(DD) {
+      return `TeamRaceTeam-${DD}`
     }
 
-    function pm(mm) {
+    function xD(DD) {
       let {
-        team: xm
-      } = mm;
+        team: ED
+      } = DD;
       const {
-        t: Qm
-      } = (0, nm.A)();
-      return (0, Am.jsxs)("span", {
-        className: Xm()("TeamRaceTeamName", Bm(xm)),
-        children: [(0, Am.jsx)(Im.c, {
-          team: xm
-        }), " ", Em(Qm, xm)]
+        t: aD
+      } = (0, TD.H)();
+      return (0, wD.jsxs)("span", {
+        className: mD()("TeamRaceTeamName", LD(ED)),
+        children: [(0, wD.jsx)(XD.c, {
+          team: ED
+        }), " ", oD(aD, ED)]
       })
     }
 
-    function lm(mm) {
-      const [xm, Qm] = mm.teams, am = xm.superGems + Qm.superGems;
-      if (am <= 0 || xm.superGems === Qm.superGems) return [50, 50];
-      const Xm = xm.superGems > Qm.superGems,
-        [Om, nm] = Xm ? [xm.superGems, Qm.superGems] : [Qm.superGems, xm.superGems],
-        gm = nm > 0 ? Math.min(Math.ceil(100 * Om / am), 99) : 100;
-      return Xm ? [gm, 100 - gm] : [100 - gm, gm]
+    function iD(DD) {
+      const [ED, aD] = DD.teams, cD = ED.superGems + aD.superGems;
+      if (cD <= 0 || ED.superGems === aD.superGems) return [50, 50];
+      const mD = ED.superGems > aD.superGems,
+        [kD, TD] = mD ? [ED.superGems, aD.superGems] : [aD.superGems, ED.superGems],
+        vD = TD > 0 ? Math.min(Math.ceil(100 * kD / cD), 99) : 100;
+      return mD ? [vD, 100 - vD] : [100 - vD, vD]
     }
 
-    function Mm(mm) {
+    function zD(DD) {
       let {
-        race: xm
-      } = mm;
+        race: ED
+      } = DD;
       const {
-        t: Qm
-      } = (0, nm.A)(), [am, gm] = xm.teams, Ym = lm(xm), cm = Ym[0], [Km, ym] = (0, Om.useState)(50);
-      return (0, Om.useEffect)((() => {
-        const mm = requestAnimationFrame((() => {
-          ym(cm)
+        t: aD
+      } = (0, TD.H)(), [cD, vD] = ED.teams, nD = iD(ED), sD = nD[0], [ID, uD] = (0, kD.useState)(50);
+      return (0, kD.useEffect)((() => {
+        const DD = requestAnimationFrame((() => {
+          uD(sD)
         }));
         return () => {
-          cancelAnimationFrame(mm)
+          cancelAnimationFrame(DD)
         }
-      }), [cm]), (0, Am.jsxs)("div", {
+      }), [sD]), (0, wD.jsxs)("div", {
         className: "TeamRaceVersus",
-        children: [(0, Am.jsx)("div", {
+        children: [(0, wD.jsx)("div", {
           className: "TeamRaceVersusTeams",
-          children: xm.teams.map(((mm, am) => {
+          children: ED.teams.map(((DD, cD) => {
             let {
-              team: nm
-            } = mm;
-            return (0, Am.jsxs)(Om.Fragment, {
-              children: [1 === am && (0, Am.jsx)("div", {
+              team: TD
+            } = DD;
+            return (0, wD.jsxs)(kD.Fragment, {
+              children: [1 === cD && (0, wD.jsx)("div", {
                 className: "TeamRaceVs",
-                children: Qm("teamRace:vs")
-              }), (0, Am.jsxs)("div", {
-                className: Xm()("TeamRaceCrest", Bm(nm), {
-                  TeamRaceCrestOwn: nm === xm.own.team
+                children: aD("teamRace:vs")
+              }), (0, wD.jsxs)("div", {
+                className: mD()("TeamRaceCrest", LD(TD), {
+                  TeamRaceCrestOwn: TD === ED.own.team
                 }),
-                children: [(0, Am.jsx)("div", {
+                children: [(0, wD.jsx)("div", {
                   className: "TeamRaceCrestEmblem",
-                  children: (0, Am.jsx)(Im.c, {
-                    team: nm,
+                  children: (0, wD.jsx)(XD.c, {
+                    team: TD,
                     large: !0
                   })
-                }), (0, Am.jsxs)("div", {
+                }), (0, wD.jsxs)("div", {
                   className: "TeamRaceCrestText",
-                  children: [(0, Am.jsx)("span", {
+                  children: [(0, wD.jsx)("span", {
                     className: "TeamRaceTeamName",
-                    children: Em(Qm, nm)
-                  }), (0, Am.jsx)("span", {
+                    children: oD(aD, TD)
+                  }), (0, wD.jsx)("span", {
                     className: "TeamRaceShare",
-                    children: Qm("teamRace:share", {
-                      share: Ym[am]
+                    children: aD("teamRace:share", {
+                      share: nD[cD]
                     })
                   })]
                 })]
               })]
-            }, nm)
+            }, TD)
           }))
-        }), (0, Am.jsxs)("div", {
-          className: Xm()("TeamRaceTugBar", Bm(gm.team)),
+        }), (0, wD.jsxs)("div", {
+          className: mD()("TeamRaceTugBar", LD(vD.team)),
           role: "img",
-          "aria-label": Qm("teamRace:sharesA11y", {
-            first: Em(Qm, am.team),
-            firstShare: Ym[0],
-            second: Em(Qm, gm.team),
-            secondShare: Ym[1]
+          "aria-label": aD("teamRace:sharesA11y", {
+            first: oD(aD, cD.team),
+            firstShare: nD[0],
+            second: oD(aD, vD.team),
+            secondShare: nD[1]
           }),
-          children: [(0, Am.jsx)("div", {
-            className: Xm()("TeamRaceTugFill", Bm(am.team)),
+          children: [(0, wD.jsx)("div", {
+            className: mD()("TeamRaceTugFill", LD(cD.team)),
             style: {
-              transform: `scaleX(${Km/100})`
+              transform: `scaleX(${ID/100})`
             }
-          }), (0, Am.jsx)("div", {
+          }), (0, wD.jsx)("div", {
             className: "TeamRaceTugEdge",
             style: {
-              transform: `translateX(${Km}%)`
+              transform: `translateX(${ID}%)`
             }
           })]
         })]
       })
     }
-    const im = "nova",
-      Wm = "hands_0";
+    const fD = "nova",
+      lD = "hands_0";
 
-    function jm(mm) {
-      var xm;
-      return null !== (xm = mm.hyperPack) && void 0 !== xm ? xm : null
+    function hD(DD) {
+      var ED;
+      return null !== (ED = DD.hyperPack) && void 0 !== ED ? ED : null
     }
 
-    function qm(mm, xm) {
-      return "gloves" === xm ? {
-        pack: jm(mm),
+    function YD(DD, ED) {
+      return "gloves" === ED ? {
+        pack: hD(DD),
         cut: !1
-      } : "boots" === xm && null !== mm.restPack ? {
-        pack: mm.restPack,
+      } : "boots" === ED && null !== DD.restPack ? {
+        pack: DD.restPack,
         cut: !1
       } : {
-        pack: mm.topPack,
-        cut: "boots" === xm
+        pack: DD.topPack,
+        cut: "boots" === ED
       }
     }
 
-    function zm(mm, xm) {
-      return null === qm(mm, xm).pack
+    function UD(DD, ED) {
+      return null === YD(DD, ED).pack
     }
 
-    function Lm(mm, xm) {
-      var Qm, am;
-      if ("gloves" === xm) {
-        var Xm, Om;
-        const xm = jm(mm);
-        return null !== (Xm = null === xm ? null : null === (Om = (0, Ym.j)(xm)) || void 0 === Om ? void 0 : Om.cosmetics) && void 0 !== Xm ? Xm : {
-          hands: Wm
+    function pD(DD, ED) {
+      var aD, cD;
+      if ("gloves" === ED) {
+        var mD, kD;
+        const ED = hD(DD);
+        return null !== (mD = null === ED ? null : null === (kD = (0, nD.m)(ED)) || void 0 === kD ? void 0 : kD.cosmetics) && void 0 !== mD ? mD : {
+          hands: lD
         }
       }
       const {
-        pack: nm,
-        cut: gm
-      } = qm(mm, xm), cm = null !== (Qm = null === nm ? null : null === (am = (0, Ym.j)(nm)) || void 0 === am ? void 0 : am.cosmetics) && void 0 !== Qm ? Qm : dm.d[im].cosmetics;
-      return gm ? {
-        shoes: cm.shoes
-      } : cm
+        pack: TD,
+        cut: vD
+      } = YD(DD, ED), sD = null !== (aD = null === TD ? null : null === (cD = (0, nD.m)(TD)) || void 0 === cD ? void 0 : cD.cosmetics) && void 0 !== aD ? aD : KD.d[fD].cosmetics;
+      return vD ? {
+        shoes: sD.shoes
+      } : sD
     }
 
-    function Cm(mm) {
-      var xm;
+    function gD(DD) {
+      var ED;
       let {
-        prizes: Qm,
-        piece: am,
-        className: Om,
-        onOpen: gm
-      } = mm;
+        prizes: aD,
+        piece: cD,
+        className: kD,
+        onOpen: vD
+      } = DD;
       const {
-        t: Ym
-      } = (0, nm.A)(), {
-        pack: cm,
-        cut: Km
-      } = qm(Qm, am), ym = "gloves" === am ? function(mm) {
-        var xm, Qm;
-        const am = jm(mm);
-        return null !== (xm = null !== (Qm = null === am ? null : (0, Gm.b)(am)) && void 0 !== Qm ? Qm : (0, Gm.e)("hands", Wm)) && void 0 !== xm ? xm : (0, Nm.h)(im)
-      }(Qm) : null !== (xm = null === cm ? null : (0, Gm.b)(cm)) && void 0 !== xm ? xm : (0, Nm.h)(im), em = Xm()("TeamRaceArt", Om, {
-        TeamRaceArtFeet: Km
-      }), bm = (0, Am.jsx)("img", {
-        src: ym,
+        t: nD
+      } = (0, TD.H)(), {
+        pack: sD,
+        cut: ID
+      } = YD(aD, cD), uD = "gloves" === cD ? function(DD) {
+        var ED, aD;
+        const cD = hD(DD);
+        return null !== (ED = null !== (aD = null === cD ? null : (0, QD.e)(cD)) && void 0 !== aD ? aD : (0, QD.f)("hands", lD)) && void 0 !== ED ? ED : (0, JD.h)(fD)
+      }(aD) : null !== (ED = null === sD ? null : (0, QD.e)(sD)) && void 0 !== ED ? ED : (0, JD.h)(fD), yD = mD()("TeamRaceArt", kD, {
+        TeamRaceArtFeet: ID
+      }), CD = (0, wD.jsx)("img", {
+        src: uD,
         alt: "",
         draggable: !1
       });
-      return void 0 === gm ? (0, Am.jsx)("div", {
-        className: em,
-        children: bm
-      }) : (0, Am.jsxs)("button", {
+      return void 0 === vD ? (0, wD.jsx)("div", {
+        className: yD,
+        children: CD
+      }) : (0, wD.jsxs)("button", {
         type: "button",
-        className: Xm()(em, "TeamRaceArtButton"),
-        "aria-label": Ym("teamRace:seePrize"),
-        onClick: gm,
-        children: [bm, (0, Am.jsx)(Fm.d, {
+        className: mD()(yD, "TeamRaceArtButton"),
+        "aria-label": nD("teamRace:seePrize"),
+        onClick: vD,
+        children: [CD, (0, wD.jsx)(SD.e, {
           className: "TeamRaceArtZoom",
           name: "magnifying-glass-plus"
         })]
       })
     }
 
-    function Rm(mm, xm) {
+    function ZD(DD, ED) {
       const {
-        topPack: Qm,
-        restPack: am
-      } = mm, Xm = jm(mm);
-      return (0, Om.useMemo)((() => ({
-        cosmetics: Lm({
-          topPack: Qm,
-          restPack: am,
-          hyperPack: Xm
-        }, xm),
+        topPack: aD,
+        restPack: cD
+      } = DD, mD = hD(DD);
+      return (0, kD.useMemo)((() => ({
+        cosmetics: pD({
+          topPack: aD,
+          restPack: cD,
+          hyperPack: mD
+        }, ED),
         emote: null
-      })), [Qm, am, Xm, xm])
+      })), [aD, cD, mD, ED])
     }
 
-    function Hm(mm) {
+    function OD(DD) {
       let {
-        prizes: xm,
-        piece: Qm,
-        name: am
-      } = mm;
-      const Xm = Rm(xm, Qm);
-      return (0, Am.jsx)("div", {
+        prizes: ED,
+        piece: aD,
+        name: cD
+      } = DD;
+      const mD = ZD(ED, aD);
+      return (0, wD.jsx)("div", {
         className: "TeamRaceArt TeamRaceHeroArt TeamRaceHeroWorn",
         role: "img",
-        "aria-label": am,
-        children: (0, Am.jsx)(Um.e, {
-          outfit: Xm,
-          fallback: (0, Am.jsx)(Cm, {
-            prizes: xm,
-            piece: Qm,
+        "aria-label": cD,
+        children: (0, wD.jsx)(BD.d, {
+          outfit: mD,
+          fallback: (0, wD.jsx)(gD, {
+            prizes: ED,
+            piece: aD,
             className: "TeamRaceHeroWornFallback"
           })
         })
       })
     }
 
-    function mx(mm, xm) {
-      return "gloves" === xm || "boots" === xm && (null !== mm.restPack || null === mm.topPack)
+    function dD(DD, ED) {
+      return "gloves" === ED || "boots" === ED && (null !== DD.restPack || null === DD.topPack)
     }
 
-    function xx(mm) {
+    function DE(DD) {
       let {
-        prizes: xm,
-        piece: Qm,
-        reveal: am = !1,
-        onOpen: gm,
-        name: Ym = "",
-        children: cm
-      } = mm;
+        prizes: ED,
+        piece: aD,
+        reveal: cD = !1,
+        onOpen: vD,
+        name: nD = "",
+        children: sD
+      } = DD;
       const {
-        t: Km
-      } = (0, nm.A)(), ym = (0, Om.useRef)(null);
-      return (0, wm.c)(ym), (0, Am.jsxs)("div", {
-        className: Xm()("TeamRaceHero", {
-          TeamRaceHeroReveal: am
+        t: ID
+      } = (0, TD.H)(), uD = (0, kD.useRef)(null);
+      return (0, RD.b)(uD), (0, wD.jsxs)("div", {
+        className: mD()("TeamRaceHero", {
+          TeamRaceHeroReveal: cD
         }),
-        children: [(0, Am.jsx)("div", {
-          ref: ym,
+        children: [(0, wD.jsx)("div", {
+          ref: uD,
           className: "TeamRaceRays",
           "aria-hidden": !0
-        }), am && (0, Am.jsx)(Qx, {}), am && mx(xm, Qm) ? (0, Am.jsx)(Hm, {
-          prizes: xm,
-          piece: Qm,
-          name: Ym
-        }) : (0, Am.jsx)(Cm, {
-          prizes: xm,
-          piece: Qm,
+        }), cD && (0, wD.jsx)(EE, {}), cD && dD(ED, aD) ? (0, wD.jsx)(OD, {
+          prizes: ED,
+          piece: aD,
+          name: nD
+        }) : (0, wD.jsx)(gD, {
+          prizes: ED,
+          piece: aD,
           className: "TeamRaceHeroArt",
-          onOpen: gm
-        }), zm(xm, Qm) && (0, Am.jsx)("div", {
+          onOpen: vD
+        }), UD(ED, aD) && (0, wD.jsx)("div", {
           className: "TeamRaceArtComing SmallTextBold",
-          children: Km("teamRace:artComingSoon")
-        }), void 0 !== cm && (0, Am.jsx)("div", {
+          children: ID("teamRace:artComingSoon")
+        }), void 0 !== sD && (0, wD.jsx)("div", {
           className: "TeamRaceHeroText",
-          children: cm
+          children: sD
         })]
       })
     }
 
-    function Qx() {
-      return (0, Am.jsx)("div", {
+    function EE() {
+      return (0, wD.jsx)("div", {
         className: "TeamRaceBurst",
         "aria-hidden": !0,
         children: Array.from({
           length: 8
-        }, ((mm, xm) => (0, Am.jsx)("span", {
+        }, ((DD, ED) => (0, wD.jsx)("span", {
           style: {
-            transform: `rotate(${45*xm}deg)`
+            transform: `rotate(${45*ED}deg)`
           }
-        }, xm)))
+        }, ED)))
       })
     }
 
-    function ax(mm) {
+    function aE(DD) {
       let {
-        team: xm
-      } = mm;
+        team: ED
+      } = DD;
       const {
-        t: Qm
-      } = (0, nm.A)();
-      return (0, Am.jsxs)("span", {
-        className: Xm()("TeamRaceBadge", Bm(xm)),
-        children: [(0, Am.jsx)(Fm.d, {
+        t: aD
+      } = (0, TD.H)();
+      return (0, wD.jsxs)("span", {
+        className: mD()("TeamRaceBadge", LD(ED)),
+        children: [(0, wD.jsx)(SD.e, {
           name: "award"
-        }), Qm("teamRace:profileBadge")]
+        }), aD("teamRace:profileBadge")]
       })
     }
 
-    function Xx(mm, xm) {
-      return "rest" !== mm && (0, sm.k)(xm) ? "skin" : "boots"
+    function cE(DD, ED) {
+      return "rest" !== DD && (0, HD.k)(ED) ? "skin" : "boots"
     }
 
-    function Ox(mm, xm, Qm) {
-      return "gloves" === Qm ? function(mm, xm) {
-        return null === xm ? mm("teamRace:skinGloves") : (0, hm.k)(xm)
-      }(mm, jm(xm)) : "boots" === Qm ? function(mm, xm) {
-        return null === xm ? mm("teamRace:skinBoots") : (0, hm.k)(xm)
-      }(mm, xm.restPack) : function(mm, xm) {
-        return null === xm ? mm("teamRace:fullSkin") : (0, hm.k)(xm)
-      }(mm, xm.topPack)
+    function mE(DD, ED, aD) {
+      return "gloves" === aD ? function(DD, ED) {
+        return null === ED ? DD("teamRace:skinGloves") : (0, qD.k)(ED)
+      }(DD, hD(ED)) : "boots" === aD ? function(DD, ED) {
+        return null === ED ? DD("teamRace:skinBoots") : (0, qD.k)(ED)
+      }(DD, ED.restPack) : function(DD, ED) {
+        return null === ED ? DD("teamRace:fullSkin") : (0, qD.k)(ED)
+      }(DD, ED.topPack)
     }
-    const nx = "\0";
+    const kE = "\0";
 
-    function gx(mm) {
+    function TE(DD) {
       let {
-        labelKey: xm,
-        gems: Qm,
-        options: am
-      } = mm;
+        labelKey: ED,
+        gems: aD,
+        options: cD
+      } = DD;
       const {
-        t: Xm
-      } = (0, nm.A)(), [Om, gm = ""] = Xm(xm, {
-        ...am,
-        gems: nx
-      }).split(nx).map((mm => mm.replace(/^ | $/g, "\xa0")));
-      return (0, Am.jsxs)(Am.Fragment, {
-        children: [Om, void 0 === Qm ? (0, Am.jsx)(fm.l, {}) : (0, Am.jsx)(fm.j, {
-          amount: Qm
-        }), gm]
+        t: mD
+      } = (0, TD.H)(), [kD, vD = ""] = mD(ED, {
+        ...cD,
+        gems: kE
+      }).split(kE).map((DD => DD.replace(/^ | $/g, "\xa0")));
+      return (0, wD.jsxs)(wD.Fragment, {
+        children: [kD, void 0 === aD ? (0, wD.jsx)(rD.g, {}) : (0, wD.jsx)(rD.f, {
+          amount: aD
+        }), vD]
       })
     }
 
-    function Yx(mm, xm) {
-      return null !== xm && xm <= mm.topPlaces ? "top" : null !== xm && xm <= mm.prizePlaces ? "skin" : "rest"
+    function vE(DD, ED) {
+      return null !== ED && ED <= DD.topPlaces ? "top" : null !== ED && ED <= DD.prizePlaces ? "skin" : "rest"
     }
 
-    function vx(mm) {
-      var xm, Qm;
+    function nE(DD) {
+      var ED, aD;
       let {
-        race: am,
-        team: Xm,
-        openPrize: Om
-      } = mm;
+        race: cD,
+        team: mD,
+        openPrize: kD
+      } = DD;
       const {
-        t: gm
-      } = (0, nm.A)(), Ym = am.prizes[Xm], cm = Em(gm, Xm), Km = null === am.result && am.own.team === Xm && am.own.superGems > 0 ? Xx(Yx(am, am.own.place), Ym) : null, ym = (0, sm.k)(Ym), em = ym ? [{
+        t: vD
+      } = (0, TD.H)(), nD = cD.prizes[mD], sD = oD(vD, mD), ID = null === cD.result && cD.own.team === mD && cD.own.superGems > 0 ? cE(vE(cD, cD.own.place), nD) : null, uD = (0, HD.k)(nD), yD = uD ? [{
         piece: "skin",
-        title: gm("teamRace:topPlayers", {
-          places: am.prizePlaces
+        title: vD("teamRace:topPlayers", {
+          places: cD.prizePlaces
         })
       }, {
         piece: "boots",
-        title: gm("teamRace:everyoneElse", {
-          places: am.prizePlaces
+        title: vD("teamRace:everyoneElse", {
+          places: cD.prizePlaces
         })
       }] : [{
         piece: "boots",
-        title: gm("teamRace:everyoneOnTeam", {
-          places: am.prizePlaces
+        title: vD("teamRace:everyoneOnTeam", {
+          places: cD.prizePlaces
         })
       }];
-      return null !== (null !== (xm = am.hyperBonus) && void 0 !== xm ? xm : null) && null !== (null !== (Qm = Ym.hyperPack) && void 0 !== Qm ? Qm : null) && em.push({
+      return null !== (null !== (ED = cD.hyperBonus) && void 0 !== ED ? ED : null) && null !== (null !== (aD = nD.hyperPack) && void 0 !== aD ? aD : null) && yD.push({
         piece: "gloves",
-        title: ym ? gm("teamRace:hyperRest") : gm("teamRace:hyperRestNoSkin", {
-          places: am.prizePlaces
+        title: uD ? vD("teamRace:hyperRest") : vD("teamRace:hyperRestNoSkin", {
+          places: cD.prizePlaces
         })
-      }), (0, Am.jsxs)("div", {
+      }), (0, wD.jsxs)("div", {
         className: "TeamRacePrizeShow",
-        children: [(0, Am.jsx)(xx, {
-          prizes: Ym,
-          piece: ym ? "skin" : "boots",
+        children: [(0, wD.jsx)(DE, {
+          prizes: nD,
+          piece: uD ? "skin" : "boots",
           onOpen: () => {
-            Om(ym ? "skin" : "boots")
+            kD(uD ? "skin" : "boots")
           },
-          children: (0, Am.jsxs)("div", {
+          children: (0, wD.jsxs)("div", {
             className: "TeamRaceHeroLabel SmallTextBold",
-            children: [(0, Am.jsx)(Im.c, {
-              team: Xm
-            }), " ", gm("teamRace:ifTeamWins", {
-              team: cm
+            children: [(0, wD.jsx)(XD.c, {
+              team: mD
+            }), " ", vD("teamRace:ifTeamWins", {
+              team: sD
             })]
           })
-        }), (0, Am.jsx)("div", {
+        }), (0, wD.jsx)("div", {
           className: "TeamRaceTiers",
-          children: em.map((mm => {
+          children: yD.map((DD => {
             let {
-              piece: xm,
-              title: Qm
-            } = mm;
-            return (0, Am.jsx)(cx, {
-              prizes: Ym,
-              piece: xm,
-              title: Qm,
-              own: Km === xm,
-              onOpen: Om
-            }, xm)
+              piece: ED,
+              title: aD
+            } = DD;
+            return (0, wD.jsx)(sE, {
+              prizes: nD,
+              piece: ED,
+              title: aD,
+              own: ID === ED,
+              onOpen: kD
+            }, ED)
           }))
         })]
       })
     }
 
-    function cx(mm) {
+    function sE(DD) {
       let {
-        prizes: xm,
-        piece: Qm,
-        title: am,
-        own: Om = !1,
-        className: gm,
-        onOpen: Ym
-      } = mm;
+        prizes: ED,
+        piece: aD,
+        title: cD,
+        own: kD = !1,
+        className: vD,
+        onOpen: nD
+      } = DD;
       const {
-        t: cm
-      } = (0, nm.A)(), Km = Ox(cm, xm, Qm);
-      return (0, Am.jsxs)("button", {
+        t: sD
+      } = (0, TD.H)(), ID = mE(sD, ED, aD);
+      return (0, wD.jsxs)("button", {
         type: "button",
-        className: Xm()("TeamRaceTier", `TeamRaceTier-${Qm}`, gm, {
-          TeamRaceTierOwn: Om
+        className: mD()("TeamRaceTier", `TeamRaceTier-${aD}`, vD, {
+          TeamRaceTierOwn: kD
         }),
-        "aria-label": `${am}: ${Km}. ${cm("teamRace:seePrize")}`,
+        "aria-label": `${cD}: ${ID}. ${sD("teamRace:seePrize")}`,
         onClick: () => {
-          Ym(Qm)
+          nD(aD)
         },
-        children: [(0, Am.jsx)(Cm, {
-          prizes: xm,
-          piece: Qm
-        }), (0, Am.jsxs)("div", {
+        children: [(0, wD.jsx)(gD, {
+          prizes: ED,
+          piece: aD
+        }), (0, wD.jsxs)("div", {
           className: "TeamRaceTierText",
-          children: [(0, Am.jsx)("span", {
+          children: [(0, wD.jsx)("span", {
             className: "TeamRaceTierRank SmallTextBold",
-            children: am
-          }), (0, Am.jsx)("span", {
+            children: cD
+          }), (0, wD.jsx)("span", {
             className: "TeamRaceTierPrize",
-            children: Km
+            children: ID
           })]
-        }), (0, Am.jsx)(Fm.d, {
+        }), (0, wD.jsx)(SD.e, {
           className: "TeamRaceTierZoom",
           name: "magnifying-glass-plus"
-        }), Om && (0, Am.jsx)("span", {
+        }), kD && (0, wD.jsx)("span", {
           className: "TeamRaceTierYou SmallTextBold",
-          children: cm("teamRace:you")
+          children: sD("teamRace:you")
         })]
       })
     }
 
-    function Kx(mm) {
-      var xm;
+    function IE(DD) {
+      var ED;
       let {
-        race: Qm,
-        close: am
-      } = mm;
-      (0, om.usePurchasesAllowed)(), (0, Tm.h)();
-      const Xm = null !== (xm = Qm.hyperBonus) && void 0 !== xm ? xm : null;
-      return null === Xm || Zm(Qm) ? null : Xm.subscribed ? (0, Am.jsx)("div", {
+        race: aD,
+        close: cD
+      } = DD;
+      (0, PD.usePurchasesAllowed)(), (0, GD.g)();
+      const mD = null !== (ED = aD.hyperBonus) && void 0 !== ED ? ED : null;
+      return null === mD || MD(aD) ? null : mD.subscribed ? (0, wD.jsx)("div", {
         className: "TeamRaceHyperLine",
-        children: (0, Am.jsx)(gx, {
+        children: (0, wD.jsx)(TE, {
           labelKey: "teamRace:hyperYours",
-          gems: Xm.dailySuperGems
+          gems: mD.dailySuperGems
         })
-      }) : (0, Sm.m)() && (0, om.subscriptionsSold)() ? (0, Am.jsx)(rm.e, {
+      }) : (0, ND.q)() && (0, PD.subscriptionsSold)() ? (0, wD.jsx)(tD.e, {
         className: "HyperRankOneOff TeamRaceHyperLine",
         analyticsClick: {
           id: "team_race.hyper_rank_subscribe"
         },
         onClick: () => {
-          am(), (0, Sm.v)(void 0, "teamRaceHyperRank")
+          cD(), (0, ND.t)(void 0, "teamRaceHyperRank")
         },
-        children: (0, Am.jsx)(gx, {
+        children: (0, wD.jsx)(TE, {
           labelKey: "teamRace:hyperAdds",
-          gems: Xm.dailySuperGems
+          gems: mD.dailySuperGems
         })
       }) : null
     }
 
-    function yx(mm) {
+    function uE(DD) {
       let {
-        prizes: xm,
-        openPrize: Qm
-      } = mm;
+        prizes: ED,
+        openPrize: aD
+      } = DD;
       const {
-        t: am
-      } = (0, nm.A)();
-      return (0, Am.jsx)(cx, {
-        prizes: xm,
+        t: cD
+      } = (0, TD.H)();
+      return (0, wD.jsx)(sE, {
+        prizes: ED,
         piece: "gloves",
-        title: am("teamRace:hyperPiece"),
+        title: cD("teamRace:hyperPiece"),
         className: "TeamRaceHyperPiece",
-        onOpen: Qm
+        onOpen: aD
       })
     }
-    var ex = Qm(1949),
-      Fx = Qm(3392),
-      bx = Qm(5911);
+    var yE = aD(2025),
+      SE = aD(3401),
+      CE = aD(5867);
 
-    function Vx(mm) {
+    function FE(DD) {
       let {
-        race: xm,
-        team: Qm,
-        piece: am,
-        back: Om
-      } = mm;
+        race: ED,
+        team: aD,
+        piece: cD,
+        back: kD
+      } = DD;
       const {
-        t: gm
-      } = (0, nm.A)(), Ym = xm.prizes[Qm], cm = Em(gm, Qm), Km = Rm(Ym, am), ym = (0, sm.k)(Ym), em = am === (ym ? "skin" : "boots");
-      return (0, Am.jsxs)("div", {
+        t: vD
+      } = (0, TD.H)(), nD = ED.prizes[aD], sD = oD(vD, aD), ID = ZD(nD, cD), uD = (0, HD.k)(nD), yD = cD === (uD ? "skin" : "boots");
+      return (0, wD.jsxs)("div", {
         className: "PremiumCurrencyPurchase TeamRace TeamRacePrizeDetail",
-        children: [(0, Am.jsx)(Dm.c, {
-          children: Ox(gm, Ym, am)
-        }), (0, Am.jsxs)("div", {
+        children: [(0, wD.jsx)(jD.e, {
+          children: mE(vD, nD, cD)
+        }), (0, wD.jsxs)("div", {
           className: "TeamRacePrizeDetailStage",
-          children: [(0, Am.jsx)(Um.e, {
-            outfit: Km
-          }), zm(Ym, am) && (0, Am.jsx)("div", {
+          children: [(0, wD.jsx)(BD.d, {
+            outfit: ID
+          }), UD(nD, cD) && (0, wD.jsx)("div", {
             className: "TeamRaceArtComing SmallTextBold",
-            children: gm("teamRace:artComingSoon")
+            children: vD("teamRace:artComingSoon")
           })]
-        }), null === xm.result && (0, Am.jsxs)("div", {
+        }), null === ED.result && (0, wD.jsxs)("div", {
           className: "TeamRacePrizeDetailWho SmallTextBold",
-          children: ["boots" === am && gm(ym ? "teamRace:bootsGoTo" : "teamRace:bootsGoToAll", {
-            team: cm
-          }), "boots" === am && (0, Am.jsx)("span", {
-            children: gm("teamRace:bootsLosingTop", {
-              team: cm,
-              places: xm.prizePlaces
+          children: ["boots" === cD && vD(uD ? "teamRace:bootsGoTo" : "teamRace:bootsGoToAll", {
+            team: sD
+          }), "boots" === cD && (0, wD.jsx)("span", {
+            children: vD("teamRace:bootsLosingTop", {
+              team: sD,
+              places: ED.prizePlaces
             })
-          }), "skin" === am && gm("teamRace:skinGoesTo", {
-            team: cm,
-            places: xm.prizePlaces
-          }), "gloves" === am && gm("teamRace:glovesGoTo", {
-            team: cm,
-            places: xm.prizePlaces
-          }), em && (0, Am.jsxs)("span", {
-            className: Xm()("TeamRacePrizeDetailBadge", Bm(Qm)),
-            children: [(0, Am.jsx)(Fm.d, {
+          }), "skin" === cD && vD("teamRace:skinGoesTo", {
+            team: sD,
+            places: ED.prizePlaces
+          }), "gloves" === cD && vD("teamRace:glovesGoTo", {
+            team: sD,
+            places: ED.prizePlaces
+          }), yD && (0, wD.jsxs)("span", {
+            className: mD()("TeamRacePrizeDetailBadge", LD(aD)),
+            children: [(0, wD.jsx)(SD.e, {
               className: "TeamRacePrizeDetailBadgeIcon",
               name: "award"
-            }), (0, Am.jsxs)("span", {
+            }), (0, wD.jsxs)("span", {
               className: "TeamRacePrizeDetailBadgeText",
-              children: [(0, Am.jsx)("span", {
+              children: [(0, wD.jsx)("span", {
                 className: "TeamRacePrizeDetailBadgeName",
-                children: gm("teamRace:profileBadge")
-              }), gm("teamRace:badgeGoesTo", {
-                team: cm,
-                places: xm.topPlaces
+                children: vD("teamRace:profileBadge")
+              }), vD("teamRace:badgeGoesTo", {
+                team: sD,
+                places: ED.topPlaces
               })]
             })]
           })]
-        }), (0, Am.jsx)(Vm._, {
+        }), (0, wD.jsx)(FD.Y, {
           className: "TeamRaceAction",
-          onClick: Om,
-          children: gm("teamRace:back")
+          onClick: kD,
+          children: vD("teamRace:back")
         })]
       })
     }
 
-    function Dx(mm, xm) {
-      const [Qm, am] = (0, Om.useState)(null);
-      return [null === Qm ? null : (0, Am.jsx)(Vx, {
-        race: mm,
-        team: Qm.team,
-        piece: Qm.piece,
+    function jE(DD, ED) {
+      const [aD, cD] = (0, kD.useState)(null);
+      return [null === aD ? null : (0, wD.jsx)(FE, {
+        race: DD,
+        team: aD.team,
+        piece: aD.piece,
         back: () => {
-          am(null)
+          cD(null)
         }
-      }), function(mm) {
-        am({
-          team: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : xm,
-          piece: mm
+      }), function(DD) {
+        cD({
+          team: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ED,
+          piece: DD
         })
       }]
     }
 
-    function ux(mm) {
+    function VE(DD) {
       let {
-        race: xm
-      } = mm;
+        race: ED
+      } = DD;
       const {
-        t: Qm
-      } = (0, nm.A)(), {
-        team: am,
-        place: Xm,
-        prizeCutoff: Om,
-        superGems: gm
-      } = xm.own, Ym = Em(Qm, am);
-      if (null !== xm.result) return null;
-      if (gm > 0 && "rest" !== Yx(xm, Xm) || null === Om) return null;
-      const cm = Math.max(Om - gm + 1, 1);
-      return (0, Am.jsx)("span", {
+        t: aD
+      } = (0, TD.H)(), {
+        team: cD,
+        place: mD,
+        prizeCutoff: kD,
+        superGems: vD
+      } = ED.own, nD = oD(aD, cD);
+      if (null !== ED.result) return null;
+      if (vD > 0 && "rest" !== vE(ED, mD) || null === kD) return null;
+      const sD = Math.max(kD - vD + 1, 1);
+      return (0, wD.jsx)("span", {
         className: "TeamRaceStanding",
-        children: (0, Am.jsx)(gx, {
+        children: (0, wD.jsx)(TE, {
           labelKey: "teamRace:gemsToTopPlayers",
-          gems: cm,
+          gems: sD,
           options: {
-            team: Ym,
-            places: xm.prizePlaces
+            team: nD,
+            places: ED.prizePlaces
           }
         })
       })
     }
-    const Px = -1,
-      tx = ["gold", "silver", "bronze"];
+    const eE = -1,
+      bE = ["gold", "silver", "bronze"];
 
-    function Jx(mm) {
+    function WE(DD) {
       let {
-        race: xm,
-        team: Qm,
-        row: am,
-        rowKey: Om,
-        open: gm,
-        toggle: Ym,
-        openPrize: cm,
-        rowRef: Km
-      } = mm;
+        race: ED,
+        team: aD,
+        row: cD,
+        rowKey: kD,
+        open: vD,
+        toggle: nD,
+        openPrize: sD,
+        rowRef: ID
+      } = DD;
       const {
-        t: ym
-      } = (0, nm.A)(), {
-        place: em,
-        superGems: bm,
-        isOwn: Vm,
-        player: Dm
-      } = am, um = Yx(xm, em), Pm = null !== em && em <= tx.length ? tx[em - 1] : null, tm = null === xm.result, Jm = xm.prizes[Qm], Zm = Xx(um, Jm), km = Em(ym, Qm), om = Xm()("SeasonGiftingRow", {
-        SeasonGiftingRowOwn: Vm,
-        SeasonGiftingOwnRow: null === Dm
-      }), Sm = (0, Am.jsxs)(Am.Fragment, {
-        children: [(0, Am.jsx)("span", {
-          className: Xm()("SeasonGiftingRank", {
-            TeamRaceMedal: null !== Pm
-          }, null !== Pm && `TeamRaceMedal-${Pm}`),
-          children: null === em ? "-" : em.toLocaleString()
-        }), null === Dm ? (0, Am.jsx)("span", {
+        t: uD
+      } = (0, TD.H)(), {
+        place: yD,
+        superGems: CD,
+        isOwn: FD,
+        player: jD
+      } = cD, VD = vE(ED, yD), eD = null !== yD && yD <= bE.length ? bE[yD - 1] : null, bD = null === ED.result, WD = ED.prizes[aD], MD = cE(VD, WD), AD = oD(uD, aD), PD = mD()("SeasonGiftingRow", {
+        SeasonGiftingRowOwn: FD,
+        SeasonGiftingOwnRow: null === jD
+      }), ND = (0, wD.jsxs)(wD.Fragment, {
+        children: [(0, wD.jsx)("span", {
+          className: mD()("SeasonGiftingRank", {
+            TeamRaceMedal: null !== eD
+          }, null !== eD && `TeamRaceMedal-${eD}`),
+          children: null === yD ? "-" : yD.toLocaleString()
+        }), null === jD ? (0, wD.jsx)("span", {
           className: "SeasonGiftingPlayer",
-          children: ym("teamRace:you")
-        }) : (0, Am.jsx)("div", {
+          children: uD("teamRace:you")
+        }) : (0, wD.jsx)("div", {
           className: "SeasonGiftingPlayer",
-          children: (0, Am.jsx)(Fx.f, {
+          children: (0, wD.jsx)(SE.c, {
             playerSocialPreview: {
-              ...Dm,
+              ...jD,
               location: {
                 status: "offline"
               }
             },
             showLocation: !1,
-            opensProfileCard: !tm
+            opensProfileCard: !bD
           })
-        }), (0, Am.jsx)(fm.j, {
+        }), (0, wD.jsx)(rD.f, {
           className: "SeasonGiftingRowGems SmallTextBold",
-          amount: bm
+          amount: CD
         })]
       });
-      return (0, Am.jsxs)("li", {
-        ref: Km,
-        className: Xm()("TeamRaceRow", {
-          TeamRaceRowOpen: gm,
-          TeamRaceRowBadgePlace: "top" === um,
-          TeamRaceRowLastBadgePlace: em === xm.topPlaces
+      return (0, wD.jsxs)("li", {
+        ref: ID,
+        className: mD()("TeamRaceRow", {
+          TeamRaceRowOpen: vD,
+          TeamRaceRowBadgePlace: "top" === VD,
+          TeamRaceRowLastBadgePlace: yD === ED.topPlaces
         }),
-        children: [tm ? (0, Am.jsx)("button", {
+        children: [bD ? (0, wD.jsx)("button", {
           type: "button",
-          className: Xm()(om, "TeamRaceRowButton"),
-          "aria-expanded": gm,
+          className: mD()(PD, "TeamRaceRowButton"),
+          "aria-expanded": vD,
           onClick: () => {
-            Ym(Om)
+            nD(kD)
           },
-          children: Sm
-        }) : (0, Am.jsx)("div", {
-          className: om,
-          children: Sm
-        }), tm && gm && (0, Am.jsxs)("div", {
+          children: ND
+        }) : (0, wD.jsx)("div", {
+          className: PD,
+          children: ND
+        }), bD && vD && (0, wD.jsxs)("div", {
           className: "TeamRaceRowPrize",
-          children: [(0, Am.jsx)(Cm, {
-            prizes: Jm,
-            piece: Zm,
+          children: [(0, wD.jsx)(gD, {
+            prizes: WD,
+            piece: MD,
             onOpen: () => {
-              cm(Zm, Qm)
+              sD(MD, aD)
             }
-          }), (0, Am.jsxs)("div", {
+          }), (0, wD.jsxs)("div", {
             className: "TeamRaceRowPrizeText",
-            children: [(0, Am.jsx)("span", {
+            children: [(0, wD.jsx)("span", {
               className: "TeamRaceRowPrizeName SmallTextBold",
-              children: Ox(ym, Jm, Zm)
-            }), "top" === um && (0, Am.jsxs)("span", {
+              children: mE(uD, WD, MD)
+            }), "top" === VD && (0, wD.jsxs)("span", {
               className: "TeamRaceRowPrizeBadge SmallTextBold",
-              children: [(0, Am.jsx)(Fm.d, {
+              children: [(0, wD.jsx)(SD.e, {
                 name: "award"
-              }), " ", ym("teamRace:profileBadge")]
-            }), (0, Am.jsxs)("span", {
+              }), " ", uD("teamRace:profileBadge")]
+            }), (0, wD.jsxs)("span", {
               className: "TeamRaceRowPrizeWho",
-              children: ["rest" === um && ym("teamRace:bootsGoTo", {
-                team: km
-              }), "rest" !== um && "skin" === Zm && ym("teamRace:skinGoesTo", {
-                team: km,
-                places: xm.prizePlaces
-              }), "rest" !== um && "boots" === Zm && ym("teamRace:bootsEitherWay", {
-                team: km,
-                places: xm.prizePlaces
+              children: ["rest" === VD && uD("teamRace:bootsGoTo", {
+                team: AD
+              }), "rest" !== VD && "skin" === MD && uD("teamRace:skinGoesTo", {
+                team: AD,
+                places: ED.prizePlaces
+              }), "rest" !== VD && "boots" === MD && uD("teamRace:bootsEitherWay", {
+                team: AD,
+                places: ED.prizePlaces
               })]
-            }), "rest" !== um && "skin" === Zm && (0, Am.jsx)("span", {
+            }), "rest" !== VD && "skin" === MD && (0, wD.jsx)("span", {
               className: "TeamRaceRowPrizeWho",
-              children: ym("teamRace:bootsInsteadIfLoses", {
-                team: km,
-                places: xm.prizePlaces,
-                prize: Ox(ym, Jm, "boots")
+              children: uD("teamRace:bootsInsteadIfLoses", {
+                team: AD,
+                places: ED.prizePlaces,
+                prize: mE(uD, WD, "boots")
               })
-            }), "top" === um && (0, Am.jsx)("span", {
+            }), "top" === VD && (0, wD.jsx)("span", {
               className: "TeamRaceRowPrizeWho",
-              children: ym("teamRace:badgeEitherWay", {
-                team: km,
-                places: xm.topPlaces
+              children: uD("teamRace:badgeEitherWay", {
+                team: AD,
+                places: ED.topPlaces
               })
             })]
           })]
@@ -790,615 +790,615 @@ export const modules = {
       })
     }
 
-    function Ax(mm) {
+    function wE(DD) {
       let {
-        race: xm,
-        teamState: Qm,
-        share: am,
-        lists: gm,
-        shown: Ym,
-        openPrize: cm,
-        openKey: Km,
-        setOpenKey: ym,
-        scrollMemory: em
-      } = mm;
+        race: ED,
+        teamState: aD,
+        share: cD,
+        lists: vD,
+        shown: nD,
+        openPrize: sD,
+        openKey: ID,
+        setOpenKey: uD,
+        scrollMemory: yD
+      } = DD;
       const {
-        t: Fm
-      } = (0, nm.A)(), {
-        team: bm,
-        top: Vm
-      } = Qm, Dm = mm => {
-        ym(bm, Km === mm ? null : mm)
-      }, um = "loaded" === gm, Pm = um && Vm.some((mm => mm.isOwn)), tm = um && xm.own.team === bm && !Pm && xm.own.superGems > 0, Jm = (0, Om.useRef)(null), Zm = (0, Om.useRef)(null), km = (0, Om.useRef)(!1);
-      return (0, Om.useEffect)((() => {
-        const mm = Jm.current,
-          xm = Zm.current;
-        if (km.current || null === mm || 0 === mm.clientHeight) return;
-        const Qm = em[bm];
-        null !== Qm ? (mm.scrollTop = Qm, km.current = !0) : null !== xm && (mm.scrollTop = xm.offsetTop - mm.offsetTop - mm.clientHeight / 2, km.current = !0)
-      }), [Pm, Ym, um, em, bm]), (0, Am.jsxs)("section", {
-        className: Xm()("SeasonGiftingCard SeasonGiftingLeaderboard TeamRaceList", Bm(bm)),
-        children: [(0, Am.jsxs)("h2", {
+        t: SD
+      } = (0, TD.H)(), {
+        team: CD,
+        top: FD
+      } = aD, jD = DD => {
+        uD(CD, ID === DD ? null : DD)
+      }, VD = "loaded" === vD, eD = VD && FD.some((DD => DD.isOwn)), bD = VD && ED.own.team === CD && !eD && ED.own.superGems > 0, WD = (0, kD.useRef)(null), MD = (0, kD.useRef)(null), AD = (0, kD.useRef)(!1);
+      return (0, kD.useEffect)((() => {
+        const DD = WD.current,
+          ED = MD.current;
+        if (AD.current || null === DD || 0 === DD.clientHeight) return;
+        const aD = yD[CD];
+        null !== aD ? (DD.scrollTop = aD, AD.current = !0) : null !== ED && (DD.scrollTop = ED.offsetTop - DD.offsetTop - DD.clientHeight / 2, AD.current = !0)
+      }), [eD, nD, VD, yD, CD]), (0, wD.jsxs)("section", {
+        className: mD()("SeasonGiftingCard SeasonGiftingLeaderboard TeamRaceList", LD(CD)),
+        children: [(0, wD.jsxs)("h2", {
           className: "SeasonGiftingCardTitle",
-          children: [(0, Am.jsx)(pm, {
-            team: bm
-          }), (0, Am.jsx)("span", {
+          children: [(0, wD.jsx)(xD, {
+            team: CD
+          }), (0, wD.jsx)("span", {
             className: "TeamRaceListShare",
-            children: Fm("teamRace:share", {
-              share: am
+            children: SD("teamRace:share", {
+              share: cD
             })
           })]
-        }), !um && (0, Am.jsx)("div", {
+        }), !VD && (0, wD.jsx)("div", {
           className: "SeasonGiftingStatus",
-          children: "error" === gm ? Fm("teamRace:leaderboardError") : (0, Am.jsx)(ex.c, {})
-        }), um && 0 === Vm.length && !tm && (0, Am.jsx)("p", {
+          children: "error" === vD ? SD("teamRace:leaderboardError") : (0, wD.jsx)(yE.c, {})
+        }), VD && 0 === FD.length && !bD && (0, wD.jsx)("p", {
           className: "SeasonGiftingLeaderboardEmpty",
-          children: Fm("teamRace:noScoreYet")
-        }), um && Vm.length > 0 && (0, Am.jsx)("ol", {
-          ref: Jm,
+          children: SD("teamRace:noScoreYet")
+        }), VD && FD.length > 0 && (0, wD.jsx)("ol", {
+          ref: WD,
           className: "SeasonGiftingRows",
-          onScroll: mm => {
-            em[bm] = mm.currentTarget.scrollTop
+          onScroll: DD => {
+            yD[CD] = DD.currentTarget.scrollTop
           },
-          children: Vm.map((mm => (0, Am.jsx)(Jx, {
-            race: xm,
-            team: bm,
+          children: FD.map((DD => (0, wD.jsx)(WE, {
+            race: ED,
+            team: CD,
             row: {
-              place: mm.place,
-              superGems: mm.superGems,
-              isOwn: mm.isOwn,
-              player: mm.player
+              place: DD.place,
+              superGems: DD.superGems,
+              isOwn: DD.isOwn,
+              player: DD.player
             },
-            rowKey: mm.place,
-            open: Km === mm.place,
-            toggle: Dm,
-            openPrize: cm,
-            rowRef: mm.isOwn ? Zm : void 0
-          }, mm.place)))
-        }), tm && (0, Am.jsxs)("div", {
+            rowKey: DD.place,
+            open: ID === DD.place,
+            toggle: jD,
+            openPrize: sD,
+            rowRef: DD.isOwn ? MD : void 0
+          }, DD.place)))
+        }), bD && (0, wD.jsxs)("div", {
           className: "TeamRaceOwnStanding",
-          children: [(0, Am.jsx)("ol", {
+          children: [(0, wD.jsx)("ol", {
             className: "SeasonGiftingRows TeamRaceOwnRows",
-            children: (0, Am.jsx)(Jx, {
-              race: xm,
-              team: bm,
+            children: (0, wD.jsx)(WE, {
+              race: ED,
+              team: CD,
               row: {
-                place: xm.own.place,
-                superGems: xm.own.superGems,
+                place: ED.own.place,
+                superGems: ED.own.superGems,
                 isOwn: !0,
                 player: null
               },
-              rowKey: Px,
-              open: Km === Px,
-              toggle: Dm,
-              openPrize: cm
+              rowKey: eE,
+              open: ID === eE,
+              toggle: jD,
+              openPrize: sD
             })
-          }), (0, Am.jsx)(ux, {
-            race: xm
+          }), (0, wD.jsx)(VE, {
+            race: ED
           })]
         })]
       })
     }
 
-    function Zx(mm) {
+    function ME(DD) {
       let {
-        race: xm,
-        lists: Qm
-      } = mm;
+        race: ED,
+        lists: aD
+      } = DD;
       const {
-        t: am
-      } = (0, nm.A)(), [gm, Ym] = (0, Om.useState)(xm.own.team), [cm, Km] = Dx(xm, xm.own.team), [ym, em] = (0, Om.useState)({
+        t: cD
+      } = (0, TD.H)(), [vD, nD] = (0, kD.useState)(ED.own.team), [sD, ID] = jE(ED, ED.own.team), [uD, yD] = (0, kD.useState)({
         sun: null,
         moon: null
-      }), Fm = (mm, xm) => {
-        em((Qm => ({
-          ...Qm,
-          [mm]: xm
+      }), SD = (DD, ED) => {
+        yD((aD => ({
+          ...aD,
+          [DD]: ED
         })))
-      }, bm = (0, Om.useRef)({
+      }, CD = (0, kD.useRef)({
         sun: null,
         moon: null
-      }), Vm = lm(xm);
-      return null !== cm ? cm : (0, Am.jsxs)("div", {
+      }), FD = iD(ED);
+      return null !== sD ? sD : (0, wD.jsxs)("div", {
         className: "PremiumCurrencyPurchase TeamRace TeamRaceLeaderboard",
-        children: [(0, Am.jsxs)(Dm.c, {
+        children: [(0, wD.jsxs)(jD.e, {
           className: "TeamRaceHead",
-          children: [(0, Am.jsx)("span", {
-            children: am("teamRace:leaderboard")
-          }), null === xm.result && (0, Am.jsx)(km, {
-            race: xm
+          children: [(0, wD.jsx)("span", {
+            children: cD("teamRace:leaderboard")
+          }), null === ED.result && (0, wD.jsx)(AD, {
+            race: ED
           })]
-        }), (0, Am.jsx)(bx.d, {
+        }), (0, wD.jsx)(CE.c, {
           className: "TeamRaceTabs",
-          ariaLabel: am("teamRace:teamTabs"),
-          value: gm,
-          onChange: Ym,
-          options: xm.teams.map(((mm, xm) => {
+          ariaLabel: cD("teamRace:teamTabs"),
+          value: vD,
+          onChange: nD,
+          options: ED.teams.map(((DD, ED) => {
             let {
-              team: Qm
-            } = mm;
+              team: aD
+            } = DD;
             return {
-              value: Qm,
-              label: (0, Am.jsxs)(Am.Fragment, {
-                children: [(0, Am.jsx)(pm, {
-                  team: Qm
-                }), " ", am("teamRace:share", {
-                  share: Vm[xm]
+              value: aD,
+              label: (0, wD.jsxs)(wD.Fragment, {
+                children: [(0, wD.jsx)(xD, {
+                  team: aD
+                }), " ", cD("teamRace:share", {
+                  share: FD[ED]
                 })]
               })
             }
           }))
-        }), (0, Am.jsx)("div", {
+        }), (0, wD.jsx)("div", {
           className: "SeasonGifting TeamRaceLists",
-          children: xm.teams.map(((mm, am) => (0, Am.jsx)("div", {
-            className: Xm()("TeamRaceListSlot", {
-              TeamRaceListShown: mm.team === gm
+          children: ED.teams.map(((DD, cD) => (0, wD.jsx)("div", {
+            className: mD()("TeamRaceListSlot", {
+              TeamRaceListShown: DD.team === vD
             }),
-            children: (0, Am.jsx)(Ax, {
-              race: xm,
-              teamState: mm,
-              share: Vm[am],
-              lists: Qm,
-              shown: mm.team === gm,
-              openPrize: Km,
-              openKey: ym[mm.team],
-              setOpenKey: Fm,
-              scrollMemory: bm.current
+            children: (0, wD.jsx)(wE, {
+              race: ED,
+              teamState: DD,
+              share: FD[cD],
+              lists: aD,
+              shown: DD.team === vD,
+              openPrize: ID,
+              openKey: uD[DD.team],
+              setOpenKey: SD,
+              scrollMemory: CD.current
             })
-          }, mm.team)))
+          }, DD.team)))
         })]
       })
     }
-    var kx = Qm(7807),
-      ox = Qm(7815);
+    var AE = aD(7830),
+      PE = aD(7832);
 
-    function Sx(mm) {
-      (0, Om.useEffect)((() => {
-        mm && cm.soundManager.play("exp_levelup", .6)
-      }), [mm])
+    function NE(DD) {
+      (0, kD.useEffect)((() => {
+        DD && sD.soundManager.play("exp_levelup", .6)
+      }), [DD])
     }
 
-    function Tx(mm) {
-      let xm = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      gm.NotificationProvider.showCustomPopup({
-        body: mm,
-        middleScreenPopupClassName: Xm()("PremiumCurrencyPurchasePopup TeamRacePopup", {
-          TeamRacePopupWide: xm
+    function GE(DD) {
+      let ED = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      vD.NotificationProvider.showCustomPopup({
+        body: DD,
+        middleScreenPopupClassName: mD()("PremiumCurrencyPurchasePopup TeamRacePopup", {
+          TeamRacePopupWide: ED
         }),
         unlockPointerKey: "teamRace"
       })
     }
 
-    function rx(mm, xm) {
-      null !== mm.result ? ((0, kx.f)("result", mm.raceId, xm), dx(mm, mm.result, !0)) : (0, kx.e)("intro", mm.raceId, xm) ? sx(mm) : ((0, kx.f)("intro", mm.raceId, xm), Tx((xm => (0, Am.jsx)(fx, {
-        race: mm,
-        close: xm
+    function tE(DD, ED) {
+      null !== DD.result ? ((0, AE.e)("result", DD.raceId, ED), KE(DD, DD.result, !0)) : (0, AE.c)("intro", DD.raceId, ED) ? HE(DD) : ((0, AE.e)("intro", DD.raceId, ED), GE((ED => (0, wD.jsx)(rE, {
+        race: DD,
+        close: ED
       }))))
     }
 
-    function dx(mm, xm) {
-      let Qm = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-      Tx((am => (0, Am.jsx)(Ix, {
-        race: mm,
-        result: xm,
-        close: am,
-        sting: Qm
+    function KE(DD, ED) {
+      let aD = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+      GE((cD => (0, wD.jsx)(XE, {
+        race: DD,
+        result: ED,
+        close: cD,
+        sting: aD
       })))
     }
 
-    function sx(mm) {
-      Tx((xm => (0, Am.jsx)(Nx, {
-        opened: mm,
-        close: xm
+    function HE(DD) {
+      GE((ED => (0, wD.jsx)(JE, {
+        opened: DD,
+        close: ED
       })))
     }
 
-    function Gx(mm) {
+    function QE(DD) {
       let {
-        opened: xm
-      } = mm;
-      const Qm = (0, ox.c)(!0, !0),
-        am = "loaded" === Qm.status && Qm.race.raceId === xm.raceId;
-      return (0, Am.jsx)(Zx, {
-        race: am ? Qm.race : xm,
-        lists: am ? "loaded" : "loading" === Qm.status ? "loading" : "error"
+        opened: ED
+      } = DD;
+      const aD = (0, PE.b)(!0, !0),
+        cD = "loaded" === aD.status && aD.race.raceId === ED.raceId;
+      return (0, wD.jsx)(ME, {
+        race: cD ? aD.race : ED,
+        lists: cD ? "loaded" : "loading" === aD.status ? "loading" : "error"
       })
     }
 
-    function fx(mm) {
+    function rE(DD) {
       let {
-        race: xm,
-        close: Qm
-      } = mm;
+        race: ED,
+        close: aD
+      } = DD;
       const {
-        t: am,
-        selectedLanguage: Om
-      } = (0, nm.A)(), gm = xm.own.team, Ym = Em(am, gm), [cm, Km] = Dx(xm, gm);
-      if (Sx(!0), null !== cm) return cm;
-      const ym = mm => (0, nm.f)(Om.code, "teamRace:dates", mm, {
+        t: cD,
+        selectedLanguage: kD
+      } = (0, TD.H)(), vD = ED.own.team, nD = oD(cD, vD), [sD, ID] = jE(ED, vD);
+      if (NE(!0), null !== sD) return sD;
+      const uD = DD => (0, TD.d)(kD.code, "teamRace:dates", DD, {
         day: "numeric",
         month: "short"
       });
-      return (0, Am.jsxs)("div", {
+      return (0, wD.jsxs)("div", {
         className: "PremiumCurrencyPurchase TeamRace",
-        children: [(0, Am.jsxs)(Dm.c, {
-          children: [(0, Am.jsx)("div", {
+        children: [(0, wD.jsxs)(jD.e, {
+          children: [(0, wD.jsx)("div", {
             className: "TeamRaceKicker",
-            children: am("teamRace:dates", {
-              from: ym(xm.startsAtMs),
-              to: ym(xm.endsAtMs)
+            children: cD("teamRace:dates", {
+              from: uD(ED.startsAtMs),
+              to: uD(ED.endsAtMs)
             })
-          }), (0, Am.jsxs)("div", {
-            className: Xm()("TeamRaceReveal", Bm(gm)),
-            children: [(0, Am.jsxs)("div", {
+          }), (0, wD.jsxs)("div", {
+            className: mD()("TeamRaceReveal", LD(vD)),
+            children: [(0, wD.jsxs)("div", {
               className: "TeamRaceRevealEmblem",
-              children: [(0, Am.jsx)(Qx, {}), (0, Am.jsx)(Im.c, {
-                team: gm,
+              children: [(0, wD.jsx)(EE, {}), (0, wD.jsx)(XD.c, {
+                team: vD,
                 large: !0
               })]
-            }), (0, Am.jsx)("div", {
+            }), (0, wD.jsx)("div", {
               className: "TeamRaceRevealTitle TeamRaceOwnTeam",
-              children: am("teamRace:yourTeam", {
-                team: Ym
+              children: cD("teamRace:yourTeam", {
+                team: nD
               })
             })]
           })]
-        }), (0, Am.jsx)(Mm, {
-          race: xm
-        }), (0, Am.jsx)("div", {
+        }), (0, wD.jsx)(zD, {
+          race: ED
+        }), (0, wD.jsx)("div", {
           className: "TeamRaceLine TeamRaceMostWins SmallTextBold",
-          children: (0, Am.jsx)(gx, {
+          children: (0, wD.jsx)(TE, {
             labelKey: "teamRace:mostWins"
           })
-        }), (0, Am.jsx)("div", {
+        }), (0, wD.jsx)("div", {
           className: "TeamRaceLine",
-          children: am("teamRace:howItScores", {
-            team: Ym
+          children: cD("teamRace:howItScores", {
+            team: nD
           })
-        }), (0, Am.jsx)(vx, {
-          race: xm,
-          team: gm,
-          openPrize: Km
-        }), (0, Am.jsx)("div", {
+        }), (0, wD.jsx)(nE, {
+          race: ED,
+          team: vD,
+          openPrize: ID
+        }), (0, wD.jsx)("div", {
           className: "TeamRaceActions",
-          children: (0, Am.jsx)(Vm.l, {
+          children: (0, wD.jsx)(FD.m, {
             className: "TeamRaceAction",
             onClick: () => {
-              Qm(), sx(xm)
+              aD(), HE(ED)
             },
-            children: am("teamRace:letsGo")
+            children: cD("teamRace:letsGo")
           })
         })]
       })
     }
 
-    function hx(mm) {
+    function qE(DD) {
       let {
-        race: xm,
-        close: Qm,
-        from: am
-      } = mm;
+        race: ED,
+        close: aD,
+        from: cD
+      } = DD;
       const {
-        t: Xm
-      } = (0, nm.A)();
-      return (0, Am.jsxs)(Vm._, {
+        t: mD
+      } = (0, TD.H)();
+      return (0, wD.jsxs)(FD.Y, {
         className: "TeamRaceLeaderboardLink",
         analyticsClick: {
           id: "team_race.leaderboard",
-          value: am
+          value: cD
         },
         onClick: () => {
-          Qm(),
-            function(mm) {
-              Tx((() => (0, Am.jsx)(Gx, {
-                opened: mm
+          aD(),
+            function(DD) {
+              GE((() => (0, wD.jsx)(QE, {
+                opened: DD
               })), !0)
-            }(xm)
+            }(ED)
         },
-        children: [(0, Am.jsx)(Fm.d, {
+        children: [(0, wD.jsx)(SD.e, {
           name: "ranking-star"
-        }), " ", Xm("teamRace:leaderboard")]
+        }), " ", mD("teamRace:leaderboard")]
       })
     }
 
-    function Ux(mm) {
+    function BE(DD) {
       let {
-        race: xm,
-        close: Qm
-      } = mm;
+        race: ED,
+        close: aD
+      } = DD;
       const {
-        t: am
-      } = (0, nm.A)(), {
-        team: Om,
-        superGems: gm,
-        place: Ym
-      } = xm.own, cm = Em(am, Om);
-      return (0, Am.jsxs)("div", {
-        className: Xm()("TeamRaceYou SmallTextBold", Bm(Om)),
-        children: [(0, Am.jsxs)("span", {
+        t: cD
+      } = (0, TD.H)(), {
+        team: kD,
+        superGems: vD,
+        place: nD
+      } = ED.own, sD = oD(cD, kD);
+      return (0, wD.jsxs)("div", {
+        className: mD()("TeamRaceYou SmallTextBold", LD(kD)),
+        children: [(0, wD.jsxs)("span", {
           className: "TeamRaceYouScore",
-          children: [(0, Am.jsx)(Im.c, {
-            team: Om
-          }), 0 === gm && am("teamRace:yourTeam", {
-            team: cm
-          }), gm > 0 && (0, Am.jsxs)(Am.Fragment, {
-            children: [(0, Am.jsx)(gx, {
+          children: [(0, wD.jsx)(XD.c, {
+            team: kD
+          }), 0 === vD && cD("teamRace:yourTeam", {
+            team: sD
+          }), vD > 0 && (0, wD.jsxs)(wD.Fragment, {
+            children: [(0, wD.jsx)(TE, {
               labelKey: "teamRace:yourScore",
-              gems: gm
-            }), null !== Ym && (0, Am.jsx)("span", {
+              gems: vD
+            }), null !== nD && (0, wD.jsx)("span", {
               className: "TeamRacePlace",
-              children: am("teamRace:placeOnTeam", {
-                place: Ym.toLocaleString(),
-                team: cm
+              children: cD("teamRace:placeOnTeam", {
+                place: nD.toLocaleString(),
+                team: sD
               })
             })]
           })]
-        }), (0, Am.jsx)(hx, {
-          race: xm,
-          close: Qm,
+        }), (0, wD.jsx)(qE, {
+          race: ED,
+          close: aD,
           from: "panel"
-        }), (0, Am.jsx)(ux, {
-          race: xm
+        }), (0, wD.jsx)(VE, {
+          race: ED
         })]
       })
     }
 
-    function Nx(mm) {
+    function JE(DD) {
       let {
-        opened: xm,
-        close: Qm
-      } = mm;
+        opened: ED,
+        close: aD
+      } = DD;
       const {
-        t: am
-      } = (0, nm.A)(), Xm = function(mm) {
-        const xm = (0, ox.c)(!0);
-        return "loaded" === xm.status && xm.race.raceId === mm.raceId ? xm.race : mm
-      }(xm), [Om, gm] = Dx(Xm, Xm.own.team);
-      return null !== Om ? Om : (0, Am.jsxs)("div", {
+        t: cD
+      } = (0, TD.H)(), mD = function(DD) {
+        const ED = (0, PE.b)(!0);
+        return "loaded" === ED.status && ED.race.raceId === DD.raceId ? ED.race : DD
+      }(ED), [kD, vD] = jE(mD, mD.own.team);
+      return null !== kD ? kD : (0, wD.jsxs)("div", {
         className: "PremiumCurrencyPurchase TeamRace",
-        children: [(0, Am.jsxs)(Dm.c, {
+        children: [(0, wD.jsxs)(jD.e, {
           className: "TeamRaceHead",
-          children: [(0, Am.jsx)("span", {
-            children: am("teamRace:title")
-          }), (0, Am.jsx)(km, {
-            race: Xm
+          children: [(0, wD.jsx)("span", {
+            children: cD("teamRace:title")
+          }), (0, wD.jsx)(AD, {
+            race: mD
           })]
-        }), (0, Am.jsx)(Mm, {
-          race: Xm
-        }), (0, Am.jsx)("div", {
+        }), (0, wD.jsx)(zD, {
+          race: mD
+        }), (0, wD.jsx)("div", {
           className: "TeamRaceLine TeamRaceMostWins SmallTextBold",
-          children: (0, Am.jsx)(gx, {
+          children: (0, wD.jsx)(TE, {
             labelKey: "teamRace:mostWins"
           })
-        }), (0, Am.jsx)(Ux, {
-          race: Xm,
-          close: Qm
-        }), (0, Am.jsx)(vx, {
-          race: Xm,
-          team: Xm.own.team,
-          openPrize: gm
-        }), !Zm(Xm) && (0, Am.jsx)("div", {
+        }), (0, wD.jsx)(BE, {
+          race: mD,
+          close: aD
+        }), (0, wD.jsx)(nE, {
+          race: mD,
+          team: mD.own.team,
+          openPrize: vD
+        }), !MD(mD) && (0, wD.jsx)("div", {
           className: "TeamRaceActions",
-          children: (0, Am.jsx)(Vm.l, {
+          children: (0, wD.jsx)(FD.m, {
             className: "TeamRaceAction",
             analyticsClick: {
               id: "team_race.open_store"
             },
             onClick: () => {
-              Qm(), (0, bm.t)({
+              aD(), (0, CD.s)({
                 mode: "self",
                 source: "teamRace"
               })
             },
-            children: am("teamRace:openStore")
+            children: cD("teamRace:openStore")
           })
-        }), (0, Am.jsx)(Kx, {
-          race: Xm,
-          close: Qm
+        }), (0, wD.jsx)(IE, {
+          race: mD,
+          close: aD
         })]
       })
     }
 
-    function wx(mm) {
+    function RE(DD) {
       let {
-        race: xm,
-        result: Qm,
-        className: am
-      } = mm;
+        race: ED,
+        result: aD,
+        className: cD
+      } = DD;
       const {
-        t: Om
-      } = (0, nm.A)(), {
-        team: gm,
-        superGems: Ym,
-        place: cm
-      } = xm.own, Km = !(Qm.winningTeam === gm ? "top" === Qm.ownPrize || "skin" === Qm.ownPrize : "rest" === Qm.ownPrize) && null !== cm && cm <= xm.prizePlaces, ym = null !== cm && !Km;
-      return (0, Am.jsxs)("span", {
-        className: Xm()("TeamRaceFinalScore", am, Bm(gm)),
-        children: [(0, Am.jsx)(gx, {
+        t: kD
+      } = (0, TD.H)(), {
+        team: vD,
+        superGems: nD,
+        place: sD
+      } = ED.own, ID = !(aD.winningTeam === vD ? "top" === aD.ownPrize || "skin" === aD.ownPrize : "rest" === aD.ownPrize) && null !== sD && sD <= ED.prizePlaces, uD = null !== sD && !ID;
+      return (0, wD.jsxs)("span", {
+        className: mD()("TeamRaceFinalScore", cD, LD(vD)),
+        children: [(0, wD.jsx)(TE, {
           labelKey: "teamRace:yourScore",
-          gems: Ym
-        }), ym && (0, Am.jsx)("span", {
+          gems: nD
+        }), uD && (0, wD.jsx)("span", {
           className: "TeamRacePlace",
-          children: Om("teamRace:placeOnTeam", {
-            place: cm.toLocaleString(),
-            team: Em(Om, gm)
+          children: kD("teamRace:placeOnTeam", {
+            place: sD.toLocaleString(),
+            team: oD(kD, vD)
           })
         })]
       })
     }
 
-    function Ix(mm) {
+    function XE(DD) {
       let {
-        race: xm,
-        result: Qm,
-        close: am,
-        sting: Om
-      } = mm;
+        race: ED,
+        result: aD,
+        close: cD,
+        sting: kD
+      } = DD;
       const {
-        t: gm
-      } = (0, nm.A)(), {
-        winningTeam: cm,
-        ownPrize: bm,
-        restPrizeTo: Pm
-      } = Qm, {
-        team: tm,
-        superGems: Jm
-      } = xm.own, Zm = cm === tm, km = xm.prizes[tm], om = Em(gm, tm), Sm = Xx(null !== bm && void 0 !== bm ? bm : "skin", km), Tm = Ox(gm, km, Sm), rm = null === bm ? null : "boots" === Sm ? km.restPack : km.topPack, dm = Zm && "rest" === bm && !0 === Qm.ownHyperPiece, {
-        userContext: sm
-      } = (0, um.d)(), [Gm, fm] = Dx(xm, tm);
-      return Sx(Om && null !== bm), null !== Gm ? Gm : (0, Am.jsxs)("div", {
-        className: Xm()("PremiumCurrencyPurchase TeamRace", {
-          TeamRaceLost: !Zm
+        t: vD
+      } = (0, TD.H)(), {
+        winningTeam: sD,
+        ownPrize: CD,
+        restPrizeTo: eD
+      } = aD, {
+        team: bD,
+        superGems: WD
+      } = ED.own, MD = sD === bD, AD = ED.prizes[bD], PD = oD(vD, bD), ND = cE(null !== CD && void 0 !== CD ? CD : "skin", AD), GD = mE(vD, AD, ND), tD = null === CD ? null : "boots" === ND ? AD.restPack : AD.topPack, KD = MD && "rest" === CD && !0 === aD.ownHyperPiece, {
+        userContext: HD
+      } = (0, VD.d)(), [QD, rD] = jE(ED, bD);
+      return NE(kD && null !== CD), null !== QD ? QD : (0, wD.jsxs)("div", {
+        className: mD()("PremiumCurrencyPurchase TeamRace", {
+          TeamRaceLost: !MD
         }),
-        children: [(0, Am.jsx)(Dm.c, {
-          children: (0, Am.jsxs)("div", {
-            className: Xm()("TeamRaceOwnTeam TeamRaceResultTitle", Bm(cm)),
-            children: [Zm && (0, Am.jsxs)(Am.Fragment, {
-              children: [(0, Am.jsx)(Fm.d, {
+        children: [(0, wD.jsx)(jD.e, {
+          children: (0, wD.jsxs)("div", {
+            className: mD()("TeamRaceOwnTeam TeamRaceResultTitle", LD(sD)),
+            children: [MD && (0, wD.jsxs)(wD.Fragment, {
+              children: [(0, wD.jsx)(SD.e, {
                 name: "trophy"
-              }), " ", gm("teamRace:won", {
-                team: om
+              }), " ", vD("teamRace:won", {
+                team: PD
               })]
-            }), !Zm && (0, Am.jsxs)(Am.Fragment, {
-              children: [(0, Am.jsx)(Im.c, {
-                team: cm
-              }), " ", gm("teamRace:otherTeamWon", {
-                team: Em(gm, cm)
+            }), !MD && (0, wD.jsxs)(wD.Fragment, {
+              children: [(0, wD.jsx)(XD.c, {
+                team: sD
+              }), " ", vD("teamRace:otherTeamWon", {
+                team: oD(vD, sD)
               })]
             })]
           })
-        }), null !== bm && (0, Am.jsxs)(xx, {
-          prizes: km,
-          piece: Sm,
+        }), null !== CD && (0, wD.jsxs)(DE, {
+          prizes: AD,
+          piece: ND,
           reveal: !0,
-          name: Tm,
+          name: GD,
           onOpen: () => {
-            fm(Sm)
+            rD(ND)
           },
-          children: [(0, Am.jsx)("div", {
+          children: [(0, wD.jsx)("div", {
             className: "TeamRaceHeroLabel SmallTextBold",
-            children: gm("teamRace:youGot")
-          }), (0, Am.jsx)("div", {
+            children: vD("teamRace:youGot")
+          }), (0, wD.jsx)("div", {
             className: "TeamRaceHeroName",
-            children: Tm
-          }), "top" === bm && (0, Am.jsx)(ax, {
-            team: tm
-          }), Jm > 0 && (0, Am.jsx)(wx, {
+            children: GD
+          }), "top" === CD && (0, wD.jsx)(aE, {
+            team: bD
+          }), WD > 0 && (0, wD.jsx)(RE, {
             className: "TeamRaceHeroScore",
-            race: xm,
-            result: Qm
+            race: ED,
+            result: aD
           })]
-        }), dm && (0, Am.jsx)(yx, {
-          prizes: km,
-          openPrize: fm
-        }), (0, Am.jsx)(Mm, {
-          race: xm
-        }), Zm && null === bm && (0, Am.jsx)("div", {
+        }), KD && (0, wD.jsx)(uE, {
+          prizes: AD,
+          openPrize: rD
+        }), (0, wD.jsx)(zD, {
+          race: ED
+        }), MD && null === CD && (0, wD.jsx)("div", {
           className: "TeamRaceLine",
-          children: gm("spentDuringRace" === Pm ? "teamRace:notQualifiedScored" : "teamRace:notQualifiedOpened", {
-            team: om
+          children: vD("spentDuringRace" === eD ? "teamRace:notQualifiedScored" : "teamRace:notQualifiedOpened", {
+            team: PD
           })
-        }), !Zm && (0, Am.jsx)("div", {
+        }), !MD && (0, wD.jsx)("div", {
           className: "TeamRaceLine",
-          children: gm("teamRace:lostThanks", {
-            team: om
+          children: vD("teamRace:lostThanks", {
+            team: PD
           })
-        }), !Zm && null === bm && Jm > 0 && (0, Am.jsx)(wx, {
+        }), !MD && null === CD && WD > 0 && (0, wD.jsx)(RE, {
           className: "TeamRaceLine",
-          race: xm,
-          result: Qm
-        }), !Zm && null === bm && (0, Am.jsx)("div", {
+          race: ED,
+          result: aD
+        }), !MD && null === CD && (0, wD.jsx)("div", {
           className: "TeamRaceLine TeamRaceMuted",
-          children: gm("teamRace:lostNoPrize")
-        }), !Zm && Qm.ownBadge && (0, Am.jsxs)("div", {
+          children: vD("teamRace:lostNoPrize")
+        }), !MD && aD.ownBadge && (0, wD.jsxs)("div", {
           className: "TeamRaceLine TeamRaceLostBadge",
-          children: [(0, Am.jsx)(ax, {
-            team: tm
-          }), gm("teamRace:lostBadge", {
-            team: om,
-            places: xm.topPlaces
+          children: [(0, wD.jsx)(aE, {
+            team: bD
+          }), vD("teamRace:lostBadge", {
+            team: PD,
+            places: ED.topPlaces
           })]
-        }), (0, Am.jsxs)("div", {
+        }), (0, wD.jsxs)("div", {
           className: "TeamRaceActions",
-          children: [(0, Am.jsx)(hx, {
-            race: xm,
-            close: am,
+          children: [(0, wD.jsx)(qE, {
+            race: ED,
+            close: cD,
             from: "result"
-          }), (0, Am.jsx)(Vm.l, {
+          }), (0, wD.jsx)(FD.m, {
             className: "TeamRaceAction",
-            analyticsClick: null !== rm ? {
+            analyticsClick: null !== tD ? {
               id: "team_race.wear_it",
-              value: null !== bm && void 0 !== bm ? bm : void 0
+              value: null !== CD && void 0 !== CD ? CD : void 0
             } : void 0,
             onClick: () => {
-              var mm;
-              (am(), null !== rm) && (! function(mm, xm) {
-                for (const Om of xm) null !== Om && mm.addOwnedCosmeticPack(Om);
-                const Qm = mm.getOwnedCosmeticPacks(),
-                  am = Object.assign({}, ...xm.map((mm => {
-                    var xm, Qm;
-                    return null !== (xm = null === mm ? null : null === (Qm = (0, Ym.j)(mm)) || void 0 === Qm ? void 0 : Qm.cosmetics) && void 0 !== xm ? xm : {}
+              var DD;
+              (cD(), null !== tD) && (! function(DD, ED) {
+                for (const kD of ED) null !== kD && DD.addOwnedCosmeticPack(kD);
+                const aD = DD.getOwnedCosmeticPacks(),
+                  cD = Object.assign({}, ...ED.map((DD => {
+                    var ED, aD;
+                    return null !== (ED = null === DD ? null : null === (aD = (0, nD.m)(DD)) || void 0 === aD ? void 0 : aD.cosmetics) && void 0 !== ED ? ED : {}
                   }))),
-                  Xm = (0, ym.r)(mm, am, Qm);
-                Xm.length > 0 && (0, Km.e)(mm, Xm)
-              }(sm, [rm, dm && null !== (mm = km.hyperPack) && void 0 !== mm ? mm : null]), (0, em.d)("packGranted"))
+                  mD = (0, uD.s)(DD, cD, aD);
+                mD.length > 0 && (0, ID.d)(DD, mD)
+              }(HD, [tD, KD && null !== (DD = AD.hyperPack) && void 0 !== DD ? DD : null]), (0, yD.b)("packGranted"))
             },
-            children: gm(null !== rm ? "teamRace:wearIt" : "general:ok")
+            children: vD(null !== tD ? "teamRace:wearIt" : "general:ok")
           })]
         })]
       })
     }
   },
-  39467: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      soundManager: () => um,
-      soundVolumes: () => Vm
+  39774: (DD, ED, aD) => {
+    aD.r(ED), aD.d(ED, {
+      soundManager: () => VD,
+      soundVolumes: () => FD
     });
-    var am = Qm(14117),
-      Xm = Qm(8598),
-      Om = Qm(14109),
-      nm = Qm(39471),
-      gm = Qm(39491),
-      Ym = Qm(23),
-      cm = Qm(16),
-      Km = Qm(39477),
-      ym = Qm(14123),
-      em = Qm(14127),
-      Fm = Qm(14111),
-      bm = Qm(39485);
-    const Vm = {
+    var cD = aD(14255),
+      mD = aD(8652),
+      kD = aD(14245),
+      TD = aD(39778),
+      vD = aD(39803),
+      nD = aD(28),
+      sD = aD(25),
+      ID = aD(39785),
+      uD = aD(14260),
+      yD = aD(14264),
+      SD = aD(14253),
+      CD = aD(39794);
+    const FD = {
       gunHeadshot: .96,
       bulletShellBounce: .18,
       firstPersonReload: .24,
       thirdPersonReload: .08,
       gunShot: .4
     };
-    class Dm {
-      constructor(mm, xm) {
-        this._howl = void 0, this._volumeMultiplier = void 0, this._unloaded = !1, this._volumeMultiplier = new gm.e, this._volumeMultiplier.setMultiplierType("globalVolume", xm), this._howl = (0, nm.countDecodesAs)(new Xm.Howl({
-          src: [...(0, am.s)(mm).src],
+    class jD {
+      constructor(DD, ED) {
+        this._howl = void 0, this._volumeMultiplier = void 0, this._unloaded = !1, this._volumeMultiplier = new vD.e, this._volumeMultiplier.setMultiplierType("globalVolume", ED), this._howl = (0, TD.countDecodesAs)(new mD.Howl({
+          src: [...(0, cD.s)(DD).src],
           pool: 15
         }), "sound")
       }
-      play(mm) {
-        if (mm > 1) throw new Error("Volume should be <= 1");
-        const xm = cm.e.get("soundOnFromAd") ? mm : 0,
-          Qm = (0, Om.e)(this._howl, Math.min(1, xm * this._volumeMultiplier.getTotalMultipliedVal())),
-          am = {
+      play(DD) {
+        if (DD > 1) throw new Error("Volume should be <= 1");
+        const ED = sD.d.get("soundOnFromAd") ? DD : 0,
+          aD = (0, kD.c)(this._howl, Math.min(1, ED * this._volumeMultiplier.getTotalMultipliedVal())),
+          cD = {
             stop: () => {
-              var mm;
-              return null === (mm = this.liveHowl()) || void 0 === mm || mm.stop(Qm), am
+              var DD;
+              return null === (DD = this.liveHowl()) || void 0 === DD || DD.stop(aD), cD
             },
-            fade: (mm, xm, Xm) => {
-              var Om;
-              return null === (Om = this.liveHowl()) || void 0 === Om || Om.fade(mm, xm, Xm, Qm), am
+            fade: (DD, ED, mD) => {
+              var kD;
+              return null === (kD = this.liveHowl()) || void 0 === kD || kD.fade(DD, ED, mD, aD), cD
             },
-            rate: mm => {
-              var xm;
-              return null === (xm = this.liveHowl()) || void 0 === xm || xm.rate(mm, Qm), am
+            rate: DD => {
+              var ED;
+              return null === (ED = this.liveHowl()) || void 0 === ED || ED.rate(DD, aD), cD
             }
           };
-        return am
+        return cD
       }
       liveHowl() {
         return this._unloaded ? null : this._howl
@@ -1407,69 +1407,69 @@ export const modules = {
         return "loaded" === this._howl.state()
       }
       unloadOnceIdle() {
-        (0, Om.i)(this._howl, (() => {
+        (0, kD.i)(this._howl, (() => {
           this._unloaded = !0
         }))
       }
-      setGlobalVolume(mm) {
-        this._volumeMultiplier.setMultiplierType("globalVolume", mm), this._howl.volume(mm)
+      setGlobalVolume(DD) {
+        this._volumeMultiplier.setMultiplierType("globalVolume", DD), this._howl.volume(DD)
       }
     }
-    const um = new class {
+    const VD = new class {
       constructor() {
-        this.stereoSounds = {}, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, Ym.k.subscribe("appManagerUpdated|soundVolume", (mm => {
-          for (const xm of Object.values(this.stereoSounds)) xm.setGlobalVolume(mm)
+        this.stereoSounds = {}, this.idlePreloads = new Set, this.idlePreloadGeneration = 0, nD.l.subscribe("appManagerUpdated|soundVolume", (DD => {
+          for (const ED of Object.values(this.stereoSounds)) ED.setGlobalVolume(DD)
         }))
       }
-      play(mm, xm) {
-        return this.loadSound(this.stereoSounds, mm).play(xm)
+      play(DD, ED) {
+        return this.loadSound(this.stereoSounds, DD).play(ED)
       }
-      preload(mm) {
-        const xm = (0, am.n)(mm) ? [mm] : (0, am.u)(mm);
-        if (0 === xm.length) throw new Error(`Invalid sound name ${mm} (no sound has it or starts with it)`);
-        for (const Qm of xm) this.loadSound(this.stereoSounds, Qm)
+      preload(DD) {
+        const ED = (0, cD.p)(DD) ? [DD] : (0, cD.u)(DD);
+        if (0 === ED.length) throw new Error(`Invalid sound name ${DD} (no sound has it or starts with it)`);
+        for (const aD of ED) this.loadSound(this.stereoSounds, aD)
       }
-      preloadAtIdle(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : em.f;
-        const Qm = mm.filter((mm => !this.idlePreloads.has(mm)));
-        for (const Xm of Qm) this.idlePreloads.add(Xm);
-        const am = this.idlePreloadGeneration;
-        (0, ym.d)(Qm, {
-          ...xm,
-          bQ: () => am !== this.idlePreloadGeneration,
-          fetchFile: mm => {
-            this.idlePreloads.delete(mm);
+      preloadAtIdle(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : yD.g;
+        const aD = DD.filter((DD => !this.idlePreloads.has(DD)));
+        for (const mD of aD) this.idlePreloads.add(mD);
+        const cD = this.idlePreloadGeneration;
+        (0, uD.d)(aD, {
+          ...ED,
+          ka: () => cD !== this.idlePreloadGeneration,
+          fetchFile: DD => {
+            this.idlePreloads.delete(DD);
             try {
-              return this.preload(mm), Promise.resolve()
-            } catch (xm) {
-              return Promise.reject(xm)
+              return this.preload(DD), Promise.resolve()
+            } catch (ED) {
+              return Promise.reject(ED)
             }
           }
         })
       }
-      loadSound(mm, xm) {
-        const Qm = mm[xm];
-        if (Qm) return Qm;
-        const Xm = this.makeSound(mm, xm);
-        for (const nm of null !== (Om = (0, am.r)(xm)) && void 0 !== Om ? Om : []) {
-          var Om;
-          mm[nm] || this.makeSound(mm, nm)
+      loadSound(DD, ED) {
+        const aD = DD[ED];
+        if (aD) return aD;
+        const mD = this.makeSound(DD, ED);
+        for (const TD of null !== (kD = (0, cD.r)(ED)) && void 0 !== kD ? kD : []) {
+          var kD;
+          DD[TD] || this.makeSound(DD, TD)
         }
-        return Xm
+        return mD
       }
-      makeSound(mm, xm) {
-        (0, Fm.e)(xm);
-        const Qm = new Dm(xm, cm.e.get("soundVolume"));
-        return mm[xm] = Qm, Qm
+      makeSound(DD, ED) {
+        (0, SD.e)(ED);
+        const aD = new jD(ED, sD.d.get("soundVolume"));
+        return DD[ED] = aD, aD
       }
       freeSoundsAfterGame() {
-        (0, bm.d)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
+        (0, CD.c)(), this.idlePreloadGeneration++, this.idlePreloads.clear(), this.freeSounds()
       }
       freeSounds() {
-        for (const [mm, xm] of Object.entries(this.stereoSounds)) !Km.d.has((0, am.h)(mm)) && xm.loaded() && (xm.unloadOnceIdle(), delete this.stereoSounds[mm])
+        for (const [DD, ED] of Object.entries(this.stereoSounds)) !ID.e.has((0, cD.l)(DD)) && ED.loaded() && (ED.unloadOnceIdle(), delete this.stereoSounds[DD])
       }
     }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

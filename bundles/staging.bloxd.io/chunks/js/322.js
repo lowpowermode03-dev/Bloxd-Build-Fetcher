@@ -1,146 +1,146 @@
 export const id = 322;
 export const ids = [322];
 export const modules = {
-  42472: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      getPlayerAchievementsRequest: () => Am,
-      invalidatePlayerAchievements: () => Vm,
-      prefetchPlayerAchievements: () => Zm,
-      usePlayerAchievements: () => km
+  42866: (DD, ED, aD) => {
+    aD.r(ED), aD.d(ED, {
+      getPlayerAchievementsRequest: () => wD,
+      invalidatePlayerAchievements: () => FD,
+      prefetchPlayerAchievements: () => MD,
+      usePlayerAchievements: () => AD
     });
-    var am = Qm(54),
-      Xm = Qm(2229),
-      Om = Qm.n(Xm),
-      nm = Qm(433),
-      gm = Qm(447),
-      Ym = Qm(2469),
-      cm = Qm(1994),
-      Km = Qm(2244),
-      ym = Qm(2238),
-      em = Qm(1394);
-    const Fm = new(Om())({
+    var cD = aD(70),
+      mD = aD(2295),
+      kD = aD.n(mD),
+      TD = aD(412),
+      vD = aD(433),
+      nD = aD(2536),
+      sD = aD(2062),
+      ID = aD(2315),
+      uD = aD(2308),
+      yD = aD(1454);
+    const SD = new(kD())({
         ttl: 6e4,
         max: 100
       }),
-      bm = new Set;
+      CD = new Set;
 
-    function Vm() {
-      Fm.clear();
-      for (const mm of bm) mm()
+    function FD() {
+      SD.clear();
+      for (const DD of CD) DD()
     }
 
-    function Dm(mm) {
-      var xm, Qm, am;
-      return `${null!==(xm=mm.playerUrlId)&&void 0!==xm?xm:""}|${null!==(Qm=mm.playerLowerCaseName)&&void 0!==Qm?Qm:""}|${null!==(am=mm.achScope)&&void 0!==am?am:""}|${!0===mm.achAll}`
+    function jD(DD) {
+      var ED, aD, cD;
+      return `${null!==(ED=DD.playerUrlId)&&void 0!==ED?ED:""}|${null!==(aD=DD.playerLowerCaseName)&&void 0!==aD?aD:""}|${null!==(cD=DD.achScope)&&void 0!==cD?cD:""}|${!0===DD.achAll}`
     }
-    const um = new Set([420, 435]),
-      Pm = new WeakSet;
-    const tm = 1500;
+    const VD = new Set([420, 435]),
+      eD = new WeakSet;
+    const bD = 1500;
 
-    function Jm(mm, xm) {
-      const Qm = Dm(xm),
-        am = Fm.get(Qm);
-      if ((null === am || void 0 === am ? void 0 : am.userContext) === mm) return am.response;
-      const Xm = async function(mm, xm) {
+    function WD(DD, ED) {
+      const aD = jD(ED),
+        cD = SD.get(aD);
+      if ((null === cD || void 0 === cD ? void 0 : cD.userContext) === DD) return cD.response;
+      const mD = async function(DD, ED) {
         try {
-          return await mm()
-        } catch (am) {
-          var Qm;
-          if (!(am instanceof nm.d) || 429 !== am.httpCode) throw am;
-          if (await (0, gm.J)((0, Km.i)(Math.max(tm, null !== (Qm = am.retryAfterMs) && void 0 !== Qm ? Qm : 0))), !xm()) throw Pm.add(am), am;
-          return mm()
+          return await DD()
+        } catch (cD) {
+          var aD;
+          if (!(cD instanceof TD.e) || 429 !== cD.httpCode) throw cD;
+          if (await (0, vD.S)((0, ID.j)(Math.max(bD, null !== (aD = cD.retryAfterMs) && void 0 !== aD ? aD : 0))), !ED()) throw eD.add(cD), cD;
+          return DD()
         }
-      }((() => cm.b.makeSocialApiRequest("/social/get-player-achievements", mm, xm)), (() => {
-        var mm;
-        return (null === (mm = Fm.get(Qm)) || void 0 === mm ? void 0 : mm.response) === Xm
-      })).then((mm => function(mm) {
-        var xm, Qm;
-        return null === mm.achView ? mm : {
-          ...mm,
-          achReleasedScopes: null !== (xm = mm.achReleasedScopes) && void 0 !== xm ? xm : [],
-          achOwnAll: null !== (Qm = mm.achOwnAll) && void 0 !== Qm ? Qm : null
+      }((() => sD.b.makeSocialApiRequest("/social/get-player-achievements", DD, ED)), (() => {
+        var DD;
+        return (null === (DD = SD.get(aD)) || void 0 === DD ? void 0 : DD.response) === mD
+      })).then((DD => function(DD) {
+        var ED, aD;
+        return null === DD.achView ? DD : {
+          ...DD,
+          achReleasedScopes: null !== (ED = DD.achReleasedScopes) && void 0 !== ED ? ED : [],
+          achOwnAll: null !== (aD = DD.achOwnAll) && void 0 !== aD ? aD : null
         }
-      }(mm)));
-      return Fm.set(Qm, {
-        userContext: mm,
-        response: Xm
-      }), Xm.catch((mm => {
-        var xm;
-        ! function(mm) {
-          mm instanceof nm.d && um.has(mm.httpCode) || mm instanceof Error && Pm.has(mm) || (0, Ym.reportClientError)("uncaught", mm, `achievements_${(0,ym.f)(mm)}`)
-        }(mm), (null === (xm = Fm.get(Qm)) || void 0 === xm ? void 0 : xm.response) === Xm && Fm.delete(Qm)
-      })), Xm
+      }(DD)));
+      return SD.set(aD, {
+        userContext: DD,
+        response: mD
+      }), mD.catch((DD => {
+        var ED;
+        ! function(DD) {
+          DD instanceof TD.e && VD.has(DD.httpCode) || DD instanceof Error && eD.has(DD) || (0, nD.reportClientError)("uncaught", DD, `achievements_${(0,uD.e)(DD)}`)
+        }(DD), (null === (ED = SD.get(aD)) || void 0 === ED ? void 0 : ED.response) === mD && SD.delete(aD)
+      })), mD
     }
 
-    function Am(mm) {
-      return mm.urlId ? {
-        playerUrlId: mm.urlId
+    function wD(DD) {
+      return DD.urlId ? {
+        playerUrlId: DD.urlId
       } : {
-        playerLowerCaseName: mm.name.toLowerCase()
+        playerLowerCaseName: DD.name.toLowerCase()
       }
     }
 
-    function Zm(mm, xm) {
-      Jm(mm, Am(xm))
+    function MD(DD, ED) {
+      WD(DD, wD(ED))
     }
 
-    function km(mm) {
+    function AD(DD) {
       const {
-        userContext: xm,
-        isUserContextUpdating: Qm
-      } = (0, em.d)(), Xm = null === mm || void 0 === mm ? void 0 : mm.playerUrlId, Om = null === mm || void 0 === mm ? void 0 : mm.playerLowerCaseName, nm = null === mm || void 0 === mm ? void 0 : mm.achScope, gm = null === mm || void 0 === mm ? void 0 : mm.achAll, Ym = mm && Dm(mm), [cm, Km] = (0, am.useState)({
+        userContext: ED,
+        isUserContextUpdating: aD
+      } = (0, yD.d)(), mD = null === DD || void 0 === DD ? void 0 : DD.playerUrlId, kD = null === DD || void 0 === DD ? void 0 : DD.playerLowerCaseName, TD = null === DD || void 0 === DD ? void 0 : DD.achScope, vD = null === DD || void 0 === DD ? void 0 : DD.achAll, nD = DD && jD(DD), [sD, ID] = (0, cD.useState)({
         key: null,
         userContext: null,
         state: {
           status: "loading"
         }
-      }), [ym, Fm] = (0, am.useState)(0);
-      return (0, am.useEffect)((() => {
-        const mm = () => {
-          Fm((mm => mm + 1))
+      }), [uD, SD] = (0, cD.useState)(0);
+      return (0, cD.useEffect)((() => {
+        const DD = () => {
+          SD((DD => DD + 1))
         };
-        return bm.add(mm), () => {
-          bm.delete(mm)
+        return CD.add(DD), () => {
+          CD.delete(DD)
         }
-      }), []), (0, am.useEffect)((() => {
-        if (null === Ym || Qm) return;
-        let mm = !0;
-        return Km((mm => mm.key === Ym && mm.userContext === xm && "loaded" === mm.state.status ? mm : {
-          key: Ym,
-          userContext: xm,
+      }), []), (0, cD.useEffect)((() => {
+        if (null === nD || aD) return;
+        let DD = !0;
+        return ID((DD => DD.key === nD && DD.userContext === ED && "loaded" === DD.state.status ? DD : {
+          key: nD,
+          userContext: ED,
           state: {
             status: "loading"
           }
-        })), Jm(xm, {
-          playerUrlId: Xm,
-          playerLowerCaseName: Om,
-          achScope: nm,
-          achAll: gm
-        }).then((Qm => {
-          mm && Km({
-            key: Ym,
-            userContext: xm,
+        })), WD(ED, {
+          playerUrlId: mD,
+          playerLowerCaseName: kD,
+          achScope: TD,
+          achAll: vD
+        }).then((aD => {
+          DD && ID({
+            key: nD,
+            userContext: ED,
             state: {
               status: "loaded",
-              response: Qm
+              response: aD
             }
           })
-        })).catch((Qm => {
-          console.error("Failed to load player achievements", Qm), mm && Km({
-            key: Ym,
-            userContext: xm,
+        })).catch((aD => {
+          console.error("Failed to load player achievements", aD), DD && ID({
+            key: nD,
+            userContext: ED,
             state: {
               status: "failed"
             }
           })
         })), () => {
-          mm = !1
+          DD = !1
         }
-      }), [Ym, Qm, xm, ym]), cm.key === Ym ? cm.state : {
+      }), [nD, aD, ED, uD]), sD.key === nD ? sD.state : {
         status: "loading"
       }
     }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

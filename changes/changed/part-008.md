@@ -1,6845 +1,4061 @@
-# Changed — Bundle Modifications Report (Part 008 / 182)
+# Changed — Bundle Modifications Report (Part 008 / 142)
 
-- **Updated at**: `2026-12-31T01:33 JST`
-- **Part**: `8 / 182` (**304** changed item(s) on this page)
+- **Updated at**: `2026-12-31T04:02 JST`
+- **Part**: `8 / 142` (**425** changed item(s) on this page)
 - **Navigation**: [Index (`changes/changed.md`)](../changed.md) · [← Part 007](part-007.md) · [Part 009 →](part-009.md)
 
-## `bloxd.io` · `bundles/bloxd.io/chunks/js/129.js` (sc9uua.5741bbec → f61kqq.249dffbe · continued)
-
-- **File**: `bundles/bloxd.io/chunks/js/129.js` (146 changed item(s) total)
-- **GitHub File Diff**: [View file diff on GitHub](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15)
-
-#### 46. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L629-L664` → after: `L1195-L1225`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1195) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1195-L1225)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1195-L1225) · [Before (L629-L664)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L629-L664)
-
-```diff
--       const Hm = mm.weeklyLeft < mm.minQuestionPoints ? 0 : mm.weeklyLeft;
--       return Math.round(Hm + mm.bonusUsage)
--     }
-- 
--     function nm(mm) {
--       return `Usage left: ${Cm(mm)}`
--     }
-- 
--     function om(mm, Hm) {
--       return mm <= Hm ? null : `Limit resets in ${(0,Dm.c)(Math.ceil((mm-Hm)/6e4))}`
--     }
-- 
--     function zm(mm) {
--       const Hm = Math.max(1, Math.ceil(mm / xm.g));
--       return 1 === Hm ? "1 day" : `${Hm} days`
--     }
-- ... (20 more removed lines; see GitHub link above)
-+       let {
-+         product: xm,
-+         action: Qm
-+       } = mm;
-+       const {
-+         t: am
-+       } = (0, Om.A)(), Xm = function(mm) {
-+         return "approved" === mm.status ? null !== mm.draft ? null : (0, nm.p)(mm) ? "creatorMonetise:statusLine_changeRejected" : "creatorMonetise:statusLine_approved" : (0, nm.B)(mm) ? "creatorMonetise:statusLine_disabledByDeveloper" : "rejected" === mm.status ? "creatorMonetis … [truncated]
-+       }(xm), em = (0, nm.B)(xm);
-+       return (0, cm.jsxs)("div", {
-+         className: "CreatorProductStatusLine",
-+         children: [(0, cm.jsx)(Km, {
-+           product: xm,
-+           inReviewQueue: !1
-+         }), null !== Xm && (0, cm.jsxs)("span", {
-+           className: "CreatorProductStatusLineText",
-+ ... (15 more added lines; see GitHub link above)
-```
-
-#### 47. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L667` → after: `L1228`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1228) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1228)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1228) · [Before (L667)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L667)
-
-```diff
--   55569: (mm, Hm, Um) => {
-+   10370: (mm, xm, Qm) => {
-```
-
-#### 48. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L669-L681` → after: `L1230`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1230) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1230)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1230) · [Before (L669-L681)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L669-L681)
-
-```diff
--       A: () => Lm,
--       D: () => Pm,
--       d: () => bm,
--       f: () => am,
--       h: () => Bm,
--       j: () => hm,
--       m: () => sm,
--       o: () => lm,
--       s: () => Nm,
--       t: () => Im,
--       u: () => Fm,
--       w: () => pm,
--       x: () => Rm
-+       e: () => Ym
-```
-
-#### 49. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L683-L797` → after: `L1232-L1237`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1232) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1232-L1237)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1232-L1237) · [Before (L683-L797)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L683-L797)
-
-```diff
--     var dm = Um(55469),
--       xm = Um.n(dm);
--     const Am = 10,
--       Dm = 7;
-- 
--     function Bm(mm, Hm) {
--       return xm().isCallExpression(mm) && xm().isPropertyAccessExpression(mm.expression) && "api" === mm.expression.expression.getText(Hm)
--     }
-- 
--     function Pm(mm) {
--       return (null !== mm && void 0 !== mm && mm.isUnion() ? mm.types : mm ? [mm] : []).filter((mm => mm.isStringLiteral())).map((mm => mm.value))
--     }
-- 
--     function Lm(mm, Hm) {
--       var Um;
--       const dm = mm.getPropertiesOfType(mm.getNonNullableType(Hm)),
-- ... (99 more removed lines; see GitHub link above)
-+     Qm(10323);
-+     var am = Qm(1469),
-+       Xm = Qm(2317),
-+       Om = Qm(10316),
-+       nm = Qm(1375);
-+     const gm = "help@bloxd.io";
-```
-
-#### 50. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L800-L803` → after: `L1240-L1241`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1240) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1240-L1241)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1240-L1241) · [Before (L800-L803)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L800-L803)
-
-```diff
--       let Hm = mm;
--       for (; xm().isParenthesizedExpression(Hm.parent) || xm().isArrayLiteralExpression(Hm.parent) || xm().isSpreadElement(Hm.parent) || xm().isSpreadAssignment(Hm.parent) || xm().isShorthandPropertyAssignment(Hm.parent) || xm().isPropertyAssignment(Hm.parent) && Hm.parent.initia … [truncated]
--       const {
--         parent: Um
-+       let {
-+         translationKey: xm
-```
+## `bloxd.io` · `bundles/bloxd.io/chunks/js/113.js` (f61kqq.249dffbe → 1snwdh.321deb68 · continued)
 
-#### 51. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L805-L832` → after: `L1243-L1255`)
+- **File**: `bundles/bloxd.io/chunks/js/113.js` (2093 changed item(s) total)
+- **GitHub File Diff**: [View file diff on GitHub](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787)
 
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1243) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1243-L1255)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1243-L1255) · [Before (L805-L832)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L805-L832)
-
-```diff
--       return Im(Um) === Hm || (xm().isForOfStatement(Um) || xm().isForInStatement(Um)) && Um.initializer === Hm
--     }
-- 
--     function sm(mm, Hm, Um, dm) {
--       var Am, Dm;
--       if (!Hm || "ItemAttributes" !== (null === (Am = dm.getNonNullableType(Hm).aliasSymbol) || void 0 === Am ? void 0 : Am.name)) return !1;
--       if (lm(mm, Um)) return !0;
--       const Bm = xm().isIdentifier(mm) ? dm.getSymbolAtLocation(mm) : void 0,
--         Pm = 1 === (null === Bm || void 0 === Bm || null === (Dm = Bm.declarations) || void 0 === Dm ? void 0 : Dm.length) ? Bm.declarations[0] : void 0;
--       if (!Pm || !xm().isVariableDeclaration(Pm) || !lm(Pm.initializer, Um)) return !1;
--       const Lm = mm => xm().isIdentifier(mm) && Nm(mm) && dm.getSymbolAtLocation(mm) === Bm || !0 === xm().forEachChild(mm, Lm);
--       return 0 !== (Pm.parent.flags & xm().NodeFlags.Const) || !Lm(Um)
--     }
-- 
--     function pm(mm, Hm) {
--       const Um = new Set,
-- ... (12 more removed lines; see GitHub link above)
-+       const {
-+         t: Qm
-+       } = (0, am.A)(), Ym = (0, Om.p)(), [cm, Km] = (0, Xm.d)(Qm, xm, "email");
-+       return (0, nm.jsxs)(nm.Fragment, {
-+         children: [cm, Ym && (0, nm.jsx)("span", {
-+           className: "StudioMonetiseLink StudioMonetiseLinkOff",
-+           children: gm
-+         }), !Ym && (0, nm.jsx)("a", {
-+           className: "StudioMonetiseLink",
-+           href: `mailto:${gm}`,
-+           children: gm
-+         }), Km]
-+       })
-```
-
-#### 52. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L835` → after: `L1258`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1258) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1258)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1258) · [Before (L835)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L835)
-
-```diff
--   55548: (mm, Hm, Um) => {
-+   10612: (mm, xm, Qm) => {
-```
-
-#### 53. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L850-L859` → after: `L1261`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1261) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1261)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1261) · [Before (L850-L859)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L850-L859)
-
-```diff
--       g: () => Pm,
--       h: () => gm,
--       i: () => bm,
--       m: () => Zm,
--       q: () => rm,
--       u: () => qm,
--       v: () => Sm,
--       w: () => zm,
--       y: () => cm,
--       z: () => Tm
-+       g: () => em
-```
-
-#### 54. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L861-L954` → after: `L1263-L1268`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1263) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1263-L1268)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1263-L1268) · [Before (L861-L954)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L861-L954)
-
-```diff
--     var dm = Um(55469),
--       xm = Um.n(dm),
--       Am = Um(55552),
--       Dm = Um(55560),
--       Bm = Um(55569);
-- 
--     function Pm(mm, Hm) {
--       const Um = [],
--         dm = Am => {
--           xm().isCallExpression(Am) && Am.expression.getText(mm) === Hm && Um.push(Am), xm().forEachChild(Am, dm)
--         };
--       return dm(mm), Um
--     }
-- 
--     function Lm(mm, Hm, Um) {
--       const dm = xm().isStringLiteral(mm) ? mm.getText(Um)[0] : "";
-- ... (78 more removed lines; see GitHub link above)
-+     var am = Qm(54),
-+       Xm = Qm(10392),
-+       Om = Qm(1394),
-+       nm = Qm(10378);
-+     const gm = 3e4,
-+       Ym = 3e5;
-```
-
-#### 55. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L957-L1004` → after: `L1271-L1273`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1271) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1271-L1273)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1271-L1273) · [Before (L957-L1004)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L957-L1004)
-
-```diff
--       return mm.elements.length > 0 && mm.elements.every(Im)
--     }
-- 
--     function Im(mm) {
--       if (xm().isStringLiteralLike(mm)) return !0;
--       if (!xm().isObjectLiteralExpression(mm)) return !1;
--       const Hm = mm.properties.map(Dm.o);
--       return (Hm.includes("str") || Hm.includes("icon")) && Hm.every((mm => "str" === mm || "icon" === mm || "style" === mm))
--     }
-- 
--     function Nm(mm, Hm, Um) {
--       const dm = (0, Dm.n)(mm).file,
--         Am = Pm(dm, Hm).flatMap((mm => mm.arguments.flatMap((Hm => xm().isArrayLiteralExpression(Hm) && Rm(mm, Hm) && (0, Bm.u)(Hm.getText(dm)) === Um ? [Hm] : []))));
--       return Am.every(lm) ? (0, Dm.e)(mm, Am.map((mm => ({
--         from: mm.getStart(dm),
--         to: mm.getEnd(),
-- ... (32 more removed lines; see GitHub link above)
-+       const xm = [];
-+       for (let Qm = 0; Qm < mm.length; Qm += Xm.d) xm.push(mm.slice(Qm, Qm + Xm.d));
-+       return xm
-```
-
-#### 56. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L1006-L1022` → after: `L1275-L1280`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1275) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1275-L1280)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1275-L1280) · [Before (L1006-L1022)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L1006-L1022)
-
-```diff
-- 
--     function Xm(mm, Hm, Um) {
--       if (!cm(Hm, Um)) return mm;
--       const dm = (0, Dm.n)(mm).file,
--         Am = [];
--       for (const Dm of Pm(dm, Hm))
--         for (const Hm of Dm.arguments) {
--           if (!Rm(Dm, Hm)) continue;
--           if (!xm().isObjectLiteralExpression(Hm)) {
--             if (qm(Hm, Um)) return mm;
--             continue
--           }
--           const Bm = Qm(Hm, Um, dm);
--           if (!Bm) return mm;
--           Am.push(...Bm)
--         }
-- ... (1 more removed lines; see GitHub link above)
-+     const Km = new WeakMap;
-+     async function ym(mm, xm, Qm) {
-+       var am, Xm;
-+       const Om = Km.get(mm),
-+         nm = await (null === Om || void 0 === Om || null === (am = Om.get(xm)) || void 0 === am ? void 0 : am.answer);
-+       (null === nm || void 0 === nm || null === (Xm = nm.get(xm)) || void 0 === Xm ? void 0 : Xm.sold) !== Qm && (null === Om || void 0 === Om || Om.delete(xm))
-```
-
-#### 57. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L1026-L1031` → after: `L1284-L1296`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1284) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1284-L1296)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1284-L1296) · [Before (L1026-L1031)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L1026-L1031)
-
-```diff
--       return sm.flatMap((Hm => Pm(mm, Hm).flatMap((mm => mm.arguments.flatMap((Hm => {
--         if (!Rm(mm, Hm)) return [];
--         const Um = xm().isObjectLiteralExpression(Hm) ? Hm.properties.filter(xm().isPropertyAssignment) : [];
--         return [{
--           value: Hm,
--           texts: Um.filter((mm => {
-+       const {
-+         userContext: xm
-+       } = (0, Om.d)(), [Qm, Xm] = (0, am.useState)(new Map), [ym, em] = (0, am.useState)(new Map), Fm = mm.map((mm => {
-+         let {
-+           schematicId: xm
-+         } = mm;
-+         return xm
-+       })).join(",");
-+       return (0, am.useEffect)((() => {
-+         if ("" === Fm) return;
-+         const mm = Fm.split(",");
-+         let Qm = !1;
-+         for (const gm of function(mm, xm) {
-```
-
-#### 58. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L1033` → after: `L1298-L1338`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1298) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1298-L1338)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1298-L1338) · [Before (L1033)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L1033)
-
-```diff
--             return ["content", "subtitle"].includes(null !== (Hm = (0, Dm.o)(mm)) && void 0 !== Hm ? Hm : "")
-+             const am = Date.now(),
-+               Xm = null !== (Qm = Km.get(mm)) && void 0 !== Qm ? Qm : new Map;
-+             Km.set(mm, Xm);
-+             const Om = async xm => {
-+               const Qm = new Map;
-+               try {
-+                 for (const am of await (0, nm.n)(mm, xm)) Qm.set(am.schematicId, am)
-+               } catch (am) {
-+                 console.error("Failed to load games' sales counts", am)
-+               }
-+               for (const mm of xm) Qm.has(mm) || Xm.delete(mm);
-+               return Qm
-+             }, gm = xm.filter((mm => {
-+               var xm, Qm;
-+               return am - (null !== (xm = null === (Qm = Xm.get(mm)) || void 0 === Qm ? void 0 : Qm.readAt) && void 0 !== xm ? xm : -1 / 0) >= Ym
-+             }));
-+ ... (25 more added lines; see GitHub link above)
-```
-
-#### 59. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L1079-L1133` → after: `L1341-L1344`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1341) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1341-L1344)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1341-L1344) · [Before (L1079-L1133)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L1079-L1133)
-
-```diff
--       for (const xm of Pm(dm, Hm)) xm.arguments.forEach(Lm);
--       const Fm = [...Am],
--         hm = Fm.every((mm => lm(mm) && function(mm, Hm, Um) {
--           const dm = mm.parent;
--           if (!xm().isArrayLiteralExpression(dm) || 1 !== dm.elements.length) return !1;
--           let Am = dm;
--           if (xm().isPropertyAssignment(dm.parent)) {
--             if ("content" !== (0, Dm.o)(dm.parent)) return !1;
--             Am = dm.parent.parent
--           }
--           const Bm = Am.parent;
--           return !(!xm().isCallExpression(Bm) || Bm.expression.getText(Hm) !== Um) && (Am === dm ? !sm.includes(Um) : Rm(Bm, Am))
--         }(mm, dm, Hm)));
--       return hm ? (0, Dm.e)(mm, Fm.map((mm => ({
--         from: mm.parent.getStart(dm),
--         to: mm.parent.getEnd(),
-- ... (39 more removed lines; see GitHub link above)
-+         am();
-+         const Om = setInterval(am, gm);
-+         return () => {
-+           Qm = !0, clearInterval(Om)
-```
-
-#### 60. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L1135-L1170` → after: `L1346-L1350`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1346) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1346-L1350)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1346-L1350) · [Before (L1135-L1170)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L1135-L1170)
-
-```diff
--       }
--       const Bm = Dm;
--       if (!Am || !Bm) return;
--       const Pm = Bm.initializer;
--       if (!(xm().isVariableDeclarationList(Bm.parent) && 0 !== (Bm.parent.flags & xm().NodeFlags.Const)) || Bm.type || !Pm || !xm().isArrayLiteralExpression(Pm) || 1 !== Pm.elements.length) return;
--       const Lm = Pm.elements[0];
--       if (!xm().isIdentifier(Lm)) return;
--       const Fm = om(Am.statements, Lm.text),
--         hm = "other" === Fm ? void 0 : Fm,
--         bm = null === hm || void 0 === hm ? void 0 : hm.initializer;
--       if (!hm || 0 === (hm.parent.flags & xm().NodeFlags.BlockScoped) || hm.end > Bm.getStart(Hm) || !bm || !xm().isArrayLiteralExpression(bm) || 0 !== bm.elements.length && !lm(bm)) return;
--       let am = !0;
--       const km = Am => {
--         xm().isIdentifier(Am) && !zm(Am) && (Am.text !== mm.text || Am === Bm.name || (mm => {
--           const Am = mm.parent;
--           return xm().isCallExpression(Am) && Am.arguments[dm] === mm && Am.expression.getText(Hm) === Um
-- ... (20 more removed lines; see GitHub link above)
-+       }), [xm, Fm]), mm => {
-+         var xm, am;
-+         return {
-+           counts: null !== (xm = Qm.get(mm)) && void 0 !== xm ? xm : null,
-+           players: null !== (am = ym.get(mm)) && void 0 !== am ? am : null
-```
-
-#### 61. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L1244` → after: `L1355`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1355) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1355)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1355) · [Before (L1244)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L1244)
-
-```diff
--   55598: (mm, Hm, Um) => {
-+   10637: (mm, xm, Qm) => {
-```
-
-#### 62. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L1246-L1247` → after: `L1357`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1357) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1357)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1357) · [Before (L1246-L1247)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L1246-L1247)
-
-```diff
--       b: () => Ym,
--       e: () => mH,
-+       d: () => Vm,
-```
-
-#### 63. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L1249-L1622` → after: `L1359-L1360`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1359) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1359-L1360)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1359-L1360) · [Before (L1249-L1622)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L1249-L1622)
-
-```diff
--       j: () => UH,
--       m: () => dH,
--       o: () => HH,
--       q: () => wm
--     });
--     var dm = Um(793),
--       xm = Um(55469),
--       Am = Um.n(xm),
--       Dm = Um(55552),
--       Bm = Um(55560),
--       Pm = Um(55548),
--       Lm = Um(911);
--     const Fm = "inbuiltLevel",
--       hm = new Set(["magnitude", "strength", "power", "potency"]),
--       bm = /^api\.applyEffect has no setting called "([^"]+)"\. It takes \{[^}]*\binbuiltLevel\?[^}]*\}\.$/;
-- 
-- ... (358 more removed lines; see GitHub link above)
-+       g: () => Km,
-+       i: () => bm,
-```
-
-#### 64. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L1627-L1629` → after: `L1365`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1365) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1365)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1365) · [Before (L1627-L1629)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L1627-L1629)
-
-```diff
--       v: () => Cm,
--       x: () => Om,
--       y: () => nm
-+       w: () => gm
-```
-
-#### 65. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L1631-L1920` → after: `L1367-L1380`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1367) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1367-L1380)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1367-L1380) · [Before (L1631-L1920)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L1631-L1920)
-
-```diff
--     var dm = Um(55456),
--       xm = Um(55469),
--       Am = Um.n(xm),
--       Dm = Um(135),
--       Bm = Um(8532),
--       Pm = Um(55439),
--       Lm = Um(55447),
--       Fm = Um(55441),
--       hm = Um(55552),
--       bm = Um(43397),
--       am = Um(55586),
--       km = Um(55569),
--       Rm = Um(55548);
-- 
--     function lm(mm) {
--       return mm ? "/worldCodeAiCheck.ts" : "/worldCodeAiCheck.js"
-- ... (274 more removed lines; see GitHub link above)
-+     var am = Qm(1805),
-+       Xm = Qm(10401),
-+       Om = Qm(10378);
-+     async function nm(mm, xm, Qm) {
-+       try {
-+         const mm = await Qm();
-+         return "saved" === mm.outcome ? {
-+           product: mm.product,
-+           problemKey: null
-+         } : "deleted" === mm.outcome || "conflict" === mm.outcome && null === mm.product ? {
-+           deleted: xm
-+         } : {
-+           product: "conflict" === mm.outcome ? mm.product : null,
-+           problemKey: (0, Xm.o)(mm, !1).key
-```
-
-#### 66. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L1922-L1926` → after: `L1382-L1385`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1382) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1382-L1385)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1382-L1385) · [Before (L1922-L1926)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L1922-L1926)
-
-```diff
--         const AH = im && Bm.getNonNullableType(im);
--         if (AH && (0, km.j)(AH) && !Bm.isArrayType(AH) && !Bm.isTupleType(AH)) {
--           const mm = (0, km.A)(Bm, im);
--           Pm.add(`${hm} needs settings in { } there${mm?`, like ${mm}`:""}, not ${wm}.`);
--           continue
-+       } catch (am) {
-+         return console.error(`Failed to ${mm} a creator product`, am), {
-+           product: null,
-+           problemKey: "creatorMonetise:saveFailed"
-```
-
-#### 67. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L2172-L17719` → after: `L1389-L1422`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1389) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1389-L1422)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1389-L1422) · [Before (L2172-L17719)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L2172-L17719)
-
-```diff
-- 
--     function pm(mm) {
--       let {
--         keyName: Hm,
--         placeholder: Um,
--         onDone: xm
--       } = mm;
--       const [Am, Dm] = (0, dm.useState)(Hm);
--       return (0, km.jsxs)("form", {
--         className: "WorldCodeAiKeyRename",
--         onSubmit: mm => {
--           mm.preventDefault(), xm(Am)
--         },
--         children: [(0, km.jsx)("input", {
--           className: "WorldCodeAiAddKeyInput",
--           "aria-label": "Name for this key",
-- ... (15532 more removed lines; see GitHub link above)
-+     async function gm(mm, xm, Qm) {
-+       return await nm("turn on or off", xm, (() => (0, Om.E)(mm, {
-+         schematicId: xm.schematicId,
-+         sku: xm.sku,
-+         enabled: Qm,
-+         expectedVersion: xm.version
-+       })))
-+     }
-+     async function Ym(mm, xm) {
-+       return await nm("delete", xm, (() => (0, Om.d)(mm, {
-+         schematicId: xm.schematicId,
-+         sku: xm.sku,
-+         expectedVersion: xm.version,
-+         submittedAt: xm.submittedAt,
-+         reviewedAt: xm.reviewedAt
-+       })))
-+ ... (18 more added lines; see GitHub link above)
-```
-
-#### 68. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L17722-L17737` → after: `L1425-L1447`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1425) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1425-L1447)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1425-L1447) · [Before (L17722-L17737)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L17722-L17737)
-
-```diff
--         required: ["words"]
--       },
--       annotations: Bm,
--       _meta: {
--         isLookup: !0
--       }
--     }, {
--       name: "list_prefabs",
--       title: "Look at ready-made games",
--       description: "Lists the prefabs (ready-made games and features) of one kind of game, with their settings, and the ready-made functions for it",
--       inputSchema: {
--         type: "object",
--         properties: {
--           category: {
--             type: "string",
--             description: "The kind of game, e.g. pvp; left out, every prefab"
-+         confirmText: "general:delete",
-+         cancelText: "general:cancel",
-+         tone: "destructive"
-+       }).getResult()
-+     }
-+     async function ym(mm, xm, Qm, am) {
-+       return await nm(Qm, xm, (() => (0, Om.D)(mm, {
-+         schematicId: xm.schematicId,
-+         sku: xm.sku,
-+         decision: Qm,
-+         reason: am,
-+         expectedVersion: xm.version,
-+         submittedAt: xm.submittedAt
-+       })))
-+     }
-+     async function em(mm) {
-+ ... (7 more added lines; see GitHub link above)
-```
-
-#### 69. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L17740-L17755` → after: `L1450-L1467`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1450) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1450-L1467)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1450-L1467) · [Before (L17740-L17755)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L17740-L17755)
-
-```diff
--         required: []
--       },
--       annotations: Bm,
--       _meta: {
--         isLookup: !0
--       }
--     }, {
--       name: "view_prefab",
--       title: "Look at a ready-made game",
--       description: "Shows one prefab in full: how it plays, every setting with its default, and the functions to replace by name to change it",
--       inputSchema: {
--         type: "object",
--         properties: {
--           name: {
--             type: "string",
--             description: "The prefab's name, e.g. parkour"
-+         maxLength: 500,
-+         multiline: !0,
-+         submitText: "creatorMonetise:reject",
-+         secondaryButtonText: "general:cancel",
-+         tone: "destructive",
-+         disableExitButton: !0
-+       }).getResult();
-+       return "object" === typeof Xm && "submit" === (null === Xm || void 0 === Xm ? void 0 : Xm.type) ? Xm.value.trim() : null
-+     }
-+ 
-+     function Fm(mm, xm) {
-+       var Qm, am;
-+       return {
-+         title: "creatorMonetise:stopTitle",
-+         subtitle: `creatorMonetise:${xm?"stopLineDev":"stopLine"}_${mm.kind}`,
-+         textOpts: {
-+ ... (2 more added lines; see GitHub link above)
-```
-
-#### 70. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L17758-L17762` → after: `L1470-L1472`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1470) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1470-L1472)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1470-L1472) · [Before (L17758-L17762)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L17758-L17762)
-
-```diff
--         required: ["name"]
--       },
--       annotations: Bm,
--       _meta: {
--         isLookup: !0
-+         confirmText: "creatorMonetise:stop",
-+         cancelText: "creatorMonetise:keepSelling",
-+         tone: "destructive"
-```
-
-#### 71. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L17764-L17771` → after: `L1474-L1510`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1474) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1474-L1510)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1474-L1510) · [Before (L17764-L17771)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L17764-L17771)
-
-```diff
--     }, {
--       name: "view_errors",
--       title: "Look at errors",
--       description: "Shows every error their world showed recently, not only the newest few",
--       inputSchema: {
--         type: "object",
--         properties: {},
--         required: []
-+     }
-+     async function bm(mm) {
-+       return !0 === await am.NotificationProvider.showPromptPopup(Fm(mm, !0)).getResult()
-+     }
-+ 
-+     function Vm(mm) {
-+       am.NotificationProvider.showAlertPopup({
-+         title: mm
-+       })
-+     }
-+   },
-+   10401: (mm, xm, Qm) => {
-+     Qm.d(xm, {
-+       c: () => em,
-+       d: () => gm,
-+       g: () => Dm,
-+ ... (21 more added lines; see GitHub link above)
-```
-
-#### 72. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L17773-L17777` → after: `L1512-L1515`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1512) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1512-L1515)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1512-L1515) · [Before (L17773-L17777)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L17773-L17777)
-
-```diff
--       annotations: Bm,
--       _meta: {
--         isLookup: !0
--       }
--     }];
-+       Ym = {
-+         product: "Gold Coin",
-+         membership: "Gold Trophy"
-+       };
-```
-
-#### 73. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L17779-L17781` → after: `L1517-L1520`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1517) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1517-L1520)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1517-L1520) · [Before (L17779-L17781)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L17779-L17781)
-
-```diff
--   function Lm(mm) {
--     return Pm.some((Hm => Hm.name === mm))
--   }
-+     function cm(mm, xm) {
-+       var Qm;
-+       return null !== (Qm = (0, Om.m)(xm)) && void 0 !== Qm ? Qm : Ym[mm]
-+     }
-```
-
-#### 74. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L17783-L17786` → after: `L1522-L1530`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1522) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1522-L1530)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1522-L1530) · [Before (L17783-L17786)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L17783-L17786)
-
-```diff
--   function Fm(mm) {
--     var Hm;
--     return !0 === (null === (Hm = hm(mm)._meta) || void 0 === Hm ? void 0 : Hm.isLookup)
--   }
-+     function Km(mm) {
-+       return {
-+         sku: "",
-+         name: "",
-+         description: "",
-+         icon: Ym[mm],
-+         price: String(am.y[mm].min)
-+       }
-+     }
-```
-
-#### 75. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L17788-L17813` → after: `L1532-L1534`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1532) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1532-L1534)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1532-L1534) · [Before (L17788-L17813)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L17788-L17813)
-
-```diff
--   function hm(mm) {
--     const Hm = Pm.find((Hm => Hm.name === mm));
--     if (!Hm) throw new Error(`No AI Helper tool ${mm}`);
--     return Hm
--   }
-- }, 55683: (mm, Hm, Um) => {
--   Um.d(Hm, {
--     d: () => Bm,
--     g: () => am,
--     h: () => Mm,
--     i: () => Km,
--     k: () => lm,
--     o: () => Rm,
--     q: () => Nm,
--     s: () => Im,
--     t: () => Lm,
-- ... (10 more removed lines; see GitHub link above)
-+     function ym(mm) {
-+       var xm;
-+       return null !== (xm = mm.draft) && void 0 !== xm ? xm : mm.live
-```
-
-#### 76. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L17817-L17819` → after: `L1537-L1549`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1537) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1537-L1549)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1537-L1549) · [Before (L17817-L17819)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L17817-L17819)
-
-```diff
--   function Pm(mm, Hm) {
--     return ("" === Hm ? mm : mm.split(Hm).join("\u2026")).replace(/[\w-]{24,}/g, "\u2026")
--   }
-+     function em(mm) {
-+       const xm = ym(mm);
-+       return null === xm ? {
-+         ...Km(mm.kind),
-+         sku: mm.sku
-+       } : {
-+         sku: mm.sku,
-+         name: xm.name,
-+         description: xm.description,
-+         icon: xm.icon,
-+         price: String(xm.price)
-+       }
-+     }
-```
-
-#### 77. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L17821-L17839` → after: `L1551-L1552`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1551) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1551-L1552)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1551-L1552) · [Before (L17821-L17839)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L17821-L17839)
-
-```diff
--   function Lm(mm, Hm) {
--     const Um = "custom" === Hm ? "That server" : Am.w[Hm].shortName;
--     switch (mm) {
--       case "badKey":
--         return `${Um} didn't accept your key: it may be wrong or deleted. Check you copied all of it.`;
--       case "busy":
--         return "Too many requests right now. Wait a minute and try again.";
--       case "noModel":
--         return `${Um} can't find that model. Check its name.`;
--       case "unreachable":
--         return "anthropic" === Hm ? "Claude didn't accept your key: check it, or make a new one." : "custom" === Hm ? "Couldn't reach that address. Check it's typed right and the server is running. Your server must allow web pages to use it. In LM Studio turn on CORS; for Ollama  … [truncated]
--       case "noCredit":
--         return "custom" === Hm ? "That server stopped your key for now: it has used all it can." : `${Um} stopped your key for now: it has used all it can. Check it on ${Um}'s website.`;
--       case "blocked":
--         return `${Um} doesn't work from where you are.`;
--       case "timeout":
-- ... (3 more removed lines; see GitHub link above)
-+     function Fm(mm) {
-+       return mm.toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_+|_+$/g, "").slice(0, am.z).replace(/_+$/, "")
-```
-
-#### 78. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L17846-L17848` → after: `L1555-L1558`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1555) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1555-L1558)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1555-L1558) · [Before (L17846-L17848)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L17846-L17848)
-
-```diff
--   function am(mm) {
--     return `Your answer was cut short. Continue exactly where you stopped, from the next character: don't repeat anything or start again, and add nothing before it.${mm?` Your ${mm.name} call${mm.path?` for ${mm.path}`:""} was cut off part way and didn't come through: make that c … [truncated]
--   }
-+     function bm(mm) {
-+       const xm = mm.replace(/\s/g, "");
-+       return /^\d+$|^\d{1,3}([,.']\d{3})+$/.test(xm) ? Number(xm.replace(/[,.']/g, "")) : NaN
-+     }
-```
-
-#### 79. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L17850-L17863` → after: `L1560-L1566`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1560) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1560-L1566)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1560-L1566) · [Before (L17850-L17863)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L17850-L17863)
-
-```diff
--   function km(mm) {
--     var Hm;
--     const Um = mm.at(-1);
--     if (!Um || null !== (0, Dm.h)(Um.name, Um.args) || function(mm) {
--         try {
--           return JSON.parse(mm), !0
--         } catch {
--           return !1
--         }
--       }(Um.args)) return;
--     const dm = null === (Hm = /"path"\s*:\s*"((?:[^"\\]|\\.)*)"/.exec(Um.args)) || void 0 === Hm ? void 0 : Hm[1];
--     return {
--       name: Um.name || "write_file",
--       path: dm
-+     function Vm(mm) {
-+       return {
-+         name: mm.name.trim(),
-+         description: mm.description.trim(),
-+         icon: mm.icon,
-+         price: bm(mm.price)
-+       }
-```
-
-#### 80. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L17865-L17902` → after: `L1568-L1578`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1568) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1568-L1578)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1568-L1578) · [Before (L17865-L17902)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L17865-L17902)
-
-```diff
--   }
--   const Rm = 1e4,
--     lm = 3e5,
--     Im = 16e3;
--   async function Nm(mm, Hm, Um, dm) {
--     if ("custom" !== mm && !(0, Am.j)(Hm)) throw new Error(`AI key request to an unknown host for ${mm}`);
--     const xm = await fetch(Hm, {
--       ...Um,
--       credentials: "omit",
--       referrerPolicy: "no-referrer",
--       signal: dm
--     });
--     if (!xm.ok) {
--       const Hm = await xm.text().catch((() => ""));
--       throw console.warn(`AI key request: ${mm} answered ${xm.status}`), new Bm(function(mm, Hm, Um) {
--         const dm = !("gemini" === mm && 429 === Hm) && /credit|quota|billing|balance|payment|spend|budget|limit[ _]exceeded|key limit/i.test(Um);
-- ... (22 more removed lines; see GitHub link above)
-+ 
-+     function Dm(mm, xm, Qm) {
-+       const Om = {};
-+       null !== Qm && ((0, am.C)(xm.sku) ? Qm.some((mm => mm.sku === xm.sku)) && (Om.sku = "creatorMonetise:skuTaken") : Om.sku = "" === xm.sku ? "creatorMonetise:skuMissing" : "creatorMonetise:skuFormat");
-+       const nm = xm.name.trim();
-+       "" === nm ? Om.name = "creatorMonetise:nameMissing" : nm.length > am.u && (Om.name = "creatorMonetise:nameTooLong"), xm.description.trim().length > am.l && (Om.description = "creatorMonetise:descriptionTooLong");
-+       const {
-+         min: gm,
-+         max: Ym
-+       } = am.y[mm], cm = bm(xm.price);
-+       return cm >= gm && cm <= Ym || (Om.price = `creatorMonetise:priceRange_${mm}`), (0, Xm.k)(xm.icon) || (Om.icon = "creatorMonetise:iconMissing"), Om
-```
-
-#### 81. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L17904-L17914` → after: `L1580-L1583`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1580) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1580-L1583)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1580-L1583) · [Before (L17904-L17914)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L17904-L17914)
-
-```diff
--     return xm
--   }
--   async function sm(mm, Hm, Um) {
--     const xm = (0, dm.k)(mm, Hm);
--     try {
--       return await Um(xm.signal)
--     } catch (Am) {
--       if (Am instanceof Bm || null !== Hm && void 0 !== Hm && Hm.aborted) throw Am;
--       throw xm.signal.aborted || console.warn("AI key request couldn't be read", Am), new Bm(xm.signal.aborted ? "timeout" : "unreachable")
--     } finally {
--       xm.clear()
-+ 
-+     function um(mm, xm) {
-+       const Qm = ym(mm);
-+       return null !== Qm && 0 === (0, nm.g)(Qm, xm).length
-```
-
-#### 82. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L17918-L17934` → after: `L1586-L1588`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1586) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1586-L1588)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1586-L1588) · [Before (L17918-L17934)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L17918-L17934)
-
-```diff
--   function pm(mm) {
--     let Hm = mm.length;
--     const Um = mm.lastIndexOf("<tool_call"); - 1 === Um || mm.includes("</tool_call>", Um) || (Hm = Um);
--     const dm = [...mm.matchAll(/\{\s*"(?:jsonrpc|name|tool|method|function)"/g)].find((Hm => null === function(mm, Hm) {
--       let Um = 0,
--         dm = !1;
--       for (let xm = Hm; xm < mm.length; xm++) {
--         const Hm = mm[xm];
--         if (dm) "\\" === Hm ? xm++ : '"' === Hm && (dm = !1);
--         else if ('"' === Hm) dm = !0;
--         else if ("{" === Hm) Um++;
--         else if ("}" === Hm && (Um--, 0 === Um)) return xm + 1
--       }
--       return null
--     }(mm, Hm.index)));
--     return dm && dm.index < Hm && (Hm = dm.index), mm.slice(0, Hm).replace(/```[\w-]*\s*$/, "").trim()
-- ... (1 more removed lines; see GitHub link above)
-+     function Pm(mm, xm) {
-+       return null !== mm && um(mm, Vm(xm))
-+     }
-```
-
-#### 83. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L17936-L17964` → after: `L1590-L1601`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1590) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1590-L1601)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1590-L1601) · [Before (L17936-L17964)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L17936-L17964)
-
-```diff
--   function Mm(mm, Hm) {
--     let Um = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "simple",
--       dm = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "";
--     const {
--       answer: Am,
--       reasoning: Dm,
--       RHm: Pm,
--       isCutShort: Lm,
--       nativeCalls: am = []
--     } = Hm, Rm = Am.replace(/<think>[\s\S]*?<\/think>/g, ""), lm = "" === dm ? Rm.trim() : function(mm, Hm) {
--       var Um, dm;
--       const xm = Hm.trimStart(),
--         Am = mm.trimStart();
--       if (Am.length >= Fm && xm.startsWith(Am.slice(0, bm))) return xm;
--       const Dm = null !== (Um = null === (dm = mm.match(/```/g)) || void 0 === dm ? void 0 : dm.length) && void 0 !== Um ? Um : 0,
--         Bm = pm(mm) !== mm.trim() || Dm % 2 === 1 ? hm : Fm;
-- ... (13 more removed lines; see GitHub link above)
-+     function tm(mm) {
-+       switch (mm.outcome) {
-+         case "conflict":
-+           return "creatorMonetise:saveConflict";
-+         case "limit":
-+           return `creatorMonetise:limit_${mm.limit}`;
-+         case "notAllowed":
-+           return "creatorMonetise:saveNotAllowed";
-+         case "failed":
-+           return "creatorMonetise:saveFailed"
-+       }
-+       return console.warn("Unknown creator product write outcome", mm), "creatorMonetise:saveFailed"
-```
-
-#### 84. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L17968-L18087` → after: `L1604-L1628`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1604) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1604-L1628)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1604-L1628) · [Before (L17968-L18087)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L17968-L18087)
-
-```diff
--   function Km(mm) {
--     const Hm = mm.findIndex((mm => "user" === mm.role));
--     return -1 === Hm ? [] : mm.slice(Hm)
--   }
-- }, 55697: (mm, Hm, Um) => {
--   Um.d(Hm, {
--     b: () => Fm,
--     f: () => Pm,
--     g: () => Lm,
--     h: () => dm
--   });
--   const dm = {
--       fast: "Fast",
--       smart: "Smart",
--       smartest: "Smartest"
--     },
-- ... (104 more removed lines; see GitHub link above)
-+     function Jm(mm, xm) {
-+       if ("invalid" === mm.outcome) switch (mm.problem) {
-+         case "name":
-+         case "description":
-+         case "price":
-+         case "icon":
-+         case "sku":
-+           return {
-+             field: mm.problem, key: `creatorMonetise:invalid_${mm.problem}`
-+           };
-+         case "membershipPrice":
-+           return {
-+             field: "price", key: "creatorMonetise:membershipPriceLocked"
-+           };
-+         case "kindChange":
-+           return {
-+ ... (9 more added lines; see GitHub link above)
-```
-
-#### 85. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18089-L18090` → after: `L1630-L1637`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1630) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1630-L1637)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1630-L1637) · [Before (L18089-L18090)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18089-L18090)
-
-```diff
--     },
--     Am = 20;
-+     }
-+   },
-+   10383: (mm, xm, Qm) => {
-+     Qm.d(xm, {
-+       b: () => Om,
-+       f: () => Xm
-+     });
-+     var am = Qm(10392);
-```
-
-#### 86. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18092-L18094` → after: `L1639-L1641`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1639) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1639-L1641)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1639-L1641) · [Before (L18092-L18094)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18092-L18094)
-
-```diff
--   function Dm(mm) {
--     return /claude-(sonnet|opus|fable)|gpt-5(\.\d+)?($|-codex|-pro|-sol)|gpt-6(\.\d+)?-(sol|astra)|gemini-[\d.]+-pro|gemini-4/.test(mm) ? "mcp" : "simple"
--   }
-+     function Xm(mm, xm) {
-+       return mm.some((mm => mm.sku === xm.sku)) ? mm.map((mm => mm.sku === xm.sku ? xm : mm)) : [...mm, xm]
-+     }
-```
-
-#### 87. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18096-L18098` → after: `L1643-L1658`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1643) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1643-L1658)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1643-L1658) · [Before (L18096-L18098)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18096-L18098)
-
-```diff
--   function Bm(mm, Hm) {
--     return "custom" !== mm && /claude-|gpt-|gemini-/.test(Hm)
--   }
-+     function Om(mm) {
-+       return mm.reduce(((mm, xm) => mm + xm.products.filter(am.h).length), 0)
-+     }
-+   },
-+   10408: (mm, xm, Qm) => {
-+     Qm.d(xm, {
-+       c: () => Km,
-+       e: () => Vm,
-+       h: () => gm,
-+       j: () => Ym,
-+       m: () => um
-+     });
-+     var am = Qm(10417),
-+       Xm = Qm(10422),
-+       Om = Qm(10237);
-+     const nm = 120;
-```
-
-#### 88. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18100-L18107` → after: `L1660-L1661`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1660) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1660-L1661)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1660-L1661) · [Before (L18100-L18107)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18100-L18107)
-
-```diff
--   function Pm(mm, Hm, Um) {
--     var dm;
--     const xm = Um.find((mm => mm.id === Hm));
--     return {
--       id: Hm,
--       name: null !== (dm = null === xm || void 0 === xm ? void 0 : xm.name) && void 0 !== dm ? dm : Hm,
--       callFormat: Dm(Hm),
--       nativeTools: Bm(mm, Hm)
-+     function gm(mm) {
-+       return mm.replace(/-/g, " ")
-```
-
-#### 89. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18111-L18125` → after: `L1664-L1666`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1664) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1664-L1666)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1664-L1666) · [Before (L18111-L18125)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18111-L18125)
-
-```diff
--   function Lm(mm, Hm) {
--     return "custom" !== mm ? function(mm, Hm) {
--       if ("custom" === mm) return [];
--       const Um = new Set(Hm.map((mm => mm.id))),
--         dm = xm[mm];
--       return Object.keys(dm).flatMap((xm => {
--         const Am = dm[xm].find((mm => Um.has(mm.id)));
--         return Am ? [{
--           ...Pm(mm, Am.id, Hm),
--           name: Am.name,
--           tier: xm
--         }] : []
--       }))
--     }(mm, Hm) : Hm.slice(0, Am).map((Um => Pm(mm, Um.id, Hm)))
--   }
-+     function Ym(mm) {
-+       return gm(mm.toLowerCase()).replace(/\s+/g, " ").trim()
-+     }
-```
-
-#### 90. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18127-L18176` → after: `L1668-L1676`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1668) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1668-L1676)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1668-L1676) · [Before (L18127-L18176)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18127-L18176)
-
-```diff
--   function Fm(mm) {
--     var Hm;
--     return null !== (Hm = mm.find((mm => "smart" === mm.tier))) && void 0 !== Hm ? Hm : mm[0]
--   }
-- }, 55690: (mm, Hm, Um) => {
--   Um.d(Hm, {
--     d: () => Bm,
--     g: () => Pm,
--     j: () => Dm,
--     n: () => hm,
--     o: () => Lm,
--     r: () => Fm,
--     s: () => xm,
--     w: () => dm
--   });
--   const dm = {
-- ... (34 more removed lines; see GitHub link above)
-+     function cm(mm, xm) {
-+       const Qm = [
-+         [],
-+         [],
-+         []
-+       ];
-+       for (const am of mm) {
-+         const mm = gm(am.toLowerCase()),
-+           Xm = mm.indexOf(xm); - 1 !== Xm && Qm[mm === xm ? 0 : 0 === Xm || " " === mm[Xm - 1] ? 1 : 2].push(am)
-```
-
-#### 91. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18178-L18188` → after: `L1678-L1679`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1678) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1678-L1679)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1678-L1679) · [Before (L18178-L18188)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18178-L18188)
-
-```diff
--     },
--     xm = ["openrouter", "anthropic", "openai", "gemini", "custom"],
--     Am = new Set(Object.values(dm).flatMap((mm => "" === mm.baseUrl ? [] : [new URL(mm.baseUrl).host])));
-- 
--   function Dm(mm) {
--     return Am.has(new URL(mm).host)
--   }
-- 
--   function Bm(mm) {
--     return mm.trim().replace(/^[A-Z_]+\s*=\s*/, "").replace(/^["'`]+|["'`]+$/g, "").replace(/^Bearer\s+/i, "").replace(/\s+/g, "")
--   }
-+       return Qm
-+     }
-```
-
-#### 92. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18190-L18192` → after: `L1681-L1701`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1681) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1681-L1701)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1681-L1701) · [Before (L18190-L18192)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18190-L18192)
-
-```diff
--   function Pm(mm) {
--     return mm.startsWith("sk-or-") ? "openrouter" : mm.startsWith("sk-ant-") ? "anthropic" : mm.startsWith("AIza") ? "gemini" : mm.startsWith("sk-") ? "openai" : null
--   }
-+     function Km(mm, xm) {
-+       if ("" === xm) {
-+         const xm = "items" === mm ? (0, am.b)() : Xm.f;
-+         return {
-+           shown: "items" === mm ? xm.slice(0, nm) : xm,
-+           total: xm.length
-+         }
-+       }
-+       const Qm = cm((0, am.b)(), xm),
-+         Om = cm(Xm.f, xm),
-+         gm = [];
-+       let Ym = nm;
-+       for (let am = 0; am < Qm.length; am++) {
-+         const mm = Qm[am].slice(0, Ym);
-+         Ym -= mm.length, gm.push(...Om[am], ...mm)
-+       }
-+ ... (5 more added lines; see GitHub link above)
-```
-
-#### 93. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18194-L18200` → after: `L1703-L1706`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1703) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1703-L1706)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1703-L1706) · [Before (L18194-L18200)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18194-L18200)
-
-```diff
--   function Lm(mm, Hm) {
--     var Um, dm;
--     if ("" === mm) return "no key needed";
--     if (mm.length <= 12) return "\u2022\u2022\u2022\u2022";
--     if ("custom" === Hm) return `key \u2026${mm.slice(-4)}`;
--     return `${(null!==(Um=null===(dm=/^[a-zA-Z]+-/.exec(mm))||void 0===dm?void 0:dm[0])&&void 0!==Um?Um:mm.slice(0,4)).slice(0,6)}\u2026${mm.slice(-4)}`
--   }
-+     function ym(mm) {
-+       return Ym(mm).split(" ").map((mm => mm.replace(/[^\p{L}\p{N}]/gu, ""))).filter(Boolean)
-+     }
-+     const em = new Set(["award", "backpack", "bed", "bee", "bell", "bells", "bolt", "boot", "bug", "candy-cane", "clover", "coins", "cookie", "crown", "cube", "cubes", "deer", "dice", "fire", "flag", "gem", "gift", "gingerbread-man", "globe", "hammer", "hat-santa", "hat-winter",  … [truncated]
-```
-
-#### 94. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18202-L18207` → after: `L1708-L1714`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1708) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1708-L1714)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1708-L1714) · [Before (L18202-L18207)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18202-L18207)
-
-```diff
--   function Fm(mm) {
--     let Hm;
--     try {
--       Hm = new URL(mm.trim())
--     } catch {
--       return null
-+     function Fm(mm) {
-+       const xm = new Map;
-+       for (const Qm of mm) {
-+         const mm = ym(Qm).join(" ");
-+         xm.has(mm) || xm.set(mm, Qm)
-+       }
-+       return xm
-```
-
-#### 95. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18209-L18211` → after: `L1716`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1716) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1716)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1716) · [Before (L18209-L18211)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18209-L18211)
-
-```diff
--     const Um = "localhost" === Hm.hostname || "127.0.0.1" === Hm.hostname;
--     return "https:" !== Hm.protocol && ("http:" !== Hm.protocol || !Um) || Hm.username || Hm.password || Hm.search ? null : `${Hm.origin}${Hm.pathname}`.replace(/\/chat\/completions\/?$/, "").replace(/\/+$/, "")
--   }
-+     let bm = null;
-```
-
-#### 96. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18213-L18229` → after: `L1718-L1723`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1718) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1718-L1723)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1718-L1723) · [Before (L18213-L18229)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18213-L18229)
-
-```diff
--   function hm(mm, Hm) {
--     let Um = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
--     return "custom" === mm && Hm ? new URL(Hm).host : Um ? dm[mm].shortName : dm[mm].name
--   }
-- }, 55681: (mm, Hm, Um) => {
--   Um.d(Hm, {
--     d: () => cm,
--     e: () => km,
--     f: () => Rm,
--     h: () => Qm,
--     k: () => Km,
--     l: () => Mm
--   });
--   var dm = Um(50),
--     xm = Um(55658),
--     Am = Um(55683),
-- ... (1 more removed lines; see GitHub link above)
-+     function Vm() {
-+       return bm ??= {
-+         items: Fm((0, am.b)()),
-+         symbols: Fm(Xm.f.filter((mm => em.has(mm))))
-+       }, bm
-+     }
-```
-
-#### 97. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18231-L18269` → after: `L1725-L1733`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1725) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1725-L1733)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1725-L1733) · [Before (L18231-L18269)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18231-L18269)
-
-```diff
--   function Bm(mm, Hm) {
--     var Um;
--     const dm = null !== (Um = Hm.tools) && void 0 !== Um ? Um : [];
--     if (0 === dm.length) return {};
--     switch (mm) {
--       case "openai":
--         return {
--           tools: (0, xm.w)(dm)
--         };
--       case "anthropic":
--         return {
--           tools: dm.map((mm => ({
--             name: mm.name,
--             description: mm.description,
--             input_schema: mm.inputSchema
--           })))
-- ... (23 more removed lines; see GitHub link above)
-+     function Dm(mm, xm) {
-+       for (let Qm = mm.length; Qm > 0; Qm--)
-+         for (let am = mm.length - Qm; am >= 0; am--) {
-+           const Xm = mm.slice(am, am + Qm),
-+             nm = Xm[Qm - 1];
-+           for (const mm of new Set([(0, Om.l)(nm), nm])) {
-+             const Qm = xm.get([...Xm.slice(0, -1), mm].join(" "));
-+             if (void 0 !== Qm) return Qm
-+           }
-```
-
-#### 98. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18272-L18275` → after: `L1736-L1743`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1736) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1736-L1743)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1736-L1743) · [Before (L18272-L18275)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18272-L18275)
-
-```diff
--   }
--   class Pm {
--     constructor(mm, Hm, Um) {
--       this.provider = mm, this.baseUrl = Hm, this.key = Um
-+ 
-+     function um(mm) {
-+       var xm, Qm;
-+       const {
-+         items: am,
-+         symbols: Xm
-+       } = Vm(), Om = ym(mm);
-+       return null !== (xm = null !== (Qm = Dm(Om, am)) && void 0 !== Qm ? Qm : Dm(Om, Xm)) && void 0 !== xm ? xm : null
-```
-
-#### 99. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18277-L18289` → after: `L1745-L1763`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1745) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1745-L1763)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1745-L1763) · [Before (L18277-L18289)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18277-L18289)
-
-```diff
--     async check(mm) {
--       return (0, Am.u)(Am.o, mm, (async mm => {
--         var Hm;
--         const Um = await (0, Am.q)(this.provider, `${this.baseUrl}/models`, {
--           headers: this.headers()
--         }, mm);
--         return {
--           models: (null !== (Hm = (await Um.json()).data) && void 0 !== Hm ? Hm : []).map((mm => ({
--             id: mm.id,
--             name: mm.name
--           })))
--         }
--       }))
-+   },
-+   10607: (mm, xm, Qm) => {
-+     Qm.d(xm, {
-+       B: () => Ym,
-+       D: () => Fm,
-+       e: () => cm,
-+       g: () => Vm,
-+       j: () => Xm,
-+       n: () => ym,
-+       p: () => Om,
-+       t: () => Km,
-+       w: () => gm,
-+       x: () => nm
-+     });
-+     var am = Qm(10392);
-+ 
-+ ... (3 more added lines; see GitHub link above)
-```
-
-#### 100. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18291-L18333` → after: `L1765-L1767`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1765) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1765-L1767)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1765-L1767) · [Before (L18291-L18333)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18291-L18333)
-
-```diff
--     async ask(mm, Hm) {
--       let Um = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
--       return (0, Am.u)(Am.k, Um.signal, (async dm => {
--         var Dm;
--         const Pm = await (0, Am.q)(this.provider, `${this.baseUrl}/chat/completions`, {
--           method: "POST",
--           headers: this.headers(),
--           body: JSON.stringify({
--             model: mm,
--             messages: Hm,
--             ["openai" === this.provider ? "max_completion_tokens" : "max_tokens"]: Am.s,
--             stream: !0,
--             ...Bm("openai", Um)
--           })
--         }, dm);
--         let Lm = "",
-- ... (27 more removed lines; see GitHub link above)
-+ 
-+     function Om(mm) {
-+       return ("approved" === mm.status || "disabled" === mm.status) && null !== mm.rejectionReason
-```
-
-#### 101. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18335-L18341` → after: `L1769-L1771`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1769) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1769-L1771)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1769-L1771) · [Before (L18335-L18341)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18335-L18341)
-
-```diff
--     headers() {
--       return "" === this.key ? {
--         "Content-Type": "application/json"
--       } : {
--         Authorization: `Bearer ${this.key}`,
--         "Content-Type": "application/json"
--       }
-+ 
-+     function nm(mm) {
-+       return null !== mm.rejectionReason
-```
-
-#### 102. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18343-L18346` → after: `L1773-L1775`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1773) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1773-L1775)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1773-L1775) · [Before (L18343-L18346)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18343-L18346)
-
-```diff
--   }
--   class Lm {
--     constructor(mm) {
--       this.key = mm, this.chat = void 0, this.chat = new Pm("openrouter", Dm.w.openrouter.baseUrl, mm)
-+ 
-+     function gm(mm) {
-+       return "disabled" === mm.status && !mm.disabledByDeveloper
-```
-
-#### 103. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18348-L18353` → after: `L1777-L1779`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1777) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1777-L1779)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1777-L1779) · [Before (L18348-L18353)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18348-L18353)
-
-```diff
--     async check(mm) {
--       return await (0, Am.u)(Am.o, mm, (async mm => (0, Am.q)("openrouter", `${Dm.w.openrouter.baseUrl}/key`, {
--         headers: {
--           Authorization: `Bearer ${this.key}`
--         }
--       }, mm))), this.chat.check(mm)
-+ 
-+     function Ym(mm) {
-+       return "disabled" === mm.status && mm.disabledByDeveloper
-```
-
-#### 104. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18355-L18356` → after: `L1781-L1783`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1781) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1781-L1783)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1781-L1783) · [Before (L18355-L18356)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18355-L18356)
-
-```diff
--     ask(mm, Hm, Um) {
--       return this.chat.ask(mm, Hm, Um)
-+ 
-+     function cm(mm, xm) {
-+       return xm ? Ym(mm) : gm(mm)
-```
-
-#### 105. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18358-L18361` → after: `L1785-L1787`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1785) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1785-L1787)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1785-L1787) · [Before (L18358-L18361)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18358-L18361)
-
-```diff
--   }
--   class Fm {
--     constructor(mm) {
--       this.key = mm, this.baseUrl = Dm.w.anthropic.baseUrl
-+ 
-+     function Km(mm, xm) {
-+       return "approved" === mm.status || cm(mm, xm) || xm && gm(mm)
-```
-
-#### 106. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18363-L18375` → after: `L1789-L1791`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1789) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1789-L1791)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1789-L1791) · [Before (L18363-L18375)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18363-L18375)
-
-```diff
--     async check(mm) {
--       return (0, Am.u)(Am.o, mm, (async mm => {
--         var Hm;
--         const Um = await (0, Am.q)("anthropic", `${this.baseUrl}/models?limit=1000`, {
--           headers: this.headers()
--         }, mm);
--         return {
--           models: (null !== (Hm = (await Um.json()).data) && void 0 !== Hm ? Hm : []).map((mm => ({
--             id: mm.id,
--             name: mm.display_name
--           })))
--         }
--       }))
-+ 
-+     function ym(mm) {
-+       return (0, am.h)(mm) || Km(mm, !0)
-```
-
-#### 107. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18377-L18435` → after: `L1793-L1806`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1793) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1793-L1806)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1793-L1806) · [Before (L18377-L18435)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18377-L18435)
-
-```diff
--     async ask(mm, Hm) {
--       let Um = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
--       const dm = Hm.filter((mm => "system" === mm.role)).map((mm => mm.content)).join("\n\n"),
--         Dm = (0, Am.i)(Hm).map((mm => ({
--           role: mm.role,
--           content: mm.content
--         })));
--       return (0, Am.u)(Am.k, Um.signal, (async Hm => {
--         var Pm;
--         const Lm = await (0, Am.q)("anthropic", `${this.baseUrl}/messages`, {
--           method: "POST",
--           headers: this.headers(),
--           body: JSON.stringify({
--             model: mm,
--             max_tokens: Am.s,
--             system: dm,
-- ... (43 more removed lines; see GitHub link above)
-+     const em = {
-+       rejected: 0,
-+       pendingReview: 1,
-+       approved: 2,
-+       disabled: 3
-+     };
-+ 
-+     function Fm(mm) {
-+       return [...mm].sort(((mm, xm) => {
-+         const Qm = nm(mm) ? 0 : 1,
-+           Xm = nm(xm) ? 0 : 1,
-+           Om = (0, am.h)(mm) ? 0 : 1,
-+           gm = (0, am.h)(xm) ? 0 : 1;
-+         return Qm - Xm || em[mm.status] - em[xm.status] || Om - gm || (mm.sku < xm.sku ? -1 : mm.sku > xm.sku ? 1 : 0)
-```
-
-#### 108. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18438-L18444` → after: `L1809-L1817`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1809) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1809-L1817)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1809-L1817) · [Before (L18438-L18444)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18438-L18444)
-
-```diff
--     headers() {
--       return {
--         "x-api-key": this.key,
--         "anthropic-version": "2023-06-01",
--         "anthropic-dangerous-direct-browser-access": "true",
--         "Content-Type": "application/json"
--       }
-+     const bm = Object.keys({
-+       name: !0,
-+       description: !0,
-+       icon: !0,
-+       price: !0
-+     });
-+ 
-+     function Vm(mm, xm) {
-+       return bm.filter((Qm => mm[Qm] !== xm[Qm]))
-```
-
-#### 109. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18446-L18449` → after: `L1819-L1845`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1819) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1819-L1845)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1819-L1845) · [Before (L18446-L18449)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18446-L18449)
-
-```diff
--   }
--   class hm {
--     constructor(mm) {
--       this.key = mm, this.baseUrl = Dm.w.gemini.baseUrl
-+   },
-+   10378: (mm, xm, Qm) => {
-+     Qm.d(xm, {
-+       A: () => Dm,
-+       D: () => ym,
-+       E: () => cm,
-+       G: () => Ym,
-+       H: () => km,
-+       J: () => om,
-+       K: () => Am,
-+       L: () => bm,
-+       d: () => Km,
-+       g: () => Zm,
-+       j: () => Pm,
-+       k: () => Jm,
-+       n: () => tm,
-+ ... (11 more added lines; see GitHub link above)
-```
-
-#### 110. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18451-L18466` → after: `L1847-L1848`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1847) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1847-L1848)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1847-L1848) · [Before (L18451-L18466)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18451-L18466)
-
-```diff
--     async check(mm) {
--       return (0, Am.u)(Am.o, mm, (async mm => {
--         var Hm;
--         const Um = await (0, Am.q)("gemini", `${this.baseUrl}/models?pageSize=1000`, {
--           headers: this.headers()
--         }, mm);
--         return {
--           models: (null !== (Hm = (await Um.json()).models) && void 0 !== Hm ? Hm : []).filter((mm => {
--             var Hm, Um;
--             return null === (Hm = null === (Um = mm.supportedGenerationMethods) || void 0 === Um ? void 0 : Um.includes("generateContent")) || void 0 === Hm || Hm
--           })).map((mm => ({
--             id: mm.name.replace(/^models\//, ""),
--             name: mm.displayName
--           })))
--         }
--       }))
-+     async function cm(mm, xm) {
-+       return await Xm.b.makeSocialApiRequest("/social/creator-products/set-enabled", mm, xm)
-```
-
-#### 111. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18468-L18530` → after: `L1850-L1854`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1850) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1850-L1854)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1850-L1854) · [Before (L18468-L18530)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18468-L18530)
-
-```diff
--     async ask(mm, Hm) {
--       let Um = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
--       const dm = Hm.filter((mm => "system" === mm.role)).map((mm => ({
--           text: mm.content
--         }))),
--         Dm = (0, Am.i)(Hm).map((mm => ({
--           role: "assistant" === mm.role ? "model" : "user",
--           parts: [{
--             text: mm.content
--           }]
--         })));
--       return (0, Am.u)(Am.k, Um.signal, (async Hm => {
--         var Pm;
--         const Lm = await (0, Am.q)("gemini", `${this.baseUrl}/models/${encodeURIComponent(mm)}:streamGenerateContent?alt=sse`, {
--           method: "POST",
--           headers: this.headers(),
-- ... (47 more removed lines; see GitHub link above)
-+     async function Km(mm, xm) {
-+       return await Xm.b.makeSocialApiRequest("/social/creator-products/delete", mm, xm)
-+     }
-+     async function ym(mm, xm) {
-+       return await Xm.b.makeSocialApiRequest("/social/creator-products/review", mm, xm)
-```
-
-#### 112. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18532` → after: `L1856-L1862`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1856) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1856-L1862)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1856-L1862) · [Before (L18532)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18532)
-
-```diff
--     headers() {
-+     async function em(mm, xm) {
-+       const Qm = await Xm.b.makeSocialApiRequest("/social/creator-products/review-queue", mm, {
-+         cursor: xm
-+       }, {
-+         retries: 2
-+       });
-+       if ("ok" !== Qm.outcome) throw new Error(`Creator product review queue answered ${Qm.outcome}`);
-```
-
-#### 113. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18534-L18535` → after: `L1864-L1865`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1864) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1864-L1865)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1864-L1865) · [Before (L18534-L18535)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18534-L18535)
-
-```diff
--         "x-goog-api-key": this.key,
--         "Content-Type": "application/json"
-+         items: Qm.items,
-+         cursor: Qm.cursor
-```
-
-#### 114. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18538-L18551` → after: `L1868-L1882`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1868) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1868-L1882)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1868-L1882) · [Before (L18538-L18551)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18538-L18551)
-
-```diff
--   }
-- 
--   function bm(mm, Hm, Um) {
--     switch (mm) {
--       case "openrouter":
--         return new Lm(Hm);
--       case "anthropic":
--         return new Fm(Hm);
--       case "gemini":
--         return new hm(Hm);
--       case "openai":
--         return new Pm("openai", Dm.w.openai.baseUrl, Hm);
--       case "custom":
--         return new Pm("custom", null !== Um && void 0 !== Um ? Um : "", Hm)
-+     async function Fm(mm, xm, Qm) {
-+       const am = await Xm.b.makeSocialApiRequest("/social/creator-products/on-sale", mm, void 0 === Qm ? {
-+         cursor: xm
-+       } : {
-+         cursor: xm,
-+         schematicId: Qm
-+       }, {
-+         retries: 2
-+       });
-+       if ("ok" !== am.outcome) throw new Error(`Creator products on sale answered ${am.outcome}`);
-+       return {
-+         items: am.items,
-+         gamesWithMore: am.gamesWithMore,
-+         cursor: am.cursor
-+       }
-```
-
-#### 115. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18573-L18579` → after: `L1885-L1898`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1885) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1885-L1898)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1885-L1898) · [Before (L18573-L18579)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18573-L18579)
-
-```diff
--   function sm(mm) {
--     if ("custom" !== mm.provider) return !0;
--     try {
--       var Hm;
--       return new URL(null !== (Hm = mm.baseUrl) && void 0 !== Hm ? Hm : "").protocol.startsWith("http")
--     } catch {
--       return !1
-+     function bm(mm) {
-+       const {
-+         userContext: xm,
-+         isUserContextUpdating: Qm
-+       } = (0, Om.d)();
-+       return (0, nm.f)((async () => {
-+         const Qm = await Xm.b.makeSocialApiRequest("/social/creator-sales/summary", xm, {
-+           schematicId: mm
-+         }, {
-+           retries: 2
-+         });
-+         if ("ok" !== Qm.outcome) throw new Error(`Creator sales summary answered ${Qm.outcome}`);
-+         return Qm.summary
-+       }), [xm, mm], !Qm, "Failed to load creator sales")
-```
-
-#### 116. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18581-L18587` → after: `L1900-L1919`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1900) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1900-L1919)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1900-L1919) · [Before (L18581-L18587)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18581-L18587)
-
-```diff
--   }
-- 
--   function pm(mm) {
--     try {
--       return "undefined" === typeof window ? null : window[mm]
--     } catch (Hm) {
--       return console.warn(`AI Helper: no ${mm}`, Hm), null
-+     async function Vm(mm, xm, Qm) {
-+       const am = await Xm.b.makeSocialApiRequest("/social/creator-sales/members", mm, {
-+         schematicId: xm,
-+         sku: Qm
-+       }, {
-+         retries: 2
-+       });
-+       if ("ok" !== am.outcome) throw new Error(`Creator membership members answered ${am.outcome}`);
-+       return am.members
-+     }
-+     async function Dm(mm, xm, Qm, am) {
-+       const Om = await Xm.b.makeSocialApiRequest("/social/creator-sales/of-sku", mm, {
-+         schematicId: xm,
-+         sku: Qm,
-+         before: am
-+       }, {
-+ ... (4 more added lines; see GitHub link above)
-```
-
-#### 117. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18589-L18594` → after: `L1921-L1923`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1921) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1921-L1923)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1921-L1923) · [Before (L18589-L18594)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18589-L18594)
-
-```diff
--   }
--   const Mm = new class {
--     constructor(mm, Hm) {
--       var Um;
--       this.session = mm, this.local = Hm, this.state = void 0, this.listeners = new Set, this.ownsRemembered = !1, this.lastUsedAt = 0, this.getState = () => this.state, this.subscribe = mm => (this.listeners.add(mm), () => {
--         this.listeners.delete(mm)
-+     async function um(mm, xm, Qm, am) {
-+       const Om = await Xm.b.makeSocialApiRequest(xm, mm, Qm, {
-+         retries: am
-```
-
-#### 118. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18596-L18602` → after: `L1925-L1926`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1925) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1925-L1926)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1925-L1926) · [Before (L18596-L18602)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18596-L18602)
-
-```diff
--       for (const Am of [mm, Hm]) null !== Am && void 0 !== Am && Am.getItem(lm) && !this.read(Am) && Am.removeItem(lm);
--       const dm = this.read(mm),
--         xm = this.read(Hm);
--       this.state = null !== dm && void 0 !== dm && dm.remember ? null !== xm && void 0 !== xm && xm.remember ? xm : {
--         ...dm,
--         remember: !1
--       } : null !== (Um = null !== dm && void 0 !== dm ? dm : xm) && void 0 !== Um ? Um : Im, this.ownsRemembered = this.state.remember && null !== xm
-+       if ("ok" !== Om.outcome) throw new Error(`${xm} answered ${Om.outcome}`);
-+       return Om
-```
-
-#### 119. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18604-L18605` → after: `L1928-L1932`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1928) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1928-L1932)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1928-L1932) · [Before (L18604-L18605)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18604-L18605)
-
-```diff
--     nextUsedAt() {
--       return this.lastUsedAt = Math.max(Date.now(), this.lastUsedAt + 1), this.lastUsedAt
-+     async function Pm(mm, xm, Qm) {
-+       return (await um(mm, "/social/creator-sales/of-game", {
-+         schematicId: xm,
-+         before: Qm
-+       }, 2)).page
-```
-
-#### 120. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18607-L18614` → after: `L1934-L1937`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1934) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1934-L1937)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1934-L1937) · [Before (L18607-L18614)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18607-L18614)
-
-```diff
--     activeKey() {
--       const mm = this.state.selected,
--         Hm = mm ? this.state.keys.find((Hm => Hm.id === mm.keyId)) : void 0,
--         Um = null === Hm || void 0 === Hm ? void 0 : Hm.models.find((Hm => Hm.id === (null === mm || void 0 === mm ? void 0 : mm.modelId)));
--       return Hm && Um ? {
--         ...Hm,
--         model: Um
--       } : null
-+     async function tm(mm, xm) {
-+       return (await um(mm, "/social/creator-sales/counts", {
-+         schematicIds: xm
-+       }, 2)).games
-```
-
-#### 121. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18616-L18643` → after: `L1939-L1942`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1939) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1939-L1942)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1939-L1942) · [Before (L18616-L18643)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18616-L18643)
-
-```diff
--     addKey(mm, Hm, Um) {
--       var dm, xm, Am;
--       const Dm = this.state.keys.find((Hm => "custom" === Hm.provider && Hm.baseUrl === mm.baseUrl)),
--         Bm = "custom" !== mm.provider ? mm.provider : null !== (dm = null === Dm || void 0 === Dm ? void 0 : Dm.id) && void 0 !== dm ? dm : `custom-${Date.now().toString(36)}${Math.random().toString(36).slice(2,6)}`,
--         Pm = void 0 === Hm ? (0, am.b)(mm.models) : null !== (xm = mm.models.find((mm => mm.id === Hm))) && void 0 !== xm ? xm : mm.models[0],
--         Lm = this.state.keys.find((mm => mm.id === Bm)),
--         Fm = {
--           ...mm,
--           id: Bm,
--           usedAt: this.nextUsedAt(),
--           ...Pm ? {
--             usedModelId: Pm.id
--           } : {},
--           ...null !== Lm && void 0 !== Lm && Lm.name && !mm.name ? {
--             name: Lm.name
--           } : {}
-- ... (12 more removed lines; see GitHub link above)
-+     async function Jm(mm, xm) {
-+       return (await um(mm, "/social/creator-products/live-players", {
-+         schematicIds: xm
-+       }, 0)).games
-```
-
-#### 122. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18645-L18659` → after: `L1944-L1958`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1944) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1944-L1958)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1944-L1958) · [Before (L18645-L18659)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18645-L18659)
-
-```diff
--     renameKey(mm, Hm) {
--       const Um = Hm.replace(/\s+/g, " ").trim().slice(0, km);
--       this.update({
--         keys: this.state.keys.map((Hm => {
--           if (Hm.id !== mm) return Hm;
--           const {
--             name: dm,
--             ...xm
--           } = Hm;
--           return "" === Um ? xm : {
--             ...xm,
--             name: Um
--           }
--         }))
--       })
-+ 
-+     function Am(mm, xm) {
-+       const {
-+         userContext: Qm,
-+         isUserContextUpdating: am
-+       } = (0, Om.d)();
-+       return (0, nm.f)((async () => {
-+         const xm = await Xm.b.makeSocialApiRequest("/social/creator-payout/progress", Qm, void 0 === mm ? {} : {
-+           ownerDbId: mm
-+         }, {
-+           retries: 2
-+         });
-+         if ("ok" !== xm.outcome) throw new Error(`Creator payout progress answered ${xm.outcome}`);
-+         return xm.progress
-+       }), [Qm, mm], xm && !am, "Failed to load creator payout progress")
-```
-
-#### 123. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18661-L18671` → after: `L1960-L1971`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1960) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1960-L1971)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1960-L1971) · [Before (L18661-L18671)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18661-L18671)
-
-```diff
--     select(mm) {
--       const Hm = this.nextUsedAt(),
--         Um = null === mm ? this.state.keys : this.state.keys.map((Um => Um.id === mm.keyId ? {
--           ...Um,
--           usedAt: Hm,
--           usedModelId: mm.modelId
--         } : Um));
--       this.update({
--         keys: Um,
--         selected: mm
--       })
-+     async function Zm(mm, xm) {
-+       const Qm = await Xm.b.makeSocialApiRequest("/social/creator-products/list", mm, {
-+         schematicId: xm
-+       }, {
-+         retries: 2
-+       });
-+       if ("ok" !== Qm.outcome) throw new Error(`Creator products answered ${Qm.outcome}`);
-+       return {
-+         schematicId: xm,
-+         ownerDbId: Qm.ownerDbId,
-+         products: Qm.products
-+       }
-```
-
-#### 124. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18673-L18678` → after: `L1973-L1984`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1973) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1973-L1984)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1973-L1984) · [Before (L18673-L18678)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18673-L18678)
-
-```diff
--     refreshModels(mm, Hm, Um) {
--       const dm = this.state.keys.find((Hm => Hm.id === mm));
--       if (!dm || Um && (dm.key !== Um.key || dm.baseUrl !== Um.baseUrl)) return !1;
--       const xm = [...Hm.map((mm => {
--           const Hm = dm.models.find((Hm => Hm.id === mm.id));
--           return {
-+ 
-+     function km(mm) {
-+       const {
-+         userContext: xm,
-+         isUserContextUpdating: Qm
-+       } = (0, Om.d)(), [Xm, Ym] = (0, nm.g)((async () => await Zm(xm, mm)), [xm, mm], !Qm, "Failed to load creator products", {
-+         keepOnReload: xm => xm.schematicId === mm
-+       });
-+       return {
-+         state: Xm,
-+         onProduct: (0, am.useCallback)((mm => {
-+           Ym((xm => ({
-```
-
-#### 125. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18680-L18700` → after: `L1986-L1998`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R1986) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L1986-L1998)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L1986-L1998) · [Before (L18680-L18700)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18680-L18700)
-
-```diff
--             ...!1 === (null === Hm || void 0 === Hm ? void 0 : Hm.nativeTools) ? {
--               nativeTools: !1
--             } : {},
--             ...null !== Hm && void 0 !== Hm && Hm.typed ? {
--               typed: !0
--             } : {}
--           }
--         })), ...dm.models.filter((mm => mm.typed && !Hm.some((Hm => Hm.id === mm.id))))],
--         Am = this.state.selected,
--         Dm = (null === Am || void 0 === Am ? void 0 : Am.keyId) === mm && !xm.some((mm => mm.id === Am.modelId)),
--         Bm = (0, am.b)(xm);
--       return this.update({
--         keys: this.state.keys.map((Hm => Hm.id === mm ? {
--           ...Hm,
--           models: xm
--         } : Hm)),
-- ... (5 more removed lines; see GitHub link above)
-+             products: (0, gm.f)(xm.products, mm)
-+           })))
-+         }), [Ym]),
-+         onDeleted: (0, am.useCallback)((mm => {
-+           Ym((xm => {
-+             const Qm = xm.products.filter((xm => xm.sku !== mm.sku));
-+             return {
-+               ...xm,
-+               products: Qm
-+             }
-+           }))
-+         }), [Ym])
-+       }
-```
-
-#### 126. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18702-L18710` → after: `L2000-L2017`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R2000) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L2000-L2017)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L2000-L2017) · [Before (L18702-L18710)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18702-L18710)
-
-```diff
--     stopNativeTools(mm, Hm) {
--       this.update({
--         keys: this.state.keys.map((Um => {
--           if (Um.id !== mm) return Um;
--           const dm = Um.models.map((mm => mm.id === Hm ? {
--             ...mm,
--             nativeTools: !1
--           } : mm));
--           return {
-+ 
-+     function om(mm, xm) {
-+       const {
-+         userContext: Qm,
-+         isUserContextUpdating: Ym
-+       } = (0, Om.d)(), [cm, Km] = (0, nm.g)((async () => await async function(mm, xm) {
-+         const Qm = await Xm.b.makeSocialApiRequest("/social/creator-products/games", mm, void 0 === xm ? {} : {
-+           ownerDbId: xm
-+         }, {
-+           retries: 2
-+         });
-+         if ("ok" !== Qm.outcome) throw new Error(`Creator product games answered ${Qm.outcome}`);
-+         return Qm.games
-+       }(Qm, mm)), [Qm, mm], xm && !Ym, "Failed to load creator products");
-+       return {
-+         state: cm,
-+ ... (2 more added lines; see GitHub link above)
-```
-
-#### 127. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18712-L18739` → after: `L2019-L2021`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R2019) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L2019-L2021)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L2019-L2021) · [Before (L18712-L18739)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18712-L18739)
-
-```diff
--             models: dm
--           }
--         }))
--       })
--     }
--     removeKey(mm) {
--       var Hm;
--       const Um = this.state,
--         dm = Um.keys.findIndex((Hm => Hm.id === mm)),
--         xm = Um.keys[dm];
--       if (!xm) return () => {};
--       const Am = Um.keys.filter((Hm => Hm.id !== mm)),
--         Dm = (null === (Hm = Um.selected) || void 0 === Hm ? void 0 : Hm.keyId) === mm ? null : Um.selected;
--       return this.update({
--         keys: Am,
--         selected: Dm,
-- ... (12 more removed lines; see GitHub link above)
-+             products: (0, gm.f)(xm.products, mm)
-+           }))))
-+         }), [Km])
-```
-
-#### 128. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18742-L18751` → after: `L2024-L2038`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R2024) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L2024-L2038)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L2024-L2038) · [Before (L18742-L18751)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18742-L18751)
-
-```diff
--     removeAll() {
--       this.update(Im), this.local && null !== this.local.getItem(lm) && (this.local.setItem(lm, JSON.stringify(Im)), this.local.removeItem(lm))
--     }
--     setRemember(mm) {
--       var Hm;
--       const Um = mm && !this.ownsRemembered ? this.read(this.local) : null,
--         dm = (null !== (Hm = null === Um || void 0 === Um ? void 0 : Um.keys) && void 0 !== Hm ? Hm : []).filter((mm => this.state.keys.every((Hm => !Nm(Hm, mm)))));
--       this.update({
--         remember: mm,
--         keys: [...dm, ...this.state.keys]
-+   },
-+   10653: (mm, xm, Qm) => {
-+     Qm.d(xm, {
-+       b: () => Xm
-+     });
-+     var am = Qm(1469);
-+ 
-+     function Xm(mm, xm) {
-+       const Qm = new Date(xm).getFullYear() === (new Date).getFullYear() ? void 0 : "numeric";
-+       return (0, am.f)(mm, "creatorPayout:salesTitle", xm, {
-+         day: "numeric",
-+         month: "short",
-+         year: Qm,
-+         hour: "2-digit",
-+         minute: "2-digit"
-```
-
-#### 129. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18754-L18780` → after: `L2041-L2044`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R2041) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L2041-L2044)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L2041-L2044) · [Before (L18754-L18780)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18754-L18780)
-
-```diff
--     otherTabChanged(mm) {
--       var Hm;
--       if (!this.state.remember) return;
--       const Um = mm ? this.parse(mm) : null;
--       Um ? (this.state = Um, this.ownsRemembered = Um.remember) : (this.ownsRemembered = !1, this.state = {
--         ...this.state,
--         remember: !1
--       }), null === (Hm = this.session) || void 0 === Hm || Hm.setItem(lm, JSON.stringify(this.state)), this.notify()
--     }
--     notify() {
--       for (const mm of this.listeners) mm()
--     }
--     update(mm) {
--       var Hm;
--       this.state = {
--         ...this.state,
-- ... (11 more removed lines; see GitHub link above)
-+   },
-+   10626: (mm, xm, Qm) => {
-+     function am(mm, xm, Qm, am) {
-+       return Qm && am ? mm("creatorPayout:buyerYou") : null !== xm && void 0 !== xm ? xm : mm("creatorPayout:buyerDeleted")
-```
-
-#### 130. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18782-L18784` → after: `L2046-L2068`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R2046) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L2046-L2068)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L2046-L2068) · [Before (L18782-L18784)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18782-L18784)
-
-```diff
--     read(mm) {
--       const Hm = null === mm || void 0 === mm ? void 0 : mm.getItem(lm);
--       return Hm ? this.parse(Hm) : null
-+     Qm.d(xm, {
-+       b: () => am
-+     })
-+   },
-+   8555: (mm, xm, Qm) => {
-+     Qm.d(xm, {
-+       d: () => Om
-+     });
-+     var am = Qm(54);
-+     let Xm = null;
-+ 
-+     function Om() {
-+       const [mm, xm] = (0, am.useState)(null);
-+       return (0, am.useEffect)((() => {
-+         let mm = !1;
-+         return Xm ??= Promise.all([Qm.e(103), Qm.e(102), Qm.e(105), Qm.e(104), Qm.e(106), Qm.e(101), Qm.e(39), Qm.e(180)]).then((() => Qm(43434))), Xm.then((Qm => {
-+ ... (7 more added lines; see GitHub link above)
-```
-
-#### 131. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18786-L18794` → after: `L2070-L2078`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R2070) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L2070-L2078)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L2070-L2078) · [Before (L18786-L18794)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18786-L18794)
-
-```diff
--     parse(mm) {
--       try {
--         const Hm = {
--           ...Im,
--           ...JSON.parse(mm)
--         };
--         return Array.isArray(Hm.keys) && Hm.keys.every(sm) ? Hm : (console.warn("AI Helper: saved keys are in a form this version doesn't read"), null)
--       } catch (Hm) {
--         return console.warn("AI Helper: saved keys couldn't be read", Hm instanceof Error ? Hm.name : "error"), null
-+   },
-+   10431: (mm, xm, Qm) => {
-+     function am(mm) {
-+       let xm = Om[mm];
-+       const Qm = mm.split(" ");
-+       if (Qm.splice(Qm.length - 2, 2), Qm.length > 0) {
-+         const mm = Qm.join(" "),
-+           am = Xm[mm];
-+         am && (xm = am)
-```
-
-#### 132. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18797-L18819` → after: `L2082-L2102`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R2082) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L2082-L2102)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L2082-L2102) · [Before (L18797-L18819)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18797-L18819)
-
-```diff
--   }(pm("sessionStorage"), pm("localStorage"));
-- 
--   function Km() {
--     const mm = function() {
--         const [mm, Hm] = (0, dm.useState)(Mm.getState);
--         return (0, dm.useEffect)((() => (Hm(Mm.getState()), Mm.subscribe((() => {
--           Hm(Mm.getState())
--         })))), []), mm
--       }(),
--       Hm = Mm.activeKey();
--     return {
--       ...mm,
--       active: Hm,
--       isSelected: Um => {
--         return (dm = Hm ? mm.selected : null) === (xm = Um) || null !== dm && null !== xm && dm.keyId === xm.keyId && dm.modelId === xm.modelId;
--         var dm, xm
-- ... (7 more removed lines; see GitHub link above)
-+     Qm.d(xm, {
-+       e: () => Om,
-+       f: () => am
-+     });
-+     const Xm = {
-+         Black: [29, 29, 33],
-+         Red: [176, 46, 38],
-+         Green: [94, 124, 22],
-+         Brown: [131, 84, 50],
-+         Blue: [60, 68, 170],
-+         Purple: [137, 50, 184],
-+         Cyan: [22, 156, 156],
-+         "Light Gray": [157, 157, 151],
-+         Gray: [71, 79, 82],
-+         Pink: [243, 139, 170],
-+         Lime: [128, 199, 31],
-+ ... (5 more added lines; see GitHub link above)
-```
-
-#### 133. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18821-L18822` → after: `L2104-L2109`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R2104) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L2104-L2109)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L2104-L2109) · [Before (L18821-L18822)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18821-L18822)
-
-```diff
--       setRemember: mm => {
--         Mm.setRemember(mm)
-+       Om = {
-+         "Wood Helmet": [163, 120, 69],
-+         "Wood Chestplate": [163, 120, 69],
-+         "Wood Leggings": [163, 120, 69],
-+         "Wood Boots": [163, 120, 69],
-+         "Wood Gauntlets": [163, 120, 69]
-```
-
-#### 134. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18824-L18872` → after: `L2111-L2272`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R2111) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L2111-L2272)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L2111-L2272) · [Before (L18824-L18872)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18824-L18872)
-
-```diff
--     }
--   }
--   async function Qm(mm, Hm) {
--     var Um;
--     let {
--       provider: dm,
--       key: xm,
--       baseUrl: Dm,
--       modelName: Bm
--     } = mm;
--     const Pm = null !== (Um = null === Bm || void 0 === Bm ? void 0 : Bm.trim()) && void 0 !== Um ? Um : "";
--     let Lm = [];
--     try {
--       Lm = (await bm(dm, xm, Dm).check(Hm)).models
--     } catch (Fm) {
--       if (!("custom" === dm && Fm instanceof Am.d && ("failed" === Fm.problem || "noModel" === Fm.problem))) throw Fm
-- ... (33 more removed lines; see GitHub link above)
-+   },
-+   10594: (mm, xm, Qm) => {
-+     Qm.d(xm, {
-+       c: () => am
-+     });
-+     const am = {
-+       "skyblock:forged:astral-astral-astral": {
-+         name: "Heart of the Cosmos",
-+         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
-+         damageMultiplier: 1.8,
-+         cooldownMultiplier: .8,
-+         ability: "starfall"
-+       },
-+       "skyblock:forged:astral-moonstone-sanguine": {
-+         name: "Eclipse Edge",
-+         lore: "Moonlight over starlight over blood: the sky goes dark wherever it is drawn.",
-+ ... (146 more added lines; see GitHub link above)
-```
-
-#### 135. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18890-L18902` → after: `L2275-L2290`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R2275) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L2275-L2290)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L2275-L2290) · [Before (L18890-L18902)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18890-L18902)
-
-```diff
--     var Lm, Fm, hm
--   }
-- }, 10302: (mm, Hm, Um) => {
--   Um.d(Hm, {
--     d: () => hm,
--     e: () => Dm,
--     g: () => Bm
--   });
--   Um(10300);
--   var dm = Um(50),
--     xm = Um(8523),
--     Am = Um(1361);
--   const Dm = /\[([^\][\n]{1,200})\]\(([^)\s]{1,500})\)|\*\*([^*]+)\*\*|__([^_]+)__|\*([^*\s][^*]*)\*|`([^`]+)`/g;
-+   },
-+   10417: (mm, xm, Qm) => {
-+     Qm.d(xm, {
-+       b: () => Dm,
-+       c: () => um,
-+       g: () => bm,
-+       h: () => ym,
-+       k: () => em
-+     });
-+     var am = Qm(10422),
-+       Xm = Qm(10439),
-+       Om = Qm(10431),
-+       nm = Qm(123);
-+     const gm = new Set(["Air", "Unloaded", "temp"]),
-+       Ym = /[|_]|^Caught Mob |^Reserved|^UNUSED |Projectile$|placeholder/i,
-+       cm = new Set(am.f);
-```
-
-#### 136. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18904-L18906` → after: `L2292-L2295`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R2292) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L2292-L2295)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L2292-L2295) · [Before (L18904-L18906)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18904-L18906)
-
-```diff
--   function Bm(mm, Hm) {
--     return mm === Hm ? mm : `${mm} (${Hm})`
--   }
-+     function Km(mm) {
-+       var xm;
-+       return !gm.has(mm) && !Ym.test(mm) && (null === (xm = (0, nm.b)(Xm.f, mm)) || void 0 === xm ? void 0 : xm.name) === mm
-+     }
-```
-
-#### 137. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18908-L18920` → after: `L2297-L2298`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R2297) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L2297-L2298)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L2297-L2298) · [Before (L18908-L18920)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18908-L18920)
-
-```diff
--   function Pm(mm) {
--     const Hm = [];
--     let Um = 0;
--     for (const dm of mm.matchAll(Dm)) {
--       dm.index > Um && Hm.push(mm.slice(Um, dm.index));
--       const [, xm, Dm, Pm, Lm, Fm, hm] = dm;
--       void 0 !== xm ? Hm.push(Bm(xm, Dm)) : void 0 !== Pm || void 0 !== Lm ? Hm.push((0, Am.jsx)("strong", {
--         children: null !== Pm && void 0 !== Pm ? Pm : Lm
--       }, dm.index)) : void 0 !== Fm ? Hm.push((0, Am.jsx)("em", {
--         children: Fm
--       }, dm.index)) : Hm.push((0, Am.jsx)("code", {
--         children: hm
--       }, dm.index)), Um = dm.index + dm[0].length
-+     function ym(mm) {
-+       return cm.has(mm)
-```
-
-#### 138. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18925-L18936` → after: `L2301-L2304`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R2301) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L2301-L2304)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L2301-L2304) · [Before (L18925-L18936)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18925-L18936)
-
-```diff
--   function Lm(mm, Hm) {
--     let Um = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
--     const dm = mm.map(((mm, Hm) => (0, Am.jsxs)("li", {
--       children: [Pm(mm.text), mm.children.length > 0 && Lm(mm.children, !1)]
--     }, Hm)));
--     return Hm ? (0, Am.jsx)("ol", {
--       start: Um,
--       children: dm
--     }) : (0, Am.jsx)("ul", {
--       children: dm
--     })
--   }
-+     function em(mm) {
-+       return Km(mm) || ym(mm)
-+     }
-+     const Fm = ["SuperGem", "MemberCore"];
-```
-
-#### 139. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18938-L18985` → after: `L2306-L2307`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R2306) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L2306-L2307)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L2306-L2307) · [Before (L18938-L18985)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18938-L18985)
-
-```diff
--   function Fm(mm, Hm) {
--     switch (mm.kind) {
--       case "heading":
--         return mm.level <= 2 ? (0, Am.jsx)("h3", {
--           children: Pm(mm.text)
--         }, Hm) : (0, Am.jsx)("h4", {
--           children: Pm(mm.text)
--         }, Hm);
--       case "paragraph":
--         return (0, Am.jsx)("p", {
--           children: Pm(mm.text)
--         }, Hm);
--       case "list":
--         return (0, Am.jsx)(dm.Fragment, {
--           children: Lm(mm.items, mm.ordered)
--         }, Hm);
-- ... (32 more removed lines; see GitHub link above)
-+     function bm(mm) {
-+       return Fm.includes(mm)
-```
-
-#### 140. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18987` → after: `L2309`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R2309) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L2309)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L2309) · [Before (L18987)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18987)
-
-```diff
--   }
-+     let Vm = null;
-```
-
-#### 141. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L18989-L19021` → after: `L2311-L2313`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R2311) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L2311-L2313)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L2311-L2313) · [Before (L18989-L19021)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L18989-L19021)
-
-```diff
--   function hm(mm) {
--     let {
--       markdown: Hm
--     } = mm, Um = 0;
--     return (0, Am.jsx)("div", {
--       className: "StudioAiAnswerText",
--       children: (0, xm.G)(Hm).map(((mm, Hm) => {
--         if ("list" !== mm.kind || !mm.ordered) return Um = 0, Fm(mm, Hm);
--         const xm = Um + 1;
--         return Um += mm.items.length, (0, Am.jsx)(dm.Fragment, {
--           children: Lm(mm.items, !0, xm)
--         }, Hm)
--       }))
--     })
--   }
-- }, 8601: (mm, Hm, Um) => {
-- ... (17 more removed lines; see GitHub link above)
-+     function Dm() {
-+       return null === Vm && (Xm.e.finish(), Vm = Object.keys(Xm.f).filter(Km).sort(((mm, xm) => Number(void 0 === Xm.f[mm].type) - Number(void 0 === Xm.f[xm].type)))), Vm
-+     }
-```
-
-#### 142. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L19023-L19025` → after: `L2315-L2336`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R2315) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L2315-L2336)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L2315-L2336) · [Before (L19023-L19025)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L19023-L19025)
-
-```diff
--   function Bm(mm, Hm) {
--     return `${mm.url}${encodeURIComponent(Hm.toWellFormed())}`
--   }
-+     function um(mm) {
-+       var xm, Qm;
-+       return ("GrayscaleArmour" === (null === (xm = (0, nm.b)(Xm.f, mm)) || void 0 === xm ? void 0 : xm.type) || Object.hasOwn(Om.e, mm)) && null !== (Qm = (0, Om.f)(mm)) && void 0 !== Qm ? Qm : null
-+     }
-+   },
-+   10392: (mm, xm, Qm) => {
-+     Qm.d(xm, {
-+       A: () => bm,
-+       C: () => Om,
-+       c: () => Fm,
-+       d: () => Vm,
-+       h: () => em,
-+       l: () => gm,
-+       m: () => ym,
-+       q: () => cm,
-+       s: () => Km,
-+ ... (6 more added lines; see GitHub link above)
-```
-
-#### 143. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L19027-L19034` → after: `L2338-L2339`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R2338) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L2338-L2339)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L2338-L2339) · [Before (L19027-L19034)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L19027-L19034)
-
-```diff
--   function Pm(mm) {
--     const Hm = Bm(xm, mm);
--     return Hm.length <= 3e4 ? {
--       url: Hm,
--       sendsPrompt: !0
--     } : {
--       url: new URL(xm.url).origin,
--       sendsPrompt: !1
-+     function Om(mm) {
-+       return "string" === typeof mm && Xm.test(mm)
-```
-
-#### 144. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L19036-L19040` → after: `L2341-L2358`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R2341) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L2341-L2358)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L2341-L2358) · [Before (L19036-L19040)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L19036-L19040)
-
-```diff
--   }
-- }, 8607: (mm, Hm, Um) => {
--   function dm(mm) {
--     return `#${[0,1,2].map((Hm=>Math.round(Math.min(255,Math.max(0,mm[Hm]))).toString(16).padStart(2,"0"))).join("")}`
--   }
-+     const nm = 40,
-+       gm = 200,
-+       Ym = {
-+         product: {
-+           min: 250,
-+           max: 1e4
-+         },
-+         membership: {
-+           min: 1,
-+           max: 10
-+         }
-+       },
-+       cm = {
-+         product: 30,
-+         membership: 5
-+       },
-+ ... (2 more added lines; see GitHub link above)
-```
-
-#### 145. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L19042-L19062` → after: `L2360-L2362`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R2360) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L2360-L2362)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L2360-L2362) · [Before (L19042-L19062)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L19042-L19062)
-
-```diff
--   function xm(mm) {
--     return [parseInt(mm.slice(1, 3), 16), parseInt(mm.slice(3, 5), 16), parseInt(mm.slice(5, 7), 16)]
--   }
--   Um.d(Hm, {
--     d: () => xm,
--     h: () => dm
--   })
-- }, 55676: (mm, Hm, Um) => {
--   Um.d(Hm, {
--     b: () => Fm,
--     f: () => Bm,
--     j: () => xm,
--     l: () => dm,
--     m: () => Lm
--   });
--   const dm = 10,
-- ... (5 more removed lines; see GitHub link above)
-+     function em(mm) {
-+       return void 0 !== mm.draft && null !== mm.draft && "rejected" !== mm.status
-+     }
-```
-
-#### 146. `bundles/bloxd.io/chunks/js/129.js` (Changed code · before: `L19064-L19066` → after: `L2364-L2385`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15R2364) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-15fdfb9dcde36dc4ffc9dac97475d62bfd3a97319bb5250162bea44784266e15) · [After (L2364-L2385)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/129.js#L2364-L2385) · [Before (L19064-L19066)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/129.js#L19064-L19066)
-
-```diff
--   function Lm(mm) {
--     var Hm, Um, dm, xm, Lm, Fm, hm;
--     return mm.messages.length > Dm || mm.messages.some((mm => mm.content.length > Bm)) || (null !== (Hm = null === (Um = mm.toolsJson) || void 0 === Um ? void 0 : Um.length) && void 0 !== Hm ? Hm : 0) > Pm || (null !== (dm = null === (xm = mm.request) || void 0 === xm ? void 0 :  … [truncated]
-+     function Fm(mm) {
-+       return void 0 === mm.live || null === mm.live
-+     }
-+     const bm = 50,
-+       Vm = 50
-+   },
-+   10422: (mm, xm, Qm) => {
-+     Qm.d(xm, {
-+       c: () => am,
-+       f: () => Xm
-+     });
-+     const am = ["add", "alarm-clock", "angle-double-up", "angle-down", "angle-up", "angles-up", "apple", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows", "arrows-h", "arrows-left-right", "arrow … [truncated]
-+       Xm = ["alarm-clock", "angle-down", "angle-up", "angles-up", "archway", "arrow-down-to-line", "arrow-left", "arrow-right", "arrow-up", "arrow-up-from-line", "arrow-up-right-from-square", "arrows-left-right", "arrows-rotate", "arrows-up-down-left-right", "award", "backpack",  … [truncated]
-+   },
-+   10575: (mm, xm, Qm) => {
-+     Qm.d(xm, {
-+ ... (6 more added lines; see GitHub link above)
-```
-
-## `bloxd.io` · `bundles/bloxd.io/chunks/js/130.js` (sc9uua.5741bbec → f61kqq.249dffbe)
-
-- **File**: `bundles/bloxd.io/chunks/js/130.js` (81 changed item(s) total)
-- **GitHub File Diff**: [View file diff on GitHub](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a)
-
-#### 1. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L2` → after: `L2`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR2) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L2)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L2) · [Before (L2)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L2)
-
-```diff
-- export const ids = [130, 150];
-+ export const ids = [130, 714];
-```
-
-#### 2. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L4` → after: `L4`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR4) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L4)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L4) · [Before (L4)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L4)
-
-```diff
--   14025: (mm, Hm, Um) => {
-+   55420: (mm, xm, Qm) => {
-```
-
-#### 3. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L6` → after: `L6-L12`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR6) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L6-L12)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L6-L12) · [Before (L6)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L6)
-
-```diff
--       d: () => pm
-+       e: () => Fm,
-+       f: () => em,
-+       i: () => ym,
-+       l: () => cm,
-+       m: () => nm,
-+       q: () => Km,
-+       u: () => gm
-```
-
-#### 4. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L8-L240` → after: `L14-L24`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR14) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L14-L24)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L14-L24) · [Before (L8-L240)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L8-L240)
-
-```diff
--     var dm = Um(1544),
--       xm = Um(1314),
--       Am = Um(1319),
--       Dm = Um.n(Am),
--       Bm = Um(50),
--       Pm = Um(1988),
--       Lm = Um(5682),
--       Fm = Um(1471),
--       hm = Um(3431),
--       bm = Um(1957),
--       am = Um(3420),
--       km = Um(5346),
--       Rm = Um(5755),
--       lm = Um(1376),
--       Im = Um(1361);
--     const Nm = 15e3,
-- ... (217 more removed lines; see GitHub link above)
-+     var am = Qm(54),
-+       Xm = Qm(55384),
-+       Om = Qm(55395);
-+     const nm = new class {
-+       constructor() {
-+         this.status = null, this.listeners = new Set, this.statusRequest = new Xm.ServerBotStatusRequest("/ai-helper/bot-xd/status", "Bot.xd", (mm => {
-+           this.setStatus(mm)
-+         }), (() => {
-+           this.setStatus(null)
-+         })), this.getStatus = () => this.status, this.subscribe = mm => (this.listeners.add(mm), () => {
-+           this.listeners.delete(mm)
-```
-
-#### 5. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L242-L243` → after: `L26-L34`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR26) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L26-L34)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L26-L34) · [Before (L242-L243)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L242-L243)
-
-```diff
--       })
--     }
-+       }
-+       setStatus(mm) {
-+         this.status = mm;
-+         for (const xm of this.listeners) xm()
-+       }
-+       refresh() {
-+         return this.statusRequest.run()
-+       }
-+     };
-```
-
-#### 6. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L245-L290` → after: `L36-L40`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR36) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L36-L40)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L36-L40) · [Before (L245-L290)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L245-L290)
-
-```diff
--     function Mm(mm) {
--       let {
--         event: Hm,
--         progress: Um
--       } = mm;
--       const {
--         t: dm
--       } = (0, Fm.I)(), xm = null !== Um && Hm.prizeGoals.some(((mm, Hm) => Um[Hm] >= mm.target));
--       let Am = 1 === Hm.prizeGoals.length ? "gameEvents:goalHeading" : "gameEvents:goalsHeading";
--       return xm && (Am = "gameEvents:prizeEarned"), (0, Im.jsxs)("div", {
--         className: "GameEventPanelGoals",
--         children: [(0, Im.jsx)("div", {
--           className: "GameEventPanelGoalsHeading",
--           children: dm(Am)
--         }), (0, Im.jsx)("div", {
--           className: "GameEventPanelGoalRow",
-- ... (30 more removed lines; see GitHub link above)
-+     function gm() {
-+       const [mm, xm] = (0, am.useState)(nm.getStatus);
-+       return (0, am.useEffect)((() => (xm(nm.getStatus()), nm.subscribe((() => {
-+         xm(nm.getStatus())
-+       })))), []), mm
-```
-
-#### 7. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L331-L426` → after: `L43-L45`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR43) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L43-L45)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L43-L45) · [Before (L331-L426)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L331-L426)
-
-```diff
--     function Tm(mm) {
--       let {
--         gameNameWithVariation: Hm
--       } = mm;
--       const Um = (0, Zm.E)(Hm),
--         [dm, xm] = (0, Im.useState)(null);
--       if ((0, Im.useEffect)((() => {
--           if (!Um) return;
--           let mm = !0;
--           return Promise.all([(0, Cm.h)(Um), (0, om.g)()]).then((Hm => {
--             let [Um] = Hm;
--             mm && xm(Um)
--           })).catch((mm => {
--             console.error(`Failed to load the page copy for ${Um.name}`, mm)
--           })), () => {
--             mm = !1
-- ... (80 more removed lines; see GitHub link above)
-+     function Ym(mm, xm) {
-+       const Qm = (0, Om.P)(mm.resetsAt, xm);
-+       return null === Qm ? "" : ` ${Qm}.`
-```
-
-#### 8. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L490-L505` → after: `L48-L60`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR48) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L48-L60)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L48-L60) · [Before (L490-L505)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L490-L505)
-
-```diff
--     function gm() {
--       const mm = [...arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Sm].sort(((mm, Hm) => mm.mmr - Hm.mmr)),
--         Hm = [];
--       for (let Am = 0; Am < mm.length; Am++) {
--         var Um, dm, xm;
--         const Dm = null !== (Um = mm[Am].divisions) && void 0 !== Um ? Um : 1,
--           Bm = mm[Am].mmr,
--           Pm = null !== (dm = null === (xm = mm[Am + 1]) || void 0 === xm ? void 0 : xm.mmr) && void 0 !== dm ? dm : 1 / 0;
--         for (let Um = 0; Um < Dm; Um++) Hm.push({
--           name: 1 === Dm ? mm[Am].name : `${mm[Am].name} ${rm[Um]}`,
--           shorthand: 1 === Dm ? "" : rm[Um],
--           color: mm[Am].color,
--           icon: mm[Am].icon,
--           min: 1 === Dm ? Bm : Math.round(Bm + (Pm - Bm) * Um / Dm),
--           max: 1 === Dm ? Pm : Math.round(Bm + (Pm - Bm) * (Um + 1) / Dm)
--         })
-+     function cm(mm) {
-+       var xm;
-+       let Qm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
-+       switch (mm.availability) {
-+         case "guest":
-+           return "Sign in and play for a week to use Bot.xd.";
-+         case "tooNew":
-+           return `Bot.xd unlocks in ${(0,Om.g)((null!==(xm=mm.availableFrom)&&void 0!==xm?xm:Qm)-Qm)}.`;
-+         case "noUsageLeft":
-+           return `You've used this week's Bot.xd usage.${Ym(mm,Qm)}`;
-+         case "ok":
-+         case "unavailable":
-+           return null
-```
-
-#### 9. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L510-L519` → after: `L64-L76`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR64) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L64-L76)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L64-L76) · [Before (L510-L519)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L510-L519)
-
-```diff
--     function ym() {
--       let mm = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : gm();
--       const Hm = [];
--       for (const Um of mm) {
--         const mm = "" === Um.shorthand ? Um.name : Um.name.slice(0, -(Um.shorthand.length + 1)),
--           dm = Hm[Hm.length - 1];
--         (null === dm || void 0 === dm ? void 0 : dm.name) === mm ? dm.tiers.push(Um) : Hm.push({
--           name: mm,
--           tiers: [Um]
--         })
-+     function Km(mm) {
-+       var xm;
-+       let Qm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
-+       switch (mm.availability) {
-+         case "guest":
-+           return !0;
-+         case "tooNew":
-+           return (null !== (xm = mm.availableFrom) && void 0 !== xm ? xm : 0) > Qm;
-+         case "noUsageLeft":
-+           return mm.resetsAt > Qm;
-+         case "ok":
-+         case "unavailable":
-+           return !1
-```
-
-#### 10. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L595-L602` → after: `L81`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR81) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L81)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L81) · [Before (L595-L602)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L595-L602)
-
-```diff
--       let {
--         icon: Hm
--       } = mm;
--       return Object.hasOwn(FH, Hm) ? (0, um.jsx)(lH, {
--         icon: Hm
--       }, Hm) : (0, um.jsx)(IH, {
--         url: LH[Hm]
--       })
-+       return `This needs more Bot.xd usage than you have left. Start a new chat or ask in fewer words.${Ym(mm,arguments.length>1&&void 0!==arguments[1]?arguments[1]:Date.now())}`
-```
-
-#### 11. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L606-L632` → after: `L85`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR85) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L85)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L85) · [Before (L606-L632)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L606-L632)
-
-```diff
--       let {
--         icon: Hm
--       } = mm;
--       const [Um, dm] = (0, Im.useState)(null), [xm, Am] = (0, Im.useState)(!1);
--       return (0, Im.useEffect)((() => {
--         let mm = !0;
--         return function(mm) {
--           let Hm = aH.get(mm);
--           return void 0 === Hm && (Hm = (0, Ym.c)().then((Hm => {
--             let {
--               drawBlockIcon: Um
--             } = Hm;
--             return Um(mm, hH, bH, (() => FH[mm]))
--           })).then((mm => mm.toDataURL())), aH.set(mm, Hm), Hm.catch((() => {
--             aH.delete(mm)
--           }))), Hm
-- ... (11 more removed lines; see GitHub link above)
-+       return "guest" === (null === mm || void 0 === mm ? void 0 : mm.availability) ? "Log in to use Bot.xd." : null
-```
-
-#### 12. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L636-L648` → after: `L89-L91`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR89) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L89-L91)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L89-L91) · [Before (L636-L648)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L636-L648)
-
-```diff
--       let {
--         url: Hm,
--         smooth: Um = !1
--       } = mm;
--       return (0, um.jsx)("span", {
--         className: Rm()("RankedTierIcon", {
--           RankedTierIconSmooth: Um
--         }),
--         style: void 0 === Hm ? void 0 : {
--           backgroundImage: `url("${Hm}")`
--         },
--         "aria-hidden": "true"
--       })
-+       var xm, Qm;
-+       const am = null === mm ? "" : null !== (xm = cm(mm)) && void 0 !== xm ? xm : "ok" === mm.availability ? (0, Om.B)(mm) : "";
-+       return null !== (Qm = em(mm)) && void 0 !== Qm ? Qm : `Bloxd's own AI. ${am}`.trim()
-```
-
-#### 13. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L652-L665` → after: `L151-L157`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR151) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L151-L157)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L151-L157) · [Before (L652-L665)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L652-L665)
-
-```diff
--       let {
--         name: Hm,
--         color: Um
--       } = mm;
--       const dm = Hm === kH;
--       return (0, um.jsx)("span", {
--         className: Rm()("RankedTierName", {
--           RankedTierNameTop: dm
--         }),
--         style: dm ? void 0 : {
--           color: (0, wm.e)(Um)
--         },
--         children: Hm
--       })
-+       return mm > 36e5
-+     }
-+ 
-+     function nm(mm, xm) {
-+       var Qm;
-+       const am = null === (Qm = mm.headers.get(xm)) || void 0 === Qm ? void 0 : Qm.trim();
-+       return void 0 !== am && /^\d+$/.test(am) ? Number(am) : null
-```
-
-#### 14. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L671-L675` → after: `L161-L163`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR161) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L161-L163)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L161-L163) · [Before (L671-L675)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L671-L675)
-
-```diff
--       let {
--         min: Hm,
--         max: Um
--       } = mm;
--       return Um === 1 / 0 ? `${Hm}+` : `${Hm}\u2013${Um-1}`
-+       var xm;
-+       const Qm = null !== (xm = nm(mm, "retry-after")) && void 0 !== xm ? xm : nm(mm, "ratelimit-reset");
-+       return null === Qm ? null : 1e3 * Qm
-```
-
-#### 15. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L678-L733` → after: `L166-L167`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR166) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L166-L167)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L166-L167) · [Before (L678-L733)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L678-L733)
-
-```diff
--     function KH() {
--       const {
--         t: mm
--       } = (0, Lm.I)();
--       return (0, um.jsxs)(um.Fragment, {
--         children: [(0, um.jsx)(pH.b, {
--           children: mm("homePage:rankGuide")
--         }), (0, um.jsx)("div", {
--           className: "RankGuideScroller",
--           children: (0, um.jsxs)("table", {
--             className: "RankGuide",
--             children: [(0, um.jsx)("thead", {
--               children: (0, um.jsxs)("tr", {
--                 children: [(0, um.jsx)("th", {
--                   scope: "col",
--                   children: mm("homePage:rankGuideRank")
-- ... (40 more removed lines; see GitHub link above)
-+     function Ym(mm, xm) {
-+       return `${function(mm){var xm;if("string"===typeof mm)return mm;if(429!==mm.status)return`http-${mm.status}`;if(Om(null!==(xm=gm(mm))&&void 0!==xm?xm:0))return"yearly-limit";const Qm=nm(mm,"retry-after");return null===Qm?"busy":`busy-ra${Qm}`}(xm)}__${mm.replace(/[^A-Za-z0- … [truncated]
-```
-
-#### 16. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L735` → after: `L169-L189`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR169) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L169-L189)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L169-L189) · [Before (L735)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L735)
-
-```diff
--     let QH = !1;
-+     new class {
-+       constructor(mm) {
-+         this.loadReporter = mm, this.reportedCodes = new Set
-+       }
-+       report(mm, xm) {
-+         const Qm = Ym(mm, xm);
-+         "undefined" === typeof window || this.reportedCodes.has(Qm) || this.reportedCodes.size >= 2 || (this.reportedCodes.add(Qm), this.loadReporter().then((xm => {
-+           let {
-+             reportCappedWasmFailure: am
-+           } = xm;
-+           am("ai_helper_failed", `World Code AI: ${mm} failed`, Qm)
-+         })).catch((mm => {
-+           console.error("World Code AI: couldn't report a failure", mm)
-+         })))
-+       }
-+     }((() => Qm.e(306).then((() => Qm(41923)))));
-+ ... (5 more added lines; see GitHub link above)
-```
-
-#### 17. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L737-L745` → after: `L191-L201`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR191) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L191-L201)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L191-L201) · [Before (L737-L745)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L737-L745)
-
-```diff
--     function qH() {
--       if (QH) return;
--       QH = !0;
--       sH.NotificationProvider.showCustomPopup({
--         body: (0, um.jsx)(KH, {}),
--         middleScreenPopupClassName: "RankGuidePopup"
--       }).getResult().then((() => {
--         QH = !1
--       }))
-+     function bm(mm) {
-+       var xm;
-+       return {
-+         format: null !== (xm = mm.callFormat) && void 0 !== xm ? xm : "simple",
-+         nativeTools: !0 === mm.nativeTools
-+       }
-+     }
-+     class Vm extends Error {
-+       constructor(mm, xm) {
-+         super(`World Code AI ${mm}`), this.reason = mm, this.why = xm
-+       }
-```
-
-#### 18. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L750` → after: `L205-L219`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR205) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L205-L219)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L205-L219) · [Before (L750)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L750)
-
-```diff
--       return `rankedStandingLines:${mm}`
-+       switch (mm) {
-+         case "busy":
-+           return "Bot.xd is busy right now.";
-+         case "tooLarge":
-+         case "failed":
-+           return "The AI couldn't answer this time. Try again, or ask in fewer words.";
-+         case "timeout":
-+           return "Bot.xd was thinking for too long and timed out.";
-+         case "turnedAway":
-+           return "Bot.xd was unable to answer.";
-+         case "unavailable":
-+           return "Bot.xd (free) can't answer for now.";
-+         case "checkUnavailable":
-+           return "The safety check isn't available right now."
-+       }
-```
-
-#### 19. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L754-L756` → after: `L223-L228`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR223) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L223-L228)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L223-L228) · [Before (L754-L756)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L754-L756)
-
-```diff
--       try {
--         localStorage.setItem(vH(mm), String(Hm))
--       } catch {}
-+       var Qm, am, Xm, Om, nm;
-+       const gm = mm[null !== (Qm = xm.index) && void 0 !== Qm ? Qm : 0] ??= {
-+         name: "",
-+         args: ""
-+       };
-+       gm.name += null !== (am = null === (Xm = xm.function) || void 0 === Xm ? void 0 : Xm.name) && void 0 !== am ? am : "", gm.args += null !== (Om = null === (nm = xm.function) || void 0 === nm ? void 0 : nm.arguments) && void 0 !== Om ? Om : ""
-```
-
-#### 20. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L760-L770` → after: `L232-L244`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR232) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L232-L244)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L232-L244) · [Before (L760-L770)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L760-L770)
-
-```diff
--       var Hm;
--       let {
--         standing: Um
--       } = mm;
--       const {
--         t: dm
--       } = (0, Lm.I)(), xm = cH.find((mm => {
--         let {
--           name: Hm
--         } = mm;
--         return Hm === Um.tierName
-+       return "mcp" === mm ? "simple" : mm
-+     }
-+ 
-+     function tm(mm, xm, Qm, am) {
-+       let Xm = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-+       return Jm(mm, xm, Qm, Pm(am), Xm).answer
-+     }
-+ 
-+     function Jm(mm, xm, Qm, Xm, Om) {
-+       let nm = !1;
-+       const gm = Qm.flatMap((mm => {
-+         const xm = (0, em.l)(mm.name, mm.args);
-+         return nm ||= null === xm && (0, em.t)(mm.name), null === xm ? [] : [(0, Fm.n)((0, am.b)(Xm), xm.name, xm.args)]
-```
-
-#### 21. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L772-L791` → after: `L246-L327`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR246) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L246-L327)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L246-L327) · [Before (L772-L791)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L772-L791)
-
-```diff
--       return (0, um.jsxs)("span", {
--         className: "RankedStanding",
--         children: [(0, um.jsx)(Gm.d, {
--           name: "pc" === Um.inputClass ? "desktop" : "mobile-screen-button",
--           className: "RankedStandingDevice"
--         }), (0, um.jsx)("span", {
--           className: "RankedStandingDeviceName",
--           children: "pc" === Um.inputClass ? dm("homePage:rankedOnPc") : dm("homePage:rankedOnPhone")
--         }), xm && (0, um.jsx)(RH, {
--           icon: xm.icon
--         }), null !== Um.tierName && null !== Um.tierColor ? (0, um.jsx)(NH, {
--           name: Um.tierName,
--           color: Um.tierColor
--         }) : (0, um.jsx)("span", {
--           children: dm("homePage:rankedUnranked")
--         }), (0, um.jsx)("span", {
-- ... (4 more removed lines; see GitHub link above)
-+       let Ym = !1;
-+       return 0 !== gm.length || 0 !== (0, em.m)(mm, Xm).length || mm.includes("```") || (gm.push(...Om ? [] : (0, em.e)(xm, Xm, cm.q)), Ym = gm.length > 0), {
-+         answer: [mm, ...gm].join("\n\n").trim(),
-+         hasCallsFromReasoning: Ym,
-+         hasUnreadableEdit: nm
-+       }
-+     }
-+     async function Am(mm, xm) {
-+       const Qm = mm.getReader(),
-+         am = new TextDecoder;
-+       let Xm = "";
-+       for (;;) {
-+         const {
-+           done: mm,
-+           value: Om
-+         } = await Qm.read();
-+ ... (66 more added lines; see GitHub link above)
-```
-
-#### 22. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L796` → after: `L332-L335`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR332) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L332-L335)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L332-L335) · [Before (L796)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L796)
-
-```diff
--         gameNameWithVariation: Hm
-+         words: xm,
-+         isCutShort: Qm,
-+         hasUnreadableEdit: am,
-+         leavesCodeSame: Xm
-```
-
-#### 23. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L798-L849` → after: `L337-L371`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR337) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L337-L371)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L337-L371) · [Before (L798-L849)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L798-L849)
-
-```diff
--       const {
--         t: Um
--       } = (0, Lm.I)(), {
--         userContext: dm,
--         isUserContextUpdating: xm
--       } = (0, Km.e)(), Am = (0, Em.xb)(Hm), Dm = (0, Em.Db)(Hm) === Vm && function(mm) {
--         return Wm.includes(mm)
--       }(Am), [Bm, Pm] = (0, Im.useState)(null), Fm = `${dm.getPlayerName()}|${Hm}`;
--       (0, Im.useEffect)((() => {
--         let mm = !0;
--         return Dm && !xm && async function(mm, Hm) {
--           try {
--             const Um = await (0, fm.postJsonWithMetricsCookiesAndJsonResponse)(`${Om.clientSideServerUrls.indexUrl}/index/ranked/standing`, {
--               variation: Hm
--             }, {
--               retries: 1
-- ... (36 more removed lines; see GitHub link above)
-+       return !Qm && (!0 === am || Xm || Gm(xm) && !xm.includes("?"))
-+     }
-+   },
-+   55377: (mm, xm, Qm) => {
-+     Qm.d(xm, {
-+       c: () => Km
-+     });
-+     var am = Qm(55391),
-+       Xm = Qm(55384);
-+     const Om = 15e3,
-+       nm = am.c;
-+     let gm = [],
-+       Ym = 0,
-+       cm = null;
-+ 
-+     function Km() {
-+ ... (19 more added lines; see GitHub link above)
-```
-
-#### 24. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L851-L863` → after: `L373-L394`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR373) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L373-L394)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L373-L394) · [Before (L851-L863)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L851-L863)
-
-```diff
--       }
--       return 0 === hm.length ? null : (0, um.jsxs)("button", {
--         ref: bm,
--         type: "button",
--         className: "RankedStandings",
--         "aria-haspopup": "dialog",
--         onClick: qH,
--         children: [(0, um.jsx)("span", {
--           className: "RankedStandingsLabel",
--           children: Um("homePage:rankGuide")
--         }), hm.map((mm => (0, um.jsx)(tH, {
--           standing: mm
--         }, mm.inputClass)))]
-+       } catch {}
-+     }
-+   },
-+   55384: (mm, xm, Qm) => {
-+     Qm.r(xm), Qm.d(xm, {
-+       ServerBotStatusRequest: () => Om,
-+       postToGameServer: () => Xm
-+     });
-+     var am = Qm(23);
-+     async function Xm(mm, xm, am) {
-+       const [{
-+         clientSideServerUrls: Xm
-+       }, {
-+         postJsonWithMetricsCookiesAndJsonResponse: Om
-+       }, {
-+         gameBridge: nm
-+ ... (6 more added lines; see GitHub link above)
-```
-
-#### 25. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L866-L891` → after: `L397-L472`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR397) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L397-L472)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L397-L472) · [Before (L866-L891)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L866-L891)
-
-```diff
--     var ZH = Um(7897),
--       CH = Um(92),
--       nH = Um(1988),
--       oH = Um(7834),
--       zH = Um(2242),
--       JH = Um(2008),
--       uH = Um(1997),
--       TH = Um(2136),
--       eH = Um(1327),
--       SH = Um(3230),
--       rH = Um(3420),
--       gH = Um(785),
--       yH = Um(144),
--       EH = Um(1299),
--       VH = Um(2028),
--       WH = Um(1181),
-- ... (10 more removed lines; see GitHub link above)
-+     class Om {
-+       constructor(mm, xm, Qm, Xm) {
-+         let Om;
-+         this.path = mm, this.botName = xm, this.onStatus = Qm, this.pending = null, am.k.subscribe("userContextUpdated", (mm => {
-+           let {
-+             whamm: xm
-+           } = mm;
-+           void 0 !== Om && xm !== Om && Xm(), Om = xm
-+         }))
-+       }
-+       run() {
-+         let {
-+           fresh: mm
-+         } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
-+           fresh: !1
-+         };
-+ ... (60 more added lines; see GitHub link above)
-```
-
-#### 26. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L894-L905` → after: `L475-L523`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR475) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L475-L523)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L475-L523) · [Before (L894-L905)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L894-L905)
-
-```diff
--       let {
--         preview: Hm,
--         isBroken: Um
--       } = mm;
--       const dm = null === Hm ? null : (0, Dm.g)(Hm, "small"),
--         xm = (0, Am.e)(null !== dm && void 0 !== dm ? dm : Dm.n);
--       return null === Hm ? (0, um.jsx)("div", {
--         className: Rm()("FeaturedGamesPopupSlotThumbnail FeaturedGamesPopupSlotThumbnailEmpty", {
--           FeaturedGamesPopupSlotThumbnailBroken: Um
--         }),
--         children: (0, um.jsx)(Gm.d, {
--           name: Um ? "triangle-exclamation" : "star"
-+       if ("deepseek" !== mm) return !0;
-+       try {
-+         return "undefined" !== typeof window && "1" === window.localStorage.getItem(em)
-+       } catch {
-+         return !1
-+       }
-+     }
-+ 
-+     function bm() {
-+       try {
-+         window.localStorage.setItem(em, "1")
-+       } catch {}
-+     }
-+ 
-+     function Vm() {
-+       try {
-+ ... (33 more added lines; see GitHub link above)
-```
-
-#### 27. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L907-L913` → after: `L525-L528`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR525) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L525-L528)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L525-L528) · [Before (L907-L913)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L907-L913)
-
-```diff
--       }) : (0, um.jsx)("div", {
--         className: Rm()("FeaturedGamesPopupSlotThumbnail", Pm.k),
--         style: (0, Pm.g)(xm),
--         role: "img",
--         "aria-label": Hm.name,
--         children: (0, um.jsx)(Pm.e, {
--           image: xm
-+       }
-+       unpick() {
-+         this.update({
-+           picked: !1
-```
-
-#### 28. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L915` → after: `L530-L579`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR530) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L530-L579)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L530-L579) · [Before (L915)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L915)
-
-```diff
--       })
-+       }
-+       setStatus(mm) {
-+         const xm = this.state.picked && km(mm, this.state) && Fm(mm.provider);
-+         this.update({
-+           status: mm,
-+           picked: xm
-+         })
-+       }
-+       setCanBuySuperRank(mm) {
-+         this.updateBuying({
-+           canBuySuperRank: mm
-+         })
-+       }
-+       setHoldsSuperGems(mm) {
-+         this.updateBuying({
-+           holdsSuperGems: mm
-+ ... (34 more added lines; see GitHub link above)
-```
-
-#### 29. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L919-L1025` → after: `L584-L596`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR584) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L584-L596)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L584-L596) · [Before (L919-L1025)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L919-L1025)
-
-```diff
--       let {
--         schematicId: Hm,
--         gameName: Um
--       } = mm;
--       const {
--         userContext: dm
--       } = (0, Km.e)(), Am = (0, UU.b)(), [Dm, Bm] = (0, Im.useState)(null), [Pm, Lm] = (0, Im.useState)(null), [Fm, hm] = (0, Im.useState)(!1), bm = (0, Im.useCallback)((() => {
--         Lm(null), nH.d.getFeaturedGames(dm).then((mm => {
--           Am.current && Bm(mm.slots)
--         })).catch((mm => {
--           console.error("Failed to get featured games", mm), Am.current && Lm("Failed to load featured games")
--         }))
--       }), [dm, Am]);
--       (0, Im.useEffect)((() => {
--         bm()
--       }), [bm]);
-- ... (91 more removed lines; see GitHub link above)
-+       let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
-+       if (null === mm) return "Checking whether Super Bot.xd can answer for you\u2026";
-+       switch (mm.availability) {
-+         case "ok":
-+           return null;
-+         case "guest":
-+         case "tooNew":
-+           return Pm;
-+         case "noUsageLeft":
-+           return mm.isSuper ? `You've used this week's Super Bot.xd usage. It comes back ${function(mm,xm){const Qm=Math.ceil((mm-xm)/36e5);if(Qm<=24)return Qm<=1?"within the hour":`in ${Qm} hours`;return`in ${Um(mm-xm)}`}(mm.resetsAt,xm)}.` : Pm;
-+         case "unavailable":
-+           return "Super Bot.xd can't answer right now. Try again later."
-+       }
-```
-
-#### 30. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L1034-L1037` → after: `L606-L607`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR606) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L606-L607)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L606-L607) · [Before (L1034-L1037)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L1034-L1037)
-
-```diff
--         customLobbies: Hm,
--         favouriteLobbies: Um,
--         toggleLikeLobby: dm,
--         showReport: xm
-+         canBuySuperRank: am,
-+         holdsSuperGems: Xm
-```
-
-#### 31. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L1039-L1055` → after: `L609`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR609) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L609)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L609) · [Before (L1039-L1055)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L1039-L1055)
-
-```diff
--       const [Am, Dm] = (0, Im.useState)(PU);
--       return (0, Im.useEffect)((() => {
--         if (Am >= Hm.length) return;
--         let mm = !0;
--         return (0, om.g)().then((() => {
--           mm && Dm(Am + LU)
--         })), () => {
--           mm = !1
--         }
--       }), [Am, Hm.length]), (0, um.jsx)(um.Fragment, {
--         children: Hm.slice(0, Am).map((mm => (0, um.jsx)(BU.f, {
--           customLobby: mm,
--           favouriteLobbies: Um,
--           toggleLikeLobby: dm,
--           showReport: xm
--         }, mm.name)))
-- ... (1 more removed lines; see GitHub link above)
-+       return (!1 !== am || !0 === Xm) && (null !== (Qm = null === mm || void 0 === mm ? void 0 : mm.usagePointsPerGem) && void 0 !== Qm ? Qm : 0) > 0
-```
-
-#### 32. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L1090-L1107` → after: `L613-L620`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR613) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L613-L620)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L613-L620) · [Before (L1090-L1107)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L1090-L1107)
-
-```diff
--       const Um = YH.g[mm.schematicId];
--       return {
--         listedVariations: [],
--         backgroundImage: (0, Dm.g)(mm, "large"),
--         badges: (0, hm.filterBadges)(null === Um || void 0 === Um ? void 0 : Um.badges),
--         category: mm.gameCategory,
--         title: void 0 !== (null === Um || void 0 === Um ? void 0 : Um.title) ? Hm(Um.title) : mm.name,
--         variationTitle: null,
--         description: void 0 !== (null === Um || void 0 === Um ? void 0 : Um.description) ? Hm(Um.description) : mm.description,
--         ownerSocialPreviewWithoutLocation: "owner" in mm ? mm.owner : null,
--         ccu: mm.ccu,
--         favourites: mm.favourites,
--         isFavourite: null,
--         useRejoinLastLobbyButton: "persistWorld" in mm ? mm.persistWorld : null,
--         showWorldsInsteadOfCustomLobbies: !1,
--         canCreateCustomLobbies: !0,
-- ... (2 more removed lines; see GitHub link above)
-+       return Am(mm, xm) && ("noUsageLeft" === mm.availability || "guest" === mm.availability || "tooNew" === mm.availability)
-+     }
-+ 
-+     function km(mm, xm) {
-+       return "ok" === mm.availability || Zm(mm, {
-+         ...xm,
-+         holdsSuperGems: !1 !== xm.holdsSuperGems
-+       }) || !1 !== xm.canBuySuperRank && Jm(mm)
-```
-
-#### 33. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L1111-L1118` → after: `L624`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR624) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L624)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L624) · [Before (L1111-L1118)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L1111-L1118)
-
-```diff
--       var Hm, Um, dm;
--       return null !== (Hm = null !== (Um = (0, pU.l)() ? function(mm) {
--         for (const [Hm, Um] of Object.entries(MU)) {
--           const dm = [Hm, ...Um.map((mm => (0, Em.zb)(Hm, mm)))];
--           if (dm.includes(mm)) return dm
--         }
--         return null
--       }(mm) : null) && void 0 !== Um ? Um : null === (dm = YH.b[mm]) || void 0 === dm ? void 0 : dm.listedVariations) && void 0 !== Hm ? Hm : null
-+       return Zm(mm.status, mm) || !0 === mm.canBuySuperRank && Jm(mm.status)
-```
-
-#### 34. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L1122-L1130` → after: `L627-L628`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR627) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L627-L628)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L627-L628) · [Before (L1122-L1130)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L1122-L1130)
-
-```diff
--     function XU() {
--       const {
--         gameNameWithVariation: mm
--       } = (0, JH.A)();
--       if ((0, Im.useEffect)(kU.u, []), mm && (0, gH.r)(mm)) return (0, um.jsx)(tU, {
--         urlId: mm
--       }, mm);
--       const Hm = mm && (0, yH.i)(mm) ? mm : "firstParty";
--       return (0, um.jsx)(ZU, {}, Hm)
-+     function Sm(mm) {
-+       return om(mm) ? null : tm(mm.status)
-```
-
-#### 35. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L1134-L1170` → after: `L632-L654`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR632) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L632-L654)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L632-L654) · [Before (L1134-L1170)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L1134-L1170)
-
-```diff
--       let {
--         urlId: Hm
--       } = mm;
--       const {
--         t: Um
--       } = (0, Lm.I)(), {
--         userContext: dm,
--         isUserContextUpdating: xm
--       } = (0, Km.e)(), Am = (0, Im.useMemo)((() => (0, zH.k)(Hm)), [Hm]);
--       (0, Im.useMemo)((() => {
--         if (null === Am) return;
--         const mm = fm.userContextManager.peekCurrentUserContext();
--         (null !== mm ? nH.d.getGame(mm, Am.schematicId) : fm.userContextManager.getCurrentUserContext().then((mm => nH.d.getGame(mm, Am.schematicId)))).catch((mm => {
--           null === (0, nH.h)(mm) && console.error(`Failed to get the custom game ${Am.schematicId}`, mm), (0, zH.h)(Hm)
--         }))
--       }), [Am, Hm]);
-- ... (21 more removed lines; see GitHub link above)
-+       const xm = Zm(mm.status, mm) ? null : tm(mm.status);
-+       return null !== xm && void 0 !== xm ? xm : `Bloxd's better AI. ${mm.status?fm(mm.status):""}`.trim()
-+     }
-+ 
-+     function rm(mm) {
-+       return null === mm.status || null === Sm(mm) ? mm.picked ? "Try again to ask Super Bot.xd." : "Pick Super Bot.xd in the AI model menu, then try again." : mm.status.isSuper || "unavailable" === mm.status.availability ? "Use your own API key to keep going." : "Get Hyper Rank  … [truncated]
-+     }
-+ 
-+     function dm(mm) {
-+       return mm.picked && null === Sm(mm)
-+     }
-+ 
-+     function sm(mm) {
-+       return mm.picked && om(mm)
-+     }
-+ 
-+ ... (7 more added lines; see GitHub link above)
-```
-
-#### 36. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L1174` → after: `L658`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR658) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L658)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L658) · [Before (L1174)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L1174)
-
-```diff
--       (0, uH.navigateToHomePage)(), (0, sU.i)(mm, Hm)
-+       return mm <= xm ? null : `Limit resets in ${(0,nm.c)(Math.ceil((mm-xm)/6e4))}`
-```
-
-#### 37. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L1178-L1222` → after: `L662-L716`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR662) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L662-L716)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L662-L716) · [Before (L1178-L1222)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L1178-L1222)
-
-```diff
--       var Hm, Um, Bm, km, Cm, nm, om, zm;
--       let {
--         gameNameWithVariation: Jm,
--         knownCustomGame: em = null
--       } = mm;
--       const {
--         t: Sm
--       } = (0, Lm.I)();
--       (0, GH.g)();
--       const rm = (0, GH.j)(),
--         {
--           userContext: gm,
--           isUserContextUpdating: ym
--         } = (0, Km.e)(),
--         Vm = (0, aU.d)(),
--         Wm = (0, uH.useNavigatePreserveSearch)(),
-- ... (29 more removed lines; see GitHub link above)
-+       const xm = Math.max(1, Math.ceil(mm / Xm.e));
-+       return 1 === xm ? "1 day" : `${xm} days`
-+     }
-+     const Nm = ["busy", "tooLong", "tooLarge"];
-+ 
-+     function wm(mm) {
-+       return Nm.includes(mm)
-+     }
-+ 
-+     function Im(mm) {
-+       switch (mm) {
-+         case "busy":
-+           return "Super Bot.xd is busy right now.";
-+         case "tooLong":
-+           return "That message is too big for your Super Bot.xd usage.";
-+         case "tooLarge":
-+ ... (39 more added lines; see GitHub link above)
-```
-
-#### 38. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L1224-L1255` → after: `L718-L767`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR718) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L718-L767)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L718-L767) · [Before (L1224-L1255)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L1224-L1255)
-
-```diff
--       mH = wm.gameNameWithVariation, (0, Im.useEffect)((() => {
--         if (!IU.i.has(mH)) return NU.d.setViewingGame(mH), () => {
--           NU.d.setViewingGame(null)
--         }
--       }), [mH]);
--       const [HH, UH] = (0, Im.useState)(""), dH = Im.useRef(null), [xH, AH] = (0, Im.useState)(), DH = (0, yH.i)(Ym.gameNameWithVariation), BH = (0, Im.useMemo)((() => DH ? null : function(mm, Hm, Um) {
--         var dm, xm;
--         const Am = YH.b[mm];
--         return (0, KU.L)(Am) ? null : {
--           listedVariations: cU(mm),
--           backgroundImage: (0, Dm.k)(mm, (0, Dm.c)(Am)),
--           badges: (0, hm.filterBadges)(Am.badges),
--           category: Am.type,
--           title: Um(Am.title),
--           variationTitle: Am.variationTitle ? Um(Am.variationTitle) : null,
--           description: Um(Am.description),
-- ... (16 more removed lines; see GitHub link above)
-+       const am = mm.getPropertiesOfType(mm.getNonNullableType(xm)),
-+         Xm = null !== (Qm = am.find((mm => "color" === mm.name))) && void 0 !== Qm ? Qm : am[0];
-+       if (!Xm) return;
-+       const Om = mm.typeToString(mm.getNonNullableType(mm.getTypeOfSymbol(Xm))),
-+         nm = "color" === Xm.name ? '"red"' : Om.includes("number") ? "1" : "boolean" === Om ? "true" : '"..."';
-+       return `{ ${Xm.name}: ${nm} }`
-+     }
-+ 
-+     function Km(mm) {
-+       const xm = mm.replace(/\s+/g, " ");
-+       return xm.length > 40 ? `${xm.slice(0,37)}...` : xm
-+     }
-+ 
-+     function ym(mm) {
-+       return mm.isUnion() ? mm.types.every((mm => 0 !== (mm.flags & Xm().TypeFlags.Object))) : 0 !== (mm.flags & Xm().TypeFlags.Object)
-+     }
-+ ... (34 more added lines; see GitHub link above)
-```
-
-#### 39. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L1258-L1260` → after: `L1347-L17752`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR1347) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L1347-L17752)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L1347-L17752) · [Before (L1258-L1260)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L1258-L1260)
-
-```diff
--             const Um = (0, yH.r)(mm),
--               dm = Hm.find((Hm => "custom" === Hm.type ? Hm.schematicId === Um : Hm.gameNameWithVariation === mm));
--             return dm ? [...dm.recentLobbies] : []
-+           const Qm = Math.abs(xm - mm);
-+           return Math.min(Qm, 360 - Qm)
-+         };
-+         return om.reduce(((mm, xm) => Qm(xm.hue) < Qm(mm.hue) ? xm : mm)).name
-+       }(am) : Xm;
-+       return void 0 !== Om && Object.hasOwn(Pm.y, Om) ? {
-+         from: am,
-+         to: Om,
-+         method: Qm
-+       } : void 0
-+     }
-+     const Tm = /^"([^"]+)" isn't an item or block name\b.*Did you mean "([^"]+)"\?$/,
-+       rm = /^"([^"]+)" isn't a block or item name, so comparing with it\b.*Did you mean "([^"]+)"\?$/,
-+       dm = /^"([^"]+)" (?:is an item, not a block|isn't a block or item name, so comparing a block with it)\b.*Did you mean "([^"]+)"\?$/,
-+       sm = /^([\w$]+) can't use "([^"]+)" to stop anything\. Did you mean "([^"]+)"\?$/,
-+       Gm = /^Line \d+ calls ([\w$]+) without "api\.", so it throws there\. Did you mean (api\.[\w$]+)\?$/,
-+ ... (16390 more added lines; see GitHub link above)
-```
-
-#### 40. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L1262-L1266` → after: `L17754-L17942`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR17754) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L17754-L17942)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L17754-L17942) · [Before (L1262-L1266)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L1262-L1266)
-
-```diff
--           Dm = (0, hm.getRecentGameNameWithVariationLobbiesKey)(mm),
--           Bm = null !== (xm = Fm.f.getItem(Dm)) && void 0 !== xm ? xm : [],
--           Pm = [...Am(mm), ...Bm],
--           Lm = [];
--         for (const Fm of Pm)(0, mU.C)(Fm) && !Lm.includes(Fm) && Lm.push(Fm);
-+           name: {
-+             type: "string",
-+             description: "One exact name to show in full, e.g. setClientOption, onPlayerJoin or RightInfoText"
-+           }
-+         },
-+         required: []
-+       },
-+       annotations: gm,
-+       _meta: {
-+         isLookup: !0
-+       }
-+     }, {
-+       name: "find_names",
-+       title: "Look up block and item names",
-+       description: "Finds the exact block, item and mob names that match some words",
-+       inputSchema: {
-+ ... (173 more added lines; see GitHub link above)
-```
-
-#### 41. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L1268-L1271` → after: `L17944-L18324`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR17944) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L17944-L18324)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L17944-L18324) · [Before (L1268-L1271)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L1268-L1271)
-
-```diff
--         if (Um) {
--           const mm = Am("classic_worlds"),
--             Hm = Pm.filter((Hm => !mm.includes(Hm)));
--           bm = [...mm, ...Hm]
-+         try {
-+           const xm = JSON.parse(mm),
-+             am = xm.error && "object" === typeof xm.error ? xm.error.message : void 0,
-+             Xm = [xm.error, am, xm.message].find((mm => "string" === typeof mm));
-+           Qm = "string" === typeof Xm ? Xm : mm
-+         } catch {}
-+         const am = xm.reduce(((mm, xm) => Ym(mm, xm)), Qm.replace(/\s+/g, " ").trim()).slice(0, 200);
-+         return "" === am ? void 0 : am
-+       }(xm, function(mm) {
-+         const xm = [];
-+         return new Headers(mm.headers).forEach(((mm, Qm) => {
-+           /authorization|key/i.test(Qm) && xm.push(mm, mm.replace(/^Bearer\s+/i, ""))
-+         })), xm.filter((mm => mm.length >= 6))
-+       }(Qm)))
-+     }
-+     return Xm
-+ ... (365 more added lines; see GitHub link above)
-```
-
-#### 42. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L1273-L1275` → after: `L18326-L18337`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR18326) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L18326-L18337)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L18326-L18337) · [Before (L1273-L1275)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L1273-L1275)
-
-```diff
--         const am = [],
--           km = !1 === dm ? [] : bm;
--         for (const Fm of km)(0, mU.C)(Fm) || am.includes(Fm) || am.push(Fm);
-+     }
-+   }
-+   class Ym {
-+     constructor(mm, xm, Qm) {
-+       this.provider = mm, this.baseUrl = xm, this.key = Qm
-+     }
-+     async check(mm) {
-+       return (0, Om.t)(Om.m, mm, (async mm => {
-+         var xm;
-+         const Qm = await (0, Om.p)(this.provider, `${this.baseUrl}/models`, {
-+           headers: this.headers()
-+         }, mm);
-```
-
-#### 43. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L1277-L1284` → after: `L18339-L18341`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR18339) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L18339-L18341)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L18339-L18341) · [Before (L1277-L1284)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L1277-L1284)
-
-```diff
--           recentlyPlayedPublicLobbies: Lm,
--           recentlyPlayedCustomLobbies: am
--         }
--       }(Ym.gameNameWithVariation, Vm, kH.showWorldsInsteadOfCustomLobbies, kH.canCreateCustomLobbies)), [Ym.gameNameWithVariation, Vm, kH.showWorldsInsteadOfCustomLobbies, kH.canCreateCustomLobbies]), [pH, MH] = (0, Im.useState)(!0), [KH, QH] = (0, Im.useState)([]), [qH, cH] = (0 … [truncated]
--         (0, Nm.unstable_batchedUpdates)((() => {
--           AH(mm), aH((Hm => ({
--             ...qU(mm, Sm),
--             isFavourite: Hm.isFavourite
-+           models: (null !== (xm = (await Qm.json()).data) && void 0 !== xm ? xm : []).map((mm => ({
-+             id: mm.id,
-+             name: mm.name
-```
-
-#### 44. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L1286-L1318` → after: `L18343-L18465`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR18343) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L18343-L18465)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L18343-L18465) · [Before (L1286-L1318)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L1286-L1318)
-
-```diff
--         }))
--       }), [Sm]);
--       (0, Im.useEffect)((() => {
--         null === fH.d.get("gameEntrySource") && (0, fH.j)("gameInformationPageDirect")
--       }), []);
--       const oH = (0, Im.useRef)(null);
--       (0, Im.useEffect)((() => {
--         const mm = mm => {
--             oH.current = mm.target instanceof Element ? mm.target.closest("a, button") : null
--           },
--           Hm = mm => {
--             "Tab" === mm.key && (oH.current = null)
--           };
--         return document.addEventListener("pointerdown", mm, !0), document.addEventListener("keydown", Hm, !0), () => {
--           document.removeEventListener("pointerdown", mm, !0), document.removeEventListener("keydown", Hm, !0)
--         }
-- ... (17 more removed lines; see GitHub link above)
-+         }
-+       }))
-+     }
-+     async ask(mm, xm) {
-+       let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-+       return (0, Om.t)(Om.j, Qm.signal, (async am => {
-+         var nm;
-+         const Ym = await (0, Om.p)(this.provider, `${this.baseUrl}/chat/completions`, {
-+           method: "POST",
-+           headers: this.headers(),
-+           body: JSON.stringify({
-+             model: mm,
-+             messages: xm,
-+             ["openai" === this.provider ? "max_completion_tokens" : "max_tokens"]: Om.q,
-+             stream: !0,
-+             ...gm("openai", Qm)
-+ ... (107 more added lines; see GitHub link above)
-```
-
-#### 45. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L1320-L1349` → after: `L18467-L18480`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR18467) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L18467-L18480)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L18467-L18480) · [Before (L1320-L1349)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L1320-L1349)
-
-```diff
--           return mm.length > 0 ? {
--             target: mm,
--             label: dm("general:join"),
--             reserveLabel: xm
--           } : {
--             target: Hm,
--             label: null !== xm && void 0 !== xm ? xm : dm("general:join"),
--             reserveLabel: null
--           }
--         }(HH, eH, !gH, Sm),
--         kU = (0, um.jsx)(bm.d, {
--           tooltipInner: (0, um.jsx)("div", {
--             children: Sm("homePage:quickPlayInfo")
--           }),
--           hoverOnly: !0,
--           children: (0, um.jsx)(PU, {
-- ... (14 more removed lines; see GitHub link above)
-+           else if ("content_block_delta" === nm.type) {
-+             var Dm, um, Pm, tm, Jm, Am;
-+             Km += null !== (Dm = null === (um = nm.delta) || void 0 === um ? void 0 : um.text) && void 0 !== Dm ? Dm : "", ym += null !== (Pm = null === (tm = nm.delta) || void 0 === tm ? void 0 : tm.thinking) && void 0 !== Pm ? Pm : "";
-+             const mm = bm.get(null !== (Jm = nm.index) && void 0 !== Jm ? Jm : -1);
-+             var Zm;
-+             if (mm && "input_json_delta" === (null === (Am = nm.delta) || void 0 === Am ? void 0 : Am.type)) mm.args += null !== (Zm = nm.delta.partial_json) && void 0 !== Zm ? Zm : ""
-+           } else if ("message_delta" === nm.type) {
-+             var km, om;
-+             em ||= "refusal" === (null === (km = nm.delta) || void 0 === km ? void 0 : km.stop_reason), Fm ||= "max_tokens" === (null === (om = nm.delta) || void 0 === om ? void 0 : om.stop_reason)
-+           }
-+           null === (Xm = Qm.onProgress) || void 0 === Xm || Xm.call(Qm, {
-+             model: mm,
-+             answer: Km,
-+             isCalling: bm.size > 0
-```
-
-#### 46. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L1351-L1368` → after: `L18482-L18518`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR18482) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L18482-L18518)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L18482-L18518) · [Before (L1351-L1368)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L1351-L1368)
-
-```diff
--         });
--       (0, Im.useEffect)((() => {
--         if (!DH || ym) return;
--         let mm = !0;
--         const Hm = (0, yH.r)(Ym.gameNameWithVariation);
--         return nH.d.getGame(gm, Hm).then((Hm => {
--           mm && (Hm.takenDown ? hH({
--             ownGame: Hm
--           }) : ZH(Hm))
--         })).catch((Hm => {
--           const Um = null !== (0, nH.h)(Hm);
--           Um || console.error("Failed to get Custom Game information", Hm), mm && (Um ? hH({
--             ownGame: null
--           }) : (0, uH.navigateToHomePage)())
--         })), nH.d.getFavouriteGames(gm).then((Um => {
--           mm && aH((mm => ({
-- ... (2 more removed lines; see GitHub link above)
-+         }));
-+         const Vm = [...bm.values()];
-+         return (0, Om.f)(mm, {
-+           answer: Km,
-+           reasoning: ym,
-+           kmm: em,
-+           isCutShort: Fm,
-+           nativeCalls: Vm
-+         }, Qm.callFormat, Qm.continueFrom)
-+       }))
-+     }
-+     headers() {
-+       return {
-+         "x-api-key": this.key,
-+         "anthropic-version": "2023-06-01",
-+         "anthropic-dangerous-direct-browser-access": "true",
-+ ... (21 more added lines; see GitHub link above)
-```
-
-#### 47. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L1406-L1414` → after: `L18521-L18571`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR18521) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L18521-L18571)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L18521-L18571) · [Before (L1406-L1414)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L1406-L1414)
-
-```diff
--       }), [ym, Ym, vH, kH.showWorldsInsteadOfCustomLobbies, kH.canCreateCustomLobbies, gm]);
--       const MU = (0, Im.useCallback)((async mm => {
--           try {
--             if (!qH) return;
--             qH.includes(mm) ? (nH.d.unfavouriteLobby(gm, mm), cH(qH.filter((Hm => Hm !== mm)))) : (nH.d.favouriteLobby(gm, mm).catch((mm => {
--               console.error("Failed to favourite lobby", mm)
--             })), cH([...qH, mm]))
--           } catch (Hm) {
--             console.error("Failed to like lobby", Hm)
-+       }))
-+     }
-+     async ask(mm, xm) {
-+       let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-+       const am = xm.filter((mm => "system" === mm.role)).map((mm => ({
-+           text: mm.content
-+         }))),
-+         nm = (0, Om.i)(xm).map((mm => ({
-+           role: "assistant" === mm.role ? "model" : "user",
-+           parts: [{
-+             text: mm.content
-+           }]
-+         })));
-+       return (0, Om.t)(Om.j, Qm.signal, (async xm => {
-+         var Ym;
-+         const cm = await (0, Om.p)("gemini", `${this.baseUrl}/models/${encodeURIComponent(mm)}:streamGenerateContent?alt=sse`, {
-+ ... (35 more added lines; see GitHub link above)
-```
-
-#### 48. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L1416-L1829` → after: `L18573-L18591`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR18573) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L18573-L18591)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L18573-L18591) · [Before (L1416-L1829)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L1416-L1829)
-
-```diff
--         }), [gm, qH]),
--         XU = (null === xH || void 0 === xH ? void 0 : xH.schematicId) === (0, yH.r)(wm.gameNameWithVariation) ? xH : null,
--         tU = XU && (0, Zm.G)(wm.gameNameWithVariation, (mm => Sm(mm)), XU);
--       (0, TH.k)(XU && (0, Zm.z)(wm.gameNameWithVariation, XU));
--       const ZU = CH.featureFlags.canUseCustomLobbies && !0 === kH.canCreateCustomLobbies;
--       (0, Im.useEffect)((() => {
--         ZU && (0, SH.j)()
--       }), [ZU]);
--       const nU = (0, um.jsx)("div", {
--         className: "GameInformationPageContentAnchor",
--         children: (0, um.jsx)(Tm, {
--           gameNameWithVariation: Ym.gameNameWithVariation
--         })
--       });
--       return (0, um.jsx)(um.Fragment, {
--         children: (0, um.jsxs)("article", {
-- ... (398 more removed lines; see GitHub link above)
-+           em ||= void 0 !== (null === (Xm = nm.promptFeedback) || void 0 === Xm ? void 0 : Xm.blockReason) || "SAFETY" === (null === gm || void 0 === gm ? void 0 : gm.finishReason) || "PROHIBITED_CONTENT" === (null === gm || void 0 === gm ? void 0 : gm.finishReason), Fm ||= "MAX_ … [truncated]
-+             model: mm,
-+             answer: Km,
-+             isCalling: bm.length > 0
-+           })
-+         })), (0, Om.f)(mm, {
-+           answer: Km,
-+           reasoning: ym,
-+           kmm: em,
-+           isCutShort: Fm,
-+           nativeCalls: bm
-+         }, Qm.callFormat, Qm.continueFrom)
-+       }))
-+     }
-+     headers() {
-+       return {
-+ ... (3 more added lines; see GitHub link above)
-```
-
-#### 49. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L1832-L1866` → after: `L18595-L18606`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR18595) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L18595-L18606)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L18595-L18606) · [Before (L1832-L1866)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L1832-L1866)
-
-```diff
--     function CU(mm) {
--       let {
--         variation: Hm,
--         isSelected: Um,
--         children: xm
--       } = mm;
--       const Lm = YH.b[Hm],
--         hm = (0, Dm.k)(Hm, (0, Dm.m)(Lm)),
--         bm = (0, Am.e)(hm),
--         am = (0, Bm.e)([(0, Dm.i)(Hm, (0, Dm.c)(Lm))]);
--       return (0, um.jsxs)(dm.d, {
--         as: uH.LinkPreserveSearch,
--         level: 3,
--         surface: "raised",
--         to: (0, Zm.z)(Hm),
--         replace: !0,
-- ... (19 more removed lines; see GitHub link above)
-+   function em(mm, xm, Qm) {
-+     switch (mm) {
-+       case "openrouter":
-+         return new cm(xm);
-+       case "anthropic":
-+         return new Km(xm);
-+       case "gemini":
-+         return new ym(xm);
-+       case "openai":
-+         return new Ym("openai", nm.A.openai.baseUrl, xm);
-+       case "custom":
-+         return new Ym("custom", null !== Qm && void 0 !== Qm ? Qm : "", xm)
-```
-
-#### 50. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L1868-L1878` → after: `L18608-L18610`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR18608) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L18608-L18610)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L18608-L18610) · [Before (L1868-L1878)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L1868-L1878)
-
-```diff
--   },
--   10866: (mm, Hm, Um) => {
--     Um.d(Hm, {
--       b: () => Pm,
--       e: () => Lm
--     });
--     var dm = Um(8607);
--     const xm = "#35436e",
--       Am = 3,
--       Dm = "#35436e",
--       Bm = 4.5;
-+   }
-+   var Fm = Qm(55416);
-+   const bm = 30;
-```
-
-#### 51. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L1880-L1881` → after: `L18612-L18657`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR18612) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L18612-L18657)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L18612-L18657) · [Before (L1880-L1881)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L1880-L1881)
-
-```diff
--     function Pm(mm) {
--       return Fm(mm, xm, Am)
-+   function Vm(mm) {
-+     var xm;
-+     let Qm = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-+     return null !== (xm = mm.name) && void 0 !== xm ? xm : (0, nm.m)(mm.provider, mm.baseUrl, Qm)
-+   }
-+   const Dm = "bloxdAiHelperKeys",
-+     um = {
-+       keys: [],
-+       selected: null,
-+       remember: !1
-+     };
-+ 
-+   function Pm(mm, xm) {
-+     return mm.id === xm.id || "custom" === mm.provider && "custom" === xm.provider && mm.baseUrl === xm.baseUrl
-+   }
-+ 
-+ ... (30 more added lines; see GitHub link above)
-```
-
-#### 52. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L1883-L1885` → after: `L18659-L18660`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR18659) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L18659-L18660)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L18659-L18660) · [Before (L1883-L1885)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L1883-L1885)
-
-```diff
-- 
--     function Lm(mm) {
--       return Fm(mm, Dm, Bm)
-+     nextUsedAt() {
-+       return this.lastUsedAt = Math.max(Date.now(), this.lastUsedAt + 1), this.lastUsedAt
-```
-
-#### 53. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L1887-L1900` → after: `L18662-L18669`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR18662) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L18662-L18669)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L18662-L18669) · [Before (L1887-L1900)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L1887-L1900)
-
-```diff
-- 
--     function Fm(mm, Hm, Um) {
--       const xm = hm((0, dm.d)(Hm)),
--         Am = mm => {
--           return Hm = hm(mm), dm = xm, (Math.max(Hm, dm) + .05) / (Math.min(Hm, dm) + .05) >= Um;
--           var Hm, dm
--         },
--         Dm = (0, dm.d)(mm);
--       if (Am(Dm)) return mm;
--       for (let Bm = 5; Bm < 100; Bm += 5) {
--         const mm = (0, dm.d)((0, dm.h)(Dm.map((mm => mm + (255 - mm) * Bm / 100))));
--         if (Am(mm)) return (0, dm.h)(mm)
--       }
--       return "#ffffff"
-+     activeKey() {
-+       const mm = this.state.selected,
-+         xm = mm ? this.state.keys.find((xm => xm.id === mm.keyId)) : void 0,
-+         Qm = null === xm || void 0 === xm ? void 0 : xm.models.find((xm => xm.id === (null === mm || void 0 === mm ? void 0 : mm.modelId)));
-+       return xm && Qm ? {
-+         ...xm,
-+         model: Qm
-+       } : null
-```
-
-#### 54. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L1902-L1908` → after: `L18671-L18698`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR18671) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L18671-L18698)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L18671-L18698) · [Before (L1902-L1908)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L1902-L1908)
-
-```diff
-- 
--     function hm(mm) {
--       const [Hm, Um, dm] = mm.map((mm => {
--         const Hm = mm / 255;
--         return Hm <= .03928 ? Hm / 12.92 : ((Hm + .055) / 1.055) ** 2.4
--       }));
--       return .2126 * Hm + .7152 * Um + .0722 * dm
-+     addKey(mm, xm, Qm) {
-+       var am, Xm, Om;
-+       const nm = this.state.keys.find((xm => "custom" === xm.provider && xm.baseUrl === mm.baseUrl)),
-+         gm = "custom" !== mm.provider ? mm.provider : null !== (am = null === nm || void 0 === nm ? void 0 : nm.id) && void 0 !== am ? am : `custom-${Date.now().toString(36)}${Math.random().toString(36).slice(2,6)}`,
-+         Ym = void 0 === xm ? (0, Fm.d)(mm.models) : null !== (Xm = mm.models.find((mm => mm.id === xm))) && void 0 !== Xm ? Xm : mm.models[0],
-+         cm = this.state.keys.find((mm => mm.id === gm)),
-+         Km = {
-+           ...mm,
-+           id: gm,
-+           usedAt: this.nextUsedAt(),
-+           ...Ym ? {
-+             usedModelId: Ym.id
-+           } : {},
-+           ...null !== cm && void 0 !== cm && cm.name && !mm.name ? {
-+             name: cm.name
-+           } : {}
-+ ... (12 more added lines; see GitHub link above)
-```
-
-#### 55. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L1910-L1969` → after: `L18700-L18713`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR18700) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L18700-L18713)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L18700-L18713) · [Before (L1910-L1969)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L1910-L1969)
-
-```diff
--   },
--   10332: (mm, Hm, Um) => {
--     Um.d(Hm, {
--       d: () => sm
--     });
--     var dm = Um(50),
--       xm = Um(1946),
--       Am = Um(1988),
--       Dm = Um(3135),
--       Bm = Um(1376),
--       Pm = Um(1957),
--       Lm = Um(1822),
--       Fm = Um(1844),
--       hm = Um(1319),
--       bm = Um.n(hm),
--       am = Um(10319),
-- ... (44 more removed lines; see GitHub link above)
-+     renameKey(mm, xm) {
-+       const Qm = xm.replace(/\s+/g, " ").trim().slice(0, bm);
-+       this.update({
-+         keys: this.state.keys.map((xm => {
-+           if (xm.id !== mm) return xm;
-+           const {
-+             name: am,
-+             ...Xm
-+           } = xm;
-+           return "" === Qm ? Xm : {
-+             ...Xm,
-+             name: Qm
-+           }
-+         }))
-```
-
-#### 56. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L1972-L1983` → after: `L18716-L18725`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR18716) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L18716-L18725)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L18716-L18725) · [Before (L1972-L1983)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L1972-L1983)
-
-```diff
--     var lm = Um(1471),
--       Im = Um(1814),
--       Nm = Um(1585);
-- 
--     function sm(mm) {
--       Im.NotificationProvider.showCustomPopup({
--         body: () => (0, km.jsx)(pm, {
--           ...mm
--         }),
--         middleScreenPopupClassName: "ApprovalInfoPopup",
--         onClose: () => {},
--         unlockPointerKey: "approvalInfoPopup"
-+     select(mm) {
-+       const xm = this.nextUsedAt(),
-+         Qm = null === mm ? this.state.keys : this.state.keys.map((Qm => Qm.id === mm.keyId ? {
-+           ...Qm,
-+           usedAt: xm,
-+           usedModelId: mm.modelId
-+         } : Qm));
-+       this.update({
-+         keys: Qm,
-+         selected: mm
-```
-
-#### 57. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L1986-L2001` → after: `L18728-L18768`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR18728) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L18728-L18768)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L18728-L18768) · [Before (L1986-L2001)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L1986-L2001)
-
-```diff
-- 
--     function pm(mm) {
--       let {
--         schematicId: Hm,
--         canOverride: Um,
--         onApprovalChanged: hm
--       } = mm;
--       const {
--         t: bm
--       } = (0, lm.I)(), {
--         userContext: am
--       } = (0, Bm.e)(), Im = (0, Dm.b)(), [sm, pm] = (0, dm.useState)(null), [Mm, Km] = (0, dm.useState)(null), [Qm, qm] = (0, dm.useState)(!1), cm = (0, dm.useCallback)((() => {
--         Km(null), Am.d.getGameApprovalInfo(am, Hm).then((mm => {
--           Im.current && pm(mm)
--         })).catch((mm => {
--           console.error("Failed to get game approval info", mm), Im.current && Km(bm("studio:approvalLoadFailed"))
-+     refreshModels(mm, xm, Qm) {
-+       const am = this.state.keys.find((xm => xm.id === mm));
-+       if (!am || Qm && (am.key !== Qm.key || am.baseUrl !== Qm.baseUrl)) return !1;
-+       const Xm = [...xm.map((mm => {
-+           const xm = am.models.find((xm => xm.id === mm.id));
-+           return {
-+             ...mm,
-+             ...!1 === (null === xm || void 0 === xm ? void 0 : xm.nativeTools) ? {
-+               nativeTools: !1
-+             } : {},
-+             ...null !== xm && void 0 !== xm && xm.typed ? {
-+               typed: !0
-+             } : {}
-+           }
-+         })), ...am.models.filter((mm => mm.typed && !xm.some((xm => xm.id === mm.id))))],
-+         Om = this.state.selected,
-+ ... (25 more added lines; see GitHub link above)
-```
-
-#### 58. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L2080-L2174` → after: `L18772-L18794`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR18772) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L18772-L18794)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L18772-L18794) · [Before (L2080-L2174)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L2080-L2174)
-
-```diff
--   },
--   10319: (mm, Hm, Um) => {
--     Um.d(Hm, {
--       e: () => Bm,
--       i: () => Dm
--     });
--     var dm = Um(151),
--       xm = Um(1471);
--     const Am = {
--       manuallyApproved: "studio:approvalStatusManuallyApproved",
--       manuallyAndAutoApproved: "studio:approvalStatusManuallyAndAutoApproved",
--       manuallyDenied: "studio:approvalStatusManuallyDenied",
--       autoApproved: "studio:approvalStatusAutoApproved",
--       notApproved: "studio:approvalStatusNotApproved",
--       notIndexed: "studio:approvalStatusNotIndexed"
--     };
-- ... (79 more removed lines; see GitHub link above)
-+     removeKey(mm) {
-+       var xm;
-+       const Qm = this.state,
-+         am = Qm.keys.findIndex((xm => xm.id === mm)),
-+         Xm = Qm.keys[am];
-+       if (!Xm) return () => {};
-+       const Om = Qm.keys.filter((xm => xm.id !== mm)),
-+         nm = (null === (xm = Qm.selected) || void 0 === xm ? void 0 : xm.keyId) === mm ? null : Qm.selected;
-+       return this.update({
-+         keys: Om,
-+         selected: nm,
-+         remember: Om.length > 0 && Qm.remember
-+       }), () => {
-+         var xm;
-+         if (this.state.keys.some((mm => Pm(mm, Xm)))) return;
-+         const Om = [...this.state.keys];
-+ ... (7 more added lines; see GitHub link above)
-```
-
-#### 59. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L2177-L2179` → after: `L18797-L18798`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR18797) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L18797-L18798)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L18797-L18798) · [Before (L2177-L2179)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L2177-L2179)
-
-```diff
-- 
--     function Bm(mm) {
--       return null === mm.manualOverride && mm.rows.some((mm => "reportHold" === mm.kind && !mm.passed))
-+     removeAll() {
-+       this.update(um), this.local && null !== this.local.getItem(Dm) && (this.local.setItem(Dm, JSON.stringify(um)), this.local.removeItem(Dm))
-```
-
-#### 60. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L2181-L2232` → after: `L18800-L18807`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR18800) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L18800-L18807)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L18800-L18807) · [Before (L2181-L2232)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L2181-L2232)
-
-```diff
--   },
--   13836: (mm, Hm, Um) => {
--     Um.d(Hm, {
--       e: () => lm,
--       i: () => Im
--     });
--     var dm = Um(454),
--       xm = Um(911),
--       Am = Um(144),
--       Dm = Um(1299),
--       Bm = Um(780),
--       Pm = Um(2704),
--       Lm = Um(3255),
--       Fm = Um(1988),
--       hm = Um(1814),
--       bm = Um(1385),
-- ... (36 more removed lines; see GitHub link above)
-+     setRemember(mm) {
-+       var xm;
-+       const Qm = mm && !this.ownsRemembered ? this.read(this.local) : null,
-+         am = (null !== (xm = null === Qm || void 0 === Qm ? void 0 : Qm.keys) && void 0 !== xm ? xm : []).filter((mm => this.state.keys.every((xm => !Pm(xm, mm)))));
-+       this.update({
-+         remember: mm,
-+         keys: [...am, ...this.state.keys]
-+       })
-```
-
-#### 61. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L2234-L2238` → after: `L18809-L18816`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR18809) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L18809-L18816)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L18809-L18816) · [Before (L2234-L2238)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L2234-L2238)
-
-```diff
-- 
--     function Im(mm, Hm) {
--       !0 !== (null === Hm || void 0 === Hm ? void 0 : Hm.takenDown) ? Mm(mm, mm("general:cantJoinThisGame"), xm.d.customGameTakenDown.text) : sm(mm, "lock", mm("studio:gameTakenDownTitle", {
--         game: Hm.name
--       }), mm("studio:viewInStudio"), Hm.schematicId)
-+     otherTabChanged(mm) {
-+       var xm;
-+       if (!this.state.remember) return;
-+       const Qm = mm ? this.parse(mm) : null;
-+       Qm ? (this.state = Qm, this.ownsRemembered = Qm.remember) : (this.ownsRemembered = !1, this.state = {
-+         ...this.state,
-+         remember: !1
-+       }), null === (xm = this.session) || void 0 === xm || xm.setItem(Dm, JSON.stringify(this.state)), this.notify()
-```
-
-#### 62. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L2240-L2242` → after: `L18818-L18819`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR18818) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L18818-L18819)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L18818-L18819) · [Before (L2240-L2242)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L2240-L2242)
-
-```diff
-- 
--     function Nm() {
--       return (0, Am.r)(Pm.gameBridge.latest("connectedGame").gameNameWithVariation)
-+     notify() {
-+       for (const mm of this.listeners) mm()
-```
-
-#### 63. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L2244-L2250` → after: `L18821-L18835`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR18821) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L18821-L18835)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L18821-L18835) · [Before (L2244-L2250)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L2244-L2250)
-
-```diff
--     async function sm(mm, Hm, Um, dm, xm) {
--       !0 === await hm.NotificationProvider.showPromptPopup({
--         icon: Hm,
--         title: Um,
--         confirmText: dm,
--         cancelText: mm("general:cancel")
--       }).getResult() && (0, km.navigatePreserveSearch)((0, Rm.x)((0, Dm.e)(xm), "manage"))
-+     update(mm) {
-+       var xm;
-+       this.state = {
-+         ...this.state,
-+         ...mm
-+       };
-+       const Qm = JSON.stringify(this.state);
-+       var am;
-+       if (null === (xm = this.session) || void 0 === xm || xm.setItem(Dm, Qm), this.state.remember && this.state.keys.length > 0) null === (am = this.local) || void 0 === am || am.setItem(Dm, Qm), this.ownsRemembered = !0;
-+       else if (this.ownsRemembered) {
-+         var Xm, Om;
-+         if (0 === this.state.keys.length) null === (Om = this.local) || void 0 === Om || Om.setItem(Dm, JSON.stringify(um));
-+         null === (Xm = this.local) || void 0 === Xm || Xm.removeItem(Dm), this.ownsRemembered = !1
-+       }
-+       this.notify()
-```
-
-#### 64. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L2252` → after: `L18837-L18841`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR18837) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L18837-L18841)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L18837-L18841) · [Before (L2252)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L2252)
-
-```diff
--     async function pm(mm) {
-+     read(mm) {
-+       const xm = null === mm || void 0 === mm ? void 0 : mm.getItem(Dm);
-+       return xm ? this.parse(xm) : null
-+     }
-+     parse(mm) {
-```
-
-#### 65. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L2254` → after: `L18843-L18847`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR18843) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L18843-L18847)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L18843-L18847) · [Before (L2254)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L2254)
-
-```diff
--         return await Fm.d.getGame(await bm.userContextManager.getCurrentUserContext(), mm, !0)
-+         const xm = {
-+           ...um,
-+           ...JSON.parse(mm)
-+         };
-+         return Array.isArray(xm.keys) && xm.keys.every(tm) ? xm : (console.warn("AI Helper: saved keys are in a form this version doesn't read"), null)
-```
-
-#### 66. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L2256` → after: `L18849`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR18849) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L18849)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L18849) · [Before (L2256)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L2256)
-
-```diff
--         return (0, Fm.g)(Hm) || console.error(`Failed to get game ${mm}`, Hm), null
-+         return console.warn("AI Helper: saved keys couldn't be read", xm instanceof Error ? xm.name : "error"), null
-```
-
-#### 67. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L2260-L2267` → after: `L18854-L18878`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR18854) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L18854-L18878)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L18854-L18878) · [Before (L2260-L2267)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L2260-L2267)
-
-```diff
--     function Mm(mm, Hm, Um) {
--       hm.NotificationProvider.showPromptPopup({
--         icon: "lock",
--         title: Hm,
--         subtitle: Um,
--         confirmText: mm("general:ok"),
--         cancelText: ""
--       })
-+   function Zm() {
-+     const mm = function() {
-+         const [mm, xm] = (0, am.useState)(Am.getState);
-+         return (0, am.useEffect)((() => (xm(Am.getState()), Am.subscribe((() => {
-+           xm(Am.getState())
-+         })))), []), mm
-+       }(),
-+       xm = Am.activeKey();
-+     return {
-+       ...mm,
-+       active: xm,
-+       isSelected: Qm => {
-+         return (am = xm ? mm.selected : null) === (Xm = Qm) || null !== am && null !== Xm && am.keyId === Xm.keyId && am.modelId === Xm.modelId;
-+         var am, Xm
-+       },
-+       select: mm => {
-+ ... (9 more added lines; see GitHub link above)
-```
-
-#### 68. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L2269-L2272` → after: `L18880-L18894`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR18880) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L18880-L18894)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L18880-L18894) · [Before (L2269-L2272)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L2269-L2272)
-
-```diff
--   },
--   8607: (mm, Hm, Um) => {
--     function dm(mm) {
--       return `#${[0,1,2].map((Hm=>Math.round(Math.min(255,Math.max(0,mm[Hm]))).toString(16).padStart(2,"0"))).join("")}`
-+   }
-+   async function km(mm, xm) {
-+     var Qm;
-+     let {
-+       provider: am,
-+       key: Xm,
-+       baseUrl: nm,
-+       modelName: gm
-+     } = mm;
-+     const Ym = null !== (Qm = null === gm || void 0 === gm ? void 0 : gm.trim()) && void 0 !== Qm ? Qm : "";
-+     let cm = [];
-+     try {
-+       cm = (await em(am, Xm, nm).check(xm)).models
-+     } catch (Km) {
-+       if (!("custom" === am && Km instanceof Om.c && ("failed" === Km.problem || "noModel" === Km.problem))) throw Km
-```
-
-#### 69. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L2274-L2276` → after: `L18896-L18943`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR18896) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L18896-L18943)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L18896-L18943) · [Before (L2274-L2276)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L2274-L2276)
-
-```diff
-- 
--     function xm(mm) {
--       return [parseInt(mm.slice(1, 3), 16), parseInt(mm.slice(3, 5), 16), parseInt(mm.slice(5, 7), 16)]
-+     if (null !== xm && void 0 !== xm && xm.aborted) throw new DOMException("The AI key test was stopped", "AbortError");
-+     return "" !== Ym ? [{
-+       ...(0, Fm.h)(am, Ym, cm),
-+       typed: !0
-+     }] : (0, Fm.i)(am, cm)
-+   }
-+   "undefined" !== typeof window && window.addEventListener("storage", (mm => {
-+     mm.storageArea === Jm("localStorage") && mm.key === Dm && Am.otherTabChanged(mm.newValue)
-+   }));
-+   const om = 2e4;
-+   async function Sm(mm, xm) {
-+     let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-+     const am = em(mm.provider, mm.key, mm.baseUrl);
-+     let Xm = {
-+       ...Qm,
-+       callFormat: mm.model.callFormat,
-+ ... (32 more added lines; see GitHub link above)
-```
-
-#### 70. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L2278-L2294` → after: `L18945-L18957`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR18945) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L18945-L18957)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L18945-L18957) · [Before (L2278-L2294)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L2278-L2294)
-
-```diff
--     Um.d(Hm, {
--       d: () => xm,
--       h: () => dm
--     })
--   },
--   13827: (mm, Hm, Um) => {
--     Um.d(Hm, {
--       c: () => Am,
--       d: () => Pm,
--       h: () => Dm,
--       j: () => Fm,
--       l: () => hm,
--       m: () => am,
--       q: () => bm
--     });
--     var dm = Um(911),
-- ... (1 more removed lines; see GitHub link above)
-+     var cm, Km, ym
-+   }
-+ }, 10248: (mm, xm, Qm) => {
-+   Qm.d(xm, {
-+     b: () => ym,
-+     d: () => nm,
-+     e: () => gm
-+   });
-+   Qm(10243);
-+   var am = Qm(54),
-+     Xm = Qm(8487),
-+     Om = Qm(1375);
-+   const nm = /\[([^\][\n]{1,200})\]\(([^)\s]{1,500})\)|\*\*([^*]+)\*\*|__([^_]+)__|\*([^*\s][^*]*)\*|`([^`]+)`/g;
-```
-
-#### 71. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L2296-L2298` → after: `L18959-L18961`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR18959) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L18959-L18961)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L18959-L18961) · [Before (L2296-L2298)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L2296-L2298)
-
-```diff
--     function Am(mm) {
--       return Dm(mm) === dm.d.gameOrPluginOnPlayerAuthRejected.code
--     }
-+   function gm(mm, xm) {
-+     return mm === xm ? mm : `${mm} (${xm})`
-+   }
-```
-
-#### 72. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L2300-L2301` → after: `L18963-L18975`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR18963) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L18963-L18975)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L18963-L18975) · [Before (L2300-L2301)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L2300-L2301)
-
-```diff
--     function Dm(mm) {
--       return "object" === typeof mm && null !== mm ? mm.code : void 0
-+   function Ym(mm) {
-+     const xm = [];
-+     let Qm = 0;
-+     for (const am of mm.matchAll(nm)) {
-+       am.index > Qm && xm.push(mm.slice(Qm, am.index));
-+       const [, Xm, nm, Ym, cm, Km, ym] = am;
-+       void 0 !== Xm ? xm.push(gm(Xm, nm)) : void 0 !== Ym || void 0 !== cm ? xm.push((0, Om.jsx)("strong", {
-+         children: null !== Ym && void 0 !== Ym ? Ym : cm
-+       }, am.index)) : void 0 !== Km ? xm.push((0, Om.jsx)("em", {
-+         children: Km
-+       }, am.index)) : xm.push((0, Om.jsx)("code", {
-+         children: ym
-+       }, am.index)), Qm = am.index + am[0].length
-```
-
-#### 73. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L2303` → after: `L18977-L18978`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR18977) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L18977-L18978)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L18977-L18978) · [Before (L2303)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L2303)
-
-```diff
--     const Bm = new Set([dm.d.failedConnectionArgs.code, dm.d.failedConnectionArgs2.code, dm.d.failedConnectionArgs4.code, dm.d.failedConnectionArgs5.code]);
-+     return Qm < mm.length && xm.push(mm.slice(Qm)), xm
-+   }
-```
-
-#### 74. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L2305-L2308` → after: `L18980-L18991`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR18980) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L18980-L18991)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L18980-L18991) · [Before (L2305-L2308)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L2305-L2308)
-
-```diff
--     function Pm(mm) {
--       return "refused" === (null === mm || void 0 === mm ? void 0 : mm.at) && Bm.has(mm.code)
--     }
--     let Lm = 0;
-+   function cm(mm, xm) {
-+     let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-+     const am = mm.map(((mm, xm) => (0, Om.jsxs)("li", {
-+       children: [Ym(mm.text), mm.children.length > 0 && cm(mm.children, !1)]
-+     }, xm)));
-+     return xm ? (0, Om.jsx)("ol", {
-+       start: Qm,
-+       children: am
-+     }) : (0, Om.jsx)("ul", {
-+       children: am
-+     })
-+   }
-```
-
-#### 75. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L2310-L2311` → after: `L18993-L19040`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR18993) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L18993-L19040)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L18993-L19040) · [Before (L2310-L2311)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L2310-L2311)
-
-```diff
--     function Fm() {
--       return Lm++, 1 === Lm ? "general:joinNotVerified" : "general:joinNotVerifiedAgain"
-+   function Km(mm, xm) {
-+     switch (mm.kind) {
-+       case "heading":
-+         return mm.level <= 2 ? (0, Om.jsx)("h3", {
-+           children: Ym(mm.text)
-+         }, xm) : (0, Om.jsx)("h4", {
-+           children: Ym(mm.text)
-+         }, xm);
-+       case "paragraph":
-+         return (0, Om.jsx)("p", {
-+           children: Ym(mm.text)
-+         }, xm);
-+       case "list":
-+         return (0, Om.jsx)(am.Fragment, {
-+           children: cm(mm.items, mm.ordered)
-+         }, xm);
-+ ... (32 more added lines; see GitHub link above)
-```
-
-#### 76. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L2314-L2317` → after: `L19044-L19076`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR19044) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L19044-L19076)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L19044-L19076) · [Before (L2314-L2317)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L2314-L2317)
-
-```diff
--     function hm(mm) {
--       var Hm;
--       return null !== (Hm = Object.keys(xm.d).find((Hm => xm.d[Hm] === mm))) && void 0 !== Hm ? Hm : null
--     }
-+   function ym(mm) {
-+     let {
-+       markdown: xm
-+     } = mm, Qm = 0;
-+     return (0, Om.jsx)("div", {
-+       className: "StudioAiAnswerText",
-+       children: (0, Xm.w)(xm).map(((mm, xm) => {
-+         if ("list" !== mm.kind || !mm.ordered) return Qm = 0, Km(mm, xm);
-+         const Xm = Qm + 1;
-+         return Qm += mm.items.length, (0, Om.jsx)(am.Fragment, {
-+           children: cm(mm.items, !0, Xm)
-+         }, xm)
-+       }))
-+     })
-+   }
-+ }, 8560: (mm, xm, Qm) => {
-+ ... (17 more added lines; see GitHub link above)
-```
-
-#### 77. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L2319-L2334` → after: `L19078-L19080`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR19078) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L19078-L19080)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L19078-L19080) · [Before (L2319-L2334)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L2319-L2334)
-
-```diff
--     function bm(mm) {
--       return "notWhitelisted" === mm ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
--     }
--     const am = {
--       private: "customLobby:cantJoinPrivate",
--       notWhitelisted: "customLobby:cantJoinNotWhitelisted",
--       banned: "customLobby:cantJoinBanned",
--       adminLocked: "customLobby:cantJoinAdminLocked"
--     }
--   },
--   14027: (mm, Hm, Um) => {
--     Um.d(Hm, {
--       c: () => Am
--     });
--     let dm = null,
--       xm = null;
-+   function gm(mm, xm) {
-+     return `${mm.url}${encodeURIComponent(xm.toWellFormed())}`
-+   }
-```
-
-#### 78. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L2336-L2339` → after: `L19082-L19089`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR19082) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L19082-L19089)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L19082-L19089) · [Before (L2336-L2339)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L2336-L2339)
-
-```diff
--     function Am() {
--       return dm ??= Promise.all([Um.e(312), Um.e(1)]).then((() => Um(45298))).then((mm => (xm = mm, mm)), (mm => {
--         throw dm = null, mm
--       })), dm
-+   function Ym(mm) {
-+     const xm = gm(Xm, mm);
-+     return xm.length <= 3e4 ? {
-+       url: xm,
-+       sendsPrompt: !0
-+     } : {
-+       url: new URL(Xm.url).origin,
-+       sendsPrompt: !1
-```
-
-#### 79. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L2341-L2393` → after: `L19091-L19095`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR19091) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L19091-L19095)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L19091-L19095) · [Before (L2341-L2393)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L2341-L2393)
-
-```diff
--   },
--   14050: (mm, Hm, Um) => {
--     Um.d(Hm, {
--       e: () => xm,
--       f: () => dm
--     });
--     const dm = "skyblockSkills",
--       xm = "skills_test_gym"
--   },
--   8729: (mm, Hm, Um) => {
--     Um.d(Hm, {
--       A: () => Rm,
--       C: () => Am,
--       D: () => Bm,
--       G: () => Lm,
--       d: () => Dm,
-- ... (37 more removed lines; see GitHub link above)
-+   }
-+ }, 8563: (mm, xm, Qm) => {
-+   function am(mm) {
-+     return `#${[0,1,2].map((xm=>Math.round(Math.min(255,Math.max(0,mm[xm]))).toString(16).padStart(2,"0"))).join("")}`
-+   }
-```
-
-#### 80. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L2395-L2397` → after: `L19097-L19117`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR19097) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L19097-L19117)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L19097-L19117) · [Before (L2395-L2397)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L2395-L2397)
-
-```diff
--     function km(mm) {
--       return Fm.includes(mm)
--     }
-+   function Xm(mm) {
-+     return [parseInt(mm.slice(1, 3), 16), parseInt(mm.slice(3, 5), 16), parseInt(mm.slice(5, 7), 16)]
-+   }
-+   Qm.d(xm, {
-+     e: () => Xm,
-+     g: () => am
-+   })
-+ }, 55391: (mm, xm, Qm) => {
-+   Qm.d(xm, {
-+     c: () => Km,
-+     e: () => gm,
-+     h: () => Xm,
-+     i: () => am,
-+     j: () => cm
-+   });
-+   const am = 10,
-+ ... (5 more added lines; see GitHub link above)
-```
-
-#### 81. `bundles/bloxd.io/chunks/js/130.js` (Changed code · before: `L2399-L2426` → after: `L19119-L19121`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342aR19119) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-8f0f1e057e1be787e4d6d02f477e2613d5d3a87410b4b8031a99b4909004342a) · [After (L19119-L19121)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/130.js#L19119-L19121) · [Before (L2399-L2426)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/130.js#L2399-L2426)
-
-```diff
--     function Rm(mm) {
--       return hm.includes(mm)
--     }
--     const lm = ["global", "perLobby", "none"]
--   },
--   14036: mm => {
--     mm.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAIAAABLbSncAAAAAXNSR0IArs4c6QAAAEZJREFUGJVdTSkOwDAMc6PIPx8a61uDjAqyWVHNfK/n3QBIApCEH9mS4URYmnEAeXFJrSTJ6ZHstbi4Q+HufJb0fVSVN9s+7F8uYF/v4u0AAAAASUVORK5CYII="
--   },
--   14040: mm => {
--     mm.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAG9JREFUGJWNj6ENgDAURF8J4toKDEknQBIUS7AYG2FxNSg0K2CYAASB1EB67v69f8lBpgxAXTXnH7QfmylyG19QskiWL18+xxRIJVk4ksY2zrRx5ssX95cDYAweySE5xuBJMwPQd8Pv6mWd8ldn6wI3URIzI/HEjQAAAABJRU5ErkJg … [truncated]
--   },
--   14042: mm => {
--     mm.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAALNJREFUGJWVj6EKwlAYhb87hnGCuM0ggnnPMLBqMK8YliwKJotZhFkEk2+wJ1j2BVZ9ARF2Nw0zi9cgk61c8LT/nMPHf8Rj1VFodC8EXVthmm4bgJcsCVOvUdoPLr+yKHdDdbiOdVAWrRizOuZxjJssAXiftwAUkcUpCAAwZkkfAHv9 … [truncated]
--   },
--   10200: mm => {
--     mm.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAGVJREFUGJVjYKAZ4LF0YGBgYPiPhrErsn9/8v/Tv5//P/37+b/9+5NYFaMowqaYCaby2Z4fDAwMDAwO684xOKw7hyLGwMDAwIhmKlxSyoWD4aCgOVwNskK4YgYGBhRFuAB2HxMLAPX+QYFf3uJZAAAAAElFTkSuQmCC"
-- ... (12 more removed lines; see GitHub link above)
-+   function cm(mm) {
-+     var xm, Qm, am, Xm, cm, Km, ym;
-+     return mm.messages.length > nm || mm.messages.some((mm => mm.content.length > gm)) || (null !== (xm = null === (Qm = mm.toolsJson) || void 0 === Qm ? void 0 : Qm.length) && void 0 !== xm ? xm : 0) > Ym || (null !== (am = null === (Xm = mm.request) || void 0 === Xm ? void 0 :  … [truncated]
-```
-
-## `bloxd.io` · `bundles/bloxd.io/chunks/js/131.js` (sc9uua.5741bbec → f61kqq.249dffbe)
-
-- **File**: `bundles/bloxd.io/chunks/js/131.js` (66 changed item(s) total)
-- **GitHub File Diff**: [View file diff on GitHub](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430)
-
-#### 1. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L2` → after: `L2`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R2) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L2)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L2) · [Before (L2)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L2)
-
-```diff
-- export const ids = [131];
-+ export const ids = [131, 151];
-```
-
-#### 2. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L4` → after: `L4`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R4) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L4)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L4) · [Before (L4)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L4)
-
-```diff
--   10847: (mm, Hm, Um) => {
-+   13907: (mm, xm, Qm) => {
-```
-
-#### 3. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L6-L10` → after: `L6`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R6) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L6)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L6) · [Before (L6-L10)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L6-L10)
-
-```diff
--       c: () => Rm,
--       e: () => lm,
--       h: () => sm,
--       j: () => km,
--       n: () => Im
-+       e: () => Jm
-```
-
-#### 4. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L12` → after: `L8-L10`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R8) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L8-L10)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L8-L10) · [Before (L12)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L12)
-
-```diff
--     var dm = Um(1319),
-+     var am = Qm(1523),
-+       Xm = Qm(1346),
-+       Om = Qm(1349),
-```
-
-#### 5. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L14-L22` → after: `L12-L24`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R12) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L12-L24)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L12-L24) · [Before (L14-L22)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L14-L22)
-
-```diff
--       Am = Um(1471),
--       Dm = Um(2755),
--       Bm = Um(1844),
--       Pm = Um(3734),
--       Lm = Um(2660),
--       Fm = Um(10854),
--       hm = Um(10858),
--       bm = Um(10866),
--       am = Um(1361);
-+       gm = Qm(54),
-+       Ym = Qm(1994),
-+       cm = Qm(5862),
-+       Km = Qm(1469),
-+       ym = Qm(3400),
-+       em = Qm(1949),
-+       Fm = Qm(3392),
-+       bm = Qm(5508),
-+       Vm = Qm(5911),
-+       Dm = Qm(1394),
-+       um = Qm(1375);
-+     const Pm = 15e3,
-+       tm = 2500;
-```
-
-#### 6. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L27-L28` → after: `L29-L31`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R29) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L29-L31)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L29-L31) · [Before (L27-L28)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L27-L28)
-
-```diff
--         report: Um,
--         group: dm
-+         eventName: Qm,
-+         inPlace: Om = !1,
-+         children: Jm
-```
-
-#### 7. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L30-L38` → after: `L33-L241`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R33) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L33-L241)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L33-L241) · [Before (L30-L38)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L30-L38)
-
-```diff
--       const xm = null === (Hm = Um.teamLabels) || void 0 === Hm ? void 0 : Hm[dm.team];
--       return (0, am.jsxs)("span", {
--         className: "PostMatchTeamName SmallTextBold",
--         style: {
--           "--teamColour": null === dm.colour ? void 0 : (0, bm.b)(dm.colour)
--         },
--         children: [void 0 !== xm && (0, am.jsx)(Lm.d, {
--           text: xm
--         }), void 0 === xm && dm.team]
-+       const {
-+         t: Zm
-+       } = (0, Km.A)(), km = Xm.f[Qm], [om, Sm] = (0, gm.useState)((() => Date.now() >= km.endsAt.getTime())), [Tm, rm] = (0, gm.useState)("overall"), dm = function(mm, xm) {
-+         const {
-+           userContext: Qm,
-+           isUserContextUpdating: am
-+         } = (0, Dm.d)(), Xm = `${mm}:${xm}`, [Om, nm] = (0, gm.useState)({
-+           requestKey: Xm,
-+           leaderboard: {
-+             status: "loading"
-+           }
-+         });
-+         return (0, gm.useEffect)((() => {
-+           if (am) return;
-+           let Om, gm = !1;
-+           const cm = async () => {
-+ ... (193 more added lines; see GitHub link above)
-```
-
-#### 8. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L44` → after: `L247-L248`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R247) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L247-L248)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L247-L248) · [Before (L44)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L44)
-
-```diff
--         row: Hm
-+         event: xm,
-+         progress: Qm
-```
-
-#### 9. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L48-L52` → after: `L252-L290`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R252) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L252-L290)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L252-L290) · [Before (L48-L52)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L48-L52)
-
-```diff
--       } = (0, Am.I)();
--       return Hm.isMvp || Hm.isSvp ? (0, am.jsx)("span", {
--         className: xm()("PostMatchTag", Hm.isMvp ? "Tag-mvp" : "Tag-svp"),
--         children: Um(Hm.isMvp ? "postMatch:mvp" : "postMatch:svp")
--       }) : null
-+       } = (0, Km.A)(), Xm = null !== Qm && xm.prizeGoals.some(((mm, xm) => Qm[xm] >= mm.target));
-+       let Om = 1 === xm.prizeGoals.length ? "gameEvents:goalHeading" : "gameEvents:goalsHeading";
-+       return Xm && (Om = "gameEvents:prizeEarned"), (0, um.jsxs)("div", {
-+         className: "GameEventPanelGoals",
-+         children: [(0, um.jsx)("div", {
-+           className: "GameEventPanelGoalsHeading",
-+           children: am(Om)
-+         }), (0, um.jsx)("div", {
-+           className: "GameEventPanelGoalRow",
-+           children: xm.prizeGoals.map(((mm, xm) => {
-+             const Xm = null === Qm ? null : Math.min(Qm[xm], mm.target);
-+             return (0, um.jsxs)(gm.Fragment, {
-+               children: [xm > 0 && (0, um.jsx)("div", {
-+                 className: "GameEventPanelGoalsOr",
-+                 children: am("gameEvents:goalsOr")
-+               }), (0, um.jsxs)("div", {
-+ ... (23 more added lines; see GitHub link above)
-```
-
-#### 10. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L57` → after: `L333`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R333) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L333)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L333) · [Before (L57)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L57)
-
-```diff
--         row: Hm
-+         gameNameWithVariation: xm
-```
-
-#### 11. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L59-L64` → after: `L335-L425`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R335) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L335-L425)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L335-L425) · [Before (L59-L64)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L59-L64)
-
-```diff
--       const {
--         t: Um
--       } = (0, Am.I)();
--       return !0 !== Hm.left ? null : (0, am.jsx)("span", {
--         className: "PostMatchTag Tag-left",
--         children: Um("postMatch:left")
-+       const Qm = (0, sm.z)(xm),
-+         [am, Xm] = (0, um.useState)(null);
-+       if ((0, um.useEffect)((() => {
-+           if (!Qm) return;
-+           let mm = !0;
-+           return Promise.all([(0, Gm.g)(Qm), (0, hm.c)()]).then((xm => {
-+             let [Qm] = xm;
-+             mm && Xm(Qm)
-+           })).catch((mm => {
-+             console.error(`Failed to load the page copy for ${Qm.name}`, mm)
-+           })), () => {
-+             mm = !1
-+           }
-+         }), [Qm]), !Qm || !am || am.name !== Qm.name) return null;
-+       const Om = (0, Gm.c)(am),
-+         nm = new Set((0, fm.e)((0, Um.p)()).map((mm => (0, sm.t)(mm)))),
-+ ... (75 more added lines; see GitHub link above)
-```
-
-#### 12. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L70` → after: `L596`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R596) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L596)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L596) · [Before (L70)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L70)
-
-```diff
--         row: Hm
-+         icon: xm
-```
-
-#### 13. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L72-L78` → after: `L598-L602`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R598) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L598-L602)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L598-L602) · [Before (L72-L78)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L72-L78)
-
-```diff
--       const {
--         t: Um
--       } = (0, Am.I)();
--       return Hm.isViewer ? (0, am.jsx)("span", {
--         className: "PostMatchTag Tag-you",
--         children: Um("postMatch:you")
--       }) : null
-+       return Object.hasOwn(cx, xm) ? (0, wm.jsx)(Vx, {
-+         icon: xm
-+       }, xm) : (0, wm.jsx)(Dx, {
-+         url: vx[xm]
-+       })
-```
-
-#### 14. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L84-L85` → after: `L607`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R607) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L607)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L607) · [Before (L84-L85)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L84-L85)
-
-```diff
--         view: Hm,
--         lobbyOutfits: Um
-+         icon: xm
-```
-
-#### 15. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L87-L109` → after: `L609-L642`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R609) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L609-L642)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L609-L642) · [Before (L87-L109)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L87-L109)
-
-```diff
--       const dm = Hm.groups.flatMap((mm => {
--         if (Hm.report.teams || mm.rows.length <= Nm) return [{
--           key: mm.team,
--           group: mm
--         }];
--         const Um = Math.ceil(mm.rows.length / 2);
--         return [{
--           key: `${mm.team}-1`,
--           group: {
--             ...mm,
--             rows: mm.rows.slice(0, Um)
--           }
--         }, {
--           key: `${mm.team}-2`,
--           group: {
--             ...mm,
-- ... (7 more removed lines; see GitHub link above)
-+       const [Qm, am] = (0, um.useState)(null), [Xm, Om] = (0, um.useState)(!1);
-+       return (0, um.useEffect)((() => {
-+         let mm = !0;
-+         return function(mm) {
-+           let xm = ex.get(mm);
-+           return void 0 === xm && (xm = (0, Rm.e)().then((xm => {
-+             let {
-+               drawBlockIcon: Qm
-+             } = xm;
-+             return Qm(mm, Kx, yx, (() => cx[mm]))
-+           })).then((mm => mm.toDataURL())), ex.set(mm, xm), xm.catch((() => {
-+             ex.delete(mm)
-+           }))), xm
-+         }(xm).then((xm => {
-+           mm && am(xm)
-+         }), (Qm => {
-+ ... (18 more added lines; see GitHub link above)
-```
-
-#### 16. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L111-L115` → after: `L644-L647`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R644) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L644-L647)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L644-L647) · [Before (L111-L115)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L111-L115)
-
-```diff
--         children: dm.map((mm => (0, am.jsx)(pm, {
--           view: Hm,
--           group: mm.group,
--           lobbyOutfits: Um
--         }, mm.key)))
-+         style: void 0 === xm ? void 0 : {
-+           backgroundImage: `url("${xm}")`
-+         },
-+         "aria-hidden": "true"
-```
-
-#### 17. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L122-L124` → after: `L653-L654`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R653) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L653-L654)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L653-L654) · [Before (L122-L124)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L122-L124)
-
-```diff
--         view: Um,
--         group: dm,
--         lobbyOutfits: Lm
-+         name: xm,
-+         color: Qm
-```
-
-#### 18. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L126-L133` → after: `L656-L659`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R656) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L656-L659)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L656-L659) · [Before (L126-L133)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L126-L133)
-
-```diff
--       const {
--         t: bm
--       } = (0, Am.I)(), Nm = (0, Dm.c)("players", Fm.b), sm = Lm ? Nm : Fm.b, {
--         columns: pm
--       } = Um.report, Mm = !Um.report.teams;
--       return (0, am.jsxs)("table", {
--         className: xm()("PostMatchTable", {
--           Won: dm.won
-+       const am = xm === Fx;
-+       return (0, wm.jsx)("span", {
-+         className: Vm()("RankedTierName", {
-+           RankedTierNameTop: am
-```
-
-#### 19. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L135-L136` → after: `L661-L662`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R661) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L661-L662)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L661-L662) · [Before (L135-L136)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L135-L136)
-
-```diff
--         style: {
--           "--teamColour": null !== (Hm = dm.colour) && void 0 !== Hm ? Hm : void 0
-+         style: am ? void 0 : {
-+           color: (0, Cm.g)(Qm)
-```
-
-#### 20. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L138-L148` → after: `L664-L696`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R664) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L664-L696)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L664-L696) · [Before (L138-L148)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L138-L148)
-
-```diff
--         children: [(0, am.jsx)("thead", {
--           children: (0, am.jsxs)("tr", {
--             children: [(0, am.jsxs)("th", {
--               className: "PostMatchTableName",
--               children: [Mm && bm("postMatch:player"), !Mm && (0, am.jsxs)("span", {
--                 className: "PostMatchTableTeam",
--                 children: [(0, am.jsx)(km, {
--                   report: Um.report,
--                   group: dm
--                 }), dm.won && (0, am.jsx)(Bm.d, {
--                   name: "trophy"
-+         children: xm
-+       })
-+     }
-+     var Px = Qm(1805),
-+       tx = Qm(1577);
-+ 
-+     function Jx(mm) {
-+       let {
-+         min: xm,
-+         max: Qm
-+       } = mm;
-+       return Qm === 1 / 0 ? `${xm}+` : `${xm}\u2013${Qm-1}`
-+     }
-+ 
-+     function Ax() {
-+       const {
-+ ... (17 more added lines; see GitHub link above)
-```
-
-#### 21. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L155-L186` → after: `L699-L726`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R699) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L699-L726)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L699-L726) · [Before (L155-L186)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L155-L186)
-
-```diff
--             }, mm.key)))]
--           })
--         }), (0, am.jsx)("tbody", {
--           children: dm.rows.map((mm => {
--             const Hm = (0, Fm.r)(mm, sm.byId);
--             return (0, am.jsxs)("tr", {
--               className: xm()({
--                 IsLocal: mm.isLocal,
--                 Won: mm.won,
--                 Left: !0 === mm.left
--               }),
--               children: [(0, am.jsx)("td", {
--                 className: "PostMatchTableName",
--                 children: (0, am.jsxs)("div", {
--                   className: "PostMatchTablePlayer",
--                   children: [Mm && (0, am.jsx)("span", {
-- ... (16 more removed lines; see GitHub link above)
-+             }), (0, wm.jsx)("tbody", {
-+               children: Mm().reverse().map((mm => (0, wm.jsxs)("tr", {
-+                 children: [(0, wm.jsx)("th", {
-+                   scope: "row",
-+                   children: (0, wm.jsxs)("div", {
-+                     className: "RankGuideRank",
-+                     children: [(0, wm.jsx)(bx, {
-+                       icon: mm.icon
-+                     }), (0, wm.jsx)(ux, {
-+                       name: mm.name,
-+                       color: mm.color
-+                     })]
-+                   })
-+                 }), (0, wm.jsxs)("td", {
-+                   children: [(0, wm.jsx)("div", {
-+                     className: "RankGuideRange",
-+ ... (12 more added lines; see GitHub link above)
-```
-
-#### 22. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L188-L196` → after: `L728-L731`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R728) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L728-L731)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L728-L731) · [Before (L188-L196)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L188-L196)
-
-```diff
--                 })
--               }), pm.map((Hm => {
--                 var Um;
--                 return (0, am.jsx)("td", {
--                   children: null !== (Um = mm.stats[Hm.key]) && void 0 !== Um ? Um : 0
--                 }, Hm.key)
--               }))]
--             }, mm.index)
--           }))
-+                 })]
-+               }, mm.name)))
-+             })]
-+           })
-```
-
-#### 23. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L200-L208` → after: `L735-L747`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R735) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L735-L747)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L735-L747) · [Before (L200-L208)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L200-L208)
-
-```diff
--   },
--   10858: (mm, Hm, Um) => {
--     Um.d(Hm, {
--       e: () => Pm
--     });
--     var dm = Um(1844),
--       xm = Um(2888),
--       Am = Um(2660),
--       Dm = Um(1361);
-+     let Zx = !1;
-+ 
-+     function kx() {
-+       if (Zx) return;
-+       Zx = !0;
-+       Px.NotificationProvider.showCustomPopup({
-+         body: (0, wm.jsx)(Ax, {}),
-+         middleScreenPopupClassName: "RankGuidePopup"
-+       }).getResult().then((() => {
-+         Zx = !1
-+       }))
-+     }
-+     const ox = lm();
-```
-
-#### 24. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L211-L224` → after: `L750-L756`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R750) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L750-L756)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L750-L756) · [Before (L211-L224)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L211-L224)
-
-```diff
--       let {
--         column: Hm
--       } = mm;
--       const Um = Hm.icon;
--       return void 0 === Um ? null : "item" in Um ? (0, Dm.jsx)("span", {
--         className: "PostMatchStatIcon PostMatchItemIcon",
--         children: (0, Dm.jsx)(xm.c, {
--           itemName: Um.item,
--           amount: 0
--         })
--       }) : (0, Dm.jsx)(dm.d, {
--         className: "PostMatchStatIcon",
--         name: Um.icon
--       })
-+       return `rankedStandingLines:${mm}`
-+     }
-+ 
-+     function Tx(mm, xm) {
-+       try {
-+         localStorage.setItem(Sx(mm), String(xm))
-+       } catch {}
-```
-
-#### 25. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L229` → after: `L762`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R762) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L762)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L762) · [Before (L229)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L229)
-
-```diff
--         column: Hm
-+         standing: Qm
-```
-
-#### 26. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L232-L234` → after: `L773-L776`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R773) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L773-L776)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L773-L776) · [Before (L232-L234)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L232-L234)
-
-```diff
--         className: "PostMatchStatLabel",
--         children: [(0, Dm.jsx)(Bm, {
--           column: Hm
-+         className: "RankedStanding",
-+         children: [(0, wm.jsx)(Lm.d, {
-+           name: "pc" === Qm.inputClass ? "desktop" : "mobile-screen-button",
-+           className: "RankedStandingDevice"
-```
-
-#### 27. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L236-L239` → after: `L778-L789`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R778) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L778-L789)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L778-L789) · [Before (L236-L239)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L236-L239)
-
-```diff
--           className: "PostMatchStatName",
--           children: (0, Dm.jsx)(Am.d, {
--             text: Hm.label
--           })
-+           className: "RankedStandingDeviceName",
-+           children: "pc" === Qm.inputClass ? am("homePage:rankedOnPc") : am("homePage:rankedOnPhone")
-+         }), Xm && (0, wm.jsx)(bx, {
-+           icon: Xm.icon
-+         }), null !== Qm.tierName && null !== Qm.tierColor ? (0, wm.jsx)(ux, {
-+           name: Qm.tierName,
-+           color: Qm.tierColor
-+         }) : (0, wm.jsx)("span", {
-+           children: am("homePage:rankedUnranked")
-+         }), (0, wm.jsx)("span", {
-+           className: "RankedStandingMmr",
-+           children: null !== (xm = Qm.mmr) && void 0 !== xm ? xm : `${Math.min(Qm.gamesPlayed,Em)}/${Em}`
-```
-
-#### 28. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L264-L265` → after: `L796`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R796) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L796)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L796) · [Before (L264-L265)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L264-L265)
-
-```diff
--         view: Hm,
--         lobbyOutfits: Um
-+         gameNameWithVariation: xm
-```
-
-#### 29. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L267-L276` → after: `L798-L852`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R798) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L798-L852)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L798-L852) · [Before (L267-L276)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L267-L276)
-
-```diff
--       const Am = (0, Bm.c)("players", hm.b),
--         Rm = Um ? Am : hm.b,
--         lm = Hm.advanced,
--         [Im, Nm] = (0, xm.useState)((() => new Set)),
--         sm = Hm.groups.flatMap((mm => mm.rows)),
--         pm = (0, xm.useRef)(null),
--         {
--           after: Mm
--         } = (0, am.l)(pm, "x");
--       return (0, km.jsx)("div", {
-+       const {
-+         t: Qm
-+       } = (0, cm.A)(), {
-+         userContext: am,
-+         isUserContextUpdating: Xm
-+       } = (0, Zm.d)(), Om = (0, im.ob)(xm), nm = (0, im.qb)(xm) === Wm && function(mm) {
-+         return jm.includes(mm)
-+       }(Om), [gm, Ym] = (0, um.useState)(null), Km = `${am.getPlayerName()}|${xm}`;
-+       (0, um.useEffect)((() => {
-+         let mm = !0;
-+         return nm && !Xm && async function(mm, xm) {
-+           try {
-+             const Qm = await (0, zm.postJsonWithMetricsCookiesAndJsonResponse)(`${qm.clientSideServerUrls.indexUrl}/index/ranked/standing`, {
-+               variation: xm
-+             }, {
-+               retries: 1
-+ ... (39 more added lines; see GitHub link above)
-```
-
-#### 30. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L278-L279` → after: `L854-L902`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R854) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L854-L902)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L854-L902) · [Before (L278-L279)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L278-L279)
-
-```diff
--         className: Dm()("PostMatchAdvanced", {
--           MoreRight: Mm
-+         type: "button",
-+         className: "RankedStandings",
-+         "aria-haspopup": "dialog",
-+         onClick: kx,
-+         children: [(0, wm.jsx)("span", {
-+           className: "RankedStandingsLabel",
-+           children: Qm("homePage:rankGuide")
-+         }), ym.map((mm => (0, wm.jsx)(rx, {
-+           standing: mm
-+         }, mm.inputClass)))]
-+       })
-+     }
-+     var sx = Qm(7907),
-+       Gx = Qm(89),
-+       fx = Qm(1994),
-+       hx = Qm(7848),
-+ ... (33 more added lines; see GitHub link above)
-```
-
-#### 31. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L281-L361` → after: `L904-L913`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R904) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L904-L913)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L904-L913) · [Before (L281-L361)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L281-L361)
-
-```diff
--         children: (0, km.jsxs)("table", {
--           className: "PostMatchAdvancedTable",
--           children: [(0, km.jsx)("thead", {
--             children: (0, km.jsxs)("tr", {
--               children: [(0, km.jsx)("th", {
--                 className: "PostMatchAdvancedCorner"
--               }), sm.map((mm => {
--                 var Hm;
--                 const Um = (0, hm.r)(mm, Rm.byId);
--                 return (0, km.jsxs)("th", {
--                   className: Dm()("PostMatchAdvancedPlayer", {
--                     IsLocal: mm.isLocal,
--                     Left: !0 === mm.left
--                   }),
--                   style: {
--                     "--teamColour": null !== (Hm = mm.colour) && void 0 !== Hm ? Hm : void 0
-- ... (65 more removed lines; see GitHub link above)
-+         children: (0, wm.jsx)(Lm.d, {
-+           name: Qm ? "triangle-exclamation" : "star"
-+         })
-+       }) : (0, wm.jsx)("div", {
-+         className: Vm()("FeaturedGamesPopupSlotThumbnail", Ym.j),
-+         style: (0, Ym.g)(Xm),
-+         role: "img",
-+         "aria-label": xm.name,
-+         children: (0, wm.jsx)(Ym.c, {
-+           image: Xm
-```
-
-#### 32. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L375-L378` → after: `L920-L921`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R920) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L920-L921)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L920-L921) · [Before (L375-L378)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L375-L378)
-
-```diff
--         report: Hm,
--         view: Um,
--         advancedOpen: xm,
--         lobbyOutfits: Am = !0
-+         schematicId: xm,
-+         gameName: Qm
-```
-
-#### 33. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L381-L387` → after: `L945-L1023`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R945) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L945-L1023)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L945-L1023) · [Before (L381-L387)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L381-L387)
-
-```diff
--         className: "PostMatchBody",
--         children: [xm && (0, km.jsx)(Rm, {
--           view: Um,
--           lobbyOutfits: Am
--         }), !xm && Hm.columns.length > 0 && (0, km.jsx)(dm.h, {
--           view: Um,
--           lobbyOutfits: Am
-+         className: "FeaturedGamesPopupBody",
-+         children: [(0, wm.jsx)(tx.c, {
-+           role: "heading",
-+           "aria-level": 1,
-+           children: "Featured Games"
-+         }), !nm && !Ym && (0, wm.jsx)("div", {
-+           className: "FeaturedGamesPopupLoader",
-+           children: (0, wm.jsx)(aQ.c, {})
-+         }), Ym && (0, wm.jsx)("div", {
-+           className: "FeaturedGamesPopupError",
-+           children: Ym
-+         }), nm && (0, wm.jsxs)(wm.Fragment, {
-+           children: [(0, wm.jsx)("div", {
-+             className: "FeaturedGamesPopupSlots",
-+             children: nm.map((mm => {
-+               const Qm = mm.schematicId === xm,
-+ ... (63 more added lines; see GitHub link above)
-```
-
-#### 34. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L391-L407` → after: `L1027-L1030`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R1027) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L1027-L1030)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L1027-L1030) · [Before (L391-L407)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L391-L407)
-
-```diff
--   },
--   10854: (mm, Hm, Um) => {
--     Um.d(Hm, {
--       b: () => hm,
--       e: () => lm,
--       h: () => bm,
--       j: () => Bm,
--       n: () => Lm,
--       p: () => Fm,
--       r: () => am,
--       u: () => Im,
--       v: () => Rm,
--       y: () => Dm
--     });
--     var dm = Um(151),
--       xm = Um(7828);
-- ... (1 more removed lines; see GitHub link above)
-+     var nQ = Qm(7902),
-+       gQ = Qm(7729);
-+     const YQ = 8,
-+       vQ = 12;
-```
-
-#### 35. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L410` → after: `L1033-L1055`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R1033) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L1033-L1055)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L1033-L1055) · [Before (L410)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L410)
-
-```diff
--       return Math.min(mm.winners.length, Am)
-+       let {
-+         customLobbies: xm,
-+         favouriteLobbies: Qm,
-+         toggleLikeLobby: am,
-+         showReport: Xm
-+       } = mm;
-+       const [Om, nm] = (0, um.useState)(YQ);
-+       return (0, um.useEffect)((() => {
-+         if (Om >= xm.length) return;
-+         let mm = !0;
-+         return (0, hm.c)().then((() => {
-+           mm && nm(Om + vQ)
-+         })), () => {
-+           mm = !1
-+         }
-+       }), [Om, xm.length]), (0, wm.jsx)(wm.Fragment, {
-+ ... (7 more added lines; see GitHub link above)
-```
-
-#### 36. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L414-L451` → after: `L1090`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R1090) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L1090)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L1090) · [Before (L414-L451)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L414-L451)
-
-```diff
--       var Um;
--       let xm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
--       const Am = new Set(mm.winnerIndices),
--         Dm = new Set(mm.svpIndices),
--         Bm = mm.players.map(((Um, Bm) => {
--           var Pm;
--           return {
--             ...Um,
--             index: Bm,
--             isLocal: null !== Hm && Um.id === Hm,
--             isViewer: null !== xm && xm !== Hm && Um.id === xm,
--             won: Am.has(Bm),
--             isMvp: mm.mvpIndex === Bm,
--             isSvp: Dm.has(Bm),
--             colour: mm.teams && null !== Um.team && null !== (Pm = (0, dm.$)(Um.team)) && void 0 !== Pm ? Pm : null
--           }
-- ... (22 more removed lines; see GitHub link above)
-+       const Qm = Rx.e[mm.schematicId];
-```
-
-#### 37. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L453-L473` → after: `L1092-L1106`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R1092) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L1092-L1106)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L1092-L1106) · [Before (L453-L473)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L453-L473)
-
-```diff
--         report: mm,
--         result: Pm(mm, Lm),
--         rows: Bm,
--         local: Lm,
--         groups: Fm,
--         winners: Bm.filter((mm => mm.won && !0 !== mm.left)),
--         winningGroup: mm.teams ? Fm.find((mm => mm.won)) : void 0,
--         advanced: km(mm, Bm)
--       }
--     }
-- 
--     function Pm(mm, Hm) {
--       switch (mm.outcome) {
--         case "coop":
--           return "coop";
--         case "draw":
-- ... (5 more removed lines; see GitHub link above)
-+         listedVariations: [],
-+         backgroundImage: (0, nm.f)(mm, "large"),
-+         badges: (0, ym.filterBadges)(null === Qm || void 0 === Qm ? void 0 : Qm.badges),
-+         category: mm.gameCategory,
-+         title: void 0 !== (null === Qm || void 0 === Qm ? void 0 : Qm.title) ? xm(Qm.title) : mm.name,
-+         variationTitle: null,
-+         description: void 0 !== (null === Qm || void 0 === Qm ? void 0 : Qm.description) ? xm(Qm.description) : mm.description,
-+         ownerSocialPreviewWithoutLocation: "owner" in mm ? mm.owner : null,
-+         ccu: mm.ccu,
-+         favourites: mm.favourites,
-+         isFavourite: null,
-+         useRejoinLastLobbyButton: "persistWorld" in mm ? mm.persistWorld : null,
-+         showWorldsInsteadOfCustomLobbies: !1,
-+         canCreateCustomLobbies: !0,
-+         countdownInformation: null
-```
-
-#### 38. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L478-L483` → after: `L1111-L1118`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R1111) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L1111-L1118)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L1111-L1118) · [Before (L478-L483)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L478-L483)
-
-```diff
--       return mm.players.some((mm => null !== mm.place))
--     }
-- 
--     function Fm(mm) {
--       var Hm;
--       return !0 === mm.left ? mm.index + 1 : null !== (Hm = mm.place) && void 0 !== Hm ? Hm : mm.index + 1
-+       var xm, Qm, am;
-+       return null !== (xm = null !== (Qm = (0, tQ.i)() ? function(mm) {
-+         for (const [xm, Qm] of Object.entries(JQ)) {
-+           const am = [xm, ...Qm.map((mm => (0, im.pb)(xm, mm)))];
-+           if (am.includes(mm)) return am
-+         }
-+         return null
-+       }(mm) : null) && void 0 !== Qm ? Qm : null === (am = Rx.c[mm]) || void 0 === am ? void 0 : am.listedVariations) && void 0 !== xm ? xm : null
-```
-
-#### 39. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L485-L489` → after: `L1120`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R1120) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L1120)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L1120) · [Before (L485-L489)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L485-L489)
-
-```diff
--     const hm = {
--       ids: [],
--       byId: {},
--       localId: null
--     };
-+     const SQ = (0, Hx.d)() ? (0, um.lazy)((() => Promise.all([Qm.e(321), Qm.e(316), Qm.e(319), Qm.e(323), Qm.e(300)]).then((() => Qm(44805))))) : null;
-```
-
-#### 40. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L491-L494` → after: `L1122-L1130`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R1122) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L1122-L1130)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L1122-L1130) · [Before (L491-L494)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L491-L494)
-
-```diff
--     function bm(mm, Hm) {
--       var Um, dm;
--       const Am = null === (Um = Hm[mm.id]) || void 0 === Um ? void 0 : Um.cosmetics;
--       return Am ? Object.entries((0, xm.j)(Am)) : null !== (dm = mm.cosmetics) && void 0 !== dm ? dm : []
-+     function TQ() {
-+       const {
-+         gameNameWithVariation: mm
-+       } = (0, Nx.C)();
-+       if ((0, um.useEffect)(FQ.s, []), mm && (0, lx.r)(mm)) return (0, wm.jsx)(rQ, {
-+         urlId: mm
-+       }, mm);
-+       const xm = mm && (0, Mx.g)(mm) ? mm : "firstParty";
-+       return (0, wm.jsx)(sQ, {}, xm)
-```
-
-#### 41. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L497-L500` → after: `L1133-L1170`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R1133) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L1133-L1170)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L1133-L1170) · [Before (L497-L500)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L497-L500)
-
-```diff
--     function am(mm, Hm) {
--       var Um;
--       const dm = null === (Um = Hm[mm.id]) || void 0 === Um ? void 0 : Um.cosmetics;
--       return dm || (void 0 !== mm.cosmetics ? Object.fromEntries(mm.cosmetics) : void 0)
-+     function rQ(mm) {
-+       let {
-+         urlId: xm
-+       } = mm;
-+       const {
-+         t: Qm
-+       } = (0, cm.A)(), {
-+         userContext: am,
-+         isUserContextUpdating: Xm
-+       } = (0, Zm.d)(), Om = (0, um.useMemo)((() => (0, Ux.m)(xm)), [xm]);
-+       (0, um.useMemo)((() => {
-+         if (null === Om) return;
-+         const mm = zm.userContextManager.peekCurrentUserContext();
-+         (null !== mm ? fx.b.getGame(mm, Om.schematicId) : zm.userContextManager.getCurrentUserContext().then((mm => fx.b.getGame(mm, Om.schematicId)))).catch((mm => {
-+           null === (0, fx.d)(mm) && console.error(`Failed to get the custom game ${Om.schematicId}`, mm), (0, Ux.i)(xm)
-+         }))
-+ ... (22 more added lines; see GitHub link above)
-```
-
-#### 42. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L504-L510` → after: `L1174`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R1174) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L1174)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L1174) · [Before (L504-L510)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L504-L510)
-
-```diff
--       return mm.advanced.map((mm => ({
--         ...mm,
--         columns: mm.columns.filter((mm => Hm.some((Hm => {
--           var Um;
--           return 0 !== (null !== (Um = Hm.stats[mm.key]) && void 0 !== Um ? Um : 0)
--         }))))
--       }))).filter((mm => mm.columns.length > 0))
-+       (0, wx.replaceWithHomePage)(), (0, PQ.e)(mm, xm)
-```
-
-#### 43. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L515-L516` → after: `L1224-L1830`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R1224) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L1224-L1830)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L1224-L1830) · [Before (L515-L516)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L515-L516)
-
-```diff
--       const Um = null === (Hm = mm.winningGroup) || void 0 === Hm ? void 0 : Hm.rows;
--       return mm.groups.every((mm => 1 === mm.rows.length)) && 1 === (null === Um || void 0 === Um ? void 0 : Um.length) && !0 !== Um[0].left ? Um[0] : void 0
-+       mx = Cm.gameNameWithVariation, (0, um.useEffect)((() => {
-+         if (!DQ.h.has(mx)) return uQ.d.setViewingGame(mx), () => {
-+           uQ.d.setViewingGame(null)
-+         }
-+       }), [mx]);
-+       const [xx, Qx] = (0, um.useState)(""), ax = um.useRef(null), [Xx, Ox] = (0, um.useState)(), nx = (0, Mx.g)(Rm.gameNameWithVariation), gx = (0, um.useMemo)((() => nx ? null : function(mm, xm, Qm) {
-+         var am, Xm;
-+         const Om = Rx.c[mm];
-+         return (0, AQ.F)(Om) ? null : {
-+           listedVariations: oQ(mm),
-+           backgroundImage: (0, nm.j)(mm, (0, nm.d)(Om)),
-+           badges: (0, ym.filterBadges)(Om.badges),
-+           category: Om.type,
-+           title: Qm(Om.title),
-+           variationTitle: Om.variationTitle ? Qm(Om.variationTitle) : null,
-+           description: Qm(Om.description),
-+ ... (591 more added lines; see GitHub link above)
-```
-
-#### 44. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L521` → after: `L1834-L1867`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R1834) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L1834-L1867)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L1834-L1867) · [Before (L521)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L521)
-
-```diff
--       return "coop" !== mm.outcome
-+       let {
-+         variation: xm,
-+         isSelected: Qm,
-+         children: Xm
-+       } = mm;
-+       const cm = Rx.c[xm],
-+         ym = (0, nm.j)(xm, (0, nm.n)(cm)),
-+         em = (0, Om.c)(ym),
-+         Fm = (0, gm.f)([(0, nm.h)(xm, (0, nm.d)(cm))]);
-+       return (0, wm.jsxs)(am.e, {
-+         as: wx.LinkPreserveSearch,
-+         level: 3,
-+         surface: "raised",
-+         to: (0, sm.w)(xm),
-+         replace: !0,
-+         className: Vm()("GameInformationVariation", Ym.j, {
-+ ... (18 more added lines; see GitHub link above)
-```
-
-#### 45. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L524` → after: `L1870`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R1870) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L1870)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L1870) · [Before (L524)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L524)
-
-```diff
--   10866: (mm, Hm, Um) => {
-+   10850: (mm, xm, Qm) => {
-```
-
-#### 46. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L526-L527` → after: `L1872-L1873`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R1872) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L1872-L1873)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L1872-L1873) · [Before (L526-L527)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L526-L527)
-
-```diff
--       b: () => Pm,
--       e: () => Lm
-+       e: () => Ym,
-+       g: () => cm
-```
-
-#### 47. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L529` → after: `L1875`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R1875) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L1875)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L1875) · [Before (L529)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L529)
-
-```diff
--     var dm = Um(8607);
-+     var am = Qm(8563);
-```
-
-#### 48. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L544` → after: `L1890`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R1890) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L1890)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L1890) · [Before (L544)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L544)
-
-```diff
--       const xm = hm((0, dm.d)(Hm)),
-+       const Xm = ym((0, am.e)(xm)),
-```
-
-#### 49. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L549` → after: `L1895`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R1895) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L1895)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L1895) · [Before (L549)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L549)
-
-```diff
--         Dm = (0, dm.d)(mm);
-+         nm = (0, am.e)(mm);
-```
-
-#### 50. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L552-L553` → after: `L1898-L1899`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R1898) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L1898-L1899)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L1898-L1899) · [Before (L552-L553)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L552-L553)
-
-```diff
--         const mm = (0, dm.d)((0, dm.h)(Dm.map((mm => mm + (255 - mm) * Bm / 100))));
--         if (Am(mm)) return (0, dm.h)(mm)
-+         const mm = (0, am.e)((0, am.g)(nm.map((mm => mm + (255 - mm) * gm / 100))));
-+         if (Om(mm)) return (0, am.g)(mm)
-```
-
-#### 51. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L566` → after: `L1912`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R1912) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L1912)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L1912) · [Before (L566)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L566)
-
-```diff
--   10905: (mm, Hm, Um) => {
-+   10288: (mm, xm, Qm) => {
-```
-
-#### 52. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L568-L569` → after: `L1914`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R1914) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L1914)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L1914) · [Before (L568-L569)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L568-L569)
-
-```diff
--       b: () => Dm,
--       d: () => Am
-+       b: () => tm
-```
-
-#### 53. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L571-L579` → after: `L1916-L2095`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R1916) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L1916-L2095)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L1916-L2095) · [Before (L571-L579)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L571-L579)
-
-```diff
--     var dm = Um(10885);
--     let xm = {
--       open: async () => {
--         throw new Error(dm.c.viewerLoadFailed.text)
--       },
--       replayKey: () => (console.warn("No game client has loaded to save a replay from"), null),
--       encode: async () => null,
--       fileHandle: () => null,
--       markSaved: () => {}
-+     var am = Qm(54),
-+       Xm = Qm(1934),
-+       Om = Qm(1994),
-+       nm = Qm(3112),
-+       gm = Qm(1394),
-+       Ym = Qm(1949),
-+       cm = Qm(1809),
-+       Km = Qm(1835),
-+       ym = Qm(1349),
-+       em = Qm.n(ym),
-+       Fm = Qm(10277),
-+       bm = Qm(1375);
-+ 
-+     function Vm(mm) {
-+       let {
-+         info: xm,
-+ ... (164 more added lines; see GitHub link above)
-```
-
-#### 54. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L583` → after: `L2180-L2239`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R2180) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L2180-L2239)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L2180-L2239) · [Before (L583)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L583)
-
-```diff
--       xm = mm
-+       return null === mm.manualOverride && mm.rows.some((mm => "reportHold" === mm.kind && !mm.passed))
-+     }
-+   },
-+   13725: (mm, xm, Qm) => {
-+     Qm.d(xm, {
-+       d: () => Dm,
-+       e: () => um
-+     });
-+     var am = Qm(433),
-+       Xm = Qm(898),
-+       Om = Qm(127),
-+       nm = Qm(1319),
-+       gm = Qm(715),
-+       Ym = Qm(2695),
-+       cm = Qm(3233),
-+       Km = Qm(1994),
-+ ... (44 more added lines; see GitHub link above)
-```
-
-#### 55. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L587` → after: `L2243-L2277`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R2243) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L2243-L2277)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L2243-L2277) · [Before (L587)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L587)
-
-```diff
--       return xm
-+       return (0, Om.p)(Ym.gameBridge.latest("connectedGame").gameNameWithVariation)
-+     }
-+     async function tm(mm, xm, Qm, am, Xm) {
-+       !0 === await ym.NotificationProvider.showPromptPopup({
-+         icon: xm,
-+         title: Qm,
-+         confirmText: am,
-+         cancelText: mm("general:cancel")
-+       }).getResult() && (0, bm.navigatePreserveSearch)((0, Vm.s)((0, nm.e)(Xm), "manage"))
-+     }
-+     async function Jm(mm) {
-+       try {
-+         return await Km.b.getGame(await em.userContextManager.getCurrentUserContext(), mm, !0)
-+       } catch (xm) {
-+         return (0, Km.c)(xm) || console.error(`Failed to get game ${mm}`, xm), null
-+       }
-+ ... (19 more added lines; see GitHub link above)
-```
-
-#### 56. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L590` → after: `L2284`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R2284) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L2284)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L2284) · [Before (L590)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L590)
-
-```diff
--   10885: (mm, Hm, Um) => {
-+   13721: (mm, xm, Qm) => {
-```
-
-#### 57. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L592-L593` → after: `L2286-L2290`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R2286) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L2286-L2290)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L2286-L2290) · [Before (L592-L593)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L592-L593)
-
-```diff
--       c: () => Dm,
--       g: () => Lm,
-+       b: () => Om,
-+       d: () => Ym,
-+       f: () => nm,
-+       h: () => Km,
-+       i: () => ym,
-```
-
-#### 58. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L595` → after: `L2292`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R2292) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L2292)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L2292) · [Before (L595)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L595)
-
-```diff
--       l: () => Pm
-+       n: () => em
-```
-
-#### 59. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L597-L709` → after: `L2294-L2299`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R2294) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L2294-L2299)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L2294-L2299) · [Before (L597-L709)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L597-L709)
-
-```diff
--     var dm = Um(17);
--     const xm = 1500,
--       Am = 1e3,
--       Dm = {
--         recordingStarted: {
--           text: "Started recording",
--           type: "Success"
--         },
--         recordingStopped: {
--           text: "Stopped recording",
--           type: "Success"
--         },
--         recordingSaved: {
--           text: "Recording saved",
--           type: "Success"
--         },
-- ... (97 more removed lines; see GitHub link above)
-+     var am = Qm(898),
-+       Xm = Qm(8682);
-+ 
-+     function Om(mm) {
-+       return nm(mm) === am.c.gameOrPluginOnPlayerAuthRejected.code
-+     }
-```
-
-#### 60. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L712` → after: `L2302`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R2302) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L2302)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L2302) · [Before (L712)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L712)
-
-```diff
--       return mm instanceof Error && Bm.has(mm.message) ? mm.message : void 0
-+       return "object" === typeof mm && null !== mm ? mm.code : void 0
-```
-
-#### 61. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L716` → after: `L2307-L2312`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R2307) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L2307-L2312)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L2307-L2312) · [Before (L716)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L716)
-
-```diff
--       dm.l.Oh("hideBottomMessage", mm.text)
-+       return "refused" === (null === mm || void 0 === mm ? void 0 : mm.at) && gm.has(mm.code)
-+     }
-+     let cm = 0;
-+ 
-+     function Km() {
-+       return cm++, 1 === cm ? "general:joinNotVerified" : "general:joinNotVerifiedAgain"
-```
-
-#### 62. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L721-L726` → after: `L2317-L2340`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R2317) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L2317-L2340)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L2317-L2340) · [Before (L721-L726)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L721-L726)
-
-```diff
--       const Um = null !== (Hm = mm.timeoutMs) && void 0 !== Hm ? Hm : "Error" === mm.type ? xm : Am;
--       dm.l.Oh("showBottomMessage", {
--         message: mm.text,
--         timeoutLength: Um,
--         type: mm.type
--       })
-+       return null !== (xm = Object.keys(Xm.e).find((xm => Xm.e[xm] === mm))) && void 0 !== xm ? xm : null
-+     }
-+ 
-+     function em(mm) {
-+       return "notWhitelisted" === mm ? "customLobby:cantJoinNotWhitelistedTitle" : "customLobby:cantJoinWorld"
-+     }
-+     const Fm = {
-+       private: "customLobby:cantJoinPrivate",
-+       notWhitelisted: "customLobby:cantJoinNotWhitelisted",
-+       banned: "customLobby:cantJoinBanned",
-+       adminLocked: "customLobby:cantJoinAdminLocked"
-+     }
-+   },
-+   13911: (mm, xm, Qm) => {
-+     Qm.d(xm, {
-+       e: () => Om
-+ ... (8 more added lines; see GitHub link above)
-```
-
-#### 63. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L729` → after: `L2343-L2395`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R2343) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L2343-L2395)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L2343-L2395) · [Before (L729)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L729)
-
-```diff
--   8607: (mm, Hm, Um) => {
-+   13949: (mm, xm, Qm) => {
-+     Qm.d(xm, {
-+       e: () => Xm,
-+       f: () => am
-+     });
-+     const am = "skyblockSkills",
-+       Xm = "skills_test_gym"
-+   },
-+   8682: (mm, xm, Qm) => {
-+     Qm.d(xm, {
-+       C: () => Vm,
-+       E: () => Om,
-+       H: () => gm,
-+       L: () => cm,
-+       e: () => nm,
-+       f: () => Xm,
-+ ... (37 more added lines; see GitHub link above)
-```
-
-#### 64. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L731` → after: `L2397`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R2397) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L2397)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L2397) · [Before (L731)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L731)
-
-```diff
--       return `#${[0,1,2].map((Hm=>Math.round(Math.min(255,Math.max(0,mm[Hm]))).toString(16).padStart(2,"0"))).join("")}`
-+       return Km.includes(mm)
-```
-
-#### 65. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L735` → after: `L2401`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R2401) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L2401)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L2401) · [Before (L735)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L735)
-
-```diff
--       return [parseInt(mm.slice(1, 3), 16), parseInt(mm.slice(3, 5), 16), parseInt(mm.slice(5, 7), 16)]
-+       return ym.includes(mm)
-```
-
-#### 66. `bundles/bloxd.io/chunks/js/131.js` (Changed code · before: `L737-L740` → after: `L2403-L2427`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430R2403) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-d66a62ddfd3b656aef7bbc61e993a002e9260ef98c60ef5b5f6bb5a25313b430) · [After (L2403-L2427)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/131.js#L2403-L2427) · [Before (L737-L740)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/131.js#L737-L740)
-
-```diff
--     Um.d(Hm, {
--       d: () => xm,
--       h: () => dm
--     })
-+     const Dm = ["global", "perLobby", "none"]
-+   },
-+   13920: mm => {
-+     mm.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAIAAABLbSncAAAAAXNSR0IArs4c6QAAAEZJREFUGJVdTSkOwDAMc6PIPx8a61uDjAqyWVHNfK/n3QBIApCEH9mS4URYmnEAeXFJrSTJ6ZHstbi4Q+HufJb0fVSVN9s+7F8uYF/v4u0AAAAASUVORK5CYII="
-+   },
-+   13927: mm => {
-+     mm.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAG9JREFUGJWNj6ENgDAURF8J4toKDEknQBIUS7AYG2FxNSg0K2CYAASB1EB67v69f8lBpgxAXTXnH7QfmylyG19QskiWL18+xxRIJVk4ksY2zrRx5ssX95cDYAweySE5xuBJMwPQd8Pv6mWd8ldn6wI3URIzI/HEjQAAAABJRU5ErkJg … [truncated]
-+   },
-+   13934: mm => {
-+     mm.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAALNJREFUGJWVj6EKwlAYhb87hnGCuM0ggnnPMLBqMK8YliwKJotZhFkEk2+wJ1j2BVZ9ARF2Nw0zi9cgk61c8LT/nMPHf8Rj1VFodC8EXVthmm4bgJcsCVOvUdoPLr+yKHdDdbiOdVAWrRizOuZxjJssAXiftwAUkcUpCAAwZkkfAHv9 … [truncated]
-+   },
-+   10127: mm => {
-+     mm.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAAAXNSR0IArs4c6QAAAGVJREFUGJVjYKAZ4LF0YGBgYPiPhrErsn9/8v/Tv5//P/37+b/9+5NYFaMowqaYCaby2Z4fDAwMDAwO684xOKw7hyLGwMDAwIhmKlxSyoWD4aCgOVwNskK4YgYGBhRFuAB2HxMLAPX+QYFf3uJZAAAAAElFTkSuQmCC"
-+   },
-+   10129: mm => {
-+     mm.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAKhJREFUOI1jYBhxgJGQAntrHgYGBgaGg0e//EcWDw0NZWRgYGBYvXo1inom6rkNAjBciMtFv18bQhhCEBexMqtgdSlNXYjXRbgAzKUws6juQhZ0AUIu+7HWA6+BtA9DuAthLtr/GatG3rA7WM2iXRiG+AkwMjAwMLCKnsfqUnQX2Whx … [truncated]
-+ ... (9 more added lines; see GitHub link above)
-```
-
-## `bloxd.io` · `bundles/bloxd.io/chunks/js/132.js` (sc9uua.5741bbec → f61kqq.249dffbe)
-
-- **File**: `bundles/bloxd.io/chunks/js/132.js` (24 changed item(s) total)
-- **GitHub File Diff**: [View file diff on GitHub](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-b974de3787d04c0098fcc64814ba9044aff61ba65b5c844e7791fdc1e1138c1f)
-
-#### 1. `bundles/bloxd.io/chunks/js/132.js` (Changed code · before: `L4` → after: `L4`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-b974de3787d04c0098fcc64814ba9044aff61ba65b5c844e7791fdc1e1138c1fR4) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-b974de3787d04c0098fcc64814ba9044aff61ba65b5c844e7791fdc1e1138c1f) · [After (L4)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/132.js#L4) · [Before (L4)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/132.js#L4)
-
-```diff
--   10854: (mm, Hm, Um) => {
-+   10837: (mm, xm, Qm) => {
-```
-
-#### 2. `bundles/bloxd.io/chunks/js/132.js` (Changed code · before: `L8-L9` → after: `L7-L398`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-b974de3787d04c0098fcc64814ba9044aff61ba65b5c844e7791fdc1e1138c1fR7) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-b974de3787d04c0098fcc64814ba9044aff61ba65b5c844e7791fdc1e1138c1f) · [After (L7-L398)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/132.js#L7-L398) · [Before (L8-L9)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/132.js#L8-L9)
-
-```diff
--       h: () => bm,
--       j: () => Bm,
-+       i: () => Dm,
-+       l: () => tm,
-+       p: () => bm,
-+       q: () => um
-+     });
-+     var am = Qm(1349),
-+       Xm = Qm.n(am),
-+       Om = Qm(1469),
-+       nm = Qm(2762),
-+       gm = Qm(1835),
-+       Ym = Qm(3758),
-+       cm = Qm(2653),
-+       Km = Qm(10845),
-+       ym = Qm(10848),
-+       em = Qm(10850),
-+       Fm = Qm(1375);
-+ ... (376 more added lines; see GitHub link above)
-```
-
-#### 3. `bundles/bloxd.io/chunks/js/132.js` (Changed code · before: `L13` → after: `L401`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-b974de3787d04c0098fcc64814ba9044aff61ba65b5c844e7791fdc1e1138c1fR401) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-b974de3787d04c0098fcc64814ba9044aff61ba65b5c844e7791fdc1e1138c1f) · [After (L401)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/132.js#L401) · [Before (L13)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/132.js#L13)
-
-```diff
--       u: () => Im,
-+       s: () => um,
-```
-
-#### 4. `bundles/bloxd.io/chunks/js/132.js` (Changed code · before: `L15` → after: `L403`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-b974de3787d04c0098fcc64814ba9044aff61ba65b5c844e7791fdc1e1138c1fR403) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-b974de3787d04c0098fcc64814ba9044aff61ba65b5c844e7791fdc1e1138c1f) · [After (L403)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/132.js#L403) · [Before (L15)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/132.js#L15)
-
-```diff
--       y: () => Dm
-+       w: () => nm
-```
-
-#### 5. `bundles/bloxd.io/chunks/js/132.js` (Changed code · before: `L17-L18` → after: `L405-L406`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-b974de3787d04c0098fcc64814ba9044aff61ba65b5c844e7791fdc1e1138c1fR405) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-b974de3787d04c0098fcc64814ba9044aff61ba65b5c844e7791fdc1e1138c1f) · [After (L405-L406)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/132.js#L405-L406) · [Before (L17-L18)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/132.js#L17-L18)
-
-```diff
--     var dm = Um(151),
--       xm = Um(7828);
-+     var am = Qm(135),
-+       Xm = Qm(7844);
-```
-
-#### 6. `bundles/bloxd.io/chunks/js/132.js` (Changed code · before: `L40` → after: `L428`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-b974de3787d04c0098fcc64814ba9044aff61ba65b5c844e7791fdc1e1138c1fR428) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-b974de3787d04c0098fcc64814ba9044aff61ba65b5c844e7791fdc1e1138c1f) · [After (L428)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/132.js#L428) · [Before (L40)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/132.js#L40)
-
-```diff
--             colour: mm.teams && null !== Um.team && null !== (Pm = (0, dm.$)(Um.team)) && void 0 !== Pm ? Pm : null
-+             colour: mm.teams && null !== Qm.team && null !== (Ym = (0, am.Z)(Qm.team)) && void 0 !== Ym ? Ym : null
-```
-
-#### 7. `bundles/bloxd.io/chunks/js/132.js` (Changed code · before: `L43` → after: `L431`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-b974de3787d04c0098fcc64814ba9044aff61ba65b5c844e7791fdc1e1138c1fR431) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-b974de3787d04c0098fcc64814ba9044aff61ba65b5c844e7791fdc1e1138c1f) · [After (L431)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/132.js#L431) · [Before (L43)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/132.js#L43)
-
-```diff
--         Lm = null !== (Um = Bm.find((mm => mm.isLocal))) && void 0 !== Um ? Um : null,
-+         cm = null !== (Qm = gm.find((mm => mm.isLocal))) && void 0 !== Qm ? Qm : null,
-```
-
-#### 8. `bundles/bloxd.io/chunks/js/132.js` (Changed code · before: `L48` → after: `L436`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-b974de3787d04c0098fcc64814ba9044aff61ba65b5c844e7791fdc1e1138c1fR436) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-b974de3787d04c0098fcc64814ba9044aff61ba65b5c844e7791fdc1e1138c1f) · [After (L436)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/132.js#L436) · [Before (L48)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/132.js#L48)
-
-```diff
--             const mm = null !== (Um = dm.team) && void 0 !== Um ? Um : "";
-+             const mm = null !== (Qm = am.team) && void 0 !== Qm ? Qm : "";
-```
-
-#### 9. `bundles/bloxd.io/chunks/js/132.js` (Changed code · before: `L95` → after: `L483`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-b974de3787d04c0098fcc64814ba9044aff61ba65b5c844e7791fdc1e1138c1fR483) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-b974de3787d04c0098fcc64814ba9044aff61ba65b5c844e7791fdc1e1138c1f) · [After (L483)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/132.js#L483) · [Before (L95)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/132.js#L95)
-
-```diff
--       return !0 === mm.left ? mm.index + 1 : null !== (Hm = mm.place) && void 0 !== Hm ? Hm : mm.index + 1
-+       return !0 === mm.left ? mm.index + 1 : null !== (xm = mm.place) && void 0 !== xm ? xm : mm.index + 1
-```
-
-#### 10. `bundles/bloxd.io/chunks/js/132.js` (Changed code · before: `L106` → after: `L494`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-b974de3787d04c0098fcc64814ba9044aff61ba65b5c844e7791fdc1e1138c1fR494) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-b974de3787d04c0098fcc64814ba9044aff61ba65b5c844e7791fdc1e1138c1f) · [After (L494)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/132.js#L494) · [Before (L106)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/132.js#L106)
-
-```diff
--       return Am ? Object.entries((0, xm.j)(Am)) : null !== (dm = mm.cosmetics) && void 0 !== dm ? dm : []
-+       return Om ? Object.entries((0, Xm.m)(Om)) : null !== (am = mm.cosmetics) && void 0 !== am ? am : []
-```
-
-#### 11. `bundles/bloxd.io/chunks/js/132.js` (Changed code · before: `L120` → after: `L508`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-b974de3787d04c0098fcc64814ba9044aff61ba65b5c844e7791fdc1e1138c1fR508) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-b974de3787d04c0098fcc64814ba9044aff61ba65b5c844e7791fdc1e1138c1f) · [After (L508)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/132.js#L508) · [Before (L120)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/132.js#L120)
-
-```diff
--           return 0 !== (null !== (Um = Hm.stats[mm.key]) && void 0 !== Um ? Um : 0)
-+           return 0 !== (null !== (Qm = xm.stats[mm.key]) && void 0 !== Qm ? Qm : 0)
-```
-
-#### 12. `bundles/bloxd.io/chunks/js/132.js` (Changed code · before: `L136` → after: `L524`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-b974de3787d04c0098fcc64814ba9044aff61ba65b5c844e7791fdc1e1138c1fR524) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-b974de3787d04c0098fcc64814ba9044aff61ba65b5c844e7791fdc1e1138c1f) · [After (L524)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/132.js#L524) · [Before (L136)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/132.js#L136)
-
-```diff
--   10866: (mm, Hm, Um) => {
-+   10850: (mm, xm, Qm) => {
-```
-
-#### 13. `bundles/bloxd.io/chunks/js/132.js` (Changed code · before: `L138-L139` → after: `L526-L527`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-b974de3787d04c0098fcc64814ba9044aff61ba65b5c844e7791fdc1e1138c1fR526) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-b974de3787d04c0098fcc64814ba9044aff61ba65b5c844e7791fdc1e1138c1f) · [After (L526-L527)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/132.js#L526-L527) · [Before (L138-L139)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/132.js#L138-L139)
-
-```diff
--       b: () => Pm,
--       e: () => Lm
-+       e: () => Ym,
-+       g: () => cm
-```
-
-#### 14. `bundles/bloxd.io/chunks/js/132.js` (Changed code · before: `L141` → after: `L529`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-b974de3787d04c0098fcc64814ba9044aff61ba65b5c844e7791fdc1e1138c1fR529) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-b974de3787d04c0098fcc64814ba9044aff61ba65b5c844e7791fdc1e1138c1f) · [After (L529)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/132.js#L529) · [Before (L141)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/132.js#L141)
-
-```diff
--     var dm = Um(8607);
-+     var am = Qm(8563);
-```
-
-#### 15. `bundles/bloxd.io/chunks/js/132.js` (Changed code · before: `L156` → after: `L544`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-b974de3787d04c0098fcc64814ba9044aff61ba65b5c844e7791fdc1e1138c1fR544) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-b974de3787d04c0098fcc64814ba9044aff61ba65b5c844e7791fdc1e1138c1f) · [After (L544)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/132.js#L544) · [Before (L156)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/132.js#L156)
-
-```diff
--       const xm = hm((0, dm.d)(Hm)),
-+       const Xm = ym((0, am.e)(xm)),
-```
-
-#### 16. `bundles/bloxd.io/chunks/js/132.js` (Changed code · before: `L161` → after: `L549`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-b974de3787d04c0098fcc64814ba9044aff61ba65b5c844e7791fdc1e1138c1fR549) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-b974de3787d04c0098fcc64814ba9044aff61ba65b5c844e7791fdc1e1138c1f) · [After (L549)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/132.js#L549) · [Before (L161)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/132.js#L161)
-
-```diff
--         Dm = (0, dm.d)(mm);
-+         nm = (0, am.e)(mm);
-```
-
-#### 17. `bundles/bloxd.io/chunks/js/132.js` (Changed code · before: `L164-L165` → after: `L552-L553`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-b974de3787d04c0098fcc64814ba9044aff61ba65b5c844e7791fdc1e1138c1fR552) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-b974de3787d04c0098fcc64814ba9044aff61ba65b5c844e7791fdc1e1138c1f) · [After (L552-L553)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/132.js#L552-L553) · [Before (L164-L165)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/132.js#L164-L165)
-
-```diff
--         const mm = (0, dm.d)((0, dm.h)(Dm.map((mm => mm + (255 - mm) * Bm / 100))));
--         if (Am(mm)) return (0, dm.h)(mm)
-+         const mm = (0, am.e)((0, am.g)(nm.map((mm => mm + (255 - mm) * gm / 100))));
-+         if (Om(mm)) return (0, am.g)(mm)
-```
-
-#### 18. `bundles/bloxd.io/chunks/js/132.js` (Changed code · before: `L178` → after: `L566`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-b974de3787d04c0098fcc64814ba9044aff61ba65b5c844e7791fdc1e1138c1fR566) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-b974de3787d04c0098fcc64814ba9044aff61ba65b5c844e7791fdc1e1138c1f) · [After (L566)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/132.js#L566) · [Before (L178)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/132.js#L178)
-
-```diff
--   10970: (mm, Hm, Um) => {
-+   10882: (mm, xm, Qm) => {
-```
-
-#### 19. `bundles/bloxd.io/chunks/js/132.js` (Changed code · before: `L181` → after: `L594-L595`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-b974de3787d04c0098fcc64814ba9044aff61ba65b5c844e7791fdc1e1138c1fR594) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-b974de3787d04c0098fcc64814ba9044aff61ba65b5c844e7791fdc1e1138c1f) · [After (L594-L595)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/132.js#L594-L595) · [Before (L181)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/132.js#L181)
-
-```diff
--       d: () => bm
-+       l: () => Km,
-+       o: () => Ym
-```
-
-#### 20. `bundles/bloxd.io/chunks/js/132.js` (Changed code · before: `L183-L589` → after: `L597`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-b974de3787d04c0098fcc64814ba9044aff61ba65b5c844e7791fdc1e1138c1fR597) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-b974de3787d04c0098fcc64814ba9044aff61ba65b5c844e7791fdc1e1138c1f) · [After (L597)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/132.js#L597) · [Before (L183-L589)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/132.js#L183-L589)
-
-```diff
--     var dm = Um(1319),
--       xm = Um.n(dm),
--       Am = Um(7897),
--       Dm = Um(7903),
--       Bm = Um(1471),
--       Pm = Um(1946),
--       Lm = Um(7679),
--       Fm = Um(1361);
-- 
--     function hm(mm) {
--       let {
--         title: Hm,
--         owner: Um,
--         goBack: dm,
--         children: hm
--       } = mm;
-- ... (391 more removed lines; see GitHub link above)
-+     var am = Qm(23);
-```
-
-#### 21. `bundles/bloxd.io/chunks/js/132.js` (Changed code · before: `L708` → after: `L716`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-b974de3787d04c0098fcc64814ba9044aff61ba65b5c844e7791fdc1e1138c1fR716) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-b974de3787d04c0098fcc64814ba9044aff61ba65b5c844e7791fdc1e1138c1f) · [After (L716)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/132.js#L716) · [Before (L708)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/132.js#L708)
-
-```diff
--       dm.l.Oh("hideBottomMessage", mm.text)
-+       am.k.LK("hideBottomMessage", mm.text)
-```
-
-#### 22. `bundles/bloxd.io/chunks/js/132.js` (Changed code · before: `L713-L714` → after: `L721-L722`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-b974de3787d04c0098fcc64814ba9044aff61ba65b5c844e7791fdc1e1138c1fR721) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-b974de3787d04c0098fcc64814ba9044aff61ba65b5c844e7791fdc1e1138c1f) · [After (L721-L722)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/132.js#L721-L722) · [Before (L713-L714)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/132.js#L713-L714)
-
-```diff
--       const Um = null !== (Hm = mm.timeoutMs) && void 0 !== Hm ? Hm : "Error" === mm.type ? xm : Am;
--       dm.l.Oh("showBottomMessage", {
-+       const Qm = null !== (xm = mm.timeoutMs) && void 0 !== xm ? xm : "Error" === mm.type ? Xm : Om;
-+       am.k.LK("showBottomMessage", {
-```
-
-#### 23. `bundles/bloxd.io/chunks/js/132.js` (Changed code · before: `L721-L723` → after: `L729-L731`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-b974de3787d04c0098fcc64814ba9044aff61ba65b5c844e7791fdc1e1138c1fR729) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-b974de3787d04c0098fcc64814ba9044aff61ba65b5c844e7791fdc1e1138c1f) · [After (L729-L731)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/132.js#L729-L731) · [Before (L721-L723)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/132.js#L721-L723)
-
-```diff
--   8607: (mm, Hm, Um) => {
--     function dm(mm) {
--       return `#${[0,1,2].map((Hm=>Math.round(Math.min(255,Math.max(0,mm[Hm]))).toString(16).padStart(2,"0"))).join("")}`
-+   8563: (mm, xm, Qm) => {
-+     function am(mm) {
-+       return `#${[0,1,2].map((xm=>Math.round(Math.min(255,Math.max(0,mm[xm]))).toString(16).padStart(2,"0"))).join("")}`
-```
-
-#### 24. `bundles/bloxd.io/chunks/js/132.js` (Changed code · before: `L730-L731` → after: `L738-L739`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-b974de3787d04c0098fcc64814ba9044aff61ba65b5c844e7791fdc1e1138c1fR738) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-b974de3787d04c0098fcc64814ba9044aff61ba65b5c844e7791fdc1e1138c1f) · [After (L738-L739)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/132.js#L738-L739) · [Before (L730-L731)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/132.js#L730-L731)
-
-```diff
--       d: () => xm,
--       h: () => dm
-+       e: () => Xm,
-+       g: () => am
-```
-
-## `bloxd.io` · `bundles/bloxd.io/chunks/js/133.js` (sc9uua.5741bbec → f61kqq.249dffbe)
-
-- **File**: `bundles/bloxd.io/chunks/js/133.js` (53 changed item(s) total)
-- **GitHub File Diff**: [View file diff on GitHub](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934)
-
-#### 1. `bundles/bloxd.io/chunks/js/133.js` (Changed code · before: `L4` → after: `L4`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934R4) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934) · [After (L4)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/133.js#L4) · [Before (L4)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/133.js#L4)
-
-```diff
--   8635: (mm, Hm, Um) => {
-+   10845: (mm, xm, Qm) => {
-```
-
-#### 2. `bundles/bloxd.io/chunks/js/133.js` (Changed code · before: `L6-L7` → after: `L6-L15`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934R6) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934) · [After (L6-L15)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/133.js#L6-L15) · [Before (L6-L7)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/133.js#L6-L7)
-
-```diff
--       d: () => zm,
--       g: () => om
-+       c: () => ym,
-+       e: () => Dm,
-+       i: () => em,
-+       k: () => gm,
-+       l: () => cm,
-+       n: () => Km,
-+       r: () => Fm,
-+       s: () => um,
-+       v: () => Vm,
-+       w: () => nm
-```
-
-#### 3. `bundles/bloxd.io/chunks/js/133.js` (Changed code · before: `L9-L51` → after: `L17-L19`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934R17) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934) · [After (L17-L19)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/133.js#L17-L19) · [Before (L9-L51)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/133.js#L9-L51)
-
-```diff
--     var dm = Um(8639),
--       xm = Um(483);
--     const Am = 120,
--       Dm = 260,
--       Bm = 1.15,
--       Pm = 1.2,
--       Lm = 2,
--       Fm = 1.08,
--       hm = .8,
--       bm = .95,
--       am = 8,
--       km = "[\"')\\]\u300d\u300f\uff09]*",
--       Rm = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${km}$`),
--       lm = new RegExp(`[?\uff1f]${km}$`),
--       Im = new RegExp(`[!\uff01]${km}$`),
--       Nm = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
-- ... (27 more removed lines; see GitHub link above)
-+     var am = Qm(135),
-+       Xm = Qm(7844);
-+     const Om = 4;
-```
-
-#### 4. `bundles/bloxd.io/chunks/js/133.js` (Changed code · before: `L54-L59` → after: `L22`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934R22) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934) · [After (L22)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/133.js#L22) · [Before (L54-L59)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/133.js#L54-L59)
-
-```diff
--       return mm.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
--     }
-- 
--     function Xm(mm) {
--       const Hm = mm.replace(/[^\p{L}]/gu, "");
--       return Hm.length >= 2 && Hm === Hm.toUpperCase() && Hm !== Hm.toLowerCase()
-+       return Math.min(mm.winners.length, Om)
-```
-
-#### 5. `bundles/bloxd.io/chunks/js/133.js` (Changed code · before: `L64-L139` → after: `L27-L40`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934R27) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934) · [After (L27-L40)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/133.js#L27-L40) · [Before (L64-L139)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/133.js#L64-L139)
-
-```diff
--       const am = Hm && (0, dm.k)(Hm),
--         km = null !== (Um = null === am || void 0 === am ? void 0 : am.syllableMs) && void 0 !== Um ? Um : dm.b,
--         sm = function(mm) {
--           const Hm = [];
--           for (const dm of (0, xm.Jc)(mm))
--             if ("string" === typeof dm)
--               for (const mm of dm.split(/(\s+)/)) {
--                 if ("" === mm) continue;
--                 if (/^\s+$/.test(mm)) {
--                   Hm.push({
--                     kind: "space",
--                     text: mm
--                   });
--                   continue
--                 }
--                 if (!pm.test(mm)) {
-- ... (60 more removed lines; see GitHub link above)
-+       let Xm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-+       const Om = new Set(mm.winnerIndices),
-+         nm = new Set(mm.svpIndices),
-+         gm = mm.players.map(((Qm, gm) => {
-+           var Ym;
-+           return {
-+             ...Qm,
-+             index: gm,
-+             isLocal: null !== xm && Qm.id === xm,
-+             isViewer: null !== Xm && Xm !== xm && Qm.id === Xm,
-+             won: Om.has(gm),
-+             isMvp: mm.mvpIndex === gm,
-+             isSvp: nm.has(gm),
-+             colour: mm.teams && null !== Qm.team && null !== (Ym = (0, am.Z)(Qm.team)) && void 0 !== Ym ? Ym : null
-```
-
-#### 6. `bundles/bloxd.io/chunks/js/133.js` (Changed code · before: `L154` → after: `L43-L72`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934R43) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934) · [After (L43-L72)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/133.js#L43-L72) · [Before (L154)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/133.js#L154)
-
-```diff
--         blips: jm
-+         cm = null !== (Qm = gm.find((mm => mm.isLocal))) && void 0 !== Qm ? Qm : null,
-+         Km = mm.teams ? function(mm) {
-+           const xm = new Map;
-+           for (const am of mm) {
-+             var Qm;
-+             const mm = null !== (Qm = am.team) && void 0 !== Qm ? Qm : "";
-+             let Xm = xm.get(mm);
-+             void 0 === Xm && (Xm = {
-+               team: mm,
-+               colour: am.colour,
-+               won: !1,
-+               rows: []
-+             }, xm.set(mm, Xm)), Xm.won ||= am.won, Xm.rows.push(am)
-+           }
-+           return [...xm.values()]
-+         }(gm) : [{
-+ ... (14 more added lines; see GitHub link above)
-```
-
-#### 7. `bundles/bloxd.io/chunks/js/133.js` (Changed code · before: `L161-L164` → after: `L76-L86`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934R76) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934) · [After (L76-L86)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/133.js#L76-L86) · [Before (L161-L164)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/133.js#L161-L164)
-
-```diff
--     function nm(mm) {
--       if ("string" === typeof mm) return mm;
--       const Hm = Zm.f.get().getCurrentLanguageCode();
--       return (0, jm.z)(Hm, mm.translationKey, (0, jm.v)(mm.params, Cm.d.shown))
-+     function Ym(mm, xm) {
-+       switch (mm.outcome) {
-+         case "coop":
-+           return "coop";
-+         case "draw":
-+           return "draw";
-+         case "noWinner":
-+           return "over";
-+         case "teamWin":
-+           return null === xm ? "over" : xm.won ? "victory" : "defeat"
-+       }
-```
-
-#### 8. `bundles/bloxd.io/chunks/js/133.js` (Changed code · before: `L168-L173` → after: `L90`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934R90) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934) · [After (L90)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/133.js#L90) · [Before (L168-L173)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/133.js#L168-L173)
-
-```diff
--       const Hm = void 0 === mm.voice ? null : (0, dm.m)(mm.voice),
--         Um = Hm && (0, dm.k)(Hm);
--       return {
--         plan: tm(nm(mm.line), Um),
--         synth: Um
--       }
-+       return mm.players.some((mm => null !== mm.place))
-```
-
-#### 9. `bundles/bloxd.io/chunks/js/133.js` (Changed code · before: `L177-L183` → after: `L94-L95`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934R94) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934) · [After (L94-L95)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/133.js#L94-L95) · [Before (L177-L183)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/133.js#L177-L183)
-
-```diff
--       const Hm = [];
--       let Um = [];
--       for (const [xm, Am] of mm.entries()) {
--         var dm;
--         "space" === Am.kind && (" " !== Am.text || "icon" !== (null === (dm = mm[xm + 1]) || void 0 === dm ? void 0 : dm.kind)) ? (Um.length > 0 && Hm.push(Um), Hm.push([Am]), Um = []) : Um.push(Am)
--       }
--       return Um.length > 0 && Hm.push(Um), Hm
-+       var xm;
-+       return !0 === mm.left ? mm.index + 1 : null !== (xm = mm.place) && void 0 !== xm ? xm : mm.index + 1
-```
-
-#### 10. `bundles/bloxd.io/chunks/js/133.js` (Changed code · before: `L185-L230` → after: `L97-L101`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934R97) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934) · [After (L97-L101)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/133.js#L97-L101) · [Before (L185-L230)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/133.js#L185-L230)
-
-```diff
--   },
--   66051: (mm, Hm, Um) => {
--     Um.d(Hm, {
--       b: () => CH
--     });
--     var dm = Um(44978),
--       xm = Um(4714),
--       Am = Um(10559),
--       Dm = Um(10466);
--     const Bm = Am.o.map((mm => {
--         const Hm = (0, Am.j)(mm.source, mm.reach).map((mm => Dm.k[mm].id)),
--           Um = "water" === mm.family;
--         return Object.freeze({
--           name: mm.kind,
--           family: mm.family,
--           reach: mm.reach,
-- ... (30 more removed lines; see GitHub link above)
-+     const ym = {
-+       ids: [],
-+       byId: {},
-+       localId: null
-+     };
-```
-
-#### 11. `bundles/bloxd.io/chunks/js/133.js` (Changed code · before: `L233` → after: `L104-L106`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934R104) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934) · [After (L104-L106)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/133.js#L104-L106) · [Before (L233)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/133.js#L233)
-
-```diff
--       return Hm && "water" === mm ? 2 : 0
-+       var Qm, am;
-+       const Om = null === (Qm = xm[mm.id]) || void 0 === Qm ? void 0 : Qm.cosmetics;
-+       return Om ? Object.entries((0, Xm.m)(Om)) : null !== (am = mm.cosmetics) && void 0 !== am ? am : []
-```
-
-#### 12. `bundles/bloxd.io/chunks/js/133.js` (Changed code · before: `L236-L247` → after: `L109`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934R109) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934) · [After (L109)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/133.js#L109) · [Before (L236-L247)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/133.js#L236-L247)
-
-```diff
--     function bm() {
--       let mm = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : am() + 1,
--         Hm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Am.h,
--         Um = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Am.e;
--       const dm = new Uint8Array(mm);
--       for (const Am of Bm) {
--         const Dm = ("water" === Am.family ? 1 : 2) << 4,
--           Bm = Hm && "water" === Am.family ? 128 : 0,
--           Lm = Dm | Bm | hm(Am.family, Hm);
--         for (const Hm of [Am.stillId, Am.sourceId]) Hm < mm && (dm[Hm] = Lm);
--         for (const Hm of [Am.fallingId, ...Am.flowingIds]) Hm < mm && (dm[Hm] = Um ? Dm | Bm | 64 | ("flowing" !== (xm = Pm.get(Hm)).state ? 0 : 2 + Math.round(12 * xm.distance / xm.kind.reach)) : Lm)
--       }
-+     function Fm(mm, xm) {
-```
-
-#### 13. `bundles/bloxd.io/chunks/js/133.js` (Changed code · before: `L249` → after: `L111-L112`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934R111) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934) · [After (L111-L112)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/133.js#L111-L112) · [Before (L249)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/133.js#L249)
-
-```diff
--       return dm
-+       const am = null === (Qm = xm[mm.id]) || void 0 === Qm ? void 0 : Qm.cosmetics;
-+       return am || (void 0 !== mm.cosmetics ? Object.fromEntries(mm.cosmetics) : void 0)
-```
-
-#### 14. `bundles/bloxd.io/chunks/js/133.js` (Changed code · before: `L252-L326` → after: `L115-L116`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934R115) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934) · [After (L115-L116)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/133.js#L115-L116) · [Before (L252-L326)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/133.js#L252-L326)
-
-```diff
--     function am() {
--       let mm = 0;
--       for (const Hm of Bm) mm = Math.max(mm, Hm.stillId, Hm.sourceId, Hm.fallingId, ...Hm.flowingIds);
--       return mm
--     }
--     var km = Um(66039),
--       Rm = Um(46124);
--     class lm {
--       constructor() {
--         this.bounds = new Int32Array(6 * Rm.i), this.next = new Float64Array(4 * Rm.i), this.sent = new Float64Array(4 * Rm.i), this.eT = 0, this.midX = 0, this.midY = 0, this.midZ = 0
--       }
--       Lb(mm, Hm, Um, dm, xm) {
--         this.midX = mm + dm / 2, this.midY = Hm + xm / 2, this.midZ = Um + dm / 2;
--         const Am = this.bounds;
--         for (let Dm = 0; Dm < Am.length; Dm += 6) Am[Dm] = Am[Dm + 1] = Am[Dm + 2] = 2147483647, Am[Dm + 3] = Am[Dm + 4] = Am[Dm + 5] = -2147483648
--       }
-- ... (59 more removed lines; see GitHub link above)
-+     function bm(mm, xm) {
-+       return mm.advanced.map((mm => ({
-```
-
-#### 15. `bundles/bloxd.io/chunks/js/133.js` (Changed code · before: `L328-L334` → after: `L118-L122`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934R118) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934) · [After (L118-L122)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/133.js#L118-L122) · [Before (L328-L334)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/133.js#L328-L334)
-
-```diff
--         life: [sm, sm],
--         lift: -24,
--         hold: .7
--       };
-- 
--     function cm(mm) {
--       return Math.sqrt(2 * (mm / 4 - pm) / 24)
-+         columns: mm.columns.filter((mm => xm.some((xm => {
-+           var Qm;
-+           return 0 !== (null !== (Qm = xm.stats[mm.key]) && void 0 !== Qm ? Qm : 0)
-+         }))))
-+       }))).filter((mm => mm.columns.length > 0))
-```
-
-#### 16. `bundles/bloxd.io/chunks/js/133.js` (Changed code · before: `L338-L339` → after: `L126-L128`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934R126) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934) · [After (L126-L128)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/133.js#L126-L128) · [Before (L338-L339)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/133.js#L338-L339)
-
-```diff
--       const Hm = Dm.k[mm];
--       return 0 !== mm && !Hm.model && !Hm.zb && !Hm.transTex
-+       var xm;
-+       const Qm = null === (xm = mm.winningGroup) || void 0 === xm ? void 0 : xm.rows;
-+       return mm.groups.every((mm => 1 === mm.rows.length)) && 1 === (null === Qm || void 0 === Qm ? void 0 : Qm.length) && !0 !== Qm[0].left ? Qm[0] : void 0
-```
-
-#### 17. `bundles/bloxd.io/chunks/js/133.js` (Changed code · before: `L341-L352` → after: `L130`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934R130) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934) · [After (L130)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/133.js#L130) · [Before (L341-L352)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/133.js#L341-L352)
-
-```diff
--     const tm = [(0, km.l)(0, ...Mm), (0, km.l)(.35, [228, 92, 24], [220, 84, 22]), (0, km.l)(.85, [206, 70, 18], [198, 64, 16]), (0, km.l)(1, [196, 62, 16], [188, 56, 14])],
--       jm = {
--         ...Km,
--         ramp: tm,
--         size: [.09, .12],
--         life: [.8, 1.4],
--         shrinkFrom: .82
--       },
--       Zm = [0, 0, 0];
--     var Cm = function(mm) {
--       return mm[mm.Free = 0] = "Free", mm[mm.Hanging = 1] = "Hanging", mm[mm.Falling = 2] = "Falling", mm
--     }(Cm || {});
-+     const Dm = 3e3;
-```
-
-#### 18. `bundles/bloxd.io/chunks/js/133.js` (Changed code · before: `L354-L539` → after: `L132-L133`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934R132) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934) · [After (L132-L133)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/133.js#L132-L133) · [Before (L354-L539)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/133.js#L354-L539)
-
-```diff
--     function nm() {
--       return {
--         xs: new Int32Array(Nm),
--         ys: new Int32Array(Nm),
--         zs: new Int32Array(Nm),
--         ceilings: new Uint16Array(Nm)
--       }
--     }
--     class om {
--       constructor(mm, Hm) {
--         this.lava = mm, this.fluidColumn = Hm, this.hang = new km.h(Qm, 4, Zm), this.land = new km.h(jm, 4, Zm), this.falls = Array.from({
--           length: 33
--         }, ((mm, Hm) => new km.h(function(mm) {
--           if (0 === mm) return qm;
--           const Hm = cm(mm) + .05;
--           return {
-- ... (170 more removed lines; see GitHub link above)
-+     function um(mm) {
-+       return "coop" !== mm.outcome
-```
-
-#### 19. `bundles/bloxd.io/chunks/js/133.js` (Changed code · before: `L541-L550` → after: `L135-L145`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934R135) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934) · [After (L135-L145)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/133.js#L135-L145) · [Before (L541-L550)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/133.js#L541-L550)
-
-```diff
--     var Tm = Um(151),
--       em = Um(911);
--     const Sm = 20,
--       rm = 400,
--       gm = 17 / 7,
--       ym = 17 / 3,
--       Em = 64,
--       Vm = Math.ceil(5) + 1,
--       Wm = Math.ceil(2) + 1,
--       Om = Vm * Wm * Vm;
-+   },
-+   10850: (mm, xm, Qm) => {
-+     Qm.d(xm, {
-+       e: () => Ym,
-+       g: () => cm
-+     });
-+     var am = Qm(8563);
-+     const Xm = "#35436e",
-+       Om = 3,
-+       nm = "#35436e",
-+       gm = 4.5;
-```
-
-#### 20. `bundles/bloxd.io/chunks/js/133.js` (Changed code · before: `L552-L770` → after: `L147-L148`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934R147) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934) · [After (L147-L148)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/133.js#L147-L148) · [Before (L552-L770)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/133.js#L552-L770)
-
-```diff
--     function fm(mm, Hm, Um, dm) {
--       const xm = Hm - mm[0],
--         Am = function(mm) {
--           const Hm = Math.abs(mm);
--           return Hm <= 3 ? Hm : 3 + (Hm - 3) * (mm > 0 ? ym : gm)
--         }(Um - mm[1]),
--         Dm = dm - mm[2];
--       return xm * xm + Am * Am + Dm * Dm
--     }
--     const Gm = new Uint8Array(65536);
--     for (const nH of function(mm) {
--         return Bm.filter((Hm => Hm.family === mm)).flatMap((mm => [mm.stillId, mm.sourceId, mm.fallingId, ...mm.flowingIds]))
--       }("lava")) Gm[nH] = 1;
--     class wm {
--       constructor(mm) {
--         this.ear = mm, this.cubes = new Int32Array(3 * Om).fill(2147483647), this.versions = new Float64Array(Om).fill(-1), this.readAt = new Float64Array(Om).fill(-1 / 0), this.counts = new Uint8Array(Om), this.tops = new Int8Array(Om * Em).fill(-1), this.ids = new Uint16Array(E … [truncated]
-- ... (203 more removed lines; see GitHub link above)
-+     function Ym(mm) {
-+       return Km(mm, Xm, Om)
-```
-
-#### 21. `bundles/bloxd.io/chunks/js/133.js` (Changed code · before: `L777-L778` → after: `L151-L152`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934R151) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934) · [After (L151-L152)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/133.js#L151-L152) · [Before (L777-L778)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/133.js#L777-L778)
-
-```diff
--     function xH() {
--       return !0
-+     function cm(mm) {
-+       return Km(mm, nm, gm)
-```
-
-#### 22. `bundles/bloxd.io/chunks/js/133.js` (Changed code · before: `L781-L782` → after: `L155-L167`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934R155) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934) · [After (L155-L167)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/133.js#L155-L167) · [Before (L781-L782)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/133.js#L781-L782)
-
-```diff
--     function AH(mm, Hm, Um, dm) {
--       return (mm - dm[0]) ** 2 + (Hm - dm[1]) ** 2 + (Um - dm[2]) ** 2
-+     function Km(mm, xm, Qm) {
-+       const Xm = ym((0, am.e)(xm)),
-+         Om = mm => {
-+           return xm = ym(mm), am = Xm, (Math.max(xm, am) + .05) / (Math.min(xm, am) + .05) >= Qm;
-+           var xm, am
-+         },
-+         nm = (0, am.e)(mm);
-+       if (Om(nm)) return mm;
-+       for (let gm = 5; gm < 100; gm += 5) {
-+         const mm = (0, am.e)((0, am.g)(nm.map((mm => mm + (255 - mm) * gm / 100))));
-+         if (Om(mm)) return (0, am.g)(mm)
-+       }
-+       return "#ffffff"
-```
-
-#### 23. `bundles/bloxd.io/chunks/js/133.js` (Changed code · before: `L785-L786` → after: `L170-L175`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934R170) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934) · [After (L170-L175)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/133.js#L170-L175) · [Before (L785-L786)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/133.js#L785-L786)
-
-```diff
--     function DH(mm, Hm) {
--       mm[0] = Hm[0], mm[1] = Hm[1], mm[2] = Hm[2]
-+     function ym(mm) {
-+       const [xm, Qm, am] = mm.map((mm => {
-+         const xm = mm / 255;
-+         return xm <= .03928 ? xm / 12.92 : ((xm + .055) / 1.055) ** 2.4
-+       }));
-+       return .2126 * xm + .7152 * Qm + .0722 * am
-```
-
-#### 24. `bundles/bloxd.io/chunks/js/133.js` (Changed code · before: `L789-L790` → after: `L192-L229`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934R192) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934) · [After (L192-L229)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/133.js#L192-L229) · [Before (L789-L790)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/133.js#L789-L790)
-
-```diff
--     function BH(mm, Hm) {
--       PH(mm, Hm[0] + .5, Hm[1] + 1, Hm[2] + .5)
-+     function ym(mm) {
-+       let {
-+         title: xm,
-+         owner: Qm,
-+         goBack: am,
-+         children: ym
-+       } = mm;
-+       const {
-+         t: em
-+       } = (0, gm.A)();
-+       return (0, cm.c)(am), (0, Km.jsxs)("div", {
-+         className: Xm()("MatchListPage", (0, Om.o)()),
-+         children: [(0, Km.jsx)("div", {
-+           className: "MatchListPageBackground",
-+           children: (0, Km.jsx)("div", {
-+             className: "MatchListPageBackgroundTexture",
-+ ... (22 more added lines; see GitHub link above)
-```
-
-#### 25. `bundles/bloxd.io/chunks/js/133.js` (Changed code · before: `L793-L794` → after: `L232-L239`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934R232) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934) · [After (L232-L239)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/133.js#L232-L239) · [Before (L793-L794)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/133.js#L793-L794)
-
-```diff
--     function PH(mm, Hm, Um, dm) {
--       mm[0] = Hm, mm[1] = Um, mm[2] = dm
-+     function em(mm) {
-+       let {
-+         children: xm
-+       } = mm;
-+       return (0, Km.jsx)("div", {
-+         className: "MatchListPageMessage",
-+         children: xm
-+       })
-```
-
-#### 26. `bundles/bloxd.io/chunks/js/133.js` (Changed code · before: `L798-L799` → after: `L261-L292`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934R261) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934) · [After (L261-L292)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/133.js#L261-L292) · [Before (L798-L799)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/133.js#L798-L799)
-
-```diff
--       let [Hm, Um] = mm;
--       return Hm + Math.random() * (Um - Hm)
-+       let {
-+         clips: xm,
-+         saver: Qm,
-+         goTo: nm,
-+         openFullList: Ym
-+       } = mm;
-+       const {
-+         t: cm
-+       } = (0, Om.A)(), [Km, ym] = (0, am.useState)(!1), Fm = bm(xm);
-+       if (0 === Fm.length) return null;
-+       const Dm = Fm.length > Xm.d && !Km;
-+       return (0, em.jsxs)("div", {
-+         className: "ProfileMatchList PlayerProfileSavedMatches",
-+         children: [(0, em.jsx)("div", {
-+           className: "ProfileMatchListTitle SmallTextBold",
-+           children: cm("matchHistory:savedMatches")
-+ ... (16 more added lines; see GitHub link above)
-```
-
-#### 27. `bundles/bloxd.io/chunks/js/133.js` (Changed code · before: `L864-L865` → after: `L295-L299`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934R295) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934) · [After (L295-L299)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/133.js#L295-L299) · [Before (L864-L865)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/133.js#L864-L865)
-
-```diff
--     function KH(mm, Hm) {
--       return Math.ceil((Hm * mm.life[1] + 1) * mm.count)
-+     function bm(mm) {
-+       const {
-+         removed: xm
-+       } = (0, Km.o)();
-+       return mm.filter((mm => !xm.has(mm.key)))
-```
-
-#### 28. `bundles/bloxd.io/chunks/js/133.js` (Changed code · before: `L872-L873` → after: `L302-L384`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934R302) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934) · [After (L302-L384)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/133.js#L302-L384) · [Before (L872-L873)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/133.js#L872-L873)
-
-```diff
--     function XH(mm, Hm, Um, dm, xm, Am, Dm) {
--       mm.xs[Hm] = Um, mm.ys[Hm] = dm, mm.zs[Hm] = xm, mm.blockIds[Hm] = Am, mm.surfaceYs[Hm] = Dm
-+     function Vm(mm) {
-+       let {
-+         clips: xm,
-+         saver: Qm,
-+         goTo: Xm
-+       } = mm;
-+       const {
-+         t: Fm,
-+         selectedLanguage: bm
-+       } = (0, Om.A)(), [Vm, Dm] = (0, am.useState)(new Set), [um] = (0, am.useState)(Date.now), Pm = (0, Om.n)(bm.code, "homePage:profileTimeAgo");
-+       return (0, em.jsx)("div", {
-+         className: "MatchHistoryRows",
-+         children: xm.map((mm => {
-+           const xm = (0, ym.u)(mm.game);
-+           return (0, em.jsxs)("div", {
-+             className: "SavedMatchRow",
-+ ... (67 more added lines; see GitHub link above)
-```
-
-#### 29. `bundles/bloxd.io/chunks/js/133.js` (Changed code · before: `L877-L1000` → after: `L413-L455`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934R413) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934) · [After (L413-L455)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/133.js#L413-L455) · [Before (L877-L1000)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/133.js#L877-L1000)
-
-```diff
--       return {
--         xs: new Int32Array(bH),
--         ys: new Int32Array(bH),
--         zs: new Int32Array(bH),
--         blockIds: new Uint16Array(bH),
--         surfaceYs: new Float32Array(bH)
--       }
--     }
--     class jH {
--       constructor(mm) {
--         let Hm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
--         this.localPlayerId = mm, this.sounds = Hm, this.lava = Gm, this.fluidColumn = bm(), this.embers = new km.h(kH, QH, NH), this.pops = new km.h(RH, qH, sH), this.popSmoke = new km.h(lH, cH, pH), this.smoke = new km.h(IH, vH, MH), this.drips = new om(this.lava, this.fluidColu … [truncated]
--       }
--       get sourceCount() {
--         return this.count
--       }
-- ... (108 more removed lines; see GitHub link above)
-+       var mm;
-+       const {
-+         t: xm
-+       } = (0, Ym.A)(), Qm = (0, ym.useNavigatePreserveSearch)(), Zm = (0, Xm.s)(), {
-+         urlId: km = ""
-+       } = (0, Xm.C)(), {
-+         userContext: om,
-+         isUserContextUpdating: Sm
-+       } = (0, bm.d)(), [Tm, rm] = (0, am.useState)({
-+         status: "loading"
-+       }), [dm, sm] = (0, am.useState)(0), Gm = (0, Om.o)().version, fm = (0, am.useRef)(null);
-+       (0, am.useEffect)((() => {
-+         nm.gameBridge.send("leaveGame", {
-+           reloadPath: null
-+         }), gm.d.close({
-+           gameState: "landingPage"
-+ ... (27 more added lines; see GitHub link above)
-```
-
-#### 30. `bundles/bloxd.io/chunks/js/133.js` (Changed code · before: `L1002` → after: `L457-L499`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934R457) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934) · [After (L457-L499)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/133.js#L457-L499) · [Before (L1002)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/133.js#L1002)
-
-```diff
--       }
-+       }), [km, om, Sm, dm, Gm]);
-+       const hm = "loaded" !== Tm.status || Sm ? null : Tm.profile,
-+         Um = null !== (mm = null === hm || void 0 === hm ? void 0 : hm.player.name) && void 0 !== mm ? mm : null,
-+         Nm = null !== Um && om.getPlayerName().toLowerCase() === Um.toLowerCase(),
-+         {
-+           clips: wm,
-+           saver: Im,
-+           sample: Em
-+         } = (0, Pm.f)(Nm, null === hm ? null : (0, tm.S)(hm)),
-+         Bm = (0, Jm.j)(null !== wm && void 0 !== wm ? wm : []),
-+         pm = (0, um.i)(Zm.pathname),
-+         lm = (0, Fm.l)(pm);
-+       return (0, Am.jsxs)(Dm.h, {
-+         title: xm("matchHistory:savedMatches"),
-+         owner: null === Um || Nm ? null : Um,
-+         goBack: lm,
-+ ... (27 more added lines; see GitHub link above)
-```
-
-#### 31. `bundles/bloxd.io/chunks/js/133.js` (Changed code · before: `L1005` → after: `L502`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934R502) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934) · [After (L502)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/133.js#L502) · [Before (L1005)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/133.js#L1005)
-
-```diff
--   66039: (mm, Hm, Um) => {
-+   10860: (mm, xm, Qm) => {
-```
-
-#### 32. `bundles/bloxd.io/chunks/js/133.js` (Changed code · before: `L1009` → after: `L506-L508`)
-
-- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934R506) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3...build/bloxd.io/f61kqq.249dffbe#diff-9c58c53af5f58dbc346ca9492fed7089e16527e44d32f467d349395a7abdd934) · [After (L506-L508)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/f61kqq.249dffbe/bundles/bloxd.io/chunks/js/133.js#L506-L508) · [Before (L1009)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/15411f3f483ecf7a1d753ceab2f4cd4e3f9936e3/bundles/bloxd.io/chunks/js/133.js#L1009)
-
-```diff
--       l: () => xm
-+       k: () => Fm,
-+       n: () => ym,
-+       p: () => em
+#### 910. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10182` → after: `L10182`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10182) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10182)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10182) · [Before (L10182)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10182)
+
+```diff
+-       const zm = (0, ym.jsx)(sc.b, {
++       const UD = (0, uD.jsx)(JI.c, {
+```
+
+#### 911. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10204` → after: `L10204`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10204) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10204)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10204) · [Before (L10204)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10204)
+
+```diff
+-               children: (0, ym.jsx)(Nm.d, {
++               children: (0, uD.jsx)(JD.e, {
+```
+
+#### 912. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10214` → after: `L10214`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10214) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10214)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10214) · [Before (L10214)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10214)
+
+```diff
+-               children: (0, ym.jsx)(Nm.d, {
++               children: (0, uD.jsx)(JD.e, {
+```
+
+#### 913. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10224` → after: `L10224`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10224) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10224)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10224) · [Before (L10224)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10224)
+
+```diff
+-             }), (0, ym.jsx)(dc.b, {
++             }), (0, uD.jsx)(BI.e, {
+```
+
+#### 914. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10253` → after: `L10253`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10253) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10253)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10253) · [Before (L10253)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10253)
+
+```diff
+-             "--rail-height": Im > 0 ? `${Im}px` : void 0,
++             "--rail-height": XD > 0 ? `${XD}px` : void 0,
+```
+
+#### 915. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10266` → after: `L10266`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10266) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10266)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10266) · [Before (L10266)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10266)
+
+```diff
+-           }, null !== mm && void 0 !== mm ? mm : "all")))
++           }, null !== DD && void 0 !== DD ? DD : "all")))
+```
+
+#### 916. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10283` → after: `L10283`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10283) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10283)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10283) · [Before (L10283)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10283)
+
+```diff
+-       return null !== (xm = (0, bn.f)(mm)) && void 0 !== xm ? xm : ""
++       return null !== (ED = (0, jT.e)(DD)) && void 0 !== ED ? ED : ""
+```
+
+#### 917. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10313` → after: `L10313`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10313) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10313)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10313) · [Before (L10313)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10313)
+
+```diff
+-     var bK = Qm(39751);
++     var bu = aD(40080);
+```
+
+#### 918. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10316` → after: `L10316`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10316) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10316)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10316) · [Before (L10316)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10316)
+
+```diff
+-       return mm > yx.d
++       return DD > uE.e
+```
+
+#### 919. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10337` → after: `L10337`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10337) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10337)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10337) · [Before (L10337)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10337)
+
+```diff
+-       } = (0, Zm.A)(), Xm = (0, Om.useRef)(null);
++       } = (0, MD.H)(), mD = (0, kD.useRef)(null);
+```
+
+#### 920. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10368` → after: `L10368`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10368) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10368)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10368) · [Before (L10368)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10368)
+
+```diff
+-         sQ: xm,
++         ba: ED,
+```
+
+#### 921. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10373` → after: `L10373`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10373) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10373)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10373) · [Before (L10373)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10373)
+
+```diff
+-       } = (0, Zm.A)(), [Xm, nm] = (0, Om.useState)(Qm), [gm, Ym] = (0, Om.useState)(Qm);
++       } = (0, MD.H)(), [mD, TD] = (0, kD.useState)(aD), [vD, nD] = (0, kD.useState)(aD);
+```
+
+#### 922. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10386` → after: `L10386`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10386) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10386)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10386) · [Before (L10386)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10386)
+
+```diff
+-           Lg: gm,
++           Rv: vD,
+```
+
+#### 923. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10392` → after: `L10392`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10392) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10392)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10392) · [Before (L10392)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10392)
+
+```diff
+-               Lg: [...gm]
++               Rv: [...vD]
+```
+
+#### 924. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10429` → after: `L10429`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10429) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10429)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10429) · [Before (L10429)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10429)
+
+```diff
+-       } = (0, Zm.A)(), Sm = (0, qm.h)("inventory", (mm => mm.chest)), Tm = (0, qm.h)("inventory", (mm => mm.player.length)), rm = (0, qm.h)("inventory", (mm => mm.creative));
++       } = (0, MD.H)(), ND = (0, YD.h)("inventory", (DD => DD.chest)), GD = (0, YD.h)("inventory", (DD => DD.player.length)), tD = (0, YD.h)("inventory", (DD => DD.creative));
+```
+
+#### 925. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10447` → after: `L10447`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10447) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10447)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10447) · [Before (L10447)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10447)
+
+```diff
+-           sQ: Sm.pos,
++           ba: ND.pos,
+```
+
+#### 926. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10454` → after: `L10454`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10454) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10454)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10454) · [Before (L10454)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10454)
+
+```diff
+-         dm = `InvenLeftSideChest${xm}`;
++         KD = `InvenLeftSideChest${ED}`;
+```
+
+#### 927. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10459-L10460` → after: `L10459-L10460`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10459) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10459-L10460)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10459-L10460) · [Before (L10459-L10460)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10459-L10460)
+
+```diff
+-             sQ: mm,
+-             initialPasskey: Sm.ironChest.Lg
++             ba: DD,
++             initialPasskey: ND.ironChest.Rv
+```
+
+#### 928. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10476` → after: `L10476`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10476) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10476)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10476) · [Before (L10476)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10476)
+
+```diff
+-         if (Qm && "Enchanting Table" === xm) dm = `InvenLeftSide${(null!==Fm&&void 0!==Fm?Fm:"").replace(/ /gi,"")}`, sm = (0, ym.jsx)(kc, {
++         if (aD && "Enchanting Table" === ED) KD = `InvenLeftSide${(null!==SD&&void 0!==SD?SD:"").replace(/ /gi,"")}`, HD = (0, uD.jsx)(KI, {
+```
+
+#### 929. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10495` → after: `L10495`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10495) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10495)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10495) · [Before (L10495)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10495)
+
+```diff
+-         dm = `InvenLeftSide${(null!==xm&&void 0!==xm?xm:"HandCrafting").replace(/ /gi,"")}`, sm = (0, ym.jsx)(Hc, {
++         KD = `InvenLeftSide${(null!==ED&&void 0!==ED?ED:"HandCrafting").replace(/ /gi,"")}`, HD = (0, uD.jsx)(cu, {
+```
+
+#### 930. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10516` → after: `L10516`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10516) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10516)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10516) · [Before (L10516)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10516)
+
+```diff
+-       return (0, ym.jsx)(TX.e, {
++       return (0, uD.jsx)(tm.c, {
+```
+
+#### 931. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10519` → after: `L10519`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10519) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10519)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10519) · [Before (L10519)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10519)
+
+```diff
+-         className: `InvenLeftSide ${dm}`,
++         className: `InvenLeftSide ${KD}`,
+```
+
+#### 932. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10524-L10527` → after: `L10524-L10527`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10524) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10524-L10527)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10524-L10527) · [Before (L10524-L10527)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10524-L10527)
+
+```diff
+-     var AK = Qm(436),
+-       ZK = Qm(24780),
+-       kK = Qm(24789),
+-       oK = Qm(24794);
++     var Gu = aD(421),
++       tu = aD(24993),
++       Ku = aD(24996),
++       Hu = aD(25002);
+```
+
+#### 933. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10531` → after: `L10531`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10531) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10531)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10531) · [Before (L10531)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10531)
+
+```diff
+-         image: Qm(24798)
++         image: aD(25011)
+```
+
+#### 934. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10543` → after: `L10543`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10543) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10543)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10543) · [Before (L10543)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10543)
+
+```diff
+-         image: Qm(24800)
++         image: aD(25016)
+```
+
+#### 935. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10556` → after: `L10556`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10556) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10556)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10556) · [Before (L10556)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10556)
+
+```diff
+-       return Ev(xm, Uv.i.ITEM, Qm)
++       return fs(ED, os.f.ITEM, aD)
+```
+
+#### 936. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10572` → after: `L10572`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10572) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10572)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10572) · [Before (L10572)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10572)
+
+```diff
+-       return 0 === Km ? null : (0, ym.jsxs)(TX.e, {
++       return 0 === ID ? null : (0, uD.jsxs)(tm.c, {
+```
+
+#### 937. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10578-L10579` → after: `L10578-L10579`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10578) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10578-L10579)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10578-L10579) · [Before (L10578-L10579)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10578-L10579)
+
+```diff
+-           children: new Array(AK.b.length).fill(0).map(((mm, em) => {
+-             const Fm = Km - AK.b.length + em;
++           children: new Array(Gu.e.length).fill(0).map(((DD, yD) => {
++             const SD = ID - Gu.e.length + yD;
+```
+
+#### 938. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10588-L10589` → after: `L10588-L10589`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10588) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10588-L10589)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10588-L10589) · [Before (L10588-L10589)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10588-L10589)
+
+```diff
+-               defaultIconB64: TK(AK.b[em]),
+-               variation: Ym ? gm : void 0,
++               defaultIconB64: ru(Gu.e[yD]),
++               variation: nD ? vD : void 0,
+```
+
+#### 939. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10595-L10596` → after: `L10595-L10596`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10595) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10595-L10596)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10595-L10596) · [Before (L10595-L10596)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10595-L10596)
+
+```diff
+-           children: new Array(Km - 10 - AK.b.length).fill(0).map(((mm, em) => {
+-             const Fm = Km - AK.b.length - em - 1;
++           children: new Array(ID - 10 - Gu.e.length).fill(0).map(((DD, yD) => {
++             const SD = ID - Gu.e.length - yD - 1;
+```
+
+#### 940. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10605` → after: `L10605`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10605) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10605)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10605) · [Before (L10605)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10605)
+
+```diff
+-               variation: Ym ? gm : void 0,
++               variation: nD ? vD : void 0,
+```
+
+#### 941. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10612` → after: `L10612`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10612) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10612)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10612) · [Before (L10612)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10612)
+
+```diff
+-     var dK = Qm(6423);
++     var Bu = aD(6422);
+```
+
+#### 942. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10624` → after: `L10624`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10624) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10624)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10624) · [Before (L10624)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10624)
+
+```diff
+-       } = mm, am = (0, Lm.h)(mm.readInventory(), Qm), Xm = (0, Lm.l)(xm); - 1 === Qm ? function(mm, xm) {
++       } = DD, cD = (0, pD.k)(DD.readInventory(), aD), mD = (0, pD.t)(ED); - 1 === aD ? function(DD, ED) {
+```
+
+#### 943. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10639-L10640` → after: `L10639-L10640`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10639) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10639-L10640)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10639-L10640) · [Before (L10639-L10640)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10639-L10640)
+
+```diff
+-         if ((0, Lm.u)(Qm) && Xm.current) Xm.current = null;
+-         else if (am.current && Xm.current && (am.current.idx === Xm.current.idx || GK(am.current, Xm.current)) && am.current.amount > 0 && Xm.current.amount > 0 && Xm.current.amount < Vc.g.maxItemStackSize)
++         if ((0, pD.E)(aD) && mD.current) mD.current = null;
++         else if (cD.current && mD.current && (cD.current.idx === mD.current.idx || Ru(cD.current, mD.current)) && cD.current.amount > 0 && mD.current.amount > 0 && mD.current.amount < WI.f.maxItemStackSize)
+```
+
+#### 944. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10643` → after: `L10643`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10643) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10643)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10643) · [Before (L10643)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10643)
+
+```diff
+-               const mm = Math.min(am.current.amount, Vc.g.maxItemStackSize - Xm.current.amount);
++               const DD = Math.min(cD.current.amount, WI.f.maxItemStackSize - mD.current.amount);
+```
+
+#### 945. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10648` → after: `L10648`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10648) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10648)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10648) · [Before (L10648)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10648)
+
+```diff
+-             const mm = xm ? Math.min(am.current.amount, Vc.g.maxItemStackSize - Xm.current.amount) : 1;
++             const DD = ED ? Math.min(cD.current.amount, WI.f.maxItemStackSize - mD.current.amount) : 1;
+```
+
+#### 946. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10661` → after: `L10661`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10661) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10661)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10661) · [Before (L10661)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10661)
+
+```diff
+-       }(mm, Xm) : (0, Lm.u)(xm) ? function(mm, xm) {
++       }(DD, mD) : (0, pD.E)(ED) ? function(DD, ED) {
+```
+
+#### 947. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10680` → after: `L10680`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10680) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10680)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10680) · [Before (L10680)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10680)
+
+```diff
+-           Vm = Fm - AK.b.length,
++           FD = SD - Gu.e.length,
+```
+
+#### 948. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10682` → after: `L10682`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10682) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10682)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10682) · [Before (L10682)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10682)
+
+```diff
+-             if (!(0, Cm.k)()) return void Km(10, Vm, Xm, ym);
++             if (!(0, gD.j)()) return void ID(10, FD, mD, uD);
+```
+
+#### 949. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10684` → after: `L10684`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10684) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10684)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10684) · [Before (L10684)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10684)
+
+```diff
+-               const Qm = (0, Lm.h)(em, mm);
++               const aD = (0, pD.k)(yD, DD);
+```
+
+#### 950. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10715` → after: `L10715`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10715) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10715)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10715) · [Before (L10715)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10715)
+
+```diff
+-               })(mm, 10, Vm, ym, Vc.g.maxItemStackSize)) Km(xm.start, xm.end, Xm, xm.amount)
++               })(DD, 10, FD, uD, WI.f.maxItemStackSize)) ID(ED.start, ED.end, mD, ED.amount)
+```
+
+#### 951. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10718-L10720` → after: `L10718-L10720`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10718) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10718-L10720)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10718-L10720) · [Before (L10718-L10720)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10718-L10720)
+
+```diff
+-           const Qm = (0, im.ib)(xm.name),
+-             am = Qm ? (0, im.gb)(Qm) : null;
+-           if (!AK.b.includes(Qm) || Xm !== am && (0, Lm.j)(em, mm.itemInfo, am, Xm))
++           const aD = (0, fD.rb)(ED.name),
++             cD = aD ? (0, fD.nb)(aD) : null;
++           if (!Gu.e.includes(aD) || mD !== cD && (0, pD.p)(yD, DD.itemInfo, cD, mD))
+```
+
+#### 952. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10722` → after: `L10722`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10722) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10722)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10722) · [Before (L10722)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10722)
+
+```diff
+-               const [mm, xm] = (0, Lm.t)(em, Xm);
++               const [DD, ED] = (0, pD.A)(yD, mD);
+```
+
+#### 953. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10724-L10725` → after: `L10724-L10725`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10724) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10724-L10725)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10724-L10725) · [Before (L10724-L10725)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10724-L10725)
+
+```diff
+-             } else em.creative ? Xm < 10 ? Dm() : Xm < Fm ? Km(0, 10, Xm, ym) : Km(0, Fm - AK.b.length, Xm, null !== xm.amount ? Vc.g.maxItemStackSize : null) : Xm < 10 ? Dm() : Km(0, 10, Xm, ym);
+-           else Xm < Fm - AK.b.length || Xm >= Fm ? !cm(am, Xm) && (0, Lm.i)(em, Xm) && Km(0, Vm, Xm, ym) : (Km(0, Fm - AK.b.length, am, ym), Xc.soundManager.play("equip_leather1", 1).rate(.9 + .3 * Math.random()))
++             } else yD.creative ? mD < 10 ? jD() : mD < SD ? ID(0, 10, mD, uD) : ID(0, SD - Gu.e.length, mD, null !== ED.amount ? WI.f.maxItemStackSize : null) : mD < 10 ? jD() : ID(0, 10, mD, uD);
++           else mD < SD - Gu.e.length || mD >= SD ? !sD(cD, mD) && (0, pD.o)(yD, mD) && ID(0, FD, mD, uD) : (ID(0, SD - Gu.e.length, cD, uD), nI.soundManager.play("equip_leather1", 1).rate(.9 + .3 * Math.random()))
+```
+
+#### 954. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10730` → after: `L10730`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10730) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10730)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10730) · [Before (L10730)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10730)
+
+```diff
+-           amount: null !== xm.amount ? ym : 0
++           amount: null !== ED.amount ? uD : 0
+```
+
+#### 955. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10741` → after: `L10741`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10741) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10741)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10741) · [Before (L10741)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10741)
+
+```diff
+-         if (Qm && (xm === ym || GK(Xm.current, Qm)) && Xm.current.amount > 0 && (0, Lm.b)(Qm) > 0 && (Qm.amount < Vc.g.maxItemStackSize || xm === ym)) am ? Qm.amount + Xm.current.amount <= Vc.g.maxItemStackSize || xm === ym ? nm(xm, Xm.current.amount) : nm(xm, Vc.g.maxItemStackSi … [truncated]
++         if (aD && (ED === uD || Ru(mD.current, aD)) && mD.current.amount > 0 && (0, pD.d)(aD) > 0 && (aD.amount < WI.f.maxItemStackSize || ED === uD)) cD ? aD.amount + mD.current.amount <= WI.f.maxItemStackSize || ED === uD ? TD(ED, mD.current.amount) : TD(ED, WI.f.maxItemStackSi … [truncated]
+```
+
+#### 956. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10744` → after: `L10744`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10744) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10744)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10744) · [Before (L10744)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10744)
+
+```diff
+-           if ((0, Lm.i)(Km, xm)) {
++           if ((0, pD.o)(ID, ED)) {
+```
+
+#### 957. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10752-L10753` → after: `L10752-L10753`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10752) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10752-L10753)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10752-L10753) · [Before (L10752-L10753)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10752-L10753)
+
+```diff
+-                 nm = (0, Lm.h)(am, ym),
+-                 gm = (0, Lm.i)(am, Xm.current.idx);
++                 TD = (0, pD.k)(cD, uD),
++                 vD = (0, pD.o)(cD, mD.current.idx);
+```
+
+#### 958. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10755` → after: `L10755`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10755) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10755)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10755) · [Before (L10755)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10755)
+
+```diff
+-                 let mm = (0, Lm.b)(nm);
++                 let DD = (0, pD.d)(TD);
+```
+
+#### 959. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10757` → after: `L10757`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10757) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10757)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10757) · [Before (L10757)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10757)
+
+```diff
+-                 if (Qm) mm -= null !== (Fm = null === (bm = Om.current) || void 0 === bm ? void 0 : bm.amount) && void 0 !== Fm ? Fm : 0;
++                 if (aD) DD -= null !== (SD = null === (CD = kD.current) || void 0 === CD ? void 0 : CD.amount) && void 0 !== SD ? SD : 0;
+```
+
+#### 960. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10775` → after: `L10775`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10775) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10775)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10775) · [Before (L10775)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10775)
+
+```diff
+-         let gm = (0, Lm.b)(Qm);
++         let vD = (0, pD.d)(aD);
+```
+
+#### 961. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10810` → after: `L10810`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10810) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10810)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10810) · [Before (L10810)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10810)
+
+```diff
+-         halfRem: .5 * (0, bx.bb)(document)
++         halfRem: .5 * (0, CE.V)(document)
+```
+
+#### 962. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10821` → after: `L10821`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10821) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10821)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10821) · [Before (L10821)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10821)
+
+```diff
+-       return `translate(${hK(xm,am,Om)}px, ${hK(Qm,Xm,Om)}px)`
++       return `translate(${ou(ED,cD,kD)}px, ${ou(aD,mD,kD)}px)`
+```
+
+#### 963. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10848` → after: `L10848`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10848) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10848)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10848) · [Before (L10848)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10848)
+
+```diff
+-     var lK = Qm(8514);
++     var Yu = aD(8559);
+```
+
+#### 964. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10861` → after: `L10861`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10861) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10861)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10861) · [Before (L10861)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10861)
+
+```diff
+-           const Qm = (0, lK.r)((() => {
++           const aD = (0, Yu.E)((() => {
+```
+
+#### 965. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10893` → after: `L10893`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10893) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10893)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10893) · [Before (L10893)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10893)
+
+```diff
+-       return !(xm < 0) && (xm < Qm ? xm < Qm - AK.b.length : !!mm.chest && xm < Qm + mm.chest.numSlots)
++       return !(ED < 0) && (ED < aD ? ED < aD - Gu.e.length : !!DD.chest && ED < aD + DD.chest.numSlots)
+```
+
+#### 966. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10898` → after: `L10898`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10898) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10898)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10898) · [Before (L10898)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10898)
+
+```diff
+-       const Om = (0, Lm.h)(mm, xm.idx);
++       const kD = (0, pD.k)(DD, ED.idx);
+```
+
+#### 967. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10901` → after: `L10901`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10901) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10901)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10901) · [Before (L10901)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10901)
+
+```diff
+-         gm = !!(0, bK.b)(null !== (am = null === (Xm = mm.chest) || void 0 === Xm ? void 0 : Xm.type) && void 0 !== am ? am : null);
++         vD = !!(0, bu.b)(null !== (cD = null === (mD = DD.chest) || void 0 === mD ? void 0 : mD.type) && void 0 !== cD ? cD : null);
+```
+
+#### 968. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10903` → after: `L10903`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10903) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10903)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10903) · [Before (L10903)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10903)
+
+```diff
+-       let Ym = Vc.g.maxItemStackSize - Om.amount;
++       let nD = WI.f.maxItemStackSize - kD.amount;
+```
+
+#### 969. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10907` → after: `L10907`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10907) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10907)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10907) · [Before (L10907)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10907)
+
+```diff
+-             Xm = mm.player.length + (null !== (xm = null === (Qm = mm.chest) || void 0 === Qm ? void 0 : Qm.numSlots) && void 0 !== xm ? xm : 0);
++             mD = DD.player.length + (null !== (ED = null === (aD = DD.chest) || void 0 === aD ? void 0 : aD.numSlots) && void 0 !== ED ? ED : 0);
+```
+
+#### 970. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10911` → after: `L10911`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10911) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10911)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10911) · [Before (L10911)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10911)
+
+```diff
+-           const Xm = (0, Lm.h)(mm, am),
++           const mD = (0, pD.k)(DD, cD),
+```
+
+#### 971. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10918` → after: `L10918`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10918) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10918)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10918) · [Before (L10918)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10918)
+
+```diff
+-         Km = mm => mm >= Vc.g.maxItemStackSize ? 1 : 0;
++         ID = DD => DD >= WI.f.maxItemStackSize ? 1 : 0;
+```
+
+#### 972. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10936-L10937` → after: `L10936-L10937`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10936) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10936-L10937)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10936-L10937) · [Before (L10936-L10937)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10936-L10937)
+
+```diff
+-       if (xm.amount <= 0 || Qm === (null === am || void 0 === am ? void 0 : am.idx) || !WK(mm, Qm) || (0, Lm.i)(mm, xm.idx)) return null;
+-       const Xm = (0, Lm.h)(mm, Qm);
++       if (ED.amount <= 0 || aD === (null === cD || void 0 === cD ? void 0 : cD.idx) || !gu(DD, aD) || (0, pD.o)(DD, ED.idx)) return null;
++       const mD = (0, pD.k)(DD, aD);
+```
+
+#### 973. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10939-L10940` → after: `L10939-L10940`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10939) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10939-L10940)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10939-L10940) · [Before (L10939-L10940)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10939-L10940)
+
+```diff
+-       if (Qm === xm.idx) return Vc.g.maxItemStackSize - (Xm ? (null !== (Om = Xm.amount) && void 0 !== Om ? Om : 0) - xm.amount : 0);
+-       if (!Xm) return Vc.g.maxItemStackSize;
++       if (aD === ED.idx) return WI.f.maxItemStackSize - (mD ? (null !== (kD = mD.amount) && void 0 !== kD ? kD : 0) - ED.amount : 0);
++       if (!mD) return WI.f.maxItemStackSize;
+```
+
+#### 974. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10942-L10943` → after: `L10942-L10943`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10942) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10942-L10943)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10942-L10943) · [Before (L10942-L10943)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10942-L10943)
+
+```diff
+-       const nm = Vc.g.maxItemStackSize - Xm.amount;
+-       return nm > 0 ? nm : null
++       const TD = WI.f.maxItemStackSize - mD.amount;
++       return TD > 0 ? TD : null
+```
+
+#### 975. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10958` → after: `L10958`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10958) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10958)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10958) · [Before (L10958)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10958)
+
+```diff
+-       }(mm) && Xm < am ? Xm > 0 ? Xm : null : xm.amount < am ? null : am
++       }(DD) && mD < cD ? mD > 0 ? mD : null : ED.amount < cD ? null : cD
+```
+
+#### 976. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10962` → after: `L10962`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10962) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10962)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10962) · [Before (L10962)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10962)
+
+```diff
+-       return "mouse" === mm.pointerType && void 0 !== mm.pointerId && !(0, Lm.u)(mm)
++       return "mouse" === DD.pointerType && void 0 !== DD.pointerId && !(0, pD.E)(DD)
+```
+
+#### 977. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10966` → after: `L10966`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10966) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10966)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10966) · [Before (L10966)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10966)
+
+```diff
+-       return document.querySelectorAll(`[data-inven-idx="${mm}"]`)
++       return document.querySelectorAll(`[data-inven-idx="${DD}"]`)
+```
+
+#### 978. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L10986` → after: `L10986`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R10986) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L10986)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L10986) · [Before (L10986)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L10986)
+
+```diff
+-             yy: xm => {
++             Fy: ED => {
+```
+
+#### 979. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11020` → after: `L11020`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11020) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11020)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11020) · [Before (L11020)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11020)
+
+```diff
+-               amount: Math.min(Om, null !== (am = qK(mm, xm, Qm, Xm)) && void 0 !== am ? am : 0)
++               amount: Math.min(kD, null !== (cD = Ou(DD, ED, aD, mD)) && void 0 !== cD ? cD : 0)
+```
+
+#### 980. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11049` → after: `L11049`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11049) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11049)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11049) · [Before (L11049)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11049)
+
+```diff
+-           if (xm.TY && Vm && Pm(xm.slots[0])) return;
++           if (ED.jn && FD && eD(ED.slots[0])) return;
+```
+
+#### 981. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11056` → after: `L11056`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11056) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11056)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11056) · [Before (L11056)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11056)
+
+```diff
+-               return !(0, Lm.i)(xm, mm.idx) && !(0, Lm.i)(xm, Ym.idx) && BK(Ym, (0, Lm.h)(xm, Ym.idx), Qm.current.specialItemRef.current) >= mm.amount
++               return !(0, pD.o)(ED, DD.idx) && !(0, pD.o)(ED, nD.idx) && lu(nD, (0, pD.k)(ED, nD.idx), aD.current.specialItemRef.current) >= DD.amount
+```
+
+#### 982. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11068` → after: `L11068`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11068) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11068)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11068) · [Before (L11068)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11068)
+
+```diff
+-               if (!am || mm.pointerId !== am.pointerId || (0, fc.u)(mm)) return;
++               if (!cD || DD.pointerId !== cD.pointerId || (0, XI.o)(DD)) return;
+```
+
+#### 983. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11115` → after: `L11115`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11115) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11115)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11115) · [Before (L11115)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11115)
+
+```diff
+-           const ym = (null !== (xm = null === (am = (0, Lm.h)(LK(), mm)) || void 0 === am ? void 0 : am.amount) && void 0 !== xm ? xm : 0) - Ym.heldBase;
++           const uD = (null !== (ED = null === (cD = (0, pD.k)(Dy(), DD)) || void 0 === cD ? void 0 : cD.amount) && void 0 !== ED ? ED : 0) - nD.heldBase;
+```
+
+#### 984. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11125` → after: `L11125`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11125) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11125)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11125) · [Before (L11125)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11125)
+
+```diff
+-             cm > am && (gm.amount = (null !== (Fm = null === (Vm = (0, Lm.h)(LK(), mm)) || void 0 === Vm ? void 0 : Vm.amount) && void 0 !== Fm ? Fm : Ym.heldBase + cm) - ym, CK.add(gm), nm());
++             sD > cD && (vD.amount = (null !== (SD = null === (FD = (0, pD.k)(Dy(), DD)) || void 0 === FD ? void 0 : FD.amount) && void 0 !== SD ? SD : nD.heldBase + sD) - uD, Ey.add(vD), TD());
+```
+
+#### 985. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11137` → after: `L11137`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11137) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11137)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11137) · [Before (L11137)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11137)
+
+```diff
+-             return (0, Lm.o)(mm) && void 0 !== mm.pointerId && !(0, Lm.u)(mm)
++             return (0, pD.x)(DD) && void 0 !== DD.pointerId && !(0, pD.E)(DD)
+```
+
+#### 986. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11162` → after: `L11162`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11162) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11162)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11162) · [Before (L11162)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11162)
+
+```diff
+-             TY: Dm
++             jn: jD
+```
+
+#### 987. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11172` → after: `L11172`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11172) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11172)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11172) · [Before (L11172)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11172)
+
+```diff
+-             gm.current.yy(bm)
++             vD.current.Fy(CD)
+```
+
+#### 988. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11227` → after: `L11227`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11227) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11227)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11227) · [Before (L11227)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11227)
+
+```diff
+-       return (0, Lm.g)(mm, bm.gameBridge.latest("itemInfo"), bm.gameBridge.latest("stationItems").enchantable)
++       return (0, pD.j)(DD, CD.gameBridge.latest("itemInfo"), CD.gameBridge.latest("stationItems").enchantable)
+```
+
+#### 989. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11239` → after: `L11239`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11239) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11239)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11239) · [Before (L11239)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11239)
+
+```diff
+-       (0, qm.k)("itemInfo");
++       (0, YD.j)("itemInfo");
+```
+
+#### 990. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11245` → after: `L11245`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11245) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11245)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11245) · [Before (L11245)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11245)
+
+```diff
+-         gm((Qm => Qm.map((Qm => "ingredient" === Qm.kind ? Qm : Qm.ZY === mm ? {
++         vD((aD => aD.map((aD => "ingredient" === aD.kind ? aD : aD.yn === DD ? {
+```
+
+#### 991. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11247-L11249` → after: `L11247-L11249`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11247) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11247-L11249)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11247-L11249) · [Before (L11247-L11249)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11247-L11249)
+
+```diff
+-           ZY: xm,
+-           to: (0, Lm.e)(xm)
+-         } : Qm.ZY === xm ? {
++           yn: ED,
++           to: (0, pD.f)(ED)
++         } : aD.yn === ED ? {
+```
+
+#### 992. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11251-L11252` → after: `L11251-L11252`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11251) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11251-L11252)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11251-L11252) · [Before (L11251-L11252)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11251-L11252)
+
+```diff
+-           ZY: mm,
+-           to: (0, Lm.e)(mm)
++           yn: DD,
++           to: (0, pD.f)(DD)
+```
+
+#### 993. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11263` → after: `L11263`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11263) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11263)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11263) · [Before (L11263)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11263)
+
+```diff
+-           am + Om > window.innerWidth && (am = mm - Om - 10), Xm + nm > window.innerHeight && (Xm = xm - nm - 10), am < 0 && (am = 0), Xm < 0 && (Xm = 0), Pm.current.style.transform = `translate(${am}px, ${Xm}px)`
++           cD + kD > window.innerWidth && (cD = DD - kD - 10), mD + TD > window.innerHeight && (mD = ED - TD - 10), cD < 0 && (cD = 0), mD < 0 && (mD = 0), eD.current.style.transform = `translate(${cD}px, ${mD}px)`
+```
+
+#### 994. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11266` → after: `L11266`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11266) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11266)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11266) · [Before (L11266)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11266)
+
+```diff
+-         if (cm(xm && void 0 !== mm ? mm : null), xm) {
++         if (sD(ED && void 0 !== DD ? DD : null), ED) {
+```
+
+#### 995. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11270` → after: `L11270`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11270) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11270)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11270) · [Before (L11270)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11270)
+
+```diff
+-             console.error(`${Qm.getUTCHours()}:${Qm.getUTCMinutes()}:${Qm.getUTCSeconds()}`, mm, xm, null === xm || void 0 === xm ? void 0 : xm.stack), (0, dK.logError)("warning", `${mm}\n ${xm} "\n" ${null===xm||void 0===xm?void 0:xm.stack}`);
++             console.error(`${aD.getUTCHours()}:${aD.getUTCMinutes()}:${aD.getUTCSeconds()}`, DD, ED, null === ED || void 0 === ED ? void 0 : ED.stack), (0, Bu.logError)("warning", `${DD}\n ${ED} "\n" ${null===ED||void 0===ED?void 0:ED.stack}`);
+```
+
+#### 996. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11272` → after: `L11272`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11272) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11272)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11272) · [Before (L11272)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11272)
+
+```diff
+-             am in sK || ((0, dK.logError)("error", `${mm}\n ${xm} "\n" ${null===xm||void 0===xm?void 0:xm.stack}`), sK[am] = !0)
++             cD in Ju || ((0, Bu.logError)("error", `${DD}\n ${ED} "\n" ${null===ED||void 0===ED?void 0:ED.stack}`), Ju[cD] = !0)
+```
+
+#### 997. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11278` → after: `L11278`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11278) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11278)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11278) · [Before (L11278)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11278)
+
+```diff
+-             if (Qm = mm === zm ? um.current ? (0, Lm.h)(xm, um.current.idx) : null : (0, Lm.h)(xm, mm), !Qm) return void ym(null);
++             if (aD = DD === UD ? VD.current ? (0, pD.k)(ED, VD.current.idx) : null : (0, pD.k)(ED, DD), !aD) return void uD(null);
+```
+
+#### 998. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11280` → after: `L11280`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11280) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11280)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11280) · [Before (L11280)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11280)
+
+```diff
+-               if (0 === (0, Lm.b)(Qm) - um.current.amount) return void ym(null)
++               if (0 === (0, pD.d)(aD) - VD.current.amount) return void uD(null)
+```
+
+#### 999. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11298-L11301` → after: `L11298-L11301`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11298) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11298-L11301)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11298-L11301) · [Before (L11298-L11301)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11298-L11301)
+
+```diff
+-           gm = Om && am === mm.idx ? xm : 0,
+-           Ym = (Om ? Xm - xm : Xm) + gm,
+-           cm = (0, Lm.i)(nm, mm.idx) ? Ym : RK(mm, (0, Lm.h)(nm, mm.idx), um.current, Ym);
+-         return mm.amount = (null !== cm && void 0 !== cm ? cm : 0) - gm, (null === cm || Om && mm.amount <= 0) && Zm(), Om
++           vD = kD && cD === DD.idx ? ED : 0,
++           nD = (kD ? mD - ED : mD) + vD,
++           sD = (0, pD.o)(TD, DD.idx) ? nD : ay(DD, (0, pD.k)(TD, DD.idx), VD.current, nD);
++         return DD.amount = (null !== sD && void 0 !== sD ? sD : 0) - vD, (null === sD || kD && DD.amount <= 0) && MD(), kD
+```
+
+#### 1000. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11316` → after: `L11316`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11316) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11316)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11316) · [Before (L11316)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11316)
+
+```diff
+-           return mm === xm ? Qm : mm === Qm ? xm : mm
++           return DD === ED ? aD : DD === aD ? ED : DD
+```
+
+#### 1001. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11334-L11335` → after: `L11334-L11335`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11334) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11334-L11335)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11334-L11335) · [Before (L11334-L11335)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11334-L11335)
+
+```diff
+-           const am = mm - (Qm - AK.b.length);
+-           return !(!xm || am < 0 || am >= AK.b.length) && (0, im.ib)(xm) !== AK.b[am]
++           const cD = DD - (aD - Gu.e.length);
++           return !(!ED || cD < 0 || cD >= Gu.e.length) && (0, fD.rb)(ED) !== Gu.e[cD]
+```
+
+#### 1002. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11392` → after: `L11392`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11392) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11392)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11392) · [Before (L11392)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11392)
+
+```diff
+-           Rm.current.isTouch = (0, Lm.o)(mm)
++           ZD.current.isTouch = (0, pD.x)(DD)
+```
+
+#### 1003. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11395` → after: `L11395`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11395) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11395)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11395) · [Before (L11395)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11395)
+
+```diff
+-           const am = (0, Lm.o)(xm);
++           const cD = (0, pD.x)(ED);
+```
+
+#### 1004. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11404` → after: `L11404`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11404) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11404)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11404) · [Before (L11404)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11404)
+
+```diff
+-                 const Qm = (0, Lm.h)(ay(), mm);
++                 const aD = (0, pD.k)(vy(), DD);
+```
+
+#### 1005. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11413` → after: `L11413`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11413) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11413)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11413) · [Before (L11413)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11413)
+
+```diff
+-                         Qm = mm.creative && !mm.chest && Dm.current.idx >= Vc.g.numInvenSlots && null !== (0, Lm.h)(mm, Dm.current.idx).amount ? Vc.g.maxItemStackSize : Dm.current.amount;
++                         aD = DD.creative && !DD.chest && jD.current.idx >= WI.f.numInvenSlots && null !== (0, pD.k)(DD, jD.current.idx).amount ? WI.f.maxItemStackSize : jD.current.amount;
+```
+
+#### 1006. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11425` → after: `L11425`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11425) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11425)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11425) · [Before (L11425)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11425)
+
+```diff
+-           else - 1 === mm && (0, Lm.l)(xm) && Qm()
++           else - 1 === DD && (0, pD.t)(ED) && aD()
+```
+
+#### 1007. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11429` → after: `L11429`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11429) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11429)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11429) · [Before (L11429)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11429)
+
+```diff
+-           const xm = (0, Lm.o)(mm);
++           const ED = (0, pD.x)(DD);
+```
+
+#### 1008. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11436` → after: `L11436`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11436) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11436)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11436) · [Before (L11436)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11436)
+
+```diff
+-               return null !== Xm && Xm.classList.contains(mK) ? null !== (am = mm.elementsFromPoint(xm, Qm).find((mm => !mm.classList.contains(mK)))) && void 0 !== am ? am : null : Xm
++               return null !== mD && mD.classList.contains(mu) ? null !== (cD = DD.elementsFromPoint(ED, aD).find((DD => !DD.classList.contains(mu)))) && void 0 !== cD ? cD : null : mD
+```
+
+#### 1009. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11483` → after: `L11483`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11483) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11483)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11483) · [Before (L11483)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11483)
+
+```diff
+-             const xm = RK(mm, (0, Lm.h)(ay(), mm.idx), um.current);
++             const ED = ay(DD, (0, pD.k)(vy(), DD.idx), VD.current);
+```
+
+#### 1010. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11490` → after: `L11490`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11490) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11490)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11490) · [Before (L11490)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11490)
+
+```diff
+-             const xm = (0, Lm.h)(ay(), mm.idx);
++             const ED = (0, pD.k)(vy(), DD.idx);
+```
+
+#### 1011. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11525` → after: `L11525`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11525) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11525)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11525) · [Before (L11525)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11525)
+
+```diff
+-             amount: null !== (xm = mm.amount) && void 0 !== xm ? xm : 1
++             amount: null !== (ED = DD.amount) && void 0 !== ED ? ED : 1
+```
+
+#### 1012. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11590-L11591` → after: `L11590-L11591`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11590) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11590-L11591)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11590-L11591) · [Before (L11590-L11591)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11590-L11591)
+
+```diff
+-                 const Xm = (0, Lm.h)(bm.gameBridge.latest("inventory"), mm);
+-                 return !!Xm && ((mm, xm, Qm) => Hm(xm, Qm.map((xm => Rm(xm, mm)))))(mm, (0, Lm.b)(Xm), [Qm.current, am.current]).shown
++                 const mD = (0, pD.k)(CD.gameBridge.latest("inventory"), DD);
++                 return !!mD && ((DD, ED, aD) => OD(ED, aD.map((ED => ZD(ED, DD)))))(DD, (0, pD.d)(mD), [aD.current, cD.current]).shown
+```
+
+#### 1013. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11598` → after: `L11598`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11598) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11598)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11598) · [Before (L11598)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11598)
+
+```diff
+-                 am(Qm.clientX, Qm.clientY), Xm(null !== mm && void 0 !== mm ? mm : void 0)(null !== mm, void 0, {
++                 cD(aD.clientX, aD.clientY), mD(null !== DD && void 0 !== DD ? DD : void 0)(null !== DD, void 0, {
+```
+
+#### 1014. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11610` → after: `L11610`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11610) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11610)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11610) · [Before (L11610)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11610)
+
+```diff
+-           return (0, xc.h)(am)
++           return (0, kI.l)(cD)
+```
+
+#### 1015. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11615` → after: `L11615`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11615) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11615)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11615) · [Before (L11615)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11615)
+
+```diff
+-       return !!mm.chest && !!(0, Lm.h)(mm, xm) && WK(mm, xm)
++       return !!DD.chest && !!(0, pD.k)(DD, ED) && gu(DD, ED)
+```
+
+#### 1016. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11620` → after: `L11620`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11620) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11620)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11620) · [Before (L11620)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11620)
+
+```diff
+-         Xm = (0, Lm.h)(mm, xm);
++         mD = (0, pD.k)(DD, ED);
+```
+
+#### 1017. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11623` → after: `L11623`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11623) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11623)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11623) · [Before (L11623)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11623)
+
+```diff
+-         const [Qm, am] = (0, Lm.t)(mm, xm);
++         const [aD, cD] = (0, pD.A)(DD, ED);
+```
+
+#### 1018. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11632` → after: `L11632`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11632) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11632)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11632) · [Before (L11632)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11632)
+
+```diff
+-       if (null === Xm.amount || Xm.amount >= Vc.g.maxItemStackSize || (0, bK.b)(am.type)) return null;
++       if (null === mD.amount || mD.amount >= WI.f.maxItemStackSize || (0, bu.b)(cD.type)) return null;
+```
+
+#### 1019. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11637` → after: `L11637`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11637) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11637)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11637) · [Before (L11637)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11637)
+
+```diff
+-           const xm = mm - AK.b.length,
++           const ED = DD - Gu.e.length,
+```
+
+#### 1020. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11645` → after: `L11645`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11645) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11645)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11645) · [Before (L11645)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11645)
+
+```diff
+-         const Qm = (0, Lm.h)(mm, xm);
++         const aD = (0, pD.k)(DD, ED);
+```
+
+#### 1021. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11696` → after: `L11696`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11696) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11696)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11696) · [Before (L11696)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11696)
+
+```diff
+-             if (xm.shiftKey || xm.ctrlKey || xm.altKey || xm.metaKey || (0, fc.u)(xm)) return;
++             if (ED.shiftKey || ED.ctrlKey || ED.altKey || ED.metaKey || (0, XI.o)(ED)) return;
+```
+
+#### 1022. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11722-L11729` → after: `L11722-L11729`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11722) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11722-L11729)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11722-L11729) · [Before (L11722-L11729)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11722-L11729)
+
+```diff
+-     var by = Qm(39827),
+-       Vy = Qm(63),
+-       Dy = Qm(5470),
+-       uy = Qm(39832),
+-       Py = Qm(41957),
+-       ty = Qm(922),
+-       Jy = Qm(7114),
+-       Ay = Qm(39809);
++     var by = aD(40146),
++       Wy = aD(85),
++       wy = aD(5382),
++       My = aD(40156),
++       Ay = aD(42339),
++       Py = aD(905),
++       Ny = aD(7178),
++       Gy = aD(40133);
+```
+
+#### 1023. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11737-L11739` → after: `L11737-L11739`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11737) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11737-L11739)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11737-L11739) · [Before (L11737-L11739)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11737-L11739)
+
+```diff
+-     var ky = Qm(42888);
+-     var oy = Qm(1595),
+-       Sy = Qm(42129);
++     var Ky = aD(43240);
++     var Hy = aD(1665),
++       Qy = aD(42498);
+```
+
+#### 1024. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11745` → after: `L11745`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11745) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11745)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11745) · [Before (L11745)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11745)
+
+```diff
+-           Qm = (0, Py.i)();
++           aD = (0, Ay.e)();
+```
+
+#### 1025. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11765` → after: `L11765`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11765) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11765)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11765) · [Before (L11765)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11765)
+
+```diff
+-               backend: null !== (Xm = (0, Sy.F)()) && void 0 !== Xm ? Xm : "none",
++               backend: null !== (mD = (0, Qy.E)()) && void 0 !== mD ? mD : "none",
+```
+
+#### 1026. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11775-L11776` → after: `L11775-L11776`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11775) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11775-L11776)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11775-L11776) · [Before (L11775-L11776)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11775-L11776)
+
+```diff
+-     var dy = Qm(3796);
+-     const sy = `.LeftCentre *, .Joystick, .TouchKey, .EffectInfo, .EffectInfosWrapper > :not(.EffectInfo), .ChatIconWrapper, .QuickChat, ${bx.c}`,
++     var By = aD(3805);
++     const Jy = `.LeftCentre *, .Joystick, .TouchKey, .EffectInfo, .EffectInfosWrapper > :not(.EffectInfo), .ChatIconWrapper, .QuickChat, ${CE.b}`,
+```
+
+#### 1027. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11790` → after: `L11790`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11790) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11790)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11790) · [Before (L11790)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11790)
+
+```diff
+-         } = (0, tm.s)(["isTouchScreen"]),
++         } = (0, bD.n)(["isTouchScreen"]),
+```
+
+#### 1028. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11797` → after: `L11797`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11797) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11797)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11797) · [Before (L11797)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11797)
+
+```diff
+-               Xm((xm => xm.height === mm.height && xm.top === mm.top ? xm : mm))
++               mD((ED => ED.height === DD.height && ED.top === DD.top ? ED : DD))
+```
+
+#### 1029. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11818` → after: `L11818`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11818) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11818)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11818) · [Before (L11818)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11818)
+
+```diff
+-                     Xm = Number.isFinite(Qm) ? Qm : Math.min(22 * am, .4 * window.innerHeight);
++                     mD = Number.isFinite(aD) ? aD : Math.min(22 * cD, .4 * window.innerHeight);
+```
+
+#### 1030. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11826` → after: `L11826`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11826) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11826)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11826) · [Before (L11826)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11826)
+
+```diff
+-                   const am = mm - Ay.h - Qm * Jy.b,
++                   const cD = DD - Gy.e - aD * Ny.d,
+```
+
+#### 1031. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11828` → after: `L11828`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11828) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11828)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11828) · [Before (L11828)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11828)
+
+```diff
+-                     Om = Math.ceil(Math.max(xm.top + (xm.height - Qm * (1 - Ay.f)) / 2, Xm) - cm);
++                     kD = Math.ceil(Math.max(ED.top + (ED.height - aD * (1 - Gy.d)) / 2, mD) - sD);
+```
+
+#### 1032. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11831` → after: `L11831`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11831) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11831)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11831) · [Before (L11831)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11831)
+
+```diff
+-                     height: Math.min(Qm, Math.floor((xm.bottom - cm - Om) / (1 - Ay.f)))
++                     height: Math.min(aD, Math.floor((ED.bottom - sD - kD) / (1 - Gy.d)))
+```
+
+#### 1033. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11834` → after: `L11834`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11834) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11834)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11834) · [Before (L11834)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11834)
+
+```diff
+-                 ym = (0, Ay.n)(mm - am, xm.height);
++                 uD = (0, Gy.l)(DD - cD, ED.height);
+```
+
+#### 1034. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11836-L11837` → after: `L11836-L11837`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11836) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11836-L11837)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11836-L11837) · [Before (L11836-L11837)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11836-L11837)
+
+```diff
+-               const em = xm.top + (xm.height - ym * (1 - Ay.f)) / 2,
+-                 Fm = null !== Ym && Ym.floor > em ? xm.bottom : em + ym * (1 - Ay.f);
++               const yD = ED.top + (ED.height - uD * (1 - Gy.d)) / 2,
++                 SD = null !== nD && nD.floor > yD ? ED.bottom : yD + uD * (1 - Gy.d);
+```
+
+#### 1035. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11843` → after: `L11843`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11843) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11843)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11843) · [Before (L11843)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11843)
+
+```diff
+-               const Vm = (0, Ay.n)(mm - bm, xm.height);
++               const FD = (0, Gy.l)(DD - CD, ED.height);
+```
+
+#### 1036. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11846-L11847` → after: `L11846-L11847`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11846) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11846-L11847)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11846-L11847) · [Before (L11846-L11847)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11846-L11847)
+
+```diff
+-                 const xm = Km(Math.min(Vm, Math.floor((mm - Ay.h - Ym.right) / Jy.b)));
+-                 Dm = xm.height >= Dm.height ? xm : Dm
++                 const ED = ID(Math.min(FD, Math.floor((DD - Gy.e - nD.right) / Ny.d)));
++                 jD = ED.height >= jD.height ? ED : jD
+```
+
+#### 1037. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11849` → after: `L11849`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11849) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11849)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11849) · [Before (L11849)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11849)
+
+```diff
+-               nm(Dm.height < Ay.i ? fy : Dm)
++               TD(jD.height < Gy.g ? Xy : jD)
+```
+
+#### 1038. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11853` → after: `L11853`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11853) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11853)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11853) · [Before (L11853)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11853)
+
+```diff
+-                 cm ??= (0, ty.d)((() => {
++                 sD ??= (0, Py.f)((() => {
+```
+
+#### 1039. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11859` → after: `L11859`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11859) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11859)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11859) · [Before (L11859)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11859)
+
+```diff
+-               ym = xm ? Ym : Km,
++               uD = ED ? nD : ID,
+```
+
+#### 1040. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11878` → after: `L11878`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11878) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11878)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11878) · [Before (L11878)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11878)
+
+```diff
+-         [Km, em] = (0, Om.useState)((() => (0, Ay.j)(Uy(bm.gameBridge.latest("inventory").player)))),
++         [ID, yD] = (0, kD.useState)((() => (0, Gy.h)(Ly(CD.gameBridge.latest("inventory").player)))),
+```
+
+#### 1041. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11888` → after: `L11888`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11888) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11888)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11888) · [Before (L11888)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11888)
+
+```diff
+-             ym = (0, Dm.h)(),
++             uD = (0, jD.l)(),
+```
+
+#### 1042. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11894` → after: `L11894`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11894) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11894)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11894) · [Before (L11894)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11894)
+
+```diff
+-               const am = null === mm.localId ? null : null !== (xm = null === (Qm = mm.byId[mm.localId]) || void 0 === Qm ? void 0 : Qm.cosmetics) && void 0 !== xm ? xm : null;
++               const cD = null === DD.localId ? null : null !== (ED = null === (aD = DD.byId[DD.localId]) || void 0 === aD ? void 0 : aD.cosmetics) && void 0 !== ED ? ED : null;
+```
+
+#### 1043. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11906` → after: `L11906`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11906) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11906)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11906) · [Before (L11906)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11906)
+
+```diff
+-                 for (const Qm of zv.n) {
++                 for (const aD of ds.t) {
+```
+
+#### 1044. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11908` → after: `L11908`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11908) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11908)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11908) · [Before (L11908)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11908)
+
+```diff
+-                   const am = null !== (xm = um.current[Qm]) && void 0 !== xm ? xm : (0, Dy.b)(Qm);
++                   const cD = null !== (ED = VD.current[aD]) && void 0 !== ED ? ED : (0, wy.c)(aD);
+```
+
+#### 1045. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11933` → after: `L11933`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11933) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11933)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11933) · [Before (L11933)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11933)
+
+```diff
+-             const Qm = uy.f.openCharacter(xm, "player");
++             const aD = My.j.openCharacter(ED, "player");
+```
+
+#### 1046. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11935` → after: `L11935`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11935) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11935)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11935) · [Before (L11935)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11935)
+
+```diff
+-             const am = (0, Py.s)();
++             const cD = (0, Ay.l)();
+```
+
+#### 1047. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11938` → after: `L11938`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11938) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11938)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11938) · [Before (L11938)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11938)
+
+```diff
+-               if (!Xm) return Promise.all(zv.n.map((mm => Qm.untilDrawn(mm))))
++               if (!mD) return Promise.all(ds.t.map((DD => aD.untilDrawn(DD))))
+```
+
+#### 1048. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11968` → after: `L11968`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11968) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11968)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11968) · [Before (L11968)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11968)
+
+```diff
+-           const Jm = null !== (Xm = Zy.fps) && void 0 !== Xm ? Xm : Ay.d,
++           const WD = null !== (mD = ty.fps) && void 0 !== mD ? mD : Gy.b,
+```
+
+#### 1049. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11970` → after: `L11970`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11970) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11970)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11970) · [Before (L11970)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11970)
+
+```diff
+-             Zm = (0, Ay.p)(am, (0, Ay.r)(Vm), null === Am),
++             MD = (0, Gy.n)(cD, (0, Gy.q)(FD), null === wD),
+```
+
+#### 1050. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L11976` → after: `L11976`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R11976) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L11976)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L11976) · [Before (L11976)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L11976)
+
+```diff
+-             const Qm = xm && Am > 0 ? (0, Py.s)(Am, {
++             const aD = ED && wD > 0 ? (0, Ay.l)(wD, {
+```
+
+#### 1051. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12004` → after: `L12004`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12004) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12004)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12004) · [Before (L12004)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12004)
+
+```diff
+-       (0, qm.c)("inventory", (mm => {
++       (0, YD.e)("inventory", (DD => {
+```
+
+#### 1052. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12010` → after: `L12010`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12010) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12010)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12010) · [Before (L12010)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12010)
+
+```diff
+-         null === (xm = Fm.current) || void 0 === xm || xm.setArmour(am), em((0, Ay.j)(am))
++         null === (ED = SD.current) || void 0 === ED || ED.setArmour(cD), yD((0, Gy.h)(cD))
+```
+
+#### 1053. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12012` → after: `L12012`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12012) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12012)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12012) · [Before (L12012)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12012)
+
+```diff
+-       const Jm = Math.round(Xm * Jy.b);
++       const WD = Math.round(mD * Ny.d);
+```
+
+#### 1054. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12022` → after: `L12022`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12022) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12022)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12022) · [Before (L12022)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12022)
+
+```diff
+-           right: `calc(100% + ${Ay.h}px)`,
++           right: `calc(100% + ${Gy.e}px)`,
+```
+
+#### 1055. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12036-L12037` → after: `L12036-L12037`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12036) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12036-L12037)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12036-L12037) · [Before (L12036-L12037)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12036-L12037)
+
+```diff
+-         return null === xm ? null : Uint32Array.from(AK.b, (Qm => {
+-           const am = mm(`${xm.material} ${Qm}`);
++         return null === ED ? null : Uint32Array.from(Gu.e, (aD => {
++           const cD = DD(`${ED.material} ${aD}`);
+```
+
+#### 1056. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12040` → after: `L12040`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12040) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12040)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12040) · [Before (L12040)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12040)
+
+```diff
+-       }(bn.e)) && void 0 !== xm ? xm : (0, Ay.l)(mm, bn.e)
++       }(jT.d)) && void 0 !== ED ? ED : (0, Gy.j)(DD, jT.d)
+```
+
+#### 1057. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12043` → after: `L12043`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12043) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12043)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12043) · [Before (L12043)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12043)
+
+```diff
+-       wy = Ny || "beside" === vY.e.inventory_character_v1;
++       iy = xy || "beside" === vn.b.inventory_character_v1;
+```
+
+#### 1058. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12058` → after: `L12058`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12058) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12058)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12058) · [Before (L12058)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12058)
+
+```diff
+-           const [xm, Qm] = (0, Om.useState)(!0), [am, Xm] = (0, Om.useState)(!1), nm = (0, Om.useRef)(null), gm = (0, Om.useRef)(null), Ym = (0, Jm.j)("_shield"), cm = (0, Om.useRef)(null), Km = (0, Jm.j)("_health"), ym = (0, Om.useRef)(null);
++           const [ED, aD] = (0, kD.useState)(!0), [cD, mD] = (0, kD.useState)(!1), TD = (0, kD.useRef)(null), vD = (0, kD.useRef)(null), nD = (0, WD.l)("_shield"), sD = (0, kD.useRef)(null), ID = (0, WD.l)("_health"), uD = (0, kD.useRef)(null);
+```
+
+#### 1059. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12068` → after: `L12068`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12068) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12068)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12068) · [Before (L12068)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12068)
+
+```diff
+-             const mm = Oc.b.subscribe("requestingPlayVideoAd", (() => {
++             const DD = sI.d.subscribe("requestingPlayVideoAd", (() => {
+```
+
+#### 1060. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12072` → after: `L12072`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12072) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12072)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12072) · [Before (L12072)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12072)
+
+```diff
+-               clearTimeout(nm.current), Oc.b.unsubscribe(mm)
++               clearTimeout(TD.current), sI.d.unsubscribe(DD)
+```
+
+#### 1061. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12090` → after: `L12090`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12090) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12090)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12090) · [Before (L12090)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12090)
+
+```diff
+-         } = (0, tm.s)(["hideAds"]),
++         } = (0, bD.n)(["hideAds"]),
+```
+
+#### 1062. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12096` → after: `L12096`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12096) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12096)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12096) · [Before (L12096)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12096)
+
+```diff
+-           const [Qm, am] = (0, Om.useState)(null), [Xm, nm] = (0, Om.useState)(!1), [gm, Ym] = (0, Om.useState)(yc), [cm, Km] = (0, Om.useState)("none"), ym = (0, Kc.q)(), em = (0, cc.d)("top"), Fm = null === Qm ? 1 / 0 : (window.innerWidth - Qm.width) / 2 - em.width / 2 * (0, rm … [truncated]
++           const [aD, cD] = (0, kD.useState)(null), [mD, TD] = (0, kD.useState)(!1), [vD, nD] = (0, kD.useState)(jI), [sD, ID] = (0, kD.useState)("none"), uD = (0, FI.i)(), yD = (0, CI.b)("top"), SD = null === aD ? 1 / 0 : (window.innerWidth - aD.width) / 2 - yD.width / 2 * (0, tD … [truncated]
+```
+
+#### 1063. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12103` → after: `L12103`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12103) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12103)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12103) · [Before (L12103)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12103)
+
+```diff
+-             const xm = setTimeout(mm, Yc.d);
++             const ED = setTimeout(DD, yI.c);
+```
+
+#### 1064. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12113-L12114` → after: `L12113-L12114`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12113) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12113-L12114)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12113-L12114) · [Before (L12113-L12114)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12113-L12114)
+
+```diff
+-           (0, Om.useLayoutEffect)((() => ((0, Kc.e)(tm), () => {
+-             (0, Kc.e)(!1)
++           (0, kD.useLayoutEffect)((() => ((0, FI.b)(bD), () => {
++             (0, FI.b)(!1)
+```
+
+#### 1065. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12117-L12118` → after: `L12117-L12118`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12117) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12117-L12118)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12117-L12118) · [Before (L12117-L12118)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12117-L12118)
+
+```diff
+-             Am = null !== Qm && tm ? `calc(${Qm.height}px + ${em.height+(Jm?1.6:0)}rem)` : null;
+-           return (0, sQ.b)("InventoryAdUnderToasts", null !== Am && "under" === cm), (0, Om.useLayoutEffect)((() => {
++             wD = null !== aD && bD ? `calc(${aD.height}px + ${yD.height+(WD?1.6:0)}rem)` : null;
++           return (0, Ha.d)("InventoryAdUnderToasts", null !== wD && "under" === sD), (0, kD.useLayoutEffect)((() => {
+```
+
+#### 1066. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12130-L12131` → after: `L12130-L12131`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12130) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12130-L12131)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12130-L12131) · [Before (L12130-L12131)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12130-L12131)
+
+```diff
+-       (0, cm.h)(mc.c, null);
+-       const Zm = (0, mc.k)(),
++       (0, sD.i)(mI.c, null);
++       const MD = (0, mI.j)(),
+```
+
+#### 1067. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12140` → after: `L12140`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12140) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12140)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12140) · [Before (L12140)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12140)
+
+```diff
+-         Tm = (0, by.e)(Qm),
++         GD = (0, by.c)(aD),
+```
+
+#### 1068. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12142` → after: `L12142`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12142) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12142)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12142) · [Before (L12142)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12142)
+
+```diff
+-         sm = (0, by.e)(Qm);
++         HD = (0, by.c)(aD);
+```
+
+#### 1069. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12144` → after: `L12144`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12144) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12144)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12144) · [Before (L12144)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12144)
+
+```diff
+-         Qm && (Ny || (0, vY.n)("inventory_character_v1"))
++         aD && (xy || (0, vn.g)("inventory_character_v1"))
+```
+
+#### 1070. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12150` → after: `L12150`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12150) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12150)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12150) · [Before (L12150)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12150)
+
+```diff
+-       }), [Xm]), Im = (0, Mm.m)(), Em = (0, Jm.j)("inventoryItemsMoveable") && !Im, Bm = (0, Jm.j)("canCraft"), {
++       }), [mD]), XD = (0, zD.l)(), oD = (0, WD.l)("inventoryItemsMoveable") && !XD, LD = (0, WD.l)("canCraft"), {
+```
+
+#### 1071. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12152` → after: `L12152`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12152) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12152)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12152) · [Before (L12152)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12152)
+
+```diff
+-       } = (0, tm.s)(["clientEscMenuOptions"]), lm = (0, Om.useRef)(null);
++       } = (0, bD.n)(["clientEscMenuOptions"]), iD = (0, kD.useRef)(null);
+```
+
+#### 1072. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12188` → after: `L12188`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12188) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12188)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12188) · [Before (L12188)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12188)
+
+```diff
+-       }), [Qm]), (0, qm.c)("chestToggled", (mm => {
++       }), [aD]), (0, YD.e)("chestToggled", (DD => {
+```
+
+#### 1073. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12193` → after: `L12193`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12193) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12193)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12193) · [Before (L12193)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12193)
+
+```diff
+-       const Dx = (0, Dm.h)(),
++       const jE = (0, jD.l)(),
+```
+
+#### 1074. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12195` → after: `L12195`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12195) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12195)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12195) · [Before (L12195)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12195)
+
+```diff
+-       (0, qm.c)("inventory", (mm => {
++       (0, YD.e)("inventory", (DD => {
+```
+
+#### 1075. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12199` → after: `L12199`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12199) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12199)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12199) · [Before (L12199)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12199)
+
+```diff
+-         const am = (0, Mm.e)();
++         const cD = (0, zD.d)();
+```
+
+#### 1076. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12201` → after: `L12201`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12201) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12201)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12201) · [Before (L12201)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12201)
+
+```diff
+-         (am && !ux.current && Wm.clearMarks(), Wm.update(xm, !Qm && Dx.shown && !am && !ux.current), ux.current = am, Rm.current) && (Rm.current = (Om = Rm.current, nm = null !== (Xm = xm[Rm.current.idx]) && void 0 !== Xm ? Xm : null, EK(Om, nm) ? (Om.attributes = nm.attributes,  … [truncated]
++         (cD && !VE.current && lD.clearMarks(), lD.update(ED, !aD && jE.shown && !cD && !VE.current), VE.current = cD, ZD.current) && (ZD.current = (kD = ZD.current, TD = null !== (mD = ED[ZD.current.idx]) && void 0 !== mD ? mD : null, fu(kD, TD) ? (kD.attributes = TD.attributes,  … [truncated]
+```
+
+#### 1077. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12210` → after: `L12210`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12210) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12210)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12210) · [Before (L12210)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12210)
+
+```diff
+-           if (!xm || null === (0, Lm.h)(bm.gameBridge.latest("inventory"), xm.idx)) return;
++           if (!ED || null === (0, pD.k)(CD.gameBridge.latest("inventory"), ED.idx)) return;
+```
+
+#### 1078. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12222-L12223` → after: `L12222-L12223`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12222) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12222-L12223)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12222-L12223) · [Before (L12222-L12223)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12222-L12223)
+
+```diff
+-         if (null !== mm && !Em && (0, Lm.i)(Qm, mm)) return;
+-         const am = null === mm ? null : (0, Lm.h)(Qm, mm);
++         if (null !== DD && !oD && (0, pD.o)(aD, DD)) return;
++         const cD = null === DD ? null : (0, pD.k)(aD, DD);
+```
+
+#### 1079. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12226` → after: `L12226`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12226) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12226)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12226) · [Before (L12226)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12226)
+
+```diff
+-           const Qm = xm && null !== (Xm = am.amount) && void 0 !== Xm ? Xm : 1,
++           const aD = ED && null !== (mD = cD.amount) && void 0 !== mD ? mD : 1,
+```
+
+#### 1080. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12235` → after: `L12235`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12235) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12235)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12235) · [Before (L12235)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12235)
+
+```diff
+-       (0, qm.c)("inventoryDropRequested", (mm => {
++       (0, YD.e)("inventoryDropRequested", (DD => {
+```
+
+#### 1081. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12246-L12247` → after: `L12246-L12247`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12246) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12246-L12247)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12246-L12247) · [Before (L12246-L12247)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12246-L12247)
+
+```diff
+-         if (am && Cm.current && (Cm.current.idx === Qm ? Cm.current.idx = mm : Cm.current.idx === mm && (Cm.current.idx = Qm)), am && xm === zm) {
+-           const mm = (0, Lm.h)(bm.gameBridge.latest("inventory"), Qm);
++         if (cD && gD.current && (gD.current.idx === aD ? gD.current.idx = DD : gD.current.idx === DD && (gD.current.idx = aD)), cD && ED === UD) {
++           const DD = (0, pD.k)(CD.gameBridge.latest("inventory"), aD);
+```
+
+#### 1082. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12252` → after: `L12252`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12252) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12252)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12252) · [Before (L12252)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12252)
+
+```diff
+-             amount: (0, Lm.b)(mm)
++             amount: (0, pD.d)(DD)
+```
+
+#### 1083. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12257` → after: `L12257`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12257) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12257)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12257) · [Before (L12257)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12257)
+
+```diff
+-       (0, qm.c)("numberKeyPressed", (mm => {
++       (0, YD.e)("numberKeyPressed", (DD => {
+```
+
+#### 1084. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12271-L12272` → after: `L12271-L12272`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12271) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12271-L12272)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12271-L12272) · [Before (L12271-L12272)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12271-L12272)
+
+```diff
+-       (0, qm.c)("chestRefreshed", Ax), (0, qm.c)("inventorySynced", Ax);
+-       const [Zx, kx] = (0, Om.useState)(new Map), ox = null !== (xm = Zx.get(nm)) && void 0 !== xm ? xm : null, Sx = (mm, xm) => {
++       (0, YD.e)("chestRefreshed", wE), (0, YD.e)("inventorySynced", wE);
++       const [ME, AE] = (0, kD.useState)(new Map), PE = null !== (ED = ME.get(TD)) && void 0 !== ED ? ED : null, NE = (DD, ED) => {
+```
+
+#### 1085. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12275` → after: `L12275`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12275) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12275)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12275) · [Before (L12275)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12275)
+
+```diff
+-           return am && am.name === xm.name && am.gY === xm.gY ? Qm : new Map(Qm).set(mm, xm)
++           return cD && cD.name === ED.name && cD.Uv === ED.Uv ? aD : new Map(aD).set(DD, ED)
+```
+
+#### 1086. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12278` → after: `L12278`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12278) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12278)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12278) · [Before (L12278)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12278)
+
+```diff
+-       (0, cm.d)("craftingRecipesEdited", (() => {
++       (0, sD.e)("craftingRecipesEdited", (() => {
+```
+
+#### 1087. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12280` → after: `L12280`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12280) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12280)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12280) · [Before (L12280)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12280)
+
+```diff
+-       })), (0, cm.d)(Ic.e, (mm => {
++       })), (0, sD.e)(zI.c, (DD => {
+```
+
+#### 1088. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12287` → after: `L12287`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12287) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12287)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12287) · [Before (L12287)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12287)
+
+```diff
+-           gY: 0
++           Uv: 0
+```
+
+#### 1089. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12291` → after: `L12291`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12291) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12291)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12291) · [Before (L12291)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12291)
+
+```diff
+-       (0, qm.c)("enchantingTableOpened", (mm => {
++       (0, YD.e)("enchantingTableOpened", (DD => {
+```
+
+#### 1090. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12326` → after: `L12326`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12326) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12326)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12326) · [Before (L12326)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12326)
+
+```diff
+-           variation: Bm ? nm : void 0,
++           variation: LD ? TD : void 0,
+```
+
+#### 1091. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12350` → after: `L12350`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12350) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12350)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12350) · [Before (L12350)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12350)
+
+```diff
+-         }, mm.id))), (0, ym.jsx)(oX.e, {
++         }, DD.id))), (0, uD.jsx)(Nm.c, {
+```
+
+#### 1092. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12367` → after: `L12367`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12367) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12367)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12367) · [Before (L12367)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12367)
+
+```diff
+-             children: (0, xO.m)() && (0, ym.jsx)(rX.b, {
++             children: (0, Ek.o)() && (0, uD.jsx)(Km.c, {
+```
+
+#### 1093. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12433` → after: `L12433`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12433) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12433)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12433) · [Before (L12433)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12433)
+
+```diff
+-                           to: (0, Lm.e)(mm.ZY)
++                           to: (0, pD.f)(DD.yn)
+```
+
+#### 1094. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12438` → after: `L12438`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12438) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12438)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12438) · [Before (L12438)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12438)
+
+```diff
+-                       (0, im.ib)(null === (am = (0, Lm.h)(mm, xm)) || void 0 === am ? void 0 : am.name) ? yx(xm)({
++                       (0, fD.rb)(null === (cD = (0, pD.k)(DD, ED)) || void 0 === cD ? void 0 : cD.name) ? uE(ED)({
+```
+
+#### 1095. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12472` → after: `L12472`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12472) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12472)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12472) · [Before (L12472)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12472)
+
+```diff
+-     var Ey = Qm(1910);
++     var fy = aD(1991);
+```
+
+#### 1096. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12480` → after: `L12480`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12480) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12480)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12480) · [Before (L12480)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12480)
+
+```diff
+-         nm = () => (0, Ey.j)() && !(0, Ey.s)() && Xm.current <= 2;
++         TD = () => (0, fy.l)() && !(0, fy.u)() && mD.current <= 2;
+```
+
+#### 1097. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12485` → after: `L12485`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12485) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12485)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12485) · [Before (L12485)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12485)
+
+```diff
+-       (0, cm.d)("ctrlCrouchWithoutFullscreen", (() => {
++       (0, sD.e)("ctrlCrouchWithoutFullscreen", (() => {
+```
+
+#### 1098. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12487` → after: `L12487`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12487) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12487)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12487) · [Before (L12487)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12487)
+
+```diff
+-       })), (0, cm.d)("displaymodeFullscreenChange", (mm => {
++       })), (0, sD.e)("displaymodeFullscreenChange", (DD => {
+```
+
+#### 1099. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12491` → after: `L12491`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12491) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12491)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12491) · [Before (L12491)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12491)
+
+```diff
+-       return (0, ym.jsx)(oX.e, {
++       return (0, uD.jsx)(Nm.c, {
+```
+
+#### 1100. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12497` → after: `L12497`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12497) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12497)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12497) · [Before (L12497)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12497)
+
+```diff
+-         children: (0, ym.jsxs)(TX.e, {
++         children: (0, uD.jsxs)(tm.c, {
+```
+
+#### 1101. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12512` → after: `L12512`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12512) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12512)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12512) · [Before (L12512)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12512)
+
+```diff
+-             children: [!Ym && (0, ym.jsx)(dX.l, {
++             children: [!nD && (0, uD.jsx)(Hm.m, {
+```
+
+#### 1102. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12515` → after: `L12515`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12515) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12515)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12515) · [Before (L12515)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12515)
+
+```diff
+-                 (0, Ey.z)(), gm()
++                 (0, fy.C)(), vD()
+```
+
+#### 1103. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12521` → after: `L12521`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12521) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12521)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12521) · [Before (L12521)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12521)
+
+```diff
+-             }), (0, ym.jsx)(dX.T, {
++             }), (0, uD.jsx)(Hm.R, {
+```
+
+#### 1104. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12535-L12540` → after: `L12535-L12540`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12535) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12535-L12540)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12535-L12540) · [Before (L12535-L12540)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12535-L12540)
+
+```diff
+-     var py = Qm(3869),
+-       ly = Qm(3894),
+-       My = Qm(3364),
+-       iy = Qm(3947),
+-       Wy = Qm(3856),
+-       jy = Qm(3858);
++     var hy = aD(3896),
++       Yy = aD(3926),
++       Uy = aD(3386),
++       py = aD(3979),
++       gy = aD(3876),
++       Zy = aD(3882);
+```
+
+#### 1105. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12543` → after: `L12543`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12543) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12543)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12543) · [Before (L12543)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12543)
+
+```diff
+-       return (0, iy.l)(!0, mm, xm) ? () => {
++       return (0, py.j)(!0, DD, ED) ? () => {
+```
+
+#### 1106. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12557` → after: `L12557`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12557) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12557)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12557) · [Before (L12557)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12557)
+
+```diff
+-                 text: Wy.j[Qm].text,
++                 text: gy.k[aD].text,
+```
+
+#### 1107. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12559` → after: `L12559`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12559) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12559)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12559) · [Before (L12559)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12559)
+
+```diff
+-                   xm(), (0, jy.g)(Qm, mm, null)
++                   ED(), (0, Zy.f)(aD, DD, null)
+```
+
+#### 1108. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12562` → after: `L12562`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12562) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12562)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12562) · [Before (L12562)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12562)
+
+```diff
+-               return (0, ym.jsx)(aY.j, {
++               return (0, uD.jsx)(En.k, {
+```
+
+#### 1109. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12584` → after: `L12584`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12584) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12584)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12584) · [Before (L12584)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12584)
+
+```diff
+-     Qm(3875);
++     aD(3908);
+```
+
+#### 1110. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12591` → after: `L12591`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12591) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12591)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12591) · [Before (L12591)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12591)
+
+```diff
+-       const [Xm, nm] = (0, Om.useState)(""), [gm, Ym] = (0, Om.useState)(""), [Km, em] = (0, Om.useState)(null), [Fm, Vm] = (0, Om.useState)(null), Dm = (0, qm.k)("hiddenPlayerNames"), um = {
++       const [mD, TD] = (0, kD.useState)(""), [vD, nD] = (0, kD.useState)(""), [ID, yD] = (0, kD.useState)(null), [SD, FD] = (0, kD.useState)(null), jD = (0, YD.j)("hiddenPlayerNames"), VD = {
+```
+
+#### 1111. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12602` → after: `L12602`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12602) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12602)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12602) · [Before (L12602)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12602)
+
+```diff
+-         shownPlayerName: (0, RY.h)(Xm, Dm),
++         shownPlayerName: (0, dn.f)(mD, jD),
+```
+
+#### 1112. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12604` → after: `L12604`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12604) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12604)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12604) · [Before (L12604)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12604)
+
+```diff
+-           am(), (0, ly.e)({
++           cD(), (0, Yy.b)({
+```
+
+#### 1113. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12614` → after: `L12614`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12614) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12614)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12614) · [Before (L12614)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12614)
+
+```diff
+-       return (0, cm.d)("OpenReportMenu", (mm => {
++       return (0, sD.e)("OpenReportMenu", (DD => {
+```
+
+#### 1114. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12618` → after: `L12618`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12618) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12618)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12618) · [Before (L12618)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12618)
+
+```diff
+-           DK: Xm,
++           eu: mD,
+```
+
+#### 1115. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12622` → after: `L12622`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12622) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12622)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12622) · [Before (L12622)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12622)
+
+```diff
+-       })), (0, ym.jsx)(oX.e, {
++       })), (0, uD.jsx)(Nm.c, {
+```
+
+#### 1116. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12630` → after: `L12630`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12630) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12630)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12630) · [Before (L12630)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12630)
+
+```diff
+-         children: (0, ym.jsx)(TX.e, {
++         children: (0, uD.jsx)(tm.c, {
+```
+
+#### 1117. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12635-L12636` → after: `L12635-L12636`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12635) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12635-L12636)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12635-L12636) · [Before (L12635-L12636)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12635-L12636)
+
+```diff
+-           children: xm && (0, ym.jsx)(py.d, {
+-             reported: null === gm ? um : Pm,
++           children: ED && (0, uD.jsx)(hy.e, {
++             reported: null === vD ? VD : eD,
+```
+
+#### 1118. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12644-L12647` → after: `L12644-L12647`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12644) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12644-L12647)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12644-L12647) · [Before (L12644-L12647)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12644-L12647)
+
+```diff
+-     var Ly = Qm(3954),
+-       Cy = Qm(42389),
+-       Ry = Qm(5129),
+-       Hy = Qm(3872);
++     var DS = aD(3984),
++       ES = aD(42785),
++       aS = aD(5024),
++       cS = aD(3901);
+```
+
+#### 1119. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12662-L12663` → after: `L12662-L12663`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12662) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12662-L12663)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12662-L12663) · [Before (L12662-L12663)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12662-L12663)
+
+```diff
+-         } = (0, Zm.A)(), [Ym, Km] = (0, Om.useState)(null), [em, Fm] = (0, Om.useState)(0), [Vm, Dm] = (0, Om.useState)(null);
+-         (0, cm.d)("OpenDiscordReportBox", (mm => {
++         } = (0, MD.H)(), [nD, ID] = (0, kD.useState)(null), [yD, SD] = (0, kD.useState)(0), [FD, jD] = (0, kD.useState)(null);
++         (0, sD.e)("OpenDiscordReportBox", (DD => {
+```
+
+#### 1120. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12668-L12669` → after: `L12668-L12669`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12668) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12668-L12669)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12668-L12669) · [Before (L12668-L12669)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12668-L12669)
+
+```diff
+-           bm.gameBridge.send("requestDiscordReportKey", xm), Dm((0, Ly.b)(Qm)), Km(null), Fm(0), Xm()
+-         })), (0, cm.d)("setDiscordReportKey", Km);
++           CD.gameBridge.send("requestDiscordReportKey", ED), jD((0, DS.c)(aD)), ID(null), SD(0), mD()
++         })), (0, sD.e)("setDiscordReportKey", ID);
+```
+
+#### 1121. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12675-L12676` → after: `L12675-L12676`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12675) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12675-L12676)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12675-L12676) · [Before (L12675-L12676)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12675-L12676)
+
+```diff
+-               ya: null,
+-               ea: "timedOut"
++               Ec: null,
++               mc: "timedOut"
+```
+
+#### 1122. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12683-L12685` → after: `L12683-L12685`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12683) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12683-L12685)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12683-L12685) · [Before (L12683-L12685)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12683-L12685)
+
+```diff
+-         const Pm = null !== (xm = null === Ym || void 0 === Ym ? void 0 : Ym.ya) && void 0 !== xm ? xm : null,
+-           tm = null !== (Qm = null === Ym || void 0 === Ym ? void 0 : Ym.ea) && void 0 !== Qm ? Qm : null;
+-         return (0, ym.jsx)(oX.e, {
++         const eD = null !== (ED = null === nD || void 0 === nD ? void 0 : nD.Ec) && void 0 !== ED ? ED : null,
++           bD = null !== (aD = null === nD || void 0 === nD ? void 0 : nD.mc) && void 0 !== aD ? aD : null;
++         return (0, uD.jsx)(Nm.c, {
+```
+
+#### 1123. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12693` → after: `L12693`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12693) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12693)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12693) · [Before (L12693)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12693)
+
+```diff
+-           children: (0, ym.jsx)(TX.e, {
++           children: (0, uD.jsx)(tm.c, {
+```
+
+#### 1124. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12698` → after: `L12698`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12698) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12698)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12698) · [Before (L12698)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12698)
+
+```diff
+-             children: (0, ym.jsxs)(aY.j, {
++             children: (0, uD.jsxs)(En.k, {
+```
+
+#### 1125. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12714` → after: `L12714`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12714) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12714)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12714) · [Before (L12714)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12714)
+
+```diff
+-               children: [null !== tm && (0, ym.jsx)(Hy.c, {
++               children: [null !== bD && (0, uD.jsx)(cS.d, {
+```
+
+#### 1126. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12718` → after: `L12718`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12718) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12718)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12718) · [Before (L12718)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12718)
+
+```diff
+-                 children: [(0, ym.jsx)(TX.e, {
++                 children: [(0, uD.jsx)(tm.c, {
+```
+
+#### 1127. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12722-L12723` → after: `L12722-L12723`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12722) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12722-L12723)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12722-L12723) · [Before (L12722-L12723)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12722-L12723)
+
+```diff
+-                   children: null !== Pm && void 0 !== Pm ? Pm : gm("report:loadingReportKey")
+-                 }), (0, ym.jsx)(dX.f, {
++                   children: null !== eD && void 0 !== eD ? eD : vD("report:loadingReportKey")
++                 }), (0, uD.jsx)(Hm.h, {
+```
+
+#### 1128. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12726` → after: `L12726`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12726) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12726)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12726) · [Before (L12726)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12726)
+
+```diff
+-                     (0, Ry.i)(Pm).then((() => {
++                     (0, aS.j)(eD).then((() => {
+```
+
+#### 1129. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12735` → after: `L12735`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12735) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12735)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12735) · [Before (L12735)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12735)
+
+```diff
+-               }), null === tm && null !== Vm && (0, ym.jsx)(Hy.c, {
++               }), null === bD && null !== FD && (0, uD.jsx)(cS.d, {
+```
+
+#### 1130. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12814-L12815` → after: `L12814-L12815`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12814) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12814-L12815)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12814-L12815) · [Before (L12814-L12815)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12814-L12815)
+
+```diff
+-         } = (0, Zm.A)();
+-         (0, cm.d)("EditCustomLobbyBlock", (mm => {
++         } = (0, MD.H)();
++         (0, sD.e)("EditCustomLobbyBlock", (DD => {
+```
+
+#### 1131. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12827` → after: `L12827`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12827) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12827)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12827) · [Before (L12827)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12827)
+
+```diff
+-         return (0, ym.jsx)(oX.e, {
++         return (0, uD.jsx)(Nm.c, {
+```
+
+#### 1132. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12849` → after: `L12849`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12849) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12849)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12849) · [Before (L12849)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12849)
+
+```diff
+-                   }), (0, ym.jsx)(TX.e, {
++                   }), (0, uD.jsx)(tm.c, {
+```
+
+#### 1133. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12887-L12888` → after: `L12887-L12888`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12887) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12887-L12888)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12887-L12888) · [Before (L12887-L12888)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12887-L12888)
+
+```diff
+-         const Xm = (0, bn.e)(Qm),
+-           Om = null !== (xm = void 0 === Xm ? void 0 : (0, Vn.displayNameOf)(Xm)) && void 0 !== xm ? xm : Qm,
++         const mD = (0, jT.d)(aD),
++           kD = null !== (ED = void 0 === mD ? void 0 : (0, VT.displayNameOf)(mD)) && void 0 !== ED ? ED : aD,
+```
+
+#### 1134. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12890` → after: `L12890`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12890) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12890)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12890) · [Before (L12890)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12890)
+
+```diff
+-         return (0, ym.jsx)(jY.g, {
++         return (0, uD.jsx)(Un.d, {
+```
+
+#### 1135. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12895` → after: `L12895`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12895) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12895)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12895) · [Before (L12895)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12895)
+
+```diff
+-               children: (0, ym.jsx)(Km.b, {
++               children: (0, uD.jsx)(ID.c, {
+```
+
+#### 1136. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12900` → after: `L12900`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12900) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12900)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12900) · [Before (L12900)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12900)
+
+```diff
+-               children: (0, ym.jsx)(Km.b, {
++               children: (0, uD.jsx)(ID.c, {
+```
+
+#### 1137. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12905` → after: `L12905`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12905) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12905)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12905) · [Before (L12905)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12905)
+
+```diff
+-           children: (0, ym.jsx)(TX.e, {
++           children: (0, uD.jsx)(tm.c, {
+```
+
+#### 1138. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12911` → after: `L12911`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12911) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12911)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12911) · [Before (L12911)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12911)
+
+```diff
+-             children: (0, ym.jsx)(hm.d, {
++             children: (0, uD.jsx)(qD.e, {
+```
+
+#### 1139. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12918` → after: `L12918`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12918) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12918)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12918) · [Before (L12918)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12918)
+
+```diff
+-     var Oe = Qm(4784);
++     var sS = aD(4687);
+```
+
+#### 1140. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12921` → after: `L12921`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12921) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12921)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12921) · [Before (L12921)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12921)
+
+```diff
+-       const mm = (0, qm.k)("itemInfo");
++       const DD = (0, YD.j)("itemInfo");
+```
+
+#### 1141. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12927` → after: `L12927`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12927) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12927)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12927) · [Before (L12927)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12927)
+
+```diff
+-             return "description" === Qm ? null === Xm || void 0 === Xm ? void 0 : Xm.description : null !== (am = null === Xm || void 0 === Xm ? void 0 : Xm.displayName) && void 0 !== am ? am : xm
++             return "description" === aD ? null === mD || void 0 === mD ? void 0 : mD.description : null !== (cD = null === mD || void 0 === mD ? void 0 : mD.displayName) && void 0 !== cD ? cD : ED
+```
+
+#### 1142. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12942` → after: `L12942`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12942) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12942)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12942) · [Before (L12942)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12942)
+
+```diff
+-         } = (0, Zm.A)(), Im = ne(), Bm = (0, Om.useRef)(null), pm = (0, Om.useRef)(Oe.b.MobHungerLevel.Hungry), lm = (0, Om.useRef)(null), Mm = (0, Em.d)(), im = (0, Om.useRef)(null), Wm = (0, Om.useRef)(null), jm = Bm.current;
++         } = (0, MD.H)(), XD = IS(), LD = (0, kD.useRef)(null), xD = (0, kD.useRef)(sS.c.MobHungerLevel.Hungry), iD = (0, kD.useRef)(null), zD = (0, oD.b)(), fD = (0, kD.useRef)(null), lD = (0, kD.useRef)(null), hD = LD.current;
+```
+
+#### 1143. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12945` → after: `L12945`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12945) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12945)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12945) · [Before (L12945)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12945)
+
+```diff
+-           const mm = uy.f.openPet(im.current);
++           const DD = My.j.openPet(fD.current);
+```
+
+#### 1144. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12958` → after: `L12958`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12958) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12958)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12958) · [Before (L12958)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12958)
+
+```diff
+-               variation: null !== (xm = am.variation) && void 0 !== xm ? xm : "default",
++               variation: null !== (ED = cD.variation) && void 0 !== ED ? ED : "default",
+```
+
+#### 1145. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12960` → after: `L12960`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12960) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12960)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12960) · [Before (L12960)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12960)
+
+```diff
+-               tamed: !(0, yx.F)(am.ownerDbId)
++               tamed: !(0, uE.L)(cD.ownerDbId)
+```
+
+#### 1146. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12963` → after: `L12963`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12963) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12963)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12963) · [Before (L12963)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12963)
+
+```diff
+-         }), [Gm, jm]), (0, pX.g)(Gm), (0, Om.useEffect)((() => {
++         }), [QD, hD]), (0, im.j)(QD), (0, kD.useEffect)((() => {
+```
+
+#### 1147. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12966` → after: `L12966`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12966) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12966)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12966) · [Before (L12966)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12966)
+
+```diff
+-             const xm = (0, LX.v)(),
++             const ED = (0, gm.A)(),
+```
+
+#### 1148. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12968` → after: `L12968`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12968) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12968)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12968) · [Before (L12968)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12968)
+
+```diff
+-               am = Oe.b.getMobHungerLevel(Qm, xm);
++               cD = sS.c.getMobHungerLevel(aD, ED);
+```
+
+#### 1149. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12970` → after: `L12970`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12970) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12970)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12970) · [Before (L12970)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12970)
+
+```diff
+-               const mm = Oe.b.getNextStateAt(Qm, xm);
++               const DD = sS.c.getNextStateAt(aD, ED);
+```
+
+#### 1150. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12985` → after: `L12985`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12985) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12985)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12985) · [Before (L12985)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12985)
+
+```diff
+-         }), [jm, Mm]), (0, cm.d)("showPetUi", (mm => {
++         }), [hD, zD]), (0, sD.e)("showPetUi", (DD => {
+```
+
+#### 1151. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L12997-L12998` → after: `L12997-L12998`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R12997) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L12997-L12998)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L12997-L12998) · [Before (L12997-L12998)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L12997-L12998)
+
+```diff
+-           Lm = Oe.b.getFriendshipLevelInfo(null !== (am = null === (Xm = Bm.current) || void 0 === Xm ? void 0 : Xm.mobSettings.petInfo.friendshipPoints) && void 0 !== am ? am : 0);
+-         return (0, ym.jsx)(oX.e, {
++           pD = sS.c.getFriendshipLevelInfo(null !== (cD = null === (mD = LD.current) || void 0 === mD ? void 0 : mD.mobSettings.petInfo.friendshipPoints) && void 0 !== cD ? cD : 0);
++         return (0, uD.jsx)(Nm.c, {
+```
+
+#### 1152. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13014` → after: `L13014`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13014) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13014)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13014) · [Before (L13014)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13014)
+
+```diff
+-                   children: null !== (nm = null === (Ym = Bm.current) || void 0 === Ym ? void 0 : Ym.mobSettings.name) && void 0 !== nm ? nm : "Your Pet"
++                   children: null !== (TD = null === (nD = LD.current) || void 0 === nD ? void 0 : nD.mobSettings.name) && void 0 !== TD ? TD : "Your Pet"
+```
+
+#### 1153. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13021` → after: `L13021`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13021) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13021)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13021) · [Before (L13021)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13021)
+
+```diff
+-                 children: [!(0, yx.F)(null === (Km = Bm.current) || void 0 === Km ? void 0 : Km.mobSettings.petInfo.friendshipPoints) && (0, ym.jsxs)("div", {
++                 children: [!(0, uE.L)(null === (ID = LD.current) || void 0 === ID ? void 0 : ID.mobSettings.petInfo.friendshipPoints) && (0, uD.jsxs)("div", {
+```
+
+#### 1154. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13028` → after: `L13028`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13028) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13028)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13028) · [Before (L13028)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13028)
+
+```diff
+-                     children: Oe.b.getIconsFromFriendshipPoints(null !== (em = Bm.current.mobSettings.petInfo.friendshipPoints) && void 0 !== em ? em : 0).map(((mm, xm) => (0, ym.jsx)("div", {
++                     children: sS.c.getIconsFromFriendshipPoints(null !== (yD = LD.current.mobSettings.petInfo.friendshipPoints) && void 0 !== yD ? yD : 0).map(((DD, ED) => (0, uD.jsx)("div", {
+```
+
+#### 1155. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13030` → after: `L13030`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13030) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13030)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13030) · [Before (L13030)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13030)
+
+```diff
+-                       children: (0, ym.jsx)(hm.d, {
++                       children: (0, uD.jsx)(qD.e, {
+```
+
+#### 1156. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13042` → after: `L13042`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13042) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13042)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13042) · [Before (L13042)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13042)
+
+```diff
+-                           transform: `scaleX(${Lm.totalPointsForNextLevel>0?Math.max(Lm.pointsIntoCurrentLevel/Lm.totalPointsForNextLevel,0):1})`,
++                           transform: `scaleX(${pD.totalPointsForNextLevel>0?Math.max(pD.pointsIntoCurrentLevel/pD.totalPointsForNextLevel,0):1})`,
+```
+
+#### 1157. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13047` → after: `L13047`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13047) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13047)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13047) · [Before (L13047)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13047)
+
+```diff
+-                         children: Oe.b.getFriendshipBarText(Lm)
++                         children: sS.c.getFriendshipBarText(pD)
+```
+
+#### 1158. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13058` → after: `L13058`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13058) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13058)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13058) · [Before (L13058)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13058)
+
+```diff
+-                     children: Oe.b.hungerLevelIcons[pm.current].map(((mm, xm) => (0, ym.jsx)("div", {
++                     children: sS.c.hungerLevelIcons[xD.current].map(((DD, ED) => (0, uD.jsx)("div", {
+```
+
+#### 1159. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13060` → after: `L13060`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13060) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13060)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13060) · [Before (L13060)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13060)
+
+```diff
+-                       children: (0, ym.jsx)(hm.d, {
++                       children: (0, uD.jsx)(qD.e, {
+```
+
+#### 1160. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13067` → after: `L13067`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13067) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13067)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13067) · [Before (L13067)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13067)
+
+```diff
+-                     children: [wm(Oe.b.hungerLevelTranslations[pm.current].translationKey), pm.current !== Oe.b.MobHungerLevel.Starving && !(0, yx.F)(null === (Fm = Bm.current) || void 0 === Fm ? void 0 : Fm.mobSettings.petInfo.lastFedAt) && (0, ym.jsxs)("div", {
++                     children: [RD(sS.c.hungerLevelTranslations[xD.current].translationKey), xD.current !== sS.c.MobHungerLevel.Starving && !(0, uE.L)(null === (SD = LD.current) || void 0 === SD ? void 0 : SD.mobSettings.petInfo.lastFedAt) && (0, uD.jsxs)("div", {
+```
+
+#### 1161. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13070` → after: `L13070`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13070) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13070)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13070) · [Before (L13070)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13070)
+
+```diff
+-                         state: wm(Oe.b.hungerLevelTranslations[pm.current + 1].translationKey)
++                         state: RD(sS.c.hungerLevelTranslations[xD.current + 1].translationKey)
+```
+
+#### 1162. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13076` → after: `L13076`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13076) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13076)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13076) · [Before (L13076)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13076)
+
+```diff
+-                 }), (0, ym.jsx)(jY.g, {
++                 }), (0, uD.jsx)(Un.d, {
+```
+
+#### 1163. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13085` → after: `L13085`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13085) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13085)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13085) · [Before (L13085)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13085)
+
+```diff
+-                       Disabled: (0, yx.F)(qm) || (0, yx.F)(zm)
++                       Disabled: (0, uE.L)(YD) || (0, uE.L)(UD)
+```
+
+#### 1164. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13089` → after: `L13089`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13089) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13089)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13089) · [Before (L13089)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13089)
+
+```diff
+-                       children: (0, ym.jsx)(hm.d, {
++                       children: (0, uD.jsx)(qD.e, {
+```
+
+#### 1165. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13095` → after: `L13095`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13095) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13095)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13095) · [Before (L13095)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13095)
+
+```diff
+-                       children: (0, yx.F)(qm) || (0, yx.F)(zm) ? "" : (0, ym.jsxs)(ym.Fragment, {
++                       children: (0, uE.L)(YD) || (0, uE.L)(UD) ? "" : (0, uD.jsxs)(uD.Fragment, {
+```
+
+#### 1166. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13103` → after: `L13103`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13103) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13103)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13103) · [Before (L13103)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13103)
+
+```diff
+-                 }), (0, ym.jsx)(jY.g, {
++                 }), (0, uD.jsx)(Un.d, {
+```
+
+#### 1167. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13112` → after: `L13112`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13112) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13112)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13112) · [Before (L13112)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13112)
+
+```diff
+-                       Disabled: (0, yx.F)(null === (bm = Bm.current) || void 0 === bm ? void 0 : bm.mobSettings.attackDamage) || Bm.current.mobSettings.attackDamage <= 0
++                       Disabled: (0, uE.L)(null === (CD = LD.current) || void 0 === CD ? void 0 : CD.mobSettings.attackDamage) || LD.current.mobSettings.attackDamage <= 0
+```
+
+#### 1168. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13116` → after: `L13116`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13116) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13116)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13116) · [Before (L13116)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13116)
+
+```diff
+-                       children: (0, ym.jsx)(hm.d, {
++                       children: (0, uD.jsx)(qD.e, {
+```
+
+#### 1169. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13125` → after: `L13125`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13125) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13125)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13125) · [Before (L13125)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13125)
+
+```diff
+-                 }), (0, ym.jsx)(jY.g, {
++                 }), (0, uD.jsx)(Un.d, {
+```
+
+#### 1170. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13134` → after: `L13134`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13134) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13134)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13134) · [Before (L13134)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13134)
+
+```diff
+-                       Disabled: (0, yx.F)(null === (Dm = Bm.current) || void 0 === Dm ? void 0 : Dm.mobSettings.secondaryAttackDamage) || Bm.current.mobSettings.secondaryAttackDamage <= 0
++                       Disabled: (0, uE.L)(null === (jD = LD.current) || void 0 === jD ? void 0 : jD.mobSettings.secondaryAttackDamage) || LD.current.mobSettings.secondaryAttackDamage <= 0
+```
+
+#### 1171. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13138` → after: `L13138`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13138) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13138)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13138) · [Before (L13138)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13138)
+
+```diff
+-                       children: (0, ym.jsx)(hm.d, {
++                       children: (0, uD.jsx)(qD.e, {
+```
+
+#### 1172. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13147` → after: `L13147`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13147) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13147)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13147) · [Before (L13147)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13147)
+
+```diff
+-                 }), (0, ym.jsx)(jY.g, {
++                 }), (0, uD.jsx)(Un.d, {
+```
+
+#### 1173. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13156` → after: `L13156`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13156) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13156)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13156) · [Before (L13156)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13156)
+
+```diff
+-                       Disabled: (0, yx.F)(null === (Pm = Bm.current) || void 0 === Pm ? void 0 : Pm.mobSettings.baseRunningSpeed)
++                       Disabled: (0, uE.L)(null === (eD = LD.current) || void 0 === eD ? void 0 : eD.mobSettings.baseRunningSpeed)
+```
+
+#### 1174. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13160` → after: `L13160`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13160) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13160)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13160) · [Before (L13160)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13160)
+
+```diff
+-                       children: (0, ym.jsx)(hm.d, {
++                       children: (0, uD.jsx)(qD.e, {
+```
+
+#### 1175. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13166` → after: `L13166`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13166) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13166)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13166) · [Before (L13166)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13166)
+
+```diff
+-                       children: null !== (tm = null === (Jm = Bm.current) || void 0 === Jm || null === (Am = Jm.mobSettings.baseRunningSpeed) || void 0 === Am ? void 0 : Am.toFixed(2)) && void 0 !== tm ? tm : ""
++                       children: null !== (bD = null === (WD = LD.current) || void 0 === WD || null === (wD = WD.mobSettings.baseRunningSpeed) || void 0 === wD ? void 0 : wD.toFixed(2)) && void 0 !== bD ? bD : ""
+```
+
+#### 1176. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13169` → after: `L13169`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13169) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13169)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13169) · [Before (L13169)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13169)
+
+```diff
+-                 }), (0, ym.jsx)(jY.g, {
++                 }), (0, uD.jsx)(Un.d, {
+```
+
+#### 1177. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13182` → after: `L13182`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13182) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13182)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13182) · [Before (L13182)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13182)
+
+```diff
+-                       children: (0, ym.jsx)(hm.d, {
++                       children: (0, uD.jsx)(qD.e, {
+```
+
+#### 1178. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13188` → after: `L13188`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13188) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13188)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13188) · [Before (L13188)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13188)
+
+```diff
+-                       children: "Saddled" === (null === (om = Bm.current) || void 0 === om ? void 0 : om.mobSettings.metaInfo) ? (0, ym.jsx)(Nm.d, {
++                       children: "Saddled" === (null === (PD = LD.current) || void 0 === PD ? void 0 : PD.mobSettings.metaInfo) ? (0, uD.jsx)(JD.e, {
+```
+
+#### 1179. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13193` → after: `L13193`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13193) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13193)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13193) · [Before (L13193)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13193)
+
+```diff
+-                 }), !(0, yx.F)(null === (Sm = Bm.current) || void 0 === Sm ? void 0 : Sm.mobSettings.tameInfo) && (0, ym.jsxs)(ym.Fragment, {
++                 }), !(0, uE.L)(null === (ND = LD.current) || void 0 === ND ? void 0 : ND.mobSettings.tameInfo) && (0, uD.jsxs)(uD.Fragment, {
+```
+
+#### 1180. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13206` → after: `L13206`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13206) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13206)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13206) · [Before (L13206)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13206)
+
+```diff
+-                           tintColor: Oe.b.feedTextColours[Oe.b.MobFoodType.Superliked],
++                           tintColor: sS.c.feedTextColours[sS.c.MobFoodType.Superliked],
+```
+
+#### 1181. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13236` → after: `L13236`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13236) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13236)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13236) · [Before (L13236)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13236)
+
+```diff
+-                           tintColor: Oe.b.feedTextColours[Oe.b.MobFoodType.Liked],
++                           tintColor: sS.c.feedTextColours[sS.c.MobFoodType.Liked],
+```
+
+#### 1182. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13255` → after: `L13255`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13255) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13255)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13255) · [Before (L13255)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13255)
+
+```diff
+-                           tintColor: Oe.b.feedTextColours[Oe.b.MobFoodType.Neutral],
++                           tintColor: sS.c.feedTextColours[sS.c.MobFoodType.Neutral],
+```
+
+#### 1183. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13274` → after: `L13274`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13274) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13274)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13274) · [Before (L13274)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13274)
+
+```diff
+-                           tintColor: Oe.b.feedTextColours[Oe.b.MobFoodType.Disliked],
++                           tintColor: sS.c.feedTextColours[sS.c.MobFoodType.Disliked],
+```
+
+#### 1184. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13287` → after: `L13287`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13287) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13287)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13287) · [Before (L13287)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13287)
+
+```diff
+-                       length: Oe.b.MAX_LEVEL + 1
++                       length: sS.c.MAX_LEVEL + 1
+```
+
+#### 1185. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13292` → after: `L13292`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13292) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13292)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13292) · [Before (L13292)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13292)
+
+```diff
+-                         Xm = Oe.b.getBonusDisplayInfo(Im, Bm.current.mobSettings, Bm.current.mobType, am);
++                         mD = sS.c.getBonusDisplayInfo(XD, LD.current.mobSettings, LD.current.mobType, cD);
+```
+
+#### 1186. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13295` → after: `L13295`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13295) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13295)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13295) · [Before (L13295)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13295)
+
+```diff
+-                           Selected: Qm === Oe.b.getFriendshipLevelInfo(Bm.current.mobSettings.petInfo.friendshipPoints).level
++                           Selected: aD === sS.c.getFriendshipLevelInfo(LD.current.mobSettings.petInfo.friendshipPoints).level
+```
+
+#### 1187. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13303` → after: `L13303`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13303) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13303)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13303) · [Before (L13303)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13303)
+
+```diff
+-                             children: (0, ym.jsx)(hm.d, {
++                             children: (0, uD.jsx)(qD.e, {
+```
+
+#### 1188. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13307` → after: `L13307`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13307) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13307)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13307) · [Before (L13307)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13307)
+
+```diff
+-                           }, `${Qm}-${xm}`)))
++                           }, `${aD}-${ED}`)))
+```
+
+#### 1189. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13336` → after: `L13336`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13336) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13336)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13336) · [Before (L13336)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13336)
+
+```diff
+-           description: Qm ? Om : null
++           description: aD ? kD : null
+```
+
+#### 1190. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13347` → after: `L13347`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13347) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13347)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13347) · [Before (L13347)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13347)
+
+```diff
+-         return (0, ym.jsx)(jY.g, {
++         return (0, uD.jsx)(Un.d, {
+```
+
+#### 1191. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13354` → after: `L13354`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13354) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13354)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13354) · [Before (L13354)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13354)
+
+```diff
+-               children: (0, ym.jsx)(Km.b, {
++               children: (0, uD.jsx)(ID.c, {
+```
+
+#### 1192. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13359` → after: `L13359`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13359) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13359)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13359) · [Before (L13359)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13359)
+
+```diff
+-               children: (0, ym.jsx)(Km.b, {
++               children: (0, uD.jsx)(ID.c, {
+```
+
+#### 1193. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13366` → after: `L13366`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13366) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13366)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13366) · [Before (L13366)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13366)
+
+```diff
+-             children: (0, ym.jsx)(hm.d, {
++             children: (0, uD.jsx)(qD.e, {
+```
+
+#### 1194. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13374` → after: `L13374`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13374) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13374)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13374) · [Before (L13374)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13374)
+
+```diff
+-     var ce = Qm(42896);
++     var CS = aD(43242);
+```
+
+#### 1195. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13382` → after: `L13382`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13382) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13382)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13382) · [Before (L13382)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13382)
+
+```diff
+-         cx.d.toggleDialog(mm)
++         sE.f.toggleDialog(DD)
+```
+
+#### 1196. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13387` → after: `L13387`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13387) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13387)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13387) · [Before (L13387)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13387)
+
+```diff
+-       cx.d.closeDialog()
++       sE.f.closeDialog()
+```
+
+#### 1197. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13397-L13398` → after: `L13397-L13398`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13397) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13397-L13398)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13397-L13398) · [Before (L13397-L13398)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13397-L13398)
+
+```diff
+-           const mm = cx.d.topDialog();
+-           "inventory" === (null === mm || void 0 === mm ? void 0 : mm.menu) && null === mm.opt || cx.d.toggleDialog("inventory")
++           const DD = sE.f.topDialog();
++           "inventory" === (null === DD || void 0 === DD ? void 0 : DD.menu) && null === DD.opt || sE.f.toggleDialog("inventory")
+```
+
+#### 1198. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13408-L13413` → after: `L13408-L13413`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13408) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13408-L13413)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13408-L13413) · [Before (L13408-L13413)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13408-L13413)
+
+```diff
+-         const Qm = (0, cx.r)(),
+-           am = null !== (mm = null === Qm || void 0 === Qm ? void 0 : Qm.menu) && void 0 !== mm ? mm : null,
+-           Xm = null !== (xm = null === Qm || void 0 === Qm ? void 0 : Qm.opt) && void 0 !== xm ? xm : null,
+-           nm = (0, qm.k)("fullInventory"),
+-           gm = (0, Dm.h)();
+-         return (0, Om.useEffect)((() => gm.whenShown((() => cx.d.registerDialogGate((mm => ! function(mm, xm) {
++         const aD = (0, sE.w)(),
++           cD = null !== (DD = null === aD || void 0 === aD ? void 0 : aD.menu) && void 0 !== DD ? DD : null,
++           mD = null !== (ED = null === aD || void 0 === aD ? void 0 : aD.opt) && void 0 !== ED ? ED : null,
++           TD = (0, YD.j)("fullInventory"),
++           vD = (0, jD.l)();
++         return (0, kD.useEffect)((() => vD.whenShown((() => sE.f.registerDialogGate((DD => ! function(DD, ED) {
+```
+
+#### 1199. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13415-L13417` → after: `L13415-L13417`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13415) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13415-L13417)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13415-L13417) · [Before (L13415-L13417)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13415-L13417)
+
+```diff
+-         }(!bm.gameBridge.latest("localPlayerAlive"), mm)))))), [gm]), (0, cm.d)("appManagerUpdated|menuStack", (mm => {
+-           const xm = (0, Kx.J)(mm);
+-           null !== xm && (0, na.D)(na.f, {
++         }(!CD.gameBridge.latest("localPlayerAlive"), DD)))))), [vD]), (0, sD.e)("appManagerUpdated|menuStack", (DD => {
++           const ED = (0, IE.K)(DD);
++           null !== ED && (0, kc.v)(kc.d, {
+```
+
+#### 1200. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13421-L13422` → after: `L13421-L13422`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13421) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13421-L13422)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13421-L13422) · [Before (L13421-L13422)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13421-L13422)
+
+```diff
+-           null === am && (0, na.B)(na.f)
+-         }), [am]), (0, qm.c)("localPlayerAliveSet", (mm => {
++           null === cD && (0, kc.s)(kc.d)
++         }), [cD]), (0, YD.e)("localPlayerAliveSet", (DD => {
+```
+
+#### 1201. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13424-L13426` → after: `L13424-L13426`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13424) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13424-L13426)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13424-L13426) · [Before (L13424-L13426)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13424-L13426)
+
+```diff
+-             (0, rx.n)();
+-             const mm = cx.d.topDialog();
+-             null !== mm && dx.has(mm.menu) && cx.d.closeDialog()
++             (0, tE.m)();
++             const DD = sE.f.topDialog();
++             null !== DD && KE.has(DD.menu) && sE.f.closeDialog()
+```
+
+#### 1202. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13455` → after: `L13455`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13455) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13455)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13455) · [Before (L13455)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13455)
+
+```diff
+-             variation: "inventory" === am ? Xm : null
++             variation: "inventory" === cD ? mD : null
+```
+
+#### 1203. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13459` → after: `L13459`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13459) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13459)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13459) · [Before (L13459)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13459)
+
+```diff
+-             option: "inviteLink" === am ? Xm : null
++             option: "inviteLink" === cD ? mD : null
+```
+
+#### 1204. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13488` → after: `L13488`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13488) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13488)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13488) · [Before (L13488)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13488)
+
+```diff
+-     var Ve = Qm(7202),
++     var WS = aD(7280),
+```
+
+#### 1205. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13490` → after: `L13490`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13490) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13490)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13490) · [Before (L13490)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13490)
+
+```diff
+-     var ue = Qm(6446);
++     var MS = aD(6455);
+```
+
+#### 1206. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13499` → after: `L13499`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13499) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13499)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13499) · [Before (L13499)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13499)
+
+```diff
+-             xm = "function" === typeof am ? am : void 0
++             ED = "function" === typeof cD ? cD : void 0
+```
+
+#### 1207. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13534` → after: `L13534`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13534) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13534)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13534) · [Before (L13534)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13534)
+
+```diff
+-         mm.width = cm.width, mm.height = cm.height, Om.fillStyle = nm, Om.textAlign = "center", Om.textBaseline = "middle", Om.font = `${gm} ${cm.fontSizePx}px ${Ym}`, am && (Om.strokeStyle = "black", Om.lineWidth = cm.fontSizePx / 6, Om.lineJoin = "round")
++         DD.width = sD.width, DD.height = sD.height, kD.fillStyle = TD, kD.textAlign = "center", kD.textBaseline = "middle", kD.font = `${vD} ${sD.fontSizePx}px ${nD}`, cD && (kD.strokeStyle = "black", kD.lineWidth = sD.fontSizePx / 6, kD.lineJoin = "round")
+```
+
+#### 1208. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13543` → after: `L13543`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13543) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13543)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13543) · [Before (L13543)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13543)
+
+```diff
+-               nm = null !== Om && void 0 !== Om ? Om : Xm.contentRect.height * (window.devicePixelRatio || 1);
++               TD = null !== kD && void 0 !== kD ? kD : mD.contentRect.height * (window.devicePixelRatio || 1);
+```
+
+#### 1209. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13598` → after: `L13598`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13598) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13598)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13598) · [Before (L13598)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13598)
+
+```diff
+-       const Km = (0, Dm.h)();
++       const ID = (0, jD.l)();
+```
+
+#### 1210. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13604` → after: `L13604`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13604) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13604)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13604) · [Before (L13604)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13604)
+
+```diff
+-         const Xm = (0, yg.lb)((() => {
++         const mD = (0, Iv.pb)((() => {
+```
+
+#### 1211. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13612-L13613` → after: `L13612-L13613`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13612) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13612-L13613)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13612-L13613) · [Before (L13612-L13613)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13612-L13613)
+
+```diff
+-           const ym = null !== (Om = Am.f.getItem("decreaseLoadDistPromptDeniedCount")) && void 0 !== Om ? Om : 0,
+-             [em, Vm] = hX.d.get("minChunkAddDist");
++           const uD = null !== (kD = wD.h.getItem("decreaseLoadDistPromptDeniedCount")) && void 0 !== kD ? kD : 0,
++             [yD, FD] = Bm.e.get("minChunkAddDist");
+```
+
+#### 1212. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13615` → after: `L13615`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13615) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13615)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13615) · [Before (L13615)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13615)
+
+```diff
+-               const Qm = bm.gameBridge.lookup("ZJ", null);
++               const aD = CD.gameBridge.lookup("dW", null);
+```
+
+#### 1213. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13617-L13618` → after: `L13617-L13618`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13617) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13617-L13618)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13617-L13618) · [Before (L13617-L13618)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13617-L13618)
+
+```diff
+-             }(em, Vm) && (null !== (nm = Am.f.getItem("lastDecreaseLoadDistPromptTime")) && void 0 !== nm ? nm : 0) + 432e5 < Date.now() && ym < 3) {
+-             Am.f.setItem("lastDecreaseLoadDistPromptTime", Date.now());
++             }(yD, FD) && (null !== (TD = wD.h.getItem("lastDecreaseLoadDistPromptTime")) && void 0 !== TD ? TD : 0) + 432e5 < Date.now() && uD < 3) {
++             wD.h.setItem("lastDecreaseLoadDistPromptTime", Date.now());
+```
+
+#### 1214. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13628` → after: `L13628`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13628) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13628)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13628) · [Before (L13628)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13628)
+
+```diff
+-               }), Am.f.setItem("chunkHorizAddDist", em), Am.f.setItem("chunkVertAddDist", Vm), Fm.k.LK("updatedChunkLoadDist"), Am.f.setItem("decreaseLoadDistPromptDeniedCount", 0)) : Am.f.setItem("decreaseLoadDistPromptDeniedCount", ym + 1))
++               }), wD.h.setItem("chunkHorizAddDist", yD), wD.h.setItem("chunkVertAddDist", FD), SD.l.Ou("updatedChunkLoadDist"), wD.h.setItem("decreaseLoadDistPromptDeniedCount", 0)) : wD.h.setItem("decreaseLoadDistPromptDeniedCount", uD + 1))
+```
+
+#### 1215. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13640` → after: `L13640`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13640) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13640)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13640) · [Before (L13640)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13640)
+
+```diff
+-           nm && !cm && De.c.setFps(Qm, Om), xm = 0, Om = performance.now()
++           TD && !sD && wS.e.setFps(aD, kD), ED = 0, kD = performance.now()
+```
+
+#### 1216. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13642` → after: `L13642`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13642) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13642)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13642) · [Before (L13642)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13642)
+
+```diff
+-         let ym = setInterval(Km, ue.e);
++         let uD = setInterval(ID, MS.c);
+```
+
+#### 1217. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13645` → after: `L13645`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13645) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13645)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13645) · [Before (L13645)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13645)
+
+```diff
+-           xm = 0, Om = performance.now(), clearInterval(ym), ym = setInterval(Km, ue.e)
++           ED = 0, kD = performance.now(), clearInterval(uD), uD = setInterval(ID, MS.c)
+```
+
+#### 1218. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13653` → after: `L13653`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13653) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13653)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13653) · [Before (L13653)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13653)
+
+```diff
+-         const Dm = (0, Fm.n)(fX.E, (mm => {
++         const jD = (0, SD.m)(qm.D, (DD => {
+```
+
+#### 1219. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13763` → after: `L13763`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13763) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13763)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13763) · [Before (L13763)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13763)
+
+```diff
+-             hm = (0, yx.P)(mm[0], mm[1], mm[2])
++             qD = (0, uE.V)(DD[0], DD[1], DD[2])
+```
+
+#### 1220. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13765-L13767` → after: `L13765-L13767`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13765) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13765-L13767)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13765-L13767) · [Before (L13765-L13767)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13765-L13767)
+
+```diff
+-           const Um = null !== (Om = null === (nm = hm) || void 0 === nm ? void 0 : nm[0]) && void 0 !== Om ? Om : 0,
+-             Nm = null !== (Ym = null === (Jm = hm) || void 0 === Jm ? void 0 : Jm[1]) && void 0 !== Ym ? Ym : 0,
+-             wm = null !== (km = null === (om = hm) || void 0 === om ? void 0 : om[2]) && void 0 !== km ? km : 0;
++           const BD = null !== (kD = null === (TD = qD) || void 0 === TD ? void 0 : TD[0]) && void 0 !== kD ? kD : 0,
++             JD = null !== (nD = null === (WD = qD) || void 0 === WD ? void 0 : WD[1]) && void 0 !== nD ? nD : 0,
++             RD = null !== (AD = null === (PD = qD) || void 0 === PD ? void 0 : PD[2]) && void 0 !== AD ? AD : 0;
+```
+
+#### 1221. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13771` → after: `L13771`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13771) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13771)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13771) · [Before (L13771)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13771)
+
+```diff
+-           hm && Im.unshift(`${Um} ${Nm} ${wm}`), Km.clearRect(0, 0, mm.width, mm.height);
++           qD && XD.unshift(`${BD} ${JD} ${RD}`), ID.clearRect(0, 0, DD.width, DD.height);
+```
+
+#### 1222. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13781` → after: `L13781`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13781) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13781)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13781) · [Before (L13781)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13781)
+
+```diff
+-         const om = (0, yg.qb)(km);
++         const PD = (0, Iv.ub)(AD);
+```
+
+#### 1223. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13806` → after: `L13806`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13806) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13806)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13806) · [Before (L13806)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13806)
+
+```diff
+-           columns: xm ? Ae : Je,
++           columns: ED ? GS : NS,
+```
+
+#### 1224. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13816` → after: `L13816`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13816) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13816)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13816) · [Before (L13816)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13816)
+
+```diff
+-             xm = Vc.g.vy;
++             ED = WI.f.Sy;
+```
+
+#### 1225. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13825` → after: `L13825`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13825) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13825)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13825) · [Before (L13825)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13825)
+
+```diff
+-           columns: xm ? ke : Ze,
++           columns: ED ? KS : tS,
+```
+
+#### 1226. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13829-L13830` → after: `L13829-L13830`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13829) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13829-L13830)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13829-L13830) · [Before (L13829-L13830)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13829-L13830)
+
+```diff
+-     var he = Qm(2957),
+-       Ue = Qm(1940);
++     var oS = aD(3004),
++       LS = aD(2017);
+```
+
+#### 1227. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13832` → after: `L13832`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13832) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13832)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13832) · [Before (L13832)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13832)
+
+```diff
+-       const mm = (0, Jm.g)("maxAuraLevel");
++       const DD = (0, WD.h)("maxAuraLevel");
+```
+
+#### 1228. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13842` → after: `L13842`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13842) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13842)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13842) · [Before (L13842)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13842)
+
+```diff
+-       const Qm = (0, Jm.g)("auraPerLevel"),
++       const aD = (0, WD.h)("auraPerLevel"),
+```
+
+#### 1229. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13847` → after: `L13847`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13847) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13847)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13847) · [Before (L13847)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13847)
+
+```diff
+-         return null !== (mm = bm.gameBridge.latest("aura")) && void 0 !== mm ? mm : void 0
++         return null !== (DD = CD.gameBridge.latest("aura")) && void 0 !== DD ? DD : void 0
+```
+
+#### 1230. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13882` → after: `L13882`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13882) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13882)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13882) · [Before (L13882)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13882)
+
+```diff
+-       }), []), (0, qm.c)("aura", (mm => {
++       }), []), (0, YD.e)("aura", (DD => {
+```
+
+#### 1231. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13897` → after: `L13897`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13897) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13897)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13897) · [Before (L13897)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13897)
+
+```diff
+-           Qm = am ? mm : 100 - mm, em.current.style.transition = "none", em.current.style.width = am ? "0%" : "100%", em.current.offsetWidth
++           aD = cD ? DD : 100 - DD, yD.current.style.transition = "none", yD.current.style.width = cD ? "0%" : "100%", yD.current.offsetWidth
+```
+
+#### 1232. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13900` → after: `L13900`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13900) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13900)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13900) · [Before (L13900)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13900)
+
+```diff
+-         em.current.style.transition = `width ${am}ms linear`, Ym(mm), Vm.current = {
++         yD.current.style.transition = `width ${cD}ms linear`, nD(DD), FD.current = {
+```
+
+#### 1233. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13911` → after: `L13911`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13911) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13911)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13911) · [Before (L13911)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13911)
+
+```diff
+-       Zm.current = Am, (0, Om.useEffect)((() => (0, vn.o)((() => {
++       MD.current = wD, (0, kD.useEffect)((() => (0, IT.m)((() => {
+```
+
+#### 1234. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13929` → after: `L13929`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13929) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13929)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13929) · [Before (L13929)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13929)
+
+```diff
+-           children: [(0, ym.jsx)(Ue.d, {
++           children: [(0, uD.jsx)(LS.c, {
+```
+
+#### 1235. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13932` → after: `L13932`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13932) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13932)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13932) · [Before (L13932)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13932)
+
+```diff
+-               src: (0, Iv.e)("glint"),
++               src: (0, zs.d)("glint"),
+```
+
+#### 1236. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13937` → after: `L13937`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13937) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13937)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13937) · [Before (L13937)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13937)
+
+```diff
+-             src: (0, Iv.e)("glint"),
++             src: (0, zs.d)("glint"),
+```
+
+#### 1237. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13943` → after: `L13943`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13943) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13943)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13943) · [Before (L13943)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13943)
+
+```diff
+-         }), (0, ym.jsx)(TX.e, {
++         }), (0, uD.jsx)(tm.c, {
+```
+
+#### 1238. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13951` → after: `L13951`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13951) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13951)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13951) · [Before (L13951)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13951)
+
+```diff
+-               width: `${gm}%`
++               width: `${vD}%`
+```
+
+#### 1239. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13957` → after: `L13957`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13957) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13957)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13957) · [Before (L13957)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13957)
+
+```diff
+-     var Ie = Qm(6193);
++     var zS = aD(6170);
+```
+
+#### 1240. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13969` → after: `L13969`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13969) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13969)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13969) · [Before (L13969)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13969)
+
+```diff
+-       return (0, cm.d)("middleScreenBarInitiate", (mm => {
++       return (0, sD.e)("middleScreenBarInitiate", (DD => {
+```
+
+#### 1241. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13973` → after: `L13973`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13973) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13973)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13973) · [Before (L13973)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13973)
+
+```diff
+-           Om: Om,
++           mD: kD,
+```
+
+#### 1242. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13990` → after: `L13990`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13990) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13990)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13990) · [Before (L13990)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13990)
+
+```diff
+-           Om: Om,
++           mD: kD,
+```
+
+#### 1243. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L13994` → after: `L13994`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R13994) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L13994)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L13994) · [Before (L13994)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L13994)
+
+```diff
+-       })), (0, cm.d)("middleScreenBarRemove", (() => {
++       })), (0, sD.e)("middleScreenBarRemove", (() => {
+```
+
+#### 1244. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14001` → after: `L14001`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14001) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14001)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14001) · [Before (L14001)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14001)
+
+```diff
+-         return (0, yg.ib)((() => {
++         return (0, Iv.ob)((() => {
+```
+
+#### 1245. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14006` → after: `L14006`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14006) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14006)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14006) · [Before (L14006)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14006)
+
+```diff
+-           null !== (Qm = am.timed) && void 0 !== Qm && Qm.Om && "finished" === am.timed.animation.playState && Ee(am), null === (gm = am.endedAnimation) || void 0 === gm || gm.cancel(), am.endedAnimation = null;
++           null !== (aD = cD.timed) && void 0 !== aD && aD.mD && "finished" === cD.timed.animation.playState && fS(cD), null === (vD = cD.endedAnimation) || void 0 === vD || vD.cancel(), cD.endedAnimation = null;
+```
+
+#### 1246. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14010` → after: `L14010`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14010) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14010)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14010) · [Before (L14010)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14010)
+
+```diff
+-             em = mm > 0 ? 1 : 0, mm !== nm && (nm = mm, ym.style.transform = `scaleX(${mm})`)
++             yD = DD > 0 ? 1 : 0, DD !== TD && (TD = DD, uD.style.transform = `scaleX(${DD})`)
+```
+
+#### 1247. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14012-L14013` → after: `L14012-L14013`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14012) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14012-L14013)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14012-L14013) · [Before (L14012-L14013)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14012-L14013)
+
+```diff
+-           const Fm = null !== (Ym = null === (cm = am.timed) || void 0 === cm ? void 0 : cm.horizBarRemOffset) && void 0 !== Ym ? Ym : 0;
+-           Fm === Xm && em === Om || (Xm = Fm, Om = em, Km.style.transform = `translateX(calc(-50% + ${Fm}rem)) scaleX(${em})`)
++           const SD = null !== (nD = null === (sD = cD.timed) || void 0 === sD ? void 0 : sD.horizBarRemOffset) && void 0 !== nD ? nD : 0;
++           SD === mD && yD === kD || (mD = SD, kD = yD, ID.style.transform = `translateX(calc(-50% + ${SD}rem)) scaleX(${yD})`)
+```
+
+#### 1248. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14024-L14025` → after: `L14024-L14025`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14024) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14024-L14025)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14024-L14025) · [Before (L14024-L14025)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14024-L14025)
+
+```diff
+-     var pe = Qm(7988),
+-       le = Qm(6390);
++     var hS = aD(8002),
++       YS = aD(6377);
+```
+
+#### 1249. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14030` → after: `L14030`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14030) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14030)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14030) · [Before (L14030)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14030)
+
+```diff
+-       } = (0, Zm.A)(), xm = (0, cm.h)("serverUpdating", null), Qm = (0, le.b)(250, null !== xm);
++       } = (0, MD.H)(), ED = (0, sD.i)("serverUpdating", null), aD = (0, YS.b)(250, null !== ED);
+```
+
+#### 1250. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14036` → after: `L14036`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14036) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14036)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14036) · [Before (L14036)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14036)
+
+```diff
+-             countdown: (0, pe.l)(xm - Qm)
++             countdown: (0, hS.q)(ED - aD)
+```
+
+#### 1251. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14043-L14045` → after: `L14043-L14045`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14043) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14043-L14045)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14043-L14045) · [Before (L14043-L14045)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14043-L14045)
+
+```diff
+-     var ie = Qm(43033),
+-       We = Qm(2683),
+-       je = Qm(2659);
++     var pS = aD(43398),
++       gS = aD(2759),
++       ZS = aD(2734);
+```
+
+#### 1252. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14051` → after: `L14051`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14051) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14051)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14051) · [Before (L14051)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14051)
+
+```diff
+-         const xm = (0, Jm.g)("crosshairText"),
++         const ED = (0, WD.h)("crosshairText"),
+```
+
+#### 1253. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14056` → after: `L14056`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14056) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14056)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14056) · [Before (L14056)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14056)
+
+```diff
+-           } = (0, qm.k)("crosshairTarget"),
++           } = (0, YD.j)("crosshairTarget"),
+```
+
+#### 1254. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14059-L14061` → after: `L14059-L14061`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14059) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14059-L14061)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14059-L14061) · [Before (L14059-L14061)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14059-L14061)
+
+```diff
+-           } = (0, tm.s)(["isTouchScreen"]),
+-           gm = (0, Cm.x)(),
+-           Ym = (0, We.d)("alt-fire");
++           } = (0, bD.n)(["isTouchScreen"]),
++           vD = (0, gD.v)(),
++           nD = (0, gS.c)("alt-fire");
+```
+
+#### 1255. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14066-L14067` → after: `L14066-L14067`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14066) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14066-L14067)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14066-L14067) · [Before (L14066-L14067)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14066-L14067)
+
+```diff
+-         (0, cm.d)("customBindingsChanged", Fm);
+-         const Vm = null !== Qm && (gm && null !== Ym || !nm && null !== (0, Nv.m)("alt-fire"));
++         (0, sD.e)("customBindingsChanged", SD);
++         const FD = null !== aD && (vD && null !== nD || !TD && null !== (0, Ls.s)("alt-fire"));
+```
+
+#### 1256. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14069` → after: `L14069`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14069) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14069)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14069) · [Before (L14069)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14069)
+
+```diff
+-         null !== am ? Dm = am : null !== xm && "" !== xm ? Dm = xm : null !== Xm && (Dm = [{
++         null !== cD ? jD = cD : null !== ED && "" !== ED ? jD = ED : null !== mD && (jD = [{
+```
+
+#### 1257. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14081` → after: `L14081`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14081) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14081)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14081) · [Before (L14081)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14081)
+
+```diff
+-           Pm = JSON.stringify(Vm ? null !== (mm = Qm.label) && void 0 !== mm ? mm : qe : Dm);
++           eD = JSON.stringify(FD ? null !== (DD = aD.label) && void 0 !== DD ? DD : OS : jD);
+```
+
+#### 1258. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14083` → after: `L14083`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14083) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14083)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14083) · [Before (L14083)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14083)
+
+```diff
+-         return (0, cX.i)(Vm || !!Dm, um, Pm), Vm ? (0, ym.jsxs)("div", {
++         return (0, Im.h)(FD || !!jD, VD, eD), FD ? (0, uD.jsxs)("div", {
+```
+
+#### 1259. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14086` → after: `L14086`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14086) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14086)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14086) · [Before (L14086)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14086)
+
+```diff
+-           children: [(0, ym.jsx)(je.d, {
++           children: [(0, uD.jsx)(ZS.e, {
+```
+
+#### 1260. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14088-L14089` → after: `L14088-L14089`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14088) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14088-L14089)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14088-L14089) · [Before (L14088-L14089)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14088-L14089)
+
+```diff
+-           }), (0, ym.jsx)(Km.b, {
+-             text: null !== (Am = Qm.label) && void 0 !== Am ? Am : qe
++           }), (0, uD.jsx)(ID.c, {
++             text: null !== (wD = aD.label) && void 0 !== wD ? wD : OS
+```
+
+#### 1261. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14094` → after: `L14094`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14094) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14094)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14094) · [Before (L14094)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14094)
+
+```diff
+-           children: (0, ym.jsx)(Km.b, {
++           children: (0, uD.jsx)(ID.c, {
+```
+
+#### 1262. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14099` → after: `L14099`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14099) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14099)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14099) · [Before (L14099)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14099)
+
+```diff
+-     var Le = Qm(6199);
++     var DC = aD(6175);
+```
+
+#### 1263. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14104` → after: `L14104`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14104) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14104)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14104) · [Before (L14104)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14104)
+
+```diff
+-       } = (0, qm.k)("crosshairTarget"), {
++       } = (0, YD.j)("crosshairTarget"), {
+```
+
+#### 1264. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14106` → after: `L14106`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14106) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14106)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14106) · [Before (L14106)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14106)
+
+```diff
+-       } = (0, tm.s)(["menuStack"]), am = (0, cm.h)("aimingOverlay", "none"), Xm = (0, sx.j)(), Om = (0, Le.b)();
++       } = (0, bD.n)(["menuStack"]), cD = (0, sD.i)("aimingOverlay", "none"), mD = (0, HE.q)(), kD = (0, DC.b)();
+```
+
+#### 1265. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14108` → after: `L14108`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14108) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14108)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14108) · [Before (L14108)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14108)
+
+```diff
+-         label: null !== (mm = xm.label) && void 0 !== mm ? mm : qe
++         label: null !== (DD = ED.label) && void 0 !== DD ? DD : OS
+```
+
+#### 1266. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14116-L14118` → after: `L14116-L14118`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14116) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14116-L14118)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14116-L14118) · [Before (L14116-L14118)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14116-L14118)
+
+```diff
+-       const Qm = (0, ka.w)(MQ.b.Interact, !1);
+-       return (0, Om.useEffect)((() => (Fm.k.LK(bx.x), () => {
+-         Fm.k.LK(bx.x)
++       const aD = (0, Ac.o)(za.b.Interact, !1);
++       return (0, kD.useEffect)((() => (SD.l.Ou(CE.s), () => {
++         SD.l.Ou(CE.s)
+```
+
+#### 1267. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14126` → after: `L14126`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14126) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14126)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14126) · [Before (L14126)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14126)
+
+```diff
+-             children: (0, ym.jsx)(Nm.d, {
++             children: (0, uD.jsx)(JD.e, {
+```
+
+#### 1268. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14129` → after: `L14129`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14129) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14129)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14129) · [Before (L14129)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14129)
+
+```diff
+-           }), (0, ym.jsx)(Km.b, {
++           }), (0, uD.jsx)(ID.c, {
+```
+
+#### 1269. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14135-L14138` → after: `L14135-L14138`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14135) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14135-L14138)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14135-L14138) · [Before (L14135-L14138)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14135-L14138)
+
+```diff
+-     var He = Qm(39617),
+-       mF = Qm(2411),
+-       xF = Qm(39627),
+-       QF = Qm(1929);
++     var cC = aD(39934),
++       mC = aD(2487),
++       kC = aD(39943),
++       TC = aD(2007);
+```
+
+#### 1270. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14152` → after: `L14152`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14152) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14152)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14152) · [Before (L14152)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14152)
+
+```diff
+-       } = (0, tm.s)(["screenshotMode", "isTouchScreen", "menuStack"]), am = Qm.length > 0, Xm = (0, qm.k)("localPlayerAlive");
++       } = (0, bD.n)(["screenshotMode", "isTouchScreen", "menuStack"]), cD = aD.length > 0, mD = (0, YD.j)("localPlayerAlive");
+```
+
+#### 1271. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14154-L14157` → after: `L14154-L14157`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14154) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14154-L14157)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14154-L14157) · [Before (L14154-L14157)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14154-L14157)
+
+```diff
+-         !mm || !am && xm && Xm || (0, He.h)()
+-       }), [mm, am, xm, Xm]), (0, Om.useEffect)((() => He.h), []), (0, Om.useEffect)((() => {
+-         if (mm) return document.documentElement.classList.add(aF), (0, iQ.e)(pQ.t.ScreenshotMode, pQ.t.ScreenshotMode, "screenshotMode"), () => {
+-           document.documentElement.classList.remove(aF), (0, iQ.e)(pQ.t.ScreenshotMode, 0, "screenshotMode")
++         !DD || !cD && ED && mD || (0, cC.i)()
++       }), [DD, cD, ED, mD]), (0, kD.useEffect)((() => cC.i), []), (0, kD.useEffect)((() => {
++         if (DD) return document.documentElement.classList.add(vC), (0, fa.l)(xa.x.ScreenshotMode, xa.x.ScreenshotMode, "screenshotMode"), () => {
++           document.documentElement.classList.remove(vC), (0, fa.l)(xa.x.ScreenshotMode, 0, "screenshotMode")
+```
+
+#### 1272. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14159` → after: `L14159`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14159) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14159)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14159) · [Before (L14159)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14159)
+
+```diff
+-       }), [mm]), mm ? (0, Vy.createPortal)((0, ym.jsx)(YF, {}), (0, QF.g)()) : null
++       }), [DD]), DD ? (0, Wy.createPortal)((0, uD.jsx)(yC, {}), (0, TC.d)()) : null
+```
+
+#### 1273. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14165` → after: `L14165`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14165) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14165)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14165) · [Before (L14165)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14165)
+
+```diff
+-       } = (0, Zm.A)(), [xm, Qm] = (0, Om.useState)(!1), [am, Xm] = (0, Om.useState)(0), [nm, gm] = (0, Om.useState)(null), Ym = function() {
++       } = (0, MD.H)(), [ED, aD] = (0, kD.useState)(!1), [cD, mD] = (0, kD.useState)(0), [TD, vD] = (0, kD.useState)(null), nD = function() {
+```
+
+#### 1274. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14204` → after: `L14204`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14204) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14204)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14204) · [Before (L14204)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14204)
+
+```diff
+-         }, am), (0, ym.jsx)(TX.e, {
++         }, cD), (0, uD.jsx)(tm.c, {
+```
+
+#### 1275. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14210-L14211` → after: `L14210-L14211`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14210) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14210-L14211)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14210-L14211) · [Before (L14210-L14211)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14210-L14211)
+
+```diff
+-           onClick: He.h,
+-           children: (0, ym.jsx)(Nm.d, {
++           onClick: cC.i,
++           children: (0, uD.jsx)(JD.e, {
+```
+
+#### 1276. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14224-L14225` → after: `L14224-L14225`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14224) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14224-L14225)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14224-L14225) · [Before (L14224-L14225)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14224-L14225)
+
+```diff
+-                   const mm = await (0, He.j)();
+-                   Xm((mm => mm + 1)), Fm(await (0, xF.g)(mm), mm)
++                   const DD = await (0, cC.l)();
++                   mD((DD => DD + 1)), SD(await (0, kC.f)(DD), DD)
+```
+
+#### 1277. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14234` → after: `L14234`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14234) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14234)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14234) · [Before (L14234)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14234)
+
+```diff
+-           children: (0, ym.jsx)(Nm.d, {
++           children: (0, uD.jsx)(JD.e, {
+```
+
+#### 1278. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14237` → after: `L14237`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14237) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14237)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14237) · [Before (L14237)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14237)
+
+```diff
+-         }), null !== nm ? (0, ym.jsx)(TX.e, {
++         }), null !== TD ? (0, uD.jsx)(tm.c, {
+```
+
+#### 1279. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14243` → after: `L14243`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14243) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14243)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14243) · [Before (L14243)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14243)
+
+```diff
+-         }) : Ym.length > 0 && (0, ym.jsxs)(TX.e, {
++         }) : nD.length > 0 && (0, uD.jsxs)(tm.c, {
+```
+
+#### 1280. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14255` → after: `L14255`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14255) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14255)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14255) · [Before (L14255)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14255)
+
+```diff
+-               console.warn("Screenshot mode: downloading a photo the share sheet didn't take", xm), (0, mF.e)(mm, mm.name), Fm("saved", mm)
++               console.warn("Screenshot mode: downloading a photo the share sheet didn't take", ED), (0, mC.d)(DD, DD.name), SD("saved", DD)
+```
+
+#### 1281. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14257` → after: `L14257`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14257) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14257)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14257) · [Before (L14257)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14257)
+
+```diff
+-             (0, xF.h)(mm).then((Qm => {
++             (0, kC.g)(DD).then((aD => {
+```
+
+#### 1282. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14263` → after: `L14263`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14263) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14263)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14263) · [Before (L14263)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14263)
+
+```diff
+-           children: [(0, ym.jsx)(Nm.d, {
++           children: [(0, uD.jsx)(JD.e, {
+```
+
+#### 1283. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14265` → after: `L14265`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14265) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14265)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14265) · [Before (L14265)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14265)
+
+```diff
+-           }), mm("screenshotMode:savePhoto"), Ym.length > 1 && ` (${Ym.length})`]
++           }), DD("screenshotMode:savePhoto"), nD.length > 1 && ` (${nD.length})`]
+```
+
+#### 1284. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14269-L14270` → after: `L14269-L14270`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14269) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14269-L14270)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14269-L14270) · [Before (L14269-L14270)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14269-L14270)
+
+```diff
+-     var vF = Qm(8498),
+-       cF = Qm(8570);
++     var SC = aD(8541),
++       CC = aD(8624);
+```
+
+#### 1285. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14282` → after: `L14282`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14282) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14282)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14282) · [Before (L14282)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14282)
+
+```diff
+-           children: null !== Xm && void 0 !== Xm ? Xm : (0, ym.jsx)(Km.b, {
++           children: null !== mD && void 0 !== mD ? mD : (0, uD.jsx)(ID.c, {
+```
+
+#### 1286. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14288` → after: `L14288`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14288) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14288)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14288) · [Before (L14288)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14288)
+
+```diff
+-         const mm = (0, Jm.n)("middleTextTop"),
++         const DD = (0, WD.m)("middleTextTop"),
+```
+
+#### 1287. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14290` → after: `L14290`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14290) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14290)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14290) · [Before (L14290)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14290)
+
+```diff
+-           am = (0, vO.J)(xm);
++           cD = (0, sk.P)(ED);
+```
+
+#### 1288. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14302-L14303` → after: `L14302-L14303`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14302) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14302-L14303)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14302-L14303) · [Before (L14302-L14303)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14302-L14303)
+
+```diff
+-     var eF = Qm(127),
+-       FF = Qm(7747);
++     var VC = aD(144),
++       eC = aD(7782);
+```
+
+#### 1289. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14307` → after: `L14307`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14307) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14307)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14307) · [Before (L14307)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14307)
+
+```diff
+-       } = (0, Zm.A)(), [xm, Qm] = (0, Om.useState)(!1), am = (0, Om.useRef)(!1), Xm = function(mm) {
++       } = (0, MD.H)(), [ED, aD] = (0, kD.useState)(!1), cD = (0, kD.useRef)(!1), mD = function(DD) {
+```
+
+#### 1290. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14312-L14313` → after: `L14312-L14313`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14312) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14312-L14313)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14312-L14313) · [Before (L14312-L14313)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14312-L14313)
+
+```diff
+-         if ((0, eF.g)(xm)) return "customGame";
+-         if ((0, vv.q)(Qm)) return "lobby";
++         if ((0, VC.k)(ED)) return "customGame";
++         if ((0, Is.u)(aD)) return "lobby";
+```
+
+#### 1291. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14315` → after: `L14315`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14315) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14315)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14315) · [Before (L14315)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14315)
+
+```diff
+-       }((0, qm.k)("connectedGame"));
++       }((0, YD.j)("connectedGame"));
+```
+
+#### 1292. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14317-L14318` → after: `L14317-L14318`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14317) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14317-L14318)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14317-L14318) · [Before (L14317-L14318)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14317-L14318)
+
+```diff
+-       const nm = FF.e[Xm];
+-       return (0, ym.jsx)(jY.g, {
++       const TD = eC.c[mD];
++       return (0, uD.jsx)(Un.d, {
+```
+
+#### 1293. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14323` → after: `L14323`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14323) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14323)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14323) · [Before (L14323)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14323)
+
+```diff
+-           children: (0, ym.jsx)(dX.Y, {
++           children: (0, uD.jsx)(Hm.W, {
+```
+
+#### 1294. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14329` → after: `L14329`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14329) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14329)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14329) · [Before (L14329)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14329)
+
+```diff
+-                   details: mm.dg
++                   details: DD.Vv
+```
+
+#### 1295. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14339` → after: `L14339`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14339) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14339)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14339) · [Before (L14339)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14339)
+
+```diff
+-     var VF = Qm(39822);
++     var WC = aD(40144);
+```
+
+#### 1296. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14346` → after: `L14346`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14346) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14346)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14346) · [Before (L14346)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14346)
+
+```diff
+-       } = (0, Zm.A)(), {
++       } = (0, MD.H)(), {
+```
+
+#### 1297. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14352` → after: `L14352`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14352) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14352)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14352) · [Before (L14352)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14352)
+
+```diff
+-       } = (0, qm.k)("connectedGame"), Ym = (0, VF.b)(), [cm, Km] = (0, Om.useState)(null);
++       } = (0, YD.j)("connectedGame"), nD = (0, WC.c)(), [sD, ID] = (0, kD.useState)(null);
+```
+
+#### 1298. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14366` → after: `L14366`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14366) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14366)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14366) · [Before (L14366)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14366)
+
+```diff
+-             cx.d.toggleFromKey(Kx.I)
++             sE.f.toggleFromKey(IE.H)
+```
+
+#### 1299. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14382` → after: `L14382`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14382) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14382)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14382) · [Before (L14382)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14382)
+
+```diff
+-         }), (0, vv.q)(nm) && (0, ym.jsx)(jY.g, {
++         }), (0, Is.u)(TD) && (0, uD.jsx)(Un.d, {
+```
+
+#### 1300. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14387` → after: `L14387`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14387) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14387)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14387) · [Before (L14387)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14387)
+
+```diff
+-             children: (0, ym.jsx)(dX.B, {
++             children: (0, uD.jsx)(Hm.A, {
+```
+
+#### 1301. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14407-L14408` → after: `L14407-L14408`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14407) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14407-L14408)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14407-L14408) · [Before (L14407-L14408)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14407-L14408)
+
+```diff
+-     var uF = Qm(5331),
+-       PF = Qm(5048);
++     var MC = aD(5254),
++       AC = aD(4952);
+```
+
+#### 1302. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14425-L14427` → after: `L14425-L14427`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14425) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14425-L14427)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14425-L14427) · [Before (L14425-L14427)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14425-L14427)
+
+```diff
+-       } = (0, tm.s)(["isTouchScreen"]);
+-       return (0, ym.jsxs)(dX._, {
+-         className: gm()("LeftMenuButton", null !== xm && bx.t[xm]),
++       } = (0, bD.n)(["isTouchScreen"]);
++       return (0, uD.jsxs)(Hm.Y, {
++         className: vD()("LeftMenuButton", null !== ED && CE.q[ED]),
+```
+
+#### 1303. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14442` → after: `L14442`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14442) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14442)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14442) · [Before (L14442)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14442)
+
+```diff
+-         }), null !== Xm && !Fm && (0, ym.jsx)(je.d, {
++         }), null !== mD && !SD && (0, uD.jsx)(ZS.e, {
+```
+
+#### 1304. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14455` → after: `L14455`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14455) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14455)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14455) · [Before (L14455)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14455)
+
+```diff
+-         } = (0, tm.s)(["isTouchScreen"]), am = (0, cx.m)(), Xm = (0, Gx.b)(), nm = (0, PF.r)(), {
++         } = (0, bD.n)(["isTouchScreen"]), cD = (0, sE.p)(), mD = (0, QE.c)(), TD = (0, AC.s)(), {
+```
+
+#### 1305. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14457` → after: `L14457`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14457) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14457)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14457) · [Before (L14457)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14457)
+
+```diff
+-         } = (0, Zm.A)(), cm = (0, ig.t)((0, ya.c)().hudElements, !0).join(), Km = !Qm || ((0, Kx.u)(am) || !(0, Kx.j)(am)) && !Xm, em = (0, Om.useRef)(!1);
++         } = (0, MD.H)(), sD = (0, zv.u)((0, uc.c)().hudElements, !0).join(), ID = !aD || ((0, IE.m)(cD) || !(0, IE.d)(cD)) && !mD, yD = (0, kD.useRef)(!1);
+```
+
+#### 1306. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14459-L14460` → after: `L14459-L14460`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14459) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14459-L14460)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14459-L14460) · [Before (L14459-L14460)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14459-L14460)
+
+```diff
+-             if (Qm && "" !== cm) return Fm.k.LK(bx.x), () => {
+-               Fm.k.LK(bx.x)
++             if (aD && "" !== sD) return SD.l.Ou(CE.s), () => {
++               SD.l.Ou(CE.s)
+```
+
+#### 1307. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14474` → after: `L14474`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14474) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14474)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14474) · [Before (L14474)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14474)
+
+```diff
+-             cx.d.toggleFromKey(Kx.I)
++             sE.f.toggleFromKey(IE.H)
+```
+
+#### 1308. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14483` → after: `L14483`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14483) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14483)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14483) · [Before (L14483)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14483)
+
+```diff
+-             em.current = (0, TQ.c)()
++             yD.current = (0, Ga.e)()
+```
+
+#### 1309. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14492` → after: `L14492`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14492) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14492)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14492) · [Before (L14492)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14492)
+
+```diff
+-             glyph: (0, ym.jsx)(Nm.d, {
++             glyph: (0, uD.jsx)(JD.e, {
+```
+
+#### 1310. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14498` → after: `L14498`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14498) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14498)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14498) · [Before (L14498)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14498)
+
+```diff
+-               em.current || (0, TQ.n)()
++               yD.current || (0, Ga.o)()
+```
+
+#### 1311. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14502` → after: `L14502`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14502) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14502)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14502) · [Before (L14502)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14502)
+
+```diff
+-             glyph: (0, ym.jsx)(Nm.d, {
++             glyph: (0, uD.jsx)(JD.e, {
+```
+
+#### 1312. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14512` → after: `L14512`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14512) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14512)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14512) · [Before (L14512)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14512)
+
+```diff
+-               cx.d.openPage(Wm.r.SOCIAL)
++               sE.f.openPage(lD.p.SOCIAL)
+```
+
+#### 1313. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14514` → after: `L14514`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14514) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14514)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14514) · [Before (L14514)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14514)
+
+```diff
+-             children: (0, ym.jsx)(uF.e, {})
++             children: (0, uD.jsx)(MC.d, {})
+```
+
+#### 1314. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14517` → after: `L14517`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14517) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14517)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14517) · [Before (L14517)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14517)
+
+```diff
+-             glyph: (0, ym.jsx)(Nm.d, {
++             glyph: (0, uD.jsx)(JD.e, {
+```
+
+#### 1315. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14526` → after: `L14526`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14526) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14526)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14526) · [Before (L14526)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14526)
+
+```diff
+-               (0, lQ.d)(pQ.q.Pov, mm.nativeEvent)
++               (0, ia.g)(xa.u.Pov, DD.nativeEvent)
+```
+
+#### 1316. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14530-L14531` → after: `L14530-L14531`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14530) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14530-L14531)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14530-L14531) · [Before (L14530-L14531)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14530-L14531)
+
+```diff
+-             glyph: (0, ym.jsx)(Nm.d, {
+-               name: PF.h.icon
++             glyph: (0, uD.jsx)(JD.e, {
++               name: AC.k.icon
+```
+
+#### 1317. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14534-L14535` → after: `L14534-L14535`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14534) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14534-L14535)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14534-L14535) · [Before (L14534-L14535)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14534-L14535)
+
+```diff
+-             noaAction: PF.h.noaAction,
+-             onClick: PF.h.open
++             noaAction: AC.k.noaAction,
++             onClick: AC.k.open
+```
+
+#### 1318. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14538` → after: `L14538`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14538) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14538)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14538) · [Before (L14538)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14538)
+
+```diff
+-             glyph: (0, ym.jsx)(Nm.d, {
++             glyph: (0, uD.jsx)(JD.e, {
+```
+
+#### 1319. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14548` → after: `L14548`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14548) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14548)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14548) · [Before (L14548)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14548)
+
+```diff
+-         const mm = (0, Jm.e)();
++         const DD = (0, WD.d)();
+```
+
+#### 1320. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14556` → after: `L14556`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14556) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14556)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14556) · [Before (L14556)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14556)
+
+```diff
+-     var ZF = Qm(39634);
++     var tC = aD(39949);
+```
+
+#### 1321. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14574` → after: `L14574`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14574) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14574)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14574) · [Before (L14574)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14574)
+
+```diff
+-       } = (0, tm.s)(["clientEscMenuOptions", "sessionReplayRecording", "isTouchScreen"]), Om = (0, Jm.j)("hideCoordinates"), {
++       } = (0, bD.n)(["clientEscMenuOptions", "sessionReplayRecording", "isTouchScreen"]), kD = (0, WD.l)("hideCoordinates"), {
+```
+
+#### 1322. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14576-L14577` → after: `L14576-L14577`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14576) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14576-L14577)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14576-L14577) · [Before (L14576-L14577)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14576-L14577)
+
+```diff
+-       } = (0, Zm.A)();
+-       return (0, ZF.f)(Qm, Xm) !== xm ? null : (0, ym.jsxs)("div", {
++       } = (0, MD.H)();
++       return (0, tC.g)(aD, mD) !== ED ? null : (0, uD.jsxs)("div", {
+```
+
+#### 1323. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14598` → after: `L14598`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14598) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14598)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14598) · [Before (L14598)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14598)
+
+```diff
+-           children: [(0, ym.jsx)(Nm.d, {
++           children: [(0, uD.jsx)(JD.e, {
+```
+
+#### 1324. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14607` → after: `L14607`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14607) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14607)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14607) · [Before (L14607)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14607)
+
+```diff
+-           children: [(0, ym.jsx)(Nm.d, {
++           children: [(0, uD.jsx)(JD.e, {
+```
+
+#### 1325. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14624` → after: `L14624`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14624) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14624)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14624) · [Before (L14624)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14624)
+
+```diff
+-       } = (0, tm.s)(["isTouchScreen"]), am = (0, Om.useRef)(null), Xm = (0, Om.useRef)(null), nm = (0, Om.useRef)(null);
++       } = (0, bD.n)(["isTouchScreen"]), cD = (0, kD.useRef)(null), mD = (0, kD.useRef)(null), TD = (0, kD.useRef)(null);
+```
+
+#### 1326. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14626-L14627` → after: `L14626-L14627`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14626) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14626-L14627)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14626-L14627) · [Before (L14626-L14627)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14626-L14627)
+
+```diff
+-         const mm = (0, vO.P)(am.current, document.documentElement, vO.e),
+-           xm = (0, vO.P)(Xm.current, nm.current, "--chat-column-height");
++         const DD = (0, sk.U)(cD.current, document.documentElement, sk.i),
++           ED = (0, sk.U)(mD.current, TD.current, "--chat-column-height");
+```
+
+#### 1327. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14633` → after: `L14633`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14633) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14633)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14633) · [Before (L14633)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14633)
+
+```diff
+-           className: vO.n,
++           className: sk.m,
+```
+
+#### 1328. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14659-L14666` → after: `L14659-L14666`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14659) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14659-L14666)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14659-L14666) · [Before (L14659-L14666)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14659-L14666)
+
+```diff
+-     var TF = Qm(13570),
+-       rF = Qm(43052),
+-       dF = Qm(10882),
+-       sF = Qm(43060),
+-       GF = Qm(39705),
+-       fF = Qm(4797),
+-       hF = Qm(4201),
+-       UF = Qm(4231),
++     var rC = aD(13687),
++       qC = aD(43423),
++       BC = aD(10917),
++       JC = aD(43428),
++       RC = aD(40028),
++       XC = aD(4700),
++       oC = aD(4174),
++       LC = aD(4208),
+```
+
+#### 1329. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14716` → after: `L14716`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14716) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14716)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14716) · [Before (L14716)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14716)
+
+```diff
+-         qy: MF,
++         Yy: UC,
+```
+
+#### 1330. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L14922` → after: `L14922`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R14922) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L14922)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L14922) · [Before (L14922)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L14922)
+
+```diff
+-         name: "zy",
++         name: "Uy",
+```
+
+#### 1331. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L15000` → after: `L15000`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R15000) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L15000)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L15000) · [Before (L15000)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L15000)
+
+```diff
+-           name: "xX",
++           name: "Yc",
+```
+
+#### 1332. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L15009` → after: `L15009`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R15009) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L15009)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L15009) · [Before (L15009)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L15009)
+
+```diff
+-           name: "XX",
++           name: "Zc",
+```
+
+#### 1333. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L15014` → after: `L15014`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R15014) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L15014)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L15014) · [Before (L15014)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L15014)
+
+```diff
+-               name: "OX",
++               name: "Oc",
+```
+
+#### 1334. `bundles/bloxd.io/chunks/js/113.js` (Changed code · before: `L15018` → after: `L15018`)
+
+- **Links**: [Diff Hunk](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787R15018) · [File Diff](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/compare/d738b3728aaaf564b4aa231c0f0afed2db300ea1...build/bloxd.io/1snwdh.321deb68#diff-475979b6c4836872a745b376c7ba5c2391e5db3cb95c64f0b9c38878f2f95787) · [After (L15018)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/build/bloxd.io/1snwdh.321deb68/bundles/bloxd.io/chunks/js/113.js#L15018) · [Before (L15018)](https://github.com/lowpowermode03-dev/Bloxd-Build-Fetcher/blob/d738b3728aaaf564b4aa231c0f0afed2db300ea1/bundles/bloxd.io/chunks/js/113.js#L15018)
+
+```diff
+-               name: "nX",
++               name: "dc",
 ```

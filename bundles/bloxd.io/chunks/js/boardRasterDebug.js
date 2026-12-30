@@ -1,25 +1,25 @@
 export const id = 8;
 export const ids = [8];
 export const modules = {
-  8415: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => gm,
-      f: () => Ym,
-      i: () => em,
-      m: () => nm,
-      n: () => Fm,
-      q: () => bm
+  8439: (DD, ED, aD) => {
+    aD.d(ED, {
+      d: () => vD,
+      g: () => nD,
+      j: () => yD,
+      m: () => TD,
+      p: () => SD,
+      r: () => CD
     });
-    var am = Qm(1747),
-      Xm = Qm(8420);
-    const Om = "skyblock_hub";
+    var cD = aD(1815),
+      mD = aD(8445);
+    const kD = "skyblock_hub";
 
-    function nm() {
-      var mm;
-      const xm = (0, am.e)();
-      return xm.gameNameWithVariation !== Om || null === xm.websocketUrl ? null : `${xm.websocketUrl} ${null!==(mm=xm.lobbyName)&&void 0!==mm?mm:""}`
+    function TD() {
+      var DD;
+      const ED = (0, cD.e)();
+      return ED.gameNameWithVariation !== kD || null === ED.websocketUrl ? null : `${ED.websocketUrl} ${null!==(DD=ED.lobbyName)&&void 0!==DD?DD:""}`
     }
-    const gm = new Map([
+    const vD = new Map([
         ["richest", "rich"],
         ["skill_level_v2_foraging", "forag"],
         ["skill_level_v2_combat", "combat"],
@@ -27,32 +27,32 @@ export const modules = {
         ["skill_level_v2_farming", "farm"],
         ["skill_level_v2_fishing", "fish"]
       ]),
-      Ym = "other",
-      cm = new Map;
-    let Km = null,
-      ym = new Map;
+      nD = "other",
+      sD = new Map;
+    let ID = null,
+      uD = new Map;
 
-    function em() {
-      cm.clear(), Km = null
+    function yD() {
+      sD.clear(), ID = null
     }
 
-    function Fm(mm, xm, Qm, am) {
-      var Om, em;
-      const Fm = nm();
-      if (null === Fm) return;
-      Fm !== Km && (cm.clear(), Km = Fm);
-      const bm = (0, Xm.l)(mm, {}),
-        Vm = "string" === typeof bm.opts ? bm.opts : null,
-        Dm = "string" === typeof bm.top ? bm.top : null,
-        um = JSON.stringify(null !== (Om = bm.around) && void 0 !== Om ? Om : null),
-        Pm = function(mm) {
-          var xm;
-          const Qm = null === (xm = (0, Xm.l)(mm, null)) || void 0 === xm ? void 0 : xm.leaderboard;
-          return "string" === typeof Qm ? Qm : ""
-        }(Vm),
-        tm = null !== (em = gm.get(Pm)) && void 0 !== em ? em : Ym;
-      let Jm = ym.get(tm);
-      void 0 === Jm && (Jm = {
+    function SD(DD, ED, aD, cD) {
+      var kD, yD;
+      const SD = TD();
+      if (null === SD) return;
+      SD !== ID && (sD.clear(), ID = SD);
+      const CD = (0, mD.m)(DD, {}),
+        FD = "string" === typeof CD.opts ? CD.opts : null,
+        jD = "string" === typeof CD.top ? CD.top : null,
+        VD = JSON.stringify(null !== (kD = CD.around) && void 0 !== kD ? kD : null),
+        eD = function(DD) {
+          var ED;
+          const aD = null === (ED = (0, mD.m)(DD, null)) || void 0 === ED ? void 0 : ED.leaderboard;
+          return "string" === typeof aD ? aD : ""
+        }(FD),
+        bD = null !== (yD = vD.get(eD)) && void 0 !== yD ? yD : nD;
+      let WD = uD.get(bD);
+      void 0 === WD && (WD = {
         rasters: 0,
         first: 0,
         same: 0,
@@ -61,258 +61,258 @@ export const modules = {
         opts: 0,
         pixels: 0,
         ms: 0
-      }, ym.set(tm, Jm)), Jm.rasters++, Jm.pixels += xm * Qm, Jm.ms += am;
-      const Am = cm.get(Pm);
-      void 0 === Am ? Jm.first++ : Am.text === mm ? Jm.same++ : Am.top !== Dm ? Jm.top++ : Am.around !== um ? Jm.around++ : Jm.opts++, cm.set(Pm, {
-        text: mm,
-        top: Dm,
-        around: um
+      }, uD.set(bD, WD)), WD.rasters++, WD.pixels += ED * aD, WD.ms += cD;
+      const wD = sD.get(eD);
+      void 0 === wD ? WD.first++ : wD.text === DD ? WD.same++ : wD.top !== jD ? WD.top++ : wD.around !== VD ? WD.around++ : WD.opts++, sD.set(eD, {
+        text: DD,
+        top: jD,
+        around: VD
       })
     }
 
-    function bm() {
-      const mm = ym;
-      return ym = new Map, mm
+    function CD() {
+      const DD = uD;
+      return uD = new Map, DD
     }
   },
-  8409: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      startBoardRasterDebug: () => Vm
+  8435: (DD, ED, aD) => {
+    aD.r(ED), aD.d(ED, {
+      startBoardRasterDebug: () => FD
     });
-    var am = Qm(8415);
-    const Xm = 6e4,
-      Om = 5,
-      nm = [...am.d.values(), am.f];
-    var gm = Qm(2338);
-    const Ym = 1e3,
-      cm = [];
-    let Km = 0,
-      ym = 0,
-      em = 0,
-      Fm = 0,
-      bm = !1;
+    var cD = aD(8439);
+    const mD = 6e4,
+      kD = 5,
+      TD = [...cD.d.values(), cD.g];
+    var vD = aD(2381);
+    const nD = 1e3,
+      sD = [];
+    let ID = 0,
+      uD = 0,
+      yD = 0,
+      SD = 0,
+      CD = !1;
 
-    function Vm() {
-      (0, gm.q)() && (0, gm.x)((() => {
-        um(), Pm()
-      })), Fm = Date.now(), document.addEventListener("visibilitychange", (() => {
-        bm ||= document.hidden
-      })), setInterval(Dm, Ym)
+    function FD() {
+      (0, vD.o)() && (0, vD.v)((() => {
+        VD(), eD()
+      })), SD = Date.now(), document.addEventListener("visibilitychange", (() => {
+        CD ||= document.hidden
+      })), setInterval(jD, nD)
     }
 
-    function Dm() {
-      const mm = Date.now(),
-        xm = Math.max(0, mm - Fm);
-      Fm = mm;
-      const Qm = bm || document.hidden;
-      if (bm = document.hidden, null === (0, am.m)()) return um(), void(0, am.i)();
-      ym += xm, Qm && (em += xm), ym >= Xm && um()
+    function jD() {
+      const DD = Date.now(),
+        ED = Math.max(0, DD - SD);
+      SD = DD;
+      const aD = CD || document.hidden;
+      if (CD = document.hidden, null === (0, cD.m)()) return VD(), void(0, cD.j)();
+      uD += ED, aD && (yD += ED), uD >= mD && VD()
     }
 
-    function um() {
-      const mm = (0, am.q)();
-      if (0 === mm.size && (0 === ym || em >= ym)) return ym = 0, void(em = 0);
-      const xm = function(mm) {
+    function VD() {
+      const DD = (0, cD.r)();
+      if (0 === DD.size && (0 === uD || yD >= uD)) return uD = 0, void(yD = 0);
+      const ED = function(DD) {
         let {
-          minute: xm,
-          hubMs: Qm,
-          hiddenMs: am,
-          counts: Xm
-        } = mm;
-        const Om = [`boards v1 min=${xm} hubS=${Math.round(Qm/1e3)} hidS=${Math.round(am/1e3)}`];
-        for (const gm of nm) {
-          const mm = Xm.get(gm);
-          if (void 0 === mm || 0 === mm.rasters) continue;
-          const xm = (mm.pixels / 1e6).toFixed(1);
-          Om.push(`${gm}=${mm.rasters}/${mm.first}/${mm.same}/${mm.top}/${mm.around}/${mm.opts}/${xm}/${Math.round(mm.ms)}`)
+          minute: ED,
+          hubMs: aD,
+          hiddenMs: cD,
+          counts: mD
+        } = DD;
+        const kD = [`boards v1 min=${ED} hubS=${Math.round(aD/1e3)} hidS=${Math.round(cD/1e3)}`];
+        for (const vD of TD) {
+          const DD = mD.get(vD);
+          if (void 0 === DD || 0 === DD.rasters) continue;
+          const ED = (DD.pixels / 1e6).toFixed(1);
+          kD.push(`${vD}=${DD.rasters}/${DD.first}/${DD.same}/${DD.top}/${DD.around}/${DD.opts}/${ED}/${Math.round(DD.ms)}`)
         }
-        return 1 === Om.length && Om.push("none"), Om.join(" ")
+        return 1 === kD.length && kD.push("none"), kD.join(" ")
       }({
-        minute: Km,
-        hubMs: ym,
-        hiddenMs: em,
-        counts: mm
+        minute: ID,
+        hubMs: uD,
+        hiddenMs: yD,
+        counts: DD
       });
-      Km++, ym = 0, em = 0, (0, gm.q)() ? (cm.push(xm), cm.length >= Om && Pm()) : (0, gm.j)("boards", xm)
+      ID++, uD = 0, yD = 0, (0, vD.o)() ? (sD.push(ED), sD.length >= kD && eD()) : (0, vD.k)("boards", ED)
     }
 
-    function Pm() {
-      for (const mm of cm.splice(0))(0, gm.j)("boards", mm)
+    function eD() {
+      for (const DD of sD.splice(0))(0, vD.k)("boards", DD)
     }
   },
-  8420: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => Vm,
-      g: () => bm,
-      k: () => em,
-      l: () => Km,
-      n: () => ym
+  8445: (DD, ED, aD) => {
+    aD.d(ED, {
+      d: () => FD,
+      e: () => CD,
+      i: () => yD,
+      m: () => ID,
+      n: () => uD
     });
-    var am = Qm(4797),
-      Xm = Qm(135);
-    const Om = 1024,
-      nm = 1536,
-      gm = 2 * am.i + 1,
-      Ym = new Intl.NumberFormat("en", {
+    var cD = aD(4700),
+      mD = aD(148);
+    const kD = 1024,
+      TD = 1536,
+      vD = 2 * cD.i + 1,
+      nD = new Intl.NumberFormat("en", {
         maximumSignificantDigits: 15
       }),
-      cm = 1.5;
+      sD = 1.5;
 
-    function Km(mm, xm, Qm) {
-      if ("string" !== typeof mm) return xm;
+    function ID(DD, ED, aD) {
+      if ("string" !== typeof DD) return ED;
       try {
-        const Qm = JSON.parse(mm);
-        return Qm && "object" === typeof Qm ? Qm : xm
-      } catch (am) {
-        return void 0 !== Qm && console.error(`Couldn't parse ${Qm}`, am), xm
+        const aD = JSON.parse(DD);
+        return aD && "object" === typeof aD ? aD : ED
+      } catch (cD) {
+        return void 0 !== aD && console.error(`Couldn't parse ${aD}`, cD), ED
       }
     }
 
-    function ym(mm) {
-      return Km(mm, null, "a leaderboard's rows")
+    function uD(DD) {
+      return ID(DD, null, "a leaderboard's rows")
     }
 
-    function em(mm, xm) {
-      var Qm, am;
-      return null !== xm && void 0 !== xm ? xm : {
-        status: null !== (Qm = mm.status) && void 0 !== Qm ? Qm : "loading",
-        entries: null !== (am = mm.entries) && void 0 !== am ? am : []
+    function yD(DD, ED) {
+      var aD, cD;
+      return null !== ED && void 0 !== ED ? ED : {
+        status: null !== (aD = DD.status) && void 0 !== aD ? aD : "loading",
+        entries: null !== (cD = DD.entries) && void 0 !== cD ? cD : []
       }
     }
 
-    function Fm(mm, xm) {
-      return "number" === typeof mm && Number.isFinite(mm) && mm > 0 ? mm : xm
+    function SD(DD, ED) {
+      return "number" === typeof DD && Number.isFinite(DD) && DD > 0 ? DD : ED
     }
 
-    function bm(mm, xm) {
-      const Qm = Fm(mm.size, 1);
-      let am = Fm(mm.width, Fm(2.5 * Qm, 2.5)),
-        Xm = Fm(mm.height, Fm(3.75 * Qm, 3.75));
-      Number.isFinite(Om * Xm / am) && Number.isFinite(nm * am / Xm) || (am = 2.5, Xm = 3.75);
-      const gm = Xm / am,
-        Ym = Math.max(1, Math.min(Om, xm / gm));
+    function CD(DD, ED) {
+      const aD = SD(DD.size, 1);
+      let cD = SD(DD.width, SD(2.5 * aD, 2.5)),
+        mD = SD(DD.height, SD(3.75 * aD, 3.75));
+      Number.isFinite(kD * mD / cD) && Number.isFinite(TD * cD / mD) || (cD = 2.5, mD = 3.75);
+      const vD = mD / cD,
+        nD = Math.max(1, Math.min(kD, ED / vD));
       return {
-        width: am,
-        height: Xm,
-        layoutWidth: Math.max(Om, nm / gm),
-        layoutHeight: Math.max(nm, Om * gm),
-        pixelWidth: Math.round(Ym),
-        pixelHeight: Math.round(Math.max(1, Math.min(xm, Ym * gm)))
+        width: cD,
+        height: mD,
+        layoutWidth: Math.max(kD, TD / vD),
+        layoutHeight: Math.max(TD, kD * vD),
+        pixelWidth: Math.round(nD),
+        pixelHeight: Math.round(Math.max(1, Math.min(ED, nD * vD)))
       }
     }
 
-    function Vm(mm, xm, Qm, nm, Km, ym) {
-      mm.setTransform(1, 0, 0, 1, 0, 0), mm.fillStyle = Xm.s.defaultNameTagBackground, mm.fillRect(0, 0, xm, Qm), mm.scale(xm / nm.layoutWidth, Qm / nm.layoutHeight), mm.translate((nm.layoutWidth - Om) / 2, 0),
-        function(mm, xm, Qm, Om) {
-          var nm, Km, ym, em;
+    function FD(DD, ED, aD, TD, ID, uD) {
+      DD.setTransform(1, 0, 0, 1, 0, 0), DD.fillStyle = mD.w.defaultNameTagBackground, DD.fillRect(0, 0, ED, aD), DD.scale(ED / TD.layoutWidth, aD / TD.layoutHeight), DD.translate((TD.layoutWidth - kD) / 2, 0),
+        function(DD, ED, aD, kD) {
+          var TD, ID, uD, yD;
           const {
-            top: Fm,
-            around: bm,
-            showPlayerText: Vm,
-            localPlayerDbId: Pm
-          } = Qm, {
-            whiteUiText: tm,
-            grayUiText: Jm,
-            yellowUiText: Am
-          } = Xm.s;
-          mm.textBaseline = "middle";
-          const Zm = function(xm, Qm, am, Xm, Om, nm) {
-              let gm = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
-              mm.font = `bold ${Xm}px 'Jetbrains Mono', monospace`, mm.fillStyle = Om, mm.textAlign = gm;
-              let Ym = xm.replace(/[\r\n\t]/g, " ");
-              if (mm.measureText(Ym).width > nm) {
-                for (; Ym.length > 0 && mm.measureText(`${Ym}\u2026`).width > nm;) Ym = Ym.slice(0, -1);
-                Ym += "\u2026"
+            top: SD,
+            around: CD,
+            showPlayerText: FD,
+            localPlayerDbId: eD
+          } = aD, {
+            whiteUiText: bD,
+            grayUiText: WD,
+            yellowUiText: wD
+          } = mD.w;
+          DD.textBaseline = "middle";
+          const MD = function(ED, aD, cD, mD, kD, TD) {
+              let vD = arguments.length > 6 && void 0 !== arguments[6] ? arguments[6] : "left";
+              DD.font = `bold ${mD}px 'Jetbrains Mono', monospace`, DD.fillStyle = kD, DD.textAlign = vD;
+              let nD = ED.replace(/[\r\n\t]/g, " ");
+              if (DD.measureText(nD).width > TD) {
+                for (; nD.length > 0 && DD.measureText(`${nD}\u2026`).width > TD;) nD = nD.slice(0, -1);
+                nD += "\u2026"
               }
-              mm.fillText(Ym, Qm, am)
+              DD.fillText(nD, aD, cD)
             },
-            km = xm => {
-              mm.fillStyle = tm, mm.globalAlpha = .15, mm.fillRect(24, xm, 976, 2), mm.globalAlpha = 1
+            AD = ED => {
+              DD.fillStyle = bD, DD.globalAlpha = .15, DD.fillRect(24, ED, 976, 2), DD.globalAlpha = 1
             },
-            om = null === Pm ? null : (0, Xm.Rb)(Pm),
-            Sm = mm => null !== om && mm.playerHash === om,
-            Tm = Dm(Fm.entries, am.j),
-            rm = "ready" === Fm.status && Tm.length > 0,
-            dm = null === bm ? [] : Dm(bm.entries, gm),
-            sm = Tm.some(Sm),
-            Gm = null === bm ? null : function(mm) {
-              const xm = mm;
-              if (!xm || !Number.isFinite(xm.rank) || !Number.isFinite(xm.tied) || !Number.isFinite(xm.total)) return null;
-              return xm
-            }(bm.standing),
-            fm = dm.find(Sm),
-            hm = Tm.find(Sm),
-            Um = null === Gm || void 0 === fm ? null : {
-              value: fm.value,
-              rank: Gm.rank
+            PD = null === eD ? null : (0, mD.gc)(eD),
+            ND = DD => null !== PD && DD.playerHash === PD,
+            GD = jD(SD.entries, cD.j),
+            tD = "ready" === SD.status && GD.length > 0,
+            KD = null === CD ? [] : jD(CD.entries, vD),
+            HD = GD.some(ND),
+            QD = null === CD ? null : function(DD) {
+              const ED = DD;
+              if (!ED || !Number.isFinite(ED.rank) || !Number.isFinite(ED.tied) || !Number.isFinite(ED.total)) return null;
+              return ED
+            }(CD.standing),
+            rD = KD.find(ND),
+            qD = GD.find(ND),
+            BD = null === QD || void 0 === rD ? null : {
+              value: rD.value,
+              rank: QD.rank
             },
-            Nm = um(Tm, void 0 === hm || hm.value === (null === Um || void 0 === Um ? void 0 : Um.value) ? Um : null),
-            wm = um(dm, Um),
-            Im = (mm, xm) => {
-              const Qm = mm.findIndex(Sm);
-              return Qm >= 0 ? xm[Qm] : null
+            JD = VD(GD, void 0 === qD || qD.value === (null === BD || void 0 === BD ? void 0 : BD.value) ? BD : null),
+            RD = VD(KD, BD),
+            XD = (DD, ED) => {
+              const aD = DD.findIndex(ND);
+              return aD >= 0 ? ED[aD] : null
             },
-            Em = null !== (nm = null !== (Km = null === Gm || void 0 === Gm ? void 0 : Gm.rank) && void 0 !== Km ? Km : Im(dm, wm)) && void 0 !== nm ? nm : Im(Tm, Nm);
-          mm.font = "bold 34px 'Jetbrains Mono', monospace";
-          const Bm = [...rm ? Nm : [], ...sm ? [] : wm],
-            pm = Math.min(280, Math.max(0, ...Bm.map((xm => mm.measureText(Ym.format(xm)).width)))),
-            lm = pm <= 80,
-            Mm = lm ? 80 : 32 + pm,
-            im = lm ? 148 : Mm + 28,
-            Wm = 660 - im;
-          Zm(`TOP ${am.j}  /  ALL TIME`, 24, 52, 28, Jm, 976), Zm(Vm ? String(null !== (ym = xm.title) && void 0 !== ym ? ym : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, tm, 976), Zm("RANK", 32, 174, 28, Jm, im - 40), Zm("PLAYER", im, 174, 28, Jm, Wm), Zm(Vm ? String(null !== (em = xm.scoreLabel) && void 0 !== em ? em : "Score").slice(0, 24) : "Score", 992, 174, 28, Jm, 304, "right"), km(202);
-          const jm = (Om - 232) / (am.j + cm + gm),
-            qm = 208 + am.j * jm,
-            zm = qm + cm * jm,
-            Lm = (xm, Qm, am, Xm) => {
-              const Om = Sm(xm);
-              mm.fillStyle = Om ? Am : tm, mm.globalAlpha = Om ? .15 : Xm ? .035 : 0, mm.fillRect(24, am - jm / 2 + 1, 976, jm - 2), mm.globalAlpha = 1;
-              const nm = Om ? Am : tm;
-              Zm(Ym.format(Qm), Mm, am, 34, nm, lm ? 80 : pm, lm ? "center" : "right"), Zm(Vm ? String(xm.name).slice(0, 64) : "Player", im, am, 34, nm, Wm);
-              const gm = Ym.format(xm.value);
-              Zm(mm.measureText(gm).width > 304 ? xm.value.toExponential(6) : gm, 992, am, 34, nm, 304, "right")
+            oD = null !== (TD = null !== (ID = null === QD || void 0 === QD ? void 0 : QD.rank) && void 0 !== ID ? ID : XD(KD, RD)) && void 0 !== TD ? TD : XD(GD, JD);
+          DD.font = "bold 34px 'Jetbrains Mono', monospace";
+          const LD = [...tD ? JD : [], ...HD ? [] : RD],
+            xD = Math.min(280, Math.max(0, ...LD.map((ED => DD.measureText(nD.format(ED)).width)))),
+            iD = xD <= 80,
+            zD = iD ? 80 : 32 + xD,
+            fD = iD ? 148 : zD + 28,
+            lD = 660 - fD;
+          MD(`TOP ${cD.j}  /  ALL TIME`, 24, 52, 28, WD, 976), MD(FD ? String(null !== (uD = ED.title) && void 0 !== uD ? uD : "Leaderboard").slice(0, 64) : "Leaderboard", 24, 108, 52, bD, 976), MD("RANK", 32, 174, 28, WD, fD - 40), MD("PLAYER", fD, 174, 28, WD, lD), MD(FD ? String(null !== (yD = ED.scoreLabel) && void 0 !== yD ? yD : "Score").slice(0, 24) : "Score", 992, 174, 28, WD, 304, "right"), AD(202);
+          const hD = (kD - 232) / (cD.j + sD + vD),
+            YD = 208 + cD.j * hD,
+            UD = YD + sD * hD,
+            pD = (ED, aD, cD, mD) => {
+              const kD = ND(ED);
+              DD.fillStyle = kD ? wD : bD, DD.globalAlpha = kD ? .15 : mD ? .035 : 0, DD.fillRect(24, cD - hD / 2 + 1, 976, hD - 2), DD.globalAlpha = 1;
+              const TD = kD ? wD : bD;
+              MD(nD.format(aD), zD, cD, 34, TD, iD ? 80 : xD, iD ? "center" : "right"), MD(FD ? String(ED.name).slice(0, 64) : "Player", fD, cD, 34, TD, lD);
+              const vD = nD.format(ED.value);
+              MD(DD.measureText(vD).width > 304 ? ED.value.toExponential(6) : vD, 992, cD, 34, TD, 304, "right")
             };
-          if (rm)
-            for (const [am, Xm] of Tm.entries()) Lm(Xm, Nm[am], 208 + (am + .5) * jm, am % 2 === 0);
+          if (tD)
+            for (const [cD, mD] of GD.entries()) pD(mD, JD[cD], 208 + (cD + .5) * hD, cD % 2 === 0);
           else {
-            const mm = "error" === Fm.status,
-              xm = mm ? "Couldn't load leaderboard" : "ready" === Fm.status ? "No scores yet" : "Loading leaderboard\u2026",
-              Qm = mm ? "Trying again shortly" : "ready" === Fm.status ? "Be the first on the board!" : "Fetching the top players",
-              am = (208 + qm) / 2;
-            Zm(xm, 512, am - 28, 40, mm ? Xm.s.redUiText : tm, 960, "center"), Zm(Qm, 512, am + 27, 30, Jm, 960, "center")
+            const DD = "error" === SD.status,
+              ED = DD ? "Couldn't load leaderboard" : "ready" === SD.status ? "No scores yet" : "Loading leaderboard\u2026",
+              aD = DD ? "Trying again shortly" : "ready" === SD.status ? "Be the first on the board!" : "Fetching the top players",
+              cD = (208 + YD) / 2;
+            MD(ED, 512, cD - 28, 40, DD ? mD.w.redUiText : bD, 960, "center"), MD(aD, 512, cD + 27, 30, WD, 960, "center")
           }
-          const Cm = qm + cm * jm / 2;
-          if (null === Em) km(Cm);
+          const gD = YD + sD * hD / 2;
+          if (null === oD) AD(gD);
           else {
-            const xm = null === Gm ? 0 : Gm.tied - 1,
-              Qm = `YOUR RANK #${Ym.format(Em)}${null===Gm?"":` of ${Ym.format(Gm.total)}`}`;
-            mm.font = "bold 36px 'Jetbrains Mono', monospace";
-            const am = Math.max(20, Math.min(36, Math.floor(34560 / mm.measureText(Qm).width)));
-            Zm(Qm, 512, Cm - (xm > 0 ? 15 : 0), am, Am, 960, "center"), xm > 0 && Zm(`Tied with ${Ym.format(xm)} other${1===xm?"":"s"}`, 512, Cm + 24, 24, Jm, 960, "center")
+            const ED = null === QD ? 0 : QD.tied - 1,
+              aD = `YOUR RANK #${nD.format(oD)}${null===QD?"":` of ${nD.format(QD.total)}`}`;
+            DD.font = "bold 36px 'Jetbrains Mono', monospace";
+            const cD = Math.max(20, Math.min(36, Math.floor(34560 / DD.measureText(aD).width)));
+            MD(aD, 512, gD - (ED > 0 ? 15 : 0), cD, wD, 960, "center"), ED > 0 && MD(`Tied with ${nD.format(ED)} other${1===ED?"":"s"}`, 512, gD + 24, 24, WD, 960, "center")
           }
-          if (null === bm) return;
-          const Rm = zm + gm * jm / 2;
-          if (sm) Zm(`You're in the top ${am.j}!`, 512, Rm, 40, Am, 960, "center");
-          else if (0 === dm.length) Zm("You're not on this board yet", 512, Rm, 34, Jm, 960, "center");
+          if (null === CD) return;
+          const ZD = UD + vD * hD / 2;
+          if (HD) MD(`You're in the top ${cD.j}!`, 512, ZD, 40, wD, 960, "center");
+          else if (0 === KD.length) MD("You're not on this board yet", 512, ZD, 34, WD, 960, "center");
           else
-            for (const [am, Xm] of dm.entries()) Lm(Xm, wm[am], zm + (am + .5) * jm, am % 2 === 0)
-        }(mm, Km, ym, nm.layoutHeight)
+            for (const [cD, mD] of KD.entries()) pD(mD, RD[cD], UD + (cD + .5) * hD, cD % 2 === 0)
+        }(DD, ID, uD, TD.layoutHeight)
     }
 
-    function Dm(mm, xm) {
-      return Array.isArray(mm) ? mm.slice(0, xm).filter((mm => mm && Number.isFinite(mm.rank) && Number.isFinite(mm.value))) : []
+    function jD(DD, ED) {
+      return Array.isArray(DD) ? DD.slice(0, ED).filter((DD => DD && Number.isFinite(DD.rank) && Number.isFinite(DD.value))) : []
     }
 
-    function um(mm, xm) {
-      const Qm = [];
-      let am = !1;
-      return mm.forEach(((Xm, Om) => {
-        if (null !== xm && Xm.value === xm.value) return void Qm.push(xm.rank);
-        const nm = Om > 0 && Xm.value === mm[Om - 1].value;
-        nm || (am = 0 === Om && 1 !== Xm.rank), Qm.push(nm && !am ? Qm[Om - 1] : Xm.rank)
-      })), Qm
+    function VD(DD, ED) {
+      const aD = [];
+      let cD = !1;
+      return DD.forEach(((mD, kD) => {
+        if (null !== ED && mD.value === ED.value) return void aD.push(ED.rank);
+        const TD = kD > 0 && mD.value === DD[kD - 1].value;
+        TD || (cD = 0 === kD && 1 !== mD.rank), aD.push(TD && !cD ? aD[kD - 1] : mD.rank)
+      })), aD
     }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

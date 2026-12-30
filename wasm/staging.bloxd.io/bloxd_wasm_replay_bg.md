@@ -1,17 +1,13 @@
 # WASM module: `bloxd_wasm_replay_bg`
 
-> environment **staging.bloxd.io** · build `f61kqq.249dffbe` · analyzed 2026-12-31T01:33:30+09:00
-> source: https://staging.bloxd.io/static/media/bloxd_wasm_replay_bg.de187ca9a685e6a01811.wasm
-> 362,440 bytes (353.9 KB) · sha256 `4b599687275f9463…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
+> environment **staging.bloxd.io** · build `1snwdh.321deb68` · analyzed 2026-12-31T04:02:10+09:00
+> source: https://staging.bloxd.io/static/media/bloxd_wasm_replay_bg.1c814184604976a2ec79.wasm
+> 362,440 bytes (353.9 KB) · sha256 `a2b1f67a47e2d114…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
 
 ## Changes since the previous archived build
 
-- size 362,504 → 362,440 bytes (-64)
-- data bytes 7,378 → 7,314
-- name-section module id `f6cae0e176e13880.1145` → `d422f9be7558817f.1145` (numeric version suffix unchanged — same module version, re-randomized prefix)
+- name-section module id `d422f9be7558817f.1145` → `38a5750d2c5f3907.1145` (numeric version suffix unchanged — same module version, re-randomized prefix)
 - export identifiers rotated by the obfuscator: 1/35 names kept (identifier names are randomly assigned per build; compare signatures instead)
-- new embedded strings: `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/allo`; `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core`; `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core`; `Hash table capacity overflow%`; `MeshskyBoxfogColourOverridefogChunkDistanceOverridecameraTin`; `cannot modify the panic hook from a panicking thread\`
-- removed embedded strings: `Hash table capacity overflow?`; `MeshskyBoxfogColourOverridefogChunkDistanceOverridecameraTin`; `cannot modify the panic hook from a panicking thread`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`
 
 ## Overview
 
@@ -25,7 +21,7 @@
 | Data segments / bytes | 38 / 7,314 |
 | Element segments / entries | 1 / 40 |
 | Memories / tables / globals | 1 / 1 / 3 |
-| name-section module id | `d422f9be7558817f.1145` |
+| name-section module id | `38a5750d2c5f3907.1145` |
 | Sections | 12 |
 
 ## Sections
@@ -55,11 +51,11 @@
 
 | # | module.name | kind | type |
 |---:|---|---|---|
-| 0 | `Wrzz.g5qy` | func | `() -> (f64)` |
-| 1 | `Wrzz.ZGii` | func | `(i32 i32) -> ()` |
-| 2 | `Wrzz.oivh` | func | `(i32 i32) -> ()` |
-| 3 | `Wrzz.caMP` | func | `(i32 i32) -> (i32)` |
-| 4 | `Wrzz.LpxX` | func | `() -> (i32)` |
+| 0 | `o3lP.BTnq` | func | `() -> (f64)` |
+| 1 | `o3lP.BKPE` | func | `(i32 i32) -> ()` |
+| 2 | `o3lP.nGJo` | func | `(i32 i32) -> ()` |
+| 3 | `o3lP.woai` | func | `(i32 i32) -> (i32)` |
+| 4 | `o3lP.PvFm` | func | `() -> (i32)` |
 
 ## Exports
 
@@ -67,41 +63,41 @@
 
 | name | kind | index | type |
 |---|---|---:|---|
-| `XPsX` | func | 369 | `() -> (i32)` |
-| `ZBJ0` | func | 328 | `(i32 i32) -> (i32)` |
-| `SELY` | func | 232 | `(i32 i32) -> ()` |
-| `X3LQ` | func | 167 | `(i32 i32 i32 i32) -> ()` |
-| `tL06` | func | 311 | `(i32) -> (i32)` |
-| `n8LK` | func | 259 | `(i32) -> ()` |
-| `WclF` | func | 330 | `(i32 i32 i32 i32) -> (i32)` |
-| `rbln` | func | 258 | `(i32) -> ()` |
+| `XUXu` | func | 183 | `(i32 i32 i32) -> ()` |
+| `xin5` | func | 201 | `(i32 i32) -> ()` |
 | `memory` | memory | 0 | `` |
-| `qfgz` | func | 237 | `(i32 i32 f32) -> (i32)` |
-| `WJJn` | func | 366 | `() -> (i32)` |
-| `wWD9` | func | 260 | `(i32) -> ()` |
-| `MnTd` | func | 368 | `() -> ()` |
-| `s5WQ` | func | 208 | `(i32) -> ()` |
-| `N7hq` | func | 246 | `(i32 i32) -> (i32)` |
-| `jmAh` | func | 216 | `(i32 i32 i32) -> ()` |
-| `twnJ` | func | 287 | `(i32) -> (i32)` |
-| `V1QM` | func | 333 | `(i32 i32 i32) -> (i32 i32)` |
-| `MoGL` | func | 240 | `(i32) -> (i32)` |
-| `cQ8w` | func | 243 | `(i32) -> (i32)` |
-| `X8wE` | global | 2 | `` |
-| `SU7W` | func | 368 | `() -> ()` |
-| `xKCs` | func | 256 | `(i32 i32 i32) -> ()` |
-| `uR6O` | func | 229 | `(i32 f64 f64 f64 f64 f64 f64) -> ()` |
-| `iVGy` | func | 225 | `() -> (i32)` |
-| `Kogg` | func | 255 | `(i32) -> (i32)` |
-| `ahW3` | global | 1 | `` |
-| `H3dv` | func | 186 | `(i32 f32) -> ()` |
-| `BeIb` | func | 285 | `(i32) -> (i32)` |
-| `ON4t` | func | 183 | `(i32 i32 i32) -> ()` |
-| `ybiO` | func | 207 | `(i32) -> ()` |
-| `dIgj` | func | 201 | `(i32 i32) -> ()` |
-| `c5BU` | func | 251 | `(i32 i32 i32) -> ()` |
-| `auWP` | func | 254 | `(i32 i32 i32) -> ()` |
-| `djs3` | func | 182 | `(i32 i32 i32) -> ()` |
+| `RQH6` | func | 207 | `(i32) -> ()` |
+| `cLJ3` | global | 1 | `` |
+| `i7V9` | func | 243 | `(i32) -> (i32)` |
+| `wS05` | func | 258 | `(i32) -> ()` |
+| `QoIz` | func | 328 | `(i32 i32) -> (i32)` |
+| `PEMd` | func | 255 | `(i32) -> (i32)` |
+| `CTYE` | func | 330 | `(i32 i32 i32 i32) -> (i32)` |
+| `fQro` | func | 225 | `() -> (i32)` |
+| `FBlU` | func | 256 | `(i32 i32 i32) -> ()` |
+| `NEHk` | func | 333 | `(i32 i32 i32) -> (i32 i32)` |
+| `nqGD` | func | 246 | `(i32 i32) -> (i32)` |
+| `kTbq` | func | 167 | `(i32 i32 i32 i32) -> ()` |
+| `UzKX` | func | 216 | `(i32 i32 i32) -> ()` |
+| `Bakt` | func | 259 | `(i32) -> ()` |
+| `vITV` | func | 311 | `(i32) -> (i32)` |
+| `edn0` | func | 232 | `(i32 i32) -> ()` |
+| `hlnl` | func | 240 | `(i32) -> (i32)` |
+| `LBlr` | func | 186 | `(i32 f32) -> ()` |
+| `WqGY` | func | 251 | `(i32 i32 i32) -> ()` |
+| `mQdG` | func | 369 | `() -> (i32)` |
+| `bCIn` | func | 368 | `() -> ()` |
+| `OnwL` | func | 208 | `(i32) -> ()` |
+| `MXFv` | func | 285 | `(i32) -> (i32)` |
+| `uvsA` | func | 260 | `(i32) -> ()` |
+| `xtZG` | func | 229 | `(i32 f64 f64 f64 f64 f64 f64) -> ()` |
+| `WtjR` | func | 237 | `(i32 i32 f32) -> (i32)` |
+| `Zwuj` | global | 2 | `` |
+| `Jh29` | func | 254 | `(i32 i32 i32) -> ()` |
+| `K49P` | func | 368 | `() -> ()` |
+| `e3s2` | func | 182 | `(i32 i32 i32) -> ()` |
+| `qE4F` | func | 366 | `() -> (i32)` |
+| `w4N4` | func | 287 | `(i32) -> (i32)` |
 
 > Note: export identifiers in Bloxd wasm builds are randomly re-assigned each build; use signatures and counts for comparisons.
 

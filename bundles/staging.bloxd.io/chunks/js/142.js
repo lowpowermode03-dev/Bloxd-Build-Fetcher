@@ -1,29 +1,29 @@
 export const id = 142;
 export const ids = [142];
 export const modules = {
-  55171: mm => {
-    function xm(mm) {
-      var xm = new Error("Cannot find module '" + mm + "'");
-      throw xm.code = "MODULE_NOT_FOUND", xm
+  55602: DD => {
+    function ED(DD) {
+      var ED = new Error("Cannot find module '" + DD + "'");
+      throw ED.code = "MODULE_NOT_FOUND", ED
     }
-    xm.keys = () => [], xm.resolve = xm, xm.id = 55171, mm.exports = xm
+    ED.keys = () => [], ED.resolve = ED, ED.id = 55602, DD.exports = ED
   },
-  55226: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => am,
-      e: () => Xm
+  55655: (DD, ED, aD) => {
+    aD.d(ED, {
+      d: () => cD,
+      e: () => mD
     });
-    const am = "Sends one question to the AI",
-      Xm = {
-        title: am,
+    const cD = "Sends one question to the AI",
+      mD = {
+        title: cD,
         "data-asks-ai": !0
       }
   },
-  55142: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => am
+  55582: (DD, ED, aD) => {
+    aD.d(ED, {
+      d: () => cD
     });
-    const am = String.raw`
+    const cD = String.raw`
 	/** The ID of the player running the code.
 	 *
 	 * Lobby code usually has nobody running it, so this is null.
@@ -4453,106 +4453,106 @@ type OtherEntitySettings = {
 		nameColour: "default" | "yellow" | "lime" | "green" | "aqua" | "cyan" | "blue" | "purple" | "pink" | "red" | "orange"
 	}`
   },
-  8612: (mm, xm, Qm) => {
-    function am(mm) {
+  8662: (DD, ED, aD) => {
+    function cD(DD) {
       return {
-        notAfter: mm
+        notAfter: DD
       }
     }
-    Qm.d(xm, {
-      b: () => Ym,
-      e: () => cm,
-      g: () => gm,
-      k: () => am,
-      n: () => Xm,
-      r: () => Om,
-      t: () => nm,
-      v: () => Km,
-      x: () => ym
+    aD.d(ED, {
+      c: () => nD,
+      g: () => sD,
+      i: () => vD,
+      j: () => cD,
+      l: () => mD,
+      p: () => kD,
+      t: () => TD,
+      v: () => ID,
+      z: () => uD
     });
-    const Xm = am("\\w$."),
-      Om = am("\\w.,");
+    const mD = cD("\\w$."),
+      kD = cD("\\w.,");
 
-    function nm(mm) {
-      return xm => Ym(xm, mm)
+    function TD(DD) {
+      return ED => nD(ED, DD)
     }
 
-    function gm(mm) {
-      return xm => !mm.test(xm.input.slice(0, xm.index))
+    function vD(DD) {
+      return ED => !DD.test(ED.input.slice(0, ED.index))
     }
 
-    function Ym(mm, xm) {
-      return mm.index > 0 && new RegExp(`[${xm}]`).test(mm.input[mm.index - 1])
+    function nD(DD, ED) {
+      return DD.index > 0 && new RegExp(`[${ED}]`).test(DD.input[DD.index - 1])
     }
 
-    function cm(mm, xm, Qm) {
-      return function(mm) {
-        return void 0 !== mm && "function" !== typeof mm
-      }(Qm) ? function(mm, xm, Qm) {
-        const am = xm.flags.replace(/[gy]/g, ""),
-          Xm = new RegExp(`[^${Qm}](?:${xm.source})`, `${am}g`),
-          Om = [],
-          nm = Qm => {
-            const am = Qm.index + Qm[0].length;
-            return ("" === Qm[0] ? em(mm, xm, am) : am) - 1
+    function sD(DD, ED, aD) {
+      return function(DD) {
+        return void 0 !== DD && "function" !== typeof DD
+      }(aD) ? function(DD, ED, aD) {
+        const cD = ED.flags.replace(/[gy]/g, ""),
+          mD = new RegExp(`[^${aD}](?:${ED.source})`, `${cD}g`),
+          kD = [],
+          TD = aD => {
+            const cD = aD.index + aD[0].length;
+            return ("" === aD[0] ? yD(DD, ED, cD) : cD) - 1
           },
-          gm = new RegExp(`(?:${xm.source})`, `${am}y`).exec(mm);
-        if (gm) {
-          if (Om.push(gm), !xm.global) return Om;
-          Xm.lastIndex = nm(gm)
+          vD = new RegExp(`(?:${ED.source})`, `${cD}y`).exec(DD);
+        if (vD) {
+          if (kD.push(vD), !ED.global) return kD;
+          mD.lastIndex = TD(vD)
         }
-        for (let Ym = Xm.exec(mm); Ym; Ym = Xm.exec(mm)) {
-          const Qm = em(mm, xm, Ym.index) - Ym.index;
-          if (Ym[0] = Ym[0].slice(Qm), Ym.index += Qm, Om.push(Ym), !xm.global) break;
-          Xm.lastIndex = nm(Ym)
+        for (let nD = mD.exec(DD); nD; nD = mD.exec(DD)) {
+          const aD = yD(DD, ED, nD.index) - nD.index;
+          if (nD[0] = nD[0].slice(aD), nD.index += aD, kD.push(nD), !ED.global) break;
+          mD.lastIndex = TD(nD)
         }
-        return Om
-      }(mm, xm, Qm.notAfter) : function(mm, xm, Qm) {
-        const am = new RegExp(xm.source, `${xm.flags.replace(/[gy]/g,"")}g`),
-          Xm = [];
-        for (let Om = am.exec(mm); Om; Om = am.exec(mm))
-          if (!Qm || Qm(Om)) {
-            if (Xm.push(Om), !xm.global) break;
-            "" === Om[0] && (am.lastIndex = em(mm, xm, am.lastIndex))
-          } else am.lastIndex = em(mm, xm, Om.index);
-        return Xm
-      }(mm, xm, Qm)
+        return kD
+      }(DD, ED, aD.notAfter) : function(DD, ED, aD) {
+        const cD = new RegExp(ED.source, `${ED.flags.replace(/[gy]/g,"")}g`),
+          mD = [];
+        for (let kD = cD.exec(DD); kD; kD = cD.exec(DD))
+          if (!aD || aD(kD)) {
+            if (mD.push(kD), !ED.global) break;
+            "" === kD[0] && (cD.lastIndex = yD(DD, ED, cD.lastIndex))
+          } else cD.lastIndex = yD(DD, ED, kD.index);
+        return mD
+      }(DD, ED, aD)
     }
 
-    function Km(mm, xm, Qm, am) {
-      let Xm = "",
-        Om = 0;
-      for (const nm of cm(mm, xm, Qm)) Xm += mm.slice(Om, nm.index) + am(nm), Om = nm.index + nm[0].length;
-      return Xm + mm.slice(Om)
+    function ID(DD, ED, aD, cD) {
+      let mD = "",
+        kD = 0;
+      for (const TD of sD(DD, ED, aD)) mD += DD.slice(kD, TD.index) + cD(TD), kD = TD.index + TD[0].length;
+      return mD + DD.slice(kD)
     }
 
-    function ym(mm, xm, Qm) {
-      const am = [];
-      let Xm = 0;
-      for (const Om of cm(mm, xm, Qm)) am.push(mm.slice(Xm, Om.index)), Xm = Om.index + Om[0].length;
-      return [...am, mm.slice(Xm)]
+    function uD(DD, ED, aD) {
+      const cD = [];
+      let mD = 0;
+      for (const kD of sD(DD, ED, aD)) cD.push(DD.slice(mD, kD.index)), mD = kD.index + kD[0].length;
+      return [...cD, DD.slice(mD)]
     }
 
-    function em(mm, xm, Qm) {
-      var am;
-      return Qm + (xm.unicode && (null !== (am = mm.codePointAt(Qm)) && void 0 !== am ? am : 0) > 65535 ? 2 : 1)
+    function yD(DD, ED, aD) {
+      var cD;
+      return aD + (ED.unicode && (null !== (cD = DD.codePointAt(aD)) && void 0 !== cD ? cD : 0) > 65535 ? 2 : 1)
     }
   },
-  55213: mm => {
-    function xm(mm) {
-      var xm = new Error("Cannot find module '" + mm + "'");
-      throw xm.code = "MODULE_NOT_FOUND", xm
+  55635: DD => {
+    function ED(DD) {
+      var ED = new Error("Cannot find module '" + DD + "'");
+      throw ED.code = "MODULE_NOT_FOUND", ED
     }
-    xm.keys = () => [], xm.resolve = xm, xm.id = 55213, mm.exports = xm
+    ED.keys = () => [], ED.resolve = ED, ED.id = 55635, DD.exports = ED
   },
-  55167: () => {},
-  55205: () => {},
-  55184: () => {},
-  55215: () => {},
-  55198: () => {},
-  55193: () => {},
-  55177: () => {},
-  55211: () => {}
+  55599: () => {},
+  55628: () => {},
+  55617: () => {},
+  55642: () => {},
+  55624: () => {},
+  55622: () => {},
+  55612: () => {},
+  55632: () => {}
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

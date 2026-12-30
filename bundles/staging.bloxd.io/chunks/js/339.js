@@ -1,78 +1,78 @@
 export const id = 339;
 export const ids = [339];
 export const modules = {
-  43426: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      playDocsSound: () => Ym
+  43748: (DD, ED, aD) => {
+    aD.r(ED), aD.d(ED, {
+      playDocsSound: () => nD
     });
-    var am = Qm(8598),
-      Xm = Qm(14117),
-      Om = Qm(1485),
-      nm = Qm(14109);
-    const gm = new Map;
+    var cD = aD(8652),
+      mD = aD(14255),
+      kD = aD(1530),
+      TD = aD(14245);
+    const vD = new Map;
 
-    function Ym(mm, xm, Qm, Ym, cm) {
-      let Km, ym = 0;
-      if (xm) Km = new am.Howl({
-        src: [`${Om.clientSideServerUrls.staticUrl}/sounds/music/${mm}.mp3`],
+    function nD(DD, ED, aD, nD, sD) {
+      let ID, uD = 0;
+      if (ED) ID = new cD.Howl({
+        src: [`${kD.clientSideServerUrls.staticUrl}/sounds/music/${DD}.mp3`],
         html5: !0,
-        volume: Qm
+        volume: aD
       });
       else {
-        const xm = (0, Xm.s)(mm);
-        ym = xm.ms / 1e3, Km = gm.get(mm), Km || (Km = new am.Howl({
-          src: [...xm.src],
+        const ED = (0, mD.s)(DD);
+        uD = ED.ms / 1e3, ID = vD.get(DD), ID || (ID = new cD.Howl({
+          src: [...ED.src],
           volume: 1
-        }), gm.set(mm, Km))
+        }), vD.set(DD, ID))
       }
-      const em = xm ? Km.play() : (0, nm.e)(Km, Qm);
-      Ym > 0 && Km.seek(Ym, em);
-      const Fm = () => {
-        const mm = Km.duration();
-        return xm || mm > 0 ? mm : ym
+      const yD = ED ? ID.play() : (0, TD.c)(ID, aD);
+      nD > 0 && ID.seek(nD, yD);
+      const SD = () => {
+        const DD = ID.duration();
+        return ED || DD > 0 ? DD : uD
       };
-      let bm = !1;
-      const Vm = mm => {
-          bm || (bm = !0, Km.off("play", Dm, em), Km.off("end", um, em), Km.off("loaderror", tm), Km.off("playerror", Pm, em), xm && Km.unload(), cm.onEnd(mm))
+      let CD = !1;
+      const FD = DD => {
+          CD || (CD = !0, ID.off("play", jD, yD), ID.off("end", VD, yD), ID.off("loaderror", bD), ID.off("playerror", eD, yD), ED && ID.unload(), sD.onEnd(DD))
         },
-        Dm = () => {
-          cm.onPlay(Fm())
+        jD = () => {
+          sD.onPlay(SD())
         },
-        um = () => {
-          Vm(!1)
+        VD = () => {
+          FD(!1)
         },
-        Pm = (xm, Qm) => {
-          console.error(`Could not play docs sound ${mm}`, Qm), Vm(!0)
+        eD = (ED, aD) => {
+          console.error(`Could not play docs sound ${DD}`, aD), FD(!0)
         },
-        tm = (Qm, am) => {
-          xm || gm.get(mm) !== Km || (gm.delete(mm), Km.unload()), Pm(Qm, am)
+        bD = (aD, cD) => {
+          ED || vD.get(DD) !== ID || (vD.delete(DD), ID.unload()), eD(aD, cD)
         };
-      return Km.on("play", Dm, em), Km.once("end", um, em), Km.once("loaderror", tm), Km.once("playerror", Pm, em), {
+      return ID.on("play", jD, yD), ID.once("end", VD, yD), ID.once("loaderror", bD), ID.once("playerror", eD, yD), {
         pause: () => {
-          Km.pause(em)
+          ID.pause(yD)
         },
         resume: () => {
-          Km.play(em)
+          ID.play(yD)
         },
-        seek: mm => {
-          const xm = Fm(),
-            Qm = Math.max(mm, 0);
-          Km.seek(xm > 0 ? Math.min(Qm, xm) : Qm, em)
+        seek: DD => {
+          const ED = SD(),
+            aD = Math.max(DD, 0);
+          ID.seek(ED > 0 ? Math.min(aD, ED) : aD, yD)
         },
-        gJ: () => {
-          const mm = Km.seek(em);
-          return "number" === typeof mm ? Math.max(0, mm) : 0
+        xW: () => {
+          const DD = ID.seek(yD);
+          return "number" === typeof DD ? Math.max(0, DD) : 0
         },
-        getDuration: Fm,
-        setVolume: mm => {
-          (0, nm.f)(Km, mm, em)
+        getDuration: SD,
+        setVolume: DD => {
+          (0, TD.e)(ID, DD, yD)
         },
         stop: () => {
-          bm || (Km.stop(em), Vm(!1))
+          CD || (ID.stop(yD), FD(!1))
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

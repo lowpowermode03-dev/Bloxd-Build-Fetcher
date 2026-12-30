@@ -1,54 +1,54 @@
 export const id = 309;
 export const ids = [309];
 export const modules = {
-  44782: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => Om,
-      e: () => nm
+  45206: (DD, ED, aD) => {
+    aD.d(ED, {
+      c: () => kD,
+      e: () => TD
     });
-    var am = Qm(2705);
-    let Xm = !1;
+    var cD = aD(2779);
+    let mD = !1;
 
-    function Om() {
-      Xm = !0
+    function kD() {
+      mD = !0
     }
 
-    function nm() {
-      Xm && (Xm = !1, (0, am.e)())
+    function TD() {
+      mD && (mD = !1, (0, cD.e)())
     }
   },
-  42624: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => Om,
-      d: () => nm,
-      h: () => gm
+  42997: (DD, ED, aD) => {
+    aD.d(ED, {
+      d: () => kD,
+      f: () => TD,
+      h: () => vD
     });
-    let am = !1;
-    const Xm = [];
+    let cD = !1;
+    const mD = [];
 
-    function Om() {
-      return am
+    function kD() {
+      return cD
     }
 
-    function nm(mm) {
-      if (am === mm) return !1;
-      am = mm;
-      for (const xm of Xm) xm();
+    function TD(DD) {
+      if (cD === DD) return !1;
+      cD = DD;
+      for (const ED of mD) ED();
       return !0
     }
 
-    function gm(mm) {
-      Xm.push(mm)
+    function vD(DD) {
+      mD.push(DD)
     }
   },
-  44772: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => nm,
-      g: () => Om,
-      i: () => gm
+  45198: (DD, ED, aD) => {
+    aD.d(ED, {
+      d: () => TD,
+      g: () => kD,
+      k: () => vD
     });
-    var am = Qm(44376),
-      Xm = Qm(42310);
+    var cD = aD(44745),
+      mD = aD(42683);
     new Set(Object.keys({
       glCalls: !0,
       glDraws: !0,
@@ -64,611 +64,611 @@ export const modules = {
       glTextureBinds: !0
     }));
 
-    function Om(mm) {
-      if (mm.queries.drawCensus() < am.Ib.BYTES) return null;
-      const xm = mm.memoryData(mm.scratch(), am.Ib.BYTES, 4, "the draw census");
-      return null === xm ? null : {
-        terrainOpaque: am.Ib.terrainOpaque(xm, 0),
-        terrainTransparent: am.Ib.terrainTransparent(xm, 0),
-        terrainPack: am.Ib.terrainPack(xm, 0),
-        earthSky: am.Ib.earthSky(xm, 0),
-        skyMeshes: am.Ib.skyMeshes(xm, 0),
-        regular: am.Ib.regular(xm, 0),
-        thin: am.Ib.thin(xm, 0),
-        line: am.Ib.line(xm, 0),
-        text: am.Ib.text(xm, 0),
-        particles: am.Ib.particles(xm, 0),
-        terrainParts: am.Ib.terrainParts(xm, 0),
-        terrainCompiling: am.Ib.terrainCompiling(xm, 0),
-        ringCopiesMax: am.Ib.ringCopiesMax(xm, 0),
-        ringBusyWrites: am.Ib.ringBusyWrites(xm, 0),
-        glCalls: am.Ib.glCalls(xm, 0),
-        glDraws: am.Ib.glDraws(xm, 0),
-        glBufferBinds: am.Ib.glBufferBinds(xm, 0),
-        glRangeBinds: am.Ib.glRangeBinds(xm, 0),
-        glAttributes: am.Ib.glAttributes(xm, 0),
-        glUniforms: am.Ib.glUniforms(xm, 0),
-        glBufferWrites: am.Ib.glBufferWrites(xm, 0),
-        glBufferBytes: am.Ib.glBufferBytes(xm, 0),
-        glTextureUploads: am.Ib.glTextureUploads(xm, 0),
-        glTextureBytes: am.Ib.glTextureBytes(xm, 0),
-        glPrograms: am.Ib.glPrograms(xm, 0),
-        glTextureBinds: am.Ib.glTextureBinds(xm, 0)
+    function kD(DD) {
+      if (DD.queries.drawCensus() < cD.tb.BYTES) return null;
+      const ED = DD.memoryData(DD.scratch(), cD.tb.BYTES, 4, "the draw census");
+      return null === ED ? null : {
+        terrainOpaque: cD.tb.terrainOpaque(ED, 0),
+        terrainTransparent: cD.tb.terrainTransparent(ED, 0),
+        terrainPack: cD.tb.terrainPack(ED, 0),
+        earthSky: cD.tb.earthSky(ED, 0),
+        skyMeshes: cD.tb.skyMeshes(ED, 0),
+        regular: cD.tb.regular(ED, 0),
+        thin: cD.tb.thin(ED, 0),
+        line: cD.tb.line(ED, 0),
+        text: cD.tb.text(ED, 0),
+        particles: cD.tb.particles(ED, 0),
+        terrainParts: cD.tb.terrainParts(ED, 0),
+        terrainCompiling: cD.tb.terrainCompiling(ED, 0),
+        ringCopiesMax: cD.tb.ringCopiesMax(ED, 0),
+        ringBusyWrites: cD.tb.ringBusyWrites(ED, 0),
+        glCalls: cD.tb.glCalls(ED, 0),
+        glDraws: cD.tb.glDraws(ED, 0),
+        glBufferBinds: cD.tb.glBufferBinds(ED, 0),
+        glRangeBinds: cD.tb.glRangeBinds(ED, 0),
+        glAttributes: cD.tb.glAttributes(ED, 0),
+        glUniforms: cD.tb.glUniforms(ED, 0),
+        glBufferWrites: cD.tb.glBufferWrites(ED, 0),
+        glBufferBytes: cD.tb.glBufferBytes(ED, 0),
+        glTextureUploads: cD.tb.glTextureUploads(ED, 0),
+        glTextureBytes: cD.tb.glTextureBytes(ED, 0),
+        glPrograms: cD.tb.glPrograms(ED, 0),
+        glTextureBinds: cD.tb.glTextureBinds(ED, 0)
       }
     }
 
-    function nm(mm) {
+    function TD(DD) {
       const {
-        terrainOpaque: xm,
-        terrainTransparent: Qm,
-        earthSky: am,
-        skyMeshes: Xm,
-        regular: Om,
-        thin: nm,
-        line: gm,
-        text: Ym,
-        particles: cm
-      } = mm;
-      return xm + Qm + am + Xm + Om + nm + gm + Ym + cm
+        terrainOpaque: ED,
+        terrainTransparent: aD,
+        earthSky: cD,
+        skyMeshes: mD,
+        regular: kD,
+        thin: TD,
+        line: vD,
+        text: nD,
+        particles: sD
+      } = DD;
+      return ED + aD + cD + mD + kD + TD + vD + nD + sD
     }
 
-    function gm() {
-      const mm = (0, Xm.g)();
-      return !0 === (null === mm || void 0 === mm ? void 0 : mm.isCoreRunning) ? function(mm) {
-        const xm = Om(mm);
-        if (null === xm) return [];
+    function vD() {
+      const DD = (0, mD.e)();
+      return !0 === (null === DD || void 0 === DD ? void 0 : DD.isCoreRunning) ? function(DD) {
+        const ED = kD(DD);
+        if (null === ED) return [];
         const {
-          terrainOpaque: Qm,
-          terrainTransparent: am,
-          terrainPack: Xm,
-          earthSky: gm,
-          skyMeshes: Ym,
-          regular: cm,
-          thin: Km,
-          line: ym,
-          text: em,
-          particles: Fm
-        } = xm;
+          terrainOpaque: aD,
+          terrainTransparent: cD,
+          terrainPack: mD,
+          earthSky: vD,
+          skyMeshes: nD,
+          regular: sD,
+          thin: ID,
+          line: uD,
+          text: yD,
+          particles: SD
+        } = ED;
         return [{
           label: "Drawn",
-          value: `${nm(xm)}`
+          value: `${TD(ED)}`
         }, {
           label: "Terrain",
-          value: `${Qm} opaque / ${am} transparent (${Xm} shader pack)`
+          value: `${aD} opaque / ${cD} transparent (${mD} shader pack)`
         }, {
           label: "Meshes / Thin bases",
-          value: `${cm} / ${Km}`
+          value: `${sD} / ${ID}`
         }, {
           label: "Text / Lines",
-          value: `${em} / ${ym}`
+          value: `${yD} / ${uD}`
         }, {
           label: "Sky / Particles",
-          value: `${gm+Ym} / ${Fm}`
+          value: `${vD+nD} / ${SD}`
         }]
-      }(mm.api) : []
+      }(DD.api) : []
     }
   },
-  44748: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => bm,
-      d: () => em,
-      h: () => Fm
+  45173: (DD, ED, aD) => {
+    aD.d(ED, {
+      c: () => CD,
+      g: () => yD,
+      j: () => SD
     });
-    var am = Qm(2711),
-      Xm = Qm(13502),
-      Om = Qm(1586),
-      nm = Qm(44401),
-      gm = Qm(44754),
-      Ym = Qm(44409),
-      cm = Qm(44428);
-    const Km = new Om.e;
-    let ym = !1;
+    var cD = aD(2783),
+      mD = aD(13624),
+      kD = aD(1647),
+      TD = aD(44781),
+      vD = aD(45180),
+      nD = aD(44790),
+      sD = aD(44804);
+    const ID = new kD.b;
+    let uD = !1;
 
-    function em() {
-      ym || (ym = !0, (0, cm.k)(nm.l, (mm => {
-        var xm, Qm;
-        const am = (0, Ym.f)(nm.l, mm);
-        if (!(0, Ym.b)(am)) return;
-        const Om = am;
-        (0, Xm.g)(Om.Hm, gm.e) && Fm(Om.mx, {
-          icon: Om.Xx,
-          level: Om.nx,
-          displayName: null !== (xm = Om.Qx) && void 0 !== xm ? xm : null,
-          durationMs: null !== (Qm = Om.Ox) && void 0 !== Qm ? Qm : null
+    function yD() {
+      uD || (uD = !0, (0, sD.j)(TD.o, (DD => {
+        var ED, aD;
+        const cD = (0, nD.f)(TD.o, DD);
+        if (!(0, nD.d)(cD)) return;
+        const kD = cD;
+        (0, mD.c)(kD.OD, vD.e) && SD(kD.dD, {
+          icon: kD.EE,
+          level: kD.cE,
+          displayName: null !== (ED = kD.DE) && void 0 !== ED ? ED : null,
+          durationMs: null !== (aD = kD.aE) && void 0 !== aD ? aD : null
         })
-      })), (0, cm.k)(nm.G, (mm => {
-        const xm = (0, Ym.f)(nm.G, mm);
-        if (!(0, Ym.b)(xm)) return;
-        const Qm = xm;
-        (0, Xm.g)(Qm.Hm, gm.e) && am.d.remove(Qm.mx)
-      })), (0, cm.e)((() => {
-        am.d.clear()
-      })), (0, Xm.o)((() => {
-        am.d.clear()
+      })), (0, sD.j)(TD.S, (DD => {
+        const ED = (0, nD.f)(TD.S, DD);
+        if (!(0, nD.d)(ED)) return;
+        const aD = ED;
+        (0, mD.c)(aD.OD, vD.e) && cD.b.remove(aD.dD)
+      })), (0, sD.e)((() => {
+        cD.b.clear()
+      })), (0, mD.m)((() => {
+        cD.b.clear()
       })))
     }
 
-    function Fm(mm, xm) {
-      am.d.update(mm, xm), Km.forEach((xm => {
-        xm(mm)
+    function SD(DD, ED) {
+      cD.b.update(DD, ED), ID.forEach((ED => {
+        ED(DD)
       }))
     }
-    const bm = {
+    const CD = {
       localEffectUpdated: {
-        watch: mm => Km.add(mm)
+        watch: DD => ID.add(DD)
       }
     }
   },
-  44757: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => Km
+  45182: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => ID
     });
-    var am = Qm(8532),
-      Xm = Qm(8528),
-      Om = Qm(44412),
-      nm = Qm(44428);
-    const gm = new Set(am.mb),
-      Ym = am.mb.map((mm => (new TextEncoder).encode(mm))),
-      cm = new Map;
+    var cD = aD(8578),
+      mD = aD(8576),
+      kD = aD(44792),
+      TD = aD(44804);
+    const vD = new Set(cD.qb),
+      nD = cD.qb.map((DD => (new TextEncoder).encode(DD))),
+      sD = new Map;
 
-    function Km(mm, xm) {
-      var Qm;
-      return null === (Qm = cm.get(mm)) || void 0 === Qm ? void 0 : Qm[xm]
-    }(0, nm.k)(am.Wc.NewOtherEntitySettings, (mm => {
-      mm.payloadKind === Xm.oc.Msgpack && Ym.some((xm => function(mm, xm) {
-        const Qm = xm[0];
-        for (let am = mm.indexOf(Qm); - 1 !== am && am + xm.length <= mm.length; am = mm.indexOf(Qm, am + 1)) {
-          let Qm = 1;
-          for (; Qm < xm.length && mm[am + Qm] === xm[Qm];) Qm++;
-          if (Qm === xm.length) return !0
+    function ID(DD, ED) {
+      var aD;
+      return null === (aD = sD.get(DD)) || void 0 === aD ? void 0 : aD[ED]
+    }(0, TD.j)(cD.bd.NewOtherEntitySettings, (DD => {
+      DD.payloadKind === mD.Jc.Msgpack && nD.some((ED => function(DD, ED) {
+        const aD = ED[0];
+        for (let cD = DD.indexOf(aD); - 1 !== cD && cD + ED.length <= DD.length; cD = DD.indexOf(aD, cD + 1)) {
+          let aD = 1;
+          for (; aD < ED.length && DD[cD + aD] === ED[aD];) aD++;
+          if (aD === ED.length) return !0
         }
         return !1
-      }(mm.payload, xm))) && function(mm) {
-        if (null === mm || "object" !== typeof mm || null === mm.settings || "object" !== typeof mm.settings) return;
-        const xm = String(mm.eId),
-          Qm = mm.settings;
-        let am = cm.get(xm);
-        for (const Xm in Qm) {
-          if (!gm.has(Xm)) continue;
-          const mm = Qm[Xm];
-          null === mm || void 0 === mm ? am && delete am[Xm] : (am ??= {}, am[Xm] = mm)
+      }(DD.payload, ED))) && function(DD) {
+        if (null === DD || "object" !== typeof DD || null === DD.settings || "object" !== typeof DD.settings) return;
+        const ED = String(DD.eId),
+          aD = DD.settings;
+        let cD = sD.get(ED);
+        for (const mD in aD) {
+          if (!vD.has(mD)) continue;
+          const DD = aD[mD];
+          null === DD || void 0 === DD ? cD && delete cD[mD] : (cD ??= {}, cD[mD] = DD)
         }
-        am && cm.set(xm, am)
-      }((0, Om.d)(mm.payload))
-    })), (0, nm.e)((() => {
-      cm.clear()
+        cD && sD.set(ED, cD)
+      }((0, kD.c)(DD.payload))
+    })), (0, TD.e)((() => {
+      sD.clear()
     }))
   },
-  44754: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => Xm
+  45180: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => mD
     });
-    var am = Qm(42310);
+    var cD = aD(42683);
 
-    function Xm(mm) {
-      const xm = (0, am.g)();
-      return null !== xm && String(mm) === String(xm.api.localId)
+    function mD(DD) {
+      const ED = (0, cD.e)();
+      return null !== ED && String(DD) === String(ED.api.localId)
     }
   },
-  44746: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => em,
-      e: () => Ym,
-      h: () => Km
+  45166: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => yD,
+      f: () => nD,
+      i: () => ID
     });
-    var am = Qm(2703),
-      Xm = Qm(1586),
-      Om = Qm(44401),
-      nm = Qm(44409),
-      gm = Qm(44428);
-    const Ym = new class {
+    var cD = aD(2775),
+      mD = aD(1647),
+      kD = aD(44781),
+      TD = aD(44790),
+      vD = aD(44804);
+    const nD = new class {
       constructor() {
         this.members = new Map
       }
-      apply(mm) {
-        const xm = {
+      apply(DD) {
+        const ED = {
           added: [],
           removed: [],
           settingChanges: []
         };
-        for (const am of mm.KX) {
-          let mm = this.members.get(am.yX);
-          if (mm || (mm = {
+        for (const cD of DD.Tm) {
+          let DD = this.members.get(cD.nm);
+          if (DD || (DD = {
               name: null,
               settings: {}
-            }, this.members.set(am.yX, mm), xm.added.push(am.yX)), null !== am.eX && (mm.name = am.eX), null !== am.FX || am.bX.length > 0) {
-            const Qm = null === am.FX ? {} : JSON.parse(am.FX);
-            Object.assign(mm.settings, Qm);
-            for (const xm of am.bX) delete mm.settings[xm], Qm[xm] = void 0;
-            xm.settingChanges.push({
-              playerId: am.yX,
-              settings: Qm
+            }, this.members.set(cD.nm, DD), ED.added.push(cD.nm)), null !== cD.sm && (DD.name = cD.sm), null !== cD.Im || cD.um.length > 0) {
+            const aD = null === cD.Im ? {} : JSON.parse(cD.Im);
+            Object.assign(DD.settings, aD);
+            for (const ED of cD.um) delete DD.settings[ED], aD[ED] = void 0;
+            ED.settingChanges.push({
+              playerId: cD.nm,
+              settings: aD
             })
           }
         }
-        for (const am of mm.VX) {
-          const mm = this.members.get(am);
-          var Qm;
-          if (mm) this.members.delete(am), xm.removed.push({
-            playerId: am,
-            name: null !== (Qm = mm.name) && void 0 !== Qm ? Qm : void 0
+        for (const cD of DD.ym) {
+          const DD = this.members.get(cD);
+          var aD;
+          if (DD) this.members.delete(cD), ED.removed.push({
+            playerId: cD,
+            name: null !== (aD = DD.name) && void 0 !== aD ? aD : void 0
           })
         }
-        return xm
+        return ED
       }
-      has(mm) {
-        return this.members.has(mm)
+      has(DD) {
+        return this.members.has(DD)
       }
       ids() {
         return [...this.members.keys()]
       }
-      getName(mm) {
-        var xm, Qm;
-        return null !== (xm = null === (Qm = this.members.get(mm)) || void 0 === Qm ? void 0 : Qm.name) && void 0 !== xm ? xm : void 0
+      getName(DD) {
+        var ED, aD;
+        return null !== (ED = null === (aD = this.members.get(DD)) || void 0 === aD ? void 0 : aD.name) && void 0 !== ED ? ED : void 0
       }
-      getSettings(mm) {
-        var xm;
-        return null === (xm = this.members.get(mm)) || void 0 === xm ? void 0 : xm.settings
+      getSettings(DD) {
+        var ED;
+        return null === (ED = this.members.get(DD)) || void 0 === ED ? void 0 : ED.settings
       }
-      getSetting(mm, xm) {
-        var Qm;
-        return null === (Qm = this.members.get(mm)) || void 0 === Qm ? void 0 : Qm.settings[xm]
+      getSetting(DD, ED) {
+        var aD;
+        return null === (aD = this.members.get(DD)) || void 0 === aD ? void 0 : aD.settings[ED]
       }
       clear() {
         this.members.clear()
       }
     };
-    let cm = {};
+    let sD = {};
 
-    function Km(mm) {
-      return cm[mm]
+    function ID(DD) {
+      return sD[DD]
     }
-    const ym = new Xm.e;
+    const uD = new mD.b;
 
-    function em(mm) {
-      return ym.add(mm)
+    function yD(DD) {
+      return uD.add(DD)
     }
 
-    function Fm(mm) {
-      ym.callEach(mm, "a roster listener")
-    }(0, gm.k)(Om.Q, (mm => {
-      const xm = (0, nm.f)(Om.Q, mm);
-      if (void 0 === xm) return;
-      const Qm = xm.KX.some((mm => {
+    function SD(DD) {
+      uD.callEach(DD, "a roster listener")
+    }(0, vD.j)(kD.$, (DD => {
+      const ED = (0, TD.f)(kD.$, DD);
+      if (void 0 === ED) return;
+      const aD = ED.Tm.some((DD => {
           let {
-            yX: xm,
-            eX: Qm
-          } = mm;
-          return null !== Qm && Ym.has(xm) && Ym.getName(xm) !== Qm
+            nm: ED,
+            sm: aD
+          } = DD;
+          return null !== aD && nD.has(ED) && nD.getName(ED) !== aD
         })),
         {
-          added: Xm,
-          removed: gm,
-          settingChanges: cm
-        } = Ym.apply(xm),
-        Km = new Set;
-      for (const am of cm)
-        for (const mm in am.settings) Km.add(mm);
-      const ym = Qm || Xm.length > 0 || gm.length > 0;
-      (ym || Km.has("hideNameSeed")) && function() {
-        const mm = new Map;
-        for (const xm of Ym.ids()) {
-          const Qm = Ym.getName(xm),
-            am = Ym.getSetting(xm, "hideNameSeed");
-          void 0 !== Qm && void 0 !== am && null !== am && mm.set(Qm, am)
+          added: mD,
+          removed: vD,
+          settingChanges: sD
+        } = nD.apply(ED),
+        ID = new Set;
+      for (const cD of sD)
+        for (const DD in cD.settings) ID.add(DD);
+      const uD = aD || mD.length > 0 || vD.length > 0;
+      (uD || ID.has("hideNameSeed")) && function() {
+        const DD = new Map;
+        for (const ED of nD.ids()) {
+          const aD = nD.getName(ED),
+            cD = nD.getSetting(ED, "hideNameSeed");
+          void 0 !== aD && void 0 !== cD && null !== cD && DD.set(aD, cD)
         }
-        am.e.replaceAll(mm)
-      }(), Fm({
+        cD.d.replaceAll(DD)
+      }(), SD({
         kind: "roster",
-        members: ym,
-        settings: Km
+        members: uD,
+        settings: ID
       })
-    })), (0, gm.k)(Om.F, (mm => {
-      const xm = (0, nm.f)(Om.F, mm);
-      if (void 0 !== xm) {
+    })), (0, vD.j)(kD.P, (DD => {
+      const ED = (0, TD.f)(kD.P, DD);
+      if (void 0 !== ED) {
         for (const {
-            LQ: mm,
-            CQ: Qm,
-            RQ: am
+            oa: DD,
+            La: aD,
+            xa: cD
           }
-          of xm) cm[mm] = {
-          ...cm[mm],
-          [Qm]: am
+          of ED) sD[DD] = {
+          ...sD[DD],
+          [aD]: cD
         };
-        Fm({
+        SD({
           kind: "cosmetics",
-          updates: xm
+          updates: ED
         })
       }
-    })), (0, gm.e)((() => {
-      Ym.clear(), cm = {}, am.e.clear(), Fm({
+    })), (0, vD.e)((() => {
+      nD.clear(), sD = {}, cD.d.clear(), SD({
         kind: "reset",
         resume: !1
       })
-    })), (0, gm.i)((() => {
-      Ym.clear(), Fm({
+    })), (0, vD.f)((() => {
+      nD.clear(), SD({
         kind: "reset",
         resume: !0
       })
     }))
   },
-  44768: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => hm,
-      f: () => um,
-      g: () => Im,
-      i: () => Em
+  45190: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => qD,
+      e: () => VD,
+      i: () => XD,
+      l: () => oD
     });
-    var am = Qm(436),
-      Xm = Qm(1518),
-      Om = Qm(89),
-      nm = Qm(8532),
-      gm = Qm(44376),
-      Ym = Qm(44397),
-      cm = Qm(42310),
-      Km = Qm(44757),
-      ym = Qm(44754),
-      em = Qm(44746),
-      Fm = Qm(44409),
-      bm = Qm(44428);
+    var cD = aD(421),
+      mD = aD(1574),
+      kD = aD(104),
+      TD = aD(8578),
+      vD = aD(44745),
+      nD = aD(44772),
+      sD = aD(42683),
+      ID = aD(45182),
+      uD = aD(45180),
+      yD = aD(45166),
+      SD = aD(44790),
+      CD = aD(44804);
 
-    function Vm(mm, xm) {
+    function FD(DD, ED) {
       let {
-        deadEId: Qm,
-        killerEId: am,
-        killerLifeformType: Xm,
-        withItem: Om,
-        killstreak: nm
-      } = mm;
+        deadEId: aD,
+        killerEId: cD,
+        killerLifeformType: mD,
+        withItem: kD,
+        killstreak: TD
+      } = DD;
       return {
-        killer: xm({
-          eId: am,
-          lifeformType: Xm
+        killer: ED({
+          eId: cD,
+          lifeformType: mD
         }),
-        victim: xm({
-          eId: Qm
+        victim: ED({
+          eId: aD
         }),
-        withItem: Om,
-        killstreak: nm
+        withItem: kD,
+        killstreak: TD
       }
     }
 
-    function Dm(mm, xm) {
+    function jD(DD, ED) {
       let {
-        killer: Qm,
-        victim: am,
-        withItem: Xm
-      } = mm;
+        killer: aD,
+        victim: cD,
+        withItem: mD
+      } = DD;
       return {
-        killer: xm(Qm),
-        victim: xm(am),
-        withItem: Xm,
+        killer: ED(aD),
+        victim: ED(cD),
+        withItem: mD,
         killstreak: 0
       }
     }
 
-    function um(mm) {
-      sm && fm((() => "killed" === mm.kind ? Vm(mm.body, om) : Dm(mm.body, om)))
+    function VD(DD) {
+      HD && rD((() => "killed" === DD.kind ? FD(DD.body, PD) : jD(DD.body, PD)))
     }
-    const Pm = "#2727f1",
-      tm = "#912c2c";
+    const eD = "#2727f1",
+      bD = "#912c2c";
 
-    function Jm(mm, xm) {
-      var Qm;
-      return em.e.has(mm) ? null === (Qm = em.e.getSettings(mm)) || void 0 === Qm ? void 0 : Qm[xm] : (0, Km.e)(mm, xm)
-    }
-
-    function Am(mm) {
-      return void 0 !== mm && null !== mm && "" !== mm
+    function WD(DD, ED) {
+      var aD;
+      return yD.f.has(DD) ? null === (aD = yD.f.getSettings(DD)) || void 0 === aD ? void 0 : aD[ED] : (0, ID.b)(DD, ED)
     }
 
-    function Zm(mm) {
+    function wD(DD) {
+      return void 0 !== DD && null !== DD && "" !== DD
+    }
+
+    function MD(DD) {
       let {
-        name: xm,
-        colour: Qm,
-        lifeformType: am
-      } = mm;
-      const Xm = xm || null;
+        name: ED,
+        colour: aD,
+        lifeformType: cD
+      } = DD;
+      const mD = ED || null;
       return {
         id: null,
-        shownName: Xm,
-        lifeformType: null === Xm && null !== am && void 0 !== am ? am : null,
-        colour: Qm || null,
+        shownName: mD,
+        lifeformType: null === mD && null !== cD && void 0 !== cD ? cD : null,
+        colour: aD || null,
         local: !1,
         realName: null
       }
     }
 
-    function km(mm) {
-      return am.f.includes(mm) ? mm : null
+    function AD(DD) {
+      return cD.k.includes(DD) ? DD : null
     }
 
-    function om(mm) {
-      var xm, Qm;
-      if (!Am(mm.eId)) return Zm(mm);
-      const am = String(mm.eId),
-        Xm = null === (xm = (0, cm.g)()) || void 0 === xm ? void 0 : xm.api,
-        nm = km(null === Xm || void 0 === Xm ? void 0 : Xm.getEntityType(am)),
-        gm = null !== nm && !Om.featureFlags.canSeeRealPlayerNames,
-        Km = Xm && (0, Ym.i)(Xm, +am, gm) || null;
+    function PD(DD) {
+      var ED, aD;
+      if (!wD(DD.eId)) return MD(DD);
+      const cD = String(DD.eId),
+        mD = null === (ED = (0, sD.e)()) || void 0 === ED ? void 0 : ED.api,
+        TD = AD(null === mD || void 0 === mD ? void 0 : mD.getEntityType(cD)),
+        vD = null !== TD && !kD.featureFlags.canSeeRealPlayerNames,
+        ID = mD && (0, nD.i)(mD, +cD, vD) || null;
       return {
-        id: am,
-        shownName: Km,
-        lifeformType: null === Km && null !== (Qm = null !== nm && void 0 !== nm ? nm : mm.lifeformType) && void 0 !== Qm ? Qm : null,
-        colour: mm.colour || tm,
+        id: cD,
+        shownName: ID,
+        lifeformType: null === ID && null !== (aD = null !== TD && void 0 !== TD ? TD : DD.lifeformType) && void 0 !== aD ? aD : null,
+        colour: DD.colour || bD,
         local: !1,
         realName: null
       }
     }
 
-    function Sm(mm) {
-      var xm, Qm, am, nm, gm;
+    function ND(DD) {
+      var ED, aD, cD, TD, vD;
       const {
-        eId: Km,
-        colour: Fm,
-        lifeformType: bm
-      } = mm;
-      if (!Am(Km)) return Zm(mm);
-      const Vm = String(Km),
-        Dm = null === (xm = (0, cm.g)()) || void 0 === xm ? void 0 : xm.api,
-        um = (0, ym.e)(Vm),
-        om = null !== (Qm = em.e.getName(Vm)) && void 0 !== Qm ? Qm : null,
-        Sm = null !== (am = Jm(Vm, "hideNameSeed")) && void 0 !== am ? am : null;
-      let Tm = null === om ? null : (0, Xm.b)(om, !Om.featureFlags.canSeeRealPlayerNames, Sm) || null,
-        rm = null;
-      if (null === Tm && void 0 !== Dm) {
-        const mm = Dm.getEntityType(Vm);
-        "Player" !== mm && (Tm = (0, Ym.i)(Dm, +Vm) || null), rm = km(mm)
+        eId: ID,
+        colour: SD,
+        lifeformType: CD
+      } = DD;
+      if (!wD(ID)) return MD(DD);
+      const FD = String(ID),
+        jD = null === (ED = (0, sD.e)()) || void 0 === ED ? void 0 : ED.api,
+        VD = (0, uD.e)(FD),
+        PD = null !== (aD = yD.f.getName(FD)) && void 0 !== aD ? aD : null,
+        ND = null !== (cD = WD(FD, "hideNameSeed")) && void 0 !== cD ? cD : null;
+      let GD = null === PD ? null : (0, mD.e)(PD, !kD.featureFlags.canSeeRealPlayerNames, ND) || null,
+        tD = null;
+      if (null === GD && void 0 !== jD) {
+        const DD = jD.getEntityType(FD);
+        "Player" !== DD && (GD = (0, nD.i)(jD, +FD) || null), tD = AD(DD)
       }
       return {
-        id: Vm,
-        shownName: Tm,
-        lifeformType: null === Tm && null !== (nm = null !== (gm = rm) && void 0 !== gm ? gm : bm) && void 0 !== nm ? nm : null,
-        colour: Fm || Jm(Vm, "killfeedColour") || (um ? Pm : tm),
-        local: um,
-        realName: om
+        id: FD,
+        shownName: GD,
+        lifeformType: null === GD && null !== (TD = null !== (vD = tD) && void 0 !== vD ? vD : CD) && void 0 !== TD ? TD : null,
+        colour: SD || WD(FD, "killfeedColour") || (VD ? eD : bD),
+        local: VD,
+        realName: PD
       }
     }
-    const Tm = 32;
-    let rm = [],
-      dm = null,
-      sm = !1,
-      Gm = !1;
+    const GD = 32;
+    let tD = [],
+      KD = null,
+      HD = !1,
+      QD = !1;
 
-    function fm(mm) {
-      null === dm ? (rm.length === Tm && rm.shift(), rm.push(mm)) : dm(mm())
+    function rD(DD) {
+      null === KD ? (tD.length === GD && tD.shift(), tD.push(DD)) : KD(DD())
     }
 
-    function hm() {
-      Gm || (Gm = !0, (0, bm.k)(nm.Wc.PlayerKilled, (mm => {
-        const xm = (0, Fm.j)(mm);
-        (0, Fm.b)(xm) && fm((() => Vm(xm, Sm)))
-      })), (0, bm.k)(nm.Wc.CustomKillfeed, (mm => {
-        const xm = (0, Fm.j)(mm);
-        (0, Fm.b)(xm) && (0, Fm.b)(xm.killer) && (0, Fm.b)(xm.victim) && fm((() => Dm(xm, Sm)))
-      })), (0, bm.e)((() => {
-        rm = []
+    function qD() {
+      QD || (QD = !0, (0, CD.j)(TD.bd.PlayerKilled, (DD => {
+        const ED = (0, SD.j)(DD);
+        (0, SD.d)(ED) && rD((() => FD(ED, ND)))
+      })), (0, CD.j)(TD.bd.CustomKillfeed, (DD => {
+        const ED = (0, SD.j)(DD);
+        (0, SD.d)(ED) && (0, SD.d)(ED.killer) && (0, SD.d)(ED.victim) && rD((() => jD(ED, ND)))
+      })), (0, CD.e)((() => {
+        tD = []
       })))
     }
-    const Um = Object.freeze([0, 0, 0]),
-      Nm = [0, 0, 0],
-      wm = [0, 0, 0],
-      Im = {
+    const BD = Object.freeze([0, 0, 0]),
+      JD = [0, 0, 0],
+      RD = [0, 0, 0],
+      XD = {
         kill: {
-          watch(mm) {
-            if (sm = !0, 0 === rm.length) return dm = mm, () => {
-              sm = !1, dm = null
+          watch(DD) {
+            if (HD = !0, 0 === tD.length) return KD = DD, () => {
+              HD = !1, KD = null
             };
-            const xm = setTimeout((() => {
-              const xm = rm;
-              rm = [], dm = mm;
-              for (const am of xm) try {
-                mm(am())
-              } catch (Qm) {
-                console.error("[bloxd-wasm-client] a kept kill couldn't be handed on", Qm)
+            const ED = setTimeout((() => {
+              const ED = tD;
+              tD = [], KD = DD;
+              for (const cD of ED) try {
+                DD(cD())
+              } catch (aD) {
+                console.error("[bloxd-wasm-client] a kept kill couldn't be handed on", aD)
               }
             }), 0);
             return () => {
-              clearTimeout(xm), sm = !1, dm = null
+              clearTimeout(ED), HD = !1, KD = null
             }
           }
         }
       },
-      Em = {
+      oD = {
         localPos() {
-          const mm = (0, cm.g)();
-          if (null === mm) return Um;
-          const xm = mm.api.apiView;
-          for (let Qm = 0; Qm < 3; Qm++) Nm[Qm] = gm.u.localPos(xm, 0, Qm);
-          return Nm
+          const DD = (0, sD.e)();
+          if (null === DD) return BD;
+          const ED = DD.api.apiView;
+          for (let aD = 0; aD < 3; aD++) JD[aD] = vD.r.localPos(ED, 0, aD);
+          return JD
         },
         targetedBlockPos() {
-          const mm = (0, cm.g)();
-          if (null === mm || gm.u.targetBlockId(mm.api.apiView, 0) === gm.hd) return null;
-          for (let xm = 0; xm < 3; xm++) wm[xm] = gm.u.targetBlock(mm.api.apiView, 0, xm);
-          return wm
+          const DD = (0, sD.e)();
+          if (null === DD || vD.r.targetBlockId(DD.api.apiView, 0) === vD.Sc) return null;
+          for (let ED = 0; ED < 3; ED++) RD[ED] = vD.r.targetBlock(DD.api.apiView, 0, ED);
+          return RD
         }
       }
   },
-  41929: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => am,
-      h: () => Xm,
-      l: () => Om
+  42308: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => cD,
+      e: () => mD,
+      g: () => kD
     });
-    const am = 1024,
-      Xm = 1024 * am;
+    const cD = 1024,
+      mD = 1024 * cD;
 
-    function Om(mm) {
-      return (mm / Xm).toFixed(1)
+    function kD(DD) {
+      return (DD / mD).toFixed(1)
     }
   },
-  44760: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => gm,
-      f: () => Xm,
-      g: () => nm
+  45186: (DD, ED, aD) => {
+    aD.d(ED, {
+      c: () => vD,
+      g: () => mD,
+      j: () => TD
     });
-    var am = Qm(44548);
-    const Xm = {
+    var cD = aD(44964);
+    const mD = {
       reason: "none",
       blurToHideMs: NaN,
       lockLossToHideMs: NaN
     };
-    let Om = 0;
+    let kD = 0;
 
-    function nm() {
-      Om++
+    function TD() {
+      kD++
     }
-    class gm {
+    class vD {
       constructor() {
-        let mm = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : () => Om;
-        this.menus = mm, this.lastShowMs = -1, this.blurAtMs = -1, this.focusAtMs = -1, this.lockLostAtMs = -1, this.menusSeen = void 0, this.unlisten = null, this.menusSeen = mm()
+        let DD = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : () => kD;
+        this.menus = DD, this.lastShowMs = -1, this.blurAtMs = -1, this.focusAtMs = -1, this.lockLostAtMs = -1, this.menusSeen = void 0, this.unlisten = null, this.menusSeen = DD()
       }
-      blurred(mm) {
-        this.blurAtMs = mm
+      blurred(DD) {
+        this.blurAtMs = DD
       }
-      focused(mm) {
-        this.focusAtMs = mm
+      focused(DD) {
+        this.focusAtMs = DD
       }
-      lockChanged(mm, xm, Qm) {
-        this.lockLostAtMs = !mm && xm ? Qm : -1, mm && (this.menusSeen = this.menus())
+      lockChanged(DD, ED, aD) {
+        this.lockLostAtMs = !DD && ED ? aD : -1, DD && (this.menusSeen = this.menus())
       }
-      shown(mm) {
-        this.lastShowMs = mm, this.menusSeen = this.menus()
+      shown(DD) {
+        this.lastShowMs = DD, this.menusSeen = this.menus()
       }
-      causeAt(mm) {
-        const xm = xm => xm >= 0 && xm >= this.lastShowMs && mm - xm <= 3e3 ? mm - xm : NaN,
-          Qm = this.focusAtMs > this.blurAtMs && this.focusAtMs <= mm ? NaN : xm(this.blurAtMs),
-          am = xm(this.lockLostAtMs);
-        let Xm = "none";
-        return Number.isNaN(am) || this.menus() === this.menusSeen ? !Number.isNaN(am) && (Number.isNaN(Qm) || this.lockLostAtMs <= this.blurAtMs) ? Xm = "lock_loss_first" : Number.isNaN(Qm) || (Xm = "blur") : Xm = "lock_loss_menu", {
-          reason: Xm,
-          blurToHideMs: Qm,
-          lockLossToHideMs: am
+      causeAt(DD) {
+        const ED = ED => ED >= 0 && ED >= this.lastShowMs && DD - ED <= 3e3 ? DD - ED : NaN,
+          aD = this.focusAtMs > this.blurAtMs && this.focusAtMs <= DD ? NaN : ED(this.blurAtMs),
+          cD = ED(this.lockLostAtMs);
+        let mD = "none";
+        return Number.isNaN(cD) || this.menus() === this.menusSeen ? !Number.isNaN(cD) && (Number.isNaN(aD) || this.lockLostAtMs <= this.blurAtMs) ? mD = "lock_loss_first" : Number.isNaN(aD) || (mD = "blur") : mD = "lock_loss_menu", {
+          reason: mD,
+          blurToHideMs: aD,
+          lockLossToHideMs: cD
         }
       }
       listen() {
-        const mm = mm => {
-            this.blurred(mm.timeStamp)
+        const DD = DD => {
+            this.blurred(DD.timeStamp)
           },
-          xm = mm => {
-            this.focused(mm.timeStamp)
+          ED = DD => {
+            this.focused(DD.timeStamp)
           };
-        window.addEventListener("blur", mm), window.addEventListener("focus", xm);
-        const Qm = (0, am.L)(((mm, xm) => {
-          this.lockChanged(mm, (0, am.l)(), xm)
+        window.addEventListener("blur", DD), window.addEventListener("focus", ED);
+        const aD = (0, cD.D)(((DD, ED) => {
+          this.lockChanged(DD, (0, cD.i)(), ED)
         }));
         this.unlisten = () => {
-          window.removeEventListener("blur", mm), window.removeEventListener("focus", xm), Qm()
+          window.removeEventListener("blur", DD), window.removeEventListener("focus", ED), aD()
         }
       }
       stop() {
-        var mm;
-        null === (mm = this.unlisten) || void 0 === mm || mm.call(this), this.unlisten = null
+        var DD;
+        null === (DD = this.unlisten) || void 0 === DD || DD.call(this), this.unlisten = null
       }
     }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

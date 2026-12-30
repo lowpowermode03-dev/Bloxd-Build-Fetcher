@@ -1,298 +1,298 @@
 export const id = 148;
 export const ids = [148];
 export const modules = {
-  10742: (mm, xm, Qm) => {
-    function am(mm, xm) {
-      return mm.active.reduce(((mm, xm) => mm + xm.cores), xm)
+  10791: (DD, ED, aD) => {
+    function cD(DD, ED) {
+      return DD.active.reduce(((DD, ED) => DD + ED.cores), ED)
     }
 
-    function Xm(mm, xm, Qm) {
-      const Xm = xm - mm.freeCores;
-      if (Xm <= 0) return null;
-      const Om = am(mm, xm);
-      if (mm.ownedCores < xm) return {
-        shortBy: Xm,
+    function mD(DD, ED, aD) {
+      const mD = ED - DD.freeCores;
+      if (mD <= 0) return null;
+      const kD = cD(DD, ED);
+      if (DD.ownedCores < ED) return {
+        shortBy: mD,
         kind: "ownTooFew",
-        owned: mm.ownedCores,
-        delegated: Om - xm,
-        upgradeTo: Om
+        owned: DD.ownedCores,
+        delegated: kD - ED,
+        upgradeTo: kD
       };
-      const nm = Om - mm.ownedCores;
-      let gm = 0;
-      const Ym = [],
-        cm = [];
-      for (const am of mm.active) am.unlocked || am.lockedUntil <= Qm ? (gm += am.cores, Ym.push(am)) : cm.push(am);
-      if (gm >= nm) return {
-        shortBy: Xm,
+      const TD = kD - DD.ownedCores;
+      let vD = 0;
+      const nD = [],
+        sD = [];
+      for (const cD of DD.active) cD.unlocked || cD.lockedUntil <= aD ? (vD += cD.cores, nD.push(cD)) : sD.push(cD);
+      if (vD >= TD) return {
+        shortBy: mD,
         kind: "freeable",
-        upgradeTo: Om
+        upgradeTo: kD
       };
-      cm.sort(((mm, xm) => mm.lockedUntil - xm.lockedUntil));
-      let Km = Qm;
-      for (const am of cm) {
-        if (gm >= nm && am.lockedUntil > Km) break;
-        Km = am.lockedUntil, Ym.push(am), gm += am.cores
+      sD.sort(((DD, ED) => DD.lockedUntil - ED.lockedUntil));
+      let ID = aD;
+      for (const cD of sD) {
+        if (vD >= TD && cD.lockedUntil > ID) break;
+        ID = cD.lockedUntil, nD.push(cD), vD += cD.cores
       }
-      Ym.sort(((mm, xm) => xm.cores - mm.cores));
-      const ym = [];
-      let em = 0,
-        Fm = 0;
-      for (const [am, Dm] of Ym.entries()) {
-        if (em >= nm) break;
-        ym.push(Dm), em += Dm.cores, Fm = am
+      nD.sort(((DD, ED) => ED.cores - DD.cores));
+      const uD = [];
+      let yD = 0,
+        SD = 0;
+      for (const [cD, jD] of nD.entries()) {
+        if (yD >= TD) break;
+        uD.push(jD), yD += jD.cores, SD = cD
       }
-      const bm = ym[ym.length - 1],
-        Vm = Ym.findLast(((mm, xm) => xm > Fm && em - bm.cores + mm.cores >= nm));
-      return void 0 !== Vm && (ym[ym.length - 1] = Vm), {
-        shortBy: Xm,
+      const CD = uD[uD.length - 1],
+        FD = nD.findLast(((DD, ED) => ED > SD && yD - CD.cores + DD.cores >= TD));
+      return void 0 !== FD && (uD[uD.length - 1] = FD), {
+        shortBy: mD,
         kind: "locked",
-        until: Km,
-        toEnd: ym,
-        upgradeTo: Om
+        until: ID,
+        toEnd: uD,
+        upgradeTo: kD
       }
     }
 
-    function Om(mm, xm) {
-      return xm && "ownTooFew" === (null === mm || void 0 === mm ? void 0 : mm.kind) && 0 === mm.owned && 0 === mm.delegated
+    function kD(DD, ED) {
+      return ED && "ownTooFew" === (null === DD || void 0 === DD ? void 0 : DD.kind) && 0 === DD.owned && 0 === DD.delegated
     }
 
-    function nm(mm) {
-      return "ownTooFew" === mm.kind && 0 === mm.owned && mm.delegated > 0
+    function TD(DD) {
+      return "ownTooFew" === DD.kind && 0 === DD.owned && DD.delegated > 0
     }
-    Qm.d(xm, {
-      d: () => Xm,
-      h: () => nm,
-      l: () => am,
-      m: () => Om
+    aD.d(ED, {
+      d: () => mD,
+      h: () => TD,
+      l: () => cD,
+      o: () => kD
     })
   },
-  10702: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      default: () => lm
+  10752: (DD, ED, aD) => {
+    aD.r(ED), aD.d(ED, {
+      default: () => iD
     });
-    var am = Qm(1349),
-      Xm = Qm.n(am),
-      Om = Qm(7907),
-      nm = Qm(54),
-      gm = Qm(10707),
-      Ym = Qm(10712),
-      cm = Qm(10719),
-      Km = Qm(10725),
-      ym = Qm(7912),
-      em = Qm(1469),
-      Fm = Qm(1835),
-      bm = Qm(1949),
-      Vm = Qm(10729),
-      Dm = Qm(1934),
-      um = Qm(7978),
-      Pm = Qm(1394),
-      tm = Qm(5737),
-      Jm = Qm(10734),
-      Am = Qm(10742),
-      Zm = Qm(10749),
-      km = Qm(10753),
-      om = Qm(10766),
-      Sm = Qm(5811),
-      Tm = Qm(10768),
-      rm = Qm(1375);
+    var cD = aD(1399),
+      mD = aD.n(cD),
+      kD = aD(7929),
+      TD = aD(70),
+      vD = aD(10754),
+      nD = aD(10758),
+      sD = aD(10769),
+      ID = aD(10778),
+      uD = aD(7934),
+      yD = aD(1522),
+      SD = aD(1911),
+      CD = aD(2025),
+      FD = aD(10786),
+      jD = aD(2012),
+      VD = aD(7986),
+      eD = aD(1454),
+      bD = aD(5658),
+      WD = aD(10789),
+      wD = aD(10791),
+      MD = aD(10795),
+      AD = aD(10798),
+      PD = aD(10807),
+      ND = aD(5756),
+      GD = aD(10810),
+      tD = aD(1435);
 
-    function dm(mm) {
+    function KD(DD) {
       let {
-        noneSold: xm,
-        startOnCores: Qm,
-        loadingLevels: am
-      } = mm;
+        noneSold: ED,
+        startOnCores: aD,
+        loadingLevels: cD
+      } = DD;
       const {
-        t: Xm
-      } = (0, em.A)(), {
-        plans: Om,
-        loadFailed: nm,
-        retry: gm,
-        purchaseUnderWay: Ym,
-        subscribeHeld: Km,
-        notice: ym,
-        subscribePlan: Fm
-      } = (0, cm.b)(Sm.c);
-      return nm ? (0, rm.jsx)(Tm.f, {
-        retry: gm
-      }) : 0 === (null === Om || void 0 === Om ? void 0 : Om.length) ? xm : null === Om && 0 === am.length ? null === xm ? null : (0, rm.jsx)("div", {
+        t: mD
+      } = (0, yD.H)(), {
+        plans: kD,
+        loadFailed: TD,
+        retry: vD,
+        purchaseUnderWay: nD,
+        subscribeHeld: ID,
+        notice: uD,
+        subscribePlan: SD
+      } = (0, sD.e)(ND.d);
+      return TD ? (0, tD.jsx)(GD.g, {
+        retry: vD
+      }) : 0 === (null === kD || void 0 === kD ? void 0 : kD.length) ? ED : null === kD && 0 === cD.length ? null === ED ? null : (0, tD.jsx)("div", {
         className: "MemberCoresPageMessage",
-        children: (0, rm.jsx)(bm.c, {})
-      }) : (0, rm.jsxs)("section", {
+        children: (0, tD.jsx)(CD.c, {})
+      }) : (0, tD.jsxs)("section", {
         className: "MemberCoresSection",
-        children: [(0, rm.jsx)("div", {
+        children: [(0, tD.jsx)("div", {
           className: "MemberCoresNote",
-          children: Xm("memberCores:getNote")
-        }), (0, rm.jsx)(Tm.d, {
-          plans: Om,
-          loadingLevels: am,
-          actionLabel: mm => Xm("payments:subscribe", {
-            price: mm
+          children: mD("memberCores:getNote")
+        }), (0, tD.jsx)(GD.e, {
+          plans: kD,
+          loadingLevels: cD,
+          actionLabel: DD => mD("payments:subscribe", {
+            price: DD
           }),
-          busy: Ym,
-          paymentPending: Km,
-          notice: ym,
+          busy: nD,
+          paymentPending: ID,
+          notice: uD,
           analyticsClick: {
             id: "store.buy",
             value: "memberCores"
           },
-          startOnCores: Qm,
-          onChoose: mm => {
-            Fm(mm, "memberCores")
+          startOnCores: aD,
+          onChoose: DD => {
+            SD(DD, "memberCores")
           }
         })]
       })
     }
-    var sm = Qm(2833),
-      Gm = Qm(10716),
-      fm = Qm(5942),
-      hm = Qm(1805),
-      Um = Qm(3062),
-      Nm = Qm(10760),
-      wm = Qm(10770);
+    var HD = aD(2883),
+      QD = aD(10762),
+      rD = aD(5903),
+      qD = aD(1870),
+      BD = aD(3132),
+      JD = aD(10800),
+      RD = aD(10816);
 
-    function Im(mm) {
+    function XD(DD) {
       let {
-        management: xm,
-        renewalMoves: Qm,
-        ownedCores: am,
-        delegations: Xm
-      } = mm;
+        management: ED,
+        renewalMoves: aD,
+        ownedCores: cD,
+        delegations: mD
+      } = DD;
       const {
-        t: Om,
-        selectedLanguage: gm
-      } = (0, em.A)(), [Km, ym] = (0, nm.useState)(!1), {
-        plans: Fm,
-        loadFailed: bm,
-        retry: Vm
-      } = (0, cm.b)(Sm.c), {
-        subscription: Dm,
-        levels: um,
-        movingTo: Pm
-      } = Qm, {
-        busy: tm,
-        change: Jm
-      } = xm, Am = mm => (0, Nm.d)(gm.code, mm, Dm.info.currentPeriodEnd), Zm = null === Fm ? null : (0, Ym.f)(Fm, um), km = um.every((mm => mm < am)), om = Dm.actions.planChangedToday;
-      return (0, rm.jsxs)("section", {
+        t: kD,
+        selectedLanguage: vD
+      } = (0, yD.H)(), [ID, uD] = (0, TD.useState)(!1), {
+        plans: SD,
+        loadFailed: CD,
+        retry: FD
+      } = (0, sD.e)(ND.d), {
+        subscription: jD,
+        levels: VD,
+        movingTo: eD
+      } = aD, {
+        busy: bD,
+        change: WD
+      } = ED, wD = DD => (0, JD.e)(vD.code, DD, jD.info.currentPeriodEnd), MD = null === SD ? null : (0, nD.f)(SD, VD), AD = VD.every((DD => DD < cD)), PD = jD.actions.planChangedToday;
+      return (0, tD.jsxs)("section", {
         className: "MemberCoresSection",
-        children: [null !== Pm && (0, rm.jsxs)("div", {
+        children: [null !== eD && (0, tD.jsxs)("div", {
           className: "MemberCoresNote",
-          children: [Om("memberCores:movingTo", {
-            cores: (0, sm.L)(Pm),
-            date: Am("memberCores:movingTo")
-          }), Dm.actions.cancelChangeAtRenewal && (0, rm.jsxs)(rm.Fragment, {
-            children: [" ", (0, rm.jsx)(Um.e, {
-              disabled: tm,
+          children: [kD("memberCores:movingTo", {
+            cores: (0, HD.L)(eD),
+            date: wD("memberCores:movingTo")
+          }), jD.actions.cancelChangeAtRenewal && (0, tD.jsxs)(tD.Fragment, {
+            children: [" ", (0, tD.jsx)(BD.e, {
+              disabled: bD,
               analyticsClick: {
                 id: "store.member_cores_renewal",
                 value: "keep"
               },
               onClick: () => {
-                Jm({
+                WD({
                   changeAtRenewalTo: null
                 })
               },
-              children: Om("memberCores:keepPlan", {
-                cores: (0, sm.L)(am)
+              children: kD("memberCores:keepPlan", {
+                cores: (0, HD.L)(cD)
               })
             })]
           })]
-        }), !Km && um.length > 0 && 0 !== (null === Zm || void 0 === Zm ? void 0 : Zm.length) && (0, rm.jsx)(Um.e, {
+        }), !ID && VD.length > 0 && 0 !== (null === MD || void 0 === MD ? void 0 : MD.length) && (0, tD.jsx)(BD.e, {
           className: "MemberCoresRenewalLink",
-          disabled: tm || om,
+          disabled: bD || PD,
           onClick: () => {
-            ym(!0)
+            uD(!0)
           },
-          children: km ? Om("memberCores:moveDown") : Om("memberCores:changeAtRenewal", {
-            date: Am("memberCores:changeAtRenewal")
+          children: AD ? kD("memberCores:moveDown") : kD("memberCores:changeAtRenewal", {
+            date: wD("memberCores:changeAtRenewal")
           })
-        }), Km && bm && (0, rm.jsx)(Tm.f, {
-          retry: Vm
-        }), Km && !bm && (0, rm.jsx)(Tm.d, {
-          plans: Zm,
-          loadingLevels: um,
-          actionLabel: () => Om("memberCores:moveOn", {
-            date: Am("memberCores:moveOn")
+        }), ID && CD && (0, tD.jsx)(GD.g, {
+          retry: FD
+        }), ID && !CD && (0, tD.jsx)(GD.e, {
+          plans: MD,
+          loadingLevels: VD,
+          actionLabel: () => kD("memberCores:moveOn", {
+            date: wD("memberCores:moveOn")
           }),
-          busy: tm,
+          busy: bD,
           notice: null,
-          closed: om,
+          closed: PD,
           analyticsClick: {
             id: "store.member_cores_renewal",
             value: "move"
           },
           quiet: !0,
-          startOnCores: Math.max(...um),
-          onChoose: mm => {
-            Jm({
-              changeAtRenewalTo: mm.pkg.productId
-            }, (() => async function(mm, xm, Qm, am, Xm) {
-              const Om = (0, sm.L)(mm.cores),
-                nm = (0, sm.L)(xm),
-                gm = Qm.length > 0,
-                Ym = 1 === Qm.length ? "memberCores:moveEnds_one" : "memberCores:moveEnds_other",
-                cm = (0, fm.f)(((mm, xm) => (0, em.u)(am, mm, xm)), mm.pkg, "long");
-              return !0 === await hm.NotificationProvider.showPromptPopup({
+          startOnCores: Math.max(...VD),
+          onChoose: DD => {
+            WD({
+              changeAtRenewalTo: DD.pkg.productId
+            }, (() => async function(DD, ED, aD, cD, mD) {
+              const kD = (0, HD.L)(DD.cores),
+                TD = (0, HD.L)(ED),
+                vD = aD.length > 0,
+                nD = 1 === aD.length ? "memberCores:moveEnds_one" : "memberCores:moveEnds_other",
+                sD = (0, rD.d)(((DD, ED) => (0, yD.z)(cD, DD, ED)), DD.pkg, "long");
+              return !0 === await qD.NotificationProvider.showPromptPopup({
                 title: "memberCores:moveTitle",
-                subtitle: gm ? Ym : "memberCores:moveKeeps",
+                subtitle: vD ? nD : "memberCores:moveKeeps",
                 textOpts: {
                   title: {
-                    cores: Om,
-                    date: (0, Nm.d)(am, "memberCores:moveTitle", Xm)
+                    cores: kD,
+                    date: (0, JD.e)(cD, "memberCores:moveTitle", mD)
                   },
-                  subtitle: gm ? {
-                    owned: nm,
-                    cores: Om,
-                    price: cm,
-                    memberships: (0, wm.c)(am, Ym, Qm)
+                  subtitle: vD ? {
+                    owned: TD,
+                    cores: kD,
+                    price: sD,
+                    memberships: (0, RD.e)(cD, nD, aD)
                   } : {
-                    owned: nm,
-                    cores: Om,
-                    price: cm
+                    owned: TD,
+                    cores: kD,
+                    price: sD
                   },
                   confirmText: {
-                    cores: Om
+                    cores: kD
                   },
                   cancelText: {
-                    cores: nm
+                    cores: TD
                   }
                 },
                 confirmText: "memberCores:moveConfirm",
                 confirmTooltip: "",
                 cancelText: "memberCores:keepPlan",
                 cancelTooltip: "",
-                tone: gm ? "destructive" : "neutral",
+                tone: vD ? "destructive" : "neutral",
                 unlockPointerKey: "memberCoresRenewalMove"
               }).getResult()
-            }(mm, am, (0, Gm.b)(Xm, mm.cores), gm.code, Dm.info.currentPeriodEnd))).then((mm => {
-              ym(mm)
+            }(DD, cD, (0, QD.e)(mD, DD.cores), vD.code, jD.info.currentPeriodEnd))).then((DD => {
+              uD(DD)
             }))
           }
         })]
       })
     }
-    var Em = Qm(10778),
-      Bm = Qm(6334);
+    var oD = aD(10818),
+      LD = aD(6326);
 
-    function pm(mm) {
-      var xm;
+    function xD(DD) {
+      var ED;
       let {
-        whereToLook: Qm
-      } = mm;
+        whereToLook: aD
+      } = DD;
       const {
-        t: am
-      } = (0, em.A)(), Xm = null !== (xm = (0, Zm.g)()) && void 0 !== xm ? xm : [];
-      return 0 !== Xm.length || Qm ? (0, rm.jsxs)("section", {
+        t: cD
+      } = (0, yD.H)(), mD = null !== (ED = (0, MD.i)()) && void 0 !== ED ? ED : [];
+      return 0 !== mD.length || aD ? (0, tD.jsxs)("section", {
         className: "MemberCoresSection",
-        children: [0 === Xm.length && (0, rm.jsx)("div", {
+        children: [0 === mD.length && (0, tD.jsx)("div", {
           className: "MemberCoresNote",
-          children: am("memberCores:emptyNote")
-        }), Xm.length > 0 && (0, rm.jsxs)(rm.Fragment, {
-          children: [(0, rm.jsx)("h2", {
+          children: cD("memberCores:emptyNote")
+        }), mD.length > 0 && (0, tD.jsxs)(tD.Fragment, {
+          children: [(0, tD.jsx)("h2", {
             className: "MemberCoresSectionTitle",
-            children: am("memberCores:storePitch")
-          }), (0, rm.jsx)(Jm.c, {
-            games: Xm,
+            children: cD("memberCores:storePitch")
+          }), (0, tD.jsx)(WD.d, {
+            games: mD,
             layout: "page",
             analyticsValue: "page_game"
           })]
@@ -300,200 +300,200 @@ export const modules = {
       }) : null
     }
 
-    function lm() {
-      var mm, xm, Qm, am, Jm;
+    function iD() {
+      var DD, ED, aD, cD, WD;
       const {
-        t: Sm
-      } = (0, em.A)(), {
-        isUserContextUpdating: Tm
-      } = (0, Pm.d)(), {
-        data: sm,
-        failed: Gm
-      } = (0, gm.g)(), fm = (0, Km.f)(Ym.n, !0), hm = (0, cm.h)(fm), Um = (0, cm.f)(fm), Nm = (0, Bm.e)(), wm = (0, um.h)(null !== (mm = null === Nm || void 0 === Nm ? void 0 : Nm.gamePath) && void 0 !== mm ? mm : null), [lm, Mm] = (0, nm.useState)(!1), im = null !== (xm = null === sm || void 0 === sm ? void 0 : sm.active) && void 0 !== xm ? xm : [], Wm = (0, Ym.j)(fm.subscription, null !== (Qm = null === Um || void 0 === Um ? void 0 : Um.movingTo) && void 0 !== Qm ? Qm : null, im), jm = fm.loaded && null === fm.subscription, qm = (0, Zm.k)(jm), zm = (0, gm.c)(sm, fm), Lm = null === sm && (!Gm || Tm), Cm = null !== sm && 0 === sm.ownedCores && 0 === im.length, Rm = null !== Nm && null !== sm && sm.freeCores >= Nm.cores, Hm = null === Nm || null === sm ? 0 : (0, Am.l)(sm, Nm.cores), mx = (0, rm.jsx)("div", {
+        t: ND
+      } = (0, yD.H)(), {
+        isUserContextUpdating: GD
+      } = (0, eD.d)(), {
+        data: HD,
+        failed: QD
+      } = (0, vD.h)(), rD = (0, ID.i)(nD.k, !0), qD = (0, sD.k)(rD), BD = (0, sD.g)(rD), JD = (0, LD.i)(), RD = (0, VD.d)(null !== (DD = null === JD || void 0 === JD ? void 0 : JD.gamePath) && void 0 !== DD ? DD : null), [iD, zD] = (0, TD.useState)(!1), fD = null !== (ED = null === HD || void 0 === HD ? void 0 : HD.active) && void 0 !== ED ? ED : [], lD = (0, nD.i)(rD.subscription, null !== (aD = null === BD || void 0 === BD ? void 0 : BD.movingTo) && void 0 !== aD ? aD : null, fD), hD = rD.loaded && null === rD.subscription, YD = (0, MD.l)(hD), UD = (0, vD.g)(HD, rD), pD = null === HD && (!QD || GD), gD = null !== HD && 0 === HD.ownedCores && 0 === fD.length, ZD = null !== JD && null !== HD && HD.freeCores >= JD.cores, OD = null === JD || null === HD ? 0 : (0, wD.l)(HD, JD.cores), dD = (0, tD.jsx)("div", {
         className: "MemberCoresPageMessage",
-        children: (0, rm.jsx)("div", {
+        children: (0, tD.jsx)("div", {
           className: "MemberCoresPageMessageText",
-          children: Sm("memberCores:noCores")
+          children: ND("memberCores:noCores")
         })
       });
-      return (0, rm.jsxs)("div", {
-        className: Xm()("MemberCoresPage", (0, Om.o)()),
-        children: [(0, rm.jsx)("div", {
+      return (0, tD.jsxs)("div", {
+        className: mD()("MemberCoresPage", (0, kD.p)()),
+        children: [(0, tD.jsx)("div", {
           className: "MemberCoresPageBackground",
-          children: (0, rm.jsx)("div", {
+          children: (0, tD.jsx)("div", {
             className: "MemberCoresPageBackgroundTexture",
             style: {
-              backgroundImage: `url(${ym})`
+              backgroundImage: `url(${uD})`
             }
           })
-        }), (0, rm.jsx)("div", {
+        }), (0, tD.jsx)("div", {
           className: "MemberCoresPageHeader",
-          children: (0, rm.jsx)(Dm.e, {
+          children: (0, tD.jsx)(jD.d, {
             padBack: !0,
-            onClick: wm,
-            children: (0, Bm.d)()
+            onClick: RD,
+            children: (0, LD.g)()
           })
-        }), (0, rm.jsxs)("div", {
+        }), (0, tD.jsxs)("div", {
           className: "MemberCoresPageBody",
-          children: [(0, rm.jsx)("h1", {
+          children: [(0, tD.jsx)("h1", {
             className: "MemberCoresPageTitle FullyFancyText",
-            children: Sm("memberCores:title")
-          }), Lm && (0, rm.jsx)("div", {
+            children: ND("memberCores:title")
+          }), pD && (0, tD.jsx)("div", {
             className: "MemberCoresPageMessage",
-            children: (0, rm.jsx)(bm.c, {})
-          }), null === sm && !Lm && (0, rm.jsxs)("div", {
+            children: (0, tD.jsx)(CD.c, {})
+          }), null === HD && !pD && (0, tD.jsxs)("div", {
             className: "MemberCoresPageMessage",
-            children: [(0, rm.jsx)(Fm.d, {
+            children: [(0, tD.jsx)(SD.e, {
               name: "face-dizzy"
-            }), (0, rm.jsx)("div", {
+            }), (0, tD.jsx)("div", {
               className: "MemberCoresPageMessageText",
-              children: Sm("memberCores:loadFailed")
-            }), (0, rm.jsx)(Dm.f, {
+              children: ND("memberCores:loadFailed")
+            }), (0, tD.jsx)(jD.h, {
               className: "MemberCoresButton",
-              loading: lm,
+              loading: iD,
               onClick: () => {
-                Mm(!0), gm.b.refresh().finally((() => {
-                  Mm(!1)
+                zD(!0), vD.d.refresh().finally((() => {
+                  zD(!1)
                 }))
               },
-              children: Sm("general:tryAgain")
+              children: ND("general:tryAgain")
             })]
-          }), null !== sm && (0, rm.jsxs)(rm.Fragment, {
-            children: [(sm.ownedCores > 0 || null !== fm.subscription || fm.loadFailed) && (0, rm.jsxs)("section", {
+          }), null !== HD && (0, tD.jsxs)(tD.Fragment, {
+            children: [(HD.ownedCores > 0 || null !== rD.subscription || rD.loadFailed) && (0, tD.jsxs)("section", {
               className: "MemberCoresSummary",
-              children: [sm.ownedCores > 0 && (0, rm.jsx)("div", {
+              children: [HD.ownedCores > 0 && (0, tD.jsx)("div", {
                 className: "MemberCoresCount",
-                children: (0, rm.jsx)(om.c, {
-                  mine: sm,
+                children: (0, tD.jsx)(PD.c, {
+                  mine: HD,
                   amountClassName: "MemberCoresCountFree"
                 })
-              }), (0, rm.jsx)(Vm.c, {
-                management: fm,
-                backsMemberships: im.length > 0
-              }), (null === (am = null !== Um && void 0 !== Um ? Um : hm) || void 0 === am ? void 0 : am.subscription.actions.planChangedToday) && (0, rm.jsx)("div", {
+              }), (0, tD.jsx)(FD.c, {
+                management: rD,
+                backsMemberships: fD.length > 0
+              }), (null === (cD = null !== BD && void 0 !== BD ? BD : qD) || void 0 === cD ? void 0 : cD.subscription.actions.planChangedToday) && (0, tD.jsx)("div", {
                 className: "MemberCoresNote",
-                children: Sm(tm.l)
+                children: ND(bD.f)
               })]
-            }), Rm && (0, rm.jsxs)("div", {
+            }), ZD && (0, tD.jsxs)("div", {
               className: "MemberCoresReturn",
-              children: [(0, rm.jsx)(Dm.l, {
+              children: [(0, tD.jsx)(jD.m, {
                 className: "MemberCoresButton MemberCoresReturnToJoin",
                 analyticsClick: {
                   id: "creator_purchase.back_to_join",
-                  value: Nm.sku
+                  value: JD.sku
                 },
-                onClick: wm,
-                children: Sm("memberCores:backToGame", {
-                  game: Nm.gameName
+                onClick: RD,
+                children: ND("memberCores:backToGame", {
+                  game: JD.gameName
                 })
-              }), (0, rm.jsx)("div", {
+              }), (0, tD.jsx)("div", {
                 className: "MemberCoresNote",
-                children: Sm("memberCores:joinOnReturn", {
-                  membership: Nm.membership
+                children: ND("memberCores:joinOnReturn", {
+                  membership: JD.membership
                 })
               })]
-            }), null !== Um && (0, rm.jsx)(Im, {
-              management: fm,
-              renewalMoves: Um,
-              ownedCores: sm.ownedCores,
-              delegations: im
-            }), im.length > 0 && (0, rm.jsxs)("section", {
+            }), null !== BD && (0, tD.jsx)(XD, {
+              management: rD,
+              renewalMoves: BD,
+              ownedCores: HD.ownedCores,
+              delegations: fD
+            }), fD.length > 0 && (0, tD.jsxs)("section", {
               className: "MemberCoresSection",
-              children: [(0, rm.jsx)("h2", {
+              children: [(0, tD.jsx)("h2", {
                 className: "MemberCoresSectionTitle",
-                children: Sm("memberCores:memberships")
-              }), zm && (0, rm.jsx)("div", {
+                children: ND("memberCores:memberships")
+              }), UD && (0, tD.jsx)("div", {
                 className: "MemberCoresNote",
-                children: Sm("memberCores:coresEnded")
-              }), (0, rm.jsx)("div", {
+                children: ND("memberCores:coresEnded")
+              }), (0, tD.jsx)("div", {
                 className: "MemberCoresList",
-                children: im.map((mm => {
-                  var xm;
-                  return (0, rm.jsx)(km.c, {
-                    delegation: mm,
-                    endsAt: null !== (xm = Wm.get(mm.delegationId)) && void 0 !== xm ? xm : null
-                  }, mm.delegationId)
+                children: fD.map((DD => {
+                  var ED;
+                  return (0, tD.jsx)(AD.d, {
+                    delegation: DD,
+                    endsAt: null !== (ED = lD.get(DD.delegationId)) && void 0 !== ED ? ED : null
+                  }, DD.delegationId)
                 }))
               })]
-            }), null !== hm && (0, rm.jsx)(Em.d, {
-              upgrading: hm,
-              startOnCores: Hm,
+            }), null !== qD && (0, tD.jsx)(oD.d, {
+              upgrading: qD,
+              startOnCores: OD,
               saysWhyClosed: !1
-            }), jm && (0, rm.jsx)(dm, {
-              noneSold: Cm ? mx : null,
-              startOnCores: Hm,
-              loadingLevels: null !== (Jm = null === qm || void 0 === qm ? void 0 : qm.levels) && void 0 !== Jm ? Jm : []
-            }), Cm && !jm && mx, (qm || sm.freeCores > 0) && !Rm && (0, rm.jsx)(pm, {
-              whereToLook: sm.freeCores > 0
+            }), hD && (0, tD.jsx)(KD, {
+              noneSold: gD ? dD : null,
+              startOnCores: OD,
+              loadingLevels: null !== (WD = null === YD || void 0 === YD ? void 0 : YD.levels) && void 0 !== WD ? WD : []
+            }), gD && !hD && dD, (YD || HD.freeCores > 0) && !ZD && (0, tD.jsx)(xD, {
+              whereToLook: HD.freeCores > 0
             })]
           })]
         })]
       })
     }
   },
-  10770: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => Xm
+  10816: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => mD
     });
-    var am = Qm(1469);
+    var cD = aD(1522);
 
-    function Xm(mm, xm, Qm) {
-      const Xm = (0, am.n)(mm, xm),
-        Om = Qm.map((mm => {
+    function mD(DD, ED, aD) {
+      const mD = (0, cD.p)(DD, ED),
+        kD = aD.map((DD => {
           let {
-            membershipName: xm,
-            game: Qm
-          } = mm;
-          return null === Qm ? xm : (0, am.u)(Xm, "memberCores:membershipInGame", {
-            membership: xm,
-            game: Qm.name
+            membershipName: ED,
+            game: aD
+          } = DD;
+          return null === aD ? ED : (0, cD.z)(mD, "memberCores:membershipInGame", {
+            membership: ED,
+            game: aD.name
           })
         }));
-      return new Intl.ListFormat(Xm, {
+      return new Intl.ListFormat(mD, {
         type: "conjunction"
-      }).format(Om)
+      }).format(kD)
     }
   },
-  8632: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => em
+  8683: (DD, ED, aD) => {
+    aD.d(ED, {
+      d: () => yD
     });
-    var am = Qm(1349),
-      Xm = Qm.n(am),
-      Om = Qm(1835),
-      nm = Qm(1949),
-      gm = Qm(6055),
-      Ym = Qm(822),
-      cm = Qm(6025),
-      Km = Qm(7164),
-      ym = Qm(1375);
+    var cD = aD(1399),
+      mD = aD.n(cD),
+      kD = aD(1911),
+      TD = aD(2025),
+      vD = aD(6015),
+      nD = aD(806),
+      sD = aD(5988),
+      ID = aD(7240),
+      uD = aD(1435);
 
-    function em(mm) {
+    function yD(DD) {
       let {
-        game: xm,
-        defer: Qm = !1
-      } = mm;
-      const am = (0, Ym.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        em = (0, cm.f)(xm, am),
-        Fm = (0, gm.c)(em, {
-          defer: Qm
+        game: ED,
+        defer: aD = !1
+      } = DD;
+      const cD = (0, nD.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        yD = (0, sD.f)(ED, cD),
+        SD = (0, vD.h)(yD, {
+          defer: aD
         }),
-        bm = void 0 !== Fm.blurhash;
-      return (0, ym.jsxs)("div", {
+        CD = void 0 !== SD.blurhash;
+      return (0, uD.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [Fm.isLoading && !bm && (0, ym.jsx)(nm.c, {
+        children: [SD.isLoading && !CD && (0, uD.jsx)(TD.c, {
           loaderType: "Secondary"
-        }), !Fm.failed && (null !== Fm.src || bm) && (0, ym.jsx)("div", {
-          className: Xm()("SchematicImage", Km.j, {
-            SchematicImageFadeIn: Fm.fadeIn && !bm
+        }), !SD.failed && (null !== SD.src || CD) && (0, uD.jsx)("div", {
+          className: mD()("SchematicImage", ID.m, {
+            SchematicImageFadeIn: SD.fadeIn && !CD
           }),
-          style: (0, Km.g)(Fm),
-          children: (0, ym.jsx)(Km.c, {
-            image: Fm
+          style: (0, ID.i)(SD),
+          children: (0, uD.jsx)(ID.e, {
+            image: SD
           })
-        }), Fm.failed && (0, ym.jsx)("div", {
+        }), SD.failed && (0, uD.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, ym.jsx)(Om.d, {
+          children: (0, uD.jsx)(kD.e, {
             name: "face-dizzy"
           })
         })]
@@ -502,4 +502,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

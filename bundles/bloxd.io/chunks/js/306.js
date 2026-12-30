@@ -1,39 +1,39 @@
 export const id = 306;
 export const ids = [306];
 export const modules = {
-  41923: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      CAPPED_COUNTS_VISIT_CAP: () => Om,
-      reportCappedWasmFailure: () => Ym,
-      reportUncappedWasmFailure: () => gm,
-      reportWasmCrash: () => Xm,
-      reportWasmFailure: () => nm
+  42304: (DD, ED, aD) => {
+    aD.r(ED), aD.d(ED, {
+      CAPPED_COUNTS_VISIT_CAP: () => kD,
+      reportCappedWasmFailure: () => nD,
+      reportUncappedWasmFailure: () => vD,
+      reportWasmCrash: () => mD,
+      reportWasmFailure: () => TD
     });
-    var am = Qm(2469);
+    var cD = aD(2536);
 
-    function Xm(mm) {
-      (0, am.reportClientError)("wasm_load", mm.message, mm.code)
+    function mD(DD) {
+      (0, cD.reportClientError)("wasm_load", DD.message, DD.code)
     }
-    const Om = am.MAX_ERRORS_PER_VISIT - 4;
+    const kD = cD.MAX_ERRORS_PER_VISIT - 4;
 
-    function nm(mm, xm, Qm, Xm) {
-      (0, am.reportClientError)(mm, xm, Qm, !1, am.MAX_ERRORS_PER_VISIT, {
-        context: Xm
+    function TD(DD, ED, aD, mD) {
+      (0, cD.reportClientError)(DD, ED, aD, !1, cD.MAX_ERRORS_PER_VISIT, {
+        context: mD
       })
     }
 
-    function gm(mm, xm, Qm, Xm) {
-      (0, am.reportClientError)(mm, xm, Qm, !1, 1 / 0, {
-        context: Xm
+    function vD(DD, ED, aD, mD) {
+      (0, cD.reportClientError)(DD, ED, aD, !1, 1 / 0, {
+        context: mD
       })
     }
 
-    function Ym(mm, xm, Qm, Xm) {
-      (0, am.reportClientError)(mm, xm, Qm, !1, Om, {
-        context: Xm
+    function nD(DD, ED, aD, mD) {
+      (0, cD.reportClientError)(DD, ED, aD, !1, kD, {
+        context: mD
       })
     }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

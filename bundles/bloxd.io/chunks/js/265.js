@@ -1,2445 +1,2445 @@
 export const id = 265;
 export const ids = [265];
 export const modules = {
-  14084: (mm, xm) => {
-    xm.discordURLBuilder = function(mm) {
-      var xm;
-      const Qm = (null === (xm = null === window || void 0 === window ? void 0 : window.location) || void 0 === xm ? void 0 : xm.hostname) || "localhost",
-        am = mm.hostname.split("."),
-        Xm = !mm.hostname.includes("trycloudflare.com") && !mm.hostname.includes("discordsays.com") && am.length > 2 ? `/${am[0]}` : "";
-      return mm.pathname.startsWith("/.proxy") ? `${mm.protocol}//${Qm}${Xm}${mm.pathname}${mm.search}` : `${mm.protocol}//${Qm}/.proxy/colyseus${Xm}${mm.pathname}${mm.search}`
+  14221: (DD, ED) => {
+    ED.discordURLBuilder = function(DD) {
+      var ED;
+      const aD = (null === (ED = null === window || void 0 === window ? void 0 : window.location) || void 0 === ED ? void 0 : ED.hostname) || "localhost",
+        cD = DD.hostname.split("."),
+        mD = !DD.hostname.includes("trycloudflare.com") && !DD.hostname.includes("discordsays.com") && cD.length > 2 ? `/${cD[0]}` : "";
+      return DD.pathname.startsWith("/.proxy") ? `${DD.protocol}//${aD}${mD}${DD.pathname}${DD.search}` : `${DD.protocol}//${aD}/.proxy/colyseus${mD}${DD.pathname}${DD.search}`
     }
   },
-  14071: (mm, xm, Qm) => {
-    var am, Xm, Om, nm, gm = Qm(13979),
-      Ym = Qm(14077),
-      cm = Qm(14037);
-    am = new WeakMap, Xm = new WeakMap, Om = new WeakMap, nm = new WeakMap, xm.Auth = class {
-      constructor(mm) {
-        this.http = mm, this.settings = {
+  14205: (DD, ED, aD) => {
+    var cD, mD, kD, TD, vD = aD(14120),
+      nD = aD(14212),
+      sD = aD(14171);
+    cD = new WeakMap, mD = new WeakMap, kD = new WeakMap, TD = new WeakMap, ED.Auth = class {
+      constructor(DD) {
+        this.http = DD, this.settings = {
           path: "/auth",
           key: "colyseus-auth-token"
-        }, am.set(this, !1), Xm.set(this, void 0), Om.set(this, void 0), nm.set(this, cm.createNanoEvents()), Ym.getItem(this.settings.key, (mm => this.token = mm))
+        }, cD.set(this, !1), mD.set(this, void 0), kD.set(this, void 0), TD.set(this, sD.createNanoEvents()), nD.getItem(this.settings.key, (DD => this.token = DD))
       }
-      set token(mm) {
-        this.http.authToken = mm
+      set token(DD) {
+        this.http.authToken = DD
       }
       get token() {
         return this.http.authToken
       }
-      onChange(mm) {
-        const xm = gm.__classPrivateFieldGet(this, nm, "f").on("change", mm);
-        return gm.__classPrivateFieldGet(this, am, "f") || gm.__classPrivateFieldSet(this, Xm, new Promise(((mm, xm) => {
-          this.getUserData().then((mm => {
-            this.emitChange(Object.assign(Object.assign({}, mm), {
+      onChange(DD) {
+        const ED = vD.__classPrivateFieldGet(this, TD, "f").on("change", DD);
+        return vD.__classPrivateFieldGet(this, cD, "f") || vD.__classPrivateFieldSet(this, mD, new Promise(((DD, ED) => {
+          this.getUserData().then((DD => {
+            this.emitChange(Object.assign(Object.assign({}, DD), {
               token: this.token
             }))
-          })).catch((mm => {
+          })).catch((DD => {
             this.emitChange({
               user: null,
               token: void 0
             })
           })).finally((() => {
-            mm()
+            DD()
           }))
-        })), "f"), gm.__classPrivateFieldSet(this, am, !0, "f"), xm
+        })), "f"), vD.__classPrivateFieldSet(this, cD, !0, "f"), ED
       }
       getUserData() {
-        return gm.__awaiter(this, void 0, void 0, (function*() {
+        return vD.__awaiter(this, void 0, void 0, (function*() {
           if (this.token) return (yield this.http.get(`${this.settings.path}/userdata`)).data;
           throw new Error("missing auth.token")
         }))
       }
-      registerWithEmailAndPassword(mm, xm, Qm) {
-        return gm.__awaiter(this, void 0, void 0, (function*() {
-          const am = (yield this.http.post(`${this.settings.path}/register`, {
+      registerWithEmailAndPassword(DD, ED, aD) {
+        return vD.__awaiter(this, void 0, void 0, (function*() {
+          const cD = (yield this.http.post(`${this.settings.path}/register`, {
             body: {
-              email: mm,
-              password: xm,
-              options: Qm
+              email: DD,
+              password: ED,
+              options: aD
             }
           })).data;
-          return this.emitChange(am), am
+          return this.emitChange(cD), cD
         }))
       }
-      signInWithEmailAndPassword(mm, xm) {
-        return gm.__awaiter(this, void 0, void 0, (function*() {
-          const Qm = (yield this.http.post(`${this.settings.path}/login`, {
+      signInWithEmailAndPassword(DD, ED) {
+        return vD.__awaiter(this, void 0, void 0, (function*() {
+          const aD = (yield this.http.post(`${this.settings.path}/login`, {
             body: {
-              email: mm,
-              password: xm
+              email: DD,
+              password: ED
             }
           })).data;
-          return this.emitChange(Qm), Qm
+          return this.emitChange(aD), aD
         }))
       }
-      signInAnonymously(mm) {
-        return gm.__awaiter(this, void 0, void 0, (function*() {
-          const xm = (yield this.http.post(`${this.settings.path}/anonymous`, {
+      signInAnonymously(DD) {
+        return vD.__awaiter(this, void 0, void 0, (function*() {
+          const ED = (yield this.http.post(`${this.settings.path}/anonymous`, {
             body: {
-              options: mm
+              options: DD
             }
           })).data;
-          return this.emitChange(xm), xm
+          return this.emitChange(ED), ED
         }))
       }
-      sendPasswordResetEmail(mm) {
-        return gm.__awaiter(this, void 0, void 0, (function*() {
+      sendPasswordResetEmail(DD) {
+        return vD.__awaiter(this, void 0, void 0, (function*() {
           return (yield this.http.post(`${this.settings.path}/forgot-password`, {
             body: {
-              email: mm
+              email: DD
             }
           })).data
         }))
       }
-      signInWithProvider(mm) {
-        return gm.__awaiter(this, arguments, void 0, (function*(mm) {
-          let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          return new Promise(((Qm, am) => {
-            const Xm = xm.width || 480,
-              nm = xm.height || 768,
-              Ym = this.token ? `?token=${this.token}` : "",
-              cm = `Login with ${mm[0].toUpperCase()+mm.substring(1)}`,
-              Km = this.http.client.getHttpEndpoint(`${xm.prefix||`${this.settings.path}/provider`}/${mm}${Ym}`),
-              ym = screen.width / 2 - Xm / 2,
-              em = screen.height / 2 - nm / 2;
-            gm.__classPrivateFieldSet(this, Om, window.open(Km, cm, "toolbar=no, location=no, directories=no, status=no, menubar=no, scrollbars=no, resizable=no, copyhistory=no, width=" + Xm + ", height=" + nm + ", top=" + em + ", left=" + ym), "f");
-            const Fm = mm => {
-                void 0 === mm.data.user && void 0 === mm.data.token || (clearInterval(bm), gm.__classPrivateFieldGet(this, Om, "f").close(), gm.__classPrivateFieldSet(this, Om, void 0, "f"), window.removeEventListener("message", Fm), void 0 !== mm.data.error ? am(mm.data.error) : (Qm(mm.data), this.emitChange(mm.data)))
+      signInWithProvider(DD) {
+        return vD.__awaiter(this, arguments, void 0, (function*(DD) {
+          let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+          return new Promise(((aD, cD) => {
+            const mD = ED.width || 480,
+              TD = ED.height || 768,
+              nD = this.token ? `?token=${this.token}` : "",
+              sD = `Login with ${DD[0].toUpperCase()+DD.substring(1)}`,
+              ID = this.http.client.getHttpEndpoint(`${ED.prefix||`${this.settings.path}/provider`}/${DD}${nD}`),
+              uD = screen.width / 2 - mD / 2,
+              yD = screen.height / 2 - TD / 2;
+            vD.__classPrivateFieldSet(this, kD, window.open(ID, sD, "toolbar=no, location=no, directories=no, status=no, menubar=no, scrollbars=no, resizable=no, copyhistory=no, width=" + mD + ", height=" + TD + ", top=" + yD + ", left=" + uD), "f");
+            const SD = DD => {
+                void 0 === DD.data.user && void 0 === DD.data.token || (clearInterval(CD), vD.__classPrivateFieldGet(this, kD, "f").close(), vD.__classPrivateFieldSet(this, kD, void 0, "f"), window.removeEventListener("message", SD), void 0 !== DD.data.error ? cD(DD.data.error) : (aD(DD.data), this.emitChange(DD.data)))
               },
-              bm = setInterval((() => {
-                gm.__classPrivateFieldGet(this, Om, "f") && !gm.__classPrivateFieldGet(this, Om, "f").closed || (gm.__classPrivateFieldSet(this, Om, void 0, "f"), am("bQ"), window.removeEventListener("message", Fm))
+              CD = setInterval((() => {
+                vD.__classPrivateFieldGet(this, kD, "f") && !vD.__classPrivateFieldGet(this, kD, "f").closed || (vD.__classPrivateFieldSet(this, kD, void 0, "f"), cD("ka"), window.removeEventListener("message", SD))
               }), 200);
-            window.addEventListener("message", Fm)
+            window.addEventListener("message", SD)
           }))
         }))
       }
       signOut() {
-        return gm.__awaiter(this, void 0, void 0, (function*() {
+        return vD.__awaiter(this, void 0, void 0, (function*() {
           this.emitChange({
             user: null,
             token: null
           })
         }))
       }
-      emitChange(mm) {
-        void 0 !== mm.token && (this.token = mm.token, null === mm.token ? Ym.removeItem(this.settings.key) : Ym.setItem(this.settings.key, mm.token)), gm.__classPrivateFieldGet(this, nm, "f").emit("change", mm)
+      emitChange(DD) {
+        void 0 !== DD.token && (this.token = DD.token, null === DD.token ? nD.removeItem(this.settings.key) : nD.setItem(this.settings.key, DD.token)), vD.__classPrivateFieldGet(this, TD, "f").emit("change", DD)
       }
     }
   },
-  13977: (mm, xm, Qm) => {
-    var am, Xm = Qm(13979),
-      Om = Qm(13983),
-      nm = Qm(13990),
-      gm = Qm(14060),
-      Ym = Qm(14071),
-      cm = Qm(14084);
-    class Km extends Error {
-      constructor(mm, xm) {
-        super(mm), this.code = xm, this.name = "MatchMakeError", Object.setPrototypeOf(this, Km.prototype)
+  14115: (DD, ED, aD) => {
+    var cD, mD = aD(14120),
+      kD = aD(14125),
+      TD = aD(14132),
+      vD = aD(14191),
+      nD = aD(14205),
+      sD = aD(14221);
+    class ID extends Error {
+      constructor(DD, ED) {
+        super(DD), this.code = ED, this.name = "MatchMakeError", Object.setPrototypeOf(this, ID.prototype)
       }
     }
-    const ym = "undefined" !== typeof window && "undefined" !== typeof(null === (am = null === window || void 0 === window ? void 0 : window.location) || void 0 === am ? void 0 : am.hostname) ? `${window.location.protocol.replace("http","ws")}//${window.location.hostname}${window.location.port&&`:${window.location.port}`}` : "ws://127.0.0.1:2567";
-    class em {
+    const uD = "undefined" !== typeof window && "undefined" !== typeof(null === (cD = null === window || void 0 === window ? void 0 : window.location) || void 0 === cD ? void 0 : cD.hostname) ? `${window.location.protocol.replace("http","ws")}//${window.location.hostname}${window.location.port&&`:${window.location.port}`}` : "ws://127.0.0.1:2567";
+    class yD {
       constructor() {
-        let mm = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : ym,
-          xm = arguments.length > 1 ? arguments[1] : void 0;
-        var Qm, am;
-        if ("string" === typeof mm) {
-          const xm = mm.startsWith("/") ? new URL(mm, ym) : new URL(mm),
-            Qm = "https:" === xm.protocol || "wss:" === xm.protocol,
-            am = Number(xm.port || (Qm ? 443 : 80));
+        let DD = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : uD,
+          ED = arguments.length > 1 ? arguments[1] : void 0;
+        var aD, cD;
+        if ("string" === typeof DD) {
+          const ED = DD.startsWith("/") ? new URL(DD, uD) : new URL(DD),
+            aD = "https:" === ED.protocol || "wss:" === ED.protocol,
+            cD = Number(ED.port || (aD ? 443 : 80));
           this.settings = {
-            hostname: xm.hostname,
-            pathname: xm.pathname,
-            port: am,
-            secure: Qm,
-            searchParams: xm.searchParams.toString() || void 0
+            hostname: ED.hostname,
+            pathname: ED.pathname,
+            port: cD,
+            secure: aD,
+            searchParams: ED.searchParams.toString() || void 0
           }
-        } else void 0 === mm.port && (mm.port = mm.secure ? 443 : 80), void 0 === mm.pathname && (mm.pathname = ""), this.settings = mm;
-        this.settings.pathname.endsWith("/") && (this.settings.pathname = this.settings.pathname.slice(0, -1)), this.http = new gm.HTTP(this, (null === xm || void 0 === xm ? void 0 : xm.headers) || {}), this.auth = new Ym.Auth(this.http), this.urlBuilder = null === xm || void 0 === xm ? void 0 : xm.urlBuilder, !this.urlBuilder && "undefined" !== typeof window && (null === (am = null === (Qm = null === window || void 0 === window ? void 0 : window.location) || void 0 === Qm ? void 0 : Qm.hostname) || void 0 === am ? void 0 : am.includes("discordsays.com")) && (this.urlBuilder = cm.discordURLBuilder, console.log("Colyseus SDK: Discord Embedded SDK detected. Using custom URL builder."))
+        } else void 0 === DD.port && (DD.port = DD.secure ? 443 : 80), void 0 === DD.pathname && (DD.pathname = ""), this.settings = DD;
+        this.settings.pathname.endsWith("/") && (this.settings.pathname = this.settings.pathname.slice(0, -1)), this.http = new vD.HTTP(this, (null === ED || void 0 === ED ? void 0 : ED.headers) || {}), this.auth = new nD.Auth(this.http), this.urlBuilder = null === ED || void 0 === ED ? void 0 : ED.urlBuilder, !this.urlBuilder && "undefined" !== typeof window && (null === (cD = null === (aD = null === window || void 0 === window ? void 0 : window.location) || void 0 === aD ? void 0 : aD.hostname) || void 0 === cD ? void 0 : cD.includes("discordsays.com")) && (this.urlBuilder = sD.discordURLBuilder, console.log("Colyseus SDK: Discord Embedded SDK detected. Using custom URL builder."))
       }
-      joinOrCreate(mm) {
-        return Xm.__awaiter(this, arguments, void 0, (function*(mm) {
-          let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-            Qm = arguments.length > 2 ? arguments[2] : void 0;
-          return yield this.createMatchMakeRequest("joinOrCreate", mm, xm, Qm)
+      joinOrCreate(DD) {
+        return mD.__awaiter(this, arguments, void 0, (function*(DD) {
+          let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+            aD = arguments.length > 2 ? arguments[2] : void 0;
+          return yield this.createMatchMakeRequest("joinOrCreate", DD, ED, aD)
         }))
       }
-      create(mm) {
-        return Xm.__awaiter(this, arguments, void 0, (function*(mm) {
-          let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-            Qm = arguments.length > 2 ? arguments[2] : void 0;
-          return yield this.createMatchMakeRequest("create", mm, xm, Qm)
+      create(DD) {
+        return mD.__awaiter(this, arguments, void 0, (function*(DD) {
+          let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+            aD = arguments.length > 2 ? arguments[2] : void 0;
+          return yield this.createMatchMakeRequest("create", DD, ED, aD)
         }))
       }
-      join(mm) {
-        return Xm.__awaiter(this, arguments, void 0, (function*(mm) {
-          let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-            Qm = arguments.length > 2 ? arguments[2] : void 0;
-          return yield this.createMatchMakeRequest("join", mm, xm, Qm)
+      join(DD) {
+        return mD.__awaiter(this, arguments, void 0, (function*(DD) {
+          let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+            aD = arguments.length > 2 ? arguments[2] : void 0;
+          return yield this.createMatchMakeRequest("join", DD, ED, aD)
         }))
       }
-      joinById(mm) {
-        return Xm.__awaiter(this, arguments, void 0, (function*(mm) {
-          let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-            Qm = arguments.length > 2 ? arguments[2] : void 0;
-          return yield this.createMatchMakeRequest("joinById", mm, xm, Qm)
+      joinById(DD) {
+        return mD.__awaiter(this, arguments, void 0, (function*(DD) {
+          let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+            aD = arguments.length > 2 ? arguments[2] : void 0;
+          return yield this.createMatchMakeRequest("joinById", DD, ED, aD)
         }))
       }
-      reconnect(mm, xm) {
-        return Xm.__awaiter(this, void 0, void 0, (function*() {
-          if ("string" === typeof mm && "string" === typeof xm) throw new Error("DEPRECATED: .reconnect() now only accepts 'reconnectionToken' as argument.\nYou can get this token from previously connected `room.reconnectionToken`");
-          const [Qm, am] = mm.split(":");
-          if (!Qm || !am) throw new Error("Invalid reconnection token format.\nThe format should be roomId:reconnectionToken");
-          return yield this.createMatchMakeRequest("reconnect", Qm, {
-            reconnectionToken: am
-          }, xm)
+      reconnect(DD, ED) {
+        return mD.__awaiter(this, void 0, void 0, (function*() {
+          if ("string" === typeof DD && "string" === typeof ED) throw new Error("DEPRECATED: .reconnect() now only accepts 'reconnectionToken' as argument.\nYou can get this token from previously connected `room.reconnectionToken`");
+          const [aD, cD] = DD.split(":");
+          if (!aD || !cD) throw new Error("Invalid reconnection token format.\nThe format should be roomId:reconnectionToken");
+          return yield this.createMatchMakeRequest("reconnect", aD, {
+            reconnectionToken: cD
+          }, ED)
         }))
       }
-      consumeSeatReservation(mm, xm, Qm) {
-        return Xm.__awaiter(this, void 0, void 0, (function*() {
-          const am = this.createRoom(mm.room.name, xm);
-          am.roomId = mm.room.roomId, am.sessionId = mm.sessionId;
-          const nm = {
-            sessionId: am.sessionId
+      consumeSeatReservation(DD, ED, aD) {
+        return mD.__awaiter(this, void 0, void 0, (function*() {
+          const cD = this.createRoom(DD.room.name, ED);
+          cD.roomId = DD.room.roomId, cD.sessionId = DD.sessionId;
+          const TD = {
+            sessionId: cD.sessionId
           };
-          mm.reconnectionToken && (nm.reconnectionToken = mm.reconnectionToken);
-          const gm = Qm || am;
-          return am.connect(this.buildEndpoint(mm.room, nm, mm.protocol), mm.devMode && (() => Xm.__awaiter(this, void 0, void 0, (function*() {
-            console.info(`[Colyseus devMode]: ${String.fromCodePoint(128260)} Re-establishing connection with room id '${am.roomId}'...`);
-            let Qm = 0;
-            const Om = () => Xm.__awaiter(this, void 0, void 0, (function*() {
-              Qm++;
+          DD.reconnectionToken && (TD.reconnectionToken = DD.reconnectionToken);
+          const vD = aD || cD;
+          return cD.connect(this.buildEndpoint(DD.room, TD, DD.protocol), DD.devMode && (() => mD.__awaiter(this, void 0, void 0, (function*() {
+            console.info(`[Colyseus devMode]: ${String.fromCodePoint(128260)} Re-establishing connection with room id '${cD.roomId}'...`);
+            let aD = 0;
+            const kD = () => mD.__awaiter(this, void 0, void 0, (function*() {
+              aD++;
               try {
-                yield this.consumeSeatReservation(mm, xm, gm), console.info(`[Colyseus devMode]: ${String.fromCodePoint(9989)} Successfully re-established connection with room '${am.roomId}'`)
-              } catch (Xm) {
-                Qm < 8 ? (console.info(`[Colyseus devMode]: ${String.fromCodePoint(128260)} retrying... (${Qm} out of 8)`), setTimeout(Om, 2e3)) : console.info(`[Colyseus devMode]: ${String.fromCodePoint(10060)} Failed to reconnect. Is your server running? Please check server logs.`)
+                yield this.consumeSeatReservation(DD, ED, vD), console.info(`[Colyseus devMode]: ${String.fromCodePoint(9989)} Successfully re-established connection with room '${cD.roomId}'`)
+              } catch (mD) {
+                aD < 8 ? (console.info(`[Colyseus devMode]: ${String.fromCodePoint(128260)} retrying... (${aD} out of 8)`), setTimeout(kD, 2e3)) : console.info(`[Colyseus devMode]: ${String.fromCodePoint(10060)} Failed to reconnect. Is your server running? Please check server logs.`)
               }
             }));
-            setTimeout(Om, 2e3)
-          }))), gm, mm, this.http.headers), new Promise(((mm, xm) => {
-            const Qm = (mm, Qm) => xm(new Om.ServerError(mm, Qm));
-            gm.onError.once(Qm), gm.onJoin.once((() => {
-              gm.onError.remove(Qm), setTimeout((() => {
+            setTimeout(kD, 2e3)
+          }))), vD, DD, this.http.headers), new Promise(((DD, ED) => {
+            const aD = (DD, aD) => ED(new kD.ServerError(DD, aD));
+            vD.onError.once(aD), vD.onJoin.once((() => {
+              vD.onError.remove(aD), setTimeout((() => {
                 try {
-                  const mm = [24, 157, 142, 243, 43, 236, 164, 144, 136, 11, 177, 197, 79, 31, 52, 152, 67, 217, 212, 191];
-                  mm && gm.Tk(128, new Uint8Array(mm))
+                  const DD = [24, 157, 142, 243, 43, 236, 164, 144, 136, 11, 177, 197, 79, 31, 52, 152, 67, 217, 212, 191];
+                  DD && vD.oN(128, new Uint8Array(DD))
                 } catch {}
-              }), 3e3), mm(gm)
+              }), 3e3), DD(vD)
             }))
           }))
         }))
       }
-      createMatchMakeRequest(mm, xm) {
-        return Xm.__awaiter(this, arguments, void 0, (function*(mm, xm) {
-          let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
-            am = arguments.length > 3 ? arguments[3] : void 0,
-            Xm = arguments.length > 4 ? arguments[4] : void 0;
-          const Om = (yield this.http.post(`matchmake/${mm}/${xm}`, {
+      createMatchMakeRequest(DD, ED) {
+        return mD.__awaiter(this, arguments, void 0, (function*(DD, ED) {
+          let aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
+            cD = arguments.length > 3 ? arguments[3] : void 0,
+            mD = arguments.length > 4 ? arguments[4] : void 0;
+          const kD = (yield this.http.post(`matchmake/${DD}/${ED}`, {
             headers: {
               "X-Requested-With": "XMLHtttpRequest",
               Accept: "application/json",
               "Content-Type": "application/json"
             },
-            body: JSON.stringify(Qm)
+            body: JSON.stringify(aD)
           })).data;
-          if (Om.error) throw new Km(Om.error, Om.code);
-          return "reconnect" === mm && (Om.reconnectionToken = Qm.reconnectionToken), yield this.consumeSeatReservation(Om, am, Xm)
+          if (kD.error) throw new ID(kD.error, kD.code);
+          return "reconnect" === DD && (kD.reconnectionToken = aD.reconnectionToken), yield this.consumeSeatReservation(kD, cD, mD)
         }))
       }
-      createRoom(mm, xm) {
-        return new nm.hF(mm, xm)
+      createRoom(DD, ED) {
+        return new TD.gC(DD, ED)
       }
-      buildEndpoint(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "ws",
-          am = this.settings.searchParams || "";
-        this.http.authToken && (xm._authToken = this.http.authToken);
-        for (const nm in xm) xm.hasOwnProperty(nm) && (am += (am ? "&" : "") + `${nm}=${xm[nm]}`);
-        "h3" === Qm && (Qm = "http");
-        let Xm = this.settings.secure ? `${Qm}s://` : `${Qm}://`;
-        mm.publicAddress ? Xm += `${mm.publicAddress}` : Xm += `${this.settings.hostname}${this.getEndpointPort()}${this.settings.pathname}`;
-        const Om = `${Xm}/${mm.processId}/${mm.roomId}?${am}`;
-        return this.urlBuilder ? this.urlBuilder(new URL(Om)) : Om
+      buildEndpoint(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "ws",
+          cD = this.settings.searchParams || "";
+        this.http.authToken && (ED._authToken = this.http.authToken);
+        for (const TD in ED) ED.hasOwnProperty(TD) && (cD += (cD ? "&" : "") + `${TD}=${ED[TD]}`);
+        "h3" === aD && (aD = "http");
+        let mD = this.settings.secure ? `${aD}s://` : `${aD}://`;
+        DD.publicAddress ? mD += `${DD.publicAddress}` : mD += `${this.settings.hostname}${this.getEndpointPort()}${this.settings.pathname}`;
+        const kD = `${mD}/${DD.processId}/${DD.roomId}?${cD}`;
+        return this.urlBuilder ? this.urlBuilder(new URL(kD)) : kD
       }
       getHttpEndpoint() {
-        let mm = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "";
-        const xm = mm.startsWith("/") ? mm : `/${mm}`;
-        let Qm = `${this.settings.secure?"https":"http"}://${this.settings.hostname}${this.getEndpointPort()}${this.settings.pathname}${xm}`;
-        return this.settings.searchParams && (Qm += `?${this.settings.searchParams}`), this.urlBuilder ? this.urlBuilder(new URL(Qm)) : Qm
+        let DD = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "";
+        const ED = DD.startsWith("/") ? DD : `/${DD}`;
+        let aD = `${this.settings.secure?"https":"http"}://${this.settings.hostname}${this.getEndpointPort()}${this.settings.pathname}${ED}`;
+        return this.settings.searchParams && (aD += `?${this.settings.searchParams}`), this.urlBuilder ? this.urlBuilder(new URL(aD)) : aD
       }
       getEndpointPort() {
         return 80 !== this.settings.port && 443 !== this.settings.port ? `:${this.settings.port}` : ""
       }
     }
-    em.VERSION = "0.16.22", xm.Client = em, xm.MatchMakeError = Km
+    yD.VERSION = "0.16.22", ED.Client = yD, ED.MatchMakeError = ID
   },
-  13993: (mm, xm, Qm) => {
-    var am = Qm(13995),
-      Xm = Qm(14012);
-    xm.Connection = class {
-      constructor(mm) {
-        if (this.events = {}, "h3" === mm) this.transport = new am.H3TransportTransport(this.events);
-        else this.transport = new Xm.WebSocketTransport(this.events)
+  14139: (DD, ED, aD) => {
+    var cD = aD(14142),
+      mD = aD(14156);
+    ED.Connection = class {
+      constructor(DD) {
+        if (this.events = {}, "h3" === DD) this.transport = new cD.H3TransportTransport(this.events);
+        else this.transport = new mD.WebSocketTransport(this.events)
       }
-      connect(mm, xm) {
-        this.transport.connect.call(this.transport, mm, xm)
+      connect(DD, ED) {
+        this.transport.connect.call(this.transport, DD, ED)
       }
-      send(mm) {
-        this.transport.send(mm)
+      send(DD) {
+        this.transport.send(DD)
       }
-      sendUnreliable(mm) {
-        this.transport.sendUnreliable(mm)
+      sendUnreliable(DD) {
+        this.transport.sendUnreliable(DD)
       }
-      close(mm, xm) {
-        this.transport.close(mm, xm)
+      close(DD, ED) {
+        this.transport.close(DD, ED)
       }
       get isOpen() {
         return this.transport.isOpen
       }
     }
   },
-  14060: (mm, xm, Qm) => {
-    var am = Qm(13983);
+  14191: (DD, ED, aD) => {
+    var cD = aD(14125);
 
-    function Xm(mm) {
-      var xm = Object.create(null);
-      return mm && Object.keys(mm).forEach((function(Qm) {
-        if ("default" !== Qm) {
-          var am = Object.getOwnPropertyDescriptor(mm, Qm);
-          Object.defineProperty(xm, Qm, am.get ? am : {
+    function mD(DD) {
+      var ED = Object.create(null);
+      return DD && Object.keys(DD).forEach((function(aD) {
+        if ("default" !== aD) {
+          var cD = Object.getOwnPropertyDescriptor(DD, aD);
+          Object.defineProperty(ED, aD, cD.get ? cD : {
             enumerable: !0,
             get: function() {
-              return mm[Qm]
+              return DD[aD]
             }
           })
         }
-      })), xm.default = mm, Object.freeze(xm)
+      })), ED.default = DD, Object.freeze(ED)
     }
-    var Om = Xm(Qm(14063));
-    xm.HTTP = class {
-      constructor(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        this.client = mm, this.headers = xm
+    var kD = mD(aD(14199));
+    ED.HTTP = class {
+      constructor(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        this.client = DD, this.headers = ED
       }
-      get(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        return this.request("get", mm, xm)
+      get(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        return this.request("get", DD, ED)
       }
-      post(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        return this.request("post", mm, xm)
+      post(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        return this.request("post", DD, ED)
       }
-      del(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        return this.request("del", mm, xm)
+      del(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        return this.request("del", DD, ED)
       }
-      put(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        return this.request("put", mm, xm)
+      put(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        return this.request("put", DD, ED)
       }
-      request(mm, xm) {
-        let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        return Om[mm](this.client.getHttpEndpoint(xm), this.getOptions(Qm)).catch((mm => {
-          var xm;
-          if (mm.aborted) throw new am.AbortError("Request aborted");
-          const Qm = mm.statusCode,
-            Xm = (null === (xm = mm.data) || void 0 === xm ? void 0 : xm.error) || mm.statusMessage || mm.message;
-          if (!Qm && !Xm) throw mm;
-          throw new am.ServerError(Qm, Xm)
+      request(DD, ED) {
+        let aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        return kD[DD](this.client.getHttpEndpoint(ED), this.getOptions(aD)).catch((DD => {
+          var ED;
+          if (DD.aborted) throw new cD.AbortError("Request aborted");
+          const aD = DD.statusCode,
+            mD = (null === (ED = DD.data) || void 0 === ED ? void 0 : ED.error) || DD.statusMessage || DD.message;
+          if (!aD && !mD) throw DD;
+          throw new cD.ServerError(aD, mD)
         }))
       }
-      getOptions(mm) {
-        return mm.headers = Object.assign({}, this.headers, mm.headers), this.authToken && (mm.headers.Authorization = `Bearer ${this.authToken}`), "undefined" !== typeof cc && cc.sys && cc.sys.isNative || (mm.withCredentials = !0), mm
+      getOptions(DD) {
+        return DD.headers = Object.assign({}, this.headers, DD.headers), this.authToken && (DD.headers.Authorization = `Bearer ${this.authToken}`), "undefined" !== typeof cc && cc.sys && cc.sys.isNative || (DD.withCredentials = !0), DD
       }
     }
   },
-  14023: (mm, xm) => {
-    var Qm, am;
-    xm.Protocol = void 0, (Qm = xm.Protocol || (xm.Protocol = {}))[Qm.HANDSHAKE = 9] = "HANDSHAKE", Qm[Qm.JOIN_ROOM = 10] = "JOIN_ROOM", Qm[Qm.ERROR = 11] = "ERROR", Qm[Qm.LEAVE_ROOM = 12] = "LEAVE_ROOM", Qm[Qm.ROOM_DATA = 13] = "ROOM_DATA", Qm[Qm.ROOM_STATE = 14] = "ROOM_STATE", Qm[Qm.ROOM_STATE_PATCH = 15] = "ROOM_STATE_PATCH", Qm[Qm.ROOM_DATA_SCHEMA = 16] = "ROOM_DATA_SCHEMA", Qm[Qm.ROOM_DATA_BYTES = 17] = "ROOM_DATA_BYTES", xm.ErrorCode = void 0, (am = xm.ErrorCode || (xm.ErrorCode = {}))[am.MATCHMAKE_NO_HANDLER = 4210] = "MATCHMAKE_NO_HANDLER", am[am.MATCHMAKE_INVALID_CRITERIA = 4211] = "MATCHMAKE_INVALID_CRITERIA", am[am.MATCHMAKE_INVALID_ROOM_ID = 4212] = "MATCHMAKE_INVALID_ROOM_ID", am[am.MATCHMAKE_UNHANDLED = 4213] = "MATCHMAKE_UNHANDLED", am[am.MATCHMAKE_EXPIRED = 4214] = "MATCHMAKE_EXPIRED", am[am.AUTH_FAILED = 4215] = "AUTH_FAILED", am[am.APPLICATION_ERROR = 4216] = "APPLICATION_ERROR"
+  14161: (DD, ED) => {
+    var aD, cD;
+    ED.Protocol = void 0, (aD = ED.Protocol || (ED.Protocol = {}))[aD.HANDSHAKE = 9] = "HANDSHAKE", aD[aD.JOIN_ROOM = 10] = "JOIN_ROOM", aD[aD.ERROR = 11] = "ERROR", aD[aD.LEAVE_ROOM = 12] = "LEAVE_ROOM", aD[aD.ROOM_DATA = 13] = "ROOM_DATA", aD[aD.ROOM_STATE = 14] = "ROOM_STATE", aD[aD.ROOM_STATE_PATCH = 15] = "ROOM_STATE_PATCH", aD[aD.ROOM_DATA_SCHEMA = 16] = "ROOM_DATA_SCHEMA", aD[aD.ROOM_DATA_BYTES = 17] = "ROOM_DATA_BYTES", ED.ErrorCode = void 0, (cD = ED.ErrorCode || (ED.ErrorCode = {}))[cD.MATCHMAKE_NO_HANDLER = 4210] = "MATCHMAKE_NO_HANDLER", cD[cD.MATCHMAKE_INVALID_CRITERIA = 4211] = "MATCHMAKE_INVALID_CRITERIA", cD[cD.MATCHMAKE_INVALID_ROOM_ID = 4212] = "MATCHMAKE_INVALID_ROOM_ID", cD[cD.MATCHMAKE_UNHANDLED = 4213] = "MATCHMAKE_UNHANDLED", cD[cD.MATCHMAKE_EXPIRED = 4214] = "MATCHMAKE_EXPIRED", cD[cD.AUTH_FAILED = 4215] = "AUTH_FAILED", cD[cD.APPLICATION_ERROR = 4216] = "APPLICATION_ERROR"
   },
-  13990: (mm, xm, Qm) => {
-    var am = Qm(13993),
-      Xm = Qm(14023),
-      Om = Qm(14028),
-      nm = Qm(14037),
-      gm = Qm(14045),
-      Ym = Qm(14004),
-      cm = Qm(14053),
-      Km = Qm(13983),
-      ym = Qm(14056);
-    class em {
-      constructor(mm, xm) {
-        this.onStateChange = gm.createSignal(), this.onError = gm.createSignal(), this.bJ = gm.createSignal(), this.onJoin = gm.createSignal(), this.hasJoined = !1, this.onMessageHandlers = nm.createNanoEvents(), this.roomId = null, this.name = mm, this.packr = new ym.Packr, this.packr.encode(void 0), xm && (this.jV = new(Om.getSerializer("schema")), this.rootSchema = xm, this.jV.state = new xm), this.onError(((mm, xm) => {
-          var Qm;
-          return null === (Qm = console.warn) || void 0 === Qm ? void 0 : Qm.call(console, `colyseus.js - onError => (${mm}) ${xm}`)
-        })), this.bJ((() => this.Wy()))
+  14132: (DD, ED, aD) => {
+    var cD = aD(14139),
+      mD = aD(14161),
+      kD = aD(14167),
+      TD = aD(14171),
+      vD = aD(14174),
+      nD = aD(14151),
+      sD = aD(14177),
+      ID = aD(14125),
+      uD = aD(14185);
+    class yD {
+      constructor(DD, ED) {
+        this.onStateChange = vD.createSignal(), this.onError = vD.createSignal(), this.zW = vD.createSignal(), this.onJoin = vD.createSignal(), this.hasJoined = !1, this.onMessageHandlers = TD.createNanoEvents(), this.roomId = null, this.name = DD, this.packr = new uD.Packr, this.packr.encode(void 0), ED && (this.jV = new(kD.getSerializer("schema")), this.rootSchema = ED, this.jV.state = new ED), this.onError(((DD, ED) => {
+          var aD;
+          return null === (aD = console.warn) || void 0 === aD ? void 0 : aD.call(console, `colyseus.js - onError => (${DD}) ${ED}`)
+        })), this.zW((() => this.ly()))
       }
-      connect(mm, xm) {
-        let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this,
-          Xm = arguments.length > 3 ? arguments[3] : void 0,
-          Om = arguments.length > 4 ? arguments[4] : void 0;
-        const nm = new am.Connection(Xm.protocol);
-        if (Qm.connection = nm, nm.events.onmessage = em.prototype.onMessageCallback.bind(Qm), nm.events.onclose = function(mm) {
-            var am;
-            if (!Qm.hasJoined) return null === (am = console.warn) || void 0 === am || am.call(console, `Room connection was closed unexpectedly (${mm.code}): ${mm.reason}`), void Qm.onError.invoke(mm.code, mm.reason);
-            mm.code === Km.CloseCode.DEVMODE_RESTART && xm ? xm() : (Qm.bJ.invoke(mm.code, mm.reason), Qm.destroy())
-          }, nm.events.onerror = function(mm) {
-            var xm;
-            null === (xm = console.warn) || void 0 === xm || xm.call(console, `Room, onError (${mm.code}): ${mm.reason}`), Qm.onError.invoke(mm.code, mm.reason)
-          }, "h3" === Xm.protocol) {
-          const xm = new URL(mm);
-          nm.connect(xm.origin, Xm)
-        } else nm.connect(mm, Om)
+      connect(DD, ED) {
+        let aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this,
+          mD = arguments.length > 3 ? arguments[3] : void 0,
+          kD = arguments.length > 4 ? arguments[4] : void 0;
+        const TD = new cD.Connection(mD.protocol);
+        if (aD.connection = TD, TD.events.onmessage = yD.prototype.onMessageCallback.bind(aD), TD.events.onclose = function(DD) {
+            var cD;
+            if (!aD.hasJoined) return null === (cD = console.warn) || void 0 === cD || cD.call(console, `Room connection was closed unexpectedly (${DD.code}): ${DD.reason}`), void aD.onError.invoke(DD.code, DD.reason);
+            DD.code === ID.CloseCode.DEVMODE_RESTART && ED ? ED() : (aD.zW.invoke(DD.code, DD.reason), aD.destroy())
+          }, TD.events.onerror = function(DD) {
+            var ED;
+            null === (ED = console.warn) || void 0 === ED || ED.call(console, `Room, onError (${DD.code}): ${DD.reason}`), aD.onError.invoke(DD.code, DD.reason)
+          }, "h3" === mD.protocol) {
+          const ED = new URL(DD);
+          TD.connect(ED.origin, mD)
+        } else TD.connect(DD, kD)
       }
       leave() {
-        let mm = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-        return new Promise((xm => {
-          this.bJ((mm => xm(mm))), this.connection ? mm ? (this.packr.buffer[0] = Xm.Protocol.LEAVE_ROOM, this.connection.send(this.packr.buffer.subarray(0, 1))) : this.connection.close() : this.bJ.invoke(Km.CloseCode.CONSENTED)
+        let DD = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+        return new Promise((ED => {
+          this.zW((DD => ED(DD))), this.connection ? DD ? (this.packr.buffer[0] = mD.Protocol.LEAVE_ROOM, this.connection.send(this.packr.buffer.subarray(0, 1))) : this.connection.close() : this.zW.invoke(ID.CloseCode.CONSENTED)
         }))
       }
-      My(mm, xm) {
-        return this.onMessageHandlers.on(this.getMessageHandlerKey(mm), xm)
+      iy(DD, ED) {
+        return this.onMessageHandlers.on(this.getMessageHandlerKey(DD), ED)
       }
-      send(mm, xm) {
-        const Qm = {
+      send(DD, ED) {
+        const aD = {
           offset: 1
         };
-        this.packr.buffer[0] = Xm.Protocol.ROOM_DATA, "string" === typeof mm ? Ym.encode.string(this.packr.buffer, mm, Qm) : Ym.encode.number(this.packr.buffer, mm, Qm), this.packr.position = 0;
-        const am = void 0 !== xm ? this.packr.pack(xm, 2048 + Qm.offset) : this.packr.buffer.subarray(0, Qm.offset);
-        this.connection.send(am)
+        this.packr.buffer[0] = mD.Protocol.ROOM_DATA, "string" === typeof DD ? nD.encode.string(this.packr.buffer, DD, aD) : nD.encode.number(this.packr.buffer, DD, aD), this.packr.position = 0;
+        const cD = void 0 !== ED ? this.packr.pack(ED, 2048 + aD.offset) : this.packr.buffer.subarray(0, aD.offset);
+        this.connection.send(cD)
       }
-      sendUnreliable(mm, xm) {
-        const Qm = {
+      sendUnreliable(DD, ED) {
+        const aD = {
           offset: 1
         };
-        this.packr.buffer[0] = Xm.Protocol.ROOM_DATA, "string" === typeof mm ? Ym.encode.string(this.packr.buffer, mm, Qm) : Ym.encode.number(this.packr.buffer, mm, Qm), this.packr.position = 0;
-        const am = void 0 !== xm ? this.packr.pack(xm, 2048 + Qm.offset) : this.packr.buffer.subarray(0, Qm.offset);
-        this.connection.sendUnreliable(am)
+        this.packr.buffer[0] = mD.Protocol.ROOM_DATA, "string" === typeof DD ? nD.encode.string(this.packr.buffer, DD, aD) : nD.encode.number(this.packr.buffer, DD, aD), this.packr.position = 0;
+        const cD = void 0 !== ED ? this.packr.pack(ED, 2048 + aD.offset) : this.packr.buffer.subarray(0, aD.offset);
+        this.connection.sendUnreliable(cD)
       }
-      Tk(mm, xm) {
-        const Qm = {
+      oN(DD, ED) {
+        const aD = {
           offset: 1
         };
-        if (this.packr.buffer[0] = Xm.Protocol.ROOM_DATA_BYTES, "string" === typeof mm ? Ym.encode.string(this.packr.buffer, mm, Qm) : Ym.encode.number(this.packr.buffer, mm, Qm), xm.byteLength + Qm.offset > this.packr.buffer.byteLength) {
-          const mm = new Uint8Array(Qm.offset + xm.byteLength);
-          mm.set(this.packr.buffer), this.packr.useBuffer(mm)
+        if (this.packr.buffer[0] = mD.Protocol.ROOM_DATA_BYTES, "string" === typeof DD ? nD.encode.string(this.packr.buffer, DD, aD) : nD.encode.number(this.packr.buffer, DD, aD), ED.byteLength + aD.offset > this.packr.buffer.byteLength) {
+          const DD = new Uint8Array(aD.offset + ED.byteLength);
+          DD.set(this.packr.buffer), this.packr.useBuffer(DD)
         }
-        this.packr.buffer.set(xm, Qm.offset), this.connection.send(this.packr.buffer.subarray(0, Qm.offset + xm.byteLength))
+        this.packr.buffer.set(ED, aD.offset), this.connection.send(this.packr.buffer.subarray(0, aD.offset + ED.byteLength))
       }
       get state() {
         return this.jV.getState()
       }
-      Wy() {
-        this.onJoin.clear(), this.onStateChange.clear(), this.onError.clear(), this.bJ.clear(), this.onMessageHandlers.events = {}, this.jV instanceof cm.JN && (this.jV.Qy.root.callbacks = {})
+      ly() {
+        this.onJoin.clear(), this.onStateChange.clear(), this.onError.clear(), this.zW.clear(), this.onMessageHandlers.events = {}, this.jV instanceof sD.Fq && (this.jV.Ty.root.callbacks = {})
       }
-      onMessageCallback(mm) {
-        const xm = new Uint8Array(mm.data),
-          Qm = {
+      onMessageCallback(DD) {
+        const ED = new Uint8Array(DD.data),
+          aD = {
             offset: 1
           },
-          am = xm[0];
-        if (am === Xm.Protocol.JOIN_ROOM) {
-          const mm = Ym.decode.utf8Read(xm, Qm, xm[Qm.offset++]);
-          if (this.serializerId = Ym.decode.utf8Read(xm, Qm, xm[Qm.offset++]), !this.jV) {
-            const mm = Om.getSerializer(this.serializerId);
-            this.jV = new mm
+          cD = ED[0];
+        if (cD === mD.Protocol.JOIN_ROOM) {
+          const DD = nD.decode.utf8Read(ED, aD, ED[aD.offset++]);
+          if (this.serializerId = nD.decode.utf8Read(ED, aD, ED[aD.offset++]), !this.jV) {
+            const DD = kD.getSerializer(this.serializerId);
+            this.jV = new DD
           }
-          xm.byteLength > Qm.offset && this.jV.handshake && this.jV.handshake(xm, Qm), this.reconnectionToken = `${this.roomId}:${mm}`, this.hasJoined = !0, this.onJoin.invoke(), this.packr.buffer[0] = Xm.Protocol.JOIN_ROOM, this.connection.send(this.packr.buffer.subarray(0, 1))
-        } else if (am === Xm.Protocol.ERROR) {
-          const mm = Ym.decode.number(xm, Qm),
-            am = Ym.decode.string(xm, Qm);
-          this.onError.invoke(mm, am)
-        } else if (am === Xm.Protocol.LEAVE_ROOM) this.leave();
-        else if (am === Xm.Protocol.ROOM_STATE) this.jV.setState(xm, Qm), this.onStateChange.invoke(this.jV.getState());
-        else if (am === Xm.Protocol.ROOM_STATE_PATCH) this.jV.patch(xm, Qm), this.onStateChange.invoke(this.jV.getState());
-        else if (am === Xm.Protocol.ROOM_DATA) {
-          const mm = Ym.decode.stringCheck(xm, Qm) ? Ym.decode.string(xm, Qm) : Ym.decode.number(xm, Qm),
-            am = xm.byteLength > Qm.offset ? ym.unpack(xm, {
-              start: Qm.offset
+          ED.byteLength > aD.offset && this.jV.handshake && this.jV.handshake(ED, aD), this.reconnectionToken = `${this.roomId}:${DD}`, this.hasJoined = !0, this.onJoin.invoke(), this.packr.buffer[0] = mD.Protocol.JOIN_ROOM, this.connection.send(this.packr.buffer.subarray(0, 1))
+        } else if (cD === mD.Protocol.ERROR) {
+          const DD = nD.decode.number(ED, aD),
+            cD = nD.decode.string(ED, aD);
+          this.onError.invoke(DD, cD)
+        } else if (cD === mD.Protocol.LEAVE_ROOM) this.leave();
+        else if (cD === mD.Protocol.ROOM_STATE) this.jV.setState(ED, aD), this.onStateChange.invoke(this.jV.getState());
+        else if (cD === mD.Protocol.ROOM_STATE_PATCH) this.jV.patch(ED, aD), this.onStateChange.invoke(this.jV.getState());
+        else if (cD === mD.Protocol.ROOM_DATA) {
+          const DD = nD.decode.stringCheck(ED, aD) ? nD.decode.string(ED, aD) : nD.decode.number(ED, aD),
+            cD = ED.byteLength > aD.offset ? uD.unpack(ED, {
+              start: aD.offset
             }) : void 0;
-          this.dispatchMessage(mm, am)
-        } else if (am === Xm.Protocol.ROOM_DATA_BYTES) {
-          const mm = Ym.decode.stringCheck(xm, Qm) ? Ym.decode.string(xm, Qm) : Ym.decode.number(xm, Qm);
-          this.dispatchMessage(mm, xm.subarray(Qm.offset))
+          this.dispatchMessage(DD, cD)
+        } else if (cD === mD.Protocol.ROOM_DATA_BYTES) {
+          const DD = nD.decode.stringCheck(ED, aD) ? nD.decode.string(ED, aD) : nD.decode.number(ED, aD);
+          this.dispatchMessage(DD, ED.subarray(aD.offset))
         }
       }
-      dispatchMessage(mm, xm) {
-        var Qm;
-        const am = this.getMessageHandlerKey(mm);
-        this.onMessageHandlers.events[am] ? this.onMessageHandlers.emit(am, xm) : this.onMessageHandlers.events["*"] ? this.onMessageHandlers.emit("*", mm, xm) : null === (Qm = console.warn) || void 0 === Qm || Qm.call(console, `colyseus.js: onMessage() not registered for type '${mm}'.`)
+      dispatchMessage(DD, ED) {
+        var aD;
+        const cD = this.getMessageHandlerKey(DD);
+        this.onMessageHandlers.events[cD] ? this.onMessageHandlers.emit(cD, ED) : this.onMessageHandlers.events["*"] ? this.onMessageHandlers.emit("*", DD, ED) : null === (aD = console.warn) || void 0 === aD || aD.call(console, `colyseus.js: onMessage() not registered for type '${DD}'.`)
       }
       destroy() {
         this.jV && this.jV.teardown()
       }
-      getMessageHandlerKey(mm) {
-        switch (typeof mm) {
+      getMessageHandlerKey(DD) {
+        switch (typeof DD) {
           case "string":
-            return mm;
+            return DD;
           case "number":
-            return `i${mm}`;
+            return `i${DD}`;
           default:
             throw new Error("invalid message type.")
         }
       }
     }
-    xm.hF = em
+    ED.gC = yD
   },
-  14077: (mm, xm, Qm) => {
-    var am = Qm(13979);
-    let Xm;
+  14212: (DD, ED, aD) => {
+    var cD = aD(14120);
+    let mD;
 
-    function Om() {
-      if (!Xm) try {
-        Xm = "undefined" !== typeof cc && cc.sys && cc.sys.localStorage ? cc.sys.localStorage : window.localStorage
-      } catch (mm) {}
-      return Xm || "undefined" === typeof globalThis.indexedDB || (Xm = new nm), Xm || (Xm = {
+    function kD() {
+      if (!mD) try {
+        mD = "undefined" !== typeof cc && cc.sys && cc.sys.localStorage ? cc.sys.localStorage : window.localStorage
+      } catch (DD) {}
+      return mD || "undefined" === typeof globalThis.indexedDB || (mD = new TD), mD || (mD = {
         cache: {},
-        setItem: function(mm, xm) {
-          this.cache[mm] = xm
+        setItem: function(DD, ED) {
+          this.cache[DD] = ED
         },
-        getItem: function(mm) {
-          this.cache[mm]
+        getItem: function(DD) {
+          this.cache[DD]
         },
-        removeItem: function(mm) {
-          delete this.cache[mm]
+        removeItem: function(DD) {
+          delete this.cache[DD]
         }
-      }), Xm
+      }), mD
     }
-    class nm {
+    class TD {
       constructor() {
-        this.dbPromise = new Promise((mm => {
-          const xm = indexedDB.open("_colyseus_storage", 1);
-          xm.onupgradeneeded = () => xm.result.createObjectStore("store"), xm.onsuccess = () => mm(xm.result)
+        this.dbPromise = new Promise((DD => {
+          const ED = indexedDB.open("_colyseus_storage", 1);
+          ED.onupgradeneeded = () => ED.result.createObjectStore("store"), ED.onsuccess = () => DD(ED.result)
         }))
       }
-      tx(mm, xm) {
-        return am.__awaiter(this, void 0, void 0, (function*() {
-          const Qm = (yield this.dbPromise).transaction("store", mm).objectStore("store");
-          return xm(Qm)
+      tx(DD, ED) {
+        return cD.__awaiter(this, void 0, void 0, (function*() {
+          const aD = (yield this.dbPromise).transaction("store", DD).objectStore("store");
+          return ED(aD)
         }))
       }
-      setItem(mm, xm) {
-        return this.tx("readwrite", (Qm => Qm.put(xm, mm))).then()
+      setItem(DD, ED) {
+        return this.tx("readwrite", (aD => aD.put(ED, DD))).then()
       }
-      getItem(mm) {
-        return am.__awaiter(this, void 0, void 0, (function*() {
-          const xm = yield this.tx("readonly", (xm => xm.get(mm)));
-          return new Promise((mm => {
-            xm.onsuccess = () => mm(xm.result)
+      getItem(DD) {
+        return cD.__awaiter(this, void 0, void 0, (function*() {
+          const ED = yield this.tx("readonly", (ED => ED.get(DD)));
+          return new Promise((DD => {
+            ED.onsuccess = () => DD(ED.result)
           }))
         }))
       }
-      removeItem(mm) {
-        return this.tx("readwrite", (xm => xm.delete(mm))).then()
+      removeItem(DD) {
+        return this.tx("readwrite", (ED => ED.delete(DD))).then()
       }
     }
-    xm.getItem = function(mm, xm) {
-      const Qm = Om().getItem(mm);
-      "undefined" !== typeof Promise && Qm instanceof Promise ? Qm.then((mm => xm(mm))) : xm(Qm)
-    }, xm.removeItem = function(mm) {
-      Om().removeItem(mm)
-    }, xm.setItem = function(mm, xm) {
-      Om().setItem(mm, xm)
+    ED.getItem = function(DD, ED) {
+      const aD = kD().getItem(DD);
+      "undefined" !== typeof Promise && aD instanceof Promise ? aD.then((DD => ED(DD))) : ED(aD)
+    }, ED.removeItem = function(DD) {
+      kD().removeItem(DD)
+    }, ED.setItem = function(DD, ED) {
+      kD().setItem(DD, ED)
     }
   },
-  14037: (mm, xm) => {
-    xm.createNanoEvents = () => ({
-      emit(mm) {
-        let xm = this.events[mm] || [];
-        for (var Qm = arguments.length, am = new Array(Qm > 1 ? Qm - 1 : 0), Xm = 1; Xm < Qm; Xm++) am[Xm - 1] = arguments[Xm];
-        for (let Om = 0, nm = xm.length; Om < nm; Om++) xm[Om](...am)
+  14171: (DD, ED) => {
+    ED.createNanoEvents = () => ({
+      emit(DD) {
+        let ED = this.events[DD] || [];
+        for (var aD = arguments.length, cD = new Array(aD > 1 ? aD - 1 : 0), mD = 1; mD < aD; mD++) cD[mD - 1] = arguments[mD];
+        for (let kD = 0, TD = ED.length; kD < TD; kD++) ED[kD](...cD)
       },
       events: {},
-      on(mm, xm) {
-        var Qm;
-        return (null === (Qm = this.events[mm]) || void 0 === Qm ? void 0 : Qm.push(xm)) || (this.events[mm] = [xm]), () => {
-          var Qm;
-          this.events[mm] = null === (Qm = this.events[mm]) || void 0 === Qm ? void 0 : Qm.filter((mm => xm !== mm))
+      on(DD, ED) {
+        var aD;
+        return (null === (aD = this.events[DD]) || void 0 === aD ? void 0 : aD.push(ED)) || (this.events[DD] = [ED]), () => {
+          var aD;
+          this.events[DD] = null === (aD = this.events[DD]) || void 0 === aD ? void 0 : aD.filter((DD => ED !== DD))
         }
       }
     })
   },
-  14045: (mm, xm) => {
-    class Qm {
+  14174: (DD, ED) => {
+    class aD {
       constructor() {
         this.handlers = []
       }
-      register(mm) {
-        return this.handlers.push(mm), this
+      register(DD) {
+        return this.handlers.push(DD), this
       }
       invoke() {
-        for (var mm = arguments.length, xm = new Array(mm), Qm = 0; Qm < mm; Qm++) xm[Qm] = arguments[Qm];
-        this.handlers.forEach((mm => mm.apply(this, xm)))
+        for (var DD = arguments.length, ED = new Array(DD), aD = 0; aD < DD; aD++) ED[aD] = arguments[aD];
+        this.handlers.forEach((DD => DD.apply(this, ED)))
       }
       invokeAsync() {
-        for (var mm = arguments.length, xm = new Array(mm), Qm = 0; Qm < mm; Qm++) xm[Qm] = arguments[Qm];
-        return Promise.all(this.handlers.map((mm => mm.apply(this, xm))))
+        for (var DD = arguments.length, ED = new Array(DD), aD = 0; aD < DD; aD++) ED[aD] = arguments[aD];
+        return Promise.all(this.handlers.map((DD => DD.apply(this, ED))))
       }
-      remove(mm) {
-        const xm = this.handlers.indexOf(mm);
-        this.handlers[xm] = this.handlers[this.handlers.length - 1], this.handlers.pop()
+      remove(DD) {
+        const ED = this.handlers.indexOf(DD);
+        this.handlers[ED] = this.handlers[this.handlers.length - 1], this.handlers.pop()
       }
       clear() {
         this.handlers = []
       }
     }
-    xm.EventEmitter = Qm, xm.createSignal = function() {
-      const mm = new Qm;
+    ED.EventEmitter = aD, ED.createSignal = function() {
+      const DD = new aD;
 
-      function xm(xm) {
-        return mm.register(xm, null === this)
+      function ED(ED) {
+        return DD.register(ED, null === this)
       }
-      return xm.once = xm => {
-        const Qm = function() {
-          for (var am = arguments.length, Xm = new Array(am), Om = 0; Om < am; Om++) Xm[Om] = arguments[Om];
-          xm.apply(this, Xm), mm.remove(Qm)
+      return ED.once = ED => {
+        const aD = function() {
+          for (var cD = arguments.length, mD = new Array(cD), kD = 0; kD < cD; kD++) mD[kD] = arguments[kD];
+          ED.apply(this, mD), DD.remove(aD)
         };
-        mm.register(Qm)
-      }, xm.remove = xm => mm.remove(xm), xm.invoke = function() {
-        return mm.invoke(...arguments)
-      }, xm.invokeAsync = function() {
-        return mm.invokeAsync(...arguments)
-      }, xm.clear = () => mm.clear(), xm
+        DD.register(aD)
+      }, ED.remove = ED => DD.remove(ED), ED.invoke = function() {
+        return DD.invoke(...arguments)
+      }, ED.invokeAsync = function() {
+        return DD.invokeAsync(...arguments)
+      }, ED.clear = () => DD.clear(), ED
     }
   },
-  13983: (mm, xm) => {
-    var Qm;
-    xm.CloseCode = void 0, (Qm = xm.CloseCode || (xm.CloseCode = {}))[Qm.CONSENTED = 4e3] = "CONSENTED", Qm[Qm.DEVMODE_RESTART = 4010] = "DEVMODE_RESTART";
-    class am extends Error {
-      constructor(mm, xm) {
-        super(xm), this.name = "ServerError", this.code = mm
+  14125: (DD, ED) => {
+    var aD;
+    ED.CloseCode = void 0, (aD = ED.CloseCode || (ED.CloseCode = {}))[aD.CONSENTED = 4e3] = "CONSENTED", aD[aD.DEVMODE_RESTART = 4010] = "DEVMODE_RESTART";
+    class cD extends Error {
+      constructor(DD, ED) {
+        super(ED), this.name = "ServerError", this.code = DD
       }
     }
-    class Xm extends Error {
-      constructor(mm) {
-        super(mm), this.name = "AbortError"
+    class mD extends Error {
+      constructor(DD) {
+        super(DD), this.name = "AbortError"
       }
     }
-    xm.AbortError = Xm, xm.ServerError = am
+    ED.AbortError = mD, ED.ServerError = cD
   },
-  13961: (mm, xm, Qm) => {
-    Qm(13969);
-    var am = Qm(13977),
-      Xm = Qm(14023),
-      Om = Qm(13990),
-      nm = Qm(14071),
-      gm = Qm(13983),
-      Ym = Qm(14053),
-      cm = Qm(14091),
-      Km = Qm(14028);
-    Km.registerSerializer("schema", Ym.JN), Km.registerSerializer("none", cm.NoneSerializer), xm.Client = am.Client, xm.MatchMakeError = am.MatchMakeError, Object.defineProperty(xm, "ErrorCode", {
+  14103: (DD, ED, aD) => {
+    aD(14109);
+    var cD = aD(14115),
+      mD = aD(14161),
+      kD = aD(14132),
+      TD = aD(14205),
+      vD = aD(14125),
+      nD = aD(14177),
+      sD = aD(14226),
+      ID = aD(14167);
+    ID.registerSerializer("schema", nD.Fq), ID.registerSerializer("none", sD.NoneSerializer), ED.Client = cD.Client, ED.MatchMakeError = cD.MatchMakeError, Object.defineProperty(ED, "ErrorCode", {
       enumerable: !0,
       get: function() {
-        return Xm.ErrorCode
+        return mD.ErrorCode
       }
-    }), Object.defineProperty(xm, "Protocol", {
+    }), Object.defineProperty(ED, "Protocol", {
       enumerable: !0,
       get: function() {
-        return Xm.Protocol
+        return mD.Protocol
       }
-    }), xm.hF = Om.hF, xm.Auth = nm.Auth, xm.ServerError = gm.ServerError, xm.JN = Ym.JN, xm.getStateCallbacks = Ym.getStateCallbacks, xm.registerSerializer = Km.registerSerializer
+    }), ED.gC = kD.gC, ED.Auth = TD.Auth, ED.ServerError = vD.ServerError, ED.Fq = nD.Fq, ED.getStateCallbacks = nD.getStateCallbacks, ED.registerSerializer = ID.registerSerializer
   },
-  13969: () => {
-    ArrayBuffer.isView || (ArrayBuffer.isView = mm => null !== mm && "object" === typeof mm && mm.buffer instanceof ArrayBuffer), "undefined" === typeof globalThis && "undefined" !== typeof window && (window.globalThis = window), "undefined" === typeof FormData && (globalThis.FormData = class {})
+  14109: () => {
+    ArrayBuffer.isView || (ArrayBuffer.isView = DD => null !== DD && "object" === typeof DD && DD.buffer instanceof ArrayBuffer), "undefined" === typeof globalThis && "undefined" !== typeof window && (window.globalThis = window), "undefined" === typeof FormData && (globalThis.FormData = class {})
   },
-  14091: (mm, xm) => {
-    xm.NoneSerializer = class {
-      setState(mm) {}
+  14226: (DD, ED) => {
+    ED.NoneSerializer = class {
+      setState(DD) {}
       getState() {
         return null
       }
-      patch(mm) {}
+      patch(DD) {}
       teardown() {}
-      handshake(mm) {}
+      handshake(DD) {}
     }
   },
-  14053: (mm, xm, Qm) => {
-    var am = Qm(14004);
-    xm.JN = class {
-      setState(mm, xm) {
-        this.Qy.decode(mm, xm)
+  14177: (DD, ED, aD) => {
+    var cD = aD(14151);
+    ED.Fq = class {
+      setState(DD, ED) {
+        this.Ty.decode(DD, ED)
       }
       getState() {
         return this.state
       }
-      patch(mm, xm) {
-        return this.Qy.decode(mm, xm)
+      patch(DD, ED) {
+        return this.Ty.decode(DD, ED)
       }
       teardown() {
-        this.Qy.root.clearRefs()
+        this.Ty.root.clearRefs()
       }
-      handshake(mm, xm) {
-        this.state ? (am.Reflection.decode(mm, xm), this.Qy = new am.Decoder(this.state)) : (this.Qy = am.Reflection.decode(mm, xm), this.state = this.Qy.state)
+      handshake(DD, ED) {
+        this.state ? (cD.Reflection.decode(DD, ED), this.Ty = new cD.Decoder(this.state)) : (this.Ty = cD.Reflection.decode(DD, ED), this.state = this.Ty.state)
       }
-    }, xm.getStateCallbacks = function(mm) {
+    }, ED.getStateCallbacks = function(DD) {
       try {
-        return am.getDecoderStateCallbacks(mm.jV.Qy)
-      } catch (xm) {
+        return cD.getDecoderStateCallbacks(DD.jV.Ty)
+      } catch (ED) {
         return
       }
     }
   },
-  14028: (mm, xm) => {
-    const Qm = {};
-    xm.getSerializer = function(mm) {
-      const xm = Qm[mm];
-      if (!xm) throw new Error("missing serializer: " + mm);
-      return xm
-    }, xm.registerSerializer = function(mm, xm) {
-      Qm[mm] = xm
+  14167: (DD, ED) => {
+    const aD = {};
+    ED.getSerializer = function(DD) {
+      const ED = aD[DD];
+      if (!ED) throw new Error("missing serializer: " + DD);
+      return ED
+    }, ED.registerSerializer = function(DD, ED) {
+      aD[DD] = ED
     }
   },
-  13995: (mm, xm, Qm) => {
-    var am = Qm(13979),
-      Xm = Qm(14004);
-    xm.H3TransportTransport = class {
-      constructor(mm) {
-        this.events = mm, this.isOpen = !1, this.lengthPrefixBuffer = new Uint8Array(9)
+  14142: (DD, ED, aD) => {
+    var cD = aD(14120),
+      mD = aD(14151);
+    ED.H3TransportTransport = class {
+      constructor(DD) {
+        this.events = DD, this.isOpen = !1, this.lengthPrefixBuffer = new Uint8Array(9)
       }
-      connect(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        const Qm = xm.fingerprint && {
+      connect(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        const aD = ED.fingerprint && {
           serverCertificateHashes: [{
             algorithm: "sha-256",
-            value: new Uint8Array(xm.fingerprint).buffer
+            value: new Uint8Array(ED.fingerprint).buffer
           }]
         } || void 0;
-        this.wt = new WebTransport(mm, Qm), this.wt.ready.then((mm => {
-          console.log("WebTransport ready!", mm), this.isOpen = !0, this.unreliableReader = this.wt.datagrams.readable.getReader(), this.unreliableWriter = this.wt.datagrams.writable.getWriter();
-          this.wt.incomingBidirectionalStreams.getReader().read().then((mm => {
-            this.reader = mm.value.readable.getReader(), this.writer = mm.value.writable.getWriter(), this.sendSeatReservation(xm.room.roomId, xm.sessionId, xm.reconnectionToken), this.readIncomingData(), this.readIncomingUnreliableData()
-          })).catch((mm => {
-            console.error("failed to read incoming stream", mm), console.error("TODO: close the connection")
+        this.wt = new WebTransport(DD, aD), this.wt.ready.then((DD => {
+          console.log("WebTransport ready!", DD), this.isOpen = !0, this.unreliableReader = this.wt.datagrams.readable.getReader(), this.unreliableWriter = this.wt.datagrams.writable.getWriter();
+          this.wt.incomingBidirectionalStreams.getReader().read().then((DD => {
+            this.reader = DD.value.readable.getReader(), this.writer = DD.value.writable.getWriter(), this.sendSeatReservation(ED.room.roomId, ED.sessionId, ED.reconnectionToken), this.readIncomingData(), this.readIncomingUnreliableData()
+          })).catch((DD => {
+            console.error("failed to read incoming stream", DD), console.error("TODO: close the connection")
           }))
-        })).catch((mm => {
-          console.log("WebTransport not ready!", mm), this._close()
-        })), this.wt.closed.then((mm => {
-          console.log("WebTransport closed w/ success", mm), this.events.onclose({
-            code: mm.closeCode,
-            reason: mm.reason
+        })).catch((DD => {
+          console.log("WebTransport not ready!", DD), this._close()
+        })), this.wt.closed.then((DD => {
+          console.log("WebTransport closed w/ success", DD), this.events.onclose({
+            code: DD.closeCode,
+            reason: DD.reason
           })
-        })).catch((mm => {
-          console.log("WebTransport closed w/ error", mm), this.events.onerror(mm), this.events.onclose({
-            code: mm.closeCode,
-            reason: mm.reason
+        })).catch((DD => {
+          console.log("WebTransport closed w/ error", DD), this.events.onerror(DD), this.events.onclose({
+            code: DD.closeCode,
+            reason: DD.reason
           })
         })).finally((() => {
           this._close()
         }))
       }
-      send(mm) {
-        const xm = Xm.encode.number(this.lengthPrefixBuffer, mm.length, {
+      send(DD) {
+        const ED = mD.encode.number(this.lengthPrefixBuffer, DD.length, {
             offset: 0
           }),
-          Qm = new Uint8Array(xm + mm.length);
-        Qm.set(this.lengthPrefixBuffer.subarray(0, xm), 0), Qm.set(mm, xm), this.writer.write(Qm)
+          aD = new Uint8Array(ED + DD.length);
+        aD.set(this.lengthPrefixBuffer.subarray(0, ED), 0), aD.set(DD, ED), this.writer.write(aD)
       }
-      sendUnreliable(mm) {
-        const xm = Xm.encode.number(this.lengthPrefixBuffer, mm.length, {
+      sendUnreliable(DD) {
+        const ED = mD.encode.number(this.lengthPrefixBuffer, DD.length, {
             offset: 0
           }),
-          Qm = new Uint8Array(xm + mm.length);
-        Qm.set(this.lengthPrefixBuffer.subarray(0, xm), 0), Qm.set(mm, xm), this.unreliableWriter.write(Qm)
+          aD = new Uint8Array(ED + DD.length);
+        aD.set(this.lengthPrefixBuffer.subarray(0, ED), 0), aD.set(DD, ED), this.unreliableWriter.write(aD)
       }
-      close(mm, xm) {
+      close(DD, ED) {
         try {
           this.wt.close({
-            closeCode: mm,
-            reason: xm
+            closeCode: DD,
+            reason: ED
           })
-        } catch (Qm) {
-          console.error(Qm)
+        } catch (aD) {
+          console.error(aD)
         }
       }
       readIncomingData() {
-        return am.__awaiter(this, void 0, void 0, (function*() {
-          let mm;
+        return cD.__awaiter(this, void 0, void 0, (function*() {
+          let DD;
           for (; this.isOpen;) {
             try {
-              mm = yield this.reader.read();
-              const xm = mm.value,
-                Qm = {
+              DD = yield this.reader.read();
+              const ED = DD.value,
+                aD = {
                   offset: 0
                 };
               do {
-                const mm = Xm.decode.number(xm, Qm);
+                const DD = mD.decode.number(ED, aD);
                 this.events.onmessage({
-                  data: xm.subarray(Qm.offset, Qm.offset + mm)
-                }), Qm.offset += mm
-              } while (Qm.offset < xm.length)
-            } catch (xm) {
-              -1 === xm.message.indexOf("session is closed") && console.error("H3Transport: failed to read incoming data", xm);
+                  data: ED.subarray(aD.offset, aD.offset + DD)
+                }), aD.offset += DD
+              } while (aD.offset < ED.length)
+            } catch (ED) {
+              -1 === ED.message.indexOf("session is closed") && console.error("H3Transport: failed to read incoming data", ED);
               break
             }
-            if (mm.done) break
+            if (DD.done) break
           }
         }))
       }
       readIncomingUnreliableData() {
-        return am.__awaiter(this, void 0, void 0, (function*() {
-          let mm;
+        return cD.__awaiter(this, void 0, void 0, (function*() {
+          let DD;
           for (; this.isOpen;) {
             try {
-              mm = yield this.unreliableReader.read();
-              const xm = mm.value,
-                Qm = {
+              DD = yield this.unreliableReader.read();
+              const ED = DD.value,
+                aD = {
                   offset: 0
                 };
               do {
-                const mm = Xm.decode.number(xm, Qm);
+                const DD = mD.decode.number(ED, aD);
                 this.events.onmessage({
-                  data: xm.subarray(Qm.offset, Qm.offset + mm)
-                }), Qm.offset += mm
-              } while (Qm.offset < xm.length)
-            } catch (xm) {
-              -1 === xm.message.indexOf("session is closed") && console.error("H3Transport: failed to read incoming data", xm);
+                  data: ED.subarray(aD.offset, aD.offset + DD)
+                }), aD.offset += DD
+              } while (aD.offset < ED.length)
+            } catch (ED) {
+              -1 === ED.message.indexOf("session is closed") && console.error("H3Transport: failed to read incoming data", ED);
               break
             }
-            if (mm.done) break
+            if (DD.done) break
           }
         }))
       }
-      sendSeatReservation(mm, xm, Qm) {
-        const am = {
+      sendSeatReservation(DD, ED, aD) {
+        const cD = {
             offset: 0
           },
-          Om = [];
-        Xm.encode.string(Om, mm, am), Xm.encode.string(Om, xm, am), Qm && Xm.encode.string(Om, Qm, am), this.writer.write(new Uint8Array(Om).buffer)
+          kD = [];
+        mD.encode.string(kD, DD, cD), mD.encode.string(kD, ED, cD), aD && mD.encode.string(kD, aD, cD), this.writer.write(new Uint8Array(kD).buffer)
       }
       _close() {
         this.isOpen = !1
       }
     }
   },
-  14012: (mm, xm, Qm) => {
-    var am = Qm(14016);
-    const Xm = globalThis.WebSocket || am;
-    xm.WebSocketTransport = class {
-      constructor(mm) {
-        this.events = mm
+  14156: (DD, ED, aD) => {
+    var cD = aD(14158);
+    const mD = globalThis.WebSocket || cD;
+    ED.WebSocketTransport = class {
+      constructor(DD) {
+        this.events = DD
       }
-      send(mm) {
-        this.ws.send(mm)
+      send(DD) {
+        this.ws.send(DD)
       }
-      sendUnreliable(mm) {
+      sendUnreliable(DD) {
         console.warn("colyseus.js: The WebSocket transport does not support unreliable messages")
       }
-      connect(mm, xm) {
+      connect(DD, ED) {
         try {
-          this.ws = new Xm(mm, {
-            headers: xm,
+          this.ws = new mD(DD, {
+            headers: ED,
             protocols: this.protocols
           })
-        } catch (Qm) {
-          this.ws = new Xm(mm, this.protocols)
+        } catch (aD) {
+          this.ws = new mD(DD, this.protocols)
         }
         this.ws.binaryType = "arraybuffer", this.ws.onopen = this.events.onopen, this.ws.onmessage = this.events.onmessage, this.ws.onclose = this.events.onclose, this.ws.onerror = this.events.onerror
       }
-      close(mm, xm) {
-        this.ws.close(mm, xm)
+      close(DD, ED) {
+        this.ws.close(DD, ED)
       }
       get isOpen() {
-        return this.ws.readyState === Xm.OPEN
+        return this.ws.readyState === mD.OPEN
       }
     }
   },
-  14016: mm => {
-    mm.exports = function() {
+  14158: DD => {
+    DD.exports = function() {
       throw new Error("ws does not work in the browser. Browser clients must use the native WebSocket object")
     }
   },
-  14063: (mm, xm, Qm) => {
-    function am(mm, xm) {
-      xm.headers = mm.headers || {}, xm.statusMessage = mm.statusText, xm.statusCode = mm.status, xm.data = mm.response
+  14199: (DD, ED, aD) => {
+    function cD(DD, ED) {
+      ED.headers = DD.headers || {}, ED.statusMessage = DD.statusText, ED.statusCode = DD.status, ED.data = DD.response
     }
 
-    function Xm(mm, xm, Qm) {
-      return new Promise((function(Xm, Om) {
-        Qm = Qm || {};
-        var nm, gm, Ym, cm = new XMLHttpRequest,
-          Km = Qm.body,
-          ym = Qm.headers || {};
-        for (nm in Qm.timeout && (cm.timeout = Qm.timeout), cm.ontimeout = cm.onerror = function(mm) {
-            mm.timeout = "timeout" == mm.type, Om(mm)
-          }, cm.onabort = function(mm) {
-            mm.aborted = !0, Om(mm)
-          }, cm.open(mm, xm.href || xm), cm.onload = function() {
-            for (Ym = cm.getAllResponseHeaders().trim().split(/[\r\n]+/), am(cm, cm); gm = Ym.shift();) gm = gm.split(": "), cm.headers[gm.shift().toLowerCase()] = gm.join(": ");
-            if ((gm = cm.headers["content-type"]) && ~gm.indexOf("application/json")) try {
-              cm.data = JSON.parse(cm.data, Qm.reviver)
-            } catch (mm) {
-              return am(cm, mm), Om(mm)
-            }(cm.status >= 400 ? Om : Xm)(cm)
-          }, typeof FormData < "u" && Km instanceof FormData || Km && "object" == typeof Km && (ym["content-type"] = "application/json", Km = JSON.stringify(Km)), cm.withCredentials = !!Qm.withCredentials, ym) cm.setRequestHeader(nm, ym[nm]);
-        cm.send(Km), Qm.signal && Qm.signal.addEventListener("abort", (function() {
-          cm.abort()
+    function mD(DD, ED, aD) {
+      return new Promise((function(mD, kD) {
+        aD = aD || {};
+        var TD, vD, nD, sD = new XMLHttpRequest,
+          ID = aD.body,
+          uD = aD.headers || {};
+        for (TD in aD.timeout && (sD.timeout = aD.timeout), sD.ontimeout = sD.onerror = function(DD) {
+            DD.timeout = "timeout" == DD.type, kD(DD)
+          }, sD.onabort = function(DD) {
+            DD.aborted = !0, kD(DD)
+          }, sD.open(DD, ED.href || ED), sD.onload = function() {
+            for (nD = sD.getAllResponseHeaders().trim().split(/[\r\n]+/), cD(sD, sD); vD = nD.shift();) vD = vD.split(": "), sD.headers[vD.shift().toLowerCase()] = vD.join(": ");
+            if ((vD = sD.headers["content-type"]) && ~vD.indexOf("application/json")) try {
+              sD.data = JSON.parse(sD.data, aD.reviver)
+            } catch (DD) {
+              return cD(sD, DD), kD(DD)
+            }(sD.status >= 400 ? kD : mD)(sD)
+          }, typeof FormData < "u" && ID instanceof FormData || ID && "object" == typeof ID && (uD["content-type"] = "application/json", ID = JSON.stringify(ID)), sD.withCredentials = !!aD.withCredentials, uD) sD.setRequestHeader(TD, uD[TD]);
+        sD.send(ID), aD.signal && aD.signal.addEventListener("abort", (function() {
+          sD.abort()
         }))
       }))
     }
-    Qm.r(xm), Qm.d(xm, {
-      del: () => Ym,
-      get: () => Om,
-      patch: () => gm,
-      post: () => nm,
-      put: () => cm,
-      send: () => Xm
+    aD.r(ED), aD.d(ED, {
+      del: () => nD,
+      get: () => kD,
+      patch: () => vD,
+      post: () => TD,
+      put: () => sD,
+      send: () => mD
     });
-    var Om = Xm.bind(Xm, "GET"),
-      nm = Xm.bind(Xm, "POST"),
-      gm = Xm.bind(Xm, "PATCH"),
-      Ym = Xm.bind(Xm, "DELETE"),
-      cm = Xm.bind(Xm, "PUT")
+    var kD = mD.bind(mD, "GET"),
+      TD = mD.bind(mD, "POST"),
+      vD = mD.bind(mD, "PATCH"),
+      nD = mD.bind(mD, "DELETE"),
+      sD = mD.bind(mD, "PUT")
   },
-  14056: (mm, xm, Qm) => {
-    var am, Xm, Om;
-    Qm.r(xm), Qm.d(xm, {
-      ALWAYS: () => qx,
-      C1: () => Am,
-      DECIMAL_FIT: () => Lx,
-      DECIMAL_ROUND: () => zx,
-      Decoder: () => vx,
-      Encoder: () => Wx,
-      FLOAT32_OPTIONS: () => Fx,
-      NEVER: () => jx,
-      Packr: () => Ux,
-      RESERVE_START_SPACE: () => Hx,
-      RESET_BUFFER_MODE: () => Rx,
-      REUSE_BUFFER_MODE: () => Cx,
-      Unpackr: () => rm,
-      addExtension: () => Bx,
-      clearSource: () => gx,
-      decode: () => ex,
-      decodeIter: () => mQ,
-      encode: () => ix,
-      encodeIter: () => xQ,
-      isNativeAccelerationEnabled: () => pm,
-      mapsAsObjects: () => aQ,
-      pack: () => Mx,
-      roundFloat32: () => tx,
-      unpack: () => Kx,
-      unpackMultiple: () => yx,
-      useRecords: () => QQ
+  14185: (DD, ED, aD) => {
+    var cD, mD, kD;
+    aD.r(ED), aD.d(ED, {
+      ALWAYS: () => YE,
+      C1: () => wD,
+      DECIMAL_FIT: () => pE,
+      DECIMAL_ROUND: () => UE,
+      Decoder: () => nE,
+      Encoder: () => lE,
+      FLOAT32_OPTIONS: () => SE,
+      NEVER: () => hE,
+      Packr: () => BE,
+      RESERVE_START_SPACE: () => OE,
+      RESET_BUFFER_MODE: () => ZE,
+      REUSE_BUFFER_MODE: () => gE,
+      Unpackr: () => tD,
+      addExtension: () => LE,
+      clearSource: () => TE,
+      decode: () => yE,
+      decodeIter: () => dE,
+      encode: () => fE,
+      encodeIter: () => Da,
+      isNativeAccelerationEnabled: () => xD,
+      mapsAsObjects: () => aa,
+      pack: () => zE,
+      roundFloat32: () => bE,
+      unpack: () => IE,
+      unpackMultiple: () => uE,
+      useRecords: () => Ea
     });
     try {
-      am = new TextDecoder
-    } catch (XQ) {}
-    var nm = 0;
-    const gm = [];
-    var Ym, cm, Km, ym, em, Fm = gm,
-      bm = 0,
-      Vm = {},
-      Dm = 0,
-      um = 0,
-      Pm = [],
-      tm = {
+      cD = new TextDecoder
+    } catch (ca) {}
+    var TD = 0;
+    const vD = [];
+    var nD, sD, ID, uD, yD, SD = vD,
+      CD = 0,
+      FD = {},
+      jD = 0,
+      VD = 0,
+      eD = [],
+      bD = {
         useRecords: !1,
         mapsAsObjects: !0
       };
-    class Jm {}
-    const Am = new Jm;
-    Am.name = "MessagePack 0xC1";
-    var Zm, km, om, Sm = !1,
-      Tm = 2;
+    class WD {}
+    const wD = new WD;
+    wD.name = "MessagePack 0xC1";
+    var MD, AD, PD, ND = !1,
+      GD = 2;
     try {
       new Function("")
-    } catch (XQ) {
-      Tm = 1 / 0
+    } catch (ca) {
+      GD = 1 / 0
     }
-    class rm {
-      constructor(mm) {
-        mm && (!1 === mm.useRecords && void 0 === mm.mapsAsObjects && (mm.mapsAsObjects = !0), mm.sequential && !1 !== mm.trusted && (mm.trusted = !0, mm.structures || 0 == mm.useRecords || (mm.structures = [], mm.maxSharedStructures || (mm.maxSharedStructures = 0))), mm.structures ? mm.structures.sharedLength = mm.structures.length : mm.getStructures && ((mm.structures = []).uninitialized = !0, mm.structures.sharedLength = 0), mm.int64AsNumber && (mm.int64AsType = "number")), Object.assign(this, mm)
+    class tD {
+      constructor(DD) {
+        DD && (!1 === DD.useRecords && void 0 === DD.mapsAsObjects && (DD.mapsAsObjects = !0), DD.sequential && !1 !== DD.trusted && (DD.trusted = !0, DD.structures || 0 == DD.useRecords || (DD.structures = [], DD.maxSharedStructures || (DD.maxSharedStructures = 0))), DD.structures ? DD.structures.sharedLength = DD.structures.length : DD.getStructures && ((DD.structures = []).uninitialized = !0, DD.structures.sharedLength = 0), DD.int64AsNumber && (DD.int64AsType = "number")), Object.assign(this, DD)
       }
-      unpack(mm, xm) {
-        if (Xm) return nx((() => (gx(), this ? this.unpack(mm, xm) : rm.prototype.unpack.call(tm, mm, xm))));
-        mm.buffer || mm.constructor !== ArrayBuffer || (mm = "undefined" !== typeof Buffer ? Buffer.from(mm) : new Uint8Array(mm)), "object" === typeof xm ? (Om = xm.end || mm.length, nm = xm.start || 0) : (nm = 0, Om = xm > -1 ? xm : mm.length), bm = 0, um = 0, cm = null, Fm = gm, Km = null, Xm = mm;
+      unpack(DD, ED) {
+        if (mD) return kE((() => (TE(), this ? this.unpack(DD, ED) : tD.prototype.unpack.call(bD, DD, ED))));
+        DD.buffer || DD.constructor !== ArrayBuffer || (DD = "undefined" !== typeof Buffer ? Buffer.from(DD) : new Uint8Array(DD)), "object" === typeof ED ? (kD = ED.end || DD.length, TD = ED.start || 0) : (TD = 0, kD = ED > -1 ? ED : DD.length), CD = 0, VD = 0, sD = null, SD = vD, ID = null, mD = DD;
         try {
-          em = mm.dataView || (mm.dataView = new DataView(mm.buffer, mm.byteOffset, mm.byteLength))
-        } catch (XQ) {
-          if (Xm = null, mm instanceof Uint8Array) throw XQ;
-          throw new Error("Source must be a Uint8Array or Buffer but was a " + (mm && "object" == typeof mm ? mm.constructor.name : typeof mm))
+          yD = DD.dataView || (DD.dataView = new DataView(DD.buffer, DD.byteOffset, DD.byteLength))
+        } catch (ca) {
+          if (mD = null, DD instanceof Uint8Array) throw ca;
+          throw new Error("Source must be a Uint8Array or Buffer but was a " + (DD && "object" == typeof DD ? DD.constructor.name : typeof DD))
         }
-        if (this instanceof rm) {
-          if (Vm = this, this.structures) return Ym = this.structures, dm(xm);
-          (!Ym || Ym.length > 0) && (Ym = [])
-        } else Vm = tm, (!Ym || Ym.length > 0) && (Ym = []);
-        return dm(xm)
+        if (this instanceof tD) {
+          if (FD = this, this.structures) return nD = this.structures, KD(ED);
+          (!nD || nD.length > 0) && (nD = [])
+        } else FD = bD, (!nD || nD.length > 0) && (nD = []);
+        return KD(ED)
       }
-      unpackMultiple(mm, xm) {
-        let Qm, am = 0;
+      unpackMultiple(DD, ED) {
+        let aD, cD = 0;
         try {
-          Sm = !0;
-          let Xm = mm.length,
-            Om = this ? this.unpack(mm, Xm) : cx.unpack(mm, Xm);
-          if (!xm) {
-            for (Qm = [Om]; nm < Xm;) am = nm, Qm.push(dm());
-            return Qm
+          ND = !0;
+          let mD = DD.length,
+            kD = this ? this.unpack(DD, mD) : sE.unpack(DD, mD);
+          if (!ED) {
+            for (aD = [kD]; TD < mD;) cD = TD, aD.push(KD());
+            return aD
           }
-          if (!1 === xm(Om, am, nm)) return;
-          for (; nm < Xm;)
-            if (am = nm, !1 === xm(dm(), am, nm)) return
-        } catch (XQ) {
-          throw XQ.lastPosition = am, XQ.values = Qm, XQ
+          if (!1 === ED(kD, cD, TD)) return;
+          for (; TD < mD;)
+            if (cD = TD, !1 === ED(KD(), cD, TD)) return
+        } catch (ca) {
+          throw ca.lastPosition = cD, ca.values = aD, ca
         } finally {
-          Sm = !1, gx()
+          ND = !1, TE()
         }
       }
-      _mergeStructures(mm, xm) {
-        km && (mm = km.call(this, mm)), mm = mm || [], Object.isFrozen(mm) && (mm = mm.map((mm => mm.slice(0))));
-        for (let Qm = 0, am = mm.length; Qm < am; Qm++) {
-          let xm = mm[Qm];
-          xm && (xm.isShared = !0, Qm >= 32 && (xm.highByte = Qm - 32 >> 5))
+      _mergeStructures(DD, ED) {
+        AD && (DD = AD.call(this, DD)), DD = DD || [], Object.isFrozen(DD) && (DD = DD.map((DD => DD.slice(0))));
+        for (let aD = 0, cD = DD.length; aD < cD; aD++) {
+          let ED = DD[aD];
+          ED && (ED.isShared = !0, aD >= 32 && (ED.highByte = aD - 32 >> 5))
         }
-        mm.sharedLength = mm.length;
-        for (let Qm in xm || [])
-          if (Qm >= 0) {
-            let am = mm[Qm],
-              Xm = xm[Qm];
-            Xm && (am && ((mm.restoreStructures || (mm.restoreStructures = []))[Qm] = am), mm[Qm] = Xm)
-          } return this.structures = mm
+        DD.sharedLength = DD.length;
+        for (let aD in ED || [])
+          if (aD >= 0) {
+            let cD = DD[aD],
+              mD = ED[aD];
+            mD && (cD && ((DD.restoreStructures || (DD.restoreStructures = []))[aD] = cD), DD[aD] = mD)
+          } return this.structures = DD
       }
-      decode(mm, xm) {
-        return this.unpack(mm, xm)
+      decode(DD, ED) {
+        return this.unpack(DD, ED)
       }
     }
 
-    function dm(mm) {
+    function KD(DD) {
       try {
-        if (!Vm.trusted && !Sm) {
-          let mm = Ym.sharedLength || 0;
-          mm < Ym.length && (Ym.length = mm)
+        if (!FD.trusted && !ND) {
+          let DD = nD.sharedLength || 0;
+          DD < nD.length && (nD.length = DD)
         }
-        let xm;
-        if (Vm.randomAccessStructure && Xm[nm] < 64 && Xm[nm] >= 32 && Zm ? (xm = Zm(Xm, nm, Om, Vm), Xm = null, mm && mm.lazy || !xm || (xm = xm.toJSON()), nm = Om) : xm = Gm(), Km && (nm = Km.postBundlePosition, Km = null), Sm && (Ym.restoreStructures = null), nm == Om) Ym && Ym.restoreStructures && sm(), Ym = null, Xm = null, ym && (ym = null);
+        let ED;
+        if (FD.randomAccessStructure && mD[TD] < 64 && mD[TD] >= 32 && MD ? (ED = MD(mD, TD, kD, FD), mD = null, DD && DD.lazy || !ED || (ED = ED.toJSON()), TD = kD) : ED = QD(), ID && (TD = ID.postBundlePosition, ID = null), ND && (nD.restoreStructures = null), TD == kD) nD && nD.restoreStructures && HD(), nD = null, mD = null, uD && (uD = null);
         else {
-          if (nm > Om) throw new Error("Unexpected end of MessagePack data");
-          if (!Sm) {
-            let mm;
+          if (TD > kD) throw new Error("Unexpected end of MessagePack data");
+          if (!ND) {
+            let DD;
             try {
-              mm = JSON.stringify(xm, ((mm, xm) => "bigint" === typeof xm ? `${xm}n` : xm)).slice(0, 100)
-            } catch (XQ) {
-              mm = "(JSON view not available " + XQ + ")"
+              DD = JSON.stringify(ED, ((DD, ED) => "bigint" === typeof ED ? `${ED}n` : ED)).slice(0, 100)
+            } catch (ca) {
+              DD = "(JSON view not available " + ca + ")"
             }
-            throw new Error("Data read, but end of buffer not reached " + mm)
+            throw new Error("Data read, but end of buffer not reached " + DD)
           }
         }
-        return xm
-      } catch (XQ) {
-        throw Ym && Ym.restoreStructures && sm(), gx(), (XQ instanceof RangeError || XQ.message.startsWith("Unexpected end of buffer") || nm > Om) && (XQ.incomplete = !0), XQ
+        return ED
+      } catch (ca) {
+        throw nD && nD.restoreStructures && HD(), TE(), (ca instanceof RangeError || ca.message.startsWith("Unexpected end of buffer") || TD > kD) && (ca.incomplete = !0), ca
       }
     }
 
-    function sm() {
-      for (let mm in Ym.restoreStructures) Ym[mm] = Ym.restoreStructures[mm];
-      Ym.restoreStructures = null
+    function HD() {
+      for (let DD in nD.restoreStructures) nD[DD] = nD.restoreStructures[DD];
+      nD.restoreStructures = null
     }
 
-    function Gm() {
-      let mm = Xm[nm++];
-      if (mm < 160) {
-        if (mm < 128) {
-          if (mm < 64) return mm;
+    function QD() {
+      let DD = mD[TD++];
+      if (DD < 160) {
+        if (DD < 128) {
+          if (DD < 64) return DD;
           {
-            let xm = Ym[63 & mm] || Vm.getStructures && Nm()[63 & mm];
-            return xm ? (xm.read || (xm.read = hm(xm, 63 & mm)), xm.read()) : mm
+            let ED = nD[63 & DD] || FD.getStructures && JD()[63 & DD];
+            return ED ? (ED.read || (ED.read = qD(ED, 63 & DD)), ED.read()) : DD
           }
         }
-        if (mm < 144) {
-          if (mm -= 128, Vm.mapsAsObjects) {
-            let xm = {};
-            for (let Qm = 0; Qm < mm; Qm++) {
-              let mm = Hm();
-              "__proto__" === mm && (mm = "__proto_"), xm[mm] = Gm()
+        if (DD < 144) {
+          if (DD -= 128, FD.mapsAsObjects) {
+            let ED = {};
+            for (let aD = 0; aD < DD; aD++) {
+              let DD = OD();
+              "__proto__" === DD && (DD = "__proto_"), ED[DD] = QD()
             }
-            return xm
+            return ED
           } {
-            let xm = new Map;
-            for (let Qm = 0; Qm < mm; Qm++) xm.set(Gm(), Gm());
-            return xm
+            let ED = new Map;
+            for (let aD = 0; aD < DD; aD++) ED.set(QD(), QD());
+            return ED
           }
         } {
-          mm -= 144;
-          let xm = new Array(mm);
-          for (let Qm = 0; Qm < mm; Qm++) xm[Qm] = Gm();
-          return Vm.freezeData ? Object.freeze(xm) : xm
+          DD -= 144;
+          let ED = new Array(DD);
+          for (let aD = 0; aD < DD; aD++) ED[aD] = QD();
+          return FD.freezeData ? Object.freeze(ED) : ED
         }
       }
-      if (mm < 192) {
-        let xm = mm - 160;
-        if (um >= nm) return cm.slice(nm - Dm, (nm += xm) - Dm);
-        if (0 == um && Om < 140) {
-          let mm = xm < 16 ? qm(xm) : jm(xm);
-          if (null != mm) return mm
+      if (DD < 192) {
+        let ED = DD - 160;
+        if (VD >= TD) return sD.slice(TD - jD, (TD += ED) - jD);
+        if (0 == VD && kD < 140) {
+          let DD = ED < 16 ? YD(ED) : hD(ED);
+          if (null != DD) return DD
         }
-        return wm(xm)
+        return RD(ED)
       } {
-        let xm;
-        switch (mm) {
+        let ED;
+        switch (DD) {
           case 192:
             return null;
           case 193:
-            return Km ? (xm = Gm(), xm > 0 ? Km[1].slice(Km.position1, Km.position1 += xm) : Km[0].slice(Km.position0, Km.position0 -= xm)) : Am;
+            return ID ? (ED = QD(), ED > 0 ? ID[1].slice(ID.position1, ID.position1 += ED) : ID[0].slice(ID.position0, ID.position0 -= ED)) : wD;
           case 194:
             return !1;
           case 195:
             return !0;
           case 196:
-            if (xm = Xm[nm++], void 0 === xm) throw new Error("Unexpected end of buffer");
-            return Lm(xm);
+            if (ED = mD[TD++], void 0 === ED) throw new Error("Unexpected end of buffer");
+            return pD(ED);
           case 197:
-            return xm = em.getUint16(nm), nm += 2, Lm(xm);
+            return ED = yD.getUint16(TD), TD += 2, pD(ED);
           case 198:
-            return xm = em.getUint32(nm), nm += 4, Lm(xm);
+            return ED = yD.getUint32(TD), TD += 4, pD(ED);
           case 199:
-            return Cm(Xm[nm++]);
+            return gD(mD[TD++]);
           case 200:
-            return xm = em.getUint16(nm), nm += 2, Cm(xm);
+            return ED = yD.getUint16(TD), TD += 2, gD(ED);
           case 201:
-            return xm = em.getUint32(nm), nm += 4, Cm(xm);
+            return ED = yD.getUint32(TD), TD += 4, gD(ED);
           case 202:
-            if (xm = em.getFloat32(nm), Vm.useFloat32 > 2) {
-              let mm = Yx[(127 & Xm[nm]) << 1 | Xm[nm + 1] >> 7];
-              return nm += 4, (mm * xm + (xm > 0 ? .5 : -.5) | 0) / mm
+            if (ED = yD.getFloat32(TD), FD.useFloat32 > 2) {
+              let DD = vE[(127 & mD[TD]) << 1 | mD[TD + 1] >> 7];
+              return TD += 4, (DD * ED + (ED > 0 ? .5 : -.5) | 0) / DD
             }
-            return nm += 4, xm;
+            return TD += 4, ED;
           case 203:
-            return xm = em.getFloat64(nm), nm += 8, xm;
+            return ED = yD.getFloat64(TD), TD += 8, ED;
           case 204:
-            return Xm[nm++];
+            return mD[TD++];
           case 205:
-            return xm = em.getUint16(nm), nm += 2, xm;
+            return ED = yD.getUint16(TD), TD += 2, ED;
           case 206:
-            return xm = em.getUint32(nm), nm += 4, xm;
+            return ED = yD.getUint32(TD), TD += 4, ED;
           case 207:
-            return "number" === Vm.int64AsType ? (xm = 4294967296 * em.getUint32(nm), xm += em.getUint32(nm + 4)) : "string" === Vm.int64AsType ? xm = em.getBigUint64(nm).toString() : "auto" === Vm.int64AsType ? (xm = em.getBigUint64(nm), xm <= BigInt(2) << BigInt(52) && (xm = Number(xm))) : xm = em.getBigUint64(nm), nm += 8, xm;
+            return "number" === FD.int64AsType ? (ED = 4294967296 * yD.getUint32(TD), ED += yD.getUint32(TD + 4)) : "string" === FD.int64AsType ? ED = yD.getBigUint64(TD).toString() : "auto" === FD.int64AsType ? (ED = yD.getBigUint64(TD), ED <= BigInt(2) << BigInt(52) && (ED = Number(ED))) : ED = yD.getBigUint64(TD), TD += 8, ED;
           case 208:
-            return em.getInt8(nm++);
+            return yD.getInt8(TD++);
           case 209:
-            return xm = em.getInt16(nm), nm += 2, xm;
+            return ED = yD.getInt16(TD), TD += 2, ED;
           case 210:
-            return xm = em.getInt32(nm), nm += 4, xm;
+            return ED = yD.getInt32(TD), TD += 4, ED;
           case 211:
-            return "number" === Vm.int64AsType ? (xm = 4294967296 * em.getInt32(nm), xm += em.getUint32(nm + 4)) : "string" === Vm.int64AsType ? xm = em.getBigInt64(nm).toString() : "auto" === Vm.int64AsType ? (xm = em.getBigInt64(nm), xm >= BigInt(-2) << BigInt(52) && xm <= BigInt(2) << BigInt(52) && (xm = Number(xm))) : xm = em.getBigInt64(nm), nm += 8, xm;
+            return "number" === FD.int64AsType ? (ED = 4294967296 * yD.getInt32(TD), ED += yD.getUint32(TD + 4)) : "string" === FD.int64AsType ? ED = yD.getBigInt64(TD).toString() : "auto" === FD.int64AsType ? (ED = yD.getBigInt64(TD), ED >= BigInt(-2) << BigInt(52) && ED <= BigInt(2) << BigInt(52) && (ED = Number(ED))) : ED = yD.getBigInt64(TD), TD += 8, ED;
           case 212:
-            if (xm = Xm[nm++], 114 == xm) return xx(63 & Xm[nm++]);
+            if (ED = mD[TD++], 114 == ED) return DE(63 & mD[TD++]);
             {
-              let mm = Pm[xm];
-              if (mm) return mm.read ? (nm++, mm.read(Gm())) : mm.noBuffer ? (nm++, mm()) : mm(Xm.subarray(nm, ++nm));
-              throw new Error("Unknown extension " + xm)
+              let DD = eD[ED];
+              if (DD) return DD.read ? (TD++, DD.read(QD())) : DD.noBuffer ? (TD++, DD()) : DD(mD.subarray(TD, ++TD));
+              throw new Error("Unknown extension " + ED)
             }
           case 213:
-            return xm = Xm[nm], 114 == xm ? (nm++, xx(63 & Xm[nm++], Xm[nm++])) : Cm(2);
+            return ED = mD[TD], 114 == ED ? (TD++, DE(63 & mD[TD++], mD[TD++])) : gD(2);
           case 214:
-            return Cm(4);
+            return gD(4);
           case 215:
-            return Cm(8);
+            return gD(8);
           case 216:
-            return Cm(16);
+            return gD(16);
           case 217:
-            return xm = Xm[nm++], um >= nm ? cm.slice(nm - Dm, (nm += xm) - Dm) : Im(xm);
+            return ED = mD[TD++], VD >= TD ? sD.slice(TD - jD, (TD += ED) - jD) : XD(ED);
           case 218:
-            return xm = em.getUint16(nm), um >= (nm += 2) ? cm.slice(nm - Dm, (nm += xm) - Dm) : Em(xm);
+            return ED = yD.getUint16(TD), VD >= (TD += 2) ? sD.slice(TD - jD, (TD += ED) - jD) : oD(ED);
           case 219:
-            return xm = em.getUint32(nm), um >= (nm += 4) ? cm.slice(nm - Dm, (nm += xm) - Dm) : Bm(xm);
+            return ED = yD.getUint32(TD), VD >= (TD += 4) ? sD.slice(TD - jD, (TD += ED) - jD) : LD(ED);
           case 220:
-            return xm = em.getUint16(nm), nm += 2, Mm(xm);
+            return ED = yD.getUint16(TD), TD += 2, zD(ED);
           case 221:
-            return xm = em.getUint32(nm), nm += 4, Mm(xm);
+            return ED = yD.getUint32(TD), TD += 4, zD(ED);
           case 222:
-            return xm = em.getUint16(nm), nm += 2, im(xm);
+            return ED = yD.getUint16(TD), TD += 2, fD(ED);
           case 223:
-            return xm = em.getUint32(nm), nm += 4, im(xm);
+            return ED = yD.getUint32(TD), TD += 4, fD(ED);
           default:
-            if (mm >= 224) return mm - 256;
-            if (void 0 === mm) {
-              let mm = new Error("Unexpected end of MessagePack data");
-              throw mm.incomplete = !0, mm
+            if (DD >= 224) return DD - 256;
+            if (void 0 === DD) {
+              let DD = new Error("Unexpected end of MessagePack data");
+              throw DD.incomplete = !0, DD
             }
-            throw new Error("Unknown MessagePack token " + mm)
+            throw new Error("Unknown MessagePack token " + DD)
         }
       }
     }
-    const fm = /^[a-zA-Z_$][a-zA-Z\d_$]*$/;
+    const rD = /^[a-zA-Z_$][a-zA-Z\d_$]*$/;
 
-    function hm(mm, xm) {
-      function Qm() {
-        if (Qm.count++ > Tm) {
-          let Qm = mm.read = new Function("r", "return function(){return " + (Vm.freezeData ? "Object.freeze" : "") + "({" + mm.map((mm => "__proto__" === mm ? "__proto_:r()" : fm.test(mm) ? mm + ":r()" : "[" + JSON.stringify(mm) + "]:r()")).join(",") + "})}")(Gm);
-          return 0 === mm.highByte && (mm.read = Um(xm, mm.read)), Qm()
+    function qD(DD, ED) {
+      function aD() {
+        if (aD.count++ > GD) {
+          let aD = DD.read = new Function("r", "return function(){return " + (FD.freezeData ? "Object.freeze" : "") + "({" + DD.map((DD => "__proto__" === DD ? "__proto_:r()" : rD.test(DD) ? DD + ":r()" : "[" + JSON.stringify(DD) + "]:r()")).join(",") + "})}")(QD);
+          return 0 === DD.highByte && (DD.read = BD(ED, DD.read)), aD()
         }
-        let am = {};
-        for (let xm = 0, Qm = mm.length; xm < Qm; xm++) {
-          let Qm = mm[xm];
-          "__proto__" === Qm && (Qm = "__proto_"), am[Qm] = Gm()
+        let cD = {};
+        for (let ED = 0, aD = DD.length; ED < aD; ED++) {
+          let aD = DD[ED];
+          "__proto__" === aD && (aD = "__proto_"), cD[aD] = QD()
         }
-        return Vm.freezeData ? Object.freeze(am) : am
+        return FD.freezeData ? Object.freeze(cD) : cD
       }
-      return Qm.count = 0, 0 === mm.highByte ? Um(xm, Qm) : Qm
+      return aD.count = 0, 0 === DD.highByte ? BD(ED, aD) : aD
     }
-    const Um = (mm, xm) => function() {
-      let Qm = Xm[nm++];
-      if (0 === Qm) return xm();
-      let am = mm < 32 ? -(mm + (Qm << 5)) : mm + (Qm << 5),
-        Om = Ym[am] || Nm()[am];
-      if (!Om) throw new Error("Record id is not defined for " + am);
-      return Om.read || (Om.read = hm(Om, mm)), Om.read()
+    const BD = (DD, ED) => function() {
+      let aD = mD[TD++];
+      if (0 === aD) return ED();
+      let cD = DD < 32 ? -(DD + (aD << 5)) : DD + (aD << 5),
+        kD = nD[cD] || JD()[cD];
+      if (!kD) throw new Error("Record id is not defined for " + cD);
+      return kD.read || (kD.read = qD(kD, DD)), kD.read()
     };
 
-    function Nm() {
-      let mm = nx((() => (Xm = null, Vm.getStructures())));
-      return Ym = Vm._mergeStructures(mm, Ym)
+    function JD() {
+      let DD = kE((() => (mD = null, FD.getStructures())));
+      return nD = FD._mergeStructures(DD, nD)
     }
-    var wm = lm,
-      Im = lm,
-      Em = lm,
-      Bm = lm;
-    let pm = !1;
+    var RD = iD,
+      XD = iD,
+      oD = iD,
+      LD = iD;
+    let xD = !1;
 
-    function lm(mm) {
-      let xm;
-      if (mm < 16 && (xm = qm(mm))) return xm;
-      if (mm > 64 && am) return am.decode(Xm.subarray(nm, nm += mm));
-      const Qm = nm + mm,
-        Om = [];
-      for (xm = ""; nm < Qm;) {
-        const mm = Xm[nm++];
-        if (0 === (128 & mm)) Om.push(mm);
-        else if (192 === (224 & mm)) {
-          const xm = 63 & Xm[nm++];
-          Om.push((31 & mm) << 6 | xm)
-        } else if (224 === (240 & mm)) {
-          const xm = 63 & Xm[nm++],
-            Qm = 63 & Xm[nm++];
-          Om.push((31 & mm) << 12 | xm << 6 | Qm)
-        } else if (240 === (248 & mm)) {
-          let xm = (7 & mm) << 18 | (63 & Xm[nm++]) << 12 | (63 & Xm[nm++]) << 6 | 63 & Xm[nm++];
-          xm > 65535 && (xm -= 65536, Om.push(xm >>> 10 & 1023 | 55296), xm = 56320 | 1023 & xm), Om.push(xm)
-        } else Om.push(mm);
-        Om.length >= 4096 && (xm += Wm.apply(String, Om), Om.length = 0)
+    function iD(DD) {
+      let ED;
+      if (DD < 16 && (ED = YD(DD))) return ED;
+      if (DD > 64 && cD) return cD.decode(mD.subarray(TD, TD += DD));
+      const aD = TD + DD,
+        kD = [];
+      for (ED = ""; TD < aD;) {
+        const DD = mD[TD++];
+        if (0 === (128 & DD)) kD.push(DD);
+        else if (192 === (224 & DD)) {
+          const ED = 63 & mD[TD++];
+          kD.push((31 & DD) << 6 | ED)
+        } else if (224 === (240 & DD)) {
+          const ED = 63 & mD[TD++],
+            aD = 63 & mD[TD++];
+          kD.push((31 & DD) << 12 | ED << 6 | aD)
+        } else if (240 === (248 & DD)) {
+          let ED = (7 & DD) << 18 | (63 & mD[TD++]) << 12 | (63 & mD[TD++]) << 6 | 63 & mD[TD++];
+          ED > 65535 && (ED -= 65536, kD.push(ED >>> 10 & 1023 | 55296), ED = 56320 | 1023 & ED), kD.push(ED)
+        } else kD.push(DD);
+        kD.length >= 4096 && (ED += lD.apply(String, kD), kD.length = 0)
       }
-      return Om.length > 0 && (xm += Wm.apply(String, Om)), xm
+      return kD.length > 0 && (ED += lD.apply(String, kD)), ED
     }
 
-    function Mm(mm) {
-      let xm = new Array(mm);
-      for (let Qm = 0; Qm < mm; Qm++) xm[Qm] = Gm();
-      return Vm.freezeData ? Object.freeze(xm) : xm
+    function zD(DD) {
+      let ED = new Array(DD);
+      for (let aD = 0; aD < DD; aD++) ED[aD] = QD();
+      return FD.freezeData ? Object.freeze(ED) : ED
     }
 
-    function im(mm) {
-      if (Vm.mapsAsObjects) {
-        let xm = {};
-        for (let Qm = 0; Qm < mm; Qm++) {
-          let mm = Hm();
-          "__proto__" === mm && (mm = "__proto_"), xm[mm] = Gm()
+    function fD(DD) {
+      if (FD.mapsAsObjects) {
+        let ED = {};
+        for (let aD = 0; aD < DD; aD++) {
+          let DD = OD();
+          "__proto__" === DD && (DD = "__proto_"), ED[DD] = QD()
         }
-        return xm
+        return ED
       } {
-        let xm = new Map;
-        for (let Qm = 0; Qm < mm; Qm++) xm.set(Gm(), Gm());
-        return xm
+        let ED = new Map;
+        for (let aD = 0; aD < DD; aD++) ED.set(QD(), QD());
+        return ED
       }
     }
-    var Wm = String.fromCharCode;
+    var lD = String.fromCharCode;
 
-    function jm(mm) {
-      let xm = nm,
-        Qm = new Array(mm);
-      for (let am = 0; am < mm; am++) {
-        const mm = Xm[nm++];
-        if ((128 & mm) > 0) return void(nm = xm);
-        Qm[am] = mm
+    function hD(DD) {
+      let ED = TD,
+        aD = new Array(DD);
+      for (let cD = 0; cD < DD; cD++) {
+        const DD = mD[TD++];
+        if ((128 & DD) > 0) return void(TD = ED);
+        aD[cD] = DD
       }
-      return Wm.apply(String, Qm)
+      return lD.apply(String, aD)
     }
 
-    function qm(mm) {
-      if (mm < 4) {
-        if (mm < 2) {
-          if (0 === mm) return "";
+    function YD(DD) {
+      if (DD < 4) {
+        if (DD < 2) {
+          if (0 === DD) return "";
           {
-            let mm = Xm[nm++];
-            return (128 & mm) > 1 ? void(nm -= 1) : Wm(mm)
+            let DD = mD[TD++];
+            return (128 & DD) > 1 ? void(TD -= 1) : lD(DD)
           }
         } {
-          let xm = Xm[nm++],
-            Qm = Xm[nm++];
-          if ((128 & xm) > 0 || (128 & Qm) > 0) return void(nm -= 2);
-          if (mm < 3) return Wm(xm, Qm);
-          let am = Xm[nm++];
-          return (128 & am) > 0 ? void(nm -= 3) : Wm(xm, Qm, am)
+          let ED = mD[TD++],
+            aD = mD[TD++];
+          if ((128 & ED) > 0 || (128 & aD) > 0) return void(TD -= 2);
+          if (DD < 3) return lD(ED, aD);
+          let cD = mD[TD++];
+          return (128 & cD) > 0 ? void(TD -= 3) : lD(ED, aD, cD)
         }
       } {
-        let xm = Xm[nm++],
-          Qm = Xm[nm++],
-          am = Xm[nm++],
-          Om = Xm[nm++];
-        if ((128 & xm) > 0 || (128 & Qm) > 0 || (128 & am) > 0 || (128 & Om) > 0) return void(nm -= 4);
-        if (mm < 6) {
-          if (4 === mm) return Wm(xm, Qm, am, Om);
+        let ED = mD[TD++],
+          aD = mD[TD++],
+          cD = mD[TD++],
+          kD = mD[TD++];
+        if ((128 & ED) > 0 || (128 & aD) > 0 || (128 & cD) > 0 || (128 & kD) > 0) return void(TD -= 4);
+        if (DD < 6) {
+          if (4 === DD) return lD(ED, aD, cD, kD);
           {
-            let mm = Xm[nm++];
-            return (128 & mm) > 0 ? void(nm -= 5) : Wm(xm, Qm, am, Om, mm)
+            let DD = mD[TD++];
+            return (128 & DD) > 0 ? void(TD -= 5) : lD(ED, aD, cD, kD, DD)
           }
         }
-        if (mm < 8) {
-          let gm = Xm[nm++],
-            Ym = Xm[nm++];
-          if ((128 & gm) > 0 || (128 & Ym) > 0) return void(nm -= 6);
-          if (mm < 7) return Wm(xm, Qm, am, Om, gm, Ym);
-          let cm = Xm[nm++];
-          return (128 & cm) > 0 ? void(nm -= 7) : Wm(xm, Qm, am, Om, gm, Ym, cm)
+        if (DD < 8) {
+          let vD = mD[TD++],
+            nD = mD[TD++];
+          if ((128 & vD) > 0 || (128 & nD) > 0) return void(TD -= 6);
+          if (DD < 7) return lD(ED, aD, cD, kD, vD, nD);
+          let sD = mD[TD++];
+          return (128 & sD) > 0 ? void(TD -= 7) : lD(ED, aD, cD, kD, vD, nD, sD)
         } {
-          let gm = Xm[nm++],
-            Ym = Xm[nm++],
-            cm = Xm[nm++],
-            Km = Xm[nm++];
-          if ((128 & gm) > 0 || (128 & Ym) > 0 || (128 & cm) > 0 || (128 & Km) > 0) return void(nm -= 8);
-          if (mm < 10) {
-            if (8 === mm) return Wm(xm, Qm, am, Om, gm, Ym, cm, Km);
+          let vD = mD[TD++],
+            nD = mD[TD++],
+            sD = mD[TD++],
+            ID = mD[TD++];
+          if ((128 & vD) > 0 || (128 & nD) > 0 || (128 & sD) > 0 || (128 & ID) > 0) return void(TD -= 8);
+          if (DD < 10) {
+            if (8 === DD) return lD(ED, aD, cD, kD, vD, nD, sD, ID);
             {
-              let mm = Xm[nm++];
-              return (128 & mm) > 0 ? void(nm -= 9) : Wm(xm, Qm, am, Om, gm, Ym, cm, Km, mm)
+              let DD = mD[TD++];
+              return (128 & DD) > 0 ? void(TD -= 9) : lD(ED, aD, cD, kD, vD, nD, sD, ID, DD)
             }
           }
-          if (mm < 12) {
-            let ym = Xm[nm++],
-              em = Xm[nm++];
-            if ((128 & ym) > 0 || (128 & em) > 0) return void(nm -= 10);
-            if (mm < 11) return Wm(xm, Qm, am, Om, gm, Ym, cm, Km, ym, em);
-            let Fm = Xm[nm++];
-            return (128 & Fm) > 0 ? void(nm -= 11) : Wm(xm, Qm, am, Om, gm, Ym, cm, Km, ym, em, Fm)
+          if (DD < 12) {
+            let uD = mD[TD++],
+              yD = mD[TD++];
+            if ((128 & uD) > 0 || (128 & yD) > 0) return void(TD -= 10);
+            if (DD < 11) return lD(ED, aD, cD, kD, vD, nD, sD, ID, uD, yD);
+            let SD = mD[TD++];
+            return (128 & SD) > 0 ? void(TD -= 11) : lD(ED, aD, cD, kD, vD, nD, sD, ID, uD, yD, SD)
           } {
-            let ym = Xm[nm++],
-              em = Xm[nm++],
-              Fm = Xm[nm++],
-              bm = Xm[nm++];
-            if ((128 & ym) > 0 || (128 & em) > 0 || (128 & Fm) > 0 || (128 & bm) > 0) return void(nm -= 12);
-            if (mm < 14) {
-              if (12 === mm) return Wm(xm, Qm, am, Om, gm, Ym, cm, Km, ym, em, Fm, bm);
+            let uD = mD[TD++],
+              yD = mD[TD++],
+              SD = mD[TD++],
+              CD = mD[TD++];
+            if ((128 & uD) > 0 || (128 & yD) > 0 || (128 & SD) > 0 || (128 & CD) > 0) return void(TD -= 12);
+            if (DD < 14) {
+              if (12 === DD) return lD(ED, aD, cD, kD, vD, nD, sD, ID, uD, yD, SD, CD);
               {
-                let mm = Xm[nm++];
-                return (128 & mm) > 0 ? void(nm -= 13) : Wm(xm, Qm, am, Om, gm, Ym, cm, Km, ym, em, Fm, bm, mm)
+                let DD = mD[TD++];
+                return (128 & DD) > 0 ? void(TD -= 13) : lD(ED, aD, cD, kD, vD, nD, sD, ID, uD, yD, SD, CD, DD)
               }
             } {
-              let Vm = Xm[nm++],
-                Dm = Xm[nm++];
-              if ((128 & Vm) > 0 || (128 & Dm) > 0) return void(nm -= 14);
-              if (mm < 15) return Wm(xm, Qm, am, Om, gm, Ym, cm, Km, ym, em, Fm, bm, Vm, Dm);
-              let um = Xm[nm++];
-              return (128 & um) > 0 ? void(nm -= 15) : Wm(xm, Qm, am, Om, gm, Ym, cm, Km, ym, em, Fm, bm, Vm, Dm, um)
+              let FD = mD[TD++],
+                jD = mD[TD++];
+              if ((128 & FD) > 0 || (128 & jD) > 0) return void(TD -= 14);
+              if (DD < 15) return lD(ED, aD, cD, kD, vD, nD, sD, ID, uD, yD, SD, CD, FD, jD);
+              let VD = mD[TD++];
+              return (128 & VD) > 0 ? void(TD -= 15) : lD(ED, aD, cD, kD, vD, nD, sD, ID, uD, yD, SD, CD, FD, jD, VD)
             }
           }
         }
       }
     }
 
-    function zm() {
-      let mm, xm = Xm[nm++];
-      if (xm < 192) mm = xm - 160;
-      else switch (xm) {
+    function UD() {
+      let DD, ED = mD[TD++];
+      if (ED < 192) DD = ED - 160;
+      else switch (ED) {
         case 217:
-          mm = Xm[nm++];
+          DD = mD[TD++];
           break;
         case 218:
-          mm = em.getUint16(nm), nm += 2;
+          DD = yD.getUint16(TD), TD += 2;
           break;
         case 219:
-          mm = em.getUint32(nm), nm += 4;
+          DD = yD.getUint32(TD), TD += 4;
           break;
         default:
           throw new Error("Expected string")
       }
-      return lm(mm)
+      return iD(DD)
     }
 
-    function Lm(mm) {
-      return Vm.copyBuffers ? Uint8Array.prototype.slice.call(Xm, nm, nm += mm) : Xm.subarray(nm, nm += mm)
+    function pD(DD) {
+      return FD.copyBuffers ? Uint8Array.prototype.slice.call(mD, TD, TD += DD) : mD.subarray(TD, TD += DD)
     }
 
-    function Cm(mm) {
-      let xm = Xm[nm++];
-      if (Pm[xm]) {
-        let Qm;
-        return Pm[xm](Xm.subarray(nm, Qm = nm += mm), (mm => {
-          nm = mm;
+    function gD(DD) {
+      let ED = mD[TD++];
+      if (eD[ED]) {
+        let aD;
+        return eD[ED](mD.subarray(TD, aD = TD += DD), (DD => {
+          TD = DD;
           try {
-            return Gm()
+            return QD()
           } finally {
-            nm = Qm
+            TD = aD
           }
         }))
       }
-      throw new Error("Unknown extension type " + xm)
+      throw new Error("Unknown extension type " + ED)
     }
-    var Rm = new Array(4096);
+    var ZD = new Array(4096);
 
-    function Hm() {
-      let mm = Xm[nm++];
-      if (!(mm >= 160 && mm < 192)) return nm--, mx(Gm());
-      if (mm -= 160, um >= nm) return cm.slice(nm - Dm, (nm += mm) - Dm);
-      if (!(0 == um && Om < 180)) return wm(mm);
-      let xm, Qm = 4095 & (mm << 5 ^ (mm > 1 ? em.getUint16(nm) : mm > 0 ? Xm[nm] : 0)),
-        am = Rm[Qm],
-        gm = nm,
-        Ym = nm + mm - 3,
-        Km = 0;
-      if (am && am.bytes == mm) {
-        for (; gm < Ym;) {
-          if (xm = em.getUint32(gm), xm != am[Km++]) {
-            gm = 1879048192;
+    function OD() {
+      let DD = mD[TD++];
+      if (!(DD >= 160 && DD < 192)) return TD--, dD(QD());
+      if (DD -= 160, VD >= TD) return sD.slice(TD - jD, (TD += DD) - jD);
+      if (!(0 == VD && kD < 180)) return RD(DD);
+      let ED, aD = 4095 & (DD << 5 ^ (DD > 1 ? yD.getUint16(TD) : DD > 0 ? mD[TD] : 0)),
+        cD = ZD[aD],
+        vD = TD,
+        nD = TD + DD - 3,
+        ID = 0;
+      if (cD && cD.bytes == DD) {
+        for (; vD < nD;) {
+          if (ED = yD.getUint32(vD), ED != cD[ID++]) {
+            vD = 1879048192;
             break
           }
-          gm += 4
+          vD += 4
         }
-        for (Ym += 3; gm < Ym;)
-          if (xm = Xm[gm++], xm != am[Km++]) {
-            gm = 1879048192;
+        for (nD += 3; vD < nD;)
+          if (ED = mD[vD++], ED != cD[ID++]) {
+            vD = 1879048192;
             break
-          } if (gm === Ym) return nm = gm, am.string;
-        Ym -= 3, gm = nm
+          } if (vD === nD) return TD = vD, cD.string;
+        nD -= 3, vD = TD
       }
-      for (am = [], Rm[Qm] = am, am.bytes = mm; gm < Ym;) xm = em.getUint32(gm), am.push(xm), gm += 4;
-      for (Ym += 3; gm < Ym;) xm = Xm[gm++], am.push(xm);
-      let ym = mm < 16 ? qm(mm) : jm(mm);
-      return am.string = null != ym ? ym : wm(mm)
+      for (cD = [], ZD[aD] = cD, cD.bytes = DD; vD < nD;) ED = yD.getUint32(vD), cD.push(ED), vD += 4;
+      for (nD += 3; vD < nD;) ED = mD[vD++], cD.push(ED);
+      let uD = DD < 16 ? YD(DD) : hD(DD);
+      return cD.string = null != uD ? uD : RD(DD)
     }
 
-    function mx(mm) {
-      if ("string" === typeof mm) return mm;
-      if ("number" === typeof mm || "boolean" === typeof mm || "bigint" === typeof mm) return mm.toString();
-      if (null == mm) return mm + "";
-      if (Vm.allowArraysInMapKeys && Array.isArray(mm) && mm.flat().every((mm => ["string", "number", "boolean", "bigint"].includes(typeof mm)))) return mm.flat().toString();
-      throw new Error("Invalid property type for record: " + typeof mm)
+    function dD(DD) {
+      if ("string" === typeof DD) return DD;
+      if ("number" === typeof DD || "boolean" === typeof DD || "bigint" === typeof DD) return DD.toString();
+      if (null == DD) return DD + "";
+      if (FD.allowArraysInMapKeys && Array.isArray(DD) && DD.flat().every((DD => ["string", "number", "boolean", "bigint"].includes(typeof DD)))) return DD.flat().toString();
+      throw new Error("Invalid property type for record: " + typeof DD)
     }
-    const xx = (mm, xm) => {
-      let Qm = Gm().map(mx),
-        am = mm;
-      void 0 !== xm && (mm = mm < 32 ? -((xm << 5) + mm) : (xm << 5) + mm, Qm.highByte = xm);
-      let Xm = Ym[mm];
-      return Xm && (Xm.isShared || Sm) && ((Ym.restoreStructures || (Ym.restoreStructures = []))[mm] = Xm), Ym[mm] = Qm, Qm.read = hm(Qm, am), Qm.read()
+    const DE = (DD, ED) => {
+      let aD = QD().map(dD),
+        cD = DD;
+      void 0 !== ED && (DD = DD < 32 ? -((ED << 5) + DD) : (ED << 5) + DD, aD.highByte = ED);
+      let mD = nD[DD];
+      return mD && (mD.isShared || ND) && ((nD.restoreStructures || (nD.restoreStructures = []))[DD] = mD), nD[DD] = aD, aD.read = qD(aD, cD), aD.read()
     };
-    Pm[0] = () => {}, Pm[0].noBuffer = !0, Pm[66] = mm => {
-      let xm = mm.length,
-        Qm = BigInt(128 & mm[0] ? mm[0] - 256 : mm[0]);
-      for (let am = 1; am < xm; am++) Qm <<= BigInt(8), Qm += BigInt(mm[am]);
-      return Qm
+    eD[0] = () => {}, eD[0].noBuffer = !0, eD[66] = DD => {
+      let ED = DD.length,
+        aD = BigInt(128 & DD[0] ? DD[0] - 256 : DD[0]);
+      for (let cD = 1; cD < ED; cD++) aD <<= BigInt(8), aD += BigInt(DD[cD]);
+      return aD
     };
-    let Qx = {
+    let EE = {
       Error: Error,
       TypeError: TypeError,
       ReferenceError: ReferenceError
     };
-    Pm[101] = () => {
-      let mm = Gm();
-      return (Qx[mm[0]] || Error)(mm[1], {
-        cause: mm[2]
+    eD[101] = () => {
+      let DD = QD();
+      return (EE[DD[0]] || Error)(DD[1], {
+        cause: DD[2]
       })
-    }, Pm[105] = mm => {
-      if (!1 === Vm.structuredClone) throw new Error("Structured clone extension is disabled");
-      let xm = em.getUint32(nm - 4);
-      ym || (ym = new Map);
-      let Qm, am = Xm[nm];
-      Qm = am >= 144 && am < 160 || 220 == am || 221 == am ? [] : {};
-      let Om = {
-        target: Qm
+    }, eD[105] = DD => {
+      if (!1 === FD.structuredClone) throw new Error("Structured clone extension is disabled");
+      let ED = yD.getUint32(TD - 4);
+      uD || (uD = new Map);
+      let aD, cD = mD[TD];
+      aD = cD >= 144 && cD < 160 || 220 == cD || 221 == cD ? [] : {};
+      let kD = {
+        target: aD
       };
-      ym.set(xm, Om);
-      let gm = Gm();
-      return Om.used ? Object.assign(Qm, gm) : (Om.target = gm, gm)
-    }, Pm[112] = mm => {
-      if (!1 === Vm.structuredClone) throw new Error("Structured clone extension is disabled");
-      let xm = em.getUint32(nm - 4),
-        Qm = ym.get(xm);
-      return Qm.used = !0, Qm.target
-    }, Pm[115] = () => new Set(Gm());
-    const ax = ["Int8", "Uint8", "Uint8Clamped", "Int16", "Uint16", "Int32", "Uint32", "Float32", "Float64", "BigInt64", "BigUint64"].map((mm => mm + "Array"));
-    let Xx = "object" === typeof globalThis ? globalThis : window;
-    Pm[116] = mm => {
-      let xm = mm[0],
-        Qm = ax[xm];
-      if (!Qm) {
-        if (16 === xm) {
-          let xm = new ArrayBuffer(mm.length - 1);
-          return new Uint8Array(xm).set(mm.subarray(1)), xm
+      uD.set(ED, kD);
+      let vD = QD();
+      return kD.used ? Object.assign(aD, vD) : (kD.target = vD, vD)
+    }, eD[112] = DD => {
+      if (!1 === FD.structuredClone) throw new Error("Structured clone extension is disabled");
+      let ED = yD.getUint32(TD - 4),
+        aD = uD.get(ED);
+      return aD.used = !0, aD.target
+    }, eD[115] = () => new Set(QD());
+    const aE = ["Int8", "Uint8", "Uint8Clamped", "Int16", "Uint16", "Int32", "Uint32", "Float32", "Float64", "BigInt64", "BigUint64"].map((DD => DD + "Array"));
+    let cE = "object" === typeof globalThis ? globalThis : window;
+    eD[116] = DD => {
+      let ED = DD[0],
+        aD = aE[ED];
+      if (!aD) {
+        if (16 === ED) {
+          let ED = new ArrayBuffer(DD.length - 1);
+          return new Uint8Array(ED).set(DD.subarray(1)), ED
         }
-        throw new Error("Could not find typed array for code " + xm)
+        throw new Error("Could not find typed array for code " + ED)
       }
-      return new Xx[Qm](Uint8Array.prototype.slice.call(mm, 1).buffer)
-    }, Pm[120] = () => {
-      let mm = Gm();
-      return new RegExp(mm[0], mm[1])
+      return new cE[aD](Uint8Array.prototype.slice.call(DD, 1).buffer)
+    }, eD[120] = () => {
+      let DD = QD();
+      return new RegExp(DD[0], DD[1])
     };
-    const Ox = [];
+    const mE = [];
 
-    function nx(mm) {
-      om && om();
-      let xm = Om,
-        Qm = nm,
-        am = bm,
-        gm = Dm,
-        Pm = um,
-        tm = cm,
-        Jm = Fm,
-        Am = ym,
-        Zm = Km,
-        km = new Uint8Array(Xm.slice(0, Om)),
-        Tm = Ym,
-        rm = Ym.slice(0, Ym.length),
-        dm = Vm,
-        sm = Sm,
-        Gm = mm();
-      return Om = xm, nm = Qm, bm = am, Dm = gm, um = Pm, cm = tm, Fm = Jm, ym = Am, Km = Zm, Xm = km, Sm = sm, (Ym = Tm).splice(0, Ym.length, ...rm), Vm = dm, em = new DataView(Xm.buffer, Xm.byteOffset, Xm.byteLength), Gm
+    function kE(DD) {
+      PD && PD();
+      let ED = kD,
+        aD = TD,
+        cD = CD,
+        vD = jD,
+        eD = VD,
+        bD = sD,
+        WD = SD,
+        wD = uD,
+        MD = ID,
+        AD = new Uint8Array(mD.slice(0, kD)),
+        GD = nD,
+        tD = nD.slice(0, nD.length),
+        KD = FD,
+        HD = ND,
+        QD = DD();
+      return kD = ED, TD = aD, CD = cD, jD = vD, VD = eD, sD = bD, SD = WD, uD = wD, ID = MD, mD = AD, ND = HD, (nD = GD).splice(0, nD.length, ...tD), FD = KD, yD = new DataView(mD.buffer, mD.byteOffset, mD.byteLength), QD
     }
 
-    function gx() {
-      Xm = null, ym = null, Ym = null
+    function TE() {
+      mD = null, uD = null, nD = null
     }
-    Pm[98] = mm => {
-      let xm = (mm[0] << 24) + (mm[1] << 16) + (mm[2] << 8) + mm[3],
-        Qm = nm;
-      return nm += xm - mm.length, Km = Ox, (Km = [zm(), zm()]).position0 = 0, Km.position1 = 0, Km.postBundlePosition = nm, nm = Qm, Gm()
-    }, Pm[255] = mm => 4 == mm.length ? new Date(1e3 * (16777216 * mm[0] + (mm[1] << 16) + (mm[2] << 8) + mm[3])) : 8 == mm.length ? new Date(((mm[0] << 22) + (mm[1] << 14) + (mm[2] << 6) + (mm[3] >> 2)) / 1e6 + 1e3 * (4294967296 * (3 & mm[3]) + 16777216 * mm[4] + (mm[5] << 16) + (mm[6] << 8) + mm[7])) : 12 == mm.length ? new Date(((mm[0] << 24) + (mm[1] << 16) + (mm[2] << 8) + mm[3]) / 1e6 + 1e3 * ((128 & mm[4] ? -281474976710656 : 0) + 1099511627776 * mm[6] + 4294967296 * mm[7] + 16777216 * mm[8] + (mm[9] << 16) + (mm[10] << 8) + mm[11])) : new Date("invalid");
-    const Yx = new Array(147);
-    for (let OQ = 0; OQ < 256; OQ++) Yx[OQ] = +("1e" + Math.floor(45.15 - .30103 * OQ));
-    const vx = rm;
-    var cx = new rm({
+    eD[98] = DD => {
+      let ED = (DD[0] << 24) + (DD[1] << 16) + (DD[2] << 8) + DD[3],
+        aD = TD;
+      return TD += ED - DD.length, ID = mE, (ID = [UD(), UD()]).position0 = 0, ID.position1 = 0, ID.postBundlePosition = TD, TD = aD, QD()
+    }, eD[255] = DD => 4 == DD.length ? new Date(1e3 * (16777216 * DD[0] + (DD[1] << 16) + (DD[2] << 8) + DD[3])) : 8 == DD.length ? new Date(((DD[0] << 22) + (DD[1] << 14) + (DD[2] << 6) + (DD[3] >> 2)) / 1e6 + 1e3 * (4294967296 * (3 & DD[3]) + 16777216 * DD[4] + (DD[5] << 16) + (DD[6] << 8) + DD[7])) : 12 == DD.length ? new Date(((DD[0] << 24) + (DD[1] << 16) + (DD[2] << 8) + DD[3]) / 1e6 + 1e3 * ((128 & DD[4] ? -281474976710656 : 0) + 1099511627776 * DD[6] + 4294967296 * DD[7] + 16777216 * DD[8] + (DD[9] << 16) + (DD[10] << 8) + DD[11])) : new Date("invalid");
+    const vE = new Array(147);
+    for (let ma = 0; ma < 256; ma++) vE[ma] = +("1e" + Math.floor(45.15 - .30103 * ma));
+    const nE = tD;
+    var sE = new tD({
       useRecords: !1
     });
-    const Kx = cx.unpack,
-      yx = cx.unpackMultiple,
-      ex = cx.unpack,
-      Fx = {
+    const IE = sE.unpack,
+      uE = sE.unpackMultiple,
+      yE = sE.unpack,
+      SE = {
         NEVER: 0,
         ALWAYS: 1,
         DECIMAL_ROUND: 3,
         DECIMAL_FIT: 4
       };
-    let bx, Vx, Dx, ux = new Float32Array(1),
-      Px = new Uint8Array(ux.buffer, 0, 4);
+    let CE, FE, jE, VE = new Float32Array(1),
+      eE = new Uint8Array(VE.buffer, 0, 4);
 
-    function tx(mm) {
-      ux[0] = mm;
-      let xm = Yx[(127 & Px[3]) << 1 | Px[2] >> 7];
-      return (xm * mm + (mm > 0 ? .5 : -.5) | 0) / xm
+    function bE(DD) {
+      VE[0] = DD;
+      let ED = vE[(127 & eE[3]) << 1 | eE[2] >> 7];
+      return (ED * DD + (DD > 0 ? .5 : -.5) | 0) / ED
     }
     try {
-      bx = new TextEncoder
-    } catch (XQ) {}
-    const Jx = "undefined" !== typeof Buffer,
-      Ax = Jx ? function(mm) {
-        return Buffer.allocUnsafeSlow(mm)
+      CE = new TextEncoder
+    } catch (ca) {}
+    const WE = "undefined" !== typeof Buffer,
+      wE = WE ? function(DD) {
+        return Buffer.allocUnsafeSlow(DD)
       } : Uint8Array,
-      Zx = Jx ? Buffer : Uint8Array,
-      kx = Jx ? 4294967296 : 2144337920;
-    let ox, Sx, Tx, rx, dx, sx = 0,
-      Gx = null;
-    const fx = /[\u0080-\uFFFF]/,
-      hx = Symbol("record-id");
-    class Ux extends rm {
-      constructor(mm) {
-        let xm, Qm, am, Xm;
-        super(mm), this.offset = 0;
-        let Om = Zx.prototype.utf8Write ? function(mm, xm) {
-            return ox.utf8Write(mm, xm, ox.byteLength - xm)
-          } : !(!bx || !bx.encodeInto) && function(mm, xm) {
-            return bx.encodeInto(mm, ox.subarray(xm)).written
+      ME = WE ? Buffer : Uint8Array,
+      AE = WE ? 4294967296 : 2144337920;
+    let PE, NE, GE, tE, KE, HE = 0,
+      QE = null;
+    const rE = /[\u0080-\uFFFF]/,
+      qE = Symbol("record-id");
+    class BE extends tD {
+      constructor(DD) {
+        let ED, aD, cD, mD;
+        super(DD), this.offset = 0;
+        let kD = ME.prototype.utf8Write ? function(DD, ED) {
+            return PE.utf8Write(DD, ED, PE.byteLength - ED)
+          } : !(!CE || !CE.encodeInto) && function(DD, ED) {
+            return CE.encodeInto(DD, PE.subarray(ED)).written
           },
-          nm = this;
-        mm || (mm = {});
-        let gm = mm && mm.sequential,
-          Ym = mm.structures || mm.saveStructures,
-          cm = mm.maxSharedStructures;
-        if (null == cm && (cm = Ym ? 32 : 0), cm > 8160) throw new Error("Maximum maxSharedStructure is 8160");
-        mm.structuredClone && void 0 == mm.moreTypes && (this.moreTypes = !0);
-        let Km = mm.maxOwnStructures;
-        null == Km && (Km = Ym ? 32 : 64), this.structures || 0 == mm.useRecords || (this.structures = []);
-        let ym = cm > 32 || Km + cm > 64,
-          em = cm + 64,
-          Fm = cm + Km + 64;
-        if (Fm > 8256) throw new Error("Maximum maxSharedStructure + maxOwnStructure is 8192");
-        let bm = [],
-          Vm = 0,
-          Dm = 0;
-        this.pack = this.encode = function(mm, Om) {
-          if (ox || (ox = new Ax(8192), Tx = ox.dataView || (ox.dataView = new DataView(ox.buffer, 0, 8192)), sx = 0), rx = ox.length - 10, rx - sx < 2048 ? (ox = new Ax(ox.length), Tx = ox.dataView || (ox.dataView = new DataView(ox.buffer, 0, ox.length)), rx = ox.length - 10, sx = 0) : sx = sx + 7 & 2147483640, xm = sx, Om & Hx && (sx += 255 & Om), Xm = nm.structuredClone ? new Map : null, nm.bundleStrings && "string" !== typeof mm ? (Gx = [], Gx.size = 1 / 0) : Gx = null, am = nm.structures, am) {
-            am.uninitialized && (am = nm._mergeStructures(nm.getStructures()));
-            let mm = am.sharedLength || 0;
-            if (mm > cm) throw new Error("Shared structures is larger than maximum shared structures, try increasing maxSharedStructures to " + am.sharedLength);
-            if (!am.transitions) {
-              am.transitions = Object.create(null);
-              for (let xm = 0; xm < mm; xm++) {
-                let mm = am[xm];
-                if (!mm) continue;
-                let Qm, Xm = am.transitions;
-                for (let xm = 0, am = mm.length; xm < am; xm++) {
-                  let am = mm[xm];
-                  Qm = Xm[am], Qm || (Qm = Xm[am] = Object.create(null)), Xm = Qm
+          TD = this;
+        DD || (DD = {});
+        let vD = DD && DD.sequential,
+          nD = DD.structures || DD.saveStructures,
+          sD = DD.maxSharedStructures;
+        if (null == sD && (sD = nD ? 32 : 0), sD > 8160) throw new Error("Maximum maxSharedStructure is 8160");
+        DD.structuredClone && void 0 == DD.moreTypes && (this.moreTypes = !0);
+        let ID = DD.maxOwnStructures;
+        null == ID && (ID = nD ? 32 : 64), this.structures || 0 == DD.useRecords || (this.structures = []);
+        let uD = sD > 32 || ID + sD > 64,
+          yD = sD + 64,
+          SD = sD + ID + 64;
+        if (SD > 8256) throw new Error("Maximum maxSharedStructure + maxOwnStructure is 8192");
+        let CD = [],
+          FD = 0,
+          jD = 0;
+        this.pack = this.encode = function(DD, kD) {
+          if (PE || (PE = new wE(8192), GE = PE.dataView || (PE.dataView = new DataView(PE.buffer, 0, 8192)), HE = 0), tE = PE.length - 10, tE - HE < 2048 ? (PE = new wE(PE.length), GE = PE.dataView || (PE.dataView = new DataView(PE.buffer, 0, PE.length)), tE = PE.length - 10, HE = 0) : HE = HE + 7 & 2147483640, ED = HE, kD & OE && (HE += 255 & kD), mD = TD.structuredClone ? new Map : null, TD.bundleStrings && "string" !== typeof DD ? (QE = [], QE.size = 1 / 0) : QE = null, cD = TD.structures, cD) {
+            cD.uninitialized && (cD = TD._mergeStructures(TD.getStructures()));
+            let DD = cD.sharedLength || 0;
+            if (DD > sD) throw new Error("Shared structures is larger than maximum shared structures, try increasing maxSharedStructures to " + cD.sharedLength);
+            if (!cD.transitions) {
+              cD.transitions = Object.create(null);
+              for (let ED = 0; ED < DD; ED++) {
+                let DD = cD[ED];
+                if (!DD) continue;
+                let aD, mD = cD.transitions;
+                for (let ED = 0, cD = DD.length; ED < cD; ED++) {
+                  let cD = DD[ED];
+                  aD = mD[cD], aD || (aD = mD[cD] = Object.create(null)), mD = aD
                 }
-                Xm[hx] = xm + 64
+                mD[qE] = ED + 64
               }
-              this.lastNamedStructuresLength = mm
+              this.lastNamedStructuresLength = DD
             }
-            gm || (am.nextId = mm + 64)
+            vD || (cD.nextId = DD + 64)
           }
-          let Ym;
-          Qm && (Qm = !1);
+          let nD;
+          aD && (aD = !1);
           try {
-            nm.randomAccessStructure && mm && mm.constructor && mm.constructor === Object ? rm(mm) : tm(mm);
-            let Qm = Gx;
-            if (Gx && Ex(xm, tm, 0), Xm && Xm.idsToInsert) {
-              let mm = Xm.idsToInsert.sort(((mm, xm) => mm.offset > xm.offset ? 1 : -1)),
-                am = mm.length,
-                Om = -1;
-              for (; Qm && am > 0;) {
-                let Xm = mm[--am].offset + xm;
-                Xm < Qm.stringsPosition + xm && -1 === Om && (Om = 0), Xm > Qm.position + xm ? Om >= 0 && (Om += 6) : (Om >= 0 && (Tx.setUint32(Qm.position + xm, Tx.getUint32(Qm.position + xm) + Om), Om = -1), Qm = Qm.previous, am++)
+            TD.randomAccessStructure && DD && DD.constructor && DD.constructor === Object ? tD(DD) : bD(DD);
+            let aD = QE;
+            if (QE && oE(ED, bD, 0), mD && mD.idsToInsert) {
+              let DD = mD.idsToInsert.sort(((DD, ED) => DD.offset > ED.offset ? 1 : -1)),
+                cD = DD.length,
+                kD = -1;
+              for (; aD && cD > 0;) {
+                let mD = DD[--cD].offset + ED;
+                mD < aD.stringsPosition + ED && -1 === kD && (kD = 0), mD > aD.position + ED ? kD >= 0 && (kD += 6) : (kD >= 0 && (GE.setUint32(aD.position + ED, GE.getUint32(aD.position + ED) + kD), kD = -1), aD = aD.previous, cD++)
               }
-              Om >= 0 && Qm && Tx.setUint32(Qm.position + xm, Tx.getUint32(Qm.position + xm) + Om), sx += 6 * mm.length, sx > rx && om(sx), nm.offset = sx;
-              let gm = function(mm, xm) {
-                let Qm, am = 6 * xm.length,
-                  Xm = mm.length - am;
-                for (; Qm = xm.pop();) {
-                  let xm = Qm.offset,
-                    Om = Qm.id;
-                  mm.copyWithin(xm + am, xm, Xm), am -= 6;
-                  let nm = xm + am;
-                  mm[nm++] = 214, mm[nm++] = 105, mm[nm++] = Om >> 24, mm[nm++] = Om >> 16 & 255, mm[nm++] = Om >> 8 & 255, mm[nm++] = 255 & Om, Xm = xm
+              kD >= 0 && aD && GE.setUint32(aD.position + ED, GE.getUint32(aD.position + ED) + kD), HE += 6 * DD.length, HE > tE && PD(HE), TD.offset = HE;
+              let vD = function(DD, ED) {
+                let aD, cD = 6 * ED.length,
+                  mD = DD.length - cD;
+                for (; aD = ED.pop();) {
+                  let ED = aD.offset,
+                    kD = aD.id;
+                  DD.copyWithin(ED + cD, ED, mD), cD -= 6;
+                  let TD = ED + cD;
+                  DD[TD++] = 214, DD[TD++] = 105, DD[TD++] = kD >> 24, DD[TD++] = kD >> 16 & 255, DD[TD++] = kD >> 8 & 255, DD[TD++] = 255 & kD, mD = ED
                 }
-                return mm
-              }(ox.subarray(xm, sx), mm);
-              return Xm = null, gm
+                return DD
+              }(PE.subarray(ED, HE), DD);
+              return mD = null, vD
             }
-            return nm.offset = sx, Om & Cx ? (ox.start = xm, ox.end = sx, ox) : ox.subarray(xm, sx)
-          } catch (XQ) {
-            throw Ym = XQ, XQ
+            return TD.offset = HE, kD & gE ? (PE.start = ED, PE.end = HE, PE) : PE.subarray(ED, HE)
+          } catch (ca) {
+            throw nD = ca, ca
           } finally {
-            if (am && (um(), Qm && nm.saveStructures)) {
-              let Qm = am.sharedLength || 0,
-                Xm = ox.subarray(xm, sx),
-                gm = px(am, nm);
-              if (!Ym) return !1 === nm.saveStructures(gm, gm.isCompatible) ? nm.pack(mm, Om) : (nm.lastNamedStructuresLength = Qm, ox.length > 1073741824 && (ox = null), Xm)
+            if (cD && (VD(), aD && TD.saveStructures)) {
+              let aD = cD.sharedLength || 0,
+                mD = PE.subarray(ED, HE),
+                vD = xE(cD, TD);
+              if (!nD) return !1 === TD.saveStructures(vD, vD.isCompatible) ? TD.pack(DD, kD) : (TD.lastNamedStructuresLength = aD, PE.length > 1073741824 && (PE = null), mD)
             }
-            ox.length > 1073741824 && (ox = null), Om & Rx && (sx = xm)
+            PE.length > 1073741824 && (PE = null), kD & ZE && (HE = ED)
           }
         };
-        const um = () => {
-            Dm < 10 && Dm++;
-            let mm = am.sharedLength || 0;
-            if (am.length > mm && !gm && (am.length = mm), Vm > 1e4) am.transitions = null, Dm = 0, Vm = 0, bm.length > 0 && (bm = []);
-            else if (bm.length > 0 && !gm) {
-              for (let mm = 0, xm = bm.length; mm < xm; mm++) bm[mm][hx] = 0;
-              bm = []
+        const VD = () => {
+            jD < 10 && jD++;
+            let DD = cD.sharedLength || 0;
+            if (cD.length > DD && !vD && (cD.length = DD), FD > 1e4) cD.transitions = null, jD = 0, FD = 0, CD.length > 0 && (CD = []);
+            else if (CD.length > 0 && !vD) {
+              for (let DD = 0, ED = CD.length; DD < ED; DD++) CD[DD][qE] = 0;
+              CD = []
             }
           },
-          Pm = mm => {
-            var xm = mm.length;
-            xm < 16 ? ox[sx++] = 144 | xm : xm < 65536 ? (ox[sx++] = 220, ox[sx++] = xm >> 8, ox[sx++] = 255 & xm) : (ox[sx++] = 221, Tx.setUint32(sx, xm), sx += 4);
-            for (let Qm = 0; Qm < xm; Qm++) tm(mm[Qm])
+          eD = DD => {
+            var ED = DD.length;
+            ED < 16 ? PE[HE++] = 144 | ED : ED < 65536 ? (PE[HE++] = 220, PE[HE++] = ED >> 8, PE[HE++] = 255 & ED) : (PE[HE++] = 221, GE.setUint32(HE, ED), HE += 4);
+            for (let aD = 0; aD < ED; aD++) bD(DD[aD])
           },
-          tm = mm => {
-            sx > rx && (ox = om(sx));
-            var Qm, am = typeof mm;
-            if ("string" === am) {
-              let am, Xm = mm.length;
-              if (Gx && Xm >= 4 && Xm < 4096) {
-                if ((Gx.size += Xm) > 21760) {
-                  let mm, Qm, am = (Gx[0] ? 3 * Gx[0].length + Gx[1].length : 0) + 10;
-                  sx + am > rx && (ox = om(sx + am)), Gx.position ? (Qm = Gx, ox[sx] = 200, sx += 3, ox[sx++] = 98, mm = sx - xm, sx += 4, Ex(xm, tm, 0), Tx.setUint16(mm + xm - 3, sx - xm - mm)) : (ox[sx++] = 214, ox[sx++] = 98, mm = sx - xm, sx += 4), Gx = ["", ""], Gx.previous = Qm, Gx.size = 0, Gx.position = mm
+          bD = DD => {
+            HE > tE && (PE = PD(HE));
+            var aD, cD = typeof DD;
+            if ("string" === cD) {
+              let cD, mD = DD.length;
+              if (QE && mD >= 4 && mD < 4096) {
+                if ((QE.size += mD) > 21760) {
+                  let DD, aD, cD = (QE[0] ? 3 * QE[0].length + QE[1].length : 0) + 10;
+                  HE + cD > tE && (PE = PD(HE + cD)), QE.position ? (aD = QE, PE[HE] = 200, HE += 3, PE[HE++] = 98, DD = HE - ED, HE += 4, oE(ED, bD, 0), GE.setUint16(DD + ED - 3, HE - ED - DD)) : (PE[HE++] = 214, PE[HE++] = 98, DD = HE - ED, HE += 4), QE = ["", ""], QE.previous = aD, QE.size = 0, QE.position = DD
                 }
-                let Qm = fx.test(mm);
-                return Gx[Qm ? 0 : 1] += mm, ox[sx++] = 193, void tm(Qm ? -Xm : Xm)
+                let aD = rE.test(DD);
+                return QE[aD ? 0 : 1] += DD, PE[HE++] = 193, void bD(aD ? -mD : mD)
               }
-              am = Xm < 32 ? 1 : Xm < 256 ? 2 : Xm < 65536 ? 3 : 5;
-              let nm = 3 * Xm;
-              if (sx + nm > rx && (ox = om(sx + nm)), Xm < 64 || !Om) {
-                let xm, Om, nm, gm = sx + am;
-                for (xm = 0; xm < Xm; xm++) Om = mm.charCodeAt(xm), Om < 128 ? ox[gm++] = Om : Om < 2048 ? (ox[gm++] = Om >> 6 | 192, ox[gm++] = 63 & Om | 128) : 55296 === (64512 & Om) && 56320 === (64512 & (nm = mm.charCodeAt(xm + 1))) ? (Om = 65536 + ((1023 & Om) << 10) + (1023 & nm), xm++, ox[gm++] = Om >> 18 | 240, ox[gm++] = Om >> 12 & 63 | 128, ox[gm++] = Om >> 6 & 63 | 128, ox[gm++] = 63 & Om | 128) : (ox[gm++] = Om >> 12 | 224, ox[gm++] = Om >> 6 & 63 | 128, ox[gm++] = 63 & Om | 128);
-                Qm = gm - sx - am
-              } else Qm = Om(mm, sx + am);
-              Qm < 32 ? ox[sx++] = 160 | Qm : Qm < 256 ? (am < 2 && ox.copyWithin(sx + 2, sx + 1, sx + 1 + Qm), ox[sx++] = 217, ox[sx++] = Qm) : Qm < 65536 ? (am < 3 && ox.copyWithin(sx + 3, sx + 2, sx + 2 + Qm), ox[sx++] = 218, ox[sx++] = Qm >> 8, ox[sx++] = 255 & Qm) : (am < 5 && ox.copyWithin(sx + 5, sx + 3, sx + 3 + Qm), ox[sx++] = 219, Tx.setUint32(sx, Qm), sx += 4), sx += Qm
-            } else if ("number" === am)
-              if (mm >>> 0 === mm) mm < 32 || mm < 128 && !1 === this.useRecords || mm < 64 && !this.randomAccessStructure ? ox[sx++] = mm : mm < 256 ? (ox[sx++] = 204, ox[sx++] = mm) : mm < 65536 ? (ox[sx++] = 205, ox[sx++] = mm >> 8, ox[sx++] = 255 & mm) : (ox[sx++] = 206, Tx.setUint32(sx, mm), sx += 4);
-              else if ((mm | 0) === mm) mm >= -32 ? ox[sx++] = 256 + mm : mm >= -128 ? (ox[sx++] = 208, ox[sx++] = mm + 256) : mm >= -32768 ? (ox[sx++] = 209, Tx.setInt16(sx, mm), sx += 2) : (ox[sx++] = 210, Tx.setInt32(sx, mm), sx += 4);
+              cD = mD < 32 ? 1 : mD < 256 ? 2 : mD < 65536 ? 3 : 5;
+              let TD = 3 * mD;
+              if (HE + TD > tE && (PE = PD(HE + TD)), mD < 64 || !kD) {
+                let ED, kD, TD, vD = HE + cD;
+                for (ED = 0; ED < mD; ED++) kD = DD.charCodeAt(ED), kD < 128 ? PE[vD++] = kD : kD < 2048 ? (PE[vD++] = kD >> 6 | 192, PE[vD++] = 63 & kD | 128) : 55296 === (64512 & kD) && 56320 === (64512 & (TD = DD.charCodeAt(ED + 1))) ? (kD = 65536 + ((1023 & kD) << 10) + (1023 & TD), ED++, PE[vD++] = kD >> 18 | 240, PE[vD++] = kD >> 12 & 63 | 128, PE[vD++] = kD >> 6 & 63 | 128, PE[vD++] = 63 & kD | 128) : (PE[vD++] = kD >> 12 | 224, PE[vD++] = kD >> 6 & 63 | 128, PE[vD++] = 63 & kD | 128);
+                aD = vD - HE - cD
+              } else aD = kD(DD, HE + cD);
+              aD < 32 ? PE[HE++] = 160 | aD : aD < 256 ? (cD < 2 && PE.copyWithin(HE + 2, HE + 1, HE + 1 + aD), PE[HE++] = 217, PE[HE++] = aD) : aD < 65536 ? (cD < 3 && PE.copyWithin(HE + 3, HE + 2, HE + 2 + aD), PE[HE++] = 218, PE[HE++] = aD >> 8, PE[HE++] = 255 & aD) : (cD < 5 && PE.copyWithin(HE + 5, HE + 3, HE + 3 + aD), PE[HE++] = 219, GE.setUint32(HE, aD), HE += 4), HE += aD
+            } else if ("number" === cD)
+              if (DD >>> 0 === DD) DD < 32 || DD < 128 && !1 === this.useRecords || DD < 64 && !this.randomAccessStructure ? PE[HE++] = DD : DD < 256 ? (PE[HE++] = 204, PE[HE++] = DD) : DD < 65536 ? (PE[HE++] = 205, PE[HE++] = DD >> 8, PE[HE++] = 255 & DD) : (PE[HE++] = 206, GE.setUint32(HE, DD), HE += 4);
+              else if ((DD | 0) === DD) DD >= -32 ? PE[HE++] = 256 + DD : DD >= -128 ? (PE[HE++] = 208, PE[HE++] = DD + 256) : DD >= -32768 ? (PE[HE++] = 209, GE.setInt16(HE, DD), HE += 2) : (PE[HE++] = 210, GE.setInt32(HE, DD), HE += 4);
             else {
-              let xm;
-              if ((xm = this.useFloat32) > 0 && mm < 4294967296 && mm >= -2147483648) {
-                let Qm;
-                if (ox[sx++] = 202, Tx.setFloat32(sx, mm), xm < 4 || ((Qm = mm * Yx[(127 & ox[sx]) << 1 | ox[sx + 1] >> 7]) | 0) === Qm) return void(sx += 4);
-                sx--
+              let ED;
+              if ((ED = this.useFloat32) > 0 && DD < 4294967296 && DD >= -2147483648) {
+                let aD;
+                if (PE[HE++] = 202, GE.setFloat32(HE, DD), ED < 4 || ((aD = DD * vE[(127 & PE[HE]) << 1 | PE[HE + 1] >> 7]) | 0) === aD) return void(HE += 4);
+                HE--
               }
-              ox[sx++] = 203, Tx.setFloat64(sx, mm), sx += 8
-            } else if ("object" === am || "function" === am)
-              if (mm) {
-                if (Xm) {
-                  let Qm = Xm.get(mm);
-                  if (Qm) {
-                    if (!Qm.id) {
-                      let mm = Xm.idsToInsert || (Xm.idsToInsert = []);
-                      Qm.id = mm.push(Qm)
+              PE[HE++] = 203, GE.setFloat64(HE, DD), HE += 8
+            } else if ("object" === cD || "function" === cD)
+              if (DD) {
+                if (mD) {
+                  let aD = mD.get(DD);
+                  if (aD) {
+                    if (!aD.id) {
+                      let DD = mD.idsToInsert || (mD.idsToInsert = []);
+                      aD.id = DD.push(aD)
                     }
-                    return ox[sx++] = 214, ox[sx++] = 112, Tx.setUint32(sx, Qm.id), void(sx += 4)
+                    return PE[HE++] = 214, PE[HE++] = 112, GE.setUint32(HE, aD.id), void(HE += 4)
                   }
-                  Xm.set(mm, {
-                    offset: sx - xm
+                  mD.set(DD, {
+                    offset: HE - ED
                   })
                 }
-                let Om = mm.constructor;
-                if (Om === Object) km(mm);
-                else if (Om === Array) Pm(mm);
-                else if (Om === Map)
-                  if (this.mapAsEmptyObject) ox[sx++] = 128;
+                let kD = DD.constructor;
+                if (kD === Object) AD(DD);
+                else if (kD === Array) eD(DD);
+                else if (kD === Map)
+                  if (this.mapAsEmptyObject) PE[HE++] = 128;
                   else {
-                    (Qm = mm.size) < 16 ? ox[sx++] = 128 | Qm : Qm < 65536 ? (ox[sx++] = 222, ox[sx++] = Qm >> 8, ox[sx++] = 255 & Qm) : (ox[sx++] = 223, Tx.setUint32(sx, Qm), sx += 4);
-                    for (let [xm, Qm] of mm) tm(xm), tm(Qm)
+                    (aD = DD.size) < 16 ? PE[HE++] = 128 | aD : aD < 65536 ? (PE[HE++] = 222, PE[HE++] = aD >> 8, PE[HE++] = 255 & aD) : (PE[HE++] = 223, GE.setUint32(HE, aD), HE += 4);
+                    for (let [ED, aD] of DD) bD(ED), bD(aD)
                   }
                 else {
-                  for (let xm = 0, Qm = Vx.length; xm < Qm; xm++) {
-                    if (mm instanceof Dx[xm]) {
-                      let Qm = Vx[xm];
-                      if (Qm.write) {
-                        Qm.type && (ox[sx++] = 212, ox[sx++] = Qm.type, ox[sx++] = 0);
-                        let xm = Qm.write.call(this, mm);
-                        return void(xm === mm ? Array.isArray(mm) ? Pm(mm) : km(mm) : tm(xm))
+                  for (let ED = 0, aD = FE.length; ED < aD; ED++) {
+                    if (DD instanceof jE[ED]) {
+                      let aD = FE[ED];
+                      if (aD.write) {
+                        aD.type && (PE[HE++] = 212, PE[HE++] = aD.type, PE[HE++] = 0);
+                        let ED = aD.write.call(this, DD);
+                        return void(ED === DD ? Array.isArray(DD) ? eD(DD) : AD(DD) : bD(ED))
                       }
-                      let am, Xm = ox,
-                        Om = Tx,
-                        nm = sx;
-                      ox = null;
+                      let cD, mD = PE,
+                        kD = GE,
+                        TD = HE;
+                      PE = null;
                       try {
-                        am = Qm.pack.call(this, mm, (mm => (ox = Xm, Xm = null, sx += mm, sx > rx && om(sx), {
-                          target: ox,
-                          targetView: Tx,
-                          position: sx - mm
-                        })), tm)
+                        cD = aD.pack.call(this, DD, (DD => (PE = mD, mD = null, HE += DD, HE > tE && PD(HE), {
+                          target: PE,
+                          targetView: GE,
+                          position: HE - DD
+                        })), bD)
                       } finally {
-                        Xm && (ox = Xm, Tx = Om, sx = nm, rx = ox.length - 10)
+                        mD && (PE = mD, GE = kD, HE = TD, tE = PE.length - 10)
                       }
-                      return void(am && (am.length + sx > rx && om(am.length + sx), sx = Ix(am, ox, sx, Qm.type)))
+                      return void(cD && (cD.length + HE > tE && PD(cD.length + HE), HE = XE(cD, PE, HE, aD.type)))
                     }
                   }
-                  if (Array.isArray(mm)) Pm(mm);
+                  if (Array.isArray(DD)) eD(DD);
                   else {
-                    if (mm.toJSON) {
-                      const xm = mm.toJSON();
-                      if (xm !== mm) return tm(xm)
+                    if (DD.toJSON) {
+                      const ED = DD.toJSON();
+                      if (ED !== DD) return bD(ED)
                     }
-                    if ("function" === am) return tm(this.writeFunction && this.writeFunction(mm));
-                    km(mm)
+                    if ("function" === cD) return bD(this.writeFunction && this.writeFunction(DD));
+                    AD(DD)
                   }
                 }
-              } else ox[sx++] = 192;
-            else if ("boolean" === am) ox[sx++] = mm ? 195 : 194;
-            else if ("bigint" === am) {
-              if (mm < BigInt(1) << BigInt(63) && mm >= -(BigInt(1) << BigInt(63))) ox[sx++] = 211, Tx.setBigInt64(sx, mm);
-              else if (mm < BigInt(1) << BigInt(64) && mm > 0) ox[sx++] = 207, Tx.setBigUint64(sx, mm);
+              } else PE[HE++] = 192;
+            else if ("boolean" === cD) PE[HE++] = DD ? 195 : 194;
+            else if ("bigint" === cD) {
+              if (DD < BigInt(1) << BigInt(63) && DD >= -(BigInt(1) << BigInt(63))) PE[HE++] = 211, GE.setBigInt64(HE, DD);
+              else if (DD < BigInt(1) << BigInt(64) && DD > 0) PE[HE++] = 207, GE.setBigUint64(HE, DD);
               else {
                 if (!this.largeBigIntToFloat) {
-                  if (this.largeBigIntToString) return tm(mm.toString());
-                  if (this.useBigIntExtension && mm < BigInt(2) ** BigInt(1023) && mm > -(BigInt(2) ** BigInt(1023))) {
-                    ox[sx++] = 199, sx++, ox[sx++] = 66;
-                    let xm, Qm = [];
+                  if (this.largeBigIntToString) return bD(DD.toString());
+                  if (this.useBigIntExtension && DD < BigInt(2) ** BigInt(1023) && DD > -(BigInt(2) ** BigInt(1023))) {
+                    PE[HE++] = 199, HE++, PE[HE++] = 66;
+                    let ED, aD = [];
                     do {
-                      let am = mm & BigInt(255);
-                      xm = (am & BigInt(128)) === (mm < BigInt(0) ? BigInt(128) : BigInt(0)), Qm.push(am), mm >>= BigInt(8)
-                    } while (mm !== BigInt(0) && mm !== BigInt(-1) || !xm);
-                    ox[sx - 2] = Qm.length;
-                    for (let mm = Qm.length; mm > 0;) ox[sx++] = Number(Qm[--mm]);
+                      let cD = DD & BigInt(255);
+                      ED = (cD & BigInt(128)) === (DD < BigInt(0) ? BigInt(128) : BigInt(0)), aD.push(cD), DD >>= BigInt(8)
+                    } while (DD !== BigInt(0) && DD !== BigInt(-1) || !ED);
+                    PE[HE - 2] = aD.length;
+                    for (let DD = aD.length; DD > 0;) PE[HE++] = Number(aD[--DD]);
                     return
                   }
-                  throw new RangeError(mm + " was too large to fit in MessagePack 64-bit integer format, use useBigIntExtension, or set largeBigIntToFloat to convert to float-64, or set largeBigIntToString to convert to string")
+                  throw new RangeError(DD + " was too large to fit in MessagePack 64-bit integer format, use useBigIntExtension, or set largeBigIntToFloat to convert to float-64, or set largeBigIntToString to convert to string")
                 }
-                ox[sx++] = 203, Tx.setFloat64(sx, Number(mm))
+                PE[HE++] = 203, GE.setFloat64(HE, Number(DD))
               }
-              sx += 8
+              HE += 8
             } else {
-              if ("undefined" !== am) throw new Error("Unknown type: " + am);
-              this.encodeUndefinedAsNil ? ox[sx++] = 192 : (ox[sx++] = 212, ox[sx++] = 0, ox[sx++] = 0)
+              if ("undefined" !== cD) throw new Error("Unknown type: " + cD);
+              this.encodeUndefinedAsNil ? PE[HE++] = 192 : (PE[HE++] = 212, PE[HE++] = 0, PE[HE++] = 0)
             }
           },
-          Jm = this.variableMapSize || this.coercibleKeyAsNumber || this.skipValues ? mm => {
-            let xm;
+          WD = this.variableMapSize || this.coercibleKeyAsNumber || this.skipValues ? DD => {
+            let ED;
             if (this.skipValues) {
-              xm = [];
-              for (let Qm in mm) "function" === typeof mm.hasOwnProperty && !mm.hasOwnProperty(Qm) || this.skipValues.includes(mm[Qm]) || xm.push(Qm)
-            } else xm = Object.keys(mm);
-            let Qm, am = xm.length;
-            if (am < 16 ? ox[sx++] = 128 | am : am < 65536 ? (ox[sx++] = 222, ox[sx++] = am >> 8, ox[sx++] = 255 & am) : (ox[sx++] = 223, Tx.setUint32(sx, am), sx += 4), this.coercibleKeyAsNumber)
-              for (let Xm = 0; Xm < am; Xm++) {
-                Qm = xm[Xm];
-                let am = Number(Qm);
-                tm(isNaN(am) ? Qm : am), tm(mm[Qm])
+              ED = [];
+              for (let aD in DD) "function" === typeof DD.hasOwnProperty && !DD.hasOwnProperty(aD) || this.skipValues.includes(DD[aD]) || ED.push(aD)
+            } else ED = Object.keys(DD);
+            let aD, cD = ED.length;
+            if (cD < 16 ? PE[HE++] = 128 | cD : cD < 65536 ? (PE[HE++] = 222, PE[HE++] = cD >> 8, PE[HE++] = 255 & cD) : (PE[HE++] = 223, GE.setUint32(HE, cD), HE += 4), this.coercibleKeyAsNumber)
+              for (let mD = 0; mD < cD; mD++) {
+                aD = ED[mD];
+                let cD = Number(aD);
+                bD(isNaN(cD) ? aD : cD), bD(DD[aD])
               } else
-                for (let Xm = 0; Xm < am; Xm++) tm(Qm = xm[Xm]), tm(mm[Qm])
-          } : mm => {
-            ox[sx++] = 222;
-            let Qm = sx - xm;
-            sx += 2;
-            let am = 0;
-            for (let xm in mm)("function" !== typeof mm.hasOwnProperty || mm.hasOwnProperty(xm)) && (tm(xm), tm(mm[xm]), am++);
-            if (am > 65535) throw new Error('Object is too large to serialize with fast 16-bit map size, use the "variableMapSize" option to serialize this object');
-            ox[Qm++ + xm] = am >> 8, ox[Qm + xm] = 255 & am
+                for (let mD = 0; mD < cD; mD++) bD(aD = ED[mD]), bD(DD[aD])
+          } : DD => {
+            PE[HE++] = 222;
+            let aD = HE - ED;
+            HE += 2;
+            let cD = 0;
+            for (let ED in DD)("function" !== typeof DD.hasOwnProperty || DD.hasOwnProperty(ED)) && (bD(ED), bD(DD[ED]), cD++);
+            if (cD > 65535) throw new Error('Object is too large to serialize with fast 16-bit map size, use the "variableMapSize" option to serialize this object');
+            PE[aD++ + ED] = cD >> 8, PE[aD + ED] = 255 & cD
           },
-          Am = !1 === this.useRecords ? Jm : mm.progressiveRecords && !ym ? mm => {
-            let Qm, Xm, Om = am.transitions || (am.transitions = Object.create(null)),
-              nm = sx++ - xm;
-            for (let gm in mm)
-              if ("function" !== typeof mm.hasOwnProperty || mm.hasOwnProperty(gm)) {
-                if (Qm = Om[gm], Qm) Om = Qm;
+          wD = !1 === this.useRecords ? WD : DD.progressiveRecords && !uD ? DD => {
+            let aD, mD, kD = cD.transitions || (cD.transitions = Object.create(null)),
+              TD = HE++ - ED;
+            for (let vD in DD)
+              if ("function" !== typeof DD.hasOwnProperty || DD.hasOwnProperty(vD)) {
+                if (aD = kD[vD], aD) kD = aD;
                 else {
-                  let Ym = Object.keys(mm),
-                    cm = Om;
-                  Om = am.transitions;
-                  let Km = 0;
-                  for (let mm = 0, xm = Ym.length; mm < xm; mm++) {
-                    let xm = Ym[mm];
-                    Qm = Om[xm], Qm || (Qm = Om[xm] = Object.create(null), Km++), Om = Qm
+                  let nD = Object.keys(DD),
+                    sD = kD;
+                  kD = cD.transitions;
+                  let ID = 0;
+                  for (let DD = 0, ED = nD.length; DD < ED; DD++) {
+                    let ED = nD[DD];
+                    aD = kD[ED], aD || (aD = kD[ED] = Object.create(null), ID++), kD = aD
                   }
-                  nm + xm + 1 == sx ? (sx--, Sm(Om, Ym, Km)) : Tm(Om, Ym, nm, Km), Xm = !0, Om = cm[gm]
+                  TD + ED + 1 == HE ? (HE--, ND(kD, nD, ID)) : GD(kD, nD, TD, ID), mD = !0, kD = sD[vD]
                 }
-                tm(mm[gm])
-              } if (!Xm) {
-              let Qm = Om[hx];
-              Qm ? ox[nm + xm] = Qm : Tm(Om, Object.keys(mm), nm, 0)
+                bD(DD[vD])
+              } if (!mD) {
+              let aD = kD[qE];
+              aD ? PE[TD + ED] = aD : GD(kD, Object.keys(DD), TD, 0)
             }
-          } : mm => {
-            let xm, Qm = am.transitions || (am.transitions = Object.create(null)),
-              Xm = 0;
-            for (let am in mm)("function" !== typeof mm.hasOwnProperty || mm.hasOwnProperty(am)) && (xm = Qm[am], xm || (xm = Qm[am] = Object.create(null), Xm++), Qm = xm);
-            let Om = Qm[hx];
-            Om ? Om >= 96 && ym ? (ox[sx++] = 96 + (31 & (Om -= 96)), ox[sx++] = Om >> 5) : ox[sx++] = Om : Sm(Qm, Qm.__keys__ || Object.keys(mm), Xm);
-            for (let am in mm)("function" !== typeof mm.hasOwnProperty || mm.hasOwnProperty(am)) && tm(mm[am])
+          } : DD => {
+            let ED, aD = cD.transitions || (cD.transitions = Object.create(null)),
+              mD = 0;
+            for (let cD in DD)("function" !== typeof DD.hasOwnProperty || DD.hasOwnProperty(cD)) && (ED = aD[cD], ED || (ED = aD[cD] = Object.create(null), mD++), aD = ED);
+            let kD = aD[qE];
+            kD ? kD >= 96 && uD ? (PE[HE++] = 96 + (31 & (kD -= 96)), PE[HE++] = kD >> 5) : PE[HE++] = kD : ND(aD, aD.__keys__ || Object.keys(DD), mD);
+            for (let cD in DD)("function" !== typeof DD.hasOwnProperty || DD.hasOwnProperty(cD)) && bD(DD[cD])
           },
-          Zm = "function" == typeof this.useRecords && this.useRecords,
-          km = Zm ? mm => {
-            Zm(mm) ? Am(mm) : Jm(mm)
-          } : Am,
-          om = mm => {
-            let Qm;
-            if (mm > 16777216) {
-              if (mm - xm > kx) throw new Error("Packed buffer would be larger than maximum buffer size");
-              Qm = Math.min(kx, 4096 * Math.round(Math.max((mm - xm) * (mm > 67108864 ? 1.25 : 2), 4194304) / 4096))
-            } else Qm = 1 + (Math.max(mm - xm << 2, ox.length - 1) >> 12) << 12;
-            let am = new Ax(Qm);
-            return Tx = am.dataView || (am.dataView = new DataView(am.buffer, 0, Qm)), mm = Math.min(mm, ox.length), ox.copy ? ox.copy(am, 0, xm, mm) : am.set(ox.slice(xm, mm)), sx -= xm, xm = 0, rx = am.length - 10, ox = am
+          MD = "function" == typeof this.useRecords && this.useRecords,
+          AD = MD ? DD => {
+            MD(DD) ? wD(DD) : WD(DD)
+          } : wD,
+          PD = DD => {
+            let aD;
+            if (DD > 16777216) {
+              if (DD - ED > AE) throw new Error("Packed buffer would be larger than maximum buffer size");
+              aD = Math.min(AE, 4096 * Math.round(Math.max((DD - ED) * (DD > 67108864 ? 1.25 : 2), 4194304) / 4096))
+            } else aD = 1 + (Math.max(DD - ED << 2, PE.length - 1) >> 12) << 12;
+            let cD = new wE(aD);
+            return GE = cD.dataView || (cD.dataView = new DataView(cD.buffer, 0, aD)), DD = Math.min(DD, PE.length), PE.copy ? PE.copy(cD, 0, ED, DD) : cD.set(PE.slice(ED, DD)), HE -= ED, ED = 0, tE = cD.length - 10, PE = cD
           },
-          Sm = (mm, xm, Xm) => {
-            let Om = am.nextId;
-            Om || (Om = 64), Om < em && this.shouldShareStructure && !this.shouldShareStructure(xm) ? (Om = am.nextOwnId, Om < Fm || (Om = em), am.nextOwnId = Om + 1) : (Om >= Fm && (Om = em), am.nextId = Om + 1);
-            let nm = xm.highByte = Om >= 96 && ym ? Om - 96 >> 5 : -1;
-            mm[hx] = Om, mm.__keys__ = xm, am[Om - 64] = xm, Om < em ? (xm.isShared = !0, am.sharedLength = Om - 63, Qm = !0, nm >= 0 ? (ox[sx++] = 96 + (31 & Om), ox[sx++] = nm) : ox[sx++] = Om) : (nm >= 0 ? (ox[sx++] = 213, ox[sx++] = 114, ox[sx++] = 96 + (31 & Om), ox[sx++] = nm) : (ox[sx++] = 212, ox[sx++] = 114, ox[sx++] = Om), Xm && (Vm += Dm * Xm), bm.length >= Km && (bm.shift()[hx] = 0), bm.push(mm), tm(xm))
+          ND = (DD, ED, mD) => {
+            let kD = cD.nextId;
+            kD || (kD = 64), kD < yD && this.shouldShareStructure && !this.shouldShareStructure(ED) ? (kD = cD.nextOwnId, kD < SD || (kD = yD), cD.nextOwnId = kD + 1) : (kD >= SD && (kD = yD), cD.nextId = kD + 1);
+            let TD = ED.highByte = kD >= 96 && uD ? kD - 96 >> 5 : -1;
+            DD[qE] = kD, DD.__keys__ = ED, cD[kD - 64] = ED, kD < yD ? (ED.isShared = !0, cD.sharedLength = kD - 63, aD = !0, TD >= 0 ? (PE[HE++] = 96 + (31 & kD), PE[HE++] = TD) : PE[HE++] = kD) : (TD >= 0 ? (PE[HE++] = 213, PE[HE++] = 114, PE[HE++] = 96 + (31 & kD), PE[HE++] = TD) : (PE[HE++] = 212, PE[HE++] = 114, PE[HE++] = kD), mD && (FD += jD * mD), CD.length >= ID && (CD.shift()[qE] = 0), CD.push(DD), bD(ED))
           },
-          Tm = (mm, Qm, am, Xm) => {
-            let Om = ox,
-              nm = sx,
-              gm = rx,
-              Ym = xm;
-            ox = Sx, sx = 0, xm = 0, ox || (Sx = ox = new Ax(8192)), rx = ox.length - 10, Sm(mm, Qm, Xm), Sx = ox;
-            let cm = sx;
-            if (ox = Om, sx = nm, rx = gm, xm = Ym, cm > 1) {
-              let mm = sx + cm - 1;
-              mm > rx && om(mm);
-              let Qm = am + xm;
-              ox.copyWithin(Qm + cm, Qm + 1, sx), ox.set(Sx.slice(0, cm), Qm), sx = mm
-            } else ox[am + xm] = Sx[0]
+          GD = (DD, aD, cD, mD) => {
+            let kD = PE,
+              TD = HE,
+              vD = tE,
+              nD = ED;
+            PE = NE, HE = 0, ED = 0, PE || (NE = PE = new wE(8192)), tE = PE.length - 10, ND(DD, aD, mD), NE = PE;
+            let sD = HE;
+            if (PE = kD, HE = TD, tE = vD, ED = nD, sD > 1) {
+              let DD = HE + sD - 1;
+              DD > tE && PD(DD);
+              let aD = cD + ED;
+              PE.copyWithin(aD + sD, aD + 1, HE), PE.set(NE.slice(0, sD), aD), HE = DD
+            } else PE[cD + ED] = NE[0]
           },
-          rm = mm => {
-            let Xm = dx(mm, ox, xm, sx, am, om, ((mm, xm, am) => {
-              if (am) return Qm = !0;
-              sx = xm;
-              let Xm = ox;
-              return tm(mm), um(), Xm !== ox ? {
-                position: sx,
-                targetView: Tx,
-                target: ox
-              } : sx
+          tD = DD => {
+            let mD = KE(DD, PE, ED, HE, cD, PD, ((DD, ED, cD) => {
+              if (cD) return aD = !0;
+              HE = ED;
+              let mD = PE;
+              return bD(DD), VD(), mD !== PE ? {
+                position: HE,
+                targetView: GE,
+                target: PE
+              } : HE
             }), this);
-            if (0 === Xm) return km(mm);
-            sx = Xm
+            if (0 === mD) return AD(DD);
+            HE = mD
           }
       }
-      useBuffer(mm) {
-        ox = mm, Tx = ox.dataView || (ox.dataView = new DataView(ox.buffer, ox.byteOffset, ox.byteLength)), sx = 0
+      useBuffer(DD) {
+        PE = DD, GE = PE.dataView || (PE.dataView = new DataView(PE.buffer, PE.byteOffset, PE.byteLength)), HE = 0
       }
-      set position(mm) {
-        sx = mm
+      set position(DD) {
+        HE = DD
       }
       get position() {
-        return sx
+        return HE
       }
-      set buffer(mm) {
-        ox = mm
+      set buffer(DD) {
+        PE = DD
       }
       get buffer() {
-        return ox
+        return PE
       }
       clearSharedData() {
         this.structures && (this.structures = []), this.typedStructs && (this.typedStructs = [])
       }
     }
 
-    function Nx(mm, xm, Qm, am) {
-      let Xm = mm.byteLength;
-      if (Xm + 1 < 256) {
+    function JE(DD, ED, aD, cD) {
+      let mD = DD.byteLength;
+      if (mD + 1 < 256) {
         var {
-          target: Om,
-          position: nm
-        } = Qm(4 + Xm);
-        Om[nm++] = 199, Om[nm++] = Xm + 1
-      } else if (Xm + 1 < 65536) {
+          target: kD,
+          position: TD
+        } = aD(4 + mD);
+        kD[TD++] = 199, kD[TD++] = mD + 1
+      } else if (mD + 1 < 65536) {
         var {
-          target: Om,
-          position: nm
-        } = Qm(5 + Xm);
-        Om[nm++] = 200, Om[nm++] = Xm + 1 >> 8, Om[nm++] = Xm + 1 & 255
+          target: kD,
+          position: TD
+        } = aD(5 + mD);
+        kD[TD++] = 200, kD[TD++] = mD + 1 >> 8, kD[TD++] = mD + 1 & 255
       } else {
         var {
-          target: Om,
-          position: nm,
-          targetView: gm
-        } = Qm(7 + Xm);
-        Om[nm++] = 201, gm.setUint32(nm, Xm + 1), nm += 4
+          target: kD,
+          position: TD,
+          targetView: vD
+        } = aD(7 + mD);
+        kD[TD++] = 201, vD.setUint32(TD, mD + 1), TD += 4
       }
-      Om[nm++] = 116, Om[nm++] = xm, mm.buffer || (mm = new Uint8Array(mm)), Om.set(new Uint8Array(mm.buffer, mm.byteOffset, mm.byteLength), nm)
+      kD[TD++] = 116, kD[TD++] = ED, DD.buffer || (DD = new Uint8Array(DD)), kD.set(new Uint8Array(DD.buffer, DD.byteOffset, DD.byteLength), TD)
     }
 
-    function wx(mm, xm) {
-      let Qm = mm.byteLength;
-      var am, Xm;
-      if (Qm < 256) {
+    function RE(DD, ED) {
+      let aD = DD.byteLength;
+      var cD, mD;
+      if (aD < 256) {
         var {
-          target: am,
-          position: Xm
-        } = xm(Qm + 2);
-        am[Xm++] = 196, am[Xm++] = Qm
-      } else if (Qm < 65536) {
+          target: cD,
+          position: mD
+        } = ED(aD + 2);
+        cD[mD++] = 196, cD[mD++] = aD
+      } else if (aD < 65536) {
         var {
-          target: am,
-          position: Xm
-        } = xm(Qm + 3);
-        am[Xm++] = 197, am[Xm++] = Qm >> 8, am[Xm++] = 255 & Qm
+          target: cD,
+          position: mD
+        } = ED(aD + 3);
+        cD[mD++] = 197, cD[mD++] = aD >> 8, cD[mD++] = 255 & aD
       } else {
         var {
-          target: am,
-          position: Xm,
-          targetView: Om
-        } = xm(Qm + 5);
-        am[Xm++] = 198, Om.setUint32(Xm, Qm), Xm += 4
+          target: cD,
+          position: mD,
+          targetView: kD
+        } = ED(aD + 5);
+        cD[mD++] = 198, kD.setUint32(mD, aD), mD += 4
       }
-      am.set(mm, Xm)
+      cD.set(DD, mD)
     }
 
-    function Ix(mm, xm, Qm, am) {
-      let Xm = mm.length;
-      switch (Xm) {
+    function XE(DD, ED, aD, cD) {
+      let mD = DD.length;
+      switch (mD) {
         case 1:
-          xm[Qm++] = 212;
+          ED[aD++] = 212;
           break;
         case 2:
-          xm[Qm++] = 213;
+          ED[aD++] = 213;
           break;
         case 4:
-          xm[Qm++] = 214;
+          ED[aD++] = 214;
           break;
         case 8:
-          xm[Qm++] = 215;
+          ED[aD++] = 215;
           break;
         case 16:
-          xm[Qm++] = 216;
+          ED[aD++] = 216;
           break;
         default:
-          Xm < 256 ? (xm[Qm++] = 199, xm[Qm++] = Xm) : Xm < 65536 ? (xm[Qm++] = 200, xm[Qm++] = Xm >> 8, xm[Qm++] = 255 & Xm) : (xm[Qm++] = 201, xm[Qm++] = Xm >> 24, xm[Qm++] = Xm >> 16 & 255, xm[Qm++] = Xm >> 8 & 255, xm[Qm++] = 255 & Xm)
+          mD < 256 ? (ED[aD++] = 199, ED[aD++] = mD) : mD < 65536 ? (ED[aD++] = 200, ED[aD++] = mD >> 8, ED[aD++] = 255 & mD) : (ED[aD++] = 201, ED[aD++] = mD >> 24, ED[aD++] = mD >> 16 & 255, ED[aD++] = mD >> 8 & 255, ED[aD++] = 255 & mD)
       }
-      return xm[Qm++] = am, xm.set(mm, Qm), Qm += Xm
+      return ED[aD++] = cD, ED.set(DD, aD), aD += mD
     }
 
-    function Ex(mm, xm, Qm) {
-      if (Gx.length > 0) {
-        Tx.setUint32(Gx.position + mm, sx + Qm - Gx.position - mm), Gx.stringsPosition = sx - mm;
-        let am = Gx;
-        Gx = null, xm(am[0]), xm(am[1])
+    function oE(DD, ED, aD) {
+      if (QE.length > 0) {
+        GE.setUint32(QE.position + DD, HE + aD - QE.position - DD), QE.stringsPosition = HE - DD;
+        let cD = QE;
+        QE = null, ED(cD[0]), ED(cD[1])
       }
     }
 
-    function Bx(mm) {
-      if (mm.Class) {
-        if (!mm.pack && !mm.write) throw new Error("Extension has no pack or write function");
-        if (mm.pack && !mm.type) throw new Error("Extension has no type (numeric code to identify the extension)");
-        Dx.unshift(mm.Class), Vx.unshift(mm)
-      }! function(mm) {
-        mm.unpack ? Pm[mm.type] = mm.unpack : Pm[mm.type] = mm
-      }(mm)
+    function LE(DD) {
+      if (DD.Class) {
+        if (!DD.pack && !DD.write) throw new Error("Extension has no pack or write function");
+        if (DD.pack && !DD.type) throw new Error("Extension has no type (numeric code to identify the extension)");
+        jE.unshift(DD.Class), FE.unshift(DD)
+      }! function(DD) {
+        DD.unpack ? eD[DD.type] = DD.unpack : eD[DD.type] = DD
+      }(DD)
     }
 
-    function px(mm, xm) {
-      return mm.isCompatible = mm => {
-        let Qm = !mm || (xm.lastNamedStructuresLength || 0) === mm.length;
-        return Qm || xm._mergeStructures(mm), Qm
-      }, mm
+    function xE(DD, ED) {
+      return DD.isCompatible = DD => {
+        let aD = !DD || (ED.lastNamedStructuresLength || 0) === DD.length;
+        return aD || ED._mergeStructures(DD), aD
+      }, DD
     }
-    Dx = [Date, Set, Error, RegExp, ArrayBuffer, Object.getPrototypeOf(Uint8Array.prototype).constructor, Jm], Vx = [{
-      pack(mm, xm, Qm) {
-        let am = mm.getTime() / 1e3;
-        if ((this.useTimestamp32 || 0 === mm.getMilliseconds()) && am >= 0 && am < 4294967296) {
+    jE = [Date, Set, Error, RegExp, ArrayBuffer, Object.getPrototypeOf(Uint8Array.prototype).constructor, WD], FE = [{
+      pack(DD, ED, aD) {
+        let cD = DD.getTime() / 1e3;
+        if ((this.useTimestamp32 || 0 === DD.getMilliseconds()) && cD >= 0 && cD < 4294967296) {
           let {
-            target: mm,
-            targetView: Qm,
-            position: Xm
-          } = xm(6);
-          mm[Xm++] = 214, mm[Xm++] = 255, Qm.setUint32(Xm, am)
-        } else if (am > 0 && am < 4294967296) {
+            target: DD,
+            targetView: aD,
+            position: mD
+          } = ED(6);
+          DD[mD++] = 214, DD[mD++] = 255, aD.setUint32(mD, cD)
+        } else if (cD > 0 && cD < 4294967296) {
           let {
-            target: Qm,
-            targetView: Xm,
-            position: Om
-          } = xm(10);
-          Qm[Om++] = 215, Qm[Om++] = 255, Xm.setUint32(Om, 4e6 * mm.getMilliseconds() + (am / 1e3 / 4294967296 | 0)), Xm.setUint32(Om + 4, am)
-        } else if (isNaN(am)) {
-          if (this.onInvalidDate) return xm(0), Qm(this.onInvalidDate());
+            target: aD,
+            targetView: mD,
+            position: kD
+          } = ED(10);
+          aD[kD++] = 215, aD[kD++] = 255, mD.setUint32(kD, 4e6 * DD.getMilliseconds() + (cD / 1e3 / 4294967296 | 0)), mD.setUint32(kD + 4, cD)
+        } else if (isNaN(cD)) {
+          if (this.onInvalidDate) return ED(0), aD(this.onInvalidDate());
           let {
-            target: mm,
-            targetView: am,
-            position: Xm
-          } = xm(3);
-          mm[Xm++] = 212, mm[Xm++] = 255, mm[Xm++] = 255
+            target: DD,
+            targetView: cD,
+            position: mD
+          } = ED(3);
+          DD[mD++] = 212, DD[mD++] = 255, DD[mD++] = 255
         } else {
           let {
-            target: Qm,
-            targetView: Xm,
-            position: Om
-          } = xm(15);
-          Qm[Om++] = 199, Qm[Om++] = 12, Qm[Om++] = 255, Xm.setUint32(Om, 1e6 * mm.getMilliseconds()), Xm.setBigInt64(Om + 4, BigInt(Math.floor(am)))
+            target: aD,
+            targetView: mD,
+            position: kD
+          } = ED(15);
+          aD[kD++] = 199, aD[kD++] = 12, aD[kD++] = 255, mD.setUint32(kD, 1e6 * DD.getMilliseconds()), mD.setBigInt64(kD + 4, BigInt(Math.floor(cD)))
         }
       }
     }, {
-      pack(mm, xm, Qm) {
-        if (this.setAsEmptyObject) return xm(0), Qm({});
-        let am = Array.from(mm),
+      pack(DD, ED, aD) {
+        if (this.setAsEmptyObject) return ED(0), aD({});
+        let cD = Array.from(DD),
           {
-            target: Xm,
-            position: Om
-          } = xm(this.moreTypes ? 3 : 0);
-        this.moreTypes && (Xm[Om++] = 212, Xm[Om++] = 115, Xm[Om++] = 0), Qm(am)
+            target: mD,
+            position: kD
+          } = ED(this.moreTypes ? 3 : 0);
+        this.moreTypes && (mD[kD++] = 212, mD[kD++] = 115, mD[kD++] = 0), aD(cD)
       }
     }, {
-      pack(mm, xm, Qm) {
+      pack(DD, ED, aD) {
         let {
-          target: am,
-          position: Xm
-        } = xm(this.moreTypes ? 3 : 0);
-        this.moreTypes && (am[Xm++] = 212, am[Xm++] = 101, am[Xm++] = 0), Qm([mm.name, mm.message, mm.cause])
+          target: cD,
+          position: mD
+        } = ED(this.moreTypes ? 3 : 0);
+        this.moreTypes && (cD[mD++] = 212, cD[mD++] = 101, cD[mD++] = 0), aD([DD.name, DD.message, DD.cause])
       }
     }, {
-      pack(mm, xm, Qm) {
+      pack(DD, ED, aD) {
         let {
-          target: am,
-          position: Xm
-        } = xm(this.moreTypes ? 3 : 0);
-        this.moreTypes && (am[Xm++] = 212, am[Xm++] = 120, am[Xm++] = 0), Qm([mm.source, mm.flags])
+          target: cD,
+          position: mD
+        } = ED(this.moreTypes ? 3 : 0);
+        this.moreTypes && (cD[mD++] = 212, cD[mD++] = 120, cD[mD++] = 0), aD([DD.source, DD.flags])
       }
     }, {
-      pack(mm, xm) {
-        this.moreTypes ? Nx(mm, 16, xm) : wx(Jx ? Buffer.from(mm) : new Uint8Array(mm), xm)
+      pack(DD, ED) {
+        this.moreTypes ? JE(DD, 16, ED) : RE(WE ? Buffer.from(DD) : new Uint8Array(DD), ED)
       }
     }, {
-      pack(mm, xm) {
-        let Qm = mm.constructor;
-        Qm !== Zx && this.moreTypes ? Nx(mm, ax.indexOf(Qm.name), xm) : wx(mm, xm)
+      pack(DD, ED) {
+        let aD = DD.constructor;
+        aD !== ME && this.moreTypes ? JE(DD, aE.indexOf(aD.name), ED) : RE(DD, ED)
       }
     }, {
-      pack(mm, xm) {
+      pack(DD, ED) {
         let {
-          target: Qm,
-          position: am
-        } = xm(1);
-        Qm[am] = 193
+          target: aD,
+          position: cD
+        } = ED(1);
+        aD[cD] = 193
       }
     }];
-    let lx = new Ux({
+    let iE = new BE({
       useRecords: !1
     });
-    const Mx = lx.pack,
-      ix = lx.pack,
-      Wx = Ux,
+    const zE = iE.pack,
+      fE = iE.pack,
+      lE = BE,
       {
-        NEVER: jx,
-        ALWAYS: qx,
-        DECIMAL_ROUND: zx,
-        DECIMAL_FIT: Lx
-      } = Fx,
-      Cx = 512,
-      Rx = 1024,
-      Hx = 2048;
-    const mQ = function(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        if (!mm || "object" !== typeof mm) throw new Error("first argument must be an Iterable, Async Iterable, Iterator, Async Iterator, or a promise");
-        const Qm = new rm(xm);
-        let am;
-        const Xm = mm => {
-          let xm;
-          am && (mm = Buffer.concat([am, mm]), am = void 0);
+        NEVER: hE,
+        ALWAYS: YE,
+        DECIMAL_ROUND: UE,
+        DECIMAL_FIT: pE
+      } = SE,
+      gE = 512,
+      ZE = 1024,
+      OE = 2048;
+    const dE = function(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        if (!DD || "object" !== typeof DD) throw new Error("first argument must be an Iterable, Async Iterable, Iterator, Async Iterator, or a promise");
+        const aD = new tD(ED);
+        let cD;
+        const mD = DD => {
+          let ED;
+          cD && (DD = Buffer.concat([cD, DD]), cD = void 0);
           try {
-            xm = Qm.unpackMultiple(mm)
-          } catch (Xm) {
-            if (!Xm.incomplete) throw Xm;
-            am = mm.slice(Xm.lastPosition), xm = Xm.values
+            ED = aD.unpackMultiple(DD)
+          } catch (mD) {
+            if (!mD.incomplete) throw mD;
+            cD = DD.slice(mD.lastPosition), ED = mD.values
           }
-          return xm
+          return ED
         };
-        return "function" === typeof mm[Symbol.iterator] ? function*() {
-          for (const xm of mm) yield* Xm(xm)
-        }() : "function" === typeof mm[Symbol.asyncIterator] ? async function*() {
-          for await (const xm of mm) yield* Xm(xm)
+        return "function" === typeof DD[Symbol.iterator] ? function*() {
+          for (const ED of DD) yield* mD(ED)
+        }() : "function" === typeof DD[Symbol.asyncIterator] ? async function*() {
+          for await (const ED of DD) yield* mD(ED)
         }(): void 0
       },
-      xQ = function(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        if (mm && "object" === typeof mm) {
-          if ("function" === typeof mm[Symbol.iterator]) return function*(mm, xm) {
-            const Qm = new Ux(xm);
-            for (const am of mm) yield Qm.pack(am)
-          }(mm, xm);
-          if ("function" === typeof mm.then || "function" === typeof mm[Symbol.asyncIterator]) return async function*(mm, xm) {
-            const Qm = new Ux(xm);
-            for await (const am of mm) yield Qm.pack(am)
-          }(mm, xm);
+      Da = function(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        if (DD && "object" === typeof DD) {
+          if ("function" === typeof DD[Symbol.iterator]) return function*(DD, ED) {
+            const aD = new BE(ED);
+            for (const cD of DD) yield aD.pack(cD)
+          }(DD, ED);
+          if ("function" === typeof DD.then || "function" === typeof DD[Symbol.asyncIterator]) return async function*(DD, ED) {
+            const aD = new BE(ED);
+            for await (const cD of DD) yield aD.pack(cD)
+          }(DD, ED);
           throw new Error("first argument must be an Iterable, Async Iterable, Iterator, Async Iterator, or a Promise")
         }
         throw new Error("first argument must be an Iterable, Async Iterable, or a Promise for an Async Iterable")
       },
-      QQ = !1,
-      aQ = !0
+      Ea = !1,
+      aa = !0
   },
-  14004: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      $changes: () => Vm,
-      $childType: () => Dm,
-      $decoder: () => Km,
-      $deleteByIndex: () => Fm,
-      $encoder: () => cm,
-      $filter: () => ym,
-      $getByIndex: () => em,
-      $numFields: () => Tm,
-      $refId: () => gm,
-      $track: () => Ym,
-      $values: () => Am,
-      ArraySchema: () => aa,
-      Callbacks: () => aX,
-      ChangeTree: () => sQ,
-      CollectionSchema: () => na,
-      Decoder: () => za,
-      Encoder: () => ia,
-      FieldBuilder: () => va,
-      MapSchema: () => Oa,
-      Metadata: () => zx,
-      OPERATION: () => Xm,
-      Reflection: () => Ha,
-      ReflectionField: () => Ca,
-      ReflectionType: () => Ra,
-      Root: () => Ga,
-      Schema: () => da,
-      SetSchema: () => ga,
-      StateCallbackStrategy: () => QX,
-      StateView: () => wa,
-      StreamSchema: () => Ya,
-      TypeContext: () => px,
-      createPool: () => OX,
-      decode: () => tx,
-      decodeKeyValueOperation: () => CQ,
-      decodeSchemaOperation: () => LQ,
-      defineCustomTypes: () => kx,
-      defineTypes: () => Sa,
-      deprecated: () => ka,
-      dumpChanges: () => ra,
-      encode: () => Qx,
-      encodeArray: () => EQ,
-      encodeIndexedEntry: () => wQ,
-      encodeKeyValueOperation: () => IQ,
-      encodeMapEntry: () => NQ,
-      encodeSchemaOperation: () => UQ,
-      jy: () => Va,
-      fullStateOnly: () => ta,
-      getDecoderStateCallbacks: () => mX,
-      getEncodeDescriptor: () => xQ,
-      getRawChangesCallback: () => xX,
-      isBuilder: () => ca,
-      patchOnly: () => Pa,
-      registerType: () => Zx,
-      schema: () => Ta,
-      t: () => Fa,
-      type: () => Ja,
-      unreliable: () => ua,
-      view: () => Da
+  14151: (DD, ED, aD) => {
+    aD.r(ED), aD.d(ED, {
+      $changes: () => FD,
+      $childType: () => jD,
+      $decoder: () => ID,
+      $deleteByIndex: () => SD,
+      $encoder: () => sD,
+      $filter: () => uD,
+      $getByIndex: () => yD,
+      $numFields: () => GD,
+      $refId: () => vD,
+      $track: () => nD,
+      $values: () => wD,
+      ArraySchema: () => ac,
+      Callbacks: () => am,
+      ChangeTree: () => Ha,
+      CollectionSchema: () => kc,
+      Decoder: () => Uc,
+      Encoder: () => fc,
+      FieldBuilder: () => nc,
+      MapSchema: () => mc,
+      Metadata: () => UE,
+      OPERATION: () => mD,
+      Reflection: () => Oc,
+      ReflectionField: () => gc,
+      ReflectionType: () => Zc,
+      Root: () => Qc,
+      Schema: () => Kc,
+      SetSchema: () => Tc,
+      StateCallbackStrategy: () => Em,
+      StateView: () => Rc,
+      StreamSchema: () => vc,
+      TypeContext: () => xE,
+      createPool: () => mm,
+      decode: () => bE,
+      decodeKeyValueOperation: () => ga,
+      decodeSchemaOperation: () => pa,
+      defineCustomTypes: () => AE,
+      defineTypes: () => Nc,
+      deprecated: () => Ac,
+      dumpChanges: () => tc,
+      encode: () => EE,
+      encodeArray: () => oa,
+      encodeIndexedEntry: () => Ra,
+      encodeKeyValueOperation: () => Xa,
+      encodeMapEntry: () => Ja,
+      encodeSchemaOperation: () => Ba,
+      hy: () => Fc,
+      fullStateOnly: () => bc,
+      getDecoderStateCallbacks: () => dc,
+      getEncodeDescriptor: () => Da,
+      getRawChangesCallback: () => Dm,
+      isBuilder: () => sc,
+      patchOnly: () => ec,
+      registerType: () => ME,
+      schema: () => Gc,
+      t: () => Sc,
+      type: () => Wc,
+      unreliable: () => Vc,
+      view: () => jc
     });
-    const am = 255;
-    var Xm;
+    const cD = 255;
+    var mD;
 
-    function Om(mm) {
-      Object.defineProperty(mm, Symbol.metadata, {
+    function kD(DD) {
+      Object.defineProperty(DD, Symbol.metadata, {
         value: void 0,
         writable: !0,
         configurable: !0,
         enumerable: !1
       })
-    }! function(mm) {
-      mm[mm.ADD = 128] = "ADD", mm[mm.REPLACE = 0] = "REPLACE", mm[mm.DELETE = 64] = "DELETE", mm[mm.DELETE_AND_MOVE = 96] = "DELETE_AND_MOVE", mm[mm.MOVE_AND_ADD = 160] = "MOVE_AND_ADD", mm[mm.DELETE_AND_ADD = 192] = "DELETE_AND_ADD", mm[mm.CLEAR = 10] = "CLEAR", mm[mm.REVERSE = 15] = "REVERSE", mm[mm.MOVE = 32] = "MOVE", mm[mm.DELETE_BY_REFID = 33] = "DELETE_BY_REFID", mm[mm.ADD_BY_REFID = 129] = "ADD_BY_REFID"
-    }(Xm || (Xm = {})), Symbol.metadata ??= Symbol.for("Symbol.metadata");
-    const nm = "undefined" !== typeof globalThis ? globalThis : "undefined" !== typeof global ? global : "undefined" !== typeof self ? self : "undefined" !== typeof window ? window : {};
+    }! function(DD) {
+      DD[DD.ADD = 128] = "ADD", DD[DD.REPLACE = 0] = "REPLACE", DD[DD.DELETE = 64] = "DELETE", DD[DD.DELETE_AND_MOVE = 96] = "DELETE_AND_MOVE", DD[DD.MOVE_AND_ADD = 160] = "MOVE_AND_ADD", DD[DD.DELETE_AND_ADD = 192] = "DELETE_AND_ADD", DD[DD.CLEAR = 10] = "CLEAR", DD[DD.REVERSE = 15] = "REVERSE", DD[DD.MOVE = 32] = "MOVE", DD[DD.DELETE_BY_REFID = 33] = "DELETE_BY_REFID", DD[DD.ADD_BY_REFID = 129] = "ADD_BY_REFID"
+    }(mD || (mD = {})), Symbol.metadata ??= Symbol.for("Symbol.metadata");
+    const TD = "undefined" !== typeof globalThis ? globalThis : "undefined" !== typeof global ? global : "undefined" !== typeof self ? self : "undefined" !== typeof window ? window : {};
     if ("function" === typeof Symbol && "function" !== typeof Symbol.for) {
-      const mm = "colyseus.symbolRegistry",
-        xm = nm[mm] || (nm[mm] = Object.create(null));
-      Symbol.for = function(mm) {
-        return xm[mm] || (xm[mm] = Symbol(mm))
-      }, Symbol.keyFor = function(mm) {
-        for (const Qm in xm)
-          if (xm[Qm] === mm) return Qm
+      const DD = "colyseus.symbolRegistry",
+        ED = TD[DD] || (TD[DD] = Object.create(null));
+      Symbol.for = function(DD) {
+        return ED[DD] || (ED[DD] = Symbol(DD))
+      }, Symbol.keyFor = function(DD) {
+        for (const aD in ED)
+          if (ED[aD] === DD) return aD
       }
     }
-    const gm = Symbol.for("$refId"),
-      Ym = "~track",
-      cm = "~encoder",
-      Km = "~decoder",
-      ym = "~filter",
-      em = "~getByIndex",
-      Fm = "~deleteByIndex",
-      bm = "~resyncPrune",
-      Vm = Symbol.for("$changes"),
-      Dm = Symbol.for("$childType"),
-      um = Symbol.for("$proxyTarget"),
-      Pm = "~onEncodeEnd",
-      tm = "~reset",
-      Jm = "~onDecodeEnd",
-      Am = Symbol.for("$values"),
-      Zm = "~builder",
-      km = "~descriptors",
-      om = "~__encodeDescriptor",
-      Sm = "~encoders",
-      Tm = "~__numFields",
-      rm = "~__refTypeFieldIndexes",
-      dm = "~__viewFieldIndexes",
-      sm = "$__fieldIndexesByViewTag",
-      Gm = "~__unreliableFieldIndexes",
-      fm = "~__patchOnlyFieldIndexes",
-      hm = "~__fullSyncSkipIndexes",
-      Um = "~__fullStateOnlyFieldIndexes",
-      Nm = "~__streamFieldIndexes",
-      wm = "~__streamPriorities";
-    let Im;
+    const vD = Symbol.for("$refId"),
+      nD = "~track",
+      sD = "~encoder",
+      ID = "~decoder",
+      uD = "~filter",
+      yD = "~getByIndex",
+      SD = "~deleteByIndex",
+      CD = "~resyncPrune",
+      FD = Symbol.for("$changes"),
+      jD = Symbol.for("$childType"),
+      VD = Symbol.for("$proxyTarget"),
+      eD = "~onEncodeEnd",
+      bD = "~reset",
+      WD = "~onDecodeEnd",
+      wD = Symbol.for("$values"),
+      MD = "~builder",
+      AD = "~descriptors",
+      PD = "~__encodeDescriptor",
+      ND = "~encoders",
+      GD = "~__numFields",
+      tD = "~__refTypeFieldIndexes",
+      KD = "~__viewFieldIndexes",
+      HD = "$__fieldIndexesByViewTag",
+      QD = "~__unreliableFieldIndexes",
+      rD = "~__patchOnlyFieldIndexes",
+      qD = "~__fullSyncSkipIndexes",
+      BD = "~__fullStateOnlyFieldIndexes",
+      JD = "~__streamFieldIndexes",
+      RD = "~__streamPriorities";
+    let XD;
     try {
-      Im = new TextEncoder
-    } catch (nX) {}
-    const Em = new ArrayBuffer(8),
-      Bm = new Int32Array(Em),
-      pm = new Float32Array(Em),
-      lm = new Float64Array(Em),
-      Mm = new BigInt64Array(Em),
-      im = "undefined" !== typeof Buffer && Buffer.byteLength ? Buffer.byteLength : function(mm, xm) {
-        for (var Qm = 0, am = 0, Xm = 0, Om = mm.length; Xm < Om; Xm++)(Qm = mm.charCodeAt(Xm)) < 128 ? am += 1 : Qm < 2048 ? am += 2 : Qm < 55296 || Qm >= 57344 ? am += 3 : (Xm++, am += 4);
-        return am
+      XD = new TextEncoder
+    } catch (km) {}
+    const oD = new ArrayBuffer(8),
+      LD = new Int32Array(oD),
+      xD = new Float32Array(oD),
+      iD = new Float64Array(oD),
+      zD = new BigInt64Array(oD),
+      fD = "undefined" !== typeof Buffer && Buffer.byteLength ? Buffer.byteLength : function(DD, ED) {
+        for (var aD = 0, cD = 0, mD = 0, kD = DD.length; mD < kD; mD++)(aD = DD.charCodeAt(mD)) < 128 ? cD += 1 : aD < 2048 ? cD += 2 : aD < 55296 || aD >= 57344 ? cD += 3 : (mD++, cD += 4);
+        return cD
       };
 
-    function Wm(mm, xm, Qm) {
-      for (var am = 0, Xm = 0, Om = xm.length; Xm < Om; Xm++)(am = xm.charCodeAt(Xm)) < 128 ? mm[Qm.offset++] = am : am < 2048 ? (mm[Qm.offset] = 192 | am >> 6, mm[Qm.offset + 1] = 128 | 63 & am, Qm.offset += 2) : am < 55296 || am >= 57344 ? (mm[Qm.offset] = 224 | am >> 12, mm[Qm.offset + 1] = 128 | am >> 6 & 63, mm[Qm.offset + 2] = 128 | 63 & am, Qm.offset += 3) : (Xm++, am = 65536 + ((1023 & am) << 10 | 1023 & xm.charCodeAt(Xm)), mm[Qm.offset] = 240 | am >> 18, mm[Qm.offset + 1] = 128 | am >> 12 & 63, mm[Qm.offset + 2] = 128 | am >> 6 & 63, mm[Qm.offset + 3] = 128 | 63 & am, Qm.offset += 4)
+    function lD(DD, ED, aD) {
+      for (var cD = 0, mD = 0, kD = ED.length; mD < kD; mD++)(cD = ED.charCodeAt(mD)) < 128 ? DD[aD.offset++] = cD : cD < 2048 ? (DD[aD.offset] = 192 | cD >> 6, DD[aD.offset + 1] = 128 | 63 & cD, aD.offset += 2) : cD < 55296 || cD >= 57344 ? (DD[aD.offset] = 224 | cD >> 12, DD[aD.offset + 1] = 128 | cD >> 6 & 63, DD[aD.offset + 2] = 128 | 63 & cD, aD.offset += 3) : (mD++, cD = 65536 + ((1023 & cD) << 10 | 1023 & ED.charCodeAt(mD)), DD[aD.offset] = 240 | cD >> 18, DD[aD.offset + 1] = 128 | cD >> 12 & 63, DD[aD.offset + 2] = 128 | cD >> 6 & 63, DD[aD.offset + 3] = 128 | 63 & cD, aD.offset += 4)
     }
 
-    function jm(mm, xm, Qm) {
-      mm[Qm.offset++] = 255 & xm
+    function hD(DD, ED, aD) {
+      DD[aD.offset++] = 255 & ED
     }
 
-    function qm(mm, xm, Qm) {
-      mm[Qm.offset++] = 255 & xm, mm[Qm.offset++] = xm >> 8 & 255
+    function YD(DD, ED, aD) {
+      DD[aD.offset++] = 255 & ED, DD[aD.offset++] = ED >> 8 & 255
     }
 
-    function zm(mm, xm, Qm) {
-      mm[Qm.offset++] = 255 & xm, mm[Qm.offset++] = xm >> 8 & 255
+    function UD(DD, ED, aD) {
+      DD[aD.offset++] = 255 & ED, DD[aD.offset++] = ED >> 8 & 255
     }
 
-    function Lm(mm, xm, Qm) {
-      mm[Qm.offset++] = 255 & xm, mm[Qm.offset++] = xm >> 8 & 255, mm[Qm.offset++] = xm >> 16 & 255, mm[Qm.offset++] = xm >> 24 & 255
+    function pD(DD, ED, aD) {
+      DD[aD.offset++] = 255 & ED, DD[aD.offset++] = ED >> 8 & 255, DD[aD.offset++] = ED >> 16 & 255, DD[aD.offset++] = ED >> 24 & 255
     }
 
-    function Cm(mm, xm, Qm) {
-      const am = xm >> 24,
-        Xm = xm >> 16,
-        Om = xm >> 8,
-        nm = xm;
-      mm[Qm.offset++] = 255 & nm, mm[Qm.offset++] = 255 & Om, mm[Qm.offset++] = 255 & Xm, mm[Qm.offset++] = 255 & am
+    function gD(DD, ED, aD) {
+      const cD = ED >> 24,
+        mD = ED >> 16,
+        kD = ED >> 8,
+        TD = ED;
+      DD[aD.offset++] = 255 & TD, DD[aD.offset++] = 255 & kD, DD[aD.offset++] = 255 & mD, DD[aD.offset++] = 255 & cD
     }
 
-    function Rm(mm, xm, Qm) {
-      const am = Math.floor(xm / Math.pow(2, 32));
-      Cm(mm, xm >>> 0, Qm), Cm(mm, am, Qm)
+    function ZD(DD, ED, aD) {
+      const cD = Math.floor(ED / Math.pow(2, 32));
+      gD(DD, ED >>> 0, aD), gD(DD, cD, aD)
     }
 
-    function Hm(mm, xm, Qm) {
-      const am = xm / Math.pow(2, 32) | 0;
-      Cm(mm, xm >>> 0, Qm), Cm(mm, am, Qm)
+    function OD(DD, ED, aD) {
+      const cD = ED / Math.pow(2, 32) | 0;
+      gD(DD, ED >>> 0, aD), gD(DD, cD, aD)
     }
 
-    function mx(mm, xm, Qm) {
-      pm[0] = xm, Lm(mm, Bm[0], Qm)
+    function dD(DD, ED, aD) {
+      xD[0] = ED, pD(DD, LD[0], aD)
     }
 
-    function xx(mm, xm, Qm) {
-      lm[0] = xm, Lm(mm, Bm[0], Qm), Lm(mm, Bm[1], Qm)
+    function DE(DD, ED, aD) {
+      iD[0] = ED, pD(DD, LD[0], aD), pD(DD, LD[1], aD)
     }
-    const Qx = {
-        int8: jm,
-        uint8: function(mm, xm, Qm) {
-          mm[Qm.offset++] = 255 & xm
+    const EE = {
+        int8: hD,
+        uint8: function(DD, ED, aD) {
+          DD[aD.offset++] = 255 & ED
         },
-        int16: qm,
-        uint16: zm,
-        int32: Lm,
-        uint32: Cm,
-        int64: Rm,
-        uint64: Hm,
-        bigint64: function(mm, xm, Qm) {
-          Mm[0] = BigInt.asIntN(64, xm), Lm(mm, Bm[0], Qm), Lm(mm, Bm[1], Qm)
+        int16: YD,
+        uint16: UD,
+        int32: pD,
+        uint32: gD,
+        int64: ZD,
+        uint64: OD,
+        bigint64: function(DD, ED, aD) {
+          zD[0] = BigInt.asIntN(64, ED), pD(DD, LD[0], aD), pD(DD, LD[1], aD)
         },
-        biguint64: function(mm, xm, Qm) {
-          Mm[0] = BigInt.asIntN(64, xm), Lm(mm, Bm[0], Qm), Lm(mm, Bm[1], Qm)
+        biguint64: function(DD, ED, aD) {
+          zD[0] = BigInt.asIntN(64, ED), pD(DD, LD[0], aD), pD(DD, LD[1], aD)
         },
-        float32: mx,
-        float64: xx,
-        boolean: function(mm, xm, Qm) {
-          mm[Qm.offset++] = xm ? 1 : 0
+        float32: dD,
+        float64: DE,
+        boolean: function(DD, ED, aD) {
+          DD[aD.offset++] = ED ? 1 : 0
         },
-        string: function(mm, xm, Qm) {
-          xm || (xm = "");
-          let am = im(xm, "utf8"),
-            Xm = 0;
-          if (am < 32) mm[Qm.offset++] = 160 | am, Xm = 1;
-          else if (am < 256) mm[Qm.offset++] = 217, mm[Qm.offset++] = am, Xm = 2;
-          else if (am < 65536) mm[Qm.offset++] = 218, zm(mm, am, Qm), Xm = 3;
+        string: function(DD, ED, aD) {
+          ED || (ED = "");
+          let cD = fD(ED, "utf8"),
+            mD = 0;
+          if (cD < 32) DD[aD.offset++] = 160 | cD, mD = 1;
+          else if (cD < 256) DD[aD.offset++] = 217, DD[aD.offset++] = cD, mD = 2;
+          else if (cD < 65536) DD[aD.offset++] = 218, UD(DD, cD, aD), mD = 3;
           else {
-            if (!(am < 4294967296)) throw new Error("String too long");
-            mm[Qm.offset++] = 219, Cm(mm, am, Qm), Xm = 5
+            if (!(cD < 4294967296)) throw new Error("String too long");
+            DD[aD.offset++] = 219, gD(DD, cD, aD), mD = 5
           }
-          return Wm(mm, xm, Qm), Xm + am
+          return lD(DD, ED, aD), mD + cD
         },
-        number: function mm(xm, Qm, am) {
-          return isNaN(Qm) ? mm(xm, 0, am) : isFinite(Qm) ? Qm !== (0 | Qm) ? Math.abs(Qm) <= 34028235e31 && (pm[0] = Qm, Math.abs(Math.abs(pm[0]) - Math.abs(Qm)) < 1e-4) ? (xm[am.offset++] = 202, mx(xm, Qm, am), 5) : (xm[am.offset++] = 203, xx(xm, Qm, am), 9) : Qm >= 0 ? Qm < 128 ? (xm[am.offset++] = 255 & Qm, 1) : Qm < 256 ? (xm[am.offset++] = 204, xm[am.offset++] = 255 & Qm, 2) : Qm < 65536 ? (xm[am.offset++] = 205, zm(xm, Qm, am), 3) : Qm < 4294967296 ? (xm[am.offset++] = 206, Cm(xm, Qm, am), 5) : (xm[am.offset++] = 207, Hm(xm, Qm, am), 9) : Qm >= -32 ? (xm[am.offset++] = 224 | Qm + 32, 1) : Qm >= -128 ? (xm[am.offset++] = 208, jm(xm, Qm, am), 2) : Qm >= -32768 ? (xm[am.offset++] = 209, qm(xm, Qm, am), 3) : Qm >= -2147483648 ? (xm[am.offset++] = 210, Lm(xm, Qm, am), 5) : (xm[am.offset++] = 211, Rm(xm, Qm, am), 9) : mm(xm, Qm > 0 ? Number.MAX_SAFE_INTEGER : -Number.MAX_SAFE_INTEGER, am)
+        number: function DD(ED, aD, cD) {
+          return isNaN(aD) ? DD(ED, 0, cD) : isFinite(aD) ? aD !== (0 | aD) ? Math.abs(aD) <= 34028235e31 && (xD[0] = aD, Math.abs(Math.abs(xD[0]) - Math.abs(aD)) < 1e-4) ? (ED[cD.offset++] = 202, dD(ED, aD, cD), 5) : (ED[cD.offset++] = 203, DE(ED, aD, cD), 9) : aD >= 0 ? aD < 128 ? (ED[cD.offset++] = 255 & aD, 1) : aD < 256 ? (ED[cD.offset++] = 204, ED[cD.offset++] = 255 & aD, 2) : aD < 65536 ? (ED[cD.offset++] = 205, UD(ED, aD, cD), 3) : aD < 4294967296 ? (ED[cD.offset++] = 206, gD(ED, aD, cD), 5) : (ED[cD.offset++] = 207, OD(ED, aD, cD), 9) : aD >= -32 ? (ED[cD.offset++] = 224 | aD + 32, 1) : aD >= -128 ? (ED[cD.offset++] = 208, hD(ED, aD, cD), 2) : aD >= -32768 ? (ED[cD.offset++] = 209, YD(ED, aD, cD), 3) : aD >= -2147483648 ? (ED[cD.offset++] = 210, pD(ED, aD, cD), 5) : (ED[cD.offset++] = 211, ZD(ED, aD, cD), 9) : DD(ED, aD > 0 ? Number.MAX_SAFE_INTEGER : -Number.MAX_SAFE_INTEGER, cD)
         },
-        utf8Write: Wm,
-        utf8Length: im
+        utf8Write: lD,
+        utf8Length: fD
       },
-      ax = new ArrayBuffer(8),
-      Xx = new Int32Array(ax),
-      Ox = new Float32Array(ax),
-      nx = new Float64Array(ax),
-      gx = new BigUint64Array(ax),
-      Yx = new BigInt64Array(ax);
+      aE = new ArrayBuffer(8),
+      cE = new Int32Array(aE),
+      mE = new Float32Array(aE),
+      kE = new Float64Array(aE),
+      TE = new BigUint64Array(aE),
+      vE = new BigInt64Array(aE);
 
-    function vx(mm, xm, Qm) {
-      Qm > mm.length - xm.offset && (Qm = mm.length - xm.offset);
-      for (var am = "", Xm = 0, Om = xm.offset, nm = xm.offset + Qm; Om < nm; Om++) {
-        var gm = mm[Om];
-        if (0 !== (128 & gm))
-          if (192 !== (224 & gm))
-            if (224 !== (240 & gm)) {
-              if (240 !== (248 & gm)) {
-                console.error("decode.utf8Read(): Invalid byte " + gm + " at offset " + Om + ". Skip to end of string: " + (xm.offset + Qm));
+    function nE(DD, ED, aD) {
+      aD > DD.length - ED.offset && (aD = DD.length - ED.offset);
+      for (var cD = "", mD = 0, kD = ED.offset, TD = ED.offset + aD; kD < TD; kD++) {
+        var vD = DD[kD];
+        if (0 !== (128 & vD))
+          if (192 !== (224 & vD))
+            if (224 !== (240 & vD)) {
+              if (240 !== (248 & vD)) {
+                console.error("decode.utf8Read(): Invalid byte " + vD + " at offset " + kD + ". Skip to end of string: " + (ED.offset + aD));
                 break
-              }(Xm = (7 & gm) << 18 | (63 & mm[++Om]) << 12 | (63 & mm[++Om]) << 6 | 63 & mm[++Om]) >= 65536 ? (Xm -= 65536, am += String.fromCharCode(55296 + (Xm >>> 10), 56320 + (1023 & Xm))) : am += String.fromCharCode(Xm)
-            } else am += String.fromCharCode((15 & gm) << 12 | (63 & mm[++Om]) << 6 | 63 & mm[++Om]);
-        else am += String.fromCharCode((31 & gm) << 6 | 63 & mm[++Om]);
-        else am += String.fromCharCode(gm)
+              }(mD = (7 & vD) << 18 | (63 & DD[++kD]) << 12 | (63 & DD[++kD]) << 6 | 63 & DD[++kD]) >= 65536 ? (mD -= 65536, cD += String.fromCharCode(55296 + (mD >>> 10), 56320 + (1023 & mD))) : cD += String.fromCharCode(mD)
+            } else cD += String.fromCharCode((15 & vD) << 12 | (63 & DD[++kD]) << 6 | 63 & DD[++kD]);
+        else cD += String.fromCharCode((31 & vD) << 6 | 63 & DD[++kD]);
+        else cD += String.fromCharCode(vD)
       }
-      return xm.offset += Qm, am
+      return ED.offset += aD, cD
     }
 
-    function cx(mm, xm) {
-      return Kx(mm, xm) << 24 >> 24
+    function sE(DD, ED) {
+      return IE(DD, ED) << 24 >> 24
     }
 
-    function Kx(mm, xm) {
-      return mm[xm.offset++]
+    function IE(DD, ED) {
+      return DD[ED.offset++]
     }
 
-    function yx(mm, xm) {
-      return ex(mm, xm) << 16 >> 16
+    function uE(DD, ED) {
+      return yE(DD, ED) << 16 >> 16
     }
 
-    function ex(mm, xm) {
-      return mm[xm.offset++] | mm[xm.offset++] << 8
+    function yE(DD, ED) {
+      return DD[ED.offset++] | DD[ED.offset++] << 8
     }
 
-    function Fx(mm, xm) {
-      return mm[xm.offset++] | mm[xm.offset++] << 8 | mm[xm.offset++] << 16 | mm[xm.offset++] << 24
+    function SE(DD, ED) {
+      return DD[ED.offset++] | DD[ED.offset++] << 8 | DD[ED.offset++] << 16 | DD[ED.offset++] << 24
     }
 
-    function bx(mm, xm) {
-      return Fx(mm, xm) >>> 0
+    function CE(DD, ED) {
+      return SE(DD, ED) >>> 0
     }
 
-    function Vx(mm, xm) {
-      return Xx[0] = Fx(mm, xm), Ox[0]
+    function FE(DD, ED) {
+      return cE[0] = SE(DD, ED), mE[0]
     }
 
-    function Dx(mm, xm) {
-      return Xx[0] = Fx(mm, xm), Xx[1] = Fx(mm, xm), nx[0]
+    function jE(DD, ED) {
+      return cE[0] = SE(DD, ED), cE[1] = SE(DD, ED), kE[0]
     }
 
-    function ux(mm, xm) {
-      const Qm = bx(mm, xm);
-      return Fx(mm, xm) * Math.pow(2, 32) + Qm
+    function VE(DD, ED) {
+      const aD = CE(DD, ED);
+      return SE(DD, ED) * Math.pow(2, 32) + aD
     }
 
-    function Px(mm, xm) {
-      const Qm = bx(mm, xm);
-      return bx(mm, xm) * Math.pow(2, 32) + Qm
+    function eE(DD, ED) {
+      const aD = CE(DD, ED);
+      return CE(DD, ED) * Math.pow(2, 32) + aD
     }
-    const tx = {
-        utf8Read: vx,
-        int8: cx,
-        uint8: Kx,
-        int16: yx,
-        uint16: ex,
-        int32: Fx,
-        uint32: bx,
-        float32: Vx,
-        float64: Dx,
-        int64: ux,
-        uint64: Px,
-        bigint64: function(mm, xm) {
-          return Xx[0] = Fx(mm, xm), Xx[1] = Fx(mm, xm), Yx[0]
+    const bE = {
+        utf8Read: nE,
+        int8: sE,
+        uint8: IE,
+        int16: uE,
+        uint16: yE,
+        int32: SE,
+        uint32: CE,
+        float32: FE,
+        float64: jE,
+        int64: VE,
+        uint64: eE,
+        bigint64: function(DD, ED) {
+          return cE[0] = SE(DD, ED), cE[1] = SE(DD, ED), vE[0]
         },
-        biguint64: function(mm, xm) {
-          return Xx[0] = Fx(mm, xm), Xx[1] = Fx(mm, xm), gx[0]
+        biguint64: function(DD, ED) {
+          return cE[0] = SE(DD, ED), cE[1] = SE(DD, ED), TE[0]
         },
-        boolean: function(mm, xm) {
-          return Kx(mm, xm) > 0
+        boolean: function(DD, ED) {
+          return IE(DD, ED) > 0
         },
-        string: function(mm, xm) {
-          const Qm = mm[xm.offset++];
-          let am;
-          return Qm < 192 ? am = 31 & Qm : 217 === Qm ? am = Kx(mm, xm) : 218 === Qm ? am = ex(mm, xm) : 219 === Qm && (am = bx(mm, xm)), vx(mm, xm, am)
+        string: function(DD, ED) {
+          const aD = DD[ED.offset++];
+          let cD;
+          return aD < 192 ? cD = 31 & aD : 217 === aD ? cD = IE(DD, ED) : 218 === aD ? cD = yE(DD, ED) : 219 === aD && (cD = CE(DD, ED)), nE(DD, ED, cD)
         },
-        number: function(mm, xm) {
-          const Qm = mm[xm.offset++];
-          return Qm < 128 ? Qm : 202 === Qm ? Vx(mm, xm) : 203 === Qm ? Dx(mm, xm) : 204 === Qm ? Kx(mm, xm) : 205 === Qm ? ex(mm, xm) : 206 === Qm ? bx(mm, xm) : 207 === Qm ? Px(mm, xm) : 208 === Qm ? cx(mm, xm) : 209 === Qm ? yx(mm, xm) : 210 === Qm ? Fx(mm, xm) : 211 === Qm ? ux(mm, xm) : Qm > 223 ? -1 * (255 - Qm + 1) : void 0
+        number: function(DD, ED) {
+          const aD = DD[ED.offset++];
+          return aD < 128 ? aD : 202 === aD ? FE(DD, ED) : 203 === aD ? jE(DD, ED) : 204 === aD ? IE(DD, ED) : 205 === aD ? yE(DD, ED) : 206 === aD ? CE(DD, ED) : 207 === aD ? eE(DD, ED) : 208 === aD ? sE(DD, ED) : 209 === aD ? uE(DD, ED) : 210 === aD ? SE(DD, ED) : 211 === aD ? VE(DD, ED) : aD > 223 ? -1 * (255 - aD + 1) : void 0
         },
-        stringCheck: function(mm, xm) {
-          const Qm = mm[xm.offset];
-          return Qm < 192 && Qm > 160 || 217 === Qm || 218 === Qm || 219 === Qm
+        stringCheck: function(DD, ED) {
+          const aD = DD[ED.offset];
+          return aD < 192 && aD > 160 || 217 === aD || 218 === aD || 219 === aD
         }
       },
-      Jx = {},
-      Ax = new Map;
+      WE = {},
+      wE = new Map;
 
-    function Zx(mm, xm) {
-      xm.constructor && (Object.prototype.hasOwnProperty.call(xm, "constructor") && null == xm.constructor[Symbol.metadata] && Om(xm.constructor), Ax.set(xm.constructor, mm), Jx[mm] = xm), xm.encode && (Qx[mm] = xm.encode), xm.decode && (tx[mm] = xm.decode)
+    function ME(DD, ED) {
+      ED.constructor && (Object.prototype.hasOwnProperty.call(ED, "constructor") && null == ED.constructor[Symbol.metadata] && kD(ED.constructor), wE.set(ED.constructor, DD), WE[DD] = ED), ED.encode && (EE[DD] = ED.encode), ED.decode && (bE[DD] = ED.decode)
     }
 
-    function kx(mm) {
-      for (const xm in mm) Zx(xm, mm[xm]);
-      return mm => Ja(mm)
+    function AE(DD) {
+      for (const ED in DD) ME(ED, DD[ED]);
+      return DD => Wc(DD)
     }
-    const ox = "ArraySchema does not support streaming \u2014 positional ops (splice / unshift / reverse) shift subsequent indexes, so holding ADDs back for a later tick under `maxPerTick` would desync the decoder. Use `t.stream(X)` (stable monotonic positions) or `t.map(X).stream()` (stable keys) instead.";
+    const PE = "ArraySchema does not support streaming \u2014 positional ops (splice / unshift / reverse) shift subsequent indexes, so holding ADDs back for a later tick under `maxPerTick` would desync the decoder. Use `t.stream(X)` (stable monotonic positions) or `t.map(X).stream()` (stable keys) instead.";
 
-    function Sx() {
+    function NE() {
       return {
         pendingByView: new Map,
         sentByView: new Map,
@@ -2450,160 +2450,160 @@ export const modules = {
       }
     }
 
-    function Tx(mm) {
-      return mm._stream ??= Sx()
+    function GE(DD) {
+      return DD._stream ??= NE()
     }
 
-    function rx(mm, xm, Qm) {
-      0 === xm.activeViews.size && Tx(mm).broadcastPending.add(Qm)
+    function tE(DD, ED, aD) {
+      0 === ED.activeViews.size && GE(DD).broadcastPending.add(aD)
     }
 
-    function dx(mm, xm, Qm, am) {
-      const Om = mm._stream;
-      if (void 0 === Om) return !0;
-      let nm = !1;
-      return Om.broadcastPending.delete(am) ? nm = !0 : Om.sentBroadcast.delete(am) && Om.broadcastDeletes.add(am), xm.forEachActiveView((mm => {
-        const xm = Om.pendingByView.get(mm.id);
-        if (xm?.has(am)) return xm.delete(am), void(nm = !0);
-        const gm = Om.sentByView.get(mm.id);
-        if (gm?.has(am)) {
-          gm.delete(am);
-          let xm = mm.changes.get(Qm);
-          void 0 === xm && (xm = new Map, mm.changes.set(Qm, xm)), xm.set(am, Xm.DELETE)
+    function KE(DD, ED, aD, cD) {
+      const kD = DD._stream;
+      if (void 0 === kD) return !0;
+      let TD = !1;
+      return kD.broadcastPending.delete(cD) ? TD = !0 : kD.sentBroadcast.delete(cD) && kD.broadcastDeletes.add(cD), ED.forEachActiveView((DD => {
+        const ED = kD.pendingByView.get(DD.id);
+        if (ED?.has(cD)) return ED.delete(cD), void(TD = !0);
+        const vD = kD.sentByView.get(DD.id);
+        if (vD?.has(cD)) {
+          vD.delete(cD);
+          let ED = DD.changes.get(aD);
+          void 0 === ED && (ED = new Map, DD.changes.set(aD, ED)), ED.set(cD, mD.DELETE)
         }
-      })), nm
+      })), TD
     }
 
-    function sx(mm, xm) {
-      const Qm = mm._stream?.pendingByView;
-      if (void 0 === Qm) return !1;
-      for (const [am, Xm] of Qm)
-        if (Xm.size > 0 && void 0 !== xm.activeViews.get(am)?.deref()) return !0;
+    function HE(DD, ED) {
+      const aD = DD._stream?.pendingByView;
+      if (void 0 === aD) return !1;
+      for (const [cD, mD] of aD)
+        if (mD.size > 0 && void 0 !== ED.activeViews.get(cD)?.deref()) return !0;
       return !1
     }
 
-    function Gx(mm) {
-      const xm = mm._stream;
-      return void 0 !== xm && (xm.broadcastPending.size > 0 || xm.broadcastDeletes.size > 0)
+    function QE(DD) {
+      const ED = DD._stream;
+      return void 0 !== ED && (ED.broadcastPending.size > 0 || ED.broadcastDeletes.size > 0)
     }
 
-    function fx(mm, xm, Qm) {
-      const am = Tx(mm);
-      let Xm = am.pendingByView.get(xm);
-      void 0 === Xm && (Xm = new Set, am.pendingByView.set(xm, Xm)), Xm.add(Qm)
+    function rE(DD, ED, aD) {
+      const cD = GE(DD);
+      let mD = cD.pendingByView.get(ED);
+      void 0 === mD && (mD = new Set, cD.pendingByView.set(ED, mD)), mD.add(aD)
     }
 
-    function hx(mm, xm) {
-      const Qm = mm._stream;
-      void 0 !== Qm && (Qm.pendingByView.delete(xm), Qm.sentByView.delete(xm), Qm.priorityByView?.delete(xm))
+    function qE(DD, ED) {
+      const aD = DD._stream;
+      void 0 !== aD && (aD.pendingByView.delete(ED), aD.sentByView.delete(ED), aD.priorityByView?.delete(ED))
     }
-    const Ux = {
+    const BE = {
       8: "uint8",
       16: "uint16",
       32: "uint32"
     };
 
-    function Nx(mm) {
-      if (null == mm || "object" !== typeof mm) throw new Error("t.quantized(): options object with { min, max } is required.");
+    function JE(DD) {
+      if (null == DD || "object" !== typeof DD) throw new Error("t.quantized(): options object with { min, max } is required.");
       const {
-        min: xm,
-        max: Qm
-      } = mm;
-      if ("number" !== typeof xm || "number" !== typeof Qm || !(Qm > xm) || !Number.isFinite(xm) || !Number.isFinite(Qm)) throw new Error(`t.quantized(): require finite min < max (got min=${xm}, max=${Qm}).`);
-      const am = mm.bits ?? 16;
-      if (8 !== am && 16 !== am && 32 !== am) throw new Error(`t.quantized(): bits must be 8, 16 or 32 (got ${am}).`);
-      const Xm = mm.mode ?? "clamp";
-      if ("clamp" !== Xm && "wrap" !== Xm) throw new Error(`t.quantized(): mode must be "clamp" or "wrap" (got ${JSON.stringify(Xm)}).`);
-      const Om = "wrap" === Xm,
-        nm = Math.pow(2, am);
+        min: ED,
+        max: aD
+      } = DD;
+      if ("number" !== typeof ED || "number" !== typeof aD || !(aD > ED) || !Number.isFinite(ED) || !Number.isFinite(aD)) throw new Error(`t.quantized(): require finite min < max (got min=${ED}, max=${aD}).`);
+      const cD = DD.bits ?? 16;
+      if (8 !== cD && 16 !== cD && 32 !== cD) throw new Error(`t.quantized(): bits must be 8, 16 or 32 (got ${cD}).`);
+      const mD = DD.mode ?? "clamp";
+      if ("clamp" !== mD && "wrap" !== mD) throw new Error(`t.quantized(): mode must be "clamp" or "wrap" (got ${JSON.stringify(mD)}).`);
+      const kD = "wrap" === mD,
+        TD = Math.pow(2, cD);
       return {
-        min: xm,
-        max: Qm,
-        bits: am,
-        wrap: Om,
-        wire: Ux[am],
-        range: Qm - xm,
-        span: Om ? nm : xm === -Qm ? nm - 2 : nm - 1
+        min: ED,
+        max: aD,
+        bits: cD,
+        wrap: kD,
+        wire: BE[cD],
+        range: aD - ED,
+        span: kD ? TD : ED === -aD ? TD - 2 : TD - 1
       }
     }
 
-    function wx(mm) {
-      return null !== mm && "object" === typeof mm && void 0 !== mm.quantized
+    function RE(DD) {
+      return null !== DD && "object" === typeof DD && void 0 !== DD.quantized
     }
 
-    function Ix(mm, xm) {
-      if (mm.wrap) {
-        if (!Number.isFinite(xm)) return 0;
-        const Qm = mm.range;
-        let am = (xm - mm.min) % Qm;
-        am < 0 && (am += Qm);
-        const Xm = mm.span;
-        return Math.floor(am / Qm * Xm + .5) % Xm
+    function XE(DD, ED) {
+      if (DD.wrap) {
+        if (!Number.isFinite(ED)) return 0;
+        const aD = DD.range;
+        let cD = (ED - DD.min) % aD;
+        cD < 0 && (cD += aD);
+        const mD = DD.span;
+        return Math.floor(cD / aD * mD + .5) % mD
       }
-      if (xm !== xm) return 0;
-      const Qm = xm < mm.min ? mm.min : xm > mm.max ? mm.max : xm;
-      return Math.floor((Qm - mm.min) / mm.range * mm.span + .5)
+      if (ED !== ED) return 0;
+      const aD = ED < DD.min ? DD.min : ED > DD.max ? DD.max : ED;
+      return Math.floor((aD - DD.min) / DD.range * DD.span + .5)
     }
 
-    function Ex(mm, xm) {
-      return mm.min + xm / mm.span * mm.range
+    function oE(DD, ED) {
+      return DD.min + ED / DD.span * DD.range
     }
 
-    function Bx(mm) {
-      const xm = Qx[mm.wire];
-      return (Qm, am, Xm) => xm(Qm, Ix(mm, am), Xm)
+    function LE(DD) {
+      const ED = EE[DD.wire];
+      return (aD, cD, mD) => ED(aD, XE(DD, cD), mD)
     }
-    class px {
+    class xE {
       types = {};
       schemas = new Map;
       hasFilters = !1;
       static inheritedTypes = new WeakMap;
       static cachedContexts = new WeakMap;
-      static register(mm) {
-        const xm = Object.getPrototypeOf(mm);
-        if (xm !== da) {
-          let Qm = px.inheritedTypes.get(xm);
-          Qm || (Qm = new Set, px.inheritedTypes.set(xm, Qm)), Qm.add(mm)
+      static register(DD) {
+        const ED = Object.getPrototypeOf(DD);
+        if (ED !== Kc) {
+          let aD = xE.inheritedTypes.get(ED);
+          aD || (aD = new Set, xE.inheritedTypes.set(ED, aD)), aD.add(DD)
         }
       }
-      static cache(mm) {
-        let xm = px.cachedContexts.get(mm);
-        return xm || (xm = new px(mm), px.cachedContexts.set(mm, xm)), xm
+      static cache(DD) {
+        let ED = xE.cachedContexts.get(DD);
+        return ED || (ED = new xE(DD), xE.cachedContexts.set(DD, ED)), ED
       }
-      constructor(mm) {
-        mm && this.discoverTypes(mm)
+      constructor(DD) {
+        DD && this.discoverTypes(DD)
       }
-      has(mm) {
-        return this.schemas.has(mm)
+      has(DD) {
+        return this.schemas.has(DD)
       }
-      get(mm) {
-        return this.types[mm]
+      get(DD) {
+        return this.types[DD]
       }
-      add(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.schemas.size;
-        return !this.schemas.has(mm) && (this.types[xm] = mm, null == mm[Symbol.metadata] && zx.initialize(mm), this.schemas.set(mm, xm), !0)
+      add(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.schemas.size;
+        return !this.schemas.has(DD) && (this.types[ED] = DD, null == DD[Symbol.metadata] && UE.initialize(DD), this.schemas.set(DD, ED), !0)
       }
-      getTypeId(mm) {
-        return this.schemas.get(mm)
+      getTypeId(DD) {
+        return this.schemas.get(DD)
       }
-      discoverTypes(mm) {
-        if (!this.add(mm)) return;
-        px.inheritedTypes.get(mm)?.forEach((mm => {
-          this.discoverTypes(mm)
+      discoverTypes(DD) {
+        if (!this.add(DD)) return;
+        xE.inheritedTypes.get(DD)?.forEach((DD => {
+          this.discoverTypes(DD)
         }));
-        let xm = mm;
+        let ED = DD;
         for (;
-          (xm = Object.getPrototypeOf(xm)) && xm !== da && xm !== Function.prototype;) this.discoverTypes(xm);
-        const Qm = mm[Symbol.metadata];
-        (Qm[dm] || Qm[Nm]) && (this.hasFilters = !0);
-        for (const am in Qm) {
-          const mm = Qm[am].type;
-          if ("string" !== typeof mm && !wx(mm))
-            if ("function" === typeof mm) this.discoverTypes(mm);
+          (ED = Object.getPrototypeOf(ED)) && ED !== Kc && ED !== Function.prototype;) this.discoverTypes(ED);
+        const aD = DD[Symbol.metadata];
+        (aD[KD] || aD[JD]) && (this.hasFilters = !0);
+        for (const cD in aD) {
+          const DD = aD[cD].type;
+          if ("string" !== typeof DD && !RE(DD))
+            if ("function" === typeof DD) this.discoverTypes(DD);
             else {
-              const xm = Object.values(mm)[0];
-              if ("string" === typeof xm) continue;
-              this.discoverTypes(xm)
+              const ED = Object.values(DD)[0];
+              if ("string" === typeof ED) continue;
+              this.discoverTypes(ED)
             }
         }
       }
@@ -2612,303 +2612,303 @@ export const modules = {
       }
     }
 
-    function lx(mm) {
-      const xm = ix(mm);
-      return xm ? {
-        complexTypeKlass: Jx[xm],
-        childType: mm[xm]
+    function iE(DD) {
+      const ED = fE(DD);
+      return ED ? {
+        complexTypeKlass: WE[ED],
+        childType: DD[ED]
       } : {
         complexTypeKlass: !1,
-        childType: mm
+        childType: DD
       }
     }
 
-    function Mx(mm, xm) {
-      const Qm = Wx(mm),
-        am = ix(Qm),
-        Xm = am && ix(Qm[am]);
-      if (Xm) throw new Error(`${xm?`${xm}: `:""}@colyseus/schema: nested collections are not supported ("${am}" of "${Xm}"). Collections can only hold primitive types or Schema classes, wrap the inner ${Xm} in a Schema class.`);
-      return Qm
+    function zE(DD, ED) {
+      const aD = lE(DD),
+        cD = fE(aD),
+        mD = cD && fE(aD[cD]);
+      if (mD) throw new Error(`${ED?`${ED}: `:""}@colyseus/schema: nested collections are not supported ("${cD}" of "${mD}"). Collections can only hold primitive types or Schema classes, wrap the inner ${mD} in a Schema class.`);
+      return aD
     }
 
-    function ix(mm) {
-      return "object" === typeof mm && null !== mm ? Object.keys(mm).find((mm => void 0 !== Jx[mm])) : void 0
+    function fE(DD) {
+      return "object" === typeof DD && null !== DD ? Object.keys(DD).find((DD => void 0 !== WE[DD])) : void 0
     }
 
-    function Wx(mm) {
-      if ("object" !== typeof mm || null === mm) return mm;
-      if (Array.isArray(mm)) return {
-        array: Wx(mm[0])
+    function lE(DD) {
+      if ("object" !== typeof DD || null === DD) return DD;
+      if (Array.isArray(DD)) return {
+        array: lE(DD[0])
       };
-      const xm = function(mm) {
-        const xm = Object.keys(mm),
-          Qm = xm.filter((mm => /\d+/.test(mm)));
-        if (Qm.length > 0 && Qm.length === xm.length / 2 && mm[mm[Qm[0]]] == Qm[0]) return "number";
-        if (xm.length > 0 && xm.every((xm => mm[xm] === xm))) return "string"
-      }(mm);
-      if (xm) return xm;
-      if (wx(mm)) return "string" === typeof mm.quantized.wire ? mm : {
-        quantized: Nx(mm.quantized)
+      const ED = function(DD) {
+        const ED = Object.keys(DD),
+          aD = ED.filter((DD => /\d+/.test(DD)));
+        if (aD.length > 0 && aD.length === ED.length / 2 && DD[DD[aD[0]]] == aD[0]) return "number";
+        if (ED.length > 0 && ED.every((ED => DD[ED] === ED))) return "string"
+      }(DD);
+      if (ED) return ED;
+      if (RE(DD)) return "string" === typeof DD.quantized.wire ? DD : {
+        quantized: JE(DD.quantized)
       };
-      if (void 0 !== mm.type) return Wx(mm.type);
-      const Qm = ix(mm);
-      return Qm && (mm[Qm] = Wx(mm[Qm])), mm
+      if (void 0 !== DD.type) return lE(DD.type);
+      const aD = fE(DD);
+      return aD && (DD[aD] = lE(DD[aD])), DD
     }
-    const jx = [rm, Gm, fm, hm, Um, Nm, Sm];
+    const hE = [tD, QD, rD, qD, BD, JD, ND];
 
-    function qx(mm, xm, Qm) {
-      mm[xm] || Object.defineProperty(mm, xm, {
+    function YE(DD, ED, aD) {
+      DD[ED] || Object.defineProperty(DD, ED, {
         value: [],
         enumerable: !1,
         configurable: !0,
         writable: !0
-      }), mm[xm].push(Qm)
+      }), DD[ED].push(aD)
     }
-    const zx = {
-        addField(mm, xm, Qm, am, Xm) {
-          if (xm >= 63) throw new Error(`Can't define field '${Qm}'.\nSchema instances may only have up to 63 fields.`);
-          mm[xm] = Object.assign(mm[xm] || {}, {
-            type: am,
-            index: xm,
-            name: Qm
-          }), Object.defineProperty(mm, km, {
-            value: mm[km] || {},
+    const UE = {
+        addField(DD, ED, aD, cD, mD) {
+          if (ED >= 63) throw new Error(`Can't define field '${aD}'.\nSchema instances may only have up to 63 fields.`);
+          DD[ED] = Object.assign(DD[ED] || {}, {
+            type: cD,
+            index: ED,
+            name: aD
+          }), Object.defineProperty(DD, AD, {
+            value: DD[AD] || {},
             enumerable: !1,
             configurable: !0
-          }), mm[km][Qm] = Xm || {
+          }), DD[AD][aD] = mD || {
             value: void 0,
             writable: !0,
             enumerable: !0,
             configurable: !0
-          }, Object.defineProperty(mm, Tm, {
-            value: xm,
+          }, Object.defineProperty(DD, GD, {
+            value: ED,
             enumerable: !1,
             configurable: !0
-          }), Object.defineProperty(mm, Qm, {
-            value: xm,
+          }), Object.defineProperty(DD, aD, {
+            value: ED,
             enumerable: !1,
             configurable: !0
-          }), "string" === typeof mm[xm].type || wx(mm[xm].type) || (void 0 === mm[rm] && Object.defineProperty(mm, rm, {
+          }), "string" === typeof DD[ED].type || RE(DD[ED].type) || (void 0 === DD[tD] && Object.defineProperty(DD, tD, {
             value: [],
             enumerable: !1,
             configurable: !0
-          }), mm[rm].push(xm));
-          const Om = mm[xm].type;
-          if (Om && "object" === typeof Om && void 0 !== Om.stream) {
-            if (void 0 !== Om.array) throw new Error(ox);
-            mm[xm].stream = !0, mm[Nm] || Object.defineProperty(mm, Nm, {
+          }), DD[tD].push(ED));
+          const kD = DD[ED].type;
+          if (kD && "object" === typeof kD && void 0 !== kD.stream) {
+            if (void 0 !== kD.array) throw new Error(PE);
+            DD[ED].stream = !0, DD[JD] || Object.defineProperty(DD, JD, {
               value: [],
               enumerable: !1,
               configurable: !0,
               writable: !0
-            }), mm[Nm].includes(xm) || mm[Nm].push(xm);
-            const Xm = am?.priority;
-            "function" === typeof Xm && zx.setStreamPriority(mm, Qm, Xm)
+            }), DD[JD].includes(ED) || DD[JD].push(ED);
+            const mD = cD?.priority;
+            "function" === typeof mD && UE.setStreamPriority(DD, aD, mD)
           }
         },
-        setTag(mm, xm, Qm) {
-          const am = mm[xm];
-          if (mm[am].tag = Qm, mm[dm] || (Object.defineProperty(mm, dm, {
+        setTag(DD, ED, aD) {
+          const cD = DD[ED];
+          if (DD[cD].tag = aD, DD[KD] || (Object.defineProperty(DD, KD, {
               value: [],
               enumerable: !1,
               configurable: !0
-            }), Object.defineProperty(mm, sm, {
+            }), Object.defineProperty(DD, HD, {
               value: {},
               enumerable: !1,
               configurable: !0
-            })), mm[dm].push(am), Qm < 0) mm[sm][Qm] || (mm[sm][Qm] = []), mm[sm][Qm].push(am);
+            })), DD[KD].push(cD), aD < 0) DD[HD][aD] || (DD[HD][aD] = []), DD[HD][aD].push(cD);
           else
-            for (let Xm = Qm; Xm > 0; Xm &= Xm - 1) {
-              const xm = Xm & -Xm;
-              mm[sm][xm] || (mm[sm][xm] = []), mm[sm][xm].push(am)
+            for (let mD = aD; mD > 0; mD &= mD - 1) {
+              const ED = mD & -mD;
+              DD[HD][ED] || (DD[HD][ED] = []), DD[HD][ED].push(cD)
             }
         },
-        setUnreliable(mm, xm) {
-          const Qm = mm[xm];
-          if ("string" !== typeof mm[Qm].type) throw new Error(`@unreliable cannot be applied to ref-type field "${xm}". For ref-type fields, mark each primitive sub-field with @unreliable instead. See README "Limitations and best practices".`);
-          mm[Qm].unreliable = !0, mm[Gm] || Object.defineProperty(mm, Gm, {
+        setUnreliable(DD, ED) {
+          const aD = DD[ED];
+          if ("string" !== typeof DD[aD].type) throw new Error(`@unreliable cannot be applied to ref-type field "${ED}". For ref-type fields, mark each primitive sub-field with @unreliable instead. See README "Limitations and best practices".`);
+          DD[aD].unreliable = !0, DD[QD] || Object.defineProperty(DD, QD, {
             value: [],
             enumerable: !1,
             configurable: !0,
             writable: !0
-          }), mm[Gm].push(Qm)
+          }), DD[QD].push(aD)
         },
-        setPatchOnly(mm, xm) {
-          const Qm = mm[xm];
-          if (mm[Qm].fullStateOnly) throw new Error(`field "${xm}" cannot be both patchOnly and fullStateOnly \u2014 those are the only two delivery channels, so the field would never reach a client.`);
-          mm[Qm].patchOnly = !0, qx(mm, fm, Qm), qx(mm, hm, Qm)
+        setPatchOnly(DD, ED) {
+          const aD = DD[ED];
+          if (DD[aD].fullStateOnly) throw new Error(`field "${ED}" cannot be both patchOnly and fullStateOnly \u2014 those are the only two delivery channels, so the field would never reach a client.`);
+          DD[aD].patchOnly = !0, YE(DD, rD, aD), YE(DD, qD, aD)
         },
-        setDeprecated(mm, xm) {
-          const Qm = mm[xm];
-          mm[Qm].deprecated = !0, qx(mm, hm, Qm), Object.defineProperty(mm, Qm, {
-            value: mm[Qm],
+        setDeprecated(DD, ED) {
+          const aD = DD[ED];
+          DD[aD].deprecated = !0, YE(DD, qD, aD), Object.defineProperty(DD, aD, {
+            value: DD[aD],
             enumerable: !1,
             configurable: !0
           })
         },
-        setFullStateOnly(mm, xm) {
-          const Qm = mm[xm];
-          if (mm[Qm].patchOnly) throw new Error(`field "${xm}" cannot be both patchOnly and fullStateOnly \u2014 those are the only two delivery channels, so the field would never reach a client.`);
-          mm[Qm].fullStateOnly = !0, qx(mm, Um, Qm)
+        setFullStateOnly(DD, ED) {
+          const aD = DD[ED];
+          if (DD[aD].patchOnly) throw new Error(`field "${ED}" cannot be both patchOnly and fullStateOnly \u2014 those are the only two delivery channels, so the field would never reach a client.`);
+          DD[aD].fullStateOnly = !0, YE(DD, BD, aD)
         },
-        setStream(mm, xm) {
-          const Qm = mm[xm];
-          mm[Qm].stream = !0, mm[Nm] || Object.defineProperty(mm, Nm, {
+        setStream(DD, ED) {
+          const aD = DD[ED];
+          DD[aD].stream = !0, DD[JD] || Object.defineProperty(DD, JD, {
             value: [],
             enumerable: !1,
             configurable: !0,
             writable: !0
-          }), mm[Nm].push(Qm)
+          }), DD[JD].push(aD)
         },
-        setStreamPriority(mm, xm, Qm) {
-          const am = mm[xm];
-          mm[wm] || Object.defineProperty(mm, wm, {
+        setStreamPriority(DD, ED, aD) {
+          const cD = DD[ED];
+          DD[RD] || Object.defineProperty(DD, RD, {
             value: {},
             enumerable: !1,
             configurable: !0,
             writable: !0
-          }), mm[wm][am] = Qm
+          }), DD[RD][cD] = aD
         },
-        getStreamPriority: (mm, xm) => mm?.[wm]?.[xm],
-        defineField(mm, xm, Qm, am, Xm) {
-          const Om = Mx(Xm, `${mm.name}.${am}`),
+        getStreamPriority: (DD, ED) => DD?.[RD]?.[ED],
+        defineField(DD, ED, aD, cD, mD) {
+          const kD = zE(mD, `${DD.name}.${cD}`),
             {
-              complexTypeKlass: nm,
-              childType: gm
-            } = lx(Om);
-          zx.addField(xm, Qm, am, Om, Za(am, Qm, gm, nm)), xm[km][am] && Object.defineProperty(mm.prototype, am, xm[km][am]), ("string" === typeof Om || wx(Om)) && (xm[Sm] || Object.defineProperty(xm, Sm, {
+              complexTypeKlass: TD,
+              childType: vD
+            } = iE(kD);
+          UE.addField(ED, aD, cD, kD, Mc(cD, aD, vD, TD)), ED[AD][cD] && Object.defineProperty(DD.prototype, cD, ED[AD][cD]), ("string" === typeof kD || RE(kD)) && (ED[ND] || Object.defineProperty(ED, ND, {
             value: [],
             enumerable: !1,
             configurable: !0,
             writable: !0
-          }), xm[Sm][Qm] = "string" === typeof Om ? Qx[Om] : Bx(Om.quantized))
+          }), ED[ND][aD] = "string" === typeof kD ? EE[kD] : LE(kD.quantized))
         },
-        setFields(mm, xm) {
-          const Qm = mm.prototype.constructor;
-          px.register(Qm);
-          const am = Object.getPrototypeOf(Qm),
-            Xm = am && am[Symbol.metadata],
-            Om = zx.initialize(Qm);
-          Qm[Ym] || (Qm[Ym] = da[Ym]), Qm[cm] || (Qm[cm] = da[cm]), Qm[Km] || (Qm[Km] = da[Km]), Qm.prototype.toJSON || (Qm.prototype.toJSON = da.prototype.toJSON);
-          let nm = Om[Tm] ?? (Xm && Xm[Tm]) ?? -1;
-          nm++, Om[Sm] || Object.defineProperty(Om, Sm, {
-            value: Xm?.[Sm] ? [...Xm[Sm]] : [],
+        setFields(DD, ED) {
+          const aD = DD.prototype.constructor;
+          xE.register(aD);
+          const cD = Object.getPrototypeOf(aD),
+            mD = cD && cD[Symbol.metadata],
+            kD = UE.initialize(aD);
+          aD[nD] || (aD[nD] = Kc[nD]), aD[sD] || (aD[sD] = Kc[sD]), aD[ID] || (aD[ID] = Kc[ID]), aD.prototype.toJSON || (aD.prototype.toJSON = Kc.prototype.toJSON);
+          let TD = kD[GD] ?? (mD && mD[GD]) ?? -1;
+          TD++, kD[ND] || Object.defineProperty(kD, ND, {
+            value: mD?.[ND] ? [...mD[ND]] : [],
             enumerable: !1,
             configurable: !0,
             writable: !0
           });
-          for (const gm in xm) {
-            if (void 0 !== Om[gm]) throw new Error(`@colyseus/schema: Duplicate '${gm}' definition on '${Qm.name||"(anonymous)"}'.`);
-            zx.defineField(Qm, Om, nm, gm, xm[gm]), nm++
+          for (const vD in ED) {
+            if (void 0 !== kD[vD]) throw new Error(`@colyseus/schema: Duplicate '${vD}' definition on '${aD.name||"(anonymous)"}'.`);
+            UE.defineField(aD, kD, TD, vD, ED[vD]), TD++
           }
-          return mm
+          return DD
         },
-        isDeprecated: (mm, xm) => !0 === mm[xm].deprecated,
-        initialize(mm) {
-          const xm = Object.getPrototypeOf(mm),
-            Qm = xm[Symbol.metadata];
-          let am = mm[Symbol.metadata] ?? Object.create(null);
-          if (xm !== da && am === Qm && (am = Object.create(null), Qm)) {
-            Object.setPrototypeOf(am, Qm), Object.defineProperty(am, Tm, {
-              value: Qm[Tm],
+        isDeprecated: (DD, ED) => !0 === DD[ED].deprecated,
+        initialize(DD) {
+          const ED = Object.getPrototypeOf(DD),
+            aD = ED[Symbol.metadata];
+          let cD = DD[Symbol.metadata] ?? Object.create(null);
+          if (ED !== Kc && cD === aD && (cD = Object.create(null), aD)) {
+            Object.setPrototypeOf(cD, aD), Object.defineProperty(cD, GD, {
+              value: aD[GD],
               enumerable: !1,
               configurable: !0,
               writable: !0
-            }), void 0 !== Qm[dm] && (Object.defineProperty(am, dm, {
-              value: [...Qm[dm]],
+            }), void 0 !== aD[KD] && (Object.defineProperty(cD, KD, {
+              value: [...aD[KD]],
               enumerable: !1,
               configurable: !0,
               writable: !0
-            }), Object.defineProperty(am, sm, {
+            }), Object.defineProperty(cD, HD, {
               value: {
-                ...Qm[sm]
+                ...aD[HD]
               },
               enumerable: !1,
               configurable: !0,
               writable: !0
             }));
-            for (const mm of jx) {
-              const xm = Qm[mm];
-              void 0 !== xm && Object.defineProperty(am, mm, {
-                value: [...xm],
+            for (const DD of hE) {
+              const ED = aD[DD];
+              void 0 !== ED && Object.defineProperty(cD, DD, {
+                value: [...ED],
                 enumerable: !1,
                 configurable: !0,
                 writable: !0
               })
             }
-            Object.defineProperty(am, km, {
+            Object.defineProperty(cD, AD, {
               value: {
-                ...Qm[km]
+                ...aD[AD]
               },
               enumerable: !1,
               configurable: !0,
               writable: !0
             })
           }
-          return Object.defineProperty(mm, Symbol.metadata, {
-            value: am,
+          return Object.defineProperty(DD, Symbol.metadata, {
+            value: cD,
             writable: !1,
             configurable: !0
-          }), am
+          }), cD
         },
-        isValidInstance: mm => mm.constructor[Symbol.metadata] && Object.prototype.hasOwnProperty.call(mm.constructor[Symbol.metadata], Tm),
-        getFields(mm) {
-          const xm = mm[Symbol.metadata],
-            Qm = {};
-          for (let am = 0; am <= xm[Tm]; am++) Qm[xm[am].name] = xm[am].type;
-          return Qm
+        isValidInstance: DD => DD.constructor[Symbol.metadata] && Object.prototype.hasOwnProperty.call(DD.constructor[Symbol.metadata], GD),
+        getFields(DD) {
+          const ED = DD[Symbol.metadata],
+            aD = {};
+          for (let cD = 0; cD <= ED[GD]; cD++) aD[ED[cD].name] = ED[cD].type;
+          return aD
         },
-        hasViewTagAtIndex: (mm, xm) => mm?.[dm]?.includes(xm),
-        hasUnreliableAtIndex: (mm, xm) => mm?.[Gm]?.includes(xm),
-        hasPatchOnlyAtIndex: (mm, xm) => mm?.[fm]?.includes(xm),
-        hasFullStateOnlyAtIndex: (mm, xm) => mm?.[Um]?.includes(xm),
-        hasStreamAtIndex: (mm, xm) => mm?.[Nm]?.includes(xm)
+        hasViewTagAtIndex: (DD, ED) => DD?.[KD]?.includes(ED),
+        hasUnreliableAtIndex: (DD, ED) => DD?.[QD]?.includes(ED),
+        hasPatchOnlyAtIndex: (DD, ED) => DD?.[rD]?.includes(ED),
+        hasFullStateOnlyAtIndex: (DD, ED) => DD?.[BD]?.includes(ED),
+        hasStreamAtIndex: (DD, ED) => DD?.[JD]?.includes(ED)
       },
-      Lx = (mm, xm, Qm) => mm(xm, Qm);
-    class Cx {
+      pE = (DD, ED, aD) => DD(ED, aD);
+    class gE {
       dirtyLow = 0;
       dirtyHigh = 0;
       ops;
-      constructor(mm) {
-        this.ops = new Uint8Array(Math.max(mm + 1, 1))
+      constructor(DD) {
+        this.ops = new Uint8Array(Math.max(DD + 1, 1))
       }
-      record(mm, xm) {
-        const Qm = this.ops[mm];
-        0 === Qm ? this.ops[mm] = xm : (Qm === Xm.DELETE || Qm === Xm.ADD && xm === Xm.DELETE_AND_ADD) && (this.ops[mm] = Xm.DELETE_AND_ADD), mm < 32 ? this.dirtyLow |= 1 << mm : this.dirtyHigh |= 1 << mm - 32
+      record(DD, ED) {
+        const aD = this.ops[DD];
+        0 === aD ? this.ops[DD] = ED : (aD === mD.DELETE || aD === mD.ADD && ED === mD.DELETE_AND_ADD) && (this.ops[DD] = mD.DELETE_AND_ADD), DD < 32 ? this.dirtyLow |= 1 << DD : this.dirtyHigh |= 1 << DD - 32
       }
-      recordDelete(mm, xm) {
-        this.ops[mm] = xm, mm < 32 ? this.dirtyLow |= 1 << mm : this.dirtyHigh |= 1 << mm - 32
+      recordDelete(DD, ED) {
+        this.ops[DD] = ED, DD < 32 ? this.dirtyLow |= 1 << DD : this.dirtyHigh |= 1 << DD - 32
       }
-      recordRaw(mm, xm) {
-        this.record(mm, xm)
+      recordRaw(DD, ED) {
+        this.record(DD, ED)
       }
-      operationAt(mm) {
-        const xm = this.ops[mm];
-        return 0 === xm ? void 0 : xm
+      operationAt(DD) {
+        const ED = this.ops[DD];
+        return 0 === ED ? void 0 : ED
       }
-      setOperationAt(mm, xm) {
-        this.ops[mm] = xm
+      setOperationAt(DD, ED) {
+        this.ops[DD] = ED
       }
-      forEach(mm) {
-        this.forEachWithCtx(mm, Lx)
+      forEach(DD) {
+        this.forEachWithCtx(DD, pE)
       }
-      forEachWithCtx(mm, xm) {
-        let Qm = this.dirtyLow,
-          am = this.dirtyHigh;
-        const Xm = this.ops;
-        for (; 0 !== Qm;) {
-          const am = Qm & -Qm,
-            Om = 31 - Math.clz32(am);
-          Qm ^= am, xm(mm, Om, Xm[Om])
+      forEachWithCtx(DD, ED) {
+        let aD = this.dirtyLow,
+          cD = this.dirtyHigh;
+        const mD = this.ops;
+        for (; 0 !== aD;) {
+          const cD = aD & -aD,
+            kD = 31 - Math.clz32(cD);
+          aD ^= cD, ED(DD, kD, mD[kD])
         }
-        for (; 0 !== am;) {
-          const Qm = am & -am,
-            Om = 31 - Math.clz32(Qm) + 32;
-          am ^= Qm, xm(mm, Om, Xm[Om])
+        for (; 0 !== cD;) {
+          const aD = cD & -cD,
+            kD = 31 - Math.clz32(aD) + 32;
+          cD ^= aD, ED(DD, kD, mD[kD])
         }
       }
       size() {
-        return Hx(this.dirtyLow) + Hx(this.dirtyHigh)
+        return OE(this.dirtyLow) + OE(this.dirtyHigh)
       }
       has() {
         return 0 !== (this.dirtyLow | this.dirtyHigh)
@@ -2917,359 +2917,359 @@ export const modules = {
         this.dirtyLow = 0, this.dirtyHigh = 0, this.ops.fill(0)
       }
     }
-    class Rx {
-      iG = new Map;
+    class ZE {
+      nH = new Map;
       pureOps = [];
-      record(mm, xm) {
-        const Qm = this.iG.get(mm);
-        void 0 === Qm ? this.iG.set(mm, xm) : (Qm === Xm.DELETE || Qm === Xm.ADD && xm === Xm.DELETE_AND_ADD) && this.iG.set(mm, Xm.DELETE_AND_ADD)
+      record(DD, ED) {
+        const aD = this.nH.get(DD);
+        void 0 === aD ? this.nH.set(DD, ED) : (aD === mD.DELETE || aD === mD.ADD && ED === mD.DELETE_AND_ADD) && this.nH.set(DD, mD.DELETE_AND_ADD)
       }
-      recordDelete(mm, xm) {
-        this.iG.set(mm, xm)
+      recordDelete(DD, ED) {
+        this.nH.set(DD, ED)
       }
-      recordRaw(mm, xm) {
-        this.iG.set(mm, xm)
+      recordRaw(DD, ED) {
+        this.nH.set(DD, ED)
       }
-      recordPure(mm) {
-        this.pureOps.push([this.iG.size, mm])
+      recordPure(DD) {
+        this.pureOps.push([this.nH.size, DD])
       }
-      operationAt(mm) {
-        return this.iG.get(mm)
+      operationAt(DD) {
+        return this.nH.get(DD)
       }
-      setOperationAt(mm, xm) {
-        this.iG.has(mm) && this.iG.set(mm, xm)
+      setOperationAt(DD, ED) {
+        this.nH.has(DD) && this.nH.set(DD, ED)
       }
-      forEach(mm) {
-        this.forEachWithCtx(mm, Lx)
+      forEach(DD) {
+        this.forEachWithCtx(DD, pE)
       }
-      forEachWithCtx(mm, xm) {
-        const Qm = this.pureOps;
-        if (Qm.length > 0) {
-          let am = 0,
-            Xm = 0;
-          for (const [Om, nm] of this.iG) {
-            for (; am < Qm.length && Qm[am][0] <= Xm;) {
-              const Xm = Qm[am++][1];
-              xm(mm, -Xm, Xm)
+      forEachWithCtx(DD, ED) {
+        const aD = this.pureOps;
+        if (aD.length > 0) {
+          let cD = 0,
+            mD = 0;
+          for (const [kD, TD] of this.nH) {
+            for (; cD < aD.length && aD[cD][0] <= mD;) {
+              const mD = aD[cD++][1];
+              ED(DD, -mD, mD)
             }
-            xm(mm, Om, nm), Xm++
+            ED(DD, kD, TD), mD++
           }
-          for (; am < Qm.length;) {
-            const Xm = Qm[am++][1];
-            xm(mm, -Xm, Xm)
+          for (; cD < aD.length;) {
+            const mD = aD[cD++][1];
+            ED(DD, -mD, mD)
           }
         } else
-          for (const [am, Xm] of this.iG) xm(mm, am, Xm)
+          for (const [cD, mD] of this.nH) ED(DD, cD, mD)
       }
       size() {
-        return this.iG.size + this.pureOps.length
+        return this.nH.size + this.pureOps.length
       }
       has() {
-        return this.iG.size > 0 || this.pureOps.length > 0
+        return this.nH.size > 0 || this.pureOps.length > 0
       }
       reset() {
-        this.iG.clear(), this.pureOps.length = 0
+        this.nH.clear(), this.pureOps.length = 0
       }
-      shift(mm) {
-        const xm = new Map;
-        for (const [Qm, am] of this.iG) xm.set(Qm + mm, am);
-        this.iG = xm
+      shift(DD) {
+        const ED = new Map;
+        for (const [aD, cD] of this.nH) ED.set(aD + DD, cD);
+        this.nH = ED
       }
     }
 
-    function Hx(mm) {
-      return 16843009 * ((mm = (858993459 & (mm -= mm >>> 1 & 1431655765)) + (mm >>> 2 & 858993459)) + (mm >>> 4) & 252645135) >>> 24
+    function OE(DD) {
+      return 16843009 * ((DD = (858993459 & (DD -= DD >>> 1 & 1431655765)) + (DD >>> 2 & 858993459)) + (DD >>> 4) & 252645135) >>> 24
     }
 
-    function mQ(mm) {
-      if (void 0 === mm) return 0;
-      let xm = 0;
-      for (let Qm = 0, am = mm.length; Qm < am; Qm++) {
-        const am = mm[Qm];
-        am < 32 && (xm |= 1 << am)
+    function dE(DD) {
+      if (void 0 === DD) return 0;
+      let ED = 0;
+      for (let aD = 0, cD = DD.length; aD < cD; aD++) {
+        const cD = DD[aD];
+        cD < 32 && (ED |= 1 << cD)
       }
-      return xm
+      return ED
     }
 
-    function xQ(mm) {
-      const xm = mm.constructor;
-      if (Object.prototype.hasOwnProperty.call(xm, om)) return xm[om];
-      const Qm = xm[Symbol.metadata],
-        am = zx.isValidInstance(mm),
-        Xm = (Qm?.[dm]?.length ?? 0) > 0,
-        Om = function(mm) {
-          const xm = [],
-            Qm = [],
-            am = [],
-            Xm = [],
-            Om = mm?.[Tm];
-          if (void 0 === Om) return {
-            names: xm,
-            types: Qm,
-            tags: am,
-            encoders: Xm
+    function Da(DD) {
+      const ED = DD.constructor;
+      if (Object.prototype.hasOwnProperty.call(ED, PD)) return ED[PD];
+      const aD = ED[Symbol.metadata],
+        cD = UE.isValidInstance(DD),
+        mD = (aD?.[KD]?.length ?? 0) > 0,
+        kD = function(DD) {
+          const ED = [],
+            aD = [],
+            cD = [],
+            mD = [],
+            kD = DD?.[GD];
+          if (void 0 === kD) return {
+            names: ED,
+            types: aD,
+            tags: cD,
+            encoders: mD
           };
-          const nm = mm[Sm];
-          for (let gm = 0; gm <= Om; gm++) {
-            const Om = mm[gm];
-            void 0 !== Om ? (xm[gm] = Om.name, Qm[gm] = Om.type, am[gm] = Om.tag, Xm[gm] = nm?.[gm]) : (xm[gm] = void 0, Qm[gm] = void 0, am[gm] = void 0, Xm[gm] = void 0)
+          const TD = DD[ND];
+          for (let vD = 0; vD <= kD; vD++) {
+            const kD = DD[vD];
+            void 0 !== kD ? (ED[vD] = kD.name, aD[vD] = kD.type, cD[vD] = kD.tag, mD[vD] = TD?.[vD]) : (ED[vD] = void 0, aD[vD] = void 0, cD[vD] = void 0, mD[vD] = void 0)
           }
           return {
-            names: xm,
-            types: Qm,
-            tags: am,
-            encoders: Xm
+            names: ED,
+            types: aD,
+            tags: cD,
+            encoders: mD
           }
-        }(Qm),
-        nm = am && !Xm ? void 0 : xm[ym],
-        gm = {
-          encoder: xm[cm],
-          filter: nm,
-          metadata: Qm,
-          isSchema: am,
-          filterBitmask: am ? mQ(Qm?.[dm]) : 0,
-          hasAnyFullStateOnly: (Qm?.[Um]?.length ?? 0) > 0,
-          hasAnyUnreliable: (Qm?.[Gm]?.length ?? 0) > 0,
-          hasAnyStream: (Qm?.[Nm]?.length ?? 0) > 0,
-          hasAnyView: Xm,
-          fullStateOnlyBitmask: mQ(Qm?.[Um]),
-          unreliableBitmask: mQ(Qm?.[Gm]),
-          streamBitmask: mQ(Qm?.[Nm]),
-          names: Om.names,
-          types: Om.types,
-          tags: Om.tags,
-          encoders: Om.encoders
+        }(aD),
+        TD = cD && !mD ? void 0 : ED[uD],
+        vD = {
+          encoder: ED[sD],
+          filter: TD,
+          metadata: aD,
+          isSchema: cD,
+          filterBitmask: cD ? dE(aD?.[KD]) : 0,
+          hasAnyFullStateOnly: (aD?.[BD]?.length ?? 0) > 0,
+          hasAnyUnreliable: (aD?.[QD]?.length ?? 0) > 0,
+          hasAnyStream: (aD?.[JD]?.length ?? 0) > 0,
+          hasAnyView: mD,
+          fullStateOnlyBitmask: dE(aD?.[BD]),
+          unreliableBitmask: dE(aD?.[QD]),
+          streamBitmask: dE(aD?.[JD]),
+          names: kD.names,
+          types: kD.types,
+          tags: kD.tags,
+          encoders: kD.encoders
         };
-      return Object.defineProperty(xm, om, {
-        value: gm,
+      return Object.defineProperty(ED, PD, {
+        value: vD,
         enumerable: !1,
         writable: !0,
         configurable: !0
-      }), gm
+      }), vD
     }
 
-    function QQ(mm, xm) {
-      if (void 0 !== mm.parentRef && xm(mm.parentRef, mm._parentIndex)) return !0;
-      for (let Qm = mm.extraParents; void 0 !== Qm; Qm = Qm.next)
-        if (xm(Qm.ref, Qm.index)) return !0;
+    function Ea(DD, ED) {
+      if (void 0 !== DD.parentRef && ED(DD.parentRef, DD._parentIndex)) return !0;
+      for (let aD = DD.extraParents; void 0 !== aD; aD = aD.next)
+        if (ED(aD.ref, aD.index)) return !0;
       return !1
     }
-    const aQ = (mm, xm) => {
-        mm.isFieldUnreliable(xm) ? mm.ensureUnreliableRecorder().record(xm, Xm.ADD) : mm.record(xm, Xm.ADD)
+    const aa = (DD, ED) => {
+        DD.isFieldUnreliable(ED) ? DD.ensureUnreliableRecorder().record(ED, mD.ADD) : DD.record(ED, mD.ADD)
       },
-      XQ = (mm, xm) => mm(xm);
+      ca = (DD, ED) => DD(ED);
 
-    function OQ(mm, xm, Qm) {
-      const am = mm.refTarget;
-      if (void 0 !== am[Dm]) {
-        if (mm.isPatchOnly) return;
-        if (Array.isArray(am.items)) {
-          const mm = am.items;
-          for (let am = 0, Xm = mm.length; am < Xm; am++) void 0 !== mm[am] && Qm(xm, am)
-        } else if (void 0 !== am.journal)
-          for (const [mm, Xm] of am.journal.keyByIndex) am.$items.has(Xm) && Qm(xm, mm);
-        else if (void 0 !== am.$items)
-          for (const mm of am.$items.keys()) Qm(xm, mm)
+    function ma(DD, ED, aD) {
+      const cD = DD.refTarget;
+      if (void 0 !== cD[jD]) {
+        if (DD.isPatchOnly) return;
+        if (Array.isArray(cD.items)) {
+          const DD = cD.items;
+          for (let cD = 0, mD = DD.length; cD < mD; cD++) void 0 !== DD[cD] && aD(ED, cD)
+        } else if (void 0 !== cD.journal)
+          for (const [DD, mD] of cD.journal.keyByIndex) cD.$items.has(mD) && aD(ED, DD);
+        else if (void 0 !== cD.$items)
+          for (const DD of cD.$items.keys()) aD(ED, DD)
       } else {
-        const Xm = mm.metadata;
-        if (!Xm) return;
-        const Om = Xm[Tm] ?? -1,
-          nm = Xm[hm],
-          gm = mm.encDescriptor.names;
-        for (let mm = 0; mm <= Om; mm++) {
-          const Xm = gm[mm];
-          if (void 0 === Xm) continue;
-          if (nm && nm.includes(mm)) continue;
-          const Om = am[Xm];
-          void 0 !== Om && null !== Om && Qm(xm, mm)
+        const mD = DD.metadata;
+        if (!mD) return;
+        const kD = mD[GD] ?? -1,
+          TD = mD[qD],
+          vD = DD.encDescriptor.names;
+        for (let DD = 0; DD <= kD; DD++) {
+          const mD = vD[DD];
+          if (void 0 === mD) continue;
+          if (TD && TD.includes(DD)) continue;
+          const kD = cD[mD];
+          void 0 !== kD && null !== kD && aD(ED, DD)
         }
       }
     }
 
-    function nQ(mm, xm, Qm, am) {
-      ! function(mm, xm, Qm) {
-        if (!xm) return;
-        const am = xm[Vm],
-          Xm = !am._isSchema;
-        let Om;
-        Xm ? (xm = am.parent, Qm = am.parentIndex, Om = xm?.[Vm].metadata) : Om = am.metadata;
-        const nm = (Om?.[fm]?.includes(Qm) ? oQ : 0) | (Om?.[Um]?.includes(Qm) ? SQ : 0),
-          gm = am.flags & dQ | nm,
-          Ym = mm.flags;
-        mm.flags = Ym | gm;
-        gm & ~Ym & SQ && (mm.reset(), mm.unreliableRecorder?.reset());
-        const cm = mm.root?.types;
-        if (!cm?.hasFilters) return;
-        const Km = Om?.[dm]?.includes(Qm) ?? !1,
-          ym = Om?.[Nm]?.includes(Qm) ?? !1,
-          em = am.isFiltered || Km || ym;
-        if (mm.isFiltered = em, ym && !Xm) {
-          mm.isStreamCollection = !0;
-          const xm = Tx(mm.ref);
-          if (void 0 === xm.priority) {
-            const mm = zx.getStreamPriority(Om, Qm);
-            void 0 !== mm && (xm.priority = mm)
+    function ka(DD, ED, aD, cD) {
+      ! function(DD, ED, aD) {
+        if (!ED) return;
+        const cD = ED[FD],
+          mD = !cD._isSchema;
+        let kD;
+        mD ? (ED = cD.parent, aD = cD.parentIndex, kD = ED?.[FD].metadata) : kD = cD.metadata;
+        const TD = (kD?.[rD]?.includes(aD) ? Pa : 0) | (kD?.[BD]?.includes(aD) ? Na : 0),
+          vD = cD.flags & Ka | TD,
+          nD = DD.flags;
+        DD.flags = nD | vD;
+        vD & ~nD & Na && (DD.reset(), DD.unreliableRecorder?.reset());
+        const sD = DD.root?.types;
+        if (!sD?.hasFilters) return;
+        const ID = kD?.[KD]?.includes(aD) ?? !1,
+          uD = kD?.[JD]?.includes(aD) ?? !1,
+          yD = cD.isFiltered || ID || uD;
+        if (DD.isFiltered = yD, uD && !mD) {
+          DD.isStreamCollection = !0;
+          const ED = GE(DD.ref);
+          if (void 0 === ED.priority) {
+            const DD = UE.getStreamPriority(kD, aD);
+            void 0 !== DD && (ED.priority = DD)
           }
-          mm.root?.registerStream(mm.ref)
+          DD.root?.registerStream(DD.ref)
         }
-        if (em) {
-          const xm = YQ(mm);
-          mm.isVisibilitySharedWithParent = am.isFiltered && xm && !ym && (!Km || Xm && Om[Qm].tag !== ba)
+        if (yD) {
+          const ED = va(DD);
+          DD.isVisibilitySharedWithParent = cD.isFiltered && ED && !uD && (!ID || mD && kD[aD].tag !== Cc)
         }
-      }(mm, xm, Qm), mm.isFullStateOnly || (mm.has() && mm.root?.enqueueChangeTree(mm), mm.unreliableRecorder?.has() && mm.root?.enqueueUnreliable(mm), mm.has() || mm.unreliableRecorder?.has() || mm.root?.enqueueChangeTree(mm))
+      }(DD, ED, aD), DD.isFullStateOnly || (DD.has() && DD.root?.enqueueChangeTree(DD), DD.unreliableRecorder?.has() && DD.root?.enqueueUnreliable(DD), DD.has() || DD.unreliableRecorder?.has() || DD.root?.enqueueChangeTree(DD))
     }
 
-    function gQ(mm) {
-      const xm = mm.pendingFilterRefresh;
-      for (let Qm = 0; Qm < xm.length; Qm++) {
-        const mm = xm[Qm];
-        0 !== (mm.flags & rQ) && vQ(mm)
+    function Ta(DD) {
+      const ED = DD.pendingFilterRefresh;
+      for (let aD = 0; aD < ED.length; aD++) {
+        const DD = ED[aD];
+        0 !== (DD.flags & ta) && na(DD)
       }
-      xm.length = 0
+      ED.length = 0
     }
 
-    function YQ(mm) {
-      return mm._isSchema || "string" !== typeof mm.refTarget[Dm]
+    function va(DD) {
+      return DD._isSchema || "string" !== typeof DD.refTarget[jD]
     }
 
-    function vQ(mm) {
-      mm.flags &= ~rQ;
-      const xm = mm.root;
-      if (void 0 === xm || void 0 === mm.parentRef) return;
-      const Qm = YQ(mm);
-      let am = FQ(mm, mm.parentRef, mm._parentIndex, Qm);
-      for (let Om = mm.extraParents; void 0 !== Om && am !== eQ; Om = Om.next) am |= FQ(mm, Om.ref, Om.index, Qm);
-      if (0 === am) return;
-      mm.isVisibilitySharedWithParent = 0 !== (am & yQ);
-      const Xm = 0 === (am & KQ);
-      Xm !== mm.isFiltered && (mm.isFiltered = Xm, Xm || mm.isFullStateOnly || (mm.forEachLiveWithCtx(mm, aQ), mm.has() && xm.enqueueChangeTree(mm), mm.unreliableRecorder?.has() && xm.enqueueUnreliable(mm)), mm.forEachChildWithCtx(mm, bQ))
+    function na(DD) {
+      DD.flags &= ~ta;
+      const ED = DD.root;
+      if (void 0 === ED || void 0 === DD.parentRef) return;
+      const aD = va(DD);
+      let cD = Sa(DD, DD.parentRef, DD._parentIndex, aD);
+      for (let kD = DD.extraParents; void 0 !== kD && cD !== ya; kD = kD.next) cD |= Sa(DD, kD.ref, kD.index, aD);
+      if (0 === cD) return;
+      DD.isVisibilitySharedWithParent = 0 !== (cD & ua);
+      const mD = 0 === (cD & Ia);
+      mD !== DD.isFiltered && (DD.isFiltered = mD, mD || DD.isFullStateOnly || (DD.forEachLiveWithCtx(DD, aa), DD.has() && ED.enqueueChangeTree(DD), DD.unreliableRecorder?.has() && ED.enqueueUnreliable(DD)), DD.forEachChildWithCtx(DD, Ca))
     }
-    const cQ = 1,
-      KQ = 2,
-      yQ = 4,
-      eQ = cQ | KQ | yQ;
+    const sa = 1,
+      Ia = 2,
+      ua = 4,
+      ya = sa | Ia | ua;
 
-    function FQ(mm, xm, Qm, am) {
-      const Xm = xm[Vm];
-      if (Xm.root !== mm.root || ! function(mm, xm, Qm) {
-          const am = xm.refTarget;
-          if (xm.isArray) {
-            const xm = am.items,
-              Xm = xm[Qm];
-            if (void 0 !== Xm && Xm[Vm] === mm) return !0;
-            for (let Qm = 0, am = xm.length; Qm < am; Qm++) {
-              const am = xm[Qm];
-              if (void 0 !== am && am[Vm] === mm) return !0
+    function Sa(DD, ED, aD, cD) {
+      const mD = ED[FD];
+      if (mD.root !== DD.root || ! function(DD, ED, aD) {
+          const cD = ED.refTarget;
+          if (ED.isArray) {
+            const ED = cD.items,
+              mD = ED[aD];
+            if (void 0 !== mD && mD[FD] === DD) return !0;
+            for (let aD = 0, cD = ED.length; aD < cD; aD++) {
+              const cD = ED[aD];
+              if (void 0 !== cD && cD[FD] === DD) return !0
             }
             return !1
           }
-          const Xm = xm.getValue(Qm);
-          return void 0 !== Xm && Xm[Vm] === mm
-        }(mm, Xm, Qm)) return 0;
-      Xm.flags & rQ && vQ(Xm);
-      let Om = cQ;
-      if (Xm._isSchema) {
-        void 0 !== Xm.encDescriptor.tags[Qm] || Xm.isFieldStream(Qm) || (Xm.isFiltered ? am && (Om |= yQ) : Om |= KQ)
-      } else if (Xm.isFiltered) {
-        if (am && !Xm.isStreamCollection) {
-          const mm = Xm.parent?.[Vm];
-          (mm?._isSchema ? mm.encDescriptor.tags[Xm.parentIndex] : void 0) !== ba && (Om |= yQ)
+          const mD = ED.getValue(aD);
+          return void 0 !== mD && mD[FD] === DD
+        }(DD, mD, aD)) return 0;
+      mD.flags & ta && na(mD);
+      let kD = sa;
+      if (mD._isSchema) {
+        void 0 !== mD.encDescriptor.tags[aD] || mD.isFieldStream(aD) || (mD.isFiltered ? cD && (kD |= ua) : kD |= Ia)
+      } else if (mD.isFiltered) {
+        if (cD && !mD.isStreamCollection) {
+          const DD = mD.parent?.[FD];
+          (DD?._isSchema ? DD.encDescriptor.tags[mD.parentIndex] : void 0) !== Cc && (kD |= ua)
         }
-      } else Om |= KQ;
-      return Om
+      } else kD |= Ia;
+      return kD
     }
-    const bQ = (mm, xm, Qm) => {
-      vQ(xm)
+    const Ca = (DD, ED, aD) => {
+      na(ED)
     };
 
-    function VQ(mm, xm, Qm, am) {
-      if (mm.addParent(xm, am), !Qm) return;
-      const Xm = Qm.add(mm);
-      Qm !== mm.root && (mm.root = Qm, nQ(mm, xm, am));
-      const Om = xm?.[Vm];
-      if (void 0 !== Om && void 0 !== Om.subscribedViews && void 0 !== xm[Dm] && function(mm, xm, Qm, am) {
-          const Xm = mm.subscribedViews;
-          if (void 0 === Xm) return;
-          const Om = mm.isStreamCollection,
-            nm = Om ? mm.ref : void 0,
-            gm = Om ? void 0 : Qm[Vm];
-          for (let Ym = 0, cm = Xm.length; Ym < cm; Ym++) {
-            let mm = Xm[Ym];
-            for (; 0 !== mm;) {
-              const Qm = mm & -mm;
-              mm ^= Qm;
-              const cm = 32 * Ym + (31 - Math.clz32(Qm)),
-                Km = am.activeViews.get(cm),
-                ym = Km?.deref();
-              void 0 !== ym ? Om ? fx(nm, cm, xm) : void 0 !== gm && ym.markVisible(gm) : Xm[Ym] &= ~Qm
+    function Fa(DD, ED, aD, cD) {
+      if (DD.addParent(ED, cD), !aD) return;
+      const mD = aD.add(DD);
+      aD !== DD.root && (DD.root = aD, ka(DD, ED, cD));
+      const kD = ED?.[FD];
+      if (void 0 !== kD && void 0 !== kD.subscribedViews && void 0 !== ED[jD] && function(DD, ED, aD, cD) {
+          const mD = DD.subscribedViews;
+          if (void 0 === mD) return;
+          const kD = DD.isStreamCollection,
+            TD = kD ? DD.ref : void 0,
+            vD = kD ? void 0 : aD[FD];
+          for (let nD = 0, sD = mD.length; nD < sD; nD++) {
+            let DD = mD[nD];
+            for (; 0 !== DD;) {
+              const aD = DD & -DD;
+              DD ^= aD;
+              const sD = 32 * nD + (31 - Math.clz32(aD)),
+                ID = cD.activeViews.get(sD),
+                uD = ID?.deref();
+              void 0 !== uD ? kD ? rE(TD, sD, ED) : void 0 !== vD && uD.markVisible(vD) : mD[nD] &= ~aD
             }
           }
-        }(Om, am, mm.ref, Qm), Xm) {
-        let xm = tQ[JQ];
-        void 0 === xm && (xm = {
+        }(kD, cD, DD.ref, aD), mD) {
+        let ED = ba[Wa];
+        void 0 === ED && (ED = {
           parentRef: void 0,
           root: void 0
-        }, tQ[JQ] = xm), xm.parentRef = mm.ref, xm.root = Qm, JQ++, uQ(mm, xm, AQ), JQ--
+        }, ba[Wa] = ED), ED.parentRef = DD.ref, ED.root = aD, Wa++, Va(DD, ED, wa), Wa--
       }
     }
 
-    function DQ(mm, xm, Qm) {
-      mm(xm, Qm)
+    function ja(DD, ED, aD) {
+      DD(ED, aD)
     }
 
-    function uQ(mm, xm, Qm) {
-      const am = mm.refTarget;
-      if (am[Dm]) {
-        if ("string" !== typeof am[Dm]) {
-          const mm = am.items;
-          if (void 0 !== mm)
-            for (let am = 0, Xm = mm.length; am < Xm; am++) {
-              const Xm = mm[am];
-              Xm && Qm(xm, Xm[Vm], am)
+    function Va(DD, ED, aD) {
+      const cD = DD.refTarget;
+      if (cD[jD]) {
+        if ("string" !== typeof cD[jD]) {
+          const DD = cD.items;
+          if (void 0 !== DD)
+            for (let cD = 0, mD = DD.length; cD < mD; cD++) {
+              const mD = DD[cD];
+              mD && aD(ED, mD[FD], cD)
             } else {
-              const mm = am.$items,
-                Xm = am._collectionIndexes;
-              for (const am of mm.keys()) {
-                const Om = mm.get(am);
-                Om && Qm(xm, Om[Vm], Xm?.[am] ?? am)
+              const DD = cD.$items,
+                mD = cD._collectionIndexes;
+              for (const cD of DD.keys()) {
+                const kD = DD.get(cD);
+                kD && aD(ED, kD[FD], mD?.[cD] ?? cD)
               }
             }
         }
       } else {
-        const Xm = mm.metadata,
-          Om = Xm?.[rm];
-        if (!Om) return;
-        const nm = mm.encDescriptor.names;
-        for (let mm = 0, gm = Om.length; mm < gm; mm++) {
-          const Xm = Om[mm],
-            gm = am[nm[Xm]];
-          gm && Qm(xm, gm[Vm], Xm)
+        const mD = DD.metadata,
+          kD = mD?.[tD];
+        if (!kD) return;
+        const TD = DD.encDescriptor.names;
+        for (let DD = 0, vD = kD.length; DD < vD; DD++) {
+          const mD = kD[DD],
+            vD = cD[TD[mD]];
+          vD && aD(ED, vD[FD], mD)
         }
       }
     }
 
-    function PQ(mm, xm, Qm) {
-      xm.root !== mm ? xm.setRoot(mm) : mm.add(xm)
+    function ea(DD, ED, aD) {
+      ED.root !== DD ? ED.setRoot(DD) : DD.add(ED)
     }
-    const tQ = [];
-    let JQ = 0;
+    const ba = [];
+    let Wa = 0;
 
-    function AQ(mm, xm, Qm) {
-      if (xm.root === mm.root) return mm.root.add(xm), void mm.root.moveNextToParent(xm);
-      xm.setParent(mm.parentRef, mm.root, Qm)
+    function wa(DD, ED, aD) {
+      if (ED.root === DD.root) return DD.root.add(ED), void DD.root.moveNextToParent(ED);
+      ED.setParent(DD.parentRef, DD.root, aD)
     }
 
-    function ZQ(mm, xm, Qm) {
-      const am = (3 & Qm) << 3;
-      return Qm < 4 ? mm >>> am & 255 : xm >>> am & 255
+    function Ma(DD, ED, aD) {
+      const cD = (3 & aD) << 3;
+      return aD < 4 ? DD >>> cD & 255 : ED >>> cD & 255
     }
-    const kQ = (mm, xm, Qm) => mm(xm, Qm);
-    const oQ = 16,
-      SQ = 32,
-      TQ = 128,
-      rQ = 256,
-      dQ = oQ | SQ;
-    class sQ {
+    const Aa = (DD, ED, aD) => DD(ED, aD);
+    const Pa = 16,
+      Na = 32,
+      Ga = 128,
+      ta = 256,
+      Ka = Pa | Na;
+    class Ha {
       ref;
       refTarget;
       get isArray() {
@@ -3302,183 +3302,183 @@ export const modules = {
       get isFiltered() {
         return 0 !== (1 & this.flags)
       }
-      set isFiltered(mm) {
-        this.flags = mm ? 1 | this.flags : -2 & this.flags
+      set isFiltered(DD) {
+        this.flags = DD ? 1 | this.flags : -2 & this.flags
       }
       get isVisibilitySharedWithParent() {
         return 0 !== (2 & this.flags)
       }
-      set isVisibilitySharedWithParent(mm) {
-        this.flags = mm ? 2 | this.flags : -3 & this.flags
+      set isVisibilitySharedWithParent(DD) {
+        this.flags = DD ? 2 | this.flags : -3 & this.flags
       }
       get isNew() {
         return 0 !== (4 & this.flags)
       }
-      set isNew(mm) {
-        this.flags = mm ? 4 | this.flags : -5 & this.flags
+      set isNew(DD) {
+        this.flags = DD ? 4 | this.flags : -5 & this.flags
       }
       get isUnreliable() {
         return 0 !== (8 & this.flags)
       }
-      set isUnreliable(mm) {
-        this.flags = mm ? 8 | this.flags : -9 & this.flags
+      set isUnreliable(DD) {
+        this.flags = DD ? 8 | this.flags : -9 & this.flags
       }
       get isPatchOnly() {
-        return 0 !== (this.flags & oQ)
+        return 0 !== (this.flags & Pa)
       }
-      set isPatchOnly(mm) {
-        this.flags = mm ? this.flags | oQ : this.flags & ~oQ
+      set isPatchOnly(DD) {
+        this.flags = DD ? this.flags | Pa : this.flags & ~Pa
       }
       get isFullStateOnly() {
-        return 0 !== (this.flags & SQ)
+        return 0 !== (this.flags & Na)
       }
-      set isFullStateOnly(mm) {
-        this.flags = mm ? this.flags | SQ : this.flags & ~SQ
+      set isFullStateOnly(DD) {
+        this.flags = DD ? this.flags | Na : this.flags & ~Na
       }
       get isStreamCollection() {
         return 0 !== (64 & this.flags)
       }
-      set isStreamCollection(mm) {
-        this.flags = mm ? 64 | this.flags : -65 & this.flags
+      set isStreamCollection(DD) {
+        this.flags = DD ? 64 | this.flags : -65 & this.flags
       }
       get needsRestage() {
-        return 0 !== (this.flags & TQ)
+        return 0 !== (this.flags & Ga)
       }
-      set needsRestage(mm) {
-        this.flags = mm ? this.flags | TQ : -129 & this.flags
+      set needsRestage(DD) {
+        this.flags = DD ? this.flags | Ga : -129 & this.flags
       }
       get hasFilteredFields() {
         return this.isFiltered || this.encDescriptor.hasAnyView
       }
       ensureUnreliableRecorder() {
-        return void 0 === this.unreliableRecorder && (this.unreliableRecorder = this._isSchema ? new Cx(this.metadata?.[Tm] ?? 0) : new Rx), this.unreliableRecorder
+        return void 0 === this.unreliableRecorder && (this.unreliableRecorder = this._isSchema ? new gE(this.metadata?.[GD] ?? 0) : new ZE), this.unreliableRecorder
       }
-      isFieldUnreliable(mm) {
-        const xm = this.encDescriptor;
-        return !!xm.hasAnyUnreliable && (mm < 32 ? 0 !== (xm.unreliableBitmask & 1 << mm) : zx.hasUnreliableAtIndex(this.metadata, mm))
+      isFieldUnreliable(DD) {
+        const ED = this.encDescriptor;
+        return !!ED.hasAnyUnreliable && (DD < 32 ? 0 !== (ED.unreliableBitmask & 1 << DD) : UE.hasUnreliableAtIndex(this.metadata, DD))
       }
-      isFieldFullStateOnly(mm) {
+      isFieldFullStateOnly(DD) {
         if (this.isFullStateOnly) return !0;
-        const xm = this.encDescriptor;
-        return !!xm.hasAnyFullStateOnly && (mm < 32 ? 0 !== (xm.fullStateOnlyBitmask & 1 << mm) : zx.hasFullStateOnlyAtIndex(this.metadata, mm))
+        const ED = this.encDescriptor;
+        return !!ED.hasAnyFullStateOnly && (DD < 32 ? 0 !== (ED.fullStateOnlyBitmask & 1 << DD) : UE.hasFullStateOnlyAtIndex(this.metadata, DD))
       }
-      isFieldStream(mm) {
-        const xm = this.encDescriptor;
-        return !!xm.hasAnyStream && (mm < 32 ? 0 !== (xm.streamBitmask & 1 << mm) : zx.hasStreamAtIndex(this.metadata, mm))
+      isFieldStream(DD) {
+        const ED = this.encDescriptor;
+        return !!ED.hasAnyStream && (DD < 32 ? 0 !== (ED.streamBitmask & 1 << DD) : UE.hasStreamAtIndex(this.metadata, DD))
       }
-      constructor(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : mm;
-        this.ref = mm, this.refTarget = xm;
-        const Qm = xQ(mm);
-        this.encDescriptor = Qm, this.metadata = Qm.metadata;
-        const am = Qm.isSchema;
-        if (this._isSchema = am, this.ops = void 0, this.collDirty = void 0, this.collPureOps = void 0, am) {
-          const mm = this.metadata?.[Tm] ?? 0;
-          mm > 7 && (this.ops = new Uint8Array(mm + 1))
+      constructor(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : DD;
+        this.ref = DD, this.refTarget = ED;
+        const aD = Da(DD);
+        this.encDescriptor = aD, this.metadata = aD.metadata;
+        const cD = aD.isSchema;
+        if (this._isSchema = cD, this.ops = void 0, this.collDirty = void 0, this.collPureOps = void 0, cD) {
+          const DD = this.metadata?.[GD] ?? 0;
+          DD > 7 && (this.ops = new Uint8Array(DD + 1))
         } else this.collDirty = new Map
       }
-      _opAt(mm) {
-        const xm = this.ops;
-        if (void 0 !== xm) return xm[mm];
-        const Qm = (3 & mm) << 3;
-        return mm < 4 ? this.opsLow >>> Qm & 255 : this.opsHigh >>> Qm & 255
+      _opAt(DD) {
+        const ED = this.ops;
+        if (void 0 !== ED) return ED[DD];
+        const aD = (3 & DD) << 3;
+        return DD < 4 ? this.opsLow >>> aD & 255 : this.opsHigh >>> aD & 255
       }
-      _opPut(mm, xm) {
-        const Qm = this.ops;
-        if (void 0 !== Qm) return void(Qm[mm] = xm);
-        const am = (3 & mm) << 3,
-          Xm = ~(255 << am);
-        mm < 4 ? this.opsLow = this.opsLow & Xm | xm << am : this.opsHigh = this.opsHigh & Xm | xm << am
+      _opPut(DD, ED) {
+        const aD = this.ops;
+        if (void 0 !== aD) return void(aD[DD] = ED);
+        const cD = (3 & DD) << 3,
+          mD = ~(255 << cD);
+        DD < 4 ? this.opsLow = this.opsLow & mD | ED << cD : this.opsHigh = this.opsHigh & mD | ED << cD
       }
-      _markDirty(mm) {
-        mm < 32 ? this.dirtyLow |= 1 << mm : this.dirtyHigh |= 1 << mm - 32
+      _markDirty(DD) {
+        DD < 32 ? this.dirtyLow |= 1 << DD : this.dirtyHigh |= 1 << DD - 32
       }
-      record(mm, xm) {
+      record(DD, ED) {
         if (this._isSchema) {
-          const Qm = this._opAt(mm);
-          0 === Qm ? this._opPut(mm, xm) : (Qm === Xm.DELETE || Qm === Xm.ADD && xm === Xm.DELETE_AND_ADD) && this._opPut(mm, Xm.DELETE_AND_ADD), this._markDirty(mm)
+          const aD = this._opAt(DD);
+          0 === aD ? this._opPut(DD, ED) : (aD === mD.DELETE || aD === mD.ADD && ED === mD.DELETE_AND_ADD) && this._opPut(DD, mD.DELETE_AND_ADD), this._markDirty(DD)
         } else {
-          const Qm = this.collDirty,
-            am = Qm.get(mm);
-          let Om;
-          Om = void 0 === am ? xm : am === Xm.DELETE || am === Xm.ADD && xm === Xm.DELETE_AND_ADD ? Xm.DELETE_AND_ADD : am, Qm.set(mm, Om)
+          const aD = this.collDirty,
+            cD = aD.get(DD);
+          let kD;
+          kD = void 0 === cD ? ED : cD === mD.DELETE || cD === mD.ADD && ED === mD.DELETE_AND_ADD ? mD.DELETE_AND_ADD : cD, aD.set(DD, kD)
         }
       }
-      recordDelete(mm, xm) {
-        this._isSchema ? (this._opPut(mm, xm), this._markDirty(mm)) : this.collDirty.set(mm, xm)
+      recordDelete(DD, ED) {
+        this._isSchema ? (this._opPut(DD, ED), this._markDirty(DD)) : this.collDirty.set(DD, ED)
       }
-      recordRaw(mm, xm) {
-        this._isSchema ? (this._opPut(mm, xm), this._markDirty(mm)) : this.collDirty.set(mm, xm)
+      recordRaw(DD, ED) {
+        this._isSchema ? (this._opPut(DD, ED), this._markDirty(DD)) : this.collDirty.set(DD, ED)
       }
-      recordPure(mm) {
+      recordPure(DD) {
         if (this._isSchema) throw new Error("ChangeTree (Schema): pure operations are not supported");
-        (this.collPureOps ??= []).push([this.collDirty.size, mm])
+        (this.collPureOps ??= []).push([this.collDirty.size, DD])
       }
-      operationAt(mm) {
+      operationAt(DD) {
         if (this._isSchema) {
-          const xm = this._opAt(mm);
-          return 0 === xm ? void 0 : xm
+          const ED = this._opAt(DD);
+          return 0 === ED ? void 0 : ED
         }
-        return this.collDirty.get(mm)
+        return this.collDirty.get(DD)
       }
-      setOperationAt(mm, xm) {
-        if (this._isSchema) this._opPut(mm, xm);
+      setOperationAt(DD, ED) {
+        if (this._isSchema) this._opPut(DD, ED);
         else {
-          const Qm = this.collDirty;
-          Qm.has(mm) && Qm.set(mm, xm)
+          const aD = this.collDirty;
+          aD.has(DD) && aD.set(DD, ED)
         }
       }
-      forEach(mm) {
-        this.forEachWithCtx(mm, kQ)
+      forEach(DD) {
+        this.forEachWithCtx(DD, Aa)
       }
-      forEachWithCtx(mm, xm) {
+      forEachWithCtx(DD, ED) {
         if (this._isSchema) {
-          let Qm = this.dirtyLow,
-            am = this.dirtyHigh;
-          const Xm = this.ops;
-          if (void 0 !== Xm) {
-            for (; 0 !== Qm;) {
-              const am = Qm & -Qm,
-                Om = 31 - Math.clz32(am);
-              Qm ^= am, xm(mm, Om, Xm[Om])
+          let aD = this.dirtyLow,
+            cD = this.dirtyHigh;
+          const mD = this.ops;
+          if (void 0 !== mD) {
+            for (; 0 !== aD;) {
+              const cD = aD & -aD,
+                kD = 31 - Math.clz32(cD);
+              aD ^= cD, ED(DD, kD, mD[kD])
             }
-            for (; 0 !== am;) {
-              const Qm = am & -am,
-                Om = 31 - Math.clz32(Qm) + 32;
-              am ^= Qm, xm(mm, Om, Xm[Om])
+            for (; 0 !== cD;) {
+              const aD = cD & -cD,
+                kD = 31 - Math.clz32(aD) + 32;
+              cD ^= aD, ED(DD, kD, mD[kD])
             }
           } else {
-            const am = this.opsLow,
-              Xm = this.opsHigh;
-            for (; 0 !== Qm;) {
-              const Om = Qm & -Qm,
-                nm = 31 - Math.clz32(Om);
-              Qm ^= Om, xm(mm, nm, ZQ(am, Xm, nm))
+            const cD = this.opsLow,
+              mD = this.opsHigh;
+            for (; 0 !== aD;) {
+              const kD = aD & -aD,
+                TD = 31 - Math.clz32(kD);
+              aD ^= kD, ED(DD, TD, Ma(cD, mD, TD))
             }
           }
           return
         }
-        const Qm = this.collDirty,
-          am = this.collPureOps;
-        if (void 0 !== am && am.length > 0) {
-          let Xm = 0,
-            Om = 0;
-          for (const [nm, gm] of Qm) {
-            for (; Xm < am.length && am[Xm][0] <= Om;) {
-              const Qm = am[Xm++][1];
-              xm(mm, -Qm, Qm)
+        const aD = this.collDirty,
+          cD = this.collPureOps;
+        if (void 0 !== cD && cD.length > 0) {
+          let mD = 0,
+            kD = 0;
+          for (const [TD, vD] of aD) {
+            for (; mD < cD.length && cD[mD][0] <= kD;) {
+              const aD = cD[mD++][1];
+              ED(DD, -aD, aD)
             }
-            xm(mm, nm, gm), Om++
+            ED(DD, TD, vD), kD++
           }
-          for (; Xm < am.length;) {
-            const Qm = am[Xm++][1];
-            xm(mm, -Qm, Qm)
+          for (; mD < cD.length;) {
+            const aD = cD[mD++][1];
+            ED(DD, -aD, aD)
           }
         } else
-          for (const [Xm, Om] of Qm) xm(mm, Xm, Om)
+          for (const [mD, kD] of aD) ED(DD, mD, kD)
       }
       size() {
-        return this._isSchema ? Hx(this.dirtyLow) + Hx(this.dirtyHigh) : this.collDirty.size + (this.collPureOps?.length ?? 0)
+        return this._isSchema ? OE(this.dirtyLow) + OE(this.dirtyHigh) : this.collDirty.size + (this.collPureOps?.length ?? 0)
       }
       has() {
         return this._isSchema ? 0 !== (this.dirtyLow | this.dirtyHigh) : this.collDirty.size > 0 || void 0 !== this.collPureOps && this.collPureOps.length > 0
@@ -3491,81 +3491,81 @@ export const modules = {
         if (void 0 !== this.root) throw new Error(`@colyseus/schema: cannot recycle an attached ChangeTree (${this.ref?.constructor?.name}). Remove the instance from its parent collection before releasing it to a pool.`);
         this.reset(), this.unreliableRecorder?.reset(), this.flags = 132, this._fullSyncGen = 0, this.parentRef = void 0, this._parentIndex = void 0, this.extraParents = void 0, this.changesNode = void 0, this.unreliableChangesNode = void 0, this.paused = !1, this.visibleViews = void 0, this.tagViews = void 0, this.subscribedViews = void 0
       }
-      insertAt(mm, xm) {
+      insertAt(DD, ED) {
         if (this._isSchema) throw new Error("ChangeTree (Schema): insertAt is not supported");
-        const Qm = this.collDirty,
-          am = new Map,
-          Om = !this.paused && !this.isFullStateOnly;
-        if (mm > 0)
-          for (const [Xm, nm] of Qm) Xm < mm && am.set(Xm, nm);
-        if (Om)
-          for (let nm = 0; nm < xm; nm++) am.set(mm + nm, Xm.ADD);
-        for (const [Xm, nm] of Qm) Xm >= mm && am.set(Xm + xm, nm);
-        this.collDirty = am, Om && this.root?.enqueueChangeTree(this)
+        const aD = this.collDirty,
+          cD = new Map,
+          kD = !this.paused && !this.isFullStateOnly;
+        if (DD > 0)
+          for (const [mD, TD] of aD) mD < DD && cD.set(mD, TD);
+        if (kD)
+          for (let TD = 0; TD < ED; TD++) cD.set(DD + TD, mD.ADD);
+        for (const [mD, TD] of aD) mD >= DD && cD.set(mD + ED, TD);
+        this.collDirty = cD, kD && this.root?.enqueueChangeTree(this)
       }
-      removeAt(mm, xm) {
+      removeAt(DD, ED) {
         if (this._isSchema) throw new Error("ChangeTree (Schema): removeAt is not supported");
-        const Qm = this.collDirty,
-          am = mm + xm;
-        let Xm = !1;
-        for (const nm of Qm.keys())
-          if (nm >= am) {
-            Xm = !0;
+        const aD = this.collDirty,
+          cD = DD + ED;
+        let mD = !1;
+        for (const TD of aD.keys())
+          if (TD >= cD) {
+            mD = !0;
             break
-          } if (!Xm) {
-          for (let xm = mm; xm < am; xm++) Qm.delete(xm);
+          } if (!mD) {
+          for (let ED = DD; ED < cD; ED++) aD.delete(ED);
           return
         }
-        const Om = new Map;
-        for (const [nm, gm] of Qm) nm < mm ? Om.set(nm, gm) : nm >= am && Om.set(nm - xm, gm);
-        this.collDirty = Om
+        const kD = new Map;
+        for (const [TD, vD] of aD) TD < DD ? kD.set(TD, vD) : TD >= cD && kD.set(TD - ED, vD);
+        this.collDirty = kD
       }
-      unshift(mm) {
-        this.insertAt(0, mm)
+      unshift(DD) {
+        this.insertAt(0, DD)
       }
-      setRoot(mm) {
-        ! function(mm, xm) {
-          mm.root = xm;
-          const Qm = xm.add(mm);
-          nQ(mm, mm.parent, mm.parentIndex), Qm && uQ(mm, xm, PQ)
-        }(this, mm)
+      setRoot(DD) {
+        ! function(DD, ED) {
+          DD.root = ED;
+          const aD = ED.add(DD);
+          ka(DD, DD.parent, DD.parentIndex), aD && Va(DD, ED, ea)
+        }(this, DD)
       }
-      setParent(mm, xm, Qm) {
-        VQ(this, mm, xm, Qm)
+      setParent(DD, ED, aD) {
+        Fa(this, DD, ED, aD)
       }
-      forEachChild(mm) {
-        uQ(this, mm, DQ)
+      forEachChild(DD) {
+        Va(this, DD, ja)
       }
-      forEachChildWithCtx(mm, xm) {
-        uQ(this, mm, xm)
+      forEachChildWithCtx(DD, ED) {
+        Va(this, DD, ED)
       }
-      forEachLive(mm) {
-        OQ(this, mm, XQ)
+      forEachLive(DD) {
+        ma(this, DD, ca)
       }
-      forEachLiveWithCtx(mm, xm) {
-        OQ(this, mm, xm)
+      forEachLiveWithCtx(DD, ED) {
+        ma(this, DD, ED)
       }
-      operation(mm) {
-        this.paused || this.isFullStateOnly || (this.recordPure(mm), this.root?.enqueueChangeTree(this))
+      operation(DD) {
+        this.paused || this.isFullStateOnly || (this.recordPure(DD), this.root?.enqueueChangeTree(this))
       }
-      _routeAndRecord(mm, xm, Qm) {
-        if (!this.paused && !this.isFieldFullStateOnly(mm)) {
-          if (this.isFieldUnreliable(mm) && !this.isNew) {
-            const am = this.ensureUnreliableRecorder();
-            return Qm ? am.recordRaw(mm, xm) : am.record(mm, xm), void this.root?.enqueueUnreliable(this)
+      _routeAndRecord(DD, ED, aD) {
+        if (!this.paused && !this.isFieldFullStateOnly(DD)) {
+          if (this.isFieldUnreliable(DD) && !this.isNew) {
+            const cD = this.ensureUnreliableRecorder();
+            return aD ? cD.recordRaw(DD, ED) : cD.record(DD, ED), void this.root?.enqueueUnreliable(this)
           }
-          Qm ? this.recordRaw(mm, xm) : this.record(mm, xm), this.root?.enqueueChangeTree(this)
+          aD ? this.recordRaw(DD, ED) : this.record(DD, ED), this.root?.enqueueChangeTree(this)
         }
       }
-      change(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Xm.ADD;
-        this._routeAndRecord(mm, xm, !1)
+      change(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : mD.ADD;
+        this._routeAndRecord(DD, ED, !1)
       }
-      indexedOperation(mm, xm) {
-        this._routeAndRecord(mm, xm, !0)
+      indexedOperation(DD, ED) {
+        this._routeAndRecord(DD, ED, !0)
       }
-      getChange(mm) {
-        return this.operationAt(mm)
+      getChange(DD) {
+        return this.operationAt(DD)
       }
       pause() {
         this.paused = !0
@@ -3573,60 +3573,60 @@ export const modules = {
       resume() {
         this.paused = !1
       }
-      untracked(mm) {
-        const xm = this.paused;
+      untracked(DD) {
+        const ED = this.paused;
         this.paused = !0;
         try {
-          return mm()
+          return DD()
         } finally {
-          this.paused = xm
+          this.paused = ED
         }
       }
-      markDirty(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Xm.ADD;
-        const Qm = this.paused;
+      markDirty(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : mD.ADD;
+        const aD = this.paused;
         this.paused = !1;
         try {
-          this.change(mm, xm)
+          this.change(DD, ED)
         } finally {
-          this.paused = Qm
+          this.paused = aD
         }
       }
-      getValue(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return this.refTarget[em](mm, xm)
+      getValue(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return this.refTarget[yD](DD, ED)
       }
-      delete(mm, xm) {
-        if (void 0 === mm) {
+      delete(DD, ED) {
+        if (void 0 === DD) {
           try {
-            throw new Error(`@colyseus/schema ${this.ref.constructor.name}: trying to delete non-existing index '${mm}'`)
-          } catch (nX) {
-            console.warn(nX)
+            throw new Error(`@colyseus/schema ${this.ref.constructor.name}: trying to delete non-existing index '${DD}'`)
+          } catch (km) {
+            console.warn(km)
           }
           return
         }
-        if (this.paused || this.isFieldFullStateOnly(mm)) return this.getValue(mm);
-        const Qm = this.isFieldUnreliable(mm) && !this.isNew;
-        Qm ? this.ensureUnreliableRecorder().recordDelete(mm, xm ?? Xm.DELETE) : this.recordDelete(mm, xm ?? Xm.DELETE);
-        const am = this.getValue(mm);
-        return am && am[Vm] && this.root?.remove(am[Vm]), Qm ? this.root?.enqueueUnreliable(this) : this.root?.enqueueChangeTree(this), am
+        if (this.paused || this.isFieldFullStateOnly(DD)) return this.getValue(DD);
+        const aD = this.isFieldUnreliable(DD) && !this.isNew;
+        aD ? this.ensureUnreliableRecorder().recordDelete(DD, ED ?? mD.DELETE) : this.recordDelete(DD, ED ?? mD.DELETE);
+        const cD = this.getValue(DD);
+        return cD && cD[FD] && this.root?.remove(cD[FD]), aD ? this.root?.enqueueUnreliable(this) : this.root?.enqueueChangeTree(this), cD
       }
       endEncode() {
-        this.reset(), this.changesNode = void 0, this._isSchema || this.refTarget[Pm]?.(), this.isNew = !1
+        this.reset(), this.changesNode = void 0, this._isSchema || this.refTarget[eD]?.(), this.isNew = !1
       }
       endEncodeUnreliable() {
-        this.unreliableRecorder?.reset(), this.unreliableChangesNode = void 0, this._isSchema || this.refTarget[Pm]?.()
+        this.unreliableRecorder?.reset(), this.unreliableChangesNode = void 0, this._isSchema || this.refTarget[eD]?.()
       }
       discard() {
-        this._isSchema || this.refTarget[Pm]?.(), this.reset(), this.unreliableRecorder?.reset()
+        this._isSchema || this.refTarget[eD]?.(), this.reset(), this.unreliableRecorder?.reset()
       }
       discardAll() {
-        const mm = mm => {
-          if (mm < 0) return;
-          const xm = this.getValue(mm);
-          xm && xm[Vm] && xm[Vm].discardAll()
+        const DD = DD => {
+          if (DD < 0) return;
+          const ED = this.getValue(DD);
+          ED && ED[FD] && ED[FD].discardAll()
         };
-        this.forEach(mm), this.unreliableRecorder?.forEach(mm), this.discard()
+        this.forEach(DD), this.unreliableRecorder?.forEach(DD), this.discard()
       }
       get changed() {
         return this.has() || (this.unreliableRecorder?.has() ?? !1)
@@ -3637,89 +3637,89 @@ export const modules = {
       get parentIndex() {
         return this._parentIndex
       }
-      addParent(mm, xm) {
-        ! function(mm, xm, Qm) {
-          if (mm.parentRef) {
-            if (mm.parentRef[Vm] === xm[Vm]) return void(mm._parentIndex = Qm);
-            if (QQ(mm, ((mm, Qm) => mm[Vm] === xm[Vm]))) return void(mm._parentIndex = Qm)
+      addParent(DD, ED) {
+        ! function(DD, ED, aD) {
+          if (DD.parentRef) {
+            if (DD.parentRef[FD] === ED[FD]) return void(DD._parentIndex = aD);
+            if (Ea(DD, ((DD, aD) => DD[FD] === ED[FD]))) return void(DD._parentIndex = aD)
           }
-          void 0 === mm.parentRef ? (mm.parentRef = xm, mm._parentIndex = Qm) : (mm.extraParents = {
-            ref: mm.parentRef,
-            index: mm._parentIndex,
-            next: mm.extraParents
-          }, mm.parentRef = xm, mm._parentIndex = Qm)
-        }(this, mm, xm)
+          void 0 === DD.parentRef ? (DD.parentRef = ED, DD._parentIndex = aD) : (DD.extraParents = {
+            ref: DD.parentRef,
+            index: DD._parentIndex,
+            next: DD.extraParents
+          }, DD.parentRef = ED, DD._parentIndex = aD)
+        }(this, DD, ED)
       }
-      setParentIndex(mm, xm) {
-        ! function(mm, xm, Qm) {
-          if (void 0 !== mm.extraParents)
-            if (mm.parentRef[Vm] !== xm[Vm]) {
-              for (let am = mm.extraParents; void 0 !== am; am = am.next)
-                if (am.ref[Vm] === xm[Vm]) return void(am.index = Qm)
-            } else mm._parentIndex = Qm;
-          else mm._parentIndex = Qm
-        }(this, mm, xm)
+      setParentIndex(DD, ED) {
+        ! function(DD, ED, aD) {
+          if (void 0 !== DD.extraParents)
+            if (DD.parentRef[FD] !== ED[FD]) {
+              for (let cD = DD.extraParents; void 0 !== cD; cD = cD.next)
+                if (cD.ref[FD] === ED[FD]) return void(cD.index = aD)
+            } else DD._parentIndex = aD;
+          else DD._parentIndex = aD
+        }(this, DD, ED)
       }
       removeParent() {
-        return function(mm, xm) {
-          if (mm.parentRef && mm.parentRef[Vm] === xm[Vm]) return mm.extraParents ? (mm.parentRef = mm.extraParents.ref, mm._parentIndex = mm.extraParents.index, mm.extraParents = mm.extraParents.next) : (mm.parentRef = void 0, mm._parentIndex = void 0), !0;
-          let Qm = mm.extraParents,
-            am = null;
-          for (; Qm;) {
-            if (Qm.ref[Vm] === xm[Vm]) return am ? am.next = Qm.next : mm.extraParents = Qm.next, !0;
-            am = Qm, Qm = Qm.next
+        return function(DD, ED) {
+          if (DD.parentRef && DD.parentRef[FD] === ED[FD]) return DD.extraParents ? (DD.parentRef = DD.extraParents.ref, DD._parentIndex = DD.extraParents.index, DD.extraParents = DD.extraParents.next) : (DD.parentRef = void 0, DD._parentIndex = void 0), !0;
+          let aD = DD.extraParents,
+            cD = null;
+          for (; aD;) {
+            if (aD.ref[FD] === ED[FD]) return cD ? cD.next = aD.next : DD.extraParents = aD.next, !0;
+            cD = aD, aD = aD.next
           }
-          return void 0 === mm.parentRef
+          return void 0 === DD.parentRef
         }(this, arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.parent)
       }
-      findParent(mm) {
-        return function(mm, xm) {
-          if (void 0 !== mm.parentRef && xm(mm.parentRef, mm._parentIndex)) return {
-            ref: mm.parentRef,
-            index: mm._parentIndex
+      findParent(DD) {
+        return function(DD, ED) {
+          if (void 0 !== DD.parentRef && ED(DD.parentRef, DD._parentIndex)) return {
+            ref: DD.parentRef,
+            index: DD._parentIndex
           };
-          for (let Qm = mm.extraParents; void 0 !== Qm; Qm = Qm.next)
-            if (xm(Qm.ref, Qm.index)) return {
-              ref: Qm.ref,
-              index: Qm.index
+          for (let aD = DD.extraParents; void 0 !== aD; aD = aD.next)
+            if (ED(aD.ref, aD.index)) return {
+              ref: aD.ref,
+              index: aD.index
             }
-        }(this, mm)
+        }(this, DD)
       }
-      hasParent(mm) {
-        return QQ(this, mm)
+      hasParent(DD) {
+        return Ea(this, DD)
       }
-      indexInParent(mm) {
-        return function(mm, xm) {
-          if (mm.parentRef && mm.parentRef[Vm] === xm[Vm]) return mm._parentIndex;
-          for (let Qm = mm.extraParents; void 0 !== Qm; Qm = Qm.next)
-            if (Qm.ref[Vm] === xm[Vm]) return Qm.index
-        }(this, mm)
+      indexInParent(DD) {
+        return function(DD, ED) {
+          if (DD.parentRef && DD.parentRef[FD] === ED[FD]) return DD._parentIndex;
+          for (let aD = DD.extraParents; void 0 !== aD; aD = aD.next)
+            if (aD.ref[FD] === ED[FD]) return aD.index
+        }(this, DD)
       }
       getAllParents() {
-        return function(mm) {
-          const xm = [];
-          mm.parentRef && xm.push({
-            ref: mm.parentRef,
-            index: mm._parentIndex
+        return function(DD) {
+          const ED = [];
+          DD.parentRef && ED.push({
+            ref: DD.parentRef,
+            index: DD._parentIndex
           });
-          let Qm = mm.extraParents;
-          for (; Qm;) xm.push({
-            ref: Qm.ref,
-            index: Qm.index
-          }), Qm = Qm.next;
-          return xm
+          let aD = DD.extraParents;
+          for (; aD;) ED.push({
+            ref: aD.ref,
+            index: aD.index
+          }), aD = aD.next;
+          return ED
         }(this)
       }
     }
-    class GQ {
+    class Qa {
       ref;
       root = void 0;
       parentRef = void 0;
       paused = !1;
       isNew = !1;
       flags = 0;
-      constructor(mm) {
-        this.ref = mm
+      constructor(DD) {
+        this.ref = DD
       }
       change() {}
       delete() {}
@@ -3738,606 +3738,606 @@ export const modules = {
       discardAll() {}
       pause() {}
       resume() {}
-      untracked(mm) {
-        return mm()
+      untracked(DD) {
+        return DD()
       }
       markDirty() {}
-      forEachChild(mm) {
-        const xm = this.ref;
-        if (xm[Dm]) {
-          if ("string" !== typeof xm[Dm])
-            for (const [Qm, am] of xm.entries()) am && mm(am[Vm], xm._collectionIndexes?.[Qm] ?? Qm);
+      forEachChild(DD) {
+        const ED = this.ref;
+        if (ED[jD]) {
+          if ("string" !== typeof ED[jD])
+            for (const [aD, cD] of ED.entries()) cD && DD(cD[FD], ED._collectionIndexes?.[aD] ?? aD);
           return
         }
-        const Qm = xm.constructor,
-          am = Qm?.[Symbol.metadata];
-        if (!am) return;
-        const Xm = am[rm] ?? [];
-        for (let Om = 0; Om < Xm.length; Om++) {
-          const Qm = Xm[Om],
-            nm = xm[am[Qm].name];
-          nm && mm(nm[Vm], Qm)
+        const aD = ED.constructor,
+          cD = aD?.[Symbol.metadata];
+        if (!cD) return;
+        const mD = cD[tD] ?? [];
+        for (let kD = 0; kD < mD.length; kD++) {
+          const aD = mD[kD],
+            TD = ED[cD[aD].name];
+          TD && DD(TD[FD], aD)
         }
       }
-      forEachChildWithCtx(mm, xm) {
-        this.forEachChild(((Qm, am) => xm(mm, Qm, am)))
+      forEachChildWithCtx(DD, ED) {
+        this.forEachChild(((aD, cD) => ED(DD, aD, cD)))
       }
       forEachLive() {}
       forEachLiveWithCtx() {}
       forEach() {}
     }
 
-    function fQ(mm) {
-      let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : mm;
-      var Qm;
-      Object.defineProperty(mm, Vm, {
-        value: (Qm = xm, new GQ(Qm)),
+    function ra(DD) {
+      let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : DD;
+      var aD;
+      Object.defineProperty(DD, FD, {
+        value: (aD = ED, new Qa(aD)),
         enumerable: !1,
         writable: !0
       })
     }
 
-    function hQ(mm, xm, Qm, am, Om, nm, Ym) {
-      void 0 !== Ym ? Ym(xm, am, nm) : "string" === typeof Qm ? Qx[Qm]?.(xm, am, nm) : null != Qm[Symbol.metadata] ? (Qx.number(xm, am[gm], nm), (Om & Xm.ADD) === Xm.ADD && mm.tryEncodeTypeId(xm, Qm, am.constructor, nm)) : Qx.number(xm, am[gm], nm)
+    function qa(DD, ED, aD, cD, kD, TD, nD) {
+      void 0 !== nD ? nD(ED, cD, TD) : "string" === typeof aD ? EE[aD]?.(ED, cD, TD) : null != aD[Symbol.metadata] ? (EE.number(ED, cD[vD], TD), (kD & mD.ADD) === mD.ADD && DD.tryEncodeTypeId(ED, aD, cD.constructor, TD)) : EE.number(ED, cD[vD], TD)
     }
-    const UQ = function(mm, xm, Qm, am, Om, nm, gm, Ym) {
-        if (xm[nm.offset++] = 255 & (am | Om), Om === Xm.DELETE) return;
-        const cm = Qm.encDescriptor,
-          Km = Qm.ref,
-          ym = Km[Am][am] ?? Km[cm.names[am]];
-        hQ(mm, xm, cm.types[am], ym, Om, nm, cm.encoders[am])
+    const Ba = function(DD, ED, aD, cD, kD, TD, vD, nD) {
+        if (ED[TD.offset++] = 255 & (cD | kD), kD === mD.DELETE) return;
+        const sD = aD.encDescriptor,
+          ID = aD.ref,
+          uD = ID[wD][cD] ?? ID[sD.names[cD]];
+        qa(DD, ED, sD.types[cD], uD, kD, TD, sD.encoders[cD])
       },
-      NQ = function(mm, xm, Qm, am, Om, nm) {
-        if (xm[nm.offset++] = 255 & Om, Qx.number(xm, am, nm), Om === Xm.DELETE) return;
-        const gm = Qm.ref;
-        if ((Om & Xm.ADD) === Xm.ADD) {
-          const mm = gm.$indexes.get(am);
-          Qx.string(xm, mm, nm)
+      Ja = function(DD, ED, aD, cD, kD, TD) {
+        if (ED[TD.offset++] = 255 & kD, EE.number(ED, cD, TD), kD === mD.DELETE) return;
+        const vD = aD.ref;
+        if ((kD & mD.ADD) === mD.ADD) {
+          const DD = vD.$indexes.get(cD);
+          EE.string(ED, DD, TD)
         }
-        hQ(mm, xm, gm[Dm], gm[em](am), Om, nm)
+        qa(DD, ED, vD[jD], vD[yD](cD), kD, TD)
       },
-      wQ = function(mm, xm, Qm, am, Om, nm) {
-        if (xm[nm.offset++] = 255 & Om, Qx.number(xm, am, nm), Om === Xm.DELETE) return;
-        const gm = Qm.ref;
-        hQ(mm, xm, gm[Dm], gm[em](am), Om, nm)
+      Ra = function(DD, ED, aD, cD, kD, TD) {
+        if (ED[TD.offset++] = 255 & kD, EE.number(ED, cD, TD), kD === mD.DELETE) return;
+        const vD = aD.ref;
+        qa(DD, ED, vD[jD], vD[yD](cD), kD, TD)
       },
-      IQ = function(mm, xm, Qm, am, Om, nm) {
-        const gm = Qm.ref;
-        (Om & Xm.ADD) === Xm.ADD && "function" === typeof gm.set ? NQ(mm, xm, Qm, am, Om, nm) : wQ(mm, xm, Qm, am, Om, nm)
+      Xa = function(DD, ED, aD, cD, kD, TD) {
+        const vD = aD.ref;
+        (kD & mD.ADD) === mD.ADD && "function" === typeof vD.set ? Ja(DD, ED, aD, cD, kD, TD) : Ra(DD, ED, aD, cD, kD, TD)
       },
-      EQ = function(mm, xm, Qm, am, Om, nm, Ym, cm) {
-        const Km = Qm.refTarget,
-          ym = Km[Dm],
-          Fm = "string" !== typeof ym;
-        let bm;
-        if (cm && Qm.isFiltered && Fm) {
-          const mm = Km.tmpItems[am];
-          if (!mm) return;
-          if (bm = mm[gm], Om === Xm.DELETE) Om = Xm.DELETE_BY_REFID;
-          else if ((Om & Xm.ADD) === Xm.ADD) Om = Xm.ADD_BY_REFID;
-          else if ((Om & Xm.MOVE) === Xm.MOVE) return
-        } else if (Om === Xm.DELETE && Fm) {
-          const mm = Km.tmpItems[am];
-          if (!mm) return;
-          bm = mm[gm], Om = Xm.DELETE_BY_REFID
-        } else bm = am;
-        if (xm[nm.offset++] = 255 & Om, Qx.number(xm, bm, nm), Om === Xm.DELETE || Om === Xm.DELETE_BY_REFID) return;
-        hQ(mm, xm, ym, Km[em](am, Ym), Om, nm)
+      oa = function(DD, ED, aD, cD, kD, TD, nD, sD) {
+        const ID = aD.refTarget,
+          uD = ID[jD],
+          SD = "string" !== typeof uD;
+        let CD;
+        if (sD && aD.isFiltered && SD) {
+          const DD = ID.tmpItems[cD];
+          if (!DD) return;
+          if (CD = DD[vD], kD === mD.DELETE) kD = mD.DELETE_BY_REFID;
+          else if ((kD & mD.ADD) === mD.ADD) kD = mD.ADD_BY_REFID;
+          else if ((kD & mD.MOVE) === mD.MOVE) return
+        } else if (kD === mD.DELETE && SD) {
+          const DD = ID.tmpItems[cD];
+          if (!DD) return;
+          CD = DD[vD], kD = mD.DELETE_BY_REFID
+        } else CD = cD;
+        if (ED[TD.offset++] = 255 & kD, EE.number(ED, CD, TD), kD === mD.DELETE || kD === mD.DELETE_BY_REFID) return;
+        qa(DD, ED, uD, ID[yD](cD, nD), kD, TD)
       };
 
-    function BQ(mm, xm, Qm, am, Om, nm, Ym) {
-      const cm = mm.resyncVisited;
-      let Km = cm.get(mm.currentRefId);
-      if (void 0 === Km && cm.set(mm.currentRefId, Km = new Set), Km.add(am), void 0 !== Om && Qm === Xm.ADD && Om !== nm) {
-        const Qm = Om[gm];
-        void 0 !== Qm && (mm.root.removeRef(Qm), Ym?.push({
-          ref: xm,
-          refId: mm.currentRefId,
-          op: Xm.DELETE,
-          dynamicIndex: am,
+    function La(DD, ED, aD, cD, kD, TD, nD) {
+      const sD = DD.resyncVisited;
+      let ID = sD.get(DD.currentRefId);
+      if (void 0 === ID && sD.set(DD.currentRefId, ID = new Set), ID.add(cD), void 0 !== kD && aD === mD.ADD && kD !== TD) {
+        const aD = kD[vD];
+        void 0 !== aD && (DD.root.removeRef(aD), nD?.push({
+          ref: ED,
+          refId: DD.currentRefId,
+          op: mD.DELETE,
+          dynamicIndex: cD,
           value: void 0,
-          previousValue: Om
+          previousValue: kD
         }))
       }
     }
 
-    function pQ(mm, xm, Qm, am) {
-      const Xm = xm[gm];
-      if (void 0 === Xm || Qm.has(Xm)) return;
-      Qm.add(Xm);
-      const Om = xm.constructor[Symbol.metadata],
-        nm = Om?.[rm];
-      if (void 0 === nm) return;
-      const Ym = Om[fm];
-      for (let gm = 0; gm < nm.length; gm++) {
-        const Xm = nm[gm];
-        if (void 0 !== Ym && Ym.includes(Xm)) continue;
-        const cm = Om[Xm],
-          Km = xm[cm.name];
-        Km && (da.is(cm.type) ? pQ(mm, Km, Qm, am) : lQ(mm, Km, Qm, am))
+    function xa(DD, ED, aD, cD) {
+      const mD = ED[vD];
+      if (void 0 === mD || aD.has(mD)) return;
+      aD.add(mD);
+      const kD = ED.constructor[Symbol.metadata],
+        TD = kD?.[tD];
+      if (void 0 === TD) return;
+      const nD = kD[rD];
+      for (let vD = 0; vD < TD.length; vD++) {
+        const mD = TD[vD];
+        if (void 0 !== nD && nD.includes(mD)) continue;
+        const sD = kD[mD],
+          ID = ED[sD.name];
+        ID && (Kc.is(sD.type) ? xa(DD, ID, aD, cD) : ia(DD, ID, aD, cD))
       }
     }
 
-    function lQ(mm, xm, Qm, am) {
-      const Om = xm[um] ?? xm,
-        nm = Om[gm];
-      if (void 0 === nm || Qm.has(nm)) return;
-      Qm.add(nm);
-      const Ym = mm.resyncVisited.get(nm);
-      if (void 0 === Ym) return;
-      const cm = mm.root;
-      Om[bm](Ym, ((mm, Qm) => {
-        am?.push({
-          ref: xm,
-          refId: nm,
-          op: Xm.DELETE,
-          dynamicIndex: Qm,
+    function ia(DD, ED, aD, cD) {
+      const kD = ED[VD] ?? ED,
+        TD = kD[vD];
+      if (void 0 === TD || aD.has(TD)) return;
+      aD.add(TD);
+      const nD = DD.resyncVisited.get(TD);
+      if (void 0 === nD) return;
+      const sD = DD.root;
+      kD[CD](nD, ((DD, aD) => {
+        cD?.push({
+          ref: ED,
+          refId: TD,
+          op: mD.DELETE,
+          dynamicIndex: aD,
           value: void 0,
-          previousValue: mm
+          previousValue: DD
         });
-        const Om = mm?.[gm];
-        void 0 !== Om && cm.removeRef(Om)
-      }), (xm => {
-        da.isSchema(xm) && pQ(mm, xm, Qm, am)
+        const kD = DD?.[vD];
+        void 0 !== kD && sD.removeRef(kD)
+      }), (ED => {
+        Kc.isSchema(ED) && xa(DD, ED, aD, cD)
       }))
     }
-    const MQ = 1,
-      iQ = 2,
-      WQ = 3,
-      jQ = 4,
-      qQ = 5;
+    const za = 1,
+      fa = 2,
+      la = 3,
+      ha = 4,
+      Ya = 5;
 
-    function zQ(mm, xm, Qm, am, Om, nm, Ym, cm, Km) {
-      const ym = mm.root;
-      let em;
-      if ((xm & Xm.DELETE) === Xm.DELETE) {
-        const mm = Om?.[gm];
-        void 0 !== mm && ym.removeRef(mm), xm !== Xm.DELETE_AND_ADD && Qm[Fm](am), em = void 0
+    function Ua(DD, ED, aD, cD, kD, TD, nD, sD, ID) {
+      const uD = DD.root;
+      let yD;
+      if ((ED & mD.DELETE) === mD.DELETE) {
+        const DD = kD?.[vD];
+        void 0 !== DD && uD.removeRef(DD), ED !== mD.DELETE_AND_ADD && aD[SD](cD), yD = void 0
       }
-      if (xm === Xm.DELETE);
-      else if ("string" === typeof nm) em = tx[nm](Ym, cm);
-      else if (wx(nm)) em = function(mm, xm, Qm) {
-        return Ex(mm, (0, tx[mm.wire])(xm, Qm))
-      }(nm.quantized, Ym, cm);
-      else if (da.is(nm)) {
-        const Qm = tx.number(Ym, cm);
-        if (em = ym.refs.get(Qm), (xm & Xm.ADD) === Xm.ADD) {
-          const am = mm.getInstanceType(Ym, cm, nm);
-          em || (em = mm.createInstanceOfType(am)), ym.addRef(Qm, em, em !== Om || xm === Xm.DELETE_AND_ADD && em === Om)
+      if (ED === mD.DELETE);
+      else if ("string" === typeof TD) yD = bE[TD](nD, sD);
+      else if (RE(TD)) yD = function(DD, ED, aD) {
+        return oE(DD, (0, bE[DD.wire])(ED, aD))
+      }(TD.quantized, nD, sD);
+      else if (Kc.is(TD)) {
+        const aD = bE.number(nD, sD);
+        if (yD = uD.refs.get(aD), (ED & mD.ADD) === mD.ADD) {
+          const cD = DD.getInstanceType(nD, sD, TD);
+          yD || (yD = DD.createInstanceOfType(cD)), uD.addRef(aD, yD, yD !== kD || ED === mD.DELETE_AND_ADD && yD === kD)
         }
       } else {
-        const Qm = (bm = Object.keys(nm)[0], Jx[bm]),
-          am = tx.number(Ym, cm);
-        null !== mm.resyncVisited && function(mm, xm) {
-          const Qm = mm.resyncVisited;
-          Qm.has(xm) || Qm.set(xm, new Set)
-        }(mm, am);
-        const Fm = ym.refs.has(am) ? Om || ym.refs.get(am) : Qm.constructor.initializeForDecoder();
-        if (em = Fm.clone(!0), em[Dm] = Object.values(nm)[0], Om) {
-          let mm = Om[gm];
-          if (void 0 !== mm && am !== mm) {
-            (xm & Xm.DELETE) !== Xm.DELETE && ym.removeRef(mm);
-            const Qm = Om.entries();
-            let am;
+        const aD = (CD = Object.keys(TD)[0], WE[CD]),
+          cD = bE.number(nD, sD);
+        null !== DD.resyncVisited && function(DD, ED) {
+          const aD = DD.resyncVisited;
+          aD.has(ED) || aD.set(ED, new Set)
+        }(DD, cD);
+        const SD = uD.refs.has(cD) ? kD || uD.refs.get(cD) : aD.constructor.initializeForDecoder();
+        if (yD = SD.clone(!0), yD[jD] = Object.values(TD)[0], kD) {
+          let DD = kD[vD];
+          if (void 0 !== DD && cD !== DD) {
+            (ED & mD.DELETE) !== mD.DELETE && uD.removeRef(DD);
+            const aD = kD.entries();
+            let cD;
             for (;
-              (am = Qm.next()) && !am.done;) {
-              const [xm, Qm] = am.value;
-              "object" === typeof Qm && (mm = Qm[gm]), Km?.push({
-                ref: Om,
-                refId: mm,
-                op: Xm.DELETE,
-                field: xm,
+              (cD = aD.next()) && !cD.done;) {
+              const [ED, aD] = cD.value;
+              "object" === typeof aD && (DD = aD[vD]), ID?.push({
+                ref: kD,
+                refId: DD,
+                op: mD.DELETE,
+                field: ED,
                 value: void 0,
-                previousValue: Qm
+                previousValue: aD
               })
             }
           }
         }
-        ym.addRef(am, em, Fm !== Om || xm === Xm.DELETE_AND_ADD && Fm === Om)
+        uD.addRef(cD, yD, SD !== kD || ED === mD.DELETE_AND_ADD && SD === kD)
       }
-      var bm;
-      return em
+      var CD;
+      return yD
     }
-    const LQ = function(mm, xm, Qm, am, Xm) {
-        const Om = xm[Qm.offset++],
-          nm = am.constructor[Symbol.metadata],
-          gm = Om >> 6 << 6,
-          Ym = Om % (gm || 255),
-          cm = nm[Ym];
-        if (void 0 === cm) return console.warn("@colyseus/schema: field not defined at", {
-          index: Ym,
-          ref: am.constructor.name,
-          metadata: nm
+    const pa = function(DD, ED, aD, cD, mD) {
+        const kD = ED[aD.offset++],
+          TD = cD.constructor[Symbol.metadata],
+          vD = kD >> 6 << 6,
+          nD = kD % (vD || 255),
+          sD = TD[nD];
+        if (void 0 === sD) return console.warn("@colyseus/schema: field not defined at", {
+          index: nD,
+          ref: cD.constructor.name,
+          metadata: TD
         }), -1;
-        const Km = !0 === cm.deprecated,
-          ym = Km ? void 0 : am[em](Ym),
-          Fm = zQ(mm, gm, am, Ym, ym, cm.type, xm, Qm, Xm);
-        Km || (null !== Fm && void 0 !== Fm && (am[cm.name] = Fm), ym !== Fm && Xm?.push({
-          ref: am,
-          refId: mm.currentRefId,
-          op: gm,
-          field: cm.name,
-          value: Fm,
-          previousValue: ym
+        const ID = !0 === sD.deprecated,
+          uD = ID ? void 0 : cD[yD](nD),
+          SD = Ua(DD, vD, cD, nD, uD, sD.type, ED, aD, mD);
+        ID || (null !== SD && void 0 !== SD && (cD[sD.name] = SD), uD !== SD && mD?.push({
+          ref: cD,
+          refId: DD.currentRefId,
+          op: vD,
+          field: sD.name,
+          value: SD,
+          previousValue: uD
         }))
       },
-      CQ = function(mm, xm, Qm, am, Om) {
-        const nm = am[um] ?? am,
-          gm = xm[Qm.offset++];
-        if (gm === Xm.CLEAR) return mm.removeChildRefs(nm, Om), void nm.clear();
-        const Ym = tx.number(xm, Qm),
-          cm = nm[Dm],
-          Km = nm.constructor.COLLECTION_KIND;
-        let ym;
-        (gm & Xm.ADD) === Xm.ADD ? Km === MQ ? (ym = tx.string(xm, Qm), nm.setIndex(Ym, ym)) : ym = Ym : ym = nm.getIndex(Ym);
-        const Fm = nm[em](Ym),
-          bm = zQ(mm, gm, am, Ym, Fm, cm, xm, Qm, Om);
-        if (null !== mm.resyncVisited && BQ(mm, am, gm, ym, Fm, bm, Om), null !== bm && void 0 !== bm) switch (Km) {
-          case MQ:
-            nm.$items.set(ym, bm);
+      ga = function(DD, ED, aD, cD, kD) {
+        const TD = cD[VD] ?? cD,
+          vD = ED[aD.offset++];
+        if (vD === mD.CLEAR) return DD.removeChildRefs(TD, kD), void TD.clear();
+        const nD = bE.number(ED, aD),
+          sD = TD[jD],
+          ID = TD.constructor.COLLECTION_KIND;
+        let uD;
+        (vD & mD.ADD) === mD.ADD ? ID === za ? (uD = bE.string(ED, aD), TD.setIndex(nD, uD)) : uD = nD : uD = TD.getIndex(nD);
+        const SD = TD[yD](nD),
+          CD = Ua(DD, vD, cD, nD, SD, sD, ED, aD, kD);
+        if (null !== DD.resyncVisited && La(DD, cD, vD, uD, SD, CD, kD), null !== CD && void 0 !== CD) switch (ID) {
+          case za:
+            TD.$items.set(uD, CD);
             break;
-          case iQ:
-            nm.$setAt(Ym, bm, null !== mm.resyncVisited && gm === Xm.ADD ? Xm.REPLACE : gm);
+          case fa:
+            TD.$setAt(nD, CD, null !== DD.resyncVisited && vD === mD.ADD ? mD.REPLACE : vD);
             break;
-          case WQ:
-          case jQ:
-          case qQ:
-            nm.$items.has(Ym) || (nm.$items.set(Ym, bm), "number" === typeof nm.$refId && Ym >= nm.$refId && (nm.$refId = Ym + 1));
+          case la:
+          case ha:
+          case Ya:
+            TD.$items.has(nD) || (TD.$items.set(nD, CD), "number" === typeof TD.$refId && nD >= TD.$refId && (TD.$refId = nD + 1));
             break;
           default:
-            console.warn(`@colyseus/schema: missing COLLECTION_KIND on ${nm.constructor?.name} \u2014 item at index ${Ym} was not stored.`)
+            console.warn(`@colyseus/schema: missing COLLECTION_KIND on ${TD.constructor?.name} \u2014 item at index ${nD} was not stored.`)
         }
-        Fm !== bm && Om?.push({
-          ref: am,
-          refId: mm.currentRefId,
-          op: gm,
-          dynamicIndex: ym,
-          value: bm,
-          previousValue: Fm
+        SD !== CD && kD?.push({
+          ref: cD,
+          refId: DD.currentRefId,
+          op: vD,
+          dynamicIndex: uD,
+          value: CD,
+          previousValue: SD
         })
       },
-      RQ = function(mm, xm, Qm, am, Om) {
-        const nm = am[um] ?? am;
-        let gm, Ym = xm[Qm.offset++];
-        if (Ym === Xm.CLEAR) return mm.removeChildRefs(nm, Om), void nm.clear();
-        if (Ym === Xm.REVERSE) return void nm.items.reverse();
-        if (Ym === Xm.DELETE_BY_REFID) {
-          const Ym = tx.number(xm, Qm),
-            cm = mm.root.refs.get(Ym);
-          if (void 0 === cm) return;
-          if (mm.root.removeRef(Ym), gm = nm.findIndex((mm => mm === cm)), -1 === gm) return;
-          return nm[Fm](gm), void Om?.push({
-            ref: am,
-            refId: mm.currentRefId,
-            op: Xm.DELETE,
-            dynamicIndex: gm,
+      Za = function(DD, ED, aD, cD, kD) {
+        const TD = cD[VD] ?? cD;
+        let vD, nD = ED[aD.offset++];
+        if (nD === mD.CLEAR) return DD.removeChildRefs(TD, kD), void TD.clear();
+        if (nD === mD.REVERSE) return void TD.items.reverse();
+        if (nD === mD.DELETE_BY_REFID) {
+          const nD = bE.number(ED, aD),
+            sD = DD.root.refs.get(nD);
+          if (void 0 === sD) return;
+          if (DD.root.removeRef(nD), vD = TD.findIndex((DD => DD === sD)), -1 === vD) return;
+          return TD[SD](vD), void kD?.push({
+            ref: cD,
+            refId: DD.currentRefId,
+            op: mD.DELETE,
+            dynamicIndex: vD,
             value: void 0,
-            previousValue: cm
+            previousValue: sD
           })
         }
-        if (Ym === Xm.ADD_BY_REFID) {
-          const am = tx.number(xm, Qm),
-            Xm = mm.root.refs.get(am);
-          Xm && (gm = nm.findIndex((mm => mm === Xm))), -1 !== gm && void 0 !== gm || (gm = nm.length)
-        } else gm = tx.number(xm, Qm);
-        const cm = nm[Dm];
-        let Km = gm;
-        const ym = nm.items[gm],
-          em = zQ(mm, Ym, am, gm, ym, cm, xm, Qm, Om);
-        null !== mm.resyncVisited && BQ(mm, am, Ym, gm, ym, em, Om), null !== em && void 0 !== em && em !== ym && nm.$setAt(gm, em, null !== mm.resyncVisited && Ym === Xm.ADD ? Xm.REPLACE : Ym), ym !== em && Om?.push({
-          ref: am,
-          refId: mm.currentRefId,
-          op: Ym,
-          dynamicIndex: Km,
-          value: em,
-          previousValue: ym
+        if (nD === mD.ADD_BY_REFID) {
+          const cD = bE.number(ED, aD),
+            mD = DD.root.refs.get(cD);
+          mD && (vD = TD.findIndex((DD => DD === mD))), -1 !== vD && void 0 !== vD || (vD = TD.length)
+        } else vD = bE.number(ED, aD);
+        const sD = TD[jD];
+        let ID = vD;
+        const uD = TD.items[vD],
+          yD = Ua(DD, nD, cD, vD, uD, sD, ED, aD, kD);
+        null !== DD.resyncVisited && La(DD, cD, nD, vD, uD, yD, kD), null !== yD && void 0 !== yD && yD !== uD && TD.$setAt(vD, yD, null !== DD.resyncVisited && nD === mD.ADD ? mD.REPLACE : nD), uD !== yD && kD?.push({
+          ref: cD,
+          refId: DD.currentRefId,
+          op: nD,
+          dynamicIndex: ID,
+          value: yD,
+          previousValue: uD
         })
       };
-    class HQ extends Error {}
+    class Oa extends Error {}
 
-    function ma(mm, xm, Qm, am) {
-      if (!(mm instanceof xm)) throw new HQ(`a '${xm.name}' was expected, but '${mm&&mm.constructor.name}' was provided in ${Qm.constructor.name}#${am}`)
+    function da(DD, ED, aD, cD) {
+      if (!(DD instanceof ED)) throw new Oa(`a '${ED.name}' was expected, but '${DD&&DD.constructor.name}' was provided in ${aD.constructor.name}#${cD}`)
     }
-    const xa = (mm, xm) => {
-        const Qm = mm.toString(),
-          am = xm.toString();
-        return Qm < am ? -1 : Qm > am ? 1 : 0
+    const Dc = (DD, ED) => {
+        const aD = DD.toString(),
+          cD = ED.toString();
+        return aD < cD ? -1 : aD > cD ? 1 : 0
       },
-      Qa = {
-        get: (mm, xm) => "symbol" === typeof xm || isNaN(xm) ? Reflect.get(mm, xm) : mm.items[xm],
-        set: (mm, xm, Qm) => {
-          if ("symbol" !== typeof xm && !isNaN(xm)) {
-            if (void 0 === Qm || null === Qm) mm.$deleteAt(xm);
+      Ec = {
+        get: (DD, ED) => "symbol" === typeof ED || isNaN(ED) ? Reflect.get(DD, ED) : DD.items[ED],
+        set: (DD, ED, aD) => {
+          if ("symbol" !== typeof ED && !isNaN(ED)) {
+            if (void 0 === aD || null === aD) DD.$deleteAt(ED);
             else {
-              let am;
-              if (Qm[Vm]) {
-                ma(Qm, mm[Dm], mm, xm);
-                const Om = mm.items[xm];
-                mm.isMovingItems ? (am = mm.$wireIndex(Number(xm)), void 0 !== Om ? Qm[Vm].isNew ? mm[Vm].indexedOperation(am, Xm.MOVE_AND_ADD) : (mm[Vm].getChange(am) & Xm.DELETE) === Xm.DELETE ? mm[Vm].indexedOperation(am, Xm.DELETE_AND_MOVE) : mm[Vm].indexedOperation(am, Xm.MOVE) : Qm[Vm].isNew && mm[Vm].indexedOperation(am, Xm.ADD), Qm[Vm].setParent(mm, mm[Vm].root, am)) : am = mm.$changeAt(Number(xm), Qm), void 0 !== Om && Om[Vm].root?.remove(Om[Vm])
-              } else am = mm.$changeAt(Number(xm), Qm);
-              mm.items[xm] = Qm, void 0 !== am && (mm.tmpItems[am] = Qm)
+              let cD;
+              if (aD[FD]) {
+                da(aD, DD[jD], DD, ED);
+                const kD = DD.items[ED];
+                DD.isMovingItems ? (cD = DD.$wireIndex(Number(ED)), void 0 !== kD ? aD[FD].isNew ? DD[FD].indexedOperation(cD, mD.MOVE_AND_ADD) : (DD[FD].getChange(cD) & mD.DELETE) === mD.DELETE ? DD[FD].indexedOperation(cD, mD.DELETE_AND_MOVE) : DD[FD].indexedOperation(cD, mD.MOVE) : aD[FD].isNew && DD[FD].indexedOperation(cD, mD.ADD), aD[FD].setParent(DD, DD[FD].root, cD)) : cD = DD.$changeAt(Number(ED), aD), void 0 !== kD && kD[FD].root?.remove(kD[FD])
+              } else cD = DD.$changeAt(Number(ED), aD);
+              DD.items[ED] = aD, void 0 !== cD && (DD.tmpItems[cD] = aD)
             }
             return !0
           }
-          return Reflect.set(mm, xm, Qm)
+          return Reflect.set(DD, ED, aD)
         },
-        deleteProperty: (mm, xm) => ("number" === typeof xm ? mm.$deleteAt(xm) : delete mm[xm], !0),
-        has: (mm, xm) => "symbol" === typeof xm || isNaN(Number(xm)) ? Reflect.has(mm, xm) : Reflect.has(mm.items, xm)
+        deleteProperty: (DD, ED) => ("number" === typeof ED ? DD.$deleteAt(ED) : delete DD[ED], !0),
+        has: (DD, ED) => "symbol" === typeof ED || isNaN(Number(ED)) ? Reflect.has(DD, ED) : Reflect.has(DD.items, ED)
       };
-    class aa {
-      [Vm];
-      [gm];
-      [um];
-      [Dm];
+    class ac {
+      [FD];
+      [vD];
+      [VD];
+      [jD];
       items = [];
       tmpItems = [];
       deletedIndexes = [];
       isMovingItems = !1;
       _needsCompaction = !1;
-      static[cm] = EQ;
-      static[Km] = RQ;
-      static COLLECTION_KIND = iQ;
-      static[ym](mm, xm, Qm) {
-        if (!Qm) return !0;
-        const am = mm[um] ?? mm;
-        return "string" === typeof am[Dm] || Qm.isChangeTreeVisible(am.tmpItems[xm]?.[Vm])
+      static[sD] = oa;
+      static[ID] = Za;
+      static COLLECTION_KIND = fa;
+      static[uD](DD, ED, aD) {
+        if (!aD) return !0;
+        const cD = DD[VD] ?? DD;
+        return "string" === typeof cD[jD] || aD.isChangeTreeVisible(cD.tmpItems[ED]?.[FD])
       }
-      static is(mm) {
-        return Array.isArray(mm) || void 0 !== mm.array
+      static is(DD) {
+        return Array.isArray(DD) || void 0 !== DD.array
       }
-      static from(mm) {
-        return new aa(...Array.from(mm))
+      static from(DD) {
+        return new ac(...Array.from(DD))
       }
       constructor() {
-        this[Dm] = void 0, this[um] = this;
-        const mm = new Proxy(this, Qa);
-        return Object.defineProperty(this, Vm, {
-          value: new sQ(mm, this),
+        this[jD] = void 0, this[VD] = this;
+        const DD = new Proxy(this, Ec);
+        return Object.defineProperty(this, FD, {
+          value: new Ha(DD, this),
           enumerable: !1,
           writable: !0
-        }), arguments.length > 0 && this.push(...arguments), mm
+        }), arguments.length > 0 && this.push(...arguments), DD
       }
       static initializeForDecoder() {
-        const mm = Object.create(aa.prototype);
-        mm.items = [], mm.isMovingItems = !1, mm._needsCompaction = !1, mm[Dm] = void 0, mm[um] = mm;
-        const xm = new Proxy(mm, Qa);
-        return fQ(mm, xm), xm
+        const DD = Object.create(ac.prototype);
+        DD.items = [], DD.isMovingItems = !1, DD._needsCompaction = !1, DD[jD] = void 0, DD[VD] = DD;
+        const ED = new Proxy(DD, Ec);
+        return ra(DD, ED), ED
       }
-      set length(mm) {
-        0 === mm ? this.clear() : mm < this.items.length ? this.splice(mm, this.length - mm) : console.warn("ArraySchema: can't set .length to a higher value than its length.")
+      set length(DD) {
+        0 === DD ? this.clear() : DD < this.items.length ? this.splice(DD, this.length - DD) : console.warn("ArraySchema: can't set .length to a higher value than its length.")
       }
       get length() {
         return this.items.length
       }
       pauseTracking() {
-        this[Vm].pause()
+        this[FD].pause()
       }
       resumeTracking() {
-        this[Vm].resume()
+        this[FD].resume()
       }
-      untracked(mm) {
-        return this[Vm].untracked(mm)
+      untracked(DD) {
+        return this[FD].untracked(DD)
       }
       get isTrackingPaused() {
-        return this[Vm].paused
+        return this[FD].paused
       }
       push() {
-        const mm = this[um],
-          xm = mm.items,
-          Qm = mm.tmpItems,
-          am = mm[Vm],
-          Om = mm[Dm];
-        let nm = Qm.length;
-        for (let gm = 0, Ym = arguments.length; gm < Ym; gm++, nm++) {
-          const Ym = gm < 0 || arguments.length <= gm ? void 0 : arguments[gm];
-          if (void 0 === Ym || null === Ym) return;
-          "object" === typeof Ym && Om && ma(Ym, Om, mm, gm), am.indexedOperation(nm, Xm.ADD), xm.push(Ym), Qm.push(Ym), Ym[Vm]?.setParent(this, am.root, nm)
+        const DD = this[VD],
+          ED = DD.items,
+          aD = DD.tmpItems,
+          cD = DD[FD],
+          kD = DD[jD];
+        let TD = aD.length;
+        for (let vD = 0, nD = arguments.length; vD < nD; vD++, TD++) {
+          const nD = vD < 0 || arguments.length <= vD ? void 0 : arguments[vD];
+          if (void 0 === nD || null === nD) return;
+          "object" === typeof nD && kD && da(nD, kD, DD, vD), cD.indexedOperation(TD, mD.ADD), ED.push(nD), aD.push(nD), nD[FD]?.setParent(this, cD.root, TD)
         }
-        return nm
+        return TD
       }
       pop() {
-        const mm = this[um],
-          xm = mm.tmpItems,
-          Qm = mm.deletedIndexes;
-        let am = -1;
-        for (let Om = xm.length - 1; Om >= 0; Om--)
-          if (!0 !== Qm[Om]) {
-            am = Om;
+        const DD = this[VD],
+          ED = DD.tmpItems,
+          aD = DD.deletedIndexes;
+        let cD = -1;
+        for (let kD = ED.length - 1; kD >= 0; kD--)
+          if (!0 !== aD[kD]) {
+            cD = kD;
             break
-          } if (am < 0) return;
-        const Xm = mm.$isUnsentAdd(am);
-        return mm[Vm].delete(am), Xm ? mm.$cancelAdd(am) : Qm[am] = !0, mm.items.pop()
+          } if (cD < 0) return;
+        const mD = DD.$isUnsentAdd(cD);
+        return DD[FD].delete(cD), mD ? DD.$cancelAdd(cD) : aD[cD] = !0, DD.items.pop()
       }
-      at(mm) {
-        return mm < 0 && (mm += this.length), this.items[mm]
+      at(DD) {
+        return DD < 0 && (DD += this.length), this.items[DD]
       }
-      $wireIndex(mm) {
-        const xm = this.deletedIndexes;
-        if (0 === xm.length) return mm;
-        const Qm = this.tmpItems;
-        let am = 0;
-        for (let Xm = 0; Xm < Qm.length; Xm++)
-          if (!0 !== xm[Xm]) {
-            if (am === mm) return Xm;
-            am++
-          } return Qm.length + (mm - am)
+      $wireIndex(DD) {
+        const ED = this.deletedIndexes;
+        if (0 === ED.length) return DD;
+        const aD = this.tmpItems;
+        let cD = 0;
+        for (let mD = 0; mD < aD.length; mD++)
+          if (!0 !== ED[mD]) {
+            if (cD === DD) return mD;
+            cD++
+          } return aD.length + (DD - cD)
       }
-      $isUnsentAdd(mm) {
-        const xm = this[Vm];
-        return 0 === (576 & xm.flags) && !xm.paused && "string" !== typeof this[Dm] && xm.operationAt(mm) === Xm.ADD
+      $isUnsentAdd(DD) {
+        const ED = this[FD];
+        return 0 === (576 & ED.flags) && !ED.paused && "string" !== typeof this[jD] && ED.operationAt(DD) === mD.ADD
       }
-      $cancelAdd(mm) {
-        let xm = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        const Qm = this[Vm],
-          am = this.tmpItems[mm];
-        this.tmpItems.splice(mm, 1), this.deletedIndexes.length > 0 && this.deletedIndexes.splice(mm, 1), Qm.removeAt(mm, 1);
-        const Xm = am?.[Vm];
-        void 0 !== Xm && void 0 === Xm.root && Xm.removeParent(this), xm && this.$reindexChildren(mm)
+      $cancelAdd(DD) {
+        let ED = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        const aD = this[FD],
+          cD = this.tmpItems[DD];
+        this.tmpItems.splice(DD, 1), this.deletedIndexes.length > 0 && this.deletedIndexes.splice(DD, 1), aD.removeAt(DD, 1);
+        const mD = cD?.[FD];
+        void 0 !== mD && void 0 === mD.root && mD.removeParent(this), ED && this.$reindexChildren(DD)
       }
-      $reindexChildren(mm, xm) {
-        if (!this[Vm].hasFilteredFields) return;
-        if ("string" === typeof this[Dm]) return;
-        const Qm = this.tmpItems,
-          am = Qm.length;
-        if (void 0 !== xm)
-          for (; mm < am && Qm[mm] === xm[mm];) mm++;
-        for (let Xm = mm; Xm < am; Xm++) Qm[Xm]?.[Vm]?.setParentIndex(this, Xm)
+      $reindexChildren(DD, ED) {
+        if (!this[FD].hasFilteredFields) return;
+        if ("string" === typeof this[jD]) return;
+        const aD = this.tmpItems,
+          cD = aD.length;
+        if (void 0 !== ED)
+          for (; DD < cD && aD[DD] === ED[DD];) DD++;
+        for (let mD = DD; mD < cD; mD++) aD[mD]?.[FD]?.setParentIndex(this, mD)
       }
-      $changeAt(mm, xm) {
-        if (void 0 === xm || null === xm) return void console.error("ArraySchema items cannot be null nor undefined; Use `splice(index, 1)` instead.");
-        if (this.items[mm] === xm) return;
-        const Qm = void 0 !== this.items[mm] ? "object" === typeof xm ? Xm.DELETE_AND_ADD : Xm.REPLACE : Xm.ADD,
-          am = this.$wireIndex(mm),
-          Om = this[Vm];
-        return Om.change(am, Qm), xm[Vm]?.setParent(this, Om.root, am), am
+      $changeAt(DD, ED) {
+        if (void 0 === ED || null === ED) return void console.error("ArraySchema items cannot be null nor undefined; Use `splice(index, 1)` instead.");
+        if (this.items[DD] === ED) return;
+        const aD = void 0 !== this.items[DD] ? "object" === typeof ED ? mD.DELETE_AND_ADD : mD.REPLACE : mD.ADD,
+          cD = this.$wireIndex(DD),
+          kD = this[FD];
+        return kD.change(cD, aD), ED[FD]?.setParent(this, kD.root, cD), cD
       }
-      $deleteAt(mm, xm) {
-        this[Vm].delete(this.$wireIndex(mm), xm)
+      $deleteAt(DD, ED) {
+        this[FD].delete(this.$wireIndex(DD), ED)
       }
-      $setAt(mm, xm, Qm) {
-        Qm === Xm.ADD && void 0 !== this.items[mm] ? this.items.splice(mm, 0, xm) : Qm === Xm.DELETE_AND_MOVE ? (this.items.splice(mm, 1), this.items[mm] = xm) : (mm > this.items.length && (this._needsCompaction = !0), this.items[mm] = xm)
+      $setAt(DD, ED, aD) {
+        aD === mD.ADD && void 0 !== this.items[DD] ? this.items.splice(DD, 0, ED) : aD === mD.DELETE_AND_MOVE ? (this.items.splice(DD, 1), this.items[DD] = ED) : (DD > this.items.length && (this._needsCompaction = !0), this.items[DD] = ED)
       }
       clear() {
-        const mm = this[um];
-        if (0 === mm.items.length) return;
-        const xm = mm[Vm];
-        xm.forEachChild(((mm, Qm) => {
-          xm.root?.remove(mm)
-        })), xm.discard(), xm.operation(Xm.CLEAR), mm.items.length = 0, mm.tmpItems.length = 0
-      } [tm]() {
-        const mm = this[um] ?? this,
-          xm = mm[Vm];
-        if (xm.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed ArraySchema (pooling not supported).");
-        const Qm = mm.items;
-        for (let am = 0; am < Qm.length; am++) Qm[am]?.[tm]?.();
-        mm.items.length = 0, mm.tmpItems.length = 0, mm.deletedIndexes.length = 0, xm.recycle(), mm[gm] = void 0
+        const DD = this[VD];
+        if (0 === DD.items.length) return;
+        const ED = DD[FD];
+        ED.forEachChild(((DD, aD) => {
+          ED.root?.remove(DD)
+        })), ED.discard(), ED.operation(mD.CLEAR), DD.items.length = 0, DD.tmpItems.length = 0
+      } [bD]() {
+        const DD = this[VD] ?? this,
+          ED = DD[FD];
+        if (ED.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed ArraySchema (pooling not supported).");
+        const aD = DD.items;
+        for (let cD = 0; cD < aD.length; cD++) aD[cD]?.[bD]?.();
+        DD.items.length = 0, DD.tmpItems.length = 0, DD.deletedIndexes.length = 0, ED.recycle(), DD[vD] = void 0
       }
       concat() {
-        return new aa(...this.items.concat(...arguments))
+        return new ac(...this.items.concat(...arguments))
       }
-      join(mm) {
-        return this.items.join(mm)
+      join(DD) {
+        return this.items.join(DD)
       }
       reverse() {
-        const mm = this[um],
-          xm = mm[Vm];
-        if (xm.has() || mm.deletedIndexes.length > 0) {
-          const xm = mm.items.slice().reverse();
-          return this.clear(), this.push(...xm), this
+        const DD = this[VD],
+          ED = DD[FD];
+        if (ED.has() || DD.deletedIndexes.length > 0) {
+          const ED = DD.items.slice().reverse();
+          return this.clear(), this.push(...ED), this
         }
-        return xm.operation(Xm.REVERSE), mm.items.reverse(), mm.tmpItems.reverse(), mm.$reindexChildren(0), this
+        return ED.operation(mD.REVERSE), DD.items.reverse(), DD.tmpItems.reverse(), DD.$reindexChildren(0), this
       }
       shift() {
-        const mm = this[um],
-          xm = mm.items;
-        if (0 === xm.length) return;
-        const Qm = mm[Vm],
-          am = mm.deletedIndexes;
-        let Om = 0;
-        for (; !0 === am[Om];) Om++;
-        const nm = mm.$isUnsentAdd(Om);
-        return Qm.delete(Om, Xm.DELETE), nm ? mm.$cancelAdd(Om) : am[Om] = !0, xm.shift()
+        const DD = this[VD],
+          ED = DD.items;
+        if (0 === ED.length) return;
+        const aD = DD[FD],
+          cD = DD.deletedIndexes;
+        let kD = 0;
+        for (; !0 === cD[kD];) kD++;
+        const TD = DD.$isUnsentAdd(kD);
+        return aD.delete(kD, mD.DELETE), TD ? DD.$cancelAdd(kD) : cD[kD] = !0, ED.shift()
       }
-      slice(mm, xm) {
-        const Qm = new aa;
-        return Qm.push(...this.items.slice(mm, xm)), Qm
+      slice(DD, ED) {
+        const aD = new ac;
+        return aD.push(...this.items.slice(DD, ED)), aD
       }
       sort() {
-        let mm = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : xa;
-        const xm = this[um];
-        xm.isMovingItems = !0;
-        const Qm = xm[Vm];
-        return xm.items.sort(mm).forEach(((mm, xm) => Qm.change(xm, Xm.REPLACE))), xm.tmpItems.sort(mm), xm.$reindexChildren(0), xm.isMovingItems = !1, this
+        let DD = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Dc;
+        const ED = this[VD];
+        ED.isMovingItems = !0;
+        const aD = ED[FD];
+        return ED.items.sort(DD).forEach(((DD, ED) => aD.change(ED, mD.REPLACE))), ED.tmpItems.sort(DD), ED.$reindexChildren(0), ED.isMovingItems = !1, this
       }
-      splice(mm, xm) {
-        const Qm = this[um],
-          am = Qm[Vm],
-          Om = Qm.items,
-          nm = Qm.tmpItems,
-          gm = Qm.deletedIndexes,
-          Ym = Om.length,
-          cm = nm.length;
-        for (var Km = arguments.length, ym = new Array(Km > 2 ? Km - 2 : 0), em = 2; em < Km; em++) ym[em - 2] = arguments[em];
-        const Fm = ym.length,
-          bm = [];
-        for (let Xm = 0; Xm < cm; Xm++) !0 !== gm[Xm] && bm.push(Xm);
-        let Dm;
-        if (Ym > mm) {
-          void 0 === xm && (xm = Ym - mm);
-          for (let Om = mm; Om < mm + xm; Om++) {
-            const mm = bm[Om],
-              xm = Qm.$isUnsentAdd(mm);
-            am.delete(mm, Xm.DELETE), xm ? (Dm ??= []).push(mm) : gm[mm] = !0
+      splice(DD, ED) {
+        const aD = this[VD],
+          cD = aD[FD],
+          kD = aD.items,
+          TD = aD.tmpItems,
+          vD = aD.deletedIndexes,
+          nD = kD.length,
+          sD = TD.length;
+        for (var ID = arguments.length, uD = new Array(ID > 2 ? ID - 2 : 0), yD = 2; yD < ID; yD++) uD[yD - 2] = arguments[yD];
+        const SD = uD.length,
+          CD = [];
+        for (let mD = 0; mD < sD; mD++) !0 !== vD[mD] && CD.push(mD);
+        let jD;
+        if (nD > DD) {
+          void 0 === ED && (ED = nD - DD);
+          for (let kD = DD; kD < DD + ED; kD++) {
+            const DD = CD[kD],
+              ED = aD.$isUnsentAdd(DD);
+            cD.delete(DD, mD.DELETE), ED ? (jD ??= []).push(DD) : vD[DD] = !0
           }
-        } else xm = 0;
-        if (Fm > 0) {
-          const Om = bm[mm] ?? Ym,
-            cm = Math.min(Fm, xm);
-          for (let mm = 0; mm < cm; mm++) {
-            const xm = Om + mm;
-            let Qm;
-            const Ym = void 0 !== Dm ? Dm.indexOf(xm) : -1; - 1 !== Ym ? (Dm.splice(Ym, 1), Qm = Xm.ADD) : Qm = gm[xm] ? Xm.DELETE_AND_ADD : Xm.ADD, am.indexedOperation(xm, Qm), nm[xm] = ym[mm], gm[xm] = !1, ym[mm][Vm]?.setParent(this, am.root, xm)
+        } else ED = 0;
+        if (SD > 0) {
+          const kD = CD[DD] ?? nD,
+            sD = Math.min(SD, ED);
+          for (let DD = 0; DD < sD; DD++) {
+            const ED = kD + DD;
+            let aD;
+            const nD = void 0 !== jD ? jD.indexOf(ED) : -1; - 1 !== nD ? (jD.splice(nD, 1), aD = mD.ADD) : aD = vD[ED] ? mD.DELETE_AND_ADD : mD.ADD, cD.indexedOperation(ED, aD), TD[ED] = uD[DD], vD[ED] = !1, uD[DD][FD]?.setParent(this, cD.root, ED)
           }
-          const Km = Fm - cm;
-          if (Km > 0) {
-            const mm = Om + cm;
-            am.insertAt(mm, Km);
-            for (let xm = 0; xm < Km; xm++) ym[cm + xm][Vm]?.setParent(this, am.root, mm + xm);
-            gm.length > 0 && gm.splice(mm, 0, ...new Array(Km).fill(!1)), nm.splice(mm, 0, ...ym.slice(cm)), Qm.$reindexChildren(mm + Km)
+          const ID = SD - sD;
+          if (ID > 0) {
+            const DD = kD + sD;
+            cD.insertAt(DD, ID);
+            for (let ED = 0; ED < ID; ED++) uD[sD + ED][FD]?.setParent(this, cD.root, DD + ED);
+            vD.length > 0 && vD.splice(DD, 0, ...new Array(ID).fill(!1)), TD.splice(DD, 0, ...uD.slice(sD)), aD.$reindexChildren(DD + ID)
           }
         }
-        if (void 0 !== Dm && Dm.length > 0) {
-          for (let mm = Dm.length - 1; mm >= 0; mm--) Qm.$cancelAdd(Dm[mm], !1);
-          Qm.$reindexChildren(Dm[0])
+        if (void 0 !== jD && jD.length > 0) {
+          for (let DD = jD.length - 1; DD >= 0; DD--) aD.$cancelAdd(jD[DD], !1);
+          aD.$reindexChildren(jD[0])
         }
-        return am.root?.enqueueChangeTree(am), Om.splice(mm, xm, ...ym)
+        return cD.root?.enqueueChangeTree(cD), kD.splice(DD, ED, ...uD)
       }
       unshift() {
-        const mm = this[um],
-          xm = mm[Vm];
-        xm.unshift(arguments.length);
-        for (let am = 0; am < arguments.length; am++)(am < 0 || arguments.length <= am ? void 0 : arguments[am])?.[Vm]?.setParent(this, xm.root, am);
-        const Qm = mm.deletedIndexes;
-        return Qm.length > 0 && Qm.unshift(...new Array(arguments.length).fill(!1)), mm.tmpItems.unshift(...arguments), mm.$reindexChildren(arguments.length), mm.items.unshift(...arguments)
+        const DD = this[VD],
+          ED = DD[FD];
+        ED.unshift(arguments.length);
+        for (let cD = 0; cD < arguments.length; cD++)(cD < 0 || arguments.length <= cD ? void 0 : arguments[cD])?.[FD]?.setParent(this, ED.root, cD);
+        const aD = DD.deletedIndexes;
+        return aD.length > 0 && aD.unshift(...new Array(arguments.length).fill(!1)), DD.tmpItems.unshift(...arguments), DD.$reindexChildren(arguments.length), DD.items.unshift(...arguments)
       }
-      indexOf(mm, xm) {
-        return this.items.indexOf(mm, xm)
+      indexOf(DD, ED) {
+        return this.items.indexOf(DD, ED)
       }
-      lastIndexOf(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length - 1;
-        return this.items.lastIndexOf(mm, xm)
+      lastIndexOf(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length - 1;
+        return this.items.lastIndexOf(DD, ED)
       }
-      every(mm, xm) {
-        return this.items.every(mm, xm)
+      every(DD, ED) {
+        return this.items.every(DD, ED)
       }
-      some(mm, xm) {
-        return this.items.some(mm, xm)
+      some(DD, ED) {
+        return this.items.some(DD, ED)
       }
-      forEach(mm, xm) {
-        return this.items.forEach(mm, xm)
+      forEach(DD, ED) {
+        return this.items.forEach(DD, ED)
       }
-      map(mm, xm) {
-        return this.items.map(mm, xm)
+      map(DD, ED) {
+        return this.items.map(DD, ED)
       }
-      filter(mm, xm) {
-        return this.items.filter(mm, xm)
+      filter(DD, ED) {
+        return this.items.filter(DD, ED)
       }
-      reduce(mm, xm) {
+      reduce(DD, ED) {
         return this.items.reduce.apply(this.items, arguments)
       }
-      reduceRight(mm, xm) {
+      reduceRight(DD, ED) {
         return this.items.reduceRight.apply(this.items, arguments)
       }
-      find(mm, xm) {
-        return this.items.find(mm, xm)
+      find(DD, ED) {
+        return this.items.find(DD, ED)
       }
-      findIndex(mm, xm) {
-        return this.items.findIndex(mm, xm)
+      findIndex(DD, ED) {
+        return this.items.findIndex(DD, ED)
       }
-      fill(mm, xm, Qm) {
+      fill(DD, ED, aD) {
         throw new Error("ArraySchema#fill() not implemented")
       }
-      copyWithin(mm, xm, Qm) {
+      copyWithin(DD, ED, aD) {
         throw new Error("ArraySchema#copyWithin() not implemented")
       }
       toString() {
@@ -4349,7 +4349,7 @@ export const modules = {
         return this.items[Symbol.iterator]()
       }
       static get[Symbol.species]() {
-        return aa
+        return ac
       } [Symbol.unscopables];
       entries() {
         return this.items.entries()
@@ -4360,118 +4360,118 @@ export const modules = {
       values() {
         return this.items.values()
       }
-      includes(mm, xm) {
-        return this.items.includes(mm, xm)
+      includes(DD, ED) {
+        return this.items.includes(DD, ED)
       }
-      flatMap(mm, xm) {
+      flatMap(DD, ED) {
         throw new Error("ArraySchema#flatMap() is not supported.")
       }
-      flat(mm) {
+      flat(DD) {
         throw new Error("ArraySchema#flat() is not supported.")
       }
       findLast() {
         return this.items.findLast.apply(this.items, arguments)
       }
       findLastIndex() {
-        for (var mm = arguments.length, xm = new Array(mm), Qm = 0; Qm < mm; Qm++) xm[Qm] = arguments[Qm];
+        for (var DD = arguments.length, ED = new Array(DD), aD = 0; aD < DD; aD++) ED[aD] = arguments[aD];
         return this.items.findLastIndex.apply(this.items, arguments)
       }
-      with(mm, xm) {
-        const Qm = this.items.slice();
-        return mm < 0 && (mm += this.length), Qm[mm] = xm, new aa(...Qm)
+      with(DD, ED) {
+        const aD = this.items.slice();
+        return DD < 0 && (DD += this.length), aD[DD] = ED, new ac(...aD)
       }
       toReversed() {
         return this.items.slice().reverse()
       }
-      toSorted(mm) {
-        return this.items.slice().sort(mm)
+      toSorted(DD) {
+        return this.items.slice().sort(DD)
       }
-      toSpliced(mm, xm) {
-        for (var Qm = arguments.length, am = new Array(Qm > 2 ? Qm - 2 : 0), Xm = 2; Xm < Qm; Xm++) am[Xm - 2] = arguments[Xm];
-        const Om = this.items.slice();
-        return Om.splice.apply(Om, arguments), Om
+      toSpliced(DD, ED) {
+        for (var aD = arguments.length, cD = new Array(aD > 2 ? aD - 2 : 0), mD = 2; mD < aD; mD++) cD[mD - 2] = arguments[mD];
+        const kD = this.items.slice();
+        return kD.splice.apply(kD, arguments), kD
       }
       shuffle() {
-        return this.move((mm => {
-          let xm = this.items.length;
-          for (; 0 != xm;) {
-            let mm = Math.floor(Math.random() * xm);
-            xm--, [this[xm], this[mm]] = [this[mm], this[xm]]
+        return this.move((DD => {
+          let ED = this.items.length;
+          for (; 0 != ED;) {
+            let DD = Math.floor(Math.random() * ED);
+            ED--, [this[ED], this[DD]] = [this[DD], this[ED]]
           }
         }))
       }
-      move(mm) {
-        return this.isMovingItems = !0, mm(this), this.isMovingItems = !1, this
-      } [em](mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const Qm = this[um] ?? this;
-        return xm || Qm.deletedIndexes[mm] ? Qm.items[mm] : Qm.tmpItems[mm] || Qm.items[mm]
-      } [Fm](mm) {
-        const xm = this[um] ?? this;
-        xm.items[mm] = void 0, xm._needsCompaction = !0
-      } [Pm]() {
-        const mm = this.tmpItems;
-        this.tmpItems = this.items.slice(), this.deletedIndexes.length > 0 && (this.$reindexChildren(0, mm), this.deletedIndexes.length = 0)
-      } [Jm]() {
-        const mm = this[um] ?? this;
-        mm._needsCompaction && (mm._needsCompaction = !1, mm.items = mm.items.filter((mm => void 0 !== mm)))
-      } [bm](mm, xm, Qm) {
-        const am = this[um] ?? this,
-          Xm = am.items;
-        let Om = !1;
-        for (let nm = 0; nm < Xm.length; nm++) {
-          const gm = Xm[nm];
-          mm.has(nm) ? Qm(gm) : (Om = !0, xm(gm, nm), am[Fm](nm))
+      move(DD) {
+        return this.isMovingItems = !0, DD(this), this.isMovingItems = !1, this
+      } [yD](DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const aD = this[VD] ?? this;
+        return ED || aD.deletedIndexes[DD] ? aD.items[DD] : aD.tmpItems[DD] || aD.items[DD]
+      } [SD](DD) {
+        const ED = this[VD] ?? this;
+        ED.items[DD] = void 0, ED._needsCompaction = !0
+      } [eD]() {
+        const DD = this.tmpItems;
+        this.tmpItems = this.items.slice(), this.deletedIndexes.length > 0 && (this.$reindexChildren(0, DD), this.deletedIndexes.length = 0)
+      } [WD]() {
+        const DD = this[VD] ?? this;
+        DD._needsCompaction && (DD._needsCompaction = !1, DD.items = DD.items.filter((DD => void 0 !== DD)))
+      } [CD](DD, ED, aD) {
+        const cD = this[VD] ?? this,
+          mD = cD.items;
+        let kD = !1;
+        for (let TD = 0; TD < mD.length; TD++) {
+          const vD = mD[TD];
+          DD.has(TD) ? aD(vD) : (kD = !0, ED(vD, TD), cD[SD](TD))
         }
-        Om && am[Jm]()
+        kD && cD[WD]()
       }
       toArray() {
         return this.items.slice(0)
       }
       toJSON() {
-        return this.toArray().map((mm => "function" === typeof mm.toJSON ? mm.toJSON() : mm))
+        return this.toArray().map((DD => "function" === typeof DD.toJSON ? DD.toJSON() : DD))
       }
-      clone(mm) {
-        let xm;
-        return mm ? (xm = new aa, xm.push(...this.items)) : xm = new aa(...this.map((mm => mm[Vm] ? mm.clone() : mm))), xm
+      clone(DD) {
+        let ED;
+        return DD ? (ED = new ac, ED.push(...this.items)) : ED = new ac(...this.map((DD => DD[FD] ? DD.clone() : DD))), ED
       }
     }
-    Zx("array", {
-      constructor: aa
+    ME("array", {
+      constructor: ac
     });
-    class Xa {
+    class cc {
       keyByIndex = new Map;
       indexByKey = Object.create(null);
       nextIndex = 0;
       snapshots;
-      indexOf(mm) {
-        const xm = this.indexByKey[mm];
-        return void 0 === xm ? void 0 : xm
+      indexOf(DD) {
+        const ED = this.indexByKey[DD];
+        return void 0 === ED ? void 0 : ED
       }
-      assign(mm) {
-        const xm = this.nextIndex++;
-        return this.indexByKey[mm] = xm, this.keyByIndex.set(xm, mm), xm
+      assign(DD) {
+        const ED = this.nextIndex++;
+        return this.indexByKey[DD] = ED, this.keyByIndex.set(ED, DD), ED
       }
-      snapshot(mm, xm) {
-        (this.snapshots ??= new Map).set(mm, xm)
+      snapshot(DD, ED) {
+        (this.snapshots ??= new Map).set(DD, ED)
       }
-      forgetSnapshot(mm) {
-        this.snapshots?.delete(mm)
+      forgetSnapshot(DD) {
+        this.snapshots?.delete(DD)
       }
-      snapshotAt(mm) {
-        return this.snapshots?.get(mm)
+      snapshotAt(DD) {
+        return this.snapshots?.get(DD)
       }
-      setIndex(mm, xm) {
-        this.keyByIndex.set(mm, xm), this.indexByKey[xm] = mm
+      setIndex(DD, ED) {
+        this.keyByIndex.set(DD, ED), this.indexByKey[ED] = DD
       }
-      keyOf(mm) {
-        return this.keyByIndex.get(mm)
+      keyOf(DD) {
+        return this.keyByIndex.get(DD)
       }
       cleanupAfterEncode() {
         if (void 0 !== this.snapshots) {
-          for (const [mm] of this.snapshots) {
-            const xm = this.keyByIndex.get(mm);
-            void 0 !== xm && (delete this.indexByKey[xm], this.keyByIndex.delete(mm))
+          for (const [DD] of this.snapshots) {
+            const ED = this.keyByIndex.get(DD);
+            void 0 !== ED && (delete this.indexByKey[ED], this.keyByIndex.delete(DD))
           }
           this.snapshots.clear()
         }
@@ -4480,25 +4480,25 @@ export const modules = {
         this.indexByKey = Object.create(null), this.keyByIndex.clear(), this.snapshots?.clear(), this.nextIndex = 0
       }
     }
-    class Oa {
-      [Vm];
-      [gm];
+    class mc {
+      [FD];
+      [vD];
       childType;
-      [Dm];
+      [jD];
       $items = new Map;
-      journal = new Xa;
+      journal = new cc;
       _stream;
       get maxPerTick() {
         return this._stream?.maxPerTick ?? 32
       }
-      set maxPerTick(mm) {
-        (this._stream ??= Sx()).maxPerTick = mm
+      set maxPerTick(DD) {
+        (this._stream ??= NE()).maxPerTick = DD
       }
       get priority() {
         return this._stream?.priority
       }
-      set priority(mm) {
-        (this._stream ??= Sx()).priority = mm
+      set priority(DD) {
+        (this._stream ??= NE()).priority = DD
       }
       get $indexes() {
         return this.journal.keyByIndex
@@ -4506,30 +4506,30 @@ export const modules = {
       get _collectionIndexes() {
         return this.journal.indexByKey
       }
-      static[cm] = NQ;
-      static[Km] = CQ;
-      static COLLECTION_KIND = MQ;
-      static[ym](mm, xm, Qm) {
-        if (!Qm || "string" === typeof mm[Dm]) return !0;
-        const am = mm[em](xm) ?? mm.journal.snapshotAt(xm);
-        return Qm.isChangeTreeVisible(am[Vm])
+      static[sD] = Ja;
+      static[ID] = ga;
+      static COLLECTION_KIND = za;
+      static[uD](DD, ED, aD) {
+        if (!aD || "string" === typeof DD[jD]) return !0;
+        const cD = DD[yD](ED) ?? DD.journal.snapshotAt(ED);
+        return aD.isChangeTreeVisible(cD[FD])
       }
-      static is(mm) {
-        return void 0 !== mm.map
+      static is(DD) {
+        return void 0 !== DD.map
       }
-      constructor(mm) {
-        if (Object.defineProperty(this, Vm, {
-            value: new sQ(this),
+      constructor(DD) {
+        if (Object.defineProperty(this, FD, {
+            value: new Ha(this),
             enumerable: !1,
             writable: !0
-          }), this[Dm] = void 0, mm)
-          if (mm instanceof Map || mm instanceof Oa) mm.forEach(((mm, xm) => this.set(xm, mm)));
+          }), this[jD] = void 0, DD)
+          if (DD instanceof Map || DD instanceof mc) DD.forEach(((DD, ED) => this.set(ED, DD)));
           else
-            for (const xm in mm) this.set(xm, mm[xm])
+            for (const ED in DD) this.set(ED, DD[ED])
       }
       static initializeForDecoder() {
-        const mm = Object.create(Oa.prototype);
-        return mm.$items = new Map, mm.journal = new Xa, mm[Dm] = void 0, fQ(mm), mm
+        const DD = Object.create(mc.prototype);
+        return DD.$items = new Map, DD.journal = new cc, DD[jD] = void 0, ra(DD), DD
       } [Symbol.iterator]() {
         return this.$items[Symbol.iterator]()
       }
@@ -4537,61 +4537,61 @@ export const modules = {
         return this.$items[Symbol.toStringTag]
       }
       static get[Symbol.species]() {
-        return Oa
+        return mc
       }
-      set(mm, xm) {
-        if (void 0 === xm || null === xm) throw new Error(`MapSchema#set('${mm}', ${xm}): trying to set ${xm} value on '${mm}'.`);
-        "object" === typeof xm && this[Dm] && ma(xm, this[Dm], this, mm), mm = mm.toString();
-        const Qm = this[Vm],
-          am = void 0 !== xm[Vm],
-          Om = this.journal;
-        let nm, gm = Om.indexOf(mm);
-        if (void 0 !== gm) {
-          nm = Xm.REPLACE;
-          const Qm = this.$items.get(mm);
-          if (Qm === xm) return;
-          am && (nm = Xm.DELETE_AND_ADD, void 0 !== Qm && Qm[Vm].root?.remove(Qm[Vm])), void 0 !== Om.snapshotAt(gm) && Om.forgetSnapshot(gm)
-        } else gm = Om.assign(mm), nm = Xm.ADD;
-        return this.$items.set(mm, xm), nm === Xm.ADD && Qm.isStreamCollection ? void 0 !== Qm.root && rx(this, Qm.root, gm) : Qm.change(gm, nm), am && xm[Vm].setParent(this, Qm.root, gm), this
+      set(DD, ED) {
+        if (void 0 === ED || null === ED) throw new Error(`MapSchema#set('${DD}', ${ED}): trying to set ${ED} value on '${DD}'.`);
+        "object" === typeof ED && this[jD] && da(ED, this[jD], this, DD), DD = DD.toString();
+        const aD = this[FD],
+          cD = void 0 !== ED[FD],
+          kD = this.journal;
+        let TD, vD = kD.indexOf(DD);
+        if (void 0 !== vD) {
+          TD = mD.REPLACE;
+          const aD = this.$items.get(DD);
+          if (aD === ED) return;
+          cD && (TD = mD.DELETE_AND_ADD, void 0 !== aD && aD[FD].root?.remove(aD[FD])), void 0 !== kD.snapshotAt(vD) && kD.forgetSnapshot(vD)
+        } else vD = kD.assign(DD), TD = mD.ADD;
+        return this.$items.set(DD, ED), TD === mD.ADD && aD.isStreamCollection ? void 0 !== aD.root && tE(this, aD.root, vD) : aD.change(vD, TD), cD && ED[FD].setParent(this, aD.root, vD), this
       }
-      get(mm) {
-        return this.$items.get(mm)
+      get(DD) {
+        return this.$items.get(DD)
       }
-      getOrInsert(mm, xm) {
-        return this.$items.has(mm) ? this.$items.get(mm) : (this.set(mm, xm), xm)
+      getOrInsert(DD, ED) {
+        return this.$items.has(DD) ? this.$items.get(DD) : (this.set(DD, ED), ED)
       }
-      getOrInsertComputed(mm, xm) {
-        if (this.$items.has(mm)) return this.$items.get(mm);
-        const Qm = xm(mm);
-        return this.set(mm, Qm), Qm
+      getOrInsertComputed(DD, ED) {
+        if (this.$items.has(DD)) return this.$items.get(DD);
+        const aD = ED(DD);
+        return this.set(DD, aD), aD
       }
-      delete(mm) {
-        if (!this.$items.has(mm)) return !1;
-        const xm = this.journal.indexOf(mm),
-          Qm = this.$items.get(mm),
-          am = this[Vm];
-        if (am.isStreamCollection) {
-          const Xm = am.root;
-          let Om = !1;
-          return void 0 !== Xm && (Om = dx(this, Xm, this[gm], xm)), void 0 !== Qm?.[Vm] && Xm?.remove(Qm[Vm]), this.$items.delete(mm), Om || this.journal.snapshot(xm, Qm), !0
+      delete(DD) {
+        if (!this.$items.has(DD)) return !1;
+        const ED = this.journal.indexOf(DD),
+          aD = this.$items.get(DD),
+          cD = this[FD];
+        if (cD.isStreamCollection) {
+          const mD = cD.root;
+          let kD = !1;
+          return void 0 !== mD && (kD = KE(this, mD, this[vD], ED)), void 0 !== aD?.[FD] && mD?.remove(aD[FD]), this.$items.delete(DD), kD || this.journal.snapshot(ED, aD), !0
         }
-        return this.journal.snapshot(xm, Qm), am.delete(xm), this.$items.delete(mm)
+        return this.journal.snapshot(ED, aD), cD.delete(ED), this.$items.delete(DD)
       }
       clear() {
-        const mm = this[Vm];
-        mm.discard(), mm.forEachChild(((xm, Qm) => {
-          mm.root?.remove(xm)
-        })), this.journal.reset(), this.$items.clear(), mm.operation(Xm.CLEAR)
-      } [tm]() {
-        const mm = this[Vm];
-        if (mm.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed MapSchema (pooling not supported).");
-        this.$items.forEach((mm => mm?.[tm]?.())), this.$items.clear(), this.journal.reset(), mm.recycle(), this[gm] = void 0
+        const DD = this[FD];
+        DD.discard(), DD.forEachChild(((ED, aD) => {
+          DD.root?.remove(ED)
+        })), this.journal.reset(), this.$items.clear(), DD.operation(mD.CLEAR)
+      } [bD]() {
+        const DD = this[FD];
+        if (DD.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed MapSchema (pooling not supported).");
+        this.$items.forEach((DD => DD?.[bD]?.())), this.$items.clear(), this.journal.reset(), DD.recycle(), this[vD] = void 0
       }
-      has(mm) {
-        return this.$items.has(mm)
+      has(DD) {
+        return this.$items.has(DD)
       }
-      forEach(mm) {
-        this.$items.forEach(mm)
+      forEach(DD) {
+        this.$items.forEach(DD)
       }
       entries() {
         return this.$items.entries()
@@ -4606,69 +4606,69 @@ export const modules = {
         return this.$items.size
       }
       pauseTracking() {
-        this[Vm].pause()
+        this[FD].pause()
       }
       resumeTracking() {
-        this[Vm].resume()
+        this[FD].resume()
       }
-      untracked(mm) {
-        return this[Vm].untracked(mm)
+      untracked(DD) {
+        return this[FD].untracked(DD)
       }
       get isTrackingPaused() {
-        return this[Vm].paused
+        return this[FD].paused
       }
-      setIndex(mm, xm) {
-        this.journal.setIndex(mm, xm)
+      setIndex(DD, ED) {
+        this.journal.setIndex(DD, ED)
       }
-      getIndex(mm) {
-        return this.journal.keyOf(mm)
-      } [em](mm) {
-        const xm = this.journal.keyOf(mm);
-        return void 0 !== xm ? this.$items.get(xm) : void 0
-      } [Fm](mm) {
-        const xm = this.journal.keyOf(mm);
-        void 0 !== xm && (this.$items.delete(xm), this.journal.keyByIndex.delete(mm))
-      } [bm](mm, xm, Qm) {
-        let am = null;
-        if (this.$items.forEach(((Xm, Om) => {
-            mm.has(Om) ? Qm(Xm) : ((am ??= new Set).add(Om), xm(Xm, Om))
-          })), null !== am) {
-          am.forEach((mm => {
-            this.$items.delete(mm), delete this.journal.indexByKey[mm]
+      getIndex(DD) {
+        return this.journal.keyOf(DD)
+      } [yD](DD) {
+        const ED = this.journal.keyOf(DD);
+        return void 0 !== ED ? this.$items.get(ED) : void 0
+      } [SD](DD) {
+        const ED = this.journal.keyOf(DD);
+        void 0 !== ED && (this.$items.delete(ED), this.journal.keyByIndex.delete(DD))
+      } [CD](DD, ED, aD) {
+        let cD = null;
+        if (this.$items.forEach(((mD, kD) => {
+            DD.has(kD) ? aD(mD) : ((cD ??= new Set).add(kD), ED(mD, kD))
+          })), null !== cD) {
+          cD.forEach((DD => {
+            this.$items.delete(DD), delete this.journal.indexByKey[DD]
           }));
-          const mm = [];
-          this.journal.keyByIndex.forEach(((xm, Qm) => {
-            am.has(xm) && mm.push(Qm)
+          const DD = [];
+          this.journal.keyByIndex.forEach(((ED, aD) => {
+            cD.has(ED) && DD.push(aD)
           }));
-          for (let xm = 0; xm < mm.length; xm++) this.journal.keyByIndex.delete(mm[xm])
+          for (let ED = 0; ED < DD.length; ED++) this.journal.keyByIndex.delete(DD[ED])
         }
-      } [Pm]() {
+      } [eD]() {
         this.journal.cleanupAfterEncode()
       }
-      _dropView(mm) {
-        hx(this, mm)
+      _dropView(DD) {
+        qE(this, DD)
       }
       _unregister() {}
       toJSON() {
-        return Object.fromEntries(Array.from(this, (mm => {
-          let [xm, Qm] = mm;
-          return [xm, "function" === typeof Qm.toJSON ? Qm.toJSON() : Qm]
+        return Object.fromEntries(Array.from(this, (DD => {
+          let [ED, aD] = DD;
+          return [ED, "function" === typeof aD.toJSON ? aD.toJSON() : aD]
         })))
       }
-      clone(mm) {
-        let xm;
-        return mm ? xm = Object.assign(new Oa, this) : (xm = new Oa, this.forEach(((mm, Qm) => {
-          mm[Vm] ? xm.set(Qm, mm.clone()) : xm.set(Qm, mm)
-        }))), xm
+      clone(DD) {
+        let ED;
+        return DD ? ED = Object.assign(new mc, this) : (ED = new mc, this.forEach(((DD, aD) => {
+          DD[FD] ? ED.set(aD, DD.clone()) : ED.set(aD, DD)
+        }))), ED
       }
     }
-    Zx("map", {
-      constructor: Oa
+    ME("map", {
+      constructor: mc
     });
-    class na {
-      [Vm];
-      [gm];
-      [Dm];
+    class kc {
+      [FD];
+      [vD];
+      [jD];
       $items = new Map;
       deletedItems = {};
       $refId = 0;
@@ -4676,79 +4676,79 @@ export const modules = {
       get maxPerTick() {
         return this._stream?.maxPerTick ?? 32
       }
-      set maxPerTick(mm) {
-        (this._stream ??= Sx()).maxPerTick = mm
+      set maxPerTick(DD) {
+        (this._stream ??= NE()).maxPerTick = DD
       }
       get priority() {
         return this._stream?.priority
       }
-      set priority(mm) {
-        (this._stream ??= Sx()).priority = mm
+      set priority(DD) {
+        (this._stream ??= NE()).priority = DD
       }
-      static[cm] = wQ;
-      static[Km] = CQ;
-      static COLLECTION_KIND = jQ;
-      static[ym](mm, xm, Qm) {
-        return !Qm || "string" === typeof mm[Dm] || Qm.isChangeTreeVisible((mm[em](xm) ?? mm.deletedItems[xm])[Vm])
+      static[sD] = Ra;
+      static[ID] = ga;
+      static COLLECTION_KIND = ha;
+      static[uD](DD, ED, aD) {
+        return !aD || "string" === typeof DD[jD] || aD.isChangeTreeVisible((DD[yD](ED) ?? DD.deletedItems[ED])[FD])
       }
-      static is(mm) {
-        return void 0 !== mm.collection
+      static is(DD) {
+        return void 0 !== DD.collection
       }
-      constructor(mm) {
-        Object.defineProperty(this, Vm, {
-          value: new sQ(this),
+      constructor(DD) {
+        Object.defineProperty(this, FD, {
+          value: new Ha(this),
           enumerable: !1,
           writable: !0
-        }), this[Dm] = void 0, mm && mm.forEach((mm => this.add(mm)))
+        }), this[jD] = void 0, DD && DD.forEach((DD => this.add(DD)))
       }
       static initializeForDecoder() {
-        const mm = Object.create(na.prototype);
-        return mm.$items = new Map, mm.deletedItems = {}, mm.$refId = 0, mm[Dm] = void 0, fQ(mm), mm
+        const DD = Object.create(kc.prototype);
+        return DD.$items = new Map, DD.deletedItems = {}, DD.$refId = 0, DD[jD] = void 0, ra(DD), DD
       }
-      add(mm) {
-        const xm = this.$refId++,
-          Qm = this[Vm];
-        return this.$items.set(xm, mm), Qm.isStreamCollection ? void 0 !== Qm.root && rx(this, Qm.root, xm) : Qm.change(xm), void 0 !== mm[Vm] && mm[Vm].setParent(this, Qm.root, xm), xm
+      add(DD) {
+        const ED = this.$refId++,
+          aD = this[FD];
+        return this.$items.set(ED, DD), aD.isStreamCollection ? void 0 !== aD.root && tE(this, aD.root, ED) : aD.change(ED), void 0 !== DD[FD] && DD[FD].setParent(this, aD.root, ED), ED
       }
-      at(mm) {
-        const xm = Array.from(this.$items.keys())[mm];
-        return this.$items.get(xm)
+      at(DD) {
+        const ED = Array.from(this.$items.keys())[DD];
+        return this.$items.get(ED)
       }
       entries() {
         return this.$items.entries()
       }
-      delete(mm) {
-        const xm = this.$items.entries();
-        let Qm, am;
+      delete(DD) {
+        const ED = this.$items.entries();
+        let aD, cD;
         for (;
-          (am = xm.next()) && !am.done;)
-          if (mm === am.value[1]) {
-            Qm = am.value[0];
+          (cD = ED.next()) && !cD.done;)
+          if (DD === cD.value[1]) {
+            aD = cD.value[0];
             break
-          } if (void 0 === Qm) return !1;
-        const Xm = this[Vm];
-        if (Xm.isStreamCollection) {
-          const mm = Xm.root,
-            xm = this.$items.get(Qm);
-          return void 0 !== mm && dx(this, mm, this[gm], Qm), void 0 !== xm?.[Vm] && mm?.remove(xm[Vm]), this.deletedItems[Qm] = xm, this.$items.delete(Qm)
+          } if (void 0 === aD) return !1;
+        const mD = this[FD];
+        if (mD.isStreamCollection) {
+          const DD = mD.root,
+            ED = this.$items.get(aD);
+          return void 0 !== DD && KE(this, DD, this[vD], aD), void 0 !== ED?.[FD] && DD?.remove(ED[FD]), this.deletedItems[aD] = ED, this.$items.delete(aD)
         }
-        return this.deletedItems[Qm] = Xm.delete(Qm), this.$items.delete(Qm)
+        return this.deletedItems[aD] = mD.delete(aD), this.$items.delete(aD)
       }
       clear() {
-        const mm = this[Vm];
-        mm.discard(), mm.forEachChild(((xm, Qm) => {
-          mm.root?.remove(xm)
-        })), this.$items.clear(), mm.operation(Xm.CLEAR)
-      } [tm]() {
-        const mm = this[Vm];
-        if (mm.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed CollectionSchema (pooling not supported).");
-        this.$items.forEach((mm => mm?.[tm]?.())), this.$items.clear(), this.deletedItems = {}, this.$refId = 0, mm.recycle(), this[gm] = void 0
+        const DD = this[FD];
+        DD.discard(), DD.forEachChild(((ED, aD) => {
+          DD.root?.remove(ED)
+        })), this.$items.clear(), DD.operation(mD.CLEAR)
+      } [bD]() {
+        const DD = this[FD];
+        if (DD.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed CollectionSchema (pooling not supported).");
+        this.$items.forEach((DD => DD?.[bD]?.())), this.$items.clear(), this.deletedItems = {}, this.$refId = 0, DD.recycle(), this[vD] = void 0
       }
-      has(mm) {
-        return Array.from(this.$items.values()).some((xm => xm === mm))
+      has(DD) {
+        return Array.from(this.$items.values()).some((ED => ED === DD))
       }
-      forEach(mm) {
-        this.$items.forEach(((xm, Qm, am) => mm(xm, Qm, this)))
+      forEach(DD) {
+        this.$items.forEach(((ED, aD, cD) => DD(ED, aD, this)))
       }
       values() {
         return this.$items.values()
@@ -4757,62 +4757,62 @@ export const modules = {
         return this.$items.size
       }
       pauseTracking() {
-        this[Vm].pause()
+        this[FD].pause()
       }
       resumeTracking() {
-        this[Vm].resume()
+        this[FD].resume()
       }
-      untracked(mm) {
-        return this[Vm].untracked(mm)
+      untracked(DD) {
+        return this[FD].untracked(DD)
       }
       get isTrackingPaused() {
-        return this[Vm].paused
+        return this[FD].paused
       } [Symbol.iterator]() {
         return this.$items.values()
       }
-      setIndex(mm, xm) {}
-      getIndex(mm) {
-        return mm
-      } [em](mm) {
-        return this.$items.get(mm)
-      } [Fm](mm) {
-        this.$items.delete(mm)
-      } [bm](mm, xm, Qm) {
-        let am = null;
-        if (this.$items.forEach(((Xm, Om) => {
-            mm.has(Om) ? Qm(Xm) : ((am ??= []).push(Om), xm(Xm, Om))
-          })), null !== am)
-          for (let Xm = 0; Xm < am.length; Xm++) this[Fm](am[Xm])
-      } [Pm]() {
-        for (const mm in this.deletedItems) delete this.deletedItems[mm]
+      setIndex(DD, ED) {}
+      getIndex(DD) {
+        return DD
+      } [yD](DD) {
+        return this.$items.get(DD)
+      } [SD](DD) {
+        this.$items.delete(DD)
+      } [CD](DD, ED, aD) {
+        let cD = null;
+        if (this.$items.forEach(((mD, kD) => {
+            DD.has(kD) ? aD(mD) : ((cD ??= []).push(kD), ED(mD, kD))
+          })), null !== cD)
+          for (let mD = 0; mD < cD.length; mD++) this[SD](cD[mD])
+      } [eD]() {
+        for (const DD in this.deletedItems) delete this.deletedItems[DD]
       }
-      _dropView(mm) {
-        hx(this, mm)
+      _dropView(DD) {
+        qE(this, DD)
       }
       _unregister() {}
       toArray() {
         return Array.from(this.$items.values())
       }
       toJSON() {
-        const mm = [];
-        return this.forEach(((xm, Qm) => {
-          mm.push("function" === typeof xm.toJSON ? xm.toJSON() : xm)
-        })), mm
+        const DD = [];
+        return this.forEach(((ED, aD) => {
+          DD.push("function" === typeof ED.toJSON ? ED.toJSON() : ED)
+        })), DD
       }
-      clone(mm) {
-        let xm;
-        return mm ? xm = Object.assign(new na, this) : (xm = new na, this.forEach((mm => {
-          mm[Vm] ? xm.add(mm.clone()) : xm.add(mm)
-        }))), xm
+      clone(DD) {
+        let ED;
+        return DD ? ED = Object.assign(new kc, this) : (ED = new kc, this.forEach((DD => {
+          DD[FD] ? ED.add(DD.clone()) : ED.add(DD)
+        }))), ED
       }
     }
-    Zx("collection", {
-      constructor: na
+    ME("collection", {
+      constructor: kc
     });
-    class ga {
-      [Vm];
-      [gm];
-      [Dm];
+    class Tc {
+      [FD];
+      [vD];
+      [jD];
       $items = new Map;
       deletedItems = {};
       $refId = 0;
@@ -4820,81 +4820,81 @@ export const modules = {
       get maxPerTick() {
         return this._stream?.maxPerTick ?? 32
       }
-      set maxPerTick(mm) {
-        (this._stream ??= Sx()).maxPerTick = mm
+      set maxPerTick(DD) {
+        (this._stream ??= NE()).maxPerTick = DD
       }
       get priority() {
         return this._stream?.priority
       }
-      set priority(mm) {
-        (this._stream ??= Sx()).priority = mm
+      set priority(DD) {
+        (this._stream ??= NE()).priority = DD
       }
-      static[cm] = wQ;
-      static[Km] = CQ;
-      static COLLECTION_KIND = WQ;
-      static[ym](mm, xm, Qm) {
-        return !Qm || "string" === typeof mm[Dm] || Qm.isVisible((mm[em](xm) ?? mm.deletedItems[xm])[Vm])
+      static[sD] = Ra;
+      static[ID] = ga;
+      static COLLECTION_KIND = la;
+      static[uD](DD, ED, aD) {
+        return !aD || "string" === typeof DD[jD] || aD.isVisible((DD[yD](ED) ?? DD.deletedItems[ED])[FD])
       }
-      static is(mm) {
-        return void 0 !== mm.set
+      static is(DD) {
+        return void 0 !== DD.set
       }
-      constructor(mm) {
-        Object.defineProperty(this, Vm, {
-          value: new sQ(this),
+      constructor(DD) {
+        Object.defineProperty(this, FD, {
+          value: new Ha(this),
           enumerable: !1,
           writable: !0
-        }), this[Dm] = void 0, mm && mm.forEach((mm => this.add(mm)))
+        }), this[jD] = void 0, DD && DD.forEach((DD => this.add(DD)))
       }
       static initializeForDecoder() {
-        const mm = Object.create(ga.prototype);
-        return mm.$items = new Map, mm.deletedItems = {}, mm.$refId = 0, mm[Dm] = void 0, fQ(mm), mm
+        const DD = Object.create(Tc.prototype);
+        return DD.$items = new Map, DD.deletedItems = {}, DD.$refId = 0, DD[jD] = void 0, ra(DD), DD
       }
-      add(mm) {
-        if (this.has(mm)) return !1;
-        const xm = this.$refId++,
-          Qm = this[Vm];
-        return this.$items.set(xm, mm), Qm.isStreamCollection ? void 0 !== Qm.root && rx(this, Qm.root, xm) : Qm.change(xm, Xm.ADD), void 0 !== mm[Vm] && mm[Vm].setParent(this, Qm.root, xm), xm
+      add(DD) {
+        if (this.has(DD)) return !1;
+        const ED = this.$refId++,
+          aD = this[FD];
+        return this.$items.set(ED, DD), aD.isStreamCollection ? void 0 !== aD.root && tE(this, aD.root, ED) : aD.change(ED, mD.ADD), void 0 !== DD[FD] && DD[FD].setParent(this, aD.root, ED), ED
       }
       entries() {
         return this.$items.entries()
       }
-      delete(mm) {
-        const xm = this.$items.entries();
-        let Qm, am;
+      delete(DD) {
+        const ED = this.$items.entries();
+        let aD, cD;
         for (;
-          (am = xm.next()) && !am.done;)
-          if (mm === am.value[1]) {
-            Qm = am.value[0];
+          (cD = ED.next()) && !cD.done;)
+          if (DD === cD.value[1]) {
+            aD = cD.value[0];
             break
-          } if (void 0 === Qm) return !1;
-        const Xm = this[Vm];
-        if (Xm.isStreamCollection) {
-          const mm = Xm.root,
-            xm = this.$items.get(Qm);
-          return void 0 !== mm && dx(this, mm, this[gm], Qm), void 0 !== xm?.[Vm] && mm?.remove(xm[Vm]), this.deletedItems[Qm] = xm, this.$items.delete(Qm)
+          } if (void 0 === aD) return !1;
+        const mD = this[FD];
+        if (mD.isStreamCollection) {
+          const DD = mD.root,
+            ED = this.$items.get(aD);
+          return void 0 !== DD && KE(this, DD, this[vD], aD), void 0 !== ED?.[FD] && DD?.remove(ED[FD]), this.deletedItems[aD] = ED, this.$items.delete(aD)
         }
-        return this.deletedItems[Qm] = Xm.delete(Qm), this.$items.delete(Qm)
+        return this.deletedItems[aD] = mD.delete(aD), this.$items.delete(aD)
       }
       clear() {
-        const mm = this[Vm];
-        mm.discard(), this.$items.clear(), mm.operation(Xm.CLEAR)
-      } [tm]() {
-        const mm = this[Vm];
-        if (mm.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed SetSchema (pooling not supported).");
-        this.$items.forEach((mm => mm?.[tm]?.())), this.$items.clear(), this.deletedItems = {}, this.$refId = 0, mm.recycle(), this[gm] = void 0
+        const DD = this[FD];
+        DD.discard(), this.$items.clear(), DD.operation(mD.CLEAR)
+      } [bD]() {
+        const DD = this[FD];
+        if (DD.isStreamCollection) throw new Error("@colyseus/schema: cannot reset a streamed SetSchema (pooling not supported).");
+        this.$items.forEach((DD => DD?.[bD]?.())), this.$items.clear(), this.deletedItems = {}, this.$refId = 0, DD.recycle(), this[vD] = void 0
       }
-      has(mm) {
-        const xm = this.$items.values();
-        let Qm, am = !1;
+      has(DD) {
+        const ED = this.$items.values();
+        let aD, cD = !1;
         for (;
-          (Qm = xm.next()) && !Qm.done;)
-          if (mm === Qm.value) {
-            am = !0;
+          (aD = ED.next()) && !aD.done;)
+          if (DD === aD.value) {
+            cD = !0;
             break
-          } return am
+          } return cD
       }
-      forEach(mm) {
-        this.$items.forEach(((xm, Qm, am) => mm(xm, Qm, this)))
+      forEach(DD) {
+        this.$items.forEach(((ED, aD, cD) => DD(ED, aD, this)))
       }
       values() {
         return this.$items.values()
@@ -4903,62 +4903,62 @@ export const modules = {
         return this.$items.size
       }
       pauseTracking() {
-        this[Vm].pause()
+        this[FD].pause()
       }
       resumeTracking() {
-        this[Vm].resume()
+        this[FD].resume()
       }
-      untracked(mm) {
-        return this[Vm].untracked(mm)
+      untracked(DD) {
+        return this[FD].untracked(DD)
       }
       get isTrackingPaused() {
-        return this[Vm].paused
+        return this[FD].paused
       } [Symbol.iterator]() {
         return this.$items.values()
       }
-      setIndex(mm, xm) {}
-      getIndex(mm) {
-        return mm
-      } [em](mm) {
-        return this.$items.get(mm)
-      } [Fm](mm) {
-        this.$items.delete(mm)
-      } [bm](mm, xm, Qm) {
-        let am = null;
-        if (this.$items.forEach(((Xm, Om) => {
-            mm.has(Om) ? Qm(Xm) : ((am ??= []).push(Om), xm(Xm, Om))
-          })), null !== am)
-          for (let Xm = 0; Xm < am.length; Xm++) this[Fm](am[Xm])
-      } [Pm]() {
-        for (const mm in this.deletedItems) delete this.deletedItems[mm]
+      setIndex(DD, ED) {}
+      getIndex(DD) {
+        return DD
+      } [yD](DD) {
+        return this.$items.get(DD)
+      } [SD](DD) {
+        this.$items.delete(DD)
+      } [CD](DD, ED, aD) {
+        let cD = null;
+        if (this.$items.forEach(((mD, kD) => {
+            DD.has(kD) ? aD(mD) : ((cD ??= []).push(kD), ED(mD, kD))
+          })), null !== cD)
+          for (let mD = 0; mD < cD.length; mD++) this[SD](cD[mD])
+      } [eD]() {
+        for (const DD in this.deletedItems) delete this.deletedItems[DD]
       }
-      _dropView(mm) {
-        hx(this, mm)
+      _dropView(DD) {
+        qE(this, DD)
       }
       _unregister() {}
       toArray() {
         return Array.from(this.$items.values())
       }
       toJSON() {
-        const mm = [];
-        return this.forEach(((xm, Qm) => {
-          mm.push("function" === typeof xm.toJSON ? xm.toJSON() : xm)
-        })), mm
+        const DD = [];
+        return this.forEach(((ED, aD) => {
+          DD.push("function" === typeof ED.toJSON ? ED.toJSON() : ED)
+        })), DD
       }
-      clone(mm) {
-        let xm;
-        return mm ? xm = Object.assign(new ga, this) : (xm = new ga, this.forEach((mm => {
-          mm[Vm] ? xm.add(mm.clone()) : xm.add(mm)
-        }))), xm
+      clone(DD) {
+        let ED;
+        return DD ? ED = Object.assign(new Tc, this) : (ED = new Tc, this.forEach((DD => {
+          DD[FD] ? ED.add(DD.clone()) : ED.add(DD)
+        }))), ED
       }
     }
-    Zx("set", {
-      constructor: ga
+    ME("set", {
+      constructor: Tc
     });
-    class Ya {
-      [Vm];
-      [gm];
-      [Dm];
+    class vc {
+      [FD];
+      [vD];
+      [jD];
       $items = new Map;
       $nextPosition = 0;
       _itemIndex = new Map;
@@ -4966,81 +4966,81 @@ export const modules = {
       get maxPerTick() {
         return this._stream?.maxPerTick ?? 32
       }
-      set maxPerTick(mm) {
-        (this._stream ??= Sx()).maxPerTick = mm
+      set maxPerTick(DD) {
+        (this._stream ??= NE()).maxPerTick = DD
       }
       get priority() {
         return this._stream?.priority
       }
-      set priority(mm) {
-        (this._stream ??= Sx()).priority = mm
+      set priority(DD) {
+        (this._stream ??= NE()).priority = DD
       }
       static $isStream = !0;
-      static[cm] = wQ;
-      static[Km] = CQ;
-      static COLLECTION_KIND = qQ;
-      static[ym](mm, xm, Qm) {
-        if (!Qm) return !0;
-        const am = mm[em](xm);
-        return void 0 !== am && Qm.isVisible(am[Vm])
+      static[sD] = Ra;
+      static[ID] = ga;
+      static COLLECTION_KIND = Ya;
+      static[uD](DD, ED, aD) {
+        if (!aD) return !0;
+        const cD = DD[yD](ED);
+        return void 0 !== cD && aD.isVisible(cD[FD])
       }
-      static is(mm) {
-        return mm && void 0 !== mm.stream
+      static is(DD) {
+        return DD && void 0 !== DD.stream
       }
       constructor() {
-        Object.defineProperty(this, Vm, {
-          value: new sQ(this),
+        Object.defineProperty(this, FD, {
+          value: new Ha(this),
           enumerable: !1,
           writable: !0
-        }), this[Dm] = void 0
+        }), this[jD] = void 0
       }
       static initializeForDecoder() {
-        const mm = Object.create(Ya.prototype);
-        return mm.$items = new Map, mm.$nextPosition = 0, mm._itemIndex = new Map, mm[Dm] = void 0, fQ(mm), mm
+        const DD = Object.create(vc.prototype);
+        return DD.$items = new Map, DD.$nextPosition = 0, DD._itemIndex = new Map, DD[jD] = void 0, ra(DD), DD
       }
-      add(mm) {
-        if (this._itemIndex.has(mm)) return -1;
-        const xm = this.$nextPosition++;
-        this.$items.set(xm, mm), this._itemIndex.set(mm, xm);
-        const Qm = this[Vm].root;
-        return void 0 !== mm[Vm] && mm[Vm].setParent(this, Qm, xm), void 0 !== Qm && rx(this, Qm, xm), xm
+      add(DD) {
+        if (this._itemIndex.has(DD)) return -1;
+        const ED = this.$nextPosition++;
+        this.$items.set(ED, DD), this._itemIndex.set(DD, ED);
+        const aD = this[FD].root;
+        return void 0 !== DD[FD] && DD[FD].setParent(this, aD, ED), void 0 !== aD && tE(this, aD, ED), ED
       }
-      remove(mm) {
-        const xm = this._itemIndex.get(mm);
-        if (void 0 === xm) return !1;
-        this._itemIndex.delete(mm), this.$items.delete(xm);
-        const Qm = this[Vm].root;
-        return void 0 !== Qm && (dx(this, Qm, this[gm], xm), void 0 !== mm[Vm] && Qm.remove(mm[Vm])), !0
+      remove(DD) {
+        const ED = this._itemIndex.get(DD);
+        if (void 0 === ED) return !1;
+        this._itemIndex.delete(DD), this.$items.delete(ED);
+        const aD = this[FD].root;
+        return void 0 !== aD && (KE(this, aD, this[vD], ED), void 0 !== DD[FD] && aD.remove(DD[FD])), !0
       }
-      has(mm) {
-        return this._itemIndex.has(mm)
+      has(DD) {
+        return this._itemIndex.has(DD)
       }
       clear() {
-        const mm = this[Vm].root;
-        if (void 0 !== mm) {
-          ! function(mm, xm, Qm) {
-            const am = mm._stream;
-            if (void 0 !== am) {
-              am.broadcastPending.clear();
-              for (const mm of am.sentBroadcast) am.broadcastDeletes.add(mm);
-              am.sentBroadcast.clear(), xm.forEachActiveView((mm => {
-                am.pendingByView.get(mm.id)?.clear();
-                const xm = am.sentByView.get(mm.id);
-                if (void 0 !== xm && xm.size > 0) {
-                  let am = mm.changes.get(Qm);
-                  void 0 === am && (am = new Map, mm.changes.set(Qm, am));
-                  for (const mm of xm) am.set(mm, Xm.DELETE);
-                  xm.clear()
+        const DD = this[FD].root;
+        if (void 0 !== DD) {
+          ! function(DD, ED, aD) {
+            const cD = DD._stream;
+            if (void 0 !== cD) {
+              cD.broadcastPending.clear();
+              for (const DD of cD.sentBroadcast) cD.broadcastDeletes.add(DD);
+              cD.sentBroadcast.clear(), ED.forEachActiveView((DD => {
+                cD.pendingByView.get(DD.id)?.clear();
+                const ED = cD.sentByView.get(DD.id);
+                if (void 0 !== ED && ED.size > 0) {
+                  let cD = DD.changes.get(aD);
+                  void 0 === cD && (cD = new Map, DD.changes.set(aD, cD));
+                  for (const DD of ED) cD.set(DD, mD.DELETE);
+                  ED.clear()
                 }
               }))
             }
-          }(this, mm, this[gm]);
-          for (const xm of this.$items.values()) void 0 !== xm[Vm] && mm.remove(xm[Vm])
+          }(this, DD, this[vD]);
+          for (const ED of this.$items.values()) void 0 !== ED[FD] && DD.remove(ED[FD])
         }
         this.$items.clear(), this._itemIndex.clear()
       }
-      forEach(mm) {
-        for (const [xm, Qm] of this.$items) mm(Qm, xm, this)
+      forEach(DD) {
+        for (const [ED, aD] of this.$items) DD(aD, ED, this)
       }
       values() {
         return this.$items.values()
@@ -5056,43 +5056,43 @@ export const modules = {
       get length() {
         return this.$items.size
       }
-      setIndex(mm, xm) {}
-      getIndex(mm) {
-        return mm
-      } [em](mm) {
-        return this.$items.get(mm)
-      } [Fm](mm) {
-        const xm = this.$items.get(mm);
-        void 0 !== xm && (this._itemIndex.delete(xm), this.$items.delete(mm))
-      } [bm]() {} [Pm]() {}
+      setIndex(DD, ED) {}
+      getIndex(DD) {
+        return DD
+      } [yD](DD) {
+        return this.$items.get(DD)
+      } [SD](DD) {
+        const ED = this.$items.get(DD);
+        void 0 !== ED && (this._itemIndex.delete(ED), this.$items.delete(DD))
+      } [CD]() {} [eD]() {}
       toArray() {
         return Array.from(this.$items.values())
       }
       toJSON() {
-        const mm = [];
-        return this.forEach((xm => {
-          mm.push("function" === typeof xm?.toJSON ? xm.toJSON() : xm)
-        })), mm
+        const DD = [];
+        return this.forEach((ED => {
+          DD.push("function" === typeof ED?.toJSON ? ED.toJSON() : ED)
+        })), DD
       }
-      clone(mm) {
-        if (mm) {
-          return Object.assign(new Ya, this)
+      clone(DD) {
+        if (DD) {
+          return Object.assign(new vc, this)
         }
-        const xm = new Ya;
-        return xm.maxPerTick = this.maxPerTick, this.forEach((mm => {
-          xm.add("function" === typeof mm?.clone ? mm.clone() : mm)
-        })), xm
+        const ED = new vc;
+        return ED.maxPerTick = this.maxPerTick, this.forEach((DD => {
+          ED.add("function" === typeof DD?.clone ? DD.clone() : DD)
+        })), ED
       }
-      _dropView(mm) {
-        hx(this, mm)
+      _dropView(DD) {
+        qE(this, DD)
       }
       _unregister() {}
     }
-    Zx("stream", {
-      constructor: Ya
+    ME("stream", {
+      constructor: vc
     });
-    class va {
-      [Zm] = !0;
+    class nc {
+      [MD] = !0;
       _type;
       _default = void 0;
       _hasDefault = !1;
@@ -5106,14 +5106,14 @@ export const modules = {
       _optional = !1;
       _noSync = !1;
       _streamPriority = void 0;
-      constructor(mm) {
-        this._type = mm
+      constructor(DD) {
+        this._type = DD
       }
-      default (mm) {
-        return this._default = mm, this._hasDefault = !0, this
+      default (DD) {
+        return this._default = DD, this._hasDefault = !0, this
       }
-      view(mm) {
-        return this._view = mm ?? -1, this
+      view(DD) {
+        return this._view = DD ?? -1, this
       }
       unreliable() {
         return this._unreliable = !0, this
@@ -5128,16 +5128,16 @@ export const modules = {
         return this._noSync = !0, this
       }
       stream() {
-        const mm = this._type;
-        if (mm && "object" === typeof mm && void 0 !== mm.array) throw new Error(ox);
+        const DD = this._type;
+        if (DD && "object" === typeof DD && void 0 !== DD.array) throw new Error(PE);
         return this._stream = !0, this
       }
-      priority(mm) {
-        return this._streamPriority = mm, this
+      priority(DD) {
+        return this._streamPriority = DD, this
       }
       deprecated() {
-        let mm = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-        return this._deprecated = !0, this._deprecatedThrows = mm, this
+        let DD = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+        return this._deprecated = !0, this._deprecatedThrows = DD, this
       }
       optional() {
         return this._optional = !0, this
@@ -5161,135 +5161,135 @@ export const modules = {
       }
     }
 
-    function ca(mm) {
-      return null != mm && !0 === mm[Zm]
+    function sc(DD) {
+      return null != DD && !0 === DD[MD]
     }
 
-    function Ka(mm) {
-      return () => new va(mm)
+    function Ic(DD) {
+      return () => new nc(DD)
     }
 
-    function ya(mm) {
-      if (ca(mm)) {
-        const xm = mm._type;
-        throw new Error(`t.array/map/set/collection(): a t.* builder is not a valid element type \u2014 ${"string"===typeof xm?`use the type name instead: t.array("${xm}")`:'collections accept a Schema class or a primitive type name ("string", "number", \u2026)'}.`)
+    function uc(DD) {
+      if (sc(DD)) {
+        const ED = DD._type;
+        throw new Error(`t.array/map/set/collection(): a t.* builder is not a valid element type \u2014 ${"string"===typeof ED?`use the type name instead: t.array("${ED}")`:'collections accept a Schema class or a primitive type name ("string", "number", \u2026)'}.`)
       }
-      return mm
+      return DD
     }
 
-    function ea(mm) {
-      return new va({
-        quantized: Nx(mm)
+    function yc(DD) {
+      return new nc({
+        quantized: JE(DD)
       })
     }
-    const Fa = Object.freeze({
-        string: Ka("string"),
-        number: Ka("number"),
-        boolean: Ka("boolean"),
-        int8: Ka("int8"),
-        uint8: Ka("uint8"),
-        int16: Ka("int16"),
-        uint16: Ka("uint16"),
-        int32: Ka("int32"),
-        uint32: Ka("uint32"),
-        int64: Ka("int64"),
-        uint64: Ka("uint64"),
-        float32: Ka("float32"),
-        float64: Ka("float64"),
-        bigint64: Ka("bigint64"),
-        biguint64: Ka("biguint64"),
-        ref: mm => new va(mm),
-        array: mm => new va({
-          array: ya(mm)
+    const Sc = Object.freeze({
+        string: Ic("string"),
+        number: Ic("number"),
+        boolean: Ic("boolean"),
+        int8: Ic("int8"),
+        uint8: Ic("uint8"),
+        int16: Ic("int16"),
+        uint16: Ic("uint16"),
+        int32: Ic("int32"),
+        uint32: Ic("uint32"),
+        int64: Ic("int64"),
+        uint64: Ic("uint64"),
+        float32: Ic("float32"),
+        float64: Ic("float64"),
+        bigint64: Ic("bigint64"),
+        biguint64: Ic("biguint64"),
+        ref: DD => new nc(DD),
+        array: DD => new nc({
+          array: uc(DD)
         }),
-        map: mm => new va({
-          map: ya(mm)
+        map: DD => new nc({
+          map: uc(DD)
         }),
-        set: mm => new va({
-          set: ya(mm)
+        set: DD => new nc({
+          set: uc(DD)
         }),
-        collection: mm => new va({
-          collection: ya(mm)
+        collection: DD => new nc({
+          collection: uc(DD)
         }),
-        stream: mm => {
-          const xm = new va({
-            stream: ya(mm)
+        stream: DD => {
+          const ED = new nc({
+            stream: uc(DD)
           });
-          return xm._stream = !0, xm
+          return ED._stream = !0, ED
         },
-        quantized: ea,
-        angle: mm => ea({
+        quantized: yc,
+        angle: DD => yc({
           min: 0,
           max: 2 * Math.PI,
           mode: "wrap",
-          bits: mm?.bits ?? 16
+          bits: DD?.bits ?? 16
         })
       }),
-      ba = -1;
+      Cc = -1;
 
-    function Va(mm) {
-      return px.register(mm), mm
+    function Fc(DD) {
+      return xE.register(DD), DD
     }
 
-    function Da() {
-      let mm = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : ba;
-      return function(xm, Qm) {
-        const am = zx.initialize(xm.constructor);
-        zx.setTag(am, Qm, mm)
+    function jc() {
+      let DD = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Cc;
+      return function(ED, aD) {
+        const cD = UE.initialize(ED.constructor);
+        UE.setTag(cD, aD, DD)
       }
     }
 
-    function ua(mm, xm) {
-      const Qm = zx.initialize(mm.constructor);
-      zx.setUnreliable(Qm, xm)
+    function Vc(DD, ED) {
+      const aD = UE.initialize(DD.constructor);
+      UE.setUnreliable(aD, ED)
     }
 
-    function Pa(mm, xm) {
-      const Qm = zx.initialize(mm.constructor);
-      zx.setPatchOnly(Qm, xm)
+    function ec(DD, ED) {
+      const aD = UE.initialize(DD.constructor);
+      UE.setPatchOnly(aD, ED)
     }
 
-    function ta(mm, xm) {
-      const Qm = zx.initialize(mm.constructor);
-      zx.setFullStateOnly(Qm, xm)
+    function bc(DD, ED) {
+      const aD = UE.initialize(DD.constructor);
+      UE.setFullStateOnly(aD, ED)
     }
 
-    function Ja(mm, xm) {
-      return function(Qm, am) {
-        const Xm = Qm.constructor;
-        if (!mm) throw new Error(`${Xm.name}: @type() reference provided for "${am}" is undefined. Make sure you don't have any circular dependencies.`);
-        mm = Mx(mm, `${Xm.name}.${am}`), px.register(Xm);
-        const Om = Object.getPrototypeOf(Xm)[Symbol.metadata],
-          nm = zx.initialize(Xm);
-        let gm = nm[am];
-        if (void 0 !== nm[gm]) {
-          if (nm[gm].deprecated) return;
-          if (void 0 !== nm[gm].type) {
-            const mm = new Error(`@colyseus/schema: Duplicate '${am}' definition on '${Xm.name}'.\nCheck @type() annotation`);
-            throw new Error(`${mm.message} ${mm.stack.split("\n")[4].trim()}`)
+    function Wc(DD, ED) {
+      return function(aD, cD) {
+        const mD = aD.constructor;
+        if (!DD) throw new Error(`${mD.name}: @type() reference provided for "${cD}" is undefined. Make sure you don't have any circular dependencies.`);
+        DD = zE(DD, `${mD.name}.${cD}`), xE.register(mD);
+        const kD = Object.getPrototypeOf(mD)[Symbol.metadata],
+          TD = UE.initialize(mD);
+        let vD = TD[cD];
+        if (void 0 !== TD[vD]) {
+          if (TD[vD].deprecated) return;
+          if (void 0 !== TD[vD].type) {
+            const DD = new Error(`@colyseus/schema: Duplicate '${cD}' definition on '${mD.name}'.\nCheck @type() annotation`);
+            throw new Error(`${DD.message} ${DD.stack.split("\n")[4].trim()}`)
           }
-        } else gm = nm[Tm] ?? (Om && Om[Tm]) ?? -1, gm++;
-        if (xm && xm.manual) zx.addField(nm, gm, am, mm, {
+        } else vD = TD[GD] ?? (kD && kD[GD]) ?? -1, vD++;
+        if (ED && ED.manual) UE.addField(TD, vD, cD, DD, {
           enumerable: !0,
           configurable: !0,
           writable: !0
         });
         else {
           const {
-            complexTypeKlass: xm,
-            childType: Qm
-          } = lx(mm);
-          zx.addField(nm, gm, am, mm, Za(am, gm, Qm, xm))
+            complexTypeKlass: ED,
+            childType: aD
+          } = iE(DD);
+          UE.addField(TD, vD, cD, DD, Mc(cD, vD, aD, ED))
         }
-        nm[km][am] && Object.defineProperty(Qm, am, nm[km][am]), ("string" === typeof mm || wx(mm)) && (nm[Sm] || Object.defineProperty(nm, Sm, {
+        TD[AD][cD] && Object.defineProperty(aD, cD, TD[AD][cD]), ("string" === typeof DD || RE(DD)) && (TD[ND] || Object.defineProperty(TD, ND, {
           value: [],
           enumerable: !1,
           configurable: !0,
           writable: !0
-        }), nm[Sm][gm] = "string" === typeof mm ? Qx[mm] : Bx(mm.quantized))
+        }), TD[ND][vD] = "string" === typeof DD ? EE[DD] : LE(DD.quantized))
       }
     }
-    const Aa = {
+    const wc = {
       number: "number",
       int8: "number",
       uint8: "number",
@@ -5307,432 +5307,432 @@ export const modules = {
       boolean: "boolean"
     };
 
-    function Za(mm, xm, Qm, am) {
-      let Om;
-      return Om = am ? function(mm, xm, Qm, am) {
-        const Om = am.constructor === aa,
-          nm = am.constructor === Oa;
-        return function(mm) {
-          const am = this[Am],
-            gm = am[xm];
-          if (mm !== gm) {
-            if (void 0 !== mm && null !== mm) {
-              if (!Om || mm instanceof aa)
-                if (!nm || mm instanceof Oa) mm[Dm] = Qm;
+    function Mc(DD, ED, aD, cD) {
+      let kD;
+      return kD = cD ? function(DD, ED, aD, cD) {
+        const kD = cD.constructor === ac,
+          TD = cD.constructor === mc;
+        return function(DD) {
+          const cD = this[wD],
+            vD = cD[ED];
+          if (DD !== vD) {
+            if (void 0 !== DD && null !== DD) {
+              if (!kD || DD instanceof ac)
+                if (!TD || DD instanceof mc) DD[jD] = aD;
                 else {
-                  const xm = new Oa;
-                  if (xm[Dm] = Qm, mm instanceof Map) mm.forEach(((mm, Qm) => xm.set(Qm, mm)));
+                  const ED = new mc;
+                  if (ED[jD] = aD, DD instanceof Map) DD.forEach(((DD, aD) => ED.set(aD, DD)));
                   else
-                    for (const Qm in mm) xm.set(Qm, mm[Qm]);
-                  mm = xm
+                    for (const aD in DD) ED.set(aD, DD[aD]);
+                  DD = ED
                 }
               else {
-                const xm = new aa;
-                xm[Dm] = Qm, xm.push(...mm), mm = xm
+                const ED = new ac;
+                ED[jD] = aD, ED.push(...DD), DD = ED
               }
-              const am = this[Vm],
-                cm = this.constructor;
-              void 0 !== gm && null !== gm && gm[Vm] ? (am.root?.remove(gm[Vm]), cm[Ym](am, xm, Xm.DELETE_AND_ADD)) : cm[Ym](am, xm, Xm.ADD), mm[Vm]?.setParent(this, am.root, xm)
-            } else void 0 !== gm && null !== gm && this[Vm].delete(xm);
-            am[xm] = mm
+              const cD = this[FD],
+                sD = this.constructor;
+              void 0 !== vD && null !== vD && vD[FD] ? (cD.root?.remove(vD[FD]), sD[nD](cD, ED, mD.DELETE_AND_ADD)) : sD[nD](cD, ED, mD.ADD), DD[FD]?.setParent(this, cD.root, ED)
+            } else void 0 !== vD && null !== vD && this[FD].delete(ED);
+            cD[ED] = DD
           }
         }
-      }(0, xm, Qm, am) : "string" === typeof Qm ? function(mm, xm, Qm) {
-        const am = Aa[Qm],
-          Om = "string" === Qm,
-          nm = "boolean" === Qm;
-        return function(Qm) {
-          const gm = this[Am],
-            cm = gm[xm];
-          if (Qm !== cm) {
-            if (void 0 !== Qm && null !== Qm) {
-              if (!nm && void 0 !== am && typeof Qm !== am && (!Om || null !== Qm)) {
-                const xm = Qm && Qm.constructor ? ` (${Qm.constructor.name})` : "";
-                throw new HQ(`a '${am}' was expected, but '${JSON.stringify(Qm)}'${xm} was provided in ${this.constructor.name}#${mm}`)
+      }(0, ED, aD, cD) : "string" === typeof aD ? function(DD, ED, aD) {
+        const cD = wc[aD],
+          kD = "string" === aD,
+          TD = "boolean" === aD;
+        return function(aD) {
+          const vD = this[wD],
+            sD = vD[ED];
+          if (aD !== sD) {
+            if (void 0 !== aD && null !== aD) {
+              if (!TD && void 0 !== cD && typeof aD !== cD && (!kD || null !== aD)) {
+                const ED = aD && aD.constructor ? ` (${aD.constructor.name})` : "";
+                throw new Oa(`a '${cD}' was expected, but '${JSON.stringify(aD)}'${ED} was provided in ${this.constructor.name}#${DD}`)
               }
-              this.constructor[Ym](this[Vm], xm, Xm.ADD)
-            } else void 0 !== cm && null !== cm && this[Vm].delete(xm);
-            gm[xm] = Qm
+              this.constructor[nD](this[FD], ED, mD.ADD)
+            } else void 0 !== sD && null !== sD && this[FD].delete(ED);
+            vD[ED] = aD
           }
         }
-      }(mm, xm, Qm) : wx(Qm) ? function(mm, xm, Qm) {
-        return function(am) {
-          const Om = this[Am],
-            nm = Om[xm];
-          if (void 0 !== am && null !== am) {
-            if ("number" !== typeof am) throw new HQ(`a 'number' was expected, but '${JSON.stringify(am)}' was provided in ${this.constructor.name}#${mm}`);
-            if ((am = Ex(Qm, Ix(Qm, am))) === nm) return;
-            this.constructor[Ym](this[Vm], xm, Xm.ADD)
+      }(DD, ED, aD) : RE(aD) ? function(DD, ED, aD) {
+        return function(cD) {
+          const kD = this[wD],
+            TD = kD[ED];
+          if (void 0 !== cD && null !== cD) {
+            if ("number" !== typeof cD) throw new Oa(`a 'number' was expected, but '${JSON.stringify(cD)}' was provided in ${this.constructor.name}#${DD}`);
+            if ((cD = oE(aD, XE(aD, cD))) === TD) return;
+            this.constructor[nD](this[FD], ED, mD.ADD)
           } else {
-            if (am === nm) return;
-            void 0 !== nm && null !== nm && this[Vm].delete(xm)
+            if (cD === TD) return;
+            void 0 !== TD && null !== TD && this[FD].delete(ED)
           }
-          Om[xm] = am
+          kD[ED] = cD
         }
-      }(mm, xm, Qm.quantized) : function(mm, xm, Qm) {
-        return function(am) {
-          const Om = this[Am],
-            nm = Om[xm];
-          if (am !== nm) {
-            if (void 0 !== am && null !== am) {
-              ma(am, Qm, this, mm);
-              const Om = this[Vm],
-                gm = this.constructor;
-              void 0 !== nm && null !== nm && nm[Vm] ? (Om.root?.remove(nm[Vm]), gm[Ym](Om, xm, Xm.DELETE_AND_ADD)) : gm[Ym](Om, xm, Xm.ADD), am[Vm]?.setParent(this, Om.root, xm)
-            } else void 0 !== nm && null !== nm && this[Vm].delete(xm);
-            Om[xm] = am
+      }(DD, ED, aD.quantized) : function(DD, ED, aD) {
+        return function(cD) {
+          const kD = this[wD],
+            TD = kD[ED];
+          if (cD !== TD) {
+            if (void 0 !== cD && null !== cD) {
+              da(cD, aD, this, DD);
+              const kD = this[FD],
+                vD = this.constructor;
+              void 0 !== TD && null !== TD && TD[FD] ? (kD.root?.remove(TD[FD]), vD[nD](kD, ED, mD.DELETE_AND_ADD)) : vD[nD](kD, ED, mD.ADD), cD[FD]?.setParent(this, kD.root, ED)
+            } else void 0 !== TD && null !== TD && this[FD].delete(ED);
+            kD[ED] = cD
           }
         }
-      }(mm, xm, Qm), {
+      }(DD, ED, aD), {
         get: function() {
-          return this[Am][xm]
+          return this[wD][ED]
         },
-        set: Om,
+        set: kD,
         enumerable: !0,
         configurable: !0
       }
     }
 
-    function ka() {
-      let mm = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
-      return function(xm, Qm) {
-        const am = zx.initialize(xm.constructor);
-        zx.setDeprecated(am, Qm), mm && (am[km] ??= {}, am[km][Qm] = {
+    function Ac() {
+      let DD = !(arguments.length > 0 && void 0 !== arguments[0]) || arguments[0];
+      return function(ED, aD) {
+        const cD = UE.initialize(ED.constructor);
+        UE.setDeprecated(cD, aD), DD && (cD[AD] ??= {}, cD[AD][aD] = {
           get: function() {
-            throw new Error(`${Qm} is deprecated.`)
+            throw new Error(`${aD} is deprecated.`)
           },
-          set: function(mm) {},
+          set: function(DD) {},
           enumerable: !1,
           configurable: !0
-        }, Object.defineProperty(xm, Qm, am[km][Qm]))
+        }, Object.defineProperty(ED, aD, cD[AD][aD]))
       }
     }
-    let oa = !1;
+    let Pc = !1;
 
-    function Sa(mm, xm, Qm) {
-      oa || (oa = !0, console.warn("@colyseus/schema: defineTypes() is deprecated and will be removed in a future release. Use schema() with t.* field builders instead \u2192 https://docs.colyseus.io/state/schema"));
-      for (let am in xm) Ja(xm[am], Qm)(mm.prototype, am);
-      return mm
+    function Nc(DD, ED, aD) {
+      Pc || (Pc = !0, console.warn("@colyseus/schema: defineTypes() is deprecated and will be removed in a future release. Use schema() with t.* field builders instead \u2192 https://docs.colyseus.io/state/schema"));
+      for (let cD in ED) Wc(ED[cD], aD)(DD.prototype, cD);
+      return DD
     }
 
-    function Ta(mm, xm) {
-      let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : da;
-      if (null == mm || "object" !== typeof mm) throw new Error(`schema(): first argument must be a fields object (got ${typeof mm}).`);
-      const am = {},
-        Xm = {},
-        Om = {},
-        nm = {},
-        gm = (mm, xm) => {
-          if (xm.hasDefault)((mm, xm) => {
-            "function" === typeof xm ? nm[mm] = xm : xm && "function" === typeof xm.clone ? nm[mm] = () => xm.clone() : Om[mm] = xm
-          })(mm, xm.default);
-          else if (!xm.optional) {
-            const Qm = function(mm) {
-              if (mm && "object" === typeof mm) {
-                if (void 0 !== mm.array) return () => new aa;
-                if (void 0 !== mm.map) return () => new Oa;
-                if (void 0 !== mm.set) return () => new ga;
-                if (void 0 !== mm.collection) return () => new na;
-                if (void 0 !== mm.stream) return () => new Ya
-              } else if ("function" === typeof mm && da.is(mm) && (!mm.prototype.initialize || 0 === mm.prototype.initialize.length)) return () => new mm
-            }(xm.type);
-            Qm && (nm[mm] = Qm)
+    function Gc(DD, ED) {
+      let aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Kc;
+      if (null == DD || "object" !== typeof DD) throw new Error(`schema(): first argument must be a fields object (got ${typeof DD}).`);
+      const cD = {},
+        mD = {},
+        kD = {},
+        TD = {},
+        vD = (DD, ED) => {
+          if (ED.hasDefault)((DD, ED) => {
+            "function" === typeof ED ? TD[DD] = ED : ED && "function" === typeof ED.clone ? TD[DD] = () => ED.clone() : kD[DD] = ED
+          })(DD, ED.default);
+          else if (!ED.optional) {
+            const aD = function(DD) {
+              if (DD && "object" === typeof DD) {
+                if (void 0 !== DD.array) return () => new ac;
+                if (void 0 !== DD.map) return () => new mc;
+                if (void 0 !== DD.set) return () => new Tc;
+                if (void 0 !== DD.collection) return () => new kc;
+                if (void 0 !== DD.stream) return () => new vc
+              } else if ("function" === typeof DD && Kc.is(DD) && (!DD.prototype.initialize || 0 === DD.prototype.initialize.length)) return () => new DD
+            }(ED.type);
+            aD && (TD[DD] = aD)
           }
         },
-        Ym = {},
-        cm = [],
-        Km = [],
-        ym = {},
-        em = [],
-        Fm = [],
-        bm = {},
-        Vm = [];
-      for (const Am in mm) {
-        const Qm = mm[Am],
-          Om = `schema(${xm?`'${xm}'`:""}): field '${Am}'`;
-        if (ca(Qm)) {
-          const mm = Qm.toDefinition();
-          if (mm.noSync) {
-            if (void 0 !== mm.view || mm.unreliable || mm.patchOnly || mm.fullStateOnly || mm.stream) throw new Error(`${Om} uses .noSync() together with a sync-only modifier (.view/.unreliable/.patchOnly/.fullStateOnly/.stream). A local-only field cannot be synchronized.`);
-            gm(Am, mm);
+        nD = {},
+        sD = [],
+        ID = [],
+        uD = {},
+        yD = [],
+        SD = [],
+        CD = {},
+        FD = [];
+      for (const wD in DD) {
+        const aD = DD[wD],
+          kD = `schema(${ED?`'${ED}'`:""}): field '${wD}'`;
+        if (sc(aD)) {
+          const DD = aD.toDefinition();
+          if (DD.noSync) {
+            if (void 0 !== DD.view || DD.unreliable || DD.patchOnly || DD.fullStateOnly || DD.stream) throw new Error(`${kD} uses .noSync() together with a sync-only modifier (.view/.unreliable/.patchOnly/.fullStateOnly/.stream). A local-only field cannot be synchronized.`);
+            vD(wD, DD);
             continue
           }
-          if (mm.patchOnly && mm.fullStateOnly) throw new Error(`${Om} uses .patchOnly() together with .fullStateOnly(). Those are the only two delivery channels, so the field would never reach a client \u2014 use .noSync() if that is intended.`);
-          const xm = Mx(mm.type, Om);
-          if ("function" === typeof xm && !da.is(xm)) throw new Error(`${Om} is a synced ref to non-Schema class '${xm.name||"(anonymous)"}' \u2014 use .noSync(), or Metadata.setFields().`);
-          am[Am] = xm, void 0 !== mm.view && (Ym[Am] = mm.view), mm.unreliable && cm.push(Am), mm.patchOnly && Km.push(Am), mm.deprecated && (ym[Am] = mm.deprecatedThrows), mm.fullStateOnly && em.push(Am), mm.stream && Fm.push(Am), void 0 !== mm.streamPriority && (bm[Am] = mm.streamPriority), mm.optional && Vm.push(Am), gm(Am, mm)
+          if (DD.patchOnly && DD.fullStateOnly) throw new Error(`${kD} uses .patchOnly() together with .fullStateOnly(). Those are the only two delivery channels, so the field would never reach a client \u2014 use .noSync() if that is intended.`);
+          const ED = zE(DD.type, kD);
+          if ("function" === typeof ED && !Kc.is(ED)) throw new Error(`${kD} is a synced ref to non-Schema class '${ED.name||"(anonymous)"}' \u2014 use .noSync(), or Metadata.setFields().`);
+          cD[wD] = ED, void 0 !== DD.view && (nD[wD] = DD.view), DD.unreliable && sD.push(wD), DD.patchOnly && ID.push(wD), DD.deprecated && (uD[wD] = DD.deprecatedThrows), DD.fullStateOnly && yD.push(wD), DD.stream && SD.push(wD), void 0 !== DD.streamPriority && (CD[wD] = DD.streamPriority), DD.optional && FD.push(wD), vD(wD, DD)
         } else {
-          if ("function" !== typeof Qm) throw new Error(`${Om} must be a t.* builder, Schema subclass, or method (got ${typeof Qm}).`);
-          da.is(Qm) ? (am[Am] = Qm, Qm.prototype.initialize && 0 !== Qm.prototype.initialize.length || (nm[Am] = () => new Qm)) : Xm[Am] = Qm
+          if ("function" !== typeof aD) throw new Error(`${kD} must be a t.* builder, Schema subclass, or method (got ${typeof aD}).`);
+          Kc.is(aD) ? (cD[wD] = aD, aD.prototype.initialize && 0 !== aD.prototype.initialize.length || (TD[wD] = () => new aD)) : mD[wD] = aD
         }
       }
-      const Dm = mm => {
-          for (const xm in Om) mm[xm] = Om[xm];
-          for (const xm in nm) mm[xm] = nm[xm]()
+      const jD = DD => {
+          for (const ED in kD) DD[ED] = kD[ED];
+          for (const ED in TD) DD[ED] = TD[ED]()
         },
-        um = () => {
-          const mm = {};
-          return Dm(mm), mm
+        VD = () => {
+          const DD = {};
+          return jD(DD), DD
         },
-        Pm = "function" === typeof Xm.initialize,
-        tm = Xm.initialize ?? Qm._initialize,
-        Jm = class extends Qm {
+        eD = "function" === typeof mD.initialize,
+        bD = mD.initialize ?? aD._initialize,
+        WD = class extends aD {
           constructor() {
-            for (var mm = arguments.length, xm = new Array(mm), Qm = 0; Qm < mm; Qm++) xm[Qm] = arguments[Qm];
-            const Xm = xm[0];
-            void 0 === Xm ? (super(), Dm(this)) : super(Object.assign(um(), Pm ? (mm => {
-              const xm = Object.keys(am),
-                Qm = {};
-              for (const am in mm) xm.includes(am) || (Qm[am] = mm[am]);
-              return Qm
-            })(Xm) : Xm)), tm && new.target === Jm && tm.apply(this, xm)
+            for (var DD = arguments.length, ED = new Array(DD), aD = 0; aD < DD; aD++) ED[aD] = arguments[aD];
+            const mD = ED[0];
+            void 0 === mD ? (super(), jD(this)) : super(Object.assign(VD(), eD ? (DD => {
+              const ED = Object.keys(cD),
+                aD = {};
+              for (const cD in DD) ED.includes(cD) || (aD[cD] = DD[cD]);
+              return aD
+            })(mD) : mD)), bD && new.target === WD && bD.apply(this, ED)
           }
         };
-      xm && Object.defineProperty(Jm, "name", {
-        value: xm
-      }), zx.setFields(Jm, am), Jm._getDefaultValues = um, Jm._initialize = tm, Object.assign(Jm.prototype, Xm);
-      for (const Am in Ym) Da(Ym[Am])(Jm.prototype, Am);
-      for (const Am of cm) ua(Jm.prototype, Am);
-      for (const Am of Km) Pa(Jm.prototype, Am);
-      for (const Am in ym) ka(ym[Am])(Jm.prototype, Am);
-      if (em.length > 0 || Fm.length > 0) {
-        const mm = Jm[Symbol.metadata];
-        for (const xm of em) zx.setFullStateOnly(mm, xm);
-        for (const xm of Fm) zx.setStream(mm, xm);
-        for (const xm in bm) zx.setStreamPriority(mm, xm, bm[xm])
+      ED && Object.defineProperty(WD, "name", {
+        value: ED
+      }), UE.setFields(WD, cD), WD._getDefaultValues = VD, WD._initialize = bD, Object.assign(WD.prototype, mD);
+      for (const wD in nD) jc(nD[wD])(WD.prototype, wD);
+      for (const wD of sD) Vc(WD.prototype, wD);
+      for (const wD of ID) ec(WD.prototype, wD);
+      for (const wD in uD) Ac(uD[wD])(WD.prototype, wD);
+      if (yD.length > 0 || SD.length > 0) {
+        const DD = WD[Symbol.metadata];
+        for (const ED of yD) UE.setFullStateOnly(DD, ED);
+        for (const ED of SD) UE.setStream(DD, ED);
+        for (const ED in CD) UE.setStreamPriority(DD, ED, CD[ED])
       }
-      if (Vm.length > 0) {
-        const mm = Jm[Symbol.metadata];
-        for (const xm of Vm) mm[mm[xm]].optional = !0
+      if (FD.length > 0) {
+        const DD = WD[Symbol.metadata];
+        for (const ED of FD) DD[DD[ED]].optional = !0
       }
-      return Jm.extend = (mm, xm) => Ta(mm, xm, Jm), Jm
+      return WD.extend = (DD, ED) => Gc(DD, ED, WD), WD
     }
 
-    function ra(mm) {
-      const xm = mm[Vm].root,
-        Qm = {
+    function tc(DD) {
+      const ED = DD[FD].root,
+        aD = {
           ops: {},
           refs: []
         };
-      let am = xm.changes.next;
-      for (; am;) {
-        const mm = am.changeTree;
-        void 0 !== mm ? (Qm.refs.push(`refId#${mm.ref[gm]}`), mm.forEach(((mm, xm) => {
-          if (mm < 0 || !xm) return;
-          const am = Xm[xm];
-          Qm.ops[am] || (Qm.ops[am] = 0), Qm.ops[am]++
-        })), am = am.next) : am = am.next
+      let cD = ED.changes.next;
+      for (; cD;) {
+        const DD = cD.changeTree;
+        void 0 !== DD ? (aD.refs.push(`refId#${DD.ref[vD]}`), DD.forEach(((DD, ED) => {
+          if (DD < 0 || !ED) return;
+          const cD = mD[ED];
+          aD.ops[cD] || (aD.ops[cD] = 0), aD.ops[cD]++
+        })), cD = cD.next) : cD = cD.next
       }
-      return Qm
+      return aD
     }
-    class da {
-      static[cm] = UQ;
-      static[Km] = LQ;
-      [gm];
-      [Am];
-      static initialize(mm) {
-        Object.defineProperty(mm, Vm, {
-          value: new sQ(mm),
+    class Kc {
+      static[sD] = Ba;
+      static[ID] = pa;
+      [vD];
+      [wD];
+      static initialize(DD) {
+        Object.defineProperty(DD, FD, {
+          value: new Ha(DD),
           enumerable: !1,
           writable: !0
-        }), mm[Am] = []
+        }), DD[wD] = []
       }
       static initializeForDecoder() {
-        const mm = Object.create(this.prototype);
-        return fQ(mm), mm[Am] = [], mm
+        const DD = Object.create(this.prototype);
+        return ra(DD), DD[wD] = [], DD
       }
-      static reset(mm) {
-        const xm = mm?.[Vm];
-        if (void 0 === xm || "function" !== typeof xm.recycle) throw new Error("@colyseus/schema: Schema.reset() requires a tracked (encoder-side) instance.");
-        if (void 0 !== xm.extraParents) throw new Error(`@colyseus/schema: cannot reset a shared instance (${mm.constructor.name}) with multiple parents.`);
-        mm[tm]()
-      } [tm]() {
-        const mm = this.constructor[Symbol.metadata],
-          xm = mm?.[rm] ?? [],
-          Qm = this[Am];
-        for (let am = 0; am < xm.length; am++) {
-          const mm = Qm[xm[am]];
-          mm?.[tm]?.()
+      static reset(DD) {
+        const ED = DD?.[FD];
+        if (void 0 === ED || "function" !== typeof ED.recycle) throw new Error("@colyseus/schema: Schema.reset() requires a tracked (encoder-side) instance.");
+        if (void 0 !== ED.extraParents) throw new Error(`@colyseus/schema: cannot reset a shared instance (${DD.constructor.name}) with multiple parents.`);
+        DD[bD]()
+      } [bD]() {
+        const DD = this.constructor[Symbol.metadata],
+          ED = DD?.[tD] ?? [],
+          aD = this[wD];
+        for (let cD = 0; cD < ED.length; cD++) {
+          const DD = aD[ED[cD]];
+          DD?.[bD]?.()
         }
-        this[Vm].recycle(), this[gm] = void 0
+        this[FD].recycle(), this[vD] = void 0
       }
-      static is(mm) {
-        const xm = mm[Symbol.metadata];
-        return "object" === typeof xm && null !== xm
+      static is(DD) {
+        const ED = DD[Symbol.metadata];
+        return "object" === typeof ED && null !== ED
       }
-      static isSchema(mm) {
-        return "function" === typeof mm?.assign
+      static isSchema(DD) {
+        return "function" === typeof DD?.assign
       }
-      static[Ym](mm, xm) {
-        let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Xm.ADD;
-        mm.change(xm, Qm)
+      static[nD](DD, ED) {
+        let aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : mD.ADD;
+        DD.change(ED, aD)
       }
-      static[ym](mm, xm, Qm) {
-        const am = mm.constructor[Symbol.metadata],
-          Xm = am[xm]?.tag;
-        return void 0 === Qm ? void 0 === Xm : void 0 === Xm || (Xm === ba ? Qm.isChangeTreeVisible(mm[Vm]) : Qm.hasTagOnTree(mm[Vm], Xm))
+      static[uD](DD, ED, aD) {
+        const cD = DD.constructor[Symbol.metadata],
+          mD = cD[ED]?.tag;
+        return void 0 === aD ? void 0 === mD : void 0 === mD || (mD === Cc ? aD.isChangeTreeVisible(DD[FD]) : aD.hasTagOnTree(DD[FD], mD))
       }
-      constructor(mm) {
-        da.initialize(this), mm && da.assignProps(this, mm)
+      constructor(DD) {
+        Kc.initialize(this), DD && Kc.assignProps(this, DD)
       }
-      assign(mm) {
-        return da.assignProps(this, mm), this
+      assign(DD) {
+        return Kc.assignProps(this, DD), this
       }
-      static assignProps(mm, xm) {
-        const Qm = mm.constructor[Symbol.metadata];
-        if (Qm && void 0 !== Qm[Tm])
-          for (let Xm = 0; Xm <= Qm[Tm]; Xm++) {
-            const am = Qm[Xm];
-            if (!am) continue;
-            const Om = xm[am.name];
-            void 0 !== Om && (mm[am.name] = Om)
+      static assignProps(DD, ED) {
+        const aD = DD.constructor[Symbol.metadata];
+        if (aD && void 0 !== aD[GD])
+          for (let mD = 0; mD <= aD[GD]; mD++) {
+            const cD = aD[mD];
+            if (!cD) continue;
+            const kD = ED[cD.name];
+            void 0 !== kD && (DD[cD.name] = kD)
           }
-        const am = Object.keys(xm);
-        for (let Xm = 0; Xm < am.length; Xm++) {
-          const Om = am[Xm];
-          Qm && void 0 !== Qm[Om] || (mm[Om] = xm[Om])
+        const cD = Object.keys(ED);
+        for (let mD = 0; mD < cD.length; mD++) {
+          const kD = cD[mD];
+          aD && void 0 !== aD[kD] || (DD[kD] = ED[kD])
         }
       }
-      restore(mm) {
-        const xm = this.constructor[Symbol.metadata];
-        for (const Qm in xm) {
-          const am = xm[Qm],
-            Xm = am.name,
-            Om = am.type,
-            nm = mm[Xm];
-          if (void 0 !== nm && null !== nm)
-            if ("string" === typeof Om) this[Xm] = nm;
-            else if (da.is(Om)) {
-            const mm = new Om;
-            mm.restore(nm), this[Xm] = mm
-          } else if ("object" === typeof Om) {
-            const mm = Object.keys(Om)[0],
-              xm = Om[mm];
-            if ("map" === mm) {
-              const mm = this[Xm];
-              for (const Qm in nm)
-                if (da.is(xm)) {
-                  const am = new xm;
-                  am.restore(nm[Qm]), mm.set(Qm, am)
-                } else mm.set(Qm, nm[Qm])
-            } else if ("array" === mm) {
-              const mm = this[Xm];
-              for (let Qm = 0; Qm < nm.length; Qm++)
-                if (da.is(xm)) {
-                  const am = new xm;
-                  am.restore(nm[Qm]), mm.push(am)
-                } else mm.push(nm[Qm])
+      restore(DD) {
+        const ED = this.constructor[Symbol.metadata];
+        for (const aD in ED) {
+          const cD = ED[aD],
+            mD = cD.name,
+            kD = cD.type,
+            TD = DD[mD];
+          if (void 0 !== TD && null !== TD)
+            if ("string" === typeof kD) this[mD] = TD;
+            else if (Kc.is(kD)) {
+            const DD = new kD;
+            DD.restore(TD), this[mD] = DD
+          } else if ("object" === typeof kD) {
+            const DD = Object.keys(kD)[0],
+              ED = kD[DD];
+            if ("map" === DD) {
+              const DD = this[mD];
+              for (const aD in TD)
+                if (Kc.is(ED)) {
+                  const cD = new ED;
+                  cD.restore(TD[aD]), DD.set(aD, cD)
+                } else DD.set(aD, TD[aD])
+            } else if ("array" === DD) {
+              const DD = this[mD];
+              for (let aD = 0; aD < TD.length; aD++)
+                if (Kc.is(ED)) {
+                  const cD = new ED;
+                  cD.restore(TD[aD]), DD.push(cD)
+                } else DD.push(TD[aD])
             }
           }
         }
         return this
       }
-      setDirty(mm, xm) {
-        const Qm = this.constructor[Symbol.metadata];
-        this[Vm].change(Qm[Qm[mm]].index, xm)
+      setDirty(DD, ED) {
+        const aD = this.constructor[Symbol.metadata];
+        this[FD].change(aD[aD[DD]].index, ED)
       }
       pauseTracking() {
-        this[Vm].pause()
+        this[FD].pause()
       }
       resumeTracking() {
-        this[Vm].resume()
+        this[FD].resume()
       }
-      untracked(mm) {
-        return this[Vm].untracked(mm)
+      untracked(DD) {
+        return this[FD].untracked(DD)
       }
       get isTrackingPaused() {
-        return this[Vm].paused
+        return this[FD].paused
       }
       clone() {
-        const mm = Object.create(this.constructor.prototype);
-        da.initialize(mm);
-        const xm = this.constructor[Symbol.metadata];
-        for (const Qm in xm) {
-          const am = xm[Qm].name;
-          "object" === typeof this[am] && "function" === typeof this[am]?.clone ? mm[am] = this[am].clone() : mm[am] = this[am]
+        const DD = Object.create(this.constructor.prototype);
+        Kc.initialize(DD);
+        const ED = this.constructor[Symbol.metadata];
+        for (const aD in ED) {
+          const cD = ED[aD].name;
+          "object" === typeof this[cD] && "function" === typeof this[cD]?.clone ? DD[cD] = this[cD].clone() : DD[cD] = this[cD]
         }
-        return mm
+        return DD
       }
       toJSON() {
-        const mm = {},
-          xm = this.constructor[Symbol.metadata];
-        for (const Qm in xm) {
-          const am = xm[Qm],
-            Xm = am.name;
-          am.deprecated || null === this[Xm] || "undefined" === typeof this[Xm] || (mm[Xm] = "function" === typeof this[Xm].toJSON ? this[Xm].toJSON() : this[Xm])
+        const DD = {},
+          ED = this.constructor[Symbol.metadata];
+        for (const aD in ED) {
+          const cD = ED[aD],
+            mD = cD.name;
+          cD.deprecated || null === this[mD] || "undefined" === typeof this[mD] || (DD[mD] = "function" === typeof this[mD].toJSON ? this[mD].toJSON() : this[mD])
         }
-        return mm
+        return DD
       }
       discardAllChanges() {
-        this[Vm].discardAll()
-      } [em](mm) {
-        return this[this.constructor[Symbol.metadata][mm].name]
-      } [Fm](mm) {
-        this[this.constructor[Symbol.metadata][mm].name] = void 0
+        this[FD].discardAll()
+      } [yD](DD) {
+        return this[this.constructor[Symbol.metadata][DD].name]
+      } [SD](DD) {
+        this[this.constructor[Symbol.metadata][DD].name] = void 0
       }
-      static debugRefIds(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          am = arguments.length > 3 ? arguments[3] : void 0,
-          Xm = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "";
-        const Om = xm ? ` - ${JSON.stringify(mm.toJSON())}` : "",
-          nm = mm[Vm],
-          Ym = mm[gm],
-          cm = am ? am.root.refCount[Ym] : nm.refCount,
-          Km = cm > 1 ? ` [\xd7${cm}]` : "";
-        let ym = `${function(mm){return new Array(mm).fill(0).map(((xm,Qm)=>Qm===mm-1?"\u2514\u2500 ":"   ")).join("")}(Qm)}${Xm}${mm.constructor.name} (refId: ${Ym})${Km}${Om}\n`;
-        return nm.forEachChild(((Xm, Om) => {
-          let nm = Om;
-          "number" === typeof Om && mm.$indexes && (nm = mm.$indexes.get(Om) ?? Om);
-          const gm = void 0 !== mm.forEach && void 0 !== nm ? `["${nm}"]: ` : "";
-          ym += this.debugRefIds(Xm.ref, xm, Qm + 1, am, gm)
-        })), ym
+      static debugRefIds(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          cD = arguments.length > 3 ? arguments[3] : void 0,
+          mD = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "";
+        const kD = ED ? ` - ${JSON.stringify(DD.toJSON())}` : "",
+          TD = DD[FD],
+          nD = DD[vD],
+          sD = cD ? cD.root.refCount[nD] : TD.refCount,
+          ID = sD > 1 ? ` [\xd7${sD}]` : "";
+        let uD = `${function(DD){return new Array(DD).fill(0).map(((ED,aD)=>aD===DD-1?"\u2514\u2500 ":"   ")).join("")}(aD)}${mD}${DD.constructor.name} (refId: ${nD})${ID}${kD}\n`;
+        return TD.forEachChild(((mD, kD) => {
+          let TD = kD;
+          "number" === typeof kD && DD.$indexes && (TD = DD.$indexes.get(kD) ?? kD);
+          const vD = void 0 !== DD.forEach && void 0 !== TD ? `["${TD}"]: ` : "";
+          uD += this.debugRefIds(mD.ref, ED, aD + 1, cD, vD)
+        })), uD
       }
-      static debugRefIdEncodingOrder(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "allChanges";
-        const Qm = [],
-          am = mm[Vm];
-        if ("changes" === xm) {
-          let mm = am.root.changes?.next;
-          for (; mm;) mm.changeTree && Qm.push(mm.changeTree.ref[gm]), mm = mm.next;
-          return Qm
+      static debugRefIdEncodingOrder(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "allChanges";
+        const aD = [],
+          cD = DD[FD];
+        if ("changes" === ED) {
+          let DD = cD.root.changes?.next;
+          for (; DD;) DD.changeTree && aD.push(DD.changeTree.ref[vD]), DD = DD.next;
+          return aD
         }
-        const Xm = "allFilteredChanges" === xm,
-          Om = new Set,
-          nm = mm => {
-            Om.has(mm) || (Om.add(mm), mm.isFiltered === Xm && Qm.push(mm.ref[gm]), mm.forEachChild(((mm, xm) => nm(mm))))
+        const mD = "allFilteredChanges" === ED,
+          kD = new Set,
+          TD = DD => {
+            kD.has(DD) || (kD.add(DD), DD.isFiltered === mD && aD.push(DD.ref[vD]), DD.forEachChild(((DD, ED) => TD(DD))))
           };
-        return nm(am), Qm
+        return TD(cD), aD
       }
-      static debugRefIdsFromDecoder(mm) {
-        return this.debugRefIds(mm.state, !1, 0, mm)
+      static debugRefIdsFromDecoder(DD) {
+        return this.debugRefIds(DD.state, !1, 0, DD)
       }
-      static debugChanges(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const Qm = mm[Vm],
-          am = xm ? "allChanges" : "changes";
-        let Om = `${mm.constructor.name} (${mm[gm]}) -> .${am}:\n`;
-        return xm ? Qm.forEachLive((mm => {
-          Om += `- [${mm}]: ADD (${JSON.stringify(Qm.getValue(Number(mm),!0))})\n`
-        })) : Qm.forEach(((mm, xm) => {
-          mm < 0 || !xm || (Om += `- [${mm}]: ${Xm[xm]} (${JSON.stringify(Qm.getValue(Number(mm),!1))})\n`)
-        })), Om
+      static debugChanges(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const aD = DD[FD],
+          cD = ED ? "allChanges" : "changes";
+        let kD = `${DD.constructor.name} (${DD[vD]}) -> .${cD}:\n`;
+        return ED ? aD.forEachLive((DD => {
+          kD += `- [${DD}]: ADD (${JSON.stringify(aD.getValue(Number(DD),!0))})\n`
+        })) : aD.forEach(((DD, ED) => {
+          DD < 0 || !ED || (kD += `- [${DD}]: ${mD[ED]} (${JSON.stringify(aD.getValue(Number(DD),!1))})\n`)
+        })), kD
       }
     }
-    Om(da);
-    const sa = {
+    kD(Kc);
+    const Hc = {
       value: 0,
       enumerable: !1,
       writable: !0
     };
-    class Ga {
+    class Qc {
       types;
       nextUniqueId = 0;
       changeTrees = {};
       get refCount() {
-        const mm = {};
-        for (const xm in this.changeTrees) mm[xm] = this.changeTrees[xm].refCount;
-        return mm
+        const DD = {};
+        for (const ED in this.changeTrees) DD[ED] = this.changeTrees[ED].refCount;
+        return DD
       }
       changes = {
         next: void 0,
@@ -5745,8 +5745,8 @@ export const modules = {
         nextPosition: 0
       };
       pendingFilterRefresh = [];
-      enqueueFilterRefresh(mm) {
-        this.types.hasFilters && (mm.flags & rQ || (mm.flags |= rQ, this.pendingFilterRefresh.push(mm)))
+      enqueueFilterRefresh(DD) {
+        this.types.hasFilters && (DD.flags & ta || (DD.flags |= ta, this.pendingFilterRefresh.push(DD)))
       }
       _nodePool = [];
       _nextViewId = 0;
@@ -5754,144 +5754,144 @@ export const modules = {
       acquireViewId() {
         return this._freeViewIds.length > 0 ? this._freeViewIds.pop() : this._nextViewId++
       }
-      releaseViewId(mm) {
-        this._freeViewIds.push(mm)
+      releaseViewId(DD) {
+        this._freeViewIds.push(DD)
       }
       activeViews = new Map;
       streamTrees = new Set;
-      registerView(mm) {
-        this.activeViews.set(mm.id, new WeakRef(mm))
+      registerView(DD) {
+        this.activeViews.set(DD.id, new WeakRef(DD))
       }
-      unregisterView(mm) {
-        this.activeViews.delete(mm.id);
-        const xm = mm.id;
-        for (const Qm of this.streamTrees) Qm._dropView(xm)
+      unregisterView(DD) {
+        this.activeViews.delete(DD.id);
+        const ED = DD.id;
+        for (const aD of this.streamTrees) aD._dropView(ED)
       }
-      forEachActiveView(mm) {
-        for (const [xm, Qm] of this.activeViews) {
-          const am = Qm.deref();
-          if (void 0 !== am) mm(am);
+      forEachActiveView(DD) {
+        for (const [ED, aD] of this.activeViews) {
+          const cD = aD.deref();
+          if (void 0 !== cD) DD(cD);
           else {
-            this.activeViews.delete(xm);
-            for (const mm of this.streamTrees) mm._dropView(xm)
+            this.activeViews.delete(ED);
+            for (const DD of this.streamTrees) DD._dropView(ED)
           }
         }
       }
-      registerStream(mm) {
-        this.streamTrees.add(mm)
+      registerStream(DD) {
+        this.streamTrees.add(DD)
       }
-      unregisterStream(mm) {
-        this.streamTrees.delete(mm)
+      unregisterStream(DD) {
+        this.streamTrees.delete(DD)
       }
-      constructor(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        this.types = mm, this.nextUniqueId = xm
+      constructor(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        this.types = DD, this.nextUniqueId = ED
       }
-      add(mm) {
-        const xm = mm.ref;
-        void 0 === xm[gm] && (sa.value = this.nextUniqueId++, Object.defineProperty(xm, gm, sa));
-        const Qm = xm[gm],
-          am = void 0 === this.changeTrees[Qm];
-        am && (this.changeTrees[Qm] = mm), mm.needsRestage && (mm.needsRestage = !1, mm.forEachLiveWithCtx(mm, aQ));
-        const Xm = am ? 0 : mm.refCount;
-        return mm.refCount = Xm + 1, Xm > 0 && this.enqueueFilterRefresh(mm), am
+      add(DD) {
+        const ED = DD.ref;
+        void 0 === ED[vD] && (Hc.value = this.nextUniqueId++, Object.defineProperty(ED, vD, Hc));
+        const aD = ED[vD],
+          cD = void 0 === this.changeTrees[aD];
+        cD && (this.changeTrees[aD] = DD), DD.needsRestage && (DD.needsRestage = !1, DD.forEachLiveWithCtx(DD, aa));
+        const mD = cD ? 0 : DD.refCount;
+        return DD.refCount = mD + 1, mD > 0 && this.enqueueFilterRefresh(DD), cD
       }
-      remove(mm) {
-        const xm = mm.refCount - 1;
-        if (xm <= 0) {
-          if (mm.root = void 0, delete this.changeTrees[mm.ref[gm]], mm.isStreamCollection) {
-            const xm = mm.ref;
-            xm._unregister?.(), this.unregisterStream(xm)
+      remove(DD) {
+        const ED = DD.refCount - 1;
+        if (ED <= 0) {
+          if (DD.root = void 0, delete this.changeTrees[DD.ref[vD]], DD.isStreamCollection) {
+            const ED = DD.ref;
+            ED._unregister?.(), this.unregisterStream(ED)
           }
-          this.removeFromQueue(mm), this.removeFromUnreliableQueue(mm), mm.refCount = 0, mm.needsRestage = !0, mm.forEachChild(((xm, Qm) => {
-            xm.removeParent(mm.ref) && (void 0 === xm.parentRef || xm.refCount > 0 ? this.remove(xm) : this.moveNextToParent(xm))
+          this.removeFromQueue(DD), this.removeFromUnreliableQueue(DD), DD.refCount = 0, DD.needsRestage = !0, DD.forEachChild(((ED, aD) => {
+            ED.removeParent(DD.ref) && (void 0 === ED.parentRef || ED.refCount > 0 ? this.remove(ED) : this.moveNextToParent(ED))
           }))
-        } else mm.refCount = xm, this.enqueueFilterRefresh(mm), this.recursivelyMoveNextToParent(mm);
-        return xm
+        } else DD.refCount = ED, this.enqueueFilterRefresh(DD), this.recursivelyMoveNextToParent(DD);
+        return ED
       }
-      recursivelyMoveNextToParent(mm) {
-        this.moveNextToParent(mm), mm.forEachChild(((mm, xm) => this.recursivelyMoveNextToParent(mm)))
+      recursivelyMoveNextToParent(DD) {
+        this.moveNextToParent(DD), DD.forEachChild(((DD, ED) => this.recursivelyMoveNextToParent(DD)))
       }
-      moveNextToParent(mm) {
-        mm.changesNode && this._moveNextToParentInList(this.changes, mm, mm.changesNode, "changesNode"), mm.unreliableChangesNode && this._moveNextToParentInList(this.unreliableChanges, mm, mm.unreliableChangesNode, "unreliableChangesNode")
+      moveNextToParent(DD) {
+        DD.changesNode && this._moveNextToParentInList(this.changes, DD, DD.changesNode, "changesNode"), DD.unreliableChangesNode && this._moveNextToParentInList(this.unreliableChanges, DD, DD.unreliableChangesNode, "unreliableChangesNode")
       }
-      _moveNextToParentInList(mm, xm, Qm, am) {
-        const Xm = xm.parent;
-        if (!Xm || !Xm[Vm]) return;
-        const Om = Xm[Vm][am];
-        Om && Om !== Qm && (Qm.position > Om.position || (Qm.prev ? Qm.prev.next = Qm.next : mm.next = Qm.next, Qm.next ? Qm.next.prev = Qm.prev : mm.tail = Qm.prev, Qm.prev = mm.tail, Qm.next = void 0, mm.tail.next = Qm, mm.tail = Qm, Qm.position = mm.nextPosition++))
+      _moveNextToParentInList(DD, ED, aD, cD) {
+        const mD = ED.parent;
+        if (!mD || !mD[FD]) return;
+        const kD = mD[FD][cD];
+        kD && kD !== aD && (aD.position > kD.position || (aD.prev ? aD.prev.next = aD.next : DD.next = aD.next, aD.next ? aD.next.prev = aD.prev : DD.tail = aD.prev, aD.prev = DD.tail, aD.next = void 0, DD.tail.next = aD, DD.tail = aD, aD.position = DD.nextPosition++))
       }
-      enqueueChangeTree(mm) {
-        (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : mm.changesNode) || (mm.changesNode = this._appendToList(this.changes, mm))
+      enqueueChangeTree(DD) {
+        (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : DD.changesNode) || (DD.changesNode = this._appendToList(this.changes, DD))
       }
-      enqueueUnreliable(mm) {
-        (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : mm.unreliableChangesNode) || (mm.unreliableChangesNode = this._appendToList(this.unreliableChanges, mm))
+      enqueueUnreliable(DD) {
+        (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : DD.unreliableChangesNode) || (DD.unreliableChangesNode = this._appendToList(this.unreliableChanges, DD))
       }
-      _appendToList(mm, xm) {
-        const Qm = this._nodePool;
-        let am;
-        return Qm.length > 0 ? (am = Qm.pop(), am.changeTree = xm, am.next = void 0, am.prev = void 0) : am = {
-          changeTree: xm,
+      _appendToList(DD, ED) {
+        const aD = this._nodePool;
+        let cD;
+        return aD.length > 0 ? (cD = aD.pop(), cD.changeTree = ED, cD.next = void 0, cD.prev = void 0) : cD = {
+          changeTree: ED,
           next: void 0,
           prev: void 0,
           position: 0
-        }, mm.next ? (am.prev = mm.tail, mm.tail.next = am, mm.tail = am) : (mm.nextPosition = 0, mm.next = am, mm.tail = am), am.position = mm.nextPosition++, am
+        }, DD.next ? (cD.prev = DD.tail, DD.tail.next = cD, DD.tail = cD) : (DD.nextPosition = 0, DD.next = cD, DD.tail = cD), cD.position = DD.nextPosition++, cD
       }
-      releaseNode(mm) {
-        mm.changeTree = void 0, mm.prev = void 0, mm.next = void 0, this._nodePool.push(mm)
+      releaseNode(DD) {
+        DD.changeTree = void 0, DD.prev = void 0, DD.next = void 0, this._nodePool.push(DD)
       }
-      removeFromQueue(mm) {
-        return this._removeNode(this.changes, mm, mm.changesNode, "changesNode")
+      removeFromQueue(DD) {
+        return this._removeNode(this.changes, DD, DD.changesNode, "changesNode")
       }
-      removeFromUnreliableQueue(mm) {
-        return this._removeNode(this.unreliableChanges, mm, mm.unreliableChangesNode, "unreliableChangesNode")
+      removeFromUnreliableQueue(DD) {
+        return this._removeNode(this.unreliableChanges, DD, DD.unreliableChangesNode, "unreliableChangesNode")
       }
-      _removeNode(mm, xm, Qm, am) {
-        return !(!Qm || Qm.changeTree !== xm) && (Qm.prev ? Qm.prev.next = Qm.next : mm.next = Qm.next, Qm.next ? Qm.next.prev = Qm.prev : mm.tail = Qm.prev, xm[am] = void 0, this.releaseNode(Qm), !0)
+      _removeNode(DD, ED, aD, cD) {
+        return !(!aD || aD.changeTree !== ED) && (aD.prev ? aD.prev.next = aD.next : DD.next = aD.next, aD.next ? aD.next.prev = aD.prev : DD.tail = aD.prev, ED[cD] = void 0, this.releaseNode(aD), !0)
       }
     }
 
-    function fa(mm, xm) {
-      if (-1 === xm || xm >= mm.length) return !1;
-      const Qm = mm.length - 1;
-      for (let am = xm; am < Qm; am++) mm[am] = mm[am + 1];
-      return mm.length = Qm, !0
+    function rc(DD, ED) {
+      if (-1 === ED || ED >= DD.length) return !1;
+      const aD = DD.length - 1;
+      for (let cD = ED; cD < aD; cD++) DD[cD] = DD[cD + 1];
+      return DD.length = aD, !0
     }
 
-    function ha(mm, xm, Qm) {
-      const am = ~Qm,
-        Xm = mm.changeTrees;
-      for (const Om in Xm) {
-        const mm = Xm[Om],
-          Qm = mm.visibleViews;
-        void 0 !== Qm && xm < Qm.length && (Qm[xm] &= am);
-        const nm = mm.subscribedViews;
-        void 0 !== nm && xm < nm.length && (nm[xm] &= am);
-        const gm = mm.tagViews;
-        void 0 !== gm && gm.forEach((mm => {
-          xm < mm.length && (mm[xm] &= am)
+    function qc(DD, ED, aD) {
+      const cD = ~aD,
+        mD = DD.changeTrees;
+      for (const kD in mD) {
+        const DD = mD[kD],
+          aD = DD.visibleViews;
+        void 0 !== aD && ED < aD.length && (aD[ED] &= cD);
+        const TD = DD.subscribedViews;
+        void 0 !== TD && ED < TD.length && (TD[ED] &= cD);
+        const vD = DD.tagViews;
+        void 0 !== vD && vD.forEach((DD => {
+          ED < DD.length && (DD[ED] &= cD)
         }))
       }
     }
-    const Ua = new FinalizationRegistry((mm => {
+    const Bc = new FinalizationRegistry((DD => {
       let {
-        root: xm,
-        id: Qm,
-        slot: am,
-        bit: Xm
-      } = mm;
-      ha(xm, am, Xm), xm.activeViews.delete(Qm);
-      for (const Om of xm.streamTrees) Om._dropView(Qm);
-      xm.releaseViewId(Qm)
+        root: ED,
+        id: aD,
+        slot: cD,
+        bit: mD
+      } = DD;
+      qc(ED, cD, mD), ED.activeViews.delete(aD);
+      for (const kD of ED.streamTrees) kD._dropView(aD);
+      ED.releaseViewId(aD)
     }));
 
-    function Na(mm) {
-      if (void 0 === mm) return "undefined";
-      if (null === mm) return "null";
-      const xm = typeof mm;
-      return "string" === xm ? JSON.stringify(mm.length > 30 ? `${mm.slice(0,30)}\u2026` : mm) : "object" !== xm && "function" !== xm ? `${xm} ${String(mm)}` : Array.isArray(mm) ? `Array(${mm.length})` : mm.constructor?.name ?? "Object"
+    function Jc(DD) {
+      if (void 0 === DD) return "undefined";
+      if (null === DD) return "null";
+      const ED = typeof DD;
+      return "string" === ED ? JSON.stringify(DD.length > 30 ? `${DD.slice(0,30)}\u2026` : DD) : "object" !== ED && "function" !== ED ? `${ED} ${String(DD)}` : Array.isArray(DD) ? `Array(${DD.length})` : DD.constructor?.name ?? "Object"
     }
-    class wa {
+    class Rc {
       iterable;
       items;
       id = -1;
@@ -5900,385 +5900,385 @@ export const modules = {
       _bit = 0;
       changes = new Map;
       constructor() {
-        let mm = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        this.iterable = mm, mm && (this.items = [])
+        let DD = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        this.iterable = DD, DD && (this.items = [])
       }
-      _bindRoot(mm) {
-        void 0 === this._root && (this._root = mm, this.id = mm.acquireViewId(), this._slot = this.id >> 5, this._bit = 1 << (31 & this.id), mm.registerView(this), Ua.register(this, {
-          root: mm,
+      _bindRoot(DD) {
+        void 0 === this._root && (this._root = DD, this.id = DD.acquireViewId(), this._slot = this.id >> 5, this._bit = 1 << (31 & this.id), DD.registerView(this), Bc.register(this, {
+          root: DD,
           id: this.id,
           slot: this._slot,
           bit: this._bit
         }, this))
       }
       dispose() {
-        void 0 !== this._root && (this._root.unregisterView(this), ha(this._root, this._slot, this._bit), this._root.releaseViewId(this.id), Ua.unregister(this), this._root = void 0, this.id = -1)
+        void 0 !== this._root && (this._root.unregisterView(this), qc(this._root, this._slot, this._bit), this._root.releaseViewId(this.id), Bc.unregister(this), this._root = void 0, this.id = -1)
       }
-      isVisible(mm) {
-        const xm = mm.visibleViews,
-          Qm = this._slot;
-        return void 0 !== xm && Qm < xm.length && 0 !== (xm[Qm] & this._bit)
+      isVisible(DD) {
+        const ED = DD.visibleViews,
+          aD = this._slot;
+        return void 0 !== ED && aD < ED.length && 0 !== (ED[aD] & this._bit)
       }
-      markVisible(mm) {
-        const xm = this._slot;
-        let Qm = mm.visibleViews;
-        for (void 0 === Qm && (Qm = mm.visibleViews = []); Qm.length <= xm;) Qm.push(0);
-        Qm[xm] |= this._bit
+      markVisible(DD) {
+        const ED = this._slot;
+        let aD = DD.visibleViews;
+        for (void 0 === aD && (aD = DD.visibleViews = []); aD.length <= ED;) aD.push(0);
+        aD[ED] |= this._bit
       }
-      unmarkVisible(mm) {
-        const xm = mm.visibleViews;
-        if (void 0 === xm) return;
-        const Qm = this._slot;
-        Qm < xm.length && (xm[Qm] &= ~this._bit)
+      unmarkVisible(DD) {
+        const ED = DD.visibleViews;
+        if (void 0 === ED) return;
+        const aD = this._slot;
+        aD < ED.length && (ED[aD] &= ~this._bit)
       }
-      isSubscribed(mm) {
-        const xm = mm.subscribedViews,
-          Qm = this._slot;
-        return void 0 !== xm && Qm < xm.length && 0 !== (xm[Qm] & this._bit)
+      isSubscribed(DD) {
+        const ED = DD.subscribedViews,
+          aD = this._slot;
+        return void 0 !== ED && aD < ED.length && 0 !== (ED[aD] & this._bit)
       }
-      _setSubscribed(mm) {
-        const xm = this._slot;
-        let Qm = mm.subscribedViews;
-        for (void 0 === Qm && (Qm = mm.subscribedViews = []); Qm.length <= xm;) Qm.push(0);
-        Qm[xm] |= this._bit
+      _setSubscribed(DD) {
+        const ED = this._slot;
+        let aD = DD.subscribedViews;
+        for (void 0 === aD && (aD = DD.subscribedViews = []); aD.length <= ED;) aD.push(0);
+        aD[ED] |= this._bit
       }
-      _clearSubscribed(mm) {
-        const xm = mm.subscribedViews;
-        if (void 0 === xm) return;
-        const Qm = this._slot;
-        Qm < xm.length && (xm[Qm] &= ~this._bit)
+      _clearSubscribed(DD) {
+        const ED = DD.subscribedViews;
+        if (void 0 === ED) return;
+        const aD = this._slot;
+        aD < ED.length && (ED[aD] &= ~this._bit)
       }
-      hasTagOnTree(mm, xm) {
-        const Qm = mm.tagViews;
-        if (void 0 === Qm) return !1;
-        const am = this._slot,
-          Xm = this._bit;
-        for (let Om = xm; 0 !== Om; Om &= Om - 1) {
-          const mm = Qm.get(Om & -Om);
-          if (void 0 !== mm && am < mm.length && 0 !== (mm[am] & Xm)) return !0
+      hasTagOnTree(DD, ED) {
+        const aD = DD.tagViews;
+        if (void 0 === aD) return !1;
+        const cD = this._slot,
+          mD = this._bit;
+        for (let kD = ED; 0 !== kD; kD &= kD - 1) {
+          const DD = aD.get(kD & -kD);
+          if (void 0 !== DD && cD < DD.length && 0 !== (DD[cD] & mD)) return !0
         }
         return !1
       }
-      addTag(mm, xm) {
-        if (xm === ba) return;
-        let Qm = mm.tagViews;
-        void 0 === Qm && (Qm = mm.tagViews = new Map);
-        const am = this._slot,
-          Xm = this._bit;
-        for (let Om = xm; Om > 0; Om &= Om - 1) {
-          const mm = Om & -Om;
-          let xm = Qm.get(mm);
-          for (void 0 === xm && (xm = [], Qm.set(mm, xm)); xm.length <= am;) xm.push(0);
-          xm[am] |= Xm
+      addTag(DD, ED) {
+        if (ED === Cc) return;
+        let aD = DD.tagViews;
+        void 0 === aD && (aD = DD.tagViews = new Map);
+        const cD = this._slot,
+          mD = this._bit;
+        for (let kD = ED; kD > 0; kD &= kD - 1) {
+          const DD = kD & -kD;
+          let ED = aD.get(DD);
+          for (void 0 === ED && (ED = [], aD.set(DD, ED)); ED.length <= cD;) ED.push(0);
+          ED[cD] |= mD
         }
       }
-      removeTag(mm, xm) {
-        if (xm === ba) return;
-        const Qm = mm.tagViews;
-        if (void 0 === Qm) return;
-        const am = this._slot,
-          Xm = ~this._bit;
-        for (let Om = xm; Om > 0; Om &= Om - 1) {
-          const mm = Qm.get(Om & -Om);
-          void 0 !== mm && am < mm.length && (mm[am] &= Xm)
+      removeTag(DD, ED) {
+        if (ED === Cc) return;
+        const aD = DD.tagViews;
+        if (void 0 === aD) return;
+        const cD = this._slot,
+          mD = ~this._bit;
+        for (let kD = ED; kD > 0; kD &= kD - 1) {
+          const DD = aD.get(kD & -kD);
+          void 0 !== DD && cD < DD.length && (DD[cD] &= mD)
         }
       }
-      removeAllTagsOnTree(mm) {
-        const xm = mm.tagViews;
-        if (void 0 === xm) return;
-        const Qm = this._slot,
-          am = ~this._bit;
-        xm.forEach((mm => {
-          Qm < mm.length && (mm[Qm] &= am)
+      removeAllTagsOnTree(DD) {
+        const ED = DD.tagViews;
+        if (void 0 === ED) return;
+        const aD = this._slot,
+          cD = ~this._bit;
+        ED.forEach((DD => {
+          aD < DD.length && (DD[aD] &= cD)
         }))
       }
-      add(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ba,
-          Qm = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
-        return this._add(mm, xm, Qm, !1)
+      add(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Cc,
+          aD = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+        return this._add(DD, ED, aD, !1)
       }
-      _addImmediate(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ba;
-        this._add(mm, xm, !0, !0)
+      _addImmediate(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Cc;
+        this._add(DD, ED, !0, !0)
       }
-      _add(mm, xm, Qm, am) {
-        const Om = mm?.[Vm];
-        if (!Om) return console.warn(`StateView#add(): expected a Schema instance or collection, received ${Na(mm)}`), !1;
-        const nm = Om.parent;
-        if (!nm && 0 !== mm[gm]) throw new Error(`Cannot add a detached instance to the StateView. Make sure to assign the "${Om.ref.constructor.name}" instance to the state before calling view.add()`);
-        void 0 === this._root && void 0 !== Om.root && this._bindRoot(Om.root);
-        const Ym = nm?.[Vm];
-        if (!am && Ym?.isStreamCollection) return fx(nm, this.id, Om.parentIndex), !0;
-        const cm = mm.constructor[Symbol.metadata],
-          Km = this.isVisible(Om);
-        if (!this.iterable || !Qm || Km && -1 !== this.items.indexOf(mm) || this.items.push(mm), this.markVisible(Om), Qm && nm && this.addParentOf(Om, xm), !am && Om.isStreamCollection) return !0;
-        if (xm === ba && Om.isNew) return this._markSubtreeVisible(Om, xm), !1;
-        let ym = this.changes.get(mm[gm]);
-        void 0 === ym && (ym = new Map, this.changes.set(mm[gm], ym));
-        let em = !1;
-        const Fm = Om.encDescriptor.tags;
-        if (Om.forEachChild(((mm, Qm) => {
-            const am = Fm[Qm];
-            if (void 0 !== am) {
-              if (!(am === ba || xm !== ba && 0 !== (am & xm))) return
+      _add(DD, ED, aD, cD) {
+        const kD = DD?.[FD];
+        if (!kD) return console.warn(`StateView#add(): expected a Schema instance or collection, received ${Jc(DD)}`), !1;
+        const TD = kD.parent;
+        if (!TD && 0 !== DD[vD]) throw new Error(`Cannot add a detached instance to the StateView. Make sure to assign the "${kD.ref.constructor.name}" instance to the state before calling view.add()`);
+        void 0 === this._root && void 0 !== kD.root && this._bindRoot(kD.root);
+        const nD = TD?.[FD];
+        if (!cD && nD?.isStreamCollection) return rE(TD, this.id, kD.parentIndex), !0;
+        const sD = DD.constructor[Symbol.metadata],
+          ID = this.isVisible(kD);
+        if (!this.iterable || !aD || ID && -1 !== this.items.indexOf(DD) || this.items.push(DD), this.markVisible(kD), aD && TD && this.addParentOf(kD, ED), !cD && kD.isStreamCollection) return !0;
+        if (ED === Cc && kD.isNew) return this._markSubtreeVisible(kD, ED), !1;
+        let uD = this.changes.get(DD[vD]);
+        void 0 === uD && (uD = new Map, this.changes.set(DD[vD], uD));
+        let yD = !1;
+        const SD = kD.encDescriptor.tags;
+        if (kD.forEachChild(((DD, aD) => {
+            const cD = SD[aD];
+            if (void 0 !== cD) {
+              if (!(cD === Cc || ED !== Cc && 0 !== (cD & ED))) return
             }
-            this.add(mm.ref, xm, !1) && (em = !0)
-          })), xm !== ba) {
-          this.addTag(Om, xm);
-          const mm = cm?.[sm];
-          if (void 0 !== mm)
-            for (let Qm = xm; Qm > 0; Qm &= Qm - 1) mm[Qm & -Qm]?.forEach((mm => {
-              Om.getChange(mm) !== Xm.DELETE && ym.set(mm, Xm.ADD)
+            this.add(DD.ref, ED, !1) && (yD = !0)
+          })), ED !== Cc) {
+          this.addTag(kD, ED);
+          const DD = sD?.[HD];
+          if (void 0 !== DD)
+            for (let aD = ED; aD > 0; aD &= aD - 1) DD[aD & -aD]?.forEach((DD => {
+              kD.getChange(DD) !== mD.DELETE && uD.set(DD, mD.ADD)
             }))
         }
-        if ((xm === ba || !Km) && (!Om.isNew || em))
-          if (Om.isArray && "string" !== typeof Om.refTarget[Dm]) Om.refTarget.items.length > 0 && (ym.set(-1, Xm.ADD), em = !0);
+        if ((ED === Cc || !ID) && (!kD.isNew || yD))
+          if (kD.isArray && "string" !== typeof kD.refTarget[jD]) kD.refTarget.items.length > 0 && (uD.set(-1, mD.ADD), yD = !0);
           else {
-            const mm = Om.encDescriptor.tags;
-            Om.forEachLive((Qm => {
-              const am = mm[Qm];
-              (void 0 === am || am === ba || xm !== ba && 0 !== (am & xm)) && (ym.set(Qm, Xm.ADD), em = !0)
+            const DD = kD.encDescriptor.tags;
+            kD.forEachLive((aD => {
+              const cD = DD[aD];
+              (void 0 === cD || cD === Cc || ED !== Cc && 0 !== (cD & ED)) && (uD.set(aD, mD.ADD), yD = !0)
             }))
-          } return em
+          } return yD
       }
-      _markSubtreeVisible(mm, xm) {
-        const Qm = mm.encDescriptor.tags;
-        mm.forEachChild(((mm, am) => {
-          const Xm = Qm[am];
-          if (void 0 !== Xm) {
-            if (!(Xm === ba || xm !== ba && 0 !== (Xm & xm))) return
+      _markSubtreeVisible(DD, ED) {
+        const aD = DD.encDescriptor.tags;
+        DD.forEachChild(((DD, cD) => {
+          const mD = aD[cD];
+          if (void 0 !== mD) {
+            if (!(mD === Cc || ED !== Cc && 0 !== (mD & ED))) return
           }
-          mm.isNew ? (this.markVisible(mm), this._markSubtreeVisible(mm, xm)) : this._add(mm.ref, xm, !1, !1)
+          DD.isNew ? (this.markVisible(DD), this._markSubtreeVisible(DD, ED)) : this._add(DD.ref, ED, !1, !1)
         }))
       }
-      addParentOf(mm, xm) {
-        const Qm = mm.parent[Vm],
-          am = mm.parentIndex;
-        this.isVisible(Qm) || this.markVisible(Qm);
-        const Om = Qm.parent?.[Vm];
-        if (Om && this.addParentOf(Qm, xm), Qm.hasFilteredFields && Qm.getChange(am) !== Xm.DELETE) {
-          let Om = this.changes.get(Qm.ref[gm]);
-          void 0 === Om && (Om = new Map, this.changes.set(Qm.ref[gm], Om));
-          const nm = Qm.encDescriptor.tags[am];
-          void 0 !== nm && nm !== ba && 0 !== (nm & xm) && this.addTag(Qm, xm), Om.set(Qm.isArray ? mm : am, Xm.ADD)
+      addParentOf(DD, ED) {
+        const aD = DD.parent[FD],
+          cD = DD.parentIndex;
+        this.isVisible(aD) || this.markVisible(aD);
+        const kD = aD.parent?.[FD];
+        if (kD && this.addParentOf(aD, ED), aD.hasFilteredFields && aD.getChange(cD) !== mD.DELETE) {
+          let kD = this.changes.get(aD.ref[vD]);
+          void 0 === kD && (kD = new Map, this.changes.set(aD.ref[vD], kD));
+          const TD = aD.encDescriptor.tags[cD];
+          void 0 !== TD && TD !== Cc && 0 !== (TD & ED) && this.addTag(aD, ED), kD.set(aD.isArray ? DD : cD, mD.ADD)
         }
       }
-      _touchAncestorsOf(mm) {
-        let xm = mm.parent?.[Vm];
-        if (void 0 === xm) return;
-        const Qm = [];
-        for (; void 0 !== xm;) {
-          if (xm.hasFilteredFields) {
-            const mm = xm.ref[gm];
-            if (this.changes.has(mm)) break;
-            Qm.push(xm)
+      _touchAncestorsOf(DD) {
+        let ED = DD.parent?.[FD];
+        if (void 0 === ED) return;
+        const aD = [];
+        for (; void 0 !== ED;) {
+          if (ED.hasFilteredFields) {
+            const DD = ED.ref[vD];
+            if (this.changes.has(DD)) break;
+            aD.push(ED)
           }
-          xm = xm.parent?.[Vm]
+          ED = ED.parent?.[FD]
         }
-        for (let am = Qm.length - 1; am >= 0; am--) this.changes.set(Qm[am].ref[gm], new Map)
+        for (let cD = aD.length - 1; cD >= 0; cD--) this.changes.set(aD[cD].ref[vD], new Map)
       }
-      remove(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ba,
-          Qm = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const am = mm?.[Vm];
-        if (!am) return console.warn(`StateView#remove(): expected a Schema instance or collection, received ${Na(mm)}`), this;
-        const Om = am.parent?.[Vm];
-        if (Om?.isStreamCollection) return this.unmarkVisible(am), this.iterable && !Qm && fa(this.items, this.items.indexOf(mm)),
-          function(mm, xm, Qm, am, Om) {
-            const nm = mm._stream;
-            if (void 0 === nm) return !1;
-            const gm = nm.pendingByView.get(xm);
-            if (gm?.has(am)) return gm.delete(am), !1;
-            const Ym = nm.sentByView.get(xm);
-            if (Ym?.has(am)) {
-              Ym.delete(am);
-              let mm = Om.get(Qm);
-              return void 0 === mm && (mm = new Map, Om.set(Qm, mm)), mm.set(am, Xm.DELETE), !0
+      remove(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Cc,
+          aD = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const cD = DD?.[FD];
+        if (!cD) return console.warn(`StateView#remove(): expected a Schema instance or collection, received ${Jc(DD)}`), this;
+        const kD = cD.parent?.[FD];
+        if (kD?.isStreamCollection) return this.unmarkVisible(cD), this.iterable && !aD && rc(this.items, this.items.indexOf(DD)),
+          function(DD, ED, aD, cD, kD) {
+            const TD = DD._stream;
+            if (void 0 === TD) return !1;
+            const vD = TD.pendingByView.get(ED);
+            if (vD?.has(cD)) return vD.delete(cD), !1;
+            const nD = TD.sentByView.get(ED);
+            if (nD?.has(cD)) {
+              nD.delete(cD);
+              let DD = kD.get(aD);
+              return void 0 === DD && (DD = new Map, kD.set(aD, DD)), DD.set(cD, mD.DELETE), !0
             }
-          }(am.parent, this.id, am.parent[gm], am.parentIndex, this.changes), this._recursiveDeleteVisibleChangeTree(am), this;
-        if (am.isStreamCollection) {
-          this.unmarkVisible(am), this.iterable && !Qm && fa(this.items, this.items.indexOf(mm));
-          const xm = am.ref,
-            Om = xm._stream;
-          if (void 0 !== Om) {
-            Om.pendingByView.get(this.id)?.clear();
-            const mm = Om.sentByView.get(this.id);
-            if (void 0 !== mm && mm.size > 0) {
-              const Qm = xm[gm];
-              let am = this.changes.get(Qm);
-              void 0 === am && (am = new Map, this.changes.set(Qm, am));
-              for (const xm of mm) am.set(xm, Xm.DELETE);
-              mm.clear()
+          }(cD.parent, this.id, cD.parent[vD], cD.parentIndex, this.changes), this._recursiveDeleteVisibleChangeTree(cD), this;
+        if (cD.isStreamCollection) {
+          this.unmarkVisible(cD), this.iterable && !aD && rc(this.items, this.items.indexOf(DD));
+          const ED = cD.ref,
+            kD = ED._stream;
+          if (void 0 !== kD) {
+            kD.pendingByView.get(this.id)?.clear();
+            const DD = kD.sentByView.get(this.id);
+            if (void 0 !== DD && DD.size > 0) {
+              const aD = ED[vD];
+              let cD = this.changes.get(aD);
+              void 0 === cD && (cD = new Map, this.changes.set(aD, cD));
+              for (const ED of DD) cD.set(ED, mD.DELETE);
+              DD.clear()
             }
           }
           return this
         }
-        this.unmarkVisible(am), this.iterable && !Qm && fa(this.items, this.items.indexOf(mm));
-        const nm = am.ref,
-          Ym = nm.constructor[Symbol.metadata],
-          cm = nm[gm];
-        this._touchAncestorsOf(am);
-        let Km = this.changes.get(cm);
-        if (void 0 === Km && (Km = new Map, this.changes.set(cm, Km)), xm === ba) {
-          const mm = am.parent;
-          if (mm && !zx.isValidInstance(mm) && am.isFiltered) {
-            const xm = Om.isArray ? am : am.parentIndex,
-              Qm = mm[gm];
-            let nm = this.changes.get(Qm);
-            void 0 === nm ? (nm = new Map, this.changes.set(Qm, nm)) : nm.get(xm) === Xm.ADD && this._dropPendingEntries(am), nm.set(xm, Xm.DELETE), this._recursiveDeleteVisibleChangeTree(am)
-          } else Ym?.[dm]?.forEach((mm => this._removeViewField(am, Km, mm)))
+        this.unmarkVisible(cD), this.iterable && !aD && rc(this.items, this.items.indexOf(DD));
+        const TD = cD.ref,
+          nD = TD.constructor[Symbol.metadata],
+          sD = TD[vD];
+        this._touchAncestorsOf(cD);
+        let ID = this.changes.get(sD);
+        if (void 0 === ID && (ID = new Map, this.changes.set(sD, ID)), ED === Cc) {
+          const DD = cD.parent;
+          if (DD && !UE.isValidInstance(DD) && cD.isFiltered) {
+            const ED = kD.isArray ? cD : cD.parentIndex,
+              aD = DD[vD];
+            let TD = this.changes.get(aD);
+            void 0 === TD ? (TD = new Map, this.changes.set(aD, TD)) : TD.get(ED) === mD.ADD && this._dropPendingEntries(cD), TD.set(ED, mD.DELETE), this._recursiveDeleteVisibleChangeTree(cD)
+          } else nD?.[KD]?.forEach((DD => this._removeViewField(cD, ID, DD)))
         } else {
-          const mm = Ym?.[sm];
-          if (void 0 !== mm)
-            for (let Qm = xm; Qm > 0; Qm &= Qm - 1) mm[Qm & -Qm]?.forEach((mm => this._removeViewField(am, Km, mm)))
+          const DD = nD?.[HD];
+          if (void 0 !== DD)
+            for (let aD = ED; aD > 0; aD &= aD - 1) DD[aD & -aD]?.forEach((DD => this._removeViewField(cD, ID, DD)))
         }
-        return void 0 === xm ? this.removeAllTagsOnTree(am) : this.removeTag(am, xm), this
+        return void 0 === ED ? this.removeAllTagsOnTree(cD) : this.removeTag(cD, ED), this
       }
-      has(mm) {
-        return this.isVisible(mm[Vm])
+      has(DD) {
+        return this.isVisible(DD[FD])
       }
-      hasTag(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ba;
-        return this.hasTagOnTree(mm[Vm], xm)
+      hasTag(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Cc;
+        return this.hasTagOnTree(DD[FD], ED)
       }
-      subscribe(mm, xm) {
-        const Qm = mm?.[Vm];
-        if (!Qm) return console.warn(`StateView#subscribe(): expected a Schema collection, received ${Na(mm)}`), this;
-        if (void 0 === this._root && void 0 !== Qm.root && this._bindRoot(Qm.root), void 0 !== xm)
-          if (Qm.isStreamCollection) {
-            const Qm = Tx(mm);
-            null === xm ? Qm.priorityByView?.delete(this.id) : (Qm.priorityByView ??= new Map).set(this.id, xm)
+      subscribe(DD, ED) {
+        const aD = DD?.[FD];
+        if (!aD) return console.warn(`StateView#subscribe(): expected a Schema collection, received ${Jc(DD)}`), this;
+        if (void 0 === this._root && void 0 !== aD.root && this._bindRoot(aD.root), void 0 !== ED)
+          if (aD.isStreamCollection) {
+            const aD = GE(DD);
+            null === ED ? aD.priorityByView?.delete(this.id) : (aD.priorityByView ??= new Map).set(this.id, ED)
           } else {
-            const xm = mm?.constructor?.name ?? "collection",
-              am = Qm.parent;
-            if (void 0 === am) console.warn(`StateView#subscribe(): \`priority\` ignored \u2014 this ${xm} is not attached to a state yet, so it cannot be identified as a stream. Subscribe after assigning it to the state.`);
+            const ED = DD?.constructor?.name ?? "collection",
+              cD = aD.parent;
+            if (void 0 === cD) console.warn(`StateView#subscribe(): \`priority\` ignored \u2014 this ${ED} is not attached to a state yet, so it cannot be identified as a stream. Subscribe after assigning it to the state.`);
             else {
-              const mm = am?.constructor?.[Symbol.metadata]?.[Qm.parentIndex]?.name,
-                Xm = mm ? `${am.constructor.name}#${mm}` : xm;
-              console.warn(`StateView#subscribe(): \`priority\` ignored \u2014 ${Xm} is a ${xm}, not a streaming collection. Declare the field with .stream() (e.g. t.map(X).stream()) or use t.stream(X) to enable priority batching.`)
+              const DD = cD?.constructor?.[Symbol.metadata]?.[aD.parentIndex]?.name,
+                mD = DD ? `${cD.constructor.name}#${DD}` : ED;
+              console.warn(`StateView#subscribe(): \`priority\` ignored \u2014 ${mD} is a ${ED}, not a streaming collection. Declare the field with .stream() (e.g. t.map(X).stream()) or use t.stream(X) to enable priority batching.`)
             }
-          } if (this.isSubscribed(Qm)) return this;
-        const am = void 0 !== Qm.parent && !this.isVisible(Qm);
-        if (am ? (this.addParentOf(Qm, ba), this._add(mm, ba, !1, !1)) : this.markVisible(Qm), this._setSubscribed(Qm), Qm.isStreamCollection) {
-          const xm = mm;
-          Qm.forEachChild(((mm, Qm) => {
-            fx(xm, this.id, Qm)
+          } if (this.isSubscribed(aD)) return this;
+        const cD = void 0 !== aD.parent && !this.isVisible(aD);
+        if (cD ? (this.addParentOf(aD, Cc), this._add(DD, Cc, !1, !1)) : this.markVisible(aD), this._setSubscribed(aD), aD.isStreamCollection) {
+          const ED = DD;
+          aD.forEachChild(((DD, aD) => {
+            rE(ED, this.id, aD)
           }))
-        } else am || Qm.forEachChild((mm => {
-          this.markVisible(mm)
+        } else cD || aD.forEachChild((DD => {
+          this.markVisible(DD)
         }));
         return this
       }
-      unsubscribe(mm) {
-        const xm = mm?.[Vm];
-        if (!xm) return console.warn(`StateView#unsubscribe(): expected a Schema collection, received ${Na(mm)}`), this;
-        if (!this.isSubscribed(xm)) return this;
-        this._clearSubscribed(xm);
-        const Qm = xm.ref[gm];
-        if (xm.isStreamCollection) {
-          const xm = mm._stream;
-          if (void 0 !== xm) {
-            xm.pendingByView.get(this.id)?.clear();
-            const mm = xm.sentByView.get(this.id);
-            if (void 0 !== mm && mm.size > 0) {
-              let xm = this.changes.get(Qm);
-              void 0 === xm && (xm = new Map, this.changes.set(Qm, xm));
-              for (const Qm of mm) xm.set(Qm, Xm.DELETE);
-              mm.clear()
+      unsubscribe(DD) {
+        const ED = DD?.[FD];
+        if (!ED) return console.warn(`StateView#unsubscribe(): expected a Schema collection, received ${Jc(DD)}`), this;
+        if (!this.isSubscribed(ED)) return this;
+        this._clearSubscribed(ED);
+        const aD = ED.ref[vD];
+        if (ED.isStreamCollection) {
+          const ED = DD._stream;
+          if (void 0 !== ED) {
+            ED.pendingByView.get(this.id)?.clear();
+            const DD = ED.sentByView.get(this.id);
+            if (void 0 !== DD && DD.size > 0) {
+              let ED = this.changes.get(aD);
+              void 0 === ED && (ED = new Map, this.changes.set(aD, ED));
+              for (const aD of DD) ED.set(aD, mD.DELETE);
+              DD.clear()
             }
           }
         } else {
-          const mm = xm.isArray;
-          let am = this.changes.get(Qm);
-          xm.forEachChild(((xm, Om) => {
-            void 0 === am && (am = new Map, this.changes.set(Qm, am)), am.set(mm ? xm : Om, Xm.DELETE), this.unmarkVisible(xm)
+          const DD = ED.isArray;
+          let cD = this.changes.get(aD);
+          ED.forEachChild(((ED, kD) => {
+            void 0 === cD && (cD = new Map, this.changes.set(aD, cD)), cD.set(DD ? ED : kD, mD.DELETE), this.unmarkVisible(ED)
           }))
         }
-        return this.unmarkVisible(xm), this
+        return this.unmarkVisible(ED), this
       }
       clear() {
         if (!this.iterable) throw new Error("StateView#clear() is only available for iterable StateView's. Use StateView(iterable: true) constructor.");
-        for (let mm = 0, xm = this.items.length; mm < xm; mm++) this.remove(this.items[mm], ba, !0);
+        for (let DD = 0, ED = this.items.length; DD < ED; DD++) this.remove(this.items[DD], Cc, !0);
         this.items.length = 0
       }
-      isChangeTreeVisible(mm) {
-        let xm = this.isVisible(mm);
-        if (!xm && mm.isVisibilitySharedWithParent)
-          if (this.isVisible(mm.parent[Vm])) this.markVisible(mm), xm = !0;
+      isChangeTreeVisible(DD) {
+        let ED = this.isVisible(DD);
+        if (!ED && DD.isVisibilitySharedWithParent)
+          if (this.isVisible(DD.parent[FD])) this.markVisible(DD), ED = !0;
           else
-            for (let Qm = mm.extraParents; void 0 !== Qm; Qm = Qm.next) {
-              const am = Qm.ref[Vm];
-              if (am.isFiltered && this.isVisible(am)) {
-                this.markVisible(mm), xm = !0;
+            for (let aD = DD.extraParents; void 0 !== aD; aD = aD.next) {
+              const cD = aD.ref[FD];
+              if (cD.isFiltered && this.isVisible(cD)) {
+                this.markVisible(DD), ED = !0;
                 break
               }
             }
-        return xm
+        return ED
       }
-      _recursiveDeleteVisibleChangeTree(mm) {
-        mm.forEachChild((mm => {
-          this.unmarkVisible(mm), this._recursiveDeleteVisibleChangeTree(mm)
+      _recursiveDeleteVisibleChangeTree(DD) {
+        DD.forEachChild((DD => {
+          this.unmarkVisible(DD), this._recursiveDeleteVisibleChangeTree(DD)
         }))
       }
-      _dropPendingEntries(mm) {
-        this.changes.delete(mm.ref[gm]), mm.forEachChild((mm => this._dropPendingEntries(mm)))
+      _dropPendingEntries(DD) {
+        this.changes.delete(DD.ref[vD]), DD.forEachChild((DD => this._dropPendingEntries(DD)))
       }
-      _removeViewField(mm, xm, Qm) {
-        const am = xm.get(Qm) === Xm.ADD;
-        xm.set(Qm, Xm.DELETE);
-        const Om = mm.ref[mm.encDescriptor.names[Qm]],
-          nm = Om?.[Vm];
-        nm && (this.unmarkVisible(nm), this._recursiveDeleteVisibleChangeTree(nm), am && this._dropPendingEntries(nm))
+      _removeViewField(DD, ED, aD) {
+        const cD = ED.get(aD) === mD.ADD;
+        ED.set(aD, mD.DELETE);
+        const kD = DD.ref[DD.encDescriptor.names[aD]],
+          TD = kD?.[FD];
+        TD && (this.unmarkVisible(TD), this._recursiveDeleteVisibleChangeTree(TD), cD && this._dropPendingEntries(TD))
       }
     }
 
-    function Ia(mm) {
-      mm.structSwitchEmitted || (mm.shouldEmitSwitch && (mm.buffer[mm.it.offset++] = 255, Qx.number(mm.buffer, mm.ref[gm], mm.it)), mm.structSwitchEmitted = !0)
+    function Xc(DD) {
+      DD.structSwitchEmitted || (DD.shouldEmitSwitch && (DD.buffer[DD.it.offset++] = 255, EE.number(DD.buffer, DD.ref[vD], DD.it)), DD.structSwitchEmitted = !0)
     }
 
-    function Ea(mm, xm) {
-      la(mm, xm, Xm.ADD)
+    function oc(DD, ED) {
+      ic(DD, ED, mD.ADD)
     }
 
-    function Ba(mm, xm) {
-      if (xm._fullSyncGen === mm.gen) return;
-      xm._fullSyncGen = mm.gen;
-      if (!mm.hasView || mm.view.isChangeTreeVisible(xm)) {
-        const Qm = xm.encDescriptor;
-        mm.changeTree = xm, mm.ref = xm.ref, mm.encoder = Qm.encoder, mm.filter = Qm.filter, mm.metadata = Qm.metadata, mm.treeIsFiltered = xm.isFiltered, mm.isSchema = Qm.isSchema, mm.filterBitmask = Qm.filterBitmask, mm.tags = Qm.tags, mm.structSwitchEmitted = !1, mm.shouldEmitSwitch = mm.hasView || mm.it.offset > mm.initialOffset || xm !== mm.rootChangeTree, xm.isArray && xm.collDirty.size > 0 && (xm.flags |= 512), OQ(xm, mm, Ea)
+    function Lc(DD, ED) {
+      if (ED._fullSyncGen === DD.gen) return;
+      ED._fullSyncGen = DD.gen;
+      if (!DD.hasView || DD.view.isChangeTreeVisible(ED)) {
+        const aD = ED.encDescriptor;
+        DD.changeTree = ED, DD.ref = ED.ref, DD.encoder = aD.encoder, DD.filter = aD.filter, DD.metadata = aD.metadata, DD.treeIsFiltered = ED.isFiltered, DD.isSchema = aD.isSchema, DD.filterBitmask = aD.filterBitmask, DD.tags = aD.tags, DD.structSwitchEmitted = !1, DD.shouldEmitSwitch = DD.hasView || DD.it.offset > DD.initialOffset || ED !== DD.rootChangeTree, ED.isArray && ED.collDirty.size > 0 && (ED.flags |= 512), ma(ED, DD, oc)
       }
-      uQ(xm, mm, pa)
+      Va(ED, DD, xc)
     }
 
-    function pa(mm, xm, Qm) {
-      Ba(mm, xm)
+    function xc(DD, ED, aD) {
+      Lc(DD, ED)
     }
 
-    function la(mm, xm, Qm) {
-      if (xm < 0) {
-        if (mm.treeIsFiltered !== mm.emitFiltered) return;
-        return Ia(mm), void(mm.buffer[mm.it.offset++] = 255 & Math.abs(xm))
+    function ic(DD, ED, aD) {
+      if (ED < 0) {
+        if (DD.treeIsFiltered !== DD.emitFiltered) return;
+        return Xc(DD), void(DD.buffer[DD.it.offset++] = 255 & Math.abs(ED))
       }
-      if ((mm.isSchema ? mm.treeIsFiltered || (xm < 32 ? 0 !== (mm.filterBitmask & 1 << xm) : void 0 !== mm.tags[xm]) : mm.treeIsFiltered) !== mm.emitFiltered) return;
-      const am = mm.isEncodeAll ? Xm.ADD : Qm;
-      void 0 !== am && (void 0 === mm.filter || mm.filter(mm.ref, xm, mm.view)) && (Ia(mm), mm.encoder(mm.self, mm.buffer, mm.changeTree, xm, am, mm.it, mm.isEncodeAll, mm.hasView, mm.metadata))
+      if ((DD.isSchema ? DD.treeIsFiltered || (ED < 32 ? 0 !== (DD.filterBitmask & 1 << ED) : void 0 !== DD.tags[ED]) : DD.treeIsFiltered) !== DD.emitFiltered) return;
+      const cD = DD.isEncodeAll ? mD.ADD : aD;
+      void 0 !== cD && (void 0 === DD.filter || DD.filter(DD.ref, ED, DD.view)) && (Xc(DD), DD.encoder(DD.self, DD.buffer, DD.changeTree, ED, cD, DD.it, DD.isEncodeAll, DD.hasView, DD.metadata))
     }
 
-    function Ma(mm, xm) {
-      const Qm = new Uint8Array(mm.length + xm.length);
-      return Qm.set(mm, 0), Qm.set(xm, mm.length), Qm
+    function zc(DD, ED) {
+      const aD = new Uint8Array(DD.length + ED.length);
+      return aD.set(DD, 0), aD.set(ED, DD.length), aD
     }
-    class ia {
+    class fc {
       static BUFFER_SIZE = 16384;
-      sharedBuffer = new Uint8Array(ia.BUFFER_SIZE);
+      sharedBuffer = new Uint8Array(fc.BUFFER_SIZE);
       context;
       state;
       root;
-      constructor(mm, xm) {
-        this.context = px.cache(mm.constructor), this.root = xm ?? new Ga(this.context), this.setState(mm)
+      constructor(DD, ED) {
+        this.context = xE.cache(DD.constructor), this.root = ED ?? new Qc(this.context), this.setState(DD)
       }
-      setState(mm) {
-        this.state = mm, this.state[Vm].setRoot(this.root)
+      setState(DD) {
+        this.state = DD, this.state[FD].setRoot(this.root)
       }
       _encodeCtx = {
         self: void 0,
@@ -6306,271 +6306,271 @@ export const modules = {
       };
       _fullSyncGen = 0;
       encode() {
-        let mm = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
+        let DD = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
             offset: 0
           },
-          xm = arguments.length > 1 ? arguments[1] : void 0,
-          Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.sharedBuffer,
-          am = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : mm.offset;
-        return this._encodeChannel(mm, xm, Qm, am, !1)
+          ED = arguments.length > 1 ? arguments[1] : void 0,
+          aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.sharedBuffer,
+          cD = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : DD.offset;
+        return this._encodeChannel(DD, ED, aD, cD, !1)
       }
       encodeUnreliable() {
-        let mm = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
+        let DD = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
             offset: 0
           },
-          xm = arguments.length > 1 ? arguments[1] : void 0,
-          Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.sharedBuffer,
-          am = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : mm.offset;
-        return this._encodeChannel(mm, xm, Qm, am, !0)
+          ED = arguments.length > 1 ? arguments[1] : void 0,
+          aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.sharedBuffer,
+          cD = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : DD.offset;
+        return this._encodeChannel(DD, ED, aD, cD, !0)
       }
-      _encodeChannel(mm, xm, Qm, am, Xm) {
-        this.root.pendingFilterRefresh.length > 0 && gQ(this.root);
-        const Om = void 0 !== xm,
-          nm = this.state[Vm],
-          gm = this._encodeCtx;
-        gm.self = this, gm.buffer = Qm, gm.it = mm, gm.view = xm, gm.isEncodeAll = !1, gm.hasView = Om, gm.emitFiltered = Om;
-        let Ym = Xm ? this.root.unreliableChanges : this.root.changes;
-        for (; Ym = Ym.next;) {
-          const Qm = Ym.changeTree;
-          if (Om && !xm.isChangeTreeVisible(Qm)) continue;
-          const cm = Xm ? Qm.unreliableRecorder : Qm;
-          if (!cm || !cm.has()) continue;
-          const Km = Qm.encDescriptor;
-          gm.changeTree = Qm, gm.ref = Qm.ref, gm.encoder = Km.encoder, gm.filter = Km.filter, gm.metadata = Km.metadata, gm.treeIsFiltered = Qm.isFiltered, gm.isSchema = Km.isSchema, gm.filterBitmask = Km.filterBitmask, gm.tags = Km.tags, gm.structSwitchEmitted = !1, gm.isRootTree = Qm === nm, gm.shouldEmitSwitch = Om || mm.offset > am || !gm.isRootTree, cm.forEachWithCtx(gm, la)
+      _encodeChannel(DD, ED, aD, cD, mD) {
+        this.root.pendingFilterRefresh.length > 0 && Ta(this.root);
+        const kD = void 0 !== ED,
+          TD = this.state[FD],
+          vD = this._encodeCtx;
+        vD.self = this, vD.buffer = aD, vD.it = DD, vD.view = ED, vD.isEncodeAll = !1, vD.hasView = kD, vD.emitFiltered = kD;
+        let nD = mD ? this.root.unreliableChanges : this.root.changes;
+        for (; nD = nD.next;) {
+          const aD = nD.changeTree;
+          if (kD && !ED.isChangeTreeVisible(aD)) continue;
+          const sD = mD ? aD.unreliableRecorder : aD;
+          if (!sD || !sD.has()) continue;
+          const ID = aD.encDescriptor;
+          vD.changeTree = aD, vD.ref = aD.ref, vD.encoder = ID.encoder, vD.filter = ID.filter, vD.metadata = ID.metadata, vD.treeIsFiltered = aD.isFiltered, vD.isSchema = ID.isSchema, vD.filterBitmask = ID.filterBitmask, vD.tags = ID.tags, vD.structSwitchEmitted = !1, vD.isRootTree = aD === TD, vD.shouldEmitSwitch = kD || DD.offset > cD || !vD.isRootTree, sD.forEachWithCtx(vD, ic)
         }
-        return Xm || Om || !this._isStreamBroadcastMode || this._emitStreamBroadcast(Qm, mm), mm.offset > Qm.byteLength ? (Qm = this._resizeBuffer(Qm, mm.offset), mm.offset = am, this._encodeChannel(mm, xm, Qm, am, Xm)) : Qm.subarray(0, mm.offset)
+        return mD || kD || !this._isStreamBroadcastMode || this._emitStreamBroadcast(aD, DD), DD.offset > aD.byteLength ? (aD = this._resizeBuffer(aD, DD.offset), DD.offset = cD, this._encodeChannel(DD, ED, aD, cD, mD)) : aD.subarray(0, DD.offset)
       }
-      encodeFullSync(mm, xm, Qm, am) {
-        let Xm = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : mm.offset;
-        this.root.pendingFilterRefresh.length > 0 && gQ(this.root);
-        const Om = void 0 !== am,
-          nm = this.state[Vm],
-          gm = this._encodeCtx;
-        return gm.self = this, gm.buffer = xm, gm.it = mm, gm.view = am, gm.isEncodeAll = !0, gm.hasView = Om, gm.emitFiltered = Qm, gm.gen = ++this._fullSyncGen, gm.initialOffset = Xm, gm.rootChangeTree = nm, Ba(gm, nm), mm.offset > xm.byteLength ? (xm = this._resizeBuffer(xm, mm.offset), mm.offset = Xm, this.encodeFullSync(mm, xm, Qm, am, Xm)) : xm.subarray(0, mm.offset)
+      encodeFullSync(DD, ED, aD, cD) {
+        let mD = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : DD.offset;
+        this.root.pendingFilterRefresh.length > 0 && Ta(this.root);
+        const kD = void 0 !== cD,
+          TD = this.state[FD],
+          vD = this._encodeCtx;
+        return vD.self = this, vD.buffer = ED, vD.it = DD, vD.view = cD, vD.isEncodeAll = !0, vD.hasView = kD, vD.emitFiltered = aD, vD.gen = ++this._fullSyncGen, vD.initialOffset = mD, vD.rootChangeTree = TD, Lc(vD, TD), DD.offset > ED.byteLength ? (ED = this._resizeBuffer(ED, DD.offset), DD.offset = mD, this.encodeFullSync(DD, ED, aD, cD, mD)) : ED.subarray(0, DD.offset)
       }
-      _resizeBuffer(mm, xm) {
-        const Qm = Math.ceil(xm / ia.BUFFER_SIZE) * ia.BUFFER_SIZE,
-          am = new Uint8Array(Qm);
-        return am.set(mm), mm === this.sharedBuffer && (this.sharedBuffer = am), am
+      _resizeBuffer(DD, ED) {
+        const aD = Math.ceil(ED / fc.BUFFER_SIZE) * fc.BUFFER_SIZE,
+          cD = new Uint8Array(aD);
+        return cD.set(DD), DD === this.sharedBuffer && (this.sharedBuffer = cD), cD
       }
       encodeAll() {
-        let mm = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
+        let DD = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {
             offset: 0
           },
-          xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.sharedBuffer;
-        return this.encodeFullSync(mm, xm, !1)
+          ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.sharedBuffer;
+        return this.encodeFullSync(DD, ED, !1)
       }
-      encodeAllView(mm, xm, Qm) {
-        let am = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.sharedBuffer;
-        const Xm = Qm.offset;
-        return am = this.encodeFullSync(Qm, am, !0, mm, Xm), Ma(am.subarray(0, xm), am.subarray(Xm, Qm.offset))
+      encodeAllView(DD, ED, aD) {
+        let cD = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.sharedBuffer;
+        const mD = aD.offset;
+        return cD = this.encodeFullSync(aD, cD, !0, DD, mD), zc(cD.subarray(0, ED), cD.subarray(mD, aD.offset))
       }
-      ensureCapacity(mm, xm) {
-        if (xm + ia.BUFFER_SIZE <= mm.byteLength) return mm;
-        const Qm = Math.ceil((xm + ia.BUFFER_SIZE) / ia.BUFFER_SIZE) * ia.BUFFER_SIZE,
-          am = new Uint8Array(Qm);
-        return am.set(mm.subarray(0, xm)), mm === this.sharedBuffer && (this.sharedBuffer = am), am
+      ensureCapacity(DD, ED) {
+        if (ED + fc.BUFFER_SIZE <= DD.byteLength) return DD;
+        const aD = Math.ceil((ED + fc.BUFFER_SIZE) / fc.BUFFER_SIZE) * fc.BUFFER_SIZE,
+          cD = new Uint8Array(aD);
+        return cD.set(DD.subarray(0, ED)), DD === this.sharedBuffer && (this.sharedBuffer = cD), cD
       }
-      encodeView(mm, xm, Qm) {
-        let am = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.sharedBuffer,
-          Om = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4];
-        const nm = Qm.offset;
-        this._emitStreamPriority(mm);
-        for (const Ym of mm.changes.keys()) {
-          const xm = mm.changes.get(Ym),
-            Om = this.root.changeTrees[Ym];
-          if (void 0 === Om) {
-            mm.changes.delete(Ym);
+      encodeView(DD, ED, aD) {
+        let cD = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.sharedBuffer,
+          kD = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4];
+        const TD = aD.offset;
+        this._emitStreamPriority(DD);
+        for (const nD of DD.changes.keys()) {
+          const ED = DD.changes.get(nD),
+            kD = this.root.changeTrees[nD];
+          if (void 0 === kD) {
+            DD.changes.delete(nD);
             continue
           }
-          if (0 === xm.size) continue;
-          const nm = Om.encDescriptor,
-            cm = nm.encoder,
-            Km = nm.metadata,
-            ym = Om.ref,
-            Fm = Om.refTarget;
-          am = this.ensureCapacity(am, Qm.offset), am[Qm.offset++] = 255, Qx.number(am, ym[gm], Qm);
-          for (const [Ym, bm] of xm) {
-            let xm;
-            if (-1 === Ym) {
-              const mm = Fm.tmpItems,
-                xm = Fm.deletedIndexes;
-              for (let nm = 0; nm < mm.length; nm++) void 0 !== mm[nm] && !0 !== xm[nm] && cm(this, am, Om, nm, Xm.ADD, Qm, !1, !0, Km);
+          if (0 === ED.size) continue;
+          const TD = kD.encDescriptor,
+            sD = TD.encoder,
+            ID = TD.metadata,
+            uD = kD.ref,
+            SD = kD.refTarget;
+          cD = this.ensureCapacity(cD, aD.offset), cD[aD.offset++] = 255, EE.number(cD, uD[vD], aD);
+          for (const [nD, CD] of ED) {
+            let ED;
+            if (-1 === nD) {
+              const DD = SD.tmpItems,
+                ED = SD.deletedIndexes;
+              for (let TD = 0; TD < DD.length; TD++) void 0 !== DD[TD] && !0 !== ED[TD] && sD(this, cD, kD, TD, mD.ADD, aD, !1, !0, ID);
               continue
             }
-            if ("number" === typeof Ym) xm = Ym;
+            if ("number" === typeof nD) ED = nD;
             else {
-              const Qm = Ym.indexInParent(ym);
-              if (void 0 === Qm) continue;
-              if (xm = Qm, bm === Xm.ADD && Om.getChange(xm) === Xm.DELETE) {
-                mm.changes.delete(Ym.ref[gm]);
+              const aD = nD.indexInParent(uD);
+              if (void 0 === aD) continue;
+              if (ED = aD, CD === mD.ADD && kD.getChange(ED) === mD.DELETE) {
+                DD.changes.delete(nD.ref[vD]);
                 continue
               }
             }
-            cm(this, am, Om, xm, void 0 !== Fm[em](xm) && bm || Xm.DELETE, Qm, !1, !0, Km)
+            sD(this, cD, kD, ED, void 0 !== SD[yD](ED) && CD || mD.DELETE, aD, !1, !0, ID)
           }
         }
-        return mm.changes.clear(), am = this.encode(Qm, mm, am), Om ? Ma(am.subarray(0, xm), am.subarray(nm, Qm.offset)) : am.subarray(nm, Qm.offset)
+        return DD.changes.clear(), cD = this.encode(aD, DD, cD), kD ? zc(cD.subarray(0, ED), cD.subarray(TD, aD.offset)) : cD.subarray(TD, aD.offset)
       }
-      encodeUnreliableView(mm, xm, Qm) {
-        let am = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.sharedBuffer;
-        const Xm = Qm.offset;
-        return am = this.encodeUnreliable(Qm, mm, am, Xm), Ma(am.subarray(0, xm), am.subarray(Xm, Qm.offset))
+      encodeUnreliableView(DD, ED, aD) {
+        let cD = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.sharedBuffer;
+        const mD = aD.offset;
+        return cD = this.encodeUnreliable(aD, DD, cD, mD), zc(cD.subarray(0, ED), cD.subarray(mD, aD.offset))
       }
-      _emitStreamBroadcast(mm, xm) {
-        const Qm = this.root.streamTrees;
-        for (const am of Qm) {
-          const Qm = am,
-            Om = Qm[Vm],
-            nm = Qm[gm];
-          if (void 0 === nm) continue;
-          const Ym = Qm._stream,
-            cm = Ym.broadcastDeletes,
-            Km = Ym.broadcastPending,
-            ym = Ym.sentBroadcast,
-            Fm = cm.size > 0,
-            bm = Km.size > 0,
-            Dm = Om.encDescriptor,
-            um = Dm.encoder,
-            Pm = Dm.metadata;
-          if (Fm || bm) {
-            if (mm[xm.offset++] = 255, Qx.number(mm, nm, xm), Fm) {
-              for (const Qm of cm) um(this, mm, Om, Qm, Xm.DELETE, xm, !1, !1, Pm);
-              cm.clear()
+      _emitStreamBroadcast(DD, ED) {
+        const aD = this.root.streamTrees;
+        for (const cD of aD) {
+          const aD = cD,
+            kD = aD[FD],
+            TD = aD[vD];
+          if (void 0 === TD) continue;
+          const nD = aD._stream,
+            sD = nD.broadcastDeletes,
+            ID = nD.broadcastPending,
+            uD = nD.sentBroadcast,
+            SD = sD.size > 0,
+            CD = ID.size > 0,
+            jD = kD.encDescriptor,
+            VD = jD.encoder,
+            eD = jD.metadata;
+          if (SD || CD) {
+            if (DD[ED.offset++] = 255, EE.number(DD, TD, ED), SD) {
+              for (const aD of sD) VD(this, DD, kD, aD, mD.DELETE, ED, !1, !1, eD);
+              sD.clear()
             }
-            const am = Ym.maxPerTick,
-              bm = [];
-            let Dm = 0;
-            const tm = [];
-            for (const nm of Km) {
-              if (Dm >= am) break;
-              const gm = Qm[em](nm);
-              void 0 !== gm ? (um(this, mm, Om, nm, Xm.ADD, xm, !1, !1, Pm), ym.add(nm), bm.push(gm), tm.push(nm), Dm++) : tm.push(nm)
+            const cD = nD.maxPerTick,
+              CD = [];
+            let jD = 0;
+            const bD = [];
+            for (const TD of ID) {
+              if (jD >= cD) break;
+              const vD = aD[yD](TD);
+              void 0 !== vD ? (VD(this, DD, kD, TD, mD.ADD, ED, !1, !1, eD), uD.add(TD), CD.push(vD), bD.push(TD), jD++) : bD.push(TD)
             }
-            for (const mm of tm) Km.delete(mm);
-            for (const Qm of bm) {
-              const am = Qm[Vm];
-              if (void 0 === am) continue;
-              const Om = Qm[gm];
-              if (void 0 === Om) continue;
-              mm[xm.offset++] = 255, Qx.number(mm, Om, xm);
-              const nm = am.encDescriptor,
-                Ym = nm.encoder,
-                cm = nm.metadata;
-              am.forEachLive((Qm => {
-                zx.hasUnreliableAtIndex(cm, Qm) || Ym(this, mm, am, Qm, Xm.ADD, xm, !1, !1, cm)
+            for (const DD of bD) ID.delete(DD);
+            for (const aD of CD) {
+              const cD = aD[FD];
+              if (void 0 === cD) continue;
+              const kD = aD[vD];
+              if (void 0 === kD) continue;
+              DD[ED.offset++] = 255, EE.number(DD, kD, ED);
+              const TD = cD.encDescriptor,
+                nD = TD.encoder,
+                sD = TD.metadata;
+              cD.forEachLive((aD => {
+                UE.hasUnreliableAtIndex(sD, aD) || nD(this, DD, cD, aD, mD.ADD, ED, !1, !1, sD)
               }))
             }
           }
-          for (const am of ym) {
-            const Xm = Qm[em](am);
-            if (void 0 === Xm) continue;
-            const Om = Xm[Vm];
-            if (void 0 === Om || !Om.has()) continue;
-            const nm = Xm[gm];
-            if (void 0 === nm) continue;
-            mm[xm.offset++] = 255, Qx.number(mm, nm, xm);
-            const Ym = Om.encDescriptor,
-              cm = Ym.encoder,
-              Km = Ym.metadata;
-            Om.forEach(((Qm, am) => {
-              Qm < 0 || zx.hasUnreliableAtIndex(Km, Qm) || cm(this, mm, Om, Qm, am, xm, !1, !1, Km)
+          for (const cD of uD) {
+            const mD = aD[yD](cD);
+            if (void 0 === mD) continue;
+            const kD = mD[FD];
+            if (void 0 === kD || !kD.has()) continue;
+            const TD = mD[vD];
+            if (void 0 === TD) continue;
+            DD[ED.offset++] = 255, EE.number(DD, TD, ED);
+            const nD = kD.encDescriptor,
+              sD = nD.encoder,
+              ID = nD.metadata;
+            kD.forEach(((aD, cD) => {
+              aD < 0 || UE.hasUnreliableAtIndex(ID, aD) || sD(this, DD, kD, aD, cD, ED, !1, !1, ID)
             }))
           }
         }
       }
-      _emitStreamPriority(mm) {
-        const xm = this.root.streamTrees;
-        if (0 === xm.size) return;
-        const Qm = mm.id;
-        for (const am of xm) {
-          const xm = am,
-            Om = xm._stream,
-            nm = Om.pendingByView.get(Qm);
-          if (void 0 === nm || 0 === nm.size) continue;
-          const Ym = Om.priorityByView?.get(Qm),
-            cm = void 0 !== Ym,
-            Km = Om.priority,
-            ym = Om.maxPerTick,
-            Fm = [],
-            bm = [];
-          if (cm || void 0 !== Km) {
-            const Qm = [],
-              am = [];
-            let Xm = 0;
-            for (const Om of nm) {
-              const nm = xm[em](Om);
-              if (void 0 === nm) {
-                bm.push(Om);
+      _emitStreamPriority(DD) {
+        const ED = this.root.streamTrees;
+        if (0 === ED.size) return;
+        const aD = DD.id;
+        for (const cD of ED) {
+          const ED = cD,
+            kD = ED._stream,
+            TD = kD.pendingByView.get(aD);
+          if (void 0 === TD || 0 === TD.size) continue;
+          const nD = kD.priorityByView?.get(aD),
+            sD = void 0 !== nD,
+            ID = kD.priority,
+            uD = kD.maxPerTick,
+            SD = [],
+            CD = [];
+          if (sD || void 0 !== ID) {
+            const aD = [],
+              cD = [];
+            let mD = 0;
+            for (const kD of TD) {
+              const TD = ED[yD](kD);
+              if (void 0 === TD) {
+                CD.push(kD);
                 continue
               }
-              const gm = cm ? Ym(nm) : Km(mm, nm);
-              if (Xm < ym) {
-                let mm = Xm++;
-                for (; mm > 0 && am[mm - 1] < gm;) am[mm] = am[mm - 1], Qm[mm] = Qm[mm - 1], mm--;
-                am[mm] = gm, Qm[mm] = Om
-              } else if (gm > am[ym - 1]) {
-                let mm = ym - 1;
-                for (; mm > 0 && am[mm - 1] < gm;) am[mm] = am[mm - 1], Qm[mm] = Qm[mm - 1], mm--;
-                am[mm] = gm, Qm[mm] = Om
+              const vD = sD ? nD(TD) : ID(DD, TD);
+              if (mD < uD) {
+                let DD = mD++;
+                for (; DD > 0 && cD[DD - 1] < vD;) cD[DD] = cD[DD - 1], aD[DD] = aD[DD - 1], DD--;
+                cD[DD] = vD, aD[DD] = kD
+              } else if (vD > cD[uD - 1]) {
+                let DD = uD - 1;
+                for (; DD > 0 && cD[DD - 1] < vD;) cD[DD] = cD[DD - 1], aD[DD] = aD[DD - 1], DD--;
+                cD[DD] = vD, aD[DD] = kD
               }
             }
-            for (let mm = 0; mm < Xm; mm++) Fm.push(Qm[mm])
+            for (let DD = 0; DD < mD; DD++) SD.push(aD[DD])
           } else
-            for (const mm of nm) {
-              if (Fm.length >= ym) break;
-              Fm.push(mm)
+            for (const DD of TD) {
+              if (SD.length >= uD) break;
+              SD.push(DD)
             }
-          for (const mm of bm) nm.delete(mm);
-          const Dm = Fm.length;
-          let um = Om.sentByView.get(Qm);
-          void 0 === um && (um = new Set, Om.sentByView.set(Qm, um));
-          for (let Qm = 0; Qm < Dm; Qm++) {
-            const am = Fm[Qm],
-              Om = xm[em](am);
-            if (void 0 === Om) {
-              nm.delete(am);
+          for (const DD of CD) TD.delete(DD);
+          const jD = SD.length;
+          let VD = kD.sentByView.get(aD);
+          void 0 === VD && (VD = new Set, kD.sentByView.set(aD, VD));
+          for (let aD = 0; aD < jD; aD++) {
+            const cD = SD[aD],
+              kD = ED[yD](cD);
+            if (void 0 === kD) {
+              TD.delete(cD);
               continue
             }
-            mm._addImmediate(Om);
-            const Ym = Om[Vm];
-            if (void 0 !== Ym) {
-              const xm = Om[gm];
-              let Qm = mm.changes.get(xm);
-              void 0 === Qm && (Qm = new Map, mm.changes.set(xm, Qm));
-              const am = Ym.metadata;
-              Ym.forEachLive((mm => {
-                zx.hasUnreliableAtIndex(am, mm) || Qm.set(mm, Xm.ADD)
+            DD._addImmediate(kD);
+            const nD = kD[FD];
+            if (void 0 !== nD) {
+              const ED = kD[vD];
+              let aD = DD.changes.get(ED);
+              void 0 === aD && (aD = new Map, DD.changes.set(ED, aD));
+              const cD = nD.metadata;
+              nD.forEachLive((DD => {
+                UE.hasUnreliableAtIndex(cD, DD) || aD.set(DD, mD.ADD)
               }))
             }
-            nm.delete(am), um.add(am)
+            TD.delete(cD), VD.add(cD)
           }
         }
       }
       discardChanges() {
-        const mm = this.root.changes;
-        let xm = mm.next;
-        const Qm = this.root;
-        for (; xm;) {
-          const mm = xm.next;
-          xm.changeTree.endEncode(), Qm.releaseNode(xm), xm = mm
+        const DD = this.root.changes;
+        let ED = DD.next;
+        const aD = this.root;
+        for (; ED;) {
+          const DD = ED.next;
+          ED.changeTree.endEncode(), aD.releaseNode(ED), ED = DD
         }
-        mm.next = void 0, mm.tail = void 0
+        DD.next = void 0, DD.tail = void 0
       }
       discardUnreliableChanges() {
-        const mm = this.root.unreliableChanges;
-        let xm = mm.next;
-        const Qm = this.root;
-        for (; xm;) {
-          const mm = xm.next;
-          xm.changeTree.endEncodeUnreliable(), Qm.releaseNode(xm), xm = mm
+        const DD = this.root.unreliableChanges;
+        let ED = DD.next;
+        const aD = this.root;
+        for (; ED;) {
+          const DD = ED.next;
+          ED.changeTree.endEncodeUnreliable(), aD.releaseNode(ED), ED = DD
         }
-        mm.next = void 0, mm.tail = void 0
+        DD.next = void 0, DD.tail = void 0
       }
-      tryEncodeTypeId(mm, xm, Qm, am) {
-        const Xm = this.context.getTypeId(xm),
-          Om = this.context.getTypeId(Qm);
-        void 0 !== Om ? Xm !== Om && (mm[am.offset++] = 213, Qx.number(mm, Om, am)) : console.warn(`@colyseus/schema WARNING: Class "${Qm.name}" is not registered on TypeRegistry - Please either tag the class with @entity or define a @type() field.`)
+      tryEncodeTypeId(DD, ED, aD, cD) {
+        const mD = this.context.getTypeId(ED),
+          kD = this.context.getTypeId(aD);
+        void 0 !== kD ? mD !== kD && (DD[cD.offset++] = 213, EE.number(DD, kD, cD)) : console.warn(`@colyseus/schema WARNING: Class "${aD.name}" is not registered on TypeRegistry - Please either tag the class with @entity or define a @type() field.`)
       }
       get hasChanges() {
         return void 0 !== this.root.changes.next || this._hasStreamBacklog()
@@ -6579,28 +6579,28 @@ export const modules = {
         return 0 === this.root.activeViews.size && this.root.streamTrees.size > 0
       }
       _hasStreamBacklog() {
-        const mm = this.root;
-        if (0 === mm.streamTrees.size) return !1;
-        const xm = 0 === mm.activeViews.size;
-        for (const Qm of mm.streamTrees)
-          if (xm ? Gx(Qm) : sx(Qm, mm)) return !0;
+        const DD = this.root;
+        if (0 === DD.streamTrees.size) return !1;
+        const ED = 0 === DD.activeViews.size;
+        for (const aD of DD.streamTrees)
+          if (ED ? QE(aD) : HE(aD, DD)) return !0;
         return !1
       }
       get hasUnreliableChanges() {
         return void 0 !== this.root.unreliableChanges.next
       }
     }
-    class Wa extends Error {
-      constructor(mm) {
-        super(mm), this.name = "DecodingWarning"
+    class lc extends Error {
+      constructor(DD) {
+        super(DD), this.name = "DecodingWarning"
       }
     }
-    const ja = {
+    const hc = {
       value: 0,
       enumerable: !1,
       writable: !0
     };
-    class qa {
+    class Yc {
       refs = new Map;
       refCount = {};
       deletedRefs = new Set;
@@ -6609,1181 +6609,1181 @@ export const modules = {
       getNextUniqueId() {
         return this.nextUniqueId++
       }
-      addRef(mm, xm) {
-        let Qm = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
-        this.refs.set(mm, xm), void 0 === xm[gm] ? (ja.value = mm, Object.defineProperty(xm, gm, ja)) : xm[gm] !== mm && (xm[gm] = mm), Qm && (this.refCount[mm] = (this.refCount[mm] || 0) + 1), this.deletedRefs.has(mm) && this.deletedRefs.delete(mm)
+      addRef(DD, ED) {
+        let aD = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+        this.refs.set(DD, ED), void 0 === ED[vD] ? (hc.value = DD, Object.defineProperty(ED, vD, hc)) : ED[vD] !== DD && (ED[vD] = DD), aD && (this.refCount[DD] = (this.refCount[DD] || 0) + 1), this.deletedRefs.has(DD) && this.deletedRefs.delete(DD)
       }
-      removeRef(mm) {
-        const xm = this.refCount[mm];
-        if (void 0 !== xm)
-          if (0 !== xm)(this.refCount[mm] = xm - 1) <= 0 && this.deletedRefs.add(mm);
+      removeRef(DD) {
+        const ED = this.refCount[DD];
+        if (void 0 !== ED)
+          if (0 !== ED)(this.refCount[DD] = ED - 1) <= 0 && this.deletedRefs.add(DD);
           else try {
-            const xm = this.refs.get(mm);
-            throw new Wa(`trying to remove refId '${mm}' with 0 refCount (${xm.constructor.name}: ${JSON.stringify(xm)})`)
-          } catch (nX) {
-            console.warn(nX)
+            const ED = this.refs.get(DD);
+            throw new lc(`trying to remove refId '${DD}' with 0 refCount (${ED.constructor.name}: ${JSON.stringify(ED)})`)
+          } catch (km) {
+            console.warn(km)
           } else try {
-            throw new Wa("trying to remove refId that doesn't exist: " + mm)
-          } catch (nX) {
-            console.warn(nX)
+            throw new lc("trying to remove refId that doesn't exist: " + DD)
+          } catch (km) {
+            console.warn(km)
           }
       }
       clearRefs() {
         this.refs.clear(), this.deletedRefs.clear(), this.callbacks = {}, this.refCount = {}
       }
       garbageCollectDeletedRefs() {
-        this.deletedRefs.forEach((mm => {
-          if (this.refCount[mm] > 0) return;
-          const xm = this.refs.get(mm),
-            Qm = xm.constructor[Symbol.metadata];
-          if (null != Qm)
-            for (const am in Qm) {
-              const mm = xm[Qm[am].name];
-              if ("object" === typeof mm && mm) {
-                const xm = mm[gm];
-                void 0 === xm || this.deletedRefs.has(xm) || this.removeRef(xm)
+        this.deletedRefs.forEach((DD => {
+          if (this.refCount[DD] > 0) return;
+          const ED = this.refs.get(DD),
+            aD = ED.constructor[Symbol.metadata];
+          if (null != aD)
+            for (const cD in aD) {
+              const DD = ED[aD[cD].name];
+              if ("object" === typeof DD && DD) {
+                const ED = DD[vD];
+                void 0 === ED || this.deletedRefs.has(ED) || this.removeRef(ED)
               }
-            } else "function" === typeof xm[Dm] && Array.from(xm.values()).forEach((mm => {
-              const xm = mm[gm];
-              void 0 === xm || this.deletedRefs.has(xm) || this.removeRef(xm)
+            } else "function" === typeof ED[jD] && Array.from(ED.values()).forEach((DD => {
+              const ED = DD[vD];
+              void 0 === ED || this.deletedRefs.has(ED) || this.removeRef(ED)
             }));
-          this.refs.delete(mm), delete this.refCount[mm], delete this.callbacks[mm]
+          this.refs.delete(DD), delete this.refCount[DD], delete this.callbacks[DD]
         })), this.deletedRefs.clear()
       }
-      addCallback(mm, xm, Qm) {
-        if (void 0 === mm) {
-          const mm = "number" === typeof xm ? Xm[xm] : xm;
-          throw new Error(`Can't addCallback on '${mm}' (refId is undefined)`)
+      addCallback(DD, ED, aD) {
+        if (void 0 === DD) {
+          const DD = "number" === typeof ED ? mD[ED] : ED;
+          throw new Error(`Can't addCallback on '${DD}' (refId is undefined)`)
         }
-        return this.callbacks[mm] || (this.callbacks[mm] = {}), this.callbacks[mm][xm] || (this.callbacks[mm][xm] = []), this.callbacks[mm][xm].push(Qm), () => this.removeCallback(mm, xm, Qm)
+        return this.callbacks[DD] || (this.callbacks[DD] = {}), this.callbacks[DD][ED] || (this.callbacks[DD][ED] = []), this.callbacks[DD][ED].push(aD), () => this.removeCallback(DD, ED, aD)
       }
-      removeCallback(mm, xm, Qm) {
-        const am = this.callbacks?.[mm]?.[xm]?.indexOf(Qm);
-        void 0 !== am && -1 !== am && fa(this.callbacks[mm][xm], am)
+      removeCallback(DD, ED, aD) {
+        const cD = this.callbacks?.[DD]?.[ED]?.indexOf(aD);
+        void 0 !== cD && -1 !== cD && rc(this.callbacks[DD][ED], cD)
       }
     }
-    class za {
+    class Uc {
       context;
       state;
       root;
       currentRefId = 0;
-      kN;
+      Mq;
       resyncVisited = null;
       resyncDamaged = !1;
-      constructor(mm, xm) {
-        this.setState(mm), this.context = xm || new px(mm.constructor)
+      constructor(DD, ED) {
+        this.setState(DD), this.context = ED || new xE(DD.constructor)
       }
-      setState(mm) {
-        this.state = mm, this.root = new qa, this.root.addRef(0, mm)
+      setState(DD) {
+        this.state = DD, this.root = new Yc, this.root.addRef(0, DD)
       }
-      decode(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
+      decode(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
             offset: 0
           },
-          Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.state;
-        const Xm = void 0 !== this.kN ? [] : null,
-          Om = this.root,
-          nm = mm.byteLength;
-        let gm = Qm.constructor[Km];
-        for (this.currentRefId = 0; xm.offset < nm;) {
-          if (mm[xm.offset] == am) {
-            xm.offset++, Qm[Jm]?.();
-            const am = tx.number(mm, xm),
-              Xm = Om.refs.get(am);
-            Xm ? (Qm = Xm, gm = Qm.constructor[Km], this.currentRefId = am) : (console.error(`"refId" not found: ${am}`, {
-              previousRef: Qm,
+          aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.state;
+        const mD = void 0 !== this.Mq ? [] : null,
+          kD = this.root,
+          TD = DD.byteLength;
+        let vD = aD.constructor[ID];
+        for (this.currentRefId = 0; ED.offset < TD;) {
+          if (DD[ED.offset] == cD) {
+            ED.offset++, aD[WD]?.();
+            const cD = bE.number(DD, ED),
+              mD = kD.refs.get(cD);
+            mD ? (aD = mD, vD = aD.constructor[ID], this.currentRefId = cD) : (console.error(`"refId" not found: ${cD}`, {
+              previousRef: aD,
               previousRefId: this.currentRefId
-            }), console.warn("Please report this issue to the developers."), this.skipCurrentStructure(mm, xm, nm));
+            }), console.warn("Please report this issue to the developers."), this.skipCurrentStructure(DD, ED, TD));
             continue
-          } - 1 !== gm(this, mm, xm, Qm, Xm) || (console.warn("@colyseus/schema: definition mismatch"), this.skipCurrentStructure(mm, xm, nm))
+          } - 1 !== vD(this, DD, ED, aD, mD) || (console.warn("@colyseus/schema: definition mismatch"), this.skipCurrentStructure(DD, ED, TD))
         }
-        return Qm[Jm]?.(), null !== this.resyncVisited && function(mm, xm) {
-          mm.resyncDamaged ? console.warn("@colyseus/schema: resync sweep skipped \u2014 parts of the payload could not be decoded. Stale entries may persist until the next resync.") : pQ(mm, mm.state, new Set, xm)
-        }(this, Xm), null !== Xm && this.kN?.(Xm), Om.garbageCollectDeletedRefs(), Xm
+        return aD[WD]?.(), null !== this.resyncVisited && function(DD, ED) {
+          DD.resyncDamaged ? console.warn("@colyseus/schema: resync sweep skipped \u2014 parts of the payload could not be decoded. Stale entries may persist until the next resync.") : xa(DD, DD.state, new Set, ED)
+        }(this, mD), null !== mD && this.Mq?.(mD), kD.garbageCollectDeletedRefs(), mD
       }
-      decodeResync(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
+      decodeResync(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
           offset: 0
         };
         this.resyncVisited = new Map, this.resyncDamaged = !1;
         try {
-          return this.decode(mm, xm)
+          return this.decode(DD, ED)
         } finally {
           this.resyncVisited = null
         }
       }
-      skipCurrentStructure(mm, xm, Qm) {
+      skipCurrentStructure(DD, ED, aD) {
         null !== this.resyncVisited && (this.resyncDamaged = !0);
-        const Xm = {
-          offset: xm.offset
+        const mD = {
+          offset: ED.offset
         };
-        for (; xm.offset < Qm && (mm[xm.offset] !== am || (Xm.offset = xm.offset + 1, !this.root.refs.has(tx.number(mm, Xm))));) xm.offset++
+        for (; ED.offset < aD && (DD[ED.offset] !== cD || (mD.offset = ED.offset + 1, !this.root.refs.has(bE.number(DD, mD))));) ED.offset++
       }
-      getInstanceType(mm, xm, Qm) {
-        let am;
-        if (213 === mm[xm.offset]) {
-          xm.offset++;
-          const Qm = tx.number(mm, xm);
-          am = this.context.get(Qm)
+      getInstanceType(DD, ED, aD) {
+        let cD;
+        if (213 === DD[ED.offset]) {
+          ED.offset++;
+          const aD = bE.number(DD, ED);
+          cD = this.context.get(aD)
         }
-        return am || Qm
+        return cD || aD
       }
-      createInstanceOfType(mm) {
-        return mm.initializeForDecoder()
+      createInstanceOfType(DD) {
+        return DD.initializeForDecoder()
       }
-      removeChildRefs(mm, xm) {
-        const Qm = "string" !== typeof mm[Dm],
-          am = mm[gm];
-        mm.forEach(((Om, nm) => {
-          xm?.push({
-            ref: mm,
-            refId: am,
-            op: Xm.DELETE,
-            field: nm,
+      removeChildRefs(DD, ED) {
+        const aD = "string" !== typeof DD[jD],
+          cD = DD[vD];
+        DD.forEach(((kD, TD) => {
+          ED?.push({
+            ref: DD,
+            refId: cD,
+            op: mD.DELETE,
+            field: TD,
             value: void 0,
-            previousValue: Om
-          }), Qm && this.root.removeRef(Om[gm])
+            previousValue: kD
+          }), aD && this.root.removeRef(kD[vD])
         }))
       }
     }
-    const La = Ta({
-        min: Fa.float64(),
-        max: Fa.float64(),
-        bits: Fa.uint8(),
-        mode: Fa.uint8()
+    const pc = Gc({
+        min: Sc.float64(),
+        max: Sc.float64(),
+        bits: Sc.uint8(),
+        mode: Sc.uint8()
       }, "QuantizedDescriptor"),
-      Ca = Ta({
-        name: Fa.string(),
-        type: Fa.string(),
-        referencedType: Fa.number(),
-        childPrimitive: Fa.string(),
-        quantized: Fa.ref(La).optional()
+      gc = Gc({
+        name: Sc.string(),
+        type: Sc.string(),
+        referencedType: Sc.number(),
+        childPrimitive: Sc.string(),
+        quantized: Sc.ref(pc).optional()
       }, "ReflectionField"),
-      Ra = Ta({
-        id: Fa.number(),
-        extendsId: Fa.number(),
-        fields: Fa.array(Ca)
+      Zc = Gc({
+        id: Sc.number(),
+        extendsId: Sc.number(),
+        fields: Sc.array(gc)
       }, "ReflectionType"),
-      Ha = Ta({
-        types: Fa.array(Ra),
-        rootType: Fa.number()
+      Oc = Gc({
+        types: Sc.array(Zc),
+        rootType: Sc.number()
       }, "Reflection");
 
-    function mX(mm) {
-      const xm = mm.root,
-        Qm = xm.callbacks,
-        am = new WeakMap;
-      let Om;
+    function dc(DD) {
+      const ED = DD.root,
+        aD = ED.callbacks,
+        cD = new WeakMap;
+      let kD;
 
-      function nm(mm, Qm) {
-        let cm = Qm.instance?.constructor[Symbol.metadata] || mm,
-          Km = Qm.instance && "function" === typeof Qm.instance.forEach || mm && !da.is(mm);
-        if (cm && !Km) {
-          const mm = function(mm, Xm, nm, Ym) {
-            return Ym && void 0 !== Qm.instance[Xm] && !am.has(Om) && nm(Qm.instance[Xm], void 0), xm.addCallback(mm[gm], Xm, nm)
+      function TD(DD, aD) {
+        let sD = aD.instance?.constructor[Symbol.metadata] || DD,
+          ID = aD.instance && "function" === typeof aD.instance.forEach || DD && !Kc.is(DD);
+        if (sD && !ID) {
+          const DD = function(DD, mD, TD, nD) {
+            return nD && void 0 !== aD.instance[mD] && !cD.has(kD) && TD(aD.instance[mD], void 0), ED.addCallback(DD[vD], mD, TD)
           };
           return new Proxy({
-            listen: function(xm, Xm) {
-              let nm = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
-              if (Qm.instance) return mm(Qm.instance, xm, Xm, nm);
+            listen: function(ED, mD) {
+              let TD = !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2];
+              if (aD.instance) return DD(aD.instance, ED, mD, TD);
               {
-                let gm = () => {};
-                return Qm.onInstanceAvailable(((Qm, Ym) => {
-                  gm = mm(Qm, xm, Xm, nm && Ym && !am.has(Om))
-                })), () => gm()
+                let vD = () => {};
+                return aD.onInstanceAvailable(((aD, nD) => {
+                  vD = DD(aD, ED, mD, TD && nD && !cD.has(kD))
+                })), () => vD()
               }
             },
-            onChange: function(mm) {
-              return xm.addCallback(Qm.instance[gm], Xm.REPLACE, mm)
+            onChange: function(DD) {
+              return ED.addCallback(aD.instance[vD], mD.REPLACE, DD)
             },
-            bindTo: function(mm, am) {
-              return am || (am = Object.keys(cm).map((mm => cm[mm].name))), xm.addCallback(Qm.instance[gm], Xm.REPLACE, (() => {
-                am.forEach((xm => mm[xm] = Qm.instance[xm]))
+            bindTo: function(DD, cD) {
+              return cD || (cD = Object.keys(sD).map((DD => sD[DD].name))), ED.addCallback(aD.instance[vD], mD.REPLACE, (() => {
+                cD.forEach((ED => DD[ED] = aD.instance[ED]))
               }))
             }
           }, {
-            get(mm, xm) {
-              const am = cm[cm[xm]];
-              if (am) {
-                const mm = Qm.instance?.[xm],
-                  Xm = am => {
-                    const Xm = Ym(Qm.instance).listen(xm, ((mm, xm) => {
-                      am(mm, !1), Xm?.()
+            get(DD, ED) {
+              const cD = sD[sD[ED]];
+              if (cD) {
+                const DD = aD.instance?.[ED],
+                  mD = cD => {
+                    const mD = nD(aD.instance).listen(ED, ((DD, ED) => {
+                      cD(DD, !1), mD?.()
                     }), !1);
-                    void 0 !== mm?.[gm] && am(mm, !0)
+                    void 0 !== DD?.[vD] && cD(DD, !0)
                   };
-                return nm(am.type, {
-                  instance: void 0 !== mm?.[gm] && mm,
-                  parentInstance: Qm.instance,
-                  onInstanceAvailable: Xm
+                return TD(cD.type, {
+                  instance: void 0 !== DD?.[vD] && DD,
+                  parentInstance: aD.instance,
+                  onInstanceAvailable: mD
                 })
               }
-              return mm[xm]
+              return DD[ED]
             },
-            has: (mm, xm) => void 0 !== cm[xm],
-            set(mm, xm, Qm) {
+            has: (DD, ED) => void 0 !== sD[ED],
+            set(DD, ED, aD) {
               throw new Error("not allowed")
             },
-            deleteProperty(mm, xm) {
+            deleteProperty(DD, ED) {
               throw new Error("not allowed")
             }
           })
         } {
-          const mm = function(mm, Qm, nm) {
-              return nm && mm.forEach(((mm, xm) => Qm(mm, xm))), xm.addCallback(mm[gm], Xm.ADD, ((mm, xm) => {
-                am.set(Qm, !0), Om = Qm, Qm(mm, xm), am.delete(Qm), Om = void 0
+          const DD = function(DD, aD, TD) {
+              return TD && DD.forEach(((DD, ED) => aD(DD, ED))), ED.addCallback(DD[vD], mD.ADD, ((DD, ED) => {
+                cD.set(aD, !0), kD = aD, aD(DD, ED), cD.delete(aD), kD = void 0
               }))
             },
-            nm = function(mm, Qm) {
-              return xm.addCallback(mm[gm], Xm.DELETE, Qm)
+            TD = function(DD, aD) {
+              return ED.addCallback(DD[vD], mD.DELETE, aD)
             },
-            Ym = function(mm, Qm) {
-              return xm.addCallback(mm[gm], Xm.REPLACE, Qm)
+            nD = function(DD, aD) {
+              return ED.addCallback(DD[vD], mD.REPLACE, aD)
             };
           return new Proxy({
-            hG: function(xm) {
-              let Xm = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-              if (Qm.instance) return mm(Qm.instance, xm, Xm && !am.has(Om));
-              if (Qm.onInstanceAvailable) {
-                let nm = () => {};
-                return Qm.onInstanceAvailable(((Qm, gm) => {
-                  nm = mm(Qm, xm, Xm && gm && !am.has(Om))
-                })), () => nm()
+            iK: function(ED) {
+              let mD = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+              if (aD.instance) return DD(aD.instance, ED, mD && !cD.has(kD));
+              if (aD.onInstanceAvailable) {
+                let TD = () => {};
+                return aD.onInstanceAvailable(((aD, vD) => {
+                  TD = DD(aD, ED, mD && vD && !cD.has(kD))
+                })), () => TD()
               }
             },
-            rU: function(mm) {
-              if (Qm.instance) return nm(Qm.instance, mm);
-              if (Qm.onInstanceAvailable) {
-                let xm = () => {};
-                return Qm.onInstanceAvailable((Qm => {
-                  xm = nm(Qm, mm)
-                })), () => xm()
+            RH: function(DD) {
+              if (aD.instance) return TD(aD.instance, DD);
+              if (aD.onInstanceAvailable) {
+                let ED = () => {};
+                return aD.onInstanceAvailable((aD => {
+                  ED = TD(aD, DD)
+                })), () => ED()
               }
             },
-            onChange: function(mm) {
-              if (Qm.instance) return Ym(Qm.instance, mm);
-              if (Qm.onInstanceAvailable) {
-                let xm = () => {};
-                return Qm.onInstanceAvailable((Qm => {
-                  xm = Ym(Qm, mm)
-                })), () => xm()
+            onChange: function(DD) {
+              if (aD.instance) return nD(aD.instance, DD);
+              if (aD.onInstanceAvailable) {
+                let ED = () => {};
+                return aD.onInstanceAvailable((aD => {
+                  ED = nD(aD, DD)
+                })), () => ED()
               }
             }
           }, {
-            get(mm, xm) {
-              if (!mm[xm]) throw new Error(`Can't access '${xm}' through callback proxy. access the instance directly.`);
-              return mm[xm]
+            get(DD, ED) {
+              if (!DD[ED]) throw new Error(`Can't access '${ED}' through callback proxy. access the instance directly.`);
+              return DD[ED]
             },
-            has: (mm, xm) => void 0 !== mm[xm],
-            set(mm, xm, Qm) {
+            has: (DD, ED) => void 0 !== DD[ED],
+            set(DD, ED, aD) {
               throw new Error("not allowed")
             },
-            deleteProperty(mm, xm) {
+            deleteProperty(DD, ED) {
               throw new Error("not allowed")
             }
           })
         }
       }
 
-      function Ym(mm) {
-        return nm(void 0, {
-          instance: mm
+      function nD(DD) {
+        return TD(void 0, {
+          instance: DD
         })
       }
-      return mm.kN = function(mm) {
-        const xm = new Set;
-        for (let am = 0, Om = mm.length; am < Om; am++) {
-          const Om = mm[am],
-            nm = Om.refId,
-            Ym = Om.ref,
-            cm = Qm[nm];
-          if (cm) {
-            if ((Om.op & Xm.DELETE) === Xm.DELETE && da.isSchema(Om.previousValue)) {
-              const mm = Qm[Om.previousValue[gm]]?.[Xm.DELETE];
-              for (let xm = mm?.length - 1; xm >= 0; xm--) mm[xm]()
+      return DD.Mq = function(DD) {
+        const ED = new Set;
+        for (let cD = 0, kD = DD.length; cD < kD; cD++) {
+          const kD = DD[cD],
+            TD = kD.refId,
+            nD = kD.ref,
+            sD = aD[TD];
+          if (sD) {
+            if ((kD.op & mD.DELETE) === mD.DELETE && Kc.isSchema(kD.previousValue)) {
+              const DD = aD[kD.previousValue[vD]]?.[mD.DELETE];
+              for (let ED = DD?.length - 1; ED >= 0; ED--) DD[ED]()
             }
-            if (da.isSchema(Ym)) {
-              if (!xm.has(nm)) {
-                const mm = cm?.[Xm.REPLACE];
-                for (let xm = mm?.length - 1; xm >= 0; xm--) mm[xm]()
+            if (Kc.isSchema(nD)) {
+              if (!ED.has(TD)) {
+                const DD = sD?.[mD.REPLACE];
+                for (let ED = DD?.length - 1; ED >= 0; ED--) DD[ED]()
               }
-              if (cm.hasOwnProperty(Om.field)) {
-                const mm = cm[Om.field];
-                for (let xm = mm?.length - 1; xm >= 0; xm--) mm[xm](Om.value, Om.previousValue)
+              if (sD.hasOwnProperty(kD.field)) {
+                const DD = sD[kD.field];
+                for (let ED = DD?.length - 1; ED >= 0; ED--) DD[ED](kD.value, kD.previousValue)
               }
             } else {
-              if ((Om.op & Xm.DELETE) === Xm.DELETE) {
-                if (void 0 !== Om.previousValue) {
-                  const mm = cm[Xm.DELETE];
-                  for (let xm = mm?.length - 1; xm >= 0; xm--) mm[xm](Om.previousValue, Om.dynamicIndex ?? Om.field)
+              if ((kD.op & mD.DELETE) === mD.DELETE) {
+                if (void 0 !== kD.previousValue) {
+                  const DD = sD[mD.DELETE];
+                  for (let ED = DD?.length - 1; ED >= 0; ED--) DD[ED](kD.previousValue, kD.dynamicIndex ?? kD.field)
                 }
-                if ((Om.op & Xm.ADD) === Xm.ADD) {
-                  const mm = cm[Xm.ADD];
-                  for (let xm = mm?.length - 1; xm >= 0; xm--) mm[xm](Om.value, Om.dynamicIndex ?? Om.field)
+                if ((kD.op & mD.ADD) === mD.ADD) {
+                  const DD = sD[mD.ADD];
+                  for (let ED = DD?.length - 1; ED >= 0; ED--) DD[ED](kD.value, kD.dynamicIndex ?? kD.field)
                 }
-              } else if ((Om.op & Xm.ADD) === Xm.ADD && Om.previousValue !== Om.value) {
-                const mm = cm[Xm.ADD];
-                for (let xm = mm?.length - 1; xm >= 0; xm--) mm[xm](Om.value, Om.dynamicIndex ?? Om.field)
+              } else if ((kD.op & mD.ADD) === mD.ADD && kD.previousValue !== kD.value) {
+                const DD = sD[mD.ADD];
+                for (let ED = DD?.length - 1; ED >= 0; ED--) DD[ED](kD.value, kD.dynamicIndex ?? kD.field)
               }
-              if (Om.value !== Om.previousValue && (void 0 !== Om.value || void 0 !== Om.previousValue)) {
-                const mm = cm[Xm.REPLACE];
-                for (let xm = mm?.length - 1; xm >= 0; xm--) mm[xm](Om.value, Om.dynamicIndex ?? Om.field)
+              if (kD.value !== kD.previousValue && (void 0 !== kD.value || void 0 !== kD.previousValue)) {
+                const DD = sD[mD.REPLACE];
+                for (let ED = DD?.length - 1; ED >= 0; ED--) DD[ED](kD.value, kD.dynamicIndex ?? kD.field)
               }
             }
-            xm.add(nm)
+            ED.add(TD)
           }
         }
-      }, Ym
+      }, nD
     }
 
-    function xX(mm, xm) {
-      mm.kN = xm
+    function Dm(DD, ED) {
+      DD.Mq = ED
     }
-    Ha.encode = function(mm) {
-      let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
+    Oc.encode = function(DD) {
+      let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {
         offset: 0
       };
-      const Qm = mm.context,
-        am = new Ha,
-        Xm = new ia(am),
-        Om = Qm.schemas.get(mm.state.constructor);
-      Om > 0 && (am.rootType = Om);
-      const nm = new Set,
-        gm = {},
-        Ym = mm => {
-          if (void 0 === mm.extendsId || nm.has(mm.extendsId)) {
-            nm.add(mm.id), am.types.push(mm);
-            const xm = gm[mm.id];
-            void 0 !== xm && (delete gm[mm.id], xm.forEach((mm => Ym(mm))))
-          } else void 0 === gm[mm.extendsId] && (gm[mm.extendsId] = []), gm[mm.extendsId].push(mm)
+      const aD = DD.context,
+        cD = new Oc,
+        mD = new fc(cD),
+        kD = aD.schemas.get(DD.state.constructor);
+      kD > 0 && (cD.rootType = kD);
+      const TD = new Set,
+        vD = {},
+        nD = DD => {
+          if (void 0 === DD.extendsId || TD.has(DD.extendsId)) {
+            TD.add(DD.id), cD.types.push(DD);
+            const ED = vD[DD.id];
+            void 0 !== ED && (delete vD[DD.id], ED.forEach((DD => nD(DD))))
+          } else void 0 === vD[DD.extendsId] && (vD[DD.extendsId] = []), vD[DD.extendsId].push(DD)
         };
-      Qm.schemas.forEach(((mm, xm) => {
-        const am = new Ra;
-        am.id = Number(mm);
-        const Xm = Object.getPrototypeOf(xm);
-        Xm !== da && (am.extendsId = Qm.schemas.get(Xm));
-        const Om = xm[Symbol.metadata];
-        if (Om !== Xm[Symbol.metadata]) {
-          const mm = Om[Tm] ?? -1;
-          for (let xm = 0; xm <= mm; xm++) {
-            const mm = Om[xm];
-            if (void 0 === mm) continue;
-            const Xm = mm.name;
-            if (!Object.prototype.hasOwnProperty.call(Om, Xm)) continue;
-            const nm = new Ca;
-            let gm;
-            if (nm.name = Xm, "string" === typeof mm.type) gm = mm.type;
-            else if (wx(mm.type)) {
-              const xm = mm.type.quantized;
-              gm = "quantized";
-              const Qm = new La;
-              Qm.min = xm.min, Qm.max = xm.max, Qm.bits = xm.bits, Qm.mode = xm.wrap ? 1 : 0, nm.quantized = Qm
+      aD.schemas.forEach(((DD, ED) => {
+        const cD = new Zc;
+        cD.id = Number(DD);
+        const mD = Object.getPrototypeOf(ED);
+        mD !== Kc && (cD.extendsId = aD.schemas.get(mD));
+        const kD = ED[Symbol.metadata];
+        if (kD !== mD[Symbol.metadata]) {
+          const DD = kD[GD] ?? -1;
+          for (let ED = 0; ED <= DD; ED++) {
+            const DD = kD[ED];
+            if (void 0 === DD) continue;
+            const mD = DD.name;
+            if (!Object.prototype.hasOwnProperty.call(kD, mD)) continue;
+            const TD = new gc;
+            let vD;
+            if (TD.name = mD, "string" === typeof DD.type) vD = DD.type;
+            else if (RE(DD.type)) {
+              const ED = DD.type.quantized;
+              vD = "quantized";
+              const aD = new pc;
+              aD.min = ED.min, aD.max = ED.max, aD.bits = ED.bits, aD.mode = ED.wrap ? 1 : 0, TD.quantized = aD
             } else {
-              let xm;
-              da.is(mm.type) ? (gm = "ref", xm = mm.type) : (gm = Object.keys(mm.type)[0], "string" === typeof mm.type[gm] ? nm.childPrimitive = mm.type[gm] : xm = mm.type[gm]), nm.referencedType = xm ? Qm.getTypeId(xm) : -1
+              let ED;
+              Kc.is(DD.type) ? (vD = "ref", ED = DD.type) : (vD = Object.keys(DD.type)[0], "string" === typeof DD.type[vD] ? TD.childPrimitive = DD.type[vD] : ED = DD.type[vD]), TD.referencedType = ED ? aD.getTypeId(ED) : -1
             }
-            nm.type = gm, am.fields.push(nm)
+            TD.type = vD, cD.fields.push(TD)
           }
         }
-        Ym(am)
+        nD(cD)
       }));
-      for (const cm in gm) gm[cm].forEach((mm => am.types.push(mm)));
-      return Xm.encodeAll(xm).slice(0, xm.offset)
-    }, Ha.decode = function(mm, xm) {
-      const Qm = new Ha;
-      new za(Qm).decode(mm, xm);
-      const am = new px;
-      Qm.types.forEach((mm => {
-        const xm = am.get(mm.extendsId) ?? da,
-          Qm = class extends xm {};
-        px.register(Qm), am.add(Qm, mm.id)
+      for (const sD in vD) vD[sD].forEach((DD => cD.types.push(DD)));
+      return mD.encodeAll(ED).slice(0, ED.offset)
+    }, Oc.decode = function(DD, ED) {
+      const aD = new Oc;
+      new Uc(aD).decode(DD, ED);
+      const cD = new xE;
+      aD.types.forEach((DD => {
+        const ED = cD.get(DD.extendsId) ?? Kc,
+          aD = class extends ED {};
+        xE.register(aD), cD.add(aD, DD.id)
       }), {});
-      Qm.types.forEach((mm => {
-        const xm = am.get(mm.id),
-          Xm = zx.initialize(xm),
-          Om = [];
-        let nm = mm;
+      aD.types.forEach((DD => {
+        const ED = cD.get(DD.id),
+          mD = UE.initialize(ED),
+          kD = [];
+        let TD = DD;
         do {
-          Om.push(nm), nm = Qm.types.find((mm => mm.id === nm.extendsId))
-        } while (nm);
-        let gm = 0;
-        Om.reverse().forEach((mm => {
-          ((mm, xm, Qm) => {
-            xm.fields.forEach(((xm, Xm) => {
-              const Om = Qm + Xm;
-              if (void 0 !== xm.quantized) {
-                const Qm = xm.quantized;
-                zx.addField(mm, Om, xm.name, {
-                  quantized: Nx({
-                    min: Qm.min,
-                    max: Qm.max,
-                    bits: Qm.bits,
-                    mode: 1 === Qm.mode ? "wrap" : "clamp"
+          kD.push(TD), TD = aD.types.find((DD => DD.id === TD.extendsId))
+        } while (TD);
+        let vD = 0;
+        kD.reverse().forEach((DD => {
+          ((DD, ED, aD) => {
+            ED.fields.forEach(((ED, mD) => {
+              const kD = aD + mD;
+              if (void 0 !== ED.quantized) {
+                const aD = ED.quantized;
+                UE.addField(DD, kD, ED.name, {
+                  quantized: JE({
+                    min: aD.min,
+                    max: aD.max,
+                    bits: aD.bits,
+                    mode: 1 === aD.mode ? "wrap" : "clamp"
                   })
                 })
-              } else if (void 0 !== xm.referencedType) {
-                const Qm = xm.type,
-                  Xm = am.get(xm.referencedType) ?? xm.childPrimitive;
-                "ref" === Qm ? zx.addField(mm, Om, xm.name, Xm) : zx.addField(mm, Om, xm.name, {
-                  [Qm]: Xm
+              } else if (void 0 !== ED.referencedType) {
+                const aD = ED.type,
+                  mD = cD.get(ED.referencedType) ?? ED.childPrimitive;
+                "ref" === aD ? UE.addField(DD, kD, ED.name, mD) : UE.addField(DD, kD, ED.name, {
+                  [aD]: mD
                 })
-              } else zx.addField(mm, Om, xm.name, xm.type)
+              } else UE.addField(DD, kD, ED.name, ED.type)
             }))
-          })(Xm, mm, gm), gm += mm.fields.length
+          })(mD, DD, vD), vD += DD.fields.length
         }))
       }));
-      const Xm = new(am.get(Qm.rootType || 0));
-      return new za(Xm, am)
-    }, Ha.makeEncodable = function(mm) {
-      const xm = mm[Symbol.metadata];
-      if (!xm) return mm;
-      const Qm = xm[Tm];
-      if (void 0 === Qm) return mm;
-      for (let am = 0; am <= Qm; am++) {
-        const Qm = xm[am];
-        Qm && zx.defineField(mm, xm, am, Qm.name, Qm.type)
+      const mD = new(cD.get(aD.rootType || 0));
+      return new Uc(mD, cD)
+    }, Oc.makeEncodable = function(DD) {
+      const ED = DD[Symbol.metadata];
+      if (!ED) return DD;
+      const aD = ED[GD];
+      if (void 0 === aD) return DD;
+      for (let cD = 0; cD <= aD; cD++) {
+        const aD = ED[cD];
+        aD && UE.defineField(DD, ED, cD, aD.name, aD.type)
       }
-      return Object.prototype.hasOwnProperty.call(mm, om) && delete mm[om], mm
+      return Object.prototype.hasOwnProperty.call(DD, PD) && delete DD[PD], DD
     };
-    class QX {
-      Qy;
+    class Em {
+      Ty;
       uniqueRefIds = new Set;
       isTriggering = !1;
-      constructor(mm) {
-        this.Qy = mm, this.Qy.kN = this.kN.bind(this)
+      constructor(DD) {
+        this.Ty = DD, this.Ty.Mq = this.Mq.bind(this)
       }
       get callbacks() {
-        return this.Qy.root.callbacks
+        return this.Ty.root.callbacks
       }
       get state() {
-        return this.Qy.state
+        return this.Ty.state
       }
-      addCallback(mm, xm, Qm) {
-        return this.Qy.root.addCallback(mm, xm, Qm)
+      addCallback(DD, ED, aD) {
+        return this.Ty.root.addCallback(DD, ED, aD)
       }
-      addCallbackOrWaitCollectionAvailable(mm, xm, Qm, am) {
-        let Om = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
-          nm = () => {};
-        const Ym = () => nm(),
-          cm = mm[xm];
-        if (cm && void 0 !== cm[gm]) return Om = Om && !1 === this.isTriggering, Qm === Xm.ADD && Om && cm.forEach(((mm, xm) => {
-          am(mm, xm)
-        })), this.addCallback(cm[gm], Qm, am);
+      addCallbackOrWaitCollectionAvailable(DD, ED, aD, cD) {
+        let kD = !(arguments.length > 4 && void 0 !== arguments[4]) || arguments[4],
+          TD = () => {};
+        const nD = () => TD(),
+          sD = DD[ED];
+        if (sD && void 0 !== sD[vD]) return kD = kD && !1 === this.isTriggering, aD === mD.ADD && kD && sD.forEach(((DD, ED) => {
+          cD(DD, ED)
+        })), this.addCallback(sD[vD], aD, cD);
         {
-          let Xm;
-          return Xm = this.addCallback(mm[gm], xm, ((mm, xm) => {
-            null !== mm && void 0 !== mm && (Xm(), nm = this.addCallback(mm[gm], Qm, am))
-          })), nm = Xm, Ym
+          let mD;
+          return mD = this.addCallback(DD[vD], ED, ((DD, ED) => {
+            null !== DD && void 0 !== DD && (mD(), TD = this.addCallback(DD[vD], aD, cD))
+          })), TD = mD, nD
         }
       }
       listen() {
         return "string" === typeof(arguments.length <= 0 ? void 0 : arguments[0]) ? this.listenInstance(this.state, arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], arguments.length <= 2 ? void 0 : arguments[2]) : this.listenInstance(arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], arguments.length <= 2 ? void 0 : arguments[2], arguments.length <= 3 ? void 0 : arguments[3])
       }
-      listenInstance(mm, xm, Qm) {
-        let am = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
-        am = am && !1 === this.isTriggering;
-        const Xm = mm[xm];
-        return am && null !== Xm && void 0 !== Xm && Qm(Xm, void 0), this.addCallback(mm[gm], xm, Qm)
+      listenInstance(DD, ED, aD) {
+        let cD = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+        cD = cD && !1 === this.isTriggering;
+        const mD = DD[ED];
+        return cD && null !== mD && void 0 !== mD && aD(mD, void 0), this.addCallback(DD[vD], ED, aD)
       }
       onChange() {
         if (2 === arguments.length && "string" !== typeof(arguments.length <= 0 ? void 0 : arguments[0])) {
-          const mm = arguments.length <= 0 ? void 0 : arguments[0],
-            xm = arguments.length <= 1 ? void 0 : arguments[1];
-          return this.addCallback(mm[gm], Xm.REPLACE, xm)
+          const DD = arguments.length <= 0 ? void 0 : arguments[0],
+            ED = arguments.length <= 1 ? void 0 : arguments[1];
+          return this.addCallback(DD[vD], mD.REPLACE, ED)
         }
-        return "string" === typeof(arguments.length <= 0 ? void 0 : arguments[0]) ? this.addCallbackOrWaitCollectionAvailable(this.state, arguments.length <= 0 ? void 0 : arguments[0], Xm.REPLACE, arguments.length <= 1 ? void 0 : arguments[1]) : this.addCallbackOrWaitCollectionAvailable(arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], Xm.REPLACE, arguments.length <= 2 ? void 0 : arguments[2])
+        return "string" === typeof(arguments.length <= 0 ? void 0 : arguments[0]) ? this.addCallbackOrWaitCollectionAvailable(this.state, arguments.length <= 0 ? void 0 : arguments[0], mD.REPLACE, arguments.length <= 1 ? void 0 : arguments[1]) : this.addCallbackOrWaitCollectionAvailable(arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], mD.REPLACE, arguments.length <= 2 ? void 0 : arguments[2])
       }
-      hG() {
-        return "string" === typeof(arguments.length <= 0 ? void 0 : arguments[0]) ? this.addCallbackOrWaitCollectionAvailable(this.state, arguments.length <= 0 ? void 0 : arguments[0], Xm.ADD, arguments.length <= 1 ? void 0 : arguments[1], !1 !== (arguments.length <= 2 ? void 0 : arguments[2])) : this.addCallbackOrWaitCollectionAvailable(arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], Xm.ADD, arguments.length <= 2 ? void 0 : arguments[2], !1 !== (arguments.length <= 3 ? void 0 : arguments[3]))
+      iK() {
+        return "string" === typeof(arguments.length <= 0 ? void 0 : arguments[0]) ? this.addCallbackOrWaitCollectionAvailable(this.state, arguments.length <= 0 ? void 0 : arguments[0], mD.ADD, arguments.length <= 1 ? void 0 : arguments[1], !1 !== (arguments.length <= 2 ? void 0 : arguments[2])) : this.addCallbackOrWaitCollectionAvailable(arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], mD.ADD, arguments.length <= 2 ? void 0 : arguments[2], !1 !== (arguments.length <= 3 ? void 0 : arguments[3]))
       }
-      rU() {
-        return "string" === typeof(arguments.length <= 0 ? void 0 : arguments[0]) ? this.addCallbackOrWaitCollectionAvailable(this.state, arguments.length <= 0 ? void 0 : arguments[0], Xm.DELETE, arguments.length <= 1 ? void 0 : arguments[1]) : this.addCallbackOrWaitCollectionAvailable(arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], Xm.DELETE, arguments.length <= 2 ? void 0 : arguments[2])
+      RH() {
+        return "string" === typeof(arguments.length <= 0 ? void 0 : arguments[0]) ? this.addCallbackOrWaitCollectionAvailable(this.state, arguments.length <= 0 ? void 0 : arguments[0], mD.DELETE, arguments.length <= 1 ? void 0 : arguments[1]) : this.addCallbackOrWaitCollectionAvailable(arguments.length <= 0 ? void 0 : arguments[0], arguments.length <= 1 ? void 0 : arguments[1], mD.DELETE, arguments.length <= 2 ? void 0 : arguments[2])
       }
-      bindTo(mm, xm, Qm) {
-        let am = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
-        const Om = mm.constructor[Symbol.metadata];
-        Qm || (Qm = Object.keys(Om).filter((mm => !isNaN(Number(mm)))).map((mm => Om[mm].name)));
-        const nm = () => {
-          for (const am of Qm) {
-            const Qm = mm[am];
-            void 0 !== Qm && (xm[am] = Qm)
+      bindTo(DD, ED, aD) {
+        let cD = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+        const kD = DD.constructor[Symbol.metadata];
+        aD || (aD = Object.keys(kD).filter((DD => !isNaN(Number(DD)))).map((DD => kD[DD].name)));
+        const TD = () => {
+          for (const cD of aD) {
+            const aD = DD[cD];
+            void 0 !== aD && (ED[cD] = aD)
           }
         };
-        return am && nm(), this.addCallback(mm[gm], Xm.REPLACE, nm)
+        return cD && TD(), this.addCallback(DD[vD], mD.REPLACE, TD)
       }
-      kN(mm) {
+      Mq(DD) {
         this.uniqueRefIds.clear(), this.isTriggering = !0;
-        for (let xm = 0, Qm = mm.length; xm < Qm; xm++) {
-          const Qm = mm[xm],
-            am = Qm.refId,
-            Om = Qm.ref,
-            nm = this.callbacks[am];
-          if (nm) {
-            if ((Qm.op & Xm.DELETE) === Xm.DELETE && da.isSchema(Qm.previousValue)) {
-              const mm = Qm.previousValue[gm],
-                xm = this.callbacks[mm]?.[Xm.DELETE];
-              if (xm)
-                for (let Qm = xm.length - 1; Qm >= 0; Qm--) try {
-                  xm[Qm]()
-                } catch (nX) {
-                  console.error(nX)
+        for (let ED = 0, aD = DD.length; ED < aD; ED++) {
+          const aD = DD[ED],
+            cD = aD.refId,
+            kD = aD.ref,
+            TD = this.callbacks[cD];
+          if (TD) {
+            if ((aD.op & mD.DELETE) === mD.DELETE && Kc.isSchema(aD.previousValue)) {
+              const DD = aD.previousValue[vD],
+                ED = this.callbacks[DD]?.[mD.DELETE];
+              if (ED)
+                for (let aD = ED.length - 1; aD >= 0; aD--) try {
+                  ED[aD]()
+                } catch (km) {
+                  console.error(km)
                 }
             }
-            if (da.isSchema(Om)) {
-              if (!this.uniqueRefIds.has(am)) {
-                const mm = nm[Xm.REPLACE];
-                if (mm)
-                  for (let xm = mm.length - 1; xm >= 0; xm--) try {
-                    mm[xm]()
-                  } catch (nX) {
-                    console.error(nX)
+            if (Kc.isSchema(kD)) {
+              if (!this.uniqueRefIds.has(cD)) {
+                const DD = TD[mD.REPLACE];
+                if (DD)
+                  for (let ED = DD.length - 1; ED >= 0; ED--) try {
+                    DD[ED]()
+                  } catch (km) {
+                    console.error(km)
                   }
               }
-              const mm = nm[Qm.field];
-              if (mm)
-                for (let xm = mm.length - 1; xm >= 0; xm--) try {
-                  mm[xm](Qm.value, Qm.previousValue)
-                } catch (nX) {
-                  console.error(nX)
+              const DD = TD[aD.field];
+              if (DD)
+                for (let ED = DD.length - 1; ED >= 0; ED--) try {
+                  DD[ED](aD.value, aD.previousValue)
+                } catch (km) {
+                  console.error(km)
                 }
             } else {
-              const mm = Qm.dynamicIndex ?? Qm.field;
-              if ((Qm.op & Xm.DELETE) === Xm.DELETE) {
-                if (void 0 !== Qm.previousValue) {
-                  const xm = nm[Xm.DELETE];
-                  if (xm)
-                    for (let am = xm.length - 1; am >= 0; am--) try {
-                      xm[am](Qm.previousValue, mm)
-                    } catch (nX) {
-                      console.error(nX)
+              const DD = aD.dynamicIndex ?? aD.field;
+              if ((aD.op & mD.DELETE) === mD.DELETE) {
+                if (void 0 !== aD.previousValue) {
+                  const ED = TD[mD.DELETE];
+                  if (ED)
+                    for (let cD = ED.length - 1; cD >= 0; cD--) try {
+                      ED[cD](aD.previousValue, DD)
+                    } catch (km) {
+                      console.error(km)
                     }
                 }
-                if ((Qm.op & Xm.ADD) === Xm.ADD) {
-                  const xm = nm[Xm.ADD];
-                  if (xm)
-                    for (let am = xm.length - 1; am >= 0; am--) try {
-                      xm[am](Qm.value, mm)
-                    } catch (nX) {
-                      console.error(nX)
+                if ((aD.op & mD.ADD) === mD.ADD) {
+                  const ED = TD[mD.ADD];
+                  if (ED)
+                    for (let cD = ED.length - 1; cD >= 0; cD--) try {
+                      ED[cD](aD.value, DD)
+                    } catch (km) {
+                      console.error(km)
                     }
                 }
-              } else if ((Qm.op & Xm.ADD) === Xm.ADD && Qm.previousValue !== Qm.value) {
-                const xm = nm[Xm.ADD];
-                if (xm)
-                  for (let am = xm.length - 1; am >= 0; am--) try {
-                    xm[am](Qm.value, mm)
-                  } catch (nX) {
-                    console.error(nX)
+              } else if ((aD.op & mD.ADD) === mD.ADD && aD.previousValue !== aD.value) {
+                const ED = TD[mD.ADD];
+                if (ED)
+                  for (let cD = ED.length - 1; cD >= 0; cD--) try {
+                    ED[cD](aD.value, DD)
+                  } catch (km) {
+                    console.error(km)
                   }
               }
-              if (Qm.value !== Qm.previousValue) {
-                const xm = nm[Xm.REPLACE];
-                if (xm)
-                  for (let am = xm.length - 1; am >= 0; am--) try {
-                    xm[am](mm, Qm.value)
-                  } catch (nX) {
-                    console.error(nX)
+              if (aD.value !== aD.previousValue) {
+                const ED = TD[mD.REPLACE];
+                if (ED)
+                  for (let cD = ED.length - 1; cD >= 0; cD--) try {
+                    ED[cD](DD, aD.value)
+                  } catch (km) {
+                    console.error(km)
                   }
               }
             }
-            this.uniqueRefIds.add(am)
+            this.uniqueRefIds.add(cD)
           }
         }
         this.isTriggering = !1
       }
     }
-    const aX = {
-      get(mm) {
-        if (mm instanceof za) return new QX(mm);
-        if ("Qy" in mm.jV) return new QX(mm.jV.Qy);
+    const am = {
+      get(DD) {
+        if (DD instanceof Uc) return new Em(DD);
+        if ("Ty" in DD.jV) return new Em(DD.jV.Ty);
         throw new Error("Invalid room or decoder")
       },
-      getLegacy(mm) {
-        if (mm instanceof za) return mX(mm);
-        if ("Qy" in mm.jV) return mX(mm.jV.Qy);
+      getLegacy(DD) {
+        if (DD instanceof Uc) return dc(DD);
+        if ("Ty" in DD.jV) return dc(DD.jV.Ty);
         throw new Error("Invalid room or decoder")
       },
-      getRawChanges: (mm, xm) => xX(mm, xm)
+      getRawChanges: (DD, ED) => Dm(DD, ED)
     };
-    class XX {
+    class cm {
       _free = [];
       _factory;
       _maxSize;
-      constructor(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        this._factory = mm, this._maxSize = xm.maxSize ?? 1 / 0;
-        const Qm = xm.preallocate ?? 0;
-        for (let am = 0; am < Qm; am++) this._free.push(mm())
+      constructor(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        this._factory = DD, this._maxSize = ED.maxSize ?? 1 / 0;
+        const aD = ED.preallocate ?? 0;
+        for (let cD = 0; cD < aD; cD++) this._free.push(DD())
       }
       acquire() {
         return this._free.length > 0 ? this._free.pop() : this._factory()
       }
-      release(mm) {
-        da.reset(mm), this._free.length < this._maxSize && this._free.push(mm)
+      release(DD) {
+        Kc.reset(DD), this._free.length < this._maxSize && this._free.push(DD)
       }
       get size() {
         return this._free.length
       }
     }
 
-    function OX(mm) {
-      return new XX((() => new mm), arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {})
+    function mm(DD) {
+      return new cm((() => new DD), arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {})
     }
-    Zx("map", {
-      constructor: Oa
-    }), Zx("array", {
-      constructor: aa
-    }), Zx("set", {
-      constructor: ga
-    }), Zx("collection", {
-      constructor: na
+    ME("map", {
+      constructor: mc
+    }), ME("array", {
+      constructor: ac
+    }), ME("set", {
+      constructor: Tc
+    }), ME("collection", {
+      constructor: kc
     })
   },
-  13979: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      __addDisposableResource: () => wm,
-      __assign: () => Om,
-      __asyncDelegator: () => Sm,
-      __asyncGenerator: () => om,
-      __asyncValues: () => Tm,
-      __await: () => km,
-      __awaiter: () => bm,
-      __classPrivateFieldGet: () => hm,
-      __classPrivateFieldIn: () => Nm,
-      __classPrivateFieldSet: () => Um,
-      __createBinding: () => Dm,
-      __decorate: () => gm,
-      __disposeResources: () => Em,
-      __esDecorate: () => cm,
-      __exportStar: () => um,
-      __extends: () => Xm,
-      __generator: () => Vm,
-      __importDefault: () => fm,
-      __importStar: () => Gm,
-      __makeTemplateObject: () => rm,
-      __metadata: () => Fm,
-      __param: () => Ym,
-      __propKey: () => ym,
-      __read: () => tm,
-      __rest: () => nm,
-      __rewriteRelativeImportExtension: () => Bm,
-      __runInitializers: () => Km,
-      __setFunctionName: () => em,
-      __spread: () => Jm,
-      __spreadArray: () => Zm,
-      __spreadArrays: () => Am,
-      __values: () => Pm,
-      default: () => pm
+  14120: (DD, ED, aD) => {
+    aD.r(ED), aD.d(ED, {
+      __addDisposableResource: () => RD,
+      __assign: () => kD,
+      __asyncDelegator: () => ND,
+      __asyncGenerator: () => PD,
+      __asyncValues: () => GD,
+      __await: () => AD,
+      __awaiter: () => CD,
+      __classPrivateFieldGet: () => qD,
+      __classPrivateFieldIn: () => JD,
+      __classPrivateFieldSet: () => BD,
+      __createBinding: () => jD,
+      __decorate: () => vD,
+      __disposeResources: () => oD,
+      __esDecorate: () => sD,
+      __exportStar: () => VD,
+      __extends: () => mD,
+      __generator: () => FD,
+      __importDefault: () => rD,
+      __importStar: () => QD,
+      __makeTemplateObject: () => tD,
+      __metadata: () => SD,
+      __param: () => nD,
+      __propKey: () => uD,
+      __read: () => bD,
+      __rest: () => TD,
+      __rewriteRelativeImportExtension: () => LD,
+      __runInitializers: () => ID,
+      __setFunctionName: () => yD,
+      __spread: () => WD,
+      __spreadArray: () => MD,
+      __spreadArrays: () => wD,
+      __values: () => eD,
+      default: () => xD
     });
-    var am = function(mm, xm) {
-      return am = Object.setPrototypeOf || {
+    var cD = function(DD, ED) {
+      return cD = Object.setPrototypeOf || {
         __proto__: []
       }
-      instanceof Array && function(mm, xm) {
-        mm.__proto__ = xm
-      } || function(mm, xm) {
-        for (var Qm in xm) Object.prototype.hasOwnProperty.call(xm, Qm) && (mm[Qm] = xm[Qm])
-      }, am(mm, xm)
+      instanceof Array && function(DD, ED) {
+        DD.__proto__ = ED
+      } || function(DD, ED) {
+        for (var aD in ED) Object.prototype.hasOwnProperty.call(ED, aD) && (DD[aD] = ED[aD])
+      }, cD(DD, ED)
     };
 
-    function Xm(mm, xm) {
-      if ("function" !== typeof xm && null !== xm) throw new TypeError("Class extends value " + String(xm) + " is not a constructor or null");
+    function mD(DD, ED) {
+      if ("function" !== typeof ED && null !== ED) throw new TypeError("Class extends value " + String(ED) + " is not a constructor or null");
 
-      function Qm() {
-        this.constructor = mm
+      function aD() {
+        this.constructor = DD
       }
-      am(mm, xm), mm.prototype = null === xm ? Object.create(xm) : (Qm.prototype = xm.prototype, new Qm)
+      cD(DD, ED), DD.prototype = null === ED ? Object.create(ED) : (aD.prototype = ED.prototype, new aD)
     }
-    var Om = function() {
-      return Om = Object.assign || function(mm) {
-        for (var xm, Qm = 1, am = arguments.length; Qm < am; Qm++)
-          for (var Xm in xm = arguments[Qm]) Object.prototype.hasOwnProperty.call(xm, Xm) && (mm[Xm] = xm[Xm]);
-        return mm
-      }, Om.apply(this, arguments)
+    var kD = function() {
+      return kD = Object.assign || function(DD) {
+        for (var ED, aD = 1, cD = arguments.length; aD < cD; aD++)
+          for (var mD in ED = arguments[aD]) Object.prototype.hasOwnProperty.call(ED, mD) && (DD[mD] = ED[mD]);
+        return DD
+      }, kD.apply(this, arguments)
     };
 
-    function nm(mm, xm) {
-      var Qm = {};
-      for (var am in mm) Object.prototype.hasOwnProperty.call(mm, am) && xm.indexOf(am) < 0 && (Qm[am] = mm[am]);
-      if (null != mm && "function" === typeof Object.getOwnPropertySymbols) {
-        var Xm = 0;
-        for (am = Object.getOwnPropertySymbols(mm); Xm < am.length; Xm++) xm.indexOf(am[Xm]) < 0 && Object.prototype.propertyIsEnumerable.call(mm, am[Xm]) && (Qm[am[Xm]] = mm[am[Xm]])
+    function TD(DD, ED) {
+      var aD = {};
+      for (var cD in DD) Object.prototype.hasOwnProperty.call(DD, cD) && ED.indexOf(cD) < 0 && (aD[cD] = DD[cD]);
+      if (null != DD && "function" === typeof Object.getOwnPropertySymbols) {
+        var mD = 0;
+        for (cD = Object.getOwnPropertySymbols(DD); mD < cD.length; mD++) ED.indexOf(cD[mD]) < 0 && Object.prototype.propertyIsEnumerable.call(DD, cD[mD]) && (aD[cD[mD]] = DD[cD[mD]])
       }
-      return Qm
+      return aD
     }
 
-    function gm(mm, xm, Qm, am) {
-      var Xm, Om = arguments.length,
-        nm = Om < 3 ? xm : null === am ? am = Object.getOwnPropertyDescriptor(xm, Qm) : am;
-      if ("object" === typeof Reflect && "function" === typeof Reflect.decorate) nm = Reflect.decorate(mm, xm, Qm, am);
+    function vD(DD, ED, aD, cD) {
+      var mD, kD = arguments.length,
+        TD = kD < 3 ? ED : null === cD ? cD = Object.getOwnPropertyDescriptor(ED, aD) : cD;
+      if ("object" === typeof Reflect && "function" === typeof Reflect.decorate) TD = Reflect.decorate(DD, ED, aD, cD);
       else
-        for (var gm = mm.length - 1; gm >= 0; gm--)(Xm = mm[gm]) && (nm = (Om < 3 ? Xm(nm) : Om > 3 ? Xm(xm, Qm, nm) : Xm(xm, Qm)) || nm);
-      return Om > 3 && nm && Object.defineProperty(xm, Qm, nm), nm
+        for (var vD = DD.length - 1; vD >= 0; vD--)(mD = DD[vD]) && (TD = (kD < 3 ? mD(TD) : kD > 3 ? mD(ED, aD, TD) : mD(ED, aD)) || TD);
+      return kD > 3 && TD && Object.defineProperty(ED, aD, TD), TD
     }
 
-    function Ym(mm, xm) {
-      return function(Qm, am) {
-        xm(Qm, am, mm)
+    function nD(DD, ED) {
+      return function(aD, cD) {
+        ED(aD, cD, DD)
       }
     }
 
-    function cm(mm, xm, Qm, am, Xm, Om) {
-      function nm(mm) {
-        if (void 0 !== mm && "function" !== typeof mm) throw new TypeError("Function expected");
-        return mm
+    function sD(DD, ED, aD, cD, mD, kD) {
+      function TD(DD) {
+        if (void 0 !== DD && "function" !== typeof DD) throw new TypeError("Function expected");
+        return DD
       }
-      for (var gm, Ym = am.kind, cm = "getter" === Ym ? "get" : "setter" === Ym ? "set" : "value", Km = !xm && mm ? am.static ? mm : mm.prototype : null, ym = xm || (Km ? Object.getOwnPropertyDescriptor(Km, am.name) : {}), em = !1, Fm = Qm.length - 1; Fm >= 0; Fm--) {
-        var bm = {};
-        for (var Vm in am) bm[Vm] = "access" === Vm ? {} : am[Vm];
-        for (var Vm in am.access) bm.access[Vm] = am.access[Vm];
-        bm.addInitializer = function(mm) {
-          if (em) throw new TypeError("Cannot add initializers after decoration has completed");
-          Om.push(nm(mm || null))
+      for (var vD, nD = cD.kind, sD = "getter" === nD ? "get" : "setter" === nD ? "set" : "value", ID = !ED && DD ? cD.static ? DD : DD.prototype : null, uD = ED || (ID ? Object.getOwnPropertyDescriptor(ID, cD.name) : {}), yD = !1, SD = aD.length - 1; SD >= 0; SD--) {
+        var CD = {};
+        for (var FD in cD) CD[FD] = "access" === FD ? {} : cD[FD];
+        for (var FD in cD.access) CD.access[FD] = cD.access[FD];
+        CD.addInitializer = function(DD) {
+          if (yD) throw new TypeError("Cannot add initializers after decoration has completed");
+          kD.push(TD(DD || null))
         };
-        var Dm = (0, Qm[Fm])("accessor" === Ym ? {
-          get: ym.get,
-          set: ym.set
-        } : ym[cm], bm);
-        if ("accessor" === Ym) {
-          if (void 0 === Dm) continue;
-          if (null === Dm || "object" !== typeof Dm) throw new TypeError("Object expected");
-          (gm = nm(Dm.get)) && (ym.get = gm), (gm = nm(Dm.set)) && (ym.set = gm), (gm = nm(Dm.init)) && Xm.unshift(gm)
-        } else(gm = nm(Dm)) && ("field" === Ym ? Xm.unshift(gm) : ym[cm] = gm)
+        var jD = (0, aD[SD])("accessor" === nD ? {
+          get: uD.get,
+          set: uD.set
+        } : uD[sD], CD);
+        if ("accessor" === nD) {
+          if (void 0 === jD) continue;
+          if (null === jD || "object" !== typeof jD) throw new TypeError("Object expected");
+          (vD = TD(jD.get)) && (uD.get = vD), (vD = TD(jD.set)) && (uD.set = vD), (vD = TD(jD.init)) && mD.unshift(vD)
+        } else(vD = TD(jD)) && ("field" === nD ? mD.unshift(vD) : uD[sD] = vD)
       }
-      Km && Object.defineProperty(Km, am.name, ym), em = !0
+      ID && Object.defineProperty(ID, cD.name, uD), yD = !0
     }
 
-    function Km(mm, xm, Qm) {
-      for (var am = arguments.length > 2, Xm = 0; Xm < xm.length; Xm++) Qm = am ? xm[Xm].call(mm, Qm) : xm[Xm].call(mm);
-      return am ? Qm : void 0
+    function ID(DD, ED, aD) {
+      for (var cD = arguments.length > 2, mD = 0; mD < ED.length; mD++) aD = cD ? ED[mD].call(DD, aD) : ED[mD].call(DD);
+      return cD ? aD : void 0
     }
 
-    function ym(mm) {
-      return "symbol" === typeof mm ? mm : "".concat(mm)
+    function uD(DD) {
+      return "symbol" === typeof DD ? DD : "".concat(DD)
     }
 
-    function em(mm, xm, Qm) {
-      return "symbol" === typeof xm && (xm = xm.description ? "[".concat(xm.description, "]") : ""), Object.defineProperty(mm, "name", {
+    function yD(DD, ED, aD) {
+      return "symbol" === typeof ED && (ED = ED.description ? "[".concat(ED.description, "]") : ""), Object.defineProperty(DD, "name", {
         configurable: !0,
-        value: Qm ? "".concat(Qm, " ", xm) : xm
+        value: aD ? "".concat(aD, " ", ED) : ED
       })
     }
 
-    function Fm(mm, xm) {
-      if ("object" === typeof Reflect && "function" === typeof Reflect.metadata) return Reflect.metadata(mm, xm)
+    function SD(DD, ED) {
+      if ("object" === typeof Reflect && "function" === typeof Reflect.metadata) return Reflect.metadata(DD, ED)
     }
 
-    function bm(mm, xm, Qm, am) {
-      return new(Qm || (Qm = Promise))((function(Xm, Om) {
-        function nm(mm) {
+    function CD(DD, ED, aD, cD) {
+      return new(aD || (aD = Promise))((function(mD, kD) {
+        function TD(DD) {
           try {
-            Ym(am.next(mm))
-          } catch (xm) {
-            Om(xm)
+            nD(cD.next(DD))
+          } catch (ED) {
+            kD(ED)
           }
         }
 
-        function gm(mm) {
+        function vD(DD) {
           try {
-            Ym(am.throw(mm))
-          } catch (xm) {
-            Om(xm)
+            nD(cD.throw(DD))
+          } catch (ED) {
+            kD(ED)
           }
         }
 
-        function Ym(mm) {
-          var xm;
-          mm.done ? Xm(mm.value) : (xm = mm.value, xm instanceof Qm ? xm : new Qm((function(mm) {
-            mm(xm)
-          }))).then(nm, gm)
+        function nD(DD) {
+          var ED;
+          DD.done ? mD(DD.value) : (ED = DD.value, ED instanceof aD ? ED : new aD((function(DD) {
+            DD(ED)
+          }))).then(TD, vD)
         }
-        Ym((am = am.apply(mm, xm || [])).next())
+        nD((cD = cD.apply(DD, ED || [])).next())
       }))
     }
 
-    function Vm(mm, xm) {
-      var Qm, am, Xm, Om = {
+    function FD(DD, ED) {
+      var aD, cD, mD, kD = {
           label: 0,
           sent: function() {
-            if (1 & Xm[0]) throw Xm[1];
-            return Xm[1]
+            if (1 & mD[0]) throw mD[1];
+            return mD[1]
           },
           trys: [],
           ops: []
         },
-        nm = Object.create(("function" === typeof Iterator ? Iterator : Object).prototype);
-      return nm.next = gm(0), nm.throw = gm(1), nm.return = gm(2), "function" === typeof Symbol && (nm[Symbol.iterator] = function() {
+        TD = Object.create(("function" === typeof Iterator ? Iterator : Object).prototype);
+      return TD.next = vD(0), TD.throw = vD(1), TD.return = vD(2), "function" === typeof Symbol && (TD[Symbol.iterator] = function() {
         return this
-      }), nm;
+      }), TD;
 
-      function gm(gm) {
-        return function(Ym) {
-          return function(gm) {
-            if (Qm) throw new TypeError("Generator is already executing.");
-            for (; nm && (nm = 0, gm[0] && (Om = 0)), Om;) try {
-              if (Qm = 1, am && (Xm = 2 & gm[0] ? am.return : gm[0] ? am.throw || ((Xm = am.return) && Xm.call(am), 0) : am.next) && !(Xm = Xm.call(am, gm[1])).done) return Xm;
-              switch (am = 0, Xm && (gm = [2 & gm[0], Xm.value]), gm[0]) {
+      function vD(vD) {
+        return function(nD) {
+          return function(vD) {
+            if (aD) throw new TypeError("Generator is already executing.");
+            for (; TD && (TD = 0, vD[0] && (kD = 0)), kD;) try {
+              if (aD = 1, cD && (mD = 2 & vD[0] ? cD.return : vD[0] ? cD.throw || ((mD = cD.return) && mD.call(cD), 0) : cD.next) && !(mD = mD.call(cD, vD[1])).done) return mD;
+              switch (cD = 0, mD && (vD = [2 & vD[0], mD.value]), vD[0]) {
                 case 0:
                 case 1:
-                  Xm = gm;
+                  mD = vD;
                   break;
                 case 4:
-                  return Om.label++, {
-                    value: gm[1],
+                  return kD.label++, {
+                    value: vD[1],
                     done: !1
                   };
                 case 5:
-                  Om.label++, am = gm[1], gm = [0];
+                  kD.label++, cD = vD[1], vD = [0];
                   continue;
                 case 7:
-                  gm = Om.ops.pop(), Om.trys.pop();
+                  vD = kD.ops.pop(), kD.trys.pop();
                   continue;
                 default:
-                  if (!(Xm = (Xm = Om.trys).length > 0 && Xm[Xm.length - 1]) && (6 === gm[0] || 2 === gm[0])) {
-                    Om = 0;
+                  if (!(mD = (mD = kD.trys).length > 0 && mD[mD.length - 1]) && (6 === vD[0] || 2 === vD[0])) {
+                    kD = 0;
                     continue
                   }
-                  if (3 === gm[0] && (!Xm || gm[1] > Xm[0] && gm[1] < Xm[3])) {
-                    Om.label = gm[1];
+                  if (3 === vD[0] && (!mD || vD[1] > mD[0] && vD[1] < mD[3])) {
+                    kD.label = vD[1];
                     break
                   }
-                  if (6 === gm[0] && Om.label < Xm[1]) {
-                    Om.label = Xm[1], Xm = gm;
+                  if (6 === vD[0] && kD.label < mD[1]) {
+                    kD.label = mD[1], mD = vD;
                     break
                   }
-                  if (Xm && Om.label < Xm[2]) {
-                    Om.label = Xm[2], Om.ops.push(gm);
+                  if (mD && kD.label < mD[2]) {
+                    kD.label = mD[2], kD.ops.push(vD);
                     break
                   }
-                  Xm[2] && Om.ops.pop(), Om.trys.pop();
+                  mD[2] && kD.ops.pop(), kD.trys.pop();
                   continue
               }
-              gm = xm.call(mm, Om)
-            } catch (Ym) {
-              gm = [6, Ym], am = 0
+              vD = ED.call(DD, kD)
+            } catch (nD) {
+              vD = [6, nD], cD = 0
             } finally {
-              Qm = Xm = 0
+              aD = mD = 0
             }
-            if (5 & gm[0]) throw gm[1];
+            if (5 & vD[0]) throw vD[1];
             return {
-              value: gm[0] ? gm[1] : void 0,
+              value: vD[0] ? vD[1] : void 0,
               done: !0
             }
-          }([gm, Ym])
+          }([vD, nD])
         }
       }
     }
-    var Dm = Object.create ? function(mm, xm, Qm, am) {
-      void 0 === am && (am = Qm);
-      var Xm = Object.getOwnPropertyDescriptor(xm, Qm);
-      Xm && !("get" in Xm ? !xm.__esModule : Xm.writable || Xm.configurable) || (Xm = {
+    var jD = Object.create ? function(DD, ED, aD, cD) {
+      void 0 === cD && (cD = aD);
+      var mD = Object.getOwnPropertyDescriptor(ED, aD);
+      mD && !("get" in mD ? !ED.__esModule : mD.writable || mD.configurable) || (mD = {
         enumerable: !0,
         get: function() {
-          return xm[Qm]
+          return ED[aD]
         }
-      }), Object.defineProperty(mm, am, Xm)
-    } : function(mm, xm, Qm, am) {
-      void 0 === am && (am = Qm), mm[am] = xm[Qm]
+      }), Object.defineProperty(DD, cD, mD)
+    } : function(DD, ED, aD, cD) {
+      void 0 === cD && (cD = aD), DD[cD] = ED[aD]
     };
 
-    function um(mm, xm) {
-      for (var Qm in mm) "default" === Qm || Object.prototype.hasOwnProperty.call(xm, Qm) || Dm(xm, mm, Qm)
+    function VD(DD, ED) {
+      for (var aD in DD) "default" === aD || Object.prototype.hasOwnProperty.call(ED, aD) || jD(ED, DD, aD)
     }
 
-    function Pm(mm) {
-      var xm = "function" === typeof Symbol && Symbol.iterator,
-        Qm = xm && mm[xm],
-        am = 0;
-      if (Qm) return Qm.call(mm);
-      if (mm && "number" === typeof mm.length) return {
+    function eD(DD) {
+      var ED = "function" === typeof Symbol && Symbol.iterator,
+        aD = ED && DD[ED],
+        cD = 0;
+      if (aD) return aD.call(DD);
+      if (DD && "number" === typeof DD.length) return {
         next: function() {
-          return mm && am >= mm.length && (mm = void 0), {
-            value: mm && mm[am++],
-            done: !mm
+          return DD && cD >= DD.length && (DD = void 0), {
+            value: DD && DD[cD++],
+            done: !DD
           }
         }
       };
-      throw new TypeError(xm ? "Object is not iterable." : "Symbol.iterator is not defined.")
+      throw new TypeError(ED ? "Object is not iterable." : "Symbol.iterator is not defined.")
     }
 
-    function tm(mm, xm) {
-      var Qm = "function" === typeof Symbol && mm[Symbol.iterator];
-      if (!Qm) return mm;
-      var am, Xm, Om = Qm.call(mm),
-        nm = [];
+    function bD(DD, ED) {
+      var aD = "function" === typeof Symbol && DD[Symbol.iterator];
+      if (!aD) return DD;
+      var cD, mD, kD = aD.call(DD),
+        TD = [];
       try {
         for (;
-          (void 0 === xm || xm-- > 0) && !(am = Om.next()).done;) nm.push(am.value)
-      } catch (gm) {
-        Xm = {
-          error: gm
+          (void 0 === ED || ED-- > 0) && !(cD = kD.next()).done;) TD.push(cD.value)
+      } catch (vD) {
+        mD = {
+          error: vD
         }
       } finally {
         try {
-          am && !am.done && (Qm = Om.return) && Qm.call(Om)
+          cD && !cD.done && (aD = kD.return) && aD.call(kD)
         } finally {
-          if (Xm) throw Xm.error
+          if (mD) throw mD.error
         }
       }
-      return nm
+      return TD
     }
 
-    function Jm() {
-      for (var mm = [], xm = 0; xm < arguments.length; xm++) mm = mm.concat(tm(arguments[xm]));
-      return mm
+    function WD() {
+      for (var DD = [], ED = 0; ED < arguments.length; ED++) DD = DD.concat(bD(arguments[ED]));
+      return DD
     }
 
-    function Am() {
-      for (var mm = 0, xm = 0, Qm = arguments.length; xm < Qm; xm++) mm += arguments[xm].length;
-      var am = Array(mm),
-        Xm = 0;
-      for (xm = 0; xm < Qm; xm++)
-        for (var Om = arguments[xm], nm = 0, gm = Om.length; nm < gm; nm++, Xm++) am[Xm] = Om[nm];
-      return am
+    function wD() {
+      for (var DD = 0, ED = 0, aD = arguments.length; ED < aD; ED++) DD += arguments[ED].length;
+      var cD = Array(DD),
+        mD = 0;
+      for (ED = 0; ED < aD; ED++)
+        for (var kD = arguments[ED], TD = 0, vD = kD.length; TD < vD; TD++, mD++) cD[mD] = kD[TD];
+      return cD
     }
 
-    function Zm(mm, xm, Qm) {
-      if (Qm || 2 === arguments.length)
-        for (var am, Xm = 0, Om = xm.length; Xm < Om; Xm++) !am && Xm in xm || (am || (am = Array.prototype.slice.call(xm, 0, Xm)), am[Xm] = xm[Xm]);
-      return mm.concat(am || Array.prototype.slice.call(xm))
+    function MD(DD, ED, aD) {
+      if (aD || 2 === arguments.length)
+        for (var cD, mD = 0, kD = ED.length; mD < kD; mD++) !cD && mD in ED || (cD || (cD = Array.prototype.slice.call(ED, 0, mD)), cD[mD] = ED[mD]);
+      return DD.concat(cD || Array.prototype.slice.call(ED))
     }
 
-    function km(mm) {
-      return this instanceof km ? (this.v = mm, this) : new km(mm)
+    function AD(DD) {
+      return this instanceof AD ? (this.v = DD, this) : new AD(DD)
     }
 
-    function om(mm, xm, Qm) {
+    function PD(DD, ED, aD) {
       if (!Symbol.asyncIterator) throw new TypeError("Symbol.asyncIterator is not defined.");
-      var am, Xm = Qm.apply(mm, xm || []),
-        Om = [];
-      return am = Object.create(("function" === typeof AsyncIterator ? AsyncIterator : Object).prototype), nm("next"), nm("throw"), nm("return", (function(mm) {
-        return function(xm) {
-          return Promise.resolve(xm).then(mm, cm)
+      var cD, mD = aD.apply(DD, ED || []),
+        kD = [];
+      return cD = Object.create(("function" === typeof AsyncIterator ? AsyncIterator : Object).prototype), TD("next"), TD("throw"), TD("return", (function(DD) {
+        return function(ED) {
+          return Promise.resolve(ED).then(DD, sD)
         }
-      })), am[Symbol.asyncIterator] = function() {
+      })), cD[Symbol.asyncIterator] = function() {
         return this
-      }, am;
+      }, cD;
 
-      function nm(mm, xm) {
-        Xm[mm] && (am[mm] = function(xm) {
-          return new Promise((function(Qm, am) {
-            Om.push([mm, xm, Qm, am]) > 1 || gm(mm, xm)
+      function TD(DD, ED) {
+        mD[DD] && (cD[DD] = function(ED) {
+          return new Promise((function(aD, cD) {
+            kD.push([DD, ED, aD, cD]) > 1 || vD(DD, ED)
           }))
-        }, xm && (am[mm] = xm(am[mm])))
+        }, ED && (cD[DD] = ED(cD[DD])))
       }
 
-      function gm(mm, xm) {
+      function vD(DD, ED) {
         try {
-          (Qm = Xm[mm](xm)).value instanceof km ? Promise.resolve(Qm.value.v).then(Ym, cm) : Km(Om[0][2], Qm)
-        } catch (am) {
-          Km(Om[0][3], am)
+          (aD = mD[DD](ED)).value instanceof AD ? Promise.resolve(aD.value.v).then(nD, sD) : ID(kD[0][2], aD)
+        } catch (cD) {
+          ID(kD[0][3], cD)
         }
-        var Qm
+        var aD
       }
 
-      function Ym(mm) {
-        gm("next", mm)
+      function nD(DD) {
+        vD("next", DD)
       }
 
-      function cm(mm) {
-        gm("throw", mm)
+      function sD(DD) {
+        vD("throw", DD)
       }
 
-      function Km(mm, xm) {
-        mm(xm), Om.shift(), Om.length && gm(Om[0][0], Om[0][1])
+      function ID(DD, ED) {
+        DD(ED), kD.shift(), kD.length && vD(kD[0][0], kD[0][1])
       }
     }
 
-    function Sm(mm) {
-      var xm, Qm;
-      return xm = {}, am("next"), am("throw", (function(mm) {
-        throw mm
-      })), am("return"), xm[Symbol.iterator] = function() {
+    function ND(DD) {
+      var ED, aD;
+      return ED = {}, cD("next"), cD("throw", (function(DD) {
+        throw DD
+      })), cD("return"), ED[Symbol.iterator] = function() {
         return this
-      }, xm;
+      }, ED;
 
-      function am(am, Xm) {
-        xm[am] = mm[am] ? function(xm) {
-          return (Qm = !Qm) ? {
-            value: km(mm[am](xm)),
+      function cD(cD, mD) {
+        ED[cD] = DD[cD] ? function(ED) {
+          return (aD = !aD) ? {
+            value: AD(DD[cD](ED)),
             done: !1
-          } : Xm ? Xm(xm) : xm
-        } : Xm
+          } : mD ? mD(ED) : ED
+        } : mD
       }
     }
 
-    function Tm(mm) {
+    function GD(DD) {
       if (!Symbol.asyncIterator) throw new TypeError("Symbol.asyncIterator is not defined.");
-      var xm, Qm = mm[Symbol.asyncIterator];
-      return Qm ? Qm.call(mm) : (mm = Pm(mm), xm = {}, am("next"), am("throw"), am("return"), xm[Symbol.asyncIterator] = function() {
+      var ED, aD = DD[Symbol.asyncIterator];
+      return aD ? aD.call(DD) : (DD = eD(DD), ED = {}, cD("next"), cD("throw"), cD("return"), ED[Symbol.asyncIterator] = function() {
         return this
-      }, xm);
+      }, ED);
 
-      function am(Qm) {
-        xm[Qm] = mm[Qm] && function(xm) {
-          return new Promise((function(am, Xm) {
-            (function(mm, xm, Qm, am) {
-              Promise.resolve(am).then((function(xm) {
-                mm({
-                  value: xm,
-                  done: Qm
+      function cD(aD) {
+        ED[aD] = DD[aD] && function(ED) {
+          return new Promise((function(cD, mD) {
+            (function(DD, ED, aD, cD) {
+              Promise.resolve(cD).then((function(ED) {
+                DD({
+                  value: ED,
+                  done: aD
                 })
-              }), xm)
-            })(am, Xm, (xm = mm[Qm](xm)).done, xm.value)
+              }), ED)
+            })(cD, mD, (ED = DD[aD](ED)).done, ED.value)
           }))
         }
       }
     }
 
-    function rm(mm, xm) {
-      return Object.defineProperty ? Object.defineProperty(mm, "raw", {
-        value: xm
-      }) : mm.raw = xm, mm
+    function tD(DD, ED) {
+      return Object.defineProperty ? Object.defineProperty(DD, "raw", {
+        value: ED
+      }) : DD.raw = ED, DD
     }
-    var dm = Object.create ? function(mm, xm) {
-        Object.defineProperty(mm, "default", {
+    var KD = Object.create ? function(DD, ED) {
+        Object.defineProperty(DD, "default", {
           enumerable: !0,
-          value: xm
+          value: ED
         })
-      } : function(mm, xm) {
-        mm.default = xm
+      } : function(DD, ED) {
+        DD.default = ED
       },
-      sm = function(mm) {
-        return sm = Object.getOwnPropertyNames || function(mm) {
-          var xm = [];
-          for (var Qm in mm) Object.prototype.hasOwnProperty.call(mm, Qm) && (xm[xm.length] = Qm);
-          return xm
-        }, sm(mm)
+      HD = function(DD) {
+        return HD = Object.getOwnPropertyNames || function(DD) {
+          var ED = [];
+          for (var aD in DD) Object.prototype.hasOwnProperty.call(DD, aD) && (ED[ED.length] = aD);
+          return ED
+        }, HD(DD)
       };
 
-    function Gm(mm) {
-      if (mm && mm.__esModule) return mm;
-      var xm = {};
-      if (null != mm)
-        for (var Qm = sm(mm), am = 0; am < Qm.length; am++) "default" !== Qm[am] && Dm(xm, mm, Qm[am]);
-      return dm(xm, mm), xm
+    function QD(DD) {
+      if (DD && DD.__esModule) return DD;
+      var ED = {};
+      if (null != DD)
+        for (var aD = HD(DD), cD = 0; cD < aD.length; cD++) "default" !== aD[cD] && jD(ED, DD, aD[cD]);
+      return KD(ED, DD), ED
     }
 
-    function fm(mm) {
-      return mm && mm.__esModule ? mm : {
-        default: mm
+    function rD(DD) {
+      return DD && DD.__esModule ? DD : {
+        default: DD
       }
     }
 
-    function hm(mm, xm, Qm, am) {
-      if ("a" === Qm && !am) throw new TypeError("Private accessor was defined without a getter");
-      if ("function" === typeof xm ? mm !== xm || !am : !xm.has(mm)) throw new TypeError("Cannot read private member from an object whose class did not declare it");
-      return "m" === Qm ? am : "a" === Qm ? am.call(mm) : am ? am.value : xm.get(mm)
+    function qD(DD, ED, aD, cD) {
+      if ("a" === aD && !cD) throw new TypeError("Private accessor was defined without a getter");
+      if ("function" === typeof ED ? DD !== ED || !cD : !ED.has(DD)) throw new TypeError("Cannot read private member from an object whose class did not declare it");
+      return "m" === aD ? cD : "a" === aD ? cD.call(DD) : cD ? cD.value : ED.get(DD)
     }
 
-    function Um(mm, xm, Qm, am, Xm) {
-      if ("m" === am) throw new TypeError("Private method is not writable");
-      if ("a" === am && !Xm) throw new TypeError("Private accessor was defined without a setter");
-      if ("function" === typeof xm ? mm !== xm || !Xm : !xm.has(mm)) throw new TypeError("Cannot write private member to an object whose class did not declare it");
-      return "a" === am ? Xm.call(mm, Qm) : Xm ? Xm.value = Qm : xm.set(mm, Qm), Qm
+    function BD(DD, ED, aD, cD, mD) {
+      if ("m" === cD) throw new TypeError("Private method is not writable");
+      if ("a" === cD && !mD) throw new TypeError("Private accessor was defined without a setter");
+      if ("function" === typeof ED ? DD !== ED || !mD : !ED.has(DD)) throw new TypeError("Cannot write private member to an object whose class did not declare it");
+      return "a" === cD ? mD.call(DD, aD) : mD ? mD.value = aD : ED.set(DD, aD), aD
     }
 
-    function Nm(mm, xm) {
-      if (null === xm || "object" !== typeof xm && "function" !== typeof xm) throw new TypeError("Cannot use 'in' operator on non-object");
-      return "function" === typeof mm ? xm === mm : mm.has(xm)
+    function JD(DD, ED) {
+      if (null === ED || "object" !== typeof ED && "function" !== typeof ED) throw new TypeError("Cannot use 'in' operator on non-object");
+      return "function" === typeof DD ? ED === DD : DD.has(ED)
     }
 
-    function wm(mm, xm, Qm) {
-      if (null !== xm && void 0 !== xm) {
-        if ("object" !== typeof xm && "function" !== typeof xm) throw new TypeError("Object expected.");
-        var am, Xm;
-        if (Qm) {
+    function RD(DD, ED, aD) {
+      if (null !== ED && void 0 !== ED) {
+        if ("object" !== typeof ED && "function" !== typeof ED) throw new TypeError("Object expected.");
+        var cD, mD;
+        if (aD) {
           if (!Symbol.asyncDispose) throw new TypeError("Symbol.asyncDispose is not defined.");
-          am = xm[Symbol.asyncDispose]
+          cD = ED[Symbol.asyncDispose]
         }
-        if (void 0 === am) {
+        if (void 0 === cD) {
           if (!Symbol.dispose) throw new TypeError("Symbol.dispose is not defined.");
-          am = xm[Symbol.dispose], Qm && (Xm = am)
+          cD = ED[Symbol.dispose], aD && (mD = cD)
         }
-        if ("function" !== typeof am) throw new TypeError("Object not disposable.");
-        Xm && (am = function() {
+        if ("function" !== typeof cD) throw new TypeError("Object not disposable.");
+        mD && (cD = function() {
           try {
-            Xm.call(this)
-          } catch (mm) {
-            return Promise.reject(mm)
+            mD.call(this)
+          } catch (DD) {
+            return Promise.reject(DD)
           }
-        }), mm.stack.push({
-          value: xm,
-          dispose: am,
-          async: Qm
+        }), DD.stack.push({
+          value: ED,
+          dispose: cD,
+          async: aD
         })
-      } else Qm && mm.stack.push({
+      } else aD && DD.stack.push({
         async: !0
       });
-      return xm
+      return ED
     }
-    var Im = "function" === typeof SuppressedError ? SuppressedError : function(mm, xm, Qm) {
-      var am = new Error(Qm);
-      return am.name = "SuppressedError", am.error = mm, am.suppressed = xm, am
+    var XD = "function" === typeof SuppressedError ? SuppressedError : function(DD, ED, aD) {
+      var cD = new Error(aD);
+      return cD.name = "SuppressedError", cD.error = DD, cD.suppressed = ED, cD
     };
 
-    function Em(mm) {
-      function xm(xm) {
-        mm.error = mm.hasError ? new Im(xm, mm.error, "An error was suppressed during disposal.") : xm, mm.hasError = !0
+    function oD(DD) {
+      function ED(ED) {
+        DD.error = DD.hasError ? new XD(ED, DD.error, "An error was suppressed during disposal.") : ED, DD.hasError = !0
       }
-      var Qm, am = 0;
-      return function Xm() {
-        for (; Qm = mm.stack.pop();) try {
-          if (!Qm.async && 1 === am) return am = 0, mm.stack.push(Qm), Promise.resolve().then(Xm);
-          if (Qm.dispose) {
-            var Om = Qm.dispose.call(Qm.value);
-            if (Qm.async) return am |= 2, Promise.resolve(Om).then(Xm, (function(mm) {
-              return xm(mm), Xm()
+      var aD, cD = 0;
+      return function mD() {
+        for (; aD = DD.stack.pop();) try {
+          if (!aD.async && 1 === cD) return cD = 0, DD.stack.push(aD), Promise.resolve().then(mD);
+          if (aD.dispose) {
+            var kD = aD.dispose.call(aD.value);
+            if (aD.async) return cD |= 2, Promise.resolve(kD).then(mD, (function(DD) {
+              return ED(DD), mD()
             }))
-          } else am |= 1
-        } catch (nm) {
-          xm(nm)
+          } else cD |= 1
+        } catch (TD) {
+          ED(TD)
         }
-        if (1 === am) return mm.hasError ? Promise.reject(mm.error) : Promise.resolve();
-        if (mm.hasError) throw mm.error
+        if (1 === cD) return DD.hasError ? Promise.reject(DD.error) : Promise.resolve();
+        if (DD.hasError) throw DD.error
       }()
     }
 
-    function Bm(mm, xm) {
-      return "string" === typeof mm && /^\.\.?\//.test(mm) ? mm.replace(/\.(tsx)$|((?:\.d)?)((?:\.[^./]+?)?)\.([cm]?)ts$/i, (function(mm, Qm, am, Xm, Om) {
-        return Qm ? xm ? ".jsx" : ".js" : !am || Xm && Om ? am + Xm + "." + Om.toLowerCase() + "js" : mm
-      })) : mm
+    function LD(DD, ED) {
+      return "string" === typeof DD && /^\.\.?\//.test(DD) ? DD.replace(/\.(tsx)$|((?:\.d)?)((?:\.[^./]+?)?)\.([cm]?)ts$/i, (function(DD, aD, cD, mD, kD) {
+        return aD ? ED ? ".jsx" : ".js" : !cD || mD && kD ? cD + mD + "." + kD.toLowerCase() + "js" : DD
+      })) : DD
     }
-    const pm = {
-      __extends: Xm,
-      __assign: Om,
-      __rest: nm,
-      __decorate: gm,
-      __param: Ym,
-      __esDecorate: cm,
-      __runInitializers: Km,
-      __propKey: ym,
-      __setFunctionName: em,
-      __metadata: Fm,
-      __awaiter: bm,
-      __generator: Vm,
-      __createBinding: Dm,
-      __exportStar: um,
-      __values: Pm,
-      __read: tm,
-      __spread: Jm,
-      __spreadArrays: Am,
-      __spreadArray: Zm,
-      __await: km,
-      __asyncGenerator: om,
-      __asyncDelegator: Sm,
-      __asyncValues: Tm,
-      __makeTemplateObject: rm,
-      __importStar: Gm,
-      __importDefault: fm,
-      __classPrivateFieldGet: hm,
-      __classPrivateFieldSet: Um,
-      __classPrivateFieldIn: Nm,
-      __addDisposableResource: wm,
-      __disposeResources: Em,
-      __rewriteRelativeImportExtension: Bm
+    const xD = {
+      __extends: mD,
+      __assign: kD,
+      __rest: TD,
+      __decorate: vD,
+      __param: nD,
+      __esDecorate: sD,
+      __runInitializers: ID,
+      __propKey: uD,
+      __setFunctionName: yD,
+      __metadata: SD,
+      __awaiter: CD,
+      __generator: FD,
+      __createBinding: jD,
+      __exportStar: VD,
+      __values: eD,
+      __read: bD,
+      __spread: WD,
+      __spreadArrays: wD,
+      __spreadArray: MD,
+      __await: AD,
+      __asyncGenerator: PD,
+      __asyncDelegator: ND,
+      __asyncValues: GD,
+      __makeTemplateObject: tD,
+      __importStar: QD,
+      __importDefault: rD,
+      __classPrivateFieldGet: qD,
+      __classPrivateFieldSet: BD,
+      __classPrivateFieldIn: JD,
+      __addDisposableResource: RD,
+      __disposeResources: oD,
+      __rewriteRelativeImportExtension: LD
     }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

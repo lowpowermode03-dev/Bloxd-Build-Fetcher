@@ -1,293 +1,293 @@
 export const id = 63;
 export const ids = [63, 303];
 export const modules = {
-  39997: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      packDisplayName: () => Vm,
-      packModelMessage: () => Dm,
-      packModelSummary: () => Pm,
-      refusedPackModels: () => um
+  40327: (DD, ED, aD) => {
+    aD.r(ED), aD.d(ED, {
+      packDisplayName: () => FD,
+      packModelMessage: () => jD,
+      packModelSummary: () => eD,
+      refusedPackModels: () => VD
     });
-    var am = Qm(6857),
-      Xm = Qm(6863);
-    const Om = "DRACO",
-      nm = 0,
-      gm = 1,
-      Ym = 0,
-      cm = 1,
-      Km = 32768;
+    var cD = aD(6868),
+      mD = aD(6877);
+    const kD = "DRACO",
+      TD = 0,
+      vD = 1,
+      nD = 0,
+      sD = 1,
+      ID = 32768;
 
-    function ym(mm) {
-      const xm = new DataView(mm.buffer, mm.byteOffset, mm.byteLength);
-      let Qm = 0;
-      const am = () => {
-          if (Qm >= mm.byteLength) throw new RangeError("past the stream");
-          return mm[Qm++]
+    function uD(DD) {
+      const ED = new DataView(DD.buffer, DD.byteOffset, DD.byteLength);
+      let aD = 0;
+      const cD = () => {
+          if (aD >= DD.byteLength) throw new RangeError("past the stream");
+          return DD[aD++]
         },
-        Xm = () => {
-          if (Qm + 4 > mm.byteLength) throw new RangeError("past the stream");
-          const am = xm.getUint32(Qm, !0);
-          return Qm += 4, am
+        mD = () => {
+          if (aD + 4 > DD.byteLength) throw new RangeError("past the stream");
+          const cD = ED.getUint32(aD, !0);
+          return aD += 4, cD
         },
-        ym = () => {
-          let mm = 0;
-          for (let xm = 0; xm < 35; xm += 7) {
-            const Qm = am();
-            if (mm += (127 & Qm) * 2 ** xm, 0 === (128 & Qm)) return mm
+        uD = () => {
+          let DD = 0;
+          for (let ED = 0; ED < 35; ED += 7) {
+            const aD = cD();
+            if (DD += (127 & aD) * 2 ** ED, 0 === (128 & aD)) return DD
           }
           throw new RangeError("varint too long")
         };
       try {
-        for (let mm = 0; mm < Om.length; mm++)
-          if (am() !== Om.charCodeAt(mm)) return null;
-        const xm = am(),
-          em = am(),
-          Fm = am(),
-          bm = am(),
-          Vm = am() | am() << 8;
-        if (2 !== xm) return null;
-        0 !== (Vm & Km) && function(mm, xm, Qm) {
-          const am = () => {
-              xm(Qm())
+        for (let DD = 0; DD < kD.length; DD++)
+          if (cD() !== kD.charCodeAt(DD)) return null;
+        const ED = cD(),
+          yD = cD(),
+          SD = cD(),
+          CD = cD(),
+          FD = cD() | cD() << 8;
+        if (2 !== ED) return null;
+        0 !== (FD & ID) && function(DD, ED, aD) {
+          const cD = () => {
+              ED(aD())
             },
-            Xm = () => {
-              let Qm = 1,
-                Xm = !0;
-              for (; Qm > 0;) {
-                Qm--, Xm || am(), Xm = !1;
-                const Om = mm();
-                for (let Qm = 0; Qm < Om; Qm++) am(), xm(mm());
-                Qm += mm()
+            mD = () => {
+              let aD = 1,
+                mD = !0;
+              for (; aD > 0;) {
+                aD--, mD || cD(), mD = !1;
+                const kD = DD();
+                for (let aD = 0; aD < kD; aD++) cD(), ED(DD());
+                aD += DD()
               }
             },
-            Om = mm();
-          for (let nm = 0; nm < Om; nm++) mm(), Xm();
-          Xm()
-        }(ym, (xm => {
-          if (Qm + xm > mm.byteLength) throw new RangeError("past the stream");
-          Qm += xm
-        }), am);
-        const Dm = em < 2 ? Xm : ym;
-        if (Fm === nm) return {
+            kD = DD();
+          for (let TD = 0; TD < kD; TD++) DD(), mD();
+          mD()
+        }(uD, (ED => {
+          if (aD + ED > DD.byteLength) throw new RangeError("past the stream");
+          aD += ED
+        }), cD);
+        const jD = yD < 2 ? mD : uD;
+        if (SD === TD) return {
           faces: 0,
-          vertices: Xm(),
-          minor: em
+          vertices: mD(),
+          minor: yD
         };
-        if (Fm !== gm) return null;
-        if (bm === Ym) {
+        if (SD !== vD) return null;
+        if (CD === nD) {
           return {
-            faces: Dm(),
-            vertices: Dm(),
-            minor: em
+            faces: jD(),
+            vertices: jD(),
+            minor: yD
           }
         }
-        if (bm !== cm) return null;
-        am(), em < 2 && ym();
-        const um = ym();
+        if (CD !== sD) return null;
+        cD(), yD < 2 && uD();
+        const VD = uD();
         return {
-          faces: ym(),
-          vertices: um,
-          minor: em
+          faces: uD(),
+          vertices: VD,
+          minor: yD
         }
       } catch {
         return null
       }
     }
 
-    function em(mm, xm, Qm) {
-      var am, Xm;
-      if (null === (am = null === (Xm = mm.extensionsUsed) || void 0 === Xm ? void 0 : Xm.includes("KHR_draco_mesh_compression")) || void 0 === am || !am) return null;
-      for (const Vm of null !== (Om = mm.meshes) && void 0 !== Om ? Om : []) {
-        var Om;
-        for (const am of Vm.primitives) {
-          var nm, gm, Ym, cm, Km, em;
-          const Xm = null === (nm = am.extensions) || void 0 === nm ? void 0 : nm.KHR_draco_mesh_compression;
-          if ("object" !== typeof Xm || null === Xm) continue;
-          const Om = null === (gm = mm.bufferViews) || void 0 === gm ? void 0 : gm[Xm.bufferView];
-          if (null === xm || void 0 === Om) return Fm;
-          const Vm = null !== (Ym = Om.byteOffset) && void 0 !== Ym ? Ym : 0,
-            Dm = ym(xm.subarray(Vm, Vm + Om.byteLength));
-          if (null === Dm && !Qm) continue;
-          const um = null !== (cm = mm.accessors) && void 0 !== cm ? cm : [],
-            Pm = null === (Km = um[am.attributes.POSITION]) || void 0 === Km ? void 0 : Km.count,
-            tm = void 0 === am.indices ? 0 : null === (em = um[am.indices]) || void 0 === em ? void 0 : em.count;
-          if (null === Dm || void 0 === Pm || void 0 === tm || 3 * Dm.faces !== tm || Dm.vertices > Pm) return Fm;
-          if (Qm && Dm.minor < 2) return bm
+    function yD(DD, ED, aD) {
+      var cD, mD;
+      if (null === (cD = null === (mD = DD.extensionsUsed) || void 0 === mD ? void 0 : mD.includes("KHR_draco_mesh_compression")) || void 0 === cD || !cD) return null;
+      for (const FD of null !== (kD = DD.meshes) && void 0 !== kD ? kD : []) {
+        var kD;
+        for (const cD of FD.primitives) {
+          var TD, vD, nD, sD, ID, yD;
+          const mD = null === (TD = cD.extensions) || void 0 === TD ? void 0 : TD.KHR_draco_mesh_compression;
+          if ("object" !== typeof mD || null === mD) continue;
+          const kD = null === (vD = DD.bufferViews) || void 0 === vD ? void 0 : vD[mD.bufferView];
+          if (null === ED || void 0 === kD) return SD;
+          const FD = null !== (nD = kD.byteOffset) && void 0 !== nD ? nD : 0,
+            jD = uD(ED.subarray(FD, FD + kD.byteLength));
+          if (null === jD && !aD) continue;
+          const VD = null !== (sD = DD.accessors) && void 0 !== sD ? sD : [],
+            eD = null === (ID = VD[cD.attributes.POSITION]) || void 0 === ID ? void 0 : ID.count,
+            bD = void 0 === cD.indices ? 0 : null === (yD = VD[cD.indices]) || void 0 === yD ? void 0 : yD.count;
+          if (null === jD || void 0 === eD || void 0 === bD || 3 * jD.faces !== bD || jD.vertices > eD) return SD;
+          if (aD && jD.minor < 2) return CD
         }
       }
       return null
     }
-    const Fm = "has a Draco stream whose counts don't match its accessors",
-      bm = "has a Draco stream too old to decode: export it again";
+    const SD = "has a Draco stream whose counts don't match its accessors",
+      CD = "has a Draco stream too old to decode: export it again";
 
-    function Vm(mm) {
-      var xm;
-      return null !== (xm = mm.name) && void 0 !== xm ? xm : mm.fromFolderName || mm.id
+    function FD(DD) {
+      var ED;
+      return null !== (ED = DD.name) && void 0 !== ED ? ED : DD.fromFolderName || DD.id
     }
 
-    function Dm(mm, xm, Qm) {
-      return `Texture pack "${mm}": model "${xm}" was not loaded because it ${Qm}. The default model is used instead.`
+    function jD(DD, ED, aD) {
+      return `Texture pack "${DD}": model "${ED}" was not loaded because it ${aD}. The default model is used instead.`
     }
 
-    function um(mm, xm, Qm) {
+    function VD(DD, ED, aD) {
       let {
-        strictDraco: Om = !1
+        strictDraco: kD = !1
       } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const nm = {};
-      for (const [gm, Ym] of Object.entries(xm)) {
-        let xm;
-        if (Ym.startsWith("data:")) try {
-          const mm = new Uint8Array((0, Xm.r)(Ym));
-          if (xm = (0, am.d)(mm), null === xm) {
+      const TD = {};
+      for (const [vD, nD] of Object.entries(ED)) {
+        let ED;
+        if (nD.startsWith("data:")) try {
+          const DD = new Uint8Array((0, mD.o)(nD));
+          if (ED = (0, cD.d)(DD), null === ED) {
             const {
-              json: Qm,
-              bin: am
-            } = (0, Xm.z)(mm);
-            xm = em(Qm, am, Om)
+              json: aD,
+              bin: cD
+            } = (0, mD.t)(DD);
+            ED = yD(aD, cD, kD)
           }
         } catch {
-          xm = "is not a binary glTF 2.0 file"
-        } else xm = "loads data from outside the file";
-        xm && (nm[gm] = xm, Qm && console.warn(Dm(mm, gm, xm)))
+          ED = "is not a binary glTF 2.0 file"
+        } else ED = "loads data from outside the file";
+        ED && (TD[vD] = ED, aD && console.warn(jD(DD, vD, ED)))
       }
-      return nm
+      return TD
     }
 
-    function Pm(mm, xm) {
-      const Qm = Object.keys(xm);
-      if (0 === Qm.length) return null;
-      if (1 === Qm.length) return Dm(mm, Qm[0], xm[Qm[0]]);
-      const am = Qm.map((mm => `"${mm}" ${xm[mm]}`)).join("; ");
-      return `Texture pack "${mm}": ${Qm.length} models were not loaded (${am}). The default models are used instead.`
+    function eD(DD, ED) {
+      const aD = Object.keys(ED);
+      if (0 === aD.length) return null;
+      if (1 === aD.length) return jD(DD, aD[0], ED[aD[0]]);
+      const cD = aD.map((DD => `"${DD}" ${ED[DD]}`)).join("; ");
+      return `Texture pack "${DD}": ${aD.length} models were not loaded (${cD}). The default models are used instead.`
     }
   },
-  66814: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      packAssets: () => Pm
+  67283: (DD, ED, aD) => {
+    aD.d(ED, {
+      packAssets: () => eD
     });
-    var am = Qm(3154),
-      Xm = Qm(3132),
-      Om = Qm(6850),
-      nm = Qm(39997),
-      gm = Qm(6884),
-      Ym = Qm(6919);
+    var cD = aD(3196),
+      mD = aD(3186),
+      kD = aD(6863),
+      TD = aD(40327),
+      vD = aD(6905),
+      nD = aD(6930);
 
-    function cm(mm, xm, Qm, am) {
-      const Xm = `${(0,gm.d)(mm,xm)}|sheets${Qm}`;
-      return am === Ym.c ? Xm : `${Xm}|layers${am}`
+    function sD(DD, ED, aD, cD) {
+      const mD = `${(0,vD.b)(DD,ED)}|sheets${aD}`;
+      return cD === nD.d ? mD : `${mD}|layers${cD}`
     }
-    var Km = Qm(6923),
-      ym = Qm(6828),
-      em = Qm(6818),
-      Fm = Qm(6889);
-    var bm = Qm(55936);
-    const Vm = 256;
-    let Dm = null,
-      um = null;
+    var ID = aD(6936),
+      uD = aD(6846),
+      yD = aD(6834),
+      SD = aD(6909);
+    var CD = aD(56346);
+    const FD = 256;
+    let jD = null,
+      VD = null;
 
-    function Pm(mm) {
-      var xm;
-      let Qm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ym.c;
-      if ((null === (xm = Dm) || void 0 === xm ? void 0 : xm.pack) === mm.pack && Dm.maxLayerWidth === Qm) return Dm.assets;
-      const Pm = (0, bm.e)(mm.pack, (0, bm.g)(mm));
-      if (null === Pm || !(0, Xm.g)(Pm)) return Promise.resolve(null);
-      const Jm = async function(mm, xm, Qm) {
-        var bm;
-        const Dm = null !== (bm = mm.textureOverrides) && void 0 !== bm ? bm : {},
+    function eD(DD) {
+      var ED;
+      let aD = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : nD.d;
+      if ((null === (ED = jD) || void 0 === ED ? void 0 : ED.pack) === DD.pack && jD.maxLayerWidth === aD) return jD.assets;
+      const eD = (0, CD.d)(DD.pack, (0, CD.i)(DD));
+      if (null === eD || !(0, mD.h)(eD)) return Promise.resolve(null);
+      const WD = async function(DD, ED, aD) {
+        var CD;
+        const jD = null !== (CD = DD.textureOverrides) && void 0 !== CD ? CD : {},
           {
-            id: Pm,
-            version: Jm
-          } = mm.metaData,
-          Am = xm && Pm !== am.r.CUSTOM,
-          Zm = {};
-        Am && (um = Zm);
-        let km, om, Sm = Am ? await async function(mm, xm, Qm, am) {
-          const Xm = cm(mm, xm, Qm, Ym.c),
-            Om = cm(mm, xm, Qm, am),
-            nm = await (0, gm.i)((mm => mm === Xm || mm === Om));
-          return null !== nm && (am === Ym.c || nm.blockAtlasWidth <= am) ? nm : null
-        }(Pm, Jm, Vm, Qm): null;
-        if (null === Sm) {
+            id: eD,
+            version: WD
+          } = DD.metaData,
+          wD = ED && eD !== cD.q.CUSTOM,
+          MD = {};
+        wD && (VD = MD);
+        let AD, PD, ND = wD ? await async function(DD, ED, aD, cD) {
+          const mD = sD(DD, ED, aD, nD.d),
+            kD = sD(DD, ED, aD, cD),
+            TD = await (0, vD.e)((DD => DD === mD || DD === kD));
+          return null !== TD && (cD === nD.d || TD.blockAtlasWidth <= cD) ? TD : null
+        }(eD, WD, FD, aD): null;
+        if (null === ND) {
           const {
-            blockMetadata: mm,
-            getDefaultTexture: xm,
-            textureNameToIndex: Om
-          } = await (0, Xm.l)(), nm = (0, ym.c)(mm, ((mm, Qm) => ({
-            url: tm(Dm, xm, mm, "block" === Qm ? em.g.BLOCK : em.g.ITEM)
-          }))), Ym = await
-          function(mm, xm, Qm, am, Xm, Om) {
-            return (0, Fm.e)((nm => nm.WasmTextureWorker.generateRequired(mm, xm, Qm, am, Xm, Om)))
-          }(mm, Om, nm, Pm === am.e, Qm, Vm), Km = Ym.assets;
-          Sm = {
-            ...Km,
+            blockMetadata: DD,
+            getDefaultTexture: ED,
+            textureNameToIndex: kD
+          } = await (0, mD.l)(), TD = (0, uD.b)(DD, ((DD, aD) => ({
+            url: bD(jD, ED, DD, "block" === aD ? yD.g.BLOCK : yD.g.ITEM)
+          }))), nD = await
+          function(DD, ED, aD, cD, mD, kD) {
+            return (0, SD.d)((TD => TD.WasmTextureWorker.generateRequired(DD, ED, aD, cD, mD, kD)))
+          }(DD, kD, TD, eD === cD.d, aD, FD), ID = nD.assets;
+          ND = {
+            ...ID,
             averageColors: {}
-          }, km = Ym.averageColors(), Am && (om = km.then((async mm => {
-            null !== mm && um === Zm && await
-            function(mm, xm, Qm, am, Xm) {
-              return (0, gm.o)(cm(mm, xm, am, Xm), Qm)
-            }(Pm, Jm, {
-              ...Km,
-              averageColors: mm
-            }, Vm, Ym.layerCap)
+          }, AD = nD.averageColors(), wD && (PD = AD.then((async DD => {
+            null !== DD && VD === MD && await
+            function(DD, ED, aD, cD, mD) {
+              return (0, vD.k)(sD(DD, ED, cD, mD), aD)
+            }(eD, WD, {
+              ...ID,
+              averageColors: DD
+            }, FD, nD.layerCap)
           })))
         }
-        return function(mm, xm) {
-          var Qm, am;
-          let Xm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Promise.resolve((Ym = mm.averageColors, 0 === Object.keys(null !== Ym && void 0 !== Ym ? Ym : {}).length ? null : mm.averageColors)),
-            gm = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Promise.resolve();
-          var Ym;
-          const cm = null !== (Qm = xm.textureOverrides) && void 0 !== Qm ? Qm : {},
-            ym = null !== (am = xm.modelOverrides) && void 0 !== am ? am : {},
-            em = 0 === Object.keys(ym).length ? {} : (0, nm.refusedPackModels)((0, nm.packDisplayName)(xm.metaData), ym, !0, {
+        return function(DD, ED) {
+          var aD, cD;
+          let mD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Promise.resolve((nD = DD.averageColors, 0 === Object.keys(null !== nD && void 0 !== nD ? nD : {}).length ? null : DD.averageColors)),
+            vD = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : Promise.resolve();
+          var nD;
+          const sD = null !== (aD = ED.textureOverrides) && void 0 !== aD ? aD : {},
+            uD = null !== (cD = ED.modelOverrides) && void 0 !== cD ? cD : {},
+            yD = 0 === Object.keys(uD).length ? {} : (0, TD.refusedPackModels)((0, TD.packDisplayName)(ED.metaData), uD, !0, {
               strictDraco: !0
             }),
             {
-              animatedBlockTextures: Fm,
-              rotatedBlockTextures: bm
-            } = mm,
-            Vm = (0, Om.b)((mm => void 0 === em[mm] && ym[mm] || null)),
-            Dm = mm => {
-              var xm, Qm;
-              return null !== (xm = null !== (Qm = Fm[mm]) && void 0 !== Qm ? Qm : bm[mm]) && void 0 !== xm ? xm : null
+              animatedBlockTextures: SD,
+              rotatedBlockTextures: CD
+            } = DD,
+            FD = (0, kD.d)((DD => void 0 === yD[DD] && uD[DD] || null)),
+            jD = DD => {
+              var ED, aD;
+              return null !== (ED = null !== (aD = SD[DD]) && void 0 !== aD ? aD : CD[DD]) && void 0 !== ED ? ED : null
             };
           return {
             terrain: {
-              atlasSheets: mm.blockAtlasArr,
-              texture: Dm
+              atlasSheets: DD.blockAtlasArr,
+              texture: jD
             },
-            sheetPixels: [...mm.blockAtlasPixels],
-            heldUntil: gm,
-            sheetLayout: mm.imagesPerAtlas,
-            sheetWidth: mm.blockAtlasWidth,
-            armourAtlasUrl: mm.armourAtlas,
-            texture: mm => {
-              var xm, Qm;
-              return null !== (xm = null !== (Qm = Dm(mm)) && void 0 !== Qm ? Qm : (0, Km.f)(cm, mm)) && void 0 !== xm ? xm : null
+            sheetPixels: [...DD.blockAtlasPixels],
+            heldUntil: vD,
+            sheetLayout: DD.imagesPerAtlas,
+            sheetWidth: DD.blockAtlasWidth,
+            armourAtlasUrl: DD.armourAtlas,
+            texture: DD => {
+              var ED, aD;
+              return null !== (ED = null !== (aD = jD(DD)) && void 0 !== aD ? aD : (0, ID.h)(sD, DD)) && void 0 !== ED ? ED : null
             },
-            model: Vm,
-            averageColours: Xm
+            model: FD,
+            averageColours: mD
           }
-        }(Sm, mm, km, om)
-      }(Pm, null === mm.gameSource, Qm), Am = {
-        pack: mm.pack,
-        maxLayerWidth: Qm,
-        assets: Jm
+        }(ND, DD, AD, PD)
+      }(eD, null === DD.gameSource, aD), wD = {
+        pack: DD.pack,
+        maxLayerWidth: aD,
+        assets: WD
       };
-      return Dm = Am, Jm.catch((() => {
-        Dm === Am && (Dm = null)
-      })), Jm
+      return jD = wD, WD.catch((() => {
+        jD === wD && (jD = null)
+      })), WD
     }
 
-    function tm(mm, xm, am, Xm) {
-      const Om = (0, Km.d)(mm, am);
-      if (Om) return Om;
+    function bD(DD, ED, cD, mD) {
+      const kD = (0, ID.d)(DD, cD);
+      if (kD) return kD;
       try {
-        return xm(am, Xm).url
+        return ED(cD, mD).url
       } catch {
-        return Qm(6974)
+        return aD(6999)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

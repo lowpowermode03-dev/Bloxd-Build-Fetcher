@@ -1,321 +1,321 @@
 export const id = 264;
 export const ids = [264];
 export const modules = {
-  44782: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => Om,
-      e: () => nm
+  45206: (DD, ED, aD) => {
+    aD.d(ED, {
+      c: () => kD,
+      e: () => TD
     });
-    var am = Qm(2705);
-    let Xm = !1;
+    var cD = aD(2779);
+    let mD = !1;
 
-    function Om() {
-      Xm = !0
+    function kD() {
+      mD = !0
     }
 
-    function nm() {
-      Xm && (Xm = !1, (0, am.e)())
+    function TD() {
+      mD && (mD = !1, (0, cD.e)())
     }
   },
-  44544: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => Xm
+  44959: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => mD
     });
-    let am = null;
+    let cD = null;
 
-    function Xm() {
-      return am ??= Qm.e(78).then((() => Qm(55979))).then((mm => {
+    function mD() {
+      return cD ??= aD.e(78).then((() => aD(56386))).then((DD => {
         let {
-          TEXTURE_NAMES: xm
-        } = mm;
-        return xm
-      }), (mm => {
-        throw am = null, mm
-      })), am
+          TEXTURE_NAMES: ED
+        } = DD;
+        return ED
+      }), (DD => {
+        throw cD = null, DD
+      })), cD
     }
   },
-  44659: (mm, xm, Qm) => {
-    function am(mm) {
-      return "string" === typeof mm ? mm : mm.key
+  45089: (DD, ED, aD) => {
+    function cD(DD) {
+      return "string" === typeof DD ? DD : DD.key
     }
-    Qm.d(xm, {
-      c: () => Xm,
-      e: () => am
+    aD.d(ED, {
+      b: () => mD,
+      c: () => cD
     });
-    class Xm {
-      constructor(mm, xm) {
-        this.layout = xm, this.layers = new Map;
-        const Qm = mm.split("\n"),
-          am = xm.imagesPerAtlas.reduce(((mm, xm) => mm + xm), 0);
-        Qm.length === am && xm.blockAtlasUrls.length === xm.imagesPerAtlas.length ? Qm.forEach(((mm, xm) => {
-          this.layers.set(mm, xm)
-        })) : console.warn(`[blockIcon] icons draw from texture files: ${Qm.length} texture names for the built atlas's ${am} layers`)
+    class mD {
+      constructor(DD, ED) {
+        this.layout = ED, this.layers = new Map;
+        const aD = DD.split("\n"),
+          cD = ED.imagesPerAtlas.reduce(((DD, ED) => DD + ED), 0);
+        aD.length === cD && ED.blockAtlasUrls.length === ED.imagesPerAtlas.length ? aD.forEach(((DD, ED) => {
+          this.layers.set(DD, ED)
+        })) : console.warn(`[blockIcon] icons draw from texture files: ${aD.length} texture names for the built atlas's ${cD} layers`)
       }
-      cell(mm, xm) {
-        const Qm = this.layers.get(mm);
-        if (void 0 === Qm) return null;
+      cell(DD, ED) {
+        const aD = this.layers.get(DD);
+        if (void 0 === aD) return null;
         const {
-          blockAtlasUrls: am,
-          imagesPerAtlas: Xm,
-          blockAtlasWidth: Om
+          blockAtlasUrls: cD,
+          imagesPerAtlas: mD,
+          blockAtlasWidth: kD
         } = this.layout;
-        let nm = 0,
-          gm = Qm;
-        for (; gm >= Xm[nm];) gm -= Xm[nm], nm++;
+        let TD = 0,
+          vD = aD;
+        for (; vD >= mD[TD];) vD -= mD[TD], TD++;
         return {
-          key: `atlas:${Qm}`,
-          sheetUrl: am[nm],
-          top: gm * Om,
-          size: Om,
-          fileUrl: xm
+          key: `atlas:${aD}`,
+          sheetUrl: cD[TD],
+          top: vD * kD,
+          size: kD,
+          fileUrl: ED
         }
       }
     }
   },
-  13911: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => Om
+  14060: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => kD
     });
-    let am = null,
-      Xm = null;
+    let cD = null,
+      mD = null;
 
-    function Om() {
-      return am ??= Promise.all([Qm.e(314), Qm.e(1)]).then((() => Qm(44898))).then((mm => (Xm = mm, mm)), (mm => {
-        throw am = null, mm
-      })), am
+    function kD() {
+      return cD ??= Promise.all([aD.e(314), aD.e(1)]).then((() => aD(45319))).then((DD => (mD = DD, DD)), (DD => {
+        throw cD = null, DD
+      })), cD
     }
   },
-  44779: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => wm,
-      c: () => qm,
-      wasmIconQueries: () => jm
+  45201: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => RD,
+      d: () => YD,
+      wasmIconQueries: () => hD
     });
-    var am = Qm(10431),
-      Xm = Qm(10546),
-      Om = Qm(8568);
-    const nm = "particle-",
-      gm = new Set(Om.c);
+    var cD = aD(10494),
+      mD = aD(10610),
+      kD = aD(8619);
+    const TD = "particle-",
+      vD = new Set(kD.e);
 
-    function Ym(mm) {
-      return gm.has(mm)
+    function nD(DD) {
+      return vD.has(DD)
     }
-    var cm = Qm(44782),
-      Km = Qm(2705),
-      ym = Qm(2695),
-      em = Qm(42094),
-      Fm = Qm(6955),
-      bm = Qm(6953),
-      Vm = Qm(13911);
-    let Dm = null,
-      um = null;
+    var sD = aD(45206),
+      ID = aD(2779),
+      uD = aD(2772),
+      yD = aD(42470),
+      SD = aD(6974),
+      CD = aD(6970),
+      FD = aD(14060);
+    let jD = null,
+      VD = null;
 
-    function Pm(mm) {
-      var xm, Qm;
-      return null !== (xm = null === (Qm = um) || void 0 === Qm ? void 0 : Qm.drawnBlockModelIconUrl(mm)) && void 0 !== xm ? xm : null
+    function eD(DD) {
+      var ED, aD;
+      return null !== (ED = null === (aD = VD) || void 0 === aD ? void 0 : aD.drawnBlockModelIconUrl(DD)) && void 0 !== ED ? ED : null
     }
-    var tm = Qm(44544),
-      Jm = Qm(44659);
-    let Am = null,
-      Zm = !1,
-      km = null,
-      om = null,
-      Sm = null;
+    var bD = aD(44959),
+      WD = aD(45089);
+    let wD = null,
+      MD = !1,
+      AD = null,
+      PD = null,
+      ND = null;
 
-    function Tm() {
-      return Am ??= Qm.e(9).then((() => Qm(40004))).then((mm => (Zm && (Zm = !1, (0, Km.e)()), {
-        rotated: mm.rotatedBlockTextures,
-        animated: mm.animatedBlockTextures,
-        layout: mm
-      })), (mm => (Am = null, Zm = !0, console.warn("[bloxd-wasm-client] the built block atlas did not load, so block icons with no file of their own stay blank", mm), null))), Am
+    function GD() {
+      return wD ??= aD.e(9).then((() => aD(40331))).then((DD => (MD && (MD = !1, (0, ID.e)()), {
+        rotated: DD.rotatedBlockTextures,
+        animated: DD.animatedBlockTextures,
+        layout: DD
+      })), (DD => (wD = null, MD = !0, console.warn("[bloxd-wasm-client] the built block atlas did not load, so block icons with no file of their own stay blank", DD), null))), wD
     }
-    async function rm() {
-      if (null === km) {
-        om ??= async function() {
+    async function tD() {
+      if (null === AD) {
+        PD ??= async function() {
           try {
-            const [mm, xm] = await Promise.all([Tm(), (0, tm.e)()]);
-            null !== mm && (km = new Jm.c(xm, mm.layout))
-          } catch (mm) {
-            console.warn("[blockIcon] icons draw from texture files: the built atlas's texture names did not load", mm)
+            const [DD, ED] = await Promise.all([GD(), (0, bD.e)()]);
+            null !== DD && (AD = new WD.b(ED, DD.layout))
+          } catch (DD) {
+            console.warn("[blockIcon] icons draw from texture files: the built atlas's texture names did not load", DD)
           }
         }();
-        const mm = om;
-        Sm ??= new Promise((xm => {
-          const Qm = setTimeout(xm, 250);
-          mm.then((() => {
-            clearTimeout(Qm), xm()
+        const DD = PD;
+        ND ??= new Promise((ED => {
+          const aD = setTimeout(ED, 250);
+          DD.then((() => {
+            clearTimeout(aD), ED()
           }))
-        })), await Sm
+        })), await ND
       }
-      return km
+      return AD
     }
-    var dm = Qm(42097),
-      sm = Qm(42114);
-    const Gm = "item:";
-    let fm = null,
-      hm = null,
-      Um = null,
-      Nm = !1;
+    var KD = aD(42472),
+      HD = aD(42490);
+    const QD = "item:";
+    let rD = null,
+      qD = null,
+      BD = null,
+      JD = !1;
 
-    function wm() {
-      return Nm || (Nm = !0, (Dm ??= Promise.all([Qm.e(314), Qm.e(3)]).then((() => Qm(65722))).then((mm => (um = mm, !0)), (mm => (console.warn("Block model icons failed to load, so model blocks show their flat sprite", mm), !1))), Dm).then((mm => {
-        mm && (0, Km.e)()
-      }))), Um ??= Promise.all([(0, bm.e)(), (0, em.d)(), (0, sm.c)(), Qm.e(293).then((() => Qm(39771)))]).then((mm => {
-        let [, , xm, Qm] = mm;
-        xm.followBundledTextures(), fm = xm, hm = Qm, (0, Km.e)()
-      }), (mm => {
-        Um = null, console.warn("[bloxd-wasm-client] the item icon tables did not load, so item icons stay blank", mm)
-      })), Um
-    }
-
-    function Im(mm) {
-      var xm, Qm;
-      return null !== (xm = null === (Qm = (0, dm.h)()) || void 0 === Qm ? void 0 : Qm.textureUrl(mm)) && void 0 !== xm ? xm : fm.itemSpriteUrl(mm)
+    function RD() {
+      return JD || (JD = !0, (jD ??= Promise.all([aD.e(314), aD.e(3)]).then((() => aD(66172))).then((DD => (VD = DD, !0)), (DD => (console.warn("Block model icons failed to load, so model blocks show their flat sprite", DD), !1))), jD).then((DD => {
+        DD && (0, ID.e)()
+      }))), BD ??= Promise.all([(0, CD.f)(), (0, yD.f)(), (0, HD.f)(), aD.e(293).then((() => aD(40103)))]).then((DD => {
+        let [, , ED, aD] = DD;
+        ED.followBundledTextures(), rD = ED, qD = aD, (0, ID.e)()
+      }), (DD => {
+        BD = null, console.warn("[bloxd-wasm-client] the item icon tables did not load, so item icons stay blank", DD)
+      })), BD
     }
 
-    function Em(mm) {
-      var xm, Qm;
-      return null !== (xm = null === (Qm = (0, dm.h)()) || void 0 === Qm ? void 0 : Qm.textureUrl(mm)) && void 0 !== xm ? xm : null
+    function XD(DD) {
+      var ED, aD;
+      return null !== (ED = null === (aD = (0, KD.h)()) || void 0 === aD ? void 0 : aD.textureUrl(DD)) && void 0 !== ED ? ED : rD.itemSpriteUrl(DD)
     }
 
-    function Bm(mm) {
-      var xm;
-      return null !== (xm = Em(mm)) && void 0 !== xm ? xm : fm.blockTextureUrl(mm)
+    function oD(DD) {
+      var ED, aD;
+      return null !== (ED = null === (aD = (0, KD.h)()) || void 0 === aD ? void 0 : aD.textureUrl(DD)) && void 0 !== ED ? ED : null
     }
 
-    function pm(mm) {
-      var xm;
-      return null !== (xm = (0, bm.d)(mm)) && void 0 !== xm ? xm : mm
+    function LD(DD) {
+      var ED;
+      return null !== (ED = oD(DD)) && void 0 !== ED ? ED : rD.blockTextureUrl(DD)
     }
 
-    function lm(mm) {
-      const xm = (0, dm.h)();
-      return null !== xm && (null !== xm.textureUrl(pm(mm)) || function(mm) {
-        var xm, Qm;
-        return null !== (xm = null === (Qm = um) || void 0 === Qm ? void 0 : Qm.blockModelIconModels(mm)) && void 0 !== xm ? xm : [mm]
-      }(mm).some((mm => null !== xm.modelUrl(mm))))
+    function xD(DD) {
+      var ED;
+      return null !== (ED = (0, CD.b)(DD)) && void 0 !== ED ? ED : DD
     }
 
-    function Mm(mm) {
-      return void 0 !== (0, Fm.e)(mm) ? mm : /^[1-9][0-9]*$/.test(mm) ? (0, Fm.f)(Number(mm)) : void 0
+    function iD(DD) {
+      const ED = (0, KD.h)();
+      return null !== ED && (null !== ED.textureUrl(xD(DD)) || function(DD) {
+        var ED, aD;
+        return null !== (ED = null === (aD = VD) || void 0 === aD ? void 0 : aD.blockModelIconModels(DD)) && void 0 !== ED ? ED : [DD]
+      }(DD).some((DD => null !== ED.modelUrl(DD))))
     }
 
-    function im(mm) {
-      var xm;
-      if (mm.startsWith(Gm)) {
-        var Qm;
-        const xm = (0, bm.d)(mm.slice(5));
-        return null !== (Qm = void 0 === xm ? null : Im(xm)) && void 0 !== Qm ? Qm : fm.notFoundUrl()
+    function zD(DD) {
+      return void 0 !== (0, SD.d)(DD) ? DD : /^[1-9][0-9]*$/.test(DD) ? (0, SD.e)(Number(DD)) : void 0
+    }
+
+    function fD(DD) {
+      var ED;
+      if (DD.startsWith(QD)) {
+        var aD;
+        const ED = (0, CD.b)(DD.slice(5));
+        return null !== (aD = void 0 === ED ? null : XD(ED)) && void 0 !== aD ? aD : rD.notFoundUrl()
       }
-      return null !== (xm = fm.particleUrl(mm)) && void 0 !== xm ? xm : fm.notFoundUrl()
+      return null !== (ED = rD.particleUrl(DD)) && void 0 !== ED ? ED : rD.notFoundUrl()
     }
 
-    function Wm(mm, xm, Qm) {
+    function lD(DD, ED, aD) {
       let {
-        half: am,
-        pane: Om
-      } = Qm;
-      return Om ? (0, Xm.eb)(mm) ? "PatternedPaneBlock" : "PaneBlock" : "StairsBlock" === xm ? xm : am ? "SlabBlock" : "CubeBlock"
+        half: cD,
+        pane: kD
+      } = aD;
+      return kD ? (0, mD.db)(DD) ? "PatternedPaneBlock" : "PaneBlock" : "StairsBlock" === ED ? ED : cD ? "SlabBlock" : "CubeBlock"
     }
-    const jm = {
-        async blockIcon(mm) {
-          var xm;
+    const hD = {
+        async blockIcon(DD) {
+          var ED;
           let {
-            name: Qm,
-            size: am,
-            lineWidth: Xm
-          } = mm;
-          await wm();
-          const Om = null !== (xm = Mm(Qm)) && void 0 !== xm ? xm : Qm,
-            nm = function(mm, xm, Qm) {
-              return null !== um && um.hasBlockModelIcon(mm) ? um.getBlockModelIconUrl(mm, xm, Qm) : null
-            }(Om, am, Xm);
-          if (null !== nm) return nm;
-          const gm = (0, em.b)(Om),
-            Ym = (0, Fm.e)(Om),
-            cm = void 0 === Ym || null === hm ? void 0 : hm.itemTypeNameOf(Ym);
-          if (null === fm || void 0 === gm) return "";
-          const Km = await rm(),
-            ym = [gm.top, gm.left, gm.right].some((mm => null === Bm(mm))),
-            bm = ym ? await Tm() : null;
-          if (ym && null === bm) return "";
-          const Dm = mm => {
-              var xm;
-              const Qm = Em(mm);
-              if (null !== Qm) return Qm;
-              const am = function(mm, xm) {
-                var Qm, am, Xm;
-                return null !== (Qm = null !== (am = null !== (Xm = Bm(mm)) && void 0 !== Xm ? Xm : null === xm || void 0 === xm ? void 0 : xm.rotated[mm]) && void 0 !== am ? am : null === xm || void 0 === xm ? void 0 : xm.animated[mm]) && void 0 !== Qm ? Qm : fm.notFoundUrl()
-              }(mm, bm);
-              return null !== (xm = null === Km || void 0 === Km ? void 0 : Km.cell(mm, am)) && void 0 !== xm ? xm : am
+            name: aD,
+            size: cD,
+            lineWidth: mD
+          } = DD;
+          await RD();
+          const kD = null !== (ED = zD(aD)) && void 0 !== ED ? ED : aD,
+            TD = function(DD, ED, aD) {
+              return null !== VD && VD.hasBlockModelIcon(DD) ? VD.getBlockModelIconUrl(DD, ED, aD) : null
+            }(kD, cD, mD);
+          if (null !== TD) return TD;
+          const vD = (0, yD.b)(kD),
+            nD = (0, SD.d)(kD),
+            sD = void 0 === nD || null === qD ? void 0 : qD.itemTypeNameOf(nD);
+          if (null === rD || void 0 === vD) return "";
+          const ID = await tD(),
+            uD = [vD.top, vD.left, vD.right].some((DD => null === LD(DD))),
+            CD = uD ? await GD() : null;
+          if (uD && null === CD) return "";
+          const jD = DD => {
+              var ED;
+              const aD = oD(DD);
+              if (null !== aD) return aD;
+              const cD = function(DD, ED) {
+                var aD, cD, mD;
+                return null !== (aD = null !== (cD = null !== (mD = LD(DD)) && void 0 !== mD ? mD : null === ED || void 0 === ED ? void 0 : ED.rotated[DD]) && void 0 !== cD ? cD : null === ED || void 0 === ED ? void 0 : ED.animated[DD]) && void 0 !== aD ? aD : rD.notFoundUrl()
+              }(DD, CD);
+              return null !== (ED = null === ID || void 0 === ID ? void 0 : ID.cell(DD, cD)) && void 0 !== ED ? ED : cD
             },
-            Pm = {
-              top: Dm(gm.top),
-              left: Dm(gm.left),
-              right: Dm(gm.right),
-              itemType: Wm(Om, cm, gm)
+            eD = {
+              top: jD(vD.top),
+              left: jD(vD.left),
+              right: jD(vD.right),
+              itemType: lD(kD, sD, vD)
             },
-            tm = (0, dm.f)(),
-            Jm = 0 === tm ? Om : `${Om}#${tm}`;
-          return (await (0, Vm.e)()).drawBlockIconUrl(Jm, am, Xm, (() => Pm))
+            bD = (0, KD.d)(),
+            WD = 0 === bD ? kD : `${kD}#${bD}`;
+          return (await (0, FD.e)()).drawBlockIconUrl(WD, cD, mD, (() => eD))
         }
       },
-      qm = {
-        itemIcon: function(mm) {
-          var xm, Qm, Xm, Om;
-          if (null === fm) return wm(), ym.DEFAULT_CLIENT_PAGE_SOURCES.lookups.itemIcon(mm);
-          if (Ym(mm)) return {
+      YD = {
+        itemIcon: function(DD) {
+          var ED, aD, mD, kD;
+          if (null === rD) return RD(), uD.DEFAULT_CLIENT_PAGE_SOURCES.lookups.itemIcon(DD);
+          if (nD(DD)) return {
             kind: "icon",
-            url: null !== (Qm = null !== (Xm = null === (Om = (0, dm.h)()) || void 0 === Om ? void 0 : Om.textureUrl(mm)) && void 0 !== Xm ? Xm : fm.ingameIconUrl(mm)) && void 0 !== Qm ? Qm : fm.notFoundUrl()
+            url: null !== (aD = null !== (mD = null === (kD = (0, KD.h)()) || void 0 === kD ? void 0 : kD.textureUrl(DD)) && void 0 !== mD ? mD : rD.ingameIconUrl(DD)) && void 0 !== aD ? aD : rD.notFoundUrl()
           };
-          if (mm.startsWith(nm)) return {
+          if (DD.startsWith(TD)) return {
             kind: "icon",
-            url: im(mm.slice(9))
+            url: fD(DD.slice(9))
           };
-          if (0 === (0, Fm.j)()) return (0, cm.c)(), ym.DEFAULT_CLIENT_PAGE_SOURCES.lookups.itemIcon(mm);
-          const gm = null !== (xm = Mm(mm)) && void 0 !== xm ? xm : mm,
-            Km = (0, Fm.e)(gm),
-            bm = void 0 === Km ? void 0 : hm.itemTypeNameOf(Km);
-          if (void 0 !== (0, em.b)(gm)) return {
+          if (0 === (0, SD.i)()) return (0, sD.c)(), uD.DEFAULT_CLIENT_PAGE_SOURCES.lookups.itemIcon(DD);
+          const vD = null !== (ED = zD(DD)) && void 0 !== ED ? ED : DD,
+            ID = (0, SD.d)(vD),
+            CD = void 0 === ID ? void 0 : qD.itemTypeNameOf(ID);
+          if (void 0 !== (0, yD.b)(vD)) return {
             kind: "drawnBlock"
           };
-          const Vm = function(mm) {
-            var xm;
-            return null !== (xm = Im(pm(mm))) && void 0 !== xm ? xm : fm.notFoundUrl()
-          }(gm);
-          if (function(mm) {
-              return null !== um && um.hasBlockModelIcon(mm)
-            }(gm) && !lm(gm)) return {
+          const FD = function(DD) {
+            var ED;
+            return null !== (ED = XD(xD(DD))) && void 0 !== ED ? ED : rD.notFoundUrl()
+          }(vD);
+          if (function(DD) {
+              return null !== VD && VD.hasBlockModelIcon(DD)
+            }(vD) && !iD(vD)) return {
             kind: "model",
-            url: Vm,
-            drawn: Pm(gm)
+            url: FD,
+            drawn: eD(vD)
           };
-          if ("Gun" === bm) return {
+          if ("Gun" === CD) return {
             kind: "gun",
-            url: Vm
+            url: FD
           };
-          if (void 0 !== Km && "GrayscaleArmour" === hm.itemTypeOf(Km) || Object.hasOwn(am.e, gm)) {
-            var Dm;
-            const xm = null !== (Dm = (0, am.f)(mm)) && void 0 !== Dm ? Dm : (0, am.f)(gm);
-            if (xm) return {
+          if (void 0 !== ID && "GrayscaleArmour" === qD.itemTypeOf(ID) || Object.hasOwn(cD.d, vD)) {
+            var jD;
+            const ED = null !== (jD = (0, cD.f)(DD)) && void 0 !== jD ? jD : (0, cD.f)(vD);
+            if (ED) return {
               kind: "item",
-              url: Vm,
-              tint: xm
+              url: FD,
+              tint: ED
             }
           }
           return {
             kind: "item",
-            url: Vm
+            url: FD
           }
         },
-        hasIcon: function(mm) {
-          return void 0 !== Mm(mm) || Ym(mm) || mm.startsWith(nm)
+        hasIcon: function(DD) {
+          return void 0 !== zD(DD) || nD(DD) || DD.startsWith(TD)
         },
-        isItemName: function(mm) {
-          return void 0 !== Mm(mm)
+        isItemName: function(DD) {
+          return void 0 !== zD(DD)
         }
       }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

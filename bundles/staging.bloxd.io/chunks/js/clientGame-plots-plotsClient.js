@@ -1,466 +1,466 @@
 export const id = 28;
 export const ids = [28];
 export const modules = {
-  39508: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => om,
-      f: () => Zm,
-      i: () => km,
-      m: () => bm
+  39822: (DD, ED, aD) => {
+    aD.d(ED, {
+      d: () => PD,
+      h: () => MD,
+      k: () => AD,
+      m: () => CD
     });
-    var am = Qm(1349),
-      Xm = Qm.n(am),
-      Om = Qm(54),
-      nm = Qm(63),
-      gm = Qm(1811),
-      Ym = Qm(1934),
-      cm = Qm(1809),
-      Km = Qm(1541),
-      ym = Qm(1469),
-      em = Qm(39515),
-      Fm = Qm(1375);
+    var cD = aD(1399),
+      mD = aD.n(cD),
+      kD = aD(70),
+      TD = aD(85),
+      vD = aD(1885),
+      nD = aD(2012),
+      sD = aD(1883),
+      ID = aD(1606),
+      uD = aD(1522),
+      yD = aD(39829),
+      SD = aD(1435);
 
-    function bm(mm) {
-      const [xm, Qm] = (0, Om.useState)((() => (0, em.q)(mm)));
-      return (0, Om.useEffect)((() => (Qm((0, em.q)(mm)), (0, em.H)((() => {
-        Qm((0, em.q)(mm))
-      })))), [mm]), xm
+    function CD(DD) {
+      const [ED, aD] = (0, kD.useState)((() => (0, yD.o)(DD)));
+      return (0, kD.useEffect)((() => (aD((0, yD.o)(DD)), (0, yD.N)((() => {
+        aD((0, yD.o)(DD))
+      })))), [DD]), ED
     }
 
-    function Vm(mm, xm) {
-      "function" === typeof mm ? mm(xm) : mm && (mm.current = xm)
+    function FD(DD, ED) {
+      "function" === typeof DD ? DD(ED) : DD && (DD.current = ED)
     }
 
-    function Dm(mm) {
+    function jD(DD) {
       let {
-        tutorial: xm,
-        step: Qm,
-        enabled: am = !0
-      } = mm;
-      const Xm = bm(xm);
-      return am && Xm === Qm
+        tutorial: ED,
+        step: aD,
+        enabled: cD = !0
+      } = DD;
+      const mD = CD(ED);
+      return cD && mD === aD
     }
 
-    function um(mm, xm) {
-      const Qm = (0, em.s)(mm),
-        am = Qm.indexOf(xm);
-      return !Qm.slice(am + 1).some((xm => (0, em.z)(mm, xm)))
+    function VD(DD, ED) {
+      const aD = (0, yD.r)(DD),
+        cD = aD.indexOf(ED);
+      return !aD.slice(cD + 1).some((ED => (0, yD.x)(DD, ED)))
     }
 
-    function Pm(mm, xm, Qm, am) {
+    function eD(DD, ED, aD, cD) {
       let {
-        tutorial: Xm,
-        step: Om,
-        waitForClick: nm = !1,
-        onPrevious: gm
-      } = mm;
-      const Ym = xm && (0, em.y)(Xm, Om),
-        cm = xm && !um(Xm, Om),
-        ym = nm ? am : Qm;
-      let Fm = null;
-      Ym ? Fm = () => {
-        null === gm || void 0 === gm || gm(), (0, em.w)(Xm, Om)
-      } : cm && (Fm = () => {
-        (0, em.m)(Xm)
-      }), (0, Km.w)("popup", null !== ym && void 0 !== ym ? ym : Qm, Fm, xm && null !== ym, null, Ym ? void 0 : "controller:menusSkipTutorial")
+        tutorial: mD,
+        step: kD,
+        waitForClick: TD = !1,
+        onPrevious: vD
+      } = DD;
+      const nD = ED && (0, yD.t)(mD, kD),
+        sD = ED && !VD(mD, kD),
+        uD = TD ? cD : aD;
+      let SD = null;
+      nD ? SD = () => {
+        null === vD || void 0 === vD || vD(), (0, yD.s)(mD, kD)
+      } : sD && (SD = () => {
+        (0, yD.k)(mD)
+      }), (0, ID.v)("popup", null !== uD && void 0 !== uD ? uD : aD, SD, ED && null !== uD, null, nD ? void 0 : "controller:menusSkipTutorial")
     }
 
-    function tm(mm) {
+    function bD(DD) {
       let {
-        tutorial: xm,
-        step: Qm,
-        text: am,
-        waitForClick: Xm = !1,
-        onPrevious: Om
-      } = mm;
+        tutorial: ED,
+        step: aD,
+        text: cD,
+        waitForClick: mD = !1,
+        onPrevious: kD
+      } = DD;
       const {
-        t: nm
-      } = (0, ym.A)(), gm = um(xm, Qm);
-      return (0, Fm.jsxs)(Fm.Fragment, {
-        children: [(0, Fm.jsx)("div", {
+        t: TD
+      } = (0, uD.H)(), vD = VD(ED, aD);
+      return (0, SD.jsxs)(SD.Fragment, {
+        children: [(0, SD.jsx)("div", {
           className: "TutorialStepText",
-          children: am
-        }), (0, Fm.jsxs)("div", {
+          children: cD
+        }), (0, SD.jsxs)("div", {
           className: "TutorialStepButtons",
-          children: [(0, em.y)(xm, Qm) && (0, Fm.jsx)(Ym.g, {
+          children: [(0, yD.t)(ED, aD) && (0, SD.jsx)(nD.i, {
             className: "TutorialStepButton",
             onClick: () => {
-              null === Om || void 0 === Om || Om(), (0, em.w)(xm, Qm)
+              null === kD || void 0 === kD || kD(), (0, yD.s)(ED, aD)
             },
-            children: nm("tutorial:back")
-          }), !Xm && (0, Fm.jsx)(Ym.f, {
+            children: TD("tutorial:back")
+          }), !mD && (0, SD.jsx)(nD.h, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, em.f)(Qm)
+              (0, yD.f)(aD)
             },
             padDefaultFocus: !0,
-            children: nm(gm ? "tutorial:done" : "tutorial:next")
-          }), !gm && (0, Fm.jsx)(Ym.g, {
+            children: TD(vD ? "tutorial:done" : "tutorial:next")
+          }), !vD && (0, SD.jsx)(nD.i, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, em.m)(xm)
+              (0, yD.k)(ED)
             },
-            children: nm("tutorial:skip")
+            children: TD("tutorial:skip")
           })]
         })]
       })
     }
-    const Jm = 6;
+    const WD = 6;
 
-    function Am(mm) {
+    function wD(DD) {
       let {
-        rect: xm,
-        margin: Qm
-      } = mm;
-      const am = Math.max(0, xm.top - Qm),
-        Xm = xm.bottom + Qm,
-        Om = Math.max(0, xm.left - Qm),
-        nm = xm.right + Qm;
-      return (0, Fm.jsxs)(Fm.Fragment, {
-        children: [(0, Fm.jsx)("div", {
+        rect: ED,
+        margin: aD
+      } = DD;
+      const cD = Math.max(0, ED.top - aD),
+        mD = ED.bottom + aD,
+        kD = Math.max(0, ED.left - aD),
+        TD = ED.right + aD;
+      return (0, SD.jsxs)(SD.Fragment, {
+        children: [(0, SD.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
             top: 0,
             left: 0,
             right: 0,
-            height: am
+            height: cD
           }
-        }), (0, Fm.jsx)("div", {
+        }), (0, SD.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: Xm,
+            top: mD,
             left: 0,
             right: 0,
             bottom: 0
           }
-        }), (0, Fm.jsx)("div", {
+        }), (0, SD.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: am,
+            top: cD,
             left: 0,
-            width: Om,
-            height: Xm - am
+            width: kD,
+            height: mD - cD
           }
-        }), (0, Fm.jsx)("div", {
+        }), (0, SD.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: am,
-            left: nm,
+            top: cD,
+            left: TD,
             right: 0,
-            height: Xm - am
+            height: mD - cD
           }
         })]
       })
     }
 
-    function Zm(mm) {
+    function MD(DD) {
       let {
-        target: xm,
-        placement: Qm,
-        boxRef: am,
-        className: Ym,
-        spotlight: Km = !0,
-        spotlightMargin: ym = Jm,
-        children: em
-      } = mm;
+        target: ED,
+        placement: aD,
+        boxRef: cD,
+        className: nD,
+        spotlight: ID = !0,
+        spotlightMargin: uD = WD,
+        children: yD
+      } = DD;
       const {
-        getArrowProps: bm,
-        getTooltipProps: Vm,
-        setTooltipRef: Dm,
-        setTriggerRef: um,
-        update: Pm
-      } = (0, gm.d)({
-        placement: Qm,
+        getArrowProps: CD,
+        getTooltipProps: FD,
+        setTooltipRef: jD,
+        setTriggerRef: VD,
+        update: eD
+      } = (0, vD.c)({
+        placement: aD,
         trigger: null,
         visible: !0,
         interactive: !0,
         closeOnOutsideClick: !1,
-        offset: [0, ym]
+        offset: [0, uD]
       });
-      (0, Om.useLayoutEffect)((() => {
-        um(xm)
-      }), [xm, um]);
-      const tm = function(mm, xm) {
-        const [Qm, am] = (0, Om.useState)(null);
-        return (0, Om.useEffect)((() => {
-          if (!xm || !mm) return void am(null);
-          let Qm = 0,
-            Xm = null;
-          const Om = () => {
-            const xm = mm.getBoundingClientRect();
-            Xm && xm.left === Xm.left && xm.top === Xm.top && xm.width === Xm.width && xm.height === Xm.height || (Xm = xm, am(xm)), Qm = requestAnimationFrame(Om)
+      (0, kD.useLayoutEffect)((() => {
+        VD(ED)
+      }), [ED, VD]);
+      const bD = function(DD, ED) {
+        const [aD, cD] = (0, kD.useState)(null);
+        return (0, kD.useEffect)((() => {
+          if (!ED || !DD) return void cD(null);
+          let aD = 0,
+            mD = null;
+          const kD = () => {
+            const ED = DD.getBoundingClientRect();
+            mD && ED.left === mD.left && ED.top === mD.top && ED.width === mD.width && ED.height === mD.height || (mD = ED, cD(ED)), aD = requestAnimationFrame(kD)
           };
-          return Om(), () => {
-            cancelAnimationFrame(Qm)
+          return kD(), () => {
+            cancelAnimationFrame(aD)
           }
-        }), [mm, xm]), Qm
-      }(xm, Km);
-      (0, Om.useEffect)((() => {
-        null === Pm || void 0 === Pm || Pm()
-      }), [tm, Pm]), (0, Om.useEffect)((() => {
-        if (Km || !xm || !Pm) return;
-        const mm = new ResizeObserver((() => {
-          Pm()
+        }), [DD, ED]), aD
+      }(ED, ID);
+      (0, kD.useEffect)((() => {
+        null === eD || void 0 === eD || eD()
+      }), [bD, eD]), (0, kD.useEffect)((() => {
+        if (ID || !ED || !eD) return;
+        const DD = new ResizeObserver((() => {
+          eD()
         }));
-        return mm.observe(xm), xm.parentElement && mm.observe(xm.parentElement), () => {
-          mm.disconnect()
+        return DD.observe(ED), ED.parentElement && DD.observe(ED.parentElement), () => {
+          DD.disconnect()
         }
-      }), [xm, Km, Pm]), (0, Om.useEffect)((() => {
-        Km && (null === xm || void 0 === xm || xm.scrollIntoView({
+      }), [ED, ID, eD]), (0, kD.useEffect)((() => {
+        ID && (null === ED || void 0 === ED || ED.scrollIntoView({
           block: "nearest",
           inline: "nearest"
         }))
-      }), [xm, Km]);
-      const Zm = (0, Om.useCallback)((mm => {
-        Dm(mm), am && (am.current = mm)
-      }), [Dm, am]);
-      return (0, nm.createPortal)((0, Fm.jsxs)(Fm.Fragment, {
-        children: [tm && (0, Fm.jsx)(Am, {
-          rect: tm,
-          margin: ym
-        }), (0, Fm.jsxs)("div", {
-          ref: Zm,
-          ...Vm({
-            className: Xm()("tooltip-container SmallTextLight TutorialStep", Ym)
+      }), [ED, ID]);
+      const MD = (0, kD.useCallback)((DD => {
+        jD(DD), cD && (cD.current = DD)
+      }), [jD, cD]);
+      return (0, TD.createPortal)((0, SD.jsxs)(SD.Fragment, {
+        children: [bD && (0, SD.jsx)(wD, {
+          rect: bD,
+          margin: uD
+        }), (0, SD.jsxs)("div", {
+          ref: MD,
+          ...FD({
+            className: mD()("tooltip-container SmallTextLight TutorialStep", nD)
           }),
-          children: [em, (0, Fm.jsx)("div", {
-            ...bm({
+          children: [yD, (0, SD.jsx)("div", {
+            ...CD({
               className: "tooltip-arrow"
             })
           })]
         })]
-      }), (0, cm.o)())
+      }), (0, sD.k)())
     }
-    const km = (0, Om.forwardRef)((function(mm, xm) {
+    const AD = (0, kD.forwardRef)((function(DD, ED) {
       let {
-        placement: Qm = "right",
-        children: am,
-        ...Xm
-      } = mm;
-      const nm = Dm(Xm),
-        gm = (0, Om.useRef)(null),
-        Ym = (0, Om.useRef)(null);
-      Pm(Xm, nm, gm, Ym);
-      const [cm, Km] = (0, Om.useState)(null), ym = am.ref, em = (0, Om.useCallback)((mm => {
-        Ym.current = mm, Km(mm), Vm(xm, mm), Vm(ym, mm)
-      }), [xm, ym]);
-      return (0, Fm.jsxs)(Fm.Fragment, {
-        children: [(0, Om.cloneElement)(am, {
-          ref: em
-        }), nm && (0, Fm.jsx)(Zm, {
-          target: cm,
-          placement: Qm,
-          boxRef: gm,
-          children: (0, Fm.jsx)(tm, {
-            ...Xm
+        placement: aD = "right",
+        children: cD,
+        ...mD
+      } = DD;
+      const TD = jD(mD),
+        vD = (0, kD.useRef)(null),
+        nD = (0, kD.useRef)(null);
+      eD(mD, TD, vD, nD);
+      const [sD, ID] = (0, kD.useState)(null), uD = cD.ref, yD = (0, kD.useCallback)((DD => {
+        nD.current = DD, ID(DD), FD(ED, DD), FD(uD, DD)
+      }), [ED, uD]);
+      return (0, SD.jsxs)(SD.Fragment, {
+        children: [(0, kD.cloneElement)(cD, {
+          ref: yD
+        }), TD && (0, SD.jsx)(MD, {
+          target: sD,
+          placement: aD,
+          boxRef: vD,
+          children: (0, SD.jsx)(bD, {
+            ...mD
           })
         })]
       })
     }));
 
-    function om(mm) {
-      const xm = Dm(mm),
-        Qm = (0, Om.useRef)(null);
-      return Pm(mm, xm, Qm, null), xm ? (0, nm.createPortal)((0, Fm.jsx)("div", {
+    function PD(DD) {
+      const ED = jD(DD),
+        aD = (0, kD.useRef)(null);
+      return eD(DD, ED, aD, null), ED ? (0, TD.createPortal)((0, SD.jsx)("div", {
         className: "TutorialCentreBackdrop",
-        children: (0, Fm.jsx)("div", {
-          ref: Qm,
+        children: (0, SD.jsx)("div", {
+          ref: aD,
           className: "tooltip-container SmallTextLight TutorialStep TutorialCentreStep",
-          children: (0, Fm.jsx)(tm, {
-            ...mm
+          children: (0, SD.jsx)(bD, {
+            ...DD
           })
         })
-      }), (0, cm.o)()) : null
+      }), (0, sD.k)()) : null
     }
   },
-  65780: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => cm,
-      f: () => am,
-      h: () => gm,
-      i: () => Xm,
-      m: () => nm
+  66227: (DD, ED, aD) => {
+    aD.d(ED, {
+      c: () => sD,
+      e: () => cD,
+      h: () => vD,
+      j: () => mD,
+      l: () => TD
     });
-    const am = 1.001,
-      Xm = .501,
-      Om = .025,
-      nm = .75;
-    const gm = .08,
-      Ym = 4;
+    const cD = 1.001,
+      mD = .501,
+      kD = .025,
+      TD = .75;
+    const vD = .08,
+      nD = 4;
 
-    function cm() {
-      const mm = Xm,
-        xm = Om,
-        Qm = mm - xm / 2,
-        am = (2 * mm - 2 * xm) / (2 * Ym - 1),
-        nm = [];
-      for (const Xm of [-Qm, Qm])
-        for (const Om of [-Qm, Qm])
-          for (let Qm = 0; Qm < Ym; Qm++) {
-            const gm = -mm + xm + am * (2 * Qm + .5);
-            nm.push([am, xm, xm, gm, Xm, Om]), nm.push([xm, am, xm, Xm, gm, Om]), nm.push([xm, xm, am, Xm, Om, gm])
+    function sD() {
+      const DD = mD,
+        ED = kD,
+        aD = DD - ED / 2,
+        cD = (2 * DD - 2 * ED) / (2 * nD - 1),
+        TD = [];
+      for (const mD of [-aD, aD])
+        for (const kD of [-aD, aD])
+          for (let aD = 0; aD < nD; aD++) {
+            const vD = -DD + ED + cD * (2 * aD + .5);
+            TD.push([cD, ED, ED, vD, mD, kD]), TD.push([ED, cD, ED, mD, vD, kD]), TD.push([ED, ED, cD, mD, kD, vD])
           }
-      for (const Xm of [-Qm, Qm])
-        for (const mm of [-Qm, Qm])
-          for (const am of [-Qm, Qm]) nm.push([xm, xm, xm, Xm, mm, am]);
-      return nm
+      for (const mD of [-aD, aD])
+        for (const DD of [-aD, aD])
+          for (const cD of [-aD, aD]) TD.push([ED, ED, ED, mD, DD, cD]);
+      return TD
     }
   },
-  66320: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => gm,
-      f: () => Ym,
-      g: () => nm,
-      k: () => cm,
-      l: () => Km
+  66756: (DD, ED, aD) => {
+    aD.d(ED, {
+      c: () => vD,
+      d: () => nD,
+      f: () => TD,
+      j: () => sD,
+      k: () => ID
     });
-    var am = Qm(66325),
-      Xm = Qm(65784);
-    const Om = .35,
-      nm = {
+    var cD = aD(66765),
+      mD = aD(66229);
+    const kD = .35,
+      TD = {
         size: .9,
         alpha: .35,
         crossed: !1
       },
-      gm = {
+      vD = {
         size: 1.04,
         alpha: .45,
         crossed: !0
       },
-      Ym = [.95, .2, .15];
-    class cm {
+      nD = [.95, .2, .15];
+    class sD {
       constructor() {
         this.groups = []
       }
-      add(mm, xm, Qm, Xm, Om) {
-        let nm = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : am.d;
-        for (const am of this.groups)
-          if (em(am, Xm, Om)) return am.cells.push(mm, xm, Qm), void am.boxes.push(nm);
+      add(DD, ED, aD, mD, kD) {
+        let TD = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : cD.d;
+        for (const cD of this.groups)
+          if (yD(cD, mD, kD)) return cD.cells.push(DD, ED, aD), void cD.boxes.push(TD);
         this.groups.push({
-          rgb: Xm,
-          look: Om,
-          cells: [mm, xm, Qm],
-          boxes: [nm]
+          rgb: mD,
+          look: kD,
+          cells: [DD, ED, aD],
+          boxes: [TD]
         })
       }
       toArray() {
         return this.groups
       }
     }
-    class Km {
-      constructor(mm) {
-        this.api = mm, this.shown = []
+    class ID {
+      constructor(DD) {
+        this.api = DD, this.shown = []
       }
-      show(mm) {
-        const xm = [];
-        for (const Qm of mm) {
-          const mm = this.shown.findIndex((mm => {
+      show(DD) {
+        const ED = [];
+        for (const aD of DD) {
+          const DD = this.shown.findIndex((DD => {
             let {
-              group: xm
-            } = mm;
-            return em(xm, Qm.rgb, Qm.look) && Fm(xm, Qm)
-          })); - 1 === mm ? xm.push(this.build(Qm)) : (xm.push(this.shown[mm]), this.shown.splice(mm, 1))
+              group: ED
+            } = DD;
+            return yD(ED, aD.rgb, aD.look) && SD(ED, aD)
+          })); - 1 === DD ? ED.push(this.build(aD)) : (ED.push(this.shown[DD]), this.shown.splice(DD, 1))
         }
-        this.dispose(), this.shown = xm
+        this.dispose(), this.shown = ED
       }
       dispose() {
         for (const {
-            meshes: mm
+            meshes: DD
           }
           of this.shown)
-          for (const xm of mm) this.api.disposeGameMesh(xm);
+          for (const ED of DD) this.api.disposeGameMesh(ED);
         this.shown = []
       }
-      build(mm) {
+      build(DD) {
         const {
-          rgb: xm,
-          look: Qm,
-          boxes: am
-        } = mm, nm = [xm[0] + (1 - xm[0]) * Om, xm[1] + (1 - xm[1]) * Om, xm[2] + (1 - xm[2]) * Om], gm = [this.buildMesh(mm.cells, xm, Qm.alpha, ((mm, xm, Xm, Om) => {
-          ym(mm, xm, Xm, am[Om], Qm.size, !1)
-        })), this.buildMesh(mm.cells, nm, Qm.alpha, ((mm, xm, Xm, Om) => {
-          ym(mm, xm, Xm, am[Om], Qm.size, !0)
+          rgb: ED,
+          look: aD,
+          boxes: cD
+        } = DD, TD = [ED[0] + (1 - ED[0]) * kD, ED[1] + (1 - ED[1]) * kD, ED[2] + (1 - ED[2]) * kD], vD = [this.buildMesh(DD.cells, ED, aD.alpha, ((DD, ED, mD, kD) => {
+          uD(DD, ED, mD, cD[kD], aD.size, !1)
+        })), this.buildMesh(DD.cells, TD, aD.alpha, ((DD, ED, mD, kD) => {
+          uD(DD, ED, mD, cD[kD], aD.size, !0)
         }))];
-        return Qm.crossed && gm.push(this.buildMesh(mm.cells, xm, .9, ((mm, xm, am) => {
-          (0, Xm.o)(mm, xm, am, Qm.size + .01, .12)
+        return aD.crossed && vD.push(this.buildMesh(DD.cells, ED, .9, ((DD, ED, cD) => {
+          (0, mD.j)(DD, ED, cD, aD.size + .01, .12)
         }))), {
-          group: mm,
-          meshes: gm
+          group: DD,
+          meshes: vD
         }
       }
-      buildMesh(mm, xm, Qm, am) {
-        const Xm = [mm[0], mm[1], mm[2]],
-          Om = [],
-          nm = [];
-        for (let gm = 0; gm < mm.length; gm += 3) am(Om, nm, [mm[gm] - Xm[0] + .5, mm[gm + 1] - Xm[1] + .5, mm[gm + 2] - Xm[2] + .5], gm / 3);
+      buildMesh(DD, ED, aD, cD) {
+        const mD = [DD[0], DD[1], DD[2]],
+          kD = [],
+          TD = [];
+        for (let vD = 0; vD < DD.length; vD += 3) cD(kD, TD, [DD[vD] - mD[0] + .5, DD[vD + 1] - mD[1] + .5, DD[vD + 2] - mD[2] + .5], vD / 3);
         return this.api.createGameMesh({
-          positions: Om,
-          indices: nm
+          positions: kD,
+          indices: TD
         }, {
-          rgb: [xm[0], xm[1], xm[2]],
-          alpha: Qm
-        }, Xm)
+          rgb: [ED[0], ED[1], ED[2]],
+          alpha: aD
+        }, mD)
       }
     }
 
-    function ym(mm, xm, Qm, am, Om, nm) {
-      for (let gm = 0; gm < am.length; gm += 6) {
-        const Ym = [0, 0, 0],
-          cm = [0, 0, 0];
-        for (let mm = 0; mm < 3; mm++) Ym[mm] = Qm[mm] + ((am[gm + mm] + am[gm + mm + 3]) / 2 - .5) * Om, cm[mm] = (am[gm + mm + 3] - am[gm + mm]) * Om;
-        (0, Xm.i)(mm, xm, Ym, cm, nm)
+    function uD(DD, ED, aD, cD, kD, TD) {
+      for (let vD = 0; vD < cD.length; vD += 6) {
+        const nD = [0, 0, 0],
+          sD = [0, 0, 0];
+        for (let DD = 0; DD < 3; DD++) nD[DD] = aD[DD] + ((cD[vD + DD] + cD[vD + DD + 3]) / 2 - .5) * kD, sD[DD] = (cD[vD + DD + 3] - cD[vD + DD]) * kD;
+        (0, mD.g)(DD, ED, nD, sD, TD)
       }
     }
 
-    function em(mm, xm, Qm) {
-      return mm.rgb[0] === xm[0] && mm.rgb[1] === xm[1] && mm.rgb[2] === xm[2] && mm.look === Qm
+    function yD(DD, ED, aD) {
+      return DD.rgb[0] === ED[0] && DD.rgb[1] === ED[1] && DD.rgb[2] === ED[2] && DD.look === aD
     }
 
-    function Fm(mm, xm) {
-      if (mm.cells.length !== xm.cells.length) return !1;
-      for (let Qm = 0; Qm < mm.cells.length; Qm++)
-        if (mm.cells[Qm] !== xm.cells[Qm]) return !1;
-      return mm.boxes.every(((mm, Qm) => mm === xm.boxes[Qm]))
+    function SD(DD, ED) {
+      if (DD.cells.length !== ED.cells.length) return !1;
+      for (let aD = 0; aD < DD.cells.length; aD++)
+        if (DD.cells[aD] !== ED.cells[aD]) return !1;
+      return DD.boxes.every(((DD, aD) => DD === ED.boxes[aD]))
     }
   },
-  66331: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      default: () => DX
+  66771: (DD, ED, aD) => {
+    aD.r(ED), aD.d(ED, {
+      default: () => Vm
     });
-    const am = [0, 90, 180, 270],
-      Xm = "plotsBlueprintRequest";
-    var Om = Qm(54),
-      nm = Qm(5094),
-      gm = Qm(16),
-      Ym = Qm(1920),
-      cm = Qm(2662),
-      Km = Qm(1469),
-      ym = Qm(1349),
-      em = Qm.n(ym),
-      Fm = Qm(2162),
-      bm = Qm(43266),
-      Vm = Qm(42764),
-      Dm = Qm(1835),
-      um = Qm(2873),
-      Pm = Qm(2659),
-      tm = Qm(6771),
-      Jm = Qm(2403);
+    const cD = [0, 90, 180, 270],
+      mD = "plotsBlueprintRequest";
+    var kD = aD(70),
+      TD = aD(4997),
+      vD = aD(25),
+      nD = aD(2e3),
+      sD = aD(2740),
+      ID = aD(1522),
+      uD = aD(1399),
+      yD = aD.n(uD),
+      SD = aD(2238),
+      CD = aD(43601),
+      FD = aD(43128),
+      jD = aD(1911),
+      VD = aD(2915),
+      eD = aD(2734),
+      bD = aD(6790),
+      WD = aD(2478);
 
-    function Am() {}
-    const Zm = (0, Om.createContext)({
+    function wD() {}
+    const MD = (0, kD.createContext)({
       hint: null,
-      journalRef: Am,
-      placementCardRef: Am,
-      buildRef: Am
+      journalRef: wD,
+      placementCardRef: wD,
+      buildRef: wD
     });
-    var km = Qm(23);
-    const om = [
+    var AD = aD(28);
+    const PD = [
         ["farm_hut", "farm_house", "farm_barn"],
         ["rusticHome_tent", "rusticHome_cabin", "rusticHome_house"],
         ["market_stand", "market_stall", "market_shop"],
         ["castle_wall", "castle_gate", "castle_tower"]
       ],
-      Sm = {
+      ND = {
         farm_hut: {
           displayName: {
             translationKey: "plotsGame:blueprintFarmHut"
@@ -534,18 +534,18 @@ export const modules = {
           tier: "large"
         }
       },
-      Tm = ["small", "medium", "large"].flatMap((mm => om.flat().filter((xm => Sm[xm].tier === mm))));
+      GD = ["small", "medium", "large"].flatMap((DD => PD.flat().filter((ED => ND[ED].tier === DD))));
 
-    function rm(mm) {
-      return Sm[mm]
+    function tD(DD) {
+      return ND[DD]
     }
-    const dm = new Map(om.flatMap((mm => mm.slice(1).map(((xm, Qm) => [xm, mm[Qm]])))));
+    const KD = new Map(PD.flatMap((DD => DD.slice(1).map(((ED, aD) => [ED, DD[aD]])))));
 
-    function sm(mm) {
-      var xm;
-      return null !== (xm = dm.get(mm)) && void 0 !== xm ? xm : null
+    function HD(DD) {
+      var ED;
+      return null !== (ED = KD.get(DD)) && void 0 !== ED ? ED : null
     }
-    const Gm = {
+    const QD = {
       farm_hut: {
         key: "plotsGame:journalNoteFarmHut",
         firstBuild: !0
@@ -568,50 +568,50 @@ export const modules = {
       }
     };
 
-    function fm(mm, xm) {
-      const Qm = new Set(mm),
-        am = function(mm) {
-          const xm = new Set(mm);
-          return new Set(Tm.filter((mm => {
-            const Qm = sm(mm);
-            return null === Qm || xm.has(Qm)
+    function rD(DD, ED) {
+      const aD = new Set(DD),
+        cD = function(DD) {
+          const ED = new Set(DD);
+          return new Set(GD.filter((DD => {
+            const aD = HD(DD);
+            return null === aD || ED.has(aD)
           })))
-        }(Qm);
-      return Tm.map((mm => {
-        const Xm = mm === xm;
-        if (Qm.has(mm)) return {
-          id: mm,
-          active: Xm,
+        }(aD);
+      return GD.map((DD => {
+        const mD = DD === ED;
+        if (aD.has(DD)) return {
+          id: DD,
+          active: mD,
           note: null,
           state: "completed",
           unlockedBy: null
         };
-        const Om = Gm[mm],
-          nm = void 0 === Om || Om.firstBuild && Qm.size > 0 ? null : Om.key;
-        return am.has(mm) ? {
-          id: mm,
-          active: Xm,
-          note: nm,
+        const kD = QD[DD],
+          TD = void 0 === kD || kD.firstBuild && aD.size > 0 ? null : kD.key;
+        return cD.has(DD) ? {
+          id: DD,
+          active: mD,
+          note: TD,
           state: "open",
           unlockedBy: null
         } : {
-          id: mm,
-          active: Xm,
-          note: nm,
+          id: DD,
+          active: mD,
+          note: TD,
           state: "locked",
-          unlockedBy: sm(mm)
+          unlockedBy: HD(DD)
         }
       }))
     }
-    const hm = "plotsJournalChanged";
-    class Um {
-      constructor(mm, xm) {
-        this.api = mm, this.placement = xm, this.pages = null, this.openRequested = null, this.openedOffered = !1, this.reported = new Set, this.onOpened = () => {
+    const qD = "plotsJournalChanged";
+    class BD {
+      constructor(DD, ED) {
+        this.api = DD, this.placement = ED, this.pages = null, this.openRequested = null, this.openedOffered = !1, this.reported = new Set, this.onOpened = () => {
           this.placement.stop(), this.report(this.openedOffered ? "journal_offered" : "journal_opened"), this.openedOffered = !1
-        }, this.build = mm => {
-          this.placement.start(mm), (0, nm.p)()
+        }, this.build = DD => {
+          this.placement.start(DD), (0, TD.n)()
         }, this.putAway = () => {
-          this.api.sendMessageToServer(Xm, {
+          this.api.sendMessageToServer(mD, {
             plotsBlueprintAction: "plotsCancel"
           })
         }
@@ -619,64 +619,64 @@ export const modules = {
       getPages() {
         return this.pages
       }
-      Dy(mm) {
-        let [, xm, Qm] = mm;
-        this.pages = fm(xm, Qm), km.k.LK(hm, this.pages, !0)
+      Wy(DD) {
+        let [, ED, aD] = DD;
+        this.pages = rD(ED, aD), AD.l.Ou(qD, this.pages, !0)
       }
-      openFromServer(mm) {
-        let [, xm] = mm;
-        this.openRequested = xm, this.Py()
+      openFromServer(DD) {
+        let [, ED] = DD;
+        this.openRequested = ED, this.My()
       }
-      Py() {
-        const mm = this.openRequested;
-        null === mm || gm.e.get("loadingOverlayVisible") || (this.openRequested = null, null === this.pages || (0, Fm.s)() || (0, Jm.isTypingInInput)() || null !== this.placement.getView() || (this.openedOffered = mm, (0, nm.G)()))
+      My() {
+        const DD = this.openRequested;
+        null === DD || vD.d.get("loadingOverlayVisible") || (this.openRequested = null, null === this.pages || (0, SD.t)() || (0, WD.isTypingInInput)() || null !== this.placement.getView() || (this.openedOffered = DD, (0, TD.F)()))
       }
-      report(mm) {
-        this.reported.has(mm) || (this.reported.add(mm), this.api.sendMessageToServer(Xm, {
+      report(DD) {
+        this.reported.has(DD) || (this.reported.add(DD), this.api.sendMessageToServer(mD, {
           plotsBlueprintAction: "plotsReport",
-          plotsReportStep: mm
+          plotsReportStep: DD
         }))
       }
     }
-    var Nm = Qm(1375);
-    const wm = "KeyJ";
+    var JD = aD(1435);
+    const RD = "KeyJ";
 
-    function Im(mm) {
+    function XD(DD) {
       let {
-        journal: xm
-      } = mm;
-      const Qm = (0, Ym.h)(hm, xm.getPages()),
+        journal: ED
+      } = DD;
+      const aD = (0, nD.i)(qD, ED.getPages()),
         {
-          isTouchScreen: am
-        } = (0, gm.s)(["isTouchScreen"]),
+          isTouchScreen: cD
+        } = (0, vD.n)(["isTouchScreen"]),
         {
-          t: Xm
-        } = (0, Km.A)(),
-        cm = (0, Om.useContext)(Zm),
-        ym = null !== Qm;
-      return (0, Om.useEffect)((() => ym ? (0, bm.c)(wm) : void 0), [ym]), (0, tm.c)((mm => ym && mm.code === wm && !mm.repeat && !(0, Jm.isTypingInInput)()), (mm => {
-        (0, Fm.S)(mm, !0, nm.G)
-      })), null === Qm ? null : (0, Nm.jsx)(Vm.c, {
+          t: mD
+        } = (0, ID.H)(),
+        sD = (0, kD.useContext)(MD),
+        uD = null !== aD;
+      return (0, kD.useEffect)((() => uD ? (0, CD.d)(RD) : void 0), [uD]), (0, bD.c)((DD => uD && DD.code === RD && !DD.repeat && !(0, WD.isTypingInInput)()), (DD => {
+        (0, SD.X)(DD, !0, TD.F)
+      })), null === aD ? null : (0, JD.jsx)(FD.e, {
         placement: "topRight",
-        children: (0, Nm.jsx)("div", {
+        children: (0, JD.jsx)("div", {
           className: "PlotsJournalButtonContainer",
-          children: (0, Nm.jsxs)("button", {
-            ref: cm.journalRef,
+          children: (0, JD.jsxs)("button", {
+            ref: sD.journalRef,
             type: "button",
-            className: em()("PlotsJournalButton SmallTextBold", {
-              Touch: am
+            className: yD()("PlotsJournalButton SmallTextBold", {
+              Touch: cD
             }),
-            onClick: nm.G,
-            children: [(0, Nm.jsx)("span", {
+            onClick: TD.F,
+            children: [(0, JD.jsx)("span", {
               className: "PlotsJournalButtonIcon",
-              children: (0, Nm.jsx)(um.d, {
+              children: (0, JD.jsx)(VD.e, {
                 itemName: "Book",
                 amount: 0
               })
-            }), Xm("plotsGame:journalButton"), !am && (0, Nm.jsx)(Pm.d, {
+            }), mD("plotsGame:journalButton"), !cD && (0, JD.jsx)(eD.e, {
               className: "PlotsJournalButtonKey",
-              keyCode: wm
-            }), "openJournal" === cm.hint && (0, Nm.jsx)(Dm.d, {
+              keyCode: RD
+            }), "openJournal" === sD.hint && (0, JD.jsx)(jD.e, {
               name: "hand-point-left",
               className: "SmallTextBold TouchTutorialIcon HandLeftAnim PlotsJournalButtonHand"
             })]
@@ -684,13 +684,13 @@ export const modules = {
         })
       })
     }
-    var Em = Qm(10442);
-    const Bm = [0, 90, 180, 270],
-      pm = /^(meta\|rot\d)\|([lrud]+)$/,
-      lm = "nesw",
-      Mm = /^meta\|([nesw]*)\|?(Stacked)?$/,
-      im = ["nx", "px", "ny", "py", "nz", "pz"],
-      Wm = [
+    var oD = aD(10504);
+    const LD = [0, 90, 180, 270],
+      xD = /^(meta\|rot\d)\|([lrud]+)$/,
+      iD = "nesw",
+      zD = /^meta\|([nesw]*)\|?(Stacked)?$/,
+      fD = ["nx", "px", "ny", "py", "nz", "pz"],
+      lD = [
         [-1, 0, 0],
         [1, 0, 0],
         [0, -1, 0],
@@ -698,160 +698,160 @@ export const modules = {
         [0, 0, -1],
         [0, 0, 1]
       ],
-      jm = /^meta\|conn\|([a-z_]+)$/;
+      hD = /^meta\|conn\|([a-z_]+)$/;
 
-    function qm(mm, xm, Qm) {
-      const am = new Set(mm.split("_").map((mm => {
-        const [am, Xm, Om] = Wm[im.indexOf(mm)];
-        let [nm, gm] = [am, Om];
-        Qm && ([nm, gm] = [gm, nm]);
-        for (let Qm = 0; Qm < xm; Qm++)[nm, gm] = [-gm, nm];
-        return Wm.findIndex((mm => mm[0] === nm && mm[1] === Xm && mm[2] === gm))
+    function YD(DD, ED, aD) {
+      const cD = new Set(DD.split("_").map((DD => {
+        const [cD, mD, kD] = lD[fD.indexOf(DD)];
+        let [TD, vD] = [cD, kD];
+        aD && ([TD, vD] = [vD, TD]);
+        for (let aD = 0; aD < ED; aD++)[TD, vD] = [-vD, TD];
+        return lD.findIndex((DD => DD[0] === TD && DD[1] === mD && DD[2] === vD))
       })));
-      return im.filter(((mm, xm) => am.has(xm))).join("_")
+      return fD.filter(((DD, ED) => cD.has(ED))).join("_")
     }
-    const zm = /^(meta\|rot\d(?:\|Up|\|Down)?)\|conn\|([a-z_]+)$/,
-      Lm = /(?:^| )Glass Pane$/,
-      Cm = /^Patterned .+ Glass Pane$/,
-      Rm = /^meta\|([xz])(?:\|([a-z_]+))?$/,
-      Hm = /^meta\|arms\|([a-z_]+)(?:\|([xz]))?$/,
-      mx = {
+    const UD = /^(meta\|rot\d(?:\|Up|\|Down)?)\|conn\|([a-z_]+)$/,
+      pD = /(?:^| )Glass Pane$/,
+      gD = /^Patterned .+ Glass Pane$/,
+      ZD = /^meta\|([xz])(?:\|([a-z_]+))?$/,
+      OD = /^meta\|arms\|([a-z_]+)(?:\|([xz]))?$/,
+      dD = {
         x: "ny_py_nz_pz",
         z: "nx_px_ny_py"
       };
 
-    function xx(mm) {
-      const xm = mm.split("_").filter((mm => !mm.endsWith("y")));
-      return 2 !== xm.length ? void 0 : xm[0][0] === xm[1][0] ? "z" : "x"
+    function DE(DD) {
+      const ED = DD.split("_").filter((DD => !DD.endsWith("y")));
+      return 2 !== ED.length ? void 0 : ED[0][0] === ED[1][0] ? "z" : "x"
     }
-    const Qx = function(mm) {
-      const xm = new WeakMap;
-      return (Qm, am) => {
-        let Xm = xm.get(Qm);
-        return void 0 === Xm && (Xm = mm(Qm, am), xm.set(Qm, Xm)), Xm
+    const EE = function(DD) {
+      const ED = new WeakMap;
+      return (aD, cD) => {
+        let mD = ED.get(aD);
+        return void 0 === mD && (mD = DD(aD, cD), ED.set(aD, mD)), mD
       }
-    }((mm => new ax(mm)));
-    class ax {
-      constructor(mm) {
-        this.blockMetadata = mm, this.blockIdMappings = new Map, this.maxBlockId = void 0;
-        const xm = new Set(Object.keys(mm).map((xm => mm[xm].id)));
-        xm.add(0), this.maxBlockId = Math.max(...xm)
+    }((DD => new aE(DD)));
+    class aE {
+      constructor(DD) {
+        this.blockMetadata = DD, this.blockIdMappings = new Map, this.maxBlockId = void 0;
+        const ED = new Set(Object.keys(DD).map((ED => DD[ED].id)));
+        ED.add(0), this.maxBlockId = Math.max(...ED)
       }
       static
-      for (mm) {
-        return Qx(mm)
+      for (DD) {
+        return EE(DD)
       }
-      getBlockIdMapping(mm, xm) {
-        const Qm = this.getBlockIdMappingKey(mm, xm);
-        let am = this.blockIdMappings.get(Qm);
-        return void 0 === am && Bm.includes(mm) && (am = this.createBlockIdMapping(this.blockMetadata, this.maxBlockId, mm, xm), this.blockIdMappings.set(Qm, am)), am
+      getBlockIdMapping(DD, ED) {
+        const aD = this.getBlockIdMappingKey(DD, ED);
+        let cD = this.blockIdMappings.get(aD);
+        return void 0 === cD && LD.includes(DD) && (cD = this.createBlockIdMapping(this.blockMetadata, this.maxBlockId, DD, ED), this.blockIdMappings.set(aD, cD)), cD
       }
-      turnBlockId(mm, xm, Qm) {
-        return this.mapBlockId(this.blockMetadata[mm], xm, this.getRotationMapping(xm, Qm), Qm)
+      turnBlockId(DD, ED, aD) {
+        return this.mapBlockId(this.blockMetadata[DD], ED, this.getRotationMapping(ED, aD), aD)
       }
-      getBlockIdMappingKey(mm, xm) {
-        return `r${mm}|m${Number(xm)}`
+      getBlockIdMappingKey(DD, ED) {
+        return `r${DD}|m${Number(ED)}`
       }
-      createBlockIdMapping(mm, xm, Qm, am) {
-        const Xm = new Uint16Array(xm + 1),
-          Om = this.getRotationMapping(Qm, am);
-        for (const nm in mm) {
-          const xm = mm[nm];
-          Xm[xm.id] = this.mapBlockId(xm, Qm, Om, am)
+      createBlockIdMapping(DD, ED, aD, cD) {
+        const mD = new Uint16Array(ED + 1),
+          kD = this.getRotationMapping(aD, cD);
+        for (const TD in DD) {
+          const ED = DD[TD];
+          mD[ED.id] = this.mapBlockId(ED, aD, kD, cD)
         }
-        return Xm
+        return mD
       }
-      getRotationMapping(mm, xm) {
-        const Qm = Math.round(mm / 90),
-          am = new Uint8Array(4);
-        for (let Xm = 0; Xm < 4; Xm++) am[Xm] = (4 + Xm - Qm) % 4;
-        if (xm) {
-          let mm = am[0];
-          am[0] = am[1], am[1] = mm, mm = am[2], am[2] = am[3], am[3] = mm
+      getRotationMapping(DD, ED) {
+        const aD = Math.round(DD / 90),
+          cD = new Uint8Array(4);
+        for (let mD = 0; mD < 4; mD++) cD[mD] = (4 + mD - aD) % 4;
+        if (ED) {
+          let DD = cD[0];
+          cD[0] = cD[1], cD[1] = DD, DD = cD[2], cD[2] = cD[3], cD[3] = DD
         }
-        return am
+        return cD
       }
-      mapBlockId(mm, xm, Qm, am) {
-        var Xm, Om, nm, gm;
+      mapBlockId(DD, ED, aD, cD) {
+        var mD, kD, TD, vD;
         const {
-          blockMetadata: Ym
-        } = this, cm = Math.round(xm / 90), {
-          id: Km,
-          meta: ym
-        } = mm, {
-          rot: em,
-          rootName: Fm,
-          metaStr: bm
-        } = ym;
-        let Vm;
-        const [, Dm, um] = null !== (Xm = Mm.exec(bm)) && void 0 !== Xm ? Xm : [], Pm = !0 === (null === (Om = Ym[Fm]) || void 0 === Om ? void 0 : Om.connectedTexture) ? null === (nm = jm.exec(bm)) || void 0 === nm ? void 0 : nm[1] : void 0, tm = !0 === (null === (gm = Ym[Fm]) || void 0 === gm ? void 0 : gm.connectedTexture) ? zm.exec(bm) : null;
-        if (null !== tm) {
-          var Jm, Am, Zm;
-          const [, mm, Xm] = tm, Om = `${Fm}|${mm}`, nm = Ym[Fm], gm = null !== (Jm = Ym[Om]) && void 0 !== Jm ? Jm : nm.rootMetaDesc === Om ? nm : void 0, ym = void 0 === gm ? void 0 : Ym[this.mapBlockId(gm, xm, Qm, am)], em = null === ym || void 0 === ym ? void 0 : ym.name;
-          Vm = null !== (Am = null === (Zm = Ym[`${void 0===em||em.includes("|meta|")?em:`${em}|meta|rot1`}|conn|${qm(Xm,cm,am)}`]) || void 0 === Zm ? void 0 : Zm.id) && void 0 !== Am ? Am : Km
-        } else if (Lm.test(Fm)) {
-          var km, om;
-          Vm = null !== (km = null === (om = Ym[function(mm, xm, Qm, am) {
-            var Xm, Om;
-            const nm = mm => (Number(am) + Qm) % 2 === 0 ? mm : "x" === mm ? "z" : "x",
-              [, gm, Ym] = null !== (Xm = Hm.exec(xm)) && void 0 !== Xm ? Xm : [];
-            if (void 0 !== gm) {
-              const xm = qm(gm, Qm, am),
-                Xm = null !== Ym && void 0 !== Ym ? Ym : xx(gm),
-                Om = Xm && nm(Xm);
-              return `${mm}|meta|arms|${xm}${Om===xx(xm)?"":`|${Om}`}`
+          blockMetadata: nD
+        } = this, sD = Math.round(ED / 90), {
+          id: ID,
+          meta: uD
+        } = DD, {
+          rot: yD,
+          rootName: SD,
+          metaStr: CD
+        } = uD;
+        let FD;
+        const [, jD, VD] = null !== (mD = zD.exec(CD)) && void 0 !== mD ? mD : [], eD = !0 === (null === (kD = nD[SD]) || void 0 === kD ? void 0 : kD.connectedTexture) ? null === (TD = hD.exec(CD)) || void 0 === TD ? void 0 : TD[1] : void 0, bD = !0 === (null === (vD = nD[SD]) || void 0 === vD ? void 0 : vD.connectedTexture) ? UD.exec(CD) : null;
+        if (null !== bD) {
+          var WD, wD, MD;
+          const [, DD, mD] = bD, kD = `${SD}|${DD}`, TD = nD[SD], vD = null !== (WD = nD[kD]) && void 0 !== WD ? WD : TD.rootMetaDesc === kD ? TD : void 0, uD = void 0 === vD ? void 0 : nD[this.mapBlockId(vD, ED, aD, cD)], yD = null === uD || void 0 === uD ? void 0 : uD.name;
+          FD = null !== (wD = null === (MD = nD[`${void 0===yD||yD.includes("|meta|")?yD:`${yD}|meta|rot1`}|conn|${YD(mD,sD,cD)}`]) || void 0 === MD ? void 0 : MD.id) && void 0 !== wD ? wD : ID
+        } else if (pD.test(SD)) {
+          var AD, PD;
+          FD = null !== (AD = null === (PD = nD[function(DD, ED, aD, cD) {
+            var mD, kD;
+            const TD = DD => (Number(cD) + aD) % 2 === 0 ? DD : "x" === DD ? "z" : "x",
+              [, vD, nD] = null !== (mD = OD.exec(ED)) && void 0 !== mD ? mD : [];
+            if (void 0 !== vD) {
+              const ED = YD(vD, aD, cD),
+                mD = null !== nD && void 0 !== nD ? nD : DE(vD),
+                kD = mD && TD(mD);
+              return `${DD}|meta|arms|${ED}${kD===DE(ED)?"":`|${kD}`}`
             }
-            const [, cm = "z", Km] = null !== (Om = Rm.exec(xm)) && void 0 !== Om ? Om : [], ym = nm(cm);
-            if (Cm.test(mm)) return "z" === ym ? mm : `${mm}|meta|x`;
-            const em = null !== Km && void 0 !== Km ? Km : mx[cm],
-              Fm = "none" === em ? "" : qm(em, Qm, am);
-            return "z" === ym && Fm === mx.z ? mm : `${mm}|meta|${ym}|${""===Fm?"none":Fm}`
-          }(Fm, bm, cm, am)]) || void 0 === om ? void 0 : om.id) && void 0 !== km ? km : Km
-        } else if (void 0 !== Pm) {
-          var Sm, Tm;
-          Vm = null !== (Sm = null === (Tm = Ym[`${Fm}|meta|conn|${qm(Pm,cm,am)}`]) || void 0 === Tm ? void 0 : Tm.id) && void 0 !== Sm ? Sm : Km
-        } else if (void 0 !== Dm) {
-          var rm, dm;
-          Vm = null !== (rm = null === (dm = Ym[`${Fm}|meta|${[lm.split("").filter(((mm,xm)=>Dm.split("").some((mm=>{const Qm=lm.indexOf(mm);return((am?3-Qm:Qm)+cm)%4===xm})))).join(""),um].filter(Boolean).join("|")}`]) || void 0 === dm ? void 0 : dm.id) && void 0 !== rm ? rm : Km
-        } else if (null === em) Vm = Km;
+            const [, sD = "z", ID] = null !== (kD = ZD.exec(ED)) && void 0 !== kD ? kD : [], uD = TD(sD);
+            if (gD.test(DD)) return "z" === uD ? DD : `${DD}|meta|x`;
+            const yD = null !== ID && void 0 !== ID ? ID : dD[sD],
+              SD = "none" === yD ? "" : YD(yD, aD, cD);
+            return "z" === uD && SD === dD.z ? DD : `${DD}|meta|${uD}|${""===SD?"none":SD}`
+          }(SD, CD, sD, cD)]) || void 0 === PD ? void 0 : PD.id) && void 0 !== AD ? AD : ID
+        } else if (void 0 !== eD) {
+          var ND, GD;
+          FD = null !== (ND = null === (GD = nD[`${SD}|meta|conn|${YD(eD,sD,cD)}`]) || void 0 === GD ? void 0 : GD.id) && void 0 !== ND ? ND : ID
+        } else if (void 0 !== jD) {
+          var tD, KD;
+          FD = null !== (tD = null === (KD = nD[`${SD}|meta|${[iD.split("").filter(((DD,ED)=>jD.split("").some((DD=>{const aD=iD.indexOf(DD);return((cD?3-aD:aD)+sD)%4===ED})))).join(""),VD].filter(Boolean).join("|")}`]) || void 0 === KD ? void 0 : KD.id) && void 0 !== tD ? tD : ID
+        } else if (null === yD) FD = ID;
         else {
-          var sm, Gm, fm;
-          const mm = Qm[em - 1] + 1;
-          let xm = bm.replace(`rot${em}`, `rot${mm}`);
-          am && ym.stairsCorner && (xm = xm.replace(/(Left|Right)$/, (mm => "Left" === mm ? "Right" : "Left"))), am && "Chest" === Fm && (xm = xm.replace(/\|(left|right)$/, ((mm, xm) => "left" === xm ? "|right" : "|left"))), am && "door" === (null === (sm = Ym[Fm]) || void 0 === sm ? void 0 : sm.model) && (xm = xm.endsWith("|right") ? xm.slice(0, -6) : `${xm}|right`);
-          const Xm = pm.exec(xm);
-          if (am && null !== Xm) {
-            const mm = "lrud".split("").filter((mm => Xm[2].includes("l" === mm ? "r" : "r" === mm ? "l" : mm)));
-            xm = `${Xm[1]}|${mm.join("")}`
+          var HD, QD, rD;
+          const DD = aD[yD - 1] + 1;
+          let ED = CD.replace(`rot${yD}`, `rot${DD}`);
+          cD && uD.stairsCorner && (ED = ED.replace(/(Left|Right)$/, (DD => "Left" === DD ? "Right" : "Left"))), cD && "Chest" === SD && (ED = ED.replace(/\|(left|right)$/, ((DD, ED) => "left" === ED ? "|right" : "|left"))), cD && "door" === (null === (HD = nD[SD]) || void 0 === HD ? void 0 : HD.model) && (ED = ED.endsWith("|right") ? ED.slice(0, -6) : `${ED}|right`);
+          const mD = xD.exec(ED);
+          if (cD && null !== mD) {
+            const DD = "lrud".split("").filter((DD => mD[2].includes("l" === DD ? "r" : "r" === DD ? "l" : DD)));
+            ED = `${mD[1]}|${DD.join("")}`
           }
-          const Om = `${Fm}|${xm}`;
-          if (Vm = null !== (Gm = null === (fm = Ym[Om]) || void 0 === fm ? void 0 : fm.id) && void 0 !== Gm ? Gm : null, null === Vm) {
-            const mm = Ym[Fm];
-            Vm = mm.rootMetaDesc === Om ? mm.id : Km
+          const kD = `${SD}|${ED}`;
+          if (FD = null !== (QD = null === (rD = nD[kD]) || void 0 === rD ? void 0 : rD.id) && void 0 !== QD ? QD : null, null === FD) {
+            const DD = nD[SD];
+            FD = DD.rootMetaDesc === kD ? DD.id : ID
           }
         }
-        return Vm
+        return FD
       }
     }
 
-    function Xx(mm, xm, Qm) {
+    function cE(DD, ED, aD) {
       let {
-        xRotationMappedOrigin: am,
-        shouldSwapXZ: Xm
-      } = Qm;
-      const Om = Xm ? xm : mm;
-      return null === am ? Om : am - Om
+        xRotationMappedOrigin: cD,
+        shouldSwapXZ: mD
+      } = aD;
+      const kD = mD ? ED : DD;
+      return null === cD ? kD : cD - kD
     }
 
-    function Ox(mm, xm, Qm) {
+    function mE(DD, ED, aD) {
       let {
-        zRotationMappedOrigin: am,
-        shouldSwapXZ: Xm
-      } = Qm;
-      const Om = Xm ? mm : xm;
-      return null === am ? Om : am - Om
+        zRotationMappedOrigin: cD,
+        shouldSwapXZ: mD
+      } = aD;
+      const kD = mD ? DD : ED;
+      return null === cD ? kD : cD - kD
     }
-    const nx = {
+    const kE = {
         farm_hut: {
           size: [7, 7, 7],
           palette: ["Aspen Wood Planks", "Messy Stone", "Barkless Aspen Log", "Red Planks", "Glass", "Barkless Pine Log", "Maple Wood Planks", "Smooth Stone"],
@@ -913,302 +913,302 @@ export const modules = {
           layers: ["aaaaaaaaa accccccca accccccca accccccca accccccca accccccca accccccca accccccca aaaaaaaaa", "bbbb.bbbb b.......b b.......b b.......b b.......b b.......b b.......b b.....f.b bbbbbbbbb", "abbb.bbba b.......b b.......b b.......b b.......b b.......b b.......b b.....f.b abbbbbbba", "bbbbabbbb b.......b b.......b b.......b b.......b b.......b b.......b b.....f.b bbbbbbbbb", "abbbbbbba bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccfcb abbbbbbba", "bbbbabbbb b.......b b.......b b.......b a.......a b.......b b.......b b.....f.b bbbbabbbb", "abbb.bbba b.......b b.......b b.......b ......... b.......b b.......b b.....f.b abbb.bbba", "bbbbabbbb b.......b b.......b b.......b a.......a b.......b b.......b b.....f.b bbbbabbbb", "abbbbbbba bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccfcb abbbbbbba", "bbbbabbbb b.......b b.......b b.......b a.......a b.......b b.......b b.....f.b bbbbabbbb", "abbb.bbba b.......b b.......b b.......b ......... b.......b b.......b b.....f.b abbb.bbba", "bbbbabbbb b.......b b.......b b.......b a.......a b.......b b.......b b.....f.b bbbbabbbb", "abbbbbbba bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccccb bcccccfcb abbbbbbba", "bbbbbbbbb b.......b b.......b b.......b b...d...b b.......b b.......b b.......b bbbbbbbbb", "ab.bbb.ba b.......b ......... b.......b b...d...b b.......b ......... b.......b ab.bbb.ba", "......... ......... ......... ......... ....d.... ......... ......... ......... .........", "......... ......... ......... ......... ....d.... ......... ......... ......... .........", "......... ......... ......... ......... ....deee. ......... ......... ......... .........", "......... ......... ......... ......... ....deee. ......... ......... ......... .........", "......... ......... ......... ......... ....a.... ......... ......... ......... ........."]
         }
       },
-      gx = new Map;
+      TE = new Map;
 
-    function Yx(mm, xm) {
-      const Qm = `${mm}|${xm}`;
-      let am = gx.get(Qm);
-      if (void 0 === am) {
+    function vE(DD, ED) {
+      const aD = `${DD}|${ED}`;
+      let cD = TE.get(aD);
+      if (void 0 === cD) {
         const {
-          size: Xm,
-          palette: Om,
-          layers: nm
-        } = nx[mm], gm = 90 === xm || 270 === xm, [Ym, cm] = gm ? [Xm[2], Xm[0]] : [Xm[0], Xm[2]], Km = function(mm, xm, Qm) {
-          let am = null,
-            Xm = null,
-            Om = !1;
-          switch (mm) {
+          size: mD,
+          palette: kD,
+          layers: TD
+        } = kE[DD], vD = 90 === ED || 270 === ED, [nD, sD] = vD ? [mD[2], mD[0]] : [mD[0], mD[2]], ID = function(DD, ED, aD) {
+          let cD = null,
+            mD = null,
+            kD = !1;
+          switch (DD) {
             case 0:
               break;
             case 90:
-              am = xm - 1, Om = !0;
+              cD = ED - 1, kD = !0;
               break;
             case 180:
-              am = xm - 1, Xm = Qm - 1;
+              cD = ED - 1, mD = aD - 1;
               break;
             case 270:
-              Xm = Qm - 1, Om = !0;
+              mD = aD - 1, kD = !0;
               break;
             default:
-              throw new Error(`Invalid rotation: ${mm}`)
+              throw new Error(`Invalid rotation: ${DD}`)
           }
           return {
-            xRotationMappedOrigin: am,
-            zRotationMappedOrigin: Xm,
-            shouldSwapXZ: Om
+            xRotationMappedOrigin: cD,
+            zRotationMappedOrigin: mD,
+            shouldSwapXZ: kD
           }
-        }(xm, Ym, cm), ym = ax.for(Em.k), em = Om.map((mm => (0, Em.j)(ym.turnBlockId((0, Em.l)(mm), xm, !1)))), Fm = [];
-        nm.forEach(((mm, xm) => {
-          mm.split(" ").forEach(((mm, Qm) => {
-            for (let am = 0; am < mm.length; am++)
-              if ("." !== mm[am]) {
-                const Xm = [Xx(am, Qm, Km), xm, Ox(am, Qm, Km)];
-                Fm.push({
-                  offset: Xm,
-                  block: em[mm.charCodeAt(am) - "a".charCodeAt(0)]
+        }(ED, nD, sD), uD = aE.for(oD.m), yD = kD.map((DD => (0, oD.i)(uD.turnBlockId((0, oD.q)(DD), ED, !1)))), SD = [];
+        TD.forEach(((DD, ED) => {
+          DD.split(" ").forEach(((DD, aD) => {
+            for (let cD = 0; cD < DD.length; cD++)
+              if ("." !== DD[cD]) {
+                const mD = [cE(cD, aD, ID), ED, mE(cD, aD, ID)];
+                SD.push({
+                  offset: mD,
+                  block: yD[DD.charCodeAt(cD) - "a".charCodeAt(0)]
                 })
               }
           }))
-        })), am = {
-          size: [Ym, Xm[1], cm],
-          cells: Fm
-        }, gx.set(Qm, am)
+        })), cD = {
+          size: [nD, mD[1], sD],
+          cells: SD
+        }, TE.set(aD, cD)
       }
-      return am
+      return cD
     }
-    const vx = "plotsBuildProgressChanged",
-      cx = new Map;
+    const nE = "plotsBuildProgressChanged",
+      sE = new Map;
 
-    function Kx(mm, xm, Qm) {
-      let am = 0,
-        Xm = 0;
-      return function(mm) {
-        let xm = cx.get(mm);
-        if (void 0 === xm) {
-          const am = [];
+    function IE(DD, ED, aD) {
+      let cD = 0,
+        mD = 0;
+      return function(DD) {
+        let ED = sE.get(DD);
+        if (void 0 === ED) {
+          const cD = [];
           for (const {
-              offset: xm
+              offset: ED
             }
-            of Yx(mm, 0).cells) {
-            var Qm;
-            am[xm[1]] = (null !== (Qm = am[xm[1]]) && void 0 !== Qm ? Qm : 0) + 1
+            of vE(DD, 0).cells) {
+            var aD;
+            cD[ED[1]] = (null !== (aD = cD[ED[1]]) && void 0 !== aD ? aD : 0) + 1
           }
-          xm = am, cx.set(mm, xm)
+          ED = cD, sE.set(DD, ED)
         }
-        return xm
-      }(mm).forEach(((mm, Qm) => {
-        am += mm, Qm > xm && (Xm += mm)
+        return ED
+      }(DD).forEach(((DD, aD) => {
+        cD += DD, aD > ED && (mD += DD)
       })), {
-        id: mm,
-        filled: am - Xm - Qm,
-        total: am
+        id: DD,
+        filled: cD - mD - aD,
+        total: cD
       }
     }
-    class yx {
+    class uE {
       constructor() {
         this.shown = null, this.topOpen = 0, this.progress = null
       }
       get() {
         return this.progress
       }
-      show(mm) {
-        this.shown = mm, this.topOpen = 0, null === mm && this.LK(null)
+      show(DD) {
+        this.shown = DD, this.topOpen = 0, null === DD && this.Ou(null)
       }
-      update(mm, xm, Qm) {
-        const am = this.shown;
-        null !== am && (mm >= xm && (this.topOpen = Qm), this.LK(Kx(am.id, xm - am.y, mm >= xm ? Qm : this.topOpen + Qm)))
+      update(DD, ED, aD) {
+        const cD = this.shown;
+        null !== cD && (DD >= ED && (this.topOpen = aD), this.Ou(IE(cD.id, ED - cD.y, DD >= ED ? aD : this.topOpen + aD)))
       }
-      LK(mm) {
-        const xm = this.progress;
-        (null === mm || void 0 === mm ? void 0 : mm.id) === (null === xm || void 0 === xm ? void 0 : xm.id) && (null === mm || void 0 === mm ? void 0 : mm.filled) === (null === xm || void 0 === xm ? void 0 : xm.filled) && (null === mm || void 0 === mm ? void 0 : mm.total) === (null === xm || void 0 === xm ? void 0 : xm.total) || (this.progress = mm, km.k.LK(vx, mm, !0))
+      Ou(DD) {
+        const ED = this.progress;
+        (null === DD || void 0 === DD ? void 0 : DD.id) === (null === ED || void 0 === ED ? void 0 : ED.id) && (null === DD || void 0 === DD ? void 0 : DD.filled) === (null === ED || void 0 === ED ? void 0 : ED.filled) && (null === DD || void 0 === DD ? void 0 : DD.total) === (null === ED || void 0 === ED ? void 0 : ED.total) || (this.progress = DD, AD.l.Ou(nE, DD, !0))
       }
     }
-    const ex = "plotsPlotChanged",
-      Fx = "plotsGuideChanged",
-      bx = "plotsGuideDone";
-    class Vx {
+    const yE = "plotsPlotChanged",
+      SE = "plotsGuideChanged",
+      CE = "plotsGuideDone";
+    class FE {
       constructor() {
         this.plot = ["none"], this.guide = ["none"]
       }
       getPlot() {
         return this.plot
       }
-      receivePlot(mm) {
-        this.plot = mm, km.k.LK(ex, mm, !0)
+      receivePlot(DD) {
+        this.plot = DD, AD.l.Ou(yE, DD, !0)
       }
       getGuide() {
         return this.guide
       }
-      receiveGuide(mm) {
-        this.guide = mm, km.k.LK(Fx, mm, !0)
+      receiveGuide(DD) {
+        this.guide = DD, AD.l.Ou(SE, DD, !0)
       }
       receiveGuideDone() {
-        km.k.LK(bx, void 0, !0)
+        AD.l.Ou(CE, void 0, !0)
       }
     }
-    var Dx = Qm(1541),
-      ux = Qm(66269),
-      Px = Qm(39508),
-      tx = Qm(1963);
+    var jE = aD(1606),
+      VE = aD(66695),
+      eE = aD(39822),
+      bE = aD(2036);
 
-    function Jx(mm) {
+    function WE(DD) {
       let {
-        onSkip: xm,
-        className: Qm
-      } = mm;
+        onSkip: ED,
+        className: aD
+      } = DD;
       const {
-        t: am
-      } = (0, Km.A)();
-      return (0, Nm.jsx)("button", {
+        t: cD
+      } = (0, ID.H)();
+      return (0, JD.jsx)("button", {
         type: "button",
-        className: em()("PlotsGuideSkipButton", Qm),
-        ...(0, tx.e)(xm, "pointerup"),
-        children: am("tutorial:skip")
+        className: yD()("PlotsGuideSkipButton", aD),
+        ...(0, bE.g)(ED, "pointerup"),
+        children: cD("tutorial:skip")
       })
     }
 
-    function Ax(mm) {
+    function wE(DD) {
       let {
-        target: xm,
-        placement: Qm,
-        spotlight: am = null,
-        children: Xm
-      } = mm;
+        target: ED,
+        placement: aD,
+        spotlight: cD = null,
+        children: mD
+      } = DD;
       const {
-        t: nm
-      } = (0, Km.A)(), gm = (0, Om.useRef)(xm);
-      return gm.current = xm, (0, Dx.w)("popup", gm, null === am ? null : am.onSkip, null !== am, null, "controller:menusSkipTutorial"), (0, Nm.jsxs)(Px.f, {
-        target: xm,
-        placement: Qm,
-        className: em()("PlotsGuideBubble", {
-          Passive: null === am
+        t: TD
+      } = (0, ID.H)(), vD = (0, kD.useRef)(ED);
+      return vD.current = ED, (0, jE.v)("popup", vD, null === cD ? null : cD.onSkip, null !== cD, null, "controller:menusSkipTutorial"), (0, JD.jsxs)(eE.h, {
+        target: ED,
+        placement: aD,
+        className: yD()("PlotsGuideBubble", {
+          Passive: null === cD
         }),
-        spotlight: null !== am,
+        spotlight: null !== cD,
         spotlightMargin: 30,
-        children: [(0, Nm.jsxs)("div", {
+        children: [(0, JD.jsxs)("div", {
           className: "PlotsGuideBubbleHeader",
-          children: [(0, Nm.jsx)("img", {
+          children: [(0, JD.jsx)("img", {
             className: "PlotsGuideBubblePortrait",
-            src: ux,
+            src: VE,
             alt: "",
             draggable: !1
-          }), (0, Nm.jsx)("span", {
+          }), (0, JD.jsx)("span", {
             className: "PlotsGuideBubbleSpeaker",
-            children: nm("plotsGame:maverickName")
-          }), null !== am && (0, Nm.jsx)(Jx, {
-            onSkip: am.onSkip
+            children: TD("plotsGame:maverickName")
+          }), null !== cD && (0, JD.jsx)(WE, {
+            onSkip: cD.onSkip
           })]
-        }), (0, Nm.jsx)("p", {
+        }), (0, JD.jsx)("p", {
           className: "PlotsGuideBubbleText",
-          children: Xm
+          children: mD
         })]
       })
     }
 
-    function Zx(mm) {
+    function ME(DD) {
       let {
-        className: xm,
-        icon: Qm,
-        title: am,
-        children: Xm
-      } = mm;
-      return (0, Nm.jsxs)("div", {
-        className: em()("PlotsCard", xm),
+        className: ED,
+        icon: aD,
+        title: cD,
+        children: mD
+      } = DD;
+      return (0, JD.jsxs)("div", {
+        className: yD()("PlotsCard", ED),
         role: "status",
         "data-passing-over-row": "",
-        children: [(0, Nm.jsx)("span", {
+        children: [(0, JD.jsx)("span", {
           className: "PlotsCardIcon",
-          children: (0, Nm.jsx)(Dm.d, {
-            name: Qm
+          children: (0, JD.jsx)(jD.e, {
+            name: aD
           })
-        }), (0, Nm.jsxs)("div", {
+        }), (0, JD.jsxs)("div", {
           className: "PlotsCardBody",
-          children: [(0, Nm.jsx)("div", {
+          children: [(0, JD.jsx)("div", {
             className: "PlotsCardTitle SmallTextBold",
-            children: am
-          }), Xm]
+            children: cD
+          }), mD]
         })]
       })
     }
 
-    function kx(mm) {
+    function AE(DD) {
       let {
-        progress: xm,
-        goal: Qm
-      } = mm;
-      const am = Math.min(xm, Qm);
-      return (0, Nm.jsxs)("div", {
+        progress: ED,
+        goal: aD
+      } = DD;
+      const cD = Math.min(ED, aD);
+      return (0, JD.jsxs)("div", {
         className: "PlotsProgress",
-        children: [(0, Nm.jsx)("div", {
+        children: [(0, JD.jsx)("div", {
           className: "PlotsProgressBar",
           role: "progressbar",
           "aria-valuemin": 0,
-          "aria-valuemax": Qm,
-          "aria-valuenow": am,
-          children: (0, Nm.jsx)("div", {
+          "aria-valuemax": aD,
+          "aria-valuenow": cD,
+          children: (0, JD.jsx)("div", {
             className: "PlotsProgressBarFill",
             style: {
-              transform: `scaleX(${am/Qm})`
+              transform: `scaleX(${cD/aD})`
             }
           })
-        }), (0, Nm.jsxs)("span", {
+        }), (0, JD.jsxs)("span", {
           className: "PlotsProgressCount",
-          children: [am, "/", Qm]
+          children: [cD, "/", aD]
         })]
       })
     }
 
-    function ox(mm) {
+    function PE(DD) {
       let {
-        progress: xm,
-        guide: Qm
-      } = mm;
+        progress: ED,
+        guide: aD
+      } = DD;
       const {
-        t: am
-      } = (0, Km.A)(), {
-        isTouchScreen: Xm
-      } = (0, gm.s)(["isTouchScreen"]), Om = xm.filled < 5;
-      return (0, Nm.jsxs)(Nm.Fragment, {
-        children: [(Om || xm.total - xm.filled <= 5) && (0, Nm.jsx)("div", {
+        t: cD
+      } = (0, ID.H)(), {
+        isTouchScreen: mD
+      } = (0, vD.n)(["isTouchScreen"]), kD = ED.filled < 5;
+      return (0, JD.jsxs)(JD.Fragment, {
+        children: [(kD || ED.total - ED.filled <= 5) && (0, JD.jsx)("div", {
           className: "PlotsGuideHandLayer",
-          children: (0, Nm.jsx)("div", {
-            ref: Qm.bindHand,
+          children: (0, JD.jsx)("div", {
+            ref: aD.bindHand,
             className: "PlotsGuideHand",
-            children: (0, Nm.jsx)(Dm.d, {
+            children: (0, JD.jsx)(jD.e, {
               name: "hand-point-left",
               className: "SmallTextBold TouchTutorialIcon"
             })
           })
-        }), (0, Nm.jsx)(Vm.c, {
+        }), (0, JD.jsx)(FD.e, {
           placement: "bottom",
-          children: (0, Nm.jsxs)(Zx, {
+          children: (0, JD.jsxs)(ME, {
             icon: "hammer",
-            title: am(rm(xm.id).displayName.translationKey),
-            children: [Om && (0, Nm.jsx)("div", {
+            title: cD(tD(ED.id).displayName.translationKey),
+            children: [kD && (0, JD.jsx)("div", {
               className: "PlotsCardHint SmallTextLight",
-              children: Xm ? am("plotsGame:guideBuildTouch") : Sx(am)
-            }), (0, Nm.jsx)(kx, {
-              progress: xm.filled,
-              goal: xm.total
+              children: mD ? cD("plotsGame:guideBuildTouch") : NE(cD)
+            }), (0, JD.jsx)(AE, {
+              progress: ED.filled,
+              goal: ED.total
             })]
           })
         })]
       })
     }
 
-    function Sx(mm) {
-      const xm = cm.t["alt-fire"][0];
-      return "Mouse3" === xm ? mm("plotsGame:guideBuildRightClick") : mm("plotsGame:guideBuildKeys", {
-        key: (0, cm.k)(xm)
+    function NE(DD) {
+      const ED = sD.C["alt-fire"][0];
+      return "Mouse3" === ED ? DD("plotsGame:guideBuildRightClick") : DD("plotsGame:guideBuildKeys", {
+        key: (0, sD.r)(ED)
       })
     }
 
-    function Tx() {
-      return (0, Nm.jsx)("div", {
+    function GE() {
+      return (0, JD.jsx)("div", {
         className: "PlotsGuideDragHand",
-        children: (0, Nm.jsx)(Dm.d, {
+        children: (0, JD.jsx)(jD.e, {
           name: "hand-back-point-up",
           className: "SmallTextBold TouchTutorialIcon"
         })
       })
     }
-    var rx = Qm(1351),
-      dx = Qm(1361),
-      sx = Qm(1582),
-      Gx = Qm(6199),
-      fx = Qm(45703),
-      hx = Qm(10470);
-    const Ux = [
+    var tE = aD(1407),
+      KE = aD(1415),
+      HE = aD(1645),
+      QE = aD(6175),
+      rE = aD(46164),
+      qE = aD(10543);
+    const BE = [
       [1, 0, 0],
       [-1, 0, 0],
       [0, 0, 1],
@@ -1216,45 +1216,45 @@ export const modules = {
       [0, 1, 0],
       [0, -1, 0]
     ];
-    var Nx = Qm(10482),
-      wx = Qm(65775),
-      Ix = Qm(10480);
-    const Ex = {
+    var JE = aD(10559),
+      RE = aD(66225),
+      XE = aD(10551);
+    const oE = {
       1: [0, -1],
       2: [-1, 0],
       3: [0, 1],
       4: [1, 0]
     };
 
-    function Bx(mm) {
-      let [xm, Qm] = mm;
-      return [-Qm, xm]
+    function LE(DD) {
+      let [ED, aD] = DD;
+      return [-aD, ED]
     }
 
-    function px(mm, xm) {
-      return mm[0] === xm[0] && mm[1] === xm[1]
+    function xE(DD, ED) {
+      return DD[0] === ED[0] && DD[1] === ED[1]
     }
 
-    function lx(mm, xm) {
-      return mm[0] * xm[0] + mm[1] * xm[1] === 0
+    function iE(DD, ED) {
+      return DD[0] * ED[0] + DD[1] * ED[1] === 0
     }
-    const Mx = [
+    const zE = [
       [1, 0, 0],
       [-1, 0, 0],
       [0, 0, 1],
       [0, 0, -1]
     ];
-    var ix = Qm(10515);
+    var fE = aD(10585);
 
-    function Wx(mm, xm, Qm, am, Xm) {
-      return xm < ix.s || xm >= ix.s + ix.w || Math.floor(mm / ix.A) === Math.floor(am / ix.A) && Math.floor(Qm / ix.A) === Math.floor(Xm / ix.A)
+    function lE(DD, ED, aD, cD, mD) {
+      return ED < fE.o || ED >= fE.o + fE.r || Math.floor(DD / fE.z) === Math.floor(cD / fE.z) && Math.floor(aD / fE.z) === Math.floor(mD / fE.z)
     }
-    const jx = "Splitter",
-      qx = "Sorting Gate",
-      zx = new Set(ix.K),
-      Lx = new Set([...ix.K, "Belt Loader", "Fast Loader", qx]),
-      Cx = new Set(ix.y),
-      Rx = [
+    const hE = "Splitter",
+      YE = "Sorting Gate",
+      UE = new Set(fE.O),
+      pE = new Set([...fE.O, "Belt Loader", "Fast Loader", YE]),
+      gE = new Set(fE.v),
+      ZE = [
         [1, 0, 0],
         [-1, 0, 0],
         [0, 0, 1],
@@ -1263,387 +1263,387 @@ export const modules = {
         [0, -1, 0]
       ];
 
-    function Hx(mm) {
-      var xm, Qm;
-      return null !== (xm = null === (Qm = Em.k[mm]) || void 0 === Qm ? void 0 : Qm.meta.rootName) && void 0 !== xm ? xm : ""
+    function OE(DD) {
+      var ED, aD;
+      return null !== (ED = null === (aD = oD.m[DD]) || void 0 === aD ? void 0 : aD.meta.rootName) && void 0 !== ED ? ED : ""
     }
 
-    function mQ(mm) {
-      return Hx(mm) === ix.j && (0, ix.S)(Em.k[mm].name)
+    function dE(DD) {
+      return OE(DD) === fE.i && (0, fE.Z)(oD.m[DD].name)
     }
-    var xQ = Qm(10476),
-      QQ = Qm(10497);
-    const aQ = [
+    var Da = aD(10549),
+      Ea = aD(10571);
+    const aa = [
       [1, 0, 0],
       [-1, 0, 0],
       [0, 0, 1],
       [0, 0, -1]
     ];
 
-    function XQ(mm) {
-      var xm, Qm;
-      const am = null === (xm = Em.k[mm]) || void 0 === xm ? void 0 : xm.meta;
-      return (null === am || void 0 === am ? void 0 : am.rootName) !== QQ.q ? null : {
-        rot: null !== (Qm = am.rot) && void 0 !== Qm ? Qm : 1,
-        half: (0, QQ.i)(am.rootName, am.metaStr)
+    function ca(DD) {
+      var ED, aD;
+      const cD = null === (ED = oD.m[DD]) || void 0 === ED ? void 0 : ED.meta;
+      return (null === cD || void 0 === cD ? void 0 : cD.rootName) !== Ea.k ? null : {
+        rot: null !== (aD = cD.rot) && void 0 !== aD ? aD : 1,
+        half: (0, Ea.e)(cD.rootName, cD.metaStr)
       }
     }
 
-    function OQ(mm, xm, Qm, am) {
-      return XQ(mm(xm, Qm, am))
+    function ma(DD, ED, aD, cD) {
+      return ca(DD(ED, aD, cD))
     }
 
-    function nQ(mm, xm) {
-      return null !== xm ? (0, QQ.e)(QQ.q, mm, xm) : 1 === mm ? QQ.q : `${QQ.q}|meta|rot${mm}`
+    function ka(DD, ED) {
+      return null !== ED ? (0, Ea.b)(Ea.k, DD, ED) : 1 === DD ? Ea.k : `${Ea.k}|meta|rot${DD}`
     }
 
-    function gQ(mm, xm, Qm, am, Xm) {
+    function Ta(DD, ED, aD, cD, mD) {
       let {
-        rot: Om,
-        half: nm
-      } = Xm;
-      const [gm, Ym] = (0, QQ.o)(Om, nm), cm = OQ(mm, xm + gm, Qm, am + Ym);
-      return null !== cm && cm.rot === Om && cm.half === QQ.s[nm]
+        rot: kD,
+        half: TD
+      } = mD;
+      const [vD, nD] = (0, Ea.j)(kD, TD), sD = ma(DD, ED + vD, aD, cD + nD);
+      return null !== sD && sD.rot === kD && sD.half === Ea.m[TD]
     }
 
-    function YQ(mm, xm, Qm, am, Xm) {
-      return null === Xm.half || !gQ(mm, xm, Qm, am, Xm)
+    function va(DD, ED, aD, cD, mD) {
+      return null === mD.half || !Ta(DD, ED, aD, cD, mD)
     }
-    var vQ = Qm(10542),
-      cQ = Qm(65755),
-      KQ = Qm(10546);
-    const yQ = [0, 1, 4, 5];
+    var na = aD(10608),
+      sa = aD(66204),
+      Ia = aD(10610);
+    const ua = [0, 1, 4, 5];
 
-    function eQ(mm, xm, Qm, am) {
-      return 0 !== xm && (Qm ? function(mm, xm) {
-        return xm === KQ.n || void 0 === (0, cQ.u)(mm) || (0, cQ.c)(mm) === (0, KQ.N)(xm)
-      }(mm, xm) : !am || void 0 === (0, cQ.u)(mm) || xm === KQ.n)
+    function ya(DD, ED, aD, cD) {
+      return 0 !== ED && (aD ? function(DD, ED) {
+        return ED === Ia.o || void 0 === (0, sa.u)(DD) || (0, sa.h)(DD) === (0, Ia.L)(ED)
+      }(DD, ED) : !cD || void 0 === (0, sa.u)(DD) || ED === Ia.o)
     }
 
-    function FQ(mm, xm, Qm, am, Xm, Om) {
-      let nm = 0;
-      for (const gm of yQ) {
-        const [Ym, cm, Km] = vQ.h[gm], ym = mm(xm + Ym, Qm + cm, am + Km), em = (0, cQ.h)(ym);
-        if (0 === em || (0, cQ.o)(ym) !== Xm) continue;
-        const Fm = 1 << (1 ^ gm),
-          bm = em === KQ.n ? (0, cQ.k)(ym) : (0, KQ.J)(em, 0),
-          Vm = em === KQ.n || void 0 === (0, cQ.u)(ym) || 0 !== ((0, cQ.c)(ym) & Fm),
-          Dm = em !== KQ.n || 0 !== (Om & 1 << gm);
-        bm & Fm && Vm && Dm && (nm |= 1 << gm)
+    function Sa(DD, ED, aD, cD, mD, kD) {
+      let TD = 0;
+      for (const vD of ua) {
+        const [nD, sD, ID] = na.g[vD], uD = DD(ED + nD, aD + sD, cD + ID), yD = (0, sa.n)(uD);
+        if (0 === yD || (0, sa.r)(uD) !== mD) continue;
+        const SD = 1 << (1 ^ vD),
+          CD = yD === Ia.o ? (0, sa.q)(uD) : (0, Ia.H)(yD, 0),
+          FD = yD === Ia.o || void 0 === (0, sa.u)(uD) || 0 !== ((0, sa.h)(uD) & SD),
+          jD = yD !== Ia.o || 0 !== (kD & 1 << vD);
+        CD & SD && FD && jD && (TD |= 1 << vD)
       }
-      return nm
+      return TD
     }
 
-    function bQ(mm, xm, Qm, am) {
-      return mm.find((mm => {
+    function Ca(DD, ED, aD, cD) {
+      return DD.find((DD => {
         let {
-          pos: Xm
-        } = mm;
-        return Xm[0] === xm && Xm[1] === Qm && Xm[2] === am
+          pos: mD
+        } = DD;
+        return mD[0] === ED && mD[1] === aD && mD[2] === cD
       }))
     }
 
-    function VQ(mm, xm, Qm, am, Xm) {
-      const Om = (0, cQ.c)(Xm),
-        nm = (0, cQ.g)(Xm);
-      if ((Om & nm) === nm) return Xm;
-      let gm = Om;
-      return vQ.h.forEach(((Om, Ym) => {
-        let [cm, Km, ym] = Om;
-        if (0 === (gm & nm & 1 << Ym)) return;
-        const em = mm(xm + cm, Qm + Km, am + ym);
-        (0, cQ.y)(em, Xm) || function(mm, xm, Qm) {
-          const am = (0, cQ.o)(mm);
-          return 0 === (KQ.o & 1 << Qm) && void 0 !== am && (0, cQ.o)(xm) === am && 0 !== ((0, cQ.k)(xm) & 1 << (0, vQ.l)(Qm))
-        }(Xm, em, Ym) || (gm &= ~(1 << Ym))
-      })), gm === Om ? Xm : (0, cQ.v)(Xm, gm)
+    function Fa(DD, ED, aD, cD, mD) {
+      const kD = (0, sa.h)(mD),
+        TD = (0, sa.k)(mD);
+      if ((kD & TD) === TD) return mD;
+      let vD = kD;
+      return na.g.forEach(((kD, nD) => {
+        let [sD, ID, uD] = kD;
+        if (0 === (vD & TD & 1 << nD)) return;
+        const yD = DD(ED + sD, aD + ID, cD + uD);
+        (0, sa.C)(yD, mD) || function(DD, ED, aD) {
+          const cD = (0, sa.r)(DD);
+          return 0 === (Ia.q & 1 << aD) && void 0 !== cD && (0, sa.r)(ED) === cD && 0 !== ((0, sa.q)(ED) & 1 << (0, na.n)(aD))
+        }(mD, yD, nD) || (vD &= ~(1 << nD))
+      })), vD === kD ? mD : (0, sa.y)(mD, vD)
     }
-    var DQ = Qm(65984),
-      uQ = Qm(6877);
+    var ja = aD(66434),
+      Va = aD(6891);
 
-    function PQ(mm) {
-      const xm = Em.k[mm];
-      if (void 0 === xm || 0 === mm) return null;
+    function ea(DD) {
+      const ED = oD.m[DD];
+      if (void 0 === ED || 0 === DD) return null;
       const {
-        rootName: Qm,
-        rot: am,
-        open: Xm,
-        metaStr: Om
-      } = xm.meta;
-      return "door" !== Em.k[Qm].model || Qm.startsWith("_") || null === am || null === Xm ? null : {
-        root: Qm,
-        rot: am,
-        open: Xm,
-        hingeRight: (0, uQ.e)(Om)
+        rootName: aD,
+        rot: cD,
+        open: mD,
+        metaStr: kD
+      } = ED.meta;
+      return "door" !== oD.m[aD].model || aD.startsWith("_") || null === cD || null === mD ? null : {
+        root: aD,
+        rot: cD,
+        open: mD,
+        hingeRight: (0, Va.g)(kD)
       }
     }
 
-    function tQ(mm) {
+    function ba(DD) {
       let {
-        root: xm,
-        rot: Qm,
-        open: am,
-        hingeRight: Xm
-      } = mm;
-      return Xm ? (0, Em.l)((0, uQ.k)(xm, Qm, am)) : 1 !== Qm || am ? (0, Em.l)(`${xm}|meta|rot${Qm}|${am?"open":"closed"}`) : (0, Em.l)(xm)
+        root: ED,
+        rot: aD,
+        open: cD,
+        hingeRight: mD
+      } = DD;
+      return mD ? (0, oD.q)((0, Va.m)(ED, aD, cD)) : 1 !== aD || cD ? (0, oD.q)(`${ED}|meta|rot${aD}|${cD?"open":"closed"}`) : (0, oD.q)(ED)
     }
-    const JQ = [new class {
+    const Wa = [new class {
       constructor() {
-        this.reshapeOffsets = Mx
+        this.reshapeOffsets = zE
       }
-      handles(mm) {
-        var xm;
-        return "Stairs" === (null === (xm = Em.k[mm]) || void 0 === xm ? void 0 : xm.model)
+      handles(DD) {
+        var ED;
+        return "Stairs" === (null === (ED = oD.m[DD]) || void 0 === ED ? void 0 : ED.model)
       }
-      affects(mm) {
-        return this.handles(mm)
+      affects(DD) {
+        return this.handles(DD)
       }
-      shape(mm, xm, Qm, am, Xm) {
-        const Om = this.stairsOf(Xm),
-          nm = this.cornerAt(mm, xm, Qm, am, Om),
-          gm = Om.half === Ix.e.top ? "top" : "bot";
-        return (0, Em.l)(`${Em.k[Xm].meta.rootName}|meta|rot${Om.rot}|${gm}${null===nm?"":`|${nm}`}`)
+      shape(DD, ED, aD, cD, mD) {
+        const kD = this.stairsOf(mD),
+          TD = this.cornerAt(DD, ED, aD, cD, kD),
+          vD = kD.half === XE.d.top ? "top" : "bot";
+        return (0, oD.q)(`${oD.m[mD].meta.rootName}|meta|rot${kD.rot}|${vD}${null===TD?"":`|${TD}`}`)
       }
-      stairsOf(mm) {
+      stairsOf(DD) {
         const {
-          rot: xm,
-          halfblockPlacement: Qm
-        } = Em.k[mm].meta;
+          rot: ED,
+          halfblockPlacement: aD
+        } = oD.m[DD].meta;
         return {
-          rot: xm,
-          half: Qm
+          rot: ED,
+          half: aD
         }
       }
-      stairsAt(mm, xm, Qm, am) {
-        const Xm = mm(xm, Qm, am);
-        return this.handles(Xm) ? this.stairsOf(Xm) : null
+      stairsAt(DD, ED, aD, cD) {
+        const mD = DD(ED, aD, cD);
+        return this.handles(mD) ? this.stairsOf(mD) : null
       }
-      cornerAt(mm, xm, Qm, am, Xm) {
+      cornerAt(DD, ED, aD, cD, mD) {
         let {
-          rot: Om,
-          half: nm
-        } = Xm;
-        const gm = Ex[Om],
-          Ym = Xm => {
-            let [gm, Ym] = Xm;
-            const cm = this.stairsAt(mm, xm + gm, Qm, am + Ym);
-            return null !== cm && cm.rot === Om && cm.half === nm
+          rot: kD,
+          half: TD
+        } = mD;
+        const vD = oE[kD],
+          nD = mD => {
+            let [vD, nD] = mD;
+            const sD = this.stairsAt(DD, ED + vD, aD, cD + nD);
+            return null !== sD && sD.rot === kD && sD.half === TD
           },
-          cm = this.stairsAt(mm, xm + gm[0], Qm, am + gm[1]);
-        if (null !== cm && cm.half === nm) {
-          const mm = Ex[cm.rot];
-          if (lx(gm, mm) && !Ym([-mm[0], -mm[1]])) return px(mm, Bx(gm)) ? "outerLeft" : "outerRight"
+          sD = this.stairsAt(DD, ED + vD[0], aD, cD + vD[1]);
+        if (null !== sD && sD.half === TD) {
+          const DD = oE[sD.rot];
+          if (iE(vD, DD) && !nD([-DD[0], -DD[1]])) return xE(DD, LE(vD)) ? "outerLeft" : "outerRight"
         }
-        const Km = this.stairsAt(mm, xm - gm[0], Qm, am - gm[1]);
-        if (null !== Km && Km.half === nm) {
-          const mm = Ex[Km.rot];
-          if (lx(gm, mm) && !Ym(mm)) return px(mm, Bx(gm)) ? "innerLeft" : "innerRight"
+        const ID = this.stairsAt(DD, ED - vD[0], aD, cD - vD[1]);
+        if (null !== ID && ID.half === TD) {
+          const DD = oE[ID.rot];
+          if (iE(vD, DD) && !nD(DD)) return xE(DD, LE(vD)) ? "innerLeft" : "innerRight"
         }
         return null
       }
     }, new class {
       constructor() {
-        this.reshapeOffsets = Ux, this.rootIds = new Set(hx.j.map((mm => (0, Em.l)(mm))))
+        this.reshapeOffsets = BE, this.rootIds = new Set(qE.f.map((DD => (0, oD.q)(DD))))
       }
-      handles(mm) {
-        var xm;
-        const Qm = null === (xm = Em.k[mm]) || void 0 === xm ? void 0 : xm.meta;
-        return void 0 !== Qm && this.rootIds.has(Qm.rootId)
+      handles(DD) {
+        var ED;
+        const aD = null === (ED = oD.m[DD]) || void 0 === ED ? void 0 : ED.meta;
+        return void 0 !== aD && this.rootIds.has(aD.rootId)
       }
-      affects(mm) {
-        return this.handles(mm)
+      affects(DD) {
+        return this.handles(DD)
       }
-      placedBy(mm) {
-        return Em.k[mm].meta.rootName === hx.m ? null : hx.m
+      placedBy(DD) {
+        return oD.m[DD].meta.rootName === qE.l ? null : qE.l
       }
-      shape(mm, xm, Qm, am, Xm) {
+      shape(DD, ED, aD, cD, mD) {
         const {
-          rootId: Om,
-          rootName: nm,
-          rot: gm
-        } = Em.k[Xm].meta;
-        let Ym = 0;
-        return hx.u[gm].forEach(((Xm, nm) => {
-          var cm;
-          let [Km, ym, em] = Xm;
-          const Fm = null === (cm = Em.k[mm(xm + Km, Qm + ym, am + em)]) || void 0 === cm ? void 0 : cm.meta;
-          (null === Fm || void 0 === Fm ? void 0 : Fm.rootId) === Om && Fm.rot === gm && (Ym |= 1 << nm)
-        })), (0, Em.l)((0, hx.g)(nm, gm, Ym))
+          rootId: kD,
+          rootName: TD,
+          rot: vD
+        } = oD.m[mD].meta;
+        let nD = 0;
+        return qE.s[vD].forEach(((mD, TD) => {
+          var sD;
+          let [ID, uD, yD] = mD;
+          const SD = null === (sD = oD.m[DD(ED + ID, aD + uD, cD + yD)]) || void 0 === sD ? void 0 : sD.meta;
+          (null === SD || void 0 === SD ? void 0 : SD.rootId) === kD && SD.rot === vD && (nD |= 1 << TD)
+        })), (0, oD.q)((0, qE.d)(TD, vD, nD))
       }
-    }, ...Nx.c.map((mm => new wx.c(mm))), new class {
+    }, ...JE.e.map((DD => new RE.d(DD))), new class {
       constructor() {
-        this.reshapeOffsets = Rx
+        this.reshapeOffsets = ZE
       }
-      handles(mm) {
-        const xm = Hx(mm);
-        return zx.has(xm) || xm === ix.j
+      handles(DD) {
+        const ED = OE(DD);
+        return UE.has(ED) || ED === fE.i
       }
-      affects(mm) {
-        const xm = Hx(mm);
-        return Lx.has(xm) || Cx.has(xm) || xm === jx || xm === ix.j || void 0 !== ix.c[xm]
+      affects(DD) {
+        const ED = OE(DD);
+        return pE.has(ED) || gE.has(ED) || ED === hE || ED === fE.i || void 0 !== fE.b[ED]
       }
-      shape(mm, xm, Qm, am, Xm, Om) {
+      shape(DD, ED, aD, cD, mD, kD) {
         const {
-          rootName: nm,
-          rot: gm
-        } = Em.k[Xm].meta;
-        return nm === ix.j ? Om ? Xm : function(mm, xm, Qm, am, Xm) {
-          const [Om, nm] = ix.g[Xm - 1];
-          for (let gm = 1; gm <= ix.H; gm++) {
-            const [Ym, cm] = [xm - Om * gm, am - nm * gm], Km = mm(Ym, Qm, cm);
-            if (Hx(Km) === ix.j && Em.k[Km].meta.rot === Xm && Wx(xm, Qm, am, Ym, cm)) return (0, Em.l)((0, ix.Z)(Xm, !mQ(Km)))
+          rootName: TD,
+          rot: vD
+        } = oD.m[mD].meta;
+        return TD === fE.i ? kD ? mD : function(DD, ED, aD, cD, mD) {
+          const [kD, TD] = fE.e[mD - 1];
+          for (let vD = 1; vD <= fE.L; vD++) {
+            const [nD, sD] = [ED - kD * vD, cD - TD * vD], ID = DD(nD, aD, sD);
+            if (OE(ID) === fE.i && oD.m[ID].meta.rot === mD && lE(ED, aD, cD, nD, sD)) return (0, oD.q)((0, fE.gb)(mD, !dE(ID)))
           }
-          return (0, Em.l)((0, ix.Z)(Xm, !1))
-        }(mm, xm, Qm, am, gm) : (0, Em.l)((0, ix.L)(nm, gm, function(mm, xm, Qm, am, Xm) {
-          const [Om, nm] = ix.g[Xm - 1], gm = (Xm, Om) => function(mm, xm, Qm) {
-            var am;
-            const Xm = null === (am = Em.k[mm]) || void 0 === am ? void 0 : am.meta;
-            if (!Xm) return !1;
-            const Om = Xm.rootName,
-              nm = Lx.has(Om) || mQ(mm);
-            if (!nm && !Cx.has(Om) && Om !== jx) return !1;
-            const [gm, Ym] = ix.g[Xm.rot - 1];
-            if (nm && gm === -xm && Ym === -Qm) return !0;
-            if (Cx.has(Om)) return gm === xm && Ym === Qm;
-            const cm = Em.k[mm].name;
-            return (Om === jx ? (0, ix.X)(cm, gm, Ym) : Om === qx ? [(0, ix.O)(cm, gm, Ym)] : []).some((mm => {
-              let [am, Xm] = mm;
-              return am === -xm && Xm === -Qm
+          return (0, oD.q)((0, fE.gb)(mD, !1))
+        }(DD, ED, aD, cD, vD) : (0, oD.q)((0, fE.P)(TD, vD, function(DD, ED, aD, cD, mD) {
+          const [kD, TD] = fE.e[mD - 1], vD = (mD, kD) => function(DD, ED, aD) {
+            var cD;
+            const mD = null === (cD = oD.m[DD]) || void 0 === cD ? void 0 : cD.meta;
+            if (!mD) return !1;
+            const kD = mD.rootName,
+              TD = pE.has(kD) || dE(DD);
+            if (!TD && !gE.has(kD) && kD !== hE) return !1;
+            const [vD, nD] = fE.e[mD.rot - 1];
+            if (TD && vD === -ED && nD === -aD) return !0;
+            if (gE.has(kD)) return vD === ED && nD === aD;
+            const sD = oD.m[DD].name;
+            return (kD === hE ? (0, fE.fb)(sD, vD, nD) : kD === YE ? [(0, fE.R)(sD, vD, nD)] : []).some((DD => {
+              let [cD, mD] = DD;
+              return cD === -ED && mD === -aD
             }))
-          }(mm(xm + Xm, Qm, am + Om), Xm, Om), Ym = mm(xm - Om, Qm, am - nm), cm = Hx(Ym) === jx && Em.k[Ym].meta.rot === Xm, Km = 1 === ix.c[Hx(mm(xm, Qm - 1, am))] || -1 === ix.c[Hx(mm(xm, Qm + 1, am))];
-          if (Km || cm || gm(-Om, -nm)) return null;
-          const ym = gm(-nm, Om),
-            em = gm(nm, -Om);
-          if (ym === em) return null;
-          return ym ? "turnLeft" : "turnRight"
-        }(mm, xm, Qm, am, gm)))
+          }(DD(ED + mD, aD, cD + kD), mD, kD), nD = DD(ED - kD, aD, cD - TD), sD = OE(nD) === hE && oD.m[nD].meta.rot === mD, ID = 1 === fE.b[OE(DD(ED, aD - 1, cD))] || -1 === fE.b[OE(DD(ED, aD + 1, cD))];
+          if (ID || sD || vD(-kD, -TD)) return null;
+          const uD = vD(-TD, kD),
+            yD = vD(TD, -kD);
+          if (uD === yD) return null;
+          return uD ? "turnLeft" : "turnRight"
+        }(DD, ED, aD, cD, vD)))
       }
     }, new class {
       constructor() {
-        this.reshapeOffsets = aQ, this.rootId = (0, Em.l)(QQ.q)
+        this.reshapeOffsets = aa, this.rootId = (0, oD.q)(Ea.k)
       }
-      handles(mm) {
-        var xm;
-        return (null === (xm = Em.k[mm]) || void 0 === xm ? void 0 : xm.meta.rootId) === this.rootId
+      handles(DD) {
+        var ED;
+        return (null === (ED = oD.m[DD]) || void 0 === ED ? void 0 : ED.meta.rootId) === this.rootId
       }
-      affects(mm) {
-        return this.handles(mm)
+      affects(DD) {
+        return this.handles(DD)
       }
-      shape(mm, xm, Qm, am, Xm, Om, nm) {
-        const gm = XQ(Xm);
-        return Om ? (0, Em.l)(nQ(gm.rot, this.reshapedHalf(mm, xm, Qm, am, gm))) : (0, Em.l)(nQ(gm.rot, nm ? null : this.placedHalf(mm, xm, Qm, am, gm.rot)))
+      shape(DD, ED, aD, cD, mD, kD, TD) {
+        const vD = ca(mD);
+        return kD ? (0, oD.q)(ka(vD.rot, this.reshapedHalf(DD, ED, aD, cD, vD))) : (0, oD.q)(ka(vD.rot, TD ? null : this.placedHalf(DD, ED, aD, cD, vD.rot)))
       }
-      placedHalf(mm, xm, Qm, am, Xm) {
-        const [Om, nm] = xQ.e[Xm];
-        for (const [gm, Ym] of [
+      placedHalf(DD, ED, aD, cD, mD) {
+        const [kD, TD] = Da.e[mD];
+        for (const [vD, nD] of [
             ["right", 1],
             ["left", -1]
           ]) {
-          const cm = xm + Ym * Om,
-            Km = am + Ym * nm,
-            ym = OQ(mm, cm, Qm, Km);
-          if (null !== ym && ym.rot === Xm && YQ(mm, cm, Qm, Km, ym)) return gm
+          const sD = ED + nD * kD,
+            ID = cD + nD * TD,
+            uD = ma(DD, sD, aD, ID);
+          if (null !== uD && uD.rot === mD && va(DD, sD, aD, ID, uD)) return vD
         }
         return null
       }
-      reshapedHalf(mm, xm, Qm, am, Xm) {
-        if (null !== Xm.half && gQ(mm, xm, Qm, am, Xm)) return Xm.half;
-        for (const Om of ["right", "left"]) {
-          const [nm, gm] = (0, QQ.o)(Xm.rot, Om), Ym = OQ(mm, xm + nm, Qm, am + gm);
-          if (null !== Ym && Ym.rot === Xm.rot && Ym.half === QQ.s[Om]) return Om
+      reshapedHalf(DD, ED, aD, cD, mD) {
+        if (null !== mD.half && Ta(DD, ED, aD, cD, mD)) return mD.half;
+        for (const kD of ["right", "left"]) {
+          const [TD, vD] = (0, Ea.j)(mD.rot, kD), nD = ma(DD, ED + TD, aD, cD + vD);
+          if (null !== nD && nD.rot === mD.rot && nD.half === Ea.m[kD]) return kD
         }
         return null
       }
     }, new class {
       constructor() {
-        this.reshapeOffsets = vQ.h
+        this.reshapeOffsets = na.g
       }
-      handles(mm) {
-        return void 0 !== (0, cQ.u)(mm) || 0 !== (0, cQ.h)(mm)
+      handles(DD) {
+        return void 0 !== (0, sa.u)(DD) || 0 !== (0, sa.n)(DD)
       }
-      affects(mm) {
-        return this.handles(mm)
+      affects(DD) {
+        return this.handles(DD)
       }
-      shape(mm, xm, Qm, am, Xm, Om, nm, gm) {
-        if (eQ(Xm, (0, cQ.h)(Xm), Om, nm)) return Om && void 0 !== gm && ! function(mm, xm, Qm, am) {
-          return mm.some((mm => {
+      shape(DD, ED, aD, cD, mD, kD, TD, vD) {
+        if (ya(mD, (0, sa.n)(mD), kD, TD)) return kD && void 0 !== vD && ! function(DD, ED, aD, cD) {
+          return DD.some((DD => {
             let {
-              pos: [Xm, Om, nm]
-            } = mm;
-            return Om === Qm && Math.abs(Xm - xm) + Math.abs(nm - am) <= 1
+              pos: [mD, kD, TD]
+            } = DD;
+            return kD === aD && Math.abs(mD - ED) + Math.abs(TD - cD) <= 1
           }))
-        }(gm, xm, Qm, am) ? Xm : this.standingPane(mm, xm, Qm, am, Xm, Om, gm);
-        if (Om) return VQ(mm, xm, Qm, am, Xm);
-        const Ym = (0, cQ.b)(Xm);
-        return (0, cQ.v)(Xm, nm ? Ym : Ym | (0, cQ.g)(Xm))
+        }(vD, ED, aD, cD) ? mD : this.standingPane(DD, ED, aD, cD, mD, kD, vD);
+        if (kD) return Fa(DD, ED, aD, cD, mD);
+        const nD = (0, sa.e)(mD);
+        return (0, sa.y)(mD, TD ? nD : nD | (0, sa.k)(mD))
       }
-      standingPane(mm, xm, Qm, am, Xm, Om, nm) {
-        const gm = (0, cQ.o)(Xm);
-        if (void 0 === gm) return Xm;
-        const Ym = void 0 === (0, cQ.u)(Xm),
-          cm = (0, cQ.h)(Xm),
-          Km = 0 === cm ? 0 : cm === KQ.n ? (0, cQ.k)(Xm) : (0, KQ.J)(cm, 0),
-          ym = Om && void 0 !== nm && !Ym ? function(mm, xm, Qm, am, Xm, Om, nm, gm) {
-            const Ym = (0, cQ.q)(Xm),
-              cm = void 0 === Ym ? 0 : (0, KQ.J)(Ym, 0);
-            if (0 === cm || (nm & cm) !== cm || void 0 !== bQ(gm, xm, Qm, am)) return 0;
-            const Km = FQ(((xm, Qm, am) => {
-              var Xm, Om;
-              return null !== (Xm = null === (Om = bQ(gm, xm, Qm, am)) || void 0 === Om ? void 0 : Om.fromBlock) && void 0 !== Xm ? Xm : mm(xm, Qm, am)
-            }), xm, Qm, am, Om, nm);
-            return (Km & cm) === cm ? Km & ~nm : 0
-          }(mm, xm, Qm, am, Xm, gm, Km, nm) : 0,
-          em = FQ(mm, xm, Qm, am, gm, Km) & ~ym,
+      standingPane(DD, ED, aD, cD, mD, kD, TD) {
+        const vD = (0, sa.r)(mD);
+        if (void 0 === vD) return mD;
+        const nD = void 0 === (0, sa.u)(mD),
+          sD = (0, sa.n)(mD),
+          ID = 0 === sD ? 0 : sD === Ia.o ? (0, sa.q)(mD) : (0, Ia.H)(sD, 0),
+          uD = kD && void 0 !== TD && !nD ? function(DD, ED, aD, cD, mD, kD, TD, vD) {
+            const nD = (0, sa.s)(mD),
+              sD = void 0 === nD ? 0 : (0, Ia.H)(nD, 0);
+            if (0 === sD || (TD & sD) !== sD || void 0 !== Ca(vD, ED, aD, cD)) return 0;
+            const ID = Sa(((ED, aD, cD) => {
+              var mD, kD;
+              return null !== (mD = null === (kD = Ca(vD, ED, aD, cD)) || void 0 === kD ? void 0 : kD.fromBlock) && void 0 !== mD ? mD : DD(ED, aD, cD)
+            }), ED, aD, cD, kD, TD);
+            return (ID & sD) === sD ? ID & ~TD : 0
+          }(DD, ED, aD, cD, mD, vD, ID, TD) : 0,
+          yD = Sa(DD, ED, aD, cD, vD, ID) & ~uD,
           {
-            kind: Fm,
-            arms: bm,
-            sheet: Vm
-          } = (0, KQ.X)((0, cQ.q)(Xm), em, function(mm) {
-            return (0, cQ.h)(mm) === KQ.n ? (0, cQ.k)(mm) : 0
-          }(Xm), function(mm, xm, Qm, am, Xm) {
-            let Om = 0;
-            for (const nm of yQ) {
-              if (0 === (Xm & 1 << nm)) continue;
-              const [gm, Ym, cm] = vQ.h[nm], Km = mm(xm + gm, Qm + Ym, am + cm), ym = (0, cQ.h)(Km);
-              0 !== ym && (0 === ((ym === KQ.n ? (0, cQ.k)(Km) : (0, KQ.J)(ym, 0)) & 1 << (1 ^ nm)) && (Om |= 1 << nm))
+            kind: SD,
+            arms: CD,
+            sheet: FD
+          } = (0, Ia.T)((0, sa.s)(mD), yD, function(DD) {
+            return (0, sa.n)(DD) === Ia.o ? (0, sa.q)(DD) : 0
+          }(mD), function(DD, ED, aD, cD, mD) {
+            let kD = 0;
+            for (const TD of ua) {
+              if (0 === (mD & 1 << TD)) continue;
+              const [vD, nD, sD] = na.g[TD], ID = DD(ED + vD, aD + nD, cD + sD), uD = (0, sa.n)(ID);
+              0 !== uD && (0 === ((uD === Ia.o ? (0, sa.q)(ID) : (0, Ia.H)(uD, 0)) & 1 << (1 ^ TD)) && (kD |= 1 << TD))
             }
-            return Om
-          }(mm, xm, Qm, am, Km)),
-          Dm = Ym ? 0 : Om ? (0, cQ.c)(Xm) & KQ.o : KQ.o;
-        if (Fm === KQ.n) return (0, cQ.s)(gm, Fm, bm | Dm, Vm);
-        const um = 0 !== ym && Fm === (0, cQ.q)(Xm) ? bm & em : bm;
-        return (0, cQ.s)(gm, Fm, Ym ? 0 : um | Dm)
+            return kD
+          }(DD, ED, aD, cD, ID)),
+          jD = nD ? 0 : kD ? (0, sa.h)(mD) & Ia.q : Ia.q;
+        if (SD === Ia.o) return (0, sa.t)(vD, SD, CD | jD, FD);
+        const VD = 0 !== uD && SD === (0, sa.s)(mD) ? CD & yD : CD;
+        return (0, sa.t)(vD, SD, nD ? 0 : VD | jD)
       }
-    }, new DQ.b, new class {
+    }, new ja.b, new class {
       constructor() {
         this.reshapeOffsets = []
       }
-      handles(mm) {
-        return null !== PQ(mm)
+      handles(DD) {
+        return null !== ea(DD)
       }
       affects() {
         return !1
       }
-      shape(mm, xm, Qm, am, Xm, Om, nm) {
-        const gm = PQ(Xm);
-        if (Om || null === gm) return Xm;
-        const [Ym, cm] = xQ.e[gm.rot], Km = PQ(mm(xm + Ym, Qm, am + cm)), ym = !nm && null !== Km && Km.root === gm.root && Km.rot === gm.rot && !Km.hingeRight;
-        return tQ({
-          ...gm,
-          hingeRight: ym
+      shape(DD, ED, aD, cD, mD, kD, TD) {
+        const vD = ea(mD);
+        if (kD || null === vD) return mD;
+        const [nD, sD] = Da.e[vD.rot], ID = ea(DD(ED + nD, aD, cD + sD)), uD = !TD && null !== ID && ID.root === vD.root && ID.rot === vD.rot && !ID.hingeRight;
+        return ba({
+          ...vD,
+          hingeRight: uD
         })
       }
     }];
 
-    function AQ(mm) {
-      for (const am of JQ) {
-        var xm, Qm;
-        if (am.handles(mm)) return null !== (xm = null === (Qm = am.placedBy) || void 0 === Qm ? void 0 : Qm.call(am, mm)) && void 0 !== xm ? xm : null
+    function wa(DD) {
+      for (const cD of Wa) {
+        var ED, aD;
+        if (cD.handles(DD)) return null !== (ED = null === (aD = cD.placedBy) || void 0 === aD ? void 0 : aD.call(cD, DD)) && void 0 !== ED ? ED : null
       }
       return null
     }
-    const ZQ = ["Chest", "Loot Chest", "Moonstone Chest"],
-      kQ = [{
+    const Ma = ["Chest", "Loot Chest", "Moonstone Chest"],
+      Aa = [{
         name: "Workbench",
         exactMatch: !0
       }, {
@@ -1663,13 +1663,13 @@ export const modules = {
         exactMatch: !1
       }];
 
-    function oQ(mm) {
-      return kQ.find((xm => xm.exactMatch ? mm === xm.name : mm.includes(xm.name)))
+    function Pa(DD) {
+      return Aa.find((ED => ED.exactMatch ? DD === ED.name : DD.includes(ED.name)))
     }
-    var SQ = Qm(43046),
-      TQ = Qm(135),
-      rQ = Qm(54634);
-    const dQ = new Map([
+    var Na = aD(43408),
+      Ga = aD(148),
+      ta = aD(55081);
+    const Ka = new Map([
         ["Aspen Wood Planks", [.78, .706, .502]],
         ["Barkless Aspen Log", [.792, .718, .518]],
         ["Barkless Pine Log", [.49, .353, .275]],
@@ -1689,334 +1689,334 @@ export const modules = {
         ["Stone Bricks", [.522, .545, .573]],
         ["White Wool", [.98, .98, .98]]
       ]),
-      sQ = [...SQ.b.blockRemoveActionRoots, ...ZQ, ...hx.j, "Board", "Code Block", "Custom Lobby Block"],
-      GQ = /^(open|closed|(inner|outer)(Left|Right)|Stacked|books\d+|Roots|\w*GrassRoots|Growing|FreshlyGrown|empty|full|Lit)$/;
-    let fQ = null;
+      Ha = [...Na.d.blockRemoveActionRoots, ...Ma, ...qE.f, "Board", "Code Block", "Custom Lobby Block"],
+      Qa = /^(open|closed|(inner|outer)(Left|Right)|Stacked|books\d+|Roots|\w*GrassRoots|Growing|FreshlyGrown|empty|full|Lit)$/;
+    let ra = null;
 
-    function hQ() {
-      return fQ ??= function() {
-        const mm = UQ(),
-          xm = Math.max(...mm.map((mm => Em.k[mm].id))) + 1,
-          Qm = new Int32Array(xm),
-          am = new Int32Array(xm),
-          Xm = new Uint8Array(xm).fill(1),
-          Om = new Uint8Array(xm),
-          nm = new Uint8Array(xm),
-          gm = new Array(xm).fill("Air"),
-          Ym = new Map,
-          cm = mm => {
-            let xm = Ym.get(mm);
-            return void 0 === xm && (xm = Ym.size + 1, Ym.set(mm, xm)), xm
+    function qa() {
+      return ra ??= function() {
+        const DD = Ba(),
+          ED = Math.max(...DD.map((DD => oD.m[DD].id))) + 1,
+          aD = new Int32Array(ED),
+          cD = new Int32Array(ED),
+          mD = new Uint8Array(ED).fill(1),
+          kD = new Uint8Array(ED),
+          TD = new Uint8Array(ED),
+          vD = new Array(ED).fill("Air"),
+          nD = new Map,
+          sD = DD => {
+            let ED = nD.get(DD);
+            return void 0 === ED && (ED = nD.size + 1, nD.set(DD, ED)), ED
           },
-          Km = new Set(sQ);
-        for (const em of mm) {
-          var ym;
+          ID = new Set(Ha);
+        for (const yD of DD) {
+          var uD;
           const {
-            id: mm,
-            meta: xm,
-            altActionable: Ym,
-            canBePlacedOver: Fm
-          } = Em.k[em];
-          Qm[mm] = cm(NQ(em));
-          const bm = xm.stairsCorner;
-          if (null === bm) am[mm] = Qm[mm];
+            id: DD,
+            meta: ED,
+            altActionable: nD,
+            canBePlacedOver: SD
+          } = oD.m[yD];
+          aD[DD] = sD(Ja(yD));
+          const CD = ED.stairsCorner;
+          if (null === CD) cD[DD] = aD[DD];
           else {
-            const Qm = bm.endsWith("Right");
-            am[mm] = cm(`${xm.rootName}|rot${Qm?xm.rot%4+1:xm.rot}|${xm.halfblockPlacement}|${bm.replace("Right","Left")}`)
+            const aD = CD.endsWith("Right");
+            cD[DD] = sD(`${ED.rootName}|rot${aD?ED.rot%4+1:ED.rot}|${ED.halfblockPlacement}|${CD.replace("Right","Left")}`)
           }
-          Xm[mm] = Fm ? 1 : 0, Om[mm] = Ym || null !== xm.open || em in rQ.d || Km.has(xm.rootName) || void 0 !== oQ(xm.rootName) ? 1 : 0;
+          mD[DD] = SD ? 1 : 0, kD[DD] = nD || null !== ED.open || yD in ta.e || ID.has(ED.rootName) || void 0 !== Pa(ED.rootName) ? 1 : 0;
           const {
-            rootName: Vm
-          } = xm;
-          nm[mm] = null !== xm.open || ZQ.includes(Vm) || Vm.includes("Bookshelf") || Vm.includes("Mailbox") ? 1 : 0, gm[mm] = null !== (ym = AQ(mm)) && void 0 !== ym ? ym : Vm
+            rootName: FD
+          } = ED;
+          TD[DD] = null !== ED.open || Ma.includes(FD) || FD.includes("Bookshelf") || FD.includes("Mailbox") ? 1 : 0, vD[DD] = null !== (uD = wa(DD)) && void 0 !== uD ? uD : FD
         }
         return {
-          kinds: Qm,
-          shapes: am,
-          empty: Xm,
-          inUse: Om,
-          ownAltActionMessage: nm,
-          placingItems: gm
+          kinds: aD,
+          shapes: cD,
+          empty: mD,
+          inUse: kD,
+          ownAltActionMessage: TD,
+          placingItems: vD
         }
-      }(), fQ
+      }(), ra
     }
 
-    function UQ() {
-      return Object.keys(Em.k).filter((mm => Em.k[mm].name === mm))
+    function Ba() {
+      return Object.keys(oD.m).filter((DD => oD.m[DD].name === DD))
     }
 
-    function NQ(mm) {
-      var xm;
-      const Qm = Em.k[mm],
+    function Ja(DD) {
+      var ED;
+      const aD = oD.m[DD],
         {
-          rootName: am,
-          rot: Xm
-        } = Qm.meta,
-        Om = (0, cQ.u)(Qm.id);
-      if (0 !== (0, cQ.b)(Qm.id)) {
-        if (void 0 !== Om && Om !== Qm.id) return NQ(Em.k[Om].name)
-      } else if (void 0 !== Om || 0 !== (0, cQ.h)(Qm.id)) return am;
-      const [, ...nm] = (null !== (xm = Qm.rootMetaDesc) && void 0 !== xm ? xm : mm).split("|"), gm = nm.filter((mm => !("meta" === mm || GQ.test(mm) || (0, Nx.u)(Qm) && /^[nesw]+$/.test(mm) || hx.j.includes(am) && /^[lrud]+$/.test(mm) || TQ.o.includes(am) && /^(left|right)$/.test(mm))));
-      return [am, ...gm].map((mm => "fenceGate" === Qm.model && mm === `rot${Xm}` ? "rot" + ((Xm - 1) % 2 + 1) : mm)).join("|")
+          rootName: cD,
+          rot: mD
+        } = aD.meta,
+        kD = (0, sa.u)(aD.id);
+      if (0 !== (0, sa.e)(aD.id)) {
+        if (void 0 !== kD && kD !== aD.id) return Ja(oD.m[kD].name)
+      } else if (void 0 !== kD || 0 !== (0, sa.n)(aD.id)) return cD;
+      const [, ...TD] = (null !== (ED = aD.rootMetaDesc) && void 0 !== ED ? ED : DD).split("|"), vD = TD.filter((DD => !("meta" === DD || Qa.test(DD) || (0, JE.s)(aD) && /^[nesw]+$/.test(DD) || qE.f.includes(cD) && /^[lrud]+$/.test(DD) || Ga.s.includes(cD) && /^(left|right)$/.test(DD))));
+      return [cD, ...vD].map((DD => "fenceGate" === aD.model && DD === `rot${mD}` ? "rot" + ((mD - 1) % 2 + 1) : DD)).join("|")
     }
 
-    function wQ(mm, xm) {
+    function Ra(DD, ED) {
       const {
-        kinds: Qm,
-        shapes: am
-      } = hQ();
-      return Qm[mm] === Qm[xm] || am[mm] === am[xm]
+        kinds: aD,
+        shapes: cD
+      } = qa();
+      return aD[DD] === aD[ED] || cD[DD] === cD[ED]
     }
 
-    function IQ(mm) {
-      return 1 === hQ().empty[mm]
+    function Xa(DD) {
+      return 1 === qa().empty[DD]
     }
 
-    function EQ(mm) {
-      return hQ().placingItems[mm]
+    function oa(DD) {
+      return qa().placingItems[DD]
     }
 
-    function BQ(mm) {
-      return dQ.get(Em.k[mm].meta.rootName)
+    function La(DD) {
+      return Ka.get(oD.m[DD].meta.rootName)
     }
-    var pQ = Qm(66325),
-      lQ = Qm(898);
-    class MQ {
-      constructor(mm) {
-        this.api = mm, this.chunks = [], this.versions = [], this.lastCheckMs = -1 / 0
+    var xa = aD(66765),
+      ia = aD(879);
+    class za {
+      constructor(DD) {
+        this.api = DD, this.chunks = [], this.versions = [], this.lastCheckMs = -1 / 0
       }
-      watch(mm) {
-        const xm = lQ.g.vy;
+      watch(DD) {
+        const ED = ia.f.Sy;
         this.chunks = [];
-        for (let Qm = 0; Qm < mm.length; Qm += 3) {
-          const am = Math.floor(mm[Qm] / xm),
-            Xm = Math.floor(mm[Qm + 1] / xm),
-            Om = Math.floor(mm[Qm + 2] / xm);
-          this.watches(am, Xm, Om) || this.chunks.push(am, Xm, Om)
+        for (let aD = 0; aD < DD.length; aD += 3) {
+          const cD = Math.floor(DD[aD] / ED),
+            mD = Math.floor(DD[aD + 1] / ED),
+            kD = Math.floor(DD[aD + 2] / ED);
+          this.watches(cD, mD, kD) || this.chunks.push(cD, mD, kD)
         }
         this.versions = [], this.lastCheckMs = -1 / 0, this.changed()
       }
       changed() {
-        const mm = performance.now();
-        if (mm - this.lastCheckMs < 100) return !1;
-        this.lastCheckMs = mm;
-        let xm = !1;
-        for (let Qm = 0; Qm < this.chunks.length; Qm += 3) {
-          const mm = this.api.getChunkVersion(this.chunks[Qm], this.chunks[Qm + 1], this.chunks[Qm + 2]);
-          this.versions[Qm / 3] !== mm && (this.versions[Qm / 3] = mm, xm = !0)
+        const DD = performance.now();
+        if (DD - this.lastCheckMs < 100) return !1;
+        this.lastCheckMs = DD;
+        let ED = !1;
+        for (let aD = 0; aD < this.chunks.length; aD += 3) {
+          const DD = this.api.getChunkVersion(this.chunks[aD], this.chunks[aD + 1], this.chunks[aD + 2]);
+          this.versions[aD / 3] !== DD && (this.versions[aD / 3] = DD, ED = !0)
         }
-        return xm
+        return ED
       }
-      watches(mm, xm, Qm) {
-        for (let am = 0; am < this.chunks.length; am += 3)
-          if (this.chunks[am] === mm && this.chunks[am + 1] === xm && this.chunks[am + 2] === Qm) return !0;
+      watches(DD, ED, aD) {
+        for (let cD = 0; cD < this.chunks.length; cD += 3)
+          if (this.chunks[cD] === DD && this.chunks[cD + 1] === ED && this.chunks[cD + 2] === aD) return !0;
         return !1
       }
     }
-    var iQ = Qm(66320);
+    var fa = aD(66756);
 
-    function WQ(mm, xm, Qm, am, Xm) {
-      if (!mm.isBlockInLoadedChunk(xm, am - 6, Qm) || !mm.isBlockInLoadedChunk(xm, am + 6 + Xm, Qm) || !mm.canModifyBlockAt(xm, am, Qm)) return NaN;
-      let Om = am - 1;
-      if (0 !== mm.getBlockId(xm, Om, Qm)) {
-        for (; Om < am + 6 && 0 !== mm.getBlockId(xm, Om + 1, Qm);) Om++;
-        return Om
+    function la(DD, ED, aD, cD, mD) {
+      if (!DD.isBlockInLoadedChunk(ED, cD - 6, aD) || !DD.isBlockInLoadedChunk(ED, cD + 6 + mD, aD) || !DD.canModifyBlockAt(ED, cD, aD)) return NaN;
+      let kD = cD - 1;
+      if (0 !== DD.getBlockId(ED, kD, aD)) {
+        for (; kD < cD + 6 && 0 !== DD.getBlockId(ED, kD + 1, aD);) kD++;
+        return kD
       }
-      for (; Om > am - 6;)
-        if (Om--, 0 !== mm.getBlockId(xm, Om, Qm)) return Om;
+      for (; kD > cD - 6;)
+        if (kD--, 0 !== DD.getBlockId(ED, kD, aD)) return kD;
       return NaN
     }
 
-    function jQ(mm, xm, Qm, am, Xm) {
-      let Om = 0;
-      for (let nm = am + 1; nm <= am + Xm; nm++) 0 !== mm.getBlockId(xm, nm, Qm) && Om++;
-      return Om
+    function ha(DD, ED, aD, cD, mD) {
+      let kD = 0;
+      for (let TD = cD + 1; TD <= cD + mD; TD++) 0 !== DD.getBlockId(ED, TD, aD) && kD++;
+      return kD
     }
 
-    function qQ(mm) {
-      const xm = new Map;
-      for (const nm of mm) {
-        var Qm;
-        if (Number.isNaN(nm)) return null;
-        xm.set(nm, (null !== (Qm = xm.get(nm)) && void 0 !== Qm ? Qm : 0) + 1)
+    function Ya(DD) {
+      const ED = new Map;
+      for (const TD of DD) {
+        var aD;
+        if (Number.isNaN(TD)) return null;
+        ED.set(TD, (null !== (aD = ED.get(TD)) && void 0 !== aD ? aD : 0) + 1)
       }
-      let am = NaN,
-        Xm = 0;
-      for (const [nm, gm] of xm)(gm > Xm || gm === Xm && nm < am) && (am = nm, Xm = gm);
-      let Om = 0;
-      for (const nm of mm) Om += Math.abs(nm - am);
-      return Om
+      let cD = NaN,
+        mD = 0;
+      for (const [TD, vD] of ED)(vD > mD || vD === mD && TD < cD) && (cD = TD, mD = vD);
+      let kD = 0;
+      for (const TD of DD) kD += Math.abs(TD - cD);
+      return kD
     }
 
-    function zQ(mm, xm, Qm, am) {
+    function Ua(DD, ED, aD, cD) {
       const {
-        eye: Xm,
-        forward: Om,
-        tanHalfFovX: nm,
-        tanHalfFovY: gm
-      } = mm, [Ym, cm] = function(mm) {
-        let [xm, Qm, am] = mm;
-        const Xm = Math.hypot(xm, am),
-          [Om, nm] = [am / Xm, -xm / Xm];
+        eye: mD,
+        forward: kD,
+        tanHalfFovX: TD,
+        tanHalfFovY: vD
+      } = DD, [nD, sD] = function(DD) {
+        let [ED, aD, cD] = DD;
+        const mD = Math.hypot(ED, cD),
+          [kD, TD] = [cD / mD, -ED / mD];
         return [
-          [Om, 0, nm],
-          [Qm * nm, am * Om - xm * nm, -Qm * Om]
+          [kD, 0, TD],
+          [aD * TD, cD * kD - ED * TD, -aD * kD]
         ]
-      }(Om), [Km, ym] = [xm * nm, Qm * gm], em = Om[0] + Km * Ym[0] + ym * cm[0], Fm = Om[1] + ym * cm[1], bm = Om[2] + Km * Ym[2] + ym * cm[2], Vm = (am - Xm[1]) / Fm;
-      return Vm > 0 && Vm < 1 / 0 ? [Xm[0] + Vm * em, Xm[2] + Vm * bm] : null
+      }(kD), [ID, uD] = [ED * TD, aD * vD], yD = kD[0] + ID * nD[0] + uD * sD[0], SD = kD[1] + uD * sD[1], CD = kD[2] + ID * nD[2] + uD * sD[2], FD = (cD - mD[1]) / SD;
+      return FD > 0 && FD < 1 / 0 ? [mD[0] + FD * yD, mD[2] + FD * CD] : null
     }
-    const LQ = "plotsBlueprintPlacementChanged",
-      CQ = {
+    const pa = "plotsBlueprintPlacementChanged",
+      ga = {
         size: .9,
         alpha: .2,
         crossed: !1
       };
-    class RQ {
-      constructor(mm, xm) {
-        this.api = mm, this.localPlayerId = xm, this.placing = null, this.view = null, this.camera = {
+    class Za {
+      constructor(DD, ED) {
+        this.api = DD, this.localPlayerId = ED, this.placing = null, this.view = null, this.camera = {
           eye: [0, 0, 0],
           forward: [0, 0, 1],
           tanHalfFovX: 1,
           tanHalfFovY: 1
-        }, this.chunkWatch = void 0, this.meshes = void 0, this.start = mm => {
-          var xm, Qm, am, Om;
-          const nm = null !== (xm = null === (Qm = this.placing) || void 0 === Qm ? void 0 : Qm.rotation) && void 0 !== xm ? xm : 0,
+        }, this.chunkWatch = void 0, this.meshes = void 0, this.start = DD => {
+          var ED, aD, cD, kD;
+          const TD = null !== (ED = null === (aD = this.placing) || void 0 === aD ? void 0 : aD.rotation) && void 0 !== ED ? ED : 0,
             {
-              size: gm
-            } = Yx(mm, nm),
-            Ym = this.api.gJ(this.localPlayerId),
-            [cm, Km] = null !== (am = null !== (Om = function(mm, xm, Qm, am) {
-              const [Xm, Om, nm] = xm, [gm, Ym, cm] = [Math.floor(Qm[0]), Math.floor(Qm[1]), Math.floor(Qm[2])], Km = 6 + Math.max(Xm, nm) / 2, [ym, em] = [Math.ceil(Km + Xm / 2), Math.ceil(Km + nm / 2)], [Fm, bm] = [gm - ym, cm - em], [Vm, Dm] = [2 * ym + 1, 2 * em + 1], um = new Float64Array(Vm * Dm), Pm = new Uint16Array(Vm * Dm);
-              for (let km = 0; km < Vm; km++)
-                for (let xm = 0; xm < Dm; xm++) {
-                  const Qm = WQ(mm, Fm + km, bm + xm, Ym, Om);
-                  um[km * Dm + xm] = Qm, Number.isNaN(Qm) || (Pm[km * Dm + xm] = jQ(mm, Fm + km, bm + xm, Qm, Om))
+              size: vD
+            } = vE(DD, TD),
+            nD = this.api.xW(this.localPlayerId),
+            [sD, ID] = null !== (cD = null !== (kD = function(DD, ED, aD, cD) {
+              const [mD, kD, TD] = ED, [vD, nD, sD] = [Math.floor(aD[0]), Math.floor(aD[1]), Math.floor(aD[2])], ID = 6 + Math.max(mD, TD) / 2, [uD, yD] = [Math.ceil(ID + mD / 2), Math.ceil(ID + TD / 2)], [SD, CD] = [vD - uD, sD - yD], [FD, jD] = [2 * uD + 1, 2 * yD + 1], VD = new Float64Array(FD * jD), eD = new Uint16Array(FD * jD);
+              for (let AD = 0; AD < FD; AD++)
+                for (let ED = 0; ED < jD; ED++) {
+                  const aD = la(DD, SD + AD, CD + ED, nD, kD);
+                  VD[AD * jD + ED] = aD, Number.isNaN(aD) || (eD[AD * jD + ED] = ha(DD, SD + AD, CD + ED, aD, kD))
                 }
-              const tm = Math.hypot(am[0], am[2]),
-                Jm = [];
-              let Am = null,
-                Zm = 1 / 0;
-              for (let km = 0; km + Xm <= Vm; km++)
-                for (let mm = 0; mm + nm <= Dm; mm++) {
-                  const [xm, Om] = [Fm + km, bm + mm], [Ym, ym] = [xm + Xm / 2 - Qm[0], Om + nm / 2 - Qm[2]], em = Math.hypot(Ym, ym);
-                  if (em > Km || gm >= xm - 2 && gm < xm + Xm + 2 && cm >= Om - 2 && cm < Om + nm + 2) continue;
-                  Jm.length = 0;
-                  let Vm = 0;
-                  for (let Qm = 0; Qm < Xm; Qm++)
-                    for (let xm = 0; xm < nm; xm++) Jm.push(um[(km + Qm) * Dm + mm + xm]), Vm += Pm[(km + Qm) * Dm + mm + xm];
-                  const om = qQ(Jm);
-                  if (null === om) continue;
-                  const Sm = em + 3 * (om + Vm) + (1 - (0 === tm ? 1 : (Ym * am[0] + ym * am[2]) / (em * tm))) / 2 * 6;
-                  Sm < Zm && (Zm = Sm, Am = [xm, Om])
+              const bD = Math.hypot(cD[0], cD[2]),
+                WD = [];
+              let wD = null,
+                MD = 1 / 0;
+              for (let AD = 0; AD + mD <= FD; AD++)
+                for (let DD = 0; DD + TD <= jD; DD++) {
+                  const [ED, kD] = [SD + AD, CD + DD], [nD, uD] = [ED + mD / 2 - aD[0], kD + TD / 2 - aD[2]], yD = Math.hypot(nD, uD);
+                  if (yD > ID || vD >= ED - 2 && vD < ED + mD + 2 && sD >= kD - 2 && sD < kD + TD + 2) continue;
+                  WD.length = 0;
+                  let FD = 0;
+                  for (let aD = 0; aD < mD; aD++)
+                    for (let ED = 0; ED < TD; ED++) WD.push(VD[(AD + aD) * jD + DD + ED]), FD += eD[(AD + aD) * jD + DD + ED];
+                  const PD = Ya(WD);
+                  if (null === PD) continue;
+                  const ND = yD + 3 * (PD + FD) + (1 - (0 === bD ? 1 : (nD * cD[0] + uD * cD[2]) / (yD * bD))) / 2 * 6;
+                  ND < MD && (MD = ND, wD = [ED, kD])
                 }
-              return Am
-            }(this.api, gm, Ym, this.camera.forward)) && void 0 !== Om ? Om : this.cornerOnTarget(gm)) && void 0 !== am ? am : [Math.floor(Ym[0]) + 2, Math.floor(Ym[2])];
+              return wD
+            }(this.api, vD, nD, this.camera.forward)) && void 0 !== kD ? kD : this.cornerOnTarget(vD)) && void 0 !== cD ? cD : [Math.floor(nD[0]) + 2, Math.floor(nD[2])];
           this.placing = {
-            id: mm,
-            rotation: nm,
-            corner: [cm, this.playerLevel(), Km],
+            id: DD,
+            rotation: TD,
+            corner: [sD, this.playerLevel(), ID],
             sent: null,
             refusals: 0,
             hover: null,
             drag: null,
             moved: !1,
             stillSinceMs: performance.now()
-          }, this.update(), this.api.sendMessageToServer(Xm, {
+          }, this.update(), this.api.sendMessageToServer(mD, {
             plotsBlueprintAction: "plotsPreview"
           })
         }, this.rotate = () => {
           const {
-            id: mm,
-            rotation: xm,
-            corner: Qm
-          } = this.placing, Xm = am[(am.indexOf(xm) + 1) % am.length], [Om, , nm] = Yx(mm, xm).size, [gm, , Ym] = Yx(mm, Xm).size;
-          this.moveTo(Qm[0] + Math.floor(Om / 2) - Math.floor(gm / 2), Qm[2] + Math.floor(nm / 2) - Math.floor(Ym / 2), Xm)
-        }, this.hoverAt = (mm, xm) => {
-          this.placing.hover = [mm, xm], this.moveCentreTo(this.camera, mm, xm)
+            id: DD,
+            rotation: ED,
+            corner: aD
+          } = this.placing, mD = cD[(cD.indexOf(ED) + 1) % cD.length], [kD, , TD] = vE(DD, ED).size, [vD, , nD] = vE(DD, mD).size;
+          this.moveTo(aD[0] + Math.floor(kD / 2) - Math.floor(vD / 2), aD[2] + Math.floor(TD / 2) - Math.floor(nD / 2), mD)
+        }, this.hoverAt = (DD, ED) => {
+          this.placing.hover = [DD, ED], this.moveCentreTo(this.camera, DD, ED)
         }, this.endHover = () => {
           this.placing.hover = null
-        }, this.beginDrag = (mm, xm) => {
-          const Qm = this.placing,
+        }, this.beginDrag = (DD, ED) => {
+          const aD = this.placing,
             {
-              eye: am,
-              forward: Xm,
-              tanHalfFovX: Om,
-              tanHalfFovY: nm
+              eye: cD,
+              forward: mD,
+              tanHalfFovX: kD,
+              tanHalfFovY: TD
             } = this.camera,
-            gm = {
-              eye: [am[0], am[1], am[2]],
-              forward: [Xm[0], Xm[1], Xm[2]],
-              tanHalfFovX: Om,
-              tanHalfFovY: nm
+            vD = {
+              eye: [cD[0], cD[1], cD[2]],
+              forward: [mD[0], mD[1], mD[2]],
+              tanHalfFovX: kD,
+              tanHalfFovY: TD
             },
-            Ym = Qm.corner[1],
-            cm = zQ(gm, mm, xm, Ym);
-          Qm.hover = null, Qm.drag = cm && {
-            view: gm,
-            ground: cm,
-            corner: [Qm.corner[0], Qm.corner[2]],
-            level: Ym
+            nD = aD.corner[1],
+            sD = Ua(vD, DD, ED, nD);
+          aD.hover = null, aD.drag = sD && {
+            view: vD,
+            ground: sD,
+            corner: [aD.corner[0], aD.corner[2]],
+            level: nD
           }
-        }, this.dragTo = (mm, xm) => {
-          const Qm = this.placing.drag,
-            am = Qm && zQ(Qm.view, mm, xm, Qm.level);
-          null !== Qm && null !== am && this.moveTo(Qm.corner[0] + Math.round(am[0] - Qm.ground[0]), Qm.corner[1] + Math.round(am[1] - Qm.ground[1]))
+        }, this.dragTo = (DD, ED) => {
+          const aD = this.placing.drag,
+            cD = aD && Ua(aD.view, DD, ED, aD.level);
+          null !== aD && null !== cD && this.moveTo(aD.corner[0] + Math.round(cD[0] - aD.ground[0]), aD.corner[1] + Math.round(cD[1] - aD.ground[1]))
         }, this.endDrag = () => {
           this.placing.drag = null
         }, this.tap = () => {
-          const mm = this.view;
-          mm.waiting || (mm.blocked ? this.LK({
-            ...mm,
+          const DD = this.view;
+          DD.waiting || (DD.blocked ? this.Ou({
+            ...DD,
             refusals: ++this.placing.refusals
           }) : this.build())
         }, this.build = () => {
-          const mm = this.placing,
+          const DD = this.placing,
             {
-              id: xm,
-              rotation: Qm,
-              corner: am
-            } = mm;
-          this.api.sendMessageToServer(Xm, {
+              id: ED,
+              rotation: aD,
+              corner: cD
+            } = DD;
+          this.api.sendMessageToServer(mD, {
             plotsBlueprintAction: "plotsPlace",
-            plotsBlueprintId: xm,
-            plotsCornerX: am[0],
-            plotsCornerY: am[1],
-            plotsCornerZ: am[2],
-            plotsRotation: Qm
-          }), mm.sent = {
+            plotsBlueprintId: ED,
+            plotsCornerX: cD[0],
+            plotsCornerY: cD[1],
+            plotsCornerZ: cD[2],
+            plotsRotation: aD
+          }), DD.sent = {
             atMs: performance.now(),
-            corner: [...am],
-            rotation: Qm,
+            corner: [...cD],
+            rotation: aD,
             timedOut: !1
           }, this.update()
         }, this.stop = () => {
-          null !== this.placing && (this.close(), this.api.sendMessageToServer(Xm, {
+          null !== this.placing && (this.close(), this.api.sendMessageToServer(mD, {
             plotsBlueprintAction: "plotsPreviewOff"
           }))
-        }, this.chunkWatch = new MQ(mm), this.meshes = new iQ.l(mm)
+        }, this.chunkWatch = new za(DD), this.meshes = new fa.k(DD)
       }
       getView() {
         return this.view
       }
-      Py() {
-        const mm = this.placing;
-        null !== mm && (null !== mm.sent && !mm.sent.timedOut && performance.now() - mm.sent.atMs > fx.e ? (mm.sent.timedOut = !0, this.update()) : (this.followPlayerLevel(mm) || this.chunkWatch.changed() || this.view.settled !== HQ(mm, this.view.blocked)) && this.update())
+      My() {
+        const DD = this.placing;
+        null !== DD && (null !== DD.sent && !DD.sent.timedOut && performance.now() - DD.sent.atMs > rE.b ? (DD.sent.timedOut = !0, this.update()) : (this.followPlayerLevel(DD) || this.chunkWatch.changed() || this.view.settled !== Oa(DD, this.view.blocked)) && this.update())
       }
-      afterRender(mm) {
-        ! function(mm, xm) {
-          for (let Qm = 0; Qm < 3; Qm++) xm.eye[Qm] = mm.cameraPosition[Qm], xm.forward[Qm] = mm.cameraDirection[Qm];
-          xm.tanHalfFovX = mm.tanHalfFovX, xm.tanHalfFovY = mm.tanHalfFovY
-        }(mm, this.camera);
-        const xm = this.placing;
-        null !== xm && null !== xm.hover && this.moveCentreTo(this.camera, xm.hover[0], xm.hover[1])
+      afterRender(DD) {
+        ! function(DD, ED) {
+          for (let aD = 0; aD < 3; aD++) ED.eye[aD] = DD.cameraPosition[aD], ED.forward[aD] = DD.cameraDirection[aD];
+          ED.tanHalfFovX = DD.tanHalfFovX, ED.tanHalfFovY = DD.tanHalfFovY
+        }(DD, this.camera);
+        const ED = this.placing;
+        null !== ED && null !== ED.hover && this.moveCentreTo(this.camera, ED.hover[0], ED.hover[1])
       }
-      Dy(mm) {
-        const xm = this.placing;
-        if (null === xm || null === xm.sent || "active" !== mm[0]) return;
+      Wy(DD) {
+        const ED = this.placing;
+        if (null === ED || null === ED.sent || "active" !== DD[0]) return;
         const {
-          sent: Qm
-        } = xm, [, am, Xm, Om, nm, gm, Ym] = mm;
-        Xm && am === xm.id && Ym === Qm.rotation && Om === Qm.corner[0] && nm === Qm.corner[1] && gm === Qm.corner[2] && this.close()
+          sent: aD
+        } = ED, [, cD, mD, kD, TD, vD, nD] = DD;
+        mD && cD === ED.id && nD === aD.rotation && kD === aD.corner[0] && TD === aD.corner[1] && vD === aD.corner[2] && this.close()
       }
       endFromServer() {
         null !== this.placing && this.close()
@@ -2024,1232 +2024,1232 @@ export const modules = {
       dispose() {
         this.meshes.dispose()
       }
-      cornerOnTarget(mm) {
-        let [xm, , Qm] = mm;
-        const am = this.api.getTargetedBlock();
-        if (null === am) return null;
-        const [Xm, , Om] = am.position;
-        return [Xm - Math.floor(xm / 2), Om - Math.floor(Qm / 2)]
+      cornerOnTarget(DD) {
+        let [ED, , aD] = DD;
+        const cD = this.api.getTargetedBlock();
+        if (null === cD) return null;
+        const [mD, , kD] = cD.position;
+        return [mD - Math.floor(ED / 2), kD - Math.floor(aD / 2)]
       }
       playerLevel() {
-        var mm;
-        const [xm, Qm, am] = this.api.gJ(this.localPlayerId);
-        if (null !== (mm = this.api.getLocalPlayerMovement()) && void 0 !== mm && mm.onGround) return Math.ceil(Qm - .01);
-        const [Xm, Om, nm] = [Math.floor(xm), Math.floor(Qm), Math.floor(am)];
-        for (let gm = Om; gm >= Om - 2; gm--)
-          if (this.api.isSolidToPlayerBlockId(this.api.getBlockId(Xm, gm, nm))) return gm + 1;
-        return Om
+        var DD;
+        const [ED, aD, cD] = this.api.xW(this.localPlayerId);
+        if (null !== (DD = this.api.getLocalPlayerMovement()) && void 0 !== DD && DD.onGround) return Math.ceil(aD - .01);
+        const [mD, kD, TD] = [Math.floor(ED), Math.floor(aD), Math.floor(cD)];
+        for (let vD = kD; vD >= kD - 2; vD--)
+          if (this.api.isSolidToPlayerBlockId(this.api.getBlockId(mD, vD, TD))) return vD + 1;
+        return kD
       }
-      followPlayerLevel(mm) {
-        if (ma(mm)) return !1;
-        const xm = this.playerLevel();
-        return xm !== mm.corner[1] && (mm.corner[1] = xm, !0)
+      followPlayerLevel(DD) {
+        if (da(DD)) return !1;
+        const ED = this.playerLevel();
+        return ED !== DD.corner[1] && (DD.corner[1] = ED, !0)
       }
-      moveCentreTo(mm, xm, Qm) {
-        const am = this.placing,
-          Xm = zQ(mm, xm, Qm, am.corner[1]);
-        if (null !== Xm) {
-          const [mm, , xm] = Yx(am.id, am.rotation).size;
-          this.moveTo(Math.round(Xm[0] - mm / 2), Math.round(Xm[1] - xm / 2))
+      moveCentreTo(DD, ED, aD) {
+        const cD = this.placing,
+          mD = Ua(DD, ED, aD, cD.corner[1]);
+        if (null !== mD) {
+          const [DD, , ED] = vE(cD.id, cD.rotation).size;
+          this.moveTo(Math.round(mD[0] - DD / 2), Math.round(mD[1] - ED / 2))
         }
       }
-      moveTo(mm, xm) {
-        let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.placing.rotation;
-        const am = this.placing;
-        if (ma(am)) return;
-        const [Xm, Om, nm] = am.corner;
-        if (this.centreOnPlot(Xm, nm) && !this.centreOnPlot(mm, xm, Qm))
-          if (this.centreOnPlot(mm, nm, Qm)) xm = nm;
+      moveTo(DD, ED) {
+        let aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.placing.rotation;
+        const cD = this.placing;
+        if (da(cD)) return;
+        const [mD, kD, TD] = cD.corner;
+        if (this.centreOnPlot(mD, TD) && !this.centreOnPlot(DD, ED, aD))
+          if (this.centreOnPlot(DD, TD, aD)) ED = TD;
           else {
-            if (!this.centreOnPlot(Xm, xm, Qm)) return;
-            mm = Xm
-          } mm === Xm && xm === nm && Qm === am.rotation || (am.rotation = Qm, am.corner = [mm, Om, xm], am.moved = !0, am.stillSinceMs = performance.now(), this.update())
+            if (!this.centreOnPlot(mD, ED, aD)) return;
+            DD = mD
+          } DD === mD && ED === TD && aD === cD.rotation || (cD.rotation = aD, cD.corner = [DD, kD, ED], cD.moved = !0, cD.stillSinceMs = performance.now(), this.update())
       }
-      centreOnPlot(mm, xm) {
-        let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.placing.rotation;
+      centreOnPlot(DD, ED) {
+        let aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : this.placing.rotation;
         const {
-          id: am,
-          corner: Xm
-        } = this.placing, [Om, , nm] = Yx(am, Qm).size;
-        return this.api.canModifyBlockAt(mm + Math.floor(Om / 2), Xm[1], xm + Math.floor(nm / 2))
+          id: cD,
+          corner: mD
+        } = this.placing, [kD, , TD] = vE(cD, aD).size;
+        return this.api.canModifyBlockAt(DD + Math.floor(kD / 2), mD[1], ED + Math.floor(TD / 2))
       }
       close() {
-        this.placing = null, this.meshes.dispose(), this.LK(null)
+        this.placing = null, this.meshes.dispose(), this.Ou(null)
       }
       update() {
         const {
-          id: mm,
-          rotation: xm,
-          corner: Qm,
-          refusals: am
-        } = this.placing, Xm = new iQ.k, Om = [];
-        let nm = !1,
-          gm = 0;
+          id: DD,
+          rotation: ED,
+          corner: aD,
+          refusals: cD
+        } = this.placing, mD = new fa.j, kD = [];
+        let TD = !1,
+          vD = 0;
         for (const {
-            offset: ym,
-            block: em
+            offset: uD,
+            block: yD
           }
-          of Yx(mm, xm).cells) {
-          const [mm, xm, am] = [Qm[0] + ym[0], Qm[1] + ym[1], Qm[2] + ym[2]];
-          Om.push(mm, xm, am);
-          const Ym = !this.api.canModifyBlockAt(mm, xm, am),
-            cm = this.api.getBlockId(mm, xm, am),
-            Km = !IQ(cm) && !wQ(this.api.blockNameToBlockId(em), cm);
-          nm ||= Ym, gm += Km ? 1 : 0, Ym || Km ? Xm.add(mm, xm, am, iQ.f, iQ.c) : Xm.add(mm, xm, am, BQ(em), CQ, (0, pQ.h)(em))
+          of vE(DD, ED).cells) {
+          const [DD, ED, cD] = [aD[0] + uD[0], aD[1] + uD[1], aD[2] + uD[2]];
+          kD.push(DD, ED, cD);
+          const nD = !this.api.canModifyBlockAt(DD, ED, cD),
+            sD = this.api.getBlockId(DD, ED, cD),
+            ID = !Xa(sD) && !Ra(this.api.blockNameToBlockId(yD), sD);
+          TD ||= nD, vD += ID ? 1 : 0, nD || ID ? mD.add(DD, ED, cD, fa.d, fa.c) : mD.add(DD, ED, cD, La(yD), ga, (0, xa.f)(yD))
         }
-        this.chunkWatch.watch(Om), this.meshes.show(Xm.toArray());
-        const Ym = this.view,
-          cm = ma(this.placing),
-          Km = HQ(this.placing, nm);
-        (null === Ym || void 0 === Ym ? void 0 : Ym.id) === mm && Ym.blocked === nm && Ym.toClear === gm && Ym.waiting === cm && Ym.refusals === am && Ym.settled === Km || this.LK({
-          id: mm,
-          blocked: nm,
-          toClear: gm,
-          waiting: cm,
-          refusals: am,
-          settled: Km
+        this.chunkWatch.watch(kD), this.meshes.show(mD.toArray());
+        const nD = this.view,
+          sD = da(this.placing),
+          ID = Oa(this.placing, TD);
+        (null === nD || void 0 === nD ? void 0 : nD.id) === DD && nD.blocked === TD && nD.toClear === vD && nD.waiting === sD && nD.refusals === cD && nD.settled === ID || this.Ou({
+          id: DD,
+          blocked: TD,
+          toClear: vD,
+          waiting: sD,
+          refusals: cD,
+          settled: ID
         })
       }
-      LK(mm) {
-        this.view = mm, km.k.LK(LQ, mm, !0)
+      Ou(DD) {
+        this.view = DD, AD.l.Ou(pa, DD, !0)
       }
     }
 
-    function HQ(mm, xm) {
+    function Oa(DD, ED) {
       let {
-        moved: Qm,
-        stillSinceMs: am
-      } = mm;
-      return !xm && performance.now() - am >= (Qm ? 1500 : 6e3)
+        moved: aD,
+        stillSinceMs: cD
+      } = DD;
+      return !ED && performance.now() - cD >= (aD ? 1500 : 6e3)
     }
 
-    function ma(mm) {
+    function da(DD) {
       let {
-        sent: xm
-      } = mm;
-      return null !== xm && !xm.timedOut
+        sent: ED
+      } = DD;
+      return null !== ED && !ED.timedOut
     }
-    var xa = Qm(7656);
-    class Qa {
-      constructor(mm) {
-        this.placement = mm, this.press = null
+    var Dc = aD(7689);
+    class Ec {
+      constructor(DD) {
+        this.placement = DD, this.press = null
       }
-      down(mm) {
+      down(DD) {
         if (null !== this.press) return !1;
         const {
-          id: xm,
-          mouse: Qm,
-          x: am,
-          y: Xm,
-          atMs: Om
-        } = mm;
+          id: ED,
+          mouse: aD,
+          x: cD,
+          y: mD,
+          atMs: kD
+        } = DD;
         return this.press = {
-          id: xm,
-          mouse: Qm,
-          x: am,
-          y: Xm,
-          atMs: Om,
+          id: ED,
+          mouse: aD,
+          x: cD,
+          y: mD,
+          atMs: kD,
           moved: !1
-        }, Qm || this.placement.beginDrag(mm.ndcX, mm.ndcY), !0
+        }, aD || this.placement.beginDrag(DD.ndcX, DD.ndcY), !0
       }
-      move(mm) {
-        const xm = this.press;
-        null !== xm && xm.id === mm.id && (xm.moved ||= Math.hypot(mm.x - xm.x, mm.y - xm.y) > 8), mm.mouse ? this.placement.hoverAt(mm.ndcX, mm.ndcY) : (null === xm || void 0 === xm ? void 0 : xm.id) === mm.id && this.placement.dragTo(mm.ndcX, mm.ndcY)
+      move(DD) {
+        const ED = this.press;
+        null !== ED && ED.id === DD.id && (ED.moved ||= Math.hypot(DD.x - ED.x, DD.y - ED.y) > 8), DD.mouse ? this.placement.hoverAt(DD.ndcX, DD.ndcY) : (null === ED || void 0 === ED ? void 0 : ED.id) === DD.id && this.placement.dragTo(DD.ndcX, DD.ndcY)
       }
-      up(mm) {
-        const xm = this.press;
-        (null === xm || void 0 === xm ? void 0 : xm.id) === mm.id && (this.move(mm), this.end(), !xm.moved && (xm.mouse || mm.atMs - xm.atMs <= 250) && this.placement.tap())
+      up(DD) {
+        const ED = this.press;
+        (null === ED || void 0 === ED ? void 0 : ED.id) === DD.id && (this.move(DD), this.end(), !ED.moved && (ED.mouse || DD.atMs - ED.atMs <= 250) && this.placement.tap())
       }
-      cancel(mm) {
-        var xm;
-        (null === (xm = this.press) || void 0 === xm ? void 0 : xm.id) === mm && this.end()
+      cancel(DD) {
+        var ED;
+        (null === (ED = this.press) || void 0 === ED ? void 0 : ED.id) === DD && this.end()
       }
-      leave(mm) {
+      leave(DD) {
         let {
-          id: xm,
-          mouse: Qm
-        } = mm;
-        Qm && this.placement.endHover(), this.cancel(xm)
+          id: ED,
+          mouse: aD
+        } = DD;
+        aD && this.placement.endHover(), this.cancel(ED)
       }
       end() {
         this.press.mouse || this.placement.endDrag(), this.press = null
       }
     }
-    const aa = "PlotsPlacementLayer";
+    const ac = "PlotsPlacementLayer";
 
-    function Xa(mm) {
+    function cc(DD) {
       let {
-        placement: xm
-      } = mm;
-      return null === (0, Ym.h)(LQ, xm.getView()) ? null : (0, Nm.jsx)(Oa, {
-        placement: xm
+        placement: ED
+      } = DD;
+      return null === (0, nD.i)(pa, ED.getView()) ? null : (0, JD.jsx)(mc, {
+        placement: ED
       })
     }
 
-    function Oa(mm) {
+    function mc(DD) {
       let {
-        placement: xm
-      } = mm;
-      (0, xa.e)(!0, !0, aa);
-      const Qm = (0, Om.useMemo)((() => new Qa(xm)), [xm]);
-      return (0, Nm.jsx)("div", {
+        placement: ED
+      } = DD;
+      (0, Dc.c)(!0, !0, ac);
+      const aD = (0, kD.useMemo)((() => new Ec(ED)), [ED]);
+      return (0, JD.jsx)("div", {
         className: "PlotsPlacementLayer",
-        onPointerDown: mm => {
-          "mouse" === mm.pointerType && 0 !== mm.button || !Qm.down(na(mm)) || mm.currentTarget.setPointerCapture(mm.pointerId)
+        onPointerDown: DD => {
+          "mouse" === DD.pointerType && 0 !== DD.button || !aD.down(kc(DD)) || DD.currentTarget.setPointerCapture(DD.pointerId)
         },
-        onPointerMove: mm => {
-          Qm.move(na(mm))
+        onPointerMove: DD => {
+          aD.move(kc(DD))
         },
-        onPointerUp: mm => {
-          Qm.up(na(mm))
+        onPointerUp: DD => {
+          aD.up(kc(DD))
         },
-        onPointerCancel: mm => {
-          Qm.cancel(mm.pointerId)
+        onPointerCancel: DD => {
+          aD.cancel(DD.pointerId)
         },
-        onLostPointerCapture: mm => {
-          Qm.cancel(mm.pointerId)
+        onLostPointerCapture: DD => {
+          aD.cancel(DD.pointerId)
         },
-        onPointerLeave: mm => {
-          Qm.leave(na(mm))
+        onPointerLeave: DD => {
+          aD.leave(kc(DD))
         },
         "aria-hidden": !0
       })
     }
 
-    function na(mm) {
+    function kc(DD) {
       const {
-        left: xm,
-        top: Qm,
-        width: am,
-        height: Xm
-      } = mm.currentTarget.getBoundingClientRect();
+        left: ED,
+        top: aD,
+        width: cD,
+        height: mD
+      } = DD.currentTarget.getBoundingClientRect();
       return {
-        id: mm.pointerId,
-        mouse: "mouse" === mm.pointerType,
-        x: mm.clientX,
-        y: mm.clientY,
-        ndcX: (mm.clientX - xm) / am * 2 - 1,
-        ndcY: 1 - (mm.clientY - Qm) / Xm * 2,
-        atMs: mm.timeStamp
+        id: DD.pointerId,
+        mouse: "mouse" === DD.pointerType,
+        x: DD.clientX,
+        y: DD.clientY,
+        ndcX: (DD.clientX - ED) / cD * 2 - 1,
+        ndcY: 1 - (DD.clientY - aD) / mD * 2,
+        atMs: DD.timeStamp
       }
     }
 
-    function ga() {
-      return (0, sx.x)().some((mm => mm !== sx.f && mm !== aa))
+    function Tc() {
+      return (0, HE.q)().some((DD => DD !== HE.d && DD !== ac))
     }
-    const Ya = 2500;
+    const vc = 2500;
 
-    function va(mm) {
+    function nc(DD) {
       let {
-        hud: xm,
-        guide: Qm,
-        tracker: am,
-        placement: Xm,
-        children: nm
-      } = mm;
+        hud: ED,
+        guide: aD,
+        tracker: cD,
+        placement: mD,
+        children: TD
+      } = DD;
       const {
-        t: ym
-      } = (0, Km.A)(), {
-        isTouchScreen: em
-      } = (0, gm.s)(["isTouchScreen"]), Fm = (0, Ym.h)(Fx, xm.getGuide()), bm = (0, Ym.h)(ex, xm.getPlot()), Vm = (0, Ym.h)(vx, am.get()), Dm = function(mm) {
+        t: uD
+      } = (0, ID.H)(), {
+        isTouchScreen: yD
+      } = (0, vD.n)(["isTouchScreen"]), SD = (0, nD.i)(SE, ED.getGuide()), CD = (0, nD.i)(yE, ED.getPlot()), FD = (0, nD.i)(nE, cD.get()), jD = function(DD) {
         const {
-          loadingOverlayVisible: xm
-        } = (0, gm.s)(["loadingOverlayVisible"]), Qm = (0, rx.m)(), am = (0, Gx.b)(), [Xm, nm] = (0, Om.useState)(ga);
-        (0, Om.useEffect)((() => {
-          const mm = () => {
-            nm(ga())
+          loadingOverlayVisible: ED
+        } = (0, vD.n)(["loadingOverlayVisible"]), aD = (0, tE.p)(), cD = (0, QE.b)(), [mD, TD] = (0, kD.useState)(Tc);
+        (0, kD.useEffect)((() => {
+          const DD = () => {
+            TD(Tc())
           };
-          mm();
-          const xm = (0, sx.u)(mm),
-            Qm = (0, sx.q)(mm);
+          DD();
+          const ED = (0, HE.m)(DD),
+            aD = (0, HE.l)(DD);
           return () => {
-            xm(), Qm()
+            ED(), aD()
           }
         }), []);
-        const cm = (0, Ym.h)(LQ, mm.getView()),
-          Km = "clientGame" === (0, dx.B)(Qm);
+        const sD = (0, nD.i)(pa, DD.getView()),
+          ID = "clientGame" === (0, KE.u)(aD);
         return {
-          hudHidden: am || xm,
-          journalOpen: Km,
-          covered: Xm || Qm.length > 0 && !Km,
-          placing: null === cm ? null : cm.settled ? "placeBuild" : "placeSpot"
+          hudHidden: cD || ED,
+          journalOpen: ID,
+          covered: mD || aD.length > 0 && !ID,
+          placing: null === sD ? null : sD.settled ? "placeBuild" : "placeSpot"
         }
-      }(Xm), um = function(mm, xm, Qm) {
-        return "none" === mm[0] || Qm.hudHidden || Qm.journalOpen || Qm.covered ? null : null !== Qm.placing ? Qm.placing : null !== xm ? "build" : "choose" === mm[1] ? "openJournal" : null
-      }(Fm, null === Vm ? null : Vm.id, Dm), Pm = function() {
-        const [mm, xm] = (0, Om.useState)(null), [Qm, am] = (0, Om.useState)(!1);
-        return (0, Ym.d)(bx, (() => {
-          xm(performance.now())
-        })), (0, Om.useEffect)((() => {
-          if (null === mm) return;
-          const xm = window.setTimeout((() => {
-              am(!0)
-            }), Ya),
-            Qm = window.setTimeout((() => {
-              am(!1)
+      }(mD), VD = function(DD, ED, aD) {
+        return "none" === DD[0] || aD.hudHidden || aD.journalOpen || aD.covered ? null : null !== aD.placing ? aD.placing : null !== ED ? "build" : "choose" === DD[1] ? "openJournal" : null
+      }(SD, null === FD ? null : FD.id, jD), eD = function() {
+        const [DD, ED] = (0, kD.useState)(null), [aD, cD] = (0, kD.useState)(!1);
+        return (0, nD.e)(CE, (() => {
+          ED(performance.now())
+        })), (0, kD.useEffect)((() => {
+          if (null === DD) return;
+          const ED = window.setTimeout((() => {
+              cD(!0)
+            }), vc),
+            aD = window.setTimeout((() => {
+              cD(!1)
             }), 7500);
           return () => {
-            window.clearTimeout(xm), window.clearTimeout(Qm)
+            window.clearTimeout(ED), window.clearTimeout(aD)
           }
-        }), [mm]), Qm
-      }() && !Dm.hudHidden && !Dm.covered && !Dm.journalOpen && null === Dm.placing, [tm, Jm] = (0, Om.useState)(!1);
-      (0, Om.useEffect)((() => {
-        Dm.journalOpen && Jm(!0)
-      }), [Dm.journalOpen]);
-      const [Am, km] = (0, Om.useState)(null), [om, Sm] = (0, Om.useState)(null), [Tm, rm] = (0, Om.useState)(null), dm = (0, Om.useMemo)((() => ({
-        hint: um,
-        journalRef: km,
-        placementCardRef: Sm,
-        buildRef: rm
-      })), [um]), sm = "plot" === bm[0] && "own" === bm[5], Gm = em && !tm && sm ? {
-        onSkip: Qm.skip
+        }), [DD]), aD
+      }() && !jD.hudHidden && !jD.covered && !jD.journalOpen && null === jD.placing, [bD, WD] = (0, kD.useState)(!1);
+      (0, kD.useEffect)((() => {
+        jD.journalOpen && WD(!0)
+      }), [jD.journalOpen]);
+      const [wD, AD] = (0, kD.useState)(null), [PD, ND] = (0, kD.useState)(null), [GD, tD] = (0, kD.useState)(null), KD = (0, kD.useMemo)((() => ({
+        hint: VD,
+        journalRef: AD,
+        placementCardRef: ND,
+        buildRef: tD
+      })), [VD]), HD = "plot" === CD[0] && "own" === CD[5], QD = yD && !bD && HD ? {
+        onSkip: aD.skip
       } : null;
-      return (0, Nm.jsxs)(Zm.Provider, {
-        value: dm,
-        children: [nm, "openJournal" === um && null !== Am && (0, Nm.jsx)(Ax, {
-          target: Am,
+      return (0, JD.jsxs)(MD.Provider, {
+        value: KD,
+        children: [TD, "openJournal" === VD && null !== wD && (0, JD.jsx)(wE, {
+          target: wD,
           placement: "left",
-          spotlight: Gm,
-          children: em ? ym("plotsGame:guideOpenJournal") : ym("plotsGame:guideOpenJournalKeys", {
-            key: (0, cm.k)(wm)
+          spotlight: QD,
+          children: yD ? uD("plotsGame:guideOpenJournal") : uD("plotsGame:guideOpenJournalKeys", {
+            key: (0, sD.r)(RD)
           })
-        }), "placeSpot" === um && null !== om && (0, Nm.jsxs)(Nm.Fragment, {
-          children: [em && (0, Nm.jsx)(Tx, {}), (0, Nm.jsx)(Ax, {
-            target: om,
+        }), "placeSpot" === VD && null !== PD && (0, JD.jsxs)(JD.Fragment, {
+          children: [yD && (0, JD.jsx)(GE, {}), (0, JD.jsx)(wE, {
+            target: PD,
             placement: "top",
-            children: ym(em ? "plotsGame:guidePlaceSpotTouch" : "plotsGame:guidePlaceSpotMouse")
+            children: uD(yD ? "plotsGame:guidePlaceSpotTouch" : "plotsGame:guidePlaceSpotMouse")
           })]
-        }), "placeBuild" === um && null !== Tm && null !== om && (0, Nm.jsx)(Ax, {
-          target: em ? Tm : om,
+        }), "placeBuild" === VD && null !== GD && null !== PD && (0, JD.jsx)(wE, {
+          target: yD ? GD : PD,
           placement: "top",
-          children: ym(em ? "plotsGame:guidePlaceBuildTouch" : "plotsGame:guidePlaceBuildMouse")
-        }), "build" === um && null !== Vm && (0, Nm.jsx)(ox, {
-          progress: Vm,
-          guide: Qm
-        }), Pm && null !== Am && (0, Nm.jsx)(Ax, {
-          target: Am,
+          children: uD(yD ? "plotsGame:guidePlaceBuildTouch" : "plotsGame:guidePlaceBuildMouse")
+        }), "build" === VD && null !== FD && (0, JD.jsx)(PE, {
+          progress: FD,
+          guide: aD
+        }), eD && null !== wD && (0, JD.jsx)(wE, {
+          target: wD,
           placement: "left",
-          children: ym("plotsGame:guideMoreBuilds")
+          children: uD("plotsGame:guideMoreBuilds")
         })]
       })
     }
-    var ca = Qm(65959),
-      Ka = Qm(65968);
-    class ya {
-      constructor(mm, xm, Qm) {
-        this.api = mm, this.localPlayerId = xm, this.nextCell = Qm, this.hand = null, this.skip = () => {
+    var sc = aD(66401),
+      Ic = aD(66407);
+    class uc {
+      constructor(DD, ED, aD) {
+        this.api = DD, this.localPlayerId = ED, this.nextCell = aD, this.hand = null, this.skip = () => {
           this.api.sendMessageToServer("plotsGuideSkip", null)
-        }, this.bindHand = mm => {
-          this.hand = mm
+        }, this.bindHand = DD => {
+          this.hand = DD
         }
       }
-      afterRender(mm) {
-        const xm = this.hand;
-        if (null === xm) return;
-        const Qm = this.nextCell.get();
-        if (null === Qm) return void(0, ca.g)(xm, !0);
-        const am = (0, Ka.e)(xm, mm, this.api.getPositionView(this.localPlayerId), Qm, 1, 40);
-        null !== am && (0, ca.d)(xm, Math.round(100 * am.x) / 100, Math.round(100 * am.y) / 100)
+      afterRender(DD) {
+        const ED = this.hand;
+        if (null === ED) return;
+        const aD = this.nextCell.get();
+        if (null === aD) return void(0, sc.d)(ED, !0);
+        const cD = (0, Ic.c)(ED, DD, this.api.getPositionView(this.localPlayerId), aD, 1, 40);
+        null !== cD && (0, sc.c)(ED, Math.round(100 * cD.x) / 100, Math.round(100 * cD.y) / 100)
       }
     }
-    var ea = Qm(1934),
-      Fa = Qm(7663),
-      ba = Qm(1136);
-    const Va = {
-        farm_hut: Qm.p + "static/media/farm_hut.6896d8a2c96c4aa7f2fd.webp",
-        farm_house: Qm.p + "static/media/farm_house.cec7df65d0fe7e2bda7f.webp",
-        farm_barn: Qm.p + "static/media/farm_barn.be0d2b53d8dee46c2a20.webp",
-        rusticHome_tent: Qm.p + "static/media/rusticHome_tent.e0c857b94eb15660ffce.webp",
-        rusticHome_cabin: Qm.p + "static/media/rusticHome_cabin.d6d2030fc12c0f2f3bdd.webp",
-        rusticHome_house: Qm.p + "static/media/rusticHome_house.4e3af79cf97326dfd0f6.webp",
-        market_stand: Qm.p + "static/media/market_stand.945ed55a5fced389f3f2.webp",
-        market_stall: Qm.p + "static/media/market_stall.9a562807f9dff591618a.webp",
-        market_shop: Qm.p + "static/media/market_shop.190d8a0a0ea37a0db19e.webp",
-        castle_wall: Qm.p + "static/media/castle_wall.a836dd2c0361ad566caa.webp",
-        castle_gate: Qm.p + "static/media/castle_gate.84f01ebbd69b2fa991ce.webp",
-        castle_tower: Qm.p + "static/media/castle_tower.f93382e3a0eeb3089817.webp"
+    var yc = aD(2012),
+      Sc = aD(7696),
+      Cc = aD(1170);
+    const Fc = {
+        farm_hut: aD.p + "static/media/farm_hut.6896d8a2c96c4aa7f2fd.webp",
+        farm_house: aD.p + "static/media/farm_house.cec7df65d0fe7e2bda7f.webp",
+        farm_barn: aD.p + "static/media/farm_barn.be0d2b53d8dee46c2a20.webp",
+        rusticHome_tent: aD.p + "static/media/rusticHome_tent.e0c857b94eb15660ffce.webp",
+        rusticHome_cabin: aD.p + "static/media/rusticHome_cabin.d6d2030fc12c0f2f3bdd.webp",
+        rusticHome_house: aD.p + "static/media/rusticHome_house.4e3af79cf97326dfd0f6.webp",
+        market_stand: aD.p + "static/media/market_stand.945ed55a5fced389f3f2.webp",
+        market_stall: aD.p + "static/media/market_stall.9a562807f9dff591618a.webp",
+        market_shop: aD.p + "static/media/market_shop.190d8a0a0ea37a0db19e.webp",
+        castle_wall: aD.p + "static/media/castle_wall.a836dd2c0361ad566caa.webp",
+        castle_gate: aD.p + "static/media/castle_gate.84f01ebbd69b2fa991ce.webp",
+        castle_tower: aD.p + "static/media/castle_tower.f93382e3a0eeb3089817.webp"
       },
-      Da = ["plotsGame:guideEffortQuick", "plotsGame:guideEffortMedium", "plotsGame:guideEffortBigger"],
-      ua = ["market_stand", "rusticHome_tent", "farm_hut"].map((mm => ({
-        id: mm,
-        blocks: Yx(mm, 0).cells.length
-      }))).sort(((mm, xm) => mm.blocks - xm.blocks)).map(((mm, xm) => ({
-        ...mm,
-        effortKey: Da[xm]
+      jc = ["plotsGame:guideEffortQuick", "plotsGame:guideEffortMedium", "plotsGame:guideEffortBigger"],
+      Vc = ["market_stand", "rusticHome_tent", "farm_hut"].map((DD => ({
+        id: DD,
+        blocks: vE(DD, 0).cells.length
+      }))).sort(((DD, ED) => DD.blocks - ED.blocks)).map(((DD, ED) => ({
+        ...DD,
+        effortKey: jc[ED]
       })));
 
-    function Pa(mm) {
+    function ec(DD) {
       let {
-        onBuild: xm
-      } = mm;
+        onBuild: ED
+      } = DD;
       const {
-        t: Qm
-      } = (0, Km.A)();
-      return (0, Nm.jsx)("div", {
+        t: aD
+      } = (0, ID.H)();
+      return (0, JD.jsx)("div", {
         className: "PlotsJournalBookPages PlotsGuideChooserCover",
-        children: (0, Nm.jsxs)("div", {
+        children: (0, JD.jsxs)("div", {
           className: "PlotsGuideChooser",
-          children: [(0, Nm.jsx)("h3", {
+          children: [(0, JD.jsx)("h3", {
             className: "PlotsGuideChooserTitle",
-            children: Qm("plotsGame:guidePickTitle")
-          }), (0, Nm.jsxs)("p", {
+            children: aD("plotsGame:guidePickTitle")
+          }), (0, JD.jsxs)("p", {
             className: "PlotsGuideChooserNote",
-            children: [(0, Nm.jsx)("img", {
-              src: ux,
+            children: [(0, JD.jsx)("img", {
+              src: VE,
               alt: "",
               draggable: !1
-            }), Qm("plotsGame:guidePickNote")]
-          }), (0, Nm.jsx)("div", {
+            }), aD("plotsGame:guidePickNote")]
+          }), (0, JD.jsx)("div", {
             className: "PlotsGuideChooserStarters",
-            children: ua.map((mm => {
+            children: Vc.map((DD => {
               let {
-                id: am,
-                blocks: Xm,
-                effortKey: Om
-              } = mm;
-              return (0, Nm.jsxs)("article", {
+                id: cD,
+                blocks: mD,
+                effortKey: kD
+              } = DD;
+              return (0, JD.jsxs)("article", {
                 className: "PlotsGuideStarter",
-                children: [(0, Nm.jsx)("button", {
+                children: [(0, JD.jsx)("button", {
                   type: "button",
                   className: "PlotsGuideStarterSketch",
                   tabIndex: -1,
                   "aria-hidden": !0,
                   "data-pad-ignore": !0,
                   onClick: () => {
-                    xm(am)
+                    ED(cD)
                   },
-                  children: (0, Nm.jsx)("img", {
-                    src: Va[am],
+                  children: (0, JD.jsx)("img", {
+                    src: Fc[cD],
                     alt: "",
                     draggable: !1
                   })
-                }), (0, Nm.jsxs)("div", {
+                }), (0, JD.jsxs)("div", {
                   className: "PlotsGuideStarterInfo",
-                  children: [(0, Nm.jsxs)("span", {
+                  children: [(0, JD.jsxs)("span", {
                     className: "PlotsGuideStarterText",
-                    children: [(0, Nm.jsx)("span", {
+                    children: [(0, JD.jsx)("span", {
                       className: "PlotsGuideStarterName",
-                      children: Qm(rm(am).displayName.translationKey)
-                    }), (0, Nm.jsx)("span", {
+                      children: aD(tD(cD).displayName.translationKey)
+                    }), (0, JD.jsx)("span", {
                       className: "PlotsGuideStarterEffort",
-                      children: Qm(Om)
-                    }), (0, Nm.jsx)("span", {
+                      children: aD(kD)
+                    }), (0, JD.jsx)("span", {
                       className: "PlotsGuideStarterBlocks",
-                      children: Qm("plotsGame:journalBlocks", {
-                        blocks: String(Xm)
+                      children: aD("plotsGame:journalBlocks", {
+                        blocks: String(mD)
                       })
                     })]
-                  }), (0, Nm.jsx)(ea.l, {
+                  }), (0, JD.jsx)(yc.m, {
                     onClick: () => {
-                      xm(am)
+                      ED(cD)
                     },
-                    children: Qm("plotsGame:placementBuild")
+                    children: aD("plotsGame:placementBuild")
                   })]
                 })]
-              }, am)
+              }, cD)
             }))
           })]
         })
       })
     }
 
-    function ta(mm) {
+    function bc(DD) {
       let {
-        direction: xm,
-        disabled: Qm,
-        onTurn: am
-      } = mm;
+        direction: ED,
+        disabled: aD,
+        onTurn: cD
+      } = DD;
       const {
-        t: Xm
-      } = (0, Km.A)();
-      return (0, Nm.jsx)("div", {
-        className: em()("PlotsJournalArrow", xm),
-        children: (0, Nm.jsx)(ea.f, {
-          disabled: Qm,
-          ariaLabel: Xm("Forward" === xm ? "plotsGame:journalNextPage" : "plotsGame:journalPreviousPage"),
+        t: mD
+      } = (0, ID.H)();
+      return (0, JD.jsx)("div", {
+        className: yD()("PlotsJournalArrow", ED),
+        children: (0, JD.jsx)(yc.h, {
+          disabled: aD,
+          ariaLabel: mD("Forward" === ED ? "plotsGame:journalNextPage" : "plotsGame:journalPreviousPage"),
           onClick: () => {
-            am(xm)
+            cD(ED)
           },
-          children: (0, Nm.jsx)(Dm.d, {
+          children: (0, JD.jsx)(jD.e, {
             name: "angle-up"
           })
         })
       })
     }
-    var Ja = Qm(6399);
-    const Aa = {
+    var Wc = aD(6395);
+    const wc = {
       small: "plotsGame:journalTierSmall",
       medium: "plotsGame:journalTierMedium",
       large: "plotsGame:journalTierLarge"
     };
 
-    function Za(mm) {
+    function Mc(DD) {
       let {
-        page: xm,
-        building: Qm,
-        onBuild: am,
-        onPutAway: Xm
-      } = mm;
+        page: ED,
+        building: aD,
+        onBuild: cD,
+        onPutAway: mD
+      } = DD;
       const {
-        t: Om
-      } = (0, Km.A)(), {
-        displayName: nm,
-        tier: gm
-      } = rm(xm.id), Ym = Yx(xm.id, 0).cells.length, cm = "locked" === xm.state, ym = Qm ? ea.f : ea.l;
-      return (0, Nm.jsxs)("article", {
-        className: em()("PlotsJournalPage", {
-          Locked: cm
+        t: kD
+      } = (0, ID.H)(), {
+        displayName: TD,
+        tier: vD
+      } = tD(ED.id), nD = vE(ED.id, 0).cells.length, sD = "locked" === ED.state, uD = aD ? yc.h : yc.m;
+      return (0, JD.jsxs)("article", {
+        className: yD()("PlotsJournalPage", {
+          Locked: sD
         }),
-        children: [(0, Nm.jsx)("h3", {
+        children: [(0, JD.jsx)("h3", {
           className: "PlotsJournalPageName",
-          children: Om(nm.translationKey)
-        }), (0, Nm.jsxs)("div", {
+          children: kD(TD.translationKey)
+        }), (0, JD.jsxs)("div", {
           className: "PlotsJournalPageMeta",
-          children: [Om(Aa[gm]), " \xb7 ", Om("plotsGame:journalBlocks", {
-            blocks: String(Ym)
+          children: [kD(wc[vD]), " \xb7 ", kD("plotsGame:journalBlocks", {
+            blocks: String(nD)
           })]
-        }), (0, Nm.jsxs)("div", {
+        }), (0, JD.jsxs)("div", {
           className: "PlotsJournalSketch",
-          children: [Tm.map((mm => (0, Nm.jsx)("img", {
-            className: em()({
-              Shown: mm === xm.id
+          children: [GD.map((DD => (0, JD.jsx)("img", {
+            className: yD()({
+              Shown: DD === ED.id
             }),
-            src: Va[mm],
+            src: Fc[DD],
             alt: "",
             draggable: !1
-          }, mm))), "completed" === xm.state && (0, Nm.jsx)("span", {
+          }, DD))), "completed" === ED.state && (0, JD.jsx)("span", {
             className: "PlotsJournalStamp",
-            children: Om("plotsGame:journalBuilt")
-          }), cm && (0, Nm.jsx)("span", {
+            children: kD("plotsGame:journalBuilt")
+          }), sD && (0, JD.jsx)("span", {
             className: "PlotsJournalLock",
-            children: (0, Nm.jsx)(Dm.d, {
+            children: (0, JD.jsx)(jD.e, {
               name: "lock"
             })
           })]
-        }), null !== xm.note && (0, Nm.jsx)("p", {
+        }), null !== ED.note && (0, JD.jsx)("p", {
           className: "PlotsJournalNote",
-          children: Om(xm.note)
-        }), (0, Nm.jsxs)("div", {
+          children: kD(ED.note)
+        }), (0, JD.jsxs)("div", {
           className: "PlotsJournalPageAction",
-          children: ["locked" === xm.state && (0, Nm.jsx)("p", {
+          children: ["locked" === ED.state && (0, JD.jsx)("p", {
             className: "PlotsJournalHint",
-            children: Om("plotsGame:journalLocked", {
-              name: Om(rm(xm.unlockedBy).displayName.translationKey)
+            children: kD("plotsGame:journalLocked", {
+              name: kD(tD(ED.unlockedBy).displayName.translationKey)
             })
-          }), xm.active && (0, Nm.jsxs)(Nm.Fragment, {
-            children: [(0, Nm.jsx)("p", {
+          }), ED.active && (0, JD.jsxs)(JD.Fragment, {
+            children: [(0, JD.jsx)("p", {
               className: "PlotsJournalHint Building",
-              children: Om("plotsGame:journalBuilding")
-            }), (0, Nm.jsx)(ea.g, {
-              onClick: Xm,
-              children: Om("plotsGame:journalPutAway")
+              children: kD("plotsGame:journalBuilding")
+            }), (0, JD.jsx)(yc.i, {
+              onClick: mD,
+              children: kD("plotsGame:journalPutAway")
             })]
-          }), !cm && !xm.active && (0, Nm.jsx)(ym, {
+          }), !sD && !ED.active && (0, JD.jsx)(uD, {
             onClick: () => {
-              am(xm.id)
+              cD(ED.id)
             },
-            children: Om("plotsGame:placementBuild")
+            children: kD("plotsGame:placementBuild")
           })]
         })]
       })
     }
 
-    function ka(mm) {
+    function Ac(DD) {
       let {
-        className: xm,
-        page: Qm,
-        hidden: am,
-        building: Xm,
-        journal: nm
-      } = mm;
-      const gm = (0, Om.useRef)(null);
-      return (0, Ja.c)(gm, am), (0, Nm.jsxs)("div", {
-        ref: gm,
-        className: em()("PlotsJournalSide", xm),
-        children: [void 0 !== Qm && (0, Nm.jsx)(Za, {
-          page: Qm,
-          building: Xm,
-          onBuild: nm.build,
-          onPutAway: nm.putAway
-        }), void 0 === Qm && (0, Nm.jsx)("div", {
+        className: ED,
+        page: aD,
+        hidden: cD,
+        building: mD,
+        journal: TD
+      } = DD;
+      const vD = (0, kD.useRef)(null);
+      return (0, Wc.c)(vD, cD), (0, JD.jsxs)("div", {
+        ref: vD,
+        className: yD()("PlotsJournalSide", ED),
+        children: [void 0 !== aD && (0, JD.jsx)(Mc, {
+          page: aD,
+          building: mD,
+          onBuild: TD.build,
+          onPutAway: TD.putAway
+        }), void 0 === aD && (0, JD.jsx)("div", {
           className: "PlotsJournalPage"
         })]
       })
     }
-    var oa = Qm(2651);
+    var Pc = aD(2722);
 
-    function Sa(mm) {
-      return Math.cos((0, oa.g)(mm))
+    function Nc(DD) {
+      return Math.cos((0, Pc.h)(DD))
     }
 
-    function Ta(mm) {
-      return (0, oa.u)(Math.acos(TQ.c.clamp(mm, -1, 1)))
+    function Gc(DD) {
+      return (0, Pc.t)(Math.acos(Ga.c.clamp(DD, -1, 1)))
     }
 
-    function ra(mm, xm, Qm, am, Xm) {
-      const Om = Math.abs(xm - mm),
-        nm = (0, oa.u)(Xm / (Qm * Math.abs(Math.sin((0, oa.g)(mm))))),
-        gm = 450 * Math.min(1, Om / am),
-        Ym = nm > 0 ? 3 * Om / nm : 1 / 0;
-      return Math.round(Math.max(120, Math.min(gm, Ym)))
+    function tc(DD, ED, aD, cD, mD) {
+      const kD = Math.abs(ED - DD),
+        TD = (0, Pc.t)(mD / (aD * Math.abs(Math.sin((0, Pc.h)(DD))))),
+        vD = 450 * Math.min(1, kD / cD),
+        nD = TD > 0 ? 3 * kD / TD : 1 / 0;
+      return Math.round(Math.max(120, Math.min(vD, nD)))
     }
-    class da {
+    class Kc {
       constructor() {
         this.samples = []
       }
-      add(mm, xm) {
+      add(DD, ED) {
         for (this.samples.push({
-            x: mm,
-            at: xm
-          }); xm - this.samples[0].at > 100;) this.samples.shift()
+            x: DD,
+            at: ED
+          }); ED - this.samples[0].at > 100;) this.samples.shift()
       }
       get() {
-        const mm = this.samples[0],
-          xm = this.samples[this.samples.length - 1];
-        return xm.at > mm.at ? (xm.x - mm.x) / (xm.at - mm.at) : 0
+        const DD = this.samples[0],
+          ED = this.samples[this.samples.length - 1];
+        return ED.at > DD.at ? (ED.x - DD.x) / (ED.at - DD.at) : 0
       }
     }
-    var sa = Qm(3821);
+    var Hc = aD(3836);
 
-    function Ga(mm) {
-      return Ta(new DOMMatrixReadOnly(getComputedStyle(mm).transform).m11)
+    function Qc(DD) {
+      return Gc(new DOMMatrixReadOnly(getComputedStyle(DD).transform).m11)
     }
 
-    function fa(mm, xm) {
-      mm.style.transform = `rotateY(${-xm}deg)`, mm.classList.add("Turning")
+    function rc(DD, ED) {
+      DD.style.transform = `rotateY(${-ED}deg)`, DD.classList.add("Turning")
     }
 
-    function ha(mm, xm, Qm) {
-      const [am, Xm] = (0, Om.useState)(Qm), nm = (0, Om.useRef)(null), gm = (0, Om.useRef)(null), Ym = (0, Om.useRef)({
+    function qc(DD, ED, aD) {
+      const [cD, mD] = (0, kD.useState)(aD), TD = (0, kD.useRef)(null), vD = (0, kD.useRef)(null), nD = (0, kD.useRef)({
         Forward: null,
         Back: null
-      }), cm = xm ? 2 : 1, Km = xm ? 180 : 90, ym = am - am % cm, em = ym > 0, Fm = ym + cm < mm, bm = (0, Om.useCallback)((() => {
-        const mm = gm.current;
-        return null === mm ? ym : (gm.current = null, mm.animation.cancel(), (xm = Ym.current[mm.direction]).style.transform = "", xm.classList.remove("Turning"), null === mm.next ? ym : (Xm(mm.next), mm.next));
-        var xm
-      }), [ym]), Vm = (0, Om.useCallback)(((mm, xm, Qm, am) => {
-        const Xm = Ym.current[mm],
-          Om = Ga(Xm),
-          nm = xm === ("Forward" === mm) ? Km : 0;
-        fa(Xm, nm);
-        const ym = Xm.animate([{
-          transform: `rotateY(${-Om}deg)`
+      }), sD = ED ? 2 : 1, ID = ED ? 180 : 90, uD = cD - cD % sD, yD = uD > 0, SD = uD + sD < DD, CD = (0, kD.useCallback)((() => {
+        const DD = vD.current;
+        return null === DD ? uD : (vD.current = null, DD.animation.cancel(), (ED = nD.current[DD.direction]).style.transform = "", ED.classList.remove("Turning"), null === DD.next ? uD : (mD(DD.next), DD.next));
+        var ED
+      }), [uD]), FD = (0, kD.useCallback)(((DD, ED, aD, cD) => {
+        const mD = nD.current[DD],
+          kD = Qc(mD),
+          TD = ED === ("Forward" === DD) ? ID : 0;
+        rc(mD, TD);
+        const uD = mD.animate([{
+          transform: `rotateY(${-kD}deg)`
         }, {
-          transform: `rotateY(${-nm}deg)`
+          transform: `rotateY(${-TD}deg)`
         }], {
-          duration: (0, sa.d)() ? 0 : ra(Om, nm, Xm.offsetWidth, Km, nm > Om ? -Qm : Qm),
+          duration: (0, Hc.e)() ? 0 : tc(kD, TD, mD.offsetWidth, ID, TD > kD ? -aD : aD),
           easing: "cubic-bezier(0.25, 0.75, 0.5, 1)"
         });
-        gm.current = {
-          direction: mm,
-          animation: ym,
-          next: xm ? am + ("Forward" === mm ? cm : -cm) : null
-        }, ym.onfinish = () => {
-          var mm;
-          (null === (mm = gm.current) || void 0 === mm ? void 0 : mm.animation) === ym && bm()
+        vD.current = {
+          direction: DD,
+          animation: uD,
+          next: ED ? cD + ("Forward" === DD ? sD : -sD) : null
+        }, uD.onfinish = () => {
+          var DD;
+          (null === (DD = vD.current) || void 0 === DD ? void 0 : DD.animation) === uD && CD()
         }
-      }), [cm, Km, bm]), Dm = (0, Om.useCallback)((xm => {
-        if (null !== nm.current) return;
-        const Qm = bm();
-        ("Forward" === xm ? Qm + cm < mm : Qm > 0) && Vm(xm, !0, 0, Qm)
-      }), [bm, Vm, cm, mm]);
-      (0, Om.useEffect)((() => () => {
-        var mm;
-        null === (mm = gm.current) || void 0 === mm || mm.animation.cancel()
-      }), []), (0, Om.useEffect)((() => {
-        const mm = mm => {
-          var xm;
-          mm.pointerId !== (null === (xm = nm.current) || void 0 === xm ? void 0 : xm.pointerId) || nm.current.following || (nm.current = null)
+      }), [sD, ID, CD]), jD = (0, kD.useCallback)((ED => {
+        if (null !== TD.current) return;
+        const aD = CD();
+        ("Forward" === ED ? aD + sD < DD : aD > 0) && FD(ED, !0, 0, aD)
+      }), [CD, FD, sD, DD]);
+      (0, kD.useEffect)((() => () => {
+        var DD;
+        null === (DD = vD.current) || void 0 === DD || DD.animation.cancel()
+      }), []), (0, kD.useEffect)((() => {
+        const DD = DD => {
+          var ED;
+          DD.pointerId !== (null === (ED = TD.current) || void 0 === ED ? void 0 : ED.pointerId) || TD.current.following || (TD.current = null)
         };
-        return window.addEventListener("pointerup", mm), () => {
-          window.removeEventListener("pointerup", mm)
+        return window.addEventListener("pointerup", DD), () => {
+          window.removeEventListener("pointerup", DD)
         }
       }), []);
-      const um = (mm, xm, Qm) => {
-          const am = function(mm, xm, Qm, am) {
-            return (mm < 0 ? Qm : am) ? TQ.c.clampAbs(mm, xm) : Math.sign(mm) * xm * (1 - 1 / (.55 * Math.abs(mm) / xm + 1))
-          }(mm.base + Qm, cm * mm.width, Fm, em);
-          return "Forward" === xm ? Math.min(am, 0) : Math.max(am, 0)
+      const VD = (DD, ED, aD) => {
+          const cD = function(DD, ED, aD, cD) {
+            return (DD < 0 ? aD : cD) ? Ga.c.clampAbs(DD, ED) : Math.sign(DD) * ED * (1 - 1 / (.55 * Math.abs(DD) / ED + 1))
+          }(DD.base + aD, sD * DD.width, SD, yD);
+          return "Forward" === ED ? Math.min(cD, 0) : Math.max(cD, 0)
         },
-        Pm = (mm, xm) => {
-          const Qm = nm.current;
-          if (nm.current = null, null === Qm.direction) return;
-          Qm.speed.add(mm, xm);
-          const am = Qm.speed.get(),
-            Xm = um(Qm, Qm.direction, mm - Qm.x);
-          Vm(Qm.direction, null !== function(mm, xm, Qm, am, Xm) {
-            if (Math.abs(xm) >= .3 ? Math.sign(xm) !== Math.sign(mm) : Math.abs(mm) < .5 * Qm) return null;
-            const Om = mm < 0 ? "Forward" : "Back";
-            return ("Forward" === Om ? am : Xm) ? Om : null
-          }(Xm, am, cm * Qm.width, Fm, em), am, ym)
+        eD = (DD, ED) => {
+          const aD = TD.current;
+          if (TD.current = null, null === aD.direction) return;
+          aD.speed.add(DD, ED);
+          const cD = aD.speed.get(),
+            mD = VD(aD, aD.direction, DD - aD.x);
+          FD(aD.direction, null !== function(DD, ED, aD, cD, mD) {
+            if (Math.abs(ED) >= .3 ? Math.sign(ED) !== Math.sign(DD) : Math.abs(DD) < .5 * aD) return null;
+            const kD = DD < 0 ? "Forward" : "Back";
+            return ("Forward" === kD ? cD : mD) ? kD : null
+          }(mD, cD, sD * aD.width, SD, yD), cD, uD)
         },
-        tm = {
-          onPointerDown: mm => {
-            var xm;
-            if (!mm.isPrimary || 0 !== mm.button || null !== gm.current && null !== mm.target.closest("button")) return;
-            const Qm = new da;
-            Qm.add(mm.clientX, mm.timeStamp);
-            const am = Ym.current.Forward.offsetWidth,
-              Xm = gm.current;
-            gm.current = null;
-            let Om = 0;
-            if (null !== Xm) {
-              const xm = Ym.current[Xm.direction],
-                Qm = Ga(xm);
-              Xm.animation.cancel(), fa(xm, Qm), Om = function(mm, xm, Qm, am) {
-                return (mm < 0 ? Qm : am) ? mm : Math.sign(mm) * xm * (1 / (1 - Math.min(Math.abs(mm) / xm, .99)) - 1) / .55
-              }(function(mm, xm, Qm, am) {
-                return Qm * (Sa(xm) - Sa("Forward" === mm ? 0 : am))
-              }(Xm.direction, Qm, am, Km), cm * am, Fm, em), mm.currentTarget.setPointerCapture(mm.pointerId)
+        bD = {
+          onPointerDown: DD => {
+            var ED;
+            if (!DD.isPrimary || 0 !== DD.button || null !== vD.current && null !== DD.target.closest("button")) return;
+            const aD = new Kc;
+            aD.add(DD.clientX, DD.timeStamp);
+            const cD = nD.current.Forward.offsetWidth,
+              mD = vD.current;
+            vD.current = null;
+            let kD = 0;
+            if (null !== mD) {
+              const ED = nD.current[mD.direction],
+                aD = Qc(ED);
+              mD.animation.cancel(), rc(ED, aD), kD = function(DD, ED, aD, cD) {
+                return (DD < 0 ? aD : cD) ? DD : Math.sign(DD) * ED * (1 / (1 - Math.min(Math.abs(DD) / ED, .99)) - 1) / .55
+              }(function(DD, ED, aD, cD) {
+                return aD * (Nc(ED) - Nc("Forward" === DD ? 0 : cD))
+              }(mD.direction, aD, cD, ID), sD * cD, SD, yD), DD.currentTarget.setPointerCapture(DD.pointerId)
             }
-            nm.current = {
-              pointerId: mm.pointerId,
-              x: mm.clientX,
-              y: mm.clientY,
-              base: Om,
-              width: am,
-              following: null !== Xm,
-              direction: null !== (xm = null === Xm || void 0 === Xm ? void 0 : Xm.direction) && void 0 !== xm ? xm : null,
-              speed: Qm
+            TD.current = {
+              pointerId: DD.pointerId,
+              x: DD.clientX,
+              y: DD.clientY,
+              base: kD,
+              width: cD,
+              following: null !== mD,
+              direction: null !== (ED = null === mD || void 0 === mD ? void 0 : mD.direction) && void 0 !== ED ? ED : null,
+              speed: aD
             }
           },
-          onPointerMove: mm => {
-            const xm = nm.current;
-            if (null === xm || mm.pointerId !== xm.pointerId) return;
-            if (0 === mm.buttons) return void Pm(mm.clientX, mm.timeStamp);
-            const Qm = mm.clientX - xm.x;
-            !xm.following && function(mm, xm) {
-              return Math.abs(mm) > 8 && Math.abs(mm) > Math.abs(xm)
-            }(Qm, mm.clientY - xm.y) && (xm.following = !0, xm.direction = Qm < 0 ? "Forward" : "Back", mm.currentTarget.setPointerCapture(mm.pointerId)), null !== xm.direction && (xm.speed.add(mm.clientX, mm.timeStamp), fa(Ym.current[xm.direction], function(mm, xm, Qm, am) {
-              const Xm = Qm * Sa("Forward" === mm ? 0 : am) + xm;
-              return TQ.c.clamp(Ta(Xm / Qm), 0, am)
-            }(xm.direction, um(xm, xm.direction, Qm), xm.width, Km)))
+          onPointerMove: DD => {
+            const ED = TD.current;
+            if (null === ED || DD.pointerId !== ED.pointerId) return;
+            if (0 === DD.buttons) return void eD(DD.clientX, DD.timeStamp);
+            const aD = DD.clientX - ED.x;
+            !ED.following && function(DD, ED) {
+              return Math.abs(DD) > 8 && Math.abs(DD) > Math.abs(ED)
+            }(aD, DD.clientY - ED.y) && (ED.following = !0, ED.direction = aD < 0 ? "Forward" : "Back", DD.currentTarget.setPointerCapture(DD.pointerId)), null !== ED.direction && (ED.speed.add(DD.clientX, DD.timeStamp), rc(nD.current[ED.direction], function(DD, ED, aD, cD) {
+              const mD = aD * Nc("Forward" === DD ? 0 : cD) + ED;
+              return Ga.c.clamp(Gc(mD / aD), 0, cD)
+            }(ED.direction, VD(ED, ED.direction, aD), ED.width, ID)))
           },
-          onPointerUp: mm => {
-            var xm;
-            mm.pointerId === (null === (xm = nm.current) || void 0 === xm ? void 0 : xm.pointerId) && Pm(mm.clientX, mm.timeStamp)
+          onPointerUp: DD => {
+            var ED;
+            DD.pointerId === (null === (ED = TD.current) || void 0 === ED ? void 0 : ED.pointerId) && eD(DD.clientX, DD.timeStamp)
           },
-          onPointerCancel: mm => {
-            const xm = nm.current;
-            mm.pointerId === (null === xm || void 0 === xm ? void 0 : xm.pointerId) && (nm.current = null, null !== xm.direction && Vm(xm.direction, !1, 0, ym))
+          onPointerCancel: DD => {
+            const ED = TD.current;
+            DD.pointerId === (null === ED || void 0 === ED ? void 0 : ED.pointerId) && (TD.current = null, null !== ED.direction && FD(ED.direction, !1, 0, uD))
           }
         };
       return {
-        first: ym,
-        step: cm,
-        canGoBack: em,
-        canGoForward: Fm,
-        turnPage: Dm,
-        leaves: Ym,
-        pagesHandlers: tm
+        first: uD,
+        step: sD,
+        canGoBack: yD,
+        canGoForward: SD,
+        turnPage: jD,
+        leaves: nD,
+        pagesHandlers: bD
       }
     }
 
-    function Ua(mm, xm) {
-      return mm > xm && mm >= 600
+    function Bc(DD, ED) {
+      return DD > ED && DD >= 600
     }
 
-    function Na(mm) {
+    function Jc(DD) {
       let {
-        journal: xm,
-        hud: Qm,
-        guide: am
-      } = mm;
+        journal: ED,
+        hud: aD,
+        guide: cD
+      } = DD;
       const {
-        t: Xm
-      } = (0, Km.A)(), gm = (0, Ym.h)(hm, xm.getPages()), cm = (0, Ym.h)(Fx, Qm.getGuide()), ym = gm.find((mm => mm.active)), Fm = (bm = cm, Vm = void 0 === ym ? null : ym.id, "active" === bm[0] && null === Vm);
-      var bm, Vm;
-      const Dm = (0, ba.k)(Ua),
+        t: mD
+      } = (0, ID.H)(), vD = (0, nD.i)(qD, ED.getPages()), sD = (0, nD.i)(SE, aD.getGuide()), uD = vD.find((DD => DD.active)), SD = (CD = sD, FD = void 0 === uD ? null : uD.id, "active" === CD[0] && null === FD);
+      var CD, FD;
+      const jD = (0, Cc.k)(Bc),
         {
-          first: um,
-          step: Pm,
-          canGoBack: Am,
-          canGoForward: Zm,
-          turnPage: km,
-          leaves: om,
-          pagesHandlers: Sm
-        } = ha(gm.length, Dm, (() => function(mm) {
-          const xm = mm.findIndex((mm => mm.active));
-          return -1 !== xm ? xm : Math.max(0, mm.findIndex((mm => "open" === mm.state)))
-        }(gm)));
-      (0, Om.useEffect)((() => {
-        xm.onOpened()
-      }), [xm]), (0, tm.c)((mm => !Fm && ("ArrowLeft" === mm.code || "ArrowRight" === mm.code) && !(0, Jm.isTypingInInput)()), (mm => {
-        mm.stopPropagation(), km("ArrowLeft" === mm.code ? "Back" : "Forward")
+          first: VD,
+          step: eD,
+          canGoBack: wD,
+          canGoForward: MD,
+          turnPage: AD,
+          leaves: PD,
+          pagesHandlers: ND
+        } = qc(vD.length, jD, (() => function(DD) {
+          const ED = DD.findIndex((DD => DD.active));
+          return -1 !== ED ? ED : Math.max(0, DD.findIndex((DD => "open" === DD.state)))
+        }(vD)));
+      (0, kD.useEffect)((() => {
+        ED.onOpened()
+      }), [ED]), (0, bD.c)((DD => !SD && ("ArrowLeft" === DD.code || "ArrowRight" === DD.code) && !(0, WD.isTypingInInput)()), (DD => {
+        DD.stopPropagation(), AD("ArrowLeft" === DD.code ? "Back" : "Forward")
       }));
-      const Tm = void 0 !== ym,
-        rm = (mm, Qm, am) => (0, Nm.jsx)(ka, {
-          className: mm,
-          page: Qm >= 0 && Qm < gm.length ? gm[Qm] : void 0,
-          hidden: am,
-          building: Tm,
-          journal: xm
+      const GD = void 0 !== uD,
+        tD = (DD, aD, cD) => (0, JD.jsx)(Ac, {
+          className: DD,
+          page: aD >= 0 && aD < vD.length ? vD[aD] : void 0,
+          hidden: cD,
+          building: GD,
+          journal: ED
         });
-      return (0, Nm.jsx)(Fa.e, {
-        close: nm.s,
+      return (0, JD.jsx)(Sc.c, {
+        close: TD.r,
         togglePointerLock: !1,
         className: "PlotsJournalOverlay",
         closeClassnameList: ["PlotsJournal", "PlotsJournalArrow"],
-        children: (0, Nm.jsxs)("section", {
-          className: em()("PlotsJournal", {
-            Spread: Dm
+        children: (0, JD.jsxs)("section", {
+          className: yD()("PlotsJournal", {
+            Spread: jD
           }),
           role: "dialog",
           "aria-modal": "true",
-          "aria-label": Xm("plotsGame:journalTitle"),
-          children: [(0, Nm.jsx)(ea.h, {
+          "aria-label": mD("plotsGame:journalTitle"),
+          children: [(0, JD.jsx)(yc.l, {
             className: "PlotsJournalClose",
-            onClick: nm.s
-          }), "active" === cm[0] && (0, Nm.jsx)(Jx, {
+            onClick: TD.r
+          }), "active" === sD[0] && (0, JD.jsx)(WE, {
             className: "PlotsJournalGuideSkip",
-            onSkip: am.skip
-          }), Fm && (0, Nm.jsx)(Pa, {
-            onBuild: xm.build
-          }), !Fm && (0, Nm.jsx)(ta, {
+            onSkip: cD.skip
+          }), SD && (0, JD.jsx)(ec, {
+            onBuild: ED.build
+          }), !SD && (0, JD.jsx)(bc, {
             direction: "Back",
-            disabled: !Am,
-            onTurn: km
-          }), (0, Nm.jsx)("div", {
-            hidden: Fm,
+            disabled: !wD,
+            onTurn: AD
+          }), (0, JD.jsx)("div", {
+            hidden: SD,
             className: "PlotsJournalBookPages",
-            ...Sm,
-            children: (0, Nm.jsxs)("div", {
+            ...ND,
+            children: (0, JD.jsxs)("div", {
               className: "PlotsJournalSheet",
-              children: [Dm && rm("Left", um - 2, !0), rm("Right", um + 2 * Pm - 1, !0), (0, Nm.jsxs)("div", {
-                ref: mm => {
-                  om.current.Back = mm
+              children: [jD && tD("Left", VD - 2, !0), tD("Right", VD + 2 * eD - 1, !0), (0, JD.jsxs)("div", {
+                ref: DD => {
+                  PD.current.Back = DD
                 },
                 className: "PlotsJournalLeaf Back",
-                children: [rm("Recto", um - 1, !0), Dm && rm("Verso", um, !1)]
-              }), (0, Nm.jsxs)("div", {
-                ref: mm => {
-                  om.current.Forward = mm
+                children: [tD("Recto", VD - 1, !0), jD && tD("Verso", VD, !1)]
+              }), (0, JD.jsxs)("div", {
+                ref: DD => {
+                  PD.current.Forward = DD
                 },
                 className: "PlotsJournalLeaf Forward",
-                children: [rm("Recto", um + Pm - 1, !1), Dm && rm("Verso", um + Pm, !0)]
+                children: [tD("Recto", VD + eD - 1, !1), jD && tD("Verso", VD + eD, !0)]
               })]
             })
-          }), !Fm && (0, Nm.jsx)(ta, {
+          }), !SD && (0, JD.jsx)(bc, {
             direction: "Forward",
-            disabled: !Zm,
-            onTurn: km
+            disabled: !MD,
+            onTurn: AD
           })]
         })
       })
     }
 
-    function wa(mm, xm, Qm, am, Xm) {
-      const Om = Math.hypot(...xm.dir);
-      if (!Number.isFinite(Om) || 0 === Om) return -1;
+    function Rc(DD, ED, aD, cD, mD) {
+      const kD = Math.hypot(...ED.dir);
+      if (!Number.isFinite(kD) || 0 === kD) return -1;
       const {
-        from: nm,
-        reach: gm,
-        solid: Ym
-      } = xm, cm = [xm.dir[0] / Om, xm.dir[1] / Om, xm.dir[2] / Om], Km = null === Ym ? gm : Math.min(gm, function(mm, xm, Qm) {
-        const am = Ia(mm, xm, Qm);
-        if (am !== 1 / 0) return am;
-        return (Qm[0] + .5 - mm[0]) * xm[0] + (Qm[1] + .5 - mm[1]) * xm[1] + (Qm[2] + .5 - mm[2]) * xm[2]
-      }(nm, cm, Ym) + .75);
-      let ym = -1,
-        em = 1 / 0,
-        Fm = 1 / 0;
-      for (let bm = 0; bm < mm.length; bm += 4) {
-        const xm = [mm[bm], mm[bm + 1], mm[bm + 2]],
-          Om = Xm(bm) ? gm : Km;
-        let Ym = -1,
-          Vm = Ia(nm, cm, xm);
-        if (Vm > Om) {
-          const mm = [xm[0] + .5 - nm[0], xm[1] + .5 - nm[1], xm[2] + .5 - nm[2]];
-          if (Vm = mm[0] * cm[0] + mm[1] * cm[1] + mm[2] * cm[2], Vm <= 0 || Vm > Om) continue;
-          if (Ym = Math.hypot(mm[0] - Vm * cm[0], mm[1] - Vm * cm[1], mm[2] - Vm * cm[2]), Ym > .7 || !am(bm)) continue
-        }(Ym < em || Ym === em && Vm < Fm) && Qm(bm) && (ym = bm, em = Ym, Fm = Vm)
+        from: TD,
+        reach: vD,
+        solid: nD
+      } = ED, sD = [ED.dir[0] / kD, ED.dir[1] / kD, ED.dir[2] / kD], ID = null === nD ? vD : Math.min(vD, function(DD, ED, aD) {
+        const cD = Xc(DD, ED, aD);
+        if (cD !== 1 / 0) return cD;
+        return (aD[0] + .5 - DD[0]) * ED[0] + (aD[1] + .5 - DD[1]) * ED[1] + (aD[2] + .5 - DD[2]) * ED[2]
+      }(TD, sD, nD) + .75);
+      let uD = -1,
+        yD = 1 / 0,
+        SD = 1 / 0;
+      for (let CD = 0; CD < DD.length; CD += 4) {
+        const ED = [DD[CD], DD[CD + 1], DD[CD + 2]],
+          kD = mD(CD) ? vD : ID;
+        let nD = -1,
+          FD = Xc(TD, sD, ED);
+        if (FD > kD) {
+          const DD = [ED[0] + .5 - TD[0], ED[1] + .5 - TD[1], ED[2] + .5 - TD[2]];
+          if (FD = DD[0] * sD[0] + DD[1] * sD[1] + DD[2] * sD[2], FD <= 0 || FD > kD) continue;
+          if (nD = Math.hypot(DD[0] - FD * sD[0], DD[1] - FD * sD[1], DD[2] - FD * sD[2]), nD > .7 || !cD(CD)) continue
+        }(nD < yD || nD === yD && FD < SD) && aD(CD) && (uD = CD, yD = nD, SD = FD)
       }
-      return ym
+      return uD
     }
 
-    function Ia(mm, xm, Qm) {
-      let am = 0,
-        Xm = 1 / 0;
-      for (let Om = 0; Om < 3; Om++) {
-        const nm = Qm[Om] - mm[Om];
-        if (0 === xm[Om]) {
-          if (nm > 0 || nm + 1 < 0) return 1 / 0;
+    function Xc(DD, ED, aD) {
+      let cD = 0,
+        mD = 1 / 0;
+      for (let kD = 0; kD < 3; kD++) {
+        const TD = aD[kD] - DD[kD];
+        if (0 === ED[kD]) {
+          if (TD > 0 || TD + 1 < 0) return 1 / 0;
           continue
         }
-        const gm = nm / xm[Om],
-          Ym = (nm + 1) / xm[Om];
-        am = Math.max(am, Math.min(gm, Ym)), Xm = Math.min(Xm, Math.max(gm, Ym))
+        const vD = TD / ED[kD],
+          nD = (TD + 1) / ED[kD];
+        cD = Math.max(cD, Math.min(vD, nD)), mD = Math.min(mD, Math.max(vD, nD))
       }
-      return am <= Xm ? am : 1 / 0
+      return cD <= mD ? cD : 1 / 0
     }
-    var Ea = Qm(42992),
-      Ba = Qm(65780),
-      pa = Qm(65784);
-    const la = [1, 1, 1];
-    class Ma {
-      constructor(mm) {
-        this.api = mm, this.meshes = null, this.shown = null
+    var oc = aD(43348),
+      Lc = aD(66227),
+      xc = aD(66229);
+    const ic = [1, 1, 1];
+    class zc {
+      constructor(DD) {
+        this.api = DD, this.meshes = null, this.shown = null
       }
-      show(mm) {
-        if (!(0, Ea.e)(mm, this.shown))
-          if (this.shown = null === mm ? null : [mm[0], mm[1], mm[2]], null !== this.meshes)
-            for (const xm of this.meshes) this.api.setGameMesh(xm, null === mm ? {
+      show(DD) {
+        if (!(0, oc.d)(DD, this.shown))
+          if (this.shown = null === DD ? null : [DD[0], DD[1], DD[2]], null !== this.meshes)
+            for (const ED of this.meshes) this.api.setGameMesh(ED, null === DD ? {
               visible: !1
             } : {
-              anchor: mm,
+              anchor: DD,
               visible: !0
             });
-          else if (null !== mm) {
-          const xm = [Ba.f, Ba.f, Ba.f, 0, 0, 0];
-          this.meshes = [this.build([xm], Ba.h, mm), this.build((0, Ba.c)(), Ba.m, mm)]
+          else if (null !== DD) {
+          const ED = [Lc.e, Lc.e, Lc.e, 0, 0, 0];
+          this.meshes = [this.build([ED], Lc.h, DD), this.build((0, Lc.c)(), Lc.l, DD)]
         }
       }
       dispose() {
-        for (const xm of null !== (mm = this.meshes) && void 0 !== mm ? mm : []) {
-          var mm;
-          this.api.disposeGameMesh(xm)
+        for (const ED of null !== (DD = this.meshes) && void 0 !== DD ? DD : []) {
+          var DD;
+          this.api.disposeGameMesh(ED)
         }
         this.meshes = null, this.shown = null
       }
-      build(mm, xm, Qm) {
-        return (0, pa.s)(this.api, mm, {
-          rgb: la,
-          alpha: xm,
+      build(DD, ED, aD) {
+        return (0, xc.q)(this.api, DD, {
+          rgb: ic,
+          alpha: ED,
           onTop: !0
-        }, Qm)
+        }, aD)
       }
     }
 
-    function ia(mm, xm) {
-      const Qm = lQ.g.SF / 2;
-      return mm[0] < xm[0] + Qm && mm[0] + 1 > xm[0] - Qm && mm[1] < xm[1] + lQ.g.rF && mm[1] + 1 > xm[1] && mm[2] < xm[2] + Qm && mm[2] + 1 > xm[2] - Qm
+    function fc(DD, ED) {
+      const aD = ia.f.lC / 2;
+      return DD[0] < ED[0] + aD && DD[0] + 1 > ED[0] - aD && DD[1] < ED[1] + ia.f.hC && DD[1] + 1 > ED[1] && DD[2] < ED[2] + aD && DD[2] + 1 > ED[2] - aD
     }
 
-    function Wa(mm, xm) {
-      return mm.getClientOption(xm, "blockReach") + 1
+    function lc(DD, ED) {
+      return DD.getClientOption(ED, "blockReach") + 1
     }
-    class ja {
-      constructor(mm, xm, Qm) {
-        this.api = mm, this.localPlayerId = xm, this.foreseen = Qm, this.cells = [], this.playerCells = [], this.next = null
+    class hc {
+      constructor(DD, ED, aD) {
+        this.api = DD, this.localPlayerId = ED, this.foreseen = aD, this.cells = [], this.playerCells = [], this.next = null
       }
       get() {
         return this.next
       }
-      setCells(mm) {
-        this.cells = mm
+      setCells(DD) {
+        this.cells = DD
       }
       playerMoved() {
-        return qa(this.api.getPositionView(this.localPlayerId)).some(((mm, xm) => mm !== this.playerCells[xm]))
+        return Yc(this.api.getPositionView(this.localPlayerId)).some(((DD, ED) => DD !== this.playerCells[ED]))
       }
-      wF(mm) {
-        const xm = this.api.getPositionView(this.localPlayerId);
-        return this.playerCells.splice(0, 1 / 0, ...qa(xm)), this.next = this.pickFrom(null === mm ? [xm[0], xm[1] + 1, xm[2]] : (0, Ea.c)(mm), (() => !1)), this.next
+      OC(DD) {
+        const ED = this.api.getPositionView(this.localPlayerId);
+        return this.playerCells.splice(0, 1 / 0, ...Yc(ED)), this.next = this.pickFrom(null === DD ? [ED[0], ED[1] + 1, ED[2]] : (0, oc.c)(DD), (() => !1)), this.next
       }
-      pickFrom(mm, xm) {
-        const Qm = this.api.getPositionView(this.localPlayerId),
-          am = [Qm[0], Qm[1] + lQ.g.rF * lQ.g.playerEyeToHeightRatio, Qm[2]],
-          Xm = Wa(this.api, this.localPlayerId),
+      pickFrom(DD, ED) {
+        const aD = this.api.getPositionView(this.localPlayerId),
+          cD = [aD[0], aD[1] + ia.f.hC * ia.f.playerEyeToHeightRatio, aD[2]],
+          mD = lc(this.api, this.localPlayerId),
           {
-            cells: Om
+            cells: kD
           } = this,
-          nm = mm => [Om[mm], Om[mm + 1], Om[mm + 2]],
-          gm = function(mm, xm, Qm, am, Xm, Om) {
-            let nm = -1,
-              gm = -1,
-              Ym = 1 / 0;
-            for (let cm = 0; cm < mm.length; cm += xm) {
-              const xm = (Om(cm) ? 2 : 0) + (am(cm) ? 1 : 0);
-              if (xm < gm || Xm(cm)) continue;
-              const Km = (mm[cm] + .5 - Qm[0]) ** 2 + (mm[cm + 1] + .5 - Qm[1]) ** 2 + (mm[cm + 2] + .5 - Qm[2]) ** 2;
-              (xm > gm || Km < Ym) && (nm = cm, gm = xm, Ym = Km)
+          TD = DD => [kD[DD], kD[DD + 1], kD[DD + 2]],
+          vD = function(DD, ED, aD, cD, mD, kD) {
+            let TD = -1,
+              vD = -1,
+              nD = 1 / 0;
+            for (let sD = 0; sD < DD.length; sD += ED) {
+              const ED = (kD(sD) ? 2 : 0) + (cD(sD) ? 1 : 0);
+              if (ED < vD || mD(sD)) continue;
+              const ID = (DD[sD] + .5 - aD[0]) ** 2 + (DD[sD + 1] + .5 - aD[1]) ** 2 + (DD[sD + 2] + .5 - aD[2]) ** 2;
+              (ED > vD || ID < nD) && (TD = sD, vD = ED, nD = ID)
             }
-            return nm
-          }(Om, 4, mm, (mm => 1 === Om[mm + 3]), (mm => {
-            const am = nm(mm);
-            return ia(am, Qm) || this.foreseen.has(am.join()) || xm(am)
-          }), (mm => function(mm, xm, Qm) {
-            return (xm[0] + .5 - mm[0]) ** 2 + (xm[1] + .5 - mm[1]) ** 2 + (xm[2] + .5 - mm[2]) ** 2 <= Qm ** 2
-          }(am, nm(mm), Xm)));
-        return -1 === gm ? null : nm(gm)
+            return TD
+          }(kD, 4, DD, (DD => 1 === kD[DD + 3]), (DD => {
+            const cD = TD(DD);
+            return fc(cD, aD) || this.foreseen.has(cD.join()) || ED(cD)
+          }), (DD => function(DD, ED, aD) {
+            return (ED[0] + .5 - DD[0]) ** 2 + (ED[1] + .5 - DD[1]) ** 2 + (ED[2] + .5 - DD[2]) ** 2 <= aD ** 2
+          }(cD, TD(DD), mD)));
+        return -1 === vD ? null : TD(vD)
       }
     }
 
-    function qa(mm) {
-      let [xm, Qm, am] = mm;
-      const Xm = lQ.g.SF / 2;
-      return [Math.floor(xm), Math.floor(Qm), Math.floor(am), Math.floor(xm - Xm), Math.floor(xm + Xm), Math.floor(Qm + lQ.g.rF), Math.floor(am - Xm), Math.floor(am + Xm)]
+    function Yc(DD) {
+      let [ED, aD, cD] = DD;
+      const mD = ia.f.lC / 2;
+      return [Math.floor(ED), Math.floor(aD), Math.floor(cD), Math.floor(ED - mD), Math.floor(ED + mD), Math.floor(aD + ia.f.hC), Math.floor(cD - mD), Math.floor(cD + mD)]
     }
-    class za {
-      constructor(mm, xm, Qm) {
-        this.api = mm, this.localPlayerId = xm, this.pickNext = Qm, this.turning = null, this.pending = null, this.lastFillMs = -1 / 0, this.tap = null, this.heading = [0, 1]
+    class Uc {
+      constructor(DD, ED, aD) {
+        this.api = DD, this.localPlayerId = ED, this.pickNext = aD, this.turning = null, this.pending = null, this.lastFillMs = -1 / 0, this.tap = null, this.heading = [0, 1]
       }
-      look(mm) {
-        const [xm, , Qm] = mm.cameraDirection, am = Math.hypot(xm, Qm);
-        am > .001 && (this.heading = [xm / am, Qm / am])
+      look(DD) {
+        const [ED, , aD] = DD.cameraDirection, cD = Math.hypot(ED, aD);
+        cD > .001 && (this.heading = [ED / cD, aD / cD])
       }
-      tapped(mm, xm, Qm) {
-        const am = Wa(this.api, this.localPlayerId),
+      tapped(DD, ED, aD) {
+        const cD = lc(this.api, this.localPlayerId),
           {
-            origin: Xm,
-            direction: Om
+            origin: mD,
+            direction: kD
           } = this.api.getActionRay(),
-          nm = [...Xm],
-          gm = [
-            [nm, [nm[0] + Om[0] * am, nm[1] + Om[1] * am, nm[2] + Om[2] * am]]
+          TD = [...mD],
+          vD = [
+            [TD, [TD[0] + kD[0] * cD, TD[1] + kD[1] * cD, TD[2] + kD[2] * cD]]
           ];
-        null !== mm && gm.push([nm, (0, Ea.c)(mm)]), this.tap = {
-          lines: gm,
-          next: xm,
-          ms: Qm
+        null !== DD && vD.push([TD, (0, oc.c)(DD)]), this.tap = {
+          lines: vD,
+          next: ED,
+          ms: aD
         }
       }
-      filled(mm, xm) {
-        this.tap = null, this.turnFrom(mm, xm), this.retry(xm)
+      filled(DD, ED) {
+        this.tap = null, this.turnFrom(DD, ED), this.retry(ED)
       }
-      arrived(mm, xm) {
+      arrived(DD, ED) {
         const {
-          tap: Qm
+          tap: aD
         } = this;
-        if (null === Qm || xm - Qm.ms > 1500) return null;
-        const am = (0, Ea.c)(mm);
-        return (0, Ea.e)(Qm.next, mm) || Qm.lines.some((mm => {
-          let [xm, Qm] = mm;
-          return function(mm, xm, Qm) {
-            const am = [Qm[0] - xm[0], Qm[1] - xm[1], Qm[2] - xm[2]],
-              Xm = [mm[0] - xm[0], mm[1] - xm[1], mm[2] - xm[2]],
-              Om = am[0] ** 2 + am[1] ** 2 + am[2] ** 2,
-              nm = 0 === Om ? 0 : Math.min(1, Math.max(0, (Xm[0] * am[0] + Xm[1] * am[1] + Xm[2] * am[2]) / Om));
-            return Math.hypot(Xm[0] - am[0] * nm, Xm[1] - am[1] * nm, Xm[2] - am[2] * nm)
-          }(am, xm, Qm) <= .9
-        })) ? (this.tap = null, this.turnFrom(mm, xm), Qm.ms) : null
+        if (null === aD || ED - aD.ms > 1500) return null;
+        const cD = (0, oc.c)(DD);
+        return (0, oc.d)(aD.next, DD) || aD.lines.some((DD => {
+          let [ED, aD] = DD;
+          return function(DD, ED, aD) {
+            const cD = [aD[0] - ED[0], aD[1] - ED[1], aD[2] - ED[2]],
+              mD = [DD[0] - ED[0], DD[1] - ED[1], DD[2] - ED[2]],
+              kD = cD[0] ** 2 + cD[1] ** 2 + cD[2] ** 2,
+              TD = 0 === kD ? 0 : Math.min(1, Math.max(0, (mD[0] * cD[0] + mD[1] * cD[1] + mD[2] * cD[2]) / kD));
+            return Math.hypot(mD[0] - cD[0] * TD, mD[1] - cD[1] * TD, mD[2] - cD[2] * TD)
+          }(cD, ED, aD) <= .9
+        })) ? (this.tap = null, this.turnFrom(DD, ED), aD.ms) : null
       }
-      turnFrom(mm, xm) {
+      turnFrom(DD, ED) {
         this.pending = {
-          from: mm,
-          ms: xm,
-          turnMs: Math.max(50, Math.min(250, xm - this.lastFillMs))
-        }, this.lastFillMs = xm
+          from: DD,
+          ms: ED,
+          turnMs: Math.max(50, Math.min(250, ED - this.lastFillMs))
+        }, this.lastFillMs = ED
       }
-      retry(mm) {
+      retry(DD) {
         const {
-          pending: xm
+          pending: ED
         } = this;
-        if (null === xm) return;
-        if (mm - xm.ms > 1500) return void(this.pending = null);
-        const Qm = this.pickNext((0, Ea.c)(xm.from), (mm => (0, Ea.e)(mm, xm.from)));
-        if (null === Qm) return;
+        if (null === ED) return;
+        if (DD - ED.ms > 1500) return void(this.pending = null);
+        const aD = this.pickNext((0, oc.c)(ED.from), (DD => (0, oc.d)(DD, ED.from)));
+        if (null === aD) return;
         this.pending = null;
         const {
-          turning: am
+          turning: cD
         } = this;
-        if (null !== am && mm < am.endMs && (0, Ea.e)(am.to, Qm)) return;
-        const Xm = this.api.getActionRay().origin,
-          Om = [Qm[0] + .5 - Xm[0], Qm[1] + .5 - Xm[1], Qm[2] + .5 - Xm[2]],
-          nm = Math.hypot(Om[0], Om[2]);
-        if (nm < .3) {
-          const mm = Math.max(nm, .001);
-          Om[0] = this.heading[0] * mm, Om[2] = this.heading[1] * mm
+        if (null !== cD && DD < cD.endMs && (0, oc.d)(cD.to, aD)) return;
+        const mD = this.api.getActionRay().origin,
+          kD = [aD[0] + .5 - mD[0], aD[1] + .5 - mD[1], aD[2] + .5 - mD[2]],
+          TD = Math.hypot(kD[0], kD[2]);
+        if (TD < .3) {
+          const DD = Math.max(TD, .001);
+          kD[0] = this.heading[0] * DD, kD[2] = this.heading[1] * DD
         }
-        this.api.turnCamera(Om, xm.turnMs), this.turning = {
-          to: Qm,
-          endMs: mm + xm.turnMs
+        this.api.turnCamera(kD, ED.turnMs), this.turning = {
+          to: aD,
+          endMs: DD + ED.turnMs
         }
       }
     }
-    class La {
-      constructor(mm, xm, Qm, am) {
-        this.api = mm, this.localPlayerId = xm, this.juice = Qm, this.tracker = am, this.ghostCells = [], this.palette = [], this.blockIds = [], this.occupiedCells = [], this.blueprint = "", this.layerY = 0, this.topLayerY = 0, this.layerCells = new Map, this.open = new Set, this.lastFilled = null, this.lastSeenFilled = null, this.aimed = null, this.altMs = null, this.pressFilled = !1, this.foreseen = new Map, this.turn = void 0, this.nextCell = void 0, this.chunkWatch = void 0, this.meshes = void 0, this.outline = void 0, this.chunkWatch = new MQ(mm), this.meshes = new iQ.l(mm), this.outline = new Ma(mm), this.nextCell = new ja(mm, xm, this.foreseen), this.turn = new za(mm, xm, ((mm, xm) => this.nextCell.pickFrom(mm, xm)))
+    class pc {
+      constructor(DD, ED, aD, cD) {
+        this.api = DD, this.localPlayerId = ED, this.juice = aD, this.tracker = cD, this.ghostCells = [], this.palette = [], this.blockIds = [], this.occupiedCells = [], this.blueprint = "", this.layerY = 0, this.topLayerY = 0, this.layerCells = new Map, this.open = new Set, this.lastFilled = null, this.lastSeenFilled = null, this.aimed = null, this.altMs = null, this.pressFilled = !1, this.foreseen = new Map, this.turn = void 0, this.nextCell = void 0, this.chunkWatch = void 0, this.meshes = void 0, this.outline = void 0, this.chunkWatch = new za(DD), this.meshes = new fa.k(DD), this.outline = new zc(DD), this.nextCell = new hc(DD, ED, this.foreseen), this.turn = new Uc(DD, ED, ((DD, ED) => this.nextCell.pickFrom(DD, ED)))
       }
-      Dy(mm) {
-        const xm = "active" === mm[0] ? `${mm[1]}|${mm[3]}|${mm[4]}|${mm[5]}|${mm[6]}` : "";
-        if ("active" !== mm[0]) "built" === mm[0] && "" !== this.blueprint && this.finishLayer(1 / 0), this.ghostCells = [], this.palette = [], this.occupiedCells = [];
+      Wy(DD) {
+        const ED = "active" === DD[0] ? `${DD[1]}|${DD[3]}|${DD[4]}|${DD[5]}|${DD[6]}` : "";
+        if ("active" !== DD[0]) "built" === DD[0] && "" !== this.blueprint && this.finishLayer(1 / 0), this.ghostCells = [], this.palette = [], this.occupiedCells = [];
         else {
-          const [, , , , , , , Qm, am, Xm, Om] = mm;
-          xm !== this.blueprint ? (this.layerCells.clear(), this.topLayerY = Qm) : Qm === this.layerY ? this.burstUnlisted(am) : Qm > this.layerY && this.finishLayer(Qm), this.layerY = Qm, this.layerCells.has(Qm) || this.layerCells.set(Qm, am.filter(Ca)), this.ghostCells = am, this.palette = Xm, this.occupiedCells = Om
+          const [, , , , , , , aD, cD, mD, kD] = DD;
+          ED !== this.blueprint ? (this.layerCells.clear(), this.topLayerY = aD) : aD === this.layerY ? this.burstUnlisted(cD) : aD > this.layerY && this.finishLayer(aD), this.layerY = aD, this.layerCells.has(aD) || this.layerCells.set(aD, cD.filter(gc)), this.ghostCells = cD, this.palette = mD, this.occupiedCells = kD
         }
-        xm !== this.blueprint && (this.tracker.show("active" === mm[0] && mm[2] ? {
-          id: mm[1],
-          y: mm[4]
-        } : null), this.blueprint = xm, this.open.clear(), this.foreseen.clear(), this.lastFilled = null, this.lastSeenFilled = null), this.blockIds = this.palette.map((mm => this.api.blockNameToBlockId(mm))), this.chunkWatch.watch([...this.ghostCells.filter(Ca), ...this.occupiedCells]), this.refresh()
+        ED !== this.blueprint && (this.tracker.show("active" === DD[0] && DD[2] ? {
+          id: DD[1],
+          y: DD[4]
+        } : null), this.blueprint = ED, this.open.clear(), this.foreseen.clear(), this.lastFilled = null, this.lastSeenFilled = null), this.blockIds = this.palette.map((DD => this.api.blockNameToBlockId(DD))), this.chunkWatch.watch([...this.ghostCells.filter(gc), ...this.occupiedCells]), this.refresh()
       }
-      finishLayer(mm) {
-        this.burstUnlisted([]), mm > this.topLayerY && (this.juice.layerDone(this.layerCells.get(this.topLayerY)), this.topLayerY = mm)
+      finishLayer(DD) {
+        this.burstUnlisted([]), DD > this.topLayerY && (this.juice.layerDone(this.layerCells.get(this.topLayerY)), this.topLayerY = DD)
       }
-      Py() {
+      My() {
         if (this.chunkWatch.changed()) return void this.refresh();
-        const mm = performance.now();
-        let xm = !1;
-        for (const [am, Xm] of this.foreseen) {
-          var Qm;
-          if (mm - Xm > 1e3) this.foreseen.delete(am), xm = !0, (null === (Qm = this.lastFilled) || void 0 === Qm ? void 0 : Qm.join()) === am && (this.lastFilled = this.lastSeenFilled)
-        }(xm || this.nextCell.playerMoved()) && this.showNext()
+        const DD = performance.now();
+        let ED = !1;
+        for (const [cD, mD] of this.foreseen) {
+          var aD;
+          if (DD - mD > 1e3) this.foreseen.delete(cD), ED = !0, (null === (aD = this.lastFilled) || void 0 === aD ? void 0 : aD.join()) === cD && (this.lastFilled = this.lastSeenFilled)
+        }(ED || this.nextCell.playerMoved()) && this.showNext()
       }
       dispose() {
         this.meshes.dispose(), this.outline.dispose()
       }
-      burstUnlisted(mm) {
-        const xm = new Set;
-        for (let Xm = 0; Xm < mm.length; Xm += 4) xm.add(`${mm[Xm]},${mm[Xm+1]},${mm[Xm+2]}`);
-        const Qm = [],
+      burstUnlisted(DD) {
+        const ED = new Set;
+        for (let mD = 0; mD < DD.length; mD += 4) ED.add(`${DD[mD]},${DD[mD+1]},${DD[mD+2]}`);
+        const aD = [],
           {
-            ghostCells: am
+            ghostCells: cD
           } = this;
-        for (let Xm = 0; Xm < am.length; Xm += 4) {
-          const mm = `${am[Xm]},${am[Xm+1]},${am[Xm+2]}`;
-          !xm.has(mm) && this.open.delete(mm) && Qm.push(this.filledCell(Xm))
+        for (let mD = 0; mD < cD.length; mD += 4) {
+          const DD = `${cD[mD]},${cD[mD+1]},${cD[mD+2]}`;
+          !ED.has(DD) && this.open.delete(DD) && aD.push(this.filledCell(mD))
         }
-        this.burst(Qm)
+        this.burst(aD)
       }
       refresh() {
         const {
-          ghostCells: mm,
-          palette: xm,
-          occupiedCells: Qm
-        } = this, am = new iQ.k, Xm = new Set, Om = [], nm = [];
-        let gm = 0;
-        for (let Ym = 0; Ym < mm.length; Ym += 4) {
-          const [Qm, cm, Km, ym] = [mm[Ym], mm[Ym + 1], mm[Ym + 2], mm[Ym + 3]], em = this.api.getBlockId(Qm, cm, Km), Fm = `${Qm},${cm},${Km}`, bm = wQ(this.blockIds[ym], em);
-          !bm && IQ(em) ? am.add(Qm, cm, Km, BQ(xm[ym]), iQ.g, (0, pQ.h)(xm[ym])) : bm ? this.open.has(Fm) && Om.push(this.filledCell(Ym)) : am.add(Qm, cm, Km, iQ.f, iQ.c), bm || gm++, !bm && this.api.isBlockInLoadedChunk(Qm, cm, Km) && (Xm.add(Fm), nm.push(Qm, cm, Km, IQ(em) ? 0 : 1))
+          ghostCells: DD,
+          palette: ED,
+          occupiedCells: aD
+        } = this, cD = new fa.j, mD = new Set, kD = [], TD = [];
+        let vD = 0;
+        for (let nD = 0; nD < DD.length; nD += 4) {
+          const [aD, sD, ID, uD] = [DD[nD], DD[nD + 1], DD[nD + 2], DD[nD + 3]], yD = this.api.getBlockId(aD, sD, ID), SD = `${aD},${sD},${ID}`, CD = Ra(this.blockIds[uD], yD);
+          !CD && Xa(yD) ? cD.add(aD, sD, ID, La(ED[uD]), fa.f, (0, xa.f)(ED[uD])) : CD ? this.open.has(SD) && kD.push(this.filledCell(nD)) : cD.add(aD, sD, ID, fa.d, fa.c), CD || vD++, !CD && this.api.isBlockInLoadedChunk(aD, sD, ID) && (mD.add(SD), TD.push(aD, sD, ID, Xa(yD) ? 0 : 1))
         }
-        this.open = Xm, this.nextCell.setCells(nm), this.tracker.update(this.layerY, this.topLayerY, gm);
-        for (let Ym = 0; Ym < Qm.length; Ym += 3) {
-          const [mm, xm, Xm] = [Qm[Ym], Qm[Ym + 1], Qm[Ym + 2]];
-          IQ(this.api.getBlockId(mm, xm, Xm)) || am.add(mm, xm, Xm, iQ.f, iQ.c)
+        this.open = mD, this.nextCell.setCells(TD), this.tracker.update(this.layerY, this.topLayerY, vD);
+        for (let nD = 0; nD < aD.length; nD += 3) {
+          const [DD, ED, mD] = [aD[nD], aD[nD + 1], aD[nD + 2]];
+          Xa(this.api.getBlockId(DD, ED, mD)) || cD.add(DD, ED, mD, fa.d, fa.c)
         }
-        this.meshes.show(am.toArray()), this.burst(Om), this.showNext(), this.turn.retry(performance.now())
+        this.meshes.show(cD.toArray()), this.burst(kD), this.showNext(), this.turn.retry(performance.now())
       }
-      burst(mm) {
-        const xm = performance.now(),
-          Qm = [];
-        for (const [Xm, Om, nm] of mm) {
-          const mm = [Xm, Om, nm];
-          this.lastSeenFilled = mm, this.foreseen.delete(mm.join()) || Qm.push(mm)
+      burst(DD) {
+        const ED = performance.now(),
+          aD = [];
+        for (const [mD, kD, TD] of DD) {
+          const DD = [mD, kD, TD];
+          this.lastSeenFilled = DD, this.foreseen.delete(DD.join()) || aD.push(DD)
         }
-        const am = this.isHolding(xm);
-        for (const Xm of Qm) {
-          if (this.lastFilled = Xm, am && this.pressFilled) {
-            this.turn.filled(Xm, xm);
+        const cD = this.isHolding(ED);
+        for (const mD of aD) {
+          if (this.lastFilled = mD, cD && this.pressFilled) {
+            this.turn.filled(mD, ED);
             continue
           }
-          const mm = this.turn.arrived(Xm, xm);
-          if (null !== mm) {
-            this.pressFilled = am;
-            for (const [xm, Qm] of this.foreseen) Qm <= mm && this.foreseen.delete(xm)
+          const DD = this.turn.arrived(mD, ED);
+          if (null !== DD) {
+            this.pressFilled = cD;
+            for (const [ED, aD] of this.foreseen) aD <= DD && this.foreseen.delete(ED)
           }
         }
-        this.juice.filled(mm)
+        this.juice.filled(DD)
       }
       showNext() {
-        var mm;
-        this.outline.show(null !== (mm = this.aimed) && void 0 !== mm ? mm : this.nextCell.wF(this.lastFilled))
+        var DD;
+        this.outline.show(null !== (DD = this.aimed) && void 0 !== DD ? DD : this.nextCell.OC(this.lastFilled))
       }
-      afterRender(mm) {
-        var xm;
-        this.turn.look(mm);
-        const Qm = this.api.getTargetedBlock();
-        this.aimed = this.pressFilled && this.isHolding(performance.now()) ? null : this.findAimed(null === Qm ? null : Qm.position), this.outline.show(null !== (xm = this.aimed) && void 0 !== xm ? xm : this.nextCell.get())
+      afterRender(DD) {
+        var ED;
+        this.turn.look(DD);
+        const aD = this.api.getTargetedBlock();
+        this.aimed = this.pressFilled && this.isHolding(performance.now()) ? null : this.findAimed(null === aD ? null : aD.position), this.outline.show(null !== (ED = this.aimed) && void 0 !== ED ? ED : this.nextCell.get())
       }
-      isHolding(mm) {
-        return null !== this.altMs && mm - this.altMs <= 500
+      isHolding(DD) {
+        return null !== this.altMs && DD - this.altMs <= 500
       }
-      attemptAltAction(mm) {
-        const xm = performance.now();
-        if (this.isHolding(xm) || (this.pressFilled = !1), this.altMs = xm, this.pressFilled) return "preventPlacement";
-        const Qm = this.findAimed(mm);
-        if (null !== Qm) return this.foreseen.set(Qm.join(), xm), this.lastFilled = Qm, this.aimed = null, this.showNext(), this.turn.filled(Qm, xm), this.pressFilled = !0, "preventPlacement";
+      attemptAltAction(DD) {
+        const ED = performance.now();
+        if (this.isHolding(ED) || (this.pressFilled = !1), this.altMs = ED, this.pressFilled) return "preventPlacement";
+        const aD = this.findAimed(DD);
+        if (null !== aD) return this.foreseen.set(aD.join(), ED), this.lastFilled = aD, this.aimed = null, this.showNext(), this.turn.filled(aD, ED), this.pressFilled = !0, "preventPlacement";
         {
-          const Qm = this.nextCell.get();
-          null !== Qm && this.turn.tapped(mm, Qm, xm)
+          const aD = this.nextCell.get();
+          null !== aD && this.turn.tapped(DD, aD, ED)
         }
       }
       holdPressOnEntity() {
-        const mm = performance.now();
-        this.pressFilled && this.isHolding(mm) && (this.altMs = mm)
+        const DD = performance.now();
+        this.pressFilled && this.isHolding(DD) && (this.altMs = DD)
       }
-      findAimed(mm) {
-        return function(mm, xm, Qm, am, Xm, Om, nm) {
-          const gm = mm.yI(xm),
-            Ym = null === gm || null === mm.blockNameToBlockId(gm.name, !0) ? null : gm.name,
-            cm = mm.getPositionView(xm),
+      findAimed(DD) {
+        return function(DD, ED, aD, cD, mD, kD, TD) {
+          const vD = DD.gJ(ED),
+            nD = null === vD || null === DD.blockNameToBlockId(vD.name, !0) ? null : vD.name,
+            sD = DD.getPositionView(ED),
             {
-              origin: Km,
-              direction: ym
-            } = mm.getActionRay(),
-            em = wa(am, {
-              from: Km,
-              dir: ym,
-              reach: Wa(mm, xm),
-              solid: Qm
-            }, (xm => {
-              const Qm = [am[xm], am[xm + 1], am[xm + 2]];
-              return !wQ(Xm[am[xm + 3]], mm.getBlockId(...Qm)) && !nm.has(Qm.join()) && mm.isBlockInLoadedChunk(...Qm) && !ia(Qm, cm)
-            }), (mm => null === Ym || Ym === EQ(Xm[am[mm + 3]])), (mm => null !== Om && am[mm] === Om[0] && am[mm + 1] === Om[1] && am[mm + 2] === Om[2]));
-          return -1 === em ? null : [am[em], am[em + 1], am[em + 2]]
-        }(this.api, this.localPlayerId, mm, this.ghostCells, this.blockIds, this.nextCell.get(), this.foreseen)
+              origin: ID,
+              direction: uD
+            } = DD.getActionRay(),
+            yD = Rc(cD, {
+              from: ID,
+              dir: uD,
+              reach: lc(DD, ED),
+              solid: aD
+            }, (ED => {
+              const aD = [cD[ED], cD[ED + 1], cD[ED + 2]];
+              return !Ra(mD[cD[ED + 3]], DD.getBlockId(...aD)) && !TD.has(aD.join()) && DD.isBlockInLoadedChunk(...aD) && !fc(aD, sD)
+            }), (DD => null === nD || nD === oa(mD[cD[DD + 3]])), (DD => null !== kD && cD[DD] === kD[0] && cD[DD + 1] === kD[1] && cD[DD + 2] === kD[2]));
+          return -1 === yD ? null : [cD[yD], cD[yD + 1], cD[yD + 2]]
+        }(this.api, this.localPlayerId, DD, this.ghostCells, this.blockIds, this.nextCell.get(), this.foreseen)
       }
       endPress() {
         this.altMs = null, this.pressFilled = !1
       }
-      filledCell(mm) {
+      filledCell(DD) {
         const {
-          ghostCells: xm
-        } = this, [Qm, am, Xm] = BQ(this.palette[xm[mm + 3]]);
-        return [xm[mm], xm[mm + 1], xm[mm + 2], Qm, am, Xm]
+          ghostCells: ED
+        } = this, [aD, cD, mD] = La(this.palette[ED[DD + 3]]);
+        return [ED[DD], ED[DD + 1], ED[DD + 2], aD, cD, mD]
       }
     }
 
-    function Ca(mm, xm) {
-      return xm % 4 !== 3
+    function gc(DD, ED) {
+      return ED % 4 !== 3
     }
-    class Ra {
-      constructor(mm) {
-        this.api = mm, this.sent = !1
+    class Zc {
+      constructor(DD) {
+        this.api = DD, this.sent = !1
       }
-      Py() {
-        this.sent || gm.e.get("loadingOverlayVisible") || (this.sent = !0, this.api.sendMessageToServer("plotsEntered", null))
+      My() {
+        this.sent || vD.d.get("loadingOverlayVisible") || (this.sent = !0, this.api.sendMessageToServer("plotsEntered", null))
       }
     }
-    var Ha = Qm(4797),
-      mX = Qm(65747);
+    var Oc = aD(4700),
+      dc = aD(66197);
 
-    function xX(mm, xm, Qm) {
-      const am = [255 * mm, 255 * xm, 255 * Qm],
-        [Xm, Om, nm] = am.map((mm => mm + .4 * (255 - mm)));
+    function Dm(DD, ED, aD) {
+      const cD = [255 * DD, 255 * ED, 255 * aD],
+        [mD, kD, TD] = cD.map((DD => DD + .4 * (255 - DD)));
       return {
         texture: "square_particle",
         capacity: 48,
-        minLifeTime: .3 / mX.c,
-        maxLifeTime: .55 / mX.c,
+        minLifeTime: .3 / dc.e,
+        maxLifeTime: .55 / dc.e,
         minSize: .07,
         maxSize: .14,
         minEmitPower: 1,
         maxEmitPower: 1,
         emitRate: 0,
-        gravity: [0, -14 * mX.c * mX.c, 0],
+        gravity: [0, -14 * dc.e * dc.e, 0],
         colorGradients: [{
           timeFraction: 0,
-          minColor: [...am, 1],
-          maxColor: [Xm, Om, nm, 1]
+          minColor: [...cD, 1],
+          maxColor: [mD, kD, TD, 1]
         }, {
           timeFraction: 1,
-          minColor: [...am, 0],
-          maxColor: [Xm, Om, nm, 0]
+          minColor: [...cD, 0],
+          maxColor: [mD, kD, TD, 0]
         }],
-        blendMode: Ha.d.Standard
+        blendMode: Oc.d.Standard
       }
     }
-    const QX = {
+    const Em = {
       texture: "glint",
       mipmaps: !1,
       capacity: 96,
-      minLifeTime: .5 / mX.c,
-      maxLifeTime: .9 / mX.c,
+      minLifeTime: .5 / dc.e,
+      maxLifeTime: .9 / dc.e,
       minSize: .15,
       maxSize: .3,
       minEmitPower: 1,
       maxEmitPower: 1,
       emitRate: 0,
-      gravity: [0, 2 * mX.c * mX.c, 0],
+      gravity: [0, 2 * dc.e * dc.e, 0],
       colorGradients: [{
         timeFraction: 0,
         minColor: [255, 224, 97, 1],
@@ -3258,112 +3258,112 @@ export const modules = {
         timeFraction: 1,
         minColor: [0, 0, 0, 1]
       }],
-      blendMode: Ha.d.OneOne
+      blendMode: Oc.d.OneOne
     };
-    class aX {
-      constructor(mm, xm) {
-        this.api = mm, this.localPlayerId = xm, this.chips = new Map, this.sparkles = null, this.points = new Float32Array(384)
+    class am {
+      constructor(DD, ED) {
+        this.api = DD, this.localPlayerId = ED, this.chips = new Map, this.sparkles = null, this.points = new Float32Array(384)
       }
-      filled(mm) {
+      filled(DD) {
         if (this.api.particlesEnabled())
-          for (const [xm, Qm, am, Xm, Om, nm] of mm.slice(0, 3)) {
-            const mm = `${Xm},${Om},${nm}`;
-            let gm = this.chips.get(mm);
-            void 0 === gm && (gm = this.api.createParticles(xX(Xm, Om, nm), {
-              pos: [xm + .5, Qm + .5, am + .5]
-            }), this.chips.set(mm, gm));
-            for (let xm = 0; xm < 8; xm++) this.setPoint(xm, .9 * (Math.random() - .5), .9 * (Math.random() - .5), .9 * (Math.random() - .5), 1.5 + 1.5 * Math.random());
-            gm.emitPoints([xm + .5, Qm + .5, am + .5], this.points, 8)
+          for (const [ED, aD, cD, mD, kD, TD] of DD.slice(0, 3)) {
+            const DD = `${mD},${kD},${TD}`;
+            let vD = this.chips.get(DD);
+            void 0 === vD && (vD = this.api.createParticles(Dm(mD, kD, TD), {
+              pos: [ED + .5, aD + .5, cD + .5]
+            }), this.chips.set(DD, vD));
+            for (let ED = 0; ED < 8; ED++) this.setPoint(ED, .9 * (Math.random() - .5), .9 * (Math.random() - .5), .9 * (Math.random() - .5), 1.5 + 1.5 * Math.random());
+            vD.emitPoints([ED + .5, aD + .5, cD + .5], this.points, 8)
           }
       }
-      layerDone(mm) {
+      layerDone(DD) {
         this.api.playSound(this.localPlayerId, "magicAccent2", .7, 1.1);
-        const xm = mm.length / 3;
-        if (0 === xm || !this.api.particlesEnabled()) return;
-        const Qm = Math.min(xm, 48),
-          [am, Xm, Om] = [mm[0] + .5, mm[1] + 1, mm[2] + .5];
-        let nm = 0;
-        for (let gm = 0; gm < Qm; gm++) {
-          const Ym = 3 * Math.floor(gm * xm / Qm);
-          for (let xm = 0; xm < 2; xm++) this.setPoint(nm++, mm[Ym] + Math.random() - am, mm[Ym + 1] + 1 - Xm, mm[Ym + 2] + Math.random() - Om, .6 + .8 * Math.random())
+        const ED = DD.length / 3;
+        if (0 === ED || !this.api.particlesEnabled()) return;
+        const aD = Math.min(ED, 48),
+          [cD, mD, kD] = [DD[0] + .5, DD[1] + 1, DD[2] + .5];
+        let TD = 0;
+        for (let vD = 0; vD < aD; vD++) {
+          const nD = 3 * Math.floor(vD * ED / aD);
+          for (let ED = 0; ED < 2; ED++) this.setPoint(TD++, DD[nD] + Math.random() - cD, DD[nD + 1] + 1 - mD, DD[nD + 2] + Math.random() - kD, .6 + .8 * Math.random())
         }
-        this.sparkles ??= this.api.createParticles(QX, {
-          pos: [am, Xm, Om]
-        }), this.sparkles.emitPoints([am, Xm, Om], this.points, nm)
+        this.sparkles ??= this.api.createParticles(Em, {
+          pos: [cD, mD, kD]
+        }), this.sparkles.emitPoints([cD, mD, kD], this.points, TD)
       }
       dispose() {
-        var mm;
-        for (const xm of this.chips.values()) xm.stop();
-        this.chips.clear(), null === (mm = this.sparkles) || void 0 === mm || mm.stop(), this.sparkles = null
+        var DD;
+        for (const ED of this.chips.values()) ED.stop();
+        this.chips.clear(), null === (DD = this.sparkles) || void 0 === DD || DD.stop(), this.sparkles = null
       }
-      setPoint(mm, xm, Qm, am, Xm) {
-        const Om = 4 * mm;
-        this.points[Om] = xm, this.points[Om + 1] = Qm, this.points[Om + 2] = am, this.points[Om + 3] = Xm
+      setPoint(DD, ED, aD, cD, mD) {
+        const kD = 4 * DD;
+        this.points[kD] = ED, this.points[kD + 1] = aD, this.points[kD + 2] = cD, this.points[kD + 3] = mD
       }
     }
-    const XX = "SpecialAction1",
-      OX = "KeyY",
-      nX = "KeyX";
+    const cm = "SpecialAction1",
+      mm = "KeyY",
+      km = "KeyX";
 
-    function gX(mm) {
+    function Tm(DD) {
       let {
-        placement: xm
-      } = mm;
-      const Qm = (0, Ym.h)(LQ, xm.getView()),
+        placement: ED
+      } = DD;
+      const aD = (0, nD.i)(pa, ED.getView()),
         {
-          t: am
-        } = (0, Km.A)(),
+          t: cD
+        } = (0, ID.H)(),
         {
-          isTouchScreen: Xm
-        } = (0, gm.s)(["isTouchScreen"]),
-        nm = (0, Om.useContext)(Zm),
-        ym = null !== Qm,
-        bm = ym && !Qm.blocked && !Qm.waiting;
-      if ((0, tm.c)((mm => ym && !mm.repeat && !(0, Jm.isTypingInInput)() && !(0, Fm.s)() && !Xm), (mm => {
-          const Qm = function(mm, xm, Qm) {
-            if (mm === nX) return xm.stop;
-            if (mm === OX) return Qm ? xm.build : vX;
-            return cm.t[XX].includes(mm) ? xm.rotate : null
-          }(mm.code, xm, bm);
-          null !== Qm && (mm.stopPropagation(), Qm())
-        })), !ym) return null;
-      let Dm = Xm ? "plotsGame:placementHintTouch" : "plotsGame:placementHint";
-      return Qm.blocked ? Dm = "plotsGame:placementOffPlot" : Qm.toClear > 0 ? Dm = "plotsGame:placementClear" : "placeSpot" !== nm.hint && "placeBuild" !== nm.hint || (Dm = null), (0, Nm.jsx)(Vm.c, {
+          isTouchScreen: mD
+        } = (0, vD.n)(["isTouchScreen"]),
+        TD = (0, kD.useContext)(MD),
+        uD = null !== aD,
+        CD = uD && !aD.blocked && !aD.waiting;
+      if ((0, bD.c)((DD => uD && !DD.repeat && !(0, WD.isTypingInInput)() && !(0, SD.t)() && !mD), (DD => {
+          const aD = function(DD, ED, aD) {
+            if (DD === km) return ED.stop;
+            if (DD === mm) return aD ? ED.build : sm;
+            return sD.C[cm].includes(DD) ? ED.rotate : null
+          }(DD.code, ED, CD);
+          null !== aD && (DD.stopPropagation(), aD())
+        })), !uD) return null;
+      let jD = mD ? "plotsGame:placementHintTouch" : "plotsGame:placementHint";
+      return aD.blocked ? jD = "plotsGame:placementOffPlot" : aD.toClear > 0 ? jD = "plotsGame:placementClear" : "placeSpot" !== TD.hint && "placeBuild" !== TD.hint || (jD = null), (0, JD.jsx)(FD.e, {
         placement: "bottom",
-        children: (0, Nm.jsxs)("div", {
-          ref: nm.placementCardRef,
+        children: (0, JD.jsxs)("div", {
+          ref: TD.placementCardRef,
           className: "PlotsPlacementCard",
-          children: [(0, Nm.jsx)("div", {
+          children: [(0, JD.jsx)("div", {
             className: "PlotsPlacementCardTitle SmallTextBold",
-            children: am(rm(Qm.id).displayName.translationKey)
-          }), null !== Dm && (0, Nm.jsx)("div", {
-            className: em()("PlotsPlacementCardHint SmallTextLight", {
-              Nudge: Qm.refusals > 0
+            children: cD(tD(aD.id).displayName.translationKey)
+          }), null !== jD && (0, JD.jsx)("div", {
+            className: yD()("PlotsPlacementCardHint SmallTextLight", {
+              Nudge: aD.refusals > 0
             }),
-            children: am(Dm)
-          }, Qm.refusals), (0, Nm.jsxs)("div", {
+            children: cD(jD)
+          }, aD.refusals), (0, JD.jsxs)("div", {
             className: "PlotsPlacementCardButtons",
-            children: [(0, Nm.jsxs)(ea.f, {
-              onClick: xm.rotate,
-              children: [(0, Nm.jsx)(YX, {
-                noaAction: XX
-              }), am("plotsGame:placementRotate")]
-            }), (0, Nm.jsxs)(ea.T, {
-              onClick: xm.stop,
-              children: [(0, Nm.jsx)(YX, {
-                keyCode: nX
-              }), am("general:cancel")]
-            }), (0, Nm.jsx)("span", {
-              ref: nm.buildRef,
-              className: em()("PlotsPlacementBuild", {
-                Pulse: "placeBuild" === nm.hint && bm && Xm
+            children: [(0, JD.jsxs)(yc.h, {
+              onClick: ED.rotate,
+              children: [(0, JD.jsx)(nm, {
+                noaAction: cm
+              }), cD("plotsGame:placementRotate")]
+            }), (0, JD.jsxs)(yc.R, {
+              onClick: ED.stop,
+              children: [(0, JD.jsx)(nm, {
+                keyCode: km
+              }), cD("general:cancel")]
+            }), (0, JD.jsx)("span", {
+              ref: TD.buildRef,
+              className: yD()("PlotsPlacementBuild", {
+                Pulse: "placeBuild" === TD.hint && CD && mD
               }),
-              children: (0, Nm.jsxs)(ea.l, {
-                disabled: !bm,
-                onClick: xm.build,
-                children: [(0, Nm.jsx)(YX, {
-                  keyCode: OX
-                }), am("plotsGame:placementBuild")]
+              children: (0, JD.jsxs)(yc.m, {
+                disabled: !CD,
+                onClick: ED.build,
+                children: [(0, JD.jsx)(nm, {
+                  keyCode: mm
+                }), cD("plotsGame:placementBuild")]
               })
             })]
           })]
@@ -3371,772 +3371,772 @@ export const modules = {
       })
     }
 
-    function YX(mm) {
-      return (0, Nm.jsx)(Pm.d, {
+    function nm(DD) {
+      return (0, JD.jsx)(eD.e, {
         className: "PlotsPlacementKey",
-        ...mm
+        ...DD
       })
     }
 
-    function vX() {}
-    var cX = Qm(3758),
-      KX = Qm(7309),
-      yX = Qm(2762),
-      eX = Qm(1513);
-    const FX = {
+    function sm() {}
+    var Im = aD(3769),
+      um = aD(7400),
+      ym = aD(2820),
+      Sm = aD(1572);
+    const Cm = {
       own: "crown",
       shared: "user-group",
       other: "house"
     };
 
-    function bX(mm) {
+    function Fm(DD) {
       let {
-        hud: xm
-      } = mm;
-      const Qm = (0, Ym.h)(ex, xm.getPlot()),
-        [am, Xm] = (0, Om.useState)(null),
-        nm = (0, KX.J)(am);
-      if ("none" === Qm[0]) return null;
-      const [, gm, cm, Km, ym, Fm] = Qm;
-      return (0, Nm.jsx)("div", {
-        className: em()("PlotsPlotBannerContainer", {
-          Below: nm
+        hud: ED
+      } = DD;
+      const aD = (0, nD.i)(yE, ED.getPlot()),
+        [cD, mD] = (0, kD.useState)(null),
+        TD = (0, um.P)(cD);
+      if ("none" === aD[0]) return null;
+      const [, vD, sD, ID, uD, SD] = aD;
+      return (0, JD.jsx)("div", {
+        className: yD()("PlotsPlotBannerContainer", {
+          Below: TD
         }),
-        children: (0, Nm.jsx)(VX, {
-          plotX: gm,
-          plotZ: cm,
-          ownerName: Km,
-          ownerId: ym,
-          relation: Fm,
-          plaqueRef: Xm
-        }, `${gm},${cm}`)
+        children: (0, JD.jsx)(jm, {
+          plotX: vD,
+          plotZ: sD,
+          ownerName: ID,
+          ownerId: uD,
+          relation: SD,
+          plaqueRef: mD
+        }, `${vD},${sD}`)
       })
     }
 
-    function VX(mm) {
-      var xm, Qm;
+    function jm(DD) {
+      var ED, aD;
       let {
-        plotX: am,
-        plotZ: Xm,
-        ownerName: Om,
-        ownerId: nm,
-        relation: gm,
-        plaqueRef: Ym
-      } = mm;
+        plotX: cD,
+        plotZ: mD,
+        ownerName: kD,
+        ownerId: TD,
+        relation: vD,
+        plaqueRef: nD
+      } = DD;
       const {
-        t: cm
-      } = (0, Km.A)(), ym = (0, yX.k)("hiddenPlayerNames"), Fm = (0, yX.k)("players"), bm = null === nm ? null : null !== (xm = null === (Qm = Fm.byId[nm]) || void 0 === Qm ? void 0 : Qm.cosmetics) && void 0 !== xm ? xm : null, Vm = cm("plotsGame:plotBannerCoords", {
-        x: am,
-        z: Xm
-      }), um = "own" === gm || null !== Om;
-      return (0, Nm.jsxs)("div", {
-        ref: Ym,
-        className: em()("PlotsPlotBanner", {
-          Own: "own" === gm,
-          Shared: "shared" === gm
+        t: sD
+      } = (0, ID.H)(), uD = (0, ym.j)("hiddenPlayerNames"), SD = (0, ym.j)("players"), CD = null === TD ? null : null !== (ED = null === (aD = SD.byId[TD]) || void 0 === aD ? void 0 : aD.cosmetics) && void 0 !== ED ? ED : null, FD = sD("plotsGame:plotBannerCoords", {
+        x: cD,
+        z: mD
+      }), VD = "own" === vD || null !== kD;
+      return (0, JD.jsxs)("div", {
+        ref: nD,
+        className: yD()("PlotsPlotBanner", {
+          Own: "own" === vD,
+          Shared: "shared" === vD
         }),
         role: "status",
-        children: [(0, Nm.jsxs)("span", {
-          className: em()("PlotsPlotBannerSeal", {
-            Face: null !== bm
+        children: [(0, JD.jsxs)("span", {
+          className: yD()("PlotsPlotBannerSeal", {
+            Face: null !== CD
           }),
-          children: [null !== bm && (0, Nm.jsx)(cX.d, {
-            cosmetics: bm
-          }), null === bm && (0, Nm.jsx)(Dm.d, {
-            name: FX[gm]
+          children: [null !== CD && (0, JD.jsx)(Im.e, {
+            cosmetics: CD
+          }), null === CD && (0, JD.jsx)(jD.e, {
+            name: Cm[vD]
           })]
-        }), (0, Nm.jsxs)("div", {
+        }), (0, JD.jsxs)("div", {
           className: "PlotsPlotBannerText",
-          children: [(0, Nm.jsxs)("div", {
+          children: [(0, JD.jsxs)("div", {
             className: "PlotsPlotBannerTitle SmallTextBold",
-            children: ["own" === gm && cm("plotsGame:plotBannerYours"), "own" !== gm && null !== Om && cm("plotsGame:plotBannerOwner", {
-              name: (0, eX.h)(Om, ym)
-            }), !um && Vm]
-          }), um && (0, Nm.jsxs)("div", {
+            children: ["own" === vD && sD("plotsGame:plotBannerYours"), "own" !== vD && null !== kD && sD("plotsGame:plotBannerOwner", {
+              name: (0, Sm.f)(kD, uD)
+            }), !VD && FD]
+          }), VD && (0, JD.jsxs)("div", {
             className: "PlotsPlotBannerCoords SmallTextLight",
-            children: [Vm, "shared" === gm && (0, Nm.jsx)("span", {
+            children: [FD, "shared" === vD && (0, JD.jsx)("span", {
               className: "PlotsPlotBannerBadge",
-              children: cm("plotsGame:plotBannerShared")
+              children: sD("plotsGame:plotBannerShared")
             })]
           })]
         })]
       })
     }
-    const DX = function(mm, xm, Qm, am) {
+    const Vm = function(DD, ED, aD, cD) {
       let {
-        localPlayerId: Xm
-      } = am;
-      const gm = new Vx;
-      let Ym = null,
-        cm = null,
-        Km = null,
-        ym = null,
-        em = null,
-        Fm = null;
-      const bm = [];
+        localPlayerId: mD
+      } = cD;
+      const vD = new FE;
+      let nD = null,
+        sD = null,
+        ID = null,
+        uD = null,
+        yD = null,
+        SD = null;
+      const CD = [];
       return {
-        onCreate: mm => {
-          Ym = new aX(mm, Xm);
-          const xm = new yx;
-          cm = new La(mm, Xm, Ym, xm), Km = new RQ(mm, Xm), ym = new Um(mm, Km), em = new ya(mm, Xm, cm.nextCell), Fm = new Ra(mm), bm.push((0, nm.P)((0, Om.createElement)(va, {
-            hud: gm,
-            guide: em,
-            tracker: xm,
-            placement: Km
-          }, (0, Om.createElement)(bX, {
-            hud: gm
-          }), (0, Om.createElement)(Im, {
-            journal: ym
-          }), (0, Om.createElement)(Xa, {
-            placement: Km
-          }), (0, Om.createElement)(gX, {
-            placement: Km
+        onCreate: DD => {
+          nD = new am(DD, mD);
+          const ED = new uE;
+          sD = new pc(DD, mD, nD, ED), ID = new Za(DD, mD), uD = new BD(DD, ID), yD = new uc(DD, mD, sD.nextCell), SD = new Zc(DD), CD.push((0, TD.S)((0, kD.createElement)(nc, {
+            hud: vD,
+            guide: yD,
+            tracker: ED,
+            placement: ID
+          }, (0, kD.createElement)(Fm, {
+            hud: vD
+          }), (0, kD.createElement)(XD, {
+            journal: uD
+          }), (0, kD.createElement)(cc, {
+            placement: ID
+          }), (0, kD.createElement)(Tm, {
+            placement: ID
           })), {
-            content: (0, Om.createElement)(Na, {
-              journal: ym,
-              hud: gm,
-              guide: em
+            content: (0, kD.createElement)(Jc, {
+              journal: uD,
+              hud: vD,
+              guide: yD
             })
           }))
         },
-        Py: () => {
-          Fm.Py(), cm.Py(), Km.Py(), ym.Py()
+        My: () => {
+          SD.My(), sD.My(), ID.My(), uD.My()
         },
-        onPlayerAttemptAltAction: (mm, xm, Qm, am, Xm, Om) => {
-          if (null !== Om) return void cm.holdPressOnEntity();
-          const nm = void 0 === xm ? null : [xm, Qm, am];
-          return cm.attemptAltAction(nm)
+        onPlayerAttemptAltAction: (DD, ED, aD, cD, mD, kD) => {
+          if (null !== kD) return void sD.holdPressOnEntity();
+          const TD = void 0 === ED ? null : [ED, aD, cD];
+          return sD.attemptAltAction(TD)
         },
         onPlayerClickUp: () => {
-          cm.endPress()
+          sD.endPress()
         },
-        onAfterRender: (mm, xm) => {
-          Km.afterRender(xm), cm.afterRender(xm), em.afterRender(xm)
+        onAfterRender: (DD, ED) => {
+          ID.afterRender(ED), sD.afterRender(ED), yD.afterRender(ED)
         },
         onClose: () => {
-          for (const mm of bm) mm();
-          Ym.dispose(), cm.dispose(), Km.dispose(), Ym = null, cm = null, Km = null, ym = null, em = null, Fm = null
+          for (const DD of CD) DD();
+          nD.dispose(), sD.dispose(), ID.dispose(), nD = null, sD = null, ID = null, uD = null, yD = null, SD = null
         },
-        onReceivedMessageFromServer: (mm, xm) => {
-          if ("plotsPlot" === mm) gm.receivePlot(xm);
-          else if ("plotsBlueprint" === mm) {
-            const mm = xm;
-            cm.Dy(mm), Km.Dy(mm)
-          } else "plotsJournal" === mm ? ym.Dy(xm) : "plotsJournalOpen" === mm ? ym.openFromServer(xm) : "plotsPreviewEnd" === mm ? Km.endFromServer() : "plotsGuide" === mm ? gm.receiveGuide(xm) : "plotsGuideDone" === mm && gm.receiveGuideDone()
+        onReceivedMessageFromServer: (DD, ED) => {
+          if ("plotsPlot" === DD) vD.receivePlot(ED);
+          else if ("plotsBlueprint" === DD) {
+            const DD = ED;
+            sD.Wy(DD), ID.Wy(DD)
+          } else "plotsJournal" === DD ? uD.Wy(ED) : "plotsJournalOpen" === DD ? uD.openFromServer(ED) : "plotsPreviewEnd" === DD ? ID.endFromServer() : "plotsGuide" === DD ? vD.receiveGuide(ED) : "plotsGuideDone" === DD && vD.receiveGuideDone()
         }
       }
     }
   },
-  65747: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => am,
-      g: () => gm,
-      h: () => Xm
+  66197: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => cD,
+      h: () => vD,
+      l: () => mD
     });
-    const am = 1 / .6;
+    const cD = 1 / .6;
 
-    function Xm(mm, xm, Qm) {
+    function mD(DD, ED, aD) {
       return {
-        at: mm,
-        colours: [xm, Qm],
+        at: DD,
+        colours: [ED, aD],
         alpha: arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1
       }
     }
-    const Om = {
+    const kD = {
       kind: "smokePuff"
     };
 
-    function nm(mm) {
+    function TD(DD) {
       const [
-        [xm, Qm, am],
-        [Xm, Om, nm]
-      ] = mm.colours, [gm, Ym] = "number" === typeof mm.alpha ? [mm.alpha, mm.alpha] : mm.alpha, cm = {
-        minColor: [xm, Qm, am, gm],
-        maxColor: [Xm, Om, nm, Ym]
-      }, Km = [{
+        [ED, aD, cD],
+        [mD, kD, TD]
+      ] = DD.colours, [vD, nD] = "number" === typeof DD.alpha ? [DD.alpha, DD.alpha] : DD.alpha, sD = {
+        minColor: [ED, aD, cD, vD],
+        maxColor: [mD, kD, TD, nD]
+      }, ID = [{
         timeFraction: 0,
-        ...cm
+        ...sD
       }];
-      return mm.hold && Km.push({
-        timeFraction: mm.hold,
-        ...cm
-      }), Km.push({
+      return DD.hold && ID.push({
+        timeFraction: DD.hold,
+        ...sD
+      }), ID.push({
         timeFraction: 1,
-        minColor: [xm, Qm, am, 0],
-        maxColor: [Xm, Om, nm, 0]
-      }), Km
+        minColor: [ED, aD, cD, 0],
+        maxColor: [mD, kD, TD, 0]
+      }), ID
     }
-    class gm {
-      constructor(mm, xm, Qm) {
-        this.style = mm, this.capacity = xm, this.half = Qm, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
+    class vD {
+      constructor(DD, ED, aD) {
+        this.style = DD, this.capacity = ED, this.half = aD, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
       }
-      emit(mm, xm, Qm) {
-        var am;
-        let Xm = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
-        if (Qm === this.lastFrame) return !1;
-        if (this.lastFrame = Qm, this.hidden) return !0;
+      emit(DD, ED, aD) {
+        var cD;
+        let mD = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
+        if (aD === this.lastFrame) return !1;
+        if (this.lastFrame = aD, this.hidden) return !0;
         this.particles && !this.particles.isLive() && this.dispose();
-        const Om = null !== (am = this.particles) && void 0 !== am ? am : this.make(mm, xm, Qm);
-        return Om && (Om.moveTo(xm, this.half), Om.emit(Xm)), !0
+        const kD = null !== (cD = this.particles) && void 0 !== cD ? cD : this.make(DD, ED, aD);
+        return kD && (kD.moveTo(ED, this.half), kD.emit(mD)), !0
       }
-      make(mm, xm, Qm) {
-        if (Qm - this.failedFrame < this.retryFrames && Qm >= this.failedFrame) return null;
-        const Xm = mm.createParticles(function(mm, xm) {
-          var Qm, Xm;
+      make(DD, ED, aD) {
+        if (aD - this.failedFrame < this.retryFrames && aD >= this.failedFrame) return null;
+        const mD = DD.createParticles(function(DD, ED) {
+          var aD, mD;
           return {
-            texture: null !== (Qm = mm.texture) && void 0 !== Qm ? Qm : mm.soft ? Om : "square_particle",
-            capacity: xm,
-            minLifeTime: mm.life[0] / am,
-            maxLifeTime: mm.life[1] / am,
-            minEmitPower: mm.power[0] * am,
-            maxEmitPower: mm.power[1] * am,
-            minSize: mm.size[0],
-            maxSize: mm.size[1],
+            texture: null !== (aD = DD.texture) && void 0 !== aD ? aD : DD.soft ? kD : "square_particle",
+            capacity: ED,
+            minLifeTime: DD.life[0] / cD,
+            maxLifeTime: DD.life[1] / cD,
+            minEmitPower: DD.power[0] * cD,
+            maxEmitPower: DD.power[1] * cD,
+            minSize: DD.size[0],
+            maxSize: DD.size[1],
             emitRate: 0,
-            gravity: [0, mm.lift * am * am, 0],
-            dir1: [-mm.spread, 1, -mm.spread],
-            dir2: [mm.spread, 1, mm.spread],
-            colorGradients: mm.ramp ? (Xm = mm.ramp, Xm.map((mm => {
+            gravity: [0, DD.lift * cD * cD, 0],
+            dir1: [-DD.spread, 1, -DD.spread],
+            dir2: [DD.spread, 1, DD.spread],
+            colorGradients: DD.ramp ? (mD = DD.ramp, mD.map((DD => {
               let {
-                at: xm,
+                at: ED,
                 colours: [
-                  [Qm, am, Xm],
-                  [Om, nm, gm]
+                  [aD, cD, mD],
+                  [kD, TD, vD]
                 ],
-                alpha: Ym
-              } = mm;
+                alpha: nD
+              } = DD;
               return {
-                timeFraction: xm,
-                minColor: [Qm, am, Xm, Ym],
-                maxColor: [Om, nm, gm, Ym]
+                timeFraction: ED,
+                minColor: [aD, cD, mD, nD],
+                maxColor: [kD, TD, vD, nD]
               }
-            }))) : nm(mm),
-            blendMode: mm.blendMode,
-            shrinkFrom: mm.shrinkFrom
+            }))) : TD(DD),
+            blendMode: DD.blendMode,
+            shrinkFrom: DD.shrinkFrom
           }
         }(this.style, this.capacity), {
-          pos: xm,
+          pos: ED,
           half: this.half
         });
-        return Xm.isLive() ? (this.retryFrames = 0, this.particles = Xm, Xm) : (Xm.dispose(), this.failedFrame = Qm, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
+        return mD.isLive() ? (this.retryFrames = 0, this.particles = mD, mD) : (mD.dispose(), this.failedFrame = aD, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
       }
       hide() {
         this.hidden = !0, this.dispose()
       }
       dispose() {
-        var mm;
-        null === (mm = this.particles) || void 0 === mm || mm.stop(), this.particles = null, this.retryFrames = 0
+        var DD;
+        null === (DD = this.particles) || void 0 === DD || DD.stop(), this.particles = null, this.retryFrames = 0
       }
     }
   },
-  43266: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => nm,
-      e: () => gm,
-      f: () => Ym
+  43601: (DD, ED, aD) => {
+    aD.d(ED, {
+      d: () => TD,
+      f: () => vD,
+      g: () => nD
     });
-    const am = new Map,
-      Xm = [];
+    const cD = new Map,
+      mD = [];
 
-    function Om() {
-      for (const mm of Xm) mm()
+    function kD() {
+      for (const DD of mD) DD()
     }
 
-    function nm(mm) {
-      var xm;
-      return am.set(mm, (null !== (xm = am.get(mm)) && void 0 !== xm ? xm : 0) + 1), Om(), () => {
-        const xm = am.get(mm) - 1;
-        0 === xm ? am.delete(mm) : am.set(mm, xm), Om()
+    function TD(DD) {
+      var ED;
+      return cD.set(DD, (null !== (ED = cD.get(DD)) && void 0 !== ED ? ED : 0) + 1), kD(), () => {
+        const ED = cD.get(DD) - 1;
+        0 === ED ? cD.delete(DD) : cD.set(DD, ED), kD()
       }
     }
 
-    function gm() {
-      return [...am.keys()]
+    function vD() {
+      return [...cD.keys()]
     }
 
-    function Ym(mm) {
-      Xm.push(mm)
+    function nD(DD) {
+      mD.push(DD)
     }
   },
-  39515: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      B: () => Nm,
-      D: () => wm,
-      E: () => Im,
-      G: () => Um,
-      H: () => Em,
-      e: () => Ym,
-      f: () => dm,
-      i: () => gm,
-      m: () => hm,
-      q: () => Tm,
-      s: () => Zm,
-      w: () => fm,
-      y: () => Gm,
-      z: () => Sm
+  39829: (DD, ED, aD) => {
+    aD.d(ED, {
+      B: () => JD,
+      E: () => RD,
+      I: () => XD,
+      K: () => BD,
+      N: () => oD,
+      d: () => nD,
+      f: () => KD,
+      i: () => vD,
+      k: () => qD,
+      o: () => GD,
+      r: () => MD,
+      s: () => rD,
+      t: () => QD,
+      x: () => ND
     });
-    var am = Qm(32);
-    const Xm = {
+    var cD = aD(44);
+    const mD = {
         codeBlock: ["codeBlockIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "worldCodeButton", "exportButton", "helpButton"],
         worldCode: ["worldCodeIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "exportButton", "helpButton"]
       },
-      Om = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
-      nm = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
-      gm = Om.filter((mm => "docsButton" !== mm)),
-      Ym = nm.filter((mm => "aiHelperButton" !== mm)),
-      cm = "codeEditorTutorials",
-      Km = {
+      kD = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
+      TD = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
+      vD = kD.filter((DD => "docsButton" !== DD)),
+      nD = TD.filter((DD => "aiHelperButton" !== DD)),
+      sD = "codeEditorTutorials",
+      ID = {
         codeBlockIntro: "codeBlockIntroShown",
         worldCodeIntro: "worldCodeIntroShown"
       },
-      ym = {
+      uD = {
         welcome: "welcomeComplete",
         docsOverview: "docsOverviewComplete",
         aiHelperOverview: "aiHelperOverviewComplete"
       };
-    let em = null,
-      Fm = null;
-    const bm = new Set,
-      Vm = new Set;
-    let Dm = null;
-    const um = new Set,
-      Pm = new Set;
+    let yD = null,
+      SD = null;
+    const CD = new Set,
+      FD = new Set;
+    let jD = null;
+    const VD = new Set,
+      eD = new Set;
 
-    function tm() {
-      Pm.forEach((mm => {
-        mm()
+    function bD() {
+      eD.forEach((DD => {
+        DD()
       }))
     }
 
-    function Jm() {
-      if (!em) {
-        const mm = am.f.getItem(cm);
-        em = {
+    function WD() {
+      if (!yD) {
+        const DD = cD.h.getItem(sD);
+        yD = {
           codeBlockIntroShown: !1,
           worldCodeIntroShown: !1,
           welcomeComplete: !1,
           docsOverviewComplete: !1,
           aiHelperOverviewComplete: !1,
-          ..."object" === typeof mm && null !== mm ? mm : {}
+          ..."object" === typeof DD && null !== DD ? DD : {}
         }
       }
-      return em
+      return yD
     }
 
-    function Am(mm) {
-      const xm = Jm();
-      xm[mm] || (em = {
-        ...xm,
-        [mm]: !0
-      }, am.f.setItem(cm, em))
+    function wD(DD) {
+      const ED = WD();
+      ED[DD] || (yD = {
+        ...ED,
+        [DD]: !0
+      }, cD.h.setItem(sD, yD))
     }
 
-    function Zm(mm) {
-      return "docsOverview" === mm ? Om : "aiHelperOverview" === mm ? nm : Fm ? Xm[Fm] : []
+    function MD(DD) {
+      return "docsOverview" === DD ? kD : "aiHelperOverview" === DD ? TD : SD ? mD[SD] : []
     }
 
-    function km(mm) {
-      return ("worldCodeButton" !== mm || !Jm().worldCodeIntroShown) && !um.has(mm)
+    function AD(DD) {
+      return ("worldCodeButton" !== DD || !WD().worldCodeIntroShown) && !VD.has(DD)
     }
 
-    function om(mm) {
-      var xm;
-      return (null === (xm = Dm) || void 0 === xm ? void 0 : xm.name) === mm ? Dm.stepsDone : bm
+    function PD(DD) {
+      var ED;
+      return (null === (ED = jD) || void 0 === ED ? void 0 : ED.name) === DD ? jD.stepsDone : CD
     }
 
-    function Sm(mm, xm) {
-      if (! function(mm) {
-          return Dm ? Dm.name === mm : "welcome" === mm
-        }(mm) || !km(xm) || om(mm).has(xm)) return !1;
-      if (Dm) return !0;
-      const Qm = Km[xm];
-      return Qm ? !Jm()[Qm] || Vm.has(xm) : !Jm()[ym[mm]]
+    function ND(DD, ED) {
+      if (! function(DD) {
+          return jD ? jD.name === DD : "welcome" === DD
+        }(DD) || !AD(ED) || PD(DD).has(ED)) return !1;
+      if (jD) return !0;
+      const aD = ID[ED];
+      return aD ? !WD()[aD] || FD.has(ED) : !WD()[uD[DD]]
     }
 
-    function Tm(mm) {
-      var xm;
-      return null !== (xm = Zm(mm).find((xm => Sm(mm, xm)))) && void 0 !== xm ? xm : null
+    function GD(DD) {
+      var ED;
+      return null !== (ED = MD(DD).find((ED => ND(DD, ED)))) && void 0 !== ED ? ED : null
     }
 
-    function rm(mm) {
-      var xm;
-      Am(ym[mm]), (null === (xm = Dm) || void 0 === xm ? void 0 : xm.name) === mm && (Dm = null)
+    function tD(DD) {
+      var ED;
+      wD(uD[DD]), (null === (ED = jD) || void 0 === ED ? void 0 : ED.name) === DD && (jD = null)
     }
 
-    function dm(mm) {
-      const xm = (Dm ? [Dm.name] : ["welcome", "docsOverview"]).find((xm => Tm(xm) === mm));
-      if (!xm) return;
-      om(xm).add(mm);
-      const Qm = Km[mm];
-      Qm && (Am(Qm), Dm || Vm.add(mm)), null === Tm(xm) && rm(xm), tm()
+    function KD(DD) {
+      const ED = (jD ? [jD.name] : ["welcome", "docsOverview"]).find((ED => GD(ED) === DD));
+      if (!ED) return;
+      PD(ED).add(DD);
+      const aD = ID[DD];
+      aD && (wD(aD), jD || FD.add(DD)), null === GD(ED) && tD(ED), bD()
     }
 
-    function sm(mm, xm) {
-      const Qm = Zm(mm),
-        am = om(mm);
-      for (let Xm = Qm.indexOf(xm) - 1; Xm >= 0; Xm--)
-        if (am.has(Qm[Xm]) && km(Qm[Xm])) return Qm[Xm];
+    function HD(DD, ED) {
+      const aD = MD(DD),
+        cD = PD(DD);
+      for (let mD = aD.indexOf(ED) - 1; mD >= 0; mD--)
+        if (cD.has(aD[mD]) && AD(aD[mD])) return aD[mD];
       return null
     }
 
-    function Gm(mm, xm) {
-      return null !== sm(mm, xm)
+    function QD(DD, ED) {
+      return null !== HD(DD, ED)
     }
 
-    function fm(mm, xm) {
-      const Qm = sm(mm, xm);
-      Qm && (om(mm).delete(Qm), tm())
+    function rD(DD, ED) {
+      const aD = HD(DD, ED);
+      aD && (PD(DD).delete(aD), bD())
     }
 
-    function hm(mm) {
-      rm(mm), "welcome" === mm && Zm("welcome").forEach((mm => {
-        const xm = Km[mm];
-        xm && Am(xm)
-      })), tm()
+    function qD(DD) {
+      tD(DD), "welcome" === DD && MD("welcome").forEach((DD => {
+        const ED = ID[DD];
+        ED && wD(ED)
+      })), bD()
     }
 
-    function Um(mm) {
-      Dm = {
-        name: mm,
+    function BD(DD) {
+      jD = {
+        name: DD,
         stepsDone: new Set
-      }, tm()
+      }, bD()
     }
 
-    function Nm() {
-      (Dm || 0 !== bm.size || 0 !== Vm.size) && (Dm = null, bm.clear(), Vm.clear(), tm())
+    function JD() {
+      (jD || 0 !== CD.size || 0 !== FD.size) && (jD = null, CD.clear(), FD.clear(), bD())
     }
 
-    function wm(mm, xm) {
-      const Qm = xm ? mm : Fm === mm ? null : Fm;
-      Qm !== Fm && (Fm = Qm, tm())
+    function RD(DD, ED) {
+      const aD = ED ? DD : SD === DD ? null : SD;
+      aD !== SD && (SD = aD, bD())
     }
 
-    function Im(mm, xm) {
-      um.has(mm) === xm && (xm ? um.delete(mm) : um.add(mm), tm())
+    function XD(DD, ED) {
+      VD.has(DD) === ED && (ED ? VD.delete(DD) : VD.add(DD), bD())
     }
 
-    function Em(mm) {
-      return Pm.add(mm), () => {
-        Pm.delete(mm)
+    function oD(DD) {
+      return eD.add(DD), () => {
+        eD.delete(DD)
       }
     }
   },
-  66325: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => nm,
-      h: () => ym
+  66765: (DD, ED, aD) => {
+    aD.d(ED, {
+      d: () => TD,
+      f: () => uD
     });
-    var am = Qm(10442),
-      Xm = Qm(10463),
-      Om = Qm(10480);
-    const nm = [0, 0, 0, 1, 1, 1],
-      gm = (0, Xm.b)([
+    var cD = aD(10504),
+      mD = aD(10539),
+      kD = aD(10551);
+    const TD = [0, 0, 0, 1, 1, 1],
+      vD = (0, mD.d)([
         [2, 0, 2, 6, 6, 6]
       ]),
-      Ym = (0, Xm.b)([
+      nD = (0, mD.d)([
         [3, 0, 3, 5, 5, 5]
       ]),
-      cm = (0, Xm.b)([
+      sD = (0, mD.d)([
         [3, 3, 3, 5, 8, 5]
       ]),
-      Km = [0, 1, 2, 3].map((mm => (0, Xm.b)((0, Xm.m)([
+      ID = [0, 1, 2, 3].map((DD => (0, mD.d)((0, mD.n)([
         [3, 2, 0, 5, 7, 3]
-      ], mm))));
+      ], DD))));
 
-    function ym(mm) {
+    function uD(DD) {
       const {
-        pE: xm,
-        model: Qm,
-        blockModel: Xm,
-        meta: ym
-      } = am.k[mm];
-      return void 0 !== xm ? xm : "CentreCross" === Qm ? gm : null !== Xm && void 0 !== Xm && Xm.startsWith("torch") ? ym.halfblockPlacement === Om.e.side ? Km[ym.rot - 1] : ym.halfblockPlacement === Om.e.top ? cm : Ym : nm
+        oR: ED,
+        model: aD,
+        blockModel: mD,
+        meta: uD
+      } = cD.m[DD];
+      return void 0 !== ED ? ED : "CentreCross" === aD ? vD : null !== mD && void 0 !== mD && mD.startsWith("torch") ? uD.halfblockPlacement === kD.d.side ? ID[uD.rot - 1] : uD.halfblockPlacement === kD.d.top ? sD : nD : TD
     }
   },
-  65775: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => Ym,
-      f: () => gm
+  66225: (DD, ED, aD) => {
+    aD.d(ED, {
+      d: () => nD,
+      f: () => vD
     });
-    var am = Qm(10442),
-      Xm = Qm(10482),
-      Om = Qm(10488);
-    const nm = Xm.n.map((mm => {
+    var cD = aD(10504),
+      mD = aD(10559),
+      kD = aD(10564);
+    const TD = mD.n.map((DD => {
       let {
-        dx: xm,
-        dz: Qm
-      } = mm;
-      return [xm, 0, Qm]
+        dx: ED,
+        dz: aD
+      } = DD;
+      return [ED, 0, aD]
     }));
 
-    function gm(mm) {
-      const xm = am.k[mm];
-      return !!xm && mm !== am.d && !xm.model && !xm.ly && !1 !== xm.solid && !xm.pE
+    function vD(DD) {
+      const ED = cD.m[DD];
+      return !!ED && DD !== cD.d && !ED.model && !ED.xy && !1 !== ED.solid && !ED.oR
     }
-    class Ym {
-      constructor(mm) {
-        this.model = mm, this.reshapeOffsets = [...nm, [0, -1, 0]]
+    class nD {
+      constructor(DD) {
+        this.model = DD, this.reshapeOffsets = [...TD, [0, -1, 0]]
       }
-      handles(mm) {
-        const xm = am.k[mm];
-        return (null === xm || void 0 === xm ? void 0 : xm.model) === this.model && void 0 !== xm.attachedTop
+      handles(DD) {
+        const ED = cD.m[DD];
+        return (null === ED || void 0 === ED ? void 0 : ED.model) === this.model && void 0 !== ED.attachedTop
       }
-      affects(mm) {
-        return this.handles(mm) || gm(mm) || (0, Om.p)(am.k[mm])
+      affects(DD) {
+        return this.handles(DD) || vD(DD) || (0, kD.o)(cD.m[DD])
       }
-      shape(mm, xm, Qm, nm, Ym) {
-        let cm = this.handles(mm(xm, Qm + 1, nm)) ? Xm.h : 0;
-        return Xm.n.forEach(((Ym, Km) => {
+      shape(DD, ED, aD, TD, nD) {
+        let sD = this.handles(DD(ED, aD + 1, TD)) ? mD.j : 0;
+        return mD.n.forEach(((nD, ID) => {
           let {
-            dx: ym,
-            dz: em
-          } = Ym;
-          const Fm = mm(xm + ym, Qm, nm + em);
-          (this.handles(Fm) || gm(Fm) || function(mm, xm) {
-            const Qm = am.k[mm];
-            return (0, Om.p)(Qm) && (0, Om.j)(Qm.meta.rot) === (0 !== Xm.n[xm].dx)
-          }(Fm, Km)) && (cm |= 1 << Km)
-        })), (0, am.l)((0, Xm.k)(am.k[Ym].meta.rootName, cm))
+            dx: uD,
+            dz: yD
+          } = nD;
+          const SD = DD(ED + uD, aD, TD + yD);
+          (this.handles(SD) || vD(SD) || function(DD, ED) {
+            const aD = cD.m[DD];
+            return (0, kD.o)(aD) && (0, kD.g)(aD.meta.rot) === (0 !== mD.n[ED].dx)
+          }(SD, ID)) && (sD |= 1 << ID)
+        })), (0, cD.q)((0, mD.m)(cD.m[nD].meta.rootName, sD))
       }
     }
   },
-  42992: (mm, xm, Qm) => {
-    function am(mm, xm) {
-      return null === mm || null === xm ? mm === xm : mm[0] === xm[0] && mm[1] === xm[1] && mm[2] === xm[2]
+  43348: (DD, ED, aD) => {
+    function cD(DD, ED) {
+      return null === DD || null === ED ? DD === ED : DD[0] === ED[0] && DD[1] === ED[1] && DD[2] === ED[2]
     }
 
-    function Xm(mm) {
-      return [mm[0] + .5, mm[1] + .5, mm[2] + .5]
+    function mD(DD) {
+      return [DD[0] + .5, DD[1] + .5, DD[2] + .5]
     }
-    Qm.d(xm, {
-      c: () => Xm,
-      e: () => am
+    aD.d(ED, {
+      c: () => mD,
+      d: () => cD
     })
   },
-  43048: (mm, xm, Qm) => {
-    function am(mm) {
-      return mm.includes("Leaf Bed")
+  43416: (DD, ED, aD) => {
+    function cD(DD) {
+      return DD.includes("Leaf Bed")
     }
 
-    function Xm(mm) {
-      return / Bed(?: Head)?(?:\||$)/.test(mm) && !am(mm)
+    function mD(DD) {
+      return / Bed(?: Head)?(?:\||$)/.test(DD) && !cD(DD)
     }
 
-    function Om(mm) {
-      return mm.includes(" Strongbed")
+    function kD(DD) {
+      return DD.includes(" Strongbed")
     }
 
-    function nm(mm) {
-      return am(mm) || Xm(mm) || Om(mm)
+    function TD(DD) {
+      return cD(DD) || mD(DD) || kD(DD)
     }
-    Qm.d(xm, {
-      d: () => nm,
-      f: () => am,
-      j: () => Om,
-      k: () => Xm
+    aD.d(ED, {
+      c: () => TD,
+      g: () => cD,
+      k: () => kD,
+      o: () => mD
     })
   },
-  43046: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => gm
+  43408: (DD, ED, aD) => {
+    aD.d(ED, {
+      d: () => vD
     });
-    var am = Qm(43048),
-      Xm = Qm(10442);
-    let Om = null;
+    var cD = aD(43416),
+      mD = aD(10504);
+    let kD = null;
 
-    function nm() {
-      if (null !== Om) return Om;
-      const mm = [],
-        xm = [],
-        Qm = [],
-        nm = [];
-      for (const Om of Object.keys(Xm.m))(0, am.f)(Om) ? mm.push(Om) : (0, am.k)(Om) && xm.push(Om), (0, am.j)(Om) && Qm.push(Om), (Om.includes(" Bed Head") || Om.includes(" Strongbed Head")) && nm.push(Om);
-      return Om = {
-        leafBeds: mm,
-        woolBeds: xm,
-        strongBeds: Qm,
-        beds: [...mm, ...xm, ...Qm],
-        bedHeads: nm
-      }, Om
+    function TD() {
+      if (null !== kD) return kD;
+      const DD = [],
+        ED = [],
+        aD = [],
+        TD = [];
+      for (const kD of Object.keys(mD.r))(0, cD.g)(kD) ? DD.push(kD) : (0, cD.o)(kD) && ED.push(kD), (0, cD.k)(kD) && aD.push(kD), (kD.includes(" Bed Head") || kD.includes(" Strongbed Head")) && TD.push(kD);
+      return kD = {
+        leafBeds: DD,
+        woolBeds: ED,
+        strongBeds: aD,
+        beds: [...DD, ...ED, ...aD],
+        bedHeads: TD
+      }, kD
     }
-    const gm = {
+    const vD = {
       get leafBeds() {
-        return nm().leafBeds
+        return TD().leafBeds
       },
       get woolBeds() {
-        return nm().woolBeds
+        return TD().woolBeds
       },
       get strongBeds() {
-        return nm().strongBeds
+        return TD().strongBeds
       },
       get beds() {
-        return nm().beds
+        return TD().beds
       },
       get bedHeads() {
-        return nm().bedHeads
+        return TD().bedHeads
       },
       blockRemoveActionRoots: ["Chest", "Loot Chest", "Iron Chest", "Mailbox", "Bookshelf", "Empty Bookshelf"]
     }
   },
-  65755: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => Fm,
-      c: () => ym,
-      g: () => em,
-      h: () => bm,
-      k: () => Dm,
-      o: () => Vm,
-      q: () => um,
-      s: () => Pm,
-      u: () => Km,
-      v: () => tm,
-      y: () => Jm
+  66204: (DD, ED, aD) => {
+    aD.d(ED, {
+      C: () => WD,
+      e: () => SD,
+      h: () => uD,
+      k: () => yD,
+      n: () => CD,
+      q: () => jD,
+      r: () => FD,
+      s: () => VD,
+      t: () => eD,
+      u: () => ID,
+      y: () => bD
     });
-    var am = Qm(10442),
-      Xm = Qm(10542),
-      Om = Qm(10546),
-      nm = Qm(10555);
-    let gm;
+    var cD = aD(10504),
+      mD = aD(10608),
+      kD = aD(10610),
+      TD = aD(10612);
+    let vD;
 
-    function Ym(mm, xm, Qm) {
-      return 64 * (mm - 1 + Number(mm === Om.n && void 0 !== Qm && (0, Om._)(xm, Qm))) + xm
+    function nD(DD, ED, aD) {
+      return 64 * (DD - 1 + Number(DD === kD.o && void 0 !== aD && (0, kD.Z)(ED, aD))) + ED
     }
 
-    function cm() {
-      if (gm) return gm;
-      let mm = 0;
-      for (const Xm of Object.keys(am.k)) mm = Math.max(mm, am.k[Xm].id);
-      const xm = {
-          rootOf: new Uint16Array(mm + 1),
-          maskOf: new Int8Array(mm + 1).fill(-1),
+    function sD() {
+      if (vD) return vD;
+      let DD = 0;
+      for (const mD of Object.keys(cD.m)) DD = Math.max(DD, cD.m[mD].id);
+      const ED = {
+          rootOf: new Uint16Array(DD + 1),
+          maskOf: new Int8Array(DD + 1).fill(-1),
           variants: new Map,
-          joinableOf: new Uint8Array(mm + 1),
-          fixedOf: new Uint8Array(mm + 1),
-          paneAxisOf: new Uint8Array(mm + 1),
-          paneRootOf: new Uint16Array(mm + 1),
-          paneArmsOf: new Uint8Array(mm + 1),
-          paneSheetOf: new Uint8Array(mm + 1),
+          joinableOf: new Uint8Array(DD + 1),
+          fixedOf: new Uint8Array(DD + 1),
+          paneAxisOf: new Uint8Array(DD + 1),
+          paneRootOf: new Uint16Array(DD + 1),
+          paneArmsOf: new Uint8Array(DD + 1),
+          paneSheetOf: new Uint8Array(DD + 1),
           paneVariants: new Map,
-          lookOf: new Uint16Array(mm + 1)
+          lookOf: new Uint16Array(DD + 1)
         },
-        Qm = (mm, Qm, Xm, nm, gm, cm, Km) => {
-          const ym = (0, am.l)(gm);
-          xm.paneAxisOf[ym] = Xm, xm.paneRootOf[ym] = mm, Xm === Om.n && (xm.paneArmsOf[ym] = nm & Om.b), xm.paneSheetOf[ym] = null !== Km && void 0 !== Km ? Km : 0, xm.lookOf[ym] = Qm, cm && (xm.rootOf[ym] = mm, xm.maskOf[ym] = nm, xm.joinableOf[ym] = Xm === Om.n ? 0 : (0, Om.N)(Xm));
-          let em = xm.paneVariants.get(mm);
-          em || (em = [], xm.paneVariants.set(mm, em)), em[Ym(Xm, nm, Km)] = ym
+        aD = (DD, aD, mD, TD, vD, sD, ID) => {
+          const uD = (0, cD.q)(vD);
+          ED.paneAxisOf[uD] = mD, ED.paneRootOf[uD] = DD, mD === kD.o && (ED.paneArmsOf[uD] = TD & kD.d), ED.paneSheetOf[uD] = null !== ID && void 0 !== ID ? ID : 0, ED.lookOf[uD] = aD, sD && (ED.rootOf[uD] = DD, ED.maskOf[uD] = TD, ED.joinableOf[uD] = mD === kD.o ? 0 : (0, kD.L)(mD));
+          let yD = ED.paneVariants.get(DD);
+          yD || (yD = [], ED.paneVariants.set(DD, yD)), yD[nD(mD, TD, ID)] = uD
         },
-        cm = (mm, xm, am, Xm, nm) => {
-          const gm = (0, Om.Q)(am);
-          for (const Ym of (0, Om.$)(am) ? [gm, (0, Om.hb)(gm)] : [(0, Om.L)(am)]) Qm(mm, xm, Om.n, am, (0, Om.Y)(Xm, Om.n, am, Ym), nm, Ym)
+        sD = (DD, ED, cD, mD, TD) => {
+          const vD = (0, kD.O)(cD);
+          for (const nD of (0, kD.ab)(cD) ? [vD, (0, kD.fb)(vD)] : [(0, kD.J)(cD)]) aD(DD, ED, kD.o, cD, (0, kD.V)(mD, kD.o, cD, nD), TD, nD)
         };
-      for (const nm of Object.keys(am.k)) {
-        const mm = am.k[nm];
-        if (Number.isNaN(Number(nm)) && "" === mm.meta.metaStr)
-          if ((0, Xm.s)(nm, am.k)) {
-            const gm = [];
-            for (let Qm = 0; Qm <= Xm.b; Qm++) {
-              const Om = (0, am.l)((0, Xm.o)(nm, Qm));
-              gm.push(Om), xm.rootOf[Om] = mm.id, xm.maskOf[Om] = Qm, xm.joinableOf[Om] = Xm.b, Om !== mm.id && 0 !== Qm && (xm.lookOf[Om] = mm.id)
+      for (const TD of Object.keys(cD.m)) {
+        const DD = cD.m[TD];
+        if (Number.isNaN(Number(TD)) && "" === DD.meta.metaStr)
+          if ((0, mD.q)(TD, cD.m)) {
+            const vD = [];
+            for (let aD = 0; aD <= mD.b; aD++) {
+              const kD = (0, cD.q)((0, mD.o)(TD, aD));
+              vD.push(kD), ED.rootOf[kD] = DD.id, ED.maskOf[kD] = aD, ED.joinableOf[kD] = mD.b, kD !== DD.id && 0 !== aD && (ED.lookOf[kD] = DD.id)
             }
-            xm.variants.set(mm.id, gm);
-            const Ym = (0, am.l)((0, Om.U)(nm), !0);
-            if (null !== Ym) {
-              for (const xm of [Om.i, Om.f])
-                for (const am of (0, Om.T)(xm)) Qm(Ym, mm.id, xm, am, (0, Om.Y)((0, Om.U)(nm), xm, am), !0, xm);
-              for (const xm of Om.l)
-                for (const Qm of Om.r) cm(Ym, mm.id, xm | Qm, (0, Om.U)(nm), !0)
+            ED.variants.set(DD.id, vD);
+            const nD = (0, cD.q)((0, kD.S)(TD), !0);
+            if (null !== nD) {
+              for (const ED of [kD.g, kD.e])
+                for (const cD of (0, kD.Q)(ED)) aD(nD, DD.id, ED, cD, (0, kD.V)((0, kD.S)(TD), ED, cD), !0, ED);
+              for (const ED of kD.k)
+                for (const aD of kD.u) sD(nD, DD.id, ED | aD, (0, kD.S)(TD), !0)
             }
-          } else if ((0, Om.bb)(nm)) {
-          const xm = (0, Om.U)(nm),
-            Xm = (0, am.l)(xm, !0);
-          if (null !== Xm) {
-            for (const am of [Om.i, Om.f]) Qm(Xm, mm.id, am, 0, (0, Om.kb)(xm, am), !1, am);
-            for (const Qm of Om.l) cm(Xm, mm.id, Qm, xm, !1)
+          } else if ((0, kD.bb)(TD)) {
+          const ED = (0, kD.S)(TD),
+            mD = (0, cD.q)(ED, !0);
+          if (null !== mD) {
+            for (const cD of [kD.g, kD.e]) aD(mD, DD.id, cD, 0, (0, kD.hb)(ED, cD), !1, cD);
+            for (const aD of kD.k) sD(mD, DD.id, aD, ED, !1)
           }
         }
       }
-      for (const Om of Object.keys(am.k)) {
-        var Km;
-        const mm = am.k[Om];
-        if (!Number.isNaN(Number(Om)) || !0 !== mm.connectedTexture || !((0, nm.o)(Om) in am.k)) continue;
-        const Qm = (0, nm.m)(null !== (Km = mm.texturePerSide) && void 0 !== Km ? Km : []),
-          gm = [];
-        for (let Ym = 0; Ym < 16; Ym++) {
-          const cm = (0, nm.n)(Qm, Ym),
-            Km = (0, am.l)((0, nm.p)(Om, cm, Qm));
-          gm[cm] = Km, xm.rootOf[Km] = mm.id, xm.maskOf[Km] = cm, xm.joinableOf[Km] = Xm.b & ~Qm, xm.fixedOf[Km] = Qm
+      for (const kD of Object.keys(cD.m)) {
+        var ID;
+        const DD = cD.m[kD];
+        if (!Number.isNaN(Number(kD)) || !0 !== DD.connectedTexture || !((0, TD.t)(kD) in cD.m)) continue;
+        const aD = (0, TD.o)(null !== (ID = DD.texturePerSide) && void 0 !== ID ? ID : []),
+          vD = [];
+        for (let nD = 0; nD < 16; nD++) {
+          const sD = (0, TD.s)(aD, nD),
+            ID = (0, cD.q)((0, TD.u)(kD, sD, aD));
+          vD[sD] = ID, ED.rootOf[ID] = DD.id, ED.maskOf[ID] = sD, ED.joinableOf[ID] = mD.b & ~aD, ED.fixedOf[ID] = aD
         }
-        xm.variants.set(mm.id, gm)
+        ED.variants.set(DD.id, vD)
       }
-      return gm = xm, xm
+      return vD = ED, ED
     }
 
-    function Km(mm) {
-      return cm().rootOf[mm] || void 0
+    function ID(DD) {
+      return sD().rootOf[DD] || void 0
     }
 
-    function ym(mm) {
-      var xm;
-      return null !== (xm = cm().maskOf[mm]) && void 0 !== xm ? xm : -1
+    function uD(DD) {
+      var ED;
+      return null !== (ED = sD().maskOf[DD]) && void 0 !== ED ? ED : -1
     }
 
-    function em(mm) {
-      var xm;
-      return null !== (xm = cm().joinableOf[mm]) && void 0 !== xm ? xm : 0
+    function yD(DD) {
+      var ED;
+      return null !== (ED = sD().joinableOf[DD]) && void 0 !== ED ? ED : 0
     }
 
-    function Fm(mm) {
-      var xm;
-      return null !== (xm = cm().fixedOf[mm]) && void 0 !== xm ? xm : 0
+    function SD(DD) {
+      var ED;
+      return null !== (ED = sD().fixedOf[DD]) && void 0 !== ED ? ED : 0
     }
 
-    function bm(mm) {
-      var xm;
-      return null !== (xm = cm().paneAxisOf[mm]) && void 0 !== xm ? xm : 0
+    function CD(DD) {
+      var ED;
+      return null !== (ED = sD().paneAxisOf[DD]) && void 0 !== ED ? ED : 0
     }
 
-    function Vm(mm) {
-      return cm().paneRootOf[mm] || void 0
+    function FD(DD) {
+      return sD().paneRootOf[DD] || void 0
     }
 
-    function Dm(mm) {
-      var xm;
-      return null !== (xm = cm().paneArmsOf[mm]) && void 0 !== xm ? xm : 0
+    function jD(DD) {
+      var ED;
+      return null !== (ED = sD().paneArmsOf[DD]) && void 0 !== ED ? ED : 0
     }
 
-    function um(mm) {
-      return cm().paneSheetOf[mm] || void 0
+    function VD(DD) {
+      return sD().paneSheetOf[DD] || void 0
     }
 
-    function Pm(mm, xm, Qm, am) {
-      var Xm;
-      if (xm === Om.n && (0, Om.$)(Qm) && void 0 === am) throw new Error(`The L of ${mm} with joins ${Qm} needs its sheet`);
-      const nm = 0 === (Qm & ~(xm === Om.n ? 63 : (0, Om.N)(xm))) ? null === (Xm = cm().paneVariants.get(mm)) || void 0 === Xm ? void 0 : Xm[Ym(xm, Qm, am)] : void 0;
-      if (void 0 === nm) throw new Error(`No glass pane variant of ${mm} across ${xm} with joins ${Qm}`);
-      return nm
+    function eD(DD, ED, aD, cD) {
+      var mD;
+      if (ED === kD.o && (0, kD.ab)(aD) && void 0 === cD) throw new Error(`The L of ${DD} with joins ${aD} needs its sheet`);
+      const TD = 0 === (aD & ~(ED === kD.o ? 63 : (0, kD.L)(ED))) ? null === (mD = sD().paneVariants.get(DD)) || void 0 === mD ? void 0 : mD[nD(ED, aD, cD)] : void 0;
+      if (void 0 === TD) throw new Error(`No glass pane variant of ${DD} across ${ED} with joins ${aD}`);
+      return TD
     }
 
-    function tm(mm, xm) {
-      const Qm = Km(mm),
-        am = bm(mm);
-      if (void 0 === Qm) throw new Error(`${mm} is no connected glass`);
-      return 0 === am ? function(mm, xm) {
-        var Qm;
-        const am = null === (Qm = cm().variants.get(mm)) || void 0 === Qm ? void 0 : Qm[xm];
-        if (void 0 === am) throw new Error(`No connected glass variant of ${mm} with joins ${xm}`);
-        return am
-      }(Qm, xm) : Pm(Qm, am, xm, um(mm))
+    function bD(DD, ED) {
+      const aD = ID(DD),
+        cD = CD(DD);
+      if (void 0 === aD) throw new Error(`${DD} is no connected glass`);
+      return 0 === cD ? function(DD, ED) {
+        var aD;
+        const cD = null === (aD = sD().variants.get(DD)) || void 0 === aD ? void 0 : aD[ED];
+        if (void 0 === cD) throw new Error(`No connected glass variant of ${DD} with joins ${ED}`);
+        return cD
+      }(aD, ED) : eD(aD, cD, ED, VD(DD))
     }
 
-    function Jm(mm, xm) {
-      const Qm = Km(mm),
-        am = bm(mm);
-      return void 0 !== Qm && am !== Om.n && Km(xm) === Qm && bm(xm) === am
+    function WD(DD, ED) {
+      const aD = ID(DD),
+        cD = CD(DD);
+      return void 0 !== aD && cD !== kD.o && ID(ED) === aD && CD(ED) === cD
     }
   },
-  66269: mm => {
-    mm.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYUlEQVR4nGNgIBP8R8NYwX+GDVNRMQOm4v8MC9qxYwZUxf//b+T4//8A+///51khGMTeyIGp8Nz0gv8MDoFgGsbeUB2BXeHESHcUjFNhR4Dj/zp3OzAGsbEphHgIOyYNAACzzGY5JF2GbAAAAABJRU5ErkJggg=="
+  66695: DD => {
+    DD.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAoAAAAKCAYAAACNMs+9AAAACXBIWXMAAAPoAAAD6AG1e1JrAAAAYUlEQVR4nGNgIBP8R8NYwX+GDVNRMQOm4v8MC9qxYwZUxf//b+T4//8A+///51khGMTeyIGp8Nz0gv8MDoFgGsbeUB2BXeHESHcUjFNhR4Dj/zp3OzAGsbEphHgIOyYNAACzzGY5JF2GbAAAAABJRU5ErkJggg=="
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

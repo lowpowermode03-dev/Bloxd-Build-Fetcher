@@ -1,559 +1,559 @@
 export const id = 272;
 export const ids = [272];
 export const modules = {
-  42701: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => dm
+  43059: (DD, ED, aD) => {
+    aD.d(ED, {
+      d: () => KD
     });
-    var am = Qm(54),
-      Xm = Qm(1349),
-      Om = Qm.n(Xm),
-      nm = Qm(3944),
-      gm = Qm(23),
-      Ym = Qm(3284),
-      cm = Qm(3364),
-      Km = Qm(2759),
-      ym = Qm(16),
-      em = Qm(2653),
-      Fm = Qm(42703),
-      bm = Qm(3400),
-      Vm = Qm(3947),
-      Dm = Qm(3836),
-      um = Qm(3782),
-      Pm = Qm(3780),
-      tm = Qm(3858),
-      Jm = Qm(42708),
-      Am = Qm(3256),
-      Zm = Qm(2762),
-      km = Qm(42728);
-    const om = 15e3,
-      Sm = 6e4;
-    Qm(42732);
-    var Tm = Qm(1375);
+    var cD = aD(70),
+      mD = aD(1399),
+      kD = aD.n(mD),
+      TD = aD(3972),
+      vD = aD(28),
+      nD = aD(3320),
+      sD = aD(3386),
+      ID = aD(2816),
+      uD = aD(25),
+      yD = aD(2729),
+      SD = aD(43068),
+      CD = aD(3407),
+      FD = aD(3979),
+      jD = aD(3861),
+      VD = aD(3794),
+      eD = aD(3788),
+      bD = aD(3882),
+      WD = aD(43073),
+      wD = aD(3295),
+      MD = aD(2820),
+      AD = aD(43089);
+    const PD = 15e3,
+      ND = 6e4;
+    aD(43092);
+    var GD = aD(1435);
 
-    function rm(mm) {
-      for (let Qm = mm.length - 1; Qm >= 0; Qm--) {
-        const am = "string" === typeof(xm = mm[Qm]) ? xm : "str" in xm && "string" === typeof xm.str ? xm.str : "";
-        if ("" !== am.trim()) return am
+    function tD(DD) {
+      for (let aD = DD.length - 1; aD >= 0; aD--) {
+        const cD = "string" === typeof(ED = DD[aD]) ? ED : "str" in ED && "string" === typeof ED.str ? ED.str : "";
+        if ("" !== cD.trim()) return cD
       }
-      var xm;
+      var ED;
       return ""
     }
 
-    function dm(mm) {
+    function KD(DD) {
       let {
-        messages: xm,
-        reportedPlayers: Qm,
-        linesLimited: Xm = !1
-      } = mm;
-      const Om = function(mm, xm) {
-        const [Qm, Xm] = (0, am.useState)(null), [Om, nm] = (0, am.useState)(0);
-        (0, am.useEffect)((() => {
-          if (xm) return (0, km.m)((() => {
-            Xm(performance.now())
+        messages: ED,
+        reportedPlayers: aD,
+        linesLimited: mD = !1
+      } = DD;
+      const kD = function(DD, ED) {
+        const [aD, mD] = (0, cD.useState)(null), [kD, TD] = (0, cD.useState)(0);
+        (0, cD.useEffect)((() => {
+          if (ED) return (0, AD.k)((() => {
+            mD(performance.now())
           }))
-        }), [xm]);
-        const gm = performance.now(),
-          Ym = null !== Qm && gm - Qm < Sm,
-          cm = Math.min(Ym ? 6 : 3, mm.length);
-        let Km = 0;
-        for (; Km < cm && gm - mm[Km].receivedAt < om;) Km++;
-        const ym = Km > 0 ? mm[Km - 1].receivedAt + om : 1 / 0,
-          em = Math.min(ym, Ym ? Qm + Sm : 1 / 0);
-        return (0, am.useEffect)((() => {
-          if (!xm || em === 1 / 0) return;
-          const mm = setTimeout((() => {
-            nm((mm => mm + 1))
-          }), Math.max(0, Math.ceil(em - performance.now())));
+        }), [ED]);
+        const vD = performance.now(),
+          nD = null !== aD && vD - aD < ND,
+          sD = Math.min(nD ? 6 : 3, DD.length);
+        let ID = 0;
+        for (; ID < sD && vD - DD[ID].receivedAt < PD;) ID++;
+        const uD = ID > 0 ? DD[ID - 1].receivedAt + PD : 1 / 0,
+          yD = Math.min(uD, nD ? aD + ND : 1 / 0);
+        return (0, cD.useEffect)((() => {
+          if (!ED || yD === 1 / 0) return;
+          const DD = setTimeout((() => {
+            TD((DD => DD + 1))
+          }), Math.max(0, Math.ceil(yD - performance.now())));
           return () => {
-            clearTimeout(mm)
+            clearTimeout(DD)
           }
-        }), [xm, em, Om]), xm ? Km : void 0
-      }(xm, Xm);
-      return (0, Tm.jsx)(Tm.Fragment, {
-        children: xm.map(((mm, xm) => (0, Tm.jsx)(sm, {
-          message: mm,
-          reportedPlayers: Qm,
-          hidden: void 0 !== Om && xm >= Om
-        }, mm.clientChatMsgId)))
+        }), [ED, yD, kD]), ED ? ID : void 0
+      }(ED, mD);
+      return (0, GD.jsx)(GD.Fragment, {
+        children: ED.map(((DD, ED) => (0, GD.jsx)(HD, {
+          message: DD,
+          reportedPlayers: aD,
+          hidden: void 0 !== kD && ED >= kD
+        }, DD.clientChatMsgId)))
       })
     }
-    const sm = (0, am.memo)((function(mm) {
-      var xm;
+    const HD = (0, cD.memo)((function(DD) {
+      var ED;
       let {
-        message: Qm,
-        reportedPlayers: Xm,
-        hidden: km
-      } = mm;
-      const om = (0, am.useRef)(null),
-        [Sm] = (0, am.useState)(Am.p),
-        dm = (0, am.useRef)(!1);
-      dm.current ||= km;
+        message: aD,
+        reportedPlayers: mD,
+        hidden: AD
+      } = DD;
+      const PD = (0, cD.useRef)(null),
+        [ND] = (0, cD.useState)(wD.n),
+        KD = (0, cD.useRef)(!1);
+      KD.current ||= AD;
       const {
-        author: sm
-      } = Qm, Gm = null === sm || void 0 === sm ? void 0 : sm.id, fm = null !== (xm = null === sm || void 0 === sm ? void 0 : sm.name) && void 0 !== xm ? xm : void 0, hm = (0, Km.e)(fm), Um = null !== sm && void 0 !== sm && sm.profileEffect ? bm.c[sm.profileEffect] : void 0, Nm = null !== sm && !sm.local, {
-        worldCodeLineId: wm
-      } = Qm, Im = (0, Zm.h)("hiddenPlayerNames", (mm => (0, Vm.l)(Nm, fm, mm))), Em = null === Qm.serverChatMsgId || null === sm ? null : {
-        text: rm(Qm.content),
-        hiddenFromReplay: Qm.hiddenFromReplay,
-        serverChatMsgId: Qm.serverChatMsgId,
-        authorId: sm.id
-      }, Bm = (0, cm.h)(Nm && null !== fm && void 0 !== fm ? fm : null), pm = (0, Pm.j)(om);
-      (0, am.useEffect)((() => () => {
-        Pm.c.closeIfOwner(om)
+        author: HD
+      } = aD, QD = null === HD || void 0 === HD ? void 0 : HD.id, rD = null !== (ED = null === HD || void 0 === HD ? void 0 : HD.name) && void 0 !== ED ? ED : void 0, qD = (0, ID.e)(rD), BD = null !== HD && void 0 !== HD && HD.profileEffect ? CD.h[HD.profileEffect] : void 0, JD = null !== HD && !HD.local, {
+        worldCodeLineId: RD
+      } = aD, XD = (0, MD.h)("hiddenPlayerNames", (DD => (0, FD.j)(JD, rD, DD))), oD = null === aD.serverChatMsgId || null === HD ? null : {
+        text: tD(aD.content),
+        hiddenFromReplay: aD.hiddenFromReplay,
+        serverChatMsgId: aD.serverChatMsgId,
+        authorId: HD.id
+      }, LD = (0, sD.h)(JD && null !== rD && void 0 !== rD ? rD : null), xD = (0, eD.j)(PD);
+      (0, cD.useEffect)((() => () => {
+        eD.b.closeIfOwner(PD)
       }), []);
-      const lm = null !== sm && null !== wm,
-        Mm = [];
-      Nm && null !== Em && !Xm.includes(Gm) && Mm.push({
+      const iD = null !== HD && null !== RD,
+        zD = [];
+      JD && null !== oD && !mD.includes(QD) && zD.push({
         icon: "flag",
-        text: lm ? "general:reportPlayer" : "general:report",
+        text: iD ? "general:reportPlayer" : "general:report",
         onClick: () => {
-          gm.k.LK("OpenReportMenu", {
-            playerEId: Gm,
-            playerName: fm,
-            DK: Em,
-            serverChatMsgId: Em.serverChatMsgId
+          vD.l.Ou("OpenReportMenu", {
+            playerEId: QD,
+            playerName: rD,
+            eu: oD,
+            serverChatMsgId: oD.serverChatMsgId
           })
         }
-      }), null !== wm && Mm.push({
+      }), null !== RD && zD.push({
         icon: "flag",
-        text: lm ? "general:reportGameMessage" : "general:report",
+        text: iD ? "general:reportGameMessage" : "general:report",
         onClick: () => {
-          gm.k.LK("OpenReportMenu", {
+          vD.l.Ou("OpenReportMenu", {
             playerEId: null,
             playerName: void 0,
-            DK: {
-              text: (0, nm.d)(Qm.content),
-              hiddenFromReplay: Qm.hiddenFromReplay
+            eu: {
+              text: (0, TD.e)(aD.content),
+              hiddenFromReplay: aD.hiddenFromReplay
             },
-            serverChatMsgId: wm
+            serverChatMsgId: RD
           })
         }
       });
-      const im = Nm && void 0 !== fm ? (0, tm.e)(Bm, fm, Em) : [];
-      return (0, Tm.jsxs)("div", {
-        ref: om,
-        className: Om()("MessageWrapper", {
-          ChatMsgSelectWrapper: Gm,
-          Still: Sm || dm.current,
-          HiddenLine: km
+      const fD = JD && void 0 !== rD ? (0, bD.d)(LD, rD, oD) : [];
+      return (0, GD.jsxs)("div", {
+        ref: PD,
+        className: kD()("MessageWrapper", {
+          ChatMsgSelectWrapper: QD,
+          Still: ND || KD.current,
+          HiddenLine: AD
         }),
-        "data-replay-hidden": Qm.hiddenFromReplay ? "" : void 0,
-        onContextMenu: Im ? mm => {
-          (0, Dm.d)(om, mm, {
-            ...(0, Vm.i)(Gm, fm),
+        "data-replay-hidden": aD.hiddenFromReplay ? "" : void 0,
+        onContextMenu: XD ? DD => {
+          (0, jD.c)(PD, DD, {
+            ...(0, FD.h)(QD, rD),
             showLocation: !1,
             status: null,
-            extraActions: Mm,
-            moderationActions: (0, Jm.e)(fm),
+            extraActions: zD,
+            moderationActions: (0, WD.e)(rD),
             friendRequestSource: "chat"
-          }, ym.e.get("isTouchScreen"))
+          }, uD.d.get("isTouchScreen"))
         } : void 0,
-        onPointerDown: Im ? mm => {
-          (0, um.d)(mm, (() => (0, Vm.i)(Gm, fm).playerSocialPreview))
+        onPointerDown: XD ? DD => {
+          (0, VD.c)(DD, (() => (0, FD.h)(QD, rD).playerSocialPreview))
         } : void 0,
-        children: [Um && (0, Tm.jsx)(Um, {
+        children: [BD && (0, GD.jsx)(BD, {
           className: "ChatMessageBackground",
           simple: !0,
           row: !0
-        }), (Nm || null !== wm) && !pm && (0, Tm.jsx)(Fm.b, {
+        }), (JD || null !== RD) && !xD && (0, GD.jsx)(SD.e, {
           className: "ChatFloatingActions",
-          triggerElementRef: om,
-          options: [...Mm.map((mm => {
+          triggerElementRef: PD,
+          options: [...zD.map((DD => {
             let {
-              icon: xm,
-              text: Qm,
-              onClick: am
-            } = mm;
+              icon: ED,
+              text: aD,
+              onClick: cD
+            } = DD;
             return {
-              icon: xm,
-              text: Qm,
-              onPointerDown: am
+              icon: ED,
+              text: aD,
+              onPointerDown: cD
             }
-          })), ...im, {
+          })), ...fD, {
             icon: "user-plus",
             text: "socialBar:sendFriendRequest",
-            onPointerDown: mm => {
-              (0, Ym.i)(fm, "chat")
+            onPointerDown: DD => {
+              (0, nD.h)(rD, "chat")
             },
             analyticsClick: {
               id: "social.add_friend",
               value: "chat"
             },
-            show: Im && "blocked" !== Bm
+            show: XD && "blocked" !== LD
           }]
-        }), (0, Tm.jsx)(em.b, {
-          text: Qm.content,
-          friendBadgeFor: hm ? fm : void 0
-        }, Qm.clientChatMsgId)]
-      }, Qm.clientChatMsgId)
+        }), (0, GD.jsx)(yD.c, {
+          text: aD.content,
+          friendBadgeFor: qD ? rD : void 0
+        }, aD.clientChatMsgId)]
+      }, aD.clientChatMsgId)
     }))
   },
-  42896: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      CodeEditor: () => gX
+  43242: (DD, ED, aD) => {
+    aD.r(ED), aD.d(ED, {
+      CodeEditor: () => Tm
     });
-    var am = Qm(54),
-      Xm = Qm(5129),
-      Om = Qm(23),
-      nm = Qm(1920),
-      gm = Qm(2695),
-      Ym = Qm(42900),
-      cm = Qm(42925),
-      Km = Qm(2762),
-      ym = Qm(4226),
-      em = Qm(1397),
-      Fm = Qm(1523),
-      bm = Qm(7663),
-      Vm = Qm(5067),
-      Dm = Qm(1934),
-      um = Qm(89),
-      Pm = Qm(2662),
-      tm = Qm(1949),
-      Jm = Qm(1349),
-      Am = Qm.n(Jm),
-      Zm = Qm(1469),
-      km = Qm(715),
-      om = Qm(729),
-      Sm = Qm(5061),
-      Tm = Qm(42942),
-      rm = Qm(127),
-      dm = Qm(42073),
-      sm = Qm(135),
-      Gm = Qm(1835),
-      fm = Qm(1807),
-      hm = Qm(1805),
-      Um = Qm(3758),
-      Nm = Qm(1375);
+    var cD = aD(70),
+      mD = aD(5024),
+      kD = aD(28),
+      TD = aD(2e3),
+      vD = aD(2772),
+      nD = aD(43250),
+      sD = aD(43269),
+      ID = aD(2820),
+      uD = aD(4202),
+      yD = aD(1456),
+      SD = aD(1583),
+      CD = aD(7696),
+      FD = aD(4967),
+      jD = aD(2012),
+      VD = aD(104),
+      eD = aD(2740),
+      bD = aD(2025),
+      WD = aD(1399),
+      wD = aD.n(WD),
+      MD = aD(1522),
+      AD = aD(715),
+      PD = aD(727),
+      ND = aD(4958),
+      GD = aD(43290),
+      tD = aD(144),
+      KD = aD(42448),
+      HD = aD(148),
+      QD = aD(1911),
+      rD = aD(1877),
+      qD = aD(1870),
+      BD = aD(3769),
+      JD = aD(1435);
 
-    function wm(mm) {
+    function RD(DD) {
       let {
-        peers: xm
-      } = mm;
-      const [Qm, Xm] = (0, am.useState)(null), Om = (0, Km.k)("players"), nm = (0, am.useRef)(xm);
-      xm.length > 0 && (nm.current = xm);
-      const gm = nm.current;
-      return 0 === gm.length ? null : (0, Nm.jsx)("div", {
+        peers: ED
+      } = DD;
+      const [aD, mD] = (0, cD.useState)(null), kD = (0, ID.j)("players"), TD = (0, cD.useRef)(ED);
+      ED.length > 0 && (TD.current = ED);
+      const vD = TD.current;
+      return 0 === vD.length ? null : (0, JD.jsx)("div", {
         className: "CodeEditorPresence",
-        children: gm.map((mm => {
-          var xm, am;
-          const nm = null !== (xm = null === (am = Om.byId[mm.playerId]) || void 0 === am ? void 0 : am.cosmetics) && void 0 !== xm ? xm : {};
-          return (0, Nm.jsxs)("div", {
-            className: Am()("PresenceIcon", {
-              Viewer: !mm.isEditor
+        children: vD.map((DD => {
+          var ED, cD;
+          const TD = null !== (ED = null === (cD = kD.byId[DD.playerId]) || void 0 === cD ? void 0 : cD.cosmetics) && void 0 !== ED ? ED : {};
+          return (0, JD.jsxs)("div", {
+            className: wD()("PresenceIcon", {
+              Viewer: !DD.isEditor
             }),
             style: {
-              backgroundColor: mm.colour
+              backgroundColor: DD.colour
             },
             onMouseEnter: () => {
-              Xm(mm.playerId)
+              mD(DD.playerId)
             },
             onMouseLeave: () => {
-              Xm(null)
+              mD(null)
             },
-            children: [(0, Nm.jsx)(Um.d, {
-              cosmetics: nm
-            }), Qm === mm.playerId && (0, Nm.jsx)("div", {
+            children: [(0, JD.jsx)(BD.e, {
+              cosmetics: TD
+            }), aD === DD.playerId && (0, JD.jsx)("div", {
               className: "PresenceTooltip",
               style: {
-                backgroundColor: mm.colour
+                backgroundColor: DD.colour
               },
-              children: mm.playerName
+              children: DD.playerName
             })]
-          }, mm.playerId)
+          }, DD.playerId)
         }))
       })
     }
-    var Im = Qm(1108),
-      Em = Qm(42927),
-      Bm = Qm(42703),
-      pm = Qm(42948);
+    var XD = aD(1135),
+      oD = aD(43275),
+      LD = aD(43068),
+      xD = aD(43299);
 
-    function lm(mm) {
-      const xm = mm.split("/"),
-        Qm = [];
-      for (let am = 1; am < xm.length; am++) Qm.push(xm.slice(0, am).join("/"));
-      return Qm
+    function iD(DD) {
+      const ED = DD.split("/"),
+        aD = [];
+      for (let cD = 1; cD < ED.length; cD++) aD.push(ED.slice(0, cD).join("/"));
+      return aD
     }
 
-    function Mm(mm) {
-      return mm.slice(mm.lastIndexOf("/") + 1)
+    function zD(DD) {
+      return DD.slice(DD.lastIndexOf("/") + 1)
     }
-    var im = Qm(42933);
-    const Wm = (0, am.memo)((function(mm) {
-      var xm;
+    var fD = aD(43284);
+    const lD = (0, cD.memo)((function(DD) {
+      var ED;
       let {
-        files: Qm,
-        activePath: Xm,
-        canEdit: Om,
-        directoryLinked: nm,
-        pluginNames: gm,
-        activePluginName: Ym,
-        activePluginFile: cm,
-        onSelect: Km,
-        onSelectPlugin: ym,
-        onCreate: em,
-        onRename: Fm,
-        onRenameFolder: bm,
-        onDelete: Vm,
-        onToggleDirectorySync: um,
-        schematics: Pm,
-        onManageSchematic: tm
-      } = mm;
+        files: aD,
+        activePath: mD,
+        canEdit: kD,
+        directoryLinked: TD,
+        pluginNames: vD,
+        activePluginName: nD,
+        activePluginFile: sD,
+        onSelect: ID,
+        onSelectPlugin: uD,
+        onCreate: yD,
+        onRename: SD,
+        onRenameFolder: CD,
+        onDelete: FD,
+        onToggleDirectorySync: VD,
+        schematics: eD,
+        onManageSchematic: bD
+      } = DD;
       const {
-        t: Jm
-      } = (0, Zm.A)(), Am = null !== (xm = (0, Tm.d)(Qm)) && void 0 !== xm ? xm : om.e, km = Object.keys(Qm), [rm, sm] = (0, am.useState)((() => new Set)), fm = function(mm, xm, Qm) {
-        const am = {
+        t: WD
+      } = (0, MD.H)(), wD = null !== (ED = (0, GD.c)(aD)) && void 0 !== ED ? ED : PD.g, AD = Object.keys(aD), [tD, HD] = (0, cD.useState)((() => new Set)), rD = function(DD, ED, aD) {
+        const cD = {
           folders: new Map,
           files: []
         };
-        for (const nm of mm) {
-          if (nm === xm) continue;
-          let mm = am;
-          for (const xm of lm(nm)) {
-            let Qm = mm.folders.get(xm);
-            Qm || (Qm = {
+        for (const TD of DD) {
+          if (TD === ED) continue;
+          let DD = cD;
+          for (const ED of iD(TD)) {
+            let aD = DD.folders.get(ED);
+            aD || (aD = {
               folders: new Map,
               files: []
-            }, mm.folders.set(xm, Qm)), mm = Qm
+            }, DD.folders.set(ED, aD)), DD = aD
           }
-          mm.files.push(nm)
+          DD.files.push(TD)
         }
-        const Xm = [];
-        mm.includes(xm) && Xm.push({
+        const mD = [];
+        DD.includes(ED) && mD.push({
           kind: "file",
-          path: xm,
-          name: Mm(xm),
+          path: ED,
+          name: zD(ED),
           depth: 0
         });
-        const Om = (mm, xm) => {
-          const am = [...mm.folders.entries()].sort(((mm, xm) => {
-            let [Qm] = mm, [am] = xm;
-            return Qm.localeCompare(am)
+        const kD = (DD, ED) => {
+          const cD = [...DD.folders.entries()].sort(((DD, ED) => {
+            let [aD] = DD, [cD] = ED;
+            return aD.localeCompare(cD)
           }));
-          for (const [nm, gm] of am) {
-            const mm = Qm.has(nm);
-            Xm.push({
+          for (const [TD, vD] of cD) {
+            const DD = aD.has(TD);
+            mD.push({
               kind: "folder",
-              path: nm,
-              name: Mm(nm),
-              depth: xm,
-              collapsed: mm
-            }), mm || Om(gm, xm + 1)
+              path: TD,
+              name: zD(TD),
+              depth: ED,
+              collapsed: DD
+            }), DD || kD(vD, ED + 1)
           }
-          mm.files.sort(((mm, xm) => mm.localeCompare(xm)));
-          for (const Qm of mm.files) Xm.push({
+          DD.files.sort(((DD, ED) => DD.localeCompare(ED)));
+          for (const aD of DD.files) mD.push({
             kind: "file",
-            path: Qm,
-            name: Mm(Qm),
-            depth: xm
+            path: aD,
+            name: zD(aD),
+            depth: ED
           })
         };
-        return Om(am, 0), Xm
-      }(km, Am, rm);
-      (0, am.useEffect)((() => {
-        sm((mm => {
-          const xm = new Set(mm);
-          let Qm = !1;
-          for (const am of lm(Xm)) Qm = xm.delete(am) || Qm;
-          return Qm ? xm : mm
+        return kD(cD, 0), mD
+      }(AD, wD, tD);
+      (0, cD.useEffect)((() => {
+        HD((DD => {
+          const ED = new Set(DD);
+          let aD = !1;
+          for (const cD of iD(mD)) aD = ED.delete(cD) || aD;
+          return aD ? ED : DD
         }))
-      }), [Xm]);
-      const Um = km.length >= dm.H,
-        wm = (mm, xm) => {
-          if (mm.length > Sm.y) return `Path must be at most ${Sm.y} characters`;
-          if (!(0, Sm.u)(mm)) return "Use a relative .js, .ts, or .d.ts path, e.g. lib/util.js";
-          if ("index.d.ts" === mm) return "index.d.ts cannot be the world-code entry";
-          const am = !!xm && (0, Tm.h)(xm, mm);
-          if (xm && (0, Tm.l)(xm) && !am) return `Cannot rename ${xm} (only swapping ${om.e} and ${om.g} is allowed)`;
-          if (mm in Qm) return "A file with that path already exists";
-          if ((0, Tm.l)(mm) && !am) {
-            if ((mm === om.e ? om.g : om.e) in Qm) return `World code cannot have both ${om.e} and ${om.g}`
+      }), [mD]);
+      const BD = AD.length >= KD.I,
+        RD = (DD, ED) => {
+          if (DD.length > ND.t) return `Path must be at most ${ND.t} characters`;
+          if (!(0, ND.q)(DD)) return "Use a relative .js, .ts, or .d.ts path, e.g. lib/util.js";
+          if ("index.d.ts" === DD) return "index.d.ts cannot be the world-code entry";
+          const cD = !!ED && (0, GD.d)(ED, DD);
+          if (ED && (0, GD.g)(ED) && !cD) return `Cannot rename ${ED} (only swapping ${PD.g} and ${PD.j} is allowed)`;
+          if (DD in aD) return "A file with that path already exists";
+          if ((0, GD.g)(DD) && !cD) {
+            if ((DD === PD.g ? PD.j : PD.g) in aD) return `World code cannot have both ${PD.g} and ${PD.j}`
           }
           return null
         },
-        Im = mm => {
-          hm.NotificationProvider.showInputPopup({
+        XD = DD => {
+          qD.NotificationProvider.showInputPopup({
             title: "codeEditor:newFile",
             subtitle: "codeEditor:newFilePathHint",
             placeholderText: "lib/util.js",
-            initialValue: void 0 === mm ? void 0 : `${mm}/`,
+            initialValue: void 0 === DD ? void 0 : `${DD}/`,
             submitText: "general:create",
             secondaryButtonText: "general:cancel",
-            middleScreenPopupContainerClassName: `FileTreePathPopup ${im.b}`,
-            validate: mm => wm(mm)
-          }).getResult().then((mm => {
-            "notificationTornDown" !== mm && null !== mm && "submit" === mm.type && em(mm.value)
+            middleScreenPopupContainerClassName: `FileTreePathPopup ${fD.e}`,
+            validate: DD => RD(DD)
+          }).getResult().then((DD => {
+            "notificationTornDown" !== DD && null !== DD && "submit" === DD.type && yD(DD.value)
           }))
         },
-        Bm = mm => {
-          hm.NotificationProvider.showInputPopup({
+        LD = DD => {
+          qD.NotificationProvider.showInputPopup({
             title: "codeEditor:renameFile",
             subtitle: "codeEditor:newFilePathHint",
-            initialValue: mm,
+            initialValue: DD,
             submitText: "codeEditor:rename",
             secondaryButtonText: "general:cancel",
-            middleScreenPopupContainerClassName: `FileTreePathPopup ${im.b}`,
-            validate: xm => xm === mm ? "That is already the file's path" : wm(xm, mm)
-          }).getResult().then((xm => {
-            "notificationTornDown" !== xm && null !== xm && "submit" === xm.type && Fm(mm, xm.value)
+            middleScreenPopupContainerClassName: `FileTreePathPopup ${fD.e}`,
+            validate: ED => ED === DD ? "That is already the file's path" : RD(ED, DD)
+          }).getResult().then((ED => {
+            "notificationTornDown" !== ED && null !== ED && "submit" === ED.type && SD(DD, ED.value)
           }))
         },
-        Wm = mm => {
-          const xm = mm => mm.replace(/\/+$/, "");
-          hm.NotificationProvider.showInputPopup({
+        lD = DD => {
+          const ED = DD => DD.replace(/\/+$/, "");
+          qD.NotificationProvider.showInputPopup({
             title: "codeEditor:renameFolder",
             subtitle: "codeEditor:renameFolderHint",
-            initialValue: mm,
+            initialValue: DD,
             submitText: "codeEditor:rename",
             secondaryButtonText: "general:cancel",
-            middleScreenPopupContainerClassName: `FileTreePathPopup ${im.b}`,
-            validate: Qm => {
-              const am = xm(Qm);
-              if (am === mm) return "That is already the folder's path";
-              for (const [xm, Xm] of(0, Tm.p)(km, mm, am)) {
-                const mm = wm(Xm, xm);
-                if (null !== mm) return mm
+            middleScreenPopupContainerClassName: `FileTreePathPopup ${fD.e}`,
+            validate: aD => {
+              const cD = ED(aD);
+              if (cD === DD) return "That is already the folder's path";
+              for (const [ED, mD] of(0, GD.l)(AD, DD, cD)) {
+                const DD = RD(mD, ED);
+                if (null !== DD) return DD
               }
               return null
             }
-          }).getResult().then((Qm => {
-            "notificationTornDown" !== Qm && null !== Qm && "submit" === Qm.type && bm(mm, xm(Qm.value))
+          }).getResult().then((aD => {
+            "notificationTornDown" !== aD && null !== aD && "submit" === aD.type && CD(DD, ED(aD.value))
           }))
         },
-        jm = mm => {
-          hm.NotificationProvider.showPromptPopup({
+        hD = DD => {
+          qD.NotificationProvider.showPromptPopup({
             title: "codeEditor:deleteFile",
             subtitle: "codeEditor:deleteFileConfirm",
             textOpts: {
               subtitle: {
-                path: mm
+                path: DD
               }
             },
             confirmText: "general:delete",
             tone: "destructive",
             cancelText: "general:cancel",
-            middleScreenPopupContainerClassName: im.b
-          }).getResult().then((xm => {
-            !0 === xm && Vm(mm)
+            middleScreenPopupContainerClassName: fD.e
+          }).getResult().then((ED => {
+            !0 === ED && FD(DD)
           }))
         };
-      return (0, Nm.jsxs)("div", {
+      return (0, JD.jsxs)("div", {
         className: "CodeEditorFileTree",
-        children: [(0, Nm.jsxs)("div", {
+        children: [(0, JD.jsxs)("div", {
           className: "FileTreeHeader",
-          children: [(0, Nm.jsx)("span", {
+          children: [(0, JD.jsx)("span", {
             children: "Files"
-          }), Om && !Um && (0, Nm.jsx)(Dm.t, {
+          }), kD && !BD && (0, JD.jsx)(jD.s, {
             className: "FileTreeHeaderButton",
             onClick: () => {
-              Im()
+              XD()
             },
-            children: (0, Nm.jsx)(Gm.d, {
+            children: (0, JD.jsx)(QD.e, {
               name: "plus"
             })
           })]
-        }), (0, Nm.jsxs)("div", {
+        }), (0, JD.jsxs)("div", {
           className: "FileTreeList",
-          children: [fm.map((mm => {
-            const xm = mm.path;
-            if ("folder" === mm.kind) return (0, Nm.jsx)(zm, {
-              path: xm,
-              name: mm.name,
-              depth: mm.depth,
-              collapsed: mm.collapsed,
+          children: [rD.map((DD => {
+            const ED = DD.path;
+            if ("folder" === DD.kind) return (0, JD.jsx)(UD, {
+              path: ED,
+              name: DD.name,
+              depth: DD.depth,
+              collapsed: DD.collapsed,
               onToggle: () => {
-                var mm;
-                mm = xm, sm((xm => {
-                  const Qm = new Set(xm);
-                  return Qm.delete(mm) || Qm.add(mm), Qm
+                var DD;
+                DD = ED, HD((ED => {
+                  const aD = new Set(ED);
+                  return aD.delete(DD) || aD.add(DD), aD
                 }))
               },
-              canCreate: Om && !Um,
-              canRename: Om,
-              onCreate: Im,
-              onRename: Wm
-            }, `folder:${xm}`);
-            const am = (0, Tm.l)(xm),
-              nm = om.e in Qm && om.g in Qm,
-              gm = !am || nm,
-              cm = null === Ym && xm === Xm;
-            return (0, Nm.jsx)(Cm, {
-              path: xm,
-              label: mm.name,
-              depth: mm.depth,
-              isActive: cm,
-              canRename: Om,
-              onSelect: Km,
-              onRename: Bm,
-              onDelete: jm,
-              canDelete: gm && Om
-            }, xm)
-          })), (0, Nm.jsxs)("div", {
+              canCreate: kD && !BD,
+              canRename: kD,
+              onCreate: XD,
+              onRename: lD
+            }, `folder:${ED}`);
+            const cD = (0, GD.g)(ED),
+              TD = PD.g in aD && PD.j in aD,
+              vD = !cD || TD,
+              sD = null === nD && ED === mD;
+            return (0, JD.jsx)(gD, {
+              path: ED,
+              label: DD.name,
+              depth: DD.depth,
+              isActive: sD,
+              canRename: kD,
+              onSelect: ID,
+              onRename: LD,
+              onDelete: hD,
+              canDelete: vD && kD
+            }, ED)
+          })), (0, JD.jsxs)("div", {
             className: "FileTreeHeader Secondary",
-            children: [(0, Nm.jsxs)("span", {
-              children: ["Schematics (", Object.keys(Pm).length, "/", pm.i, ")"]
-            }), Om && (0, Nm.jsx)(Dm.t, {
+            children: [(0, JD.jsxs)("span", {
+              children: ["Schematics (", Object.keys(eD).length, "/", xD.e, ")"]
+            }), kD && (0, JD.jsx)(jD.s, {
               className: "FileTreeHeaderButton",
-              disabled: Object.keys(Pm).length >= pm.i,
+              disabled: Object.keys(eD).length >= xD.e,
               onClick: () => {
-                tm("")
+                bD("")
               },
-              children: (0, Nm.jsx)(Gm.d, {
+              children: (0, JD.jsx)(QD.e, {
                 name: "plus"
               })
             })]
-          }), Object.keys(Pm).sort().map((mm => (0, Nm.jsx)(Cm, {
-            path: mm,
+          }), Object.keys(eD).sort().map((DD => (0, JD.jsx)(gD, {
+            path: DD,
             isActive: !1,
             canRename: !1,
             canDelete: !1,
-            onSelect: tm
-          }, mm))), gm.length > 0 && (0, Nm.jsxs)(Nm.Fragment, {
-            children: [(0, Nm.jsx)("div", {
+            onSelect: bD
+          }, DD))), vD.length > 0 && (0, JD.jsxs)(JD.Fragment, {
+            children: [(0, JD.jsx)("div", {
               className: "FileTreeHeader Secondary",
-              children: (0, Nm.jsx)("span", {
+              children: (0, JD.jsx)("span", {
                 children: "Plugins"
               })
-            }), gm.map((mm => {
-              var xm;
-              const Qm = Em.e[mm],
-                am = Object.keys(null !== (xm = null === Qm || void 0 === Qm ? void 0 : Qm.files) && void 0 !== xm ? xm : {
+            }), vD.map((DD => {
+              var ED;
+              const aD = oD.e[DD],
+                cD = Object.keys(null !== (ED = null === aD || void 0 === aD ? void 0 : aD.files) && void 0 !== ED ? ED : {
                   "index.ts": ""
-                }).sort(((mm, xm) => "index.ts" === mm ? -1 : "index.ts" === xm ? 1 : mm.localeCompare(xm)));
-              return (0, Nm.jsxs)("div", {
-                children: [(0, Nm.jsx)("div", {
+                }).sort(((DD, ED) => "index.ts" === DD ? -1 : "index.ts" === ED ? 1 : DD.localeCompare(ED)));
+              return (0, JD.jsxs)("div", {
+                children: [(0, JD.jsx)("div", {
                   className: "FileTreePluginName",
-                  children: (0, Tm.u)(mm)
-                }), am.map((xm => (0, Nm.jsx)(Cm, {
-                  path: xm,
+                  children: (0, GD.x)(DD)
+                }), cD.map((ED => (0, JD.jsx)(gD, {
+                  path: ED,
                   nested: !0,
-                  isActive: Ym === mm && cm === xm,
+                  isActive: nD === DD && sD === ED,
                   canRename: !1,
                   onSelect: () => {
-                    ym(mm, xm)
+                    uD(DD, ED)
                   },
                   canDelete: !1
-                }, xm)))]
-              }, mm)
+                }, ED)))]
+              }, DD)
             }))]
           })]
-        }), (0, Nm.jsx)("div", {
+        }), (0, JD.jsx)("div", {
           className: "FileTreeFooter",
-          children: (0, Nm.jsx)(Dm.f, {
+          children: (0, JD.jsx)(jD.h, {
             className: "FileTreeFooterButton",
-            onClick: um,
-            children: Jm(nm ? "codeEditor:directorySyncUnlink" : "codeEditor:directorySyncLink")
+            onClick: VD,
+            children: WD(TD ? "codeEditor:directorySyncUnlink" : "codeEditor:directorySyncLink")
           })
         })]
       })
     }));
 
-    function jm(mm) {
-      return mm > 0 ? {
+    function hD(DD) {
+      return DD > 0 ? {
         className: "Indented",
         style: {
-          "--tree-depth": mm
+          "--tree-depth": DD
         }
       } : {
         className: void 0,
@@ -561,283 +561,283 @@ export const modules = {
       }
     }
 
-    function qm(mm) {
+    function YD(DD) {
       let {
-        depth: xm
-      } = mm;
-      return (0, Nm.jsx)(Nm.Fragment, {
+        depth: ED
+      } = DD;
+      return (0, JD.jsx)(JD.Fragment, {
         children: Array.from({
-          length: xm
-        }, ((mm, xm) => (0, Nm.jsx)("span", {
+          length: ED
+        }, ((DD, ED) => (0, JD.jsx)("span", {
           className: "FileTreeIndentGuide",
           style: {
-            "--guide-level": xm
+            "--guide-level": ED
           }
-        }, xm)))
+        }, ED)))
       })
     }
 
-    function zm(mm) {
+    function UD(DD) {
       let {
-        path: xm,
-        name: Qm,
-        depth: am,
-        collapsed: Xm,
-        onToggle: Om,
-        canCreate: nm,
-        canRename: gm,
-        onCreate: Ym,
-        onRename: cm
-      } = mm;
-      const Km = [];
-      nm && Km.push({
+        path: ED,
+        name: aD,
+        depth: cD,
+        collapsed: mD,
+        onToggle: kD,
+        canCreate: TD,
+        canRename: vD,
+        onCreate: nD,
+        onRename: sD
+      } = DD;
+      const ID = [];
+      TD && ID.push({
         icon: "plus",
         text: "codeEditor:newFile",
         onPointerDown: () => {
-          Ym(xm)
+          nD(ED)
         }
-      }), gm && Km.push({
+      }), vD && ID.push({
         icon: "pen",
         text: "codeEditor:renameFolder",
         onPointerDown: () => {
-          cm(xm)
+          sD(ED)
         }
       });
-      const ym = jm(am);
-      return (0, Nm.jsxs)("div", {
-        className: Am()("FileTreeItem FileTreeFolder", ym.className),
-        style: ym.style,
-        children: [(0, Nm.jsx)(qm, {
-          depth: am
-        }), (0, Nm.jsxs)("button", {
+      const uD = hD(cD);
+      return (0, JD.jsxs)("div", {
+        className: wD()("FileTreeItem FileTreeFolder", uD.className),
+        style: uD.style,
+        children: [(0, JD.jsx)(YD, {
+          depth: cD
+        }), (0, JD.jsxs)("button", {
           type: "button",
           className: "FileTreeItemName",
-          "aria-expanded": !Xm,
-          onClick: Om,
-          children: [(0, Nm.jsx)(Gm.d, {
+          "aria-expanded": !mD,
+          onClick: kD,
+          children: [(0, JD.jsx)(QD.e, {
             className: "FileTreeFolderCaret",
-            name: Xm ? "caret-right" : "caret-down"
-          }), (0, Nm.jsx)(Gm.d, {
+            name: mD ? "caret-right" : "caret-down"
+          }), (0, JD.jsx)(QD.e, {
             className: "FileTreeFolderIcon",
-            name: Xm ? "folder" : "folder-open"
-          }), Qm]
-        }), (0, Nm.jsx)(Lm, {
-          path: xm,
-          actions: Km
+            name: mD ? "folder" : "folder-open"
+          }), aD]
+        }), (0, JD.jsx)(pD, {
+          path: ED,
+          actions: ID
         })]
       })
     }
 
-    function Lm(mm) {
+    function pD(DD) {
       let {
-        path: xm,
-        actions: Qm
-      } = mm;
-      const Xm = (0, am.useRef)(null);
-      return 0 === Qm.length ? null : (0, Nm.jsxs)("div", {
-        ref: Xm,
+        path: ED,
+        actions: aD
+      } = DD;
+      const mD = (0, cD.useRef)(null);
+      return 0 === aD.length ? null : (0, JD.jsxs)("div", {
+        ref: mD,
         className: "FileTreeItemActions",
-        children: [(0, Nm.jsx)("button", {
+        children: [(0, JD.jsx)("button", {
           type: "button",
           className: "FileTreeActionMenuButton",
-          "aria-label": `Actions for ${xm}`,
-          children: (0, Nm.jsx)(Gm.d, {
+          "aria-label": `Actions for ${ED}`,
+          children: (0, JD.jsx)(QD.e, {
             name: "ellipsis"
           })
-        }), (0, Nm.jsx)(Bm.b, {
-          triggerElementRef: Xm,
-          options: Qm
+        }), (0, JD.jsx)(LD.e, {
+          triggerElementRef: mD,
+          options: aD
         })]
       })
     }
 
-    function Cm(mm) {
+    function gD(DD) {
       let {
-        path: xm,
-        label: Qm = xm,
-        depth: am = 0,
-        isActive: Xm,
-        canRename: Om,
-        onSelect: nm,
-        onRename: gm,
-        onDelete: Ym,
-        canDelete: cm,
-        nested: Km
-      } = mm;
-      const ym = [];
-      Om && gm && ym.push({
+        path: ED,
+        label: aD = ED,
+        depth: cD = 0,
+        isActive: mD,
+        canRename: kD,
+        onSelect: TD,
+        onRename: vD,
+        onDelete: nD,
+        canDelete: sD,
+        nested: ID
+      } = DD;
+      const uD = [];
+      kD && vD && uD.push({
         icon: "pen",
         text: "codeEditor:rename",
         onPointerDown: () => {
-          gm(xm)
+          vD(ED)
         }
-      }), cm && Ym && ym.push({
+      }), sD && nD && uD.push({
         icon: "xmark",
         text: "general:delete",
         onPointerDown: () => {
-          Ym(xm)
+          nD(ED)
         }
       });
-      const em = jm(am);
-      return (0, Nm.jsxs)("div", {
-        className: Am()("FileTreeItem", em.className, {
-          Active: Xm,
-          Nested: Km
+      const yD = hD(cD);
+      return (0, JD.jsxs)("div", {
+        className: wD()("FileTreeItem", yD.className, {
+          Active: mD,
+          Nested: ID
         }),
-        style: em.style,
-        children: [(0, Nm.jsx)(qm, {
-          depth: am
-        }), (0, Nm.jsx)("button", {
+        style: yD.style,
+        children: [(0, JD.jsx)(YD, {
+          depth: cD
+        }), (0, JD.jsx)("button", {
           type: "button",
           className: "FileTreeItemName",
-          title: Qm === xm ? void 0 : xm,
+          title: aD === ED ? void 0 : ED,
           onClick: () => {
-            nm(xm)
+            TD(ED)
           },
-          children: Qm
-        }), (0, Nm.jsx)(Lm, {
-          path: xm,
-          actions: ym
+          children: aD
+        }), (0, JD.jsx)(pD, {
+          path: ED,
+          actions: uD
         })]
       })
     }
-    async function Rm(mm) {
-      const xm = (0, Tm.d)(mm);
-      if (!xm || "" === mm[xm].trim()) return [];
+    async function ZD(DD) {
+      const ED = (0, GD.c)(DD);
+      if (!ED || "" === DD[ED].trim()) return [];
       const {
-        collectImportedWorldCodePluginNames: am
-      } = await Promise.all([Qm.e(369), Qm.e(370)]).then((() => Qm(55477)));
-      return (0, Em.b)(am(mm))
+        collectImportedWorldCodePluginNames: cD
+      } = await Promise.all([aD.e(369), aD.e(370)]).then((() => aD(55905)));
+      return (0, oD.c)(cD(DD))
     }
-    var Hm = Qm(42955),
-      mx = Qm(447),
-      xx = Qm(1577);
+    var OD = aD(43307),
+      dD = aD(433),
+      DE = aD(1642);
 
-    function Qx(mm, xm) {
-      const Qm = Object.keys(mm),
-        am = Object.keys(xm);
-      if (Qm.length !== am.length) return !1;
-      for (const Xm of Qm)
-        if (!(Xm in xm) || mm[Xm] !== xm[Xm]) return !1;
+    function EE(DD, ED) {
+      const aD = Object.keys(DD),
+        cD = Object.keys(ED);
+      if (aD.length !== cD.length) return !1;
+      for (const mD of aD)
+        if (!(mD in ED) || DD[mD] !== ED[mD]) return !1;
       return !0
     }
 
-    function ax(mm, xm) {
-      const Qm = [],
-        am = [],
-        Xm = [];
-      for (const Om of Object.keys(xm)) Om in mm ? mm[Om] !== xm[Om] && Xm.push(Om) : Qm.push(Om);
-      for (const Om of Object.keys(mm)) Om in xm || am.push(Om);
-      return Qm.sort(), am.sort(), Xm.sort(), {
-        creates: Qm,
-        deletes: am,
-        updates: Xm
+    function aE(DD, ED) {
+      const aD = [],
+        cD = [],
+        mD = [];
+      for (const kD of Object.keys(ED)) kD in DD ? DD[kD] !== ED[kD] && mD.push(kD) : aD.push(kD);
+      for (const kD of Object.keys(DD)) kD in ED || cD.push(kD);
+      return aD.sort(), cD.sort(), mD.sort(), {
+        creates: aD,
+        deletes: cD,
+        updates: mD
       }
     }
 
-    function Xx(mm, xm) {
-      var Qm;
-      const am = {
-          ...mm
+    function cE(DD, ED) {
+      var aD;
+      const cD = {
+          ...DD
         },
-        Xm = (0, Tm.d)(xm),
-        Om = (0, Tm.d)(am);
-      if (om.e in am && om.g in am) {
-        const mm = null !== Xm && void 0 !== Xm ? Xm : om.g,
-          Qm = mm === om.e ? om.g : om.e;
-        var nm;
-        if (!(mm in am)) am[mm] = null !== (nm = xm[mm]) && void 0 !== nm ? nm : "";
-        return delete am[Qm], am
+        mD = (0, GD.c)(ED),
+        kD = (0, GD.c)(cD);
+      if (PD.g in cD && PD.j in cD) {
+        const DD = null !== mD && void 0 !== mD ? mD : PD.j,
+          aD = DD === PD.g ? PD.j : PD.g;
+        var TD;
+        if (!(DD in cD)) cD[DD] = null !== (TD = ED[DD]) && void 0 !== TD ? TD : "";
+        return delete cD[aD], cD
       }
-      var gm;
-      return Xm && !(Xm in am) ? (Om || (am[Xm] = null !== (gm = xm[Xm]) && void 0 !== gm ? gm : ""), am) : (Om || Xm || (am[om.e] = null !== (Qm = am[om.e]) && void 0 !== Qm ? Qm : "", delete am[om.g]), am)
+      var vD;
+      return mD && !(mD in cD) ? (kD || (cD[mD] = null !== (vD = ED[mD]) && void 0 !== vD ? vD : ""), cD) : (kD || mD || (cD[PD.g] = null !== (aD = cD[PD.g]) && void 0 !== aD ? aD : "", delete cD[PD.j]), cD)
     }
 
-    function Ox(mm, xm) {
-      const Qm = (0, Tm.d)(xm),
-        am = om.e in xm && om.g in xm;
-      return mm.filter((mm => !(0, Tm.l)(mm) || (!!am || Qm !== mm)))
+    function mE(DD, ED) {
+      const aD = (0, GD.c)(ED),
+        cD = PD.g in ED && PD.j in ED;
+      return DD.filter((DD => !(0, GD.g)(DD) || (!!cD || aD !== DD)))
     }
-    async function nx(mm, xm, am) {
-      const Xm = mm.getLobbyFiles(),
-        Om = (0, dm.p)(am, (0, Tm.q)(Xm, xm)),
-        nm = await mm.ensureJoined(xm),
-        Ym = (0, Sm.z)(nm.docKey);
-      if (nm.doc === Om) return;
-      for (let Qm = 0; Qm < 100; Qm++) {
-        const Qm = mm.getCollabSnapshot();
-        if (Qm && (0, Sm.z)(Qm.docKey) === Ym && mm.getActivePath() === xm) {
-          if (mm.replaceActiveDoc(Ym, Om)) return;
-          await (0, mx.J)(40)
-        } else await (0, mx.J)(40)
+    async function kE(DD, ED, cD) {
+      const mD = DD.getLobbyFiles(),
+        kD = (0, KD.n)(cD, (0, GD.m)(mD, ED)),
+        TD = await DD.ensureJoined(ED),
+        nD = (0, ND.x)(TD.docKey);
+      if (TD.doc === kD) return;
+      for (let aD = 0; aD < 100; aD++) {
+        const aD = DD.getCollabSnapshot();
+        if (aD && (0, ND.x)(aD.docKey) === nD && DD.getActivePath() === ED) {
+          if (DD.replaceActiveDoc(nD, kD)) return;
+          await (0, dD.S)(40)
+        } else await (0, dD.S)(40)
       }
       const {
-        ChangeSet: cm
-      } = await Qm.e(366).then((() => Qm(55085))), Km = mm.getCollabSnapshot(), Fm = Km && (0, Sm.z)(Km.docKey) === Ym ? Km : nm;
-      await async function(mm, xm, Qm, am) {
-        const Xm = mm.of({
+        ChangeSet: sD
+      } = await aD.e(366).then((() => aD(55517))), ID = DD.getCollabSnapshot(), SD = ID && (0, ND.x)(ID.docKey) === nD ? ID : TD;
+      await async function(DD, ED, aD, cD) {
+        const mD = DD.of({
             from: 0,
-            to: Qm.length,
-            insert: am
-          }, Qm.length),
-          Om = JSON.stringify([{
-            clientID: xm.clientID,
-            changes: Xm.toJSON()
+            to: aD.length,
+            insert: cD
+          }, aD.length),
+          kD = JSON.stringify([{
+            clientID: ED.clientID,
+            changes: mD.toJSON()
           }]),
-          nm = (0, Sm.z)(xm.docKey);
-        Om.length <= Sm.i ? gm.gameBridge.send("sendCodeCollab", {
-          tn: Sm.c.Push,
-          Jn: nm,
-          Zn: xm.version,
-          Tn: Om
-        }) : await (0, em.postJsonWithMetricsCookiesAndJsonResponse)(`${xm.httpConfig.gsUrl}/code/collab-push`, ym.m["collab-push"].toBuffer({
-          gameNameWithVariation: xm.httpConfig.gameNameWithVariation,
-          lobbyName: xm.httpConfig.lobbyName,
-          docKey: nm,
-          version: xm.version,
-          updates: Om
+          TD = (0, ND.x)(ED.docKey);
+        kD.length <= ND.k ? vD.gameBridge.send("sendCodeCollab", {
+          ST: ND.e.Push,
+          CT: TD,
+          FT: ED.version,
+          eT: kD
+        }) : await (0, yD.postJsonWithMetricsCookiesAndJsonResponse)(`${ED.httpConfig.gsUrl}/code/collab-push`, uD.k["collab-push"].toBuffer({
+          gameNameWithVariation: ED.httpConfig.gameNameWithVariation,
+          lobbyName: ED.httpConfig.lobbyName,
+          docKey: TD,
+          version: ED.version,
+          updates: kD
         }), {
           retries: 0
         })
-      }(cm, Fm, Fm.doc, Om)
+      }(sD, SD, SD.doc, kD)
     }
-    class gx {
-      constructor(mm) {
-        this.handle = null, this.lastSynced = {}, this.lastLobbySeen = null, this.pendingDocText = new Map, this.flushingDocText = !1, this.recheckingDisk = !1, this.stopWatch = null, this.lobbyPollTimer = null, this.running = !1, this.applying = !1, this.reconcileSettled = !1, this.reconcileInFlight = !1, this.linked = !1, this.scaffoldedPluginNamesKey = null, this.scaffoldingLocalTypes = Promise.resolve(), this.bridge = void 0, this.bridge = mm
+    class TE {
+      constructor(DD) {
+        this.handle = null, this.lastSynced = {}, this.lastLobbySeen = null, this.pendingDocText = new Map, this.flushingDocText = !1, this.recheckingDisk = !1, this.stopWatch = null, this.lobbyPollTimer = null, this.running = !1, this.applying = !1, this.reconcileSettled = !1, this.reconcileInFlight = !1, this.linked = !1, this.scaffoldedPluginNamesKey = null, this.scaffoldingLocalTypes = Promise.resolve(), this.bridge = void 0, this.bridge = DD
       }
-      async writeLobbyFiles(mm) {
-        const xm = {
+      async writeLobbyFiles(DD) {
+        const ED = {
             ...this.bridge.getLobbyFiles()
           },
-          Qm = {
-            ...xm
+          aD = {
+            ...ED
           };
         for (const {
-            path: Om,
-            text: nm
+            path: kD,
+            text: TD
           }
-          of mm) Qm[Om] = nm;
-        if (!mm.every((mm => {
+          of DD) aD[kD] = TD;
+        if (!DD.every((DD => {
             let {
-              path: xm,
-              text: am
-            } = mm;
-            return (0, dm.p)(am, (0, Tm.q)(Qm, xm)) === am
+              path: ED,
+              text: cD
+            } = DD;
+            return (0, KD.n)(cD, (0, GD.m)(aD, ED)) === cD
           }))) return !1;
-        const am = [];
+        const cD = [];
         try {
           for (const {
-              path: xm,
-              text: Qm
+              path: ED,
+              text: aD
             }
-            of mm) am.push(xm), xm in this.bridge.getLobbyFiles() || (this.bridge.createFile(xm, {
+            of DD) cD.push(ED), ED in this.bridge.getLobbyFiles() || (this.bridge.createFile(ED, {
             focus: !1
-          }), await this.bridge.waitForLobbyPath(xm, !0)), await nx(this.bridge, xm, Qm)
-        } catch (Xm) {
-          for (const mm of am) mm in xm ? await nx(this.bridge, mm, xm[mm]).catch((xm => {
-            console.error("World Code AI: couldn't put back", mm, xm)
-          })) : this.bridge.deleteFile(mm);
-          throw Xm
+          }), await this.bridge.waitForLobbyPath(ED, !0)), await kE(this.bridge, ED, aD)
+        } catch (mD) {
+          for (const DD of cD) DD in ED ? await kE(this.bridge, DD, ED[DD]).catch((ED => {
+            console.error("World Code AI: couldn't put back", DD, ED)
+          })) : this.bridge.deleteFile(DD);
+          throw mD
         }
         return !0
       }
@@ -846,34 +846,34 @@ export const modules = {
       }
       async linkFolder() {
         if (!this.bridge.canEditCode()) return this.bridge.setMessage(this.bridge.t("codeEditor:directorySyncNeedEdit"), "warning"), !1;
-        const mm = await (0, Hm.r)(this.bridge.getStorageKey());
-        return !!mm && (this.handle = mm, this.linked = !0, this.reconcileSettled = !1, await this.scaffoldLocalTypes(mm), !0)
+        const DD = await (0, OD.x)(this.bridge.getStorageKey());
+        return !!DD && (this.handle = DD, this.linked = !0, this.reconcileSettled = !1, await this.scaffoldLocalTypes(DD), !0)
       }
       async unlinkFolder() {
-        const mm = this.bridge.getStorageKey();
-        this.pendingDocText.clear(), this.stopContinuousSync(), this.handle = null, this.linked = !1, this.reconcileSettled = !1, this.lastSynced = {}, this.lastLobbySeen = null, this.scaffoldedPluginNamesKey = null, await (0, Hm.d)(mm), this.bridge.onUnlinked()
+        const DD = this.bridge.getStorageKey();
+        this.pendingDocText.clear(), this.stopContinuousSync(), this.handle = null, this.linked = !1, this.reconcileSettled = !1, this.lastSynced = {}, this.lastLobbySeen = null, this.scaffoldedPluginNamesKey = null, await (0, OD.e)(DD), this.bridge.onUnlinked()
       }
       async tryRestoreHandle() {
-        const mm = this.bridge.getStorageKey(),
-          xm = await (0, Hm.q)(mm);
-        return !!xm && (!!await (0, Hm.i)(xm, "readwrite") && (this.handle = xm, this.linked = !0, await (0, Hm.x)(mm, xm), await this.scaffoldLocalTypes(xm), !0))
+        const DD = this.bridge.getStorageKey(),
+          ED = await (0, OD.t)(DD);
+        return !!ED && (!!await (0, OD.j)(ED, "readwrite") && (this.handle = ED, this.linked = !0, await (0, OD.F)(DD, ED), await this.scaffoldLocalTypes(ED), !0))
       }
-      scaffoldLocalTypes(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.bridge.getLobbyFiles();
+      scaffoldLocalTypes(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.bridge.getLobbyFiles();
         return this.scaffoldingLocalTypes = this.scaffoldingLocalTypes.then((async () => {
           try {
-            const am = (await Rm(xm)).map((mm => Em.e[mm])),
-              Xm = am.map((mm => {
-                var xm;
-                return `${mm.name}:${Object.keys(null!==(xm=null===mm||void 0===mm?void 0:mm.files)&&void 0!==xm?xm:{}).sort().join(",")}`
+            const cD = (await ZD(ED)).map((DD => oD.e[DD])),
+              mD = cD.map((DD => {
+                var ED;
+                return `${DD.name}:${Object.keys(null!==(ED=null===DD||void 0===DD?void 0:DD.files)&&void 0!==ED?ED:{}).sort().join(",")}`
               })).join("\0");
-            if (this.scaffoldedPluginNamesKey === Xm) return;
+            if (this.scaffoldedPluginNamesKey === mD) return;
             const {
-              ensureLocalBloxdTypes: Om
-            } = await Promise.all([Qm.e(121), Qm.e(367), Qm.e(374)]).then((() => Qm(55482)));
-            await Om(mm, am), this.scaffoldedPluginNamesKey = Xm
-          } catch (am) {
-            console.error("[WorldCodeDirectorySync] Failed to scaffold local @bloxd types", am)
+              ensureLocalBloxdTypes: kD
+            } = await Promise.all([aD.e(121), aD.e(367), aD.e(374)]).then((() => aD(55909)));
+            await kD(DD, cD), this.scaffoldedPluginNamesKey = mD
+          } catch (cD) {
+            console.error("[WorldCodeDirectorySync] Failed to scaffold local @bloxd types", cD)
           }
         })), this.scaffoldingLocalTypes
       }
@@ -883,32 +883,32 @@ export const modules = {
       stopContinuousSync() {
         this.flushDocTextToDisk(), this.running = !1, this.stopWatch && (this.stopWatch(), this.stopWatch = null), this.lobbyPollTimer && (clearInterval(this.lobbyPollTimer), this.lobbyPollTimer = null)
       }
-      async onLobbyFilesChanged(mm) {
-        this.handle && await this.scaffoldLocalTypes(this.handle, mm), this.running && this.handle && !this.applying && await this.applyRemoteTreeToDisk(mm)
+      async onLobbyFilesChanged(DD) {
+        this.handle && await this.scaffoldLocalTypes(this.handle, DD), this.running && this.handle && !this.applying && await this.applyRemoteTreeToDisk(DD)
       }
-      async onDocTextChanged(mm, xm) {
+      async onDocTextChanged(DD, ED) {
         if (!this.handle) return;
-        const Qm = [this.scaffoldLocalTypes(this.handle, {
+        const aD = [this.scaffoldLocalTypes(this.handle, {
           ...this.bridge.getLobbyFiles(),
-          [mm]: xm
+          [DD]: ED
         })];
-        this.running && (this.pendingDocText.set(mm, xm), Qm.push(this.flushDocTextToDisk())), await Promise.all(Qm)
+        this.running && (this.pendingDocText.set(DD, ED), aD.push(this.flushDocTextToDisk())), await Promise.all(aD)
       }
       async flushDocTextToDisk() {
         if (this.flushingDocText || this.applying || !this.handle || 0 === this.pendingDocText.size) return;
-        const mm = this.handle;
+        const DD = this.handle;
         this.flushingDocText = !0, this.applying = !0;
         try {
           for (; this.pendingDocText.size > 0;) {
-            const xm = [...this.pendingDocText];
+            const ED = [...this.pendingDocText];
             this.pendingDocText.clear();
-            for (const [Qm, am] of xm) this.lastSynced[Qm] !== am && (await (0, Hm.G)(mm, Qm, am), this.lastSynced = {
+            for (const [aD, cD] of ED) this.lastSynced[aD] !== cD && (await (0, OD.O)(DD, aD, cD), this.lastSynced = {
               ...this.lastSynced,
-              [Qm]: am
+              [aD]: cD
             })
           }
-        } catch (xm) {
-          console.error("[WorldCodeDirectorySync] Failed to write remote doc to disk", xm), this.bridge.setMessage(this.bridge.t("codeEditor:directorySyncError"), "warning")
+        } catch (ED) {
+          console.error("[WorldCodeDirectorySync] Failed to write remote doc to disk", ED), this.bridge.setMessage(this.bridge.t("codeEditor:directorySyncError"), "warning")
         } finally {
           this.flushingDocText = !1, this.applying = !1, this.settleAfterApplying()
         }
@@ -920,9 +920,9 @@ export const modules = {
         if (this.running && this.handle && !this.applying && !this.recheckingDisk) {
           this.recheckingDisk = !0;
           try {
-            await this.onDiskFilesChanged(await (0, Hm.s)(this.handle))
-          } catch (mm) {
-            console.error("[WorldCodeDirectorySync] Failed to re-check disk after sync", mm)
+            await this.onDiskFilesChanged(await (0, OD.y)(this.handle))
+          } catch (DD) {
+            console.error("[WorldCodeDirectorySync] Failed to re-check disk after sync", DD)
           } finally {
             this.recheckingDisk = !1
           }
@@ -932,39 +932,39 @@ export const modules = {
         if (this.handle && !this.reconcileInFlight) {
           this.reconcileInFlight = !0;
           try {
-            if (!await (0, Hm.i)(this.handle, "readwrite")) return this.bridge.setMessage(this.bridge.t("codeEditor:directorySyncPermissionDenied"), "warning"), void(this.reconcileSettled = !0);
+            if (!await (0, OD.j)(this.handle, "readwrite")) return this.bridge.setMessage(this.bridge.t("codeEditor:directorySyncPermissionDenied"), "warning"), void(this.reconcileSettled = !0);
             await this.bridge.pullLobbyFiles();
-            const xm = this.bridge.getLobbyFiles(),
-              Qm = await (0, Hm.s)(this.handle);
-            for (const mm of Object.keys(xm).filter(pm.e)) {
-              if (Qm[mm] === Hm.l) return void this.bridge.setMessage(`Move ${mm} outside the linked folder before syncing its placeholder.`, "warning");
-              Qm[mm] = pm.r
+            const ED = this.bridge.getLobbyFiles(),
+              aD = await (0, OD.y)(this.handle);
+            for (const DD of Object.keys(ED).filter(xD.b)) {
+              if (aD[DD] === OD.o) return void this.bridge.setMessage(`Move ${DD} outside the linked folder before syncing its placeholder.`, "warning");
+              aD[DD] = xD.m
             }
-            if (Qx(Qm, xm)) {
-              for (const mm of Object.keys(xm).filter(pm.e)) await (0, Hm.G)(this.handle, mm, pm.r);
+            if (EE(aD, ED)) {
+              for (const DD of Object.keys(ED).filter(xD.b)) await (0, OD.O)(this.handle, DD, xD.m);
               return this.lastSynced = {
-                ...Qm
+                ...aD
               }, void this.beginWatch()
             }
-            const am = await this.promptReconcile(function(mm) {
-              return null !== (0, Tm.d)(mm)
-            }(Qm));
-            if ("unlink" === am) return void await this.unlinkFolder();
-            if ("dismissed" === am) return void(this.reconcileSettled = !0);
+            const cD = await this.promptReconcile(function(DD) {
+              return null !== (0, GD.c)(DD)
+            }(aD));
+            if ("unlink" === cD) return void await this.unlinkFolder();
+            if ("dismissed" === cD) return void(this.reconcileSettled = !0);
             this.applying = !0;
             try {
-              if ("local" === am) {
+              if ("local" === cD) {
                 if (!this.bridge.canEditCode()) return this.bridge.setMessage(this.bridge.t("codeEditor:directorySyncNeedEdit"), "warning"), void(this.reconcileSettled = !0);
-                await this.applyLocalTreeToLobby(Qm);
-                for (const mm of Object.keys(xm).filter(pm.e)) await (0, Hm.G)(this.handle, mm, pm.r);
+                await this.applyLocalTreeToLobby(aD);
+                for (const DD of Object.keys(ED).filter(xD.b)) await (0, OD.O)(this.handle, DD, xD.m);
                 this.lastSynced = {
-                  ...await (0, Hm.s)(this.handle)
+                  ...await (0, OD.y)(this.handle)
                 }
-              } else await (0, Hm.K)(this.handle, xm), this.lastSynced = {
-                ...xm
+              } else await (0, OD.P)(this.handle, ED), this.lastSynced = {
+                ...ED
               }
-            } catch (mm) {
-              return console.error("[WorldCodeDirectorySync] Reconcile failed", mm), this.bridge.setMessage(this.bridge.t("codeEditor:directorySyncError"), "warning"), void(this.reconcileSettled = !0)
+            } catch (DD) {
+              return console.error("[WorldCodeDirectorySync] Reconcile failed", DD), this.bridge.setMessage(this.bridge.t("codeEditor:directorySyncError"), "warning"), void(this.reconcileSettled = !0)
             } finally {
               this.applying = !1, this.settleAfterApplying()
             }
@@ -974,73 +974,73 @@ export const modules = {
           }
         }
       }
-      async promptReconcile(mm) {
-        return await new Promise((xm => {
-          const Qm = [{
+      async promptReconcile(DD) {
+        return await new Promise((ED => {
+          const aD = [{
               choice: "local",
-              Button: Dm.f,
+              Button: jD.h,
               labelKey: "directorySyncUseLocal",
               descriptionKey: "directorySyncUseLocalDescription"
             }, {
               choice: "live",
-              Button: Dm.f,
+              Button: jD.h,
               labelKey: "directorySyncUseLive",
               descriptionKey: "directorySyncUseLiveDescription"
             }, {
               choice: "unlink",
-              Button: Dm.f,
+              Button: jD.h,
               labelKey: "directorySyncUseUnlink",
               descriptionKey: "directorySyncUseUnlinkDescription"
             }],
-            am = (0, Nm.jsxs)("div", {
+            cD = (0, JD.jsxs)("div", {
               className: "CodeEditorDirectorySyncPrompt",
-              children: [(0, Nm.jsx)(xx.c, {
+              children: [(0, JD.jsx)(DE.e, {
                 children: this.bridge.t("codeEditor:directorySyncDifferTitle")
-              }), (0, Nm.jsx)("div", {
+              }), (0, JD.jsx)("div", {
                 className: "CodeEditorDirectorySyncPromptBody",
-                children: mm ? this.bridge.t("codeEditor:directorySyncDifferBody") : this.bridge.t("codeEditor:directorySyncLocalInvalidEntry")
-              }), (0, Nm.jsx)("div", {
+                children: DD ? this.bridge.t("codeEditor:directorySyncDifferBody") : this.bridge.t("codeEditor:directorySyncLocalInvalidEntry")
+              }), (0, JD.jsx)("div", {
                 className: "CodeEditorDirectorySyncOptions",
-                children: Qm.filter((xm => "local" !== xm.choice || mm)).map((mm => {
+                children: aD.filter((ED => "local" !== ED.choice || DD)).map((DD => {
                   let {
-                    choice: Qm,
-                    Button: am,
-                    labelKey: Om,
-                    descriptionKey: nm
-                  } = mm;
-                  return (0, Nm.jsxs)("div", {
+                    choice: aD,
+                    Button: cD,
+                    labelKey: kD,
+                    descriptionKey: TD
+                  } = DD;
+                  return (0, JD.jsxs)("div", {
                     className: "CodeEditorDirectorySyncOption",
-                    children: [(0, Nm.jsx)(am, {
+                    children: [(0, JD.jsx)(cD, {
                       className: "CodeEditorButton",
                       onClick: () => {
-                        (mm => {
-                          Xm.tearDownNotification(), xm(mm)
-                        })(Qm)
+                        (DD => {
+                          mD.tearDownNotification(), ED(DD)
+                        })(aD)
                       },
-                      children: this.bridge.t(`codeEditor:${Om}`)
-                    }), (0, Nm.jsx)("div", {
+                      children: this.bridge.t(`codeEditor:${kD}`)
+                    }), (0, JD.jsx)("div", {
                       className: "CodeEditorDirectorySyncOptionDescription",
-                      children: this.bridge.t(`codeEditor:${nm}`)
+                      children: this.bridge.t(`codeEditor:${TD}`)
                     })]
-                  }, Qm)
+                  }, aD)
                 }))
               })]
             }),
-            Xm = hm.NotificationProvider.showCustomPopup({
-              body: am,
+            mD = qD.NotificationProvider.showCustomPopup({
+              body: cD,
               disableExitButton: !0,
               disablePressBackgroundToClose: !0,
               unlockPointerKey: "worldCodeDirectorySync",
-              middleScreenPopupContainerClassName: im.b
+              middleScreenPopupContainerClassName: fD.e
             });
-          Xm.getResult().then((mm => {
-            "notificationTornDown" === mm && xm("dismissed")
+          mD.getResult().then((DD => {
+            "notificationTornDown" === DD && ED("dismissed")
           }))
         }))
       }
       beginWatch() {
-        this.handle && (this.stopContinuousSync(), this.reconcileSettled = !0, this.running = !0, this.stopWatch = (0, Hm.y)(this.handle, (mm => {
-          this.onDiskFilesChanged(mm)
+        this.handle && (this.stopContinuousSync(), this.reconcileSettled = !0, this.running = !0, this.stopWatch = (0, OD.H)(this.handle, (DD => {
+          this.onDiskFilesChanged(DD)
         })), this.lobbyPollTimer = setInterval((() => {
           this.pollRemoteLobbyFiles()
         }), 2e3))
@@ -1048,440 +1048,440 @@ export const modules = {
       async pollRemoteLobbyFiles() {
         if (this.running && !this.applying) try {
           await this.bridge.pullLobbyFiles()
-        } catch (mm) {
-          console.error("[WorldCodeDirectorySync] Lobby poll failed", mm)
+        } catch (DD) {
+          console.error("[WorldCodeDirectorySync] Lobby poll failed", DD)
         }
       }
-      async onDiskFilesChanged(mm) {
+      async onDiskFilesChanged(DD) {
         if (!this.running || !this.handle || this.applying) return;
         if (!this.bridge.canEditCode()) return;
-        const xm = this.bridge.getLobbyFiles();
-        let Qm = Xx(mm, this.lastSynced);
-        for (const Om in xm)
-          if ((0, pm.e)(Om) && Qm[Om] === Hm.l) return void this.bridge.setMessage("Move binary schematic files outside the linked folder. Add them through the Code Editor.", "warning");
-        const am = Object.keys(Qm).filter((mm => (0, pm.e)(mm) && !(mm in xm)));
-        am.length > 0 && this.bridge.setMessage("Add or rename schematics in the Code Editor. Unknown local schematic files are not uploaded.", "warning");
-        for (const Om of Object.keys(xm).filter(pm.e))(Om in Qm || am.length > 0 || !(Om in this.lastSynced)) && (Qm[Om] = pm.r);
-        if (!Qx(Qm, mm)) {
+        const ED = this.bridge.getLobbyFiles();
+        let aD = cE(DD, this.lastSynced);
+        for (const kD in ED)
+          if ((0, xD.b)(kD) && aD[kD] === OD.o) return void this.bridge.setMessage("Move binary schematic files outside the linked folder. Add them through the Code Editor.", "warning");
+        const cD = Object.keys(aD).filter((DD => (0, xD.b)(DD) && !(DD in ED)));
+        cD.length > 0 && this.bridge.setMessage("Add or rename schematics in the Code Editor. Unknown local schematic files are not uploaded.", "warning");
+        for (const kD of Object.keys(ED).filter(xD.b))(kD in aD || cD.length > 0 || !(kD in this.lastSynced)) && (aD[kD] = xD.m);
+        if (!EE(aD, DD)) {
           this.applying = !0;
           try {
-            await this.persistEntryRepair(mm, Qm), Qm = Xx(await (0, Hm.s)(this.handle), this.lastSynced)
+            await this.persistEntryRepair(DD, aD), aD = cE(await (0, OD.y)(this.handle), this.lastSynced)
           } finally {
             this.applying = !1
           }
         }
-        if (!Qx(Qm, this.lastSynced)) {
+        if (!EE(aD, this.lastSynced)) {
           this.applying = !0;
           try {
-            const mm = ax(this.lastSynced, Qm);
-            if (await this.pushDiskDeltaToLobby(Qm, xm), null !== this.lastLobbySeen)
-              for (const Qm of [...mm.creates, ...mm.updates, ...mm.deletes])(0, pm.e)(Qm) || (Qm in xm ? this.lastLobbySeen[Qm] = xm[Qm] : delete this.lastLobbySeen[Qm]);
+            const DD = aE(this.lastSynced, aD);
+            if (await this.pushDiskDeltaToLobby(aD, ED), null !== this.lastLobbySeen)
+              for (const aD of [...DD.creates, ...DD.updates, ...DD.deletes])(0, xD.b)(aD) || (aD in ED ? this.lastLobbySeen[aD] = ED[aD] : delete this.lastLobbySeen[aD]);
             this.lastSynced = {
-              ...Qm
+              ...aD
             }
-          } catch (Xm) {
-            console.error("[WorldCodeDirectorySync] Disk\u2192lobby sync failed", Xm), this.bridge.setMessage(this.bridge.t("codeEditor:directorySyncError"), "warning")
+          } catch (mD) {
+            console.error("[WorldCodeDirectorySync] Disk\u2192lobby sync failed", mD), this.bridge.setMessage(this.bridge.t("codeEditor:directorySyncError"), "warning")
           } finally {
             this.applying = !1, this.settleAfterApplying()
           }
         }
       }
-      async persistEntryRepair(mm, xm) {
+      async persistEntryRepair(DD, ED) {
         if (this.handle) {
-          for (const Qm of Object.keys(mm)) Qm in xm || await (0, Hm.u)(this.handle, Qm);
-          for (const [Qm, am] of Object.entries(xm)) mm[Qm] !== am && await (0, Hm.G)(this.handle, Qm, am)
+          for (const aD of Object.keys(DD)) aD in ED || await (0, OD.B)(this.handle, aD);
+          for (const [aD, cD] of Object.entries(ED)) DD[aD] !== cD && await (0, OD.O)(this.handle, aD, cD)
         }
       }
-      async applyRemoteTreeToDisk(mm) {
+      async applyRemoteTreeToDisk(DD) {
         if (!this.handle) return;
-        const xm = this.lastLobbySeen;
-        if (null === xm) return void(this.lastLobbySeen = {
-          ...mm
+        const ED = this.lastLobbySeen;
+        if (null === ED) return void(this.lastLobbySeen = {
+          ...DD
         });
-        const Qm = Object.keys(mm).filter((Qm => xm[Qm] !== mm[Qm])),
-          am = Object.keys(xm).filter((xm => !(xm in mm)));
-        if (0 !== Qm.length || 0 !== am.length) {
+        const aD = Object.keys(DD).filter((aD => ED[aD] !== DD[aD])),
+          cD = Object.keys(ED).filter((ED => !(ED in DD)));
+        if (0 !== aD.length || 0 !== cD.length) {
           this.applying = !0;
           try {
-            for (const xm of [...am, ...Qm]) try {
-              if (xm in mm) await (0, Hm.G)(this.handle, xm, mm[xm]), this.lastSynced = {
+            for (const ED of [...cD, ...aD]) try {
+              if (ED in DD) await (0, OD.O)(this.handle, ED, DD[ED]), this.lastSynced = {
                 ...this.lastSynced,
-                [xm]: mm[xm]
+                [ED]: DD[ED]
               }, this.lastLobbySeen = {
                 ...this.lastLobbySeen,
-                [xm]: mm[xm]
+                [ED]: DD[ED]
               };
               else {
-                await (0, Hm.u)(this.handle, xm);
-                const mm = {
+                await (0, OD.B)(this.handle, ED);
+                const DD = {
                   ...this.lastSynced
                 };
-                delete mm[xm], this.lastSynced = mm;
-                const Qm = {
+                delete DD[ED], this.lastSynced = DD;
+                const aD = {
                   ...this.lastLobbySeen
                 };
-                delete Qm[xm], this.lastLobbySeen = Qm
+                delete aD[ED], this.lastLobbySeen = aD
               }
-            } catch (Xm) {
-              console.error("[WorldCodeDirectorySync] Lobby\u2192disk sync failed", Xm), this.bridge.setMessage(this.bridge.t("codeEditor:directorySyncError"), "warning")
+            } catch (mD) {
+              console.error("[WorldCodeDirectorySync] Lobby\u2192disk sync failed", mD), this.bridge.setMessage(this.bridge.t("codeEditor:directorySyncError"), "warning")
             }
           } finally {
             this.applying = !1, this.settleAfterApplying()
           }
         }
       }
-      async renameLobbyEntryIfSwitched(mm, xm) {
-        const Qm = function(mm, xm) {
-          const Qm = (0, Tm.d)(mm),
-            am = (0, Tm.d)(xm);
-          return Qm && am && Qm !== am ? {
-            from: Qm,
-            to: am
+      async renameLobbyEntryIfSwitched(DD, ED) {
+        const aD = function(DD, ED) {
+          const aD = (0, GD.c)(DD),
+            cD = (0, GD.c)(ED);
+          return aD && cD && aD !== cD ? {
+            from: aD,
+            to: cD
           } : null
-        }(mm, xm);
-        return !!Qm && (this.bridge.renameFile(Qm.from, Qm.to), await this.bridge.waitForLobbyPath(Qm.to, !0), !0)
+        }(DD, ED);
+        return !!aD && (this.bridge.renameFile(aD.from, aD.to), await this.bridge.waitForLobbyPath(aD.to, !0), !0)
       }
-      async applyLocalTreeToLobby(mm) {
-        var xm;
-        const Qm = this.bridge.getActivePath();
-        await this.renameLobbyEntryIfSwitched(this.bridge.getLobbyFiles(), mm);
-        const am = this.bridge.getLobbyFiles(),
-          Xm = ax(am, mm),
-          Om = Ox(Xm.deletes, am);
-        for (const cm of Xm.creates)(0, pm.e)(cm) || (this.bridge.createFile(cm, {
+      async applyLocalTreeToLobby(DD) {
+        var ED;
+        const aD = this.bridge.getActivePath();
+        await this.renameLobbyEntryIfSwitched(this.bridge.getLobbyFiles(), DD);
+        const cD = this.bridge.getLobbyFiles(),
+          mD = aE(cD, DD),
+          kD = mE(mD.deletes, cD);
+        for (const sD of mD.creates)(0, xD.b)(sD) || (this.bridge.createFile(sD, {
           focus: !1
-        }), await this.bridge.waitForLobbyPath(cm, !0));
-        for (const cm of Om)(0, pm.e)(cm) || (this.bridge.deleteFile(cm), await this.bridge.waitForLobbyPath(cm, !1));
-        if (!(0, Tm.d)(this.bridge.getLobbyFiles()) && !(0, Tm.d)(mm)) {
-          if (this.bridge.createFile(om.e, {
+        }), await this.bridge.waitForLobbyPath(sD, !0));
+        for (const sD of kD)(0, xD.b)(sD) || (this.bridge.deleteFile(sD), await this.bridge.waitForLobbyPath(sD, !1));
+        if (!(0, GD.c)(this.bridge.getLobbyFiles()) && !(0, GD.c)(DD)) {
+          if (this.bridge.createFile(PD.g, {
               focus: !1
-            }), await this.bridge.waitForLobbyPath(om.e, !0), !this.handle) return;
-          await (0, Hm.G)(this.handle, om.e, ""), mm = {
-            ...mm,
-            [om.e]: ""
+            }), await this.bridge.waitForLobbyPath(PD.g, !0), !this.handle) return;
+          await (0, OD.O)(this.handle, PD.g, ""), DD = {
+            ...DD,
+            [PD.g]: ""
           }
         }
-        const nm = this.bridge.getLobbyFiles();
-        for (const cm of Object.keys(mm))(0, pm.e)(cm) || nm[cm] !== mm[cm] && await nx(this.bridge, cm, mm[cm]);
-        const gm = this.bridge.getLobbyFiles(),
-          Ym = Qm in gm ? Qm : null !== (xm = (0, Tm.d)(gm)) && void 0 !== xm ? xm : om.e;
-        await this.bridge.ensureJoined(Ym)
+        const TD = this.bridge.getLobbyFiles();
+        for (const sD of Object.keys(DD))(0, xD.b)(sD) || TD[sD] !== DD[sD] && await kE(this.bridge, sD, DD[sD]);
+        const vD = this.bridge.getLobbyFiles(),
+          nD = aD in vD ? aD : null !== (ED = (0, GD.c)(vD)) && void 0 !== ED ? ED : PD.g;
+        await this.bridge.ensureJoined(nD)
       }
-      async pushDiskDeltaToLobby(mm, xm) {
-        const Qm = this.bridge.getActivePath(),
-          am = await this.renameLobbyEntryIfSwitched(xm, mm) ? this.bridge.getLobbyFiles() : xm,
-          Xm = ax(this.lastSynced, mm),
-          Om = Ox(Xm.deletes, am).filter((mm => mm in am));
-        for (const nm of Xm.creates)(0, pm.e)(nm) || (nm in this.bridge.getLobbyFiles() || (this.bridge.createFile(nm, {
+      async pushDiskDeltaToLobby(DD, ED) {
+        const aD = this.bridge.getActivePath(),
+          cD = await this.renameLobbyEntryIfSwitched(ED, DD) ? this.bridge.getLobbyFiles() : ED,
+          mD = aE(this.lastSynced, DD),
+          kD = mE(mD.deletes, cD).filter((DD => DD in cD));
+        for (const TD of mD.creates)(0, xD.b)(TD) || (TD in this.bridge.getLobbyFiles() || (this.bridge.createFile(TD, {
           focus: !1
-        }), await this.bridge.waitForLobbyPath(nm, !0)), await nx(this.bridge, nm, mm[nm]));
-        for (const nm of Om)(0, pm.e)(nm) ? await this.bridge.deleteSchematic(nm) : (this.bridge.deleteFile(nm), await this.bridge.waitForLobbyPath(nm, !1));
-        for (const nm of Xm.updates)(0, pm.e)(nm) || await nx(this.bridge, nm, mm[nm]);
-        Qm in this.bridge.getLobbyFiles() && this.bridge.getActivePath() !== Qm && await this.bridge.ensureJoined(Qm)
+        }), await this.bridge.waitForLobbyPath(TD, !0)), await kE(this.bridge, TD, DD[TD]));
+        for (const TD of kD)(0, xD.b)(TD) ? await this.bridge.deleteSchematic(TD) : (this.bridge.deleteFile(TD), await this.bridge.waitForLobbyPath(TD, !1));
+        for (const TD of mD.updates)(0, xD.b)(TD) || await kE(this.bridge, TD, DD[TD]);
+        aD in this.bridge.getLobbyFiles() && this.bridge.getActivePath() !== aD && await this.bridge.ensureJoined(aD)
       }
     }
-    var Yx = Qm(1485);
+    var vE = aD(1530);
 
-    function vx() {
+    function nE() {
       const {
-        websocketUrl: mm,
-        gameNameWithVariation: xm,
-        lobbyName: Qm
-      } = gm.gameBridge.latest("connectedGame");
+        websocketUrl: DD,
+        gameNameWithVariation: ED,
+        lobbyName: aD
+      } = vD.gameBridge.latest("connectedGame");
       return {
-        gsUrl: Yx.clientSideServerUrls.getHttpUrlFromWebSocketUrl(mm),
-        gameNameWithVariation: xm,
-        lobbyName: Qm
+        gsUrl: vE.clientSideServerUrls.getHttpUrlFromWebSocketUrl(DD),
+        gameNameWithVariation: ED,
+        lobbyName: aD
       }
     }
-    async function cx(mm) {
+    async function sE(DD) {
       const {
-        gsUrl: xm,
-        gameNameWithVariation: Qm,
-        lobbyName: am
-      } = vx();
-      return await (0, em.postBinaryWithMetricsCookiesAndCustomResponse)(`${xm}/code/schematics`, ym.Zb.schematics.toBuffer({
-        gameNameWithVariation: Qm,
-        lobbyName: am,
-        request: JSON.stringify(mm)
+        gsUrl: ED,
+        gameNameWithVariation: aD,
+        lobbyName: cD
+      } = nE();
+      return await (0, yD.postBinaryWithMetricsCookiesAndCustomResponse)(`${ED}/code/schematics`, uD.Nb.schematics.toBuffer({
+        gameNameWithVariation: aD,
+        lobbyName: cD,
+        request: JSON.stringify(DD)
       }), {
         retries: 0
-      }, em.HttpPayloadType.json)
+      }, yD.HttpPayloadType.json)
     }
-    var Kx = Qm(433),
-      yx = Qm(2307),
-      ex = Qm(39372);
+    var IE = aD(412),
+      uE = aD(2361),
+      yE = aD(39696);
 
-    function Fx(mm) {
+    function SE(DD) {
       let {
-        path: xm,
-        revision: Qm
-      } = mm;
-      const [Xm, Om] = (0, am.useState)(""), [nm, gm] = (0, am.useState)(!1), [Ym, cm] = (0, am.useState)(0);
-      return (0, am.useEffect)((() => {
-        let mm = !1;
-        return Om(""), gm(!1), cx({
+        path: ED,
+        revision: aD
+      } = DD;
+      const [mD, kD] = (0, cD.useState)(""), [TD, vD] = (0, cD.useState)(!1), [nD, sD] = (0, cD.useState)(0);
+      return (0, cD.useEffect)((() => {
+        let DD = !1;
+        return kD(""), vD(!1), sE({
           action: "preview",
-          path: xm
-        }).then((xm => {
-          mm || Om(`data:image/webp;base64,${xm.previewBase64}`)
-        })).catch((xm => {
-          console.error("Could not load schematic preview", xm), mm || gm(!0)
+          path: ED
+        }).then((ED => {
+          DD || kD(`data:image/webp;base64,${ED.previewBase64}`)
+        })).catch((ED => {
+          console.error("Could not load schematic preview", ED), DD || vD(!0)
         })), () => {
-          mm = !0
+          DD = !0
         }
-      }), [xm, Qm, Ym]), (0, Nm.jsxs)("div", {
+      }), [ED, aD, nD]), (0, JD.jsxs)("div", {
         className: "SchematicPreview",
-        children: [Xm && (0, Nm.jsx)("img", {
-          src: Xm,
-          alt: `Preview of ${xm}`
-        }), !Xm && !nm && (0, Nm.jsx)(tm.c, {
+        children: [mD && (0, JD.jsx)("img", {
+          src: mD,
+          alt: `Preview of ${ED}`
+        }), !mD && !TD && (0, JD.jsx)(bD.c, {
           loaderType: "Secondary"
-        }), nm && (0, Nm.jsxs)(Nm.Fragment, {
-          children: [(0, Nm.jsx)("div", {
+        }), TD && (0, JD.jsxs)(JD.Fragment, {
+          children: [(0, JD.jsx)("div", {
             className: "SmallTextLight",
             role: "status",
             children: "Preview unavailable."
-          }), (0, Nm.jsx)(Dm.f, {
+          }), (0, JD.jsx)(jD.h, {
             onClick: () => {
-              cm(Ym + 1)
+              sD(nD + 1)
             },
             children: "Retry preview"
           })]
         })]
       })
     }
-    var bx = Qm(6744);
+    var CE = aD(6761);
 
-    function Vx(mm) {
-      var xm;
+    function FE(DD) {
+      var ED;
       let {
-        initialPath: Qm,
-        onChanged: Xm,
-        onClose: Om
-      } = mm;
-      const nm = "" === Qm,
-        [gm, Ym] = (0, am.useState)(null),
-        [cm, Km] = (0, am.useState)(Qm),
-        [ym, Fm] = (0, am.useState)(!1),
-        [bm, Vm] = (0, am.useState)(!1),
-        [um, Pm] = (0, am.useState)(null),
-        [tm, Jm] = (0, am.useState)(!1),
-        [Am, Zm] = (0, am.useState)(""),
-        km = (0, am.useRef)(null),
-        om = (0, am.useRef)(!1),
-        Sm = (0, am.useRef)(!0);
-      (0, am.useEffect)((() => (Sm.current = !0, cx({
+        initialPath: aD,
+        onChanged: mD,
+        onClose: kD
+      } = DD;
+      const TD = "" === aD,
+        [vD, nD] = (0, cD.useState)(null),
+        [sD, ID] = (0, cD.useState)(aD),
+        [uD, SD] = (0, cD.useState)(!1),
+        [CD, FD] = (0, cD.useState)(!1),
+        [VD, eD] = (0, cD.useState)(null),
+        [bD, WD] = (0, cD.useState)(!1),
+        [wD, MD] = (0, cD.useState)(""),
+        AD = (0, cD.useRef)(null),
+        PD = (0, cD.useRef)(!1),
+        ND = (0, cD.useRef)(!0);
+      (0, cD.useEffect)((() => (ND.current = !0, sE({
         action: "state"
-      }).then((mm => {
-        Sm.current && Ym(mm)
-      })).catch((mm => {
-        console.error("Could not load schematic assets", mm), Sm.current && Zm("Could not load schematics. Reopen this panel to retry.")
+      }).then((DD => {
+        ND.current && nD(DD)
+      })).catch((DD => {
+        console.error("Could not load schematic assets", DD), ND.current && MD("Could not load schematics. Reopen this panel to retry.")
       })), () => {
-        Sm.current = !1
+        ND.current = !1
       })), []);
-      const Tm = null === gm || void 0 === gm ? void 0 : gm.assets[Qm],
-        rm = Object.keys(null !== (xm = null === gm || void 0 === gm ? void 0 : gm.assets) && void 0 !== xm ? xm : {}).length,
-        dm = cm.trim(),
-        sm = dm ? (0, pm.e)(dm) ? null !== gm && void 0 !== gm && gm.assets[dm] && (nm || dm !== Qm) ? "A schematic already uses that path." : "" : "Use a relative path ending in .bloxdschem." : "",
-        Gm = !!dm && !sm && (nm ? rm < pm.i : dm !== Qm),
-        fm = tm || !gm;
-      async function hm(mm) {
-        if (!om.current && Sm.current) {
-          om.current = !0, Jm(!0), Zm("");
+      const GD = null === vD || void 0 === vD ? void 0 : vD.assets[aD],
+        tD = Object.keys(null !== (ED = null === vD || void 0 === vD ? void 0 : vD.assets) && void 0 !== ED ? ED : {}).length,
+        KD = sD.trim(),
+        HD = KD ? (0, xD.b)(KD) ? null !== vD && void 0 !== vD && vD.assets[KD] && (TD || KD !== aD) ? "A schematic already uses that path." : "" : "Use a relative path ending in .bloxdschem." : "",
+        QD = !!KD && !HD && (TD ? tD < xD.e : KD !== aD),
+        rD = bD || !vD;
+      async function qD(DD) {
+        if (!PD.current && ND.current) {
+          PD.current = !0, WD(!0), MD("");
           try {
-            const xm = await cx({
-              ...mm,
-              expectedRevision: gm.revision
+            const ED = await sE({
+              ...DD,
+              expectedRevision: vD.revision
             });
-            Xm(xm), Sm.current && Om()
-          } catch (Qm) {
-            var xm;
-            if (console.error("Schematic asset operation failed", Qm), Sm.current) Zm(Qm instanceof Kx.d ? null !== (xm = Qm.errorMessageForUser) && void 0 !== xm ? xm : Qm.message : String(Qm));
+            mD(ED), ND.current && kD()
+          } catch (aD) {
+            var ED;
+            if (console.error("Schematic asset operation failed", aD), ND.current) MD(aD instanceof IE.e ? null !== (ED = aD.errorMessageForUser) && void 0 !== ED ? ED : aD.message : String(aD));
             try {
-              const mm = await cx({
+              const DD = await sE({
                 action: "state"
               });
-              Xm(mm), Sm.current && Ym(mm)
-            } catch (am) {
-              console.error("Could not refresh schematic assets", am)
+              mD(DD), ND.current && nD(DD)
+            } catch (cD) {
+              console.error("Could not refresh schematic assets", cD)
             }
           } finally {
-            om.current = !1, Sm.current && Jm(!1)
+            PD.current = !1, ND.current && WD(!1)
           }
         }
       }
-      return (0, Nm.jsxs)("div", {
+      return (0, JD.jsxs)("div", {
         className: "WorldCodeSchematicPanel InputGenericPopup PromptGenericPopup FileTreePathPopup",
-        children: [(0, Nm.jsx)(xx.c, {
-          children: nm ? "New schematic" : ym ? "Rename schematic" : "Schematic"
-        }), Am && (0, Nm.jsx)("div", {
+        children: [(0, JD.jsx)(DE.e, {
+          children: TD ? "New schematic" : uD ? "Rename schematic" : "Schematic"
+        }), wD && (0, JD.jsx)("div", {
           className: "InputGenericPopupError SmallTextLight",
           role: "alert",
-          children: Am
-        }), !gm && !Am && (0, Nm.jsx)("div", {
+          children: wD
+        }), !vD && !wD && (0, JD.jsx)("div", {
           className: "SmallTextLight",
           children: "Loading schematic\u2026"
-        }), (0, Nm.jsxs)("fieldset", {
-          disabled: fm,
-          children: [nm || ym ? (0, Nm.jsxs)("label", {
+        }), (0, JD.jsxs)("fieldset", {
+          disabled: rD,
+          children: [TD || uD ? (0, JD.jsxs)("label", {
             className: "SchematicField",
-            children: [(0, Nm.jsx)("span", {
+            children: [(0, JD.jsx)("span", {
               className: "SmallTextBold",
               children: "Project path"
-            }), (0, Nm.jsx)("div", {
+            }), (0, JD.jsx)("div", {
               className: "InputGenericPopupInputRow",
-              children: (0, Nm.jsx)(yx.b, {
+              children: (0, JD.jsx)(uE.c, {
                 className: "InputGenericPopupInput",
-                defaultValue: Qm,
+                defaultValue: aD,
                 placeholderText: "maps/arena.bloxdschem",
                 maxLength: 64,
-                onValueChange: Km
-              }, ym ? "rename" : "create")
+                onValueChange: ID
+              }, uD ? "rename" : "create")
             })]
-          }) : (0, Nm.jsx)("div", {
+          }) : (0, JD.jsx)("div", {
             className: "SchematicPath SmallTextBold",
-            children: Qm
-          }), (nm || ym) && sm && (0, Nm.jsx)("div", {
+            children: aD
+          }), (TD || uD) && HD && (0, JD.jsx)("div", {
             className: "InputGenericPopupError SmallTextLight",
             role: "alert",
-            children: sm
-          }), nm ? (0, Nm.jsxs)(Nm.Fragment, {
-            children: [rm >= pm.i && (0, Nm.jsxs)("div", {
+            children: HD
+          }), TD ? (0, JD.jsxs)(JD.Fragment, {
+            children: [tD >= xD.e && (0, JD.jsxs)("div", {
               className: "SmallTextLight",
-              children: ["Delete a schematic before adding another (", pm.i, " maximum)."]
-            }), bm ? (0, Nm.jsxs)(Nm.Fragment, {
-              children: [(0, Nm.jsx)("div", {
+              children: ["Delete a schematic before adding another (", xD.e, " maximum)."]
+            }), CD ? (0, JD.jsxs)(JD.Fragment, {
+              children: [(0, JD.jsx)("div", {
                 className: "SmallTextBold",
                 children: "Choose from profile"
-              }), (0, Nm.jsx)("div", {
+              }), (0, JD.jsx)("div", {
                 className: "SchematicProfilePicker",
-                "aria-disabled": fm || !Gm,
-                children: (0, Nm.jsx)(ex.e, {
-                  loading: null === um,
-                  schematics: null !== um && void 0 !== um ? um : [],
+                "aria-disabled": rD || !QD,
+                children: (0, JD.jsx)(yE.c, {
+                  loading: null === VD,
+                  schematics: null !== VD && void 0 !== VD ? VD : [],
                   disableAutoExport: !0,
-                  onSchematicPicked: mm => {
-                    !fm && Gm && hm({
+                  onSchematicPicked: DD => {
+                    !rD && QD && qD({
                       action: "profile",
-                      path: dm,
-                      schematicId: mm.schematicId
+                      path: KD,
+                      schematicId: DD.schematicId
                     })
                   }
                 })
-              }), (0, Nm.jsx)("div", {
+              }), (0, JD.jsx)("div", {
                 className: "InputGenericPopupButtons",
-                children: (0, Nm.jsx)(Dm.f, {
+                children: (0, JD.jsx)(jD.h, {
                   className: "InputGenericPopupButton",
-                  disabled: fm,
+                  disabled: rD,
                   onClick: () => {
-                    Vm(!1)
+                    FD(!1)
                   },
                   children: "Back"
                 })
               })]
-            }) : (0, Nm.jsxs)("div", {
+            }) : (0, JD.jsxs)("div", {
               className: "InputGenericPopupButtons",
-              children: [(0, Nm.jsx)(Dm.f, {
+              children: [(0, JD.jsx)(jD.h, {
                 className: "InputGenericPopupButton",
-                disabled: fm || !Gm,
+                disabled: rD || !QD,
                 onClick: () => {
-                  (0, bx.i)(km.current)
+                  (0, CE.f)(AD.current)
                 },
                 children: "Upload Schematic"
-              }), (0, Nm.jsx)(Dm.f, {
+              }), (0, JD.jsx)(jD.h, {
                 className: "InputGenericPopupButton",
-                disabled: fm || !Gm,
+                disabled: rD || !QD,
                 onClick: () => {
                   !async function() {
-                    if (Vm(!0), Zm(""), !um) try {
-                      const mm = await (0, em.postJsonWithMetricsCookiesAndJsonResponse)(`${Yx.clientSideServerUrls.indexUrl}/index/schematic/get-owned-schematics`, {}, {
+                    if (FD(!0), MD(""), !VD) try {
+                      const DD = await (0, yD.postJsonWithMetricsCookiesAndJsonResponse)(`${vE.clientSideServerUrls.indexUrl}/index/schematic/get-owned-schematics`, {}, {
                         retries: 0,
                         minTimeout: 3e3
                       });
-                      Sm.current && Pm(mm)
-                    } catch (mm) {
-                      console.error("Could not load profile schematics", mm), Sm.current && (Vm(!1), Zm("Could not load your schematics. Try again."))
+                      ND.current && eD(DD)
+                    } catch (DD) {
+                      console.error("Could not load profile schematics", DD), ND.current && (FD(!1), MD("Could not load your schematics. Try again."))
                     }
                   }()
                 },
                 children: "Choose from profile"
               })]
-            }), (0, Nm.jsx)("input", {
-              ref: km,
+            }), (0, JD.jsx)("input", {
+              ref: AD,
               type: "file",
               accept: ".bloxdschem",
               hidden: !0,
-              onChange: mm => {
-                var xm;
-                const Qm = null === (xm = mm.target.files) || void 0 === xm ? void 0 : xm[0];
-                if (mm.target.value = "", !Qm) return;
-                if (Qm.size > pm.m) return void Zm("The schematic file is too large.");
-                const am = dm;
-                Jm(!0);
-                const Xm = new FileReader;
-                Xm.onload = () => {
-                  hm({
+              onChange: DD => {
+                var ED;
+                const aD = null === (ED = DD.target.files) || void 0 === ED ? void 0 : ED[0];
+                if (DD.target.value = "", !aD) return;
+                if (aD.size > xD.h) return void MD("The schematic file is too large.");
+                const cD = KD;
+                WD(!0);
+                const mD = new FileReader;
+                mD.onload = () => {
+                  qD({
                     action: "upload",
-                    path: am,
-                    base64: String(Xm.result).split(",")[1]
+                    path: cD,
+                    base64: String(mD.result).split(",")[1]
                   })
-                }, Xm.onerror = () => {
-                  console.error("Could not read schematic file", Xm.error), Sm.current && (Jm(!1), Zm("Could not read the selected file."))
-                }, Xm.readAsDataURL(Qm)
+                }, mD.onerror = () => {
+                  console.error("Could not read schematic file", mD.error), ND.current && (WD(!1), MD("Could not read the selected file."))
+                }, mD.readAsDataURL(aD)
               }
             })]
-          }) : Tm ? (0, Nm.jsxs)(Nm.Fragment, {
-            children: [!ym && (0, Nm.jsx)(Fx, {
-              path: Qm,
-              revision: gm.revision
-            }), !ym && (0, Nm.jsxs)("p", {
+          }) : GD ? (0, JD.jsxs)(JD.Fragment, {
+            children: [!uD && (0, JD.jsx)(SE, {
+              path: aD,
+              revision: vD.revision
+            }), !uD && (0, JD.jsxs)("p", {
               className: "SchematicDetails SmallTextLight",
-              children: [Math.ceil(Tm.byteSize / 1024), " KB \xb7 ", Tm.dimensions.join(" \xd7 "), " blocks"]
-            }), (0, Nm.jsx)("div", {
+              children: [Math.ceil(GD.byteSize / 1024), " KB \xb7 ", GD.dimensions.join(" \xd7 "), " blocks"]
+            }), (0, JD.jsx)("div", {
               className: "InputGenericPopupButtons",
-              children: ym ? (0, Nm.jsxs)(Nm.Fragment, {
-                children: [(0, Nm.jsx)(Dm.f, {
+              children: uD ? (0, JD.jsxs)(JD.Fragment, {
+                children: [(0, JD.jsx)(jD.h, {
                   className: "InputGenericPopupButton",
-                  disabled: fm || !Gm,
+                  disabled: rD || !QD,
                   onClick: () => {
-                    hm({
+                    qD({
                       action: "rename",
-                      path: Qm,
-                      newPath: dm
+                      path: aD,
+                      newPath: KD
                     })
                   },
                   children: "Rename"
-                }), (0, Nm.jsx)(Dm.f, {
+                }), (0, JD.jsx)(jD.h, {
                   className: "InputGenericPopupButton",
-                  disabled: fm,
+                  disabled: rD,
                   onClick: () => {
-                    Fm(!1), Km(Qm)
+                    SD(!1), ID(aD)
                   },
                   children: "Cancel"
                 })]
-              }) : (0, Nm.jsxs)(Nm.Fragment, {
-                children: [(0, Nm.jsx)(Dm.f, {
+              }) : (0, JD.jsxs)(JD.Fragment, {
+                children: [(0, JD.jsx)(jD.h, {
                   className: "InputGenericPopupButton",
-                  disabled: fm,
+                  disabled: rD,
                   onClick: () => {
-                    Fm(!0)
+                    SD(!0)
                   },
                   children: "Rename"
-                }), (0, Nm.jsx)(Dm.T, {
+                }), (0, JD.jsx)(jD.R, {
                   className: "InputGenericPopupButton",
-                  disabled: fm,
+                  disabled: rD,
                   onClick: () => {
-                    hm({
+                    qD({
                       action: "remove",
-                      path: Qm
+                      path: aD
                     })
                   },
                   children: "Delete"
                 })]
               })
             })]
-          }) : gm && (0, Nm.jsx)("div", {
+          }) : vD && (0, JD.jsx)("div", {
             className: "SmallTextLight",
             children: "This schematic is no longer in the project."
           })]
@@ -1489,567 +1489,567 @@ export const modules = {
       })
     }
 
-    function Dx(mm) {
-      if ("string" !== typeof mm) return null;
+    function jE(DD) {
+      if ("string" !== typeof DD) return null;
       try {
-        const xm = JSON.parse(mm);
-        return (0, Tm.m)(null === xm || void 0 === xm ? void 0 : xm.worldCodeEngine) && "boolean" === typeof xm.engineLocked && function(mm) {
-          if (null === mm) return !0;
-          const xm = null === mm || void 0 === mm ? void 0 : mm.location;
-          return "string" === typeof(null === mm || void 0 === mm ? void 0 : mm.reason) && (null === xm || "string" === typeof(null === xm || void 0 === xm ? void 0 : xm.path) && Number.isInteger(xm.line))
-        }(xm.fallback) ? xm : (console.error("[CodeCollab] Malformed engine settings", mm), null)
-      } catch (xm) {
-        return console.error("[CodeCollab] Failed to parse engine settings", xm), null
+        const ED = JSON.parse(DD);
+        return (0, GD.j)(null === ED || void 0 === ED ? void 0 : ED.worldCodeEngine) && "boolean" === typeof ED.engineLocked && function(DD) {
+          if (null === DD) return !0;
+          const ED = null === DD || void 0 === DD ? void 0 : DD.location;
+          return "string" === typeof(null === DD || void 0 === DD ? void 0 : DD.reason) && (null === ED || "string" === typeof(null === ED || void 0 === ED ? void 0 : ED.path) && Number.isInteger(ED.line))
+        }(ED.fallback) ? ED : (console.error("[CodeCollab] Malformed engine settings", DD), null)
+      } catch (ED) {
+        return console.error("[CodeCollab] Failed to parse engine settings", ED), null
       }
     }
 
-    function ux(mm) {
+    function VE(DD) {
       let {
-        length: xm,
-        worldCodeOtherFilesLength: Qm
-      } = mm;
+        length: ED,
+        worldCodeOtherFilesLength: aD
+      } = DD;
       const {
-        t: am,
-        selectedLanguage: Xm
-      } = (0, Zm.A)(), Om = void 0 !== Qm, nm = Om ? (Ym = Qm, (gm = xm) >= (0, dm.E)(Ym) ? "full" : gm + Ym >= 48e4 ? "counter" : "none") : function(mm) {
-        return mm >= dm.g ? "full" : mm >= 3e4 ? "counter" : "none"
-      }(xm);
-      var gm, Ym;
-      const cm = "full" === nm ? Om ? "codeEditor:worldCodeFull" : "codeEditor:codeBlockFull" : "codeEditor:codeBlockLength",
-        Km = (0, Zm.n)(Xm.code, cm),
-        ym = (Om ? dm.I : dm.g).toLocaleString(Km),
-        em = Om ? xm + Qm : xm;
-      return (0, Nm.jsxs)(Nm.Fragment, {
-        children: ["counter" === nm && (0, Nm.jsx)("div", {
+        t: cD,
+        selectedLanguage: mD
+      } = (0, MD.H)(), kD = void 0 !== aD, TD = kD ? (nD = aD, (vD = ED) >= (0, KD.H)(nD) ? "full" : vD + nD >= 48e4 ? "counter" : "none") : function(DD) {
+        return DD >= KD.f ? "full" : DD >= 3e4 ? "counter" : "none"
+      }(ED);
+      var vD, nD;
+      const sD = "full" === TD ? kD ? "codeEditor:worldCodeFull" : "codeEditor:codeBlockFull" : "codeEditor:codeBlockLength",
+        ID = (0, MD.p)(mD.code, sD),
+        uD = (kD ? KD.M : KD.f).toLocaleString(ID),
+        yD = kD ? ED + aD : ED;
+      return (0, JD.jsxs)(JD.Fragment, {
+        children: ["counter" === TD && (0, JD.jsx)("div", {
           className: "CodeEditorLengthNotice CodeEditorLengthCounter",
-          children: am(cm, {
-            length: em.toLocaleString(Km),
-            max: ym
+          children: cD(sD, {
+            length: yD.toLocaleString(ID),
+            max: uD
           })
-        }), (0, Nm.jsx)("div", {
-          className: "full" === nm ? "CodeEditorLengthNotice" : void 0,
+        }), (0, JD.jsx)("div", {
+          className: "full" === TD ? "CodeEditorLengthNotice" : void 0,
           role: "status",
-          children: "full" === nm && am(cm, {
-            max: ym
+          children: "full" === TD && cD(sD, {
+            max: uD
           })
         })]
       })
     }
 
-    function Px(mm) {
+    function eE(DD) {
       let {
-        fallback: xm,
-        onGoToLine: Qm
-      } = mm;
+        fallback: ED,
+        onGoToLine: aD
+      } = DD;
       const {
-        t: am
-      } = (0, Zm.A)(), {
-        location: Xm
-      } = xm;
-      return (0, Nm.jsxs)("div", {
+        t: cD
+      } = (0, MD.H)(), {
+        location: mD
+      } = ED;
+      return (0, JD.jsxs)("div", {
         className: "CodeEditorEngineNotice",
-        children: [am("codeEditorEngine:notice", {
-          reason: xm.reason
-        }), Xm && (0, Nm.jsxs)(Nm.Fragment, {
-          children: [" ", (0, Nm.jsx)("button", {
+        children: [cD("codeEditorEngine:notice", {
+          reason: ED.reason
+        }), mD && (0, JD.jsxs)(JD.Fragment, {
+          children: [" ", (0, JD.jsx)("button", {
             type: "button",
             className: "CodeEditorEngineNoticeLink",
             onClick: () => {
-              Qm(Xm.path, Xm.line)
+              aD(mD.path, mD.line)
             },
-            children: am("codeEditorEngine:goToLine", {
-              line: String(Xm.line)
+            children: cD("codeEditorEngine:goToLine", {
+              line: String(mD.line)
             })
           })]
         })]
       })
     }
-    var tx = Qm(42906),
-      Jx = Qm(8670),
-      Ax = Qm(42958),
-      Zx = Qm(7469),
-      kx = Qm(42964),
-      ox = Qm(42968),
-      Sx = Qm(42974),
-      Tx = Qm(42979),
-      rx = Qm(63),
-      dx = Qm(1136),
-      sx = Qm(42986);
-    const Gx = ["chat", "console", "worldView", "docs", "ai"],
-      fx = {
+    var bE = aD(43256),
+      WE = aD(8714),
+      wE = aD(43316),
+      ME = aD(7544),
+      AE = aD(43322),
+      PE = aD(43325),
+      NE = aD(43335),
+      GE = aD(43340),
+      tE = aD(85),
+      KE = aD(1170),
+      HE = aD(43343);
+    const QE = ["chat", "console", "worldView", "docs", "ai"],
+      rE = {
         chat: "codeEditorChat:title",
         console: "codeEditorConsole:title",
         worldView: "codeEditorWorld:title",
         docs: "general:docs",
         ai: "codeEditorWorld:aiPane"
       },
-      hx = {
+      qE = {
         chat: "comment-dots",
         console: "terminal",
         worldView: "globe",
         docs: "file-lines",
         ai: "sparkle"
       },
-      Ux = ["left", "right", "top", "bottom"];
+      BE = ["left", "right", "top", "bottom"];
 
-    function Nx(mm) {
+    function JE(DD) {
       return {
-        ids: [mm],
-        active: mm
+        ids: [DD],
+        active: DD
       }
     }
-    const wx = {
-      left: [Nx("chat")],
-      right: [Nx("worldView"), Nx("docs"), Nx("ai")],
+    const RE = {
+      left: [JE("chat")],
+      right: [JE("worldView"), JE("docs"), JE("ai")],
       top: [],
-      bottom: [Nx("console")]
+      bottom: [JE("console")]
     };
 
-    function Ix(mm) {
-      return "left" === mm || "right" === mm
+    function XE(DD) {
+      return "left" === DD || "right" === DD
     }
 
-    function Ex(mm, xm) {
-      return Ux.find((Qm => mm[Qm].some((mm => mm.ids.includes(xm)))))
+    function oE(DD, ED) {
+      return BE.find((aD => DD[aD].some((DD => DD.ids.includes(ED)))))
     }
 
-    function Bx(mm, xm) {
-      return mm[Ex(mm, xm)].find((mm => mm.ids.includes(xm)))
+    function LE(DD, ED) {
+      return DD[oE(DD, ED)].find((DD => DD.ids.includes(ED)))
     }
 
-    function px(mm, xm) {
-      return Object.fromEntries(Ux.map((Qm => [Qm, mm[Qm].map(xm).filter((mm => mm.ids.length > 0))])))
+    function xE(DD, ED) {
+      return Object.fromEntries(BE.map((aD => [aD, DD[aD].map(ED).filter((DD => DD.ids.length > 0))])))
     }
 
-    function lx(mm, xm) {
-      const Qm = mm.ids.indexOf(xm);
-      if (-1 === Qm) return mm;
-      const am = mm.ids.filter((mm => mm !== xm));
+    function iE(DD, ED) {
+      const aD = DD.ids.indexOf(ED);
+      if (-1 === aD) return DD;
+      const cD = DD.ids.filter((DD => DD !== ED));
       return {
-        ids: am,
-        active: mm.active === xm ? am[Math.min(Qm, am.length - 1)] : mm.active
+        ids: cD,
+        active: DD.active === ED ? cD[Math.min(aD, cD.length - 1)] : DD.active
       }
     }
 
-    function Mx(mm, xm, Qm) {
-      if ("join" in Qm) return Qm.join === xm ? mm : px(mm, (mm => {
-        const am = lx(mm, xm);
-        return am.ids.includes(Qm.join) ? {
-          ids: [...am.ids, xm],
-          active: xm
-        } : am
+    function zE(DD, ED, aD) {
+      if ("join" in aD) return aD.join === ED ? DD : xE(DD, (DD => {
+        const cD = iE(DD, ED);
+        return cD.ids.includes(aD.join) ? {
+          ids: [...cD.ids, ED],
+          active: ED
+        } : cD
       }));
-      const am = px(mm, (mm => lx(mm, xm)));
-      return am[Qm.dock].push(Nx(xm)), am
+      const cD = xE(DD, (DD => iE(DD, ED)));
+      return cD[aD.dock].push(JE(ED)), cD
     }
 
-    function ix(mm, xm) {
-      return Bx(mm, xm).active === xm ? mm : px(mm, (mm => mm.ids.includes(xm) ? {
-        ...mm,
-        active: xm
-      } : mm))
+    function fE(DD, ED) {
+      return LE(DD, ED).active === ED ? DD : xE(DD, (DD => DD.ids.includes(ED) ? {
+        ...DD,
+        active: ED
+      } : DD))
     }
 
-    function Wx(mm, xm) {
-      return px(mm, (mm => {
-        const Qm = mm.ids.filter((mm => xm.includes(mm)));
+    function lE(DD, ED) {
+      return xE(DD, (DD => {
+        const aD = DD.ids.filter((DD => ED.includes(DD)));
         return {
-          ids: Qm,
-          active: Qm.includes(mm.active) ? mm.active : Qm[0]
+          ids: aD,
+          active: aD.includes(DD.active) ? DD.active : aD[0]
         }
       }))
     }
 
-    function jx(mm, xm) {
-      return Ux.every((Qm => mm[Qm].length === xm[Qm].length && mm[Qm].every(((mm, am) => {
-        const Xm = xm[Qm][am];
-        return mm.active === Xm.active && mm.ids.length === Xm.ids.length && mm.ids.every(((mm, xm) => Xm.ids[xm] === mm))
+    function hE(DD, ED) {
+      return BE.every((aD => DD[aD].length === ED[aD].length && DD[aD].every(((DD, cD) => {
+        const mD = ED[aD][cD];
+        return DD.active === mD.active && DD.ids.length === mD.ids.length && DD.ids.every(((DD, ED) => mD.ids[ED] === DD))
       }))))
     }
-    const qx = new Sx.d("codeEditorPanelDocks", wx, (function(mm) {
-      if ("object" !== typeof mm || null === mm) return null;
-      const xm = new Set,
-        Qm = Object.fromEntries(Ux.map((Qm => {
-          const am = mm[Qm],
-            Xm = (Array.isArray(am) ? am : []).flatMap((mm => {
-              if ("object" !== typeof mm || null === mm) return [];
+    const YE = new NE.c("codeEditorPanelDocks", RE, (function(DD) {
+      if ("object" !== typeof DD || null === DD) return null;
+      const ED = new Set,
+        aD = Object.fromEntries(BE.map((aD => {
+          const cD = DD[aD],
+            mD = (Array.isArray(cD) ? cD : []).flatMap((DD => {
+              if ("object" !== typeof DD || null === DD) return [];
               const {
-                ids: Qm,
-                active: am
-              } = mm, Xm = (Array.isArray(Qm) ? Qm : []).filter((mm => !(!Gx.includes(mm) || xm.has(mm)) && (xm.add(mm), !0)));
-              return 0 === Xm.length ? [] : [{
-                ids: Xm,
-                active: Xm.includes(am) ? am : Xm[0]
+                ids: aD,
+                active: cD
+              } = DD, mD = (Array.isArray(aD) ? aD : []).filter((DD => !(!QE.includes(DD) || ED.has(DD)) && (ED.add(DD), !0)));
+              return 0 === mD.length ? [] : [{
+                ids: mD,
+                active: mD.includes(cD) ? cD : mD[0]
               }]
             }));
-          return [Qm, Xm]
+          return [aD, mD]
         })));
-      for (const am of Gx) xm.has(am) || Qm[Ex(wx, am)].push(Nx(am));
-      return Qm
+      for (const cD of QE) ED.has(cD) || aD[oE(RE, cD)].push(JE(cD));
+      return aD
     }));
 
-    function zx(mm) {
-      qx.set(ix(qx.get(), mm))
+    function UE(DD) {
+      YE.set(fE(YE.get(), DD))
     }
 
-    function Lx(mm) {
+    function pE(DD) {
       let {
-        ids: xm,
-        front: Qm,
-        closers: am,
-        activate: Xm,
-        onPress: Om,
-        consumeClick: nm
-      } = mm;
+        ids: ED,
+        front: aD,
+        closers: cD,
+        activate: mD,
+        onPress: kD,
+        consumeClick: TD
+      } = DD;
       const {
-        t: gm
-      } = (0, Zm.A)();
-      return (0, Nm.jsx)("div", {
+        t: vD
+      } = (0, MD.H)();
+      return (0, JD.jsx)("div", {
         className: "PanelTabStrip",
         role: "tablist",
         "data-pad-tabs": "2",
-        children: xm.map((mm => {
-          const xm = gm(fx[mm]),
-            Ym = am[mm],
-            cm = "worldView" === mm && mm !== Qm;
-          return (0, Nm.jsxs)("div", {
-            className: Am()("PanelTab", {
-              Front: mm === Qm,
-              Closable: !!Ym,
-              Paused: cm
+        children: ED.map((DD => {
+          const ED = vD(rE[DD]),
+            nD = cD[DD],
+            sD = "worldView" === DD && DD !== aD;
+          return (0, JD.jsxs)("div", {
+            className: wD()("PanelTab", {
+              Front: DD === aD,
+              Closable: !!nD,
+              Paused: sD
             }),
-            children: [(0, Nm.jsxs)("button", {
+            children: [(0, JD.jsxs)("button", {
               type: "button",
               className: "PanelTabButton",
               role: "tab",
-              "aria-selected": mm === Qm,
+              "aria-selected": DD === aD,
               "data-pad-tab": !0,
-              "data-pad-selected": mm === Qm ? "true" : "false",
-              "data-pad-key": `panelTab-${mm}`,
-              onPointerDown: Om && (xm => {
-                Om(mm, xm)
+              "data-pad-selected": DD === aD ? "true" : "false",
+              "data-pad-key": `panelTab-${DD}`,
+              onPointerDown: kD && (ED => {
+                kD(DD, ED)
               }),
               onClick: () => {
-                nm() || Xm(mm)
+                TD() || mD(DD)
               },
-              children: [Om && (0, Nm.jsx)(Gm.d, {
+              children: [kD && (0, JD.jsx)(QD.e, {
                 name: "grip-dots-vertical",
                 className: "PanelTabGrip"
-              }), (0, Nm.jsx)(Gm.d, {
-                name: cm ? "pause" : hx[mm]
-              }), (0, Nm.jsx)("span", {
+              }), (0, JD.jsx)(QD.e, {
+                name: sD ? "pause" : qE[DD]
+              }), (0, JD.jsx)("span", {
                 className: "PanelTabTitle",
-                children: cm ? gm("codeEditorPanels:worldPaused") : xm
+                children: sD ? vD("codeEditorPanels:worldPaused") : ED
               })]
-            }), Ym && (0, Nm.jsx)("button", {
+            }), nD && (0, JD.jsx)("button", {
               type: "button",
               className: "PanelTabClose",
-              "aria-label": gm("codeEditorPanels:closeTab", {
-                panel: xm
+              "aria-label": vD("codeEditorPanels:closeTab", {
+                panel: ED
               }),
-              onClick: Ym,
-              children: (0, Nm.jsx)(Gm.d, {
+              onClick: nD,
+              children: (0, JD.jsx)(QD.e, {
                 name: "xmark"
               })
             })]
-          }, mm)
+          }, DD)
         }))
       })
     }
-    const Cx = [
+    const gE = [
         ["worldView", "max(18rem, 40%)"],
         ["docs", "40%"],
         ["ai", "max(18rem, 36%)"],
         ["console", "max(18rem, 28%)"],
         ["chat", "max(16rem, 24%)"]
       ],
-      Rx = ["ai", "docs"];
+      ZE = ["ai", "docs"];
 
-    function Hx(mm) {
-      return mm.includes("console") ? "max(10rem, 45%)" : mm.some((mm => Rx.includes(mm))) ? "max(18rem, 38%)" : "max(12rem, 30%)"
+    function OE(DD) {
+      return DD.includes("console") ? "max(10rem, 45%)" : DD.some((DD => ZE.includes(DD))) ? "max(18rem, 38%)" : "max(12rem, 30%)"
     }
 
-    function mQ(mm) {
+    function dE(DD) {
       let {
-        id: xm,
-        host: Qm,
-        front: Xm
-      } = mm;
-      const Om = (0, am.useRef)(null);
-      return (0, am.useLayoutEffect)((() => {
-        const mm = Om.current;
-        return mm.appendChild(Qm), () => {
-          mm.removeChild(Qm)
+        id: ED,
+        host: aD,
+        front: mD
+      } = DD;
+      const kD = (0, cD.useRef)(null);
+      return (0, cD.useLayoutEffect)((() => {
+        const DD = kD.current;
+        return DD.appendChild(aD), () => {
+          DD.removeChild(aD)
         }
-      }), [Qm]), (0, Nm.jsx)("div", {
-        ref: Om,
-        className: Am()("CodeEditorPanelSlot", {
-          Behind: !Xm
+      }), [aD]), (0, JD.jsx)("div", {
+        ref: kD,
+        className: wD()("CodeEditorPanelSlot", {
+          Behind: !mD
         }),
-        "data-panel-id": xm
+        "data-panel-id": ED
       })
     }
 
-    function xQ(mm) {
+    function Da(DD) {
       let {
-        dock: xm,
-        groups: Qm,
-        groupKey: am,
-        size: Xm,
-        hostFor: Om,
-        closers: nm,
-        worldExpanded: gm,
-        movable: Ym,
-        onPress: cm,
-        consumeClick: Km,
-        activate: ym,
-        hint: em
-      } = mm;
-      const bm = Ix(xm),
-        Vm = Qm.some((mm => "worldView" === mm.active)),
-        Dm = Vm && gm,
-        um = mm => Qm.some((xm => xm.ids.includes(mm)));
-      return (0, Nm.jsx)(sx.b, {
-        side: xm,
-        defaultSize: Xm,
-        covers: Dm ? "always" : um("worldView") || um("ai") ? "narrow" : void 0,
-        className: Am()({
-          HoldsWorld: um("worldView")
+        dock: ED,
+        groups: aD,
+        groupKey: cD,
+        size: mD,
+        hostFor: kD,
+        closers: TD,
+        worldExpanded: vD,
+        movable: nD,
+        onPress: sD,
+        consumeClick: ID,
+        activate: uD,
+        hint: yD
+      } = DD;
+      const CD = XE(ED),
+        FD = aD.some((DD => "worldView" === DD.active)),
+        jD = FD && vD,
+        VD = DD => aD.some((ED => ED.ids.includes(DD)));
+      return (0, JD.jsx)(HE.c, {
+        side: ED,
+        defaultSize: mD,
+        covers: jD ? "always" : VD("worldView") || VD("ai") ? "narrow" : void 0,
+        className: wD()({
+          HoldsWorld: VD("worldView")
         }),
-        children: (0, Nm.jsx)("div", {
-          className: Am()("CodeEditorDock", bm ? "Vertical" : "Horizontal", {
-            WorldInFront: Vm,
-            WorldExpanded: Dm,
-            Movable: Ym
+        children: (0, JD.jsx)("div", {
+          className: wD()("CodeEditorDock", CD ? "Vertical" : "Horizontal", {
+            WorldInFront: FD,
+            WorldExpanded: jD,
+            Movable: nD
           }),
-          "data-dock": xm,
-          children: Qm.map(((mm, xm) => {
-            const Xm = xm === Qm.length - 1,
-              gm = mm.active,
-              Vm = mm.ids.length > 1,
-              Dm = "worldView" === gm && !Vm && bm ? void 0 : 100 / Qm.length + "%";
-            return (0, Nm.jsx)(sx.b, {
-              side: Xm ? void 0 : bm ? "top" : "left",
-              defaultSize: Xm ? void 0 : Dm,
-              onClose: Vm ? void 0 : nm[gm],
-              className: Am()("CodeEditorDockedPanel", {
-                DockedWorld: "worldView" === gm,
-                Tabbed: Vm
+          "data-dock": ED,
+          children: aD.map(((DD, ED) => {
+            const mD = ED === aD.length - 1,
+              vD = DD.active,
+              FD = DD.ids.length > 1,
+              jD = "worldView" === vD && !FD && CD ? void 0 : 100 / aD.length + "%";
+            return (0, JD.jsx)(HE.c, {
+              side: mD ? void 0 : CD ? "top" : "left",
+              defaultSize: mD ? void 0 : jD,
+              onClose: FD ? void 0 : TD[vD],
+              className: wD()("CodeEditorDockedPanel", {
+                DockedWorld: "worldView" === vD,
+                Tabbed: FD
               }),
-              children: (0, Nm.jsxs)("div", {
+              children: (0, JD.jsxs)("div", {
                 className: "CodeEditorPanelGroup",
-                "data-group-front": gm,
-                children: [Vm && (0, Nm.jsx)(Lx, {
-                  ids: mm.ids,
-                  front: gm,
-                  closers: nm,
-                  activate: ym,
-                  onPress: Ym ? cm : void 0,
-                  consumeClick: Km
-                }), (0, Nm.jsx)("div", {
+                "data-group-front": vD,
+                children: [FD && (0, JD.jsx)(pE, {
+                  ids: DD.ids,
+                  front: vD,
+                  closers: TD,
+                  activate: uD,
+                  onPress: nD ? sD : void 0,
+                  consumeClick: ID
+                }), (0, JD.jsx)("div", {
                   className: "CodeEditorPanelGroupBody",
                   "data-pad-tab-panel": !0,
-                  children: mm.ids.map((mm => (0, Nm.jsx)(mQ, {
-                    id: mm,
-                    host: Om(mm),
-                    front: mm === gm
-                  }, mm)))
-                }), (null === em || void 0 === em ? void 0 : em.front) === gm && (0, Nm.jsx)(Fm.e, {
+                  children: DD.ids.map((DD => (0, JD.jsx)(dE, {
+                    id: DD,
+                    host: kD(DD),
+                    front: DD === vD
+                  }, DD)))
+                }), (null === yD || void 0 === yD ? void 0 : yD.front) === vD && (0, JD.jsx)(SD.c, {
                   level: 2,
                   className: "CodeEditorPanelGroupHint",
-                  children: em.content
+                  children: yD.content
                 })]
               })
-            }, am(mm))
+            }, cD(DD))
           }))
         })
       })
     }
-    const QQ = 40,
-      aQ = {
+    const Ea = 40,
+      aa = {
         left: [-1, 0],
         right: [1, 0],
         top: [0, -1],
         bottom: [0, 1]
       };
 
-    function XQ(mm) {
-      return [mm.left + mm.width / 2, mm.top + mm.height / 2]
+    function ca(DD) {
+      return [DD.left + DD.width / 2, DD.top + DD.height / 2]
     }
 
-    function OQ(mm) {
-      const [xm, Qm] = XQ(mm);
+    function ma(DD) {
+      const [ED, aD] = ca(DD);
       return {
-        left: xm - 70,
-        top: Qm - 70,
+        left: ED - 70,
+        top: aD - 70,
         width: 140,
         height: 140
       }
     }
 
-    function nQ(mm, xm) {
+    function ka(DD, ED) {
       const {
-        left: Qm,
-        top: am,
-        width: Xm,
-        height: Om
-      } = mm;
-      return xm ? {
-        left: Qm,
-        top: am + Om / 2,
-        width: Xm,
-        height: Om / 2
+        left: aD,
+        top: cD,
+        width: mD,
+        height: kD
+      } = DD;
+      return ED ? {
+        left: aD,
+        top: cD + kD / 2,
+        width: mD,
+        height: kD / 2
       } : {
-        left: Qm + Xm / 2,
-        top: am,
-        width: Xm / 2,
-        height: Om
+        left: aD + mD / 2,
+        top: cD,
+        width: mD / 2,
+        height: kD
       }
     }
 
-    function gQ(mm, xm) {
+    function Ta(DD, ED) {
       let {
-        main: Qm,
-        centre: am
-      } = xm;
-      if (Ix(mm)) {
-        const xm = .3 * am.width;
+        main: aD,
+        centre: cD
+      } = ED;
+      if (XE(DD)) {
+        const ED = .3 * cD.width;
         return {
-          left: "left" === mm ? am.left : am.left + am.width - xm,
-          top: Qm.top,
-          width: xm,
-          height: Qm.height
+          left: "left" === DD ? cD.left : cD.left + cD.width - ED,
+          top: aD.top,
+          width: ED,
+          height: aD.height
         }
       }
-      const Xm = .3 * am.height;
+      const mD = .3 * cD.height;
       return {
-        left: am.left,
-        top: "top" === mm ? am.top : am.top + am.height - Xm,
-        width: am.width,
-        height: Xm
+        left: cD.left,
+        top: "top" === DD ? cD.top : cD.top + cD.height - mD,
+        width: cD.width,
+        height: mD
       }
     }
 
-    function YQ(mm, xm, Qm, am) {
-      return Ix(mm) ? Qm.codeWidth + am - xm.width < 280 : Qm.code.height + am - xm.height < 160
+    function va(DD, ED, aD, cD) {
+      return XE(DD) ? aD.codeWidth + cD - ED.width < 280 : aD.code.height + cD - ED.height < 160
     }
 
-    function vQ(mm, xm, Qm) {
-      const [am, Xm] = XQ(xm), Om = mm.filter((mm => "worldView" !== mm));
-      let nm = null,
-        gm = 1 / 0;
-      for (const Ym of Om.length > 0 ? Om : mm) {
-        const mm = Qm.groups[Ym];
-        if (mm) {
-          const [xm, Qm] = XQ(mm), Om = Math.hypot(xm - am, Qm - Xm);
-          Om < gm && (nm = Ym, gm = Om)
+    function na(DD, ED, aD) {
+      const [cD, mD] = ca(ED), kD = DD.filter((DD => "worldView" !== DD));
+      let TD = null,
+        vD = 1 / 0;
+      for (const nD of kD.length > 0 ? kD : DD) {
+        const DD = aD.groups[nD];
+        if (DD) {
+          const [ED, aD] = ca(DD), kD = Math.hypot(ED - cD, aD - mD);
+          kD < vD && (TD = nD, vD = kD)
         }
       }
-      return nm
+      return TD
     }
 
-    function cQ(mm, xm, Qm, am) {
-      const Xm = Wx(mm, xm),
-        Om = Ux.flatMap((mm => Xm[mm].filter((mm => !mm.ids.includes(Qm))).map((mm => mm.active)))),
-        nm = mm => Xm[mm].filter((mm => mm.ids.some((mm => mm !== Qm)))).length + 1,
-        gm = Ex(mm, Qm),
-        Ym = 1 === Xm[gm].length && 1 === Xm[gm][0].ids.length && !!am.docks[gm],
-        cm = mm => Ym && Ix(mm) === Ix(gm) ? Ix(mm) ? am.docks[gm].width : am.docks[gm].height : 0,
-        Km = Xm[gm].some((mm => 1 === mm.ids.length && mm.ids[0] === Qm)),
-        ym = mm => {
-          const xm = am.docks[mm];
-          if (!xm || mm === gm && Km) return !1;
-          const Om = ((mm, xm) => {
-            const Om = Xm[mm].findIndex((mm => mm.ids.includes("worldView"))),
-              nm = Xm[mm][Om],
-              gm = null === nm || void 0 === nm ? void 0 : nm.ids.filter((mm => mm !== Qm));
-            return Ix(mm) && "worldView" !== Qm && "worldView" === (null === gm || void 0 === gm ? void 0 : gm.join()) ? 1 === nm.ids.length && Om < Xm[mm].length - 1 ? am.groups.worldView.height : Math.min(9 * xm.width / 16, xm.height / 2) : 0
-          })(mm, xm);
-          return ((Ix(mm) ? xm.height : xm.width) - Om) / (nm(mm) - (Om > 0 ? 1 : 0)) < 160
+    function sa(DD, ED, aD, cD) {
+      const mD = lE(DD, ED),
+        kD = BE.flatMap((DD => mD[DD].filter((DD => !DD.ids.includes(aD))).map((DD => DD.active)))),
+        TD = DD => mD[DD].filter((DD => DD.ids.some((DD => DD !== aD)))).length + 1,
+        vD = oE(DD, aD),
+        nD = 1 === mD[vD].length && 1 === mD[vD][0].ids.length && !!cD.docks[vD],
+        sD = DD => nD && XE(DD) === XE(vD) ? XE(DD) ? cD.docks[vD].width : cD.docks[vD].height : 0,
+        ID = mD[vD].some((DD => 1 === DD.ids.length && DD.ids[0] === aD)),
+        uD = DD => {
+          const ED = cD.docks[DD];
+          if (!ED || DD === vD && ID) return !1;
+          const kD = ((DD, ED) => {
+            const kD = mD[DD].findIndex((DD => DD.ids.includes("worldView"))),
+              TD = mD[DD][kD],
+              vD = null === TD || void 0 === TD ? void 0 : TD.ids.filter((DD => DD !== aD));
+            return XE(DD) && "worldView" !== aD && "worldView" === (null === vD || void 0 === vD ? void 0 : vD.join()) ? 1 === TD.ids.length && kD < mD[DD].length - 1 ? cD.groups.worldView.height : Math.min(9 * ED.width / 16, ED.height / 2) : 0
+          })(DD, ED);
+          return ((XE(DD) ? ED.height : ED.width) - kD) / (TD(DD) - (kD > 0 ? 1 : 0)) < 160
         },
-        em = [],
-        Fm = (Om, nm) => {
-          var gm;
-          nm ? em.push({
-            ...Om,
+        yD = [],
+        SD = (kD, TD) => {
+          var vD;
+          TD ? yD.push({
+            ...kD,
             place: {
-              join: nm
+              join: TD
             },
-            preview: am.groups[nm],
+            preview: cD.groups[TD],
             keepsCodeRoom: !0
-          }) : (gm = Om.place, jx(Wx(Mx(mm, Qm, gm), xm), Xm) || em.push({
-            ...Om,
+          }) : (vD = kD.place, hE(lE(zE(DD, aD, vD), ED), mD) || yD.push({
+            ...kD,
             keepsCodeRoom: !1
           }))
         },
-        [bm, Vm] = XQ(am.main),
-        [Dm, um] = XQ(am.code),
-        Pm = {
-          left: [am.main.left + 10 + 20, Vm],
-          right: [am.main.left + am.main.width - 10 - 20, Vm],
-          top: [bm, am.main.top + 10 + 20],
-          bottom: [bm, am.main.top + am.main.height - 10 - 20]
+        [CD, FD] = ca(cD.main),
+        [jD, VD] = ca(cD.code),
+        eD = {
+          left: [cD.main.left + 10 + 20, FD],
+          right: [cD.main.left + cD.main.width - 10 - 20, FD],
+          top: [CD, cD.main.top + 10 + 20],
+          bottom: [CD, cD.main.top + cD.main.height - 10 - 20]
         };
-      for (const tm of Ux) {
-        const mm = {
-            dock: tm
+      for (const bD of BE) {
+        const DD = {
+            dock: bD
           },
-          xm = am.docks[tm],
-          Qm = nm(tm) > 1 && xm ? nQ(xm, Ix(tm)) : gQ(tm, am),
-          gm = (0 === Xm[tm].length ? YQ(tm, Qm, am, cm(tm)) : ym(tm)) ? vQ(Om, Qm, am) : null,
-          [Ym, Km] = aQ[tm];
-        Fm({
-          key: `edge-${tm}`,
+          ED = cD.docks[bD],
+          aD = TD(bD) > 1 && ED ? ka(ED, XE(bD)) : Ta(bD, cD),
+          vD = (0 === mD[bD].length ? va(bD, aD, cD, sD(bD)) : uD(bD)) ? na(kD, aD, cD) : null,
+          [nD, ID] = aa[bD];
+        SD({
+          key: `edge-${bD}`,
           kind: "edge",
-          arrow: tm,
-          x: Pm[tm][0],
-          y: Pm[tm][1],
-          place: mm,
-          preview: Qm
-        }, gm), Fm({
-          key: `compass-${tm}`,
+          arrow: bD,
+          x: eD[bD][0],
+          y: eD[bD][1],
+          place: DD,
+          preview: aD
+        }, vD), SD({
+          key: `compass-${bD}`,
           kind: "compass",
-          arrow: tm,
-          x: Dm + 44 * Ym,
-          y: um + 44 * Km,
-          place: mm,
-          preview: Qm
-        }, gm)
+          arrow: bD,
+          x: jD + 44 * nD,
+          y: VD + 44 * ID,
+          place: DD,
+          preview: aD
+        }, vD)
       }
-      for (const tm of Om) {
-        const mm = am.groups[tm];
-        if (mm) {
-          const [xm, Qm] = XQ(mm);
-          em.push({
-            key: `tab-${tm}`,
+      for (const bD of kD) {
+        const DD = cD.groups[bD];
+        if (DD) {
+          const [ED, aD] = ca(DD);
+          yD.push({
+            key: `tab-${bD}`,
             kind: "tab",
             arrow: null,
-            x: xm,
-            y: Qm,
+            x: ED,
+            y: aD,
             place: {
-              join: tm
+              join: bD
             },
-            preview: mm,
+            preview: DD,
             keepsCodeRoom: !1
           })
         }
       }
-      return em
+      return yD
     }
 
-    function KQ(mm, xm, Qm) {
-      var am, Xm;
-      return null !== (am = null !== (Xm = mm.find((mm => Math.abs(xm - mm.x) <= 20 && Math.abs(Qm - mm.y) <= 20))) && void 0 !== Xm ? Xm : mm.find((mm => "tab" === mm.kind && (mm => {
+    function Ia(DD, ED, aD) {
+      var cD, mD;
+      return null !== (cD = null !== (mD = DD.find((DD => Math.abs(ED - DD.x) <= 20 && Math.abs(aD - DD.y) <= 20))) && void 0 !== mD ? mD : DD.find((DD => "tab" === DD.kind && (DD => {
         let {
-          left: am,
-          top: Xm,
-          width: Om,
-          height: nm
-        } = mm;
-        return xm >= am && xm <= am + Om && Qm >= Xm && Qm <= Xm + nm
-      })(mm.preview)))) && void 0 !== am ? am : null
+          left: cD,
+          top: mD,
+          width: kD,
+          height: TD
+        } = DD;
+        return ED >= cD && ED <= cD + kD && aD >= mD && aD <= mD + TD
+      })(DD.preview)))) && void 0 !== cD ? cD : null
     }
-    const yQ = {
+    const ua = {
       left: {
         name: "arrow-left"
       },
@@ -2066,3365 +2066,3365 @@ export const modules = {
       }
     };
 
-    function eQ(mm) {
+    function ya(DD) {
       let {
-        drag: xm
-      } = mm;
+        drag: ED
+      } = DD;
       const {
-        t: Qm
-      } = (0, Zm.A)(), {
-        main: am,
-        guides: Xm,
-        target: Om
-      } = xm, nm = mm => ({
-        left: mm.left - am.left,
-        top: mm.top - am.top,
-        width: mm.width,
-        height: mm.height
-      }), gm = Xm.some((mm => "compass" === mm.kind)), Ym = xm.x - am.left > am.width - 200;
-      return (0, Nm.jsxs)("div", {
+        t: aD
+      } = (0, MD.H)(), {
+        main: cD,
+        guides: mD,
+        target: kD
+      } = ED, TD = DD => ({
+        left: DD.left - cD.left,
+        top: DD.top - cD.top,
+        width: DD.width,
+        height: DD.height
+      }), vD = mD.some((DD => "compass" === DD.kind)), nD = ED.x - cD.left > cD.width - 200;
+      return (0, JD.jsxs)("div", {
         className: "PanelDockGuides",
-        children: [Om && (0, Nm.jsx)("div", {
+        children: [kD && (0, JD.jsx)("div", {
           className: "PanelDockPreview",
-          style: nm(Om.preview)
-        }), gm && (0, Nm.jsx)(Fm.e, {
+          style: TD(kD.preview)
+        }), vD && (0, JD.jsx)(SD.c, {
           level: 2,
           className: "PanelDockCompassPlate",
-          style: nm(OQ(xm.code))
-        }), Xm.map((mm => {
-          const xm = mm.arrow && yQ[mm.arrow];
-          return (0, Nm.jsxs)("div", {
-            className: Am()("PanelDockGuide", `PanelDockGuide-${mm.kind}`, {
-              Targeted: mm === Om
+          style: TD(ma(ED.code))
+        }), mD.map((DD => {
+          const ED = DD.arrow && ua[DD.arrow];
+          return (0, JD.jsxs)("div", {
+            className: wD()("PanelDockGuide", `PanelDockGuide-${DD.kind}`, {
+              Targeted: DD === kD
             }),
-            style: nm({
-              left: mm.x - 20,
-              top: mm.y - 20,
-              width: QQ,
-              height: QQ
+            style: TD({
+              left: DD.x - 20,
+              top: DD.y - 20,
+              width: Ea,
+              height: Ea
             }),
-            children: [xm && (0, Nm.jsx)(Gm.d, {
-              name: xm.name,
-              flip: xm.flip
-            }), !xm && (0, Nm.jsx)(Gm.d, {
+            children: [ED && (0, JD.jsx)(QD.e, {
+              name: ED.name,
+              flip: ED.flip
+            }), !ED && (0, JD.jsx)(QD.e, {
               name: "layer-group"
             })]
-          }, mm.key)
-        })), (0, Nm.jsxs)(Fm.e, {
+          }, DD.key)
+        })), (0, JD.jsxs)(SD.c, {
           level: 2,
-          className: Am()("PanelDockDragLabel", {
-            Left: Ym
+          className: wD()("PanelDockDragLabel", {
+            Left: nD
           }),
           style: {
-            left: xm.x - am.left,
-            top: xm.y - am.top
+            left: ED.x - cD.left,
+            top: ED.y - cD.top
           },
-          children: [Qm(fx[xm.id]), Om && "join" in Om.place && (0, Nm.jsx)("div", {
+          children: [aD(rE[ED.id]), kD && "join" in kD.place && (0, JD.jsx)("div", {
             className: "PanelDockDragNote",
-            children: Qm(Om.keepsCodeRoom ? "codeEditorPanels:joinsForCode" : "codeEditorPanels:joins", {
-              group: Qm(fx[Om.place.join])
+            children: aD(kD.keepsCodeRoom ? "codeEditorPanels:joinsForCode" : "codeEditorPanels:joins", {
+              group: aD(rE[kD.place.join])
             })
           })]
         })]
       })
     }
-    var FQ = Qm(2294),
-      bQ = Qm(43),
-      VQ = Qm(2162),
-      DQ = Qm(1557);
+    var Sa = aD(2355),
+      Ca = aD(61),
+      Fa = aD(2238),
+      ja = aD(1618);
 
-    function uQ(mm, xm) {
-      (0, am.useEffect)((() => {
-        if (!mm) return;
-        const Qm = mm => {
-          if ("Escape" === mm.key) {
-            if (!(0, VQ.z)(xm)) return;
-            mm.stopPropagation(), mm.preventDefault(), xm()
-          } else Qm = mm.code, Object.entries(Pm.t).some((mm => {
-            let [xm, am] = mm;
-            const Xm = bQ.f[xm];
-            return Xm.includes("ui") && !Xm.includes("core") && am.includes(Qm)
-          })) && !(0, DQ.g)(mm.target) && mm.preventDefault();
-          var Qm
+    function Va(DD, ED) {
+      (0, cD.useEffect)((() => {
+        if (!DD) return;
+        const aD = DD => {
+          if ("Escape" === DD.key) {
+            if (!(0, Fa.y)(ED)) return;
+            DD.stopPropagation(), DD.preventDefault(), ED()
+          } else aD = DD.code, Object.entries(eD.C).some((DD => {
+            let [ED, cD] = DD;
+            const mD = Ca.f[ED];
+            return mD.includes("ui") && !mD.includes("core") && cD.includes(aD)
+          })) && !(0, ja.h)(DD.target) && DD.preventDefault();
+          var aD
         };
-        window.addEventListener("keydown", Qm, !0);
-        const am = (0, VQ.p)(xm);
+        window.addEventListener("keydown", aD, !0);
+        const cD = (0, Fa.s)(ED);
         return () => {
-          window.removeEventListener("keydown", Qm, !0), am()
+          window.removeEventListener("keydown", aD, !0), cD()
         }
-      }), [mm, xm])
+      }), [DD, ED])
     }
 
-    function PQ(mm) {
+    function ea(DD) {
       const {
-        left: xm,
-        top: Qm,
-        width: am,
-        height: Xm
-      } = mm.getBoundingClientRect();
+        left: ED,
+        top: aD,
+        width: cD,
+        height: mD
+      } = DD.getBoundingClientRect();
       return {
-        left: xm,
-        top: Qm,
-        width: am,
-        height: Xm
+        left: ED,
+        top: aD,
+        width: cD,
+        height: mD
       }
     }
 
-    function tQ(mm) {
-      var xm, Qm;
-      const am = PQ(mm.querySelector(".CodeEditorCentreRow")),
-        Xm = {
-          main: PQ(mm),
-          centre: PQ(mm.querySelector(".CodeEditorCentre")),
-          code: am,
-          codeWidth: am.width - (null !== (xm = null === (Qm = mm.querySelector(".CodeEditorCentreRow > .CodeEditorFileTree")) || void 0 === Qm ? void 0 : Qm.getBoundingClientRect().width) && void 0 !== xm ? xm : 0),
+    function ba(DD) {
+      var ED, aD;
+      const cD = ea(DD.querySelector(".CodeEditorCentreRow")),
+        mD = {
+          main: ea(DD),
+          centre: ea(DD.querySelector(".CodeEditorCentre")),
+          code: cD,
+          codeWidth: cD.width - (null !== (ED = null === (aD = DD.querySelector(".CodeEditorCentreRow > .CodeEditorFileTree")) || void 0 === aD ? void 0 : aD.getBoundingClientRect().width) && void 0 !== ED ? ED : 0),
           docks: {},
           groups: {}
         };
-      for (const Om of mm.querySelectorAll("[data-dock]")) Xm.docks[Om.dataset.dock] = PQ(Om);
-      for (const Om of mm.querySelectorAll("[data-group-front]")) Xm.groups[Om.dataset.groupFront] = PQ(Om);
-      return Xm
+      for (const kD of DD.querySelectorAll("[data-dock]")) mD.docks[kD.dataset.dock] = ea(kD);
+      for (const kD of DD.querySelectorAll("[data-group-front]")) mD.groups[kD.dataset.groupFront] = ea(kD);
+      return mD
     }
 
-    function JQ(mm, xm, Qm) {
-      const [Xm, Om] = (0, am.useState)(null), nm = (0, am.useRef)({
-        layout: mm,
-        shown: xm,
-        onDrop: Qm
+    function Wa(DD, ED, aD) {
+      const [mD, kD] = (0, cD.useState)(null), TD = (0, cD.useRef)({
+        layout: DD,
+        shown: ED,
+        onDrop: aD
       });
-      nm.current = {
-        layout: mm,
-        shown: xm,
-        onDrop: Qm
+      TD.current = {
+        layout: DD,
+        shown: ED,
+        onDrop: aD
       };
-      const gm = (0, am.useRef)(null),
-        Ym = (0, am.useRef)(!1);
-      uQ(null !== Xm, (0, am.useCallback)((() => {
-        var mm;
-        null === (mm = gm.current) || void 0 === mm || mm.call(gm)
+      const vD = (0, cD.useRef)(null),
+        nD = (0, cD.useRef)(!1);
+      Va(null !== mD, (0, cD.useCallback)((() => {
+        var DD;
+        null === (DD = vD.current) || void 0 === DD || DD.call(vD)
       }), []));
-      const cm = (0, am.useCallback)(((mm, xm) => {
-        if (0 !== xm.button || gm.current) return;
-        xm.preventDefault();
-        const Qm = xm.currentTarget,
-          am = Qm.closest(".CodeEditorMainArea"),
+      const sD = (0, cD.useCallback)(((DD, ED) => {
+        if (0 !== ED.button || vD.current) return;
+        ED.preventDefault();
+        const aD = ED.currentTarget,
+          cD = aD.closest(".CodeEditorMainArea"),
           {
-            pointerId: Xm,
-            clientX: cm,
-            clientY: Km
-          } = xm;
-        let ym = null;
-        Ym.current = !1;
-        const em = xm => {
-            if (xm.pointerId === Xm) {
-              if (!ym) {
-                if (Math.hypot(xm.clientX - cm, xm.clientY - Km) < 6) return;
+            pointerId: mD,
+            clientX: sD,
+            clientY: ID
+          } = ED;
+        let uD = null;
+        nD.current = !1;
+        const yD = ED => {
+            if (ED.pointerId === mD) {
+              if (!uD) {
+                if (Math.hypot(ED.clientX - sD, ED.clientY - ID) < 6) return;
                 const {
-                  layout: Qm,
-                  shown: Xm
-                } = nm.current, Om = tQ(am);
-                ym = {
-                  id: mm,
+                  layout: aD,
+                  shown: mD
+                } = TD.current, kD = ba(cD);
+                uD = {
+                  id: DD,
                   x: 0,
                   y: 0,
-                  main: Om.main,
-                  code: Om.code,
-                  guides: cQ(Qm, Xm, mm, Om),
+                  main: kD.main,
+                  code: kD.code,
+                  guides: sa(aD, mD, DD, kD),
                   target: null
-                }, Ym.current = !0, (0, FQ.v)()
+                }, nD.current = !0, (0, Sa.x)()
               }
-              xm.preventDefault(), ym = {
-                ...ym,
-                x: xm.clientX,
-                y: xm.clientY,
-                target: KQ(ym.guides, xm.clientX, xm.clientY)
-              }, Om(ym)
+              ED.preventDefault(), uD = {
+                ...uD,
+                x: ED.clientX,
+                y: ED.clientY,
+                target: Ia(uD.guides, ED.clientX, ED.clientY)
+              }, kD(uD)
             }
           },
-          Fm = xm => {
-            if (xm.pointerId !== Xm) return;
-            const Qm = ym && KQ(ym.guides, xm.clientX, xm.clientY);
-            Dm(), Vm(), Qm && nm.current.onDrop(mm, Qm.place, Qm.keepsCodeRoom)
+          SD = ED => {
+            if (ED.pointerId !== mD) return;
+            const aD = uD && Ia(uD.guides, ED.clientX, ED.clientY);
+            jD(), FD(), aD && TD.current.onDrop(DD, aD.place, aD.keepsCodeRoom)
           },
-          bm = mm => {
-            mm.pointerId === Xm && um()
+          CD = DD => {
+            DD.pointerId === mD && VD()
           },
-          Vm = () => {
+          FD = () => {
             setTimeout((() => {
-              Ym.current = !1
+              nD.current = !1
             }))
           },
-          Dm = () => {
-            gm.current = null, window.removeEventListener("pointermove", em), window.removeEventListener("pointerup", Fm), window.removeEventListener("lostpointercapture", bm), Qm.isConnected && Qm.hasPointerCapture(Xm) && Qm.releasePointerCapture(Xm), Om(null)
+          jD = () => {
+            vD.current = null, window.removeEventListener("pointermove", yD), window.removeEventListener("pointerup", SD), window.removeEventListener("lostpointercapture", CD), aD.isConnected && aD.hasPointerCapture(mD) && aD.releasePointerCapture(mD), kD(null)
           },
-          um = () => {
-            Dm(), Ym.current && window.addEventListener("pointerup", Vm, {
+          VD = () => {
+            jD(), nD.current && window.addEventListener("pointerup", FD, {
               once: !0
             })
           };
-        gm.current = um, Qm.setPointerCapture(Xm), window.addEventListener("pointermove", em), window.addEventListener("pointerup", Fm), window.addEventListener("lostpointercapture", bm)
+        vD.current = VD, aD.setPointerCapture(mD), window.addEventListener("pointermove", yD), window.addEventListener("pointerup", SD), window.addEventListener("lostpointercapture", CD)
       }), []);
       return {
-        drag: Xm,
-        press: cm,
-        consumeClick: (0, am.useCallback)((() => Ym.current), [])
+        drag: mD,
+        press: sD,
+        consumeClick: (0, cD.useCallback)((() => nD.current), [])
       }
     }
 
-    function AQ() {
-      const mm = (0, dx.k)(sx.f),
-        [xm, Qm] = (0, Sx.r)(qx),
-        am = mm ? wx : xm,
-        Xm = jx(am, wx) ? null : () => {
-          Qm(wx)
+    function wa() {
+      const DD = (0, KE.k)(HE.e),
+        [ED, aD] = (0, NE.u)(YE),
+        cD = DD ? RE : ED,
+        mD = hE(cD, RE) ? null : () => {
+          aD(RE)
         };
       return {
-        narrow: mm,
-        layout: am,
-        setLayout: Qm,
-        reset: Xm
+        narrow: DD,
+        layout: cD,
+        setLayout: aD,
+        reset: mD
       }
     }
 
-    function ZQ(mm) {
+    function Ma(DD) {
       const {
-        layout: xm
-      } = AQ();
-      return function(mm, xm) {
-        const Qm = Wx(mm, xm);
-        return Ux.flatMap((mm => Qm[mm].map((mm => mm.active))))
-      }(xm, mm)
+        layout: ED
+      } = wa();
+      return function(DD, ED) {
+        const aD = lE(DD, ED);
+        return BE.flatMap((DD => aD[DD].map((DD => DD.active))))
+      }(ED, DD)
     }
 
-    function kQ(mm) {
+    function Aa(DD) {
       let {
-        panels: xm,
-        worldExpanded: Qm,
-        children: Xm
-      } = mm;
+        panels: ED,
+        worldExpanded: aD,
+        children: mD
+      } = DD;
       const {
-        t: Om
-      } = (0, Zm.A)(), {
-        narrow: nm,
-        layout: gm,
-        setLayout: Ym
-      } = AQ(), cm = !nm && !Qm, Km = Gx.filter((mm => !1 !== xm[mm])), ym = mm => xm[mm], [em] = (0, am.useState)((() => new Map)), Fm = (0, am.useRef)(gm), bm = (0, am.useRef)(null);
-      jx(Fm.current, gm) || (bm.current ??= function(mm) {
-        const xm = [],
-          Qm = document.activeElement;
-        let am = null;
-        for (const Xm of mm) {
-          for (const mm of Xm.querySelectorAll("*")) 0 === mm.scrollTop && 0 === mm.scrollLeft || xm.push([mm, mm.scrollTop, mm.scrollLeft]);
-          Qm instanceof HTMLElement && Xm.contains(Qm) && (am = () => Qm)
+        t: kD
+      } = (0, MD.H)(), {
+        narrow: TD,
+        layout: vD,
+        setLayout: nD
+      } = wa(), sD = !TD && !aD, ID = QE.filter((DD => !1 !== ED[DD])), uD = DD => ED[DD], [yD] = (0, cD.useState)((() => new Map)), SD = (0, cD.useRef)(vD), CD = (0, cD.useRef)(null);
+      hE(SD.current, vD) || (CD.current ??= function(DD) {
+        const ED = [],
+          aD = document.activeElement;
+        let cD = null;
+        for (const mD of DD) {
+          for (const DD of mD.querySelectorAll("*")) 0 === DD.scrollTop && 0 === DD.scrollLeft || ED.push([DD, DD.scrollTop, DD.scrollLeft]);
+          aD instanceof HTMLElement && mD.contains(aD) && (cD = () => aD)
         }
         return () => {
-          var mm, Qm;
-          for (const [am, Xm, Om] of xm) am.scrollTop = Xm, am.scrollLeft = Om;
-          null === (mm = am) || void 0 === mm || null === (Qm = mm()) || void 0 === Qm || Qm.focus({
+          var DD, aD;
+          for (const [cD, mD, kD] of ED) cD.scrollTop = mD, cD.scrollLeft = kD;
+          null === (DD = cD) || void 0 === DD || null === (aD = DD()) || void 0 === aD || aD.focus({
             preventScroll: !0
           })
         }
-      }(em.values())), (0, am.useLayoutEffect)((() => {
-        var mm;
-        Fm.current = gm, null === (mm = bm.current) || void 0 === mm || mm.call(bm), bm.current = null
-      }), [gm]);
-      const [Vm, Dm] = (0, am.useState)(null);
-      (0, am.useEffect)((() => {
-        if (!Vm) return;
-        const mm = setTimeout((() => {
-          Dm(null)
+      }(yD.values())), (0, cD.useLayoutEffect)((() => {
+        var DD;
+        SD.current = vD, null === (DD = CD.current) || void 0 === DD || DD.call(CD), CD.current = null
+      }), [vD]);
+      const [FD, jD] = (0, cD.useState)(null);
+      (0, cD.useEffect)((() => {
+        if (!FD) return;
+        const DD = setTimeout((() => {
+          jD(null)
         }), 5e3);
         return () => {
-          clearTimeout(mm)
+          clearTimeout(DD)
         }
-      }), [Vm]);
-      const um = (0, am.useCallback)(((mm, xm) => {
-          Dm({
-            front: mm,
-            content: Om("codeEditorPanels:joinedForCode", {
-              panel: Om(fx[mm]),
-              group: Om(fx[xm])
+      }), [FD]);
+      const VD = (0, cD.useCallback)(((DD, ED) => {
+          jD({
+            front: DD,
+            content: kD("codeEditorPanels:joinedForCode", {
+              panel: kD(rE[DD]),
+              group: kD(rE[ED])
             })
           })
-        }), [Om]),
-        Pm = (0, am.useCallback)(((mm, xm, Qm) => {
-          Ym(Mx(qx.get(), mm, xm)), Qm && "join" in xm && um(mm, xm.join)
-        }), [Ym, um]),
+        }), [kD]),
+        eD = (0, cD.useCallback)(((DD, ED, aD) => {
+          nD(zE(YE.get(), DD, ED)), aD && "join" in ED && VD(DD, ED.join)
+        }), [nD, VD]),
         {
-          drag: tm,
-          press: Jm,
-          consumeClick: km
-        } = JQ(gm, Km, Pm),
-        om = (0, am.useRef)(null);
-      om.current = (mm, xm) => {
-        const Qm = xm.target;
-        cm && Qm.closest("[data-panel-drag]") && !Qm.closest("button, a, input, textarea, select, label, [role='button'], [data-pad-focusable]") && Jm(mm, xm)
+          drag: bD,
+          press: WD,
+          consumeClick: AD
+        } = Wa(vD, ID, eD),
+        PD = (0, cD.useRef)(null);
+      PD.current = (DD, ED) => {
+        const aD = ED.target;
+        sD && aD.closest("[data-panel-drag]") && !aD.closest("button, a, input, textarea, select, label, [role='button'], [data-pad-focusable]") && WD(DD, ED)
       };
-      const Sm = mm => {
-          let xm = em.get(mm);
-          return xm || (xm = document.createElement("div"), xm.className = "CodeEditorPanelHost", xm.addEventListener("pointerdown", (xm => {
-            om.current(mm, xm)
-          })), em.set(mm, xm)), xm
+      const ND = DD => {
+          let ED = yD.get(DD);
+          return ED || (ED = document.createElement("div"), ED.className = "CodeEditorPanelHost", ED.addEventListener("pointerdown", (ED => {
+            PD.current(DD, ED)
+          })), yD.set(DD, ED)), ED
         },
-        Tm = (mm, xm) => {
-          const Qm = function(mm, xm, Qm, am) {
-            const Xm = Ex(mm, Qm),
-              Om = Wx(mm, xm)[Xm],
-              nm = am.groups[Qm];
-            if (!Om.some((mm => 1 === mm.ids.length && mm.ids[0] === Qm)) || !nm) return null;
-            const gm = Ix(Xm);
-            return (Om.length > 1 ? (gm ? nm.height : nm.width) < 160 : gm ? am.codeWidth < 280 : am.code.height < 160) ? vQ(Object.keys(am.groups).filter((mm => mm !== Qm)), nm, am) : null
-          }(xm, Km, mm, tQ(Sm(mm).closest(".CodeEditorMainArea")));
-          return Qm ? (um(mm, Qm), Mx(xm, mm, {
-            join: Qm
-          })) : xm
+        GD = (DD, ED) => {
+          const aD = function(DD, ED, aD, cD) {
+            const mD = oE(DD, aD),
+              kD = lE(DD, ED)[mD],
+              TD = cD.groups[aD];
+            if (!kD.some((DD => 1 === DD.ids.length && DD.ids[0] === aD)) || !TD) return null;
+            const vD = XE(mD);
+            return (kD.length > 1 ? (vD ? TD.height : TD.width) < 160 : vD ? cD.codeWidth < 280 : cD.code.height < 160) ? na(Object.keys(cD.groups).filter((DD => DD !== aD)), TD, cD) : null
+          }(ED, ID, DD, ba(ND(DD).closest(".CodeEditorMainArea")));
+          return aD ? (VD(DD, aD), zE(ED, DD, {
+            join: aD
+          })) : ED
         },
-        rm = (0, am.useRef)(null),
-        dm = Km.join();
-      (0, am.useLayoutEffect)((() => {
-        const mm = rm.current;
-        rm.current = Km;
-        const xm = Km.filter((xm => mm && !mm.includes(xm)));
-        if (nm || 0 === xm.length) return;
-        const Qm = qx.get(),
-          am = xm.reduce(ix, Qm),
-          Xm = 1 === xm.length ? Tm(xm[0], am) : am;
-        jx(Xm, Qm) || Ym(Xm)
-      }), [dm, nm]);
-      const sm = Object.fromEntries(Km.map((mm => [mm, ym(mm).close]))),
-        Gm = Wx(gm, Km),
-        fm = mm => Bx(gm, mm.ids[0]).ids[0],
-        hm = function(mm) {
-          const xm = xm => mm[xm].flatMap((mm => mm.ids)),
-            Qm = mm => {
-              const Qm = xm(mm);
-              return Qm.length > 0 ? Cx.find((mm => {
-                let [xm] = mm;
-                return Qm.includes(xm)
+        tD = (0, cD.useRef)(null),
+        KD = ID.join();
+      (0, cD.useLayoutEffect)((() => {
+        const DD = tD.current;
+        tD.current = ID;
+        const ED = ID.filter((ED => DD && !DD.includes(ED)));
+        if (TD || 0 === ED.length) return;
+        const aD = YE.get(),
+          cD = ED.reduce(fE, aD),
+          mD = 1 === ED.length ? GD(ED[0], cD) : cD;
+        hE(mD, aD) || nD(mD)
+      }), [KD, TD]);
+      const HD = Object.fromEntries(ID.map((DD => [DD, uD(DD).close]))),
+        QD = lE(vD, ID),
+        rD = DD => LE(vD, DD.ids[0]).ids[0],
+        qD = function(DD) {
+          const ED = ED => DD[ED].flatMap((DD => DD.ids)),
+            aD = DD => {
+              const aD = ED(DD);
+              return aD.length > 0 ? gE.find((DD => {
+                let [ED] = DD;
+                return aD.includes(ED)
               }))[1] : "0px"
             },
-            am = xm("left").some((mm => "chat" !== mm));
+            cD = ED("left").some((DD => "chat" !== DD));
           return {
-            left: Qm("left"),
-            right: am ? `min(${Qm("right")}, calc(70% - ${Qm("left")}))` : Qm("right"),
-            top: Hx(xm("top")),
-            bottom: Hx(xm("bottom"))
+            left: aD("left"),
+            right: cD ? `min(${aD("right")}, calc(70% - ${aD("left")}))` : aD("right"),
+            top: OE(ED("top")),
+            bottom: OE(ED("bottom"))
           }
-        }(Gm),
-        Um = mm => Gm[mm].length > 0 && (0, Nm.jsx)(xQ, {
-          dock: mm,
-          groups: Gm[mm],
-          groupKey: fm,
-          size: hm[mm],
-          hostFor: Sm,
-          closers: sm,
-          worldExpanded: Qm,
-          movable: cm,
-          onPress: Jm,
-          consumeClick: km,
-          activate: zx,
-          hint: Vm
+        }(QD),
+        BD = DD => QD[DD].length > 0 && (0, JD.jsx)(Da, {
+          dock: DD,
+          groups: QD[DD],
+          groupKey: rD,
+          size: qD[DD],
+          hostFor: ND,
+          closers: HD,
+          worldExpanded: aD,
+          movable: sD,
+          onPress: WD,
+          consumeClick: AD,
+          activate: UE,
+          hint: FD
         });
-      return (0, Nm.jsxs)(Nm.Fragment, {
-        children: [Um("left"), (0, Nm.jsxs)("div", {
-          className: Am()("CodeEditorCentre", {
-            HoldsWorld: [...Gm.top, ...Gm.bottom].some((mm => mm.ids.includes("worldView")))
+      return (0, JD.jsxs)(JD.Fragment, {
+        children: [BD("left"), (0, JD.jsxs)("div", {
+          className: wD()("CodeEditorCentre", {
+            HoldsWorld: [...QD.top, ...QD.bottom].some((DD => DD.ids.includes("worldView")))
           }),
-          children: [Um("top"), (0, Nm.jsx)("div", {
+          children: [BD("top"), (0, JD.jsx)("div", {
             className: "CodeEditorCentreRow",
-            children: Xm
-          }), Um("bottom")]
-        }), Um("right"), tm && (0, Nm.jsx)(eQ, {
-          drag: tm
-        }), Km.map((mm => (0, rx.createPortal)(ym(mm).content, Sm(mm), mm)))]
+            children: mD
+          }), BD("bottom")]
+        }), BD("right"), bD && (0, JD.jsx)(ya, {
+          drag: bD
+        }), ID.map((DD => (0, tE.createPortal)(uD(DD).content, ND(DD), DD)))]
       })
     }
 
-    function oQ(mm) {
+    function Pa(DD) {
       let {
-        label: xm,
-        hint: Qm
-      } = mm;
-      return (0, Nm.jsxs)("span", {
+        label: ED,
+        hint: aD
+      } = DD;
+      return (0, JD.jsxs)("span", {
         className: "CodeEditorOptionText",
-        children: [(0, Nm.jsx)("span", {
-          children: xm
-        }), (0, Nm.jsx)("span", {
+        children: [(0, JD.jsx)("span", {
+          children: ED
+        }), (0, JD.jsx)("span", {
           className: "CodeEditorOptionHint",
-          children: Qm
+          children: aD
         })]
       })
     }
 
-    function SQ(mm) {
+    function Na(DD) {
       let {
-        label: xm,
-        hint: Qm,
-        checked: am,
-        onChange: Xm
-      } = mm;
-      return (0, Nm.jsxs)("label", {
+        label: ED,
+        hint: aD,
+        checked: cD,
+        onChange: mD
+      } = DD;
+      return (0, JD.jsxs)("label", {
         className: "CodeEditorMoreOptionsRow CodeEditorOptionSwitch",
-        children: [(0, Nm.jsx)(oQ, {
-          label: xm,
-          hint: Qm
-        }), (0, Nm.jsx)(Zx.c, {
-          checked: am,
-          onChange: mm => {
-            Xm(mm.target.checked)
+        children: [(0, JD.jsx)(Pa, {
+          label: ED,
+          hint: aD
+        }), (0, JD.jsx)(ME.d, {
+          checked: cD,
+          onChange: DD => {
+            mD(DD.target.checked)
           }
         })]
       })
     }
 
-    function TQ(mm) {
+    function Ga(DD) {
       let {
-        setting: xm,
-        label: Qm,
-        hint: am
-      } = mm;
-      const [Xm, Om] = (0, Sx.r)(xm);
-      return (0, Nm.jsx)(SQ, {
-        label: Qm,
-        hint: am,
-        checked: Xm,
-        onChange: Om
+        setting: ED,
+        label: aD,
+        hint: cD
+      } = DD;
+      const [mD, kD] = (0, NE.u)(ED);
+      return (0, JD.jsx)(Na, {
+        label: aD,
+        hint: cD,
+        checked: mD,
+        onChange: kD
       })
     }
 
-    function rQ() {
+    function ta() {
       const {
-        t: mm
-      } = (0, Zm.A)(), xm = (0, Ax.b)(), Qm = (0, Ax.c)();
-      return xm ? (0, Nm.jsx)(Nm.Fragment, {
-        children: ["logs", "errors"].map((am => {
-          var Xm;
-          const Om = tx.p[am],
-            nm = xm.state.rules.find((mm => mm.key === Om));
-          return nm ? (0, Nm.jsx)(SQ, {
-            label: mm("logs" === am ? "codeEditorConsole:logsInChat" : "codeEditorConsole:errorsInChat"),
-            hint: mm("codeEditorConsole:inChatHint"),
-            checked: null !== (Xm = Qm.get(Om)) && void 0 !== Xm ? Xm : !0 === nm.value,
-            onChange: mm => {
-              Qm.hold(Om, mm, xm.send({
+        t: DD
+      } = (0, MD.H)(), ED = (0, wE.b)(), aD = (0, wE.c)();
+      return ED ? (0, JD.jsx)(JD.Fragment, {
+        children: ["logs", "errors"].map((cD => {
+          var mD;
+          const kD = bE.q[cD],
+            TD = ED.state.rules.find((DD => DD.key === kD));
+          return TD ? (0, JD.jsx)(Na, {
+            label: DD("logs" === cD ? "codeEditorConsole:logsInChat" : "codeEditorConsole:errorsInChat"),
+            hint: DD("codeEditorConsole:inChatHint"),
+            checked: null !== (mD = aD.get(kD)) && void 0 !== mD ? mD : !0 === TD.value,
+            onChange: DD => {
+              aD.hold(kD, DD, ED.send({
                 type: "setRule",
-                key: Om,
-                value: mm
-              }, `rule:${Om}`))
+                key: kD,
+                value: DD
+              }, `rule:${kD}`))
             }
-          }, Om) : null
+          }, kD) : null
         }))
       }) : null
     }
 
-    function dQ() {
+    function Ka() {
       const {
-        t: mm
-      } = (0, Zm.A)(), {
-        reset: xm
-      } = AQ();
-      return xm ? (0, Nm.jsxs)("div", {
+        t: DD
+      } = (0, MD.H)(), {
+        reset: ED
+      } = wa();
+      return ED ? (0, JD.jsxs)("div", {
         className: "CodeEditorMoreOptionsRow",
-        children: [(0, Nm.jsx)(oQ, {
-          label: mm("codeEditorPanels:panelLayout"),
-          hint: mm("codeEditorPanels:panelLayoutHint")
-        }), (0, Nm.jsx)(Dm.g, {
+        children: [(0, JD.jsx)(Pa, {
+          label: DD("codeEditorPanels:panelLayout"),
+          hint: DD("codeEditorPanels:panelLayoutHint")
+        }), (0, JD.jsx)(jD.i, {
           className: "CodeEditorButton",
-          onClick: xm,
-          children: mm("codeEditorPanels:resetLayout")
+          onClick: ED,
+          children: DD("codeEditorPanels:resetLayout")
         })]
       }) : null
     }
 
-    function sQ(mm) {
+    function Ha(DD) {
       let {
-        engine: xm,
-        onSetEngine: Qm,
-        aiHints: am,
-        isWorldCode: Xm,
-        variation: Om
-      } = mm;
+        engine: ED,
+        onSetEngine: aD,
+        aiHints: cD,
+        isWorldCode: mD,
+        variation: kD
+      } = DD;
       const {
-        t: nm
-      } = (0, Zm.A)(), [gm] = (0, Sx.r)(Sx.g), {
-        answer: Ym,
-        hasPlayer: cm
-      } = (0, ox.h)(kx.l);
-      return (0, Nm.jsxs)("div", {
+        t: TD
+      } = (0, MD.H)(), [vD] = (0, NE.u)(NE.e), {
+        answer: nD,
+        hasPlayer: sD
+      } = (0, PE.i)(AE.h);
+      return (0, JD.jsxs)("div", {
         className: "CodeEditorMoreOptions",
-        children: [(0, Nm.jsx)(xx.c, {
-          children: nm("codeEditor:moreOptions")
-        }), xm && (0, Nm.jsx)(SQ, {
-          label: nm("codeEditorEngine:toggle"),
-          hint: nm("codeEditorEngine:toggleHint"),
-          checked: "ses" === xm,
-          onChange: mm => {
-            Qm(mm ? "ses" : "quickjs")
+        children: [(0, JD.jsx)(DE.e, {
+          children: TD("codeEditor:moreOptions")
+        }), ED && (0, JD.jsx)(Na, {
+          label: TD("codeEditorEngine:toggle"),
+          hint: TD("codeEditorEngine:toggleHint"),
+          checked: "ses" === ED,
+          onChange: DD => {
+            aD(DD ? "ses" : "quickjs")
           }
-        }), am && (0, Nm.jsx)(SQ, {
-          label: nm("codeEditorAiHints:toggle"),
-          hint: nm("codeEditorAiHints:toggleHint"),
-          checked: am.shown,
-          onChange: am.setShown
-        }), am && cm && (0, Nm.jsx)(SQ, {
-          label: nm("aiHelperSafetyCheck:toggle"),
-          hint: nm("aiHelperSafetyCheck:toggleHint"),
-          checked: !0 === Ym,
-          onChange: Tx.e
-        }), am && Sx.g.canChange && (0, Nm.jsx)(SQ, {
-          label: nm("codeEditorAiKeySafetyCheck:toggle"),
-          hint: nm("codeEditorAiKeySafetyCheck:toggleHint"),
-          checked: gm,
-          onChange: Tx.d
-        }), (0, Nm.jsx)(TQ, {
-          setting: Sx.l,
-          label: nm("codeEditorConsole:errorNotes"),
-          hint: nm("codeEditorConsole:errorNotesHint")
-        }), (0, Nm.jsx)(TQ, {
-          setting: Sx.p,
-          label: nm("codeEditorConsole:logNotes"),
-          hint: nm("codeEditorConsole:logNotesHint")
-        }), Xm && (0, Nm.jsx)(TQ, {
-          setting: Sx.q,
-          label: nm("codeEditorWhatRan:toggle"),
-          hint: nm("codeEditorWhatRan:toggleHint")
-        }), (0, Nm.jsx)(rQ, {}), (0, Nm.jsx)(dQ, {}), Om && (0, Nm.jsxs)("div", {
+        }), cD && (0, JD.jsx)(Na, {
+          label: TD("codeEditorAiHints:toggle"),
+          hint: TD("codeEditorAiHints:toggleHint"),
+          checked: cD.shown,
+          onChange: cD.setShown
+        }), cD && sD && (0, JD.jsx)(Na, {
+          label: TD("aiHelperSafetyCheck:toggle"),
+          hint: TD("aiHelperSafetyCheck:toggleHint"),
+          checked: !0 === nD,
+          onChange: GE.h
+        }), cD && NE.e.canChange && (0, JD.jsx)(Na, {
+          label: TD("codeEditorAiKeySafetyCheck:toggle"),
+          hint: TD("codeEditorAiKeySafetyCheck:toggleHint"),
+          checked: vD,
+          onChange: GE.d
+        }), (0, JD.jsx)(Ga, {
+          setting: NE.k,
+          label: TD("codeEditorConsole:errorNotes"),
+          hint: TD("codeEditorConsole:errorNotesHint")
+        }), (0, JD.jsx)(Ga, {
+          setting: NE.p,
+          label: TD("codeEditorConsole:logNotes"),
+          hint: TD("codeEditorConsole:logNotesHint")
+        }), mD && (0, JD.jsx)(Ga, {
+          setting: NE.q,
+          label: TD("codeEditorWhatRan:toggle"),
+          hint: TD("codeEditorWhatRan:toggleHint")
+        }), (0, JD.jsx)(ta, {}), (0, JD.jsx)(Ka, {}), kD && (0, JD.jsxs)("div", {
           className: "CodeEditorMoreOptionsRow",
-          children: [(0, Nm.jsx)(Jx.c, {
+          children: [(0, JD.jsx)(WE.i, {
             label: "codeEditor:variationLabel",
-            children: (0, Nm.jsx)(yx.b, {
+            children: (0, JD.jsx)(uE.c, {
               className: "CodeEditorVariationInput",
               maxLength: 32,
-              defaultValue: Om.name,
-              onValueChange: Om.setName,
-              onEnter: Om.reload
+              defaultValue: kD.name,
+              onValueChange: kD.setName,
+              onEnter: kD.reload
             })
-          }), (0, Nm.jsx)(Dm.G, {
+          }), (0, JD.jsx)(jD.G, {
             className: "CodeEditorButton",
-            onClick: Om.reload,
-            children: nm("codeEditor:reloadAsVariation")
+            onClick: kD.reload,
+            children: TD("codeEditor:reloadAsVariation")
           })]
         })]
       })
     }
-    var GQ = Qm(1809),
-      fQ = Qm(39508),
-      hQ = Qm(39515);
+    var Qa = aD(1883),
+      ra = aD(39822),
+      qa = aD(39829);
 
-    function UQ(mm) {
+    function Ba(DD) {
       let {
-        close: xm
-      } = mm;
+        close: ED
+      } = DD;
       const {
-        t: Qm
-      } = (0, Zm.A)(), am = [{
-        name: Qm("codeEditor:welcomeTutorial"),
+        t: aD
+      } = (0, MD.H)(), cD = [{
+        name: aD("codeEditor:welcomeTutorial"),
         tutorial: "welcome"
       }, {
-        name: Qm("codeEditor:docsOverviewTutorial"),
+        name: aD("codeEditor:docsOverviewTutorial"),
         tutorial: "docsOverview"
       }, {
-        name: Qm("codeEditorAiTutorial:tutorialName"),
+        name: aD("codeEditorAiTutorial:tutorialName"),
         tutorial: "aiHelperOverview"
       }];
-      return (0, Nm.jsxs)("div", {
+      return (0, JD.jsxs)("div", {
         className: "PromptGenericPopup CodeEditorTutorialsPopup",
-        children: [(0, Nm.jsx)(xx.c, {
-          children: Qm("codeEditor:tutorialsTitle")
-        }), (0, Nm.jsx)("div", {
+        children: [(0, JD.jsx)(DE.e, {
+          children: aD("codeEditor:tutorialsTitle")
+        }), (0, JD.jsx)("div", {
           className: "CodeEditorTutorialsList",
-          children: am.map((mm => (0, Nm.jsx)(Dm.f, {
+          children: cD.map((DD => (0, JD.jsx)(jD.h, {
             className: "CodeEditorTutorialsListButton",
             onClick: () => {
-              xm(), (0, hQ.G)(mm.tutorial)
+              ED(), (0, qa.K)(DD.tutorial)
             },
-            children: mm.name
-          }, mm.tutorial)))
+            children: DD.name
+          }, DD.tutorial)))
         })]
       })
     }
-    var NQ = Qm(32);
+    var Ja = aD(44);
 
-    function wQ() {
+    function Ra() {
       const {
-        t: mm
-      } = (0, Zm.A)();
-      return (0, Nm.jsxs)("div", {
+        t: DD
+      } = (0, MD.H)();
+      return (0, JD.jsxs)("div", {
         className: "WinterGameJamDescription",
-        children: [(0, Nm.jsx)("p", {
-          children: mm("winterGameJam:enter")
-        }), (0, Nm.jsx)("p", {
-          children: mm("winterGameJam:prize")
+        children: [(0, JD.jsx)("p", {
+          children: DD("winterGameJam:enter")
+        }), (0, JD.jsx)("p", {
+          children: DD("winterGameJam:prize")
         })]
       })
     }
-    const IQ = "winterGameJamPopupShown",
-      EQ = ["welcome", "docsOverview", "aiHelperOverview"];
+    const Xa = "winterGameJamPopupShown",
+      oa = ["welcome", "docsOverview", "aiHelperOverview"];
 
-    function BQ(mm) {
+    function La(DD) {
       let {
-        onExport: xm
-      } = mm;
+        onExport: ED
+      } = DD;
       const {
-        t: Qm
-      } = (0, Zm.A)(), Xm = (0, am.useRef)(null), Om = (0, am.useRef)(xm);
-      Om.current = xm;
-      const nm = () => {
-        NQ.f.setItem(IQ, !0), Xm.current = function(mm) {
+        t: aD
+      } = (0, MD.H)(), mD = (0, cD.useRef)(null), kD = (0, cD.useRef)(ED);
+      kD.current = ED;
+      const TD = () => {
+        Ja.h.setItem(Xa, !0), mD.current = function(DD) {
           let {
-            onPublish: xm
-          } = mm;
-          return hm.NotificationProvider.showCustomPopup({
-            body: mm => (0, Nm.jsx)(fm.j, {
+            onPublish: ED
+          } = DD;
+          return qD.NotificationProvider.showCustomPopup({
+            body: DD => (0, JD.jsx)(rD.k, {
               className: "WinterGameJamPopup",
               title: "winterGameJam:title",
-              subtitle: (0, Nm.jsx)(wQ, {}),
+              subtitle: (0, JD.jsx)(Ra, {}),
               confirm: {
                 text: "winterGameJam:publish",
                 onClick: () => {
-                  mm(), xm()
+                  DD(), ED()
                 }
               }
             }),
             unlockPointerKey: "winterGameJam",
-            middleScreenPopupContainerClassName: im.b
+            middleScreenPopupContainerClassName: fD.e
           })
         }({
           onPublish: () => {
-            Om.current("Holiday")
+            kD.current("Holiday")
           }
         })
       };
-      return (0, am.useEffect)((() => {
-        const mm = () => {
-          !0 === NQ.f.getItem(IQ) || EQ.some((mm => null !== (0, hQ.q)(mm))) || hm.NotificationProvider.hasPopup() || nm()
+      return (0, cD.useEffect)((() => {
+        const DD = () => {
+          !0 === Ja.h.getItem(Xa) || oa.some((DD => null !== (0, qa.o)(DD))) || qD.NotificationProvider.hasPopup() || TD()
         };
-        let xm = setTimeout(mm, 0);
-        const Qm = () => {
-            clearTimeout(xm), xm = setTimeout(mm, 0)
+        let ED = setTimeout(DD, 0);
+        const aD = () => {
+            clearTimeout(ED), ED = setTimeout(DD, 0)
           },
-          am = (0, hQ.H)(Qm),
-          Om = hm.NotificationProvider.subscribePopupChanges(Qm);
+          cD = (0, qa.N)(aD),
+          kD = qD.NotificationProvider.subscribePopupChanges(aD);
         return () => {
-          var mm;
-          clearTimeout(xm), am(), Om(), null === (mm = Xm.current) || void 0 === mm || mm.tearDownNotification()
+          var DD;
+          clearTimeout(ED), cD(), kD(), null === (DD = mD.current) || void 0 === DD || DD.tearDownNotification()
         }
-      }), []), (0, Nm.jsxs)(Dm.f, {
+      }), []), (0, JD.jsxs)(jD.h, {
         className: "CodeEditorButton WinterGameJamButton",
-        ariaLabel: Qm("winterGameJam:button"),
-        onClick: nm,
-        children: [(0, Nm.jsx)(Gm.d, {
+        ariaLabel: aD("winterGameJam:button"),
+        onClick: TD,
+        children: [(0, JD.jsx)(QD.e, {
           name: "snowflake"
-        }), (0, Nm.jsx)("span", {
+        }), (0, JD.jsx)("span", {
           className: "WinterGameJamButtonLabel",
-          children: Qm("winterGameJam:button")
+          children: aD("winterGameJam:button")
         })]
       })
     }
-    var pQ = Qm(765),
-      lQ = Qm(2653),
-      MQ = Qm(42701),
-      iQ = Qm(3898);
-    const WQ = (0, am.forwardRef)((function(mm, xm) {
+    var xa = aD(759),
+      ia = aD(2729),
+      za = aD(43059),
+      fa = aD(3933);
+    const la = (0, cD.forwardRef)((function(DD, ED) {
       let {
-        value: Qm,
-        onChange: am,
-        onSubmit: Xm,
-        placeholder: Om,
-        maxLength: nm,
-        rows: gm = 2,
-        allowNewLines: Ym = !1,
-        onKeyDown: cm,
-        before: Km
-      } = mm;
+        value: aD,
+        onChange: cD,
+        onSubmit: mD,
+        placeholder: kD,
+        maxLength: TD,
+        rows: vD = 2,
+        allowNewLines: nD = !1,
+        onKeyDown: sD,
+        before: ID
+      } = DD;
       const {
-        t: ym
-      } = (0, Zm.A)(), em = "" !== Qm.trim(), Fm = () => {
-        em && Xm()
+        t: uD
+      } = (0, MD.H)(), yD = "" !== aD.trim(), SD = () => {
+        yD && mD()
       };
-      return (0, Nm.jsxs)("div", {
+      return (0, JD.jsxs)("div", {
         className: "PanelPromptInputRow",
-        children: [Km, (0, Nm.jsx)("textarea", {
-          ref: xm,
+        children: [ID, (0, JD.jsx)("textarea", {
+          ref: ED,
           className: "PanelPromptInput",
-          value: Qm,
-          maxLength: nm,
-          rows: gm,
-          placeholder: Om,
+          value: aD,
+          maxLength: TD,
+          rows: vD,
+          placeholder: kD,
           spellCheck: !1,
           autoComplete: "off",
-          onChange: mm => {
-            am(Ym ? mm.target.value : mm.target.value.replace(/\r?\n/g, " "))
+          onChange: DD => {
+            cD(nD ? DD.target.value : DD.target.value.replace(/\r?\n/g, " "))
           },
-          onKeyDown: mm => {
-            (0, DQ.c)(mm.nativeEvent) ? mm.stopPropagation(): "Escape" !== mm.key && (mm.stopPropagation(), null === cm || void 0 === cm || cm(mm), mm.defaultPrevented || "Enter" !== mm.key || Ym && mm.shiftKey || (mm.preventDefault(), Fm()))
+          onKeyDown: DD => {
+            (0, ja.b)(DD.nativeEvent) ? DD.stopPropagation(): "Escape" !== DD.key && (DD.stopPropagation(), null === sD || void 0 === sD || sD(DD), DD.defaultPrevented || "Enter" !== DD.key || nD && DD.shiftKey || (DD.preventDefault(), SD()))
           }
-        }), (0, Nm.jsx)(Dm.f, {
+        }), (0, JD.jsx)(jD.h, {
           className: "PanelPromptSend",
-          disabled: !em,
-          onClick: Fm,
-          ariaLabel: ym("codeEditorPanels:send"),
-          children: (0, Nm.jsx)(Gm.d, {
+          disabled: !yD,
+          onClick: SD,
+          ariaLabel: uD("codeEditorPanels:send"),
+          children: (0, JD.jsx)(QD.e, {
             name: "arrow-up"
           })
         })]
       })
     }));
 
-    function jQ(mm) {
+    function ha(DD) {
       let {
-        inputRef: xm
-      } = mm;
+        inputRef: ED
+      } = DD;
       const {
-        t: Qm
-      } = (0, Zm.A)(), {
-        messages: Xm,
-        reportedPlayers: Om,
-        channel: nm
-      } = (0, iQ.i)(), [gm, Ym] = (0, am.useState)(""), cm = (0, am.useRef)({
+        t: aD
+      } = (0, MD.H)(), {
+        messages: mD,
+        reportedPlayers: kD,
+        channel: TD
+      } = (0, fa.k)(), [vD, nD] = (0, cD.useState)(""), sD = (0, cD.useRef)({
         stepsBack: 0,
         text: ""
       });
-      return (0, Nm.jsxs)("div", {
+      return (0, JD.jsxs)("div", {
         className: "CodeEditorChatPanel",
         "data-replay-redact": !0,
-        children: [(0, Nm.jsx)("div", {
+        children: [(0, JD.jsx)("div", {
           className: "CodeEditorChatHeader",
           "data-panel-drag": !0,
-          children: (0, Nm.jsx)("span", {
+          children: (0, JD.jsx)("span", {
             className: "CodeEditorChatTitle",
-            children: Qm("codeEditorChat:title")
+            children: aD("codeEditorChat:title")
           })
-        }), 0 === Xm.length ? (0, Nm.jsx)("div", {
+        }), 0 === mD.length ? (0, JD.jsx)("div", {
           className: "CodeEditorChatEmpty",
-          children: Qm("codeEditorChat:empty")
-        }) : (0, Nm.jsx)("div", {
+          children: aD("codeEditorChat:empty")
+        }) : (0, JD.jsx)("div", {
           className: "ChatMessages CodeEditorChatMessages",
-          children: (0, Nm.jsx)(MQ.d, {
-            messages: Xm,
-            reportedPlayers: Om
+          children: (0, JD.jsx)(za.d, {
+            messages: mD,
+            reportedPlayers: kD
           })
-        }), (0, Nm.jsx)(WQ, {
-          ref: xm,
-          value: gm,
-          onChange: Ym,
+        }), (0, JD.jsx)(la, {
+          ref: ED,
+          value: vD,
+          onChange: nD,
           onSubmit: () => {
-            (0, iQ.h)(gm), Ym(""), cm.current = {
+            (0, fa.i)(vD), nD(""), sD.current = {
               stepsBack: 0,
               text: ""
             }
           },
-          maxLength: sm.vc,
+          maxLength: HD.Hc,
           rows: 1,
-          placeholder: nm ? Qm("touchOnly" === (0, pQ.c)() ? "codeEditorChat:channelPlaceholderTouch" : "codeEditorChat:channelPlaceholder", {
-            channel: nm.channelName
-          }) : Qm("codeEditorChat:placeholder"),
-          before: nm && (0, Nm.jsx)("button", {
+          placeholder: TD ? aD("touchOnly" === (0, xa.d)() ? "codeEditorChat:channelPlaceholderTouch" : "codeEditorChat:channelPlaceholder", {
+            channel: TD.channelName
+          }) : aD("codeEditorChat:placeholder"),
+          before: TD && (0, JD.jsx)("button", {
             type: "button",
             className: "CodeEditorChatChannel",
             style: {
-              backgroundColor: nm.elementBgColor
+              backgroundColor: TD.elementBgColor
             },
             onClick: () => {
-              iQ.b.selectNextChannel(), xm.current.focus()
+              fa.d.selectNextChannel(), ED.current.focus()
             },
-            children: (0, Nm.jsx)(lQ.b, {
-              text: nm.elementContent
+            children: (0, JD.jsx)(ia.c, {
+              text: TD.elementContent
             })
           }),
-          onKeyDown: mm => {
-            const xm = gm === cm.current.text;
-            if ("ArrowUp" !== mm.key && "ArrowDown" !== mm.key || !xm && "" !== gm) "Tab" === mm.key && !mm.shiftKey && nm && (mm.preventDefault(), iQ.b.selectNextChannel());
+          onKeyDown: DD => {
+            const ED = vD === sD.current.text;
+            if ("ArrowUp" !== DD.key && "ArrowDown" !== DD.key || !ED && "" !== vD) "Tab" === DD.key && !DD.shiftKey && TD && (DD.preventDefault(), fa.d.selectNextChannel());
             else {
-              mm.preventDefault();
-              const Qm = xm ? cm.current.stepsBack : 0;
-              cm.current = (0, iQ.g)(Qm + ("ArrowUp" === mm.key ? 1 : -1)), Ym(cm.current.text)
+              DD.preventDefault();
+              const aD = ED ? sD.current.stepsBack : 0;
+              sD.current = (0, fa.h)(aD + ("ArrowUp" === DD.key ? 1 : -1)), nD(sD.current.text)
             }
           }
         })]
       })
     }
-    var qQ = Qm(16),
-      zQ = Qm(2659),
-      LQ = Qm(1588);
-    class CQ {
-      constructor(mm, xm, Qm) {
-        this.measure = mm, this.apply = xm, this.now = Qm, this.last = null, this.resizedAt = -1 / 0, this.resizing = !1, this.stretchedAt = null
+    var Ya = aD(25),
+      Ua = aD(2734),
+      pa = aD(1656);
+    class ga {
+      constructor(DD, ED, aD) {
+        this.measure = DD, this.apply = ED, this.now = aD, this.last = null, this.resizedAt = -1 / 0, this.resizing = !1, this.stretchedAt = null
       }
       get rect() {
-        var mm, xm;
-        return null !== (mm = null === (xm = this.last) || void 0 === xm ? void 0 : xm.rect) && void 0 !== mm ? mm : null
+        var DD, ED;
+        return null !== (DD = null === (ED = this.last) || void 0 === ED ? void 0 : ED.rect) && void 0 !== DD ? DD : null
       }
       sync() {
-        const mm = function(mm) {
-          const xm = Math.round(mm.left),
-            Qm = Math.round(mm.top);
+        const DD = function(DD) {
+          const ED = Math.round(DD.left),
+            aD = Math.round(DD.top);
           return {
-            left: xm,
-            top: Qm,
-            width: Math.round(mm.right) - xm,
-            height: Math.round(mm.bottom) - Qm
+            left: ED,
+            top: aD,
+            width: Math.round(DD.right) - ED,
+            height: Math.round(DD.bottom) - aD
           }
         }(this.measure());
-        if (mm.width <= 0 || mm.height <= 0) return;
-        const xm = this.now(),
-          Qm = this.last;
-        let am = {
-          width: mm.width,
-          height: mm.height
+        if (DD.width <= 0 || DD.height <= 0) return;
+        const ED = this.now(),
+          aD = this.last;
+        let cD = {
+          width: DD.width,
+          height: DD.height
         };
-        null === Qm || mm.width === Qm.rect.width && mm.height === Qm.rect.height || (this.resizing = xm - this.resizedAt < 100, this.resizedAt = xm);
-        const Xm = null !== Qm && this.resizing && xm - this.resizedAt < 100 && (mm.width !== Qm.bufferSize.width || mm.height !== Qm.bufferSize.height);
-        Xm && (this.stretchedAt ??= xm), Xm && xm - this.stretchedAt < 250 ? am = Qm.bufferSize : this.stretchedAt = null;
-        const Om = {
-          rect: mm,
-          bufferSize: am
+        null === aD || DD.width === aD.rect.width && DD.height === aD.rect.height || (this.resizing = ED - this.resizedAt < 100, this.resizedAt = ED);
+        const mD = null !== aD && this.resizing && ED - this.resizedAt < 100 && (DD.width !== aD.bufferSize.width || DD.height !== aD.bufferSize.height);
+        mD && (this.stretchedAt ??= ED), mD && ED - this.stretchedAt < 250 ? cD = aD.bufferSize : this.stretchedAt = null;
+        const kD = {
+          rect: DD,
+          bufferSize: cD
         };
-        var nm, gm;
-        null !== Qm && (gm = Om, (nm = Qm).rect.left === gm.rect.left && nm.rect.top === gm.rect.top && nm.rect.width === gm.rect.width && nm.rect.height === gm.rect.height && nm.bufferSize.width === gm.bufferSize.width && nm.bufferSize.height === gm.bufferSize.height) || (this.last = Om, this.apply(Om))
+        var TD, vD;
+        null !== aD && (vD = kD, (TD = aD).rect.left === vD.rect.left && TD.rect.top === vD.rect.top && TD.rect.width === vD.rect.width && TD.rect.height === vD.rect.height && TD.bufferSize.width === vD.bufferSize.width && TD.bufferSize.height === vD.bufferSize.height) || (this.last = kD, this.apply(kD))
       }
       stop() {
         null !== this.last && (this.last = null, this.apply(null))
       }
     }
 
-    function RQ(mm) {
+    function Za(DD) {
       const {
-        style: xm
+        style: ED
       } = document.documentElement;
-      for (const [Qm, am] of [
-          ["--worldViewLeft", null === mm || void 0 === mm ? void 0 : mm.left],
-          ["--worldViewTop", null === mm || void 0 === mm ? void 0 : mm.top],
-          ["--worldViewWidth", null === mm || void 0 === mm ? void 0 : mm.width],
-          ["--worldViewHeight", null === mm || void 0 === mm ? void 0 : mm.height]
-        ]) void 0 === am ? xm.removeProperty(Qm) : xm.setProperty(Qm, `${am}px`)
+      for (const [aD, cD] of [
+          ["--worldViewLeft", null === DD || void 0 === DD ? void 0 : DD.left],
+          ["--worldViewTop", null === DD || void 0 === DD ? void 0 : DD.top],
+          ["--worldViewWidth", null === DD || void 0 === DD ? void 0 : DD.width],
+          ["--worldViewHeight", null === DD || void 0 === DD ? void 0 : DD.height]
+        ]) void 0 === cD ? ED.removeProperty(aD) : ED.setProperty(aD, `${cD}px`)
     }
-    var HQ = Qm(1582);
+    var Oa = aD(1645);
 
-    function ma(mm) {
-      return (0, HQ.x)().some((xm => xm !== mm))
-    }
-
-    function xa(mm, xm) {
-      return mm.map((mm => xm ? String(mm) : mm.toFixed(1))).join(", ")
+    function da(DD) {
+      return (0, Oa.q)().some((ED => ED !== DD))
     }
 
-    function Qa(mm) {
+    function Dc(DD, ED) {
+      return DD.map((DD => ED ? String(DD) : DD.toFixed(1))).join(", ")
+    }
+
+    function Ec(DD) {
       let {
-        freeCamera: xm,
-        picking: Qm,
-        hovered: Xm
-      } = mm;
+        freeCamera: ED,
+        picking: aD,
+        hovered: mD
+      } = DD;
       const {
-        t: Om
-      } = (0, Zm.A)(), nm = (0, am.useRef)(null), Ym = (0, am.useRef)(null);
-      return (0, am.useEffect)((() => {
-        const mm = (mm, xm) => {
-            mm.textContent !== xm && (mm.textContent = xm)
+        t: kD
+      } = (0, MD.H)(), TD = (0, cD.useRef)(null), nD = (0, cD.useRef)(null);
+      return (0, cD.useEffect)((() => {
+        const DD = (DD, ED) => {
+            DD.textContent !== ED && (DD.textContent = ED)
           },
-          Qm = () => {
-            const Qm = xm ? gm.gameBridge.lookup("freeCameraPos", null) : null;
-            mm(nm.current, xa(null !== Qm && void 0 !== Qm ? Qm : gm.gameBridge.lookup("localPos", null), !1));
-            const am = gm.gameBridge.lookup("targetedBlockPos", null);
-            mm(Ym.current, am ? xa(am, !0) : "-")
+          aD = () => {
+            const aD = ED ? vD.gameBridge.lookup("freeCameraPos", null) : null;
+            DD(TD.current, Dc(null !== aD && void 0 !== aD ? aD : vD.gameBridge.lookup("localPos", null), !1));
+            const cD = vD.gameBridge.lookup("targetedBlockPos", null);
+            DD(nD.current, cD ? Dc(cD, !0) : "-")
           };
-        return Qm(), (0, LQ.qb)(Qm)
-      }), [xm]), (0, Nm.jsxs)("div", {
+        return aD(), (0, pa.ub)(aD)
+      }), [ED]), (0, JD.jsxs)("div", {
         className: "WorldPanelCoordinates",
-        children: [(0, Nm.jsx)("span", {
+        children: [(0, JD.jsx)("span", {
           className: "WorldPanelCoordsLabel",
-          children: Om(xm ? "codeEditorWorld:camera" : "codeEditorWorld:position")
-        }), (0, Nm.jsx)("span", {
-          ref: nm
-        }), (0, Nm.jsx)("span", {
+          children: kD(ED ? "codeEditorWorld:camera" : "codeEditorWorld:position")
+        }), (0, JD.jsx)("span", {
+          ref: TD
+        }), (0, JD.jsx)("span", {
           className: "WorldPanelCoordsLabel",
-          children: Om("codeEditorWorld:lookingAt")
-        }), (0, Nm.jsx)("span", {
-          ref: Ym,
-          hidden: Qm
-        }), Qm && (0, Nm.jsxs)(Nm.Fragment, {
-          children: [(0, Nm.jsx)("span", {
-            children: Xm ? xa(Xm.pos, !0) : "-"
-          }), Xm && (0, Nm.jsx)("span", {
+          children: kD("codeEditorWorld:lookingAt")
+        }), (0, JD.jsx)("span", {
+          ref: nD,
+          hidden: aD
+        }), aD && (0, JD.jsxs)(JD.Fragment, {
+          children: [(0, JD.jsx)("span", {
+            children: mD ? Dc(mD.pos, !0) : "-"
+          }), mD && (0, JD.jsx)("span", {
             className: "WorldPanelCoordsName",
-            children: Xm.name
+            children: mD.name
           })]
         })]
       })
     }
-    var aa = Qm(42992),
-      Xa = Qm(1963);
+    var ac = aD(43348),
+      cc = aD(2036);
 
-    function Oa(mm) {
-      const xm = mm.currentTarget.getBoundingClientRect();
+    function mc(DD) {
+      const ED = DD.currentTarget.getBoundingClientRect();
       return {
-        x: (mm.clientX - xm.left) / xm.width,
-        y: (mm.clientY - xm.top) / xm.height
+        x: (DD.clientX - ED.left) / ED.width,
+        y: (DD.clientY - ED.top) / ED.height
       }
     }
 
-    function na(mm) {
-      const [xm, Qm] = (0, am.useState)(!1), [Xm, Om] = (0, am.useState)(null), nm = (0, am.useRef)(null);
-      (0, am.useEffect)((() => {
-        if (!xm) return;
-        let mm = null,
-          Qm = null,
-          am = 1 / 0;
-        const Xm = (0, LQ.lb)((xm => {
-          am += xm;
-          const Xm = nm.current;
-          if (Xm === Qm && am < 100) return;
-          Qm = Xm, am = 0;
-          const Ym = Xm && gm.gameBridge.lookup("blockAtViewPoint", Xm);
-          var cm, Km;
-          (cm = Ym) === (Km = mm) || null !== cm && null !== Km && cm.name === Km.name && (0, aa.e)(cm.pos, Km.pos) && (0, aa.e)(cm.normal, Km.normal) || (mm = Ym, Om(Ym), gm.gameBridge.send("setBlockHighlight", Ym))
+    function kc(DD) {
+      const [ED, aD] = (0, cD.useState)(!1), [mD, kD] = (0, cD.useState)(null), TD = (0, cD.useRef)(null);
+      (0, cD.useEffect)((() => {
+        if (!ED) return;
+        let DD = null,
+          aD = null,
+          cD = 1 / 0;
+        const mD = (0, pa.pb)((ED => {
+          cD += ED;
+          const mD = TD.current;
+          if (mD === aD && cD < 100) return;
+          aD = mD, cD = 0;
+          const nD = mD && vD.gameBridge.lookup("blockAtViewPoint", mD);
+          var sD, ID;
+          (sD = nD) === (ID = DD) || null !== sD && null !== ID && sD.name === ID.name && (0, ac.d)(sD.pos, ID.pos) && (0, ac.d)(sD.normal, ID.normal) || (DD = nD, kD(nD), vD.gameBridge.send("setBlockHighlight", nD))
         }));
         return () => {
-          Xm(), null !== mm && gm.gameBridge.send("setBlockHighlight", null), Om(null)
+          mD(), null !== DD && vD.gameBridge.send("setBlockHighlight", null), kD(null)
         }
-      }), [xm]);
-      const Ym = (0, am.useCallback)((() => {
-        Qm(!1)
+      }), [ED]);
+      const nD = (0, cD.useCallback)((() => {
+        aD(!1)
       }), []);
-      uQ(xm, Ym);
-      const cm = am => {
-          if (!xm) return;
-          const Xm = gm.gameBridge.lookup("blockAtViewPoint", Oa(am));
-          null !== Xm && (Qm(!1), mm(Xm.pos))
+      Va(ED, nD);
+      const sD = cD => {
+          if (!ED) return;
+          const mD = vD.gameBridge.lookup("blockAtViewPoint", mc(cD));
+          null !== mD && (aD(!1), DD(mD.pos))
         },
-        Km = xm ? (0, Xa.e)(cm, "pointerup") : null,
-        ym = {
-          onPointerDown: mm => {
-            null === Km || void 0 === Km || Km.onPointerDown(mm)
+        ID = ED ? (0, cc.g)(sD, "pointerup") : null,
+        uD = {
+          onPointerDown: DD => {
+            null === ID || void 0 === ID || ID.onPointerDown(DD)
           },
-          onPointerMove: mm => {
-            nm.current = Oa(mm)
+          onPointerMove: DD => {
+            TD.current = mc(DD)
           },
           onPointerLeave: () => {
-            nm.current = null
+            TD.current = null
           },
-          onPointerUp: null === Km || void 0 === Km ? void 0 : Km.onPointerUp,
-          onClick: mm => {
-            "pointerType" in mm.nativeEvent && "touch" === mm.nativeEvent.pointerType || cm(mm)
+          onPointerUp: null === ID || void 0 === ID ? void 0 : ID.onPointerUp,
+          onClick: DD => {
+            "pointerType" in DD.nativeEvent && "touch" === DD.nativeEvent.pointerType || sD(DD)
           }
         };
       return {
-        picking: xm,
-        setPicking: Qm,
-        hovered: Xm,
-        slotHandlers: ym
+        picking: ED,
+        setPicking: aD,
+        hovered: mD,
+        slotHandlers: uD
       }
     }
 
-    function ga(mm) {
-      gm.gameBridge.send("setFreeCameraMovesFly", mm)
+    function Tc(DD) {
+      vD.gameBridge.send("setFreeCameraMovesFly", DD)
     }
 
-    function Ya(mm) {
+    function vc(DD) {
       let {
-        shown: xm,
-        inView: Qm,
-        setShown: Xm,
-        canInsertCode: gm,
-        unlock: Ym
-      } = mm;
+        shown: ED,
+        inView: aD,
+        setShown: mD,
+        canInsertCode: vD,
+        unlock: nD
+      } = DD;
       const {
-        t: cm
-      } = (0, Zm.A)(), {
-        isTouchScreen: ym
-      } = (0, qQ.s)(["isTouchScreen"]), em = (0, am.useRef)(null), Fm = (0, am.useCallback)((() => {
-        var mm;
-        null === (mm = em.current.closest(".CodeEditorBg").querySelector(".cm-content")) || void 0 === mm || mm.focus()
+        t: sD
+      } = (0, MD.H)(), {
+        isTouchScreen: uD
+      } = (0, Ya.n)(["isTouchScreen"]), yD = (0, cD.useRef)(null), SD = (0, cD.useCallback)((() => {
+        var DD;
+        null === (DD = yD.current.closest(".CodeEditorBg").querySelector(".cm-content")) || void 0 === DD || DD.focus()
       }), []), {
-        control: bm,
-        take: um,
-        release: Pm,
-        blocked: tm
-      } = function(mm, xm) {
-        const [Qm, Xm] = (0, am.useState)("none"), Om = (0, am.useRef)("none"), [gm, Ym] = (0, am.useState)(!1), cm = mm => {
-          Om.current = mm, Xm(mm)
-        }, Km = (0, am.useCallback)((() => {
-          const Qm = Om.current;
-          "none" !== Qm && (cm("none"), (0, HQ.D)(xm.request), "mouse" === Qm && mm())
-        }), [mm, xm]), ym = (0, am.useCallback)((mm => {
-          ma(xm.request) ? Ym(!0) : (cm("mouse" === mm && "touchOnly" !== (0, pQ.c)() ? "mouse" : "touch"), (0, HQ.B)(xm.request))
-        }), [xm]);
-        return (0, nm.d)("pointerLockUpdate", (mm => {
-          mm && "touch" === Om.current && "touchOnly" !== (0, pQ.c)() ? cm("mouse") : mm || "mouse" !== Om.current || Km()
-        })), (0, am.useEffect)((() => {
-          if (!gm) return;
-          const mm = () => {
-            ma(xm.request) || Ym(!1)
+        control: CD,
+        take: VD,
+        release: eD,
+        blocked: bD
+      } = function(DD, ED) {
+        const [aD, mD] = (0, cD.useState)("none"), kD = (0, cD.useRef)("none"), [vD, nD] = (0, cD.useState)(!1), sD = DD => {
+          kD.current = DD, mD(DD)
+        }, ID = (0, cD.useCallback)((() => {
+          const aD = kD.current;
+          "none" !== aD && (sD("none"), (0, Oa.v)(ED.request), "mouse" === aD && DD())
+        }), [DD, ED]), uD = (0, cD.useCallback)((DD => {
+          da(ED.request) ? nD(!0) : (sD("mouse" === DD && "touchOnly" !== (0, xa.d)() ? "mouse" : "touch"), (0, Oa.s)(ED.request))
+        }), [ED]);
+        return (0, TD.e)("pointerLockUpdate", (DD => {
+          DD && "touch" === kD.current && "touchOnly" !== (0, xa.d)() ? sD("mouse") : DD || "mouse" !== kD.current || ID()
+        })), (0, cD.useEffect)((() => {
+          if (!vD) return;
+          const DD = () => {
+            da(ED.request) || nD(!1)
           };
-          return mm(), (0, HQ.q)(mm)
-        }), [gm, xm]), uQ("none" !== Qm, Km), (0, am.useEffect)((() => {
-          if ("none" === Qm) return;
-          const mm = mm => {
-            (0, DQ.g)(mm.target) && Km()
+          return DD(), (0, Oa.l)(DD)
+        }), [vD, ED]), Va("none" !== aD, ID), (0, cD.useEffect)((() => {
+          if ("none" === aD) return;
+          const DD = DD => {
+            (0, ja.h)(DD.target) && ID()
           };
-          return document.addEventListener("focusin", mm), () => {
-            document.removeEventListener("focusin", mm)
+          return document.addEventListener("focusin", DD), () => {
+            document.removeEventListener("focusin", DD)
           }
-        }), [Qm, Km]), (0, am.useEffect)((() => (document.addEventListener("pointerlockerror", Km), () => {
-          document.removeEventListener("pointerlockerror", Km)
-        })), [Km]), (0, am.useEffect)((() => () => {
-          "none" !== Om.current && xm.wanted() && (0, HQ.D)(xm.request)
-        }), [xm]), {
-          control: Qm,
-          take: ym,
-          release: Km,
-          blocked: gm
+        }), [aD, ID]), (0, cD.useEffect)((() => (document.addEventListener("pointerlockerror", ID), () => {
+          document.removeEventListener("pointerlockerror", ID)
+        })), [ID]), (0, cD.useEffect)((() => () => {
+          "none" !== kD.current && ED.wanted() && (0, Oa.v)(ED.request)
+        }), [ED]), {
+          control: aD,
+          take: uD,
+          release: ID,
+          blocked: vD
         }
-      }(Fm, Ym), Jm = (0, dx.k)(sx.f);
-      (0, am.useEffect)((() => {
-        "touch" !== bm || "shown" !== xm || Jm ? "none" === bm && "expanded" === xm && Xm("shown") : Xm("expanded")
-      }), [bm, Jm]),
-      function(mm, xm, Qm) {
-        const Xm = (0, am.useRef)(xm);
-        Xm.current = xm;
-        const Om = (0, am.useRef)(null);
-        (0, am.useLayoutEffect)((() => {
-          if (!Qm) return;
-          const xm = new CQ((() => mm.current.getBoundingClientRect()), (mm => {
-            var xm;
-            "none" !== Xm.current && RQ(null !== (xm = null === mm || void 0 === mm ? void 0 : mm.rect) && void 0 !== xm ? xm : null), (0, LQ.vb)().setGameView(mm)
+      }(SD, nD), WD = (0, KE.k)(HE.e);
+      (0, cD.useEffect)((() => {
+        "touch" !== CD || "shown" !== ED || WD ? "none" === CD && "expanded" === ED && mD("shown") : mD("expanded")
+      }), [CD, WD]),
+      function(DD, ED, aD) {
+        const mD = (0, cD.useRef)(ED);
+        mD.current = ED;
+        const kD = (0, cD.useRef)(null);
+        (0, cD.useLayoutEffect)((() => {
+          if (!aD) return;
+          const ED = new ga((() => DD.current.getBoundingClientRect()), (DD => {
+            var ED;
+            "none" !== mD.current && Za(null !== (ED = null === DD || void 0 === DD ? void 0 : DD.rect) && void 0 !== ED ? ED : null), (0, pa.zb)().setGameView(DD)
           }), (() => performance.now()));
-          Om.current = xm, xm.sync();
-          const am = (0, LQ.ib)((() => {
-            xm.sync()
+          kD.current = ED, ED.sync();
+          const cD = (0, pa.ob)((() => {
+            ED.sync()
           }));
           return () => {
-            am(), qQ.e.set({
+            cD(), Ya.d.set({
               worldPanelHud: null
-            }), xm.stop(), Om.current = null
+            }), ED.stop(), kD.current = null
           }
-        }), [mm, Qm]), (0, am.useLayoutEffect)((() => {
-          const mm = Om.current;
-          mm && (mm.sync(), RQ("none" === xm ? null : mm.rect), qQ.e.set({
-            worldPanelHud: xm
+        }), [DD, aD]), (0, cD.useLayoutEffect)((() => {
+          const DD = kD.current;
+          DD && (DD.sync(), Za("none" === ED ? null : DD.rect), Ya.d.set({
+            worldPanelHud: ED
           }))
-        }), [xm, Qm])
-      }(em, "touch" === bm ? "touchControls" : "none", Qm), (0, am.useEffect)((() => {
-        Qm || Pm()
-      }), [Qm, Pm]);
+        }), [ED, aD])
+      }(yD, "touch" === CD ? "touchControls" : "none", aD), (0, cD.useEffect)((() => {
+        aD || eD()
+      }), [aD, eD]);
       const {
-        picking: km,
-        setPicking: om,
-        hovered: Sm,
+        picking: AD,
+        setPicking: PD,
+        hovered: ND,
         slotHandlers: {
-          onPointerDown: Tm,
-          ...rm
+          onPointerDown: GD,
+          ...tD
         }
-      } = na((mm => {
-        Om.k.LK("CodeEditorInsertText", {
-          text: `[${mm.join(", ")}]`,
-          focus: !ym
-        }), (0, sx.f)() && Xm("hidden")
-      })), dm = function() {
+      } = kc((DD => {
+        kD.l.Ou("CodeEditorInsertText", {
+          text: `[${DD.join(", ")}]`,
+          focus: !uD
+        }), (0, HE.e)() && mD("hidden")
+      })), KD = function() {
         const {
-          allowed: mm,
-          movesFly: xm
-        } = (0, Km.k)("freeCamera"), Qm = (0, am.useRef)(xm), Xm = (0, am.useRef)(xm);
-        return Xm.current !== xm && (Xm.current = xm, Qm.current = xm), (0, am.useEffect)((() => () => {
-          Qm.current && ga(!1)
+          allowed: DD,
+          movesFly: ED
+        } = (0, ID.j)("freeCamera"), aD = (0, cD.useRef)(ED), mD = (0, cD.useRef)(ED);
+        return mD.current !== ED && (mD.current = ED, aD.current = ED), (0, cD.useEffect)((() => () => {
+          aD.current && Tc(!1)
         }), []), {
-          allowed: mm,
-          on: xm,
+          allowed: DD,
+          on: ED,
           toggle: () => {
-            Qm.current = !xm, ga(!xm)
+            aD.current = !ED, Tc(!ED)
           }
         }
-      }(), sm = (0, Vm.j)("hideCoordinates"), fm = (0, Km.k)("localPlayerAlive"), hm = !fm || tm;
-      (0, am.useEffect)((() => {
-        fm || Pm()
-      }), [fm, Pm]), (0, am.useEffect)((() => {
-        !hm && gm && Qm || om(!1)
-      }), [hm, gm, Qm, om]);
-      const Um = dm.on ? Dm.l : Dm.f,
-        wm = km ? Dm.l : Dm.f;
-      return (0, Nm.jsxs)("div", {
+      }(), HD = (0, FD.l)("hideCoordinates"), rD = (0, ID.j)("localPlayerAlive"), qD = !rD || bD;
+      (0, cD.useEffect)((() => {
+        rD || eD()
+      }), [rD, eD]), (0, cD.useEffect)((() => {
+        !qD && vD && aD || PD(!1)
+      }), [qD, vD, aD, PD]);
+      const BD = KD.on ? jD.m : jD.h,
+        RD = AD ? jD.m : jD.h;
+      return (0, JD.jsxs)("div", {
         className: "WorldPanel",
-        children: [(0, Nm.jsxs)("div", {
+        children: [(0, JD.jsxs)("div", {
           className: "WorldPanelHeader",
           "data-panel-drag": !0,
-          children: [(0, Nm.jsx)("span", {
+          children: [(0, JD.jsx)("span", {
             className: "WorldPanelTitle",
-            children: cm("codeEditorWorld:title")
-          }), "touch" === bm && !Jm && (0, Nm.jsx)(Dm.f, {
+            children: sD("codeEditorWorld:title")
+          }), "touch" === CD && !WD && (0, JD.jsx)(jD.h, {
             className: "WorldPanelButton",
-            onClick: Pm,
-            children: cm("codeEditorWorld:backToCode")
-          }), !hm && dm.allowed && !ym && (0, Nm.jsx)(GQ.g, {
-            tooltipInner: cm("codeEditorWorld:freeCameraTooltip"),
+            onClick: eD,
+            children: sD("codeEditorWorld:backToCode")
+          }), !qD && KD.allowed && !uD && (0, JD.jsx)(Qa.d, {
+            tooltipInner: sD("codeEditorWorld:freeCameraTooltip"),
             hoverOnly: !0,
-            children: (0, Nm.jsx)(Um, {
+            children: (0, JD.jsx)(BD, {
               className: "WorldPanelButton",
-              ariaPressed: dm.on,
-              ariaLabel: cm("codeEditorWorld:freeCamera"),
-              onClick: dm.toggle,
-              children: (0, Nm.jsx)(Gm.d, {
+              ariaPressed: KD.on,
+              ariaLabel: sD("codeEditorWorld:freeCamera"),
+              onClick: KD.toggle,
+              children: (0, JD.jsx)(QD.e, {
                 name: "video"
               })
             })
-          }), !hm && gm && (0, Nm.jsx)(GQ.g, {
-            tooltipInner: cm("codeEditorWorld:pickTooltip"),
+          }), !qD && vD && (0, JD.jsx)(Qa.d, {
+            tooltipInner: sD("codeEditorWorld:pickTooltip"),
             hoverOnly: !0,
-            children: (0, Nm.jsxs)(wm, {
+            children: (0, JD.jsxs)(RD, {
               className: "WorldPanelButton",
-              ariaPressed: km,
+              ariaPressed: AD,
               onClick: () => {
-                Pm(), om(!km)
+                eD(), PD(!AD)
               },
-              children: [(0, Nm.jsx)(Gm.d, {
+              children: [(0, JD.jsx)(QD.e, {
                 name: "crosshairs"
-              }), cm("codeEditorWorld:pick")]
+              }), sD("codeEditorWorld:pick")]
             })
           })]
-        }), !sm && (0, Nm.jsx)(Qa, {
-          freeCamera: dm.on,
-          picking: km,
-          hovered: Sm
-        }), (0, Nm.jsxs)("div", {
-          ref: em,
-          className: Am()("WorldPanelSlot", {
-            TouchControl: "touch" === bm,
-            Picking: km
+        }), !HD && (0, JD.jsx)(Ec, {
+          freeCamera: KD.on,
+          picking: AD,
+          hovered: ND
+        }), (0, JD.jsxs)("div", {
+          ref: yD,
+          className: wD()("WorldPanelSlot", {
+            TouchControl: "touch" === CD,
+            Picking: AD
           }),
-          onPointerDown: mm => {
-            0 !== mm.button || hm || km || um(mm.pointerType), Tm(mm)
+          onPointerDown: DD => {
+            0 !== DD.button || qD || AD || VD(DD.pointerType), GD(DD)
           },
-          ...rm,
-          children: [!hm && !km && (0, Nm.jsx)("div", {
+          ...tD,
+          children: [!qD && !AD && (0, JD.jsx)("div", {
             className: "WorldPanelCrosshair",
             children: "+"
-          }), !hm && "touch" !== bm && (0, Nm.jsxs)("div", {
+          }), !qD && "touch" !== CD && (0, JD.jsxs)("div", {
             className: "WorldPanelHint",
-            children: [km && cm(ym ? "codeEditorWorld:tapToPick" : "codeEditorWorld:clickToPick"), !km && "none" === bm && !dm.on && cm(ym ? "codeEditorWorld:tapToPlay" : "codeEditorWorld:clickToPlay"), !km && "none" === bm && dm.on && cm("codeEditorWorld:clickToFly"), "mouse" === bm && (0, Nm.jsxs)(Nm.Fragment, {
-              children: [(0, Nm.jsx)(zQ.d, {
+            children: [AD && sD(uD ? "codeEditorWorld:tapToPick" : "codeEditorWorld:clickToPick"), !AD && "none" === CD && !KD.on && sD(uD ? "codeEditorWorld:tapToPlay" : "codeEditorWorld:clickToPlay"), !AD && "none" === CD && KD.on && sD("codeEditorWorld:clickToFly"), "mouse" === CD && (0, JD.jsxs)(JD.Fragment, {
+              children: [(0, JD.jsx)(Ua.e, {
                 noaAction: "OpenLobbyLeaderboard"
-              }), cm("codeEditorWorld:backToCode")]
+              }), sD("codeEditorWorld:backToCode")]
             })]
-          }), hm && (0, Nm.jsxs)("div", {
+          }), qD && (0, JD.jsxs)("div", {
             className: "WorldPanelWaiting",
-            children: [(0, Nm.jsx)("span", {
-              children: cm(fm ? "codeEditorWorld:gameWaiting" : "codeEditorWorld:died")
-            }), (0, Nm.jsx)(Dm.f, {
-              onClick: VQ.k,
-              children: cm("codeEditorWorld:toGame")
+            children: [(0, JD.jsx)("span", {
+              children: sD(rD ? "codeEditorWorld:gameWaiting" : "codeEditorWorld:died")
+            }), (0, JD.jsx)(jD.h, {
+              onClick: Fa.k,
+              children: sD("codeEditorWorld:toGame")
             })]
           })]
         })]
       })
     }
-    var va = Qm(5911),
-      ca = Qm(5698),
-      Ka = Qm(42996),
-      ya = Qm(42998);
+    var nc = aD(5867),
+      sc = aD(5623),
+      Ic = aD(43352),
+      uc = aD(43357);
 
-    function ea(mm) {
-      return "notStarted" === mm.verdict || "failed" === mm.verdict || "notRun" === mm.verdict
+    function yc(DD) {
+      return "notStarted" === DD.verdict || "failed" === DD.verdict || "notRun" === DD.verdict
     }
 
-    function Fa(mm, xm) {
-      return "pending" === xm.verdict ? mm("codeEditorConsole:blockRunPending", {
-        n: xm.id
-      }) : "failed" === xm.verdict ? mm("codeEditorConsole:blockRunFailed", {
-        n: xm.id
-      }) : "notRun" === xm.verdict ? void 0 === xm.reason ? mm("codeEditorConsole:blockRunNotRun", {
-        n: xm.id
-      }) : mm("codeEditorConsole:blockRunNotRunBecause", {
-        n: xm.id,
-        reason: xm.reason
-      }) : mm("codeEditorConsole:blockRunRan", {
-        n: xm.id
+    function Sc(DD, ED) {
+      return "pending" === ED.verdict ? DD("codeEditorConsole:blockRunPending", {
+        n: ED.id
+      }) : "failed" === ED.verdict ? DD("codeEditorConsole:blockRunFailed", {
+        n: ED.id
+      }) : "notRun" === ED.verdict ? void 0 === ED.reason ? DD("codeEditorConsole:blockRunNotRun", {
+        n: ED.id
+      }) : DD("codeEditorConsole:blockRunNotRunBecause", {
+        n: ED.id,
+        reason: ED.reason
+      }) : DD("codeEditorConsole:blockRunRan", {
+        n: ED.id
       })
     }
 
-    function ba(mm, xm) {
-      return "pending" === xm.verdict ? mm("codeEditorConsole:runPending", {
-        n: xm.id
-      }) : ea(xm) ? mm("failed" === xm.verdict ? "codeEditorConsole:runFailed" : "codeEditorConsole:runNotStarted", {
-        n: xm.id
-      }) : "unchanged" === xm.verdict ? mm("codeEditorConsole:runUnchanged", {
-        n: xm.id
-      }) : xm.callbacks.length > 0 ? mm("codeEditorConsole:runRunning", {
-        n: xm.id,
-        callbacks: xm.callbacks.join(", ")
-      }) : mm("codeEditorConsole:runRunningNoCallbacks", {
-        n: xm.id
+    function Cc(DD, ED) {
+      return "pending" === ED.verdict ? DD("codeEditorConsole:runPending", {
+        n: ED.id
+      }) : yc(ED) ? DD("failed" === ED.verdict ? "codeEditorConsole:runFailed" : "codeEditorConsole:runNotStarted", {
+        n: ED.id
+      }) : "unchanged" === ED.verdict ? DD("codeEditorConsole:runUnchanged", {
+        n: ED.id
+      }) : ED.callbacks.length > 0 ? DD("codeEditorConsole:runRunning", {
+        n: ED.id,
+        callbacks: ED.callbacks.join(", ")
+      }) : DD("codeEditorConsole:runRunningNoCallbacks", {
+        n: ED.id
       })
     }
-    const Va = (0, am.memo)((function(mm) {
+    const Fc = (0, cD.memo)((function(DD) {
       let {
-        entry: xm,
-        goToLine: Qm
-      } = mm;
+        entry: ED,
+        goToLine: aD
+      } = DD;
       const {
-        t: Xm
-      } = (0, Zm.A)(), [Om, nm] = (0, am.useState)(!1), gm = (0, tx.m)(xm.kind), {
-        location: Ym
-      } = xm;
-      return (0, Nm.jsxs)("div", {
-        className: Am()("ConsoleRow", {
-          ConsoleRowError: gm,
-          ConsoleRowNotice: "notice" === xm.kind,
-          ConsoleRowResult: "result" === xm.kind
+        t: mD
+      } = (0, MD.H)(), [kD, TD] = (0, cD.useState)(!1), vD = (0, bE.m)(ED.kind), {
+        location: nD
+      } = ED;
+      return (0, JD.jsxs)("div", {
+        className: wD()("ConsoleRow", {
+          ConsoleRowError: vD,
+          ConsoleRowNotice: "notice" === ED.kind,
+          ConsoleRowResult: "result" === ED.kind
         }),
-        children: [(0, Nm.jsxs)("div", {
+        children: [(0, JD.jsxs)("div", {
           className: "ConsoleRowMain",
-          children: [void 0 !== xm.callback && (0, Nm.jsx)("span", {
+          children: [void 0 !== ED.callback && (0, JD.jsx)("span", {
             className: "ConsoleRowCallback",
-            children: xm.callback
-          }), (0, Nm.jsx)("span", {
+            children: ED.callback
+          }), (0, JD.jsx)("span", {
             className: "ConsoleRowText",
-            children: gm ? (0, Ka.e)(xm.text, void 0, void 0 === xm.callback).text : xm.text
-          }), xm.count > 1 && (0, Nm.jsxs)("span", {
+            children: vD ? (0, Ic.d)(ED.text, void 0, void 0 === ED.callback).text : ED.text
+          }), ED.count > 1 && (0, JD.jsxs)("span", {
             className: "ConsoleRowCount",
-            "aria-label": Xm("codeEditorConsole:repeats", {
-              count: xm.count
+            "aria-label": mD("codeEditorConsole:repeats", {
+              count: ED.count
             }),
-            children: ["\xd7", xm.count]
-          }), Ym && (0, Nm.jsx)("button", {
+            children: ["\xd7", ED.count]
+          }), nD && (0, JD.jsx)("button", {
             type: "button",
             className: "ConsoleRowLine",
-            "aria-label": xm.codeBlock ? Xm("codeEditorConsole:goToBlockLine", {
-              line: Ym.line
-            }) : Xm("codeEditorConsole:goToLine", {
-              path: Ym.path,
-              line: Ym.line
+            "aria-label": ED.codeBlock ? mD("codeEditorConsole:goToBlockLine", {
+              line: nD.line
+            }) : mD("codeEditorConsole:goToLine", {
+              path: nD.path,
+              line: nD.line
             }),
             onClick: () => {
-              Qm(Ym)
+              aD(nD)
             },
-            children: xm.codeBlock ? Xm("codeEditorConsole:blockLine", {
-              line: Ym.line
-            }) : `${Ym.path}:${Ym.line}`
-          }), gm && (0, Nm.jsx)("button", {
+            children: ED.codeBlock ? mD("codeEditorConsole:blockLine", {
+              line: nD.line
+            }) : `${nD.path}:${nD.line}`
+          }), vD && (0, JD.jsx)("button", {
             type: "button",
             className: "ConsoleRowDetails",
-            "aria-expanded": Om,
+            "aria-expanded": kD,
             onClick: () => {
-              nm(!Om)
+              TD(!kD)
             },
-            children: Xm(Om ? "codeEditorConsole:hideDetails" : "codeEditorConsole:showDetails")
+            children: mD(kD ? "codeEditorConsole:hideDetails" : "codeEditorConsole:showDetails")
           })]
-        }), Om && (0, Nm.jsx)("pre", {
+        }), kD && (0, JD.jsx)("pre", {
           className: "ConsoleRowRaw",
-          children: xm.text
+          children: ED.text
         })]
       })
     }));
 
-    function Da(mm) {
-      var xm;
+    function jc(DD) {
+      var ED;
       let {
-        state: Qm,
-        filter: Xm,
-        codeBlock: Om,
-        goToLine: nm
-      } = mm;
+        state: aD,
+        filter: mD,
+        codeBlock: kD,
+        goToLine: TD
+      } = DD;
       const {
-        t: gm
-      } = (0, Zm.A)(), Ym = (0, am.useRef)(null), cm = (0, am.useRef)(!0), Km = (0, am.useRef)(0);
-      (0, am.useLayoutEffect)((() => {
-        const mm = Ym.current;
-        cm.current && (mm.scrollTop = mm.scrollHeight)
-      }), [Qm.entries, Qm.runs, Xm]), (0, am.useEffect)((() => {
-        const mm = Ym.current,
-          xm = new ResizeObserver((() => {
-            cm.current && (mm.scrollTop = mm.scrollHeight)
+        t: vD
+      } = (0, MD.H)(), nD = (0, cD.useRef)(null), sD = (0, cD.useRef)(!0), ID = (0, cD.useRef)(0);
+      (0, cD.useLayoutEffect)((() => {
+        const DD = nD.current;
+        sD.current && (DD.scrollTop = DD.scrollHeight)
+      }), [aD.entries, aD.runs, mD]), (0, cD.useEffect)((() => {
+        const DD = nD.current,
+          ED = new ResizeObserver((() => {
+            sD.current && (DD.scrollTop = DD.scrollHeight)
           }));
-        return xm.observe(mm), () => {
-          xm.disconnect()
+        return ED.observe(DD), () => {
+          ED.disconnect()
         }
       }), []);
-      const ym = new Map;
-      for (const am of Qm.entries) {
-        if (!(0, ya.c)(am, Xm)) continue;
-        const mm = ym.get(am.runId);
-        mm ? mm.push(am) : ym.set(am.runId, [am])
+      const uD = new Map;
+      for (const cD of aD.entries) {
+        if (!(0, uc.b)(cD, mD)) continue;
+        const DD = uD.get(cD.runId);
+        DD ? DD.push(cD) : uD.set(cD.runId, [cD])
       }
-      const em = mm => (0, Nm.jsx)(Va, {
-        entry: mm,
-        goToLine: nm
-      }, mm.id);
-      return (0, Nm.jsx)("div", {
+      const yD = DD => (0, JD.jsx)(Fc, {
+        entry: DD,
+        goToLine: TD
+      }, DD.id);
+      return (0, JD.jsx)("div", {
         className: "ConsoleListView",
-        children: (0, Nm.jsxs)("div", {
-          ref: Ym,
+        children: (0, JD.jsxs)("div", {
+          ref: nD,
           className: "ConsoleList",
-          onScroll: mm => {
-            const xm = mm.currentTarget,
-              Qm = xm.scrollTop < Km.current;
-            Km.current = xm.scrollTop, cm.current = xm.scrollHeight - xm.scrollTop - xm.clientHeight < 8 || cm.current && !Qm
+          onScroll: DD => {
+            const ED = DD.currentTarget,
+              aD = ED.scrollTop < ID.current;
+            ID.current = ED.scrollTop, sD.current = ED.scrollHeight - ED.scrollTop - ED.clientHeight < 8 || sD.current && !aD
           },
-          children: [(null !== (xm = ym.get(0)) && void 0 !== xm ? xm : []).map(em), Qm.runs.map((mm => {
-            var xm;
-            return (0, Nm.jsxs)(am.Fragment, {
-              children: [(0, Nm.jsx)("div", {
-                className: Am()("ConsoleRunDivider", {
-                  ConsoleRunFailed: ea(mm)
+          children: [(null !== (ED = uD.get(0)) && void 0 !== ED ? ED : []).map(yD), aD.runs.map((DD => {
+            var ED;
+            return (0, JD.jsxs)(cD.Fragment, {
+              children: [(0, JD.jsx)("div", {
+                className: wD()("ConsoleRunDivider", {
+                  ConsoleRunFailed: yc(DD)
                 }),
-                children: Om ? Fa(gm, mm) : ba(gm, mm)
-              }), (null !== (xm = ym.get(mm.id)) && void 0 !== xm ? xm : []).map(em)]
-            }, mm.id)
+                children: kD ? Sc(vD, DD) : Cc(vD, DD)
+              }), (null !== (ED = uD.get(DD.id)) && void 0 !== ED ? ED : []).map(yD)]
+            }, DD.id)
           }))]
         })
       })
     }
 
-    function ua(mm) {
+    function Vc(DD) {
       let {
-        store: xm,
-        codeBlock: Qm,
-        run: Xm,
-        goToLine: Om
-      } = mm;
+        store: ED,
+        codeBlock: aD,
+        run: mD,
+        goToLine: kD
+      } = DD;
       const {
-        t: nm
-      } = (0, Zm.A)(), gm = (0, ca.e)(xm), [Ym, cm] = (0, am.useState)("all"), Km = 0 === gm.entries.length && 0 === gm.runs.length;
-      return (0, Nm.jsxs)("div", {
+        t: TD
+      } = (0, MD.H)(), vD = (0, sc.c)(ED), [nD, sD] = (0, cD.useState)("all"), ID = 0 === vD.entries.length && 0 === vD.runs.length;
+      return (0, JD.jsxs)("div", {
         className: "CodeEditorConsolePanel",
         "data-replay-redact": !0,
-        children: [(0, Nm.jsxs)("div", {
+        children: [(0, JD.jsxs)("div", {
           className: "CodeEditorConsoleHeader",
           "data-panel-drag": !0,
-          children: [(0, Nm.jsx)("span", {
+          children: [(0, JD.jsx)("span", {
             className: "CodeEditorConsoleTitle",
-            children: nm("codeEditorConsole:title")
-          }), Xm && (0, Nm.jsx)(GQ.g, {
-            tooltipInner: nm(Qm ? "codeEditorConsole:blockRunTooltip" : "codeEditorConsole:runTooltip"),
+            children: TD("codeEditorConsole:title")
+          }), mD && (0, JD.jsx)(Qa.d, {
+            tooltipInner: TD(aD ? "codeEditorConsole:blockRunTooltip" : "codeEditorConsole:runTooltip"),
             hoverOnly: !0,
-            children: (0, Nm.jsxs)(Dm.l, {
+            children: (0, JD.jsxs)(jD.m, {
               className: "CodeEditorConsoleButton",
-              onClick: Xm,
-              children: [(0, Nm.jsx)(Gm.d, {
+              onClick: mD,
+              children: [(0, JD.jsx)(QD.e, {
                 name: "play"
-              }), nm("codeEditorConsole:run")]
+              }), TD("codeEditorConsole:run")]
             })
-          }), (0, Nm.jsx)(GQ.g, {
-            tooltipInner: nm("codeEditorConsole:clearTooltip"),
+          }), (0, JD.jsx)(Qa.d, {
+            tooltipInner: TD("codeEditorConsole:clearTooltip"),
             hoverOnly: !0,
-            children: (0, Nm.jsx)(Dm.f, {
+            children: (0, JD.jsx)(jD.h, {
               className: "CodeEditorConsoleButton",
-              ariaLabel: nm("codeEditorConsole:clear"),
+              ariaLabel: TD("codeEditorConsole:clear"),
               onClick: () => {
-                xm.clear()
+                ED.clear()
               },
-              children: (0, Nm.jsx)(Gm.d, {
+              children: (0, JD.jsx)(QD.e, {
                 name: "trash-can"
               })
             })
           })]
-        }), (0, Nm.jsx)("div", {
+        }), (0, JD.jsx)("div", {
           className: "CodeEditorConsoleFilters",
-          children: (0, Nm.jsx)(va.d, {
+          children: (0, JD.jsx)(nc.c, {
             options: [{
               value: "all",
-              label: nm("codeEditorConsole:filterAll")
+              label: TD("codeEditorConsole:filterAll")
             }, {
               value: "errors",
-              label: nm("codeEditorConsole:filterErrors")
+              label: TD("codeEditorConsole:filterErrors")
             }, {
               value: "logs",
-              label: nm("codeEditorConsole:filterLogs")
+              label: TD("codeEditorConsole:filterLogs")
             }],
-            value: Ym,
-            onChange: cm,
-            ariaLabel: nm("codeEditorConsole:filterLabel"),
+            value: nD,
+            onChange: sD,
+            ariaLabel: TD("codeEditorConsole:filterLabel"),
             keepsFocus: !0
           })
-        }), Km && (0, Nm.jsx)("div", {
+        }), ID && (0, JD.jsx)("div", {
           className: "CodeEditorConsoleEmpty",
-          children: nm(Xm ? Qm ? "codeEditorConsole:blockEmpty" : "codeEditorConsole:empty" : "codeEditorConsole:emptyViewOnly")
-        }), !Km && (0, Nm.jsx)(Da, {
-          state: gm,
-          filter: Ym,
-          codeBlock: Qm,
-          goToLine: Om
+          children: TD(mD ? aD ? "codeEditorConsole:blockEmpty" : "codeEditorConsole:empty" : "codeEditorConsole:emptyViewOnly")
+        }), !ID && (0, JD.jsx)(jc, {
+          state: vD,
+          filter: nD,
+          codeBlock: aD,
+          goToLine: kD
         })]
       })
     }
-    var Pa = Qm(43e3);
+    var ec = aD(43360);
 
-    function ta(mm) {
+    function bc(DD) {
       let {
-        store: xm,
-        codeBlock: Qm,
-        run: Xm,
-        goToLine: Om
-      } = mm;
-      const [nm, gm] = (0, Sx.r)(Sx.h), Ym = null !== xm && nm, cm = (0, am.useCallback)((() => {
-        gm(!0), zx("console")
-      }), [gm]), Km = (0, am.useCallback)((() => {
-        gm(!1)
-      }), [gm]), ym = (0, am.useCallback)((() => {
-        nm ? Km() : cm()
-      }), [nm, Km, cm]);
-      (0, am.useEffect)((() => {
-        if (null !== xm) return function(mm, xm, Qm) {
-          var am, Xm;
-          if (!xm) {
-            let mm = 0;
-            return Pa.f.subscribeErrors((xm => {
+        store: ED,
+        codeBlock: aD,
+        run: mD,
+        goToLine: kD
+      } = DD;
+      const [TD, vD] = (0, NE.u)(NE.g), nD = null !== ED && TD, sD = (0, cD.useCallback)((() => {
+        vD(!0), UE("console")
+      }), [vD]), ID = (0, cD.useCallback)((() => {
+        vD(!1)
+      }), [vD]), uD = (0, cD.useCallback)((() => {
+        TD ? ID() : sD()
+      }), [TD, ID, sD]);
+      (0, cD.useEffect)((() => {
+        if (null !== ED) return function(DD, ED, aD) {
+          var cD, mD;
+          if (!ED) {
+            let DD = 0;
+            return ec.g.subscribeErrors((ED => {
               let {
-                mine: am,
-                runId: Xm
-              } = xm;
-              am && Xm !== mm && !(0, sx.f)() && (mm = Xm, Qm())
+                mine: cD,
+                runId: mD
+              } = ED;
+              cD && mD !== DD && !(0, HE.e)() && (DD = mD, aD())
             }))
           }
-          let Om = null !== (am = null === (Xm = mm.getState().runs.at(-1)) || void 0 === Xm ? void 0 : Xm.id) && void 0 !== am ? am : 0;
-          return mm.subscribe((() => {
-            const xm = mm.getState().runs.at(-1);
-            "failed" !== (null === xm || void 0 === xm ? void 0 : xm.verdict) || xm.id === Om || (0, sx.f)() || (Om = xm.id, Qm())
+          let kD = null !== (cD = null === (mD = DD.getState().runs.at(-1)) || void 0 === mD ? void 0 : mD.id) && void 0 !== cD ? cD : 0;
+          return DD.subscribe((() => {
+            const ED = DD.getState().runs.at(-1);
+            "failed" !== (null === ED || void 0 === ED ? void 0 : ED.verdict) || ED.id === kD || (0, HE.e)() || (kD = ED.id, aD())
           }))
-        }(xm, Qm, cm)
-      }), [xm, Qm, cm]);
-      const em = (0, am.useCallback)((mm => {
+        }(ED, aD, sD)
+      }), [ED, aD, sD]);
+      const yD = (0, cD.useCallback)((DD => {
         let {
-          path: xm,
-          line: Qm,
-          column: am
-        } = mm;
-        Om(xm, Qm, void 0 === am ? void 0 : am - 1)
-      }), [Om]);
+          path: ED,
+          line: aD,
+          column: cD
+        } = DD;
+        kD(ED, aD, void 0 === cD ? void 0 : cD - 1)
+      }), [kD]);
       return {
-        shown: Ym,
-        toggle: ym,
-        close: Km,
-        render: () => xm && (0, Nm.jsx)(ua, {
-          store: xm,
-          codeBlock: Qm,
-          run: Xm,
-          goToLine: em
+        shown: nD,
+        toggle: uD,
+        close: ID,
+        render: () => ED && (0, JD.jsx)(Vc, {
+          store: ED,
+          codeBlock: aD,
+          run: mD,
+          goToLine: yD
         })
       }
     }
-    var Ja = Qm(3944),
-      Aa = Qm(42654),
-      Za = Qm(43019),
-      ka = Qm(43009),
-      oa = Qm(43017);
+    var Wc = aD(3972),
+      wc = aD(43025),
+      Mc = aD(43381),
+      Ac = aD(43369),
+      Pc = aD(43374);
 
-    function Sa(mm) {
-      return mm.join(",")
+    function Nc(DD) {
+      return DD.join(",")
     }
-    const Ta = {
+    const Gc = {
       entries: [],
       runs: [],
       activity: null
     };
-    class ra {
+    class tc {
       constructor() {
-        this.state = Ta, this.nextRunId = 1, this.merger = new ka.d, this.listeners = new Set, this.getState = () => this.state, this.subscribe = mm => (this.listeners.add(mm), () => {
-          this.listeners.delete(mm)
+        this.state = Gc, this.nextRunId = 1, this.merger = new Ac.d, this.listeners = new Set, this.getState = () => this.state, this.subscribe = DD => (this.listeners.add(DD), () => {
+          this.listeners.delete(DD)
         }), this.clear = () => {
           this.merger.forgetRepeats();
-          const mm = this.state.runs.at(-1);
+          const DD = this.state.runs.at(-1);
           this.setState({
             ...this.state,
             entries: [],
-            runs: this.state.runs.filter((xm => xm === mm || (0, ya.g)(xm)))
+            runs: this.state.runs.filter((ED => ED === DD || (0, uc.d)(ED)))
           })
         }
       }
-      startRun(mm) {
+      startRun(DD) {
         this.merger.forgetRepeats();
-        const xm = {
+        const ED = {
             id: this.nextRunId++,
-            startedAt: mm,
+            startedAt: DD,
             verdict: "pending",
             callbacks: [],
             mine: !0
           },
-          Qm = [...this.state.runs, xm],
-          am = Qm.length > 50 ? Qm[0].id : null;
+          aD = [...this.state.runs, ED],
+          cD = aD.length > 50 ? aD[0].id : null;
         return this.setState({
           ...this.state,
-          runs: null === am ? Qm : Qm.slice(1),
-          entries: null === am ? this.state.entries : this.state.entries.filter((mm => mm.runId > am))
-        }), xm
+          runs: null === cD ? aD : aD.slice(1),
+          entries: null === cD ? this.state.entries : this.state.entries.filter((DD => DD.runId > cD))
+        }), ED
       }
-      settle(mm, xm) {
-        const Qm = this.state.runs.find((xm => {
+      settle(DD, ED) {
+        const aD = this.state.runs.find((ED => {
           let {
-            id: Qm
-          } = xm;
-          return Qm === mm
+            id: aD
+          } = ED;
+          return aD === DD
         }));
-        Qm && (0, ya.g)(Qm) && this.setState({
+        aD && (0, uc.d)(aD) && this.setState({
           ...this.state,
-          runs: this.state.runs.map((mm => mm === Qm ? {
-            ...mm,
-            ...xm
-          } : mm))
+          runs: this.state.runs.map((DD => DD === aD ? {
+            ...DD,
+            ...ED
+          } : DD))
         })
       }
-      addLine(mm, xm, Qm) {
-        var am, Xm, Om;
-        const nm = null === (am = xm.codeBlock) || void 0 === am ? void 0 : am.line,
-          gm = void 0 === nm ? xm : {
-            ...xm,
+      addLine(DD, ED, aD) {
+        var cD, mD, kD;
+        const TD = null === (cD = ED.codeBlock) || void 0 === cD ? void 0 : cD.line,
+          vD = void 0 === TD ? ED : {
+            ...ED,
             location: {
-              path: Za.d,
-              line: nm
+              path: Mc.c,
+              line: TD
             }
           },
-          Ym = null !== (Xm = null === (Om = this.state.runs.at(-1)) || void 0 === Om ? void 0 : Om.id) && void 0 !== Xm ? Xm : 0,
+          nD = null !== (mD = null === (kD = this.state.runs.at(-1)) || void 0 === kD ? void 0 : kD.id) && void 0 !== mD ? mD : 0,
           {
-            entries: cm,
-            runs: Km
-          } = this.merger.add(this.state.entries, this.state.runs, gm, mm, Ym, Qm);
+            entries: sD,
+            runs: ID
+          } = this.merger.add(this.state.entries, this.state.runs, vD, DD, nD, aD);
         this.setState({
           ...this.state,
-          entries: cm,
-          runs: Km
+          entries: sD,
+          runs: ID
         })
       }
-      setState(mm) {
-        this.state = mm;
-        for (const xm of this.listeners) xm()
+      setState(DD) {
+        this.state = DD;
+        for (const ED of this.listeners) ED()
       }
     }
-    const da = new class {
-      constructor(mm) {
-        this.deps = mm, this.blocks = new Map, this.leaveArmed = !1, mm.source.subscribeChat((mm => {
-          this.addLine(mm)
-        })), mm.source.subscribeRuns((mm => {
-          this.settleRun(mm)
+    const Kc = new class {
+      constructor(DD) {
+        this.deps = DD, this.blocks = new Map, this.leaveArmed = !1, DD.source.subscribeChat((DD => {
+          this.addLine(DD)
+        })), DD.source.subscribeRuns((DD => {
+          this.settleRun(DD)
         }))
       }
-      forBlock(mm) {
-        return this.blockAt(mm)
+      forBlock(DD) {
+        return this.blockAt(DD)
       }
-      startRun(mm) {
-        const xm = this.blockAt(mm),
-          Qm = xm.startRun(this.deps.now());
+      startRun(DD) {
+        const ED = this.blockAt(DD),
+          aD = ED.startRun(this.deps.now());
         return this.deps.setTimeout((() => {
-          xm.settle(Qm.id, {
+          ED.settle(aD.id, {
             verdict: "notRun"
           })
-        }), Pa.c), Qm.id
+        }), ec.e), aD.id
       }
-      blockAt(mm) {
+      blockAt(DD) {
         this.armLeave();
-        const xm = Sa(mm);
-        let Qm = this.blocks.get(xm);
-        return Qm || (Qm = new ra, this.blocks.set(xm, Qm)), Qm
+        const ED = Nc(DD);
+        let aD = this.blocks.get(ED);
+        return aD || (aD = new tc, this.blocks.set(ED, aD)), aD
       }
       armLeave() {
         this.leaveArmed || (this.leaveArmed = !0, this.deps.onNextLeave((() => {
           this.leaveArmed = !1, this.blocks.clear()
         })))
       }
-      settleRun(mm) {
-        var xm;
-        null === (xm = this.blocks.get(Sa(mm.pos))) || void 0 === xm || xm.settle(mm.runId, {
-          verdict: mm.verdict,
-          ..."notRun" === mm.verdict && null !== mm.reason ? {
-            reason: mm.reason
+      settleRun(DD) {
+        var ED;
+        null === (ED = this.blocks.get(Nc(DD.pos))) || void 0 === ED || ED.settle(DD.runId, {
+          verdict: DD.verdict,
+          ..."notRun" === DD.verdict && null !== DD.reason ? {
+            reason: DD.reason
           } : {}
         })
       }
-      addLine(mm) {
+      addLine(DD) {
         let {
-          content: xm,
-          worldCodeOutput: Qm
-        } = mm;
-        var am;
-        null !== Qm && void 0 !== Qm && Qm.codeBlock && (null === (am = this.blocks.get(Sa(Qm.codeBlock.pos))) || void 0 === am || am.addLine((0, Ja.d)(xm), Qm, this.deps.now()))
+          content: ED,
+          worldCodeOutput: aD
+        } = DD;
+        var cD;
+        null !== aD && void 0 !== aD && aD.codeBlock && (null === (cD = this.blocks.get(Nc(aD.codeBlock.pos))) || void 0 === cD || cD.addLine((0, Wc.e)(ED), aD, this.deps.now()))
       }
     }({
-      source: new oa.c,
-      onNextLeave: Aa.b,
+      source: new Pc.e,
+      onNextLeave: wc.c,
       now: Date.now,
-      setTimeout: (mm, xm) => {
-        window.setTimeout(mm, xm)
+      setTimeout: (DD, ED) => {
+        window.setTimeout(DD, ED)
       }
     });
 
-    function sa(mm) {
+    function Hc(DD) {
       let {
-        Jy: xm,
-        setWorld: Qm,
-        toggleWorld: am,
-        aiShown: Xm,
-        closeAi: Om
-      } = mm;
+        Py: ED,
+        setWorld: aD,
+        toggleWorld: cD,
+        aiShown: mD,
+        closeAi: kD
+      } = DD;
       const {
-        t: nm
-      } = (0, Zm.A)(), gm = Xm ? "ai" : "hidden" !== xm ? "world" : "code", Ym = [{
+        t: TD
+      } = (0, MD.H)(), vD = mD ? "ai" : "hidden" !== ED ? "world" : "code", nD = [{
         value: "code",
-        label: nm("codeEditorWorld:codePane")
+        label: TD("codeEditorWorld:codePane")
       }, {
         value: "world",
-        label: nm("codeEditorWorld:title")
+        label: TD("codeEditorWorld:title")
       }];
-      Xm && Ym.push({
+      mD && nD.push({
         value: "ai",
-        label: nm("codeEditorWorld:aiPane")
+        label: TD("codeEditorWorld:aiPane")
       });
-      return (0, Nm.jsx)("div", {
+      return (0, JD.jsx)("div", {
         className: "CodeEditorPaneSwitch",
-        children: (0, Nm.jsx)(va.d, {
-          options: Ym,
-          value: gm,
-          onChange: mm => {
-            "world" !== mm ? (Xm && Om(), Qm("hidden")) : "hidden" === xm ? am() : Om()
+        children: (0, JD.jsx)(nc.c, {
+          options: nD,
+          value: vD,
+          onChange: DD => {
+            "world" !== DD ? (mD && kD(), aD("hidden")) : "hidden" === ED ? cD() : kD()
           },
-          ariaLabel: nm("codeEditorWorld:panes"),
+          ariaLabel: TD("codeEditorWorld:panes"),
           keepsFocus: !0
         })
       })
     }
-    var Ga = Qm(1541),
-      fa = Qm(3002);
+    var Qc = aD(1606),
+      rc = aD(3074);
 
-    function ha(mm) {
+    function qc(DD) {
       let {
-        forceOpen: xm,
-        children: Qm
-      } = mm;
+        forceOpen: ED,
+        children: aD
+      } = DD;
       const {
-        t: Xm
-      } = (0, Zm.A)(), [Om, nm] = (0, am.useState)(!1), gm = Om || xm, Ym = (0, am.useRef)(null), cm = (0, am.useRef)(null), Km = (0, am.useCallback)((() => {
-        nm(!1)
+        t: mD
+      } = (0, MD.H)(), [kD, TD] = (0, cD.useState)(!1), vD = kD || ED, nD = (0, cD.useRef)(null), sD = (0, cD.useRef)(null), ID = (0, cD.useCallback)((() => {
+        TD(!1)
       }), []);
-      return (0, fa.b)(Ym, Km), uQ(Om, Km), (0, Ga.w)("popup", cm, Km, gm), (0, Nm.jsxs)("div", {
-        ref: Ym,
+      return (0, rc.e)(nD, ID), Va(kD, ID), (0, Qc.v)("popup", sD, ID, vD), (0, JD.jsxs)("div", {
+        ref: nD,
         className: "CodeEditorWindowsMenu",
-        children: [(0, Nm.jsx)(GQ.g, {
-          tooltipInner: Xm("codeEditorPanels:windowsTooltip"),
+        children: [(0, JD.jsx)(Qa.d, {
+          tooltipInner: mD("codeEditorPanels:windowsTooltip"),
           placement: "top",
-          hideTooltip: gm,
-          children: (0, Nm.jsxs)(Dm.G, {
+          hideTooltip: vD,
+          children: (0, JD.jsxs)(jD.G, {
             className: "CodeEditorButton",
-            ariaExpanded: gm,
+            ariaExpanded: vD,
             onClick: () => {
-              nm(!Om)
+              TD(!kD)
             },
-            children: [Xm("codeEditorPanels:windows"), (0, Nm.jsx)(Gm.d, {
+            children: [mD("codeEditorPanels:windows"), (0, JD.jsx)(QD.e, {
               name: "caret-up",
               className: "CodeEditorWindowsCaret"
             })]
           })
-        }), gm && (0, Nm.jsx)(Fm.e, {
+        }), vD && (0, JD.jsx)(SD.c, {
           level: 3,
           surface: "raised",
-          ref: cm,
+          ref: sD,
           className: "CodeEditorWindowsList",
-          children: Qm
+          children: aD
         })]
       })
     }
-    const Ua = (0, am.forwardRef)((function(mm, xm) {
+    const Bc = (0, cD.forwardRef)((function(DD, ED) {
       let {
-        id: Qm,
-        shown: am,
-        toggle: Xm,
-        className: Om
-      } = mm;
+        id: aD,
+        shown: cD,
+        toggle: mD,
+        className: kD
+      } = DD;
       const {
-        t: nm
-      } = (0, Zm.A)();
-      return (0, Nm.jsxs)("label", {
-        ref: xm,
-        className: Am()("CodeEditorWindowEntry", Om),
+        t: TD
+      } = (0, MD.H)();
+      return (0, JD.jsxs)("label", {
+        ref: ED,
+        className: wD()("CodeEditorWindowEntry", kD),
         "data-pad-focusable": !0,
-        children: [(0, Nm.jsx)(Gm.d, {
-          name: hx[Qm]
-        }), (0, Nm.jsx)("span", {
+        children: [(0, JD.jsx)(QD.e, {
+          name: qE[aD]
+        }), (0, JD.jsx)("span", {
           className: "CodeEditorWindowName",
-          children: nm(fx[Qm])
-        }), (0, Nm.jsx)(Zx.c, {
-          checked: am,
-          onChange: Xm
+          children: TD(rE[aD])
+        }), (0, JD.jsx)(ME.d, {
+          checked: cD,
+          onChange: mD
         })]
       })
     }));
-    var Na = Qm(7202),
-      wa = Qm(7138),
-      Ia = Qm(1351),
-      Ea = Qm(1361),
-      Ba = Qm(39542),
-      pa = Qm(39539);
-    const la = {
-        request: HQ.b,
-        wanted: () => (0, Ea.j)(Ia.d.stack())
+    var Jc = aD(7280),
+      Rc = aD(7205),
+      Xc = aD(1407),
+      oc = aD(1415),
+      Lc = aD(39851),
+      xc = aD(39844);
+    const ic = {
+        request: Oa.b,
+        wanted: () => (0, oc.d)(Xc.f.stack())
       },
-      Ma = {
-        request: HQ.f,
-        wanted: () => null !== Ia.d.topDialog()
+      zc = {
+        request: Oa.d,
+        wanted: () => null !== Xc.f.topDialog()
       };
-    var ia = Qm(1910);
+    var fc = aD(1991);
 
-    function Wa() {
-      return (0, ia.m)({
+    function lc() {
+      return (0, fc.p)({
         byPlayer: !0
       }), !0
     }
 
-    function ja(mm, xm) {
-      const Qm = (0, am.useRef)(xm);
-      Qm.current = xm, (0, am.useEffect)((() => {
-        if (!mm) return;
-        const xm = mm => {
-          (0, DQ.g)(mm.target) && !(0, DQ.c)(mm) && (0, Pm.r)(mm.code) && (mm.stopPropagation(), mm.preventDefault(), function(mm) {
-            const xm = Qm => {
-              Qm.code === mm && ("keyup" === Qm.type ? (window.removeEventListener("keydown", xm, !0), window.removeEventListener("keyup", xm, !0)) : Qm.repeat && Qm.stopPropagation())
+    function hc(DD, ED) {
+      const aD = (0, cD.useRef)(ED);
+      aD.current = ED, (0, cD.useEffect)((() => {
+        if (!DD) return;
+        const ED = DD => {
+          (0, ja.h)(DD.target) && !(0, ja.b)(DD) && (0, eD.y)(DD.code) && (DD.stopPropagation(), DD.preventDefault(), function(DD) {
+            const ED = aD => {
+              aD.code === DD && ("keyup" === aD.type ? (window.removeEventListener("keydown", ED, !0), window.removeEventListener("keyup", ED, !0)) : aD.repeat && aD.stopPropagation())
             };
-            window.addEventListener("keydown", xm, !0), window.addEventListener("keyup", xm, !0)
-          }(mm.code), Qm.current())
+            window.addEventListener("keydown", ED, !0), window.addEventListener("keyup", ED, !0)
+          }(DD.code), aD.current())
         };
-        window.addEventListener("keydown", xm, !0);
-        const am = (0, VQ.d)(Wa);
+        window.addEventListener("keydown", ED, !0);
+        const cD = (0, Fa.c)(lc);
         return () => {
-          window.removeEventListener("keydown", xm, !0), am()
+          window.removeEventListener("keydown", ED, !0), cD()
         }
-      }), [mm])
+      }), [DD])
     }
-    var qa = Qm(43028),
-      za = Qm(1969),
-      La = Qm(5053);
-    const Ca = (0, am.lazy)((() => Promise.all([Qm.e(369), Qm.e(366), Qm.e(368), Qm.e(365), Qm.e(121), Qm.e(367), Qm.e(142), Qm.e(170), Qm.e(364)]).then((() => Qm(55069))))),
-      Ra = (0, am.lazy)((() => Promise.all([Qm.e(116), Qm.e(118), Qm.e(119), Qm.e(117), Qm.e(371)]).then((() => Qm(55233))))),
-      Ha = (0, am.lazy)((() => Promise.all([Qm.e(369), Qm.e(368), Qm.e(121), Qm.e(118), Qm.e(119), Qm.e(117), Qm.e(367), Qm.e(142), Qm.e(130)]).then((() => Qm(55239)))));
+    var Yc = aD(43389),
+      Uc = aD(2040),
+      pc = aD(4955);
+    const gc = (0, cD.lazy)((() => Promise.all([aD.e(369), aD.e(366), aD.e(368), aD.e(365), aD.e(121), aD.e(367), aD.e(142), aD.e(170), aD.e(364)]).then((() => aD(55505))))),
+      Zc = (0, cD.lazy)((() => Promise.all([aD.e(116), aD.e(118), aD.e(119), aD.e(117), aD.e(371)]).then((() => aD(55662))))),
+      Oc = (0, cD.lazy)((() => Promise.all([aD.e(369), aD.e(368), aD.e(121), aD.e(118), aD.e(119), aD.e(117), aD.e(367), aD.e(142), aD.e(130)]).then((() => aD(55666)))));
 
-    function mX(mm) {
-      return gm.gameBridge.query("worldCodeAiChunk", mm)
-    }
-
-    function xX() {
-      return gm.gameBridge.query("worldCodeAiGameState", null)
+    function dc(DD) {
+      return vD.gameBridge.query("worldCodeAiChunk", DD)
     }
 
-    function QX(mm) {
+    function Dm() {
+      return vD.gameBridge.query("worldCodeAiGameState", null)
+    }
+
+    function Em(DD) {
       const {
-        gsUrl: xm,
-        gameNameWithVariation: Qm,
-        lobbyName: am
-      } = vx();
-      return (0, em.postJsonWithMetricsCookiesAndJsonResponse)(`${xm}/code/get-lobby-code`, ym.Zb["get-lobby-code"].toBuffer({
-        gameNameWithVariation: Qm,
-        lobbyName: am,
-        path: mm
+        gsUrl: ED,
+        gameNameWithVariation: aD,
+        lobbyName: cD
+      } = nE();
+      return (0, yD.postJsonWithMetricsCookiesAndJsonResponse)(`${ED}/code/get-lobby-code`, uD.Nb["get-lobby-code"].toBuffer({
+        gameNameWithVariation: aD,
+        lobbyName: cD,
+        path: DD
       }), {
         retries: 1
       })
     }
 
-    function aX(mm) {
-      void 0 !== mm && (0, za.reportAnalyticsClick)({
+    function am(DD) {
+      void 0 !== DD && (0, Uc.reportAnalyticsClick)({
         id: "code_editor.open",
-        value: mm
+        value: DD
       })
     }
-    let XX = !1;
-    const OX = [],
-      nX = {
+    let cm = !1;
+    const mm = [],
+      km = {
         message: "You do not have permission to view the code.",
         type: "warning"
       },
-      gX = (0, am.memo)((function(mm) {
-        var xm, Qm, Jm, Um;
+      Tm = (0, cD.memo)((function(DD) {
+        var ED, aD, WD, BD;
         let {
-          show: Bm,
-          onOpen: lm,
-          onClose: Mm,
-          isLobbyCode: jm
-        } = mm;
-        const qm = (0, am.useRef)(""),
-          [zm, Lm] = (0, am.useState)(null),
-          Cm = (0, am.useRef)(jm),
-          [xx, Qx] = (0, am.useState)({
+          show: LD,
+          onOpen: iD,
+          onClose: zD,
+          isLobbyCode: hD
+        } = DD;
+        const YD = (0, cD.useRef)(""),
+          [UD, pD] = (0, cD.useState)(null),
+          gD = (0, cD.useRef)(hD),
+          [DE, EE] = (0, cD.useState)({
             message: null,
             type: null
           }),
-          [ax, Xx] = (0, am.useState)(""),
-          Ox = xx.message ? xx : {
-            message: ax,
+          [aE, cE] = (0, cD.useState)(""),
+          mE = DE.message ? DE : {
+            message: aE,
             type: "warning"
           },
-          [nx, Yx] = (0, am.useState)(!0),
-          [Kx, yx] = (0, Sx.r)(Sx.o),
-          [ex, Fx] = (0, Sx.r)(Sx.f),
-          [bx, tx] = (0, am.useState)(!1),
-          [Jx, Ax] = (0, am.useState)(!1),
-          Zx = (0, am.useRef)(null),
-          kx = (0, am.useRef)(!1);
-        (0, am.useEffect)((() => {
-          var mm;
-          Jx && kx.current && (kx.current = !1, null === (mm = Zx.current) || void 0 === mm || mm.focus())
-        }), [Jx]);
-        const ox = (0, Na.c)(),
-          Tx = (0, am.useRef)(null),
-          rx = (0, am.useRef)(null);
-        (0, am.useEffect)((() => {
-          Bm && (Tx.current = null)
-        }), [Bm]);
+          [kE, vE] = (0, cD.useState)(!0),
+          [IE, uE] = (0, NE.u)(NE.n),
+          [yE, SE] = (0, NE.u)(NE.d),
+          [CE, bE] = (0, cD.useState)(!1),
+          [WE, wE] = (0, cD.useState)(!1),
+          ME = (0, cD.useRef)(null),
+          AE = (0, cD.useRef)(!1);
+        (0, cD.useEffect)((() => {
+          var DD;
+          WE && AE.current && (AE.current = !1, null === (DD = ME.current) || void 0 === DD || DD.focus())
+        }), [WE]);
+        const PE = (0, Jc.c)(),
+          GE = (0, cD.useRef)(null),
+          tE = (0, cD.useRef)(null);
+        (0, cD.useEffect)((() => {
+          LD && (GE.current = null)
+        }), [LD]);
         const {
-          worldPanelHud: dx
-        } = (0, qQ.s)(["worldPanelHud"]), fx = (0, Ia.j)(Ea.B), hx = (0, Ia.j)(Ea.f), Ux = (0, Ia.j)(Ea.m), Nx = (0, Ia.j)(La.k), wx = (0, Ia.j)(La.h), Ix = mm => {
-          !Bm || "report" === mm && jm || (jm || (Tx.current = mm), FQ.current = !0)
+          worldPanelHud: KE
+        } = (0, Ya.n)(["worldPanelHud"]), rE = (0, Xc.n)(oc.u), qE = (0, Xc.n)(oc.c), BE = (0, Xc.n)(oc.f), JE = (0, Xc.n)(pc.p), RE = (0, Xc.n)(pc.m), XE = DD => {
+          !LD || "report" === DD && hD || (hD || (GE.current = DD), Sa.current = !0)
         };
-        (0, nm.d)("OpenReportMenu", (() => {
-          Ix("report")
-        })), (0, nm.d)("OpenStoreFromCodeEditor", (() => {
-          Ix("store")
-        })), (0, am.useEffect)((() => {
-          const mm = Tx.current;
-          null === mm || "report" === mm && ("makeReport" === fx || "makeDiscordReport" === fx) || "store" === mm && hx || (Tx.current = null, Ux ? Om.k.LK("EditCodeBlock", {
-            pos: zm,
-            canChangePos: Cm.current
-          }) : (0, hQ.B)())
-        }), [fx, hx, Ux, zm]);
-        const Ex = (0, am.useRef)(!1);
-        (0, am.useEffect)((() => {
-          jm && (Nx ? Bm ? Ex.current && (Ex.current = !1, rx.current = aa.current, Om.k.LK("EditLobbyCode", {
-            pos: zm
-          })) : Ex.current = !0 : Ex.current && (Ex.current = !1, (0, hQ.B)()))
-        }), [Nx, Bm, jm, zm]), (0, am.useEffect)((() => {
-          if (Bm) return () => {
-            rx.current = null
+        (0, TD.e)("OpenReportMenu", (() => {
+          XE("report")
+        })), (0, TD.e)("OpenStoreFromCodeEditor", (() => {
+          XE("store")
+        })), (0, cD.useEffect)((() => {
+          const DD = GE.current;
+          null === DD || "report" === DD && ("makeReport" === rE || "makeDiscordReport" === rE) || "store" === DD && qE || (GE.current = null, BE ? kD.l.Ou("EditCodeBlock", {
+            pos: UD,
+            canChangePos: gD.current
+          }) : (0, qa.B)())
+        }), [rE, qE, BE, UD]);
+        const oE = (0, cD.useRef)(!1);
+        (0, cD.useEffect)((() => {
+          hD && (JE ? LD ? oE.current && (oE.current = !1, tE.current = ac.current, kD.l.Ou("EditLobbyCode", {
+            pos: UD
+          })) : oE.current = !0 : oE.current && (oE.current = !1, (0, qa.B)()))
+        }), [JE, LD, hD, UD]), (0, cD.useEffect)((() => {
+          if (LD) return () => {
+            tE.current = null
           }
-        }), [Bm]);
-        const [Bx, px] = function() {
-          const [mm, xm] = (0, am.useState)(XX);
-          return (0, nm.d)("CodeEditorAiHelperShown", (mm => {
-            xm(mm)
-          })), [mm, (0, am.useCallback)((mm => {
-            XX = mm, Om.k.LK("CodeEditorAiHelperShown", mm)
+        }), [LD]);
+        const [LE, xE] = function() {
+          const [DD, ED] = (0, cD.useState)(cm);
+          return (0, TD.e)("CodeEditorAiHelperShown", (DD => {
+            ED(DD)
+          })), [DD, (0, cD.useCallback)((DD => {
+            cm = DD, kD.l.Ou("CodeEditorAiHelperShown", DD)
           }), [])]
-        }(), [lx, Mx] = (0, am.useState)(null), [ix, Wx] = (0, am.useState)([]), [jx, qx] = (0, am.useState)(0), [Lx, Cx] = (0, am.useState)(0), [Rx, Hx] = (0, am.useState)(""), mQ = (0, am.useRef)(null), [xQ, QQ] = (0, am.useState)(jm ? qa.d : null), aQ = jm || null !== zm, XQ = (0, Vm.j)("canEditCode"), OQ = (0, Vm.j)("canUseDevCreativeItems"), nQ = (0, fQ.m)("welcome"), gQ = (0, fQ.m)("docsOverview"), YQ = gQ ? "docsOverview" : "welcome", vQ = null !== gQ && void 0 !== gQ ? gQ : nQ, cQ = !!XQ && ("docsButton" === vQ || "hideDocsButton" === vQ), KQ = (0, fQ.m)("aiHelperOverview"), yQ = KQ ? "aiHelperOverview" : "welcome", eQ = null !== KQ && void 0 !== KQ ? KQ : nQ, FQ = (0, am.useRef)(!1), bQ = (0, am.useRef)(!1), DQ = (0, am.useRef)(null), [uQ, PQ] = (0, am.useState)(""), [tQ, JQ] = (0, am.useState)(!1), [AQ, oQ] = (0, am.useState)(null), SQ = (0, Km.k)("connectedGame"), TQ = jm && XQ && "classic" === SQ.gameNameWithVariation && !(0, km.w)(SQ.lobbyName), [rQ, dQ] = (0, am.useState)(null), [NQ, wQ] = (0, am.useState)({
-          [om.e]: ""
-        }), [IQ, EQ] = (0, am.useState)(void 0), pQ = `${SQ.gameNameWithVariation}/${SQ.lobbyName}`;
-        (0, am.useEffect)((() => {
-          EQ(void 0)
-        }), [pQ]);
-        const [lQ, MQ] = (0, am.useState)({
+        }(), [iE, zE] = (0, cD.useState)(null), [fE, lE] = (0, cD.useState)([]), [hE, YE] = (0, cD.useState)(0), [pE, gE] = (0, cD.useState)(0), [ZE, OE] = (0, cD.useState)(""), dE = (0, cD.useRef)(null), [Da, Ea] = (0, cD.useState)(hD ? Yc.d : null), aa = hD || null !== UD, ca = (0, FD.l)("canEditCode"), ma = (0, FD.l)("canUseDevCreativeItems"), ka = (0, ra.m)("welcome"), Ta = (0, ra.m)("docsOverview"), va = Ta ? "docsOverview" : "welcome", na = null !== Ta && void 0 !== Ta ? Ta : ka, sa = !!ca && ("docsButton" === na || "hideDocsButton" === na), Ia = (0, ra.m)("aiHelperOverview"), ua = Ia ? "aiHelperOverview" : "welcome", ya = null !== Ia && void 0 !== Ia ? Ia : ka, Sa = (0, cD.useRef)(!1), Ca = (0, cD.useRef)(!1), ja = (0, cD.useRef)(null), [Va, ea] = (0, cD.useState)(""), [ba, Wa] = (0, cD.useState)(!1), [wa, Pa] = (0, cD.useState)(null), Na = (0, ID.j)("connectedGame"), Ga = hD && ca && "classic" === Na.gameNameWithVariation && !(0, AD.y)(Na.lobbyName), [ta, Ka] = (0, cD.useState)(null), [Ja, Ra] = (0, cD.useState)({
+          [PD.g]: ""
+        }), [Xa, oa] = (0, cD.useState)(void 0), xa = `${Na.gameNameWithVariation}/${Na.lobbyName}`;
+        (0, cD.useEffect)((() => {
+          oa(void 0)
+        }), [xa]);
+        const [ia, za] = (0, cD.useState)({
           assets: {},
           revision: 0
-        }), iQ = (0, am.useRef)(lQ), WQ = (0, am.useCallback)((mm => {
-          var xm;
-          mm.revision < iQ.current.revision || (iQ.current = mm, MQ(mm), Xx(mm.startupError ? `Schematics could not load: ${mm.startupError}` : ""), null === (xm = Va.current) || void 0 === xm || xm.onLobbyFilesChanged({
-            ...va.current,
-            ...(0, pm.o)(mm.assets)
+        }), fa = (0, cD.useRef)(ia), la = (0, cD.useCallback)((DD => {
+          var ED;
+          DD.revision < fa.current.revision || (fa.current = DD, za(DD), cE(DD.startupError ? `Schematics could not load: ${DD.startupError}` : ""), null === (ED = Fc.current) || void 0 === ED || ED.onLobbyFilesChanged({
+            ...nc.current,
+            ...(0, xD.i)(DD.assets)
           }))
-        }), []), [zQ, LQ] = (0, am.useState)(om.e), [CQ, RQ] = (0, am.useState)(null), [HQ, ma] = (0, am.useState)(null), xa = (0, am.useRef)(!1), Qa = (0, am.useRef)(null), aa = (0, am.useRef)(zQ);
-        aa.current = zQ;
-        const Xa = (0, am.useRef)(CQ);
-        Xa.current = CQ;
-        const Oa = CQ ? null : AQ,
-          na = Oa && !Oa.engineLocked ? Oa.worldCodeEngine : null,
-          ga = (0, am.useRef)(HQ);
-        ga.current = HQ;
-        const va = (0, am.useRef)(NQ);
-        va.current = NQ;
-        const ca = (0, am.useRef)(null),
-          Ka = (0, am.useRef)(null),
-          [ya, ea] = (0, am.useState)(!1),
-          Fa = (0, Hm.o)(),
-          ba = (0, am.useRef)([]),
-          Va = (0, am.useRef)(null),
-          Da = (0, am.useRef)(null),
-          ua = (0, am.useRef)(null);
+        }), []), [Ua, pa] = (0, cD.useState)(PD.g), [ga, Za] = (0, cD.useState)(null), [Oa, da] = (0, cD.useState)(null), Dc = (0, cD.useRef)(!1), Ec = (0, cD.useRef)(null), ac = (0, cD.useRef)(Ua);
+        ac.current = Ua;
+        const cc = (0, cD.useRef)(ga);
+        cc.current = ga;
+        const mc = ga ? null : wa,
+          kc = mc && !mc.engineLocked ? mc.worldCodeEngine : null,
+          Tc = (0, cD.useRef)(Oa);
+        Tc.current = Oa;
+        const nc = (0, cD.useRef)(Ja);
+        nc.current = Ja;
+        const sc = (0, cD.useRef)(null),
+          Ic = (0, cD.useRef)(null),
+          [uc, yc] = (0, cD.useState)(!1),
+          Sc = (0, OD.s)(),
+          Cc = (0, cD.useRef)([]),
+          Fc = (0, cD.useRef)(null),
+          jc = (0, cD.useRef)(null),
+          Vc = (0, cD.useRef)(null);
 
-        function Ja(mm) {
-          Qx(mm), clearTimeout(DQ.current), DQ.current = setTimeout((() => {
-            Qx({
+        function Wc(DD) {
+          EE(DD), clearTimeout(ja.current), ja.current = setTimeout((() => {
+            EE({
               message: null,
               type: null
             })
           }), 3e3)
         }
-        const Aa = (0, am.useCallback)((function() {
-            let mm = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-            xa.current && Qa.current && (gm.gameBridge.send("sendCodeCollab", {
-              tn: Sm.c.Leave,
-              Jn: (0, Sm.z)(Qa.current),
-              ZK: !!mm || null
-            }), xa.current = !1, Qa.current = null), dQ(null)
+        const wc = (0, cD.useCallback)((function() {
+            let DD = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+            Dc.current && Ec.current && (vD.gameBridge.send("sendCodeCollab", {
+              ST: ND.e.Leave,
+              CT: (0, ND.x)(Ec.current),
+              Pu: !!DD || null
+            }), Dc.current = !1, Ec.current = null), Ka(null)
           }), []),
-          ka = (0, am.useCallback)((mm => {
-            const xm = {
+          Ac = (0, cD.useCallback)((DD => {
+            const ED = {
               kind: "lobby",
-              path: mm
+              path: DD
             };
-            Qa.current = xm, LQ(mm), qm.current = "", gm.gameBridge.send("sendCodeCollab", {
-              tn: Sm.c.Join,
-              Jn: (0, Sm.z)(xm)
-            }), xa.current = !0
+            Ec.current = ED, pa(DD), YD.current = "", vD.gameBridge.send("sendCodeCollab", {
+              ST: ND.e.Join,
+              CT: (0, ND.x)(ED)
+            }), Dc.current = !0
           }), []),
-          oa = (0, am.useCallback)((mm => {
-            var xm;
-            const Qm = null === (xm = Da.current) || void 0 === xm ? void 0 : xm.collabState;
-            return Qm && "lobby" === Qm.docKey.kind && Qm.docKey.path === mm && aa.current === mm ? Promise.resolve({
-              doc: Qm.doc,
-              version: Qm.version,
-              clientID: Qm.clientID,
-              docKey: Qm.docKey,
-              httpConfig: Qm.httpConfig
-            }) : new Promise(((xm, Qm) => {
-              const am = setTimeout((() => {
-                  ba.current = ba.current.filter((mm => mm !== Xm)), Qm(new Error(`Timed out joining ${mm}`))
+          Pc = (0, cD.useCallback)((DD => {
+            var ED;
+            const aD = null === (ED = jc.current) || void 0 === ED ? void 0 : ED.collabState;
+            return aD && "lobby" === aD.docKey.kind && aD.docKey.path === DD && ac.current === DD ? Promise.resolve({
+              doc: aD.doc,
+              version: aD.version,
+              clientID: aD.clientID,
+              docKey: aD.docKey,
+              httpConfig: aD.httpConfig
+            }) : new Promise(((ED, aD) => {
+              const cD = setTimeout((() => {
+                  Cc.current = Cc.current.filter((DD => DD !== mD)), aD(new Error(`Timed out joining ${DD}`))
                 }), 15e3),
-                Xm = Qm => {
-                  "lobby" === Qm.docKey.kind && Qm.docKey.path === mm && (clearTimeout(am), ba.current = ba.current.filter((mm => mm !== Xm)), xm(Qm))
+                mD = aD => {
+                  "lobby" === aD.docKey.kind && aD.docKey.path === DD && (clearTimeout(cD), Cc.current = Cc.current.filter((DD => DD !== mD)), ED(aD))
                 };
-              ba.current.push(Xm), aa.current !== mm ? (Aa(!0), ka(mm)) : xa.current || ka(mm)
+              Cc.current.push(mD), ac.current !== DD ? (wc(!0), Ac(DD)) : Dc.current || Ac(DD)
             }))
-          }), [ka, Aa]),
-          Sa = (0, am.useCallback)((async function(mm, xm) {
-            let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1e4;
-            const am = Date.now();
-            let Xm = mm in va.current;
-            for (; Xm !== xm;) {
-              if (Date.now() - am > Qm) throw new Error(`Timed out waiting for lobby path ${mm} present=${xm}`);
-              await (0, mx.J)(50), Xm = mm in va.current
+          }), [Ac, wc]),
+          Nc = (0, cD.useCallback)((async function(DD, ED) {
+            let aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1e4;
+            const cD = Date.now();
+            let mD = DD in nc.current;
+            for (; mD !== ED;) {
+              if (Date.now() - cD > aD) throw new Error(`Timed out waiting for lobby path ${DD} present=${ED}`);
+              await (0, dD.S)(50), mD = DD in nc.current
             }
           }), []),
-          Ta = (0, am.useCallback)((mm => {
-            const xm = va.current,
-              Qm = om.e in xm && om.g in xm;
-            if (!(0, Tm.l)(mm) || Qm) {
-              if (aa.current === mm) {
-                var am;
-                const Xm = Qm && (0, Tm.l)(mm) ? mm === om.e ? om.g : om.e : null !== (am = (0, Tm.d)(xm)) && void 0 !== am ? am : om.e;
-                Ka.current = {
-                  fromPath: mm,
-                  toPath: Xm
-                }, LQ(Xm)
+          Gc = (0, cD.useCallback)((DD => {
+            const ED = nc.current,
+              aD = PD.g in ED && PD.j in ED;
+            if (!(0, GD.g)(DD) || aD) {
+              if (ac.current === DD) {
+                var cD;
+                const mD = aD && (0, GD.g)(DD) ? DD === PD.g ? PD.j : PD.g : null !== (cD = (0, GD.c)(ED)) && void 0 !== cD ? cD : PD.g;
+                Ic.current = {
+                  fromPath: DD,
+                  toPath: mD
+                }, pa(mD)
               }
-              gm.gameBridge.send("sendCodeCollab", {
-                tn: Sm.c.DeleteFile,
-                Jn: (0, Sm.z)({
+              vD.gameBridge.send("sendCodeCollab", {
+                ST: ND.e.DeleteFile,
+                CT: (0, ND.x)({
                   kind: "lobby",
-                  path: aa.current
+                  path: ac.current
                 }),
-                kK: mm
+                Gu: DD
               })
             }
           }), []),
-          ra = (0, am.useCallback)((mm => {
-            rx.current = null, RQ(null), ma(null), !jm || mm === aa.current && xa.current || (Aa(!0), ka(mm))
-          }), [jm, Aa, ka]),
-          Ga = (0, am.useCallback)(((mm, xm) => {
-            const Qm = Em.e[mm],
-              am = Qm && xm in Qm.files ? xm : "index.ts";
-            if (mm !== Xa.current || am !== ga.current) {
-              var Xm;
-              if (mm !== Xa.current) null === (Xm = Va.current) || void 0 === Xm || Xm.stopContinuousSync(), Aa(!0);
-              RQ(mm), ma(am)
+          tc = (0, cD.useCallback)((DD => {
+            tE.current = null, Za(null), da(null), !hD || DD === ac.current && Dc.current || (wc(!0), Ac(DD))
+          }), [hD, wc, Ac]),
+          Qc = (0, cD.useCallback)(((DD, ED) => {
+            const aD = oD.e[DD],
+              cD = aD && ED in aD.files ? ED : "index.ts";
+            if (DD !== cc.current || cD !== Tc.current) {
+              var mD;
+              if (DD !== cc.current) null === (mD = Fc.current) || void 0 === mD || mD.stopContinuousSync(), wc(!0);
+              Za(DD), da(cD)
             }
-          }), [Aa]),
-          fa = (0, am.useCallback)((mm => {
-            var xm;
-            const Qm = aa.current,
-              am = va.current[Qm],
-              Xm = xa.current && !Xa.current && Qm in mm && void 0 !== am ? {
-                ...mm,
-                [Qm]: am
-              } : mm;
-            wQ(Xm);
-            const Om = ca.current;
-            if (Om && Om in mm) ca.current = null, Om !== aa.current && ra(Om);
-            else if (!(aa.current in mm) && xa.current && !Xa.current) {
-              var nm;
-              ra(null !== (nm = (0, Tm.d)(mm)) && void 0 !== nm ? nm : om.e)
+          }), [wc]),
+          rc = (0, cD.useCallback)((DD => {
+            var ED;
+            const aD = ac.current,
+              cD = nc.current[aD],
+              mD = Dc.current && !cc.current && aD in DD && void 0 !== cD ? {
+                ...DD,
+                [aD]: cD
+              } : DD;
+            Ra(mD);
+            const kD = sc.current;
+            if (kD && kD in DD) sc.current = null, kD !== ac.current && tc(kD);
+            else if (!(ac.current in DD) && Dc.current && !cc.current) {
+              var TD;
+              tc(null !== (TD = (0, GD.c)(DD)) && void 0 !== TD ? TD : PD.g)
             }
-            null === (xm = Va.current) || void 0 === xm || xm.onLobbyFilesChanged({
-              ...Xm,
-              ...(0, pm.o)(iQ.current.assets)
+            null === (ED = Fc.current) || void 0 === ED || ED.onLobbyFilesChanged({
+              ...mD,
+              ...(0, xD.i)(fa.current.assets)
             })
-          }), [ra]),
-          ia = (0, am.useCallback)((() => QX(aa.current).then((async mm => {
-            if (!xa.current || !mm.files) return null;
-            fa(mm.files);
-            const xm = await cx({
+          }), [tc]),
+          fc = (0, cD.useCallback)((() => Em(ac.current).then((async DD => {
+            if (!Dc.current || !DD.files) return null;
+            rc(DD.files);
+            const ED = await sE({
               action: "state"
             });
-            return WQ(xm), {
-              ...mm.files,
-              ...(0, pm.o)(xm.assets)
+            return la(ED), {
+              ...DD.files,
+              ...(0, xD.i)(ED.assets)
             }
-          })).catch((mm => (console.error("[CodeCollab] Failed to fetch lobby files via HTTP", mm), Ja({
+          })).catch((DD => (console.error("[CodeCollab] Failed to fetch lobby files via HTTP", DD), Wc({
             message: "Could not refresh the file list",
             type: "warning"
-          }), null)))), [fa, WQ]),
-          za = () => {
-            Mm()
+          }), null)))), [rc, la]),
+          Uc = () => {
+            zD()
           },
-          gX = Bm && wx;
-        ja(gX, za), (0, am.useEffect)((() => {
-          if (Xx(""), !Bm || !jm) return;
-          let mm = !1;
-          return iQ.current = {
+          Tm = LD && RE;
+        hc(Tm, Uc), (0, cD.useEffect)((() => {
+          if (cE(""), !LD || !hD) return;
+          let DD = !1;
+          return fa.current = {
             assets: {},
             revision: 0
-          }, MQ(iQ.current), cx({
+          }, za(fa.current), sE({
             action: "state"
-          }).then((xm => {
-            mm || WQ(xm)
-          })).catch((xm => {
-            console.error("Could not load project schematics", xm), mm || Xx("Could not load schematics. Reopen the Code Editor to retry.")
+          }).then((ED => {
+            DD || la(ED)
+          })).catch((ED => {
+            console.error("Could not load project schematics", ED), DD || cE("Could not load schematics. Reopen the Code Editor to retry.")
           })), () => {
-            mm = !0
+            DD = !0
           }
-        }), [Bm, jm, WQ]);
-        const YX = (0, am.useCallback)((function() {
-            let mm = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-            Qa.current && ("lobby" === Qa.current.kind && Pa.f.startRun(), gm.gameBridge.send("sendCodeCollab", {
-              tn: Sm.c.Submit,
-              Jn: (0, Sm.z)(Qa.current),
-              ...mm ? {
-                Tn: "keepOpen"
+        }), [LD, hD, la]);
+        const nm = (0, cD.useCallback)((function() {
+            let DD = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+            Ec.current && ("lobby" === Ec.current.kind && ec.g.startRun(), vD.gameBridge.send("sendCodeCollab", {
+              ST: ND.e.Submit,
+              CT: (0, ND.x)(Ec.current),
+              ...DD ? {
+                eT: "keepOpen"
               } : {}
             }))
           }), []),
-          vX = function() {
-            let mm = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-            "exportButton" === nQ && ((0, hQ.f)("exportButton"), FQ.current = !0), (0, Ym.h)(mm), bQ.current = !0, za()
+          sm = function() {
+            let DD = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+            "exportButton" === ka && ((0, qa.f)("exportButton"), Sa.current = !0), (0, nD.k)(DD), Ca.current = !0, Uc()
           },
-          cX = (0, am.useCallback)((() => {
-            if (!Qa.current || "lobby" !== Qa.current.kind) return;
-            const mm = uQ.trim();
-            (0, rm.q)(mm) ? (gm.gameBridge.send("sendCodeCollab", {
-              tn: Sm.c.ReloadAsVariation,
-              Jn: (0, Sm.z)(Qa.current),
-              Tn: mm
-            }), JQ(!1)) : Ja({
+          Im = (0, cD.useCallback)((() => {
+            if (!Ec.current || "lobby" !== Ec.current.kind) return;
+            const DD = Va.trim();
+            (0, tD.s)(DD) ? (vD.gameBridge.send("sendCodeCollab", {
+              ST: ND.e.ReloadAsVariation,
+              CT: (0, ND.x)(Ec.current),
+              eT: DD
+            }), Wa(!1)) : Wc({
               message: "Variation must be 1-32 characters: A-Z, a-z, 0-9, _, -",
               type: "warning"
             })
-          }), [uQ]),
-          KX = (0, am.useCallback)((mm => {
-            gm.gameBridge.send("sendCodeCollab", {
-              tn: Sm.c.SetEngine,
-              Jn: (0, Sm.z)({
+          }), [Va]),
+          um = (0, cD.useCallback)((DD => {
+            vD.gameBridge.send("sendCodeCollab", {
+              ST: ND.e.SetEngine,
+              CT: (0, ND.x)({
                 kind: "lobby",
-                path: aa.current
+                path: ac.current
               }),
-              Tn: mm
+              eT: DD
             })
           }), []),
-          yX = (0, am.useCallback)((mm => {
-            if (!Xa.current && XQ && (Cm.current || jm)) {
-              if (jm) {
-                var xm;
-                const Qm = (0, Tm.q)(va.current, aa.current),
-                  am = (0, dm.p)(mm, Qm);
-                return qm.current = am, wQ((mm => ({
-                  ...mm,
-                  [aa.current]: am
-                }))), void(null === (xm = Va.current) || void 0 === xm || xm.onDocTextChanged(aa.current, am))
+          ym = (0, cD.useCallback)((DD => {
+            if (!cc.current && ca && (gD.current || hD)) {
+              if (hD) {
+                var ED;
+                const aD = (0, GD.m)(nc.current, ac.current),
+                  cD = (0, KD.n)(DD, aD);
+                return YD.current = cD, Ra((DD => ({
+                  ...DD,
+                  [ac.current]: cD
+                }))), void(null === (ED = Fc.current) || void 0 === ED || ED.onDocTextChanged(ac.current, cD))
               }
-              qm.current = mm, Hx(mm)
+              YD.current = DD, OE(DD)
             }
-          }), [XQ, jm]);
-        (0, nm.d)("EditLobbyCode", (mm => {
-          var xm;
+          }), [ca, hD]);
+        (0, TD.e)("EditLobbyCode", (DD => {
+          var ED;
           let {
-            pos: Qm,
-            source: am
-          } = mm;
-          um.featureFlags.canSeePlayerWrittenText && jm && (Aa(), Lm(Qm), qm.current = "", wQ({
-            [om.e]: ""
-          }), oQ(null), LQ(om.e), RQ(null), ma(null), ca.current = null, Ka.current = null, null === (xm = Va.current) || void 0 === xm || xm.stopContinuousSync(), (0, La.k)(Ia.d.stack()) || lm(), aX(am), ka(om.e))
-        })), (0, nm.d)("EditCodeBlock", (mm => {
+            pos: aD,
+            source: cD
+          } = DD;
+          VD.featureFlags.canSeePlayerWrittenText && hD && (wc(), pD(aD), YD.current = "", Ra({
+            [PD.g]: ""
+          }), Pa(null), pa(PD.g), Za(null), da(null), sc.current = null, Ic.current = null, null === (ED = Fc.current) || void 0 === ED || ED.stopContinuousSync(), (0, pc.p)(Xc.f.stack()) || iD(), am(cD), Ac(PD.g))
+        })), (0, TD.e)("EditCodeBlock", (DD => {
           let {
-            pos: xm,
-            canChangePos: Qm,
-            source: am
-          } = mm;
-          if (um.featureFlags.canSeePlayerWrittenText && !jm)
-            if (Aa(), null !== xm && (xm = [...xm]), Lm(xm), Cm.current = Qm, null !== xm) {
-              var Xm;
-              qm.current = "", Hx(""), lm(), "codeEditor" === (null === (Xm = Ia.d.topDialog()) || void 0 === Xm ? void 0 : Xm.menu) && aX(am);
-              const mm = {
+            pos: ED,
+            canChangePos: aD,
+            source: cD
+          } = DD;
+          if (VD.featureFlags.canSeePlayerWrittenText && !hD)
+            if (wc(), null !== ED && (ED = [...ED]), pD(ED), gD.current = aD, null !== ED) {
+              var mD;
+              YD.current = "", OE(""), iD(), "codeEditor" === (null === (mD = Xc.f.topDialog()) || void 0 === mD ? void 0 : mD.menu) && am(cD);
+              const DD = {
                   kind: "codeBlock",
-                  pos: xm
+                  pos: ED
                 },
-                Om = (0, Sm.z)(mm);
-              mQ.current !== Om && (mQ.current = Om, Wx([]), Cx(jx)), QQ((0, qa.c)(Om, [xm[0], xm[1], xm[2]], !!Qm)), Qa.current = mm, gm.gameBridge.send("sendCodeCollab", {
-                tn: Sm.c.Join,
-                Jn: (0, Sm.z)(mm)
-              }), xa.current = !0
-            } else Bm && Mm()
-        })), (0, nm.d)("codeCollabRejoin", (mm => {
-          const xm = Qa.current ? (0, Sm.z)(Qa.current) : null;
-          xm && mm.docKey === xm && (qm.current = mm.doc, jm || Hx(mm.doc), dQ((xm => xm ? {
-            ...xm,
-            doc: mm.doc,
-            version: mm.version,
-            clientID: (0, Im.g)()
-          } : xm)))
-        })), (0, nm.d)("codeCollab", (mm => {
-          var xm;
-          const Qm = Qa.current ? (0, Sm.z)(Qa.current) : null;
-          if (mm.type === Sm.g.LobbyFilesChanged && jm) {
-            if ("string" !== typeof mm.files) return void ia();
+                kD = (0, ND.x)(DD);
+              dE.current !== kD && (dE.current = kD, lE([]), gE(hE)), Ea((0, Yc.b)(kD, [ED[0], ED[1], ED[2]], !!aD)), Ec.current = DD, vD.gameBridge.send("sendCodeCollab", {
+                ST: ND.e.Join,
+                CT: (0, ND.x)(DD)
+              }), Dc.current = !0
+            } else LD && zD()
+        })), (0, TD.e)("codeCollabRejoin", (DD => {
+          const ED = Ec.current ? (0, ND.x)(Ec.current) : null;
+          ED && DD.docKey === ED && (YD.current = DD.doc, hD || OE(DD.doc), Ka((ED => ED ? {
+            ...ED,
+            doc: DD.doc,
+            version: DD.version,
+            clientID: (0, XD.e)()
+          } : ED)))
+        })), (0, TD.e)("codeCollab", (DD => {
+          var ED;
+          const aD = Ec.current ? (0, ND.x)(Ec.current) : null;
+          if (DD.type === ND.i.LobbyFilesChanged && hD) {
+            if ("string" !== typeof DD.files) return void fc();
             try {
-              fa(JSON.parse(mm.files))
-            } catch (Ym) {
-              console.error("[CodeCollab] Failed to parse lobby files", Ym), ia()
+              rc(JSON.parse(DD.files))
+            } catch (nD) {
+              console.error("[CodeCollab] Failed to parse lobby files", nD), fc()
             }
             return
           }
-          if (mm.type === Sm.g.EngineSettings && jm) return void oQ(Dx(mm.engineSettings));
-          const am = mm.type === Sm.g.Joined ? (0, Sm.k)(mm.docKey) : null,
-            Xm = jm && "lobby" === (null === (xm = Qa.current) || void 0 === xm ? void 0 : xm.kind) && (0, Tm.l)(Qa.current.path) && "lobby" === (null === am || void 0 === am ? void 0 : am.kind) && (0, Tm.l)(am.path);
-          if (!Qm || mm.docKey === Qm || Xm)
-            if (mm.type !== Sm.g.ForceClose) {
-              if (Bm)
-                if (mm.type === Sm.g.Joined) {
-                  var nm;
-                  const cm = JSON.parse(mm.peers),
-                    Km = mm.existingCursors ? JSON.parse(mm.existingCursors) : [],
-                    Fm = (0, Im.g)(),
-                    bm = vx(),
+          if (DD.type === ND.i.EngineSettings && hD) return void Pa(jE(DD.engineSettings));
+          const cD = DD.type === ND.i.Joined ? (0, ND.m)(DD.docKey) : null,
+            mD = hD && "lobby" === (null === (ED = Ec.current) || void 0 === ED ? void 0 : ED.kind) && (0, GD.g)(Ec.current.path) && "lobby" === (null === cD || void 0 === cD ? void 0 : cD.kind) && (0, GD.g)(cD.path);
+          if (!aD || DD.docKey === aD || mD)
+            if (DD.type !== ND.i.ForceClose) {
+              if (LD)
+                if (DD.type === ND.i.Joined) {
+                  var TD;
+                  const sD = JSON.parse(DD.peers),
+                    ID = DD.existingCursors ? JSON.parse(DD.existingCursors) : [],
+                    SD = (0, XD.e)(),
+                    CD = nE(),
                     {
-                      gsUrl: Vm,
-                      gameNameWithVariation: Dm,
-                      lobbyName: um
-                    } = bm,
-                    Pm = null !== (nm = (0, Sm.k)(mm.docKey)) && void 0 !== nm ? nm : Qa.current;
-                  Pm && (Qa.current = Pm, "lobby" === Pm.kind && (LQ(Pm.path), aa.current = Pm.path));
-                  const tm = Pm || (jm ? {
+                      gsUrl: FD,
+                      gameNameWithVariation: jD,
+                      lobbyName: VD
+                    } = CD,
+                    eD = null !== (TD = (0, ND.m)(DD.docKey)) && void 0 !== TD ? TD : Ec.current;
+                  eD && (Ec.current = eD, "lobby" === eD.kind && (pa(eD.path), ac.current = eD.path));
+                  const bD = eD || (hD ? {
                     kind: "lobby",
-                    path: aa.current
+                    path: ac.current
                   } : {
                     kind: "codeBlock",
-                    pos: zm
+                    pos: UD
                   });
 
-                  function Jm(xm) {
-                    var Qm, am;
-                    if (xm.schematicId && EQ(xm.schematicId), !xa.current) return;
-                    const Xm = null !== (Qm = xm.code) && void 0 !== Qm ? Qm : "",
-                      Om = null !== (am = xm.collabVersion) && void 0 !== am ? am : 0;
-                    qm.current = Xm, jm || Hx(Xm), jm && xm.files ? wQ(xm.files) : jm && wQ((mm => ({
-                      ...mm,
-                      [aa.current]: Xm
+                  function WD(ED) {
+                    var aD, cD;
+                    if (ED.schematicId && oa(ED.schematicId), !Dc.current) return;
+                    const mD = null !== (aD = ED.code) && void 0 !== aD ? aD : "",
+                      kD = null !== (cD = ED.collabVersion) && void 0 !== cD ? cD : 0;
+                    YD.current = mD, hD || OE(mD), hD && ED.files ? Ra(ED.files) : hD && Ra((DD => ({
+                      ...DD,
+                      [ac.current]: mD
                     })));
-                    const nm = {
-                      doc: Xm,
-                      version: Om,
-                      clientID: Fm,
-                      docKey: tm,
-                      peers: cm,
-                      editorCount: mm.editorCount,
-                      existingCursors: Km,
-                      httpConfig: bm
+                    const TD = {
+                      doc: mD,
+                      version: kD,
+                      clientID: SD,
+                      docKey: bD,
+                      peers: sD,
+                      editorCount: DD.editorCount,
+                      existingCursors: ID,
+                      httpConfig: CD
                     };
-                    if (dQ(nm), "lobby" === tm.kind) {
-                      var gm;
-                      const mm = {
-                        doc: Xm,
-                        version: Om,
-                        clientID: Fm,
-                        docKey: tm,
-                        httpConfig: bm
+                    if (Ka(TD), "lobby" === bD.kind) {
+                      var vD;
+                      const DD = {
+                        doc: mD,
+                        version: kD,
+                        clientID: SD,
+                        docKey: bD,
+                        httpConfig: CD
                       };
-                      for (const xm of [...ba.current]) xm(mm);
-                      null === (gm = Va.current) || void 0 === gm || gm.startWhenReady()
+                      for (const ED of [...Cc.current]) ED(DD);
+                      null === (vD = Fc.current) || void 0 === vD || vD.startWhenReady()
                     }
-                    xm.canSeeCode ? (clearTimeout(DQ.current), Qx({
+                    ED.canSeeCode ? (clearTimeout(ja.current), EE({
                       message: null,
                       type: null
-                    })) : function(mm) {
-                      clearTimeout(DQ.current), Qx(mm)
-                    }(nX);
-                    const Ym = rx.current;
-                    rx.current = null, jm && Ym && xm.files && Ym in xm.files && Ym !== aa.current && ra(Ym)
+                    })) : function(DD) {
+                      clearTimeout(ja.current), EE(DD)
+                    }(km);
+                    const nD = tE.current;
+                    tE.current = null, hD && nD && ED.files && nD in ED.files && nD !== ac.current && tc(nD)
                   }
-                  jm ? QX(aa.current).then(Jm).catch((mm => {
-                    console.error("[CodeCollab] Failed to fetch lobby code via HTTP", mm), Aa()
-                  })) : (0, em.postJsonWithMetricsCookiesAndJsonResponse)(`${Vm}/code/get-code-block`, ym.Zb["get-code-block"].toBuffer({
-                    gameNameWithVariation: Dm,
-                    lobbyName: um,
-                    pos: zm
+                  hD ? Em(ac.current).then(WD).catch((DD => {
+                    console.error("[CodeCollab] Failed to fetch lobby code via HTTP", DD), wc()
+                  })) : (0, yD.postJsonWithMetricsCookiesAndJsonResponse)(`${FD}/code/get-code-block`, uD.Nb["get-code-block"].toBuffer({
+                    gameNameWithVariation: jD,
+                    lobbyName: VD,
+                    pos: UD
                   }), {
                     retries: 1
-                  }).then(Jm).catch((mm => {
-                    console.error("[CodeCollab] Failed to fetch code block via HTTP", mm), Aa()
+                  }).then(WD).catch((DD => {
+                    console.error("[CodeCollab] Failed to fetch code block via HTTP", DD), wc()
                   }))
-                } else if (mm.type === Sm.g.Presence) {
-                if (!Qm) return;
-                const Am = JSON.parse(mm.peers);
-                dQ((xm => xm ? {
-                  ...xm,
-                  peers: Am,
-                  editorCount: mm.editorCount
-                } : xm))
+                } else if (DD.type === ND.i.Presence) {
+                if (!aD) return;
+                const wD = JSON.parse(DD.peers);
+                Ka((ED => ED ? {
+                  ...ED,
+                  peers: wD,
+                  editorCount: DD.editorCount
+                } : ED))
               }
             } else {
-              var gm;
-              if (!Qm) return;
-              Bm && jm && "keptOpen" === mm.updates && Om.k.LK("CodeEditorKeepEdits");
-              const Zm = Qa.current;
-              xa.current = !1, Qa.current = null, dQ(null);
-              if (!jm || "close" === mm.updates) return (0, wa.k)(), void(Bm && Mm());
-              if (!Bm) return;
-              const km = va.current,
-                rm = Ka.current;
-              Ka.current = null;
-              const dm = "lobby" === (null === Zm || void 0 === Zm ? void 0 : Zm.kind) && Zm.path === (null === rm || void 0 === rm ? void 0 : rm.fromPath),
-                sm = rm && (dm || rm.toPath in km || (0, Tm.l)(rm.toPath)) ? rm.toPath : aa.current in km ? aa.current : null !== (gm = (0, Tm.d)(km)) && void 0 !== gm ? gm : om.e;
-              ka(sm)
+              var vD;
+              if (!aD) return;
+              LD && hD && "keptOpen" === DD.updates && kD.l.Ou("CodeEditorKeepEdits");
+              const MD = Ec.current;
+              Dc.current = !1, Ec.current = null, Ka(null);
+              if (!hD || "close" === DD.updates) return (0, Rc.g)(), void(LD && zD());
+              if (!LD) return;
+              const AD = nc.current,
+                tD = Ic.current;
+              Ic.current = null;
+              const KD = "lobby" === (null === MD || void 0 === MD ? void 0 : MD.kind) && MD.path === (null === tD || void 0 === tD ? void 0 : tD.fromPath),
+                HD = tD && (KD || tD.toPath in AD || (0, GD.g)(tD.toPath)) ? tD.toPath : ac.current in AD ? ac.current : null !== (vD = (0, GD.c)(AD)) && void 0 !== vD ? vD : PD.g;
+              Ac(HD)
             }
-        })), (0, nm.d)("WorldLinkedSchematic", (mm => {
-          EQ(mm)
-        })), (0, nm.d)("refetchCode", (() => {
-          um.featureFlags.canSeePlayerWrittenText && Bm && xa.current && (XQ || (Aa(), jm ? Om.k.LK("EditLobbyCode", {
-            pos: zm
-          }) : Om.k.LK("EditCodeBlock", {
-            pos: zm,
-            canChangePos: Cm.current
+        })), (0, TD.e)("WorldLinkedSchematic", (DD => {
+          oa(DD)
+        })), (0, TD.e)("refetchCode", (() => {
+          VD.featureFlags.canSeePlayerWrittenText && LD && Dc.current && (ca || (wc(), hD ? kD.l.Ou("EditLobbyCode", {
+            pos: UD
+          }) : kD.l.Ou("EditCodeBlock", {
+            pos: UD,
+            canChangePos: gD.current
           })))
         }));
-        const eX = (0, am.useCallback)((() => {
-            Bm && (tx(!1), window.open("/docs", "_blank", "popup=yes,width=1200,height=800"))
-          }), [Bm]),
-          FX = (0, am.useCallback)((() => {
-            tx(!1)
+        const Sm = (0, cD.useCallback)((() => {
+            LD && (bE(!1), window.open("/docs", "_blank", "popup=yes,width=1200,height=800"))
+          }), [LD]),
+          Cm = (0, cD.useCallback)((() => {
+            bE(!1)
           }), []);
-        (0, am.useEffect)((() => {
-          Bm && XQ && ("docsButton" === vQ && bx ? (0, hQ.f)("docsButton") : vQ && hQ.i.includes(vQ) && !bx && (tx(!0), px(!1)))
-        }), [Bm, XQ, vQ, bx, px]);
-        const bX = (0, am.useCallback)((() => {
-          px(!1)
-        }), [px]);
-        (0, am.useEffect)((() => {
-          Bm && XQ && aQ && ("aiHelperButton" === eQ && Bx ? (0, hQ.f)("aiHelperButton") : eQ && hQ.e.includes(eQ) && !Bx && (px(!0), tx(!1)))
-        }), [Bm, XQ, aQ, eQ, Bx, px]), (0, am.useEffect)((() => {
-          if (!gX || !XQ) return;
-          const mm = jm ? "worldCode" : "codeBlock";
-          return (0, hQ.D)(mm, !0), () => {
-            (0, hQ.D)(mm, !1)
+        (0, cD.useEffect)((() => {
+          LD && ca && ("docsButton" === na && CE ? (0, qa.f)("docsButton") : na && qa.i.includes(na) && !CE && (bE(!0), xE(!1)))
+        }), [LD, ca, na, CE, xE]);
+        const Fm = (0, cD.useCallback)((() => {
+          xE(!1)
+        }), [xE]);
+        (0, cD.useEffect)((() => {
+          LD && ca && aa && ("aiHelperButton" === ya && LE ? (0, qa.f)("aiHelperButton") : ya && qa.d.includes(ya) && !LE && (xE(!0), bE(!1)))
+        }), [LD, ca, aa, ya, LE, xE]), (0, cD.useEffect)((() => {
+          if (!Tm || !ca) return;
+          const DD = hD ? "worldCode" : "codeBlock";
+          return (0, qa.E)(DD, !0), () => {
+            (0, qa.E)(DD, !1)
           }
-        }), [gX, XQ, jm]), (0, am.useEffect)((() => {
-          if (Bm) return () => {
-            FQ.current ? FQ.current = !1 : (0, hQ.B)()
+        }), [Tm, ca, hD]), (0, cD.useEffect)((() => {
+          if (LD) return () => {
+            Sa.current ? Sa.current = !1 : (0, qa.B)()
           }
-        }), [Bm]), (0, am.useEffect)((() => {
-          (0, hQ.E)("exportButton", !!OQ)
-        }), [OQ]);
+        }), [LD]), (0, cD.useEffect)((() => {
+          (0, qa.I)("exportButton", !!ma)
+        }), [ma]);
         const {
-          t: VX
-        } = (0, Zm.A)(), DX = !Bx && jx > Lx, uX = DX ? Dm.T : Dm.G, PX = (0, am.useCallback)(((mm, xm, Qm) => {
-          Om.k.LK("CodeEditorGoToLine", {
-            path: mm,
-            line: xm,
-            column: Qm
-          }), jm && ra(mm)
-        }), [jm, ra]), tX = (0, am.useMemo)((() => jm ? Pa.f : zm && da.forBlock(zm)), [jm, zm]), JX = (0, am.useCallback)((() => {
-          const mm = Qa.current;
-          "codeBlock" === (null === mm || void 0 === mm ? void 0 : mm.kind) ? Om.k.LK("codeCollabRun", {
-            docKey: (0, Sm.z)(mm),
-            runId: da.startRun(mm.pos)
-          }): YX(!0)
-        }), [YX]), AX = !!XQ && (jm || !!Cm.current), ZX = ta({
-          store: tX,
-          codeBlock: !jm,
-          run: AX ? JX : null,
-          goToLine: PX
-        }), kX = (0, am.useCallback)((mm => {
-          ua.current = mm
-        }), []), oX = function(mm, xm) {
-          const [Qm, Xm] = (0, am.useState)(null);
-          return (0, am.useEffect)((() => {
-            if (!xm) return void Xm(null);
-            let Qm = !1;
-            return Rm(mm).then((mm => {
-              Qm || Xm(mm)
-            }), (mm => {
-              console.error("[CodeEditor] could not collect the imported plugins", mm), Qm || Xm(null)
+          t: jm
+        } = (0, MD.H)(), Vm = !LE && hE > pE, em = Vm ? jD.R : jD.G, bm = (0, cD.useCallback)(((DD, ED, aD) => {
+          kD.l.Ou("CodeEditorGoToLine", {
+            path: DD,
+            line: ED,
+            column: aD
+          }), hD && tc(DD)
+        }), [hD, tc]), Wm = (0, cD.useMemo)((() => hD ? ec.g : UD && Kc.forBlock(UD)), [hD, UD]), wm = (0, cD.useCallback)((() => {
+          const DD = Ec.current;
+          "codeBlock" === (null === DD || void 0 === DD ? void 0 : DD.kind) ? kD.l.Ou("codeCollabRun", {
+            docKey: (0, ND.x)(DD),
+            runId: Kc.startRun(DD.pos)
+          }): nm(!0)
+        }), [nm]), Mm = !!ca && (hD || !!gD.current), Am = bc({
+          store: Wm,
+          codeBlock: !hD,
+          run: Mm ? wm : null,
+          goToLine: bm
+        }), Pm = (0, cD.useCallback)((DD => {
+          Vc.current = DD
+        }), []), Nm = function(DD, ED) {
+          const [aD, mD] = (0, cD.useState)(null);
+          return (0, cD.useEffect)((() => {
+            if (!ED) return void mD(null);
+            let aD = !1;
+            return ZD(DD).then((DD => {
+              aD || mD(DD)
+            }), (DD => {
+              console.error("[CodeEditor] could not collect the imported plugins", DD), aD || mD(null)
             })), () => {
-              Qm = !0
+              aD = !0
             }
-          }), [mm, xm]), Qm
-        }(NQ, Bm);
-        (0, am.useEffect)((() => {
-          oX && CQ && !oX.includes(CQ) && (RQ(null), ma(null), jm && !xa.current && ka(aa.current))
-        }), [CQ, oX, jm, ka]), Da.current = {
-          collabState: rQ,
-          ensureJoinedPath: oa,
-          waitForLobbyPath: Sa,
-          pullLobbyFiles: ia,
-          t: VX,
-          canEditCode: !!XQ
-        }, Va.current || (Va.current = new gx({
+          }), [DD, ED]), aD
+        }(Ja, LD);
+        (0, cD.useEffect)((() => {
+          Nm && ga && !Nm.includes(ga) && (Za(null), da(null), hD && !Dc.current && Ac(ac.current))
+        }), [ga, Nm, hD, Ac]), jc.current = {
+          collabState: ta,
+          ensureJoinedPath: Pc,
+          waitForLobbyPath: Nc,
+          pullLobbyFiles: fc,
+          t: jm,
+          canEditCode: !!ca
+        }, Fc.current || (Fc.current = new TE({
           getLobbyFiles: () => ({
-            ...va.current,
-            ...(0, pm.o)(iQ.current.assets)
+            ...nc.current,
+            ...(0, xD.i)(fa.current.assets)
           }),
-          deleteSchematic: async mm => {
-            const xm = await cx({
+          deleteSchematic: async DD => {
+            const ED = await sE({
               action: "remove",
-              path: mm,
-              expectedRevision: iQ.current.revision
+              path: DD,
+              expectedRevision: fa.current.revision
             });
-            WQ(xm)
+            la(ED)
           },
-          getActivePath: () => aa.current,
+          getActivePath: () => ac.current,
           getCollabSnapshot: () => {
-            var mm;
-            if (Xa.current) return null;
-            const xm = null === (mm = Da.current) || void 0 === mm ? void 0 : mm.collabState;
-            return xm ? {
-              doc: xm.doc,
-              version: xm.version,
-              clientID: xm.clientID,
-              docKey: xm.docKey,
-              httpConfig: xm.httpConfig
+            var DD;
+            if (cc.current) return null;
+            const ED = null === (DD = jc.current) || void 0 === DD ? void 0 : DD.collabState;
+            return ED ? {
+              doc: ED.doc,
+              version: ED.version,
+              clientID: ED.clientID,
+              docKey: ED.docKey,
+              httpConfig: ED.httpConfig
             } : null
           },
-          replaceActiveDoc: (mm, xm) => {
-            var Qm, am;
-            return null !== (Qm = null === (am = ua.current) || void 0 === am ? void 0 : am.call(ua, mm, xm)) && void 0 !== Qm && Qm
+          replaceActiveDoc: (DD, ED) => {
+            var aD, cD;
+            return null !== (aD = null === (cD = Vc.current) || void 0 === cD ? void 0 : cD.call(Vc, DD, ED)) && void 0 !== aD && aD
           },
-          ensureJoined: mm => Da.current.ensureJoinedPath(mm),
-          createFile: (mm, xm) => {
-            !1 !== (null === xm || void 0 === xm ? void 0 : xm.focus) && (ca.current = mm), gm.gameBridge.send("sendCodeCollab", {
-              tn: Sm.c.CreateFile,
-              Jn: (0, Sm.z)({
+          ensureJoined: DD => jc.current.ensureJoinedPath(DD),
+          createFile: (DD, ED) => {
+            !1 !== (null === ED || void 0 === ED ? void 0 : ED.focus) && (sc.current = DD), vD.gameBridge.send("sendCodeCollab", {
+              ST: ND.e.CreateFile,
+              CT: (0, ND.x)({
                 kind: "lobby",
-                path: aa.current
+                path: ac.current
               }),
-              kK: mm
+              Gu: DD
             })
           },
-          renameFile: (mm, xm) => {
-            const Qm = (0, Sm.z)({
+          renameFile: (DD, ED) => {
+            const aD = (0, ND.x)({
               kind: "lobby",
-              path: aa.current
+              path: ac.current
             });
-            aa.current === mm && (Ka.current = {
-              fromPath: mm,
-              toPath: xm
-            }, LQ(xm)), gm.gameBridge.send("sendCodeCollab", {
-              tn: Sm.c.RenameFile,
-              Jn: Qm,
-              kK: mm,
-              oK: xm
+            ac.current === DD && (Ic.current = {
+              fromPath: DD,
+              toPath: ED
+            }, pa(ED)), vD.gameBridge.send("sendCodeCollab", {
+              ST: ND.e.RenameFile,
+              CT: aD,
+              Gu: DD,
+              tu: ED
             })
           },
-          deleteFile: mm => {
-            Ta(mm)
+          deleteFile: DD => {
+            Gc(DD)
           },
-          waitForLobbyPath: (mm, xm, Qm) => Da.current.waitForLobbyPath(mm, xm, Qm),
-          pullLobbyFiles: () => Da.current.pullLobbyFiles(),
-          setMessage: (mm, xm) => {
-            Ja({
-              message: mm,
-              type: xm
+          waitForLobbyPath: (DD, ED, aD) => jc.current.waitForLobbyPath(DD, ED, aD),
+          pullLobbyFiles: () => jc.current.pullLobbyFiles(),
+          setMessage: (DD, ED) => {
+            Wc({
+              message: DD,
+              type: ED
             })
           },
           onUnlinked: () => {
-            ea(!1)
+            yc(!1)
           },
-          t: mm => Da.current.t(mm),
-          canEditCode: () => Da.current.canEditCode,
+          t: DD => jc.current.t(DD),
+          canEditCode: () => jc.current.canEditCode,
           getStorageKey: () => {
             const {
-              gameNameWithVariation: mm,
-              lobbyName: xm
-            } = gm.gameBridge.latest("connectedGame");
-            return (0, Hm.g)(mm, xm)
+              gameNameWithVariation: DD,
+              lobbyName: ED
+            } = vD.gameBridge.latest("connectedGame");
+            return (0, OD.g)(DD, ED)
           }
         }));
-        const SX = (0, am.useCallback)((async mm => {
-            const xm = Va.current;
-            if (!xm) return !1;
+        const Gm = (0, cD.useCallback)((async DD => {
+            const ED = Fc.current;
+            if (!ED) return !1;
             try {
-              return await xm.writeLobbyFiles(mm)
-            } catch (Qm) {
-              return console.error("World Code AI: couldn't write the change", Qm), !1
+              return await ED.writeLobbyFiles(DD)
+            } catch (aD) {
+              return console.error("World Code AI: couldn't write the change", aD), !1
             }
           }), []),
-          TX = (0, am.useCallback)((async mm => {
-            var xm, Qm;
-            const am = null === (xm = mm.find((mm => mm.path === Za.d))) || void 0 === xm ? void 0 : xm.text,
-              Xm = Qa.current;
-            return void 0 !== am && "codeBlock" === (null === Xm || void 0 === Xm ? void 0 : Xm.kind) && (!(null === (Qm = ua.current) || void 0 === Qm || !Qm.call(ua, (0, Sm.z)(Xm), am)) && (qm.current = am, Hx(am), !0))
+          tm = (0, cD.useCallback)((async DD => {
+            var ED, aD;
+            const cD = null === (ED = DD.find((DD => DD.path === Mc.c))) || void 0 === ED ? void 0 : ED.text,
+              mD = Ec.current;
+            return void 0 !== cD && "codeBlock" === (null === mD || void 0 === mD ? void 0 : mD.kind) && (!(null === (aD = Vc.current) || void 0 === aD || !aD.call(Vc, (0, ND.x)(mD), cD)) && (YD.current = cD, OE(cD), !0))
           }), []),
-          rX = (0, am.useCallback)((async () => {
+          Km = (0, cD.useCallback)((async () => {
             try {
-              var mm, xm;
-              const Qm = await QX(om.e);
-              return !1 === Qm.canSeeCode ? null : null !== (mm = Qm.files) && void 0 !== mm ? mm : {
-                [om.e]: null !== (xm = Qm.code) && void 0 !== xm ? xm : ""
+              var DD, ED;
+              const aD = await Em(PD.g);
+              return !1 === aD.canSeeCode ? null : null !== (DD = aD.files) && void 0 !== DD ? DD : {
+                [PD.g]: null !== (ED = aD.code) && void 0 !== ED ? ED : ""
               }
-            } catch (Qm) {
-              return console.error("World Code AI: couldn't read World Code for a code block", Qm), null
+            } catch (aD) {
+              return console.error("World Code AI: couldn't read World Code for a code block", aD), null
             }
           }), []),
-          dX = (0, am.useMemo)((() => ({
-            [Za.d]: Rx
-          })), [Rx]),
-          sX = (0, am.useCallback)(((mm, xm) => {
-            Om.k.LK("CodeEditorGoToLine", {
-              path: Za.d,
-              line: xm
+          Hm = (0, cD.useMemo)((() => ({
+            [Mc.c]: ZE
+          })), [ZE]),
+          Qm = (0, cD.useCallback)(((DD, ED) => {
+            kD.l.Ou("CodeEditorGoToLine", {
+              path: Mc.c,
+              line: ED
             })
           }), []);
-        (0, am.useEffect)((() => {
-          Bx && Bm && Cx(jx)
-        }), [Bx, Bm, jx]);
-        const GX = (0, am.useCallback)((() => {
-            var mm, xm;
-            YX();
-            const Qm = (0, um.isTouchscreen)() ? "open World Code again" : `press ${null!==(mm=null===(xm=Pm.t.OpenCodeEditor)||void 0===xm?void 0:xm[0])&&void 0!==mm?mm:"F8"}`,
-              am = jm ? `\ud83e\udd16 Try out your change, then ${Qm} to tell the AI Helper how it went.` : "\ud83e\udd16 Click the code block to try your change, then open it again to tell the AI Helper how it went.";
-            Om.k.LK("chat", {
+        (0, cD.useEffect)((() => {
+          LE && LD && gE(hE)
+        }), [LE, LD, hE]);
+        const rm = (0, cD.useCallback)((() => {
+            var DD, ED;
+            nm();
+            const aD = (0, VD.isTouchscreen)() ? "open World Code again" : `press ${null!==(DD=null===(ED=eD.C.OpenCodeEditor)||void 0===ED?void 0:ED[0])&&void 0!==DD?DD:"F8"}`,
+              cD = hD ? `\ud83e\udd16 Try out your change, then ${aD} to tell the AI Helper how it went.` : "\ud83e\udd16 Click the code block to try your change, then open it again to tell the AI Helper how it went.";
+            kD.l.Ou("chat", {
               content: [{
-                str: am,
+                str: cD,
                 style: {
-                  color: sm.s.cyanUiText
+                  color: HD.w.cyanUiText
                 }
               }]
             })
-          }), [YX, jm]),
-          fX = (0, am.useCallback)((mm => {
-            const xm = zm,
-              Qm = Cm.current;
-            jm || !xm || gm.gameBridge.lookup("codeBlockClickable", xm) ? (0, wa.l)(mm, {
+          }), [nm, hD]),
+          qm = (0, cD.useCallback)((DD => {
+            const ED = UD,
+              aD = gD.current;
+            hD || !ED || vD.gameBridge.lookup("codeBlockClickable", ED) ? (0, Rc.i)(DD, {
               submit: () => {
-                YX(), Om.k.LK("chat", {
+                nm(), kD.l.Ou("chat", {
                   content: [{
                     str: "\ud83e\udd16 Testing your change. The AI Helper comes back in a moment.",
                     style: {
-                      color: sm.s.cyanUiText
+                      color: HD.w.cyanUiText
                     }
                   }]
-                }), !jm && xm && setTimeout((() => {
-                  gm.gameBridge.send("clickCodeBlock", xm)
+                }), !hD && ED && setTimeout((() => {
+                  vD.gameBridge.send("clickCodeBlock", ED)
                 }), 1e3)
               },
               reopen: () => {
-                (0, VQ.s)() || (jm ? Om.k.LK("EditLobbyCode", {
-                  pos: xm
-                }) : Om.k.LK("EditCodeBlock", {
-                  pos: xm,
-                  canChangePos: Qm
+                (0, Fa.t)() || (hD ? kD.l.Ou("EditLobbyCode", {
+                  pos: ED
+                }) : kD.l.Ou("EditCodeBlock", {
+                  pos: ED,
+                  canChangePos: aD
                 }))
               }
-            }) : GX()
-          }), [YX, jm, zm, GX]),
-          hX = (0, am.useCallback)((() => {
-            px(!1)
-          }), [px]),
-          UX = (0, am.useRef)(za);
-        UX.current = za;
-        const NX = (0, am.useCallback)((function(mm) {
-            let xm = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-            Om.k.LK("WorldCodeAiDraft", {
-              text: mm,
-              send: xm
-            }), Om.k.LK("EditLobbyCode", {
-              pos: zm
+            }) : rm()
+          }), [nm, hD, UD, rm]),
+          Bm = (0, cD.useCallback)((() => {
+            xE(!1)
+          }), [xE]),
+          Jm = (0, cD.useRef)(Uc);
+        Jm.current = Uc;
+        const Rm = (0, cD.useCallback)((function(DD) {
+            let ED = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+            kD.l.Ou("WorldCodeAiDraft", {
+              text: DD,
+              send: ED
+            }), kD.l.Ou("EditLobbyCode", {
+              pos: UD
             })
-          }), [zm]),
-          wX = (0, am.useCallback)((mm => {
-            mm.codeBlock && !jm && UX.current(), mm.codeBlock ? Om.k.LK("EditCodeBlock", {
-              pos: [...mm.pos],
-              canChangePos: mm.canChangePos
-            }) : Om.k.LK("EditLobbyCode", {
-              pos: zm
+          }), [UD]),
+          Xm = (0, cD.useCallback)((DD => {
+            DD.codeBlock && !hD && Jm.current(), DD.codeBlock ? kD.l.Ou("EditCodeBlock", {
+              pos: [...DD.pos],
+              canChangePos: DD.canChangePos
+            }) : kD.l.Ou("EditLobbyCode", {
+              pos: UD
             })
-          }), [zm, jm]);
-        (0, nm.d)("WorldCodeAiDraft", (mm => {
-          jm && (Mx(mm), px(!0))
+          }), [UD, hD]);
+        (0, TD.e)("WorldCodeAiDraft", (DD => {
+          hD && (zE(DD), xE(!0))
         }));
-        const IX = !!XQ && !!vQ && hQ.i.includes(vQ),
-          EX = !!XQ && !!eQ && hQ.e.includes(eQ);
-        (0, am.useEffect)((() => {
-          Bm && Bx && aQ && !IX && tx(!1)
-        }), [Bm, Bx, aQ, IX]);
-        const BX = (0, am.useCallback)((() => {
-            px(!1), tx(!1)
-          }), [px]),
+        const om = !!ca && !!na && qa.i.includes(na),
+          Lm = !!ca && !!ya && qa.d.includes(ya);
+        (0, cD.useEffect)((() => {
+          LD && LE && aa && !om && bE(!1)
+        }), [LD, LE, aa, om]);
+        const xm = (0, cD.useCallback)((() => {
+            xE(!1), bE(!1)
+          }), [xE]),
           {
-            Jy: pX,
-            setWorld: lX,
-            toggleWorld: MX
-          } = function(mm) {
+            Py: im,
+            setWorld: zm,
+            toggleWorld: fm
+          } = function(DD) {
             let {
-              showAi: xm,
-              showDocs: Qm,
-              showChat: Xm,
-              showConsole: Om,
-              hideOtherRightPanels: nm
-            } = mm;
-            const [gm, Ym] = (0, am.useState)("hidden"), cm = (0, am.useRef)(null), Km = (0, am.useCallback)((() => {
-              cm.current = null, Ym((mm => "hidden" === mm ? mm : (0, sx.f)() ? "hidden" : "shown"))
+              showAi: ED,
+              showDocs: aD,
+              showChat: mD,
+              showConsole: kD,
+              hideOtherRightPanels: TD
+            } = DD;
+            const [vD, nD] = (0, cD.useState)("hidden"), sD = (0, cD.useRef)(null), ID = (0, cD.useCallback)((() => {
+              sD.current = null, nD((DD => "hidden" === DD ? DD : (0, HE.e)() ? "hidden" : "shown"))
             }), []);
-            (0, am.useEffect)((() => {
-              (xm || Qm) && Km()
-            }), [xm, Qm, Km]), (0, am.useEffect)((() => {
-              Xm && Km()
-            }), [Xm, Km]), (0, am.useEffect)((() => {
-              Om && Km()
-            }), [Om, Km]);
-            const ym = "hidden" !== gm && (0, sx.f)();
-            (0, am.useLayoutEffect)((() => {
-              if (ym) {
-                const mm = document.activeElement;
-                mm instanceof HTMLElement && mm.closest(".cm-content") && (cm.current = mm, mm.blur())
+            (0, cD.useEffect)((() => {
+              (ED || aD) && ID()
+            }), [ED, aD, ID]), (0, cD.useEffect)((() => {
+              mD && ID()
+            }), [mD, ID]), (0, cD.useEffect)((() => {
+              kD && ID()
+            }), [kD, ID]);
+            const uD = "hidden" !== vD && (0, HE.e)();
+            (0, cD.useLayoutEffect)((() => {
+              if (uD) {
+                const DD = document.activeElement;
+                DD instanceof HTMLElement && DD.closest(".cm-content") && (sD.current = DD, DD.blur())
               } else {
-                var mm;
-                null === (mm = cm.current) || void 0 === mm || mm.focus(), cm.current = null
+                var DD;
+                null === (DD = sD.current) || void 0 === DD || DD.focus(), sD.current = null
               }
-            }), [ym]);
-            const em = (0, am.useCallback)((() => {
-              "hidden" === gm ? (Ym("shown"), (0, sx.f)() && nm()) : Ym("hidden")
-            }), [gm, nm]);
+            }), [uD]);
+            const yD = (0, cD.useCallback)((() => {
+              "hidden" === vD ? (nD("shown"), (0, HE.e)() && TD()) : nD("hidden")
+            }), [vD, TD]);
             return {
-              Jy: gm,
-              setWorld: Ym,
-              toggleWorld: em
+              Py: vD,
+              setWorld: nD,
+              toggleWorld: yD
             }
           }({
-            showAi: Bx,
-            showDocs: bx,
-            showChat: Jx,
-            showConsole: ZX.shown,
-            hideOtherRightPanels: BX
+            showAi: LE,
+            showDocs: CE,
+            showChat: WE,
+            showConsole: Am.shown,
+            hideOtherRightPanels: xm
           }),
-          iX = (0, am.useCallback)((() => {
-            lX("hidden")
-          }), [lX]),
-          WX = (0, am.useCallback)((() => {
-            Ax(!1)
+          lm = (0, cD.useCallback)((() => {
+            zm("hidden")
+          }), [zm]),
+          hm = (0, cD.useCallback)((() => {
+            wE(!1)
           }), []),
-          jX = Bx && null !== xQ && aQ,
-          qX = (0, am.useCallback)((() => {
-            Mx(null)
+          Ym = LE && null !== Da && aa,
+          Um = (0, cD.useCallback)((() => {
+            zE(null)
           }), []),
-          [zX, LX] = (0, am.useState)(null);
-        (0, nm.d)("WorldCodeAiSelection", (mm => {
-          Bm && (LX(mm), px(!0), tx(!1))
+          [pm, gm] = (0, cD.useState)(null);
+        (0, TD.e)("WorldCodeAiSelection", (DD => {
+          LD && (gm(DD), xE(!0), bE(!1))
         }));
-        const CX = (0, am.useCallback)((() => {
-          LX(null)
+        const Zm = (0, cD.useCallback)((() => {
+          gm(null)
         }), []);
-        (0, am.useEffect)((() => Pa.f.subscribeErrors((mm => {
+        (0, cD.useEffect)((() => ec.g.subscribeErrors((DD => {
           let {
-            text: xm
-          } = mm;
-          (jm || null !== mQ.current) && (Wx((mm => [...mm, xm].slice(-10))), qx((mm => mm + 1)), (0, wa.i)(xm))
-        }))), [jm]), (0, am.useEffect)((() => {
-          if (!Bm || !jm || !Fa) return;
-          let mm = !1;
-          return (async (xm, Qm) => {
-            const am = await (null === (xm = Va.current) || void 0 === xm ? void 0 : xm.tryRestoreHandle());
-            !mm && am && (ea(!0), null === (Qm = Va.current) || void 0 === Qm || Qm.startWhenReady())
+            text: ED
+          } = DD;
+          (hD || null !== dE.current) && (lE((DD => [...DD, ED].slice(-10))), YE((DD => DD + 1)), (0, Rc.f)(ED))
+        }))), [hD]), (0, cD.useEffect)((() => {
+          if (!LD || !hD || !Sc) return;
+          let DD = !1;
+          return (async (ED, aD) => {
+            const cD = await (null === (ED = Fc.current) || void 0 === ED ? void 0 : ED.tryRestoreHandle());
+            !DD && cD && (yc(!0), null === (aD = Fc.current) || void 0 === aD || aD.startWhenReady())
           })(), () => {
-            mm = !0
+            DD = !0
           }
-        }), [Bm, jm, Fa]), (0, am.useEffect)((() => {
-          var mm;
-          Bm || (null === (mm = Va.current) || void 0 === mm || mm.stopContinuousSync(), Aa(!1), bQ.current && (bQ.current = !1, (0, cm.d)()))
-        }), [Bm, Aa]);
-        const RX = (0, am.useCallback)((async () => {
-            if (Fa && Va.current) try {
-              if (!await Va.current.linkFolder()) return;
-              ea(!0), await Va.current.startWhenReady()
-            } catch (mm) {
-              console.error("[WorldCodeDirectorySync] Link failed", mm), Ja({
-                message: VX("codeEditor:directorySyncError"),
+        }), [LD, hD, Sc]), (0, cD.useEffect)((() => {
+          var DD;
+          LD || (null === (DD = Fc.current) || void 0 === DD || DD.stopContinuousSync(), wc(!1), Ca.current && (Ca.current = !1, (0, sD.d)()))
+        }), [LD, wc]);
+        const Om = (0, cD.useCallback)((async () => {
+            if (Sc && Fc.current) try {
+              if (!await Fc.current.linkFolder()) return;
+              yc(!0), await Fc.current.startWhenReady()
+            } catch (DD) {
+              console.error("[WorldCodeDirectorySync] Link failed", DD), Wc({
+                message: jm("codeEditor:directorySyncError"),
                 type: "warning"
               })
             }
-          }), [Fa, VX]),
-          HX = (0, am.useCallback)((async () => {
-            Va.current && await Va.current.unlinkFolder()
+          }), [Sc, jm]),
+          dm = (0, cD.useCallback)((async () => {
+            Fc.current && await Fc.current.unlinkFolder()
           }), []),
-          mO = (0, am.useCallback)((() => {
-            Fa ? ya ? HX() : RX() : hm.NotificationProvider.showAlertPopup({
+          Dk = (0, cD.useCallback)((() => {
+            Sc ? uc ? dm() : Om() : qD.NotificationProvider.showAlertPopup({
               title: "codeEditor:directorySyncUnsupported",
               subtitle: "codeEditor:directorySyncUnsupportedBody",
               confirmText: "general:ok",
-              middleScreenPopupContainerClassName: im.b
+              middleScreenPopupContainerClassName: fD.e
             })
-          }), [Fa, ya, RX, HX]),
-          xO = {
-            chat: Jx && ox,
-            console: ZX.shown,
-            worldView: "hidden" !== pX,
-            docs: bx,
-            ai: jX
+          }), [Sc, uc, Om, dm]),
+          Ek = {
+            chat: WE && PE,
+            console: Am.shown,
+            worldView: "hidden" !== im,
+            docs: CE,
+            ai: Ym
           },
-          QO = ZQ(Gx.filter((mm => xO[mm]))),
-          aO = mm => QO.includes(mm),
-          XO = aO("worldView") && !(jm && null !== fx),
-          OO = mm => xO[mm] && !aO(mm),
-          nO = (mm, xm) => () => {
-            OO(mm) ? zx(mm) : xm()
+          ak = Ma(QE.filter((DD => Ek[DD]))),
+          ck = DD => ak.includes(DD),
+          mk = ck("worldView") && !(hD && null !== rE),
+          kk = DD => Ek[DD] && !ck(DD),
+          Tk = (DD, ED) => () => {
+            kk(DD) ? UE(DD) : ED()
           },
-          gO = IX && OO("docs") ? "docs" : EX && OO("ai") && "ai";
-        (0, am.useEffect)((() => {
-          gO && zx(gO)
-        }), [gO]);
-        const YO = (0, Nm.jsx)(Ya, {
-            shown: pX,
-            inView: XO,
-            setShown: lX,
-            canInsertCode: !!XQ && !CQ,
-            unlock: jm ? la : Ma
+          vk = om && kk("docs") ? "docs" : Lm && kk("ai") && "ai";
+        (0, cD.useEffect)((() => {
+          vk && UE(vk)
+        }), [vk]);
+        const nk = (0, JD.jsx)(vc, {
+            shown: im,
+            inView: mk,
+            setShown: zm,
+            canInsertCode: !!ca && !ga,
+            unlock: hD ? ic : zc
           }),
-          vO = (0, Nm.jsx)(am.Suspense, {
-            fallback: (0, Nm.jsx)("div", {
+          sk = (0, JD.jsx)(cD.Suspense, {
+            fallback: (0, JD.jsx)("div", {
               className: "DocsPanel",
-              children: (0, Nm.jsx)(tm.c, {})
+              children: (0, JD.jsx)(bD.c, {})
             }),
-            children: (0, Nm.jsx)(Ra, {
-              popOutDocs: eX,
-              hideDocs: FX,
-              tutorialEnabled: !!XQ
+            children: (0, JD.jsx)(Zc, {
+              popOutDocs: Sm,
+              hideDocs: Cm,
+              tutorialEnabled: !!ca
             })
           }),
-          cO = jX && (0, Nm.jsx)(am.Suspense, {
-            fallback: (0, Nm.jsx)("div", {
+          Ik = Ym && (0, JD.jsx)(cD.Suspense, {
+            fallback: (0, JD.jsx)("div", {
               className: "CodeEditorPanelLoading",
-              children: (0, Nm.jsx)(tm.c, {})
+              children: (0, JD.jsx)(bD.c, {})
             }),
-            children: (0, Nm.jsx)(Ha, {
-              target: xQ,
-              chatKey: `${SQ.gameNameWithVariation}/${SQ.lobbyName}/aiHelper`,
-              historyKey: `${SQ.gameNameWithVariation}/${SQ.lobbyName}/${xQ.key}`,
-              schematicId: IQ,
-              files: xQ.codeBlock ? dX : NQ,
-              activePath: xQ.codeBlock ? Za.d : zQ,
-              canEdit: !!XQ && (xQ.codeBlock ? !!Cm.current : !CQ),
-              isLoaded: null !== rQ,
-              errors: ix,
-              errorCount: jx,
-              applyFiles: xQ.codeBlock ? TX : SX,
-              submit: GX,
-              testRun: fX,
-              close: hX,
-              goToLine: xQ.codeBlock ? sX : PX,
-              openWorldCode: xQ.codeBlock ? NX : void 0,
-              readWorldCode: xQ.codeBlock ? rX : void 0,
-              viewChunk: mX,
-              viewGameState: xX,
-              openTarget: XQ ? wX : void 0,
-              draft: lx,
-              onDraftUsed: qX,
-              selection: zX,
-              onSelectionUsed: CX
-            }, xQ.key)
+            children: (0, JD.jsx)(Oc, {
+              target: Da,
+              chatKey: `${Na.gameNameWithVariation}/${Na.lobbyName}/aiHelper`,
+              historyKey: `${Na.gameNameWithVariation}/${Na.lobbyName}/${Da.key}`,
+              schematicId: Xa,
+              files: Da.codeBlock ? Hm : Ja,
+              activePath: Da.codeBlock ? Mc.c : Ua,
+              canEdit: !!ca && (Da.codeBlock ? !!gD.current : !ga),
+              isLoaded: null !== ta,
+              errors: fE,
+              errorCount: hE,
+              applyFiles: Da.codeBlock ? tm : Gm,
+              submit: rm,
+              testRun: qm,
+              close: Bm,
+              goToLine: Da.codeBlock ? Qm : bm,
+              openWorldCode: Da.codeBlock ? Rm : void 0,
+              readWorldCode: Da.codeBlock ? Km : void 0,
+              viewChunk: dc,
+              viewGameState: Dm,
+              openTarget: ca ? Xm : void 0,
+              draft: iE,
+              onDraftUsed: Um,
+              selection: pm,
+              onSelectionUsed: Zm
+            }, Da.key)
           }),
-          KO = jm && "hidden" !== pX,
-          yO = {
-            CodeEditorLight: Kx,
-            WorldShown: XO,
-            WorldTouchControl: "touchControls" === dx
+          uk = hD && "hidden" !== im,
+          yk = {
+            CodeEditorLight: IE,
+            WorldShown: mk,
+            WorldTouchControl: "touchControls" === KE
           },
-          eO = (0, Nm.jsxs)(Nm.Fragment, {
-            children: [(0, Nm.jsx)(GQ.g, {
-              tooltipInner: VX(OQ ? "codeEditor:exportTooltip" : "codeEditor:exportOwnerOnly"),
-              delayShow: OQ ? void 0 : 0,
-              hideTooltip: "exportButton" === nQ,
-              children: (0, Nm.jsx)(fQ.i, {
+          Sk = (0, JD.jsxs)(JD.Fragment, {
+            children: [(0, JD.jsx)(Qa.d, {
+              tooltipInner: jm(ma ? "codeEditor:exportTooltip" : "codeEditor:exportOwnerOnly"),
+              delayShow: ma ? void 0 : 0,
+              hideTooltip: "exportButton" === ka,
+              children: (0, JD.jsx)(ra.k, {
                 tutorial: "welcome",
                 step: "exportButton",
-                text: VX("codeEditor:tutorialExport"),
-                enabled: !!XQ,
-                children: (0, Nm.jsx)(Dm.l, {
+                text: jm("codeEditor:tutorialExport"),
+                enabled: !!ca,
+                children: (0, JD.jsx)(jD.m, {
                   className: "CodeEditorButton",
-                  disabled: !OQ,
+                  disabled: !ma,
                   onClick: () => {
-                    vX()
+                    sm()
                   },
                   padDestructive: !0,
-                  children: VX("codeEditor:exportWorld")
+                  children: jm("codeEditor:exportWorld")
                 })
               })
-            }), OQ && Date.now() < Date.UTC(2027, 0, 1) && (0, Nm.jsx)(BQ, {
-              onExport: vX
-            }), (0, Nm.jsx)(sa, {
-              Jy: pX,
-              setWorld: lX,
-              toggleWorld: MX,
-              aiShown: jX,
-              closeAi: hX
+            }), ma && Date.now() < Date.UTC(2027, 0, 1) && (0, JD.jsx)(La, {
+              onExport: sm
+            }), (0, JD.jsx)(Hc, {
+              Py: im,
+              setWorld: zm,
+              toggleWorld: fm,
+              aiShown: Ym,
+              closeAi: Bm
             })]
           }),
-          FO = XQ && (0, Nm.jsx)(GQ.g, {
-            tooltipInner: VX("codeEditor:helpTooltip"),
-            hideTooltip: "helpButton" === nQ,
-            children: (0, Nm.jsx)(fQ.i, {
+          Ck = ca && (0, JD.jsx)(Qa.d, {
+            tooltipInner: jm("codeEditor:helpTooltip"),
+            hideTooltip: "helpButton" === ka,
+            children: (0, JD.jsx)(ra.k, {
               tutorial: "welcome",
               step: "helpButton",
-              text: VX("codeEditor:tutorialHelpButton"),
+              text: jm("codeEditor:tutorialHelpButton"),
               placement: "bottom",
-              children: (0, Nm.jsx)(Dm.f, {
+              children: (0, JD.jsx)(jD.h, {
                 className: "CodeEditorHelpButton",
-                ariaLabel: VX("codeEditor:helpTooltip"),
+                ariaLabel: jm("codeEditor:helpTooltip"),
                 onClick: () => {
-                  (0, hQ.f)("helpButton"), hm.NotificationProvider.showCustomPopup({
-                    body: mm => (0, Nm.jsx)(UQ, {
-                      close: mm
+                  (0, qa.f)("helpButton"), qD.NotificationProvider.showCustomPopup({
+                    body: DD => (0, JD.jsx)(Ba, {
+                      close: DD
                     }),
                     unlockPointerKey: "codeEditorTutorials",
-                    middleScreenPopupContainerClassName: im.b
+                    middleScreenPopupContainerClassName: fD.e
                   })
                 },
-                children: (0, Nm.jsx)("div", {
+                children: (0, JD.jsx)("div", {
                   className: "CodeEditorHelpButtonInner",
-                  children: (0, Nm.jsx)(Gm.d, {
+                  children: (0, JD.jsx)(QD.e, {
                     name: "circle-question"
                   })
                 })
               })
             })
           }),
-          bO = (0, Nm.jsxs)(Nm.Fragment, {
-            children: [(0, Nm.jsx)(fQ.d, {
+          Fk = (0, JD.jsxs)(JD.Fragment, {
+            children: [(0, JD.jsx)(ra.d, {
               tutorial: "welcome",
               step: "codeBlockIntro",
-              text: VX("codeEditor:tutorialCodeBlockIntro"),
-              enabled: !!XQ && !jm
-            }), (0, Nm.jsx)(fQ.d, {
+              text: jm("codeEditor:tutorialCodeBlockIntro"),
+              enabled: !!ca && !hD
+            }), (0, JD.jsx)(ra.d, {
               tutorial: "welcome",
               step: "worldCodeIntro",
-              text: (0, Nm.jsxs)(Nm.Fragment, {
-                children: [(0, Nm.jsx)("p", {
-                  children: VX("codeEditor:tutorialWorldCodeWelcome")
-                }), (0, Nm.jsxs)("ul", {
+              text: (0, JD.jsxs)(JD.Fragment, {
+                children: [(0, JD.jsx)("p", {
+                  children: jm("codeEditor:tutorialWorldCodeWelcome")
+                }), (0, JD.jsxs)("ul", {
                   className: "TutorialStepList",
-                  children: [(0, Nm.jsx)("li", {
-                    children: VX("codeEditor:tutorialWorldCodeUseSetUp")
-                  }), (0, Nm.jsx)("li", {
-                    children: VX("codeEditor:tutorialWorldCodeUseReact")
-                  }), (0, Nm.jsx)("li", {
-                    children: VX("codeEditor:tutorialWorldCodeUseRun")
+                  children: [(0, JD.jsx)("li", {
+                    children: jm("codeEditor:tutorialWorldCodeUseSetUp")
+                  }), (0, JD.jsx)("li", {
+                    children: jm("codeEditor:tutorialWorldCodeUseReact")
+                  }), (0, JD.jsx)("li", {
+                    children: jm("codeEditor:tutorialWorldCodeUseRun")
                   })]
                 })]
               }),
-              enabled: !!XQ && jm
-            }), (0, Nm.jsx)(wm, {
-              peers: null !== (xm = null === rQ || void 0 === rQ ? void 0 : rQ.peers) && void 0 !== xm ? xm : []
-            }), (0, Nm.jsxs)("div", {
-              className: Am()("CodeEditorMainArea", {
-                WorldCovers: XO && "expanded" === pX,
-                WorldCoversWhenNarrow: XO && "shown" === pX
+              enabled: !!ca && hD
+            }), (0, JD.jsx)(RD, {
+              peers: null !== (ED = null === ta || void 0 === ta ? void 0 : ta.peers) && void 0 !== ED ? ED : []
+            }), (0, JD.jsxs)("div", {
+              className: wD()("CodeEditorMainArea", {
+                WorldCovers: mk && "expanded" === im,
+                WorldCoversWhenNarrow: mk && "shown" === im
               }),
-              children: [(0, Nm.jsxs)(kQ, {
+              children: [(0, JD.jsxs)(Aa, {
                 panels: {
-                  chat: xO.chat && {
-                    content: (0, Nm.jsx)(jQ, {
-                      inputRef: Zx
+                  chat: Ek.chat && {
+                    content: (0, JD.jsx)(ha, {
+                      inputRef: ME
                     }),
-                    close: WX
+                    close: hm
                   },
-                  console: xO.console && {
-                    content: ZX.render(),
-                    close: ZX.close
+                  console: Ek.console && {
+                    content: Am.render(),
+                    close: Am.close
                   },
-                  worldView: xO.worldView && {
-                    content: YO,
-                    close: iX
+                  worldView: Ek.worldView && {
+                    content: nk,
+                    close: lm
                   },
-                  docs: xO.docs && {
-                    content: vO,
-                    close: IX ? void 0 : FX
+                  docs: Ek.docs && {
+                    content: sk,
+                    close: om ? void 0 : Cm
                   },
-                  ai: xO.ai && {
-                    content: cO,
-                    close: EX ? void 0 : hX
+                  ai: Ek.ai && {
+                    content: Ik,
+                    close: Lm ? void 0 : Bm
                   }
                 },
-                worldExpanded: "expanded" === pX,
-                children: [jm && (0, Nm.jsx)(Wm, {
-                  schematics: lQ.assets,
-                  onManageSchematic: mm => {
-                    XQ && hm.NotificationProvider.showCustomPopup({
-                      body: xm => (0, Nm.jsx)(Vx, {
-                        initialPath: mm,
-                        onChanged: WQ,
-                        onClose: xm
+                worldExpanded: "expanded" === im,
+                children: [hD && (0, JD.jsx)(lD, {
+                  schematics: ia.assets,
+                  onManageSchematic: DD => {
+                    ca && qD.NotificationProvider.showCustomPopup({
+                      body: ED => (0, JD.jsx)(FE, {
+                        initialPath: DD,
+                        onChanged: la,
+                        onClose: ED
                       }),
                       unlockPointerKey: "worldCodeSchematics",
-                      middleScreenPopupContainerClassName: im.b
+                      middleScreenPopupContainerClassName: fD.e
                     })
                   },
-                  files: NQ,
-                  activePath: zQ,
-                  canEdit: !!XQ,
-                  directoryLinked: ya,
-                  pluginNames: null !== oX && void 0 !== oX ? oX : OX,
-                  activePluginName: CQ,
-                  activePluginFile: HQ,
-                  onSelect: ra,
-                  onSelectPlugin: Ga,
-                  onToggleDirectorySync: mO,
-                  onCreate: mm => {
-                    ca.current = mm, gm.gameBridge.send("sendCodeCollab", {
-                      tn: Sm.c.CreateFile,
-                      Jn: (0, Sm.z)({
+                  files: Ja,
+                  activePath: Ua,
+                  canEdit: !!ca,
+                  directoryLinked: uc,
+                  pluginNames: null !== Nm && void 0 !== Nm ? Nm : mm,
+                  activePluginName: ga,
+                  activePluginFile: Oa,
+                  onSelect: tc,
+                  onSelectPlugin: Qc,
+                  onToggleDirectorySync: Dk,
+                  onCreate: DD => {
+                    sc.current = DD, vD.gameBridge.send("sendCodeCollab", {
+                      ST: ND.e.CreateFile,
+                      CT: (0, ND.x)({
                         kind: "lobby",
-                        path: aa.current
+                        path: ac.current
                       }),
-                      kK: mm
+                      Gu: DD
                     })
                   },
-                  onRename: (mm, xm) => {
-                    aa.current === mm && (Ka.current = {
-                      fromPath: mm,
-                      toPath: xm
-                    }, LQ(xm)), gm.gameBridge.send("sendCodeCollab", {
-                      tn: Sm.c.RenameFile,
-                      Jn: (0, Sm.z)({
+                  onRename: (DD, ED) => {
+                    ac.current === DD && (Ic.current = {
+                      fromPath: DD,
+                      toPath: ED
+                    }, pa(ED)), vD.gameBridge.send("sendCodeCollab", {
+                      ST: ND.e.RenameFile,
+                      CT: (0, ND.x)({
                         kind: "lobby",
-                        path: aa.current
+                        path: ac.current
                       }),
-                      kK: mm,
-                      oK: xm
+                      Gu: DD,
+                      tu: ED
                     })
                   },
-                  onRenameFolder: (mm, xm) => {
-                    const [Qm] = (0, Tm.p)([aa.current], mm, xm);
-                    Qm && (Ka.current = {
-                      fromPath: Qm[0],
-                      toPath: Qm[1]
-                    }, LQ(Qm[1])), gm.gameBridge.send("sendCodeCollab", {
-                      tn: Sm.c.RenameFolder,
-                      Jn: (0, Sm.z)({
+                  onRenameFolder: (DD, ED) => {
+                    const [aD] = (0, GD.l)([ac.current], DD, ED);
+                    aD && (Ic.current = {
+                      fromPath: aD[0],
+                      toPath: aD[1]
+                    }, pa(aD[1])), vD.gameBridge.send("sendCodeCollab", {
+                      ST: ND.e.RenameFolder,
+                      CT: (0, ND.x)({
                         kind: "lobby",
-                        path: aa.current
+                        path: ac.current
                       }),
-                      kK: mm,
-                      oK: xm
+                      Gu: DD,
+                      tu: ED
                     })
                   },
-                  onDelete: Ta
-                }), (0, Nm.jsx)(am.Suspense, {
-                  fallback: (0, Nm.jsx)("div", {
+                  onDelete: Gc
+                }), (0, JD.jsx)(cD.Suspense, {
+                  fallback: (0, JD.jsx)("div", {
                     className: "CodeEditorContent",
-                    children: (0, Nm.jsx)(tm.c, {})
+                    children: (0, JD.jsx)(bD.c, {})
                   }),
-                  children: (0, Nm.jsx)(Ca, {
-                    isLobbyCode: jm,
-                    code: rQ ? rQ.doc : qm.current,
-                    files: jm ? NQ : void 0,
-                    activePath: jm ? zQ : void 0,
-                    pluginName: CQ,
-                    pluginFile: HQ,
-                    pluginSource: CQ && HQ ? null === (Qm = Em.e[CQ]) || void 0 === Qm ? void 0 : Qm.files[HQ] : void 0,
-                    onChange: yX,
-                    canEditCode: XQ,
-                    setTemporaryMessage: Ja,
-                    onEscape: Wa,
-                    showTooltips: nx,
-                    lightMode: Kx,
-                    collabState: rQ,
-                    setActiveDocReplacer: kX,
-                    showAiHints: aQ && ex,
-                    canAiChangeCode: AX,
-                    consoleStore: tX,
-                    onRemoteDocChange: mm => {
-                      var xm;
-                      (qm.current = mm, jm) ? (wQ((xm => ({
-                        ...xm,
-                        [aa.current]: mm
-                      }))), null === (xm = Va.current) || void 0 === xm || xm.onDocTextChanged(aa.current, mm)) : Hx(mm)
+                  children: (0, JD.jsx)(gc, {
+                    isLobbyCode: hD,
+                    code: ta ? ta.doc : YD.current,
+                    files: hD ? Ja : void 0,
+                    activePath: hD ? Ua : void 0,
+                    pluginName: ga,
+                    pluginFile: Oa,
+                    pluginSource: ga && Oa ? null === (aD = oD.e[ga]) || void 0 === aD ? void 0 : aD.files[Oa] : void 0,
+                    onChange: ym,
+                    canEditCode: ca,
+                    setTemporaryMessage: Wc,
+                    onEscape: lc,
+                    showTooltips: kE,
+                    lightMode: IE,
+                    collabState: ta,
+                    setActiveDocReplacer: Pm,
+                    showAiHints: aa && yE,
+                    canAiChangeCode: Mm,
+                    consoleStore: Wm,
+                    onRemoteDocChange: DD => {
+                      var ED;
+                      (YD.current = DD, hD) ? (Ra((ED => ({
+                        ...ED,
+                        [ac.current]: DD
+                      }))), null === (ED = Fc.current) || void 0 === ED || ED.onDocTextChanged(ac.current, DD)) : OE(DD)
                     }
                   })
                 })]
-              }), (0, Nm.jsx)("div", {
-                className: Am()("CodeEditorMessage", {
-                  CodeEditorMessageHidden: !Ox.message,
-                  CodeEditorMessageSuccess: "success" === Ox.type
+              }), (0, JD.jsx)("div", {
+                className: wD()("CodeEditorMessage", {
+                  CodeEditorMessageHidden: !mE.message,
+                  CodeEditorMessageSuccess: "success" === mE.type
                 }),
-                children: Ox.message && (0, Nm.jsx)(Fm.e, {
+                children: mE.message && (0, JD.jsx)(SD.c, {
                   level: 2,
                   className: "CodeEditorMessageText",
-                  children: Ox.message
+                  children: mE.message
                 })
               })]
-            }), !jm && XQ && Cm.current && (0, Nm.jsx)(ux, {
-              length: Rx.length
-            }), jm && XQ && !CQ && (0, Nm.jsx)(ux, {
-              length: null !== (Jm = null === (Um = NQ[zQ]) || void 0 === Um ? void 0 : Um.length) && void 0 !== Jm ? Jm : 0,
-              worldCodeOtherFilesLength: (0, Tm.q)(NQ, zQ)
-            }), (null === Oa || void 0 === Oa ? void 0 : Oa.fallback) && (0, Nm.jsx)(Px, {
-              fallback: Oa.fallback,
-              onGoToLine: PX
-            }), (0, Nm.jsxs)("div", {
+            }), !hD && ca && gD.current && (0, JD.jsx)(VE, {
+              length: ZE.length
+            }), hD && ca && !ga && (0, JD.jsx)(VE, {
+              length: null !== (WD = null === (BD = Ja[Ua]) || void 0 === BD ? void 0 : BD.length) && void 0 !== WD ? WD : 0,
+              worldCodeOtherFilesLength: (0, GD.m)(Ja, Ua)
+            }), (null === mc || void 0 === mc ? void 0 : mc.fallback) && (0, JD.jsx)(eE, {
+              fallback: mc.fallback,
+              onGoToLine: bm
+            }), (0, JD.jsxs)("div", {
               className: "CodeEditorButtons",
               "data-pad-hint-bar-avoid": !0,
-              children: [(0, Nm.jsx)(GQ.g, {
-                tooltipInner: VX(Kx ? "codeEditor:switchToDarkMode" : "codeEditor:switchToLightMode"),
+              children: [(0, JD.jsx)(Qa.d, {
+                tooltipInner: jm(IE ? "codeEditor:switchToDarkMode" : "codeEditor:switchToLightMode"),
                 placement: "top",
-                children: (0, Nm.jsx)(Dm.f, {
+                children: (0, JD.jsx)(jD.h, {
                   className: "CodeEditorButton CodeEditorThemeButton",
-                  ariaLabel: VX(Kx ? "codeEditor:switchToDarkMode" : "codeEditor:switchToLightMode"),
+                  ariaLabel: jm(IE ? "codeEditor:switchToDarkMode" : "codeEditor:switchToLightMode"),
                   onClick: () => {
-                    yx(!Kx)
+                    uE(!IE)
                   },
-                  children: (0, Nm.jsx)(Gm.d, {
-                    name: Kx ? "moon" : "sun-bright"
+                  children: (0, JD.jsx)(QD.e, {
+                    name: IE ? "moon" : "sun-bright"
                   })
                 })
-              }), (0, Nm.jsx)(GQ.g, {
-                tooltipInner: VX(KO ? "codeEditorWorld:submitCodeTooltip" : "codeEditor:submitCodeTooltip"),
+              }), (0, JD.jsx)(Qa.d, {
+                tooltipInner: jm(uk ? "codeEditorWorld:submitCodeTooltip" : "codeEditor:submitCodeTooltip"),
                 placement: "top",
-                children: (0, Nm.jsx)(Dm.l, {
+                children: (0, JD.jsx)(jD.m, {
                   className: "CodeEditorButton",
                   onClick: () => {
-                    YX(KO), KO && zx("worldView")
+                    nm(uk), uk && UE("worldView")
                   },
                   padDefaultFocus: !0,
-                  children: VX("codeEditor:submitCode")
+                  children: jm("codeEditor:submitCode")
                 })
-              }), (0, Nm.jsxs)(ha, {
-                forceOpen: cQ,
-                children: [(0, Nm.jsx)(fQ.i, {
-                  tutorial: YQ,
-                  step: bx ? "hideDocsButton" : "docsButton",
-                  text: VX(bx ? "codeEditor:tutorialHideDocs" : "codeEditor:tutorialDocs"),
-                  enabled: !!XQ,
+              }), (0, JD.jsxs)(qc, {
+                forceOpen: sa,
+                children: [(0, JD.jsx)(ra.k, {
+                  tutorial: va,
+                  step: CE ? "hideDocsButton" : "docsButton",
+                  text: jm(CE ? "codeEditor:tutorialHideDocs" : "codeEditor:tutorialDocs"),
+                  enabled: !!ca,
                   placement: "top",
                   waitForClick: !0,
-                  onPrevious: bx && "welcome" === YQ ? FX : void 0,
-                  children: (0, Nm.jsx)(Ua, {
+                  onPrevious: CE && "welcome" === va ? Cm : void 0,
+                  children: (0, JD.jsx)(Bc, {
                     id: "docs",
-                    shown: aO("docs"),
-                    toggle: nO("docs", (() => {
-                      (0, hQ.f)(bx ? "hideDocsButton" : "docsButton"), tx(!bx), px(!1)
+                    shown: ck("docs"),
+                    toggle: Tk("docs", (() => {
+                      (0, qa.f)(CE ? "hideDocsButton" : "docsButton"), bE(!CE), xE(!1)
                     }))
                   })
-                }), ox && (0, Nm.jsx)(Ua, {
+                }), PE && (0, JD.jsx)(Bc, {
                   id: "chat",
-                  shown: aO("chat"),
-                  toggle: nO("chat", (() => {
-                    kx.current = !Jx, Ax(!Jx)
+                  shown: ck("chat"),
+                  toggle: Tk("chat", (() => {
+                    AE.current = !WE, wE(!WE)
                   }))
-                }), tX && (0, Nm.jsx)(Ua, {
+                }), Wm && (0, JD.jsx)(Bc, {
                   id: "console",
-                  shown: aO("console"),
-                  toggle: nO("console", ZX.toggle)
-                }), (0, Nm.jsx)(Ua, {
+                  shown: ck("console"),
+                  toggle: Tk("console", Am.toggle)
+                }), (0, JD.jsx)(Bc, {
                   id: "worldView",
                   className: "CodeEditorWorldEntry",
-                  shown: XO,
-                  toggle: nO("worldView", MX)
+                  shown: mk,
+                  toggle: Tk("worldView", fm)
                 })]
-              }), aQ && (0, Nm.jsx)(fQ.i, {
-                tutorial: yQ,
-                step: Bx ? "hideAiHelperButton" : "aiHelperButton",
-                text: VX(Bx ? "codeEditorAiTutorial:hideAiHelperButton" : "welcome" === yQ ? "codeEditorAiTutorial:welcomeAiHelperButton" : "codeEditorAiTutorial:aiHelperButton"),
-                enabled: !!XQ,
+              }), aa && (0, JD.jsx)(ra.k, {
+                tutorial: ua,
+                step: LE ? "hideAiHelperButton" : "aiHelperButton",
+                text: jm(LE ? "codeEditorAiTutorial:hideAiHelperButton" : "welcome" === ua ? "codeEditorAiTutorial:welcomeAiHelperButton" : "codeEditorAiTutorial:aiHelperButton"),
+                enabled: !!ca,
                 placement: "top",
                 waitForClick: !0,
-                onPrevious: Bx && "welcome" === yQ ? bX : void 0,
-                children: (0, Nm.jsx)(uX, {
+                onPrevious: LE && "welcome" === ua ? Fm : void 0,
+                children: (0, JD.jsx)(em, {
                   className: "CodeEditorButton",
-                  onClick: nO("ai", (() => {
-                    (0, hQ.f)(Bx ? "hideAiHelperButton" : "aiHelperButton"), px(!Bx), tx(!1)
+                  onClick: Tk("ai", (() => {
+                    (0, qa.f)(LE ? "hideAiHelperButton" : "aiHelperButton"), xE(!LE), bE(!1)
                   })),
-                  children: Bx && !OO("ai") ? "Hide AI Helper" : DX ? "Fix error with AI" : "AI Helper"
+                  children: LE && !kk("ai") ? "Hide AI Helper" : Vm ? "Fix error with AI" : "AI Helper"
                 })
-              }), (0, Nm.jsx)(GQ.g, {
-                tooltipInner: VX("codeEditor:formatCodeTooltip"),
+              }), (0, JD.jsx)(Qa.d, {
+                tooltipInner: jm("codeEditor:formatCodeTooltip"),
                 placement: "top",
-                children: (0, Nm.jsx)(Dm.f, {
+                children: (0, JD.jsx)(jD.h, {
                   className: "CodeEditorButton",
                   onClick: () => {
-                    Om.k.LK("FormatCode")
+                    kD.l.Ou("FormatCode")
                   },
-                  children: VX("codeEditor:formatCode")
+                  children: jm("codeEditor:formatCode")
                 })
-              }), (0, Nm.jsx)(GQ.g, {
-                tooltipInner: VX("codeEditor:copyCodeTooltip"),
+              }), (0, JD.jsx)(Qa.d, {
+                tooltipInner: jm("codeEditor:copyCodeTooltip"),
                 placement: "top",
-                children: (0, Nm.jsx)(Dm.f, {
+                children: (0, JD.jsx)(jD.h, {
                   className: "CodeEditorButton",
                   onClick: () => {
-                    (0, Xm.i)(qm.current).then((() => {
-                      Ja({
+                    (0, mD.j)(YD.current).then((() => {
+                      Wc({
                         message: "Successfully copied code to clipboard",
                         type: "success"
                       })
                     })).catch((() => {
-                      Ja({
+                      Wc({
                         message: "Failed to copy code to clipboard",
                         type: "warning"
                       })
                     }))
                   },
-                  children: VX("codeEditor:copyCode")
+                  children: jm("codeEditor:copyCode")
                 })
-              }), (0, Nm.jsx)(GQ.g, {
-                tooltipInner: VX(nx ? "codeEditor:hideTooltipsTooltip" : "codeEditor:showTooltipsTooltip"),
+              }), (0, JD.jsx)(Qa.d, {
+                tooltipInner: jm(kE ? "codeEditor:hideTooltipsTooltip" : "codeEditor:showTooltipsTooltip"),
                 placement: "top",
-                children: (0, Nm.jsx)(Dm.f, {
+                children: (0, JD.jsx)(jD.h, {
                   className: "CodeEditorButton",
                   onClick: () => {
-                    Yx(!nx)
+                    vE(!kE)
                   },
-                  children: VX(nx ? "codeEditor:hideTooltips" : "codeEditor:showTooltips")
+                  children: jm(kE ? "codeEditor:hideTooltips" : "codeEditor:showTooltips")
                 })
-              }), !jm && (0, Nm.jsx)(GQ.g, {
-                tooltipInner: VX("codeEditor:worldCodeTooltip"),
+              }), !hD && (0, JD.jsx)(Qa.d, {
+                tooltipInner: jm("codeEditor:worldCodeTooltip"),
                 placement: "top",
-                hideTooltip: "worldCodeButton" === nQ,
-                children: (0, Nm.jsx)(fQ.i, {
+                hideTooltip: "worldCodeButton" === ka,
+                children: (0, JD.jsx)(ra.k, {
                   tutorial: "welcome",
                   step: "worldCodeButton",
-                  text: VX("codeEditor:tutorialWorldCodeButton"),
-                  enabled: !!XQ,
+                  text: jm("codeEditor:tutorialWorldCodeButton"),
+                  enabled: !!ca,
                   placement: "top",
                   waitForClick: !0,
-                  children: (0, Nm.jsx)(Dm.G, {
+                  children: (0, JD.jsx)(jD.G, {
                     className: "CodeEditorButton",
                     onClick: () => {
-                      "worldCodeButton" === nQ && ((0, hQ.f)("worldCodeButton"), FQ.current = !0), Om.k.LK("EditLobbyCode", {
-                        pos: zm
+                      "worldCodeButton" === ka && ((0, qa.f)("worldCodeButton"), Sa.current = !0), kD.l.Ou("EditLobbyCode", {
+                        pos: UD
                       })
                     },
-                    children: VX("codeEditor:worldCode")
+                    children: jm("codeEditor:worldCode")
                   })
                 })
-              }), (jm || na || aQ) && (0, Nm.jsx)(GQ.g, {
-                tooltipInner: VX("codeEditor:moreOptionsTooltip"),
+              }), (hD || kc || aa) && (0, JD.jsx)(Qa.d, {
+                tooltipInner: jm("codeEditor:moreOptionsTooltip"),
                 placement: "top",
-                children: (0, Nm.jsx)(Dm.f, {
+                children: (0, JD.jsx)(jD.h, {
                   className: "CodeEditorButton CodeEditorMoreButton",
                   onClick: () => {
-                    JQ(!0)
+                    Wa(!0)
                   },
-                  children: (0, Nm.jsx)(Gm.d, {
+                  children: (0, JD.jsx)(QD.e, {
                     name: "ellipsis"
                   })
                 })
               })]
-            }), tQ && (0, Nm.jsx)(fm.b, {
+            }), ba && (0, JD.jsx)(rD.b, {
               middleScreenPopupContainerClassName: "CodeEditorMoreOptionsPopup",
               close: () => {
-                JQ(!1)
+                Wa(!1)
               },
-              body: (0, Nm.jsx)(sQ, {
-                engine: na,
-                onSetEngine: KX,
-                aiHints: aQ ? {
-                  shown: ex,
-                  setShown: Fx
+              body: (0, JD.jsx)(Ha, {
+                engine: kc,
+                onSetEngine: um,
+                aiHints: aa ? {
+                  shown: yE,
+                  setShown: SE
                 } : null,
-                isWorldCode: jm,
-                variation: TQ ? {
-                  name: uQ,
-                  setName: PQ,
-                  reload: cX
+                isWorldCode: hD,
+                variation: Ga ? {
+                  name: Va,
+                  setName: ea,
+                  reload: Im
                 } : null
               })
             })]
           });
-        return jm ? Bm && (0, Nm.jsxs)(Ba.d, {
-          className: Am()("CodeEditorBg", yO),
+        return hD ? LD && (0, JD.jsxs)(Lc.e, {
+          className: wD()("CodeEditorBg", yk),
           bleed: !0,
           "data-taps-while-playing": "",
-          children: [(0, Nm.jsx)(pa.h, {
-            children: (0, Nm.jsxs)("div", {
+          children: [(0, JD.jsx)(xc.i, {
+            children: (0, JD.jsxs)("div", {
               className: "CodeEditorBarControls",
-              children: [eO, FO]
+              children: [Sk, Ck]
             })
-          }), bO]
-        }) : (0, Nm.jsxs)(bm.e, {
-          className: Am()("CodeEditorBg", yO),
-          close: za,
+          }), Fk]
+        }) : (0, JD.jsxs)(CD.c, {
+          className: wD()("CodeEditorBg", yk),
+          close: Uc,
           escDoesExit: !1,
-          show: Bm,
+          show: LD,
           togglePointerLock: !1,
           tapsWhilePlaying: !0,
           globallyUniqueKey: "CodeBlockEditor",
-          children: [(0, Nm.jsx)("div", {
+          children: [(0, JD.jsx)("div", {
             className: "CodeEditorTitle",
             children: "Code Block"
-          }), (0, Nm.jsxs)("div", {
+          }), (0, JD.jsxs)("div", {
             className: "CodeEditorTopBar",
-            children: [(0, Nm.jsx)("div", {
+            children: [(0, JD.jsx)("div", {
               className: "CodeEditorTopLeft",
-              children: eO
-            }), (0, Nm.jsxs)("div", {
+              children: Sk
+            }), (0, JD.jsxs)("div", {
               className: "CodeEditorTopRight",
-              children: [FO, (0, Nm.jsx)(GQ.g, {
-                tooltipInner: VX("codeEditor:closeTooltip"),
-                children: (0, Nm.jsx)("div", {
+              children: [Ck, (0, JD.jsx)(Qa.d, {
+                tooltipInner: jm("codeEditor:closeTooltip"),
+                children: (0, JD.jsx)("div", {
                   className: "CodeEditorCloseButtonClickZone",
                   "data-click-sound": "on",
                   onClick: () => {
-                    za()
+                    Uc()
                   },
-                  children: (0, Nm.jsx)(Dm.h, {
+                  children: (0, JD.jsx)(jD.l, {
                     className: "CodeEditorCloseButton"
                   })
                 })
               })]
             })]
-          }), bO]
+          }), Fk]
         })
       }))
   },
-  42986: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => ym,
-      f: () => Km
+  43343: (DD, ED, aD) => {
+    aD.d(ED, {
+      c: () => uD,
+      e: () => ID
     });
-    var am = Qm(54),
-      Xm = Qm(1349),
-      Om = Qm.n(Xm),
-      nm = Qm(1934),
-      gm = Qm(1375);
-    const Ym = 200,
-      cm = 160;
+    var cD = aD(70),
+      mD = aD(1399),
+      kD = aD.n(mD),
+      TD = aD(2012),
+      vD = aD(1435);
+    const nD = 200,
+      sD = 160;
 
-    function Km() {
+    function ID() {
       return window.matchMedia("(max-width: 900px)").matches
     }
 
-    function ym(mm) {
+    function uD(DD) {
       let {
-        side: xm,
-        defaultSize: Qm,
-        covers: Xm,
-        onClose: Km,
-        className: ym,
-        children: em
-      } = mm;
-      const Fm = (0, am.useRef)(null),
-        [bm, Vm] = (0, am.useState)(null),
-        [Dm, um] = (0, am.useState)(Qm);
-      Dm !== Qm && (um(Qm), Vm(null));
-      const Pm = (0, am.useRef)(null),
-        tm = "top" === xm || "bottom" === xm,
-        Jm = mm => tm ? mm.clientY : mm.clientX,
-        Am = () => {
-          Pm.current = null
+        side: ED,
+        defaultSize: aD,
+        covers: mD,
+        onClose: ID,
+        className: uD,
+        children: yD
+      } = DD;
+      const SD = (0, cD.useRef)(null),
+        [CD, FD] = (0, cD.useState)(null),
+        [jD, VD] = (0, cD.useState)(aD);
+      jD !== aD && (VD(aD), FD(null));
+      const eD = (0, cD.useRef)(null),
+        bD = "top" === ED || "bottom" === ED,
+        WD = DD => bD ? DD.clientY : DD.clientX,
+        wD = () => {
+          eD.current = null
         };
-      return (0, gm.jsxs)("div", {
-        ref: Fm,
-        className: Om()("ResizableSidePanel", xm && `ResizableSidePanel-${xm}`, ym, {
-          Covers: "always" === Xm,
-          CoversWhenNarrow: "narrow" === Xm,
-          Dragged: null !== bm
+      return (0, vD.jsxs)("div", {
+        ref: SD,
+        className: kD()("ResizableSidePanel", ED && `ResizableSidePanel-${ED}`, uD, {
+          Covers: "always" === mD,
+          CoversWhenNarrow: "narrow" === mD,
+          Dragged: null !== CD
         }),
         style: {
-          [tm ? "height" : "width"]: null !== bm && void 0 !== bm ? bm : Qm
+          [bD ? "height" : "width"]: null !== CD && void 0 !== CD ? CD : aD
         },
-        children: [em, xm && (0, gm.jsx)("div", {
+        children: [yD, ED && (0, vD.jsx)("div", {
           className: "ResizableSidePanelHandle",
           role: "separator",
-          "aria-orientation": tm ? "horizontal" : "vertical",
-          onPointerDown: mm => {
-            if (0 !== mm.button) return;
-            mm.preventDefault();
-            const xm = Fm.current,
-              Qm = Array.from(xm.parentElement.children).reduce(((mm, Qm) => {
-                const am = getComputedStyle(Qm);
-                if (Qm === xm || "0" === am.flexGrow) return mm;
-                const Xm = tm ? am.minHeight : am.minWidth,
-                  Om = parseFloat(Xm);
-                "auto" === Xm || Xm.endsWith("px") || console.warn(`ResizableSidePanel: a neighbour's minimum ${Xm} isn't a length, so it may be squeezed`);
-                const nm = Math.max(cm, Om || 0);
-                return mm + Math.max(0, (mm => tm ? mm.clientHeight : mm.clientWidth)(Qm) - nm)
+          "aria-orientation": bD ? "horizontal" : "vertical",
+          onPointerDown: DD => {
+            if (0 !== DD.button) return;
+            DD.preventDefault();
+            const ED = SD.current,
+              aD = Array.from(ED.parentElement.children).reduce(((DD, aD) => {
+                const cD = getComputedStyle(aD);
+                if (aD === ED || "0" === cD.flexGrow) return DD;
+                const mD = bD ? cD.minHeight : cD.minWidth,
+                  kD = parseFloat(mD);
+                "auto" === mD || mD.endsWith("px") || console.warn(`ResizableSidePanel: a neighbour's minimum ${mD} isn't a length, so it may be squeezed`);
+                const TD = Math.max(sD, kD || 0);
+                return DD + Math.max(0, (DD => bD ? DD.clientHeight : DD.clientWidth)(aD) - TD)
               }), 0),
-              am = tm ? xm.offsetHeight : xm.offsetWidth,
-              Xm = Math.min(Ym, am),
-              Om = Math.max(Xm, am + Qm);
-            Pm.current = {
-              start: Jm(mm),
-              startSize: am,
-              minSize: Xm,
-              maxSize: Om
-            }, mm.currentTarget.setPointerCapture(mm.pointerId)
+              cD = bD ? ED.offsetHeight : ED.offsetWidth,
+              mD = Math.min(nD, cD),
+              kD = Math.max(mD, cD + aD);
+            eD.current = {
+              start: WD(DD),
+              startSize: cD,
+              minSize: mD,
+              maxSize: kD
+            }, DD.currentTarget.setPointerCapture(DD.pointerId)
           },
-          onPointerMove: mm => {
-            const Qm = Pm.current;
-            if (!Qm) return;
-            const am = "right" === xm || "bottom" === xm ? Qm.start - Jm(mm) : Jm(mm) - Qm.start;
-            Vm(Math.min(Qm.maxSize, Math.max(Qm.minSize, Qm.startSize + am)))
+          onPointerMove: DD => {
+            const aD = eD.current;
+            if (!aD) return;
+            const cD = "right" === ED || "bottom" === ED ? aD.start - WD(DD) : WD(DD) - aD.start;
+            FD(Math.min(aD.maxSize, Math.max(aD.minSize, aD.startSize + cD)))
           },
-          onPointerUp: Am,
-          onPointerCancel: Am,
-          onLostPointerCapture: Am
-        }), Km && (0, gm.jsx)(nm.h, {
+          onPointerUp: wD,
+          onPointerCancel: wD,
+          onLostPointerCapture: wD
+        }), ID && (0, vD.jsx)(TD.l, {
           className: "ResizableSidePanelClose",
-          onClick: Km
+          onClick: ID
         })]
       })
     }
   },
-  42996: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => Xm
+  43352: (DD, ED, aD) => {
+    aD.d(ED, {
+      d: () => mD
     });
-    var am = Qm(42906);
+    var cD = aD(43256);
 
-    function Xm(mm, xm) {
-      var Qm;
-      const am = Om(mm, !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2]),
-        Xm = null === (Qm = /^([\w$.]+) (?:needs|couldn't|didn't|isn't a function)/.exec(am)) || void 0 === Qm ? void 0 : Qm[1],
-        nm = Xm && void 0 !== xm ? function(mm, xm) {
-          const Qm = xm.replace(/[$.]/g, "\\$&"),
-            am = new RegExp(`(^|[^\\w$.])${Qm}\\s*\\(`),
-            Xm = mm.split("\n").flatMap(((mm, xm) => am.test(mm) ? [xm + 1] : []));
-          return 1 === Xm.length ? Xm[0] : void 0
-        }(xm, Xm) : void 0;
-      return nm ? {
-        text: Om(mm, !1),
-        line: nm
+    function mD(DD, ED) {
+      var aD;
+      const cD = kD(DD, !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2]),
+        mD = null === (aD = /^([\w$.]+) (?:needs|couldn't|didn't|isn't a function)/.exec(cD)) || void 0 === aD ? void 0 : aD[1],
+        TD = mD && void 0 !== ED ? function(DD, ED) {
+          const aD = ED.replace(/[$.]/g, "\\$&"),
+            cD = new RegExp(`(^|[^\\w$.])${aD}\\s*\\(`),
+            mD = DD.split("\n").flatMap(((DD, ED) => cD.test(DD) ? [ED + 1] : []));
+          return 1 === mD.length ? mD[0] : void 0
+        }(ED, mD) : void 0;
+      return TD ? {
+        text: kD(DD, !1),
+        line: TD
       } : {
-        text: am
+        text: cD
       }
     }
 
-    function Om(mm, xm) {
-      const Qm = mm.replace(am.i, ""),
-        [Xm, ...Om] = Qm.split("\n"),
+    function kD(DD, ED) {
+      const aD = DD.replace(cD.i, ""),
+        [mD, ...kD] = aD.split("\n"),
         {
-          when: nm,
-          rest: gm
-        } = function(mm) {
-          const xm = /^Error in world code init:\s*/.exec(mm);
-          if (xm) return {
+          when: TD,
+          rest: vD
+        } = function(DD) {
+          const ED = /^Error in world code init:\s*/.exec(DD);
+          if (ED) return {
             when: "when your world started",
-            rest: mm.slice(xm[0].length)
+            rest: DD.slice(ED[0].length)
           };
-          const Qm = /^World code (?:error|could not start):\s*/.exec(mm);
-          if (Qm) return {
+          const aD = /^World code (?:error|could not start):\s*/.exec(DD);
+          if (aD) return {
             when: "",
-            rest: mm.slice(Qm[0].length)
+            rest: DD.slice(aD[0].length)
           };
-          const am = /^World code (\w+):\s*/.exec(mm);
-          return am ? {
-            when: `in ${am[1]}`,
-            rest: mm.slice(am[0].length)
+          const cD = /^World code (\w+):\s*/.exec(DD);
+          return cD ? {
+            when: `in ${cD[1]}`,
+            rest: DD.slice(cD[0].length)
           } : {
             when: "",
-            rest: mm
+            rest: DD
           }
-        }(Xm.trim()),
-        Ym = nm && xm ? ` ${nm}` : "",
-        cm = /(?:ApiError:\s*)?(\w+) didn't work/.exec(gm);
-      if (cm) {
-        var Km, ym, em, Fm, bm;
-        const mm = /^Invalid argument #(\d+)(?:\s*\(([^)]*)\))?:?\s*(.*)$/.exec(null !== (Km = null === (ym = Om[0]) || void 0 === ym ? void 0 : ym.trim()) && void 0 !== Km ? Km : ""),
-          xm = null === (em = /^Expected(?: type)?:?\s*(.*)$/.exec(null !== (Fm = null === (bm = Om[1]) || void 0 === bm ? void 0 : bm.trim()) && void 0 !== Fm ? Fm : "")) || void 0 === em ? void 0 : em[1],
-          Qm = xm ? function(mm) {
-            const xm = mm.split(/\s+or\s+/)[0].trim();
-            return /^(a|an|the)\s/i.test(xm) || !/^[a-z]/i.test(xm) ? xm : `${/^[aeiou]/i.test(xm)?"an":"a"} ${xm}`
-          }(xm) : void 0;
-        return Qm && null !== mm && void 0 !== mm && mm[3] ? `api.${cm[1]} needs ${Qm}, but it got ${mm[3]}${Ym}.` : mm ? `api.${cm[1]} couldn't use its ${Vm=Number(mm[1]),1===Vm?"first":2===Vm?"second":3===Vm?"third":4===Vm?"fourth":`#${Vm}`} argument${Ym}.${Qm?` It needs ${Qm}.`:""}` : `api.${cm[1]} didn't work${Ym}.`
+        }(mD.trim()),
+        nD = TD && ED ? ` ${TD}` : "",
+        sD = /(?:ApiError:\s*)?(\w+) didn't work/.exec(vD);
+      if (sD) {
+        var ID, uD, yD, SD, CD;
+        const DD = /^Invalid argument #(\d+)(?:\s*\(([^)]*)\))?:?\s*(.*)$/.exec(null !== (ID = null === (uD = kD[0]) || void 0 === uD ? void 0 : uD.trim()) && void 0 !== ID ? ID : ""),
+          ED = null === (yD = /^Expected(?: type)?:?\s*(.*)$/.exec(null !== (SD = null === (CD = kD[1]) || void 0 === CD ? void 0 : CD.trim()) && void 0 !== SD ? SD : "")) || void 0 === yD ? void 0 : yD[1],
+          aD = ED ? function(DD) {
+            const ED = DD.split(/\s+or\s+/)[0].trim();
+            return /^(a|an|the)\s/i.test(ED) || !/^[a-z]/i.test(ED) ? ED : `${/^[aeiou]/i.test(ED)?"an":"a"} ${ED}`
+          }(ED) : void 0;
+        return aD && null !== DD && void 0 !== DD && DD[3] ? `api.${sD[1]} needs ${aD}, but it got ${DD[3]}${nD}.` : DD ? `api.${sD[1]} couldn't use its ${FD=Number(DD[1]),1===FD?"first":2===FD?"second":3===FD?"third":4===FD?"fourth":`#${FD}`} argument${nD}.${aD?` It needs ${aD}.`:""}` : `api.${sD[1]} didn't work${nD}.`
       }
-      var Vm;
-      const Dm = /TypeError:\s*(?:(.+?) is )?not a function/.exec(gm);
-      if (Dm) return Dm[1] ? `${Dm[1]} isn't a function${Ym}. Check its name is spelt exactly right.` : `Your code called something that isn't a function${Ym}. Check each name it calls is spelt exactly right.`;
-      const um = /ReferenceError:\s*'?([^'\s]+)'? is not defined/.exec(gm);
-      if (um) return `${um[1]} isn't defined${Ym}. Check the spelling, or create it before using it.`;
-      const Pm = /TypeError:\s*[Cc]annot read propert(?:y|ies) (?:'([^']+)' )?of (undefined|null)(?: \(reading '([^']+)'\))?/.exec(gm);
-      if (Pm) {
-        var tm;
-        const mm = null !== (tm = Pm[1]) && void 0 !== tm ? tm : Pm[3];
-        return `Your code tried to read${mm?` .${mm}`:" something"} from ${Pm[2]}${Ym}: a value it expected wasn't there.`
+      var FD;
+      const jD = /TypeError:\s*(?:(.+?) is )?not a function/.exec(vD);
+      if (jD) return jD[1] ? `${jD[1]} isn't a function${nD}. Check its name is spelt exactly right.` : `Your code called something that isn't a function${nD}. Check each name it calls is spelt exactly right.`;
+      const VD = /ReferenceError:\s*'?([^'\s]+)'? is not defined/.exec(vD);
+      if (VD) return `${VD[1]} isn't defined${nD}. Check the spelling, or create it before using it.`;
+      const eD = /TypeError:\s*[Cc]annot read propert(?:y|ies) (?:'([^']+)' )?of (undefined|null)(?: \(reading '([^']+)'\))?/.exec(vD);
+      if (eD) {
+        var bD;
+        const DD = null !== (bD = eD[1]) && void 0 !== bD ? bD : eD[3];
+        return `Your code tried to read${DD?` .${DD}`:" something"} from ${eD[2]}${nD}: a value it expected wasn't there.`
       }
-      const Jm = /TypeError:\s*[Cc]annot set propert(?:y|ies) (?:'([^']+)' )?of (undefined|null)(?: \(setting '([^']+)'\))?/.exec(gm);
-      if (Jm) {
-        var Am;
-        const mm = null !== (Am = Jm[1]) && void 0 !== Am ? Am : Jm[3];
-        return `Your code tried to set ${mm?`.${mm}`:"something"} on ${Jm[2]}${Ym}: a value it expected wasn't there.`
+      const WD = /TypeError:\s*[Cc]annot set propert(?:y|ies) (?:'([^']+)' )?of (undefined|null)(?: \(setting '([^']+)'\))?/.exec(vD);
+      if (WD) {
+        var wD;
+        const DD = null !== (wD = WD[1]) && void 0 !== wD ? wD : WD[3];
+        return `Your code tried to set ${DD?`.${DD}`:"something"} on ${WD[2]}${nD}: a value it expected wasn't there.`
       }
-      const Zm = /TypeError:\s*[Cc]annot create property '([^']+)' on (number|string|boolean|bigint) '(.*)'/.exec(gm);
-      if (Zm) {
-        const [, mm, xm, Qm] = Zm, {
-          thing: am,
-          kind: Xm
-        } = function(mm, xm) {
-          return "string" === mm ? {
-            thing: `the text "${xm}"`,
+      const MD = /TypeError:\s*[Cc]annot create property '([^']+)' on (number|string|boolean|bigint) '(.*)'/.exec(vD);
+      if (MD) {
+        const [, DD, ED, aD] = MD, {
+          thing: cD,
+          kind: mD
+        } = function(DD, ED) {
+          return "string" === DD ? {
+            thing: `the text "${ED}"`,
             kind: "text"
-          } : "boolean" === mm ? {
-            thing: `the value ${xm}`,
+          } : "boolean" === DD ? {
+            thing: `the value ${ED}`,
             kind: "true or false"
           } : {
-            thing: `the number ${xm}`,
+            thing: `the number ${ED}`,
             kind: "a number"
           }
-        }(xm, Qm);
-        return `Your code tried to give ${am} a .${mm}${Ym}, but ${Xm} can't hold anything.`
+        }(ED, aD);
+        return `Your code tried to give ${cD} a .${DD}${nD}, but ${mD} can't hold anything.`
       }
-      return /RangeError:\s*Maximum call stack size exceeded|InternalError:\s*stack overflow/.test(gm) ? `A function kept calling itself and never stopped${Ym}.` : `Your code hit an error${Ym}: ${gm.replace(/^\w*Error:\s*/,"")}`
+      return /RangeError:\s*Maximum call stack size exceeded|InternalError:\s*stack overflow/.test(vD) ? `A function kept calling itself and never stopped${nD}.` : `Your code hit an error${nD}: ${vD.replace(/^\w*Error:\s*/,"")}`
     }
   },
-  42964: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => Ym,
-      h: () => gm,
-      l: () => nm
+  43322: (DD, ED, aD) => {
+    aD.d(ED, {
+      c: () => nD,
+      f: () => vD,
+      h: () => TD
     });
-    var am = Qm(42968),
-      Xm = Qm(42970),
-      Om = Qm(1375);
-    const nm = new am.e("aiHelperMistralSafetyCheck"),
-      gm = new Xm.c((() => {
-        nm.set(!0)
+    var cD = aD(43325),
+      mD = aD(43329),
+      kD = aD(1435);
+    const TD = new cD.e("aiHelperMistralSafetyCheck"),
+      vD = new mD.c((() => {
+        TD.set(!0)
       }), {
         title: "aiHelperSafetyCheck:title",
         confirmText: "aiHelperSafetyCheck:turnOn",
         notice: async () => {
           const {
-            WorldCodeAiMistralNotice: mm
-          } = await Qm.e(195).then((() => Qm(10979)));
-          return (0, Om.jsx)(mm, {})
+            WorldCodeAiMistralNotice: DD
+          } = await aD.e(195).then((() => aD(10996)));
+          return (0, kD.jsx)(DD, {})
         },
         optOut: {
           cancelText: "aiHelperSafetyCheck:noThanks",
           decline: () => {
-            nm.set(!1)
+            TD.set(!1)
           }
         }
       });
-    async function Ym() {
-      return null !== await nm.refresh() ? nm.get() : null === nm.getPlayer() ? (console.warn("AI Helper: the safety check was asked about while no login was settled"), null) : (await gm.ask(), nm.get())
+    async function nD() {
+      return null !== await TD.refresh() ? TD.get() : null === TD.getPlayer() ? (console.warn("AI Helper: the safety check was asked about while no login was settled"), null) : (await vD.ask(), TD.get())
     }
   },
-  42970: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => Xm
+  43329: (DD, ED, aD) => {
+    aD.d(ED, {
+      c: () => mD
     });
-    var am = Qm(42933);
-    class Xm {
-      constructor(mm, xm) {
-        this.accept = mm, this.popup = xm, this.isAsking = !1, this.closePopup = null
+    var cD = aD(43284);
+    class mD {
+      constructor(DD, ED) {
+        this.accept = DD, this.popup = ED, this.isAsking = !1, this.closePopup = null
       }
       async ask() {
         if (this.isAsking) return !1;
         this.isAsking = !0;
         try {
-          var mm, xm;
+          var DD, ED;
           const [{
-            NotificationProvider: Om
-          }, nm] = await Promise.all([Promise.resolve().then((() => Qm(1805))), this.popup.notice()]), gm = Om.showPromptPopup({
+            NotificationProvider: kD
+          }, TD] = await Promise.all([Promise.resolve().then((() => aD(1870))), this.popup.notice()]), vD = kD.showPromptPopup({
             title: this.popup.title,
-            subtitle: nm,
+            subtitle: TD,
             confirmText: this.popup.confirmText,
-            cancelText: null !== (mm = null === (xm = this.popup.optOut) || void 0 === xm ? void 0 : xm.cancelText) && void 0 !== mm ? mm : "general:cancel",
+            cancelText: null !== (DD = null === (ED = this.popup.optOut) || void 0 === ED ? void 0 : ED.cancelText) && void 0 !== DD ? DD : "general:cancel",
             tone: void 0 === this.popup.optOut ? "default" : "neutral",
             disablePressBackgroundToClose: void 0 !== this.popup.optOut,
-            middleScreenPopupContainerClassName: am.b
+            middleScreenPopupContainerClassName: cD.e
           });
-          this.closePopup = gm.tearDownNotification;
-          const Ym = await gm.getResult();
-          if (!0 === Ym) this.accept();
-          else if (!1 === Ym) {
-            var Xm;
-            null === (Xm = this.popup.optOut) || void 0 === Xm || Xm.decline()
+          this.closePopup = vD.tearDownNotification;
+          const nD = await vD.getResult();
+          if (!0 === nD) this.accept();
+          else if (!1 === nD) {
+            var mD;
+            null === (mD = this.popup.optOut) || void 0 === mD || mD.decline()
           }
-          return !0 === Ym
+          return !0 === nD
         } finally {
           this.isAsking = !1, this.closePopup = null
         }
@@ -5434,368 +5434,368 @@ export const modules = {
       }
     }
   },
-  43028: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => Xm,
-      d: () => am
+  43389: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => mD,
+      d: () => cD
     });
-    const am = {
+    const cD = {
       key: "worldCode",
       label: "World Code",
       codeBlock: !1
     };
 
-    function Xm(mm, xm, Qm) {
+    function mD(DD, ED, aD) {
       return {
-        key: mm,
-        label: `Code block at ${xm.join(", ")}`,
+        key: DD,
+        label: `Code block at ${ED.join(", ")}`,
         codeBlock: !0,
-        pos: xm,
-        canChangePos: Qm
+        pos: ED,
+        canChangePos: aD
       }
     }
   },
-  43019: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => am,
-      g: () => Om,
-      k: () => nm,
-      o: () => Xm
+  43381: (DD, ED, aD) => {
+    aD.d(ED, {
+      c: () => cD,
+      f: () => kD,
+      g: () => TD,
+      j: () => mD
     });
-    const am = "code block",
-      Xm = "World Code/";
+    const cD = "code block",
+      mD = "World Code/";
 
-    function Om(mm) {
-      return mm.trim().toLowerCase().startsWith(Xm.toLowerCase())
+    function kD(DD) {
+      return DD.trim().toLowerCase().startsWith(mD.toLowerCase())
     }
 
-    function nm(mm) {
-      return mm.trim().slice(Xm.length).replace(/^\.?\//, "")
+    function TD(DD) {
+      return DD.trim().slice(mD.length).replace(/^\.?\//, "")
     }
   },
-  42968: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => Ym,
-      h: () => Km
+  43325: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => nD,
+      i: () => ID
     });
-    var am = Qm(54),
-      Xm = Qm(23),
-      Om = Qm(32);
-    let nm = null;
-    async function gm() {
-      var mm, xm;
-      return nm ??= Promise.resolve().then((() => Qm(1397))).then((mm => mm.userContextManager)), null !== (mm = null === (xm = (await nm).peekCurrentUserContextOwner()) || void 0 === xm ? void 0 : xm.whamm) && void 0 !== mm ? mm : null
+    var cD = aD(70),
+      mD = aD(28),
+      kD = aD(44);
+    let TD = null;
+    async function vD() {
+      var DD, ED;
+      return TD ??= Promise.resolve().then((() => aD(1456))).then((DD => DD.userContextManager)), null !== (DD = null === (ED = (await TD).peekCurrentUserContextOwner()) || void 0 === ED ? void 0 : ED.whamm) && void 0 !== DD ? DD : null
     }
-    class Ym {
-      constructor(mm) {
-        this.storageKey = mm, this.player = null, this.accountChanges = 0, this.unsaved = new Map, this.listeners = new Set, this.listening = !1, this.subscribe = mm => (this.listen(), this.listeners.add(mm), () => {
-          this.listeners.delete(mm)
+    class nD {
+      constructor(DD) {
+        this.storageKey = DD, this.player = null, this.accountChanges = 0, this.unsaved = new Map, this.listeners = new Set, this.listening = !1, this.subscribe = DD => (this.listen(), this.listeners.add(DD), () => {
+          this.listeners.delete(DD)
         })
       }
       get() {
-        var mm, xm;
-        return null === this.player ? null : null !== (mm = null !== (xm = this.unsaved.get(this.player)) && void 0 !== xm ? xm : this.readAnswers()[this.player]) && void 0 !== mm ? mm : null
+        var DD, ED;
+        return null === this.player ? null : null !== (DD = null !== (ED = this.unsaved.get(this.player)) && void 0 !== ED ? ED : this.readAnswers()[this.player]) && void 0 !== DD ? DD : null
       }
       getPlayer() {
         return this.player
       }
       async refresh() {
         this.listen();
-        const mm = this.accountChanges,
-          xm = await gm().catch((mm => (console.error(`AI Helper: couldn't look up the player for ${this.storageKey}`, mm), null)));
-        return null !== xm && xm !== this.player && mm === this.accountChanges && (this.player = xm, this.notify()), this.get()
+        const DD = this.accountChanges,
+          ED = await vD().catch((DD => (console.error(`AI Helper: couldn't look up the player for ${this.storageKey}`, DD), null)));
+        return null !== ED && ED !== this.player && DD === this.accountChanges && (this.player = ED, this.notify()), this.get()
       }
-      set(mm) {
-        null !== this.player ? (Om.f.setItem(this.storageKey, {
+      set(DD) {
+        null !== this.player ? (kD.h.setItem(this.storageKey, {
           ...this.readAnswers(),
-          [this.player]: mm
-        }) ? this.unsaved.delete(this.player) : this.unsaved.set(this.player, mm), this.notify()) : console.warn(`AI Helper: ${this.storageKey} answered before the player was known`)
+          [this.player]: DD
+        }) ? this.unsaved.delete(this.player) : this.unsaved.set(this.player, DD), this.notify()) : console.warn(`AI Helper: ${this.storageKey} answered before the player was known`)
       }
       readAnswers() {
-        const mm = Om.f.getItem(this.storageKey);
-        return null !== mm && "object" === typeof mm ? mm : {}
+        const DD = kD.h.getItem(this.storageKey);
+        return null !== DD && "object" === typeof DD ? DD : {}
       }
       listen() {
         this.listening || (this.listening = !0, window.addEventListener("storage", (() => {
           this.notify()
-        })), Xm.k.subscribe("userContextUpdated", (() => {
+        })), mD.l.subscribe("userContextUpdated", (() => {
           this.accountChanges++, null !== this.player && (this.player = null, this.notify()), this.refresh()
         })))
       }
       notify() {
-        for (const mm of this.listeners) mm()
+        for (const DD of this.listeners) DD()
       }
     }
 
-    function cm(mm) {
+    function sD(DD) {
       return {
-        answer: mm.get(),
-        hasPlayer: null !== mm.getPlayer()
+        answer: DD.get(),
+        hasPlayer: null !== DD.getPlayer()
       }
     }
 
-    function Km(mm) {
-      const [xm, Qm] = (0, am.useState)((() => cm(mm)));
-      return (0, am.useEffect)((() => {
-        const xm = mm.subscribe((() => {
-          Qm(cm(mm))
+    function ID(DD) {
+      const [ED, aD] = (0, cD.useState)((() => sD(DD)));
+      return (0, cD.useEffect)((() => {
+        const ED = DD.subscribe((() => {
+          aD(sD(DD))
         }));
-        return mm.refresh(), xm
-      }), [mm]), xm
+        return DD.refresh(), ED
+      }), [DD]), ED
     }
   },
-  42974: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => nm,
-      f: () => cm,
-      g: () => Km,
-      h: () => bm,
-      l: () => ym,
-      o: () => Ym,
-      p: () => em,
-      q: () => Fm,
-      r: () => Vm
+  43335: (DD, ED, aD) => {
+    aD.d(ED, {
+      c: () => TD,
+      d: () => sD,
+      e: () => ID,
+      g: () => CD,
+      k: () => uD,
+      n: () => nD,
+      p: () => yD,
+      q: () => SD,
+      u: () => FD
     });
-    var am = Qm(54),
-      Xm = Qm(32),
-      Om = Qm(89);
-    class nm {
-      constructor(mm, xm, Qm) {
-        let am = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
-        this.storageKey = mm, this.defaultValue = xm, this.parse = Qm, this.canChange = am, this.value = null, this.listeners = new Set, this.get = () => {
+    var cD = aD(70),
+      mD = aD(44),
+      kD = aD(104);
+    class TD {
+      constructor(DD, ED, aD) {
+        let cD = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+        this.storageKey = DD, this.defaultValue = ED, this.parse = aD, this.canChange = cD, this.value = null, this.listeners = new Set, this.get = () => {
           if (!this.canChange) return this.defaultValue;
-          var mm;
-          null === this.value && (this.value = null !== (mm = this.parse(Xm.f.getItem(this.storageKey))) && void 0 !== mm ? mm : this.defaultValue);
+          var DD;
+          null === this.value && (this.value = null !== (DD = this.parse(mD.h.getItem(this.storageKey))) && void 0 !== DD ? DD : this.defaultValue);
           return this.value
-        }, this.set = mm => {
-          this.value = mm, Xm.f.setItem(this.storageKey, mm);
-          for (const xm of this.listeners) xm(mm)
+        }, this.set = DD => {
+          this.value = DD, mD.h.setItem(this.storageKey, DD);
+          for (const ED of this.listeners) ED(DD)
         }
       }
-      subscribe(mm) {
-        return this.listeners.add(mm), () => {
-          this.listeners.delete(mm)
+      subscribe(DD) {
+        return this.listeners.add(DD), () => {
+          this.listeners.delete(DD)
         }
       }
     }
 
-    function gm(mm) {
-      return "boolean" === typeof mm ? mm : null
+    function vD(DD) {
+      return "boolean" === typeof DD ? DD : null
     }
-    const Ym = new nm("codeEditorLightMode", !1, gm),
-      cm = new nm("codeEditorAiHints", !0, gm),
-      Km = new nm("codeEditorAiKeySafetyCheck", !0, gm, Om.featureFlags.isOwnTopLevelSite),
-      ym = new nm("codeEditorErrorNotes", !0, gm),
-      em = new nm("codeEditorLogNotes", !1, gm),
-      Fm = new nm("codeEditorWhatRan", !1, gm),
-      bm = new nm("codeEditorConsoleShown", !0, gm);
+    const nD = new TD("codeEditorLightMode", !1, vD),
+      sD = new TD("codeEditorAiHints", !0, vD),
+      ID = new TD("codeEditorAiKeySafetyCheck", !0, vD, kD.featureFlags.isOwnTopLevelSite),
+      uD = new TD("codeEditorErrorNotes", !0, vD),
+      yD = new TD("codeEditorLogNotes", !1, vD),
+      SD = new TD("codeEditorWhatRan", !1, vD),
+      CD = new TD("codeEditorConsoleShown", !0, vD);
 
-    function Vm(mm) {
-      const [xm, Qm] = (0, am.useState)(mm.get);
-      return (0, am.useEffect)((() => {
-        const xm = mm.subscribe(Qm);
-        return Qm(mm.get()), xm
-      }), [mm]), [xm, mm.set]
+    function FD(DD) {
+      const [ED, aD] = (0, cD.useState)(DD.get);
+      return (0, cD.useEffect)((() => {
+        const ED = DD.subscribe(aD);
+        return aD(DD.get()), ED
+      }), [DD]), [ED, DD.set]
     }
   },
-  42933: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => am
+  43284: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => cD
     });
-    const am = "CodeEditorPopup"
+    const cD = "CodeEditorPopup"
   },
-  42979: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => cm,
-      e: () => Ym
+  43340: (DD, ED, aD) => {
+    aD.d(ED, {
+      d: () => sD,
+      h: () => nD
     });
-    var am = Qm(1805),
-      Xm = Qm(42964),
-      Om = Qm(42974),
-      nm = Qm(42933);
+    var cD = aD(1870),
+      mD = aD(43322),
+      kD = aD(43335),
+      TD = aD(43284);
 
-    function gm(mm, xm, Qm) {
-      mm ? Qm(!0) : am.NotificationProvider.showPromptPopup({
-        title: xm,
+    function vD(DD, ED, aD) {
+      DD ? aD(!0) : cD.NotificationProvider.showPromptPopup({
+        title: ED,
         confirmText: "general:yes",
         tone: "destructive",
         cancelText: "general:no",
-        middleScreenPopupContainerClassName: nm.b
-      }).getResult().then((mm => {
-        !0 === mm && Qm(!1)
+        middleScreenPopupContainerClassName: TD.e
+      }).getResult().then((DD => {
+        !0 === DD && aD(!1)
       }))
     }
 
-    function Ym(mm) {
-      gm(mm, "aiHelperSafetyCheck:offWarning", (mm => {
-        Xm.l.set(mm)
+    function nD(DD) {
+      vD(DD, "aiHelperSafetyCheck:offWarning", (DD => {
+        mD.h.set(DD)
       }))
     }
 
-    function cm(mm) {
-      gm(mm, "codeEditorAiKeySafetyCheck:offWarning", Om.g.set)
+    function sD(DD) {
+      vD(DD, "codeEditorAiKeySafetyCheck:offWarning", kD.e.set)
     }
   },
-  42998: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => Xm,
-      g: () => Om,
-      h: () => nm
+  43357: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => mD,
+      d: () => kD,
+      h: () => TD
     });
-    var am = Qm(42906);
+    var cD = aD(43256);
 
-    function Xm(mm, xm) {
-      return "errors" === xm ? (0, am.m)(mm.kind) : "logs" !== xm || ("log" === mm.kind || "result" === mm.kind)
+    function mD(DD, ED) {
+      return "errors" === ED ? (0, cD.m)(DD.kind) : "logs" !== ED || ("log" === DD.kind || "result" === DD.kind)
     }
 
-    function Om(mm) {
-      return "pending" === mm.verdict
+    function kD(DD) {
+      return "pending" === DD.verdict
     }
 
-    function nm(mm) {
-      return mm.findLast((mm => !Om(mm)))
+    function TD(DD) {
+      return DD.findLast((DD => !kD(DD)))
     }
   },
-  43009: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => Om
+  43369: (DD, ED, aD) => {
+    aD.d(ED, {
+      d: () => kD
     });
-    var am = Qm(42906);
+    var cD = aD(43256);
 
-    function Xm(mm) {
-      var xm;
+    function mD(DD) {
+      var ED;
       let {
-        kind: Qm,
-        text: am,
-        callback: Xm,
-        codeBlock: Om,
-        location: nm
-      } = mm;
-      return JSON.stringify([Qm, null !== Xm && void 0 !== Xm ? Xm : null, null !== Om && void 0 !== Om ? Om : null, nm ? [nm.path, nm.line, null !== (xm = nm.column) && void 0 !== xm ? xm : null] : null, am])
+        kind: aD,
+        text: cD,
+        callback: mD,
+        codeBlock: kD,
+        location: TD
+      } = DD;
+      return JSON.stringify([aD, null !== mD && void 0 !== mD ? mD : null, null !== kD && void 0 !== kD ? kD : null, TD ? [TD.path, TD.line, null !== (ED = TD.column) && void 0 !== ED ? ED : null] : null, cD])
     }
-    class Om {
+    class kD {
       constructor() {
         this.nextEntryId = 1, this.outputRunEntryIds = new Map
       }
       forgetRepeats() {
         this.outputRunEntryIds.clear()
       }
-      add(mm, xm, Qm, Om, nm, gm) {
-        var Ym, cm;
-        const Km = function(mm, xm) {
-            return "log" === mm ? xm.replace(/^Log: /, "") : "error" === mm ? xm.replace(am.i, "") : xm
-          }(Qm.kind, Om),
-          ym = null !== (Ym = Qm.repeats) && void 0 !== Ym ? Ym : 1,
-          em = null === (cm = Qm.codeBlock) || void 0 === cm ? void 0 : cm.pos,
-          Fm = Xm({
-            kind: Qm.kind,
-            text: Km,
-            callback: Qm.callback,
-            codeBlock: em,
-            location: Qm.location
+      add(DD, ED, aD, kD, TD, vD) {
+        var nD, sD;
+        const ID = function(DD, ED) {
+            return "log" === DD ? ED.replace(/^Log: /, "") : "error" === DD ? ED.replace(cD.i, "") : ED
+          }(aD.kind, kD),
+          uD = null !== (nD = aD.repeats) && void 0 !== nD ? nD : 1,
+          yD = null === (sD = aD.codeBlock) || void 0 === sD ? void 0 : sD.pos,
+          SD = mD({
+            kind: aD.kind,
+            text: ID,
+            callback: aD.callback,
+            codeBlock: yD,
+            location: aD.location
           }),
-          bm = this.outputRunEntryIds.get(Fm),
-          Vm = void 0 === bm ? -1 : mm.findIndex((mm => mm.id === bm));
-        if (-1 !== Vm) {
-          const Qm = {
-            ...mm[Vm],
-            count: mm[Vm].count + ym,
-            lastAt: gm
+          CD = this.outputRunEntryIds.get(SD),
+          FD = void 0 === CD ? -1 : DD.findIndex((DD => DD.id === CD));
+        if (-1 !== FD) {
+          const aD = {
+            ...DD[FD],
+            count: DD[FD].count + uD,
+            lastAt: vD
           };
           return {
-            entries: [...mm.slice(0, Vm), Qm, ...mm.slice(Vm + 1)],
-            runs: xm
+            entries: [...DD.slice(0, FD), aD, ...DD.slice(FD + 1)],
+            runs: ED
           }
         }
-        const Dm = {
+        const jD = {
           id: this.nextEntryId++,
-          kind: Qm.kind,
-          text: Km,
-          ...void 0 !== Qm.callback ? {
-            callback: Qm.callback
+          kind: aD.kind,
+          text: ID,
+          ...void 0 !== aD.callback ? {
+            callback: aD.callback
           } : {},
-          ...em ? {
-            codeBlock: em
+          ...yD ? {
+            codeBlock: yD
           } : {},
-          ...Qm.location ? {
-            location: Qm.location
+          ...aD.location ? {
+            location: aD.location
           } : {},
-          count: ym,
-          lastAt: gm,
-          runId: nm
+          count: uD,
+          lastAt: vD,
+          runId: TD
         };
-        if (this.outputRunEntryIds.set(Fm, Dm.id), mm.length < 500) return {
-          entries: [...mm, Dm],
-          runs: xm
+        if (this.outputRunEntryIds.set(SD, jD.id), DD.length < 500) return {
+          entries: [...DD, jD],
+          runs: ED
         };
-        const um = [...mm, Dm],
-          Pm = um.findIndex((mm => {
+        const VD = [...DD, jD],
+          eD = VD.findIndex((DD => {
             let {
-              kind: xm
-            } = mm;
-            return !(0, am.m)(xm)
+              kind: ED
+            } = DD;
+            return !(0, cD.m)(ED)
           })),
-          tm = -1 === Pm ? 0 : Pm,
-          Jm = um[tm],
-          Am = [...um.slice(0, tm), ...um.slice(tm + 1)],
-          Zm = Xm(Jm);
-        return this.outputRunEntryIds.get(Zm) === Jm.id && this.outputRunEntryIds.delete(Zm), {
-          entries: Am,
-          runs: xm.filter((mm => mm.id >= Am[0].runId))
+          bD = -1 === eD ? 0 : eD,
+          WD = VD[bD],
+          wD = [...VD.slice(0, bD), ...VD.slice(bD + 1)],
+          MD = mD(WD);
+        return this.outputRunEntryIds.get(MD) === WD.id && this.outputRunEntryIds.delete(MD), {
+          entries: wD,
+          runs: ED.filter((DD => DD.id >= wD[0].runId))
         }
       }
     }
   },
-  43e3: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => cm,
-      f: () => Km
+  43360: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => sD,
+      g: () => ID
     });
-    var am = Qm(42906),
-      Xm = Qm(3944),
-      Om = Qm(42654),
-      nm = Qm(43009),
-      gm = Qm(42998),
-      Ym = Qm(43017);
-    const cm = 2e4;
-    const Km = new class {
-      constructor(mm) {
-        this.deps = mm, this.state = {
+    var cD = aD(43256),
+      mD = aD(3972),
+      kD = aD(43025),
+      TD = aD(43369),
+      vD = aD(43357),
+      nD = aD(43374);
+    const sD = 2e4;
+    const ID = new class {
+      constructor(DD) {
+        this.deps = DD, this.state = {
           entries: [],
           runs: [],
           activity: null
-        }, this.listeners = new Set, this.errorListeners = new Set, this.stopListening = [], this.nextRunId = 1, this.entryMerger = new nm.d, this.outputLoad = null, this.lateRunId = null, this.leaveArmed = !1, this.getState = () => this.state, this.subscribe = mm => (this.listeners.add(mm), this.listen(), () => {
-          this.listeners.delete(mm), this.stopIfUnheard()
-        }), this.subscribeErrors = mm => (this.errorListeners.add(mm), this.listen(), () => {
-          this.errorListeners.delete(mm), this.stopIfUnheard()
+        }, this.listeners = new Set, this.errorListeners = new Set, this.stopListening = [], this.nextRunId = 1, this.entryMerger = new TD.d, this.outputLoad = null, this.lateRunId = null, this.leaveArmed = !1, this.getState = () => this.state, this.subscribe = DD => (this.listeners.add(DD), this.listen(), () => {
+          this.listeners.delete(DD), this.stopIfUnheard()
+        }), this.subscribeErrors = DD => (this.errorListeners.add(DD), this.listen(), () => {
+          this.errorListeners.delete(DD), this.stopIfUnheard()
         })
       }
       startRun() {
         this.addRun("pending", !0), this.deps.setTimeout((() => {
           this.settleUnansweredRuns()
-        }), cm)
+        }), sD)
       }
       clear() {
-        var mm, xm;
+        var DD, ED;
         this.entryMerger.forgetRepeats();
-        const Qm = null !== (mm = null === (xm = (0, gm.h)(this.state.runs)) || void 0 === xm ? void 0 : xm.id) && void 0 !== mm ? mm : 0,
-          am = this.state.runs.filter((mm => mm.id >= Qm));
+        const aD = null !== (DD = null === (ED = (0, vD.h)(this.state.runs)) || void 0 === ED ? void 0 : ED.id) && void 0 !== DD ? DD : 0,
+          cD = this.state.runs.filter((DD => DD.id >= aD));
         this.setState({
           ...this.state,
           entries: [],
-          runs: am
+          runs: cD
         })
       }
       listen() {
-        this.stopListening.length > 0 || (this.stopListening = [this.deps.source.subscribeChat((mm => {
-          this.addLine(mm)
-        })), this.deps.source.subscribeActivity((mm => {
-          this.addActivity(mm)
+        this.stopListening.length > 0 || (this.stopListening = [this.deps.source.subscribeChat((DD => {
+          this.addLine(DD)
+        })), this.deps.source.subscribeActivity((DD => {
+          this.addActivity(DD)
         }))])
       }
       stopIfUnheard() {
         if (!(this.listeners.size > 0 || this.errorListeners.size > 0)) {
-          for (const mm of this.stopListening) mm();
+          for (const DD of this.stopListening) DD();
           this.stopListening = []
         }
       }
@@ -5811,656 +5811,656 @@ export const modules = {
           activity: null
         })
       }
-      withoutEmptyRuns(mm) {
-        const xm = (0, gm.h)(this.state.runs),
-          Qm = new Set(this.state.entries.map((mm => mm.runId)));
-        return mm.filter((mm => (0, gm.g)(mm) || mm === xm || Qm.has(mm.id)))
+      withoutEmptyRuns(DD) {
+        const ED = (0, vD.h)(this.state.runs),
+          aD = new Set(this.state.entries.map((DD => DD.runId)));
+        return DD.filter((DD => (0, vD.d)(DD) || DD === ED || aD.has(DD.id)))
       }
-      addRun(mm, xm) {
+      addRun(DD, ED) {
         this.armLeave();
-        const Qm = "pending" === mm,
-          am = this.withoutEmptyRuns(this.state.runs),
-          Xm = am.findIndex(gm.g),
-          Om = Qm || -1 === Xm ? am.length : Xm,
-          nm = Om === am.length ? this.nextRunId : am[Om].id;
+        const aD = "pending" === DD,
+          cD = this.withoutEmptyRuns(this.state.runs),
+          mD = cD.findIndex(vD.d),
+          kD = aD || -1 === mD ? cD.length : mD,
+          TD = kD === cD.length ? this.nextRunId : cD[kD].id;
         this.nextRunId++;
-        const Ym = {
-            id: nm,
+        const nD = {
+            id: TD,
             startedAt: this.deps.now(),
-            verdict: mm,
+            verdict: DD,
             callbacks: [],
-            mine: xm
+            mine: ED
           },
-          cm = am.slice(Om).map((mm => ({
-            ...mm,
-            id: mm.id + 1
+          sD = cD.slice(kD).map((DD => ({
+            ...DD,
+            id: DD.id + 1
           }))),
-          Km = [...am.slice(0, Om), Ym, ...cm];
-        return Qm ? this.setState({
+          ID = [...cD.slice(0, kD), nD, ...sD];
+        return aD ? this.setState({
           ...this.state,
-          runs: Km
-        }) : this.beginOutputRun(Km, mm), nm
+          runs: ID
+        }) : this.beginOutputRun(ID, DD), TD
       }
-      beginOutputRun(mm, xm) {
+      beginOutputRun(DD, ED) {
         this.entryMerger.forgetRepeats(), this.setState({
           ...this.state,
-          runs: mm,
-          activity: "notStarted" === xm ? this.state.activity : null
+          runs: DD,
+          activity: "notStarted" === ED ? this.state.activity : null
         })
       }
-      updateRun(mm, xm) {
-        const Qm = this.state.runs.map((Qm => Qm.id === mm ? {
-          ...Qm,
-          ...xm
-        } : Qm));
+      updateRun(DD, ED) {
+        const aD = this.state.runs.map((aD => aD.id === DD ? {
+          ...aD,
+          ...ED
+        } : aD));
         this.setState({
           ...this.state,
-          runs: Qm
+          runs: aD
         })
       }
-      answerRun(mm) {
-        var xm, Qm, am;
-        const Xm = this.state.runs.at(-1),
-          Om = (null === Xm || void 0 === Xm ? void 0 : Xm.id) === this.lateRunId && "unchanged" === Xm.verdict && this.deps.now() - Xm.startedAt < 6e4,
-          nm = null !== (xm = this.state.runs.findLast(gm.g)) && void 0 !== xm ? xm : Om ? Xm : void 0;
-        if (!nm) return null;
+      answerRun(DD) {
+        var ED, aD, cD;
+        const mD = this.state.runs.at(-1),
+          kD = (null === mD || void 0 === mD ? void 0 : mD.id) === this.lateRunId && "unchanged" === mD.verdict && this.deps.now() - mD.startedAt < 6e4,
+          TD = null !== (ED = this.state.runs.findLast(vD.d)) && void 0 !== ED ? ED : kD ? mD : void 0;
+        if (!TD) return null;
         this.lateRunId = null;
-        const Ym = null !== (Qm = null === (am = (0, gm.h)(this.state.runs)) || void 0 === am ? void 0 : am.callbacks) && void 0 !== Qm ? Qm : [];
-        return this.beginOutputRun(this.state.runs.map((xm => xm === nm ? {
-          ...xm,
-          verdict: mm,
+        const nD = null !== (aD = null === (cD = (0, vD.h)(this.state.runs)) || void 0 === cD ? void 0 : cD.callbacks) && void 0 !== aD ? aD : [];
+        return this.beginOutputRun(this.state.runs.map((ED => ED === TD ? {
+          ...ED,
+          verdict: DD,
           callbacks: []
-        } : (0, gm.g)(xm) ? {
-          ...xm,
+        } : (0, vD.d)(ED) ? {
+          ...ED,
           verdict: "unchanged",
-          callbacks: Ym
-        } : xm)), mm), nm.id
+          callbacks: nD
+        } : ED)), DD), TD.id
       }
       settleUnansweredRuns() {
-        var mm, xm;
-        const Qm = this.deps.now(),
-          am = this.state.runs.filter((mm => (0, gm.g)(mm) && Qm - mm.startedAt >= cm));
-        if (0 === am.length) {
-          const mm = this.state.runs.find(gm.g);
-          return void(mm && this.deps.setTimeout((() => {
+        var DD, ED;
+        const aD = this.deps.now(),
+          cD = this.state.runs.filter((DD => (0, vD.d)(DD) && aD - DD.startedAt >= sD));
+        if (0 === cD.length) {
+          const DD = this.state.runs.find(vD.d);
+          return void(DD && this.deps.setTimeout((() => {
             this.settleUnansweredRuns()
-          }), mm.startedAt + cm - Qm))
+          }), DD.startedAt + sD - aD))
         }
-        const Xm = null !== (mm = null === (xm = (0, gm.h)(this.state.runs)) || void 0 === xm ? void 0 : xm.callbacks) && void 0 !== mm ? mm : [];
-        this.entryMerger.forgetRepeats(), this.lateRunId = am[am.length - 1].id;
-        const Om = this.state.runs.map((mm => am.includes(mm) ? {
-          ...mm,
+        const mD = null !== (DD = null === (ED = (0, vD.h)(this.state.runs)) || void 0 === ED ? void 0 : ED.callbacks) && void 0 !== DD ? DD : [];
+        this.entryMerger.forgetRepeats(), this.lateRunId = cD[cD.length - 1].id;
+        const kD = this.state.runs.map((DD => cD.includes(DD) ? {
+          ...DD,
           verdict: "unchanged",
-          callbacks: Xm
-        } : mm));
+          callbacks: mD
+        } : DD));
         this.setState({
           ...this.state,
-          runs: Om
+          runs: kD
         })
       }
-      followLoad(mm, xm) {
-        var Qm;
-        const am = this.outputLoad;
-        if (null !== am && mm <= am.load && (null !== am.runId || !xm)) return this.outputLoad = {
-          ...am,
-          started: am.started || xm
+      followLoad(DD, ED) {
+        var aD;
+        const cD = this.outputLoad;
+        if (null !== cD && DD <= cD.load && (null !== cD.runId || !ED)) return this.outputLoad = {
+          ...cD,
+          started: cD.started || ED
         }, this.outputLoad;
-        const Xm = null === am && !xm && !this.state.runs.some(gm.g) ? null : null !== (Qm = this.answerRun("running")) && void 0 !== Qm ? Qm : this.addRun("running", !1);
+        const mD = null === cD && !ED && !this.state.runs.some(vD.d) ? null : null !== (aD = this.answerRun("running")) && void 0 !== aD ? aD : this.addRun("running", !1);
         return this.outputLoad = {
-          load: mm,
-          runId: Xm,
-          started: xm
+          load: DD,
+          runId: mD,
+          started: ED
         }, this.outputLoad
       }
-      addLine(mm) {
-        var xm;
+      addLine(DD) {
+        var ED;
         let {
-          content: Qm,
-          worldCodeOutput: Om
-        } = mm;
-        if (!Om) return;
+          content: aD,
+          worldCodeOutput: kD
+        } = DD;
+        if (!kD) return;
         this.armLeave();
-        const nm = void 0 === Om.load ? null : this.followLoad(Om.load, "started" === Om.kind);
-        if ("started" === Om.kind) {
-          var Ym;
-          if (nm && null !== nm.runId) this.updateRun(nm.runId, {
+        const TD = void 0 === kD.load ? null : this.followLoad(kD.load, "started" === kD.kind);
+        if ("started" === kD.kind) {
+          var nD;
+          if (TD && null !== TD.runId) this.updateRun(TD.runId, {
             verdict: "running",
-            callbacks: null !== (Ym = Om.callbacks) && void 0 !== Ym ? Ym : [],
-            mine: !0 === Om.submittedByYou
+            callbacks: null !== (nD = kD.callbacks) && void 0 !== nD ? nD : [],
+            mine: !0 === kD.submittedByYou
           });
           return
         }
-        const cm = "notStarted" === Om.kind || "error" === Om.kind && Om.callback === am.h;
-        nm && null !== nm.runId && cm && !nm.started ? this.updateRun(nm.runId, {
+        const sD = "notStarted" === kD.kind || "error" === kD.kind && kD.callback === cD.g;
+        TD && null !== TD.runId && sD && !TD.started ? this.updateRun(TD.runId, {
           verdict: "failed",
           callbacks: []
-        }) : "notStarted" !== Om.kind || null !== (null === nm || void 0 === nm ? void 0 : nm.runId) && (nm || null !== this.answerRun("notStarted")) || this.addRun("notStarted", !1);
-        const Km = (0, Xm.d)(Qm),
-          ym = (0, gm.h)(this.state.runs),
-          em = null !== (xm = null === ym || void 0 === ym ? void 0 : ym.id) && void 0 !== xm ? xm : 0,
-          Fm = (0, am.m)(Om.kind),
+        }) : "notStarted" !== kD.kind || null !== (null === TD || void 0 === TD ? void 0 : TD.runId) && (TD || null !== this.answerRun("notStarted")) || this.addRun("notStarted", !1);
+        const ID = (0, mD.e)(aD),
+          uD = (0, vD.h)(this.state.runs),
+          yD = null !== (ED = null === uD || void 0 === uD ? void 0 : uD.id) && void 0 !== ED ? ED : 0,
+          SD = (0, cD.m)(kD.kind),
           {
-            entries: bm,
-            runs: Vm
-          } = this.entryMerger.add(this.state.entries, this.state.runs, Om, Km, em, this.deps.now());
+            entries: CD,
+            runs: FD
+          } = this.entryMerger.add(this.state.entries, this.state.runs, kD, ID, yD, this.deps.now());
         if (this.setState({
             ...this.state,
-            entries: bm,
-            runs: Vm
-          }), Fm) {
-          var Dm;
-          const mm = {
-            text: Km,
-            runId: em,
-            mine: null !== (Dm = null === ym || void 0 === ym ? void 0 : ym.mine) && void 0 !== Dm && Dm
+            entries: CD,
+            runs: FD
+          }), SD) {
+          var jD;
+          const DD = {
+            text: ID,
+            runId: yD,
+            mine: null !== (jD = null === uD || void 0 === uD ? void 0 : uD.mine) && void 0 !== jD && jD
           };
-          for (const xm of this.errorListeners) xm(mm)
+          for (const ED of this.errorListeners) ED(DD)
         }
       }
-      addActivity(mm) {
+      addActivity(DD) {
         let {
-          load: xm,
-          windowMs: Qm,
-          callbacks: am
-        } = mm;
-        if (this.armLeave(), this.followLoad(xm, !1).load !== xm) return;
-        const Xm = this.deps.now(),
-          Om = {
-            windowMs: Qm,
-            callbacks: am.map((mm => {
+          load: ED,
+          windowMs: aD,
+          callbacks: cD
+        } = DD;
+        if (this.armLeave(), this.followLoad(ED, !1).load !== ED) return;
+        const mD = this.deps.now(),
+          kD = {
+            windowMs: aD,
+            callbacks: cD.map((DD => {
               let {
-                callback: xm,
-                runs: Qm,
-                recentRuns: am,
-                errors: Om,
-                ms: nm,
-                lastRanMsAgo: gm
-              } = mm;
+                callback: ED,
+                runs: aD,
+                recentRuns: cD,
+                errors: kD,
+                ms: TD,
+                lastRanMsAgo: vD
+              } = DD;
               return {
-                callback: xm,
-                runs: Qm,
-                recentRuns: am,
-                errors: Om,
-                ms: nm,
-                lastRanAt: null === gm ? null : Xm - gm
+                callback: ED,
+                runs: aD,
+                recentRuns: cD,
+                errors: kD,
+                ms: TD,
+                lastRanAt: null === vD ? null : mD - vD
               }
-            })).sort(((mm, xm) => mm.callback.localeCompare(xm.callback)))
+            })).sort(((DD, ED) => DD.callback.localeCompare(ED.callback)))
           };
         this.setState({
           ...this.state,
-          activity: Om
+          activity: kD
         })
       }
-      setState(mm) {
-        this.state = mm;
-        for (const xm of this.listeners) xm()
+      setState(DD) {
+        this.state = DD;
+        for (const ED of this.listeners) ED()
       }
     }({
-      source: new Ym.c,
-      onNextLeave: Om.b,
+      source: new nD.e,
+      onNextLeave: kD.c,
       now: Date.now,
-      setTimeout: (mm, xm) => {
-        window.setTimeout(mm, xm)
+      setTimeout: (DD, ED) => {
+        window.setTimeout(DD, ED)
       }
     })
   },
-  43017: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => Xm
+  43374: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => mD
     });
-    var am = Qm(23);
-    class Xm {
-      subscribeChat(mm) {
-        return (0, am.n)("chat", mm)
+    var cD = aD(28);
+    class mD {
+      subscribeChat(DD) {
+        return (0, cD.m)("chat", DD)
       }
-      subscribeActivity(mm) {
-        return (0, am.n)("worldCodeCallbackActivity", mm)
+      subscribeActivity(DD) {
+        return (0, cD.m)("worldCodeCallbackActivity", DD)
       }
-      subscribeRuns(mm) {
-        return (0, am.n)("codeBlockRun", mm)
+      subscribeRuns(DD) {
+        return (0, cD.m)("codeBlockRun", DD)
       }
     }
   },
-  42955: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      C: () => om,
-      G: () => Sm,
-      K: () => fm,
-      d: () => bm,
-      g: () => Ym,
-      i: () => Vm,
-      j: () => rm,
-      l: () => gm,
-      o: () => Km,
-      q: () => Fm,
-      r: () => Dm,
-      s: () => Jm,
-      u: () => dm,
-      w: () => Tm,
-      x: () => em,
-      y: () => hm
+  43307: (DD, ED, aD) => {
+    aD.d(ED, {
+      B: () => KD,
+      C: () => GD,
+      F: () => yD,
+      H: () => qD,
+      L: () => PD,
+      O: () => ND,
+      P: () => rD,
+      e: () => CD,
+      g: () => nD,
+      j: () => FD,
+      k: () => tD,
+      o: () => vD,
+      s: () => ID,
+      t: () => SD,
+      x: () => jD,
+      y: () => WD
     });
-    var am = Qm(5061),
-      Xm = Qm(42948);
-    const Om = "bloxd-world-code-directory-sync",
-      nm = "handles",
-      gm = "[INVALID SCHEMATIC PLACEHOLDER]";
+    var cD = aD(4958),
+      mD = aD(43299);
+    const kD = "bloxd-world-code-directory-sync",
+      TD = "handles",
+      vD = "[INVALID SCHEMATIC PLACEHOLDER]";
 
-    function Ym(mm, xm) {
-      return `${mm}::${xm}`
+    function nD(DD, ED) {
+      return `${DD}::${ED}`
     }
-    const cm = new Set(["node_modules", ".git"]);
+    const sD = new Set(["node_modules", ".git"]);
 
-    function Km() {
+    function ID() {
       return "undefined" !== typeof window && "function" === typeof window.showDirectoryPicker
     }
 
-    function ym() {
-      return new Promise(((mm, xm) => {
-        const Qm = indexedDB.open(Om, 1);
-        Qm.onupgradeneeded = () => {
-          const mm = Qm.result;
-          mm.objectStoreNames.contains(nm) || mm.createObjectStore(nm)
-        }, Qm.onsuccess = () => {
-          mm(Qm.result)
-        }, Qm.onerror = () => {
-          var mm;
-          xm(null !== (mm = Qm.error) && void 0 !== mm ? mm : new Error("Failed to open directory sync IndexedDB"))
+    function uD() {
+      return new Promise(((DD, ED) => {
+        const aD = indexedDB.open(kD, 1);
+        aD.onupgradeneeded = () => {
+          const DD = aD.result;
+          DD.objectStoreNames.contains(TD) || DD.createObjectStore(TD)
+        }, aD.onsuccess = () => {
+          DD(aD.result)
+        }, aD.onerror = () => {
+          var DD;
+          ED(null !== (DD = aD.error) && void 0 !== DD ? DD : new Error("Failed to open directory sync IndexedDB"))
         }
       }))
     }
-    async function em(mm, xm) {
-      const Qm = await ym();
+    async function yD(DD, ED) {
+      const aD = await uD();
       try {
-        await new Promise(((am, Xm) => {
-          const Om = Qm.transaction(nm, "readwrite");
-          Om.objectStore(nm).put(xm, mm), Om.oncomplete = () => {
-            am()
-          }, Om.onerror = () => {
-            var mm;
-            Xm(null !== (mm = Om.error) && void 0 !== mm ? mm : new Error("Failed to store directory handle"))
+        await new Promise(((cD, mD) => {
+          const kD = aD.transaction(TD, "readwrite");
+          kD.objectStore(TD).put(ED, DD), kD.oncomplete = () => {
+            cD()
+          }, kD.onerror = () => {
+            var DD;
+            mD(null !== (DD = kD.error) && void 0 !== DD ? DD : new Error("Failed to store directory handle"))
           }
         }))
       } finally {
-        Qm.close()
+        aD.close()
       }
     }
-    async function Fm(mm) {
-      const xm = await ym();
+    async function SD(DD) {
+      const ED = await uD();
       try {
-        return await new Promise(((Qm, am) => {
-          const Xm = xm.transaction(nm, "readonly").objectStore(nm).get(mm);
-          Xm.onsuccess = () => {
-            var mm;
-            Qm(null !== (mm = Xm.result) && void 0 !== mm ? mm : null)
-          }, Xm.onerror = () => {
-            var mm;
-            am(null !== (mm = Xm.error) && void 0 !== mm ? mm : new Error("Failed to load directory handle"))
+        return await new Promise(((aD, cD) => {
+          const mD = ED.transaction(TD, "readonly").objectStore(TD).get(DD);
+          mD.onsuccess = () => {
+            var DD;
+            aD(null !== (DD = mD.result) && void 0 !== DD ? DD : null)
+          }, mD.onerror = () => {
+            var DD;
+            cD(null !== (DD = mD.error) && void 0 !== DD ? DD : new Error("Failed to load directory handle"))
           }
         }))
       } finally {
-        xm.close()
+        ED.close()
       }
     }
-    async function bm(mm) {
-      const xm = await ym();
+    async function CD(DD) {
+      const ED = await uD();
       try {
-        await new Promise(((Qm, am) => {
-          const Xm = xm.transaction(nm, "readwrite");
-          Xm.objectStore(nm).delete(mm), Xm.oncomplete = () => {
-            Qm()
-          }, Xm.onerror = () => {
-            var mm;
-            am(null !== (mm = Xm.error) && void 0 !== mm ? mm : new Error("Failed to clear directory handle"))
+        await new Promise(((aD, cD) => {
+          const mD = ED.transaction(TD, "readwrite");
+          mD.objectStore(TD).delete(DD), mD.oncomplete = () => {
+            aD()
+          }, mD.onerror = () => {
+            var DD;
+            cD(null !== (DD = mD.error) && void 0 !== DD ? DD : new Error("Failed to clear directory handle"))
           }
         }))
       } finally {
-        xm.close()
+        ED.close()
       }
     }
-    async function Vm(mm) {
-      const xm = {
+    async function FD(DD) {
+      const ED = {
         mode: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "readwrite"
       };
-      return "granted" === await mm.queryPermission(xm) || "granted" === await mm.requestPermission(xm)
+      return "granted" === await DD.queryPermission(ED) || "granted" === await DD.requestPermission(ED)
     }
-    async function Dm(mm) {
-      if (!Km()) return null;
+    async function jD(DD) {
+      if (!ID()) return null;
       try {
-        const xm = await window.showDirectoryPicker({
+        const ED = await window.showDirectoryPicker({
           mode: "readwrite"
         });
-        return await em(mm, xm), xm
-      } catch (xm) {
-        if (function(mm) {
-            return mm instanceof DOMException && "AbortError" === mm.name
-          }(xm)) return null;
-        throw xm
+        return await yD(DD, ED), ED
+      } catch (ED) {
+        if (function(DD) {
+            return DD instanceof DOMException && "AbortError" === DD.name
+          }(ED)) return null;
+        throw ED
       }
     }
 
-    function um(mm) {
-      return mm.startsWith(".") || cm.has(mm)
+    function VD(DD) {
+      return DD.startsWith(".") || sD.has(DD)
     }
 
-    function Pm(mm) {
-      if (!mm) return !0;
-      const xm = mm.split("/");
-      for (const Qm of xm)
-        if ("" === Qm || "." === Qm || ".." === Qm) return !1;
+    function eD(DD) {
+      if (!DD) return !0;
+      const ED = DD.split("/");
+      for (const aD of ED)
+        if ("" === aD || "." === aD || ".." === aD) return !1;
       return !0
     }
-    async function tm(mm, xm, Qm) {
-      for await (const [Om, nm] of mm.entries()) {
-        if ("directory" === nm.kind) {
-          if (um(Om)) continue;
-          const mm = xm ? `${xm}/${Om}` : Om;
-          if (!Pm(mm)) continue;
-          await tm(nm, mm, Qm);
+    async function bD(DD, ED, aD) {
+      for await (const [kD, TD] of DD.entries()) {
+        if ("directory" === TD.kind) {
+          if (VD(kD)) continue;
+          const DD = ED ? `${ED}/${kD}` : kD;
+          if (!eD(DD)) continue;
+          await bD(TD, DD, aD);
           continue
         }
-        const mm = xm ? `${xm}/${Om}` : Om;
-        if (!(0, am.u)(mm) && !(0, Xm.e)(mm)) continue;
-        const gm = await nm.getFile();
-        Qm[mm] = (0, Xm.e)(mm) ? await sm(gm) : await gm.text()
+        const DD = ED ? `${ED}/${kD}` : kD;
+        if (!(0, cD.q)(DD) && !(0, mD.b)(DD)) continue;
+        const vD = await TD.getFile();
+        aD[DD] = (0, mD.b)(DD) ? await HD(vD) : await vD.text()
       }
     }
-    async function Jm(mm) {
-      const xm = {};
-      return await tm(mm, "", xm), xm
+    async function WD(DD) {
+      const ED = {};
+      return await bD(DD, "", ED), ED
     }
 
-    function Am(mm) {
-      return !(!mm || mm !== mm.trim() || mm.startsWith("/") || mm.includes("\\") || mm.includes("\0")) && Pm(mm)
+    function wD(DD) {
+      return !(!DD || DD !== DD.trim() || DD.startsWith("/") || DD.includes("\\") || DD.includes("\0")) && eD(DD)
     }
-    async function Zm(mm, xm, Qm) {
-      const am = xm.split("/"),
-        Xm = am[am.length - 1];
-      let Om = mm;
-      for (let nm = 0; nm < am.length - 1; nm++) Om = await Om.getDirectoryHandle(am[nm], {
-        create: Qm
+    async function MD(DD, ED, aD) {
+      const cD = ED.split("/"),
+        mD = cD[cD.length - 1];
+      let kD = DD;
+      for (let TD = 0; TD < cD.length - 1; TD++) kD = await kD.getDirectoryHandle(cD[TD], {
+        create: aD
       });
       return {
-        dir: Om,
-        fileName: Xm
+        dir: kD,
+        fileName: mD
       }
     }
-    async function km(mm, xm, Qm) {
-      if (!Am(xm)) throw new Error(`Refusing to write unsafe path: ${xm}`);
+    async function AD(DD, ED, aD) {
+      if (!wD(ED)) throw new Error(`Refusing to write unsafe path: ${ED}`);
       const {
-        dir: am,
-        fileName: Xm
-      } = await Zm(mm, xm, !0), Om = await am.getFileHandle(Xm, {
+        dir: cD,
+        fileName: mD
+      } = await MD(DD, ED, !0), kD = await cD.getFileHandle(mD, {
         create: !0
-      }), nm = await Om.createWritable();
-      await nm.write(Qm), await nm.close()
+      }), TD = await kD.createWritable();
+      await TD.write(aD), await TD.close()
     }
-    async function om(mm, xm, Qm) {
-      const am = await async function(mm, xm) {
-        if (!Am(xm)) return null;
+    async function PD(DD, ED, aD) {
+      const cD = await async function(DD, ED) {
+        if (!wD(ED)) return null;
         try {
           const {
-            dir: Qm,
-            fileName: am
-          } = await Zm(mm, xm, !1), Xm = await Qm.getFileHandle(am), Om = await Xm.getFile();
-          return await Om.text()
-        } catch (Qm) {
-          if (Qm instanceof DOMException && ("NotFoundError" === Qm.name || "NotAllowedError" === Qm.name)) return null;
-          throw Qm
+            dir: aD,
+            fileName: cD
+          } = await MD(DD, ED, !1), mD = await aD.getFileHandle(cD), kD = await mD.getFile();
+          return await kD.text()
+        } catch (aD) {
+          if (aD instanceof DOMException && ("NotFoundError" === aD.name || "NotAllowedError" === aD.name)) return null;
+          throw aD
         }
-      }(mm, xm);
-      am !== Qm && await km(mm, xm, Qm)
+      }(DD, ED);
+      cD !== aD && await AD(DD, ED, aD)
     }
-    async function Sm(mm, xm, Qm) {
-      if (!(0, am.u)(xm) && !(0, Xm.e)(xm)) throw new Error(`Refusing to write non-allowlisted path: ${xm}`);
-      if ((0, Xm.e)(xm)) {
-        if (await Gm(mm, xm) === gm) throw new Error(`Move the binary schematic ${xm} outside the linked folder before syncing its placeholder`)
+    async function ND(DD, ED, aD) {
+      if (!(0, cD.q)(ED) && !(0, mD.b)(ED)) throw new Error(`Refusing to write non-allowlisted path: ${ED}`);
+      if ((0, mD.b)(ED)) {
+        if (await QD(DD, ED) === vD) throw new Error(`Move the binary schematic ${ED} outside the linked folder before syncing its placeholder`)
       }
-      await km(mm, xm, Qm)
+      await AD(DD, ED, aD)
     }
-    async function Tm(mm, xm) {
-      if (!Am(xm)) throw new Error(`Refusing to remove unsafe path: ${xm}`);
+    async function GD(DD, ED) {
+      if (!wD(ED)) throw new Error(`Refusing to remove unsafe path: ${ED}`);
       try {
         const {
-          dir: Qm,
-          fileName: am
-        } = await Zm(mm, xm, !1);
-        await Qm.removeEntry(am)
-      } catch (Qm) {
-        if (Qm instanceof DOMException && ("NotFoundError" === Qm.name || "NotAllowedError" === Qm.name)) return;
-        throw Qm
+          dir: aD,
+          fileName: cD
+        } = await MD(DD, ED, !1);
+        await aD.removeEntry(cD)
+      } catch (aD) {
+        if (aD instanceof DOMException && ("NotFoundError" === aD.name || "NotAllowedError" === aD.name)) return;
+        throw aD
       }
     }
-    async function rm(mm, xm) {
-      if (!Am(xm)) return null;
+    async function tD(DD, ED) {
+      if (!wD(ED)) return null;
       try {
-        const Qm = xm.split("/");
-        let am = mm;
-        for (const mm of Qm) am = await am.getDirectoryHandle(mm);
-        return am
-      } catch (Qm) {
-        if (Qm instanceof DOMException && ("NotFoundError" === Qm.name || "NotAllowedError" === Qm.name)) return null;
-        throw Qm
+        const aD = ED.split("/");
+        let cD = DD;
+        for (const DD of aD) cD = await cD.getDirectoryHandle(DD);
+        return cD
+      } catch (aD) {
+        if (aD instanceof DOMException && ("NotFoundError" === aD.name || "NotAllowedError" === aD.name)) return null;
+        throw aD
       }
     }
-    async function dm(mm, xm) {
-      if ((0, am.u)(xm) || (0, Xm.e)(xm)) {
-        if ((0, Xm.e)(xm)) {
-          if (await Gm(mm, xm) === gm) throw new Error(`Refusing to remove a binary schematic: ${xm}`)
+    async function KD(DD, ED) {
+      if ((0, cD.q)(ED) || (0, mD.b)(ED)) {
+        if ((0, mD.b)(ED)) {
+          if (await QD(DD, ED) === vD) throw new Error(`Refusing to remove a binary schematic: ${ED}`)
         }
-        await Tm(mm, xm)
+        await GD(DD, ED)
       }
     }
-    async function sm(mm) {
-      if (mm.size > 64) return gm;
-      const xm = await mm.text();
-      return Array.from(xm).some((mm => {
-        const xm = mm.charCodeAt(0);
-        return xm < 9 || xm > 13 && xm < 32 || 65533 === xm
-      })) ? gm : xm
+    async function HD(DD) {
+      if (DD.size > 64) return vD;
+      const ED = await DD.text();
+      return Array.from(ED).some((DD => {
+        const ED = DD.charCodeAt(0);
+        return ED < 9 || ED > 13 && ED < 32 || 65533 === ED
+      })) ? vD : ED
     }
-    async function Gm(mm, xm) {
+    async function QD(DD, ED) {
       try {
         const {
-          dir: Qm,
-          fileName: am
-        } = await Zm(mm, xm, !1);
-        return await sm(await (await Qm.getFileHandle(am)).getFile())
-      } catch (Qm) {
-        if (Qm instanceof DOMException && "NotFoundError" === Qm.name) return null;
-        throw Qm
+          dir: aD,
+          fileName: cD
+        } = await MD(DD, ED, !1);
+        return await HD(await (await aD.getFileHandle(cD)).getFile())
+      } catch (aD) {
+        if (aD instanceof DOMException && "NotFoundError" === aD.name) return null;
+        throw aD
       }
     }
-    async function fm(mm, xm) {
-      const Qm = await Jm(mm);
-      for (const am of Object.keys(Qm)) am in xm || (0, Xm.e)(am) || await dm(mm, am);
-      for (const [Om, nm] of Object.entries(xm))((0, am.u)(Om) || (0, Xm.e)(Om)) && await Sm(mm, Om, nm)
+    async function rD(DD, ED) {
+      const aD = await WD(DD);
+      for (const cD of Object.keys(aD)) cD in ED || (0, mD.b)(cD) || await KD(DD, cD);
+      for (const [kD, TD] of Object.entries(ED))((0, cD.q)(kD) || (0, mD.b)(kD)) && await ND(DD, kD, TD)
     }
 
-    function hm(mm, xm) {
-      var Qm, am;
-      let Xm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const Om = null !== (Qm = Xm.debounceMs) && void 0 !== Qm ? Qm : 300,
-        nm = null !== (am = Xm.pollMs) && void 0 !== am ? am : 1e3;
-      let gm = !1,
-        Ym = null,
-        cm = null,
-        Km = null;
-      const ym = () => {
-          gm || (Ym && clearTimeout(Ym), Ym = setTimeout((() => {
-            Ym = null, em()
-          }), Om))
+    function qD(DD, ED) {
+      var aD, cD;
+      let mD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const kD = null !== (aD = mD.debounceMs) && void 0 !== aD ? aD : 300,
+        TD = null !== (cD = mD.pollMs) && void 0 !== cD ? cD : 1e3;
+      let vD = !1,
+        nD = null,
+        sD = null,
+        ID = null;
+      const uD = () => {
+          vD || (nD && clearTimeout(nD), nD = setTimeout((() => {
+            nD = null, yD()
+          }), kD))
         },
-        em = async () => {
-          if (!gm) try {
-            if (!await Vm(mm, "readwrite")) return;
-            const Qm = await Jm(mm);
-            gm || xm(Qm)
-          } catch (Qm) {
-            console.error("[WorldCodeDirectorySync] Failed to read watched directory", Qm)
+        yD = async () => {
+          if (!vD) try {
+            if (!await FD(DD, "readwrite")) return;
+            const aD = await WD(DD);
+            vD || ED(aD)
+          } catch (aD) {
+            console.error("[WorldCodeDirectorySync] Failed to read watched directory", aD)
           }
         };
-      em();
-      const Fm = window.FileSystemObserver;
-      if (Fm) try {
-        Km = new Fm((() => {
-          ym()
-        })), Km.observe(mm, {
+      yD();
+      const SD = window.FileSystemObserver;
+      if (SD) try {
+        ID = new SD((() => {
+          uD()
+        })), ID.observe(DD, {
           recursive: !0
         })
-      } catch (bm) {
-        console.warn("[WorldCodeDirectorySync] FileSystemObserver unavailable, falling back to polling", bm), Km = null
+      } catch (CD) {
+        console.warn("[WorldCodeDirectorySync] FileSystemObserver unavailable, falling back to polling", CD), ID = null
       }
-      return Km || (cm = setInterval((() => {
-        ym()
-      }), nm)), () => {
-        gm = !0, Ym && clearTimeout(Ym), cm && clearInterval(cm), Km && Km.disconnect()
+      return ID || (sD = setInterval((() => {
+        uD()
+      }), TD)), () => {
+        vD = !0, nD && clearTimeout(nD), sD && clearInterval(sD), ID && ID.disconnect()
       }
     }
   },
-  42703: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => tm
+  43068: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => bD
     });
-    var am = Qm(1523),
-      Xm = Qm(54),
-      Om = Qm(63),
-      nm = Qm(1469),
-      gm = Qm(1349),
-      Ym = Qm.n(gm),
-      cm = Qm(2403),
-      Km = Qm(1835),
-      ym = Qm(1541),
-      em = Qm(1969),
-      Fm = Qm(2282),
-      bm = Qm(1963),
-      Vm = Qm(2294),
-      Dm = Qm(1929),
-      um = Qm(1375);
-    const Pm = 14;
+    var cD = aD(1583),
+      mD = aD(70),
+      kD = aD(85),
+      TD = aD(1522),
+      vD = aD(1399),
+      nD = aD.n(vD),
+      sD = aD(2478),
+      ID = aD(1911),
+      uD = aD(1606),
+      yD = aD(2040),
+      SD = aD(2345),
+      CD = aD(2036),
+      FD = aD(2355),
+      jD = aD(2007),
+      VD = aD(1435);
+    const eD = 14;
 
-    function tm(mm) {
+    function bD(DD) {
       let {
-        className: xm,
-        triggerElementRef: Qm,
-        options: gm
-      } = mm;
+        className: ED,
+        triggerElementRef: aD,
+        options: vD
+      } = DD;
       const {
-        t: tm
-      } = (0, nm.A)(), [Jm, Am] = (0, Xm.useState)(!1), [Zm, km] = (0, Xm.useState)({
+        t: bD
+      } = (0, TD.H)(), [WD, wD] = (0, mD.useState)(!1), [MD, AD] = (0, mD.useState)({
         x: 0,
         y: 0
-      }), om = (0, Xm.useRef)(null), Sm = gm.filter((mm => !1 !== mm.show)), Tm = (0, Xm.useRef)(!1);
-      return Tm.current = Sm.length > 0, (0, Xm.useEffect)((() => {
-        let mm = null;
-        const xm = xm => {
-            mm = {
-              x: xm.clientX,
-              y: xm.clientY
+      }), PD = (0, mD.useRef)(null), ND = vD.filter((DD => !1 !== DD.show)), GD = (0, mD.useRef)(!1);
+      return GD.current = ND.length > 0, (0, mD.useEffect)((() => {
+        let DD = null;
+        const ED = ED => {
+            DD = {
+              x: ED.clientX,
+              y: ED.clientY
             }
           },
-          am = xm => {
-            if (null === mm || !(0, bm.c)(mm, xm)) return;
-            mm = null, Tm.current && (0, Vm.j)();
-            const Qm = Pm * (0, cm.getRemInPx)();
-            km({
-              x: Math.min(xm.clientX, window.innerWidth - Qm - 5),
-              y: xm.clientY
-            }), Am((mm => !mm))
+          cD = ED => {
+            if (null === DD || !(0, CD.d)(DD, ED)) return;
+            DD = null, GD.current && (0, FD.j)();
+            const aD = eD * (0, sD.getRemInPx)();
+            AD({
+              x: Math.min(ED.clientX, window.innerWidth - aD - 5),
+              y: ED.clientY
+            }), wD((DD => !DD))
           },
-          Xm = mm => {
-            var xm;
-            null !== (xm = om.current) && void 0 !== xm && xm.contains(mm.relatedTarget) || Am(!1)
+          mD = DD => {
+            var ED;
+            null !== (ED = PD.current) && void 0 !== ED && ED.contains(DD.relatedTarget) || wD(!1)
           },
-          Om = Qm.current;
-        return Om.addEventListener("pointerdown", xm), Om.addEventListener("pointerup", am), Om.addEventListener("mouseleave", Xm), () => {
-          Om.removeEventListener("pointerdown", xm), Om.removeEventListener("pointerup", am), Om.removeEventListener("mouseleave", Xm)
+          kD = aD.current;
+        return kD.addEventListener("pointerdown", ED), kD.addEventListener("pointerup", cD), kD.addEventListener("mouseleave", mD), () => {
+          kD.removeEventListener("pointerdown", ED), kD.removeEventListener("pointerup", cD), kD.removeEventListener("mouseleave", mD)
         }
-      }), [Qm]), (0, Xm.useEffect)((() => {
-        if (Jm) return (0, Fm.d)("pointerdown", (mm => {
-          !om.current || om.current.contains(mm.target) || Qm.current.contains(mm.target) || Am(!1)
+      }), [aD]), (0, mD.useEffect)((() => {
+        if (WD) return (0, SD.c)("pointerdown", (DD => {
+          !PD.current || PD.current.contains(DD.target) || aD.current.contains(DD.target) || wD(!1)
         }))
-      }), [Jm, Qm]), (0, Xm.useLayoutEffect)((() => {
-        if (!Jm || !om.current) return;
-        const mm = om.current.getBoundingClientRect().height,
-          xm = Math.max(5, window.innerHeight - mm - 5);
-        Zm.y > xm && km({
-          x: Zm.x,
-          y: xm
+      }), [WD, aD]), (0, mD.useLayoutEffect)((() => {
+        if (!WD || !PD.current) return;
+        const DD = PD.current.getBoundingClientRect().height,
+          ED = Math.max(5, window.innerHeight - DD - 5);
+        MD.y > ED && AD({
+          x: MD.x,
+          y: ED
         })
-      }), [Jm, Zm]), (0, ym.w)("popup", om, (() => {
-        Am(!1)
-      }), Jm), Jm && 0 !== Sm.length ? (0, Om.createPortal)((0, um.jsx)(am.e, {
+      }), [WD, MD]), (0, uD.v)("popup", PD, (() => {
+        wD(!1)
+      }), WD), WD && 0 !== ND.length ? (0, kD.createPortal)((0, VD.jsx)(cD.c, {
         level: 3,
         surface: "raised",
-        ref: om,
-        className: Ym()("FloatingActions", {
-          [xm]: xm
+        ref: PD,
+        className: nD()("FloatingActions", {
+          [ED]: ED
         }),
         style: {
-          width: `${Pm}rem`,
-          top: Zm.y,
-          left: Zm.x
+          width: `${eD}rem`,
+          top: MD.y,
+          left: MD.x
         },
-        children: Sm.map((mm => {
+        children: ND.map((DD => {
           let {
-            icon: xm,
-            text: Qm,
-            onPointerDown: am,
-            analyticsClick: Xm
-          } = mm;
-          return (0, um.jsxs)("div", {
+            icon: ED,
+            text: aD,
+            onPointerDown: cD,
+            analyticsClick: mD
+          } = DD;
+          return (0, VD.jsxs)("div", {
             className: "FloatingAction",
             "data-pad-focusable": !0,
-            onPointerUp: mm => {
-              (0, Vm.q)(), void 0 !== Xm && (0, em.reportAnalyticsClick)(Xm), am(mm), Am(!1), mm.stopPropagation()
+            onPointerUp: DD => {
+              (0, FD.q)(), void 0 !== mD && (0, yD.reportAnalyticsClick)(mD), cD(DD), wD(!1), DD.stopPropagation()
             },
-            children: [(0, um.jsx)(Km.d, {
-              name: xm
-            }), (0, um.jsx)("div", {
-              children: tm(Qm)
+            children: [(0, VD.jsx)(ID.e, {
+              name: ED
+            }), (0, VD.jsx)("div", {
+              children: bD(aD)
             })]
-          }, Qm)
+          }, aD)
         }))
-      }), (0, Dm.d)()) : null
+      }), (0, jD.b)()) : null
     }
   },
-  42708: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => ym
+  43073: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => uD
     });
-    var am = Qm(2724),
-      Xm = Qm(5088),
-      Om = Qm(42713),
-      nm = Qm(42719);
-    const gm = {
+    var cD = aD(2797),
+      mD = aD(4989),
+      kD = aD(43079),
+      TD = aD(43087);
+    const vD = {
       kick: "lobbyManageEntry:kicked",
       ban: "lobbyManageEntry:banned",
       unban: "lobbyManageEntry:unbanned"
     };
 
-    function Ym(mm, xm) {
-      return async () => function(mm, xm, Qm) {
-        return null === xm ? {
+    function nD(DD, ED) {
+      return async () => function(DD, ED, aD) {
+        return null === ED ? {
           message: {
             key: "lobbyManageEntry:noAnswer"
           },
           next: null
-        } : xm.ok ? {
+        } : ED.ok ? {
           message: {
-            key: gm[mm.type]
+            key: vD[DD.type]
           },
-          next: Qm
+          next: aD
         } : {
           message: {
-            fromServer: xm.message
+            fromServer: ED.message
           },
           next: null
         }
-      }(mm, await (0, Om.h)(mm), xm())
+      }(DD, await (0, kD.h)(DD), ED())
     }
 
-    function cm(mm) {
+    function sD(DD) {
       return {
         kind: "act",
         icon: "gavel",
@@ -6471,10 +6471,10 @@ export const modules = {
           id: "lobby_manage.ban",
           value: "profile_card"
         },
-        run: Ym({
+        run: nD({
           type: "ban",
-          name: mm
-        }, (() => function(mm) {
+          name: DD
+        }, (() => function(DD) {
           return {
             kind: "act",
             icon: "user-unlock",
@@ -6485,24 +6485,24 @@ export const modules = {
               id: "lobby_manage.unban",
               value: "profile_card"
             },
-            run: Ym({
+            run: nD({
               type: "unban",
-              name: mm
+              name: DD
             }, (() => null))
           }
-        }(mm)))
+        }(DD)))
       }
     }
 
-    function Km(mm, xm) {
-      if (null === mm) return [];
-      const Qm = [],
-        am = function(mm, xm) {
-          var Qm, am;
-          return null !== (Qm = null !== (am = mm.here.find((mm => mm.name === xm))) && void 0 !== am ? am : mm.away.find((mm => mm.name === xm))) && void 0 !== Qm ? Qm : null
-        }(mm, xm);
-      var Om, gm;
-      null !== am && void 0 !== am && am.can.kick && Qm.push((Om = xm, gm = am.can.ban, {
+    function ID(DD, ED) {
+      if (null === DD) return [];
+      const aD = [],
+        cD = function(DD, ED) {
+          var aD, cD;
+          return null !== (aD = null !== (cD = DD.here.find((DD => DD.name === ED))) && void 0 !== cD ? cD : DD.away.find((DD => DD.name === ED))) && void 0 !== aD ? aD : null
+        }(DD, ED);
+      var kD, vD;
+      null !== cD && void 0 !== cD && cD.can.kick && aD.push((kD = ED, vD = cD.can.ban, {
         kind: "act",
         icon: "person-falling-burst",
         text: "lobbyManageEntry:kick",
@@ -6512,189 +6512,189 @@ export const modules = {
           id: "lobby_manage.kick",
           value: "profile_card"
         },
-        run: Ym({
+        run: nD({
           type: "kick",
-          name: Om
-        }, (() => gm ? cm(Om) : null))
-      })), null !== am && void 0 !== am && am.can.ban && Qm.push(cm(xm));
-      const Km = null !== am && (0, nm.j)(am).length > 0;
-      let ym = "lobbyManageEntry:manageLobby";
-      return Km && (ym = "none" === am.role ? "lobbyManageEntry:giveRole" : "lobbyManageEntry:changeRole"), Qm.push({
+          name: kD
+        }, (() => vD ? sD(kD) : null))
+      })), null !== cD && void 0 !== cD && cD.can.ban && aD.push(sD(ED));
+      const ID = null !== cD && (0, TD.l)(cD).length > 0;
+      let uD = "lobbyManageEntry:manageLobby";
+      return ID && (uD = "none" === cD.role ? "lobbyManageEntry:giveRole" : "lobbyManageEntry:changeRole"), aD.push({
         kind: "leave",
         icon: "users-gear",
-        text: ym,
+        text: uD,
         destructive: !1,
         onClick: () => {
-          (0, Xm.e)({
+          (0, mD.g)({
             page: "players",
-            focusName: xm,
-            source: Km ? "profile_card_role" : "profile_card"
+            focusName: ED,
+            source: ID ? "profile_card_role" : "profile_card"
           })
         }
-      }), Qm
+      }), aD
     }
 
-    function ym(mm) {
-      var xm;
-      return Km(null !== (xm = am.d.get("lobbyManage")) && void 0 !== xm ? xm : null, mm)
+    function uD(DD) {
+      var ED;
+      return ID(null !== (ED = cD.e.get("lobbyManage")) && void 0 !== ED ? ED : null, DD)
     }
   },
-  42713: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => Km,
-      h: () => Ym
+  43079: (DD, ED, aD) => {
+    aD.d(ED, {
+      d: () => ID,
+      h: () => nD
     });
-    var am = Qm(1969),
-      Xm = Qm(2724),
-      Om = Qm(2695);
-    const nm = 1e4;
-    let gm = 0;
+    var cD = aD(2040),
+      mD = aD(2797),
+      kD = aD(2772);
+    const TD = 1e4;
+    let vD = 0;
 
-    function Ym(mm) {
-      const xm = ++gm;
-      return new Promise((Qm => {
-        const gm = xm => {
-            Ym(), clearTimeout(cm), !1 === (null === xm || void 0 === xm ? void 0 : xm.ok) && (0, am.reportAnalyticsClick)({
+    function nD(DD) {
+      const ED = ++vD;
+      return new Promise((aD => {
+        const vD = ED => {
+            nD(), clearTimeout(sD), !1 === (null === ED || void 0 === ED ? void 0 : ED.ok) && (0, cD.reportAnalyticsClick)({
               id: "lobby_manage.refused",
-              value: mm.type
-            }), Qm(xm)
+              value: DD.type
+            }), aD(ED)
           },
-          Ym = Xm.d.subscribe("lobbyManage", (mm => {
-            const Qm = function(mm, xm) {
-              var Qm;
-              return null !== (Qm = null === mm || void 0 === mm ? void 0 : mm.results.find((mm => mm.requestId === xm))) && void 0 !== Qm ? Qm : null
-            }(mm, xm);
-            null !== Qm && gm(Qm)
+          nD = mD.e.subscribe("lobbyManage", (DD => {
+            const aD = function(DD, ED) {
+              var aD;
+              return null !== (aD = null === DD || void 0 === DD ? void 0 : DD.results.find((DD => DD.requestId === ED))) && void 0 !== aD ? aD : null
+            }(DD, ED);
+            null !== aD && vD(aD)
           })),
-          cm = setTimeout((() => {
-            gm(null)
-          }), nm);
-        Om.gameBridge.send("lobbyManage", {
-          ...mm,
-          requestId: xm
+          sD = setTimeout((() => {
+            vD(null)
+          }), TD);
+        kD.gameBridge.send("lobbyManage", {
+          ...DD,
+          requestId: ED
         })
       }))
     }
-    const cm = [{
+    const sD = [{
       translationKey: "lobbyManageEntry:noAnswer"
     }];
-    class Km {
-      constructor(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ym;
-        this.onChange = mm, this.sendAction = xm, this.pending = new Map, this.statuses = new Map
+    class ID {
+      constructor(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : nD;
+        this.onChange = DD, this.sendAction = ED, this.pending = new Map, this.statuses = new Map
       }
-      send(mm, xm, Qm) {
-        var am;
-        return this.statuses.delete(xm), this.pending.set(xm, (null !== (am = this.pending.get(xm)) && void 0 !== am ? am : 0) + 1), this.sendAction(mm).then((mm => {
-          var am;
-          const Xm = null !== mm && void 0 !== mm ? mm : {
+      send(DD, ED, aD) {
+        var cD;
+        return this.statuses.delete(ED), this.pending.set(ED, (null !== (cD = this.pending.get(ED)) && void 0 !== cD ? cD : 0) + 1), this.sendAction(DD).then((DD => {
+          var cD;
+          const mD = null !== DD && void 0 !== DD ? DD : {
               requestId: -1,
               ok: !1,
-              message: cm
+              message: sD
             },
-            Om = (null !== (am = this.pending.get(xm)) && void 0 !== am ? am : 1) - 1;
-          Om > 0 ? this.pending.set(xm, Om) : this.pending.delete(xm);
-          const nm = !Xm.ok || Xm.message.length > 0 ? Xm.message : null === Qm ? null : [Qm];
-          return null !== nm && this.statuses.set(xm, {
-            ok: Xm.ok,
-            text: nm,
+            kD = (null !== (cD = this.pending.get(ED)) && void 0 !== cD ? cD : 1) - 1;
+          kD > 0 ? this.pending.set(ED, kD) : this.pending.delete(ED);
+          const TD = !mD.ok || mD.message.length > 0 ? mD.message : null === aD ? null : [aD];
+          return null !== TD && this.statuses.set(ED, {
+            ok: mD.ok,
+            text: TD,
             until: Date.now() + 4e3
-          }), this.onChange(), Xm
+          }), this.onChange(), mD
         }))
       }
-      show(mm, xm) {
-        this.statuses.set(mm, {
-          ...xm,
+      show(DD, ED) {
+        this.statuses.set(DD, {
+          ...ED,
           until: Date.now() + 4e3
         }), this.onChange()
       }
-      expire(mm) {
-        for (const [xm, Qm] of this.statuses) Qm.until <= mm && this.statuses.delete(xm)
+      expire(DD) {
+        for (const [ED, aD] of this.statuses) aD.until <= DD && this.statuses.delete(ED)
       }
       nextDeadline() {
-        let mm = null;
-        for (const Qm of this.statuses.values()) {
-          var xm;
-          mm = Math.min(null !== (xm = mm) && void 0 !== xm ? xm : 1 / 0, Qm.until)
+        let DD = null;
+        for (const aD of this.statuses.values()) {
+          var ED;
+          DD = Math.min(null !== (ED = DD) && void 0 !== ED ? ED : 1 / 0, aD.until)
         }
-        return mm
+        return DD
       }
-      statusOf(mm, xm) {
-        const Qm = this.statuses.get(mm);
-        return !Qm || Qm.until <= xm ? null : {
-          ok: Qm.ok,
-          text: Qm.text
+      statusOf(DD, ED) {
+        const aD = this.statuses.get(DD);
+        return !aD || aD.until <= ED ? null : {
+          ok: aD.ok,
+          text: aD.text
         }
       }
-      isPending(mm) {
-        return this.pending.has(mm)
+      isPending(DD) {
+        return this.pending.has(DD)
       }
     }
   },
-  42719: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => gm,
-      f: () => ym,
-      i: () => Km,
-      j: () => cm,
-      l: () => nm,
-      o: () => am,
-      s: () => Om
+  43087: (DD, ED, aD) => {
+    aD.d(ED, {
+      c: () => vD,
+      g: () => uD,
+      j: () => ID,
+      l: () => sD,
+      m: () => TD,
+      p: () => cD,
+      r: () => kD
     });
-    const am = 2;
+    const cD = 2;
 
-    function Xm(mm, xm, Qm) {
-      const am = mm.filter((mm => mm.name !== xm)),
-        Xm = am.filter((mm => "none" === mm.role)).sort(((mm, xm) => xm.at - mm.at)),
-        Om = am.filter((mm => "none" !== mm.role)).sort(((mm, xm) => Qm.indexOf(mm.role) - Qm.indexOf(xm.role) || xm.at - mm.at));
-      return [...mm.some((mm => mm.name === xm)) && null !== xm ? [xm] : [], ...[...Xm, ...Om].map((mm => mm.name))]
+    function mD(DD, ED, aD) {
+      const cD = DD.filter((DD => DD.name !== ED)),
+        mD = cD.filter((DD => "none" === DD.role)).sort(((DD, ED) => ED.at - DD.at)),
+        kD = cD.filter((DD => "none" !== DD.role)).sort(((DD, ED) => aD.indexOf(DD.role) - aD.indexOf(ED.role) || ED.at - DD.at));
+      return [...DD.some((DD => DD.name === ED)) && null !== ED ? [ED] : [], ...[...mD, ...kD].map((DD => DD.name))]
     }
 
-    function Om(mm, xm) {
-      const Qm = mm.banned.map((mm => mm.name)),
-        am = new Set(Qm);
+    function kD(DD, ED) {
+      const aD = DD.banned.map((DD => DD.name)),
+        cD = new Set(aD);
       return {
-        here: Xm(mm.here, xm, mm.roles.map((mm => mm.role))),
-        away: mm.away.filter((mm => !am.has(mm.name))).map((mm => mm.name)),
-        banned: Qm
+        here: mD(DD.here, ED, DD.roles.map((DD => DD.role))),
+        away: DD.away.filter((DD => !cD.has(DD.name))).map((DD => DD.name)),
+        banned: aD
       }
     }
 
-    function nm(mm, xm, Qm) {
-      const am = new Set([...mm.here, ...mm.away, ...mm.banned]),
-        Xm = Om(xm, Qm),
-        nm = xm => {
-          const Qm = Xm[xm].filter((mm => !am.has(mm)));
-          for (const mm of Qm) am.add(mm);
-          return [...mm[xm], ...Qm]
+    function TD(DD, ED, aD) {
+      const cD = new Set([...DD.here, ...DD.away, ...DD.banned]),
+        mD = kD(ED, aD),
+        TD = ED => {
+          const aD = mD[ED].filter((DD => !cD.has(DD)));
+          for (const DD of aD) cD.add(DD);
+          return [...DD[ED], ...aD]
         };
       return {
-        here: nm("here"),
-        away: nm("away"),
-        banned: nm("banned")
+        here: TD("here"),
+        away: TD("away"),
+        banned: TD("banned")
       }
     }
 
-    function gm(mm, xm) {
-      const Qm = mm.here.find((mm => mm.name === xm));
-      if (Qm) return {
+    function vD(DD, ED) {
+      const aD = DD.here.find((DD => DD.name === ED));
+      if (aD) return {
         section: "here",
-        player: Qm
+        player: aD
       };
-      const am = mm.banned.find((mm => mm.name === xm));
-      if (am) return {
+      const cD = DD.banned.find((DD => DD.name === ED));
+      if (cD) return {
         section: "banned",
-        bannedAt: am.at
+        bannedAt: cD.at
       };
-      const Xm = mm.away.find((mm => mm.name === xm));
-      return Xm ? {
+      const mD = DD.away.find((DD => DD.name === ED));
+      return mD ? {
         section: "away",
-        player: Xm
+        player: mD
       } : {
         section: "gone"
       }
     }
-    const Ym = {
+    const nD = {
       gamemode: !1,
       roles: [],
       fixedRole: null,
@@ -6703,677 +6703,677 @@ export const modules = {
       unban: !1
     };
 
-    function cm(mm) {
-      const xm = mm.can.roles.filter((xm => "none" !== xm || "none" !== mm.role));
-      return xm.some((xm => xm !== mm.role)) ? xm : []
+    function sD(DD) {
+      const ED = DD.can.roles.filter((ED => "none" !== ED || "none" !== DD.role));
+      return ED.some((ED => ED !== DD.role)) ? ED : []
     }
 
-    function Km(mm, xm) {
-      if ("banned" === mm.section) return {
-        ...Ym,
+    function ID(DD, ED) {
+      if ("banned" === DD.section) return {
+        ...nD,
         unban: !0
       };
-      if ("gone" === mm.section) return Ym;
+      if ("gone" === DD.section) return nD;
       const {
-        player: Qm
-      } = mm, am = "here" === mm.section, Xm = cm(Qm), Om = am && xm && null !== Qm.gamemode && Qm.can.gamemode;
+        player: aD
+      } = DD, cD = "here" === DD.section, mD = sD(aD), kD = cD && ED && null !== aD.gamemode && aD.can.gamemode;
       return {
-        gamemode: Om,
-        roles: Xm,
-        fixedRole: 0 !== Xm.length || "none" === Qm.role && !Om ? null : Qm.role,
-        kick: am && Qm.can.kick,
-        ban: Qm.can.ban,
+        gamemode: kD,
+        roles: mD,
+        fixedRole: 0 !== mD.length || "none" === aD.role && !kD ? null : aD.role,
+        kick: cD && aD.can.kick,
+        ban: aD.can.ban,
         unban: !1
       }
     }
 
-    function ym(mm, xm) {
-      return mm.here.filter((mm => mm.name !== xm && "none" === mm.role && mm.can.kick)).length
+    function uD(DD, ED) {
+      return DD.here.filter((DD => DD.name !== ED && "none" === DD.role && DD.can.kick)).length
     }
   },
-  42958: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => nm,
-      c: () => gm
+  43316: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => TD,
+      c: () => vD
     });
-    var am = Qm(54),
-      Xm = Qm(5067),
-      Om = Qm(42713);
+    var cD = aD(70),
+      mD = aD(4967),
+      kD = aD(43079);
 
-    function nm() {
-      const mm = (0, Xm.j)("lobbyManage"),
-        [xm, Qm] = (0, am.useReducer)((mm => mm + 1), 0),
-        [nm] = (0, am.useState)((() => new Om.e(Qm)));
-      return (0, am.useEffect)((() => {
-        const mm = nm.nextDeadline();
-        if (null === mm) return;
-        const xm = setTimeout((() => {
-          nm.expire(Date.now()), Qm()
-        }), Math.max(0, mm - Date.now()));
+    function TD() {
+      const DD = (0, mD.l)("lobbyManage"),
+        [ED, aD] = (0, cD.useReducer)((DD => DD + 1), 0),
+        [TD] = (0, cD.useState)((() => new kD.d(aD)));
+      return (0, cD.useEffect)((() => {
+        const DD = TD.nextDeadline();
+        if (null === DD) return;
+        const ED = setTimeout((() => {
+          TD.expire(Date.now()), aD()
+        }), Math.max(0, DD - Date.now()));
         return () => {
-          clearTimeout(xm)
+          clearTimeout(ED)
         }
-      })), (0, am.useMemo)((() => null === mm ? null : {
-        state: mm,
-        send: (mm, xm, am) => {
-          const Xm = nm.send(mm, xm, null !== am && void 0 !== am ? am : null);
-          return Qm(), Xm
+      })), (0, cD.useMemo)((() => null === DD ? null : {
+        state: DD,
+        send: (DD, ED, cD) => {
+          const mD = TD.send(DD, ED, null !== cD && void 0 !== cD ? cD : null);
+          return aD(), mD
         },
-        statusOf: mm => nm.statusOf(mm, Date.now()),
-        showStatus: (mm, xm) => {
-          nm.show(mm, xm)
+        statusOf: DD => TD.statusOf(DD, Date.now()),
+        showStatus: (DD, ED) => {
+          TD.show(DD, ED)
         },
-        isPending: mm => nm.isPending(mm)
-      }), [mm, xm, nm])
+        isPending: DD => TD.isPending(DD)
+      }), [DD, ED, TD])
     }
 
-    function gm() {
-      const [mm, xm] = (0, am.useState)(new Map);
+    function vD() {
+      const [DD, ED] = (0, cD.useState)(new Map);
       return {
-        get: xm => mm.get(xm),
-        hold: (0, am.useCallback)(((mm, Qm, am) => {
-          xm((xm => new Map(xm).set(mm, Qm))), am.then((() => {
-            xm((xm => {
-              const Qm = new Map(xm);
-              return Qm.delete(mm), Qm
+        get: ED => DD.get(ED),
+        hold: (0, cD.useCallback)(((DD, aD, cD) => {
+          ED((ED => new Map(ED).set(DD, aD))), cD.then((() => {
+            ED((ED => {
+              const aD = new Map(ED);
+              return aD.delete(DD), aD
             }))
           }))
         }), [])
       }
     }
   },
-  39372: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => em,
-      i: () => bm
+  39696: (DD, ED, aD) => {
+    aD.d(ED, {
+      c: () => yD,
+      g: () => CD
     });
-    var am = Qm(54),
-      Xm = Qm(1805),
-      Om = Qm(1469),
-      nm = Qm(1949),
-      gm = Qm(7145),
-      Ym = Qm(8655),
-      cm = Qm(1523),
-      Km = Qm(1577),
-      ym = Qm(1375);
+    var cD = aD(70),
+      mD = aD(1870),
+      kD = aD(1522),
+      TD = aD(2025),
+      vD = aD(7207),
+      nD = aD(8705),
+      sD = aD(1583),
+      ID = aD(1642),
+      uD = aD(1435);
 
-    function em(mm) {
+    function yD(DD) {
       let {
-        loading: xm,
-        schematics: Qm,
-        onSchematicPicked: am,
-        selectedSchematicIdList: Xm = [],
-        disableAutoExport: Ym
-      } = mm;
+        loading: ED,
+        schematics: aD,
+        onSchematicPicked: cD,
+        selectedSchematicIdList: mD = [],
+        disableAutoExport: nD
+      } = DD;
       const {
-        t: cm
-      } = (0, Om.A)();
-      return (0, ym.jsxs)("div", {
+        t: sD
+      } = (0, kD.H)();
+      return (0, uD.jsxs)("div", {
         className: "SchematicList",
-        children: [xm && (0, ym.jsx)(nm.c, {}), !xm && 0 === Qm.length && (0, ym.jsx)("div", {
+        children: [ED && (0, uD.jsx)(TD.c, {}), !ED && 0 === aD.length && (0, uD.jsx)("div", {
           className: "NoSchematicsText",
-          children: cm("worldBuilder:noSavedSchematic")
-        }), !xm && Qm.map((mm => (0, ym.jsx)(gm.f, {
+          children: sD("worldBuilder:noSavedSchematic")
+        }), !ED && aD.map((DD => (0, uD.jsx)(vD.e, {
           source: {
             type: "schematic",
-            schematic: mm
+            schematic: DD
           },
           gameWidth: "25%",
           useLongRatio: !0,
           onClick: () => {
-            am(mm)
+            cD(DD)
           },
-          isSelected: Xm.includes(mm.schematicId),
+          isSelected: mD.includes(DD.schematicId),
           hideCcu: !0,
           hideFavourites: !0,
           showPublishedChip: !0,
           hideUnpublishedChip: !0,
-          disabled: mm.isAutoExported && Ym,
+          disabled: DD.isAutoExported && nD,
           disabledReason: "worldBuilder:autoExportDisabled"
-        }, mm.schematicId)))]
+        }, DD.schematicId)))]
       })
     }
 
-    function Fm(mm) {
+    function SD(DD) {
       let {
-        ownedSchematics: xm,
-        currentWorldSchematicId: Qm,
-        onClose: Xm
-      } = mm;
+        ownedSchematics: ED,
+        currentWorldSchematicId: aD,
+        onClose: mD
+      } = DD;
       const {
-        t: nm
-      } = (0, Om.A)(), [gm, Fm] = (0, am.useState)(null);
-      return (0, ym.jsxs)("div", {
+        t: TD
+      } = (0, kD.H)(), [vD, SD] = (0, cD.useState)(null);
+      return (0, uD.jsxs)("div", {
         className: "SchematicListWindow",
-        children: [null === gm && (0, ym.jsxs)(ym.Fragment, {
-          children: [(0, ym.jsx)(Km.c, {
+        children: [null === vD && (0, uD.jsxs)(uD.Fragment, {
+          children: [(0, uD.jsx)(ID.e, {
             role: "heading",
             "aria-level": 1,
-            children: nm("worldBuilder:schematicList")
-          }), (0, ym.jsxs)("div", {
+            children: TD("worldBuilder:schematicList")
+          }), (0, uD.jsxs)("div", {
             className: "SchematicPopupBody",
-            children: [(0, ym.jsx)("h2", {
+            children: [(0, uD.jsx)("h2", {
               className: "SchematicPopupSubtitle",
-              children: nm("worldBuilder:clickSchematicForOptions")
-            }), (0, ym.jsx)(cm.e, {
+              children: TD("worldBuilder:clickSchematicForOptions")
+            }), (0, uD.jsx)(sD.c, {
               level: 2,
               className: "SchematicPopupSchematicListContainer",
-              children: (0, ym.jsx)(em, {
+              children: (0, uD.jsx)(yD, {
                 loading: !1,
-                schematics: xm,
-                onSchematicPicked: mm => {
-                  Fm(mm)
+                schematics: ED,
+                onSchematicPicked: DD => {
+                  SD(DD)
                 },
                 disableAutoExport: !1
               })
             })]
           })]
-        }), null !== gm && (0, ym.jsx)(Ym.g, {
-          schematic: gm,
-          inSourceWorld: gm.schematicId === Qm,
-          onSchematicUpdate: mm => {
-            Fm(mm)
+        }), null !== vD && (0, uD.jsx)(nD.g, {
+          schematic: vD,
+          inSourceWorld: vD.schematicId === aD,
+          onSchematicUpdate: DD => {
+            SD(DD)
           },
           onClose: () => {
-            Fm(null), Xm()
+            SD(null), mD()
           }
         })]
       })
     }
 
-    function bm(mm) {
+    function CD(DD) {
       let {
-        ownedSchematics: xm,
-        currentWorldSchematicId: Qm,
-        onClose: am
-      } = mm;
-      Xm.NotificationProvider.showCustomPopup({
-        body: mm => (0, ym.jsx)(Fm, {
-          ownedSchematics: xm,
-          currentWorldSchematicId: Qm,
-          onClose: mm
+        ownedSchematics: ED,
+        currentWorldSchematicId: aD,
+        onClose: cD
+      } = DD;
+      mD.NotificationProvider.showCustomPopup({
+        body: DD => (0, uD.jsx)(SD, {
+          ownedSchematics: ED,
+          currentWorldSchematicId: aD,
+          onClose: DD
         }),
         middleScreenPopupClassName: "SchematicPopup",
-        onClose: am,
+        onClose: cD,
         unlockPointerKey: "schematicListPopup"
       })
     }
   },
-  39508: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => om,
-      f: () => Zm,
-      i: () => km,
-      m: () => bm
+  39822: (DD, ED, aD) => {
+    aD.d(ED, {
+      d: () => PD,
+      h: () => MD,
+      k: () => AD,
+      m: () => CD
     });
-    var am = Qm(1349),
-      Xm = Qm.n(am),
-      Om = Qm(54),
-      nm = Qm(63),
-      gm = Qm(1811),
-      Ym = Qm(1934),
-      cm = Qm(1809),
-      Km = Qm(1541),
-      ym = Qm(1469),
-      em = Qm(39515),
-      Fm = Qm(1375);
+    var cD = aD(1399),
+      mD = aD.n(cD),
+      kD = aD(70),
+      TD = aD(85),
+      vD = aD(1885),
+      nD = aD(2012),
+      sD = aD(1883),
+      ID = aD(1606),
+      uD = aD(1522),
+      yD = aD(39829),
+      SD = aD(1435);
 
-    function bm(mm) {
-      const [xm, Qm] = (0, Om.useState)((() => (0, em.q)(mm)));
-      return (0, Om.useEffect)((() => (Qm((0, em.q)(mm)), (0, em.H)((() => {
-        Qm((0, em.q)(mm))
-      })))), [mm]), xm
+    function CD(DD) {
+      const [ED, aD] = (0, kD.useState)((() => (0, yD.o)(DD)));
+      return (0, kD.useEffect)((() => (aD((0, yD.o)(DD)), (0, yD.N)((() => {
+        aD((0, yD.o)(DD))
+      })))), [DD]), ED
     }
 
-    function Vm(mm, xm) {
-      "function" === typeof mm ? mm(xm) : mm && (mm.current = xm)
+    function FD(DD, ED) {
+      "function" === typeof DD ? DD(ED) : DD && (DD.current = ED)
     }
 
-    function Dm(mm) {
+    function jD(DD) {
       let {
-        tutorial: xm,
-        step: Qm,
-        enabled: am = !0
-      } = mm;
-      const Xm = bm(xm);
-      return am && Xm === Qm
+        tutorial: ED,
+        step: aD,
+        enabled: cD = !0
+      } = DD;
+      const mD = CD(ED);
+      return cD && mD === aD
     }
 
-    function um(mm, xm) {
-      const Qm = (0, em.s)(mm),
-        am = Qm.indexOf(xm);
-      return !Qm.slice(am + 1).some((xm => (0, em.z)(mm, xm)))
+    function VD(DD, ED) {
+      const aD = (0, yD.r)(DD),
+        cD = aD.indexOf(ED);
+      return !aD.slice(cD + 1).some((ED => (0, yD.x)(DD, ED)))
     }
 
-    function Pm(mm, xm, Qm, am) {
+    function eD(DD, ED, aD, cD) {
       let {
-        tutorial: Xm,
-        step: Om,
-        waitForClick: nm = !1,
-        onPrevious: gm
-      } = mm;
-      const Ym = xm && (0, em.y)(Xm, Om),
-        cm = xm && !um(Xm, Om),
-        ym = nm ? am : Qm;
-      let Fm = null;
-      Ym ? Fm = () => {
-        null === gm || void 0 === gm || gm(), (0, em.w)(Xm, Om)
-      } : cm && (Fm = () => {
-        (0, em.m)(Xm)
-      }), (0, Km.w)("popup", null !== ym && void 0 !== ym ? ym : Qm, Fm, xm && null !== ym, null, Ym ? void 0 : "controller:menusSkipTutorial")
+        tutorial: mD,
+        step: kD,
+        waitForClick: TD = !1,
+        onPrevious: vD
+      } = DD;
+      const nD = ED && (0, yD.t)(mD, kD),
+        sD = ED && !VD(mD, kD),
+        uD = TD ? cD : aD;
+      let SD = null;
+      nD ? SD = () => {
+        null === vD || void 0 === vD || vD(), (0, yD.s)(mD, kD)
+      } : sD && (SD = () => {
+        (0, yD.k)(mD)
+      }), (0, ID.v)("popup", null !== uD && void 0 !== uD ? uD : aD, SD, ED && null !== uD, null, nD ? void 0 : "controller:menusSkipTutorial")
     }
 
-    function tm(mm) {
+    function bD(DD) {
       let {
-        tutorial: xm,
-        step: Qm,
-        text: am,
-        waitForClick: Xm = !1,
-        onPrevious: Om
-      } = mm;
+        tutorial: ED,
+        step: aD,
+        text: cD,
+        waitForClick: mD = !1,
+        onPrevious: kD
+      } = DD;
       const {
-        t: nm
-      } = (0, ym.A)(), gm = um(xm, Qm);
-      return (0, Fm.jsxs)(Fm.Fragment, {
-        children: [(0, Fm.jsx)("div", {
+        t: TD
+      } = (0, uD.H)(), vD = VD(ED, aD);
+      return (0, SD.jsxs)(SD.Fragment, {
+        children: [(0, SD.jsx)("div", {
           className: "TutorialStepText",
-          children: am
-        }), (0, Fm.jsxs)("div", {
+          children: cD
+        }), (0, SD.jsxs)("div", {
           className: "TutorialStepButtons",
-          children: [(0, em.y)(xm, Qm) && (0, Fm.jsx)(Ym.g, {
+          children: [(0, yD.t)(ED, aD) && (0, SD.jsx)(nD.i, {
             className: "TutorialStepButton",
             onClick: () => {
-              null === Om || void 0 === Om || Om(), (0, em.w)(xm, Qm)
+              null === kD || void 0 === kD || kD(), (0, yD.s)(ED, aD)
             },
-            children: nm("tutorial:back")
-          }), !Xm && (0, Fm.jsx)(Ym.f, {
+            children: TD("tutorial:back")
+          }), !mD && (0, SD.jsx)(nD.h, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, em.f)(Qm)
+              (0, yD.f)(aD)
             },
             padDefaultFocus: !0,
-            children: nm(gm ? "tutorial:done" : "tutorial:next")
-          }), !gm && (0, Fm.jsx)(Ym.g, {
+            children: TD(vD ? "tutorial:done" : "tutorial:next")
+          }), !vD && (0, SD.jsx)(nD.i, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, em.m)(xm)
+              (0, yD.k)(ED)
             },
-            children: nm("tutorial:skip")
+            children: TD("tutorial:skip")
           })]
         })]
       })
     }
-    const Jm = 6;
+    const WD = 6;
 
-    function Am(mm) {
+    function wD(DD) {
       let {
-        rect: xm,
-        margin: Qm
-      } = mm;
-      const am = Math.max(0, xm.top - Qm),
-        Xm = xm.bottom + Qm,
-        Om = Math.max(0, xm.left - Qm),
-        nm = xm.right + Qm;
-      return (0, Fm.jsxs)(Fm.Fragment, {
-        children: [(0, Fm.jsx)("div", {
+        rect: ED,
+        margin: aD
+      } = DD;
+      const cD = Math.max(0, ED.top - aD),
+        mD = ED.bottom + aD,
+        kD = Math.max(0, ED.left - aD),
+        TD = ED.right + aD;
+      return (0, SD.jsxs)(SD.Fragment, {
+        children: [(0, SD.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
             top: 0,
             left: 0,
             right: 0,
-            height: am
+            height: cD
           }
-        }), (0, Fm.jsx)("div", {
+        }), (0, SD.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: Xm,
+            top: mD,
             left: 0,
             right: 0,
             bottom: 0
           }
-        }), (0, Fm.jsx)("div", {
+        }), (0, SD.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: am,
+            top: cD,
             left: 0,
-            width: Om,
-            height: Xm - am
+            width: kD,
+            height: mD - cD
           }
-        }), (0, Fm.jsx)("div", {
+        }), (0, SD.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: am,
-            left: nm,
+            top: cD,
+            left: TD,
             right: 0,
-            height: Xm - am
+            height: mD - cD
           }
         })]
       })
     }
 
-    function Zm(mm) {
+    function MD(DD) {
       let {
-        target: xm,
-        placement: Qm,
-        boxRef: am,
-        className: Ym,
-        spotlight: Km = !0,
-        spotlightMargin: ym = Jm,
-        children: em
-      } = mm;
+        target: ED,
+        placement: aD,
+        boxRef: cD,
+        className: nD,
+        spotlight: ID = !0,
+        spotlightMargin: uD = WD,
+        children: yD
+      } = DD;
       const {
-        getArrowProps: bm,
-        getTooltipProps: Vm,
-        setTooltipRef: Dm,
-        setTriggerRef: um,
-        update: Pm
-      } = (0, gm.d)({
-        placement: Qm,
+        getArrowProps: CD,
+        getTooltipProps: FD,
+        setTooltipRef: jD,
+        setTriggerRef: VD,
+        update: eD
+      } = (0, vD.c)({
+        placement: aD,
         trigger: null,
         visible: !0,
         interactive: !0,
         closeOnOutsideClick: !1,
-        offset: [0, ym]
+        offset: [0, uD]
       });
-      (0, Om.useLayoutEffect)((() => {
-        um(xm)
-      }), [xm, um]);
-      const tm = function(mm, xm) {
-        const [Qm, am] = (0, Om.useState)(null);
-        return (0, Om.useEffect)((() => {
-          if (!xm || !mm) return void am(null);
-          let Qm = 0,
-            Xm = null;
-          const Om = () => {
-            const xm = mm.getBoundingClientRect();
-            Xm && xm.left === Xm.left && xm.top === Xm.top && xm.width === Xm.width && xm.height === Xm.height || (Xm = xm, am(xm)), Qm = requestAnimationFrame(Om)
+      (0, kD.useLayoutEffect)((() => {
+        VD(ED)
+      }), [ED, VD]);
+      const bD = function(DD, ED) {
+        const [aD, cD] = (0, kD.useState)(null);
+        return (0, kD.useEffect)((() => {
+          if (!ED || !DD) return void cD(null);
+          let aD = 0,
+            mD = null;
+          const kD = () => {
+            const ED = DD.getBoundingClientRect();
+            mD && ED.left === mD.left && ED.top === mD.top && ED.width === mD.width && ED.height === mD.height || (mD = ED, cD(ED)), aD = requestAnimationFrame(kD)
           };
-          return Om(), () => {
-            cancelAnimationFrame(Qm)
+          return kD(), () => {
+            cancelAnimationFrame(aD)
           }
-        }), [mm, xm]), Qm
-      }(xm, Km);
-      (0, Om.useEffect)((() => {
-        null === Pm || void 0 === Pm || Pm()
-      }), [tm, Pm]), (0, Om.useEffect)((() => {
-        if (Km || !xm || !Pm) return;
-        const mm = new ResizeObserver((() => {
-          Pm()
+        }), [DD, ED]), aD
+      }(ED, ID);
+      (0, kD.useEffect)((() => {
+        null === eD || void 0 === eD || eD()
+      }), [bD, eD]), (0, kD.useEffect)((() => {
+        if (ID || !ED || !eD) return;
+        const DD = new ResizeObserver((() => {
+          eD()
         }));
-        return mm.observe(xm), xm.parentElement && mm.observe(xm.parentElement), () => {
-          mm.disconnect()
+        return DD.observe(ED), ED.parentElement && DD.observe(ED.parentElement), () => {
+          DD.disconnect()
         }
-      }), [xm, Km, Pm]), (0, Om.useEffect)((() => {
-        Km && (null === xm || void 0 === xm || xm.scrollIntoView({
+      }), [ED, ID, eD]), (0, kD.useEffect)((() => {
+        ID && (null === ED || void 0 === ED || ED.scrollIntoView({
           block: "nearest",
           inline: "nearest"
         }))
-      }), [xm, Km]);
-      const Zm = (0, Om.useCallback)((mm => {
-        Dm(mm), am && (am.current = mm)
-      }), [Dm, am]);
-      return (0, nm.createPortal)((0, Fm.jsxs)(Fm.Fragment, {
-        children: [tm && (0, Fm.jsx)(Am, {
-          rect: tm,
-          margin: ym
-        }), (0, Fm.jsxs)("div", {
-          ref: Zm,
-          ...Vm({
-            className: Xm()("tooltip-container SmallTextLight TutorialStep", Ym)
+      }), [ED, ID]);
+      const MD = (0, kD.useCallback)((DD => {
+        jD(DD), cD && (cD.current = DD)
+      }), [jD, cD]);
+      return (0, TD.createPortal)((0, SD.jsxs)(SD.Fragment, {
+        children: [bD && (0, SD.jsx)(wD, {
+          rect: bD,
+          margin: uD
+        }), (0, SD.jsxs)("div", {
+          ref: MD,
+          ...FD({
+            className: mD()("tooltip-container SmallTextLight TutorialStep", nD)
           }),
-          children: [em, (0, Fm.jsx)("div", {
-            ...bm({
+          children: [yD, (0, SD.jsx)("div", {
+            ...CD({
               className: "tooltip-arrow"
             })
           })]
         })]
-      }), (0, cm.o)())
+      }), (0, sD.k)())
     }
-    const km = (0, Om.forwardRef)((function(mm, xm) {
+    const AD = (0, kD.forwardRef)((function(DD, ED) {
       let {
-        placement: Qm = "right",
-        children: am,
-        ...Xm
-      } = mm;
-      const nm = Dm(Xm),
-        gm = (0, Om.useRef)(null),
-        Ym = (0, Om.useRef)(null);
-      Pm(Xm, nm, gm, Ym);
-      const [cm, Km] = (0, Om.useState)(null), ym = am.ref, em = (0, Om.useCallback)((mm => {
-        Ym.current = mm, Km(mm), Vm(xm, mm), Vm(ym, mm)
-      }), [xm, ym]);
-      return (0, Fm.jsxs)(Fm.Fragment, {
-        children: [(0, Om.cloneElement)(am, {
-          ref: em
-        }), nm && (0, Fm.jsx)(Zm, {
-          target: cm,
-          placement: Qm,
-          boxRef: gm,
-          children: (0, Fm.jsx)(tm, {
-            ...Xm
+        placement: aD = "right",
+        children: cD,
+        ...mD
+      } = DD;
+      const TD = jD(mD),
+        vD = (0, kD.useRef)(null),
+        nD = (0, kD.useRef)(null);
+      eD(mD, TD, vD, nD);
+      const [sD, ID] = (0, kD.useState)(null), uD = cD.ref, yD = (0, kD.useCallback)((DD => {
+        nD.current = DD, ID(DD), FD(ED, DD), FD(uD, DD)
+      }), [ED, uD]);
+      return (0, SD.jsxs)(SD.Fragment, {
+        children: [(0, kD.cloneElement)(cD, {
+          ref: yD
+        }), TD && (0, SD.jsx)(MD, {
+          target: sD,
+          placement: aD,
+          boxRef: vD,
+          children: (0, SD.jsx)(bD, {
+            ...mD
           })
         })]
       })
     }));
 
-    function om(mm) {
-      const xm = Dm(mm),
-        Qm = (0, Om.useRef)(null);
-      return Pm(mm, xm, Qm, null), xm ? (0, nm.createPortal)((0, Fm.jsx)("div", {
+    function PD(DD) {
+      const ED = jD(DD),
+        aD = (0, kD.useRef)(null);
+      return eD(DD, ED, aD, null), ED ? (0, TD.createPortal)((0, SD.jsx)("div", {
         className: "TutorialCentreBackdrop",
-        children: (0, Fm.jsx)("div", {
-          ref: Qm,
+        children: (0, SD.jsx)("div", {
+          ref: aD,
           className: "tooltip-container SmallTextLight TutorialStep TutorialCentreStep",
-          children: (0, Fm.jsx)(tm, {
-            ...mm
+          children: (0, SD.jsx)(bD, {
+            ...DD
           })
         })
-      }), (0, cm.o)()) : null
+      }), (0, sD.k)()) : null
     }
   },
-  42925: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => nm
+  43269: (DD, ED, aD) => {
+    aD.d(ED, {
+      d: () => TD
     });
-    var am = Qm(2733),
-      Xm = Qm(2724),
-      Om = Qm(2695);
+    var cD = aD(2803),
+      mD = aD(2797),
+      kD = aD(2772);
 
-    function nm() {
-      var mm, xm;
-      const Qm = null === (mm = Xm.d.get("shopInfo")) || void 0 === mm || null === (xm = mm[am.n]) || void 0 === xm ? void 0 : xm.items[am.p];
-      !Qm || Qm.hidden ? Om.gameBridge.send("sendChatMessage", {
-        DK: "//export",
+    function TD() {
+      var DD, ED;
+      const aD = null === (DD = mD.e.get("shopInfo")) || void 0 === DD || null === (ED = DD[cD.m]) || void 0 === ED ? void 0 : ED.items[cD.p];
+      !aD || aD.hidden ? kD.gameBridge.send("sendChatMessage", {
+        eu: "//export",
         channelName: null
-      }) : Om.gameBridge.send("buyShopItem", {
-        categoryKey: am.n,
-        itemKey: am.p,
+      }) : kD.gameBridge.send("buyShopItem", {
+        categoryKey: cD.m,
+        itemKey: cD.p,
         userInput: ""
       })
     }
   },
-  39515: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      B: () => Nm,
-      D: () => wm,
-      E: () => Im,
-      G: () => Um,
-      H: () => Em,
-      e: () => Ym,
-      f: () => dm,
-      i: () => gm,
-      m: () => hm,
-      q: () => Tm,
-      s: () => Zm,
-      w: () => fm,
-      y: () => Gm,
-      z: () => Sm
+  39829: (DD, ED, aD) => {
+    aD.d(ED, {
+      B: () => JD,
+      E: () => RD,
+      I: () => XD,
+      K: () => BD,
+      N: () => oD,
+      d: () => nD,
+      f: () => KD,
+      i: () => vD,
+      k: () => qD,
+      o: () => GD,
+      r: () => MD,
+      s: () => rD,
+      t: () => QD,
+      x: () => ND
     });
-    var am = Qm(32);
-    const Xm = {
+    var cD = aD(44);
+    const mD = {
         codeBlock: ["codeBlockIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "worldCodeButton", "exportButton", "helpButton"],
         worldCode: ["worldCodeIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "exportButton", "helpButton"]
       },
-      Om = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
-      nm = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
-      gm = Om.filter((mm => "docsButton" !== mm)),
-      Ym = nm.filter((mm => "aiHelperButton" !== mm)),
-      cm = "codeEditorTutorials",
-      Km = {
+      kD = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
+      TD = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
+      vD = kD.filter((DD => "docsButton" !== DD)),
+      nD = TD.filter((DD => "aiHelperButton" !== DD)),
+      sD = "codeEditorTutorials",
+      ID = {
         codeBlockIntro: "codeBlockIntroShown",
         worldCodeIntro: "worldCodeIntroShown"
       },
-      ym = {
+      uD = {
         welcome: "welcomeComplete",
         docsOverview: "docsOverviewComplete",
         aiHelperOverview: "aiHelperOverviewComplete"
       };
-    let em = null,
-      Fm = null;
-    const bm = new Set,
-      Vm = new Set;
-    let Dm = null;
-    const um = new Set,
-      Pm = new Set;
+    let yD = null,
+      SD = null;
+    const CD = new Set,
+      FD = new Set;
+    let jD = null;
+    const VD = new Set,
+      eD = new Set;
 
-    function tm() {
-      Pm.forEach((mm => {
-        mm()
+    function bD() {
+      eD.forEach((DD => {
+        DD()
       }))
     }
 
-    function Jm() {
-      if (!em) {
-        const mm = am.f.getItem(cm);
-        em = {
+    function WD() {
+      if (!yD) {
+        const DD = cD.h.getItem(sD);
+        yD = {
           codeBlockIntroShown: !1,
           worldCodeIntroShown: !1,
           welcomeComplete: !1,
           docsOverviewComplete: !1,
           aiHelperOverviewComplete: !1,
-          ..."object" === typeof mm && null !== mm ? mm : {}
+          ..."object" === typeof DD && null !== DD ? DD : {}
         }
       }
-      return em
+      return yD
     }
 
-    function Am(mm) {
-      const xm = Jm();
-      xm[mm] || (em = {
-        ...xm,
-        [mm]: !0
-      }, am.f.setItem(cm, em))
+    function wD(DD) {
+      const ED = WD();
+      ED[DD] || (yD = {
+        ...ED,
+        [DD]: !0
+      }, cD.h.setItem(sD, yD))
     }
 
-    function Zm(mm) {
-      return "docsOverview" === mm ? Om : "aiHelperOverview" === mm ? nm : Fm ? Xm[Fm] : []
+    function MD(DD) {
+      return "docsOverview" === DD ? kD : "aiHelperOverview" === DD ? TD : SD ? mD[SD] : []
     }
 
-    function km(mm) {
-      return ("worldCodeButton" !== mm || !Jm().worldCodeIntroShown) && !um.has(mm)
+    function AD(DD) {
+      return ("worldCodeButton" !== DD || !WD().worldCodeIntroShown) && !VD.has(DD)
     }
 
-    function om(mm) {
-      var xm;
-      return (null === (xm = Dm) || void 0 === xm ? void 0 : xm.name) === mm ? Dm.stepsDone : bm
+    function PD(DD) {
+      var ED;
+      return (null === (ED = jD) || void 0 === ED ? void 0 : ED.name) === DD ? jD.stepsDone : CD
     }
 
-    function Sm(mm, xm) {
-      if (! function(mm) {
-          return Dm ? Dm.name === mm : "welcome" === mm
-        }(mm) || !km(xm) || om(mm).has(xm)) return !1;
-      if (Dm) return !0;
-      const Qm = Km[xm];
-      return Qm ? !Jm()[Qm] || Vm.has(xm) : !Jm()[ym[mm]]
+    function ND(DD, ED) {
+      if (! function(DD) {
+          return jD ? jD.name === DD : "welcome" === DD
+        }(DD) || !AD(ED) || PD(DD).has(ED)) return !1;
+      if (jD) return !0;
+      const aD = ID[ED];
+      return aD ? !WD()[aD] || FD.has(ED) : !WD()[uD[DD]]
     }
 
-    function Tm(mm) {
-      var xm;
-      return null !== (xm = Zm(mm).find((xm => Sm(mm, xm)))) && void 0 !== xm ? xm : null
+    function GD(DD) {
+      var ED;
+      return null !== (ED = MD(DD).find((ED => ND(DD, ED)))) && void 0 !== ED ? ED : null
     }
 
-    function rm(mm) {
-      var xm;
-      Am(ym[mm]), (null === (xm = Dm) || void 0 === xm ? void 0 : xm.name) === mm && (Dm = null)
+    function tD(DD) {
+      var ED;
+      wD(uD[DD]), (null === (ED = jD) || void 0 === ED ? void 0 : ED.name) === DD && (jD = null)
     }
 
-    function dm(mm) {
-      const xm = (Dm ? [Dm.name] : ["welcome", "docsOverview"]).find((xm => Tm(xm) === mm));
-      if (!xm) return;
-      om(xm).add(mm);
-      const Qm = Km[mm];
-      Qm && (Am(Qm), Dm || Vm.add(mm)), null === Tm(xm) && rm(xm), tm()
+    function KD(DD) {
+      const ED = (jD ? [jD.name] : ["welcome", "docsOverview"]).find((ED => GD(ED) === DD));
+      if (!ED) return;
+      PD(ED).add(DD);
+      const aD = ID[DD];
+      aD && (wD(aD), jD || FD.add(DD)), null === GD(ED) && tD(ED), bD()
     }
 
-    function sm(mm, xm) {
-      const Qm = Zm(mm),
-        am = om(mm);
-      for (let Xm = Qm.indexOf(xm) - 1; Xm >= 0; Xm--)
-        if (am.has(Qm[Xm]) && km(Qm[Xm])) return Qm[Xm];
+    function HD(DD, ED) {
+      const aD = MD(DD),
+        cD = PD(DD);
+      for (let mD = aD.indexOf(ED) - 1; mD >= 0; mD--)
+        if (cD.has(aD[mD]) && AD(aD[mD])) return aD[mD];
       return null
     }
 
-    function Gm(mm, xm) {
-      return null !== sm(mm, xm)
+    function QD(DD, ED) {
+      return null !== HD(DD, ED)
     }
 
-    function fm(mm, xm) {
-      const Qm = sm(mm, xm);
-      Qm && (om(mm).delete(Qm), tm())
+    function rD(DD, ED) {
+      const aD = HD(DD, ED);
+      aD && (PD(DD).delete(aD), bD())
     }
 
-    function hm(mm) {
-      rm(mm), "welcome" === mm && Zm("welcome").forEach((mm => {
-        const xm = Km[mm];
-        xm && Am(xm)
-      })), tm()
+    function qD(DD) {
+      tD(DD), "welcome" === DD && MD("welcome").forEach((DD => {
+        const ED = ID[DD];
+        ED && wD(ED)
+      })), bD()
     }
 
-    function Um(mm) {
-      Dm = {
-        name: mm,
+    function BD(DD) {
+      jD = {
+        name: DD,
         stepsDone: new Set
-      }, tm()
+      }, bD()
     }
 
-    function Nm() {
-      (Dm || 0 !== bm.size || 0 !== Vm.size) && (Dm = null, bm.clear(), Vm.clear(), tm())
+    function JD() {
+      (jD || 0 !== CD.size || 0 !== FD.size) && (jD = null, CD.clear(), FD.clear(), bD())
     }
 
-    function wm(mm, xm) {
-      const Qm = xm ? mm : Fm === mm ? null : Fm;
-      Qm !== Fm && (Fm = Qm, tm())
+    function RD(DD, ED) {
+      const aD = ED ? DD : SD === DD ? null : SD;
+      aD !== SD && (SD = aD, bD())
     }
 
-    function Im(mm, xm) {
-      um.has(mm) === xm && (xm ? um.delete(mm) : um.add(mm), tm())
+    function XD(DD, ED) {
+      VD.has(DD) === ED && (ED ? VD.delete(DD) : VD.add(DD), bD())
     }
 
-    function Em(mm) {
-      return Pm.add(mm), () => {
-        Pm.delete(mm)
+    function oD(DD) {
+      return eD.add(DD), () => {
+        eD.delete(DD)
       }
     }
   },
-  42073: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      A: () => Km,
-      B: () => ym,
-      E: () => tm,
-      H: () => um,
-      I: () => Pm,
-      K: () => Am,
-      c: () => Xm,
-      g: () => bm,
-      j: () => nm,
-      l: () => Vm,
-      p: () => Jm,
-      r: () => em,
-      u: () => Zm,
-      x: () => Om
+  42448: (DD, ED, aD) => {
+    aD.d(ED, {
+      A: () => ID,
+      E: () => uD,
+      H: () => bD,
+      I: () => VD,
+      M: () => eD,
+      N: () => wD,
+      e: () => mD,
+      f: () => CD,
+      j: () => TD,
+      l: () => FD,
+      n: () => WD,
+      r: () => yD,
+      u: () => MD,
+      x: () => kD
     });
-    var am = Qm(2651);
-    const Xm = [{
+    var cD = aD(2722);
+    const mD = [{
       numLines: 7,
       charsPerLine: 16,
       uiFontSize: 3.3,
@@ -7390,78 +7390,78 @@ export const modules = {
       ingameFontSize: 58
     }];
 
-    function Om(mm) {
-      return (0, am.l)(mm.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
+    function kD(DD) {
+      return (0, cD.o)(DD.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
     }
 
-    function nm(mm, xm) {
+    function TD(DD, ED) {
       const {
-        numLines: Qm,
-        charsPerLine: am
-      } = Xm[xm];
-      return om(mm, Qm, am, !1)
+        numLines: aD,
+        charsPerLine: cD
+      } = mD[ED];
+      return PD(DD, aD, cD, !1)
     }
-    const gm = 7 / 8,
-      Ym = .25,
-      cm = 8;
+    const vD = 7 / 8,
+      nD = .25,
+      sD = 8;
 
-    function Km(mm, xm) {
+    function ID(DD, ED) {
       return {
-        width: Math.min(mm, cm) - 2 * Ym,
-        height: Math.min(xm, cm) - 2 * Ym
+        width: Math.min(DD, sD) - 2 * nD,
+        height: Math.min(ED, sD) - 2 * nD
       }
     }
 
-    function ym(mm, xm, Qm) {
-      const am = Km(mm, xm),
+    function uD(DD, ED, aD) {
+      const cD = ID(DD, ED),
         {
-          numLines: Om,
-          charsPerLine: nm
-        } = Xm[Qm];
+          numLines: kD,
+          charsPerLine: TD
+        } = mD[aD];
       return {
-        numLines: Math.max(1, Math.floor(Om / gm * am.height)),
-        charsPerLine: Math.max(1, Math.floor(nm * am.width))
+        numLines: Math.max(1, Math.floor(kD / vD * cD.height)),
+        charsPerLine: Math.max(1, Math.floor(TD * cD.width))
       }
     }
 
-    function em(mm, xm, Qm, am) {
+    function yD(DD, ED, aD, cD) {
       const {
-        numLines: Xm,
-        charsPerLine: Om
-      } = ym(Qm, am, xm);
-      return om(mm, Xm, Om, !1)
+        numLines: mD,
+        charsPerLine: kD
+      } = uD(aD, cD, ED);
+      return PD(DD, mD, kD, !1)
     }
-    const Fm = Math.max(...Xm.map(((mm, xm) => {
+    const SD = Math.max(...mD.map(((DD, ED) => {
         const {
-          numLines: Qm,
-          charsPerLine: am
-        } = ym(cm, cm, xm);
-        return Qm * (3 * am + 1)
+          numLines: aD,
+          charsPerLine: cD
+        } = uD(sD, sD, ED);
+        return aD * (3 * cD + 1)
       }))),
-      bm = (Math.max(17e3, Fm + 1e3), 32e3);
+      CD = (Math.max(17e3, SD + 1e3), 32e3);
 
-    function Vm(mm) {
-      return mm.slice(0, bm)
+    function FD(DD) {
+      return DD.slice(0, CD)
     }
-    const Dm = 512e3,
-      um = 64,
-      Pm = Dm;
+    const jD = 512e3,
+      VD = 64,
+      eD = jD;
 
-    function tm(mm) {
-      const xm = Math.max(0, Pm - mm);
-      return Math.min(Dm, xm)
+    function bD(DD) {
+      const ED = Math.max(0, eD - DD);
+      return Math.min(jD, ED)
     }
 
-    function Jm(mm, xm) {
-      return mm.slice(0, tm(xm))
+    function WD(DD, ED) {
+      return DD.slice(0, bD(ED))
     }
-    const Am = {
+    const wD = {
       book: {
         numLines: 13,
         charsPerLine: 19,
         uiFontSize: 1.95
       },
-      BK: {
+      zu: {
         numLines: 1,
         charsPerLine: 19,
         uiFontSize: 1.95
@@ -7473,52 +7473,52 @@ export const modules = {
       }
     };
 
-    function Zm(mm, xm) {
+    function MD(DD, ED) {
       const {
-        numLines: Qm,
-        charsPerLine: am
-      } = Am[xm];
-      return om(mm, Qm, am, !1)
+        numLines: aD,
+        charsPerLine: cD
+      } = wD[ED];
+      return PD(DD, aD, cD, !1)
     }
 
-    function km(mm, xm) {
-      var Qm;
-      return (null !== (Qm = mm.codePointAt(xm)) && void 0 !== Qm ? Qm : 0) > 65535
+    function AD(DD, ED) {
+      var aD;
+      return (null !== (aD = DD.codePointAt(ED)) && void 0 !== aD ? aD : 0) > 65535
     }
 
-    function om(mm, xm, Qm, am, Xm) {
-      (Xm || am) && (mm = mm.slice(0, null !== Xm && void 0 !== Xm ? Xm : xm * Qm));
-      const Om = mm.split("\n");
-      if (Om.length > xm && Om.splice(xm, Om.length - xm), !am)
-        for (let nm = 0; nm < Om.length; nm++) {
-          const mm = Om[nm];
-          if (mm.length > Qm) {
-            const am = Qm > 1 && km(mm, Qm - 1) ? Qm - 1 : Qm;
-            Om[nm] = mm.substring(0, am), Om.length < xm && Om.splice(nm + 1, 0, mm.substring(am))
+    function PD(DD, ED, aD, cD, mD) {
+      (mD || cD) && (DD = DD.slice(0, null !== mD && void 0 !== mD ? mD : ED * aD));
+      const kD = DD.split("\n");
+      if (kD.length > ED && kD.splice(ED, kD.length - ED), !cD)
+        for (let TD = 0; TD < kD.length; TD++) {
+          const DD = kD[TD];
+          if (DD.length > aD) {
+            const cD = aD > 1 && AD(DD, aD - 1) ? aD - 1 : aD;
+            kD[TD] = DD.substring(0, cD), kD.length < ED && kD.splice(TD + 1, 0, DD.substring(cD))
           }
         }
-      return Om.join("\n")
+      return kD.join("\n")
     }
   },
-  42992: (mm, xm, Qm) => {
-    function am(mm, xm) {
-      return null === mm || null === xm ? mm === xm : mm[0] === xm[0] && mm[1] === xm[1] && mm[2] === xm[2]
+  43348: (DD, ED, aD) => {
+    function cD(DD, ED) {
+      return null === DD || null === ED ? DD === ED : DD[0] === ED[0] && DD[1] === ED[1] && DD[2] === ED[2]
     }
 
-    function Xm(mm) {
-      return [mm[0] + .5, mm[1] + .5, mm[2] + .5]
+    function mD(DD) {
+      return [DD[0] + .5, DD[1] + .5, DD[2] + .5]
     }
-    Qm.d(xm, {
-      c: () => Xm,
-      e: () => am
+    aD.d(ED, {
+      c: () => mD,
+      d: () => cD
     })
   },
-  42927: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => Ym,
-      e: () => gm
+  43275: (DD, ED, aD) => {
+    aD.d(ED, {
+      c: () => nD,
+      e: () => vD
     });
-    const am = {
+    const cD = {
         files: {
           "debugLog.ts": "export function debugLog(message: string): void {\n\tconsole.log(`[debug] ${message}`)\n}\n",
           "index.ts": 'import type { PlayerId } from "@bloxd"\nimport { debugLog } from "./debugLog"\n\nonPlayerJoin = (player: PlayerId) => {\n\tapi.log(`Player ${player} joined - Love from Debug Plugin!`)\n}\n\nexport { debugLog }\n'
@@ -7527,7 +7527,7 @@ export const modules = {
         bundledSource: 'var __defProp = Object.defineProperty;\nvar __getOwnPropDesc = Object.getOwnPropertyDescriptor;\nvar __getOwnPropNames = Object.getOwnPropertyNames;\nvar __hasOwnProp = Object.prototype.hasOwnProperty;\nvar __export = (target, all) => {\n  for (var name in all)\n    __defProp(target, name, { get: all[name], enumerable: true });\n};\nvar __copyProps = (to, from, except, desc) => {\n  if (from && typeof from === "object" || typeof from === "function") {\n    for (let key of __getOwnPropNames(from))\n      if (!__hasOwnProp.call(to, key) && key !== except)\n        __defProp(to, key, { get: () => from[key], enumerable: !(desc = __getOwnPropDesc(from, key)) || desc.enumerable });\n  }\n  return to;\n};\nvar __toCommonJS = (mod) => __copyProps(__defProp({}, "__esModule", { value: true }), mod);\n\n// world-code-plugin:index.ts\nvar index_exports = {};\n__export(index_exports, {\n  debugLog: () => debugLog\n});\nmodule.exports = __toCommonJS(index_exports);\n\n// world-code-plugin:debugLog.ts\nfunction debugLog(message) {\n  console.log(`[debug] ${message}`);\n}\n\n// world-code-plugin:index.ts\nonPlayerJoin = (player) => {\n  api.log(`Player ${player} joined - Love from Debug Plugin!`);\n};\n',
         types: "declare function debugLog(message: string): void;\n\nexport { debugLog };\n"
       },
-      Xm = {
+      mD = {
         files: {
           "index.ts": 'import type { CustomTextStyling, DialogueText, PlayerId, SpeechVoice } from "@bloxd"\nimport { clearTimeout, setTimeout, TimeoutId } from "@plugins/helpers"\n\n/** Long enough to read most lines once they have appeared. */\nconst DEFAULT_DURATION_MS = 6000\n\nexport type DialogueOpts = {\n\t/** Shown above the line, such as a name. */\n\tspeakerName?: string | CustomTextStyling\n\t/** A preset such as "regular" or "gruff", or every synth parameter. Omit for a silent line. */\n\tvoice?: SpeechVoice\n\t/** How long the line stays up, counted from when it starts to appear. Defaults to 6 seconds. */\n\tdurationMs?: number\n}\n\nconst hideTimeouts: Record<PlayerId, TimeoutId> = {}\n\n/**\n * Shows a player a line of dialogue below the crosshair for a while. A new line replaces the one already up.\n * @param playerId - The player to show the line to\n * @param text - The line. `[[Item Name]]` shows the item\'s icon inline\n * @param opts - The speaker\'s name, the voice that reads it out, and how long it stays up\n */\nexport function sayDialogue(playerId: PlayerId, text: DialogueText, opts: DialogueOpts = {}) {\n\tif (hideTimeouts[playerId] !== undefined) {\n\t\tclearTimeout(hideTimeouts[playerId])\n\t\t// Cleared first, so a line said again replays rather than matching the value already set\n\t\tapi.setClientOption(playerId, "dialogue", null)\n\t}\n\tapi.setClientOption(playerId, "dialogue", { line: text, speakerName: opts.speakerName, voice: opts.voice })\n\thideTimeouts[playerId] = setTimeout(\n\t\t() => {\n\t\t\tclearDialogue(playerId)\n\t\t},\n\t\topts.durationMs ?? DEFAULT_DURATION_MS,\n\t\tplayerId,\n\t)\n}\n\n/**\n * Hides the line of dialogue a player is shown.\n * @param playerId - The player shown the line\n */\nexport function clearDialogue(playerId: PlayerId) {\n\tif (hideTimeouts[playerId] === undefined) {\n\t\treturn\n\t}\n\tclearTimeout(hideTimeouts[playerId])\n\tdelete hideTimeouts[playerId]\n\tapi.setClientOption(playerId, "dialogue", null)\n}\n\nonPlayerLeave = (playerId: PlayerId) => {\n\tdelete hideTimeouts[playerId]\n}\n'
         },
@@ -7535,7 +7535,7 @@ export const modules = {
         bundledSource: 'var __defProp = Object.defineProperty;\nvar __getOwnPropDesc = Object.getOwnPropertyDescriptor;\nvar __getOwnPropNames = Object.getOwnPropertyNames;\nvar __hasOwnProp = Object.prototype.hasOwnProperty;\nvar __export = (target, all) => {\n  for (var name in all)\n    __defProp(target, name, { get: all[name], enumerable: true });\n};\nvar __copyProps = (to, from, except, desc) => {\n  if (from && typeof from === "object" || typeof from === "function") {\n    for (let key of __getOwnPropNames(from))\n      if (!__hasOwnProp.call(to, key) && key !== except)\n        __defProp(to, key, { get: () => from[key], enumerable: !(desc = __getOwnPropDesc(from, key)) || desc.enumerable });\n  }\n  return to;\n};\nvar __toCommonJS = (mod) => __copyProps(__defProp({}, "__esModule", { value: true }), mod);\n\n// world-code-plugin:index.ts\nvar index_exports = {};\n__export(index_exports, {\n  clearDialogue: () => clearDialogue,\n  sayDialogue: () => sayDialogue\n});\nmodule.exports = __toCommonJS(index_exports);\nvar import_helpers = require("@plugins/helpers");\nvar DEFAULT_DURATION_MS = 6e3;\nvar hideTimeouts = {};\nfunction sayDialogue(playerId, text, opts = {}) {\n  if (hideTimeouts[playerId] !== void 0) {\n    (0, import_helpers.clearTimeout)(hideTimeouts[playerId]);\n    api.setClientOption(playerId, "dialogue", null);\n  }\n  api.setClientOption(playerId, "dialogue", { line: text, speakerName: opts.speakerName, voice: opts.voice });\n  hideTimeouts[playerId] = (0, import_helpers.setTimeout)(\n    () => {\n      clearDialogue(playerId);\n    },\n    opts.durationMs ?? DEFAULT_DURATION_MS,\n    playerId\n  );\n}\nfunction clearDialogue(playerId) {\n  if (hideTimeouts[playerId] === void 0) {\n    return;\n  }\n  (0, import_helpers.clearTimeout)(hideTimeouts[playerId]);\n  delete hideTimeouts[playerId];\n  api.setClientOption(playerId, "dialogue", null);\n}\nonPlayerLeave = (playerId) => {\n  delete hideTimeouts[playerId];\n};\n',
         types: "import { CustomTextStyling, SpeechVoice, PlayerId, DialogueText } from '@bloxd';\n\ntype DialogueOpts = {\n    /** Shown above the line, such as a name. */\n    speakerName?: string | CustomTextStyling;\n    /** A preset such as \"regular\" or \"gruff\", or every synth parameter. Omit for a silent line. */\n    voice?: SpeechVoice;\n    /** How long the line stays up, counted from when it starts to appear. Defaults to 6 seconds. */\n    durationMs?: number;\n};\n/**\n * Shows a player a line of dialogue below the crosshair for a while. A new line replaces the one already up.\n * @param playerId - The player to show the line to\n * @param text - The line. `[[Item Name]]` shows the item's icon inline\n * @param opts - The speaker's name, the voice that reads it out, and how long it stays up\n */\ndeclare function sayDialogue(playerId: PlayerId, text: DialogueText, opts?: DialogueOpts): void;\n/**\n * Hides the line of dialogue a player is shown.\n * @param playerId - The player shown the line\n */\ndeclare function clearDialogue(playerId: PlayerId): void;\n\nexport { clearDialogue, sayDialogue };\nexport type { DialogueOpts };\n"
       },
-      Om = {
+      kD = {
         files: {
           "chunk.ts": 'import { setTimeout } from "./timers"\n\n/**\n * Forces a chunk to be loaded.\n * @param x - The x coordinate of the chunk\n * @param y - The y coordinate of the chunk\n * @param z - The z coordinate of the chunk\n * @param onLoaded - The function to call when the chunk is loaded\n */\nexport function forceLoadChunk(x: number, y: number, z: number, onLoaded: () => void) {\n\tconst block = api.getBlock(x, y, z)\n\tif (block !== "Unloaded") {\n\t\tonLoaded()\n\t\treturn\n\t}\n\n\tsetTimeout(() => {\n\t\tforceLoadChunk(x, y, z, onLoaded)\n\t}, 100)\n}\n',
           "index.ts": 'import { handleTimers } from "./timers"\n\ntick = () => {\n\thandleTimers()\n}\n\nexport { setTimeout, setInterval, clearTimeout, clearInterval } from "./timers"\nexport type { TimeoutId, IntervalId } from "./timers"\nexport { forceLoadChunk } from "./chunk"\nexport { randomInt, shuffleArray, getRandomItem } from "./random"\n',
@@ -7546,7 +7546,7 @@ export const modules = {
         bundledSource: 'var __defProp = Object.defineProperty;\nvar __getOwnPropDesc = Object.getOwnPropertyDescriptor;\nvar __getOwnPropNames = Object.getOwnPropertyNames;\nvar __hasOwnProp = Object.prototype.hasOwnProperty;\nvar __export = (target, all) => {\n  for (var name in all)\n    __defProp(target, name, { get: all[name], enumerable: true });\n};\nvar __copyProps = (to, from, except, desc) => {\n  if (from && typeof from === "object" || typeof from === "function") {\n    for (let key of __getOwnPropNames(from))\n      if (!__hasOwnProp.call(to, key) && key !== except)\n        __defProp(to, key, { get: () => from[key], enumerable: !(desc = __getOwnPropDesc(from, key)) || desc.enumerable });\n  }\n  return to;\n};\nvar __toCommonJS = (mod) => __copyProps(__defProp({}, "__esModule", { value: true }), mod);\n\n// world-code-plugin:index.ts\nvar index_exports = {};\n__export(index_exports, {\n  clearInterval: () => clearInterval,\n  clearTimeout: () => clearTimeout,\n  forceLoadChunk: () => forceLoadChunk,\n  getRandomItem: () => getRandomItem,\n  randomInt: () => randomInt,\n  setInterval: () => setInterval,\n  setTimeout: () => setTimeout,\n  shuffleArray: () => shuffleArray\n});\nmodule.exports = __toCommonJS(index_exports);\n\n// world-code-plugin:timers.ts\nvar nextTimeoutId = 1;\nvar nextIntervalId = 1;\nvar timeouts = {};\nvar intervals = {};\nfunction setTimeout(callback, delay, playerId) {\n  const id = nextTimeoutId++;\n  timeouts[id] = { callback, callAt: api.now() + delay, playerId };\n  return id;\n}\nfunction setInterval(callback, interval, playerId) {\n  const id = nextIntervalId++;\n  intervals[id] = { callback, callAt: api.now() + interval, interval, playerId };\n  return id;\n}\nfunction clearTimeout(id) {\n  delete timeouts[id];\n}\nfunction clearInterval(id) {\n  delete intervals[id];\n}\nfunction handleTimers() {\n  const now = api.now();\n  for (const timeoutId in timeouts) {\n    const callback = timeouts[timeoutId];\n    if (callback.callAt <= now) {\n      if (!callback.playerId || api.checkValid(callback.playerId)) {\n        try {\n          callback.callback();\n        } catch (e) {\n          api.log(`Error in timeout callback ${timeoutId}: ${e}`);\n        }\n      }\n      delete timeouts[timeoutId];\n    }\n  }\n  for (const intervalId in intervals) {\n    const callback = intervals[intervalId];\n    if (callback.callAt <= now) {\n      if (callback.playerId && !api.checkValid(callback.playerId)) {\n        delete intervals[intervalId];\n        continue;\n      }\n      try {\n        callback.callback();\n      } catch (e) {\n        api.log(`Error in interval callback ${intervalId}: ${e}`);\n      }\n      callback.callAt += callback.interval;\n    }\n  }\n}\n\n// world-code-plugin:chunk.ts\nfunction forceLoadChunk(x, y, z, onLoaded) {\n  const block = api.getBlock(x, y, z);\n  if (block !== "Unloaded") {\n    onLoaded();\n    return;\n  }\n  setTimeout(() => {\n    forceLoadChunk(x, y, z, onLoaded);\n  }, 100);\n}\n\n// world-code-plugin:random.ts\nfunction randomInt(min, max, includeMax = false) {\n  return Math.floor(Math.random() * (max - min + (includeMax ? 1 : 0))) + min;\n}\nfunction shuffleArray(array) {\n  for (let i = 0; i < array.length; i++) {\n    const j = randomInt(i, array.length);\n    [array[i], array[j]] = [array[j], array[i]];\n  }\n  return array;\n}\nfunction getRandomItem(array) {\n  return array[randomInt(0, array.length)];\n}\n\n// world-code-plugin:index.ts\ntick = () => {\n  handleTimers();\n};\n',
         types: 'import { PlayerId } from \'@bloxd\';\n\ndeclare const __brand: unique symbol;\ntype Branded<T, B> = T & {\n    [__brand]: B;\n};\ntype TimeoutId = Branded<number, "TimeoutId">;\ntype IntervalId = Branded<number, "IntervalId">;\n/**\n * Registers a function to be called after a delay.\n * @param callback - The callback to call when the timeout expires\n * @param delay - The delay in milliseconds before the callback is called\n * @param playerId - Optional playerId to tie the timeout to. If the player leaves, this timeout will be cleared\n * @returns The timeout id\n */\ndeclare function setTimeout(callback: () => void, delay: number, playerId?: PlayerId): TimeoutId;\n/**\n * Registers a function to be called repeatedly every interval.\n * @param callback - The callback to call when the interval expires\n * @param interval - The interval in milliseconds before the callback is called\n * @param playerId - Optional playerId to tie the interval to. If the player leaves, this interval will be stopped\n * @returns The interval id\n */\ndeclare function setInterval(callback: () => void, interval: number, playerId?: PlayerId): IntervalId;\n/**\n * Clears a timeout.\n * @param id - The id of the timeout to clear\n */\ndeclare function clearTimeout(id: TimeoutId): void;\n/**\n * Clears an interval.\n * @param id - The id of the interval to clear\n */\ndeclare function clearInterval(id: IntervalId): void;\n\n/**\n * Forces a chunk to be loaded.\n * @param x - The x coordinate of the chunk\n * @param y - The y coordinate of the chunk\n * @param z - The z coordinate of the chunk\n * @param onLoaded - The function to call when the chunk is loaded\n */\ndeclare function forceLoadChunk(x: number, y: number, z: number, onLoaded: () => void): void;\n\n/**\n * Generates a random integer between min and max, inclusive.\n * @param min - The minimum value.\n * @param max - The maximum value.\n * @param includeMax - Whether to include the max value in the range. Defaults to false.\n * @returns A random integer between min and max, inclusive.\n */\ndeclare function randomInt(min: number, max: number, includeMax?: boolean): number;\n/**\n * Shuffles an array in place.\n * @param array - The array to shuffle.\n * @returns The shuffled array.\n */\ndeclare function shuffleArray<T>(array: T[]): T[];\n/**\n * Gets a random item from an array.\n * @param array - The array to get a random item from.\n * @returns A random item from the array.\n */\ndeclare function getRandomItem<T extends readonly any[]>(array: T): T[number];\n\nexport { clearInterval, clearTimeout, forceLoadChunk, getRandomItem, randomInt, setInterval, setTimeout, shuffleArray };\nexport type { IntervalId, TimeoutId };\n'
       },
-      nm = {
+      TD = {
         files: {
           "MapVoter.ts": 'import { PlayerId } from "@bloxd"\nimport { BaseMapInfo, BaseTeamInfo } from "./types"\nimport { SessionBasedPlayer } from "./SessionBasedPlayer"\nimport { shuffleArray, getRandomItem, setTimeout } from "@plugins/helpers"\n\nconst MAP_VOTING_CATEGORY = "__SBG_MAP_VOTING__"\nconst MAP_VOTING_ITEM_PREFIX = "__SBG_MAP_"\n\nconst MAP_OPTION_COUNT = 4\n\nexport class MapVoter<TeamInfo extends BaseTeamInfo, MapInfo extends BaseMapInfo<TeamInfo>> {\n\tprivate possibleMapOptions: MapInfo[] = []\n\tprivate mapVotes: Record<PlayerId, MapInfo["name"]> = {}\n\tprivate mapVotingActive: boolean = false\n\n\tconstructor(\n\t\treadonly maps: readonly MapInfo[],\n\t\treadonly players: Record<PlayerId, SessionBasedPlayer<TeamInfo, MapInfo>>,\n\t) {}\n\n\tcreateMapVoting(): void {\n\t\tif (this.mapVotingActive) {\n\t\t\treturn\n\t\t}\n\t\tthis.mapVotingActive = true\n\t\tapi.configureShopCategory(MAP_VOTING_CATEGORY, {\n\t\t\tcustomTitle: "Map Voting",\n\t\t\tsortPriority: 0.5,\n\t\t})\n\n\t\t// Delete previous map options\n\t\tfor (const map of this.possibleMapOptions) {\n\t\t\tapi.deleteShopItem(MAP_VOTING_CATEGORY, `${MAP_VOTING_ITEM_PREFIX}${map.name}`)\n\t\t}\n\n\t\tconst possibleOptions = this.maps.slice()\n\t\tshuffleArray(possibleOptions)\n\t\tthis.possibleMapOptions = possibleOptions.slice(0, MAP_OPTION_COUNT)\n\t\tfor (const map of this.possibleMapOptions) {\n\t\t\tapi.createShopItem(MAP_VOTING_CATEGORY, `${MAP_VOTING_ITEM_PREFIX}${map.name}`, {\n\t\t\t\timage: map.icon,\n\t\t\t\tcustomTitle: map.name,\n\t\t\t\tcanBuy: true,\n\t\t\t\tbuyButtonText: "Votes: 0",\n\t\t\t})\n\t\t}\n\n\t\tsetTimeout(() => {\n\t\t\tfor (const playerId in this.players) {\n\t\t\t\tapi.openShop(playerId, false, MAP_VOTING_CATEGORY)\n\t\t\t}\n\t\t}, 100)\n\t}\n\n\tonMapVote(playerId: PlayerId, categoryKey: string, shopItemKey: string) {\n\t\tif (categoryKey !== MAP_VOTING_CATEGORY) {\n\t\t\treturn\n\t\t}\n\t\tif (!this.mapVotingActive) {\n\t\t\treturn\n\t\t}\n\t\tif (!shopItemKey.startsWith(MAP_VOTING_ITEM_PREFIX)) {\n\t\t\treturn\n\t\t}\n\t\tconst mapName = shopItemKey.replace(MAP_VOTING_ITEM_PREFIX, "")\n\t\tif (\n\t\t\t!this.possibleMapOptions.some((map) => {\n\t\t\t\treturn map.name === mapName\n\t\t\t})\n\t\t) {\n\t\t\treturn\n\t\t}\n\t\tconst hadVotedBefore = !!this.mapVotes[playerId]\n\t\tthis.mapVotes[playerId] = mapName\n\t\tthis.updateMapVotingForPlayer(playerId)\n\t\tthis.updateMapCountsForEveryone()\n\t\tif (!hadVotedBefore) {\n\t\t\tapi.openShop(playerId, true)\n\t\t}\n\t}\n\n\tonPlayerJoin(playerId: PlayerId) {\n\t\tif (!this.mapVotingActive) {\n\t\t\treturn\n\t\t}\n\t\tthis.updateMapVotingForPlayer(playerId)\n\t\tsetTimeout(\n\t\t\t() => {\n\t\t\t\tapi.openShop(playerId, false, MAP_VOTING_CATEGORY)\n\t\t\t},\n\t\t\t100,\n\t\t\tplayerId,\n\t\t)\n\t}\n\n\tonPlayerLeave(playerId: PlayerId) {\n\t\tif (!this.mapVotingActive) {\n\t\t\treturn\n\t\t}\n\t\tdelete this.mapVotes[playerId]\n\t\tthis.updateMapCountsForEveryone()\n\t}\n\n\tprivate updateMapCountsForEveryone() {\n\t\tfor (const map of this.possibleMapOptions) {\n\t\t\tconst votes = Object.values(this.mapVotes).filter((v) => {\n\t\t\t\treturn v === map.name\n\t\t\t}).length\n\t\t\tapi.updateShopItem(MAP_VOTING_CATEGORY, `${MAP_VOTING_ITEM_PREFIX}${map.name}`, {\n\t\t\t\tbuyButtonText: `Votes: ${votes}`,\n\t\t\t})\n\t\t}\n\t}\n\tprivate updateMapVotingForPlayer(playerId: PlayerId) {\n\t\tapi.configureShopCategoryForPlayer(playerId, MAP_VOTING_CATEGORY, {\n\t\t\tredDot: !this.mapVotes[playerId],\n\t\t})\n\t\tfor (const map of this.possibleMapOptions) {\n\t\t\tapi.updateShopItemForPlayer(playerId, MAP_VOTING_CATEGORY, `${MAP_VOTING_ITEM_PREFIX}${map.name}`, {\n\t\t\t\tcanBuy: this.mapVotes[playerId] !== map.name,\n\t\t\t\tisSelected: this.mapVotes[playerId] === map.name,\n\t\t\t})\n\t\t}\n\t}\n\n\tendMapVoting() {\n\t\tif (!this.mapVotingActive) {\n\t\t\treturn\n\t\t}\n\t\tthis.mapVotingActive = false\n\t\tfor (const map of this.possibleMapOptions) {\n\t\t\tapi.deleteShopItem(MAP_VOTING_CATEGORY, `${MAP_VOTING_ITEM_PREFIX}${map.name}`)\n\t\t}\n\t\tthis.possibleMapOptions = []\n\t\tthis.mapVotes = {}\n\t}\n\n\tchooseMap(): MapInfo {\n\t\tif (!this.mapVotingActive) {\n\t\t\treturn null\n\t\t}\n\t\tconst votedPlayers = Object.keys(this.mapVotes)\n\t\tif (votedPlayers.length === 0) {\n\t\t\treturn getRandomItem(this.possibleMapOptions)\n\t\t}\n\n\t\tconst randomPlayer = getRandomItem(votedPlayers)\n\t\tconst choice = this.mapVotes[randomPlayer]\n\t\treturn this.maps.find((map) => {\n\t\t\treturn map.name === choice\n\t\t})\n\t}\n}\n',
           "SessionBasedGame.ts": 'import { BaseTeamInfo, BaseMapInfo, SessionBasedGameSetupOptions, MapSource } from "./types"\nimport { SessionBasedPlayer } from "./SessionBasedPlayer"\nimport { BlockName, CustomTextStyling, PlayerId, Pos } from "@bloxd"\nimport { style, getDimensions, getLowHigh, displayMs, getSourceRect } from "./helpers"\nimport { forceLoadChunk, setInterval, setTimeout, shuffleArray, getRandomItem } from "@plugins/helpers"\nimport { MapVoter } from "./MapVoter"\n\nexport class SessionBasedGame<TeamInfo extends BaseTeamInfo, MapInfo extends BaseMapInfo<TeamInfo>, Player extends SessionBasedPlayer<TeamInfo, MapInfo>> {\n\tgamePhase: "beforeGame" | "inGame" | "gameFinished" = "beforeGame"\n\tprivate startingRound = false\n\tprivate players: Record<PlayerId, Player> = {}\n\tmap: MapInfo | null = null\n\tprivate gameStartTime: number = 0\n\tprivate startGameAt: number = Infinity\n\tprivate endGameAt: number = Infinity\n\tprivate mapVoter: MapVoter<TeamInfo, MapInfo>\n\t/** Bumped by each loadMap, so a paste or clear still waiting on a chunk to load can\'t overwrite the next map */\n\tprivate mapLoadGeneration = 0\n\n\tmessageColours = {\n\t\terror: "#ff0000",\n\t\tsuccess: "#00ff00",\n\t\tinfo: "#ffffff",\n\t}\n\n\tprivate get playersForFullLobby() {\n\t\treturn this.gameOptions.teams.reduce((a, b) => {\n\t\t\treturn a + b.maxPlayers\n\t\t}, 0)\n\t}\n\n\tprivate get playerCount() {\n\t\treturn Object.keys(this.players).length\n\t}\n\n\tconstructor(readonly gameOptions: Required<SessionBasedGameSetupOptions<TeamInfo, MapInfo, Player>>) {\n\t\tthis.mapVoter = new MapVoter(this.gameOptions.maps, this.players)\n\t\tthis.resetGame(false)\n\t\tsetInterval(() => {\n\t\t\tthis.sendRightInfoText()\n\t\t}, 1000)\n\t}\n\n\t/**\n\t * Gets the player object for a given player ID.\n\t * @param playerId The player ID to get the player for\n\t */\n\tgetPlayer(playerId: PlayerId) {\n\t\treturn this.players[playerId]\n\t}\n\n\t/**\n\t * Gets all the players in the game, including spectators.\n\t * @returns An iterator of all the players in the game.\n\t */\n\t*getPlayers(): Generator<Player> {\n\t\tfor (const playerId in this.players) {\n\t\t\tyield this.players[playerId]\n\t\t}\n\t}\n\n\tgetStartingInText(): string | CustomTextStyling {\n\t\tif (this.gamePhase !== "beforeGame") {\n\t\t\treturn []\n\t\t}\n\t\tconst timeLeft = this.startGameAt - api.now()\n\t\tif (timeLeft < 0) {\n\t\t\treturn []\n\t\t}\n\t\treturn [\n\t\t\t...style({ translationKey: "sessionBasedGame:startingIn" }, this.messageColours.info),\n\t\t\t" ",\n\t\t\t...style(`${displayMs(timeLeft)}`, timeLeft < 10_000 ? this.messageColours.success : this.messageColours.info),\n\t\t]\n\t}\n\t/**\n\t * Gives all players coloured armour based on their team name. Spectators will get black armour.\n\t * If their team name is not a valid colour, they will be skipped.\n\t */\n\tgiveColouredArmourToEveryone() {\n\t\tfor (const playerId in this.players) {\n\t\t\tconst player = this.players[playerId]\n\t\t\tconst prefix = player.team ? player.team.name : "Black"\n\t\t\ttry {\n\t\t\t\tapi.setItemSlot(playerId, 46, `${prefix} Wood Helmet`)\n\t\t\t\tapi.setItemSlot(playerId, 47, `${prefix} Wood Chestplate`)\n\t\t\t\tapi.setItemSlot(playerId, 48, `${prefix} Wood Gauntlets`)\n\t\t\t\tapi.setItemSlot(playerId, 49, `${prefix} Wood Leggings`)\n\t\t\t\tapi.setItemSlot(playerId, 50, `${prefix} Wood Boots`)\n\t\t\t} catch (e) {\n\t\t\t\tapi.log(`Error giving coloured armour to player ${playerId}: ${e}`)\n\t\t\t}\n\t\t}\n\t}\n\n\tonPlayerJoin(playerId: PlayerId) {\n\t\tthis.players[playerId] = new this.gameOptions.playerConstructor(playerId, this)\n\t\tthis.mapVoter.onPlayerJoin(playerId)\n\t\tthis.updateTimeTillStart()\n\t}\n\n\tonPlayerLeave(playerId: PlayerId) {\n\t\tif (!this.players[playerId]) {\n\t\t\treturn\n\t\t}\n\t\tif (this.gamePhase === "beforeGame") {\n\t\t\tconst requestedTeam = this.players[playerId].requestedTeam\n\t\t\tif (requestedTeam) {\n\t\t\t\tthis.placeTeamPad(requestedTeam.name, false)\n\t\t\t}\n\t\t}\n\t\tdelete this.players[playerId]\n\t\tthis.checkWin()\n\t\tthis.mapVoter.onPlayerLeave(playerId)\n\t}\n\n\tonPlayerDie(playerId: PlayerId) {\n\t\tthis.checkWin()\n\t}\n\n\tcheckWin() {\n\t\tif (this.gamePhase !== "inGame") {\n\t\t\treturn\n\t\t}\n\t\tconst teamsAlive = this.getTeamsAlive()\n\t\tif (teamsAlive.length === 1) {\n\t\t\tthis.makeTeamWin(teamsAlive[0])\n\t\t}\n\t}\n\n\tonPlayerChat(playerId: PlayerId, message: string) {\n\t\treturn this.players[playerId].onMessage()\n\t}\n\n\tonPlayerBoughtShopItem(playerId: PlayerId, categoryKey: string, itemKey: string) {\n\t\tthis.mapVoter.onMapVote(playerId, categoryKey, itemKey)\n\t}\n\n\t/**\n\t * A match\'s spectators may not hit mobs: each new mob turns every player\'s canAttack on for it, so the spectator\'s own\n\t * canAttack settings can\'t stop them. Lobby players, who also carry isSpectating, still may.\n\t */\n\tonPlayerDamagingMob(playerId: PlayerId): "preventDamage" | undefined {\n\t\tif (this.gamePhase !== "beforeGame" && this.players[playerId]?.isSpectating) {\n\t\t\treturn "preventDamage"\n\t\t}\n\t\treturn undefined\n\t}\n\n\ttick() {\n\t\tthis.checkGameTransition()\n\t}\n\n\tprivate getTeamsAlive() {\n\t\tconst teamsAlive: TeamInfo[] = []\n\t\tfor (const playerId in this.players) {\n\t\t\tconst player = this.players[playerId]\n\t\t\tif (player.team && !teamsAlive.includes(player.team)) {\n\t\t\t\tteamsAlive.push(player.team)\n\t\t\t}\n\t\t}\n\t\treturn teamsAlive\n\t}\n\n\tprivate updateTimeTillStart() {\n\t\tif (this.gamePhase === "beforeGame" && this.playerCount >= this.playersForFullLobby) {\n\t\t\tthis.setStartGame(this.gameOptions.fullLobbyStartInSecs)\n\t\t}\n\t}\n\n\tprivate setStartGame(startInSecs: number) {\n\t\tconst newStartAt = api.now() + startInSecs * 1000\n\t\tthis.startGameAt = Math.min(this.startGameAt, newStartAt)\n\t\tapi.broadcastMessage(style(`Starting in ${startInSecs}s...`, this.messageColours.info))\n\t}\n\n\tprivate checkGameTransition() {\n\t\tif (this.gamePhase === "beforeGame") {\n\t\t\tconst timeLeft = this.startGameAt - api.now()\n\t\t\tif (timeLeft < 0) {\n\t\t\t\tif (this.playerCount < 2) {\n\t\t\t\t\tapi.broadcastMessage(style("Not enough players to start game", this.messageColours.error))\n\t\t\t\t\tthis.startGameAt = Infinity\n\t\t\t\t\tthis.setStartGame(this.gameOptions.emptyLobbyStartInSecs)\n\t\t\t\t} else {\n\t\t\t\t\tthis.startGame()\n\t\t\t\t}\n\t\t\t\treturn\n\t\t\t} else if (timeLeft < 5_000) {\n\t\t\t\tconst secsLeft = Math.ceil(timeLeft / 1000)\n\t\t\t\tfor (const playerId in this.players) {\n\t\t\t\t\tapi.setClientOption(playerId, "middleTextUpper", style(`Game starts in ${secsLeft} seconds`, this.messageColours.info))\n\t\t\t\t}\n\t\t\t} else {\n\t\t\t\tfor (const playerId in this.players) {\n\t\t\t\t\tapi.setClientOption(playerId, "middleTextUpper", [])\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t\tif (this.gamePhase === "gameFinished") {\n\t\t\tconst timeLeft = this.endGameAt - api.now()\n\t\t\tif (timeLeft < 0) {\n\t\t\t\tthis.resetGame(true)\n\t\t\t} else if (timeLeft < 5_000) {\n\t\t\t\tconst secsLeft = Math.ceil(timeLeft / 1000)\n\t\t\t\tfor (const playerId in this.players) {\n\t\t\t\t\tapi.setClientOption(playerId, "middleTextUpper", style(`Game ends in ${secsLeft} seconds`, this.messageColours.info))\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t}\n\n\tprivate sendRightInfoText() {\n\t\tfor (const playerId in this.players) {\n\t\t\tconst rightInfoText = this.gameOptions.getRightInfoText(this.players[playerId])\n\t\t\tif (rightInfoText) {\n\t\t\t\tapi.setClientOption(playerId, "RightInfoText", rightInfoText)\n\t\t\t}\n\t\t}\n\t}\n\n\tprivate loadMap(source: MapSource) {\n\t\tconst rect = getSourceRect(source)\n\t\tconst mapDimensions = getDimensions(rect)\n\t\tconst { low: mapLow } = getLowHigh(rect)\n\n\t\tconst { low: playAreaLow, high: playAreaHigh } = getLowHigh(this.gameOptions.playAreaRect)\n\t\tconst generation = ++this.mapLoadGeneration\n\t\tconst isCurrent = () => {\n\t\t\treturn generation === this.mapLoadGeneration\n\t\t}\n\n\t\tfor (let x = 0; x < mapDimensions.l; x += 32) {\n\t\t\tfor (let y = 0; y < mapDimensions.w; y += 32) {\n\t\t\t\tfor (let z = 0; z < mapDimensions.h; z += 32) {\n\t\t\t\t\tconst mapChunkPos: Pos = [mapLow[0] + x, mapLow[1] + y, mapLow[2] + z]\n\t\t\t\t\tconst playAreaChunkPos: Pos = [playAreaLow[0] + x, playAreaLow[1] + y, playAreaLow[2] + z]\n\n\t\t\t\t\tif (source.schematic !== undefined) {\n\t\t\t\t\t\tapi.setChunkAsSchematic(source.schematic, mapChunkPos, playAreaChunkPos)\n\t\t\t\t\t} else {\n\t\t\t\t\t\tforceLoadChunk(mapChunkPos[0], mapChunkPos[1], mapChunkPos[2], () => {\n\t\t\t\t\t\t\tif (isCurrent()) {\n\t\t\t\t\t\t\t\tapi.copyChunk(mapChunkPos, playAreaChunkPos)\n\t\t\t\t\t\t\t}\n\t\t\t\t\t\t})\n\t\t\t\t\t}\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\n\t\t// Replace the rest of the play area with air\n\t\tconst mapEnd: Pos = [playAreaLow[0] + mapDimensions.l, playAreaLow[1] + mapDimensions.w, playAreaLow[2] + mapDimensions.h]\n\t\tclearPlayAreaOutsideSource(playAreaLow, playAreaHigh, mapEnd, isCurrent)\n\t}\n\n\tprivate startGame() {\n\t\tapi.setMaxPlayers(1, this.playersForFullLobby + this.gameOptions.maxSpectators)\n\n\t\tthis.assignTeams()\n\n\t\tthis.map = null\n\t\tif (this.gameOptions.mapVotingEnabled) {\n\t\t\tthis.map = this.mapVoter.chooseMap()\n\t\t\tthis.mapVoter.endMapVoting()\n\t\t}\n\n\t\tif (!this.map) {\n\t\t\tthis.map = getRandomItem(this.gameOptions.maps)\n\t\t}\n\n\t\t// finally: a throw here leaves the game in beforeGame, and a startingRound stuck true\n\t\t// would fade every player in the lobby it resets to\n\t\tthis.startingRound = true\n\t\ttry {\n\t\t\tfor (const playerId in this.players) {\n\t\t\t\tapi.setClientOption(playerId, "middleTextUpper", [])\n\t\t\t\tif (this.players[playerId].team) {\n\t\t\t\t\tthis.players[playerId].startPlaying()\n\t\t\t\t} else {\n\t\t\t\t\tthis.players[playerId].startSpectating()\n\t\t\t\t}\n\t\t\t}\n\n\t\t\tthis.loadMap(this.map.source)\n\n\t\t\tthis.gameStartTime = api.now()\n\t\t\tthis.gamePhase = "inGame"\n\t\t} finally {\n\t\t\tthis.startingRound = false\n\t\t}\n\t\tthis.gameOptions.onStart()\n\t}\n\n\t/**\n\t * Whether spectators should render faded. gamePhase can\'t be read directly: it only flips to\n\t * "inGame" once startGame() has started every player, and the sit-out spectators it makes\n\t * along the way need fading too.\n\t */\n\tspectatorsAreFaded(): boolean {\n\t\treturn this.startingRound || this.gamePhase === "inGame"\n\t}\n\n\tprivate assignTeams() {\n\t\tconst teamCounts = Object.fromEntries(\n\t\t\tthis.gameOptions.teams.map((team) => {\n\t\t\t\treturn [team.name, 0]\n\t\t\t}),\n\t\t) as Record<string, number>\n\t\tconst requestedPlayers: PlayerId[] = []\n\t\tconst unrequestedPlayers: PlayerId[] = []\n\t\tfor (const playerId in this.players) {\n\t\t\tconst player = this.players[playerId]\n\t\t\tif (player.requestedTeam) {\n\t\t\t\trequestedPlayers.push(playerId)\n\t\t\t} else {\n\t\t\t\tunrequestedPlayers.push(playerId)\n\t\t\t}\n\t\t}\n\t\tshuffleArray(unrequestedPlayers)\n\t\tconst playerIds = [...requestedPlayers, ...unrequestedPlayers]\n\t\tfor (const playerId of playerIds) {\n\t\t\tconst player = this.players[playerId]\n\t\t\tif (player.requestedTeam) {\n\t\t\t\tplayer.team = player.requestedTeam\n\t\t\t\tteamCounts[player.requestedTeam.name]++\n\t\t\t\tcontinue\n\t\t\t}\n\t\t\tlet smallestTeamPlayers = Infinity\n\t\t\tlet smallestTeam: TeamInfo | null = null\n\t\t\tfor (const team of this.gameOptions.teams) {\n\t\t\t\tconst numOnTeam = teamCounts[team.name]\n\t\t\t\tif (numOnTeam < smallestTeamPlayers && numOnTeam < team.maxPlayers) {\n\t\t\t\t\tsmallestTeamPlayers = numOnTeam\n\t\t\t\t\tsmallestTeam = team\n\t\t\t\t}\n\t\t\t}\n\t\t\tif (smallestTeam === null) {\n\t\t\t\tcontinue\n\t\t\t}\n\t\t\tthis.players[playerId].team = smallestTeam\n\t\t\tteamCounts[smallestTeam.name]++\n\t\t}\n\t}\n\n\t/**\n\t * Manually sets a team to win the game. Will begin the game reset timer to restart the game.#\n\t * Automatically called when there is only one team left.\n\t * @param winningTeam - The team object that won the game.\n\t */\n\tmakeTeamWin(winningTeam: TeamInfo | null) {\n\t\tif (this.gamePhase !== "inGame") {\n\t\t\treturn\n\t\t}\n\t\tthis.gamePhase = "gameFinished"\n\t\tthis.gameOptions.onFinish(winningTeam)\n\t\tthis.endGameAt = api.now() + this.gameOptions.gameResetInSecs * 1000\n\t}\n\n\tprivate resetGame(restart: boolean) {\n\t\tthis.gamePhase = "beforeGame"\n\t\tthis.startGameAt = Infinity\n\t\tthis.endGameAt = Infinity\n\t\tfor (const playerId in this.players) {\n\t\t\tconst player = this.players[playerId]\n\t\t\tplayer.startSpectating()\n\t\t\tplayer.requestedTeam = null\n\t\t\tif (restart) {\n\t\t\t\tapi.killLifeform(playerId)\n\t\t\t}\n\t\t}\n\t\tapi.setMaxPlayers(this.playersForFullLobby, this.playersForFullLobby + this.gameOptions.maxSpectators)\n\t\tthis.loadMap(this.gameOptions.lobby.source)\n\t\tif (this.gameOptions.lobby.teamPads) {\n\t\t\tthis.placeTeamPads()\n\t\t}\n\t\tthis.setStartGame(this.gameOptions.emptyLobbyStartInSecs)\n\t\tif (this.gameOptions.mapVotingEnabled) {\n\t\t\tthis.mapVoter.createMapVoting()\n\t\t}\n\t}\n\n\tonBlockStandStart(playerId: PlayerId, x: number, y: number, z: number, blockName: BlockName) {\n\t\tif (!this.gameOptions.lobby.teamPads) {\n\t\t\treturn\n\t\t}\n\t\tif (this.gamePhase !== "beforeGame") {\n\t\t\treturn\n\t\t}\n\t\tconst player = this.players[playerId]\n\t\tlet team: TeamInfo | null = null\n\t\tconst { low: playAreaLow, high: playAreaHigh } = getLowHigh(this.gameOptions.playAreaRect)\n\t\tfor (const teamPadName in this.gameOptions.lobby.teamPads) {\n\t\t\tconst teamPadInfo = this.gameOptions.lobby.teamPads[teamPadName]\n\t\t\tconst { low: rectLow, high: rectHigh } = getLowHigh(teamPadInfo.rect)\n\t\t\trectLow[0] += playAreaLow[0]\n\t\t\trectLow[1] += playAreaLow[1]\n\t\t\trectLow[2] += playAreaLow[2]\n\t\t\trectHigh[0] += playAreaLow[0]\n\t\t\trectHigh[1] += playAreaLow[1]\n\t\t\trectHigh[2] += playAreaLow[2]\n\t\t\tif (api.isInsideRect([x, y, z], rectLow, rectHigh)) {\n\t\t\t\tteam = this.gameOptions.teams.find((team) => {\n\t\t\t\t\treturn team.name === teamPadName\n\t\t\t\t})\n\t\t\t\tbreak\n\t\t\t}\n\t\t}\n\t\tif (!team) {\n\t\t\treturn\n\t\t}\n\n\t\tconst oldTeam = player.requestedTeam\n\t\tif (oldTeam === team) {\n\t\t\treturn\n\t\t}\n\n\t\tlet requestCount = 0\n\t\tfor (const playerId in this.players) {\n\t\t\tconst player = this.players[playerId]\n\t\t\tif (player.requestedTeam === team) {\n\t\t\t\trequestCount++\n\t\t\t}\n\t\t}\n\n\t\tif (player.qTextId) {\n\t\t\tapi.removeFromQueue(player.qTextId)\n\t\t}\n\t\tif (requestCount >= team.maxPlayers) {\n\t\t\tif (player.requestedTeam !== team) {\n\t\t\t\tplayer.qTextId = api.queueMiddleTextLower(playerId, style(`${team.name} team is full`, this.messageColours.error), 1000)\n\t\t\t}\n\t\t\t// Unneeded, but nice sanity check\n\t\t\tthis.placeTeamPad(team.name, true)\n\t\t\treturn\n\t\t}\n\n\t\tplayer.requestedTeam = team\n\n\t\tplayer.qTextId = api.queueMiddleTextLower(playerId, style(`${team.name} team selected`, this.messageColours.success), 1000)\n\t\tif (oldTeam !== team) {\n\t\t\tif (oldTeam) {\n\t\t\t\tthis.placeTeamPad(oldTeam.name, false)\n\t\t\t}\n\t\t\tconst isFull = requestCount + 1 >= team.maxPlayers\n\t\t\tthis.placeTeamPad(team.name, isFull)\n\t\t}\n\t}\n\n\tprivate placeTeamPad(teamName: string, full: boolean) {\n\t\tconst { low: playAreaLow } = getLowHigh(this.gameOptions.playAreaRect)\n\t\tconst { rect, emptyBlock, fullBlock } = this.gameOptions.lobby.teamPads[teamName]\n\t\t// Only force load the first chunk - assumes the rest of the chunk is already loaded\n\t\tconst { low: rectLow, high: rectHigh } = getLowHigh(rect)\n\t\tfor (let x = rectLow[0] + playAreaLow[0]; x <= rectHigh[0] + playAreaLow[0]; x += 32) {\n\t\t\tfor (let y = rectLow[1] + playAreaLow[1]; y <= rectHigh[1] + playAreaLow[1]; y += 32) {\n\t\t\t\tfor (let z = rectLow[2] + playAreaLow[2]; z <= rectHigh[2] + playAreaLow[2]; z += 32) {\n\t\t\t\t\tforceLoadChunk(x, y, z, () => {\n\t\t\t\t\t\tconst endX = Math.min(x + 31, rectHigh[0] + playAreaLow[0])\n\t\t\t\t\t\tconst endY = Math.min(y + 31, rectHigh[1] + playAreaLow[1])\n\t\t\t\t\t\tconst endZ = Math.min(z + 31, rectHigh[2] + playAreaLow[2])\n\t\t\t\t\t\tfillBox([x, y, z], [endX, endY, endZ], full ? fullBlock : emptyBlock)\n\t\t\t\t\t})\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t}\n\n\tprivate placeTeamPads() {\n\t\tfor (const teamName in this.gameOptions.lobby.teamPads) {\n\t\t\tthis.placeTeamPad(teamName, false)\n\t\t}\n\t}\n}\n\n/**\n * Empties the play area outside the pasted source\'s [low, sourceHigh): every chunk of the chunk-aligned [low, high), and the\n * far faces at high, which players may build on too (setCanChangeBlockRect is inclusive). Clears one such chunk block by\n * block and copies it over the rest, as filling every leftover chunk that way could pass World Code\'s init time limit.\n */\nfunction clearPlayAreaOutsideSource(low: Pos, high: Pos, sourceHigh: Pos, isCurrent: () => boolean) {\n\tif (!(low[0] < high[0] && low[1] < high[1] && low[2] < high[2])) {\n\t\treturn\n\t}\n\tfillBox([high[0], low[1], low[2]], [high[0], high[1], high[2]], "Air")\n\tfillBox([low[0], high[1], low[2]], [high[0] - 1, high[1], high[2]], "Air")\n\tfillBox([low[0], low[1], high[2]], [high[0] - 1, high[1] - 1, high[2]], "Air")\n\n\tconst chunks: Pos[] = []\n\tfor (let x = low[0]; x < high[0]; x += 32) {\n\t\tfor (let y = low[1]; y < high[1]; y += 32) {\n\t\t\tfor (let z = low[2]; z < high[2]; z += 32) {\n\t\t\t\tif (x < sourceHigh[0] && y < sourceHigh[1] && z < sourceHigh[2]) {\n\t\t\t\t\tcontinue\n\t\t\t\t}\n\t\t\t\tchunks.push([x, y, z])\n\t\t\t}\n\t\t}\n\t}\n\tif (chunks.length === 0) {\n\t\treturn\n\t}\n\tconst clear = () => {\n\t\tif (!isCurrent()) {\n\t\t\treturn\n\t\t}\n\t\t// copyChunk skips an unloaded source: clear a loaded chunk, or wait for one (copying into an unloaded chunk works)\n\t\tconst emptyChunk = chunks.find((chunk) => {\n\t\t\treturn api.getBlock(chunk[0], chunk[1], chunk[2]) !== "Unloaded"\n\t\t})\n\t\tif (!emptyChunk) {\n\t\t\tsetTimeout(clear, 100)\n\t\t\treturn\n\t\t}\n\t\tfillBox(emptyChunk, [emptyChunk[0] + 31, emptyChunk[1] + 31, emptyChunk[2] + 31], "Air")\n\t\tfor (const chunk of chunks) {\n\t\t\tif (chunk !== emptyChunk) {\n\t\t\t\tapi.copyChunk(emptyChunk, chunk)\n\t\t\t}\n\t\t}\n\t}\n\tclear()\n}\n\nfunction fillBox(pos1: Pos, pos2: Pos, block: BlockName) {\n\t// api.setBlockRect caps at 360 blocks; slice along Z, then Y, then X so each call stays under the cap.\n\tconst maxRectVol = 360\n\tconst {\n\t\tlow: [x1, y1, z1],\n\t\thigh: [x2, y2, z2],\n\t} = getLowHigh([pos1, pos2])\n\tconst zSizeFull = z2 - z1 + 1\n\tconst zStep = Math.min(zSizeFull, maxRectVol)\n\tfor (let z = z1; z <= z2; z += zStep) {\n\t\tconst zEnd = Math.min(z2, z + zStep - 1)\n\t\tconst zSize = zEnd - z + 1\n\t\tconst yStep = Math.max(1, Math.floor(maxRectVol / zSize))\n\t\tfor (let y = y1; y <= y2; y += yStep) {\n\t\t\tconst yEnd = Math.min(y2, y + yStep - 1)\n\t\t\tconst yz = (yEnd - y + 1) * zSize\n\t\t\tconst xStep = Math.max(1, Math.floor(maxRectVol / yz))\n\t\t\tfor (let x = x1; x <= x2; x += xStep) {\n\t\t\t\tconst xEnd = Math.min(x2, x + xStep - 1)\n\t\t\t\tapi.setBlockRect([x, y, z], [xEnd, yEnd, zEnd], block)\n\t\t\t}\n\t\t}\n\t}\n}\n',
@@ -7559,148 +7559,148 @@ export const modules = {
         bundledSource: 'var __defProp = Object.defineProperty;\nvar __getOwnPropDesc = Object.getOwnPropertyDescriptor;\nvar __getOwnPropNames = Object.getOwnPropertyNames;\nvar __hasOwnProp = Object.prototype.hasOwnProperty;\nvar __defNormalProp = (obj, key, value) => key in obj ? __defProp(obj, key, { enumerable: true, configurable: true, writable: true, value }) : obj[key] = value;\nvar __export = (target, all) => {\n  for (var name in all)\n    __defProp(target, name, { get: all[name], enumerable: true });\n};\nvar __copyProps = (to, from, except, desc) => {\n  if (from && typeof from === "object" || typeof from === "function") {\n    for (let key of __getOwnPropNames(from))\n      if (!__hasOwnProp.call(to, key) && key !== except)\n        __defProp(to, key, { get: () => from[key], enumerable: !(desc = __getOwnPropDesc(from, key)) || desc.enumerable });\n  }\n  return to;\n};\nvar __toCommonJS = (mod) => __copyProps(__defProp({}, "__esModule", { value: true }), mod);\nvar __publicField = (obj, key, value) => __defNormalProp(obj, typeof key !== "symbol" ? key + "" : key, value);\n\n// world-code-plugin:index.ts\nvar index_exports = {};\n__export(index_exports, {\n  SessionBasedGame: () => SessionBasedGame2,\n  SessionBasedPlayer: () => SessionBasedPlayer,\n  createGame: () => createGame\n});\nmodule.exports = __toCommonJS(index_exports);\n\n// world-code-plugin:helpers.ts\nfunction style(msg, colour) {\n  return [{ str: msg, style: { colour } }];\n}\nfunction roundOutwardsToChunkBoundary(rect) {\n  const { low, high } = getLowHigh(rect);\n  return [\n    [Math.floor(low[0] / 32) * 32, Math.floor(low[1] / 32) * 32, Math.floor(low[2] / 32) * 32],\n    [Math.ceil(high[0] / 32) * 32, Math.ceil(high[1] / 32) * 32, Math.ceil(high[2] / 32) * 32]\n  ];\n}\nfunction getDimensions(rect) {\n  const [pos1, pos2] = rect;\n  return {\n    l: Math.abs(pos1[0] - pos2[0]),\n    w: Math.abs(pos1[1] - pos2[1]),\n    h: Math.abs(pos1[2] - pos2[2])\n  };\n}\nfunction getLowHigh(rect) {\n  const [pos1, pos2] = rect;\n  return {\n    low: [Math.min(pos1[0], pos2[0]), Math.min(pos1[1], pos2[1]), Math.min(pos1[2], pos2[2])],\n    high: [Math.max(pos1[0], pos2[0]), Math.max(pos1[1], pos2[1]), Math.max(pos1[2], pos2[2])]\n  };\n}\nfunction getSourceRect(source) {\n  if (source.schematic !== void 0) {\n    return roundOutwardsToChunkBoundary([[0, 0, 0], api.getSchematicDimensions(source.schematic)]);\n  }\n  return roundOutwardsToChunkBoundary(source.rect);\n}\nfunction preloadRect(rect) {\n  const { low: mapLow, high: mapHigh } = getLowHigh(rect);\n  for (let x = mapLow[0]; x < mapHigh[0]; x += 32) {\n    for (let y = mapLow[1]; y < mapHigh[1]; y += 32) {\n      for (let z = mapLow[2]; z < mapHigh[2]; z += 32) {\n        api.getBlock(x, y, z);\n      }\n    }\n  }\n}\nfunction numToTwoDigStr(n) {\n  return (n < 10 ? "0" : "") + n;\n}\nfunction displayMs(ms) {\n  const totalS = Math.ceil(ms / 1e3);\n  const hours = Math.floor(totalS / 3600);\n  const min = Math.floor(totalS % 3600 / 60);\n  const sec = Math.floor(totalS % 60);\n  if (hours > 0) {\n    return `${hours}:${numToTwoDigStr(min)}:${numToTwoDigStr(sec)}`;\n  }\n  return `${min}:${numToTwoDigStr(sec)}`;\n}\n\n// world-code-plugin:SessionBasedPlayer.ts\nvar SPECTATOR_OPACITY = 0.5;\nvar SessionBasedPlayer = class {\n  constructor(playerId, game2) {\n    __publicField(this, "playerId", playerId);\n    __publicField(this, "game", game2);\n    __publicField(this, "isSpectating", true);\n    __publicField(this, "team", null);\n    __publicField(this, "requestedTeam", null);\n    __publicField(this, "qTextId", null);\n    api.setPlayerGamemode(this.playerId, "survival");\n    this.startSpectating();\n    this.spawn();\n  }\n  spawn() {\n    const spawnPosition = this.onRespawnRequest();\n    if (spawnPosition) {\n      api.setPosition(this.playerId, spawnPosition);\n    }\n  }\n  /**\n   * Sets the player as playing the game, setting their health, shields, and other settings.\n   * Automatically called at the start of a game for players assigned to a team.\n   */\n  startPlaying() {\n    this.isSpectating = false;\n    const maxHealth = api.getClientOption(this.playerId, "maxHealth");\n    api.setHealth(this.playerId, maxHealth);\n    if (api.getHealth(this.playerId) !== null) {\n      api.setShieldAmount(this.playerId, api.getClientOption(this.playerId, "initialShield"));\n    }\n    api.setClientOptions(this.playerId, {\n      initialHealth: maxHealth,\n      creative: false,\n      canAltAction: true,\n      canChange: false,\n      useFullInventory: true,\n      cantBreakError: "",\n      cantBuildError: [{ str: { translationKey: "general:cantBuildHere" } }],\n      canPickUpItems: true,\n      autoRespawn: true,\n      secsToRespawn: 5,\n      respawnButtonText: "sessionBasedGame:spectate",\n      usePlayAgainButton: true\n    });\n    this.updateOtherEntitySettings(false);\n    api.setCanChangeBlockRect(this.playerId, ...this.game.gameOptions.playAreaRect);\n    if (this.team) {\n      api.setTargetedPlayerSettingForEveryone(this.playerId, "killfeedColour", this.team.colour, true);\n      api.setTargetedPlayerSettingForEveryone(this.playerId, "colorInLobbyLeaderboard", this.team.colour, true);\n    }\n    this.spawn();\n  }\n  /**\n   * Sets the player as spectating the game, resetting their health, shields, and other settings.\n   * Automatically called at the start of a game for players not assigned to a team.\n   * Call this function to turn a player into a spectator (for example, once they die).\n   */\n  startSpectating() {\n    this.isSpectating = true;\n    this.team = null;\n    const isBeforeGame = this.game.gamePhase === "beforeGame";\n    api.setClientOptions(this.playerId, {\n      creative: !isBeforeGame,\n      useFullInventory: false,\n      canAltAction: isBeforeGame,\n      canChange: false,\n      cantBreakError: [\n        { str: { translationKey: "sessionBasedGame:cantChangeBlocksWhileSpectating" }, style: { colour: this.game.messageColours.error } }\n      ],\n      cantBuildError: [\n        { str: { translationKey: "sessionBasedGame:cantChangeBlocksWhileSpectating" }, style: { colour: this.game.messageColours.error } }\n      ],\n      canPickUpItems: true,\n      autoRespawn: false,\n      secsToRespawn: 3,\n      respawnButtonText: isBeforeGame ? "general:respawn" : "sessionBasedGame:spectate",\n      usePlayAgainButton: true\n    });\n    api.setEveryoneSettingForPlayer(this.playerId, "canSee", true);\n    this.updateOtherEntitySettings(true);\n    api.resetCanChangeBlockRect(this.playerId, ...this.game.gameOptions.playAreaRect);\n    for (const effect of api.getEffects(this.playerId)) {\n      api.removeEffect(this.playerId, effect);\n    }\n    api.clearInventory(this.playerId);\n    this.game.checkWin();\n  }\n  updateOtherEntitySettings(isSpectating) {\n    const fadeSpectators = this.game.spectatorsAreFaded();\n    for (const player of this.game.getPlayers()) {\n      const canAttack = !isSpectating && !player.isSpectating && (this.playerId === player.playerId || this.team !== player.team);\n      api.setOtherEntitySetting(this.playerId, player.playerId, "canAttack", canAttack);\n      api.setOtherEntitySetting(player.playerId, this.playerId, "canAttack", canAttack);\n      api.setOtherEntitySetting(this.playerId, player.playerId, "canSee", isSpectating || !player.isSpectating);\n      api.setOtherEntitySetting(player.playerId, this.playerId, "canSee", player.isSpectating || !isSpectating);\n      api.setOtherEntitySetting(player.playerId, this.playerId, "opacity", fadeSpectators && isSpectating ? SPECTATOR_OPACITY : 1);\n      if (player.playerId !== this.playerId && fadeSpectators && player.isSpectating) {\n        api.setOtherEntitySetting(this.playerId, player.playerId, "opacity", SPECTATOR_OPACITY);\n      }\n    }\n  }\n  onMessage() {\n    if (this.game.gamePhase === "beforeGame") {\n      return void 0;\n    }\n    const team = this.team;\n    if (!team) {\n      return [\n        style("[", this.game.messageColours.info),\n        style({ translationKey: "sessionBasedGame:spectator" }, this.game.messageColours.info),\n        style("]", this.game.messageColours.info)\n      ];\n    }\n    return [style("[", team.colour), style(team.name, team.colour), style("]", team.colour)];\n  }\n  onRespawnRequest() {\n    let spawnArea;\n    if (this.team && this.game.map?.teams[this.team.name]) {\n      spawnArea = this.game.map.teams[this.team.name];\n    } else if (this.game.gameOptions.lobby) {\n      spawnArea = this.game.gameOptions.lobby;\n    } else {\n      return void 0;\n    }\n    const { spawn, spawnFacing } = spawnArea;\n    const { low: playAreaLow } = getLowHigh(this.game.gameOptions.playAreaRect);\n    const playAreaSpawn = [playAreaLow[0] + spawn[0] + 0.5, playAreaLow[1] + spawn[1] + 0.5, playAreaLow[2] + spawn[2] + 0.5];\n    api.setVelocity(this.playerId, 0, 0, 0);\n    api.setCameraDirection(this.playerId, spawnFacing);\n    return playAreaSpawn;\n  }\n  /**\n   * Gets the position of the player relative to the play area.\n   * @returns The position of the player relative to the play area.\n   */\n  getPositionInPlayArea() {\n    const { low: playAreaLow } = getLowHigh(this.game.gameOptions.playAreaRect);\n    const position = api.getPosition(this.playerId);\n    return [position[0] - playAreaLow[0], position[1] - playAreaLow[1], position[2] - playAreaLow[2]];\n  }\n};\n\n// world-code-plugin:MapVoter.ts\nvar import_helpers2 = require("@plugins/helpers");\nvar MAP_VOTING_CATEGORY = "__SBG_MAP_VOTING__";\nvar MAP_VOTING_ITEM_PREFIX = "__SBG_MAP_";\nvar MAP_OPTION_COUNT = 4;\nvar MapVoter = class {\n  constructor(maps, players) {\n    __publicField(this, "maps", maps);\n    __publicField(this, "players", players);\n    __publicField(this, "possibleMapOptions", []);\n    __publicField(this, "mapVotes", {});\n    __publicField(this, "mapVotingActive", false);\n  }\n  createMapVoting() {\n    if (this.mapVotingActive) {\n      return;\n    }\n    this.mapVotingActive = true;\n    api.configureShopCategory(MAP_VOTING_CATEGORY, {\n      customTitle: "Map Voting",\n      sortPriority: 0.5\n    });\n    for (const map of this.possibleMapOptions) {\n      api.deleteShopItem(MAP_VOTING_CATEGORY, `${MAP_VOTING_ITEM_PREFIX}${map.name}`);\n    }\n    const possibleOptions = this.maps.slice();\n    (0, import_helpers2.shuffleArray)(possibleOptions);\n    this.possibleMapOptions = possibleOptions.slice(0, MAP_OPTION_COUNT);\n    for (const map of this.possibleMapOptions) {\n      api.createShopItem(MAP_VOTING_CATEGORY, `${MAP_VOTING_ITEM_PREFIX}${map.name}`, {\n        image: map.icon,\n        customTitle: map.name,\n        canBuy: true,\n        buyButtonText: "Votes: 0"\n      });\n    }\n    (0, import_helpers2.setTimeout)(() => {\n      for (const playerId in this.players) {\n        api.openShop(playerId, false, MAP_VOTING_CATEGORY);\n      }\n    }, 100);\n  }\n  onMapVote(playerId, categoryKey, shopItemKey) {\n    if (categoryKey !== MAP_VOTING_CATEGORY) {\n      return;\n    }\n    if (!this.mapVotingActive) {\n      return;\n    }\n    if (!shopItemKey.startsWith(MAP_VOTING_ITEM_PREFIX)) {\n      return;\n    }\n    const mapName = shopItemKey.replace(MAP_VOTING_ITEM_PREFIX, "");\n    if (!this.possibleMapOptions.some((map) => {\n      return map.name === mapName;\n    })) {\n      return;\n    }\n    const hadVotedBefore = !!this.mapVotes[playerId];\n    this.mapVotes[playerId] = mapName;\n    this.updateMapVotingForPlayer(playerId);\n    this.updateMapCountsForEveryone();\n    if (!hadVotedBefore) {\n      api.openShop(playerId, true);\n    }\n  }\n  onPlayerJoin(playerId) {\n    if (!this.mapVotingActive) {\n      return;\n    }\n    this.updateMapVotingForPlayer(playerId);\n    (0, import_helpers2.setTimeout)(\n      () => {\n        api.openShop(playerId, false, MAP_VOTING_CATEGORY);\n      },\n      100,\n      playerId\n    );\n  }\n  onPlayerLeave(playerId) {\n    if (!this.mapVotingActive) {\n      return;\n    }\n    delete this.mapVotes[playerId];\n    this.updateMapCountsForEveryone();\n  }\n  updateMapCountsForEveryone() {\n    for (const map of this.possibleMapOptions) {\n      const votes = Object.values(this.mapVotes).filter((v) => {\n        return v === map.name;\n      }).length;\n      api.updateShopItem(MAP_VOTING_CATEGORY, `${MAP_VOTING_ITEM_PREFIX}${map.name}`, {\n        buyButtonText: `Votes: ${votes}`\n      });\n    }\n  }\n  updateMapVotingForPlayer(playerId) {\n    api.configureShopCategoryForPlayer(playerId, MAP_VOTING_CATEGORY, {\n      redDot: !this.mapVotes[playerId]\n    });\n    for (const map of this.possibleMapOptions) {\n      api.updateShopItemForPlayer(playerId, MAP_VOTING_CATEGORY, `${MAP_VOTING_ITEM_PREFIX}${map.name}`, {\n        canBuy: this.mapVotes[playerId] !== map.name,\n        isSelected: this.mapVotes[playerId] === map.name\n      });\n    }\n  }\n  endMapVoting() {\n    if (!this.mapVotingActive) {\n      return;\n    }\n    this.mapVotingActive = false;\n    for (const map of this.possibleMapOptions) {\n      api.deleteShopItem(MAP_VOTING_CATEGORY, `${MAP_VOTING_ITEM_PREFIX}${map.name}`);\n    }\n    this.possibleMapOptions = [];\n    this.mapVotes = {};\n  }\n  chooseMap() {\n    if (!this.mapVotingActive) {\n      return null;\n    }\n    const votedPlayers = Object.keys(this.mapVotes);\n    if (votedPlayers.length === 0) {\n      return (0, import_helpers2.getRandomItem)(this.possibleMapOptions);\n    }\n    const randomPlayer = (0, import_helpers2.getRandomItem)(votedPlayers);\n    const choice = this.mapVotes[randomPlayer];\n    return this.maps.find((map) => {\n      return map.name === choice;\n    });\n  }\n};\n\n// world-code-plugin:SessionBasedGame.ts\nvar import_helpers4 = require("@plugins/helpers");\nvar SessionBasedGame2 = class {\n  constructor(gameOptions) {\n    __publicField(this, "gameOptions", gameOptions);\n    __publicField(this, "gamePhase", "beforeGame");\n    __publicField(this, "startingRound", false);\n    __publicField(this, "players", {});\n    __publicField(this, "map", null);\n    __publicField(this, "gameStartTime", 0);\n    __publicField(this, "startGameAt", Infinity);\n    __publicField(this, "endGameAt", Infinity);\n    __publicField(this, "mapVoter");\n    /** Bumped by each loadMap, so a paste or clear still waiting on a chunk to load can\'t overwrite the next map */\n    __publicField(this, "mapLoadGeneration", 0);\n    __publicField(this, "messageColours", {\n      error: "#ff0000",\n      success: "#00ff00",\n      info: "#ffffff"\n    });\n    this.mapVoter = new MapVoter(this.gameOptions.maps, this.players);\n    this.resetGame(false);\n    (0, import_helpers4.setInterval)(() => {\n      this.sendRightInfoText();\n    }, 1e3);\n  }\n  get playersForFullLobby() {\n    return this.gameOptions.teams.reduce((a, b) => {\n      return a + b.maxPlayers;\n    }, 0);\n  }\n  get playerCount() {\n    return Object.keys(this.players).length;\n  }\n  /**\n   * Gets the player object for a given player ID.\n   * @param playerId The player ID to get the player for\n   */\n  getPlayer(playerId) {\n    return this.players[playerId];\n  }\n  /**\n   * Gets all the players in the game, including spectators.\n   * @returns An iterator of all the players in the game.\n   */\n  *getPlayers() {\n    for (const playerId in this.players) {\n      yield this.players[playerId];\n    }\n  }\n  getStartingInText() {\n    if (this.gamePhase !== "beforeGame") {\n      return [];\n    }\n    const timeLeft = this.startGameAt - api.now();\n    if (timeLeft < 0) {\n      return [];\n    }\n    return [\n      ...style({ translationKey: "sessionBasedGame:startingIn" }, this.messageColours.info),\n      " ",\n      ...style(`${displayMs(timeLeft)}`, timeLeft < 1e4 ? this.messageColours.success : this.messageColours.info)\n    ];\n  }\n  /**\n   * Gives all players coloured armour based on their team name. Spectators will get black armour.\n   * If their team name is not a valid colour, they will be skipped.\n   */\n  giveColouredArmourToEveryone() {\n    for (const playerId in this.players) {\n      const player = this.players[playerId];\n      const prefix = player.team ? player.team.name : "Black";\n      try {\n        api.setItemSlot(playerId, 46, `${prefix} Wood Helmet`);\n        api.setItemSlot(playerId, 47, `${prefix} Wood Chestplate`);\n        api.setItemSlot(playerId, 48, `${prefix} Wood Gauntlets`);\n        api.setItemSlot(playerId, 49, `${prefix} Wood Leggings`);\n        api.setItemSlot(playerId, 50, `${prefix} Wood Boots`);\n      } catch (e) {\n        api.log(`Error giving coloured armour to player ${playerId}: ${e}`);\n      }\n    }\n  }\n  onPlayerJoin(playerId) {\n    this.players[playerId] = new this.gameOptions.playerConstructor(playerId, this);\n    this.mapVoter.onPlayerJoin(playerId);\n    this.updateTimeTillStart();\n  }\n  onPlayerLeave(playerId) {\n    if (!this.players[playerId]) {\n      return;\n    }\n    if (this.gamePhase === "beforeGame") {\n      const requestedTeam = this.players[playerId].requestedTeam;\n      if (requestedTeam) {\n        this.placeTeamPad(requestedTeam.name, false);\n      }\n    }\n    delete this.players[playerId];\n    this.checkWin();\n    this.mapVoter.onPlayerLeave(playerId);\n  }\n  onPlayerDie(playerId) {\n    this.checkWin();\n  }\n  checkWin() {\n    if (this.gamePhase !== "inGame") {\n      return;\n    }\n    const teamsAlive = this.getTeamsAlive();\n    if (teamsAlive.length === 1) {\n      this.makeTeamWin(teamsAlive[0]);\n    }\n  }\n  onPlayerChat(playerId, message) {\n    return this.players[playerId].onMessage();\n  }\n  onPlayerBoughtShopItem(playerId, categoryKey, itemKey) {\n    this.mapVoter.onMapVote(playerId, categoryKey, itemKey);\n  }\n  /**\n   * A match\'s spectators may not hit mobs: each new mob turns every player\'s canAttack on for it, so the spectator\'s own\n   * canAttack settings can\'t stop them. Lobby players, who also carry isSpectating, still may.\n   */\n  onPlayerDamagingMob(playerId) {\n    if (this.gamePhase !== "beforeGame" && this.players[playerId]?.isSpectating) {\n      return "preventDamage";\n    }\n    return void 0;\n  }\n  tick() {\n    this.checkGameTransition();\n  }\n  getTeamsAlive() {\n    const teamsAlive = [];\n    for (const playerId in this.players) {\n      const player = this.players[playerId];\n      if (player.team && !teamsAlive.includes(player.team)) {\n        teamsAlive.push(player.team);\n      }\n    }\n    return teamsAlive;\n  }\n  updateTimeTillStart() {\n    if (this.gamePhase === "beforeGame" && this.playerCount >= this.playersForFullLobby) {\n      this.setStartGame(this.gameOptions.fullLobbyStartInSecs);\n    }\n  }\n  setStartGame(startInSecs) {\n    const newStartAt = api.now() + startInSecs * 1e3;\n    this.startGameAt = Math.min(this.startGameAt, newStartAt);\n    api.broadcastMessage(style(`Starting in ${startInSecs}s...`, this.messageColours.info));\n  }\n  checkGameTransition() {\n    if (this.gamePhase === "beforeGame") {\n      const timeLeft = this.startGameAt - api.now();\n      if (timeLeft < 0) {\n        if (this.playerCount < 2) {\n          api.broadcastMessage(style("Not enough players to start game", this.messageColours.error));\n          this.startGameAt = Infinity;\n          this.setStartGame(this.gameOptions.emptyLobbyStartInSecs);\n        } else {\n          this.startGame();\n        }\n        return;\n      } else if (timeLeft < 5e3) {\n        const secsLeft = Math.ceil(timeLeft / 1e3);\n        for (const playerId in this.players) {\n          api.setClientOption(playerId, "middleTextUpper", style(`Game starts in ${secsLeft} seconds`, this.messageColours.info));\n        }\n      } else {\n        for (const playerId in this.players) {\n          api.setClientOption(playerId, "middleTextUpper", []);\n        }\n      }\n    }\n    if (this.gamePhase === "gameFinished") {\n      const timeLeft = this.endGameAt - api.now();\n      if (timeLeft < 0) {\n        this.resetGame(true);\n      } else if (timeLeft < 5e3) {\n        const secsLeft = Math.ceil(timeLeft / 1e3);\n        for (const playerId in this.players) {\n          api.setClientOption(playerId, "middleTextUpper", style(`Game ends in ${secsLeft} seconds`, this.messageColours.info));\n        }\n      }\n    }\n  }\n  sendRightInfoText() {\n    for (const playerId in this.players) {\n      const rightInfoText = this.gameOptions.getRightInfoText(this.players[playerId]);\n      if (rightInfoText) {\n        api.setClientOption(playerId, "RightInfoText", rightInfoText);\n      }\n    }\n  }\n  loadMap(source) {\n    const rect = getSourceRect(source);\n    const mapDimensions = getDimensions(rect);\n    const { low: mapLow } = getLowHigh(rect);\n    const { low: playAreaLow, high: playAreaHigh } = getLowHigh(this.gameOptions.playAreaRect);\n    const generation = ++this.mapLoadGeneration;\n    const isCurrent = () => {\n      return generation === this.mapLoadGeneration;\n    };\n    for (let x = 0; x < mapDimensions.l; x += 32) {\n      for (let y = 0; y < mapDimensions.w; y += 32) {\n        for (let z = 0; z < mapDimensions.h; z += 32) {\n          const mapChunkPos = [mapLow[0] + x, mapLow[1] + y, mapLow[2] + z];\n          const playAreaChunkPos = [playAreaLow[0] + x, playAreaLow[1] + y, playAreaLow[2] + z];\n          if (source.schematic !== void 0) {\n            api.setChunkAsSchematic(source.schematic, mapChunkPos, playAreaChunkPos);\n          } else {\n            (0, import_helpers4.forceLoadChunk)(mapChunkPos[0], mapChunkPos[1], mapChunkPos[2], () => {\n              if (isCurrent()) {\n                api.copyChunk(mapChunkPos, playAreaChunkPos);\n              }\n            });\n          }\n        }\n      }\n    }\n    const mapEnd = [playAreaLow[0] + mapDimensions.l, playAreaLow[1] + mapDimensions.w, playAreaLow[2] + mapDimensions.h];\n    clearPlayAreaOutsideSource(playAreaLow, playAreaHigh, mapEnd, isCurrent);\n  }\n  startGame() {\n    api.setMaxPlayers(1, this.playersForFullLobby + this.gameOptions.maxSpectators);\n    this.assignTeams();\n    this.map = null;\n    if (this.gameOptions.mapVotingEnabled) {\n      this.map = this.mapVoter.chooseMap();\n      this.mapVoter.endMapVoting();\n    }\n    if (!this.map) {\n      this.map = (0, import_helpers4.getRandomItem)(this.gameOptions.maps);\n    }\n    this.startingRound = true;\n    try {\n      for (const playerId in this.players) {\n        api.setClientOption(playerId, "middleTextUpper", []);\n        if (this.players[playerId].team) {\n          this.players[playerId].startPlaying();\n        } else {\n          this.players[playerId].startSpectating();\n        }\n      }\n      this.loadMap(this.map.source);\n      this.gameStartTime = api.now();\n      this.gamePhase = "inGame";\n    } finally {\n      this.startingRound = false;\n    }\n    this.gameOptions.onStart();\n  }\n  /**\n   * Whether spectators should render faded. gamePhase can\'t be read directly: it only flips to\n   * "inGame" once startGame() has started every player, and the sit-out spectators it makes\n   * along the way need fading too.\n   */\n  spectatorsAreFaded() {\n    return this.startingRound || this.gamePhase === "inGame";\n  }\n  assignTeams() {\n    const teamCounts = Object.fromEntries(\n      this.gameOptions.teams.map((team) => {\n        return [team.name, 0];\n      })\n    );\n    const requestedPlayers = [];\n    const unrequestedPlayers = [];\n    for (const playerId in this.players) {\n      const player = this.players[playerId];\n      if (player.requestedTeam) {\n        requestedPlayers.push(playerId);\n      } else {\n        unrequestedPlayers.push(playerId);\n      }\n    }\n    (0, import_helpers4.shuffleArray)(unrequestedPlayers);\n    const playerIds = [...requestedPlayers, ...unrequestedPlayers];\n    for (const playerId of playerIds) {\n      const player = this.players[playerId];\n      if (player.requestedTeam) {\n        player.team = player.requestedTeam;\n        teamCounts[player.requestedTeam.name]++;\n        continue;\n      }\n      let smallestTeamPlayers = Infinity;\n      let smallestTeam = null;\n      for (const team of this.gameOptions.teams) {\n        const numOnTeam = teamCounts[team.name];\n        if (numOnTeam < smallestTeamPlayers && numOnTeam < team.maxPlayers) {\n          smallestTeamPlayers = numOnTeam;\n          smallestTeam = team;\n        }\n      }\n      if (smallestTeam === null) {\n        continue;\n      }\n      this.players[playerId].team = smallestTeam;\n      teamCounts[smallestTeam.name]++;\n    }\n  }\n  /**\n   * Manually sets a team to win the game. Will begin the game reset timer to restart the game.#\n   * Automatically called when there is only one team left.\n   * @param winningTeam - The team object that won the game.\n   */\n  makeTeamWin(winningTeam) {\n    if (this.gamePhase !== "inGame") {\n      return;\n    }\n    this.gamePhase = "gameFinished";\n    this.gameOptions.onFinish(winningTeam);\n    this.endGameAt = api.now() + this.gameOptions.gameResetInSecs * 1e3;\n  }\n  resetGame(restart) {\n    this.gamePhase = "beforeGame";\n    this.startGameAt = Infinity;\n    this.endGameAt = Infinity;\n    for (const playerId in this.players) {\n      const player = this.players[playerId];\n      player.startSpectating();\n      player.requestedTeam = null;\n      if (restart) {\n        api.killLifeform(playerId);\n      }\n    }\n    api.setMaxPlayers(this.playersForFullLobby, this.playersForFullLobby + this.gameOptions.maxSpectators);\n    this.loadMap(this.gameOptions.lobby.source);\n    if (this.gameOptions.lobby.teamPads) {\n      this.placeTeamPads();\n    }\n    this.setStartGame(this.gameOptions.emptyLobbyStartInSecs);\n    if (this.gameOptions.mapVotingEnabled) {\n      this.mapVoter.createMapVoting();\n    }\n  }\n  onBlockStandStart(playerId, x, y, z, blockName) {\n    if (!this.gameOptions.lobby.teamPads) {\n      return;\n    }\n    if (this.gamePhase !== "beforeGame") {\n      return;\n    }\n    const player = this.players[playerId];\n    let team = null;\n    const { low: playAreaLow, high: playAreaHigh } = getLowHigh(this.gameOptions.playAreaRect);\n    for (const teamPadName in this.gameOptions.lobby.teamPads) {\n      const teamPadInfo = this.gameOptions.lobby.teamPads[teamPadName];\n      const { low: rectLow, high: rectHigh } = getLowHigh(teamPadInfo.rect);\n      rectLow[0] += playAreaLow[0];\n      rectLow[1] += playAreaLow[1];\n      rectLow[2] += playAreaLow[2];\n      rectHigh[0] += playAreaLow[0];\n      rectHigh[1] += playAreaLow[1];\n      rectHigh[2] += playAreaLow[2];\n      if (api.isInsideRect([x, y, z], rectLow, rectHigh)) {\n        team = this.gameOptions.teams.find((team2) => {\n          return team2.name === teamPadName;\n        });\n        break;\n      }\n    }\n    if (!team) {\n      return;\n    }\n    const oldTeam = player.requestedTeam;\n    if (oldTeam === team) {\n      return;\n    }\n    let requestCount = 0;\n    for (const playerId2 in this.players) {\n      const player2 = this.players[playerId2];\n      if (player2.requestedTeam === team) {\n        requestCount++;\n      }\n    }\n    if (player.qTextId) {\n      api.removeFromQueue(player.qTextId);\n    }\n    if (requestCount >= team.maxPlayers) {\n      if (player.requestedTeam !== team) {\n        player.qTextId = api.queueMiddleTextLower(playerId, style(`${team.name} team is full`, this.messageColours.error), 1e3);\n      }\n      this.placeTeamPad(team.name, true);\n      return;\n    }\n    player.requestedTeam = team;\n    player.qTextId = api.queueMiddleTextLower(playerId, style(`${team.name} team selected`, this.messageColours.success), 1e3);\n    if (oldTeam !== team) {\n      if (oldTeam) {\n        this.placeTeamPad(oldTeam.name, false);\n      }\n      const isFull = requestCount + 1 >= team.maxPlayers;\n      this.placeTeamPad(team.name, isFull);\n    }\n  }\n  placeTeamPad(teamName, full) {\n    const { low: playAreaLow } = getLowHigh(this.gameOptions.playAreaRect);\n    const { rect, emptyBlock, fullBlock } = this.gameOptions.lobby.teamPads[teamName];\n    const { low: rectLow, high: rectHigh } = getLowHigh(rect);\n    for (let x = rectLow[0] + playAreaLow[0]; x <= rectHigh[0] + playAreaLow[0]; x += 32) {\n      for (let y = rectLow[1] + playAreaLow[1]; y <= rectHigh[1] + playAreaLow[1]; y += 32) {\n        for (let z = rectLow[2] + playAreaLow[2]; z <= rectHigh[2] + playAreaLow[2]; z += 32) {\n          (0, import_helpers4.forceLoadChunk)(x, y, z, () => {\n            const endX = Math.min(x + 31, rectHigh[0] + playAreaLow[0]);\n            const endY = Math.min(y + 31, rectHigh[1] + playAreaLow[1]);\n            const endZ = Math.min(z + 31, rectHigh[2] + playAreaLow[2]);\n            fillBox([x, y, z], [endX, endY, endZ], full ? fullBlock : emptyBlock);\n          });\n        }\n      }\n    }\n  }\n  placeTeamPads() {\n    for (const teamName in this.gameOptions.lobby.teamPads) {\n      this.placeTeamPad(teamName, false);\n    }\n  }\n};\nfunction clearPlayAreaOutsideSource(low, high, sourceHigh, isCurrent) {\n  if (!(low[0] < high[0] && low[1] < high[1] && low[2] < high[2])) {\n    return;\n  }\n  fillBox([high[0], low[1], low[2]], [high[0], high[1], high[2]], "Air");\n  fillBox([low[0], high[1], low[2]], [high[0] - 1, high[1], high[2]], "Air");\n  fillBox([low[0], low[1], high[2]], [high[0] - 1, high[1] - 1, high[2]], "Air");\n  const chunks = [];\n  for (let x = low[0]; x < high[0]; x += 32) {\n    for (let y = low[1]; y < high[1]; y += 32) {\n      for (let z = low[2]; z < high[2]; z += 32) {\n        if (x < sourceHigh[0] && y < sourceHigh[1] && z < sourceHigh[2]) {\n          continue;\n        }\n        chunks.push([x, y, z]);\n      }\n    }\n  }\n  if (chunks.length === 0) {\n    return;\n  }\n  const clear = () => {\n    if (!isCurrent()) {\n      return;\n    }\n    const emptyChunk = chunks.find((chunk) => {\n      return api.getBlock(chunk[0], chunk[1], chunk[2]) !== "Unloaded";\n    });\n    if (!emptyChunk) {\n      (0, import_helpers4.setTimeout)(clear, 100);\n      return;\n    }\n    fillBox(emptyChunk, [emptyChunk[0] + 31, emptyChunk[1] + 31, emptyChunk[2] + 31], "Air");\n    for (const chunk of chunks) {\n      if (chunk !== emptyChunk) {\n        api.copyChunk(emptyChunk, chunk);\n      }\n    }\n  };\n  clear();\n}\nfunction fillBox(pos1, pos2, block) {\n  const maxRectVol = 360;\n  const {\n    low: [x1, y1, z1],\n    high: [x2, y2, z2]\n  } = getLowHigh([pos1, pos2]);\n  const zSizeFull = z2 - z1 + 1;\n  const zStep = Math.min(zSizeFull, maxRectVol);\n  for (let z = z1; z <= z2; z += zStep) {\n    const zEnd = Math.min(z2, z + zStep - 1);\n    const zSize = zEnd - z + 1;\n    const yStep = Math.max(1, Math.floor(maxRectVol / zSize));\n    for (let y = y1; y <= y2; y += yStep) {\n      const yEnd = Math.min(y2, y + yStep - 1);\n      const yz = (yEnd - y + 1) * zSize;\n      const xStep = Math.max(1, Math.floor(maxRectVol / yz));\n      for (let x = x1; x <= x2; x += xStep) {\n        const xEnd = Math.min(x2, x + xStep - 1);\n        api.setBlockRect([x, y, z], [xEnd, yEnd, zEnd], block);\n      }\n    }\n  }\n}\n\n// world-code-plugin:index.ts\nvar game = null;\nonPlayerJoin = (playerId) => {\n  game?.onPlayerJoin(playerId);\n};\nonPlayerLeave = (playerId) => {\n  game?.onPlayerLeave(playerId);\n};\ntick = () => {\n  game?.tick();\n};\nonPlayerChat = (playerId, message) => {\n  return game?.onPlayerChat(playerId, message);\n};\nonMobKilledPlayer = (mobId, playerId) => {\n  game?.onPlayerDie(playerId);\n};\nonPlayerKilledOtherPlayer = (killerId, victimId) => {\n  game?.onPlayerDie(victimId);\n};\nonRespawnRequest = (playerId) => {\n  return game?.getPlayer(playerId)?.onRespawnRequest();\n};\nonPlayerDamagingMob = (playerId) => {\n  return game?.onPlayerDamagingMob(playerId);\n};\nonPlayerBoughtShopItem = (playerId, categoryKey, itemKey) => {\n  game?.onPlayerBoughtShopItem(playerId, categoryKey, itemKey);\n};\nonBlockStandStart = (playerId, x, y, z, blockName) => {\n  game?.onBlockStandStart(playerId, x, y, z, blockName);\n};\nfunction createGame(opts) {\n  if (game) {\n    throw new Error("Game already setup");\n  }\n  if (opts.maps.length === 0) {\n    throw new Error("No maps provided");\n  }\n  if (opts.teams.length < 2) {\n    throw new Error(`At least 2 teams are required (got ${opts.teams.length})`);\n  }\n  for (const team of opts.teams) {\n    if (team.maxPlayers < 1) {\n      throw new Error(`Team ${team.name} max players must be at least 1`);\n    }\n  }\n  opts.playAreaRect = roundOutwardsToChunkBoundary(opts.playAreaRect);\n  const playAreaDimensions = getDimensions(opts.playAreaRect);\n  preloadRect(opts.playAreaRect);\n  const newMaps = [];\n  for (const map of opts.maps) {\n    const newMap = {\n      ...map,\n      source: map.source.schematic !== void 0 ? map.source : { ...map.source, rect: roundOutwardsToChunkBoundary(map.source.rect) }\n    };\n    const mapDimensions = getDimensions(getSourceRect(newMap.source));\n    if (mapDimensions.l > playAreaDimensions.l || mapDimensions.w > playAreaDimensions.w || mapDimensions.h > playAreaDimensions.h) {\n      throw new Error(`Map ${map.name} is too large for play area`);\n    }\n    if (newMap.source.schematic === void 0) {\n      preloadRect(newMap.source.rect);\n    }\n    newMaps.push(newMap);\n  }\n  opts.maps = newMaps;\n  opts.lobby = {\n    ...opts.lobby,\n    source: opts.lobby.source.schematic !== void 0 ? opts.lobby.source : { ...opts.lobby.source, rect: roundOutwardsToChunkBoundary(opts.lobby.source.rect) }\n  };\n  const lobbyDimensions = getDimensions(getSourceRect(opts.lobby.source));\n  if (lobbyDimensions.l > playAreaDimensions.l || lobbyDimensions.w > playAreaDimensions.w || lobbyDimensions.h > playAreaDimensions.h) {\n    throw new Error(`Lobby is too large for play area`);\n  }\n  if (opts.lobby.source.schematic === void 0) {\n    preloadRect(opts.lobby.source.rect);\n  }\n  const newGame = new SessionBasedGame2({\n    ...defaultSessionBasedGameSetupOptions,\n    ...opts\n  });\n  game = newGame;\n  return newGame;\n}\nvar defaultSessionBasedGameSetupOptions = {\n  maxSpectators: 10,\n  emptyLobbyStartInSecs: 60,\n  fullLobbyStartInSecs: 10,\n  gameResetInSecs: 10,\n  mapVotingEnabled: false,\n  onStart: () => {\n    api.broadcastMessage(style("Game started", game?.messageColours.success));\n  },\n  onFinish: (winningTeam) => {\n    api.broadcastMessage(style(`${winningTeam.name} won the game`, winningTeam.colour));\n  },\n  getRightInfoText: (player) => {\n    return game?.getStartingInText();\n  },\n  playerConstructor: SessionBasedPlayer\n};\n',
         types: 'import * as _bloxd from \'@bloxd\';\nimport { PlayerId, CustomTextStyling, BlockName, ChatTags, Pos, RecursiveReadonly } from \'@bloxd\';\n\ndeclare class SessionBasedGame<TeamInfo extends BaseTeamInfo, MapInfo extends BaseMapInfo<TeamInfo>, Player extends SessionBasedPlayer<TeamInfo, MapInfo>> {\n    readonly gameOptions: Required<SessionBasedGameSetupOptions<TeamInfo, MapInfo, Player>>;\n    gamePhase: "beforeGame" | "inGame" | "gameFinished";\n    private startingRound;\n    private players;\n    map: MapInfo | null;\n    private gameStartTime;\n    private startGameAt;\n    private endGameAt;\n    private mapVoter;\n    /** Bumped by each loadMap, so a paste or clear still waiting on a chunk to load can\'t overwrite the next map */\n    private mapLoadGeneration;\n    messageColours: {\n        error: string;\n        success: string;\n        info: string;\n    };\n    private get playersForFullLobby();\n    private get playerCount();\n    constructor(gameOptions: Required<SessionBasedGameSetupOptions<TeamInfo, MapInfo, Player>>);\n    /**\n     * Gets the player object for a given player ID.\n     * @param playerId The player ID to get the player for\n     */\n    getPlayer(playerId: PlayerId): Player;\n    /**\n     * Gets all the players in the game, including spectators.\n     * @returns An iterator of all the players in the game.\n     */\n    getPlayers(): Generator<Player>;\n    getStartingInText(): string | CustomTextStyling;\n    /**\n     * Gives all players coloured armour based on their team name. Spectators will get black armour.\n     * If their team name is not a valid colour, they will be skipped.\n     */\n    giveColouredArmourToEveryone(): void;\n    onPlayerJoin(playerId: PlayerId): void;\n    onPlayerLeave(playerId: PlayerId): void;\n    onPlayerDie(playerId: PlayerId): void;\n    checkWin(): void;\n    onPlayerChat(playerId: PlayerId, message: string): _bloxd.ChatTags;\n    onPlayerBoughtShopItem(playerId: PlayerId, categoryKey: string, itemKey: string): void;\n    /**\n     * A match\'s spectators may not hit mobs: each new mob turns every player\'s canAttack on for it, so the spectator\'s own\n     * canAttack settings can\'t stop them. Lobby players, who also carry isSpectating, still may.\n     */\n    onPlayerDamagingMob(playerId: PlayerId): "preventDamage" | undefined;\n    tick(): void;\n    private getTeamsAlive;\n    private updateTimeTillStart;\n    private setStartGame;\n    private checkGameTransition;\n    private sendRightInfoText;\n    private loadMap;\n    private startGame;\n    /**\n     * Whether spectators should render faded. gamePhase can\'t be read directly: it only flips to\n     * "inGame" once startGame() has started every player, and the sit-out spectators it makes\n     * along the way need fading too.\n     */\n    spectatorsAreFaded(): boolean;\n    private assignTeams;\n    /**\n     * Manually sets a team to win the game. Will begin the game reset timer to restart the game.#\n     * Automatically called when there is only one team left.\n     * @param winningTeam - The team object that won the game.\n     */\n    makeTeamWin(winningTeam: TeamInfo | null): void;\n    private resetGame;\n    onBlockStandStart(playerId: PlayerId, x: number, y: number, z: number, blockName: BlockName): void;\n    private placeTeamPad;\n    private placeTeamPads;\n}\n\ndeclare class SessionBasedPlayer<TeamInfo extends BaseTeamInfo, MapInfo extends BaseMapInfo<TeamInfo>> {\n    readonly playerId: PlayerId;\n    readonly game: SessionBasedGame<TeamInfo, MapInfo, SessionBasedPlayer<TeamInfo, MapInfo>>;\n    isSpectating: boolean;\n    team: TeamInfo | null;\n    requestedTeam: TeamInfo | null;\n    qTextId: string | null;\n    constructor(playerId: PlayerId, game: SessionBasedGame<TeamInfo, MapInfo, SessionBasedPlayer<TeamInfo, MapInfo>>);\n    private spawn;\n    /**\n     * Sets the player as playing the game, setting their health, shields, and other settings.\n     * Automatically called at the start of a game for players assigned to a team.\n     */\n    startPlaying(): void;\n    /**\n     * Sets the player as spectating the game, resetting their health, shields, and other settings.\n     * Automatically called at the start of a game for players not assigned to a team.\n     * Call this function to turn a player into a spectator (for example, once they die).\n     */\n    startSpectating(): void;\n    private updateOtherEntitySettings;\n    onMessage(): ChatTags;\n    onRespawnRequest(): Pos | undefined;\n    /**\n     * Gets the position of the player relative to the play area.\n     * @returns The position of the player relative to the play area.\n     */\n    getPositionInPlayArea(): Pos;\n}\n\ntype BaseTeamInfo = RecursiveReadonly<{\n    name: string;\n    maxPlayers: number;\n    colour: string;\n}>;\n/** A world rectangle (rounded outwards to chunk boundaries), or a project schematic path. */\ntype MapSource = RecursiveReadonly<{\n    rect: [Pos, Pos];\n    schematic?: never;\n} | {\n    schematic: string;\n    rect?: never;\n}>;\ntype BaseMapInfo<TeamInfo extends BaseTeamInfo> = RecursiveReadonly<{\n    /** The name of the map */\n    name: string;\n    /** The icon of the map - used in the Map Voting Shop UI */\n    icon: string;\n    source: MapSource;\n}> & {\n    readonly teams: Record<TeamInfo["name"], RecursiveReadonly<{\n        spawn: Pos;\n        spawnFacing: Pos;\n    }>>;\n};\ntype Constructor<T> = new (...args: any[]) => T;\ntype TeamPadInfo = RecursiveReadonly<{\n    rect: [Pos, Pos];\n    emptyBlock: BlockName;\n    fullBlock: BlockName;\n}>;\ntype SessionBasedGameSetupOptions<TeamInfo extends BaseTeamInfo, MapInfo extends BaseMapInfo<TeamInfo>, Player extends SessionBasedPlayer<TeamInfo, MapInfo>> = {\n    teams: readonly TeamInfo[];\n    maps: readonly MapInfo[];\n    /** Lobby area information */\n    lobby: RecursiveReadonly<{\n        source: MapSource;\n        spawn: Pos;\n        spawnFacing: Pos;\n    }> & {\n        /** Block coordinates representing the start and the end of the team pads. Offset from the lowest corner of the map (after rounding outwards). If not provided, team choosing will be disabled. */\n        teamPads?: Record<TeamInfo["name"], TeamPadInfo>;\n    };\n    /** Block coordinates representing the start and the end of the play area. These will be rounded outwards to the nearest chunk boundary */\n    playAreaRect: readonly [Pos, Pos];\n    /** Maximum number of spectators allowed in the game */\n    maxSpectators?: number;\n    /** The number of seconds to wait before resetting the game after the game finishes */\n    emptyLobbyStartInSecs?: number;\n    /** The number of seconds to wait before starting the game when the lobby is full */\n    fullLobbyStartInSecs?: number;\n    /** The number of seconds to wait before resetting the game after the game finishes */\n    gameResetInSecs?: number;\n    /** Enable Map Voting - If enabled, players will be able to vote for the next map to play. */\n    mapVotingEnabled?: boolean;\n    /** Function to call when the game starts */\n    onStart?: () => void;\n    /** Function to call when the game finishes */\n    onFinish?: (winningTeam: TeamInfo) => void;\n    /** Function to get the RightInfoText for a player */\n    getRightInfoText?: (player: SessionBasedPlayer<TeamInfo, MapInfo>) => string | CustomTextStyling | null;\n    /** The constructor for the player class. This should be a class that extends SessionBasedPlayer */\n    playerConstructor?: Constructor<Player>;\n};\n\n/**\n * Create a new SessionBasedGame.\n * @param opts - The options for the game.\n * @param opts.teams - The teams for the game. This should include the team name, max players for this team, and hex colour.\n * @param opts.maps - The maps for the game. This should include the map name, source rectangle or schematic path, and the spawn positions for each team.\n * @param opts.lobby - The lobby area. This should include the source rectangle or schematic path, spawn info, and team pads for team choosing.\n * @param opts.playAreaRect - The play area rectangle. These will be rounded outwards to the nearest chunk boundary\n * @param opts.maxSpectators - The maximum number of spectators allowed in the game.\n * @param opts.emptyLobbyStartInSecs - The number of seconds to wait for the game to start when the lobby isn\'t full yet.\n * @param opts.fullLobbyStartInSecs - The number of seconds to wait for the game to start when the lobby is full.\n * @param opts.gameResetInSecs - The number of seconds to wait before resetting the game after the game finishes.\n * @param opts.mapVotingEnabled - Whether to enable map voting.\n * @param opts.onStart - The function to call when the game starts.\n * @param opts.onFinish - The function to call when the game finishes.\n * @param opts.getRightInfoText - The function to call to get the RightInfoText for the game.\n * @param opts.playerConstructor - The constructor for the player class. This should be a class that extends SessionBasedPlayer\n * @returns The game instance\n */\ndeclare function createGame<TeamInfo extends BaseTeamInfo, MapInfo extends BaseMapInfo<TeamInfo>, Player extends SessionBasedPlayer<TeamInfo, MapInfo>>(opts: SessionBasedGameSetupOptions<TeamInfo, MapInfo, Player>): SessionBasedGame<TeamInfo, MapInfo, Player>;\n\nexport { SessionBasedGame, SessionBasedPlayer, createGame };\nexport type { BaseMapInfo, BaseTeamInfo, MapSource, SessionBasedGameSetupOptions };\n'
       },
-      gm = {
+      vD = {
         debug: {
           name: "debug",
           specifier: "@plugins/debug",
           sourceVfsPath: "/node_modules/@plugins/debug/index.ts",
           typesVfsPath: "/node_modules/@plugins/debug/index.d.ts",
-          files: am.files,
-          dependencies: am.dependencies,
-          bundledSource: am.bundledSource,
-          types: am.types
+          files: cD.files,
+          dependencies: cD.dependencies,
+          bundledSource: cD.bundledSource,
+          types: cD.types
         },
         dialogue: {
           name: "dialogue",
           specifier: "@plugins/dialogue",
           sourceVfsPath: "/node_modules/@plugins/dialogue/index.ts",
           typesVfsPath: "/node_modules/@plugins/dialogue/index.d.ts",
-          files: Xm.files,
-          dependencies: Xm.dependencies,
-          bundledSource: Xm.bundledSource,
-          types: Xm.types
+          files: mD.files,
+          dependencies: mD.dependencies,
+          bundledSource: mD.bundledSource,
+          types: mD.types
         },
         helpers: {
           name: "helpers",
           specifier: "@plugins/helpers",
           sourceVfsPath: "/node_modules/@plugins/helpers/index.ts",
           typesVfsPath: "/node_modules/@plugins/helpers/index.d.ts",
-          files: Om.files,
-          dependencies: Om.dependencies,
-          bundledSource: Om.bundledSource,
-          types: Om.types
+          files: kD.files,
+          dependencies: kD.dependencies,
+          bundledSource: kD.bundledSource,
+          types: kD.types
         },
         sessionBasedGame: {
           name: "sessionBasedGame",
           specifier: "@plugins/sessionBasedGame",
           sourceVfsPath: "/node_modules/@plugins/sessionBasedGame/index.ts",
           typesVfsPath: "/node_modules/@plugins/sessionBasedGame/index.d.ts",
-          files: nm.files,
-          dependencies: nm.dependencies,
-          bundledSource: nm.bundledSource,
-          types: nm.types
+          files: TD.files,
+          dependencies: TD.dependencies,
+          bundledSource: TD.bundledSource,
+          types: TD.types
         }
       };
 
-    function Ym(mm) {
-      const xm = [],
-        Qm = new Set,
-        am = mm => {
-          if (Qm.has(mm)) return;
-          const Xm = gm[mm];
-          if (Xm) {
-            Qm.add(mm);
-            for (const mm of Xm.dependencies) am(mm);
-            xm.push(mm)
+    function nD(DD) {
+      const ED = [],
+        aD = new Set,
+        cD = DD => {
+          if (aD.has(DD)) return;
+          const mD = vD[DD];
+          if (mD) {
+            aD.add(DD);
+            for (const DD of mD.dependencies) cD(DD);
+            ED.push(DD)
           }
         };
-      for (const Xm of mm) am(Xm);
-      return xm
+      for (const mD of DD) cD(mD);
+      return ED
     }
   },
-  42942: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => Ym,
-      h: () => gm,
-      l: () => nm,
-      m: () => Om,
-      p: () => cm,
-      q: () => Km,
-      r: () => bm,
-      t: () => Fm,
-      u: () => em
+  43290: (DD, ED, aD) => {
+    aD.d(ED, {
+      c: () => nD,
+      d: () => vD,
+      g: () => TD,
+      j: () => kD,
+      l: () => sD,
+      m: () => ID,
+      q: () => CD,
+      t: () => SD,
+      x: () => yD
     });
-    var am = Qm(729);
-    const Xm = ["quickjs", "ses"];
+    var cD = aD(727);
+    const mD = ["quickjs", "ses"];
 
-    function Om(mm) {
-      return Xm.includes(mm)
+    function kD(DD) {
+      return mD.includes(DD)
     }
 
-    function nm(mm) {
-      return mm === am.e || mm === am.g
+    function TD(DD) {
+      return DD === cD.g || DD === cD.j
     }
 
-    function gm(mm, xm) {
-      return mm === am.e && xm === am.g || mm === am.g && xm === am.e
+    function vD(DD, ED) {
+      return DD === cD.g && ED === cD.j || DD === cD.j && ED === cD.g
     }
 
-    function Ym(mm) {
-      const xm = am.g in mm,
-        Qm = am.e in mm;
-      return xm && Qm ? null : xm ? am.g : Qm ? am.e : null
+    function nD(DD) {
+      const ED = cD.j in DD,
+        aD = cD.g in DD;
+      return ED && aD ? null : ED ? cD.j : aD ? cD.g : null
     }
 
-    function cm(mm, xm, Qm) {
-      const am = `${xm}/`;
-      return mm.filter((mm => mm.startsWith(am))).map((mm => [mm, `${Qm}/${mm.slice(am.length)}`]))
+    function sD(DD, ED, aD) {
+      const cD = `${ED}/`;
+      return DD.filter((DD => DD.startsWith(cD))).map((DD => [DD, `${aD}/${DD.slice(cD.length)}`]))
     }
 
-    function Km(mm, xm) {
-      let Qm = 0;
-      for (const [am, Xm] of Object.entries(mm)) am !== xm && (Qm += Xm.length);
-      return Qm
+    function ID(DD, ED) {
+      let aD = 0;
+      for (const [cD, mD] of Object.entries(DD)) cD !== ED && (aD += mD.length);
+      return aD
     }
-    const ym = "@plugins/";
+    const uD = "@plugins/";
 
-    function em(mm) {
-      return `${ym}${mm}`
-    }
-
-    function Fm(mm, xm) {
-      return `/node_modules/@plugins/${mm}/${xm}`
+    function yD(DD) {
+      return `${uD}${DD}`
     }
 
-    function bm(mm) {
-      if (!mm.startsWith(ym)) return null;
-      const xm = mm.slice(ym.length);
-      return function(mm) {
-        return /^[a-zA-Z][a-zA-Z0-9_-]*$/.test(mm)
-      }(xm) ? xm : null
+    function SD(DD, ED) {
+      return `/node_modules/@plugins/${DD}/${ED}`
+    }
+
+    function CD(DD) {
+      if (!DD.startsWith(uD)) return null;
+      const ED = DD.slice(uD.length);
+      return function(DD) {
+        return /^[a-zA-Z][a-zA-Z0-9_-]*$/.test(DD)
+      }(ED) ? ED : null
     }
   },
-  42948: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => gm,
-      i: () => Xm,
-      m: () => nm,
-      o: () => Ym,
-      r: () => Om
+  43299: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => vD,
+      e: () => mD,
+      h: () => TD,
+      i: () => nD,
+      m: () => kD
     });
-    var am = Qm(5061);
-    const Xm = 5,
-      Om = "[SCHEMATIC]",
-      nm = 1024e4;
+    var cD = aD(4958);
+    const mD = 5,
+      kD = "[SCHEMATIC]",
+      TD = 1024e4;
 
-    function gm(mm) {
-      return mm.endsWith(".bloxdschem") && (0, am.u)(mm.slice(0, -11) + ".ts") && mm.length <= 64
+    function vD(DD) {
+      return DD.endsWith(".bloxdschem") && (0, cD.q)(DD.slice(0, -11) + ".ts") && DD.length <= 64
     }
 
-    function Ym(mm) {
-      return Object.fromEntries(Object.keys(mm).map((mm => [mm, Om])))
+    function nD(DD) {
+      return Object.fromEntries(Object.keys(DD).map((DD => [DD, kD])))
     }
   },
-  42732: () => {}
+  43092: () => {}
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

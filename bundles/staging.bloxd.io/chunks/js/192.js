@@ -1,748 +1,748 @@
 export const id = 192;
 export const ids = [192];
 export const modules = {
-  10902: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => Xm
+  10935: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => mD
     });
-    var am = Qm(10909);
+    var cD = aD(10937);
 
-    function Xm() {
-      return (0, am.e)("Leave current game and play recording?")
+    function mD() {
+      return (0, cD.e)("Leave current game and play recording?")
     }
   },
-  10900: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      B: () => Dm,
-      F: () => ym,
-      H: () => gm,
-      c: () => Xm,
-      e: () => am,
-      f: () => Om,
-      j: () => nm,
-      l: () => cm,
-      m: () => Km,
-      o: () => em,
-      r: () => bm,
-      u: () => Vm,
-      v: () => Fm,
-      y: () => Ym
+  10928: (DD, ED, aD) => {
+    aD.d(ED, {
+      B: () => SD,
+      E: () => nD,
+      I: () => jD,
+      M: () => uD,
+      Q: () => vD,
+      e: () => mD,
+      h: () => cD,
+      i: () => kD,
+      m: () => TD,
+      p: () => sD,
+      s: () => ID,
+      v: () => yD,
+      x: () => CD,
+      z: () => FD
     });
-    const am = [1, 2, 4, 8, 16, 32, 64],
-      Xm = 5;
+    const cD = [1, 2, 4, 8, 16, 32, 64],
+      mD = 5;
 
-    function Om(mm, xm) {
-      return Math.max(0, Math.min(mm, xm))
+    function kD(DD, ED) {
+      return Math.max(0, Math.min(DD, ED))
     }
 
-    function nm(mm) {
-      const xm = mm.maxTick + 1,
-        Qm = Math.max(1, Math.ceil(xm / mm.zoomLevel)),
-        am = Math.floor(Qm / 2);
-      let Xm = mm.centerTick - am;
-      Xm = Math.max(0, Math.min(Xm, mm.maxTick - Qm + 1));
+    function TD(DD) {
+      const ED = DD.maxTick + 1,
+        aD = Math.max(1, Math.ceil(ED / DD.zoomLevel)),
+        cD = Math.floor(aD / 2);
+      let mD = DD.centerTick - cD;
+      mD = Math.max(0, Math.min(mD, DD.maxTick - aD + 1));
       return {
-        viewStart: Xm,
-        viewEnd: Math.min(mm.maxTick, Xm + Qm - 1)
+        viewStart: mD,
+        viewEnd: Math.min(DD.maxTick, mD + aD - 1)
       }
     }
 
-    function gm(mm, xm, Qm) {
-      return Qm <= xm ? 0 : (mm - xm) / (Qm - xm) * 100
+    function vD(DD, ED, aD) {
+      return aD <= ED ? 0 : (DD - ED) / (aD - ED) * 100
     }
 
-    function Ym(mm, xm, Qm) {
-      const am = Qm - xm;
-      return Math.round(xm + mm / 100 * am)
+    function nD(DD, ED, aD) {
+      const cD = aD - ED;
+      return Math.round(ED + DD / 100 * cD)
     }
 
-    function cm(mm, xm) {
-      const Qm = Math.floor(mm / xm / 60),
-        am = Math.floor(mm / xm % 60),
-        Xm = mm % xm;
-      return `${Qm.toString().padStart(2,"0")}:${am.toString().padStart(2,"0")}:${Xm.toString().padStart(2,"0")}`
+    function sD(DD, ED) {
+      const aD = Math.floor(DD / ED / 60),
+        cD = Math.floor(DD / ED % 60),
+        mD = DD % ED;
+      return `${aD.toString().padStart(2,"0")}:${cD.toString().padStart(2,"0")}:${mD.toString().padStart(2,"0")}`
     }
 
-    function Km(mm) {
-      return Number.isInteger(mm) || am.includes(mm) ? `${Math.round(mm)}\xd7` : `${mm.toFixed(1)}\xd7`
+    function ID(DD) {
+      return Number.isInteger(DD) || cD.includes(DD) ? `${Math.round(DD)}\xd7` : `${DD.toFixed(1)}\xd7`
     }
 
-    function ym(mm, xm) {
-      const Qm = am.indexOf(mm);
-      if (-1 !== Qm) return "in" === xm ? am[Math.min(Qm + 1, am.length - 1)] : am[Math.max(Qm - 1, 0)];
-      if ("in" === xm) {
-        for (const xm of am)
-          if (xm >= mm) return xm;
-        return mm
+    function uD(DD, ED) {
+      const aD = cD.indexOf(DD);
+      if (-1 !== aD) return "in" === ED ? cD[Math.min(aD + 1, cD.length - 1)] : cD[Math.max(aD - 1, 0)];
+      if ("in" === ED) {
+        for (const ED of cD)
+          if (ED >= DD) return ED;
+        return DD
       }
-      for (let Xm = am.length - 1; Xm >= 0; Xm--)
-        if (am[Xm] <= mm) return am[Xm];
-      return am[0]
+      for (let mD = cD.length - 1; mD >= 0; mD--)
+        if (cD[mD] <= DD) return cD[mD];
+      return cD[0]
     }
 
-    function em(mm, xm) {
-      const Qm = xm.getBoundingClientRect();
-      if (Qm.width <= 0) return 0;
-      const am = (mm - Qm.left) / Qm.width * 100;
-      return Math.max(0, Math.min(100, am))
+    function yD(DD, ED) {
+      const aD = ED.getBoundingClientRect();
+      if (aD.width <= 0) return 0;
+      const cD = (DD - aD.left) / aD.width * 100;
+      return Math.max(0, Math.min(100, cD))
     }
 
-    function Fm(mm, xm) {
-      return xm <= 0 ? 0 : mm / xm * 100
+    function SD(DD, ED) {
+      return ED <= 0 ? 0 : DD / ED * 100
     }
 
-    function bm(mm, xm, Qm) {
-      const am = [];
-      let Xm = Math.ceil(mm / Qm) * Qm;
-      for (; Xm <= xm;) am.push(Xm), Xm += Qm;
-      return am
+    function CD(DD, ED, aD) {
+      const cD = [];
+      let mD = Math.ceil(DD / aD) * aD;
+      for (; mD <= ED;) cD.push(mD), mD += aD;
+      return cD
     }
 
-    function Vm(mm, xm) {
-      return null !== mm && null !== xm && mm.inTick === xm.inTick && mm.outTick === xm.outTick
+    function FD(DD, ED) {
+      return null !== DD && null !== ED && DD.inTick === ED.inTick && DD.outTick === ED.outTick
     }
 
-    function Dm(mm, xm, Qm, am) {
-      const Xm = null !== Qm && (mm < Qm.inTick || mm > Qm.outTick),
-        Om = Vm(Qm, am);
+    function jD(DD, ED, aD, cD) {
+      const mD = null !== aD && (DD < aD.inTick || DD > aD.outTick),
+        kD = FD(aD, cD);
       return {
-        Py: Math.max(0, mm - 3 * xm),
-        clearMark: Xm && Om,
-        pastMark: Xm && !Om
+        My: Math.max(0, DD - 3 * ED),
+        clearMark: mD && kD,
+        pastMark: mD && !kD
       }
     }
   },
-  10874: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => bm,
-      c: () => Dm,
-      d: () => Vm,
-      f: () => um
+  10913: (DD, ED, aD) => {
+    aD.d(ED, {
+      d: () => CD,
+      h: () => jD,
+      j: () => FD,
+      k: () => VD
     });
-    var am = Qm(54),
-      Xm = Qm(2695),
-      Om = Qm(10882),
-      nm = Qm(10891),
-      gm = Qm(135);
-    const Ym = "Someone";
-    class cm {
-      constructor(mm, xm) {
-        this.found = mm, this.scope = xm, this.me = void 0, this.myTeam = void 0, this.subject = void 0, this.me = mm.me, this.myTeam = null === mm.me ? void 0 : mm.teams.get(mm.me), this.subject = mm.ownRecording || "me" === xm ? mm.me : null
+    var cD = aD(70),
+      mD = aD(2772),
+      kD = aD(10917),
+      TD = aD(10919),
+      vD = aD(148);
+    const nD = "Someone";
+    class sD {
+      constructor(DD, ED) {
+        this.found = DD, this.scope = ED, this.me = void 0, this.myTeam = void 0, this.subject = void 0, this.me = DD.me, this.myTeam = null === DD.me ? void 0 : DD.teams.get(DD.me), this.subject = DD.ownRecording || "me" === ED ? DD.me : null
       }
-      shows(mm) {
+      shows(DD) {
         const {
-          me: xm,
-          myTeam: Qm
-        } = this, am = "me" === this.scope;
-        switch (mm.kind) {
+          me: ED,
+          myTeam: aD
+        } = this, cD = "me" === this.scope;
+        switch (DD.kind) {
           case "kill":
-            return !am || mm.killer === xm || mm.victim === xm;
+            return !cD || DD.killer === ED || DD.victim === ED;
           case "death":
-            return !am || mm.victim === xm;
+            return !cD || DD.victim === ED;
           case "bed":
-            return !am || mm.breaker === xm || mm.team === Qm;
+            return !cD || DD.breaker === ED || DD.team === aD;
           case "feed":
-            return !am || mm.actor === xm || mm.targetId === xm;
+            return !cD || DD.actor === ED || DD.targetId === ED;
           case "armour":
-            return !am && !this.found.ownRecording || mm.player === xm;
+            return !cD && !this.found.ownRecording || DD.player === ED;
           case "upgrade":
-            return !am && !this.found.ownRecording || mm.team === Qm
+            return !cD && !this.found.ownRecording || DD.team === aD
         }
       }
-      marker(mm) {
+      marker(DD) {
         const {
-          subject: xm
-        } = this, Qm = null === xm ? void 0 : this.myTeam;
-        switch (mm.kind) {
+          subject: ED
+        } = this, aD = null === ED ? void 0 : this.myTeam;
+        switch (DD.kind) {
           case "kill": {
-            const Qm = mm.streak > 0 ? ` \xb7 ${mm.streak} kill streak` : "",
-              am = `${mm.finalKill?"Final kill: ":""}${this.name(mm.killer)} eliminated ${this.name(mm.victim,"you")}${Qm}`;
-            if (mm.victim === xm) return {
-              Py: mm.Py,
+            const aD = DD.streak > 0 ? ` \xb7 ${DD.streak} kill streak` : "",
+              cD = `${DD.finalKill?"Final kill: ":""}${this.name(DD.killer)} eliminated ${this.name(DD.victim,"you")}${aD}`;
+            if (DD.victim === ED) return {
+              My: DD.My,
               icon: "skull",
               tone: "bad",
-              label: am
+              label: cD
             };
-            const Xm = mm.finalKill ? "star" : mm.streak > 0 ? "fire" : "swords";
+            const mD = DD.finalKill ? "star" : DD.streak > 0 ? "fire" : "swords";
             return {
-              Py: mm.Py,
-              icon: Xm,
-              tone: mm.killer === xm ? "good" : "neutral",
-              label: am
+              My: DD.My,
+              icon: mD,
+              tone: DD.killer === ED ? "good" : "neutral",
+              label: cD
             }
           }
           case "death":
             return {
-              Py: mm.Py, icon: "skull", tone: mm.victim === xm ? "bad" : "neutral", label: `${this.name(mm.victim)} died`
+              My: DD.My, icon: "skull", tone: DD.victim === ED ? "bad" : "neutral", label: `${this.name(DD.victim)} died`
             };
           case "bed": {
-            var am;
-            const Xm = null === mm.breaker ? null !== (am = mm.breakerName) && void 0 !== am ? am : "Something" : this.name(mm.breaker),
-              Om = mm.team === this.myTeam && this.found.ownRecording ? "your bed" : `the ${(0,gm.v)(mm.team)} bed`,
-              nm = mm.team === Qm ? "bad" : mm.breaker === xm && null !== xm ? "good" : "neutral";
+            var cD;
+            const mD = null === DD.breaker ? null !== (cD = DD.breakerName) && void 0 !== cD ? cD : "Something" : this.name(DD.breaker),
+              kD = DD.team === this.myTeam && this.found.ownRecording ? "your bed" : `the ${(0,vD.C)(DD.team)} bed`,
+              TD = DD.team === aD ? "bad" : DD.breaker === ED && null !== ED ? "good" : "neutral";
             return {
-              Py: mm.Py,
+              My: DD.My,
               icon: "hammer",
-              tone: nm,
-              label: `${Xm} broke ${Om}`
+              tone: TD,
+              label: `${mD} broke ${kD}`
             }
           }
           case "feed": {
-            const xm = null === mm.targetId ? mm.targetName : this.name(mm.targetId, "you"),
-              Qm = null === xm ? "" : ` \u2192 ${xm}`,
-              am = "" === mm.withItem ? "" : ` (${mm.withItem})`;
+            const ED = null === DD.targetId ? DD.targetName : this.name(DD.targetId, "you"),
+              aD = null === ED ? "" : ` \u2192 ${ED}`,
+              cD = "" === DD.withItem ? "" : ` (${DD.withItem})`;
             return {
-              Py: mm.Py,
+              My: DD.My,
               icon: "flag",
               tone: "neutral",
-              label: `${this.name(mm.actor)}${Qm}${am}`
+              label: `${this.name(DD.actor)}${aD}${cD}`
             }
           }
           case "armour":
             return {
-              Py: mm.Py, icon: "shield", tone: mm.player === xm ? "good" : "neutral", label: `${this.name(mm.player)} got ${mm.material} armour`
+              My: DD.My, icon: "shield", tone: DD.player === ED ? "good" : "neutral", label: `${this.name(DD.player)} got ${DD.material} armour`
             };
           case "upgrade": {
-            const xm = mm.team === this.myTeam && this.found.ownRecording ? "Your team" : `${(0,gm.v)(mm.team)} team`;
+            const ED = DD.team === this.myTeam && this.found.ownRecording ? "Your team" : `${(0,vD.C)(DD.team)} team`;
             return {
-              Py: mm.Py,
+              My: DD.My,
               icon: "angles-up",
-              tone: mm.team === Qm ? "good" : "neutral",
-              label: `${xm} upgraded armour to ${mm.tier}`
+              tone: DD.team === aD ? "good" : "neutral",
+              label: `${ED} upgraded armour to ${DD.tier}`
             }
           }
         }
       }
-      name(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "You";
-        return mm === this.me && this.found.ownRecording ? xm : this.found.names.get(mm) || Ym
+      name(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "You";
+        return DD === this.me && this.found.ownRecording ? ED : this.found.names.get(DD) || nD
       }
     }
-    var Km = Qm(1586);
-    var ym = Qm(10900);
-    const em = new class {
-      constructor(mm, xm, Qm) {
-        this.scan = mm, this.replayId = xm, this.playbackMark = Qm, this.listeners = new Km.e, this.shown = null, this.opens = 0, this.opening = new Set, this.shownOpen = 0, this.settled = null, this.scanning = new Map, this.crop = null
+    var ID = aD(1647);
+    var uD = aD(10928);
+    const yD = new class {
+      constructor(DD, ED, aD) {
+        this.scan = DD, this.replayId = ED, this.playbackMark = aD, this.listeners = new ID.b, this.shown = null, this.opens = 0, this.opening = new Set, this.shownOpen = 0, this.settled = null, this.scanning = new Map, this.crop = null
       }
-      async open(mm, xm) {
-        var Qm, am;
-        let Xm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        const Om = ++this.opens;
-        this.opening.add(Om), this.crop = null;
-        const nm = this.startScan(mm, Om, Xm);
+      async open(DD, ED) {
+        var aD, cD;
+        let mD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        const kD = ++this.opens;
+        this.opening.add(kD), this.crop = null;
+        const TD = this.startScan(DD, kD, mD);
         try {
-          await xm()
-        } catch (Km) {
-          var gm;
-          throw this.opening.delete(Om), null === (gm = this.scanning.get(Om)) || void 0 === gm || gm.abort(), this.showSettled(), Km
+          await ED()
+        } catch (ID) {
+          var vD;
+          throw this.opening.delete(kD), null === (vD = this.scanning.get(kD)) || void 0 === vD || vD.abort(), this.showSettled(), ID
         }
-        this.opening.delete(Om);
-        const Ym = this.replayId(),
-          cm = this.playbackMark();
-        null !== Ym && Om > (null !== (Qm = null === (am = this.settled) || void 0 === am ? void 0 : am.open) && void 0 !== Qm ? Qm : this.shownOpen) && (this.settled = {
-          open: Om,
-          replayId: Ym,
-          scan: nm,
-          openedMark: cm
+        this.opening.delete(kD);
+        const nD = this.replayId(),
+          sD = this.playbackMark();
+        null !== nD && kD > (null !== (aD = null === (cD = this.settled) || void 0 === cD ? void 0 : cD.open) && void 0 !== aD ? aD : this.shownOpen) && (this.settled = {
+          open: kD,
+          replayId: nD,
+          scan: TD,
+          openedMark: sD
         }), this.showSettled()
       }
-      noteCrop(mm, xm, Qm) {
-        var am;
-        const Xm = (null === (am = this.shown) || void 0 === am ? void 0 : am.replayId) === mm ? this.shown : null;
-        this.crop = Xm && {
-          fromId: mm,
-          scan: Xm.scan,
-          crops: [...Xm.crops, {
-            start: xm,
-            end: Qm
+      noteCrop(DD, ED, aD) {
+        var cD;
+        const mD = (null === (cD = this.shown) || void 0 === cD ? void 0 : cD.replayId) === DD ? this.shown : null;
+        this.crop = mD && {
+          fromId: DD,
+          scan: mD.scan,
+          crops: [...mD.crops, {
+            start: ED,
+            end: aD
           }]
         }, this.noteReplayId(this.replayId())
       }
-      noteReplayId(mm) {
+      noteReplayId(DD) {
         const {
-          crop: xm
+          crop: ED
         } = this;
-        null !== xm && null !== mm && mm !== xm.fromId && (this.crop = null, this.show(mm, xm.scan, xm.crops, null))
+        null !== ED && null !== DD && DD !== ED.fromId && (this.crop = null, this.show(DD, ED.scan, ED.crops, null))
       }
-      momentsFor(mm) {
-        return null !== this.shown && this.shown.replayId === mm ? this.shown.moments : null
+      momentsFor(DD) {
+        return null !== this.shown && this.shown.replayId === DD ? this.shown.moments : null
       }
-      scopeFor(mm) {
-        return null !== this.shown && this.shown.replayId === mm ? this.shown.scan.scope : null
+      scopeFor(DD) {
+        return null !== this.shown && this.shown.replayId === DD ? this.shown.scan.scope : null
       }
-      openedMarkFor(mm) {
-        return null !== this.shown && this.shown.replayId === mm ? this.shown.openedMark : null
+      openedMarkFor(DD) {
+        return null !== this.shown && this.shown.replayId === DD ? this.shown.openedMark : null
       }
-      followedFor(mm) {
-        var xm;
-        if (null === this.shown || this.shown.replayId !== mm) return null;
+      followedFor(DD) {
+        var ED;
+        if (null === this.shown || this.shown.replayId !== DD) return null;
         const {
-          crops: Qm,
-          scan: am
+          crops: aD,
+          scan: cD
         } = this.shown;
-        return 0 === Qm.length || !0 === (null === (xm = am.followed) || void 0 === xm ? void 0 : xm.whole) ? am.followed : null
+        return 0 === aD.length || !0 === (null === (ED = cD.followed) || void 0 === ED ? void 0 : ED.whole) ? cD.followed : null
       }
-      chooseScope(mm, xm) {
-        var Qm;
-        (null === (Qm = this.shown) || void 0 === Qm ? void 0 : Qm.replayId) === mm && (this.shown.scan.scope = xm, this.changed())
+      chooseScope(DD, ED) {
+        var aD;
+        (null === (aD = this.shown) || void 0 === aD ? void 0 : aD.replayId) === DD && (this.shown.scan.scope = ED, this.changed())
       }
-      subscribe(mm) {
-        return this.listeners.add(mm)
+      subscribe(DD) {
+        return this.listeners.add(DD)
       }
-      startScan(mm, xm, Qm) {
-        const am = {
+      startScan(DD, ED, aD) {
+        const cD = {
             found: null,
             scope: null,
-            followed: Qm
+            followed: aD
           },
-          Xm = new AbortController;
-        return this.scanning.set(xm, Xm), this.scan(mm, Xm.signal).then((mm => {
-          var xm;
-          am.found = mm, (null === (xm = this.shown) || void 0 === xm ? void 0 : xm.scan) === am && this.show(this.shown.replayId, am, this.shown.crops, this.shown.openedMark)
-        }), (mm => {
-          console.error(mm)
+          mD = new AbortController;
+        return this.scanning.set(ED, mD), this.scan(DD, mD.signal).then((DD => {
+          var ED;
+          cD.found = DD, (null === (ED = this.shown) || void 0 === ED ? void 0 : ED.scan) === cD && this.show(this.shown.replayId, cD, this.shown.crops, this.shown.openedMark)
+        }), (DD => {
+          console.error(DD)
         })).finally((() => {
-          this.scanning.delete(xm)
-        })), am
+          this.scanning.delete(ED)
+        })), cD
       }
       showSettled() {
         const {
-          settled: mm
+          settled: DD
         } = this;
-        if (null !== mm && ![...this.opening].some((xm => xm > mm.open)) && (this.settled = null, this.replayId() === mm.replayId)) {
-          for (const [xm, Qm] of this.scanning) xm < mm.open && Qm.abort();
-          this.shownOpen = mm.open, this.show(mm.replayId, mm.scan, [], mm.openedMark)
+        if (null !== DD && ![...this.opening].some((ED => ED > DD.open)) && (this.settled = null, this.replayId() === DD.replayId)) {
+          for (const [ED, aD] of this.scanning) ED < DD.open && aD.abort();
+          this.shownOpen = DD.open, this.show(DD.replayId, DD.scan, [], DD.openedMark)
         }
       }
-      show(mm, xm, Qm, am) {
-        const Xm = xm.found && Qm.reduce(((mm, xm) => function(mm, xm, Qm) {
-          const am = mm.moments.filter((mm => mm.Py >= xm && mm.Py <= Qm)).map((mm => ({
-            ...mm,
-            Py: mm.Py - xm
+      show(DD, ED, aD, cD) {
+        const mD = ED.found && aD.reduce(((DD, ED) => function(DD, ED, aD) {
+          const cD = DD.moments.filter((DD => DD.My >= ED && DD.My <= aD)).map((DD => ({
+            ...DD,
+            My: DD.My - ED
           })));
           return {
-            ...mm,
-            moments: am
+            ...DD,
+            moments: cD
           }
-        }(mm, xm.start, xm.end)), xm.found);
+        }(DD, ED.start, ED.end)), ED.found);
         this.shown = {
-          replayId: mm,
-          scan: xm,
-          crops: Qm,
-          moments: Xm,
-          openedMark: am
+          replayId: DD,
+          scan: ED,
+          crops: aD,
+          moments: mD,
+          openedMark: cD
         }, this.changed()
       }
       changed() {
-        this.listeners.forEach((mm => {
-          mm()
+        this.listeners.forEach((DD => {
+          DD()
         }))
       }
-    }((async function(mm, xm) {
-      var am;
-      if (mm.byteLength > (null !== (am = (0, Om.d)().maxBytes) && void 0 !== am ? am : 1 / 0)) return null;
-      const Xm = mm.slice(),
-        nm = await Qm.e(305).then((() => Qm(44297)));
-      if (xm.aborted) return null;
-      const gm = new nm.default;
-      return new Promise(((mm, Qm) => {
-        xm.addEventListener("abort", (() => {
-          gm.terminate(), mm(null)
-        })), gm.onmessage = xm => {
-          gm.terminate(), mm(xm.data)
-        }, gm.onerror = mm => {
-          gm.terminate(), Qm(new Error(`Reading the replay's moments failed: ${mm.message}`))
-        }, gm.postMessage(Xm, [Xm.buffer])
+    }((async function(DD, ED) {
+      var cD;
+      if (DD.byteLength > (null !== (cD = (0, kD.e)().maxBytes) && void 0 !== cD ? cD : 1 / 0)) return null;
+      const mD = DD.slice(),
+        TD = await aD.e(305).then((() => aD(44667)));
+      if (ED.aborted) return null;
+      const vD = new TD.default;
+      return new Promise(((DD, aD) => {
+        ED.addEventListener("abort", (() => {
+          vD.terminate(), DD(null)
+        })), vD.onmessage = ED => {
+          vD.terminate(), DD(ED.data)
+        }, vD.onerror = DD => {
+          vD.terminate(), aD(new Error(`Reading the replay's moments failed: ${DD.message}`))
+        }, vD.postMessage(mD, [mD.buffer])
       }))
     }), (() => {
-      var mm, xm;
-      return null !== (mm = null === (xm = Xm.gameBridge.latest("replay")) || void 0 === xm ? void 0 : xm.id) && void 0 !== mm ? mm : null
+      var DD, ED;
+      return null !== (DD = null === (ED = mD.gameBridge.latest("replay")) || void 0 === ED ? void 0 : ED.id) && void 0 !== DD ? DD : null
     }), (() => {
-      var mm, xm;
-      return null !== (mm = null === (xm = Xm.gameBridge.latest("replayEdits")) || void 0 === xm ? void 0 : xm.playbackMark) && void 0 !== mm ? mm : null
+      var DD, ED;
+      return null !== (DD = null === (ED = mD.gameBridge.latest("replayEdits")) || void 0 === ED ? void 0 : ED.playbackMark) && void 0 !== DD ? DD : null
     }));
-    let Fm = !1;
+    let SD = !1;
 
-    function bm() {
-      return Fm
+    function CD() {
+      return SD
     }
-    async function Vm(mm, xm) {
-      const Qm = Fm;
-      Fm = void 0 !== xm.matchKey;
+    async function FD(DD, ED) {
+      const aD = SD;
+      SD = void 0 !== ED.matchKey;
       try {
-        await em.open(mm, (() => (0, Om.d)().open(mm, xm)), (0, nm.b)(mm, xm))
-      } catch (am) {
-        throw Fm = Qm, am
+        await yD.open(DD, (() => (0, kD.e)().open(DD, ED)), (0, TD.b)(DD, ED))
+      } catch (cD) {
+        throw SD = aD, cD
       }
     }
 
-    function Dm(mm, xm, Qm) {
-      em.noteCrop(mm, xm, Qm)
+    function jD(DD, ED, aD) {
+      yD.noteCrop(DD, ED, aD)
     }
 
-    function um(mm, xm) {
-      const [, Qm] = (0, am.useReducer)((mm => mm + 1), 0);
-      (0, am.useEffect)((() => (Qm(), em.subscribe(Qm))), []), (0, am.useEffect)((() => {
-        em.noteReplayId(mm)
-      }), [mm]);
-      const Xm = em.momentsFor(mm),
-        Om = em.openedMarkFor(mm),
-        nm = em.followedFor(mm),
-        gm = (0, am.useMemo)((() => null === Xm ? null : function(mm, xm, Qm, am) {
-          return null !== xm && mm.names.has(xm.Tm) && (xm.whole || null === am || (0, ym.u)(Qm, am)) ? {
-            ...mm,
-            me: xm.Tm
-          } : mm
-        }(Xm, nm, xm, Om)), [Xm, nm, xm, Om]),
-        Km = em.scopeFor(mm),
-        Fm = null === gm || null === gm.me ? "all" : null !== Km && void 0 !== Km ? Km : gm.ownRecording ? "me" : "all",
-        bm = (0, am.useMemo)((() => null === gm ? [] : function(mm, xm) {
-          const Qm = new cm(mm, null === mm.me ? "all" : xm);
-          return mm.moments.filter((mm => Qm.shows(mm))).map((mm => Qm.marker(mm)))
-        }(gm, Fm)), [gm, Fm]),
-        Vm = (0, am.useCallback)((xm => {
-          null !== mm && em.chooseScope(mm, xm)
-        }), [mm]);
-      return (0, am.useMemo)((() => {
-        if (null === gm || 0 === gm.moments.length) return null;
-        const mm = null === gm.me ? null : gm.ownRecording ? "Me" : gm.names.get(gm.me) || Ym,
-          xm = gm.ownRecording ? null : Om;
+    function VD(DD, ED) {
+      const [, aD] = (0, cD.useReducer)((DD => DD + 1), 0);
+      (0, cD.useEffect)((() => (aD(), yD.subscribe(aD))), []), (0, cD.useEffect)((() => {
+        yD.noteReplayId(DD)
+      }), [DD]);
+      const mD = yD.momentsFor(DD),
+        kD = yD.openedMarkFor(DD),
+        TD = yD.followedFor(DD),
+        vD = (0, cD.useMemo)((() => null === mD ? null : function(DD, ED, aD, cD) {
+          return null !== ED && DD.names.has(ED.ND) && (ED.whole || null === cD || (0, uD.z)(aD, cD)) ? {
+            ...DD,
+            me: ED.ND
+          } : DD
+        }(mD, TD, ED, kD)), [mD, TD, ED, kD]),
+        ID = yD.scopeFor(DD),
+        SD = null === vD || null === vD.me ? "all" : null !== ID && void 0 !== ID ? ID : vD.ownRecording ? "me" : "all",
+        CD = (0, cD.useMemo)((() => null === vD ? [] : function(DD, ED) {
+          const aD = new sD(DD, null === DD.me ? "all" : ED);
+          return DD.moments.filter((DD => aD.shows(DD))).map((DD => aD.marker(DD)))
+        }(vD, SD)), [vD, SD]),
+        FD = (0, cD.useCallback)((ED => {
+          null !== DD && yD.chooseScope(DD, ED)
+        }), [DD]);
+      return (0, cD.useMemo)((() => {
+        if (null === vD || 0 === vD.moments.length) return null;
+        const DD = null === vD.me ? null : vD.ownRecording ? "Me" : vD.names.get(vD.me) || nD,
+          ED = vD.ownRecording ? null : kD;
         return {
-          markers: bm,
-          followed: mm,
-          scope: Fm,
-          onScopeChange: Vm,
-          gameMark: xm
+          markers: CD,
+          followed: DD,
+          scope: SD,
+          onScopeChange: FD,
+          gameMark: ED
         }
-      }), [gm, bm, Vm, Om, Fm])
+      }), [vD, CD, FD, kD, SD])
     }
   },
-  10855: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => Pm,
-      e: () => Jm,
-      g: () => bm,
-      i: () => Vm,
-      j: () => Dm
+  10897: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => eD,
+      g: () => WD,
+      k: () => CD,
+      m: () => FD,
+      o: () => jD
     });
-    var am = Qm(2695),
-      Xm = Qm(2724),
-      Om = Qm(10860),
-      nm = Qm(10867),
-      gm = Qm(7234),
-      Ym = Qm(10874),
-      cm = Qm(10902),
-      Km = Qm(10917),
-      ym = Qm(2162);
-    let em = !1;
-    const Fm = new Set;
+    var cD = aD(2772),
+      mD = aD(2797),
+      kD = aD(10901),
+      TD = aD(10903),
+      vD = aD(7316),
+      nD = aD(10913),
+      sD = aD(10935),
+      ID = aD(10939),
+      uD = aD(2238);
+    let yD = !1;
+    const SD = new Set;
 
-    function bm(mm) {
-      return Fm.has(mm)
+    function CD(DD) {
+      return SD.has(DD)
     }
-    async function Vm(mm, xm) {
-      const Qm = await (0, Om.d)(mm).catch((xm => {
-          throw xm instanceof Error && xm.message === nm.d.matchNotKept.text && Fm.add(mm), xm
+    async function FD(DD, ED) {
+      const aD = await (0, kD.b)(DD).catch((ED => {
+          throw ED instanceof Error && ED.message === TD.b.matchNotKept.text && SD.add(DD), ED
         })),
         {
-          followEntityId: am
-        } = xm;
-      await tm(null === am ? Qm : {
-        bytes: Qm.bytes,
+          followEntityId: cD
+        } = ED;
+      await bD(null === cD ? aD : {
+        bytes: aD.bytes,
         source: {
-          ...Qm.source,
-          followEntityId: am
+          ...aD.source,
+          followEntityId: cD
         }
       }, {
-        fromStart: "start" === xm.from
+        fromStart: "start" === ED.from
       })
     }
-    async function Dm(mm, xm) {
-      if (!em && um(mm)) {
-        em = !0;
+    async function jD(DD, ED) {
+      if (!yD && VD(DD)) {
+        yD = !0;
         try {
-          if (!await (0, cm.e)() || !um(mm)) return;
-          const am = await (0, Om.d)(mm).catch((xm => {
-            var Qm;
-            xm instanceof Error && xm.message === nm.d.matchNotKept.text && (Fm.add(mm), (null === (Qm = Xm.d.values.matchReplay) || void 0 === Qm ? void 0 : Qm.key) === mm && Xm.d.apply({
+          if (!await (0, sD.b)() || !VD(DD)) return;
+          const cD = await (0, kD.b)(DD).catch((ED => {
+            var aD;
+            ED instanceof Error && ED.message === TD.b.matchNotKept.text && (SD.add(DD), (null === (aD = mD.e.values.matchReplay) || void 0 === aD ? void 0 : aD.key) === DD && mD.e.apply({
               matchReplay: null
             }));
-            throw xm
+            throw ED
           }));
-          if (!um(mm)) return;
-          (0, ym.k)();
+          if (!VD(DD)) return;
+          (0, uD.k)();
           const {
-            pathname: gm,
-            search: Ym
+            pathname: vD,
+            search: nD
           } = window.location;
-          gm.startsWith("/play/") && (0, Km.j)(gm + Ym);
+          vD.startsWith("/play/") && (0, ID.j)(vD + nD);
           try {
-            await tm({
-              bytes: am.bytes,
+            await bD({
+              bytes: cD.bytes,
               source: {
-                ...am.source,
-                followEntityId: xm
+                ...cD.source,
+                followEntityId: ED
               }
             }, {
               fromStart: !1
             })
-          } catch (Qm) {
-            throw Pm() && (0, Km.j)("/"), Qm
+          } catch (aD) {
+            throw eD() && (0, ID.j)("/"), aD
           }
         } finally {
-          em = !1
+          yD = !1
         }
       }
     }
 
-    function um(mm) {
-      var xm;
-      return (null === (xm = Xm.d.values.matchReplay) || void 0 === xm ? void 0 : xm.key) === mm && Pm() && !(0, gm.e)()
+    function VD(DD) {
+      var ED;
+      return (null === (ED = mD.e.values.matchReplay) || void 0 === ED ? void 0 : ED.key) === DD && eD() && !(0, vD.g)()
     }
 
-    function Pm() {
+    function eD() {
       const {
-        websocketUrl: mm,
-        replay: xm
-      } = am.gameBridge.latest("connectedGame");
-      return null !== mm && !xm
+        websocketUrl: DD,
+        replay: ED
+      } = cD.gameBridge.latest("connectedGame");
+      return null !== DD && !ED
     }
-    async function tm(mm, xm) {
+    async function bD(DD, ED) {
       let {
-        fromStart: Qm
-      } = xm;
-      await Am({
-        bytes: mm.bytes,
-        source: Qm ? {
-          ...mm.source,
-          fromStart: Qm
-        } : mm.source
-      }), am.gameBridge.send("setReplayPlaying", !0)
+        fromStart: aD
+      } = ED;
+      await wD({
+        bytes: DD.bytes,
+        source: aD ? {
+          ...DD.source,
+          fromStart: aD
+        } : DD.source
+      }), cD.gameBridge.send("setReplayPlaying", !0)
     }
-    async function Jm(mm) {
-      await Am(mm);
+    async function WD(DD) {
+      await wD(DD);
       const {
-        fromStart: xm,
-        followEntityId: Qm,
-        matchKey: Xm
-      } = mm.source;
-      !0 !== xm && null === (null !== Qm && void 0 !== Qm ? Qm : null) && void 0 === Xm || am.gameBridge.send("setReplayPlaying", !0)
+        fromStart: ED,
+        followEntityId: aD,
+        matchKey: mD
+      } = DD.source;
+      !0 !== ED && null === (null !== aD && void 0 !== aD ? aD : null) && void 0 === mD || cD.gameBridge.send("setReplayPlaying", !0)
     }
-    async function Am(mm) {
+    async function wD(DD) {
       let {
-        bytes: xm,
-        source: Qm
-      } = mm;
-      (0, gm.h)(!0), await (0, Ym.d)(xm, Qm), !0 === Qm.fromStart && am.gameBridge.send("playReplayFromStart", null)
+        bytes: ED,
+        source: aD
+      } = DD;
+      (0, vD.m)(!0), await (0, nD.j)(ED, aD), !0 === aD.fromStart && cD.gameBridge.send("playReplayFromStart", null)
     }
   },
-  10860: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => Vm,
-      h: () => bm,
-      k: () => Fm,
-      n: () => ym,
-      p: () => em
+  10901: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => FD,
+      c: () => CD,
+      g: () => SD,
+      i: () => uD,
+      m: () => yD
     });
-    var am = Qm(10870),
-      Xm = Qm(433),
-      Om = Qm(1994),
-      nm = Qm(102),
-      gm = Qm(1397),
-      Ym = Qm(10867);
-    const cm = "~potg",
-      Km = "~start";
+    var cD = aD(10905),
+      mD = aD(412),
+      kD = aD(2062),
+      TD = aD(117),
+      vD = aD(1456),
+      nD = aD(10903);
+    const sD = "~potg",
+      ID = "~start";
 
-    function ym(mm, xm) {
+    function uD(DD, ED) {
       const {
-        from: Qm,
-        followEntityId: Xm
-      } = xm, Om = null !== Xm && am.e.test(Xm) ? `~${Xm}` : "";
-      return "start" === Qm ? "" === Om ? mm : `${mm}${Km}${Om}` : `${mm}${cm}${Om}`
+        from: aD,
+        followEntityId: mD
+      } = ED, kD = null !== mD && cD.d.test(mD) ? `~${mD}` : "";
+      return "start" === aD ? "" === kD ? DD : `${DD}${ID}${kD}` : `${DD}${sD}${kD}`
     }
 
-    function em() {
-      const mm = nm.currentUrl.getSearchParam(nm.MATCH_REPLAY_PARAM);
-      return null === mm ? null : (nm.currentUrl.removeSearchParam(nm.MATCH_REPLAY_PARAM), function(mm) {
-        const xm = mm.includes(Km),
-          Qm = xm ? Km : cm,
-          Xm = mm.indexOf(Qm),
-          Om = Xm < 0 ? mm : mm.slice(0, Xm);
-        if (!(0, am.j)(Om)) return null;
-        if (Xm < 0) return {
-          key: Om,
+    function yD() {
+      const DD = TD.currentUrl.getSearchParam(TD.MATCH_REPLAY_PARAM);
+      return null === DD ? null : (TD.currentUrl.removeSearchParam(TD.MATCH_REPLAY_PARAM), function(DD) {
+        const ED = DD.includes(ID),
+          aD = ED ? ID : sD,
+          mD = DD.indexOf(aD),
+          kD = mD < 0 ? DD : DD.slice(0, mD);
+        if (!(0, cD.o)(kD)) return null;
+        if (mD < 0) return {
+          key: kD,
           start: {
             from: "start",
             followEntityId: null
           }
         };
-        const nm = mm.slice(Xm + Qm.length);
-        return "" === nm || nm.startsWith("~") ? {
-          key: Om,
+        const TD = DD.slice(mD + aD.length);
+        return "" === TD || TD.startsWith("~") ? {
+          key: kD,
           start: {
-            from: xm ? "start" : "playOfTheGame",
-            followEntityId: am.e.test(nm.slice(1)) ? nm.slice(1) : null
+            from: ED ? "start" : "playOfTheGame",
+            followEntityId: cD.d.test(TD.slice(1)) ? TD.slice(1) : null
           }
         } : null
-      }(mm))
+      }(DD))
     }
 
-    function Fm() {
-      return nm.currentUrl.getSearchParam(nm.MATCH_REPLAY_PARAM)
+    function SD() {
+      return TD.currentUrl.getSearchParam(TD.MATCH_REPLAY_PARAM)
     }
 
-    function bm(mm) {
-      let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Fm();
-      if (null === xm) return mm;
-      const Qm = new URL(mm, window.location.origin);
-      return Qm.searchParams.set(nm.MATCH_REPLAY_PARAM, xm), Qm.pathname + Qm.search + Qm.hash
+    function CD(DD) {
+      let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : SD();
+      if (null === ED) return DD;
+      const aD = new URL(DD, window.location.origin);
+      return aD.searchParams.set(TD.MATCH_REPLAY_PARAM, ED), aD.pathname + aD.search + aD.hash
     }
-    async function Vm(mm) {
-      (0, Ym.l)(Ym.d.matchDownloading);
+    async function FD(DD) {
+      (0, nD.i)(nD.b.matchDownloading);
       try {
         return {
-          bytes: await Om.b.getMatchReplay(await gm.userContextManager.getCurrentUserContext(), mm),
+          bytes: await kD.b.getMatchReplay(await vD.userContextManager.getCurrentUserContext(), DD),
           source: {
-            fileName: mm.slice(mm.lastIndexOf("/") + 1),
-            matchKey: mm
+            fileName: DD.slice(DD.lastIndexOf("/") + 1),
+            matchKey: DD
           }
         }
-      } catch (xm) {
-        const mm = xm instanceof Xm.d && 435 === xm.httpCode && (0, am.h)(xm.responseBody) ? Ym.d.matchNotKept : Ym.d.matchDownloadFailed;
-        throw new Error(mm.text, {
-          cause: xm
+      } catch (ED) {
+        const DD = ED instanceof mD.e && 435 === ED.httpCode && (0, cD.k)(ED.responseBody) ? nD.b.matchNotKept : nD.b.matchDownloadFailed;
+        throw new Error(DD.text, {
+          cause: ED
         })
       } finally {
-        (0, Ym.h)(Ym.d.matchDownloading)
+        (0, nD.f)(nD.b.matchDownloading)
       }
     }
   },
-  10891: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => Ym,
-      f: () => gm
+  10919: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => nD,
+      f: () => vD
     });
-    var am = Qm(10870);
-    const Xm = (new TextEncoder).encode("BLXFOLLO"),
-      Om = "w",
-      nm = "m";
+    var cD = aD(10905);
+    const mD = (new TextEncoder).encode("BLXFOLLO"),
+      kD = "w",
+      TD = "m";
 
-    function gm(mm, xm) {
-      if (null === xm || !am.e.test(xm.Tm)) return mm;
-      const Qm = (new TextEncoder).encode(`${xm.whole?Om:nm}${xm.Tm}`),
-        gm = new Uint8Array(mm.length + Qm.length + 1 + Xm.length);
-      return gm.set(mm), gm.set(Qm, mm.length), gm[mm.length + Qm.length] = Qm.length, gm.set(Xm, mm.length + Qm.length + 1), gm
+    function vD(DD, ED) {
+      if (null === ED || !cD.d.test(ED.ND)) return DD;
+      const aD = (new TextEncoder).encode(`${ED.whole?kD:TD}${ED.ND}`),
+        vD = new Uint8Array(DD.length + aD.length + 1 + mD.length);
+      return vD.set(DD), vD.set(aD, DD.length), vD[DD.length + aD.length] = aD.length, vD.set(mD, DD.length + aD.length + 1), vD
     }
 
-    function Ym(mm, xm) {
-      var Qm;
-      const gm = null !== (Qm = xm.followEntityId) && void 0 !== Qm ? Qm : null;
-      return null !== gm ? {
-        Tm: gm,
-        whole: !0 === xm.fromStart
-      } : void 0 === xm.matchKey ? function(mm) {
-        const xm = mm.length - Xm.length - 1,
-          Qm = Xm.every(((Qm, am) => mm[xm + 1 + am] === Qm));
-        if (xm < 0 || !Qm || mm[xm] > xm) return null;
-        const gm = (new TextDecoder).decode(mm.subarray(xm - mm[xm], xm)),
-          Ym = gm.slice(1);
-        return gm[0] !== Om && gm[0] !== nm || !am.e.test(Ym) ? null : {
-          Tm: Ym,
-          whole: gm[0] === Om
+    function nD(DD, ED) {
+      var aD;
+      const vD = null !== (aD = ED.followEntityId) && void 0 !== aD ? aD : null;
+      return null !== vD ? {
+        ND: vD,
+        whole: !0 === ED.fromStart
+      } : void 0 === ED.matchKey ? function(DD) {
+        const ED = DD.length - mD.length - 1,
+          aD = mD.every(((aD, cD) => DD[ED + 1 + cD] === aD));
+        if (ED < 0 || !aD || DD[ED] > ED) return null;
+        const vD = (new TextDecoder).decode(DD.subarray(ED - DD[ED], ED)),
+          nD = vD.slice(1);
+        return vD[0] !== kD && vD[0] !== TD || !cD.d.test(nD) ? null : {
+          ND: nD,
+          whole: vD[0] === kD
         }
-      }(mm) : null
+      }(DD) : null
     }
   },
-  10917: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => gm,
-      f: () => Om,
-      j: () => Xm
+  10939: (DD, ED, aD) => {
+    aD.d(ED, {
+      c: () => vD,
+      f: () => kD,
+      j: () => mD
     });
-    let am = "/";
+    let cD = "/";
 
-    function Xm(mm) {
-      am = mm
+    function mD(DD) {
+      cD = DD
     }
 
-    function Om() {
-      return am
+    function kD() {
+      return cD
     }
-    let nm = !1;
-    async function gm(mm, xm) {
-      if (!nm) {
-        nm = !0;
+    let TD = !1;
+    async function vD(DD, ED) {
+      if (!TD) {
+        TD = !0;
         try {
           const [{
-            reloadBloxd: am
+            reloadBloxd: cD
           }, {
-            NotificationProvider: Xm
-          }] = await Promise.all([Promise.resolve().then((() => Qm(2403))), Promise.resolve().then((() => Qm(1805)))]);
-          if (!mm || !0 === await Xm.showPromptPopup({
+            NotificationProvider: mD
+          }] = await Promise.all([Promise.resolve().then((() => aD(2478))), Promise.resolve().then((() => aD(1870)))]);
+          if (!DD || !0 === await mD.showPromptPopup({
               title: "Unsaved changes",
               subtitle: "Exit and lose your unsaved changes?",
               confirmText: "Exit",
               tone: "destructive",
               cancelText: "Cancel",
               unlockPointerKey: "replayExitUnsavedChanges"
-            }).getResult()) return void am(xm)
-        } catch (am) {
-          console.error("Leaving the replay failed", am)
+            }).getResult()) return void cD(ED)
+        } catch (cD) {
+          console.error("Leaving the replay failed", cD)
         }
-        nm = !1
+        TD = !1
       }
     }
   },
-  10909: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => Om,
-      e: () => nm
+  10937: (DD, ED, aD) => {
+    aD.d(ED, {
+      c: () => kD,
+      e: () => TD
     });
-    var am = Qm(2695),
-      Xm = Qm(1805);
-    async function Om(mm) {
-      return !0 === await Xm.NotificationProvider.showPromptPopup({
-        title: mm,
+    var cD = aD(2772),
+      mD = aD(1870);
+    async function kD(DD) {
+      return !0 === await mD.NotificationProvider.showPromptPopup({
+        title: DD,
         confirmText: "general:yes",
         cancelText: "general:no"
       }).getResult()
     }
-    async function nm(mm) {
-      return null === am.gameBridge.latest("connectedGame").websocketUrl || Om(mm)
+    async function TD(DD) {
+      return null === cD.gameBridge.latest("connectedGame").websocketUrl || kD(DD)
     }
   },
-  10870: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => Km,
-      g: () => nm,
-      h: () => Xm,
-      j: () => em
+  10905: (DD, ED, aD) => {
+    aD.d(ED, {
+      d: () => ID,
+      g: () => TD,
+      k: () => mD,
+      o: () => yD
     });
-    const am = {
+    const cD = {
       reason: "matchNotKept"
     };
 
-    function Xm(mm) {
-      return "object" === typeof mm && null !== mm && mm.reason === am.reason
+    function mD(DD) {
+      return "object" === typeof DD && null !== DD && DD.reason === cD.reason
     }
-    const Om = "replays/m/",
-      nm = 7776e6,
-      gm = "A-Za-z0-9_",
-      Ym = new RegExp(`^${Om.replace(/\//g,"\\/")}\\d{8}\\/[${gm}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
+    const kD = "replays/m/",
+      TD = 7776e6,
+      vD = "A-Za-z0-9_",
+      nD = new RegExp(`^${kD.replace(/\//g,"\\/")}\\d{8}\\/[${vD}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
 
-    function cm(mm) {
-      return "string" === typeof mm && Ym.test(mm)
+    function sD(DD) {
+      return "string" === typeof DD && nD.test(DD)
     }
-    const Km = /^[0-9A-Za-z_-]{1,24}$/;
-    const ym = new RegExp("^replays\\/s\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$");
-    new RegExp(`(${Ym.source})|(${ym.source})`), new RegExp("^[A-Za-z0-9_-]{22}$");
+    const ID = /^[0-9A-Za-z_-]{1,24}$/;
+    const uD = new RegExp("^replays\\/s\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$");
+    new RegExp(`(${nD.source})|(${uD.source})`), new RegExp("^[A-Za-z0-9_-]{22}$");
 
-    function em(mm) {
-      return cm(mm) || function(mm) {
-        return "string" === typeof mm && ym.test(mm)
-      }(mm)
+    function yD(DD) {
+      return sD(DD) || function(DD) {
+        return "string" === typeof DD && uD.test(DD)
+      }(DD)
     }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

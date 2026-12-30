@@ -1,181 +1,181 @@
 export const id = 366;
 export const ids = [366];
 export const modules = {
-  55085: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => Px,
-      f: () => fm,
-      ChangeSet: () => hm,
-      j: () => sx,
-      m: () => lm,
-      o: () => Ux,
-      s: () => Wm,
-      u: () => Gm,
-      x: () => Ox,
-      C: () => lx,
-      B: () => Mx,
-      G: () => wx,
-      J: () => Ax,
-      K: () => Hm,
-      L: () => Vm,
-      O: () => Zx,
-      Q: () => Tm,
-      U: () => dm,
-      Y: () => Nx,
-      $: () => xQ,
-      bb: () => Sm,
-      db: () => QQ,
-      eb: () => rm
+  55517: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => eE,
+      f: () => rD,
+      ChangeSet: () => qD,
+      j: () => HE,
+      n: () => iD,
+      o: () => BE,
+      p: () => lD,
+      t: () => QD,
+      u: () => mE,
+      z: () => iE,
+      x: () => zE,
+      A: () => RE,
+      E: () => wE,
+      F: () => OD,
+      H: () => FD,
+      J: () => ME,
+      L: () => GD,
+      O: () => KD,
+      Q: () => JE,
+      U: () => Da,
+      Y: () => ND,
+      _: () => Ea,
+      bb: () => tD
     });
-    let am = [],
-      Xm = [];
+    let cD = [],
+      mD = [];
 
-    function Om(mm) {
-      if (mm < 768) return !1;
-      for (let xm = 0, Qm = am.length;;) {
-        let Om = xm + Qm >> 1;
-        if (mm < am[Om]) Qm = Om;
+    function kD(DD) {
+      if (DD < 768) return !1;
+      for (let ED = 0, aD = cD.length;;) {
+        let kD = ED + aD >> 1;
+        if (DD < cD[kD]) aD = kD;
         else {
-          if (!(mm >= Xm[Om])) return !0;
-          xm = Om + 1
+          if (!(DD >= mD[kD])) return !0;
+          ED = kD + 1
         }
-        if (xm == Qm) return !1
+        if (ED == aD) return !1
       }
     }
 
-    function nm(mm) {
-      return mm >= 127462 && mm <= 127487
+    function TD(DD) {
+      return DD >= 127462 && DD <= 127487
     }(() => {
-      let mm = "lc,34,7n,7,7b,19,,,,2,,2,,,20,b,1c,l,g,,2t,7,2,6,2,2,,4,z,,u,r,2j,b,1m,9,9,,o,4,,9,,3,,5,17,3,3b,f,,w,1j,,,,4,8,4,,3,7,a,2,t,,1m,,,,2,4,8,,9,,a,2,q,,2,2,1l,,4,2,4,2,2,3,3,,u,2,3,,b,2,1l,,4,5,,2,4,,k,2,m,6,,,1m,,,2,,4,8,,7,3,a,2,u,,1n,,,,c,,9,,14,,3,,1l,3,5,3,,4,7,2,b,2,t,,1m,,2,,2,,3,,5,2,7,2,b,2,s,2,1l,2,,,2,4,8,,9,,a,2,t,,20,,4,,2,3,,,8,,29,,2,7,c,8,2q,,2,9,b,6,22,2,r,,,,,,1j,e,,5,,2,5,b,,10,9,,2u,4,,6,,2,2,2,p,2,4,3,g,4,d,,2,2,6,,f,,jj,3,qa,3,t,3,t,2,u,2,1s,2,,7,8,,2,b,9,,19,3,3b,2,y,,3a,3,4,2,9,,6,3,63,2,2,,1m,,,7,,,,,2,8,6,a,2,,1c,h,1r,4,1c,7,,,5,,14,9,c,2,w,4,2,2,,3,1k,,,2,3,,,3,1m,8,2,2,48,3,,d,,7,4,,6,,3,2,5i,1m,,5,ek,,5f,x,2da,3,3x,,2o,w,fe,6,2x,2,n9w,4,,a,w,2,28,2,7k,,3,,4,,p,2,5,,47,2,q,i,d,,12,8,p,b,1a,3,1c,,2,4,2,2,13,,1v,6,2,2,2,2,c,,8,,1b,,1f,,,3,2,2,5,2,,,16,2,8,,6m,,2,,4,,fn4,,kh,g,g,g,a6,2,gt,,6a,,45,5,1ae,3,,2,5,4,14,3,4,,4l,2,fx,4,ar,2,49,b,4w,,1i,f,1k,3,1d,4,2,2,1x,3,10,5,,8,1q,,c,2,1g,9,a,4,2,,2n,3,2,,,2,6,,4g,,3,8,l,2,1l,2,,,,,m,,e,7,3,5,5f,8,2,3,,,n,,29,,2,6,,,2,,,2,,2,6j,,2,4,6,2,,2,r,2,2d,8,2,,,2,2y,,,,2,6,,,2t,3,2,4,,5,77,9,,2,6t,,a,2,,,4,,40,4,2,2,4,,w,a,14,6,2,4,8,,9,6,2,3,1a,d,,2,ba,7,,6,,,2a,m,2,7,,2,,2,3e,6,3,,,2,,7,,,20,2,3,,,,9n,2,f0b,5,1n,7,t4,,1r,4,29,,f5k,2,43q,,,3,4,5,8,8,2,7,u,4,44,3,1iz,1j,4,1e,8,,e,,m,5,,f,11s,7,,h,2,7,,2,,5,79,7,c5,4,15s,7,31,7,240,5,gx7k,2o,3k,6o".split(",").map((mm => mm ? parseInt(mm, 36) : 1));
-      for (let xm = 0, Qm = 0; xm < mm.length; xm++)(xm % 2 ? Xm : am).push(Qm += mm[xm])
+      let DD = "lc,34,7n,7,7b,19,,,,2,,2,,,20,b,1c,l,g,,2t,7,2,6,2,2,,4,z,,u,r,2j,b,1m,9,9,,o,4,,9,,3,,5,17,3,3b,f,,w,1j,,,,4,8,4,,3,7,a,2,t,,1m,,,,2,4,8,,9,,a,2,q,,2,2,1l,,4,2,4,2,2,3,3,,u,2,3,,b,2,1l,,4,5,,2,4,,k,2,m,6,,,1m,,,2,,4,8,,7,3,a,2,u,,1n,,,,c,,9,,14,,3,,1l,3,5,3,,4,7,2,b,2,t,,1m,,2,,2,,3,,5,2,7,2,b,2,s,2,1l,2,,,2,4,8,,9,,a,2,t,,20,,4,,2,3,,,8,,29,,2,7,c,8,2q,,2,9,b,6,22,2,r,,,,,,1j,e,,5,,2,5,b,,10,9,,2u,4,,6,,2,2,2,p,2,4,3,g,4,d,,2,2,6,,f,,jj,3,qa,3,t,3,t,2,u,2,1s,2,,7,8,,2,b,9,,19,3,3b,2,y,,3a,3,4,2,9,,6,3,63,2,2,,1m,,,7,,,,,2,8,6,a,2,,1c,h,1r,4,1c,7,,,5,,14,9,c,2,w,4,2,2,,3,1k,,,2,3,,,3,1m,8,2,2,48,3,,d,,7,4,,6,,3,2,5i,1m,,5,ek,,5f,x,2da,3,3x,,2o,w,fe,6,2x,2,n9w,4,,a,w,2,28,2,7k,,3,,4,,p,2,5,,47,2,q,i,d,,12,8,p,b,1a,3,1c,,2,4,2,2,13,,1v,6,2,2,2,2,c,,8,,1b,,1f,,,3,2,2,5,2,,,16,2,8,,6m,,2,,4,,fn4,,kh,g,g,g,a6,2,gt,,6a,,45,5,1ae,3,,2,5,4,14,3,4,,4l,2,fx,4,ar,2,49,b,4w,,1i,f,1k,3,1d,4,2,2,1x,3,10,5,,8,1q,,c,2,1g,9,a,4,2,,2n,3,2,,,2,6,,4g,,3,8,l,2,1l,2,,,,,m,,e,7,3,5,5f,8,2,3,,,n,,29,,2,6,,,2,,,2,,2,6j,,2,4,6,2,,2,r,2,2d,8,2,,,2,2y,,,,2,6,,,2t,3,2,4,,5,77,9,,2,6t,,a,2,,,4,,40,4,2,2,4,,w,a,14,6,2,4,8,,9,6,2,3,1a,d,,2,ba,7,,6,,,2a,m,2,7,,2,,2,3e,6,3,,,2,,7,,,20,2,3,,,,9n,2,f0b,5,1n,7,t4,,1r,4,29,,f5k,2,43q,,,3,4,5,8,8,2,7,u,4,44,3,1iz,1j,4,1e,8,,e,,m,5,,f,11s,7,,h,2,7,,2,,5,79,7,c5,4,15s,7,31,7,240,5,gx7k,2o,3k,6o".split(",").map((DD => DD ? parseInt(DD, 36) : 1));
+      for (let ED = 0, aD = 0; ED < DD.length; ED++)(ED % 2 ? mD : cD).push(aD += DD[ED])
     })();
-    const gm = 8205;
+    const vD = 8205;
 
-    function Ym(mm, xm) {
-      return (!(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2] ? cm : Km)(mm, xm, !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3])
+    function nD(DD, ED) {
+      return (!(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2] ? sD : ID)(DD, ED, !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3])
     }
 
-    function cm(mm, xm, Qm) {
-      if (xm == mm.length) return xm;
-      xm && em(mm.charCodeAt(xm)) && Fm(mm.charCodeAt(xm - 1)) && xm--;
-      let am = ym(mm, xm);
-      for (xm += bm(am); xm < mm.length;) {
-        let Xm = ym(mm, xm);
-        if (am == gm || Xm == gm || Qm && Om(Xm)) xm += bm(Xm), am = Xm;
+    function sD(DD, ED, aD) {
+      if (ED == DD.length) return ED;
+      ED && yD(DD.charCodeAt(ED)) && SD(DD.charCodeAt(ED - 1)) && ED--;
+      let cD = uD(DD, ED);
+      for (ED += CD(cD); ED < DD.length;) {
+        let mD = uD(DD, ED);
+        if (cD == vD || mD == vD || aD && kD(mD)) ED += CD(mD), cD = mD;
         else {
-          if (!nm(Xm)) break;
+          if (!TD(mD)) break;
           {
-            let Qm = 0,
-              am = xm - 2;
-            for (; am >= 0 && nm(ym(mm, am));) Qm++, am -= 2;
-            if (Qm % 2 == 0) break;
-            xm += 2
+            let aD = 0,
+              cD = ED - 2;
+            for (; cD >= 0 && TD(uD(DD, cD));) aD++, cD -= 2;
+            if (aD % 2 == 0) break;
+            ED += 2
           }
         }
       }
-      return xm
+      return ED
     }
 
-    function Km(mm, xm, Qm) {
-      for (; xm > 0;) {
-        let am = cm(mm, xm - 2, Qm);
-        if (am < xm) return am;
-        xm--
+    function ID(DD, ED, aD) {
+      for (; ED > 0;) {
+        let cD = sD(DD, ED - 2, aD);
+        if (cD < ED) return cD;
+        ED--
       }
       return 0
     }
 
-    function ym(mm, xm) {
-      let Qm = mm.charCodeAt(xm);
-      if (!Fm(Qm) || xm + 1 == mm.length) return Qm;
-      let am = mm.charCodeAt(xm + 1);
-      return em(am) ? am - 56320 + (Qm - 55296 << 10) + 65536 : Qm
+    function uD(DD, ED) {
+      let aD = DD.charCodeAt(ED);
+      if (!SD(aD) || ED + 1 == DD.length) return aD;
+      let cD = DD.charCodeAt(ED + 1);
+      return yD(cD) ? cD - 56320 + (aD - 55296 << 10) + 65536 : aD
     }
 
-    function em(mm) {
-      return mm >= 56320 && mm < 57344
+    function yD(DD) {
+      return DD >= 56320 && DD < 57344
     }
 
-    function Fm(mm) {
-      return mm >= 55296 && mm < 56320
+    function SD(DD) {
+      return DD >= 55296 && DD < 56320
     }
 
-    function bm(mm) {
-      return mm < 65536 ? 1 : 2
+    function CD(DD) {
+      return DD < 65536 ? 1 : 2
     }
-    class Vm {
-      lineAt(mm) {
-        if (mm < 0 || mm > this.length) throw new RangeError(`Invalid position ${mm} in document of length ${this.length}`);
-        return this.lineInner(mm, !1, 1, 0)
+    class FD {
+      lineAt(DD) {
+        if (DD < 0 || DD > this.length) throw new RangeError(`Invalid position ${DD} in document of length ${this.length}`);
+        return this.lineInner(DD, !1, 1, 0)
       }
-      line(mm) {
-        if (mm < 1 || mm > this.lines) throw new RangeError(`Invalid line number ${mm} in ${this.lines}-line document`);
-        return this.lineInner(mm, !0, 1, 0)
+      line(DD) {
+        if (DD < 1 || DD > this.lines) throw new RangeError(`Invalid line number ${DD} in ${this.lines}-line document`);
+        return this.lineInner(DD, !0, 1, 0)
       }
-      replace(mm, xm, Qm) {
-        [mm, xm] = om(this, mm, xm);
-        let am = [];
-        return this.decompose(0, mm, am, 2), Qm.length && Qm.decompose(0, Qm.length, am, 3), this.decompose(xm, this.length, am, 1), um.from(am, this.length - (xm - mm) + Qm.length)
+      replace(DD, ED, aD) {
+        [DD, ED] = PD(this, DD, ED);
+        let cD = [];
+        return this.decompose(0, DD, cD, 2), aD.length && aD.decompose(0, aD.length, cD, 3), this.decompose(ED, this.length, cD, 1), VD.from(cD, this.length - (ED - DD) + aD.length)
       }
-      append(mm) {
-        return this.replace(this.length, this.length, mm)
+      append(DD) {
+        return this.replace(this.length, this.length, DD)
       }
-      slice(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length;
-        [mm, xm] = om(this, mm, xm);
-        let Qm = [];
-        return this.decompose(mm, xm, Qm, 0), um.from(Qm, xm - mm)
+      slice(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length;
+        [DD, ED] = PD(this, DD, ED);
+        let aD = [];
+        return this.decompose(DD, ED, aD, 0), VD.from(aD, ED - DD)
       }
-      eq(mm) {
-        if (mm == this) return !0;
-        if (mm.length != this.length || mm.lines != this.lines) return !1;
-        let xm = this.scanIdentical(mm, 1),
-          Qm = this.length - this.scanIdentical(mm, -1),
-          am = new Jm(this),
-          Xm = new Jm(mm);
-        for (let Om = xm, nm = xm;;) {
-          if (am.next(Om), Xm.next(Om), Om = 0, am.lineBreak != Xm.lineBreak || am.done != Xm.done || am.value != Xm.value) return !1;
-          if (nm += am.value.length, am.done || nm >= Qm) return !0
+      eq(DD) {
+        if (DD == this) return !0;
+        if (DD.length != this.length || DD.lines != this.lines) return !1;
+        let ED = this.scanIdentical(DD, 1),
+          aD = this.length - this.scanIdentical(DD, -1),
+          cD = new WD(this),
+          mD = new WD(DD);
+        for (let kD = ED, TD = ED;;) {
+          if (cD.next(kD), mD.next(kD), kD = 0, cD.lineBreak != mD.lineBreak || cD.done != mD.done || cD.value != mD.value) return !1;
+          if (TD += cD.value.length, cD.done || TD >= aD) return !0
         }
       }
       iter() {
-        return new Jm(this, arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1)
+        return new WD(this, arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1)
       }
-      iterRange(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length;
-        return new Am(this, mm, xm)
+      iterRange(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length;
+        return new wD(this, DD, ED)
       }
-      iterLines(mm, xm) {
-        let Qm;
-        if (null == mm) Qm = this.iter();
+      iterLines(DD, ED) {
+        let aD;
+        if (null == DD) aD = this.iter();
         else {
-          null == xm && (xm = this.lines + 1);
-          let am = this.line(mm).from;
-          Qm = this.iterRange(am, Math.max(am, xm == this.lines + 1 ? this.length : xm <= 1 ? 0 : this.line(xm - 1).to))
+          null == ED && (ED = this.lines + 1);
+          let cD = this.line(DD).from;
+          aD = this.iterRange(cD, Math.max(cD, ED == this.lines + 1 ? this.length : ED <= 1 ? 0 : this.line(ED - 1).to))
         }
-        return new Zm(Qm)
+        return new MD(aD)
       }
       toString() {
         return this.sliceString(0)
       }
       toJSON() {
-        let mm = [];
-        return this.flatten(mm), mm
+        let DD = [];
+        return this.flatten(DD), DD
       }
       constructor() {}
-      static of (mm) {
-        if (0 == mm.length) throw new RangeError("A document must have at least one line");
-        return 1 != mm.length || mm[0] ? mm.length <= 32 ? new Dm(mm) : um.from(Dm.split(mm, [])) : Vm.empty
+      static of (DD) {
+        if (0 == DD.length) throw new RangeError("A document must have at least one line");
+        return 1 != DD.length || DD[0] ? DD.length <= 32 ? new jD(DD) : VD.from(jD.split(DD, [])) : FD.empty
       }
     }
-    class Dm extends Vm {
-      constructor(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : function(mm) {
-          let xm = -1;
-          for (let Qm of mm) xm += Qm.length + 1;
-          return xm
-        }(mm);
-        super(), this.text = mm, this.length = xm
+    class jD extends FD {
+      constructor(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : function(DD) {
+          let ED = -1;
+          for (let aD of DD) ED += aD.length + 1;
+          return ED
+        }(DD);
+        super(), this.text = DD, this.length = ED
       }
       get lines() {
         return this.text.length
@@ -183,629 +183,629 @@ export const modules = {
       get children() {
         return null
       }
-      lineInner(mm, xm, Qm, am) {
-        for (let Xm = 0;; Xm++) {
-          let Om = this.text[Xm],
-            nm = am + Om.length;
-          if ((xm ? Qm : nm) >= mm) return new km(am, nm, Qm, Om);
-          am = nm + 1, Qm++
+      lineInner(DD, ED, aD, cD) {
+        for (let mD = 0;; mD++) {
+          let kD = this.text[mD],
+            TD = cD + kD.length;
+          if ((ED ? aD : TD) >= DD) return new AD(cD, TD, aD, kD);
+          cD = TD + 1, aD++
         }
       }
-      decompose(mm, xm, Qm, am) {
-        let Xm = mm <= 0 && xm >= this.length ? this : new Dm(tm(this.text, mm, xm), Math.min(xm, this.length) - Math.max(0, mm));
-        if (1 & am) {
-          let mm = Qm.pop(),
-            xm = Pm(Xm.text, mm.text.slice(), 0, Xm.length);
-          if (xm.length <= 32) Qm.push(new Dm(xm, mm.length + Xm.length));
+      decompose(DD, ED, aD, cD) {
+        let mD = DD <= 0 && ED >= this.length ? this : new jD(bD(this.text, DD, ED), Math.min(ED, this.length) - Math.max(0, DD));
+        if (1 & cD) {
+          let DD = aD.pop(),
+            ED = eD(mD.text, DD.text.slice(), 0, mD.length);
+          if (ED.length <= 32) aD.push(new jD(ED, DD.length + mD.length));
           else {
-            let mm = xm.length >> 1;
-            Qm.push(new Dm(xm.slice(0, mm)), new Dm(xm.slice(mm)))
+            let DD = ED.length >> 1;
+            aD.push(new jD(ED.slice(0, DD)), new jD(ED.slice(DD)))
           }
-        } else Qm.push(Xm)
+        } else aD.push(mD)
       }
-      replace(mm, xm, Qm) {
-        if (!(Qm instanceof Dm)) return super.replace(mm, xm, Qm);
-        [mm, xm] = om(this, mm, xm);
-        let am = Pm(this.text, Pm(Qm.text, tm(this.text, 0, mm)), xm),
-          Xm = this.length + Qm.length - (xm - mm);
-        return am.length <= 32 ? new Dm(am, Xm) : um.from(Dm.split(am, []), Xm)
+      replace(DD, ED, aD) {
+        if (!(aD instanceof jD)) return super.replace(DD, ED, aD);
+        [DD, ED] = PD(this, DD, ED);
+        let cD = eD(this.text, eD(aD.text, bD(this.text, 0, DD)), ED),
+          mD = this.length + aD.length - (ED - DD);
+        return cD.length <= 32 ? new jD(cD, mD) : VD.from(jD.split(cD, []), mD)
       }
-      sliceString(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length,
-          Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "\n";
-        [mm, xm] = om(this, mm, xm);
-        let am = "";
-        for (let Xm = 0, Om = 0; Xm <= xm && Om < this.text.length; Om++) {
-          let nm = this.text[Om],
-            gm = Xm + nm.length;
-          Xm > mm && Om && (am += Qm), mm < gm && xm > Xm && (am += nm.slice(Math.max(0, mm - Xm), xm - Xm)), Xm = gm + 1
+      sliceString(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length,
+          aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "\n";
+        [DD, ED] = PD(this, DD, ED);
+        let cD = "";
+        for (let mD = 0, kD = 0; mD <= ED && kD < this.text.length; kD++) {
+          let TD = this.text[kD],
+            vD = mD + TD.length;
+          mD > DD && kD && (cD += aD), DD < vD && ED > mD && (cD += TD.slice(Math.max(0, DD - mD), ED - mD)), mD = vD + 1
         }
-        return am
+        return cD
       }
-      flatten(mm) {
-        for (let xm of this.text) mm.push(xm)
+      flatten(DD) {
+        for (let ED of this.text) DD.push(ED)
       }
       scanIdentical() {
         return 0
       }
-      static split(mm, xm) {
-        let Qm = [],
-          am = -1;
-        for (let Xm of mm) Qm.push(Xm), am += Xm.length + 1, 32 == Qm.length && (xm.push(new Dm(Qm, am)), Qm = [], am = -1);
-        return am > -1 && xm.push(new Dm(Qm, am)), xm
+      static split(DD, ED) {
+        let aD = [],
+          cD = -1;
+        for (let mD of DD) aD.push(mD), cD += mD.length + 1, 32 == aD.length && (ED.push(new jD(aD, cD)), aD = [], cD = -1);
+        return cD > -1 && ED.push(new jD(aD, cD)), ED
       }
     }
-    class um extends Vm {
-      constructor(mm, xm) {
-        super(), this.children = mm, this.length = xm, this.lines = 0;
-        for (let Qm of mm) this.lines += Qm.lines
+    class VD extends FD {
+      constructor(DD, ED) {
+        super(), this.children = DD, this.length = ED, this.lines = 0;
+        for (let aD of DD) this.lines += aD.lines
       }
-      lineInner(mm, xm, Qm, am) {
-        for (let Xm = 0;; Xm++) {
-          let Om = this.children[Xm],
-            nm = am + Om.length,
-            gm = Qm + Om.lines - 1;
-          if ((xm ? gm : nm) >= mm) return Om.lineInner(mm, xm, Qm, am);
-          am = nm + 1, Qm = gm + 1
+      lineInner(DD, ED, aD, cD) {
+        for (let mD = 0;; mD++) {
+          let kD = this.children[mD],
+            TD = cD + kD.length,
+            vD = aD + kD.lines - 1;
+          if ((ED ? vD : TD) >= DD) return kD.lineInner(DD, ED, aD, cD);
+          cD = TD + 1, aD = vD + 1
         }
       }
-      decompose(mm, xm, Qm, am) {
-        for (let Xm = 0, Om = 0; Om <= xm && Xm < this.children.length; Xm++) {
-          let nm = this.children[Xm],
-            gm = Om + nm.length;
-          if (mm <= gm && xm >= Om) {
-            let Xm = am & ((Om <= mm ? 1 : 0) | (gm >= xm ? 2 : 0));
-            Om >= mm && gm <= xm && !Xm ? Qm.push(nm) : nm.decompose(mm - Om, xm - Om, Qm, Xm)
+      decompose(DD, ED, aD, cD) {
+        for (let mD = 0, kD = 0; kD <= ED && mD < this.children.length; mD++) {
+          let TD = this.children[mD],
+            vD = kD + TD.length;
+          if (DD <= vD && ED >= kD) {
+            let mD = cD & ((kD <= DD ? 1 : 0) | (vD >= ED ? 2 : 0));
+            kD >= DD && vD <= ED && !mD ? aD.push(TD) : TD.decompose(DD - kD, ED - kD, aD, mD)
           }
-          Om = gm + 1
+          kD = vD + 1
         }
       }
-      replace(mm, xm, Qm) {
-        if ([mm, xm] = om(this, mm, xm), Qm.lines < this.lines)
-          for (let am = 0, Xm = 0; am < this.children.length; am++) {
-            let Om = this.children[am],
-              nm = Xm + Om.length;
-            if (mm >= Xm && xm <= nm) {
-              let gm = Om.replace(mm - Xm, xm - Xm, Qm),
-                Ym = this.lines - Om.lines + gm.lines;
-              if (gm.lines < Ym >> 4 && gm.lines > Ym >> 6) {
-                let Xm = this.children.slice();
-                return Xm[am] = gm, new um(Xm, this.length - (xm - mm) + Qm.length)
+      replace(DD, ED, aD) {
+        if ([DD, ED] = PD(this, DD, ED), aD.lines < this.lines)
+          for (let cD = 0, mD = 0; cD < this.children.length; cD++) {
+            let kD = this.children[cD],
+              TD = mD + kD.length;
+            if (DD >= mD && ED <= TD) {
+              let vD = kD.replace(DD - mD, ED - mD, aD),
+                nD = this.lines - kD.lines + vD.lines;
+              if (vD.lines < nD >> 4 && vD.lines > nD >> 6) {
+                let mD = this.children.slice();
+                return mD[cD] = vD, new VD(mD, this.length - (ED - DD) + aD.length)
               }
-              return super.replace(Xm, nm, gm)
+              return super.replace(mD, TD, vD)
             }
-            Xm = nm + 1
+            mD = TD + 1
           }
-        return super.replace(mm, xm, Qm)
+        return super.replace(DD, ED, aD)
       }
-      sliceString(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length,
-          Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "\n";
-        [mm, xm] = om(this, mm, xm);
-        let am = "";
-        for (let Xm = 0, Om = 0; Xm < this.children.length && Om <= xm; Xm++) {
-          let nm = this.children[Xm],
-            gm = Om + nm.length;
-          Om > mm && Xm && (am += Qm), mm < gm && xm > Om && (am += nm.sliceString(mm - Om, xm - Om, Qm)), Om = gm + 1
+      sliceString(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length,
+          aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "\n";
+        [DD, ED] = PD(this, DD, ED);
+        let cD = "";
+        for (let mD = 0, kD = 0; mD < this.children.length && kD <= ED; mD++) {
+          let TD = this.children[mD],
+            vD = kD + TD.length;
+          kD > DD && mD && (cD += aD), DD < vD && ED > kD && (cD += TD.sliceString(DD - kD, ED - kD, aD)), kD = vD + 1
         }
-        return am
+        return cD
       }
-      flatten(mm) {
-        for (let xm of this.children) xm.flatten(mm)
+      flatten(DD) {
+        for (let ED of this.children) ED.flatten(DD)
       }
-      scanIdentical(mm, xm) {
-        if (!(mm instanceof um)) return 0;
-        let Qm = 0,
-          [am, Xm, Om, nm] = xm > 0 ? [0, 0, this.children.length, mm.children.length] : [this.children.length - 1, mm.children.length - 1, -1, -1];
-        for (;; am += xm, Xm += xm) {
-          if (am == Om || Xm == nm) return Qm;
-          let gm = this.children[am],
-            Ym = mm.children[Xm];
-          if (gm != Ym) return Qm + gm.scanIdentical(Ym, xm);
-          Qm += gm.length + 1
+      scanIdentical(DD, ED) {
+        if (!(DD instanceof VD)) return 0;
+        let aD = 0,
+          [cD, mD, kD, TD] = ED > 0 ? [0, 0, this.children.length, DD.children.length] : [this.children.length - 1, DD.children.length - 1, -1, -1];
+        for (;; cD += ED, mD += ED) {
+          if (cD == kD || mD == TD) return aD;
+          let vD = this.children[cD],
+            nD = DD.children[mD];
+          if (vD != nD) return aD + vD.scanIdentical(nD, ED);
+          aD += vD.length + 1
         }
       }
-      static from(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : mm.reduce(((mm, xm) => mm + xm.length + 1), -1),
-          Qm = 0;
-        for (let em of mm) Qm += em.lines;
-        if (Qm < 32) {
-          let Qm = [];
-          for (let xm of mm) xm.flatten(Qm);
-          return new Dm(Qm, xm)
+      static from(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : DD.reduce(((DD, ED) => DD + ED.length + 1), -1),
+          aD = 0;
+        for (let yD of DD) aD += yD.lines;
+        if (aD < 32) {
+          let aD = [];
+          for (let ED of DD) ED.flatten(aD);
+          return new jD(aD, ED)
         }
-        let am = Math.max(32, Qm >> 5),
-          Xm = am << 1,
-          Om = am >> 1,
-          nm = [],
-          gm = 0,
-          Ym = -1,
-          cm = [];
+        let cD = Math.max(32, aD >> 5),
+          mD = cD << 1,
+          kD = cD >> 1,
+          TD = [],
+          vD = 0,
+          nD = -1,
+          sD = [];
 
-        function Km(mm) {
-          let xm;
-          if (mm.lines > Xm && mm instanceof um)
-            for (let Qm of mm.children) Km(Qm);
-          else mm.lines > Om && (gm > Om || !gm) ? (ym(), nm.push(mm)) : mm instanceof Dm && gm && (xm = cm[cm.length - 1]) instanceof Dm && mm.lines + xm.lines <= 32 ? (gm += mm.lines, Ym += mm.length + 1, cm[cm.length - 1] = new Dm(xm.text.concat(mm.text), xm.length + 1 + mm.length)) : (gm + mm.lines > am && ym(), gm += mm.lines, Ym += mm.length + 1, cm.push(mm))
+        function ID(DD) {
+          let ED;
+          if (DD.lines > mD && DD instanceof VD)
+            for (let aD of DD.children) ID(aD);
+          else DD.lines > kD && (vD > kD || !vD) ? (uD(), TD.push(DD)) : DD instanceof jD && vD && (ED = sD[sD.length - 1]) instanceof jD && DD.lines + ED.lines <= 32 ? (vD += DD.lines, nD += DD.length + 1, sD[sD.length - 1] = new jD(ED.text.concat(DD.text), ED.length + 1 + DD.length)) : (vD + DD.lines > cD && uD(), vD += DD.lines, nD += DD.length + 1, sD.push(DD))
         }
 
-        function ym() {
-          0 != gm && (nm.push(1 == cm.length ? cm[0] : um.from(cm, Ym)), Ym = -1, gm = cm.length = 0)
+        function uD() {
+          0 != vD && (TD.push(1 == sD.length ? sD[0] : VD.from(sD, nD)), nD = -1, vD = sD.length = 0)
         }
-        for (let em of mm) Km(em);
-        return ym(), 1 == nm.length ? nm[0] : new um(nm, xm)
+        for (let yD of DD) ID(yD);
+        return uD(), 1 == TD.length ? TD[0] : new VD(TD, ED)
       }
     }
 
-    function Pm(mm, xm) {
-      let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-        am = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1e9;
-      for (let Xm = 0, Om = 0, nm = !0; Om < mm.length && Xm <= am; Om++) {
-        let gm = mm[Om],
-          Ym = Xm + gm.length;
-        Ym >= Qm && (Ym > am && (gm = gm.slice(0, am - Xm)), Xm < Qm && (gm = gm.slice(Qm - Xm)), nm ? (xm[xm.length - 1] += gm, nm = !1) : xm.push(gm)), Xm = Ym + 1
+    function eD(DD, ED) {
+      let aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+        cD = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1e9;
+      for (let mD = 0, kD = 0, TD = !0; kD < DD.length && mD <= cD; kD++) {
+        let vD = DD[kD],
+          nD = mD + vD.length;
+        nD >= aD && (nD > cD && (vD = vD.slice(0, cD - mD)), mD < aD && (vD = vD.slice(aD - mD)), TD ? (ED[ED.length - 1] += vD, TD = !1) : ED.push(vD)), mD = nD + 1
       }
-      return xm
+      return ED
     }
 
-    function tm(mm, xm, Qm) {
-      return Pm(mm, [""], xm, Qm)
+    function bD(DD, ED, aD) {
+      return eD(DD, [""], ED, aD)
     }
-    Vm.empty = new Dm([""], 0);
-    class Jm {
-      constructor(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        this.dir = xm, this.done = !1, this.lineBreak = !1, this.value = "", this.nodes = [mm], this.offsets = [xm > 0 ? 1 : (mm instanceof Dm ? mm.text.length : mm.children.length) << 1]
+    FD.empty = new jD([""], 0);
+    class WD {
+      constructor(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        this.dir = ED, this.done = !1, this.lineBreak = !1, this.value = "", this.nodes = [DD], this.offsets = [ED > 0 ? 1 : (DD instanceof jD ? DD.text.length : DD.children.length) << 1]
       }
-      nextInner(mm, xm) {
+      nextInner(DD, ED) {
         for (this.done = this.lineBreak = !1;;) {
-          let Qm = this.nodes.length - 1,
-            am = this.nodes[Qm],
-            Xm = this.offsets[Qm],
-            Om = Xm >> 1,
-            nm = am instanceof Dm ? am.text.length : am.children.length;
-          if (Om == (xm > 0 ? nm : 0)) {
-            if (0 == Qm) return this.done = !0, this.value = "", this;
-            xm > 0 && this.offsets[Qm - 1]++, this.nodes.pop(), this.offsets.pop()
-          } else if ((1 & Xm) == (xm > 0 ? 0 : 1)) {
-            if (this.offsets[Qm] += xm, 0 == mm) return this.lineBreak = !0, this.value = "\n", this;
-            mm--
-          } else if (am instanceof Dm) {
-            let Xm = am.text[Om + (xm < 0 ? -1 : 0)];
-            if (this.offsets[Qm] += xm, Xm.length > Math.max(0, mm)) return this.value = 0 == mm ? Xm : xm > 0 ? Xm.slice(mm) : Xm.slice(0, Xm.length - mm), this;
-            mm -= Xm.length
+          let aD = this.nodes.length - 1,
+            cD = this.nodes[aD],
+            mD = this.offsets[aD],
+            kD = mD >> 1,
+            TD = cD instanceof jD ? cD.text.length : cD.children.length;
+          if (kD == (ED > 0 ? TD : 0)) {
+            if (0 == aD) return this.done = !0, this.value = "", this;
+            ED > 0 && this.offsets[aD - 1]++, this.nodes.pop(), this.offsets.pop()
+          } else if ((1 & mD) == (ED > 0 ? 0 : 1)) {
+            if (this.offsets[aD] += ED, 0 == DD) return this.lineBreak = !0, this.value = "\n", this;
+            DD--
+          } else if (cD instanceof jD) {
+            let mD = cD.text[kD + (ED < 0 ? -1 : 0)];
+            if (this.offsets[aD] += ED, mD.length > Math.max(0, DD)) return this.value = 0 == DD ? mD : ED > 0 ? mD.slice(DD) : mD.slice(0, mD.length - DD), this;
+            DD -= mD.length
           } else {
-            let Xm = am.children[Om + (xm < 0 ? -1 : 0)];
-            mm > Xm.length ? (mm -= Xm.length, this.offsets[Qm] += xm) : (xm < 0 && this.offsets[Qm]--, this.nodes.push(Xm), this.offsets.push(xm > 0 ? 1 : (Xm instanceof Dm ? Xm.text.length : Xm.children.length) << 1))
+            let mD = cD.children[kD + (ED < 0 ? -1 : 0)];
+            DD > mD.length ? (DD -= mD.length, this.offsets[aD] += ED) : (ED < 0 && this.offsets[aD]--, this.nodes.push(mD), this.offsets.push(ED > 0 ? 1 : (mD instanceof jD ? mD.text.length : mD.children.length) << 1))
           }
         }
       }
       next() {
-        let mm = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        return mm < 0 && (this.nextInner(-mm, -this.dir), mm = this.value.length), this.nextInner(mm, this.dir)
+        let DD = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        return DD < 0 && (this.nextInner(-DD, -this.dir), DD = this.value.length), this.nextInner(DD, this.dir)
       }
     }
-    class Am {
-      constructor(mm, xm, Qm) {
-        this.value = "", this.done = !1, this.cursor = new Jm(mm, xm > Qm ? -1 : 1), this.pos = xm > Qm ? mm.length : 0, this.from = Math.min(xm, Qm), this.to = Math.max(xm, Qm)
+    class wD {
+      constructor(DD, ED, aD) {
+        this.value = "", this.done = !1, this.cursor = new WD(DD, ED > aD ? -1 : 1), this.pos = ED > aD ? DD.length : 0, this.from = Math.min(ED, aD), this.to = Math.max(ED, aD)
       }
-      nextInner(mm, xm) {
-        if (xm < 0 ? this.pos <= this.from : this.pos >= this.to) return this.value = "", this.done = !0, this;
-        mm += Math.max(0, xm < 0 ? this.pos - this.to : this.from - this.pos);
-        let Qm = xm < 0 ? this.pos - this.from : this.to - this.pos;
-        mm > Qm && (mm = Qm), Qm -= mm;
+      nextInner(DD, ED) {
+        if (ED < 0 ? this.pos <= this.from : this.pos >= this.to) return this.value = "", this.done = !0, this;
+        DD += Math.max(0, ED < 0 ? this.pos - this.to : this.from - this.pos);
+        let aD = ED < 0 ? this.pos - this.from : this.to - this.pos;
+        DD > aD && (DD = aD), aD -= DD;
         let {
-          value: am
-        } = this.cursor.next(mm);
-        return this.pos += (am.length + mm) * xm, this.value = am.length <= Qm ? am : xm < 0 ? am.slice(am.length - Qm) : am.slice(0, Qm), this.done = !this.value, this
+          value: cD
+        } = this.cursor.next(DD);
+        return this.pos += (cD.length + DD) * ED, this.value = cD.length <= aD ? cD : ED < 0 ? cD.slice(cD.length - aD) : cD.slice(0, aD), this.done = !this.value, this
       }
       next() {
-        let mm = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        return mm < 0 ? mm = Math.max(mm, this.from - this.pos) : mm > 0 && (mm = Math.min(mm, this.to - this.pos)), this.nextInner(mm, this.cursor.dir)
+        let DD = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        return DD < 0 ? DD = Math.max(DD, this.from - this.pos) : DD > 0 && (DD = Math.min(DD, this.to - this.pos)), this.nextInner(DD, this.cursor.dir)
       }
       get lineBreak() {
         return this.cursor.lineBreak && "" != this.value
       }
     }
-    class Zm {
-      constructor(mm) {
-        this.inner = mm, this.afterBreak = !0, this.value = "", this.done = !1
+    class MD {
+      constructor(DD) {
+        this.inner = DD, this.afterBreak = !0, this.value = "", this.done = !1
       }
       next() {
-        let mm = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+        let DD = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
           {
-            done: xm,
-            lineBreak: Qm,
-            value: am
-          } = this.inner.next(mm);
-        return xm && this.afterBreak ? (this.value = "", this.afterBreak = !1) : xm ? (this.done = !0, this.value = "") : Qm ? this.afterBreak ? this.value = "" : (this.afterBreak = !0, this.next()) : (this.value = am, this.afterBreak = !1), this
+            done: ED,
+            lineBreak: aD,
+            value: cD
+          } = this.inner.next(DD);
+        return ED && this.afterBreak ? (this.value = "", this.afterBreak = !1) : ED ? (this.done = !0, this.value = "") : aD ? this.afterBreak ? this.value = "" : (this.afterBreak = !0, this.next()) : (this.value = cD, this.afterBreak = !1), this
       }
       get lineBreak() {
         return !1
       }
     }
-    "undefined" != typeof Symbol && (Vm.prototype[Symbol.iterator] = function() {
+    "undefined" != typeof Symbol && (FD.prototype[Symbol.iterator] = function() {
       return this.iter()
-    }, Jm.prototype[Symbol.iterator] = Am.prototype[Symbol.iterator] = Zm.prototype[Symbol.iterator] = function() {
+    }, WD.prototype[Symbol.iterator] = wD.prototype[Symbol.iterator] = MD.prototype[Symbol.iterator] = function() {
       return this
     });
-    class km {
-      constructor(mm, xm, Qm, am) {
-        this.from = mm, this.to = xm, this.number = Qm, this.text = am
+    class AD {
+      constructor(DD, ED, aD, cD) {
+        this.from = DD, this.to = ED, this.number = aD, this.text = cD
       }
       get length() {
         return this.to - this.from
       }
     }
 
-    function om(mm, xm, Qm) {
-      return [xm = Math.max(0, Math.min(mm.length, xm)), Math.max(xm, Math.min(mm.length, Qm))]
+    function PD(DD, ED, aD) {
+      return [ED = Math.max(0, Math.min(DD.length, ED)), Math.max(ED, Math.min(DD.length, aD))]
     }
 
-    function Sm(mm, xm) {
-      return Ym(mm, xm, !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2], !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3])
+    function ND(DD, ED) {
+      return nD(DD, ED, !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2], !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3])
     }
 
-    function Tm(mm, xm) {
-      let Qm = mm.charCodeAt(xm);
-      if (!((am = Qm) >= 55296 && am < 56320) || xm + 1 == mm.length) return Qm;
-      var am;
-      let Xm = mm.charCodeAt(xm + 1);
-      return function(mm) {
-        return mm >= 56320 && mm < 57344
-      }(Xm) ? Xm - 56320 + (Qm - 55296 << 10) + 65536 : Qm
+    function GD(DD, ED) {
+      let aD = DD.charCodeAt(ED);
+      if (!((cD = aD) >= 55296 && cD < 56320) || ED + 1 == DD.length) return aD;
+      var cD;
+      let mD = DD.charCodeAt(ED + 1);
+      return function(DD) {
+        return DD >= 56320 && DD < 57344
+      }(mD) ? mD - 56320 + (aD - 55296 << 10) + 65536 : aD
     }
 
-    function rm(mm) {
-      return mm <= 65535 ? String.fromCharCode(mm) : (mm -= 65536, String.fromCharCode(55296 + (mm >> 10), 56320 + (1023 & mm)))
+    function tD(DD) {
+      return DD <= 65535 ? String.fromCharCode(DD) : (DD -= 65536, String.fromCharCode(55296 + (DD >> 10), 56320 + (1023 & DD)))
     }
 
-    function dm(mm) {
-      return mm < 65536 ? 1 : 2
+    function KD(DD) {
+      return DD < 65536 ? 1 : 2
     }
-    const sm = /\r\n?|\n/;
-    var Gm = function(mm) {
-      return mm[mm.Simple = 0] = "Simple", mm[mm.TrackDel = 1] = "TrackDel", mm[mm.TrackBefore = 2] = "TrackBefore", mm[mm.TrackAfter = 3] = "TrackAfter", mm
-    }(Gm || (Gm = {}));
-    class fm {
-      constructor(mm) {
-        this.sections = mm
+    const HD = /\r\n?|\n/;
+    var QD = function(DD) {
+      return DD[DD.Simple = 0] = "Simple", DD[DD.TrackDel = 1] = "TrackDel", DD[DD.TrackBefore = 2] = "TrackBefore", DD[DD.TrackAfter = 3] = "TrackAfter", DD
+    }(QD || (QD = {}));
+    class rD {
+      constructor(DD) {
+        this.sections = DD
       }
       get length() {
-        let mm = 0;
-        for (let xm = 0; xm < this.sections.length; xm += 2) mm += this.sections[xm];
-        return mm
+        let DD = 0;
+        for (let ED = 0; ED < this.sections.length; ED += 2) DD += this.sections[ED];
+        return DD
       }
       get newLength() {
-        let mm = 0;
-        for (let xm = 0; xm < this.sections.length; xm += 2) {
-          let Qm = this.sections[xm + 1];
-          mm += Qm < 0 ? this.sections[xm] : Qm
+        let DD = 0;
+        for (let ED = 0; ED < this.sections.length; ED += 2) {
+          let aD = this.sections[ED + 1];
+          DD += aD < 0 ? this.sections[ED] : aD
         }
-        return mm
+        return DD
       }
       get empty() {
         return 0 == this.sections.length || 2 == this.sections.length && this.sections[1] < 0
       }
-      iterGaps(mm) {
-        for (let xm = 0, Qm = 0, am = 0; xm < this.sections.length;) {
-          let Xm = this.sections[xm++],
-            Om = this.sections[xm++];
-          Om < 0 ? (mm(Qm, am, Xm), am += Xm) : am += Om, Qm += Xm
+      iterGaps(DD) {
+        for (let ED = 0, aD = 0, cD = 0; ED < this.sections.length;) {
+          let mD = this.sections[ED++],
+            kD = this.sections[ED++];
+          kD < 0 ? (DD(aD, cD, mD), cD += mD) : cD += kD, aD += mD
         }
       }
-      iterChangedRanges(mm) {
-        wm(this, mm, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])
+      iterChangedRanges(DD) {
+        RD(this, DD, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])
       }
       get invertedDesc() {
-        let mm = [];
-        for (let xm = 0; xm < this.sections.length;) {
-          let Qm = this.sections[xm++],
-            am = this.sections[xm++];
-          am < 0 ? mm.push(Qm, am) : mm.push(am, Qm)
+        let DD = [];
+        for (let ED = 0; ED < this.sections.length;) {
+          let aD = this.sections[ED++],
+            cD = this.sections[ED++];
+          cD < 0 ? DD.push(aD, cD) : DD.push(cD, aD)
         }
-        return new fm(mm)
+        return new rD(DD)
       }
-      composeDesc(mm) {
-        return this.empty ? mm : mm.empty ? this : Em(this, mm)
+      composeDesc(DD) {
+        return this.empty ? DD : DD.empty ? this : oD(this, DD)
       }
-      mapDesc(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return mm.empty ? this : Im(this, mm, xm)
+      mapDesc(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return DD.empty ? this : XD(this, DD, ED)
       }
-      mapPos(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
-          Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Gm.Simple,
-          am = 0,
-          Xm = 0;
-        for (let Om = 0; Om < this.sections.length;) {
-          let nm = this.sections[Om++],
-            gm = this.sections[Om++],
-            Ym = am + nm;
-          if (gm < 0) {
-            if (Ym > mm) return Xm + (mm - am);
-            Xm += nm
+      mapPos(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
+          aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : QD.Simple,
+          cD = 0,
+          mD = 0;
+        for (let kD = 0; kD < this.sections.length;) {
+          let TD = this.sections[kD++],
+            vD = this.sections[kD++],
+            nD = cD + TD;
+          if (vD < 0) {
+            if (nD > DD) return mD + (DD - cD);
+            mD += TD
           } else {
-            if (Qm != Gm.Simple && Ym >= mm && (Qm == Gm.TrackDel && am < mm && Ym > mm || Qm == Gm.TrackBefore && am < mm || Qm == Gm.TrackAfter && Ym > mm)) return null;
-            if (Ym > mm || Ym == mm && xm < 0 && !nm) return mm == am || xm < 0 ? Xm : Xm + gm;
-            Xm += gm
+            if (aD != QD.Simple && nD >= DD && (aD == QD.TrackDel && cD < DD && nD > DD || aD == QD.TrackBefore && cD < DD || aD == QD.TrackAfter && nD > DD)) return null;
+            if (nD > DD || nD == DD && ED < 0 && !TD) return DD == cD || ED < 0 ? mD : mD + vD;
+            mD += vD
           }
-          am = Ym
+          cD = nD
         }
-        if (mm > am) throw new RangeError(`Position ${mm} is out of range for changeset of length ${am}`);
-        return Xm
+        if (DD > cD) throw new RangeError(`Position ${DD} is out of range for changeset of length ${cD}`);
+        return mD
       }
-      touchesRange(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : mm;
-        for (let Qm = 0, am = 0; Qm < this.sections.length && am <= xm;) {
-          let Xm = am + this.sections[Qm++];
-          if (this.sections[Qm++] >= 0 && am <= xm && Xm >= mm) return !(am < mm && Xm > xm) || "cover";
-          am = Xm
+      touchesRange(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : DD;
+        for (let aD = 0, cD = 0; aD < this.sections.length && cD <= ED;) {
+          let mD = cD + this.sections[aD++];
+          if (this.sections[aD++] >= 0 && cD <= ED && mD >= DD) return !(cD < DD && mD > ED) || "cover";
+          cD = mD
         }
         return !1
       }
       toString() {
-        let mm = "";
-        for (let xm = 0; xm < this.sections.length;) {
-          let Qm = this.sections[xm++],
-            am = this.sections[xm++];
-          mm += (mm ? " " : "") + Qm + (am >= 0 ? ":" + am : "")
+        let DD = "";
+        for (let ED = 0; ED < this.sections.length;) {
+          let aD = this.sections[ED++],
+            cD = this.sections[ED++];
+          DD += (DD ? " " : "") + aD + (cD >= 0 ? ":" + cD : "")
         }
-        return mm
+        return DD
       }
       toJSON() {
         return this.sections
       }
-      static fromJSON(mm) {
-        if (!Array.isArray(mm) || mm.length % 2 || mm.some((mm => "number" != typeof mm))) throw new RangeError("Invalid JSON representation of ChangeDesc");
-        return new fm(mm)
+      static fromJSON(DD) {
+        if (!Array.isArray(DD) || DD.length % 2 || DD.some((DD => "number" != typeof DD))) throw new RangeError("Invalid JSON representation of ChangeDesc");
+        return new rD(DD)
       }
-      static create(mm) {
-        return new fm(mm)
+      static create(DD) {
+        return new rD(DD)
       }
     }
-    class hm extends fm {
-      constructor(mm, xm) {
-        super(mm), this.inserted = xm
+    class qD extends rD {
+      constructor(DD, ED) {
+        super(DD), this.inserted = ED
       }
-      apply(mm) {
-        if (this.length != mm.length) throw new RangeError("Applying change set to a document with the wrong length");
-        return wm(this, ((xm, Qm, am, Xm, Om) => mm = mm.replace(am, am + (Qm - xm), Om)), !1), mm
+      apply(DD) {
+        if (this.length != DD.length) throw new RangeError("Applying change set to a document with the wrong length");
+        return RD(this, ((ED, aD, cD, mD, kD) => DD = DD.replace(cD, cD + (aD - ED), kD)), !1), DD
       }
-      mapDesc(mm) {
-        return Im(this, mm, arguments.length > 1 && void 0 !== arguments[1] && arguments[1], !0)
+      mapDesc(DD) {
+        return XD(this, DD, arguments.length > 1 && void 0 !== arguments[1] && arguments[1], !0)
       }
-      invert(mm) {
-        let xm = this.sections.slice(),
-          Qm = [];
-        for (let am = 0, Xm = 0; am < xm.length; am += 2) {
-          let Om = xm[am],
-            nm = xm[am + 1];
-          if (nm >= 0) {
-            xm[am] = nm, xm[am + 1] = Om;
-            let gm = am >> 1;
-            for (; Qm.length < gm;) Qm.push(Vm.empty);
-            Qm.push(Om ? mm.slice(Xm, Xm + Om) : Vm.empty)
+      invert(DD) {
+        let ED = this.sections.slice(),
+          aD = [];
+        for (let cD = 0, mD = 0; cD < ED.length; cD += 2) {
+          let kD = ED[cD],
+            TD = ED[cD + 1];
+          if (TD >= 0) {
+            ED[cD] = TD, ED[cD + 1] = kD;
+            let vD = cD >> 1;
+            for (; aD.length < vD;) aD.push(FD.empty);
+            aD.push(kD ? DD.slice(mD, mD + kD) : FD.empty)
           }
-          Xm += Om
+          mD += kD
         }
-        return new hm(xm, Qm)
+        return new qD(ED, aD)
       }
-      compose(mm) {
-        return this.empty ? mm : mm.empty ? this : Em(this, mm, !0)
+      compose(DD) {
+        return this.empty ? DD : DD.empty ? this : oD(this, DD, !0)
       }
-      map(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return mm.empty ? this : Im(this, mm, xm, !0)
+      map(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return DD.empty ? this : XD(this, DD, ED, !0)
       }
-      iterChanges(mm) {
-        wm(this, mm, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])
+      iterChanges(DD) {
+        RD(this, DD, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])
       }
       get desc() {
-        return fm.create(this.sections)
+        return rD.create(this.sections)
       }
-      filter(mm) {
-        let xm = [],
-          Qm = [],
-          am = [],
-          Xm = new Bm(this);
-        mm: for (let Om = 0, nm = 0;;) {
-          let gm = Om == mm.length ? 1e9 : mm[Om++];
-          for (; nm < gm || nm == gm && 0 == Xm.len;) {
-            if (Xm.done) break mm;
-            let mm = Math.min(Xm.len, gm - nm);
-            Um(am, mm, -1);
-            let Om = -1 == Xm.ins ? -1 : 0 == Xm.off ? Xm.ins : 0;
-            Um(xm, mm, Om), Om > 0 && Nm(Qm, xm, Xm.text), Xm.forward(mm), nm += mm
+      filter(DD) {
+        let ED = [],
+          aD = [],
+          cD = [],
+          mD = new LD(this);
+        DD: for (let kD = 0, TD = 0;;) {
+          let vD = kD == DD.length ? 1e9 : DD[kD++];
+          for (; TD < vD || TD == vD && 0 == mD.len;) {
+            if (mD.done) break DD;
+            let DD = Math.min(mD.len, vD - TD);
+            BD(cD, DD, -1);
+            let kD = -1 == mD.ins ? -1 : 0 == mD.off ? mD.ins : 0;
+            BD(ED, DD, kD), kD > 0 && JD(aD, ED, mD.text), mD.forward(DD), TD += DD
           }
-          let Ym = mm[Om++];
-          for (; nm < Ym;) {
-            if (Xm.done) break mm;
-            let mm = Math.min(Xm.len, Ym - nm);
-            Um(xm, mm, -1), Um(am, mm, -1 == Xm.ins ? -1 : 0 == Xm.off ? Xm.ins : 0), Xm.forward(mm), nm += mm
+          let nD = DD[kD++];
+          for (; TD < nD;) {
+            if (mD.done) break DD;
+            let DD = Math.min(mD.len, nD - TD);
+            BD(ED, DD, -1), BD(cD, DD, -1 == mD.ins ? -1 : 0 == mD.off ? mD.ins : 0), mD.forward(DD), TD += DD
           }
         }
         return {
-          changes: new hm(xm, Qm),
-          filtered: fm.create(am)
+          changes: new qD(ED, aD),
+          filtered: rD.create(cD)
         }
       }
       toJSON() {
-        let mm = [];
-        for (let xm = 0; xm < this.sections.length; xm += 2) {
-          let Qm = this.sections[xm],
-            am = this.sections[xm + 1];
-          am < 0 ? mm.push(Qm) : 0 == am ? mm.push([Qm]) : mm.push([Qm].concat(this.inserted[xm >> 1].toJSON()))
+        let DD = [];
+        for (let ED = 0; ED < this.sections.length; ED += 2) {
+          let aD = this.sections[ED],
+            cD = this.sections[ED + 1];
+          cD < 0 ? DD.push(aD) : 0 == cD ? DD.push([aD]) : DD.push([aD].concat(this.inserted[ED >> 1].toJSON()))
         }
-        return mm
+        return DD
       }
-      static of (mm, xm, Qm) {
-        let am = [],
-          Xm = [],
-          Om = 0,
-          nm = null;
+      static of (DD, ED, aD) {
+        let cD = [],
+          mD = [],
+          kD = 0,
+          TD = null;
 
-        function gm() {
-          if (!(arguments.length > 0 && void 0 !== arguments[0] && arguments[0]) && !am.length) return;
-          Om < xm && Um(am, xm - Om, -1);
-          let mm = new hm(am, Xm);
-          nm = nm ? nm.compose(mm.map(nm)) : mm, am = [], Xm = [], Om = 0
+        function vD() {
+          if (!(arguments.length > 0 && void 0 !== arguments[0] && arguments[0]) && !cD.length) return;
+          kD < ED && BD(cD, ED - kD, -1);
+          let DD = new qD(cD, mD);
+          TD = TD ? TD.compose(DD.map(TD)) : DD, cD = [], mD = [], kD = 0
         }
-        return function mm(Ym) {
-          if (Array.isArray(Ym))
-            for (let xm of Ym) mm(xm);
-          else if (Ym instanceof hm) {
-            if (Ym.length != xm) throw new RangeError(`Mismatched change set length (got ${Ym.length}, expected ${xm})`);
-            gm(), nm = nm ? nm.compose(Ym.map(nm)) : Ym
+        return function DD(nD) {
+          if (Array.isArray(nD))
+            for (let ED of nD) DD(ED);
+          else if (nD instanceof qD) {
+            if (nD.length != ED) throw new RangeError(`Mismatched change set length (got ${nD.length}, expected ${ED})`);
+            vD(), TD = TD ? TD.compose(nD.map(TD)) : nD
           } else {
             let {
-              from: mm,
-              to: nm = mm,
-              insert: cm
-            } = Ym;
-            if (mm > nm || mm < 0 || nm > xm) throw new RangeError(`Invalid change range ${mm} to ${nm} (in doc of length ${xm})`);
-            let Km = cm ? "string" == typeof cm ? Vm.of(cm.split(Qm || sm)) : cm : Vm.empty,
-              ym = Km.length;
-            if (mm == nm && 0 == ym) return;
-            mm < Om && gm(), mm > Om && Um(am, mm - Om, -1), Um(am, nm - mm, ym), Nm(Xm, am, Km), Om = nm
+              from: DD,
+              to: TD = DD,
+              insert: sD
+            } = nD;
+            if (DD > TD || DD < 0 || TD > ED) throw new RangeError(`Invalid change range ${DD} to ${TD} (in doc of length ${ED})`);
+            let ID = sD ? "string" == typeof sD ? FD.of(sD.split(aD || HD)) : sD : FD.empty,
+              uD = ID.length;
+            if (DD == TD && 0 == uD) return;
+            DD < kD && vD(), DD > kD && BD(cD, DD - kD, -1), BD(cD, TD - DD, uD), JD(mD, cD, ID), kD = TD
           }
-        }(mm), gm(!nm), nm
+        }(DD), vD(!TD), TD
       }
-      static empty(mm) {
-        return new hm(mm ? [mm, -1] : [], [])
+      static empty(DD) {
+        return new qD(DD ? [DD, -1] : [], [])
       }
-      static fromJSON(mm) {
-        if (!Array.isArray(mm)) throw new RangeError("Invalid JSON representation of ChangeSet");
-        let xm = [],
-          Qm = [];
-        for (let am = 0; am < mm.length; am++) {
-          let Xm = mm[am];
-          if ("number" == typeof Xm) xm.push(Xm, -1);
+      static fromJSON(DD) {
+        if (!Array.isArray(DD)) throw new RangeError("Invalid JSON representation of ChangeSet");
+        let ED = [],
+          aD = [];
+        for (let cD = 0; cD < DD.length; cD++) {
+          let mD = DD[cD];
+          if ("number" == typeof mD) ED.push(mD, -1);
           else {
-            if (!Array.isArray(Xm) || "number" != typeof Xm[0] || Xm.some(((mm, xm) => xm && "string" != typeof mm))) throw new RangeError("Invalid JSON representation of ChangeSet");
-            if (1 == Xm.length) xm.push(Xm[0], 0);
+            if (!Array.isArray(mD) || "number" != typeof mD[0] || mD.some(((DD, ED) => ED && "string" != typeof DD))) throw new RangeError("Invalid JSON representation of ChangeSet");
+            if (1 == mD.length) ED.push(mD[0], 0);
             else {
-              for (; Qm.length < am;) Qm.push(Vm.empty);
-              Qm[am] = Vm.of(Xm.slice(1)), xm.push(Xm[0], Qm[am].length)
+              for (; aD.length < cD;) aD.push(FD.empty);
+              aD[cD] = FD.of(mD.slice(1)), ED.push(mD[0], aD[cD].length)
             }
           }
         }
-        return new hm(xm, Qm)
+        return new qD(ED, aD)
       }
-      static createSet(mm, xm) {
-        return new hm(mm, xm)
+      static createSet(DD, ED) {
+        return new qD(DD, ED)
       }
     }
 
-    function Um(mm, xm, Qm) {
-      let am = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      if (0 == xm && Qm <= 0) return;
-      let Xm = mm.length - 2;
-      Xm >= 0 && Qm <= 0 && Qm == mm[Xm + 1] ? mm[Xm] += xm : Xm >= 0 && 0 == xm && 0 == mm[Xm] ? mm[Xm + 1] += Qm : am ? (mm[Xm] += xm, mm[Xm + 1] += Qm) : mm.push(xm, Qm)
+    function BD(DD, ED, aD) {
+      let cD = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      if (0 == ED && aD <= 0) return;
+      let mD = DD.length - 2;
+      mD >= 0 && aD <= 0 && aD == DD[mD + 1] ? DD[mD] += ED : mD >= 0 && 0 == ED && 0 == DD[mD] ? DD[mD + 1] += aD : cD ? (DD[mD] += ED, DD[mD + 1] += aD) : DD.push(ED, aD)
     }
 
-    function Nm(mm, xm, Qm) {
-      if (0 == Qm.length) return;
-      let am = xm.length - 2 >> 1;
-      if (am < mm.length) mm[mm.length - 1] = mm[mm.length - 1].append(Qm);
+    function JD(DD, ED, aD) {
+      if (0 == aD.length) return;
+      let cD = ED.length - 2 >> 1;
+      if (cD < DD.length) DD[DD.length - 1] = DD[DD.length - 1].append(aD);
       else {
-        for (; mm.length < am;) mm.push(Vm.empty);
-        mm.push(Qm)
+        for (; DD.length < cD;) DD.push(FD.empty);
+        DD.push(aD)
       }
     }
 
-    function wm(mm, xm, Qm) {
-      let am = mm.inserted;
-      for (let Xm = 0, Om = 0, nm = 0; nm < mm.sections.length;) {
-        let gm = mm.sections[nm++],
-          Ym = mm.sections[nm++];
-        if (Ym < 0) Xm += gm, Om += gm;
+    function RD(DD, ED, aD) {
+      let cD = DD.inserted;
+      for (let mD = 0, kD = 0, TD = 0; TD < DD.sections.length;) {
+        let vD = DD.sections[TD++],
+          nD = DD.sections[TD++];
+        if (nD < 0) mD += vD, kD += vD;
         else {
-          let cm = Xm,
-            Km = Om,
-            ym = Vm.empty;
-          for (; cm += gm, Km += Ym, Ym && am && (ym = ym.append(am[nm - 2 >> 1])), !(Qm || nm == mm.sections.length || mm.sections[nm + 1] < 0);) gm = mm.sections[nm++], Ym = mm.sections[nm++];
-          xm(Xm, cm, Om, Km, ym), Xm = cm, Om = Km
+          let sD = mD,
+            ID = kD,
+            uD = FD.empty;
+          for (; sD += vD, ID += nD, nD && cD && (uD = uD.append(cD[TD - 2 >> 1])), !(aD || TD == DD.sections.length || DD.sections[TD + 1] < 0);) vD = DD.sections[TD++], nD = DD.sections[TD++];
+          ED(mD, sD, kD, ID, uD), mD = sD, kD = ID
         }
       }
     }
 
-    function Im(mm, xm, Qm) {
-      let am = [],
-        Xm = arguments.length > 3 && void 0 !== arguments[3] && arguments[3] ? [] : null,
-        Om = new Bm(mm),
-        nm = new Bm(xm),
-        gm = 0;
-      for (let Ym = -1;;) {
-        if (++gm > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - likely malformed ChangeSet");
-        if (Om.done && nm.len || nm.done && Om.len) throw new Error("Mismatched change set lengths");
-        if (-1 == Om.ins && -1 == nm.ins) {
-          let mm = Math.min(Om.len, nm.len);
-          Um(am, mm, -1), Om.forward(mm), nm.forward(mm)
-        } else if (nm.ins >= 0 && (Om.ins < 0 || Ym == Om.i || 0 == Om.off && (nm.len < Om.len || nm.len == Om.len && !Qm))) {
-          let mm = nm.len;
-          for (Um(am, nm.ins, -1); mm;) {
-            if (++gm > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - inner while-b");
-            let xm = Math.min(Om.len, mm);
-            Om.ins >= 0 && Ym < Om.i && Om.len <= xm && (Um(am, 0, Om.ins), Xm && Nm(Xm, am, Om.text), Ym = Om.i), Om.forward(xm), mm -= xm
+    function XD(DD, ED, aD) {
+      let cD = [],
+        mD = arguments.length > 3 && void 0 !== arguments[3] && arguments[3] ? [] : null,
+        kD = new LD(DD),
+        TD = new LD(ED),
+        vD = 0;
+      for (let nD = -1;;) {
+        if (++vD > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - likely malformed ChangeSet");
+        if (kD.done && TD.len || TD.done && kD.len) throw new Error("Mismatched change set lengths");
+        if (-1 == kD.ins && -1 == TD.ins) {
+          let DD = Math.min(kD.len, TD.len);
+          BD(cD, DD, -1), kD.forward(DD), TD.forward(DD)
+        } else if (TD.ins >= 0 && (kD.ins < 0 || nD == kD.i || 0 == kD.off && (TD.len < kD.len || TD.len == kD.len && !aD))) {
+          let DD = TD.len;
+          for (BD(cD, TD.ins, -1); DD;) {
+            if (++vD > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - inner while-b");
+            let ED = Math.min(kD.len, DD);
+            kD.ins >= 0 && nD < kD.i && kD.len <= ED && (BD(cD, 0, kD.ins), mD && JD(mD, cD, kD.text), nD = kD.i), kD.forward(ED), DD -= ED
           }
-          nm.next()
+          TD.next()
         } else {
-          if (!(Om.ins >= 0)) {
-            if (Om.done && nm.done) return Xm ? hm.createSet(am, Xm) : fm.create(am);
+          if (!(kD.ins >= 0)) {
+            if (kD.done && TD.done) return mD ? qD.createSet(cD, mD) : rD.create(cD);
             throw new Error("Mismatched change set lengths")
           } {
-            let mm = 0,
-              xm = Om.len;
-            for (; xm;) {
-              if (++gm > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - inner while-a");
-              if (-1 == nm.ins) {
-                let Qm = Math.min(xm, nm.len);
-                mm += Qm, xm -= Qm, nm.forward(Qm)
+            let DD = 0,
+              ED = kD.len;
+            for (; ED;) {
+              if (++vD > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - inner while-a");
+              if (-1 == TD.ins) {
+                let aD = Math.min(ED, TD.len);
+                DD += aD, ED -= aD, TD.forward(aD)
               } else {
-                if (!(0 == nm.ins && nm.len < xm)) break;
-                xm -= nm.len, nm.next()
+                if (!(0 == TD.ins && TD.len < ED)) break;
+                ED -= TD.len, TD.next()
               }
             }
-            Um(am, mm, Ym < Om.i ? Om.ins : 0), Xm && Ym < Om.i && Nm(Xm, am, Om.text), Ym = Om.i, Om.forward(Om.len - xm)
+            BD(cD, DD, nD < kD.i ? kD.ins : 0), mD && nD < kD.i && JD(mD, cD, kD.text), nD = kD.i, kD.forward(kD.len - ED)
           }
         }
       }
     }
 
-    function Em(mm, xm) {
-      let Qm = [],
-        am = arguments.length > 2 && void 0 !== arguments[2] && arguments[2] ? [] : null,
-        Xm = new Bm(mm),
-        Om = new Bm(xm),
-        nm = 0;
-      for (let gm = !1;;) {
-        if (++nm > 2e6) throw new Error("BLOXD CODEMIRROR: composeSets exceeded max iterations - likely malformed ChangeSet");
-        if (Xm.done && Om.done) return am ? hm.createSet(Qm, am) : fm.create(Qm);
-        if (0 == Xm.ins) Um(Qm, Xm.len, 0, gm), Xm.next();
-        else if (0 != Om.len || Om.done) {
-          if (Xm.done || Om.done) throw new Error("Mismatched change set lengths");
+    function oD(DD, ED) {
+      let aD = [],
+        cD = arguments.length > 2 && void 0 !== arguments[2] && arguments[2] ? [] : null,
+        mD = new LD(DD),
+        kD = new LD(ED),
+        TD = 0;
+      for (let vD = !1;;) {
+        if (++TD > 2e6) throw new Error("BLOXD CODEMIRROR: composeSets exceeded max iterations - likely malformed ChangeSet");
+        if (mD.done && kD.done) return cD ? qD.createSet(aD, cD) : rD.create(aD);
+        if (0 == mD.ins) BD(aD, mD.len, 0, vD), mD.next();
+        else if (0 != kD.len || kD.done) {
+          if (mD.done || kD.done) throw new Error("Mismatched change set lengths");
           {
-            let mm = Math.min(Xm.len2, Om.len),
-              xm = Qm.length;
-            if (-1 == Xm.ins) {
-              let xm = -1 == Om.ins ? -1 : Om.off ? 0 : Om.ins;
-              Um(Qm, mm, xm, gm), am && xm && Nm(am, Qm, Om.text)
-            } else - 1 == Om.ins ? (Um(Qm, Xm.off ? 0 : Xm.len, mm, gm), am && Nm(am, Qm, Xm.textBit(mm))) : (Um(Qm, Xm.off ? 0 : Xm.len, Om.off ? 0 : Om.ins, gm), am && !Om.off && Nm(am, Qm, Om.text));
-            gm = (Xm.ins > mm || Om.ins >= 0 && Om.len > mm) && (gm || Qm.length > xm), Xm.forward2(mm), Om.forward(mm)
+            let DD = Math.min(mD.len2, kD.len),
+              ED = aD.length;
+            if (-1 == mD.ins) {
+              let ED = -1 == kD.ins ? -1 : kD.off ? 0 : kD.ins;
+              BD(aD, DD, ED, vD), cD && ED && JD(cD, aD, kD.text)
+            } else - 1 == kD.ins ? (BD(aD, mD.off ? 0 : mD.len, DD, vD), cD && JD(cD, aD, mD.textBit(DD))) : (BD(aD, mD.off ? 0 : mD.len, kD.off ? 0 : kD.ins, vD), cD && !kD.off && JD(cD, aD, kD.text));
+            vD = (mD.ins > DD || kD.ins >= 0 && kD.len > DD) && (vD || aD.length > ED), mD.forward2(DD), kD.forward(DD)
           }
-        } else Um(Qm, 0, Om.ins, gm), am && Nm(am, Qm, Om.text), Om.next()
+        } else BD(aD, 0, kD.ins, vD), cD && JD(cD, aD, kD.text), kD.next()
       }
     }
-    class Bm {
-      constructor(mm) {
-        this.set = mm, this.i = 0, this.next()
+    class LD {
+      constructor(DD) {
+        this.set = DD, this.i = 0, this.next()
       }
       next() {
         let {
-          sections: mm
+          sections: DD
         } = this.set;
-        this.i < mm.length ? (this.len = mm[this.i++], this.ins = mm[this.i++]) : (this.len = 0, this.ins = -2), this.off = 0
+        this.i < DD.length ? (this.len = DD[this.i++], this.ins = DD[this.i++]) : (this.len = 0, this.ins = -2), this.off = 0
       }
       get done() {
         return -2 == this.ins
@@ -815,26 +815,26 @@ export const modules = {
       }
       get text() {
         let {
-          inserted: mm
-        } = this.set, xm = this.i - 2 >> 1;
-        return xm >= mm.length ? Vm.empty : mm[xm]
+          inserted: DD
+        } = this.set, ED = this.i - 2 >> 1;
+        return ED >= DD.length ? FD.empty : DD[ED]
       }
-      textBit(mm) {
+      textBit(DD) {
         let {
-          inserted: xm
-        } = this.set, Qm = this.i - 2 >> 1;
-        return Qm >= xm.length && !mm ? Vm.empty : xm[Qm].slice(this.off, null == mm ? void 0 : this.off + mm)
+          inserted: ED
+        } = this.set, aD = this.i - 2 >> 1;
+        return aD >= ED.length && !DD ? FD.empty : ED[aD].slice(this.off, null == DD ? void 0 : this.off + DD)
       }
-      forward(mm) {
-        mm == this.len ? this.next() : (this.len -= mm, this.off += mm)
+      forward(DD) {
+        DD == this.len ? this.next() : (this.len -= DD, this.off += DD)
       }
-      forward2(mm) {
-        -1 == this.ins ? this.forward(mm) : mm == this.ins ? this.next() : (this.ins -= mm, this.off += mm)
+      forward2(DD) {
+        -1 == this.ins ? this.forward(DD) : DD == this.ins ? this.next() : (this.ins -= DD, this.off += DD)
       }
     }
-    class pm {
-      constructor(mm, xm, Qm) {
-        this.from = mm, this.to = xm, this.flags = Qm
+    class xD {
+      constructor(DD, ED, aD) {
+        this.from = DD, this.to = ED, this.flags = aD
       }
       get anchor() {
         return 32 & this.flags ? this.to : this.from
@@ -849,27 +849,27 @@ export const modules = {
         return 8 & this.flags ? -1 : 16 & this.flags ? 1 : 0
       }
       get bidiLevel() {
-        let mm = 7 & this.flags;
-        return 7 == mm ? null : mm
+        let DD = 7 & this.flags;
+        return 7 == DD ? null : DD
       }
       get goalColumn() {
-        let mm = this.flags >> 6;
-        return 16777215 == mm ? void 0 : mm
+        let DD = this.flags >> 6;
+        return 16777215 == DD ? void 0 : DD
       }
-      map(mm) {
-        let xm, Qm, am = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
-        return this.empty ? xm = Qm = mm.mapPos(this.from, am) : (xm = mm.mapPos(this.from, 1), Qm = mm.mapPos(this.to, -1)), xm == this.from && Qm == this.to ? this : new pm(xm, Qm, this.flags)
+      map(DD) {
+        let ED, aD, cD = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
+        return this.empty ? ED = aD = DD.mapPos(this.from, cD) : (ED = DD.mapPos(this.from, 1), aD = DD.mapPos(this.to, -1)), ED == this.from && aD == this.to ? this : new xD(ED, aD, this.flags)
       }
-      extend(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : mm,
-          Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        if (mm <= this.anchor && xm >= this.anchor) return lm.range(mm, xm, void 0, void 0, Qm);
-        let am = Math.abs(mm - this.anchor) > Math.abs(xm - this.anchor) ? mm : xm;
-        return lm.range(this.anchor, am, void 0, void 0, Qm)
+      extend(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : DD,
+          aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        if (DD <= this.anchor && ED >= this.anchor) return iD.range(DD, ED, void 0, void 0, aD);
+        let cD = Math.abs(DD - this.anchor) > Math.abs(ED - this.anchor) ? DD : ED;
+        return iD.range(this.anchor, cD, void 0, void 0, aD)
       }
-      eq(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return this.anchor == mm.anchor && this.head == mm.head && this.goalColumn == mm.goalColumn && (!xm || !this.empty || this.assoc == mm.assoc)
+      eq(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return this.anchor == DD.anchor && this.head == DD.head && this.goalColumn == DD.goalColumn && (!ED || !this.empty || this.assoc == DD.assoc)
       }
       toJSON() {
         return {
@@ -877,447 +877,447 @@ export const modules = {
           head: this.head
         }
       }
-      static fromJSON(mm) {
-        if (!mm || "number" != typeof mm.anchor || "number" != typeof mm.head) throw new RangeError("Invalid JSON representation for SelectionRange");
-        return lm.range(mm.anchor, mm.head)
+      static fromJSON(DD) {
+        if (!DD || "number" != typeof DD.anchor || "number" != typeof DD.head) throw new RangeError("Invalid JSON representation for SelectionRange");
+        return iD.range(DD.anchor, DD.head)
       }
-      static create(mm, xm, Qm) {
-        return new pm(mm, xm, Qm)
+      static create(DD, ED, aD) {
+        return new xD(DD, ED, aD)
       }
     }
-    class lm {
-      constructor(mm, xm) {
-        this.iy = mm, this.mainIndex = xm
+    class iD {
+      constructor(DD, ED) {
+        this.zy = DD, this.mainIndex = ED
       }
-      map(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
-        return mm.empty ? this : lm.create(this.iy.map((Qm => Qm.map(mm, xm))), this.mainIndex)
+      map(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
+        return DD.empty ? this : iD.create(this.zy.map((aD => aD.map(DD, ED))), this.mainIndex)
       }
-      eq(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        if (this.iy.length != mm.iy.length || this.mainIndex != mm.mainIndex) return !1;
-        for (let Qm = 0; Qm < this.iy.length; Qm++)
-          if (!this.iy[Qm].eq(mm.iy[Qm], xm)) return !1;
+      eq(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        if (this.zy.length != DD.zy.length || this.mainIndex != DD.mainIndex) return !1;
+        for (let aD = 0; aD < this.zy.length; aD++)
+          if (!this.zy[aD].eq(DD.zy[aD], ED)) return !1;
         return !0
       }
       get main() {
-        return this.iy[this.mainIndex]
+        return this.zy[this.mainIndex]
       }
       asSingle() {
-        return 1 == this.iy.length ? this : new lm([this.main], 0)
+        return 1 == this.zy.length ? this : new iD([this.main], 0)
       }
-      addRange(mm) {
-        let xm = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        return lm.create([mm].concat(this.iy), xm ? 0 : this.mainIndex + 1)
+      addRange(DD) {
+        let ED = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        return iD.create([DD].concat(this.zy), ED ? 0 : this.mainIndex + 1)
       }
-      replaceRange(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.mainIndex,
-          Qm = this.iy.slice();
-        return Qm[xm] = mm, lm.create(Qm, this.mainIndex)
+      replaceRange(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.mainIndex,
+          aD = this.zy.slice();
+        return aD[ED] = DD, iD.create(aD, this.mainIndex)
       }
       toJSON() {
         return {
-          iy: this.iy.map((mm => mm.toJSON())),
+          zy: this.zy.map((DD => DD.toJSON())),
           main: this.mainIndex
         }
       }
-      static fromJSON(mm) {
-        if (!mm || !Array.isArray(mm.iy) || "number" != typeof mm.main || mm.main >= mm.iy.length) throw new RangeError("Invalid JSON representation for EditorSelection");
-        return new lm(mm.iy.map((mm => pm.fromJSON(mm))), mm.main)
+      static fromJSON(DD) {
+        if (!DD || !Array.isArray(DD.zy) || "number" != typeof DD.main || DD.main >= DD.zy.length) throw new RangeError("Invalid JSON representation for EditorSelection");
+        return new iD(DD.zy.map((DD => xD.fromJSON(DD))), DD.main)
       }
-      static single(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : mm;
-        return new lm([lm.range(mm, xm)], 0)
+      static single(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : DD;
+        return new iD([iD.range(DD, ED)], 0)
       }
-      static create(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        if (0 == mm.length) throw new RangeError("A selection needs at least one range");
-        for (let Qm = 0, am = 0; am < mm.length; am++) {
-          let Xm = mm[am];
-          if (Xm.empty ? Xm.from <= Qm : Xm.from < Qm) return lm.normalized(mm.slice(), xm);
-          Qm = Xm.to
+      static create(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        if (0 == DD.length) throw new RangeError("A selection needs at least one range");
+        for (let aD = 0, cD = 0; cD < DD.length; cD++) {
+          let mD = DD[cD];
+          if (mD.empty ? mD.from <= aD : mD.from < aD) return iD.normalized(DD.slice(), ED);
+          aD = mD.to
         }
-        return new lm(mm, xm)
+        return new iD(DD, ED)
       }
-      static cursor(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          Qm = arguments.length > 2 ? arguments[2] : void 0,
-          am = arguments.length > 3 ? arguments[3] : void 0;
-        return pm.create(mm, mm, (0 == xm ? 0 : xm < 0 ? 8 : 16) | (null == Qm ? 7 : Math.min(6, Qm)) | (null !== am && void 0 !== am ? am : 16777215) << 6)
+      static cursor(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          aD = arguments.length > 2 ? arguments[2] : void 0,
+          cD = arguments.length > 3 ? arguments[3] : void 0;
+        return xD.create(DD, DD, (0 == ED ? 0 : ED < 0 ? 8 : 16) | (null == aD ? 7 : Math.min(6, aD)) | (null !== cD && void 0 !== cD ? cD : 16777215) << 6)
       }
-      static range(mm, xm, Qm, am, Xm) {
-        let Om = (null !== Qm && void 0 !== Qm ? Qm : 16777215) << 6 | (null == am ? 7 : Math.min(6, am));
-        return Xm || mm == xm || (Xm = xm < mm ? 1 : -1), xm < mm ? pm.create(xm, mm, 48 | Om) : pm.create(mm, xm, (Xm ? Xm < 0 ? 8 : 16 : 0) | Om)
+      static range(DD, ED, aD, cD, mD) {
+        let kD = (null !== aD && void 0 !== aD ? aD : 16777215) << 6 | (null == cD ? 7 : Math.min(6, cD));
+        return mD || DD == ED || (mD = ED < DD ? 1 : -1), ED < DD ? xD.create(ED, DD, 48 | kD) : xD.create(DD, ED, (mD ? mD < 0 ? 8 : 16 : 0) | kD)
       }
-      static normalized(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          Qm = mm[xm];
-        mm.sort(((mm, xm) => mm.from - xm.from)), xm = mm.indexOf(Qm);
-        for (let am = 1; am < mm.length; am++) {
-          let Qm = mm[am],
-            Xm = mm[am - 1];
-          if (Qm.empty ? Qm.from <= Xm.to : Qm.from < Xm.to) {
-            let Om = Xm.from,
-              nm = Math.max(Qm.to, Xm.to);
-            am <= xm && xm--, mm.splice(--am, 2, Qm.anchor > Qm.head ? lm.range(nm, Om) : lm.range(Om, nm))
+      static normalized(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          aD = DD[ED];
+        DD.sort(((DD, ED) => DD.from - ED.from)), ED = DD.indexOf(aD);
+        for (let cD = 1; cD < DD.length; cD++) {
+          let aD = DD[cD],
+            mD = DD[cD - 1];
+          if (aD.empty ? aD.from <= mD.to : aD.from < mD.to) {
+            let kD = mD.from,
+              TD = Math.max(aD.to, mD.to);
+            cD <= ED && ED--, DD.splice(--cD, 2, aD.anchor > aD.head ? iD.range(TD, kD) : iD.range(kD, TD))
           }
         }
-        return new lm(mm, xm)
+        return new iD(DD, ED)
       }
     }
 
-    function Mm(mm, xm) {
-      for (let Qm of mm.iy)
-        if (Qm.to > xm) throw new RangeError("Selection points outside of document")
+    function zD(DD, ED) {
+      for (let aD of DD.zy)
+        if (aD.to > ED) throw new RangeError("Selection points outside of document")
     }
-    let im = 0;
-    class Wm {
-      constructor(mm, xm, Qm, am, Xm) {
-        this.combine = mm, this.compareInput = xm, this.compare = Qm, this.isStatic = am, this.id = im++, this.default = mm([]), this.extensions = "function" == typeof Xm ? Xm(this) : Xm
+    let fD = 0;
+    class lD {
+      constructor(DD, ED, aD, cD, mD) {
+        this.combine = DD, this.compareInput = ED, this.compare = aD, this.isStatic = cD, this.id = fD++, this.default = DD([]), this.extensions = "function" == typeof mD ? mD(this) : mD
       }
       get reader() {
         return this
       }
       static define() {
-        let mm = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        return new Wm(mm.combine || (mm => mm), mm.compareInput || ((mm, xm) => mm === xm), mm.compare || (mm.combine ? (mm, xm) => mm === xm : jm), !!mm.static, mm.enables)
+        let DD = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        return new lD(DD.combine || (DD => DD), DD.compareInput || ((DD, ED) => DD === ED), DD.compare || (DD.combine ? (DD, ED) => DD === ED : hD), !!DD.static, DD.enables)
       }
-      of(mm) {
-        return new qm([], this, 0, mm)
+      of(DD) {
+        return new YD([], this, 0, DD)
       }
-      compute(mm, xm) {
+      compute(DD, ED) {
         if (this.isStatic) throw new Error("Can't compute a static facet");
-        return new qm(mm, this, 1, xm)
+        return new YD(DD, this, 1, ED)
       }
-      computeN(mm, xm) {
+      computeN(DD, ED) {
         if (this.isStatic) throw new Error("Can't compute a static facet");
-        return new qm(mm, this, 2, xm)
+        return new YD(DD, this, 2, ED)
       }
-      from(mm, xm) {
-        return xm || (xm = mm => mm), this.compute([mm], (Qm => xm(Qm.field(mm))))
+      from(DD, ED) {
+        return ED || (ED = DD => DD), this.compute([DD], (aD => ED(aD.field(DD))))
       }
     }
 
-    function jm(mm, xm) {
-      return mm == xm || mm.length == xm.length && mm.every(((mm, Qm) => mm === xm[Qm]))
+    function hD(DD, ED) {
+      return DD == ED || DD.length == ED.length && DD.every(((DD, aD) => DD === ED[aD]))
     }
-    class qm {
-      constructor(mm, xm, Qm, am) {
-        this.dependencies = mm, this.facet = xm, this.type = Qm, this.value = am, this.id = im++
+    class YD {
+      constructor(DD, ED, aD, cD) {
+        this.dependencies = DD, this.facet = ED, this.type = aD, this.value = cD, this.id = fD++
       }
-      dynamicSlot(mm) {
-        var xm;
-        let Qm = this.value,
-          am = this.facet.compareInput,
-          Xm = this.id,
-          Om = mm[Xm] >> 1,
-          nm = 2 == this.type,
-          gm = !1,
-          Ym = !1,
-          cm = [];
-        for (let Km of this.dependencies) "doc" == Km ? gm = !0 : "selection" == Km ? Ym = !0 : 0 == (1 & (null !== (xm = mm[Km.id]) && void 0 !== xm ? xm : 1)) && cm.push(mm[Km.id]);
+      dynamicSlot(DD) {
+        var ED;
+        let aD = this.value,
+          cD = this.facet.compareInput,
+          mD = this.id,
+          kD = DD[mD] >> 1,
+          TD = 2 == this.type,
+          vD = !1,
+          nD = !1,
+          sD = [];
+        for (let ID of this.dependencies) "doc" == ID ? vD = !0 : "selection" == ID ? nD = !0 : 0 == (1 & (null !== (ED = DD[ID.id]) && void 0 !== ED ? ED : 1)) && sD.push(DD[ID.id]);
         return {
-          create: mm => (mm.values[Om] = Qm(mm), 1),
-          update(mm, xm) {
-            if (gm && xm.docChanged || Ym && (xm.docChanged || xm.selection) || Lm(mm, cm)) {
-              let xm = Qm(mm);
-              if (nm ? !zm(xm, mm.values[Om], am) : !am(xm, mm.values[Om])) return mm.values[Om] = xm, 1
+          create: DD => (DD.values[kD] = aD(DD), 1),
+          update(DD, ED) {
+            if (vD && ED.docChanged || nD && (ED.docChanged || ED.selection) || pD(DD, sD)) {
+              let ED = aD(DD);
+              if (TD ? !UD(ED, DD.values[kD], cD) : !cD(ED, DD.values[kD])) return DD.values[kD] = ED, 1
             }
             return 0
           },
-          reconfigure: (mm, xm) => {
-            let gm, Ym = xm.config.address[Xm];
-            if (null != Ym) {
-              let Xm = Kx(xm, Ym);
-              if (this.dependencies.every((Qm => Qm instanceof Wm ? xm.facet(Qm) === mm.facet(Qm) : !(Qm instanceof Hm) || xm.field(Qm, !1) == mm.field(Qm, !1))) || (nm ? zm(gm = Qm(mm), Xm, am) : am(gm = Qm(mm), Xm))) return mm.values[Om] = Xm, 0
-            } else gm = Qm(mm);
-            return mm.values[Om] = gm, 1
+          reconfigure: (DD, ED) => {
+            let vD, nD = ED.config.address[mD];
+            if (null != nD) {
+              let mD = IE(ED, nD);
+              if (this.dependencies.every((aD => aD instanceof lD ? ED.facet(aD) === DD.facet(aD) : !(aD instanceof OD) || ED.field(aD, !1) == DD.field(aD, !1))) || (TD ? UD(vD = aD(DD), mD, cD) : cD(vD = aD(DD), mD))) return DD.values[kD] = mD, 0
+            } else vD = aD(DD);
+            return DD.values[kD] = vD, 1
           }
         }
       }
     }
 
-    function zm(mm, xm, Qm) {
-      if (mm.length != xm.length) return !1;
-      for (let am = 0; am < mm.length; am++)
-        if (!Qm(mm[am], xm[am])) return !1;
+    function UD(DD, ED, aD) {
+      if (DD.length != ED.length) return !1;
+      for (let cD = 0; cD < DD.length; cD++)
+        if (!aD(DD[cD], ED[cD])) return !1;
       return !0
     }
 
-    function Lm(mm, xm) {
-      let Qm = !1;
-      for (let am of xm) 1 & cx(mm, am) && (Qm = !0);
-      return Qm
+    function pD(DD, ED) {
+      let aD = !1;
+      for (let cD of ED) 1 & sE(DD, cD) && (aD = !0);
+      return aD
     }
 
-    function Cm(mm, xm, Qm) {
-      let am = Qm.map((xm => mm[xm.id])),
-        Xm = Qm.map((mm => mm.type)),
-        Om = am.filter((mm => !(1 & mm))),
-        nm = mm[xm.id] >> 1;
+    function gD(DD, ED, aD) {
+      let cD = aD.map((ED => DD[ED.id])),
+        mD = aD.map((DD => DD.type)),
+        kD = cD.filter((DD => !(1 & DD))),
+        TD = DD[ED.id] >> 1;
 
-      function gm(mm) {
-        let Qm = [];
-        for (let xm = 0; xm < am.length; xm++) {
-          let Om = Kx(mm, am[xm]);
-          if (2 == Xm[xm])
-            for (let mm of Om) Qm.push(mm);
-          else Qm.push(Om)
+      function vD(DD) {
+        let aD = [];
+        for (let ED = 0; ED < cD.length; ED++) {
+          let kD = IE(DD, cD[ED]);
+          if (2 == mD[ED])
+            for (let DD of kD) aD.push(DD);
+          else aD.push(kD)
         }
-        return xm.combine(Qm)
+        return ED.combine(aD)
       }
       return {
-        create(mm) {
-          for (let xm of am) cx(mm, xm);
-          return mm.values[nm] = gm(mm), 1
+        create(DD) {
+          for (let ED of cD) sE(DD, ED);
+          return DD.values[TD] = vD(DD), 1
         },
-        update(mm, Qm) {
-          if (!Lm(mm, Om)) return 0;
-          let am = gm(mm);
-          return xm.compare(am, mm.values[nm]) ? 0 : (mm.values[nm] = am, 1)
+        update(DD, aD) {
+          if (!pD(DD, kD)) return 0;
+          let cD = vD(DD);
+          return ED.compare(cD, DD.values[TD]) ? 0 : (DD.values[TD] = cD, 1)
         },
-        reconfigure(mm, Xm) {
-          let Om = Lm(mm, am),
-            Ym = Xm.config.facets[xm.id],
-            cm = Xm.facet(xm);
-          if (Ym && !Om && jm(Qm, Ym)) return mm.values[nm] = cm, 0;
-          let Km = gm(mm);
-          return xm.compare(Km, cm) ? (mm.values[nm] = cm, 0) : (mm.values[nm] = Km, 1)
+        reconfigure(DD, mD) {
+          let kD = pD(DD, cD),
+            nD = mD.config.facets[ED.id],
+            sD = mD.facet(ED);
+          if (nD && !kD && hD(aD, nD)) return DD.values[TD] = sD, 0;
+          let ID = vD(DD);
+          return ED.compare(ID, sD) ? (DD.values[TD] = sD, 0) : (DD.values[TD] = ID, 1)
         }
       }
     }
-    const Rm = Wm.define({
+    const ZD = lD.define({
       static: !0
     });
-    class Hm {
-      constructor(mm, xm, Qm, am, Xm) {
-        this.id = mm, this.createF = xm, this.updateF = Qm, this.compareF = am, this.spec = Xm, this.provides = void 0
+    class OD {
+      constructor(DD, ED, aD, cD, mD) {
+        this.id = DD, this.createF = ED, this.updateF = aD, this.compareF = cD, this.spec = mD, this.provides = void 0
       }
-      static define(mm) {
-        let xm = new Hm(im++, mm.create, mm.update, mm.compare || ((mm, xm) => mm === xm), mm);
-        return mm.provide && (xm.provides = mm.provide(xm)), xm
+      static define(DD) {
+        let ED = new OD(fD++, DD.create, DD.update, DD.compare || ((DD, ED) => DD === ED), DD);
+        return DD.provide && (ED.provides = DD.provide(ED)), ED
       }
-      create(mm) {
-        let xm = mm.facet(Rm).find((mm => mm.field == this));
-        return ((null === xm || void 0 === xm ? void 0 : xm.create) || this.createF)(mm)
+      create(DD) {
+        let ED = DD.facet(ZD).find((DD => DD.field == this));
+        return ((null === ED || void 0 === ED ? void 0 : ED.create) || this.createF)(DD)
       }
-      slot(mm) {
-        let xm = mm[this.id] >> 1;
+      slot(DD) {
+        let ED = DD[this.id] >> 1;
         return {
-          create: mm => (mm.values[xm] = this.create(mm), 1),
-          update: (mm, Qm) => {
-            let am = mm.values[xm],
-              Xm = this.updateF(am, Qm);
-            return this.compareF(am, Xm) ? 0 : (mm.values[xm] = Xm, 1)
+          create: DD => (DD.values[ED] = this.create(DD), 1),
+          update: (DD, aD) => {
+            let cD = DD.values[ED],
+              mD = this.updateF(cD, aD);
+            return this.compareF(cD, mD) ? 0 : (DD.values[ED] = mD, 1)
           },
-          reconfigure: (mm, Qm) => {
-            let am, Xm = mm.facet(Rm),
-              Om = Qm.facet(Rm);
-            return (am = Xm.find((mm => mm.field == this))) && am != Om.find((mm => mm.field == this)) ? (mm.values[xm] = am.create(mm), 1) : null != Qm.config.address[this.id] ? (mm.values[xm] = Qm.field(this), 0) : (mm.values[xm] = this.create(mm), 1)
+          reconfigure: (DD, aD) => {
+            let cD, mD = DD.facet(ZD),
+              kD = aD.facet(ZD);
+            return (cD = mD.find((DD => DD.field == this))) && cD != kD.find((DD => DD.field == this)) ? (DD.values[ED] = cD.create(DD), 1) : null != aD.config.address[this.id] ? (DD.values[ED] = aD.field(this), 0) : (DD.values[ED] = this.create(DD), 1)
           }
         }
       }
-      init(mm) {
-        return [this, Rm.of({
+      init(DD) {
+        return [this, ZD.of({
           field: this,
-          create: mm
+          create: DD
         })]
       }
       get extension() {
         return this
       }
     }
-    const mx = 4,
-      xx = 3,
-      Qx = 2,
-      ax = 1;
+    const dD = 4,
+      DE = 3,
+      EE = 2,
+      aE = 1;
 
-    function Xx(mm) {
-      return xm => new nx(xm, mm)
+    function cE(DD) {
+      return ED => new kE(ED, DD)
     }
-    const Ox = {
-      highest: Xx(0),
-      high: Xx(ax),
-      default: Xx(Qx),
-      low: Xx(xx),
-      lowest: Xx(mx)
+    const mE = {
+      highest: cE(0),
+      high: cE(aE),
+      default: cE(EE),
+      low: cE(DE),
+      lowest: cE(dD)
     };
-    class nx {
-      constructor(mm, xm) {
-        this.inner = mm, this.prec = xm
+    class kE {
+      constructor(DD, ED) {
+        this.inner = DD, this.prec = ED
       }
     }
-    class gx {
-      of(mm) {
-        return new Yx(this, mm)
+    class TE {
+      of(DD) {
+        return new vE(this, DD)
       }
-      reconfigure(mm) {
-        return gx.reconfigure.of({
+      reconfigure(DD) {
+        return TE.reconfigure.of({
           compartment: this,
-          extension: mm
+          extension: DD
         })
       }
-      get(mm) {
-        return mm.config.compartments.get(this)
+      get(DD) {
+        return DD.config.compartments.get(this)
       }
     }
-    class Yx {
-      constructor(mm, xm) {
-        this.compartment = mm, this.inner = xm
+    class vE {
+      constructor(DD, ED) {
+        this.compartment = DD, this.inner = ED
       }
     }
-    class vx {
-      constructor(mm, xm, Qm, am, Xm, Om) {
-        for (this.base = mm, this.compartments = xm, this.dynamicSlots = Qm, this.address = am, this.staticValues = Xm, this.facets = Om, this.statusTemplate = []; this.statusTemplate.length < Qm.length;) this.statusTemplate.push(0)
+    class nE {
+      constructor(DD, ED, aD, cD, mD, kD) {
+        for (this.base = DD, this.compartments = ED, this.dynamicSlots = aD, this.address = cD, this.staticValues = mD, this.facets = kD, this.statusTemplate = []; this.statusTemplate.length < aD.length;) this.statusTemplate.push(0)
       }
-      staticFacet(mm) {
-        let xm = this.address[mm.id];
-        return null == xm ? mm.default : this.staticValues[xm >> 1]
+      staticFacet(DD) {
+        let ED = this.address[DD.id];
+        return null == ED ? DD.default : this.staticValues[ED >> 1]
       }
-      static resolve(mm, xm, Qm) {
-        let am = [],
-          Xm = Object.create(null),
-          Om = new Map;
-        for (let ym of function(mm, xm, Qm) {
-            let am = [
+      static resolve(DD, ED, aD) {
+        let cD = [],
+          mD = Object.create(null),
+          kD = new Map;
+        for (let uD of function(DD, ED, aD) {
+            let cD = [
                 [],
                 [],
                 [],
                 [],
                 []
               ],
-              Xm = new Map;
+              mD = new Map;
 
-            function Om(mm, nm) {
-              let gm = Xm.get(mm);
-              if (null != gm) {
-                if (gm <= nm) return;
-                let xm = am[gm].indexOf(mm);
-                xm > -1 && am[gm].splice(xm, 1), mm instanceof Yx && Qm.delete(mm.compartment)
+            function kD(DD, TD) {
+              let vD = mD.get(DD);
+              if (null != vD) {
+                if (vD <= TD) return;
+                let ED = cD[vD].indexOf(DD);
+                ED > -1 && cD[vD].splice(ED, 1), DD instanceof vE && aD.delete(DD.compartment)
               }
-              if (Xm.set(mm, nm), Array.isArray(mm))
-                for (let xm of mm) Om(xm, nm);
-              else if (mm instanceof Yx) {
-                if (Qm.has(mm.compartment)) throw new RangeError("Duplicate use of compartment in extensions");
-                let am = xm.get(mm.compartment) || mm.inner;
-                Qm.set(mm.compartment, am), Om(am, nm)
-              } else if (mm instanceof nx) Om(mm.inner, mm.prec);
-              else if (mm instanceof Hm) am[nm].push(mm), mm.provides && Om(mm.provides, nm);
-              else if (mm instanceof qm) am[nm].push(mm), mm.facet.extensions && Om(mm.facet.extensions, Qx);
+              if (mD.set(DD, TD), Array.isArray(DD))
+                for (let ED of DD) kD(ED, TD);
+              else if (DD instanceof vE) {
+                if (aD.has(DD.compartment)) throw new RangeError("Duplicate use of compartment in extensions");
+                let cD = ED.get(DD.compartment) || DD.inner;
+                aD.set(DD.compartment, cD), kD(cD, TD)
+              } else if (DD instanceof kE) kD(DD.inner, DD.prec);
+              else if (DD instanceof OD) cD[TD].push(DD), DD.provides && kD(DD.provides, TD);
+              else if (DD instanceof YD) cD[TD].push(DD), DD.facet.extensions && kD(DD.facet.extensions, EE);
               else {
-                let xm = mm.extension;
-                if (!xm) throw new Error(`Unrecognized extension value in extension set (${mm}). This sometimes happens because multiple instances of @codemirror/state are loaded, breaking instanceof checks.`);
-                Om(xm, nm)
+                let ED = DD.extension;
+                if (!ED) throw new Error(`Unrecognized extension value in extension set (${DD}). This sometimes happens because multiple instances of @codemirror/state are loaded, breaking instanceof checks.`);
+                kD(ED, TD)
               }
             }
-            return Om(mm, Qx), am.reduce(((mm, xm) => mm.concat(xm)))
-          }(mm, xm, Om)) ym instanceof Hm ? am.push(ym) : (Xm[ym.facet.id] || (Xm[ym.facet.id] = [])).push(ym);
-        let nm = Object.create(null),
-          gm = [],
-          Ym = [];
-        for (let ym of am) nm[ym.id] = Ym.length << 1, Ym.push((mm => ym.slot(mm)));
-        let cm = null === Qm || void 0 === Qm ? void 0 : Qm.config.facets;
-        for (let ym in Xm) {
-          let mm = Xm[ym],
-            xm = mm[0].facet,
-            am = cm && cm[ym] || [];
-          if (mm.every((mm => 0 == mm.type)))
-            if (nm[xm.id] = gm.length << 1 | 1, jm(am, mm)) gm.push(Qm.facet(xm));
+            return kD(DD, EE), cD.reduce(((DD, ED) => DD.concat(ED)))
+          }(DD, ED, kD)) uD instanceof OD ? cD.push(uD) : (mD[uD.facet.id] || (mD[uD.facet.id] = [])).push(uD);
+        let TD = Object.create(null),
+          vD = [],
+          nD = [];
+        for (let uD of cD) TD[uD.id] = nD.length << 1, nD.push((DD => uD.slot(DD)));
+        let sD = null === aD || void 0 === aD ? void 0 : aD.config.facets;
+        for (let uD in mD) {
+          let DD = mD[uD],
+            ED = DD[0].facet,
+            cD = sD && sD[uD] || [];
+          if (DD.every((DD => 0 == DD.type)))
+            if (TD[ED.id] = vD.length << 1 | 1, hD(cD, DD)) vD.push(aD.facet(ED));
             else {
-              let am = xm.combine(mm.map((mm => mm.value)));
-              gm.push(Qm && xm.compare(am, Qm.facet(xm)) ? Qm.facet(xm) : am)
+              let cD = ED.combine(DD.map((DD => DD.value)));
+              vD.push(aD && ED.compare(cD, aD.facet(ED)) ? aD.facet(ED) : cD)
             }
           else {
-            for (let xm of mm) 0 == xm.type ? (nm[xm.id] = gm.length << 1 | 1, gm.push(xm.value)) : (nm[xm.id] = Ym.length << 1, Ym.push((mm => xm.dynamicSlot(mm))));
-            nm[xm.id] = Ym.length << 1, Ym.push((Qm => Cm(Qm, xm, mm)))
+            for (let ED of DD) 0 == ED.type ? (TD[ED.id] = vD.length << 1 | 1, vD.push(ED.value)) : (TD[ED.id] = nD.length << 1, nD.push((DD => ED.dynamicSlot(DD))));
+            TD[ED.id] = nD.length << 1, nD.push((aD => gD(aD, ED, DD)))
           }
         }
-        let Km = Ym.map((mm => mm(nm)));
-        return new vx(mm, Om, Km, nm, gm, Xm)
+        let ID = nD.map((DD => DD(TD)));
+        return new nE(DD, kD, ID, TD, vD, mD)
       }
     }
 
-    function cx(mm, xm) {
-      if (1 & xm) return 2;
-      let Qm = xm >> 1,
-        am = mm.status[Qm];
-      if (4 == am) throw new Error("Cyclic dependency between fields and/or facets");
-      if (2 & am) return am;
-      mm.status[Qm] = 4;
-      let Xm = mm.computeSlot(mm, mm.config.dynamicSlots[Qm]);
-      return mm.status[Qm] = 2 | Xm
+    function sE(DD, ED) {
+      if (1 & ED) return 2;
+      let aD = ED >> 1,
+        cD = DD.status[aD];
+      if (4 == cD) throw new Error("Cyclic dependency between fields and/or facets");
+      if (2 & cD) return cD;
+      DD.status[aD] = 4;
+      let mD = DD.computeSlot(DD, DD.config.dynamicSlots[aD]);
+      return DD.status[aD] = 2 | mD
     }
 
-    function Kx(mm, xm) {
-      return 1 & xm ? mm.config.staticValues[xm >> 1] : mm.values[xm >> 1]
+    function IE(DD, ED) {
+      return 1 & ED ? DD.config.staticValues[ED >> 1] : DD.values[ED >> 1]
     }
-    const yx = Wm.define(),
-      ex = Wm.define({
-        combine: mm => mm.some((mm => mm)),
+    const uE = lD.define(),
+      yE = lD.define({
+        combine: DD => DD.some((DD => DD)),
         static: !0
       }),
-      Fx = Wm.define({
-        combine: mm => mm.length ? mm[0] : void 0,
+      SE = lD.define({
+        combine: DD => DD.length ? DD[0] : void 0,
         static: !0
       }),
-      bx = Wm.define(),
-      Vx = Wm.define(),
-      Dx = Wm.define(),
-      ux = Wm.define({
-        combine: mm => !!mm.length && mm[0]
+      CE = lD.define(),
+      FE = lD.define(),
+      jE = lD.define(),
+      VE = lD.define({
+        combine: DD => !!DD.length && DD[0]
       });
-    class Px {
-      constructor(mm, xm) {
-        this.type = mm, this.value = xm
+    class eE {
+      constructor(DD, ED) {
+        this.type = DD, this.value = ED
       }
       static define() {
-        return new tx
+        return new bE
       }
     }
-    class tx {
-      of(mm) {
-        return new Px(this, mm)
+    class bE {
+      of(DD) {
+        return new eE(this, DD)
       }
     }
-    class Jx {
-      constructor(mm) {
-        this.map = mm
+    class WE {
+      constructor(DD) {
+        this.map = DD
       }
-      of(mm) {
-        return new Ax(this, mm)
+      of(DD) {
+        return new wE(this, DD)
       }
     }
-    class Ax {
-      constructor(mm, xm) {
-        this.type = mm, this.value = xm
+    class wE {
+      constructor(DD, ED) {
+        this.type = DD, this.value = ED
       }
-      map(mm) {
-        let xm = this.type.map(this.value, mm);
-        return void 0 === xm ? void 0 : xm == this.value ? this : new Ax(this.type, xm)
+      map(DD) {
+        let ED = this.type.map(this.value, DD);
+        return void 0 === ED ? void 0 : ED == this.value ? this : new wE(this.type, ED)
       }
-      is(mm) {
-        return this.type == mm
+      is(DD) {
+        return this.type == DD
       }
       static define() {
-        return new Jx((arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {}).map || (mm => mm))
+        return new WE((arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {}).map || (DD => DD))
       }
-      static mapEffects(mm, xm) {
-        if (!mm.length) return mm;
-        let Qm = [];
-        for (let am of mm) {
-          let mm = am.map(xm);
-          mm && Qm.push(mm)
+      static mapEffects(DD, ED) {
+        if (!DD.length) return DD;
+        let aD = [];
+        for (let cD of DD) {
+          let DD = cD.map(ED);
+          DD && aD.push(DD)
         }
-        return Qm
+        return aD
       }
     }
-    Ax.reconfigure = Ax.define(), Ax.appendConfig = Ax.define();
-    class Zx {
-      constructor(mm, xm, Qm, am, Xm, Om) {
-        this.startState = mm, this.changes = xm, this.selection = Qm, this.effects = am, this.annotations = Xm, this.scrollIntoView = Om, this._doc = null, this._state = null, Qm && Mm(Qm, xm.newLength), Xm.some((mm => mm.type == Zx.time)) || (this.annotations = Xm.concat(Zx.time.of(Date.now())))
+    wE.reconfigure = wE.define(), wE.appendConfig = wE.define();
+    class ME {
+      constructor(DD, ED, aD, cD, mD, kD) {
+        this.startState = DD, this.changes = ED, this.selection = aD, this.effects = cD, this.annotations = mD, this.scrollIntoView = kD, this._doc = null, this._state = null, aD && zD(aD, ED.newLength), mD.some((DD => DD.type == ME.time)) || (this.annotations = mD.concat(ME.time.of(Date.now())))
       }
-      static create(mm, xm, Qm, am, Xm, Om) {
-        return new Zx(mm, xm, Qm, am, Xm, Om)
+      static create(DD, ED, aD, cD, mD, kD) {
+        return new ME(DD, ED, aD, cD, mD, kD)
       }
       get newDoc() {
         return this._doc || (this._doc = this.changes.apply(this.startState.doc))
@@ -1328,9 +1328,9 @@ export const modules = {
       get state() {
         return this._state || this.startState.applyTransaction(this), this._state
       }
-      annotation(mm) {
-        for (let xm of this.annotations)
-          if (xm.type == mm) return xm.value
+      annotation(DD) {
+        for (let ED of this.annotations)
+          if (ED.type == DD) return ED.value
       }
       get docChanged() {
         return !this.changes.empty
@@ -1338,584 +1338,584 @@ export const modules = {
       get reconfigured() {
         return this.startState.config != this.state.config
       }
-      isUserEvent(mm) {
-        let xm = this.annotation(Zx.userEvent);
-        return !(!xm || !(xm == mm || xm.length > mm.length && xm.slice(0, mm.length) == mm && "." == xm[mm.length]))
+      isUserEvent(DD) {
+        let ED = this.annotation(ME.userEvent);
+        return !(!ED || !(ED == DD || ED.length > DD.length && ED.slice(0, DD.length) == DD && "." == ED[DD.length]))
       }
     }
 
-    function kx(mm, xm) {
-      let Qm = [];
-      for (let am = 0, Xm = 0;;) {
-        let Om, nm;
-        if (am < mm.length && (Xm == xm.length || xm[Xm] >= mm[am])) Om = mm[am++], nm = mm[am++];
+    function AE(DD, ED) {
+      let aD = [];
+      for (let cD = 0, mD = 0;;) {
+        let kD, TD;
+        if (cD < DD.length && (mD == ED.length || ED[mD] >= DD[cD])) kD = DD[cD++], TD = DD[cD++];
         else {
-          if (!(Xm < xm.length)) return Qm;
-          Om = xm[Xm++], nm = xm[Xm++]
-        }!Qm.length || Qm[Qm.length - 1] < Om ? Qm.push(Om, nm) : Qm[Qm.length - 1] < nm && (Qm[Qm.length - 1] = nm)
+          if (!(mD < ED.length)) return aD;
+          kD = ED[mD++], TD = ED[mD++]
+        }!aD.length || aD[aD.length - 1] < kD ? aD.push(kD, TD) : aD[aD.length - 1] < TD && (aD[aD.length - 1] = TD)
       }
     }
 
-    function ox(mm, xm, Qm) {
-      var am;
-      let Xm, Om, nm;
-      return Qm ? (Xm = xm.changes, Om = hm.empty(xm.changes.length), nm = mm.changes.compose(xm.changes)) : (Xm = xm.changes.map(mm.changes), Om = mm.changes.mapDesc(xm.changes, !0), nm = mm.changes.compose(Xm)), {
-        changes: nm,
-        selection: xm.selection ? xm.selection.map(Om) : null === (am = mm.selection) || void 0 === am ? void 0 : am.map(Xm),
-        effects: Ax.mapEffects(mm.effects, Xm).concat(Ax.mapEffects(xm.effects, Om)),
-        annotations: mm.annotations.length ? mm.annotations.concat(xm.annotations) : xm.annotations,
-        scrollIntoView: mm.scrollIntoView || xm.scrollIntoView
+    function PE(DD, ED, aD) {
+      var cD;
+      let mD, kD, TD;
+      return aD ? (mD = ED.changes, kD = qD.empty(ED.changes.length), TD = DD.changes.compose(ED.changes)) : (mD = ED.changes.map(DD.changes), kD = DD.changes.mapDesc(ED.changes, !0), TD = DD.changes.compose(mD)), {
+        changes: TD,
+        selection: ED.selection ? ED.selection.map(kD) : null === (cD = DD.selection) || void 0 === cD ? void 0 : cD.map(mD),
+        effects: wE.mapEffects(DD.effects, mD).concat(wE.mapEffects(ED.effects, kD)),
+        annotations: DD.annotations.length ? DD.annotations.concat(ED.annotations) : ED.annotations,
+        scrollIntoView: DD.scrollIntoView || ED.scrollIntoView
       }
     }
 
-    function Sx(mm, xm, Qm) {
-      let am = xm.selection,
-        Xm = dx(xm.annotations);
-      return xm.userEvent && (Xm = Xm.concat(Zx.userEvent.of(xm.userEvent))), {
-        changes: xm.changes instanceof hm ? xm.changes : hm.of(xm.changes || [], Qm, mm.facet(Fx)),
-        selection: am && (am instanceof lm ? am : lm.single(am.anchor, am.head)),
-        effects: dx(xm.effects),
-        annotations: Xm,
-        scrollIntoView: !!xm.scrollIntoView
+    function NE(DD, ED, aD) {
+      let cD = ED.selection,
+        mD = KE(ED.annotations);
+      return ED.userEvent && (mD = mD.concat(ME.userEvent.of(ED.userEvent))), {
+        changes: ED.changes instanceof qD ? ED.changes : qD.of(ED.changes || [], aD, DD.facet(SE)),
+        selection: cD && (cD instanceof iD ? cD : iD.single(cD.anchor, cD.head)),
+        effects: KE(ED.effects),
+        annotations: mD,
+        scrollIntoView: !!ED.scrollIntoView
       }
     }
 
-    function Tx(mm, xm, Qm) {
-      let am = Sx(mm, xm.length ? xm[0] : {}, mm.doc.length);
-      xm.length && !1 === xm[0].filter && (Qm = !1);
-      for (let Om = 1; Om < xm.length; Om++) {
-        !1 === xm[Om].filter && (Qm = !1);
-        let Xm = !!xm[Om].sequential;
-        am = ox(am, Sx(mm, xm[Om], Xm ? am.changes.newLength : mm.doc.length), Xm)
+    function GE(DD, ED, aD) {
+      let cD = NE(DD, ED.length ? ED[0] : {}, DD.doc.length);
+      ED.length && !1 === ED[0].filter && (aD = !1);
+      for (let kD = 1; kD < ED.length; kD++) {
+        !1 === ED[kD].filter && (aD = !1);
+        let mD = !!ED[kD].sequential;
+        cD = PE(cD, NE(DD, ED[kD], mD ? cD.changes.newLength : DD.doc.length), mD)
       }
-      let Xm = Zx.create(mm, am.changes, am.selection, am.effects, am.annotations, am.scrollIntoView);
-      return function(mm) {
-        let xm = mm.startState,
-          Qm = xm.facet(Dx),
-          am = mm;
-        for (let Xm = Qm.length - 1; Xm >= 0; Xm--) {
-          let Om = Qm[Xm](mm);
-          Om && Object.keys(Om).length && (am = ox(am, Sx(xm, Om, mm.changes.newLength), !0))
+      let mD = ME.create(DD, cD.changes, cD.selection, cD.effects, cD.annotations, cD.scrollIntoView);
+      return function(DD) {
+        let ED = DD.startState,
+          aD = ED.facet(jE),
+          cD = DD;
+        for (let mD = aD.length - 1; mD >= 0; mD--) {
+          let kD = aD[mD](DD);
+          kD && Object.keys(kD).length && (cD = PE(cD, NE(ED, kD, DD.changes.newLength), !0))
         }
-        return am == mm ? mm : Zx.create(xm, mm.changes, mm.selection, am.effects, am.annotations, am.scrollIntoView)
-      }(Qm ? function(mm) {
-        let xm = mm.startState,
-          Qm = !0;
-        for (let Xm of xm.facet(bx)) {
-          let xm = Xm(mm);
-          if (!1 === xm) {
-            Qm = !1;
+        return cD == DD ? DD : ME.create(ED, DD.changes, DD.selection, cD.effects, cD.annotations, cD.scrollIntoView)
+      }(aD ? function(DD) {
+        let ED = DD.startState,
+          aD = !0;
+        for (let mD of ED.facet(CE)) {
+          let ED = mD(DD);
+          if (!1 === ED) {
+            aD = !1;
             break
           }
-          Array.isArray(xm) && (Qm = !0 === Qm ? xm : kx(Qm, xm))
+          Array.isArray(ED) && (aD = !0 === aD ? ED : AE(aD, ED))
         }
-        if (!0 !== Qm) {
-          let am, Xm;
-          if (!1 === Qm) Xm = mm.changes.invertedDesc, am = hm.empty(xm.doc.length);
+        if (!0 !== aD) {
+          let cD, mD;
+          if (!1 === aD) mD = DD.changes.invertedDesc, cD = qD.empty(ED.doc.length);
           else {
-            let xm = mm.changes.filter(Qm);
-            am = xm.changes, Xm = xm.filtered.mapDesc(xm.changes).invertedDesc
+            let ED = DD.changes.filter(aD);
+            cD = ED.changes, mD = ED.filtered.mapDesc(ED.changes).invertedDesc
           }
-          mm = Zx.create(xm, am, mm.selection && mm.selection.map(Xm), Ax.mapEffects(mm.effects, Xm), mm.annotations, mm.scrollIntoView)
+          DD = ME.create(ED, cD, DD.selection && DD.selection.map(mD), wE.mapEffects(DD.effects, mD), DD.annotations, DD.scrollIntoView)
         }
-        let am = xm.facet(Vx);
-        for (let Xm = am.length - 1; Xm >= 0; Xm--) {
-          let Qm = am[Xm](mm);
-          mm = Qm instanceof Zx ? Qm : Array.isArray(Qm) && 1 == Qm.length && Qm[0] instanceof Zx ? Qm[0] : Tx(xm, dx(Qm), !1)
+        let cD = ED.facet(FE);
+        for (let mD = cD.length - 1; mD >= 0; mD--) {
+          let aD = cD[mD](DD);
+          DD = aD instanceof ME ? aD : Array.isArray(aD) && 1 == aD.length && aD[0] instanceof ME ? aD[0] : GE(ED, KE(aD), !1)
         }
-        return mm
-      }(Xm) : Xm)
+        return DD
+      }(mD) : mD)
     }
-    Zx.time = Px.define(), Zx.userEvent = Px.define(), Zx.addToHistory = Px.define(), Zx.remote = Px.define();
-    const rx = [];
+    ME.time = eE.define(), ME.userEvent = eE.define(), ME.addToHistory = eE.define(), ME.remote = eE.define();
+    const tE = [];
 
-    function dx(mm) {
-      return null == mm ? rx : Array.isArray(mm) ? mm : [mm]
+    function KE(DD) {
+      return null == DD ? tE : Array.isArray(DD) ? DD : [DD]
     }
-    var sx = function(mm) {
-      return mm[mm.Word = 0] = "Word", mm[mm.Space = 1] = "Space", mm[mm.Other = 2] = "Other", mm
-    }(sx || (sx = {}));
-    const Gx = /[\u00df\u0587\u0590-\u05f4\u0600-\u06ff\u3040-\u309f\u30a0-\u30ff\u3400-\u4db5\u4e00-\u9fcc\uac00-\ud7af]/;
-    let fx;
+    var HE = function(DD) {
+      return DD[DD.Word = 0] = "Word", DD[DD.Space = 1] = "Space", DD[DD.Other = 2] = "Other", DD
+    }(HE || (HE = {}));
+    const QE = /[\u00df\u0587\u0590-\u05f4\u0600-\u06ff\u3040-\u309f\u30a0-\u30ff\u3400-\u4db5\u4e00-\u9fcc\uac00-\ud7af]/;
+    let rE;
     try {
-      fx = new RegExp("[\\p{Alphabetic}\\p{Number}_]", "u")
-    } catch (aQ) {}
+      rE = new RegExp("[\\p{Alphabetic}\\p{Number}_]", "u")
+    } catch (aa) {}
 
-    function hx(mm) {
-      return xm => {
-        if (!/\S/.test(xm)) return sx.Space;
-        if (function(mm) {
-            if (fx) return fx.test(mm);
-            for (let xm = 0; xm < mm.length; xm++) {
-              let Qm = mm[xm];
-              if (/\w/.test(Qm) || Qm > "\x80" && (Qm.toUpperCase() != Qm.toLowerCase() || Gx.test(Qm))) return !0
+    function qE(DD) {
+      return ED => {
+        if (!/\S/.test(ED)) return HE.Space;
+        if (function(DD) {
+            if (rE) return rE.test(DD);
+            for (let ED = 0; ED < DD.length; ED++) {
+              let aD = DD[ED];
+              if (/\w/.test(aD) || aD > "\x80" && (aD.toUpperCase() != aD.toLowerCase() || QE.test(aD))) return !0
             }
             return !1
-          }(xm)) return sx.Word;
-        for (let Qm = 0; Qm < mm.length; Qm++)
-          if (xm.indexOf(mm[Qm]) > -1) return sx.Word;
-        return sx.Other
+          }(ED)) return HE.Word;
+        for (let aD = 0; aD < DD.length; aD++)
+          if (ED.indexOf(DD[aD]) > -1) return HE.Word;
+        return HE.Other
       }
     }
-    class Ux {
-      constructor(mm, xm, Qm, am, Xm, Om) {
-        this.config = mm, this.doc = xm, this.selection = Qm, this.values = am, this.status = mm.statusTemplate.slice(), this.computeSlot = Xm, Om && (Om._state = this);
-        for (let nm = 0; nm < this.config.dynamicSlots.length; nm++) cx(this, nm << 1);
+    class BE {
+      constructor(DD, ED, aD, cD, mD, kD) {
+        this.config = DD, this.doc = ED, this.selection = aD, this.values = cD, this.status = DD.statusTemplate.slice(), this.computeSlot = mD, kD && (kD._state = this);
+        for (let TD = 0; TD < this.config.dynamicSlots.length; TD++) sE(this, TD << 1);
         this.computeSlot = null
       }
-      field(mm) {
-        let xm = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
-          Qm = this.config.address[mm.id];
-        if (null != Qm) return cx(this, Qm), Kx(this, Qm);
-        if (xm) throw new RangeError("Field is not present in this state")
+      field(DD) {
+        let ED = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
+          aD = this.config.address[DD.id];
+        if (null != aD) return sE(this, aD), IE(this, aD);
+        if (ED) throw new RangeError("Field is not present in this state")
       }
       update() {
-        for (var mm = arguments.length, xm = new Array(mm), Qm = 0; Qm < mm; Qm++) xm[Qm] = arguments[Qm];
-        return Tx(this, xm, !0)
+        for (var DD = arguments.length, ED = new Array(DD), aD = 0; aD < DD; aD++) ED[aD] = arguments[aD];
+        return GE(this, ED, !0)
       }
-      applyTransaction(mm) {
-        let xm, Qm = this.config,
+      applyTransaction(DD) {
+        let ED, aD = this.config,
           {
-            base: am,
-            compartments: Xm
-          } = Qm;
-        for (let nm of mm.effects) nm.is(gx.reconfigure) ? (Qm && (Xm = new Map, Qm.compartments.forEach(((mm, xm) => Xm.set(xm, mm))), Qm = null), Xm.set(nm.value.compartment, nm.value.extension)) : nm.is(Ax.reconfigure) ? (Qm = null, am = nm.value) : nm.is(Ax.appendConfig) && (Qm = null, am = dx(am).concat(nm.value));
-        if (Qm) xm = mm.startState.values.slice();
+            base: cD,
+            compartments: mD
+          } = aD;
+        for (let TD of DD.effects) TD.is(TE.reconfigure) ? (aD && (mD = new Map, aD.compartments.forEach(((DD, ED) => mD.set(ED, DD))), aD = null), mD.set(TD.value.compartment, TD.value.extension)) : TD.is(wE.reconfigure) ? (aD = null, cD = TD.value) : TD.is(wE.appendConfig) && (aD = null, cD = KE(cD).concat(TD.value));
+        if (aD) ED = DD.startState.values.slice();
         else {
-          Qm = vx.resolve(am, Xm, this), xm = new Ux(Qm, this.doc, this.selection, Qm.dynamicSlots.map((() => null)), ((mm, xm) => xm.reconfigure(mm, this)), null).values
+          aD = nE.resolve(cD, mD, this), ED = new BE(aD, this.doc, this.selection, aD.dynamicSlots.map((() => null)), ((DD, ED) => ED.reconfigure(DD, this)), null).values
         }
-        let Om = mm.startState.facet(ex) ? mm.newSelection : mm.newSelection.asSingle();
-        new Ux(Qm, mm.newDoc, Om, xm, ((xm, Qm) => Qm.update(xm, mm)), mm)
+        let kD = DD.startState.facet(yE) ? DD.newSelection : DD.newSelection.asSingle();
+        new BE(aD, DD.newDoc, kD, ED, ((ED, aD) => aD.update(ED, DD)), DD)
       }
-      replaceSelection(mm) {
-        return "string" == typeof mm && (mm = this.toText(mm)), this.changeByRange((xm => ({
+      replaceSelection(DD) {
+        return "string" == typeof DD && (DD = this.toText(DD)), this.changeByRange((ED => ({
           changes: {
-            from: xm.from,
-            to: xm.to,
-            insert: mm
+            from: ED.from,
+            to: ED.to,
+            insert: DD
           },
-          range: lm.cursor(xm.from + mm.length)
+          range: iD.cursor(ED.from + DD.length)
         })))
       }
-      changeByRange(mm) {
-        let xm = this.selection,
-          Qm = mm(xm.iy[0]),
-          am = this.changes(Qm.changes),
-          Xm = [Qm.range],
-          Om = dx(Qm.effects);
-        for (let nm = 1; nm < xm.iy.length; nm++) {
-          let Qm = mm(xm.iy[nm]),
-            gm = this.changes(Qm.changes),
-            Ym = gm.map(am);
-          for (let mm = 0; mm < nm; mm++) Xm[mm] = Xm[mm].map(Ym);
-          let cm = am.mapDesc(gm, !0);
-          Xm.push(Qm.range.map(cm)), am = am.compose(Ym), Om = Ax.mapEffects(Om, Ym).concat(Ax.mapEffects(dx(Qm.effects), cm))
+      changeByRange(DD) {
+        let ED = this.selection,
+          aD = DD(ED.zy[0]),
+          cD = this.changes(aD.changes),
+          mD = [aD.range],
+          kD = KE(aD.effects);
+        for (let TD = 1; TD < ED.zy.length; TD++) {
+          let aD = DD(ED.zy[TD]),
+            vD = this.changes(aD.changes),
+            nD = vD.map(cD);
+          for (let DD = 0; DD < TD; DD++) mD[DD] = mD[DD].map(nD);
+          let sD = cD.mapDesc(vD, !0);
+          mD.push(aD.range.map(sD)), cD = cD.compose(nD), kD = wE.mapEffects(kD, nD).concat(wE.mapEffects(KE(aD.effects), sD))
         }
         return {
-          changes: am,
-          selection: lm.create(Xm, xm.mainIndex),
-          effects: Om
+          changes: cD,
+          selection: iD.create(mD, ED.mainIndex),
+          effects: kD
         }
       }
       changes() {
-        let mm = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
-        return mm instanceof hm ? mm : hm.of(mm, this.doc.length, this.facet(Ux.lineSeparator))
+        let DD = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
+        return DD instanceof qD ? DD : qD.of(DD, this.doc.length, this.facet(BE.lineSeparator))
       }
-      toText(mm) {
-        return Vm.of(mm.split(this.facet(Ux.lineSeparator) || sm))
+      toText(DD) {
+        return FD.of(DD.split(this.facet(BE.lineSeparator) || HD))
       }
       sliceDoc() {
-        let mm = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.doc.length;
-        return this.doc.sliceString(mm, xm, this.lineBreak)
+        let DD = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.doc.length;
+        return this.doc.sliceString(DD, ED, this.lineBreak)
       }
-      facet(mm) {
-        let xm = this.config.address[mm.id];
-        return null == xm ? mm.default : (cx(this, xm), Kx(this, xm))
+      facet(DD) {
+        let ED = this.config.address[DD.id];
+        return null == ED ? DD.default : (sE(this, ED), IE(this, ED))
       }
-      toJSON(mm) {
-        let xm = {
+      toJSON(DD) {
+        let ED = {
           doc: this.sliceDoc(),
           selection: this.selection.toJSON()
         };
-        if (mm)
-          for (let Qm in mm) {
-            let am = mm[Qm];
-            am instanceof Hm && null != this.config.address[am.id] && (xm[Qm] = am.spec.toJSON(this.field(mm[Qm]), this))
+        if (DD)
+          for (let aD in DD) {
+            let cD = DD[aD];
+            cD instanceof OD && null != this.config.address[cD.id] && (ED[aD] = cD.spec.toJSON(this.field(DD[aD]), this))
           }
-        return xm
+        return ED
       }
-      static fromJSON(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          Qm = arguments.length > 2 ? arguments[2] : void 0;
-        if (!mm || "string" != typeof mm.doc) throw new RangeError("Invalid JSON representation for EditorState");
-        let am = [];
-        if (Qm)
-          for (let Xm in Qm)
-            if (Object.prototype.hasOwnProperty.call(mm, Xm)) {
-              let xm = Qm[Xm],
-                Om = mm[Xm];
-              am.push(xm.init((mm => xm.spec.fromJSON(Om, mm))))
-            } return Ux.create({
-          doc: mm.doc,
-          selection: lm.fromJSON(mm.selection),
-          extensions: xm.extensions ? am.concat([xm.extensions]) : am
+      static fromJSON(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          aD = arguments.length > 2 ? arguments[2] : void 0;
+        if (!DD || "string" != typeof DD.doc) throw new RangeError("Invalid JSON representation for EditorState");
+        let cD = [];
+        if (aD)
+          for (let mD in aD)
+            if (Object.prototype.hasOwnProperty.call(DD, mD)) {
+              let ED = aD[mD],
+                kD = DD[mD];
+              cD.push(ED.init((DD => ED.spec.fromJSON(kD, DD))))
+            } return BE.create({
+          doc: DD.doc,
+          selection: iD.fromJSON(DD.selection),
+          extensions: ED.extensions ? cD.concat([ED.extensions]) : cD
         })
       }
       static create() {
-        let mm = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-          xm = vx.resolve(mm.extensions || [], new Map),
-          Qm = mm.doc instanceof Vm ? mm.doc : Vm.of((mm.doc || "").split(xm.staticFacet(Ux.lineSeparator) || sm)),
-          am = mm.selection ? mm.selection instanceof lm ? mm.selection : lm.single(mm.selection.anchor, mm.selection.head) : lm.single(0);
-        return Mm(am, Qm.length), xm.staticFacet(ex) || (am = am.asSingle()), new Ux(xm, Qm, am, xm.dynamicSlots.map((() => null)), ((mm, xm) => xm.create(mm)), null)
+        let DD = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+          ED = nE.resolve(DD.extensions || [], new Map),
+          aD = DD.doc instanceof FD ? DD.doc : FD.of((DD.doc || "").split(ED.staticFacet(BE.lineSeparator) || HD)),
+          cD = DD.selection ? DD.selection instanceof iD ? DD.selection : iD.single(DD.selection.anchor, DD.selection.head) : iD.single(0);
+        return zD(cD, aD.length), ED.staticFacet(yE) || (cD = cD.asSingle()), new BE(ED, aD, cD, ED.dynamicSlots.map((() => null)), ((DD, ED) => ED.create(DD)), null)
       }
       get tabSize() {
-        return this.facet(Ux.tabSize)
+        return this.facet(BE.tabSize)
       }
       get lineBreak() {
-        return this.facet(Ux.lineSeparator) || "\n"
+        return this.facet(BE.lineSeparator) || "\n"
       }
       get readOnly() {
-        return this.facet(ux)
+        return this.facet(VE)
       }
-      phrase(mm) {
-        for (var xm = arguments.length, Qm = new Array(xm > 1 ? xm - 1 : 0), am = 1; am < xm; am++) Qm[am - 1] = arguments[am];
-        for (let Xm of this.facet(Ux.phrases))
-          if (Object.prototype.hasOwnProperty.call(Xm, mm)) {
-            mm = Xm[mm];
+      phrase(DD) {
+        for (var ED = arguments.length, aD = new Array(ED > 1 ? ED - 1 : 0), cD = 1; cD < ED; cD++) aD[cD - 1] = arguments[cD];
+        for (let mD of this.facet(BE.phrases))
+          if (Object.prototype.hasOwnProperty.call(mD, DD)) {
+            DD = mD[DD];
             break
-          } return Qm.length && (mm = mm.replace(/\$(\$|\d*)/g, ((mm, xm) => {
-          if ("$" == xm) return "$";
-          let am = +(xm || 1);
-          return !am || am > Qm.length ? mm : Qm[am - 1]
-        }))), mm
+          } return aD.length && (DD = DD.replace(/\$(\$|\d*)/g, ((DD, ED) => {
+          if ("$" == ED) return "$";
+          let cD = +(ED || 1);
+          return !cD || cD > aD.length ? DD : aD[cD - 1]
+        }))), DD
       }
-      languageDataAt(mm, xm) {
-        let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
-          am = [];
-        for (let Xm of this.facet(yx))
-          for (let Om of Xm(this, xm, Qm)) Object.prototype.hasOwnProperty.call(Om, mm) && am.push(Om[mm]);
-        return am
+      languageDataAt(DD, ED) {
+        let aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
+          cD = [];
+        for (let mD of this.facet(uE))
+          for (let kD of mD(this, ED, aD)) Object.prototype.hasOwnProperty.call(kD, DD) && cD.push(kD[DD]);
+        return cD
       }
-      charCategorizer(mm) {
-        let xm = this.languageDataAt("wordChars", mm);
-        return hx(xm.length ? xm[0] : "")
+      charCategorizer(DD) {
+        let ED = this.languageDataAt("wordChars", DD);
+        return qE(ED.length ? ED[0] : "")
       }
-      wordAt(mm) {
+      wordAt(DD) {
         let {
-          text: xm,
-          from: Qm,
-          length: am
-        } = this.doc.lineAt(mm), Xm = this.charCategorizer(mm), Om = mm - Qm, nm = mm - Qm;
-        for (; Om > 0;) {
-          let mm = Sm(xm, Om, !1);
-          if (Xm(xm.slice(mm, Om)) != sx.Word) break;
-          Om = mm
+          text: ED,
+          from: aD,
+          length: cD
+        } = this.doc.lineAt(DD), mD = this.charCategorizer(DD), kD = DD - aD, TD = DD - aD;
+        for (; kD > 0;) {
+          let DD = ND(ED, kD, !1);
+          if (mD(ED.slice(DD, kD)) != HE.Word) break;
+          kD = DD
         }
-        for (; nm < am;) {
-          let mm = Sm(xm, nm);
-          if (Xm(xm.slice(nm, mm)) != sx.Word) break;
-          nm = mm
+        for (; TD < cD;) {
+          let DD = ND(ED, TD);
+          if (mD(ED.slice(TD, DD)) != HE.Word) break;
+          TD = DD
         }
-        return Om == nm ? null : lm.range(Om + Qm, nm + Qm)
+        return kD == TD ? null : iD.range(kD + aD, TD + aD)
       }
     }
 
-    function Nx(mm, xm) {
-      let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
-        am = {};
-      for (let Xm of mm)
-        for (let mm of Object.keys(Xm)) {
-          let xm = Xm[mm],
-            Om = am[mm];
-          if (void 0 === Om) am[mm] = xm;
-          else if (Om === xm || void 0 === xm);
+    function JE(DD, ED) {
+      let aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
+        cD = {};
+      for (let mD of DD)
+        for (let DD of Object.keys(mD)) {
+          let ED = mD[DD],
+            kD = cD[DD];
+          if (void 0 === kD) cD[DD] = ED;
+          else if (kD === ED || void 0 === ED);
           else {
-            if (!Object.hasOwnProperty.call(Qm, mm)) throw new Error("Config merge conflict for field " + mm);
-            am[mm] = Qm[mm](Om, xm)
+            if (!Object.hasOwnProperty.call(aD, DD)) throw new Error("Config merge conflict for field " + DD);
+            cD[DD] = aD[DD](kD, ED)
           }
         }
-      for (let Xm in xm) void 0 === am[Xm] && (am[Xm] = xm[Xm]);
-      return am
+      for (let mD in ED) void 0 === cD[mD] && (cD[mD] = ED[mD]);
+      return cD
     }
-    Ux.allowMultipleSelections = ex, Ux.tabSize = Wm.define({
-      combine: mm => mm.length ? mm[0] : 4
-    }), Ux.lineSeparator = Fx, Ux.readOnly = ux, Ux.phrases = Wm.define({
-      compare(mm, xm) {
-        let Qm = Object.keys(mm),
-          am = Object.keys(xm);
-        return Qm.length == am.length && Qm.every((Qm => mm[Qm] == xm[Qm]))
+    BE.allowMultipleSelections = yE, BE.tabSize = lD.define({
+      combine: DD => DD.length ? DD[0] : 4
+    }), BE.lineSeparator = SE, BE.readOnly = VE, BE.phrases = lD.define({
+      compare(DD, ED) {
+        let aD = Object.keys(DD),
+          cD = Object.keys(ED);
+        return aD.length == cD.length && aD.every((aD => DD[aD] == ED[aD]))
       }
-    }), Ux.languageData = yx, Ux.changeFilter = bx, Ux.transactionFilter = Vx, Ux.transactionExtender = Dx, gx.reconfigure = Ax.define();
-    class wx {
-      eq(mm) {
-        return this == mm
+    }), BE.languageData = uE, BE.changeFilter = CE, BE.transactionFilter = FE, BE.transactionExtender = jE, TE.reconfigure = wE.define();
+    class RE {
+      eq(DD) {
+        return this == DD
       }
-      range(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : mm;
-        return Ex.create(mm, xm, this)
-      }
-    }
-
-    function Ix(mm, xm) {
-      return mm == xm || mm.constructor == xm.constructor && mm.eq(xm)
-    }
-    wx.prototype.startSide = wx.prototype.endSide = 0, wx.prototype.point = !1, wx.prototype.mapMode = Gm.TrackDel;
-    class Ex {
-      constructor(mm, xm, Qm) {
-        this.from = mm, this.to = xm, this.value = Qm
-      }
-      static create(mm, xm, Qm) {
-        return new Ex(mm, xm, Qm)
+      range(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : DD;
+        return oE.create(DD, ED, this)
       }
     }
 
-    function Bx(mm, xm) {
-      return mm.from - xm.from || mm.value.startSide - xm.value.startSide
+    function XE(DD, ED) {
+      return DD == ED || DD.constructor == ED.constructor && DD.eq(ED)
     }
-    class px {
-      constructor(mm, xm, Qm, am) {
-        this.from = mm, this.to = xm, this.value = Qm, this.maxPoint = am
+    RE.prototype.startSide = RE.prototype.endSide = 0, RE.prototype.point = !1, RE.prototype.mapMode = QD.TrackDel;
+    class oE {
+      constructor(DD, ED, aD) {
+        this.from = DD, this.to = ED, this.value = aD
+      }
+      static create(DD, ED, aD) {
+        return new oE(DD, ED, aD)
+      }
+    }
+
+    function LE(DD, ED) {
+      return DD.from - ED.from || DD.value.startSide - ED.value.startSide
+    }
+    class xE {
+      constructor(DD, ED, aD, cD) {
+        this.from = DD, this.to = ED, this.value = aD, this.maxPoint = cD
       }
       get length() {
         return this.to[this.to.length - 1]
       }
-      findIndex(mm, xm, Qm) {
-        let am = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
-          Xm = Qm ? this.to : this.from;
-        for (let Om = am, nm = Xm.length;;) {
-          if (Om == nm) return Om;
-          let am = Om + nm >> 1,
-            gm = Xm[am] - mm || (Qm ? this.value[am].endSide : this.value[am].startSide) - xm;
-          if (am == Om) return gm >= 0 ? Om : nm;
-          gm >= 0 ? nm = am : Om = am + 1
+      findIndex(DD, ED, aD) {
+        let cD = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
+          mD = aD ? this.to : this.from;
+        for (let kD = cD, TD = mD.length;;) {
+          if (kD == TD) return kD;
+          let cD = kD + TD >> 1,
+            vD = mD[cD] - DD || (aD ? this.value[cD].endSide : this.value[cD].startSide) - ED;
+          if (cD == kD) return vD >= 0 ? kD : TD;
+          vD >= 0 ? TD = cD : kD = cD + 1
         }
       }
-      between(mm, xm, Qm, am) {
-        for (let Xm = this.findIndex(xm, -1e9, !0), Om = this.findIndex(Qm, 1e9, !1, Xm); Xm < Om; Xm++)
-          if (!1 === am(this.from[Xm] + mm, this.to[Xm] + mm, this.value[Xm])) return !1
+      between(DD, ED, aD, cD) {
+        for (let mD = this.findIndex(ED, -1e9, !0), kD = this.findIndex(aD, 1e9, !1, mD); mD < kD; mD++)
+          if (!1 === cD(this.from[mD] + DD, this.to[mD] + DD, this.value[mD])) return !1
       }
-      map(mm, xm) {
-        let Qm = [],
-          am = [],
-          Xm = [],
-          Om = -1,
-          nm = -1;
-        for (let gm = 0; gm < this.value.length; gm++) {
-          let Ym, cm, Km = this.value[gm],
-            ym = this.from[gm] + mm,
-            em = this.to[gm] + mm;
-          if (ym == em) {
-            let mm = xm.mapPos(ym, Km.startSide, Km.mapMode);
-            if (null == mm) continue;
-            if (Ym = cm = mm, Km.startSide != Km.endSide && (cm = xm.mapPos(ym, Km.endSide), cm < Ym)) continue
-          } else if (Ym = xm.mapPos(ym, Km.startSide), cm = xm.mapPos(em, Km.endSide), Ym > cm || Ym == cm && Km.startSide > 0 && Km.endSide <= 0) continue;
-          (cm - Ym || Km.endSide - Km.startSide) < 0 || (Om < 0 && (Om = Ym), Km.point && (nm = Math.max(nm, cm - Ym)), Qm.push(Km), am.push(Ym - Om), Xm.push(cm - Om))
+      map(DD, ED) {
+        let aD = [],
+          cD = [],
+          mD = [],
+          kD = -1,
+          TD = -1;
+        for (let vD = 0; vD < this.value.length; vD++) {
+          let nD, sD, ID = this.value[vD],
+            uD = this.from[vD] + DD,
+            yD = this.to[vD] + DD;
+          if (uD == yD) {
+            let DD = ED.mapPos(uD, ID.startSide, ID.mapMode);
+            if (null == DD) continue;
+            if (nD = sD = DD, ID.startSide != ID.endSide && (sD = ED.mapPos(uD, ID.endSide), sD < nD)) continue
+          } else if (nD = ED.mapPos(uD, ID.startSide), sD = ED.mapPos(yD, ID.endSide), nD > sD || nD == sD && ID.startSide > 0 && ID.endSide <= 0) continue;
+          (sD - nD || ID.endSide - ID.startSide) < 0 || (kD < 0 && (kD = nD), ID.point && (TD = Math.max(TD, sD - nD)), aD.push(ID), cD.push(nD - kD), mD.push(sD - kD))
         }
         return {
-          mapped: Qm.length ? new px(am, Xm, Qm, nm) : null,
-          pos: Om
+          mapped: aD.length ? new xE(cD, mD, aD, TD) : null,
+          pos: kD
         }
       }
     }
-    class lx {
-      constructor(mm, xm, Qm, am) {
-        this.chunkPos = mm, this.chunk = xm, this.nextLayer = Qm, this.maxPoint = am
+    class iE {
+      constructor(DD, ED, aD, cD) {
+        this.chunkPos = DD, this.chunk = ED, this.nextLayer = aD, this.maxPoint = cD
       }
-      static create(mm, xm, Qm, am) {
-        return new lx(mm, xm, Qm, am)
+      static create(DD, ED, aD, cD) {
+        return new iE(DD, ED, aD, cD)
       }
       get length() {
-        let mm = this.chunk.length - 1;
-        return mm < 0 ? 0 : Math.max(this.chunkEnd(mm), this.nextLayer.length)
+        let DD = this.chunk.length - 1;
+        return DD < 0 ? 0 : Math.max(this.chunkEnd(DD), this.nextLayer.length)
       }
       get size() {
         if (this.isEmpty) return 0;
-        let mm = this.nextLayer.size;
-        for (let xm of this.chunk) mm += xm.value.length;
-        return mm
+        let DD = this.nextLayer.size;
+        for (let ED of this.chunk) DD += ED.value.length;
+        return DD
       }
-      chunkEnd(mm) {
-        return this.chunkPos[mm] + this.chunk[mm].length
+      chunkEnd(DD) {
+        return this.chunkPos[DD] + this.chunk[DD].length
       }
-      update(mm) {
+      update(DD) {
         let {
-          add: xm = [],
-          sort: Qm = !1,
-          filterFrom: am = 0,
-          filterTo: Xm = this.length
-        } = mm, Om = mm.filter;
-        if (0 == xm.length && !Om) return this;
-        if (Qm && (xm = xm.slice().sort(Bx)), this.isEmpty) return xm.length ? lx.of(xm) : this;
-        let nm = new Wx(this, null, -1).goto(0),
-          gm = 0,
-          Ym = [],
-          cm = new Mx;
-        for (; nm.value || gm < xm.length;)
-          if (gm < xm.length && (nm.from - xm[gm].from || nm.startSide - xm[gm].value.startSide) >= 0) {
-            let mm = xm[gm++];
-            cm.addInner(mm.from, mm.to, mm.value) || Ym.push(mm)
-          } else 1 == nm.rangeIndex && nm.chunkIndex < this.chunk.length && (gm == xm.length || this.chunkEnd(nm.chunkIndex) < xm[gm].from) && (!Om || am > this.chunkEnd(nm.chunkIndex) || Xm < this.chunkPos[nm.chunkIndex]) && cm.addChunk(this.chunkPos[nm.chunkIndex], this.chunk[nm.chunkIndex]) ? nm.nextChunk() : ((!Om || am > nm.to || Xm < nm.from || Om(nm.from, nm.to, nm.value)) && (cm.addInner(nm.from, nm.to, nm.value) || Ym.push(Ex.create(nm.from, nm.to, nm.value))), nm.next());
-        return cm.finishInner(this.nextLayer.isEmpty && !Ym.length ? lx.empty : this.nextLayer.update({
-          add: Ym,
-          filter: Om,
-          filterFrom: am,
-          filterTo: Xm
+          add: ED = [],
+          sort: aD = !1,
+          filterFrom: cD = 0,
+          filterTo: mD = this.length
+        } = DD, kD = DD.filter;
+        if (0 == ED.length && !kD) return this;
+        if (aD && (ED = ED.slice().sort(LE)), this.isEmpty) return ED.length ? iE.of(ED) : this;
+        let TD = new lE(this, null, -1).goto(0),
+          vD = 0,
+          nD = [],
+          sD = new zE;
+        for (; TD.value || vD < ED.length;)
+          if (vD < ED.length && (TD.from - ED[vD].from || TD.startSide - ED[vD].value.startSide) >= 0) {
+            let DD = ED[vD++];
+            sD.addInner(DD.from, DD.to, DD.value) || nD.push(DD)
+          } else 1 == TD.rangeIndex && TD.chunkIndex < this.chunk.length && (vD == ED.length || this.chunkEnd(TD.chunkIndex) < ED[vD].from) && (!kD || cD > this.chunkEnd(TD.chunkIndex) || mD < this.chunkPos[TD.chunkIndex]) && sD.addChunk(this.chunkPos[TD.chunkIndex], this.chunk[TD.chunkIndex]) ? TD.nextChunk() : ((!kD || cD > TD.to || mD < TD.from || kD(TD.from, TD.to, TD.value)) && (sD.addInner(TD.from, TD.to, TD.value) || nD.push(oE.create(TD.from, TD.to, TD.value))), TD.next());
+        return sD.finishInner(this.nextLayer.isEmpty && !nD.length ? iE.empty : this.nextLayer.update({
+          add: nD,
+          filter: kD,
+          filterFrom: cD,
+          filterTo: mD
         }))
       }
-      map(mm) {
-        if (mm.empty || this.isEmpty) return this;
-        let xm = [],
-          Qm = [],
-          am = -1;
-        for (let Om = 0; Om < this.chunk.length; Om++) {
-          let Xm = this.chunkPos[Om],
-            nm = this.chunk[Om],
-            gm = mm.touchesRange(Xm, Xm + nm.length);
-          if (!1 === gm) am = Math.max(am, nm.maxPoint), xm.push(nm), Qm.push(mm.mapPos(Xm));
-          else if (!0 === gm) {
+      map(DD) {
+        if (DD.empty || this.isEmpty) return this;
+        let ED = [],
+          aD = [],
+          cD = -1;
+        for (let kD = 0; kD < this.chunk.length; kD++) {
+          let mD = this.chunkPos[kD],
+            TD = this.chunk[kD],
+            vD = DD.touchesRange(mD, mD + TD.length);
+          if (!1 === vD) cD = Math.max(cD, TD.maxPoint), ED.push(TD), aD.push(DD.mapPos(mD));
+          else if (!0 === vD) {
             let {
-              mapped: Om,
-              pos: gm
-            } = nm.map(Xm, mm);
-            Om && (am = Math.max(am, Om.maxPoint), xm.push(Om), Qm.push(gm))
+              mapped: kD,
+              pos: vD
+            } = TD.map(mD, DD);
+            kD && (cD = Math.max(cD, kD.maxPoint), ED.push(kD), aD.push(vD))
           }
         }
-        let Xm = this.nextLayer.map(mm);
-        return 0 == xm.length ? Xm : new lx(Qm, xm, Xm || lx.empty, am)
+        let mD = this.nextLayer.map(DD);
+        return 0 == ED.length ? mD : new iE(aD, ED, mD || iE.empty, cD)
       }
-      between(mm, xm, Qm) {
+      between(DD, ED, aD) {
         if (!this.isEmpty) {
-          for (let am = 0; am < this.chunk.length; am++) {
-            let Xm = this.chunkPos[am],
-              Om = this.chunk[am];
-            if (xm >= Xm && mm <= Xm + Om.length && !1 === Om.between(Xm, mm - Xm, xm - Xm, Qm)) return
+          for (let cD = 0; cD < this.chunk.length; cD++) {
+            let mD = this.chunkPos[cD],
+              kD = this.chunk[cD];
+            if (ED >= mD && DD <= mD + kD.length && !1 === kD.between(mD, DD - mD, ED - mD, aD)) return
           }
-          this.nextLayer.between(mm, xm, Qm)
+          this.nextLayer.between(DD, ED, aD)
         }
       }
       iter() {
-        let mm = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        return jx.from([this]).goto(mm)
+        let DD = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        return hE.from([this]).goto(DD)
       }
       get isEmpty() {
         return this.nextLayer == this
       }
-      static iter(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return jx.from(mm).goto(xm)
+      static iter(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return hE.from(DD).goto(ED)
       }
-      static compare(mm, xm, Qm, am) {
-        let Xm = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
-          Om = mm.filter((mm => mm.maxPoint > 0 || !mm.isEmpty && mm.maxPoint >= Xm)),
-          nm = xm.filter((mm => mm.maxPoint > 0 || !mm.isEmpty && mm.maxPoint >= Xm)),
-          gm = ix(Om, nm, Qm),
-          Ym = new zx(Om, gm, Xm),
-          cm = new zx(nm, gm, Xm);
-        Qm.iterGaps(((mm, xm, Qm) => Lx(Ym, mm, cm, xm, Qm, am))), Qm.empty && 0 == Qm.length && Lx(Ym, 0, cm, 0, 0, am)
+      static compare(DD, ED, aD, cD) {
+        let mD = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
+          kD = DD.filter((DD => DD.maxPoint > 0 || !DD.isEmpty && DD.maxPoint >= mD)),
+          TD = ED.filter((DD => DD.maxPoint > 0 || !DD.isEmpty && DD.maxPoint >= mD)),
+          vD = fE(kD, TD, aD),
+          nD = new UE(kD, vD, mD),
+          sD = new UE(TD, vD, mD);
+        aD.iterGaps(((DD, ED, aD) => pE(nD, DD, sD, ED, aD, cD))), aD.empty && 0 == aD.length && pE(nD, 0, sD, 0, 0, cD)
       }
-      static eq(mm, xm) {
-        let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          am = arguments.length > 3 ? arguments[3] : void 0;
-        null == am && (am = 999999999);
-        let Xm = mm.filter((mm => !mm.isEmpty && xm.indexOf(mm) < 0)),
-          Om = xm.filter((xm => !xm.isEmpty && mm.indexOf(xm) < 0));
-        if (Xm.length != Om.length) return !1;
-        if (!Xm.length) return !0;
-        let nm = ix(Xm, Om),
-          gm = new zx(Xm, nm, 0).goto(Qm),
-          Ym = new zx(Om, nm, 0).goto(Qm);
+      static eq(DD, ED) {
+        let aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          cD = arguments.length > 3 ? arguments[3] : void 0;
+        null == cD && (cD = 999999999);
+        let mD = DD.filter((DD => !DD.isEmpty && ED.indexOf(DD) < 0)),
+          kD = ED.filter((ED => !ED.isEmpty && DD.indexOf(ED) < 0));
+        if (mD.length != kD.length) return !1;
+        if (!mD.length) return !0;
+        let TD = fE(mD, kD),
+          vD = new UE(mD, TD, 0).goto(aD),
+          nD = new UE(kD, TD, 0).goto(aD);
         for (;;) {
-          if (gm.to != Ym.to || !Cx(gm.active, Ym.active) || gm.point && (!Ym.point || !Ix(gm.point, Ym.point))) return !1;
-          if (gm.to > am) return !0;
-          gm.next(), Ym.next()
+          if (vD.to != nD.to || !gE(vD.active, nD.active) || vD.point && (!nD.point || !XE(vD.point, nD.point))) return !1;
+          if (vD.to > cD) return !0;
+          vD.next(), nD.next()
         }
       }
-      static spans(mm, xm, Qm, am) {
-        let Xm = new zx(mm, null, arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1).goto(xm),
-          Om = xm,
-          nm = Xm.openStart;
+      static spans(DD, ED, aD, cD) {
+        let mD = new UE(DD, null, arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1).goto(ED),
+          kD = ED,
+          TD = mD.openStart;
         for (;;) {
-          let mm = Math.min(Xm.to, Qm);
-          if (Xm.point) {
-            let Qm = Xm.activeForPoint(Xm.to),
-              gm = Xm.pointFrom < xm ? Qm.length + 1 : Xm.point.startSide < 0 ? Qm.length : Math.min(Qm.length, nm);
-            am.point(Om, mm, Xm.point, Qm, gm, Xm.pointRank), nm = Math.min(Xm.openEnd(mm), Qm.length)
-          } else mm > Om && (am.span(Om, mm, Xm.active, nm), nm = Xm.openEnd(mm));
-          if (Xm.to > Qm) return nm + (Xm.point && Xm.to > Qm ? 1 : 0);
-          Om = Xm.to, Xm.next()
+          let DD = Math.min(mD.to, aD);
+          if (mD.point) {
+            let aD = mD.activeForPoint(mD.to),
+              vD = mD.pointFrom < ED ? aD.length + 1 : mD.point.startSide < 0 ? aD.length : Math.min(aD.length, TD);
+            cD.point(kD, DD, mD.point, aD, vD, mD.pointRank), TD = Math.min(mD.openEnd(DD), aD.length)
+          } else DD > kD && (cD.span(kD, DD, mD.active, TD), TD = mD.openEnd(DD));
+          if (mD.to > aD) return TD + (mD.point && mD.to > aD ? 1 : 0);
+          kD = mD.to, mD.next()
         }
       }
-      static of (mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          Qm = new Mx;
-        for (let am of mm instanceof Ex ? [mm] : xm ? function(mm) {
-            if (mm.length > 1)
-              for (let xm = mm[0], Qm = 1; Qm < mm.length; Qm++) {
-                let am = mm[Qm];
-                if (Bx(xm, am) > 0) return mm.slice().sort(Bx);
-                xm = am
+      static of (DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          aD = new zE;
+        for (let cD of DD instanceof oE ? [DD] : ED ? function(DD) {
+            if (DD.length > 1)
+              for (let ED = DD[0], aD = 1; aD < DD.length; aD++) {
+                let cD = DD[aD];
+                if (LE(ED, cD) > 0) return DD.slice().sort(LE);
+                ED = cD
               }
-            return mm
-          }(mm) : mm) Qm.add(am.from, am.to, am.value);
-        return Qm.finish()
+            return DD
+          }(DD) : DD) aD.add(cD.from, cD.to, cD.value);
+        return aD.finish()
       }
-      static join(mm) {
-        if (!mm.length) return lx.empty;
-        let xm = mm[mm.length - 1];
-        for (let Qm = mm.length - 2; Qm >= 0; Qm--)
-          for (let am = mm[Qm]; am != lx.empty; am = am.nextLayer) xm = new lx(am.chunkPos, am.chunk, xm, Math.max(am.maxPoint, xm.maxPoint));
-        return xm
+      static join(DD) {
+        if (!DD.length) return iE.empty;
+        let ED = DD[DD.length - 1];
+        for (let aD = DD.length - 2; aD >= 0; aD--)
+          for (let cD = DD[aD]; cD != iE.empty; cD = cD.nextLayer) ED = new iE(cD.chunkPos, cD.chunk, ED, Math.max(cD.maxPoint, ED.maxPoint));
+        return ED
       }
     }
-    lx.empty = new lx([], [], null, -1), lx.empty.nextLayer = lx.empty;
-    class Mx {
-      finishChunk(mm) {
-        this.chunks.push(new px(this.from, this.to, this.value, this.maxPoint)), this.chunkPos.push(this.chunkStart), this.chunkStart = -1, this.setMaxPoint = Math.max(this.setMaxPoint, this.maxPoint), this.maxPoint = -1, mm && (this.from = [], this.to = [], this.value = [])
+    iE.empty = new iE([], [], null, -1), iE.empty.nextLayer = iE.empty;
+    class zE {
+      finishChunk(DD) {
+        this.chunks.push(new xE(this.from, this.to, this.value, this.maxPoint)), this.chunkPos.push(this.chunkStart), this.chunkStart = -1, this.setMaxPoint = Math.max(this.setMaxPoint, this.maxPoint), this.maxPoint = -1, DD && (this.from = [], this.to = [], this.value = [])
       }
       constructor() {
         this.chunks = [], this.chunkPos = [], this.chunkStart = -1, this.last = null, this.lastFrom = -1e9, this.lastTo = -1e9, this.from = [], this.to = [], this.value = [], this.maxPoint = -1, this.setMaxPoint = -1, this.nextLayer = null
       }
-      add(mm, xm, Qm) {
-        this.addInner(mm, xm, Qm) || (this.nextLayer || (this.nextLayer = new Mx)).add(mm, xm, Qm)
+      add(DD, ED, aD) {
+        this.addInner(DD, ED, aD) || (this.nextLayer || (this.nextLayer = new zE)).add(DD, ED, aD)
       }
-      addInner(mm, xm, Qm) {
-        let am = mm - this.lastTo || Qm.startSide - this.last.endSide;
-        if (am <= 0 && (mm - this.lastFrom || Qm.startSide - this.last.startSide) < 0) throw new Error("Ranges must be added sorted by `from` position and `startSide`");
-        return !(am < 0) && (250 == this.from.length && this.finishChunk(!0), this.chunkStart < 0 && (this.chunkStart = mm), this.from.push(mm - this.chunkStart), this.to.push(xm - this.chunkStart), this.last = Qm, this.lastFrom = mm, this.lastTo = xm, this.value.push(Qm), Qm.point && (this.maxPoint = Math.max(this.maxPoint, xm - mm)), !0)
+      addInner(DD, ED, aD) {
+        let cD = DD - this.lastTo || aD.startSide - this.last.endSide;
+        if (cD <= 0 && (DD - this.lastFrom || aD.startSide - this.last.startSide) < 0) throw new Error("Ranges must be added sorted by `from` position and `startSide`");
+        return !(cD < 0) && (250 == this.from.length && this.finishChunk(!0), this.chunkStart < 0 && (this.chunkStart = DD), this.from.push(DD - this.chunkStart), this.to.push(ED - this.chunkStart), this.last = aD, this.lastFrom = DD, this.lastTo = ED, this.value.push(aD), aD.point && (this.maxPoint = Math.max(this.maxPoint, ED - DD)), !0)
       }
-      addChunk(mm, xm) {
-        if ((mm - this.lastTo || xm.value[0].startSide - this.last.endSide) < 0) return !1;
-        this.from.length && this.finishChunk(!0), this.setMaxPoint = Math.max(this.setMaxPoint, xm.maxPoint), this.chunks.push(xm), this.chunkPos.push(mm);
-        let Qm = xm.value.length - 1;
-        return this.last = xm.value[Qm], this.lastFrom = xm.from[Qm] + mm, this.lastTo = xm.to[Qm] + mm, !0
+      addChunk(DD, ED) {
+        if ((DD - this.lastTo || ED.value[0].startSide - this.last.endSide) < 0) return !1;
+        this.from.length && this.finishChunk(!0), this.setMaxPoint = Math.max(this.setMaxPoint, ED.maxPoint), this.chunks.push(ED), this.chunkPos.push(DD);
+        let aD = ED.value.length - 1;
+        return this.last = ED.value[aD], this.lastFrom = ED.from[aD] + DD, this.lastTo = ED.to[aD] + DD, !0
       }
       finish() {
-        return this.finishInner(lx.empty)
+        return this.finishInner(iE.empty)
       }
-      finishInner(mm) {
-        if (this.from.length && this.finishChunk(!1), 0 == this.chunks.length) return mm;
-        let xm = lx.create(this.chunkPos, this.chunks, this.nextLayer ? this.nextLayer.finishInner(mm) : mm, this.setMaxPoint);
-        return this.from = null, xm
+      finishInner(DD) {
+        if (this.from.length && this.finishChunk(!1), 0 == this.chunks.length) return DD;
+        let ED = iE.create(this.chunkPos, this.chunks, this.nextLayer ? this.nextLayer.finishInner(DD) : DD, this.setMaxPoint);
+        return this.from = null, ED
       }
     }
 
-    function ix(mm, xm, Qm) {
-      let am = new Map;
-      for (let Om of mm)
-        for (let mm = 0; mm < Om.chunk.length; mm++) Om.chunk[mm].maxPoint <= 0 && am.set(Om.chunk[mm], Om.chunkPos[mm]);
-      let Xm = new Set;
-      for (let Om of xm)
-        for (let mm = 0; mm < Om.chunk.length; mm++) {
-          let xm = am.get(Om.chunk[mm]);
-          null == xm || (Qm ? Qm.mapPos(xm) : xm) != Om.chunkPos[mm] || (null === Qm || void 0 === Qm ? void 0 : Qm.touchesRange(xm, xm + Om.chunk[mm].length)) || Xm.add(Om.chunk[mm])
+    function fE(DD, ED, aD) {
+      let cD = new Map;
+      for (let kD of DD)
+        for (let DD = 0; DD < kD.chunk.length; DD++) kD.chunk[DD].maxPoint <= 0 && cD.set(kD.chunk[DD], kD.chunkPos[DD]);
+      let mD = new Set;
+      for (let kD of ED)
+        for (let DD = 0; DD < kD.chunk.length; DD++) {
+          let ED = cD.get(kD.chunk[DD]);
+          null == ED || (aD ? aD.mapPos(ED) : ED) != kD.chunkPos[DD] || (null === aD || void 0 === aD ? void 0 : aD.touchesRange(ED, ED + kD.chunk[DD].length)) || mD.add(kD.chunk[DD])
         }
-      return Xm
+      return mD
     }
-    class Wx {
-      constructor(mm, xm, Qm) {
-        let am = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        this.layer = mm, this.skip = xm, this.minPoint = Qm, this.rank = am
+    class lE {
+      constructor(DD, ED, aD) {
+        let cD = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        this.layer = DD, this.skip = ED, this.minPoint = aD, this.rank = cD
       }
       get startSide() {
         return this.value ? this.value.startSide : 0
@@ -1923,24 +1923,24 @@ export const modules = {
       get endSide() {
         return this.value ? this.value.endSide : 0
       }
-      goto(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
-        return this.chunkIndex = this.rangeIndex = 0, this.gotoInner(mm, xm, !1), this
+      goto(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
+        return this.chunkIndex = this.rangeIndex = 0, this.gotoInner(DD, ED, !1), this
       }
-      gotoInner(mm, xm, Qm) {
+      gotoInner(DD, ED, aD) {
         for (; this.chunkIndex < this.layer.chunk.length;) {
-          let xm = this.layer.chunk[this.chunkIndex];
-          if (!(this.skip && this.skip.has(xm) || this.layer.chunkEnd(this.chunkIndex) < mm || xm.maxPoint < this.minPoint)) break;
-          this.chunkIndex++, Qm = !1
+          let ED = this.layer.chunk[this.chunkIndex];
+          if (!(this.skip && this.skip.has(ED) || this.layer.chunkEnd(this.chunkIndex) < DD || ED.maxPoint < this.minPoint)) break;
+          this.chunkIndex++, aD = !1
         }
         if (this.chunkIndex < this.layer.chunk.length) {
-          let am = this.layer.chunk[this.chunkIndex].findIndex(mm - this.layer.chunkPos[this.chunkIndex], xm, !0);
-          (!Qm || this.rangeIndex < am) && this.setRangeIndex(am)
+          let cD = this.layer.chunk[this.chunkIndex].findIndex(DD - this.layer.chunkPos[this.chunkIndex], ED, !0);
+          (!aD || this.rangeIndex < cD) && this.setRangeIndex(cD)
         }
         this.next()
       }
-      forward(mm, xm) {
-        (this.to - mm || this.endSide - xm) < 0 && this.gotoInner(mm, xm, !0)
+      forward(DD, ED) {
+        (this.to - DD || this.endSide - ED) < 0 && this.gotoInner(DD, ED, !0)
       }
       next() {
         for (;;) {
@@ -1948,203 +1948,203 @@ export const modules = {
             this.from = this.to = 1e9, this.value = null;
             break
           } {
-            let mm = this.layer.chunkPos[this.chunkIndex],
-              xm = this.layer.chunk[this.chunkIndex],
-              Qm = mm + xm.from[this.rangeIndex];
-            if (this.from = Qm, this.to = mm + xm.to[this.rangeIndex], this.value = xm.value[this.rangeIndex], this.setRangeIndex(this.rangeIndex + 1), this.minPoint < 0 || this.value.point && this.to - this.from >= this.minPoint) break
+            let DD = this.layer.chunkPos[this.chunkIndex],
+              ED = this.layer.chunk[this.chunkIndex],
+              aD = DD + ED.from[this.rangeIndex];
+            if (this.from = aD, this.to = DD + ED.to[this.rangeIndex], this.value = ED.value[this.rangeIndex], this.setRangeIndex(this.rangeIndex + 1), this.minPoint < 0 || this.value.point && this.to - this.from >= this.minPoint) break
           }
         }
       }
-      setRangeIndex(mm) {
-        if (mm == this.layer.chunk[this.chunkIndex].value.length) {
+      setRangeIndex(DD) {
+        if (DD == this.layer.chunk[this.chunkIndex].value.length) {
           if (this.chunkIndex++, this.skip)
             for (; this.chunkIndex < this.layer.chunk.length && this.skip.has(this.layer.chunk[this.chunkIndex]);) this.chunkIndex++;
           this.rangeIndex = 0
-        } else this.rangeIndex = mm
+        } else this.rangeIndex = DD
       }
       nextChunk() {
         this.chunkIndex++, this.rangeIndex = 0, this.next()
       }
-      compare(mm) {
-        return this.from - mm.from || this.startSide - mm.startSide || this.rank - mm.rank || this.to - mm.to || this.endSide - mm.endSide
+      compare(DD) {
+        return this.from - DD.from || this.startSide - DD.startSide || this.rank - DD.rank || this.to - DD.to || this.endSide - DD.endSide
       }
     }
-    class jx {
-      constructor(mm) {
-        this.heap = mm
+    class hE {
+      constructor(DD) {
+        this.heap = DD
       }
-      static from(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
-          am = [];
-        for (let Xm = 0; Xm < mm.length; Xm++)
-          for (let Om = mm[Xm]; !Om.isEmpty; Om = Om.nextLayer) Om.maxPoint >= Qm && am.push(new Wx(Om, xm, Qm, Xm));
-        return 1 == am.length ? am[0] : new jx(am)
+      static from(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
+          cD = [];
+        for (let mD = 0; mD < DD.length; mD++)
+          for (let kD = DD[mD]; !kD.isEmpty; kD = kD.nextLayer) kD.maxPoint >= aD && cD.push(new lE(kD, ED, aD, mD));
+        return 1 == cD.length ? cD[0] : new hE(cD)
       }
       get startSide() {
         return this.value ? this.value.startSide : 0
       }
-      goto(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
-        for (let Qm of this.heap) Qm.goto(mm, xm);
-        for (let Qm = this.heap.length >> 1; Qm >= 0; Qm--) qx(this.heap, Qm);
+      goto(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
+        for (let aD of this.heap) aD.goto(DD, ED);
+        for (let aD = this.heap.length >> 1; aD >= 0; aD--) YE(this.heap, aD);
         return this.next(), this
       }
-      forward(mm, xm) {
-        for (let Qm of this.heap) Qm.forward(mm, xm);
-        for (let Qm = this.heap.length >> 1; Qm >= 0; Qm--) qx(this.heap, Qm);
-        (this.to - mm || this.value.endSide - xm) < 0 && this.next()
+      forward(DD, ED) {
+        for (let aD of this.heap) aD.forward(DD, ED);
+        for (let aD = this.heap.length >> 1; aD >= 0; aD--) YE(this.heap, aD);
+        (this.to - DD || this.value.endSide - ED) < 0 && this.next()
       }
       next() {
         if (0 == this.heap.length) this.from = this.to = 1e9, this.value = null, this.rank = -1;
         else {
-          let mm = this.heap[0];
-          this.from = mm.from, this.to = mm.to, this.value = mm.value, this.rank = mm.rank, mm.value && mm.next(), qx(this.heap, 0)
+          let DD = this.heap[0];
+          this.from = DD.from, this.to = DD.to, this.value = DD.value, this.rank = DD.rank, DD.value && DD.next(), YE(this.heap, 0)
         }
       }
     }
 
-    function qx(mm, xm) {
-      for (let Qm = mm[xm];;) {
-        let am = 1 + (xm << 1);
-        if (am >= mm.length) break;
-        let Xm = mm[am];
-        if (am + 1 < mm.length && Xm.compare(mm[am + 1]) >= 0 && (Xm = mm[am + 1], am++), Qm.compare(Xm) < 0) break;
-        mm[am] = Qm, mm[xm] = Xm, xm = am
+    function YE(DD, ED) {
+      for (let aD = DD[ED];;) {
+        let cD = 1 + (ED << 1);
+        if (cD >= DD.length) break;
+        let mD = DD[cD];
+        if (cD + 1 < DD.length && mD.compare(DD[cD + 1]) >= 0 && (mD = DD[cD + 1], cD++), aD.compare(mD) < 0) break;
+        DD[cD] = aD, DD[ED] = mD, ED = cD
       }
     }
-    class zx {
-      constructor(mm, xm, Qm) {
-        this.minPoint = Qm, this.active = [], this.activeTo = [], this.activeRank = [], this.minActive = -1, this.point = null, this.pointFrom = 0, this.pointRank = 0, this.to = -1e9, this.endSide = 0, this.openStart = -1, this.cursor = jx.from(mm, xm, Qm)
+    class UE {
+      constructor(DD, ED, aD) {
+        this.minPoint = aD, this.active = [], this.activeTo = [], this.activeRank = [], this.minActive = -1, this.point = null, this.pointFrom = 0, this.pointRank = 0, this.to = -1e9, this.endSide = 0, this.openStart = -1, this.cursor = hE.from(DD, ED, aD)
       }
-      goto(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
-        return this.cursor.goto(mm, xm), this.active.length = this.activeTo.length = this.activeRank.length = 0, this.minActive = -1, this.to = mm, this.endSide = xm, this.openStart = -1, this.next(), this
+      goto(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
+        return this.cursor.goto(DD, ED), this.active.length = this.activeTo.length = this.activeRank.length = 0, this.minActive = -1, this.to = DD, this.endSide = ED, this.openStart = -1, this.next(), this
       }
-      forward(mm, xm) {
-        for (; this.minActive > -1 && (this.activeTo[this.minActive] - mm || this.active[this.minActive].endSide - xm) < 0;) this.removeActive(this.minActive);
-        this.cursor.forward(mm, xm)
+      forward(DD, ED) {
+        for (; this.minActive > -1 && (this.activeTo[this.minActive] - DD || this.active[this.minActive].endSide - ED) < 0;) this.removeActive(this.minActive);
+        this.cursor.forward(DD, ED)
       }
-      removeActive(mm) {
-        Rx(this.active, mm), Rx(this.activeTo, mm), Rx(this.activeRank, mm), this.minActive = mQ(this.active, this.activeTo)
+      removeActive(DD) {
+        ZE(this.active, DD), ZE(this.activeTo, DD), ZE(this.activeRank, DD), this.minActive = dE(this.active, this.activeTo)
       }
-      addActive(mm) {
-        let xm = 0,
+      addActive(DD) {
+        let ED = 0,
           {
-            value: Qm,
-            to: am,
-            rank: Xm
+            value: aD,
+            to: cD,
+            rank: mD
           } = this.cursor;
-        for (; xm < this.activeRank.length && (Xm - this.activeRank[xm] || am - this.activeTo[xm]) > 0;) xm++;
-        Hx(this.active, xm, Qm), Hx(this.activeTo, xm, am), Hx(this.activeRank, xm, Xm), mm && Hx(mm, xm, this.cursor.from), this.minActive = mQ(this.active, this.activeTo)
+        for (; ED < this.activeRank.length && (mD - this.activeRank[ED] || cD - this.activeTo[ED]) > 0;) ED++;
+        OE(this.active, ED, aD), OE(this.activeTo, ED, cD), OE(this.activeRank, ED, mD), DD && OE(DD, ED, this.cursor.from), this.minActive = dE(this.active, this.activeTo)
       }
       next() {
-        let mm = this.to,
-          xm = this.point;
+        let DD = this.to,
+          ED = this.point;
         this.point = null;
-        let Qm = this.openStart < 0 ? [] : null;
+        let aD = this.openStart < 0 ? [] : null;
         for (;;) {
-          let am = this.minActive;
-          if (am > -1 && (this.activeTo[am] - this.cursor.from || this.active[am].endSide - this.cursor.startSide) < 0) {
-            if (this.activeTo[am] > mm) {
-              this.to = this.activeTo[am], this.endSide = this.active[am].endSide;
+          let cD = this.minActive;
+          if (cD > -1 && (this.activeTo[cD] - this.cursor.from || this.active[cD].endSide - this.cursor.startSide) < 0) {
+            if (this.activeTo[cD] > DD) {
+              this.to = this.activeTo[cD], this.endSide = this.active[cD].endSide;
               break
             }
-            this.removeActive(am), Qm && Rx(Qm, am)
+            this.removeActive(cD), aD && ZE(aD, cD)
           } else {
             if (!this.cursor.value) {
               this.to = this.endSide = 1e9;
               break
             }
-            if (this.cursor.from > mm) {
+            if (this.cursor.from > DD) {
               this.to = this.cursor.from, this.endSide = this.cursor.startSide;
               break
             } {
-              let mm = this.cursor.value;
-              if (mm.point) {
-                if (!(xm && this.cursor.to == this.to && this.cursor.from < this.cursor.to)) {
-                  this.point = mm, this.pointFrom = this.cursor.from, this.pointRank = this.cursor.rank, this.to = this.cursor.to, this.endSide = mm.endSide, this.cursor.next(), this.forward(this.to, this.endSide);
+              let DD = this.cursor.value;
+              if (DD.point) {
+                if (!(ED && this.cursor.to == this.to && this.cursor.from < this.cursor.to)) {
+                  this.point = DD, this.pointFrom = this.cursor.from, this.pointRank = this.cursor.rank, this.to = this.cursor.to, this.endSide = DD.endSide, this.cursor.next(), this.forward(this.to, this.endSide);
                   break
                 }
                 this.cursor.next()
-              } else this.addActive(Qm), this.cursor.next()
+              } else this.addActive(aD), this.cursor.next()
             }
           }
         }
-        if (Qm) {
+        if (aD) {
           this.openStart = 0;
-          for (let xm = Qm.length - 1; xm >= 0 && Qm[xm] < mm; xm--) this.openStart++
+          for (let ED = aD.length - 1; ED >= 0 && aD[ED] < DD; ED--) this.openStart++
         }
       }
-      activeForPoint(mm) {
+      activeForPoint(DD) {
         if (!this.active.length) return this.active;
-        let xm = [];
-        for (let Qm = this.active.length - 1; Qm >= 0 && !(this.activeRank[Qm] < this.pointRank); Qm--)(this.activeTo[Qm] > mm || this.activeTo[Qm] == mm && this.active[Qm].endSide >= this.point.endSide) && xm.push(this.active[Qm]);
-        return xm.reverse()
+        let ED = [];
+        for (let aD = this.active.length - 1; aD >= 0 && !(this.activeRank[aD] < this.pointRank); aD--)(this.activeTo[aD] > DD || this.activeTo[aD] == DD && this.active[aD].endSide >= this.point.endSide) && ED.push(this.active[aD]);
+        return ED.reverse()
       }
-      openEnd(mm) {
-        let xm = 0;
-        for (let Qm = this.activeTo.length - 1; Qm >= 0 && this.activeTo[Qm] > mm; Qm--) xm++;
-        return xm
-      }
-    }
-
-    function Lx(mm, xm, Qm, am, Xm, Om) {
-      mm.goto(xm), Qm.goto(am);
-      let nm = am + Xm,
-        gm = am,
-        Ym = am - xm,
-        cm = !!Om.boundChange;
-      for (let Km = !1;;) {
-        let xm = mm.to + Ym - Qm.to,
-          am = xm || mm.endSide - Qm.endSide,
-          Xm = am < 0 ? mm.to + Ym : Qm.to,
-          ym = Math.min(Xm, nm);
-        if (mm.point || Qm.point ? (mm.point && Qm.point && Ix(mm.point, Qm.point) && Cx(mm.activeForPoint(mm.to), Qm.activeForPoint(Qm.to)) || Om.comparePoint(gm, ym, mm.point, Qm.point), Km = !1) : (Km && Om.boundChange(gm), ym > gm && !Cx(mm.active, Qm.active) && Om.compareRange(gm, ym, mm.active, Qm.active), cm && ym < nm && (xm || mm.openEnd(Xm) != Qm.openEnd(Xm)) && (Km = !0)), Xm > nm) break;
-        gm = Xm, am <= 0 && mm.next(), am >= 0 && Qm.next()
+      openEnd(DD) {
+        let ED = 0;
+        for (let aD = this.activeTo.length - 1; aD >= 0 && this.activeTo[aD] > DD; aD--) ED++;
+        return ED
       }
     }
 
-    function Cx(mm, xm) {
-      if (mm.length != xm.length) return !1;
-      for (let Qm = 0; Qm < mm.length; Qm++)
-        if (mm[Qm] != xm[Qm] && !Ix(mm[Qm], xm[Qm])) return !1;
+    function pE(DD, ED, aD, cD, mD, kD) {
+      DD.goto(ED), aD.goto(cD);
+      let TD = cD + mD,
+        vD = cD,
+        nD = cD - ED,
+        sD = !!kD.boundChange;
+      for (let ID = !1;;) {
+        let ED = DD.to + nD - aD.to,
+          cD = ED || DD.endSide - aD.endSide,
+          mD = cD < 0 ? DD.to + nD : aD.to,
+          uD = Math.min(mD, TD);
+        if (DD.point || aD.point ? (DD.point && aD.point && XE(DD.point, aD.point) && gE(DD.activeForPoint(DD.to), aD.activeForPoint(aD.to)) || kD.comparePoint(vD, uD, DD.point, aD.point), ID = !1) : (ID && kD.boundChange(vD), uD > vD && !gE(DD.active, aD.active) && kD.compareRange(vD, uD, DD.active, aD.active), sD && uD < TD && (ED || DD.openEnd(mD) != aD.openEnd(mD)) && (ID = !0)), mD > TD) break;
+        vD = mD, cD <= 0 && DD.next(), cD >= 0 && aD.next()
+      }
+    }
+
+    function gE(DD, ED) {
+      if (DD.length != ED.length) return !1;
+      for (let aD = 0; aD < DD.length; aD++)
+        if (DD[aD] != ED[aD] && !XE(DD[aD], ED[aD])) return !1;
       return !0
     }
 
-    function Rx(mm, xm) {
-      for (let Qm = xm, am = mm.length - 1; Qm < am; Qm++) mm[Qm] = mm[Qm + 1];
-      mm.pop()
+    function ZE(DD, ED) {
+      for (let aD = ED, cD = DD.length - 1; aD < cD; aD++) DD[aD] = DD[aD + 1];
+      DD.pop()
     }
 
-    function Hx(mm, xm, Qm) {
-      for (let am = mm.length - 1; am >= xm; am--) mm[am + 1] = mm[am];
-      mm[xm] = Qm
+    function OE(DD, ED, aD) {
+      for (let cD = DD.length - 1; cD >= ED; cD--) DD[cD + 1] = DD[cD];
+      DD[ED] = aD
     }
 
-    function mQ(mm, xm) {
-      let Qm = -1,
-        am = 1e9;
-      for (let Xm = 0; Xm < xm.length; Xm++)(xm[Xm] - am || mm[Xm].endSide - mm[Qm].endSide) < 0 && (Qm = Xm, am = xm[Xm]);
-      return Qm
+    function dE(DD, ED) {
+      let aD = -1,
+        cD = 1e9;
+      for (let mD = 0; mD < ED.length; mD++)(ED[mD] - cD || DD[mD].endSide - DD[aD].endSide) < 0 && (aD = mD, cD = ED[mD]);
+      return aD
     }
 
-    function xQ(mm, xm) {
-      let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : mm.length,
-        am = 0;
-      for (let Xm = 0; Xm < Qm && Xm < mm.length;) 9 == mm.charCodeAt(Xm) ? (am += xm - am % xm, Xm++) : (am++, Xm = Sm(mm, Xm));
-      return am
+    function Da(DD, ED) {
+      let aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : DD.length,
+        cD = 0;
+      for (let mD = 0; mD < aD && mD < DD.length;) 9 == DD.charCodeAt(mD) ? (cD += ED - cD % ED, mD++) : (cD++, mD = ND(DD, mD));
+      return cD
     }
 
-    function QQ(mm, xm, Qm, am) {
-      for (let Xm = 0, Om = 0;;) {
-        if (Om >= xm) return Xm;
-        if (Xm == mm.length) break;
-        Om += 9 == mm.charCodeAt(Xm) ? Qm - Om % Qm : 1, Xm = Sm(mm, Xm)
+    function Ea(DD, ED, aD, cD) {
+      for (let mD = 0, kD = 0;;) {
+        if (kD >= ED) return mD;
+        if (mD == DD.length) break;
+        kD += 9 == DD.charCodeAt(mD) ? aD - kD % aD : 1, mD = ND(DD, mD)
       }
-      return !0 === am ? -1 : mm.length
+      return !0 === cD ? -1 : DD.length
     }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

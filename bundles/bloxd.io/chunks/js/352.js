@@ -1,196 +1,196 @@
 export const id = 352;
 export const ids = [352];
 export const modules = {
-  44746: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => em,
-      e: () => Ym,
-      h: () => Km
+  45166: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => yD,
+      f: () => nD,
+      i: () => ID
     });
-    var am = Qm(2703),
-      Xm = Qm(1586),
-      Om = Qm(44401),
-      nm = Qm(44409),
-      gm = Qm(44428);
-    const Ym = new class {
+    var cD = aD(2775),
+      mD = aD(1647),
+      kD = aD(44781),
+      TD = aD(44790),
+      vD = aD(44804);
+    const nD = new class {
       constructor() {
         this.members = new Map
       }
-      apply(mm) {
-        const xm = {
+      apply(DD) {
+        const ED = {
           added: [],
           removed: [],
           settingChanges: []
         };
-        for (const am of mm.KX) {
-          let mm = this.members.get(am.yX);
-          if (mm || (mm = {
+        for (const cD of DD.Tm) {
+          let DD = this.members.get(cD.nm);
+          if (DD || (DD = {
               name: null,
               settings: {}
-            }, this.members.set(am.yX, mm), xm.added.push(am.yX)), null !== am.eX && (mm.name = am.eX), null !== am.FX || am.bX.length > 0) {
-            const Qm = null === am.FX ? {} : JSON.parse(am.FX);
-            Object.assign(mm.settings, Qm);
-            for (const xm of am.bX) delete mm.settings[xm], Qm[xm] = void 0;
-            xm.settingChanges.push({
-              playerId: am.yX,
-              settings: Qm
+            }, this.members.set(cD.nm, DD), ED.added.push(cD.nm)), null !== cD.sm && (DD.name = cD.sm), null !== cD.Im || cD.um.length > 0) {
+            const aD = null === cD.Im ? {} : JSON.parse(cD.Im);
+            Object.assign(DD.settings, aD);
+            for (const ED of cD.um) delete DD.settings[ED], aD[ED] = void 0;
+            ED.settingChanges.push({
+              playerId: cD.nm,
+              settings: aD
             })
           }
         }
-        for (const am of mm.VX) {
-          const mm = this.members.get(am);
-          var Qm;
-          if (mm) this.members.delete(am), xm.removed.push({
-            playerId: am,
-            name: null !== (Qm = mm.name) && void 0 !== Qm ? Qm : void 0
+        for (const cD of DD.ym) {
+          const DD = this.members.get(cD);
+          var aD;
+          if (DD) this.members.delete(cD), ED.removed.push({
+            playerId: cD,
+            name: null !== (aD = DD.name) && void 0 !== aD ? aD : void 0
           })
         }
-        return xm
+        return ED
       }
-      has(mm) {
-        return this.members.has(mm)
+      has(DD) {
+        return this.members.has(DD)
       }
       ids() {
         return [...this.members.keys()]
       }
-      getName(mm) {
-        var xm, Qm;
-        return null !== (xm = null === (Qm = this.members.get(mm)) || void 0 === Qm ? void 0 : Qm.name) && void 0 !== xm ? xm : void 0
+      getName(DD) {
+        var ED, aD;
+        return null !== (ED = null === (aD = this.members.get(DD)) || void 0 === aD ? void 0 : aD.name) && void 0 !== ED ? ED : void 0
       }
-      getSettings(mm) {
-        var xm;
-        return null === (xm = this.members.get(mm)) || void 0 === xm ? void 0 : xm.settings
+      getSettings(DD) {
+        var ED;
+        return null === (ED = this.members.get(DD)) || void 0 === ED ? void 0 : ED.settings
       }
-      getSetting(mm, xm) {
-        var Qm;
-        return null === (Qm = this.members.get(mm)) || void 0 === Qm ? void 0 : Qm.settings[xm]
+      getSetting(DD, ED) {
+        var aD;
+        return null === (aD = this.members.get(DD)) || void 0 === aD ? void 0 : aD.settings[ED]
       }
       clear() {
         this.members.clear()
       }
     };
-    let cm = {};
+    let sD = {};
 
-    function Km(mm) {
-      return cm[mm]
+    function ID(DD) {
+      return sD[DD]
     }
-    const ym = new Xm.e;
+    const uD = new mD.b;
 
-    function em(mm) {
-      return ym.add(mm)
+    function yD(DD) {
+      return uD.add(DD)
     }
 
-    function Fm(mm) {
-      ym.callEach(mm, "a roster listener")
-    }(0, gm.k)(Om.Q, (mm => {
-      const xm = (0, nm.f)(Om.Q, mm);
-      if (void 0 === xm) return;
-      const Qm = xm.KX.some((mm => {
+    function SD(DD) {
+      uD.callEach(DD, "a roster listener")
+    }(0, vD.j)(kD.$, (DD => {
+      const ED = (0, TD.f)(kD.$, DD);
+      if (void 0 === ED) return;
+      const aD = ED.Tm.some((DD => {
           let {
-            yX: xm,
-            eX: Qm
-          } = mm;
-          return null !== Qm && Ym.has(xm) && Ym.getName(xm) !== Qm
+            nm: ED,
+            sm: aD
+          } = DD;
+          return null !== aD && nD.has(ED) && nD.getName(ED) !== aD
         })),
         {
-          added: Xm,
-          removed: gm,
-          settingChanges: cm
-        } = Ym.apply(xm),
-        Km = new Set;
-      for (const am of cm)
-        for (const mm in am.settings) Km.add(mm);
-      const ym = Qm || Xm.length > 0 || gm.length > 0;
-      (ym || Km.has("hideNameSeed")) && function() {
-        const mm = new Map;
-        for (const xm of Ym.ids()) {
-          const Qm = Ym.getName(xm),
-            am = Ym.getSetting(xm, "hideNameSeed");
-          void 0 !== Qm && void 0 !== am && null !== am && mm.set(Qm, am)
+          added: mD,
+          removed: vD,
+          settingChanges: sD
+        } = nD.apply(ED),
+        ID = new Set;
+      for (const cD of sD)
+        for (const DD in cD.settings) ID.add(DD);
+      const uD = aD || mD.length > 0 || vD.length > 0;
+      (uD || ID.has("hideNameSeed")) && function() {
+        const DD = new Map;
+        for (const ED of nD.ids()) {
+          const aD = nD.getName(ED),
+            cD = nD.getSetting(ED, "hideNameSeed");
+          void 0 !== aD && void 0 !== cD && null !== cD && DD.set(aD, cD)
         }
-        am.e.replaceAll(mm)
-      }(), Fm({
+        cD.d.replaceAll(DD)
+      }(), SD({
         kind: "roster",
-        members: ym,
-        settings: Km
+        members: uD,
+        settings: ID
       })
-    })), (0, gm.k)(Om.F, (mm => {
-      const xm = (0, nm.f)(Om.F, mm);
-      if (void 0 !== xm) {
+    })), (0, vD.j)(kD.P, (DD => {
+      const ED = (0, TD.f)(kD.P, DD);
+      if (void 0 !== ED) {
         for (const {
-            LQ: mm,
-            CQ: Qm,
-            RQ: am
+            oa: DD,
+            La: aD,
+            xa: cD
           }
-          of xm) cm[mm] = {
-          ...cm[mm],
-          [Qm]: am
+          of ED) sD[DD] = {
+          ...sD[DD],
+          [aD]: cD
         };
-        Fm({
+        SD({
           kind: "cosmetics",
-          updates: xm
+          updates: ED
         })
       }
-    })), (0, gm.e)((() => {
-      Ym.clear(), cm = {}, am.e.clear(), Fm({
+    })), (0, vD.e)((() => {
+      nD.clear(), sD = {}, cD.d.clear(), SD({
         kind: "reset",
         resume: !1
       })
-    })), (0, gm.i)((() => {
-      Ym.clear(), Fm({
+    })), (0, vD.f)((() => {
+      nD.clear(), SD({
         kind: "reset",
         resume: !0
       })
     }))
   },
-  55930: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      packetTapSource: () => em
+  56333: (DD, ED, aD) => {
+    aD.r(ED), aD.d(ED, {
+      packetTapSource: () => yD
     });
-    var am = Qm(2724),
-      Xm = Qm(44376),
-      Om = Qm(8514),
-      nm = Qm(44746),
-      gm = Qm(42310),
-      Ym = Qm(16),
-      cm = (Qm(1747), Qm(42745), Qm(8528));
+    var cD = aD(2797),
+      mD = aD(44745),
+      kD = aD(8559),
+      TD = aD(45166),
+      vD = aD(42683),
+      nD = aD(25),
+      sD = (aD(1815), aD(43105), aD(8576));
 
-    function Km(mm) {
-      const xm = mm.host(),
-        Qm = [],
-        am = [NaN, NaN, NaN];
-      let Om = Number.MAX_SAFE_INTEGER,
-        nm = !1;
-      if (null !== xm && void 0 !== xm && xm.isCoreRunning)
-        if (xm.api.readPosition(xm.api.localId, am)) {
-          nm = xm.chunks.isLoaded(am[0], am[1], am[2]);
-          const mm = xm.api.apiView;
-          Om = Math.max(Math.abs(Xm.u.localVel(mm, 0, 0)), Math.abs(Xm.u.localVel(mm, 0, 1)), Math.abs(Xm.u.localVel(mm, 0, 2))), nm || Qm.push("the player's chunk isn't stored")
-        } else Qm.push("the local player hasn't spawned");
-      else Qm.push("no game session");
-      const gm = mm.header();
-      let Km = !0;
-      if (mm.rendererBound()) {
-        var ym, em;
-        const mm = null !== (ym = null === gm || void 0 === gm ? void 0 : gm.firstView) && void 0 !== ym ? ym : cm.eb.NotYet,
-          xm = null !== (em = null === gm || void 0 === gm ? void 0 : gm.renderPending) && void 0 !== em ? em : 0;
-        mm === cm.eb.NotYet && (Km = !1, Qm.push("the first view hasn't drawn")), 0 !== xm && (Km = !1, Qm.push(`${xm} renderer jobs pending`))
+    function ID(DD) {
+      const ED = DD.host(),
+        aD = [],
+        cD = [NaN, NaN, NaN];
+      let kD = Number.MAX_SAFE_INTEGER,
+        TD = !1;
+      if (null !== ED && void 0 !== ED && ED.isCoreRunning)
+        if (ED.api.readPosition(ED.api.localId, cD)) {
+          TD = ED.chunks.isLoaded(cD[0], cD[1], cD[2]);
+          const DD = ED.api.apiView;
+          kD = Math.max(Math.abs(mD.r.localVel(DD, 0, 0)), Math.abs(mD.r.localVel(DD, 0, 1)), Math.abs(mD.r.localVel(DD, 0, 2))), TD || aD.push("the player's chunk isn't stored")
+        } else aD.push("the local player hasn't spawned");
+      else aD.push("no game session");
+      const vD = DD.header();
+      let ID = !0;
+      if (DD.rendererBound()) {
+        var uD, yD;
+        const DD = null !== (uD = null === vD || void 0 === vD ? void 0 : vD.firstView) && void 0 !== uD ? uD : sD.pb.NotYet,
+          ED = null !== (yD = null === vD || void 0 === vD ? void 0 : vD.renderPending) && void 0 !== yD ? yD : 0;
+        DD === sD.pb.NotYet && (ID = !1, aD.push("the first view hasn't drawn")), 0 !== ED && (ID = !1, aD.push(`${ED} renderer jobs pending`))
       }
-      const Fm = nm ? 0 : 1;
+      const SD = TD ? 0 : 1;
       return {
-        gameState: Ym.e.get("gameState"),
-        playerChunkReady: nm,
-        pendingChunks: Fm,
+        gameState: nD.d.get("gameState"),
+        playerChunkReady: TD,
+        pendingChunks: SD,
         pendingByQueue: {
-          playerChunk: Fm
+          playerChunk: SD
         },
-        sceneReady: Km,
-        notReady: Qm,
-        playerPosition: am,
-        playerSpeed: Om
+        sceneReady: ID,
+        notReady: aD,
+        playerPosition: cD,
+        playerSpeed: kD
       }
     }
-    const ym = [
+    const uD = [
       [0, 0, 0],
       [1, 0, 0],
       [-1, 0, 0],
@@ -200,80 +200,80 @@ export const modules = {
       [0, 0, -1]
     ];
 
-    function em(mm) {
-      const xm = () => {
-          const mm = (0, gm.g)();
-          return null !== mm && void 0 !== mm && mm.isCoreRunning ? mm : null
+    function yD(DD) {
+      const ED = () => {
+          const DD = (0, vD.e)();
+          return null !== DD && void 0 !== DD && DD.isCoreRunning ? DD : null
         },
-        Qm = [0, 0, 0];
+        aD = [0, 0, 0];
       return {
         loadState: () => {
-          const Qm = Km({
-              host: gm.g,
-              ...mm
+          const aD = ID({
+              host: vD.e,
+              ...DD
             }),
-            am = xm(),
-            [Om, nm, Ym] = Qm.playerPosition;
-          let cm = 0;
-          if (am && Number.isFinite(Om) && Number.isFinite(nm) && Number.isFinite(Ym))
-            for (const [mm, xm, gm] of ym) am.chunks.isLoaded(Om + mm * Xm.I, nm + xm * Xm.I, Ym + gm * Xm.I) || cm++;
-          else cm = 1;
+            cD = ED(),
+            [kD, TD, nD] = aD.playerPosition;
+          let sD = 0;
+          if (cD && Number.isFinite(kD) && Number.isFinite(TD) && Number.isFinite(nD))
+            for (const [DD, ED, vD] of uD) cD.chunks.isLoaded(kD + DD * mD.E, TD + ED * mD.E, nD + vD * mD.E) || sD++;
+          else sD = 1;
           return {
-            ...Qm,
-            pendingChunks: cm,
+            ...aD,
+            pendingChunks: sD,
             pendingByQueue: {
-              ...Qm.pendingByQueue,
-              toRequest: cm,
+              ...aD.pendingByQueue,
+              toRequest: sD,
               pending: 0
             }
           }
         },
         ticksRun: () => {
-          var xm, Qm;
-          return null !== (xm = null === (Qm = mm.header()) || void 0 === Qm ? void 0 : Qm.tickIndex) && void 0 !== xm ? xm : null
+          var ED, aD;
+          return null !== (ED = null === (aD = DD.header()) || void 0 === aD ? void 0 : aD.tickIndex) && void 0 !== ED ? ED : null
         },
         pose: () => {
-          const mm = xm();
-          if (null === mm || void 0 === mm || !mm.api.readPosition(mm.api.localId, Qm)) return null;
-          const am = mm.api.apiView;
+          const DD = ED();
+          if (null === DD || void 0 === DD || !DD.api.readPosition(DD.api.localId, aD)) return null;
+          const cD = DD.api.apiView;
           return {
-            p: [Qm[0], Qm[1], Qm[2]],
-            h: Xm.u.heading(am, 0),
-            pi: Xm.u.pitch(am, 0)
+            p: [aD[0], aD[1], aD[2]],
+            h: mD.r.heading(cD, 0),
+            pi: mD.r.pitch(cD, 0)
           }
         },
         eye: () => {
-          const mm = xm();
-          if (!mm) return null;
-          const Qm = mm.api.apiView;
-          return [Xm.u.Amm(Qm, 0, 0), Xm.u.Amm(Qm, 0, 1), Xm.u.Amm(Qm, 0, 2)]
+          const DD = ED();
+          if (!DD) return null;
+          const aD = DD.api.apiView;
+          return [mD.r.aED(aD, 0, 0), mD.r.aED(aD, 0, 1), mD.r.aED(aD, 0, 2)]
         },
-        look: mm => {
-          const Qm = xm();
-          return !!Qm && (Qm.clientApi.turnCamera([mm[0], mm[1], mm[2]], 0), !0)
+        look: DD => {
+          const aD = ED();
+          return !!aD && (aD.clientApi.turnCamera([DD[0], DD[1], DD[2]], 0), !0)
         },
-        move: mm => {
-          var Qm;
-          const am = xm();
-          return null !== (Qm = null === am || void 0 === am ? void 0 : am.padMove(mm.x, mm.y, mm.speed, mm.headingOffset, mm.padBits, 0)) && void 0 !== Qm && Qm
+        move: DD => {
+          var aD;
+          const cD = ED();
+          return null !== (aD = null === cD || void 0 === cD ? void 0 : cD.padMove(DD.x, DD.y, DD.speed, DD.headingOffset, DD.padBits, 0)) && void 0 !== aD && aD
         },
-        blockAt: (mm, Qm, am) => {
-          const Xm = xm();
-          return Xm ? Xm.chunks.qY(mm, Qm, am) : null
+        blockAt: (DD, aD, cD) => {
+          const mD = ED();
+          return mD ? mD.chunks.Ln(DD, aD, cD) : null
         },
-        roomPlayers: () => nm.e.ids().length,
+        roomPlayers: () => TD.f.ids().length,
         otherPlayerNames: () => {
-          var mm;
-          const Qm = null === (mm = xm()) || void 0 === mm ? void 0 : mm.api.localId;
-          return nm.e.ids().filter((mm => +mm !== Qm)).map((mm => nm.e.getName(mm))).filter((mm => !!mm))
+          var DD;
+          const aD = null === (DD = ED()) || void 0 === DD ? void 0 : DD.api.localId;
+          return TD.f.ids().filter((DD => +DD !== aD)).map((DD => TD.f.getName(DD))).filter((DD => !!DD))
         },
-        clientOption: mm => am.d.values[mm],
-        onTicks: mm => (0, Om.r)((xm => {
-          xm > 0 && mm()
+        clientOption: DD => cD.e.values[DD],
+        onTicks: DD => (0, kD.E)((ED => {
+          ED > 0 && DD()
         }))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

@@ -1,597 +1,597 @@
 export const id = 234;
 export const ids = [234];
 export const modules = {
-  39960: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => Zm,
-      g: () => om,
-      h: () => km
+  40282: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => MD,
+      e: () => PD,
+      f: () => AD
     });
-    var am = Qm(54),
-      Xm = Qm(454),
-      Om = Qm(5067),
-      nm = Qm(1523),
-      gm = Qm(1934),
-      Ym = Qm(1835),
-      cm = Qm(1469),
-      Km = Qm(16),
-      ym = Qm(1361),
-      em = Qm(39962),
-      Fm = Qm(10855),
-      bm = Qm(39965);
-    const Vm = ["", "postMatch:potgKill", "postMatch:potgDoubleKill", "postMatch:potgTripleKill", "postMatch:potgQuadKill"];
+    var cD = aD(70),
+      mD = aD(442),
+      kD = aD(4967),
+      TD = aD(1583),
+      vD = aD(2012),
+      nD = aD(1911),
+      sD = aD(1522),
+      ID = aD(25),
+      uD = aD(1415),
+      yD = aD(40291),
+      SD = aD(10897),
+      CD = aD(40297);
+    const FD = ["", "postMatch:potgKill", "postMatch:potgDoubleKill", "postMatch:potgTripleKill", "postMatch:potgQuadKill"];
 
-    function Dm(mm, xm) {
-      const Qm = 0 === mm.kills ? null : xm(1 === mm.kills && mm.finalKill ? "postMatch:potgFinalKill" : Vm[Math.min(mm.kills, Vm.length - 1)]);
-      if (0 === mm.beds) return null !== Qm && void 0 !== Qm ? Qm : "";
-      if (null === Qm) return 1 === mm.beds ? xm("postMatch:potgBedBreak") : xm("postMatch:potgBedBreaks", {
-        count: String(mm.beds)
+    function jD(DD, ED) {
+      const aD = 0 === DD.kills ? null : ED(1 === DD.kills && DD.finalKill ? "postMatch:potgFinalKill" : FD[Math.min(DD.kills, FD.length - 1)]);
+      if (0 === DD.beds) return null !== aD && void 0 !== aD ? aD : "";
+      if (null === aD) return 1 === DD.beds ? ED("postMatch:potgBedBreak") : ED("postMatch:potgBedBreaks", {
+        count: String(DD.beds)
       });
-      const am = 1 === mm.beds ? xm("postMatch:potgBedBreakJoined") : xm("postMatch:potgBedBreaks", {
-        count: String(mm.beds)
+      const cD = 1 === DD.beds ? ED("postMatch:potgBedBreakJoined") : ED("postMatch:potgBedBreaks", {
+        count: String(DD.beds)
       });
-      return xm("postMatch:potgKillsAndBeds", {
-        kills: Qm,
-        beds: am
+      return ED("postMatch:potgKillsAndBeds", {
+        kills: aD,
+        beds: cD
       })
     }
-    var um = Qm(39970),
-      Pm = Qm(1375);
-    let tm = null;
-    const Jm = new Set;
+    var VD = aD(40306),
+      eD = aD(1435);
+    let bD = null;
+    const WD = new Set;
 
-    function Am() {
-      const mm = km(),
-        xm = function() {
-          const [mm, xm] = (0, am.useState)(tm);
-          return (0, am.useEffect)((() => {
-            const mm = () => {
-              xm(tm)
+    function wD() {
+      const DD = AD(),
+        ED = function() {
+          const [DD, ED] = (0, cD.useState)(bD);
+          return (0, cD.useEffect)((() => {
+            const DD = () => {
+              ED(bD)
             };
-            return Jm.add(mm), mm(), () => {
-              Jm.delete(mm)
+            return WD.add(DD), DD(), () => {
+              WD.delete(DD)
             }
-          }), []), mm
+          }), []), DD
         }(),
-        Qm = (0, um.g)(),
-        Xm = (0, em.f)(),
+        aD = (0, VD.e)(),
+        mD = (0, yD.i)(),
         {
-          isUiHidden: Om
-        } = (0, Km.s)(["isUiHidden"]);
-      return null === mm || xm === mm.key || Qm || Xm || Om ? null : mm
+          isUiHidden: kD
+        } = (0, ID.n)(["isUiHidden"]);
+      return null === DD || ED === DD.key || aD || mD || kD ? null : DD
     }
 
-    function Zm() {
-      const mm = Am(),
-        xm = function() {
+    function MD() {
+      const DD = wD(),
+        ED = function() {
           const {
-            isTouchScreen: mm,
-            menuStack: xm
-          } = (0, Km.s)(["isTouchScreen", "menuStack"]);
-          return !mm && (0, ym.j)(xm) && !(0, ym.o)(xm, Xm.r.SHOP) && !(0, ym.o)(xm, Xm.r.WORLD_CODE)
+            isTouchScreen: DD,
+            menuStack: ED
+          } = (0, ID.n)(["isTouchScreen", "menuStack"]);
+          return !DD && (0, uD.d)(ED) && !(0, uD.g)(ED, mD.p.SHOP) && !(0, uD.g)(ED, mD.p.WORLD_CODE)
         }(),
         {
-          crosshairGameView: Qm
-        } = (0, Km.s)(["crosshairGameView"]);
-      return null === mm || !xm || Qm ? null : (0, Pm.jsx)("div", {
+          crosshairGameView: aD
+        } = (0, ID.n)(["crosshairGameView"]);
+      return null === DD || !ED || aD ? null : (0, eD.jsx)("div", {
         className: "MatchReplayMenuRow",
-        children: (0, Pm.jsx)(om, {
-          offer: mm,
+        children: (0, eD.jsx)(PD, {
+          offer: DD,
           close: () => {
-            ! function(mm) {
-              tm = mm;
-              for (const xm of Jm) xm()
-            }(mm.key)
+            ! function(DD) {
+              bD = DD;
+              for (const ED of WD) ED()
+            }(DD.key)
           }
         })
       })
     }
 
-    function km() {
-      const mm = (0, Om.j)("matchReplay");
-      return null !== mm && (0, Fm.g)(mm.key) ? null : mm
+    function AD() {
+      const DD = (0, kD.l)("matchReplay");
+      return null !== DD && (0, SD.k)(DD.key) ? null : DD
     }
 
-    function om(mm) {
+    function PD(DD) {
       let {
-        offer: xm,
-        close: Qm
-      } = mm;
+        offer: ED,
+        close: aD
+      } = DD;
       const {
-        t: am
-      } = (0, cm.A)();
-      return (0, Pm.jsxs)(nm.e, {
+        t: cD
+      } = (0, sD.H)();
+      return (0, eD.jsxs)(TD.c, {
         level: 2,
         surface: "hud",
         className: "MatchReplayCard",
-        children: [null !== xm.play && (0, Pm.jsxs)("div", {
+        children: [null !== ED.play && (0, eD.jsxs)("div", {
           className: "MatchReplayCardText",
-          children: [(0, Pm.jsx)("div", {
+          children: [(0, eD.jsx)("div", {
             className: "MatchReplayCardTitle SmallTextBold",
-            children: am("postMatch:playOfTheGame", {
-              name: xm.play.name
+            children: cD("postMatch:playOfTheGame", {
+              name: ED.play.name
             })
-          }), (0, Pm.jsx)("div", {
+          }), (0, eD.jsx)("div", {
             className: "MatchReplayCardPlay SmallTextLight",
-            children: Dm(xm.play, am)
+            children: jD(ED.play, cD)
           })]
-        }), (0, Pm.jsxs)(gm.g, {
+        }), (0, eD.jsxs)(vD.i, {
           className: "MatchReplayCardWatch",
           onClick: () => {
-            var mm, Qm;
-            (0, Fm.j)(xm.key, null !== (mm = null === (Qm = xm.play) || void 0 === Qm ? void 0 : Qm.playerEntityId) && void 0 !== mm ? mm : null).catch(bm.d)
+            var DD, aD;
+            (0, SD.o)(ED.key, null !== (DD = null === (aD = ED.play) || void 0 === aD ? void 0 : aD.playerEntityId) && void 0 !== DD ? DD : null).catch(CD.g)
           },
           analyticsClick: {
             id: "post_match.watch_replay"
           },
           touchPressOn: "pointerup",
-          children: [(0, Pm.jsx)(Ym.d, {
+          children: [(0, eD.jsx)(nD.e, {
             name: "play"
-          }), " ", null !== xm.play ? am("postMatch:watch") : am("postMatch:watchMatch")]
-        }), void 0 !== Qm && (0, Pm.jsx)(gm.h, {
+          }), " ", null !== ED.play ? cD("postMatch:watch") : cD("postMatch:watchMatch")]
+        }), void 0 !== aD && (0, eD.jsx)(vD.l, {
           className: "MatchReplayCardClose",
-          onClick: Qm,
+          onClick: aD,
           touchPressOn: "pointerup"
         })]
       })
     }
   },
-  39970: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => Dm,
-      e: () => um,
-      g: () => Ym,
-      i: () => Km,
-      k: () => em,
-      n: () => Vm
+  40306: (DD, ED, aD) => {
+    aD.d(ED, {
+      c: () => jD,
+      d: () => VD,
+      e: () => nD,
+      g: () => ID,
+      k: () => yD,
+      o: () => FD
     });
-    var am = Qm(54),
-      Xm = Qm(1586),
-      Om = Qm(16);
-    let nm = !1;
-    const gm = new Xm.e;
+    var cD = aD(70),
+      mD = aD(1647),
+      kD = aD(25);
+    let TD = !1;
+    const vD = new mD.b;
 
-    function Ym() {
-      const [mm, xm] = (0, am.useState)(nm);
-      return (0, am.useEffect)((() => (xm(nm), gm.add(xm))), []), mm
+    function nD() {
+      const [DD, ED] = (0, cD.useState)(TD);
+      return (0, cD.useEffect)((() => (ED(TD), vD.add(ED))), []), DD
     }
-    const cm = 800;
+    const sD = 800;
 
-    function Km(mm) {
-      return tm(mm + cm)
+    function ID(DD) {
+      return bD(DD + sD)
     }
-    const ym = 600;
+    const uD = 600;
 
-    function em(mm) {
-      return tm(mm + ym)
+    function yD(DD) {
+      return bD(DD + uD)
     }
-    let Fm = 0,
-      bm = 0;
+    let SD = 0,
+      CD = 0;
 
-    function Vm(mm) {
-      (0, am.useEffect)((() => {
-        if (mm) return Pm(Fm + 1, bm), () => {
-          Pm(Fm - 1, bm)
+    function FD(DD) {
+      (0, cD.useEffect)((() => {
+        if (DD) return eD(SD + 1, CD), () => {
+          eD(SD - 1, CD)
         }
-      }), [mm])
+      }), [DD])
     }
 
-    function Dm(mm) {
-      (0, am.useEffect)((() => {
-        if (mm) return Om.e.set({
+    function jD(DD) {
+      (0, cD.useEffect)((() => {
+        if (DD) return kD.d.set({
           isChatFoldedByPostMatch: !0
         }), () => {
-          Om.e.set({
+          kD.d.set({
             isChatFoldedByPostMatch: !1
           })
         }
-      }), [mm])
+      }), [DD])
     }
 
-    function um(mm) {
-      (0, am.useEffect)((() => {
-        if (mm) return Pm(Fm, bm + 1), () => {
-          Pm(Fm, bm - 1)
+    function VD(DD) {
+      (0, cD.useEffect)((() => {
+        if (DD) return eD(SD, CD + 1), () => {
+          eD(SD, CD - 1)
         }
-      }), [mm])
+      }), [DD])
     }
 
-    function Pm(mm, xm) {
-      Fm = mm, bm = xm, Om.e.set({
-        isUiHiddenByPostMatch: mm > 0
+    function eD(DD, ED) {
+      SD = DD, CD = ED, kD.d.set({
+        isUiHiddenByPostMatch: DD > 0
       });
-      const Qm = mm + xm > 0;
-      Qm !== nm && (nm = Qm, gm.forEach((mm => {
-        mm(Qm)
+      const aD = DD + ED > 0;
+      aD !== TD && (TD = aD, vD.forEach((DD => {
+        DD(aD)
       })))
     }
 
-    function tm(mm) {
-      const [xm, Qm] = (0, am.useState)(null);
-      return (0, am.useEffect)((() => {
-        const xm = mm - performance.now();
-        if (xm <= 0) return void Qm(mm);
-        const am = window.setTimeout((() => {
-          Qm(mm)
-        }), xm);
+    function bD(DD) {
+      const [ED, aD] = (0, cD.useState)(null);
+      return (0, cD.useEffect)((() => {
+        const ED = DD - performance.now();
+        if (ED <= 0) return void aD(DD);
+        const cD = window.setTimeout((() => {
+          aD(DD)
+        }), ED);
         return () => {
-          window.clearTimeout(am)
+          window.clearTimeout(cD)
         }
-      }), [mm]), xm === mm || performance.now() >= mm
+      }), [DD]), ED === DD || performance.now() >= DD
     }
   },
-  39965: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => Om,
-      d: () => gm,
-      g: () => nm
+  40297: (DD, ED, aD) => {
+    aD.d(ED, {
+      d: () => kD,
+      g: () => vD,
+      h: () => TD
     });
-    var am = Qm(1805),
-      Xm = Qm(10867);
-    const Om = "Failed to load recording";
+    var cD = aD(1870),
+      mD = aD(10903);
+    const kD = "Failed to load recording";
 
-    function nm(mm, xm, Qm) {
-      var Om;
-      console.error(xm), am.NotificationProvider.showAlertPopup({
-        title: mm,
-        subtitle: null !== (Om = (0, Xm.o)(xm)) && void 0 !== Om ? Om : Qm,
+    function TD(DD, ED, aD) {
+      var kD;
+      console.error(ED), cD.NotificationProvider.showAlertPopup({
+        title: DD,
+        subtitle: null !== (kD = (0, mD.j)(ED)) && void 0 !== kD ? kD : aD,
         confirmText: "OK"
       })
     }
 
-    function gm(mm) {
-      nm(Om, mm, Xm.d.cantOpen.text)
+    function vD(DD) {
+      TD(kD, DD, mD.b.cantOpen.text)
     }
   },
-  39962: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => gm,
-      f: () => nm
+  40291: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => vD,
+      i: () => TD
     });
-    var am = Qm(2762),
-      Xm = Qm(7239),
-      Om = Qm(7234);
+    var cD = aD(2820),
+      mD = aD(7321),
+      kD = aD(7316);
 
-    function nm() {
-      const mm = (0, Om.j)(),
-        xm = (0, am.h)("replay", (mm => null !== mm));
-      return mm || xm
+    function TD() {
+      const DD = (0, kD.q)(),
+        ED = (0, cD.h)("replay", (DD => null !== DD));
+      return DD || ED
     }
 
-    function gm() {
-      const mm = nm(),
-        xm = (0, Xm.g)(Om.g),
-        Qm = (0, am.h)("connectedGame", (mm => mm.replay));
-      return mm || xm || Qm
+    function vD() {
+      const DD = TD(),
+        ED = (0, mD.i)(kD.i),
+        aD = (0, cD.h)("connectedGame", (DD => DD.replay));
+      return DD || ED || aD
     }
   },
-  42815: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => nm
+  43168: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => TD
     });
-    var am = Qm(54),
-      Xm = Qm(13502),
-      Om = Qm(2762);
+    var cD = aD(70),
+      mD = aD(13624),
+      kD = aD(2820);
 
-    function nm(mm) {
-      (0, Om.c)("shotDamageToShow", mm);
-      const xm = (0, am.useRef)(mm);
-      (0, am.useLayoutEffect)((() => {
-        xm.current = mm
-      })), (0, am.useEffect)((() => (0, Xm.m)((() => {
-        xm.current()
+    function TD(DD) {
+      (0, kD.e)("shotDamageToShow", DD);
+      const ED = (0, cD.useRef)(DD);
+      (0, cD.useLayoutEffect)((() => {
+        ED.current = DD
+      })), (0, cD.useEffect)((() => (0, mD.k)((() => {
+        ED.current()
       }))), [])
     }
   },
-  42772: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => Ym
+  43131: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => nD
     });
-    var am = Qm(104),
-      Xm = Qm(16),
-      Om = Qm(2762),
-      nm = Qm(1733),
-      gm = Qm(2007);
+    var cD = aD(120),
+      mD = aD(25),
+      kD = aD(2820),
+      TD = aD(1803),
+      vD = aD(2079);
 
-    function Ym() {
-      const mm = (0, gm.useNavigatePreserveSearch)(),
+    function nD() {
+      const DD = (0, vD.useNavigatePreserveSearch)(),
         {
-          gameNameWithVariation: xm,
-          review: Qm
-        } = (0, Om.k)("connectedGame");
+          gameNameWithVariation: ED,
+          review: aD
+        } = (0, kD.j)("connectedGame");
       return () => {
-        Qm ? (0, gm.navigateToHomePage)() : (0, nm.kb)((() => {
-          (0, Xm.o)("inGameReplay"), mm((0, am.d)(xm))
+        aD ? (0, vD.navigateToHomePage)() : (0, TD.eb)((() => {
+          (0, mD.j)("inGameReplay"), DD((0, cD.e)(ED))
         }), "video_start")
       }
     }
   },
-  13657: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => gm
+  13779: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => vD
     });
-    var am = Qm(16),
-      Xm = Qm(3129),
-      Om = Qm(1805),
-      nm = Qm(1851);
-    const gm = async () => {
-      if ((0, nm.k)()) {
-        if (!0 !== await Om.NotificationProvider.showPromptPopup({
+    var cD = aD(25),
+      mD = aD(3178),
+      kD = aD(1870),
+      TD = aD(1934);
+    const vD = async () => {
+      if ((0, TD.j)()) {
+        if (!0 !== await kD.NotificationProvider.showPromptPopup({
             title: "controller:menusLeaveGameTitle",
             confirmText: "controller:menusLeaveGameLeave",
             cancelText: "controller:menusLeaveGameStay",
             tone: "destructive"
-          }).getResult() || "inGame" !== am.e.get("gameState")) return
-      }(0, Xm.e)()
+          }).getResult() || "inGame" !== cD.d.get("gameState")) return
+      }(0, mD.d)()
     }
   },
-  65831: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => QQ
+  66277: (DD, ED, aD) => {
+    aD.d(ED, {
+      c: () => Ea
     });
-    var am = Qm(54);
-    const Xm = "bedwarsLobby";
-    var Om = Qm(5094),
-      nm = Qm(65836),
-      gm = Qm(1349),
-      Ym = Qm.n(gm),
-      cm = Qm(454),
-      Km = Qm(715),
-      ym = Qm(428),
-      em = Qm(1351),
-      Fm = Qm(13657),
-      bm = Qm(2762),
-      Vm = Qm(1835),
-      Dm = Qm(2653),
-      um = Qm(1934),
-      Pm = Qm(1469),
-      tm = Qm(65849),
-      Jm = Qm(65855),
-      Am = Qm(2873),
-      Zm = Qm(42781),
-      km = Qm(65858),
-      om = Qm(39799),
-      Sm = Qm(1375);
-    const Tm = "bedwarsOverlays:",
-      rm = {
-        void: `${Tm}diedVoid`,
-        fall: `${Tm}diedFall`,
-        mob: `${Tm}diedMob`,
+    var cD = aD(70);
+    const mD = "bedwarsLobby";
+    var kD = aD(4997),
+      TD = aD(66284),
+      vD = aD(1399),
+      nD = aD.n(vD),
+      sD = aD(442),
+      ID = aD(715),
+      uD = aD(409),
+      yD = aD(1407),
+      SD = aD(13779),
+      CD = aD(2820),
+      FD = aD(1911),
+      jD = aD(2729),
+      VD = aD(2012),
+      eD = aD(1522),
+      bD = aD(66290),
+      WD = aD(66295),
+      wD = aD(2915),
+      MD = aD(43139),
+      AD = aD(66297),
+      PD = aD(40128),
+      ND = aD(1435);
+    const GD = "bedwarsOverlays:",
+      tD = {
+        void: `${GD}diedVoid`,
+        fall: `${GD}diedFall`,
+        mob: `${GD}diedMob`,
         other: "respawnPage:youDied"
       };
 
-    function dm(mm, xm) {
-      return mm(rm["player" === xm ? "other" : xm])
+    function KD(DD, ED) {
+      return DD(tD["player" === ED ? "other" : ED])
     }
 
-    function sm(mm, xm) {
-      const [, Qm, am, Xm, Om] = xm;
-      return "spectated" === Qm ? "" === Xm ? mm(`${Tm}matchOver`) : mm(`${Tm}teamWins`, {
-        team: (0, om.g)(mm, Xm)
-      }) : "win" === Qm ? mm(`${Tm}victory`) : 0 === am || Om.length <= 2 ? mm(`${Tm}defeat`) : mm(`${Tm}placeTitle`, {
-        place: String(am)
+    function HD(DD, ED) {
+      const [, aD, cD, mD, kD] = ED;
+      return "spectated" === aD ? "" === mD ? DD(`${GD}matchOver`) : DD(`${GD}teamWins`, {
+        team: (0, PD.q)(DD, mD)
+      }) : "win" === aD ? DD(`${GD}victory`) : 0 === cD || kD.length <= 2 ? DD(`${GD}defeat`) : DD(`${GD}placeTitle`, {
+        place: String(cD)
       })
     }
 
-    function Gm(mm) {
-      var xm;
-      const Qm = null === (xm = (0, km.f)(mm, "hud").wire) || void 0 === xm ? void 0 : xm[0],
+    function QD(DD) {
+      var ED;
+      const aD = null === (ED = (0, AD.f)(DD, "hud").wire) || void 0 === ED ? void 0 : ED[0],
         {
-          wire: am,
-          lobbyAt: Xm
-        } = (0, km.f)(mm, "roundEnd"),
-        Om = (0, Zm.e)(Xm) > 0;
-      return "ended" === Qm && "roundEnd" === am[0] && "spectated" !== am[1] && Om ? am : null
+          wire: cD,
+          lobbyAt: mD
+        } = (0, AD.f)(DD, "roundEnd"),
+        kD = (0, MD.i)(mD) > 0;
+      return "ended" === aD && "roundEnd" === cD[0] && "spectated" !== cD[1] && kD ? cD : null
     }
 
-    function fm(mm) {
+    function rD(DD) {
       let {
-        result: xm
-      } = mm;
+        result: ED
+      } = DD;
       const {
-        t: Qm
-      } = (0, Pm.A)(), am = xm[3];
-      return (0, Sm.jsxs)("div", {
-        className: Ym()("BedwarsResultHeading", {
-          Won: "win" === xm[1]
+        t: aD
+      } = (0, eD.H)(), cD = ED[3];
+      return (0, ND.jsxs)("div", {
+        className: nD()("BedwarsResultHeading", {
+          Won: "win" === ED[1]
         }),
-        children: [(0, Sm.jsx)("div", {
+        children: [(0, ND.jsx)("div", {
           className: "BedwarsResultHeadingTitle FullyFancyText",
-          children: sm(Qm, xm)
-        }), "" !== am && (0, Sm.jsx)("div", {
+          children: HD(aD, ED)
+        }), "" !== cD && (0, ND.jsx)("div", {
           className: "BedwarsResultHeadingWinner SmallTextBold",
-          style: (0, om.i)(am),
-          children: Qm(`${Tm}teamWins`, {
-            team: (0, om.g)(Qm, am)
+          style: (0, PD.s)(cD),
+          children: aD(`${GD}teamWins`, {
+            team: (0, PD.q)(aD, cD)
           })
         })]
       })
     }
 
-    function hm(mm) {
+    function qD(DD) {
       let {
-        team: xm,
-        gone: Qm = !1
-      } = mm;
-      return (0, Sm.jsx)("span", {
-        className: Ym()("BedwarsBedIcon", {
-          Gone: Qm
+        team: ED,
+        gone: aD = !1
+      } = DD;
+      return (0, ND.jsx)("span", {
+        className: nD()("BedwarsBedIcon", {
+          Gone: aD
         }),
-        children: (0, Sm.jsx)(Am.d, {
-          itemName: (0, om.d)(xm),
+        children: (0, ND.jsx)(wD.e, {
+          itemName: (0, PD.k)(ED),
           amount: 0
         })
       })
     }
 
-    function Um(mm) {
-      var xm;
+    function BD(DD) {
+      var ED;
       let {
-        store: Qm,
-        titleKey: am
-      } = mm;
+        store: aD,
+        titleKey: cD
+      } = DD;
       const {
-        t: Xm
-      } = (0, Pm.A)(), nm = (0, km.f)(Qm, "leaderboard"), gm = (0, km.f)(Qm, "spectators"), Km = (0, Jm.q)(), [, ym = "", bm = "", Dm = "", , Am = []] = null !== (xm = (0, km.f)(Qm, "hud").wire) && void 0 !== xm ? xm : [], Zm = Am.filter((mm => mm[3] > 0)), rm = (0, om.B)(Zm, Dm);
-      return (0, Sm.jsx)(tm.h, {
+        t: mD
+      } = (0, eD.H)(), TD = (0, AD.f)(aD, "leaderboard"), vD = (0, AD.f)(aD, "spectators"), ID = (0, WD.o)(), [, uD = "", CD = "", jD = "", , wD = []] = null !== (ED = (0, AD.f)(aD, "hud").wire) && void 0 !== ED ? ED : [], MD = wD.filter((DD => DD[3] > 0)), tD = (0, PD.K)(MD, jD);
+      return (0, ND.jsx)(bD.g, {
         titleId: "bedwarsBoardTitle",
-        title: Xm(`${Tm}${am}`),
-        className: Ym()("BedwarsBoard", {
-          BedwarsBoardCols3: wm(Am.length)
+        title: mD(`${GD}${cD}`),
+        className: nD()("BedwarsBoard", {
+          BedwarsBoardCols3: RD(wD.length)
         }),
-        leading: (0, Sm.jsxs)(um.T, {
+        leading: (0, ND.jsxs)(VD.R, {
           className: "BedwarsBoardLeave",
           onClick: () => {
-            (0, Fm.d)()
+            (0, SD.b)()
           },
-          children: [(0, Sm.jsx)(Vm.d, {
+          children: [(0, ND.jsx)(FD.e, {
             name: "arrow-left"
-          }), " ", Xm(`${Tm}leave`)]
+          }), " ", mD(`${GD}leave`)]
         }),
-        meta: (0, Sm.jsxs)(Sm.Fragment, {
-          children: [ym && (0, Sm.jsx)("span", {
-            children: ym
-          }), bm && (0, Sm.jsx)("span", {
+        meta: (0, ND.jsxs)(ND.Fragment, {
+          children: [uD && (0, ND.jsx)("span", {
+            children: uD
+          }), CD && (0, ND.jsx)("span", {
             className: "BedwarsBoardMutation",
-            children: bm
+            children: CD
           })]
         }),
-        footer: (0, Sm.jsxs)(Sm.Fragment, {
-          children: [(0, Sm.jsx)("span", {
+        footer: (0, ND.jsxs)(ND.Fragment, {
+          children: [(0, ND.jsx)("span", {
             className: "BedwarsBoardWatching",
-            children: gm.length > 0 && (0, Sm.jsxs)(Sm.Fragment, {
-              children: [(0, Sm.jsx)(Vm.d, {
+            children: vD.length > 0 && (0, ND.jsxs)(ND.Fragment, {
+              children: [(0, ND.jsx)(FD.e, {
                 name: "eye"
-              }), " ", Xm(`${Tm}watching`, {
-                count: gm.length
-              }), " ", (0, Sm.jsx)("span", {
+              }), " ", mD(`${GD}watching`, {
+                count: vD.length
+              }), " ", (0, ND.jsx)("span", {
                 className: "BedwarsBoardWatchingNames",
-                children: gm.map(Km).join(", ")
+                children: vD.map(ID).join(", ")
               })]
             })
-          }), (0, Sm.jsx)(um.f, {
+          }), (0, ND.jsx)(VD.h, {
             onClick: () => {
-              (0, Om.p)(), em.d.openPage(cm.r.LOBBY_LEADERBOARD)
+              (0, kD.n)(), yD.f.openPage(sD.p.LOBBY_LEADERBOARD)
             },
-            children: Xm(`${Tm}lobbyAndPlayers`)
+            children: mD(`${GD}lobbyAndPlayers`)
           })]
         }),
-        children: rm.map((mm => (0, Sm.jsx)(Nm, {
-          team: mm,
-          mine: mm[0] === Dm,
-          rows: nm.filter((xm => xm[2] === mm[0]))
-        }, mm[0])))
+        children: tD.map((DD => (0, ND.jsx)(JD, {
+          team: DD,
+          mine: DD[0] === jD,
+          rows: TD.filter((ED => ED[2] === DD[0]))
+        }, DD[0])))
       })
     }
 
-    function Nm(mm) {
+    function JD(DD) {
       let {
-        team: [xm, Qm, am, , Xm],
-        mine: Om,
-        rows: nm
-      } = mm;
+        team: [ED, aD, cD, , mD],
+        mine: kD,
+        rows: TD
+      } = DD;
       const {
-        t: gm
-      } = (0, Pm.A)(), cm = (0, Jm.q)(), Km = (0, Jm.i)(), ym = (0, bm.k)("lobbyLeaderboardRows"), em = (0, bm.k)("players"), Fm = [{
+        t: vD
+      } = (0, eD.H)(), sD = (0, WD.o)(), ID = (0, WD.l)(), uD = (0, CD.j)("lobbyLeaderboardRows"), yD = (0, CD.j)("players"), SD = [{
         key: "name",
-        header: (0, Sm.jsxs)("span", {
+        header: (0, ND.jsxs)("span", {
           className: "MatchBoardTeam",
-          children: [(0, Sm.jsxs)("span", {
+          children: [(0, ND.jsxs)("span", {
             className: "BedwarsBoardTeamName",
-            children: [(0, Sm.jsx)(hm, {
-              team: xm,
-              gone: "gone" === Qm
-            }), (0, om.g)(gm, xm), Om && (0, Sm.jsxs)("span", {
+            children: [(0, ND.jsx)(qD, {
+              team: ED,
+              gone: "gone" === aD
+            }), (0, PD.q)(vD, ED), kD && (0, ND.jsxs)("span", {
               className: "MatchBoardYou",
-              children: [" \xb7 ", gm(`${Tm}you`)]
+              children: [" \xb7 ", vD(`${GD}you`)]
             })]
-          }), (0, Sm.jsxs)("span", {
+          }), (0, ND.jsxs)("span", {
             className: "BedwarsBoardBed",
-            children: ["gone" !== Qm && (0, Sm.jsxs)(Sm.Fragment, {
-              children: [(0, Sm.jsx)(Vm.d, {
+            children: ["gone" !== aD && (0, ND.jsxs)(ND.Fragment, {
+              children: [(0, ND.jsx)(FD.e, {
                 name: "check"
-              }), " ", gm(`${Tm}bed`)]
-            }), "gone" === Qm && !Xm && gm(`${Tm}alive`, {
-              players: String(am)
-            }), "gone" === Qm && Xm && gm(`${Tm}out`)]
+              }), " ", vD(`${GD}bed`)]
+            }), "gone" === aD && !mD && vD(`${GD}alive`, {
+              players: String(cD)
+            }), "gone" === aD && mD && vD(`${GD}out`)]
           })]
         })
       }, {
         key: "kills",
-        header: (0, Sm.jsx)("abbr", {
-          title: gm(`${Tm}kills`),
-          children: gm(`${Tm}killsShort`)
+        header: (0, ND.jsx)("abbr", {
+          title: vD(`${GD}kills`),
+          children: vD(`${GD}killsShort`)
         })
       }, {
         key: "finalKills",
-        header: (0, Sm.jsx)("abbr", {
-          title: gm(`${Tm}finalKills`),
-          children: gm(`${Tm}finalKillsShort`)
+        header: (0, ND.jsx)("abbr", {
+          title: vD(`${GD}finalKills`),
+          children: vD(`${GD}finalKillsShort`)
         })
       }, {
         key: "beds",
-        header: (0, Sm.jsx)("abbr", {
-          title: gm(`${Tm}bedsBroken`),
-          children: gm(`${Tm}bedsShort`)
+        header: (0, ND.jsx)("abbr", {
+          title: vD(`${GD}bedsBroken`),
+          children: vD(`${GD}bedsShort`)
         })
       }];
-      return (0, Sm.jsx)(tm.g, {
+      return (0, ND.jsx)(bD.f, {
         card: !0,
-        className: Ym()("BedwarsBoardCard", {
-          Mine: Om
+        className: nD()("BedwarsBoardCard", {
+          Mine: kD
         }),
-        columns: Fm,
-        teamStyle: (0, om.i)(xm),
-        rows: nm,
-        getRowKey: mm => mm[0],
-        renderRow: mm => {
-          let [xm, Qm, , am, Xm, Om, nm] = mm;
-          return (0, Sm.jsx)(tm.c, {
-            playerId: xm,
-            name: Im(em.byId[xm], cm(Qm)),
-            mine: xm === Km,
-            dead: "alive" !== nm,
-            note: Em(ym[xm]),
-            values: [am, Xm, Om]
+        columns: SD,
+        teamStyle: (0, PD.s)(ED),
+        rows: TD,
+        getRowKey: DD => DD[0],
+        renderRow: DD => {
+          let [ED, aD, , cD, mD, kD, TD] = DD;
+          return (0, ND.jsx)(bD.d, {
+            playerId: ED,
+            name: XD(yD.byId[ED], sD(aD)),
+            mine: ED === ID,
+            dead: "alive" !== TD,
+            note: oD(uD[ED]),
+            values: [cD, mD, kD]
           })
         }
       })
     }
 
-    function wm(mm) {
-      return 3 === mm || 5 === mm || 6 === mm
+    function RD(DD) {
+      return 3 === DD || 5 === DD || 6 === DD
     }
 
-    function Im(mm, xm) {
-      var Qm;
-      if ((null === mm || void 0 === mm ? void 0 : mm.name) !== xm) return xm;
-      const am = null === (Qm = mm.cosmetics) || void 0 === Qm ? void 0 : Qm.nameColour;
-      return (0, Sm.jsx)(Dm.b, {
-        text: (0, Km.k)(mm.ranks, xm, am === ym.b ? void 0 : am)
+    function XD(DD, ED) {
+      var aD;
+      if ((null === DD || void 0 === DD ? void 0 : DD.name) !== ED) return ED;
+      const cD = null === (aD = DD.cosmetics) || void 0 === aD ? void 0 : aD.nameColour;
+      return (0, ND.jsx)(jD.c, {
+        text: (0, ID.p)(DD.ranks, ED, cD === uD.d ? void 0 : cD)
       })
     }
 
-    function Em(mm) {
-      var xm, Qm;
-      const am = null === mm || void 0 === mm || null === (xm = mm.values) || void 0 === xm ? void 0 : xm.rank,
-        Xm = null === mm || void 0 === mm || null === (Qm = mm.values) || void 0 === Qm ? void 0 : Qm.mmrDisplay;
-      return void 0 === am || void 0 === Xm ? null : (0, Sm.jsxs)(Sm.Fragment, {
-        children: [(0, Sm.jsx)(Dm.b, {
-          text: am
-        }), " \xb7 ", (0, Sm.jsx)(Dm.b, {
-          text: Xm
+    function oD(DD) {
+      var ED, aD;
+      const cD = null === DD || void 0 === DD || null === (ED = DD.values) || void 0 === ED ? void 0 : ED.rank,
+        mD = null === DD || void 0 === DD || null === (aD = DD.values) || void 0 === aD ? void 0 : aD.mmrDisplay;
+      return void 0 === cD || void 0 === mD ? null : (0, ND.jsxs)(ND.Fragment, {
+        children: [(0, ND.jsx)(jD.c, {
+          text: cD
+        }), " \xb7 ", (0, ND.jsx)(jD.c, {
+          text: mD
         })]
       })
     }
-    var Bm = Qm(65866);
-    const pm = ["bedDestroyed", "teamEliminated", "upgrade", "alarm", "death"];
+    var LD = aD(66301);
+    const xD = ["bedDestroyed", "teamEliminated", "upgrade", "alarm", "death"];
 
-    function lm(mm) {
-      return `bedwars:${mm}`
+    function iD(DD) {
+      return `bedwars:${DD}`
     }
-    class Mm extends km.e {
+    class zD extends AD.e {
       constructor() {
-        super(lm, {
+        super(iD, {
           hud: {
             wire: null,
             scheduleAt: [],
@@ -617,1427 +617,1427 @@ export const modules = {
           death: null
         })
       }
-      Dy(mm, xm) {
-        switch (mm) {
+      Wy(DD, ED) {
+        switch (DD) {
           case "bedwarsHud":
-            return this.receiveHud(xm), !0;
-          case Xm: {
-            const mm = xm;
+            return this.receiveHud(ED), !0;
+          case mD: {
+            const DD = ED;
             return this.set("lobby", {
-              wire: mm,
-              startsAt: "lobby" === mm[0] ? (0, Bm.e)(mm[2], this.get("lobby").startsAt) : 0
+              wire: DD,
+              startsAt: "lobby" === DD[0] ? (0, LD.b)(DD[2], this.get("lobby").startsAt) : 0
             }), !0
           }
           case "bedwarsRoundEnd": {
-            const mm = xm;
+            const DD = ED;
             return this.set("roundEnd", {
-              wire: mm,
-              lobbyAt: "roundEnd" === mm[0] ? performance.now() + mm[9] : 0
+              wire: DD,
+              lobbyAt: "roundEnd" === DD[0] ? performance.now() + DD[9] : 0
             }), !0
           }
           case "bedwarsLeaderboard": {
-            const [mm, Qm] = xm;
-            return this.set("leaderboard", mm), this.set("spectators", Qm), !0
+            const [DD, aD] = ED;
+            return this.set("leaderboard", DD), this.set("spectators", aD), !0
           }
           case "bedwarsEvent":
-            return this.receiveEvent(xm), !0;
+            return this.receiveEvent(ED), !0;
           default:
             return !1
         }
       }
-      receiveHud(mm) {
-        var xm, Qm;
-        const am = this.get("hud"),
-          Xm = (null === (xm = am.wire) || void 0 === xm ? void 0 : xm[0]) === mm[0];
-        if (am.wire && !Xm && "lobby" === mm[0]) {
-          for (const mm of pm) this.set(mm, null);
+      receiveHud(DD) {
+        var ED, aD;
+        const cD = this.get("hud"),
+          mD = (null === (ED = cD.wire) || void 0 === ED ? void 0 : ED[0]) === DD[0];
+        if (cD.wire && !mD && "lobby" === DD[0]) {
+          for (const DD of xD) this.set(DD, null);
           this.set("eliminations", [])
         }
-        const Om = new Map(Xm && am.wire ? am.wire[6].map(((mm, xm) => {
-            let [Qm] = mm;
-            return [Qm, am.scheduleAt[xm]]
+        const kD = new Map(mD && cD.wire ? cD.wire[6].map(((DD, ED) => {
+            let [aD] = DD;
+            return [aD, cD.scheduleAt[ED]]
           })) : []),
-          [nm, gm] = mm[7],
-          Ym = mm[8],
-          cm = Xm ? null === (Qm = am.wire) || void 0 === Qm ? void 0 : Qm[8] : null,
-          Km = null !== Ym && (null === cm || void 0 === cm ? void 0 : cm[0]) === Ym[0] && cm[1] === Ym[1];
+          [TD, vD] = DD[7],
+          nD = DD[8],
+          sD = mD ? null === (aD = cD.wire) || void 0 === aD ? void 0 : aD[8] : null,
+          ID = null !== nD && (null === sD || void 0 === sD ? void 0 : sD[0]) === nD[0] && sD[1] === nD[1];
         this.set("hud", {
-          wire: mm,
-          scheduleAt: mm[6].map((mm => {
-            var xm;
-            let [Qm, am] = mm;
-            return (0, Bm.e)(am, null !== (xm = Om.get(Qm)) && void 0 !== xm ? xm : 0)
+          wire: DD,
+          scheduleAt: DD[6].map((DD => {
+            var ED;
+            let [aD, cD] = DD;
+            return (0, LD.b)(cD, null !== (ED = kD.get(aD)) && void 0 !== ED ? ED : 0)
           })),
-          shrinkAt: "scheduled" === nm ? (0, Bm.e)(gm, am.shrinkAt) : 0,
-          matchEventAt: null === Ym ? 0 : (0, Bm.e)(Ym[2], Km ? am.matchEventAt : 0)
+          shrinkAt: "scheduled" === TD ? (0, LD.b)(vD, cD.shrinkAt) : 0,
+          matchEventAt: null === nD ? 0 : (0, LD.b)(nD[2], ID ? cD.matchEventAt : 0)
         })
       }
-      receiveEvent(mm) {
-        switch (mm[0]) {
+      receiveEvent(DD) {
+        switch (DD[0]) {
           case "finalKill":
-            this.set("finalKills", [...this.get("finalKills").slice(-11), this.entry(mm)]);
+            this.set("finalKills", [...this.get("finalKills").slice(-11), this.entry(DD)]);
             break;
           case "bedDestroyed":
-            this.set("bedDestroyed", this.entry(mm));
+            this.set("bedDestroyed", this.entry(DD));
             break;
           case "teamEliminated": {
-            const xm = this.entry(mm);
-            this.set("teamEliminated", xm), this.set("eliminations", [...this.get("eliminations"), xm]);
+            const ED = this.entry(DD);
+            this.set("teamEliminated", ED), this.set("eliminations", [...this.get("eliminations"), ED]);
             break
           }
           case "upgrade":
-            this.set("upgrade", this.entry(mm));
+            this.set("upgrade", this.entry(DD));
             break;
           case "alarm":
-            this.set("alarm", this.entry(mm));
+            this.set("alarm", this.entry(DD));
             break;
           case "death":
-            this.set("death", this.entry(mm))
+            this.set("death", this.entry(DD))
         }
       }
     }
-    var im = Qm(65873),
-      Wm = Qm(65875),
-      jm = Qm(65892);
+    var fD = aD(66306),
+      lD = aD(66312),
+      hD = aD(66331);
 
-    function qm(mm) {
+    function YD(DD) {
       let {
-        store: xm,
-        votes: Qm,
-        mode: am
-      } = mm;
-      const Xm = (0, km.f)(xm, "lobby");
-      if ("lobby" !== Xm.wire[0]) return null;
-      const Om = Xm.wire;
-      return (0, Sm.jsx)(im.b, {
-        status: (0, Sm.jsx)(zm, {
-          wire: Om,
-          startsAt: Xm.startsAt
+        store: ED,
+        votes: aD,
+        mode: cD
+      } = DD;
+      const mD = (0, AD.f)(ED, "lobby");
+      if ("lobby" !== mD.wire[0]) return null;
+      const kD = mD.wire;
+      return (0, ND.jsx)(fD.e, {
+        status: (0, ND.jsx)(UD, {
+          wire: kD,
+          startsAt: mD.startsAt
         }),
-        cards: Om[7].length > 0 && (0, Sm.jsx)(jm.b, {
-          maps: Om[7],
-          myVoteWeight: Om[8],
-          mapAdd: Om[9],
-          votes: Qm,
-          imageDir: am.mapImageDir,
+        cards: kD[7].length > 0 && (0, ND.jsx)(hD.c, {
+          maps: kD[7],
+          myVoteWeight: kD[8],
+          mapAdd: kD[9],
+          votes: aD,
+          imageDir: cD.mapImageDir,
           className: "BedwarsVoteStrip",
-          mutationLabel: mm => "" === mm ? null : mm
+          mutationLabel: DD => "" === DD ? null : DD
         })
       })
     }
-    const zm = (0, am.memo)((function(mm) {
+    const UD = (0, cD.memo)((function(DD) {
       let {
-        wire: xm,
-        startsAt: Qm
-      } = mm;
-      const [, am, , Xm, Om, nm, gm] = xm, {
-        t: Ym
-      } = (0, Pm.A)();
-      return (0, Sm.jsxs)(Wm.e, {
-        waiting: "waiting" === am,
-        startsAt: Qm,
-        children: [nm.length > 0 && (0, Sm.jsxs)("span", {
+        wire: ED,
+        startsAt: aD
+      } = DD;
+      const [, cD, , mD, kD, TD, vD] = ED, {
+        t: nD
+      } = (0, eD.H)();
+      return (0, ND.jsxs)(lD.g, {
+        waiting: "waiting" === cD,
+        startsAt: aD,
+        children: [TD.length > 0 && (0, ND.jsxs)("span", {
           className: "BedwarsLobbyTeams",
-          children: [(0, Sm.jsx)("span", {
+          children: [(0, ND.jsx)("span", {
             className: "BedwarsLobbyPads",
-            children: nm.map((mm => {
-              let [xm, Qm, am] = mm;
-              return (0, Sm.jsx)(Wm.b, {
+            children: TD.map((DD => {
+              let [ED, aD, cD] = DD;
+              return (0, ND.jsx)(lD.e, {
                 className: "BedwarsLobbyPad",
-                label: gm === xm ? (0, om.g)(Ym, xm) : void 0,
-                title: (0, om.g)(Ym, xm),
-                count: Qm,
-                cap: am,
-                mine: gm === xm,
-                style: (0, om.i)(xm)
-              }, xm)
+                label: vD === ED ? (0, PD.q)(nD, ED) : void 0,
+                title: (0, PD.q)(nD, ED),
+                count: aD,
+                cap: cD,
+                mine: vD === ED,
+                style: (0, PD.s)(ED)
+              }, ED)
             }))
-          }), (0, Sm.jsx)(Wm.g, {
-            onPad: "" !== gm
+          }), (0, ND.jsx)(lD.h, {
+            onPad: "" !== vD
           })]
-        }), 0 === nm.length && (0, Sm.jsx)(Wm.c, {
-          count: Xm,
-          max: Om
+        }), 0 === TD.length && (0, ND.jsx)(lD.f, {
+          count: mD,
+          max: kD
         })]
       })
     }));
-    var Lm = Qm(1920),
-      Cm = Qm(42688),
-      Rm = Qm(16),
-      Hm = Qm(2853),
-      mx = Qm(1523),
-      xx = Qm(7309),
-      Qx = Qm(1391),
-      ax = Qm(1136),
-      Xx = Qm(65899),
-      Ox = Qm(65877);
-    const nx = "--bedwarsStatusEnd",
-      gx = "data-bedwars-beside";
-    var Yx = Qm(65902);
+    var pD = aD(2e3),
+      gD = aD(43049),
+      ZD = aD(25),
+      OD = aD(2899),
+      dD = aD(1583),
+      DE = aD(7400),
+      EE = aD(1450),
+      aE = aD(1170),
+      cE = aD(66333),
+      mE = aD(66315);
+    const kE = "--bedwarsStatusEnd",
+      TE = "data-bedwars-beside";
+    var vE = aD(66336);
 
-    function vx(mm) {
+    function nE(DD) {
       let {
-        moments: xm
-      } = mm;
+        moments: ED
+      } = DD;
       const {
-        t: Qm
-      } = (0, Pm.A)(), {
-        isTouchScreen: am
-      } = (0, Rm.s)(["isTouchScreen"]), {
-        bedLost: Xm,
-        stamp: Om
-      } = xm;
-      return (0, Sm.jsxs)(Sm.Fragment, {
-        children: [null !== Xm && (0, Sm.jsx)("div", {
+        t: aD
+      } = (0, eD.H)(), {
+        isTouchScreen: cD
+      } = (0, ZD.n)(["isTouchScreen"]), {
+        bedLost: mD,
+        stamp: kD
+      } = ED;
+      return (0, ND.jsxs)(ND.Fragment, {
+        children: [null !== mD && (0, ND.jsx)("div", {
           className: "BedwarsBedLostEdge"
-        }, Xm), null !== Om && (0, Sm.jsx)(Yx.d, {
-          place: am ? "BelowCrosshair" : "OverHotbar",
-          children: (0, Sm.jsxs)("div", {
+        }, mD), null !== kD && (0, ND.jsx)(vE.b, {
+          place: cD ? "BelowCrosshair" : "OverHotbar",
+          children: (0, ND.jsxs)("div", {
             className: "BedwarsFinalKillStamp",
-            children: [(0, Sm.jsxs)(mx.e, {
+            children: [(0, ND.jsxs)(dD.c, {
               as: "b",
               level: 3,
               className: "BedwarsFinalKillLabel SmallTextBold",
-              children: [(0, Sm.jsx)(Vm.d, {
+              children: [(0, ND.jsx)(FD.e, {
                 name: "skull"
-              }), Qm(`${om.c}finalKill`)]
-            }), (0, Sm.jsx)("span", {
+              }), aD(`${PD.g}finalKill`)]
+            }), (0, ND.jsx)("span", {
               className: "SmallTextBold",
-              children: Om.victimName
+              children: kD.victimName
             })]
-          }, Om.id)
+          }, kD.id)
         })]
       })
     }
 
-    function cx(mm) {
+    function sE(DD) {
       let {
-        myTeam: xm
-      } = mm;
+        myTeam: ED
+      } = DD;
       const {
-        t: Qm
-      } = (0, Pm.A)();
-      return (0, Sm.jsxs)("div", {
+        t: aD
+      } = (0, eD.H)();
+      return (0, ND.jsxs)("div", {
         className: "BedwarsBedLostBanner",
-        children: [(0, Sm.jsxs)("div", {
+        children: [(0, ND.jsxs)("div", {
           className: "BedwarsBedLostTitle FullyFancyText",
-          children: [(0, Sm.jsx)("span", {
+          children: [(0, ND.jsx)("span", {
             className: "BedwarsBedLostItem",
-            children: (0, Sm.jsx)(Am.d, {
-              itemName: (0, om.d)(xm),
+            children: (0, ND.jsx)(wD.e, {
+              itemName: (0, PD.k)(ED),
               amount: 0
             })
-          }), Qm(`${om.c}yourBedDestroyed`)]
-        }), (0, Sm.jsx)("div", {
+          }), aD(`${PD.g}yourBedDestroyed`)]
+        }), (0, ND.jsx)("div", {
           className: "BedwarsBedLostSub SmallTextBold",
-          children: Qm(`${om.c}noMoreRespawns`)
+          children: aD(`${PD.g}noMoreRespawns`)
         })]
       })
     }
 
-    function Kx(mm) {
-      var xm;
+    function IE(DD) {
+      var ED;
       let {
-        hud: Qm,
-        wire: Xm,
-        moments: Om,
-        matchEvents: nm,
-        onToastsUnder: gm
-      } = mm;
-      const [cm, Km] = (0, am.useState)(null), [ym, em] = (0, am.useState)(null), {
-        top: Fm
-      } = (0, xx.N)(ym, cm), {
-        isTouchScreen: bm
-      } = (0, Rm.s)(["isTouchScreen"]), Vm = (0, ax.k)(Qx.u) && bm, [, , , Dm, , um, Pm, tm, Jm] = Xm, Am = (0, ax.k)(Qx.w) && bm && 2 === um.length;
-      (0, Xx.d)(ym, Am ? null : Fm),
-      function(mm, xm) {
-        const Qm = null !== mm;
-        (0, am.useLayoutEffect)((() => Qm ? (0, Cm.A)() : void 0), [Qm]), (0, am.useLayoutEffect)((() => {
-          if (!mm) return;
-          const xm = [...mm.querySelectorAll(".BedwarsTeamStrip, .BedwarsPhaseRow")];
-          let Qm = 0;
-          const am = () => {
-              Qm = Math.max(Qm, ...xm.map((mm => Math.ceil(mm.getBoundingClientRect().right)))), document.body.style.setProperty(nx, `${Qm}px`)
+        hud: aD,
+        wire: mD,
+        moments: kD,
+        matchEvents: TD,
+        onToastsUnder: vD
+      } = DD;
+      const [sD, ID] = (0, cD.useState)(null), [uD, yD] = (0, cD.useState)(null), {
+        top: SD
+      } = (0, DE.Q)(uD, sD), {
+        isTouchScreen: CD
+      } = (0, ZD.n)(["isTouchScreen"]), FD = (0, aE.k)(EE.k) && CD, [, , , jD, , VD, eD, bD, WD] = mD, wD = (0, aE.k)(EE.p) && CD && 2 === VD.length;
+      (0, cE.e)(uD, wD ? null : SD),
+      function(DD, ED) {
+        const aD = null !== DD;
+        (0, cD.useLayoutEffect)((() => aD ? (0, gD.D)() : void 0), [aD]), (0, cD.useLayoutEffect)((() => {
+          if (!DD) return;
+          const ED = [...DD.querySelectorAll(".BedwarsTeamStrip, .BedwarsPhaseRow")];
+          let aD = 0;
+          const cD = () => {
+              aD = Math.max(aD, ...ED.map((DD => Math.ceil(DD.getBoundingClientRect().right)))), document.body.style.setProperty(kE, `${aD}px`)
             },
-            Xm = () => {
-              Qm = 0, am()
+            mD = () => {
+              aD = 0, cD()
             };
-          document.body.toggleAttribute(gx, !0), am();
-          const Om = new ResizeObserver(am);
-          for (const mm of xm) Om.observe(mm);
-          return window.addEventListener("resize", Xm), () => {
-            Om.disconnect(), window.removeEventListener("resize", Xm), document.body.toggleAttribute(gx, !1), document.body.style.removeProperty(nx)
+          document.body.toggleAttribute(TE, !0), cD();
+          const kD = new ResizeObserver(cD);
+          for (const DD of ED) kD.observe(DD);
+          return window.addEventListener("resize", mD), () => {
+            kD.disconnect(), window.removeEventListener("resize", mD), document.body.toggleAttribute(TE, !1), document.body.style.removeProperty(kE)
           }
-        }), [mm, xm])
-      }(Am ? ym : null, null === (xm = Pm[0]) || void 0 === xm ? void 0 : xm[0]), (0, Ox.d)(ym, Fm, gm);
-      const Zm = null !== Om.toast && (0, Sm.jsx)(Dx, {
-          toast: Om.toast
-        }, `toast-${Om.toast.id}`),
-        km = "scheduled" === tm[0] && (0 === Pm.length || Qm.shrinkAt < Qm.scheduleAt[0]);
-      return (0, Sm.jsxs)("div", {
-        ref: Km,
+        }), [DD, ED])
+      }(wD ? uD : null, null === (ED = eD[0]) || void 0 === ED ? void 0 : ED[0]), (0, mE.e)(uD, SD, vD);
+      const MD = null !== kD.toast && (0, ND.jsx)(jE, {
+          toast: kD.toast
+        }, `toast-${kD.toast.id}`),
+        AD = "scheduled" === bD[0] && (0 === eD.length || aD.shrinkAt < aD.scheduleAt[0]);
+      return (0, ND.jsxs)("div", {
+        ref: ID,
         className: "BedwarsTopHud",
-        style: null === Fm ? void 0 : {
-          top: Fm
+        style: null === SD ? void 0 : {
+          top: SD
         },
-        children: [(0, Sm.jsxs)("div", {
-          ref: em,
-          className: Ym()("BedwarsTopStatus", {
-            Beside: Am
+        children: [(0, ND.jsxs)("div", {
+          ref: yD,
+          className: nD()("BedwarsTopStatus", {
+            Beside: wD
           }),
-          children: [(0, Sm.jsx)("div", {
+          children: [(0, ND.jsx)("div", {
             className: "BedwarsTeamStrip",
-            children: (0, om.B)(um, Dm).map((mm => (0, Sm.jsx)(yx, {
-              team: mm,
-              mine: mm[0] === Dm,
-              flashing: Om.flashes.has(mm[0])
-            }, mm[0])))
-          }), (0, Sm.jsxs)("div", {
-            className: Ym()("BedwarsPhaseRow", {
-              Events: nm
+            children: (0, PD.K)(VD, jD).map((DD => (0, ND.jsx)(uE, {
+              team: DD,
+              mine: DD[0] === jD,
+              flashing: kD.flashes.has(DD[0])
+            }, DD[0])))
+          }), (0, ND.jsxs)("div", {
+            className: nD()("BedwarsPhaseRow", {
+              Events: TD
             }),
-            children: [Pm.length > 0 && !km && (0, Sm.jsx)(ex, {
-              phase: Pm[0][0],
-              endsAt: Qm.scheduleAt[0]
-            }), "collapsing" === tm[0] && (0, Sm.jsx)(bx, {
+            children: [eD.length > 0 && !AD && (0, ND.jsx)(yE, {
+              phase: eD[0][0],
+              endsAt: aD.scheduleAt[0]
+            }), "collapsing" === bD[0] && (0, ND.jsx)(CE, {
               endsAt: 0
-            }), km && (0, Sm.jsx)(bx, {
-              endsAt: Qm.shrinkAt
-            }), null !== Jm && (0, Sm.jsx)(Fx, {
-              matchEvent: Jm,
-              endsAt: Qm.matchEventAt
+            }), AD && (0, ND.jsx)(CE, {
+              endsAt: aD.shrinkAt
+            }), null !== WD && (0, ND.jsx)(SE, {
+              matchEvent: WD,
+              endsAt: aD.matchEventAt
             })]
-          }), Vm && (0, Sm.jsxs)("div", {
+          }), FD && (0, ND.jsxs)("div", {
             className: "BedwarsToastSlot",
-            children: [(0, Sm.jsx)(Dx, {
-              toast: Vx,
+            children: [(0, ND.jsx)(jE, {
+              toast: FE,
               sizer: !0
-            }), Zm]
+            }), MD]
           })]
-        }), null !== Om.bedLost && (0, Sm.jsx)(cx, {
-          myTeam: Dm
-        }, `bed-${Om.bedLost}`), !Vm && Zm]
+        }), null !== kD.bedLost && (0, ND.jsx)(sE, {
+          myTeam: jD
+        }, `bed-${kD.bedLost}`), !FD && MD]
       })
     }
 
-    function yx(mm) {
+    function uE(DD) {
       let {
-        team: xm,
-        mine: Qm,
-        flashing: am
-      } = mm;
+        team: ED,
+        mine: aD,
+        flashing: cD
+      } = DD;
       const {
-        t: Xm
-      } = (0, Pm.A)(), {
-        isTouchScreen: Om
-      } = (0, Rm.s)(["isTouchScreen"]), [nm, gm, cm, Km, ym] = xm, em = "gone" !== gm;
-      return (0, Sm.jsxs)(mx.e, {
+        t: mD
+      } = (0, eD.H)(), {
+        isTouchScreen: kD
+      } = (0, ZD.n)(["isTouchScreen"]), [TD, vD, sD, ID, uD] = ED, yD = "gone" !== vD;
+      return (0, ND.jsxs)(dD.c, {
         level: 3,
-        className: Ym()("BedwarsTeamChip", {
-          Mine: Qm,
-          Out: ym,
-          NoBed: !em && !ym,
-          Flash: am
+        className: nD()("BedwarsTeamChip", {
+          Mine: aD,
+          Out: uD,
+          NoBed: !yD && !uD,
+          Flash: cD
         }),
-        style: (0, om.i)(nm),
-        children: [ym && (0, Sm.jsx)(Vm.d, {
+        style: (0, PD.s)(TD),
+        children: [uD && (0, ND.jsx)(FD.e, {
           name: "xmark",
           className: "BedwarsTeamChipX"
-        }), !ym && em && (0, Sm.jsx)("span", {
+        }), !uD && yD && (0, ND.jsx)("span", {
           className: "BedwarsTeamChipBed",
-          children: (0, Sm.jsx)(Am.d, {
-            itemName: (0, om.d)(nm),
+          children: (0, ND.jsx)(wD.e, {
+            itemName: (0, PD.k)(TD),
             amount: 0
           })
-        }), !ym && !em && (0, Sm.jsx)("span", {
+        }), !uD && !yD && (0, ND.jsx)("span", {
           className: "BedwarsTeamChipCount",
-          children: cm
-        }), !ym && Km > 1 && (0, Sm.jsx)("span", {
+          children: sD
+        }), !uD && ID > 1 && (0, ND.jsx)("span", {
           className: "BedwarsTeamChipPips",
           children: Array.from({
-            length: Km
-          }, ((mm, xm) => (0, Sm.jsx)("i", {
-            className: Ym()({
-              On: xm < cm
+            length: ID
+          }, ((DD, ED) => (0, ND.jsx)("i", {
+            className: nD()({
+              On: ED < sD
             })
-          }, xm)))
-        }), Qm && !Om && (0, Sm.jsx)("span", {
+          }, ED)))
+        }), aD && !kD && (0, ND.jsx)("span", {
           className: "BedwarsYouTag",
-          children: Xm(`${om.c}you`)
+          children: mD(`${PD.g}you`)
         })]
       })
     }
 
-    function ex(mm) {
+    function yE(DD) {
       let {
-        phase: xm,
-        endsAt: Qm
-      } = mm;
+        phase: ED,
+        endsAt: aD
+      } = DD;
       const {
-        t: am
-      } = (0, Pm.A)(), Xm = (0, Zm.e)(Qm), Om = (0, om.t)(xm);
-      return (0, Sm.jsxs)(mx.e, {
+        t: cD
+      } = (0, eD.H)(), mD = (0, MD.i)(aD), kD = (0, PD.H)(ED);
+      return (0, ND.jsxs)(dD.c, {
         level: 3,
         surface: "hud",
-        className: Ym()("BedwarsPhaseChip SmallTextBold", {
-          Red: "bedsGone" === xm,
-          Pulse: Xm <= 10
+        className: nD()("BedwarsPhaseChip SmallTextBold", {
+          Red: "bedsGone" === ED,
+          Pulse: mD <= 10
         }),
-        children: [null !== Om && (0, Sm.jsx)("span", {
+        children: [null !== kD && (0, ND.jsx)("span", {
           className: "BedwarsPhaseItem",
-          children: (0, Sm.jsx)(Am.d, {
-            itemName: Om,
+          children: (0, ND.jsx)(wD.e, {
+            itemName: kD,
             amount: 0
           })
-        }), null === Om && (0, Sm.jsx)(Vm.d, {
-          name: (0, om.q)(xm),
+        }), null === kD && (0, ND.jsx)(FD.e, {
+          name: (0, PD.F)(ED),
           className: "BedwarsPhaseIcon"
-        }), (0, Sm.jsx)("span", {
-          children: (0, om.f)(am, xm)
-        }), (0, Sm.jsx)("b", {
-          children: (0, Zm.b)(Xm)
+        }), (0, ND.jsx)("span", {
+          children: (0, PD.o)(cD, ED)
+        }), (0, ND.jsx)("b", {
+          children: (0, MD.b)(mD)
         })]
       })
     }
 
-    function Fx(mm) {
+    function SE(DD) {
       let {
-        matchEvent: xm,
-        endsAt: Qm
-      } = mm;
+        matchEvent: ED,
+        endsAt: aD
+      } = DD;
       const {
-        t: am
-      } = (0, Pm.A)(), Xm = (0, Zm.e)(Qm), [Om, nm, , gm, cm] = xm, Km = am(`${om.c}matchEvent_${Om}`), ym = "running" === nm;
-      return (0, Sm.jsxs)(mx.e, {
+        t: cD
+      } = (0, eD.H)(), mD = (0, MD.i)(aD), [kD, TD, , vD, sD] = ED, ID = cD(`${PD.g}matchEvent_${kD}`), uD = "running" === TD;
+      return (0, ND.jsxs)(dD.c, {
         level: 3,
         surface: "hud",
-        className: Ym()("BedwarsPhaseChip BedwarsEventChip SmallTextBold", {
-          Pulse: !ym && Xm <= 10
+        className: nD()("BedwarsPhaseChip BedwarsEventChip SmallTextBold", {
+          Pulse: !uD && mD <= 10
         }),
         style: {
-          "--event": cm
+          "--event": sD
         },
-        children: [(0, Sm.jsx)("span", {
+        children: [(0, ND.jsx)("span", {
           className: "BedwarsEventIcon",
-          children: (0, Sm.jsx)(Hm.d, {
-            icon: gm,
+          children: (0, ND.jsx)(OD.e, {
+            icon: vD,
             style: {
-              color: cm,
+              color: sD,
               fontSize: "1em"
             }
           })
-        }), !ym && (0, Sm.jsx)("span", {
-          children: am(`${om.c}matchEventIn`, {
-            name: Km
+        }), !uD && (0, ND.jsx)("span", {
+          children: cD(`${PD.g}matchEventIn`, {
+            name: ID
           })
-        }), ym && (0, Sm.jsxs)(Sm.Fragment, {
-          children: [(0, Sm.jsx)("span", {
+        }), uD && (0, ND.jsxs)(ND.Fragment, {
+          children: [(0, ND.jsx)("span", {
             className: "BedwarsEventName",
-            children: Km
-          }), (0, Sm.jsx)(Vm.d, {
+            children: ID
+          }), (0, ND.jsx)(FD.e, {
             name: "shield-halved",
             className: "BedwarsEventSafeIcon"
-          }), (0, Sm.jsx)("span", {
+          }), (0, ND.jsx)("span", {
             className: "BedwarsEventSafe",
-            children: am(`${om.c}bedsSafe`)
+            children: cD(`${PD.g}bedsSafe`)
           })]
-        }), (0, Sm.jsx)("b", {
-          children: (0, Zm.b)(Xm)
+        }), (0, ND.jsx)("b", {
+          children: (0, MD.b)(mD)
         })]
       })
     }
 
-    function bx(mm) {
+    function CE(DD) {
       let {
-        endsAt: xm
-      } = mm;
+        endsAt: ED
+      } = DD;
       const {
-        t: Qm
-      } = (0, Pm.A)(), am = (0, Zm.e)(xm);
-      return (0, Sm.jsxs)(mx.e, {
+        t: aD
+      } = (0, eD.H)(), cD = (0, MD.i)(ED);
+      return (0, ND.jsxs)(dD.c, {
         level: 3,
         surface: "hud",
-        className: Ym()("BedwarsPhaseChip Red SmallTextBold", {
-          Pulse: 0 !== xm && am <= 10
+        className: nD()("BedwarsPhaseChip Red SmallTextBold", {
+          Pulse: 0 !== ED && cD <= 10
         }),
-        children: [(0, Sm.jsx)(Vm.d, {
+        children: [(0, ND.jsx)(FD.e, {
           name: "triangle-exclamation",
           className: "BedwarsPhaseIcon"
-        }), (0, Sm.jsx)("span", {
-          children: Qm(0 === xm ? `${om.c}arenaCollapsing` : `${om.c}arenaCollapse`)
-        }), 0 !== xm && (0, Sm.jsx)("b", {
-          children: (0, Zm.b)(am)
+        }), (0, ND.jsx)("span", {
+          children: aD(0 === ED ? `${PD.g}arenaCollapsing` : `${PD.g}arenaCollapse`)
+        }), 0 !== ED && (0, ND.jsx)("b", {
+          children: (0, MD.b)(cD)
         })]
       })
     }
-    const Vx = {
+    const FE = {
       id: 0,
       at: 0,
       accent: {
         tone: "Red"
       },
-      iconItem: (0, om.d)("Red"),
+      iconItem: (0, PD.k)("Red"),
       title: "\xa0",
       sub: ""
     };
 
-    function Dx(mm) {
+    function jE(DD) {
       let {
-        toast: xm,
-        sizer: Qm = !1
-      } = mm;
+        toast: ED,
+        sizer: aD = !1
+      } = DD;
       const {
-        accent: am,
-        iconItem: Xm,
-        icon: Om = "arrow-up",
-        title: nm,
-        sub: gm
-      } = xm, cm = "team" in am ? am.team : null;
-      return (0, Sm.jsxs)(mx.e, {
+        accent: cD,
+        iconItem: mD,
+        icon: kD = "arrow-up",
+        title: TD,
+        sub: vD
+      } = ED, sD = "team" in cD ? cD.team : null;
+      return (0, ND.jsxs)(dD.c, {
         level: 3,
         surface: "hud",
-        className: Ym()("BedwarsToast SmallTextBold", "tone" in am ? am.tone : "Team", {
-          BedwarsToastSizer: Qm
+        className: nD()("BedwarsToast SmallTextBold", "tone" in cD ? cD.tone : "Team", {
+          BedwarsToastSizer: aD
         }),
-        style: null === cm ? void 0 : (0, om.i)(cm),
-        "aria-hidden": Qm || void 0,
-        children: [null !== Xm && (0, Sm.jsx)("span", {
+        style: null === sD ? void 0 : (0, PD.s)(sD),
+        "aria-hidden": aD || void 0,
+        children: [null !== mD && (0, ND.jsx)("span", {
           className: "BedwarsToastItem",
-          children: (0, Sm.jsx)(Am.d, {
-            itemName: Xm,
+          children: (0, ND.jsx)(wD.e, {
+            itemName: mD,
             amount: 0
           })
-        }), null === Xm && (0, Sm.jsx)(Vm.d, {
-          name: Om,
+        }), null === mD && (0, ND.jsx)(FD.e, {
+          name: kD,
           className: "BedwarsToastIcon"
-        }), (0, Sm.jsx)("span", {
+        }), (0, ND.jsx)("span", {
           className: "BedwarsToastTitle",
-          children: nm
-        }), "" !== gm && (0, Sm.jsx)("span", {
+          children: TD
+        }), "" !== vD && (0, ND.jsx)("span", {
           className: "BedwarsToastSub",
-          children: gm
+          children: vD
         })]
       })
     }
-    var ux = Qm(1361),
-      Px = Qm(5067),
-      tx = Qm(42764),
-      Jx = Qm(65911);
-    const Ax = "BedwarsWalletAboveBars";
-    let Zx = 1;
+    var VE = aD(1415),
+      eE = aD(4967),
+      bE = aD(43128),
+      WE = aD(66343);
+    const wE = "BedwarsWalletAboveBars";
+    let ME = 1;
 
-    function kx() {
-      const mm = (0, Px.j)("currencyAmounts");
-      return mm ? (0, Sm.jsx)(tx.c, {
+    function AE() {
+      const DD = (0, eE.l)("currencyAmounts");
+      return DD ? (0, ND.jsx)(bE.e, {
         placement: "statBars",
-        children: (0, Sm.jsx)(ox, {
-          currencies: mm
+        children: (0, ND.jsx)(PE, {
+          currencies: DD
         })
       }) : null
     }
 
-    function ox(mm) {
+    function PE(DD) {
       let {
-        currencies: xm
-      } = mm;
-      const [Qm, Xm] = (0, am.useState)(null), [Om, nm] = (0, am.useState)(null), gm = function(mm, xm) {
-        const [Qm, Xm] = (0, am.useState)(!1);
-        return (0, am.useLayoutEffect)((() => {
-          const Qm = null === mm || void 0 === mm ? void 0 : mm.closest(".BottomScreenStatBarList");
-          if (!mm || !xm || !Qm) return;
-          const am = () => {
-            const am = Qm.getBoundingClientRect(),
-              Om = Qm.querySelector(".BottomScreenStatBarWrapper"),
-              nm = am.left + xm.getBoundingClientRect().width,
-              gm = Om ? Om.getBoundingClientRect().left - 8 : am.right;
-            Xm(gm - nm < mm.scrollWidth)
+        currencies: ED
+      } = DD;
+      const [aD, mD] = (0, cD.useState)(null), [kD, TD] = (0, cD.useState)(null), vD = function(DD, ED) {
+        const [aD, mD] = (0, cD.useState)(!1);
+        return (0, cD.useLayoutEffect)((() => {
+          const aD = null === DD || void 0 === DD ? void 0 : DD.closest(".BottomScreenStatBarList");
+          if (!DD || !ED || !aD) return;
+          const cD = () => {
+            const cD = aD.getBoundingClientRect(),
+              kD = aD.querySelector(".BottomScreenStatBarWrapper"),
+              TD = cD.left + ED.getBoundingClientRect().width,
+              vD = kD ? kD.getBoundingClientRect().left - 8 : cD.right;
+            mD(vD - TD < DD.scrollWidth)
           };
-          am();
-          const Om = new ResizeObserver(am);
-          Om.observe(Qm), Om.observe(mm), Om.observe(xm);
-          const nm = new MutationObserver(am);
-          return nm.observe(Qm, {
+          cD();
+          const kD = new ResizeObserver(cD);
+          kD.observe(aD), kD.observe(DD), kD.observe(ED);
+          const TD = new MutationObserver(cD);
+          return TD.observe(aD, {
             childList: !0
           }), () => {
-            Om.disconnect(), nm.disconnect()
+            kD.disconnect(), TD.disconnect()
           }
-        }), [mm, xm]), (0, am.useEffect)((() => (document.body.classList.toggle(Ax, Qm), () => {
-          document.body.classList.remove(Ax)
-        })), [Qm]), Qm
-      }(Qm, Om), Km = function(mm) {
-        const xm = (0, bm.h)("inventory", om.m),
-          Qm = (0, am.useRef)(!1);
-        null === xm ? Qm.current = !1 : !Qm.current && (0, om.o)(mm, xm) && (Qm.current = !0);
-        const Xm = Qm.current ? xm : null;
-        return (0, am.useMemo)((() => (0, om.C)(mm, Xm)), [mm, Xm])
-      }(xm), ym = function(mm) {
-        var xm, Qm;
-        const Xm = (0, ux.o)((0, em.m)(), cm.r.SHOP),
-          [Om, nm] = (0, am.useState)([]),
-          gm = (0, am.useRef)({}),
-          Ym = (0, am.useRef)({}),
-          Km = (0, am.useRef)(0);
-        (0, am.useEffect)((() => {
-          let xm = !1;
-          for (const am of om.b) {
-            const Om = mm[am],
-              nm = gm.current[am];
-            var Qm;
-            if (gm.current[am] = Om, void 0 !== nm && Om > nm && !Xm) Ym.current[am] = (null !== (Qm = Ym.current[am]) && void 0 !== Qm ? Qm : 0) + Om - nm, xm = !0
+        }), [DD, ED]), (0, cD.useEffect)((() => (document.body.classList.toggle(wE, aD), () => {
+          document.body.classList.remove(wE)
+        })), [aD]), aD
+      }(aD, kD), ID = function(DD) {
+        const ED = (0, CD.h)("inventory", PD.A),
+          aD = (0, cD.useRef)(!1);
+        null === ED ? aD.current = !1 : !aD.current && (0, PD.D)(DD, ED) && (aD.current = !0);
+        const mD = aD.current ? ED : null;
+        return (0, cD.useMemo)((() => (0, PD.N)(DD, mD)), [DD, mD])
+      }(ED), uD = function(DD) {
+        var ED, aD;
+        const mD = (0, VE.g)((0, yD.p)(), sD.p.SHOP),
+          [kD, TD] = (0, cD.useState)([]),
+          vD = (0, cD.useRef)({}),
+          nD = (0, cD.useRef)({}),
+          ID = (0, cD.useRef)(0);
+        (0, cD.useEffect)((() => {
+          let ED = !1;
+          for (const cD of PD.d) {
+            const kD = DD[cD],
+              TD = vD.current[cD];
+            var aD;
+            if (vD.current[cD] = kD, void 0 !== TD && kD > TD && !mD) nD.current[cD] = (null !== (aD = nD.current[cD]) && void 0 !== aD ? aD : 0) + kD - TD, ED = !0
           }
-          xm && (window.clearTimeout(Km.current), Km.current = window.setTimeout((() => {
-            const mm = performance.now(),
-              xm = om.b.flatMap((xm => {
-                var Qm;
-                const am = null !== (Qm = Ym.current[xm]) && void 0 !== Qm ? Qm : 0;
-                return am > 0 ? [{
-                  id: Zx++,
-                  currency: xm,
-                  amount: am,
-                  until: mm + 1200
+          ED && (window.clearTimeout(ID.current), ID.current = window.setTimeout((() => {
+            const DD = performance.now(),
+              ED = PD.d.flatMap((ED => {
+                var aD;
+                const cD = null !== (aD = nD.current[ED]) && void 0 !== aD ? aD : 0;
+                return cD > 0 ? [{
+                  id: ME++,
+                  currency: ED,
+                  amount: cD,
+                  until: DD + 1200
                 }] : []
               }));
-            Ym.current = {}, nm((Qm => [...Qm.filter((xm => {
+            nD.current = {}, TD((aD => [...aD.filter((ED => {
               let {
-                until: Qm
-              } = xm;
-              return Qm > mm
-            })), ...xm]))
+                until: aD
+              } = ED;
+              return aD > DD
+            })), ...ED]))
           }), 600))
-        }), [mm, Xm]), (0, am.useEffect)((() => () => {
-          window.clearTimeout(Km.current)
+        }), [DD, mD]), (0, cD.useEffect)((() => () => {
+          window.clearTimeout(ID.current)
         }), []);
-        const ym = performance.now(),
-          Fm = Om.filter((mm => {
+        const uD = performance.now(),
+          SD = kD.filter((DD => {
             let {
-              until: xm
-            } = mm;
-            return xm > ym
+              until: ED
+            } = DD;
+            return ED > uD
           }));
-        return (0, Jx.d)(null !== (xm = null === (Qm = Fm[0]) || void 0 === Qm ? void 0 : Qm.until) && void 0 !== xm ? xm : 0), Fm
-      }((0, am.useMemo)((() => (0, om.C)(xm, null)), [xm]));
-      return (0, Sm.jsxs)(Sm.Fragment, {
-        children: [(0, Sm.jsx)("span", {
-          ref: nm,
+        return (0, WE.b)(null !== (ED = null === (aD = SD[0]) || void 0 === aD ? void 0 : aD.until) && void 0 !== ED ? ED : 0), SD
+      }((0, cD.useMemo)((() => (0, PD.N)(ED, null)), [ED]));
+      return (0, ND.jsxs)(ND.Fragment, {
+        children: [(0, ND.jsx)("span", {
+          ref: TD,
           className: "BedwarsWalletReach"
-        }), (0, Sm.jsx)("div", {
-          ref: Xm,
-          className: Ym()("BedwarsWallet", {
-            AboveBars: gm
+        }), (0, ND.jsx)("div", {
+          ref: mD,
+          className: nD()("BedwarsWallet", {
+            AboveBars: vD
           }),
-          children: om.b.map((mm => {
-            const xm = Km[mm];
-            return (0, Sm.jsxs)(mx.e, {
+          children: PD.d.map((DD => {
+            const ED = ID[DD];
+            return (0, ND.jsxs)(dD.c, {
               level: 3,
               surface: "hud",
-              className: Ym()("BedwarsWalletChip", {
-                Zero: 0 === xm
+              className: nD()("BedwarsWalletChip", {
+                Zero: 0 === ED
               }),
-              children: [(0, Sm.jsx)("span", {
+              children: [(0, ND.jsx)("span", {
                 className: "BedwarsWalletIcon",
-                children: (0, Sm.jsx)(Am.d, {
-                  itemName: mm,
+                children: (0, ND.jsx)(wD.e, {
+                  itemName: DD,
                   amount: 0
                 })
-              }), (0, Sm.jsx)("span", {
+              }), (0, ND.jsx)("span", {
                 className: "BedwarsWalletAmount SmallTextBold",
-                children: xm
-              }), ym.filter((xm => xm.currency === mm)).map((mm => (0, Sm.jsx)("span", {
+                children: ED
+              }), uD.filter((ED => ED.currency === DD)).map((DD => (0, ND.jsx)("span", {
                 className: "BedwarsWalletFloater SmallTextBold",
-                children: `+${mm.amount}`
-              }, mm.id)))]
-            }, mm)
+                children: `+${DD.amount}`
+              }, DD.id)))]
+            }, DD)
           }))
         })]
       })
     }
-    var Sx = Qm(42815),
-      Tx = Qm(65916);
-    const rx = {
+    var NE = aD(43168),
+      GE = aD(66349);
+    const tE = {
       shown: null,
       waiting: []
     };
 
-    function dx(mm) {
-      if (mm.length <= 4) return mm;
-      const xm = mm.reduce(((mm, xm) => xm.at < mm.at ? xm : mm));
-      return mm.filter((mm => mm !== xm))
+    function KE(DD) {
+      if (DD.length <= 4) return DD;
+      const ED = DD.reduce(((DD, ED) => ED.at < DD.at ? ED : DD));
+      return DD.filter((DD => DD !== ED))
     }
-    let sx = 1;
+    let HE = 1;
 
-    function Gx(mm, xm) {
-      var Qm, Xm;
+    function QE(DD, ED) {
+      var aD, mD;
       const {
-        t: Om
-      } = (0, Pm.A)(), nm = (0, Jm.q)(), gm = (0, Jm.i)(), [Ym, cm] = (0, am.useState)(rx), Km = (0, am.useRef)(0), ym = (0, am.useRef)(0);
-      (0, am.useEffect)((() => {
-        if (xm) return () => {
-          ym.current = performance.now()
+        t: kD
+      } = (0, eD.H)(), TD = (0, WD.o)(), vD = (0, WD.l)(), [nD, sD] = (0, cD.useState)(tE), ID = (0, cD.useRef)(0), uD = (0, cD.useRef)(0);
+      (0, cD.useEffect)((() => {
+        if (ED) return () => {
+          uD.current = performance.now()
         }
-      }), [xm]);
-      const [, em] = (0, am.useReducer)((mm => mm + 1), 0), [Fm, Vm] = (0, am.useState)(new Map), [Dm, um] = (0, am.useState)(null), [tm, Am] = (0, am.useState)(null), Zm = (0, am.useRef)(null);
-      Zm.current ??= fx(mm.get("hud"));
-      const km = mm => {
-        const xm = performance.now();
-        cm((Qm => function(mm, xm) {
+      }), [ED]);
+      const [, yD] = (0, cD.useReducer)((DD => DD + 1), 0), [SD, FD] = (0, cD.useState)(new Map), [jD, VD] = (0, cD.useState)(null), [bD, wD] = (0, cD.useState)(null), MD = (0, cD.useRef)(null);
+      MD.current ??= rE(DD.get("hud"));
+      const AD = DD => {
+        const ED = performance.now();
+        sD((aD => function(DD, ED) {
           return {
-            ...mm,
-            waiting: dx([...mm.waiting, xm])
+            ...DD,
+            waiting: KE([...DD.waiting, ED])
           }
-        }(Qm, {
-          ...mm,
-          id: sx++,
-          at: xm
+        }(aD, {
+          ...DD,
+          id: HE++,
+          at: ED
         })))
       };
-      (0, Sx.c)((() => {
-        const mm = performance.now(),
-          xm = Km.current <= mm;
-        Km.current = mm + 4e3, xm && em()
+      (0, NE.b)((() => {
+        const DD = performance.now(),
+          ED = ID.current <= DD;
+        ID.current = DD + 4e3, ED && yD()
       }));
-      const Sm = mm => {
-          Vm((xm => new Map(xm).set(mm, performance.now() + 1600)))
+      const ND = DD => {
+          FD((ED => new Map(ED).set(DD, performance.now() + 1600)))
         },
-        rm = (0, am.useRef)(null);
-      (0, bm.c)("localPlayerAliveSet", (xm => {
-        var Qm;
-        if (!xm) return void(rm.current ??= performance.now());
-        const am = mm.get("death"),
-          Xm = rm.current;
-        if (rm.current = null, null === Xm || !am || !(0, Tx.e)(am.at, Xm)) return;
-        const [, gm, Ym, ym, em, Fm, , , bm] = am.wire;
-        if (bm || "match" !== (null === (Qm = mm.get("hud").wire) || void 0 === Qm ? void 0 : Qm[0])) return;
-        const Vm = "player" === gm && "" !== Ym,
-          Dm = {
-            id: sx++,
+        tD = (0, cD.useRef)(null);
+      (0, CD.e)("localPlayerAliveSet", (ED => {
+        var aD;
+        if (!ED) return void(tD.current ??= performance.now());
+        const cD = DD.get("death"),
+          mD = tD.current;
+        if (tD.current = null, null === mD || !cD || !(0, GE.c)(cD.at, mD)) return;
+        const [, vD, nD, uD, yD, SD, , , CD] = cD.wire;
+        if (CD || "match" !== (null === (aD = DD.get("hud").wire) || void 0 === aD ? void 0 : aD[0])) return;
+        const FD = "player" === vD && "" !== nD,
+          jD = {
+            id: HE++,
             at: performance.now(),
-            accent: Vm ? {
-              team: em
+            accent: FD ? {
+              team: yD
             } : {
               tone: "Red"
             },
-            iconItem: Vm && "" !== Fm ? Fm : null,
+            iconItem: FD && "" !== SD ? SD : null,
             icon: "skull",
-            title: Vm ? Om("respawnPage:killedBy", {
-              name: nm(ym)
-            }) : dm(Om, gm),
-            sub: Vm ? Fm : "" === ym ? "" : Om(`${Tm}lastHitBy`, {
-              name: nm(ym)
+            title: FD ? kD("respawnPage:killedBy", {
+              name: TD(uD)
+            }) : KD(kD, vD),
+            sub: FD ? SD : "" === uD ? "" : kD(`${GD}lastHitBy`, {
+              name: TD(uD)
             })
           };
-        Km.current = 0, cm((mm => function(mm, xm) {
+        ID.current = 0, sD((DD => function(DD, ED) {
           return {
             shown: {
-              toast: xm,
-              until: xm.at + 3e3
+              toast: ED,
+              until: ED.at + 3e3
             },
-            waiting: mm.waiting
+            waiting: DD.waiting
           }
-        }(mm, Dm)))
-      })), (0, Lm.d)(lm("bedDestroyed"), (mm => {
-        if (!mm) return;
-        const [, xm, Qm, , am, , Xm] = mm.wire;
-        Xm ? um({
+        }(DD, jD)))
+      })), (0, pD.e)(iD("bedDestroyed"), (DD => {
+        if (!DD) return;
+        const [, ED, aD, , cD, , mD] = DD.wire;
+        mD ? VD({
           until: performance.now() + 2500,
-          value: mm.seq
-        }) : (Sm(xm), "phase" !== Qm && km({
+          value: DD.seq
+        }) : (ND(ED), "phase" !== aD && AD({
           accent: {
-            team: xm
+            team: ED
           },
-          iconItem: (0, om.d)(xm),
-          title: Om(`${om.c}bedDestroyed`, {
-            team: (0, om.g)(Om, xm)
+          iconItem: (0, PD.k)(ED),
+          title: kD(`${PD.g}bedDestroyed`, {
+            team: (0, PD.q)(kD, ED)
           }),
-          sub: "" === am ? "" : Om(`${om.c}byPlayer`, {
-            name: nm(am)
+          sub: "" === cD ? "" : kD(`${PD.g}byPlayer`, {
+            name: TD(cD)
           })
         }))
-      })), (0, Lm.d)(lm("teamEliminated"), (xm => {
-        var Qm;
-        const am = null === (Qm = mm.get("hud").wire) || void 0 === Qm ? void 0 : Qm[3];
-        if (!xm || xm.wire[1] === am) return;
-        const Xm = xm.wire[1];
-        Sm(Xm), km({
+      })), (0, pD.e)(iD("teamEliminated"), (ED => {
+        var aD;
+        const cD = null === (aD = DD.get("hud").wire) || void 0 === aD ? void 0 : aD[3];
+        if (!ED || ED.wire[1] === cD) return;
+        const mD = ED.wire[1];
+        ND(mD), AD({
           accent: {
-            team: Xm
+            team: mD
           },
-          iconItem: (0, om.d)(Xm),
-          title: Om(`${om.c}teamEliminated`, {
-            team: (0, om.g)(Om, Xm)
+          iconItem: (0, PD.k)(mD),
+          title: kD(`${PD.g}teamEliminated`, {
+            team: (0, PD.q)(kD, mD)
           }),
           sub: ""
         })
-      })), (0, Lm.d)(lm("finalKills"), (mm => {
-        const xm = mm.at(-1);
-        xm && xm.wire[1] === gm && Am({
+      })), (0, pD.e)(iD("finalKills"), (DD => {
+        const ED = DD.at(-1);
+        ED && ED.wire[1] === vD && wD({
           until: performance.now() + 1800,
           value: {
-            id: xm.seq,
-            victimName: nm(xm.wire[5])
+            id: ED.seq,
+            victimName: TD(ED.wire[5])
           }
         })
-      })), (0, Lm.d)(lm("upgrade"), (mm => {
-        if (!mm) return;
-        const [, xm, Qm, am, Xm] = mm.wire;
-        if (xm === gm) return;
-        const Ym = (0, om.k)(Om, am, Xm);
-        km({
+      })), (0, pD.e)(iD("upgrade"), (DD => {
+        if (!DD) return;
+        const [, ED, aD, cD, mD] = DD.wire;
+        if (ED === vD) return;
+        const nD = (0, PD.w)(kD, cD, mD);
+        AD({
           accent: {
             tone: "Cyan"
           },
           iconItem: null,
-          title: "" === xm ? Om(`${om.c}upgradeFree`, {
-            upgrade: Ym
-          }) : Om(`${om.c}upgradeBought`, {
-            name: nm(Qm),
-            upgrade: Ym
+          title: "" === ED ? kD(`${PD.g}upgradeFree`, {
+            upgrade: nD
+          }) : kD(`${PD.g}upgradeBought`, {
+            name: TD(aD),
+            upgrade: nD
           }),
           sub: ""
         })
-      })), (0, Lm.d)(lm("hud"), (mm => {
-        var xm;
-        const Qm = fx(mm),
-          am = performance.now();
-        if ("match" === (null === (xm = mm.wire) || void 0 === xm ? void 0 : xm[0]))
-          for (const [nm, gm] of null !== (Xm = Zm.current) && void 0 !== Xm ? Xm : []) {
-            var Xm;
-            !Qm.has(nm) && gm <= am + 2e3 && km({
+      })), (0, pD.e)(iD("hud"), (DD => {
+        var ED;
+        const aD = rE(DD),
+          cD = performance.now();
+        if ("match" === (null === (ED = DD.wire) || void 0 === ED ? void 0 : ED[0]))
+          for (const [TD, vD] of null !== (mD = MD.current) && void 0 !== mD ? mD : []) {
+            var mD;
+            !aD.has(TD) && vD <= cD + 2e3 && AD({
               accent: {
-                tone: "bedsGone" === nm ? "Red" : "Cyan"
+                tone: "bedsGone" === TD ? "Red" : "Cyan"
               },
-              iconItem: (0, om.t)(nm),
-              title: (0, om.f)(Om, nm),
-              sub: Om(`${om.c}phaseReached_${nm}`)
+              iconItem: (0, PD.H)(TD),
+              title: (0, PD.o)(kD, TD),
+              sub: kD(`${PD.g}phaseReached_${TD}`)
             })
           }
-        Zm.current = Qm
+        MD.current = aD
       }));
-      const sm = performance.now(),
-        Gm = Km.current > sm,
-        fm = Gm || xm,
+      const HD = performance.now(),
+        QD = ID.current > HD,
+        rD = QD || ED,
         {
-          shown: hm
-        } = Ym,
-        Um = null !== hm && hm.until > sm;
-      (0, am.useEffect)((() => {
-        const mm = performance.now();
-        cm((Qm => function(mm, xm, Qm) {
+          shown: qD
+        } = nD,
+        BD = null !== qD && qD.until > HD;
+      (0, cD.useEffect)((() => {
+        const DD = performance.now();
+        sD((aD => function(DD, ED, aD) {
           const {
-            shown: am,
-            waiting: Xm
-          } = mm, Om = null !== am && am.until > xm;
-          if (Qm > xm) return Om ? {
+            shown: cD,
+            waiting: mD
+          } = DD, kD = null !== cD && cD.until > ED;
+          if (aD > ED) return kD ? {
             shown: null,
-            waiting: dx([am.toast, ...Xm])
-          } : mm;
-          if (Om) return mm;
-          const nm = Xm.filter((mm => {
+            waiting: KE([cD.toast, ...mD])
+          } : DD;
+          if (kD) return DD;
+          const TD = mD.filter((DD => {
             let {
-              at: am
-            } = mm;
-            return xm - Math.max(am, Qm) < 15e3
+              at: cD
+            } = DD;
+            return ED - Math.max(cD, aD) < 15e3
           }));
-          if (0 === nm.length) return null === am && 0 === Xm.length ? mm : rx;
-          const [gm, ...Ym] = nm;
+          if (0 === TD.length) return null === cD && 0 === mD.length ? DD : tE;
+          const [vD, ...nD] = TD;
           return {
             shown: {
-              toast: gm,
-              until: xm + (Ym.length > 0 ? 2e3 : 3e3)
+              toast: vD,
+              until: ED + (nD.length > 0 ? 2e3 : 3e3)
             },
-            waiting: Ym
+            waiting: nD
           }
-        }(Qm, mm, xm ? 1 / 0 : Math.max(Km.current, ym.current))))
-      }), [Ym, Um, Gm, xm]);
-      const Nm = new Map([...Fm].filter((mm => {
-          let [, xm] = mm;
-          return xm > sm
+        }(aD, DD, ED ? 1 / 0 : Math.max(ID.current, uD.current))))
+      }), [nD, BD, QD, ED]);
+      const JD = new Map([...SD].filter((DD => {
+          let [, ED] = DD;
+          return ED > HD
         }))),
-        wm = [Um ? hm.until : 0, ...Nm.values(), null !== (Qm = null === Dm || void 0 === Dm ? void 0 : Dm.until) && void 0 !== Qm ? Qm : 0, null !== (Xm = null === tm || void 0 === tm ? void 0 : tm.until) && void 0 !== Xm ? Xm : 0, Gm && Ym.waiting.length > 0 ? Km.current : 0].filter((mm => mm > sm));
-      return (0, Jx.d)(wm.length > 0 ? Math.min(...wm) : 0), {
-        toast: Um && !fm ? hm.toast : null,
-        flashes: Nm,
-        bedLost: Dm && Dm.until > sm ? Dm.value : null,
-        stamp: tm && tm.until > sm ? tm.value : null
+        RD = [BD ? qD.until : 0, ...JD.values(), null !== (aD = null === jD || void 0 === jD ? void 0 : jD.until) && void 0 !== aD ? aD : 0, null !== (mD = null === bD || void 0 === bD ? void 0 : bD.until) && void 0 !== mD ? mD : 0, QD && nD.waiting.length > 0 ? ID.current : 0].filter((DD => DD > HD));
+      return (0, WE.b)(RD.length > 0 ? Math.min(...RD) : 0), {
+        toast: BD && !rD ? qD.toast : null,
+        flashes: JD,
+        bedLost: jD && jD.until > HD ? jD.value : null,
+        stamp: bD && bD.until > HD ? bD.value : null
       }
     }
 
-    function fx(mm) {
-      var xm, Qm;
-      return new Map((null !== (xm = null === (Qm = mm.wire) || void 0 === Qm ? void 0 : Qm[6]) && void 0 !== xm ? xm : []).map(((xm, Qm) => {
-        let [am] = xm;
-        return [am, mm.scheduleAt[Qm]]
+    function rE(DD) {
+      var ED, aD;
+      return new Map((null !== (ED = null === (aD = DD.wire) || void 0 === aD ? void 0 : aD[6]) && void 0 !== ED ? ED : []).map(((ED, aD) => {
+        let [cD] = ED;
+        return [cD, DD.scheduleAt[aD]]
       })))
     }
 
-    function hx(mm) {
+    function qE(DD) {
       let {
-        store: xm,
-        mode: Qm
-      } = mm;
-      const Xm = (0, km.f)(xm, "hud"),
-        Om = (0, Jm.m)(),
-        [nm, gm] = (0, am.useState)(!1),
-        Ym = Gx(xm, nm),
+        store: ED,
+        mode: aD
+      } = DD;
+      const mD = (0, AD.f)(ED, "hud"),
+        kD = (0, WD.m)(),
+        [TD, vD] = (0, cD.useState)(!1),
+        nD = QE(ED, TD),
         {
-          t: cm
-        } = (0, Pm.A)();
-      ! function(mm, xm) {
-        (0, am.useEffect)((() => (0, Cm.y)({
-          mark: (Qm, am) => function(mm, xm, Qm, am) {
-            const Xm = null === xm.victim.id ? (0, om.x)(xm.withItem) : null;
-            if (null !== Xm) return {
+          t: sD
+        } = (0, eD.H)();
+      ! function(DD, ED) {
+        (0, cD.useEffect)((() => (0, gD.z)({
+          mark: (aD, cD) => function(DD, ED, aD, cD) {
+            const mD = null === ED.victim.id ? (0, PD.I)(ED.withItem) : null;
+            if (null !== mD) return {
               tag: null,
               className: "BedwarsBedRow",
-              victimName: am(`${om.c}bedRow`, {
-                team: (0, om.g)(am, Xm)
+              victimName: cD(`${PD.g}bedRow`, {
+                team: (0, PD.q)(cD, mD)
               })
             };
-            const Om = xm.killer.id !== xm.victim.id && mm.get("leaderboard").some((mm => {
-              let [Qm] = mm;
-              return Qm === xm.killer.id
+            const kD = ED.killer.id !== ED.victim.id && DD.get("leaderboard").some((DD => {
+              let [aD] = DD;
+              return aD === ED.killer.id
             }));
-            return mm.get("finalKills").some((mm => {
+            return DD.get("finalKills").some((DD => {
               let {
-                at: am,
-                wire: Xm
-              } = mm;
-              return Xm[4] === xm.victim.id && (!Om || Xm[1] === xm.killer.id) && Math.abs(am - Qm) < 1e3
+                at: cD,
+                wire: mD
+              } = DD;
+              return mD[4] === ED.victim.id && (!kD || mD[1] === ED.killer.id) && Math.abs(cD - aD) < 1e3
             })) ? {
-              tag: am(`${om.c}finalTag`),
+              tag: cD(`${PD.g}finalTag`),
               className: null,
               victimName: null
             } : null
-          }(mm, Qm, am, xm)
-        })), [mm, xm]), (0, Lm.d)(lm("finalKills"), Cm.s)
-      }(xm, cm);
-      const Km = Xm.wire;
-      if (!Km || "match" !== Km[0] || Om) return null;
-      const ym = Km[4];
-      return (0, Sm.jsxs)("div", {
+          }(DD, aD, cD, ED)
+        })), [DD, ED]), (0, pD.e)(iD("finalKills"), gD.u)
+      }(ED, sD);
+      const ID = mD.wire;
+      if (!ID || "match" !== ID[0] || kD) return null;
+      const uD = ID[4];
+      return (0, ND.jsxs)("div", {
         className: "BedwarsHud",
-        children: [(0, Sm.jsx)(Kx, {
-          hud: Xm,
-          wire: Km,
-          moments: Ym,
-          matchEvents: Qm.matchEvents,
-          onToastsUnder: gm
-        }), !ym && (0, Sm.jsxs)(Sm.Fragment, {
-          children: [Qm.wallet && (0, Sm.jsx)(kx, {}), (0, Sm.jsx)(vx, {
-            moments: Ym
+        children: [(0, ND.jsx)(IE, {
+          hud: mD,
+          wire: ID,
+          moments: nD,
+          matchEvents: aD.matchEvents,
+          onToastsUnder: vD
+        }), !uD && (0, ND.jsxs)(ND.Fragment, {
+          children: [aD.wallet && (0, ND.jsx)(AE, {}), (0, ND.jsx)(nE, {
+            moments: nD
           })]
         })]
       })
     }
-    var Ux = Qm(65924),
-      Nx = Qm(39970),
-      wx = Qm(65926);
+    var BE = aD(66356),
+      JE = aD(40306),
+      RE = aD(66362);
 
-    function Ix(mm) {
-      var xm;
+    function XE(DD) {
+      var ED;
       let {
-        store: Qm,
-        state: am,
-        noTierLossKey: Xm
-      } = mm;
+        store: aD,
+        state: cD,
+        noTierLossKey: mD
+      } = DD;
       const {
-        t: Om
-      } = (0, Pm.A)(), nm = (0, Jm.q)(), gm = (0, Tx.h)((0, km.f)(Qm, "death"), am.alive), cm = (0, km.f)(Qm, "hud").wire, Km = Gm(Qm);
-      (0, Nx.e)(am.showing);
-      const [, ym = "other", em = "", Fm = "", bm = "", Vm = "", Dm = []] = null !== gm && void 0 !== gm ? gm : [], um = "player" === ym && "" !== em, tm = null === cm || void 0 === cm || null === (xm = cm[5].find((mm => {
-        let [xm] = mm;
-        return xm === cm[3]
-      }))) || void 0 === xm ? void 0 : xm[1], Zm = um && (0, Sm.jsxs)(Sm.Fragment, {
-        children: [Vm && (0, Sm.jsxs)(Sm.Fragment, {
-          children: [(0, Sm.jsx)("span", {
+        t: kD
+      } = (0, eD.H)(), TD = (0, WD.o)(), vD = (0, GE.d)((0, AD.f)(aD, "death"), cD.alive), sD = (0, AD.f)(aD, "hud").wire, ID = QD(aD);
+      (0, JE.d)(cD.showing);
+      const [, uD = "other", yD = "", SD = "", CD = "", FD = "", jD = []] = null !== vD && void 0 !== vD ? vD : [], VD = "player" === uD && "" !== yD, bD = null === sD || void 0 === sD || null === (ED = sD[5].find((DD => {
+        let [ED] = DD;
+        return ED === sD[3]
+      }))) || void 0 === ED ? void 0 : ED[1], MD = VD && (0, ND.jsxs)(ND.Fragment, {
+        children: [FD && (0, ND.jsxs)(ND.Fragment, {
+          children: [(0, ND.jsx)("span", {
             className: "BedwarsDeathItem",
-            children: (0, Sm.jsx)(Am.d, {
-              itemName: Vm,
+            children: (0, ND.jsx)(wD.e, {
+              itemName: FD,
               amount: 0
             })
-          }), (0, Sm.jsx)("span", {
+          }), (0, ND.jsx)("span", {
             className: "BedwarsDeathWeapon",
-            children: Vm
-          }), (0, Sm.jsx)("span", {
+            children: FD
+          }), (0, ND.jsx)("span", {
             children: "\xb7"
           })]
-        }), (0, Sm.jsx)(hm, {
-          team: bm
-        }), (0, Sm.jsx)("span", {
-          children: (0, om.g)(Om, bm)
+        }), (0, ND.jsx)(qD, {
+          team: CD
+        }), (0, ND.jsx)("span", {
+          children: (0, PD.q)(kD, CD)
         })]
-      }), rm = !um && "" !== Fm && Om(`${Tm}lastHitBy`, {
-        name: nm(Fm)
+      }), tD = !VD && "" !== SD && kD(`${GD}lastHitBy`, {
+        name: TD(SD)
       });
-      return (0, Sm.jsxs)("div", {
+      return (0, ND.jsxs)("div", {
         className: "BedwarsDeathCard MatchDeathCard",
-        style: um ? (0, om.i)(bm) : void 0,
-        children: [Km && (0, Sm.jsx)(mx.e, {
+        style: VD ? (0, PD.s)(CD) : void 0,
+        children: [ID && (0, ND.jsx)(dD.c, {
           level: 3,
           surface: "panel",
           className: "BedwarsDeathResult",
-          children: (0, Sm.jsx)(fm, {
-            result: Km
+          children: (0, ND.jsx)(rD, {
+            result: ID
           })
-        }), (0, Sm.jsx)(wx.c, {
-          killerId: um ? em : null,
-          eyebrow: um && Om(`${Tm}killedBy`),
-          title: um ? nm(Fm) : dm(Om, ym),
-          detail: Zm || rm,
-          state: am
-        }), (0, Sm.jsxs)("div", {
+        }), (0, ND.jsx)(RE.c, {
+          killerId: VD ? yD : null,
+          eyebrow: VD && kD(`${GD}killedBy`),
+          title: VD ? TD(SD) : KD(kD, uD),
+          detail: MD || tD,
+          state: cD
+        }), (0, ND.jsxs)("div", {
           className: "BedwarsDeathLife",
-          children: [cm && tm && (0, Sm.jsxs)(mx.e, {
+          children: [sD && bD && (0, ND.jsxs)(dD.c, {
             as: "span",
             level: 3,
             surface: "card",
-            className: Ym()("BedwarsDeathChip SmallTextBold", "gone" === tm ? "Bad" : "Good"),
-            children: [(0, Sm.jsx)(hm, {
-              team: cm[3],
-              gone: "gone" === tm
-            }), Om("gone" === tm ? `${Tm}bedGoneLastLife` : `${Tm}bedSafe`)]
-          }), gm && Dm.map((mm => (0, Sm.jsx)(Ex, {
-            loss: mm
-          }, mm[0]))), gm && 0 === Dm.length && (0, Sm.jsx)(mx.e, {
+            className: nD()("BedwarsDeathChip SmallTextBold", "gone" === bD ? "Bad" : "Good"),
+            children: [(0, ND.jsx)(qD, {
+              team: sD[3],
+              gone: "gone" === bD
+            }), kD("gone" === bD ? `${GD}bedGoneLastLife` : `${GD}bedSafe`)]
+          }), vD && jD.map((DD => (0, ND.jsx)(oE, {
+            loss: DD
+          }, DD[0]))), vD && 0 === jD.length && (0, ND.jsx)(dD.c, {
             as: "span",
             level: 3,
             surface: "card",
             className: "BedwarsDeathChip SmallTextBold Dim",
-            children: Om(`${Tm}${Xm}`)
+            children: kD(`${GD}${mD}`)
           })]
-        }), (0, Sm.jsx)("div", {
+        }), (0, ND.jsx)("div", {
           className: "BedwarsDeathStatus FullyFancyText",
-          children: am.status
+          children: cD.status
         })]
       })
     }
 
-    function Ex(mm) {
+    function oE(DD) {
       let {
-        loss: [xm, Qm, am]
-      } = mm;
+        loss: [ED, aD, cD]
+      } = DD;
       const {
-        t: Xm
-      } = (0, Pm.A)();
-      return (0, Sm.jsxs)(mx.e, {
+        t: mD
+      } = (0, eD.H)();
+      return (0, ND.jsxs)(dD.c, {
         as: "span",
         level: 3,
         surface: "card",
         className: "BedwarsDeathChip SmallTextBold",
-        children: ["" !== am && (0, Sm.jsx)("span", {
+        children: ["" !== cD && (0, ND.jsx)("span", {
           className: "BedwarsDeathItem",
-          children: (0, Sm.jsx)(Am.d, {
-            itemName: `${am} ${xm}`,
+          children: (0, ND.jsx)(wD.e, {
+            itemName: `${cD} ${ED}`,
             amount: 0
           })
-        }), Xm(`${Tm}tool_${xm}`), ": ", (0, Sm.jsx)("s", {
-          children: Qm
-        }), "" !== am && ` \u2192 ${am}`]
+        }), mD(`${GD}tool_${ED}`), ": ", (0, ND.jsx)("s", {
+          children: aD
+        }), "" !== cD && ` \u2192 ${cD}`]
       })
     }
 
-    function Bx(mm) {
-      var xm;
+    function LE(DD) {
+      var ED;
       let {
-        store: Qm,
-        actions: Xm,
-        showing: Om
-      } = mm;
+        store: aD,
+        actions: mD,
+        showing: kD
+      } = DD;
       const {
-        t: nm
-      } = (0, Pm.A)(), gm = (0, km.f)(Qm, "hud").wire, Ym = (0, km.f)(Qm, "eliminations"), cm = (0, km.f)(Qm, "leaderboard"), Km = Gm(Qm), ym = (0, Jm.i)(), [em, Fm] = (0, am.useState)(null);
-      (0, am.useLayoutEffect)((() => {
-        const mm = null === em || void 0 === em ? void 0 : em.parentElement;
-        if (!em || !mm) return;
-        const xm = () => {
-          mm.style.setProperty("--bwCardWidth", `${em.offsetWidth+1}px`);
-          const xm = [...mm.querySelectorAll(".RespawnActionLabel")].some((mm => mm.offsetHeight > 1.6 * parseFloat(getComputedStyle(mm).fontSize)));
-          mm.classList.toggle("BedwarsEliminatedWrapped", xm)
+        t: TD
+      } = (0, eD.H)(), vD = (0, AD.f)(aD, "hud").wire, nD = (0, AD.f)(aD, "eliminations"), sD = (0, AD.f)(aD, "leaderboard"), ID = QD(aD), uD = (0, WD.l)(), [yD, SD] = (0, cD.useState)(null);
+      (0, cD.useLayoutEffect)((() => {
+        const DD = null === yD || void 0 === yD ? void 0 : yD.parentElement;
+        if (!yD || !DD) return;
+        const ED = () => {
+          DD.style.setProperty("--bwCardWidth", `${yD.offsetWidth+1}px`);
+          const ED = [...DD.querySelectorAll(".RespawnActionLabel")].some((DD => DD.offsetHeight > 1.6 * parseFloat(getComputedStyle(DD).fontSize)));
+          DD.classList.toggle("BedwarsEliminatedWrapped", ED)
         };
-        xm();
-        const Qm = new ResizeObserver(xm);
-        Qm.observe(em), Qm.observe(mm);
-        const am = mm.querySelector(".BedwarsEliminatedActions");
-        return am && Qm.observe(am), () => {
-          Qm.disconnect()
+        ED();
+        const aD = new ResizeObserver(ED);
+        aD.observe(yD), aD.observe(DD);
+        const cD = DD.querySelector(".BedwarsEliminatedActions");
+        return cD && aD.observe(cD), () => {
+          aD.disconnect()
         }
-      }), [em]);
-      const bm = null !== gm && (null !== Km || "match" === gm[0] && gm[4]) && "" !== gm[3];
-      if ((0, Nx.e)(Om && bm), !gm || !bm) return (0, Sm.jsx)(Sm.Fragment, {
-        children: Xm
+      }), [yD]);
+      const CD = null !== vD && (null !== ID || "match" === vD[0] && vD[4]) && "" !== vD[3];
+      if ((0, JE.d)(kD && CD), !vD || !CD) return (0, ND.jsx)(ND.Fragment, {
+        children: mD
       });
-      const Dm = gm[3],
-        um = null === (xm = Ym.find((mm => mm.wire[1] === Dm))) || void 0 === xm ? void 0 : xm.wire,
-        tm = cm.find((mm => mm[0] === ym));
-      return (0, Sm.jsxs)("div", {
+      const jD = vD[3],
+        VD = null === (ED = nD.find((DD => DD.wire[1] === jD))) || void 0 === ED ? void 0 : ED.wire,
+        bD = sD.find((DD => DD[0] === uD));
+      return (0, ND.jsxs)("div", {
         className: "BedwarsEliminated",
-        children: [(0, Sm.jsxs)(mx.e, {
+        children: [(0, ND.jsxs)(dD.c, {
           level: 3,
           surface: "panel",
-          ref: Fm,
+          ref: SD,
           className: "BedwarsEliminatedCard",
-          children: [Km && (0, Sm.jsx)(fm, {
-            result: Km
-          }), !Km && (0, Sm.jsxs)(Sm.Fragment, {
-            children: [(0, Sm.jsxs)("div", {
+          children: [ID && (0, ND.jsx)(rD, {
+            result: ID
+          }), !ID && (0, ND.jsxs)(ND.Fragment, {
+            children: [(0, ND.jsxs)("div", {
               className: "BedwarsEliminatedTitle FullyFancyText",
-              children: [(0, Sm.jsx)(Vm.d, {
+              children: [(0, ND.jsx)(FD.e, {
                 name: "skull"
-              }), nm(`${Tm}eliminated`)]
-            }), (0, Sm.jsxs)("div", {
+              }), TD(`${GD}eliminated`)]
+            }), (0, ND.jsxs)("div", {
               className: "BedwarsEliminatedPlace FullyFancyText",
-              children: [um && (0, Sm.jsxs)(Sm.Fragment, {
-                children: ["#", um[2], " ", (0, Sm.jsx)("span", {
-                  children: nm(`${Tm}ofTeams`, {
-                    teams: String(um[3])
+              children: [VD && (0, ND.jsxs)(ND.Fragment, {
+                children: ["#", VD[2], " ", (0, ND.jsx)("span", {
+                  children: TD(`${GD}ofTeams`, {
+                    teams: String(VD[3])
                   })
                 })]
-              }), !um && (0, Sm.jsx)("span", {
-                children: nm(`${Tm}teamPlaysOn`)
+              }), !VD && (0, ND.jsx)("span", {
+                children: TD(`${GD}teamPlaysOn`)
               })]
             })]
-          }), tm && (0, Sm.jsxs)("div", {
+          }), bD && (0, ND.jsxs)("div", {
             className: "BedwarsEliminatedStats",
-            children: [(0, Sm.jsx)(Jm.g, {
+            children: [(0, ND.jsx)(WD.j, {
               surface: "card",
-              value: String(tm[4]),
-              label: nm(`${Tm}finalKills`)
-            }), (0, Sm.jsx)(Jm.g, {
+              value: String(bD[4]),
+              label: TD(`${GD}finalKills`)
+            }), (0, ND.jsx)(WD.j, {
               surface: "card",
-              value: String(tm[5]),
-              label: nm(`${Tm}bedsBroken`)
-            }), (0, Sm.jsx)(Jm.g, {
+              value: String(bD[5]),
+              label: TD(`${GD}bedsBroken`)
+            }), (0, ND.jsx)(WD.j, {
               surface: "card",
-              value: String(tm[3]),
-              label: nm(`${Tm}kills`)
+              value: String(bD[3]),
+              label: TD(`${GD}kills`)
             })]
           })]
-        }), (0, Sm.jsx)("div", {
+        }), (0, ND.jsx)("div", {
           className: "BedwarsEliminatedActions",
-          children: Xm
+          children: mD
         })]
       })
     }
-    var px = Qm(3129),
-      lx = Qm(39960),
-      Mx = Qm(7317),
-      ix = Qm(42772),
-      Wx = Qm(39728),
-      jx = Qm(7663),
-      qx = Qm(65933);
+    var xE = aD(3178),
+      iE = aD(40282),
+      zE = aD(7405),
+      fE = aD(43131),
+      lE = aD(40062),
+      hE = aD(7696),
+      YE = aD(66365);
 
-    function zx(mm) {
-      var xm;
+    function UE(DD) {
+      var ED;
       let {
-        store: Qm
-      } = mm;
-      const Xm = (0, km.f)(Qm, "roundEnd"),
-        [Om, , , nm = ""] = null !== (xm = (0, km.f)(Qm, "hud").wire) && void 0 !== xm ? xm : [],
-        gm = (0, bm.k)("localPlayerAlive"),
-        Ym = (0, Zm.e)(Xm.lobbyAt),
-        cm = (0, Jm.m)(),
-        [Km, ym] = (0, am.useState)(0),
+        store: aD
+      } = DD;
+      const mD = (0, AD.f)(aD, "roundEnd"),
+        [kD, , , TD = ""] = null !== (ED = (0, AD.f)(aD, "hud").wire) && void 0 !== ED ? ED : [],
+        vD = (0, CD.j)("localPlayerAlive"),
+        nD = (0, MD.i)(mD.lobbyAt),
+        sD = (0, WD.m)(),
+        [ID, uD] = (0, cD.useState)(0),
         {
-          isUiHidden: em
-        } = (0, Rm.s)(["isUiHidden"]),
-        Fm = !1 === (0, Mx.j)(),
-        Vm = "roundEnd" === Xm.wire[0] && "ended" === Om && gm && Ym > 0 && !cm && Km !== Xm.lobbyAt && !em && Fm;
-      return (0, Nx.n)(Vm), (0, Sm.jsx)(Wx.d, {
-        showing: Vm,
+          isUiHidden: yD
+        } = (0, ZD.n)(["isUiHidden"]),
+        SD = !1 === (0, zE.g)(),
+        FD = "roundEnd" === mD.wire[0] && "ended" === kD && vD && nD > 0 && !sD && ID !== mD.lobbyAt && !yD && SD;
+      return (0, JE.o)(FD), (0, ND.jsx)(lE.e, {
+        showing: FD,
         globallyUniqueKey: "BedwarsResults",
-        children: "roundEnd" === Xm.wire[0] && (0, Sm.jsx)(Lx, {
-          wire: Xm.wire,
-          myTeam: nm,
-          secondsLeft: Ym,
+        children: "roundEnd" === mD.wire[0] && (0, ND.jsx)(pE, {
+          wire: mD.wire,
+          myTeam: TD,
+          secondsLeft: nD,
           close: () => {
-            ym(Xm.lobbyAt)
+            uD(mD.lobbyAt)
           }
         })
       })
     }
 
-    function Lx(mm) {
+    function pE(DD) {
       let {
-        wire: xm,
-        myTeam: Qm,
-        secondsLeft: Xm,
-        close: Om
-      } = mm;
+        wire: ED,
+        myTeam: aD,
+        secondsLeft: mD,
+        close: kD
+      } = DD;
       const {
-        t: nm
-      } = (0, Pm.A)(), gm = (0, ix.b)(), cm = (0, lx.h)(), [Km] = (0, am.useState)((() => performance.now())), ym = (0, Nx.i)(Km), [, em, , Fm, bm, Dm, tm, Am, Zm, km] = xm;
-      return (0, Sm.jsx)(jx.e, {
-        close: Om,
+        t: TD
+      } = (0, eD.H)(), vD = (0, fE.e)(), sD = (0, iE.f)(), [ID] = (0, cD.useState)((() => performance.now())), uD = (0, JE.g)(ID), [, yD, , SD, CD, jD, bD, wD, MD, AD] = ED;
+      return (0, ND.jsx)(hE.c, {
+        close: kD,
         togglePointerLock: !1,
         closeOnPressBackground: !1,
         className: "BedwarsResultsScreen MatchResultsScreen",
-        children: (0, Sm.jsxs)("section", {
-          className: Ym()("BedwarsResults", "win" === em ? "Won" : "Lost"),
+        children: (0, ND.jsxs)("section", {
+          className: nD()("BedwarsResults", "win" === yD ? "Won" : "Lost"),
           role: "dialog",
           "aria-modal": "true",
           "aria-labelledby": "bedwarsResultsTitle",
-          children: [(0, Sm.jsxs)("header", {
+          children: [(0, ND.jsxs)("header", {
             id: "bedwarsResultsTitle",
             className: "BedwarsResultsTop",
-            children: [(0, Sm.jsx)(Jm.c, {
-              children: sm(nm, xm)
-            }), "spectated" !== em && "" !== Fm && (0, Sm.jsx)("div", {
+            children: [(0, ND.jsx)(WD.f, {
+              children: HD(TD, ED)
+            }), "spectated" !== yD && "" !== SD && (0, ND.jsx)("div", {
               className: "BedwarsResultsWhy SmallTextBold",
-              style: (0, om.i)(Fm),
-              children: nm(`${Tm}teamWins`, {
-                team: (0, om.g)(nm, Fm)
+              style: (0, PD.s)(SD),
+              children: TD(`${GD}teamWins`, {
+                team: (0, PD.q)(TD, SD)
               })
             })]
-          }), (0, Sm.jsxs)("div", {
+          }), (0, ND.jsxs)("div", {
             className: "BedwarsResultsMid",
-            children: [Dm && (0, Sm.jsx)(Cx, {
-              mvp: Dm
-            }), "spectated" !== em && (0, Sm.jsxs)("div", {
+            children: [jD && (0, ND.jsx)(gE, {
+              mvp: jD
+            }), "spectated" !== yD && (0, ND.jsxs)("div", {
               className: "BedwarsResultsYou",
-              children: [(0, Sm.jsx)(Jm.g, {
+              children: [(0, ND.jsx)(WD.j, {
                 surface: "hud",
-                value: String(Am),
-                label: nm(`${Tm}finalKills`)
-              }), (0, Sm.jsx)(Jm.g, {
+                value: String(wD),
+                label: TD(`${GD}finalKills`)
+              }), (0, ND.jsx)(WD.j, {
                 surface: "hud",
-                value: String(Zm),
-                label: nm(`${Tm}bedsBroken`)
-              }), (0, Sm.jsx)(Jm.g, {
+                value: String(MD),
+                label: TD(`${GD}bedsBroken`)
+              }), (0, ND.jsx)(WD.j, {
                 surface: "hud",
-                value: String(tm),
-                label: nm(`${Tm}kills`)
+                value: String(bD),
+                label: TD(`${GD}kills`)
               })]
-            }), bm.length > 0 && (0, Sm.jsx)("ol", {
+            }), CD.length > 0 && (0, ND.jsx)("ol", {
               className: "BedwarsResultsPlaces",
-              children: bm.map((mm => (0, Sm.jsx)(Rx, {
-                entry: mm,
-                mine: mm[0] === Qm && "spectated" !== em
-              }, mm[0])))
+              children: CD.map((DD => (0, ND.jsx)(ZE, {
+                entry: DD,
+                mine: DD[0] === aD && "spectated" !== yD
+              }, DD[0])))
             })]
-          }), (0, Sm.jsxs)("div", {
+          }), (0, ND.jsxs)("div", {
             className: "BedwarsResultsActions",
-            children: [(0, Sm.jsxs)(um.T, {
-              onClick: px.e,
-              disabled: !ym,
+            children: [(0, ND.jsxs)(VD.R, {
+              onClick: xE.d,
+              disabled: !uD,
               touchPressOn: "pointerup",
-              children: [(0, Sm.jsx)(Vm.d, {
+              children: [(0, ND.jsx)(FD.e, {
                 name: "door-open"
-              }), " ", nm(`${Tm}leave`)]
-            }), (0, Sm.jsx)(um.f, {
-              onClick: Om,
-              disabled: !ym,
+              }), " ", TD(`${GD}leave`)]
+            }), (0, ND.jsx)(VD.h, {
+              onClick: kD,
+              disabled: !uD,
               touchPressOn: "pointerup",
-              children: nm("sessionBasedGame:stayInLobby")
-            }), (0, Sm.jsxs)(um.l, {
+              children: TD("sessionBasedGame:stayInLobby")
+            }), (0, ND.jsxs)(VD.m, {
               className: "BedwarsResultsPlayAgain",
-              onClick: gm,
-              disabled: !ym,
+              onClick: vD,
+              disabled: !uD,
               padDefaultFocus: !0,
               touchPressOn: "pointerup",
-              children: [(0, Sm.jsx)(qx.e, {
-                secondsLeft: Xm,
-                totalSeconds: Math.round(km / 1e3),
+              children: [(0, ND.jsx)(YE.e, {
+                secondsLeft: mD,
+                totalSeconds: Math.round(AD / 1e3),
                 done: !1
-              }), nm("respawnPage:playAgain")]
+              }), TD("respawnPage:playAgain")]
             })]
-          }), null !== cm && (0, Sm.jsx)(lx.g, {
-            offer: cm
+          }), null !== sD && (0, ND.jsx)(iE.e, {
+            offer: sD
           })]
         })
       })
     }
 
-    function Cx(mm) {
+    function gE(DD) {
       let {
-        mvp: [xm, Qm, am, , , Xm, Om]
-      } = mm;
+        mvp: [ED, aD, cD, , , mD, kD]
+      } = DD;
       const {
-        t: nm
-      } = (0, Pm.A)(), gm = (0, Jm.q)();
-      return (0, Sm.jsxs)(mx.e, {
+        t: TD
+      } = (0, eD.H)(), vD = (0, WD.o)();
+      return (0, ND.jsxs)(dD.c, {
         level: 3,
         surface: "panel",
         className: "BedwarsResultsMvp",
-        style: (0, om.i)(am),
-        children: [(0, Sm.jsx)("span", {
+        style: (0, PD.s)(cD),
+        children: [(0, ND.jsx)("span", {
           className: "BedwarsResultsCrown",
-          children: (0, Sm.jsx)(Vm.d, {
+          children: (0, ND.jsx)(FD.e, {
             name: "crown"
           })
-        }), (0, Sm.jsx)("div", {
+        }), (0, ND.jsx)("div", {
           className: "BedwarsResultsMvpHead",
-          children: (0, Sm.jsx)(Jm.b, {
-            playerId: xm
+          children: (0, ND.jsx)(WD.e, {
+            playerId: ED
           })
-        }), (0, Sm.jsx)("div", {
+        }), (0, ND.jsx)("div", {
           className: "BedwarsResultsMvpLabel SmallTextBold",
-          children: nm(`${Tm}mvp`)
-        }), (0, Sm.jsx)("div", {
+          children: TD(`${GD}mvp`)
+        }), (0, ND.jsx)("div", {
           className: "BedwarsResultsMvpName SmallTextBold",
-          children: gm(Qm)
-        }), (0, Sm.jsx)("div", {
+          children: vD(aD)
+        }), (0, ND.jsx)("div", {
           className: "BedwarsResultsMvpStats SmallTextBold",
-          children: nm(`${Tm}mvpStats`, {
-            finalKills: String(Xm),
-            beds: String(Om)
+          children: TD(`${GD}mvpStats`, {
+            finalKills: String(mD),
+            beds: String(kD)
           })
         })]
       })
     }
 
-    function Rx(mm) {
+    function ZE(DD) {
       let {
-        entry: [xm, Qm],
-        mine: am
-      } = mm;
+        entry: [ED, aD],
+        mine: cD
+      } = DD;
       const {
-        t: Xm
-      } = (0, Pm.A)();
-      return (0, Sm.jsxs)("li", {
-        className: Ym()("BedwarsResultsPlace SmallTextBold", {
-          Mine: am
+        t: mD
+      } = (0, eD.H)();
+      return (0, ND.jsxs)("li", {
+        className: nD()("BedwarsResultsPlace SmallTextBold", {
+          Mine: cD
         }),
-        style: (0, om.i)(xm),
-        children: [(0, Sm.jsxs)("span", {
+        style: (0, PD.s)(ED),
+        children: [(0, ND.jsxs)("span", {
           className: "BedwarsResultsPlaceNumber",
-          children: ["#", Qm]
-        }), (0, Sm.jsx)(hm, {
-          team: xm
-        }), (0, Sm.jsx)("span", {
+          children: ["#", aD]
+        }), (0, ND.jsx)(qD, {
+          team: ED
+        }), (0, ND.jsx)("span", {
           className: "BedwarsResultsPlaceTeam",
-          children: (0, om.g)(Xm, xm)
+          children: (0, PD.q)(mD, ED)
         })]
       })
     }
 
-    function Hx(mm) {
-      var xm, Qm;
+    function OE(DD) {
+      var ED, aD;
       let {
-        store: Xm,
-        mode: nm
-      } = mm;
-      const gm = "lobby" !== (null !== (xm = null === (Qm = (0, km.f)(Xm, "hud").wire) || void 0 === Qm ? void 0 : Qm[0]) && void 0 !== xm ? xm : "lobby");
-      return (0, Ux.e)(gm), (0, am.useEffect)((() => {
-        const mm = (0, Om.N)((mm => (0, Sm.jsx)(Ix, {
-            store: Xm,
-            state: mm,
-            noTierLossKey: nm.noTierLossKey
+        store: mD,
+        mode: TD
+      } = DD;
+      const vD = "lobby" !== (null !== (ED = null === (aD = (0, AD.f)(mD, "hud").wire) || void 0 === aD ? void 0 : aD[0]) && void 0 !== ED ? ED : "lobby");
+      return (0, BE.b)(vD), (0, cD.useEffect)((() => {
+        const DD = (0, kD.Q)((DD => (0, ND.jsx)(XE, {
+            store: mD,
+            state: DD,
+            noTierLossKey: TD.noTierLossKey
           })), {
             closesOnRespawn: !0
           }),
-          xm = (0, Om.H)(((mm, xm) => (0, Sm.jsx)(Bx, {
-            store: Xm,
-            actions: mm,
-            showing: xm
+          ED = (0, kD.I)(((DD, ED) => (0, ND.jsx)(LE, {
+            store: mD,
+            actions: DD,
+            showing: ED
           })));
         return () => {
-          mm(), xm()
+          DD(), ED()
         }
-      }), [Xm, nm.noTierLossKey]), (0, Sm.jsx)(zx, {
-        store: Xm
+      }), [mD, TD.noTierLossKey]), (0, ND.jsx)(UE, {
+        store: mD
       })
     }
 
-    function mQ(mm) {
-      return (0, Sm.jsxs)(Sm.Fragment, {
-        children: [(0, Sm.jsx)(hx, {
-          ...mm
-        }), (0, Sm.jsx)(Hx, {
-          ...mm
-        }), (0, Sm.jsx)(qm, {
-          ...mm
+    function dE(DD) {
+      return (0, ND.jsxs)(ND.Fragment, {
+        children: [(0, ND.jsx)(qE, {
+          ...DD
+        }), (0, ND.jsx)(OE, {
+          ...DD
+        }), (0, ND.jsx)(YD, {
+          ...DD
         })]
       })
     }
-    const xQ = "BedwarsUi";
-    class QQ {
-      constructor(mm) {
-        this.mode = mm, this.store = new Mm, this.votes = null, this.unregisterUi = null
+    const Da = "BedwarsUi";
+    class Ea {
+      constructor(DD) {
+        this.mode = DD, this.store = new zD, this.votes = null, this.unregisterUi = null
       }
-      open(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        document.body.classList.add(xQ);
-        const Qm = (0, nm.g)(mm);
-        this.votes = Qm, this.unregisterUi = (0, Om.P)((0, am.createElement)(am.Fragment, null, (0, am.createElement)(mQ, {
+      open(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        document.body.classList.add(Da);
+        const aD = (0, TD.e)(DD);
+        this.votes = aD, this.unregisterUi = (0, kD.S)((0, cD.createElement)(cD.Fragment, null, (0, cD.createElement)(dE, {
           store: this.store,
-          votes: Qm,
+          votes: aD,
           mode: this.mode
-        }), xm), {
-          content: (0, am.createElement)(Um, {
+        }), ED), {
+          content: (0, cD.createElement)(BD, {
             store: this.store,
             titleKey: this.mode.boardTitleKey
           })
         })
       }
       close() {
-        var mm, xm;
-        document.body.classList.remove(xQ), null === (mm = this.unregisterUi) || void 0 === mm || mm.call(this), this.unregisterUi = null, null === (xm = this.votes) || void 0 === xm || xm.dispose(), this.votes = null
+        var DD, ED;
+        document.body.classList.remove(Da), null === (DD = this.unregisterUi) || void 0 === DD || DD.call(this), this.unregisterUi = null, null === (ED = this.votes) || void 0 === ED || ED.dispose(), this.votes = null
       }
-      Dy(mm, xm) {
-        if (this.store.Dy(mm, xm) && mm === Xm) {
-          var Qm;
-          const mm = this.store.get("lobby").wire;
-          null === (Qm = this.votes) || void 0 === Qm || Qm.onCards("lobby" === mm[0] ? mm[7] : [])
+      Wy(DD, ED) {
+        if (this.store.Wy(DD, ED) && DD === mD) {
+          var aD;
+          const DD = this.store.get("lobby").wire;
+          null === (aD = this.votes) || void 0 === aD || aD.onCards("lobby" === DD[0] ? DD[7] : [])
         }
       }
     }
   },
-  39799: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      B: () => Km,
-      C: () => Pm,
-      b: () => Om,
-      c: () => Xm,
-      d: () => gm,
-      f: () => ym,
-      g: () => cm,
-      i: () => nm,
-      k: () => Vm,
-      m: () => Dm,
-      o: () => tm,
-      q: () => Fm,
-      t: () => em,
-      x: () => Ym
+  40128: (DD, ED, aD) => {
+    aD.d(ED, {
+      A: () => jD,
+      D: () => bD,
+      F: () => SD,
+      H: () => yD,
+      I: () => nD,
+      K: () => ID,
+      N: () => eD,
+      d: () => kD,
+      g: () => mD,
+      k: () => vD,
+      o: () => uD,
+      q: () => sD,
+      s: () => TD,
+      w: () => FD
     });
-    var am = Qm(135);
-    const Xm = "bedwarsHud:",
-      Om = ["Coal", "Iron Bar", "Diamond", "Moonstone"];
+    var cD = aD(148);
+    const mD = "bedwarsHud:",
+      kD = ["Coal", "Iron Bar", "Diamond", "Moonstone"];
 
-    function nm(mm) {
-      if ("" !== mm) return {
-        "--team": (0, am.C)(mm),
-        "--teamText": (0, am.D)(mm)
+    function TD(DD) {
+      if ("" !== DD) return {
+        "--team": (0, cD.K)(DD),
+        "--teamText": (0, cD.N)(DD)
       }
     }
 
-    function gm(mm) {
-      return `${(0,am.y)(mm)} Bed`
+    function vD(DD) {
+      return `${(0,cD.J)(DD)} Bed`
     }
 
-    function Ym(mm) {
-      const xm = /^_?(\w+) Bed$/.exec(mm);
-      return xm ? (0, am.v)(xm[1]) : null
+    function nD(DD) {
+      const ED = /^_?(\w+) Bed$/.exec(DD);
+      return ED ? (0, cD.C)(ED[1]) : null
     }
 
-    function cm(mm, xm) {
-      return mm(`${Xm}team_${xm}`)
+    function sD(DD, ED) {
+      return DD(`${mD}team_${ED}`)
     }
 
-    function Km(mm, xm) {
-      return [...mm.filter((mm => {
-        let [Qm] = mm;
-        return Qm === xm
-      })), ...mm.filter((mm => {
-        let [Qm] = mm;
-        return Qm !== xm
+    function ID(DD, ED) {
+      return [...DD.filter((DD => {
+        let [aD] = DD;
+        return aD === ED
+      })), ...DD.filter((DD => {
+        let [aD] = DD;
+        return aD !== ED
       }))]
     }
 
-    function ym(mm, xm) {
-      return mm(`${Xm}phase_${xm}`)
+    function uD(DD, ED) {
+      return DD(`${mD}phase_${ED}`)
     }
 
-    function em(mm) {
-      switch (mm) {
+    function yD(DD) {
+      switch (DD) {
         case "moonstone2":
         case "moonstone3":
           return "Moonstone";
@@ -2056,97 +2056,97 @@ export const modules = {
       }
     }
 
-    function Fm(mm) {
-      return "slowerRespawns" === mm ? "hourglass" : "shield-halved"
+    function SD(DD) {
+      return "slowerRespawns" === DD ? "hourglass" : "shield-halved"
     }
-    const bm = new Set(["armour", "damage", "generator", "fortune", "bedTrap"]);
+    const CD = new Set(["armour", "damage", "generator", "fortune", "bedTrap"]);
 
-    function Vm(mm, xm, Qm) {
-      return bm.has(xm) ? mm(`${Xm}upgrade_${xm}`, {
-        level: (0, am.w)(Qm)
-      }) : mm("alarm" === xm && Qm >= 2 ? `${Xm}upgrade_recallAlarm` : `${Xm}upgrade_${xm}`)
+    function FD(DD, ED, aD) {
+      return CD.has(ED) ? DD(`${mD}upgrade_${ED}`, {
+        level: (0, cD.F)(aD)
+      }) : DD("alarm" === ED && aD >= 2 ? `${mD}upgrade_recallAlarm` : `${mD}upgrade_${ED}`)
     }
 
-    function Dm(mm) {
-      return mm.chest ? null : Om.map((xm => {
-        let Qm = 0;
-        for (const Xm of mm.player) {
-          var am;
-          if ((null === Xm || void 0 === Xm ? void 0 : Xm.name) === xm) Qm += null !== (am = Xm.amount) && void 0 !== am ? am : 1
+    function jD(DD) {
+      return DD.chest ? null : kD.map((ED => {
+        let aD = 0;
+        for (const mD of DD.player) {
+          var cD;
+          if ((null === mD || void 0 === mD ? void 0 : mD.name) === ED) aD += null !== (cD = mD.amount) && void 0 !== cD ? cD : 1
         }
-        return Qm
+        return aD
       })).join(",")
     }
 
-    function um(mm) {
-      return mm.split(",").map(Number)
+    function VD(DD) {
+      return DD.split(",").map(Number)
     }
 
-    function Pm(mm, xm) {
-      const Qm = null === xm ? void 0 : um(xm);
-      return Object.fromEntries(Om.map(((xm, am) => {
-        var Xm;
-        const Om = mm[xm],
-          nm = null !== (Xm = null === Om || void 0 === Om ? void 0 : Om.amount) && void 0 !== Xm ? Xm : 0,
-          gm = null === Om || void 0 === Om ? void 0 : Om.inventoryAmount;
-        return [xm, Qm && void 0 !== gm ? Math.max(0, nm + Qm[am] - gm) : nm]
+    function eD(DD, ED) {
+      const aD = null === ED ? void 0 : VD(ED);
+      return Object.fromEntries(kD.map(((ED, cD) => {
+        var mD;
+        const kD = DD[ED],
+          TD = null !== (mD = null === kD || void 0 === kD ? void 0 : kD.amount) && void 0 !== mD ? mD : 0,
+          vD = null === kD || void 0 === kD ? void 0 : kD.inventoryAmount;
+        return [ED, aD && void 0 !== vD ? Math.max(0, TD + aD[cD] - vD) : TD]
       })))
     }
 
-    function tm(mm, xm) {
-      const Qm = um(xm);
-      return Om.every(((xm, am) => {
-        var Xm;
-        return (null === (Xm = mm[xm]) || void 0 === Xm ? void 0 : Xm.inventoryAmount) === Qm[am]
+    function bD(DD, ED) {
+      const aD = VD(ED);
+      return kD.every(((ED, cD) => {
+        var mD;
+        return (null === (mD = DD[ED]) || void 0 === mD ? void 0 : mD.inventoryAmount) === aD[cD]
       }))
     }
   },
-  65822: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => gm
+  66272: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => vD
     });
-    var am = Qm(135),
-      Xm = Qm(43048),
-      Om = Qm(42086);
-    const nm = ["Leaf Bed", "_Leaf Bed Head", ...am.lc.flatMap((mm => [`${mm} Bed`, `_${mm} Bed Head`, `${mm} Strongbed`, `_${mm} Strongbed Head`]))];
+    var cD = aD(148),
+      mD = aD(43416),
+      kD = aD(42464);
+    const TD = ["Leaf Bed", "_Leaf Bed Head", ...cD.yc.flatMap((DD => [`${DD} Bed`, `_${DD} Bed Head`, `${DD} Strongbed`, `_${DD} Strongbed Head`]))];
 
-    function gm() {
-      let mm;
+    function vD() {
+      let DD;
       return {
-        onCreate(xm) {
-          mm = xm
+        onCreate(ED) {
+          DD = ED
         },
-        altVetoBlocks: nm,
-        onPlayerAttemptAltAction(xm, Qm, am, nm, gm, Ym) {
-          var cm;
-          if ((0, Xm.d)(mm.getMetaInfo(gm).rootName) && !mm.isEntityInteractable(Ym) && (0, Om.f)(null === (cm = mm.yI(xm)) || void 0 === cm ? void 0 : cm.typeObj.type)) return "preventAction"
+        altVetoBlocks: TD,
+        onPlayerAttemptAltAction(ED, aD, cD, TD, vD, nD) {
+          var sD;
+          if ((0, mD.c)(DD.getMetaInfo(vD).rootName) && !DD.isEntityInteractable(nD) && (0, kD.f)(null === (sD = DD.gJ(ED)) || void 0 === sD ? void 0 : sD.typeObj.type)) return "preventAction"
         }
       }
     }
   },
-  43048: (mm, xm, Qm) => {
-    function am(mm) {
-      return mm.includes("Leaf Bed")
+  43416: (DD, ED, aD) => {
+    function cD(DD) {
+      return DD.includes("Leaf Bed")
     }
 
-    function Xm(mm) {
-      return / Bed(?: Head)?(?:\||$)/.test(mm) && !am(mm)
+    function mD(DD) {
+      return / Bed(?: Head)?(?:\||$)/.test(DD) && !cD(DD)
     }
 
-    function Om(mm) {
-      return mm.includes(" Strongbed")
+    function kD(DD) {
+      return DD.includes(" Strongbed")
     }
 
-    function nm(mm) {
-      return am(mm) || Xm(mm) || Om(mm)
+    function TD(DD) {
+      return cD(DD) || mD(DD) || kD(DD)
     }
-    Qm.d(xm, {
-      d: () => nm,
-      f: () => am,
-      j: () => Om,
-      k: () => Xm
+    aD.d(ED, {
+      c: () => TD,
+      g: () => cD,
+      k: () => kD,
+      o: () => mD
     })
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

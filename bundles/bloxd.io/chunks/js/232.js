@@ -1,256 +1,256 @@
 export const id = 232;
 export const ids = [232];
 export const modules = {
-  42764: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => Dm,
-      c: () => Pm,
-      f: () => Fm,
-      h: () => Jm,
-      i: () => em,
-      l: () => tm,
-      o: () => um
+  43128: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => jD,
+      e: () => eD,
+      f: () => SD,
+      i: () => WD,
+      k: () => yD,
+      o: () => bD,
+      q: () => VD
     });
-    var am = Qm(39728),
-      Xm = Qm(5094),
-      Om = Qm(5102),
-      nm = Qm(13482),
-      gm = Qm(1920),
-      Ym = Qm(7331),
-      cm = Qm(54),
-      Km = Qm(63),
-      ym = Qm(1375);
+    var cD = aD(40062),
+      mD = aD(4997),
+      kD = aD(5e3),
+      TD = aD(13602),
+      vD = aD(2e3),
+      nD = aD(7410),
+      sD = aD(70),
+      ID = aD(85),
+      uD = aD(1435);
 
-    function em() {
-      var mm;
-      return (0, gm.h)(Xm.f, (0, Xm.D)()), (0, ym.jsx)(ym.Fragment, {
-        children: null === (mm = (0, Xm.D)()) || void 0 === mm ? void 0 : mm.content
+    function yD() {
+      var DD;
+      return (0, vD.i)(mD.g, (0, mD.D)()), (0, uD.jsx)(uD.Fragment, {
+        children: null === (DD = (0, mD.D)()) || void 0 === DD ? void 0 : DD.content
       })
     }
 
-    function Fm(mm) {
-      var xm;
+    function SD(DD) {
+      var ED;
       let {
-        show: Qm
-      } = mm;
-      (0, gm.h)(Xm.f, (0, Xm.D)());
-      const Ym = null === (xm = (0, Xm.D)()) || void 0 === xm ? void 0 : xm.menu;
-      return (0, cm.useEffect)((() => {
-        var mm;
-        Qm || (null === Ym || void 0 === Ym || null === (mm = Ym.onClose) || void 0 === mm || mm.call(Ym), (0, Om.r)())
-      }), [Qm, Ym]), (0, cm.useEffect)((() => Qm ? (0, nm.i)(Om.A, Om.f) : void 0), [Qm]), (0, ym.jsx)(am.d, {
-        showing: Qm,
+        show: aD
+      } = DD;
+      (0, vD.i)(mD.g, (0, mD.D)());
+      const nD = null === (ED = (0, mD.D)()) || void 0 === ED ? void 0 : ED.menu;
+      return (0, sD.useEffect)((() => {
+        var DD;
+        aD || (null === nD || void 0 === nD || null === (DD = nD.onClose) || void 0 === DD || DD.call(nD), (0, kD.q)())
+      }), [aD, nD]), (0, sD.useEffect)((() => aD ? (0, TD.f)(kD.w, kD.e) : void 0), [aD]), (0, uD.jsx)(cD.e, {
+        showing: aD,
         globallyUniqueKey: "clientGameMenu",
-        children: null === Ym || void 0 === Ym ? void 0 : Ym.content
+        children: null === nD || void 0 === nD ? void 0 : nD.content
       })
     }
-    const bm = new Map;
+    const CD = new Map;
 
-    function Vm(mm) {
-      let xm = bm.get(mm);
-      return xm || (xm = new Ym.b, bm.set(mm, xm)), xm
+    function FD(DD) {
+      let ED = CD.get(DD);
+      return ED || (ED = new nD.d, CD.set(DD, ED)), ED
     }
 
-    function Dm(mm) {
+    function jD(DD) {
       let {
-        placement: xm = "bottom"
-      } = mm;
-      const Qm = (0, cm.useRef)(null);
-      return (0, cm.useLayoutEffect)((() => Vm(xm).claim(Qm.current)), [xm]), (0, ym.jsx)("div", {
-        ref: Qm,
-        id: `clientGameHud-${xm}`,
+        placement: ED = "bottom"
+      } = DD;
+      const aD = (0, sD.useRef)(null);
+      return (0, sD.useLayoutEffect)((() => FD(ED).claim(aD.current)), [ED]), (0, uD.jsx)("div", {
+        ref: aD,
+        id: `clientGameHud-${ED}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function um(mm) {
-      return (0, Ym.d)(Vm(mm))
+    function VD(DD) {
+      return (0, nD.h)(FD(DD))
     }
 
-    function Pm(mm) {
+    function eD(DD) {
       let {
-        children: xm,
-        placement: Qm = "bottom"
-      } = mm;
-      const am = um(Qm);
-      return am ? (0, Km.createPortal)(xm, am) : null
+        children: ED,
+        placement: aD = "bottom"
+      } = DD;
+      const cD = VD(aD);
+      return cD ? (0, ID.createPortal)(ED, cD) : null
     }
-    const tm = new Ym.b;
+    const bD = new nD.d;
 
-    function Jm() {
-      const mm = (0, Ym.d)(tm);
-      return (0, ym.jsx)("div", {
+    function WD() {
+      const DD = (0, nD.h)(bD);
+      return (0, uD.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === mm ? void 0 : {
-          "--top-hud-floor": `${mm}px`
+        style: null === DD ? void 0 : {
+          "--top-hud-floor": `${DD}px`
         },
-        children: (0, ym.jsx)(Dm, {
+        children: (0, uD.jsx)(jD, {
           placement: "topCentre"
         })
       })
     }
   },
-  39728: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => Om
+  40062: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => kD
     });
-    var am = Qm(7666),
-      Xm = Qm(7656);
+    var cD = aD(7705),
+      mD = aD(7689);
 
-    function Om(mm) {
+    function kD(DD) {
       let {
-        children: xm,
-        showing: Qm,
-        globallyUniqueKey: Om,
-        alwaysMountChildren: nm = !1,
-        doGameplayStartStopOnShow: gm = !0,
-        keepsMovement: Ym = !1
-      } = mm;
-      return (0, Xm.e)(!0, Qm, Om, Ym), (0, am.e)(gm, Qm), Qm || nm ? xm : null
+        children: ED,
+        showing: aD,
+        globallyUniqueKey: kD,
+        alwaysMountChildren: TD = !1,
+        doGameplayStartStopOnShow: vD = !0,
+        keepsMovement: nD = !1
+      } = DD;
+      return (0, mD.c)(!0, aD, kD, nD), (0, cD.d)(vD, aD), aD || TD ? ED : null
     }
   },
-  13482: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => Om,
-      i: () => Xm
+  13602: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => kD,
+      f: () => mD
     });
-    let am = null;
-    const Xm = function(mm) {
-        const xm = {
-          cycle: mm,
+    let cD = null;
+    const mD = function(DD) {
+        const ED = {
+          cycle: DD,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return am = xm, () => {
-          am === xm && (am = null)
+        return cD = ED, () => {
+          cD === ED && (cD = null)
         }
       },
-      Om = () => {
-        var mm;
-        return null !== (mm = am) && void 0 !== mm && mm.canCycle() ? am.cycle : null
+      kD = () => {
+        var DD;
+        return null !== (DD = cD) && void 0 !== DD && DD.canCycle() ? cD.cycle : null
       }
   },
-  68525: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      Smp2OnboardingUi: () => Dm
+  68930: (DD, ED, aD) => {
+    aD.r(ED), aD.d(ED, {
+      Smp2OnboardingUi: () => jD
     });
-    var am = Qm(54),
-      Xm = Qm(1349),
-      Om = Qm.n(Xm),
-      nm = Qm(66022),
-      gm = Qm(23),
-      Ym = Qm(42764),
-      cm = Qm(4877),
-      Km = Qm(2873),
-      ym = Qm(1523),
-      em = Qm(6199),
-      Fm = Qm(1351),
-      bm = Qm(66015),
-      Vm = Qm(1375);
+    var cD = aD(70),
+      mD = aD(1399),
+      kD = aD.n(mD),
+      TD = aD(66456),
+      vD = aD(28),
+      nD = aD(43128),
+      sD = aD(4786),
+      ID = aD(2915),
+      uD = aD(1583),
+      yD = aD(6175),
+      SD = aD(1407),
+      CD = aD(66452),
+      FD = aD(1435);
 
-    function Dm(mm) {
+    function jD(DD) {
       let {
-        store: xm
-      } = mm;
-      const Qm = function(mm) {
-          const [xm, Qm] = (0, am.useState)((() => mm.get()));
-          return (0, am.useEffect)((() => {
-            const xm = gm.k.subscribe(bm.c, (mm => {
-              Qm(mm)
+        store: ED
+      } = DD;
+      const aD = function(DD) {
+          const [ED, aD] = (0, cD.useState)((() => DD.get()));
+          return (0, cD.useEffect)((() => {
+            const ED = vD.l.subscribe(CD.d, (DD => {
+              aD(DD)
             }));
-            return Qm(mm.get()), () => {
-              gm.k.unsubscribe(xm)
+            return aD(DD.get()), () => {
+              vD.l.unsubscribe(ED)
             }
-          }), [mm]), xm
-        }(xm),
-        Xm = (0, em.b)(),
-        Om = (0, Fm.m)().length > 0,
-        nm = !Xm && !Om;
-      (0, am.useEffect)((() => {
-        xm.setShowing(nm)
-      }), [xm, nm]);
-      const Dm = Boolean(Qm.path);
-      return (0, am.useEffect)((() => {
-        if (Dm) return (0, cm.e)()
-      }), [Dm]), nm ? (0, Vm.jsxs)(Vm.Fragment, {
-        children: [Qm.path && (0, Vm.jsx)(Ym.c, {
+          }), [DD]), ED
+        }(ED),
+        mD = (0, yD.b)(),
+        kD = (0, SD.p)().length > 0,
+        TD = !mD && !kD;
+      (0, cD.useEffect)((() => {
+        ED.setShowing(TD)
+      }), [ED, TD]);
+      const jD = Boolean(aD.path);
+      return (0, cD.useEffect)((() => {
+        if (jD) return (0, sD.h)()
+      }), [jD]), TD ? (0, FD.jsxs)(FD.Fragment, {
+        children: [aD.path && (0, FD.jsx)(nD.e, {
           placement: "topRight",
-          children: (0, Vm.jsx)(um, {
-            path: Qm.path
+          children: (0, FD.jsx)(VD, {
+            path: aD.path
           })
-        }), Qm.reward && (0, Vm.jsxs)(ym.e, {
+        }), aD.reward && (0, FD.jsxs)(uD.c, {
           level: 3,
           surface: "hud",
           className: "Smp2RewardCard",
           role: "status",
           style: {
-            "--smp2-reward-show-ms": `${bm.f}ms`
+            "--smp2-reward-show-ms": `${CD.e}ms`
           },
-          children: [(0, Vm.jsx)("span", {
+          children: [(0, FD.jsx)("span", {
             className: "Smp2RewardBurst",
             "aria-hidden": "true"
-          }), (0, Vm.jsx)("div", {
+          }), (0, FD.jsx)("div", {
             className: "Smp2RewardIcon",
-            children: (0, Vm.jsx)(Km.d, {
-              itemName: Qm.reward.icon,
+            children: (0, FD.jsx)(ID.e, {
+              itemName: aD.reward.icon,
               amount: 1
             })
-          }), (0, Vm.jsxs)("div", {
+          }), (0, FD.jsxs)("div", {
             className: "Smp2RewardText",
-            children: [(0, Vm.jsx)("strong", {
-              children: Qm.reward.title
-            }), (0, Vm.jsx)("span", {
-              children: Qm.reward.text
+            children: [(0, FD.jsx)("strong", {
+              children: aD.reward.title
+            }), (0, FD.jsx)("span", {
+              children: aD.reward.text
             })]
           })]
-        }, Qm.reward.id)]
+        }, aD.reward.id)]
       }) : null
     }
 
-    function um(mm) {
+    function VD(DD) {
       let {
-        path: xm
-      } = mm;
-      const Qm = xm.steps[xm.step],
-        am = (0, nm.l)(Qm);
-      return (0, Vm.jsxs)(ym.e, {
+        path: ED
+      } = DD;
+      const aD = ED.steps[ED.step],
+        cD = (0, TD.i)(aD);
+      return (0, FD.jsxs)(uD.c, {
         level: 2,
         surface: "hud",
         className: "Smp2PathCard",
-        children: [(0, Vm.jsx)("span", {
+        children: [(0, FD.jsx)("span", {
           className: "Smp2PathTitle",
-          children: xm.title
-        }), (0, Vm.jsx)("div", {
+          children: ED.title
+        }), (0, FD.jsx)("div", {
           className: "Smp2PathSegments",
           "aria-hidden": "true",
-          children: xm.steps.map(((mm, Qm) => (0, Vm.jsx)("span", {
-            className: Om()("Smp2PathSegment", {
-              Filled: Qm < xm.step,
-              Current: Qm === xm.step
+          children: ED.steps.map(((DD, aD) => (0, FD.jsx)("span", {
+            className: kD()("Smp2PathSegment", {
+              Filled: aD < ED.step,
+              Current: aD === ED.step
             })
-          }, mm.key)))
-        }), (0, Vm.jsxs)("div", {
+          }, DD.key)))
+        }), (0, FD.jsxs)("div", {
           className: "Smp2PathStep",
-          children: [(0, Vm.jsx)(ym.e, {
+          children: [(0, FD.jsx)(uD.c, {
             level: 2,
             surface: "tint",
             className: "Smp2PathStepIcon",
-            children: (0, Vm.jsx)(Km.d, {
-              itemName: Qm.icon,
+            children: (0, FD.jsx)(ID.e, {
+              itemName: aD.icon,
               amount: 1
             })
-          }), (0, Vm.jsx)("span", {
+          }), (0, FD.jsx)("span", {
             className: "Smp2PathStepText",
-            children: Qm.text
-          }), am > 1 && (0, Vm.jsxs)("span", {
+            children: aD.text
+          }), cD > 1 && (0, FD.jsxs)("span", {
             className: "Smp2PathStepProgress",
-            children: [xm.progress, "/", am]
+            children: [ED.progress, "/", cD]
           })]
-        }, `${xm.step}`)]
+        }, `${ED.step}`)]
       })
     }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

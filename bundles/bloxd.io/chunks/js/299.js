@@ -1,423 +1,423 @@
 export const id = 299;
 export const ids = [298, 299, 322];
 export const modules = {
-  42408: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => Dm,
-      h: () => Fm,
-      l: () => Vm
+  42814: (DD, ED, aD) => {
+    aD.d(ED, {
+      c: () => jD,
+      f: () => SD,
+      j: () => FD
     });
-    var am = Qm(1349),
-      Xm = Qm.n(am),
-      Om = Qm(5261),
-      nm = Qm(42432),
-      gm = Qm(42465),
-      Ym = Qm(1469),
-      cm = Qm(42416),
-      Km = Qm(42456),
-      ym = Qm(1375);
+    var cD = aD(1399),
+      mD = aD.n(cD),
+      kD = aD(5173),
+      TD = aD(42840),
+      vD = aD(42857),
+      nD = aD(1522),
+      sD = aD(42823),
+      ID = aD(42854),
+      uD = aD(1435);
 
-    function em(mm) {
+    function yD(DD) {
       let {
-        achievementKey: xm,
-        unlockedAt: Qm
-      } = mm;
+        achievementKey: ED,
+        unlockedAt: aD
+      } = DD;
       const {
-        t: am,
-        selectedLanguage: Xm
-      } = (0, Ym.A)(), gm = (0, Om.m)(xm), em = nm.f.getDefinition(xm);
-      if (!gm || !em) return null;
-      const Fm = null === Qm ? em.title : `${em.title}\n${am("achievements:unlockedOn",{date:(0,Km.e)(Xm.code,Qm)})}`;
-      return (0, ym.jsx)("span", {
+        t: cD,
+        selectedLanguage: mD
+      } = (0, nD.H)(), vD = (0, kD.k)(ED), yD = TD.d.getDefinition(ED);
+      if (!vD || !yD) return null;
+      const SD = null === aD ? yD.title : `${yD.title}\n${cD("achievements:unlockedOn",{date:(0,ID.c)(mD.code,aD)})}`;
+      return (0, uD.jsx)("span", {
         className: "UnlockedAchievementIcon",
-        title: Fm,
-        children: (0, ym.jsx)(cm.e, {
-          scope: gm.scope,
-          id: gm.name,
+        title: SD,
+        children: (0, uD.jsx)(sD.d, {
+          scope: vD.scope,
+          id: vD.name,
           locked: !1
         })
       })
     }
 
-    function Fm(mm) {
-      var xm;
+    function SD(DD) {
+      var ED;
       let {
-        unlock: Qm,
-        onPick: am
-      } = mm;
+        unlock: aD,
+        onPick: cD
+      } = DD;
       const {
-        t: Xm
-      } = (0, Ym.A)(), Om = null === Qm.achKey ? null : nm.f.getDefinition(Qm.achKey);
-      if (null !== Qm.achKey && !Om) return null;
-      const gm = null !== Qm.achKey ? (0, ym.jsx)(em, {
-        achievementKey: Qm.achKey,
-        unlockedAt: Qm.achUnlockedAt
-      }) : (0, ym.jsx)("span", {
+        t: mD
+      } = (0, nD.H)(), kD = null === aD.achKey ? null : TD.d.getDefinition(aD.achKey);
+      if (null !== aD.achKey && !kD) return null;
+      const vD = null !== aD.achKey ? (0, uD.jsx)(yD, {
+        achievementKey: aD.achKey,
+        unlockedAt: aD.achUnlockedAt
+      }) : (0, uD.jsx)("span", {
         className: "UnlockedAchievementIcon",
-        title: Xm("achievements:secretTitle"),
-        children: (0, ym.jsx)(bm, {
-          scope: Qm.achScope
+        title: mD("achievements:secretTitle"),
+        children: (0, uD.jsx)(CD, {
+          scope: aD.achScope
         })
       });
-      return am ? (0, ym.jsx)("button", {
+      return cD ? (0, uD.jsx)("button", {
         type: "button",
         className: "RecentAchievementButton",
-        "aria-label": null !== (xm = null === Om || void 0 === Om ? void 0 : Om.title) && void 0 !== xm ? xm : Xm("achievements:secretTitle"),
-        onClick: am,
-        children: gm
-      }) : gm
+        "aria-label": null !== (ED = null === kD || void 0 === kD ? void 0 : kD.title) && void 0 !== ED ? ED : mD("achievements:secretTitle"),
+        onClick: cD,
+        children: vD
+      }) : vD
     }
 
-    function bm(mm) {
+    function CD(DD) {
       let {
-        scope: xm
-      } = mm;
-      return (0, ym.jsx)(cm.e, {
-        scope: xm,
+        scope: ED
+      } = DD;
+      return (0, uD.jsx)(sD.d, {
+        scope: ED,
         id: "",
         locked: !1,
         hidden: !0
       })
     }
 
-    function Vm(mm) {
-      return nm.f.getKnownKeys(mm)
+    function FD(DD) {
+      return TD.d.getKnownKeys(DD)
     }
 
-    function Dm(mm) {
+    function jD(DD) {
       let {
-        showcase: xm,
-        compact: Qm = !1,
-        showsEmptySlots: am = !1,
-        onPick: Om
-      } = mm;
-      const Ym = Vm(xm);
-      return (0, ym.jsx)("div", {
-        className: Xm()("AchievementShowcaseBanner", {
-          Compact: Qm
+        showcase: ED,
+        compact: aD = !1,
+        showsEmptySlots: cD = !1,
+        onPick: kD
+      } = DD;
+      const nD = FD(ED);
+      return (0, uD.jsx)("div", {
+        className: mD()("AchievementShowcaseBanner", {
+          Compact: aD
         }),
         children: Array.from({
-          length: am ? gm.g : Ym.length
-        }, ((mm, xm) => {
-          const am = xm < Ym.length ? Ym[xm] : null,
-            gm = null === am ? null : nm.f.getDefinition(am),
-            cm = (0, ym.jsxs)(ym.Fragment, {
-              children: [null !== am && (0, ym.jsx)(em, {
-                achievementKey: am,
+          length: cD ? vD.c : nD.length
+        }, ((DD, ED) => {
+          const cD = ED < nD.length ? nD[ED] : null,
+            vD = null === cD ? null : TD.d.getDefinition(cD),
+            sD = (0, uD.jsxs)(uD.Fragment, {
+              children: [null !== cD && (0, uD.jsx)(yD, {
+                achievementKey: cD,
                 unlockedAt: null
-              }), !Qm && gm && (0, ym.jsx)("span", {
+              }), !aD && vD && (0, uD.jsx)("span", {
                 className: "AchievementShowcaseSlotTitle",
-                children: gm.title
+                children: vD.title
               })]
             });
-          return Om && null !== am && gm ? (0, ym.jsx)("button", {
+          return kD && null !== cD && vD ? (0, uD.jsx)("button", {
             type: "button",
             className: "AchievementShowcaseSlot Pickable",
-            "aria-label": gm.title,
+            "aria-label": vD.title,
             onClick: () => {
-              Om(am)
+              kD(cD)
             },
-            children: cm
-          }, am) : (0, ym.jsx)("div", {
-            className: Xm()("AchievementShowcaseSlot", {
-              Empty: null === gm
+            children: sD
+          }, cD) : (0, uD.jsx)("div", {
+            className: mD()("AchievementShowcaseSlot", {
+              Empty: null === vD
             }),
-            children: cm
-          }, null !== am && void 0 !== am ? am : `empty${xm}`)
+            children: sD
+          }, null !== cD && void 0 !== cD ? cD : `empty${ED}`)
         }))
       })
     }
   },
-  42399: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      ProfileCardAchievements: () => em,
-      default: () => ym
+  42801: (DD, ED, aD) => {
+    aD.r(ED), aD.d(ED, {
+      ProfileCardAchievements: () => yD,
+      default: () => uD
     });
-    Qm(42402);
-    var am = Qm(42005),
-      Xm = Qm(1469),
-      Om = Qm(1835),
-      nm = Qm(42408),
-      gm = Qm(42456),
-      Ym = Qm(42472),
-      cm = Qm(42480),
-      Km = Qm(1375);
+    aD(42806);
+    var cD = aD(42397),
+      mD = aD(1522),
+      kD = aD(1911),
+      TD = aD(42814),
+      vD = aD(42854),
+      nD = aD(42866),
+      sD = aD(42868),
+      ID = aD(1435);
 
-    function ym(mm) {
+    function uD(DD) {
       let {
-        player: xm
-      } = mm;
-      const Qm = (0, Ym.usePlayerAchievements)((0, Ym.getPlayerAchievementsRequest)(xm));
-      return "loaded" === Qm.status && null !== Qm.response.achView && (0, cm.q)(Qm.response.achView, !1) ? (0, Km.jsx)(em, {
-        view: Qm.response.achView
+        player: ED
+      } = DD;
+      const aD = (0, nD.usePlayerAchievements)((0, nD.getPlayerAchievementsRequest)(ED));
+      return "loaded" === aD.status && null !== aD.response.achView && (0, sD.k)(aD.response.achView, !1) ? (0, ID.jsx)(yD, {
+        view: aD.response.achView
       }) : null
     }
 
-    function em(mm) {
-      var xm;
+    function yD(DD) {
+      var ED;
       let {
-        view: Qm
-      } = mm;
+        view: aD
+      } = DD;
       const {
-        t: Ym,
-        selectedLanguage: cm
-      } = (0, Xm.A)();
-      if (!am.b && 0 === Qm.achShowcase.length) return null;
-      const ym = (0, am.n)(null !== (xm = Qm.achXp) && void 0 !== xm ? xm : 0);
-      return (0, Km.jsxs)("div", {
+        t: nD,
+        selectedLanguage: sD
+      } = (0, mD.H)();
+      if (!cD.e && 0 === aD.achShowcase.length) return null;
+      const uD = (0, cD.o)(null !== (ED = aD.achXp) && void 0 !== ED ? ED : 0);
+      return (0, ID.jsxs)("div", {
         className: "ProfileCardAchievements",
-        children: [am.b && (0, Km.jsxs)("span", {
+        children: [cD.e && (0, ID.jsxs)("span", {
           className: "ProfileCardAchievementsLevel SmallTextBold",
-          title: (0, gm.V)(Ym, cm.code, ym),
+          title: (0, vD.S)(nD, sD.code, uD),
           style: {
-            color: (0, am.j)(ym.level)
+            color: (0, cD.k)(uD.level)
           },
-          children: [(0, Km.jsx)(Om.d, {
+          children: [(0, ID.jsx)(kD.e, {
             name: "trophy"
-          }), Ym("achievements:accountLevel", {
-            level: ym.level.toLocaleString(cm.code)
+          }), nD("achievements:accountLevel", {
+            level: uD.level.toLocaleString(sD.code)
           })]
-        }), (0, Km.jsx)(nm.d, {
-          showcase: Qm.achShowcase,
+        }), (0, ID.jsx)(TD.c, {
+          showcase: aD.achShowcase,
           compact: !0
         })]
       })
     }
   },
-  42472: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      getPlayerAchievementsRequest: () => Am,
-      invalidatePlayerAchievements: () => Vm,
-      prefetchPlayerAchievements: () => Zm,
-      usePlayerAchievements: () => km
+  42866: (DD, ED, aD) => {
+    aD.r(ED), aD.d(ED, {
+      getPlayerAchievementsRequest: () => wD,
+      invalidatePlayerAchievements: () => FD,
+      prefetchPlayerAchievements: () => MD,
+      usePlayerAchievements: () => AD
     });
-    var am = Qm(54),
-      Xm = Qm(2229),
-      Om = Qm.n(Xm),
-      nm = Qm(433),
-      gm = Qm(447),
-      Ym = Qm(2469),
-      cm = Qm(1994),
-      Km = Qm(2244),
-      ym = Qm(2238),
-      em = Qm(1394);
-    const Fm = new(Om())({
+    var cD = aD(70),
+      mD = aD(2295),
+      kD = aD.n(mD),
+      TD = aD(412),
+      vD = aD(433),
+      nD = aD(2536),
+      sD = aD(2062),
+      ID = aD(2315),
+      uD = aD(2308),
+      yD = aD(1454);
+    const SD = new(kD())({
         ttl: 6e4,
         max: 100
       }),
-      bm = new Set;
+      CD = new Set;
 
-    function Vm() {
-      Fm.clear();
-      for (const mm of bm) mm()
+    function FD() {
+      SD.clear();
+      for (const DD of CD) DD()
     }
 
-    function Dm(mm) {
-      var xm, Qm, am;
-      return `${null!==(xm=mm.playerUrlId)&&void 0!==xm?xm:""}|${null!==(Qm=mm.playerLowerCaseName)&&void 0!==Qm?Qm:""}|${null!==(am=mm.achScope)&&void 0!==am?am:""}|${!0===mm.achAll}`
+    function jD(DD) {
+      var ED, aD, cD;
+      return `${null!==(ED=DD.playerUrlId)&&void 0!==ED?ED:""}|${null!==(aD=DD.playerLowerCaseName)&&void 0!==aD?aD:""}|${null!==(cD=DD.achScope)&&void 0!==cD?cD:""}|${!0===DD.achAll}`
     }
-    const um = new Set([420, 435]),
-      Pm = new WeakSet;
-    const tm = 1500;
+    const VD = new Set([420, 435]),
+      eD = new WeakSet;
+    const bD = 1500;
 
-    function Jm(mm, xm) {
-      const Qm = Dm(xm),
-        am = Fm.get(Qm);
-      if ((null === am || void 0 === am ? void 0 : am.userContext) === mm) return am.response;
-      const Xm = async function(mm, xm) {
+    function WD(DD, ED) {
+      const aD = jD(ED),
+        cD = SD.get(aD);
+      if ((null === cD || void 0 === cD ? void 0 : cD.userContext) === DD) return cD.response;
+      const mD = async function(DD, ED) {
         try {
-          return await mm()
-        } catch (am) {
-          var Qm;
-          if (!(am instanceof nm.d) || 429 !== am.httpCode) throw am;
-          if (await (0, gm.J)((0, Km.i)(Math.max(tm, null !== (Qm = am.retryAfterMs) && void 0 !== Qm ? Qm : 0))), !xm()) throw Pm.add(am), am;
-          return mm()
+          return await DD()
+        } catch (cD) {
+          var aD;
+          if (!(cD instanceof TD.e) || 429 !== cD.httpCode) throw cD;
+          if (await (0, vD.S)((0, ID.j)(Math.max(bD, null !== (aD = cD.retryAfterMs) && void 0 !== aD ? aD : 0))), !ED()) throw eD.add(cD), cD;
+          return DD()
         }
-      }((() => cm.b.makeSocialApiRequest("/social/get-player-achievements", mm, xm)), (() => {
-        var mm;
-        return (null === (mm = Fm.get(Qm)) || void 0 === mm ? void 0 : mm.response) === Xm
-      })).then((mm => function(mm) {
-        var xm, Qm;
-        return null === mm.achView ? mm : {
-          ...mm,
-          achReleasedScopes: null !== (xm = mm.achReleasedScopes) && void 0 !== xm ? xm : [],
-          achOwnAll: null !== (Qm = mm.achOwnAll) && void 0 !== Qm ? Qm : null
+      }((() => sD.b.makeSocialApiRequest("/social/get-player-achievements", DD, ED)), (() => {
+        var DD;
+        return (null === (DD = SD.get(aD)) || void 0 === DD ? void 0 : DD.response) === mD
+      })).then((DD => function(DD) {
+        var ED, aD;
+        return null === DD.achView ? DD : {
+          ...DD,
+          achReleasedScopes: null !== (ED = DD.achReleasedScopes) && void 0 !== ED ? ED : [],
+          achOwnAll: null !== (aD = DD.achOwnAll) && void 0 !== aD ? aD : null
         }
-      }(mm)));
-      return Fm.set(Qm, {
-        userContext: mm,
-        response: Xm
-      }), Xm.catch((mm => {
-        var xm;
-        ! function(mm) {
-          mm instanceof nm.d && um.has(mm.httpCode) || mm instanceof Error && Pm.has(mm) || (0, Ym.reportClientError)("uncaught", mm, `achievements_${(0,ym.f)(mm)}`)
-        }(mm), (null === (xm = Fm.get(Qm)) || void 0 === xm ? void 0 : xm.response) === Xm && Fm.delete(Qm)
-      })), Xm
+      }(DD)));
+      return SD.set(aD, {
+        userContext: DD,
+        response: mD
+      }), mD.catch((DD => {
+        var ED;
+        ! function(DD) {
+          DD instanceof TD.e && VD.has(DD.httpCode) || DD instanceof Error && eD.has(DD) || (0, nD.reportClientError)("uncaught", DD, `achievements_${(0,uD.e)(DD)}`)
+        }(DD), (null === (ED = SD.get(aD)) || void 0 === ED ? void 0 : ED.response) === mD && SD.delete(aD)
+      })), mD
     }
 
-    function Am(mm) {
-      return mm.urlId ? {
-        playerUrlId: mm.urlId
+    function wD(DD) {
+      return DD.urlId ? {
+        playerUrlId: DD.urlId
       } : {
-        playerLowerCaseName: mm.name.toLowerCase()
+        playerLowerCaseName: DD.name.toLowerCase()
       }
     }
 
-    function Zm(mm, xm) {
-      Jm(mm, Am(xm))
+    function MD(DD, ED) {
+      WD(DD, wD(ED))
     }
 
-    function km(mm) {
+    function AD(DD) {
       const {
-        userContext: xm,
-        isUserContextUpdating: Qm
-      } = (0, em.d)(), Xm = null === mm || void 0 === mm ? void 0 : mm.playerUrlId, Om = null === mm || void 0 === mm ? void 0 : mm.playerLowerCaseName, nm = null === mm || void 0 === mm ? void 0 : mm.achScope, gm = null === mm || void 0 === mm ? void 0 : mm.achAll, Ym = mm && Dm(mm), [cm, Km] = (0, am.useState)({
+        userContext: ED,
+        isUserContextUpdating: aD
+      } = (0, yD.d)(), mD = null === DD || void 0 === DD ? void 0 : DD.playerUrlId, kD = null === DD || void 0 === DD ? void 0 : DD.playerLowerCaseName, TD = null === DD || void 0 === DD ? void 0 : DD.achScope, vD = null === DD || void 0 === DD ? void 0 : DD.achAll, nD = DD && jD(DD), [sD, ID] = (0, cD.useState)({
         key: null,
         userContext: null,
         state: {
           status: "loading"
         }
-      }), [ym, Fm] = (0, am.useState)(0);
-      return (0, am.useEffect)((() => {
-        const mm = () => {
-          Fm((mm => mm + 1))
+      }), [uD, SD] = (0, cD.useState)(0);
+      return (0, cD.useEffect)((() => {
+        const DD = () => {
+          SD((DD => DD + 1))
         };
-        return bm.add(mm), () => {
-          bm.delete(mm)
+        return CD.add(DD), () => {
+          CD.delete(DD)
         }
-      }), []), (0, am.useEffect)((() => {
-        if (null === Ym || Qm) return;
-        let mm = !0;
-        return Km((mm => mm.key === Ym && mm.userContext === xm && "loaded" === mm.state.status ? mm : {
-          key: Ym,
-          userContext: xm,
+      }), []), (0, cD.useEffect)((() => {
+        if (null === nD || aD) return;
+        let DD = !0;
+        return ID((DD => DD.key === nD && DD.userContext === ED && "loaded" === DD.state.status ? DD : {
+          key: nD,
+          userContext: ED,
           state: {
             status: "loading"
           }
-        })), Jm(xm, {
-          playerUrlId: Xm,
-          playerLowerCaseName: Om,
-          achScope: nm,
-          achAll: gm
-        }).then((Qm => {
-          mm && Km({
-            key: Ym,
-            userContext: xm,
+        })), WD(ED, {
+          playerUrlId: mD,
+          playerLowerCaseName: kD,
+          achScope: TD,
+          achAll: vD
+        }).then((aD => {
+          DD && ID({
+            key: nD,
+            userContext: ED,
             state: {
               status: "loaded",
-              response: Qm
+              response: aD
             }
           })
-        })).catch((Qm => {
-          console.error("Failed to load player achievements", Qm), mm && Km({
-            key: Ym,
-            userContext: xm,
+        })).catch((aD => {
+          console.error("Failed to load player achievements", aD), DD && ID({
+            key: nD,
+            userContext: ED,
             state: {
               status: "failed"
             }
           })
         })), () => {
-          mm = !1
+          DD = !1
         }
-      }), [Ym, Qm, xm, ym]), cm.key === Ym ? cm.state : {
+      }), [nD, aD, ED, uD]), sD.key === nD ? sD.state : {
         status: "loading"
       }
     }
   },
-  42480: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => em,
-      g: () => Ym,
-      j: () => ym,
-      n: () => cm,
-      o: () => nm,
-      q: () => gm
+  42868: (DD, ED, aD) => {
+    aD.d(ED, {
+      c: () => yD,
+      d: () => nD,
+      g: () => uD,
+      i: () => sD,
+      j: () => TD,
+      k: () => vD
     });
-    var am = Qm(42432),
-      Xm = Qm(5268),
-      Om = Qm(5261);
+    var cD = aD(42840),
+      mD = aD(5182),
+      kD = aD(5173);
 
-    function nm(mm) {
-      return mm.achRecent.length > 0 || mm.achSets.some((mm => mm.achUnlocked > 0))
+    function TD(DD) {
+      return DD.achRecent.length > 0 || DD.achSets.some((DD => DD.achUnlocked > 0))
     }
 
-    function gm(mm, xm) {
-      var Qm;
-      return xm || (null !== (Qm = mm.achXp) && void 0 !== Qm ? Qm : 0) > 0 || nm(mm)
+    function vD(DD, ED) {
+      var aD;
+      return ED || (null !== (aD = DD.achXp) && void 0 !== aD ? aD : 0) > 0 || TD(DD)
     }
 
-    function Ym(mm, xm) {
-      let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : am.f;
-      const nm = [],
-        gm = [];
-      let Ym = 0;
-      for (const am of mm) {
-        const mm = Qm.getDefinition(am);
-        mm && Qm.givesClaimAt(am, xm) && (Qm.isClaimableIn(am, []) ? (nm.push(am), Ym += (0, Xm.X)(mm)) : gm.push((0, Om.m)(am).scope))
+    function nD(DD, ED) {
+      let aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : cD.d;
+      const TD = [],
+        vD = [];
+      let nD = 0;
+      for (const cD of DD) {
+        const DD = aD.getDefinition(cD);
+        DD && aD.givesClaimAt(cD, ED) && (aD.isClaimableIn(cD, []) ? (TD.push(cD), nD += (0, mD._)(DD)) : vD.push((0, kD.k)(cD).scope))
       }
-      if (0 === nm.length && 0 === gm.length) return null;
-      const cm = new Set(gm);
+      if (0 === TD.length && 0 === vD.length) return null;
+      const sD = new Set(vD);
       return {
-        keys: nm,
-        xp: Ym,
-        inGames: gm.length,
-        inGameScope: 1 === cm.size ? [...cm][0] : null
+        keys: TD,
+        xp: nD,
+        inGames: vD.length,
+        inGameScope: 1 === sD.size ? [...sD][0] : null
       }
     }
 
-    function cm(mm) {
-      return mm.achSets.filter((mm => mm.achScope !== Xm._ && mm.achUnlocked > 0)).sort(((mm, xm) => xm.achUnlocked - mm.achUnlocked || xm.achUnlocked / xm.achTotal - mm.achUnlocked / mm.achTotal))
+    function sD(DD) {
+      return DD.achSets.filter((DD => DD.achScope !== mD.db && DD.achUnlocked > 0)).sort(((DD, ED) => ED.achUnlocked - DD.achUnlocked || ED.achUnlocked / ED.achTotal - DD.achUnlocked / DD.achTotal))
     }
-    const Km = 4;
+    const ID = 4;
 
-    function ym(mm) {
-      return mm > Km + 1 ? Km : mm
+    function uD(DD) {
+      return DD > ID + 1 ? ID : DD
     }
 
-    function em(mm) {
-      return mm.achRecent.filter((xm => null === xm.achKey || !mm.achShowcase.includes(xm.achKey)))
+    function yD(DD) {
+      return DD.achRecent.filter((ED => null === ED.achKey || !DD.achShowcase.includes(ED.achKey)))
     }
   },
-  42005: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => Xm,
-      f: () => Vm,
-      j: () => bm,
-      n: () => ym
+  42397: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => mD,
+      i: () => FD,
+      k: () => CD,
+      o: () => uD
     });
-    var am = Qm(39912);
-    const Xm = !1,
-      Om = 12e3,
-      nm = 101,
-      gm = am.c,
-      Ym = (() => {
-        const mm = (Om / 1e3) ** (1 / (nm - 2)),
-          xm = 1e3 / gm,
-          Qm = [0, 0];
-        for (let am = 2; am <= nm; am++) Qm.push(Qm[am - 1] + Math.round(xm * mm ** (am - 2)) * gm);
-        return Qm
+    var cD = aD(40229);
+    const mD = !1,
+      kD = 12e3,
+      TD = 101,
+      vD = cD.e,
+      nD = (() => {
+        const DD = (kD / 1e3) ** (1 / (TD - 2)),
+          ED = 1e3 / vD,
+          aD = [0, 0];
+        for (let cD = 2; cD <= TD; cD++) aD.push(aD[cD - 1] + Math.round(ED * DD ** (cD - 2)) * vD);
+        return aD
       })();
 
-    function cm(mm) {
-      return mm < nm ? Ym[mm + 1] - Ym[mm] : Om
+    function sD(DD) {
+      return DD < TD ? nD[DD + 1] - nD[DD] : kD
     }
 
-    function Km(mm) {
-      return mm <= nm ? Ym[Math.max(mm, 1)] : Ym[nm] + (mm - nm) * Om
+    function ID(DD) {
+      return DD <= TD ? nD[Math.max(DD, 1)] : nD[TD] + (DD - TD) * kD
     }
 
-    function ym(mm) {
-      let xm;
-      if (mm >= Ym[nm]) xm = nm + Math.floor((mm - Ym[nm]) / Om);
+    function uD(DD) {
+      let ED;
+      if (DD >= nD[TD]) ED = TD + Math.floor((DD - nD[TD]) / kD);
       else
-        for (xm = 1; Ym[xm + 1] <= mm;) xm++;
+        for (ED = 1; nD[ED + 1] <= DD;) ED++;
       return {
-        level: xm,
-        xpIntoLevel: mm - Km(xm),
-        xpForNextLevel: cm(xm)
+        level: ED,
+        xpIntoLevel: DD - ID(ED),
+        xpForNextLevel: sD(ED)
       }
     }
-    const em = [
+    const yD = [
         ["plain", 1],
         ["bronze", 10],
         ["silver", 20],
@@ -427,7 +427,7 @@ export const modules = {
         ["amethyst", 80],
         ["ruby", 100]
       ],
-      Fm = {
+      SD = {
         plain: "#959eab",
         bronze: "#e3965a",
         silver: "#aac6ea",
@@ -438,69 +438,69 @@ export const modules = {
         ruby: "#ff6b81"
       };
 
-    function bm(mm) {
-      return Fm[function(mm) {
-        var xm;
-        return (null !== (xm = em.findLast((xm => {
-          let [, Qm] = xm;
-          return mm >= Qm
-        }))) && void 0 !== xm ? xm : em[0])[0]
-      }(mm)]
+    function CD(DD) {
+      return SD[function(DD) {
+        var ED;
+        return (null !== (ED = yD.findLast((ED => {
+          let [, aD] = ED;
+          return DD >= aD
+        }))) && void 0 !== ED ? ED : yD[0])[0]
+      }(DD)]
     }
-    const Vm = "trophy"
+    const FD = "trophy"
   },
-  42465: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => Ym,
-      g: () => gm,
-      j: () => em,
-      l: () => cm,
-      p: () => Fm
+  42857: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => nD,
+      c: () => vD,
+      d: () => yD,
+      f: () => sD,
+      j: () => SD
     });
-    var am = Qm(123),
-      Xm = Qm(5261),
-      Om = Qm(5268),
-      nm = Qm(5256);
-    const gm = 3,
-      Ym = 64,
-      cm = 20,
-      Km = 64,
-      ym = 1;
+    var cD = aD(140),
+      mD = aD(5173),
+      kD = aD(5182),
+      TD = aD(5169);
+    const vD = 3,
+      nD = 64,
+      sD = 20,
+      ID = 64,
+      uD = 1;
     new Set(["unlocks", "claims", "counters", "modesPlayed", "showcase", "showcaseChosenAt", "creatorGames", "seeds", "companions", "announcedOutOfGame", "allowanceFullAt", "schema"]), new Set(["equippedTitle", "levelRewardsClaimed", "playXpRate", "pinned"]);
 
-    function em() {
+    function yD() {
       return {
-        unlocks: (0, am.d)(),
-        claims: (0, am.d)(),
-        counters: (0, am.d)(),
+        unlocks: (0, cD.e)(),
+        claims: (0, cD.e)(),
+        counters: (0, cD.e)(),
         modesPlayed: [],
         showcase: [],
         showcaseChosenAt: 0,
         creatorGames: [],
-        seeds: (0, am.d)(),
-        companions: (0, am.d)(),
+        seeds: (0, cD.e)(),
+        companions: (0, cD.e)(),
         announcedOutOfGame: [],
-        allowanceFullAt: (0, am.d)(),
-        schema: ym,
-        unknownFields: (0, am.d)()
+        allowanceFullAt: (0, cD.e)(),
+        schema: uD,
+        unknownFields: (0, cD.e)()
       }
     }
 
-    function Fm(mm) {
-      const xm = new Set(mm.filter((mm => {
-          var xm;
-          return "string" === typeof mm && (null === (xm = (0, Xm.m)(mm)) || void 0 === xm ? void 0 : xm.scope) === Om._
+    function SD(DD) {
+      const ED = new Set(DD.filter((DD => {
+          var ED;
+          return "string" === typeof DD && (null === (ED = (0, mD.k)(DD)) || void 0 === ED ? void 0 : ED.scope) === kD.db
         }))),
-        Qm = nm.f.filter((mm => xm.has(mm)));
-      return [...new Set([...Qm, ...xm])].slice(0, Km)
+        aD = TD.f.filter((DD => ED.has(DD)));
+      return [...new Set([...aD, ...ED])].slice(0, ID)
     }
   },
-  39912: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => am
+  40229: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => cD
     });
-    const am = 10
+    const cD = 10
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

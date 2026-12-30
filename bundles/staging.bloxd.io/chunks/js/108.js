@@ -1,236 +1,236 @@
 export const id = 108;
 export const ids = [108, 288, 289];
 export const modules = {
-  39735: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => Ym,
-      h: () => nm,
-      l: () => gm,
-      o: () => Om
+  40064: (DD, ED, aD) => {
+    aD.d(ED, {
+      d: () => nD,
+      h: () => TD,
+      i: () => vD,
+      m: () => kD
     });
-    var am = Qm(135),
-      Xm = Qm(39737);
+    var cD = aD(148),
+      mD = aD(40067);
 
-    function Om(mm) {
-      return Object.entries(mm).sort(((mm, xm) => xm[1] - mm[1]))
+    function kD(DD) {
+      return Object.entries(DD).sort(((DD, ED) => ED[1] - DD[1]))
     }
 
-    function nm(mm, xm) {
-      var Qm, am;
-      return null !== (Qm = null === xm || void 0 === xm || null === (am = xm[mm]) || void 0 === am ? void 0 : am.icon) && void 0 !== Qm ? Qm : `${mm} Enchantment`
+    function TD(DD, ED) {
+      var aD, cD;
+      return null !== (aD = null === ED || void 0 === ED || null === (cD = ED[DD]) || void 0 === cD ? void 0 : cD.icon) && void 0 !== aD ? aD : `${DD} Enchantment`
     }
 
-    function gm(mm, xm) {
-      var Qm;
-      return `${mm}\xa0${null!==(Qm=(0,am.w)(xm))&&void 0!==Qm?Qm:xm}`
+    function vD(DD, ED) {
+      var aD;
+      return `${DD}\xa0${null!==(aD=(0,cD.F)(ED))&&void 0!==aD?aD:ED}`
     }
 
-    function Ym(mm, xm, Qm) {
-      const Ym = Om(xm),
-        cm = (0, am.db)(mm);
-      cm.push(mm ? "\n\n" : "\n");
-      for (const [am, Xm] of Ym) cm.push({
-        icon: nm(am, Qm),
+    function nD(DD, ED, aD) {
+      const nD = kD(ED),
+        sD = (0, cD.jb)(DD);
+      sD.push(DD ? "\n\n" : "\n");
+      for (const [cD, mD] of nD) sD.push({
+        icon: TD(cD, aD),
         style: {
           fontSize: "1.5rem"
         }
-      }), cm.push({
-        str: `${gm(am,Xm)}\n`
+      }), sD.push({
+        str: `${vD(cD,mD)}\n`
       });
-      cm.push({
+      sD.push({
         str: "\n"
       });
-      for (const [am, Om] of Ym) {
-        var Km, ym;
-        const mm = nm(am, Qm),
-          xm = null !== (Km = null === Qm || void 0 === Qm || null === (ym = Qm[am]) || void 0 === ym ? void 0 : ym.description) && void 0 !== Km ? Km : (0, Xm.f)(am);
-        cm.push({
-          icon: mm,
+      for (const [cD, kD] of nD) {
+        var ID, uD;
+        const DD = TD(cD, aD),
+          ED = null !== (ID = null === aD || void 0 === aD || null === (uD = aD[cD]) || void 0 === uD ? void 0 : uD.description) && void 0 !== ID ? ID : (0, mD.e)(cD);
+        sD.push({
+          icon: DD,
           style: {
             fontSize: "1.25rem",
             opacity: .75
           }
-        }), cm.push({
-          str: xm,
+        }), sD.push({
+          str: ED,
           style: {
             fontSize: "0.8em",
             fontWeight: "normal",
             opacity: .75
           }
-        }), cm.push({
+        }), sD.push({
           str: "\n"
         })
       }
-      return cm
+      return sD
     }
   },
-  39809: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => Vm,
-      f: () => ym,
-      h: () => em,
-      i: () => Km,
-      j: () => um,
-      l: () => bm,
-      n: () => Fm,
-      p: () => Dm,
-      r: () => Pm
+  40133: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => FD,
+      d: () => uD,
+      e: () => yD,
+      g: () => ID,
+      h: () => VD,
+      j: () => CD,
+      l: () => SD,
+      n: () => jD,
+      q: () => eD
     });
-    var am = Qm(436),
-      Xm = Qm(729),
-      Om = Qm(3765),
-      nm = Qm(5858),
-      gm = Qm(39816),
-      Ym = Qm(7114);
-    const cm = 420,
-      Km = 200,
-      ym = .146,
-      em = 16;
+    var cD = aD(421),
+      mD = aD(727),
+      kD = aD(3777),
+      TD = aD(5799),
+      vD = aD(40138),
+      nD = aD(7178);
+    const sD = 420,
+      ID = 200,
+      uD = .146,
+      yD = 16;
 
-    function Fm(mm, xm) {
-      const Qm = (mm - 2 * em) / Ym.b,
-        am = Math.floor(Math.min(xm, cm, Qm));
-      return am >= Km ? am : 0
+    function SD(DD, ED) {
+      const aD = (DD - 2 * yD) / nD.d,
+        cD = Math.floor(Math.min(ED, sD, aD));
+      return cD >= ID ? cD : 0
     }
 
-    function bm(mm, xm) {
-      const Qm = mm.slice(-am.b.length),
-        Xm = new Uint32Array(am.b.length);
-      for (let nm = 0; nm < am.b.length; nm++) {
-        var Om;
-        const mm = null !== (Om = Qm[nm]) && void 0 !== Om ? Om : null,
-          am = null === mm ? void 0 : xm(mm.name);
-        void 0 !== am && (Xm[nm] = am | tm(mm) << 16)
+    function CD(DD, ED) {
+      const aD = DD.slice(-cD.e.length),
+        mD = new Uint32Array(cD.e.length);
+      for (let TD = 0; TD < cD.e.length; TD++) {
+        var kD;
+        const DD = null !== (kD = aD[TD]) && void 0 !== kD ? kD : null,
+          cD = null === DD ? void 0 : ED(DD.name);
+        void 0 !== cD && (mD[TD] = cD | bD(DD) << 16)
       }
-      return Xm
+      return mD
     }
-    const Vm = 15;
+    const FD = 15;
 
-    function Dm(mm, xm, Qm) {
-      return Qm || !mm && !xm ? "still" : mm && xm ? "glint_animated" : mm ? "glint" : "animated"
-    }
-
-    function um(mm) {
-      return mm.some((mm => mm >>> 16 > 0))
+    function jD(DD, ED, aD) {
+      return aD || !DD && !ED ? "still" : DD && ED ? "glint_animated" : DD ? "glint" : "animated"
     }
 
-    function Pm(mm) {
-      const xm = void 0 !== mm.pet && null !== (0, gm.l)(mm.pet),
-        Qm = void 0 !== mm.aura && null !== (0, gm.i)(mm.aura);
-      return !(!xm && !Qm) || Xm.n.some((xm => {
-        var Qm, am;
-        const Xm = mm[xm],
-          gm = void 0 === Xm || null === (Qm = (0, Om.f)(xm, Xm)) || void 0 === Qm ? void 0 : Qm.attachments;
-        return null !== (am = null === gm || void 0 === gm ? void 0 : gm.some((mm => {
-          var xm;
-          return void 0 !== mm.animation || void 0 !== (0, nm.b)(null !== (xm = mm.texture) && void 0 !== xm ? xm : mm.modelGlb)
-        }))) && void 0 !== am && am
+    function VD(DD) {
+      return DD.some((DD => DD >>> 16 > 0))
+    }
+
+    function eD(DD) {
+      const ED = void 0 !== DD.pet && null !== (0, vD.g)(DD.pet),
+        aD = void 0 !== DD.aura && null !== (0, vD.f)(DD.aura);
+      return !(!ED && !aD) || mD.t.some((ED => {
+        var aD, cD;
+        const mD = DD[ED],
+          vD = void 0 === mD || null === (aD = (0, kD.i)(ED, mD)) || void 0 === aD ? void 0 : aD.attachments;
+        return null !== (cD = null === vD || void 0 === vD ? void 0 : vD.some((DD => {
+          var ED;
+          return void 0 !== DD.animation || void 0 !== (0, TD.c)(null !== (ED = DD.texture) && void 0 !== ED ? ED : DD.modelGlb)
+        }))) && void 0 !== cD && cD
       }))
     }
 
-    function tm(mm) {
-      var xm, Qm;
-      const am = null === mm || void 0 === mm || null === (xm = mm.attributes) || void 0 === xm || null === (Qm = xm.customAttributes) || void 0 === Qm ? void 0 : Qm.enchantmentTier,
-        Xm = "string" === typeof am ? /^Tier ([1-5])$/.exec(am) : null;
-      return null === Xm ? 0 : Number(Xm[1])
+    function bD(DD) {
+      var ED, aD;
+      const cD = null === DD || void 0 === DD || null === (ED = DD.attributes) || void 0 === ED || null === (aD = ED.customAttributes) || void 0 === aD ? void 0 : aD.enchantmentTier,
+        mD = "string" === typeof cD ? /^Tier ([1-5])$/.exec(cD) : null;
+      return null === mD ? 0 : Number(mD[1])
     }
   },
-  39743: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => bm,
-      e: () => km,
-      g: () => Am,
-      h: () => ym,
-      i: () => em,
-      j: () => Zm,
-      l: () => Vm,
-      o: () => um,
-      r: () => Jm,
-      t: () => Fm,
-      u: () => Dm
+  40076: (DD, ED, aD) => {
+    aD.d(ED, {
+      A: () => SD,
+      E: () => jD,
+      d: () => CD,
+      f: () => AD,
+      j: () => wD,
+      k: () => uD,
+      o: () => yD,
+      p: () => MD,
+      t: () => FD,
+      x: () => VD,
+      y: () => WD
     });
-    var am = Qm(436),
-      Xm = Qm(454),
-      Om = Qm(447),
-      nm = Qm(135),
-      gm = Qm(4784),
-      Ym = Qm(39751),
-      cm = Qm(5355),
-      Km = Qm(39735);
+    var cD = aD(421),
+      mD = aD(442),
+      kD = aD(433),
+      TD = aD(148),
+      vD = aD(4687),
+      nD = aD(40080),
+      sD = aD(5279),
+      ID = aD(40064);
 
-    function ym(mm, xm) {
-      var Qm;
+    function uD(DD, ED) {
+      var aD;
       let {
-        player: am,
-        chestOrCreative: Xm
-      } = mm;
-      var Om;
-      return xm < am.length ? null !== (Om = am[xm]) && void 0 !== Om ? Om : null : null !== (Qm = Xm[xm - am.length]) && void 0 !== Qm ? Qm : null
+        player: cD,
+        chestOrCreative: mD
+      } = DD;
+      var kD;
+      return ED < cD.length ? null !== (kD = cD[ED]) && void 0 !== kD ? kD : null : null !== (aD = mD[ED - cD.length]) && void 0 !== aD ? aD : null
     }
 
-    function em(mm, xm) {
-      return mm.creative && !mm.chest && xm >= mm.player.length
+    function yD(DD, ED) {
+      return DD.creative && !DD.chest && ED >= DD.player.length
     }
 
-    function Fm(mm, xm) {
-      var Qm, Xm;
-      const Om = mm.player.length;
-      if (xm >= Om || !mm.chest) return [0, Om - am.b.length];
-      const [nm, gm] = null !== (Qm = null === (Xm = (0, Ym.b)(mm.chest.type)) || void 0 === Xm ? void 0 : Xm.quickMoveRange) && void 0 !== Qm ? Qm : [0, mm.chest.numSlots];
-      return [Om + nm, Om + gm]
+    function SD(DD, ED) {
+      var aD, mD;
+      const kD = DD.player.length;
+      if (ED >= kD || !DD.chest) return [0, kD - cD.e.length];
+      const [TD, vD] = null !== (aD = null === (mD = (0, nD.b)(DD.chest.type)) || void 0 === mD ? void 0 : mD.quickMoveRange) && void 0 !== aD ? aD : [0, DD.chest.numSlots];
+      return [kD + TD, kD + vD]
     }
 
-    function bm(mm) {
-      var xm;
-      return null !== (xm = mm.amount) && void 0 !== xm ? xm : 0
+    function CD(DD) {
+      var ED;
+      return null !== (ED = DD.amount) && void 0 !== ED ? ED : 0
     }
 
-    function Vm(mm) {
-      return 0 === mm.button || void 0 === mm.button
+    function FD(DD) {
+      return 0 === DD.button || void 0 === DD.button
     }
 
-    function Dm(mm) {
-      return !!mm.shiftKey
+    function jD(DD) {
+      return !!DD.shiftKey
     }
 
-    function um(mm) {
-      return "touches" in mm || "touch" === mm.pointerType || "pen" === mm.pointerType
+    function VD(DD) {
+      return "touches" in DD || "touch" === DD.pointerType || "pen" === DD.pointerType
     }
-    const Pm = new Set,
-      tm = 50;
+    const eD = new Set,
+      bD = 50;
 
-    function Jm(mm, xm) {
-      var Qm;
-      const am = null === (Qm = mm[xm]) || void 0 === Qm ? void 0 : Qm.displayName;
-      return (0, Om.F)(am) ? "string" !== typeof xm ? "" : (!Pm.has(xm) && Pm.size < tm && (Pm.add(xm), console.warn(`No item called "${xm}", so its hover shows the name as given`)), xm) : am
+    function WD(DD, ED) {
+      var aD;
+      const cD = null === (aD = DD[ED]) || void 0 === aD ? void 0 : aD.displayName;
+      return (0, kD.L)(cD) ? "string" !== typeof ED ? "" : (!eD.has(ED) && eD.size < bD && (eD.add(ED), console.warn(`No item called "${ED}", so its hover shows the name as given`)), ED) : cD
     }
 
-    function Am(mm, xm, Qm) {
-      var am, Ym, ym, em, Fm, bm, Vm, Dm, um, Pm, tm, Am, Zm, km;
-      const om = mm.attributes,
-        Sm = null !== (am = null === (Ym = xm[mm.name]) || void 0 === Ym ? void 0 : Ym.rootName) && void 0 !== am ? am : mm.name,
-        Tm = null !== (ym = null !== (em = om.customDisplayName) && void 0 !== em ? em : null === (Fm = xm[mm.name]) || void 0 === Fm ? void 0 : Fm.displayName) && void 0 !== ym ? ym : Jm(xm, Sm);
-      let rm = Tm;
-      const dm = null === (bm = om.customAttributes) || void 0 === bm ? void 0 : bm.enchantmentTier;
-      dm && (rm = (0, nm.db)(Tm, {
-        colour: nm.Y[dm]
+    function wD(DD, ED, aD) {
+      var cD, nD, uD, yD, SD, CD, FD, jD, VD, eD, bD, wD, MD, AD;
+      const PD = DD.attributes,
+        ND = null !== (cD = null === (nD = ED[DD.name]) || void 0 === nD ? void 0 : nD.rootName) && void 0 !== cD ? cD : DD.name,
+        GD = null !== (uD = null !== (yD = PD.customDisplayName) && void 0 !== yD ? yD : null === (SD = ED[DD.name]) || void 0 === SD ? void 0 : SD.displayName) && void 0 !== uD ? uD : WD(ED, ND);
+      let tD = GD;
+      const KD = null === (CD = PD.customAttributes) || void 0 === CD ? void 0 : CD.enchantmentTier;
+      KD && (tD = (0, TD.jb)(GD, {
+        colour: TD.eb[KD]
       }));
-      const sm = null !== (Vm = null !== (Dm = null !== (um = function(mm, xm) {
-        var Qm;
-        if (void 0 === mm || null !== (Qm = xm.customAttributes) && void 0 !== Qm && Qm.author) return mm;
-        const am = (0, Xm.Nc)(mm);
-        return am.every((mm => "string" === typeof mm)) ? mm : am.map((mm => "string" === typeof mm ? mm : {
-          icon: mm.icon,
+      const HD = null !== (FD = null !== (jD = null !== (VD = function(DD, ED) {
+        var aD;
+        if (void 0 === DD || null !== (aD = ED.customAttributes) && void 0 !== aD && aD.author) return DD;
+        const cD = (0, mD.wc)(DD);
+        return cD.every((DD => "string" === typeof DD)) ? DD : cD.map((DD => "string" === typeof DD ? DD : {
+          icon: DD.icon,
           style: {
             fontSize: "1.5em"
           }
         }))
-      }(om.customDescription, om)) && void 0 !== um ? um : null === (Pm = xm[mm.name]) || void 0 === Pm ? void 0 : Pm.description) && void 0 !== Dm ? Dm : null === (tm = xm[Sm]) || void 0 === tm ? void 0 : tm.description) && void 0 !== Vm ? Vm : "";
-      let Gm = sm;
-      if (null !== (Am = om.customAttributes) && void 0 !== Am && Am.enchantments) Gm = (0, Km.d)(sm, om.customAttributes.enchantments, om.customAttributes.enchantmentData);
-      else if (Qm[Sm]) Gm = (0, nm.db)(sm), Gm.push({
+      }(PD.customDescription, PD)) && void 0 !== VD ? VD : null === (eD = ED[DD.name]) || void 0 === eD ? void 0 : eD.description) && void 0 !== jD ? jD : null === (bD = ED[ND]) || void 0 === bD ? void 0 : bD.description) && void 0 !== FD ? FD : "";
+      let QD = HD;
+      if (null !== (wD = PD.customAttributes) && void 0 !== wD && wD.enchantments) QD = (0, ID.d)(HD, PD.customAttributes.enchantments, PD.customAttributes.enchantmentData);
+      else if (aD[ND]) QD = (0, TD.jb)(HD), QD.push({
         str: "\n"
-      }), Gm.push({
+      }), QD.push({
         str: "Enchantable",
         style: {
           fontSize: "0.8em",
@@ -238,1190 +238,1190 @@ export const modules = {
           opacity: .75
         }
       });
-      else if (null !== (Zm = om.customAttributes) && void 0 !== Zm && Zm.mobSettings) {
-        var fm, hm;
-        const mm = om.customAttributes.mobSettings;
-        var Um, Nm;
-        if (Gm = [], (0, Om.F)(om.customAttributes.health) || (Gm.push({
+      else if (null !== (MD = PD.customAttributes) && void 0 !== MD && MD.mobSettings) {
+        var rD, qD;
+        const DD = PD.customAttributes.mobSettings;
+        var BD, JD;
+        if (QD = [], (0, kD.L)(PD.customAttributes.health) || (QD.push({
             str: "\n"
-          }), Gm.push({
+          }), QD.push({
             icon: "Health",
             style: {
               fontSize: "1.5em"
             }
-          }), Gm.push({
+          }), QD.push({
             str: " "
-          }), Gm.push({
-            str: om.customAttributes.health.toString()
-          }), (0, Om.F)(mm.maxHealth) || (Gm.push({
+          }), QD.push({
+            str: PD.customAttributes.health.toString()
+          }), (0, kD.L)(DD.maxHealth) || (QD.push({
             str: "/"
-          }), Gm.push({
-            str: mm.maxHealth.toString()
-          }))), !(0, Om.F)(mm.attackDamage) && mm.attackDamage > 0 && (Gm.push({
+          }), QD.push({
+            str: DD.maxHealth.toString()
+          }))), !(0, kD.L)(DD.attackDamage) && DD.attackDamage > 0 && (QD.push({
             str: "\n"
-          }), Gm.push({
+          }), QD.push({
             icon: "Iron Sword",
             style: {
               fontSize: "1.5em"
             }
-          }), Gm.push({
+          }), QD.push({
             str: " "
-          }), Gm.push({
-            str: mm.attackDamage.toString()
-          })), !(0, Om.F)(mm.secondaryAttackDamage) && mm.secondaryAttackDamage > 0 && (Gm.push({
+          }), QD.push({
+            str: DD.attackDamage.toString()
+          })), !(0, kD.L)(DD.secondaryAttackDamage) && DD.secondaryAttackDamage > 0 && (QD.push({
             str: "\n"
-          }), Gm.push({
+          }), QD.push({
             icon: "Stone Crossbow",
             style: {
               fontSize: "1.5em"
             }
-          }), Gm.push({
+          }), QD.push({
             str: " "
-          }), Gm.push({
-            str: mm.secondaryAttackDamage.toString()
-          })), (0, Om.F)(mm.baseRunningSpeed) || (Gm.push({
+          }), QD.push({
+            str: DD.secondaryAttackDamage.toString()
+          })), (0, kD.L)(DD.baseRunningSpeed) || (QD.push({
             str: "\n"
-          }), Gm.push({
+          }), QD.push({
             icon: "Speed",
             style: {
               fontSize: "1.5em"
             }
-          }), Gm.push({
+          }), QD.push({
             str: " "
-          }), Gm.push({
-            str: mm.baseRunningSpeed.toFixed(2)
-          })), "Saddled" === mm.metaInfo) Gm.push({
+          }), QD.push({
+            str: DD.baseRunningSpeed.toFixed(2)
+          })), "Saddled" === DD.metaInfo) QD.push({
           str: "\n"
-        }), Gm.push({
+        }), QD.push({
           str: {
             translationKey: "general:has"
           }
-        }), Gm.push({
+        }), QD.push({
           str: " "
-        }), Gm.push({
-          icon: null !== (Um = null === (Nm = mm.tameInfo) || void 0 === Nm ? void 0 : Nm.saddleItemName) && void 0 !== Um ? Um : "Saddle",
+        }), QD.push({
+          icon: null !== (BD = null === (JD = DD.tameInfo) || void 0 === JD ? void 0 : JD.saddleItemName) && void 0 !== BD ? BD : "Saddle",
           style: {
             fontSize: "1.5em"
           }
         });
-        if (Gm.push({
+        if (QD.push({
             str: "\n"
-          }), Gm.push({
+          }), QD.push({
             str: "\n"
-          }), mm.petInfo && null !== (fm = mm.tameInfo) && void 0 !== fm && fm.supportsFriendship) {
-          const xm = gm.b.getIconsFromFriendshipPoints(mm.petInfo.friendshipPoints);
-          for (const mm of xm) Gm.push({
-            icon: mm,
+          }), DD.petInfo && null !== (rD = DD.tameInfo) && void 0 !== rD && rD.supportsFriendship) {
+          const ED = vD.c.getIconsFromFriendshipPoints(DD.petInfo.friendshipPoints);
+          for (const DD of ED) QD.push({
+            icon: DD,
             style: {
               fontSize: "1.5em"
             }
           });
-          Gm.push({
+          QD.push({
             str: "\n"
           });
-          const Qm = gm.b.getMobHungerLevel(mm.petInfo.lastFedAt, (0, cm.v)());
-          for (const mm of gm.b.hungerLevelIcons[Qm]) Gm.push({
-            icon: mm,
+          const aD = vD.c.getMobHungerLevel(DD.petInfo.lastFedAt, (0, sD.A)());
+          for (const DD of vD.c.hungerLevelIcons[aD]) QD.push({
+            icon: DD,
             style: {
               fontSize: "1.5em"
             }
           });
-          Gm.push({
+          QD.push({
             str: " "
-          }), Gm.push({
-            str: gm.b.hungerLevelTranslations[Qm],
+          }), QD.push({
+            str: vD.c.hungerLevelTranslations[aD],
             style: {
               fontWeight: "bolder"
             }
           })
         }
-        if (mm.tameInfo && null !== (hm = mm.tameInfo) && void 0 !== hm && hm.supportsFriendship) {
-          var wm, Im;
-          let xm = null !== (wm = mm.tameInfo.likedFoods) && void 0 !== wm ? wm : [];
-          Gm.push({
+        if (DD.tameInfo && null !== (qD = DD.tameInfo) && void 0 !== qD && qD.supportsFriendship) {
+          var RD, XD;
+          let ED = null !== (RD = DD.tameInfo.likedFoods) && void 0 !== RD ? RD : [];
+          QD.push({
             str: "\n"
-          }), Gm.push({
+          }), QD.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: gm.b.feedTextColours[gm.b.MobFoodType.Superliked]
+              color: vD.c.feedTextColours[vD.c.MobFoodType.Superliked]
             }
-          }), Gm.push({
+          }), QD.push({
             str: " "
-          }), null !== (Im = mm.petInfo) && void 0 !== Im && Im.superlikedFoodKnown ? (Gm.push({
-            icon: mm.petInfo.superlikedFood,
+          }), null !== (XD = DD.petInfo) && void 0 !== XD && XD.superlikedFoodKnown ? (QD.push({
+            icon: DD.petInfo.superlikedFood,
             style: {
               fontSize: "1.5em"
             }
-          }), xm = xm.filter((xm => xm !== mm.petInfo.superlikedFood))) : Gm.push({
+          }), ED = ED.filter((ED => ED !== DD.petInfo.superlikedFood))) : QD.push({
             icon: "Question Mark",
             style: {
               fontSize: "1.5em"
             }
-          }), Gm.push({
+          }), QD.push({
             str: "\n"
-          }), Gm.push({
+          }), QD.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: gm.b.feedTextColours[gm.b.MobFoodType.Liked]
+              color: vD.c.feedTextColours[vD.c.MobFoodType.Liked]
             }
-          }), Gm.push({
+          }), QD.push({
             str: " "
           });
-          for (const mm of xm) Gm.push({
-            icon: mm,
+          for (const DD of ED) QD.push({
+            icon: DD,
             style: {
               fontSize: "1.5em"
             }
           });
-          Gm.push({
+          QD.push({
             str: "\n"
-          }), Gm.push({
+          }), QD.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: gm.b.feedTextColours[gm.b.MobFoodType.Neutral]
+              color: vD.c.feedTextColours[vD.c.MobFoodType.Neutral]
             }
-          }), Gm.push({
+          }), QD.push({
             str: " "
           });
-          for (const Qm of null !== (Em = mm.tameInfo.neutralFoods) && void 0 !== Em ? Em : []) {
-            var Em;
-            Gm.push({
-              icon: Qm,
+          for (const aD of null !== (oD = DD.tameInfo.neutralFoods) && void 0 !== oD ? oD : []) {
+            var oD;
+            QD.push({
+              icon: aD,
               style: {
                 fontSize: "1.5em"
               }
             })
           }
-          Gm.push({
+          QD.push({
             str: "\n"
-          }), Gm.push({
+          }), QD.push({
             icon: "Pixelated Heart",
             style: {
               fontSize: "1.5em",
-              color: gm.b.feedTextColours[gm.b.MobFoodType.Disliked]
+              color: vD.c.feedTextColours[vD.c.MobFoodType.Disliked]
             }
-          }), Gm.push({
+          }), QD.push({
             str: " "
           });
-          for (const Qm of null !== (Bm = mm.tameInfo.dislikedFoods) && void 0 !== Bm ? Bm : []) {
-            var Bm;
-            Gm.push({
-              icon: Qm,
+          for (const aD of null !== (LD = DD.tameInfo.dislikedFoods) && void 0 !== LD ? LD : []) {
+            var LD;
+            QD.push({
+              icon: aD,
               style: {
                 fontSize: "1.5em"
               }
             })
           }
         }
-        Gm.length > 0 ? (Gm.shift(), Gm.unshift(...(0, nm.db)(sm))) : Gm = (0, nm.db)(sm)
+        QD.length > 0 ? (QD.shift(), QD.unshift(...(0, TD.jb)(HD))) : QD = (0, TD.jb)(HD)
       }
       return {
-        name: rm,
-        desc: Gm,
-        fontStyle: null !== (km = om.customAttributes) && void 0 !== km && km.author ? "italic" : "normal"
+        name: tD,
+        desc: QD,
+        fontStyle: null !== (AD = PD.customAttributes) && void 0 !== AD && AD.author ? "italic" : "normal"
       }
     }
 
-    function Zm(mm, xm, Qm, am) {
-      const Xm = ym(mm, Qm),
-        Om = ym(mm, am);
-      if (!Xm) return !1;
-      const nm = xm[Xm.name].armourReduction,
-        gm = xm[Om.name].armourReduction;
-      if (gm === nm) {
-        var Ym, cm, Km, em;
-        const mm = null !== (Ym = null === (cm = Xm.attributes.customAttributes) || void 0 === cm ? void 0 : cm.enchantmentTier) && void 0 !== Ym ? Ym : "Tier 0",
-          xm = null !== (Km = null === (em = Om.attributes.customAttributes) || void 0 === em ? void 0 : em.enchantmentTier) && void 0 !== Km ? Km : "Tier 0";
-        return parseInt(mm.replace("Tier ", "")) >= parseInt(xm.replace("Tier ", ""))
+    function MD(DD, ED, aD, cD) {
+      const mD = uD(DD, aD),
+        kD = uD(DD, cD);
+      if (!mD) return !1;
+      const TD = ED[mD.name].armourReduction,
+        vD = ED[kD.name].armourReduction;
+      if (vD === TD) {
+        var nD, sD, ID, yD;
+        const DD = null !== (nD = null === (sD = mD.attributes.customAttributes) || void 0 === sD ? void 0 : sD.enchantmentTier) && void 0 !== nD ? nD : "Tier 0",
+          ED = null !== (ID = null === (yD = kD.attributes.customAttributes) || void 0 === yD ? void 0 : yD.enchantmentTier) && void 0 !== ID ? ID : "Tier 0";
+        return parseInt(DD.replace("Tier ", "")) >= parseInt(ED.replace("Tier ", ""))
       }
-      return nm > gm
+      return TD > vD
     }
 
-    function km(mm) {
-      let xm;
-      if ("number" === typeof mm) {
-        const Qm = document.querySelector(`[data-inven-idx="${mm}"]`);
-        if (!Qm) return null;
-        xm = Qm.getBoundingClientRect()
-      } else xm = mm.getBoundingClientRect();
+    function AD(DD) {
+      let ED;
+      if ("number" === typeof DD) {
+        const aD = document.querySelector(`[data-inven-idx="${DD}"]`);
+        if (!aD) return null;
+        ED = aD.getBoundingClientRect()
+      } else ED = DD.getBoundingClientRect();
       return {
-        x: xm.left + xm.width / 2,
-        y: xm.top + xm.height / 2
+        x: ED.left + ED.width / 2,
+        y: ED.top + ED.height / 2
       }
     }
   },
-  39607: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => Vm,
-      c: () => Dm,
-      e: () => um
+  39923: (DD, ED, aD) => {
+    aD.d(ED, {
+      c: () => FD,
+      e: () => jD,
+      f: () => VD
     });
-    var am = Qm(1523),
-      Xm = Qm(54),
-      Om = Qm(1733),
-      nm = Qm(7663),
-      gm = Qm(1577),
-      Ym = Qm(3398),
-      cm = Qm(1469),
-      Km = Qm(5111),
-      ym = Qm(2762),
-      em = Qm(39611),
-      Fm = Qm(1949),
-      bm = Qm(1375);
+    var cD = aD(1583),
+      mD = aD(70),
+      kD = aD(1803),
+      TD = aD(7696),
+      vD = aD(1642),
+      nD = aD(3404),
+      sD = aD(1522),
+      ID = aD(5006),
+      uD = aD(2820),
+      yD = aD(39928),
+      SD = aD(2025),
+      CD = aD(1435);
 
-    function Vm(mm) {
+    function FD(DD) {
       let {
-        show: xm,
-        onClose: Qm
-      } = mm;
+        show: ED,
+        onClose: aD
+      } = DD;
       const {
-        t: Xm
-      } = (0, cm.A)(), {
-        requestedGameNameWithVariation: Om,
-        lobbyName: em,
-        shownLobbyName: Vm
-      } = (0, ym.k)("connectedGame"), um = (0, Ym.b)(Om, em, !1);
-      return (0, Km.e)() && (0, bm.jsx)(nm.e, {
+        t: mD
+      } = (0, sD.H)(), {
+        requestedGameNameWithVariation: kD,
+        lobbyName: yD,
+        shownLobbyName: FD
+      } = (0, uD.j)("connectedGame"), VD = (0, nD.b)(kD, yD, !1);
+      return (0, ID.e)() && (0, CD.jsx)(TD.c, {
         className: "InviteLinkBoxBackgroundScreen",
-        show: xm,
-        close: Qm,
+        show: ED,
+        close: aD,
         padShowsHud: !0,
         togglePointerLock: !1,
         globallyUniqueKey: "InviteLinkBox",
         doGameplayStartStopOnShow: !0,
-        children: (0, bm.jsxs)(am.e, {
+        children: (0, CD.jsxs)(cD.c, {
           level: 3,
           size: "large",
           surface: "panel",
           className: "InviteLinkBox AnimFadeInScaleUp",
-          children: [(0, bm.jsx)(gm.c, {
-            children: Xm("worldSocial:title")
-          }), (0, bm.jsxs)("div", {
+          children: [(0, CD.jsx)(vD.e, {
+            children: mD("worldSocial:title")
+          }), (0, CD.jsxs)("div", {
             className: "InviteLinkBoxGame",
-            children: [(0, bm.jsx)("div", {
+            children: [(0, CD.jsx)("div", {
               className: "SmallTextBold",
-              children: null === um ? (0, bm.jsx)(Fm.c, {}) : um
-            }), (0, bm.jsxs)("div", {
+              children: null === VD ? (0, CD.jsx)(SD.c, {}) : VD
+            }), (0, CD.jsxs)("div", {
               className: "InviteLinkBoxLobby",
-              children: [Xm("homePage:lobbyName"), ": ", Vm]
+              children: [mD("homePage:lobbyName"), ": ", FD]
             })]
-          }), (0, bm.jsx)(Dm, {})]
+          }), (0, CD.jsx)(jD, {})]
         })
       })
     }
 
-    function Dm() {
+    function jD() {
       const {
-        t: mm
-      } = (0, cm.A)(), xm = um(!0);
-      return (0, bm.jsx)(em.e, {
+        t: DD
+      } = (0, sD.H)(), ED = VD(!0);
+      return (0, CD.jsx)(yD.b, {
         kind: "link",
-        text: xm,
-        label: mm("settingsMenu:inviteLink"),
+        text: ED,
+        label: DD("settingsMenu:inviteLink"),
         clickId: "invite_link.copy_link"
       })
     }
 
-    function um(mm) {
-      const [xm, Qm] = (0, Xm.useState)(null);
-      return (0, Xm.useEffect)((() => {
-        if (!mm) return;
-        let xm = !0;
-        return (0, Om.D)().then((mm => {
-          xm && Qm(mm)
-        })).catch((mm => {
-          console.error("Failed to get invite link:", mm)
+    function VD(DD) {
+      const [ED, aD] = (0, mD.useState)(null);
+      return (0, mD.useEffect)((() => {
+        if (!DD) return;
+        let ED = !0;
+        return (0, kD.C)().then((DD => {
+          ED && aD(DD)
+        })).catch((DD => {
+          console.error("Failed to get invite link:", DD)
         })), () => {
-          xm = !1
+          ED = !1
         }
-      }), [mm]), xm
+      }), [DD]), ED
     }
   },
-  39611: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => Vm
+  39928: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => FD
     });
-    var am = Qm(54),
-      Xm = Qm(1349),
-      Om = Qm.n(Xm),
-      nm = Qm(1469),
-      gm = Qm(2196),
-      Ym = Qm(16),
-      cm = Qm(1969),
-      Km = Qm(5124),
-      ym = Qm(1934),
-      em = Qm(1835),
-      Fm = Qm(1523),
-      bm = Qm(1375);
+    var cD = aD(70),
+      mD = aD(1399),
+      kD = aD.n(mD),
+      TD = aD(1522),
+      vD = aD(2255),
+      nD = aD(25),
+      sD = aD(2040),
+      ID = aD(5020),
+      uD = aD(2012),
+      yD = aD(1911),
+      SD = aD(1583),
+      CD = aD(1435);
 
-    function Vm(mm) {
+    function FD(DD) {
       let {
-        kind: xm,
-        text: Qm,
-        label: Xm,
-        clickId: Vm,
-        pending: Dm = !1,
-        extraButton: um
-      } = mm;
+        kind: ED,
+        text: aD,
+        label: mD,
+        clickId: FD,
+        pending: jD = !1,
+        extraButton: VD
+      } = DD;
       const {
-        t: Pm
-      } = (0, nm.A)(), {
-        isTouchScreen: tm
-      } = (0, Ym.s)(["isTouchScreen"]), [Jm] = (0, am.useState)(tm), [Am, Zm] = (0, Km.m)(), km = (0, am.useRef)(null), om = Jm && "link" === xm && (0, Km.i)(), Sm = mm => {
-        null !== Qm && (0, Km.l)(Qm, {
-          useShareSheet: mm,
-          shareText: Pm("socialBar:worldLinkShareText"),
-          onOutcome: mm => {
-            if ((0, cm.reportAnalyticsClick)({
-                id: Vm,
-                value: "copied" === mm && "code" === xm ? "code" : mm
-              }), "copied" === mm) Zm();
-            else if ("failed" === mm) {
-              var Qm;
-              null === (Qm = km.current) || void 0 === Qm || Qm.focus(), gm.i.showMessage({
+        t: eD
+      } = (0, TD.H)(), {
+        isTouchScreen: bD
+      } = (0, nD.n)(["isTouchScreen"]), [WD] = (0, cD.useState)(bD), [wD, MD] = (0, ID.l)(), AD = (0, cD.useRef)(null), PD = WD && "link" === ED && (0, ID.f)(), ND = DD => {
+        null !== aD && (0, ID.i)(aD, {
+          useShareSheet: DD,
+          shareText: eD("socialBar:worldLinkShareText"),
+          onOutcome: DD => {
+            if ((0, sD.reportAnalyticsClick)({
+                id: FD,
+                value: "copied" === DD && "code" === ED ? "code" : DD
+              }), "copied" === DD) MD();
+            else if ("failed" === DD) {
+              var aD;
+              null === (aD = AD.current) || void 0 === aD || aD.focus(), vD.h.showMessage({
                 translationKey: "partyBar:copyFailed"
               })
             }
           }
         })
       };
-      return (0, bm.jsxs)("div", {
-        className: Om()("InviteLinkRow", {
-          InviteLinkRowShares: om
+      return (0, CD.jsxs)("div", {
+        className: kD()("InviteLinkRow", {
+          InviteLinkRowShares: PD
         }),
-        children: ["code" === xm && (0, bm.jsx)("span", {
+        children: ["code" === ED && (0, CD.jsx)("span", {
           className: "InviteLinkRowCodeLabel",
-          children: Xm
-        }), (0, bm.jsx)(Fm.e, {
+          children: mD
+        }), (0, CD.jsx)(SD.c, {
           as: "input",
           level: 2,
           surface: "input",
-          ref: km,
+          ref: AD,
           className: "InviteLinkRowLink",
           readOnly: !0,
-          value: null !== Qm && void 0 !== Qm ? Qm : "",
-          "aria-label": Xm,
-          onFocus: mm => {
-            mm.currentTarget.select()
+          value: null !== aD && void 0 !== aD ? aD : "",
+          "aria-label": mD,
+          onFocus: DD => {
+            DD.currentTarget.select()
           }
-        }), (0, bm.jsxs)(ym.f, {
+        }), (0, CD.jsxs)(uD.h, {
           className: "InviteLinkRowCopy",
-          disabled: Dm || null === Qm,
+          disabled: jD || null === aD,
           onClick: () => {
-            Sm(!1)
+            ND(!1)
           },
-          children: [(0, bm.jsx)(em.d, {
-            name: Am ? "check" : "copy"
-          }), " ", Pm(Am ? "general:copied" : "general:copy")]
-        }), um, om && (0, bm.jsxs)(ym.f, {
+          children: [(0, CD.jsx)(yD.e, {
+            name: wD ? "check" : "copy"
+          }), " ", eD(wD ? "general:copied" : "general:copy")]
+        }), VD, PD && (0, CD.jsxs)(uD.h, {
           className: "InviteLinkRowShare",
-          disabled: Dm || null === Qm,
+          disabled: jD || null === aD,
           onClick: () => {
-            Sm(!0)
+            ND(!0)
           },
-          children: [(0, bm.jsx)(em.d, {
+          children: [(0, CD.jsx)(yD.e, {
             name: "up-from-bracket"
-          }), " ", Pm("worldSocial:share")]
+          }), " ", eD("worldSocial:share")]
         })]
       })
     }
   },
-  39549: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => um
+  39860: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => VD
     });
-    var am = Qm(1349),
-      Xm = Qm.n(am),
-      Om = Qm(54),
-      nm = Qm(63),
-      gm = Qm(39557),
-      Ym = Qm(39539),
-      cm = Qm(11161),
-      Km = Qm(6111),
-      ym = Qm(5911),
-      em = Qm(1391),
-      Fm = Qm(39562),
-      bm = Qm(1136),
-      Vm = Qm(6119),
-      Dm = Qm(1375);
+    var cD = aD(1399),
+      mD = aD.n(cD),
+      kD = aD(70),
+      TD = aD(85),
+      vD = aD(39866),
+      nD = aD(39844),
+      sD = aD(11187),
+      ID = aD(6082),
+      uD = aD(5867),
+      yD = aD(1450),
+      SD = aD(39868),
+      CD = aD(1170),
+      FD = aD(6087),
+      jD = aD(1435);
 
-    function um(mm) {
+    function VD(DD) {
       let {
-        tabs: xm,
-        value: Qm,
-        onChange: am,
-        ariaLabel: um,
-        reselectable: Pm,
-        rowRef: tm,
-        swipeable: Jm = !1,
-        dropdown: Am = !1
-      } = mm;
-      const Zm = (0, Om.useRef)(null),
-        km = null !== tm && void 0 !== tm ? tm : Zm,
+        tabs: ED,
+        value: aD,
+        onChange: cD,
+        ariaLabel: VD,
+        reselectable: eD,
+        rowRef: bD,
+        swipeable: WD = !1,
+        dropdown: wD = !1
+      } = DD;
+      const MD = (0, kD.useRef)(null),
+        AD = null !== bD && void 0 !== bD ? bD : MD,
         {
-          tabs: om,
-          body: Sm,
-          pageTabs: Tm
-        } = (0, Om.useContext)(Ym.l);
-      (0, cm.e)(Sm, Jm && null !== om, (mm => {
-        const Xm = xm.findIndex((mm => mm.value === Qm)),
-          Om = xm[Xm + mm];
-        void 0 !== Om && am(Om.value)
+          tabs: PD,
+          body: ND,
+          pageTabs: GD
+        } = (0, kD.useContext)(nD.m);
+      (0, sD.i)(ND, WD && null !== PD, (DD => {
+        const mD = ED.findIndex((DD => DD.value === aD)),
+          kD = ED[mD + DD];
+        void 0 !== kD && cD(kD.value)
       }));
-      const rm = (0, bm.k)(em.v),
-        dm = xm.length > 1 && (rm || Am || Tm),
-        sm = Tm && xm.length < 2;
-      if ((0, Fm.c)(km, {
-          attached: null !== om && !sm
-        }), (0, Om.useLayoutEffect)((() => {
-          const mm = km.current,
-            xm = null === mm || void 0 === mm ? void 0 : mm.querySelector(".SegmentedToggleOptionSelected");
-          mm && xm && (0, Vm.b)(mm, xm, "x")
-        }), [Qm, om, km, dm]), null === om || sm) return null;
-      const Gm = xm.map((mm => ({
-        value: mm.value,
-        label: (0, Dm.jsxs)("span", {
+      const tD = (0, CD.k)(yD.o),
+        KD = ED.length > 1 && (tD || wD || GD),
+        HD = GD && ED.length < 2;
+      if ((0, SD.b)(AD, {
+          attached: null !== PD && !HD
+        }), (0, kD.useLayoutEffect)((() => {
+          const DD = AD.current,
+            ED = null === DD || void 0 === DD ? void 0 : DD.querySelector(".SegmentedToggleOptionSelected");
+          DD && ED && (0, FD.b)(DD, ED, "x")
+        }), [aD, PD, AD, KD]), null === PD || HD) return null;
+      const QD = ED.map((DD => ({
+        value: DD.value,
+        label: (0, jD.jsxs)("span", {
           className: "MenuBarTab",
-          "data-menu-tab": mm.value,
-          children: [(0, Dm.jsx)("span", {
+          "data-menu-tab": DD.value,
+          children: [(0, jD.jsx)("span", {
             className: "MenuBarTabIcon",
-            children: (0, Dm.jsx)(gm.b, {
-              icon: mm.icon
+            children: (0, jD.jsx)(vD.e, {
+              icon: DD.icon
             })
-          }), (0, Dm.jsx)("span", {
+          }), (0, jD.jsx)("span", {
             className: "MenuBarTabLabel",
-            children: mm.label
+            children: DD.label
           })]
         }),
-        ariaLabel: mm.label
+        ariaLabel: DD.label
       })));
-      return (0, nm.createPortal)((0, Dm.jsxs)("div", {
-        ref: km,
-        className: Xm()({
-          MenuBarTabsDropdown: dm,
-          MenuBarTabs: !dm
+      return (0, TD.createPortal)((0, jD.jsxs)("div", {
+        ref: AD,
+        className: mD()({
+          MenuBarTabsDropdown: KD,
+          MenuBarTabs: !KD
         }),
-        children: [dm && (0, Dm.jsx)(Km.c, {
-          options: Gm,
-          value: Qm,
+        children: [KD && (0, jD.jsx)(ID.c, {
+          options: QD,
+          value: aD,
           menuClassName: "MenuBarTabsDropdownMenu",
           keyboard: !0,
-          onChange: mm => {
-            am(mm.value)
+          onChange: DD => {
+            cD(DD.value)
           }
-        }), !dm && (0, Dm.jsx)(ym.d, {
-          options: Gm,
-          value: Qm,
+        }), !KD && (0, jD.jsx)(uD.c, {
+          options: QD,
+          value: aD,
           padTabs: "2",
-          ariaLabel: um,
-          reselectable: Pm,
-          onChange: am
+          ariaLabel: VD,
+          reselectable: eD,
+          onChange: cD
         })]
-      }), om)
+      }), PD)
     }
   },
-  39542: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => bm,
-      h: () => Vm
+  39851: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => CD,
+      g: () => FD
     });
-    var am = Qm(1349),
-      Xm = Qm.n(am),
-      Om = Qm(54),
-      nm = Qm(39539),
-      gm = Qm(39549),
-      Ym = Qm(39568),
-      cm = Qm(39570),
-      Km = Qm(1391),
-      ym = Qm(1136),
-      em = Qm(6119),
-      Fm = Qm(1375);
-    const bm = (0, Om.forwardRef)((function(mm, xm) {
+    var cD = aD(1399),
+      mD = aD.n(cD),
+      kD = aD(70),
+      TD = aD(39844),
+      vD = aD(39860),
+      nD = aD(39874),
+      sD = aD(39882),
+      ID = aD(1450),
+      uD = aD(1170),
+      yD = aD(6087),
+      SD = aD(1435);
+    const CD = (0, kD.forwardRef)((function(DD, ED) {
       let {
-        className: Qm,
-        bleed: am = !1,
-        clearFoot: Om = !1,
-        ...nm
-      } = mm;
-      return (0, Fm.jsx)("div", {
-        ref: xm,
-        className: Xm()("FullScreenMenu", {
-          FullScreenMenuBleed: am,
-          FullScreenMenuClearFoot: Om
-        }, Qm),
-        ...nm
+        className: aD,
+        bleed: cD = !1,
+        clearFoot: kD = !1,
+        ...TD
+      } = DD;
+      return (0, SD.jsx)("div", {
+        ref: ED,
+        className: mD()("FullScreenMenu", {
+          FullScreenMenuBleed: cD,
+          FullScreenMenuClearFoot: kD
+        }, aD),
+        ...TD
       })
     }));
 
-    function Vm(mm) {
+    function FD(DD) {
       let {
-        tabs: xm,
-        value: Qm,
-        onChange: am,
-        ariaLabel: bm,
-        reselectable: Vm = !1,
-        swipeable: Dm = !1,
-        tabsRef: um,
-        tallTabs: Pm = !1,
-        children: tm
-      } = mm;
-      const Jm = (0, ym.k)(Km.k),
+        tabs: ED,
+        value: aD,
+        onChange: cD,
+        ariaLabel: CD,
+        reselectable: FD = !1,
+        swipeable: jD = !1,
+        tabsRef: VD,
+        tallTabs: eD = !1,
+        children: bD
+      } = DD;
+      const WD = (0, uD.k)(ID.f),
         {
-          pageTabs: Am
-        } = (0, Om.useContext)(nm.l);
-      (0, nm.m)(!Jm && !Am);
-      const Zm = (0, Om.useRef)(null),
-        km = (0, Om.useCallback)((mm => {
-          Zm.current = mm, null === um || void 0 === um || um(mm)
-        }), [um]);
-      return (0, Om.useLayoutEffect)((() => {
-        const mm = Zm.current,
-          xm = null === mm || void 0 === mm ? void 0 : mm.querySelector(".ActiveMenuSideBarBodyTab");
-        mm && xm && (0, em.b)(mm, xm, "y")
-      }), [Qm, Jm]), (0, Fm.jsxs)("div", {
-        className: Xm()("TabbedMenu", {
-          TabbedMenuTabsInBar: Jm,
-          TabbedMenuUnderBar: Am && !Jm
+          pageTabs: wD
+        } = (0, kD.useContext)(TD.m);
+      (0, TD.p)(!WD && !wD);
+      const MD = (0, kD.useRef)(null),
+        AD = (0, kD.useCallback)((DD => {
+          MD.current = DD, null === VD || void 0 === VD || VD(DD)
+        }), [VD]);
+      return (0, kD.useLayoutEffect)((() => {
+        const DD = MD.current,
+          ED = null === DD || void 0 === DD ? void 0 : DD.querySelector(".ActiveMenuSideBarBodyTab");
+        DD && ED && (0, yD.b)(DD, ED, "y")
+      }), [aD, WD]), (0, SD.jsxs)("div", {
+        className: mD()("TabbedMenu", {
+          TabbedMenuTabsInBar: WD,
+          TabbedMenuUnderBar: wD && !WD
         }),
-        children: [Jm && (0, Fm.jsx)(gm.d, {
-          tabs: xm,
-          value: Qm,
-          onChange: am,
-          ariaLabel: bm,
-          reselectable: Vm,
-          swipeable: Dm,
+        children: [WD && (0, SD.jsx)(vD.b, {
+          tabs: ED,
+          value: aD,
+          onChange: cD,
+          ariaLabel: CD,
+          reselectable: FD,
+          swipeable: jD,
           dropdown: !0
-        }), !Jm && (0, Fm.jsxs)("div", {
+        }), !WD && (0, SD.jsxs)("div", {
           className: "TabbedMenuSide",
-          children: [!Am && (0, Fm.jsx)(Ym.i, {
+          children: [!wD && (0, SD.jsx)(nD.g, {
             place: "tabs"
-          }), (0, Fm.jsx)("div", {
-            ref: km,
+          }), (0, SD.jsx)("div", {
+            ref: AD,
             className: "TabbedMenuTabs",
-            children: (0, Fm.jsx)(cm.c, {
-              items: xm.map((mm => ({
-                id: mm.value,
-                title: mm.label,
-                icon: mm.icon,
+            children: (0, SD.jsx)(sD.e, {
+              items: ED.map((DD => ({
+                id: DD.value,
+                title: DD.label,
+                icon: DD.icon,
                 redDot: !1
               }))),
-              selectedItemId: Qm,
-              ariaLabel: bm,
-              onClick: mm => {
-                (mm !== Qm || Vm) && am(mm)
+              selectedItemId: aD,
+              ariaLabel: CD,
+              onClick: DD => {
+                (DD !== aD || FD) && cD(DD)
               },
-              tall: Pm
+              tall: eD
             })
           })]
-        }), (0, Fm.jsx)("div", {
+        }), (0, SD.jsx)("div", {
           className: "TabbedMenuContent",
           "data-pad-tab-panel": !0,
-          children: tm
+          children: bD
         })]
       })
     }
   },
-  39568: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => Vm,
-      i: () => Dm
+  39874: (DD, ED, aD) => {
+    aD.d(ED, {
+      d: () => FD,
+      g: () => jD
     });
-    var am = Qm(54),
-      Xm = Qm(1349),
-      Om = Qm.n(Xm),
-      nm = Qm(16),
-      gm = Qm(13657),
-      Ym = Qm(1351),
-      cm = Qm(1363),
-      Km = Qm(1361),
-      ym = Qm(1469),
-      em = Qm(1835),
-      Fm = Qm(1934),
-      bm = Qm(1375);
+    var cD = aD(70),
+      mD = aD(1399),
+      kD = aD.n(mD),
+      TD = aD(25),
+      vD = aD(13779),
+      nD = aD(1407),
+      sD = aD(1424),
+      ID = aD(1415),
+      uD = aD(1522),
+      yD = aD(1911),
+      SD = aD(2012),
+      CD = aD(1435);
 
-    function Vm(mm) {
+    function FD(DD) {
       let {
-        className: xm,
-        labelClassName: Qm,
-        quiet: am,
-        titled: Xm,
-        analyticsClick: Om
-      } = mm;
+        className: ED,
+        labelClassName: aD,
+        quiet: cD,
+        titled: mD,
+        analyticsClick: kD
+      } = DD;
       const {
-        t: nm
-      } = (0, ym.A)(), Ym = nm("settingsMenu:exitGame");
-      return (0, bm.jsx)(Fm.T, {
-        quiet: am,
-        className: xm,
-        analyticsClick: Om,
-        title: Xm ? Ym : void 0,
+        t: TD
+      } = (0, uD.H)(), nD = TD("settingsMenu:exitGame");
+      return (0, CD.jsx)(SD.R, {
+        quiet: cD,
+        className: ED,
+        analyticsClick: kD,
+        title: mD ? nD : void 0,
         touchPressOn: "pointerup",
         onClick: () => {
-          (0, gm.d)()
+          (0, vD.b)()
         },
-        children: (0, bm.jsxs)("span", {
-          className: Qm,
-          children: [(0, bm.jsx)(em.d, {
+        children: (0, CD.jsxs)("span", {
+          className: aD,
+          children: [(0, CD.jsx)(yD.e, {
             name: "right-from-bracket"
-          }), (0, bm.jsx)("span", {
+          }), (0, CD.jsx)("span", {
             className: "LeaveLobbyText",
-            children: Ym
+            children: nD
           })]
         })
       })
     }
-    const Dm = (0, am.memo)((function(mm) {
+    const jD = (0, cD.memo)((function(DD) {
       let {
-        place: xm
-      } = mm;
+        place: ED
+      } = DD;
       const {
-        gameState: Qm
-      } = (0, nm.s)(["gameState"]), am = (0, Km.M)((0, cm.d)((0, Ym.m)()));
-      return "inGame" !== Qm || "page" !== (null === am || void 0 === am ? void 0 : am.kind) ? null : (0, bm.jsx)(Vm, {
+        gameState: aD
+      } = (0, TD.n)(["gameState"]), cD = (0, ID.O)((0, sD.e)((0, nD.p)()));
+      return "inGame" !== aD || "page" !== (null === cD || void 0 === cD ? void 0 : cD.kind) ? null : (0, CD.jsx)(FD, {
         quiet: !0,
-        className: Om()("MenuPageLeave", {
-          MenuPageLeaveInBar: "bar" === xm,
-          MenuPageLeaveOnTabs: "tabs" === xm
+        className: kD()("MenuPageLeave", {
+          MenuPageLeaveInBar: "bar" === ED,
+          MenuPageLeaveOnTabs: "tabs" === ED
         }),
         labelClassName: "MenuPageLeaveLabel",
-        titled: "bar" === xm,
+        titled: "bar" === ED,
         analyticsClick: {
           id: "menu.leave_lobby",
-          value: (0, Km.x)(am)
+          value: (0, ID.n)(cD)
         }
       })
     }))
   },
-  39970: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => Dm,
-      e: () => um,
-      g: () => Ym,
-      i: () => Km,
-      k: () => em,
-      n: () => Vm
+  40306: (DD, ED, aD) => {
+    aD.d(ED, {
+      c: () => jD,
+      d: () => VD,
+      e: () => nD,
+      g: () => ID,
+      k: () => yD,
+      o: () => FD
     });
-    var am = Qm(54),
-      Xm = Qm(1586),
-      Om = Qm(16);
-    let nm = !1;
-    const gm = new Xm.e;
+    var cD = aD(70),
+      mD = aD(1647),
+      kD = aD(25);
+    let TD = !1;
+    const vD = new mD.b;
 
-    function Ym() {
-      const [mm, xm] = (0, am.useState)(nm);
-      return (0, am.useEffect)((() => (xm(nm), gm.add(xm))), []), mm
+    function nD() {
+      const [DD, ED] = (0, cD.useState)(TD);
+      return (0, cD.useEffect)((() => (ED(TD), vD.add(ED))), []), DD
     }
-    const cm = 800;
+    const sD = 800;
 
-    function Km(mm) {
-      return tm(mm + cm)
+    function ID(DD) {
+      return bD(DD + sD)
     }
-    const ym = 600;
+    const uD = 600;
 
-    function em(mm) {
-      return tm(mm + ym)
+    function yD(DD) {
+      return bD(DD + uD)
     }
-    let Fm = 0,
-      bm = 0;
+    let SD = 0,
+      CD = 0;
 
-    function Vm(mm) {
-      (0, am.useEffect)((() => {
-        if (mm) return Pm(Fm + 1, bm), () => {
-          Pm(Fm - 1, bm)
+    function FD(DD) {
+      (0, cD.useEffect)((() => {
+        if (DD) return eD(SD + 1, CD), () => {
+          eD(SD - 1, CD)
         }
-      }), [mm])
+      }), [DD])
     }
 
-    function Dm(mm) {
-      (0, am.useEffect)((() => {
-        if (mm) return Om.e.set({
+    function jD(DD) {
+      (0, cD.useEffect)((() => {
+        if (DD) return kD.d.set({
           isChatFoldedByPostMatch: !0
         }), () => {
-          Om.e.set({
+          kD.d.set({
             isChatFoldedByPostMatch: !1
           })
         }
-      }), [mm])
+      }), [DD])
     }
 
-    function um(mm) {
-      (0, am.useEffect)((() => {
-        if (mm) return Pm(Fm, bm + 1), () => {
-          Pm(Fm, bm - 1)
+    function VD(DD) {
+      (0, cD.useEffect)((() => {
+        if (DD) return eD(SD, CD + 1), () => {
+          eD(SD, CD - 1)
         }
-      }), [mm])
+      }), [DD])
     }
 
-    function Pm(mm, xm) {
-      Fm = mm, bm = xm, Om.e.set({
-        isUiHiddenByPostMatch: mm > 0
+    function eD(DD, ED) {
+      SD = DD, CD = ED, kD.d.set({
+        isUiHiddenByPostMatch: DD > 0
       });
-      const Qm = mm + xm > 0;
-      Qm !== nm && (nm = Qm, gm.forEach((mm => {
-        mm(Qm)
+      const aD = DD + ED > 0;
+      aD !== TD && (TD = aD, vD.forEach((DD => {
+        DD(aD)
       })))
     }
 
-    function tm(mm) {
-      const [xm, Qm] = (0, am.useState)(null);
-      return (0, am.useEffect)((() => {
-        const xm = mm - performance.now();
-        if (xm <= 0) return void Qm(mm);
-        const am = window.setTimeout((() => {
-          Qm(mm)
-        }), xm);
+    function bD(DD) {
+      const [ED, aD] = (0, cD.useState)(null);
+      return (0, cD.useEffect)((() => {
+        const ED = DD - performance.now();
+        if (ED <= 0) return void aD(DD);
+        const cD = window.setTimeout((() => {
+          aD(DD)
+        }), ED);
         return () => {
-          window.clearTimeout(am)
+          window.clearTimeout(cD)
         }
-      }), [mm]), xm === mm || performance.now() >= mm
+      }), [DD]), ED === DD || performance.now() >= DD
     }
   },
-  39699: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => cm
+  40025: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => sD
     });
-    var am = Qm(54),
-      Xm = Qm(1349),
-      Om = Qm.n(Xm),
-      nm = Qm(2762),
-      gm = Qm(1375);
+    var cD = aD(70),
+      mD = aD(1399),
+      kD = aD.n(mD),
+      TD = aD(2820),
+      vD = aD(1435);
 
-    function Ym(mm) {
-      const xm = Math.floor(mm / 3600),
-        Qm = Math.floor(mm % 3600 / 60),
-        am = Math.floor(mm % 60),
-        Xm = `${Qm.toString().padStart(2,"0")}:${am.toString().padStart(2,"0")}`;
-      return xm > 0 ? `${xm}:${Xm}` : Xm
+    function nD(DD) {
+      const ED = Math.floor(DD / 3600),
+        aD = Math.floor(DD % 3600 / 60),
+        cD = Math.floor(DD % 60),
+        mD = `${aD.toString().padStart(2,"0")}:${cD.toString().padStart(2,"0")}`;
+      return ED > 0 ? `${ED}:${mD}` : mD
     }
-    const cm = (0, am.memo)((function(mm) {
+    const sD = (0, cD.memo)((function(DD) {
       let {
-        className: xm
-      } = mm;
+        className: ED
+      } = DD;
       const {
-        recording: Qm,
-        seconds: am
-      } = (0, nm.k)("replayRecorder");
-      return Qm ? (0, gm.jsxs)("div", {
-        className: Om()("RecordingIndicator", xm),
+        recording: aD,
+        seconds: cD
+      } = (0, TD.j)("replayRecorder");
+      return aD ? (0, vD.jsxs)("div", {
+        className: kD()("RecordingIndicator", ED),
         "data-camera-keeper": "",
-        children: [(0, gm.jsx)("span", {
+        children: [(0, vD.jsx)("span", {
           className: "RecordingIndicatorDot"
-        }), (0, gm.jsx)("span", {
+        }), (0, vD.jsx)("span", {
           className: "RecordingIndicatorLabel",
           children: "REC"
-        }), (0, gm.jsx)("span", {
+        }), (0, vD.jsx)("span", {
           className: "RecordingIndicatorTime",
-          children: Ym(am)
+          children: nD(cD)
         })]
       }) : null
     }))
   },
-  39965: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => Om,
-      d: () => gm,
-      g: () => nm
+  40297: (DD, ED, aD) => {
+    aD.d(ED, {
+      d: () => kD,
+      g: () => vD,
+      h: () => TD
     });
-    var am = Qm(1805),
-      Xm = Qm(10867);
-    const Om = "Failed to load recording";
+    var cD = aD(1870),
+      mD = aD(10903);
+    const kD = "Failed to load recording";
 
-    function nm(mm, xm, Qm) {
-      var Om;
-      console.error(xm), am.NotificationProvider.showAlertPopup({
-        title: mm,
-        subtitle: null !== (Om = (0, Xm.o)(xm)) && void 0 !== Om ? Om : Qm,
+    function TD(DD, ED, aD) {
+      var kD;
+      console.error(ED), cD.NotificationProvider.showAlertPopup({
+        title: DD,
+        subtitle: null !== (kD = (0, mD.j)(ED)) && void 0 !== kD ? kD : aD,
         confirmText: "OK"
       })
     }
 
-    function gm(mm) {
-      nm(Om, mm, Xm.d.cantOpen.text)
+    function vD(DD) {
+      TD(kD, DD, mD.b.cantOpen.text)
     }
   },
-  39962: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => gm,
-      f: () => nm
+  40291: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => vD,
+      i: () => TD
     });
-    var am = Qm(2762),
-      Xm = Qm(7239),
-      Om = Qm(7234);
+    var cD = aD(2820),
+      mD = aD(7321),
+      kD = aD(7316);
 
-    function nm() {
-      const mm = (0, Om.j)(),
-        xm = (0, am.h)("replay", (mm => null !== mm));
-      return mm || xm
+    function TD() {
+      const DD = (0, kD.q)(),
+        ED = (0, cD.h)("replay", (DD => null !== DD));
+      return DD || ED
     }
 
-    function gm() {
-      const mm = nm(),
-        xm = (0, Xm.g)(Om.g),
-        Qm = (0, am.h)("connectedGame", (mm => mm.replay));
-      return mm || xm || Qm
+    function vD() {
+      const DD = TD(),
+        ED = (0, mD.i)(kD.i),
+        aD = (0, cD.h)("connectedGame", (DD => DD.replay));
+      return DD || ED || aD
     }
   },
-  8632: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => em
+  8683: (DD, ED, aD) => {
+    aD.d(ED, {
+      d: () => yD
     });
-    var am = Qm(1349),
-      Xm = Qm.n(am),
-      Om = Qm(1835),
-      nm = Qm(1949),
-      gm = Qm(6055),
-      Ym = Qm(822),
-      cm = Qm(6025),
-      Km = Qm(7164),
-      ym = Qm(1375);
+    var cD = aD(1399),
+      mD = aD.n(cD),
+      kD = aD(1911),
+      TD = aD(2025),
+      vD = aD(6015),
+      nD = aD(806),
+      sD = aD(5988),
+      ID = aD(7240),
+      uD = aD(1435);
 
-    function em(mm) {
+    function yD(DD) {
       let {
-        game: xm,
-        defer: Qm = !1
-      } = mm;
-      const am = (0, Ym.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        em = (0, cm.f)(xm, am),
-        Fm = (0, gm.c)(em, {
-          defer: Qm
+        game: ED,
+        defer: aD = !1
+      } = DD;
+      const cD = (0, nD.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        yD = (0, sD.f)(ED, cD),
+        SD = (0, vD.h)(yD, {
+          defer: aD
         }),
-        bm = void 0 !== Fm.blurhash;
-      return (0, ym.jsxs)("div", {
+        CD = void 0 !== SD.blurhash;
+      return (0, uD.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [Fm.isLoading && !bm && (0, ym.jsx)(nm.c, {
+        children: [SD.isLoading && !CD && (0, uD.jsx)(TD.c, {
           loaderType: "Secondary"
-        }), !Fm.failed && (null !== Fm.src || bm) && (0, ym.jsx)("div", {
-          className: Xm()("SchematicImage", Km.j, {
-            SchematicImageFadeIn: Fm.fadeIn && !bm
+        }), !SD.failed && (null !== SD.src || CD) && (0, uD.jsx)("div", {
+          className: mD()("SchematicImage", ID.m, {
+            SchematicImageFadeIn: SD.fadeIn && !CD
           }),
-          style: (0, Km.g)(Fm),
-          children: (0, ym.jsx)(Km.c, {
-            image: Fm
+          style: (0, ID.i)(SD),
+          children: (0, uD.jsx)(ID.e, {
+            image: SD
           })
-        }), Fm.failed && (0, ym.jsx)("div", {
+        }), SD.failed && (0, uD.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, ym.jsx)(Om.d, {
+          children: (0, uD.jsx)(kD.e, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  39931: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => Ym
+  40252: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => nD
     });
-    var am = Qm(1349),
-      Xm = Qm.n(am),
-      Om = Qm(1375);
-    const nm = 21,
-      gm = 2 * Math.PI * nm;
+    var cD = aD(1399),
+      mD = aD.n(cD),
+      kD = aD(1435);
+    const TD = 21,
+      vD = 2 * Math.PI * TD;
 
-    function Ym(mm) {
+    function nD(DD) {
       let {
-        tier: xm,
-        state: Qm,
-        progress: am,
-        size: Ym = "large"
-      } = mm;
-      const cm = Xm()("SeasonPassTierNode", {
-        SeasonPassTierNodeSmall: "small" === Ym,
-        SeasonPassTierNodeLarge: "large" === Ym,
-        SeasonPassTierNodeReached: "reached" === Qm,
-        SeasonPassTierNodeEarning: "earning" === Qm
+        tier: ED,
+        state: aD,
+        progress: cD,
+        size: nD = "large"
+      } = DD;
+      const sD = mD()("SeasonPassTierNode", {
+        SeasonPassTierNodeSmall: "small" === nD,
+        SeasonPassTierNodeLarge: "large" === nD,
+        SeasonPassTierNodeReached: "reached" === aD,
+        SeasonPassTierNodeEarning: "earning" === aD
       });
-      if ("earning" !== Qm || "large" === Ym) return (0, Om.jsx)("span", {
-        className: cm,
-        children: (0, Om.jsx)("span", {
+      if ("earning" !== aD || "large" === nD) return (0, kD.jsx)("span", {
+        className: sD,
+        children: (0, kD.jsx)("span", {
           className: "SeasonPassTierNodeNumber",
-          children: xm
+          children: ED
         })
       });
-      const Km = Math.max(0, Math.min(1, am));
-      return (0, Om.jsxs)("span", {
-        className: cm,
+      const ID = Math.max(0, Math.min(1, cD));
+      return (0, kD.jsxs)("span", {
+        className: sD,
         role: "progressbar",
         "aria-valuemin": 0,
         "aria-valuemax": 100,
-        "aria-valuenow": Math.round(100 * Km),
-        children: [(0, Om.jsxs)("svg", {
+        "aria-valuenow": Math.round(100 * ID),
+        children: [(0, kD.jsxs)("svg", {
           className: "SeasonPassTierNodeRing",
           viewBox: "0 0 56 56",
           "aria-hidden": "true",
-          children: [(0, Om.jsx)("circle", {
+          children: [(0, kD.jsx)("circle", {
             className: "SeasonPassTierNodeRingEdge",
             cx: "28",
             cy: "28",
             r: "26"
-          }), (0, Om.jsx)("circle", {
+          }), (0, kD.jsx)("circle", {
             className: "SeasonPassTierNodeRingTrack",
             cx: "28",
             cy: "28",
-            r: nm
-          }), (0, Om.jsx)("circle", {
+            r: TD
+          }), (0, kD.jsx)("circle", {
             className: "SeasonPassTierNodeRingFill",
             cx: "28",
             cy: "28",
-            r: nm,
-            strokeDasharray: `${Km*gm} ${gm}`,
+            r: TD,
+            strokeDasharray: `${ID*vD} ${vD}`,
             transform: "rotate(-90 28 28)"
-          }), (0, Om.jsx)("circle", {
+          }), (0, kD.jsx)("circle", {
             className: "SeasonPassTierNodeRingCore",
             cx: "28",
             cy: "28",
             r: "16"
           })]
-        }), (0, Om.jsx)("span", {
+        }), (0, kD.jsx)("span", {
           className: "SeasonPassTierNodeNumber",
-          children: xm
+          children: ED
         })]
       })
     }
   },
-  8744: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => Dm
+  8800: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => jD
     });
-    var am = Qm(54),
-      Xm = Qm(1349),
-      Om = Qm.n(Xm),
-      nm = Qm(8710),
-      gm = Qm(1949),
-      Ym = Qm(1469),
-      cm = Qm(6807),
-      Km = Qm(6967),
-      ym = Qm(1835),
-      em = Qm(6811),
-      Fm = Qm(8750),
-      bm = Qm(8767),
-      Vm = Qm(1375);
+    var cD = aD(70),
+      mD = aD(1399),
+      kD = aD.n(mD),
+      TD = aD(8762),
+      vD = aD(2025),
+      nD = aD(1522),
+      sD = aD(6824),
+      ID = aD(6987),
+      uD = aD(1911),
+      yD = aD(6827),
+      SD = aD(8808),
+      CD = aD(8825),
+      FD = aD(1435);
 
-    function Dm(mm) {
+    function jD(DD) {
       let {
-        folderName: xm,
-        onTexturePackUpdated: Xm,
-        disabled: Dm = !1,
-        maxFileSizeMb: um,
-        packOwner: Pm
-      } = mm;
+        folderName: ED,
+        onTexturePackUpdated: mD,
+        disabled: jD = !1,
+        maxFileSizeMb: VD,
+        packOwner: eD
+      } = DD;
       const {
-        t: tm
-      } = (0, Ym.A)(), [Jm, Am] = (0, am.useState)(!1), [Zm, km] = (0, am.useState)(null), [om, Sm] = (0, am.useState)([]), Tm = (0, am.useRef)(null);
-      async function rm(mm) {
-        Am(!0), Sm([]), Tm.current = null;
+        t: bD
+      } = (0, nD.H)(), [WD, wD] = (0, cD.useState)(!1), [MD, AD] = (0, cD.useState)(null), [PD, ND] = (0, cD.useState)([]), GD = (0, cD.useRef)(null);
+      async function tD(DD) {
+        wD(!0), ND([]), GD.current = null;
         try {
           const {
-            texturePackJson: xm,
-            warnings: am
-          } = await (0, cm.o)(mm);
-          if ("customGame" === Pm && (0, Km.l)(xm)) return void km(tm(Km.c));
-          if (void 0 !== um) {
-            const mm = JSON.stringify(xm).length / 1048576;
-            if (mm > um) return void km(tm("customTexturePack:packTooBig", {
-              size: mm.toFixed(1),
-              max: um
+            texturePackJson: ED,
+            warnings: cD
+          } = await (0, sD.l)(DD);
+          if ("customGame" === eD && (0, ID.n)(ED)) return void AD(bD(ID.d));
+          if (void 0 !== VD) {
+            const DD = JSON.stringify(ED).length / 1048576;
+            if (DD > VD) return void AD(bD("customTexturePack:packTooBig", {
+              size: DD.toFixed(1),
+              max: VD
             }))
           }
-          km(null);
-          const Om = am.map((mm => {
+          AD(null);
+          const kD = cD.map((DD => {
             let {
-              translationKey: xm,
-              params: Qm
-            } = mm;
-            return (0, Fm.i)(tm, xm, Qm)
+              translationKey: ED,
+              params: aD
+            } = DD;
+            return (0, SD.h)(bD, ED, aD)
           }));
-          Sm(Om), Xm(xm), Tm.current = xm,
-            function(mm, xm) {
-              const am = mm.modelOverrides;
-              am && Qm.e(303).then((() => Qm(39997))).then((Qm => {
+          ND(kD), mD(ED), GD.current = ED,
+            function(DD, ED) {
+              const cD = DD.modelOverrides;
+              cD && aD.e(303).then((() => aD(40327))).then((aD => {
                 let {
-                  packDisplayName: Xm,
-                  refusedPackModels: Om,
-                  packModelSummary: nm
-                } = Qm;
-                const gm = Xm(mm.metaData),
-                  Ym = nm(gm, Om(gm, am, !1));
-                Ym && xm(Ym)
-              })).catch((mm => {
-                console.error("Checking the texture pack's models failed:", mm)
+                  packDisplayName: mD,
+                  refusedPackModels: kD,
+                  packModelSummary: TD
+                } = aD;
+                const vD = mD(DD.metaData),
+                  nD = TD(vD, kD(vD, cD, !1));
+                nD && ED(nD)
+              })).catch((DD => {
+                console.error("Checking the texture pack's models failed:", DD)
               }))
-            }(xm, (mm => {
-              Tm.current === xm && Sm([...Om, mm])
+            }(ED, (DD => {
+              GD.current === ED && ND([...kD, DD])
             }))
-        } catch (xm) {
-          if (xm instanceof em.c) {
-            const mm = "customTexturePack:invalidPack" !== xm.translationKey || (0, bm.f)() ? xm.translationKey : "customTexturePack:invalidPackZip";
-            km((0, Fm.i)(tm, mm, xm.params))
-          } else console.error("Couldn't read the texture pack", xm), km(tm("customTexturePack:errorTitle"))
+        } catch (ED) {
+          if (ED instanceof yD.d) {
+            const DD = "customTexturePack:invalidPack" !== ED.translationKey || (0, CD.h)() ? ED.translationKey : "customTexturePack:invalidPackZip";
+            AD((0, SD.h)(bD, DD, ED.params))
+          } else console.error("Couldn't read the texture pack", ED), AD(bD("customTexturePack:errorTitle"))
         } finally {
-          Am(!1)
+          wD(!1)
         }
       }
       const {
-        getRootProps: dm,
-        getInputProps: sm,
-        isDragActive: Gm,
-        open: fm
-      } = (0, nm.c)({
-        onDrop: rm,
+        getRootProps: KD,
+        getInputProps: HD,
+        isDragActive: QD,
+        open: rD
+      } = (0, TD.b)({
+        onDrop: tD,
         noClick: !0,
         noKeyboard: !0,
         useFsAccessApi: !1,
-        disabled: Dm
+        disabled: jD
       });
-      return (0, Vm.jsxs)("div", {
+      return (0, FD.jsxs)("div", {
         className: "CustomTexturePackContainer",
-        children: [(0, Vm.jsxs)("div", {
+        children: [(0, FD.jsxs)("div", {
           className: "CustomTextureWarning",
-          children: [tm("settingsMenu:customTextureWarning"), ".", (0, Vm.jsx)("br", {}), tm("settingsMenu:viewDocumentation"), ":", " ", (0, Vm.jsx)("a", {
+          children: [bD("settingsMenu:customTextureWarning"), ".", (0, FD.jsx)("br", {}), bD("settingsMenu:viewDocumentation"), ":", " ", (0, FD.jsx)("a", {
             href: "https://github.com/Bloxdy/texturePacks",
             target: "_blank",
             rel: "noreferrer",
             children: "github.com/Bloxdy/texturePacks"
           })]
-        }), Zm && (0, Vm.jsxs)("div", {
+        }), MD && (0, FD.jsxs)("div", {
           className: "CustomTextureError",
-          children: [tm("general:error"), ": ", Zm]
-        }), om.length > 0 && (0, Vm.jsxs)("div", {
+          children: [bD("general:error"), ": ", MD]
+        }), PD.length > 0 && (0, FD.jsxs)("div", {
           className: "CustomTexturePackWarnings",
-          children: [(0, Vm.jsx)("div", {
-            children: tm("customTexturePack:loadedWithSkips")
-          }), om.map((mm => (0, Vm.jsx)("div", {
-            children: mm
-          }, mm)))]
-        }), (0, Vm.jsxs)("div", {
-          ...dm({
-            className: Om()("CustomTextureFolderUpload", {
-              ActiveDrag: Gm,
-              Disabled: Dm
+          children: [(0, FD.jsx)("div", {
+            children: bD("customTexturePack:loadedWithSkips")
+          }), PD.map((DD => (0, FD.jsx)("div", {
+            children: DD
+          }, DD)))]
+        }), (0, FD.jsxs)("div", {
+          ...KD({
+            className: kD()("CustomTextureFolderUpload", {
+              ActiveDrag: QD,
+              Disabled: jD
             })
           }),
-          children: [(0, Vm.jsx)("input", {
-            ...sm({
+          children: [(0, FD.jsx)("input", {
+            ...HD({
               webkitdirectory: "true"
             })
-          }), Jm && (0, Vm.jsx)("div", {
+          }), WD && (0, FD.jsx)("div", {
             className: "CustomTextureFolderUploadLoading",
-            children: (0, Vm.jsx)(gm.c, {})
-          }), !Jm && !Gm && xm && (0, Vm.jsxs)(Vm.Fragment, {
-            children: [(0, Vm.jsx)("div", {
+            children: (0, FD.jsx)(vD.c, {})
+          }), !WD && !QD && ED && (0, FD.jsxs)(FD.Fragment, {
+            children: [(0, FD.jsx)("div", {
               className: "CustomTextureFolderUploadIcon Active",
-              children: (0, Vm.jsx)(ym.d, {
+              children: (0, FD.jsx)(uD.e, {
                 name: "folder-image"
               })
-            }), (0, Vm.jsx)("div", {
+            }), (0, FD.jsx)("div", {
               className: "CustomTextureFolderUploadInstructions Active",
-              children: xm
+              children: ED
             })]
-          }), !Jm && (Gm || !xm) && (0, Vm.jsxs)(Vm.Fragment, {
-            children: [(0, Vm.jsx)("div", {
+          }), !WD && (QD || !ED) && (0, FD.jsxs)(FD.Fragment, {
+            children: [(0, FD.jsx)("div", {
               className: "CustomTextureFolderUploadIcon",
-              children: (0, Vm.jsx)(ym.d, {
+              children: (0, FD.jsx)(uD.e, {
                 name: "up-from-bracket"
               })
-            }), (0, Vm.jsx)("div", {
+            }), (0, FD.jsx)("div", {
               className: "CustomTextureFolderUploadInstructions",
-              children: tm((0, bm.f)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
+              children: bD((0, CD.h)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
             })]
-          }), !Jm && (0, Vm.jsx)(bm.c, {
-            disabled: Dm,
-            openFolderPicker: fm,
-            onFiles: mm => {
-              rm(mm)
+          }), !WD && (0, FD.jsx)(CD.e, {
+            disabled: jD,
+            openFolderPicker: rD,
+            onFiles: DD => {
+              tD(DD)
             }
           })]
         })]
       })
     }
   },
-  8767: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => Km,
-      f: () => cm
+  8825: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => ID,
+      h: () => sD
     });
-    var am = Qm(54),
-      Xm = Qm(1934),
-      Om = Qm(1469),
-      nm = Qm(89),
-      gm = Qm(6744),
-      Ym = Qm(1375);
+    var cD = aD(70),
+      mD = aD(2012),
+      kD = aD(1522),
+      TD = aD(104),
+      vD = aD(6761),
+      nD = aD(1435);
 
-    function cm() {
-      return !(0, nm.isMobile)()
+    function sD() {
+      return !(0, TD.isMobile)()
     }
 
-    function Km(mm) {
+    function ID(DD) {
       let {
-        disabled: xm,
-        openFolderPicker: Qm,
-        onFiles: nm
-      } = mm;
+        disabled: ED,
+        openFolderPicker: aD,
+        onFiles: TD
+      } = DD;
       const {
-        t: Km
-      } = (0, Om.A)(), ym = (0, am.useRef)(null);
-      return (0, Ym.jsxs)("div", {
+        t: ID
+      } = (0, kD.H)(), uD = (0, cD.useRef)(null);
+      return (0, nD.jsxs)("div", {
         className: "PackPickButtons",
         "data-pad-mouse-only": !0,
-        children: [(0, Ym.jsx)("input", {
-          ref: ym,
+        children: [(0, nD.jsx)("input", {
+          ref: uD,
           type: "file",
           accept: ".zip,application/zip",
           hidden: !0,
-          onChange: function(mm) {
-            const xm = Array.from(mm.target.files);
-            mm.target.value = "", nm(xm)
+          onChange: function(DD) {
+            const ED = Array.from(DD.target.files);
+            DD.target.value = "", TD(ED)
           }
-        }), cm() && (0, Ym.jsx)(Xm.f, {
-          disabled: xm,
-          onClick: Qm,
-          children: Km("general:chooseFolder")
-        }), (0, Ym.jsx)(Xm.f, {
-          disabled: xm,
+        }), sD() && (0, nD.jsx)(mD.h, {
+          disabled: ED,
+          onClick: aD,
+          children: ID("general:chooseFolder")
+        }), (0, nD.jsx)(mD.h, {
+          disabled: ED,
           onClick: () => {
-            (0, gm.i)(ym.current)
+            (0, vD.f)(uD.current)
           },
-          children: Km("general:chooseZip")
+          children: ID("general:chooseZip")
         })]
       })
     }
   },
-  8736: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => Vm,
-      f: () => Dm
+  8791: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => FD,
+      g: () => jD
     });
-    var am = Qm(6807),
-      Xm = Qm(3154),
-      Om = Qm(54),
-      nm = Qm(1349),
-      gm = Qm.n(nm),
-      Ym = Qm(1523),
-      cm = Qm(1949),
-      Km = Qm(6803),
-      ym = Qm(1805),
-      em = Qm(8744),
-      Fm = Qm(8774),
-      bm = Qm(1375);
+    var cD = aD(6824),
+      mD = aD(3196),
+      kD = aD(70),
+      TD = aD(1399),
+      vD = aD.n(TD),
+      nD = aD(1583),
+      sD = aD(2025),
+      ID = aD(6820),
+      uD = aD(1870),
+      yD = aD(8800),
+      SD = aD(8829),
+      CD = aD(1435);
 
-    function Vm() {
-      var mm;
-      const [, xm] = (0, Om.useReducer)((mm => mm + 1), 0);
+    function FD() {
+      var DD;
+      const [, ED] = (0, kD.useReducer)((DD => DD + 1), 0);
 
-      function Qm(mm) {
-        Km.b.setFromJson(mm, "player");
-        const Qm = Km.b.saveTexturePack(),
-          am = Km.b.toJson();
-        Qm.then((mm => {
-          mm && (0, Fm.b)(am)
-        })), xm()
+      function aD(DD) {
+        ID.b.setFromJson(DD, "player");
+        const aD = ID.b.saveTexturePack(),
+          cD = ID.b.toJson();
+        aD.then((DD => {
+          DD && (0, SD.e)(cD)
+        })), ED()
       }
-      async function nm(mm) {
-        if (Km.b.getId() !== mm.metaData.id) {
-          if (Km.b.getId() === Xm.r.CUSTOM && Km.b.getFromFolderName()) {
-            const mm = ym.NotificationProvider.showPromptPopup({
+      async function TD(DD) {
+        if (ID.b.getId() !== DD.metaData.id) {
+          if (ID.b.getId() === mD.q.CUSTOM && ID.b.getFromFolderName()) {
+            const DD = uD.NotificationProvider.showPromptPopup({
               title: "settingsMenu:loseChangesTitle",
               subtitle: "settingsMenu:loseChangesSubtitle",
               confirmText: "general:continue",
@@ -1430,27 +1430,27 @@ export const modules = {
               cancelText: "general:cancel",
               cancelTooltip: ""
             });
-            if (!0 !== await mm.getResult()) return
+            if (!0 !== await DD.getResult()) return
           }
-          Qm(mm)
+          aD(DD)
         }
       }
-      const gm = am.e,
-        Ym = [gm, ...Object.values(Xm.r).filter((mm => mm !== gm))];
-      return (0, bm.jsx)(bm.Fragment, {
-        children: (0, bm.jsxs)("div", {
+      const vD = cD.d,
+        nD = [vD, ...Object.values(mD.q).filter((DD => DD !== vD))];
+      return (0, CD.jsx)(CD.Fragment, {
+        children: (0, CD.jsxs)("div", {
           className: "TexturePackCategory SettingsMenuRightInner",
-          children: [(0, bm.jsx)("div", {
+          children: [(0, CD.jsx)("div", {
             className: "TexturePackList",
-            children: Ym.map((mm => (0, bm.jsx)(Dm, {
-              id: mm,
-              isSelected: mm === Km.b.getId(),
-              setSelected: nm
-            }, mm)))
-          }), Km.b.getId() === Xm.r.CUSTOM && (0, bm.jsx)(em.c, {
-            folderName: null !== (mm = Km.b.getFromFolderName()) && void 0 !== mm ? mm : null,
-            onTexturePackUpdated: function(mm) {
-              Qm(mm)
+            children: nD.map((DD => (0, CD.jsx)(jD, {
+              id: DD,
+              isSelected: DD === ID.b.getId(),
+              setSelected: TD
+            }, DD)))
+          }), ID.b.getId() === mD.q.CUSTOM && (0, CD.jsx)(yD.b, {
+            folderName: null !== (DD = ID.b.getFromFolderName()) && void 0 !== DD ? DD : null,
+            onTexturePackUpdated: function(DD) {
+              aD(DD)
             },
             packOwner: "player"
           })]
@@ -1458,197 +1458,197 @@ export const modules = {
       })
     }
 
-    function Dm(mm) {
+    function jD(DD) {
       let {
-        id: xm,
-        isSelected: Qm,
-        setSelected: nm,
-        disabled: Km = !1
-      } = mm;
-      const [ym, em] = (0, Om.useState)(!0), [Fm, Vm] = (0, Om.useState)(""), [Dm, um] = (0, Om.useState)(""), [Pm, tm] = (0, Om.useState)(""), Jm = (0, Om.useRef)({});
-      return (0, Om.useEffect)((() => {
-        (0, am.n)(xm).then((mm => {
-          var xm;
-          mm && (Jm.current = mm, em(!1), Vm(Jm.current.metaData.name), um(Jm.current.metaData.author), tm(null !== (xm = Jm.current.metaData.previewImage) && void 0 !== xm ? xm : ""))
-        })).catch((mm => {
-          console.warn(`Failed to fetch texture pack ${xm}`, mm)
+        id: ED,
+        isSelected: aD,
+        setSelected: TD,
+        disabled: ID = !1
+      } = DD;
+      const [uD, yD] = (0, kD.useState)(!0), [SD, FD] = (0, kD.useState)(""), [jD, VD] = (0, kD.useState)(""), [eD, bD] = (0, kD.useState)(""), WD = (0, kD.useRef)({});
+      return (0, kD.useEffect)((() => {
+        (0, cD.k)(ED).then((DD => {
+          var ED;
+          DD && (WD.current = DD, yD(!1), FD(WD.current.metaData.name), VD(WD.current.metaData.author), bD(null !== (ED = WD.current.metaData.previewImage) && void 0 !== ED ? ED : ""))
+        })).catch((DD => {
+          console.warn(`Failed to fetch texture pack ${ED}`, DD)
         }))
-      }), [xm]), (0, bm.jsxs)(Ym.e, {
+      }), [ED]), (0, CD.jsxs)(nD.c, {
         level: 3,
         "data-pad-focusable": !0,
-        "aria-disabled": Km || void 0,
-        className: gm()("TexturePack", {
-          Selected: Qm,
-          Custom: xm === Xm.r.CUSTOM,
-          Disabled: Km
+        "aria-disabled": ID || void 0,
+        className: vD()("TexturePack", {
+          Selected: aD,
+          Custom: ED === mD.q.CUSTOM,
+          Disabled: ID
         }),
         onClick: () => {
-          ym || Km || nm(Jm.current)
+          uD || ID || TD(WD.current)
         },
-        children: [(0, bm.jsx)("div", {
+        children: [(0, CD.jsx)("div", {
           className: "TexturePackBg",
           style: {
-            backgroundImage: Pm ? `url(${Pm})` : void 0
+            backgroundImage: eD ? `url(${eD})` : void 0
           }
-        }), ym && (0, bm.jsx)("div", {
+        }), uD && (0, CD.jsx)("div", {
           className: "TexturePackName",
-          children: (0, bm.jsx)(cm.c, {})
-        }), !ym && Fm && (0, bm.jsx)("div", {
+          children: (0, CD.jsx)(sD.c, {})
+        }), !uD && SD && (0, CD.jsx)("div", {
           className: "TexturePackName",
-          children: Fm
-        }), !ym && Dm && (0, bm.jsx)("div", {
+          children: SD
+        }), !uD && jD && (0, CD.jsx)("div", {
           className: "TexturePackAuthor",
-          children: Dm
+          children: jD
         })]
       })
     }
   },
-  8750: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => gm,
-      f: () => nm,
-      i: () => Om
+  8808: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => vD,
+      f: () => TD,
+      h: () => kD
     });
-    var am = Qm(8753);
-    const Xm = [mm => mm.strict ? "strict" : "nonStrict", mm => mm.program];
+    var cD = aD(8816);
+    const mD = [DD => DD.strict ? "strict" : "nonStrict", DD => DD.program];
 
-    function Om(mm, xm) {
-      let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const am = {};
-      for (const Xm in Qm) am[Xm] = `\0${Xm}\0`;
-      return mm(xm, am).replace(/\0(\w+)\0/g, ((mm, xm) => Qm[xm]))
+    function kD(DD, ED) {
+      let aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const cD = {};
+      for (const mD in aD) cD[mD] = `\0${mD}\0`;
+      return DD(ED, cD).replace(/\0(\w+)\0/g, ((DD, ED) => aD[ED]))
     }
 
-    function nm(mm) {
-      return null === mm.file ? null : mm.line > 0 ? `${mm.file}:${mm.line}` : mm.file
+    function TD(DD) {
+      return null === DD.file ? null : DD.line > 0 ? `${DD.file}:${DD.line}` : DD.file
     }
 
-    function gm(mm) {
-      const xm = new Map(mm.map((mm => [Ym(mm).join("."), mm])));
-      if (0 === xm.size) return [];
-      const Qm = Km([...xm.values()]);
-      return 0 === Qm[0].length ? [] : Qm
+    function vD(DD) {
+      const ED = new Map(DD.map((DD => [nD(DD).join("."), DD])));
+      if (0 === ED.size) return [];
+      const aD = ID([...ED.values()]);
+      return 0 === aD[0].length ? [] : aD
     }
 
-    function Ym(mm) {
-      return Xm.map((xm => xm(mm)))
+    function nD(DD) {
+      return mD.map((ED => ED(DD)))
     }
-    const cm = Xm.map((mm => new Set(am.f.map(mm)).size));
+    const sD = mD.map((DD => new Set(cD.e.map(DD)).size));
 
-    function Km(mm) {
-      const xm = Xm.map((xm => new Set(mm.map(xm)))),
-        Qm = xm.reduce(((mm, xm) => mm * xm.size), 1),
-        am = xm.every(((mm, xm) => 1 === mm.size || mm.size === cm[xm]));
-      if (Qm === mm.length && am) return [Xm.filter(((mm, Qm) => 1 === xm[Qm].size)).map((xm => xm(mm[0])))];
-      let Om = null;
-      for (let nm = 0; nm < Xm.length; nm++) {
-        if (1 === xm[nm].size) continue;
-        const Qm = ym(mm, Xm[nm]).flatMap(Km);
-        (null === Om || Qm.length < Om.length) && (Om = Qm)
+    function ID(DD) {
+      const ED = mD.map((ED => new Set(DD.map(ED)))),
+        aD = ED.reduce(((DD, ED) => DD * ED.size), 1),
+        cD = ED.every(((DD, ED) => 1 === DD.size || DD.size === sD[ED]));
+      if (aD === DD.length && cD) return [mD.filter(((DD, aD) => 1 === ED[aD].size)).map((ED => ED(DD[0])))];
+      let kD = null;
+      for (let TD = 0; TD < mD.length; TD++) {
+        if (1 === ED[TD].size) continue;
+        const aD = uD(DD, mD[TD]).flatMap(ID);
+        (null === kD || aD.length < kD.length) && (kD = aD)
       }
-      return Om
+      return kD
     }
 
-    function ym(mm, xm) {
-      const Qm = new Map;
-      for (const Xm of mm) {
-        var am;
-        const mm = xm(Xm);
-        Qm.set(mm, [...null !== (am = Qm.get(mm)) && void 0 !== am ? am : [], Xm])
+    function uD(DD, ED) {
+      const aD = new Map;
+      for (const mD of DD) {
+        var cD;
+        const DD = ED(mD);
+        aD.set(DD, [...null !== (cD = aD.get(DD)) && void 0 !== cD ? cD : [], mD])
       }
-      return [...Qm.values()]
+      return [...aD.values()]
     }
   },
-  39728: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => Om
+  40062: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => kD
     });
-    var am = Qm(7666),
-      Xm = Qm(7656);
+    var cD = aD(7705),
+      mD = aD(7689);
 
-    function Om(mm) {
+    function kD(DD) {
       let {
-        children: xm,
-        showing: Qm,
-        globallyUniqueKey: Om,
-        alwaysMountChildren: nm = !1,
-        doGameplayStartStopOnShow: gm = !0,
-        keepsMovement: Ym = !1
-      } = mm;
-      return (0, Xm.e)(!0, Qm, Om, Ym), (0, am.e)(gm, Qm), Qm || nm ? xm : null
+        children: ED,
+        showing: aD,
+        globallyUniqueKey: kD,
+        alwaysMountChildren: TD = !1,
+        doGameplayStartStopOnShow: vD = !0,
+        keepsMovement: nD = !1
+      } = DD;
+      return (0, mD.c)(!0, aD, kD, nD), (0, cD.d)(vD, aD), aD || TD ? ED : null
     }
   },
-  39570: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => Km
+  39882: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => ID
     });
-    var am = Qm(1349),
-      Xm = Qm.n(am),
-      Om = Qm(1835),
-      nm = Qm(2969),
-      gm = Qm(1934),
-      Ym = Qm(39557),
-      cm = Qm(1375);
+    var cD = aD(1399),
+      mD = aD.n(cD),
+      kD = aD(1911),
+      TD = aD(3016),
+      vD = aD(2012),
+      nD = aD(39866),
+      sD = aD(1435);
 
-    function Km(mm) {
+    function ID(DD) {
       let {
-        items: xm,
-        link: Qm,
-        onClick: am,
-        selectedItemId: Km,
-        padStartsOnTab: ym = !0,
-        ariaLabel: em,
-        tall: Fm = !1
-      } = mm;
-      return (0, cm.jsxs)("div", {
-        className: Xm()("MenuSideBarBody", {
-          MenuSideBarBodyTall: Fm
+        items: ED,
+        link: aD,
+        onClick: cD,
+        selectedItemId: ID,
+        padStartsOnTab: uD = !0,
+        ariaLabel: yD,
+        tall: SD = !1
+      } = DD;
+      return (0, sD.jsxs)("div", {
+        className: mD()("MenuSideBarBody", {
+          MenuSideBarBodyTall: SD
         }),
         "data-pad-tabs": "2",
-        children: [(0, cm.jsx)("div", {
+        children: [(0, sD.jsx)("div", {
           className: "MenuSideBarTabs",
           role: "group",
-          "aria-label": em,
-          children: xm.map((mm => (0, cm.jsxs)("button", {
+          "aria-label": yD,
+          children: ED.map((DD => (0, sD.jsxs)("button", {
             type: "button",
             "data-pad-tab": !0,
-            "data-menu-tab": mm.id,
-            "data-pad-selected": Km === mm.id ? "true" : void 0,
-            "data-pad-default-focus": ym && Km === mm.id || void 0,
-            "aria-pressed": Km === mm.id,
-            className: Xm()("MenuSideBarBodyTab", {
-              ActiveMenuSideBarBodyTab: Km === mm.id
+            "data-menu-tab": DD.id,
+            "data-pad-selected": ID === DD.id ? "true" : void 0,
+            "data-pad-default-focus": uD && ID === DD.id || void 0,
+            "aria-pressed": ID === DD.id,
+            className: mD()("MenuSideBarBodyTab", {
+              ActiveMenuSideBarBodyTab: ID === DD.id
             }),
-            onMouseDown: gm.hb,
+            onMouseDown: vD.bb,
             onClick: () => {
-              am(mm.id)
+              cD(DD.id)
             },
-            children: [void 0 !== mm.icon && (0, cm.jsx)("div", {
+            children: [void 0 !== DD.icon && (0, sD.jsx)("div", {
               className: "MenuSideBarBodyTabIcon",
-              children: (0, cm.jsx)(Ym.b, {
-                icon: mm.icon
+              children: (0, sD.jsx)(nD.e, {
+                icon: DD.icon
               })
-            }), (0, cm.jsx)("div", {
+            }), (0, sD.jsx)("div", {
               className: "MenuSideBarBodyTabTitle",
-              children: mm.title
-            }), mm.redDot && (0, cm.jsx)(nm.c, {
+              children: DD.title
+            }), DD.redDot && (0, sD.jsx)(TD.e, {
               top: "-0.2rem",
               right: "-1rem"
             })]
-          }, mm.id)))
-        }), Qm && (0, cm.jsxs)("div", {
-          ...(0, gm.ib)(),
+          }, DD.id)))
+        }), aD && (0, sD.jsxs)("div", {
+          ...(0, vD.cb)(),
           "data-pad-destructive": !0,
           className: "MenuSideBarBodyTab MenuSideBarLink",
-          onClick: Qm.onClick,
-          children: [(0, cm.jsx)("div", {
+          onClick: aD.onClick,
+          children: [(0, sD.jsx)("div", {
             className: "MenuSideBarBodyTabIcon",
-            children: (0, cm.jsx)(Om.d, {
-              name: Qm.faIcon
+            children: (0, sD.jsx)(kD.e, {
+              name: aD.faIcon
             })
-          }), (0, cm.jsx)("div", {
-            children: Qm.title
-          }), (0, cm.jsx)(Om.d, {
+          }), (0, sD.jsx)("div", {
+            children: aD.title
+          }), (0, sD.jsx)(kD.e, {
             name: "arrow-right",
             className: "MenuSideBarLinkArrow"
           })]
@@ -1656,633 +1656,633 @@ export const modules = {
       })
     }
   },
-  39822: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => gm
+  40144: (DD, ED, aD) => {
+    aD.d(ED, {
+      c: () => vD
     });
-    var am = Qm(127),
-      Xm = Qm(2762),
-      Om = Qm(5067),
-      nm = Qm(3398);
+    var cD = aD(144),
+      mD = aD(2820),
+      kD = aD(4967),
+      TD = aD(3404);
 
-    function gm() {
+    function vD() {
       const {
-        requestedGameNameWithVariation: mm,
-        gameNameWithVariation: xm,
-        lobbyName: Qm
-      } = (0, Xm.k)("connectedGame"), gm = (0, nm.b)(mm, Qm, !1), Ym = (0, Om.j)("customVariationTitle") || (0, am.l)(xm || mm || "");
-      return null !== gm && Ym ? `${gm} ${Ym}` : gm
+        requestedGameNameWithVariation: DD,
+        gameNameWithVariation: ED,
+        lobbyName: aD
+      } = (0, mD.j)("connectedGame"), vD = (0, TD.b)(DD, aD, !1), nD = (0, kD.l)("customVariationTitle") || (0, cD.q)(ED || DD || "");
+      return null !== vD && nD ? `${vD} ${nD}` : vD
     }
   },
-  39947: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => nm
+  40272: (DD, ED, aD) => {
+    aD.d(ED, {
+      c: () => TD
     });
-    var am = Qm(54),
-      Xm = Qm(16),
-      Om = Qm(1920);
+    var cD = aD(70),
+      mD = aD(25),
+      kD = aD(2e3);
 
-    function nm(mm) {
-      const [xm, Qm] = (0, am.useState)((() => Xm.e.get("clientEscMenuOptions")[mm]));
-      return (0, Om.d)("appManagerUpdated|clientEscMenuOptions", (xm => {
-        Qm(xm[mm])
-      })), xm
+    function TD(DD) {
+      const [ED, aD] = (0, cD.useState)((() => mD.d.get("clientEscMenuOptions")[DD]));
+      return (0, kD.e)("appManagerUpdated|clientEscMenuOptions", (ED => {
+        aD(ED[DD])
+      })), ED
     }
   },
-  11022: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => Om
+  11044: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => kD
     });
-    var am = Qm(54),
-      Xm = Qm(32);
+    var cD = aD(70),
+      mD = aD(44);
 
-    function Om(mm, xm) {
-      var Qm;
-      const [Om, nm] = (0, am.useState)(null !== (Qm = Xm.f.getItem(mm)) && void 0 !== Qm ? Qm : xm);
-      return [Om, xm => {
-        Xm.f.setItem(mm, xm), nm(xm)
+    function kD(DD, ED) {
+      var aD;
+      const [kD, TD] = (0, cD.useState)(null !== (aD = mD.h.getItem(DD)) && void 0 !== aD ? aD : ED);
+      return [kD, ED => {
+        mD.h.setItem(DD, ED), TD(ED)
       }]
     }
   },
-  39827: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => gm
+  40146: (DD, ED, aD) => {
+    aD.d(ED, {
+      c: () => vD
     });
-    var am = Qm(54),
-      Xm = Qm(922);
-    const Om = 2e3,
-      nm = 1e3;
+    var cD = aD(70),
+      mD = aD(905);
+    const kD = 2e3,
+      TD = 1e3;
 
-    function gm(mm) {
+    function vD(DD) {
       let {
-        idleOnly: xm = !1
+        idleOnly: ED = !1
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      const [Qm, gm] = (0, am.useState)(mm);
-      return mm && !Qm && gm(!0), (0, am.useEffect)((() => {
-        if (Qm) return;
-        if (xm) return (0, Xm.c)() ? (0, Xm.d)((() => {
-          gm(!0)
+      const [aD, vD] = (0, cD.useState)(DD);
+      return DD && !aD && vD(!0), (0, cD.useEffect)((() => {
+        if (aD) return;
+        if (ED) return (0, mD.b)() ? (0, mD.f)((() => {
+          vD(!0)
         })) : void 0;
-        let mm = !0;
-        const am = () => {
-            mm && (mm = !1, gm(!0))
+        let DD = !0;
+        const cD = () => {
+            DD && (DD = !1, vD(!0))
           },
-          Ym = "function" === typeof window.requestIdleCallback,
-          cm = Ym ? window.requestIdleCallback(am, {
-            timeout: Om
+          nD = "function" === typeof window.requestIdleCallback,
+          sD = nD ? window.requestIdleCallback(cD, {
+            timeout: kD
           }) : void 0,
-          Km = setTimeout(am, Ym ? Om : nm);
+          ID = setTimeout(cD, nD ? kD : TD);
         return () => {
-          mm = !1, clearTimeout(Km), void 0 !== cm && window.cancelIdleCallback(cm)
+          DD = !1, clearTimeout(ID), void 0 !== sD && window.cancelIdleCallback(sD)
         }
-      }), [Qm, xm]), Qm
+      }), [aD, ED]), aD
     }
   },
-  39955: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => Xm
+  40280: (DD, ED, aD) => {
+    aD.d(ED, {
+      d: () => mD
     });
-    var am = Qm(54);
+    var cD = aD(70);
 
-    function Xm(mm, xm) {
-      (0, am.useLayoutEffect)((() => {
-        if (!xm) return;
-        const Qm = document.documentElement.classList;
-        return Qm.add(mm), () => {
-          Qm.remove(mm)
+    function mD(DD, ED) {
+      (0, cD.useLayoutEffect)((() => {
+        if (!ED) return;
+        const aD = document.documentElement.classList;
+        return aD.add(DD), () => {
+          aD.remove(DD)
         }
-      }), [mm, xm])
+      }), [DD, ED])
     }
   },
-  39562: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => Xm
+  39868: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => mD
     });
-    var am = Qm(54);
+    var cD = aD(70);
 
-    function Xm(mm) {
+    function mD(DD) {
       let {
-        attached: xm = !0,
-        onWheel: Qm
+        attached: ED = !0,
+        onWheel: aD
       } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      const Xm = (0, am.useRef)(Qm);
-      Xm.current = Qm, (0, am.useEffect)((() => {
-        if (!xm) return;
-        const Qm = mm.current;
+      const mD = (0, cD.useRef)(aD);
+      mD.current = aD, (0, cD.useEffect)((() => {
+        if (!ED) return;
+        const aD = DD.current;
 
-        function am(mm) {
-          var xm;
-          null === (xm = Xm.current) || void 0 === xm || xm.call(Xm), Math.abs(mm.deltaY) <= Math.abs(mm.deltaX) || Qm.scrollWidth <= Qm.clientWidth || (mm.preventDefault(), Qm.scrollLeft += mm.deltaY)
+        function cD(DD) {
+          var ED;
+          null === (ED = mD.current) || void 0 === ED || ED.call(mD), Math.abs(DD.deltaY) <= Math.abs(DD.deltaX) || aD.scrollWidth <= aD.clientWidth || (DD.preventDefault(), aD.scrollLeft += DD.deltaY)
         }
-        return Qm.addEventListener("wheel", am, {
+        return aD.addEventListener("wheel", cD, {
           passive: !1
         }), () => {
-          Qm.removeEventListener("wheel", am)
+          aD.removeEventListener("wheel", cD)
         }
-      }), [mm, xm])
+      }), [DD, ED])
     }
   },
-  39790: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => Km,
-      f: () => ym
+  40121: (DD, ED, aD) => {
+    aD.d(ED, {
+      d: () => ID,
+      f: () => uD
     });
-    var am = Qm(13551),
-      Xm = Qm(23),
-      Om = Qm(1920),
-      nm = Qm(39763),
-      gm = Qm(39779);
-    const Ym = "bedwarsShopKey";
-    let cm = null;
+    var cD = aD(13670),
+      mD = aD(28),
+      kD = aD(2e3),
+      TD = aD(40094),
+      vD = aD(40110);
+    const nD = "bedwarsShopKey";
+    let sD = null;
 
-    function Km(mm, xm) {
-      const Qm = (0, gm.G)(mm, (mm => (0, nm.g)(xm, mm, (0, am.e)(mm, null))));
-      JSON.stringify(Qm) !== JSON.stringify(cm) && (cm = Qm, Xm.k.LK(Ym, Qm, !0))
+    function ID(DD, ED) {
+      const aD = (0, vD.H)(DD, (DD => (0, TD.g)(ED, DD, (0, cD.d)(DD, null))));
+      JSON.stringify(aD) !== JSON.stringify(sD) && (sD = aD, mD.l.Ou(nD, aD, !0))
     }
 
-    function ym() {
-      return (0, Om.h)(Ym, cm)
+    function uD() {
+      return (0, kD.i)(nD, sD)
     }
   },
-  39779: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      C: () => um,
-      G: () => Gm,
-      J: () => om,
-      M: () => km,
-      P: () => Am,
-      Q: () => tm,
-      b: () => Dm,
-      d: () => Ym,
-      h: () => em,
-      k: () => Sm,
-      n: () => Fm,
-      p: () => Zm,
-      s: () => ym,
-      v: () => cm,
-      w: () => Km,
-      z: () => rm
+  40110: (DD, ED, aD) => {
+    aD.d(ED, {
+      D: () => VD,
+      H: () => QD,
+      K: () => PD,
+      N: () => AD,
+      Q: () => wD,
+      T: () => bD,
+      e: () => jD,
+      g: () => nD,
+      j: () => yD,
+      k: () => ND,
+      n: () => SD,
+      r: () => MD,
+      u: () => uD,
+      v: () => sD,
+      w: () => ID,
+      z: () => tD
     });
-    var am = Qm(39788),
-      Xm = Qm(39763),
-      Om = Qm(1391);
-    const nm = {
+    var cD = aD(40113),
+      mD = aD(40094),
+      kD = aD(1450);
+    const TD = {
         columns: 6,
         maxRows: 3,
         minTileWidth: 64,
         fullTiles: !1
       },
-      gm = {
+      vD = {
         columns: 4,
         maxRows: 4,
         minTileWidth: 64,
         fullTiles: !1
       };
 
-    function Ym(mm, xm) {
-      return (0, Om.v)(mm, xm) ? "upright" : (0, Om.o)(mm, xm) ? "phone" : "wide"
+    function nD(DD, ED) {
+      return (0, kD.o)(DD, ED) ? "upright" : (0, kD.h)(DD, ED) ? "phone" : "wide"
     }
 
-    function cm(mm) {
-      return null === mm || "recycle" === mm
+    function sD(DD) {
+      return null === DD || "recycle" === DD
     }
 
-    function Km(mm) {
-      return "done" === mm || "lost" === mm
+    function ID(DD) {
+      return "done" === DD || "lost" === DD
     }
 
-    function ym(mm) {
-      return Object.keys(mm).some((xm => !!mm[xm].bedwars))
+    function uD(DD) {
+      return Object.keys(DD).some((ED => !!DD[ED].bedwars))
     }
 
-    function em(mm) {
-      const xm = [],
-        Qm = [];
-      for (const am of (0, Xm.q)(mm)) {
-        const Xm = mm[am].bedwars;
-        Xm ? xm.push({
-          categoryKey: am,
-          tab: Xm.tab
-        }) : Qm.push({
-          categoryKey: am,
+    function yD(DD) {
+      const ED = [],
+        aD = [];
+      for (const cD of (0, mD.o)(DD)) {
+        const mD = DD[cD].bedwars;
+        mD ? ED.push({
+          categoryKey: cD,
+          tab: mD.tab
+        }) : aD.push({
+          categoryKey: cD,
           tab: null
         })
       }
-      return [...xm, ...Qm]
+      return [...ED, ...aD]
     }
 
-    function Fm(mm) {
-      return em(mm).map((mm => {
+    function SD(DD) {
+      return yD(DD).map((DD => {
         let {
-          categoryKey: xm
-        } = mm;
-        return xm
+          categoryKey: ED
+        } = DD;
+        return ED
       }))
     }
 
-    function bm(mm, xm) {
-      var Qm, am;
-      return null !== (Qm = null === (am = em(mm).find((mm => {
+    function CD(DD, ED) {
+      var aD, cD;
+      return null !== (aD = null === (cD = yD(DD).find((DD => {
         let {
-          tab: Qm
-        } = mm;
-        return xm(Qm)
-      }))) || void 0 === am ? void 0 : am.categoryKey) && void 0 !== Qm ? Qm : null
+          tab: aD
+        } = DD;
+        return ED(aD)
+      }))) || void 0 === cD ? void 0 : cD.categoryKey) && void 0 !== aD ? aD : null
     }
 
-    function Vm(mm) {
-      for (const Qm in mm) {
-        var xm;
-        const am = null === (xm = mm[Qm].bedwars) || void 0 === xm ? void 0 : xm.grid;
-        if (am) return am
+    function FD(DD) {
+      for (const aD in DD) {
+        var ED;
+        const cD = null === (ED = DD[aD].bedwars) || void 0 === ED ? void 0 : ED.grid;
+        if (cD) return cD
       }
       return null
     }
 
-    function Dm(mm, xm) {
-      const Qm = Vm(mm);
-      return Qm ? "upright" === xm ? {
-        ...gm,
-        columns: Qm.uprightColumns,
+    function jD(DD, ED) {
+      const aD = FD(DD);
+      return aD ? "upright" === ED ? {
+        ...vD,
+        columns: aD.uprightColumns,
         fullTiles: !0
-      } : "phone" === xm ? {
-        columns: Qm.columns,
+      } : "phone" === ED ? {
+        columns: aD.columns,
         maxRows: 2,
         minTileWidth: 60,
         fullTiles: !0
       } : {
-        ...nm,
-        columns: Qm.columns
-      } : "upright" === xm ? gm : nm
+        ...TD,
+        columns: aD.columns
+      } : "upright" === ED ? vD : TD
     }
 
-    function um(mm, xm) {
-      return Vm(mm) ? xm.maxRows : Math.min(xm.maxRows, function(mm, xm) {
+    function VD(DD, ED) {
+      return FD(DD) ? ED.maxRows : Math.min(ED.maxRows, function(DD, ED) {
         let {
-          columns: Qm
-        } = xm, am = 1;
+          columns: aD
+        } = ED, cD = 1;
         for (const {
-            categoryKey: Xm,
-            tab: Om
+            categoryKey: mD,
+            tab: kD
           }
-          of em(mm)) cm(Om) || (am = Math.max(am, Jm(mm[Xm].items, Qm)));
-        return am
-      }(mm, xm))
+          of yD(DD)) sD(kD) || (cD = Math.max(cD, WD(DD[mD].items, aD)));
+        return cD
+      }(DD, ED))
     }
 
-    function Pm(mm, xm, Qm) {
-      const am = new Map;
+    function eD(DD, ED, aD) {
+      const cD = new Map;
       for (const {
-          categoryKey: Xm,
-          tab: Om
+          categoryKey: mD,
+          tab: kD
         }
-        of em(mm)) {
-        if (cm(Om)) continue;
-        const nm = mm[Xm].items,
-          gm = Math.max(1, Jm(nm, xm.columns, Am(mm, Xm, Qm))),
-          Ym = Zm(nm) ? gm : 0;
-        am.set(`${gm}:${Ym}`, {
-          rows: gm,
-          chipRows: Ym
+        of yD(DD)) {
+        if (sD(kD)) continue;
+        const TD = DD[mD].items,
+          vD = Math.max(1, WD(TD, ED.columns, wD(DD, mD, aD))),
+          nD = MD(TD) ? vD : 0;
+        cD.set(`${vD}:${nD}`, {
+          rows: vD,
+          chipRows: nD
         })
       }
-      return [...am.values()]
+      return [...cD.values()]
     }
 
-    function tm(mm, xm, Qm) {
-      return `max(${[{rows:um(mm,xm),chipRows:0},...Pm(mm,xm,Qm)].map((mm=>{let{rows:xm,chipRows:Qm}=mm;return`
+    function bD(DD, ED, aD) {
+      return `max(${[{rows:VD(DD,ED),chipRows:0},...eD(DD,ED,aD)].map((DD=>{let{rows:ED,chipRows:aD}=DD;return`
       $ {
-        xm
+        ED
       }*
       var (--bwTileH) + $ {
-        Qm
+        aD
       }*
       var (--bwChipH) + $ {
-        xm - 1
+        ED - 1
       }*
       var (--bwGap)`})).join(", ")})`
     }
 
-    function Jm(mm, xm) {
-      let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const am = null !== Qm && void 0 !== Qm ? Qm : Math.ceil(om(mm).length / xm);
-      return Sm(mm).length > 0 ? am + 1 : am
+    function WD(DD, ED) {
+      let aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const cD = null !== aD && void 0 !== aD ? aD : Math.ceil(PD(DD).length / ED);
+      return ND(DD).length > 0 ? cD + 1 : cD
     }
 
-    function Am(mm, xm, Qm) {
-      var am;
-      const Xm = Vm(mm);
-      return "upright" === Qm && Xm && null !== (am = mm[xm].bedwars) && void 0 !== am && am.transposeUpright ? Xm.columns : null
+    function wD(DD, ED, aD) {
+      var cD;
+      const mD = FD(DD);
+      return "upright" === aD && mD && null !== (cD = DD[ED].bedwars) && void 0 !== cD && cD.transposeUpright ? mD.columns : null
     }
 
-    function Zm(mm) {
-      return Object.values(mm).some((mm => {
-        var xm;
-        return void 0 !== (null === (xm = mm.bedwars) || void 0 === xm ? void 0 : xm.chipIn)
+    function MD(DD) {
+      return Object.values(DD).some((DD => {
+        var ED;
+        return void 0 !== (null === (ED = DD.bedwars) || void 0 === ED ? void 0 : ED.chipIn)
       }))
     }
 
-    function km(mm, xm) {
-      const Qm = mm.bedwars;
-      return null !== Qm && void 0 !== Qm && Qm.lost ? "lost" : !1 === mm.canBuy || null !== Qm && void 0 !== Qm && Qm.tiers && Qm.tiers.owned >= Qm.tiers.total ? "done" : xm ? "buy" : "short"
+    function AD(DD, ED) {
+      const aD = DD.bedwars;
+      return null !== aD && void 0 !== aD && aD.lost ? "lost" : !1 === DD.canBuy || null !== aD && void 0 !== aD && aD.tiers && aD.tiers.owned >= aD.tiers.total ? "done" : ED ? "buy" : "short"
     }
 
-    function om(mm) {
-      return (0, Xm.q)(mm).filter((xm => {
-        var Qm;
-        return !(null !== (Qm = mm[xm].bedwars) && void 0 !== Qm && Qm.board)
+    function PD(DD) {
+      return (0, mD.o)(DD).filter((ED => {
+        var aD;
+        return !(null !== (aD = DD[ED].bedwars) && void 0 !== aD && aD.board)
       }))
     }
 
-    function Sm(mm) {
-      const xm = [];
-      for (const Xm of am.e)
-        for (const am in mm) {
-          var Qm;
-          (null === (Qm = mm[am].bedwars) || void 0 === Qm ? void 0 : Qm.board) === Xm && xm.push({
-            stat: Xm,
-            itemKey: am
+    function ND(DD) {
+      const ED = [];
+      for (const mD of cD.g)
+        for (const cD in DD) {
+          var aD;
+          (null === (aD = DD[cD].bedwars) || void 0 === aD ? void 0 : aD.board) === mD && ED.push({
+            stat: mD,
+            itemKey: cD
           })
         }
-      return xm
+      return ED
     }
-    const Tm = ["quickBuy", "luckyBlocks"];
+    const GD = ["quickBuy", "luckyBlocks"];
 
-    function rm(mm) {
-      return null !== mm && Tm.includes(mm)
-    }
-
-    function dm(mm) {
-      var xm;
-      return null !== (xm = bm(mm, rm)) && void 0 !== xm ? xm : bm(mm, (mm => "upgrades" === mm))
+    function tD(DD) {
+      return null !== DD && GD.includes(DD)
     }
 
-    function sm(mm, xm) {
-      const Qm = bm(mm, rm);
-      return null !== Qm && Object.values(mm[Qm].items).some(xm)
+    function KD(DD) {
+      var ED;
+      return null !== (ED = CD(DD, tD)) && void 0 !== ED ? ED : CD(DD, (DD => "upgrades" === DD))
     }
 
-    function Gm(mm, xm) {
-      return ym(mm) ? {
-        opens: dm(mm),
-        goldDot: sm(mm, xm)
+    function HD(DD, ED) {
+      const aD = CD(DD, tD);
+      return null !== aD && Object.values(DD[aD].items).some(ED)
+    }
+
+    function QD(DD, ED) {
+      return uD(DD) ? {
+        opens: KD(DD),
+        goldDot: HD(DD, ED)
       } : null
     }
   },
-  39677: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => um
+  40007: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => VD
     });
-    Qm(39685);
-    var am = Qm(1349),
-      Xm = Qm.n(am),
-      Om = Qm(54),
-      nm = Qm(39670);
+    aD(40016);
+    var cD = aD(1399),
+      mD = aD.n(cD),
+      kD = aD(70),
+      TD = aD(4e4);
 
-    function gm(mm, xm) {
-      return Math.max(1, Math.round(mm * xm))
+    function vD(DD, ED) {
+      return Math.max(1, Math.round(DD * ED))
     }
 
-    function Ym(mm, xm) {
-      const Qm = xm * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1),
-        am = function(mm, xm) {
-          if (mm.lines) return gm(mm.lineThickness, xm) % 2;
-          if (mm.dot) return gm(mm.dotSize, xm) % 2;
-          return cm(mm, xm) % 2
-        }(mm, xm),
-        Xm = Km(mm.lineThickness * Qm, am),
-        Om = gm(mm.lineLength, Qm),
-        nm = Math.round(mm.gap * Qm),
-        Ym = mm.outline > 0 ? gm(mm.outline, Qm) : 0,
-        em = [];
-      if (mm.lines && (em.push({
-          x: Xm + nm,
+    function nD(DD, ED) {
+      const aD = ED * (arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1),
+        cD = function(DD, ED) {
+          if (DD.lines) return vD(DD.lineThickness, ED) % 2;
+          if (DD.dot) return vD(DD.dotSize, ED) % 2;
+          return sD(DD, ED) % 2
+        }(DD, ED),
+        mD = ID(DD.lineThickness * aD, cD),
+        kD = vD(DD.lineLength, aD),
+        TD = Math.round(DD.gap * aD),
+        nD = DD.outline > 0 ? vD(DD.outline, aD) : 0,
+        yD = [];
+      if (DD.lines && (yD.push({
+          x: mD + TD,
           y: 0,
-          w: Om,
-          h: Xm,
+          w: kD,
+          h: mD,
           arm: "right"
-        }), em.push({
-          x: -nm - Om,
+        }), yD.push({
+          x: -TD - kD,
           y: 0,
-          w: Om,
-          h: Xm,
+          w: kD,
+          h: mD,
           arm: "left"
-        }), em.push({
+        }), yD.push({
           x: 0,
-          y: Xm + nm,
-          w: Xm,
-          h: Om,
+          y: mD + TD,
+          w: mD,
+          h: kD,
           arm: "down"
-        }), mm.tStyle || em.push({
+        }), DD.tStyle || yD.push({
           x: 0,
-          y: -nm - Om,
-          w: Xm,
-          h: Om,
+          y: -TD - kD,
+          w: mD,
+          h: kD,
           arm: "up"
-        }), 0 === nm && em.push({
+        }), 0 === TD && yD.push({
           x: 0,
           y: 0,
-          w: Xm,
-          h: Xm
-        })), mm.dot) {
-        const xm = Km(mm.dotSize * Qm, am),
-          Om = mm.lines && 0 === nm && mm.dotSize > mm.lineThickness ? Math.max(xm, Xm + 2) : xm,
-          gm = (Xm - Om) / 2;
-        em.push({
-          x: gm,
-          y: gm,
-          w: Om,
-          h: Om
+          w: mD,
+          h: mD
+        })), DD.dot) {
+        const ED = ID(DD.dotSize * aD, cD),
+          kD = DD.lines && 0 === TD && DD.dotSize > DD.lineThickness ? Math.max(ED, mD + 2) : ED,
+          vD = (mD - kD) / 2;
+        yD.push({
+          x: vD,
+          y: vD,
+          w: kD,
+          h: kD
         })
       }
-      const Fm = em.map((mm => ({
-        ...mm,
-        x: mm.x - Ym,
-        y: mm.y - Ym,
-        w: mm.w + 2 * Ym,
-        h: mm.h + 2 * Ym
+      const SD = yD.map((DD => ({
+        ...DD,
+        x: DD.x - nD,
+        y: DD.y - nD,
+        w: DD.w + 2 * nD,
+        h: DD.h + 2 * nD
       })));
-      let bm = null,
-        Vm = null;
-      if (mm.circle) {
-        const xm = gm(mm.circleThickness, Qm),
-          Om = function(mm, xm) {
-            return mm + (mm % 2 === xm ? 0 : 1)
-          }(cm(mm, Qm), am),
-          nm = (Xm - Om) / 2;
-        bm = ym(nm, Om, xm), Ym > 0 && (Vm = ym(nm - Ym, Om + 2 * Ym, xm + 2 * Ym))
+      let CD = null,
+        FD = null;
+      if (DD.circle) {
+        const ED = vD(DD.circleThickness, aD),
+          kD = function(DD, ED) {
+            return DD + (DD % 2 === ED ? 0 : 1)
+          }(sD(DD, aD), cD),
+          TD = (mD - kD) / 2;
+        CD = uD(TD, kD, ED), nD > 0 && (FD = uD(TD - nD, kD + 2 * nD, ED + 2 * nD))
       }
       return {
-        cell: Xm,
-        fills: em,
-        outlines: Ym > 0 ? Fm : [],
-        ring: bm,
-        ringOutline: Vm
+        cell: mD,
+        fills: yD,
+        outlines: nD > 0 ? SD : [],
+        ring: CD,
+        ringOutline: FD
       }
     }
 
-    function cm(mm, xm) {
-      return Math.round(mm.circleRadius * xm * 2 + gm(mm.circleThickness, xm))
+    function sD(DD, ED) {
+      return Math.round(DD.circleRadius * ED * 2 + vD(DD.circleThickness, ED))
     }
 
-    function Km(mm, xm) {
-      return Math.max(2 - xm, 2 * Math.round((mm - xm) / 2) + xm)
+    function ID(DD, ED) {
+      return Math.max(2 - ED, 2 * Math.round((DD - ED) / 2) + ED)
     }
 
-    function ym(mm, xm, Qm) {
-      const am = 2 * Qm >= xm - 1;
+    function uD(DD, ED, aD) {
+      const cD = 2 * aD >= ED - 1;
       return {
-        x: mm,
-        y: mm,
-        size: xm,
-        border: Math.min(Qm, Math.floor(xm / 2)),
-        filled: am
+        x: DD,
+        y: DD,
+        size: ED,
+        border: Math.min(aD, Math.floor(ED / 2)),
+        filled: cD
       }
     }
-    var em = Qm(1375);
-    const Fm = 1.4,
-      bm = .999,
-      Vm = .001;
+    var yD = aD(1435);
+    const SD = 1.4,
+      CD = .999,
+      FD = .001;
 
-    function Dm(mm) {
-      return String(mm ? bm : Vm)
+    function jD(DD) {
+      return String(DD ? CD : FD)
     }
 
-    function um(mm) {
-      return "classic" === mm.settings.style ? (0, em.jsx)(Jm, {
-        ...mm
-      }) : (0, em.jsx)(rm, {
-        ...mm
+    function VD(DD) {
+      return "classic" === DD.settings.style ? (0, yD.jsx)(WD, {
+        ...DD
+      }) : (0, yD.jsx)(tD, {
+        ...DD
       })
     }
-    const Pm = .125;
+    const eD = .125;
 
-    function tm(mm, xm) {
-      const Qm = {};
-      if (mm.color !== nm.g.color && (Qm.color = (0, nm.k)(mm.color)), mm.opacity !== nm.g.opacity && (Qm.opacity = mm.opacity / 100), mm.outline !== nm.g.outline || mm.outlineColor !== nm.g.outlineColor) {
-        const xm = mm.outline,
-          am = (0, nm.k)(mm.outlineColor);
-        Qm.textShadow = xm > 0 ? `-${xm}px 0 ${am}, 0 ${xm}px ${am}, ${xm}px 0 ${am}, 0 -${xm}px ${am}` : "none"
+    function bD(DD, ED) {
+      const aD = {};
+      if (DD.color !== TD.h.color && (aD.color = (0, TD.l)(DD.color)), DD.opacity !== TD.h.opacity && (aD.opacity = DD.opacity / 100), DD.outline !== TD.h.outline || DD.outlineColor !== TD.h.outlineColor) {
+        const ED = DD.outline,
+          cD = (0, TD.l)(DD.outlineColor);
+        aD.textShadow = ED > 0 ? `-${ED}px 0 ${cD}, 0 ${ED}px ${cD}, ${ED}px 0 ${cD}, 0 -${ED}px ${cD}` : "none"
       }
-      if (mm.size !== nm.g.size) {
-        const am = mm.size / 100;
-        Qm.fontSize = xm ? `calc(max(1.3rem, 18px) * ${am})` : `calc(1.3rem * ${am})`, Qm.marginTop = `-${Pm}em`, Qm.transformOrigin = `50% calc(50% + ${Pm}em)`
+      if (DD.size !== TD.h.size) {
+        const cD = DD.size / 100;
+        aD.fontSize = ED ? `calc(max(1.3rem, 18px) * ${cD})` : `calc(1.3rem * ${cD})`, aD.marginTop = `-${eD}em`, aD.transformOrigin = `50% calc(50% + ${eD}em)`
       }
-      return Qm
+      return aD
     }
 
-    function Jm(mm) {
+    function WD(DD) {
       let {
-        settings: xm,
-        touch: Qm,
-        inPreview: am,
-        inEditor: nm,
-        pressed: gm = !1,
-        pressRef: Ym
-      } = mm;
-      const cm = (0, Om.useRef)(null),
-        Km = (0, Om.useRef)(null),
-        ym = void 0 !== Ym && xm.growOnClick;
-      (0, Om.useLayoutEffect)((() => {
-        if (Ym && ym) return Ym.current = mm => {
-          cm.current && Km.current && (cm.current.style.opacity = Dm(!mm), Km.current.style.opacity = Dm(mm))
+        settings: ED,
+        touch: aD,
+        inPreview: cD,
+        inEditor: TD,
+        pressed: vD = !1,
+        pressRef: nD
+      } = DD;
+      const sD = (0, kD.useRef)(null),
+        ID = (0, kD.useRef)(null),
+        uD = void 0 !== nD && ED.growOnClick;
+      (0, kD.useLayoutEffect)((() => {
+        if (nD && uD) return nD.current = DD => {
+          sD.current && ID.current && (sD.current.style.opacity = jD(!DD), ID.current.style.opacity = jD(DD))
         }, () => {
-          Ym.current = null
+          nD.current = null
         }
-      }), [Ym, ym]);
-      const bm = mm => (0, em.jsx)("div", {
-        className: Xm()("Crosshair", {
-          Touch: Qm,
-          CrosshairInPreview: am,
-          CrosshairInEditor: nm || am
+      }), [nD, uD]);
+      const CD = DD => (0, yD.jsx)("div", {
+        className: mD()("Crosshair", {
+          Touch: aD,
+          CrosshairInPreview: cD,
+          CrosshairInEditor: TD || cD
         }),
         style: {
-          transform: mm ? `scale(${Fm})` : "scale(1)",
-          ...tm(xm, Qm)
+          transform: DD ? `scale(${SD})` : "scale(1)",
+          ...bD(ED, aD)
         },
         children: "+"
       });
-      return ym ? (0, em.jsxs)(em.Fragment, {
-        children: [(0, em.jsx)("div", {
+      return uD ? (0, yD.jsxs)(yD.Fragment, {
+        children: [(0, yD.jsx)("div", {
           className: "CrosshairPressSwap",
-          ref: cm,
+          ref: sD,
           style: {
-            opacity: Dm(!gm)
+            opacity: jD(!vD)
           },
-          children: bm(!1)
-        }), (0, em.jsx)("div", {
+          children: CD(!1)
+        }), (0, yD.jsx)("div", {
           className: "CrosshairPressSwap",
-          ref: Km,
+          ref: ID,
           style: {
-            opacity: Dm(gm)
+            opacity: jD(vD)
           },
-          children: bm(!0)
+          children: CD(!0)
         })]
-      }) : bm(gm && xm.growOnClick)
+      }) : CD(vD && ED.growOnClick)
     }
 
-    function Am(mm, xm) {
-      return mm / xm + "px"
+    function wD(DD, ED) {
+      return DD / ED + "px"
     }
 
-    function Zm(mm, xm, Qm, am) {
+    function MD(DD, ED, aD, cD) {
       return {
-        ...Sm(mm, xm, Qm),
-        width: Am(mm.w, Qm),
-        height: Am(mm.h, Qm),
-        background: am
+        ...ND(DD, ED, aD),
+        width: wD(DD.w, aD),
+        height: wD(DD.h, aD),
+        background: cD
       }
     }
 
-    function km(mm, xm, Qm) {
+    function AD(DD, ED, aD) {
       return {
-        left: Am(mm.x, xm),
-        top: Am(mm.y, xm),
-        width: Am(mm.size, xm),
-        height: Am(mm.size, xm),
-        borderWidth: Am(mm.border, xm),
-        borderColor: Qm,
-        background: mm.filled ? Qm : void 0
+        left: wD(DD.x, ED),
+        top: wD(DD.y, ED),
+        width: wD(DD.size, ED),
+        height: wD(DD.size, ED),
+        borderWidth: wD(DD.border, ED),
+        borderColor: aD,
+        background: DD.filled ? aD : void 0
       }
     }
-    const om = {
+    const PD = {
       left: [-1, 0],
       right: [1, 0],
       up: [0, -1],
       down: [0, 1]
     };
 
-    function Sm(mm, xm, Qm) {
-      const [am, Xm] = mm.arm ? om[mm.arm] : [0, 0], Om = Math.round(xm * Qm);
+    function ND(DD, ED, aD) {
+      const [cD, mD] = DD.arm ? PD[DD.arm] : [0, 0], kD = Math.round(ED * aD);
       return {
-        left: Am(mm.x + am * Om, Qm),
-        top: Am(mm.y + Xm * Om, Qm)
+        left: wD(DD.x + cD * kD, aD),
+        top: wD(DD.y + mD * kD, aD)
       }
     }
 
-    function Tm(mm) {
-      return mm.arm ? {
-        "data-arm": mm.arm,
-        "data-x": mm.x,
-        "data-y": mm.y
+    function GD(DD) {
+      return DD.arm ? {
+        "data-arm": DD.arm,
+        "data-x": DD.x,
+        "data-y": DD.y
       } : {}
     }
 
-    function rm(mm) {
+    function tD(DD) {
       let {
-        settings: xm,
-        inPreview: Qm,
-        inEditor: am,
-        pressed: gm = !1,
-        spread: cm,
-        spreadRef: Km
-      } = mm;
-      const ym = (0, Om.useRef)(null),
+        settings: ED,
+        inPreview: aD,
+        inEditor: cD,
+        pressed: vD = !1,
+        spread: sD,
+        spreadRef: ID
+      } = DD;
+      const uD = (0, kD.useRef)(null),
         {
-          box: bm,
-          dpr: Vm
-        } = function(mm) {
-          const [xm, Qm] = (0, Om.useState)({
+          box: CD,
+          dpr: FD
+        } = function(DD) {
+          const [ED, aD] = (0, kD.useState)({
             box: {
               left: 0,
               top: 0,
@@ -2291,200 +2291,200 @@ export const modules = {
             },
             dpr: 1
           });
-          return (0, Om.useLayoutEffect)((() => {
-            const xm = mm.current;
-            if (!xm) return;
-            const am = () => {
-              const mm = xm.getBoundingClientRect(),
-                am = window.devicePixelRatio || 1;
-              Qm((xm => xm.dpr === am && xm.box.left === mm.left && xm.box.top === mm.top && xm.box.width === mm.width && xm.box.height === mm.height ? xm : {
+          return (0, kD.useLayoutEffect)((() => {
+            const ED = DD.current;
+            if (!ED) return;
+            const cD = () => {
+              const DD = ED.getBoundingClientRect(),
+                cD = window.devicePixelRatio || 1;
+              aD((ED => ED.dpr === cD && ED.box.left === DD.left && ED.box.top === DD.top && ED.box.width === DD.width && ED.box.height === DD.height ? ED : {
                 box: {
-                  left: mm.left,
-                  top: mm.top,
-                  width: mm.width,
-                  height: mm.height
+                  left: DD.left,
+                  top: DD.top,
+                  width: DD.width,
+                  height: DD.height
                 },
-                dpr: am
+                dpr: cD
               }))
             };
-            am();
-            const Xm = new ResizeObserver(am);
-            return Xm.observe(xm), window.addEventListener("resize", am), window.addEventListener("scroll", am, !0), () => {
-              Xm.disconnect(), window.removeEventListener("resize", am), window.removeEventListener("scroll", am, !0)
+            cD();
+            const mD = new ResizeObserver(cD);
+            return mD.observe(ED), window.addEventListener("resize", cD), window.addEventListener("scroll", cD, !0), () => {
+              mD.disconnect(), window.removeEventListener("resize", cD), window.removeEventListener("scroll", cD, !0)
             }
-          }), [mm]), xm
-        }(ym),
-        Dm = (0, Om.useRef)(Vm);
-      Dm.current = Vm;
-      const um = Ym(xm, Vm, gm && xm.growOnClick ? Fm : 1),
-        Pm = function(mm, xm, Qm) {
-          const am = Math.round((mm.left + mm.width / 2) * Qm - xm / 2),
-            Xm = Math.round((mm.top + mm.height / 2) * Qm - xm / 2);
+          }), [DD]), ED
+        }(uD),
+        jD = (0, kD.useRef)(FD);
+      jD.current = FD;
+      const VD = nD(ED, FD, vD && ED.growOnClick ? SD : 1),
+        eD = function(DD, ED, aD) {
+          const cD = Math.round((DD.left + DD.width / 2) * aD - ED / 2),
+            mD = Math.round((DD.top + DD.height / 2) * aD - ED / 2);
           return {
-            x: am / Qm - mm.left,
-            y: Xm / Qm - mm.top
+            x: cD / aD - DD.left,
+            y: mD / aD - DD.top
           }
-        }(bm, um.cell, Vm),
-        tm = (0, nm.k)(xm.color),
-        Jm = (0, nm.k)(xm.outlineColor),
-        Am = (0, Om.useRef)(0);
-      (0, Om.useLayoutEffect)((() => {
-        if (Km) return Km.current = mm => {
-          var xm;
-          Am.current = mm, null === (xm = ym.current) || void 0 === xm || xm.querySelectorAll("[data-arm]").forEach((xm => {
-            Object.assign(xm.style, Sm(function(mm) {
+        }(CD, VD.cell, FD),
+        bD = (0, TD.l)(ED.color),
+        WD = (0, TD.l)(ED.outlineColor),
+        wD = (0, kD.useRef)(0);
+      (0, kD.useLayoutEffect)((() => {
+        if (ID) return ID.current = DD => {
+          var ED;
+          wD.current = DD, null === (ED = uD.current) || void 0 === ED || ED.querySelectorAll("[data-arm]").forEach((ED => {
+            Object.assign(ED.style, ND(function(DD) {
               return {
-                x: Number(mm.dataset.x),
-                y: Number(mm.dataset.y),
-                arm: mm.dataset.arm
+                x: Number(DD.dataset.x),
+                y: Number(DD.dataset.y),
+                arm: DD.dataset.arm
               }
-            }(xm), mm, Dm.current))
+            }(ED), DD, jD.current))
           }))
         }, () => {
-          Km.current = null
+          ID.current = null
         }
-      }), [Km]);
-      const om = null !== cm && void 0 !== cm ? cm : Am.current;
-      return (0, em.jsx)("div", {
-        ref: ym,
-        className: Xm()("CrosshairShapes", {
-          CrosshairInPreview: Qm,
-          CrosshairInEditor: am || Qm,
-          CrosshairSpreads: void 0 !== Km
+      }), [ID]);
+      const PD = null !== sD && void 0 !== sD ? sD : wD.current;
+      return (0, yD.jsx)("div", {
+        ref: uD,
+        className: mD()("CrosshairShapes", {
+          CrosshairInPreview: aD,
+          CrosshairInEditor: cD || aD,
+          CrosshairSpreads: void 0 !== ID
         }),
-        children: (0, em.jsx)("div", {
+        children: (0, yD.jsx)("div", {
           className: "CrosshairShapesOrigin",
           style: {
-            left: Pm.x,
-            top: Pm.y,
-            opacity: xm.opacity / 100
+            left: eD.x,
+            top: eD.y,
+            opacity: ED.opacity / 100
           },
-          children: (0, em.jsxs)("div", {
+          children: (0, yD.jsxs)("div", {
             className: "CrosshairShapesPress",
-            children: [um.ringOutline && (0, em.jsx)("div", {
+            children: [VD.ringOutline && (0, yD.jsx)("div", {
               className: "CrosshairRing",
-              style: km(um.ringOutline, Vm, Jm)
-            }), um.outlines.map(((mm, xm) => (0, em.jsx)("div", {
+              style: AD(VD.ringOutline, FD, WD)
+            }), VD.outlines.map(((DD, ED) => (0, yD.jsx)("div", {
               className: "CrosshairPart",
-              ...Tm(mm),
-              style: Zm(mm, om, Vm, Jm)
-            }, `o${xm}`))), um.ring && (0, em.jsx)("div", {
+              ...GD(DD),
+              style: MD(DD, PD, FD, WD)
+            }, `o${ED}`))), VD.ring && (0, yD.jsx)("div", {
               className: "CrosshairRing",
-              style: km(um.ring, Vm, tm)
-            }), um.fills.map(((mm, xm) => (0, em.jsx)("div", {
+              style: AD(VD.ring, FD, bD)
+            }), VD.fills.map(((DD, ED) => (0, yD.jsx)("div", {
               className: "CrosshairPart",
-              ...Tm(mm),
-              style: Zm(mm, om, Vm, tm)
-            }, `f${xm}`)))]
+              ...GD(DD),
+              style: MD(DD, PD, FD, bD)
+            }, `f${ED}`)))]
           })
         })
       })
     }
   },
-  39687: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => Km,
-      g: () => Dm,
-      h: () => Vm
+  40019: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => ID,
+      h: () => jD,
+      j: () => FD
     });
-    var am = Qm(39670);
-    const Xm = "XH1-",
-      Om = ["lines", "dot", "circle", "tStyle", "growOnClick", "forGuns"],
-      nm = ["opacity", "outline", "size", "lineLength", "lineThickness", "gap", "dotSize", "circleRadius", "circleThickness"],
-      gm = ["color", "outlineColor"],
-      Ym = 1 + 3 * gm.length + nm.length + 1,
-      cm = Math.ceil(8 * Ym / Math.log2(62)),
-      Km = Xm.length + cm;
+    var cD = aD(4e4);
+    const mD = "XH1-",
+      kD = ["lines", "dot", "circle", "tStyle", "growOnClick", "forGuns"],
+      TD = ["opacity", "outline", "size", "lineLength", "lineThickness", "gap", "dotSize", "circleRadius", "circleThickness"],
+      vD = ["color", "outlineColor"],
+      nD = 1 + 3 * vD.length + TD.length + 1,
+      sD = Math.ceil(8 * nD / Math.log2(62)),
+      ID = mD.length + sD;
 
-    function ym(mm) {
-      let xm = 90;
-      for (const Qm of mm) xm = 31 * xm + Qm & 255;
-      return xm
+    function uD(DD) {
+      let ED = 90;
+      for (const aD of DD) ED = 31 * ED + aD & 255;
+      return ED
     }
-    const em = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
-      Fm = BigInt(em.length);
+    const yD = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz",
+      SD = BigInt(yD.length);
 
-    function bm(mm, xm) {
-      let Qm = 0n;
-      for (const Xm of mm) {
-        const mm = em.indexOf(Xm);
-        if (mm < 0) return null;
-        Qm = Qm * Fm + BigInt(mm)
+    function CD(DD, ED) {
+      let aD = 0n;
+      for (const mD of DD) {
+        const DD = yD.indexOf(mD);
+        if (DD < 0) return null;
+        aD = aD * SD + BigInt(DD)
       }
-      if (Qm >> BigInt(8 * xm) !== 0n) return null;
-      const am = [];
-      for (let Xm = 0; Xm < xm; Xm++) am.unshift(Number(0xffn & Qm)), Qm >>= 8n;
-      return am
+      if (aD >> BigInt(8 * ED) !== 0n) return null;
+      const cD = [];
+      for (let mD = 0; mD < ED; mD++) cD.unshift(Number(0xffn & aD)), aD >>= 8n;
+      return cD
     }
 
-    function Vm(mm) {
-      let xm = "shapes" === mm.style ? 1 : 0;
-      Om.forEach(((Qm, am) => {
-        mm[Qm] && (xm |= 1 << am + 1)
+    function FD(DD) {
+      let ED = "shapes" === DD.style ? 1 : 0;
+      kD.forEach(((aD, cD) => {
+        DD[aD] && (ED |= 1 << cD + 1)
       }));
-      const Qm = [xm];
-      for (const Xm of gm) {
-        const xm = (0, am.h)(Xm, mm[Xm]);
-        Qm.push(xm >> 16 & 255, xm >> 8 & 255, 255 & xm)
+      const aD = [ED];
+      for (const mD of vD) {
+        const ED = (0, cD.k)(mD, DD[mD]);
+        aD.push(ED >> 16 & 255, ED >> 8 & 255, 255 & ED)
       }
-      for (const Xm of nm) {
+      for (const mD of TD) {
         const {
-          min: xm,
-          step: Om
-        } = am.c[Xm];
-        Qm.push(Math.round(((0, am.h)(Xm, mm[Xm]) - xm) / Om))
+          min: ED,
+          step: kD
+        } = cD.d[mD];
+        aD.push(Math.round(((0, cD.k)(mD, DD[mD]) - ED) / kD))
       }
-      return Qm.push(ym(Qm)), Xm + function(mm, xm) {
-        let Qm = 0n;
-        for (const Xm of mm) Qm = Qm << 8n | BigInt(Xm);
-        let am = "";
-        for (let Xm = 0; Xm < xm; Xm++) am = em[Number(Qm % Fm)] + am, Qm /= Fm;
-        return am
-      }(Qm, cm)
+      return aD.push(uD(aD)), mD + function(DD, ED) {
+        let aD = 0n;
+        for (const mD of DD) aD = aD << 8n | BigInt(mD);
+        let cD = "";
+        for (let mD = 0; mD < ED; mD++) cD = yD[Number(aD % SD)] + cD, aD /= SD;
+        return cD
+      }(aD, sD)
     }
 
-    function Dm(mm) {
-      for (const xm of mm.matchAll(new RegExp(`XH1-([0-9A-Za-z]{${cm}})`, "gi"))) {
-        const mm = um(bm(xm[1], Ym));
-        if (mm) return mm
+    function jD(DD) {
+      for (const ED of DD.matchAll(new RegExp(`XH1-([0-9A-Za-z]{${sD}})`, "gi"))) {
+        const DD = VD(CD(ED[1], nD));
+        if (DD) return DD
       }
       return null
     }
 
-    function um(mm) {
-      if (!mm || mm.length !== Ym || ym(mm.slice(0, -1)) !== mm[mm.length - 1]) return null;
-      const xm = mm[0],
-        Qm = {
-          ...am.g,
-          style: 1 & xm ? "shapes" : "classic"
+    function VD(DD) {
+      if (!DD || DD.length !== nD || uD(DD.slice(0, -1)) !== DD[DD.length - 1]) return null;
+      const ED = DD[0],
+        aD = {
+          ...cD.h,
+          style: 1 & ED ? "shapes" : "classic"
         };
-      Om.forEach(((mm, am) => {
-        Qm[mm] = 0 !== (xm & 1 << am + 1)
+      kD.forEach(((DD, cD) => {
+        aD[DD] = 0 !== (ED & 1 << cD + 1)
       }));
-      let Xm = 1;
-      for (const am of gm) Qm[am] = mm[Xm] << 16 | mm[Xm + 1] << 8 | mm[Xm + 2], Xm += 3;
-      for (const Om of nm) {
+      let mD = 1;
+      for (const cD of vD) aD[cD] = DD[mD] << 16 | DD[mD + 1] << 8 | DD[mD + 2], mD += 3;
+      for (const kD of TD) {
         const {
-          min: xm,
-          step: nm
-        } = am.c[Om];
-        Qm[Om] = (0, am.h)(Om, xm + mm[Xm] * nm), Xm++
+          min: ED,
+          step: TD
+        } = cD.d[kD];
+        aD[kD] = (0, cD.k)(kD, ED + DD[mD] * TD), mD++
       }
-      return Qm
+      return aD
     }
   },
-  39670: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => am,
-      g: () => Xm,
-      h: () => Om,
-      k: () => cm,
-      n: () => Ym,
-      p: () => Km,
-      r: () => gm,
-      s: () => nm
+  4e4: (DD, ED, aD) => {
+    aD.d(ED, {
+      d: () => cD,
+      h: () => mD,
+      k: () => kD,
+      l: () => sD,
+      m: () => nD,
+      q: () => ID,
+      u: () => vD,
+      v: () => TD
     });
-    const am = {
+    const cD = {
         opacity: {
           min: 5,
           max: 100,
@@ -2541,7 +2541,7 @@ export const modules = {
           step: 1
         }
       },
-      Xm = Object.freeze({
+      mD = Object.freeze({
         style: "classic",
         color: 16777215,
         opacity: 100,
@@ -2562,114 +2562,114 @@ export const modules = {
         forGuns: !1
       });
 
-    function Om(mm, xm) {
-      var Qm;
+    function kD(DD, ED) {
+      var aD;
       const {
-        min: Om,
-        max: nm,
-        step: gm
-      } = am[mm];
-      if (!Number.isFinite(xm)) return Xm[mm];
-      const Ym = (null !== (Qm = String(gm).split(".")[1]) && void 0 !== Qm ? Qm : "").length,
-        cm = Number((Math.round(xm / gm) * gm).toFixed(Ym));
-      return Math.min(nm, Math.max(Om, cm))
+        min: kD,
+        max: TD,
+        step: vD
+      } = cD[DD];
+      if (!Number.isFinite(ED)) return mD[DD];
+      const nD = (null !== (aD = String(vD).split(".")[1]) && void 0 !== aD ? aD : "").length,
+        sD = Number((Math.round(ED / vD) * vD).toFixed(nD));
+      return Math.min(TD, Math.max(kD, sD))
     }
 
-    function nm(mm, xm, Qm) {
-      const am = "number" === typeof Qm ? Om(xm, Qm) : Qm;
+    function TD(DD, ED, aD) {
+      const cD = "number" === typeof aD ? kD(ED, aD) : aD;
       return {
-        ...mm,
-        [xm]: am
+        ...DD,
+        [ED]: cD
       }
     }
 
-    function gm(mm, xm) {
-      let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
-      return Object.keys(Xm).every((am => Qm.includes(am) || mm[am] === xm[am]))
+    function vD(DD, ED) {
+      let aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
+      return Object.keys(mD).every((cD => aD.includes(cD) || DD[cD] === ED[cD]))
     }
 
-    function Ym(mm) {
-      return gm(mm, Xm)
+    function nD(DD) {
+      return vD(DD, mD)
     }
 
-    function cm(mm) {
-      return `#${mm.toString(16).padStart(6,"0")}`
+    function sD(DD) {
+      return `#${DD.toString(16).padStart(6,"0")}`
     }
 
-    function Km(mm) {
-      const xm = /^#?([0-9a-f]{6})$/i.exec(mm.trim());
-      return xm ? parseInt(xm[1], 16) : null
+    function ID(DD) {
+      const ED = /^#?([0-9a-f]{6})$/i.exec(DD.trim());
+      return ED ? parseInt(ED[1], 16) : null
     }
   },
-  39696: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => Km,
-      f: () => ym,
-      h: () => em,
-      l: () => Fm
+  40021: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => ID,
+      g: () => uD,
+      k: () => yD,
+      m: () => SD
     });
-    var am = Qm(54),
-      Xm = Qm(32),
-      Om = Qm(39687),
-      nm = Qm(39670);
-    const gm = "crosshairCode";
-    let Ym = null;
-    const cm = new Set;
+    var cD = aD(70),
+      mD = aD(44),
+      kD = aD(40019),
+      TD = aD(4e4);
+    const vD = "crosshairCode";
+    let nD = null;
+    const sD = new Set;
 
-    function Km() {
-      if (null === Ym) {
-        var mm;
-        const xm = Xm.f.getItem(gm);
-        Ym = null !== (mm = "string" === typeof xm ? (0, Om.g)(xm) : null) && void 0 !== mm ? mm : nm.g
+    function ID() {
+      if (null === nD) {
+        var DD;
+        const ED = mD.h.getItem(vD);
+        nD = null !== (DD = "string" === typeof ED ? (0, kD.h)(ED) : null) && void 0 !== DD ? DD : TD.h
       }
-      return Ym
+      return nD
     }
 
-    function ym(mm) {
-      Ym = mm, (0, nm.n)(mm) ? Xm.f.removeItem(gm) : Xm.f.setItem(gm, (0, Om.h)(mm));
-      for (const xm of cm) xm()
+    function uD(DD) {
+      nD = DD, (0, TD.m)(DD) ? mD.h.removeItem(vD) : mD.h.setItem(vD, (0, kD.j)(DD));
+      for (const ED of sD) ED()
     }
 
-    function em(mm) {
-      return cm.add(mm), () => {
-        cm.delete(mm)
+    function yD(DD) {
+      return sD.add(DD), () => {
+        sD.delete(DD)
       }
     }
 
-    function Fm() {
-      const [mm, xm] = (0, am.useState)(Km);
-      return (0, am.useEffect)((() => {
-        const mm = () => {
-          xm(Km())
+    function SD() {
+      const [DD, ED] = (0, cD.useState)(ID);
+      return (0, cD.useEffect)((() => {
+        const DD = () => {
+          ED(ID())
         };
-        return mm(), em(mm)
-      }), []), mm
+        return DD(), yD(DD)
+      }), []), DD
     }
   },
-  39634: (mm, xm, Qm) => {
-    function am(mm, xm) {
-      return xm || "hotbar" !== mm
+  39949: (DD, ED, aD) => {
+    function cD(DD, ED) {
+      return ED || "hotbar" !== DD
     }
 
-    function Xm(mm, xm) {
-      const Qm = mm.hudInfoPosition;
-      return null !== Qm && am(Qm, xm) ? Qm : "bottomLeft"
+    function mD(DD, ED) {
+      const aD = DD.hudInfoPosition;
+      return null !== aD && cD(aD, ED) ? aD : "bottomLeft"
     }
-    Qm.d(xm, {
-      b: () => am,
-      f: () => Xm
+    aD.d(ED, {
+      e: () => cD,
+      g: () => mD
     })
   },
-  39539: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => nm,
-      h: () => gm,
-      l: () => Om,
-      m: () => Ym
+  39844: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => TD,
+      i: () => vD,
+      m: () => kD,
+      p: () => nD
     });
-    var am = Qm(54),
-      Xm = Qm(63);
-    const Om = (0, am.createContext)({
+    var cD = aD(70),
+      mD = aD(85);
+    const kD = (0, cD.createContext)({
         page: null,
         tabs: null,
         body: {
@@ -2677,371 +2677,371 @@ export const modules = {
         },
         pageTabs: !1
       }),
-      nm = (0, am.createContext)((() => {
+      TD = (0, cD.createContext)((() => {
         console.warn("useMenuBarHidden outside EverythingMenu")
       }));
 
-    function gm(mm) {
+    function vD(DD) {
       let {
-        children: xm
-      } = mm;
-      const Qm = (0, am.useContext)(Om).page;
-      return null === Qm ? null : (0, Xm.createPortal)(xm, Qm)
+        children: ED
+      } = DD;
+      const aD = (0, cD.useContext)(kD).page;
+      return null === aD ? null : (0, mD.createPortal)(ED, aD)
     }
 
-    function Ym(mm) {
-      const xm = (0, am.useContext)(nm);
-      (0, am.useLayoutEffect)((() => {
-        if (mm) return xm((mm => mm + 1)), () => {
-          xm((mm => mm - 1))
+    function nD(DD) {
+      const ED = (0, cD.useContext)(TD);
+      (0, cD.useLayoutEffect)((() => {
+        if (DD) return ED((DD => DD + 1)), () => {
+          ED((DD => DD - 1))
         }
-      }), [mm, xm])
+      }), [DD, ED])
     }
   },
-  39557: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => Om
+  39866: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => kD
     });
-    var am = Qm(1835),
-      Xm = Qm(1375);
+    var cD = aD(1911),
+      mD = aD(1435);
 
-    function Om(mm) {
+    function kD(DD) {
       let {
-        icon: xm
-      } = mm;
-      return "string" === typeof xm ? (0, Xm.jsx)(am.d, {
-        name: xm
-      }) : (0, Xm.jsx)(xm, {})
+        icon: ED
+      } = DD;
+      return "string" === typeof ED ? (0, mD.jsx)(cD.e, {
+        name: ED
+      }) : (0, mD.jsx)(ED, {})
     }
   },
-  11161: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => Om,
-      e: () => ym
+  11187: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => kD,
+      i: () => uD
     });
-    var am = Qm(54);
-    const Xm = "data-tab-swipe-ignore",
-      Om = {
-        [Xm]: ""
+    var cD = aD(70);
+    const mD = "data-tab-swipe-ignore",
+      kD = {
+        [mD]: ""
       },
-      nm = 60,
-      gm = 2.5,
-      Ym = 700,
-      cm = 24,
-      Km = `input, textarea, select, [contenteditable], [${Xm}]`;
+      TD = 60,
+      vD = 2.5,
+      nD = 700,
+      sD = 24,
+      ID = `input, textarea, select, [contenteditable], [${mD}]`;
 
-    function ym(mm, xm, Qm) {
-      const Xm = (0, am.useRef)(Qm);
-      Xm.current = Qm, (0, am.useEffect)((() => {
-        const Qm = mm.current;
-        if (!xm || null === Qm) return;
-        let am = null;
-        const Om = mm => {
-            am = null;
-            const xm = mm.touches[0];
-            1 !== mm.touches.length || !(mm.target instanceof Element) || xm.clientX < cm || xm.clientX > window.innerWidth - cm || null !== mm.target.closest(Km) || (am = {
-              x: xm.clientX,
-              y: xm.clientY,
-              time: mm.timeStamp,
-              target: mm.target
+    function uD(DD, ED, aD) {
+      const mD = (0, cD.useRef)(aD);
+      mD.current = aD, (0, cD.useEffect)((() => {
+        const aD = DD.current;
+        if (!ED || null === aD) return;
+        let cD = null;
+        const kD = DD => {
+            cD = null;
+            const ED = DD.touches[0];
+            1 !== DD.touches.length || !(DD.target instanceof Element) || ED.clientX < sD || ED.clientX > window.innerWidth - sD || null !== DD.target.closest(ID) || (cD = {
+              x: ED.clientX,
+              y: ED.clientY,
+              time: DD.timeStamp,
+              target: DD.target
             })
           },
-          ym = mm => {
-            const xm = am;
-            if (am = null, null === xm || mm.touches.length > 0 || mm.timeStamp - xm.time > Ym) return;
-            const Om = mm.changedTouches[0],
-              cm = Om.clientX - xm.x,
-              Km = Om.clientY - xm.y;
-            Math.abs(cm) >= nm && Math.abs(cm) >= gm * Math.abs(Km) && ! function(mm, xm) {
-              for (let Qm = mm; null !== Qm && Qm !== xm; Qm = Qm.parentElement)
-                if (Qm.scrollWidth > Qm.clientWidth + 1) {
-                  const mm = getComputedStyle(Qm).overflowX;
-                  if ("auto" === mm || "scroll" === mm) return !0
+          uD = DD => {
+            const ED = cD;
+            if (cD = null, null === ED || DD.touches.length > 0 || DD.timeStamp - ED.time > nD) return;
+            const kD = DD.changedTouches[0],
+              sD = kD.clientX - ED.x,
+              ID = kD.clientY - ED.y;
+            Math.abs(sD) >= TD && Math.abs(sD) >= vD * Math.abs(ID) && ! function(DD, ED) {
+              for (let aD = DD; null !== aD && aD !== ED; aD = aD.parentElement)
+                if (aD.scrollWidth > aD.clientWidth + 1) {
+                  const DD = getComputedStyle(aD).overflowX;
+                  if ("auto" === DD || "scroll" === DD) return !0
                 } return !1
-            }(xm.target, Qm) && Xm.current(cm < 0 ? 1 : -1)
+            }(ED.target, aD) && mD.current(sD < 0 ? 1 : -1)
           },
-          em = () => {
-            am = null
+          yD = () => {
+            cD = null
           };
-        return Qm.addEventListener("touchstart", Om, {
+        return aD.addEventListener("touchstart", kD, {
           passive: !0
-        }), Qm.addEventListener("touchend", ym, {
+        }), aD.addEventListener("touchend", uD, {
           passive: !0
-        }), Qm.addEventListener("touchcancel", em, {
+        }), aD.addEventListener("touchcancel", yD, {
           passive: !0
         }), () => {
-          Qm.removeEventListener("touchstart", Om), Qm.removeEventListener("touchend", ym), Qm.removeEventListener("touchcancel", em)
+          aD.removeEventListener("touchstart", kD), aD.removeEventListener("touchend", uD), aD.removeEventListener("touchcancel", yD)
         }
-      }), [mm, xm])
+      }), [DD, ED])
     }
   },
-  39623: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => Xm,
-      i: () => am
+  39939: (DD, ED, aD) => {
+    aD.d(ED, {
+      c: () => mD,
+      f: () => cD
     });
-    const am = "image/jpeg",
-      Xm = "jpg"
+    const cD = "image/jpeg",
+      mD = "jpg"
   },
-  39627: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => Ym,
-      g: () => cm,
-      h: () => Km
+  39943: (DD, ED, aD) => {
+    aD.d(ED, {
+      d: () => nD,
+      f: () => sD,
+      g: () => ID
     });
-    var am = Qm(2345),
-      Xm = Qm(6875),
-      Om = Qm(89),
-      nm = Qm(2411),
-      gm = Qm(39623);
+    var cD = aD(2388),
+      mD = aD(6888),
+      kD = aD(104),
+      TD = aD(2487),
+      vD = aD(39939);
 
-    function Ym() {
-      return !(0, Om.isMobileApp)() || am.appBridge.supports("photos")
+    function nD() {
+      return !(0, kD.isMobileApp)() || cD.appBridge.supports("photos")
     }
-    async function cm(mm) {
-      var xm, Qm;
-      if ((0, Om.isMobileApp)()) {
+    async function sD(DD) {
+      var ED, aD;
+      if ((0, kD.isMobileApp)()) {
         const {
-          saved: xm
-        } = await am.appBridge.request("photos.save", {
-          data: await (0, Xm.d)(mm),
-          mimeType: gm.i
+          saved: ED
+        } = await cD.appBridge.request("photos.save", {
+          data: await (0, mD.e)(DD),
+          mimeType: vD.f
         });
-        return xm ? "saved" : "denied"
+        return ED ? "saved" : "denied"
       }
-      return (0, Om.isIOS)() && null !== (xm = (Qm = navigator).canShare) && void 0 !== xm && xm.call(Qm, {
-        files: [mm]
-      }) ? Km(mm) : ((0, nm.e)(mm, mm.name), "saved")
+      return (0, kD.isIOS)() && null !== (ED = (aD = navigator).canShare) && void 0 !== ED && ED.call(aD, {
+        files: [DD]
+      }) ? ID(DD) : ((0, TD.d)(DD, DD.name), "saved")
     }
-    async function Km(mm) {
+    async function ID(DD) {
       try {
         return await navigator.share({
-          files: [mm]
+          files: [DD]
         }), "shared"
-      } catch (xm) {
-        if (xm instanceof DOMException && "AbortError" === xm.name) return "bQ";
-        if (xm instanceof DOMException && "NotAllowedError" === xm.name) return "needsTap";
-        throw xm
+      } catch (ED) {
+        if (ED instanceof DOMException && "AbortError" === ED.name) return "ka";
+        if (ED instanceof DOMException && "NotAllowedError" === ED.name) return "needsTap";
+        throw ED
       }
     }
   },
-  39617: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => bm,
-      d: () => Vm,
-      h: () => Dm,
-      j: () => um
+  39934: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => CD,
+      e: () => FD,
+      i: () => jD,
+      l: () => VD
     });
-    var am = Qm(16),
-      Xm = Qm(39573),
-      Om = Qm(2162),
-      nm = Qm(13619);
-    const gm = 64,
-      Ym = 8;
-    async function cm(mm) {
+    var cD = aD(25),
+      mD = aD(39889),
+      kD = aD(2238),
+      TD = aD(13744);
+    const vD = 64,
+      nD = 8;
+    async function sD(DD) {
       try {
-        const xm = await createImageBitmap(mm, {
-          resizeWidth: gm,
-          resizeHeight: gm,
+        const ED = await createImageBitmap(DD, {
+          resizeWidth: vD,
+          resizeHeight: vD,
           resizeQuality: "high"
         });
         try {
-          const mm = document.createElement("canvas");
-          mm.width = gm, mm.height = gm;
-          const Qm = mm.getContext("2d", {
+          const DD = document.createElement("canvas");
+          DD.width = vD, DD.height = vD;
+          const aD = DD.getContext("2d", {
             willReadFrequently: !0
           });
-          return Qm.drawImage(xm, 0, 0, gm, gm),
-            function(mm) {
-              for (let xm = 0; xm < mm.length; xm += 4)
-                if (mm[xm] > Ym || mm[xm + 1] > Ym || mm[xm + 2] > Ym) return !1;
+          return aD.drawImage(ED, 0, 0, vD, vD),
+            function(DD) {
+              for (let ED = 0; ED < DD.length; ED += 4)
+                if (DD[ED] > nD || DD[ED + 1] > nD || DD[ED + 2] > nD) return !1;
               return !0
-            }(Qm.getImageData(0, 0, gm, gm).data)
+            }(aD.getImageData(0, 0, vD, vD).data)
         } finally {
-          xm.close()
+          ED.close()
         }
-      } catch (xm) {
-        return console.warn("Screenshot mode: couldn't check whether a photo is blank", xm), !1
+      } catch (ED) {
+        return console.warn("Screenshot mode: couldn't check whether a photo is blank", ED), !1
       }
     }
-    var Km = Qm(39623);
-    const ym = 8294400,
-      em = .92,
-      Fm = 3;
-    class bm extends Error {
-      constructor(mm) {
-        super(`The photo came out blank ${mm} times`), this.name = "BlankPhotoError"
+    var ID = aD(39939);
+    const uD = 8294400,
+      yD = .92,
+      SD = 3;
+    class CD extends Error {
+      constructor(DD) {
+        super(`The photo came out blank ${DD} times`), this.name = "BlankPhotoError"
       }
     }
 
-    function Vm() {
-      (0, Om.k)(), am.e.set({
+    function FD() {
+      (0, kD.k)(), cD.d.set({
         screenshotMode: !0
       })
     }
 
-    function Dm() {
-      am.e.set({
+    function jD() {
+      cD.d.set({
         screenshotMode: !1
       })
     }
-    async function um() {
-      const mm = performance.now(),
-        xm = await async function(mm, xm) {
-          let Qm = 0;
-          for (; Qm < Fm;) {
-            let Xm;
+    async function VD() {
+      const DD = performance.now(),
+        ED = await async function(DD, ED) {
+          let aD = 0;
+          for (; aD < SD;) {
+            let mD;
             try {
-              Xm = await mm()
-            } catch (am) {
-              if (0 === Qm) throw am;
+              mD = await DD()
+            } catch (cD) {
+              if (0 === aD) throw cD;
               return {
                 outcome: "failed",
-                error: am,
-                blanks: Qm
+                error: cD,
+                blanks: aD
               }
             }
-            if (!await xm(Xm)) return {
+            if (!await ED(mD)) return {
               outcome: "saved",
-              blob: Xm,
-              blanks: Qm
+              blob: mD,
+              blanks: aD
             };
-            Qm++
+            aD++
           }
           return {
             outcome: "refused",
-            blanks: Qm
+            blanks: aD
           }
         }((async () => {
           const {
-            width: mm,
-            height: xm,
-            scale: Qm
-          } = function(mm, xm, Qm) {
-            const am = Math.max(1, mm),
-              Xm = Math.max(1, xm),
-              Om = Math.min(Math.max(1, Qm), Math.sqrt(ym / (am * Xm)));
+            width: DD,
+            height: ED,
+            scale: aD
+          } = function(DD, ED, aD) {
+            const cD = Math.max(1, DD),
+              mD = Math.max(1, ED),
+              kD = Math.min(Math.max(1, aD), Math.sqrt(uD / (cD * mD)));
             return {
-              width: Math.round(am * Om),
-              height: Math.round(Xm * Om),
-              scale: Om
+              width: Math.round(cD * kD),
+              height: Math.round(mD * kD),
+              scale: kD
             }
           }(window.innerWidth, window.innerHeight, window.devicePixelRatio);
-          return (await Xm.devTools.capturePhoto(mm, xm, {
-            scale: Qm,
-            type: Km.i,
-            quality: em
+          return (await mD.devTools.capturePhoto(DD, ED, {
+            scale: aD,
+            type: ID.f,
+            quality: yD
           })).blob
-        }), cm);
-      if (xm.blanks > 0) {
-        const am = (0, nm.b)();
-        Qm.e(357).then((() => Qm(44985))).then((Qm => {
+        }), sD);
+      if (ED.blanks > 0) {
+        const cD = (0, TD.d)();
+        aD.e(357).then((() => aD(45405))).then((aD => {
           let {
-            reportBlankPhoto: Xm
-          } = Qm;
-          Xm(xm.blanks, xm.outcome, mm, am)
-        })).catch((mm => {
-          console.warn("Screenshot mode: couldn't report a blank photo", mm)
+            reportBlankPhoto: mD
+          } = aD;
+          mD(ED.blanks, ED.outcome, DD, cD)
+        })).catch((DD => {
+          console.warn("Screenshot mode: couldn't report a blank photo", DD)
         }))
       }
-      switch (xm.outcome) {
+      switch (ED.outcome) {
         case "saved":
-          return new File([xm.blob], function(mm) {
-            const xm = mm => String(mm).padStart(2, "0"),
-              Qm = `${mm.getFullYear()}${xm(mm.getMonth()+1)}${xm(mm.getDate())}`,
-              am = `${xm(mm.getHours())}${xm(mm.getMinutes())}${xm(mm.getSeconds())}`;
-            return `bloxd-${Qm}-${am}.${Km.e}`
+          return new File([ED.blob], function(DD) {
+            const ED = DD => String(DD).padStart(2, "0"),
+              aD = `${DD.getFullYear()}${ED(DD.getMonth()+1)}${ED(DD.getDate())}`,
+              cD = `${ED(DD.getHours())}${ED(DD.getMinutes())}${ED(DD.getSeconds())}`;
+            return `bloxd-${aD}-${cD}.${ID.c}`
           }(new Date), {
-            type: Km.i
+            type: ID.f
           });
         case "refused":
-          throw new bm(xm.blanks);
+          throw new CD(ED.blanks);
         case "failed":
-          throw xm.error
+          throw ED.error
       }
     }
   },
-  39763: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => gm,
-      g: () => Om,
-      i: () => Xm,
-      m: () => Ym,
-      q: () => nm
+  40094: (DD, ED, aD) => {
+    aD.d(ED, {
+      d: () => vD,
+      g: () => kD,
+      k: () => mD,
+      m: () => nD,
+      o: () => TD
     });
-    var am = Qm(447);
+    var cD = aD(433);
 
-    function Xm(mm, xm) {
-      return !(0, am.F)(xm) && !(0, am.F)(mm) && xm in mm
+    function mD(DD, ED) {
+      return !(0, cD.L)(ED) && !(0, cD.L)(DD) && ED in DD
     }
 
-    function Om(mm, xm, Qm) {
-      var Xm, Om;
-      return (isNaN(Qm) || (0, am.F)(xm.currency) || !(0, am.F)(mm) && xm.currency in mm && Qm <= mm[xm.currency].amount) && (null === (Xm = xm.canBuy) || void 0 === Xm || Xm) && !(null !== (Om = xm.hidden) && void 0 !== Om && Om)
+    function kD(DD, ED, aD) {
+      var mD, kD;
+      return (isNaN(aD) || (0, cD.L)(ED.currency) || !(0, cD.L)(DD) && ED.currency in DD && aD <= DD[ED.currency].amount) && (null === (mD = ED.canBuy) || void 0 === mD || mD) && !(null !== (kD = ED.hidden) && void 0 !== kD && kD)
     }
 
-    function nm(mm) {
-      return mm ? Object.keys(mm).sort(((xm, Qm) => {
-        var am, Xm, Om, nm;
-        const gm = (null !== (am = null === (Xm = mm[Qm]) || void 0 === Xm ? void 0 : Xm.sortPriority) && void 0 !== am ? am : 0) - (null !== (Om = null === (nm = mm[xm]) || void 0 === nm ? void 0 : nm.sortPriority) && void 0 !== Om ? Om : 0);
-        return 0 !== gm ? gm : xm.localeCompare(Qm)
+    function TD(DD) {
+      return DD ? Object.keys(DD).sort(((ED, aD) => {
+        var cD, mD, kD, TD;
+        const vD = (null !== (cD = null === (mD = DD[aD]) || void 0 === mD ? void 0 : mD.sortPriority) && void 0 !== cD ? cD : 0) - (null !== (kD = null === (TD = DD[ED]) || void 0 === TD ? void 0 : TD.sortPriority) && void 0 !== kD ? kD : 0);
+        return 0 !== vD ? vD : ED.localeCompare(aD)
       })) : []
     }
-    const gm = 3e3,
-      Ym = "openShopOnCategory"
+    const vD = 3e3,
+      nD = "openShopOnCategory"
   },
-  39953: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => Ym,
-      f: () => gm
+  40275: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => nD,
+      c: () => vD
     });
-    var am = Qm(54),
-      Xm = Qm(8287),
-      Om = Qm(89),
-      nm = Qm(2762);
+    var cD = aD(70),
+      mD = aD(8304),
+      kD = aD(104),
+      TD = aD(2820);
 
-    function gm(mm, xm, Qm, nm) {
-      (0, am.useEffect)((() => {
-        var am;
-        const gm = (0, Xm.d)();
-        if (!xm || null === gm || (0, Om.isMobileApp)()) return;
-        const Ym = null === (am = mm.current) || void 0 === am ? void 0 : am.querySelector(Qm);
-        return Ym ? gm(Ym, nm) : void 0
-      }), [mm, xm, Qm, nm])
+    function vD(DD, ED, aD, TD) {
+      (0, cD.useEffect)((() => {
+        var cD;
+        const vD = (0, mD.c)();
+        if (!ED || null === vD || (0, kD.isMobileApp)()) return;
+        const nD = null === (cD = DD.current) || void 0 === cD ? void 0 : cD.querySelector(aD);
+        return nD ? vD(nD, TD) : void 0
+      }), [DD, ED, aD, TD])
     }
 
-    function Ym(mm) {
-      const xm = (0, am.useRef)(null);
-      return gm(xm, mm, ".InvenBody", (0, nm.h)("inventory", (mm => null !== mm.chest)) ? "chest" : "inventory"), xm
+    function nD(DD) {
+      const ED = (0, cD.useRef)(null);
+      return vD(ED, DD, ".InvenBody", (0, TD.h)("inventory", (DD => null !== DD.chest)) ? "chest" : "inventory"), ED
     }
   },
-  13427: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => Xm,
-      c: () => am
+  13573: (DD, ED, aD) => {
+    aD.d(ED, {
+      c: () => mD,
+      e: () => cD
     });
-    const am = "controllerOpenKeyboard",
-      Xm = "controllerKeyboardVisible"
+    const cD = "controllerOpenKeyboard",
+      mD = "controllerKeyboardVisible"
   },
-  13565: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => um,
-      g: () => Am,
-      j: () => Jm,
-      k: () => tm,
-      l: () => Zm,
-      p: () => km
+  13678: (DD, ED, aD) => {
+    aD.d(ED, {
+      c: () => VD,
+      e: () => wD,
+      f: () => WD,
+      j: () => bD,
+      k: () => MD,
+      n: () => AD
     });
-    var am = Qm(135),
-      Xm = Qm(54),
-      Om = Qm(1920),
-      nm = Qm(1469),
-      gm = Qm(23),
-      Ym = Qm(32),
-      cm = Qm(13558);
-    const Km = "quickChatPhrases",
-      ym = "quickChatCustomPhrasesChanged",
-      em = {
+    var cD = aD(148),
+      mD = aD(70),
+      kD = aD(2e3),
+      TD = aD(1522),
+      vD = aD(28),
+      nD = aD(44),
+      sD = aD(13674);
+    const ID = "quickChatPhrases",
+      uD = "quickChatCustomPhrasesChanged",
+      yD = {
         "quickChat:gg": "gg",
         "quickChat:hi": "hi",
         "quickChat:thanks": "thanks",
@@ -3051,145 +3051,145 @@ export const modules = {
         "quickChat:no": "no",
         "quickChat:help": "help"
       },
-      Fm = mm => {
-        if ("string" !== typeof mm) return null;
-        const xm = mm.trim().slice(0, am.vc).trim();
-        return "" === xm || xm.startsWith("/") ? null : xm
+      SD = DD => {
+        if ("string" !== typeof DD) return null;
+        const ED = DD.trim().slice(0, cD.Hc).trim();
+        return "" === ED || ED.startsWith("/") ? null : ED
       },
-      bm = mm => {
-        const xm = {};
-        if (!Array.isArray(mm)) return xm;
-        for (const Qm of mm) {
-          if (!Array.isArray(Qm)) continue;
-          const mm = cm.g.find((mm => em[mm] === Qm[0])),
-            am = Fm(Qm[1]);
-          void 0 !== mm && null !== am && (xm[mm] = am)
+      CD = DD => {
+        const ED = {};
+        if (!Array.isArray(DD)) return ED;
+        for (const aD of DD) {
+          if (!Array.isArray(aD)) continue;
+          const DD = sD.d.find((DD => yD[DD] === aD[0])),
+            cD = SD(aD[1]);
+          void 0 !== DD && null !== cD && (ED[DD] = cD)
         }
-        return xm
+        return ED
       };
-    let Vm = bm(Ym.f.getItem(Km));
-    const Dm = () => {
-      Vm = bm(Ym.f.getItem(Km))
+    let FD = CD(nD.h.getItem(ID));
+    const jD = () => {
+      FD = CD(nD.h.getItem(ID))
     };
-    "undefined" !== typeof window && window.addEventListener("storage", (mm => {
-      mm.key !== Ym.f.userKeyToStorageKey(Km) && null !== mm.key || (Dm(), gm.k.LK(ym, Vm))
+    "undefined" !== typeof window && window.addEventListener("storage", (DD => {
+      DD.key !== nD.h.userKeyToStorageKey(ID) && null !== DD.key || (jD(), vD.l.Ou(uD, FD))
     }));
-    const um = () => Vm,
-      Pm = mm => {
-        Vm = mm;
-        const xm = (mm => cm.g.flatMap((xm => {
-          const Qm = mm[xm];
-          return void 0 === Qm ? [] : [
-            [em[xm], Qm]
+    const VD = () => FD,
+      eD = DD => {
+        FD = DD;
+        const ED = (DD => sD.d.flatMap((ED => {
+          const aD = DD[ED];
+          return void 0 === aD ? [] : [
+            [yD[ED], aD]
           ]
-        })))(mm);
-        0 === xm.length ? Ym.f.removeItem(Km) : Ym.f.setItem(Km, xm), gm.k.LK(ym, mm)
+        })))(DD);
+        0 === ED.length ? nD.h.removeItem(ID) : nD.h.setItem(ID, ED), vD.l.Ou(uD, DD)
       },
-      tm = (mm, xm, Qm) => {
-        const am = Fm(xm),
-          Xm = {
-            ...Vm
+      bD = (DD, ED, aD) => {
+        const cD = SD(ED),
+          mD = {
+            ...FD
           };
-        null === am || am === Qm ? delete Xm[mm] : Xm[mm] = am, Xm[mm] !== Vm[mm] && Pm(Xm)
+        null === cD || cD === aD ? delete mD[DD] : mD[DD] = cD, mD[DD] !== FD[DD] && eD(mD)
       },
-      Jm = mm => {
-        if (void 0 !== Vm[mm]) {
-          const xm = {
-            ...Vm
+      WD = DD => {
+        if (void 0 !== FD[DD]) {
+          const ED = {
+            ...FD
           };
-          delete xm[mm], Pm(xm)
+          delete ED[DD], eD(ED)
         }
       },
-      Am = () => {
-        Object.keys(Vm).length > 0 && Pm({})
+      wD = () => {
+        Object.keys(FD).length > 0 && eD({})
       },
-      Zm = () => (0, Om.h)(ym, Vm),
-      km = () => {
+      MD = () => (0, kD.i)(uD, FD),
+      AD = () => {
         const {
-          t: mm
-        } = (0, nm.A)(), xm = Zm();
-        return (0, Xm.useMemo)((() => cm.g.map((Qm => {
-          var am;
-          return null !== (am = xm[Qm]) && void 0 !== am ? am : mm(Qm)
-        }))), [mm, xm])
+          t: DD
+        } = (0, TD.H)(), ED = MD();
+        return (0, mD.useMemo)((() => sD.d.map((aD => {
+          var cD;
+          return null !== (cD = ED[aD]) && void 0 !== cD ? cD : DD(aD)
+        }))), [DD, ED])
       }
   },
-  13558: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => Om,
-      g: () => am,
-      h: () => Xm
+  13674: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => kD,
+      d: () => cD,
+      f: () => mD
     });
-    const am = ["quickChat:gg", "quickChat:hi", "quickChat:thanks", "quickChat:gl", "quickChat:brb", "quickChat:yes", "quickChat:no", "quickChat:help"];
-    const Xm = new class {
+    const cD = ["quickChat:gg", "quickChat:hi", "quickChat:thanks", "quickChat:gl", "quickChat:brb", "quickChat:yes", "quickChat:no", "quickChat:help"];
+    const mD = new class {
         constructor() {
           this.lastSendMs = -1 / 0
         }
-        claim(mm) {
-          return !(mm - this.lastSendMs < 2e3) && (this.lastSendMs = mm, !0)
+        claim(DD) {
+          return !(DD - this.lastSendMs < 2e3) && (this.lastSendMs = DD, !0)
         }
         nextClaimMs() {
           return this.lastSendMs + 2e3
         }
       },
-      Om = (mm, xm, Qm) => {
-        if (!mm.startsWith("/")) return [];
-        const am = [];
-        for (let Xm = xm.length - 1; Xm >= 0 && am.length < Qm; Xm--) {
-          const Qm = xm[Xm].trim();
-          Qm.startsWith(mm) && Qm !== mm && !am.includes(Qm) && am.push(Qm)
+      kD = (DD, ED, aD) => {
+        if (!DD.startsWith("/")) return [];
+        const cD = [];
+        for (let mD = ED.length - 1; mD >= 0 && cD.length < aD; mD--) {
+          const aD = ED[mD].trim();
+          aD.startsWith(DD) && aD !== DD && !cD.includes(aD) && cD.push(aD)
         }
-        return am
+        return cD
       }
   },
-  13657: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => gm
+  13779: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => vD
     });
-    var am = Qm(16),
-      Xm = Qm(3129),
-      Om = Qm(1805),
-      nm = Qm(1851);
-    const gm = async () => {
-      if ((0, nm.k)()) {
-        if (!0 !== await Om.NotificationProvider.showPromptPopup({
+    var cD = aD(25),
+      mD = aD(3178),
+      kD = aD(1870),
+      TD = aD(1934);
+    const vD = async () => {
+      if ((0, TD.j)()) {
+        if (!0 !== await kD.NotificationProvider.showPromptPopup({
             title: "controller:menusLeaveGameTitle",
             confirmText: "controller:menusLeaveGameLeave",
             cancelText: "controller:menusLeaveGameStay",
             tone: "destructive"
-          }).getResult() || "inGame" !== am.e.get("gameState")) return
-      }(0, Xm.e)()
+          }).getResult() || "inGame" !== cD.d.get("gameState")) return
+      }(0, mD.d)()
     }
   },
-  8287: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => Om,
-      f: () => Xm
+  8304: (DD, ED, aD) => {
+    aD.d(ED, {
+      c: () => kD,
+      g: () => mD
     });
-    let am = null;
+    let cD = null;
 
-    function Xm(mm) {
-      am = mm
+    function mD(DD) {
+      cD = DD
     }
 
-    function Om() {
-      return am
+    function kD() {
+      return cD
     }
   },
-  39582: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => am
+  39893: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => cD
     });
-    const am = new Set(["chunkBorders"])
+    const cD = new Set(["chunkBorders"])
   },
-  39573: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      coreDevTools: () => Xm,
-      devTools: () => Om
+  39889: (DD, ED, aD) => {
+    aD.r(ED), aD.d(ED, {
+      coreDevTools: () => mD,
+      devTools: () => kD
     });
-    var am = Qm(1588);
-    const Xm = {
-      tools: Qm(39582).b,
+    var cD = aD(1656);
+    const mD = {
+      tools: aD(39893).b,
       downloadScene: async () => {
         throw new Error("This client can't download the scene")
       },
@@ -3203,84 +3203,84 @@ export const modules = {
         throw new Error("No game is drawing yet")
       }
     };
-    const Om = new class {
+    const kD = new class {
       constructor() {
-        this.host = Xm
+        this.host = mD
       }
-      setHost(mm) {
-        this.host = null !== mm && void 0 !== mm ? mm : Xm
+      setHost(DD) {
+        this.host = null !== DD && void 0 !== DD ? DD : mD
       }
-      supports(mm) {
-        return this.host.tools.has(mm)
+      supports(DD) {
+        return this.host.tools.has(DD)
       }
-      downloadScene(mm, xm) {
-        return this.host.downloadScene(mm, xm)
+      downloadScene(DD, ED) {
+        return this.host.downloadScene(DD, ED)
       }
-      setAmbientLightIntensity(mm) {
-        return this.host.setAmbientLightIntensity(mm)
+      setAmbientLightIntensity(DD) {
+        return this.host.setAmbientLightIntensity(DD)
       }
-      capturePhoto(mm, xm, Qm) {
-        return this.host.capturePhoto(mm, xm, Qm)
+      capturePhoto(DD, ED, aD) {
+        return this.host.capturePhoto(DD, ED, aD)
       }
       snapshotNextFrame() {
         return this.host.snapshotNextFrame()
       }
     };
-    (0, am.pb)((() => {
-      Om.setHost(Xm)
+    (0, cD.tb)((() => {
+      kD.setHost(mD)
     }))
   },
-  39837: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => Om,
-      i: () => cm
+  40160: (DD, ED, aD) => {
+    aD.d(ED, {
+      d: () => kD,
+      f: () => sD
     });
-    var am = Qm(2059),
-      Xm = Qm(3804);
+    var cD = aD(2134),
+      mD = aD(3814);
 
-    function Om(mm) {
-      var xm;
+    function kD(DD) {
+      var ED;
       return {
-        ...Xm.c.store,
-        yaw: Xm.c.store.yaw + (null !== (xm = am.d[mm].previewYaw) && void 0 !== xm ? xm : 0)
+        ...mD.d.store,
+        yaw: mD.d.store.yaw + (null !== (ED = cD.d[DD].previewYaw) && void 0 !== ED ? ED : 0)
       }
     }
 
-    function nm(mm, xm) {
-      mm instanceof Promise ? mm.then(xm).catch((mm => {
-        console.error("Couldn't open the preview", mm)
-      })) : xm(mm)
+    function TD(DD, ED) {
+      DD instanceof Promise ? DD.then(ED).catch((DD => {
+        console.error("Couldn't open the preview", DD)
+      })) : ED(DD)
     }
-    class gm {
-      constructor(mm) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, nm(mm, (mm => {
-          this.closed ? mm.close() : (this.opened = mm, null !== this.size && mm.resize(this.size.width, this.size.height), null !== this.view && mm.show(this.view))
+    class vD {
+      constructor(DD) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, TD(DD, (DD => {
+          this.closed ? DD.close() : (this.opened = DD, null !== this.size && DD.resize(this.size.width, this.size.height), null !== this.view && DD.show(this.view))
         }))
       }
-      show(mm) {
-        var xm;
-        this.view = mm, null === (xm = this.opened) || void 0 === xm || xm.show(mm)
+      show(DD) {
+        var ED;
+        this.view = DD, null === (ED = this.opened) || void 0 === ED || ED.show(DD)
       }
-      resize(mm, xm) {
-        var Qm;
+      resize(DD, ED) {
+        var aD;
         this.size = {
-          width: mm,
-          height: xm
-        }, null === (Qm = this.opened) || void 0 === Qm || Qm.resize(mm, xm)
+          width: DD,
+          height: ED
+        }, null === (aD = this.opened) || void 0 === aD || aD.resize(DD, ED)
       }
       close() {
-        var mm;
-        this.closed = !0, null === (mm = this.opened) || void 0 === mm || mm.close(), this.opened = null
+        var DD;
+        this.closed = !0, null === (DD = this.opened) || void 0 === DD || DD.close(), this.opened = null
       }
     }
-    class Ym {
-      constructor(mm) {
-        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.sceneShown = !1, this.closed = !1, this.ready = Promise.resolve(mm).then((mm => mm.ready)), nm(mm, (mm => {
-          if (this.closed) mm.close();
+    class nD {
+      constructor(DD) {
+        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.sceneShown = !1, this.closed = !1, this.ready = Promise.resolve(DD).then((DD => DD.ready)), TD(DD, (DD => {
+          if (this.closed) DD.close();
           else {
-            this.opened = mm, null !== this.size && mm.resize(...this.size);
-            for (const [xm, Qm] of this.cosmetics) mm.setCosmetic(xm, Qm);
-            null !== this.armour && mm.setArmour(this.armour), this.still && mm.setStill(!0), this.sceneShown && mm.showScene(!0), this.parked && mm.setParked(!0)
+            this.opened = DD, null !== this.size && DD.resize(...this.size);
+            for (const [ED, aD] of this.cosmetics) DD.setCosmetic(ED, aD);
+            null !== this.armour && DD.setArmour(this.armour), this.still && DD.setStill(!0), this.sceneShown && DD.showScene(!0), this.parked && DD.setParked(!0)
           }
         }))
       }
@@ -3288,89 +3288,89 @@ export const modules = {
         return this.opened.dev
       }
       isReady() {
-        var mm, xm;
-        return null !== (mm = null === (xm = this.opened) || void 0 === xm ? void 0 : xm.isReady()) && void 0 !== mm && mm
+        var DD, ED;
+        return null !== (DD = null === (ED = this.opened) || void 0 === ED ? void 0 : ED.isReady()) && void 0 !== DD && DD
       }
-      setCosmetic(mm, xm) {
-        var Qm;
-        this.cosmetics.set(mm, xm), null === (Qm = this.opened) || void 0 === Qm || Qm.setCosmetic(mm, xm)
+      setCosmetic(DD, ED) {
+        var aD;
+        this.cosmetics.set(DD, ED), null === (aD = this.opened) || void 0 === aD || aD.setCosmetic(DD, ED)
       }
-      setNametag(mm) {
-        var xm;
-        null === (xm = this.opened) || void 0 === xm || xm.setNametag(mm)
+      setNametag(DD) {
+        var ED;
+        null === (ED = this.opened) || void 0 === ED || ED.setNametag(DD)
       }
-      playEmote(mm) {
-        var xm;
-        null === (xm = this.opened) || void 0 === xm || xm.playEmote(mm)
+      playEmote(DD) {
+        var ED;
+        null === (ED = this.opened) || void 0 === ED || ED.playEmote(DD)
       }
-      setArmour(mm) {
-        var xm;
-        this.armour = mm, null === (xm = this.opened) || void 0 === xm || xm.setArmour(mm)
+      setArmour(DD) {
+        var ED;
+        this.armour = DD, null === (ED = this.opened) || void 0 === ED || ED.setArmour(DD)
       }
-      showScene(mm) {
-        var xm;
-        this.sceneShown = mm, null === (xm = this.opened) || void 0 === xm || xm.showScene(mm)
+      showScene(DD) {
+        var ED;
+        this.sceneShown = DD, null === (ED = this.opened) || void 0 === ED || ED.showScene(DD)
       }
-      setParked(mm) {
-        var xm;
-        this.parked = mm, null === (xm = this.opened) || void 0 === xm || xm.setParked(mm)
+      setParked(DD) {
+        var ED;
+        this.parked = DD, null === (ED = this.opened) || void 0 === ED || ED.setParked(DD)
       }
-      setStill(mm) {
-        var xm;
-        this.still = mm, null === (xm = this.opened) || void 0 === xm || xm.setStill(mm)
+      setStill(DD) {
+        var ED;
+        this.still = DD, null === (ED = this.opened) || void 0 === ED || ED.setStill(DD)
       }
-      setOrbit(mm) {
-        var xm;
-        null === (xm = this.opened) || void 0 === xm || xm.setOrbit(mm)
+      setOrbit(DD) {
+        var ED;
+        null === (ED = this.opened) || void 0 === ED || ED.setOrbit(DD)
       }
       resetCamera() {
-        var mm;
-        null === (mm = this.opened) || void 0 === mm || mm.resetCamera()
+        var DD;
+        null === (DD = this.opened) || void 0 === DD || DD.resetCamera()
       }
-      setZoom(mm) {
-        var xm;
-        null === (xm = this.opened) || void 0 === xm || xm.setZoom(mm)
+      setZoom(DD) {
+        var ED;
+        null === (ED = this.opened) || void 0 === ED || ED.setZoom(DD)
       }
-      async untilDrawn(mm) {
-        var xm;
-        await this.ready, await (null === (xm = this.opened) || void 0 === xm ? void 0 : xm.untilDrawn(mm))
+      async untilDrawn(DD) {
+        var ED;
+        await this.ready, await (null === (ED = this.opened) || void 0 === ED ? void 0 : ED.untilDrawn(DD))
       }
       async untilShown() {
-        var mm, xm;
-        await this.ready, await (null === (mm = this.opened) || void 0 === mm || null === (xm = mm.untilShown) || void 0 === xm ? void 0 : xm.call(mm))
+        var DD, ED;
+        await this.ready, await (null === (DD = this.opened) || void 0 === DD || null === (ED = DD.untilShown) || void 0 === ED ? void 0 : ED.call(DD))
       }
       lastShown() {
-        var mm, xm;
-        return null !== (mm = null === (xm = this.opened) || void 0 === xm ? void 0 : xm.lastShown()) && void 0 !== mm ? mm : null
+        var DD, ED;
+        return null !== (DD = null === (ED = this.opened) || void 0 === ED ? void 0 : ED.lastShown()) && void 0 !== DD ? DD : null
       }
       drawWaitState() {
-        var mm, xm, Qm;
+        var DD, ED, aD;
         return null === this.opened ? {
           opened: "false"
-        } : null !== (mm = null === (xm = (Qm = this.opened).drawWaitState) || void 0 === xm ? void 0 : xm.call(Qm)) && void 0 !== mm ? mm : {}
+        } : null !== (DD = null === (ED = (aD = this.opened).drawWaitState) || void 0 === ED ? void 0 : ED.call(aD)) && void 0 !== DD ? DD : {}
       }
       cantDraw() {
-        var mm, xm, Qm;
-        return null !== (mm = null === (xm = this.opened) || void 0 === xm || null === (Qm = xm.cantDraw) || void 0 === Qm ? void 0 : Qm.call(xm)) && void 0 !== mm && mm
+        var DD, ED, aD;
+        return null !== (DD = null === (ED = this.opened) || void 0 === ED || null === (aD = ED.cantDraw) || void 0 === aD ? void 0 : aD.call(ED)) && void 0 !== DD && DD
       }
       resize() {
-        for (var mm, xm = arguments.length, Qm = new Array(xm), am = 0; am < xm; am++) Qm[am] = arguments[am];
-        this.size = Qm, null === (mm = this.opened) || void 0 === mm || mm.resize(...Qm)
+        for (var DD, ED = arguments.length, aD = new Array(ED), cD = 0; cD < ED; cD++) aD[cD] = arguments[cD];
+        this.size = aD, null === (DD = this.opened) || void 0 === DD || DD.resize(...aD)
       }
       close() {
-        var mm;
-        this.closed = !0, null === (mm = this.opened) || void 0 === mm || mm.close(), this.opened = null
+        var DD;
+        this.closed = !0, null === (DD = this.opened) || void 0 === DD || DD.close(), this.opened = null
       }
     }
-    const cm = new class {
+    const sD = new class {
       constructor() {
         this.host = null, this.makeDefault = null
       }
-      setHost(mm) {
-        this.host = mm
+      setHost(DD) {
+        this.host = DD
       }
-      setDefaultHost(mm) {
-        this.makeDefault = mm
+      setDefaultHost(DD) {
+        this.makeDefault = DD
       }
       hostNow() {
         return this.current()
@@ -3382,87 +3382,87 @@ export const modules = {
         }
         return this.host
       }
-      openMob(mm) {
-        return new gm(this.current().openMob(mm))
+      openMob(DD) {
+        return new vD(this.current().openMob(DD))
       }
-      openPet(mm) {
-        return new gm(this.current().openPet(mm))
+      openPet(DD) {
+        return new vD(this.current().openPet(DD))
       }
-      openMobLineup(mm) {
-        return new gm(this.current().openMobLineup(mm))
+      openMobLineup(DD) {
+        return new vD(this.current().openMobLineup(DD))
       }
       client() {
         return this.current().client
       }
-      openCharacter(mm, xm) {
-        return new Ym(this.current().openCharacter(mm, xm))
+      openCharacter(DD, ED) {
+        return new nD(this.current().openCharacter(DD, ED))
       }
     }
   },
-  39832: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => am.e,
-      d: () => Om,
-      f: () => am.i
+  40156: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => cD.d,
+      h: () => kD,
+      j: () => cD.f
     });
-    var am = Qm(39837);
-    class Xm {
+    var cD = aD(40160);
+    class mD {
       constructor() {
         this.client = "wasm"
       }
-      open(mm) {
-        return Qm.e(235).then((() => Qm(13729))).then((mm => mm.loadWasmPreviews())).then((() => {
-          const xm = am.i.hostNow();
-          if (xm === this) throw new Error("the wasm client's previews set no host");
-          return mm(xm)
+      open(DD) {
+        return aD.e(235).then((() => aD(13866))).then((DD => DD.loadWasmPreviews())).then((() => {
+          const ED = cD.f.hostNow();
+          if (ED === this) throw new Error("the wasm client's previews set no host");
+          return DD(ED)
         }))
       }
-      openMob(mm) {
-        return this.open((xm => xm.openMob(mm)))
+      openMob(DD) {
+        return this.open((ED => ED.openMob(DD)))
       }
-      openPet(mm) {
-        return this.open((xm => xm.openPet(mm)))
+      openPet(DD) {
+        return this.open((ED => ED.openPet(DD)))
       }
-      openMobLineup(mm) {
-        return this.open((xm => xm.openMobLineup(mm)))
+      openMobLineup(DD) {
+        return this.open((ED => ED.openMobLineup(DD)))
       }
-      openCharacter(mm, xm) {
-        return this.open((Qm => Qm.openCharacter(mm, xm)))
+      openCharacter(DD, ED) {
+        return this.open((aD => aD.openCharacter(DD, ED)))
       }
     }
 
-    function Om(mm) {
-      return am.i.openMobLineup(mm)
+    function kD(DD) {
+      return cD.f.openMobLineup(DD)
     }
-    am.i.setDefaultHost((() => new Xm))
+    cD.f.setDefaultHost((() => new mD))
   },
-  39751: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => Xm,
-      d: () => Om
+  40080: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => mD,
+      e: () => kD
     });
-    const am = new Map;
+    const cD = new Map;
 
-    function Xm(mm) {
-      var xm;
-      return null === mm ? null : null !== (xm = am.get(mm)) && void 0 !== xm ? xm : null
+    function mD(DD) {
+      var ED;
+      return null === DD ? null : null !== (ED = cD.get(DD)) && void 0 !== ED ? ED : null
     }
 
-    function Om(mm, xm) {
-      return am.set(mm, xm), () => {
-        am.get(mm) === xm && am.delete(mm)
+    function kD(DD, ED) {
+      return cD.set(DD, ED), () => {
+        cD.get(DD) === ED && cD.delete(DD)
       }
     }
   },
-  13700: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => gm,
-      f: () => Ym
+  13822: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => vD,
+      i: () => nD
     });
-    var am = Qm(16),
-      Xm = Qm(1747),
-      Om = Qm(89);
-    const nm = {
+    var cD = aD(25),
+      mD = aD(1815),
+      kD = aD(104);
+    const TD = {
       blockMined: {
         pattern: [18],
         priority: 1,
@@ -3510,125 +3510,125 @@ export const modules = {
       }
     };
 
-    function gm() {
-      return (0, Om.isMobile)() && "function" === typeof navigator.vibrate
+    function vD() {
+      return (0, kD.isMobile)() && "function" === typeof navigator.vibrate
     }
-    const Ym = new class {
-      constructor(mm) {
-        this.deps = mm, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
+    const nD = new class {
+      constructor(DD) {
+        this.deps = DD, this.lastAt = new Map, this.lastAnyAt = -1 / 0, this.playingUntil = -1 / 0, this.playingPriority = 0
       }
-      play(mm, xm) {
-        var Qm;
+      play(DD, ED) {
+        var aD;
         if (!this.deps.enabled()) return;
-        const am = nm[mm],
-          Xm = null !== xm && void 0 !== xm ? xm : am.pattern;
-        if (null === Xm) return void console.warn("No vibration pattern for", mm);
-        const Om = this.deps.now();
-        Om - this.lastAnyAt < 40 && am.priority < this.playingPriority || Om - (null !== (Qm = this.lastAt.get(mm)) && void 0 !== Qm ? Qm : -1 / 0) < am.minGapMs || Om < this.playingUntil && am.priority < this.playingPriority || (this.lastAt.set(mm, Om), this.lastAnyAt = Om, this.playingUntil = Om + Xm.reduce(((mm, xm) => mm + xm), 0), this.playingPriority = am.priority, this.deps.vibrate(Xm))
+        const cD = TD[DD],
+          mD = null !== ED && void 0 !== ED ? ED : cD.pattern;
+        if (null === mD) return void console.warn("No vibration pattern for", DD);
+        const kD = this.deps.now();
+        kD - this.lastAnyAt < 40 && cD.priority < this.playingPriority || kD - (null !== (aD = this.lastAt.get(DD)) && void 0 !== aD ? aD : -1 / 0) < cD.minGapMs || kD < this.playingUntil && cD.priority < this.playingPriority || (this.lastAt.set(DD, kD), this.lastAnyAt = kD, this.playingUntil = kD + mD.reduce(((DD, ED) => DD + ED), 0), this.playingPriority = cD.priority, this.deps.vibrate(mD))
       }
     }({
-      vibrate: mm => {
-        navigator.vibrate([...mm])
+      vibrate: DD => {
+        navigator.vibrate([...DD])
       },
       now: () => performance.now(),
-      enabled: () => gm() && am.e.get("isTouchScreen") && am.e.get("clientEscMenuOptions").vibration && !(0, Xm.g)()
+      enabled: () => vD() && cD.d.get("isTouchScreen") && cD.d.get("clientEscMenuOptions").vibration && !(0, mD.f)()
     })
   },
-  8780: (mm, xm, Qm) => {
-    function am(mm, xm) {
-      return nm(mm, xm)
+  8836: (DD, ED, aD) => {
+    function cD(DD, ED) {
+      return TD(DD, ED)
     }
 
-    function Xm(mm, xm) {
-      return nm(Om(mm), Om(xm))
+    function mD(DD, ED) {
+      return TD(kD(DD), kD(ED))
     }
 
-    function Om(mm) {
-      var xm, Qm, am, Xm, Om;
+    function kD(DD) {
+      var ED, aD, cD, mD, kD;
       return {
-        textureOverrides: null !== (xm = mm.textureOverrides) && void 0 !== xm ? xm : {},
-        modelOverrides: null !== (Qm = mm.modelOverrides) && void 0 !== Qm ? Qm : {},
-        skyBoxes: null !== (am = mm.skyBoxes) && void 0 !== am ? am : {},
-        customCss: null !== (Xm = mm.customCss) && void 0 !== Xm ? Xm : {
+        textureOverrides: null !== (ED = DD.textureOverrides) && void 0 !== ED ? ED : {},
+        modelOverrides: null !== (aD = DD.modelOverrides) && void 0 !== aD ? aD : {},
+        skyBoxes: null !== (cD = DD.skyBoxes) && void 0 !== cD ? cD : {},
+        customCss: null !== (mD = DD.customCss) && void 0 !== mD ? mD : {
           fontFaces: [],
           classStyles: {}
         },
-        animations: null !== (Om = mm.animations) && void 0 !== Om ? Om : {}
+        animations: null !== (kD = DD.animations) && void 0 !== kD ? kD : {}
       }
     }
 
-    function nm(mm, xm) {
-      if (mm === xm) return !0;
-      if ("object" !== typeof mm || "object" !== typeof xm || null === mm || null === xm || Array.isArray(mm) !== Array.isArray(xm)) return !1;
-      const Qm = mm,
-        am = xm,
-        Xm = Object.keys(Qm);
-      return Xm.length === Object.keys(am).length && Xm.every((mm => Object.prototype.hasOwnProperty.call(am, mm) && nm(Qm[mm], am[mm])))
+    function TD(DD, ED) {
+      if (DD === ED) return !0;
+      if ("object" !== typeof DD || "object" !== typeof ED || null === DD || null === ED || Array.isArray(DD) !== Array.isArray(ED)) return !1;
+      const aD = DD,
+        cD = ED,
+        mD = Object.keys(aD);
+      return mD.length === Object.keys(cD).length && mD.every((DD => Object.prototype.hasOwnProperty.call(cD, DD) && TD(aD[DD], cD[DD])))
     }
-    Qm.d(xm, {
-      e: () => Xm,
-      g: () => am
+    aD.d(ED, {
+      e: () => mD,
+      h: () => cD
     })
   },
-  8774: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => nm,
-      e: () => gm
+  8829: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => TD,
+      i: () => vD
     });
-    var am = Qm(3154),
-      Xm = Qm(8780);
-    let Om = null;
+    var cD = aD(3196),
+      mD = aD(8836);
+    let kD = null;
 
-    function nm(mm) {
-      Om = {
-        pack: mm.metaData.id === am.e ? null : mm
+    function TD(DD) {
+      kD = {
+        pack: DD.metaData.id === cD.d ? null : DD
       }
     }
 
-    function gm(mm) {
-      return !(null === Om || !(0, Xm.g)(Om.pack, mm)) && (Om = null, !0)
+    function vD(DD) {
+      return !(null === kD || !(0, mD.h)(kD.pack, DD)) && (kD = null, !0)
     }
   },
-  13551: (mm, xm, Qm) => {
-    function am(mm, xm) {
-      return !mm.hidden && (xm || !mm.isRewardedAd)
+  13670: (DD, ED, aD) => {
+    function cD(DD, ED) {
+      return !DD.hidden && (ED || !DD.isRewardedAd)
     }
 
-    function Xm(mm) {
-      return "object" === typeof mm ? mm.option : mm
+    function mD(DD) {
+      return "object" === typeof DD ? DD.option : DD
     }
 
-    function Om(mm, xm) {
-      var Qm;
-      if ("dropdown" === (null === (Qm = mm.userInput) || void 0 === Qm ? void 0 : Qm.type) && "object" === typeof mm.userInput.dropdownOptions[0]) {
-        for (const Qm of mm.userInput.dropdownOptions)
-          if (Xm(Qm) === xm) return "object" === typeof Qm ? Qm.cost : mm.cost;
-        console.error("Didn't find matching option for dropdown item. Item:", mm, "input:", xm)
+    function kD(DD, ED) {
+      var aD;
+      if ("dropdown" === (null === (aD = DD.userInput) || void 0 === aD ? void 0 : aD.type) && "object" === typeof DD.userInput.dropdownOptions[0]) {
+        for (const aD of DD.userInput.dropdownOptions)
+          if (mD(aD) === ED) return "object" === typeof aD ? aD.cost : DD.cost;
+        console.error("Didn't find matching option for dropdown item. Item:", DD, "input:", ED)
       }
-      return mm.cost
+      return DD.cost
     }
 
-    function nm(mm, xm, Qm) {
-      var am;
-      const Xm = null !== (am = Qm.excludedPlayers) && void 0 !== am ? am : [xm];
-      return mm.filter((mm => !Xm.includes(mm)))
+    function TD(DD, ED, aD) {
+      var cD;
+      const mD = null !== (cD = aD.excludedPlayers) && void 0 !== cD ? cD : [ED];
+      return DD.filter((DD => !mD.includes(DD)))
     }
-    Qm.d(xm, {
-      e: () => Om,
-      h: () => Xm,
-      k: () => nm,
-      n: () => am
+    aD.d(ED, {
+      d: () => kD,
+      e: () => mD,
+      i: () => TD,
+      m: () => cD
     })
   },
-  39788: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => am,
-      e: () => Xm
+  40113: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => cD,
+      g: () => mD
     });
-    const am = "bedwarsQuickBuy",
-      Xm = ["damage", "protection", "generator"]
+    const cD = "bedwarsQuickBuy",
+      mD = ["damage", "protection", "generator"]
   },
-  39685: () => {}
+  40016: () => {}
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

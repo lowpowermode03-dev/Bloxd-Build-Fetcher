@@ -1,207 +1,207 @@
 export const id = 208;
 export const ids = [207, 208, 211];
 export const modules = {
-  11093: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      forgetOwnShaderPack: () => Am,
-      forgetShaderPackActiveHint: () => Um,
-      isOtherApiVersion: () => sm,
-      isShaderPackActive: () => rm,
-      loadOwnShaderPack: () => Jm,
-      pageShaderPackValidationVersion: () => Gm,
-      reconcileStoredShaderPackHint: () => hm,
-      removeShaderPack: () => Sm,
-      removeShaderPackIf: () => Tm,
-      replaceShaderPack: () => Zm,
-      restoreOwnShaderPack: () => tm,
-      saveShaderPack: () => um,
-      shaderPackNeedsCheck: () => fm,
-      storedPackOutcome: () => dm,
-      storedShaderPackFiles: () => bm,
-      switchShaderPack: () => Pm,
-      toStoredShaderPack: () => Fm
+  11122: (DD, ED, aD) => {
+    aD.r(ED), aD.d(ED, {
+      forgetOwnShaderPack: () => wD,
+      forgetShaderPackActiveHint: () => BD,
+      isOtherApiVersion: () => HD,
+      isShaderPackActive: () => tD,
+      loadOwnShaderPack: () => WD,
+      pageShaderPackValidationVersion: () => QD,
+      reconcileStoredShaderPackHint: () => qD,
+      removeShaderPack: () => ND,
+      removeShaderPackIf: () => GD,
+      replaceShaderPack: () => MD,
+      restoreOwnShaderPack: () => bD,
+      saveShaderPack: () => VD,
+      shaderPackNeedsCheck: () => rD,
+      storedPackOutcome: () => KD,
+      storedShaderPackFiles: () => CD,
+      switchShaderPack: () => eD,
+      toStoredShaderPack: () => SD
     });
-    var am = Qm(8762),
-      Xm = Qm(8753),
-      Om = Qm(32),
-      nm = Qm(6520),
-      gm = Qm(1067),
-      Ym = Qm(6464),
-      cm = Qm(11097),
-      Km = Qm(11074);
-    const ym = "shaderPackOwn";
-    let em = null;
+    var cD = aD(8818),
+      mD = aD(8816),
+      kD = aD(44),
+      TD = aD(6507),
+      vD = aD(1080),
+      nD = aD(6470),
+      sD = aD(11129),
+      ID = aD(11104);
+    const uD = "shaderPackOwn";
+    let yD = null;
 
-    function Fm(mm, xm, Qm) {
+    function SD(DD, ED, aD) {
       return {
-        manifest: mm.manifest,
-        files: (0, am.v)(mm.files),
-        validation: xm,
-        ...Qm && {
-          listing: Qm
+        manifest: DD.manifest,
+        files: (0, cD.B)(DD.files),
+        validation: ED,
+        ...aD && {
+          listing: aD
         }
       }
     }
 
-    function bm(mm) {
-      return Object.keys(mm.files).map((xm => ({
-        path: xm,
-        source: mm.files[xm]
+    function CD(DD) {
+      return Object.keys(DD.files).map((ED => ({
+        path: ED,
+        source: DD.files[ED]
       })))
     }
-    let Vm = Promise.resolve();
+    let FD = Promise.resolve();
 
-    function Dm(mm) {
-      const xm = Vm.then(mm);
-      return Vm = xm.catch((() => {})), xm
+    function jD(DD) {
+      const ED = FD.then(DD);
+      return FD = ED.catch((() => {})), ED
     }
 
-    function um(mm, xm) {
-      return Dm((async () => {
-        const Qm = await km(mm, xm);
-        return Qm && void 0 === mm.preset && await Om.e.removeItem(ym), Qm
+    function VD(DD, ED) {
+      return jD((async () => {
+        const aD = await AD(DD, ED);
+        return aD && void 0 === DD.preset && await kD.d.removeItem(uD), aD
       }))
     }
 
-    function Pm(mm, xm) {
-      return Dm((async () => {
-        const Qm = await (0, cm.d)(!0);
-        return !(null !== Qm && void 0 === Qm.preset && !await Om.e.setItem(ym, Qm)) && (null === mm ? (await om(), !0) : km(mm, xm))
+    function eD(DD, ED) {
+      return jD((async () => {
+        const aD = await (0, sD.g)(!0);
+        return !(null !== aD && void 0 === aD.preset && !await kD.d.setItem(uD, aD)) && (null === DD ? (await PD(), !0) : AD(DD, ED))
       }))
     }
 
-    function tm(mm) {
-      return Dm((async () => {
-        var xm;
-        const Qm = null !== (xm = await Om.e.getItem(ym)) && void 0 !== xm ? xm : null;
-        return null !== Qm && await km(Qm, mm) ? (await Om.e.removeItem(ym), Qm) : null
+    function bD(DD) {
+      return jD((async () => {
+        var ED;
+        const aD = null !== (ED = await kD.d.getItem(uD)) && void 0 !== ED ? ED : null;
+        return null !== aD && await AD(aD, DD) ? (await kD.d.removeItem(uD), aD) : null
       }))
     }
-    async function Jm() {
-      var mm;
-      return null !== (mm = await Om.e.getItem(ym)) && void 0 !== mm ? mm : null
+    async function WD() {
+      var DD;
+      return null !== (DD = await kD.d.getItem(uD)) && void 0 !== DD ? DD : null
     }
 
-    function Am() {
-      return Dm((async () => {
-        await Om.e.removeItem(ym)
-      }))
-    }
-
-    function Zm(mm, xm, Qm) {
-      return Dm((async () => JSON.stringify(await (0, cm.d)()) === JSON.stringify(mm) && (null === xm ? (await om(), !0) : km(xm, Qm))))
-    }
-    async function km(mm, xm) {
-      const Qm = await Om.e.setItem(cm.b, mm);
-      return Qm && Nm(mm, xm), Qm
-    }
-    async function om() {
-      await Om.e.removeItem(cm.b), (0, gm.k)(null)
-    }
-
-    function Sm() {
-      return Dm(om)
-    }
-
-    function Tm(mm) {
-      return Dm((async () => {
-        const xm = await (0, cm.d)(!0);
-        return !(null === xm || !mm(xm)) && (await om(), !0)
+    function wD() {
+      return jD((async () => {
+        await kD.d.removeItem(uD)
       }))
     }
 
-    function rm(mm, xm) {
-      return "active" === dm(mm, xm).kind
+    function MD(DD, ED, aD) {
+      return jD((async () => JSON.stringify(await (0, sD.g)()) === JSON.stringify(DD) && (null === ED ? (await PD(), !0) : AD(ED, aD))))
+    }
+    async function AD(DD, ED) {
+      const aD = await kD.d.setItem(sD.d, DD);
+      return aD && JD(DD, ED), aD
+    }
+    async function PD() {
+      await kD.d.removeItem(sD.d), (0, vD.i)(null)
     }
 
-    function dm(mm, xm) {
-      var Qm;
-      if (null === mm) return {
+    function ND() {
+      return jD(PD)
+    }
+
+    function GD(DD) {
+      return jD((async () => {
+        const ED = await (0, sD.g)(!0);
+        return !(null === ED || !DD(ED)) && (await PD(), !0)
+      }))
+    }
+
+    function tD(DD, ED) {
+      return "active" === KD(DD, ED).kind
+    }
+
+    function KD(DD, ED) {
+      var aD;
+      if (null === DD) return {
         kind: "none",
         reason: "nothingStored"
       };
-      if ((0, nm.j)(mm)) return {
+      if ((0, TD.n)(DD)) return {
         kind: "active"
       };
-      if (sm(mm)) return {
+      if (HD(DD)) return {
         kind: "none",
         reason: "otherApiVersion"
       };
-      if (!1 === (null === (Qm = mm.validation) || void 0 === Qm ? void 0 : Qm.ok) && (mm.validation.failedInGame || !mm.validation.fromRecheck)) return {
+      if (!1 === (null === (aD = DD.validation) || void 0 === aD ? void 0 : aD.ok) && (DD.validation.failedInGame || !DD.validation.fromRecheck)) return {
         kind: "none",
         reason: "failedWhenLoaded"
       };
-      if (null === xm) return {
+      if (null === ED) return {
         kind: "none",
         reason: "noCompiler"
       };
-      const am = fm(mm, xm);
-      return !am && mm.validation.ok ? {
+      const cD = rD(DD, ED);
+      return !cD && DD.validation.ok ? {
         kind: "active"
-      } : void 0 !== mm.preset ? {
+      } : void 0 !== DD.preset ? {
         kind: "none",
         reason: "presetOff"
       } : {
         kind: "blocked",
-        messageKey: am ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
+        messageKey: cD ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
       }
     }
 
-    function sm(mm) {
-      return !(0, Xm.j)(mm.manifest.apiVersion)
+    function HD(DD) {
+      return !(0, mD.i)(DD.manifest.apiVersion)
     }
 
-    function Gm(mm) {
-      return em ??= mm.oN((0, Km.shaderPackTextures)()), em
+    function QD(DD) {
+      return yD ??= DD.Aq((0, ID.shaderPackTextures)()), yD
     }
 
-    function fm(mm, xm) {
-      var Qm;
-      return (null === (Qm = mm.validation) || void 0 === Qm ? void 0 : Qm.headerVersion) !== Gm(xm)
+    function rD(DD, ED) {
+      var aD;
+      return (null === (aD = DD.validation) || void 0 === aD ? void 0 : aD.headerVersion) !== QD(ED)
     }
 
-    function hm(mm) {
-      return Dm((async () => {
-        const xm = await (0, cm.d)(!0);
-        (null !== mm || null !== xm && null !== (0, nm.n)(xm)) && Nm(xm, mm)
+    function qD(DD) {
+      return jD((async () => {
+        const ED = await (0, sD.g)(!0);
+        (null !== DD || null !== ED && null !== (0, TD.o)(ED)) && JD(ED, DD)
       }))
     }
 
-    function Um() {
-      return Dm((async () => {
-        (0, gm.k)(null)
+    function BD() {
+      return jD((async () => {
+        (0, vD.i)(null)
       }))
     }
 
-    function Nm(mm, xm) {
-      null !== mm && rm(mm, xm) && !(0, Ym.shaderPackPresetTestStopsForcing)(mm) ? (0, gm.k)(null !== (0, nm.n)(mm) ? "builtIn" : "active") : (0, gm.k)(null)
+    function JD(DD, ED) {
+      null !== DD && tD(DD, ED) && !(0, nD.shaderPackPresetTestStopsForcing)(DD) ? (0, vD.i)(null !== (0, TD.o)(DD) ? "builtIn" : "active") : (0, vD.i)(null)
     }
   },
-  11074: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => nm,
-      shaderPackTextures: () => gm
+  11104: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => TD,
+      shaderPackTextures: () => vD
     });
-    var am = Qm(8762);
-    let Xm = null,
-      Om = null;
+    var cD = aD(8818);
+    let mD = null,
+      kD = null;
 
-    function nm() {
-      return Om ??= Promise.all([Qm.e(103), Qm.e(102), Qm.e(179)]).then((() => Qm(44299))).then((mm => {
+    function TD() {
+      return kD ??= Promise.all([aD.e(103), aD.e(102), aD.e(179)]).then((() => aD(44672))).then((DD => {
         let {
-          FORMER_BLOCK_IMAGE_NAMES: xm,
-          textureNameToIndex: Qm,
-          textureAnimationData: Om
-        } = mm;
-        return Xm ??= (0, am.l)(Qm, Om, xm), Xm
-      })), Om
+          FORMER_BLOCK_IMAGE_NAMES: ED,
+          textureNameToIndex: aD,
+          textureAnimationData: kD
+        } = DD;
+        return mD ??= (0, cD.n)(aD, kD, ED), mD
+      })), kD
     }
 
-    function gm() {
-      if (null === Xm) throw new Error("Shader pack textures read before loadShaderPackTextures");
-      return Xm
+    function vD() {
+      if (null === mD) throw new Error("Shader pack textures read before loadShaderPackTextures");
+      return mD
     }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

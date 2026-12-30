@@ -1,155 +1,155 @@
 export const id = 327;
 export const ids = [327];
 export const modules = {
-  55065: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      PostMatchWinners: () => Fm
+  55503: (DD, ED, aD) => {
+    aD.r(ED), aD.d(ED, {
+      PostMatchWinners: () => SD
     });
-    var am = Qm(54),
-      Xm = Qm(1349),
-      Om = Qm.n(Xm),
-      nm = Qm(39832),
-      gm = Qm(42546),
-      Ym = Qm(42559),
-      cm = Qm(2762),
-      Km = Qm(10845),
-      ym = Qm(10837),
-      em = Qm(1375);
-    const Fm = (0, am.memo)((function(mm) {
-      var xm, Qm;
+    var cD = aD(70),
+      mD = aD(1399),
+      kD = aD.n(mD),
+      TD = aD(40156),
+      vD = aD(42927),
+      nD = aD(42939),
+      sD = aD(2820),
+      ID = aD(10880),
+      uD = aD(10876),
+      yD = aD(1435);
+    const SD = (0, cD.memo)((function(DD) {
+      var ED, aD;
       let {
-        view: Xm
-      } = mm;
-      const Fm = (0, cm.k)("players"),
-        bm = (0, am.useRef)(null),
-        Vm = Xm.winners.slice(0, (0, Km.w)(Xm)),
-        Dm = Xm.winners.length - Vm.length,
-        um = (0, am.useMemo)((() => Vm.map((mm => ({
-          cosmetics: (0, Km.i)(mm, Fm.byId),
+        view: mD
+      } = DD;
+      const SD = (0, sD.j)("players"),
+        CD = (0, cD.useRef)(null),
+        FD = mD.winners.slice(0, (0, ID.z)(mD)),
+        jD = mD.winners.length - FD.length,
+        VD = (0, cD.useMemo)((() => FD.map((DD => ({
+          cosmetics: (0, ID.g)(DD, SD.byId),
           size: 1.15,
-          nG: null,
-          animation: gm.h
-        })))), [Xm.report]),
-        Pm = (0, am.useMemo)((() => ({
-          figures: um,
-          shown: um.map((() => !0))
-        })), [um]);
-      return (0, Ym.b)(bm, nm.d, Pm), (0, em.jsxs)("div", {
+          hG: null,
+          animation: vD.j
+        })))), [mD.report]),
+        eD = (0, cD.useMemo)((() => ({
+          figures: VD,
+          shown: VD.map((() => !0))
+        })), [VD]);
+      return (0, nD.b)(CD, TD.h, eD), (0, yD.jsxs)("div", {
         className: "PostMatchWinners",
         style: {
-          "--figures": Vm.length,
-          "--teamColour": null !== (xm = null === (Qm = Vm[0]) || void 0 === Qm ? void 0 : Qm.colour) && void 0 !== xm ? xm : void 0
+          "--figures": FD.length,
+          "--teamColour": null !== (ED = null === (aD = FD[0]) || void 0 === aD ? void 0 : aD.colour) && void 0 !== ED ? ED : void 0
         },
-        children: [(0, em.jsx)("div", {
+        children: [(0, yD.jsx)("div", {
           className: "PostMatchWinnersStage",
-          children: (0, em.jsx)("div", {
+          children: (0, yD.jsx)("div", {
             className: "PostMatchWinnersFigures MobPreview",
-            ref: bm
+            ref: CD
           })
-        }), (0, em.jsx)("div", {
+        }), (0, yD.jsx)("div", {
           className: "PostMatchWinnersNames",
-          children: Vm.map((mm => (0, em.jsxs)("div", {
-            className: Om()("PostMatchWinnersName", {
-              IsLocal: mm.isLocal
+          children: FD.map((DD => (0, yD.jsxs)("div", {
+            className: kD()("PostMatchWinnersName", {
+              IsLocal: DD.isLocal
             }),
-            children: [(0, em.jsx)("span", {
+            children: [(0, yD.jsx)("span", {
               className: "PostMatchWinnersNameText SmallTextBold",
-              children: mm.name
-            }), (0, em.jsx)(ym.e, {
-              row: mm
+              children: DD.name
+            }), (0, yD.jsx)(uD.b, {
+              row: DD
             })]
-          }, mm.index)))
-        }), Dm > 0 && (0, em.jsxs)("div", {
+          }, DD.index)))
+        }), jD > 0 && (0, yD.jsxs)("div", {
           className: "PostMatchWinnersMore SmallTextBold",
-          children: ["+", Dm]
+          children: ["+", jD]
         })]
       })
     }))
   },
-  42559: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => Om
+  42939: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => kD
     });
-    var am = Qm(54),
-      Xm = Qm(6397);
+    var cD = aD(70),
+      mD = aD(6387);
 
-    function Om(mm, xm, Qm) {
-      const Om = (0, am.useRef)(null),
+    function kD(DD, ED, aD) {
+      const kD = (0, cD.useRef)(null),
         {
-          width: nm,
-          height: gm
-        } = (0, Xm.d)(mm);
-      (0, am.useEffect)((() => {
-        const Qm = xm(mm.current);
-        return Om.current = Qm, () => {
-          Qm.close(), Om.current = null
+          width: TD,
+          height: vD
+        } = (0, mD.b)(DD);
+      (0, cD.useEffect)((() => {
+        const aD = ED(DD.current);
+        return kD.current = aD, () => {
+          aD.close(), kD.current = null
         }
-      }), [mm, xm]), (0, am.useEffect)((() => {
-        nm <= 0 || gm <= 0 || Om.current.resize(nm, gm)
-      }), [nm, gm]), (0, am.useEffect)((() => {
-        Om.current.show(Qm)
-      }), [Qm])
+      }), [DD, ED]), (0, cD.useEffect)((() => {
+        TD <= 0 || vD <= 0 || kD.current.resize(TD, vD)
+      }), [TD, vD]), (0, cD.useEffect)((() => {
+        kD.current.show(aD)
+      }), [aD])
     }
   },
-  42546: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => em,
-      f: () => ym,
-      h: () => Ym
+  42927: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => yD,
+      i: () => uD,
+      j: () => nD
     });
-    var am = Qm(42556),
-      Xm = Qm(42552);
+    var cD = aD(42934),
+      mD = aD(42930);
 
-    function Om(mm, xm) {
-      let [Qm, am, Xm] = mm;
-      return [0, .5, 1].map((mm => ({
-        timeFraction: mm,
+    function kD(DD, ED) {
+      let [aD, cD, mD] = DD;
+      return [0, .5, 1].map((DD => ({
+        timeFraction: DD,
         rotation: {
-          Bm: "catmull-rom-spline",
-          point: [Qm, am, Xm + (.5 === mm ? xm : 0)]
+          LD: "catmull-rom-spline",
+          point: [aD, cD, mD + (.5 === DD ? ED : 0)]
         }
       })))
     }
 
-    function nm(mm, xm, Qm) {
+    function TD(DD, ED, aD) {
       return {
-        Um: 3200,
+        BD: 3200,
         loop: !0,
-        wm: {
+        RD: {
           Root: {
-            timeline: [0, .5, 1].map((mm => ({
-              timeFraction: mm,
+            timeline: [0, .5, 1].map((DD => ({
+              timeFraction: DD,
               position: {
-                Bm: "catmull-rom-spline",
-                point: [0, .5 === mm ? .18 : 0, 0]
+                LD: "catmull-rom-spline",
+                point: [0, .5 === DD ? .18 : 0, 0]
               }
             })))
           },
           HeadMesh: {
-            timeline: [0, .25, .75, 1].map((mm => ({
-              timeFraction: mm,
+            timeline: [0, .25, .75, 1].map((DD => ({
+              timeFraction: DD,
               rotation: {
-                Bm: "catmull-rom-spline",
-                point: [0, .25 === mm ? .12 : .75 === mm ? -.12 : 0, 0]
+                LD: "catmull-rom-spline",
+                point: [0, .25 === DD ? .12 : .75 === DD ? -.12 : 0, 0]
               }
             })))
           },
           ArmLeftMesh: {
-            timeline: Om(mm, Qm)
+            timeline: kD(DD, aD)
           },
           ArmRightMesh: {
-            timeline: Om(xm, -Qm)
+            timeline: kD(ED, -aD)
           }
         }
       }
     }
-    const gm = nm([0, 0, 0], [0, 0, 0], .07),
-      Ym = (0, Xm.e)((0, am.b)(gm), "mobIdle"),
-      cm = nm([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
-      Km = nm([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
-      ym = (0, Xm.e)((0, am.b)(cm), "gunReady"),
-      em = (0, Xm.e)((0, am.b)(Km), "gunAimed")
+    const vD = TD([0, 0, 0], [0, 0, 0], .07),
+      nD = (0, mD.d)((0, cD.b)(vD), "mobIdle"),
+      sD = TD([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      ID = TD([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      uD = (0, mD.d)((0, cD.b)(sD), "gunReady"),
+      yD = (0, mD.d)((0, cD.b)(ID), "gunAimed")
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

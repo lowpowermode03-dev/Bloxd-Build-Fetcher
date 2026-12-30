@@ -1,11 +1,11 @@
 export const id = 171;
 export const ids = [171];
 export const modules = {
-  10187: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => am
+  10294: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => cD
     });
-    const am = {
+    const cD = {
       canChange: !0,
       blockReach: 6,
       ezBridging: !0,
@@ -173,7 +173,7 @@ export const modules = {
       _health: null,
       _tasks: null,
       _availableLeaderboards: null,
-      _shopVersion: Qm(2733).d,
+      _shopVersion: aD(2803).c,
       _canSeeWorldCode: !1,
       _pendingSpawn: null,
       _totalMaxHealth: null,
@@ -186,4 +186,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

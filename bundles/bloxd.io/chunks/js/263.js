@@ -1,143 +1,143 @@
 export const id = 263;
 export const ids = [263];
 export const modules = {
-  13957: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      default: () => sm
+  14095: (DD, ED, aD) => {
+    aD.r(ED), aD.d(ED, {
+      default: () => HD
     });
-    var am = Qm(1349),
-      Xm = Qm.n(am),
-      Om = Qm(54),
-      nm = Qm(2014),
-      gm = Qm(1337),
-      Ym = Qm(110),
-      cm = Qm(1469),
-      Km = Qm(2720),
-      ym = Qm(1934),
-      em = Qm(7907),
-      Fm = Qm(7701),
-      bm = Qm(2007),
-      Vm = Qm(7189),
-      Dm = Qm(1835),
-      um = Qm(7145),
-      Pm = Qm(1375);
-    const tm = 2;
+    var cD = aD(1399),
+      mD = aD.n(cD),
+      kD = aD(70),
+      TD = aD(2092),
+      vD = aD(1387),
+      nD = aD(128),
+      sD = aD(1522),
+      ID = aD(2788),
+      uD = aD(2012),
+      yD = aD(7929),
+      SD = aD(7733),
+      CD = aD(2079),
+      FD = aD(7264),
+      jD = aD(1911),
+      VD = aD(7207),
+      eD = aD(1435);
+    const bD = 2;
 
-    function Jm(mm) {
-      return "firstPartyGame" === mm.type ? {
+    function WD(DD) {
+      return "firstPartyGame" === DD.type ? {
         type: "game",
-        gameNameWithVariation: mm.gameNameWithVariation
+        gameNameWithVariation: DD.gameNameWithVariation
       } : {
         type: "preview",
-        preview: mm.preview
+        preview: DD.preview
       }
     }
 
-    function Am(mm) {
+    function wD(DD) {
       let {
-        game: xm,
-        showPlaceholder: Qm
-      } = mm;
-      return null !== xm ? (0, Pm.jsx)(um.f, {
-        source: Jm(xm),
+        game: ED,
+        showPlaceholder: aD
+      } = DD;
+      return null !== ED ? (0, eD.jsx)(VD.e, {
+        source: WD(ED),
         gameWidth: "100%",
         useLongRatio: !0,
         entrySource: "customGamePlace"
-      }) : Qm ? (0, Pm.jsx)(um.e, {
+      }) : aD ? (0, eD.jsx)(VD.b, {
         gameWidth: "100%",
         useLongRatio: !0
       }) : null
     }
 
-    function Zm(mm) {
-      var xm;
+    function MD(DD) {
+      var ED;
       let {
-        category: Qm,
-        title: am,
-        tintColour: Xm,
-        layout: Om,
-        gameCount: nm,
-        games: gm,
-        landscape: Ym = !1
-      } = mm;
-      const cm = null !== (xm = null === gm || void 0 === gm ? void 0 : gm.slice(0, nm)) && void 0 !== xm ? xm : [],
-        Km = {
-          "--custom-game-place-tint": Xm
+        category: aD,
+        title: cD,
+        tintColour: mD,
+        layout: kD,
+        gameCount: TD,
+        games: vD,
+        landscape: nD = !1
+      } = DD;
+      const sD = null !== (ED = null === vD || void 0 === vD ? void 0 : vD.slice(0, TD)) && void 0 !== ED ? ED : [],
+        ID = {
+          "--custom-game-place-tint": mD
         },
-        ym = Om.bigTiles ? "calc(var(--custom-game-place-tile-width) * 2 + var(--custom-game-place-inner-gap))" : "var(--custom-game-place-tile-width)",
-        em = Om.bigTiles ? 1 : tm;
-      return (0, Pm.jsxs)("div", {
+        uD = kD.bigTiles ? "calc(var(--custom-game-place-tile-width) * 2 + var(--custom-game-place-inner-gap))" : "var(--custom-game-place-tile-width)",
+        yD = kD.bigTiles ? 1 : bD;
+      return (0, eD.jsxs)("div", {
         className: "CustomGamePlacePanel AnimFadeIn",
-        style: Km,
-        children: [(0, Pm.jsx)("h2", {
+        style: ID,
+        children: [(0, eD.jsx)("h2", {
           className: "CustomGamePlacePanelHeading",
-          children: (0, Pm.jsxs)(bm.LinkPreserveSearch, {
-            to: `/custom-games/${encodeURIComponent(Qm)}`,
+          children: (0, eD.jsxs)(CD.LinkPreserveSearch, {
+            to: `/custom-games/${encodeURIComponent(aD)}`,
             className: "CustomGamePlacePanelTitle SmallTextBold",
-            children: [(0, Pm.jsx)("span", {
-              children: am
-            }), (0, Pm.jsx)(Dm.d, {
+            children: [(0, eD.jsx)("span", {
+              children: cD
+            }), (0, eD.jsx)(jD.e, {
               name: "arrow-up"
             })]
           })
-        }), (0, Pm.jsx)("div", {
+        }), (0, eD.jsx)("div", {
           className: "CustomGamePlacePanelGames",
           style: {
-            gridTemplateColumns: `repeat(${Ym?Om.columnCount:em}, ${Ym?ym:"minmax(0, 1fr)"})`,
-            rowGap: Ym && Om.bigTiles ? "calc(var(--custom-game-place-inner-gap) * 5 / 3)" : void 0
+            gridTemplateColumns: `repeat(${nD?kD.columnCount:yD}, ${nD?uD:"minmax(0, 1fr)"})`,
+            rowGap: nD && kD.bigTiles ? "calc(var(--custom-game-place-inner-gap) * 5 / 3)" : void 0
           },
           children: Array.from({
-            length: nm
-          }, ((mm, xm) => {
-            var Qm;
-            return (0, Pm.jsx)(Am, {
-              game: null !== (Qm = cm[xm]) && void 0 !== Qm ? Qm : null,
-              showPlaceholder: !gm
-            }, xm)
+            length: TD
+          }, ((DD, ED) => {
+            var aD;
+            return (0, eD.jsx)(wD, {
+              game: null !== (aD = sD[ED]) && void 0 !== aD ? aD : null,
+              showPlaceholder: !vD
+            }, ED)
           }))
         })]
       })
     }
-    const km = {
-      parkourPlace: mm => (0, Pm.jsxs)("div", {
+    const AD = {
+      parkourPlace: DD => (0, eD.jsxs)("div", {
         className: "CustomGamePlaceMosaic CustomGamePlaceMosaicLandscape AnimFadeIn",
-        children: [(0, Pm.jsxs)("div", {
+        children: [(0, eD.jsxs)("div", {
           className: "CustomGamePlaceUpper",
-          children: [(0, Pm.jsxs)("div", {
+          children: [(0, eD.jsxs)("div", {
             className: "CustomGamePlaceMain",
-            children: [(0, Pm.jsxs)("div", {
+            children: [(0, eD.jsxs)("div", {
               className: "CustomGamePlaceRow",
-              children: [mm(0), mm(2)]
-            }), mm(1)]
-          }), mm(4)]
-        }), (0, Pm.jsxs)("div", {
+              children: [DD(0), DD(2)]
+            }), DD(1)]
+          }), DD(4)]
+        }), (0, eD.jsxs)("div", {
           className: "CustomGamePlaceRow",
-          children: [mm(3), mm(5)]
+          children: [DD(3), DD(5)]
         })]
       }),
-      holidayPlace: mm => (0, Pm.jsx)("div", {
+      holidayPlace: DD => (0, eD.jsx)("div", {
         className: "CustomGamePlaceMosaic CustomGamePlaceMosaicLandscape HolidayPlaceMosaic AnimFadeIn",
-        children: (0, Pm.jsxs)("div", {
+        children: (0, eD.jsxs)("div", {
           className: "CustomGamePlaceRow",
-          children: [mm(0), mm(1)]
+          children: [DD(0), DD(1)]
         })
       })
     };
 
-    function om(mm) {
+    function PD(DD) {
       let {
-        place: xm,
-        categories: Qm
-      } = mm;
-      return km[xm]((mm => {
-        const xm = Qm[mm];
-        return (0, Pm.jsx)(Zm, {
-          ...xm,
+        place: ED,
+        categories: aD
+      } = DD;
+      return AD[ED]((DD => {
+        const ED = aD[DD];
+        return (0, eD.jsx)(MD, {
+          ...ED,
           landscape: !0
-        }, xm.id)
+        }, ED.id)
       }))
     }
-    const Sm = {
+    const ND = {
       parkourPlace: [{
         columnCount: 2
       }, {
@@ -158,368 +158,368 @@ export const modules = {
         columnCount: 5
       }]
     };
-    var Tm = Qm(1391),
-      rm = Qm(13907);
-    const dm = !1;
+    var GD = aD(1450),
+      tD = aD(14056);
+    const KD = !1;
 
-    function sm() {
-      var mm;
+    function HD() {
+      var DD;
       const {
-        t: xm
-      } = (0, cm.A)(), Qm = (0, nm.C)(), am = (0, Tm.A)(), Dm = (0, em.o)(), {
-        label: um,
-        goBack: tm
-      } = (0, Fm.c)(), Jm = (0, Vm.e)({
+        t: ED
+      } = (0, sD.H)(), aD = (0, TD.z)(), cD = (0, GD.r)(), jD = (0, yD.p)(), {
+        label: VD,
+        goBack: bD
+      } = (0, SD.b)(), WD = (0, FD.c)({
         refresh: !0
-      }), Am = function(mm) {
-        const [xm, Qm] = (0, Om.useState)((() => Date.now())), am = (0, gm.t)(mm) ? (0, gm.i)(mm, xm) : null;
-        return (0, Om.useEffect)((() => {
-          if (null === am) return;
-          const mm = setTimeout((() => {
-            Qm(Date.now())
-          }), Math.min(am, Km.c));
+      }), wD = function(DD) {
+        const [ED, aD] = (0, kD.useState)((() => Date.now())), cD = (0, vD.w)(DD) ? (0, vD.j)(DD, ED) : null;
+        return (0, kD.useEffect)((() => {
+          if (null === cD) return;
+          const DD = setTimeout((() => {
+            aD(Date.now())
+          }), Math.min(cD, ID.c));
           return () => {
-            clearTimeout(mm)
+            clearTimeout(DD)
           }
-        }), [am]), dm && (0, gm.t)(mm) ? (0, gm.p)(mm, xm) : null
-      }(Qm.customGamePlace), km = Qm.customGamePlace;
-      if (!(0, gm.t)(km)) return (0, Pm.jsx)(bm.NavigatePreserveSearch, {
+        }), [cD]), KD && (0, vD.w)(DD) ? (0, vD.u)(DD, ED) : null
+      }(aD.customGamePlace), AD = aD.customGamePlace;
+      if (!(0, vD.w)(AD)) return (0, eD.jsx)(CD.NavigatePreserveSearch, {
         to: "/"
       });
-      const sm = Ym.c[km],
-        Gm = gm.e[km],
-        fm = null !== (mm = null === Jm || void 0 === Jm ? void 0 : Jm[km]) && void 0 !== mm ? mm : null,
-        hm = Sm[km],
-        Um = Gm.map(((mm, Qm) => {
-          var am;
+      const HD = nD.c[AD],
+        QD = vD.e[AD],
+        rD = null !== (DD = null === WD || void 0 === WD ? void 0 : WD[AD]) && void 0 !== DD ? DD : null,
+        qD = ND[AD],
+        BD = QD.map(((DD, aD) => {
+          var cD;
           return {
-            id: mm.id,
-            category: mm.category,
-            title: xm(mm.displayTranslationKey),
-            tintColour: mm.tintColour,
-            layout: hm[Qm],
-            gameCount: mm.maxGames,
-            games: null !== (am = null === fm || void 0 === fm ? void 0 : fm[mm.id]) && void 0 !== am ? am : null
+            id: DD.id,
+            category: DD.category,
+            title: ED(DD.displayTranslationKey),
+            tintColour: DD.tintColour,
+            layout: qD[aD],
+            gameCount: DD.maxGames,
+            games: null !== (cD = null === rD || void 0 === rD ? void 0 : rD[DD.id]) && void 0 !== cD ? cD : null
           }
         }));
-      return (0, Pm.jsxs)("div", {
-        className: Xm()("CustomGamePlaceContainer", "AnimFadeIn", Dm, {
-          HolidayPlace: "holidayPlace" === km
+      return (0, eD.jsxs)("div", {
+        className: mD()("CustomGamePlaceContainer", "AnimFadeIn", jD, {
+          HolidayPlace: "holidayPlace" === AD
         }),
-        children: [(0, Pm.jsx)("div", {
+        children: [(0, eD.jsx)("div", {
           className: "BackgroundImage",
           style: {
-            backgroundImage: `url(/textures/games/${km}/${sm.largePicture}.png)`
+            backgroundImage: `url(/textures/games/${AD}/${HD.largePicture}.png)`
           }
-        }), (0, Pm.jsx)("h1", {
+        }), (0, eD.jsx)("h1", {
           className: "VisuallyHidden",
-          children: xm(sm.title)
-        }), (0, Pm.jsx)("div", {
+          children: ED(HD.title)
+        }), (0, eD.jsx)("div", {
           className: "CustomGamePlaceHeaderContainer",
-          children: (0, Pm.jsx)(ym.e, {
+          children: (0, eD.jsx)(uD.d, {
             padBack: !0,
-            onClick: tm,
-            children: um
+            onClick: bD,
+            children: VD
           })
-        }), !am && (0, Pm.jsx)(om, {
-          place: km,
-          categories: Um
-        }), am && (0, Pm.jsx)("div", {
-          className: Xm()("CustomGamePlaceMosaic", "CustomGamePlaceMosaicPortrait"),
-          children: Um.map((mm => (0, Pm.jsx)(Zm, {
-            ...mm
-          }, mm.id)))
-        }), null !== Am && (0, Pm.jsx)(rm.e, {
-          eventName: Am,
+        }), !cD && (0, eD.jsx)(PD, {
+          place: AD,
+          categories: BD
+        }), cD && (0, eD.jsx)("div", {
+          className: mD()("CustomGamePlaceMosaic", "CustomGamePlaceMosaicPortrait"),
+          children: BD.map((DD => (0, eD.jsx)(MD, {
+            ...DD
+          }, DD.id)))
+        }), null !== wD && (0, eD.jsx)(tD.c, {
+          eventName: wD,
           inPlace: !0
         })]
       })
     }
   },
-  13907: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => Jm
+  14056: (DD, ED, aD) => {
+    aD.d(ED, {
+      c: () => WD
     });
-    var am = Qm(1523),
-      Xm = Qm(1346),
-      Om = Qm(1349),
-      nm = Qm.n(Om),
-      gm = Qm(54),
-      Ym = Qm(1994),
-      cm = Qm(5862),
-      Km = Qm(1469),
-      ym = Qm(3400),
-      em = Qm(1949),
-      Fm = Qm(3392),
-      bm = Qm(5508),
-      Vm = Qm(5911),
-      Dm = Qm(1394),
-      um = Qm(1375);
-    const Pm = 15e3,
-      tm = 2500;
+    var cD = aD(1583),
+      mD = aD(1394),
+      kD = aD(1399),
+      TD = aD.n(kD),
+      vD = aD(70),
+      nD = aD(2062),
+      sD = aD(5801),
+      ID = aD(1522),
+      uD = aD(3407),
+      yD = aD(2025),
+      SD = aD(3401),
+      CD = aD(5418),
+      FD = aD(5867),
+      jD = aD(1454),
+      VD = aD(1435);
+    const eD = 15e3,
+      bD = 2500;
 
-    function Jm(mm) {
-      var xm;
+    function WD(DD) {
+      var ED;
       let {
-        eventName: Qm,
-        inPlace: Om = !1,
-        children: Jm
-      } = mm;
+        eventName: aD,
+        inPlace: kD = !1,
+        children: WD
+      } = DD;
       const {
-        t: Zm
-      } = (0, Km.A)(), km = Xm.f[Qm], [om, Sm] = (0, gm.useState)((() => Date.now() >= km.endsAt.getTime())), [Tm, rm] = (0, gm.useState)("overall"), dm = function(mm, xm) {
+        t: MD
+      } = (0, ID.H)(), AD = mD.g[aD], [PD, ND] = (0, vD.useState)((() => Date.now() >= AD.endsAt.getTime())), [GD, tD] = (0, vD.useState)("overall"), KD = function(DD, ED) {
         const {
-          userContext: Qm,
-          isUserContextUpdating: am
-        } = (0, Dm.d)(), Xm = `${mm}:${xm}`, [Om, nm] = (0, gm.useState)({
-          requestKey: Xm,
+          userContext: aD,
+          isUserContextUpdating: cD
+        } = (0, jD.d)(), mD = `${DD}:${ED}`, [kD, TD] = (0, vD.useState)({
+          requestKey: mD,
           leaderboard: {
             status: "loading"
           }
         });
-        return (0, gm.useEffect)((() => {
-          if (am) return;
-          let Om, gm = !1;
-          const cm = async () => {
+        return (0, vD.useEffect)((() => {
+          if (cD) return;
+          let kD, vD = !1;
+          const sD = async () => {
             if ("visible" === document.visibilityState) try {
-              const am = await Ym.b.getGameEventLeaderboard(Qm, {
-                event: mm,
-                scope: xm
+              const cD = await nD.b.getGameEventLeaderboard(aD, {
+                event: DD,
+                scope: ED
               });
-              gm || nm({
-                requestKey: Xm,
+              vD || TD({
+                requestKey: mD,
                 leaderboard: {
                   status: "loaded",
-                  leaderboard: am
+                  leaderboard: cD
                 }
               })
             } catch {
-              gm || nm((mm => mm.requestKey === Xm && "loaded" === mm.leaderboard.status ? mm : {
-                requestKey: Xm,
+              vD || TD((DD => DD.requestKey === mD && "loaded" === DD.leaderboard.status ? DD : {
+                requestKey: mD,
                 leaderboard: {
                   status: "unavailable"
                 }
               }))
             }
-            gm || (Om = setTimeout(cm, Pm))
+            vD || (kD = setTimeout(sD, eD))
           };
-          return cm(), () => {
-            gm = !0, clearTimeout(Om)
+          return sD(), () => {
+            vD = !0, clearTimeout(kD)
           }
-        }), [mm, xm, Xm, Qm, am]), Om.requestKey === Xm ? Om.leaderboard : {
+        }), [DD, ED, mD, aD, cD]), kD.requestKey === mD ? kD.leaderboard : {
           status: "loading"
         }
-      }(Qm, Tm), sm = function(mm) {
-        const xm = (0, gm.useRef)(null),
-          Qm = (0, gm.useRef)(0),
-          am = (0, gm.useRef)(),
-          [Xm, Om] = (0, gm.useState)({});
-        return (0, gm.useEffect)((() => {
-          const Xm = null === mm || void 0 === mm ? void 0 : mm.entries;
-          if (!Xm) return;
-          const nm = new Map(Xm.map((mm => [mm.player.name, mm.value]))),
-            gm = xm.current;
-          if (xm.current = nm, null === gm) return;
-          const Ym = {};
-          for (const [mm, xm] of nm) {
-            const am = gm.get(mm);
-            void 0 !== am && xm > am && (Ym[mm] = {
-              amount: xm - am,
-              key: Qm.current++
+      }(aD, GD), HD = function(DD) {
+        const ED = (0, vD.useRef)(null),
+          aD = (0, vD.useRef)(0),
+          cD = (0, vD.useRef)(),
+          [mD, kD] = (0, vD.useState)({});
+        return (0, vD.useEffect)((() => {
+          const mD = null === DD || void 0 === DD ? void 0 : DD.entries;
+          if (!mD) return;
+          const TD = new Map(mD.map((DD => [DD.player.name, DD.value]))),
+            vD = ED.current;
+          if (ED.current = TD, null === vD) return;
+          const nD = {};
+          for (const [DD, ED] of TD) {
+            const cD = vD.get(DD);
+            void 0 !== cD && ED > cD && (nD[DD] = {
+              amount: ED - cD,
+              key: aD.current++
             })
           }
-          0 !== Object.keys(Ym).length && (Om(Ym), clearTimeout(am.current), am.current = setTimeout((() => {
-            Om({})
-          }), tm))
-        }), [mm]), (0, gm.useEffect)((() => () => {
-          clearTimeout(am.current)
-        }), []), Xm
-      }("loaded" === dm.status ? dm.leaderboard : null), Gm = function(mm) {
-        const [xm, Qm] = (0, gm.useState)(null), am = "loaded" === mm.status ? mm.leaderboard.goalProgress : void 0;
-        return (0, gm.useEffect)((() => {
-          am && Qm(am)
-        }), [am]), xm
-      }(dm), fm = ym.c[`profileEffect_${km.prizePack}`], hm = fm ? null : (0, cm.b)(km.prizePack);
-      if (om) return null;
-      const Um = "loaded" === dm.status ? dm.leaderboard : null,
-        Nm = null !== (xm = null === Um || void 0 === Um ? void 0 : Um.entries) && void 0 !== xm ? xm : null,
-        wm = null !== Um && void 0 !== Um && Um.own && null !== Nm && !Nm.some((mm => mm.isOwn)) ? Um.own : null;
-      return (0, um.jsx)("section", {
-        className: nm()("GameEventPanel", "AnimFadeIn", {
-          GameEventPanelInPlace: Om
+          0 !== Object.keys(nD).length && (kD(nD), clearTimeout(cD.current), cD.current = setTimeout((() => {
+            kD({})
+          }), bD))
+        }), [DD]), (0, vD.useEffect)((() => () => {
+          clearTimeout(cD.current)
+        }), []), mD
+      }("loaded" === KD.status ? KD.leaderboard : null), QD = function(DD) {
+        const [ED, aD] = (0, vD.useState)(null), cD = "loaded" === DD.status ? DD.leaderboard.goalProgress : void 0;
+        return (0, vD.useEffect)((() => {
+          cD && aD(cD)
+        }), [cD]), ED
+      }(KD), rD = uD.h[`profileEffect_${AD.prizePack}`], qD = rD ? null : (0, sD.e)(AD.prizePack);
+      if (PD) return null;
+      const BD = "loaded" === KD.status ? KD.leaderboard : null,
+        JD = null !== (ED = null === BD || void 0 === BD ? void 0 : BD.entries) && void 0 !== ED ? ED : null,
+        RD = null !== BD && void 0 !== BD && BD.own && null !== JD && !JD.some((DD => DD.isOwn)) ? BD.own : null;
+      return (0, VD.jsx)("section", {
+        className: TD()("GameEventPanel", "AnimFadeIn", {
+          GameEventPanelInPlace: kD
         }),
-        children: (0, um.jsxs)(am.e, {
+        children: (0, VD.jsxs)(cD.c, {
           level: 3,
           size: "medium",
           className: "GameEventPanelCard",
-          children: [(0, um.jsxs)("div", {
+          children: [(0, VD.jsxs)("div", {
             className: "GameEventPanelInfo",
-            children: [(0, um.jsxs)("div", {
+            children: [(0, VD.jsxs)("div", {
               className: "GameEventPanelStatus",
-              children: [(0, um.jsxs)("span", {
+              children: [(0, VD.jsxs)("span", {
                 className: "GameEventPanelLive",
-                children: [(0, um.jsx)("span", {
+                children: [(0, VD.jsx)("span", {
                   className: "GameEventPanelLiveDot"
-                }), Zm("gameEvents:live")]
-              }), (0, um.jsxs)("span", {
+                }), MD("gameEvents:live")]
+              }), (0, VD.jsxs)("span", {
                 className: "GameEventPanelEndsIn",
-                children: [Zm("gameEvents:endsIn"), (0, um.jsx)(bm.e, {
-                  toTime: km.endsAt,
+                children: [MD("gameEvents:endsIn"), (0, VD.jsx)(CD.c, {
+                  toTime: AD.endsAt,
                   onReachEndOfCountdown: () => {
-                    Sm(!0)
+                    ND(!0)
                   }
                 })]
               })]
-            }), (0, um.jsx)("h2", {
+            }), (0, VD.jsx)("h2", {
               className: "GameEventPanelTitle",
-              children: Zm(km.titleKey)
-            }), km.descriptionKey && (0, um.jsx)("p", {
+              children: MD(AD.titleKey)
+            }), AD.descriptionKey && (0, VD.jsx)("p", {
               className: "GameEventPanelDescription",
-              children: Zm(km.descriptionKey)
-            }), (0, um.jsxs)("div", {
+              children: MD(AD.descriptionKey)
+            }), (0, VD.jsxs)("div", {
               className: "GameEventPanelPrize",
-              children: [(0, um.jsxs)("div", {
+              children: [(0, VD.jsxs)("div", {
                 className: "GameEventPanelPrizeSummary",
-                children: [(fm || hm) && (0, um.jsxs)("div", {
+                children: [(rD || qD) && (0, VD.jsxs)("div", {
                   className: "GameEventPanelPrizePreview",
-                  children: [fm && (0, um.jsx)(fm, {}), hm && (0, um.jsx)("img", {
+                  children: [rD && (0, VD.jsx)(rD, {}), qD && (0, VD.jsx)("img", {
                     className: "GameEventPanelPrizeImage",
-                    src: hm,
+                    src: qD,
                     alt: ""
                   })]
-                }), (0, um.jsxs)("div", {
+                }), (0, VD.jsxs)("div", {
                   className: "GameEventPanelPrizeText",
-                  children: [(0, um.jsx)("div", {
+                  children: [(0, VD.jsx)("div", {
                     className: "GameEventPanelPrizeLabel",
-                    children: Zm("gameEvents:prize")
-                  }), (0, um.jsx)("div", {
+                    children: MD("gameEvents:prize")
+                  }), (0, VD.jsx)("div", {
                     className: "GameEventPanelPrizeName",
-                    children: Zm(km.prizeNameKey)
+                    children: MD(AD.prizeNameKey)
                   })]
                 })]
-              }), (0, um.jsx)(Am, {
-                event: km,
-                progress: Gm
+              }), (0, VD.jsx)(wD, {
+                event: AD,
+                progress: QD
               })]
             })]
-          }), (0, um.jsxs)("div", {
+          }), (0, VD.jsxs)("div", {
             className: "GameEventPanelLeaderboard",
-            children: [(0, um.jsxs)("div", {
+            children: [(0, VD.jsxs)("div", {
               className: "GameEventPanelLeaderboardHeader",
-              children: [(0, um.jsx)("h3", {
+              children: [(0, VD.jsx)("h3", {
                 className: "GameEventPanelLeaderboardTitle",
-                children: Zm(km.leaderboard.titleKey)
-              }), (0, um.jsx)(Vm.d, {
-                ariaLabel: Zm("gameEvents:leaderboardScope"),
-                options: Xm.c.map((mm => ({
-                  value: mm,
-                  label: Zm(`gameEvents:${mm}Scope`)
+                children: MD(AD.leaderboard.titleKey)
+              }), (0, VD.jsx)(FD.c, {
+                ariaLabel: MD("gameEvents:leaderboardScope"),
+                options: mD.e.map((DD => ({
+                  value: DD,
+                  label: MD(`gameEvents:${DD}Scope`)
                 }))),
-                value: Tm,
-                onChange: rm
+                value: GD,
+                onChange: tD
               })]
-            }), "loading" === dm.status && (0, um.jsx)("div", {
+            }), "loading" === KD.status && (0, VD.jsx)("div", {
               className: "GameEventPanelLeaderboardLoader AnimFadeIn",
-              children: (0, um.jsx)(em.c, {})
-            }), ("unavailable" === dm.status || "loaded" === dm.status && null === Nm) && (0, um.jsx)("div", {
+              children: (0, VD.jsx)(yD.c, {})
+            }), ("unavailable" === KD.status || "loaded" === KD.status && null === JD) && (0, VD.jsx)("div", {
               className: "GameEventPanelLeaderboardMessage",
-              children: Zm("gameEvents:leaderboardUnavailable")
-            }), null !== Nm && 0 === Nm.length && (0, um.jsx)("div", {
+              children: MD("gameEvents:leaderboardUnavailable")
+            }), null !== JD && 0 === JD.length && (0, VD.jsx)("div", {
               className: "GameEventPanelLeaderboardMessage",
-              children: Zm("friends" === Tm ? "gameEvents:friendsLeaderboardEmpty" : "gameEvents:leaderboardEmpty")
-            }), null !== Nm && Nm.length > 0 && (0, um.jsx)("ol", {
+              children: MD("friends" === GD ? "gameEvents:friendsLeaderboardEmpty" : "gameEvents:leaderboardEmpty")
+            }), null !== JD && JD.length > 0 && (0, VD.jsx)("ol", {
               className: "GameEventPanelRows",
-              children: Nm.map((mm => {
-                const xm = sm[mm.player.name];
-                return (0, um.jsxs)("li", {
-                  className: nm()("GameEventPanelRow", {
-                    GameEventPanelRowOwn: mm.isOwn,
-                    GameEventPanelRowTop: mm.rank <= 3
+              children: JD.map((DD => {
+                const ED = HD[DD.player.name];
+                return (0, VD.jsxs)("li", {
+                  className: TD()("GameEventPanelRow", {
+                    GameEventPanelRowOwn: DD.isOwn,
+                    GameEventPanelRowTop: DD.rank <= 3
                   }),
-                  children: [(0, um.jsxs)("span", {
+                  children: [(0, VD.jsxs)("span", {
                     className: "GameEventPanelRank",
-                    children: ["#", mm.rank]
-                  }), (0, um.jsx)("div", {
+                    children: ["#", DD.rank]
+                  }), (0, VD.jsx)("div", {
                     className: "GameEventPanelPlayer",
-                    children: (0, um.jsx)(Fm.f, {
+                    children: (0, VD.jsx)(SD.c, {
                       playerSocialPreview: {
-                        ...mm.player,
+                        ...DD.player,
                         location: {
                           status: "offline"
                         }
                       },
                       showLocation: !1
                     })
-                  }), void 0 !== xm && (0, um.jsxs)("span", {
+                  }), void 0 !== ED && (0, VD.jsxs)("span", {
                     className: "GameEventPanelGain",
-                    children: ["+", xm.amount.toLocaleString()]
-                  }, xm.key), (0, um.jsx)("span", {
+                    children: ["+", ED.amount.toLocaleString()]
+                  }, ED.key), (0, VD.jsx)("span", {
                     className: "GameEventPanelScore",
-                    children: mm.value.toLocaleString()
+                    children: DD.value.toLocaleString()
                   })]
-                }, mm.player.name)
+                }, DD.player.name)
               }))
-            }), wm && (0, um.jsxs)("div", {
+            }), RD && (0, VD.jsxs)("div", {
               className: "GameEventPanelRow GameEventPanelRowOwn GameEventPanelOwnRow",
-              children: [(0, um.jsxs)("span", {
+              children: [(0, VD.jsxs)("span", {
                 className: "GameEventPanelRank",
-                children: ["#", wm.rank.toLocaleString()]
-              }), (0, um.jsx)("span", {
+                children: ["#", RD.rank.toLocaleString()]
+              }), (0, VD.jsx)("span", {
                 className: "GameEventPanelPlayer",
-                children: Zm("gameEvents:yourPlace")
-              }), (0, um.jsx)("span", {
+                children: MD("gameEvents:yourPlace")
+              }), (0, VD.jsx)("span", {
                 className: "GameEventPanelScore",
-                children: wm.value.toLocaleString()
+                children: RD.value.toLocaleString()
               })]
             })]
-          }), Jm]
+          }), WD]
         })
       })
     }
 
-    function Am(mm) {
+    function wD(DD) {
       let {
-        event: xm,
-        progress: Qm
-      } = mm;
+        event: ED,
+        progress: aD
+      } = DD;
       const {
-        t: am
-      } = (0, Km.A)(), Xm = null !== Qm && xm.prizeGoals.some(((mm, xm) => Qm[xm] >= mm.target));
-      let Om = 1 === xm.prizeGoals.length ? "gameEvents:goalHeading" : "gameEvents:goalsHeading";
-      return Xm && (Om = "gameEvents:prizeEarned"), (0, um.jsxs)("div", {
+        t: cD
+      } = (0, ID.H)(), mD = null !== aD && ED.prizeGoals.some(((DD, ED) => aD[ED] >= DD.target));
+      let kD = 1 === ED.prizeGoals.length ? "gameEvents:goalHeading" : "gameEvents:goalsHeading";
+      return mD && (kD = "gameEvents:prizeEarned"), (0, VD.jsxs)("div", {
         className: "GameEventPanelGoals",
-        children: [(0, um.jsx)("div", {
+        children: [(0, VD.jsx)("div", {
           className: "GameEventPanelGoalsHeading",
-          children: am(Om)
-        }), (0, um.jsx)("div", {
+          children: cD(kD)
+        }), (0, VD.jsx)("div", {
           className: "GameEventPanelGoalRow",
-          children: xm.prizeGoals.map(((mm, xm) => {
-            const Xm = null === Qm ? null : Math.min(Qm[xm], mm.target);
-            return (0, um.jsxs)(gm.Fragment, {
-              children: [xm > 0 && (0, um.jsx)("div", {
+          children: ED.prizeGoals.map(((DD, ED) => {
+            const mD = null === aD ? null : Math.min(aD[ED], DD.target);
+            return (0, VD.jsxs)(vD.Fragment, {
+              children: [ED > 0 && (0, VD.jsx)("div", {
                 className: "GameEventPanelGoalsOr",
-                children: am("gameEvents:goalsOr")
-              }), (0, um.jsxs)("div", {
-                className: nm()("GameEventPanelGoal", {
-                  GameEventPanelGoalDone: Xm === mm.target
+                children: cD("gameEvents:goalsOr")
+              }), (0, VD.jsxs)("div", {
+                className: TD()("GameEventPanelGoal", {
+                  GameEventPanelGoalDone: mD === DD.target
                 }),
-                children: [(0, um.jsx)("span", {
+                children: [(0, VD.jsx)("span", {
                   className: "GameEventPanelGoalLabel",
-                  children: am(mm.labelKey)
-                }), (0, um.jsxs)("div", {
+                  children: cD(DD.labelKey)
+                }), (0, VD.jsxs)("div", {
                   className: "GameEventPanelGoalBar",
-                  children: [(0, um.jsx)("div", {
+                  children: [(0, VD.jsx)("div", {
                     className: "GameEventPanelGoalBarFill",
                     style: {
-                      width: (null !== Xm && void 0 !== Xm ? Xm : 0) / mm.target * 100 + "%"
+                      width: (null !== mD && void 0 !== mD ? mD : 0) / DD.target * 100 + "%"
                     }
-                  }), null !== Xm && (0, um.jsxs)("span", {
+                  }), null !== mD && (0, VD.jsxs)("span", {
                     className: "GameEventPanelGoalCount",
-                    children: [Xm.toLocaleString(), " / ", mm.target.toLocaleString()]
+                    children: [mD.toLocaleString(), " / ", DD.target.toLocaleString()]
                   })]
                 })]
               })]
-            }, mm.board)
+            }, DD.board)
           }))
         })]
       })
@@ -527,4 +527,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

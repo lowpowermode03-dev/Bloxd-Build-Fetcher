@@ -1,31 +1,31 @@
 export const id = 207;
 export const ids = [207];
 export const modules = {
-  11074: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => nm,
-      shaderPackTextures: () => gm
+  11104: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => TD,
+      shaderPackTextures: () => vD
     });
-    var am = Qm(8762);
-    let Xm = null,
-      Om = null;
+    var cD = aD(8818);
+    let mD = null,
+      kD = null;
 
-    function nm() {
-      return Om ??= Promise.all([Qm.e(103), Qm.e(102), Qm.e(179)]).then((() => Qm(44299))).then((mm => {
+    function TD() {
+      return kD ??= Promise.all([aD.e(103), aD.e(102), aD.e(179)]).then((() => aD(44672))).then((DD => {
         let {
-          FORMER_BLOCK_IMAGE_NAMES: xm,
-          textureNameToIndex: Qm,
-          textureAnimationData: Om
-        } = mm;
-        return Xm ??= (0, am.l)(Qm, Om, xm), Xm
-      })), Om
+          FORMER_BLOCK_IMAGE_NAMES: ED,
+          textureNameToIndex: aD,
+          textureAnimationData: kD
+        } = DD;
+        return mD ??= (0, cD.n)(aD, kD, ED), mD
+      })), kD
     }
 
-    function gm() {
-      if (null === Xm) throw new Error("Shader pack textures read before loadShaderPackTextures");
-      return Xm
+    function vD() {
+      if (null === mD) throw new Error("Shader pack textures read before loadShaderPackTextures");
+      return mD
     }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

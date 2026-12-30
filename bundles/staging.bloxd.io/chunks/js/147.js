@@ -1,460 +1,460 @@
 export const id = 147;
 export const ids = [147, 151];
 export const modules = {
-  8720: (mm, xm, Qm) => {
-    var am = Qm(8728);
+  8770: (DD, ED, aD) => {
+    var cD = aD(8775);
 
-    function Xm() {}
+    function mD() {}
 
-    function Om() {}
-    Om.resetWarningCache = Xm, mm.exports = function() {
-      function mm(mm, xm, Qm, Xm, Om, nm) {
-        if (nm !== am) {
-          var gm = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
-          throw gm.name = "Invariant Violation", gm
+    function kD() {}
+    kD.resetWarningCache = mD, DD.exports = function() {
+      function DD(DD, ED, aD, mD, kD, TD) {
+        if (TD !== cD) {
+          var vD = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
+          throw vD.name = "Invariant Violation", vD
         }
       }
 
-      function xm() {
-        return mm
+      function ED() {
+        return DD
       }
-      mm.isRequired = mm;
-      var Qm = {
-        array: mm,
-        bigint: mm,
-        bool: mm,
-        func: mm,
-        number: mm,
-        object: mm,
-        string: mm,
-        symbol: mm,
-        any: mm,
-        arrayOf: xm,
-        element: mm,
-        elementType: mm,
-        instanceOf: xm,
-        node: mm,
-        objectOf: xm,
-        oneOf: xm,
-        oneOfType: xm,
-        shape: xm,
-        exact: xm,
-        checkPropTypes: Om,
-        resetWarningCache: Xm
+      DD.isRequired = DD;
+      var aD = {
+        array: DD,
+        bigint: DD,
+        bool: DD,
+        func: DD,
+        number: DD,
+        object: DD,
+        string: DD,
+        symbol: DD,
+        any: DD,
+        arrayOf: ED,
+        element: DD,
+        elementType: DD,
+        instanceOf: ED,
+        node: DD,
+        objectOf: ED,
+        oneOf: ED,
+        oneOfType: ED,
+        shape: ED,
+        exact: ED,
+        checkPropTypes: kD,
+        resetWarningCache: mD
       };
-      return Qm.PropTypes = Qm, Qm
+      return aD.PropTypes = aD, aD
     }
   },
-  8714: (mm, xm, Qm) => {
-    mm.exports = Qm(8720)()
+  8768: (DD, ED, aD) => {
+    DD.exports = aD(8770)()
   },
-  8728: mm => {
-    mm.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
+  8775: DD => {
+    DD.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
   },
-  39372: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => em,
-      i: () => bm
+  39696: (DD, ED, aD) => {
+    aD.d(ED, {
+      c: () => yD,
+      g: () => CD
     });
-    var am = Qm(54),
-      Xm = Qm(1805),
-      Om = Qm(1469),
-      nm = Qm(1949),
-      gm = Qm(7145),
-      Ym = Qm(8655),
-      cm = Qm(1523),
-      Km = Qm(1577),
-      ym = Qm(1375);
+    var cD = aD(70),
+      mD = aD(1870),
+      kD = aD(1522),
+      TD = aD(2025),
+      vD = aD(7207),
+      nD = aD(8705),
+      sD = aD(1583),
+      ID = aD(1642),
+      uD = aD(1435);
 
-    function em(mm) {
+    function yD(DD) {
       let {
-        loading: xm,
-        schematics: Qm,
-        onSchematicPicked: am,
-        selectedSchematicIdList: Xm = [],
-        disableAutoExport: Ym
-      } = mm;
+        loading: ED,
+        schematics: aD,
+        onSchematicPicked: cD,
+        selectedSchematicIdList: mD = [],
+        disableAutoExport: nD
+      } = DD;
       const {
-        t: cm
-      } = (0, Om.A)();
-      return (0, ym.jsxs)("div", {
+        t: sD
+      } = (0, kD.H)();
+      return (0, uD.jsxs)("div", {
         className: "SchematicList",
-        children: [xm && (0, ym.jsx)(nm.c, {}), !xm && 0 === Qm.length && (0, ym.jsx)("div", {
+        children: [ED && (0, uD.jsx)(TD.c, {}), !ED && 0 === aD.length && (0, uD.jsx)("div", {
           className: "NoSchematicsText",
-          children: cm("worldBuilder:noSavedSchematic")
-        }), !xm && Qm.map((mm => (0, ym.jsx)(gm.f, {
+          children: sD("worldBuilder:noSavedSchematic")
+        }), !ED && aD.map((DD => (0, uD.jsx)(vD.e, {
           source: {
             type: "schematic",
-            schematic: mm
+            schematic: DD
           },
           gameWidth: "25%",
           useLongRatio: !0,
           onClick: () => {
-            am(mm)
+            cD(DD)
           },
-          isSelected: Xm.includes(mm.schematicId),
+          isSelected: mD.includes(DD.schematicId),
           hideCcu: !0,
           hideFavourites: !0,
           showPublishedChip: !0,
           hideUnpublishedChip: !0,
-          disabled: mm.isAutoExported && Ym,
+          disabled: DD.isAutoExported && nD,
           disabledReason: "worldBuilder:autoExportDisabled"
-        }, mm.schematicId)))]
+        }, DD.schematicId)))]
       })
     }
 
-    function Fm(mm) {
+    function SD(DD) {
       let {
-        ownedSchematics: xm,
-        currentWorldSchematicId: Qm,
-        onClose: Xm
-      } = mm;
+        ownedSchematics: ED,
+        currentWorldSchematicId: aD,
+        onClose: mD
+      } = DD;
       const {
-        t: nm
-      } = (0, Om.A)(), [gm, Fm] = (0, am.useState)(null);
-      return (0, ym.jsxs)("div", {
+        t: TD
+      } = (0, kD.H)(), [vD, SD] = (0, cD.useState)(null);
+      return (0, uD.jsxs)("div", {
         className: "SchematicListWindow",
-        children: [null === gm && (0, ym.jsxs)(ym.Fragment, {
-          children: [(0, ym.jsx)(Km.c, {
+        children: [null === vD && (0, uD.jsxs)(uD.Fragment, {
+          children: [(0, uD.jsx)(ID.e, {
             role: "heading",
             "aria-level": 1,
-            children: nm("worldBuilder:schematicList")
-          }), (0, ym.jsxs)("div", {
+            children: TD("worldBuilder:schematicList")
+          }), (0, uD.jsxs)("div", {
             className: "SchematicPopupBody",
-            children: [(0, ym.jsx)("h2", {
+            children: [(0, uD.jsx)("h2", {
               className: "SchematicPopupSubtitle",
-              children: nm("worldBuilder:clickSchematicForOptions")
-            }), (0, ym.jsx)(cm.e, {
+              children: TD("worldBuilder:clickSchematicForOptions")
+            }), (0, uD.jsx)(sD.c, {
               level: 2,
               className: "SchematicPopupSchematicListContainer",
-              children: (0, ym.jsx)(em, {
+              children: (0, uD.jsx)(yD, {
                 loading: !1,
-                schematics: xm,
-                onSchematicPicked: mm => {
-                  Fm(mm)
+                schematics: ED,
+                onSchematicPicked: DD => {
+                  SD(DD)
                 },
                 disableAutoExport: !1
               })
             })]
           })]
-        }), null !== gm && (0, ym.jsx)(Ym.g, {
-          schematic: gm,
-          inSourceWorld: gm.schematicId === Qm,
-          onSchematicUpdate: mm => {
-            Fm(mm)
+        }), null !== vD && (0, uD.jsx)(nD.g, {
+          schematic: vD,
+          inSourceWorld: vD.schematicId === aD,
+          onSchematicUpdate: DD => {
+            SD(DD)
           },
           onClose: () => {
-            Fm(null), Xm()
+            SD(null), mD()
           }
         })]
       })
     }
 
-    function bm(mm) {
+    function CD(DD) {
       let {
-        ownedSchematics: xm,
-        currentWorldSchematicId: Qm,
-        onClose: am
-      } = mm;
-      Xm.NotificationProvider.showCustomPopup({
-        body: mm => (0, ym.jsx)(Fm, {
-          ownedSchematics: xm,
-          currentWorldSchematicId: Qm,
-          onClose: mm
+        ownedSchematics: ED,
+        currentWorldSchematicId: aD,
+        onClose: cD
+      } = DD;
+      mD.NotificationProvider.showCustomPopup({
+        body: DD => (0, uD.jsx)(SD, {
+          ownedSchematics: ED,
+          currentWorldSchematicId: aD,
+          onClose: DD
         }),
         middleScreenPopupClassName: "SchematicPopup",
-        onClose: am,
+        onClose: cD,
         unlockPointerKey: "schematicListPopup"
       })
     }
   },
-  8632: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => em
+  8683: (DD, ED, aD) => {
+    aD.d(ED, {
+      d: () => yD
     });
-    var am = Qm(1349),
-      Xm = Qm.n(am),
-      Om = Qm(1835),
-      nm = Qm(1949),
-      gm = Qm(6055),
-      Ym = Qm(822),
-      cm = Qm(6025),
-      Km = Qm(7164),
-      ym = Qm(1375);
+    var cD = aD(1399),
+      mD = aD.n(cD),
+      kD = aD(1911),
+      TD = aD(2025),
+      vD = aD(6015),
+      nD = aD(806),
+      sD = aD(5988),
+      ID = aD(7240),
+      uD = aD(1435);
 
-    function em(mm) {
+    function yD(DD) {
       let {
-        game: xm,
-        defer: Qm = !1
-      } = mm;
-      const am = (0, Ym.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        em = (0, cm.f)(xm, am),
-        Fm = (0, gm.c)(em, {
-          defer: Qm
+        game: ED,
+        defer: aD = !1
+      } = DD;
+      const cD = (0, nD.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        yD = (0, sD.f)(ED, cD),
+        SD = (0, vD.h)(yD, {
+          defer: aD
         }),
-        bm = void 0 !== Fm.blurhash;
-      return (0, ym.jsxs)("div", {
+        CD = void 0 !== SD.blurhash;
+      return (0, uD.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [Fm.isLoading && !bm && (0, ym.jsx)(nm.c, {
+        children: [SD.isLoading && !CD && (0, uD.jsx)(TD.c, {
           loaderType: "Secondary"
-        }), !Fm.failed && (null !== Fm.src || bm) && (0, ym.jsx)("div", {
-          className: Xm()("SchematicImage", Km.j, {
-            SchematicImageFadeIn: Fm.fadeIn && !bm
+        }), !SD.failed && (null !== SD.src || CD) && (0, uD.jsx)("div", {
+          className: mD()("SchematicImage", ID.m, {
+            SchematicImageFadeIn: SD.fadeIn && !CD
           }),
-          style: (0, Km.g)(Fm),
-          children: (0, ym.jsx)(Km.c, {
-            image: Fm
+          style: (0, ID.i)(SD),
+          children: (0, uD.jsx)(ID.e, {
+            image: SD
           })
-        }), Fm.failed && (0, ym.jsx)("div", {
+        }), SD.failed && (0, uD.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, ym.jsx)(Om.d, {
+          children: (0, uD.jsx)(kD.e, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  8744: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => Dm
+  8800: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => jD
     });
-    var am = Qm(54),
-      Xm = Qm(1349),
-      Om = Qm.n(Xm),
-      nm = Qm(8710),
-      gm = Qm(1949),
-      Ym = Qm(1469),
-      cm = Qm(6807),
-      Km = Qm(6967),
-      ym = Qm(1835),
-      em = Qm(6811),
-      Fm = Qm(8750),
-      bm = Qm(8767),
-      Vm = Qm(1375);
+    var cD = aD(70),
+      mD = aD(1399),
+      kD = aD.n(mD),
+      TD = aD(8762),
+      vD = aD(2025),
+      nD = aD(1522),
+      sD = aD(6824),
+      ID = aD(6987),
+      uD = aD(1911),
+      yD = aD(6827),
+      SD = aD(8808),
+      CD = aD(8825),
+      FD = aD(1435);
 
-    function Dm(mm) {
+    function jD(DD) {
       let {
-        folderName: xm,
-        onTexturePackUpdated: Xm,
-        disabled: Dm = !1,
-        maxFileSizeMb: um,
-        packOwner: Pm
-      } = mm;
+        folderName: ED,
+        onTexturePackUpdated: mD,
+        disabled: jD = !1,
+        maxFileSizeMb: VD,
+        packOwner: eD
+      } = DD;
       const {
-        t: tm
-      } = (0, Ym.A)(), [Jm, Am] = (0, am.useState)(!1), [Zm, km] = (0, am.useState)(null), [om, Sm] = (0, am.useState)([]), Tm = (0, am.useRef)(null);
-      async function rm(mm) {
-        Am(!0), Sm([]), Tm.current = null;
+        t: bD
+      } = (0, nD.H)(), [WD, wD] = (0, cD.useState)(!1), [MD, AD] = (0, cD.useState)(null), [PD, ND] = (0, cD.useState)([]), GD = (0, cD.useRef)(null);
+      async function tD(DD) {
+        wD(!0), ND([]), GD.current = null;
         try {
           const {
-            texturePackJson: xm,
-            warnings: am
-          } = await (0, cm.o)(mm);
-          if ("customGame" === Pm && (0, Km.l)(xm)) return void km(tm(Km.c));
-          if (void 0 !== um) {
-            const mm = JSON.stringify(xm).length / 1048576;
-            if (mm > um) return void km(tm("customTexturePack:packTooBig", {
-              size: mm.toFixed(1),
-              max: um
+            texturePackJson: ED,
+            warnings: cD
+          } = await (0, sD.l)(DD);
+          if ("customGame" === eD && (0, ID.n)(ED)) return void AD(bD(ID.d));
+          if (void 0 !== VD) {
+            const DD = JSON.stringify(ED).length / 1048576;
+            if (DD > VD) return void AD(bD("customTexturePack:packTooBig", {
+              size: DD.toFixed(1),
+              max: VD
             }))
           }
-          km(null);
-          const Om = am.map((mm => {
+          AD(null);
+          const kD = cD.map((DD => {
             let {
-              translationKey: xm,
-              params: Qm
-            } = mm;
-            return (0, Fm.i)(tm, xm, Qm)
+              translationKey: ED,
+              params: aD
+            } = DD;
+            return (0, SD.h)(bD, ED, aD)
           }));
-          Sm(Om), Xm(xm), Tm.current = xm,
-            function(mm, xm) {
-              const am = mm.modelOverrides;
-              am && Qm.e(303).then((() => Qm(39997))).then((Qm => {
+          ND(kD), mD(ED), GD.current = ED,
+            function(DD, ED) {
+              const cD = DD.modelOverrides;
+              cD && aD.e(303).then((() => aD(40327))).then((aD => {
                 let {
-                  packDisplayName: Xm,
-                  refusedPackModels: Om,
-                  packModelSummary: nm
-                } = Qm;
-                const gm = Xm(mm.metaData),
-                  Ym = nm(gm, Om(gm, am, !1));
-                Ym && xm(Ym)
-              })).catch((mm => {
-                console.error("Checking the texture pack's models failed:", mm)
+                  packDisplayName: mD,
+                  refusedPackModels: kD,
+                  packModelSummary: TD
+                } = aD;
+                const vD = mD(DD.metaData),
+                  nD = TD(vD, kD(vD, cD, !1));
+                nD && ED(nD)
+              })).catch((DD => {
+                console.error("Checking the texture pack's models failed:", DD)
               }))
-            }(xm, (mm => {
-              Tm.current === xm && Sm([...Om, mm])
+            }(ED, (DD => {
+              GD.current === ED && ND([...kD, DD])
             }))
-        } catch (xm) {
-          if (xm instanceof em.c) {
-            const mm = "customTexturePack:invalidPack" !== xm.translationKey || (0, bm.f)() ? xm.translationKey : "customTexturePack:invalidPackZip";
-            km((0, Fm.i)(tm, mm, xm.params))
-          } else console.error("Couldn't read the texture pack", xm), km(tm("customTexturePack:errorTitle"))
+        } catch (ED) {
+          if (ED instanceof yD.d) {
+            const DD = "customTexturePack:invalidPack" !== ED.translationKey || (0, CD.h)() ? ED.translationKey : "customTexturePack:invalidPackZip";
+            AD((0, SD.h)(bD, DD, ED.params))
+          } else console.error("Couldn't read the texture pack", ED), AD(bD("customTexturePack:errorTitle"))
         } finally {
-          Am(!1)
+          wD(!1)
         }
       }
       const {
-        getRootProps: dm,
-        getInputProps: sm,
-        isDragActive: Gm,
-        open: fm
-      } = (0, nm.c)({
-        onDrop: rm,
+        getRootProps: KD,
+        getInputProps: HD,
+        isDragActive: QD,
+        open: rD
+      } = (0, TD.b)({
+        onDrop: tD,
         noClick: !0,
         noKeyboard: !0,
         useFsAccessApi: !1,
-        disabled: Dm
+        disabled: jD
       });
-      return (0, Vm.jsxs)("div", {
+      return (0, FD.jsxs)("div", {
         className: "CustomTexturePackContainer",
-        children: [(0, Vm.jsxs)("div", {
+        children: [(0, FD.jsxs)("div", {
           className: "CustomTextureWarning",
-          children: [tm("settingsMenu:customTextureWarning"), ".", (0, Vm.jsx)("br", {}), tm("settingsMenu:viewDocumentation"), ":", " ", (0, Vm.jsx)("a", {
+          children: [bD("settingsMenu:customTextureWarning"), ".", (0, FD.jsx)("br", {}), bD("settingsMenu:viewDocumentation"), ":", " ", (0, FD.jsx)("a", {
             href: "https://github.com/Bloxdy/texturePacks",
             target: "_blank",
             rel: "noreferrer",
             children: "github.com/Bloxdy/texturePacks"
           })]
-        }), Zm && (0, Vm.jsxs)("div", {
+        }), MD && (0, FD.jsxs)("div", {
           className: "CustomTextureError",
-          children: [tm("general:error"), ": ", Zm]
-        }), om.length > 0 && (0, Vm.jsxs)("div", {
+          children: [bD("general:error"), ": ", MD]
+        }), PD.length > 0 && (0, FD.jsxs)("div", {
           className: "CustomTexturePackWarnings",
-          children: [(0, Vm.jsx)("div", {
-            children: tm("customTexturePack:loadedWithSkips")
-          }), om.map((mm => (0, Vm.jsx)("div", {
-            children: mm
-          }, mm)))]
-        }), (0, Vm.jsxs)("div", {
-          ...dm({
-            className: Om()("CustomTextureFolderUpload", {
-              ActiveDrag: Gm,
-              Disabled: Dm
+          children: [(0, FD.jsx)("div", {
+            children: bD("customTexturePack:loadedWithSkips")
+          }), PD.map((DD => (0, FD.jsx)("div", {
+            children: DD
+          }, DD)))]
+        }), (0, FD.jsxs)("div", {
+          ...KD({
+            className: kD()("CustomTextureFolderUpload", {
+              ActiveDrag: QD,
+              Disabled: jD
             })
           }),
-          children: [(0, Vm.jsx)("input", {
-            ...sm({
+          children: [(0, FD.jsx)("input", {
+            ...HD({
               webkitdirectory: "true"
             })
-          }), Jm && (0, Vm.jsx)("div", {
+          }), WD && (0, FD.jsx)("div", {
             className: "CustomTextureFolderUploadLoading",
-            children: (0, Vm.jsx)(gm.c, {})
-          }), !Jm && !Gm && xm && (0, Vm.jsxs)(Vm.Fragment, {
-            children: [(0, Vm.jsx)("div", {
+            children: (0, FD.jsx)(vD.c, {})
+          }), !WD && !QD && ED && (0, FD.jsxs)(FD.Fragment, {
+            children: [(0, FD.jsx)("div", {
               className: "CustomTextureFolderUploadIcon Active",
-              children: (0, Vm.jsx)(ym.d, {
+              children: (0, FD.jsx)(uD.e, {
                 name: "folder-image"
               })
-            }), (0, Vm.jsx)("div", {
+            }), (0, FD.jsx)("div", {
               className: "CustomTextureFolderUploadInstructions Active",
-              children: xm
+              children: ED
             })]
-          }), !Jm && (Gm || !xm) && (0, Vm.jsxs)(Vm.Fragment, {
-            children: [(0, Vm.jsx)("div", {
+          }), !WD && (QD || !ED) && (0, FD.jsxs)(FD.Fragment, {
+            children: [(0, FD.jsx)("div", {
               className: "CustomTextureFolderUploadIcon",
-              children: (0, Vm.jsx)(ym.d, {
+              children: (0, FD.jsx)(uD.e, {
                 name: "up-from-bracket"
               })
-            }), (0, Vm.jsx)("div", {
+            }), (0, FD.jsx)("div", {
               className: "CustomTextureFolderUploadInstructions",
-              children: tm((0, bm.f)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
+              children: bD((0, CD.h)() ? "customTexturePack:dropHere" : "customTexturePack:chooseZipInstructions")
             })]
-          }), !Jm && (0, Vm.jsx)(bm.c, {
-            disabled: Dm,
-            openFolderPicker: fm,
-            onFiles: mm => {
-              rm(mm)
+          }), !WD && (0, FD.jsx)(CD.e, {
+            disabled: jD,
+            openFolderPicker: rD,
+            onFiles: DD => {
+              tD(DD)
             }
           })]
         })]
       })
     }
   },
-  8767: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => Km,
-      f: () => cm
+  8825: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => ID,
+      h: () => sD
     });
-    var am = Qm(54),
-      Xm = Qm(1934),
-      Om = Qm(1469),
-      nm = Qm(89),
-      gm = Qm(6744),
-      Ym = Qm(1375);
+    var cD = aD(70),
+      mD = aD(2012),
+      kD = aD(1522),
+      TD = aD(104),
+      vD = aD(6761),
+      nD = aD(1435);
 
-    function cm() {
-      return !(0, nm.isMobile)()
+    function sD() {
+      return !(0, TD.isMobile)()
     }
 
-    function Km(mm) {
+    function ID(DD) {
       let {
-        disabled: xm,
-        openFolderPicker: Qm,
-        onFiles: nm
-      } = mm;
+        disabled: ED,
+        openFolderPicker: aD,
+        onFiles: TD
+      } = DD;
       const {
-        t: Km
-      } = (0, Om.A)(), ym = (0, am.useRef)(null);
-      return (0, Ym.jsxs)("div", {
+        t: ID
+      } = (0, kD.H)(), uD = (0, cD.useRef)(null);
+      return (0, nD.jsxs)("div", {
         className: "PackPickButtons",
         "data-pad-mouse-only": !0,
-        children: [(0, Ym.jsx)("input", {
-          ref: ym,
+        children: [(0, nD.jsx)("input", {
+          ref: uD,
           type: "file",
           accept: ".zip,application/zip",
           hidden: !0,
-          onChange: function(mm) {
-            const xm = Array.from(mm.target.files);
-            mm.target.value = "", nm(xm)
+          onChange: function(DD) {
+            const ED = Array.from(DD.target.files);
+            DD.target.value = "", TD(ED)
           }
-        }), cm() && (0, Ym.jsx)(Xm.f, {
-          disabled: xm,
-          onClick: Qm,
-          children: Km("general:chooseFolder")
-        }), (0, Ym.jsx)(Xm.f, {
-          disabled: xm,
+        }), sD() && (0, nD.jsx)(mD.h, {
+          disabled: ED,
+          onClick: aD,
+          children: ID("general:chooseFolder")
+        }), (0, nD.jsx)(mD.h, {
+          disabled: ED,
           onClick: () => {
-            (0, gm.i)(ym.current)
+            (0, vD.f)(uD.current)
           },
-          children: Km("general:chooseZip")
+          children: ID("general:chooseZip")
         })]
       })
     }
   },
-  8736: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => Vm,
-      f: () => Dm
+  8791: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => FD,
+      g: () => jD
     });
-    var am = Qm(6807),
-      Xm = Qm(3154),
-      Om = Qm(54),
-      nm = Qm(1349),
-      gm = Qm.n(nm),
-      Ym = Qm(1523),
-      cm = Qm(1949),
-      Km = Qm(6803),
-      ym = Qm(1805),
-      em = Qm(8744),
-      Fm = Qm(8774),
-      bm = Qm(1375);
+    var cD = aD(6824),
+      mD = aD(3196),
+      kD = aD(70),
+      TD = aD(1399),
+      vD = aD.n(TD),
+      nD = aD(1583),
+      sD = aD(2025),
+      ID = aD(6820),
+      uD = aD(1870),
+      yD = aD(8800),
+      SD = aD(8829),
+      CD = aD(1435);
 
-    function Vm() {
-      var mm;
-      const [, xm] = (0, Om.useReducer)((mm => mm + 1), 0);
+    function FD() {
+      var DD;
+      const [, ED] = (0, kD.useReducer)((DD => DD + 1), 0);
 
-      function Qm(mm) {
-        Km.b.setFromJson(mm, "player");
-        const Qm = Km.b.saveTexturePack(),
-          am = Km.b.toJson();
-        Qm.then((mm => {
-          mm && (0, Fm.b)(am)
-        })), xm()
+      function aD(DD) {
+        ID.b.setFromJson(DD, "player");
+        const aD = ID.b.saveTexturePack(),
+          cD = ID.b.toJson();
+        aD.then((DD => {
+          DD && (0, SD.e)(cD)
+        })), ED()
       }
-      async function nm(mm) {
-        if (Km.b.getId() !== mm.metaData.id) {
-          if (Km.b.getId() === Xm.r.CUSTOM && Km.b.getFromFolderName()) {
-            const mm = ym.NotificationProvider.showPromptPopup({
+      async function TD(DD) {
+        if (ID.b.getId() !== DD.metaData.id) {
+          if (ID.b.getId() === mD.q.CUSTOM && ID.b.getFromFolderName()) {
+            const DD = uD.NotificationProvider.showPromptPopup({
               title: "settingsMenu:loseChangesTitle",
               subtitle: "settingsMenu:loseChangesSubtitle",
               confirmText: "general:continue",
@@ -463,27 +463,27 @@ export const modules = {
               cancelText: "general:cancel",
               cancelTooltip: ""
             });
-            if (!0 !== await mm.getResult()) return
+            if (!0 !== await DD.getResult()) return
           }
-          Qm(mm)
+          aD(DD)
         }
       }
-      const gm = am.e,
-        Ym = [gm, ...Object.values(Xm.r).filter((mm => mm !== gm))];
-      return (0, bm.jsx)(bm.Fragment, {
-        children: (0, bm.jsxs)("div", {
+      const vD = cD.d,
+        nD = [vD, ...Object.values(mD.q).filter((DD => DD !== vD))];
+      return (0, CD.jsx)(CD.Fragment, {
+        children: (0, CD.jsxs)("div", {
           className: "TexturePackCategory SettingsMenuRightInner",
-          children: [(0, bm.jsx)("div", {
+          children: [(0, CD.jsx)("div", {
             className: "TexturePackList",
-            children: Ym.map((mm => (0, bm.jsx)(Dm, {
-              id: mm,
-              isSelected: mm === Km.b.getId(),
-              setSelected: nm
-            }, mm)))
-          }), Km.b.getId() === Xm.r.CUSTOM && (0, bm.jsx)(em.c, {
-            folderName: null !== (mm = Km.b.getFromFolderName()) && void 0 !== mm ? mm : null,
-            onTexturePackUpdated: function(mm) {
-              Qm(mm)
+            children: nD.map((DD => (0, CD.jsx)(jD, {
+              id: DD,
+              isSelected: DD === ID.b.getId(),
+              setSelected: TD
+            }, DD)))
+          }), ID.b.getId() === mD.q.CUSTOM && (0, CD.jsx)(yD.b, {
+            folderName: null !== (DD = ID.b.getFromFolderName()) && void 0 !== DD ? DD : null,
+            onTexturePackUpdated: function(DD) {
+              aD(DD)
             },
             packOwner: "player"
           })]
@@ -491,427 +491,427 @@ export const modules = {
       })
     }
 
-    function Dm(mm) {
+    function jD(DD) {
       let {
-        id: xm,
-        isSelected: Qm,
-        setSelected: nm,
-        disabled: Km = !1
-      } = mm;
-      const [ym, em] = (0, Om.useState)(!0), [Fm, Vm] = (0, Om.useState)(""), [Dm, um] = (0, Om.useState)(""), [Pm, tm] = (0, Om.useState)(""), Jm = (0, Om.useRef)({});
-      return (0, Om.useEffect)((() => {
-        (0, am.n)(xm).then((mm => {
-          var xm;
-          mm && (Jm.current = mm, em(!1), Vm(Jm.current.metaData.name), um(Jm.current.metaData.author), tm(null !== (xm = Jm.current.metaData.previewImage) && void 0 !== xm ? xm : ""))
-        })).catch((mm => {
-          console.warn(`Failed to fetch texture pack ${xm}`, mm)
+        id: ED,
+        isSelected: aD,
+        setSelected: TD,
+        disabled: ID = !1
+      } = DD;
+      const [uD, yD] = (0, kD.useState)(!0), [SD, FD] = (0, kD.useState)(""), [jD, VD] = (0, kD.useState)(""), [eD, bD] = (0, kD.useState)(""), WD = (0, kD.useRef)({});
+      return (0, kD.useEffect)((() => {
+        (0, cD.k)(ED).then((DD => {
+          var ED;
+          DD && (WD.current = DD, yD(!1), FD(WD.current.metaData.name), VD(WD.current.metaData.author), bD(null !== (ED = WD.current.metaData.previewImage) && void 0 !== ED ? ED : ""))
+        })).catch((DD => {
+          console.warn(`Failed to fetch texture pack ${ED}`, DD)
         }))
-      }), [xm]), (0, bm.jsxs)(Ym.e, {
+      }), [ED]), (0, CD.jsxs)(nD.c, {
         level: 3,
         "data-pad-focusable": !0,
-        "aria-disabled": Km || void 0,
-        className: gm()("TexturePack", {
-          Selected: Qm,
-          Custom: xm === Xm.r.CUSTOM,
-          Disabled: Km
+        "aria-disabled": ID || void 0,
+        className: vD()("TexturePack", {
+          Selected: aD,
+          Custom: ED === mD.q.CUSTOM,
+          Disabled: ID
         }),
         onClick: () => {
-          ym || Km || nm(Jm.current)
+          uD || ID || TD(WD.current)
         },
-        children: [(0, bm.jsx)("div", {
+        children: [(0, CD.jsx)("div", {
           className: "TexturePackBg",
           style: {
-            backgroundImage: Pm ? `url(${Pm})` : void 0
+            backgroundImage: eD ? `url(${eD})` : void 0
           }
-        }), ym && (0, bm.jsx)("div", {
+        }), uD && (0, CD.jsx)("div", {
           className: "TexturePackName",
-          children: (0, bm.jsx)(cm.c, {})
-        }), !ym && Fm && (0, bm.jsx)("div", {
+          children: (0, CD.jsx)(sD.c, {})
+        }), !uD && SD && (0, CD.jsx)("div", {
           className: "TexturePackName",
-          children: Fm
-        }), !ym && Dm && (0, bm.jsx)("div", {
+          children: SD
+        }), !uD && jD && (0, CD.jsx)("div", {
           className: "TexturePackAuthor",
-          children: Dm
+          children: jD
         })]
       })
     }
   },
-  8750: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => gm,
-      f: () => nm,
-      i: () => Om
+  8808: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => vD,
+      f: () => TD,
+      h: () => kD
     });
-    var am = Qm(8753);
-    const Xm = [mm => mm.strict ? "strict" : "nonStrict", mm => mm.program];
+    var cD = aD(8816);
+    const mD = [DD => DD.strict ? "strict" : "nonStrict", DD => DD.program];
 
-    function Om(mm, xm) {
-      let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const am = {};
-      for (const Xm in Qm) am[Xm] = `\0${Xm}\0`;
-      return mm(xm, am).replace(/\0(\w+)\0/g, ((mm, xm) => Qm[xm]))
+    function kD(DD, ED) {
+      let aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const cD = {};
+      for (const mD in aD) cD[mD] = `\0${mD}\0`;
+      return DD(ED, cD).replace(/\0(\w+)\0/g, ((DD, ED) => aD[ED]))
     }
 
-    function nm(mm) {
-      return null === mm.file ? null : mm.line > 0 ? `${mm.file}:${mm.line}` : mm.file
+    function TD(DD) {
+      return null === DD.file ? null : DD.line > 0 ? `${DD.file}:${DD.line}` : DD.file
     }
 
-    function gm(mm) {
-      const xm = new Map(mm.map((mm => [Ym(mm).join("."), mm])));
-      if (0 === xm.size) return [];
-      const Qm = Km([...xm.values()]);
-      return 0 === Qm[0].length ? [] : Qm
+    function vD(DD) {
+      const ED = new Map(DD.map((DD => [nD(DD).join("."), DD])));
+      if (0 === ED.size) return [];
+      const aD = ID([...ED.values()]);
+      return 0 === aD[0].length ? [] : aD
     }
 
-    function Ym(mm) {
-      return Xm.map((xm => xm(mm)))
+    function nD(DD) {
+      return mD.map((ED => ED(DD)))
     }
-    const cm = Xm.map((mm => new Set(am.f.map(mm)).size));
+    const sD = mD.map((DD => new Set(cD.e.map(DD)).size));
 
-    function Km(mm) {
-      const xm = Xm.map((xm => new Set(mm.map(xm)))),
-        Qm = xm.reduce(((mm, xm) => mm * xm.size), 1),
-        am = xm.every(((mm, xm) => 1 === mm.size || mm.size === cm[xm]));
-      if (Qm === mm.length && am) return [Xm.filter(((mm, Qm) => 1 === xm[Qm].size)).map((xm => xm(mm[0])))];
-      let Om = null;
-      for (let nm = 0; nm < Xm.length; nm++) {
-        if (1 === xm[nm].size) continue;
-        const Qm = ym(mm, Xm[nm]).flatMap(Km);
-        (null === Om || Qm.length < Om.length) && (Om = Qm)
+    function ID(DD) {
+      const ED = mD.map((ED => new Set(DD.map(ED)))),
+        aD = ED.reduce(((DD, ED) => DD * ED.size), 1),
+        cD = ED.every(((DD, ED) => 1 === DD.size || DD.size === sD[ED]));
+      if (aD === DD.length && cD) return [mD.filter(((DD, aD) => 1 === ED[aD].size)).map((ED => ED(DD[0])))];
+      let kD = null;
+      for (let TD = 0; TD < mD.length; TD++) {
+        if (1 === ED[TD].size) continue;
+        const aD = uD(DD, mD[TD]).flatMap(ID);
+        (null === kD || aD.length < kD.length) && (kD = aD)
       }
-      return Om
+      return kD
     }
 
-    function ym(mm, xm) {
-      const Qm = new Map;
-      for (const Xm of mm) {
-        var am;
-        const mm = xm(Xm);
-        Qm.set(mm, [...null !== (am = Qm.get(mm)) && void 0 !== am ? am : [], Xm])
+    function uD(DD, ED) {
+      const aD = new Map;
+      for (const mD of DD) {
+        var cD;
+        const DD = ED(mD);
+        aD.set(DD, [...null !== (cD = aD.get(DD)) && void 0 !== cD ? cD : [], mD])
       }
-      return [...Qm.values()]
+      return [...aD.values()]
     }
   },
-  55474: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      runClientGameMessage: () => Bm
+  55901: (DD, ED, aD) => {
+    aD.r(ED), aD.d(ED, {
+      runClientGameMessage: () => LD
     });
-    var am = Qm(4201),
-      Xm = Qm(127),
-      Om = Qm(4226),
-      nm = Qm(1747),
-      gm = Qm(39372),
-      Ym = Qm(8710),
-      cm = Qm(1349),
-      Km = Qm.n(cm),
-      ym = Qm(54),
-      em = Qm(1805),
-      Fm = Qm(1934),
-      bm = Qm(135),
-      Vm = Qm(1469),
-      Dm = Qm(1835),
-      um = Qm(1523),
-      Pm = Qm(1577),
-      tm = Qm(1375);
+    var cD = aD(4174),
+      mD = aD(144),
+      kD = aD(4202),
+      TD = aD(1815),
+      vD = aD(39696),
+      nD = aD(8762),
+      sD = aD(1399),
+      ID = aD.n(sD),
+      uD = aD(70),
+      yD = aD(1870),
+      SD = aD(2012),
+      CD = aD(148),
+      FD = aD(1522),
+      jD = aD(1911),
+      VD = aD(1583),
+      eD = aD(1642),
+      bD = aD(1435);
 
-    function Jm(mm) {
+    function WD(DD) {
       let {
-        onFilePicked: xm
-      } = mm;
+        onFilePicked: ED
+      } = DD;
       const {
-        t: Qm
-      } = (0, Vm.A)(), [am, Xm] = (0, ym.useState)(null), {
-        getRootProps: Om,
-        getInputProps: nm,
-        isDragActive: gm
-      } = (0, Ym.c)({
-        onDrop: mm => {
-          mm.length > 0 && Xm(mm[0])
+        t: aD
+      } = (0, FD.H)(), [cD, mD] = (0, uD.useState)(null), {
+        getRootProps: kD,
+        getInputProps: TD,
+        isDragActive: vD
+      } = (0, nD.b)({
+        onDrop: DD => {
+          DD.length > 0 && mD(DD[0])
         },
         useFsAccessApi: !1
-      }), cm = am && am.size > 1024 * bm.yc;
-      return (0, tm.jsxs)("div", {
+      }), sD = cD && cD.size > 1024 * CD.Ic;
+      return (0, bD.jsxs)("div", {
         className: "SchematicUploadContainer",
-        children: [(0, tm.jsxs)("div", {
-          ...Om({
-            className: Km()("SchematicUpload", {
-              ActiveDrag: gm
+        children: [(0, bD.jsxs)("div", {
+          ...kD({
+            className: ID()("SchematicUpload", {
+              ActiveDrag: vD
             })
           }),
-          children: [(0, tm.jsx)("input", {
-            ...nm({
+          children: [(0, bD.jsx)("input", {
+            ...TD({
               accept: ".bloxdschem"
             })
-          }), !gm && am ? (0, tm.jsxs)(tm.Fragment, {
-            children: [(0, tm.jsx)("div", {
-              className: Km()("SchematicUploadIcon", "Active", {
-                TooBig: cm
+          }), !vD && cD ? (0, bD.jsxs)(bD.Fragment, {
+            children: [(0, bD.jsx)("div", {
+              className: ID()("SchematicUploadIcon", "Active", {
+                TooBig: sD
               }),
-              children: (0, tm.jsx)(Dm.d, {
+              children: (0, bD.jsx)(jD.e, {
                 name: "file-lines"
               })
-            }), (0, tm.jsx)("div", {
+            }), (0, bD.jsx)("div", {
               className: "SchematicUploadInstructions Active",
-              children: am.name
+              children: cD.name
             })]
-          }) : (0, tm.jsxs)(tm.Fragment, {
-            children: [(0, tm.jsx)("div", {
+          }) : (0, bD.jsxs)(bD.Fragment, {
+            children: [(0, bD.jsx)("div", {
               className: "SchematicUploadIcon",
-              children: (0, tm.jsx)(Dm.d, {
+              children: (0, bD.jsx)(jD.e, {
                 name: "up-from-bracket"
               })
-            }), (0, tm.jsx)("div", {
+            }), (0, bD.jsx)("div", {
               className: "SchematicUploadInstructions",
-              children: Qm("worldBuilder:dragAFileHere")
+              children: aD("worldBuilder:dragAFileHere")
             })]
           })]
-        }), (0, tm.jsx)(Fm.l, {
-          disabled: cm || !am,
+        }), (0, bD.jsx)(SD.m, {
+          disabled: sD || !cD,
           className: "SchematicUploadButton",
           onClick: () => {
-            !cm && am && xm(am)
+            !sD && cD && ED(cD)
           },
-          children: cm ? Qm("worldBuilder:fileTooBig", {
-            maxSizeKb: bm.yc
-          }) : Qm("worldBuilder:upload")
+          children: sD ? aD("worldBuilder:fileTooBig", {
+            maxSizeKb: CD.Ic
+          }) : aD("worldBuilder:upload")
         })]
       })
     }
 
-    function Am(mm) {
+    function wD(DD) {
       let {
-        ownedSchematics: xm,
-        onClose: Qm,
-        onChosenPreset: am,
-        onChosenFile: Xm
-      } = mm;
+        ownedSchematics: ED,
+        onClose: aD,
+        onChosenPreset: cD,
+        onChosenFile: mD
+      } = DD;
       const {
-        t: Om
-      } = (0, Vm.A)();
-      return (0, tm.jsxs)(tm.Fragment, {
-        children: [(0, tm.jsx)(Pm.c, {
+        t: kD
+      } = (0, FD.H)();
+      return (0, bD.jsxs)(bD.Fragment, {
+        children: [(0, bD.jsx)(eD.e, {
           role: "heading",
           "aria-level": 1,
-          children: Om("worldBuilder:loadSchematic")
-        }), (0, tm.jsxs)("div", {
+          children: kD("worldBuilder:loadSchematic")
+        }), (0, bD.jsxs)("div", {
           className: "SchematicPopupBody",
-          children: [(0, tm.jsx)("h2", {
+          children: [(0, bD.jsx)("h2", {
             className: "SchematicPopupSubtitle",
-            children: Om("worldBuilder:chooseOneOfYourSchematics")
-          }), (0, tm.jsx)(um.e, {
+            children: kD("worldBuilder:chooseOneOfYourSchematics")
+          }), (0, bD.jsx)(VD.c, {
             level: 2,
             className: "SchematicPopupSchematicListContainer",
-            children: (0, tm.jsx)(gm.e, {
-              schematics: xm,
-              onSchematicPicked: mm => {
-                am(mm.schematicId), Qm()
+            children: (0, bD.jsx)(vD.c, {
+              schematics: ED,
+              onSchematicPicked: DD => {
+                cD(DD.schematicId), aD()
               },
               loading: !1,
               disableAutoExport: !0
             })
-          }), (0, tm.jsx)("h2", {
+          }), (0, bD.jsx)("h2", {
             className: "SchematicPopupSubtitle",
-            children: Om("worldBuilder:uploadNewSchematic")
-          }), (0, tm.jsx)(Jm, {
-            onFilePicked: async mm => {
+            children: kD("worldBuilder:uploadNewSchematic")
+          }), (0, bD.jsx)(WD, {
+            onFilePicked: async DD => {
               try {
-                await Xm(mm)
-              } catch (xm) {
-                console.warn("Schematic upload failed", xm)
+                await mD(DD)
+              } catch (ED) {
+                console.warn("Schematic upload failed", ED)
               } finally {
-                Qm()
+                aD()
               }
             }
           })]
         })]
       })
     }
-    var Zm = Qm(8655),
-      km = Qm(2307),
-      om = Qm(7469),
-      Sm = Qm(715);
+    var MD = aD(8705),
+      AD = aD(2361),
+      PD = aD(7544),
+      ND = aD(715);
 
-    function Tm(mm) {
-      var xm;
+    function GD(DD) {
+      var ED;
       let {
-        ownedSchematics: Qm,
-        onClose: am,
-        onChosenEdit: Xm,
-        onChosenNew: Om,
-        onChosenDownload: nm
-      } = mm;
+        ownedSchematics: aD,
+        onClose: cD,
+        onChosenEdit: mD,
+        onChosenNew: kD,
+        onChosenDownload: TD
+      } = DD;
       const {
-        t: Ym
-      } = (0, Vm.A)(), [cm, Km] = (0, ym.useState)("choose"), [em, bm] = (0, ym.useState)(null), [Dm, Jm] = (0, ym.useState)(null);
-      return (0, tm.jsxs)(tm.Fragment, {
-        children: [(0, tm.jsx)(Pm.c, {
+        t: nD
+      } = (0, FD.H)(), [sD, ID] = (0, uD.useState)("choose"), [yD, CD] = (0, uD.useState)(null), [jD, WD] = (0, uD.useState)(null);
+      return (0, bD.jsxs)(bD.Fragment, {
+        children: [(0, bD.jsx)(eD.e, {
           role: "heading",
           "aria-level": 1,
-          children: Ym("worldBuilder:saveSchematic")
-        }), (0, tm.jsxs)("div", {
+          children: nD("worldBuilder:saveSchematic")
+        }), (0, bD.jsxs)("div", {
           className: "SchematicPopupBody",
-          children: ["choose" === cm && (0, tm.jsxs)(tm.Fragment, {
-            children: [(0, tm.jsx)("h2", {
+          children: ["choose" === sD && (0, bD.jsxs)(bD.Fragment, {
+            children: [(0, bD.jsx)("h2", {
               className: "SchematicPopupSubtitle",
-              children: Ym("worldBuilder:overwriteOneOfYourSchematics")
-            }), (0, tm.jsx)(um.e, {
+              children: nD("worldBuilder:overwriteOneOfYourSchematics")
+            }), (0, bD.jsx)(VD.c, {
               level: 2,
               className: "SchematicPopupSchematicListContainer",
-              children: (0, tm.jsx)(gm.e, {
-                schematics: Qm,
-                onSchematicPicked: mm => {
-                  bm(mm.schematicId), Jm("existing"), Km("save")
+              children: (0, bD.jsx)(vD.c, {
+                schematics: aD,
+                onSchematicPicked: DD => {
+                  CD(DD.schematicId), WD("existing"), ID("save")
                 },
                 loading: !1,
                 disableAutoExport: !1
               })
-            }), (0, tm.jsx)("h2", {
+            }), (0, bD.jsx)("h2", {
               className: "SchematicPopupSubtitle",
-              children: Ym("general:otherOptions")
-            }), (0, tm.jsxs)("div", {
+              children: nD("general:otherOptions")
+            }), (0, bD.jsxs)("div", {
               className: "OtherOptions",
-              children: [(0, tm.jsx)(Fm.l, {
+              children: [(0, bD.jsx)(SD.m, {
                 className: "ChooseUploadSchematicButton",
                 onClick: () => {
-                  Jm("new"), Km("save")
+                  WD("new"), ID("save")
                 },
-                children: Ym("worldBuilder:saveAsNewSchematic")
-              }), (0, tm.jsx)(Fm.f, {
+                children: nD("worldBuilder:saveAsNewSchematic")
+              }), (0, bD.jsx)(SD.h, {
                 className: "ChooseUploadSchematicButton",
                 onClick: () => {
-                  Jm("file"), Km("save")
+                  WD("file"), ID("save")
                 },
-                children: Ym("worldBuilder:downloadSchematic")
+                children: nD("worldBuilder:downloadSchematic")
               })]
             })]
-          }), "choose" !== cm && (0, tm.jsx)(rm, {
-            type: Dm,
-            ownedSchematics: Qm,
-            onSubmit: (mm, xm, Qm) => {
-              "file" === Dm ? nm(xm, mm) : "new" === Dm ? Om(xm, Qm, mm) : Xm(em, xm, Qm, mm), am()
+          }), "choose" !== sD && (0, bD.jsx)(tD, {
+            type: jD,
+            ownedSchematics: aD,
+            onSubmit: (DD, ED, aD) => {
+              "file" === jD ? TD(ED, DD) : "new" === jD ? kD(ED, aD, DD) : mD(yD, ED, aD, DD), cD()
             },
             onBack: () => {
-              Km("choose")
+              ID("choose")
             },
-            prepopName: "existing" === Dm ? null === (xm = Qm.find((mm => mm.schematicId === em))) || void 0 === xm ? void 0 : xm.name : null
+            prepopName: "existing" === jD ? null === (ED = aD.find((DD => DD.schematicId === yD))) || void 0 === ED ? void 0 : ED.name : null
           })]
         })]
       })
     }
 
-    function rm(mm) {
+    function tD(DD) {
       let {
-        type: xm,
-        prepopName: Qm,
-        ownedSchematics: am,
-        onSubmit: Xm,
-        onBack: Om
-      } = mm;
+        type: ED,
+        prepopName: aD,
+        ownedSchematics: cD,
+        onSubmit: mD,
+        onBack: kD
+      } = DD;
       const {
-        t: nm
-      } = (0, Vm.A)(), [gm, Ym] = (0, ym.useState)(""), [cm, em] = (0, ym.useState)(""), [bm, Dm] = (0, ym.useState)(null), [um, Pm] = (0, ym.useState)(!0), Jm = mm => {
-        var Xm;
-        mm = null !== (Xm = mm) && void 0 !== Xm ? Xm : gm;
-        const Om = (0, Sm.ib)(mm, "new" === xm || "existing" === xm && mm !== Qm);
-        return Om ? (Dm(nm(Om.translationKey, Om.params)), !1) : "new" === xm && am.find((xm => xm.name === mm)) ? (Dm(nm("worldBuilder:schematicAlreadyExists")), !1) : (Dm(null), !0)
+        t: TD
+      } = (0, FD.H)(), [vD, nD] = (0, uD.useState)(""), [sD, yD] = (0, uD.useState)(""), [CD, jD] = (0, uD.useState)(null), [VD, eD] = (0, uD.useState)(!0), WD = DD => {
+        var mD;
+        DD = null !== (mD = DD) && void 0 !== mD ? mD : vD;
+        const kD = (0, ND.jb)(DD, "new" === ED || "existing" === ED && DD !== aD);
+        return kD ? (jD(TD(kD.translationKey, kD.params)), !1) : "new" === ED && cD.find((ED => ED.name === DD)) ? (jD(TD("worldBuilder:schematicAlreadyExists")), !1) : (jD(null), !0)
       };
-      return (0, tm.jsxs)("div", {
+      return (0, bD.jsxs)("div", {
         className: "SaveSchematicWindow",
-        children: [(0, tm.jsx)("h2", {
+        children: [(0, bD.jsx)("h2", {
           className: "SchematicPopupSubtitle",
-          children: nm("general:name")
-        }), (0, tm.jsx)(km.b, {
-          className: Km()("SaveSchematicName", {
-            Error: bm
+          children: TD("general:name")
+        }), (0, bD.jsx)(AD.c, {
+          className: ID()("SaveSchematicName", {
+            Error: CD
           }),
-          forcedText: Qm,
-          onValueChange: mm => {
-            Ym(mm), Jm(mm)
+          forcedText: aD,
+          onValueChange: DD => {
+            nD(DD), WD(DD)
           },
-          placeholderText: nm("worldBuilder:schematicNamePlaceholder"),
-          maxLength: Sm.Y
-        }), (0, tm.jsx)("h2", {
-          className: Km()("SaveSchematicError", {
-            Hidden: !bm
+          placeholderText: TD("worldBuilder:schematicNamePlaceholder"),
+          maxLength: ND.bb
+        }), (0, bD.jsx)("h2", {
+          className: ID()("SaveSchematicError", {
+            Hidden: !CD
           }),
-          children: bm
-        }), (0, tm.jsx)("h2", {
-          className: Km()("SchematicPopupSubtitle", {
-            Hidden: "file" === xm
+          children: CD
+        }), (0, bD.jsx)("h2", {
+          className: ID()("SchematicPopupSubtitle", {
+            Hidden: "file" === ED
           }),
-          children: nm("general:description")
-        }), (0, tm.jsx)(km.b, {
-          className: Km()("SaveSchematicDescription", {
-            Hidden: "file" === xm
+          children: TD("general:description")
+        }), (0, bD.jsx)(AD.c, {
+          className: ID()("SaveSchematicDescription", {
+            Hidden: "file" === ED
           }),
-          onValueChange: em,
-          placeholderText: nm("worldBuilder:schematicDescriptionPlaceholder"),
-          maxLength: Sm.X,
+          onValueChange: yD,
+          placeholderText: TD("worldBuilder:schematicDescriptionPlaceholder"),
+          maxLength: ND.Z,
           useTextarea: !0
-        }), (0, tm.jsxs)("div", {
-          className: Km()("SaveSchematicCheckboxContainer", {
-            WarningBorder: "existing" === xm
+        }), (0, bD.jsxs)("div", {
+          className: ID()("SaveSchematicCheckboxContainer", {
+            WarningBorder: "existing" === ED
           }),
-          children: [(0, tm.jsx)(om.c, {
-            checked: um,
-            onChange: mm => {
-              Pm(mm.target.checked)
+          children: [(0, bD.jsx)(PD.d, {
+            checked: VD,
+            onChange: DD => {
+              eD(DD.target.checked)
             },
             disabled: !1,
             className: "SaveSchematicCheckbox"
-          }), (0, tm.jsx)("h1", {
+          }), (0, bD.jsx)("h1", {
             className: "SchematicPopupSubtitle",
-            children: nm("existing" === xm ? "worldBuilder:overwriteLobbyCode" : "worldBuilder:includeLobbyCode")
+            children: TD("existing" === ED ? "worldBuilder:overwriteLobbyCode" : "worldBuilder:includeLobbyCode")
           })]
-        }), "existing" === xm && (0, tm.jsx)("div", {
+        }), "existing" === ED && (0, bD.jsx)("div", {
           className: "SaveSchematicLobbyCodeWarning",
-          children: nm("worldBuilder:lobbyCodeWarning")
-        }), (0, tm.jsxs)("div", {
+          children: TD("worldBuilder:lobbyCodeWarning")
+        }), (0, bD.jsxs)("div", {
           className: "SaveSchematicButtons",
-          children: [(0, tm.jsx)(Fm.l, {
+          children: [(0, bD.jsx)(SD.m, {
             className: "SaveSchematicButton",
             onClick: () => {
-              Jm() && Xm(um, gm, cm)
+              WD() && mD(VD, vD, sD)
             },
-            children: nm("file" === xm ? "general:download" : "general:save")
-          }), (0, tm.jsx)(Fm.T, {
+            children: TD("file" === ED ? "general:download" : "general:save")
+          }), (0, bD.jsx)(SD.R, {
             className: "SaveSchematicButton",
-            onClick: Om,
-            children: nm("general:cancel")
+            onClick: kD,
+            children: TD("general:cancel")
           })]
         })]
       })
     }
-    var dm = Qm(1994),
-      sm = Qm(1501),
-      Gm = Qm(1397);
-    async function fm(mm) {
-      var xm;
-      let Qm;
+    var KD = aD(2062),
+      HD = aD(1559),
+      QD = aD(1456);
+    async function rD(DD) {
+      var ED;
+      let aD;
       try {
-        const xm = await Gm.userContextManager.getCurrentUserContext();
-        Qm = await dm.b.makeSocialApiRequest("/social/get-custom-game-live-counts", xm, {
-          schematicId: mm
+        const ED = await QD.userContextManager.getCurrentUserContext();
+        aD = await KD.b.makeSocialApiRequest("/social/get-custom-game-live-counts", ED, {
+          schematicId: DD
         })
-      } catch (Om) {
-        return console.warn("Couldn't count a custom game's players before saving over it", Om), !0
+      } catch (kD) {
+        return console.warn("Couldn't count a custom game's players before saving over it", kD), !0
       }
-      if (!((null === (xm = Qm) || void 0 === xm ? void 0 : xm.players) >= 1)) return !0;
-      const am = function(mm) {
+      if (!((null === (ED = aD) || void 0 === ED ? void 0 : ED.players) >= 1)) return !0;
+      const cD = function(DD) {
           let {
-            lobbies: xm,
-            players: Qm
-          } = mm;
-          return xm > 1 ? "worldBuilder:gameUpdateRestartsLobbies" : Qm > 1 ? "worldBuilder:gameUpdateRestartsOneLobby" : "worldBuilder:gameUpdateRestartsOneLobbyOnePlayer"
-        }(Qm),
-        Xm = (0, Vm.n)(sm.g.get().getCurrentLanguageCode(), am);
-      return !0 === await em.NotificationProvider.showPromptPopup({
+            lobbies: ED,
+            players: aD
+          } = DD;
+          return ED > 1 ? "worldBuilder:gameUpdateRestartsLobbies" : aD > 1 ? "worldBuilder:gameUpdateRestartsOneLobby" : "worldBuilder:gameUpdateRestartsOneLobbyOnePlayer"
+        }(aD),
+        mD = (0, FD.p)(HD.g.get().getCurrentLanguageCode(), cD);
+      return !0 === await yD.NotificationProvider.showPromptPopup({
         icon: "rocket-launch",
-        title: am,
+        title: cD,
         textOpts: {
           title: {
-            lobbies: Qm.lobbies.toLocaleString(Xm),
-            players: Qm.players.toLocaleString(Xm)
+            lobbies: aD.lobbies.toLocaleString(mD),
+            players: aD.players.toLocaleString(mD)
           }
         },
         confirmText: "general:save",
@@ -921,281 +921,281 @@ export const modules = {
         middleScreenPopupContainerClassName: "GameUpdatePrompt"
       }).getResult()
     }
-    var hm = Qm(2695),
-      Um = Qm(1485),
-      Nm = Qm(2403),
-      wm = Qm(42900);
-    let Im = null;
+    var qD = aD(2772),
+      BD = aD(1530),
+      JD = aD(2478),
+      RD = aD(43250);
+    let XD = null;
 
-    function Em(mm) {
-      hm.gameBridge.send("sendChatMessage", {
-        DK: `//export ${mm}`,
+    function oD(DD) {
+      qD.gameBridge.send("sendChatMessage", {
+        eu: `//export ${DD}`,
         channelName: null
       })
     }
 
-    function Bm(mm, xm) {
-      if ("devDownloadJson" !== mm) ! function(mm, xm) {
-        const Qm = Um.clientSideServerUrls.getHttpUrlFromWebSocketUrl((0, nm.e)().websocketUrl);
-        let Ym = !1;
-        const cm = async (mm, xm) => {
-          if (Ym) return;
-          Ym = !0;
+    function LD(DD, ED) {
+      if ("devDownloadJson" !== DD) ! function(DD, ED) {
+        const aD = BD.clientSideServerUrls.getHttpUrlFromWebSocketUrl((0, TD.e)().websocketUrl);
+        let nD = !1;
+        const sD = async (DD, ED) => {
+          if (nD) return;
+          nD = !0;
           const {
-            gameNameWithVariation: am,
-            lobbyName: Xm
-          } = (0, nm.e)(), gm = {
-            gameNameWithVariation: am,
-            lobbyName: Xm
+            gameNameWithVariation: cD,
+            lobbyName: mD
+          } = (0, TD.e)(), vD = {
+            gameNameWithVariation: cD,
+            lobbyName: mD
           };
-          return await (0, Gm.postJsonWithMetricsCookiesAndJsonResponse)(`${Qm}/schematic/${mm}`, Om.n[mm].toBuffer({
-            ...gm,
-            ...xm
+          return await (0, QD.postJsonWithMetricsCookiesAndJsonResponse)(`${aD}/schematic/${DD}`, kD.m[DD].toBuffer({
+            ...vD,
+            ...ED
           }), {
             retries: 1
           })
         };
-        if ("Plugin|WorldBuilder|SaveSchematic" === mm) {
-          let mm = !1;
-          ! function(mm) {
+        if ("Plugin|WorldBuilder|SaveSchematic" === DD) {
+          let DD = !1;
+          ! function(DD) {
             let {
-              ownedSchematics: xm,
-              onChosenDownload: Qm,
-              onChosenEdit: am,
-              onChosenNew: Xm,
-              onClose: Om
-            } = mm;
-            em.NotificationProvider.showCustomPopup({
-              body: mm => (0, tm.jsx)(Tm, {
-                ownedSchematics: xm,
-                onChosenDownload: Qm,
-                onChosenEdit: am,
-                onChosenNew: Xm,
-                onClose: mm
+              ownedSchematics: ED,
+              onChosenDownload: aD,
+              onChosenEdit: cD,
+              onChosenNew: mD,
+              onClose: kD
+            } = DD;
+            yD.NotificationProvider.showCustomPopup({
+              body: DD => (0, bD.jsx)(GD, {
+                ownedSchematics: ED,
+                onChosenDownload: aD,
+                onChosenEdit: cD,
+                onChosenNew: mD,
+                onClose: DD
               }),
               middleScreenPopupClassName: "SchematicPopup",
-              onClose: Om,
+              onClose: kD,
               unlockPointerKey: "schematicSaverPopup"
             })
           }({
-            ownedSchematics: xm,
-            onChosenDownload: (mm, xm) => {
-              cm("download-schematic", {
-                name: mm,
-                includeLobbyCode: xm
-              }).then((xm => {
+            ownedSchematics: ED,
+            onChosenDownload: (DD, ED) => {
+              sD("download-schematic", {
+                name: DD,
+                includeLobbyCode: ED
+              }).then((ED => {
                 let {
                   buffer: {
-                    data: Qm
+                    data: aD
                   }
-                } = xm;
-                const Xm = am.CK.from(Qm);
-                (0, Nm.downloadBlob)(new Blob([Xm], {
+                } = ED;
+                const mD = cD.du.from(aD);
+                (0, JD.downloadBlob)(new Blob([mD], {
                   type: "application/octet-stream"
-                }), `${mm}.bloxdschem`)
+                }), `${DD}.bloxdschem`)
               }))
             },
             onClose: () => {
-              if (mm) return;
-              cm("cancel", {})
+              if (DD) return;
+              sD("cancel", {})
             },
-            onChosenEdit: (xm, Qm, am, Xm) => {
-              const Om = {
-                schematicId: xm,
-                name: Qm,
-                description: am,
-                includeLobbyCode: Xm
+            onChosenEdit: (ED, aD, cD, mD) => {
+              const kD = {
+                schematicId: ED,
+                name: aD,
+                description: cD,
+                includeLobbyCode: mD
               };
-              mm = !0, fm(xm).then((mm => {
-                if (mm) cm("save-to-profile", Om);
+              DD = !0, rD(ED).then((DD => {
+                if (DD) sD("save-to-profile", kD);
                 else {
-                  cm("cancel", {})
+                  sD("cancel", {})
                 }
               }))
             },
-            onChosenNew: (mm, xm, Qm) => {
-              cm("save-to-profile", {
+            onChosenNew: (DD, ED, aD) => {
+              sD("save-to-profile", {
                 schematicId: null,
-                name: mm,
-                description: xm,
-                includeLobbyCode: Qm
+                name: DD,
+                description: ED,
+                includeLobbyCode: aD
               })
             }
           })
-        } else if ("Plugin|WorldBuilder|LoadSchematic" === mm) ! function(mm) {
+        } else if ("Plugin|WorldBuilder|LoadSchematic" === DD) ! function(DD) {
           let {
-            ownedSchematics: xm,
-            onChosenFile: Qm,
-            onChosenPreset: am,
-            onClose: Xm
-          } = mm;
-          em.NotificationProvider.showCustomPopup({
-            body: mm => (0, tm.jsx)(Am, {
-              ownedSchematics: xm,
-              onChosenFile: Qm,
-              onChosenPreset: am,
-              onClose: mm
+            ownedSchematics: ED,
+            onChosenFile: aD,
+            onChosenPreset: cD,
+            onClose: mD
+          } = DD;
+          yD.NotificationProvider.showCustomPopup({
+            body: DD => (0, bD.jsx)(wD, {
+              ownedSchematics: ED,
+              onChosenFile: aD,
+              onChosenPreset: cD,
+              onClose: DD
             }),
             middleScreenPopupClassName: "SchematicPopup",
-            onClose: Xm,
+            onClose: mD,
             unlockPointerKey: "schematicLoaderPopup"
           })
         }({
-          ownedSchematics: xm,
-          onChosenFile: async mm => {
-            const xm = am.CK.from(await mm.arrayBuffer()),
+          ownedSchematics: ED,
+          onChosenFile: async DD => {
+            const ED = cD.du.from(await DD.arrayBuffer()),
               {
-                gameNameWithVariation: Xm,
-                lobbyName: gm
-              } = (0, nm.e)();
-            await (0, Gm.postBinaryWithMetricsCookiesAndCustomResponse)(`${Qm}/schematic/upload-schematic`, Om.n["upload-schematic"].toBuffer({
-              gameNameWithVariation: Xm,
-              lobbyName: gm,
-              schematic: xm
+                gameNameWithVariation: mD,
+                lobbyName: vD
+              } = (0, TD.e)();
+            await (0, QD.postBinaryWithMetricsCookiesAndCustomResponse)(`${aD}/schematic/upload-schematic`, kD.m["upload-schematic"].toBuffer({
+              gameNameWithVariation: mD,
+              lobbyName: vD,
+              schematic: ED
             }), {
               retries: 1
-            }, Gm.HttpPayloadType.json)
+            }, QD.HttpPayloadType.json)
           },
-          onChosenPreset: mm => {
-            cm("load-from-profile", {
-              schematicId: mm
+          onChosenPreset: DD => {
+            sD("load-from-profile", {
+              schematicId: DD
             })
           },
           onClose: () => {
-            cm("cancel", {})
+            sD("cancel", {})
           }
         });
-        else if ("Plugin|WorldBuilder|ListSchematics" === mm)(0, gm.i)({
-          ownedSchematics: Array.isArray(xm) ? xm : xm.schematics,
-          currentWorldSchematicId: Array.isArray(xm) ? null : xm.currentWorldSchematicId,
+        else if ("Plugin|WorldBuilder|ListSchematics" === DD)(0, vD.g)({
+          ownedSchematics: Array.isArray(ED) ? ED : ED.schematics,
+          currentWorldSchematicId: Array.isArray(ED) ? null : ED.currentWorldSchematicId,
           onClose: () => {
-            cm("cancel", {})
+            sD("cancel", {})
           }
         });
-        else if ("Plugin|WorldBuilder|ExportWorld" === mm) {
-          var Km;
-          const mm = null !== (Km = xm.schematic) && void 0 !== Km ? Km : xm;
-          (0, Zm.k)({
-            schematic: mm,
-            inSourceWorld: mm.schematicId === xm.currentWorldSchematicId,
-            presetGameCategory: (0, wm.k)(),
+        else if ("Plugin|WorldBuilder|ExportWorld" === DD) {
+          var ID;
+          const DD = null !== (ID = ED.schematic) && void 0 !== ID ? ID : ED;
+          (0, MD.j)({
+            schematic: DD,
+            inSourceWorld: DD.schematicId === ED.currentWorldSchematicId,
+            presetGameCategory: (0, RD.o)(),
             onClose: () => {
-              cm("cancel", {})
+              sD("cancel", {})
             }
           })
-        } else if ("Plugin|WorldBuilder|ConfirmGameUpdate" === mm) {
-          var ym;
-          if (!Array.isArray(xm) || "string" !== typeof xm[0] || "string" !== typeof xm[1]) return;
-          const [mm, Qm] = xm;
-          if ((null === (ym = Im) || void 0 === ym ? void 0 : ym.token) === Qm) return void(null !== Im.answer && Em(Im.answer));
-          const am = {
-            token: Qm,
+        } else if ("Plugin|WorldBuilder|ConfirmGameUpdate" === DD) {
+          var uD;
+          if (!Array.isArray(ED) || "string" !== typeof ED[0] || "string" !== typeof ED[1]) return;
+          const [DD, aD] = ED;
+          if ((null === (uD = XD) || void 0 === uD ? void 0 : uD.token) === aD) return void(null !== XD.answer && oD(XD.answer));
+          const cD = {
+            token: aD,
             answer: null
           };
-          Im = am, fm(mm).then((mm => {
-            am.answer = `${mm?Xm.j:Xm.i}${Qm}`, Em(am.answer)
+          XD = cD, rD(DD).then((DD => {
+            cD.answer = `${DD?mD.o:mD.n}${aD}`, oD(cD.answer)
           }))
-        } else console.error(`Unknown plugin message type ${mm}`)
-      }(mm, xm);
+        } else console.error(`Unknown plugin message type ${DD}`)
+      }(DD, ED);
       else {
-        const mm = JSON.stringify(xm.data, null, 2);
-        (0, Nm.downloadBlob)(new Blob([mm], {
+        const DD = JSON.stringify(ED.data, null, 2);
+        (0, JD.downloadBlob)(new Blob([DD], {
           type: "application/json"
-        }), xm.filename)
+        }), ED.filename)
       }
     }
   },
-  8780: (mm, xm, Qm) => {
-    function am(mm, xm) {
-      return nm(mm, xm)
+  8836: (DD, ED, aD) => {
+    function cD(DD, ED) {
+      return TD(DD, ED)
     }
 
-    function Xm(mm, xm) {
-      return nm(Om(mm), Om(xm))
+    function mD(DD, ED) {
+      return TD(kD(DD), kD(ED))
     }
 
-    function Om(mm) {
-      var xm, Qm, am, Xm, Om;
+    function kD(DD) {
+      var ED, aD, cD, mD, kD;
       return {
-        textureOverrides: null !== (xm = mm.textureOverrides) && void 0 !== xm ? xm : {},
-        modelOverrides: null !== (Qm = mm.modelOverrides) && void 0 !== Qm ? Qm : {},
-        skyBoxes: null !== (am = mm.skyBoxes) && void 0 !== am ? am : {},
-        customCss: null !== (Xm = mm.customCss) && void 0 !== Xm ? Xm : {
+        textureOverrides: null !== (ED = DD.textureOverrides) && void 0 !== ED ? ED : {},
+        modelOverrides: null !== (aD = DD.modelOverrides) && void 0 !== aD ? aD : {},
+        skyBoxes: null !== (cD = DD.skyBoxes) && void 0 !== cD ? cD : {},
+        customCss: null !== (mD = DD.customCss) && void 0 !== mD ? mD : {
           fontFaces: [],
           classStyles: {}
         },
-        animations: null !== (Om = mm.animations) && void 0 !== Om ? Om : {}
+        animations: null !== (kD = DD.animations) && void 0 !== kD ? kD : {}
       }
     }
 
-    function nm(mm, xm) {
-      if (mm === xm) return !0;
-      if ("object" !== typeof mm || "object" !== typeof xm || null === mm || null === xm || Array.isArray(mm) !== Array.isArray(xm)) return !1;
-      const Qm = mm,
-        am = xm,
-        Xm = Object.keys(Qm);
-      return Xm.length === Object.keys(am).length && Xm.every((mm => Object.prototype.hasOwnProperty.call(am, mm) && nm(Qm[mm], am[mm])))
+    function TD(DD, ED) {
+      if (DD === ED) return !0;
+      if ("object" !== typeof DD || "object" !== typeof ED || null === DD || null === ED || Array.isArray(DD) !== Array.isArray(ED)) return !1;
+      const aD = DD,
+        cD = ED,
+        mD = Object.keys(aD);
+      return mD.length === Object.keys(cD).length && mD.every((DD => Object.prototype.hasOwnProperty.call(cD, DD) && TD(aD[DD], cD[DD])))
     }
-    Qm.d(xm, {
-      e: () => Xm,
-      g: () => am
+    aD.d(ED, {
+      e: () => mD,
+      h: () => cD
     })
   },
-  8774: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => nm,
-      e: () => gm
+  8829: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => TD,
+      i: () => vD
     });
-    var am = Qm(3154),
-      Xm = Qm(8780);
-    let Om = null;
+    var cD = aD(3196),
+      mD = aD(8836);
+    let kD = null;
 
-    function nm(mm) {
-      Om = {
-        pack: mm.metaData.id === am.e ? null : mm
+    function TD(DD) {
+      kD = {
+        pack: DD.metaData.id === cD.d ? null : DD
       }
     }
 
-    function gm(mm) {
-      return !(null === Om || !(0, Xm.g)(Om.pack, mm)) && (Om = null, !0)
+    function vD(DD) {
+      return !(null === kD || !(0, mD.h)(kD.pack, DD)) && (kD = null, !0)
     }
   },
-  8682: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      C: () => Vm,
-      E: () => Om,
-      H: () => gm,
-      L: () => cm,
-      e: () => nm,
-      f: () => Xm,
-      j: () => ym,
-      m: () => em,
-      q: () => Dm,
-      s: () => Ym,
-      t: () => am,
-      x: () => Fm,
-      y: () => bm
+  8726: (DD, ED, aD) => {
+    aD.d(ED, {
+      A: () => FD,
+      D: () => kD,
+      E: () => vD,
+      H: () => sD,
+      c: () => TD,
+      g: () => mD,
+      j: () => uD,
+      m: () => yD,
+      p: () => jD,
+      q: () => nD,
+      s: () => cD,
+      v: () => SD,
+      z: () => CD
     });
-    const am = ["public", "unlisted", "private"],
-      Xm = {
+    const cD = ["public", "unlisted", "private"],
+      mD = {
         public: "Public",
         unlisted: "Unlisted",
         private: "Private"
       },
-      Om = 20,
-      nm = {
+      kD = 20,
+      TD = {
         adminLocked: "Lobby was locked by a Bloxd admin.",
         banned: "Banned from lobby.",
         private: "Lobby was locked by owner.",
         notWhitelisted: "Only players on this world's whitelist can join."
       },
-      gm = ["survival", "peaceful", "creative", "survivaladventure", "peacefuladventure", "spectator"],
-      Ym = ["default", "customSchematic"],
-      cm = ["default", "flat", "twoDimensions", "skyGrid", "customSchematic"],
-      Km = ["survival", "peaceful", "creative"],
-      ym = ["default", "flat", "twoDimensions", "skyGrid"],
-      em = ["dayNight", "fallDamage", "survivalGuns"],
-      Fm = {
+      vD = ["survival", "peaceful", "creative", "survivaladventure", "peacefuladventure", "spectator"],
+      nD = ["default", "customSchematic"],
+      sD = ["default", "flat", "twoDimensions", "skyGrid", "customSchematic"],
+      ID = ["survival", "peaceful", "creative"],
+      uD = ["default", "flat", "twoDimensions", "skyGrid"],
+      yD = ["dayNight", "fallDamage", "survivalGuns"],
+      SD = {
         defaultGamemode: "survival",
         mapType: "default",
         plugins: {
@@ -1205,15 +1205,15 @@ export const modules = {
         }
       };
 
-    function bm(mm) {
-      return Km.includes(mm)
+    function CD(DD) {
+      return ID.includes(DD)
     }
 
-    function Vm(mm) {
-      return ym.includes(mm)
+    function FD(DD) {
+      return uD.includes(DD)
     }
-    const Dm = ["global", "perLobby", "none"]
+    const jD = ["global", "perLobby", "none"]
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

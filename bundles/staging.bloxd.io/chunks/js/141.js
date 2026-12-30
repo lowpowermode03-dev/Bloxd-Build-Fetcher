@@ -1,514 +1,514 @@
 export const id = 141;
 export const ids = [141];
 export const modules = {
-  8632: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => em
+  8683: (DD, ED, aD) => {
+    aD.d(ED, {
+      d: () => yD
     });
-    var am = Qm(1349),
-      Xm = Qm.n(am),
-      Om = Qm(1835),
-      nm = Qm(1949),
-      gm = Qm(6055),
-      Ym = Qm(822),
-      cm = Qm(6025),
-      Km = Qm(7164),
-      ym = Qm(1375);
+    var cD = aD(1399),
+      mD = aD.n(cD),
+      kD = aD(1911),
+      TD = aD(2025),
+      vD = aD(6015),
+      nD = aD(806),
+      sD = aD(5988),
+      ID = aD(7240),
+      uD = aD(1435);
 
-    function em(mm) {
+    function yD(DD) {
       let {
-        game: xm,
-        defer: Qm = !1
-      } = mm;
-      const am = (0, Ym.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        em = (0, cm.f)(xm, am),
-        Fm = (0, gm.c)(em, {
-          defer: Qm
+        game: ED,
+        defer: aD = !1
+      } = DD;
+      const cD = (0, nD.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        yD = (0, sD.f)(ED, cD),
+        SD = (0, vD.h)(yD, {
+          defer: aD
         }),
-        bm = void 0 !== Fm.blurhash;
-      return (0, ym.jsxs)("div", {
+        CD = void 0 !== SD.blurhash;
+      return (0, uD.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [Fm.isLoading && !bm && (0, ym.jsx)(nm.c, {
+        children: [SD.isLoading && !CD && (0, uD.jsx)(TD.c, {
           loaderType: "Secondary"
-        }), !Fm.failed && (null !== Fm.src || bm) && (0, ym.jsx)("div", {
-          className: Xm()("SchematicImage", Km.j, {
-            SchematicImageFadeIn: Fm.fadeIn && !bm
+        }), !SD.failed && (null !== SD.src || CD) && (0, uD.jsx)("div", {
+          className: mD()("SchematicImage", ID.m, {
+            SchematicImageFadeIn: SD.fadeIn && !CD
           }),
-          style: (0, Km.g)(Fm),
-          children: (0, ym.jsx)(Km.c, {
-            image: Fm
+          style: (0, ID.i)(SD),
+          children: (0, uD.jsx)(ID.e, {
+            image: SD
           })
-        }), Fm.failed && (0, ym.jsx)("div", {
+        }), SD.failed && (0, uD.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, ym.jsx)(Om.d, {
+          children: (0, uD.jsx)(kD.e, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  10316: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => Vm,
-      h: () => ym,
-      j: () => bm,
-      l: () => Fm,
-      p: () => em
+  10404: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => FD,
+      d: () => uD,
+      e: () => CD,
+      f: () => SD,
+      j: () => yD
     });
-    Qm(10323);
-    var am = Qm(54),
-      Xm = Qm(2012),
-      Om = Qm(1469),
-      nm = Qm(1835),
-      gm = Qm(2007),
-      Ym = Qm(1394),
-      cm = Qm(10327),
-      Km = Qm(1375);
-    const ym = (0, am.createContext)(!1);
+    aD(10411);
+    var cD = aD(70),
+      mD = aD(2084),
+      kD = aD(1522),
+      TD = aD(1911),
+      vD = aD(2079),
+      nD = aD(1454),
+      sD = aD(10413),
+      ID = aD(1435);
+    const uD = (0, cD.createContext)(!1);
 
-    function em() {
-      return (0, am.useContext)(ym)
+    function yD() {
+      return (0, cD.useContext)(uD)
     }
 
-    function Fm() {
+    function SD() {
       const {
-        userContext: mm
-      } = (0, Ym.d)(), [xm] = (0, Xm.j)();
-      return xm.get(cm.n) === cm.k && mm.playerHasRank("developer")
+        userContext: DD
+      } = (0, nD.d)(), [ED] = (0, mD.i)();
+      return ED.get(sD.q) === sD.p && DD.playerHasRank("developer")
     }
 
-    function bm(mm) {
+    function CD(DD) {
       let {
-        to: xm
-      } = mm;
+        to: ED
+      } = DD;
       const {
-        t: Qm
-      } = (0, Om.A)();
-      return (0, Km.jsxs)(gm.LinkPreserveSearch, {
+        t: aD
+      } = (0, kD.H)();
+      return (0, ID.jsxs)(vD.LinkPreserveSearch, {
         className: "StudioMonetiseLink StudioMonetiseArrowLink",
-        to: xm,
-        children: [(0, Km.jsx)(nm.d, {
+        to: ED,
+        children: [(0, ID.jsx)(TD.e, {
           name: "eye"
-        }), Qm("creatorMonetise:viewAsCreator")]
+        }), aD("creatorMonetise:viewAsCreator")]
       })
     }
 
-    function Vm(mm) {
+    function FD(DD) {
       let {
-        name: xm,
-        exitTo: Qm,
-        tabTo: am
-      } = mm;
+        name: ED,
+        exitTo: aD,
+        tabTo: cD
+      } = DD;
       const {
-        t: Xm
-      } = (0, Om.A)(), [Ym, cm] = Xm("creatorMonetise:viewingAs", {
+        t: mD
+      } = (0, kD.H)(), [nD, sD] = mD("creatorMonetise:viewingAs", {
         name: "\x01"
       }).split("\x01");
-      return (0, Km.jsxs)("div", {
+      return (0, ID.jsxs)("div", {
         className: "CreatorViewBar",
-        children: [(0, Km.jsxs)("span", {
+        children: [(0, ID.jsxs)("span", {
           className: "CreatorViewBarText",
-          children: [(0, Km.jsx)(nm.d, {
+          children: [(0, ID.jsx)(TD.e, {
             name: "eye"
-          }), null === xm && Xm("creatorMonetise:viewingAsCreator"), null !== xm && (0, Km.jsxs)("span", {
-            children: [Ym, void 0 === am ? xm : (0, Km.jsx)(gm.LinkPreserveSearch, {
+          }), null === ED && mD("creatorMonetise:viewingAsCreator"), null !== ED && (0, ID.jsxs)("span", {
+            children: [nD, void 0 === cD ? ED : (0, ID.jsx)(vD.LinkPreserveSearch, {
               className: "StudioMonetiseLink",
-              to: am,
-              children: xm
-            }), cm]
+              to: cD,
+              children: ED
+            }), sD]
           })]
-        }), (0, Km.jsx)(gm.LinkPreserveSearch, {
+        }), (0, ID.jsx)(vD.LinkPreserveSearch, {
           className: "StudioMonetiseLink",
-          to: Qm,
-          children: Xm("creatorMonetise:viewingAsExit")
+          to: aD,
+          children: mD("creatorMonetise:viewingAsExit")
         })]
       })
     }
   },
-  10327: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => Ym,
-      f: () => gm,
-      j: () => cm,
-      k: () => nm,
-      n: () => Om
+  10413: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => nD,
+      i: () => vD,
+      m: () => sD,
+      p: () => TD,
+      q: () => kD
     });
-    var am = Qm(1319),
-      Xm = Qm(2033);
-    const Om = "viewAs",
-      nm = "creator";
+    var cD = aD(1366),
+      mD = aD(2108);
+    const kD = "viewAs",
+      TD = "creator";
 
-    function gm(mm) {
-      let xm = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      const Qm = (0, Xm.s)((0, am.e)(mm), "monetise");
-      return xm ? `${Qm}&${Om}=${nm}` : Qm
+    function vD(DD) {
+      let ED = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      const aD = (0, mD.r)((0, cD.d)(DD), "monetise");
+      return ED ? `${aD}&${kD}=${TD}` : aD
     }
 
-    function Ym(mm) {
-      let xm = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      const Qm = `${Xm.z.monetise}/${encodeURIComponent(mm)}`;
-      return xm ? `${Qm}?${Om}=${nm}` : Qm
+    function nD(DD) {
+      let ED = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      const aD = `${mD.u.monetise}/${encodeURIComponent(DD)}`;
+      return ED ? `${aD}?${kD}=${TD}` : aD
     }
-    const cm = "/docs/how-to-monetise-your-game"
+    const sD = "/docs/how-to-monetise-your-game"
   },
-  10283: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => Ym
+  10372: (DD, ED, aD) => {
+    aD.d(ED, {
+      c: () => nD
     });
-    var am = Qm(1349),
-      Xm = Qm.n(am),
-      Om = Qm(715),
-      nm = Qm(1469),
-      gm = Qm(1375);
+    var cD = aD(1399),
+      mD = aD.n(cD),
+      kD = aD(715),
+      TD = aD(1522),
+      vD = aD(1435);
 
-    function Ym(mm) {
+    function nD(DD) {
       let {
-        ccu: xm
-      } = mm;
+        ccu: ED
+      } = DD;
       const {
-        t: Qm
-      } = (0, nm.A)();
-      return (0, gm.jsxs)("div", {
-        className: Xm()("StudioLiveCcu", {
-          StudioLiveCcuUnknown: null === xm
+        t: aD
+      } = (0, TD.H)();
+      return (0, vD.jsxs)("div", {
+        className: mD()("StudioLiveCcu", {
+          StudioLiveCcuUnknown: null === ED
         }),
-        children: [(0, gm.jsx)("span", {
+        children: [(0, vD.jsx)("span", {
           className: "StudioLiveCcuDot"
-        }), Qm("studio:liveCcu", {
-          players: null === xm ? "-" : (0, Om.E)(xm)
+        }), aD("studio:liveCcu", {
+          players: null === ED ? "-" : (0, kD.I)(ED)
         })]
       })
     }
   },
-  10141: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => nm,
-      f: () => Om,
-      g: () => Xm
+  10254: (DD, ED, aD) => {
+    aD.d(ED, {
+      c: () => TD,
+      d: () => kD,
+      f: () => mD
     });
-    var am = Qm(54);
+    var cD = aD(70);
 
-    function Xm(mm, xm, Qm, Xm) {
+    function mD(DD, ED, aD, mD) {
       let {
-        keepOnReload: Om,
-        keepOnFailedReload: nm = !1
+        keepOnReload: kD,
+        keepOnFailedReload: TD = !1
       } = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
-      const [gm, Ym] = (0, am.useState)({
+      const [vD, nD] = (0, cD.useState)({
         status: "loading"
       });
-      (0, am.useEffect)((() => {
-        if (!Qm) return;
-        let xm = !1;
-        return Ym((mm => "loaded" === mm.status && !0 === (null === Om || void 0 === Om ? void 0 : Om(mm.data)) ? mm : {
+      (0, cD.useEffect)((() => {
+        if (!aD) return;
+        let ED = !1;
+        return nD((DD => "loaded" === DD.status && !0 === (null === kD || void 0 === kD ? void 0 : kD(DD.data)) ? DD : {
           status: "loading"
-        })), mm().then((mm => {
-          xm || Ym({
+        })), DD().then((DD => {
+          ED || nD({
             status: "loaded",
-            data: mm
+            data: DD
           })
-        })).catch((mm => {
-          console.error(Xm, mm), xm || Ym((mm => nm && "loaded" === mm.status ? mm : {
+        })).catch((DD => {
+          console.error(mD, DD), ED || nD((DD => TD && "loaded" === DD.status ? DD : {
             status: "error"
           }))
         })), () => {
-          xm = !0
+          ED = !0
         }
-      }), [Qm, ...xm]);
-      return [gm, (0, am.useCallback)((mm => {
-        Ym((xm => "loaded" === xm.status ? {
+      }), [aD, ...ED]);
+      return [vD, (0, cD.useCallback)((DD => {
+        nD((ED => "loaded" === ED.status ? {
           status: "loaded",
-          data: mm(xm.data)
-        } : xm))
+          data: DD(ED.data)
+        } : ED))
       }), [])]
     }
 
-    function Om(mm, xm, Qm, am) {
-      return Xm(mm, xm, Qm, am)[0]
+    function kD(DD, ED, aD, cD) {
+      return mD(DD, ED, aD, cD)[0]
     }
 
-    function nm() {
-      for (var mm = arguments.length, xm = new Array(mm), Qm = 0; Qm < mm; Qm++) xm[Qm] = arguments[Qm];
-      return xm.some((mm => "error" === mm.status)) ? "error" : xm.some((mm => "loading" === mm.status)) ? "loading" : "ready"
+    function TD() {
+      for (var DD = arguments.length, ED = new Array(DD), aD = 0; aD < DD; aD++) ED[aD] = arguments[aD];
+      return ED.some((DD => "error" === DD.status)) ? "error" : ED.some((DD => "loading" === DD.status)) ? "loading" : "ready"
     }
   },
-  8612: (mm, xm, Qm) => {
-    function am(mm) {
+  8662: (DD, ED, aD) => {
+    function cD(DD) {
       return {
-        notAfter: mm
+        notAfter: DD
       }
     }
-    Qm.d(xm, {
-      b: () => Ym,
-      e: () => cm,
-      g: () => gm,
-      k: () => am,
-      n: () => Xm,
-      r: () => Om,
-      t: () => nm,
-      v: () => Km,
-      x: () => ym
+    aD.d(ED, {
+      c: () => nD,
+      g: () => sD,
+      i: () => vD,
+      j: () => cD,
+      l: () => mD,
+      p: () => kD,
+      t: () => TD,
+      v: () => ID,
+      z: () => uD
     });
-    const Xm = am("\\w$."),
-      Om = am("\\w.,");
+    const mD = cD("\\w$."),
+      kD = cD("\\w.,");
 
-    function nm(mm) {
-      return xm => Ym(xm, mm)
+    function TD(DD) {
+      return ED => nD(ED, DD)
     }
 
-    function gm(mm) {
-      return xm => !mm.test(xm.input.slice(0, xm.index))
+    function vD(DD) {
+      return ED => !DD.test(ED.input.slice(0, ED.index))
     }
 
-    function Ym(mm, xm) {
-      return mm.index > 0 && new RegExp(`[${xm}]`).test(mm.input[mm.index - 1])
+    function nD(DD, ED) {
+      return DD.index > 0 && new RegExp(`[${ED}]`).test(DD.input[DD.index - 1])
     }
 
-    function cm(mm, xm, Qm) {
-      return function(mm) {
-        return void 0 !== mm && "function" !== typeof mm
-      }(Qm) ? function(mm, xm, Qm) {
-        const am = xm.flags.replace(/[gy]/g, ""),
-          Xm = new RegExp(`[^${Qm}](?:${xm.source})`, `${am}g`),
-          Om = [],
-          nm = Qm => {
-            const am = Qm.index + Qm[0].length;
-            return ("" === Qm[0] ? em(mm, xm, am) : am) - 1
+    function sD(DD, ED, aD) {
+      return function(DD) {
+        return void 0 !== DD && "function" !== typeof DD
+      }(aD) ? function(DD, ED, aD) {
+        const cD = ED.flags.replace(/[gy]/g, ""),
+          mD = new RegExp(`[^${aD}](?:${ED.source})`, `${cD}g`),
+          kD = [],
+          TD = aD => {
+            const cD = aD.index + aD[0].length;
+            return ("" === aD[0] ? yD(DD, ED, cD) : cD) - 1
           },
-          gm = new RegExp(`(?:${xm.source})`, `${am}y`).exec(mm);
-        if (gm) {
-          if (Om.push(gm), !xm.global) return Om;
-          Xm.lastIndex = nm(gm)
+          vD = new RegExp(`(?:${ED.source})`, `${cD}y`).exec(DD);
+        if (vD) {
+          if (kD.push(vD), !ED.global) return kD;
+          mD.lastIndex = TD(vD)
         }
-        for (let Ym = Xm.exec(mm); Ym; Ym = Xm.exec(mm)) {
-          const Qm = em(mm, xm, Ym.index) - Ym.index;
-          if (Ym[0] = Ym[0].slice(Qm), Ym.index += Qm, Om.push(Ym), !xm.global) break;
-          Xm.lastIndex = nm(Ym)
+        for (let nD = mD.exec(DD); nD; nD = mD.exec(DD)) {
+          const aD = yD(DD, ED, nD.index) - nD.index;
+          if (nD[0] = nD[0].slice(aD), nD.index += aD, kD.push(nD), !ED.global) break;
+          mD.lastIndex = TD(nD)
         }
-        return Om
-      }(mm, xm, Qm.notAfter) : function(mm, xm, Qm) {
-        const am = new RegExp(xm.source, `${xm.flags.replace(/[gy]/g,"")}g`),
-          Xm = [];
-        for (let Om = am.exec(mm); Om; Om = am.exec(mm))
-          if (!Qm || Qm(Om)) {
-            if (Xm.push(Om), !xm.global) break;
-            "" === Om[0] && (am.lastIndex = em(mm, xm, am.lastIndex))
-          } else am.lastIndex = em(mm, xm, Om.index);
-        return Xm
-      }(mm, xm, Qm)
+        return kD
+      }(DD, ED, aD.notAfter) : function(DD, ED, aD) {
+        const cD = new RegExp(ED.source, `${ED.flags.replace(/[gy]/g,"")}g`),
+          mD = [];
+        for (let kD = cD.exec(DD); kD; kD = cD.exec(DD))
+          if (!aD || aD(kD)) {
+            if (mD.push(kD), !ED.global) break;
+            "" === kD[0] && (cD.lastIndex = yD(DD, ED, cD.lastIndex))
+          } else cD.lastIndex = yD(DD, ED, kD.index);
+        return mD
+      }(DD, ED, aD)
     }
 
-    function Km(mm, xm, Qm, am) {
-      let Xm = "",
-        Om = 0;
-      for (const nm of cm(mm, xm, Qm)) Xm += mm.slice(Om, nm.index) + am(nm), Om = nm.index + nm[0].length;
-      return Xm + mm.slice(Om)
+    function ID(DD, ED, aD, cD) {
+      let mD = "",
+        kD = 0;
+      for (const TD of sD(DD, ED, aD)) mD += DD.slice(kD, TD.index) + cD(TD), kD = TD.index + TD[0].length;
+      return mD + DD.slice(kD)
     }
 
-    function ym(mm, xm, Qm) {
-      const am = [];
-      let Xm = 0;
-      for (const Om of cm(mm, xm, Qm)) am.push(mm.slice(Xm, Om.index)), Xm = Om.index + Om[0].length;
-      return [...am, mm.slice(Xm)]
+    function uD(DD, ED, aD) {
+      const cD = [];
+      let mD = 0;
+      for (const kD of sD(DD, ED, aD)) cD.push(DD.slice(mD, kD.index)), mD = kD.index + kD[0].length;
+      return [...cD, DD.slice(mD)]
     }
 
-    function em(mm, xm, Qm) {
-      var am;
-      return Qm + (xm.unicode && (null !== (am = mm.codePointAt(Qm)) && void 0 !== am ? am : 0) > 65535 ? 2 : 1)
+    function yD(DD, ED, aD) {
+      var cD;
+      return aD + (ED.unicode && (null !== (cD = DD.codePointAt(aD)) && void 0 !== cD ? cD : 0) > 65535 ? 2 : 1)
     }
   },
-  10231: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => nm,
-      h: () => gm,
-      i: () => Om,
-      k: () => Xm
+  10312: (DD, ED, aD) => {
+    aD.d(ED, {
+      c: () => TD,
+      f: () => vD,
+      g: () => kD,
+      i: () => mD
     });
-    var am = Qm(10159);
+    var cD = aD(10266);
 
-    function Xm(mm) {
-      return mm.split(" / ").pop()
+    function mD(DD) {
+      return DD.split(" / ").pop()
     }
 
-    function Om(mm, xm) {
-      return /^-?\d+$/.test(xm) ? `${mm} ${xm}` : xm
+    function kD(DD, ED) {
+      return /^-?\d+$/.test(ED) ? `${DD} ${ED}` : ED
     }
 
-    function nm(mm, xm) {
-      for (const [Qm, Xm] of Object.entries(mm))
-        if (Qm !== am.c)
-          for (const [mm, am] of Object.entries(Xm)) xm(Qm, mm, am)
+    function TD(DD, ED) {
+      for (const [aD, mD] of Object.entries(DD))
+        if (aD !== cD.b)
+          for (const [DD, cD] of Object.entries(mD)) ED(aD, DD, cD)
     }
 
-    function gm(mm, xm) {
-      nm(mm, ((mm, Qm, am) => {
-        for (const [Xm, Om] of Object.entries(am)) xm(mm, Qm, Xm, Om)
+    function vD(DD, ED) {
+      TD(DD, ((DD, aD, cD) => {
+        for (const [mD, kD] of Object.entries(cD)) ED(DD, aD, mD, kD)
       }))
     }
   },
-  10237: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => Km,
-      c: () => cm,
-      g: () => Ym,
-      h: () => gm,
-      l: () => ym
+  10317: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => ID,
+      i: () => sD,
+      j: () => nD,
+      m: () => vD,
+      q: () => uD
     });
-    var am = Qm(10163),
-      Xm = Qm(10231);
-    const Om = /^(deaths?|died|dies|die|dead|killed|eliminated|elimination)$/,
-      nm = /^(players?|by|from|the|of|to|in|on|at|other|unknown|none|type|cause|reason)$/;
+    var cD = aD(10271),
+      mD = aD(10312);
+    const kD = /^(deaths?|died|dies|die|dead|killed|eliminated|elimination)$/,
+      TD = /^(players?|by|from|the|of|to|in|on|at|other|unknown|none|type|cause|reason)$/;
 
-    function gm(mm) {
-      return (0, am.F)(mm).some((mm => Om.test(mm)))
+    function vD(DD) {
+      return (0, cD.y)(DD).some((DD => kD.test(DD)))
     }
 
-    function Ym(mm, xm, Qm) {
-      const am = new Map(mm.map((mm => [mm.name, mm]))),
-        Om = am.get((0, Xm.k)(xm)),
-        nm = am.get((0, Xm.k)(Qm)),
-        Ym = new Map,
-        cm = mm.filter((mm => {
-          const xm = Ym.get(mm.type),
-            Qm = null !== xm && void 0 !== xm ? xm : gm(mm.type);
-          return Ym.set(mm.type, Qm), Qm
-        })).sort(((mm, xm) => {
-          var Qm, am;
-          return (null !== (Qm = xm.players) && void 0 !== Qm ? Qm : -1) - (null !== (am = mm.players) && void 0 !== am ? am : -1) || mm.timeMs - xm.timeMs || mm.name.localeCompare(xm.name)
+    function nD(DD, ED, aD) {
+      const cD = new Map(DD.map((DD => [DD.name, DD]))),
+        kD = cD.get((0, mD.i)(ED)),
+        TD = cD.get((0, mD.i)(aD)),
+        nD = new Map,
+        sD = DD.filter((DD => {
+          const ED = nD.get(DD.type),
+            aD = null !== ED && void 0 !== ED ? ED : vD(DD.type);
+          return nD.set(DD.type, aD), aD
+        })).sort(((DD, ED) => {
+          var aD, cD;
+          return (null !== (aD = ED.players) && void 0 !== aD ? aD : -1) - (null !== (cD = DD.players) && void 0 !== cD ? cD : -1) || DD.timeMs - ED.timeMs || DD.name.localeCompare(ED.name)
         }));
-      if (void 0 === Om || void 0 === nm || Om.timeMs > nm.timeMs) return {
+      if (void 0 === kD || void 0 === TD || kD.timeMs > TD.timeMs) return {
         window: null,
         atStep: [],
         elsewhere: []
       };
-      const Km = mm => {
-          var xm;
-          return (null !== (xm = mm.categories) && void 0 !== xm ? xm : [{
-            ...mm,
+      const ID = DD => {
+          var ED;
+          return (null !== (ED = DD.categories) && void 0 !== ED ? ED : [{
+            ...DD,
             name: null
-          }]).some((mm => {
+          }]).some((DD => {
             let {
-              name: xm,
-              timeMs: Qm
-            } = mm;
-            const [am, Xm] = (mm => {
-              var xm, Qm;
-              const am = null === (xm = Om.categories) || void 0 === xm ? void 0 : xm.find((xm => {
+              name: ED,
+              timeMs: aD
+            } = DD;
+            const [cD, mD] = (DD => {
+              var ED, aD;
+              const cD = null === (ED = kD.categories) || void 0 === ED ? void 0 : ED.find((ED => {
                   let {
-                    name: Qm
-                  } = xm;
-                  return Qm === mm
+                    name: aD
+                  } = ED;
+                  return aD === DD
                 })),
-                Xm = null === (Qm = nm.categories) || void 0 === Qm ? void 0 : Qm.find((xm => {
+                mD = null === (aD = TD.categories) || void 0 === aD ? void 0 : aD.find((ED => {
                   let {
-                    name: Qm
-                  } = xm;
-                  return Qm === mm
+                    name: aD
+                  } = ED;
+                  return aD === DD
                 }));
-              return void 0 !== am && void 0 !== Xm && am.timeMs <= Xm.timeMs ? [am.timeMs, Xm.timeMs] : [Om.timeMs, nm.timeMs]
-            })(xm);
-            return Qm >= am && Qm <= Xm
+              return void 0 !== cD && void 0 !== mD && cD.timeMs <= mD.timeMs ? [cD.timeMs, mD.timeMs] : [kD.timeMs, TD.timeMs]
+            })(ED);
+            return aD >= cD && aD <= mD
           }))
         },
-        ym = cm.filter((mm => !Km(mm)));
+        uD = sD.filter((DD => !ID(DD)));
       return {
         window: {
-          from: Om,
-          to: nm
+          from: kD,
+          to: TD
         },
-        atStep: cm.filter(Km),
-        elsewhere: ym
+        atStep: sD.filter(ID),
+        elsewhere: uD
       }
     }
 
-    function cm(mm) {
-      var xm, Qm;
-      const [am] = mm.atStep, [Xm] = mm.elsewhere;
-      return void 0 === am ? null : void 0 === Xm || (null !== (xm = am.players) && void 0 !== xm ? xm : -1) >= (null !== (Qm = Xm.players) && void 0 !== Qm ? Qm : -1) ? am : null
+    function sD(DD) {
+      var ED, aD;
+      const [cD] = DD.atStep, [mD] = DD.elsewhere;
+      return void 0 === cD ? null : void 0 === mD || (null !== (ED = cD.players) && void 0 !== ED ? ED : -1) >= (null !== (aD = mD.players) && void 0 !== aD ? aD : -1) ? cD : null
     }
 
-    function Km(mm) {
-      const xm = mm => {
-          const xm = mm.name.length > mm.type.length ? (0, am.F)(mm.name.slice(mm.type.length)).slice(0, 1) : [];
-          return (xm.length > 0 ? xm : (0, am.F)(mm.type)).filter((mm => !Om.test(mm) && !nm.test(mm) && !/^\d+$/.test(mm))).map(ym)
+    function ID(DD) {
+      const ED = DD => {
+          const ED = DD.name.length > DD.type.length ? (0, cD.y)(DD.name.slice(DD.type.length)).slice(0, 1) : [];
+          return (ED.length > 0 ? ED : (0, cD.y)(DD.type)).filter((DD => !kD.test(DD) && !TD.test(DD) && !/^\d+$/.test(DD))).map(uD)
         },
-        Qm = new Set(mm.atStep.flatMap(xm));
-      return new Set(mm.elsewhere.flatMap(xm).filter((mm => !Qm.has(mm))))
+        aD = new Set(DD.atStep.flatMap(ED));
+      return new Set(DD.elsewhere.flatMap(ED).filter((DD => !aD.has(DD))))
     }
 
-    function ym(mm) {
-      return mm.length > 3 && mm.endsWith("s") && !mm.endsWith("ss") ? mm.slice(0, -1) : mm
+    function uD(DD) {
+      return DD.length > 3 && DD.endsWith("s") && !DD.endsWith("ss") ? DD.slice(0, -1) : DD
     }
   },
-  10159: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => am,
-      g: () => Om,
-      j: () => nm,
-      n: () => Xm,
-      q: () => gm,
-      t: () => Km,
-      x: () => Ym
+  10266: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => cD,
+      e: () => kD,
+      i: () => TD,
+      j: () => mD,
+      k: () => vD,
+      n: () => ID,
+      o: () => nD
     });
-    const am = "All Game Categories",
-      Xm = 120,
-      Om = 200,
-      nm = 500;
+    const cD = "All Game Categories",
+      mD = 120,
+      kD = 200,
+      TD = 500;
 
-    function gm(mm) {
-      return JSON.stringify([mm.game_category_id, mm.event_type, mm.event_value])
+    function vD(DD) {
+      return JSON.stringify([DD.game_category_id, DD.event_type, DD.event_value])
     }
 
-    function Ym(mm, xm) {
-      const Qm = new Map,
-        am = new Map;
-      mm.forEach((mm => {
-        Qm.set(mm, 0), am.set(mm, [])
-      })), xm.forEach((mm => {
-        var xm, Xm;
-        Qm.set(mm.toKey, (null !== (xm = Qm.get(mm.toKey)) && void 0 !== xm ? xm : 0) + 1), null === (Xm = am.get(mm.fromKey)) || void 0 === Xm || Xm.push(mm.toKey)
+    function nD(DD, ED) {
+      const aD = new Map,
+        cD = new Map;
+      DD.forEach((DD => {
+        aD.set(DD, 0), cD.set(DD, [])
+      })), ED.forEach((DD => {
+        var ED, mD;
+        aD.set(DD.toKey, (null !== (ED = aD.get(DD.toKey)) && void 0 !== ED ? ED : 0) + 1), null === (mD = cD.get(DD.fromKey)) || void 0 === mD || mD.push(DD.toKey)
       }));
-      const Xm = mm.filter((mm => 0 === Qm.get(mm))),
-        Om = [];
-      for (let gm = 0; gm < Xm.length; gm++) {
-        var nm;
-        const mm = Xm[gm];
-        Om.push(mm), null === (nm = am.get(mm)) || void 0 === nm || nm.forEach((mm => {
-          const xm = Qm.get(mm) - 1;
-          Qm.set(mm, xm), 0 === xm && Xm.push(mm)
+      const mD = DD.filter((DD => 0 === aD.get(DD))),
+        kD = [];
+      for (let vD = 0; vD < mD.length; vD++) {
+        var TD;
+        const DD = mD[vD];
+        kD.push(DD), null === (TD = cD.get(DD)) || void 0 === TD || TD.forEach((DD => {
+          const ED = aD.get(DD) - 1;
+          aD.set(DD, ED), 0 === ED && mD.push(DD)
         }))
       }
-      return Om.length === Qm.size ? Om : null
+      return kD.length === aD.size ? kD : null
     }
 
-    function cm(mm) {
-      let xm = 3735928559,
-        Qm = 1103547991;
-      for (let am = 0; am < mm.length; am++) {
-        const Xm = mm.charCodeAt(am);
-        xm = Math.imul(xm ^ Xm, 2654435761), Qm = Math.imul(Qm ^ Xm, 1597334677)
+    function sD(DD) {
+      let ED = 3735928559,
+        aD = 1103547991;
+      for (let cD = 0; cD < DD.length; cD++) {
+        const mD = DD.charCodeAt(cD);
+        ED = Math.imul(ED ^ mD, 2654435761), aD = Math.imul(aD ^ mD, 1597334677)
       }
-      return xm = Math.imul(xm ^ xm >>> 16, 2246822507) ^ Math.imul(Qm ^ Qm >>> 13, 3266489909), Qm = Math.imul(Qm ^ Qm >>> 16, 2246822507) ^ Math.imul(xm ^ xm >>> 13, 3266489909), (4294967296 * (2097151 & Qm) + (xm >>> 0)).toString(36)
+      return ED = Math.imul(ED ^ ED >>> 16, 2246822507) ^ Math.imul(aD ^ aD >>> 13, 3266489909), aD = Math.imul(aD ^ aD >>> 16, 2246822507) ^ Math.imul(ED ^ ED >>> 13, 3266489909), (4294967296 * (2097151 & aD) + (ED >>> 0)).toString(36)
     }
 
-    function Km(mm, xm) {
-      const Qm = new Map;
-      mm.forEach((mm => {
-        Qm.set(mm, [])
-      })), xm.forEach((mm => {
-        var xm;
-        null === (xm = Qm.get(mm.toKey)) || void 0 === xm || xm.push(mm.fromKey)
+    function ID(DD, ED) {
+      const aD = new Map;
+      DD.forEach((DD => {
+        aD.set(DD, [])
+      })), ED.forEach((DD => {
+        var ED;
+        null === (ED = aD.get(DD.toKey)) || void 0 === ED || ED.push(DD.fromKey)
       }));
-      const am = new Map;
-      for (const nm of null !== (Xm = Ym(mm, xm)) && void 0 !== Xm ? Xm : []) {
-        var Xm, Om;
-        const mm = (null !== (Om = Qm.get(nm)) && void 0 !== Om ? Om : []).map((mm => am.get(mm))).sort();
-        am.set(nm, cm(JSON.stringify([nm, mm])))
+      const cD = new Map;
+      for (const TD of null !== (mD = nD(DD, ED)) && void 0 !== mD ? mD : []) {
+        var mD, kD;
+        const DD = (null !== (kD = aD.get(TD)) && void 0 !== kD ? kD : []).map((DD => cD.get(DD))).sort();
+        cD.set(TD, sD(JSON.stringify([TD, DD])))
       }
-      return am
+      return cD
     }
   },
-  10323: () => {},
-  8625: () => {}
+  10411: () => {},
+  8675: () => {}
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

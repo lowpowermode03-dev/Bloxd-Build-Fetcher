@@ -1,44 +1,44 @@
-/*! For license information please see f61kqq.169.2b2182c5.chunk.js.LICENSE.txt */
+/*! For license information please see 1snwdh.169.cf82652d.chunk.js.LICENSE.txt */
 export const id = 169;
 export const ids = [169];
 export const modules = {
-  10150: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      Graph: () => pm,
-      debug: () => sQ,
-      default: () => fQ,
-      graphlib: () => Om,
-      layout: () => FQ,
-      util: () => GQ,
-      version: () => nx
+  10260: (DD, ED, aD) => {
+    aD.r(ED), aD.d(ED, {
+      Graph: () => xD,
+      debug: () => Ha,
+      default: () => ra,
+      graphlib: () => kD,
+      layout: () => Sa,
+      util: () => Qa,
+      version: () => kE
     });
-    var am = Object.defineProperty,
-      Xm = (mm, xm, Qm) => ((mm, xm, Qm) => xm in mm ? am(mm, xm, {
+    var cD = Object.defineProperty,
+      mD = (DD, ED, aD) => ((DD, ED, aD) => ED in DD ? cD(DD, ED, {
         enumerable: !0,
         configurable: !0,
         writable: !0,
-        value: Qm
-      }) : mm[xm] = Qm)(mm, "symbol" != typeof xm ? xm + "" : xm, Qm),
-      Om = {};
-    ((mm, xm) => {
-      for (var Qm in xm) am(mm, Qm, {
-        get: xm[Qm],
+        value: aD
+      }) : DD[ED] = aD)(DD, "symbol" != typeof ED ? ED + "" : ED, aD),
+      kD = {};
+    ((DD, ED) => {
+      for (var aD in ED) cD(DD, aD, {
+        get: ED[aD],
         enumerable: !0
       })
-    })(Om, {
-      Graph: () => pm,
-      alg: () => um
+    })(kD, {
+      Graph: () => xD,
+      alg: () => VD
     });
-    var nm = Object.defineProperty,
-      gm = (mm, xm) => {
-        for (var Qm in xm) nm(mm, Qm, {
-          get: xm[Qm],
+    var TD = Object.defineProperty,
+      vD = (DD, ED) => {
+        for (var aD in ED) TD(DD, aD, {
+          get: ED[aD],
           enumerable: !0
         })
       },
-      Ym = class {
-        constructor(mm) {
-          this._isDirected = !0, this._isMultigraph = !1, this._isCompound = !1, this._nodes = {}, this._in = {}, this._preds = {}, this._out = {}, this._sucs = {}, this._edgeObjs = {}, this._edgeLabels = {}, this._nodeCount = 0, this._edgeCount = 0, this._defaultNodeLabelFn = () => {}, this._defaultEdgeLabelFn = () => {}, mm && (this._isDirected = !("directed" in mm) || mm.directed, this._isMultigraph = "multigraph" in mm && mm.multigraph, this._isCompound = "compound" in mm && mm.compound), this._isCompound && (this._parent = {}, this._children = {}, this._children["\0"] = {})
+      nD = class {
+        constructor(DD) {
+          this._isDirected = !0, this._isMultigraph = !1, this._isCompound = !1, this._nodes = {}, this._in = {}, this._preds = {}, this._out = {}, this._sucs = {}, this._edgeObjs = {}, this._edgeLabels = {}, this._nodeCount = 0, this._edgeCount = 0, this._defaultNodeLabelFn = () => {}, this._defaultEdgeLabelFn = () => {}, DD && (this._isDirected = !("directed" in DD) || DD.directed, this._isMultigraph = "multigraph" in DD && DD.multigraph, this._isCompound = "compound" in DD && DD.compound), this._isCompound && (this._parent = {}, this._children = {}, this._children["\0"] = {})
         }
         isDirected() {
           return this._isDirected
@@ -49,14 +49,14 @@ export const modules = {
         isCompound() {
           return this._isCompound
         }
-        setGraph(mm) {
-          return this._label = mm, this
+        setGraph(DD) {
+          return this._label = DD, this
         }
         graph() {
           return this._label
         }
-        setDefaultNodeLabel(mm) {
-          return this._defaultNodeLabelFn = "function" != typeof mm ? () => mm : mm, this
+        setDefaultNodeLabel(DD) {
+          return this._defaultNodeLabelFn = "function" != typeof DD ? () => DD : DD, this
         }
         nodeCount() {
           return this._nodeCount
@@ -65,105 +65,105 @@ export const modules = {
           return Object.keys(this._nodes)
         }
         sources() {
-          return this.nodes().filter((mm => 0 === Object.keys(this._in[mm]).length))
+          return this.nodes().filter((DD => 0 === Object.keys(this._in[DD]).length))
         }
         sinks() {
-          return this.nodes().filter((mm => 0 === Object.keys(this._out[mm]).length))
+          return this.nodes().filter((DD => 0 === Object.keys(this._out[DD]).length))
         }
-        setNodes(mm, xm) {
-          return mm.forEach((mm => {
-            void 0 !== xm ? this.setNode(mm, xm) : this.setNode(mm)
+        setNodes(DD, ED) {
+          return DD.forEach((DD => {
+            void 0 !== ED ? this.setNode(DD, ED) : this.setNode(DD)
           })), this
         }
-        setNode(mm, xm) {
-          return mm in this._nodes ? (arguments.length > 1 && (this._nodes[mm] = xm), this) : (this._nodes[mm] = arguments.length > 1 ? xm : this._defaultNodeLabelFn(mm), this._isCompound && (this._parent[mm] = "\0", this._children[mm] = {}, this._children["\0"][mm] = !0), this._in[mm] = {}, this._preds[mm] = {}, this._out[mm] = {}, this._sucs[mm] = {}, ++this._nodeCount, this)
+        setNode(DD, ED) {
+          return DD in this._nodes ? (arguments.length > 1 && (this._nodes[DD] = ED), this) : (this._nodes[DD] = arguments.length > 1 ? ED : this._defaultNodeLabelFn(DD), this._isCompound && (this._parent[DD] = "\0", this._children[DD] = {}, this._children["\0"][DD] = !0), this._in[DD] = {}, this._preds[DD] = {}, this._out[DD] = {}, this._sucs[DD] = {}, ++this._nodeCount, this)
         }
-        node(mm) {
-          return this._nodes[mm]
+        node(DD) {
+          return this._nodes[DD]
         }
-        hasNode(mm) {
-          return mm in this._nodes
+        hasNode(DD) {
+          return DD in this._nodes
         }
-        removeNode(mm) {
-          if (mm in this._nodes) {
-            let xm = mm => this.removeEdge(this._edgeObjs[mm]);
-            delete this._nodes[mm], this._isCompound && (this._removeFromParentsChildList(mm), delete this._parent[mm], this.children(mm).forEach((mm => {
-              this.setParent(mm)
-            })), delete this._children[mm]), Object.keys(this._in[mm]).forEach(xm), delete this._in[mm], delete this._preds[mm], Object.keys(this._out[mm]).forEach(xm), delete this._out[mm], delete this._sucs[mm], --this._nodeCount
+        removeNode(DD) {
+          if (DD in this._nodes) {
+            let ED = DD => this.removeEdge(this._edgeObjs[DD]);
+            delete this._nodes[DD], this._isCompound && (this._removeFromParentsChildList(DD), delete this._parent[DD], this.children(DD).forEach((DD => {
+              this.setParent(DD)
+            })), delete this._children[DD]), Object.keys(this._in[DD]).forEach(ED), delete this._in[DD], delete this._preds[DD], Object.keys(this._out[DD]).forEach(ED), delete this._out[DD], delete this._sucs[DD], --this._nodeCount
           }
           return this
         }
-        setParent(mm, xm) {
+        setParent(DD, ED) {
           if (!this._isCompound) throw new Error("Cannot set parent in a non-compound graph");
-          if (void 0 === xm) xm = "\0";
+          if (void 0 === ED) ED = "\0";
           else {
-            for (let Qm = xm += ""; void 0 !== Qm; Qm = this.parent(Qm))
-              if (Qm === mm) throw new Error("Setting " + xm + " as parent of " + mm + " would create a cycle");
-            this.setNode(xm)
+            for (let aD = ED += ""; void 0 !== aD; aD = this.parent(aD))
+              if (aD === DD) throw new Error("Setting " + ED + " as parent of " + DD + " would create a cycle");
+            this.setNode(ED)
           }
-          return this.setNode(mm), this._removeFromParentsChildList(mm), this._parent[mm] = xm, this._children[xm][mm] = !0, this
+          return this.setNode(DD), this._removeFromParentsChildList(DD), this._parent[DD] = ED, this._children[ED][DD] = !0, this
         }
-        parent(mm) {
+        parent(DD) {
           if (this._isCompound) {
-            let xm = this._parent[mm];
-            if ("\0" !== xm) return xm
+            let ED = this._parent[DD];
+            if ("\0" !== ED) return ED
           }
         }
         children() {
-          let mm = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "\0";
+          let DD = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "\0";
           if (this._isCompound) {
-            let xm = this._children[mm];
-            if (xm) return Object.keys(xm)
+            let ED = this._children[DD];
+            if (ED) return Object.keys(ED)
           } else {
-            if ("\0" === mm) return this.nodes();
-            if (this.hasNode(mm)) return []
+            if ("\0" === DD) return this.nodes();
+            if (this.hasNode(DD)) return []
           }
           return []
         }
-        predecessors(mm) {
-          let xm = this._preds[mm];
-          if (xm) return Object.keys(xm)
+        predecessors(DD) {
+          let ED = this._preds[DD];
+          if (ED) return Object.keys(ED)
         }
-        successors(mm) {
-          let xm = this._sucs[mm];
-          if (xm) return Object.keys(xm)
+        successors(DD) {
+          let ED = this._sucs[DD];
+          if (ED) return Object.keys(ED)
         }
-        neighbors(mm) {
-          let xm = this.predecessors(mm);
-          if (xm) {
-            let Qm = new Set(xm),
-              am = this.successors(mm);
-            if (am)
-              for (let mm of am) Qm.add(mm);
-            return Array.from(Qm.values())
+        neighbors(DD) {
+          let ED = this.predecessors(DD);
+          if (ED) {
+            let aD = new Set(ED),
+              cD = this.successors(DD);
+            if (cD)
+              for (let DD of cD) aD.add(DD);
+            return Array.from(aD.values())
           }
         }
-        isLeaf(mm) {
-          var xm;
-          let Qm;
-          return Qm = this.isDirected() ? this.successors(mm) : this.neighbors(mm), 0 === (null != (xm = null == Qm ? void 0 : Qm.length) ? xm : 0)
+        isLeaf(DD) {
+          var ED;
+          let aD;
+          return aD = this.isDirected() ? this.successors(DD) : this.neighbors(DD), 0 === (null != (ED = null == aD ? void 0 : aD.length) ? ED : 0)
         }
-        filterNodes(mm) {
-          let xm = new this.constructor({
+        filterNodes(DD) {
+          let ED = new this.constructor({
             directed: this._isDirected,
             multigraph: this._isMultigraph,
             compound: this._isCompound
           });
-          xm.setGraph(this.graph()), Object.entries(this._nodes).forEach((Qm => {
-            let [am, Xm] = Qm;
-            mm(am) && xm.setNode(am, Xm)
-          })), Object.values(this._edgeObjs).forEach((mm => {
-            xm.hasNode(mm.v) && xm.hasNode(mm.w) && xm.setEdge(mm, this.edge(mm))
+          ED.setGraph(this.graph()), Object.entries(this._nodes).forEach((aD => {
+            let [cD, mD] = aD;
+            DD(cD) && ED.setNode(cD, mD)
+          })), Object.values(this._edgeObjs).forEach((DD => {
+            ED.hasNode(DD.v) && ED.hasNode(DD.w) && ED.setEdge(DD, this.edge(DD))
           }));
-          let Qm = {},
-            am = mm => {
-              let Xm = this.parent(mm);
-              return !Xm || xm.hasNode(Xm) ? (Qm[mm] = Xm, Xm) : Xm in Qm ? Qm[Xm] : am(Xm)
+          let aD = {},
+            cD = DD => {
+              let mD = this.parent(DD);
+              return !mD || ED.hasNode(mD) ? (aD[DD] = mD, mD) : mD in aD ? aD[mD] : cD(mD)
             };
-          return this._isCompound && xm.nodes().forEach((mm => xm.setParent(mm, am(mm)))), xm
+          return this._isCompound && ED.nodes().forEach((DD => ED.setParent(DD, cD(DD)))), ED
         }
-        setDefaultEdgeLabel(mm) {
-          return this._defaultEdgeLabelFn = "function" != typeof mm ? () => mm : mm, this
+        setDefaultEdgeLabel(DD) {
+          return this._defaultEdgeLabelFn = "function" != typeof DD ? () => DD : DD, this
         }
         edgeCount() {
           return this._edgeCount
@@ -171,226 +171,226 @@ export const modules = {
         edges() {
           return Object.values(this._edgeObjs)
         }
-        setPath(mm, xm) {
-          return mm.reduce(((mm, Qm) => (void 0 !== xm ? this.setEdge(mm, Qm, xm) : this.setEdge(mm, Qm), Qm))), this
+        setPath(DD, ED) {
+          return DD.reduce(((DD, aD) => (void 0 !== ED ? this.setEdge(DD, aD, ED) : this.setEdge(DD, aD), aD))), this
         }
-        setEdge(mm, xm, Qm, am) {
-          let Xm, Om, nm, gm, Ym = !1;
-          "object" == typeof mm && null !== mm && "v" in mm ? (Xm = mm.v, Om = mm.w, nm = mm.name, 2 === arguments.length && (gm = xm, Ym = !0)) : (Xm = mm, Om = xm, nm = am, arguments.length > 2 && (gm = Qm, Ym = !0)), Xm = "" + Xm, Om = "" + Om, void 0 !== nm && (nm = "" + nm);
-          let Km = ym(this._isDirected, Xm, Om, nm);
-          if (Km in this._edgeLabels) return Ym && (this._edgeLabels[Km] = gm), this;
-          if (void 0 !== nm && !this._isMultigraph) throw new Error("Cannot set a named edge when isMultigraph = false");
-          this.setNode(Xm), this.setNode(Om), this._edgeLabels[Km] = Ym ? gm : this._defaultEdgeLabelFn(Xm, Om, nm);
-          let em = function(mm, xm, Qm, am) {
-            let Xm = "" + xm,
-              Om = "" + Qm;
-            if (!mm && Xm > Om) {
-              let mm = Xm;
-              Xm = Om, Om = mm
+        setEdge(DD, ED, aD, cD) {
+          let mD, kD, TD, vD, nD = !1;
+          "object" == typeof DD && null !== DD && "v" in DD ? (mD = DD.v, kD = DD.w, TD = DD.name, 2 === arguments.length && (vD = ED, nD = !0)) : (mD = DD, kD = ED, TD = cD, arguments.length > 2 && (vD = aD, nD = !0)), mD = "" + mD, kD = "" + kD, void 0 !== TD && (TD = "" + TD);
+          let ID = uD(this._isDirected, mD, kD, TD);
+          if (ID in this._edgeLabels) return nD && (this._edgeLabels[ID] = vD), this;
+          if (void 0 !== TD && !this._isMultigraph) throw new Error("Cannot set a named edge when isMultigraph = false");
+          this.setNode(mD), this.setNode(kD), this._edgeLabels[ID] = nD ? vD : this._defaultEdgeLabelFn(mD, kD, TD);
+          let yD = function(DD, ED, aD, cD) {
+            let mD = "" + ED,
+              kD = "" + aD;
+            if (!DD && mD > kD) {
+              let DD = mD;
+              mD = kD, kD = DD
             }
-            let nm = {
-              v: Xm,
-              w: Om
+            let TD = {
+              v: mD,
+              w: kD
             };
-            return am && (nm.name = am), nm
-          }(this._isDirected, Xm, Om, nm);
-          return Xm = em.v, Om = em.w, Object.freeze(em), this._edgeObjs[Km] = em, cm(this._preds[Om], Xm), cm(this._sucs[Xm], Om), this._in[Om][Km] = em, this._out[Xm][Km] = em, this._edgeCount++, this
+            return cD && (TD.name = cD), TD
+          }(this._isDirected, mD, kD, TD);
+          return mD = yD.v, kD = yD.w, Object.freeze(yD), this._edgeObjs[ID] = yD, sD(this._preds[kD], mD), sD(this._sucs[mD], kD), this._in[kD][ID] = yD, this._out[mD][ID] = yD, this._edgeCount++, this
         }
-        edge(mm, xm, Qm) {
-          let am = 1 === arguments.length ? em(this._isDirected, mm) : ym(this._isDirected, mm, xm, Qm);
-          return this._edgeLabels[am]
+        edge(DD, ED, aD) {
+          let cD = 1 === arguments.length ? yD(this._isDirected, DD) : uD(this._isDirected, DD, ED, aD);
+          return this._edgeLabels[cD]
         }
-        edgeAsObj(mm, xm, Qm) {
-          let am = 1 === arguments.length ? this.edge(mm) : this.edge(mm, xm, Qm);
-          return "object" != typeof am || null === am ? {
-            label: am
-          } : am
+        edgeAsObj(DD, ED, aD) {
+          let cD = 1 === arguments.length ? this.edge(DD) : this.edge(DD, ED, aD);
+          return "object" != typeof cD || null === cD ? {
+            label: cD
+          } : cD
         }
-        hasEdge(mm, xm, Qm) {
-          return (1 === arguments.length ? em(this._isDirected, mm) : ym(this._isDirected, mm, xm, Qm)) in this._edgeLabels
+        hasEdge(DD, ED, aD) {
+          return (1 === arguments.length ? yD(this._isDirected, DD) : uD(this._isDirected, DD, ED, aD)) in this._edgeLabels
         }
-        removeEdge(mm, xm, Qm) {
-          let am = 1 === arguments.length ? em(this._isDirected, mm) : ym(this._isDirected, mm, xm, Qm),
-            Xm = this._edgeObjs[am];
-          if (Xm) {
-            let mm = Xm.v,
-              xm = Xm.w;
-            delete this._edgeLabels[am], delete this._edgeObjs[am], Km(this._preds[xm], mm), Km(this._sucs[mm], xm), delete this._in[xm][am], delete this._out[mm][am], this._edgeCount--
+        removeEdge(DD, ED, aD) {
+          let cD = 1 === arguments.length ? yD(this._isDirected, DD) : uD(this._isDirected, DD, ED, aD),
+            mD = this._edgeObjs[cD];
+          if (mD) {
+            let DD = mD.v,
+              ED = mD.w;
+            delete this._edgeLabels[cD], delete this._edgeObjs[cD], ID(this._preds[ED], DD), ID(this._sucs[DD], ED), delete this._in[ED][cD], delete this._out[DD][cD], this._edgeCount--
           }
           return this
         }
-        inEdges(mm, xm) {
-          return this.isDirected() ? this.filterEdges(this._in[mm], mm, xm) : this.nodeEdges(mm, xm)
+        inEdges(DD, ED) {
+          return this.isDirected() ? this.filterEdges(this._in[DD], DD, ED) : this.nodeEdges(DD, ED)
         }
-        outEdges(mm, xm) {
-          return this.isDirected() ? this.filterEdges(this._out[mm], mm, xm) : this.nodeEdges(mm, xm)
+        outEdges(DD, ED) {
+          return this.isDirected() ? this.filterEdges(this._out[DD], DD, ED) : this.nodeEdges(DD, ED)
         }
-        nodeEdges(mm, xm) {
-          if (mm in this._nodes) return this.filterEdges({
-            ...this._in[mm],
-            ...this._out[mm]
-          }, mm, xm)
+        nodeEdges(DD, ED) {
+          if (DD in this._nodes) return this.filterEdges({
+            ...this._in[DD],
+            ...this._out[DD]
+          }, DD, ED)
         }
-        _removeFromParentsChildList(mm) {
-          delete this._children[this._parent[mm]][mm]
+        _removeFromParentsChildList(DD) {
+          delete this._children[this._parent[DD]][DD]
         }
-        filterEdges(mm, xm, Qm) {
-          if (!mm) return;
-          let am = Object.values(mm);
-          return Qm ? am.filter((mm => mm.v === xm && mm.w === Qm || mm.v === Qm && mm.w === xm)) : am
+        filterEdges(DD, ED, aD) {
+          if (!DD) return;
+          let cD = Object.values(DD);
+          return aD ? cD.filter((DD => DD.v === ED && DD.w === aD || DD.v === aD && DD.w === ED)) : cD
         }
       };
 
-    function cm(mm, xm) {
-      mm[xm] ? mm[xm]++ : mm[xm] = 1
+    function sD(DD, ED) {
+      DD[ED] ? DD[ED]++ : DD[ED] = 1
     }
 
-    function Km(mm, xm) {
-      void 0 !== mm[xm] && !--mm[xm] && delete mm[xm]
+    function ID(DD, ED) {
+      void 0 !== DD[ED] && !--DD[ED] && delete DD[ED]
     }
 
-    function ym(mm, xm, Qm, am) {
-      let Xm = "" + xm,
-        Om = "" + Qm;
-      if (!mm && Xm > Om) {
-        let mm = Xm;
-        Xm = Om, Om = mm
+    function uD(DD, ED, aD, cD) {
+      let mD = "" + ED,
+        kD = "" + aD;
+      if (!DD && mD > kD) {
+        let DD = mD;
+        mD = kD, kD = DD
       }
-      return Xm + "\x01" + Om + "\x01" + (void 0 === am ? "\0" : am)
+      return mD + "\x01" + kD + "\x01" + (void 0 === cD ? "\0" : cD)
     }
 
-    function em(mm, xm) {
-      return ym(mm, xm.v, xm.w, xm.name)
+    function yD(DD, ED) {
+      return uD(DD, ED.v, ED.w, ED.name)
     }
 
-    function Fm(mm) {
-      let xm = {
+    function SD(DD) {
+      let ED = {
           options: {
-            directed: mm.isDirected(),
-            multigraph: mm.isMultigraph(),
-            compound: mm.isCompound()
+            directed: DD.isDirected(),
+            multigraph: DD.isMultigraph(),
+            compound: DD.isCompound()
           },
-          nodes: bm(mm),
-          edges: Vm(mm)
+          nodes: CD(DD),
+          edges: FD(DD)
         },
-        Qm = mm.graph();
-      return void 0 !== Qm && (xm.value = structuredClone(Qm)), xm
+        aD = DD.graph();
+      return void 0 !== aD && (ED.value = structuredClone(aD)), ED
     }
 
-    function bm(mm) {
-      return mm.nodes().map((xm => {
-        let Qm = mm.node(xm),
-          am = mm.parent(xm),
-          Xm = {
-            v: xm
+    function CD(DD) {
+      return DD.nodes().map((ED => {
+        let aD = DD.node(ED),
+          cD = DD.parent(ED),
+          mD = {
+            v: ED
           };
-        return void 0 !== Qm && (Xm.value = Qm), void 0 !== am && (Xm.parent = am), Xm
+        return void 0 !== aD && (mD.value = aD), void 0 !== cD && (mD.parent = cD), mD
       }))
     }
 
-    function Vm(mm) {
-      return mm.edges().map((xm => {
-        let Qm = mm.edge(xm),
-          am = {
-            v: xm.v,
-            w: xm.w
+    function FD(DD) {
+      return DD.edges().map((ED => {
+        let aD = DD.edge(ED),
+          cD = {
+            v: ED.v,
+            w: ED.w
           };
-        return void 0 !== xm.name && (am.name = xm.name), void 0 !== Qm && (am.value = Qm), am
+        return void 0 !== ED.name && (cD.name = ED.name), void 0 !== aD && (cD.value = aD), cD
       }))
     }
 
-    function Dm(mm) {
-      let xm = new Ym(mm.options);
-      return void 0 !== mm.value && xm.setGraph(mm.value), mm.nodes.forEach((mm => {
-        xm.setNode(mm.v, mm.value), mm.parent && xm.setParent(mm.v, mm.parent)
-      })), mm.edges.forEach((mm => {
-        xm.setEdge({
-          v: mm.v,
-          w: mm.w,
-          name: mm.name
-        }, mm.value)
-      })), xm
+    function jD(DD) {
+      let ED = new nD(DD.options);
+      return void 0 !== DD.value && ED.setGraph(DD.value), DD.nodes.forEach((DD => {
+        ED.setNode(DD.v, DD.value), DD.parent && ED.setParent(DD.v, DD.parent)
+      })), DD.edges.forEach((DD => {
+        ED.setEdge({
+          v: DD.v,
+          w: DD.w,
+          name: DD.name
+        }, DD.value)
+      })), ED
     }
-    gm({}, {
-      read: () => Dm,
-      write: () => Fm
+    vD({}, {
+      read: () => jD,
+      write: () => SD
     });
-    var um = {};
-    gm(um, {
-      CycleException: () => sm,
-      bellmanFord: () => tm,
-      components: () => Jm,
-      dijkstra: () => km,
-      dijkstraAll: () => om,
-      findCycles: () => Tm,
-      floydWarshall: () => dm,
-      isAcyclic: () => fm,
-      postorder: () => wm,
-      preorder: () => Im,
-      prim: () => Em,
-      shortestPaths: () => Bm,
-      tarjan: () => Sm,
-      topsort: () => Gm
+    var VD = {};
+    vD(VD, {
+      CycleException: () => HD,
+      bellmanFord: () => bD,
+      components: () => WD,
+      dijkstra: () => AD,
+      dijkstraAll: () => PD,
+      findCycles: () => GD,
+      floydWarshall: () => KD,
+      isAcyclic: () => rD,
+      postorder: () => RD,
+      preorder: () => XD,
+      prim: () => oD,
+      shortestPaths: () => LD,
+      tarjan: () => ND,
+      topsort: () => QD
     });
-    var Pm = () => 1;
+    var eD = () => 1;
 
-    function tm(mm, xm, Qm, am) {
-      return function(mm, xm, Qm, am) {
-        let Xm, Om = {},
-          nm = 0,
-          gm = mm.nodes(),
-          Ym = function(mm) {
-            let xm = Om[mm.v],
-              am = Om[mm.w];
-            if (!xm || !am) return;
-            let nm = Qm(mm);
-            xm.distance + nm < am.distance && (Om[mm.w] = {
-              distance: xm.distance + nm,
-              predecessor: mm.v
-            }, Xm = !0)
+    function bD(DD, ED, aD, cD) {
+      return function(DD, ED, aD, cD) {
+        let mD, kD = {},
+          TD = 0,
+          vD = DD.nodes(),
+          nD = function(DD) {
+            let ED = kD[DD.v],
+              cD = kD[DD.w];
+            if (!ED || !cD) return;
+            let TD = aD(DD);
+            ED.distance + TD < cD.distance && (kD[DD.w] = {
+              distance: ED.distance + TD,
+              predecessor: DD.v
+            }, mD = !0)
           },
-          cm = function() {
-            gm.forEach((function(mm) {
-              am(mm).forEach((function(xm) {
-                let Qm = xm.v === mm ? xm.v : xm.w,
-                  am = Qm === xm.v ? xm.w : xm.v;
-                Ym({
-                  v: Qm,
-                  w: am
+          sD = function() {
+            vD.forEach((function(DD) {
+              cD(DD).forEach((function(ED) {
+                let aD = ED.v === DD ? ED.v : ED.w,
+                  cD = aD === ED.v ? ED.w : ED.v;
+                nD({
+                  v: aD,
+                  w: cD
                 })
               }))
             }))
           };
-        gm.forEach((function(mm) {
-          let Qm = mm === xm ? 0 : Number.POSITIVE_INFINITY;
-          Om[mm] = {
-            distance: Qm,
+        vD.forEach((function(DD) {
+          let aD = DD === ED ? 0 : Number.POSITIVE_INFINITY;
+          kD[DD] = {
+            distance: aD,
             predecessor: ""
           }
         }));
-        let Km = gm.length;
-        for (let ym = 1; ym < Km && (Xm = !1, nm++, cm(), Xm); ym++);
-        if (nm === Km - 1 && (Xm = !1, cm(), Xm)) throw new Error("The graph contains a negative weight cycle");
-        return Om
-      }(mm, String(xm), Qm || Pm, am || function(xm) {
-        var Qm;
-        return null != (Qm = mm.outEdges(xm)) ? Qm : []
+        let ID = vD.length;
+        for (let uD = 1; uD < ID && (mD = !1, TD++, sD(), mD); uD++);
+        if (TD === ID - 1 && (mD = !1, sD(), mD)) throw new Error("The graph contains a negative weight cycle");
+        return kD
+      }(DD, String(ED), aD || eD, cD || function(ED) {
+        var aD;
+        return null != (aD = DD.outEdges(ED)) ? aD : []
       })
     }
 
-    function Jm(mm) {
-      let xm, Qm = {},
-        am = [];
+    function WD(DD) {
+      let ED, aD = {},
+        cD = [];
 
-      function Xm(am) {
-        var Om, nm;
-        am in Qm || (Qm[am] = !0, xm.push(am), null == (Om = mm.successors(am)) || Om.forEach(Xm), null == (nm = mm.predecessors(am)) || nm.forEach(Xm))
+      function mD(cD) {
+        var kD, TD;
+        cD in aD || (aD[cD] = !0, ED.push(cD), null == (kD = DD.successors(cD)) || kD.forEach(mD), null == (TD = DD.predecessors(cD)) || TD.forEach(mD))
       }
-      return mm.nodes().forEach((function(mm) {
-        xm = [], Xm(mm), xm.length && am.push(xm)
-      })), am
+      return DD.nodes().forEach((function(DD) {
+        ED = [], mD(DD), ED.length && cD.push(ED)
+      })), cD
     }
-    var Am = class {
+    var wD = class {
         constructor() {
           this._arr = [], this._keyIndices = {}
         }
@@ -398,1915 +398,1915 @@ export const modules = {
           return this._arr.length
         }
         keys() {
-          return this._arr.map((mm => mm.key))
+          return this._arr.map((DD => DD.key))
         }
-        has(mm) {
-          return mm in this._keyIndices
+        has(DD) {
+          return DD in this._keyIndices
         }
-        priority(mm) {
-          let xm = this._keyIndices[mm];
-          if (void 0 !== xm) return this._arr[xm].priority
+        priority(DD) {
+          let ED = this._keyIndices[DD];
+          if (void 0 !== ED) return this._arr[ED].priority
         }
         min() {
           if (0 === this.size()) throw new Error("Queue underflow");
           return this._arr[0].key
         }
-        add(mm, xm) {
-          let Qm = this._keyIndices,
-            am = String(mm);
-          if (!(am in Qm)) {
-            let mm = this._arr,
-              Xm = mm.length;
-            return Qm[am] = Xm, mm.push({
-              key: am,
-              priority: xm
-            }), this._decrease(Xm), !0
+        add(DD, ED) {
+          let aD = this._keyIndices,
+            cD = String(DD);
+          if (!(cD in aD)) {
+            let DD = this._arr,
+              mD = DD.length;
+            return aD[cD] = mD, DD.push({
+              key: cD,
+              priority: ED
+            }), this._decrease(mD), !0
           }
           return !1
         }
         removeMin() {
           if (0 === this.size()) throw new Error("Queue underflow");
           this._swap(0, this._arr.length - 1);
-          let mm = this._arr.pop();
-          return delete this._keyIndices[mm.key], this._heapify(0), mm.key
+          let DD = this._arr.pop();
+          return delete this._keyIndices[DD.key], this._heapify(0), DD.key
         }
-        decrease(mm, xm) {
-          let Qm = this._keyIndices[mm];
-          if (void 0 === Qm) throw new Error(`Key not found: ${mm}`);
-          let am = this._arr[Qm].priority;
-          if (xm > am) throw new Error(`New priority is greater than current priority. Key: ${mm} Old: ${am} New: ${xm}`);
-          this._arr[Qm].priority = xm, this._decrease(Qm)
+        decrease(DD, ED) {
+          let aD = this._keyIndices[DD];
+          if (void 0 === aD) throw new Error(`Key not found: ${DD}`);
+          let cD = this._arr[aD].priority;
+          if (ED > cD) throw new Error(`New priority is greater than current priority. Key: ${DD} Old: ${cD} New: ${ED}`);
+          this._arr[aD].priority = ED, this._decrease(aD)
         }
-        _heapify(mm) {
-          let xm = this._arr,
-            Qm = 2 * mm,
-            am = Qm + 1,
-            Xm = mm;
-          Qm < xm.length && (Xm = xm[Qm].priority < xm[Xm].priority ? Qm : Xm, am < xm.length && (Xm = xm[am].priority < xm[Xm].priority ? am : Xm), Xm !== mm && (this._swap(mm, Xm), this._heapify(Xm)))
+        _heapify(DD) {
+          let ED = this._arr,
+            aD = 2 * DD,
+            cD = aD + 1,
+            mD = DD;
+          aD < ED.length && (mD = ED[aD].priority < ED[mD].priority ? aD : mD, cD < ED.length && (mD = ED[cD].priority < ED[mD].priority ? cD : mD), mD !== DD && (this._swap(DD, mD), this._heapify(mD)))
         }
-        _decrease(mm) {
-          let xm, Qm = this._arr,
-            am = Qm[mm].priority;
-          for (; 0 !== mm && (xm = mm >> 1, !(Qm[xm].priority < am));) this._swap(mm, xm), mm = xm
+        _decrease(DD) {
+          let ED, aD = this._arr,
+            cD = aD[DD].priority;
+          for (; 0 !== DD && (ED = DD >> 1, !(aD[ED].priority < cD));) this._swap(DD, ED), DD = ED
         }
-        _swap(mm, xm) {
-          let Qm = this._arr,
-            am = this._keyIndices,
-            Xm = Qm[mm],
-            Om = Qm[xm];
-          Qm[mm] = Om, Qm[xm] = Xm, am[Om.key] = mm, am[Xm.key] = xm
+        _swap(DD, ED) {
+          let aD = this._arr,
+            cD = this._keyIndices,
+            mD = aD[DD],
+            kD = aD[ED];
+          aD[DD] = kD, aD[ED] = mD, cD[kD.key] = DD, cD[mD.key] = ED
         }
       },
-      Zm = () => 1;
+      MD = () => 1;
 
-    function km(mm, xm, Qm, am) {
-      return function(mm, xm, Qm, am) {
-        let Xm, Om, nm = {},
-          gm = new Am,
-          Ym = function(mm) {
-            let xm = mm.v !== Xm ? mm.v : mm.w,
-              am = nm[xm];
-            if (!am) return;
-            let Ym = Qm(mm),
-              cm = Om.distance + Ym;
-            if (Ym < 0) throw new Error("dijkstra does not allow negative edge weights. Bad edge: " + mm + " Weight: " + Ym);
-            cm < am.distance && (am.distance = cm, am.predecessor = Xm, gm.decrease(xm, cm))
+    function AD(DD, ED, aD, cD) {
+      return function(DD, ED, aD, cD) {
+        let mD, kD, TD = {},
+          vD = new wD,
+          nD = function(DD) {
+            let ED = DD.v !== mD ? DD.v : DD.w,
+              cD = TD[ED];
+            if (!cD) return;
+            let nD = aD(DD),
+              sD = kD.distance + nD;
+            if (nD < 0) throw new Error("dijkstra does not allow negative edge weights. Bad edge: " + DD + " Weight: " + nD);
+            sD < cD.distance && (cD.distance = sD, cD.predecessor = mD, vD.decrease(ED, sD))
           };
-        for (mm.nodes().forEach((function(mm) {
-            let Qm = mm === xm ? 0 : Number.POSITIVE_INFINITY;
-            nm[mm] = {
-              distance: Qm,
+        for (DD.nodes().forEach((function(DD) {
+            let aD = DD === ED ? 0 : Number.POSITIVE_INFINITY;
+            TD[DD] = {
+              distance: aD,
               predecessor: ""
-            }, gm.add(mm, Qm)
-          })); gm.size() > 0;) {
-          Xm = gm.removeMin();
-          let mm = nm[Xm];
-          if (!mm || mm.distance === Number.POSITIVE_INFINITY) break;
-          Om = mm, am(Xm).forEach(Ym)
+            }, vD.add(DD, aD)
+          })); vD.size() > 0;) {
+          mD = vD.removeMin();
+          let DD = TD[mD];
+          if (!DD || DD.distance === Number.POSITIVE_INFINITY) break;
+          kD = DD, cD(mD).forEach(nD)
         }
-        return nm
-      }(mm, String(xm), Qm || Zm, am || function(xm) {
-        var Qm;
-        return null != (Qm = mm.outEdges(xm)) ? Qm : []
+        return TD
+      }(DD, String(ED), aD || MD, cD || function(ED) {
+        var aD;
+        return null != (aD = DD.outEdges(ED)) ? aD : []
       })
     }
 
-    function om(mm, xm, Qm) {
-      return mm.nodes().reduce((function(am, Xm) {
-        return am[Xm] = km(mm, Xm, xm, Qm), am
+    function PD(DD, ED, aD) {
+      return DD.nodes().reduce((function(cD, mD) {
+        return cD[mD] = AD(DD, mD, ED, aD), cD
       }), {})
     }
 
-    function Sm(mm) {
-      let xm = 0,
-        Qm = [],
-        am = {},
-        Xm = [];
+    function ND(DD) {
+      let ED = 0,
+        aD = [],
+        cD = {},
+        mD = [];
 
-      function Om(nm) {
-        var gm;
-        let Ym = am[nm] = {
+      function kD(TD) {
+        var vD;
+        let nD = cD[TD] = {
           onStack: !0,
-          lowlink: xm,
-          index: xm++
+          lowlink: ED,
+          index: ED++
         };
-        if (Qm.push(nm), null == (gm = mm.successors(nm)) || gm.forEach((function(mm) {
-            if (mm in am) {
-              let xm = am[mm];
-              null != xm && xm.onStack && (Ym.lowlink = Math.min(Ym.lowlink, xm.index))
+        if (aD.push(TD), null == (vD = DD.successors(TD)) || vD.forEach((function(DD) {
+            if (DD in cD) {
+              let ED = cD[DD];
+              null != ED && ED.onStack && (nD.lowlink = Math.min(nD.lowlink, ED.index))
             } else {
-              Om(mm);
-              let xm = am[mm];
-              xm && (Ym.lowlink = Math.min(Ym.lowlink, xm.lowlink))
+              kD(DD);
+              let ED = cD[DD];
+              ED && (nD.lowlink = Math.min(nD.lowlink, ED.lowlink))
             }
-          })), Ym.lowlink === Ym.index) {
-          let mm, xm = [];
+          })), nD.lowlink === nD.index) {
+          let DD, ED = [];
           do {
-            mm = Qm.pop();
-            let Xm = am[mm];
-            Xm && (Xm.onStack = !1), xm.push(mm)
-          } while (nm !== mm);
-          Xm.push(xm)
+            DD = aD.pop();
+            let mD = cD[DD];
+            mD && (mD.onStack = !1), ED.push(DD)
+          } while (TD !== DD);
+          mD.push(ED)
         }
       }
-      return mm.nodes().forEach((function(mm) {
-        mm in am || Om(mm)
-      })), Xm
+      return DD.nodes().forEach((function(DD) {
+        DD in cD || kD(DD)
+      })), mD
     }
 
-    function Tm(mm) {
-      return Sm(mm).filter((function(xm) {
-        var Qm;
-        let am = xm[0];
-        return !!am && (xm.length > 1 || 1 === xm.length && (null != (Qm = mm.outEdges(am, am)) ? Qm : []).length > 0)
+    function GD(DD) {
+      return ND(DD).filter((function(ED) {
+        var aD;
+        let cD = ED[0];
+        return !!cD && (ED.length > 1 || 1 === ED.length && (null != (aD = DD.outEdges(cD, cD)) ? aD : []).length > 0)
       }))
     }
-    var rm = () => 1;
+    var tD = () => 1;
 
-    function dm(mm, xm, Qm) {
-      return function(mm, xm, Qm) {
-        let am = {},
-          Xm = mm.nodes();
-        return Xm.forEach((function(mm) {
-          let Om = {};
-          am[mm] = Om, Om[mm] = {
+    function KD(DD, ED, aD) {
+      return function(DD, ED, aD) {
+        let cD = {},
+          mD = DD.nodes();
+        return mD.forEach((function(DD) {
+          let kD = {};
+          cD[DD] = kD, kD[DD] = {
             distance: 0,
             predecessor: ""
-          }, Xm.forEach((function(xm) {
-            mm !== xm && (Om[xm] = {
+          }, mD.forEach((function(ED) {
+            DD !== ED && (kD[ED] = {
               distance: Number.POSITIVE_INFINITY,
               predecessor: ""
             })
-          })), Qm(mm).forEach((function(Qm) {
-            let am = Qm.v === mm ? Qm.w : Qm.v,
-              Xm = xm(Qm);
-            Om[am] = {
-              distance: Xm,
-              predecessor: mm
+          })), aD(DD).forEach((function(aD) {
+            let cD = aD.v === DD ? aD.w : aD.v,
+              mD = ED(aD);
+            kD[cD] = {
+              distance: mD,
+              predecessor: DD
             }
           }))
-        })), Xm.forEach((function(mm) {
-          let xm = am[mm];
-          xm && Xm.forEach((function(Qm) {
-            let Om = am[Qm];
-            Om && Xm.forEach((function(Qm) {
-              let am = Om[mm],
-                Xm = xm[Qm],
-                nm = Om[Qm];
-              if (am && Xm && nm) {
-                let mm = am.distance + Xm.distance;
-                mm < nm.distance && (nm.distance = mm, nm.predecessor = Xm.predecessor)
+        })), mD.forEach((function(DD) {
+          let ED = cD[DD];
+          ED && mD.forEach((function(aD) {
+            let kD = cD[aD];
+            kD && mD.forEach((function(aD) {
+              let cD = kD[DD],
+                mD = ED[aD],
+                TD = kD[aD];
+              if (cD && mD && TD) {
+                let DD = cD.distance + mD.distance;
+                DD < TD.distance && (TD.distance = DD, TD.predecessor = mD.predecessor)
               }
             }))
           }))
-        })), am
-      }(mm, xm || rm, Qm || function(xm) {
-        var Qm;
-        return null != (Qm = mm.outEdges(xm)) ? Qm : []
+        })), cD
+      }(DD, ED || tD, aD || function(ED) {
+        var aD;
+        return null != (aD = DD.outEdges(ED)) ? aD : []
       })
     }
-    var sm = class extends Error {
-      constructor(mm) {
-        super(mm), this.name = "CycleException"
+    var HD = class extends Error {
+      constructor(DD) {
+        super(DD), this.name = "CycleException"
       }
     };
 
-    function Gm(mm) {
-      let xm = {},
-        Qm = {},
-        am = [];
-      if (mm.sinks().forEach((function Xm(Om) {
-          var nm;
-          if (Om in Qm) throw new sm;
-          Om in xm || (Qm[Om] = !0, xm[Om] = !0, null == (nm = mm.predecessors(Om)) || nm.forEach(Xm), delete Qm[Om], am.push(Om))
-        })), Object.keys(xm).length !== mm.nodeCount()) throw new sm;
-      return am
+    function QD(DD) {
+      let ED = {},
+        aD = {},
+        cD = [];
+      if (DD.sinks().forEach((function mD(kD) {
+          var TD;
+          if (kD in aD) throw new HD;
+          kD in ED || (aD[kD] = !0, ED[kD] = !0, null == (TD = DD.predecessors(kD)) || TD.forEach(mD), delete aD[kD], cD.push(kD))
+        })), Object.keys(ED).length !== DD.nodeCount()) throw new HD;
+      return cD
     }
 
-    function fm(mm) {
+    function rD(DD) {
       try {
-        Gm(mm)
-      } catch (xm) {
-        if (xm instanceof sm) return !1;
-        throw xm
+        QD(DD)
+      } catch (ED) {
+        if (ED instanceof HD) return !1;
+        throw ED
       }
       return !0
     }
 
-    function hm(mm, xm, Qm, am, Xm) {
-      Array.isArray(xm) || (xm = [xm]);
-      let Om = xm => {
-          var Qm;
-          return null != (Qm = mm.isDirected() ? mm.successors(xm) : mm.neighbors(xm)) ? Qm : []
+    function qD(DD, ED, aD, cD, mD) {
+      Array.isArray(ED) || (ED = [ED]);
+      let kD = ED => {
+          var aD;
+          return null != (aD = DD.isDirected() ? DD.successors(ED) : DD.neighbors(ED)) ? aD : []
         },
-        nm = {};
-      return xm.forEach((function(xm) {
-        if (!mm.hasNode(xm)) throw new Error("Graph does not have node: " + xm);
-        Xm = Um(mm, xm, "post" === Qm, nm, Om, am, Xm)
-      })), Xm
+        TD = {};
+      return ED.forEach((function(ED) {
+        if (!DD.hasNode(ED)) throw new Error("Graph does not have node: " + ED);
+        mD = BD(DD, ED, "post" === aD, TD, kD, cD, mD)
+      })), mD
     }
 
-    function Um(mm, xm, Qm, am, Xm, Om, nm) {
-      return xm in am || (am[xm] = !0, Qm || (nm = Om(nm, xm)), Xm(xm).forEach((function(xm) {
-        nm = Um(mm, xm, Qm, am, Xm, Om, nm)
-      })), Qm && (nm = Om(nm, xm))), nm
+    function BD(DD, ED, aD, cD, mD, kD, TD) {
+      return ED in cD || (cD[ED] = !0, aD || (TD = kD(TD, ED)), mD(ED).forEach((function(ED) {
+        TD = BD(DD, ED, aD, cD, mD, kD, TD)
+      })), aD && (TD = kD(TD, ED))), TD
     }
 
-    function Nm(mm, xm, Qm) {
-      return hm(mm, xm, Qm, (function(mm, xm) {
-        return mm.push(xm), mm
+    function JD(DD, ED, aD) {
+      return qD(DD, ED, aD, (function(DD, ED) {
+        return DD.push(ED), DD
       }), [])
     }
 
-    function wm(mm, xm) {
-      return Nm(mm, xm, "post")
+    function RD(DD, ED) {
+      return JD(DD, ED, "post")
     }
 
-    function Im(mm, xm) {
-      return Nm(mm, xm, "pre")
+    function XD(DD, ED) {
+      return JD(DD, ED, "pre")
     }
 
-    function Em(mm, xm) {
-      var Qm;
-      let am, Xm = new Ym,
-        Om = {},
-        nm = new Am;
+    function oD(DD, ED) {
+      var aD;
+      let cD, mD = new nD,
+        kD = {},
+        TD = new wD;
 
-      function gm(mm) {
-        let Qm = mm.v === am ? mm.w : mm.v,
-          Xm = nm.priority(Qm);
-        if (void 0 !== Xm) {
-          let gm = xm(mm);
-          gm < Xm && (Om[Qm] = am, nm.decrease(Qm, gm))
+      function vD(DD) {
+        let aD = DD.v === cD ? DD.w : DD.v,
+          mD = TD.priority(aD);
+        if (void 0 !== mD) {
+          let vD = ED(DD);
+          vD < mD && (kD[aD] = cD, TD.decrease(aD, vD))
         }
       }
-      if (0 === mm.nodeCount()) return Xm;
-      mm.nodes().forEach((function(mm) {
-        nm.add(mm, Number.POSITIVE_INFINITY), Xm.setNode(mm)
+      if (0 === DD.nodeCount()) return mD;
+      DD.nodes().forEach((function(DD) {
+        TD.add(DD, Number.POSITIVE_INFINITY), mD.setNode(DD)
       }));
-      let cm = mm.nodes()[0];
-      void 0 !== cm && nm.decrease(cm, 0);
-      let Km = !1;
-      for (; nm.size() > 0;) {
-        if (am = nm.removeMin(), am in Om) Xm.setEdge(am, Om[am]);
+      let sD = DD.nodes()[0];
+      void 0 !== sD && TD.decrease(sD, 0);
+      let ID = !1;
+      for (; TD.size() > 0;) {
+        if (cD = TD.removeMin(), cD in kD) mD.setEdge(cD, kD[cD]);
         else {
-          if (Km) throw new Error("Input graph is not connected: " + mm);
-          Km = !0
+          if (ID) throw new Error("Input graph is not connected: " + DD);
+          ID = !0
         }
-        null == (Qm = mm.nodeEdges(am)) || Qm.forEach(gm)
+        null == (aD = DD.nodeEdges(cD)) || aD.forEach(vD)
       }
-      return Xm
+      return mD
     }
 
-    function Bm(mm, xm, Qm, am) {
-      return function(mm, xm, Qm, am) {
-        if (void 0 === Qm) return km(mm, xm, Qm, am);
-        let Xm = !1,
-          Om = mm.nodes();
-        for (let nm = 0; nm < Om.length; nm++) {
-          let gm = Om[nm];
-          if (void 0 === gm) continue;
-          let Ym = am(gm);
-          for (let mm = 0; mm < Ym.length; mm++) {
-            let xm = Ym[mm];
-            if (!xm) continue;
-            let am = xm.v === gm ? xm.v : xm.w;
-            Qm({
-              v: am,
-              w: am === xm.v ? xm.w : xm.v
-            }) < 0 && (Xm = !0)
+    function LD(DD, ED, aD, cD) {
+      return function(DD, ED, aD, cD) {
+        if (void 0 === aD) return AD(DD, ED, aD, cD);
+        let mD = !1,
+          kD = DD.nodes();
+        for (let TD = 0; TD < kD.length; TD++) {
+          let vD = kD[TD];
+          if (void 0 === vD) continue;
+          let nD = cD(vD);
+          for (let DD = 0; DD < nD.length; DD++) {
+            let ED = nD[DD];
+            if (!ED) continue;
+            let cD = ED.v === vD ? ED.v : ED.w;
+            aD({
+              v: cD,
+              w: cD === ED.v ? ED.w : ED.v
+            }) < 0 && (mD = !0)
           }
-          if (Xm) return tm(mm, xm, Qm, am)
+          if (mD) return bD(DD, ED, aD, cD)
         }
-        return km(mm, xm, Qm, am)
-      }(mm, xm, Qm, null != am ? am : xm => {
-        var Qm;
-        return null != (Qm = mm.outEdges(xm)) ? Qm : []
+        return AD(DD, ED, aD, cD)
+      }(DD, ED, aD, null != cD ? cD : ED => {
+        var aD;
+        return null != (aD = DD.outEdges(ED)) ? aD : []
       })
     }
-    var pm = Ym;
+    var xD = nD;
 
-    function lm(mm, xm, Qm, am) {
-      let Xm = am;
-      for (; mm.hasNode(Xm);) Xm = mx(am);
-      return Qm.dummy = xm, mm.setNode(Xm, Qm), Xm
+    function iD(DD, ED, aD, cD) {
+      let mD = cD;
+      for (; DD.hasNode(mD);) mD = dD(cD);
+      return aD.dummy = ED, DD.setNode(mD, aD), mD
     }
 
-    function Mm(mm) {
-      let xm = new pm({
-        multigraph: mm.isMultigraph()
-      }).setGraph(mm.graph());
-      return mm.nodes().forEach((Qm => {
-        mm.children(Qm).length || xm.setNode(Qm, mm.node(Qm))
-      })), mm.edges().forEach((Qm => {
-        xm.setEdge(Qm, mm.edge(Qm))
-      })), xm
+    function zD(DD) {
+      let ED = new xD({
+        multigraph: DD.isMultigraph()
+      }).setGraph(DD.graph());
+      return DD.nodes().forEach((aD => {
+        DD.children(aD).length || ED.setNode(aD, DD.node(aD))
+      })), DD.edges().forEach((aD => {
+        ED.setEdge(aD, DD.edge(aD))
+      })), ED
     }
 
-    function im(mm, xm) {
-      let Qm, am, Xm = mm.x,
-        Om = mm.y,
-        nm = xm.x - Xm,
-        gm = xm.y - Om,
-        Ym = mm.width / 2,
-        cm = mm.height / 2;
-      if (!nm && !gm) throw new Error("Not possible to find intersection inside of the rectangle");
-      return Math.abs(gm) * Ym > Math.abs(nm) * cm ? (gm < 0 && (cm = -cm), Qm = cm * nm / gm, am = cm) : (nm < 0 && (Ym = -Ym), Qm = Ym, am = Ym * gm / nm), {
-        x: Xm + Qm,
-        y: Om + am
+    function fD(DD, ED) {
+      let aD, cD, mD = DD.x,
+        kD = DD.y,
+        TD = ED.x - mD,
+        vD = ED.y - kD,
+        nD = DD.width / 2,
+        sD = DD.height / 2;
+      if (!TD && !vD) throw new Error("Not possible to find intersection inside of the rectangle");
+      return Math.abs(vD) * nD > Math.abs(TD) * sD ? (vD < 0 && (sD = -sD), aD = sD * TD / vD, cD = sD) : (TD < 0 && (nD = -nD), aD = nD, cD = nD * vD / TD), {
+        x: mD + aD,
+        y: kD + cD
       }
     }
 
-    function Wm(mm) {
-      let xm = xx(Lm(mm) + 1).map((() => []));
-      return mm.nodes().forEach((Qm => {
-        let am = mm.node(Qm),
-          Xm = am.rank;
-        void 0 !== Xm && (xm[Xm] || (xm[Xm] = []), xm[Xm][am.order] = Qm)
-      })), xm
+    function lD(DD) {
+      let ED = DE(pD(DD) + 1).map((() => []));
+      return DD.nodes().forEach((aD => {
+        let cD = DD.node(aD),
+          mD = cD.rank;
+        void 0 !== mD && (ED[mD] || (ED[mD] = []), ED[mD][cD.order] = aD)
+      })), ED
     }
 
-    function jm(mm, xm, Qm, am) {
-      let Xm = {
+    function hD(DD, ED, aD, cD) {
+      let mD = {
         width: 0,
         height: 0
       };
-      return arguments.length >= 4 && (Xm.rank = Qm, Xm.order = am), lm(mm, "border", Xm, xm)
+      return arguments.length >= 4 && (mD.rank = aD, mD.order = cD), iD(DD, "border", mD, ED)
     }
-    var qm = 65535;
+    var YD = 65535;
 
-    function zm(mm, xm) {
-      if (xm.length > qm) {
-        let Qm = function(mm) {
-          let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : qm,
-            Qm = [];
-          for (let am = 0; am < mm.length; am += xm) {
-            let Xm = mm.slice(am, am + xm);
-            Qm.push(Xm)
+    function UD(DD, ED) {
+      if (ED.length > YD) {
+        let aD = function(DD) {
+          let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : YD,
+            aD = [];
+          for (let cD = 0; cD < DD.length; cD += ED) {
+            let mD = DD.slice(cD, cD + ED);
+            aD.push(mD)
           }
-          return Qm
-        }(xm);
-        return mm(...Qm.map((xm => mm(...xm))))
+          return aD
+        }(ED);
+        return DD(...aD.map((ED => DD(...ED))))
       }
-      return mm(...xm)
+      return DD(...ED)
     }
 
-    function Lm(mm) {
-      let xm = mm.nodes().map((xm => {
-        let Qm = mm.node(xm).rank;
-        return void 0 === Qm ? Number.MIN_VALUE : Qm
+    function pD(DD) {
+      let ED = DD.nodes().map((ED => {
+        let aD = DD.node(ED).rank;
+        return void 0 === aD ? Number.MIN_VALUE : aD
       }));
-      return zm(Math.max, xm)
+      return UD(Math.max, ED)
     }
 
-    function Cm(mm, xm) {
-      let Qm = Date.now();
+    function gD(DD, ED) {
+      let aD = Date.now();
       try {
-        return xm()
+        return ED()
       } finally {
-        console.log(mm + " time: " + (Date.now() - Qm) + "ms")
+        console.log(DD + " time: " + (Date.now() - aD) + "ms")
       }
     }
 
-    function Rm(mm, xm) {
-      return xm()
+    function ZD(DD, ED) {
+      return ED()
     }
-    var Hm = 0;
+    var OD = 0;
 
-    function mx(mm) {
-      return mm + "" + ++Hm
-    }
-
-    function xx(mm, xm) {
-      let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-      null == xm && (xm = mm, mm = 0);
-      let am = mm => mm < xm;
-      Qm < 0 && (am = mm => xm < mm);
-      let Xm = [];
-      for (let Om = mm; am(Om); Om += Qm) Xm.push(Om);
-      return Xm
+    function dD(DD) {
+      return DD + "" + ++OD
     }
 
-    function Qx(mm, xm) {
-      let Qm = {};
-      for (let am of xm) void 0 !== mm[am] && (Qm[am] = mm[am]);
-      return Qm
+    function DE(DD, ED) {
+      let aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      null == ED && (ED = DD, DD = 0);
+      let cD = DD => DD < ED;
+      aD < 0 && (cD = DD => ED < DD);
+      let mD = [];
+      for (let kD = DD; cD(kD); kD += aD) mD.push(kD);
+      return mD
     }
 
-    function ax(mm, xm) {
-      let Qm;
-      return Qm = "string" == typeof xm ? mm => mm[xm] : xm, Object.entries(mm).reduce(((mm, xm) => {
-        let [am, Xm] = xm;
-        return mm[am] = Qm(Xm, am), mm
+    function EE(DD, ED) {
+      let aD = {};
+      for (let cD of ED) void 0 !== DD[cD] && (aD[cD] = DD[cD]);
+      return aD
+    }
+
+    function aE(DD, ED) {
+      let aD;
+      return aD = "string" == typeof ED ? DD => DD[ED] : ED, Object.entries(DD).reduce(((DD, ED) => {
+        let [cD, mD] = ED;
+        return DD[cD] = aD(mD, cD), DD
       }), {})
     }
-    var Xx = "\0";
+    var cE = "\0";
 
-    function Ox(mm, xm, Qm) {
-      var am, Xm, Om, nm, gm, Ym;
-      if (!(mm && xm && Qm && "edge" === xm.dummy && "edge" === Qm.dummy && xm.edgeObj && Qm.edgeObj && mm[xm.edgeObj.v] && mm[Qm.edgeObj.v] && mm[xm.edgeObj.w] && mm[Qm.edgeObj.w])) return 0;
-      let cm = !0;
-      xm.edgeObj.w === Qm.edgeObj.w && (cm = !1);
-      let Km = cm ? null != (Xm = null == (am = mm[xm.edgeObj.v]) ? void 0 : am.rank) ? Xm : NaN : null != (nm = null == (Om = mm[xm.edgeObj.w]) ? void 0 : Om.rank) ? nm : NaN,
-        ym = Object.entries(mm).find((mm => {
-          var Qm, am;
-          return (null == (Qm = mm[1].edgeObj) ? void 0 : Qm.v) === xm.edgeObj.v && (null == (am = mm[1].edgeObj) ? void 0 : am.w) === xm.edgeObj.w && mm[1].rank === Km
+    function mE(DD, ED, aD) {
+      var cD, mD, kD, TD, vD, nD;
+      if (!(DD && ED && aD && "edge" === ED.dummy && "edge" === aD.dummy && ED.edgeObj && aD.edgeObj && DD[ED.edgeObj.v] && DD[aD.edgeObj.v] && DD[ED.edgeObj.w] && DD[aD.edgeObj.w])) return 0;
+      let sD = !0;
+      ED.edgeObj.w === aD.edgeObj.w && (sD = !1);
+      let ID = sD ? null != (mD = null == (cD = DD[ED.edgeObj.v]) ? void 0 : cD.rank) ? mD : NaN : null != (TD = null == (kD = DD[ED.edgeObj.w]) ? void 0 : kD.rank) ? TD : NaN,
+        uD = Object.entries(DD).find((DD => {
+          var aD, cD;
+          return (null == (aD = DD[1].edgeObj) ? void 0 : aD.v) === ED.edgeObj.v && (null == (cD = DD[1].edgeObj) ? void 0 : cD.w) === ED.edgeObj.w && DD[1].rank === ID
         })),
-        em = Object.entries(mm).find((mm => {
-          var xm, am;
-          return (null == (xm = mm[1].edgeObj) ? void 0 : xm.v) === Qm.edgeObj.v && (null == (am = mm[1].edgeObj) ? void 0 : am.w) === Qm.edgeObj.w && mm[1].rank === Km
+        yD = Object.entries(DD).find((DD => {
+          var ED, cD;
+          return (null == (ED = DD[1].edgeObj) ? void 0 : ED.v) === aD.edgeObj.v && (null == (cD = DD[1].edgeObj) ? void 0 : cD.w) === aD.edgeObj.w && DD[1].rank === ID
         }));
-      if (!ym || !em) return 0;
-      let Fm = null != (gm = ym[1].order) ? gm : NaN,
-        bm = null != (Ym = em[1].order) ? Ym : NaN;
-      return isNaN(Fm - bm) ? 0 : Fm - bm
+      if (!uD || !yD) return 0;
+      let SD = null != (vD = uD[1].order) ? vD : NaN,
+        CD = null != (nD = yD[1].order) ? nD : NaN;
+      return isNaN(SD - CD) ? 0 : SD - CD
     }
-    var nx = "3.1.1";
+    var kE = "3.1.1";
 
-    function gx(mm) {
-      mm._prev._next = mm._next, mm._next._prev = mm._prev, delete mm._next, delete mm._prev
+    function TE(DD) {
+      DD._prev._next = DD._next, DD._next._prev = DD._prev, delete DD._next, delete DD._prev
     }
 
-    function Yx(mm, xm) {
-      if ("_next" !== mm && "_prev" !== mm) return xm
+    function vE(DD, ED) {
+      if ("_next" !== DD && "_prev" !== DD) return ED
     }
-    var vx = class {
+    var nE = class {
         constructor() {
-          Xm(this, "_sentinel");
-          let mm = {};
-          mm._next = mm._prev = mm, this._sentinel = mm
+          mD(this, "_sentinel");
+          let DD = {};
+          DD._next = DD._prev = DD, this._sentinel = DD
         }
         dequeue() {
-          let mm = this._sentinel,
-            xm = mm._prev;
-          if (xm !== mm) return gx(xm), xm
+          let DD = this._sentinel,
+            ED = DD._prev;
+          if (ED !== DD) return TE(ED), ED
         }
-        enqueue(mm) {
-          let xm = this._sentinel;
-          mm._prev && mm._next && gx(mm), mm._next = xm._next, xm._next._prev = mm, xm._next = mm, mm._prev = xm
+        enqueue(DD) {
+          let ED = this._sentinel;
+          DD._prev && DD._next && TE(DD), DD._next = ED._next, ED._next._prev = DD, ED._next = DD, DD._prev = ED
         }
         toString() {
-          let mm = [],
-            xm = this._sentinel,
-            Qm = xm._prev;
-          for (; Qm !== xm;) mm.push(JSON.stringify(Qm, Yx)), Qm = Qm._prev;
-          return "[" + mm.join(", ") + "]"
+          let DD = [],
+            ED = this._sentinel,
+            aD = ED._prev;
+          for (; aD !== ED;) DD.push(JSON.stringify(aD, vE)), aD = aD._prev;
+          return "[" + DD.join(", ") + "]"
         }
       },
-      cx = () => 1;
+      sE = () => 1;
 
-    function Kx(mm, xm) {
-      if (mm.nodeCount() <= 1) return [];
-      let Qm = function(mm, xm) {
-        let Qm = new pm,
-          am = 0,
-          Xm = 0;
-        mm.nodes().forEach((mm => {
-          Qm.setNode(mm, {
-            v: mm,
+    function IE(DD, ED) {
+      if (DD.nodeCount() <= 1) return [];
+      let aD = function(DD, ED) {
+        let aD = new xD,
+          cD = 0,
+          mD = 0;
+        DD.nodes().forEach((DD => {
+          aD.setNode(DD, {
+            v: DD,
             in: 0,
             out: 0
           })
-        })), mm.edges().forEach((mm => {
-          let Om = Qm.edge(mm.v, mm.w) || 0,
-            nm = xm(mm),
-            gm = Om + nm;
-          Qm.setEdge(mm.v, mm.w, gm);
-          let Ym = Qm.node(mm.v),
-            cm = Qm.node(mm.w);
-          Xm = Math.max(Xm, Ym.out += nm), am = Math.max(am, cm.in += nm)
+        })), DD.edges().forEach((DD => {
+          let kD = aD.edge(DD.v, DD.w) || 0,
+            TD = ED(DD),
+            vD = kD + TD;
+          aD.setEdge(DD.v, DD.w, vD);
+          let nD = aD.node(DD.v),
+            sD = aD.node(DD.w);
+          mD = Math.max(mD, nD.out += TD), cD = Math.max(cD, sD.in += TD)
         }));
-        let Om = function(mm) {
-            let xm = [];
-            for (let Qm = 0; Qm < mm; Qm++) xm.push(Qm);
-            return xm
-          }(Xm + am + 3).map((() => new vx)),
-          nm = am + 1;
-        return Qm.nodes().forEach((mm => {
-          ex(Om, nm, Qm.node(mm))
+        let kD = function(DD) {
+            let ED = [];
+            for (let aD = 0; aD < DD; aD++) ED.push(aD);
+            return ED
+          }(mD + cD + 3).map((() => new nE)),
+          TD = cD + 1;
+        return aD.nodes().forEach((DD => {
+          yE(kD, TD, aD.node(DD))
         })), {
-          graph: Qm,
-          buckets: Om,
-          zeroIdx: nm
+          graph: aD,
+          buckets: kD,
+          zeroIdx: TD
         }
-      }(mm, xm || cx);
-      return function(mm, xm, Qm) {
-        var am;
-        let Xm, Om = [],
-          nm = xm[xm.length - 1],
-          gm = xm[0];
-        for (; mm.nodeCount();) {
-          for (; Xm = gm.dequeue();) yx(mm, xm, Qm, Xm);
-          for (; Xm = nm.dequeue();) yx(mm, xm, Qm, Xm);
-          if (mm.nodeCount())
-            for (let nm = xm.length - 2; nm > 0; --nm)
-              if (Xm = null == (am = xm[nm]) ? void 0 : am.dequeue(), Xm) {
-                Om = Om.concat(yx(mm, xm, Qm, Xm, !0) || []);
+      }(DD, ED || sE);
+      return function(DD, ED, aD) {
+        var cD;
+        let mD, kD = [],
+          TD = ED[ED.length - 1],
+          vD = ED[0];
+        for (; DD.nodeCount();) {
+          for (; mD = vD.dequeue();) uE(DD, ED, aD, mD);
+          for (; mD = TD.dequeue();) uE(DD, ED, aD, mD);
+          if (DD.nodeCount())
+            for (let TD = ED.length - 2; TD > 0; --TD)
+              if (mD = null == (cD = ED[TD]) ? void 0 : cD.dequeue(), mD) {
+                kD = kD.concat(uE(DD, ED, aD, mD, !0) || []);
                 break
               }
         }
-        return Om
-      }(Qm.graph, Qm.buckets, Qm.zeroIdx).flatMap((xm => mm.outEdges(xm.v, xm.w) || []))
+        return kD
+      }(aD.graph, aD.buckets, aD.zeroIdx).flatMap((ED => DD.outEdges(ED.v, ED.w) || []))
     }
 
-    function yx(mm, xm, Qm, am, Xm) {
-      let Om = [],
-        nm = Xm ? Om : void 0;
-      return (mm.inEdges(am.v) || []).forEach((am => {
-        let nm = mm.edge(am),
-          gm = mm.node(am.v);
-        Xm && Om.push({
-          v: am.v,
-          w: am.w
-        }), gm.out -= nm, ex(xm, Qm, gm)
-      })), (mm.outEdges(am.v) || []).forEach((am => {
-        let Xm = mm.edge(am),
-          Om = am.w,
-          nm = mm.node(Om);
-        nm.in -= Xm, ex(xm, Qm, nm)
-      })), mm.removeNode(am.v), nm
+    function uE(DD, ED, aD, cD, mD) {
+      let kD = [],
+        TD = mD ? kD : void 0;
+      return (DD.inEdges(cD.v) || []).forEach((cD => {
+        let TD = DD.edge(cD),
+          vD = DD.node(cD.v);
+        mD && kD.push({
+          v: cD.v,
+          w: cD.w
+        }), vD.out -= TD, yE(ED, aD, vD)
+      })), (DD.outEdges(cD.v) || []).forEach((cD => {
+        let mD = DD.edge(cD),
+          kD = cD.w,
+          TD = DD.node(kD);
+        TD.in -= mD, yE(ED, aD, TD)
+      })), DD.removeNode(cD.v), TD
     }
 
-    function ex(mm, xm, Qm) {
-      var am, Xm, Om;
-      Qm.out ? Qm.in ? null == (Om = mm[Qm.out - Qm.in + xm]) || Om.enqueue(Qm) : null == (Xm = mm[mm.length - 1]) || Xm.enqueue(Qm) : null == (am = mm[0]) || am.enqueue(Qm)
+    function yE(DD, ED, aD) {
+      var cD, mD, kD;
+      aD.out ? aD.in ? null == (kD = DD[aD.out - aD.in + ED]) || kD.enqueue(aD) : null == (mD = DD[DD.length - 1]) || mD.enqueue(aD) : null == (cD = DD[0]) || cD.enqueue(aD)
     }
 
-    function Fx(mm, xm) {
-      var Qm;
-      ("greedy" === mm.graph().acyclicer ? Kx(mm, (Qm = mm, mm => Qm.edge(mm).weight)) : function(mm, xm) {
-        let Qm = [],
-          am = {},
-          Xm = {};
+    function SE(DD, ED) {
+      var aD;
+      ("greedy" === DD.graph().acyclicer ? IE(DD, (aD = DD, DD => aD.edge(DD).weight)) : function(DD, ED) {
+        let aD = [],
+          cD = {},
+          mD = {};
 
-        function Om(xm) {
-          Object.hasOwn(Xm, xm) || (Xm[xm] = !0, am[xm] = !0, mm.outEdges(xm).forEach((mm => {
-            Object.hasOwn(am, mm.w) ? Qm.push(mm) : Om(mm.w)
-          })), delete am[xm])
+        function kD(ED) {
+          Object.hasOwn(mD, ED) || (mD[ED] = !0, cD[ED] = !0, DD.outEdges(ED).forEach((DD => {
+            Object.hasOwn(cD, DD.w) ? aD.push(DD) : kD(DD.w)
+          })), delete cD[ED])
         }
 
-        function nm(Om) {
-          var gm;
-          Object.hasOwn(Xm, Om) || (Xm[Om] = !0, am[Om] = !0, null == (gm = mm.outEdges(Om)) || gm.forEach((Xm => {
-            var gm, Ym;
-            Object.hasOwn(am, Xm.w) || (null == (gm = xm.node(Om)) ? void 0 : gm.rank) > (null == (Ym = xm.node(Xm.w)) ? void 0 : Ym.rank) && function(mm, xm, Qm) {
-              let am = new Set;
+        function TD(kD) {
+          var vD;
+          Object.hasOwn(mD, kD) || (mD[kD] = !0, cD[kD] = !0, null == (vD = DD.outEdges(kD)) || vD.forEach((mD => {
+            var vD, nD;
+            Object.hasOwn(cD, mD.w) || (null == (vD = ED.node(kD)) ? void 0 : vD.rank) > (null == (nD = ED.node(mD.w)) ? void 0 : nD.rank) && function(DD, ED, aD) {
+              let cD = new Set;
 
-              function Xm(xm) {
-                var Om;
-                if (mm.sources().includes(xm)) return !0;
-                am.add(xm);
-                for (let nm of null != (Om = mm.inEdges(xm)) ? Om : [])
-                  if ((nm.v !== Qm.v || nm.w !== Qm.w) && !am.has(nm.v) && Xm(nm.v)) return !0;
+              function mD(ED) {
+                var kD;
+                if (DD.sources().includes(ED)) return !0;
+                cD.add(ED);
+                for (let TD of null != (kD = DD.inEdges(ED)) ? kD : [])
+                  if ((TD.v !== aD.v || TD.w !== aD.w) && !cD.has(TD.v) && mD(TD.v)) return !0;
                 return !1
               }
-              return Xm(xm)
-            }(mm, Xm.w, Xm) ? Qm.push(Xm) : nm(Xm.w)
-          })), delete am[Om])
+              return mD(ED)
+            }(DD, mD.w, mD) ? aD.push(mD) : TD(mD.w)
+          })), delete cD[kD])
         }
-        let gm = Om;
-        return xm && "function" == typeof xm.node && (gm = nm), mm.sources().forEach(gm), mm.nodes().forEach(gm), Qm
-      }(mm, null != xm ? xm : null)).forEach((xm => {
-        let Qm = mm.edge(xm);
-        mm.removeEdge(xm), Qm.forwardName = xm.name, Qm.reversed = !0, mm.setEdge(xm.w, xm.v, Qm, mx("rev"))
+        let vD = kD;
+        return ED && "function" == typeof ED.node && (vD = TD), DD.sources().forEach(vD), DD.nodes().forEach(vD), aD
+      }(DD, null != ED ? ED : null)).forEach((ED => {
+        let aD = DD.edge(ED);
+        DD.removeEdge(ED), aD.forwardName = ED.name, aD.reversed = !0, DD.setEdge(ED.w, ED.v, aD, dD("rev"))
       }))
     }
 
-    function bx(mm) {
-      mm.graph().dummyChains = [], mm.edges().forEach((xm => function(mm, xm) {
-        let Qm, am, Xm, Om = xm.v,
-          nm = mm.node(Om).rank,
-          gm = xm.w,
-          Ym = mm.node(gm).rank,
-          cm = xm.name,
-          Km = mm.edge(xm),
-          ym = Km.labelRank;
-        if (Ym === nm + 1) return;
-        for (mm.removeEdge(xm), Xm = 0, ++nm; nm < Ym; ++Xm, ++nm) Km.points = [], am = {
+    function CE(DD) {
+      DD.graph().dummyChains = [], DD.edges().forEach((ED => function(DD, ED) {
+        let aD, cD, mD, kD = ED.v,
+          TD = DD.node(kD).rank,
+          vD = ED.w,
+          nD = DD.node(vD).rank,
+          sD = ED.name,
+          ID = DD.edge(ED),
+          uD = ID.labelRank;
+        if (nD === TD + 1) return;
+        for (DD.removeEdge(ED), mD = 0, ++TD; TD < nD; ++mD, ++TD) ID.points = [], cD = {
           width: 0,
           height: 0,
-          edgeLabel: Km,
-          edgeObj: xm,
-          rank: nm
-        }, Qm = lm(mm, "edge", am, "_d"), nm === ym && (am.width = Km.width, am.height = Km.height, am.dummy = "edge-label", am.labelpos = Km.labelpos), mm.setEdge(Om, Qm, {
-          weight: Km.weight
-        }, cm), 0 === Xm && mm.graph().dummyChains.push(Qm), Om = Qm;
-        mm.setEdge(Om, gm, {
-          weight: Km.weight
-        }, cm)
-      }(mm, xm)))
+          edgeLabel: ID,
+          edgeObj: ED,
+          rank: TD
+        }, aD = iD(DD, "edge", cD, "_d"), TD === uD && (cD.width = ID.width, cD.height = ID.height, cD.dummy = "edge-label", cD.labelpos = ID.labelpos), DD.setEdge(kD, aD, {
+          weight: ID.weight
+        }, sD), 0 === mD && DD.graph().dummyChains.push(aD), kD = aD;
+        DD.setEdge(kD, vD, {
+          weight: ID.weight
+        }, sD)
+      }(DD, ED)))
     }
 
-    function Vx(mm) {
-      let xm = {};
-      mm.sources().forEach((function Qm(am) {
-        let Xm = mm.node(am);
-        if (Object.hasOwn(xm, am)) return Xm.rank;
-        xm[am] = !0;
-        let Om = mm.outEdges(am),
-          nm = Om ? Om.map((xm => null == xm ? Number.POSITIVE_INFINITY : Qm(xm.w) - mm.edge(xm).minlen)) : [],
-          gm = zm(Math.min, nm);
-        return gm === Number.POSITIVE_INFINITY && (gm = 0), Xm.rank = gm
+    function FE(DD) {
+      let ED = {};
+      DD.sources().forEach((function aD(cD) {
+        let mD = DD.node(cD);
+        if (Object.hasOwn(ED, cD)) return mD.rank;
+        ED[cD] = !0;
+        let kD = DD.outEdges(cD),
+          TD = kD ? kD.map((ED => null == ED ? Number.POSITIVE_INFINITY : aD(ED.w) - DD.edge(ED).minlen)) : [],
+          vD = UD(Math.min, TD);
+        return vD === Number.POSITIVE_INFINITY && (vD = 0), mD.rank = vD
       }))
     }
 
-    function Dx(mm, xm) {
-      return mm.node(xm.w).rank - mm.node(xm.v).rank - mm.edge(xm).minlen
+    function jE(DD, ED) {
+      return DD.node(ED.w).rank - DD.node(ED.v).rank - DD.edge(ED).minlen
     }
-    var ux = function(mm) {
-      let xm = new pm({
+    var VE = function(DD) {
+      let ED = new xD({
           directed: !1
         }),
-        Qm = mm.nodes();
-      if (0 === Qm.length) throw new Error("Graph must have at least one node");
-      let am, Xm, Om = Qm[0],
-        nm = mm.nodeCount();
-      for (xm.setNode(Om, {}); Px(xm, mm) < nm && (am = tx(xm, mm), am);) Xm = xm.hasNode(am.v) ? Dx(mm, am) : -Dx(mm, am), Jx(xm, mm, Xm);
-      return xm
+        aD = DD.nodes();
+      if (0 === aD.length) throw new Error("Graph must have at least one node");
+      let cD, mD, kD = aD[0],
+        TD = DD.nodeCount();
+      for (ED.setNode(kD, {}); eE(ED, DD) < TD && (cD = bE(ED, DD), cD);) mD = ED.hasNode(cD.v) ? jE(DD, cD) : -jE(DD, cD), WE(ED, DD, mD);
+      return ED
     };
 
-    function Px(mm, xm) {
-      return mm.nodes().forEach((function Qm(am) {
-        let Xm = xm.nodeEdges(am);
-        Xm && Xm.forEach((Xm => {
-          let Om = Xm.v,
-            nm = am === Om ? Xm.w : Om;
-          !mm.hasNode(nm) && !Dx(xm, Xm) && (mm.setNode(nm, {}), mm.setEdge(am, nm, {}), Qm(nm))
+    function eE(DD, ED) {
+      return DD.nodes().forEach((function aD(cD) {
+        let mD = ED.nodeEdges(cD);
+        mD && mD.forEach((mD => {
+          let kD = mD.v,
+            TD = cD === kD ? mD.w : kD;
+          !DD.hasNode(TD) && !jE(ED, mD) && (DD.setNode(TD, {}), DD.setEdge(cD, TD, {}), aD(TD))
         }))
-      })), mm.nodeCount()
+      })), DD.nodeCount()
     }
 
-    function tx(mm, xm) {
-      return xm.edges().reduce(((Qm, am) => {
-        let Xm = Number.POSITIVE_INFINITY;
-        return mm.hasNode(am.v) !== mm.hasNode(am.w) && (Xm = Dx(xm, am)), Xm < Qm[0] ? [Xm, am] : Qm
+    function bE(DD, ED) {
+      return ED.edges().reduce(((aD, cD) => {
+        let mD = Number.POSITIVE_INFINITY;
+        return DD.hasNode(cD.v) !== DD.hasNode(cD.w) && (mD = jE(ED, cD)), mD < aD[0] ? [mD, cD] : aD
       }), [Number.POSITIVE_INFINITY, null])[1]
     }
 
-    function Jx(mm, xm, Qm) {
-      mm.nodes().forEach((mm => xm.node(mm).rank += Qm))
+    function WE(DD, ED, aD) {
+      DD.nodes().forEach((DD => ED.node(DD).rank += aD))
     }
     var {
-      preorder: Ax,
-      postorder: Zx
-    } = um, kx = ox;
+      preorder: wE,
+      postorder: ME
+    } = VD, AE = PE;
 
-    function ox(mm) {
-      mm = function(mm) {
-        let xm = (new pm).setGraph(mm.graph());
-        return mm.nodes().forEach((Qm => xm.setNode(Qm, mm.node(Qm)))), mm.edges().forEach((Qm => {
-          let am = xm.edge(Qm.v, Qm.w) || {
+    function PE(DD) {
+      DD = function(DD) {
+        let ED = (new xD).setGraph(DD.graph());
+        return DD.nodes().forEach((aD => ED.setNode(aD, DD.node(aD)))), DD.edges().forEach((aD => {
+          let cD = ED.edge(aD.v, aD.w) || {
               weight: 0,
               minlen: 1
             },
-            Xm = mm.edge(Qm);
-          xm.setEdge(Qm.v, Qm.w, {
-            weight: am.weight + Xm.weight,
-            minlen: Math.max(am.minlen, Xm.minlen)
+            mD = DD.edge(aD);
+          ED.setEdge(aD.v, aD.w, {
+            weight: cD.weight + mD.weight,
+            minlen: Math.max(cD.minlen, mD.minlen)
           })
-        })), xm
-      }(mm), Vx(mm);
-      let xm, Qm, am = ux(mm);
-      for (rx(am), Sx(am, mm); xm = sx(am);) Qm = Gx(am, mm, xm), fx(am, mm, xm, Qm)
+        })), ED
+      }(DD), FE(DD);
+      let ED, aD, cD = VE(DD);
+      for (tE(cD), NE(cD, DD); ED = HE(cD);) aD = QE(cD, DD, ED), rE(cD, DD, ED, aD)
     }
 
-    function Sx(mm, xm) {
-      let Qm = Zx(mm, mm.nodes());
-      Qm = Qm.slice(0, Qm.length - 1), Qm.forEach((Qm => function(mm, xm, Qm) {
-        let am = mm.node(Qm).parent,
-          Xm = mm.edge(Qm, am);
-        Xm.cutvalue = Tx(mm, xm, Qm)
-      }(mm, xm, Qm)))
+    function NE(DD, ED) {
+      let aD = ME(DD, DD.nodes());
+      aD = aD.slice(0, aD.length - 1), aD.forEach((aD => function(DD, ED, aD) {
+        let cD = DD.node(aD).parent,
+          mD = DD.edge(aD, cD);
+        mD.cutvalue = GE(DD, ED, aD)
+      }(DD, ED, aD)))
     }
 
-    function Tx(mm, xm, Qm) {
-      let am = mm.node(Qm).parent,
-        Xm = !0,
-        Om = xm.edge(Qm, am),
-        nm = 0;
-      Om || (Xm = !1, Om = xm.edge(am, Qm)), nm = Om.weight;
-      let gm = xm.nodeEdges(Qm);
-      return gm && gm.forEach((Om => {
-        let gm = Om.v === Qm,
-          Ym = gm ? Om.w : Om.v;
-        if (Ym !== am) {
-          let am = gm === Xm,
-            cm = xm.edge(Om).weight;
-          if (nm += am ? cm : -cm, function(mm, xm, Qm) {
-              return mm.hasEdge(xm, Qm)
-            }(mm, Qm, Ym)) {
-            let xm = mm.edge(Qm, Ym).cutvalue;
-            nm += am ? -xm : xm
+    function GE(DD, ED, aD) {
+      let cD = DD.node(aD).parent,
+        mD = !0,
+        kD = ED.edge(aD, cD),
+        TD = 0;
+      kD || (mD = !1, kD = ED.edge(cD, aD)), TD = kD.weight;
+      let vD = ED.nodeEdges(aD);
+      return vD && vD.forEach((kD => {
+        let vD = kD.v === aD,
+          nD = vD ? kD.w : kD.v;
+        if (nD !== cD) {
+          let cD = vD === mD,
+            sD = ED.edge(kD).weight;
+          if (TD += cD ? sD : -sD, function(DD, ED, aD) {
+              return DD.hasEdge(ED, aD)
+            }(DD, aD, nD)) {
+            let ED = DD.edge(aD, nD).cutvalue;
+            TD += cD ? -ED : ED
           }
         }
-      })), nm
+      })), TD
     }
 
-    function rx(mm, xm) {
-      arguments.length < 2 && (xm = mm.nodes()[0]), dx(mm, {}, 1, xm)
+    function tE(DD, ED) {
+      arguments.length < 2 && (ED = DD.nodes()[0]), KE(DD, {}, 1, ED)
     }
 
-    function dx(mm, xm, Qm, am, Xm) {
-      let Om = Qm,
-        nm = mm.node(am);
-      xm[am] = !0;
-      let gm = mm.neighbors(am);
-      return gm && gm.forEach((Xm => {
-        Object.hasOwn(xm, Xm) || (Qm = dx(mm, xm, Qm, Xm, am))
-      })), nm.low = Om, nm.lim = Qm++, Xm ? nm.parent = Xm : delete nm.parent, Qm
+    function KE(DD, ED, aD, cD, mD) {
+      let kD = aD,
+        TD = DD.node(cD);
+      ED[cD] = !0;
+      let vD = DD.neighbors(cD);
+      return vD && vD.forEach((mD => {
+        Object.hasOwn(ED, mD) || (aD = KE(DD, ED, aD, mD, cD))
+      })), TD.low = kD, TD.lim = aD++, mD ? TD.parent = mD : delete TD.parent, aD
     }
 
-    function sx(mm) {
-      return mm.edges().find((xm => mm.edge(xm).cutvalue < 0))
+    function HE(DD) {
+      return DD.edges().find((ED => DD.edge(ED).cutvalue < 0))
     }
 
-    function Gx(mm, xm, Qm) {
-      let am = Qm.v,
-        Xm = Qm.w;
-      xm.hasEdge(am, Xm) || (am = Qm.w, Xm = Qm.v);
-      let Om = mm.node(am),
-        nm = mm.node(Xm),
-        gm = Om,
-        Ym = !1;
-      return Om.lim > nm.lim && (gm = nm, Ym = !0), xm.edges().filter((xm => Ym === hx(mm, mm.node(xm.v), gm) && Ym !== hx(mm, mm.node(xm.w), gm))).reduce(((mm, Qm) => Dx(xm, Qm) < Dx(xm, mm) ? Qm : mm))
+    function QE(DD, ED, aD) {
+      let cD = aD.v,
+        mD = aD.w;
+      ED.hasEdge(cD, mD) || (cD = aD.w, mD = aD.v);
+      let kD = DD.node(cD),
+        TD = DD.node(mD),
+        vD = kD,
+        nD = !1;
+      return kD.lim > TD.lim && (vD = TD, nD = !0), ED.edges().filter((ED => nD === qE(DD, DD.node(ED.v), vD) && nD !== qE(DD, DD.node(ED.w), vD))).reduce(((DD, aD) => jE(ED, aD) < jE(ED, DD) ? aD : DD))
     }
 
-    function fx(mm, xm, Qm, am) {
-      let Xm = Qm.v,
-        Om = Qm.w;
-      mm.removeEdge(Xm, Om), mm.setEdge(am.v, am.w, {}), rx(mm), Sx(mm, xm),
-        function(mm, xm) {
-          let Qm = mm.nodes().find((xm => !mm.node(xm).parent));
-          if (!Qm) return;
-          let am = Ax(mm, [Qm]);
-          am = am.slice(1), am.forEach((Qm => {
-            let am = mm.node(Qm).parent,
-              Xm = xm.edge(Qm, am),
-              Om = !1;
-            Xm || (Xm = xm.edge(am, Qm), Om = !0), xm.node(Qm).rank = xm.node(am).rank + (Om ? Xm.minlen : -Xm.minlen)
+    function rE(DD, ED, aD, cD) {
+      let mD = aD.v,
+        kD = aD.w;
+      DD.removeEdge(mD, kD), DD.setEdge(cD.v, cD.w, {}), tE(DD), NE(DD, ED),
+        function(DD, ED) {
+          let aD = DD.nodes().find((ED => !DD.node(ED).parent));
+          if (!aD) return;
+          let cD = wE(DD, [aD]);
+          cD = cD.slice(1), cD.forEach((aD => {
+            let cD = DD.node(aD).parent,
+              mD = ED.edge(aD, cD),
+              kD = !1;
+            mD || (mD = ED.edge(cD, aD), kD = !0), ED.node(aD).rank = ED.node(cD).rank + (kD ? mD.minlen : -mD.minlen)
           }))
-        }(mm, xm)
+        }(DD, ED)
     }
 
-    function hx(mm, xm, Qm) {
-      return Qm.low <= xm.lim && xm.lim <= Qm.lim
+    function qE(DD, ED, aD) {
+      return aD.low <= ED.lim && ED.lim <= aD.lim
     }
-    ox.initLowLimValues = rx, ox.initCutValues = Sx, ox.calcCutValue = Tx, ox.leaveEdge = sx, ox.enterEdge = Gx, ox.exchangeEdges = fx;
-    var Ux = function(mm) {
-      let xm = mm.graph().ranker;
-      if ("function" == typeof xm) return xm(mm);
-      switch (xm) {
+    PE.initLowLimValues = tE, PE.initCutValues = NE, PE.calcCutValue = GE, PE.leaveEdge = HE, PE.enterEdge = QE, PE.exchangeEdges = rE;
+    var BE = function(DD) {
+      let ED = DD.graph().ranker;
+      if ("function" == typeof ED) return ED(DD);
+      switch (ED) {
         case "network-simplex":
         default:
-          wx(mm);
+          RE(DD);
           break;
         case "tight-tree":
-          ! function(mm) {
-            Vx(mm), ux(mm)
-          }(mm);
+          ! function(DD) {
+            FE(DD), VE(DD)
+          }(DD);
           break;
         case "longest-path":
-          Nx(mm);
+          JE(DD);
         case "none":
       }
     };
-    var Nx = Vx;
+    var JE = FE;
 
-    function wx(mm) {
-      kx(mm)
+    function RE(DD) {
+      AE(DD)
     }
-    var Ix = function(mm) {
-      let xm = function(mm) {
-          let xm = {},
-            Qm = 0;
+    var XE = function(DD) {
+      let ED = function(DD) {
+          let ED = {},
+            aD = 0;
 
-          function am(Xm) {
-            let Om = Qm;
-            mm.children(Xm).forEach(am), xm[Xm] = {
-              low: Om,
-              lim: Qm++
+          function cD(mD) {
+            let kD = aD;
+            DD.children(mD).forEach(cD), ED[mD] = {
+              low: kD,
+              lim: aD++
             }
           }
-          return mm.children(Xx).forEach(am), xm
-        }(mm),
-        Qm = mm.graph();
-      if (!Array.isArray(Qm.dummyChains)) return;
-      Qm.dummyChains.forEach((Qm => {
-        let am = mm.node(Qm),
-          Xm = am.edgeObj,
-          Om = function(mm, xm, Qm, am) {
-            let Xm, Om = [],
-              nm = [],
-              gm = Math.min(xm[Qm].low, xm[am].low),
-              Ym = Math.max(xm[Qm].lim, xm[am].lim);
-            Xm = Qm;
+          return DD.children(cE).forEach(cD), ED
+        }(DD),
+        aD = DD.graph();
+      if (!Array.isArray(aD.dummyChains)) return;
+      aD.dummyChains.forEach((aD => {
+        let cD = DD.node(aD),
+          mD = cD.edgeObj,
+          kD = function(DD, ED, aD, cD) {
+            let mD, kD = [],
+              TD = [],
+              vD = Math.min(ED[aD].low, ED[cD].low),
+              nD = Math.max(ED[aD].lim, ED[cD].lim);
+            mD = aD;
             do {
-              Xm = mm.parent(Xm), Om.push(Xm)
-            } while (Xm && (xm[Xm].low > gm || Ym > xm[Xm].lim));
-            let cm = Xm,
-              Km = am;
+              mD = DD.parent(mD), kD.push(mD)
+            } while (mD && (ED[mD].low > vD || nD > ED[mD].lim));
+            let sD = mD,
+              ID = cD;
             for (;
-              (Km = mm.parent(Km)) !== cm;) nm.push(Km);
+              (ID = DD.parent(ID)) !== sD;) TD.push(ID);
             return {
-              path: Om.concat(nm.reverse()),
-              lca: cm
+              path: kD.concat(TD.reverse()),
+              lca: sD
             }
-          }(mm, xm, Xm.v, Xm.w),
-          nm = Om.path,
-          gm = Om.lca,
-          Ym = 0,
-          cm = nm[Ym],
-          Km = !0;
-        for (; Qm !== Xm.w;) {
-          if (am = mm.node(Qm), Km) {
+          }(DD, ED, mD.v, mD.w),
+          TD = kD.path,
+          vD = kD.lca,
+          nD = 0,
+          sD = TD[nD],
+          ID = !0;
+        for (; aD !== mD.w;) {
+          if (cD = DD.node(aD), ID) {
             for (;
-              (cm = nm[Ym]) !== gm && mm.node(cm).maxRank < am.rank;) Ym++;
-            cm === gm && (Km = !1)
+              (sD = TD[nD]) !== vD && DD.node(sD).maxRank < cD.rank;) nD++;
+            sD === vD && (ID = !1)
           }
-          if (!Km) {
-            for (; Ym < nm.length - 1 && mm.node(nm[Ym + 1]).minRank <= am.rank;) Ym++;
-            cm = nm[Ym]
+          if (!ID) {
+            for (; nD < TD.length - 1 && DD.node(TD[nD + 1]).minRank <= cD.rank;) nD++;
+            sD = TD[nD]
           }
-          void 0 !== cm && mm.setParent(Qm, cm), Qm = mm.successors(Qm)[0]
+          void 0 !== sD && DD.setParent(aD, sD), aD = DD.successors(aD)[0]
         }
       }))
     };
 
-    function Ex(mm) {
-      let xm = lm(mm, "root", {}, "_root"),
-        Qm = function(mm) {
-          let xm = {};
+    function oE(DD) {
+      let ED = iD(DD, "root", {}, "_root"),
+        aD = function(DD) {
+          let ED = {};
 
-          function Qm(am, Xm) {
-            let Om = mm.children(am);
-            Om && Om.length && Om.forEach((mm => Qm(mm, Xm + 1))), xm[am] = Xm
+          function aD(cD, mD) {
+            let kD = DD.children(cD);
+            kD && kD.length && kD.forEach((DD => aD(DD, mD + 1))), ED[cD] = mD
           }
-          return mm.children(Xx).forEach((mm => Qm(mm, 1))), xm
-        }(mm),
-        am = Object.values(Qm),
-        Xm = zm(Math.max, am) - 1,
-        Om = 2 * Xm + 1;
-      mm.graph().nestingRoot = xm, mm.edges().forEach((xm => mm.edge(xm).minlen *= Om));
-      let nm = function(mm) {
-        return mm.edges().reduce(((xm, Qm) => xm + mm.edge(Qm).weight), 0)
-      }(mm) + 1;
-      mm.children(Xx).forEach((am => {
-        Bx(mm, xm, Om, nm, Xm, Qm, am)
-      })), mm.graph().nodeRankFactor = Om
+          return DD.children(cE).forEach((DD => aD(DD, 1))), ED
+        }(DD),
+        cD = Object.values(aD),
+        mD = UD(Math.max, cD) - 1,
+        kD = 2 * mD + 1;
+      DD.graph().nestingRoot = ED, DD.edges().forEach((ED => DD.edge(ED).minlen *= kD));
+      let TD = function(DD) {
+        return DD.edges().reduce(((ED, aD) => ED + DD.edge(aD).weight), 0)
+      }(DD) + 1;
+      DD.children(cE).forEach((cD => {
+        LE(DD, ED, kD, TD, mD, aD, cD)
+      })), DD.graph().nodeRankFactor = kD
     }
 
-    function Bx(mm, xm, Qm, am, Xm, Om, nm) {
-      var gm;
-      let Ym = mm.children(nm);
-      if (!Ym.length) return void(nm !== xm && mm.setEdge(xm, nm, {
+    function LE(DD, ED, aD, cD, mD, kD, TD) {
+      var vD;
+      let nD = DD.children(TD);
+      if (!nD.length) return void(TD !== ED && DD.setEdge(ED, TD, {
         weight: 0,
-        minlen: Qm
+        minlen: aD
       }));
-      let cm = jm(mm, "_bt"),
-        Km = jm(mm, "_bb"),
-        ym = mm.node(nm);
-      mm.setParent(cm, nm), ym.borderTop = cm, mm.setParent(Km, nm), ym.borderBottom = Km, Ym.forEach((gm => {
-        var Ym;
-        Bx(mm, xm, Qm, am, Xm, Om, gm);
-        let ym = mm.node(gm),
-          em = ym.borderTop ? ym.borderTop : gm,
-          Fm = ym.borderBottom ? ym.borderBottom : gm,
-          bm = ym.borderTop ? am : 2 * am,
-          Vm = em !== Fm ? 1 : Xm - (null != (Ym = Om[nm]) ? Ym : 0) + 1;
-        mm.setEdge(cm, em, {
-          weight: bm,
-          minlen: Vm,
+      let sD = hD(DD, "_bt"),
+        ID = hD(DD, "_bb"),
+        uD = DD.node(TD);
+      DD.setParent(sD, TD), uD.borderTop = sD, DD.setParent(ID, TD), uD.borderBottom = ID, nD.forEach((vD => {
+        var nD;
+        LE(DD, ED, aD, cD, mD, kD, vD);
+        let uD = DD.node(vD),
+          yD = uD.borderTop ? uD.borderTop : vD,
+          SD = uD.borderBottom ? uD.borderBottom : vD,
+          CD = uD.borderTop ? cD : 2 * cD,
+          FD = yD !== SD ? 1 : mD - (null != (nD = kD[TD]) ? nD : 0) + 1;
+        DD.setEdge(sD, yD, {
+          weight: CD,
+          minlen: FD,
           nestingEdge: !0
-        }), mm.setEdge(Fm, Km, {
-          weight: bm,
-          minlen: Vm,
+        }), DD.setEdge(SD, ID, {
+          weight: CD,
+          minlen: FD,
           nestingEdge: !0
         })
-      })), mm.parent(nm) || mm.setEdge(xm, cm, {
+      })), DD.parent(TD) || DD.setEdge(ED, sD, {
         weight: 0,
-        minlen: Xm + (null != (gm = Om[nm]) ? gm : 0)
+        minlen: mD + (null != (vD = kD[TD]) ? vD : 0)
       })
     }
-    var px = function(mm) {
-      mm.children(Xx).forEach((function xm(Qm) {
-        let am = mm.children(Qm),
-          Xm = mm.node(Qm);
-        if (am.length && am.forEach(xm), Xm && Object.hasOwn(Xm, "minRank")) {
-          Xm.borderLeft = [], Xm.borderRight = [];
-          for (let xm = Xm.minRank, am = Xm.maxRank + 1; xm < am; ++xm) lx(mm, "borderLeft", "_bl", Qm, Xm, xm), lx(mm, "borderRight", "_br", Qm, Xm, xm)
+    var xE = function(DD) {
+      DD.children(cE).forEach((function ED(aD) {
+        let cD = DD.children(aD),
+          mD = DD.node(aD);
+        if (cD.length && cD.forEach(ED), mD && Object.hasOwn(mD, "minRank")) {
+          mD.borderLeft = [], mD.borderRight = [];
+          for (let ED = mD.minRank, cD = mD.maxRank + 1; ED < cD; ++ED) iE(DD, "borderLeft", "_bl", aD, mD, ED), iE(DD, "borderRight", "_br", aD, mD, ED)
         }
       }))
     };
 
-    function lx(mm, xm, Qm, am, Xm, Om) {
-      let nm = {
+    function iE(DD, ED, aD, cD, mD, kD) {
+      let TD = {
           width: 0,
           height: 0,
-          rank: Om,
-          borderType: xm
+          rank: kD,
+          borderType: ED
         },
-        gm = Xm[xm][Om - 1],
-        Ym = lm(mm, "border", nm, Qm);
-      Xm[xm][Om] = Ym, mm.setParent(Ym, am), gm && mm.setEdge(gm, Ym, {
+        vD = mD[ED][kD - 1],
+        nD = iD(DD, "border", TD, aD);
+      mD[ED][kD] = nD, DD.setParent(nD, cD), vD && DD.setEdge(vD, nD, {
         weight: 1
       })
     }
 
-    function Mx(mm) {
-      var xm;
-      let Qm = null == (xm = mm.graph().rankdir) ? void 0 : xm.toLowerCase();
-      ("bt" === Qm || "rl" === Qm) && function(mm) {
-        mm.nodes().forEach((xm => jx(mm.node(xm)))), mm.edges().forEach((xm => {
-          var Qm;
-          let am = mm.edge(xm);
-          null == (Qm = am.points) || Qm.forEach(jx), Object.hasOwn(am, "y") && jx(am)
+    function zE(DD) {
+      var ED;
+      let aD = null == (ED = DD.graph().rankdir) ? void 0 : ED.toLowerCase();
+      ("bt" === aD || "rl" === aD) && function(DD) {
+        DD.nodes().forEach((ED => hE(DD.node(ED)))), DD.edges().forEach((ED => {
+          var aD;
+          let cD = DD.edge(ED);
+          null == (aD = cD.points) || aD.forEach(hE), Object.hasOwn(cD, "y") && hE(cD)
         }))
-      }(mm), ("lr" === Qm || "rl" === Qm) && (function(mm) {
-        mm.nodes().forEach((xm => qx(mm.node(xm)))), mm.edges().forEach((xm => {
-          var Qm;
-          let am = mm.edge(xm);
-          null == (Qm = am.points) || Qm.forEach(qx), Object.hasOwn(am, "x") && qx(am)
+      }(DD), ("lr" === aD || "rl" === aD) && (function(DD) {
+        DD.nodes().forEach((ED => YE(DD.node(ED)))), DD.edges().forEach((ED => {
+          var aD;
+          let cD = DD.edge(ED);
+          null == (aD = cD.points) || aD.forEach(YE), Object.hasOwn(cD, "x") && YE(cD)
         }))
-      }(mm), ix(mm))
+      }(DD), fE(DD))
     }
 
-    function ix(mm) {
-      mm.nodes().forEach((xm => Wx(mm.node(xm)))), mm.edges().forEach((xm => Wx(mm.edge(xm))))
+    function fE(DD) {
+      DD.nodes().forEach((ED => lE(DD.node(ED)))), DD.edges().forEach((ED => lE(DD.edge(ED))))
     }
 
-    function Wx(mm) {
-      let xm = mm.width;
-      mm.width = mm.height, mm.height = xm
+    function lE(DD) {
+      let ED = DD.width;
+      DD.width = DD.height, DD.height = ED
     }
 
-    function jx(mm) {
-      mm.y = -mm.y
+    function hE(DD) {
+      DD.y = -DD.y
     }
 
-    function qx(mm) {
-      let xm = mm.x;
-      mm.x = mm.y, mm.y = xm
+    function YE(DD) {
+      let ED = DD.x;
+      DD.x = DD.y, DD.y = ED
     }
 
-    function zx(mm) {
-      let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-        Qm = {},
-        am = mm.nodes().filter((xm => !mm.children(xm).length)),
-        Xm = am.map((xm => mm.node(xm).rank)),
-        Om = xx(zm(Math.max, Xm) + 1).map((() => []));
-      return am.sort(((xm, Qm) => mm.node(xm).rank - mm.node(Qm).rank)).forEach((function am(Xm) {
-        if (Qm[Xm]) return;
-        Qm[Xm] = !0;
-        let nm = mm.node(Xm);
-        Om[nm.rank].push(Xm);
-        let gm = mm.successors(Xm);
-        gm && [...gm].sort(((Qm, am) => function(Qm, am) {
-          let Xm = mm.node(Qm),
-            Om = mm.node(am);
-          return Ox(xm, Xm, Om)
-        }(Qm, am))).forEach(am)
-      })), Om
+    function UE(DD) {
+      let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+        aD = {},
+        cD = DD.nodes().filter((ED => !DD.children(ED).length)),
+        mD = cD.map((ED => DD.node(ED).rank)),
+        kD = DE(UD(Math.max, mD) + 1).map((() => []));
+      return cD.sort(((ED, aD) => DD.node(ED).rank - DD.node(aD).rank)).forEach((function cD(mD) {
+        if (aD[mD]) return;
+        aD[mD] = !0;
+        let TD = DD.node(mD);
+        kD[TD.rank].push(mD);
+        let vD = DD.successors(mD);
+        vD && [...vD].sort(((aD, cD) => function(aD, cD) {
+          let mD = DD.node(aD),
+            kD = DD.node(cD);
+          return mE(ED, mD, kD)
+        }(aD, cD))).forEach(cD)
+      })), kD
     }
 
-    function Lx(mm, xm) {
-      let Qm = 0;
-      for (let am = 1; am < xm.length; ++am) Qm += Cx(mm, xm[am - 1], xm[am]);
-      return Qm
+    function pE(DD, ED) {
+      let aD = 0;
+      for (let cD = 1; cD < ED.length; ++cD) aD += gE(DD, ED[cD - 1], ED[cD]);
+      return aD
     }
 
-    function Cx(mm, xm, Qm) {
-      let am = function(mm, xm) {
-          return mm.reduce(((mm, Qm, am) => (mm[Qm] = xm[am], mm)), {})
-        }(Qm, Qm.map(((mm, xm) => xm))),
-        Xm = xm.flatMap((xm => {
-          let Qm = mm.outEdges(xm);
-          return Qm ? Qm.map((xm => ({
-            pos: am[xm.w],
-            weight: mm.edge(xm).weight
-          }))).sort(((mm, xm) => mm.pos - xm.pos)) : []
+    function gE(DD, ED, aD) {
+      let cD = function(DD, ED) {
+          return DD.reduce(((DD, aD, cD) => (DD[aD] = ED[cD], DD)), {})
+        }(aD, aD.map(((DD, ED) => ED))),
+        mD = ED.flatMap((ED => {
+          let aD = DD.outEdges(ED);
+          return aD ? aD.map((ED => ({
+            pos: cD[ED.w],
+            weight: DD.edge(ED).weight
+          }))).sort(((DD, ED) => DD.pos - ED.pos)) : []
         })),
-        Om = 1;
-      for (; Om < Qm.length;) Om <<= 1;
-      let nm = 2 * Om - 1;
-      Om -= 1;
-      let gm = new Array(nm).fill(0),
-        Ym = 0;
-      return Xm.forEach((mm => {
-        let xm = mm.pos + Om;
-        gm[xm] += mm.weight;
-        let Qm = 0;
-        for (; xm > 0;) xm % 2 && (Qm += gm[xm + 1]), xm = xm - 1 >> 1, gm[xm] += mm.weight;
-        Ym += mm.weight * Qm
-      })), Ym
+        kD = 1;
+      for (; kD < aD.length;) kD <<= 1;
+      let TD = 2 * kD - 1;
+      kD -= 1;
+      let vD = new Array(TD).fill(0),
+        nD = 0;
+      return mD.forEach((DD => {
+        let ED = DD.pos + kD;
+        vD[ED] += DD.weight;
+        let aD = 0;
+        for (; ED > 0;) ED % 2 && (aD += vD[ED + 1]), ED = ED - 1 >> 1, vD[ED] += DD.weight;
+        nD += DD.weight * aD
+      })), nD
     }
 
-    function Rx(mm, xm) {
-      let Qm = {};
-      return mm.forEach(((mm, xm) => {
-          let am = {
+    function ZE(DD, ED) {
+      let aD = {};
+      return DD.forEach(((DD, ED) => {
+          let cD = {
             indegree: 0,
             in: [],
             out: [],
-            vs: [mm.v],
-            i: xm
+            vs: [DD.v],
+            i: ED
           };
-          void 0 !== mm.barycenter && (am.barycenter = mm.barycenter, am.weight = mm.weight), Qm[mm.v] = am
-        })), xm.edges().forEach((mm => {
-          let xm = Qm[mm.v],
-            am = Qm[mm.w];
-          void 0 !== xm && void 0 !== am && (am.indegree++, xm.out.push(am))
+          void 0 !== DD.barycenter && (cD.barycenter = DD.barycenter, cD.weight = DD.weight), aD[DD.v] = cD
+        })), ED.edges().forEach((DD => {
+          let ED = aD[DD.v],
+            cD = aD[DD.w];
+          void 0 !== ED && void 0 !== cD && (cD.indegree++, ED.out.push(cD))
         })),
-        function(mm) {
-          let xm = [];
+        function(DD) {
+          let ED = [];
 
-          function Qm(mm) {
-            return xm => {
-              xm.merged || (void 0 === xm.barycenter || void 0 === mm.barycenter || xm.barycenter >= mm.barycenter) && function(mm, xm) {
-                let Qm = 0,
-                  am = 0;
-                mm.weight && (Qm += mm.barycenter * mm.weight, am += mm.weight), xm.weight && (Qm += xm.barycenter * xm.weight, am += xm.weight), mm.vs = xm.vs.concat(mm.vs), mm.barycenter = Qm / am, mm.weight = am, mm.i = Math.min(xm.i, mm.i), xm.merged = !0
-              }(mm, xm)
+          function aD(DD) {
+            return ED => {
+              ED.merged || (void 0 === ED.barycenter || void 0 === DD.barycenter || ED.barycenter >= DD.barycenter) && function(DD, ED) {
+                let aD = 0,
+                  cD = 0;
+                DD.weight && (aD += DD.barycenter * DD.weight, cD += DD.weight), ED.weight && (aD += ED.barycenter * ED.weight, cD += ED.weight), DD.vs = ED.vs.concat(DD.vs), DD.barycenter = aD / cD, DD.weight = cD, DD.i = Math.min(ED.i, DD.i), ED.merged = !0
+              }(DD, ED)
             }
           }
 
-          function am(xm) {
-            return Qm => {
-              Qm.in.push(xm), 0 === --Qm.indegree && mm.push(Qm)
+          function cD(ED) {
+            return aD => {
+              aD.in.push(ED), 0 === --aD.indegree && DD.push(aD)
             }
           }
-          for (; mm.length;) {
-            let Xm = mm.pop();
-            xm.push(Xm), Xm.in.reverse().forEach(Qm(Xm)), Xm.out.forEach(am(Xm))
+          for (; DD.length;) {
+            let mD = DD.pop();
+            ED.push(mD), mD.in.reverse().forEach(aD(mD)), mD.out.forEach(cD(mD))
           }
-          return xm.filter((mm => !mm.merged)).map((mm => Qx(mm, ["vs", "i", "barycenter", "weight"])))
-        }(Object.values(Qm).filter((mm => !mm.indegree)))
+          return ED.filter((DD => !DD.merged)).map((DD => EE(DD, ["vs", "i", "barycenter", "weight"])))
+        }(Object.values(aD).filter((DD => !DD.indegree)))
     }
 
-    function Hx(mm, xm, Qm, am, Xm) {
-      let Om = {},
-        nm = null,
-        gm = null,
-        Ym = Xm;
-      "boolean" == typeof xm ? (Ym = xm, Om = {}) : xm && (Om = xm, nm = null != Qm ? Qm : null, gm = null != am ? am : null);
-      let cm = function(mm, xm) {
-          let Qm = {
+    function OE(DD, ED, aD, cD, mD) {
+      let kD = {},
+        TD = null,
+        vD = null,
+        nD = mD;
+      "boolean" == typeof ED ? (nD = ED, kD = {}) : ED && (kD = ED, TD = null != aD ? aD : null, vD = null != cD ? cD : null);
+      let sD = function(DD, ED) {
+          let aD = {
             lhs: [],
             rhs: []
           };
-          return mm.forEach((mm => {
-            xm(mm) ? Qm.lhs.push(mm) : Qm.rhs.push(mm)
-          })), Qm
-        }(mm, (mm => Object.hasOwn(mm, "barycenter"))),
-        Km = cm.lhs,
-        ym = cm.rhs.sort(((mm, xm) => xm.i - mm.i)),
-        em = [],
-        Fm = 0,
-        bm = 0,
-        Vm = 0;
-      Km.sort(function(mm, xm, Qm) {
-        return (am, Xm) => {
-          if (am.barycenter < Xm.barycenter) return -1;
-          if (am.barycenter > Xm.barycenter) return 1;
-          if (mm && ("string" == typeof am.vs[0] || "string" == typeof Xm.vs[0])) {
-            let Qm = mm.node(am.vs[0]),
-              Om = mm.node(Xm.vs[0]),
-              nm = Ox(xm, Qm, Om);
-            if (0 !== nm) return nm
+          return DD.forEach((DD => {
+            ED(DD) ? aD.lhs.push(DD) : aD.rhs.push(DD)
+          })), aD
+        }(DD, (DD => Object.hasOwn(DD, "barycenter"))),
+        ID = sD.lhs,
+        uD = sD.rhs.sort(((DD, ED) => ED.i - DD.i)),
+        yD = [],
+        SD = 0,
+        CD = 0,
+        FD = 0;
+      ID.sort(function(DD, ED, aD) {
+        return (cD, mD) => {
+          if (cD.barycenter < mD.barycenter) return -1;
+          if (cD.barycenter > mD.barycenter) return 1;
+          if (DD && ("string" == typeof cD.vs[0] || "string" == typeof mD.vs[0])) {
+            let aD = DD.node(cD.vs[0]),
+              kD = DD.node(mD.vs[0]),
+              TD = mE(ED, aD, kD);
+            if (0 !== TD) return TD
           }
-          return Qm ? Xm.i - am.i : am.i - Xm.i
+          return aD ? mD.i - cD.i : cD.i - mD.i
         }
-      }(gm, nm, !!Ym));
-      for (let [um, Pm] of Object.entries(Om)) {
-        let mm = Km.findIndex((mm => mm.vs[0] === um));
-        Km.splice(mm + 1, 0, Pm)
+      }(vD, TD, !!nD));
+      for (let [VD, eD] of Object.entries(kD)) {
+        let DD = ID.findIndex((DD => DD.vs[0] === VD));
+        ID.splice(DD + 1, 0, eD)
       }
-      Vm = mQ(em, ym, Vm), Km.forEach((mm => {
-        Vm += mm.vs.length, em.push(mm.vs), Fm += mm.barycenter * mm.weight, bm += mm.weight, Vm = mQ(em, ym, Vm)
+      FD = dE(yD, uD, FD), ID.forEach((DD => {
+        FD += DD.vs.length, yD.push(DD.vs), SD += DD.barycenter * DD.weight, CD += DD.weight, FD = dE(yD, uD, FD)
       }));
-      let Dm = {
-        vs: em.flat(1)
+      let jD = {
+        vs: yD.flat(1)
       };
-      return bm && (Dm.barycenter = Fm / bm, Dm.weight = bm), Dm
+      return CD && (jD.barycenter = SD / CD, jD.weight = CD), jD
     }
 
-    function mQ(mm, xm, Qm) {
-      let am;
-      for (; xm.length && (am = xm[xm.length - 1]).i <= Qm;) xm.pop(), mm.push(am.vs), Qm++;
-      return Qm
+    function dE(DD, ED, aD) {
+      let cD;
+      for (; ED.length && (cD = ED[ED.length - 1]).i <= aD;) ED.pop(), DD.push(cD.vs), aD++;
+      return aD
     }
 
-    function xQ(mm, xm, Qm, am, Xm) {
-      var Om, nm, gm, Ym, cm, Km, ym, em, Fm, bm, Vm;
-      let Dm = null,
-        um = Xm;
-      "boolean" == typeof am ? (um = am, Dm = null) : void 0 !== am && (Dm = am);
-      let Pm = mm.children(xm),
-        tm = mm.node(xm),
-        Jm = tm ? tm.borderLeft : void 0,
-        Am = tm ? tm.borderRight : void 0,
-        Zm = {};
-      Jm && (Pm = Pm.filter((mm => mm !== Jm && mm !== Am)));
-      let km = function(mm) {
-        return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : []).map((xm => {
-          let Qm = mm.inEdges(xm);
-          if (!Qm || !Qm.length) return {
-            v: xm
+    function Da(DD, ED, aD, cD, mD) {
+      var kD, TD, vD, nD, sD, ID, uD, yD, SD, CD, FD;
+      let jD = null,
+        VD = mD;
+      "boolean" == typeof cD ? (VD = cD, jD = null) : void 0 !== cD && (jD = cD);
+      let eD = DD.children(ED),
+        bD = DD.node(ED),
+        WD = bD ? bD.borderLeft : void 0,
+        wD = bD ? bD.borderRight : void 0,
+        MD = {};
+      WD && (eD = eD.filter((DD => DD !== WD && DD !== wD)));
+      let AD = function(DD) {
+        return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : []).map((ED => {
+          let aD = DD.inEdges(ED);
+          if (!aD || !aD.length) return {
+            v: ED
           };
           {
-            let am = Qm.reduce(((xm, Qm) => {
-              let am = mm.edge(Qm),
-                Xm = mm.node(Qm.v);
+            let cD = aD.reduce(((ED, aD) => {
+              let cD = DD.edge(aD),
+                mD = DD.node(aD.v);
               return {
-                sum: xm.sum + am.weight * Xm.order,
-                weight: xm.weight + am.weight
+                sum: ED.sum + cD.weight * mD.order,
+                weight: ED.weight + cD.weight
               }
             }), {
               sum: 0,
               weight: 0
             });
             return {
-              v: xm,
-              barycenter: am.sum / am.weight,
-              weight: am.weight
+              v: ED,
+              barycenter: cD.sum / cD.weight,
+              weight: cD.weight
             }
           }
         }))
-      }(mm, Pm);
-      km.forEach((xm => {
-        if (mm.children(xm.v).length) {
+      }(DD, eD);
+      AD.forEach((ED => {
+        if (DD.children(ED.v).length) {
           let {
-            result: am
-          } = xQ(mm, xm.v, Qm, Dm, um);
-          Zm[xm.v] = am, Object.hasOwn(am, "barycenter") && function(mm, xm) {
-            void 0 !== mm.barycenter ? (mm.barycenter = (mm.barycenter * mm.weight + xm.barycenter * xm.weight) / (mm.weight + xm.weight), mm.weight += xm.weight) : (mm.barycenter = xm.barycenter, mm.weight = xm.weight)
-          }(xm, am)
+            result: cD
+          } = Da(DD, ED.v, aD, jD, VD);
+          MD[ED.v] = cD, Object.hasOwn(cD, "barycenter") && function(DD, ED) {
+            void 0 !== DD.barycenter ? (DD.barycenter = (DD.barycenter * DD.weight + ED.barycenter * ED.weight) / (DD.weight + ED.weight), DD.weight += ED.weight) : (DD.barycenter = ED.barycenter, DD.weight = ED.weight)
+          }(ED, cD)
         }
       }));
-      let om = Rx(km, Qm);
-      ! function(mm, xm) {
-        mm.forEach((mm => {
-          mm.vs = mm.vs.flatMap((mm => xm[mm] ? xm[mm].vs : mm))
+      let PD = ZE(AD, aD);
+      ! function(DD, ED) {
+        DD.forEach((DD => {
+          DD.vs = DD.vs.flatMap((DD => ED[DD] ? ED[DD].vs : DD))
         }))
-      }(om, Zm);
-      let Sm = {},
-        Tm = !1;
-      for (let dm = 0; dm < om.length; dm++)
-        for (let xm = dm + 1; xm < om.length; xm++)
-          if (om[dm] && om[xm] && null != (Om = om[dm]) && Om.barycenter && null != (nm = om[xm]) && nm.barycenter && (null == (gm = om[dm]) ? void 0 : gm.barycenter) === om[xm].barycenter) {
-            let Qm = null != (cm = null == (Ym = om[dm]) ? void 0 : Ym.vs[0]) ? cm : "",
-              am = null != (ym = null == (Km = om[xm]) ? void 0 : Km.vs[0]) ? ym : "",
-              Xm = mm.node(Qm),
-              Om = mm.node(am);
-            if ("edge" === Xm.dummy && "edge" === Om.dummy && (null == (em = Xm.edgeObj) ? void 0 : em.v) === (null == (Fm = Om.edgeObj) ? void 0 : Fm.v) && (null == (bm = Xm.edgeObj) ? void 0 : bm.w) === (null == (Vm = Om.edgeObj) ? void 0 : Vm.w)) {
-              if (Xm.edgeLabel.reversed) {
-                Sm[am] = om[dm], om.splice(dm, 1), dm--;
+      }(PD, MD);
+      let ND = {},
+        GD = !1;
+      for (let KD = 0; KD < PD.length; KD++)
+        for (let ED = KD + 1; ED < PD.length; ED++)
+          if (PD[KD] && PD[ED] && null != (kD = PD[KD]) && kD.barycenter && null != (TD = PD[ED]) && TD.barycenter && (null == (vD = PD[KD]) ? void 0 : vD.barycenter) === PD[ED].barycenter) {
+            let aD = null != (sD = null == (nD = PD[KD]) ? void 0 : nD.vs[0]) ? sD : "",
+              cD = null != (uD = null == (ID = PD[ED]) ? void 0 : ID.vs[0]) ? uD : "",
+              mD = DD.node(aD),
+              kD = DD.node(cD);
+            if ("edge" === mD.dummy && "edge" === kD.dummy && (null == (yD = mD.edgeObj) ? void 0 : yD.v) === (null == (SD = kD.edgeObj) ? void 0 : SD.v) && (null == (CD = mD.edgeObj) ? void 0 : CD.w) === (null == (FD = kD.edgeObj) ? void 0 : FD.w)) {
+              if (mD.edgeLabel.reversed) {
+                ND[cD] = PD[KD], PD.splice(KD, 1), KD--;
                 break
               }
-              Sm[Qm] = om[xm], om.splice(xm, 1), xm--
-            } else Tm = !0
-          } let rm = Hx(om, Sm, Dm, mm, um);
-      if (Jm && Am) {
-        rm.vs = [Jm, rm.vs, Am].flat(1);
-        let xm = mm.predecessors(Jm);
-        if (xm && xm.length) {
-          let Qm = mm.node(xm[0]),
-            am = mm.predecessors(Am),
-            Xm = mm.node(am[0]);
-          Object.hasOwn(rm, "barycenter") || (rm.barycenter = 0, rm.weight = 0), rm.barycenter = (rm.barycenter * rm.weight + Qm.order + Xm.order) / (rm.weight + 2), rm.weight += 2
+              ND[aD] = PD[ED], PD.splice(ED, 1), ED--
+            } else GD = !0
+          } let tD = OE(PD, ND, jD, DD, VD);
+      if (WD && wD) {
+        tD.vs = [WD, tD.vs, wD].flat(1);
+        let ED = DD.predecessors(WD);
+        if (ED && ED.length) {
+          let aD = DD.node(ED[0]),
+            cD = DD.predecessors(wD),
+            mD = DD.node(cD[0]);
+          Object.hasOwn(tD, "barycenter") || (tD.barycenter = 0, tD.weight = 0), tD.barycenter = (tD.barycenter * tD.weight + aD.order + mD.order) / (tD.weight + 2), tD.weight += 2
         }
       }
-      return Object.defineProperty(rm, "result", {
-        value: rm,
+      return Object.defineProperty(tD, "result", {
+        value: tD,
         enumerable: !1,
         configurable: !0,
         writable: !0
-      }), Object.defineProperty(rm, "usedBias", {
-        value: Tm,
+      }), Object.defineProperty(tD, "usedBias", {
+        value: GD,
         enumerable: !1,
         configurable: !0,
         writable: !0
-      }), rm
+      }), tD
     }
 
-    function QQ(mm, xm, Qm, am) {
-      am || (am = mm.nodes());
-      let Xm = function(mm) {
-          let xm;
-          for (; mm.hasNode(xm = mx("_root")););
-          return xm
-        }(mm),
-        Om = new pm({
+    function Ea(DD, ED, aD, cD) {
+      cD || (cD = DD.nodes());
+      let mD = function(DD) {
+          let ED;
+          for (; DD.hasNode(ED = dD("_root")););
+          return ED
+        }(DD),
+        kD = new xD({
           compound: !0
         }).setGraph({
-          root: Xm
-        }).setDefaultNodeLabel((xm => mm.node(xm)));
-      return am.forEach((am => {
-        let nm = mm.node(am),
-          gm = mm.parent(am);
-        if (nm.rank === xm || nm.minRank <= xm && xm <= nm.maxRank) {
-          Om.setNode(am), Om.setParent(am, gm || Xm);
-          let Ym = mm[Qm](am);
-          Ym && Ym.forEach((xm => {
-            let Qm = xm.v === am ? xm.w : xm.v,
-              Xm = Om.edge(Qm, am),
-              nm = void 0 !== Xm ? Xm.weight : 0;
-            Om.setEdge(Qm, am, {
-              weight: mm.edge(xm).weight + nm
+          root: mD
+        }).setDefaultNodeLabel((ED => DD.node(ED)));
+      return cD.forEach((cD => {
+        let TD = DD.node(cD),
+          vD = DD.parent(cD);
+        if (TD.rank === ED || TD.minRank <= ED && ED <= TD.maxRank) {
+          kD.setNode(cD), kD.setParent(cD, vD || mD);
+          let nD = DD[aD](cD);
+          nD && nD.forEach((ED => {
+            let aD = ED.v === cD ? ED.w : ED.v,
+              mD = kD.edge(aD, cD),
+              TD = void 0 !== mD ? mD.weight : 0;
+            kD.setEdge(aD, cD, {
+              weight: DD.edge(ED).weight + TD
             })
-          })), Object.hasOwn(nm, "minRank") && Om.setNode(am, {
-            borderLeft: nm.borderLeft[xm],
-            borderRight: nm.borderRight[xm]
+          })), Object.hasOwn(TD, "minRank") && kD.setNode(cD, {
+            borderLeft: TD.borderLeft[ED],
+            borderRight: TD.borderRight[ED]
           })
         }
-      })), Om
+      })), kD
     }
 
-    function aQ(mm) {
-      let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-        Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      if ("function" == typeof xm.customOrder) return void xm.customOrder(mm, aQ);
-      let am = Lm(mm),
-        Xm = XQ(mm, xx(1, am + 1), "inEdges"),
-        Om = XQ(mm, xx(am - 1, -1, -1), "outEdges"),
-        nm = zx(mm, Qm);
-      if (nQ(mm, nm), xm.disableOptimalOrderHeuristic) return;
-      let gm, Ym = Number.POSITIVE_INFINITY,
-        cm = xm.constraints || [];
-      for (let Km = 0, ym = 0; ym < 4; ++Km, ++ym) {
-        OQ(Km % 2 ? Xm : Om, Km % 4 >= 2, cm, Qm), nm = Wm(mm);
-        let xm = Lx(mm, nm);
-        xm < Ym ? (ym = 0, gm = Object.assign({}, nm), Ym = xm) : xm === Ym && (gm = structuredClone(nm))
+    function aa(DD) {
+      let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+        aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      if ("function" == typeof ED.customOrder) return void ED.customOrder(DD, aa);
+      let cD = pD(DD),
+        mD = ca(DD, DE(1, cD + 1), "inEdges"),
+        kD = ca(DD, DE(cD - 1, -1, -1), "outEdges"),
+        TD = UE(DD, aD);
+      if (ka(DD, TD), ED.disableOptimalOrderHeuristic) return;
+      let vD, nD = Number.POSITIVE_INFINITY,
+        sD = ED.constraints || [];
+      for (let ID = 0, uD = 0; uD < 4; ++ID, ++uD) {
+        ma(ID % 2 ? mD : kD, ID % 4 >= 2, sD, aD), TD = lD(DD);
+        let ED = pE(DD, TD);
+        ED < nD ? (uD = 0, vD = Object.assign({}, TD), nD = ED) : ED === nD && (vD = structuredClone(TD))
       }
-      nQ(mm, gm)
+      ka(DD, vD)
     }
 
-    function XQ(mm, xm, Qm) {
-      let am = new Map,
-        Xm = (mm, xm) => {
-          am.has(mm) || am.set(mm, []), am.get(mm).push(xm)
+    function ca(DD, ED, aD) {
+      let cD = new Map,
+        mD = (DD, ED) => {
+          cD.has(DD) || cD.set(DD, []), cD.get(DD).push(ED)
         };
-      for (let Om of mm.nodes()) {
-        let xm = mm.node(Om);
-        if ("number" == typeof xm.rank && Xm(xm.rank, Om), "number" == typeof xm.minRank && "number" == typeof xm.maxRank)
-          for (let mm = xm.minRank; mm <= xm.maxRank; mm++) mm !== xm.rank && Xm(mm, Om)
+      for (let kD of DD.nodes()) {
+        let ED = DD.node(kD);
+        if ("number" == typeof ED.rank && mD(ED.rank, kD), "number" == typeof ED.minRank && "number" == typeof ED.maxRank)
+          for (let DD = ED.minRank; DD <= ED.maxRank; DD++) DD !== ED.rank && mD(DD, kD)
       }
-      return xm.map((function(xm) {
-        return QQ(mm, xm, Qm, am.get(xm) || [])
+      return ED.map((function(ED) {
+        return Ea(DD, ED, aD, cD.get(ED) || [])
       }))
     }
 
-    function OQ(mm, xm, Qm, am) {
-      let Xm = !0,
-        Om = new pm;
-      mm.forEach((function(mm) {
-        Qm.forEach((mm => Om.setEdge(mm.left, mm.right)));
-        let nm = mm.graph().root,
+    function ma(DD, ED, aD, cD) {
+      let mD = !0,
+        kD = new xD;
+      DD.forEach((function(DD) {
+        aD.forEach((DD => kD.setEdge(DD.left, DD.right)));
+        let TD = DD.graph().root,
           {
-            result: gm,
-            usedBias: Ym
-          } = xQ(mm, nm, Om, am, Xm);
-        xm && Ym && (Xm = !Xm), gm.vs.forEach(((xm, Qm) => mm.node(xm).order = Qm)),
-          function(mm, xm, Qm) {
-            let am, Xm = {};
-            Qm.forEach((Qm => {
-              let Om, nm, gm = mm.parent(Qm);
-              for (; gm;) {
-                if (Om = mm.parent(gm), Om ? (nm = Xm[Om], Xm[Om] = gm) : (nm = am, am = gm), nm && nm !== gm) return void xm.setEdge(nm, gm);
-                gm = Om
+            result: vD,
+            usedBias: nD
+          } = Da(DD, TD, kD, cD, mD);
+        ED && nD && (mD = !mD), vD.vs.forEach(((ED, aD) => DD.node(ED).order = aD)),
+          function(DD, ED, aD) {
+            let cD, mD = {};
+            aD.forEach((aD => {
+              let kD, TD, vD = DD.parent(aD);
+              for (; vD;) {
+                if (kD = DD.parent(vD), kD ? (TD = mD[kD], mD[kD] = vD) : (TD = cD, cD = vD), TD && TD !== vD) return void ED.setEdge(TD, vD);
+                vD = kD
               }
             }))
-          }(mm, Om, gm.vs)
+          }(DD, kD, vD.vs)
       }))
     }
 
-    function nQ(mm, xm) {
-      Object.values(xm).forEach((xm => xm.forEach(((xm, Qm) => mm.node(xm).order = Qm))))
+    function ka(DD, ED) {
+      Object.values(ED).forEach((ED => ED.forEach(((ED, aD) => DD.node(ED).order = aD))))
     }
 
-    function gQ(mm, xm, Qm) {
-      if (xm > Qm) {
-        let mm = xm;
-        xm = Qm, Qm = mm
+    function Ta(DD, ED, aD) {
+      if (ED > aD) {
+        let DD = ED;
+        ED = aD, aD = DD
       }
-      let am = mm[xm];
-      am || (mm[xm] = am = {}), am[Qm] = !0
+      let cD = DD[ED];
+      cD || (DD[ED] = cD = {}), cD[aD] = !0
     }
 
-    function YQ(mm, xm, Qm) {
-      if (xm > Qm) {
-        let mm = xm;
-        xm = Qm, Qm = mm
+    function va(DD, ED, aD) {
+      if (ED > aD) {
+        let DD = ED;
+        ED = aD, aD = DD
       }
-      let am = mm[xm];
-      return void 0 !== am && Object.hasOwn(am, Qm)
+      let cD = DD[ED];
+      return void 0 !== cD && Object.hasOwn(cD, aD)
     }
 
-    function vQ(mm, xm, Qm, am) {
-      let Xm = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-        Om = {},
-        nm = function(mm, xm, Qm, am) {
-          let Xm = new pm,
-            Om = mm.graph(),
-            nm = function(mm, xm, Qm) {
-              return (am, Xm, Om) => {
-                let nm, gm = am.node(Xm),
-                  Ym = am.node(Om),
-                  cm = 0;
-                if (cm += gm.width / 2, Object.hasOwn(gm, "labelpos")) switch (gm.labelpos.toLowerCase()) {
+    function na(DD, ED, aD, cD) {
+      let mD = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+        kD = {},
+        TD = function(DD, ED, aD, cD) {
+          let mD = new xD,
+            kD = DD.graph(),
+            TD = function(DD, ED, aD) {
+              return (cD, mD, kD) => {
+                let TD, vD = cD.node(mD),
+                  nD = cD.node(kD),
+                  sD = 0;
+                if (sD += vD.width / 2, Object.hasOwn(vD, "labelpos")) switch (vD.labelpos.toLowerCase()) {
                   case "l":
-                    nm = -gm.width / 2;
+                    TD = -vD.width / 2;
                     break;
                   case "r":
-                    nm = gm.width / 2
+                    TD = vD.width / 2
                 }
-                if (nm && (cm += Qm ? nm : -nm), nm = void 0, cm += (gm.dummy ? xm : mm) / 2, cm += (Ym.dummy ? xm : mm) / 2, cm += Ym.width / 2, Object.hasOwn(Ym, "labelpos")) switch (Ym.labelpos.toLowerCase()) {
+                if (TD && (sD += aD ? TD : -TD), TD = void 0, sD += (vD.dummy ? ED : DD) / 2, sD += (nD.dummy ? ED : DD) / 2, sD += nD.width / 2, Object.hasOwn(nD, "labelpos")) switch (nD.labelpos.toLowerCase()) {
                   case "l":
-                    nm = Ym.width / 2;
+                    TD = nD.width / 2;
                     break;
                   case "r":
-                    nm = -Ym.width / 2
+                    TD = -nD.width / 2
                 }
-                return nm && (cm += Qm ? nm : -nm), cm
+                return TD && (sD += aD ? TD : -TD), sD
               }
-            }(Om.nodesep, Om.edgesep, am);
-          return xm.forEach((xm => {
-            let am;
-            xm.forEach((xm => {
-              let Om = Qm[xm];
-              if (void 0 !== Om) {
-                if (Xm.setNode(Om), void 0 !== am) {
-                  let gm = Qm[am];
-                  if (void 0 !== gm) {
-                    let Qm = Xm.edge(gm, Om);
-                    Xm.setEdge(gm, Om, Math.max(nm(mm, xm, am), Qm || 0))
+            }(kD.nodesep, kD.edgesep, cD);
+          return ED.forEach((ED => {
+            let cD;
+            ED.forEach((ED => {
+              let kD = aD[ED];
+              if (void 0 !== kD) {
+                if (mD.setNode(kD), void 0 !== cD) {
+                  let vD = aD[cD];
+                  if (void 0 !== vD) {
+                    let aD = mD.edge(vD, kD);
+                    mD.setEdge(vD, kD, Math.max(TD(DD, ED, cD), aD || 0))
                   }
                 }
-                am = xm
+                cD = ED
               }
             }))
-          })), Xm
-        }(mm, xm, Qm, Xm),
-        gm = Xm ? "borderLeft" : "borderRight";
+          })), mD
+        }(DD, ED, aD, mD),
+        vD = mD ? "borderLeft" : "borderRight";
 
-      function Ym(mm, xm) {
-        let Qm = nm.nodes().slice(),
-          am = {},
-          Xm = Qm.pop();
-        for (; Xm;) {
-          if (am[Xm]) mm(Xm);
+      function nD(DD, ED) {
+        let aD = TD.nodes().slice(),
+          cD = {},
+          mD = aD.pop();
+        for (; mD;) {
+          if (cD[mD]) DD(mD);
           else {
-            am[Xm] = !0, Qm.push(Xm);
-            for (let mm of xm(Xm)) Qm.push(mm)
+            cD[mD] = !0, aD.push(mD);
+            for (let DD of ED(mD)) aD.push(DD)
           }
-          Xm = Qm.pop()
+          mD = aD.pop()
         }
       }
-      return Ym((function(mm) {
-        let xm = nm.inEdges(mm);
-        Om[mm] = xm ? xm.reduce(((mm, xm) => {
-          var Qm;
-          let am = null != (Qm = Om[xm.v]) ? Qm : 0,
-            Xm = nm.edge(xm);
-          return Math.max(mm, am + (void 0 !== Xm ? Xm : 0))
+      return nD((function(DD) {
+        let ED = TD.inEdges(DD);
+        kD[DD] = ED ? ED.reduce(((DD, ED) => {
+          var aD;
+          let cD = null != (aD = kD[ED.v]) ? aD : 0,
+            mD = TD.edge(ED);
+          return Math.max(DD, cD + (void 0 !== mD ? mD : 0))
         }), 0) : 0
-      }), (function(mm) {
-        return nm.predecessors(mm) || []
-      })), Ym((function(xm) {
-        let Qm = nm.outEdges(xm),
-          am = Number.POSITIVE_INFINITY;
-        Qm && (am = Qm.reduce(((mm, xm) => {
-          let Qm = Om[xm.w],
-            am = nm.edge(xm);
-          return Math.min(mm, (void 0 !== Qm ? Qm : 0) - (void 0 !== am ? am : 0))
+      }), (function(DD) {
+        return TD.predecessors(DD) || []
+      })), nD((function(ED) {
+        let aD = TD.outEdges(ED),
+          cD = Number.POSITIVE_INFINITY;
+        aD && (cD = aD.reduce(((DD, ED) => {
+          let aD = kD[ED.w],
+            cD = TD.edge(ED);
+          return Math.min(DD, (void 0 !== aD ? aD : 0) - (void 0 !== cD ? cD : 0))
         }), Number.POSITIVE_INFINITY));
-        let Xm = mm.node(xm);
-        am !== Number.POSITIVE_INFINITY && Xm.borderType !== gm && (Om[xm] = Math.max(void 0 !== Om[xm] ? Om[xm] : 0, am))
-      }), (function(mm) {
-        return nm.successors(mm) || []
-      })), Object.keys(am).forEach((mm => {
-        var xm;
-        let am = Qm[mm];
-        void 0 !== am && (Om[mm] = null != (xm = Om[am]) ? xm : 0)
-      })), Om
+        let mD = DD.node(ED);
+        cD !== Number.POSITIVE_INFINITY && mD.borderType !== vD && (kD[ED] = Math.max(void 0 !== kD[ED] ? kD[ED] : 0, cD))
+      }), (function(DD) {
+        return TD.successors(DD) || []
+      })), Object.keys(cD).forEach((DD => {
+        var ED;
+        let cD = aD[DD];
+        void 0 !== cD && (kD[DD] = null != (ED = kD[cD]) ? ED : 0)
+      })), kD
     }
 
-    function cQ(mm, xm) {
-      let Qm, am = Wm(mm),
-        Xm = Object.assign(function(mm, xm) {
-          let Qm = {};
-          return xm.length && xm.reduce((function(xm, am) {
-            let Xm = 0,
-              Om = 0,
-              nm = xm.length,
-              gm = am[am.length - 1];
-            return am.forEach(((xm, Ym) => {
-              let cm = function(mm, xm) {
-                  if (mm.node(xm).dummy) {
-                    let Qm = mm.predecessors(xm);
-                    if (Qm) return Qm.find((xm => mm.node(xm).dummy))
+    function sa(DD, ED) {
+      let aD, cD = lD(DD),
+        mD = Object.assign(function(DD, ED) {
+          let aD = {};
+          return ED.length && ED.reduce((function(ED, cD) {
+            let mD = 0,
+              kD = 0,
+              TD = ED.length,
+              vD = cD[cD.length - 1];
+            return cD.forEach(((ED, nD) => {
+              let sD = function(DD, ED) {
+                  if (DD.node(ED).dummy) {
+                    let aD = DD.predecessors(ED);
+                    if (aD) return aD.find((ED => DD.node(ED).dummy))
                   }
-                }(mm, xm),
-                Km = cm ? mm.node(cm).order : nm;
-              (cm || xm === gm) && (am.slice(Om, Ym + 1).forEach((xm => {
-                let am = mm.predecessors(xm);
-                am && am.forEach((am => {
-                  let Om = mm.node(am),
-                    nm = Om.order;
-                  (nm < Xm || Km < nm) && (!Om.dummy || !mm.node(xm).dummy) && gQ(Qm, am, xm)
+                }(DD, ED),
+                ID = sD ? DD.node(sD).order : TD;
+              (sD || ED === vD) && (cD.slice(kD, nD + 1).forEach((ED => {
+                let cD = DD.predecessors(ED);
+                cD && cD.forEach((cD => {
+                  let kD = DD.node(cD),
+                    TD = kD.order;
+                  (TD < mD || ID < TD) && (!kD.dummy || !DD.node(ED).dummy) && Ta(aD, cD, ED)
                 }))
-              })), Om = Ym + 1, Xm = Km)
-            })), am
-          })), Qm
-        }(mm, am), function(mm, xm) {
-          let Qm = {};
+              })), kD = nD + 1, mD = ID)
+            })), cD
+          })), aD
+        }(DD, cD), function(DD, ED) {
+          let aD = {};
 
-          function am(xm, am, Xm, Om, nm) {
-            xx(am, Xm).forEach((am => {
-              let Xm = xm[am];
-              if (void 0 !== Xm && mm.node(Xm).dummy) {
-                let xm = mm.predecessors(Xm);
-                xm && xm.forEach((xm => {
-                  if (void 0 === xm) return;
-                  let am = mm.node(xm);
-                  am.dummy && (am.order < Om || am.order > nm) && gQ(Qm, xm, Xm)
+          function cD(ED, cD, mD, kD, TD) {
+            DE(cD, mD).forEach((cD => {
+              let mD = ED[cD];
+              if (void 0 !== mD && DD.node(mD).dummy) {
+                let ED = DD.predecessors(mD);
+                ED && ED.forEach((ED => {
+                  if (void 0 === ED) return;
+                  let cD = DD.node(ED);
+                  cD.dummy && (cD.order < kD || cD.order > TD) && Ta(aD, ED, mD)
                 }))
               }
             }))
           }
-          return xm.length && xm.reduce((function(xm, Qm) {
-            let Xm = -1,
-              Om = -1,
-              nm = 0;
-            return Qm.forEach(((gm, Ym) => {
-              if ("border" === mm.node(gm).dummy) {
-                let xm = mm.predecessors(gm);
-                if (xm && xm.length) {
-                  let gm = xm[0];
-                  if (void 0 === gm) return;
-                  Om = mm.node(gm).order, am(Qm, nm, Ym, Xm, Om), nm = Ym, Xm = Om
+          return ED.length && ED.reduce((function(ED, aD) {
+            let mD = -1,
+              kD = -1,
+              TD = 0;
+            return aD.forEach(((vD, nD) => {
+              if ("border" === DD.node(vD).dummy) {
+                let ED = DD.predecessors(vD);
+                if (ED && ED.length) {
+                  let vD = ED[0];
+                  if (void 0 === vD) return;
+                  kD = DD.node(vD).order, cD(aD, TD, nD, mD, kD), TD = nD, mD = kD
                 }
               }
-              am(Qm, nm, Qm.length, Om, xm.length)
-            })), Qm
-          })), Qm
-        }(mm, am)),
-        Om = {};
-      ["u", "d"].forEach((nm => {
-        Qm = "u" === nm ? am : Object.values(am).reverse(), ["l", "r"].forEach((am => {
-          "r" === am && (Qm = Qm.map((mm => Object.values(mm).reverse())));
-          let gm = function(mm, xm, Qm, am, Xm) {
-              let Om = {},
-                nm = {},
-                gm = {};
-              return xm.forEach((mm => {
-                mm.forEach(((mm, xm) => {
-                  Om[mm] = mm, nm[mm] = mm, gm[mm] = xm
+              cD(aD, TD, aD.length, kD, ED.length)
+            })), aD
+          })), aD
+        }(DD, cD)),
+        kD = {};
+      ["u", "d"].forEach((TD => {
+        aD = "u" === TD ? cD : Object.values(cD).reverse(), ["l", "r"].forEach((cD => {
+          "r" === cD && (aD = aD.map((DD => Object.values(DD).reverse())));
+          let vD = function(DD, ED, aD, cD, mD) {
+              let kD = {},
+                TD = {},
+                vD = {};
+              return ED.forEach((DD => {
+                DD.forEach(((DD, ED) => {
+                  kD[DD] = DD, TD[DD] = DD, vD[DD] = ED
                 }))
-              })), xm.forEach((xm => {
-                let Ym = -1,
-                  cm = -1,
-                  Km = !1,
-                  ym = xm,
-                  em = xm.findIndex((xm => (null == Xm ? void 0 : Xm.includes(xm)) || KQ(xm, mm, Xm)));
-                em > 0 && (ym = [xm[em], ...xm.slice(0, em), ...xm.slice(em + 1)], Km = !0), ym.forEach((xm => {
-                  var ym;
-                  let em = am(xm);
-                  if (em && em.length) {
-                    null != Xm && Xm.includes(xm) && (em = em.filter((xm => KQ(xm, mm, Xm))));
-                    let am = em.sort(((mm, xm) => {
-                        let Qm = gm[mm],
-                          am = gm[xm];
-                        return (void 0 !== Qm ? Qm : 0) - (void 0 !== am ? am : 0)
+              })), ED.forEach((ED => {
+                let nD = -1,
+                  sD = -1,
+                  ID = !1,
+                  uD = ED,
+                  yD = ED.findIndex((ED => (null == mD ? void 0 : mD.includes(ED)) || Ia(ED, DD, mD)));
+                yD > 0 && (uD = [ED[yD], ...ED.slice(0, yD), ...ED.slice(yD + 1)], ID = !0), uD.forEach((ED => {
+                  var uD;
+                  let yD = cD(ED);
+                  if (yD && yD.length) {
+                    null != mD && mD.includes(ED) && (yD = yD.filter((ED => Ia(ED, DD, mD))));
+                    let cD = yD.sort(((DD, ED) => {
+                        let aD = vD[DD],
+                          cD = vD[ED];
+                        return (void 0 !== aD ? aD : 0) - (void 0 !== cD ? cD : 0)
                       })),
-                      Fm = (am.length - 1) / 2;
-                    for (let mm = Math.floor(Fm), Xm = Math.ceil(Fm); mm <= Xm; ++mm) {
-                      let Xm = am[mm];
-                      if (void 0 === Xm) continue;
-                      let em = gm[Xm];
-                      if (void 0 !== em && nm[xm] === xm && Ym < em && gm[Xm] !== cm && !YQ(Qm, xm, Xm)) {
-                        let mm = Om[Xm];
-                        void 0 !== mm && (nm[Xm] = xm, nm[xm] = Om[xm] = mm, Ym = em, Km && (Ym = -1, cm = null != (ym = gm[Xm]) ? ym : -1, Km = !1))
+                      SD = (cD.length - 1) / 2;
+                    for (let DD = Math.floor(SD), mD = Math.ceil(SD); DD <= mD; ++DD) {
+                      let mD = cD[DD];
+                      if (void 0 === mD) continue;
+                      let yD = vD[mD];
+                      if (void 0 !== yD && TD[ED] === ED && nD < yD && vD[mD] !== sD && !va(aD, ED, mD)) {
+                        let DD = kD[mD];
+                        void 0 !== DD && (TD[mD] = ED, TD[ED] = kD[ED] = DD, nD = yD, ID && (nD = -1, sD = null != (uD = vD[mD]) ? uD : -1, ID = !1))
                       }
                     }
                   }
                 }))
               })), {
-                root: Om,
-                align: nm
+                root: kD,
+                align: TD
               }
-            }(mm, Qm, Xm, (xm => ("u" === nm ? mm.predecessors(xm) : mm.successors(xm)) || []), xm),
-            Ym = vQ(mm, Qm, gm.root, gm.align, "r" === am);
-          "r" === am && (Ym = ax(Ym, (mm => -mm))), Om[nm + am] = Ym
+            }(DD, aD, mD, (ED => ("u" === TD ? DD.predecessors(ED) : DD.successors(ED)) || []), ED),
+            nD = na(DD, aD, vD.root, vD.align, "r" === cD);
+          "r" === cD && (nD = aE(nD, (DD => -DD))), kD[TD + cD] = nD
         }))
       }));
-      let nm = function(mm, xm) {
-        return Object.values(xm).reduce(((xm, Qm) => {
-          let am = Number.NEGATIVE_INFINITY,
-            Xm = Number.POSITIVE_INFINITY;
-          Object.entries(Qm).forEach((xm => {
-            let [Qm, Om] = xm, nm = function(mm, xm) {
-              return mm.node(xm).width
-            }(mm, Qm) / 2;
-            am = Math.max(Om + nm, am), Xm = Math.min(Om - nm, Xm)
+      let TD = function(DD, ED) {
+        return Object.values(ED).reduce(((ED, aD) => {
+          let cD = Number.NEGATIVE_INFINITY,
+            mD = Number.POSITIVE_INFINITY;
+          Object.entries(aD).forEach((ED => {
+            let [aD, kD] = ED, TD = function(DD, ED) {
+              return DD.node(ED).width
+            }(DD, aD) / 2;
+            cD = Math.max(kD + TD, cD), mD = Math.min(kD - TD, mD)
           }));
-          let Om = am - Xm;
-          return Om < xm[0] && (xm = [Om, Qm]), xm
+          let kD = cD - mD;
+          return kD < ED[0] && (ED = [kD, aD]), ED
         }), [Number.POSITIVE_INFINITY, null])[1]
-      }(mm, Om);
-      return function(mm, xm) {
-          let Qm = Object.values(xm),
-            am = zm(Math.min, Qm),
-            Xm = zm(Math.max, Qm);
-          ["u", "d"].forEach((Qm => {
-            ["l", "r"].forEach((Om => {
-              let nm = Qm + Om,
-                gm = mm[nm];
-              if (!gm || gm === xm) return;
-              let Ym = Object.values(gm),
-                cm = am - zm(Math.min, Ym);
-              "l" !== Om && (cm = Xm - zm(Math.max, Ym)), cm && (mm[nm] = ax(gm, (mm => mm + cm)))
+      }(DD, kD);
+      return function(DD, ED) {
+          let aD = Object.values(ED),
+            cD = UD(Math.min, aD),
+            mD = UD(Math.max, aD);
+          ["u", "d"].forEach((aD => {
+            ["l", "r"].forEach((kD => {
+              let TD = aD + kD,
+                vD = DD[TD];
+              if (!vD || vD === ED) return;
+              let nD = Object.values(vD),
+                sD = cD - UD(Math.min, nD);
+              "l" !== kD && (sD = mD - UD(Math.max, nD)), sD && (DD[TD] = aE(vD, (DD => DD + sD)))
             }))
           }))
-        }(Om, nm),
-        function(mm) {
-          let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : void 0,
-            Qm = mm.ul;
-          return Qm ? ax(Qm, ((Qm, am) => {
-            var Xm, Om;
-            if (xm) {
-              let Qm = xm.toLowerCase(),
-                Xm = mm[Qm];
-              if (Xm && void 0 !== Xm[am]) return Xm[am]
+        }(kD, TD),
+        function(DD) {
+          let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : void 0,
+            aD = DD.ul;
+          return aD ? aE(aD, ((aD, cD) => {
+            var mD, kD;
+            if (ED) {
+              let aD = ED.toLowerCase(),
+                mD = DD[aD];
+              if (mD && void 0 !== mD[cD]) return mD[cD]
             }
-            let nm = Object.values(mm).map((mm => {
-              let xm = mm[am];
-              return void 0 !== xm ? xm : 0
-            })).sort(((mm, xm) => mm - xm));
-            return ((null != (Xm = nm[1]) ? Xm : 0) + (null != (Om = nm[2]) ? Om : 0)) / 2
+            let TD = Object.values(DD).map((DD => {
+              let ED = DD[cD];
+              return void 0 !== ED ? ED : 0
+            })).sort(((DD, ED) => DD - ED));
+            return ((null != (mD = TD[1]) ? mD : 0) + (null != (kD = TD[2]) ? kD : 0)) / 2
           })) : {}
-        }(Om, mm.graph().align)
+        }(kD, DD.graph().align)
     }
 
-    function KQ(mm, xm, Qm) {
-      var am;
-      if (!Qm) return !1;
-      let Xm = null == (am = xm.node(mm)) ? void 0 : am.edgeObj;
-      if (!Xm || xm.node(mm).edgeLabel.reversed) return !1;
-      let Om = Qm.indexOf(null == Xm ? void 0 : Xm.v),
-        nm = Qm.indexOf(null == Xm ? void 0 : Xm.w);
-      return -1 !== Om && -1 !== nm && Om === (nm + 1) % Qm.length || Om === (nm - 1) % Qm.length
+    function Ia(DD, ED, aD) {
+      var cD;
+      if (!aD) return !1;
+      let mD = null == (cD = ED.node(DD)) ? void 0 : cD.edgeObj;
+      if (!mD || ED.node(DD).edgeLabel.reversed) return !1;
+      let kD = aD.indexOf(null == mD ? void 0 : mD.v),
+        TD = aD.indexOf(null == mD ? void 0 : mD.w);
+      return -1 !== kD && -1 !== TD && kD === (TD + 1) % aD.length || kD === (TD - 1) % aD.length
     }
 
-    function yQ(mm, xm) {
-      (function(mm) {
-        let xm = Wm(mm),
-          Qm = mm.graph(),
-          am = Qm.ranksep,
-          Xm = Qm.rankalign,
-          Om = 0;
-        xm.forEach((xm => {
-          let Qm = xm.reduce(((xm, Qm) => {
-            var am;
-            let Xm = null != (am = mm.node(Qm).height) ? am : 0;
-            return xm > Xm ? xm : Xm
+    function ua(DD, ED) {
+      (function(DD) {
+        let ED = lD(DD),
+          aD = DD.graph(),
+          cD = aD.ranksep,
+          mD = aD.rankalign,
+          kD = 0;
+        ED.forEach((ED => {
+          let aD = ED.reduce(((ED, aD) => {
+            var cD;
+            let mD = null != (cD = DD.node(aD).height) ? cD : 0;
+            return ED > mD ? ED : mD
           }), 0);
-          xm.forEach((xm => {
-            let am = mm.node(xm);
-            am.y = "top" === Xm ? Om + am.height / 2 : "bottom" === Xm ? Om + Qm - am.height / 2 : Om + Qm / 2
-          })), Om += Qm + am
+          ED.forEach((ED => {
+            let cD = DD.node(ED);
+            cD.y = "top" === mD ? kD + cD.height / 2 : "bottom" === mD ? kD + aD - cD.height / 2 : kD + aD / 2
+          })), kD += aD + cD
         }))
-      })(mm = Mm(mm)), Object.entries(cQ(mm, xm)).forEach((xm => {
-        let [Qm, am] = xm;
-        return mm.node(Qm).x = am
+      })(DD = zD(DD)), Object.entries(sa(DD, ED)).forEach((ED => {
+        let [aD, cD] = ED;
+        return DD.node(aD).x = cD
       }))
     }
-    var eQ = new WeakMap;
+    var ya = new WeakMap;
 
-    function FQ(mm) {
-      return VQ(mm, Rm, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {}), mm
+    function Sa(DD) {
+      return Fa(DD, ZD, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {}), DD
     }
 
-    function bQ(mm, xm, Qm) {
-      let am = xm;
-      for (; void 0 !== am;) {
-        let xm = mm.parent(am);
-        if (xm === Qm) return am;
-        am = xm
+    function Ca(DD, ED, aD) {
+      let cD = ED;
+      for (; void 0 !== cD;) {
+        let ED = DD.parent(cD);
+        if (ED === aD) return cD;
+        cD = ED
       }
     }
 
-    function VQ(mm, xm, Qm) {
-      var am;
-      let Xm = mm.nodes().filter((xm => mm.children(xm).length)),
-        Om = {};
-      Xm.forEach((am => {
-        let Xm = mm.node(am);
-        if (Xm && Xm.rankdir) {
-          let nm = new pm({
+    function Fa(DD, ED, aD) {
+      var cD;
+      let mD = DD.nodes().filter((ED => DD.children(ED).length)),
+        kD = {};
+      mD.forEach((cD => {
+        let mD = DD.node(cD);
+        if (mD && mD.rankdir) {
+          let TD = new xD({
             multigraph: !0,
             compound: !0
           });
-          nm.setGraph({
-            rankdir: Xm.rankdir
+          TD.setGraph({
+            rankdir: mD.rankdir
           });
-          let gm = mm.children(am);
-          gm.forEach((xm => {
-            let Qm = {
-              ...mm.node(xm)
+          let vD = DD.children(cD);
+          vD.forEach((ED => {
+            let aD = {
+              ...DD.node(ED)
             };
-            nm.setNode(xm, Qm);
-            let Xm = mm.parent(xm);
-            Xm && Xm !== am && gm.includes(Xm) && nm.setParent(xm, Xm)
+            TD.setNode(ED, aD);
+            let mD = DD.parent(ED);
+            mD && mD !== cD && vD.includes(mD) && TD.setParent(ED, mD)
           }));
-          let Ym = new Set;
-          mm.edges().forEach((xm => {
-            let Qm = bQ(mm, xm.v, am),
-              Xm = bQ(mm, xm.w, am);
-            if (Qm && Xm && Qm !== Xm) {
-              let am = `${Qm}\0${Xm}`;
-              Ym.has(am) || (Ym.add(am), nm.setEdge(Qm, Xm, {
-                ...mm.edge(xm)
+          let nD = new Set;
+          DD.edges().forEach((ED => {
+            let aD = Ca(DD, ED.v, cD),
+              mD = Ca(DD, ED.w, cD);
+            if (aD && mD && aD !== mD) {
+              let cD = `${aD}\0${mD}`;
+              nD.has(cD) || (nD.add(cD), TD.setEdge(aD, mD, {
+                ...DD.edge(ED)
               }))
             }
-          })), VQ(nm, xm, Qm);
-          let cm = TQ(nm);
-          DQ(cm, xm, Qm, null), uQ(nm, cm);
-          let Km = 1 / 0,
-            ym = 1 / 0,
-            em = -1 / 0,
-            Fm = -1 / 0;
-          nm.nodes().forEach((mm => {
-            if (mm === am) return;
-            let xm = nm.node(mm);
-            xm && "number" == typeof xm.x && "number" == typeof xm.y && "number" == typeof xm.width && "number" == typeof xm.height && (Km = Math.min(Km, xm.x - xm.width / 2), em = Math.max(em, xm.x + xm.width / 2), ym = Math.min(ym, xm.y - xm.height / 2), Fm = Math.max(Fm, xm.y + xm.height / 2))
-          })), (!isFinite(Km) || !isFinite(ym) || !isFinite(em) || !isFinite(Fm)) && (Km = ym = 0, em = Fm = 0);
-          let bm = em - Km,
-            Vm = Fm - ym;
-          Om[am] = {
-            minX: Km,
-            Ax: ym,
-            maxX: em,
-            Zx: Fm,
-            width: bm,
-            height: Vm,
-            offsetX: Km,
-            offsetY: ym
-          }, Xm._dagreClusterSubgraph = nm
+          })), Fa(TD, ED, aD);
+          let sD = Ga(TD);
+          ja(sD, ED, aD, null), Va(TD, sD);
+          let ID = 1 / 0,
+            uD = 1 / 0,
+            yD = -1 / 0,
+            SD = -1 / 0;
+          TD.nodes().forEach((DD => {
+            if (DD === cD) return;
+            let ED = TD.node(DD);
+            ED && "number" == typeof ED.x && "number" == typeof ED.y && "number" == typeof ED.width && "number" == typeof ED.height && (ID = Math.min(ID, ED.x - ED.width / 2), yD = Math.max(yD, ED.x + ED.width / 2), uD = Math.min(uD, ED.y - ED.height / 2), SD = Math.max(SD, ED.y + ED.height / 2))
+          })), (!isFinite(ID) || !isFinite(uD) || !isFinite(yD) || !isFinite(SD)) && (ID = uD = 0, yD = SD = 0);
+          let CD = yD - ID,
+            FD = SD - uD;
+          kD[cD] = {
+            minX: ID,
+            jE: uD,
+            maxX: yD,
+            VE: SD,
+            width: CD,
+            height: FD,
+            offsetX: ID,
+            offsetY: uD
+          }, mD._dagreClusterSubgraph = TD
         }
       }));
-      let nm = [],
-        gm = new Map;
-      Xm.forEach((xm => {
-        let Qm = mm.node(xm);
-        Qm && Qm.rankdir && Om[xm] && gm.set(xm, (mm.children(xm) || []).filter((mm => mm !== xm)))
+      let TD = [],
+        vD = new Map;
+      mD.forEach((ED => {
+        let aD = DD.node(ED);
+        aD && aD.rankdir && kD[ED] && vD.set(ED, (DD.children(ED) || []).filter((DD => DD !== ED)))
       }));
-      let Ym = new Set([...gm.values()].flat()),
-        cm = new Map;
-      gm.forEach(((xm, Qm) => {
-        Ym.has(Qm) || cm.set(Qm, (xm => {
-          let Qm = [],
-            am = (mm.children(xm) || []).filter((mm => mm !== xm));
-          for (; am.length > 0;) {
-            let xm = am.shift();
-            Qm.push(xm), (mm.children(xm) || []).filter((mm => mm !== xm)).forEach((mm => am.push(mm)))
+      let nD = new Set([...vD.values()].flat()),
+        sD = new Map;
+      vD.forEach(((ED, aD) => {
+        nD.has(aD) || sD.set(aD, (ED => {
+          let aD = [],
+            cD = (DD.children(ED) || []).filter((DD => DD !== ED));
+          for (; cD.length > 0;) {
+            let ED = cD.shift();
+            aD.push(ED), (DD.children(ED) || []).filter((DD => DD !== ED)).forEach((DD => cD.push(DD)))
           }
-          return Qm
-        })(Qm))
+          return aD
+        })(aD))
       }));
-      let Km = new Set([...cm.values()].flat()),
-        ym = mm => {
-          for (let [xm, Qm] of cm)
-            if (Qm.includes(mm)) return xm;
-          return mm
+      let ID = new Set([...sD.values()].flat()),
+        uD = DD => {
+          for (let [ED, aD] of sD)
+            if (aD.includes(DD)) return ED;
+          return DD
         },
-        em = [];
-      mm.edges().forEach((xm => {
-        (Km.has(xm.v) || Km.has(xm.w)) && em.push({
-          edge: xm,
-          label: mm.edge(xm)
+        yD = [];
+      DD.edges().forEach((ED => {
+        (ID.has(ED.v) || ID.has(ED.w)) && yD.push({
+          edge: ED,
+          label: DD.edge(ED)
         })
       }));
-      let Fm = new Map;
-      Km.forEach((xm => {
-        let Qm = mm.parent(xm);
-        Fm.set(xm, "string" == typeof Qm ? Qm : void 0)
-      })), cm.forEach(((xm, Qm) => {
-        let am = mm.node(Qm),
-          Xm = [];
-        xm.forEach((xm => {
-          let Qm = mm.node(xm);
-          Qm && (Xm.push({
-            id: xm,
-            node: Qm,
-            parent: Fm.get(xm)
-          }), mm.removeNode(xm))
+      let SD = new Map;
+      ID.forEach((ED => {
+        let aD = DD.parent(ED);
+        SD.set(ED, "string" == typeof aD ? aD : void 0)
+      })), sD.forEach(((ED, aD) => {
+        let cD = DD.node(aD),
+          mD = [];
+        ED.forEach((ED => {
+          let aD = DD.node(ED);
+          aD && (mD.push({
+            id: ED,
+            node: aD,
+            parent: SD.get(ED)
+          }), DD.removeNode(ED))
         }));
-        let gm = em.filter((mm => {
+        let vD = yD.filter((DD => {
             let {
-              edge: Qm
-            } = mm;
-            return xm.includes(Qm.v) || xm.includes(Qm.w)
+              edge: aD
+            } = DD;
+            return ED.includes(aD.v) || ED.includes(aD.w)
           })),
-          Ym = Om[Qm];
-        am && (nm.push({
-          clusterId: Qm,
-          subgraph: am._dagreClusterSubgraph,
-          bounds: Ym,
-          children: xm,
-          removedNodes: Xm,
-          removedEdges: gm
-        }), am.width = Ym.width, am.height = Ym.height)
+          nD = kD[aD];
+        cD && (TD.push({
+          clusterId: aD,
+          subgraph: cD._dagreClusterSubgraph,
+          bounds: nD,
+          children: ED,
+          removedNodes: mD,
+          removedEdges: vD
+        }), cD.width = nD.width, cD.height = nD.height)
       }));
-      let bm = new Set;
-      em.forEach((xm => {
+      let CD = new Set;
+      yD.forEach((ED => {
         let {
-          edge: Qm,
-          label: am
-        } = xm, Xm = ym(Qm.v), Om = ym(Qm.w);
-        if (Xm !== Om && mm.hasNode(Xm) && mm.hasNode(Om)) {
-          let xm = `${Xm}\0${Om}`;
-          bm.has(xm) || (bm.add(xm), mm.setEdge(Xm, Om, {
-            ...am,
+          edge: aD,
+          label: cD
+        } = ED, mD = uD(aD.v), kD = uD(aD.w);
+        if (mD !== kD && DD.hasNode(mD) && DD.hasNode(kD)) {
+          let ED = `${mD}\0${kD}`;
+          CD.has(ED) || (CD.add(ED), DD.setEdge(mD, kD, {
+            ...cD,
             width: 0,
             height: 0
           }))
         }
       }));
-      let Vm = TQ(mm),
-        Dm = DQ(Vm, xm, Qm, null != (am = eQ.get(mm)) ? am : null);
-      eQ.set(mm, Dm), uQ(mm, Vm), bm.forEach((xm => {
-        let Qm = xm.indexOf("\0"),
-          am = xm.slice(0, Qm),
-          Xm = xm.slice(Qm + 1);
-        mm.hasEdge(am, Xm) && mm.removeEdge(am, Xm)
-      })), nm.forEach((xm => {
+      let FD = Ga(DD),
+        jD = ja(FD, ED, aD, null != (cD = ya.get(DD)) ? cD : null);
+      ya.set(DD, jD), Va(DD, FD), CD.forEach((ED => {
+        let aD = ED.indexOf("\0"),
+          cD = ED.slice(0, aD),
+          mD = ED.slice(aD + 1);
+        DD.hasEdge(cD, mD) && DD.removeEdge(cD, mD)
+      })), TD.forEach((ED => {
         let {
-          clusterId: Qm,
-          subgraph: am,
-          bounds: Xm,
-          removedNodes: Om,
-          removedEdges: nm
-        } = xm;
-        var gm, Ym;
-        let cm = mm.node(Qm),
-          Km = null != (gm = null == cm ? void 0 : cm.x) ? gm : 0,
-          ym = null != (Ym = null == cm ? void 0 : cm.y) ? Ym : 0,
-          em = (Xm.minX + Xm.maxX) / 2,
-          Fm = (Xm.Ax + Xm.Zx) / 2;
-        Om.forEach((xm => {
+          clusterId: aD,
+          subgraph: cD,
+          bounds: mD,
+          removedNodes: kD,
+          removedEdges: TD
+        } = ED;
+        var vD, nD;
+        let sD = DD.node(aD),
+          ID = null != (vD = null == sD ? void 0 : sD.x) ? vD : 0,
+          uD = null != (nD = null == sD ? void 0 : sD.y) ? nD : 0,
+          yD = (mD.minX + mD.maxX) / 2,
+          SD = (mD.jE + mD.VE) / 2;
+        kD.forEach((ED => {
           let {
-            id: Qm,
-            node: am,
-            parent: Xm
-          } = xm;
-          mm.setNode(Qm, am), void 0 !== Xm && mm.setParent(Qm, Xm)
-        })), nm.forEach((xm => {
+            id: aD,
+            node: cD,
+            parent: mD
+          } = ED;
+          DD.setNode(aD, cD), void 0 !== mD && DD.setParent(aD, mD)
+        })), TD.forEach((ED => {
           let {
-            edge: Qm,
-            label: am
-          } = xm;
-          mm.setEdge(Qm, am)
-        })), am.nodes().forEach((xm => {
-          if (xm === Qm) return;
-          let Xm = am.node(xm),
-            Om = mm.node(xm);
-          Om && Xm && "number" == typeof Xm.x && "number" == typeof Xm.y && (Om.x = Km + (Xm.x - em), Om.y = ym + (Xm.y - Fm))
-        })), delete cm._dagreClusterSubgraph
-      })), Xm.forEach((xm => {
-        var Qm, am;
-        let Xm = mm.node(xm),
-          nm = Om[xm];
-        if (Xm && Xm.rankdir && Xm._dagreClusterSubgraph && nm) {
-          let Om = Xm._dagreClusterSubgraph,
-            gm = null != (Qm = Xm.x) ? Qm : 0,
-            Ym = null != (am = Xm.y) ? am : 0,
-            cm = (nm.minX + nm.maxX) / 2,
-            Km = (nm.Ax + nm.Zx) / 2;
-          Om.nodes().forEach((Qm => {
-            if (Qm === xm) return;
-            let am = Om.node(Qm),
-              Xm = mm.node(Qm);
-            if (Xm && am && "number" == typeof am.x && "number" == typeof am.y) {
-              let mm = am.x - cm,
-                xm = am.y - Km;
-              Xm.x = gm + mm, Xm.y = Ym + xm
+            edge: aD,
+            label: cD
+          } = ED;
+          DD.setEdge(aD, cD)
+        })), cD.nodes().forEach((ED => {
+          if (ED === aD) return;
+          let mD = cD.node(ED),
+            kD = DD.node(ED);
+          kD && mD && "number" == typeof mD.x && "number" == typeof mD.y && (kD.x = ID + (mD.x - yD), kD.y = uD + (mD.y - SD))
+        })), delete sD._dagreClusterSubgraph
+      })), mD.forEach((ED => {
+        var aD, cD;
+        let mD = DD.node(ED),
+          TD = kD[ED];
+        if (mD && mD.rankdir && mD._dagreClusterSubgraph && TD) {
+          let kD = mD._dagreClusterSubgraph,
+            vD = null != (aD = mD.x) ? aD : 0,
+            nD = null != (cD = mD.y) ? cD : 0,
+            sD = (TD.minX + TD.maxX) / 2,
+            ID = (TD.jE + TD.VE) / 2;
+          kD.nodes().forEach((aD => {
+            if (aD === ED) return;
+            let cD = kD.node(aD),
+              mD = DD.node(aD);
+            if (mD && cD && "number" == typeof cD.x && "number" == typeof cD.y) {
+              let DD = cD.x - sD,
+                ED = cD.y - ID;
+              mD.x = vD + DD, mD.y = nD + ED
             }
-          })), delete Xm._dagreClusterSubgraph
+          })), delete mD._dagreClusterSubgraph
         }
       }))
     }
 
-    function DQ(mm, xm, Qm) {
-      let am = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-      var Xm, Om;
-      let nm = !1 !== (null == Qm ? void 0 : Qm.useDynamic),
-        gm = nm && null != (Xm = null == am ? void 0 : am.graph) ? Xm : null,
-        Ym = nm && null != (Om = null == am ? void 0 : am.rawNodes) ? Om : null;
-      xm("    makeSpaceForEdgeLabels", (() => function(mm) {
-        let xm = mm.graph();
-        xm.ranksep /= 2, mm.edges().forEach((Qm => {
-          var am;
-          let Xm = mm.edge(Qm);
-          Xm.minlen *= 2, "c" !== (null != (am = Xm.labelpos) ? am : "r").toLowerCase() && ("TB" === xm.rankdir || "BT" === xm.rankdir ? Xm.width += Xm.labeloffset : Xm.height += Xm.labeloffset)
+    function ja(DD, ED, aD) {
+      let cD = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+      var mD, kD;
+      let TD = !1 !== (null == aD ? void 0 : aD.useDynamic),
+        vD = TD && null != (mD = null == cD ? void 0 : cD.graph) ? mD : null,
+        nD = TD && null != (kD = null == cD ? void 0 : cD.rawNodes) ? kD : null;
+      ED("    makeSpaceForEdgeLabels", (() => function(DD) {
+        let ED = DD.graph();
+        ED.ranksep /= 2, DD.edges().forEach((aD => {
+          var cD;
+          let mD = DD.edge(aD);
+          mD.minlen *= 2, "c" !== (null != (cD = mD.labelpos) ? cD : "r").toLowerCase() && ("TB" === ED.rankdir || "BT" === ED.rankdir ? mD.width += mD.labeloffset : mD.height += mD.labeloffset)
         }))
-      }(mm))), xm("    removeSelfEdges", (() => function(mm) {
-        mm.edges().forEach((xm => {
-          if (xm.v === xm.w) {
-            let Qm = mm.node(xm.v);
-            Qm.selfEdges || (Qm.selfEdges = []), Qm.selfEdges.push({
-              e: xm,
-              label: mm.edge(xm)
-            }), mm.removeEdge(xm)
+      }(DD))), ED("    removeSelfEdges", (() => function(DD) {
+        DD.edges().forEach((ED => {
+          if (ED.v === ED.w) {
+            let aD = DD.node(ED.v);
+            aD.selfEdges || (aD.selfEdges = []), aD.selfEdges.push({
+              e: ED,
+              label: DD.edge(ED)
+            }), DD.removeEdge(ED)
           }
         }))
-      }(mm))), xm("    acyclic", (() => Fx(mm, gm))), xm("    nestingGraph.run", (() => Ex(mm))), xm("    rank", (() => Ux(Mm(mm)))), xm("    injectEdgeLabelProxies", (() => function(mm) {
-        mm.edges().forEach((xm => {
-          let Qm = mm.edge(xm);
-          if (Qm.width && Qm.height) {
-            let Qm = mm.node(xm.v),
-              am = {
-                rank: (mm.node(xm.w).rank - Qm.rank) / 2 + Qm.rank,
-                e: xm
+      }(DD))), ED("    acyclic", (() => SE(DD, vD))), ED("    nestingGraph.run", (() => oE(DD))), ED("    rank", (() => BE(zD(DD)))), ED("    injectEdgeLabelProxies", (() => function(DD) {
+        DD.edges().forEach((ED => {
+          let aD = DD.edge(ED);
+          if (aD.width && aD.height) {
+            let aD = DD.node(ED.v),
+              cD = {
+                rank: (DD.node(ED.w).rank - aD.rank) / 2 + aD.rank,
+                e: ED
               };
-            lm(mm, "edge-proxy", am, "_ep")
+            iD(DD, "edge-proxy", cD, "_ep")
           }
         }))
-      }(mm))), xm("    removeEmptyRanks", (() => function(mm) {
-        let xm = mm.nodes().map((xm => mm.node(xm).rank)).filter((mm => void 0 !== mm)),
-          Qm = zm(Math.min, xm),
-          am = [];
-        mm.nodes().forEach((xm => {
-          let Xm = mm.node(xm).rank - Qm;
-          am[Xm] || (am[Xm] = []), am[Xm].push(xm)
+      }(DD))), ED("    removeEmptyRanks", (() => function(DD) {
+        let ED = DD.nodes().map((ED => DD.node(ED).rank)).filter((DD => void 0 !== DD)),
+          aD = UD(Math.min, ED),
+          cD = [];
+        DD.nodes().forEach((ED => {
+          let mD = DD.node(ED).rank - aD;
+          cD[mD] || (cD[mD] = []), cD[mD].push(ED)
         }));
-        let Xm = 0,
-          Om = mm.graph().nodeRankFactor;
-        Array.from(am).forEach(((xm, Qm) => {
-          void 0 === xm && Qm % Om !== 0 ? --Xm : void 0 !== xm && Xm && xm.forEach((xm => mm.node(xm).rank += Xm))
+        let mD = 0,
+          kD = DD.graph().nodeRankFactor;
+        Array.from(cD).forEach(((ED, aD) => {
+          void 0 === ED && aD % kD !== 0 ? --mD : void 0 !== ED && mD && ED.forEach((ED => DD.node(ED).rank += mD))
         }))
-      }(mm))), xm("    nestingGraph.cleanup", (() => function(mm) {
-        let xm = mm.graph();
-        mm.removeNode(xm.nestingRoot), delete xm.nestingRoot, mm.edges().forEach((xm => {
-          mm.edge(xm).nestingEdge && mm.removeEdge(xm)
+      }(DD))), ED("    nestingGraph.cleanup", (() => function(DD) {
+        let ED = DD.graph();
+        DD.removeNode(ED.nestingRoot), delete ED.nestingRoot, DD.edges().forEach((ED => {
+          DD.edge(ED).nestingEdge && DD.removeEdge(ED)
         }))
-      }(mm))), xm("    normalizeRanks", (() => function(mm) {
-        let xm = mm.nodes().map((xm => {
-            let Qm = mm.node(xm).rank;
-            return void 0 === Qm ? Number.MAX_VALUE : Qm
+      }(DD))), ED("    normalizeRanks", (() => function(DD) {
+        let ED = DD.nodes().map((ED => {
+            let aD = DD.node(ED).rank;
+            return void 0 === aD ? Number.MAX_VALUE : aD
           })),
-          Qm = zm(Math.min, xm);
-        mm.nodes().forEach((xm => {
-          let am = mm.node(xm);
-          Object.hasOwn(am, "rank") && (am.rank -= Qm)
+          aD = UD(Math.min, ED);
+        DD.nodes().forEach((ED => {
+          let cD = DD.node(ED);
+          Object.hasOwn(cD, "rank") && (cD.rank -= aD)
         }))
-      }(mm))), xm("    assignRankMinMax", (() => function(mm) {
-        let xm = 0;
-        mm.nodes().forEach((Qm => {
-          let am = mm.node(Qm);
-          am.borderTop && (am.minRank = mm.node(am.borderTop).rank, am.maxRank = mm.node(am.borderBottom).rank, xm = Math.max(xm, am.maxRank))
-        })), mm.graph().maxRank = xm
-      }(mm))), xm("    removeEdgeLabelProxies", (() => function(mm) {
-        mm.nodes().forEach((xm => {
-          let Qm = mm.node(xm);
-          if ("edge-proxy" === Qm.dummy) {
-            let am = Qm;
-            mm.edge(am.e).labelRank = Qm.rank, mm.removeNode(xm)
+      }(DD))), ED("    assignRankMinMax", (() => function(DD) {
+        let ED = 0;
+        DD.nodes().forEach((aD => {
+          let cD = DD.node(aD);
+          cD.borderTop && (cD.minRank = DD.node(cD.borderTop).rank, cD.maxRank = DD.node(cD.borderBottom).rank, ED = Math.max(ED, cD.maxRank))
+        })), DD.graph().maxRank = ED
+      }(DD))), ED("    removeEdgeLabelProxies", (() => function(DD) {
+        DD.nodes().forEach((ED => {
+          let aD = DD.node(ED);
+          if ("edge-proxy" === aD.dummy) {
+            let cD = aD;
+            DD.edge(cD.e).labelRank = aD.rank, DD.removeNode(ED)
           }
         }))
-      }(mm))), xm("    normalize.run", (() => bx(mm))), xm("    parentDummyChains", (() => Ix(mm))), xm("    addBorderSegments", (() => px(mm))), xm("    order", (() => aQ(mm, Qm, Ym))), xm("    insertSelfEdges", (() => function(mm) {
-        Wm(mm).forEach((xm => {
-          let Qm = 0;
-          xm.forEach(((xm, am) => {
-            let Xm = mm.node(xm);
-            "number" != typeof Xm.rank && (Xm.rank = 0), Xm.order = am + Qm, (Xm.selfEdges || []).forEach((xm => {
-              lm(mm, "selfedge", {
-                width: xm.label.width,
-                height: xm.label.height,
-                rank: Xm.rank,
-                order: am + ++Qm,
-                e: xm.e,
-                edgeLabel: xm.label
-              }, "_se"), (!Array.isArray(xm.label.points) || 7 !== xm.label.points.length) && (xm.label.points = [{
+      }(DD))), ED("    normalize.run", (() => CE(DD))), ED("    parentDummyChains", (() => XE(DD))), ED("    addBorderSegments", (() => xE(DD))), ED("    order", (() => aa(DD, aD, nD))), ED("    insertSelfEdges", (() => function(DD) {
+        lD(DD).forEach((ED => {
+          let aD = 0;
+          ED.forEach(((ED, cD) => {
+            let mD = DD.node(ED);
+            "number" != typeof mD.rank && (mD.rank = 0), mD.order = cD + aD, (mD.selfEdges || []).forEach((ED => {
+              iD(DD, "selfedge", {
+                width: ED.label.width,
+                height: ED.label.height,
+                rank: mD.rank,
+                order: cD + ++aD,
+                e: ED.e,
+                edgeLabel: ED.label
+              }, "_se"), (!Array.isArray(ED.label.points) || 7 !== ED.label.points.length) && (ED.label.points = [{
                 x: 0,
                 y: -10
               }, {
@@ -2328,199 +2328,199 @@ export const modules = {
                 x: 0,
                 y: 0
               }])
-            })), delete Xm.selfEdges
+            })), delete mD.selfEdges
           }))
         }))
-      }(mm))), xm("    adjustCoordinateSystem", (() => function(mm) {
-        var xm;
-        let Qm = null == (xm = mm.graph().rankdir) ? void 0 : xm.toLowerCase();
-        ("lr" === Qm || "rl" === Qm) && ix(mm)
-      }(mm))), xm("    position", (() => yQ(mm, Qm.corePath))), xm("    positionSelfEdges", (() => function(mm) {
-        mm.nodes().forEach((xm => {
-          let Qm = mm.node(xm),
-            am = mm => "number" == typeof mm && isFinite(mm);
-          if ("selfedge" === Qm.dummy) {
-            let Xm = Qm,
-              Om = mm.node(Xm.e.v),
-              nm = am(null == Om ? void 0 : Om.x) ? Om.x : 0,
-              gm = am(null == Om ? void 0 : Om.y) ? Om.y : 0,
-              Ym = am(null == Om ? void 0 : Om.width) ? Om.width : 0,
-              cm = am(null == Om ? void 0 : Om.height) ? Om.height : 0,
-              Km = am(Qm.x) ? Qm.x : nm,
-              ym = am(Qm.y) ? Qm.y : gm,
-              em = Ym / 2,
-              Fm = cm / 2;
-            Xm.edgeLabel.points = [{
-              x: Km + em,
-              y: ym - Fm
+      }(DD))), ED("    adjustCoordinateSystem", (() => function(DD) {
+        var ED;
+        let aD = null == (ED = DD.graph().rankdir) ? void 0 : ED.toLowerCase();
+        ("lr" === aD || "rl" === aD) && fE(DD)
+      }(DD))), ED("    position", (() => ua(DD, aD.corePath))), ED("    positionSelfEdges", (() => function(DD) {
+        DD.nodes().forEach((ED => {
+          let aD = DD.node(ED),
+            cD = DD => "number" == typeof DD && isFinite(DD);
+          if ("selfedge" === aD.dummy) {
+            let mD = aD,
+              kD = DD.node(mD.e.v),
+              TD = cD(null == kD ? void 0 : kD.x) ? kD.x : 0,
+              vD = cD(null == kD ? void 0 : kD.y) ? kD.y : 0,
+              nD = cD(null == kD ? void 0 : kD.width) ? kD.width : 0,
+              sD = cD(null == kD ? void 0 : kD.height) ? kD.height : 0,
+              ID = cD(aD.x) ? aD.x : TD,
+              uD = cD(aD.y) ? aD.y : vD,
+              yD = nD / 2,
+              SD = sD / 2;
+            mD.edgeLabel.points = [{
+              x: ID + yD,
+              y: uD - SD
             }, {
-              x: Km + em,
-              y: ym - Fm
+              x: ID + yD,
+              y: uD - SD
             }, {
-              x: Km,
-              y: ym
+              x: ID,
+              y: uD
             }, {
-              x: Km - em,
-              y: ym + Fm
+              x: ID - yD,
+              y: uD + SD
             }, {
-              x: Km - em,
-              y: ym + Fm
+              x: ID - yD,
+              y: uD + SD
             }, {
-              x: Km,
-              y: ym
+              x: ID,
+              y: uD
             }, {
-              x: Km,
-              y: ym
-            }], Xm.edgeLabel.x = Km, Xm.edgeLabel.y = ym, mm.setEdge(Xm.e, Xm.edgeLabel), mm.removeNode(xm)
-          } else Qm && Array.isArray(Qm.selfEdges) && Qm.selfEdges.forEach((mm => {
-            if (!Array.isArray(mm.label.points) || 7 !== mm.label.points.length) {
-              let xm = am(Qm.x) ? Qm.x : 0,
-                Xm = am(Qm.y) ? Qm.y : 0,
-                Om = (am(Qm.width) ? Qm.width : 0) / 2,
-                nm = (am(Qm.height) ? Qm.height : 0) / 2;
-              mm.label.points = [{
-                x: xm + Om,
-                y: Xm - nm
+              x: ID,
+              y: uD
+            }], mD.edgeLabel.x = ID, mD.edgeLabel.y = uD, DD.setEdge(mD.e, mD.edgeLabel), DD.removeNode(ED)
+          } else aD && Array.isArray(aD.selfEdges) && aD.selfEdges.forEach((DD => {
+            if (!Array.isArray(DD.label.points) || 7 !== DD.label.points.length) {
+              let ED = cD(aD.x) ? aD.x : 0,
+                mD = cD(aD.y) ? aD.y : 0,
+                kD = (cD(aD.width) ? aD.width : 0) / 2,
+                TD = (cD(aD.height) ? aD.height : 0) / 2;
+              DD.label.points = [{
+                x: ED + kD,
+                y: mD - TD
               }, {
-                x: xm + Om,
-                y: Xm - nm
+                x: ED + kD,
+                y: mD - TD
               }, {
-                x: xm,
-                y: Xm
+                x: ED,
+                y: mD
               }, {
-                x: xm - Om,
-                y: Xm + nm
+                x: ED - kD,
+                y: mD + TD
               }, {
-                x: xm - Om,
-                y: Xm + nm
+                x: ED - kD,
+                y: mD + TD
               }, {
-                x: xm,
-                y: Xm
+                x: ED,
+                y: mD
               }, {
-                x: xm,
-                y: Xm
+                x: ED,
+                y: mD
               }]
             }
           }))
         }))
-      }(mm)));
-      let cm = JSON.parse(JSON.stringify(mm._nodes));
-      return xm("    removeBorderNodes", (() => function(mm) {
-        mm.nodes().forEach((xm => {
-          if (mm.children(xm).length) {
-            let Qm = mm.node(xm),
-              am = mm.node(Qm.borderTop),
-              Xm = mm.node(Qm.borderBottom),
-              Om = mm.node(Qm.borderLeft[Qm.borderLeft.length - 1]),
-              nm = mm.node(Qm.borderRight[Qm.borderRight.length - 1]);
-            Qm.width = Math.abs(nm.x - Om.x), Qm.height = Math.abs(Xm.y - am.y), Qm.x = Om.x + Qm.width / 2, Qm.y = am.y + Qm.height / 2
+      }(DD)));
+      let sD = JSON.parse(JSON.stringify(DD._nodes));
+      return ED("    removeBorderNodes", (() => function(DD) {
+        DD.nodes().forEach((ED => {
+          if (DD.children(ED).length) {
+            let aD = DD.node(ED),
+              cD = DD.node(aD.borderTop),
+              mD = DD.node(aD.borderBottom),
+              kD = DD.node(aD.borderLeft[aD.borderLeft.length - 1]),
+              TD = DD.node(aD.borderRight[aD.borderRight.length - 1]);
+            aD.width = Math.abs(TD.x - kD.x), aD.height = Math.abs(mD.y - cD.y), aD.x = kD.x + aD.width / 2, aD.y = cD.y + aD.height / 2
           }
-        })), mm.nodes().forEach((xm => {
-          "border" === mm.node(xm).dummy && mm.removeNode(xm)
+        })), DD.nodes().forEach((ED => {
+          "border" === DD.node(ED).dummy && DD.removeNode(ED)
         }))
-      }(mm))), xm("    normalize.undo", (() => function(mm) {
-        mm.graph().dummyChains.forEach((xm => {
-          let Qm, am = mm.node(xm),
-            Xm = am.edgeLabel;
-          for (mm.setEdge(am.edgeObj, Xm); am.dummy;) Qm = mm.successors(xm)[0], mm.removeNode(xm), Xm.points.push({
-            x: am.x,
-            y: am.y
-          }), "edge-label" === am.dummy && (Xm.x = am.x, Xm.y = am.y, Xm.width = am.width, Xm.height = am.height), xm = Qm, am = mm.node(xm)
+      }(DD))), ED("    normalize.undo", (() => function(DD) {
+        DD.graph().dummyChains.forEach((ED => {
+          let aD, cD = DD.node(ED),
+            mD = cD.edgeLabel;
+          for (DD.setEdge(cD.edgeObj, mD); cD.dummy;) aD = DD.successors(ED)[0], DD.removeNode(ED), mD.points.push({
+            x: cD.x,
+            y: cD.y
+          }), "edge-label" === cD.dummy && (mD.x = cD.x, mD.y = cD.y, mD.width = cD.width, mD.height = cD.height), ED = aD, cD = DD.node(ED)
         }))
-      }(mm))), xm("    fixupEdgeLabelCoords", (() => function(mm) {
-        mm.edges().forEach((xm => {
-          let Qm = mm.edge(xm);
-          if (Object.hasOwn(Qm, "x")) switch (("l" === Qm.labelpos || "r" === Qm.labelpos) && (Qm.width -= Qm.labeloffset), Qm.labelpos) {
+      }(DD))), ED("    fixupEdgeLabelCoords", (() => function(DD) {
+        DD.edges().forEach((ED => {
+          let aD = DD.edge(ED);
+          if (Object.hasOwn(aD, "x")) switch (("l" === aD.labelpos || "r" === aD.labelpos) && (aD.width -= aD.labeloffset), aD.labelpos) {
             case "l":
-              Qm.x -= Qm.width / 2 + Qm.labeloffset;
+              aD.x -= aD.width / 2 + aD.labeloffset;
               break;
             case "r":
-              Qm.x += Qm.width / 2 + Qm.labeloffset
+              aD.x += aD.width / 2 + aD.labeloffset
           }
         }))
-      }(mm))), xm("    undoCoordinateSystem", (() => Mx(mm))), xm("    translateGraph", (() => function(mm) {
-        let xm = Number.POSITIVE_INFINITY,
-          Qm = 0,
-          am = Number.POSITIVE_INFINITY,
-          Xm = 0,
-          Om = mm.graph(),
-          nm = Om.marginx || 0,
-          gm = Om.marginy || 0;
+      }(DD))), ED("    undoCoordinateSystem", (() => zE(DD))), ED("    translateGraph", (() => function(DD) {
+        let ED = Number.POSITIVE_INFINITY,
+          aD = 0,
+          cD = Number.POSITIVE_INFINITY,
+          mD = 0,
+          kD = DD.graph(),
+          TD = kD.marginx || 0,
+          vD = kD.marginy || 0;
 
-        function Ym(mm) {
-          let Om = mm.x,
-            nm = mm.y,
-            gm = mm.width,
-            Ym = mm.height;
-          xm = Math.min(xm, Om - gm / 2), Qm = Math.max(Qm, Om + gm / 2), am = Math.min(am, nm - Ym / 2), Xm = Math.max(Xm, nm + Ym / 2)
+        function nD(DD) {
+          let kD = DD.x,
+            TD = DD.y,
+            vD = DD.width,
+            nD = DD.height;
+          ED = Math.min(ED, kD - vD / 2), aD = Math.max(aD, kD + vD / 2), cD = Math.min(cD, TD - nD / 2), mD = Math.max(mD, TD + nD / 2)
         }
-        mm.nodes().forEach((xm => Ym(mm.node(xm)))), mm.edges().forEach((xm => {
-          let Qm = mm.edge(xm);
-          Object.hasOwn(Qm, "x") && Ym(Qm)
-        })), xm -= nm, am -= gm, mm.nodes().forEach((Qm => {
-          let Xm = mm.node(Qm);
-          Xm.x -= xm, Xm.y -= am
-        })), mm.edges().forEach((Qm => {
-          let Xm = mm.edge(Qm);
-          Xm.points.forEach((mm => {
-            mm.x -= xm, mm.y -= am
-          })), Object.hasOwn(Xm, "x") && (Xm.x -= xm), Object.hasOwn(Xm, "y") && (Xm.y -= am)
-        })), Om.width = Qm - xm + nm, Om.height = Xm - am + gm
-      }(mm))), xm("    assignNodeIntersects", (() => function(mm) {
-        mm.edges().forEach((xm => {
-          if (xm.v === xm.w) return;
-          let Qm, am, Xm = mm.edge(xm),
-            Om = mm.node(xm.v),
-            nm = mm.node(xm.w);
-          Xm.points ? (Qm = Xm.points[0], am = Xm.points[Xm.points.length - 1]) : (Xm.points = [], Qm = nm, am = Om), Xm.points.unshift(im(Om, Qm)), Xm.points.push(im(nm, am))
+        DD.nodes().forEach((ED => nD(DD.node(ED)))), DD.edges().forEach((ED => {
+          let aD = DD.edge(ED);
+          Object.hasOwn(aD, "x") && nD(aD)
+        })), ED -= TD, cD -= vD, DD.nodes().forEach((aD => {
+          let mD = DD.node(aD);
+          mD.x -= ED, mD.y -= cD
+        })), DD.edges().forEach((aD => {
+          let mD = DD.edge(aD);
+          mD.points.forEach((DD => {
+            DD.x -= ED, DD.y -= cD
+          })), Object.hasOwn(mD, "x") && (mD.x -= ED), Object.hasOwn(mD, "y") && (mD.y -= cD)
+        })), kD.width = aD - ED + TD, kD.height = mD - cD + vD
+      }(DD))), ED("    assignNodeIntersects", (() => function(DD) {
+        DD.edges().forEach((ED => {
+          if (ED.v === ED.w) return;
+          let aD, cD, mD = DD.edge(ED),
+            kD = DD.node(ED.v),
+            TD = DD.node(ED.w);
+          mD.points ? (aD = mD.points[0], cD = mD.points[mD.points.length - 1]) : (mD.points = [], aD = TD, cD = kD), mD.points.unshift(fD(kD, aD)), mD.points.push(fD(TD, cD))
         }))
-      }(mm))), xm("    reversePoints", (() => function(mm) {
-        mm.edges().forEach((xm => {
-          let Qm = mm.edge(xm);
-          Qm.reversed && Qm.points.reverse()
+      }(DD))), ED("    reversePoints", (() => function(DD) {
+        DD.edges().forEach((ED => {
+          let aD = DD.edge(ED);
+          aD.reversed && aD.points.reverse()
         }))
-      }(mm))), xm("    acyclic.undo", (() => function(mm) {
-        mm.edges().forEach((xm => {
-          let Qm = mm.edge(xm);
-          if (Qm.reversed) {
-            mm.removeEdge(xm);
-            let am = Qm.forwardName;
-            delete Qm.reversed, delete Qm.forwardName, mm.setEdge(xm.w, xm.v, Qm, am)
+      }(DD))), ED("    acyclic.undo", (() => function(DD) {
+        DD.edges().forEach((ED => {
+          let aD = DD.edge(ED);
+          if (aD.reversed) {
+            DD.removeEdge(ED);
+            let cD = aD.forwardName;
+            delete aD.reversed, delete aD.forwardName, DD.setEdge(ED.w, ED.v, aD, cD)
           }
         }))
-      }(mm))), {
-        graph: mm,
-        rawNodes: cm
+      }(DD))), {
+        graph: DD,
+        rawNodes: sD
       }
     }
 
-    function uQ(mm, xm) {
-      mm.nodes().forEach((Qm => {
-        let am = mm.node(Qm),
-          Xm = xm.node(Qm);
-        am && (am.x = Xm.x, am.y = Xm.y, am.order = Xm.order, am.rank = Xm.rank, xm.children(Qm).length && (am.width = Xm.width, am.height = Xm.height))
-      })), mm.edges().forEach((Qm => {
-        let am = mm.edge(Qm),
-          Xm = xm.edge(Qm);
-        am.points = Xm.points, Object.hasOwn(Xm, "x") && (am.x = Xm.x, am.y = Xm.y)
-      })), mm.graph().width = xm.graph().width, mm.graph().height = xm.graph().height
+    function Va(DD, ED) {
+      DD.nodes().forEach((aD => {
+        let cD = DD.node(aD),
+          mD = ED.node(aD);
+        cD && (cD.x = mD.x, cD.y = mD.y, cD.order = mD.order, cD.rank = mD.rank, ED.children(aD).length && (cD.width = mD.width, cD.height = mD.height))
+      })), DD.edges().forEach((aD => {
+        let cD = DD.edge(aD),
+          mD = ED.edge(aD);
+        cD.points = mD.points, Object.hasOwn(mD, "x") && (cD.x = mD.x, cD.y = mD.y)
+      })), DD.graph().width = ED.graph().width, DD.graph().height = ED.graph().height
     }
-    var PQ = ["nodesep", "edgesep", "ranksep", "marginx", "marginy"],
-      tQ = {
+    var ea = ["nodesep", "edgesep", "ranksep", "marginx", "marginy"],
+      ba = {
         ranksep: 50,
         edgesep: 20,
         nodesep: 50,
         rankdir: "TB",
         rankalign: "center"
       },
-      JQ = ["acyclicer", "ranker", "rankdir", "align", "rankalign"],
-      AQ = ["width", "height", "rank"],
-      ZQ = {
+      Wa = ["acyclicer", "ranker", "rankdir", "align", "rankalign"],
+      wa = ["width", "height", "rank"],
+      Ma = {
         width: 0,
         height: 0
       },
-      kQ = ["minlen", "weight", "width", "height", "labeloffset"],
-      oQ = {
+      Aa = ["minlen", "weight", "width", "height", "labeloffset"],
+      Pa = {
         minlen: 1,
         weight: 1,
         width: 0,
@@ -2528,73 +2528,73 @@ export const modules = {
         labeloffset: 10,
         labelpos: "r"
       },
-      SQ = ["labelpos"];
+      Na = ["labelpos"];
 
-    function TQ(mm) {
-      let xm = new pm({
+    function Ga(DD) {
+      let ED = new xD({
           multigraph: !0,
           compound: !0
         }),
-        Qm = dQ(mm.graph());
-      return xm.setGraph(Object.assign({}, tQ, rQ(Qm, PQ), Qx(Qm, JQ))), mm.nodes().forEach((Qm => {
-        let am = rQ(dQ(mm.node(Qm)), AQ);
-        Object.keys(ZQ).forEach((mm => {
-          void 0 === am[mm] && (am[mm] = ZQ[mm])
-        })), xm.setNode(Qm, am);
-        let Xm = mm.parent(Qm);
-        void 0 !== Xm && xm.setParent(Qm, Xm)
-      })), mm.edges().forEach((Qm => {
-        let am = dQ(mm.edge(Qm));
-        xm.setEdge(Qm, Object.assign({}, oQ, rQ(am, kQ), Qx(am, SQ)))
-      })), xm
+        aD = Ka(DD.graph());
+      return ED.setGraph(Object.assign({}, ba, ta(aD, ea), EE(aD, Wa))), DD.nodes().forEach((aD => {
+        let cD = ta(Ka(DD.node(aD)), wa);
+        Object.keys(Ma).forEach((DD => {
+          void 0 === cD[DD] && (cD[DD] = Ma[DD])
+        })), ED.setNode(aD, cD);
+        let mD = DD.parent(aD);
+        void 0 !== mD && ED.setParent(aD, mD)
+      })), DD.edges().forEach((aD => {
+        let cD = Ka(DD.edge(aD));
+        ED.setEdge(aD, Object.assign({}, Pa, ta(cD, Aa), EE(cD, Na)))
+      })), ED
     }
 
-    function rQ(mm, xm) {
-      return ax(Qx(mm, xm), Number)
+    function ta(DD, ED) {
+      return aE(EE(DD, ED), Number)
     }
 
-    function dQ(mm) {
-      let xm = {};
-      return mm && Object.entries(mm).forEach((mm => {
-        let [Qm, am] = mm;
-        "string" == typeof Qm && (Qm = Qm.toLowerCase()), xm[Qm] = am
-      })), xm
+    function Ka(DD) {
+      let ED = {};
+      return DD && Object.entries(DD).forEach((DD => {
+        let [aD, cD] = DD;
+        "string" == typeof aD && (aD = aD.toLowerCase()), ED[aD] = cD
+      })), ED
     }
 
-    function sQ(mm) {
-      let xm = Wm(mm),
-        Qm = new pm({
+    function Ha(DD) {
+      let ED = lD(DD),
+        aD = new xD({
           compound: !0,
           multigraph: !0
         }).setGraph({});
-      return mm.nodes().forEach((xm => {
-        Qm.setNode(xm, {
-          label: xm
-        }), Qm.setParent(xm, "layer" + mm.node(xm).rank)
-      })), mm.edges().forEach((mm => Qm.setEdge(mm.v, mm.w, {}, mm.name))), xm.forEach(((mm, xm) => {
-        let am = "layer" + xm;
-        Qm.setNode(am, {
+      return DD.nodes().forEach((ED => {
+        aD.setNode(ED, {
+          label: ED
+        }), aD.setParent(ED, "layer" + DD.node(ED).rank)
+      })), DD.edges().forEach((DD => aD.setEdge(DD.v, DD.w, {}, DD.name))), ED.forEach(((DD, ED) => {
+        let cD = "layer" + ED;
+        aD.setNode(cD, {
           rank: "same"
-        }), mm.reduce(((mm, xm) => (Qm.setEdge(mm, xm, {
+        }), DD.reduce(((DD, ED) => (aD.setEdge(DD, ED, {
           style: "invis"
-        }), xm)))
-      })), Qm
+        }), ED)))
+      })), aD
     }
-    var GQ = {
-        time: Cm,
-        notime: Rm
+    var Qa = {
+        time: gD,
+        notime: ZD
       },
-      fQ = {
-        graphlib: Om,
-        version: nx,
-        layout: FQ,
-        debug: sQ,
+      ra = {
+        graphlib: kD,
+        version: kE,
+        layout: Sa,
+        debug: Ha,
         util: {
-          time: Cm,
-          notime: Rm
+          time: gD,
+          notime: ZD
         }
       }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

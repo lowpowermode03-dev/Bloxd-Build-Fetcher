@@ -1,30 +1,30 @@
 export const id = 67;
 export const ids = [67];
 export const modules = {
-  8254: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => Km
+  8264: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => ID
     });
-    var am = Qm(16),
-      Xm = Qm(23),
-      Om = Qm(1582),
-      nm = Qm(2338);
-    const gm = 3e4,
-      Ym = 1e3;
+    var cD = aD(25),
+      mD = aD(28),
+      kD = aD(1645),
+      TD = aD(2381);
+    const vD = 3e4,
+      nD = 1e3;
 
-    function cm() {
-      return "visible" === document.visibilityState && "inGame" === am.e.get("gameState") && (0, Om.H)()
+    function sD() {
+      return "visible" === document.visibilityState && "inGame" === cD.d.get("gameState") && (0, kD.y)()
     }
 
-    function Km(mm, xm) {
-      (0, nm.q)() || function(mm, xm, Qm) {
-        let am = 0;
-        const Xm = setInterval((() => {
-          xm() && (am += Ym, am >= mm && (clearInterval(Xm), Qm()))
-        }), Ym)
-      }(gm, cm, (() => {
-        xm().then((() => {
-          mm(`saved for the player after ${gm/1e3} s of play`), (0, nm.E)(), Xm.k.LK("chat", {
+    function ID(DD, ED) {
+      (0, TD.o)() || function(DD, ED, aD) {
+        let cD = 0;
+        const mD = setInterval((() => {
+          ED() && (cD += nD, cD >= DD && (clearInterval(mD), aD()))
+        }), nD)
+      }(vD, sD, (() => {
+        ED().then((() => {
+          DD(`saved for the player after ${vD/1e3} s of play`), (0, TD.A)(), mD.l.Ou("chat", {
             content: [{
               str: "Saved a debug file to your downloads: please send it to us with a screenshot of the game.",
               style: {
@@ -36,481 +36,481 @@ export const modules = {
       }))
     }
   },
-  8245: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      installRenderDebug: () => ix,
-      renderDebugPlayable: () => jx,
-      startRenderDebug: () => Wx,
-      waitForDraw: () => qx
+  8261: (DD, ED, aD) => {
+    aD.r(ED), aD.d(ED, {
+      installRenderDebug: () => fE,
+      renderDebugPlayable: () => hE,
+      startRenderDebug: () => lE,
+      waitForDraw: () => YE
     });
-    var am = Qm(2365),
-      Xm = Qm(8254),
-      Om = Qm(2338);
-    const nm = ["+x", "-x", "+y", "-y", "+z", "-z", "dir6", "dir7"];
+    var cD = aD(2438),
+      mD = aD(8264),
+      kD = aD(2381);
+    const TD = ["+x", "-x", "+y", "-y", "+z", "-z", "dir6", "dir7"];
 
-    function gm(mm) {
-      return 7 & mm
+    function vD(DD) {
+      return 7 & DD
     }
 
-    function Ym(mm) {
-      return mm >>> 11 & 1
+    function nD(DD) {
+      return DD >>> 11 & 1
     }
 
-    function cm(mm) {
-      return [1 + (mm >>> 18 & 63), 1 + (mm >>> 24 & 63)]
+    function sD(DD) {
+      return [1 + (DD >>> 18 & 63), 1 + (DD >>> 24 & 63)]
     }
-    const Km = 9 / 16,
-      ym = 7 / 16,
-      em = 9 / 16;
+    const ID = 9 / 16,
+      uD = 7 / 16,
+      yD = 9 / 16;
 
-    function Fm(mm, xm) {
-      const [Qm, , am] = mm, Xm = gm(am), Om = function(mm, xm, Qm) {
-        return xm + (1 === (22 >>> mm & 1) ? 4 - Qm : Qm) & 3
-      }(Xm, Ym(am), xm), nm = Xm >>> 1, [Fm, bm] = cm(Qm), Vm = 1 === Om || 2 === Om ? Fm : 0, Dm = Om >= 2 ? bm : 0, um = [63 & Qm, Qm >>> 6 & 63, Qm >>> 12 & 63], Pm = [...um];
-      return Pm[2 === nm ? 0 : 2] += Vm, Pm[1 === nm ? 0 : 1] += Dm, Pm[1] += function(mm, xm, Qm) {
-          if (mm >>> 21 & 1) return 0;
-          const am = xm >>> 1 !== 1;
-          return (am ? Qm >= 2 : 2 === xm) ? -(mm >>> 12 & 15) / 16 : am ? (mm >>> 24 & 15) / 16 : 0
-        }(am, Xm, Om),
-        function(mm, xm, Qm, am) {
-          if (0 === (mm >>> 21 & 1)) return;
-          const Xm = mm >>> 25 & 15;
-          if (0 !== Xm) {
-            const Om = 3 === (mm >>> 22 & 3),
-              nm = Om ? (3 + 2 * (3 & Xm)) / 16 : [0, 7 / 16, 9 / 16, 11 / 16][3 & Xm],
-              gm = Om ? (5 + 2 * (Xm >>> 2)) / 16 : [1, 9 / 16, 7 / 16, 5 / 16][Xm >>> 2],
-              Ym = (mm >>> 22 & 1 ? xm >>> 1 === 2 : 1 === (mm >>> 24 & 1)) ? 0 : 2;
-            am[Ym] = Qm[Ym] + (am[Ym] > Qm[Ym] ? gm : nm)
+    function SD(DD, ED) {
+      const [aD, , cD] = DD, mD = vD(cD), kD = function(DD, ED, aD) {
+        return ED + (1 === (22 >>> DD & 1) ? 4 - aD : aD) & 3
+      }(mD, nD(cD), ED), TD = mD >>> 1, [SD, CD] = sD(aD), FD = 1 === kD || 2 === kD ? SD : 0, jD = kD >= 2 ? CD : 0, VD = [63 & aD, aD >>> 6 & 63, aD >>> 12 & 63], eD = [...VD];
+      return eD[2 === TD ? 0 : 2] += FD, eD[1 === TD ? 0 : 1] += jD, eD[1] += function(DD, ED, aD) {
+          if (DD >>> 21 & 1) return 0;
+          const cD = ED >>> 1 !== 1;
+          return (cD ? aD >= 2 : 2 === ED) ? -(DD >>> 12 & 15) / 16 : cD ? (DD >>> 24 & 15) / 16 : 0
+        }(cD, mD, kD),
+        function(DD, ED, aD, cD) {
+          if (0 === (DD >>> 21 & 1)) return;
+          const mD = DD >>> 25 & 15;
+          if (0 !== mD) {
+            const kD = 3 === (DD >>> 22 & 3),
+              TD = kD ? (3 + 2 * (3 & mD)) / 16 : [0, 7 / 16, 9 / 16, 11 / 16][3 & mD],
+              vD = kD ? (5 + 2 * (mD >>> 2)) / 16 : [1, 9 / 16, 7 / 16, 5 / 16][mD >>> 2],
+              nD = (DD >>> 22 & 1 ? ED >>> 1 === 2 : 1 === (DD >>> 24 & 1)) ? 0 : 2;
+            cD[nD] = aD[nD] + (cD[nD] > aD[nD] ? vD : TD)
           }
-          if (mm >>> 22 & 1) am[xm >>> 1] += 0 === (1 & xm) ? Km : -Km;
-          else if (mm >>> 23 & 1) {
-            const xm = mm >>> 24 & 1 ? 2 : 0;
-            am[xm] = Qm[xm] + (am[xm] > Qm[xm] ? em : ym)
+          if (DD >>> 22 & 1) cD[ED >>> 1] += 0 === (1 & ED) ? ID : -ID;
+          else if (DD >>> 23 & 1) {
+            const ED = DD >>> 24 & 1 ? 2 : 0;
+            cD[ED] = aD[ED] + (cD[ED] > aD[ED] ? yD : uD)
           }
-        }(am, Xm, um, Pm), Pm
+        }(cD, mD, VD, eD), eD
     }
 
-    function bm(mm) {
-      const xm = Math.max(...cm(mm[0]));
-      return 1 === xm ? "1" : xm <= 4 ? "2-4" : xm <= 16 ? "5-16" : "17-64"
+    function CD(DD) {
+      const ED = Math.max(...sD(DD[0]));
+      return 1 === ED ? "1" : ED <= 4 ? "2-4" : ED <= 16 ? "5-16" : "17-64"
     }
-    const Vm = 16;
+    const FD = 16;
 
-    function Dm(mm) {
-      let xm = 2166136261;
-      for (let Qm = 0; Qm < mm.length; Qm++) xm = Math.imul(xm ^ mm[Qm], 16777619);
-      return xm >>> 0
+    function jD(DD) {
+      let ED = 2166136261;
+      for (let aD = 0; aD < DD.length; aD++) ED = Math.imul(ED ^ DD[aD], 16777619);
+      return ED >>> 0
     }
 
-    function um(mm, xm) {
-      let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 12;
-      const am = Math.max(0, xm - Qm),
-        Xm = Math.min(mm.length, xm + Qm),
-        Om = [];
-      for (let nm = am; nm < Xm; nm++) {
-        const Qm = mm[nm].toString(16).padStart(2, "0");
-        Om.push(nm === xm ? `[${Qm}]` : Qm)
+    function VD(DD, ED) {
+      let aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 12;
+      const cD = Math.max(0, ED - aD),
+        mD = Math.min(DD.length, ED + aD),
+        kD = [];
+      for (let TD = cD; TD < mD; TD++) {
+        const aD = DD[TD].toString(16).padStart(2, "0");
+        kD.push(TD === ED ? `[${aD}]` : aD)
       }
-      return Om.join(" ")
+      return kD.join(" ")
     }
-    var Pm = Qm(8256);
-    class tm {
-      constructor(mm, xm) {
-        this.print = mm, this.now = xm, this.shown = 0, this.held = 0, this.sections = 0, this.second = -1 / 0, this.inSecond = 0, this.RK = [], this.dropped = 0
+    var eD = aD(8272);
+    class bD {
+      constructor(DD, ED) {
+        this.print = DD, this.now = ED, this.shown = 0, this.held = 0, this.sections = 0, this.second = -1 / 0, this.inSecond = 0, this.Dy = [], this.dropped = 0
       }
-      line(mm) {
-        const xm = this.now();
-        if (xm - this.second >= 1e3 && (this.second = xm, this.inSecond = 0), this.shown >= 400 || this.inSecond >= 20) return this.held++, void this.store(mm);
-        this.shown++, this.inSecond++, this.print(400 === this.shown ? `${mm} (the last line here: the rest go to bloxdDebug.save())` : mm)
+      line(DD) {
+        const ED = this.now();
+        if (ED - this.second >= 1e3 && (this.second = ED, this.inSecond = 0), this.shown >= 400 || this.inSecond >= 20) return this.held++, void this.store(DD);
+        this.shown++, this.inSecond++, this.print(400 === this.shown ? `${DD} (the last line here: the rest go to bloxdDebug.save())` : DD)
       }
-      keep(mm) {
-        this.sections++, this.store(mm)
+      keep(DD) {
+        this.sections++, this.store(DD)
       }
-      store(mm) {
-        this.RK.push(`${new Date(Date.now()).toISOString()} ${mm}`), this.RK.length > 2e4 && (this.RK.shift(), this.dropped++)
+      store(DD) {
+        this.Dy.push(`${new Date(Date.now()).toISOString()} ${DD}`), this.Dy.length > 2e4 && (this.Dy.shift(), this.dropped++)
       }
       dump() {
-        return [`${this.shown} lines logged (above); kept here: ${this.held} lines past the console's budget, ${this.sections} sections; ${this.dropped} oldest dropped`, ...this.RK].join("\n")
+        return [`${this.shown} lines logged (above); kept here: ${this.held} lines past the console's budget, ${this.sections} sections; ${this.dropped} oldest dropped`, ...this.Dy].join("\n")
       }
     }
-    let Jm = null;
+    let WD = null;
 
-    function Am() {
-      if (null === Jm) {
-        const mm = new tm((mm => {
-          (0, Om.j)("render", mm)
+    function wD() {
+      if (null === WD) {
+        const DD = new bD((DD => {
+          (0, kD.k)("render", DD)
         }), (() => performance.now()));
-        (0, Om.h)("render", (() => mm.dump())), Jm = mm
+        (0, kD.g)("render", (() => DD.dump())), WD = DD
       }
-      return Jm
+      return WD
     }
 
-    function Zm(mm) {
-      Am().line(mm)
+    function MD(DD) {
+      wD().line(DD)
     }
 
-    function km(mm) {
-      Am().keep(mm)
+    function AD(DD) {
+      wD().keep(DD)
     }
 
-    function om(mm) {
-      let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 4096;
-      return mm.length <= xm ? mm : `${mm.slice(0,xm)}... (${mm.length-xm} more characters)`
+    function PD(DD) {
+      let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 4096;
+      return DD.length <= ED ? DD : `${DD.slice(0,ED)}... (${DD.length-ED} more characters)`
     }
 
-    function Sm(mm, xm, Qm, am, Xm, Om) {
-      const nm = Pm.M.pendingCheck;
-      if (null === nm) return;
-      const gm = "undefined" !== typeof WebGL2RenderingContext && mm instanceof WebGL2RenderingContext,
-        Ym = {
-          gl: mm,
-          program: Qm,
-          call: am,
-          iy: Xm,
-          instances: Om,
+    function ND(DD, ED, aD, cD, mD, kD) {
+      const TD = eD.D.pendingCheck;
+      if (null === TD) return;
+      const vD = "undefined" !== typeof WebGL2RenderingContext && DD instanceof WebGL2RenderingContext,
+        nD = {
+          gl: DD,
+          program: aD,
+          call: cD,
+          zy: mD,
+          instances: kD,
           attributes: [],
           group: -1,
           chunk: "",
           pages: []
         };
-      if (nm.draws.push(Ym), gm) try {
-        const am = function(mm) {
-          const xm = [],
-            Qm = new Map,
-            am = Math.min(16, mm.getParameter(Pm.i.MAX_VERTEX_ATTRIBS));
-          for (let Xm = 0; Xm < am; Xm++) {
-            if (!mm.getVertexAttrib(Xm, Pm.i.VERTEX_ATTRIB_ARRAY_ENABLED)) continue;
-            const am = mm.getVertexAttrib(Xm, Pm.i.VERTEX_ATTRIB_ARRAY_BUFFER_BINDING),
-              Om = mm.getVertexAttribOffset(Xm, Pm.i.VERTEX_ATTRIB_ARRAY_POINTER),
-              nm = mm.getVertexAttrib(Xm, Pm.i.VERTEX_ATTRIB_ARRAY_STRIDE),
-              gm = mm.getVertexAttrib(Xm, Pm.i.VERTEX_ATTRIB_ARRAY_SIZE),
-              Ym = mm.getVertexAttrib(Xm, Pm.i.VERTEX_ATTRIB_ARRAY_TYPE),
-              cm = "VERTEX_ATTRIB_ARRAY_INTEGER" in mm && mm.getVertexAttrib(Xm, Pm.i.VERTEX_ATTRIB_ARRAY_INTEGER),
-              Km = "VERTEX_ATTRIB_ARRAY_DIVISOR" in mm ? mm.getVertexAttrib(Xm, Pm.i.VERTEX_ATTRIB_ARRAY_DIVISOR) : 0;
-            Qm.set(Xm, {
-              buffer: am,
-              offset: Om,
-              stride: nm
-            }), xm.push(`@${Xm} buf#${(0,Pm.Q)(am)} +${Om} stride ${nm} ${gm}x0x${Ym.toString(16)}${cm?" int":""} div ${Km}`)
+      if (TD.draws.push(nD), vD) try {
+        const cD = function(DD) {
+          const ED = [],
+            aD = new Map,
+            cD = Math.min(16, DD.getParameter(eD.g.MAX_VERTEX_ATTRIBS));
+          for (let mD = 0; mD < cD; mD++) {
+            if (!DD.getVertexAttrib(mD, eD.g.VERTEX_ATTRIB_ARRAY_ENABLED)) continue;
+            const cD = DD.getVertexAttrib(mD, eD.g.VERTEX_ATTRIB_ARRAY_BUFFER_BINDING),
+              kD = DD.getVertexAttribOffset(mD, eD.g.VERTEX_ATTRIB_ARRAY_POINTER),
+              TD = DD.getVertexAttrib(mD, eD.g.VERTEX_ATTRIB_ARRAY_STRIDE),
+              vD = DD.getVertexAttrib(mD, eD.g.VERTEX_ATTRIB_ARRAY_SIZE),
+              nD = DD.getVertexAttrib(mD, eD.g.VERTEX_ATTRIB_ARRAY_TYPE),
+              sD = "VERTEX_ATTRIB_ARRAY_INTEGER" in DD && DD.getVertexAttrib(mD, eD.g.VERTEX_ATTRIB_ARRAY_INTEGER),
+              ID = "VERTEX_ATTRIB_ARRAY_DIVISOR" in DD ? DD.getVertexAttrib(mD, eD.g.VERTEX_ATTRIB_ARRAY_DIVISOR) : 0;
+            aD.set(mD, {
+              buffer: cD,
+              offset: kD,
+              stride: TD
+            }), ED.push(`@${mD} buf#${(0,eD.E)(cD)} +${kD} stride ${TD} ${vD}x0x${nD.toString(16)}${sD?" int":""} div ${ID}`)
           }
           return {
-            lines: xm,
-            byLocation: Qm
+            lines: ED,
+            byLocation: aD
           }
-        }(mm);
-        if (Ym.attributes = am.lines, "inst" === Qm.terrain) {
+        }(DD);
+        if (nD.attributes = cD.lines, "inst" === aD.terrain) {
           const {
-            group: Xm,
-            chunk: gm
-          } = function(mm, xm, Qm) {
-            const am = xm.get(Pm.b),
-              Xm = mm.getVertexAttrib(Pm.b, Pm.i.CURRENT_VERTEX_ATTRIB),
-              Om = am ? `+${am.offset}` : Xm ? Array.from(Xm).slice(0, 3).join(",") : "?";
-            let nm = Qm.groups.get(Om);
-            return void 0 === nm && (nm = Qm.groups.size, Qm.groups.set(Om, nm)), {
-              group: nm,
-              chunk: Om
+            group: mD,
+            chunk: vD
+          } = function(DD, ED, aD) {
+            const cD = ED.get(eD.b),
+              mD = DD.getVertexAttrib(eD.b, eD.g.CURRENT_VERTEX_ATTRIB),
+              kD = cD ? `+${cD.offset}` : mD ? Array.from(mD).slice(0, 3).join(",") : "?";
+            let TD = aD.groups.get(kD);
+            return void 0 === TD && (TD = aD.groups.size, aD.groups.set(kD, TD)), {
+              group: TD,
+              chunk: kD
             }
-          }(mm, am.byLocation, nm);
-          Ym.group = Xm, Ym.chunk = gm;
-          for (const mm of [Pm.D, Pm.o]) {
-            var cm;
-            const xm = null === (cm = am.byLocation.get(mm)) || void 0 === cm ? void 0 : cm.buffer;
-            xm && Ym.pages.push({
+          }(DD, cD.byLocation, TD);
+          nD.group = mD, nD.chunk = vD;
+          for (const DD of [eD.v, eD.i]) {
+            var sD;
+            const ED = null === (sD = cD.byLocation.get(DD)) || void 0 === sD ? void 0 : sD.buffer;
+            ED && nD.pages.push({
               kind: "buf",
-              buffer: xm
+              buffer: ED
             })
-          }! function(mm, xm, Qm, am, Xm, Om, nm) {
-            const gm = am.get(Pm.D),
-              Ym = nm.parts.get(Om);
-            if (void 0 === Ym && nm.parts.size >= Pm.p) return;
-            const cm = Math.min(Xm, Pm.y, Pm.q - (null !== Ym && void 0 !== Ym ? Ym : 0));
-            if (null === gm || void 0 === gm || !gm.buffer || cm <= 0) return;
-            const Km = Tm(mm, xm, Qm);
-            if (!Km) return;
-            const ym = gm.stride || 12,
-              em = fm(mm, gm.buffer, gm.offset, (cm - 1) * ym + 12),
-              Fm = new DataView(em.buffer),
-              bm = function(mm, xm) {
-                const Qm = function(mm) {
-                    const xm = Nm.get(mm);
-                    if (void 0 !== xm && (null === xm || mm.isProgram(xm))) return xm;
-                    Pm.M.inProbe = !0;
-                    let Qm = null;
+          }! function(DD, ED, aD, cD, mD, kD, TD) {
+            const vD = cD.get(eD.v),
+              nD = TD.parts.get(kD);
+            if (void 0 === nD && TD.parts.size >= eD.l) return;
+            const sD = Math.min(mD, eD.p, eD.n - (null !== nD && void 0 !== nD ? nD : 0));
+            if (null === vD || void 0 === vD || !vD.buffer || sD <= 0) return;
+            const ID = GD(DD, ED, aD);
+            if (!ID) return;
+            const uD = vD.stride || 12,
+              yD = rD(DD, vD.buffer, vD.offset, (sD - 1) * uD + 12),
+              SD = new DataView(yD.buffer),
+              CD = function(DD, ED) {
+                const aD = function(DD) {
+                    const ED = JD.get(DD);
+                    if (void 0 !== ED && (null === ED || DD.isProgram(ED))) return ED;
+                    eD.D.inProbe = !0;
+                    let aD = null;
                     try {
-                      Qm = rm(mm, hm, Um, "fed", "the record feed")
+                      aD = tD(DD, qD, BD, "fed", "the record feed")
                     } finally {
-                      Pm.M.inProbe = !1
+                      eD.D.inProbe = !1
                     }
-                    return Nm.set(mm, Qm), Qm
-                  }(mm),
-                  am = Qm ? Gm(mm, Qm, xm, (() => {
-                    mm.drawArraysInstanced(Pm.i.POINTS, 0, 1, xm)
+                    return JD.set(DD, aD), aD
+                  }(DD),
+                  cD = aD ? QD(DD, aD, ED, (() => {
+                    DD.drawArraysInstanced(eD.g.POINTS, 0, 1, ED)
                   }), "decode probe input (the record feed)") : null;
-                return am ? new Uint32Array(am.buffer) : null
-              }(mm, cm);
-            bm || nm.fed.failed++;
-            const Vm = Gm(mm, Km, 4 * cm, (() => {
-              mm.drawArraysInstanced(Pm.i.POINTS, 0, 4, cm)
+                return cD ? new Uint32Array(cD.buffer) : null
+              }(DD, sD);
+            CD || TD.fed.failed++;
+            const FD = QD(DD, ID, 4 * sD, (() => {
+              DD.drawArraysInstanced(eD.g.POINTS, 0, 4, sD)
             }));
-            if (!Vm) return;
-            nm.parts.set(Om, (null !== Ym && void 0 !== Ym ? Ym : 0) + cm);
-            for (let Dm = 0; Dm < cm; Dm++) {
-              const mm = Dm * ym,
-                xm = [Fm.getUint32(mm, !0), Fm.getUint32(mm + 4, !0), Fm.getUint32(mm + 8, !0)],
-                Qm = bm ? [bm[3 * Dm], bm[3 * Dm + 1], bm[3 * Dm + 2]] : xm;
-              bm && (nm.fed.records++, Qm.some(((mm, Qm) => mm !== xm[Qm])) && (nm.fed.differing++, nm.fed.first.length < 8 && nm.fed.first.push(`part ${Om} instance ${Dm}: fed ${Qm.map(pm).join(" ")} buffer ${xm.map(pm).join(" ")}`)));
-              for (let am = 0; am < 4; am++) {
-                const mm = 3 * (4 * Dm + am);
-                nm.vertices.push({
-                  record: Qm,
-                  slot: am,
-                  group: Om,
-                  gpu: [Vm[mm], Vm[mm + 1], Vm[mm + 2]]
+            if (!FD) return;
+            TD.parts.set(kD, (null !== nD && void 0 !== nD ? nD : 0) + sD);
+            for (let jD = 0; jD < sD; jD++) {
+              const DD = jD * uD,
+                ED = [SD.getUint32(DD, !0), SD.getUint32(DD + 4, !0), SD.getUint32(DD + 8, !0)],
+                aD = CD ? [CD[3 * jD], CD[3 * jD + 1], CD[3 * jD + 2]] : ED;
+              CD && (TD.fed.records++, aD.some(((DD, aD) => DD !== ED[aD])) && (TD.fed.differing++, TD.fed.first.length < 8 && TD.fed.first.push(`part ${kD} instance ${jD}: fed ${aD.map(xD).join(" ")} buffer ${ED.map(xD).join(" ")}`)));
+              for (let cD = 0; cD < 4; cD++) {
+                const DD = 3 * (4 * jD + cD);
+                TD.vertices.push({
+                  record: aD,
+                  slot: cD,
+                  group: kD,
+                  gpu: [FD[DD], FD[DD + 1], FD[DD + 2]]
                 })
               }
             }
-          }(mm, xm, Qm, am.byLocation, Om, Xm, nm)
+          }(DD, ED, aD, cD.byLocation, kD, mD, TD)
         } else {
-          const am = wm(mm, xm, 16),
-            Om = wm(mm, xm, 8);
-          for (const mm of [am, Om]) mm && Ym.pages.push({
+          const cD = RD(DD, ED, 16),
+            kD = RD(DD, ED, 8);
+          for (const DD of [cD, kD]) DD && nD.pages.push({
             kind: "tex",
-            texture: mm
+            texture: DD
           });
-          am && function(mm, xm, Qm, am, Xm, Om) {
-            if (Om.parts.size >= Pm.p) return;
-            const nm = Tm(mm, xm, Qm);
-            if (!nm) return;
-            let gm = 6 * Pm.q;
-            const Ym = [];
-            for (const [Fm, bm] of Xm) {
-              const mm = Math.min(bm, gm, Math.max(6, 6 * Math.floor(Pm.q / Xm.length)));
-              mm > 0 && (Ym.push([Fm, mm]), gm -= mm)
+          cD && function(DD, ED, aD, cD, mD, kD) {
+            if (kD.parts.size >= eD.l) return;
+            const TD = GD(DD, ED, aD);
+            if (!TD) return;
+            let vD = 6 * eD.n;
+            const nD = [];
+            for (const [SD, CD] of mD) {
+              const DD = Math.min(CD, vD, Math.max(6, 6 * Math.floor(eD.n / mD.length)));
+              DD > 0 && (nD.push([SD, DD]), vD -= DD)
             }
-            const cm = Ym.reduce(((mm, xm) => {
-                let [, Qm] = xm;
-                return mm + Qm
+            const sD = nD.reduce(((DD, ED) => {
+                let [, aD] = ED;
+                return DD + aD
               }), 0),
-              Km = Gm(mm, nm, cm, (() => {
-                for (const [xm, Qm] of Ym) mm.drawArrays(Pm.i.POINTS, xm, Qm)
+              ID = QD(DD, TD, sD, (() => {
+                for (const [ED, aD] of nD) DD.drawArrays(eD.g.POINTS, ED, aD)
               }));
-            if (!Km) return;
-            let ym = 0;
-            for (const [Fm, bm] of Ym) {
-              const xm = Math.floor(Fm / 6),
-                Qm = Math.floor((Fm + bm - 1) / 6) - xm + 1,
-                Xm = Im(mm, am, Pm.e, xm, Qm);
-              for (let mm = Fm; mm < Fm + bm; mm++, ym++) {
-                var em;
-                const Qm = 4 * (Math.floor(mm / 6) - xm),
-                  am = [Xm[Qm], Xm[Qm + 1], Xm[Qm + 2]];
-                Om.parts.set(Xm[Qm + 3], (null !== (em = Om.parts.get(Xm[Qm + 3])) && void 0 !== em ? em : 0) + (mm % 6 === 0 ? 1 : 0)), Om.vertices.push({
-                  record: am,
-                  slot: Pm.c[mm % 6],
-                  group: Xm[Qm + 3],
-                  gpu: [Km[3 * ym], Km[3 * ym + 1], Km[3 * ym + 2]]
+            if (!ID) return;
+            let uD = 0;
+            for (const [SD, CD] of nD) {
+              const ED = Math.floor(SD / 6),
+                aD = Math.floor((SD + CD - 1) / 6) - ED + 1,
+                mD = XD(DD, cD, eD.d, ED, aD);
+              for (let DD = SD; DD < SD + CD; DD++, uD++) {
+                var yD;
+                const aD = 4 * (Math.floor(DD / 6) - ED),
+                  cD = [mD[aD], mD[aD + 1], mD[aD + 2]];
+                kD.parts.set(mD[aD + 3], (null !== (yD = kD.parts.get(mD[aD + 3])) && void 0 !== yD ? yD : 0) + (DD % 6 === 0 ? 1 : 0)), kD.vertices.push({
+                  record: cD,
+                  slot: eD.c[DD % 6],
+                  group: mD[aD + 3],
+                  gpu: [ID[3 * uD], ID[3 * uD + 1], ID[3 * uD + 2]]
                 })
               }
             }
-          }(mm, xm, Qm, am, Xm, nm)
+          }(DD, ED, aD, cD, mD, TD)
         }
-      } catch (Km) {
-        Zm(`decode probe failed on program ${(0,Pm.U)(Qm)}: ${String(Km)}`)
+      } catch (ID) {
+        MD(`decode probe failed on program ${(0,eD.M)(aD)}: ${String(ID)}`)
       }
     }
 
-    function Tm(mm, xm, Qm) {
-      if (void 0 !== Qm.probe) return Qm.probe && dm(mm, xm, Qm.probe), Qm.probe;
-      Qm.probe = null, Pm.M.inProbe = !0;
+    function GD(DD, ED, aD) {
+      if (void 0 !== aD.probe) return aD.probe && KD(DD, ED, aD.probe), aD.probe;
+      aD.probe = null, eD.D.inProbe = !0;
       try {
-        Qm.probe = function(mm, xm) {
-          return rm(mm, (0, Pm.T)(xm.vertex), xm.fragment, Pm.u, `program ${(0,Pm.U)(xm)}'s twin`)
-        }(mm, Qm)
+        aD.probe = function(DD, ED) {
+          return tD(DD, (0, eD.L)(ED.vertex), ED.fragment, eD.o, `program ${(0,eD.M)(ED)}'s twin`)
+        }(DD, aD)
       } finally {
-        Pm.M.inProbe = !1
+        eD.D.inProbe = !1
       }
-      return Qm.probe && dm(mm, xm, Qm.probe), Qm.probe
+      return aD.probe && KD(DD, ED, aD.probe), aD.probe
     }
 
-    function rm(mm, xm, Qm, am, Xm) {
-      const Om = [mm.createShader(Pm.i.VERTEX_SHADER), mm.createShader(Pm.i.FRAGMENT_SHADER)],
-        nm = mm.createProgram();
-      if (!nm || !Om[0] || !Om[1]) return null;
-      mm.shaderSource(Om[0], xm), mm.shaderSource(Om[1], Qm);
-      for (const Ym of Om) mm.compileShader(Ym), mm.attachShader(nm, Ym);
-      mm.transformFeedbackVaryings(nm, [am], Pm.i.INTERLEAVED_ATTRIBS), mm.linkProgram(nm);
-      for (const Ym of Om) mm.deleteShader(Ym);
-      var gm;
-      return mm.getProgramParameter(nm, Pm.i.LINK_STATUS) ? nm : (Zm(`decode probe: ${Xm} failed to link: ${om(null!==(gm=mm.getProgramInfoLog(nm))&&void 0!==gm?gm:"",300)}`), mm.deleteProgram(nm), null)
+    function tD(DD, ED, aD, cD, mD) {
+      const kD = [DD.createShader(eD.g.VERTEX_SHADER), DD.createShader(eD.g.FRAGMENT_SHADER)],
+        TD = DD.createProgram();
+      if (!TD || !kD[0] || !kD[1]) return null;
+      DD.shaderSource(kD[0], ED), DD.shaderSource(kD[1], aD);
+      for (const nD of kD) DD.compileShader(nD), DD.attachShader(TD, nD);
+      DD.transformFeedbackVaryings(TD, [cD], eD.g.INTERLEAVED_ATTRIBS), DD.linkProgram(TD);
+      for (const nD of kD) DD.deleteShader(nD);
+      var vD;
+      return DD.getProgramParameter(TD, eD.g.LINK_STATUS) ? TD : (MD(`decode probe: ${mD} failed to link: ${PD(null!==(vD=DD.getProgramInfoLog(TD))&&void 0!==vD?vD:"",300)}`), DD.deleteProgram(TD), null)
     }
 
-    function dm(mm, xm, Qm) {
-      const am = mm.getProgramParameter(xm, Pm.i.ACTIVE_UNIFORM_BLOCKS);
-      for (let gm = 0; gm < am; gm++) {
-        const am = mm.getActiveUniformBlockName(xm, gm),
-          Xm = null === am ? Pm.i.INVALID_INDEX : mm.getUniformBlockIndex(Qm, am);
-        Xm !== Pm.i.INVALID_INDEX && mm.uniformBlockBinding(Qm, Xm, mm.getActiveUniformBlockParameter(xm, gm, Pm.i.UNIFORM_BLOCK_BINDING))
+    function KD(DD, ED, aD) {
+      const cD = DD.getProgramParameter(ED, eD.g.ACTIVE_UNIFORM_BLOCKS);
+      for (let vD = 0; vD < cD; vD++) {
+        const cD = DD.getActiveUniformBlockName(ED, vD),
+          mD = null === cD ? eD.g.INVALID_INDEX : DD.getUniformBlockIndex(aD, cD);
+        mD !== eD.g.INVALID_INDEX && DD.uniformBlockBinding(aD, mD, DD.getActiveUniformBlockParameter(ED, vD, eD.g.UNIFORM_BLOCK_BINDING))
       }
-      const Xm = mm.getParameter(Pm.i.CURRENT_PROGRAM);
-      mm.useProgram(Qm);
-      const Om = mm.getProgramParameter(xm, Pm.i.ACTIVE_UNIFORMS),
-        nm = mm.getActiveUniforms(xm, [...Array(Om).keys()], Pm.i.UNIFORM_BLOCK_INDEX);
-      for (let gm = 0; gm < Om; gm++) {
-        const am = mm.getActiveUniform(xm, gm);
-        if (!am || -1 !== nm[gm]) continue;
-        const Xm = am.name.replace(/\[0\]$/, "");
-        for (let Om = 0; Om < am.size; Om++) {
-          const nm = am.size > 1 ? `${Xm}[${Om}]` : am.name,
-            gm = mm.getUniformLocation(xm, nm),
-            Ym = mm.getUniformLocation(Qm, nm);
-          gm && Ym && sm(mm, Ym, am.type, mm.getUniform(xm, gm))
+      const mD = DD.getParameter(eD.g.CURRENT_PROGRAM);
+      DD.useProgram(aD);
+      const kD = DD.getProgramParameter(ED, eD.g.ACTIVE_UNIFORMS),
+        TD = DD.getActiveUniforms(ED, [...Array(kD).keys()], eD.g.UNIFORM_BLOCK_INDEX);
+      for (let vD = 0; vD < kD; vD++) {
+        const cD = DD.getActiveUniform(ED, vD);
+        if (!cD || -1 !== TD[vD]) continue;
+        const mD = cD.name.replace(/\[0\]$/, "");
+        for (let kD = 0; kD < cD.size; kD++) {
+          const TD = cD.size > 1 ? `${mD}[${kD}]` : cD.name,
+            vD = DD.getUniformLocation(ED, TD),
+            nD = DD.getUniformLocation(aD, TD);
+          vD && nD && HD(DD, nD, cD.type, DD.getUniform(ED, vD))
         }
       }
-      mm.useProgram(Xm)
+      DD.useProgram(mD)
     }
 
-    function sm(mm, xm, Qm, am) {
-      const Xm = ArrayBuffer.isView(am) ? Array.from(am) : [Number(am)];
-      switch (Qm) {
-        case Pm.i.FLOAT:
-          return void mm.uniform1f(xm, Xm[0]);
-        case Pm.i.FLOAT_VEC2:
-          return void mm.uniform2fv(xm, Xm);
-        case Pm.i.FLOAT_VEC3:
-          return void mm.uniform3fv(xm, Xm);
-        case Pm.i.FLOAT_VEC4:
-          return void mm.uniform4fv(xm, Xm);
-        case Pm.i.FLOAT_MAT3:
-          return void mm.uniformMatrix3fv(xm, !1, Xm);
-        case Pm.i.FLOAT_MAT4:
-          return void mm.uniformMatrix4fv(xm, !1, Xm);
-        case Pm.i.UNSIGNED_INT:
-          return void mm.uniform1ui(xm, Xm[0]);
-        case Pm.i.UNSIGNED_INT_VEC2:
-          return void mm.uniform2uiv(xm, Xm);
-        case Pm.i.UNSIGNED_INT_VEC3:
-          return void mm.uniform3uiv(xm, Xm);
-        case Pm.i.UNSIGNED_INT_VEC4:
-          return void mm.uniform4uiv(xm, Xm);
-        case Pm.i.INT_VEC2:
-          return void mm.uniform2iv(xm, Xm);
-        case Pm.i.INT_VEC3:
-          return void mm.uniform3iv(xm, Xm);
-        case Pm.i.INT_VEC4:
-          return void mm.uniform4iv(xm, Xm);
+    function HD(DD, ED, aD, cD) {
+      const mD = ArrayBuffer.isView(cD) ? Array.from(cD) : [Number(cD)];
+      switch (aD) {
+        case eD.g.FLOAT:
+          return void DD.uniform1f(ED, mD[0]);
+        case eD.g.FLOAT_VEC2:
+          return void DD.uniform2fv(ED, mD);
+        case eD.g.FLOAT_VEC3:
+          return void DD.uniform3fv(ED, mD);
+        case eD.g.FLOAT_VEC4:
+          return void DD.uniform4fv(ED, mD);
+        case eD.g.FLOAT_MAT3:
+          return void DD.uniformMatrix3fv(ED, !1, mD);
+        case eD.g.FLOAT_MAT4:
+          return void DD.uniformMatrix4fv(ED, !1, mD);
+        case eD.g.UNSIGNED_INT:
+          return void DD.uniform1ui(ED, mD[0]);
+        case eD.g.UNSIGNED_INT_VEC2:
+          return void DD.uniform2uiv(ED, mD);
+        case eD.g.UNSIGNED_INT_VEC3:
+          return void DD.uniform3uiv(ED, mD);
+        case eD.g.UNSIGNED_INT_VEC4:
+          return void DD.uniform4uiv(ED, mD);
+        case eD.g.INT_VEC2:
+          return void DD.uniform2iv(ED, mD);
+        case eD.g.INT_VEC3:
+          return void DD.uniform3iv(ED, mD);
+        case eD.g.INT_VEC4:
+          return void DD.uniform4iv(ED, mD);
         default:
-          mm.uniform1i(xm, Xm[0])
+          DD.uniform1i(ED, mD[0])
       }
     }
 
-    function Gm(mm, xm, Qm, am) {
-      let Xm = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "decode probe";
-      const Om = mm.getParameter(Pm.i.CURRENT_PROGRAM),
-        nm = mm.getParameter(Pm.i.TRANSFORM_FEEDBACK_BINDING),
-        gm = mm.getParameter(Pm.i.TRANSFORM_FEEDBACK_BUFFER_BINDING),
-        Ym = mm.getParameter(Pm.i.COPY_READ_BUFFER_BINDING),
-        cm = mm.isEnabled(Pm.i.RASTERIZER_DISCARD),
-        Km = mm.createTransformFeedback(),
-        ym = mm.createBuffer();
-      Pm.M.inProbe = !0;
+    function QD(DD, ED, aD, cD) {
+      let mD = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "decode probe";
+      const kD = DD.getParameter(eD.g.CURRENT_PROGRAM),
+        TD = DD.getParameter(eD.g.TRANSFORM_FEEDBACK_BINDING),
+        vD = DD.getParameter(eD.g.TRANSFORM_FEEDBACK_BUFFER_BINDING),
+        nD = DD.getParameter(eD.g.COPY_READ_BUFFER_BINDING),
+        sD = DD.isEnabled(eD.g.RASTERIZER_DISCARD),
+        ID = DD.createTransformFeedback(),
+        uD = DD.createBuffer();
+      eD.D.inProbe = !0;
       try {
-        const Om = mm.getError();
-        Om !== Pm.i.NO_ERROR && Zm(`GL error 0x${Om.toString(16)} pending before the decode probe (the renderer's)`), mm.useProgram(xm), mm.bindTransformFeedback(Pm.i.TRANSFORM_FEEDBACK, Km), mm.bindBuffer(Pm.i.TRANSFORM_FEEDBACK_BUFFER, ym), mm.bufferData(Pm.i.TRANSFORM_FEEDBACK_BUFFER, 12 * Qm, Pm.i.STREAM_READ), mm.bindBufferBase(Pm.i.TRANSFORM_FEEDBACK_BUFFER, 0, ym), mm.enable(Pm.i.RASTERIZER_DISCARD), mm.beginTransformFeedback(Pm.i.POINTS), am(), mm.endTransformFeedback(), mm.bindBufferBase(Pm.i.TRANSFORM_FEEDBACK_BUFFER, 0, null);
-        const nm = mm.getError();
-        if (nm !== Pm.i.NO_ERROR) return Zm(`${Xm}: GL error 0x${nm.toString(16)} on the feedback draw`), null;
-        const gm = new Float32Array(3 * Qm);
-        return mm.bindBuffer(Pm.i.COPY_READ_BUFFER, ym), mm.getBufferSubData(Pm.i.COPY_READ_BUFFER, 0, gm), gm
+        const kD = DD.getError();
+        kD !== eD.g.NO_ERROR && MD(`GL error 0x${kD.toString(16)} pending before the decode probe (the renderer's)`), DD.useProgram(ED), DD.bindTransformFeedback(eD.g.TRANSFORM_FEEDBACK, ID), DD.bindBuffer(eD.g.TRANSFORM_FEEDBACK_BUFFER, uD), DD.bufferData(eD.g.TRANSFORM_FEEDBACK_BUFFER, 12 * aD, eD.g.STREAM_READ), DD.bindBufferBase(eD.g.TRANSFORM_FEEDBACK_BUFFER, 0, uD), DD.enable(eD.g.RASTERIZER_DISCARD), DD.beginTransformFeedback(eD.g.POINTS), cD(), DD.endTransformFeedback(), DD.bindBufferBase(eD.g.TRANSFORM_FEEDBACK_BUFFER, 0, null);
+        const TD = DD.getError();
+        if (TD !== eD.g.NO_ERROR) return MD(`${mD}: GL error 0x${TD.toString(16)} on the feedback draw`), null;
+        const vD = new Float32Array(3 * aD);
+        return DD.bindBuffer(eD.g.COPY_READ_BUFFER, uD), DD.getBufferSubData(eD.g.COPY_READ_BUFFER, 0, vD), vD
       } finally {
-        cm || mm.disable(Pm.i.RASTERIZER_DISCARD), mm.bindTransformFeedback(Pm.i.TRANSFORM_FEEDBACK, nm), mm.bindBuffer(Pm.i.TRANSFORM_FEEDBACK_BUFFER, gm), mm.bindBuffer(Pm.i.COPY_READ_BUFFER, Ym), mm.deleteTransformFeedback(Km), mm.deleteBuffer(ym), mm.useProgram(Om), Pm.M.inProbe = !1
+        sD || DD.disable(eD.g.RASTERIZER_DISCARD), DD.bindTransformFeedback(eD.g.TRANSFORM_FEEDBACK, TD), DD.bindBuffer(eD.g.TRANSFORM_FEEDBACK_BUFFER, vD), DD.bindBuffer(eD.g.COPY_READ_BUFFER, nD), DD.deleteTransformFeedback(ID), DD.deleteBuffer(uD), DD.useProgram(kD), eD.D.inProbe = !1
       }
     }
 
-    function fm(mm, xm, Qm, am) {
-      const Xm = mm.getParameter(Pm.i.COPY_READ_BUFFER_BINDING),
-        Om = new Uint8Array(am);
-      return mm.bindBuffer(Pm.i.COPY_READ_BUFFER, xm), mm.getBufferSubData(Pm.i.COPY_READ_BUFFER, Qm, Om), mm.bindBuffer(Pm.i.COPY_READ_BUFFER, Xm), Om
+    function rD(DD, ED, aD, cD) {
+      const mD = DD.getParameter(eD.g.COPY_READ_BUFFER_BINDING),
+        kD = new Uint8Array(cD);
+      return DD.bindBuffer(eD.g.COPY_READ_BUFFER, ED), DD.getBufferSubData(eD.g.COPY_READ_BUFFER, aD, kD), DD.bindBuffer(eD.g.COPY_READ_BUFFER, mD), kD
     }
-    const hm = `#version 300 es\nlayout(location = ${Pm.D}) in uvec3 record;\nflat out uvec3 fed;\nvoid main() {\n\tfed = record;\n\tgl_Position = vec4(0.0);\n\tgl_PointSize = 1.0;\n}\n`,
-      Um = "#version 300 es\nprecision highp float;\nout vec4 color;\nvoid main() {\n\tcolor = vec4(0.0);\n}\n",
-      Nm = new WeakMap;
+    const qD = `#version 300 es\nlayout(location = ${eD.v}) in uvec3 record;\nflat out uvec3 fed;\nvoid main() {\n\tfed = record;\n\tgl_Position = vec4(0.0);\n\tgl_PointSize = 1.0;\n}\n`,
+      BD = "#version 300 es\nprecision highp float;\nout vec4 color;\nvoid main() {\n\tcolor = vec4(0.0);\n}\n",
+      JD = new WeakMap;
 
-    function wm(mm, xm, Qm) {
-      const am = mm.getProgramParameter(xm, Pm.i.ACTIVE_UNIFORMS),
-        Xm = mm.getParameter(Pm.i.ACTIVE_TEXTURE);
+    function RD(DD, ED, aD) {
+      const cD = DD.getProgramParameter(ED, eD.g.ACTIVE_UNIFORMS),
+        mD = DD.getParameter(eD.g.ACTIVE_TEXTURE);
       try {
-        for (let Xm = 0; Xm < am; Xm++) {
-          const am = mm.getActiveUniform(xm, Xm);
-          if ((null === am || void 0 === am ? void 0 : am.type) !== Pm.i.UNSIGNED_INT_SAMPLER_2D) continue;
-          const Om = mm.getUniformLocation(xm, am.name),
-            nm = Om ? mm.getUniform(xm, Om) : -1;
-          if (nm < 0) continue;
-          mm.activeTexture(Pm.i.TEXTURE0 + nm);
-          const gm = mm.getParameter(Pm.i.TEXTURE_BINDING_2D);
-          if (gm && Pm.J.get(gm) === Qm) return gm
+        for (let mD = 0; mD < cD; mD++) {
+          const cD = DD.getActiveUniform(ED, mD);
+          if ((null === cD || void 0 === cD ? void 0 : cD.type) !== eD.g.UNSIGNED_INT_SAMPLER_2D) continue;
+          const kD = DD.getUniformLocation(ED, cD.name),
+            TD = kD ? DD.getUniform(ED, kD) : -1;
+          if (TD < 0) continue;
+          DD.activeTexture(eD.g.TEXTURE0 + TD);
+          const vD = DD.getParameter(eD.g.TEXTURE_BINDING_2D);
+          if (vD && eD.C.get(vD) === aD) return vD
         }
         return null
       } finally {
-        mm.activeTexture(Xm)
+        DD.activeTexture(mD)
       }
     }
 
-    function Im(mm, xm, Qm, am, Xm) {
-      const Om = new Uint32Array(4 * Xm),
-        nm = mm.getParameter(Pm.i.READ_FRAMEBUFFER_BINDING),
-        gm = mm.createFramebuffer();
-      mm.bindFramebuffer(Pm.i.READ_FRAMEBUFFER, gm), mm.framebufferTexture2D(Pm.i.READ_FRAMEBUFFER, Pm.i.COLOR_ATTACHMENT0, Pm.i.TEXTURE_2D, xm, 0);
+    function XD(DD, ED, aD, cD, mD) {
+      const kD = new Uint32Array(4 * mD),
+        TD = DD.getParameter(eD.g.READ_FRAMEBUFFER_BINDING),
+        vD = DD.createFramebuffer();
+      DD.bindFramebuffer(eD.g.READ_FRAMEBUFFER, vD), DD.framebufferTexture2D(eD.g.READ_FRAMEBUFFER, eD.g.COLOR_ATTACHMENT0, eD.g.TEXTURE_2D, ED, 0);
       try {
-        let xm = 0;
-        for (; xm < Xm;) {
-          const nm = am + xm,
-            gm = nm % Qm,
-            Ym = Math.min(Xm - xm, Qm - gm);
-          mm.readPixels(gm, Math.floor(nm / Qm), Ym, 1, Pm.i.RGBA_INTEGER, Pm.i.UNSIGNED_INT, Om.subarray(4 * xm, 4 * (xm + Ym))), xm += Ym
+        let ED = 0;
+        for (; ED < mD;) {
+          const TD = cD + ED,
+            vD = TD % aD,
+            nD = Math.min(mD - ED, aD - vD);
+          DD.readPixels(vD, Math.floor(TD / aD), nD, 1, eD.g.RGBA_INTEGER, eD.g.UNSIGNED_INT, kD.subarray(4 * ED, 4 * (ED + nD))), ED += nD
         }
       } finally {
-        mm.bindFramebuffer(Pm.i.READ_FRAMEBUFFER, nm), mm.deleteFramebuffer(gm)
+        DD.bindFramebuffer(eD.g.READ_FRAMEBUFFER, TD), DD.deleteFramebuffer(vD)
       }
-      return Om
+      return kD
     }
 
-    function Em(mm, xm, Qm) {
-      let am = 0,
-        Xm = 0;
-      for (let Ym = 0; Ym < xm.bytes.length; Ym += Pm.m) {
-        am++;
-        const mm = Math.min(Ym + Pm.m, xm.bytes.length);
-        Dm(xm.bytes.subarray(Ym, mm)) !== Dm(Qm.subarray(Ym, mm)) && Xm++
+    function oD(DD, ED, aD) {
+      let cD = 0,
+        mD = 0;
+      for (let nD = 0; nD < ED.bytes.length; nD += eD.h) {
+        cD++;
+        const DD = Math.min(nD + eD.h, ED.bytes.length);
+        jD(ED.bytes.subarray(nD, DD)) !== jD(aD.subarray(nD, DD)) && mD++
       }
-      const Om = `${mm} ${xm.bytes.length} B cpu ${Dm(xm.bytes).toString(16)} gpu ${Dm(Qm).toString(16)}, ${Xm}/${am} blocks differ${xm.missed?`, ${xm.missed} GPU-side writes uncopied`:""}`;
-      if (0 === Xm) return Om;
+      const kD = `${DD} ${ED.bytes.length} B cpu ${jD(ED.bytes).toString(16)} gpu ${jD(aD).toString(16)}, ${mD}/${cD} blocks differ${ED.missed?`, ${ED.missed} GPU-side writes uncopied`:""}`;
+      if (0 === mD) return kD;
       const {
-        count: nm,
-        offsets: gm
-      } = function(mm, xm) {
-        let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 8;
-        const am = Math.min(mm.length, xm.length);
-        let Xm = Math.abs(mm.length - xm.length);
-        const Om = [];
-        for (let nm = 0; nm < am; nm++) mm[nm] !== xm[nm] && (Xm++, Om.length < Qm && Om.push(nm));
+        count: TD,
+        offsets: vD
+      } = function(DD, ED) {
+        let aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 8;
+        const cD = Math.min(DD.length, ED.length);
+        let mD = Math.abs(DD.length - ED.length);
+        const kD = [];
+        for (let TD = 0; TD < cD; TD++) DD[TD] !== ED[TD] && (mD++, kD.length < aD && kD.push(TD));
         return {
-          count: Xm,
-          offsets: Om
+          count: mD,
+          offsets: kD
         }
-      }(xm.bytes, Qm);
-      return km([`${Om}: ${nm} bytes differ`, ...gm.map((mm => `  +${mm}: cpu ${um(xm.bytes,mm)} | gpu ${um(Qm,mm)}`))].join("\n")), `${Om}: ${nm} bytes differ, first at ${gm.join(", ")} (context in the saved file)`
+      }(ED.bytes, aD);
+      return AD([`${kD}: ${TD} bytes differ`, ...vD.map((DD => `  +${DD}: cpu ${VD(ED.bytes,DD)} | gpu ${VD(aD,DD)}`))].join("\n")), `${kD}: ${TD} bytes differ, first at ${vD.join(", ")} (context in the saved file)`
     }
 
-    function Bm(mm) {
-      if (0 === mm.vertices.length) return void Zm(`decode probe (${mm.reason}): no terrain draw probed (${mm.draws.length} seen)`);
-      const xm = function(mm) {
-          const xm = new Map;
-          for (const am of mm) {
-            const mm = xm.get(am.group);
-            mm ? mm.push(am) : xm.set(am.group, [am])
+    function LD(DD) {
+      if (0 === DD.vertices.length) return void MD(`decode probe (${DD.reason}): no terrain draw probed (${DD.draws.length} seen)`);
+      const ED = function(DD) {
+          const ED = new Map;
+          for (const cD of DD) {
+            const DD = ED.get(cD.group);
+            DD ? DD.push(cD) : ED.set(cD.group, [cD])
           }
-          const Qm = {
-            vertices: mm.length,
+          const aD = {
+            vertices: DD.length,
             mismatches: 0,
             byDirection: new Array(8).fill(0),
             byDiagonal: [0, 0],
@@ -518,67 +518,67 @@ export const modules = {
             translations: new Map,
             first: []
           };
-          for (const [am, Xm] of xm) {
-            const mm = new Map,
-              xm = Xm.map((xm => {
-                const Qm = Fm(xm.record, xm.slot),
-                  am = [xm.gpu[0] - Qm[0], xm.gpu[1] - Qm[1], xm.gpu[2] - Qm[2]],
-                  Xm = am.map((mm => Math.round(64 * mm))).join(","),
-                  Om = mm.get(Xm);
-                return Om ? Om.count++ : mm.set(Xm, {
+          for (const [cD, mD] of ED) {
+            const DD = new Map,
+              ED = mD.map((ED => {
+                const aD = SD(ED.record, ED.slot),
+                  cD = [ED.gpu[0] - aD[0], ED.gpu[1] - aD[1], ED.gpu[2] - aD[2]],
+                  mD = cD.map((DD => Math.round(64 * DD))).join(","),
+                  kD = DD.get(mD);
+                return kD ? kD.count++ : DD.set(mD, {
                   count: 1,
-                  offset: am
-                }), Qm
+                  offset: cD
+                }), aD
               }));
-            let Om = [0, 0, 0],
-              nm = 0;
-            for (const Qm of mm.values()) Qm.count > nm && (nm = Qm.count, Om = Qm.offset);
-            Qm.translations.set(am, Om), Xm.forEach(((mm, am) => {
-              var Xm;
-              const nm = [xm[am][0] + Om[0], xm[am][1] + Om[1], xm[am][2] + Om[2]];
-              if (nm.every(((xm, Qm) => {
-                  return am = mm.gpu[Qm], Xm = xm, Math.abs(am - Xm) <= Math.max(.001, 1e-6 * Math.abs(Xm));
-                  var am, Xm
+            let kD = [0, 0, 0],
+              TD = 0;
+            for (const aD of DD.values()) aD.count > TD && (TD = aD.count, kD = aD.offset);
+            aD.translations.set(cD, kD), mD.forEach(((DD, cD) => {
+              var mD;
+              const TD = [ED[cD][0] + kD[0], ED[cD][1] + kD[1], ED[cD][2] + kD[2]];
+              if (TD.every(((ED, aD) => {
+                  return cD = DD.gpu[aD], mD = ED, Math.abs(cD - mD) <= Math.max(.001, 1e-6 * Math.abs(mD));
+                  var cD, mD
                 }))) return;
-              Qm.mismatches++, Qm.byDirection[gm(mm.record[2])]++, Qm.byDiagonal[Ym(mm.record[2])]++;
-              const cm = bm(mm.record);
-              Qm.byBand[cm] = (null !== (Xm = Qm.byBand[cm]) && void 0 !== Xm ? Xm : 0) + 1, Qm.first.length < Vm && Qm.first.push({
-                ...mm,
-                expected: nm
+              aD.mismatches++, aD.byDirection[vD(DD.record[2])]++, aD.byDiagonal[nD(DD.record[2])]++;
+              const sD = CD(DD.record);
+              aD.byBand[sD] = (null !== (mD = aD.byBand[sD]) && void 0 !== mD ? mD : 0) + 1, aD.first.length < FD && aD.first.push({
+                ...DD,
+                expected: TD
               })
             }))
           }
-          return Qm
-        }(mm.vertices),
-        Qm = xm.byDirection.map(((mm, xm) => mm ? `${nm[xm]} ${mm}` : "")).filter(Boolean).join(" "),
-        am = Object.entries(xm.byBand).map((mm => {
-          let [xm, Qm] = mm;
-          return `${xm}: ${Qm}`
+          return aD
+        }(DD.vertices),
+        aD = ED.byDirection.map(((DD, ED) => DD ? `${TD[ED]} ${DD}` : "")).filter(Boolean).join(" "),
+        cD = Object.entries(ED.byBand).map((DD => {
+          let [ED, aD] = DD;
+          return `${ED}: ${aD}`
         })).join(" ");
-      if (Zm(`decode probe (${mm.reason}): ${xm.mismatches}/${xm.vertices} vertices differ from the CPU decode over ${mm.parts.size} parts, in the probe's own transform feedback draw (the frame's draws can still differ)` + (xm.mismatches ? ` by direction [${Qm}] diagonal [0: ${xm.byDiagonal[0]} 1: ${xm.byDiagonal[1]}] extent [${am}]` : "")), mm.fed.records > 0 || mm.fed.failed > 0) {
-        Zm(`decode probe input: ${mm.fed.differing}/${mm.fed.records} instanced records the vertex input fed differ from the buffer's readback` + (mm.fed.differing ? " (H2: the GPU's vertex copy differs, unless the feed's own integer pass-through is the fault)" : "") + (mm.fed.failed ? `; the feed failed on ${mm.fed.failed} draws, whose decode is held to the buffer's readback` : ""));
-        for (const xm of mm.fed.first) Zm(`  ${xm}`)
+      if (MD(`decode probe (${DD.reason}): ${ED.mismatches}/${ED.vertices} vertices differ from the CPU decode over ${DD.parts.size} parts, in the probe's own transform feedback draw (the frame's draws can still differ)` + (ED.mismatches ? ` by direction [${aD}] diagonal [0: ${ED.byDiagonal[0]} 1: ${ED.byDiagonal[1]}] extent [${cD}]` : "")), DD.fed.records > 0 || DD.fed.failed > 0) {
+        MD(`decode probe input: ${DD.fed.differing}/${DD.fed.records} instanced records the vertex input fed differ from the buffer's readback` + (DD.fed.differing ? " (H2: the GPU's vertex copy differs, unless the feed's own integer pass-through is the fault)" : "") + (DD.fed.failed ? `; the feed failed on ${DD.fed.failed} draws, whose decode is held to the buffer's readback` : ""));
+        for (const ED of DD.fed.first) MD(`  ${ED}`)
       }
-      for (const Xm of xm.first) {
-        const [mm, xm, Qm] = Xm.record;
-        Zm(`  mismatch part ${Xm.group} r0 ${mm.toString(16)} r1 ${xm.toString(16)} r2 ${Qm.toString(16)} slot ${Xm.slot} (${nm[gm(Qm)]}): expected ${Xm.expected.map(lm).join(",")} gpu ${Xm.gpu.map(lm).join(",")}`)
+      for (const mD of ED.first) {
+        const [DD, ED, aD] = mD.record;
+        MD(`  mismatch part ${mD.group} r0 ${DD.toString(16)} r1 ${ED.toString(16)} r2 ${aD.toString(16)} slot ${mD.slot} (${TD[vD(aD)]}): expected ${mD.expected.map(iD).join(",")} gpu ${mD.gpu.map(iD).join(",")}`)
       }
-      km(`decode probe translations: ${[...xm.translations].map((mm=>{let[xm,Qm]=mm;return`${xm}: ${Qm.map(lm).join(",")}`})).join("; ")}`)
+      AD(`decode probe translations: ${[...ED.translations].map((DD=>{let[ED,aD]=DD;return`${ED}: ${aD.map(iD).join(",")}`})).join("; ")}`)
     }
 
-    function pm(mm) {
-      return mm.toString(16)
+    function xD(DD) {
+      return DD.toString(16)
     }
 
-    function lm(mm) {
-      return Number.isInteger(mm) ? String(mm) : mm.toFixed(3)
+    function iD(DD) {
+      return Number.isInteger(DD) ? String(DD) : DD.toFixed(3)
     }
 
-    function Mm(mm) {
-      return null !== Pm.M.pendingCheck ? Promise.resolve() : new Promise((xm => {
-        let Qm = !1;
-        const am = {
-          reason: mm,
+    function zD(DD) {
+      return null !== eD.D.pendingCheck ? Promise.resolve() : new Promise((ED => {
+        let aD = !1;
+        const cD = {
+          reason: DD,
           terrainDraws: 0,
           draws: [],
           vertices: [],
@@ -591,73 +591,73 @@ export const modules = {
             failed: 0
           }
         };
-        Pm.M.pendingCheck = am;
-        const Xm = () => {
-            Pm.M.pendingCheck = null;
+        eD.D.pendingCheck = cD;
+        const mD = () => {
+            eD.D.pendingCheck = null;
             try {
-              ! function(mm) {
-                Zm(`draw ranges (${mm.reason}): ${mm.terrainDraws} terrain draws in the frame, the first ${mm.draws.length} here`);
-                for (const xm of mm.draws) {
-                  const mm = xm.iy.slice(0, 8).map((mm => {
-                      let [xm, Qm] = mm;
-                      return `${xm}+${Qm}`
+              ! function(DD) {
+                MD(`draw ranges (${DD.reason}): ${DD.terrainDraws} terrain draws in the frame, the first ${DD.draws.length} here`);
+                for (const ED of DD.draws) {
+                  const DD = ED.zy.slice(0, 8).map((DD => {
+                      let [ED, aD] = DD;
+                      return `${ED}+${aD}`
                     })).join(" "),
-                    Qm = xm.iy.length > 8 ? ` (+${xm.iy.length-8} ranges)` : "";
-                  Zm(`  ${(0,Pm.U)(xm.program)} ${xm.program.terrain} ${xm.call} ${mm}${Qm} x${xm.instances}${xm.group>=0?` part ${xm.group} chunk ${xm.chunk}`:""} | ${xm.attributes.join(" | ")}`)
+                    aD = ED.zy.length > 8 ? ` (+${ED.zy.length-8} ranges)` : "";
+                  MD(`  ${(0,eD.M)(ED.program)} ${ED.program.terrain} ${ED.call} ${DD}${aD} x${ED.instances}${ED.group>=0?` part ${ED.group} chunk ${ED.chunk}`:""} | ${ED.attributes.join(" | ")}`)
                 }
-              }(am), Bm(am);
-              am.draws.some((mm => "undefined" !== typeof WebGL2RenderingContext && mm.gl instanceof WebGL2RenderingContext)) || 0 === am.draws.length ? function(mm) {
-                const xm = [],
-                  Qm = new Map;
-                for (const am of mm)
-                  if ("undefined" !== typeof WebGL2RenderingContext && am.gl instanceof WebGL2RenderingContext)
-                    for (const mm of am.pages) Qm.set("buf" === mm.kind ? mm.buffer : mm.texture, {
-                      page: mm,
-                      gl: am.gl
+              }(cD), LD(cD);
+              cD.draws.some((DD => "undefined" !== typeof WebGL2RenderingContext && DD.gl instanceof WebGL2RenderingContext)) || 0 === cD.draws.length ? function(DD) {
+                const ED = [],
+                  aD = new Map;
+                for (const cD of DD)
+                  if ("undefined" !== typeof WebGL2RenderingContext && cD.gl instanceof WebGL2RenderingContext)
+                    for (const DD of cD.pages) aD.set("buf" === DD.kind ? DD.buffer : DD.texture, {
+                      page: DD,
+                      gl: cD.gl
                     });
-                for (const [am, {
-                    page: Xm,
-                    gl: Om
-                  }] of Qm) {
-                  const mm = Pm.W.get(am);
-                  if (!mm) {
-                    xm.push(`${Xm.kind}#${(0,Pm.Q)(am)}: no CPU copy (${Pm.M.uncopied} pages over the copy budget)`);
+                for (const [cD, {
+                    page: mD,
+                    gl: kD
+                  }] of aD) {
+                  const DD = eD.P.get(cD);
+                  if (!DD) {
+                    ED.push(`${mD.kind}#${(0,eD.E)(cD)}: no CPU copy (${eD.D.uncopied} pages over the copy budget)`);
                     continue
                   }
-                  if ("buf" === Xm.kind) {
-                    xm.push(Em(`buf#${mm.id}`, mm, fm(Om, Xm.buffer, 0, mm.bytes.length)));
+                  if ("buf" === mD.kind) {
+                    ED.push(oD(`buf#${DD.id}`, DD, rD(kD, mD.buffer, 0, DD.bytes.length)));
                     continue
                   }
-                  const Qm = Im(Om, Xm.texture, mm.width, 0, mm.width * mm.height),
-                    nm = 16 === mm.texelBytes ? new Uint8Array(Qm.buffer) : new Uint8Array(new Uint16Array(Qm).buffer);
-                  xm.push(Em(`tex#${mm.id} (${16===mm.texelBytes?"records":"light"})`, mm, nm))
+                  const aD = XD(kD, mD.texture, DD.width, 0, DD.width * DD.height),
+                    TD = 16 === DD.texelBytes ? new Uint8Array(aD.buffer) : new Uint8Array(new Uint16Array(aD).buffer);
+                  ED.push(oD(`tex#${DD.id} (${16===DD.texelBytes?"records":"light"})`, DD, TD))
                 }
-                for (const am of xm) Zm(`page readback ${am}`)
-              }(am.draws) : Zm("page readback: none on WebGL1 (no buffer readback)")
-            } catch (mm) {
-              Zm(`check failed: ${String(mm)}`)
+                for (const cD of ED) MD(`page readback ${cD}`)
+              }(cD.draws) : MD("page readback: none on WebGL1 (no buffer readback)")
+            } catch (DD) {
+              MD(`check failed: ${String(DD)}`)
             }
-            xm()
+            ED()
           },
-          Om = () => {
-            if (am.draws.length > 0 && !Qm) return Qm = !0, void setTimeout(Xm, 0);
-            Qm || requestAnimationFrame(Om)
+          kD = () => {
+            if (cD.draws.length > 0 && !aD) return aD = !0, void setTimeout(mD, 0);
+            aD || requestAnimationFrame(kD)
           };
-        requestAnimationFrame(Om), setTimeout((() => {
-          Qm || (Qm = !0, Xm())
+        requestAnimationFrame(kD), setTimeout((() => {
+          aD || (aD = !0, mD())
         }), 5e3)
       }))
     }
-    var im = Qm(8262);
-    let Wm = !1;
-    const jm = new WeakMap,
-      qm = new WeakMap,
-      zm = new WeakMap,
-      Lm = {
+    var fD = aD(8277);
+    let lD = !1;
+    const hD = new WeakMap,
+      YD = new WeakMap,
+      UD = new WeakMap,
+      pD = {
         gl: 0,
         lost: 0
       };
-    let Cm = {
+    let gD = {
         inst: {
           draws: 0,
           faces: 0
@@ -671,307 +671,307 @@ export const modules = {
           faces: 0
         }
       },
-      Rm = {
+      ZD = {
         buffer: 0,
         texture: 0
       },
-      Hm = 0;
+      OD = 0;
 
-    function mx(mm) {
-      let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-        Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      if (mm instanceof ArrayBuffer) return new Uint8Array(mm, xm, Qm || void 0);
-      if (!ArrayBuffer.isView(mm)) return null;
-      const am = "BYTES_PER_ELEMENT" in mm ? mm.BYTES_PER_ELEMENT : 1,
-        Xm = mm.byteOffset + xm * am,
-        Om = Qm ? Qm * am : mm.byteLength - xm * am;
-      return new Uint8Array(mm.buffer, Xm, Math.max(0, Om))
+    function dD(DD) {
+      let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      if (DD instanceof ArrayBuffer) return new Uint8Array(DD, ED, aD || void 0);
+      if (!ArrayBuffer.isView(DD)) return null;
+      const cD = "BYTES_PER_ELEMENT" in DD ? DD.BYTES_PER_ELEMENT : 1,
+        mD = DD.byteOffset + ED * cD,
+        kD = aD ? aD * cD : DD.byteLength - ED * cD;
+      return new Uint8Array(DD.buffer, mD, Math.max(0, kD))
     }
 
-    function xx(mm, xm) {
-      const Qm = function(mm) {
-        switch (mm) {
-          case Pm.i.ARRAY_BUFFER:
-            return Pm.i.ARRAY_BUFFER_BINDING;
-          case Pm.i.ELEMENT_ARRAY_BUFFER:
-            return Pm.i.ELEMENT_ARRAY_BUFFER_BINDING;
-          case Pm.i.COPY_READ_BUFFER:
-            return Pm.i.COPY_READ_BUFFER_BINDING;
-          case Pm.i.COPY_WRITE_BUFFER:
-            return Pm.i.COPY_WRITE_BUFFER_BINDING;
-          case Pm.i.UNIFORM_BUFFER:
-            return Pm.i.UNIFORM_BUFFER_BINDING;
-          case Pm.i.PIXEL_UNPACK_BUFFER:
-            return Pm.i.PIXEL_UNPACK_BUFFER_BINDING;
-          case Pm.i.TRANSFORM_FEEDBACK_BUFFER:
-            return Pm.i.TRANSFORM_FEEDBACK_BUFFER_BINDING;
+    function DE(DD, ED) {
+      const aD = function(DD) {
+        switch (DD) {
+          case eD.g.ARRAY_BUFFER:
+            return eD.g.ARRAY_BUFFER_BINDING;
+          case eD.g.ELEMENT_ARRAY_BUFFER:
+            return eD.g.ELEMENT_ARRAY_BUFFER_BINDING;
+          case eD.g.COPY_READ_BUFFER:
+            return eD.g.COPY_READ_BUFFER_BINDING;
+          case eD.g.COPY_WRITE_BUFFER:
+            return eD.g.COPY_WRITE_BUFFER_BINDING;
+          case eD.g.UNIFORM_BUFFER:
+            return eD.g.UNIFORM_BUFFER_BINDING;
+          case eD.g.PIXEL_UNPACK_BUFFER:
+            return eD.g.PIXEL_UNPACK_BUFFER_BINDING;
+          case eD.g.TRANSFORM_FEEDBACK_BUFFER:
+            return eD.g.TRANSFORM_FEEDBACK_BUFFER_BINDING;
           default:
             return 0
         }
-      }(xm);
-      return Qm ? mm.getParameter(Qm) : null
+      }(ED);
+      return aD ? DD.getParameter(aD) : null
     }
 
-    function Qx(mm) {
-      const xm = Pm.W.get(mm);
-      xm && (Pm.M.shadowBytes -= xm.bytes.length, Pm.W.delete(mm))
+    function EE(DD) {
+      const ED = eD.P.get(DD);
+      ED && (eD.D.shadowBytes -= ED.bytes.length, eD.P.delete(DD))
     }
 
-    function ax(mm, xm) {
-      let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-        am = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
-        Xm = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 0;
-      Qx(mm), Pm.M.shadowBytes + xm > Pm.H ? Pm.M.uncopied++ : (Pm.M.shadowBytes += xm, Pm.W.set(mm, {
-        id: (0, Pm.Q)(mm),
-        bytes: new Uint8Array(xm),
-        width: Qm,
-        height: am,
-        texelBytes: Xm,
+    function aE(DD, ED) {
+      let aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+        cD = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
+        mD = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 0;
+      EE(DD), eD.D.shadowBytes + ED > eD.z ? eD.D.uncopied++ : (eD.D.shadowBytes += ED, eD.P.set(DD, {
+        id: (0, eD.E)(DD),
+        bytes: new Uint8Array(ED),
+        width: aD,
+        height: cD,
+        texelBytes: mD,
         missed: 0
       }))
     }
 
-    function Xx(mm, xm) {
-      for (const Qm of ["deleteBuffer", "deleteTexture"])(0, im.j)(mm, Qm, (mm => function() {
-        for (var xm = arguments.length, Qm = new Array(xm), am = 0; am < xm; am++) Qm[am] = arguments[am];
-        return Qm[0] && Qx(Qm[0]), (0, im.i)(mm, this, Qm)
+    function cE(DD, ED) {
+      for (const aD of ["deleteBuffer", "deleteTexture"])(0, fD.j)(DD, aD, (DD => function() {
+        for (var ED = arguments.length, aD = new Array(ED), cD = 0; cD < ED; cD++) aD[cD] = arguments[cD];
+        return aD[0] && EE(aD[0]), (0, fD.g)(DD, this, aD)
       }));
-      (0, im.j)(mm, "shaderSource", (mm => function() {
-        for (var xm = arguments.length, Qm = new Array(xm), am = 0; am < xm; am++) Qm[am] = arguments[am];
-        return Qm[0] && "string" === typeof Qm[1] && jm.set(Qm[0], Qm[1]), (0, im.i)(mm, this, Qm)
-      })), (0, im.j)(mm, "attachShader", (mm => function() {
-        for (var xm, Qm = arguments.length, am = new Array(Qm), Xm = 0; Xm < Qm; Xm++) am[Xm] = arguments[Xm];
-        const Om = am[0],
-          nm = null !== (xm = qm.get(Om)) && void 0 !== xm ? xm : [];
-        return nm.push(am[1]), qm.set(Om, nm), (0, im.i)(mm, this, am)
-      })), (0, im.j)(mm, "linkProgram", (mm => function() {
-        for (var xm = arguments.length, Qm = new Array(xm), am = 0; am < xm; am++) Qm[am] = arguments[am];
-        const Xm = (0, im.i)(mm, this, Qm);
-        return Pm.M.inProbe || function(mm, xm) {
-          var Qm, am, Xm;
-          "undefined" !== typeof HTMLCanvasElement && mm.canvas instanceof HTMLCanvasElement && function(mm) {
-            if (cx.has(mm)) return;
-            cx.add(mm);
-            for (const xm of ["webglcontextlost", "webglcontextrestored", "webglcontextcreationerror"]) mm.addEventListener(xm, (mm => {
-              Lm.lost < im.e && (Lm.lost++, Zm(`${xm}${"statusMessage"in mm?`: ${String(mm.statusMessage)}`:""}`))
+      (0, fD.j)(DD, "shaderSource", (DD => function() {
+        for (var ED = arguments.length, aD = new Array(ED), cD = 0; cD < ED; cD++) aD[cD] = arguments[cD];
+        return aD[0] && "string" === typeof aD[1] && hD.set(aD[0], aD[1]), (0, fD.g)(DD, this, aD)
+      })), (0, fD.j)(DD, "attachShader", (DD => function() {
+        for (var ED, aD = arguments.length, cD = new Array(aD), mD = 0; mD < aD; mD++) cD[mD] = arguments[mD];
+        const kD = cD[0],
+          TD = null !== (ED = YD.get(kD)) && void 0 !== ED ? ED : [];
+        return TD.push(cD[1]), YD.set(kD, TD), (0, fD.g)(DD, this, cD)
+      })), (0, fD.j)(DD, "linkProgram", (DD => function() {
+        for (var ED = arguments.length, aD = new Array(ED), cD = 0; cD < ED; cD++) aD[cD] = arguments[cD];
+        const mD = (0, fD.g)(DD, this, aD);
+        return eD.D.inProbe || function(DD, ED) {
+          var aD, cD, mD;
+          "undefined" !== typeof HTMLCanvasElement && DD.canvas instanceof HTMLCanvasElement && function(DD) {
+            if (sE.has(DD)) return;
+            sE.add(DD);
+            for (const ED of ["webglcontextlost", "webglcontextrestored", "webglcontextcreationerror"]) DD.addEventListener(ED, (DD => {
+              pD.lost < fD.b && (pD.lost++, MD(`${ED}${"statusMessage"in DD?`: ${String(DD.statusMessage)}`:""}`))
             }))
-          }(mm.canvas);
-          Pm.M.context ??= mm;
-          const Om = null !== (Qm = qm.get(xm)) && void 0 !== Qm ? Qm : [];
-          let nm = "",
-            gm = "";
-          for (const Km of Om) {
-            var Ym;
-            const mm = null !== (Ym = jm.get(Km)) && void 0 !== Ym ? Ym : "";
-            /\bgl_Position\b/.test(mm) ? nm = mm : gm = mm
+          }(DD.canvas);
+          eD.D.context ??= DD;
+          const kD = null !== (aD = YD.get(ED)) && void 0 !== aD ? aD : [];
+          let TD = "",
+            vD = "";
+          for (const ID of kD) {
+            var nD;
+            const DD = null !== (nD = hD.get(ID)) && void 0 !== nD ? nD : "";
+            /\bgl_Position\b/.test(DD) ? TD = DD : vD = DD
           }
-          const cm = {
-            id: (0, Pm.Q)(xm),
-            name: null !== (am = null === (Xm = Pm.B.exec(nm)) || void 0 === Xm ? void 0 : Xm[1]) && void 0 !== am ? am : null,
-            gl: mm,
-            vertex: nm,
-            fragment: gm,
-            terrain: nx(nm),
+          const sD = {
+            id: (0, eD.E)(ED),
+            name: null !== (cD = null === (mD = eD.s.exec(TD)) || void 0 === mD ? void 0 : mD[1]) && void 0 !== cD ? cD : null,
+            gl: DD,
+            vertex: TD,
+            fragment: vD,
+            terrain: kE(TD),
             checked: !1,
             firstDraw: !1
           };
-          if (zm.set(xm, cm), Pm.S.push([xm, cm]), null !== cm.terrain) {
-            const xm = Om.map((xm => {
-              var Qm;
-              return null !== (Qm = mm.getShaderInfoLog(xm)) && void 0 !== Qm ? Qm : ""
-            })).filter((mm => "" !== mm.trim()));
-            xm.length > 0 && km(`program ${(0,Pm.U)(cm)} (${cm.terrain}) shader logs:\n${om(xm.join("\n"))}`)
+          if (UD.set(ED, sD), eD.H.push([ED, sD]), null !== sD.terrain) {
+            const ED = kD.map((ED => {
+              var aD;
+              return null !== (aD = DD.getShaderInfoLog(ED)) && void 0 !== aD ? aD : ""
+            })).filter((DD => "" !== DD.trim()));
+            ED.length > 0 && AD(`program ${(0,eD.M)(sD)} (${sD.terrain}) shader logs:\n${PD(ED.join("\n"))}`)
           }
-        }(this, Qm[0]), Xm
-      })), (0, im.j)(mm, "bufferData", (mm => function() {
-        for (var xm = arguments.length, Qm = new Array(xm), am = 0; am < xm; am++) Qm[am] = arguments[am];
-        const Xm = (0, im.i)(mm, this, Qm);
-        if (!Pm.M.inProbe) {
-          const mm = xx(this, Qm[0]);
-          if (mm) {
-            var Om, nm, gm;
-            const xm = "number" === typeof Qm[1] ? null : mx(Qm[1], null !== (Om = Qm[3]) && void 0 !== Om ? Om : 0, null !== (nm = Qm[4]) && void 0 !== nm ? nm : 0);
-            var Ym;
-            if (ax(mm, "number" === typeof Qm[1] ? Qm[1] : null !== (gm = null === xm || void 0 === xm ? void 0 : xm.length) && void 0 !== gm ? gm : 0), xm) null === (Ym = Pm.W.get(mm)) || void 0 === Ym || Ym.bytes.set(xm)
-          }
-        }
-        return Xm
-      })), (0, im.j)(mm, "bufferSubData", (mm => function() {
-        for (var xm = arguments.length, Qm = new Array(xm), am = 0; am < xm; am++) Qm[am] = arguments[am];
-        const Xm = (0, im.i)(mm, this, Qm);
-        if (!Pm.M.inProbe) {
-          var Om, nm;
-          const mm = xx(this, Qm[0]),
-            xm = mm ? Pm.W.get(mm) : void 0,
-            am = mx(Qm[2], null !== (Om = Qm[3]) && void 0 !== Om ? Om : 0, null !== (nm = Qm[4]) && void 0 !== nm ? nm : 0);
-          if (xm && am) {
-            const mm = Qm[1];
-            xm.bytes.set(am.subarray(0, Math.max(0, xm.bytes.length - mm)), mm), Ox("buffer", xm, mm, am.length)
+        }(this, aD[0]), mD
+      })), (0, fD.j)(DD, "bufferData", (DD => function() {
+        for (var ED = arguments.length, aD = new Array(ED), cD = 0; cD < ED; cD++) aD[cD] = arguments[cD];
+        const mD = (0, fD.g)(DD, this, aD);
+        if (!eD.D.inProbe) {
+          const DD = DE(this, aD[0]);
+          if (DD) {
+            var kD, TD, vD;
+            const ED = "number" === typeof aD[1] ? null : dD(aD[1], null !== (kD = aD[3]) && void 0 !== kD ? kD : 0, null !== (TD = aD[4]) && void 0 !== TD ? TD : 0);
+            var nD;
+            if (aE(DD, "number" === typeof aD[1] ? aD[1] : null !== (vD = null === ED || void 0 === ED ? void 0 : ED.length) && void 0 !== vD ? vD : 0), ED) null === (nD = eD.P.get(DD)) || void 0 === nD || nD.bytes.set(ED)
           }
         }
-        return Xm
-      })), xm && ((0, im.j)(mm, "copyBufferSubData", (mm => function() {
-        for (var xm = arguments.length, Qm = new Array(xm), am = 0; am < xm; am++) Qm[am] = arguments[am];
-        const Xm = (0, im.i)(mm, this, Qm);
-        if (!Pm.M.inProbe) {
-          const [mm, xm, am, Xm, Om] = Qm, nm = xx(this, mm), gm = xx(this, xm), Ym = nm ? Pm.W.get(nm) : void 0, cm = gm ? Pm.W.get(gm) : void 0;
-          cm && (Ym ? cm.bytes.set(Ym.bytes.slice(am, am + Om), Xm) : cm.missed++)
-        }
-        return Xm
-      })), (0, im.j)(mm, "texStorage2D", (mm => function() {
-        for (var xm = arguments.length, Qm = new Array(xm), am = 0; am < xm; am++) Qm[am] = arguments[am];
-        const Xm = (0, im.i)(mm, this, Qm),
-          [, , Om, nm, gm] = Qm;
-        if (!Pm.M.inProbe && (Om === Pm.i.RGBA32UI || Om === Pm.i.RGBA16UI)) {
-          const mm = this.getParameter(Pm.i.TEXTURE_BINDING_2D),
-            xm = Om === Pm.i.RGBA32UI ? 16 : 8;
-          mm && (Pm.J.set(mm, xm), ax(mm, nm * gm * xm, nm, gm, xm))
-        }
-        return Xm
-      })), (0, im.j)(mm, "texSubImage2D", (mm => function() {
-        for (var xm = arguments.length, Qm = new Array(xm), am = 0; am < xm; am++) Qm[am] = arguments[am];
-        const Xm = (0, im.i)(mm, this, Qm);
-        return !Pm.M.inProbe && Qm.length >= 9 && Qm[0] === Pm.i.TEXTURE_2D && 0 === Qm[1] && function(mm, xm) {
-          var Qm;
-          const am = mm.getParameter(Pm.i.TEXTURE_BINDING_2D),
-            Xm = am ? Pm.W.get(am) : void 0;
-          if (!Xm) return;
-          const [, , Om, nm, gm, Ym] = xm;
-          let cm = mx(xm[8], null !== (Qm = xm[9]) && void 0 !== Qm ? Qm : 0);
-          if (null === cm && "number" === typeof xm[8]) {
-            const Qm = xx(mm, Pm.i.PIXEL_UNPACK_BUFFER),
-              am = Qm ? Pm.W.get(Qm) : void 0;
-            cm = am ? am.bytes.subarray(xm[8]) : null
+        return mD
+      })), (0, fD.j)(DD, "bufferSubData", (DD => function() {
+        for (var ED = arguments.length, aD = new Array(ED), cD = 0; cD < ED; cD++) aD[cD] = arguments[cD];
+        const mD = (0, fD.g)(DD, this, aD);
+        if (!eD.D.inProbe) {
+          var kD, TD;
+          const DD = DE(this, aD[0]),
+            ED = DD ? eD.P.get(DD) : void 0,
+            cD = dD(aD[2], null !== (kD = aD[3]) && void 0 !== kD ? kD : 0, null !== (TD = aD[4]) && void 0 !== TD ? TD : 0);
+          if (ED && cD) {
+            const DD = aD[1];
+            ED.bytes.set(cD.subarray(0, Math.max(0, ED.bytes.length - DD)), DD), mE("buffer", ED, DD, cD.length)
           }
-          if (null === cm) return void Xm.missed++;
-          const Km = mm.getParameter(Pm.i.UNPACK_ROW_LENGTH) || gm,
-            ym = mm.getParameter(Pm.i.UNPACK_SKIP_ROWS),
-            em = mm.getParameter(Pm.i.UNPACK_SKIP_PIXELS),
-            Fm = Xm.texelBytes;
-          for (let bm = 0; bm < Ym; bm++) {
-            const mm = ((ym + bm) * Km + em) * Fm,
-              xm = ((nm + bm) * Xm.width + Om) * Fm;
-            Xm.bytes.set(cm.subarray(mm, mm + gm * Fm), xm)
+        }
+        return mD
+      })), ED && ((0, fD.j)(DD, "copyBufferSubData", (DD => function() {
+        for (var ED = arguments.length, aD = new Array(ED), cD = 0; cD < ED; cD++) aD[cD] = arguments[cD];
+        const mD = (0, fD.g)(DD, this, aD);
+        if (!eD.D.inProbe) {
+          const [DD, ED, cD, mD, kD] = aD, TD = DE(this, DD), vD = DE(this, ED), nD = TD ? eD.P.get(TD) : void 0, sD = vD ? eD.P.get(vD) : void 0;
+          sD && (nD ? sD.bytes.set(nD.bytes.slice(cD, cD + kD), mD) : sD.missed++)
+        }
+        return mD
+      })), (0, fD.j)(DD, "texStorage2D", (DD => function() {
+        for (var ED = arguments.length, aD = new Array(ED), cD = 0; cD < ED; cD++) aD[cD] = arguments[cD];
+        const mD = (0, fD.g)(DD, this, aD),
+          [, , kD, TD, vD] = aD;
+        if (!eD.D.inProbe && (kD === eD.g.RGBA32UI || kD === eD.g.RGBA16UI)) {
+          const DD = this.getParameter(eD.g.TEXTURE_BINDING_2D),
+            ED = kD === eD.g.RGBA32UI ? 16 : 8;
+          DD && (eD.C.set(DD, ED), aE(DD, TD * vD * ED, TD, vD, ED))
+        }
+        return mD
+      })), (0, fD.j)(DD, "texSubImage2D", (DD => function() {
+        for (var ED = arguments.length, aD = new Array(ED), cD = 0; cD < ED; cD++) aD[cD] = arguments[cD];
+        const mD = (0, fD.g)(DD, this, aD);
+        return !eD.D.inProbe && aD.length >= 9 && aD[0] === eD.g.TEXTURE_2D && 0 === aD[1] && function(DD, ED) {
+          var aD;
+          const cD = DD.getParameter(eD.g.TEXTURE_BINDING_2D),
+            mD = cD ? eD.P.get(cD) : void 0;
+          if (!mD) return;
+          const [, , kD, TD, vD, nD] = ED;
+          let sD = dD(ED[8], null !== (aD = ED[9]) && void 0 !== aD ? aD : 0);
+          if (null === sD && "number" === typeof ED[8]) {
+            const aD = DE(DD, eD.g.PIXEL_UNPACK_BUFFER),
+              cD = aD ? eD.P.get(aD) : void 0;
+            sD = cD ? cD.bytes.subarray(ED[8]) : null
           }
-          Ox("texture", Xm, (nm * Xm.width + Om) * Fm, gm * Ym * Fm)
-        }(this, Qm), Xm
-      })), (0, im.j)(mm, "copyTexSubImage2D", (mm => function() {
-        for (var xm = arguments.length, Qm = new Array(xm), am = 0; am < xm; am++) Qm[am] = arguments[am];
-        const Xm = Qm[0] === Pm.i.TEXTURE_2D ? this.getParameter(Pm.i.TEXTURE_BINDING_2D) : null,
-          Om = Xm ? Pm.W.get(Xm) : void 0;
-        return Om && Om.missed++, (0, im.i)(mm, this, Qm)
+          if (null === sD) return void mD.missed++;
+          const ID = DD.getParameter(eD.g.UNPACK_ROW_LENGTH) || vD,
+            uD = DD.getParameter(eD.g.UNPACK_SKIP_ROWS),
+            yD = DD.getParameter(eD.g.UNPACK_SKIP_PIXELS),
+            SD = mD.texelBytes;
+          for (let CD = 0; CD < nD; CD++) {
+            const DD = ((uD + CD) * ID + yD) * SD,
+              ED = ((TD + CD) * mD.width + kD) * SD;
+            mD.bytes.set(sD.subarray(DD, DD + vD * SD), ED)
+          }
+          mE("texture", mD, (TD * mD.width + kD) * SD, vD * nD * SD)
+        }(this, aD), mD
+      })), (0, fD.j)(DD, "copyTexSubImage2D", (DD => function() {
+        for (var ED = arguments.length, aD = new Array(ED), cD = 0; cD < ED; cD++) aD[cD] = arguments[cD];
+        const mD = aD[0] === eD.g.TEXTURE_2D ? this.getParameter(eD.g.TEXTURE_BINDING_2D) : null,
+          kD = mD ? eD.P.get(mD) : void 0;
+        return kD && kD.missed++, (0, fD.g)(DD, this, aD)
       })));
-      for (const Qm of ["drawArrays", "drawElements", "drawArraysInstanced", "drawElementsInstanced"])(0, im.j)(mm, Qm, (mm => function() {
-        for (var xm = arguments.length, am = new Array(xm), Xm = 0; Xm < xm; Xm++) am[Xm] = arguments[Xm];
-        const Om = (0, im.i)(mm, this, am);
-        return Pm.M.inProbe || Yx(this, Qm, am), Om
+      for (const aD of ["drawArrays", "drawElements", "drawArraysInstanced", "drawElementsInstanced"])(0, fD.j)(DD, aD, (DD => function() {
+        for (var ED = arguments.length, cD = new Array(ED), mD = 0; mD < ED; mD++) cD[mD] = arguments[mD];
+        const kD = (0, fD.g)(DD, this, cD);
+        return eD.D.inProbe || vE(this, aD, cD), kD
       }));
-      (0, im.j)(mm, "getExtension", (mm => function() {
-        for (var xm = arguments.length, Qm = new Array(xm), am = 0; am < xm; am++) Qm[am] = arguments[am];
-        const Xm = (0, im.i)(mm, this, Qm);
-        return Xm && "object" === typeof Xm && function(mm, xm, Qm) {
-          const am = {
+      (0, fD.j)(DD, "getExtension", (DD => function() {
+        for (var ED = arguments.length, aD = new Array(ED), cD = 0; cD < ED; cD++) aD[cD] = arguments[cD];
+        const mD = (0, fD.g)(DD, this, aD);
+        return mD && "object" === typeof mD && function(DD, ED, aD) {
+          const cD = {
             WEBGL_multi_draw: ["multiDrawArraysWEBGL", "multiDrawElementsWEBGL", "multiDrawArraysInstancedWEBGL", "multiDrawElementsInstancedWEBGL"],
             ANGLE_instanced_arrays: ["drawArraysInstancedANGLE", "drawElementsInstancedANGLE"]
           };
-          if (!(xm in am) || Qm.bloxdRenderDebug) return;
-          Qm.bloxdRenderDebug = !0;
-          for (const Xm of am[xm]) {
-            const xm = Qm[Xm];
-            "function" === typeof xm && (Qm[Xm] = function() {
-              for (var am = arguments.length, Om = new Array(am), nm = 0; nm < am; nm++) Om[nm] = arguments[nm];
-              const gm = (0, im.i)(xm, Qm, Om);
-              return Pm.M.inProbe || Yx(mm, Xm, Om), gm
+          if (!(ED in cD) || aD.bloxdRenderDebug) return;
+          aD.bloxdRenderDebug = !0;
+          for (const mD of cD[ED]) {
+            const ED = aD[mD];
+            "function" === typeof ED && (aD[mD] = function() {
+              for (var cD = arguments.length, kD = new Array(cD), TD = 0; TD < cD; TD++) kD[TD] = arguments[TD];
+              const vD = (0, fD.g)(ED, aD, kD);
+              return eD.D.inProbe || vE(DD, mD, kD), vD
             })
           }
-        }(this, Qm[0], Xm), Xm
+        }(this, aD[0], mD), mD
       }))
     }
 
-    function Ox(mm, xm, Qm, am) {
-      Rm[mm] += am, Hm < 32 && xm.bytes.length >= 1 << 20 && (Hm++, km(`upload ${mm} #${xm.id} +${Qm} ${am} B`))
+    function mE(DD, ED, aD, cD) {
+      ZD[DD] += cD, OD < 32 && ED.bytes.length >= 1 << 20 && (OD++, AD(`upload ${DD} #${ED.id} +${aD} ${cD} B`))
     }
 
-    function nx(mm) {
-      if (!mm.includes("decodeQuad")) return null;
-      return !/^\s*#version 300 es/.test(mm) || /in uvec3 _p2vs_location0\b/.test(mm) ? "inst" : "tex"
+    function kE(DD) {
+      if (!DD.includes("decodeQuad")) return null;
+      return !/^\s*#version 300 es/.test(DD) || /in uvec3 _p2vs_location0\b/.test(DD) ? "inst" : "tex"
     }
 
-    function gx(mm, xm, Qm) {
-      var am;
-      if (Qm.checked) return;
-      Qm.checked = !0;
-      const Xm = mm.getProgramParameter(xm, Pm.i.LINK_STATUS),
-        Om = (null !== (am = mm.getProgramInfoLog(xm)) && void 0 !== am ? am : "").trim();
-      var nm;
-      null === Qm.terrain && Xm || (Zm(`program ${(0,Pm.U)(Qm)} ${null!==(nm=Qm.terrain)&&void 0!==nm?nm:"other"} link ${Xm?"ok":"FAILED"}${Om?`: ${om(Om,300)}`:""}`), Om && km(`program ${(0,Pm.U)(Qm)} link log:\n${om(Om)}`))
+    function TE(DD, ED, aD) {
+      var cD;
+      if (aD.checked) return;
+      aD.checked = !0;
+      const mD = DD.getProgramParameter(ED, eD.g.LINK_STATUS),
+        kD = (null !== (cD = DD.getProgramInfoLog(ED)) && void 0 !== cD ? cD : "").trim();
+      var TD;
+      null === aD.terrain && mD || (MD(`program ${(0,eD.M)(aD)} ${null!==(TD=aD.terrain)&&void 0!==TD?TD:"other"} link ${mD?"ok":"FAILED"}${kD?`: ${PD(kD,300)}`:""}`), kD && AD(`program ${(0,eD.M)(aD)} link log:\n${PD(kD)}`))
     }
 
-    function Yx(mm, xm, Qm) {
-      var am;
-      const Xm = mm.getParameter(Pm.i.CURRENT_PROGRAM),
-        Om = Xm ? zm.get(Xm) : void 0;
-      if (!Xm || !Om) return;
-      const nm = null !== (am = Om.terrain) && void 0 !== am ? am : "other",
+    function vE(DD, ED, aD) {
+      var cD;
+      const mD = DD.getParameter(eD.g.CURRENT_PROGRAM),
+        kD = mD ? UD.get(mD) : void 0;
+      if (!mD || !kD) return;
+      const TD = null !== (cD = kD.terrain) && void 0 !== cD ? cD : "other",
         {
-          iy: gm,
-          instances: Ym
-        } = function(mm, xm) {
-          switch (mm) {
+          zy: vD,
+          instances: nD
+        } = function(DD, ED) {
+          switch (DD) {
             case "drawArrays":
               return {
-                iy: [
-                  [xm[1], xm[2]]
+                zy: [
+                  [ED[1], ED[2]]
                 ], instances: 1
               };
             case "drawArraysInstanced":
             case "drawArraysInstancedANGLE":
               return {
-                iy: [
-                  [xm[1], xm[2]]
-                ], instances: xm[3]
+                zy: [
+                  [ED[1], ED[2]]
+                ], instances: ED[3]
               };
             case "drawElements":
               return {
-                iy: [
-                  [0, xm[1]]
+                zy: [
+                  [0, ED[1]]
                 ], instances: 1
               };
             case "drawElementsInstanced":
             case "drawElementsInstancedANGLE":
               return {
-                iy: [
-                  [0, xm[1]]
-                ], instances: xm[4]
+                zy: [
+                  [0, ED[1]]
+                ], instances: ED[4]
               };
             case "multiDrawArraysWEBGL": {
-              const mm = xm[1],
-                Qm = xm[3],
-                am = xm[2],
-                Xm = xm[4],
-                Om = [];
-              for (let nm = 0; nm < xm[5]; nm++) Om.push([mm[am + nm], Qm[Xm + nm]]);
+              const DD = ED[1],
+                aD = ED[3],
+                cD = ED[2],
+                mD = ED[4],
+                kD = [];
+              for (let TD = 0; TD < ED[5]; TD++) kD.push([DD[cD + TD], aD[mD + TD]]);
               return {
-                iy: Om,
+                zy: kD,
                 instances: 1
               }
             }
             default:
               return {
-                iy: [], instances: 0
+                zy: [], instances: 0
               }
           }
-        }(xm, Qm),
-        cm = "inst" === Om.terrain ? Ym : gm.reduce(((mm, xm) => {
-          let [, Qm] = xm;
-          return mm + Qm
+        }(ED, aD),
+        sD = "inst" === kD.terrain ? nD : vD.reduce(((DD, ED) => {
+          let [, aD] = ED;
+          return DD + aD
         }), 0) / 6;
-      if (Cm[nm].draws++, Cm[nm].faces += cm, null === Om.terrain) return;
-      if (Pm.M.context = mm, !Om.firstDraw) {
-        Om.firstDraw = !0, gx(mm, Xm, Om), vx || (vx = !0, Zm(function(mm) {
-          var xm;
-          const Qm = mm.getParameter(Pm.i.DEPTH_FUNC),
-            am = {
+      if (gD[TD].draws++, gD[TD].faces += sD, null === kD.terrain) return;
+      if (eD.D.context = DD, !kD.firstDraw) {
+        kD.firstDraw = !0, TE(DD, mD, kD), nE || (nE = !0, MD(function(DD) {
+          var ED;
+          const aD = DD.getParameter(eD.g.DEPTH_FUNC),
+            cD = {
               513: "less",
               514: "equal",
               515: "lequal",
@@ -979,319 +979,319 @@ export const modules = {
               518: "gequal",
               519: "always"
             };
-          let Xm = "default framebuffer";
-          if ("DRAW_FRAMEBUFFER" in mm && mm.getParameter(Pm.i.DRAW_FRAMEBUFFER_BINDING)) {
-            const xm = mm;
-            Xm = xm.getFramebufferAttachmentParameter(Pm.i.DRAW_FRAMEBUFFER, Pm.i.DEPTH_ATTACHMENT, Pm.i.FRAMEBUFFER_ATTACHMENT_OBJECT_TYPE) ? `depth ${String(xm.getFramebufferAttachmentParameter(Pm.i.DRAW_FRAMEBUFFER,Pm.i.DEPTH_ATTACHMENT,Pm.i.FRAMEBUFFER_ATTACHMENT_DEPTH_SIZE))} bits type 0x${Number(xm.getFramebufferAttachmentParameter(Pm.i.DRAW_FRAMEBUFFER,Pm.i.DEPTH_ATTACHMENT,Pm.i.FRAMEBUFFER_ATTACHMENT_COMPONENT_TYPE)).toString(16)}` : "no depth attachment"
+          let mD = "default framebuffer";
+          if ("DRAW_FRAMEBUFFER" in DD && DD.getParameter(eD.g.DRAW_FRAMEBUFFER_BINDING)) {
+            const ED = DD;
+            mD = ED.getFramebufferAttachmentParameter(eD.g.DRAW_FRAMEBUFFER, eD.g.DEPTH_ATTACHMENT, eD.g.FRAMEBUFFER_ATTACHMENT_OBJECT_TYPE) ? `depth ${String(ED.getFramebufferAttachmentParameter(eD.g.DRAW_FRAMEBUFFER,eD.g.DEPTH_ATTACHMENT,eD.g.FRAMEBUFFER_ATTACHMENT_DEPTH_SIZE))} bits type 0x${Number(ED.getFramebufferAttachmentParameter(eD.g.DRAW_FRAMEBUFFER,eD.g.DEPTH_ATTACHMENT,eD.g.FRAMEBUFFER_ATTACHMENT_COMPONENT_TYPE)).toString(16)}` : "no depth attachment"
           }
-          const Om = mm.getParameter(Pm.i.DEPTH_CLEAR_VALUE);
-          return `depth ${null!==(xm=am[Qm])&&void 0!==xm?xm:`0x${Qm.toString(16)}`} clear ${Om}${516===Qm||518===Qm?" (reverse-Z)":""}, samples ${String(mm.getParameter(Pm.i.SAMPLES))}, ${Xm}`
-        }(mm)));
-        const Qm = mm.getError();
-        Qm !== Pm.i.NO_ERROR && Lm.gl < im.e && (Lm.gl++, Zm(`GL error 0x${Qm.toString(16)} after program ${(0,Pm.U)(Om)}'s first terrain draw (${xm})`))
+          const kD = DD.getParameter(eD.g.DEPTH_CLEAR_VALUE);
+          return `depth ${null!==(ED=cD[aD])&&void 0!==ED?ED:`0x${aD.toString(16)}`} clear ${kD}${516===aD||518===aD?" (reverse-Z)":""}, samples ${String(DD.getParameter(eD.g.SAMPLES))}, ${mD}`
+        }(DD)));
+        const aD = DD.getError();
+        aD !== eD.g.NO_ERROR && pD.gl < fD.b && (pD.gl++, MD(`GL error 0x${aD.toString(16)} after program ${(0,eD.M)(kD)}'s first terrain draw (${ED})`))
       }
-      const Km = Pm.M.pendingCheck;
-      null !== Km && (Km.terrainDraws++, Km.draws.length < im.h && Sm(mm, Xm, Om, xm, gm, Ym))
+      const ID = eD.D.pendingCheck;
+      null !== ID && (ID.terrainDraws++, ID.draws.length < fD.f && ND(DD, mD, kD, ED, vD, nD))
     }
-    let vx = !1;
-    const cx = new WeakSet;
-    var Kx = Qm(7614),
-      yx = Qm(8273);
-    const ex = ["maxStorageBuffersPerShaderStage", "maxStorageBufferBindingSize", "maxBufferSize", "maxUniformBufferBindingSize", "minUniformBufferOffsetAlignment", "maxTextureDimension2D", "maxTextureArrayLayers", "maxVertexBuffers", "maxVertexAttributes", "maxVertexBufferArrayStride", "maxBindGroups", "maxColorAttachmentBytesPerSample"];
-    let Fx = !1;
-    const bx = new WeakSet,
-      Vx = new WeakMap,
-      Dx = new WeakMap,
-      ux = {
+    let nE = !1;
+    const sE = new WeakSet;
+    var IE = aD(7659),
+      uE = aD(8284);
+    const yE = ["maxStorageBuffersPerShaderStage", "maxStorageBufferBindingSize", "maxBufferSize", "maxUniformBufferBindingSize", "minUniformBufferOffsetAlignment", "maxTextureDimension2D", "maxTextureArrayLayers", "maxVertexBuffers", "maxVertexAttributes", "maxVertexBufferArrayStride", "maxBindGroups", "maxColorAttachmentBytesPerSample"];
+    let SE = !1;
+    const CE = new WeakSet,
+      FE = new WeakMap,
+      jE = new WeakMap,
+      VE = {
         uncaptured: 0,
         compile: 0,
         rejected: 0
       };
-    let Px = 0,
-      tx = !1,
-      Jx = null,
-      Ax = {
+    let eE = 0,
+      bE = !1,
+      WE = null,
+      wE = {
         draws: 0,
         faces: 0
       };
 
-    function Zx(mm) {
-      const xm = globalThis[mm];
-      return null === xm || void 0 === xm ? void 0 : xm.prototype
+    function ME(DD) {
+      const ED = globalThis[DD];
+      return null === ED || void 0 === ED ? void 0 : ED.prototype
     }
 
-    function kx(mm) {
-      return mm && "function" === typeof mm[Symbol.iterator] ? [...mm].sort().join(" ") : ""
+    function AE(DD) {
+      return DD && "function" === typeof DD[Symbol.iterator] ? [...DD].sort().join(" ") : ""
     }
 
-    function ox(mm, xm) {
-      const Qm = null !== mm && void 0 !== mm ? mm : {},
-        am = null !== xm && void 0 !== xm ? xm : Object.keys(Object.getPrototypeOf(Qm)).concat(Object.keys(Qm));
-      return [...new Set(am)].filter((mm => "number" === typeof Qm[mm])).map((mm => `${mm} ${String(Qm[mm])}`)).join(", ")
+    function PE(DD, ED) {
+      const aD = null !== DD && void 0 !== DD ? DD : {},
+        cD = null !== ED && void 0 !== ED ? ED : Object.keys(Object.getPrototypeOf(aD)).concat(Object.keys(aD));
+      return [...new Set(cD)].filter((DD => "number" === typeof aD[DD])).map((DD => `${DD} ${String(aD[DD])}`)).join(", ")
     }
 
-    function Sx(mm, xm) {
-      var Qm;
-      const am = null !== (Qm = xm.vertex) && void 0 !== Qm ? Qm : {};
-      if (am.module && bx.has(am.module)) {
-        var Xm;
-        const Qm = String(null !== (Xm = am.entryPoint) && void 0 !== Xm ? Xm : "");
-        if (Qm.startsWith("vs_packed") && Vx.set(mm, Qm), !tx) {
-          var Om, nm, gm, Ym, cm;
-          tx = !0;
-          const mm = null !== (Om = xm.depthStencil) && void 0 !== Om ? Om : {},
-            am = null !== (nm = xm.multisample) && void 0 !== nm ? nm : {},
-            Xm = String(null !== (gm = mm.depthCompare) && void 0 !== gm ? gm : "");
-          Zm(`WebGPU terrain pipeline ${Qm}: depth ${String(null!==(Ym=mm.format)&&void 0!==Ym?Ym:"none")} ${Xm}${Xm.startsWith("greater")?" (reverse-Z)":""}, MSAA ${String(null!==(cm=am.count)&&void 0!==cm?cm:1)}`)
+    function NE(DD, ED) {
+      var aD;
+      const cD = null !== (aD = ED.vertex) && void 0 !== aD ? aD : {};
+      if (cD.module && CE.has(cD.module)) {
+        var mD;
+        const aD = String(null !== (mD = cD.entryPoint) && void 0 !== mD ? mD : "");
+        if (aD.startsWith("vs_packed") && FE.set(DD, aD), !bE) {
+          var kD, TD, vD, nD, sD;
+          bE = !0;
+          const DD = null !== (kD = ED.depthStencil) && void 0 !== kD ? kD : {},
+            cD = null !== (TD = ED.multisample) && void 0 !== TD ? TD : {},
+            mD = String(null !== (vD = DD.depthCompare) && void 0 !== vD ? vD : "");
+          MD(`WebGPU terrain pipeline ${aD}: depth ${String(null!==(nD=DD.format)&&void 0!==nD?nD:"none")} ${mD}${mD.startsWith("greater")?" (reverse-Z)":""}, MSAA ${String(null!==(sD=cD.count)&&void 0!==sD?sD:1)}`)
         }
       }
     }
 
-    function Tx(mm) {
-      (0, im.j)(mm, "setPipeline", (mm => function() {
-        for (var xm = arguments.length, Qm = new Array(xm), am = 0; am < xm; am++) Qm[am] = arguments[am];
-        return Dx.set(this, Qm[0]), (0, im.i)(mm, this, Qm)
+    function GE(DD) {
+      (0, fD.j)(DD, "setPipeline", (DD => function() {
+        for (var ED = arguments.length, aD = new Array(ED), cD = 0; cD < ED; cD++) aD[cD] = arguments[cD];
+        return jE.set(this, aD[0]), (0, fD.g)(DD, this, aD)
       }));
-      for (const xm of ["draw", "drawIndexed", "drawIndirect", "drawIndexedIndirect"])(0, im.j)(mm, xm, (mm => function() {
-        const Qm = Dx.get(this),
-          am = Qm ? Vx.get(Qm) : void 0;
-        for (var Xm = arguments.length, Om = new Array(Xm), nm = 0; nm < Xm; nm++) Om[nm] = arguments[nm];
-        return void 0 !== am && rx(xm, am, Om), (0, im.i)(mm, this, Om)
+      for (const ED of ["draw", "drawIndexed", "drawIndirect", "drawIndexedIndirect"])(0, fD.j)(DD, ED, (DD => function() {
+        const aD = jE.get(this),
+          cD = aD ? FE.get(aD) : void 0;
+        for (var mD = arguments.length, kD = new Array(mD), TD = 0; TD < mD; TD++) kD[TD] = arguments[TD];
+        return void 0 !== cD && tE(ED, cD, kD), (0, fD.g)(DD, this, kD)
       }))
     }
 
-    function rx(mm, xm, Qm) {
-      var am;
-      (Ax.draws++, "draw" === mm || "drawIndexed" === mm) && (Ax.faces += Qm[0] * (null !== (am = Qm[1]) && void 0 !== am ? am : 1) / 6);
-      if (null !== Jx && Jx.length < im.h) {
-        const am = ("draw" === mm ? ["vertices", "instances", "firstVertex", "firstInstance"] : "drawIndexed" === mm ? ["indices", "instances", "firstIndex", "baseVertex", "firstInstance"] : ["indirectOffset"]).map(((xm, am) => {
-          const Xm = mm.endsWith("Indirect") ? Qm[1] : Qm[am];
-          return `${xm} ${String(null!==Xm&&void 0!==Xm?Xm:"instances"===xm?1:0)}`
+    function tE(DD, ED, aD) {
+      var cD;
+      (wE.draws++, "draw" === DD || "drawIndexed" === DD) && (wE.faces += aD[0] * (null !== (cD = aD[1]) && void 0 !== cD ? cD : 1) / 6);
+      if (null !== WE && WE.length < fD.f) {
+        const cD = ("draw" === DD ? ["vertices", "instances", "firstVertex", "firstInstance"] : "drawIndexed" === DD ? ["indices", "instances", "firstIndex", "baseVertex", "firstInstance"] : ["indirectOffset"]).map(((ED, cD) => {
+          const mD = DD.endsWith("Indirect") ? aD[1] : aD[cD];
+          return `${ED} ${String(null!==mD&&void 0!==mD?mD:"instances"===ED?1:0)}`
         }));
-        Jx.push(`  ${xm} ${mm} ${am.join(" ")}`)
+        WE.push(`  ${ED} ${DD} ${cD.join(" ")}`)
       }
     }
 
-    function dx() {
-      if (Fx || "undefined" === typeof navigator || !("gpu" in navigator)) return;
-      Fx = !0, (0, im.j)(Zx("GPU"), "requestAdapter", (mm => function() {
-        for (var xm = arguments.length, Qm = new Array(xm), am = 0; am < xm; am++) Qm[am] = arguments[am];
-        return (0, im.i)(mm, this, Qm).then((mm => {
-          var xm;
-          mm ? function(mm) {
-            var xm;
-            const Qm = null !== (xm = mm.info) && void 0 !== xm ? xm : {};
-            Zm(`WebGPU adapter ${["vendor","architecture","device","description"].map((mm=>{var xm;return`${mm} "${String(null!==(xm=Qm[mm])&&void 0!==xm?xm:"")}"`})).join(" ")}${mm.isFallbackAdapter?" (fallback)":""}`), Zm(`WebGPU adapter features ${kx(mm.features)}`), Zm(`WebGPU adapter limits ${ox(mm.limits,ex)}`), km(`WebGPU adapter all limits ${ox(mm.limits,null)}`)
-          }(mm) : Zm(`WebGPU requestAdapter(${JSON.stringify(null!==(xm=Qm[0])&&void 0!==xm?xm:{})}) gave none`);
-          return mm
+    function KE() {
+      if (SE || "undefined" === typeof navigator || !("gpu" in navigator)) return;
+      SE = !0, (0, fD.j)(ME("GPU"), "requestAdapter", (DD => function() {
+        for (var ED = arguments.length, aD = new Array(ED), cD = 0; cD < ED; cD++) aD[cD] = arguments[cD];
+        return (0, fD.g)(DD, this, aD).then((DD => {
+          var ED;
+          DD ? function(DD) {
+            var ED;
+            const aD = null !== (ED = DD.info) && void 0 !== ED ? ED : {};
+            MD(`WebGPU adapter ${["vendor","architecture","device","description"].map((DD=>{var ED;return`${DD} "${String(null!==(ED=aD[DD])&&void 0!==ED?ED:"")}"`})).join(" ")}${DD.isFallbackAdapter?" (fallback)":""}`), MD(`WebGPU adapter features ${AE(DD.features)}`), MD(`WebGPU adapter limits ${PE(DD.limits,yE)}`), AD(`WebGPU adapter all limits ${PE(DD.limits,null)}`)
+          }(DD) : MD(`WebGPU requestAdapter(${JSON.stringify(null!==(ED=aD[0])&&void 0!==ED?ED:{})}) gave none`);
+          return DD
         }))
-      })), (0, im.j)(Zx("GPUAdapter"), "requestDevice", (mm => function() {
-        for (var xm = arguments.length, Qm = new Array(xm), am = 0; am < xm; am++) Qm[am] = arguments[am];
-        return (0, im.i)(mm, this, Qm).then((mm => (function(mm) {
-          Zm(`WebGPU device features ${kx(mm.features)}`), Zm(`WebGPU device limits ${ox(mm.limits,ex)}`), mm.addEventListener("uncapturederror", (mm => {
-            if (ux.uncaptured < im.e) {
-              var xm, Qm, am;
-              ux.uncaptured++;
-              const Xm = mm.error;
-              Zm(`WebGPU uncaptured ${null!==(xm=null===Xm||void 0===Xm||null===(Qm=Xm.constructor)||void 0===Qm?void 0:Qm.name)&&void 0!==xm?xm:"error"}: ${om(String(null!==(am=null===Xm||void 0===Xm?void 0:Xm.message)&&void 0!==am?am:""),600)}`)
+      })), (0, fD.j)(ME("GPUAdapter"), "requestDevice", (DD => function() {
+        for (var ED = arguments.length, aD = new Array(ED), cD = 0; cD < ED; cD++) aD[cD] = arguments[cD];
+        return (0, fD.g)(DD, this, aD).then((DD => (function(DD) {
+          MD(`WebGPU device features ${AE(DD.features)}`), MD(`WebGPU device limits ${PE(DD.limits,yE)}`), DD.addEventListener("uncapturederror", (DD => {
+            if (VE.uncaptured < fD.b) {
+              var ED, aD, cD;
+              VE.uncaptured++;
+              const mD = DD.error;
+              MD(`WebGPU uncaptured ${null!==(ED=null===mD||void 0===mD||null===(aD=mD.constructor)||void 0===aD?void 0:aD.name)&&void 0!==ED?ED:"error"}: ${PD(String(null!==(cD=null===mD||void 0===mD?void 0:mD.message)&&void 0!==cD?cD:""),600)}`)
             }
           }));
-          const xm = mm.lost;
-          null === xm || void 0 === xm || xm.then((mm => {
-            var xm;
-            Zm(`WebGPU device lost (${String(mm.reason)}): ${om(String(null!==(xm=mm.message)&&void 0!==xm?xm:""),600)}`)
+          const ED = DD.lost;
+          null === ED || void 0 === ED || ED.then((DD => {
+            var ED;
+            MD(`WebGPU device lost (${String(DD.reason)}): ${PD(String(null!==(ED=DD.message)&&void 0!==ED?ED:""),600)}`)
           }))
-        }(mm), mm)), (mm => {
-          throw Zm(`WebGPU requestDevice failed: ${String(mm)}`), mm
+        }(DD), DD)), (DD => {
+          throw MD(`WebGPU requestDevice failed: ${String(DD)}`), DD
         }))
       }));
-      const mm = Zx("GPUDevice");
-      (0, im.j)(mm, "createShaderModule", (mm => function() {
-        for (var xm, Qm, am = arguments.length, Xm = new Array(am), Om = 0; Om < am; Om++) Xm[Om] = arguments[Om];
-        const nm = (0, im.i)(mm, this, Xm);
-        return function(mm, xm) {
-          const Qm = xm.includes("decodeQuad");
-          Qm && bx.add(mm);
-          const am = mm.getCompilationInfo;
-          null === am || void 0 === am || am.call(mm).then((mm => {
-            if (0 === mm.messages.length && !Qm) return;
-            const xm = {};
-            for (const Qm of mm.messages) {
-              var am;
-              xm[String(Qm.type)] = (null !== (am = xm[String(Qm.type)]) && void 0 !== am ? am : 0) + 1
+      const DD = ME("GPUDevice");
+      (0, fD.j)(DD, "createShaderModule", (DD => function() {
+        for (var ED, aD, cD = arguments.length, mD = new Array(cD), kD = 0; kD < cD; kD++) mD[kD] = arguments[kD];
+        const TD = (0, fD.g)(DD, this, mD);
+        return function(DD, ED) {
+          const aD = ED.includes("decodeQuad");
+          aD && CE.add(DD);
+          const cD = DD.getCompilationInfo;
+          null === cD || void 0 === cD || cD.call(DD).then((DD => {
+            if (0 === DD.messages.length && !aD) return;
+            const ED = {};
+            for (const aD of DD.messages) {
+              var cD;
+              ED[String(aD.type)] = (null !== (cD = ED[String(aD.type)]) && void 0 !== cD ? cD : 0) + 1
             }
-            const Xm = mm.messages.map((mm => `${String(mm.type)} ${String(mm.lineNum)}:${String(mm.linePos)} ${String(mm.message)}`)).join("\n");
-            ux.compile < im.e && (ux.compile++, Zm(`WebGPU ${Qm?"terrain ":""}shader module compiled: ${JSON.stringify(xm)}${Xm?` first: ${om(Xm.split("\n")[0],300)}`:""}`)), Xm && km(`WebGPU shader module messages:\n${om(Xm)}`)
+            const mD = DD.messages.map((DD => `${String(DD.type)} ${String(DD.lineNum)}:${String(DD.linePos)} ${String(DD.message)}`)).join("\n");
+            VE.compile < fD.b && (VE.compile++, MD(`WebGPU ${aD?"terrain ":""}shader module compiled: ${JSON.stringify(ED)}${mD?` first: ${PD(mD.split("\n")[0],300)}`:""}`)), mD && AD(`WebGPU shader module messages:\n${PD(mD)}`)
           }))
-        }(nm, String(null !== (xm = (null !== (Qm = Xm[0]) && void 0 !== Qm ? Qm : {}).code) && void 0 !== xm ? xm : "")), nm
-      })), (0, im.j)(mm, "createRenderPipeline", (mm => function() {
-        for (var xm, Qm = arguments.length, am = new Array(Qm), Xm = 0; Xm < Qm; Xm++) am[Xm] = arguments[Xm];
-        const Om = (0, im.i)(mm, this, am);
-        return Sx(Om, null !== (xm = am[0]) && void 0 !== xm ? xm : {}), Om
-      })), (0, im.j)(mm, "createRenderPipelineAsync", (mm => function() {
-        for (var xm = arguments.length, Qm = new Array(xm), am = 0; am < xm; am++) Qm[am] = arguments[am];
-        return (0, im.i)(mm, this, Qm).then((mm => {
-          var xm;
-          return Sx(mm, null !== (xm = Qm[0]) && void 0 !== xm ? xm : {}), mm
-        }), (mm => {
-          var xm;
-          throw function(mm, xm) {
-            var Qm, am, Xm;
-            if (ux.rejected >= im.e) return;
-            ux.rejected++;
+        }(TD, String(null !== (ED = (null !== (aD = mD[0]) && void 0 !== aD ? aD : {}).code) && void 0 !== ED ? ED : "")), TD
+      })), (0, fD.j)(DD, "createRenderPipeline", (DD => function() {
+        for (var ED, aD = arguments.length, cD = new Array(aD), mD = 0; mD < aD; mD++) cD[mD] = arguments[mD];
+        const kD = (0, fD.g)(DD, this, cD);
+        return NE(kD, null !== (ED = cD[0]) && void 0 !== ED ? ED : {}), kD
+      })), (0, fD.j)(DD, "createRenderPipelineAsync", (DD => function() {
+        for (var ED = arguments.length, aD = new Array(ED), cD = 0; cD < ED; cD++) aD[cD] = arguments[cD];
+        return (0, fD.g)(DD, this, aD).then((DD => {
+          var ED;
+          return NE(DD, null !== (ED = aD[0]) && void 0 !== ED ? ED : {}), DD
+        }), (DD => {
+          var ED;
+          throw function(DD, ED) {
+            var aD, cD, mD;
+            if (VE.rejected >= fD.b) return;
+            VE.rejected++;
             const {
-              reason: Om,
-              message: nm
-            } = null !== xm && void 0 !== xm ? xm : {}, gm = String(null !== (Qm = (null !== (am = mm.vertex) && void 0 !== am ? am : {}).entryPoint) && void 0 !== Qm ? Qm : "");
-            Zm(`WebGPU pipeline "${String(null!==(Xm=mm.label)&&void 0!==Xm?Xm:"")}" ${gm} rejected (${String(null!==Om&&void 0!==Om?Om:"no reason")}): ${om(String(null!==nm&&void 0!==nm?nm:xm),600)}`)
-          }(null !== (xm = Qm[0]) && void 0 !== xm ? xm : {}, mm), mm
+              reason: kD,
+              message: TD
+            } = null !== ED && void 0 !== ED ? ED : {}, vD = String(null !== (aD = (null !== (cD = DD.vertex) && void 0 !== cD ? cD : {}).entryPoint) && void 0 !== aD ? aD : "");
+            MD(`WebGPU pipeline "${String(null!==(mD=DD.label)&&void 0!==mD?mD:"")}" ${vD} rejected (${String(null!==kD&&void 0!==kD?kD:"no reason")}): ${PD(String(null!==TD&&void 0!==TD?TD:ED),600)}`)
+          }(null !== (ED = aD[0]) && void 0 !== ED ? ED : {}, DD), DD
         }))
-      })), (0, im.j)(Zx("GPUCanvasContext"), "configure", (mm => function() {
-        for (var xm, Qm = arguments.length, am = new Array(Qm), Xm = 0; Xm < Qm; Xm++) am[Xm] = arguments[Xm];
-        const Om = null !== (xm = am[0]) && void 0 !== xm ? xm : {};
-        var nm, gm;
-        Px++ < 3 && Zm(`WebGPU canvas ${String(Om.format)} ${String(null!==(nm=Om.colorSpace)&&void 0!==nm?nm:"srgb")} alpha ${String(null!==(gm=Om.alphaMode)&&void 0!==gm?gm:"opaque")}`);
-        return (0, im.i)(mm, this, am)
-      })), Tx(Zx("GPURenderPassEncoder")), Tx(Zx("GPURenderBundleEncoder"))
+      })), (0, fD.j)(ME("GPUCanvasContext"), "configure", (DD => function() {
+        for (var ED, aD = arguments.length, cD = new Array(aD), mD = 0; mD < aD; mD++) cD[mD] = arguments[mD];
+        const kD = null !== (ED = cD[0]) && void 0 !== ED ? ED : {};
+        var TD, vD;
+        eE++ < 3 && MD(`WebGPU canvas ${String(kD.format)} ${String(null!==(TD=kD.colorSpace)&&void 0!==TD?TD:"srgb")} alpha ${String(null!==(vD=kD.alphaMode)&&void 0!==vD?vD:"opaque")}`);
+        return (0, fD.g)(DD, this, cD)
+      })), GE(ME("GPURenderPassEncoder")), GE(ME("GPURenderBundleEncoder"))
     }
-    const sx = 1e4,
-      Gx = 6e4,
-      fx = 5e3,
-      hx = 3e3,
-      Ux = 100;
-    let Nx = null,
-      wx = !1,
-      Ix = {
-        ...Kx.d
+    const HE = 1e4,
+      QE = 6e4,
+      rE = 5e3,
+      qE = 3e3,
+      BE = 100;
+    let JE = null,
+      RE = !1,
+      XE = {
+        ...IE.e
       },
-      Ex = !1,
-      Bx = null,
-      px = 0,
-      lx = () => {};
-    const Mx = new Promise((mm => {
-      lx = mm
+      oE = !1,
+      LE = null,
+      xE = 0,
+      iE = () => {};
+    const zE = new Promise((DD => {
+      iE = DD
     }));
 
-    function ix() {
-      var mm;
-      wx || (wx = !0, Ix = Object.assign(window.bloxdRenderDebug ??= {
-        ...Kx.d
+    function fE() {
+      var DD;
+      RE || (RE = !0, XE = Object.assign(window.bloxdRenderDebug ??= {
+        ...IE.e
       }, {
-        faceCull: "0" === (0, Om.k)("faceCull") ? "0" : "1",
-        adrenoProbe: null !== (mm = (0, Om.k)("adrenoProbe")) && void 0 !== mm ? mm : ""
-      }), Zm("quality steps off while the topic is on (util/weakGpu.ts): no stepped MSAA or scale, no weak-GPU tier"), Wm || "undefined" === typeof window || (Wm = !0, "undefined" !== typeof WebGL2RenderingContext && Xx(WebGL2RenderingContext.prototype, !0), "undefined" !== typeof WebGLRenderingContext && Xx(WebGLRenderingContext.prototype, !1)), dx(), (0, Om.e)("renderProbe", (() => {
-        Cx("console")
-      })), zx(), setInterval(Hx, fx))
+        faceCull: "0" === (0, kD.l)("faceCull") ? "0" : "1",
+        adrenoProbe: null !== (DD = (0, kD.l)("adrenoProbe")) && void 0 !== DD ? DD : ""
+      }), MD("quality steps off while the topic is on (util/weakGpu.ts): no stepped MSAA or scale, no weak-GPU tier"), lD || "undefined" === typeof window || (lD = !0, "undefined" !== typeof WebGL2RenderingContext && cE(WebGL2RenderingContext.prototype, !0), "undefined" !== typeof WebGLRenderingContext && cE(WebGLRenderingContext.prototype, !1)), KE(), (0, kD.b)("renderProbe", (() => {
+        gE("console")
+      })), UE(), setInterval(OE, rE))
     }
 
-    function Wx(mm) {
-      var xm, Qm;
-      ix(), Nx = null !== (xm = null === mm || void 0 === mm ? void 0 : mm.backend) && void 0 !== xm ? xm : null;
-      const am = `, renderer param ${null!==(Qm=(0,Om.k)("renderer"))&&void 0!==Qm?Qm:"none"}, faceCull ${"0"===Ix.faceCull?"off (whole parts)":"on"}, adrenoProbe ${Ix.adrenoProbe||"none"}`;
-      Zm(`${(0,yx.d)(mm)}${null===mm?"":am}`)
+    function lE(DD) {
+      var ED, aD;
+      fE(), JE = null !== (ED = null === DD || void 0 === DD ? void 0 : DD.backend) && void 0 !== ED ? ED : null;
+      const cD = `, renderer param ${null!==(aD=(0,kD.l)("renderer"))&&void 0!==aD?aD:"none"}, faceCull ${"0"===XE.faceCull?"off (whole parts)":"on"}, adrenoProbe ${XE.adrenoProbe||"none"}`;
+      MD(`${(0,uE.c)(DD)}${null===DD?"":cD}`)
     }
 
-    function jx() {
-      const mm = performance.now(),
-        xm = qx(Mx, sx, Gx).then((xm => Cx(`${Math.round((performance.now()-mm)/1e3)} s after playable${xm?"":", no terrain drawn yet"}`)));
-      (0, Xm.e)(Zm, (async () => {
-        await xm, await Bx
+    function hE() {
+      const DD = performance.now(),
+        ED = YE(zE, HE, QE).then((ED => gE(`${Math.round((performance.now()-DD)/1e3)} s after playable${ED?"":", no terrain drawn yet"}`)));
+      (0, mD.b)(MD, (async () => {
+        await ED, await LE
       }))
     }
-    async function qx(mm, xm, Qm) {
-      const Xm = (0, am.d)(Qm).then((() => !1));
-      return await (0, am.d)(xm), Promise.race([mm.then((() => !0)), Xm])
+    async function YE(DD, ED, aD) {
+      const mD = (0, cD.e)(aD).then((() => !1));
+      return await (0, cD.e)(ED), Promise.race([DD.then((() => !0)), mD])
     }
 
-    function zx() {
+    function UE() {
       requestAnimationFrame((() => {
-        px++, zx()
+        xE++, UE()
       }))
     }
 
-    function Lx() {
-      var mm, xm, Qm;
-      if (Ex) return;
-      (Ex = !0, Zm(`renderer caps ${null!==(mm=Ix.caps)&&void 0!==mm?mm:"(not noted)"}; terrain fetch ${null!==(xm=Ix.fetch)&&void 0!==xm?xm:"(not noted)"}`), Ix.adrenoProbe) && Zm(`adrenoProbe ${Ix.adrenoProbe} asked; in force (storage fetch only): ${null!==(Qm=Ix.probe)&&void 0!==Qm?Qm:"(not noted)"}`);
-      const am = Pm.M.context;
-      if (am) {
-        for (const mm of function(mm) {
-            var xm;
-            const Qm = [],
-              am = mm.getExtension("WEBGL_debug_renderer_info"),
-              Xm = am ? mm.getParameter(am.UNMASKED_VENDOR_WEBGL) : "(masked)",
-              Om = am ? mm.getParameter(am.UNMASKED_RENDERER_WEBGL) : "(masked)";
-            Qm.push(`GL ${String(mm.getParameter(mm.VERSION))} | ${String(mm.getParameter(mm.SHADING_LANGUAGE_VERSION))} | ${String(mm.getParameter(mm.VENDOR))} / ${String(mm.getParameter(mm.RENDERER))}`), Qm.push(`GL unmasked ${Xm} / ${Om}`);
-            const nm = [
-              ["MAX_TEXTURE_SIZE", mm.MAX_TEXTURE_SIZE],
-              ["MAX_VERTEX_ATTRIBS", mm.MAX_VERTEX_ATTRIBS],
-              ["MAX_VERTEX_UNIFORM_VECTORS", mm.MAX_VERTEX_UNIFORM_VECTORS],
-              ["MAX_VERTEX_TEXTURE_IMAGE_UNITS", mm.MAX_VERTEX_TEXTURE_IMAGE_UNITS],
-              ["MAX_COMBINED_TEXTURE_IMAGE_UNITS", mm.MAX_COMBINED_TEXTURE_IMAGE_UNITS],
-              ["MAX_VARYING_VECTORS", mm.MAX_VARYING_VECTORS],
-              ["MAX_RENDERBUFFER_SIZE", mm.MAX_RENDERBUFFER_SIZE]
+    function pE() {
+      var DD, ED, aD;
+      if (oE) return;
+      (oE = !0, MD(`renderer caps ${null!==(DD=XE.caps)&&void 0!==DD?DD:"(not noted)"}; terrain fetch ${null!==(ED=XE.fetch)&&void 0!==ED?ED:"(not noted)"}`), XE.adrenoProbe) && MD(`adrenoProbe ${XE.adrenoProbe} asked; in force (storage fetch only): ${null!==(aD=XE.probe)&&void 0!==aD?aD:"(not noted)"}`);
+      const cD = eD.D.context;
+      if (cD) {
+        for (const DD of function(DD) {
+            var ED;
+            const aD = [],
+              cD = DD.getExtension("WEBGL_debug_renderer_info"),
+              mD = cD ? DD.getParameter(cD.UNMASKED_VENDOR_WEBGL) : "(masked)",
+              kD = cD ? DD.getParameter(cD.UNMASKED_RENDERER_WEBGL) : "(masked)";
+            aD.push(`GL ${String(DD.getParameter(DD.VERSION))} | ${String(DD.getParameter(DD.SHADING_LANGUAGE_VERSION))} | ${String(DD.getParameter(DD.VENDOR))} / ${String(DD.getParameter(DD.RENDERER))}`), aD.push(`GL unmasked ${mD} / ${kD}`);
+            const TD = [
+              ["MAX_TEXTURE_SIZE", DD.MAX_TEXTURE_SIZE],
+              ["MAX_VERTEX_ATTRIBS", DD.MAX_VERTEX_ATTRIBS],
+              ["MAX_VERTEX_UNIFORM_VECTORS", DD.MAX_VERTEX_UNIFORM_VECTORS],
+              ["MAX_VERTEX_TEXTURE_IMAGE_UNITS", DD.MAX_VERTEX_TEXTURE_IMAGE_UNITS],
+              ["MAX_COMBINED_TEXTURE_IMAGE_UNITS", DD.MAX_COMBINED_TEXTURE_IMAGE_UNITS],
+              ["MAX_VARYING_VECTORS", DD.MAX_VARYING_VECTORS],
+              ["MAX_RENDERBUFFER_SIZE", DD.MAX_RENDERBUFFER_SIZE]
             ];
-            "MAX_UNIFORM_BLOCK_SIZE" in mm && nm.push(["MAX_UNIFORM_BLOCK_SIZE", mm.MAX_UNIFORM_BLOCK_SIZE], ["MAX_VERTEX_UNIFORM_BLOCKS", mm.MAX_VERTEX_UNIFORM_BLOCKS], ["MAX_SAMPLES", mm.MAX_SAMPLES], ["MAX_TRANSFORM_FEEDBACK_INTERLEAVED_COMPONENTS", mm.MAX_TRANSFORM_FEEDBACK_INTERLEAVED_COMPONENTS]), Qm.push(`GL limits ${nm.map((xm=>{let[Qm,am]=xm;return`${Qm} ${String(mm.getParameter(am))}`})).join(", ")}`);
-            const gm = (xm, Qm) => {
-              const am = mm.getShaderPrecisionFormat(xm, mm.HIGH_FLOAT),
-                Xm = mm.getShaderPrecisionFormat(xm, mm.HIGH_INT);
-              return `${Qm} highp float ${am?`${am.rangeMin}/${am.rangeMax}/${am.precision}`:"?"} int ${Xm?`${Xm.rangeMin}/${Xm.rangeMax}/${Xm.precision}`:"?"}`
+            "MAX_UNIFORM_BLOCK_SIZE" in DD && TD.push(["MAX_UNIFORM_BLOCK_SIZE", DD.MAX_UNIFORM_BLOCK_SIZE], ["MAX_VERTEX_UNIFORM_BLOCKS", DD.MAX_VERTEX_UNIFORM_BLOCKS], ["MAX_SAMPLES", DD.MAX_SAMPLES], ["MAX_TRANSFORM_FEEDBACK_INTERLEAVED_COMPONENTS", DD.MAX_TRANSFORM_FEEDBACK_INTERLEAVED_COMPONENTS]), aD.push(`GL limits ${TD.map((ED=>{let[aD,cD]=ED;return`${aD} ${String(DD.getParameter(cD))}`})).join(", ")}`);
+            const vD = (ED, aD) => {
+              const cD = DD.getShaderPrecisionFormat(ED, DD.HIGH_FLOAT),
+                mD = DD.getShaderPrecisionFormat(ED, DD.HIGH_INT);
+              return `${aD} highp float ${cD?`${cD.rangeMin}/${cD.rangeMax}/${cD.precision}`:"?"} int ${mD?`${mD.rangeMin}/${mD.rangeMax}/${mD.precision}`:"?"}`
             };
-            Qm.push(`GL precision ${gm(mm.VERTEX_SHADER,"VS")}, ${gm(mm.FRAGMENT_SHADER,"FS")}`);
-            const Ym = mm.getContextAttributes();
-            return Qm.push(`GL context ${JSON.stringify(Ym)} drawingBuffer ${mm.drawingBufferWidth}x${mm.drawingBufferHeight}${"drawingBufferFormat"in mm?` format 0x${Number(mm.drawingBufferFormat).toString(16)}`:""}${"drawingBufferColorSpace"in mm?` ${String(mm.drawingBufferColorSpace)}`:""}`), Qm.push(`GL extensions ${(null!==(xm=mm.getSupportedExtensions())&&void 0!==xm?xm:[]).join(" ")}`), Qm
-          }(am)) Zm(mm);
+            aD.push(`GL precision ${vD(DD.VERTEX_SHADER,"VS")}, ${vD(DD.FRAGMENT_SHADER,"FS")}`);
+            const nD = DD.getContextAttributes();
+            return aD.push(`GL context ${JSON.stringify(nD)} drawingBuffer ${DD.drawingBufferWidth}x${DD.drawingBufferHeight}${"drawingBufferFormat"in DD?` format 0x${Number(DD.drawingBufferFormat).toString(16)}`:""}${"drawingBufferColorSpace"in DD?` ${String(DD.drawingBufferColorSpace)}`:""}`), aD.push(`GL extensions ${(null!==(ED=DD.getSupportedExtensions())&&void 0!==ED?ED:[]).join(" ")}`), aD
+          }(cD)) MD(DD);
         ! function() {
-          if (!Pm.M.context) return;
-          let mm = 0,
-            xm = 0;
-          for (const [Qm, am] of Pm.S) !am.gl.isContextLost() && am.gl.isProgram(Qm) && (xm++, gx(am.gl, Qm, am), null !== am.terrain && mm++);
-          Zm(`programs: ${xm} live of ${Pm.S.length} linked, ${mm} packed terrain; CPU page copies ${Math.round(Pm.M.shadowBytes/1048576)} MiB (${Pm.M.uncopied} over budget)`)
+          if (!eD.D.context) return;
+          let DD = 0,
+            ED = 0;
+          for (const [aD, cD] of eD.H) !cD.gl.isContextLost() && cD.gl.isProgram(aD) && (ED++, TE(cD.gl, aD, cD), null !== cD.terrain && DD++);
+          MD(`programs: ${ED} live of ${eD.H.length} linked, ${DD} packed terrain; CPU page copies ${Math.round(eD.D.shadowBytes/1048576)} MiB (${eD.D.uncopied} over budget)`)
         }()
       }
     }
 
-    function Cx(mm) {
-      return Bx ??= async function(mm) {
-        Lx(), "webgpu" === Nx ? (Rx(), "1" === Ix.slotCheck && Zm("slot check: the last request is still unanswered, so the next answer reads the slots as they were then"), Ix.slotCheck = "1", await
-          function(mm) {
-            if (null !== Jx) return Promise.resolve();
-            const xm = [];
-            return Jx = xm, new Promise((Qm => {
+    function gE(DD) {
+      return LE ??= async function(DD) {
+        pE(), "webgpu" === JE ? (ZE(), "1" === XE.slotCheck && MD("slot check: the last request is still unanswered, so the next answer reads the slots as they were then"), XE.slotCheck = "1", await
+          function(DD) {
+            if (null !== WE) return Promise.resolve();
+            const ED = [];
+            return WE = ED, new Promise((aD => {
               setTimeout((() => {
-                Jx = null, Zm(`WebGPU draw ranges (${mm}): ${xm.length} terrain draws recorded in a second (first ${im.h}; bundles replay without new ones)`);
-                for (const mm of xm) Zm(mm);
-                Qm()
+                WE = null, MD(`WebGPU draw ranges (${DD}): ${ED.length} terrain draws recorded in a second (first ${fD.f}; bundles replay without new ones)`);
+                for (const DD of ED) MD(DD);
+                aD()
               }), 1e3)
             }))
-          }(mm), await async function() {
-            if (await (0, Kx.h)(Ix, "slotCheck", ["1"], hx, Ux), "1" === Ix.slotCheck) return void Zm(`slot check: no answer in ${hx} ms (only the storage fetch has one; a later answer logs on its own)`);
-            Rx()
-          }()) : await Mm(mm);
-        Zm(`check (${mm}) done: bloxdDebug.save() downloads it all`)
-      }(mm).catch((xm => {
-        Zm(`check (${mm}) failed: ${String(xm)}`)
+          }(DD), await async function() {
+            if (await (0, IE.m)(XE, "slotCheck", ["1"], qE, BE), "1" === XE.slotCheck) return void MD(`slot check: no answer in ${qE} ms (only the storage fetch has one; a later answer logs on its own)`);
+            ZE()
+          }()) : await zD(DD);
+        MD(`check (${DD}) done: bloxdDebug.save() downloads it all`)
+      }(DD).catch((ED => {
+        MD(`check (${DD}) failed: ${String(ED)}`)
       })).finally((() => {
-        Bx = null
-      })), Bx
+        LE = null
+      })), LE
     }
 
-    function Rx() {
-      void 0 !== Ix.slotCheck && "1" !== Ix.slotCheck && (Zm(Ix.slotCheck), delete Ix.slotCheck)
+    function ZE() {
+      void 0 !== XE.slotCheck && "1" !== XE.slotCheck && (MD(XE.slotCheck), delete XE.slotCheck)
     }
 
-    function Hx() {
-      const mm = mm => px ? (mm / px).toFixed(1) : "0",
-        xm = function() {
-          const mm = Ax;
-          return Ax = {
+    function OE() {
+      const DD = DD => xE ? (DD / xE).toFixed(1) : "0",
+        ED = function() {
+          const DD = wE;
+          return wE = {
             draws: 0,
             faces: 0
-          }, mm
+          }, DD
         }(),
-        Qm = function() {
-          const mm = Cm;
-          return Cm = {
+        aD = function() {
+          const DD = gD;
+          return gD = {
             inst: {
               draws: 0,
               faces: 0
@@ -1304,44 +1304,44 @@ export const modules = {
               draws: 0,
               faces: 0
             }
-          }, mm
+          }, DD
         }(),
-        am = function() {
-          const mm = Rm;
-          return Rm = {
+        cD = function() {
+          const DD = ZD;
+          return ZD = {
             buffer: 0,
             texture: 0
-          }, mm
+          }, DD
         }();
-      Rx(), ("webgpu" === Nx ? xm.draws : Qm.inst.draws + Qm.tex.draws) > 0 && lx();
-      const Xm = "webgpu" === Nx ? [`terrain ${mm(xm.draws)} draws ${mm(xm.faces)} faces a frame (bundles' replays uncounted)`] : ["inst", "tex", "other"].filter((mm => Qm[mm].draws > 0)).map((xm => `${xm} ${mm(Qm[xm].draws)} draws ${mm(Qm[xm].faces)} faces a frame`));
-      Zm(`${px} frames: ${Xm.join(", ")||"no draws"}; uploaded ${Math.round(am.buffer/1024)} KiB to buffers, ${Math.round(am.texture/1024)} KiB to data textures`), px = 0
+      ZE(), ("webgpu" === JE ? ED.draws : aD.inst.draws + aD.tex.draws) > 0 && iE();
+      const mD = "webgpu" === JE ? [`terrain ${DD(ED.draws)} draws ${DD(ED.faces)} faces a frame (bundles' replays uncounted)`] : ["inst", "tex", "other"].filter((DD => aD[DD].draws > 0)).map((ED => `${ED} ${DD(aD[ED].draws)} draws ${DD(aD[ED].faces)} faces a frame`));
+      MD(`${xE} frames: ${mD.join(", ")||"no draws"}; uploaded ${Math.round(cD.buffer/1024)} KiB to buffers, ${Math.round(cD.texture/1024)} KiB to data textures`), xE = 0
     }
   },
-  8256: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      B: () => Dm,
-      D: () => nm,
-      H: () => bm,
-      J: () => Jm,
-      M: () => Am,
-      Q: () => om,
-      S: () => Pm,
-      T: () => Om,
-      U: () => um,
-      W: () => tm,
-      b: () => Ym,
-      c: () => cm,
-      e: () => Km,
-      i: () => am,
-      m: () => Vm,
-      o: () => gm,
-      p: () => ym,
-      q: () => em,
-      u: () => Xm,
-      y: () => Fm
+  8272: (DD, ED, aD) => {
+    aD.d(ED, {
+      C: () => WD,
+      D: () => wD,
+      E: () => PD,
+      H: () => eD,
+      L: () => kD,
+      M: () => VD,
+      P: () => bD,
+      b: () => nD,
+      c: () => sD,
+      d: () => ID,
+      g: () => cD,
+      h: () => FD,
+      i: () => vD,
+      l: () => uD,
+      n: () => yD,
+      o: () => mD,
+      p: () => SD,
+      s: () => jD,
+      v: () => TD,
+      z: () => CD
     });
-    const am = {
+    const cD = {
         NO_ERROR: 0,
         POINTS: 0,
         ARRAY_BUFFER: 34962,
@@ -1421,82 +1421,82 @@ export const modules = {
         FLOAT_MAT3: 35675,
         FLOAT_MAT4: 35676
       },
-      Xm = "_vs2fs_location0";
+      mD = "_vs2fs_location0";
 
-    function Om(mm) {
-      return mm.replace(`\nvec3 ${Xm} = vec3(0);\n`, `\nout vec3 ${Xm};\n`)
+    function kD(DD) {
+      return DD.replace(`\nvec3 ${mD} = vec3(0);\n`, `\nout vec3 ${mD};\n`)
     }
-    const nm = 0,
-      gm = 4,
-      Ym = 6,
-      cm = [0, 1, 2, 0, 2, 3],
-      Km = 2048,
-      ym = 4,
-      em = 256,
-      Fm = 64,
-      bm = 268435456,
-      Vm = 65536,
-      Dm = /^#version [^\n]*\/\/ program (\S+)$/m;
+    const TD = 0,
+      vD = 4,
+      nD = 6,
+      sD = [0, 1, 2, 0, 2, 3],
+      ID = 2048,
+      uD = 4,
+      yD = 256,
+      SD = 64,
+      CD = 268435456,
+      FD = 65536,
+      jD = /^#version [^\n]*\/\/ program (\S+)$/m;
 
-    function um(mm) {
-      return null === mm.name ? `#${mm.id}` : `#${mm.id} ${mm.name}`
+    function VD(DD) {
+      return null === DD.name ? `#${DD.id}` : `#${DD.id} ${DD.name}`
     }
-    const Pm = [],
-      tm = new WeakMap,
-      Jm = new WeakMap,
-      Am = {
+    const eD = [],
+      bD = new WeakMap,
+      WD = new WeakMap,
+      wD = {
         context: null,
         inProbe: !1,
         pendingCheck: null,
         shadowBytes: 0,
         uncopied: 0
       };
-    let Zm = 1;
-    const km = new WeakMap;
+    let MD = 1;
+    const AD = new WeakMap;
 
-    function om(mm) {
-      if (null === mm) return 0;
-      let xm = km.get(mm);
-      return void 0 === xm && (xm = Zm++, km.set(mm, xm)), xm
+    function PD(DD) {
+      if (null === DD) return 0;
+      let ED = AD.get(DD);
+      return void 0 === ED && (ED = MD++, AD.set(DD, ED)), ED
     }
   },
-  8262: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => Xm,
-      h: () => Om,
-      i: () => nm,
-      j: () => gm
+  8277: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => mD,
+      f: () => kD,
+      g: () => TD,
+      j: () => vD
     });
-    var am = Qm(8265);
-    const Xm = 20,
-      Om = 24,
-      nm = Reflect.apply;
+    var cD = aD(8279);
+    const mD = 20,
+      kD = 24,
+      TD = Reflect.apply;
 
-    function gm(mm, xm, Qm) {
-      if (!mm) return;
-      const Xm = mm[xm];
-      if ("function" === typeof Xm) {
-        const Om = Qm(Xm);
-        mm[xm] = Om, (0, am.m)(Om, Xm)
+    function vD(DD, ED, aD) {
+      if (!DD) return;
+      const mD = DD[ED];
+      if ("function" === typeof mD) {
+        const kD = aD(mD);
+        DD[ED] = kD, (0, cD.l)(kD, mD)
       }
     }
   },
-  8273: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => Xm
+  8284: (DD, ED, aD) => {
+    aD.d(ED, {
+      c: () => mD
     });
-    var am = Qm(6586);
+    var cD = aD(6582);
 
-    function Xm(mm) {
-      var xm;
-      let Qm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : (0, am.h)();
-      if (null === mm) return "backend: none picked (no renderer build)";
-      const Xm = mm.adapter ? `${mm.adapter.vendor}/${mm.adapter.architecture}` : "none",
-        Om = null !== (xm = mm.featureLevel) && void 0 !== xm ? xm : mm.adapter ? "core" : "none",
-        nm = null === Qm ? "" : `, android_compat_webgpu_v1 ${Qm}`;
-      return `backend ${mm.backend}: reason ${mm.reason}, source ${mm.source}, adapter ${Xm}, featureLevel ${Om}${nm}`
+    function mD(DD) {
+      var ED;
+      let aD = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : (0, cD.g)();
+      if (null === DD) return "backend: none picked (no renderer build)";
+      const mD = DD.adapter ? `${DD.adapter.vendor}/${DD.adapter.architecture}` : "none",
+        kD = null !== (ED = DD.featureLevel) && void 0 !== ED ? ED : DD.adapter ? "core" : "none",
+        TD = null === aD ? "" : `, android_compat_webgpu_v1 ${aD}`;
+      return `backend ${DD.backend}: reason ${DD.reason}, source ${DD.source}, adapter ${mD}, featureLevel ${kD}${TD}`
     }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

@@ -1,44 +1,44 @@
 export const id = 273;
 export const ids = [273, 274];
 export const modules = {
-  39388: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      logProfilePictureLayerFailure: () => Om
+  39709: (DD, ED, aD) => {
+    aD.r(ED), aD.d(ED, {
+      logProfilePictureLayerFailure: () => kD
     });
-    var am = Qm(1595),
-      Xm = Qm(39396);
+    var cD = aD(1665),
+      mD = aD(39712);
 
-    function Om(mm, xm, Qm, Om) {
-      (0, am.logClientLineFromEveryPage)("profile picture layer failed to load", {
+    function kD(DD, ED, aD, kD) {
+      (0, cD.logClientLineFromEveryPage)("profile picture layer failed to load", {
         site: "profilePicture",
-        layer: mm,
-        src: xm,
-        outcome: Qm,
-        failures: String(Om),
-        ...(0, Xm.deviceLogFields)()
+        layer: DD,
+        src: ED,
+        outcome: aD,
+        failures: String(kD),
+        ...(0, mD.deviceLogFields)()
       })
     }
   },
-  39396: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      deviceLogFields: () => nm
+  39712: (DD, ED, aD) => {
+    aD.r(ED), aD.d(ED, {
+      deviceLogFields: () => TD
     });
-    var am = Qm(3256),
-      Xm = Qm(941);
+    var cD = aD(3295),
+      mD = aD(925);
 
-    function Om(mm) {
-      return "number" === typeof mm && Number.isFinite(mm) && mm > 0 ? String(mm) : "unknown"
+    function kD(DD) {
+      return "number" === typeof DD && Number.isFinite(DD) && DD > 0 ? String(DD) : "unknown"
     }
 
-    function nm() {
-      var mm;
+    function TD() {
+      var DD;
       return {
-        gpu: null !== (mm = (0, Xm.C)()) && void 0 !== mm ? mm : "unknown",
-        deviceMemory: Om((0, am.y)()),
-        cores: Om(navigator.hardwareConcurrency)
+        gpu: null !== (DD = (0, mD.w)()) && void 0 !== DD ? DD : "unknown",
+        deviceMemory: kD((0, cD.w)()),
+        cores: kD(navigator.hardwareConcurrency)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

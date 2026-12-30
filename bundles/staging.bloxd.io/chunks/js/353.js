@@ -1,72 +1,72 @@
 export const id = 353;
 export const ids = [353];
 export const modules = {
-  44795: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      iconPackKib: () => em,
-      loadIconPack: () => Ym,
-      packedBlockTexture: () => Km,
-      packedItemSprite: () => ym
+  45219: (DD, ED, aD) => {
+    aD.r(ED), aD.d(ED, {
+      iconPackKib: () => yD,
+      loadIconPack: () => nD,
+      packedBlockTexture: () => ID,
+      packedItemSprite: () => uD
     });
-    let am = null,
-      Xm = null,
-      Om = null;
-    const nm = new Map,
-      gm = new Set;
+    let cD = null,
+      mD = null,
+      kD = null;
+    const TD = new Map,
+      vD = new Set;
 
-    function Ym() {
-      const mm = "static/media/iconpack.edc28d1e9c454a49.bin";
-      return Om ??= (async () => {
-        const xm = await fetch(`${Qm.p}${mm}`, {
+    function nD() {
+      const DD = "static/media/iconpack.edc28d1e9c454a49.bin";
+      return kD ??= (async () => {
+        const ED = await fetch(`${aD.p}${DD}`, {
           priority: "low"
         });
-        if (!xm.ok) throw new Error(`HTTP ${xm.status}`);
-        const Om = await xm.blob(),
-          nm = new DataView(await Om.slice(0, 4).arrayBuffer()).getUint32(0, !0),
-          gm = JSON.parse(await Om.slice(4, 4 + nm).text());
-        let Ym = 4 + nm;
-        const cm = mm => {
-            const xm = new Map;
-            for (const [Qm, am] of mm) xm.set(Qm, {
-              start: Ym,
-              end: Ym + am
-            }), Ym += am;
-            return xm
+        if (!ED.ok) throw new Error(`HTTP ${ED.status}`);
+        const kD = await ED.blob(),
+          TD = new DataView(await kD.slice(0, 4).arrayBuffer()).getUint32(0, !0),
+          vD = JSON.parse(await kD.slice(4, 4 + TD).text());
+        let nD = 4 + TD;
+        const sD = DD => {
+            const ED = new Map;
+            for (const [aD, cD] of DD) ED.set(aD, {
+              start: nD,
+              end: nD + cD
+            }), nD += cD;
+            return ED
           },
-          Km = cm(gm.blocks),
-          ym = cm(gm.items);
-        if (Ym !== Om.size) throw new Error(`its header lists ${Ym} bytes of its ${Om.size}`);
-        return am = Om, Xm = {
-          blocks: Km,
-          items: ym
+          ID = sD(vD.blocks),
+          uD = sD(vD.items);
+        if (nD !== kD.size) throw new Error(`its header lists ${nD} bytes of its ${kD.size}`);
+        return cD = kD, mD = {
+          blocks: ID,
+          items: uD
         }, !0
-      })().catch((mm => (Om = null, console.warn("[bloxd-wasm-client] the packed icon files did not load (the next join fetches them again)", mm), !1))), Om
+      })().catch((DD => (kD = null, console.warn("[bloxd-wasm-client] the packed icon files did not load (the next join fetches them again)", DD), !1))), kD
     }
 
-    function cm(mm, xm, Qm) {
-      if (null === Qm) return null;
-      const Om = `${mm}/${xm}`;
-      if (null === am || null === Xm) return gm.add(Om), Qm;
-      const Ym = nm.get(Om);
-      if (void 0 !== Ym) return Ym;
-      const cm = Xm[mm].get(xm);
-      if (void 0 === cm || gm.has(Om)) return Qm;
-      const Km = URL.createObjectURL(am.slice(cm.start, cm.end, "image/png"));
-      return nm.set(Om, Km), Km
+    function sD(DD, ED, aD) {
+      if (null === aD) return null;
+      const kD = `${DD}/${ED}`;
+      if (null === cD || null === mD) return vD.add(kD), aD;
+      const nD = TD.get(kD);
+      if (void 0 !== nD) return nD;
+      const sD = mD[DD].get(ED);
+      if (void 0 === sD || vD.has(kD)) return aD;
+      const ID = URL.createObjectURL(cD.slice(sD.start, sD.end, "image/png"));
+      return TD.set(kD, ID), ID
     }
 
-    function Km(mm, xm) {
-      return cm("blocks", mm, xm)
+    function ID(DD, ED) {
+      return sD("blocks", DD, ED)
     }
 
-    function ym(mm, xm) {
-      return cm("items", mm, xm)
+    function uD(DD, ED) {
+      return sD("items", DD, ED)
     }
 
-    function em() {
-      return null === am ? 0 : Math.round(am.size / 1024)
+    function yD() {
+      return null === cD ? 0 : Math.round(cD.size / 1024)
     }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

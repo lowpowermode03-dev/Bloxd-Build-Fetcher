@@ -1,191 +1,191 @@
 export const id = 84;
 export const ids = [84];
 export const modules = {
-  14101: (mm, xm, Qm) => {
-    async function am(mm) {
-      const xm = await fetch(mm, {
+  14240: (DD, ED, aD) => {
+    async function cD(DD) {
+      const ED = await fetch(DD, {
         priority: "low"
       });
-      if (!xm.ok) throw new Error(`Fetching ${mm} failed: HTTP ${xm.status}`);
-      const Qm = xm.body.getReader();
-      for (; !(await Qm.read()).done;);
+      if (!ED.ok) throw new Error(`Fetching ${DD} failed: HTTP ${ED.status}`);
+      const aD = ED.body.getReader();
+      for (; !(await aD.read()).done;);
     }
-    Qm.d(xm, {
-      b: () => am
+    aD.d(ED, {
+      b: () => cD
     })
   },
-  44473: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      prefetchWasmClient: () => dm,
-      probeWebgl2AheadOfJoin: () => Vm.T,
-      startJoinLoad: () => om,
-      startLoadAheadOfJoin: () => Tm
+  44858: (DD, ED, aD) => {
+    aD.r(ED), aD.d(ED, {
+      prefetchWasmClient: () => KD,
+      probeWebgl2AheadOfJoin: () => FD.R,
+      startJoinLoad: () => PD,
+      startLoadAheadOfJoin: () => GD
     });
-    var am = Qm(4168),
-      Xm = Qm(44513),
-      Om = Qm(1448),
-      nm = Qm(44496),
-      gm = Qm(44475),
-      Ym = Qm(1595),
-      cm = Qm(42137),
-      Km = (Qm(42279), Qm(44492)),
-      ym = Qm(42633),
-      em = Qm(14101),
-      Fm = Qm(3265),
-      bm = Qm(3148),
-      Vm = Qm(42129),
-      Dm = Qm(44511),
-      um = Qm(42099);
-    const Pm = "[bloxd-wasm-client]";
-    let tm = null,
-      Jm = null,
-      Am = null,
-      Zm = null,
-      km = null;
+    var cD = aD(4146),
+      mD = aD(44916),
+      kD = aD(1508),
+      TD = aD(44896),
+      vD = aD(44867),
+      nD = aD(1665),
+      sD = aD(42506),
+      ID = (aD(42637), aD(44887)),
+      uD = aD(43006),
+      yD = aD(14240),
+      SD = aD(3301),
+      CD = aD(3192),
+      FD = aD(42498),
+      jD = aD(44913),
+      VD = aD(42479);
+    const eD = "[bloxd-wasm-client]";
+    let bD = null,
+      WD = null,
+      wD = null,
+      MD = null,
+      AD = null;
 
-    function om() {
-      return Zm ??= (async () => {
+    function PD() {
+      return MD ??= (async () => {
         if ("undefined" === typeof WebAssembly) return;
-        const mm = await (0, Vm.Q)();
-        if (null === mm) return;
-        if ((0, cm.y)(mm)) return (0, Vm.W)("none"), void Sm("none");
-        (0, Vm.W)(mm.backend);
-        const xm = await mm.load();
-        Sm(xm.name);
-        const Qm = "unloaded" === (0, am.y)();
-        if (Qm && (0, Vm.r)(), !await (0, Dm.c)(xm)) return void console.warn(`${Pm} the join's early wasm load failed: the boot loads the client itself`);
-        if (!Qm) return;
-        const Om = (0, Xm.m)(xm.name);
-        void 0 !== Om ? (0, Ym.logClientMeasurement)("wasm_join_compile", {
-          ms: Math.round(Om.ms)
+        const DD = await (0, FD.O)();
+        if (null === DD) return;
+        if ((0, sD.C)(DD)) return (0, FD.V)("none"), void ND("none");
+        (0, FD.V)(DD.backend);
+        const ED = await DD.load();
+        ND(ED.name);
+        const aD = "unloaded" === (0, cD.x)();
+        if (aD && (0, FD.l)(), !await (0, jD.c)(ED)) return void console.warn(`${eD} the join's early wasm load failed: the boot loads the client itself`);
+        if (!aD) return;
+        const kD = (0, mD.l)(ED.name);
+        void 0 !== kD ? (0, nD.logClientMeasurement)("wasm_join_compile", {
+          ms: Math.round(kD.ms)
         }, {
-          path: Om.path,
-          build: xm.name
-        }) : console.warn(`${Pm} the join's wasm load left no record of how it compiled ${xm.name}`)
-      })().catch((mm => {
-        console.warn(`${Pm} the join's early wasm load did not start: the boot loads the client itself`, mm)
-      })), Zm
+          path: kD.path,
+          build: ED.name
+        }) : console.warn(`${eD} the join's wasm load left no record of how it compiled ${ED.name}`)
+      })().catch((DD => {
+        console.warn(`${eD} the join's early wasm load did not start: the boot loads the client itself`, DD)
+      })), MD
     }
 
-    function Sm(mm) {
-      null !== km && (0, Ym.logClientMeasurement)("wasm_compile_ahead", {
-        hit: km.name === mm ? 1 : 0
+    function ND(DD) {
+      null !== AD && (0, nD.logClientMeasurement)("wasm_compile_ahead", {
+        hit: AD.name === DD ? 1 : 0
       }, {
-        guessed: km.name,
-        loaded: mm,
-        basis: km.first ? "first" : "recorded"
+        guessed: AD.name,
+        loaded: DD,
+        basis: AD.first ? "first" : "recorded"
       })
     }
 
-    function Tm() {
-      let mm = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-      if (null === Am) {
-        var xm;
-        const Qm = performance.now();
-        (0, ym.d)({
+    function GD() {
+      let DD = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+      if (null === wD) {
+        var ED;
+        const aD = performance.now();
+        (0, uD.c)({
           step: "start"
         });
-        const am = null !== (xm = mm.joinStarted) && void 0 !== xm ? xm : () => !1;
-        let nm, gm;
-        if ((0, Om.d)()) {
-          let xm = () => {};
-          const Qm = new Promise((mm => {
-            xm = mm
+        const cD = null !== (ED = DD.joinStarted) && void 0 !== ED ? ED : () => !1;
+        let TD, vD;
+        if ((0, kD.d)()) {
+          let ED = () => {};
+          const aD = new Promise((DD => {
+            ED = DD
           }));
-          nm = rm(am, "high", xm), gm = Promise.race([Qm, nm]).then((() => dm(mm)))
-        } else nm = rm(am, "low"), gm = dm(mm);
-        Am = Promise.all([gm, nm]).then((mm => {
-          let [xm, am] = mm;
-          (0, ym.d)({
+          TD = tD(cD, "high", ED), vD = Promise.race([aD, TD]).then((() => KD(DD)))
+        } else TD = tD(cD, "low"), vD = KD(DD);
+        wD = Promise.all([vD, TD]).then((DD => {
+          let [ED, cD] = DD;
+          (0, uD.c)({
             step: "finish",
-            compile: am,
-            files: xm,
-            ahead: (0, Xm.k)(),
-            tookMs: performance.now() - Qm
+            compile: cD,
+            files: ED,
+            ahead: (0, mD.k)(),
+            tookMs: performance.now() - aD
           })
         }))
       }
-      return Am
+      return wD
     }
 
-    function rm(mm, xm, Qm) {
-      return Jm ??= (async () => {
+    function tD(DD, ED, aD) {
+      return WD ??= (async () => {
         if ("undefined" === typeof WebAssembly) return "no_wasm";
-        if ((0, Fm.i)()) return "ios_low_memory";
-        const Om = !(0, Vm.k)(),
-          nm = await (0, Vm.n)();
-        return null === nm ? "no_build" : mm() ? "join_first" : "unloaded" !== (0, am.y)() ? "load_started" : (km = {
-          name: nm.name,
-          first: Om
-        }, await (0, Xm.e)([nm, gm.g], xm, Qm), nm.name)
-      })().catch((mm => (console.warn(`${Pm} the compile ahead of the join did not start: the join loads the client itself`, mm), "failed"))), Jm
+        if ((0, SD.j)()) return "ios_low_memory";
+        const kD = !(0, FD.d)(),
+          TD = await (0, FD.g)();
+        return null === TD ? "no_build" : DD() ? "join_first" : "unloaded" !== (0, cD.x)() ? "load_started" : (AD = {
+          name: TD.name,
+          first: kD
+        }, await (0, mD.i)([TD, vD.e], ED, aD), TD.name)
+      })().catch((DD => (console.warn(`${eD} the compile ahead of the join did not start: the join loads the client itself`, DD), "failed"))), WD
     }
 
-    function dm() {
+    function KD() {
       let {
-        joinStarted: mm = () => !1,
-        language: xm = ""
+        joinStarted: DD = () => !1,
+        language: ED = ""
       } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-      return tm ??= async function(mm, xm) {
-        const Qm = await async function(mm) {
-          if (mm()) return "join_first";
-          let xm;
+      return bD ??= async function(DD, ED) {
+        const aD = await async function(DD) {
+          if (DD()) return "join_first";
+          let ED;
           try {
-            var Qm;
-            const mm = await fetch((0, bm.d)("static/js/f61kqq.wasmJoinFiles.json"), {
-              ...bm.b,
+            var aD;
+            const DD = await fetch((0, CD.f)("static/js/1snwdh.wasmJoinFiles.json"), {
+              ...CD.d,
               priority: "low"
             });
-            if (mm.ok && /\bno-store\b/.test(null !== (Qm = mm.headers.get("Cache-Control")) && void 0 !== Qm ? Qm : "")) return "no_store";
-            xm = await (0, bm.h)(mm)
-          } catch (Xm) {
-            return console.warn(`${Pm} the join's chunk list did not load: the join downloads its chunks itself`, Xm), mm() ? "join_first" : "list_failed"
+            if (DD.ok && /\bno-store\b/.test(null !== (aD = DD.headers.get("Cache-Control")) && void 0 !== aD ? aD : "")) return "no_store";
+            ED = await (0, CD.j)(DD)
+          } catch (mD) {
+            return console.warn(`${eD} the join's chunk list did not load: the join downloads its chunks itself`, mD), DD() ? "join_first" : "list_failed"
           }
-          if (mm()) return "join_first";
-          const am = document.createElement("link").relList.supports("prefetch");
-          for (const Om of xm) {
-            const mm = (0, bm.d)(Om);
-            am ? sm(mm) : (0, em.b)(mm).catch((xm => {
-              console.warn(`${Pm} prefetching ${mm} failed`, xm)
+          if (DD()) return "join_first";
+          const cD = document.createElement("link").relList.supports("prefetch");
+          for (const kD of ED) {
+            const DD = (0, CD.f)(kD);
+            cD ? HD(DD) : (0, yD.b)(DD).catch((ED => {
+              console.warn(`${eD} prefetching ${DD} failed`, ED)
             }))
           }
           return "done"
-        }(mm);
-        if ("done" !== Qm && "list_failed" !== Qm) return Qm;
-        const am = [(0, em.b)((0, um.h)())];
-        (0, um.d)(xm) && am.push((0, em.b)((0, um.i)()));
-        "undefined" !== typeof WebAssembly && ((0, Km.g)(), am.push((0, nm.h)(gm.c)));
-        return await Promise.all(am), Qm
-      }(mm, xm).catch((mm => (console.warn(`${Pm} the prefetch failed: the join downloads the client itself`, mm), "failed"))), tm
+        }(DD);
+        if ("done" !== aD && "list_failed" !== aD) return aD;
+        const cD = [(0, yD.b)((0, VD.e)())];
+        (0, VD.d)(ED) && cD.push((0, yD.b)((0, VD.h)()));
+        "undefined" !== typeof WebAssembly && ((0, ID.f)(), cD.push((0, TD.i)(vD.c)));
+        return await Promise.all(cD), aD
+      }(DD, ED).catch((DD => (console.warn(`${eD} the prefetch failed: the join downloads the client itself`, DD), "failed"))), bD
     }
 
-    function sm(mm) {
-      const xm = document.createElement("link");
-      xm.rel = "prefetch", xm.href = mm, mm.endsWith(".js") && (xm.crossOrigin = "anonymous"), document.head.appendChild(xm)
+    function HD(DD) {
+      const ED = document.createElement("link");
+      ED.rel = "prefetch", ED.href = DD, DD.endsWith(".js") && (ED.crossOrigin = "anonymous"), document.head.appendChild(ED)
     }
   },
-  42633: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => Xm
+  43006: (DD, ED, aD) => {
+    aD.d(ED, {
+      c: () => mD
     });
-    var am = Qm(1595);
+    var cD = aD(1665);
 
-    function Xm(mm) {
-      const xm = Math.round(performance.now());
-      if ("finish" === mm.step) {
+    function mD(DD) {
+      const ED = Math.round(performance.now());
+      if ("finish" === DD.step) {
         const {
-          tookMs: Qm,
-          ...Xm
-        } = mm;
-        (0, am.logClientMeasurement)("wasm_load_ahead", {
-          ms: xm,
-          took: Math.round(Qm)
-        }, Xm)
-      } else(0, am.logClientMeasurement)("wasm_load_ahead", {
-        ms: xm
-      }, mm)
+          tookMs: aD,
+          ...mD
+        } = DD;
+        (0, cD.logClientMeasurement)("wasm_load_ahead", {
+          ms: ED,
+          took: Math.round(aD)
+        }, mD)
+      } else(0, cD.logClientMeasurement)("wasm_load_ahead", {
+        ms: ED
+      }, DD)
     }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

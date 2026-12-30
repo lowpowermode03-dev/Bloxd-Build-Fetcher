@@ -1,79 +1,79 @@
 export const id = 226;
 export const ids = [226];
 export const modules = {
-  11262: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      AditudeSdkAdaptor: () => nm
+  11291: (DD, ED, aD) => {
+    aD.r(ED), aD.d(ED, {
+      AditudeSdkAdaptor: () => TD
     });
-    var am = Qm(1741),
-      Xm = Qm(1438);
-    const Om = {
+    var cD = aD(1809),
+      mD = aD(1497);
+    const kD = {
       video: "pb-slot-interstitial-video",
       rewarded: "pb-slot-rewarded-video"
     };
-    class nm extends am.e {
+    class TD extends cD.b {
       constructor() {
         super(), this.name = "aditude"
       }
       static async setup() {
         return window.tude = window.tude || {
           cmd: []
-        }, await (0, Xm.d)("https://edge.aditude.io/site/bloxd-Jf9xJheMSn/bloxd-longform/bloxd.io/prod/load.js"), new nm
+        }, await (0, mD.e)("https://edge.aditude.io/site/bloxd-Jf9xJheMSn/bloxd-longform/bloxd.io/prod/load.js"), new TD
       }
-      playVideoAd(mm, xm) {
-        this.playVideoOrRewarded("video", mm, mm)
+      playVideoAd(DD, ED) {
+        this.playVideoOrRewarded("video", DD, DD)
       }
-      playRewarded(mm, xm) {
-        this.playVideoOrRewarded("rewarded", mm, xm)
+      playRewarded(DD, ED) {
+        this.playVideoOrRewarded("rewarded", DD, ED)
       }
-      renderBanner(mm) {
-        const xm = this.getBaseDivId(mm.adId, mm.width, mm.height);
+      renderBanner(DD) {
+        const ED = this.getBaseDivId(DD.adId, DD.width, DD.height);
         window.tude.cmd.push((function() {
           window.tude.refreshAdsViaDivMappings([{
-            divId: mm.divId,
-            baseDivId: xm
+            divId: DD.divId,
+            baseDivId: ED
           }])
         }))
       }
-      getBaseDivId(mm, xm, Qm) {
-        return `pb-slot-bloxdio-${xm}-${Qm}${mm>1?`-${mm}`:""}`
+      getBaseDivId(DD, ED, aD) {
+        return `pb-slot-bloxdio-${ED}-${aD}${DD>1?`-${DD}`:""}`
       }
-      playVideoOrRewarded(mm, xm, Qm) {
-        var am;
-        let Xm = !1;
-        const nm = () => {
-            document.getElementById("GenericVideoWrapper").style.display = "none", Xm = !0
+      playVideoOrRewarded(DD, ED, aD) {
+        var cD;
+        let mD = !1;
+        const TD = () => {
+            document.getElementById("GenericVideoWrapper").style.display = "none", mD = !0
           },
-          gm = (mm, xm) => {
-            console.error(`AD: Error while playing Aditude video ad: ${mm}:`, xm), nm(), Qm()
+          vD = (DD, ED) => {
+            console.error(`AD: Error while playing Aditude video ad: ${DD}:`, ED), TD(), aD()
           };
-        if (console.log(`AD: Requesting Aditude ${mm} ad`), void 0 === (null === (am = window.tude) || void 0 === am ? void 0 : am.requestInstreamPlayer)) return console.log(`AD: Aditude ad lib not loaded, no ${mm} ad playing`), void gm("Aditude ad lib not loaded", null);
+        if (console.log(`AD: Requesting Aditude ${DD} ad`), void 0 === (null === (cD = window.tude) || void 0 === cD ? void 0 : cD.requestInstreamPlayer)) return console.log(`AD: Aditude ad lib not loaded, no ${DD} ad playing`), void vD("Aditude ad lib not loaded", null);
         document.getElementById("GenericVideoWrapper").style.display = "flex", document.getElementById("GenericVideoInner").classList.add("AditudeVideo"), window.tude.cmd.push((function() {
           console.log("AD: Inside Aditude window.tude.cmd.push");
           try {
             window.tude.requestInstreamPlayer({
-              code: Om[mm],
+              code: kD[DD],
               divId: "GenericVideoInner",
               mode: "adOnly"
-            }).then((Qm => {
-              console.log("AD: Inside Aditude window.tude.requestInstreamPlayer.then"), Qm.on("playerClose", ((Qm, am) => {
-                console.log("AD: Inside Aditude player.on playerClose"), console.log(`AD: Successfully finished Aditude ${mm} ad`), nm(), xm()
-              })).on("adPrefetchError", ((mm, xm) => {
-                console.log("AD: Inside Aditude player.on adPrefetchError"), gm("Prefetch error", xm)
-              })).on("adError", ((mm, xm) => {
-                console.log("AD: Inside Aditude player.on adError"), gm("Generic error", xm)
+            }).then((aD => {
+              console.log("AD: Inside Aditude window.tude.requestInstreamPlayer.then"), aD.on("playerClose", ((aD, cD) => {
+                console.log("AD: Inside Aditude player.on playerClose"), console.log(`AD: Successfully finished Aditude ${DD} ad`), TD(), ED()
+              })).on("adPrefetchError", ((DD, ED) => {
+                console.log("AD: Inside Aditude player.on adPrefetchError"), vD("Prefetch error", ED)
+              })).on("adError", ((DD, ED) => {
+                console.log("AD: Inside Aditude player.on adError"), vD("Generic error", ED)
               }));
-              const am = mm => {
+              const cD = DD => {
                 setTimeout((() => {
-                  Xm || Qm.setVideoVolume(.5)
-                }), mm)
+                  mD || aD.setVideoVolume(.5)
+                }), DD)
               };
-              am(500), am(1e3), am(1500), am(2e3)
-            })).catch((mm => {
-              gm("Error occurred while requesting instream player", mm)
+              cD(500), cD(1e3), cD(1500), cD(2e3)
+            })).catch((DD => {
+              vD("Error occurred while requesting instream player", DD)
             }))
-          } catch (Qm) {
-            gm("Failed to request instream player", Qm)
+          } catch (aD) {
+            vD("Failed to request instream player", aD)
           }
         }))
       }
@@ -81,4 +81,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

@@ -1,148 +1,148 @@
 export const id = 172;
 export const ids = [172];
 export const modules = {
-  11204: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => gm,
-      h: () => Ym
+  11222: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => vD,
+      i: () => nD
     });
-    var am = Qm(1770),
-      Xm = Qm(89);
-    const Om = "AW-16469618203",
-      nm = !(0, Xm.isMobileApp)() && !am.b;
+    var cD = aD(1834),
+      mD = aD(104);
+    const kD = "AW-16469618203",
+      TD = !(0, mD.isMobileApp)() && !cD.d;
 
-    function gm() {
-      nm && window.gtag("config", Om)
+    function vD() {
+      TD && window.gtag("config", kD)
     }
 
-    function Ym() {
-      nm && (window.gtag ? window.gtag("event", "conversion", {
-        send_to: `${Om}/ipUBCJKWoJUZEJvcqa09`
+    function nD() {
+      TD && (window.gtag ? window.gtag("event", "conversion", {
+        send_to: `${kD}/ipUBCJKWoJUZEJvcqa09`
       }) : console.error("window.gtag not defined"))
     }
   },
-  42624: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => Om,
-      d: () => nm,
-      h: () => gm
+  42997: (DD, ED, aD) => {
+    aD.d(ED, {
+      d: () => kD,
+      f: () => TD,
+      h: () => vD
     });
-    let am = !1;
-    const Xm = [];
+    let cD = !1;
+    const mD = [];
 
-    function Om() {
-      return am
+    function kD() {
+      return cD
     }
 
-    function nm(mm) {
-      if (am === mm) return !1;
-      am = mm;
-      for (const xm of Xm) xm();
+    function TD(DD) {
+      if (cD === DD) return !1;
+      cD = DD;
+      for (const ED of mD) ED();
       return !0
     }
 
-    function gm(mm) {
-      Xm.push(mm)
+    function vD(DD) {
+      mD.push(DD)
     }
   },
-  42602: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => nm,
-      d: () => Om
+  42976: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => TD,
+      i: () => kD
     });
-    var am = Qm(42609);
-    let Xm = 0;
+    var cD = aD(42983);
+    let mD = 0;
 
-    function Om(mm) {
-      Xm++;
-      const xm = (0, am.e)(),
-        Qm = () => {
-          xm(), Xm--
+    function kD(DD) {
+      mD++;
+      const ED = (0, cD.e)(),
+        aD = () => {
+          ED(), mD--
         };
-      return mm.then(Qm, Qm), mm
+      return DD.then(aD, aD), DD
     }
 
-    function nm() {
-      return Xm > 0
+    function TD() {
+      return mD > 0
     }
   },
-  42577: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => nm,
-      f: () => Om
+  42963: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => TD,
+      f: () => kD
     });
-    const am = 2;
+    const cD = 2;
 
-    function Xm(mm) {
-      var xm;
-      return !0 !== (null === mm || void 0 === mm ? void 0 : mm.saveData) && !/2g$/.test(null !== (xm = null === mm || void 0 === mm ? void 0 : mm.effectiveType) && void 0 !== xm ? xm : "")
+    function mD(DD) {
+      var ED;
+      return !0 !== (null === DD || void 0 === DD ? void 0 : DD.saveData) && !/2g$/.test(null !== (ED = null === DD || void 0 === DD ? void 0 : DD.effectiveType) && void 0 !== ED ? ED : "")
     }
 
-    function Om() {
-      return Xm(navigator.connection)
+    function kD() {
+      return mD(navigator.connection)
     }
 
-    function nm(mm) {
-      return function(mm, xm, Qm) {
-        return void 0 !== mm && Xm(mm) && "cellular" !== mm.type && (Qm || void 0 !== xm && xm > 0 && xm <= am)
-      }(navigator.connection, navigator.hardwareConcurrency, mm)
+    function TD(DD) {
+      return function(DD, ED, aD) {
+        return void 0 !== DD && mD(DD) && "cellular" !== DD.type && (aD || void 0 !== ED && ED > 0 && ED <= cD)
+      }(navigator.connection, navigator.hardwareConcurrency, DD)
     }
   },
-  42569: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      loadCharacterCustomisationUI: () => Bx,
-      loadCharacterPreview: () => px,
-      loadGameAheadOfCode: () => Ex,
-      matchmakeAndPlay: () => Wx,
-      matchmakeForAhead: () => gx,
-      setUpGame: () => lx
+  42957: (DD, ED, aD) => {
+    aD.r(ED), aD.d(ED, {
+      loadCharacterCustomisationUI: () => LE,
+      loadCharacterPreview: () => xE,
+      loadGameAheadOfCode: () => oE,
+      matchmakeAndPlay: () => lE,
+      matchmakeForAhead: () => TE,
+      setUpGame: () => iE
     });
-    var am = Qm(1497),
-      Xm = Qm(433),
-      Om = Qm(16),
-      nm = Qm(7876),
-      gm = Qm(42577),
-      Ym = Qm(978),
-      cm = Qm(2151),
-      Km = Qm(6493),
-      ym = Qm(6476),
-      em = Qm(42585),
-      Fm = Qm(6464),
-      bm = Qm(6511);
-    var Vm = Qm(89),
-      Dm = Qm(32),
-      um = Qm(11097);
-    const Pm = "shaderPackListingCheckedAt",
-      tm = 36e5;
-    var Jm = Qm(447),
-      Am = Qm(720),
-      Zm = Qm(10263),
-      km = Qm(715),
-      om = Qm(42615),
-      Sm = Qm(23),
-      Tm = Qm(1493),
-      rm = Qm(2507),
-      dm = Qm(2255),
-      sm = Qm(2574),
-      Gm = Qm(6705),
-      fm = Qm(1733),
-      hm = Qm(1747),
-      Um = Qm(1994),
-      Nm = Qm(1485),
-      wm = Qm(42589),
-      Im = Qm(10254),
-      Em = Qm(2369),
-      Bm = Qm(11204),
-      pm = Qm(7120),
-      lm = Qm(13740),
-      Mm = Qm(42602),
-      im = Qm(13742),
-      Wm = Qm(898),
-      jm = Qm(1567),
-      qm = Qm(13736),
-      zm = Qm(1700),
-      Lm = Qm(2466);
-    const Cm = {
+    var cD = aD(1555),
+      mD = aD(412),
+      kD = aD(25),
+      TD = aD(7911),
+      vD = aD(42963),
+      nD = aD(967),
+      sD = aD(2228),
+      ID = aD(6490),
+      uD = aD(6482),
+      yD = aD(42967),
+      SD = aD(6470),
+      CD = aD(6503);
+    var FD = aD(104),
+      jD = aD(44),
+      VD = aD(11129);
+    const eD = "shaderPackListingCheckedAt",
+      bD = 36e5;
+    var WD = aD(433),
+      wD = aD(721),
+      MD = aD(10349),
+      AD = aD(715),
+      PD = aD(42990),
+      ND = aD(28),
+      GD = aD(1546),
+      tD = aD(2571),
+      KD = aD(2326),
+      HD = aD(2638),
+      QD = aD(6723),
+      rD = aD(1803),
+      qD = aD(1815),
+      BD = aD(2062),
+      JD = aD(1530),
+      RD = aD(42970),
+      XD = aD(10334),
+      oD = aD(2441),
+      LD = aD(11222),
+      xD = aD(7191),
+      iD = aD(13879),
+      zD = aD(42976),
+      fD = aD(13881),
+      lD = aD(879),
+      hD = aD(1632),
+      YD = aD(13876),
+      UD = aD(1762),
+      pD = aD(2529);
+    const gD = {
         timeout: {
           ok: "retry_ok:timeout",
           failed: "retry_failed:timeout",
@@ -164,610 +164,610 @@ export const modules = {
           unreadable: "retry_skipped_flag_unreadable:place_gone"
         }
       },
-      Rm = new Set([...Im.b, "seat_timeout"]);
+      ZD = new Set([...XD.d, "seat_timeout"]);
 
-    function Hm(mm, xm) {
-      if (!mm.isError() || xm.direct || xm.review) return null;
+    function OD(DD, ED) {
+      if (!DD.isError() || ED.direct || ED.review) return null;
       const {
-        code: Qm,
-        debugResult: am
-      } = mm.asError(), {
-        bQ: Om,
-        gameRefused: nm,
-        rematch: gm,
-        gameServerUnreachable: Ym,
-        joinFailure: cm,
-        error: Km
-      } = am;
-      return !0 === Om || !0 === nm || !0 === gm ? null : Qm === Xm.k.REQUEST_TO_MATCHMAKING ? (0, Lm.f)(Km) && !xm.updateRejoin && !0 !== am.serverWaitEnded ? "matchmake" : null : Qm !== Xm.k.CONNECT_TO_GAME_SERVER || void 0 === cm ? null : "refused" === cm.at ? cm.code === Wm.c.lobbyIsFull.code && xm.quickPlay ? "place_gone" : null : void 0 !== Ym && Rm.has(cm.at) ? "timedOut" === Ym ? "timeout" : "network" : null
+        code: aD,
+        debugResult: cD
+      } = DD.asError(), {
+        ka: kD,
+        gameRefused: TD,
+        rematch: vD,
+        gameServerUnreachable: nD,
+        joinFailure: sD,
+        error: ID
+      } = cD;
+      return !0 === kD || !0 === TD || !0 === vD ? null : aD === mD.p.REQUEST_TO_MATCHMAKING ? (0, pD.h)(ID) && !ED.updateRejoin && !0 !== cD.serverWaitEnded ? "matchmake" : null : aD !== mD.p.CONNECT_TO_GAME_SERVER || void 0 === sD ? null : "refused" === sD.at ? sD.code === lD.b.lobbyIsFull.code && ED.quickPlay ? "place_gone" : null : void 0 !== nD && ZD.has(sD.at) ? "timedOut" === nD ? "timeout" : "network" : null
     }
-    const mx = {
-      readFlag: () => (0, zm.o)(jm.i, {
+    const dD = {
+      readFlag: () => (0, UD.r)(hD.i, {
         timeoutMs: 2e3,
         maxAgeMs: 3e4
       }),
       pageHidden: () => "hidden" === document.visibilityState,
-      route: Im.c,
-      reportFailure: qm.h,
-      reportOutcome: rm.t,
+      route: XD.g,
+      reportFailure: YD.f,
+      reportOutcome: tD.t,
       now: () => performance.now()
     };
-    async function xx(mm, xm, Qm) {
-      var am;
-      let Xm = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : mx;
-      const Om = await mm(!1),
-        nm = Hm(Om, xm);
-      if (null === nm || !0 === (null === (am = xm.matchmadeAgain) || void 0 === am ? void 0 : am.call(xm))) return Om;
-      Xm.reportFailure(Om);
-      const gm = Xm.now();
-      if (!await async function(mm, xm, Qm, am) {
+    async function DE(DD, ED, aD) {
+      var cD;
+      let mD = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : dD;
+      const kD = await DD(!1),
+        TD = OD(kD, ED);
+      if (null === TD || !0 === (null === (cD = ED.matchmadeAgain) || void 0 === cD ? void 0 : cD.call(ED))) return kD;
+      mD.reportFailure(kD);
+      const vD = mD.now();
+      if (!await async function(DD, ED, aD, cD) {
           const {
-            route: Xm
-          } = Qm;
-          if (xm.aborted || Qm.pageHidden() || Xm.holdsAlias() || Xm.aliasFailurePending() || !Xm.hasAutoRetry()) return !1;
-          let Om = await Qm.readFlag();
-          if (!1 === Om || xm.aborted) return !1;
-          if (!await Xm.waitToRetry(xm) || Qm.pageHidden()) return !1;
-          if (null === Om) {
-            if (Om = await Qm.readFlag(), xm.aborted) return !1;
-            null === Om && Qm.reportOutcome(Cm[mm].unreadable, Qm.now() - am)
+            route: mD
+          } = aD;
+          if (ED.aborted || aD.pageHidden() || mD.holdsAlias() || mD.aliasFailurePending() || !mD.hasAutoRetry()) return !1;
+          let kD = await aD.readFlag();
+          if (!1 === kD || ED.aborted) return !1;
+          if (!await mD.waitToRetry(ED) || aD.pageHidden()) return !1;
+          if (null === kD) {
+            if (kD = await aD.readFlag(), ED.aborted) return !1;
+            null === kD && aD.reportOutcome(gD[DD].unreadable, aD.now() - cD)
           }
-          return !0 === Om && !Qm.pageHidden() && Xm.takeAutoRetry()
-        }(nm, Qm, Xm, gm)) return Om;
-      console.log(`Joining again after a ${nm} failure`);
-      const Ym = await mm(!0);
-      return Qm.aborted ? Ym.isError() ? Om : Ym : Ym.isError() && !(0, qm.d)(Ym.asError().debugResult) ? Ym : (Xm.reportOutcome(Ym.isError() ? Cm[nm].failed : Cm[nm].ok, Xm.now() - gm), Ym.isError() && function(mm, xm) {
-        return null !== Hm(mm, {
-          ...xm,
+          return !0 === kD && !aD.pageHidden() && mD.takeAutoRetry()
+        }(TD, aD, mD, vD)) return kD;
+      console.log(`Joining again after a ${TD} failure`);
+      const nD = await DD(!0);
+      return aD.aborted ? nD.isError() ? kD : nD : nD.isError() && !(0, YD.c)(nD.asError().debugResult) ? nD : (mD.reportOutcome(nD.isError() ? gD[TD].failed : gD[TD].ok, mD.now() - vD), nD.isError() && function(DD, ED) {
+        return null !== OD(DD, {
+          ...ED,
           updateRejoin: !1
-        }) || !0 === mm.asError().debugResult.rematch
-      }(Ym, xm) ? Om : Ym)
+        }) || !0 === DD.asError().debugResult.rematch
+      }(nD, ED) ? kD : nD)
     }
 
-    function Qx(mm) {
-      null !== mm && Im.c.afterAliasJoinLeft(performance.now() - mm)
+    function EE(DD) {
+      null !== DD && XD.g.afterAliasJoinLeft(performance.now() - DD)
     }
 
-    function ax() {
-      return am.b.errorWithCode("Left the game while it loaded", Xm.k.REQUEST_TO_MATCHMAKING, {
+    function aE() {
+      return cD.c.errorWithCode("Left the game while it loaded", mD.p.REQUEST_TO_MATCHMAKING, {
         severity: "low",
-        bQ: !0
+        ka: !0
       })
     }
 
-    function Xx(mm, xm, Qm, am, Xm) {
-      const Om = Ox(mm);
-      !(0, Jm.F)(Om) && (0, pm.g)() && Um.b.getLobbyKnownPlayers(Qm, xm, Om).then((mm => {
-        !0 !== (null === am || void 0 === am ? void 0 : am.aborted) && (0, pm.k)(mm.knownPlayers, Xm)
-      })).catch((mm => {
-        console.warn("Couldn't read the lobby's friends and network players", mm), !0 !== (null === am || void 0 === am ? void 0 : am.aborted) && (0, pm.k)([], Xm)
+    function cE(DD, ED, aD, cD, mD) {
+      const kD = mE(DD);
+      !(0, WD.L)(kD) && (0, xD.f)() && BD.b.getLobbyKnownPlayers(aD, ED, kD).then((DD => {
+        !0 !== (null === cD || void 0 === cD ? void 0 : cD.aborted) && (0, xD.h)(DD.knownPlayers, mD)
+      })).catch((DD => {
+        console.warn("Couldn't read the lobby's friends and network players", DD), !0 !== (null === cD || void 0 === cD ? void 0 : cD.aborted) && (0, xD.h)([], mD)
       }))
     }
 
-    function Ox(mm) {
-      return mm instanceof Am.f ? mm.getLobbyName() : mm
+    function mE(DD) {
+      return DD instanceof wD.e ? DD.getLobbyName() : DD
     }
     setTimeout((() => {
       window.initialD ? Date.now = window.initialD : console.error("window.initialD not defined")
     }), 3e3);
-    const nx = 1e4;
+    const kE = 1e4;
 
-    function gx(mm, xm, Qm, Om) {
-      let nm = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-        gm = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : nm,
-        Ym = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6],
-        cm = arguments.length > 7 && void 0 !== arguments[7] && arguments[7];
-      (0, dm.l)();
-      const Km = performance.now();
-      return (0, Mm.d)(async function(mm, xm, Qm, Om) {
-        let nm = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-          gm = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
-          Ym = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6],
-          cm = arguments.length > 7 && void 0 !== arguments[7] && arguments[7];
-        if (!(0, Jm.F)(mm) && !(mm instanceof Am.f) && mm.length > km.D) return console.error("Invalid lobby ID:", mm), am.b.errorWithCode("This lobby link's name is too long. Ask for a new link.", Xm.k.REQUEST_TO_MATCHMAKING, {
+    function TE(DD, ED, aD, kD) {
+      let TD = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+        vD = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : TD,
+        nD = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6],
+        sD = arguments.length > 7 && void 0 !== arguments[7] && arguments[7];
+      (0, KD.n)();
+      const ID = performance.now();
+      return (0, zD.i)(async function(DD, ED, aD, kD) {
+        let TD = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+          vD = arguments.length > 5 && void 0 !== arguments[5] && arguments[5],
+          nD = !(arguments.length > 6 && void 0 !== arguments[6]) || arguments[6],
+          sD = arguments.length > 7 && void 0 !== arguments[7] && arguments[7];
+        if (!(0, WD.L)(DD) && !(DD instanceof wD.e) && DD.length > AD.E) return console.error("Invalid lobby ID:", DD), cD.c.errorWithCode("This lobby link's name is too long. Ask for a new link.", mD.p.REQUEST_TO_MATCHMAKING, {
           severity: "low"
         });
-        let Km = (0, pm.b)(nm);
-        const ym = () => {
-          (0, pm.e)(Km) && (0, pm.b)(gm)
+        let ID = (0, xD.b)(TD);
+        const uD = () => {
+          (0, xD.c)(ID) && (0, xD.b)(vD)
         };
-        Ym && Xx(mm, xm, Qm, Om, Km);
-        return await Um.b.matchmakePlayer(Qm, mm, xm, (0, wm.c)(), cm, (0, hm.k)()).then((Xm => {
-          if (!1 === Xm.succeeded) return ym(), (0, im.f)(Xm.failReason, Xm.retryAfterMs);
+        nD && cE(DD, ED, aD, kD, ID);
+        return await BD.b.matchmakePlayer(aD, DD, ED, (0, RD.c)(), sD, (0, qD.m)()).then((mD => {
+          if (!1 === mD.succeeded) return uD(), (0, fD.e)(mD.failReason, mD.retryAfterMs);
           const {
-            gameServerHost: nm,
-            lobbyName: gm,
-            gameNameWithVariation: cm
-          } = Xm, em = Ox(mm);
-          if (void 0 !== Xm.knownPlayers || (0, Jm.F)(em)) {
-            var Fm;
-            (0, pm.k)(null !== (Fm = Xm.knownPlayers) && void 0 !== Fm ? Fm : [], Km)
+            gameServerHost: TD,
+            lobbyName: vD,
+            gameNameWithVariation: sD
+          } = mD, yD = mE(DD);
+          if (void 0 !== mD.knownPlayers || (0, WD.L)(yD)) {
+            var SD;
+            (0, xD.h)(null !== (SD = mD.knownPlayers) && void 0 !== SD ? SD : [], ID)
           } else {
-            ((0, km.ab)(em) !== (0, km.ab)(gm) || !(0, km.q)(gm) && (0, om.e)(cm) !== (0, om.e)(xm)) && !0 !== (null === Om || void 0 === Om ? void 0 : Om.aborted) && (0, pm.e)(Km) ? (Km = (0, pm.b)(), Xx(gm, cm, Qm, Om, Km)) : !Ym && !0 !== (null === Om || void 0 === Om ? void 0 : Om.aborted) && (0, pm.e)(Km) && Xx(mm, xm, Qm, Om, Km)
+            ((0, AD.fb)(yD) !== (0, AD.fb)(vD) || !(0, AD.u)(vD) && (0, PD.e)(sD) !== (0, PD.e)(ED)) && !0 !== (null === kD || void 0 === kD ? void 0 : kD.aborted) && (0, xD.c)(ID) ? (ID = (0, xD.b)(), cE(vD, sD, aD, kD, ID)) : !nD && !0 !== (null === kD || void 0 === kD ? void 0 : kD.aborted) && (0, xD.c)(ID) && cE(DD, ED, aD, kD, ID)
           }
-          const bm = Yx(Im.c.hostFor(nm));
-          return bm.isError() ? (ym(), bm.asError().forward()) : am.b.value({
-            endpoint: bm.getValue(),
-            gameNameWithVariation: cm,
-            lobbyName: gm
+          const CD = vE(XD.g.hostFor(TD));
+          return CD.isError() ? (uD(), CD.asError().forward()) : cD.c.value({
+            endpoint: CD.getValue(),
+            gameNameWithVariation: sD,
+            lobbyName: vD
           })
-        })).catch((mm => (console.error("Bad response from the matchmaking server:", mm), ym(), (0, im.g)(mm))))
-      }(mm, xm, Qm, Om, gm, nm, Ym, cm).then((mm => ({
-        result: mm,
+        })).catch((DD => (console.error("Bad response from the matchmaking server:", DD), uD(), (0, fD.h)(DD))))
+      }(DD, ED, aD, kD, vD, TD, nD, sD).then((DD => ({
+        result: DD,
         at: performance.now(),
-        askedAt: Km
+        askedAt: ID
       }))))
     }
 
-    function Yx(mm) {
-      const xm = Nm.clientSideServerUrls.getServerWebSocketUrlFromServerUrl(mm);
-      return xm.isError() ? am.b.errorWithCode(xm.asError().message, Xm.k.CONNECT_TO_GAME_SERVER, {
+    function vE(DD) {
+      const ED = JD.clientSideServerUrls.getServerWebSocketUrlFromServerUrl(DD);
+      return ED.isError() ? cD.c.errorWithCode(ED.asError().message, mD.p.CONNECT_TO_GAME_SERVER, {
         severity: "medium"
-      }) : am.b.value(xm.getValue())
+      }) : cD.c.value(ED.getValue())
     }
     window.leaveGame = () => {
-      (0, hm.m)("/")
+      (0, qD.n)("/")
     };
-    var vx = Qm(2724),
-      cx = Qm(2282),
-      Kx = Qm(6102);
+    var nE = aD(2797),
+      sE = aD(2345),
+      IE = aD(6072);
 
-    function yx(mm) {
-      const xm = document.activeElement;
-      "click" === mm.type && 0 === mm.detail || (0, cx.u)(mm) || "inGame" !== Om.e.get("gameState") || xm instanceof HTMLElement && xm.matches("button, [role=button], [role=switch], [role=checkbox]") && !xm.matches("[aria-haspopup], [role=dialog] *, .GenericPopup *, .CodeEditorBg *") && setTimeout((() => {
-        var mm;
-        if (document.activeElement !== xm) return;
-        const Qm = xm.closest(".GameBackgroundScreen");
-        if (null === Qm) return void xm.blur();
-        const am = null !== (mm = (0, Kx.i)(xm, "y", Qm)) && void 0 !== mm ? mm : Qm,
-          Xm = am.hasAttribute("tabindex");
-        Xm || (am.tabIndex = -1), am.style.outline = "none";
-        const Om = mm => {
-          " " === mm.key && mm.target === am && mm.preventDefault()
+    function uE(DD) {
+      const ED = document.activeElement;
+      "click" === DD.type && 0 === DD.detail || (0, sE.o)(DD) || "inGame" !== kD.d.get("gameState") || ED instanceof HTMLElement && ED.matches("button, [role=button], [role=switch], [role=checkbox]") && !ED.matches("[aria-haspopup], [role=dialog] *, .GenericPopup *, .CodeEditorBg *") && setTimeout((() => {
+        var DD;
+        if (document.activeElement !== ED) return;
+        const aD = ED.closest(".GameBackgroundScreen");
+        if (null === aD) return void ED.blur();
+        const cD = null !== (DD = (0, IE.k)(ED, "y", aD)) && void 0 !== DD ? DD : aD,
+          mD = cD.hasAttribute("tabindex");
+        mD || (cD.tabIndex = -1), cD.style.outline = "none";
+        const kD = DD => {
+          " " === DD.key && DD.target === cD && DD.preventDefault()
         };
-        am.addEventListener("keydown", Om), am.focus({
+        cD.addEventListener("keydown", kD), cD.focus({
           preventScroll: !0
         });
         document.addEventListener("mousedown", (() => {
-          Xm || am.removeAttribute("tabindex"), am.style.outline = "", am.removeEventListener("keydown", Om)
+          mD || cD.removeAttribute("tabindex"), cD.style.outline = "", cD.removeEventListener("keydown", kD)
         }), {
           capture: !0,
           once: !0
         })
       }), 0)
     }
-    var ex = Qm(454),
-      Fx = Qm(42624),
-      bx = Qm(1557),
-      Vx = Qm(2162),
-      Dx = Qm(2662);
+    var yE = aD(442),
+      SE = aD(42997),
+      CE = aD(1618),
+      FE = aD(2238),
+      jE = aD(2740);
 
-    function ux() {
-      return !1 !== vx.d.get("canCustomiseChar")
+    function VE() {
+      return !1 !== nE.e.get("canCustomiseChar")
     }
-    let Px = !1;
-    var tx = Qm(7881),
-      Jx = Qm(1501),
-      Ax = Qm(922),
-      Zx = Qm(42633),
-      kx = Qm(1652),
-      ox = Qm(7170),
-      Sx = Qm(13729);
-    let Tx = !1;
+    let eE = !1;
+    var bE = aD(7914),
+      WE = aD(1559),
+      wE = aD(905),
+      ME = aD(43006),
+      AE = aD(1700),
+      PE = aD(7242),
+      NE = aD(13866);
+    let GE = !1;
 
-    function rx() {
+    function tE() {
       return {
-        joinStarted: nm.b,
-        language: Jx.g.get().getCurrentLanguageCode()
+        joinStarted: TD.c,
+        language: WE.g.get().getCurrentLanguageCode()
       }
     }
 
-    function dx() {
-      return new Promise((mm => {
-        (0, tx.u)(mm)
+    function KE() {
+      return new Promise((DD => {
+        (0, bE.j)(DD)
       }))
     }
 
-    function sx() {
-      (0, nm.b)() || (0, Sx.loadWasmPlayAhead)().catch((mm => {
-        console.warn("[bloxd-wasm-client] the play chunk did not load ahead of a join: the join loads it itself", mm)
+    function HE() {
+      (0, TD.c)() || (0, NE.loadWasmPlayAhead)().catch((DD => {
+        console.warn("[bloxd-wasm-client] the play chunk did not load ahead of a join: the join loads it itself", DD)
       }))
     }
 
-    function Gx(mm) {
-      (0, ox.e)(), Tx || (0, Zx.d)({
+    function QE(DD) {
+      (0, PE.e)(), GE || (0, ME.c)({
         step: "skip",
-        reason: mm
+        reason: DD
       })
     }
 
-    function fx() {
-      (0, nm.b)() ? Gx("join_first"): (0, Sx.importClientLoad)().then((async mm => {
-        if ((0, nm.b)()) return void Gx("join_first");
-        Tx = !0, (0, kx.j)("prefetch");
-        const xm = mm.startLoadAheadOfJoin(rx());
-        (0, Ax.d)((() => {
-          (0, nm.b)() || mm.probeWebgl2AheadOfJoin()
-        })), await xm, (0, ox.e)(), (0, Ax.d)(sx)
-      }), (mm => {
-        console.warn("[bloxd-wasm-client] the loads ahead of a join did not start: the join loads the client itself", mm), Gx("chunk_failed")
+    function rE() {
+      (0, TD.c)() ? QE("join_first"): (0, NE.importClientLoad)().then((async DD => {
+        if ((0, TD.c)()) return void QE("join_first");
+        GE = !0, (0, AE.g)("prefetch");
+        const ED = DD.startLoadAheadOfJoin(tE());
+        (0, wE.f)((() => {
+          (0, TD.c)() || DD.probeWebgl2AheadOfJoin()
+        })), await ED, (0, PE.e)(), (0, wE.f)(HE)
+      }), (DD => {
+        console.warn("[bloxd-wasm-client] the loads ahead of a join did not start: the join loads the client itself", DD), QE("chunk_failed")
       }))
     }
-    var hx = Qm(1139),
-      Ux = Qm(1246),
-      Nx = Qm(1397);
+    var qE = aD(1178),
+      BE = aD(1309),
+      JE = aD(1456);
 
-    function wx() {
-      Nx.userContextManager.getCurrentUserContext().then((mm => {
-        mm.markTrafficCodeWanted()
+    function RE() {
+      JE.userContextManager.getCurrentUserContext().then((DD => {
+        DD.markTrafficCodeWanted()
       }), (() => {}))
     }
-    let Ix = null;
+    let XE = null;
 
-    function Ex(mm, xm) {
-      (Ix ??= (0, zm.o)(jm.S).then((mm => !0 === mm), (() => !1)), Ix).then((async Qm => {
-        if (!Qm || !xm()) return;
-        const am = await (0, Sx.loadWasmPlay)();
-        xm() && am.loadGameAheadOfCode(mm, xm)
+    function oE(DD, ED) {
+      (XE ??= (0, UD.r)(hD.K).then((DD => !0 === DD), (() => !1)), XE).then((async aD => {
+        if (!aD || !ED()) return;
+        const cD = await (0, NE.loadWasmPlay)();
+        ED() && cD.loadGameAheadOfCode(DD, ED)
       })).catch((() => {}))
     }
 
-    function Bx() {
-      return Promise.all([Qm.e(275), Qm.e(281)]).then((() => Qm(54991)))
+    function LE() {
+      return Promise.all([aD.e(275), aD.e(281)]).then((() => aD(55437)))
     }
 
-    function px() {
-      return Qm.e(275).then((() => Qm(54996)))
+    function xE() {
+      return aD.e(275).then((() => aD(55444)))
     }
-    async function lx() {
+    async function iE() {
       return await async function() {
-        if ((0, tx.f)()) {
-          if ((0, gm.f)()) try {
-            await (0, tx.q)("wasm loads ahead");
-            const mm = await (0, Sx.importClientLoad)();
-            Tx = !0, (0, kx.j)("prefetch"), await Promise.race([mm.startLoadAheadOfJoin(rx()), dx()]), await (0, tx.q)("wasm previews");
+        if ((0, bE.c)()) {
+          if ((0, vD.f)()) try {
+            await (0, bE.h)("wasm loads ahead");
+            const DD = await (0, NE.importClientLoad)();
+            GE = !0, (0, AE.g)("prefetch"), await Promise.race([DD.startLoadAheadOfJoin(tE()), KE()]), await (0, bE.h)("wasm previews");
             const {
-              pagePreviews: xm
-            } = await Promise.all([Qm.e(228), Qm.e(107), Qm.e(123), Qm.e(310), Qm.e(153), Qm.e(293), Qm.e(124), Qm.e(318), Qm.e(314), Qm.e(114), Qm.e(292), Qm.e(60), Qm.e(206), Qm.e(351), Qm.e(313), Qm.e(85)]).then((() => Qm(55024)));
-            xm().prefetch((0, tx.f)() ? tx.q : void 0)
-          } catch (mm) {
-            console.warn("[bloxd-wasm-client] the previews' loads ahead of need did not start: the open loads them itself", mm)
+              pagePreviews: ED
+            } = await Promise.all([aD.e(228), aD.e(107), aD.e(123), aD.e(310), aD.e(153), aD.e(293), aD.e(124), aD.e(318), aD.e(314), aD.e(114), aD.e(292), aD.e(60), aD.e(206), aD.e(351), aD.e(313), aD.e(85)]).then((() => aD(55475)));
+            ED().prefetch((0, bE.c)() ? bE.h : void 0)
+          } catch (DD) {
+            console.warn("[bloxd-wasm-client] the previews' loads ahead of need did not start: the open loads them itself", DD)
           }
-          await dx()
+          await KE()
         }
-      }(), (0, Sx.loadWasmPreviews)()
+      }(), (0, NE.loadWasmPreviews)()
     }
-    Px || (Px = !0, document.addEventListener("keydown", (mm => {
-      ! function(mm, xm) {
-        if (!Om.e.get("isKeydownEnabled") || mm.repeat || (0, bx.c)(mm)) return;
-        if ("Escape" !== mm.key && (0, bx.f)(mm.target)) return;
-        const Qm = mm.code;
-        "Escape" === mm.key ? (0, Vx.m)(mm) : Dx.t.OpenSettingsPage.includes(Qm) ? (0, Vx.M)(mm, ex.r.SETTINGS) : Dx.t.OpenSettings.includes(Qm) ? (0, Vx.L)(mm) : Dx.t.OpenCharacterCustomization.includes(Qm) ? (0, Fx.b)() || (0, Vx.M)(mm, ex.r.CUSTOMISATION, xm()) : Dx.t.ShowDebugOverlay.includes(Qm) && Om.e.set({
-          showDebugOverlay: !Om.e.get("showDebugOverlay")
+    eE || (eE = !0, document.addEventListener("keydown", (DD => {
+      ! function(DD, ED) {
+        if (!kD.d.get("isKeydownEnabled") || DD.repeat || (0, CE.b)(DD)) return;
+        if ("Escape" !== DD.key && (0, CE.e)(DD.target)) return;
+        const aD = DD.code;
+        "Escape" === DD.key ? (0, FE.m)(DD) : jE.C.OpenSettingsPage.includes(aD) ? (0, FE.S)(DD, yE.p.SETTINGS) : jE.C.OpenSettings.includes(aD) ? (0, FE.Q)(DD) : jE.C.OpenCharacterCustomization.includes(aD) ? (0, SE.d)() || (0, FE.S)(DD, yE.p.CUSTOMISATION, ED()) : jE.C.ShowDebugOverlay.includes(aD) && kD.d.set({
+          showDebugOverlay: !kD.d.get("showDebugOverlay")
         })
-      }(mm, ux)
-    })), document.addEventListener("pointerup", yx, !0), document.addEventListener("click", yx, !0)), (0, gm.f)() ? (0, cm.f)(fx) : Gx("save_data");
-    const Mx = Om.e.get("router");
-    null === Mx ? console.warn("[bloxd-wasm-client] no router as the matchmaking chunk loads: the join's loads start with the join") : function mm(xm) {
-        if ((0, Ux.f)(xm.state.location.pathname)) return wx(), void(0, Sx.loadWasmPlay)().catch((() => {}));
-        const Qm = xm.subscribe((am => {
-          (0, Ux.f)(am.location.pathname) && (Qm(), wx(), (0, hx.c)().then((() => {
-            mm(xm)
+      }(DD, VE)
+    })), document.addEventListener("pointerup", uE, !0), document.addEventListener("click", uE, !0)), (0, vD.f)() ? (0, sD.d)(rE) : QE("save_data");
+    const zE = kD.d.get("router");
+    null === zE ? console.warn("[bloxd-wasm-client] no router as the matchmaking chunk loads: the join's loads start with the join") : function DD(ED) {
+        if ((0, BE.g)(ED.state.location.pathname)) return RE(), void(0, NE.loadWasmPlay)().catch((() => {}));
+        const aD = ED.subscribe((cD => {
+          (0, BE.g)(cD.location.pathname) && (aD(), RE(), (0, qE.d)().then((() => {
+            DD(ED)
           })))
         }))
-      }(Mx),
+      }(zE),
       function() {
         const {
-          canUseShaderPacks: mm
-        } = Vm.featureFlags.settings;
-        var xm, am;
-        (0, ym.h)(mm) && !(0, ym.e)(mm) && (xm = Dm.f.getItem(Pm), am = Date.now(), "number" !== typeof xm || am < xm || am - xm >= tm) && (0, cm.f)((() => {
+          canUseShaderPacks: DD
+        } = FD.featureFlags.settings;
+        var ED, cD;
+        (0, uD.g)(DD) && !(0, uD.f)(DD) && (ED = jD.h.getItem(eD), cD = Date.now(), "number" !== typeof ED || cD < ED || cD - ED >= bD) && (0, sD.d)((() => {
           (async function() {
-            if ("landingPage" !== Om.e.get("gameState")) return;
-            const mm = await (0, um.d)();
-            if (void 0 === (null === mm || void 0 === mm ? void 0 : mm.listing)) return;
-            Dm.f.setItem(Pm, Date.now());
+            if ("landingPage" !== kD.d.get("gameState")) return;
+            const DD = await (0, VD.g)();
+            if (void 0 === (null === DD || void 0 === DD ? void 0 : DD.listing)) return;
+            jD.h.setItem(eD, Date.now());
             const {
-              followListingUpdates: xm
-            } = await Promise.all([Qm.e(107), Qm.e(203), Qm.e(204), Qm.e(201)]).then((() => Qm(55021)));
-            await xm(mm, mm.listing) || Dm.f.removeItem(Pm)
-          })().catch((mm => {
-            console.error("Failed to check the shader pack listing for an update", mm)
+              followListingUpdates: ED
+            } = await Promise.all([aD.e(107), aD.e(203), aD.e(204), aD.e(201)]).then((() => aD(55468)));
+            await ED(DD, DD.listing) || jD.h.removeItem(eD)
+          })().catch((DD => {
+            console.error("Failed to check the shader pack listing for an update", DD)
           }))
         }))
-      }(), em.shaderPackPage.prefetchHint() && (0, gm.f)() && (0, cm.f)((() => {
-        (0, nm.b)() || (0, Km.d)() || (0, Fm.shaderPackPresetTestUndecided)() || (0, bm.shaderPackPresetV2Undecided)() || (0, Fm.shaderPackPresetTestLeftHere)() || (0, Ym.b)() || ((0, ym.c)(!0), em.shaderPackPage.loadAhead().finally((() => {
-          (0, ym.c)(!1)
+      }(), yD.shaderPackPage.prefetchHint() && (0, vD.f)() && (0, sD.d)((() => {
+        (0, TD.c)() || (0, ID.d)() || (0, SD.shaderPackPresetTestUndecided)() || (0, CD.shaderPackPresetV2Undecided)() || (0, SD.shaderPackPresetTestLeftHere)() || (0, nD.e)() || ((0, uD.b)(!0), yD.shaderPackPage.loadAhead().finally((() => {
+          (0, uD.b)(!1)
         })))
       }));
-    const ix = function(mm) {
-      const xm = function(mm) {
-        return async function(xm, Qm, Om, nm, gm, Ym, cm) {
+    const fE = function(DD) {
+      const ED = function(DD) {
+        return async function(ED, aD, kD, TD, vD, nD, sD) {
           let {
-            retrying: Km,
-            state: ym
-          } = xm;
-          const em = Km ? null : arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null;
-          let Fm, bm = performance.now();
-          Ym.addEventListener("abort", (() => {
-            (0, pm.b)()
+            retrying: ID,
+            state: uD
+          } = ED;
+          const yD = ID ? null : arguments.length > 7 && void 0 !== arguments[7] ? arguments[7] : null;
+          let SD, CD = performance.now();
+          nD.addEventListener("abort", (() => {
+            (0, xD.b)()
           }), {
             once: !0
           });
           const {
-            serverWait: Vm
-          } = ym, Dm = function() {
-            let mm = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-            return gx(Qm, Om, gm, Ym, mm, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : mm, !(arguments.length > 2 && void 0 !== arguments[2] && arguments[2]), arguments.length > 3 && void 0 !== arguments[3] && arguments[3])
+            serverWait: FD
+          } = uD, jD = function() {
+            let DD = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+            return TE(aD, kD, vD, nD, DD, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : DD, !(arguments.length > 2 && void 0 !== arguments[2] && arguments[2]), arguments.length > 3 && void 0 !== arguments[3] && arguments[3])
           };
-          if ((0, Jm.F)(nm)) {
-            if (Ym.aborted) return ax();
-            const mm = Qm instanceof Am.f || Km ? null : (0, lm.q)((0, lm.g)(Qm, Om));
-            let xm = await (null !== mm && void 0 !== mm ? mm : Dm(!1, Km)),
-              am = null === mm ? xm : null;
-            if (null !== mm && performance.now() - xm.at > nx && !Ym.aborted) {
-              const mm = await Dm(!0);
-              am = mm, mm.result.isError() && !xm.result.isError() || (xm = mm)
+          if ((0, WD.L)(TD)) {
+            if (nD.aborted) return aE();
+            const DD = aD instanceof wD.e || ID ? null : (0, iD.k)((0, iD.e)(aD, kD));
+            let ED = await (null !== DD && void 0 !== DD ? DD : jD(!1, ID)),
+              cD = null === DD ? ED : null;
+            if (null !== DD && performance.now() - ED.at > kE && !nD.aborted) {
+              const DD = await jD(!0);
+              cD = DD, DD.result.isError() && !ED.result.isError() || (ED = DD)
             }
-            const Xm = await (0, im.l)(xm, (mm => Dm(!1, !1, !0, mm)), Vm);
-            if (null === Xm) return ax();
-            Xm !== xm && (am = Xm), null !== am && (null === em || void 0 === em || em.markAnswer("own", am)), xm = Xm;
-            const nm = xm.result;
-            if (bm = xm.at, Ym.aborted || Gm.h.matchmakingEnded(nm.isError() ? null : xm.at), nm.isError()) {
-              const mm = nm.asError();
-              return console.log("Join room did not succeed, reason:", mm.message), mm.forward()
+            const mD = await (0, fD.n)(ED, (DD => jD(!1, !1, !0, DD)), FD);
+            if (null === mD) return aE();
+            mD !== ED && (cD = mD), null !== cD && (null === yD || void 0 === yD || yD.markAnswer("own", cD)), ED = mD;
+            const TD = ED.result;
+            if (CD = ED.at, nD.aborted || QD.i.matchmakingEnded(TD.isError() ? null : ED.at), TD.isError()) {
+              const DD = TD.asError();
+              return console.log("Join room did not succeed, reason:", DD.message), DD.forward()
             }
-            Fm = nm.getValue(), Im.c.afterMatchmade(Fm.endpoint)
+            SD = TD.getValue(), XD.g.afterMatchmade(SD.endpoint)
           } else {
-            Gm.h.skipPlayWait(), Xx(Qm, Om, gm, Ym, (0, pm.b)());
-            const mm = Yx(nm.replace("https://", "").replace("http://", ""));
-            if (mm.isError()) return mm.asError().forward();
-            Fm = {
-              endpoint: mm.getValue(),
-              gameNameWithVariation: Om,
-              lobbyName: Qm instanceof Am.f ? Qm.getLobbyName() : Qm
+            QD.i.skipPlayWait(), cE(aD, kD, vD, nD, (0, xD.b)());
+            const DD = vE(TD.replace("https://", "").replace("http://", ""));
+            if (DD.isError()) return DD.asError().forward();
+            SD = {
+              endpoint: DD.getValue(),
+              gameNameWithVariation: kD,
+              lobbyName: aD instanceof wD.e ? aD.getLobbyName() : aD
             }
           }
-          if (Ym.aborted) return ax();
-          console.log(`Connecting to ${Fm.gameNameWithVariation} in lobby ${Fm.lobbyName} on game server ${Fm.endpoint}`), Sm.k.LK("matchmakeAndPlayStepCompleted", {
-            step: Xm.k.REQUEST_TO_MATCHMAKING,
+          if (nD.aborted) return aE();
+          console.log(`Connecting to ${SD.gameNameWithVariation} in lobby ${SD.lobbyName} on game server ${SD.endpoint}`), ND.l.Ou("matchmakeAndPlayStepCompleted", {
+            step: mD.p.REQUEST_TO_MATCHMAKING,
             totalSubSteps: 1
-          }), (0, rm.h)((0, Jm.F)(nm) ? em : null), ym.loadStartMarked || (sm.c.markGameLoadStart((0, Em.g)()), ym.loadStartMarked = !0), (0, hm.r)({
-            websocketUrl: Fm.endpoint,
-            gameNameWithVariation: Fm.gameNameWithVariation,
-            lobbyName: Fm.lobbyName
-          }), Sm.k.LK("loadingScreenState", "loadingPage:loadingGame");
-          const um = async () => {
-            const mm = await async function(mm, xm, Qm) {
-              const am = await (0, im.l)(await mm(!1, !1), (xm => mm(!0, xm)), Qm);
-              if (null === am) return ax();
-              const Xm = am.result;
-              if (!Xm.isError() && !xm.aborted) {
+          }), (0, tD.k)((0, WD.L)(TD) ? yD : null), uD.loadStartMarked || (HD.b.markGameLoadStart((0, oD.f)()), uD.loadStartMarked = !0), (0, qD.s)({
+            websocketUrl: SD.endpoint,
+            gameNameWithVariation: SD.gameNameWithVariation,
+            lobbyName: SD.lobbyName
+          }), ND.l.Ou("loadingScreenState", "loadingPage:loadingGame");
+          const VD = async () => {
+            const DD = await async function(DD, ED, aD) {
+              const cD = await (0, fD.n)(await DD(!1, !1), (ED => DD(!0, ED)), aD);
+              if (null === cD) return aE();
+              const mD = cD.result;
+              if (!mD.isError() && !ED.aborted) {
                 const {
-                  endpoint: mm,
-                  gameNameWithVariation: xm,
-                  lobbyName: Qm
-                } = Xm.getValue();
-                (0, hm.r)({
-                  websocketUrl: mm,
-                  gameNameWithVariation: xm,
-                  lobbyName: Qm
+                  endpoint: DD,
+                  gameNameWithVariation: ED,
+                  lobbyName: aD
+                } = mD.getValue();
+                (0, qD.s)({
+                  websocketUrl: DD,
+                  gameNameWithVariation: ED,
+                  lobbyName: aD
                 })
               }
-              return Xm
-            }(((mm, xm) => Dm(!1, !0, mm, xm)), Ym, Vm);
-            return mm.isError() || (Fm = mm.getValue(), bm = performance.now()), mm
-          }, Pm = !(0, Jm.F)(nm), tm = async xm => {
-            const Qm = await mm({
-              place: Fm,
-              userContext: gm,
-              direct: Pm,
-              matchedAt: bm,
-              rematch: um
-            }, xm);
-            return Qm.isError() && !xm.aborted && Im.c.afterAttemptFailed(Fm.endpoint, Qm.asError().debugResult), Qm
-          }, km = () => (0, Zm.n)(new URL(Fm.endpoint).hostname), om = km() ? performance.now() : null, dm = Pm ? {
-            result: await tm(Ym),
+              return mD
+            }(((DD, ED) => jD(!1, !0, DD, ED)), nD, FD);
+            return DD.isError() || (SD = DD.getValue(), CD = performance.now()), DD
+          }, eD = !(0, WD.L)(TD), bD = async ED => {
+            const aD = await DD({
+              place: SD,
+              userContext: vD,
+              direct: eD,
+              matchedAt: CD,
+              rematch: VD
+            }, ED);
+            return aD.isError() && !ED.aborted && XD.g.afterAttemptFailed(SD.endpoint, aD.asError().debugResult), aD
+          }, AD = () => (0, MD.k)(new URL(SD.endpoint).hostname), PD = AD() ? performance.now() : null, KD = eD ? {
+            result: await bD(nD),
             blockedAt: null,
             failureChecked: !1
-          } : await async function(mm, xm, Qm) {
-            const am = new Tm.e(Qm),
-              Xm = new AbortController;
-            let Om = null,
-              nm = !1,
-              gm = null;
-            const Ym = Im.c.checkStalledJoin(mm, Xm.signal, (() => nm)).then((mm => {
-              gm = mm, "blocked" === mm && (Om = performance.now(), am.controller.abort())
+          } : await async function(DD, ED, aD) {
+            const cD = new GD.d(aD),
+              mD = new AbortController;
+            let kD = null,
+              TD = !1,
+              vD = null;
+            const nD = XD.g.checkStalledJoin(DD, mD.signal, (() => TD)).then((DD => {
+              vD = DD, "blocked" === DD && (kD = performance.now(), cD.controller.abort())
             }));
             try {
-              const mm = await xm(am.signal);
-              return nm = mm.isError() && void 0 !== mm.asError().debugResult.gameServerUnreachable, Xm.abort(), nm && await Ym, {
-                result: mm,
-                blockedAt: Om,
-                failureChecked: "reported" === gm
+              const DD = await ED(cD.signal);
+              return TD = DD.isError() && void 0 !== DD.asError().debugResult.gameServerUnreachable, mD.abort(), TD && await nD, {
+                result: DD,
+                blockedAt: kD,
+                failureChecked: "reported" === vD
               }
             } finally {
-              Xm.abort(), am.unfollow()
+              mD.abort(), cD.unfollow()
             }
-          }(Fm.endpoint, tm, Ym);
-          let Um = null !== om && void 0 !== om ? om : dm.blockedAt,
-            Nm = dm.result;
-          const wm = () => null === Um ? null : performance.now() - Um,
-            Mm = Nm.isError() && !0 === Nm.asError().debugResult.rematch,
-            Wm = Mm && !Km;
-          let jm = null;
-          if (!Nm.isError() || Pm || Ym.aborted || Mm || null !== dm.blockedAt || dm.failureChecked || (jm = await Im.c.afterJoinFailed(Fm.endpoint, Nm.asError().debugResult, wm())), Nm.isError() && !Pm && ("reroute" === jm || !Ym.aborted && (Wm || null !== dm.blockedAt))) {
-            if (Mm || (Um ??= performance.now(), Sm.k.LK("gameServerRouteSwitched")), Ym.aborted) return Qx(Um), ax();
-            console.log("Matchmaking again"), ym.matchmadeAgain = !0;
-            const mm = await um();
-            if (mm.isError()) return mm.asError().forward();
-            if (Ym.aborted) return Qx(Um), ax();
-            Nm = await tm(Ym), jm = null, !Nm.isError() || Ym.aborted || Mm && !km() || (jm = await Im.c.afterJoinFailed(Fm.endpoint, Nm.asError().debugResult, wm()))
+          }(SD.endpoint, bD, nD);
+          let BD = null !== PD && void 0 !== PD ? PD : KD.blockedAt,
+            JD = KD.result;
+          const RD = () => null === BD ? null : performance.now() - BD,
+            zD = JD.isError() && !0 === JD.asError().debugResult.rematch,
+            lD = zD && !ID;
+          let hD = null;
+          if (!JD.isError() || eD || nD.aborted || zD || null !== KD.blockedAt || KD.failureChecked || (hD = await XD.g.afterJoinFailed(SD.endpoint, JD.asError().debugResult, RD())), JD.isError() && !eD && ("reroute" === hD || !nD.aborted && (lD || null !== KD.blockedAt))) {
+            if (zD || (BD ??= performance.now(), ND.l.Ou("gameServerRouteSwitched")), nD.aborted) return EE(BD), aE();
+            console.log("Matchmaking again"), uD.matchmadeAgain = !0;
+            const DD = await VD();
+            if (DD.isError()) return DD.asError().forward();
+            if (nD.aborted) return EE(BD), aE();
+            JD = await bD(nD), hD = null, !JD.isError() || nD.aborted || zD && !AD() || (hD = await XD.g.afterJoinFailed(SD.endpoint, JD.asError().debugResult, RD()))
           }
-          if (Nm.isError() && "retry" === jm && !Ym.aborted && Im.c.takeAutoRetry()) {
-            if (!await Im.c.waitToRetry(Ym)) return ax();
-            console.log("Joining through Cloudflare again"), ym.matchmadeAgain = !0;
-            const mm = await um();
-            if (Ym.aborted) return ax();
-            if (mm.isError()) return Im.c.afterAutoRetryFailed(null), Nm.asError().forward();
-            if (Nm = await tm(Ym), Nm.isError() && !Ym.aborted) {
-              const mm = Nm.asError().debugResult;
-              await Im.c.afterJoinFailed(Fm.endpoint, mm, null), Im.c.afterAutoRetryFailed(mm)
-            } else if (!Nm.isError()) {
-              var qm;
-              Im.c.afterAutoRetryJoined(null !== (qm = wm()) && void 0 !== qm ? qm : 0)
+          if (JD.isError() && "retry" === hD && !nD.aborted && XD.g.takeAutoRetry()) {
+            if (!await XD.g.waitToRetry(nD)) return aE();
+            console.log("Joining through Cloudflare again"), uD.matchmadeAgain = !0;
+            const DD = await VD();
+            if (nD.aborted) return aE();
+            if (DD.isError()) return XD.g.afterAutoRetryFailed(null), JD.asError().forward();
+            if (JD = await bD(nD), JD.isError() && !nD.aborted) {
+              const DD = JD.asError().debugResult;
+              await XD.g.afterJoinFailed(SD.endpoint, DD, null), XD.g.afterAutoRetryFailed(DD)
+            } else if (!JD.isError()) {
+              var YD;
+              XD.g.afterAutoRetryJoined(null !== (YD = RD()) && void 0 !== YD ? YD : 0)
             }
           }
-          return Nm.isError() ? (!0 === Nm.asError().debugResult.bQ && Ym.aborted && Qx(Um), Nm.asError().forward()) : (Im.c.afterJoined(Fm.endpoint), Sm.k.LK("joinedGame", {
-            gameNameWithVariation: Fm.gameNameWithVariation,
-            lobbyName: Fm.lobbyName
-          }), (0, fm.ab)(), (0, Bm.h)(), am.b.value({
-            gameNameWithVariation: Fm.gameNameWithVariation,
-            lobbyName: Fm.lobbyName
+          return JD.isError() ? (!0 === JD.asError().debugResult.ka && nD.aborted && EE(BD), JD.asError().forward()) : (XD.g.afterJoined(SD.endpoint), ND.l.Ou("joinedGame", {
+            gameNameWithVariation: SD.gameNameWithVariation,
+            lobbyName: SD.lobbyName
+          }), (0, rD.W)(), (0, LD.i)(), cD.c.value({
+            gameNameWithVariation: SD.gameNameWithVariation,
+            lobbyName: SD.lobbyName
           }))
         }
-      }(mm);
+      }(DD);
       return function() {
-        for (var mm = arguments.length, Qm = new Array(mm), am = 0; am < mm; am++) Qm[am] = arguments[am];
-        const [Xm, , Om, , nm, gm] = Qm, Ym = {
+        for (var DD = arguments.length, aD = new Array(DD), cD = 0; cD < DD; cD++) aD[cD] = arguments[cD];
+        const [mD, , kD, , TD, vD] = aD, nD = {
           loadStartMarked: !1,
           matchmadeAgain: !1,
-          serverWait: new im.d(nm, (mm => {
-            Sm.k.LK("waitingForServer", mm)
+          serverWait: new fD.d(TD, (DD => {
+            ND.l.Ou("waitingForServer", DD)
           }))
         };
-        return xx((mm => xm({
-          retrying: mm,
-          state: Ym
-        }, ...Qm)), {
-          direct: !(0, Jm.F)(Om),
-          quickPlay: (0, Jm.F)(Xm),
-          updateRejoin: gm,
-          review: (0, hm.k)(),
-          matchmadeAgain: () => Ym.matchmadeAgain
-        }, nm)
+        return DE((DD => ED({
+          retrying: DD,
+          state: nD
+        }, ...aD)), {
+          direct: !(0, WD.L)(kD),
+          quickPlay: (0, WD.L)(mD),
+          updateRejoin: vD,
+          review: (0, qD.m)(),
+          matchmadeAgain: () => nD.matchmadeAgain
+        }, TD)
       }
-    }((async function(mm, xm) {
+    }((async function(DD, ED) {
       let {
-        place: Qm,
-        userContext: Om,
-        direct: nm,
-        matchedAt: gm,
-        rematch: Ym
-      } = mm;
-      const cm = nm ? 1 / 0 : gm;
-      let Km;
+        place: aD,
+        userContext: kD,
+        direct: TD,
+        matchedAt: vD,
+        rematch: nD
+      } = DD;
+      const sD = TD ? 1 / 0 : vD;
+      let ID;
       try {
-        Km = await (0, Sx.loadWasmPlay)()
-      } catch (ym) {
-        return console.error("The wasm client did not load:", ym), (0, hm.r)({
+        ID = await (0, NE.loadWasmPlay)()
+      } catch (uD) {
+        return console.error("The wasm client did not load:", uD), (0, qD.s)({
           websocketUrl: null
-        }), am.b.errorWithCode(String(ym), Xm.k.CONNECT_TO_GAME_SERVER, {
-          error: ym,
-          severity: xm.aborted ? "low" : "medium",
-          bQ: xm.aborted
+        }), cD.c.errorWithCode(String(uD), mD.p.CONNECT_TO_GAME_SERVER, {
+          error: uD,
+          severity: ED.aborted ? "low" : "medium",
+          ka: ED.aborted
         })
       }
-      return Km.playWasmGame({
-        userContext: Om,
-        place: Qm,
-        matchedAt: cm,
-        rematch: Ym
-      }, xm)
+      return ID.playWasmGame({
+        userContext: kD,
+        place: aD,
+        matchedAt: sD,
+        rematch: nD
+      }, ED)
     }));
 
-    function Wx() {
-      return (0, Sx.loadWasmPlay)().catch((() => {})), ix(...arguments)
+    function lE() {
+      return (0, NE.loadWasmPlay)().catch((() => {})), fE(...arguments)
     }
   },
-  10254: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => bm,
-      c: () => Jm,
-      f: () => um,
-      h: () => Pm,
-      l: () => Dm
+  10334: (DD, ED, aD) => {
+    aD.d(ED, {
+      d: () => CD,
+      g: () => WD,
+      i: () => VD,
+      m: () => eD,
+      o: () => jD
     });
-    var am = Qm(10263),
-      Xm = Qm(1567),
-      Om = Qm(32),
-      nm = Qm(822),
-      gm = Qm(1493),
-      Ym = Qm(2365),
-      cm = Qm(10258),
-      Km = Qm(2507),
-      ym = Qm(1717),
-      em = Qm(1700);
-    const Fm = 216e5,
-      bm = new Set(["seat_lost", "socket_unopened", "socket_timeout_unopened"]),
-      Vm = "gameServerRoute";
+    var cD = aD(10349),
+      mD = aD(1632),
+      kD = aD(44),
+      TD = aD(806),
+      vD = aD(1546),
+      nD = aD(2438),
+      sD = aD(10341),
+      ID = aD(2571),
+      uD = aD(1790),
+      yD = aD(1762);
+    const SD = 216e5,
+      CD = new Set(["seat_lost", "socket_unopened", "socket_timeout_unopened"]),
+      FD = "gameServerRoute";
 
-    function Dm(mm, xm) {
-      return mm.replace(/\/\/[^/:?]+/, `//${xm}`)
+    function jD(DD, ED) {
+      return DD.replace(/\/\/[^/:?]+/, `//${ED}`)
     }
 
-    function um(mm) {
-      return new URL(mm).hostname
+    function VD(DD) {
+      return new URL(DD).hostname
     }
-    async function Pm(mm, xm) {
-      const Qm = performance.now(),
-        am = await (0, gm.p)(mm, {
+    async function eD(DD, ED) {
+      const aD = performance.now(),
+        cD = await (0, vD.u)(DD, {
           cache: "no-store"
-        }, xm, (async mm => {
-          const xm = Math.round(performance.now() - Qm);
+        }, ED, (async DD => {
+          const ED = Math.round(performance.now() - aD);
           return {
-            answer: await tm(mm),
-            ms: xm
+            answer: await bD(DD),
+            ms: ED
           }
         }));
-      return null !== am && void 0 !== am ? am : {
+      return null !== cD && void 0 !== cD ? cD : {
         answer: "none",
         ms: 0
       }
     }
-    async function tm(mm) {
-      if (!mm.ok) {
-        const xm = await mm.text().catch((() => ""));
-        return 403 === mm.status && xm === am.e ? "ipv6Refused" : "other"
+    async function bD(DD) {
+      if (!DD.ok) {
+        const ED = await DD.text().catch((() => ""));
+        return 403 === DD.status && ED === cD.c ? "ipv6Refused" : "other"
       }
-      const xm = await mm.json().catch((() => null));
-      return "object" === typeof xm && null !== xm && Number.isFinite(xm.version) ? "ours" : "other"
+      const ED = await DD.json().catch((() => null));
+      return "object" === typeof ED && null !== ED && Number.isFinite(ED.version) ? "ours" : "other"
     }
-    const Jm = new class {
-      constructor(mm) {
-        this.deps = mm, this.autoRetriesLeft = 1, this.aliasFailedAt = null, this.directRttTimed = !1
+    const WD = new class {
+      constructor(DD) {
+        this.deps = DD, this.autoRetriesLeft = 1, this.aliasFailedAt = null, this.directRttTimed = !1
       }
-      hostFor(mm) {
-        return (0, am.p)(mm) && this.holdsAlias() ? (0, am.h)(mm) : mm
+      hostFor(DD) {
+        return (0, cD.l)(DD) && this.holdsAlias() ? (0, cD.e)(DD) : DD
       }
-      async afterJoinFailed(mm, xm) {
-        let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      async afterJoinFailed(DD, ED) {
+        let aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
         if (!this.deps.enabled) return null;
-        const Xm = um(mm);
-        return (0, am.n)(Xm) ? await this.afterAliasJoinFailed(Xm, xm, Qm) : void 0 !== xm.gameServerUnreachable && this.checksJoinsTo(Xm) && this.settle(await this.check(Xm)) ? "reroute" : null
+        const mD = VD(DD);
+        return (0, cD.k)(mD) ? await this.afterAliasJoinFailed(mD, ED, aD) : void 0 !== ED.gameServerUnreachable && this.checksJoinsTo(mD) && this.settle(await this.check(mD)) ? "reroute" : null
       }
-      afterAttemptFailed(mm, xm) {
+      afterAttemptFailed(DD, ED) {
         let {
-          joinFailure: Qm
-        } = xm;
-        this.deps.enabled && void 0 !== Qm && "refused" !== Qm.at && (0, am.p)(um(mm)) && this.deps.report("game_server_route", `direct_join_failed:${Qm.at}`, Qm.code)
+          joinFailure: aD
+        } = ED;
+        this.deps.enabled && void 0 !== aD && "refused" !== aD.at && (0, cD.l)(VD(DD)) && this.deps.report("game_server_route", `direct_join_failed:${aD.at}`, aD.code)
       }
-      async afterEarlySilence(mm, xm) {
-        const Qm = um(mm),
-          Xm = this.stored();
-        if ((0, am.n)(Qm) && "cloudflare" === (null === Xm || void 0 === Xm ? void 0 : Xm.route) && Xm.until - this.deps.now() <= Fm && this.deps.storage.removeItem(Vm), !this.deps.enabled || !(0, am.p)(Qm)) return null;
-        const Om = (0, am.h)(Qm),
-          nm = this.probeHost(Om, 4e3);
+      async afterEarlySilence(DD, ED) {
+        const aD = VD(DD),
+          mD = this.stored();
+        if ((0, cD.k)(aD) && "cloudflare" === (null === mD || void 0 === mD ? void 0 : mD.route) && mD.until - this.deps.now() <= SD && this.deps.storage.removeItem(FD), !this.deps.enabled || !(0, cD.l)(aD)) return null;
+        const kD = (0, cD.e)(aD),
+          TD = this.probeHost(kD, 4e3);
         if (await this.deps.silenceSwitchOff()) return null;
         const {
-          answer: gm
-        } = await nm;
-        return "ours" !== gm ? "none" === gm ? "unanswered" : null : (this.deps.report("game_server_route", "early_silence", xm), Dm(mm, Om))
+          answer: vD
+        } = await TD;
+        return "ours" !== vD ? "none" === vD ? "unanswered" : null : (this.deps.report("game_server_route", "early_silence", ED), jD(DD, kD))
       }
-      afterCarried(mm) {
-        this.deps.report("game_server_route", "early_silence_carried", mm), "cloudflare" !== this.heldRoute() && this.store({
+      afterCarried(DD) {
+        this.deps.report("game_server_route", "early_silence_carried", DD), "cloudflare" !== this.heldRoute() && this.store({
           route: "cloudflare",
-          until: this.deps.now() + Fm
+          until: this.deps.now() + SD
         })
       }
       holdsAlias() {
@@ -782,352 +782,352 @@ export const modules = {
       takeAutoRetry() {
         return !(this.autoRetriesLeft <= 0) && (this.autoRetriesLeft--, !0)
       }
-      async waitToRetry(mm) {
-        const xm = 1e3 + 2e3 * this.deps.random();
-        return await this.deps.sleep(xm, mm).then((() => !0), (() => !1))
+      async waitToRetry(DD) {
+        const ED = 1e3 + 2e3 * this.deps.random();
+        return await this.deps.sleep(ED, DD).then((() => !0), (() => !1))
       }
-      afterAutoRetryJoined(mm) {
-        this.deps.enabled && this.deps.report("game_server_route", "cf_retry_joined", mm)
+      afterAutoRetryJoined(DD) {
+        this.deps.enabled && this.deps.report("game_server_route", "cf_retry_joined", DD)
       }
-      afterAutoRetryFailed(mm) {
+      afterAutoRetryFailed(DD) {
         if (!this.deps.enabled) return;
-        if (null === mm) return void this.deps.report("game_server_route", "cf_retry_failed:matchmake", 0);
+        if (null === DD) return void this.deps.report("game_server_route", "cf_retry_failed:matchmake", 0);
         const {
-          joinFailure: xm
-        } = mm;
-        void 0 === xm ? this.deps.report("game_server_route", "cf_retry_failed:other", 0) : "refused" === xm.at ? this.deps.report("game_server_route", "cf_retry_failed:refused", xm.code) : this.deps.report("game_server_route", `cf_retry_failed:${xm.at}`, xm.code)
+          joinFailure: ED
+        } = DD;
+        void 0 === ED ? this.deps.report("game_server_route", "cf_retry_failed:other", 0) : "refused" === ED.at ? this.deps.report("game_server_route", "cf_retry_failed:refused", ED.code) : this.deps.report("game_server_route", `cf_retry_failed:${ED.at}`, ED.code)
       }
-      afterMatchmade(mm) {
+      afterMatchmade(DD) {
         if (!this.deps.enabled || null === this.aliasFailedAt) return;
-        const xm = (0, am.n)(um(mm));
-        this.deps.report("game_server_route", xm ? "manual_retry_cf" : "manual_retry_direct", this.deps.now() - this.aliasFailedAt), this.aliasFailedAt = null
+        const ED = (0, cD.k)(VD(DD));
+        this.deps.report("game_server_route", ED ? "manual_retry_cf" : "manual_retry_direct", this.deps.now() - this.aliasFailedAt), this.aliasFailedAt = null
       }
-      async checkStalledJoin(mm, xm, Qm) {
-        const am = um(mm);
-        if (!this.deps.enabled || !this.checksJoinsTo(am) || !await this.deps.seatLegs.whenSlow(xm)) return null;
-        const Xm = this.deps.seatLegs.answered,
-          Om = await this.check(am);
-        return Qm() ? this.settle(Om) ? "blocked" : "reported" : "blocked" !== Om.outcome || xm.aborted || this.deps.seatLegs.answered !== Xm ? null : (this.settle(Om), "blocked")
+      async checkStalledJoin(DD, ED, aD) {
+        const cD = VD(DD);
+        if (!this.deps.enabled || !this.checksJoinsTo(cD) || !await this.deps.seatLegs.whenSlow(ED)) return null;
+        const mD = this.deps.seatLegs.answered,
+          kD = await this.check(cD);
+        return aD() ? this.settle(kD) ? "blocked" : "reported" : "blocked" !== kD.outcome || ED.aborted || this.deps.seatLegs.answered !== mD ? null : (this.settle(kD), "blocked")
       }
-      afterAliasJoinLeft(mm) {
-        this.deps.enabled && this.deps.report("game_server_route", "cf_join_left", mm)
+      afterAliasJoinLeft(DD) {
+        this.deps.enabled && this.deps.report("game_server_route", "cf_join_left", DD)
       }
-      afterJoined(mm) {
+      afterJoined(DD) {
         if (!this.deps.enabled) return;
         this.aliasFailedAt = null;
-        const xm = um(mm),
-          Qm = (0, am.n)(xm);
-        if (!Qm && !(0, am.p)(xm)) return;
-        Qm && this.deps.report("game_server_route", "cf_join", 0);
-        const Xm = Qm || this.deps.random() < .01,
-          Om = this.deps.sampledPage && !this.directRttTimed;
-        if (!Xm && !Om) return;
+        const ED = VD(DD),
+          aD = (0, cD.k)(ED);
+        if (!aD && !(0, cD.l)(ED)) return;
+        aD && this.deps.report("game_server_route", "cf_join", 0);
+        const mD = aD || this.deps.random() < .01,
+          kD = this.deps.sampledPage && !this.directRttTimed;
+        if (!mD && !kD) return;
         this.directRttTimed = !0;
-        const nm = Qm ? (0, am.k)(xm) : xm;
+        const TD = aD ? (0, cD.g)(ED) : ED;
         this.deps.delay(2e4).then((async () => {
-          await this.reportRtt(nm, "direct", "direct_failed"), Xm && await this.reportRtt((0, am.h)(nm), "cf", "cf_failed")
+          await this.reportRtt(TD, "direct", "direct_failed"), mD && await this.reportRtt((0, cD.e)(TD), "cf", "cf_failed")
         }))
       }
-      async afterAliasJoinFailed(mm, xm, Qm) {
-        var am;
+      async afterAliasJoinFailed(DD, ED, aD) {
+        var cD;
         let {
-          gameServerUnreachable: Xm,
-          joinFailure: Om
-        } = xm;
-        return void 0 === Om ? null : "refused" === Om.at ? (this.deps.report("game_server_route", "cf_join_refused", Om.code), null) : (this.deps.report("game_server_route", `cf_join_failed:${Om.at}`, Om.code), null !== Qm && this.deps.report("game_server_route", "cf_failed_since_route", Qm), this.aliasFailedAt = this.deps.now(), void 0 === Xm ? null : "cloudflare" === (null === (am = this.stored()) || void 0 === am ? void 0 : am.route) && "ours" === (await this.probeHost(mm)).answer ? "cloudflare" === this.heldRoute() && bm.has(Om.at) ? "retry" : null : (this.deps.report("game_server_route", "cf_unreachable", 0), this.store({
+          gameServerUnreachable: mD,
+          joinFailure: kD
+        } = ED;
+        return void 0 === kD ? null : "refused" === kD.at ? (this.deps.report("game_server_route", "cf_join_refused", kD.code), null) : (this.deps.report("game_server_route", `cf_join_failed:${kD.at}`, kD.code), null !== aD && this.deps.report("game_server_route", "cf_failed_since_route", aD), this.aliasFailedAt = this.deps.now(), void 0 === mD ? null : "cloudflare" === (null === (cD = this.stored()) || void 0 === cD ? void 0 : cD.route) && "ours" === (await this.probeHost(DD)).answer ? "cloudflare" === this.heldRoute() && CD.has(kD.at) ? "retry" : null : (this.deps.report("game_server_route", "cf_unreachable", 0), this.store({
           route: "direct",
           until: this.deps.now() + 36e5
         }), null))
       }
-      checksJoinsTo(mm) {
-        return (0, am.p)(mm) && "direct" !== this.heldRoute()
+      checksJoinsTo(DD) {
+        return (0, cD.l)(DD) && "direct" !== this.heldRoute()
       }
-      settle(mm) {
+      settle(DD) {
         let {
-          outcome: xm,
-          cfMs: Qm
-        } = mm;
-        return this.deps.report("game_server_route", xm, Qm), "blocked" === xm && (this.store({
+          outcome: ED,
+          cfMs: aD
+        } = DD;
+        return this.deps.report("game_server_route", ED, aD), "blocked" === ED && (this.store({
           route: "cloudflare",
           until: this.deps.now() + 1728e5
         }), !0)
       }
-      async check(mm) {
-        const xm = this.probeHost((0, am.h)(mm));
-        if ("none" !== (await this.probeHost(mm)).answer) return {
+      async check(DD) {
+        const ED = this.probeHost((0, cD.e)(DD));
+        if ("none" !== (await this.probeHost(DD)).answer) return {
           outcome: "direct_reachable",
           cfMs: 0
         };
         const {
-          answer: Qm,
-          ms: Xm
-        } = await xm;
-        return "ours" !== Qm && "ipv6Refused" !== Qm ? {
+          answer: aD,
+          ms: mD
+        } = await ED;
+        return "ours" !== aD && "ipv6Refused" !== aD ? {
           outcome: "cf_unreachable",
           cfMs: 0
-        } : "none" !== (await this.probeHost(mm)).answer ? {
+        } : "none" !== (await this.probeHost(DD)).answer ? {
           outcome: "direct_reachable",
-          cfMs: Xm
+          cfMs: mD
         } : {
-          outcome: "ipv6Refused" === Qm ? "blocked_ipv6" : "blocked",
-          cfMs: Xm
+          outcome: "ipv6Refused" === aD ? "blocked_ipv6" : "blocked",
+          cfMs: mD
         }
       }
-      async reportRtt(mm, xm, Qm) {
-        const am = "ours" === (await this.probeHost(mm)).answer ? await this.probeHost(mm) : null;
-        "ours" === (null === am || void 0 === am ? void 0 : am.answer) ? this.deps.report("game_server_rtt", xm, am.ms): this.deps.report("game_server_rtt", Qm, 0)
+      async reportRtt(DD, ED, aD) {
+        const cD = "ours" === (await this.probeHost(DD)).answer ? await this.probeHost(DD) : null;
+        "ours" === (null === cD || void 0 === cD ? void 0 : cD.answer) ? this.deps.report("game_server_rtt", ED, cD.ms): this.deps.report("game_server_rtt", aD, 0)
       }
-      probeHost(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 8e3;
-        return this.deps.probe(`https://${mm}/version`, xm)
+      probeHost(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 8e3;
+        return this.deps.probe(`https://${DD}/version`, ED)
       }
       stored() {
-        return function(mm) {
-          if ("object" !== typeof mm || null === mm) return null;
+        return function(DD) {
+          if ("object" !== typeof DD || null === DD) return null;
           const {
-            route: xm,
-            until: Qm
-          } = mm;
-          return "cloudflare" !== xm && "direct" !== xm || "number" !== typeof Qm ? null : {
-            route: xm,
-            until: Qm
+            route: ED,
+            until: aD
+          } = DD;
+          return "cloudflare" !== ED && "direct" !== ED || "number" !== typeof aD ? null : {
+            route: ED,
+            until: aD
           }
-        }(this.deps.storage.getItem(Vm))
+        }(this.deps.storage.getItem(FD))
       }
       heldRoute() {
-        const mm = this.stored();
-        return null !== mm && mm.until > this.deps.now() ? mm.route : null
+        const DD = this.stored();
+        return null !== DD && DD.until > this.deps.now() ? DD.route : null
       }
-      store(mm) {
-        this.deps.storage.setItem(Vm, mm)
+      store(DD) {
+        this.deps.storage.setItem(FD, DD)
       }
     }({
-      storage: Om.f,
-      silenceSwitchOff: () => (0, em.c)(Xm.m, {
+      storage: kD.h,
+      silenceSwitchOff: () => (0, yD.b)(mD.j, {
         maxAgeMs: 0,
         timeoutMs: 4e3
       }),
-      probe: Pm,
-      report: Km.P,
-      sampledPage: ym.e,
-      enabled: !(0, nm.isDiscordClient)(),
+      probe: eD,
+      report: ID.O,
+      sampledPage: uD.e,
+      enabled: !(0, TD.isDiscordClient)(),
       now: Date.now,
       random: Math.random,
-      delay: mm => new Promise((xm => {
-        setTimeout(xm, mm)
+      delay: DD => new Promise((ED => {
+        setTimeout(ED, DD)
       })),
-      sleep: Ym.d,
-      seatLegs: cm.i
+      sleep: nD.e,
+      seatLegs: sD.k
     })
   },
-  42596: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => em,
-      g: () => Km,
-      i: () => Fm,
-      m: () => ym
+  42972: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => yD,
+      i: () => ID,
+      j: () => SD,
+      n: () => uD
     });
-    var am = Qm(135),
-      Xm = Qm(1108),
-      Om = Qm(1197),
-      nm = Qm(32);
-    const gm = {
+    var cD = aD(148),
+      mD = aD(1135),
+      kD = aD(1260),
+      TD = aD(44);
+    const vD = {
         idStorageKey: "playSessionId",
         lastActivityStorageKey: "playSessionLastActivityMs",
         expiryMs: 3e5
       },
-      Ym = "playSessionGameNameWithVariation",
-      cm = "wasMatchmakePlayer";
+      nD = "playSessionGameNameWithVariation",
+      sD = "wasMatchmakePlayer";
 
-    function Km() {
-      let mm = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : nm.i;
-      (0, Om.i)(mm, gm)
+    function ID() {
+      let DD = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : TD.j;
+      (0, kD.i)(DD, vD)
     }
 
-    function ym() {
-      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : nm.i).setItem(cm, !0)
+    function uD() {
+      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : TD.j).setItem(sD, !0)
     }
 
-    function em() {
-      let mm = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : nm.i;
-      return (0, Om.c)(mm, gm)
+    function yD() {
+      let DD = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : TD.j;
+      return (0, kD.c)(DD, vD)
     }
 
-    function Fm(mm) {
-      let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : nm.i;
-      const Qm = (0, Om.c)(xm, gm),
-        Km = function(mm) {
-          const xm = mm.getItem(Ym);
-          return "string" !== typeof xm ? null : xm
-        }(xm),
-        ym = function() {
-          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : nm.i).getItem(cm)
-        }(xm);
-      let em;
-      return em = null !== Qm && null !== Km && (0, Om.e)(xm, gm) && function(mm, xm, Qm) {
-          const Xm = (0, am.qb)(mm),
-            Om = (0, am.qb)(xm),
-            nm = (0, am.ob)(mm),
-            gm = (0, am.ob)(xm);
-          return !(Xm !== Om || !Qm) || Xm === Om && nm === gm
-        }(Km, mm, ym) ? Qm : (0, Xm.g)(), (0, Om.k)(xm, gm, em), xm.setItem(Ym, mm),
+    function SD(DD) {
+      let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : TD.j;
+      const aD = (0, kD.c)(ED, vD),
+        ID = function(DD) {
+          const ED = DD.getItem(nD);
+          return "string" !== typeof ED ? null : ED
+        }(ED),
+        uD = function() {
+          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : TD.j).getItem(sD)
+        }(ED);
+      let yD;
+      return yD = null !== aD && null !== ID && (0, kD.e)(ED, vD) && function(DD, ED, aD) {
+          const mD = (0, cD.Gb)(DD),
+            kD = (0, cD.Gb)(ED),
+            TD = (0, cD.Ab)(DD),
+            vD = (0, cD.Ab)(ED);
+          return !(mD !== kD || !aD) || mD === kD && TD === vD
+        }(ID, DD, uD) ? aD : (0, mD.e)(), (0, kD.l)(ED, vD, yD), ED.setItem(nD, DD),
         function() {
-          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : nm.i).removeItem(cm)
-        }(xm), em
+          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : TD.j).removeItem(sD)
+        }(ED), yD
     }
   },
-  42589: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => rm,
-      e: () => dm
+  42970: (DD, ED, aD) => {
+    aD.d(ED, {
+      c: () => tD,
+      g: () => KD
     });
-    var am = Qm(127),
-      Xm = Qm(123),
-      Om = Qm(1010),
-      nm = Qm(3944),
-      gm = Qm(451),
-      Ym = Qm(2444),
-      cm = Qm(135),
-      Km = Qm(463),
-      ym = Qm(2552),
-      em = Qm(1603),
-      Fm = Qm(7641),
-      bm = Qm(89),
-      Vm = Qm(822),
-      Dm = Qm(2403),
-      um = Qm(765),
-      Pm = Qm(42596),
-      tm = Qm(32),
-      Jm = Qm(1189),
-      Am = Qm(2181),
-      Zm = Qm(1012),
-      km = Qm(42204),
-      om = Qm(1747),
-      Sm = Qm(7202),
-      Tm = Qm(2263);
+    var cD = aD(144),
+      mD = aD(140),
+      kD = aD(1004),
+      TD = aD(3972),
+      vD = aD(436),
+      nD = aD(2513),
+      sD = aD(148),
+      ID = aD(453),
+      uD = aD(2606),
+      yD = aD(1669),
+      SD = aD(7680),
+      CD = aD(104),
+      FD = aD(806),
+      jD = aD(2478),
+      VD = aD(759),
+      eD = aD(42972),
+      bD = aD(44),
+      WD = aD(1254),
+      wD = aD(2250),
+      MD = aD(1011),
+      AD = aD(42564),
+      PD = aD(1815),
+      ND = aD(7280),
+      GD = aD(2333);
 
-    function rm() {
-      var mm, xm;
-      return [...null !== (mm = navigator.languages) && void 0 !== mm ? mm : [null !== (xm = navigator.language) && void 0 !== xm ? xm : "none"], "en-gb"]
+    function tD() {
+      var DD, ED;
+      return [...null !== (DD = navigator.languages) && void 0 !== DD ? DD : [null !== (ED = navigator.language) && void 0 !== ED ? ED : "none"], "en-gb"]
     }
 
-    function dm(mm, xm, Qm, dm, sm) {
-      const Gm = (0, am.g)(xm) ? (0, am.p)(xm) : null,
-        fm = mm.isLoggedIn() && void 0 !== (0, Xm.b)(Om.l, Vm.siteUsed) ? (0, Zm.h)() : null,
+    function KD(DD, ED, aD, KD, HD) {
+      const QD = (0, cD.k)(ED) ? (0, cD.r)(ED) : null,
+        rD = DD.isLoggedIn() && void 0 !== (0, mD.b)(kD.k, FD.siteUsed) ? (0, MD.g)() : null,
         {
-          review: hm
-        } = (0, om.e)(),
-        Um = {
-          cookies: (0, Dm.getAllCookiesForGameNameWithVariation)(xm),
-          isMobile: (0, bm.isMobile)(),
-          isUsingCustomGameTexturePack: null !== Gm && sm(Gm),
+          review: qD
+        } = (0, PD.e)(),
+        BD = {
+          cookies: (0, jD.getAllCookiesForGameNameWithVariation)(ED),
+          isMobile: (0, CD.isMobile)(),
+          isUsingCustomGameTexturePack: null !== QD && HD(QD),
           generalCookies: {
-            joinDiscord: !!tm.f.getItem("DiscordPressed"),
-            newGo: Fm.c,
-            ...(0, Am.f)(mm.getMetricsCookies()),
-            trafficCode: dm,
-            compliance: bm.compliance,
-            [nm.b]: String(!(0, Sm.b)())
+            joinDiscord: !!bD.h.getItem("DiscordPressed"),
+            newGo: SD.e,
+            ...(0, wD.g)(DD.getMetricsCookies()),
+            trafficCode: KD,
+            compliance: CD.compliance,
+            [TD.b]: String(!(0, ND.b)())
           },
           browserInfo: {
             ua: window.navigator.userAgent,
-            name: (0, bm.getBrowserName)(),
-            version: (0, bm.getBrowserVersion)(),
+            name: (0, CD.getBrowserName)(),
+            version: (0, CD.getBrowserVersion)(),
             platform: navigator.platform,
-            platformType: (0, bm.getPlatformType)(),
-            deviceType: (0, um.c)()
+            platformType: (0, CD.getPlatformType)(),
+            deviceType: (0, VD.d)()
           },
-          isLoggedIn: mm.isLoggedIn(),
-          lobbyName: Qm,
-          languages: rm(),
-          version: gm.c,
-          siteUsed: Vm.siteUsed,
-          subsiteUsed: Vm.subsiteUsed,
-          playSessionId: (0, Pm.i)(xm),
-          visitSessionId: (0, Jm.g)(),
-          clientReason: ym.o.reason,
-          budgetBasis: (0, km.j)(),
-          utcOffsetMinutes: (0, Ym.i)(),
-          inputClass: (0, Tm.e)(),
-          ...null !== em.h && {
-            diagClaim: em.h.claimId
+          isLoggedIn: DD.isLoggedIn(),
+          lobbyName: aD,
+          languages: tD(),
+          version: vD.d,
+          siteUsed: FD.siteUsed,
+          subsiteUsed: FD.subsiteUsed,
+          playSessionId: (0, eD.j)(ED),
+          visitSessionId: (0, WD.j)(),
+          clientReason: uD.o.reason,
+          budgetBasis: (0, AD.h)(),
+          utcOffsetMinutes: (0, nD.i)(),
+          inputClass: (0, GD.c)(),
+          ...null !== yD.m && {
+            diagClaim: yD.m.claimId
           },
-          ...null !== fm && {
-            webGpuLoss: fm
+          ...null !== rD && {
+            webGpuLoss: rD
           },
-          ...null !== hm && {
-            review: hm
+          ...null !== qD && {
+            review: qD
           }
         };
-      return null !== Gm && (0, cm.hc)(Gm) ? (Um.lobbyName = (0, am.f)(Gm, (0, am.l)(xm), Qm), {
-        roomName: `classic_${Km.e}`,
-        joinOptions: Um
+      return null !== QD && (0, sD.xc)(QD) ? (BD.lobbyName = (0, cD.g)(QD, (0, cD.q)(ED), aD), {
+        roomName: `classic_${ID.g}`,
+        joinOptions: BD
       }) : {
-        roomName: xm,
-        joinOptions: Um
+        roomName: ED,
+        joinOptions: BD
       }
     }
   },
-  42633: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => Xm
+  43006: (DD, ED, aD) => {
+    aD.d(ED, {
+      c: () => mD
     });
-    var am = Qm(1595);
+    var cD = aD(1665);
 
-    function Xm(mm) {
-      const xm = Math.round(performance.now());
-      if ("finish" === mm.step) {
+    function mD(DD) {
+      const ED = Math.round(performance.now());
+      if ("finish" === DD.step) {
         const {
-          tookMs: Qm,
-          ...Xm
-        } = mm;
-        (0, am.logClientMeasurement)("wasm_load_ahead", {
-          ms: xm,
-          took: Math.round(Qm)
-        }, Xm)
-      } else(0, am.logClientMeasurement)("wasm_load_ahead", {
-        ms: xm
-      }, mm)
+          tookMs: aD,
+          ...mD
+        } = DD;
+        (0, cD.logClientMeasurement)("wasm_load_ahead", {
+          ms: ED,
+          took: Math.round(aD)
+        }, mD)
+      } else(0, cD.logClientMeasurement)("wasm_load_ahead", {
+        ms: ED
+      }, DD)
     }
   },
-  10263: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => Ym,
-      h: () => Xm,
-      k: () => Om,
-      n: () => nm,
-      p: () => gm
+  10349: (DD, ED, aD) => {
+    aD.d(ED, {
+      c: () => nD,
+      e: () => mD,
+      g: () => kD,
+      k: () => TD,
+      l: () => vD
     });
-    const am = "cf-";
+    const cD = "cf-";
 
-    function Xm(mm) {
-      return `${am}${mm}`
+    function mD(DD) {
+      return `${cD}${DD}`
     }
 
-    function Om(mm) {
-      return mm.slice(am.length)
+    function kD(DD) {
+      return DD.slice(cD.length)
     }
 
-    function nm(mm) {
-      return mm.startsWith(Xm("game-server-"))
+    function TD(DD) {
+      return DD.startsWith(mD("game-server-"))
     }
 
-    function gm(mm) {
-      return /^game-server-[a-z0-9-]+\.bloxd\.io$/i.test(mm)
+    function vD(DD) {
+      return /^game-server-[a-z0-9-]+\.bloxd\.io$/i.test(DD)
     }
-    const Ym = "ipv6_unsupported"
+    const nD = "ipv6_unsupported"
   },
-  42615: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => Xm
+  42990: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => mD
     });
-    var am = Qm(110);
+    var cD = aD(128);
 
-    function Xm(mm) {
-      var xm, Qm;
-      return null !== (xm = null === (Qm = (0, am.j)(mm)) || void 0 === Qm ? void 0 : Qm.defaultListedVariation) && void 0 !== xm ? xm : mm
+    function mD(DD) {
+      var ED, aD;
+      return null !== (ED = null === (aD = (0, cD.p)(DD)) || void 0 === aD ? void 0 : aD.defaultListedVariation) && void 0 !== ED ? ED : DD
     }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

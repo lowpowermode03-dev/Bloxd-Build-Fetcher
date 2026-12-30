@@ -1,80 +1,80 @@
 export const id = 133;
 export const ids = [133];
 export const modules = {
-  10845: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => ym,
-      e: () => Dm,
-      i: () => em,
-      k: () => gm,
-      l: () => cm,
-      n: () => Km,
-      r: () => Fm,
-      s: () => um,
-      v: () => Vm,
-      w: () => nm
+  10880: (DD, ED, aD) => {
+    aD.d(ED, {
+      c: () => uD,
+      f: () => jD,
+      g: () => yD,
+      k: () => vD,
+      n: () => sD,
+      r: () => ID,
+      s: () => SD,
+      t: () => VD,
+      x: () => FD,
+      z: () => TD
     });
-    var am = Qm(135),
-      Xm = Qm(7844);
-    const Om = 4;
+    var cD = aD(148),
+      mD = aD(7866);
+    const kD = 4;
 
-    function nm(mm) {
-      return Math.min(mm.winners.length, Om)
+    function TD(DD) {
+      return Math.min(DD.winners.length, kD)
     }
 
-    function gm(mm, xm) {
-      var Qm;
-      let Xm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const Om = new Set(mm.winnerIndices),
-        nm = new Set(mm.svpIndices),
-        gm = mm.players.map(((Qm, gm) => {
-          var Ym;
+    function vD(DD, ED) {
+      var aD;
+      let mD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const kD = new Set(DD.winnerIndices),
+        TD = new Set(DD.svpIndices),
+        vD = DD.players.map(((aD, vD) => {
+          var nD;
           return {
-            ...Qm,
-            index: gm,
-            isLocal: null !== xm && Qm.id === xm,
-            isViewer: null !== Xm && Xm !== xm && Qm.id === Xm,
-            won: Om.has(gm),
-            isMvp: mm.mvpIndex === gm,
-            isSvp: nm.has(gm),
-            colour: mm.teams && null !== Qm.team && null !== (Ym = (0, am.Z)(Qm.team)) && void 0 !== Ym ? Ym : null
+            ...aD,
+            index: vD,
+            isLocal: null !== ED && aD.id === ED,
+            isViewer: null !== mD && mD !== ED && aD.id === mD,
+            won: kD.has(vD),
+            isMvp: DD.mvpIndex === vD,
+            isSvp: TD.has(vD),
+            colour: DD.teams && null !== aD.team && null !== (nD = (0, cD.gb)(aD.team)) && void 0 !== nD ? nD : null
           }
         })),
-        cm = null !== (Qm = gm.find((mm => mm.isLocal))) && void 0 !== Qm ? Qm : null,
-        Km = mm.teams ? function(mm) {
-          const xm = new Map;
-          for (const am of mm) {
-            var Qm;
-            const mm = null !== (Qm = am.team) && void 0 !== Qm ? Qm : "";
-            let Xm = xm.get(mm);
-            void 0 === Xm && (Xm = {
-              team: mm,
-              colour: am.colour,
+        sD = null !== (aD = vD.find((DD => DD.isLocal))) && void 0 !== aD ? aD : null,
+        ID = DD.teams ? function(DD) {
+          const ED = new Map;
+          for (const cD of DD) {
+            var aD;
+            const DD = null !== (aD = cD.team) && void 0 !== aD ? aD : "";
+            let mD = ED.get(DD);
+            void 0 === mD && (mD = {
+              team: DD,
+              colour: cD.colour,
               won: !1,
               rows: []
-            }, xm.set(mm, Xm)), Xm.won ||= am.won, Xm.rows.push(am)
+            }, ED.set(DD, mD)), mD.won ||= cD.won, mD.rows.push(cD)
           }
-          return [...xm.values()]
-        }(gm) : [{
+          return [...ED.values()]
+        }(vD) : [{
           team: "",
           colour: null,
           won: !1,
-          rows: gm
+          rows: vD
         }];
       return {
-        report: mm,
-        result: Ym(mm, cm),
-        rows: gm,
-        local: cm,
-        groups: Km,
-        winners: gm.filter((mm => mm.won && !0 !== mm.left)),
-        winningGroup: mm.teams ? Km.find((mm => mm.won)) : void 0,
-        advanced: bm(mm, gm)
+        report: DD,
+        result: nD(DD, sD),
+        rows: vD,
+        local: sD,
+        groups: ID,
+        winners: vD.filter((DD => DD.won && !0 !== DD.left)),
+        winningGroup: DD.teams ? ID.find((DD => DD.won)) : void 0,
+        advanced: CD(DD, vD)
       }
     }
 
-    function Ym(mm, xm) {
-      switch (mm.outcome) {
+    function nD(DD, ED) {
+      switch (DD.outcome) {
         case "coop":
           return "coop";
         case "draw":
@@ -82,515 +82,515 @@ export const modules = {
         case "noWinner":
           return "over";
         case "teamWin":
-          return null === xm ? "over" : xm.won ? "victory" : "defeat"
+          return null === ED ? "over" : ED.won ? "victory" : "defeat"
       }
     }
 
-    function cm(mm) {
-      return mm.players.some((mm => null !== mm.place))
+    function sD(DD) {
+      return DD.players.some((DD => null !== DD.place))
     }
 
-    function Km(mm) {
-      var xm;
-      return !0 === mm.left ? mm.index + 1 : null !== (xm = mm.place) && void 0 !== xm ? xm : mm.index + 1
+    function ID(DD) {
+      var ED;
+      return !0 === DD.left ? DD.index + 1 : null !== (ED = DD.place) && void 0 !== ED ? ED : DD.index + 1
     }
-    const ym = {
+    const uD = {
       ids: [],
       byId: {},
       localId: null
     };
 
-    function em(mm, xm) {
-      var Qm, am;
-      const Om = null === (Qm = xm[mm.id]) || void 0 === Qm ? void 0 : Qm.cosmetics;
-      return Om ? Object.entries((0, Xm.m)(Om)) : null !== (am = mm.cosmetics) && void 0 !== am ? am : []
+    function yD(DD, ED) {
+      var aD, cD;
+      const kD = null === (aD = ED[DD.id]) || void 0 === aD ? void 0 : aD.cosmetics;
+      return kD ? Object.entries((0, mD.p)(kD)) : null !== (cD = DD.cosmetics) && void 0 !== cD ? cD : []
     }
 
-    function Fm(mm, xm) {
-      var Qm;
-      const am = null === (Qm = xm[mm.id]) || void 0 === Qm ? void 0 : Qm.cosmetics;
-      return am || (void 0 !== mm.cosmetics ? Object.fromEntries(mm.cosmetics) : void 0)
+    function SD(DD, ED) {
+      var aD;
+      const cD = null === (aD = ED[DD.id]) || void 0 === aD ? void 0 : aD.cosmetics;
+      return cD || (void 0 !== DD.cosmetics ? Object.fromEntries(DD.cosmetics) : void 0)
     }
 
-    function bm(mm, xm) {
-      return mm.advanced.map((mm => ({
-        ...mm,
-        columns: mm.columns.filter((mm => xm.some((xm => {
-          var Qm;
-          return 0 !== (null !== (Qm = xm.stats[mm.key]) && void 0 !== Qm ? Qm : 0)
+    function CD(DD, ED) {
+      return DD.advanced.map((DD => ({
+        ...DD,
+        columns: DD.columns.filter((DD => ED.some((ED => {
+          var aD;
+          return 0 !== (null !== (aD = ED.stats[DD.key]) && void 0 !== aD ? aD : 0)
         }))))
-      }))).filter((mm => mm.columns.length > 0))
+      }))).filter((DD => DD.columns.length > 0))
     }
 
-    function Vm(mm) {
-      var xm;
-      const Qm = null === (xm = mm.winningGroup) || void 0 === xm ? void 0 : xm.rows;
-      return mm.groups.every((mm => 1 === mm.rows.length)) && 1 === (null === Qm || void 0 === Qm ? void 0 : Qm.length) && !0 !== Qm[0].left ? Qm[0] : void 0
+    function FD(DD) {
+      var ED;
+      const aD = null === (ED = DD.winningGroup) || void 0 === ED ? void 0 : ED.rows;
+      return DD.groups.every((DD => 1 === DD.rows.length)) && 1 === (null === aD || void 0 === aD ? void 0 : aD.length) && !0 !== aD[0].left ? aD[0] : void 0
     }
-    const Dm = 3e3;
+    const jD = 3e3;
 
-    function um(mm) {
-      return "coop" !== mm.outcome
+    function VD(DD) {
+      return "coop" !== DD.outcome
     }
   },
-  10850: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => Ym,
-      g: () => cm
+  10894: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => nD,
+      i: () => sD
     });
-    var am = Qm(8563);
-    const Xm = "#35436e",
-      Om = 3,
-      nm = "#35436e",
-      gm = 4.5;
+    var cD = aD(8614);
+    const mD = "#35436e",
+      kD = 3,
+      TD = "#35436e",
+      vD = 4.5;
 
-    function Ym(mm) {
-      return Km(mm, Xm, Om)
+    function nD(DD) {
+      return ID(DD, mD, kD)
     }
 
-    function cm(mm) {
-      return Km(mm, nm, gm)
+    function sD(DD) {
+      return ID(DD, TD, vD)
     }
 
-    function Km(mm, xm, Qm) {
-      const Xm = ym((0, am.e)(xm)),
-        Om = mm => {
-          return xm = ym(mm), am = Xm, (Math.max(xm, am) + .05) / (Math.min(xm, am) + .05) >= Qm;
-          var xm, am
+    function ID(DD, ED, aD) {
+      const mD = uD((0, cD.d)(ED)),
+        kD = DD => {
+          return ED = uD(DD), cD = mD, (Math.max(ED, cD) + .05) / (Math.min(ED, cD) + .05) >= aD;
+          var ED, cD
         },
-        nm = (0, am.e)(mm);
-      if (Om(nm)) return mm;
-      for (let gm = 5; gm < 100; gm += 5) {
-        const mm = (0, am.e)((0, am.g)(nm.map((mm => mm + (255 - mm) * gm / 100))));
-        if (Om(mm)) return (0, am.g)(mm)
+        TD = (0, cD.d)(DD);
+      if (kD(TD)) return DD;
+      for (let vD = 5; vD < 100; vD += 5) {
+        const DD = (0, cD.d)((0, cD.e)(TD.map((DD => DD + (255 - DD) * vD / 100))));
+        if (kD(DD)) return (0, cD.e)(DD)
       }
       return "#ffffff"
     }
 
-    function ym(mm) {
-      const [xm, Qm, am] = mm.map((mm => {
-        const xm = mm / 255;
-        return xm <= .03928 ? xm / 12.92 : ((xm + .055) / 1.055) ** 2.4
+    function uD(DD) {
+      const [ED, aD, cD] = DD.map((DD => {
+        const ED = DD / 255;
+        return ED <= .03928 ? ED / 12.92 : ((ED + .055) / 1.055) ** 2.4
       }));
-      return .2126 * xm + .7152 * Qm + .0722 * am
+      return .2126 * ED + .7152 * aD + .0722 * cD
     }
   },
-  10945: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      h: () => ym,
-      e: () => em
+  10967: (DD, ED, aD) => {
+    aD.d(ED, {
+      h: () => uD,
+      e: () => yD
     });
-    var am = Qm(1349),
-      Xm = Qm.n(am),
-      Om = Qm(7907),
-      nm = Qm(7912),
-      gm = Qm(1469),
-      Ym = Qm(1934),
-      cm = Qm(7705),
-      Km = Qm(1375);
+    var cD = aD(1399),
+      mD = aD.n(cD),
+      kD = aD(7929),
+      TD = aD(7934),
+      vD = aD(1522),
+      nD = aD(2012),
+      sD = aD(7739),
+      ID = aD(1435);
 
-    function ym(mm) {
+    function uD(DD) {
       let {
-        title: xm,
-        owner: Qm,
-        goBack: am,
-        children: ym
-      } = mm;
+        title: ED,
+        owner: aD,
+        goBack: cD,
+        children: uD
+      } = DD;
       const {
-        t: em
-      } = (0, gm.A)();
-      return (0, cm.c)(am), (0, Km.jsxs)("div", {
-        className: Xm()("MatchListPage", (0, Om.o)()),
-        children: [(0, Km.jsx)("div", {
+        t: yD
+      } = (0, vD.H)();
+      return (0, sD.b)(cD), (0, ID.jsxs)("div", {
+        className: mD()("MatchListPage", (0, kD.p)()),
+        children: [(0, ID.jsx)("div", {
           className: "MatchListPageBackground",
-          children: (0, Km.jsx)("div", {
+          children: (0, ID.jsx)("div", {
             className: "MatchListPageBackgroundTexture",
             style: {
-              backgroundImage: `url(${nm})`
+              backgroundImage: `url(${TD})`
             }
           })
-        }), (0, Km.jsx)("div", {
+        }), (0, ID.jsx)("div", {
           className: "MatchListPageHeader",
-          children: (0, Km.jsx)(Ym.e, {
+          children: (0, ID.jsx)(nD.d, {
             padBack: !0,
-            onClick: am,
-            children: em("general:back")
+            onClick: cD,
+            children: yD("general:back")
           })
-        }), (0, Km.jsxs)("div", {
+        }), (0, ID.jsxs)("div", {
           className: "MatchListPageBody",
-          children: [(0, Km.jsxs)("h1", {
+          children: [(0, ID.jsxs)("h1", {
             className: "MatchListPageTitle FullyFancyText",
-            children: [xm, null !== Qm && (0, Km.jsx)("span", {
+            children: [ED, null !== aD && (0, ID.jsx)("span", {
               className: "MatchListPageOwner SmallTextLight",
-              children: Qm
+              children: aD
             })]
-          }), ym]
+          }), uD]
         })]
       })
     }
 
-    function em(mm) {
+    function yD(DD) {
       let {
-        children: xm
-      } = mm;
-      return (0, Km.jsx)("div", {
+        children: ED
+      } = DD;
+      return (0, ID.jsx)("div", {
         className: "MatchListPageMessage",
-        children: xm
+        children: ED
       })
     }
   },
-  10961: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => Fm,
-      g: () => Vm,
-      j: () => bm
+  10987: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => SD,
+      c: () => FD,
+      f: () => CD
     });
-    Qm(10823);
-    var am = Qm(54),
-      Xm = Qm(10940),
-      Om = Qm(1469),
-      nm = Qm(1805),
-      gm = Qm(1969),
-      Ym = Qm(1934),
-      cm = Qm(1835),
-      Km = Qm(10926),
-      ym = Qm(10923),
-      em = Qm(1375);
+    aD(10867);
+    var cD = aD(70),
+      mD = aD(10964),
+      kD = aD(1522),
+      TD = aD(1870),
+      vD = aD(2040),
+      nD = aD(2012),
+      sD = aD(1911),
+      ID = aD(10946),
+      uD = aD(10943),
+      yD = aD(1435);
 
-    function Fm(mm) {
+    function SD(DD) {
       let {
-        clips: xm,
-        saver: Qm,
-        goTo: nm,
-        openFullList: Ym
-      } = mm;
+        clips: ED,
+        saver: aD,
+        goTo: TD,
+        openFullList: nD
+      } = DD;
       const {
-        t: cm
-      } = (0, Om.A)(), [Km, ym] = (0, am.useState)(!1), Fm = bm(xm);
-      if (0 === Fm.length) return null;
-      const Dm = Fm.length > Xm.d && !Km;
-      return (0, em.jsxs)("div", {
+        t: sD
+      } = (0, kD.H)(), [ID, uD] = (0, cD.useState)(!1), SD = CD(ED);
+      if (0 === SD.length) return null;
+      const jD = SD.length > mD.g && !ID;
+      return (0, yD.jsxs)("div", {
         className: "ProfileMatchList PlayerProfileSavedMatches",
-        children: [(0, em.jsx)("div", {
+        children: [(0, yD.jsx)("div", {
           className: "ProfileMatchListTitle SmallTextBold",
-          children: cm("matchHistory:savedMatches")
-        }), (0, em.jsx)(Vm, {
-          clips: Dm ? Fm.slice(0, Xm.d) : Fm,
-          saver: Qm,
-          goTo: nm
-        }), Dm && (0, em.jsx)("button", {
+          children: sD("matchHistory:savedMatches")
+        }), (0, yD.jsx)(FD, {
+          clips: jD ? SD.slice(0, mD.g) : SD,
+          saver: aD,
+          goTo: TD
+        }), jD && (0, yD.jsx)("button", {
           type: "button",
           className: "ProfileMatchListSeeMore SmallTextBold",
           onClick: () => {
-            null === Ym ? ym(!0) : Ym()
+            null === nD ? uD(!0) : nD()
           },
-          ...(0, gm.getAnalyticsClickAttributes)({
+          ...(0, vD.getAnalyticsClickAttributes)({
             id: "profile.saved_matches_see_more"
           }),
-          children: cm("matchHistory:seeMore")
+          children: sD("matchHistory:seeMore")
         })]
       })
     }
 
-    function bm(mm) {
+    function CD(DD) {
       const {
-        removed: xm
-      } = (0, Km.o)();
-      return mm.filter((mm => !xm.has(mm.key)))
+        removed: ED
+      } = (0, ID.o)();
+      return DD.filter((DD => !ED.has(DD.key)))
     }
 
-    function Vm(mm) {
+    function FD(DD) {
       let {
-        clips: xm,
-        saver: Qm,
-        goTo: Xm
-      } = mm;
+        clips: ED,
+        saver: aD,
+        goTo: mD
+      } = DD;
       const {
-        t: Fm,
-        selectedLanguage: bm
-      } = (0, Om.A)(), [Vm, Dm] = (0, am.useState)(new Set), [um] = (0, am.useState)(Date.now), Pm = (0, Om.n)(bm.code, "homePage:profileTimeAgo");
-      return (0, em.jsx)("div", {
+        t: SD,
+        selectedLanguage: CD
+      } = (0, kD.H)(), [FD, jD] = (0, cD.useState)(new Set), [VD] = (0, cD.useState)(Date.now), eD = (0, kD.p)(CD.code, "homePage:profileTimeAgo");
+      return (0, yD.jsx)("div", {
         className: "MatchHistoryRows",
-        children: xm.map((mm => {
-          const xm = (0, ym.u)(mm.game);
-          return (0, em.jsxs)("div", {
+        children: ED.map((DD => {
+          const ED = (0, uD.u)(DD.game);
+          return (0, yD.jsxs)("div", {
             className: "SavedMatchRow",
-            children: [(0, em.jsxs)("button", {
+            children: [(0, yD.jsxs)("button", {
               type: "button",
               className: "MatchHistoryRow Result-none",
               onClick: () => {
-                Xm((0, ym.E)(mm.key, mm.game))
+                mD((0, uD.G)(DD.key, DD.game))
               },
-              ...(0, gm.getAnalyticsClickAttributes)({
+              ...(0, vD.getAnalyticsClickAttributes)({
                 id: "profile.watch_saved_match",
-                value: mm.game
+                value: DD.game
               }),
-              children: [(0, em.jsx)(cm.d, {
+              children: [(0, yD.jsx)(sD.e, {
                 name: "play",
                 className: "SavedMatchRowPlay"
-              }), (0, em.jsxs)("span", {
+              }), (0, yD.jsxs)("span", {
                 className: "MatchHistoryRowMain",
-                children: [(0, em.jsx)("span", {
+                children: [(0, yD.jsx)("span", {
                   className: "MatchHistoryRowTop",
-                  children: null === xm ? mm.game : Fm(xm)
-                }), (0, em.jsx)("span", {
+                  children: null === ED ? DD.game : SD(ED)
+                }), (0, yD.jsx)("span", {
                   className: "MatchHistoryRowInfo SmallTextLight",
-                  children: Fm("homePage:profileTimeAgo", {
-                    time: (0, ym.H)(Pm, mm.at, um)
+                  children: SD("homePage:profileTimeAgo", {
+                    time: (0, uD.H)(eD, DD.at, VD)
                   })
                 })]
-              }), (0, em.jsx)("span", {
+              }), (0, yD.jsx)("span", {
                 className: "VisuallyHidden",
-                children: Fm("matchHistory:watch")
+                children: SD("matchHistory:watch")
               })]
-            }), null !== Qm && (0, em.jsx)(Ym.T, {
+            }), null !== aD && (0, yD.jsx)(nD.R, {
               className: "SavedMatchRowRemove",
-              ariaLabel: Fm("matchHistory:removeSaved"),
-              title: Fm("matchHistory:removeSaved"),
+              ariaLabel: SD("matchHistory:removeSaved"),
+              title: SD("matchHistory:removeSaved"),
               padDestructive: !0,
-              loading: Vm.has(mm.clipId),
+              loading: FD.has(DD.clipId),
               onClick: () => {
-                !async function(mm, xm) {
+                !async function(DD, ED) {
                   const {
-                    clipId: Qm
-                  } = xm;
-                  if (!0 !== await nm.NotificationProvider.showPromptPopup({
+                    clipId: aD
+                  } = ED;
+                  if (!0 !== await TD.NotificationProvider.showPromptPopup({
                       title: "matchHistory:removeSavedConfirm",
                       confirmText: "matchHistory:removeSaved",
                       cancelText: "general:cancel",
                       tone: "destructive"
                     }).getResult()) return;
-                  Dm((mm => new Set([...mm, Qm])));
-                  const am = await mm.remove(Qm);
-                  Dm((mm => {
-                    const xm = new Set(mm);
-                    return xm.delete(Qm), xm
-                  })), am ? (0, Km.h)(xm.key) : nm.NotificationProvider.showAlertPopup({
+                  jD((DD => new Set([...DD, aD])));
+                  const cD = await DD.remove(aD);
+                  jD((DD => {
+                    const ED = new Set(DD);
+                    return ED.delete(aD), ED
+                  })), cD ? (0, ID.g)(ED.key) : TD.NotificationProvider.showAlertPopup({
                     title: "matchHistory:removeSavedFailed",
                     confirmText: "general:ok"
                   })
-                }(Qm, mm)
+                }(aD, DD)
               },
               analyticsClick: {
                 id: "profile.remove_saved_match",
-                value: mm.game
+                value: DD.game
               },
-              children: (0, em.jsx)(cm.d, {
+              children: (0, yD.jsx)(sD.e, {
                 name: "trash-can"
               })
             })]
-          }, mm.clipId)
+          }, DD.clipId)
         }))
       })
     }
   },
-  10956: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      default: () => Zm
+  10981: (DD, ED, aD) => {
+    aD.r(ED), aD.d(ED, {
+      default: () => MD
     });
-    Qm(10823);
-    var am = Qm(54),
-      Xm = Qm(2014),
-      Om = Qm(10926),
-      nm = Qm(2695),
-      gm = Qm(1351),
-      Ym = Qm(1469),
-      cm = Qm(1835),
-      Km = Qm(1949),
-      ym = Qm(2007),
-      em = Qm(1934),
-      Fm = Qm(7978),
-      bm = Qm(1394),
-      Vm = Qm(3834),
-      Dm = Qm(10945),
-      um = Qm(7975),
-      Pm = Qm(10953),
-      tm = Qm(10923),
-      Jm = Qm(10961),
-      Am = Qm(1375);
+    aD(10867);
+    var cD = aD(70),
+      mD = aD(2092),
+      kD = aD(10946),
+      TD = aD(2772),
+      vD = aD(1407),
+      nD = aD(1522),
+      sD = aD(1911),
+      ID = aD(2025),
+      uD = aD(2079),
+      yD = aD(2012),
+      SD = aD(7986),
+      CD = aD(1454),
+      FD = aD(3852),
+      jD = aD(10967),
+      VD = aD(7984),
+      eD = aD(10974),
+      bD = aD(10943),
+      WD = aD(10987),
+      wD = aD(1435);
 
-    function Zm() {
-      var mm;
+    function MD() {
+      var DD;
       const {
-        t: xm
-      } = (0, Ym.A)(), Qm = (0, ym.useNavigatePreserveSearch)(), Zm = (0, Xm.s)(), {
-        urlId: km = ""
-      } = (0, Xm.C)(), {
-        userContext: om,
-        isUserContextUpdating: Sm
-      } = (0, bm.d)(), [Tm, rm] = (0, am.useState)({
+        t: ED
+      } = (0, nD.H)(), aD = (0, uD.useNavigatePreserveSearch)(), MD = (0, mD.o)(), {
+        urlId: AD = ""
+      } = (0, mD.z)(), {
+        userContext: PD,
+        isUserContextUpdating: ND
+      } = (0, CD.d)(), [GD, tD] = (0, cD.useState)({
         status: "loading"
-      }), [dm, sm] = (0, am.useState)(0), Gm = (0, Om.o)().version, fm = (0, am.useRef)(null);
-      (0, am.useEffect)((() => {
-        nm.gameBridge.send("leaveGame", {
+      }), [KD, HD] = (0, cD.useState)(0), QD = (0, kD.o)().version, rD = (0, cD.useRef)(null);
+      (0, cD.useEffect)((() => {
+        TD.gameBridge.send("leaveGame", {
           reloadPath: null
-        }), gm.d.close({
+        }), vD.f.close({
           gameState: "landingPage"
         })
-      }), [Zm.key]), (0, am.useEffect)((() => {
-        if (Sm) return void(fm.current = null);
-        let mm = !1;
-        const xm = fm.current,
-          Qm = null !== xm && xm.urlId === km && xm.userContext === om && xm.attempt === dm;
-        return fm.current = {
-          urlId: km,
-          userContext: om,
-          attempt: dm
-        }, rm((mm => Qm && "loaded" === mm.status ? mm : {
+      }), [MD.key]), (0, cD.useEffect)((() => {
+        if (ND) return void(rD.current = null);
+        let DD = !1;
+        const ED = rD.current,
+          aD = null !== ED && ED.urlId === AD && ED.userContext === PD && ED.attempt === KD;
+        return rD.current = {
+          urlId: AD,
+          userContext: PD,
+          attempt: KD
+        }, tD((DD => aD && "loaded" === DD.status ? DD : {
           status: "loading"
-        })), Gm > 0 && Vm.e.invalidate({
-          urlId: km
-        }), Vm.e.get(om, {
-          urlId: km
-        }).then((xm => {
-          mm || rm({
+        })), QD > 0 && FD.b.invalidate({
+          urlId: AD
+        }), FD.b.get(PD, {
+          urlId: AD
+        }).then((ED => {
+          DD || tD({
             status: "loaded",
-            profile: xm
+            profile: ED
           })
-        }), (xm => {
-          console.warn("Failed to load the profile of a Saved matches page", xm), mm || rm((mm => Qm && "loaded" === mm.status ? mm : {
+        }), (ED => {
+          console.warn("Failed to load the profile of a Saved matches page", ED), DD || tD((DD => aD && "loaded" === DD.status ? DD : {
             status: "failed"
           }))
         })), () => {
-          mm = !0
+          DD = !0
         }
-      }), [km, om, Sm, dm, Gm]);
-      const hm = "loaded" !== Tm.status || Sm ? null : Tm.profile,
-        Um = null !== (mm = null === hm || void 0 === hm ? void 0 : hm.player.name) && void 0 !== mm ? mm : null,
-        Nm = null !== Um && om.getPlayerName().toLowerCase() === Um.toLowerCase(),
+      }), [AD, PD, ND, KD, QD]);
+      const qD = "loaded" !== GD.status || ND ? null : GD.profile,
+        BD = null !== (DD = null === qD || void 0 === qD ? void 0 : qD.player.name) && void 0 !== DD ? DD : null,
+        JD = null !== BD && PD.getPlayerName().toLowerCase() === BD.toLowerCase(),
         {
-          clips: wm,
-          saver: Im,
-          sample: Em
-        } = (0, Pm.f)(Nm, null === hm ? null : (0, tm.S)(hm)),
-        Bm = (0, Jm.j)(null !== wm && void 0 !== wm ? wm : []),
-        pm = (0, um.i)(Zm.pathname),
-        lm = (0, Fm.l)(pm);
-      return (0, Am.jsxs)(Dm.h, {
-        title: xm("matchHistory:savedMatches"),
-        owner: null === Um || Nm ? null : Um,
-        goBack: lm,
-        children: ["failed" === Tm.status && (0, Am.jsxs)(Dm.e, {
-          children: [(0, Am.jsx)(cm.d, {
+          clips: RD,
+          saver: XD,
+          sample: oD
+        } = (0, eD.f)(JD, null === qD ? null : (0, bD.N)(qD)),
+        LD = (0, WD.f)(null !== RD && void 0 !== RD ? RD : []),
+        xD = (0, VD.g)(MD.pathname),
+        iD = (0, SD.h)(xD);
+      return (0, wD.jsxs)(jD.h, {
+        title: ED("matchHistory:savedMatches"),
+        owner: null === BD || JD ? null : BD,
+        goBack: iD,
+        children: ["failed" === GD.status && (0, wD.jsxs)(jD.e, {
+          children: [(0, wD.jsx)(sD.e, {
             name: "face-dizzy"
-          }), (0, Am.jsx)("div", {
-            children: xm("matchHistory:loadFailed")
-          }), (0, Am.jsx)(em.f, {
+          }), (0, wD.jsx)("div", {
+            children: ED("matchHistory:loadFailed")
+          }), (0, wD.jsx)(yD.h, {
             onClick: () => {
-              sm(dm + 1)
+              HD(KD + 1)
             },
-            children: xm("general:tryAgain")
+            children: ED("general:tryAgain")
           })]
-        }), "failed" !== Tm.status && null === hm && (0, Am.jsx)(Dm.e, {
-          children: (0, Am.jsx)(Km.c, {})
-        }), null !== hm && !Em && !0 === hm.savedMatchesHidden && (0, Am.jsx)("div", {
+        }), "failed" !== GD.status && null === qD && (0, wD.jsx)(jD.e, {
+          children: (0, wD.jsx)(ID.c, {})
+        }), null !== qD && !oD && !0 === qD.savedMatchesHidden && (0, wD.jsx)("div", {
           className: "MatchHistoryNote SmallTextLight",
-          children: xm("matchHistory:hidden", {
-            name: hm.player.name
+          children: ED("matchHistory:hidden", {
+            name: qD.player.name
           })
-        }), null !== hm && (Em ? null !== wm : !0 !== hm.savedMatchesHidden) && 0 === Bm.length && (0, Am.jsx)("div", {
+        }), null !== qD && (oD ? null !== RD : !0 !== qD.savedMatchesHidden) && 0 === LD.length && (0, wD.jsx)("div", {
           className: "MatchHistoryNote SmallTextLight",
-          children: xm("matchHistory:savedEmpty")
-        }), Bm.length > 0 && (0, Am.jsx)(Jm.g, {
-          clips: Bm,
-          saver: Im,
-          goTo: Qm
-        }, `${km}:${String(Nm)}:${String(Em)}`)]
+          children: ED("matchHistory:savedEmpty")
+        }), LD.length > 0 && (0, wD.jsx)(WD.c, {
+          clips: LD,
+          saver: XD,
+          goTo: aD
+        }, `${AD}:${String(JD)}:${String(oD)}`)]
       })
     }
   },
-  10860: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => Vm,
-      h: () => bm,
-      k: () => Fm,
-      n: () => ym,
-      p: () => em
+  10901: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => FD,
+      c: () => CD,
+      g: () => SD,
+      i: () => uD,
+      m: () => yD
     });
-    var am = Qm(10870),
-      Xm = Qm(433),
-      Om = Qm(1994),
-      nm = Qm(102),
-      gm = Qm(1397),
-      Ym = Qm(10867);
-    const cm = "~potg",
-      Km = "~start";
+    var cD = aD(10905),
+      mD = aD(412),
+      kD = aD(2062),
+      TD = aD(117),
+      vD = aD(1456),
+      nD = aD(10903);
+    const sD = "~potg",
+      ID = "~start";
 
-    function ym(mm, xm) {
+    function uD(DD, ED) {
       const {
-        from: Qm,
-        followEntityId: Xm
-      } = xm, Om = null !== Xm && am.e.test(Xm) ? `~${Xm}` : "";
-      return "start" === Qm ? "" === Om ? mm : `${mm}${Km}${Om}` : `${mm}${cm}${Om}`
+        from: aD,
+        followEntityId: mD
+      } = ED, kD = null !== mD && cD.d.test(mD) ? `~${mD}` : "";
+      return "start" === aD ? "" === kD ? DD : `${DD}${ID}${kD}` : `${DD}${sD}${kD}`
     }
 
-    function em() {
-      const mm = nm.currentUrl.getSearchParam(nm.MATCH_REPLAY_PARAM);
-      return null === mm ? null : (nm.currentUrl.removeSearchParam(nm.MATCH_REPLAY_PARAM), function(mm) {
-        const xm = mm.includes(Km),
-          Qm = xm ? Km : cm,
-          Xm = mm.indexOf(Qm),
-          Om = Xm < 0 ? mm : mm.slice(0, Xm);
-        if (!(0, am.j)(Om)) return null;
-        if (Xm < 0) return {
-          key: Om,
+    function yD() {
+      const DD = TD.currentUrl.getSearchParam(TD.MATCH_REPLAY_PARAM);
+      return null === DD ? null : (TD.currentUrl.removeSearchParam(TD.MATCH_REPLAY_PARAM), function(DD) {
+        const ED = DD.includes(ID),
+          aD = ED ? ID : sD,
+          mD = DD.indexOf(aD),
+          kD = mD < 0 ? DD : DD.slice(0, mD);
+        if (!(0, cD.o)(kD)) return null;
+        if (mD < 0) return {
+          key: kD,
           start: {
             from: "start",
             followEntityId: null
           }
         };
-        const nm = mm.slice(Xm + Qm.length);
-        return "" === nm || nm.startsWith("~") ? {
-          key: Om,
+        const TD = DD.slice(mD + aD.length);
+        return "" === TD || TD.startsWith("~") ? {
+          key: kD,
           start: {
-            from: xm ? "start" : "playOfTheGame",
-            followEntityId: am.e.test(nm.slice(1)) ? nm.slice(1) : null
+            from: ED ? "start" : "playOfTheGame",
+            followEntityId: cD.d.test(TD.slice(1)) ? TD.slice(1) : null
           }
         } : null
-      }(mm))
+      }(DD))
     }
 
-    function Fm() {
-      return nm.currentUrl.getSearchParam(nm.MATCH_REPLAY_PARAM)
+    function SD() {
+      return TD.currentUrl.getSearchParam(TD.MATCH_REPLAY_PARAM)
     }
 
-    function bm(mm) {
-      let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Fm();
-      if (null === xm) return mm;
-      const Qm = new URL(mm, window.location.origin);
-      return Qm.searchParams.set(nm.MATCH_REPLAY_PARAM, xm), Qm.pathname + Qm.search + Qm.hash
+    function CD(DD) {
+      let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : SD();
+      if (null === ED) return DD;
+      const aD = new URL(DD, window.location.origin);
+      return aD.searchParams.set(TD.MATCH_REPLAY_PARAM, ED), aD.pathname + aD.search + aD.hash
     }
-    async function Vm(mm) {
-      (0, Ym.l)(Ym.d.matchDownloading);
+    async function FD(DD) {
+      (0, nD.i)(nD.b.matchDownloading);
       try {
         return {
-          bytes: await Om.b.getMatchReplay(await gm.userContextManager.getCurrentUserContext(), mm),
+          bytes: await kD.b.getMatchReplay(await vD.userContextManager.getCurrentUserContext(), DD),
           source: {
-            fileName: mm.slice(mm.lastIndexOf("/") + 1),
-            matchKey: mm
+            fileName: DD.slice(DD.lastIndexOf("/") + 1),
+            matchKey: DD
           }
         }
-      } catch (xm) {
-        const mm = xm instanceof Xm.d && 435 === xm.httpCode && (0, am.h)(xm.responseBody) ? Ym.d.matchNotKept : Ym.d.matchDownloadFailed;
-        throw new Error(mm.text, {
-          cause: xm
+      } catch (ED) {
+        const DD = ED instanceof mD.e && 435 === ED.httpCode && (0, cD.k)(ED.responseBody) ? nD.b.matchNotKept : nD.b.matchDownloadFailed;
+        throw new Error(DD.text, {
+          cause: ED
         })
       } finally {
-        (0, Ym.h)(Ym.d.matchDownloading)
+        (0, nD.f)(nD.b.matchDownloading)
       }
     }
   },
-  10867: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => nm,
-      h: () => cm,
-      l: () => Km,
-      o: () => Ym
+  10903: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => TD,
+      f: () => sD,
+      i: () => ID,
+      j: () => nD
     });
-    var am = Qm(23);
-    const Xm = 1500,
-      Om = 1e3,
-      nm = {
+    var cD = aD(28);
+    const mD = 1500,
+      kD = 1e3,
+      TD = {
         recordingStarted: {
           text: "Started recording",
           type: "Success"
@@ -699,71 +699,71 @@ export const modules = {
           type: "Error"
         }
       },
-      gm = new Set(Object.values(nm).filter((mm => "Error" === mm.type)).map((mm => mm.text)));
+      vD = new Set(Object.values(TD).filter((DD => "Error" === DD.type)).map((DD => DD.text)));
 
-    function Ym(mm) {
-      return mm instanceof Error && gm.has(mm.message) ? mm.message : void 0
+    function nD(DD) {
+      return DD instanceof Error && vD.has(DD.message) ? DD.message : void 0
     }
 
-    function cm(mm) {
-      am.k.LK("hideBottomMessage", mm.text)
+    function sD(DD) {
+      cD.l.Ou("hideBottomMessage", DD.text)
     }
 
-    function Km(mm) {
-      var xm;
-      const Qm = null !== (xm = mm.timeoutMs) && void 0 !== xm ? xm : "Error" === mm.type ? Xm : Om;
-      am.k.LK("showBottomMessage", {
-        message: mm.text,
-        timeoutLength: Qm,
-        type: mm.type
+    function ID(DD) {
+      var ED;
+      const aD = null !== (ED = DD.timeoutMs) && void 0 !== ED ? ED : "Error" === DD.type ? mD : kD;
+      cD.l.Ou("showBottomMessage", {
+        message: DD.text,
+        timeoutLength: aD,
+        type: DD.type
       })
     }
   },
-  8563: (mm, xm, Qm) => {
-    function am(mm) {
-      return `#${[0,1,2].map((xm=>Math.round(Math.min(255,Math.max(0,mm[xm]))).toString(16).padStart(2,"0"))).join("")}`
+  8614: (DD, ED, aD) => {
+    function cD(DD) {
+      return `#${[0,1,2].map((ED=>Math.round(Math.min(255,Math.max(0,DD[ED]))).toString(16).padStart(2,"0"))).join("")}`
     }
 
-    function Xm(mm) {
-      return [parseInt(mm.slice(1, 3), 16), parseInt(mm.slice(3, 5), 16), parseInt(mm.slice(5, 7), 16)]
+    function mD(DD) {
+      return [parseInt(DD.slice(1, 3), 16), parseInt(DD.slice(3, 5), 16), parseInt(DD.slice(5, 7), 16)]
     }
-    Qm.d(xm, {
-      e: () => Xm,
-      g: () => am
+    aD.d(ED, {
+      d: () => mD,
+      e: () => cD
     })
   },
-  10870: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => Km,
-      g: () => nm,
-      h: () => Xm,
-      j: () => em
+  10905: (DD, ED, aD) => {
+    aD.d(ED, {
+      d: () => ID,
+      g: () => TD,
+      k: () => mD,
+      o: () => yD
     });
-    const am = {
+    const cD = {
       reason: "matchNotKept"
     };
 
-    function Xm(mm) {
-      return "object" === typeof mm && null !== mm && mm.reason === am.reason
+    function mD(DD) {
+      return "object" === typeof DD && null !== DD && DD.reason === cD.reason
     }
-    const Om = "replays/m/",
-      nm = 7776e6,
-      gm = "A-Za-z0-9_",
-      Ym = new RegExp(`^${Om.replace(/\//g,"\\/")}\\d{8}\\/[${gm}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
+    const kD = "replays/m/",
+      TD = 7776e6,
+      vD = "A-Za-z0-9_",
+      nD = new RegExp(`^${kD.replace(/\//g,"\\/")}\\d{8}\\/[${vD}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
 
-    function cm(mm) {
-      return "string" === typeof mm && Ym.test(mm)
+    function sD(DD) {
+      return "string" === typeof DD && nD.test(DD)
     }
-    const Km = /^[0-9A-Za-z_-]{1,24}$/;
-    const ym = new RegExp("^replays\\/s\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$");
-    new RegExp(`(${Ym.source})|(${ym.source})`), new RegExp("^[A-Za-z0-9_-]{22}$");
+    const ID = /^[0-9A-Za-z_-]{1,24}$/;
+    const uD = new RegExp("^replays\\/s\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$");
+    new RegExp(`(${nD.source})|(${uD.source})`), new RegExp("^[A-Za-z0-9_-]{22}$");
 
-    function em(mm) {
-      return cm(mm) || function(mm) {
-        return "string" === typeof mm && ym.test(mm)
-      }(mm)
+    function yD(DD) {
+      return sD(DD) || function(DD) {
+        return "string" === typeof DD && uD.test(DD)
+      }(DD)
     }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

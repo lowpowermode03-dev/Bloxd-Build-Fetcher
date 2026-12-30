@@ -1,68 +1,68 @@
 export const id = 364;
 export const ids = [364];
 export const modules = {
-  55069: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      default: () => Oa
+  55505: (DD, ED, aD) => {
+    aD.r(ED), aD.d(ED, {
+      default: () => mc
     });
-    var am = Qm(55078),
-      Xm = Qm(55119),
-      Om = Qm(55123),
-      nm = Qm(54),
-      gm = Qm(63),
-      Ym = Qm(55142),
-      cm = Qm(55150),
-      Km = Qm(8491),
-      ym = Qm(55154),
-      em = Qm(2653),
-      Fm = Qm(55161),
-      bm = Qm(55175),
-      Vm = Qm.n(bm),
-      Dm = Qm(55132),
-      um = Qm(55139),
-      Pm = Qm(1949),
-      tm = Qm(42927),
-      Jm = Qm(729),
-      Am = Qm(5061),
-      Zm = Qm(42073),
-      km = Qm(1920),
-      om = Qm(1557),
-      Sm = Qm(447),
-      Tm = Qm(1497),
-      rm = Qm(55222),
-      dm = Qm(55085),
-      sm = Qm(55090),
-      Gm = Qm(2695),
-      fm = Qm(4226),
-      hm = Qm(23),
-      Um = Qm(1397),
-      Nm = Qm(43e3);
-    const wm = 1e4,
-      Im = 250,
-      Em = 250;
-    var Bm = Qm(55103);
-    const pm = 50,
-      lm = 100;
-    const Mm = 2e3,
-      im = dm.J.define(),
-      Wm = dm.J.define(),
-      jm = dm.J.define();
-    class qm extends sm.p {
-      constructor(mm, xm, Qm) {
-        super(), this.colour = mm, this.playerName = xm, this.showName = Qm
+    var cD = aD(55508),
+      mD = aD(55560),
+      kD = aD(55569),
+      TD = aD(70),
+      vD = aD(85),
+      nD = aD(55582),
+      sD = aD(55584),
+      ID = aD(8535),
+      uD = aD(55590),
+      yD = aD(2729),
+      SD = aD(55597),
+      CD = aD(55606),
+      FD = aD.n(CD),
+      jD = aD(55571),
+      VD = aD(55575),
+      eD = aD(2025),
+      bD = aD(43275),
+      WD = aD(727),
+      wD = aD(4958),
+      MD = aD(42448),
+      AD = aD(2e3),
+      PD = aD(1618),
+      ND = aD(433),
+      GD = aD(1555),
+      tD = aD(55651),
+      KD = aD(55517),
+      HD = aD(55524),
+      QD = aD(2772),
+      rD = aD(4202),
+      qD = aD(28),
+      BD = aD(1456),
+      JD = aD(43360);
+    const RD = 1e4,
+      XD = 250,
+      oD = 250;
+    var LD = aD(55542);
+    const xD = 50,
+      iD = 100;
+    const zD = 2e3,
+      fD = KD.E.define(),
+      lD = KD.E.define(),
+      hD = KD.E.define();
+    class YD extends HD.n {
+      constructor(DD, ED, aD) {
+        super(), this.colour = DD, this.playerName = ED, this.showName = aD
       }
       toDOM() {
-        const mm = document.createElement("span");
-        mm.className = "cm-remote-cursor-wrapper", mm.style.borderLeftColor = this.colour;
-        const xm = document.createElement("span");
-        if (xm.className = "cm-remote-cursor", xm.style.borderLeftColor = this.colour, mm.appendChild(xm), this.showName) {
-          const xm = document.createElement("span");
-          xm.className = "cm-remote-cursor-name", xm.style.backgroundColor = this.colour, xm.textContent = this.playerName, mm.appendChild(xm)
+        const DD = document.createElement("span");
+        DD.className = "cm-remote-cursor-wrapper", DD.style.borderLeftColor = this.colour;
+        const ED = document.createElement("span");
+        if (ED.className = "cm-remote-cursor", ED.style.borderLeftColor = this.colour, DD.appendChild(ED), this.showName) {
+          const ED = document.createElement("span");
+          ED.className = "cm-remote-cursor-name", ED.style.backgroundColor = this.colour, ED.textContent = this.playerName, DD.appendChild(ED)
         }
-        return mm
+        return DD
       }
-      eq(mm) {
-        return this.colour === mm.colour && this.playerName === mm.playerName && this.showName === mm.showName
+      eq(DD) {
+        return this.colour === DD.colour && this.playerName === DD.playerName && this.showName === DD.showName
       }
       get estimatedHeight() {
         return -1
@@ -72,136 +72,136 @@ export const modules = {
       }
     }
 
-    function zm(mm, xm) {
-      const Qm = [],
-        am = [];
-      for (const [, nm] of mm) {
-        const mm = xm - nm.lastMoved < Mm;
-        if (Qm.push({
-            pos: nm.head,
-            decoration: sm.c.widget({
-              widget: new qm(nm.colour, nm.playerName, mm),
+    function UD(DD, ED) {
+      const aD = [],
+        cD = [];
+      for (const [, TD] of DD) {
+        const DD = ED - TD.lastMoved < zD;
+        if (aD.push({
+            pos: TD.head,
+            decoration: HD.b.widget({
+              widget: new YD(TD.colour, TD.playerName, DD),
               side: 1
             })
-          }), nm.anchor !== nm.head) {
-          const mm = Math.min(nm.anchor, nm.head),
-            xm = Math.max(nm.anchor, nm.head);
-          am.push({
-            from: mm,
-            to: xm,
-            decoration: sm.c.mark({
+          }), TD.anchor !== TD.head) {
+          const DD = Math.min(TD.anchor, TD.head),
+            ED = Math.max(TD.anchor, TD.head);
+          cD.push({
+            from: DD,
+            to: ED,
+            decoration: HD.b.mark({
               class: "cm-remote-selection",
               attributes: {
-                style: `background-color: ${nm.colour}33`
+                style: `background-color: ${TD.colour}33`
               }
             })
           })
         }
       }
-      const Xm = new dm.B,
-        Om = [];
-      for (const nm of Qm) Om.push({
+      const mD = new KD.x,
+        kD = [];
+      for (const TD of aD) kD.push({
         bias: 1,
-        deco: nm.decoration,
-        from: nm.pos,
-        to: nm.pos
+        deco: TD.decoration,
+        from: TD.pos,
+        to: TD.pos
       });
-      for (const nm of am) Om.push({
+      for (const TD of cD) kD.push({
         bias: 0,
-        deco: nm.decoration,
-        from: nm.from,
-        to: nm.to
+        deco: TD.decoration,
+        from: TD.from,
+        to: TD.to
       });
-      Om.sort(((mm, xm) => mm.from - xm.from || mm.deco.startSide - xm.deco.startSide || mm.bias - xm.bias));
-      for (const nm of Om) Xm.add(nm.from, nm.to, nm.deco);
-      return Xm.finish()
+      kD.sort(((DD, ED) => DD.from - ED.from || DD.deco.startSide - ED.deco.startSide || DD.bias - ED.bias));
+      for (const TD of kD) mD.add(TD.from, TD.to, TD.deco);
+      return mD.finish()
     }
-    const Lm = dm.K.define({
+    const pD = KD.F.define({
       create: () => ({
         cursors: new Map,
-        hx: sm.c.none
+        AE: HD.b.none
       }),
-      update(mm, xm) {
-        let Qm = mm.cursors,
-          am = !1;
-        if (xm.docChanged) {
-          const mm = new Map;
-          for (const [am, Xm] of Qm) mm.set(am, {
-            ...Xm,
-            anchor: xm.changes.mapPos(Xm.anchor, 1),
-            head: xm.changes.mapPos(Xm.head, 1)
+      update(DD, ED) {
+        let aD = DD.cursors,
+          cD = !1;
+        if (ED.docChanged) {
+          const DD = new Map;
+          for (const [cD, mD] of aD) DD.set(cD, {
+            ...mD,
+            anchor: ED.changes.mapPos(mD.anchor, 1),
+            head: ED.changes.mapPos(mD.head, 1)
           });
-          Qm = mm, am = !0
+          aD = DD, cD = !0
         }
-        for (const Xm of xm.effects)
-          if (Xm.is(im)) {
-            if (!Number.isInteger(Xm.value.anchor) || !Number.isInteger(Xm.value.head)) {
-              console.warn(`Code Editor: ignored player ${Xm.value.playerId}'s cursor at ${Xm.value.anchor}-${Xm.value.head}`);
+        for (const mD of ED.effects)
+          if (mD.is(fD)) {
+            if (!Number.isInteger(mD.value.anchor) || !Number.isInteger(mD.value.head)) {
+              console.warn(`Code Editor: ignored player ${mD.value.playerId}'s cursor at ${mD.value.anchor}-${mD.value.head}`);
               continue
             }
-            const Om = xm.state.doc.length,
-              nm = {
-                ...Xm.value,
-                anchor: Math.min(Xm.value.anchor, Om),
-                head: Math.min(Xm.value.head, Om)
+            const kD = ED.state.doc.length,
+              TD = {
+                ...mD.value,
+                anchor: Math.min(mD.value.anchor, kD),
+                head: Math.min(mD.value.head, kD)
               };
-            Qm === mm.cursors && (Qm = new Map(Qm)), Qm.set(nm.playerId, nm), am = !0
-          } else Xm.is(Wm) ? Qm.has(Xm.value) && (Qm === mm.cursors && (Qm = new Map(Qm)), Qm.delete(Xm.value), am = !0) : Xm.is(jm) && (am = !0);
-        return am ? {
-          cursors: Qm,
-          hx: zm(Qm, Date.now())
-        } : mm
+            aD === DD.cursors && (aD = new Map(aD)), aD.set(TD.playerId, TD), cD = !0
+          } else mD.is(lD) ? aD.has(mD.value) && (aD === DD.cursors && (aD = new Map(aD)), aD.delete(mD.value), cD = !0) : mD.is(hD) && (cD = !0);
+        return cD ? {
+          cursors: aD,
+          AE: UD(aD, Date.now())
+        } : DD
       },
-      provide: mm => sm.g.hx.from(mm, (mm => mm.hx))
+      provide: DD => HD.e.AE.from(DD, (DD => DD.AE))
     });
-    const Cm = dm.J.define(),
-      Rm = sm.c.mark({
+    const gD = KD.E.define(),
+      ZD = HD.b.mark({
         class: "CodeInsertFlash"
       }),
-      Hm = dm.K.define({
-        create: () => sm.c.none,
-        update(mm, xm) {
-          let Qm = mm.map(xm.changes);
-          for (const am of xm.effects) am.is(Cm) && (Qm = am.value ? sm.c.set(Rm.range(am.value.from, am.value.to)) : sm.c.none);
-          return Qm
+      OD = KD.F.define({
+        create: () => HD.b.none,
+        update(DD, ED) {
+          let aD = DD.map(ED.changes);
+          for (const cD of ED.effects) cD.is(gD) && (aD = cD.value ? HD.b.set(ZD.range(cD.value.from, cD.value.to)) : HD.b.none);
+          return aD
         },
-        provide: mm => sm.g.hx.from(mm)
+        provide: DD => HD.e.AE.from(DD)
       }),
-      mx = dm.K.define({
+      dD = KD.F.define({
         create: () => !1,
-        update: (mm, xm) => mm || void 0 !== xm.annotation(dm.O.userEvent) && !xm.annotation(dm.O.remote)
+        update: (DD, ED) => DD || void 0 !== ED.annotation(KD.J.userEvent) && !ED.annotation(KD.J.remote)
       }),
-      xx = [Hm, mx];
+      DE = [OD, dD];
 
-    function Qx(mm) {
-      return mm.field(mx)
+    function EE(DD) {
+      return DD.field(dD)
     }
-    const ax = dm.J.define(),
-      Xx = ["CodeLineFlash", "CodeLineFlashAgain"].map((mm => sm.c.line({
+    const aE = KD.E.define(),
+      cE = ["CodeLineFlash", "CodeLineFlashAgain"].map((DD => HD.b.line({
         class: "CodeLineFlash",
         attributes: {
-          style: `animation: ${mm} 1500ms ease-out`
+          style: `animation: ${DD} 1500ms ease-out`
         }
       }))),
-      Ox = [dm.K.define({
-        create: () => sm.c.none,
-        update(mm, xm) {
-          let Qm = mm.map(xm.changes);
-          for (const am of xm.effects)
-            if (am.is(ax)) {
-              const mm = Xx[Qm.iter().value === Xx[0] ? 1 : 0];
-              Qm = null === am.value ? sm.c.none : sm.c.set(mm.range(am.value))
-            } return Qm
+      mE = [KD.F.define({
+        create: () => HD.b.none,
+        update(DD, ED) {
+          let aD = DD.map(ED.changes);
+          for (const cD of ED.effects)
+            if (cD.is(aE)) {
+              const DD = cE[aD.iter().value === cE[0] ? 1 : 0];
+              aD = null === cD.value ? HD.b.none : HD.b.set(DD.range(cD.value))
+            } return aD
         },
-        provide: mm => sm.g.hx.from(mm)
-      }), sm.l.fromClass(class {
-        constructor(mm) {
-          this.view = mm, this.timer = void 0
+        provide: DD => HD.e.AE.from(DD)
+      }), HD.k.fromClass(class {
+        constructor(DD) {
+          this.view = DD, this.timer = void 0
         }
-        update(mm) {
-          mm.transactions.some((mm => mm.effects.some((mm => mm.is(ax) && null !== mm.value)))) && (window.clearTimeout(this.timer), this.timer = window.setTimeout((() => {
+        update(DD) {
+          DD.transactions.some((DD => DD.effects.some((DD => DD.is(aE) && null !== DD.value)))) && (window.clearTimeout(this.timer), this.timer = window.setTimeout((() => {
             this.view.dispatch({
-              effects: ax.of(null)
+              effects: aE.of(null)
             })
           }), 1500))
         }
@@ -209,331 +209,331 @@ export const modules = {
           window.clearTimeout(this.timer)
         }
       })],
-      nx = 3e4;
+      kE = 3e4;
 
-    function gx(mm, xm) {
-      const Qm = (0, nm.useRef)(null);
-      (0, nm.useEffect)((() => {
-        var mm;
-        (null === (mm = Qm.current) || void 0 === mm ? void 0 : mm.path) !== xm && (Qm.current = null)
-      }), [xm]);
-      const am = mm => {
-        var am;
-        const Xm = Qm.current;
-        if (null === mm || void 0 === mm || !mm.dom.isConnected || !Xm || Xm.path !== xm) return;
-        Qm.current = null;
+    function TE(DD, ED) {
+      const aD = (0, TD.useRef)(null);
+      (0, TD.useEffect)((() => {
+        var DD;
+        (null === (DD = aD.current) || void 0 === DD ? void 0 : DD.path) !== ED && (aD.current = null)
+      }), [ED]);
+      const cD = DD => {
+        var cD;
+        const mD = aD.current;
+        if (null === DD || void 0 === DD || !DD.dom.isConnected || !mD || mD.path !== ED) return;
+        aD.current = null;
         const {
-          RK: nm
-        } = Xm;
-        if (nm && null !== nm.text && performance.now() - nm.at < nx) {
-          const xm = function(mm, xm) {
-            if (mm === xm) return null;
-            const Qm = Math.min(mm.length, xm.length);
-            let am = 0;
-            for (; am < Qm && mm[am] === xm[am];) am++;
-            let Xm = 0;
-            for (; Xm < Qm - am && mm[mm.length - 1 - Xm] === xm[xm.length - 1 - Xm];) Xm++;
+          Dy: TD
+        } = mD;
+        if (TD && null !== TD.text && performance.now() - TD.at < kE) {
+          const ED = function(DD, ED) {
+            if (DD === ED) return null;
+            const aD = Math.min(DD.length, ED.length);
+            let cD = 0;
+            for (; cD < aD && DD[cD] === ED[cD];) cD++;
+            let mD = 0;
+            for (; mD < aD - cD && DD[DD.length - 1 - mD] === ED[ED.length - 1 - mD];) mD++;
             return {
-              from: am,
-              to: mm.length - Xm,
-              insert: xm.slice(am, xm.length - Xm)
+              from: cD,
+              to: DD.length - mD,
+              insert: ED.slice(cD, ED.length - mD)
             }
-          }(mm.state.doc.toString(), nm.text);
-          null !== xm && mm.dispatch({
-            changes: xm,
-            userEvent: nm.placed ? "input" : void 0
+          }(DD.state.doc.toString(), TD.text);
+          null !== ED && DD.dispatch({
+            changes: ED,
+            userEvent: TD.placed ? "input" : void 0
           })
         }
         const {
-          doc: gm
-        } = mm.state, Ym = gm.line(Math.min(Math.max(Xm.line, 1), gm.lines)), cm = Ym.from + Math.min(null !== (am = Xm.column) && void 0 !== am ? am : 0, Ym.length), Km = [Om.b.scrollIntoView(cm, {
+          doc: vD
+        } = DD.state, nD = vD.line(Math.min(Math.max(mD.line, 1), vD.lines)), sD = nD.from + Math.min(null !== (cD = mD.column) && void 0 !== cD ? cD : 0, nD.length), ID = [kD.e.scrollIntoView(sD, {
           y: "center"
-        }), ...nm ? [] : [ax.of(Ym.from)]];
-        mm.dispatch({
+        }), ...TD ? [] : [aE.of(nD.from)]];
+        DD.dispatch({
           selection: {
-            anchor: cm
+            anchor: sD
           },
-          effects: Km,
-          userEvent: null !== nm && void 0 !== nm && nm.placed ? "select" : void 0
-        }), !1 !== (null === nm || void 0 === nm ? void 0 : nm.focused) && mm.focus()
+          effects: ID,
+          userEvent: null !== TD && void 0 !== TD && TD.placed ? "select" : void 0
+        }), !1 !== (null === TD || void 0 === TD ? void 0 : TD.focused) && DD.focus()
       };
-      return (0, km.d)("CodeEditorGoToLine", (xm => {
-        Qm.current = xm, am(mm.current)
-      })), (0, km.d)("CodeEditorKeepEdits", (() => {
-        const am = mm.current;
-        if (null === am || !am.dom.isConnected || null === xm) return;
+      return (0, AD.e)("CodeEditorGoToLine", (ED => {
+        aD.current = ED, cD(DD.current)
+      })), (0, AD.e)("CodeEditorKeepEdits", (() => {
+        const cD = DD.current;
+        if (null === cD || !cD.dom.isConnected || null === ED) return;
         const {
-          doc: Xm,
-          selection: Om
-        } = am.state, {
-          head: nm
-        } = Om.main, gm = Xm.lineAt(nm), Ym = {
-          text: (0, rm.n)(am.state).length > 0 ? Xm.toString() : null,
+          doc: mD,
+          selection: kD
+        } = cD.state, {
+          head: TD
+        } = kD.main, vD = mD.lineAt(TD), nD = {
+          text: (0, tD.o)(cD.state).length > 0 ? mD.toString() : null,
           at: performance.now(),
-          focused: am.hasFocus,
-          placed: Qx(am.state)
+          focused: cD.hasFocus,
+          placed: EE(cD.state)
         };
-        Qm.current = {
-          path: xm,
-          line: gm.number,
-          column: nm - gm.from,
-          RK: Ym
+        aD.current = {
+          path: ED,
+          line: vD.number,
+          column: TD - vD.from,
+          Dy: nD
         }
-      })), mm => {
-        var Xm;
-        const Om = Qm.current;
-        !1 === (null === Om || void 0 === Om || null === (Xm = Om.RK) || void 0 === Xm ? void 0 : Xm.focused) && Om.path === xm || mm.focus(), am(mm)
+      })), DD => {
+        var mD;
+        const kD = aD.current;
+        !1 === (null === kD || void 0 === kD || null === (mD = kD.Dy) || void 0 === mD ? void 0 : mD.focused) && kD.path === ED || DD.focus(), cD(DD)
       }
     }
-    var Yx = Qm(5129),
-      vx = Qm(1469);
+    var vE = aD(5024),
+      nE = aD(1522);
 
-    function cx(mm, xm) {
+    function sE(DD, ED) {
       const {
-        t: Qm
-      } = (0, vx.A)();
-      (0, km.d)("CodeEditorInsertText", (am => {
+        t: aD
+      } = (0, nE.H)();
+      (0, AD.e)("CodeEditorInsertText", (cD => {
         let {
-          text: Xm,
-          focus: Om
-        } = am;
-        const nm = mm.current,
-          gm = null !== nm && void 0 !== nm && nm.dom.isConnected ? function(mm, xm) {
-            if (!Qx(mm)) return null;
+          text: mD,
+          focus: kD
+        } = cD;
+        const TD = DD.current,
+          vD = null !== TD && void 0 !== TD && TD.dom.isConnected ? function(DD, ED) {
+            if (!EE(DD)) return null;
             const {
-              from: Qm,
-              to: am
-            } = mm.selection.main, Xm = Qm + xm.length;
+              from: aD,
+              to: cD
+            } = DD.selection.main, mD = aD + ED.length;
             return {
               changes: {
-                from: Qm,
-                to: am,
-                insert: xm
+                from: aD,
+                to: cD,
+                insert: ED
               },
               selection: {
-                anchor: Xm
+                anchor: mD
               },
-              effects: [sm.g.scrollIntoView(Xm, {
+              effects: [HD.e.scrollIntoView(mD, {
                 y: "center"
-              }), Cm.of({
-                from: Qm,
-                to: Xm
+              }), gD.of({
+                from: aD,
+                to: mD
               })],
               userEvent: "input"
             }
-          }(nm.state, Xm) : null;
-        null !== nm && null !== gm ? (nm.dispatch(gm), Om && nm.focus(), setTimeout((() => {
-          nm.dom.isConnected && nm.dispatch({
-            effects: Cm.of(null)
+          }(TD.state, mD) : null;
+        null !== TD && null !== vD ? (TD.dispatch(vD), kD && TD.focus(), setTimeout((() => {
+          TD.dom.isConnected && TD.dispatch({
+            effects: gD.of(null)
           })
-        }), 1500)) : (0, Yx.i)(Xm).then((() => {
-          xm({
-            message: Qm("codeEditorWorld:pickCopied", {
-              coords: Xm
+        }), 1500)) : (0, vE.j)(mD).then((() => {
+          ED({
+            message: aD("codeEditorWorld:pickCopied", {
+              coords: mD
             }),
             type: "success"
           })
-        }), (mm => {
-          console.error("Pick could not copy the coordinates", mm), xm({
-            message: Qm("codeEditorWorld:pickPlaceCursor", {
-              coords: Xm
+        }), (DD => {
+          console.error("Pick could not copy the coordinates", DD), ED({
+            message: aD("codeEditorWorld:pickPlaceCursor", {
+              coords: mD
             }),
             type: "warning"
           })
         }))
       }))
     }
-    var Kx = Qm(42998);
+    var IE = aD(43357);
 
-    function yx(mm, xm) {
-      var Qm;
-      if ("ExportDeclaration" === mm.name) {
-        var am;
-        const Qm = null !== (am = mm.getChild("FunctionDeclaration")) && void 0 !== am ? am : mm.getChild("VariableDeclaration");
-        return Qm ? yx(Qm, xm) : []
+    function uE(DD, ED) {
+      var aD;
+      if ("ExportDeclaration" === DD.name) {
+        var cD;
+        const aD = null !== (cD = DD.getChild("FunctionDeclaration")) && void 0 !== cD ? cD : DD.getChild("VariableDeclaration");
+        return aD ? uE(aD, ED) : []
       }
-      if ("FunctionDeclaration" === mm.name || "VariableDeclaration" === mm.name) return mm.getChildren("VariableDefinition");
-      const Xm = "ExpressionStatement" === mm.name ? null === (Qm = mm.getChild("AssignmentExpression")) || void 0 === Qm ? void 0 : Qm.firstChild : null;
-      return "VariableName" === (null === Xm || void 0 === Xm ? void 0 : Xm.name) ? [Xm] : "MemberExpression" === (null === Xm || void 0 === Xm ? void 0 : Xm.name) && "globalThis." === xm(Xm.from, Xm.from + 11) && Xm.lastChild ? [Xm.lastChild] : []
+      if ("FunctionDeclaration" === DD.name || "VariableDeclaration" === DD.name) return DD.getChildren("VariableDefinition");
+      const mD = "ExpressionStatement" === DD.name ? null === (aD = DD.getChild("AssignmentExpression")) || void 0 === aD ? void 0 : aD.firstChild : null;
+      return "VariableName" === (null === mD || void 0 === mD ? void 0 : mD.name) ? [mD] : "MemberExpression" === (null === mD || void 0 === mD ? void 0 : mD.name) && "globalThis." === ED(mD.from, mD.from + 11) && mD.lastChild ? [mD.lastChild] : []
     }
-    var ex = Qm(42906);
-    const Fx = 3e3;
+    var yE = aD(43256);
+    const SE = 3e3;
 
-    function bx(mm) {
-      return mm >= 10 ? 5 * Math.round(mm / 5) : Math.max(1, Math.round(mm))
-    }
-
-    function Vx(mm) {
-      return mm < 10 ? Math.round(10 * mm) / 10 : mm < 1e3 ? Math.round(mm) : 100 * Math.round(mm / 100)
+    function CE(DD) {
+      return DD >= 10 ? 5 * Math.round(DD / 5) : Math.max(1, Math.round(DD))
     }
 
-    function Dx(mm) {
-      const xm = Math.floor(mm / 1e3);
-      return xm < 60 ? {
+    function FE(DD) {
+      return DD < 10 ? Math.round(10 * DD) / 10 : DD < 1e3 ? Math.round(DD) : 100 * Math.round(DD / 100)
+    }
+
+    function jE(DD) {
+      const ED = Math.floor(DD / 1e3);
+      return ED < 60 ? {
         unit: "s",
-        count: xm
+        count: ED
       } : {
         unit: "min",
-        count: Math.floor(xm / 60)
+        count: Math.floor(ED / 60)
       }
     }
-    var ux = Qm(10194),
-      Px = Qm(1501);
+    var VE = aD(10296),
+      eE = aD(1559);
 
-    function tx(mm, xm) {
-      return (0, vx.u)(Px.g.get().getCurrentLanguageCode(), mm, xm)
+    function bE(DD, ED) {
+      return (0, nE.z)(eE.g.get().getCurrentLanguageCode(), DD, ED)
     }
 
-    function Jx() {
-      return Px.g.get().getCurrentLanguageCode() === Px.d.ENGLISH ? ux.n : new Map
+    function WE() {
+      return eE.g.get().getCurrentLanguageCode() === eE.e.ENGLISH ? VE.l : new Map
     }
 
-    function Ax(mm, xm) {
+    function wE(DD, ED) {
       let {
-        agoMs: Qm
-      } = mm;
-      if (null === Qm || Qm < 1e3) return xm("codeEditorWhatRan:justNow");
+        agoMs: aD
+      } = DD;
+      if (null === aD || aD < 1e3) return ED("codeEditorWhatRan:justNow");
       const {
-        unit: am,
-        count: Xm
-      } = Dx(Qm);
-      return xm("s" === am ? "codeEditorWhatRan:secondsAgo" : "codeEditorWhatRan:minutesAgo", {
-        count: String(Xm)
+        unit: cD,
+        count: mD
+      } = jE(aD);
+      return ED("s" === cD ? "codeEditorWhatRan:secondsAgo" : "codeEditorWhatRan:minutesAgo", {
+        count: String(mD)
       })
     }
 
-    function Zx(mm, xm) {
+    function ME(DD, ED) {
       let {
-        errors: Qm
-      } = mm;
-      return 1 === Qm ? xm("codeEditorConsole:activityErrorsOne") : xm("codeEditorConsole:activityErrors", {
-        count: String(Qm)
+        errors: aD
+      } = DD;
+      return 1 === aD ? ED("codeEditorConsole:activityErrorsOne") : ED("codeEditorConsole:activityErrors", {
+        count: String(aD)
       })
     }
 
-    function kx(mm, xm) {
+    function AE(DD, ED) {
       let {
-        ms: Qm
-      } = mm;
-      const am = Vx(Qm);
-      return am < 1e3 ? xm("codeEditorWhatRan:msTotal", {
-        ms: String(am)
-      }) : xm("codeEditorWhatRan:secondsTotal", {
-        seconds: (am / 1e3).toFixed(1)
+        ms: aD
+      } = DD;
+      const cD = FE(aD);
+      return cD < 1e3 ? ED("codeEditorWhatRan:msTotal", {
+        ms: String(cD)
+      }) : ED("codeEditorWhatRan:secondsTotal", {
+        seconds: (cD / 1e3).toFixed(1)
       })
     }
 
-    function ox(mm, xm) {
-      let Qm;
-      return "waiting" === mm.state ? xm("codeEditorWhatRan:notYet") : (Qm = "running" === mm.state ? xm("codeEditorWhatRan:running", {
-        count: String(bx(mm.perSecond))
-      }) : 1 === mm.runs ? xm("codeEditorWhatRan:ranOnce", {
-        ago: Ax(mm, xm)
-      }) : xm("codeEditorWhatRan:ranTimes", {
-        count: String(mm.runs),
-        ago: Ax(mm, xm)
-      }), Qm = xm("codeEditorWhatRan:withTotal", {
-        label: Qm,
-        total: kx(mm, xm)
-      }), mm.errors > 0 ? xm("codeEditorWhatRan:withErrors", {
-        label: Qm,
-        errors: Zx(mm, xm)
-      }) : Qm)
+    function PE(DD, ED) {
+      let aD;
+      return "waiting" === DD.state ? ED("codeEditorWhatRan:notYet") : (aD = "running" === DD.state ? ED("codeEditorWhatRan:running", {
+        count: String(CE(DD.perSecond))
+      }) : 1 === DD.runs ? ED("codeEditorWhatRan:ranOnce", {
+        ago: wE(DD, ED)
+      }) : ED("codeEditorWhatRan:ranTimes", {
+        count: String(DD.runs),
+        ago: wE(DD, ED)
+      }), aD = ED("codeEditorWhatRan:withTotal", {
+        label: aD,
+        total: AE(DD, ED)
+      }), DD.errors > 0 ? ED("codeEditorWhatRan:withErrors", {
+        label: aD,
+        errors: ME(DD, ED)
+      }) : aD)
     }
 
-    function Sx(mm, xm, Qm) {
-      const am = Qm.get(mm);
-      return void 0 === am ? xm("codeEditorWhatRan:waitsForUnknown") : xm("codeEditorWhatRan:waitsFor", {
-        when: am
+    function NE(DD, ED, aD) {
+      const cD = aD.get(DD);
+      return void 0 === cD ? ED("codeEditorWhatRan:waitsForUnknown") : ED("codeEditorWhatRan:waitsFor", {
+        when: cD
       })
     }
-    const Tx = 1e3,
-      rx = 3e3,
-      dx = dm.J.define(),
-      sx = dm.K.define({
+    const GE = 1e3,
+      tE = 3e3,
+      KE = KD.E.define(),
+      HE = KD.F.define({
         create: () => null,
-        update(mm, xm) {
-          for (const Qm of xm.effects) Qm.is(dx) && (mm = Qm.value);
-          return mm
+        update(DD, ED) {
+          for (const aD of ED.effects) aD.is(KE) && (DD = aD.value);
+          return DD
         }
       });
 
-    function Gx(mm) {
-      var xm;
-      return JSON.stringify(null !== (xm = null === mm || void 0 === mm ? void 0 : mm.map((mm => {
+    function QE(DD) {
+      var ED;
+      return JSON.stringify(null !== (ED = null === DD || void 0 === DD ? void 0 : DD.map((DD => {
         let {
-          callback: xm,
-          state: Qm,
-          runs: am,
-          errors: Xm,
-          ms: Om,
-          fresh: nm,
-          perSecond: gm,
-          agoMs: Ym
-        } = mm;
-        return [xm, Qm, am, Xm, Vx(Om), nm, bx(gm), null === Ym ? null : Dx(Ym)]
-      }))) && void 0 !== xm ? xm : null)
+          callback: ED,
+          state: aD,
+          runs: cD,
+          errors: mD,
+          ms: kD,
+          fresh: TD,
+          perSecond: vD,
+          agoMs: nD
+        } = DD;
+        return [ED, aD, cD, mD, FE(kD), TD, CE(vD), null === nD ? null : jE(nD)]
+      }))) && void 0 !== ED ? ED : null)
     }
 
-    function fx(mm) {
-      var xm;
+    function rE(DD) {
+      var ED;
       let {
-        source: Qm,
-        now: am
-      } = mm;
+        source: aD,
+        now: cD
+      } = DD;
       const {
-        activity: Xm,
-        runs: Om
-      } = Qm.getState();
-      return null === Xm || "notStarted" === (null === (xm = (0, Kx.h)(Om)) || void 0 === xm ? void 0 : xm.verdict) ? null : function(mm, xm) {
-        const Qm = Math.max(1, mm.windowMs / 1e3);
-        return mm.callbacks.filter((mm => {
+        activity: mD,
+        runs: kD
+      } = aD.getState();
+      return null === mD || "notStarted" === (null === (ED = (0, IE.h)(kD)) || void 0 === ED ? void 0 : ED.verdict) ? null : function(DD, ED) {
+        const aD = Math.max(1, DD.windowMs / 1e3);
+        return DD.callbacks.filter((DD => {
           let {
-            callback: xm
-          } = mm;
-          return xm !== ex.h
-        })).map((mm => {
+            callback: ED
+          } = DD;
+          return ED !== yE.g
+        })).map((DD => {
           let {
-            callback: am,
-            runs: Xm,
-            recentRuns: Om,
-            errors: nm,
-            ms: gm,
-            lastRanAt: Ym
-          } = mm;
-          const cm = null === Ym ? null : Math.max(0, xm - Ym),
-            Km = Om / Qm;
-          let ym = "waiting";
-          return null !== cm && (ym = Km > 1 ? "running" : "ran"), {
-            callback: am,
-            state: ym,
-            runs: Xm,
-            errors: nm,
-            ms: gm,
-            fresh: null !== cm && cm <= Fx,
-            perSecond: Km,
-            agoMs: cm
+            callback: cD,
+            runs: mD,
+            recentRuns: kD,
+            errors: TD,
+            ms: vD,
+            lastRanAt: nD
+          } = DD;
+          const sD = null === nD ? null : Math.max(0, ED - nD),
+            ID = kD / aD;
+          let uD = "waiting";
+          return null !== sD && (uD = ID > 1 ? "running" : "ran"), {
+            callback: cD,
+            state: uD,
+            runs: mD,
+            errors: TD,
+            ms: vD,
+            fresh: null !== sD && sD <= SE,
+            perSecond: ID,
+            agoMs: sD
           }
         }))
-      }(Xm, am())
+      }(mD, cD())
     }
 
-    function hx(mm) {
-      return sm.l.fromClass(class {
-        constructor(xm) {
-          this.view = xm, this.shown = void 0, this.clearedAt = null, this.unsubscribe = void 0, this.clock = void 0, this.shown = Gx(xm.state.field(sx)), this.unsubscribe = mm.source.subscribe((() => {
+    function qE(DD) {
+      return HD.k.fromClass(class {
+        constructor(ED) {
+          this.view = ED, this.shown = void 0, this.clearedAt = null, this.unsubscribe = void 0, this.clock = void 0, this.shown = QE(ED.state.field(HE)), this.unsubscribe = DD.source.subscribe((() => {
             this.refresh()
           })), this.clock = window.setInterval((() => {
             this.refresh()
-          }), Tx)
+          }), GE)
         }
         refresh() {
-          let xm = fx(mm);
-          const Qm = this.view.state.field(sx);
-          null === xm && null !== Qm ? (this.clearedAt ??= mm.now(), mm.now() - this.clearedAt < rx && (xm = Qm)) : this.clearedAt = null;
-          const am = Gx(xm);
-          am !== this.shown && (this.shown = am, this.view.dispatch({
-            effects: dx.of(xm)
+          let ED = rE(DD);
+          const aD = this.view.state.field(HE);
+          null === ED && null !== aD ? (this.clearedAt ??= DD.now(), DD.now() - this.clearedAt < tE && (ED = aD)) : this.clearedAt = null;
+          const cD = QE(ED);
+          cD !== this.shown && (this.shown = cD, this.view.dispatch({
+            effects: KE.of(ED)
           }))
         }
         destroy() {
@@ -541,129 +541,129 @@ export const modules = {
         }
       })
     }
-    class Ux extends sm.p {
-      constructor(mm, xm) {
-        super(), this.text = mm, this.className = xm
+    class BE extends HD.n {
+      constructor(DD, ED) {
+        super(), this.text = DD, this.className = ED
       }
-      eq(mm) {
-        return mm.text === this.text && mm.className === this.className
+      eq(DD) {
+        return DD.text === this.text && DD.className === this.className
       }
       toDOM() {
-        const mm = document.createElement("span");
-        return mm.className = this.className, mm.textContent = this.text, mm
+        const DD = document.createElement("span");
+        return DD.className = this.className, DD.textContent = this.text, DD
       }
     }
-    class Nx extends sm.p {
-      constructor(mm, xm) {
-        super(), this.title = mm, this.text = xm
+    class JE extends HD.n {
+      constructor(DD, ED) {
+        super(), this.title = DD, this.text = ED
       }
-      eq(mm) {
-        return mm.title === this.title && mm.text === this.text
+      eq(DD) {
+        return DD.title === this.title && DD.text === this.text
       }
       toDOM() {
-        const mm = document.createElement("div");
-        mm.className = "WhatRanWaitingBox";
-        const xm = document.createElement("strong");
-        return xm.textContent = this.title, mm.append(xm, ` ${this.text}`), mm
+        const DD = document.createElement("div");
+        DD.className = "WhatRanWaitingBox";
+        const ED = document.createElement("strong");
+        return ED.textContent = this.title, DD.append(ED, ` ${this.text}`), DD
       }
     }
 
-    function wx(mm) {
+    function RE(DD) {
       let {
-        state: xm,
-        fresh: Qm,
-        errors: am
-      } = mm;
-      return `WhatRan-${xm}${Qm?" WhatRanFresh":""}${am>0?" WhatRanErrors":""}`
+        state: ED,
+        fresh: aD,
+        errors: cD
+      } = DD;
+      return `WhatRan-${ED}${aD?" WhatRanFresh":""}${cD>0?" WhatRanErrors":""}`
     }
 
-    function Ix(mm, xm) {
+    function XE(DD, ED) {
       let {
-        translate: Qm,
-        plainWords: am
-      } = xm;
-      const Xm = mm.field(sx);
-      if (null === Xm) return sm.c.none;
-      const Om = new Map(Xm.map((mm => [mm.callback, mm]))),
-        nm = (xm, Qm) => mm.sliceDoc(xm, Qm),
-        gm = am(),
-        Ym = [];
+        translate: aD,
+        plainWords: cD
+      } = ED;
+      const mD = DD.field(HE);
+      if (null === mD) return HD.b.none;
+      const kD = new Map(mD.map((DD => [DD.callback, DD]))),
+        TD = (ED, aD) => DD.sliceDoc(ED, aD),
+        vD = cD(),
+        nD = [];
       for (const {
-          callback: cm,
-          from: Km,
-          to: ym
+          callback: sD,
+          from: ID,
+          to: uD
         }
         of
-        function(mm, xm, Qm) {
-          const am = new Map;
-          for (let Xm = mm.topNode.firstChild; null !== Xm; Xm = Xm.nextSibling)
-            for (const mm of yx(Xm, xm)) {
-              const Om = xm(mm.from, mm.to);
-              Qm.has(Om) && (am.delete(Om), am.set(Om, {
-                callback: Om,
-                from: Xm.from,
-                to: Xm.to
+        function(DD, ED, aD) {
+          const cD = new Map;
+          for (let mD = DD.topNode.firstChild; null !== mD; mD = mD.nextSibling)
+            for (const DD of uE(mD, ED)) {
+              const kD = ED(DD.from, DD.to);
+              aD.has(kD) && (cD.delete(kD), cD.set(kD, {
+                callback: kD,
+                from: mD.from,
+                to: mD.to
               }))
             }
-          return [...am.values()]
-        }((0, Bm.gb)(mm), nm, new Set(Om.keys()))) {
-        const xm = Om.get(cm),
-          am = wx(xm),
-          Xm = sm.c.line({
-            class: `WhatRanLine ${am}`
+          return [...cD.values()]
+        }((0, LD.ub)(DD), TD, new Set(kD.keys()))) {
+        const ED = kD.get(sD),
+          cD = RE(ED),
+          mD = HD.b.line({
+            class: `WhatRanLine ${cD}`
           }),
-          nm = mm.doc.lineAt(Km),
-          em = mm.doc.lineAt(ym);
-        for (let Qm = nm.number; Qm <= em.number; Qm++) Ym.push(Xm.range(mm.doc.line(Qm).from));
-        const Fm = new Ux(ox(xm, Qm), `WhatRanLabel ${am}`);
-        if (Ym.push(sm.c.widget({
-            widget: Fm,
+          TD = DD.doc.lineAt(ID),
+          yD = DD.doc.lineAt(uD);
+        for (let aD = TD.number; aD <= yD.number; aD++) nD.push(mD.range(DD.doc.line(aD).from));
+        const SD = new BE(PE(ED, aD), `WhatRanLabel ${cD}`);
+        if (nD.push(HD.b.widget({
+            widget: SD,
             side: 1
-          }).range(nm.to)), "waiting" === xm.state) {
-          const mm = new Nx(Qm("codeEditorWhatRan:waitingTitle"), Sx(cm, Qm, gm));
-          Ym.push(sm.c.widget({
-            widget: mm,
+          }).range(TD.to)), "waiting" === ED.state) {
+          const DD = new JE(aD("codeEditorWhatRan:waitingTitle"), NE(sD, aD, vD));
+          nD.push(HD.b.widget({
+            widget: DD,
             block: !0,
             side: 2
-          }).range(nm.to))
+          }).range(TD.to))
         }
       }
-      return sm.c.set(Ym, !0)
+      return HD.b.set(nD, !0)
     }
 
-    function Ex(mm) {
-      return dm.K.define({
-        create: xm => Ix(xm, mm),
-        update: (xm, Qm) => Qm.state.field(sx) !== Qm.startState.field(sx, !1) || Qm.docChanged || (0, Bm.gb)(Qm.state) !== (0, Bm.gb)(Qm.startState) ? Ix(Qm.state, mm) : xm,
-        provide: mm => sm.g.hx.from(mm)
+    function oE(DD) {
+      return KD.F.define({
+        create: ED => XE(ED, DD),
+        update: (ED, aD) => aD.state.field(HE) !== aD.startState.field(HE, !1) || aD.docChanged || (0, LD.ub)(aD.state) !== (0, LD.ub)(aD.startState) ? XE(aD.state, DD) : ED,
+        provide: DD => HD.e.AE.from(DD)
       })
     }
-    var Bx = Qm(55115);
-    const px = "#e45649",
-      lx = "#383a42",
-      Mx = "#696c77",
-      ix = "#986801",
-      Wx = "#e5e5e6",
-      jx = "#fafafa",
-      qx = "#eaeaeb",
-      zx = "#526fff",
-      Lx = sm.g.theme({
+    var LE = aD(55552);
+    const xE = "#e45649",
+      iE = "#383a42",
+      zE = "#696c77",
+      fE = "#986801",
+      lE = "#e5e5e6",
+      hE = "#fafafa",
+      YE = "#eaeaeb",
+      UE = "#526fff",
+      pE = HD.e.theme({
         "&": {
-          color: lx,
-          backgroundColor: jx
+          color: iE,
+          backgroundColor: hE
         },
         ".cm-content": {
-          caretColor: zx
+          caretColor: UE
         },
         ".cm-cursor, .cm-dropCursor": {
-          borderLeftColor: zx
+          borderLeftColor: UE
         },
         "&.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground, .cm-selectionBackground, .cm-content ::selection": {
           backgroundColor: "#d7d8de"
         },
         ".cm-panels": {
           backgroundColor: "#f0f0f1",
-          color: lx
+          color: iE
         },
         ".cm-panels.cm-panels-top": {
           borderBottom: "2px solid #d4d4d6"
@@ -688,12 +688,12 @@ export const modules = {
           backgroundColor: "#4078f233"
         },
         ".cm-gutters": {
-          backgroundColor: jx,
-          color: Mx,
+          backgroundColor: hE,
+          color: zE,
           border: "none"
         },
         ".cm-activeLineGutter": {
-          backgroundColor: Wx
+          backgroundColor: lE
         },
         ".cm-foldPlaceholder": {
           backgroundColor: "transparent",
@@ -702,88 +702,88 @@ export const modules = {
         },
         ".cm-tooltip": {
           border: "none",
-          backgroundColor: qx
+          backgroundColor: YE
         },
         ".cm-tooltip .cm-tooltip-arrow:before": {
           borderTopColor: "transparent",
           borderBottomColor: "transparent"
         },
         ".cm-tooltip .cm-tooltip-arrow:after": {
-          borderTopColor: qx,
-          borderBottomColor: qx
+          borderTopColor: YE,
+          borderBottomColor: YE
         },
         ".cm-tooltip-autocomplete": {
           "& > ul > li[aria-selected]": {
-            backgroundColor: Wx,
-            color: lx
+            backgroundColor: lE,
+            color: iE
           }
         }
       }, {
         dark: !1
       }),
-      Cx = Bm.d.define([{
-        tag: Bx.k.keyword,
+      gE = LD.e.define([{
+        tag: LE.j.keyword,
         color: "#a626a4"
       }, {
-        tag: [Bx.k.name, Bx.k.deleted, Bx.k.character, Bx.k.propertyName, Bx.k.macroName],
-        color: px
+        tag: [LE.j.name, LE.j.deleted, LE.j.character, LE.j.propertyName, LE.j.macroName],
+        color: xE
       }, {
-        tag: [Bx.k.function(Bx.k.variableName), Bx.k.labelName],
+        tag: [LE.j.function(LE.j.variableName), LE.j.labelName],
         color: "#4078f2"
       }, {
-        tag: [Bx.k.color, Bx.k.constant(Bx.k.name), Bx.k.standard(Bx.k.name)],
-        color: ix
+        tag: [LE.j.color, LE.j.constant(LE.j.name), LE.j.standard(LE.j.name)],
+        color: fE
       }, {
-        tag: [Bx.k.definition(Bx.k.name), Bx.k.separator],
-        color: lx
+        tag: [LE.j.definition(LE.j.name), LE.j.separator],
+        color: iE
       }, {
-        tag: [Bx.k.typeName, Bx.k.className, Bx.k.number, Bx.k.changed, Bx.k.annotation, Bx.k.modifier, Bx.k.self, Bx.k.namespace],
+        tag: [LE.j.typeName, LE.j.className, LE.j.number, LE.j.changed, LE.j.annotation, LE.j.modifier, LE.j.self, LE.j.namespace],
         color: "#c18401"
       }, {
-        tag: [Bx.k.operator, Bx.k.operatorKeyword, Bx.k.url, Bx.k.escape, Bx.k.regexp, Bx.k.link, Bx.k.special(Bx.k.string)],
+        tag: [LE.j.operator, LE.j.operatorKeyword, LE.j.url, LE.j.escape, LE.j.regexp, LE.j.link, LE.j.special(LE.j.string)],
         color: "#0184bc"
       }, {
-        tag: [Bx.k.meta, Bx.k.comment],
-        color: Mx
+        tag: [LE.j.meta, LE.j.comment],
+        color: zE
       }, {
-        tag: Bx.k.strong,
+        tag: LE.j.strong,
         fontWeight: "bold"
       }, {
-        tag: Bx.k.emphasis,
+        tag: LE.j.emphasis,
         fontStyle: "italic"
       }, {
-        tag: Bx.k.strikethrough,
+        tag: LE.j.strikethrough,
         textDecoration: "line-through"
       }, {
-        tag: Bx.k.link,
-        color: Mx,
+        tag: LE.j.link,
+        color: zE,
         textDecoration: "underline"
       }, {
-        tag: Bx.k.heading,
+        tag: LE.j.heading,
         fontWeight: "bold",
-        color: px
+        color: xE
       }, {
-        tag: [Bx.k.atom, Bx.k.bool, Bx.k.special(Bx.k.variableName)],
-        color: ix
+        tag: [LE.j.atom, LE.j.bool, LE.j.special(LE.j.variableName)],
+        color: fE
       }, {
-        tag: [Bx.k.processingInstruction, Bx.k.string, Bx.k.inserted],
+        tag: [LE.j.processingInstruction, LE.j.string, LE.j.inserted],
         color: "#50a14f"
       }, {
-        tag: Bx.k.invalid,
+        tag: LE.j.invalid,
         color: "#000000"
       }]),
-      Rx = [Lx, (0, Bm.cb)(Cx)];
-    var Hx = Qm(43019),
-      mQ = Qm(55226);
-    const xQ = Om.h.define(),
-      QQ = Om.l.define({
+      ZE = [pE, (0, LD.pb)(gE)];
+    var OE = aD(43381),
+      dE = aD(55655);
+    const Da = kD.h.define(),
+      Ea = kD.l.define({
         create: () => !1,
-        update(mm, xm) {
-          for (const Qm of xm.effects) Qm.is(xQ) && (mm = Qm.value);
-          return mm
+        update(DD, ED) {
+          for (const aD of ED.effects) aD.is(Da) && (DD = aD.value);
+          return DD
         }
       }),
-      aQ = [{
+      aa = [{
         action: "explain",
         label: "Explain this"
       }, {
@@ -794,661 +794,661 @@ export const modules = {
         label: "Change this\u2026"
       }];
 
-    function XQ(mm, xm) {
-      return [QQ, Om.o.fromClass(class {
-        constructor(mm) {
-          this.view = mm, this.onDown = mm => {
-            const xm = mm.target instanceof Element && null !== mm.target.closest(".cm-tooltip");
-            0 !== mm.button || xm || this.view.state.field(QQ) || this.view.dispatch({
-              effects: xQ.of(!0)
+    function ca(DD, ED) {
+      return [Ea, kD.m.fromClass(class {
+        constructor(DD) {
+          this.view = DD, this.onDown = DD => {
+            const ED = DD.target instanceof Element && null !== DD.target.closest(".cm-tooltip");
+            0 !== DD.button || ED || this.view.state.field(Ea) || this.view.dispatch({
+              effects: Da.of(!0)
             })
           }, this.onUp = () => {
-            this.view.state.field(QQ) && this.view.dispatch({
-              effects: xQ.of(!1)
+            this.view.state.field(Ea) && this.view.dispatch({
+              effects: Da.of(!1)
             })
-          }, mm.dom.addEventListener("mousedown", this.onDown), document.addEventListener("mouseup", this.onUp), window.addEventListener("blur", this.onUp)
+          }, DD.dom.addEventListener("mousedown", this.onDown), document.addEventListener("mouseup", this.onUp), window.addEventListener("blur", this.onUp)
         }
         destroy() {
           this.view.dom.removeEventListener("mousedown", this.onDown), document.removeEventListener("mouseup", this.onUp), window.removeEventListener("blur", this.onUp)
         }
-      }), Om.w.compute(["selection", QQ], (Qm => function(mm, xm, Qm) {
-        const am = mm.selection.main;
-        return am.empty || mm.field(QQ) || mm.sliceDoc(am.from, am.to).trim().length < 2 ? null : {
-          pos: am.from,
+      }), kD.s.compute(["selection", Ea], (aD => function(DD, ED, aD) {
+        const cD = DD.selection.main;
+        return cD.empty || DD.field(Ea) || DD.sliceDoc(cD.from, cD.to).trim().length < 2 ? null : {
+          pos: cD.from,
           above: !0,
-          create: mm => {
-            const am = document.createElement("div");
-            am.className = "CodeSelectionActions", am.setAttribute("role", "toolbar"), am.setAttribute("aria-label", "AI Helper: picked code");
+          create: DD => {
+            const cD = document.createElement("div");
+            cD.className = "CodeSelectionActions", cD.setAttribute("role", "toolbar"), cD.setAttribute("aria-label", "AI Helper: picked code");
             for (const {
-                action: Xm,
-                label: Om
+                action: mD,
+                label: kD
               }
-              of aQ) {
-              if (!Qm && "explain" !== Xm) continue;
-              const nm = document.createElement("button");
-              nm.type = "button", nm.textContent = Om, "change" !== Xm && (nm.title = mQ.d, nm.dataset.asksAi = "true"), nm.addEventListener("mousedown", (mm => {
-                mm.preventDefault()
-              })), nm.addEventListener("click", (() => {
-                const Qm = mm.state.selection.main;
-                if (Qm.empty) return;
-                const am = {
-                  action: Xm,
-                  path: xm,
-                  fromLine: mm.state.doc.lineAt(Qm.from).number,
-                  toLine: mm.state.doc.lineAt(Qm.to > Qm.from && mm.state.doc.lineAt(Qm.to).from === Qm.to ? Qm.to - 1 : Qm.to).number,
-                  text: mm.state.sliceDoc(Qm.from, Qm.to)
+              of aa) {
+              if (!aD && "explain" !== mD) continue;
+              const TD = document.createElement("button");
+              TD.type = "button", TD.textContent = kD, "change" !== mD && (TD.title = dE.d, TD.dataset.asksAi = "true"), TD.addEventListener("mousedown", (DD => {
+                DD.preventDefault()
+              })), TD.addEventListener("click", (() => {
+                const aD = DD.state.selection.main;
+                if (aD.empty) return;
+                const cD = {
+                  action: mD,
+                  path: ED,
+                  fromLine: DD.state.doc.lineAt(aD.from).number,
+                  toLine: DD.state.doc.lineAt(aD.to > aD.from && DD.state.doc.lineAt(aD.to).from === aD.to ? aD.to - 1 : aD.to).number,
+                  text: DD.state.sliceDoc(aD.from, aD.to)
                 };
-                hm.k.LK("WorldCodeAiSelection", am), mm.dispatch({
+                qD.l.Ou("WorldCodeAiSelection", cD), DD.dispatch({
                   selection: {
-                    anchor: Qm.to
+                    anchor: aD.to
                   }
                 })
-              })), am.appendChild(nm)
+              })), cD.appendChild(TD)
             }
             return {
-              dom: am
+              dom: cD
             }
           }
         }
-      }(Qm, mm, xm)))]
+      }(aD, DD, ED)))]
     }
-    var OQ = Qm(42996);
-    const nQ = /(?:api|console)\s*\.\s*log\s*\(\s*/y,
-      gQ = {
+    var ma = aD(43352);
+    const ka = /(?:api|console)\s*\.\s*log\s*\(\s*/y,
+      Ta = {
         n: "\n",
         t: "\t",
         r: "\r"
       };
 
-    function YQ(mm, xm) {
-      const Qm = mm[xm];
-      let am = "",
-        Xm = !1,
-        Om = xm + 1;
-      for (; Om < mm.length && mm[Om] !== Qm && ("`" === Qm || "\n" !== mm[Om]);)
-        if ("\\" !== mm[Om]) "`" === Qm && "$" === mm[Om] && "{" === mm[Om + 1] && (Xm = !0), Xm || (am += mm[Om]), Om++;
+    function va(DD, ED) {
+      const aD = DD[ED];
+      let cD = "",
+        mD = !1,
+        kD = ED + 1;
+      for (; kD < DD.length && DD[kD] !== aD && ("`" === aD || "\n" !== DD[kD]);)
+        if ("\\" !== DD[kD]) "`" === aD && "$" === DD[kD] && "{" === DD[kD + 1] && (mD = !0), mD || (cD += DD[kD]), kD++;
         else {
-          var nm;
-          const xm = null !== (nm = mm[Om + 1]) && void 0 !== nm ? nm : "";
-          var gm;
-          Xm || (am += null !== (gm = gQ[xm]) && void 0 !== gm ? gm : xm), Om += 2
+          var TD;
+          const ED = null !== (TD = DD[kD + 1]) && void 0 !== TD ? TD : "";
+          var vD;
+          mD || (cD += null !== (vD = Ta[ED]) && void 0 !== vD ? vD : ED), kD += 2
         } return {
-        end: Om + 1,
-        text: am,
-        dynamic: Xm
+        end: kD + 1,
+        text: cD,
+        dynamic: mD
       }
     }
 
-    function vQ(mm) {
-      const xm = [],
-        Qm = new Map,
-        am = [];
-      let Xm = 1,
-        Om = 0;
-      for (; Om < mm.length;) {
-        const gm = mm[Om];
-        if ("\n" === gm) Xm++, Om++;
-        else if ("/" === gm && "/" === mm[Om + 1]) Om = mm.indexOf("\n", Om), Om = -1 === Om ? mm.length : Om;
-        else if ("/" === gm && "*" === mm[Om + 1]) {
-          const xm = mm.indexOf("*/", Om + 2),
-            Qm = -1 === xm ? mm.length : xm + 2;
-          Xm += mm.slice(Om, Qm).split("\n").length - 1, Om = Qm
-        } else if ("'" === gm || '"' === gm || "`" === gm) {
+    function na(DD) {
+      const ED = [],
+        aD = new Map,
+        cD = [];
+      let mD = 1,
+        kD = 0;
+      for (; kD < DD.length;) {
+        const vD = DD[kD];
+        if ("\n" === vD) mD++, kD++;
+        else if ("/" === vD && "/" === DD[kD + 1]) kD = DD.indexOf("\n", kD), kD = -1 === kD ? DD.length : kD;
+        else if ("/" === vD && "*" === DD[kD + 1]) {
+          const ED = DD.indexOf("*/", kD + 2),
+            aD = -1 === ED ? DD.length : ED + 2;
+          mD += DD.slice(kD, aD).split("\n").length - 1, kD = aD
+        } else if ("'" === vD || '"' === vD || "`" === vD) {
           const {
-            end: xm
-          } = YQ(mm, Om);
-          Xm += mm.slice(Om, xm).split("\n").length - 1, Om = xm
-        } else if ("{" === gm) am.push(Om++);
-        else if ("}" === gm) {
-          const mm = am.pop();
-          void 0 !== mm && Qm.set(mm, Om), Om++
+            end: ED
+          } = va(DD, kD);
+          mD += DD.slice(kD, ED).split("\n").length - 1, kD = ED
+        } else if ("{" === vD) cD.push(kD++);
+        else if ("}" === vD) {
+          const DD = cD.pop();
+          void 0 !== DD && aD.set(DD, kD), kD++
         } else {
-          var nm;
-          nQ.lastIndex = Om;
-          if (!(/[\w$.]/.test(null !== (nm = mm[Om - 1]) && void 0 !== nm ? nm : "") ? null : nQ.exec(mm))) {
-            Om++;
+          var TD;
+          ka.lastIndex = kD;
+          if (!(/[\w$.]/.test(null !== (TD = DD[kD - 1]) && void 0 !== TD ? TD : "") ? null : ka.exec(DD))) {
+            kD++;
             continue
           }
-          const Qm = nQ.lastIndex,
-            am = mm[Qm],
-            gm = "'" === am || '"' === am || "`" === am ? YQ(mm, Qm).text : "";
-          xm.push({
-            pos: Om,
-            line: Xm,
-            literal: "" === gm ? null : gm
-          }), Om = Qm
+          const aD = ka.lastIndex,
+            cD = DD[aD],
+            vD = "'" === cD || '"' === cD || "`" === cD ? va(DD, aD).text : "";
+          ED.push({
+            pos: kD,
+            line: mD,
+            literal: "" === vD ? null : vD
+          }), kD = aD
         }
       }
       return {
-        code: mm,
-        logCalls: xm,
-        closingBrace: Qm
+        code: DD,
+        logCalls: ED,
+        closingBrace: aD
       }
     }
 
-    function cQ(mm, xm) {
-      const Qm = new RegExp(`^[ \\t]*(?:export[ \\t]+)?(?:(?:const|let|var|function)[ \\t]+|globalThis[ \\t]*\\.[ \\t]*)?${am=xm,am.replace(/[$.*+?^()[\]{}|\\]/g,"\\$&")}[ \\t]*(?:=(?!=)|\\()`, "gm");
-      var am;
-      const Xm = [...mm.matchAll(Qm)];
-      if (1 !== Xm.length) return;
+    function sa(DD, ED) {
+      const aD = new RegExp(`^[ \\t]*(?:export[ \\t]+)?(?:(?:const|let|var|function)[ \\t]+|globalThis[ \\t]*\\.[ \\t]*)?${cD=ED,cD.replace(/[$.*+?^()[\]{}|\\]/g,"\\$&")}[ \\t]*(?:=(?!=)|\\()`, "gm");
+      var cD;
+      const mD = [...DD.matchAll(aD)];
+      if (1 !== mD.length) return;
       const {
-        index: Om
-      } = Xm[0];
+        index: kD
+      } = mD[0];
       return {
-        line: mm.slice(0, Om).split("\n").length,
-        index: Om,
-        end: Om + Xm[0][0].length
+        line: DD.slice(0, kD).split("\n").length,
+        index: kD,
+        end: kD + mD[0][0].length
       }
     }
 
-    function KQ(mm, xm) {
-      var Qm;
-      return null === (Qm = cQ(mm, xm)) || void 0 === Qm ? void 0 : Qm.line
+    function Ia(DD, ED) {
+      var aD;
+      return null === (aD = sa(DD, ED)) || void 0 === aD ? void 0 : aD.line
     }
 
-    function yQ(mm, xm) {
-      const Qm = cQ(mm.code, xm);
-      if (!Qm) return;
-      const am = mm.code.indexOf("\n", mm.code.indexOf("\n", Qm.end) + 1),
-        Xm = -1 === am ? mm.code.length : am;
-      for (const [Om, nm] of mm.closingBrace)
-        if (Om >= Qm.end && Om < Xm) return {
-          from: Om,
-          to: nm
+    function ua(DD, ED) {
+      const aD = sa(DD.code, ED);
+      if (!aD) return;
+      const cD = DD.code.indexOf("\n", DD.code.indexOf("\n", aD.end) + 1),
+        mD = -1 === cD ? DD.code.length : cD;
+      for (const [kD, TD] of DD.closingBrace)
+        if (kD >= aD.end && kD < mD) return {
+          from: kD,
+          to: TD
         }
     }
 
-    function eQ(mm, xm, Qm, am) {
-      const Xm = new Map;
-      for (const nm of new Set([...am, Qm])) {
-        const xm = yQ(mm, nm);
-        xm && Xm.set(nm, xm)
+    function ya(DD, ED, aD, cD) {
+      const mD = new Map;
+      for (const TD of new Set([...cD, aD])) {
+        const ED = ua(DD, TD);
+        ED && mD.set(TD, ED)
       }
-      if (Qm !== ex.h && !Xm.has(Qm)) return;
-      const Om = mm.logCalls.filter((mm => {
-        if (null !== mm.literal && !xm.startsWith(`"${mm.literal}`)) return !1;
-        for (const [xm, am] of Xm)
-          if (xm !== Qm && mm.pos > am.from && mm.pos < am.to) return !1;
+      if (aD !== yE.g && !mD.has(aD)) return;
+      const kD = DD.logCalls.filter((DD => {
+        if (null !== DD.literal && !ED.startsWith(`"${DD.literal}`)) return !1;
+        for (const [ED, cD] of mD)
+          if (ED !== aD && DD.pos > cD.from && DD.pos < cD.to) return !1;
         return !0
       }));
-      return 1 === Om.length ? Om[0].line : void 0
+      return 1 === kD.length ? kD[0].line : void 0
     }
 
-    function FQ(mm) {
-      var xm;
-      const Qm = mm.runs.at(-1);
-      return "pending" === (null === Qm || void 0 === Qm ? void 0 : Qm.verdict) ? null : null !== (xm = null === Qm || void 0 === Qm ? void 0 : Qm.id) && void 0 !== xm ? xm : 0
+    function Sa(DD) {
+      var ED;
+      const aD = DD.runs.at(-1);
+      return "pending" === (null === aD || void 0 === aD ? void 0 : aD.verdict) ? null : null !== (ED = null === aD || void 0 === aD ? void 0 : aD.id) && void 0 !== ED ? ED : 0
     }
 
-    function bQ(mm, xm) {
-      return "notStarted" === mm.kind || "notStarted" !== (null === xm || void 0 === xm ? void 0 : xm.verdict) && ("error" === mm.kind || "log" === mm.kind)
+    function Ca(DD, ED) {
+      return "notStarted" === DD.kind || "notStarted" !== (null === ED || void 0 === ED ? void 0 : ED.verdict) && ("error" === DD.kind || "log" === DD.kind)
     }
 
-    function VQ(mm, xm, Qm) {
-      const am = (0, ex.m)(mm.kind);
+    function Fa(DD, ED, aD) {
+      const cD = (0, yE.m)(DD.kind);
       return {
-        line: xm,
-        kind: am ? "error" : "log",
-        anchor: Qm,
-        ...void 0 !== mm.callback ? {
-          callback: mm.callback
+        line: ED,
+        kind: cD ? "error" : "log",
+        anchor: aD,
+        ...void 0 !== DD.callback ? {
+          callback: DD.callback
         } : {},
-        text: am ? (0, OQ.e)(mm.text).text : mm.text,
-        raw: mm.text,
-        count: mm.count,
-        lastAt: mm.lastAt,
-        emptyValue: am && /\b(?:undefined|null)\b/.test(mm.text),
-        entryIds: [mm.id]
+        text: cD ? (0, ma.d)(DD.text).text : DD.text,
+        raw: DD.text,
+        count: DD.count,
+        lastAt: DD.lastAt,
+        emptyValue: cD && /\b(?:undefined|null)\b/.test(DD.text),
+        entryIds: [DD.id]
       }
     }
 
-    function DQ(mm) {
-      return ("error" === mm.kind ? 2 : 0) + ("line" === mm.anchor ? 1 : 0)
+    function ja(DD) {
+      return ("error" === DD.kind ? 2 : 0) + ("line" === DD.anchor ? 1 : 0)
     }
 
-    function uQ(mm, xm, Qm, am) {
-      var Xm;
-      const Om = mm.runs.at(-1),
-        nm = null !== (Xm = null === Om || void 0 === Om ? void 0 : Om.callbacks) && void 0 !== Xm ? Xm : [],
-        gm = new Map,
-        Ym = mm => {
-          const xm = gm.get(mm.line);
-          gm.set(mm.line, xm ? function(mm, xm) {
-            const [Qm, am] = DQ(xm) > DQ(mm) || DQ(xm) === DQ(mm) && xm.lastAt >= mm.lastAt ? [xm, mm] : [mm, xm];
+    function Va(DD, ED, aD, cD) {
+      var mD;
+      const kD = DD.runs.at(-1),
+        TD = null !== (mD = null === kD || void 0 === kD ? void 0 : kD.callbacks) && void 0 !== mD ? mD : [],
+        vD = new Map,
+        nD = DD => {
+          const ED = vD.get(DD.line);
+          vD.set(DD.line, ED ? function(DD, ED) {
+            const [aD, cD] = ja(ED) > ja(DD) || ja(ED) === ja(DD) && ED.lastAt >= DD.lastAt ? [ED, DD] : [DD, ED];
             return {
-              ...Qm,
-              count: Qm.kind === am.kind ? Qm.count + am.count : Qm.count,
-              lastAt: Math.max(Qm.lastAt, am.lastAt),
-              entryIds: [...Qm.entryIds, ...am.entryIds]
+              ...aD,
+              count: aD.kind === cD.kind ? aD.count + cD.count : aD.count,
+              lastAt: Math.max(aD.lastAt, cD.lastAt),
+              entryIds: [...aD.entryIds, ...cD.entryIds]
             }
-          }(xm, mm) : mm)
+          }(ED, DD) : DD)
         };
-      let cm;
-      for (const Km of function(mm) {
-          const xm = FQ(mm);
-          return mm.entries.filter((mm => mm.runId === xm))
-        }(mm)) {
-        if (!bQ(Km, Om) || !((0, ex.m)(Km.kind) ? am.errors : am.logs)) continue;
-        if (Km.location) {
-          Km.location.path === xm && Ym(VQ(Km, Km.location.line, "line"));
+      let sD;
+      for (const ID of function(DD) {
+          const ED = Sa(DD);
+          return DD.entries.filter((DD => DD.runId === ED))
+        }(DD)) {
+        if (!Ca(ID, kD) || !((0, yE.m)(ID.kind) ? cD.errors : cD.logs)) continue;
+        if (ID.location) {
+          ID.location.path === ED && nD(Fa(ID, ID.location.line, "line"));
           continue
         }
-        const mm = Km.codeBlock && xm === Hx.d ? ex.h : Km.callback;
-        if (void 0 === mm) continue;
-        if ("log" === Km.kind) {
-          cm ??= vQ(Qm);
-          const xm = eQ(cm, Km.text, mm, nm);
-          void 0 !== xm && Ym(VQ(Km, xm, "line"));
+        const DD = ID.codeBlock && ED === OE.c ? yE.g : ID.callback;
+        if (void 0 === DD) continue;
+        if ("log" === ID.kind) {
+          sD ??= na(aD);
+          const ED = ya(sD, ID.text, DD, TD);
+          void 0 !== ED && nD(Fa(ID, ED, "line"));
           continue
         }
-        const Xm = mm === ex.h ? void 0 : KQ(Qm, mm);
-        void 0 !== Xm && Ym(VQ(Km, Xm, "callback"))
+        const mD = DD === yE.g ? void 0 : Ia(aD, DD);
+        void 0 !== mD && nD(Fa(ID, mD, "callback"))
       }
-      return [...gm.values()].sort(((mm, xm) => mm.line - xm.line))
+      return [...vD.values()].sort(((DD, ED) => DD.line - ED.line))
     }
 
-    function PQ(mm, xm) {
-      return (0, vx.u)(Px.g.get().getCurrentLanguageCode(), `codeEditorConsoleNotes:${mm}`, xm)
+    function ea(DD, ED) {
+      return (0, nE.z)(eE.g.get().getCurrentLanguageCode(), `codeEditorConsoleNotes:${DD}`, ED)
     }
 
-    function tQ(mm, xm, Qm) {
-      const am = document.createElement(mm);
-      return am.className = xm, Qm.appendChild(am), am
+    function ba(DD, ED, aD) {
+      const cD = document.createElement(DD);
+      return cD.className = ED, aD.appendChild(cD), cD
     }
-    class JQ {
-      constructor(mm) {
+    class Wa {
+      constructor(DD) {
         this.dom = document.createElement("div"), this.title = void 0, this.value = void 0, this.count = void 0, this.where = void 0, this.stale = void 0, this.raw = void 0, this.rawText = void 0, this.dom.className = "cm-codeNotePopover", this.dom.setAttribute("role", "dialog");
-        const xm = tQ("div", "cm-codeNotePopoverHeader", this.dom);
-        this.title = tQ("strong", "cm-codeNotePopoverTitle", xm);
-        const Qm = tQ("button", "cm-codeNotePopoverClose", xm);
-        Qm.type = "button", Qm.textContent = "\xd7", Qm.setAttribute("aria-label", PQ("close")), Qm.addEventListener("mousedown", (mm => {
-          mm.preventDefault()
-        })), Qm.addEventListener("click", mm), this.value = tQ("pre", "cm-codeNotePopoverValue", this.dom), this.count = tQ("div", "cm-codeNotePopoverCount", this.dom), this.where = tQ("div", "cm-codeNotePopoverWhere", this.dom), this.stale = tQ("div", "cm-codeNotePopoverStale", this.dom), this.stale.textContent = PQ("stale"), this.raw = tQ("details", "cm-codeNotePopoverRaw", this.dom), tQ("summary", "", this.raw).textContent = PQ("raw"), this.rawText = tQ("pre", "", this.raw)
+        const ED = ba("div", "cm-codeNotePopoverHeader", this.dom);
+        this.title = ba("strong", "cm-codeNotePopoverTitle", ED);
+        const aD = ba("button", "cm-codeNotePopoverClose", ED);
+        aD.type = "button", aD.textContent = "\xd7", aD.setAttribute("aria-label", ea("close")), aD.addEventListener("mousedown", (DD => {
+          DD.preventDefault()
+        })), aD.addEventListener("click", DD), this.value = ba("pre", "cm-codeNotePopoverValue", this.dom), this.count = ba("div", "cm-codeNotePopoverCount", this.dom), this.where = ba("div", "cm-codeNotePopoverWhere", this.dom), this.stale = ba("div", "cm-codeNotePopoverStale", this.dom), this.stale.textContent = ea("stale"), this.raw = ba("details", "cm-codeNotePopoverRaw", this.dom), ba("summary", "", this.raw).textContent = ea("raw"), this.rawText = ba("pre", "", this.raw)
       }
-      show(mm) {
-        var xm;
-        const Qm = "error" === mm.kind;
-        this.dom.classList.toggle("cm-codeNotePopoverError", Qm), this.title.textContent = Qm ? mm.text : PQ("logTitle"), this.value.hidden = Qm, this.value.textContent = Qm ? "" : mm.text, this.count.hidden = mm.count < 2, this.count.textContent = PQ(Qm ? "happened" : "printed", {
-          count: String(mm.count)
-        }), this.where.textContent = PQ(function(mm) {
-          return "log" === mm.kind ? "whereLog" : "callback" === mm.anchor ? "whereCallback" : mm.emptyValue ? "whereEmpty" : "whereLine"
-        }(mm), {
-          callback: null !== (xm = mm.callback) && void 0 !== xm ? xm : ""
-        }), this.stale.hidden = !mm.stale, this.raw.hidden = !Qm || mm.raw === mm.text, this.rawText.textContent = mm.raw
+      show(DD) {
+        var ED;
+        const aD = "error" === DD.kind;
+        this.dom.classList.toggle("cm-codeNotePopoverError", aD), this.title.textContent = aD ? DD.text : ea("logTitle"), this.value.hidden = aD, this.value.textContent = aD ? "" : DD.text, this.count.hidden = DD.count < 2, this.count.textContent = ea(aD ? "happened" : "printed", {
+          count: String(DD.count)
+        }), this.where.textContent = ea(function(DD) {
+          return "log" === DD.kind ? "whereLog" : "callback" === DD.anchor ? "whereCallback" : DD.emptyValue ? "whereEmpty" : "whereLine"
+        }(DD), {
+          callback: null !== (ED = DD.callback) && void 0 !== ED ? ED : ""
+        }), this.stale.hidden = !DD.stale, this.raw.hidden = !aD || DD.raw === DD.text, this.rawText.textContent = DD.raw
       }
     }
-    const AQ = 3,
-      ZQ = 250,
-      kQ = new WeakMap,
-      oQ = dm.J.define(),
-      SQ = dm.J.define();
+    const wa = 3,
+      Ma = 250,
+      Aa = new WeakMap,
+      Pa = KD.E.define(),
+      Na = KD.E.define();
 
-    function TQ(mm, xm, Qm) {
-      return xm.notes.flatMap((am => {
-        const Xm = function(mm, xm, Qm) {
-          if (Qm < 1 || Qm > mm.lines) return null;
+    function Ga(DD, ED, aD) {
+      return ED.notes.flatMap((cD => {
+        const mD = function(DD, ED, aD) {
+          if (aD < 1 || aD > DD.lines) return null;
           const {
-            from: am,
-            to: Xm
-          } = mm.line(Qm);
+            from: cD,
+            to: mD
+          } = DD.line(aD);
           return {
-            pos: xm.mapPos(am, 1),
-            stale: !1 !== xm.touchesRange(am, Xm)
+            pos: ED.mapPos(cD, 1),
+            stale: !1 !== ED.touchesRange(cD, mD)
           }
-        }(xm.ran, xm.changes, am.line);
-        return Xm ? [{
-          ...am,
-          path: mm,
-          lineNow: Qm.lineAt(Xm.pos).number,
-          stale: Xm.stale || xm.lostEdits
+        }(ED.ran, ED.changes, cD.line);
+        return mD ? [{
+          ...cD,
+          path: DD,
+          lineNow: aD.lineAt(mD.pos).number,
+          stale: mD.stale || ED.lostEdits
         }] : []
       }))
     }
 
-    function rQ(mm) {
-      return JSON.stringify(mm.map((mm => {
+    function ta(DD) {
+      return JSON.stringify(DD.map((DD => {
         let {
-          line: xm,
-          kind: Qm,
-          anchor: am,
-          count: Xm,
-          text: Om
-        } = mm;
-        return [xm, Qm, am, Xm, Om]
+          line: ED,
+          kind: aD,
+          anchor: cD,
+          count: mD,
+          text: kD
+        } = DD;
+        return [ED, aD, cD, mD, kD]
       })))
     }
-    class dQ extends sm.p {
-      constructor(mm, xm) {
-        super(), this.note = mm, this.toggle = xm
+    class Ka extends HD.n {
+      constructor(DD, ED) {
+        super(), this.note = DD, this.toggle = ED
       }
-      eq(mm) {
-        const [xm, Qm] = [this.note, mm.note];
-        return xm.line === Qm.line && xm.kind === Qm.kind && xm.anchor === Qm.anchor && xm.text === Qm.text && xm.count === Qm.count && xm.stale === Qm.stale
+      eq(DD) {
+        const [ED, aD] = [this.note, DD.note];
+        return ED.line === aD.line && ED.kind === aD.kind && ED.anchor === aD.anchor && ED.text === aD.text && ED.count === aD.count && ED.stale === aD.stale
       }
       toDOM() {
         const {
-          note: mm
-        } = this, xm = document.createElement("span");
-        xm.className = `cm-codeNoteChip cm-codeNote-${mm.kind}`, xm.classList.toggle("cm-codeNoteSomewhere", "callback" === mm.anchor), xm.classList.toggle("cm-codeNoteStale", mm.stale), xm.setAttribute("role", "button"), xm.title = mm.text;
-        const Qm = document.createElement("span");
-        if (Qm.className = "cm-codeNoteChipText", Qm.textContent = function(mm) {
-            return "log" === mm.kind ? mm.text : (0, OQ.e)(mm.raw, void 0, !1).text.replace(/^Your code hit an error: /, "")
-          }(mm), xm.appendChild(Qm), mm.count > 1) {
-          const Qm = document.createElement("span");
-          Qm.className = "cm-codeNoteChipCount", Qm.textContent = `\xd7${mm.count}`, xm.appendChild(Qm)
+          note: DD
+        } = this, ED = document.createElement("span");
+        ED.className = `cm-codeNoteChip cm-codeNote-${DD.kind}`, ED.classList.toggle("cm-codeNoteSomewhere", "callback" === DD.anchor), ED.classList.toggle("cm-codeNoteStale", DD.stale), ED.setAttribute("role", "button"), ED.title = DD.text;
+        const aD = document.createElement("span");
+        if (aD.className = "cm-codeNoteChipText", aD.textContent = function(DD) {
+            return "log" === DD.kind ? DD.text : (0, ma.d)(DD.raw, void 0, !1).text.replace(/^Your code hit an error: /, "")
+          }(DD), ED.appendChild(aD), DD.count > 1) {
+          const aD = document.createElement("span");
+          aD.className = "cm-codeNoteChipCount", aD.textContent = `\xd7${DD.count}`, ED.appendChild(aD)
         }
-        return xm.addEventListener("mousedown", (mm => {
-          mm.preventDefault()
-        })), xm.addEventListener("click", (() => {
-          this.toggle(mm.line)
-        })), xm
+        return ED.addEventListener("mousedown", (DD => {
+          DD.preventDefault()
+        })), ED.addEventListener("click", (() => {
+          this.toggle(DD.line)
+        })), ED
       }
     }
-    class sQ extends sm.j {
-      constructor(mm) {
-        super(), this.note = mm
+    class Ha extends HD.h {
+      constructor(DD) {
+        super(), this.note = DD
       }
-      eq(mm) {
-        var xm, Qm, am, Xm, Om, nm;
-        return (null === (xm = this.note) || void 0 === xm ? void 0 : xm.kind) === (null === (Qm = mm.note) || void 0 === Qm ? void 0 : Qm.kind) && (null === (am = this.note) || void 0 === am ? void 0 : am.anchor) === (null === (Xm = mm.note) || void 0 === Xm ? void 0 : Xm.anchor) && (null === (Om = this.note) || void 0 === Om ? void 0 : Om.stale) === (null === (nm = mm.note) || void 0 === nm ? void 0 : nm.stale)
+      eq(DD) {
+        var ED, aD, cD, mD, kD, TD;
+        return (null === (ED = this.note) || void 0 === ED ? void 0 : ED.kind) === (null === (aD = DD.note) || void 0 === aD ? void 0 : aD.kind) && (null === (cD = this.note) || void 0 === cD ? void 0 : cD.anchor) === (null === (mD = DD.note) || void 0 === mD ? void 0 : mD.anchor) && (null === (kD = this.note) || void 0 === kD ? void 0 : kD.stale) === (null === (TD = DD.note) || void 0 === TD ? void 0 : TD.stale)
       }
       toDOM() {
-        const mm = document.createElement("span"),
+        const DD = document.createElement("span"),
           {
-            note: xm
+            note: ED
           } = this;
-        return mm.className = xm ? `cm-codeNoteDot cm-codeNote-${xm.kind}` : "cm-codeNoteDot", mm.classList.toggle("cm-codeNoteSomewhere", "callback" === (null === xm || void 0 === xm ? void 0 : xm.anchor)), mm.classList.toggle("cm-codeNoteStale", !0 === (null === xm || void 0 === xm ? void 0 : xm.stale)), mm
+        return DD.className = ED ? `cm-codeNoteDot cm-codeNote-${ED.kind}` : "cm-codeNoteDot", DD.classList.toggle("cm-codeNoteSomewhere", "callback" === (null === ED || void 0 === ED ? void 0 : ED.anchor)), DD.classList.toggle("cm-codeNoteStale", !0 === (null === ED || void 0 === ED ? void 0 : ED.stale)), DD
       }
     }
 
-    function GQ(mm, xm, Qm) {
-      var am;
-      if (!xm.errors && !xm.logs) return [];
-      const Xm = null !== (am = kQ.get(Qm)) && void 0 !== am ? am : new Map;
-      kQ.set(Qm, Xm);
-      const Om = dm.K.define({
-          create(am) {
-            const Om = Qm.getState(),
-              nm = FQ(Om),
-              gm = Xm.get(mm),
-              Ym = {
-                ran: am.doc,
-                changes: dm.ChangeSet.empty(am.doc.length),
+    function Qa(DD, ED, aD) {
+      var cD;
+      if (!ED.errors && !ED.logs) return [];
+      const mD = null !== (cD = Aa.get(aD)) && void 0 !== cD ? cD : new Map;
+      Aa.set(aD, mD);
+      const kD = KD.F.define({
+          create(cD) {
+            const kD = aD.getState(),
+              TD = Sa(kD),
+              vD = mD.get(DD),
+              nD = {
+                ran: cD.doc,
+                changes: KD.ChangeSet.empty(cD.doc.length),
                 lostEdits: !1
               };
-            let cm = Ym;
-            gm && gm.runKey === nm && (cm = gm.changes.apply(gm.ran).eq(am.doc) ? gm : {
-              ...Ym,
+            let sD = nD;
+            vD && vD.runKey === TD && (sD = vD.changes.apply(vD.ran).eq(cD.doc) ? vD : {
+              ...nD,
               lostEdits: !0
             });
-            const Km = null === nm ? [] : uQ(Om, mm, cm.ran.toString(), xm),
-              ym = {
-                runKey: nm,
-                ran: cm.ran,
-                changes: cm.changes,
-                lostEdits: cm.lostEdits,
-                notes: Km,
+            const ID = null === TD ? [] : Va(kD, DD, sD.ran.toString(), ED),
+              uD = {
+                runKey: TD,
+                ran: sD.ran,
+                changes: sD.changes,
+                lostEdits: sD.lostEdits,
+                notes: ID,
                 openLine: null
               };
             return {
-              ...ym,
-              placed: TQ(mm, ym, am.doc)
+              ...uD,
+              placed: Ga(DD, uD, cD.doc)
             }
           },
-          update(xm, Qm) {
-            let am = xm;
-            Qm.docChanged && (am = {
-              ...am,
-              changes: am.changes.compose(Qm.changes)
+          update(ED, aD) {
+            let cD = ED;
+            aD.docChanged && (cD = {
+              ...cD,
+              changes: cD.changes.compose(aD.changes)
             });
-            for (const mm of Qm.effects)
-              if (mm.is(oQ)) {
+            for (const DD of aD.effects)
+              if (DD.is(Pa)) {
                 const {
-                  runKey: xm,
-                  notes: Xm
-                } = mm.value, Om = xm !== am.runKey;
-                Om && null !== am.runKey && (am = {
-                  ...am,
-                  ran: Qm.state.doc,
-                  changes: dm.ChangeSet.empty(Qm.state.doc.length),
+                  runKey: ED,
+                  notes: mD
+                } = DD.value, kD = ED !== cD.runKey;
+                kD && null !== cD.runKey && (cD = {
+                  ...cD,
+                  ran: aD.state.doc,
+                  changes: KD.ChangeSet.empty(aD.state.doc.length),
                   lostEdits: !1
-                }), am = {
-                  ...am,
-                  runKey: xm,
-                  notes: Xm,
-                  openLine: Om ? null : am.openLine
+                }), cD = {
+                  ...cD,
+                  runKey: ED,
+                  notes: mD,
+                  openLine: kD ? null : cD.openLine
                 }
-              } else mm.is(SQ) && (am = {
-                ...am,
-                openLine: mm.value
+              } else DD.is(Na) && (cD = {
+                ...cD,
+                openLine: DD.value
               });
-            return am === xm ? xm : {
-              ...am,
-              placed: TQ(mm, am, Qm.state.doc)
+            return cD === ED ? ED : {
+              ...cD,
+              placed: Ga(DD, cD, aD.state.doc)
             }
           },
-          provide: mm => sm.kb.compute([mm], (xm => {
+          provide: DD => HD.cb.compute([DD], (ED => {
             const {
-              openLine: Qm,
-              placed: am
-            } = xm.field(mm), Xm = am.find((mm => mm.line === Qm));
-            return Xm ? {
-              pos: xm.doc.line(Xm.lineNow).to,
+              openLine: aD,
+              placed: cD
+            } = ED.field(DD), mD = cD.find((DD => DD.line === aD));
+            return mD ? {
+              pos: ED.doc.line(mD.lineNow).to,
               above: !1,
-              create: gm(Xm.line)
+              create: vD(mD.line)
             } : null
           }))
         }),
-        nm = new Map;
+        TD = new Map;
 
-      function gm(mm) {
-        let xm = nm.get(mm);
-        return xm || (xm = xm => {
-          const Qm = new JQ((() => {
-              xm.dispatch({
-                effects: SQ.of(null)
+      function vD(DD) {
+        let ED = TD.get(DD);
+        return ED || (ED = ED => {
+          const aD = new Wa((() => {
+              ED.dispatch({
+                effects: Na.of(null)
               })
             })),
-            am = xm => {
-              const am = xm.field(Om).placed.find((xm => xm.line === mm));
-              am && Qm.show(am)
+            cD = ED => {
+              const cD = ED.field(kD).placed.find((ED => ED.line === DD));
+              cD && aD.show(cD)
             };
-          return am(xm.state), {
-            dom: Qm.dom,
-            update: mm => {
-              am(mm.state)
+          return cD(ED.state), {
+            dom: aD.dom,
+            update: DD => {
+              cD(DD.state)
             }
           }
-        }, nm.set(mm, xm)), xm
+        }, TD.set(DD, ED)), ED
       }
-      const Ym = sm.l.fromClass(class {
-        constructor(mm) {
-          this.view = mm, this.hx = void 0, this.timer = null, this.unsubscribe = void 0, this.toggle = mm => {
-            const xm = this.view.state.field(Om).openLine;
+      const nD = HD.k.fromClass(class {
+        constructor(DD) {
+          this.view = DD, this.AE = void 0, this.timer = null, this.unsubscribe = void 0, this.toggle = DD => {
+            const ED = this.view.state.field(kD).openLine;
             this.view.dispatch({
-              effects: SQ.of(xm === mm ? null : mm)
+              effects: Na.of(ED === DD ? null : DD)
             })
-          }, this.hx = this.chips(), this.unsubscribe = Qm.subscribe((() => {
+          }, this.AE = this.chips(), this.unsubscribe = aD.subscribe((() => {
             this.schedule()
           }))
         }
-        update(xm) {
-          const Qm = xm.state.field(Om);
-          (xm.docChanged || xm.viewportChanged || xm.startState.field(Om) !== Qm) && (this.hx = this.chips()), xm.docChanged && this.schedule(), Xm.set(mm, Qm)
+        update(ED) {
+          const aD = ED.state.field(kD);
+          (ED.docChanged || ED.viewportChanged || ED.startState.field(kD) !== aD) && (this.AE = this.chips()), ED.docChanged && this.schedule(), mD.set(DD, aD)
         }
         destroy() {
-          var mm;
-          window.clearTimeout(null !== (mm = this.timer) && void 0 !== mm ? mm : void 0), this.unsubscribe()
+          var DD;
+          window.clearTimeout(null !== (DD = this.timer) && void 0 !== DD ? DD : void 0), this.unsubscribe()
         }
         chips() {
           const {
-            state: mm
-          } = this.view, xm = [... function(mm, xm, Qm) {
-            const am = mm.filter(xm).sort(((mm, xm) => DQ(xm) - DQ(mm) || mm.line - xm.line));
-            return new Set(am.slice(0, Qm))
-          }(mm.field(Om).placed, (xm => {
+            state: DD
+          } = this.view, ED = [... function(DD, ED, aD) {
+            const cD = DD.filter(ED).sort(((DD, ED) => ja(ED) - ja(DD) || DD.line - ED.line));
+            return new Set(cD.slice(0, aD))
+          }(DD.field(kD).placed, (ED => {
             const {
-              from: Qm,
-              to: am
-            } = mm.doc.line(xm.lineNow);
-            return this.view.yxm.some((mm => mm.from <= am && mm.to >= Qm))
-          }), AQ)].map((xm => sm.c.widget({
-            widget: new dQ(xm, this.toggle),
+              from: aD,
+              to: cD
+            } = DD.doc.line(ED.lineNow);
+            return this.view.YED.some((DD => DD.from <= cD && DD.to >= aD))
+          }), wa)].map((ED => HD.b.widget({
+            widget: new Ka(ED, this.toggle),
             side: 1
-          }).range(mm.doc.line(xm.lineNow).to)));
-          return sm.c.set(xm, !0)
+          }).range(DD.doc.line(ED.lineNow).to)));
+          return HD.b.set(ED, !0)
         }
         schedule() {
           null === this.timer && (this.timer = window.setTimeout((() => {
             this.timer = null, this.refresh()
-          }), ZQ))
+          }), Ma))
         }
         refresh() {
-          const am = Qm.getState(),
-            Xm = FQ(am),
-            nm = this.view.state.field(Om),
-            gm = Xm !== nm.runKey && null !== nm.runKey ? this.view.state.doc : nm.ran,
-            Ym = null === Xm ? [] : uQ(am, mm, gm.toString(), xm);
-          Xm === nm.runKey && rQ(Ym) === rQ(nm.notes) || this.view.dispatch({
-            effects: oQ.of({
-              runKey: Xm,
-              notes: Ym
+          const cD = aD.getState(),
+            mD = Sa(cD),
+            TD = this.view.state.field(kD),
+            vD = mD !== TD.runKey && null !== TD.runKey ? this.view.state.doc : TD.ran,
+            nD = null === mD ? [] : Va(cD, DD, vD.toString(), ED);
+          mD === TD.runKey && ta(nD) === ta(TD.notes) || this.view.dispatch({
+            effects: Pa.of({
+              runKey: mD,
+              notes: nD
             })
           })
         }
       }, {
-        provide: mm => sm.g.hx.of((xm => {
-          var Qm, am;
-          return null !== (Qm = null === (am = xm.plugin(mm)) || void 0 === am ? void 0 : am.hx) && void 0 !== Qm ? Qm : sm.c.none
+        provide: DD => HD.e.AE.of((ED => {
+          var aD, cD;
+          return null !== (aD = null === (cD = ED.plugin(DD)) || void 0 === cD ? void 0 : cD.AE) && void 0 !== aD ? aD : HD.b.none
         }))
       });
-      return [Om, Ym, (0, sm.E)({
+      return [kD, nD, (0, HD.C)({
         class: "cm-codeNotesGutter",
-        markers: mm => {
+        markers: DD => {
           const {
-            doc: xm
-          } = mm.state, Qm = mm.state.field(Om).placed.map((mm => new sQ(mm).range(xm.line(mm.lineNow).from)));
-          return dm.C.of(Qm, !0)
+            doc: ED
+          } = DD.state, aD = DD.state.field(kD).placed.map((DD => new Ha(DD).range(ED.line(DD.lineNow).from)));
+          return KD.z.of(aD, !0)
         },
-        initialSpacer: () => new sQ(null),
+        initialSpacer: () => new Ha(null),
         domEventHandlers: {
-          mousedown: (mm, xm, Qm) => {
-            const am = ((mm, xm) => {
+          mousedown: (DD, ED, aD) => {
+            const cD = ((DD, ED) => {
               const {
-                placed: Qm,
-                openLine: am
-              } = mm.state.field(Om), Xm = Qm.find((mm => mm.lineNow === xm));
-              return !!Xm && (mm.dispatch({
-                effects: SQ.of(am === Xm.line ? null : Xm.line)
+                placed: aD,
+                openLine: cD
+              } = DD.state.field(kD), mD = aD.find((DD => DD.lineNow === ED));
+              return !!mD && (DD.dispatch({
+                effects: Na.of(cD === mD.line ? null : mD.line)
               }), !0)
-            })(mm, mm.state.doc.lineAt(xm.from).number);
-            return am && Qm.preventDefault(), am
+            })(DD, DD.state.doc.lineAt(ED.from).number);
+            return cD && aD.preventDefault(), cD
           }
         }
       })]
     }
-    var fQ = Qm(42974);
+    var ra = aD(43335);
 
-    function hQ(mm, xm, Qm) {
-      const am = Qm || "\n",
-        Xm = mm.getSourceFile(xm);
-      (null === Xm || void 0 === Xm ? void 0 : Xm.text) !== am && (Xm && mm.deleteFile(xm), mm.createFile(xm, am))
+    function qa(DD, ED, aD) {
+      const cD = aD || "\n",
+        mD = DD.getSourceFile(ED);
+      (null === mD || void 0 === mD ? void 0 : mD.text) !== cD && (mD && DD.deleteFile(ED), DD.createFile(ED, cD))
     }
-    const UQ = new WeakMap;
+    const Ba = new WeakMap;
 
-    function NQ(mm, xm) {
-      let Qm;
-      const am = new Map;
-      return Xm => {
-        var Om, nm, gm;
-        null === (Om = Qm) || void 0 === Om || Om.disconnect(), Qm = new IQ;
-        const Ym = Qm.whenVisible,
-          cm = mm.languageService.getCompletionsAtPosition(xm, Xm.pos, {}),
-          Km = mm.getSourceFile(xm);
-        if (!cm) return {
-          from: Xm.pos,
+    function Ja(DD, ED) {
+      let aD;
+      const cD = new Map;
+      return mD => {
+        var kD, TD, vD;
+        null === (kD = aD) || void 0 === kD || kD.disconnect(), aD = new Xa;
+        const nD = aD.whenVisible,
+          sD = DD.languageService.getCompletionsAtPosition(ED, mD.pos, {}),
+          ID = DD.getSourceFile(ED);
+        if (!sD) return {
+          from: mD.pos,
           options: []
         };
-        let ym = null !== (nm = null === (gm = cm.optionalReplacementSpan) || void 0 === gm ? void 0 : gm.start) && void 0 !== nm ? nm : Xm.pos;
-        if (!cm.optionalReplacementSpan) {
-          const mm = Xm.state.doc.sliceString(0, Xm.pos);
-          for (; ym > 0 && /[\w$]/.test(mm[ym - 1]);) ym--
+        let uD = null !== (TD = null === (vD = sD.optionalReplacementSpan) || void 0 === vD ? void 0 : vD.start) && void 0 !== TD ? TD : mD.pos;
+        if (!sD.optionalReplacementSpan) {
+          const DD = mD.state.doc.sliceString(0, mD.pos);
+          for (; uD > 0 && /[\w$]/.test(DD[uD - 1]);) uD--
         }
-        const em = cm.entries.filter((mm => mm.kind !== Vm().ScriptElementKind.warning));
+        const yD = sD.entries.filter((DD => DD.kind !== FD().ScriptElementKind.warning));
         return {
-          from: ym,
-          options: em.map((Qm => {
-            var Om, nm, gm, cm;
-            const em = null !== (Om = null === (nm = Qm.replacementSpan) || void 0 === nm ? void 0 : nm.start) && void 0 !== Om ? Om : ym,
-              Fm = Qm.replacementSpan ? Qm.replacementSpan.start + Qm.replacementSpan.length : Xm.pos,
-              bm = null !== (gm = Qm.insertText) && void 0 !== gm ? gm : Qm.name;
-            let Dm;
-            const um = () => (Dm || mm.getSourceFile(xm) !== Km || (Dm = mm.languageService.getCompletionEntryDetails(xm, Xm.pos, Qm.name, {}, Qm.source, {}, Qm.data)), Dm),
-              Pm = {
-                label: Qm.name,
+          from: uD,
+          options: yD.map((aD => {
+            var kD, TD, vD, sD;
+            const yD = null !== (kD = null === (TD = aD.replacementSpan) || void 0 === TD ? void 0 : TD.start) && void 0 !== kD ? kD : uD,
+              SD = aD.replacementSpan ? aD.replacementSpan.start + aD.replacementSpan.length : mD.pos,
+              CD = null !== (vD = aD.insertText) && void 0 !== vD ? vD : aD.name;
+            let jD;
+            const VD = () => (jD || DD.getSourceFile(ED) !== ID || (jD = DD.languageService.getCompletionEntryDetails(ED, mD.pos, aD.name, {}, aD.source, {}, aD.data)), jD),
+              eD = {
+                label: aD.name,
                 info: () => {
-                  var mm;
-                  const xm = Vm().displayPartsToString(null === (mm = um()) || void 0 === mm ? void 0 : mm.documentation);
-                  return xm ? document.createTextNode(xm) : null
+                  var DD;
+                  const ED = FD().displayPartsToString(null === (DD = VD()) || void 0 === DD ? void 0 : DD.documentation);
+                  return ED ? document.createTextNode(ED) : null
                 },
-                apply: mm => {
-                  mm.dispatch({
+                apply: DD => {
+                  DD.dispatch({
                     changes: {
-                      from: em,
-                      to: Fm,
-                      insert: bm
+                      from: yD,
+                      to: SD,
+                      insert: CD
                     },
                     selection: {
-                      anchor: em + bm.length
+                      anchor: yD + CD.length
                     }
                   })
                 }
               };
-            return UQ.set(Pm, {
-              details: um,
-              whenVisible: Ym,
-              knownType: am,
-              typeKey: `${Qm.name}\0${null!==(cm=Qm.source)&&void 0!==cm?cm:""}`
-            }), Pm
+            return Ba.set(eD, {
+              details: VD,
+              whenVisible: nD,
+              knownType: cD,
+              typeKey: `${aD.name}\0${null!==(sD=aD.source)&&void 0!==sD?sD:""}`
+            }), eD
           }))
         }
       }
     }
-    const wQ = {
+    const Ra = {
       position: 80,
-      render(mm) {
-        const xm = UQ.get(mm);
-        if (!xm) return null;
-        const Qm = document.createElement("span");
-        return Qm.className = "cm-completionDetail", Qm.textContent = xm.knownType.get(xm.typeKey) || "\xa0", xm.whenVisible(Qm, (() => {
-          const mm = xm.details();
-          if (mm) {
-            const am = Vm().displayPartsToString(mm.displayParts);
-            xm.knownType.set(xm.typeKey, am), Qm.textContent = am || "\xa0"
+      render(DD) {
+        const ED = Ba.get(DD);
+        if (!ED) return null;
+        const aD = document.createElement("span");
+        return aD.className = "cm-completionDetail", aD.textContent = ED.knownType.get(ED.typeKey) || "\xa0", ED.whenVisible(aD, (() => {
+          const DD = ED.details();
+          if (DD) {
+            const cD = FD().displayPartsToString(DD.displayParts);
+            ED.knownType.set(ED.typeKey, cD), aD.textContent = cD || "\xa0"
           }
-        })), Qm
+        })), aD
       }
     };
-    class IQ {
+    class Xa {
       constructor() {
-        this.callbacks = new WeakMap, this.observer = "undefined" === typeof IntersectionObserver ? void 0 : new IntersectionObserver((mm => {
-          for (const am of mm) {
-            var xm, Qm;
-            if (am.isIntersecting) null === (xm = this.observer) || void 0 === xm || xm.unobserve(am.target), null === (Qm = this.callbacks.get(am.target)) || void 0 === Qm || Qm()
+        this.callbacks = new WeakMap, this.observer = "undefined" === typeof IntersectionObserver ? void 0 : new IntersectionObserver((DD => {
+          for (const cD of DD) {
+            var ED, aD;
+            if (cD.isIntersecting) null === (ED = this.observer) || void 0 === ED || ED.unobserve(cD.target), null === (aD = this.callbacks.get(cD.target)) || void 0 === aD || aD()
           }
-        })), this.whenVisible = (mm, xm) => {
-          this.observer ? (this.callbacks.set(mm, xm), this.observer.observe(mm)) : xm()
+        })), this.whenVisible = (DD, ED) => {
+          this.observer ? (this.callbacks.set(DD, ED), this.observer.observe(DD)) : ED()
         }
       }
       disconnect() {
-        var mm;
-        null === (mm = this.observer) || void 0 === mm || mm.disconnect()
+        var DD;
+        null === (DD = this.observer) || void 0 === DD || DD.disconnect()
       }
     }
-    var EQ = Qm(1375);
-    const BQ = new Set(["(", "{", "[", "<"]),
-      pQ = new Set([")", "}", "]", ">"]),
-      lQ = {
+    var oa = aD(1435);
+    const La = new Set(["(", "{", "[", "<"]),
+      xa = new Set([")", "}", "]", ">"]),
+      ia = {
         text: "var(--codeTooltipText, white)",
         parameterName: "var(--codeTooltipParameterName, orange)",
         parameter: "var(--codeTooltipParameter, cyan)",
@@ -1456,170 +1456,170 @@ export const modules = {
         docs: "var(--codeTooltipDocs, gray)"
       };
 
-    function MQ(mm) {
-      let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+    function za(DD) {
+      let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
 
-      function Qm(mm, xm) {
-        let Qm = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const am = [];
-        for (const Xm of mm) {
-          let mm;
-          mm = "punctuation" === Xm.kind ? lQ.text : "parameterName" === Xm.kind ? lQ.parameterName : xm, am.push({
-            str: Xm.text,
+      function aD(DD, ED) {
+        let aD = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const cD = [];
+        for (const mD of DD) {
+          let DD;
+          DD = "punctuation" === mD.kind ? ia.text : "parameterName" === mD.kind ? ia.parameterName : ED, cD.push({
+            str: mD.text,
             style: {
-              color: mm,
-              opacity: Qm ? .5 : void 0
+              color: DD,
+              opacity: aD ? .5 : void 0
             }
           })
         }
-        return am
+        return cD
       }
-      const am = [];
-      if (am.push(...Qm(mm.prefixDisplayParts, lQ.text)), mm.parameters.length > 0) {
-        am.push("\n");
-        for (let Xm = 0; Xm < mm.parameters.length; Xm++) {
-          const Om = mm.parameters[Xm];
-          am.push("\t"), am.push(...Qm(Om.displayParts, lQ.parameter, null !== xm && Xm !== xm)), am.push("\n")
+      const cD = [];
+      if (cD.push(...aD(DD.prefixDisplayParts, ia.text)), DD.parameters.length > 0) {
+        cD.push("\n");
+        for (let mD = 0; mD < DD.parameters.length; mD++) {
+          const kD = DD.parameters[mD];
+          cD.push("\t"), cD.push(...aD(kD.displayParts, ia.parameter, null !== ED && mD !== ED)), cD.push("\n")
         }
       }
-      return am.push(...Qm(mm.suffixDisplayParts, lQ.suffix)), mm.documentation && (am.push("\n\n"), am.push(...Qm(mm.documentation, lQ.docs))), am
+      return cD.push(...aD(DD.suffixDisplayParts, ia.suffix)), DD.documentation && (cD.push("\n\n"), cD.push(...aD(DD.documentation, ia.docs))), cD
     }
-    var iQ = function(mm) {
-      return mm[mm.VariableDefinedElsewhere = 2304] = "VariableDefinedElsewhere", mm[mm.DuplicateIdentifier = 2300] = "DuplicateIdentifier", mm
-    }(iQ || {});
-    const WQ = new Set([iQ.DuplicateIdentifier]),
-      jQ = new Set([iQ.VariableDefinedElsewhere]),
-      qQ = new Set([]),
-      zQ = "/index.js";
+    var fa = function(DD) {
+      return DD[DD.VariableDefinedElsewhere = 2304] = "VariableDefinedElsewhere", DD[DD.DuplicateIdentifier = 2300] = "DuplicateIdentifier", DD
+    }(fa || {});
+    const la = new Set([fa.DuplicateIdentifier]),
+      ha = new Set([fa.VariableDefinedElsewhere]),
+      Ya = new Set([]),
+      Ua = "/index.js";
 
-    function LQ(mm) {
-      return "/" + mm
-    }
-
-    function CQ(mm) {
-      return !!mm && ((0, Am.q)(mm) || (0, Am.m)(mm))
+    function pa(DD) {
+      return "/" + DD
     }
 
-    function RQ(mm, xm, Qm) {
+    function ga(DD) {
+      return !!DD && ((0, wD.o)(DD) || (0, wD.n)(DD))
+    }
+
+    function Za(DD, ED, aD) {
       return () => {
-        let am = [...xm.languageService.getSemanticDiagnostics(Qm), ...xm.languageService.getSyntacticDiagnostics(Qm)];
-        return am = am.filter((mm => !(0, Sm.F)(mm.start) && !(0, Sm.F)(mm.length) && !WQ.has(mm.code))), mm || (am = am.filter((mm => !jQ.has(mm.code)))), am.map((mm => ({
-          from: mm.start,
-          to: mm.start + mm.length,
-          message: "string" === typeof mm.messageText ? mm.messageText : mm.messageText.messageText,
-          severity: qQ.has(mm.code) ? "warning" : "error"
+        let cD = [...ED.languageService.getSemanticDiagnostics(aD), ...ED.languageService.getSyntacticDiagnostics(aD)];
+        return cD = cD.filter((DD => !(0, ND.L)(DD.start) && !(0, ND.L)(DD.length) && !la.has(DD.code))), DD || (cD = cD.filter((DD => !ha.has(DD.code)))), cD.map((DD => ({
+          from: DD.start,
+          to: DD.start + DD.length,
+          message: "string" === typeof DD.messageText ? DD.messageText : DD.messageText.messageText,
+          severity: Ya.has(DD.code) ? "warning" : "error"
         })))
       }
     }
 
-    function HQ(mm) {
-      return xm => {
-        const Qm = document.createElement("div");
-        Qm.className = "CodeEditorTooltip";
-        let am = !1;
+    function Oa(DD) {
+      return ED => {
+        const aD = document.createElement("div");
+        aD.className = "CodeEditorTooltip";
+        let cD = !1;
         return queueMicrotask((() => {
-          am || (gm.render((0, EQ.jsx)(em.b, {
-            text: mm
-          }), Qm), xm.requestMeasure())
+          cD || (vD.render((0, oa.jsx)(yD.c, {
+            text: DD
+          }), aD), ED.requestMeasure())
         })), {
-          dom: Qm,
+          dom: aD,
           destroy() {
-            am = !0, queueMicrotask((() => {
-              gm.unmountComponentAtNode(Qm)
+            cD = !0, queueMicrotask((() => {
+              vD.unmountComponentAtNode(aD)
             }))
           }
         }
       }
     }
 
-    function ma(mm, xm, Qm) {
-      return am => {
-        var Xm;
-        if (!xm) return [];
-        const Om = null === (Xm = am.selection.iy[0]) || void 0 === Xm ? void 0 : Xm.head;
-        if (void 0 === Om) return [];
-        const nm = mm.languageService.getSignatureHelpItems(Qm, Om, {});
-        if (!nm || !nm.items.length) return [];
-        const gm = nm.applicableSpan.start - nm.items[0].prefixDisplayParts.map((mm => mm.text)).join("").length,
-          Ym = nm.applicableSpan.start,
-          cm = am.doc.lineAt(Om),
-          Km = cm.from,
-          ym = Math.min(cm.to, Om);
-        let em, Fm;
-        return gm < Km ? (em = Km, Fm = ym) : (em = gm, Fm = Ym), [{
-          pos: em,
-          end: Fm,
+    function da(DD, ED, aD) {
+      return cD => {
+        var mD;
+        if (!ED) return [];
+        const kD = null === (mD = cD.selection.zy[0]) || void 0 === mD ? void 0 : mD.head;
+        if (void 0 === kD) return [];
+        const TD = DD.languageService.getSignatureHelpItems(aD, kD, {});
+        if (!TD || !TD.items.length) return [];
+        const vD = TD.applicableSpan.start - TD.items[0].prefixDisplayParts.map((DD => DD.text)).join("").length,
+          nD = TD.applicableSpan.start,
+          sD = cD.doc.lineAt(kD),
+          ID = sD.from,
+          uD = Math.min(sD.to, kD);
+        let yD, SD;
+        return vD < ID ? (yD = ID, SD = uD) : (yD = vD, SD = nD), [{
+          pos: yD,
+          end: SD,
           above: !1,
-          create: HQ(MQ(nm.items[0], nm.argumentIndex))
+          create: Oa(za(TD.items[0], TD.argumentIndex))
         }]
       }
     }
 
-    function xa(mm, xm) {
-      return (Qm, am, Xm) => {
-        const Om = mm.languageService.getQuickInfoAtPosition(xm, am);
-        if (!Om) return [];
-        const nm = Om.textSpan.start,
-          gm = Om.textSpan.start + Om.textSpan.length;
-        if (am < nm || am >= gm) return [];
-        if (Om.kind === Vm().ScriptElementKind.memberFunctionElement || Om.kind === Vm().ScriptElementKind.variableElement && "declare" === Om.kindModifiers) {
-          const mm = Om.displayParts.findIndex((mm => "space" === mm.kind)); - 1 !== mm && (Om.displayParts = Om.displayParts.slice(mm));
-          const xm = {
+    function Dc(DD, ED) {
+      return (aD, cD, mD) => {
+        const kD = DD.languageService.getQuickInfoAtPosition(ED, cD);
+        if (!kD) return [];
+        const TD = kD.textSpan.start,
+          vD = kD.textSpan.start + kD.textSpan.length;
+        if (cD < TD || cD >= vD) return [];
+        if (kD.kind === FD().ScriptElementKind.memberFunctionElement || kD.kind === FD().ScriptElementKind.variableElement && "declare" === kD.kindModifiers) {
+          const DD = kD.displayParts.findIndex((DD => "space" === DD.kind)); - 1 !== DD && (kD.displayParts = kD.displayParts.slice(DD));
+          const ED = {
               prefixDisplayParts: [],
               parameters: [],
               suffixDisplayParts: [],
               documentation: []
             },
-            Qm = Om.displayParts.findIndex((mm => "punctuation" === mm.kind && "(" === mm.text)); - 1 !== Qm && (xm.prefixDisplayParts = Om.displayParts.slice(0, Qm + 1), Om.displayParts = Om.displayParts.slice(Qm + 1));
-          const am = Om.displayParts.findLastIndex((mm => "punctuation" === mm.kind && ")" === mm.text)); - 1 !== am && (xm.suffixDisplayParts = Om.displayParts.slice(am), Om.displayParts = Om.displayParts.slice(0, am));
-          let Xm = 0,
-            Ym = [];
-          for (const nm of Om.displayParts)
-            if (BQ.has(nm.text) ? Xm++ : pQ.has(nm.text) && Xm--, "lineBreak" !== nm.kind) {
-              if ("space" === nm.kind) {
-                if (0 === Ym.length) continue;
-                Ym.push({
+            aD = kD.displayParts.findIndex((DD => "punctuation" === DD.kind && "(" === DD.text)); - 1 !== aD && (ED.prefixDisplayParts = kD.displayParts.slice(0, aD + 1), kD.displayParts = kD.displayParts.slice(aD + 1));
+          const cD = kD.displayParts.findLastIndex((DD => "punctuation" === DD.kind && ")" === DD.text)); - 1 !== cD && (ED.suffixDisplayParts = kD.displayParts.slice(cD), kD.displayParts = kD.displayParts.slice(0, cD));
+          let mD = 0,
+            nD = [];
+          for (const TD of kD.displayParts)
+            if (La.has(TD.text) ? mD++ : xa.has(TD.text) && mD--, "lineBreak" !== TD.kind) {
+              if ("space" === TD.kind) {
+                if (0 === nD.length) continue;
+                nD.push({
                   kind: "space",
                   text: " "
                 })
-              } else Ym.push(nm);
-              0 === Xm && "," === nm.text && (xm.parameters.push({
-                displayParts: Ym
-              }), Ym = [])
-            } return Ym.length > 0 && xm.parameters.push({
-            displayParts: Ym
-          }), xm.documentation = Om.documentation, [{
-            pos: nm,
-            end: gm,
+              } else nD.push(TD);
+              0 === mD && "," === TD.text && (ED.parameters.push({
+                displayParts: nD
+              }), nD = [])
+            } return nD.length > 0 && ED.parameters.push({
+            displayParts: nD
+          }), ED.documentation = kD.documentation, [{
+            pos: TD,
+            end: vD,
             above: !0,
-            create: HQ(MQ(xm))
+            create: Oa(za(ED))
           }]
         }
-        const Ym = [];
-        for (const mm of Om.displayParts) Ym.push({
-          str: mm.text,
+        const nD = [];
+        for (const DD of kD.displayParts) nD.push({
+          str: DD.text,
           style: {
-            color: lQ.text
+            color: ia.text
           }
         });
-        if (Om.documentation) {
-          Ym.push("\n\n");
-          for (const mm of Om.documentation) Ym.push({
-            str: mm.text,
+        if (kD.documentation) {
+          nD.push("\n\n");
+          for (const DD of kD.documentation) nD.push({
+            str: DD.text,
             style: {
-              color: lQ.docs
+              color: ia.docs
             }
           })
         }
         return [{
-          pos: nm,
-          end: gm,
+          pos: TD,
+          end: vD,
           above: !0,
-          create: HQ(Ym)
+          create: Oa(nD)
         }]
       }
     }
-    const Qa = {
+    const Ec = {
       indentSize: 4,
       tabSize: 4,
       newLineCharacter: "\n",
@@ -1638,213 +1638,213 @@ export const modules = {
       insertSpaceAfterTypeAssertion: !1,
       placeOpenBraceOnNewLineForFunctions: !1,
       placeOpenBraceOnNewLineForControlBlocks: !1,
-      semicolons: Vm().SemicolonPreference.Insert
+      semicolons: FD().SemicolonPreference.Insert
     };
-    const aa = Om.h.define(),
-      Xa = {
+    const ac = kD.h.define(),
+      cc = {
         lineNumbers: !0,
         tabSize: 4
       };
 
-    function Oa(mm) {
+    function mc(DD) {
       let {
-        isLobbyCode: xm,
-        code: Qm,
-        onChange: gm,
-        canEditCode: em,
-        setTemporaryMessage: bm,
-        onEscape: Sm,
-        showTooltips: qm,
-        lightMode: zm,
-        collabState: Cm,
-        onRemoteDocChange: Rm,
-        files: Hm,
-        activePath: mx,
-        pluginName: Qx,
-        pluginFile: ax,
-        pluginSource: Xx,
-        setActiveDocReplacer: nx,
-        showAiHints: Yx,
-        canAiChangeCode: vx = em,
-        consoleStore: Kx
-      } = mm;
-      const [yx, ex] = (0, nm.useState)(null), Fx = null === Cm || void 0 === Cm ? void 0 : Cm.version, bx = null === Cm || void 0 === Cm ? void 0 : Cm.clientID, Vx = (0, nm.useRef)({
-        isLobbyCode: xm,
-        files: Hm,
-        code: Qm,
-        activePath: mx
-      }), Dx = (0, nm.useRef)(Rm);
-      Dx.current = Rm;
-      const ux = (0, nm.useRef)(null),
-        Px = (0, nm.useRef)(Cm);
-      Px.current = Cm;
-      const Ax = (0, nm.useRef)(null),
-        Zx = (0, nm.useRef)(null),
-        kx = (0, nm.useRef)(null),
-        ox = (0, nm.useRef)(Sm);
-      ox.current = Sm;
-      const Sx = (0, nm.useRef)(Qm);
-      Sx.current = Qm;
-      const Tx = (0, nm.useRef)(Xx);
-      Tx.current = Xx;
-      const [rx] = (0, fQ.r)(fQ.l), [dx] = (0, fQ.r)(fQ.p), [Gx] = (0, fQ.r)(fQ.q), Ux = function(mm, xm, Qm, am) {
-        return Qm ? `/plugin-preview/${Qm}/${null!==am&&void 0!==am?am:"index.ts"}` : mm ? LQ(null !== xm && void 0 !== xm ? xm : Jm.e) : zQ
-      }(xm, mx, Qx, ax);
-      (0, nm.useEffect)((() => {
+        isLobbyCode: ED,
+        code: aD,
+        onChange: vD,
+        canEditCode: yD,
+        setTemporaryMessage: CD,
+        onEscape: ND,
+        showTooltips: YD,
+        lightMode: UD,
+        collabState: gD,
+        onRemoteDocChange: ZD,
+        files: OD,
+        activePath: dD,
+        pluginName: EE,
+        pluginFile: aE,
+        pluginSource: cE,
+        setActiveDocReplacer: kE,
+        showAiHints: vE,
+        canAiChangeCode: nE = yD,
+        consoleStore: IE
+      } = DD;
+      const [uE, yE] = (0, TD.useState)(null), SE = null === gD || void 0 === gD ? void 0 : gD.version, CE = null === gD || void 0 === gD ? void 0 : gD.clientID, FE = (0, TD.useRef)({
+        isLobbyCode: ED,
+        files: OD,
+        code: aD,
+        activePath: dD
+      }), jE = (0, TD.useRef)(ZD);
+      jE.current = ZD;
+      const VE = (0, TD.useRef)(null),
+        eE = (0, TD.useRef)(gD);
+      eE.current = gD;
+      const wE = (0, TD.useRef)(null),
+        ME = (0, TD.useRef)(null),
+        AE = (0, TD.useRef)(null),
+        PE = (0, TD.useRef)(ND);
+      PE.current = ND;
+      const NE = (0, TD.useRef)(aD);
+      NE.current = aD;
+      const GE = (0, TD.useRef)(cE);
+      GE.current = cE;
+      const [tE] = (0, ra.u)(ra.k), [KE] = (0, ra.u)(ra.p), [QE] = (0, ra.u)(ra.q), BE = function(DD, ED, aD, cD) {
+        return aD ? `/plugin-preview/${aD}/${null!==cD&&void 0!==cD?cD:"index.ts"}` : DD ? pa(null !== ED && void 0 !== ED ? ED : WD.g) : Ua
+      }(ED, dD, EE, aE);
+      (0, TD.useEffect)((() => {
         !async function() {
           const {
-            isLobbyCode: mm,
-            files: xm,
-            code: Qm,
-            activePath: am
-          } = Vx.current, Xm = {
+            isLobbyCode: DD,
+            files: ED,
+            code: aD,
+            activePath: cD
+          } = FE.current, mD = {
             allowJs: !0,
             checkJs: !1,
             noLib: !0,
             strict: !1,
-            module: Vm().ModuleKind.ESNext,
-            moduleResolution: Vm().ModuleResolutionKind.Bundler,
-            target: Vm().ScriptTarget.ES2015,
+            module: FD().ModuleKind.ESNext,
+            moduleResolution: FD().ModuleResolutionKind.Bundler,
+            target: FD().ScriptTarget.ES2015,
             paths: {
               "@bloxd": ["/node_modules/@bloxd/index.d.ts"],
-              ...Object.fromEntries(Object.values(tm.e).map((mm => [mm.specifier, [mm.typesVfsPath]])))
+              ...Object.fromEntries(Object.values(bD.e).map((DD => [DD.specifier, [DD.typesVfsPath]])))
             }
-          }, Om = new Map, nm = [];
-          if (mm) {
-            const mm = null !== xm && void 0 !== xm ? xm : {
-              [Jm.e]: Qm || "\n"
+          }, kD = new Map, TD = [];
+          if (DD) {
+            const DD = null !== ED && void 0 !== ED ? ED : {
+              [WD.g]: aD || "\n"
             };
-            for (const [xm, Qm] of Object.entries(mm)) {
-              const mm = LQ(xm);
-              Om.set(mm, Qm || "\n"), nm.push(mm)
+            for (const [ED, aD] of Object.entries(DD)) {
+              const DD = pa(ED);
+              kD.set(DD, aD || "\n"), TD.push(DD)
             }
-            const Xm = LQ(null !== am && void 0 !== am ? am : Jm.e);
-            Om.has(Xm) ? Om.set(Xm, Qm || "\n") : (Om.set(Xm, Qm || "\n"), nm.push(Xm)), Om.set("/node_modules/@bloxd/index.d.ts", Km.default), nm.push("/node_modules/@bloxd/index.d.ts");
-            for (const xm of Object.values(tm.e)) {
-              Om.set(xm.typesVfsPath, xm.types), nm.push(xm.typesVfsPath);
-              for (const [mm, Qm] of Object.entries(xm.files)) {
-                const am = `/plugin-preview/${xm.name}/${mm}`;
-                Om.set(am, Qm || "\n"), nm.push(am)
+            const mD = pa(null !== cD && void 0 !== cD ? cD : WD.g);
+            kD.has(mD) ? kD.set(mD, aD || "\n") : (kD.set(mD, aD || "\n"), TD.push(mD)), kD.set("/node_modules/@bloxd/index.d.ts", ID.default), TD.push("/node_modules/@bloxd/index.d.ts");
+            for (const ED of Object.values(bD.e)) {
+              kD.set(ED.typesVfsPath, ED.types), TD.push(ED.typesVfsPath);
+              for (const [DD, aD] of Object.entries(ED.files)) {
+                const cD = `/plugin-preview/${ED.name}/${DD}`;
+                kD.set(cD, aD || "\n"), TD.push(cD)
               }
             }
-          } else Om.set(zQ, Qm || "\n"), nm.push(zQ);
-          Om.set("/globals.d.ts", mm ? cm.e : Ym.b), Om.set("/lib.d.ts", ym.c), nm.push("/globals.d.ts", "/lib.d.ts");
-          const gm = Fm.e(Om),
-            em = Fm.g(gm, nm, Vm(), Xm);
-          ex({
-            ey: em,
-            fsMap: Om
+          } else kD.set(Ua, aD || "\n"), TD.push(Ua);
+          kD.set("/globals.d.ts", DD ? sD.d : nD.d), kD.set("/lib.d.ts", uD.e), TD.push("/globals.d.ts", "/lib.d.ts");
+          const vD = SD.b(kD),
+            yD = SD.f(vD, TD, FD(), mD);
+          yE({
+            jy: yD,
+            fsMap: kD
           })
         }()
-      }), []), (0, nm.useEffect)((() => {
-        var mm, am;
-        if (!yx || !xm) return;
+      }), []), (0, TD.useEffect)((() => {
+        var DD, cD;
+        if (!uE || !ED) return;
         const {
-          ey: Xm,
-          fsMap: Om
-        } = yx;
-        if (function(mm, xm, Qm) {
-            const am = new Set;
-            for (const [Xm, Om] of Object.entries(Qm)) {
-              const Qm = LQ(Xm);
-              am.add(Qm);
-              const nm = Om || "\n";
-              xm.get(Qm) !== nm && (xm.set(Qm, nm), hQ(mm, Qm, nm))
+          jy: mD,
+          fsMap: kD
+        } = uE;
+        if (function(DD, ED, aD) {
+            const cD = new Set;
+            for (const [mD, kD] of Object.entries(aD)) {
+              const aD = pa(mD);
+              cD.add(aD);
+              const TD = kD || "\n";
+              ED.get(aD) !== TD && (ED.set(aD, TD), qa(DD, aD, TD))
             }
-            for (const Xm of [...xm.keys()]) "/globals.d.ts" === Xm || "/lib.d.ts" === Xm || Xm.startsWith("/node_modules/") || Xm.startsWith("/plugin-preview/") || am.has(Xm) || (xm.delete(Xm), mm.getSourceFile(Xm) && mm.deleteFile(Xm))
-          }(Xm, Om, null !== Hm && void 0 !== Hm ? Hm : {
-            [Jm.e]: Qm || "\n"
-          }), Qx) return void hQ(Xm, Ux, Xx || "\n");
-        const nm = null !== (mm = null === (am = ux.current) || void 0 === am ? void 0 : am.state.doc.toString()) && void 0 !== mm ? mm : Qm;
-        hQ(Xm, Ux, nm || "\n")
-      }), [Hm, mx, yx, Qx, Xx, Ux, Qm, xm]), (0, nm.useEffect)((() => {
-        if (!yx) return;
+            for (const mD of [...ED.keys()]) "/globals.d.ts" === mD || "/lib.d.ts" === mD || mD.startsWith("/node_modules/") || mD.startsWith("/plugin-preview/") || cD.has(mD) || (ED.delete(mD), DD.getSourceFile(mD) && DD.deleteFile(mD))
+          }(mD, kD, null !== OD && void 0 !== OD ? OD : {
+            [WD.g]: aD || "\n"
+          }), EE) return void qa(mD, BE, cE || "\n");
+        const TD = null !== (DD = null === (cD = VE.current) || void 0 === cD ? void 0 : cD.state.doc.toString()) && void 0 !== DD ? DD : aD;
+        qa(mD, BE, TD || "\n")
+      }), [OD, dD, uE, EE, cE, BE, aD, ED]), (0, TD.useEffect)((() => {
+        if (!uE) return;
         const {
-          ey: mm
-        } = yx;
-        hQ(mm, Ux, (Qx ? Xx : Qm) || "\n")
-      }), [Qm, Qx, Xx, Ux, yx]), (0, nm.useEffect)((() => () => {
-        Zx.current && (Zx.current(), Zx.current = null)
-      }), []), (0, nm.useEffect)((() => (nx(((mm, xm) => {
-        if (Qx) return !1;
-        const Qm = ux.current,
-          am = Px.current,
-          Xm = am ? (0, Am.z)(am.docKey) : null;
-        if (!Qm || !am || Ax.current !== am.clientID || mm !== Xm) return !1;
-        const Om = Qm.state.doc.toString();
-        return Om !== xm && Qm.dispatch({
+          jy: DD
+        } = uE;
+        qa(DD, BE, (EE ? cE : aD) || "\n")
+      }), [aD, EE, cE, BE, uE]), (0, TD.useEffect)((() => () => {
+        ME.current && (ME.current(), ME.current = null)
+      }), []), (0, TD.useEffect)((() => (kE(((DD, ED) => {
+        if (EE) return !1;
+        const aD = VE.current,
+          cD = eE.current,
+          mD = cD ? (0, wD.x)(cD.docKey) : null;
+        if (!aD || !cD || wE.current !== cD.clientID || DD !== mD) return !1;
+        const kD = aD.state.doc.toString();
+        return kD !== ED && aD.dispatch({
           changes: {
             from: 0,
-            to: Om.length,
-            insert: xm
+            to: kD.length,
+            insert: ED
           }
         }), !0
       })), () => {
-        ux.current = null, Ax.current = null, nx(null)
-      })), [nx, Qx]);
-      const Nx = xm ? Qx ? null : null !== mx && void 0 !== mx ? mx : Jm.e : Hx.d,
-        wx = gx(ux, Nx);
-      cx(ux, bm), (0, km.d)("FormatCode", (() => {
-        if (!yx || !ux.current || Qx) return;
+        VE.current = null, wE.current = null, kE(null)
+      })), [kE, EE]);
+      const JE = ED ? EE ? null : null !== dD && void 0 !== dD ? dD : WD.g : OE.c,
+        RE = TE(VE, JE);
+      sE(VE, CD), (0, AD.e)("FormatCode", (() => {
+        if (!uE || !VE.current || EE) return;
         const {
-          ey: mm,
-          fsMap: Qm
-        } = yx, am = mm.getSourceFile(Ux).getFullText();
-        let Xm = 0;
-        if (xm && Hm)
-          for (const [xm, gm] of Object.entries(Hm)) xm !== (null !== mx && void 0 !== mx ? mx : Jm.e) && (Xm += gm.length);
-        const Om = function(mm, xm, Qm, am, Xm) {
-          const Om = mm.languageService.getFormattingEditsForDocument(am, Qa);
-          if (!Om.length) return Tm.b.error("Code is already formatted.");
-          Om.sort(((mm, xm) => xm.span.start - mm.span.start));
-          let nm = mm.getSourceFile(am).getFullText();
-          for (const gm of Om) nm = nm.slice(0, gm.span.start) + gm.qn + nm.slice(gm.span.start + gm.span.length);
-          return nm !== (Qm ? (0, Zm.p)(nm, Xm) : (0, Zm.l)(nm)) ? Tm.b.error("Formatting the code will go beyond the character limit.") : Tm.b.value(nm)
-        }(mm, 0, xm, Ux, Xm);
-        if (Om.isError()) return void bm({
-          message: Om.asError().message,
+          jy: DD,
+          fsMap: aD
+        } = uE, cD = DD.getSourceFile(BE).getFullText();
+        let mD = 0;
+        if (ED && OD)
+          for (const [ED, vD] of Object.entries(OD)) ED !== (null !== dD && void 0 !== dD ? dD : WD.g) && (mD += vD.length);
+        const kD = function(DD, ED, aD, cD, mD) {
+          const kD = DD.languageService.getFormattingEditsForDocument(cD, Ec);
+          if (!kD.length) return GD.c.error("Code is already formatted.");
+          kD.sort(((DD, ED) => ED.span.start - DD.span.start));
+          let TD = DD.getSourceFile(cD).getFullText();
+          for (const vD of kD) TD = TD.slice(0, vD.span.start) + vD.JT + TD.slice(vD.span.start + vD.span.length);
+          return TD !== (aD ? (0, MD.n)(TD, mD) : (0, MD.l)(TD)) ? GD.c.error("Formatting the code will go beyond the character limit.") : GD.c.value(TD)
+        }(DD, 0, ED, BE, mD);
+        if (kD.isError()) return void CD({
+          message: kD.asError().message,
           type: "warning"
         });
-        const nm = Om.getValue();
-        nm && (ux.current.dispatch({
+        const TD = kD.getValue();
+        TD && (VE.current.dispatch({
           changes: {
             from: 0,
-            to: am.length,
-            insert: nm
+            to: cD.length,
+            insert: TD
           },
           selection: {
-            anchor: nm.length
+            anchor: TD.length
           }
-        }), hQ(mm, Ux, nm), gm(nm))
+        }), qa(DD, BE, TD), vD(TD))
       }));
-      const Ix = (0, nm.useMemo)((() => {
-        if (!yx) return [];
+      const XE = (0, TD.useMemo)((() => {
+        if (!uE) return [];
         const {
-          ey: mm,
-          fsMap: Qm
-        } = yx;
-        ! function(mm, xm, Qm, am) {
-          if (mm.getSourceFile(Qm)) return;
-          const Xm = am || "\n";
-          xm.set(Qm, Xm), mm.createFile(Qm, Xm)
-        }(mm, Qm, Ux, (Qx ? Tx.current : Sx.current) || "\n");
-        const nm = xm && CQ(Qx ? null !== ax && void 0 !== ax ? ax : "index.ts" : mx),
-          gm = [(0, Xm.b)({
+          jy: DD,
+          fsMap: aD
+        } = uE;
+        ! function(DD, ED, aD, cD) {
+          if (DD.getSourceFile(aD)) return;
+          const mD = cD || "\n";
+          ED.set(aD, mD), DD.createFile(aD, mD)
+        }(DD, aD, BE, (EE ? GE.current : NE.current) || "\n");
+        const TD = ED && ga(EE ? null !== aE && void 0 !== aE ? aE : "index.ts" : dD),
+          vD = [(0, mD.b)({
             jsx: !1,
-            typescript: nm
-          }), Om.e.highest(Om.b.domEventHandlers({
-            keydown: mm => (mm.stopPropagation(), !1)
-          })), Om.e.lowest(Om.b.domEventHandlers({
-            keydown: mm => "Escape" === mm.key && (ox.current(), !0)
-          })), (0, am.c)({
-            override: [NQ(mm, Ux)],
-            addToOptions: [wQ]
-          }), sm.l.fromClass(class {
-            constructor(mm) {
-              this.view = mm, this.timeout = null, this.scheduleParse()
+            typescript: TD
+          }), kD.f.highest(kD.e.domEventHandlers({
+            keydown: DD => (DD.stopPropagation(), !1)
+          })), kD.f.lowest(kD.e.domEventHandlers({
+            keydown: DD => "Escape" === DD.key && (PE.current(), !0)
+          })), (0, cD.d)({
+            override: [Ja(DD, BE)],
+            addToOptions: [Ra]
+          }), HD.k.fromClass(class {
+            constructor(DD) {
+              this.view = DD, this.timeout = null, this.scheduleParse()
             }
-            update(mm) {
-              (mm.docChanged || mm.viewportChanged) && this.scheduleParse()
+            update(DD) {
+              (DD.docChanged || DD.viewportChanged) && this.scheduleParse()
             }
             destroy() {
               null !== this.timeout && (clearTimeout(this.timeout), this.timeout = null)
@@ -1852,247 +1852,247 @@ export const modules = {
             scheduleParse() {
               null === this.timeout && (this.timeout = setTimeout((() => {
                 this.timeout = null;
-                const mm = this.view.viewport.to;
-                (0, Bm.db)(this.view.state, mm) || (0, Bm.M)(this.view, mm, pm) || this.scheduleParse()
-              }), lm))
+                const DD = this.view.viewport.to;
+                (0, LD.rb)(this.view.state, DD) || (0, LD.Q)(this.view, DD, xD) || this.scheduleParse()
+              }), iD))
             }
-          }), ...xx, ...Ox, Om.b.lineWrapping, Om.l.define({
-            create: ma(mm, qm, Ux),
-            update(xm, Qm) {
-              const am = Qm.effects.some((mm => mm.is(aa)));
-              return Qm.docChanged || Qm.selection || am ? (hQ(mm, Ux, Qm.state.doc.toString()), ma(mm, qm, Ux)(Qm.state)) : xm
+          }), ...DE, ...mE, kD.e.lineWrapping, kD.l.define({
+            create: da(DD, YD, BE),
+            update(ED, aD) {
+              const cD = aD.effects.some((DD => DD.is(ac)));
+              return aD.docChanged || aD.selection || cD ? (qa(DD, BE, aD.state.doc.toString()), da(DD, YD, BE)(aD.state)) : ED
             },
-            provide: mm => Om.w.computeN([mm], (xm => xm.field(mm)))
-          }), (0, Om.u)(xa(mm, Ux)), (0, um.f)(RQ(xm, mm, Ux)), Om.o.fromClass(class {
-            constructor(mm) {
-              this.view = mm, this.searchPanel = null
+            provide: DD => kD.s.computeN([DD], (ED => ED.field(DD)))
+          }), (0, kD.q)(Dc(DD, BE)), (0, VD.d)(Za(ED, DD, BE)), kD.m.fromClass(class {
+            constructor(DD) {
+              this.view = DD, this.searchPanel = null
             }
-            update(mm) {
-              const xm = mm.view.dom.querySelector(".cm-search");
-              if (xm !== this.searchPanel) {
-                if (this.searchPanel = xm, !this.searchPanel) return;
-                this.searchPanel.addEventListener("keydown", (mm => {
-                  (0, om.e)(mm) && mm.stopPropagation()
+            update(DD) {
+              const ED = DD.view.dom.querySelector(".cm-search");
+              if (ED !== this.searchPanel) {
+                if (this.searchPanel = ED, !this.searchPanel) return;
+                this.searchPanel.addEventListener("keydown", (DD => {
+                  (0, PD.c)(DD) && DD.stopPropagation()
                 }), {
                   capture: !0
-                }), this.searchPanel.addEventListener("keydown", (mm => {
-                  "Escape" === mm.key && (0, Dm.b)(this.view), mm.stopPropagation()
+                }), this.searchPanel.addEventListener("keydown", (DD => {
+                  "Escape" === DD.key && (0, jD.d)(this.view), DD.stopPropagation()
                 }))
               }
             }
           })];
-        var Ym;
-        xm && !Qx && Gx && gm.push((Ym = {
-          source: Nm.f,
+        var nD;
+        ED && !EE && QE && vD.push((nD = {
+          source: JD.g,
           now: Date.now,
-          translate: tx,
-          plainWords: Jx
-        }, [sx.init((() => fx(Ym))), hx(Ym), Ex(Ym)])), Yx && !Qx && gm.push(XQ(xm ? null !== mx && void 0 !== mx ? mx : Jm.e : Hx.d, vx)), Kx && !Qx && gm.push(GQ(xm ? null !== mx && void 0 !== mx ? mx : Jm.e : Hx.d, {
-          errors: rx,
-          logs: dx
-        }, Kx));
-        const cm = Px.current;
-        if (cm && !Qx) {
-          gm.push(... function(mm, xm, Qm, am, Xm) {
-            let Om = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
-            const nm = (0, Am.z)(Qm),
-              gm = sm.l.fromClass(class {
-                constructor(mm) {
-                  this.view = mm, this.pushing = !1, this.pushTimeout = null, this.pushDelayTimeout = null, this.cursorTimeout = null, this.lastPushTime = 0, this.pulling = !1, this.pullPending = !1, this.lastCursorSent = 0, this.destroyed = !1, this.subToken = void 0, this.queuedRuns = [], this.runToken = void 0, this.subToken = hm.k.subscribe("codeCollab", (mm => {
-                    mm.docKey === nm && mm.type === Am.g.Updates && (mm.updates ? this.applyUpdates(mm.updates) : this.pull())
-                  })), this.runToken = hm.k.subscribe("codeCollabRun", (mm => {
-                    mm.docKey === nm && (this.queuedRuns.push({
-                      runId: mm.runId,
+          translate: bE,
+          plainWords: WE
+        }, [HE.init((() => rE(nD))), qE(nD), oE(nD)])), vE && !EE && vD.push(ca(ED ? null !== dD && void 0 !== dD ? dD : WD.g : OE.c, nE)), IE && !EE && vD.push(Qa(ED ? null !== dD && void 0 !== dD ? dD : WD.g : OE.c, {
+          errors: tE,
+          logs: KE
+        }, IE));
+        const sD = eE.current;
+        if (sD && !EE) {
+          vD.push(... function(DD, ED, aD, cD, mD) {
+            let kD = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
+            const TD = (0, wD.x)(aD),
+              vD = HD.k.fromClass(class {
+                constructor(DD) {
+                  this.view = DD, this.pushing = !1, this.pushTimeout = null, this.pushDelayTimeout = null, this.cursorTimeout = null, this.lastPushTime = 0, this.pulling = !1, this.pullPending = !1, this.lastCursorSent = 0, this.destroyed = !1, this.subToken = void 0, this.queuedRuns = [], this.runToken = void 0, this.subToken = qD.l.subscribe("codeCollab", (DD => {
+                    DD.docKey === TD && DD.type === wD.i.Updates && (DD.updates ? this.applyUpdates(DD.updates) : this.pull())
+                  })), this.runToken = qD.l.subscribe("codeCollabRun", (DD => {
+                    DD.docKey === TD && (this.queuedRuns.push({
+                      runId: DD.runId,
                       queuedAt: Date.now()
                     }), this.sendRuns())
                   })), this.pull()
                 }
                 sendRuns() {
-                  if ((0, rm.n)(this.view.state).length > 0) return;
-                  const mm = Date.now() - Nm.c / 2;
+                  if ((0, tD.o)(this.view.state).length > 0) return;
+                  const DD = Date.now() - JD.e / 2;
                   for (const {
-                      runId: xm,
-                      queuedAt: Qm
+                      runId: ED,
+                      queuedAt: aD
                     }
-                    of this.queuedRuns) Qm >= mm && Gm.gameBridge.send("sendCodeCollab", {
-                    tn: Am.c.Run,
-                    Jn: nm,
-                    Zn: xm
+                    of this.queuedRuns) aD >= DD && QD.gameBridge.send("sendCodeCollab", {
+                    ST: wD.e.Run,
+                    CT: TD,
+                    FT: ED
                   });
                   this.queuedRuns = []
                 }
-                applyUpdates(mm) {
-                  const xm = JSON.parse(mm).map((mm => ({
-                    clientID: mm.clientID,
-                    changes: dm.ChangeSet.fromJSON(mm.changes)
+                applyUpdates(DD) {
+                  const ED = JSON.parse(DD).map((DD => ({
+                    clientID: DD.clientID,
+                    changes: KD.ChangeSet.fromJSON(DD.changes)
                   })));
-                  xm.length > 0 && (this.view.dispatch((0, rm.j)(this.view.state, xm)), Xm && Xm(this.view.state.doc.toString())), this.clearPushState(), this.push(), this.sendRuns()
+                  ED.length > 0 && (this.view.dispatch((0, tD.k)(this.view.state, ED)), mD && mD(this.view.state.doc.toString())), this.clearPushState(), this.push(), this.sendRuns()
                 }
                 clearPushState() {
                   this.pushing = !1, this.pushTimeout && (clearTimeout(this.pushTimeout), this.pushTimeout = null), this.pushDelayTimeout && (clearTimeout(this.pushDelayTimeout), this.pushDelayTimeout = null)
                 }
-                update(mm) {
-                  Om && (mm.docChanged && this.push(), this.sendCursor())
+                update(DD) {
+                  kD && (DD.docChanged && this.push(), this.sendCursor())
                 }
                 push() {
-                  const mm = (0, rm.n)(this.view.state);
-                  if (this.pushing || !mm.length) return;
-                  const xm = Date.now() - this.lastPushTime;
-                  if (xm < Em) return void(this.pushDelayTimeout || (this.pushDelayTimeout = setTimeout((() => {
+                  const DD = (0, tD.o)(this.view.state);
+                  if (this.pushing || !DD.length) return;
+                  const ED = Date.now() - this.lastPushTime;
+                  if (ED < oD) return void(this.pushDelayTimeout || (this.pushDelayTimeout = setTimeout((() => {
                     this.pushDelayTimeout = null, this.push()
-                  }), Em - xm)));
+                  }), oD - ED)));
                   this.pushing = !0, this.lastPushTime = Date.now(), this.pushTimeout = setTimeout((() => {
                     this.clearPushState(), this.push()
-                  }), wm);
-                  const Qm = (0, rm.f)(this.view.state),
-                    Xm = mm.map((mm => ({
-                      clientID: mm.clientID,
-                      changes: mm.changes.toJSON()
+                  }), RD);
+                  const aD = (0, tD.g)(this.view.state),
+                    mD = DD.map((DD => ({
+                      clientID: DD.clientID,
+                      changes: DD.changes.toJSON()
                     }))),
-                    Om = JSON.stringify(Xm);
-                  Om.length <= Am.i ? Gm.gameBridge.send("sendCodeCollab", {
-                    tn: Am.c.Push,
-                    Jn: nm,
-                    Zn: Qm,
-                    Tn: Om
-                  }) : (0, Um.postJsonWithMetricsCookiesAndJsonResponse)(`${am.gsUrl}/code/collab-push`, fm.m["collab-push"].toBuffer({
-                    gameNameWithVariation: am.gameNameWithVariation,
-                    lobbyName: am.lobbyName,
-                    docKey: nm,
-                    version: Qm,
-                    updates: Om
+                    kD = JSON.stringify(mD);
+                  kD.length <= wD.k ? QD.gameBridge.send("sendCodeCollab", {
+                    ST: wD.e.Push,
+                    CT: TD,
+                    FT: aD,
+                    eT: kD
+                  }) : (0, BD.postJsonWithMetricsCookiesAndJsonResponse)(`${cD.gsUrl}/code/collab-push`, rD.k["collab-push"].toBuffer({
+                    gameNameWithVariation: cD.gameNameWithVariation,
+                    lobbyName: cD.lobbyName,
+                    docKey: TD,
+                    version: aD,
+                    updates: kD
                   }), {
                     retries: 0
-                  }).catch((mm => {
-                    console.error("[CodeCollab] HTTP push failed", mm)
+                  }).catch((DD => {
+                    console.error("[CodeCollab] HTTP push failed", DD)
                   }))
                 }
                 pull() {
                   if (this.destroyed) return;
                   if (this.pulling) return void(this.pullPending = !0);
                   this.pulling = !0, this.pullPending = !1;
-                  const mm = (0, rm.f)(this.view.state);
-                  (0, Um.postJsonWithMetricsCookiesAndJsonResponse)(`${am.gsUrl}/code/collab-pull`, fm.m["collab-pull"].toBuffer({
-                    gameNameWithVariation: am.gameNameWithVariation,
-                    lobbyName: am.lobbyName,
-                    docKey: nm,
-                    fromVersion: mm
+                  const DD = (0, tD.g)(this.view.state);
+                  (0, BD.postJsonWithMetricsCookiesAndJsonResponse)(`${cD.gsUrl}/code/collab-pull`, rD.k["collab-pull"].toBuffer({
+                    gameNameWithVariation: cD.gameNameWithVariation,
+                    lobbyName: cD.lobbyName,
+                    docKey: TD,
+                    fromVersion: DD
                   }), {
                     retries: 1
-                  }).then((mm => {
-                    this.destroyed || (mm.fullDoc ? hm.k.LK("codeCollabRejoin", {
-                      docKey: nm,
-                      doc: mm.fullDoc,
-                      version: mm.version
-                    }) : this.applyUpdates(mm.updates))
-                  })).catch((mm => {
-                    console.error("[CodeCollab] Pull failed", mm)
+                  }).then((DD => {
+                    this.destroyed || (DD.fullDoc ? qD.l.Ou("codeCollabRejoin", {
+                      docKey: TD,
+                      doc: DD.fullDoc,
+                      version: DD.version
+                    }) : this.applyUpdates(DD.updates))
+                  })).catch((DD => {
+                    console.error("[CodeCollab] Pull failed", DD)
                   })).finally((() => {
                     this.pulling = !1, this.pullPending && this.pull()
                   }))
                 }
                 sendCursor() {
-                  const mm = Date.now();
-                  if (mm - this.lastCursorSent < Im) return void(this.cursorTimeout || (this.cursorTimeout = setTimeout((() => {
+                  const DD = Date.now();
+                  if (DD - this.lastCursorSent < XD) return void(this.cursorTimeout || (this.cursorTimeout = setTimeout((() => {
                     this.cursorTimeout = null, this.sendCursor()
-                  }), Im)));
-                  this.lastCursorSent = mm;
-                  const xm = this.view.state.selection.main;
-                  Gm.gameBridge.send("sendCodeCollab", {
-                    tn: Am.c.Cursor,
-                    Jn: nm,
-                    Gn: xm.anchor,
-                    hn: xm.head
+                  }), XD)));
+                  this.lastCursorSent = DD;
+                  const ED = this.view.state.selection.main;
+                  QD.gameBridge.send("sendCodeCollab", {
+                    ST: wD.e.Cursor,
+                    CT: TD,
+                    MT: ED.anchor,
+                    AT: ED.head
                   })
                 }
                 destroy() {
-                  this.destroyed = !0, hm.k.unsubscribe(this.subToken), hm.k.unsubscribe(this.runToken), this.clearPushState(), this.cursorTimeout && clearTimeout(this.cursorTimeout)
+                  this.destroyed = !0, qD.l.unsubscribe(this.subToken), qD.l.unsubscribe(this.runToken), this.clearPushState(), this.cursorTimeout && clearTimeout(this.cursorTimeout)
                 }
               });
-            return [(0, rm.b)({
-              startVersion: mm,
-              clientID: xm
-            }), gm]
-          }(Fx, bx, cm.docKey, cm.httpConfig, (mm => {
-            var xm;
-            null === (xm = Dx.current) || void 0 === xm || xm.call(Dx, mm)
-          }), em));
-          const mm = function(mm, xm) {
-            const Qm = (0, Am.z)(mm);
+            return [(0, tD.d)({
+              startVersion: DD,
+              clientID: ED
+            }), vD]
+          }(SE, CE, sD.docKey, sD.httpConfig, (DD => {
+            var ED;
+            null === (ED = jE.current) || void 0 === ED || ED.call(jE, DD)
+          }), yD));
+          const DD = function(DD, ED) {
+            const aD = (0, wD.x)(DD);
             return {
-              extensions: [Lm],
-              connect(mm) {
-                if (xm) {
-                  const Qm = xm.map((mm => im.of({
-                    playerId: mm.playerId,
-                    playerName: mm.playerName,
-                    colour: mm.colour,
-                    anchor: mm.anchor,
-                    head: mm.head,
+              extensions: [pD],
+              connect(DD) {
+                if (ED) {
+                  const aD = ED.map((DD => fD.of({
+                    playerId: DD.playerId,
+                    playerName: DD.playerName,
+                    colour: DD.colour,
+                    anchor: DD.anchor,
+                    head: DD.head,
                     lastMoved: Date.now()
                   })));
-                  Qm.length > 0 && mm.dispatch({
-                    effects: Qm
+                  aD.length > 0 && DD.dispatch({
+                    effects: aD
                   })
                 }
-                const am = hm.k.subscribe("codeCollab", (xm => {
-                    if (xm.docKey === Qm)
-                      if (xm.type === Am.g.RemoteCursor) mm.dispatch({
-                        effects: im.of({
-                          playerId: xm.playerId,
-                          playerName: xm.playerName,
-                          colour: xm.colour,
-                          anchor: xm.anchor,
-                          head: xm.head,
+                const cD = qD.l.subscribe("codeCollab", (ED => {
+                    if (ED.docKey === aD)
+                      if (ED.type === wD.i.RemoteCursor) DD.dispatch({
+                        effects: fD.of({
+                          playerId: ED.playerId,
+                          playerName: ED.playerName,
+                          colour: ED.colour,
+                          anchor: ED.anchor,
+                          head: ED.head,
                           lastMoved: Date.now()
                         })
                       });
-                      else if (xm.type === Am.g.Presence) {
-                      const Qm = JSON.parse(xm.peers),
-                        am = new Set(Qm.map((mm => mm.playerId))),
-                        Xm = mm.state.field(Lm),
-                        Om = [];
-                      for (const [mm] of Xm.cursors) am.has(mm) || Om.push(Wm.of(mm));
-                      Om.length > 0 && mm.dispatch({
-                        effects: Om
+                      else if (ED.type === wD.i.Presence) {
+                      const aD = JSON.parse(ED.peers),
+                        cD = new Set(aD.map((DD => DD.playerId))),
+                        mD = DD.state.field(pD),
+                        kD = [];
+                      for (const [DD] of mD.cursors) cD.has(DD) || kD.push(lD.of(DD));
+                      kD.length > 0 && DD.dispatch({
+                        effects: kD
                       })
                     }
                   })),
-                  Xm = setInterval((() => {
-                    mm.dom.isConnected ? mm.dispatch({
-                      effects: jm.of(Date.now())
-                    }) : clearInterval(Xm)
-                  }), Mm);
+                  mD = setInterval((() => {
+                    DD.dom.isConnected ? DD.dispatch({
+                      effects: hD.of(Date.now())
+                    }) : clearInterval(mD)
+                  }), zD);
                 return () => {
-                  hm.k.unsubscribe(am), clearInterval(Xm)
+                  qD.l.unsubscribe(cD), clearInterval(mD)
                 }
               }
             }
-          }(cm.docKey, cm.existingCursors);
-          gm.push(...mm.extensions), kx.current = mm.connect
-        } else kx.current = null;
-        return gm
-      }), [xm, yx, qm, Fx, bx, Ux, mx, Qx, ax, em, Yx, vx, rx, dx, Gx, Kx]);
-      if (!yx || !Cm && !Qx) return (0, EQ.jsx)("div", {
+          }(sD.docKey, sD.existingCursors);
+          vD.push(...DD.extensions), AE.current = DD.connect
+        } else AE.current = null;
+        return vD
+      }), [ED, uE, YD, SE, CE, BE, dD, EE, aE, yD, vE, nE, tE, KE, QE, IE]);
+      if (!uE || !gD && !EE) return (0, oa.jsx)("div", {
         className: "CodeEditorContent",
-        children: (0, EQ.jsx)(Pm.c, {})
+        children: (0, oa.jsx)(eD.c, {})
       });
-      const Bx = Qx ? `plugin-${Qx}-${null!==ax&&void 0!==ax?ax:"index.ts"}` : Cm ? `collab-${Cm.clientID}` : `local-${xm}`;
-      return (0, EQ.jsx)(Om.s, {
-        value: Qx ? null !== Xx && void 0 !== Xx ? Xx : "" : Qm,
-        onChange: gm,
-        extensions: Ix,
+      const LE = EE ? `plugin-${EE}-${null!==aE&&void 0!==aE?aE:"index.ts"}` : gD ? `collab-${gD.clientID}` : `local-${ED}`;
+      return (0, oa.jsx)(kD.n, {
+        value: EE ? null !== cE && void 0 !== cE ? cE : "" : aD,
+        onChange: vD,
+        extensions: XE,
         className: "CodeEditorContent",
-        theme: zm ? Rx : "dark",
-        editable: em && !Qx,
-        basicSetup: Xa,
-        onCreateEditor: mm => {
-          var xm;
-          ux.current = mm, Ax.current = null !== (xm = null === Cm || void 0 === Cm ? void 0 : Cm.clientID) && void 0 !== xm ? xm : null, wx(mm), Zx.current && Zx.current(), kx.current && (Zx.current = kx.current(mm))
+        theme: UD ? ZE : "dark",
+        editable: yD && !EE,
+        basicSetup: cc,
+        onCreateEditor: DD => {
+          var ED;
+          VE.current = DD, wE.current = null !== (ED = null === gD || void 0 === gD ? void 0 : gD.clientID) && void 0 !== ED ? ED : null, RE(DD), ME.current && ME.current(), AE.current && (ME.current = AE.current(DD))
         }
-      }, Bx)
+      }, LE)
     }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

@@ -1,213 +1,213 @@
 export const id = 168;
 export const ids = [168, 207];
 export const modules = {
-  11074: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => nm,
-      shaderPackTextures: () => gm
+  11104: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => TD,
+      shaderPackTextures: () => vD
     });
-    var am = Qm(8762);
-    let Xm = null,
-      Om = null;
+    var cD = aD(8818);
+    let mD = null,
+      kD = null;
 
-    function nm() {
-      return Om ??= Promise.all([Qm.e(103), Qm.e(102), Qm.e(179)]).then((() => Qm(44299))).then((mm => {
+    function TD() {
+      return kD ??= Promise.all([aD.e(103), aD.e(102), aD.e(179)]).then((() => aD(44672))).then((DD => {
         let {
-          FORMER_BLOCK_IMAGE_NAMES: xm,
-          textureNameToIndex: Qm,
-          textureAnimationData: Om
-        } = mm;
-        return Xm ??= (0, am.l)(Qm, Om, xm), Xm
-      })), Om
+          FORMER_BLOCK_IMAGE_NAMES: ED,
+          textureNameToIndex: aD,
+          textureAnimationData: kD
+        } = DD;
+        return mD ??= (0, cD.n)(aD, kD, ED), mD
+      })), kD
     }
 
-    function gm() {
-      if (null === Xm) throw new Error("Shader pack textures read before loadShaderPackTextures");
-      return Xm
+    function vD() {
+      if (null === mD) throw new Error("Shader pack textures read before loadShaderPackTextures");
+      return mD
     }
   },
-  8762: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => gm,
-      h: () => nm,
-      j: () => am,
-      l: () => Vm,
-      n: () => ym,
-      o: () => Xm,
-      q: () => Om,
-      r: () => cm,
-      v: () => Km,
-      x: () => em
+  8818: (DD, ED, aD) => {
+    aD.d(ED, {
+      B: () => ID,
+      D: () => yD,
+      d: () => vD,
+      f: () => TD,
+      j: () => cD,
+      n: () => FD,
+      p: () => uD,
+      t: () => mD,
+      w: () => kD,
+      y: () => sD
     });
-    const am = 5;
+    const cD = 5;
 
-    function Xm(mm) {
-      return mm === am
+    function mD(DD) {
+      return DD === cD
     }
 
-    function Om(mm) {
-      return [...mm.features]
+    function kD(DD) {
+      return [...DD.features]
     }
-    const nm = 262144,
-      gm = 256,
-      Ym = 256;
+    const TD = 262144,
+      vD = 256,
+      nD = 256;
 
-    function cm(mm) {
-      if ("object" !== typeof mm || null === mm || Array.isArray(mm)) return "The pack has no files.";
-      const xm = [];
-      for (const [Qm, am] of Object.entries(mm)) {
-        if ("string" !== typeof am) return `${Qm} isn't text.`;
-        xm.push({
-          path: Qm,
-          source: am
+    function sD(DD) {
+      if ("object" !== typeof DD || null === DD || Array.isArray(DD)) return "The pack has no files.";
+      const ED = [];
+      for (const [aD, cD] of Object.entries(DD)) {
+        if ("string" !== typeof cD) return `${aD} isn't text.`;
+        ED.push({
+          path: aD,
+          source: cD
         })
       }
-      return xm.sort(((mm, xm) => ym(mm.path, xm.path))),
-        function(mm) {
-          if (0 === mm.length) return "The pack has no .wgsl files.";
-          if (mm.length > gm) return `The pack has more than ${gm} .wgsl files.`;
-          const xm = new Set;
+      return ED.sort(((DD, ED) => uD(DD.path, ED.path))),
+        function(DD) {
+          if (0 === DD.length) return "The pack has no .wgsl files.";
+          if (DD.length > vD) return `The pack has more than ${vD} .wgsl files.`;
+          const ED = new Set;
           for (const {
-              path: Qm
+              path: aD
             }
-            of mm) {
-            const mm = Fm(Qm);
-            if (null !== mm) return mm;
-            if (xm.has(Qm)) return `The pack has two files at ${Qm}.`;
-            xm.add(Qm)
+            of DD) {
+            const DD = SD(aD);
+            if (null !== DD) return DD;
+            if (ED.has(aD)) return `The pack has two files at ${aD}.`;
+            ED.add(aD)
           }
-          return em(mm) > nm ? `The pack's .wgsl files are over ${nm/1024} KB in total.` : null
-        }(xm) ?? xm
+          return yD(DD) > TD ? `The pack's .wgsl files are over ${TD/1024} KB in total.` : null
+        }(ED) ?? ED
     }
 
-    function Km(mm) {
-      const xm = {};
-      for (const Qm of mm) xm[Qm.path] = Qm.source;
-      return xm
+    function ID(DD) {
+      const ED = {};
+      for (const aD of DD) ED[aD.path] = aD.source;
+      return ED
     }
 
-    function ym(mm, xm) {
-      return mm < xm ? -1 : mm > xm ? 1 : 0
+    function uD(DD, ED) {
+      return DD < ED ? -1 : DD > ED ? 1 : 0
     }
 
-    function em(mm) {
-      const xm = new TextEncoder;
-      let Qm = 0;
+    function yD(DD) {
+      const ED = new TextEncoder;
+      let aD = 0;
       for (const {
-          source: am
+          source: cD
         }
-        of mm) Qm += xm.encode(am).byteLength;
-      return Qm
+        of DD) aD += ED.encode(cD).byteLength;
+      return aD
     }
 
-    function Fm(mm) {
-      if (!mm.toLowerCase().endsWith(".wgsl")) return `${mm} isn't a .wgsl file.`;
-      if (mm.length > Ym) return `A file path is over ${Ym} characters.`;
-      if (mm.includes("\\") || /[\u0000-\u001f]/.test(mm)) return `${mm} isn't a valid file path.`;
-      return mm.split("/").some((mm => "" === mm || "." === mm || ".." === mm)) ? `${mm} isn't a valid file path.` : null
+    function SD(DD) {
+      if (!DD.toLowerCase().endsWith(".wgsl")) return `${DD} isn't a .wgsl file.`;
+      if (DD.length > nD) return `A file path is over ${nD} characters.`;
+      if (DD.includes("\\") || /[\u0000-\u001f]/.test(DD)) return `${DD} isn't a valid file path.`;
+      return DD.split("/").some((DD => "" === DD || "." === DD || ".." === DD)) ? `${DD} isn't a valid file path.` : null
     }
-    const bm = /^(.*)\[rot\[([1-4])$/;
+    const CD = /^(.*)\[rot\[([1-4])$/;
 
-    function Vm(mm, xm) {
-      let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
-      const am = new Map;
-      xm.forEach(((mm, xm) => {
+    function FD(DD, ED) {
+      let aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
+      const cD = new Map;
+      ED.forEach(((DD, ED) => {
         let {
-          numAnimStates: Qm,
-          animStartIdx: Xm
-        } = mm;
-        for (let Om = 1; Om < Qm; Om++) am.set(Xm + Om - 1, xm)
+          numAnimStates: aD,
+          animStartIdx: mD
+        } = DD;
+        for (let kD = 1; kD < aD; kD++) cD.set(mD + kD - 1, ED)
       }));
-      const Xm = Object.entries(mm),
-        Om = new Map;
-      for (const [Vm, Dm] of Xm) {
-        const mm = bm.exec(Vm);
-        "1" === mm?.[2] && Om.set(mm[1], Dm + 1)
+      const mD = Object.entries(DD),
+        kD = new Map;
+      for (const [FD, jD] of mD) {
+        const DD = CD.exec(FD);
+        "1" === DD?.[2] && kD.set(DD[1], jD + 1)
       }
-      const nm = mm => {
-          const xm = bm.exec(mm);
-          return xm && Om.has(xm[1]) ? {
-            root: xm[1],
-            rotation: Number(xm[2]) - 1
+      const TD = DD => {
+          const ED = CD.exec(DD);
+          return ED && kD.has(ED[1]) ? {
+            root: ED[1],
+            rotation: Number(ED[2]) - 1
           } : null
         },
-        gm = new Set(Xm.map((mm => {
-          let [xm] = mm;
-          return nm(xm)?.root ?? xm
+        vD = new Set(mD.map((DD => {
+          let [ED] = DD;
+          return TD(ED)?.root ?? ED
         }))),
-        Ym = (mm, Qm) => {
-          const am = mm.replace(/_?0$/, "");
-          return (xm[Qm]?.numAnimStates ?? 0) > 1 && !gm.has(am) ? am : mm
+        nD = (DD, aD) => {
+          const cD = DD.replace(/_?0$/, "");
+          return (ED[aD]?.numAnimStates ?? 0) > 1 && !vD.has(cD) ? cD : DD
         },
-        cm = new Map;
-      for (const [bm, Vm] of Xm) cm.set(Vm, Ym(nm(bm)?.root ?? bm, Vm));
-      const Km = Xm.reduce(((mm, xm) => {
-          let [, Qm] = xm;
-          return Math.max(mm, Qm + 1)
+        sD = new Map;
+      for (const [CD, FD] of mD) sD.set(FD, nD(TD(CD)?.root ?? CD, FD));
+      const ID = mD.reduce(((DD, ED) => {
+          let [, aD] = ED;
+          return Math.max(DD, aD + 1)
         }), 0),
-        ym = Array.from({
-          length: Km
-        }, ((mm, xm) => ({
-          id: xm + 1,
+        uD = Array.from({
+          length: ID
+        }, ((DD, ED) => ({
+          id: ED + 1,
           rotation: 0
         }))),
-        em = new Map,
-        Fm = new Map;
-      for (const [bm, Vm] of Xm) {
-        const mm = nm(bm),
-          xm = am.get(Vm);
-        if (void 0 !== xm) {
-          const Qm = cm.get(xm);
-          Fm.set(bm, {
-            name: bm,
-            texture: Qm,
+        yD = new Map,
+        SD = new Map;
+      for (const [CD, FD] of mD) {
+        const DD = TD(CD),
+          ED = cD.get(FD);
+        if (void 0 !== ED) {
+          const aD = sD.get(ED);
+          SD.set(CD, {
+            name: CD,
+            texture: aD,
             kind: "frame"
-          }), mm && !Fm.has(mm.root) && Fm.set(mm.root, {
-            name: mm.root,
-            texture: Qm,
+          }), DD && !SD.has(DD.root) && SD.set(DD.root, {
+            name: DD.root,
+            texture: aD,
             kind: "frame"
           });
           continue
         }
-        const Qm = cm.get(Vm),
-          Xm = mm?.root ?? bm;
-        if (Qm !== Xm && Fm.set(Xm, {
-            name: Xm,
-            texture: Qm,
+        const aD = sD.get(FD),
+          mD = DD?.root ?? CD;
+        if (aD !== mD && SD.set(mD, {
+            name: mD,
+            texture: aD,
             kind: "frame"
-          }), mm) {
-          const xm = Om.get(mm.root);
-          ym[Vm] = {
-            id: xm,
-            rotation: mm.rotation
-          }, em.set(Qm, xm), Fm.set(bm, {
-            name: bm,
-            texture: Qm,
+          }), DD) {
+          const ED = kD.get(DD.root);
+          uD[FD] = {
+            id: ED,
+            rotation: DD.rotation
+          }, yD.set(aD, ED), SD.set(CD, {
+            name: CD,
+            texture: aD,
             kind: "rotation"
           })
-        } else em.set(Qm, Vm + 1)
+        } else yD.set(aD, FD + 1)
       }
-      for (const bm of em.keys()) Fm.delete(bm);
-      for (const [bm, Vm] of Qm) {
-        const mm = em.get(Vm);
-        void 0 === mm || em.has(bm) || (em.set(bm, mm), Fm.delete(bm))
+      for (const CD of yD.keys()) SD.delete(CD);
+      for (const [CD, FD] of aD) {
+        const DD = yD.get(FD);
+        void 0 === DD || yD.has(CD) || (yD.set(CD, DD), SD.delete(CD))
       }
       return {
-        named: [...em].sort(((mm, xm) => {
-          let [Qm] = mm, [am] = xm;
-          return Qm < am ? -1 : Qm > am ? 1 : 0
-        })).map((mm => {
-          let [xm, Qm] = mm;
+        named: [...yD].sort(((DD, ED) => {
+          let [aD] = DD, [cD] = ED;
+          return aD < cD ? -1 : aD > cD ? 1 : 0
+        })).map((DD => {
+          let [ED, aD] = DD;
           return {
-            name: xm,
-            id: Qm
+            name: ED,
+            id: aD
           }
         })),
-        aliases: [...Fm.values()],
-        layers: ym
+        aliases: [...SD.values()],
+        layers: uD
       }
     }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

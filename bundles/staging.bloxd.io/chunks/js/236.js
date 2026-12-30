@@ -1,303 +1,303 @@
 export const id = 236;
 export const ids = [235, 236];
 export const modules = {
-  13733: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => Om,
-      f: () => gm
+  13874: (DD, ED, aD) => {
+    aD.d(ED, {
+      d: () => kD,
+      h: () => vD
     });
-    var am = Qm(896),
-      Xm = Qm(2255);
-    class Om {
+    var cD = aD(875),
+      mD = aD(2326);
+    class kD {
       constructor() {
         this.marks = new Map, this.asks = new Map, this.fromTap = !1
       }
-      mark(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
-        this.marks.has(mm) || this.marks.set(mm, xm)
+      mark(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
+        this.marks.has(DD) || this.marks.set(DD, ED)
       }
-      markAnswer(mm, xm) {
-        this.mark("ahead" === mm ? "phase_ahead_answered" : "phase_own_answered", xm.at);
-        const Qm = "ahead" === mm ? "phase_ahead_arrived" : "phase_own_arrived";
-        void 0 === xm.askedAt || this.asks.has(Qm) || this.asks.set(Qm, {
-          sentAtMs: xm.askedAt,
-          readAtMs: xm.at
+      markAnswer(DD, ED) {
+        this.mark("ahead" === DD ? "phase_ahead_answered" : "phase_own_answered", ED.at);
+        const aD = "ahead" === DD ? "phase_ahead_arrived" : "phase_own_arrived";
+        void 0 === ED.askedAt || this.asks.has(aD) || this.asks.set(aD, {
+          sentAtMs: ED.askedAt,
+          readAtMs: ED.at
         })
       }
       arrivals() {
-        return am.pb.flatMap((mm => {
-          const xm = this.asks.get(mm),
-            Qm = void 0 === xm ? void 0 : (0, Xm.f)(xm.sentAtMs, xm.readAtMs);
-          return void 0 === Qm ? [] : [
-            [mm, Qm]
+        return cD.ub.flatMap((DD => {
+          const ED = this.asks.get(DD),
+            aD = void 0 === ED ? void 0 : (0, mD.h)(ED.sentAtMs, ED.readAtMs);
+          return void 0 === aD ? [] : [
+            [DD, aD]
           ]
         }))
       }
       marked() {
-        return am.pb.flatMap((mm => {
-          var xm;
-          const Qm = null !== (xm = this.marks.get(mm)) && void 0 !== xm ? xm : nm.marks.get(mm);
-          return void 0 === Qm ? [] : [
-            [mm, Qm]
+        return cD.ub.flatMap((DD => {
+          var ED;
+          const aD = null !== (ED = this.marks.get(DD)) && void 0 !== ED ? ED : TD.marks.get(DD);
+          return void 0 === aD ? [] : [
+            [DD, aD]
           ]
         }))
       }
     }
-    const nm = new Om;
+    const TD = new kD;
 
-    function gm(mm) {
-      nm.mark(mm)
+    function vD(DD) {
+      TD.mark(DD)
     }
   },
-  13740: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => cm,
-      g: () => Om,
-      j: () => gm,
-      n: () => nm,
-      q: () => Ym
+  13879: (DD, ED, aD) => {
+    aD.d(ED, {
+      c: () => sD,
+      e: () => kD,
+      g: () => vD,
+      h: () => TD,
+      k: () => nD
     });
-    let am = null,
-      Xm = 0;
+    let cD = null,
+      mD = 0;
 
-    function Om(mm, xm) {
-      return `${xm}\n${null!==mm&&void 0!==mm?mm:""}`
+    function kD(DD, ED) {
+      return `${ED}\n${null!==DD&&void 0!==DD?DD:""}`
     }
 
-    function nm(mm) {
-      null === mm && Xm++, am = mm
+    function TD(DD) {
+      null === DD && mD++, cD = DD
     }
 
-    function gm() {
-      return Xm
+    function vD() {
+      return mD
     }
 
-    function Ym(mm) {
-      const xm = am;
-      return am = null, null !== xm && xm.key === mm ? xm.settled : null
+    function nD(DD) {
+      const ED = cD;
+      return cD = null, null !== ED && ED.key === DD ? ED.settled : null
     }
 
-    function cm(mm, xm, Qm, am) {
-      let Xm = !1;
-      const Om = () => {
-        null !== xm && !Xm && am() && (Xm = !0, xm())
+    function sD(DD, ED, aD, cD) {
+      let mD = !1;
+      const kD = () => {
+        null !== ED && !mD && cD() && (mD = !0, ED())
       };
-      null !== xm && setTimeout(Om, 0), mm.then((mm => {
-        Om(), Qm(mm)
+      null !== ED && setTimeout(kD, 0), DD.then((DD => {
+        kD(), aD(DD)
       }))
     }
   },
-  13729: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      importClientLoad: () => Fm,
-      loadWasmPlay: () => tm,
-      loadWasmPlayAhead: () => Jm,
-      loadWasmPreviews: () => Am
+  13866: (DD, ED, aD) => {
+    aD.r(ED), aD.d(ED, {
+      importClientLoad: () => SD,
+      loadWasmPlay: () => bD,
+      loadWasmPlayAhead: () => WD,
+      loadWasmPreviews: () => wD
     });
-    var am = Qm(6803),
-      Xm = Qm(3720),
-      Om = Qm(3132),
-      nm = Qm(7852),
-      gm = Qm(6055),
-      Ym = Qm(7876),
-      cm = Qm(13733),
-      Km = Qm(6610),
-      ym = Qm(23);
-    let em = null;
+    var cD = aD(6820),
+      mD = aD(3737),
+      kD = aD(3186),
+      TD = aD(7880),
+      vD = aD(6015),
+      nD = aD(7911),
+      sD = aD(13874),
+      ID = aD(6603),
+      uD = aD(28);
+    let yD = null;
 
-    function Fm() {
-      return Promise.all([Qm.e(107), Qm.e(123), Qm.e(310), Qm.e(153), Qm.e(173), Qm.e(124), Qm.e(318), Qm.e(307), Qm.e(206), Qm.e(317), Qm.e(84)]).then((() => Qm(44473)))
+    function SD() {
+      return Promise.all([aD.e(107), aD.e(123), aD.e(310), aD.e(153), aD.e(173), aD.e(124), aD.e(318), aD.e(307), aD.e(206), aD.e(317), aD.e(84)]).then((() => aD(44858)))
     }
 
-    function bm() {
-      return Promise.all([Qm.e(104), Qm.e(107), Qm.e(123), Qm.e(310), Qm.e(167), Qm.e(153), Qm.e(173), Qm.e(124), Qm.e(318), Qm.e(314), Qm.e(307), Qm.e(292), Qm.e(206), Qm.e(351), Qm.e(337), Qm.e(313), Qm.e(324), Qm.e(317), Qm.e(127), Qm.e(91)]).then((() => Qm(44515)))
+    function CD() {
+      return Promise.all([aD.e(104), aD.e(107), aD.e(123), aD.e(310), aD.e(167), aD.e(153), aD.e(173), aD.e(124), aD.e(318), aD.e(314), aD.e(307), aD.e(292), aD.e(206), aD.e(351), aD.e(337), aD.e(313), aD.e(324), aD.e(317), aD.e(127), aD.e(91)]).then((() => aD(44924)))
     }
 
-    function Vm() {
-      Promise.all([Qm.e(103), Qm.e(102), Qm.e(105), Qm.e(104), Qm.e(106), Qm.e(101), Qm.e(123), Qm.e(314), Qm.e(349), Qm.e(350), Qm.e(112), Qm.e(337), Qm.e(125), Qm.e(309), Qm.e(127), Qm.e(65)]).then((() => Qm(44744))).catch((() => {}))
+    function FD() {
+      Promise.all([aD.e(103), aD.e(102), aD.e(105), aD.e(104), aD.e(106), aD.e(101), aD.e(123), aD.e(314), aD.e(349), aD.e(350), aD.e(112), aD.e(337), aD.e(125), aD.e(309), aD.e(127), aD.e(65)]).then((() => aD(45164))).catch((() => {}))
     }
-    let Dm = null,
-      um = !1;
+    let jD = null,
+      VD = !1;
 
-    function Pm() {
-      Qm.e(353).then((() => Qm(44795))).then((mm => {
-        mm.loadIconPack()
-      }), (mm => {
-        console.warn("[bloxd-wasm-client] the packed icon files did not load", mm)
+    function eD() {
+      aD.e(353).then((() => aD(45219))).then((DD => {
+        DD.loadIconPack()
+      }), (DD => {
+        console.warn("[bloxd-wasm-client] the packed icon files did not load", DD)
       }))
     }
 
-    function tm() {
-      return nm.e.cancelDownloadForJoin(), (0, gm.b)(), (0, Xm.e)(), (0, Ym.f)(), (0, Om.h)(), Dm = null, (0, Km.l)() && (0, Om.v)(Pm), (0, Km.h)() && (um || (um = !0, ym.k.subscribe("gameJoined", (() => {
-        Dm = null
-      })), ym.k.subscribe("gamePlayable", (() => {
-        Dm = performance.now()
-      }))), Qm.e(54).then((() => Qm(44797))).then((mm => {
+    function bD() {
+      return TD.c.cancelDownloadForJoin(), (0, vD.d)(), (0, mD.e)(), (0, nD.g)(), (0, kD.j)(), jD = null, (0, ID.h)() && (0, kD.p)(eD), (0, ID.g)() && (VD || (VD = !0, uD.l.subscribe("gameJoined", (() => {
+        jD = null
+      })), uD.l.subscribe("gamePlayable", (() => {
+        jD = performance.now()
+      }))), aD.e(54).then((() => aD(45222))).then((DD => {
         let {
-          startJsHeapCutReport: xm
-        } = mm;
-        xm(Dm)
-      })).catch((mm => {
-        console.warn("[bloxd-wasm-client] ios_jsheap_cut_v1's MiB did not start", mm)
-      }))), Vm(), Fm().then((mm => {
+          startJsHeapCutReport: ED
+        } = DD;
+        ED(jD)
+      })).catch((DD => {
+        console.warn("[bloxd-wasm-client] ios_jsheap_cut_v1's MiB did not start", DD)
+      }))), FD(), SD().then((DD => {
         let {
-          startJoinLoad: xm
-        } = mm;
-        xm()
-      }), (() => {})), em ??= bm().then((mm => ((0, cm.f)("phase_chunk"), mm.startWasmPlay(), (0, cm.f)("phase_start"), mm.followPageUiPack((mm => {
-        am.b.showGamePack(mm)
-      })), mm)), (mm => {
-        throw em = null, mm
-      })), em
+          startJoinLoad: ED
+        } = DD;
+        ED()
+      }), (() => {})), yD ??= CD().then((DD => ((0, sD.h)("phase_chunk"), DD.startWasmPlay(), (0, sD.h)("phase_start"), DD.followPageUiPack((DD => {
+        cD.b.showGamePack(DD)
+      })), DD)), (DD => {
+        throw yD = null, DD
+      })), yD
     }
 
-    function Jm() {
-      return Vm(), Qm.e(162).then((() => Qm(44803))).catch((() => {})), bm().then((() => {
-        (0, cm.f)("phase_chunk")
+    function WD() {
+      return FD(), aD.e(162).then((() => aD(45230))).catch((() => {})), CD().then((() => {
+        (0, sD.h)("phase_chunk")
       }))
     }
 
-    function Am() {
-      return bm().then((mm => {
-        mm.startWasmPreviews(), mm.prefetchWasmPreviews()
+    function wD() {
+      return CD().then((DD => {
+        DD.startWasmPreviews(), DD.prefetchWasmPreviews()
       }))
     }
   },
-  13736: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => cm,
-      h: () => Km
+  13876: (DD, ED, aD) => {
+    aD.d(ED, {
+      c: () => sD,
+      f: () => ID
     });
-    var am = Qm(433),
-      Xm = Qm(2469),
-      Om = Qm(6919),
-      nm = Qm(7361),
-      gm = Qm(2397);
-    const Ym = new WeakSet;
+    var cD = aD(412),
+      mD = aD(2536),
+      kD = aD(6930),
+      TD = aD(7436),
+      vD = aD(2475);
+    const nD = new WeakSet;
 
-    function cm(mm) {
-      return !0 !== mm.bQ && !(0, gm.d)(mm.error)
+    function sD(DD) {
+      return !0 !== DD.ka && !(0, vD.b)(DD.error)
     }
 
-    function Km(mm) {
-      const xm = mm.asError(),
+    function ID(DD) {
+      const ED = DD.asError(),
         {
-          debugResult: Qm
-        } = xm;
-      if (Ym.has(Qm) || !cm(Qm)) return;
-      Ym.add(Qm), console.log("Failed to join lobby:", xm.message);
-      const gm = "timedOut" === Qm.gameServerUnreachable;
-      (0, Xm.reportClientError)("matchmake_failed", xm.message, gm ? "CONNECT_TO_GAME_SERVER_TIMEOUT" : am.k[xm.code]);
+          debugResult: aD
+        } = ED;
+      if (nD.has(aD) || !sD(aD)) return;
+      nD.add(aD), console.log("Failed to join lobby:", ED.message);
+      const vD = "timedOut" === aD.gameServerUnreachable;
+      (0, mD.reportClientError)("matchmake_failed", ED.message, vD ? "CONNECT_TO_GAME_SERVER_TIMEOUT" : cD.p[ED.code]);
       const {
-        error: Km
-      } = Qm;
-      if (Km instanceof Om.r && "default" !== Km.packSource) {
-        const mm = (0, nm.e)("js", "game" === Km.packSource ? "game" : "page", (0, nm.i)(Km));
-        (0, Xm.reportClientError)("texture_pack", Km, mm)
+        error: ID
+      } = aD;
+      if (ID instanceof kD.k && "default" !== ID.packSource) {
+        const DD = (0, TD.f)("js", "game" === ID.packSource ? "game" : "page", (0, TD.i)(ID));
+        (0, mD.reportClientError)("texture_pack", ID, DD)
       }
     }
   },
-  13742: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => em,
-      f: () => Ym,
-      g: () => cm,
-      k: () => ym,
-      l: () => Fm
+  13881: (DD, ED, aD) => {
+    aD.d(ED, {
+      d: () => yD,
+      e: () => nD,
+      h: () => sD,
+      k: () => uD,
+      n: () => SD
     });
-    var am = Qm(433),
-      Xm = Qm(1497),
-      Om = Qm(2466);
-    const nm = 5e3;
+    var cD = aD(412),
+      mD = aD(1555),
+      kD = aD(2529);
+    const TD = 5e3;
 
-    function gm(mm) {
-      return mm.code !== am.k.REQUEST_TO_MATCHMAKING || !0 === mm.debugResult.bQ ? null : void 0 !== mm.debugResult.error ? (0, Om.f)(mm.debugResult.error) ? "unreachable" : null : mm.message === am.m || mm.message === am.j ? "noServer" : null
+    function vD(DD) {
+      return DD.code !== cD.p.REQUEST_TO_MATCHMAKING || !0 === DD.debugResult.ka ? null : void 0 !== DD.debugResult.error ? (0, kD.h)(DD.debugResult.error) ? "unreachable" : null : DD.message === cD.s || DD.message === cD.m ? "noServer" : null
     }
 
-    function Ym(mm, xm) {
-      return Xm.b.errorWithCode(mm, am.k.REQUEST_TO_MATCHMAKING, {
+    function nD(DD, ED) {
+      return mD.c.errorWithCode(DD, cD.p.REQUEST_TO_MATCHMAKING, {
         severity: "low",
-        ...void 0 !== xm && Number.isFinite(xm) ? {
-          retryAfterMs: xm
+        ...void 0 !== ED && Number.isFinite(ED) ? {
+          retryAfterMs: ED
         } : {}
       })
     }
 
-    function cm(mm) {
-      return Xm.b.errorWithCode(String(mm), am.k.REQUEST_TO_MATCHMAKING, {
-        error: mm,
+    function sD(DD) {
+      return mD.c.errorWithCode(String(DD), cD.p.REQUEST_TO_MATCHMAKING, {
+        error: DD,
         severity: "medium"
       })
     }
-    const Km = new WeakSet;
+    const ID = new WeakSet;
 
-    function ym(mm) {
-      Km.add(mm)
+    function uD(DD) {
+      ID.add(DD)
     }
-    class em {
-      constructor(mm, xm) {
-        this.joinSignal = mm, this.onWaiting = xm, this.deadline = null, this.transientDeadline = null, this.restartWaits = 0, this.transientWaits = 0, this.shownWaiting = !1, Km.has(mm) && (this.deadline = performance.now(), this.transientDeadline = this.deadline)
+    class yD {
+      constructor(DD, ED) {
+        this.joinSignal = DD, this.onWaiting = ED, this.deadline = null, this.transientDeadline = null, this.restartWaits = 0, this.transientWaits = 0, this.shownWaiting = !1, ID.has(DD) && (this.deadline = performance.now(), this.transientDeadline = this.deadline)
       }
-      async waitToAskAgain(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      async waitToAskAgain(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
         if (this.joinSignal.aborted) return "left";
-        const Qm = function(mm, xm) {
-            let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
-            const am = Math.min(Math.max(mm * 2 ** xm, 2e3), 15e3);
-            return Math.round(am * (.75 + .5 * Qm()))
-          }(mm, null === xm ? this.restartWaits : this.transientWaits),
-          am = performance.now();
-        let Xm;
-        return null === xm ? (this.deadline ??= am + 18e4, Xm = this.deadline) : (this.transientDeadline ??= xm + 6e4, Xm = this.transientDeadline), am + Qm > Xm ? "over" : (null === xm ? (this.restartWaits++, this.shownWaiting = !0, this.onWaiting(!0)) : this.transientWaits++, await
-          function(mm, xm) {
-            if (xm.aborted) return Promise.resolve(!1);
-            return new Promise((Qm => {
-              const am = () => {
-                  clearTimeout(Xm), Qm(!1)
+        const aD = function(DD, ED) {
+            let aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
+            const cD = Math.min(Math.max(DD * 2 ** ED, 2e3), 15e3);
+            return Math.round(cD * (.75 + .5 * aD()))
+          }(DD, null === ED ? this.restartWaits : this.transientWaits),
+          cD = performance.now();
+        let mD;
+        return null === ED ? (this.deadline ??= cD + 18e4, mD = this.deadline) : (this.transientDeadline ??= ED + 6e4, mD = this.transientDeadline), cD + aD > mD ? "over" : (null === ED ? (this.restartWaits++, this.shownWaiting = !0, this.onWaiting(!0)) : this.transientWaits++, await
+          function(DD, ED) {
+            if (ED.aborted) return Promise.resolve(!1);
+            return new Promise((aD => {
+              const cD = () => {
+                  clearTimeout(mD), aD(!1)
                 },
-                Xm = setTimeout((() => {
-                  xm.removeEventListener("abort", am), Qm(!0)
-                }), mm);
-              xm.addEventListener("abort", am, {
+                mD = setTimeout((() => {
+                  ED.removeEventListener("abort", cD), aD(!0)
+                }), DD);
+              ED.addEventListener("abort", cD, {
                 once: !0
               })
             }))
-          }(Qm, this.joinSignal) ? "again" : "left")
+          }(aD, this.joinSignal) ? "again" : "left")
       }
       placed() {
         this.shownWaiting && this.onWaiting(!1)
       }
     }
-    async function Fm(mm, xm, Qm) {
-      let am = mm,
-        Om = !1;
+    async function SD(DD, ED, aD) {
+      let cD = DD,
+        kD = !1;
       for (;;) {
-        var Ym;
-        if (!am.result.isError()) return Qm.placed(), am;
-        const mm = am.result.asError(),
+        var nD;
+        if (!cD.result.isError()) return aD.placed(), cD;
+        const DD = cD.result.asError(),
           {
-            retryAfterMs: cm,
-            ...Km
-          } = mm.debugResult,
-          ym = void 0 === cm ? gm(mm) : null;
-        if (void 0 === cm && null === ym) return am;
-        const em = await Qm.waitToAskAgain(null !== cm && void 0 !== cm ? cm : nm, null === ym ? null : null !== (Ym = am.askedAt) && void 0 !== Ym ? Ym : am.at);
-        if ("left" === em) return null;
-        if ("over" === em) {
-          if (null !== ym && !Om) return am;
+            retryAfterMs: sD,
+            ...ID
+          } = DD.debugResult,
+          uD = void 0 === sD ? vD(DD) : null;
+        if (void 0 === sD && null === uD) return cD;
+        const yD = await aD.waitToAskAgain(null !== sD && void 0 !== sD ? sD : TD, null === uD ? null : null !== (nD = cD.askedAt) && void 0 !== nD ? nD : cD.at);
+        if ("left" === yD) return null;
+        if ("over" === yD) {
+          if (null !== uD && !kD) return cD;
           return {
-            result: Xm.b.errorWithCode(mm.message, mm.code, {
-              ...Km,
+            result: mD.c.errorWithCode(DD.message, DD.code, {
+              ...ID,
               serverWaitEnded: !0
             }),
-            at: am.at,
-            askedAt: am.askedAt
+            at: cD.at,
+            askedAt: cD.askedAt
           }
         }
-        Om ||= null !== ym, am = await xm("unreachable" === ym)
+        kD ||= null !== uD, cD = await ED("unreachable" === uD)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

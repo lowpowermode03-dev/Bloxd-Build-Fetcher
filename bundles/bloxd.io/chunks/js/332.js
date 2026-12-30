@@ -1,52 +1,52 @@
 export const id = 332;
 export const ids = [332];
 export const modules = {
-  43723: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      default: () => zm
+  44057: (DD, ED, aD) => {
+    aD.r(ED), aD.d(ED, {
+      default: () => UD
     });
-    Qm(10177);
-    var am = Qm(54),
-      Xm = Qm(43725),
-      Om = Qm(43992),
-      nm = Qm(44108),
-      gm = Qm(44136),
-      Ym = Qm(44144),
-      cm = Qm(44214),
-      Km = Qm(44216),
-      ym = Qm(44222),
-      em = Qm(44261),
-      Fm = (Qm(44266), Qm(715)),
-      bm = Qm(898),
-      Vm = Qm(1469),
-      Dm = Qm(16),
-      um = Qm(6397),
-      Pm = Qm(1934),
-      tm = Qm(1835),
-      Jm = Qm(10169),
-      Am = Qm(10184),
-      Zm = Qm(44272),
-      km = Qm(42797),
-      om = Qm(1375);
-    const Sm = 1.2,
-      Tm = .2,
-      rm = new Set(["Escape", "KeyG"]),
-      dm = {
+    aD(10282);
+    var cD = aD(70),
+      mD = aD(44066),
+      kD = aD(44345),
+      TD = aD(44463),
+      vD = aD(44493),
+      nD = aD(44502),
+      sD = aD(44580),
+      ID = aD(44584),
+      uD = aD(44593),
+      yD = aD(44631),
+      SD = (aD(44635), aD(715)),
+      CD = aD(879),
+      FD = aD(1522),
+      jD = aD(25),
+      VD = aD(6387),
+      eD = aD(2012),
+      bD = aD(1911),
+      WD = aD(10278),
+      wD = aD(10288),
+      MD = aD(44643),
+      AD = aD(43152),
+      PD = aD(1435);
+    const ND = 1.2,
+      GD = .2,
+      tD = new Set(["Escape", "KeyG"]),
+      KD = {
         ArrowLeft: -1,
         ArrowRight: 1
       },
-      sm = "ArrowUp",
-      Gm = new Set([...Object.keys(dm), sm, "ArrowDown"]),
-      fm = 32,
-      hm = 1,
-      Um = 10,
-      Nm = "F4",
-      wm = "Period",
-      Im = Math.PI / 2 - .001,
-      Em = Math.PI / 6,
-      Bm = Math.PI / 6,
-      pm = 1.08,
-      lm = [{
+      HD = "ArrowUp",
+      QD = new Set([...Object.keys(KD), HD, "ArrowDown"]),
+      rD = 32,
+      qD = 1,
+      BD = 10,
+      JD = "F4",
+      RD = "Period",
+      XD = Math.PI / 2 - .001,
+      oD = Math.PI / 6,
+      LD = Math.PI / 6,
+      xD = 1.08,
+      iD = [{
         name: "X",
         direction: [1, 0, 0],
         colour: "#e5534b"
@@ -59,388 +59,388 @@ export const modules = {
         direction: [0, 0, 1],
         colour: "#539bf5"
       }],
-      Mm = 24,
-      im = 7,
-      Wm = 4,
-      jm = .01,
-      qm = 4;
+      zD = 24,
+      fD = 7,
+      lD = 4,
+      hD = .01,
+      YD = 4;
 
-    function zm(mm) {
+    function UD(DD) {
       let {
-        heatmap: xm,
-        scale: Qm,
-        fullyOpaqueFrom: hm,
-        bounds: Em,
-        fitBounds: Bm,
-        schematic: pm,
-        controls: lm,
-        onStepTime: Mm,
-        onShowAllTime: im,
-        onTogglePlaying: Wm,
-        getReadout: qm = null
-      } = mm;
+        heatmap: ED,
+        scale: aD,
+        fullyOpaqueFrom: qD,
+        bounds: oD,
+        fitBounds: LD,
+        schematic: xD,
+        controls: iD,
+        onStepTime: zD,
+        onShowAllTime: fD,
+        onTogglePlaying: lD,
+        getReadout: YD = null
+      } = DD;
       const {
-        t: zm
-      } = (0, Vm.A)(), {
-        clientEscMenuOptions: nx
-      } = (0, Dm.s)(["clientEscMenuOptions"]), vx = (0, am.useRef)(null), cx = (0, am.useRef)(null), Kx = (0, am.useRef)(null), yx = (0, um.d)(vx), [ex, Fx] = (0, am.useState)(!1), [bx, Vx] = (0, am.useState)(!1), [Dx, ux] = (0, am.useState)(!0), Px = (0, am.useRef)(!1), [tx, Jx] = (0, am.useState)(!1), Ax = bx || !Dx && tx, [Zx, kx] = (0, am.useState)(!1), [ox, Sx] = (0, am.useState)(!0), [Tx, rx] = (0, am.useState)(null), dx = Em.min, [sx, Gx] = (0, am.useState)(dx);
-      sx[0] === dx[0] && sx[1] === dx[1] && sx[2] === dx[2] || (Gx(dx), null !== Tx && rx({
-        ...Tx,
-        position: gx(Tx.position, gx(sx, Yx(dx, -1)))
+        t: UD
+      } = (0, FD.H)(), {
+        clientEscMenuOptions: kE
+      } = (0, jD.n)(["clientEscMenuOptions"]), nE = (0, cD.useRef)(null), sE = (0, cD.useRef)(null), IE = (0, cD.useRef)(null), uE = (0, VD.b)(nE), [yE, SE] = (0, cD.useState)(!1), [CE, FE] = (0, cD.useState)(!1), [jE, VE] = (0, cD.useState)(!0), eE = (0, cD.useRef)(!1), [bE, WE] = (0, cD.useState)(!1), wE = CE || !jE && bE, [ME, AE] = (0, cD.useState)(!1), [PE, NE] = (0, cD.useState)(!0), [GE, tE] = (0, cD.useState)(null), KE = oD.min, [HE, QE] = (0, cD.useState)(KE);
+      HE[0] === KE[0] && HE[1] === KE[1] && HE[2] === KE[2] || (QE(KE), null !== GE && tE({
+        ...GE,
+        position: TE(GE.position, TE(HE, vE(KE, -1)))
       }));
-      const fx = (0, am.useMemo)((() => function(mm) {
-          return [mm.max[0] - mm.min[0] + 1, mm.max[1] - mm.min[1] + 1, mm.max[2] - mm.min[2] + 1]
-        }(Em)), [Em]),
-        hx = (0, am.useMemo)((() => function(mm, xm) {
-          const Qm = [],
-            am = [];
-          for (const [Xm, Om] of Object.entries(mm.frequencies)) {
-            const mm = Number(Xm);
-            for (const [Xm, nm] of Object.entries(Om)) {
-              const Om = Number(Xm);
-              for (const [Xm, gm] of Object.entries(nm)) gm <= 0 || (Qm.push(mm - xm[0], Om - xm[1], Number(Xm) - xm[2]), am.push(gm))
+      const rE = (0, cD.useMemo)((() => function(DD) {
+          return [DD.max[0] - DD.min[0] + 1, DD.max[1] - DD.min[1] + 1, DD.max[2] - DD.min[2] + 1]
+        }(oD)), [oD]),
+        qE = (0, cD.useMemo)((() => function(DD, ED) {
+          const aD = [],
+            cD = [];
+          for (const [mD, kD] of Object.entries(DD.frequencies)) {
+            const DD = Number(mD);
+            for (const [mD, TD] of Object.entries(kD)) {
+              const kD = Number(mD);
+              for (const [mD, vD] of Object.entries(TD)) vD <= 0 || (aD.push(DD - ED[0], kD - ED[1], Number(mD) - ED[2]), cD.push(vD))
             }
           }
           return {
-            positions: Int32Array.from(Qm),
-            values: Float64Array.from(am),
-            count: am.length
+            positions: Int32Array.from(aD),
+            values: Float64Array.from(cD),
+            count: cD.length
           }
-        }(xm, dx)), [xm, dx]),
-        Ux = Sm * nx.cameraFOV / 100,
-        Nx = yx.height > 0 ? yx.width / yx.height : 1,
-        wx = (0, am.useMemo)((() => function(mm, xm) {
+        }(ED, KE)), [ED, KE]),
+        BE = ND * kE.cameraFOV / 100,
+        JE = uE.height > 0 ? uE.width / uE.height : 1,
+        RE = (0, cD.useMemo)((() => function(DD, ED) {
           return {
-            min: [mm.min[0] - xm[0], mm.min[1] - xm[1], mm.min[2] - xm[2]],
-            max: [mm.max[0] - xm[0] + 1, mm.max[1] - xm[1] + 1, mm.max[2] - xm[2] + 1]
+            min: [DD.min[0] - ED[0], DD.min[1] - ED[1], DD.min[2] - ED[2]],
+            max: [DD.max[0] - ED[0] + 1, DD.max[1] - ED[1] + 1, DD.max[2] - ED[2] + 1]
           }
-        }(Bm, dx)), [Bm, dx]),
-        Ix = ax(wx, Nx, Ux),
-        Ex = null !== Tx && void 0 !== Tx ? Tx : Ix,
-        Bx = (0, am.useRef)({
-          fittedView: Ix,
-          fieldOfView: Ux,
-          mouseSensitivity: nx.mouseSensitivity,
-          canLock: Dx
+        }(LD, KE)), [LD, KE]),
+        XE = aE(RE, JE, BE),
+        oE = null !== GE && void 0 !== GE ? GE : XE,
+        LE = (0, cD.useRef)({
+          fittedView: XE,
+          fieldOfView: BE,
+          mouseSensitivity: kE.mouseSensitivity,
+          canLock: jE
         });
-      Bx.current = {
-        fittedView: Ix,
-        fieldOfView: Ux,
-        mouseSensitivity: nx.mouseSensitivity,
-        canLock: Dx
+      LE.current = {
+        fittedView: XE,
+        fieldOfView: BE,
+        mouseSensitivity: kE.mouseSensitivity,
+        canLock: jE
       };
-      const px = (0, am.useMemo)((() => {
-          if (!Ax) return null;
-          const mm = (mm, Qm, am) => {
-              var Xm, Om, nm;
-              return null !== (Xm = null === (Om = xm.frequencies[mm + dx[0]]) || void 0 === Om || null === (nm = Om[Qm + dx[1]]) || void 0 === nm ? void 0 : nm[am + dx[2]]) && void 0 !== Xm ? Xm : 0
+      const xE = (0, cD.useMemo)((() => {
+          if (!wE) return null;
+          const DD = (DD, aD, cD) => {
+              var mD, kD, TD;
+              return null !== (mD = null === (kD = ED.frequencies[DD + KE[0]]) || void 0 === kD || null === (TD = kD[aD + KE[1]]) || void 0 === TD ? void 0 : TD[cD + KE[2]]) && void 0 !== mD ? mD : 0
             },
-            am = function(mm, xm, Qm, am) {
-              let Xm = 0,
-                Om = 1 / 0;
-              for (const ym of [0, 1, 2]) {
-                if (0 === xm[ym]) {
-                  if (mm[ym] < 0 || mm[ym] > Qm[ym]) return null;
+            cD = function(DD, ED, aD, cD) {
+              let mD = 0,
+                kD = 1 / 0;
+              for (const uD of [0, 1, 2]) {
+                if (0 === ED[uD]) {
+                  if (DD[uD] < 0 || DD[uD] > aD[uD]) return null;
                   continue
                 }
-                const am = (0 - mm[ym]) / xm[ym],
-                  nm = (Qm[ym] - mm[ym]) / xm[ym];
-                Xm = Math.max(Xm, Math.min(am, nm)), Om = Math.min(Om, Math.max(am, nm))
+                const cD = (0 - DD[uD]) / ED[uD],
+                  TD = (aD[uD] - DD[uD]) / ED[uD];
+                mD = Math.max(mD, Math.min(cD, TD)), kD = Math.min(kD, Math.max(cD, TD))
               }
-              if (Xm > Om) return null;
-              const nm = [0, 1, 2].map((am => Math.min(Qm[am] - 1, Math.max(0, Math.floor(mm[am] + xm[am] * Xm))))),
-                gm = [0, 1, 2].map((mm => Math.sign(xm[mm]))),
-                Ym = [0, 1, 2].map((Qm => {
-                  if (0 === gm[Qm]) return 1 / 0;
-                  return ((gm[Qm] > 0 ? nm[Qm] + 1 : nm[Qm]) - mm[Qm]) / xm[Qm]
+              if (mD > kD) return null;
+              const TD = [0, 1, 2].map((cD => Math.min(aD[cD] - 1, Math.max(0, Math.floor(DD[cD] + ED[cD] * mD))))),
+                vD = [0, 1, 2].map((DD => Math.sign(ED[DD]))),
+                nD = [0, 1, 2].map((aD => {
+                  if (0 === vD[aD]) return 1 / 0;
+                  return ((vD[aD] > 0 ? TD[aD] + 1 : TD[aD]) - DD[aD]) / ED[aD]
                 })),
-                cm = [0, 1, 2].map((mm => 0 === gm[mm] ? 1 / 0 : Math.abs(1 / xm[mm])));
-              let Km = null;
+                sD = [0, 1, 2].map((DD => 0 === vD[DD] ? 1 / 0 : Math.abs(1 / ED[DD])));
+              let ID = null;
               for (;;) {
-                const mm = am(nm[0], nm[1], nm[2]);
-                if (mm >= 1) return nm;
-                mm > 0 && (Km = [nm[0], nm[1], nm[2]]);
-                const xm = Ym[0] < Ym[1] ? Ym[0] < Ym[2] ? 0 : 2 : Ym[1] < Ym[2] ? 1 : 2;
-                if (Ym[xm] > Om) return Km;
-                if (nm[xm] += gm[xm], Ym[xm] += cm[xm], nm[xm] < 0 || nm[xm] >= Qm[xm]) return Km
+                const DD = cD(TD[0], TD[1], TD[2]);
+                if (DD >= 1) return TD;
+                DD > 0 && (ID = [TD[0], TD[1], TD[2]]);
+                const ED = nD[0] < nD[1] ? nD[0] < nD[2] ? 0 : 2 : nD[1] < nD[2] ? 1 : 2;
+                if (nD[ED] > kD) return ID;
+                if (TD[ED] += vD[ED], nD[ED] += sD[ED], TD[ED] < 0 || TD[ED] >= aD[ED]) return ID
               }
-            }(Ex.position, xx(Ex), fx, ((xm, am, Xm) => (0, Jm.t)(mm(xm, am, Xm), Qm, hm)));
-          return null === am ? null : {
-            x: am[0] + dx[0],
-            y: am[1] + dx[1],
-            z: am[2] + dx[2],
-            value: mm(am[0], am[1], am[2])
+            }(oE.position, DE(oE), rE, ((ED, cD, mD) => (0, WD.y)(DD(ED, cD, mD), aD, qD)));
+          return null === cD ? null : {
+            x: cD[0] + KE[0],
+            y: cD[1] + KE[1],
+            z: cD[2] + KE[2],
+            value: DD(cD[0], cD[1], cD[2])
           }
-        }), [Ax, xm, dx, Ex, fx, Qm, hm]),
+        }), [wE, ED, KE, oE, rE, aD, qD]),
         {
-          keyHandlers: lx
-        } = (0, Am.h)({
-          isEnabled: Ax,
-          claimedKeyCodes: Gm,
-          IU: mm => {
-            rx((xm => function(mm, xm) {
-              const Qm = [Math.sin(mm.heading), 0, Math.cos(mm.heading)],
-                am = gx(gx(Yx(Qm, xm.forward), Yx(Qx(mm.heading), xm.right)), [0, xm.up, 0]);
+          keyHandlers: iE
+        } = (0, wD.e)({
+          isEnabled: wE,
+          claimedKeyCodes: QD,
+          UH: DD => {
+            tE((ED => function(DD, ED) {
+              const aD = [Math.sin(DD.heading), 0, Math.cos(DD.heading)],
+                cD = TE(TE(vE(aD, ED.forward), vE(EE(DD.heading), ED.right)), [0, ED.up, 0]);
               return {
-                ...mm,
-                position: gx(mm.position, am)
+                ...DD,
+                position: TE(DD.position, cD)
               }
-            }(null !== xm && void 0 !== xm ? xm : Bx.current.fittedView, mm)))
+            }(null !== ED && void 0 !== ED ? ED : LE.current.fittedView, DD)))
           },
-          onZoomChange: kx
+          onZoomChange: AE
         });
-      (0, am.useEffect)((() => {
-        const mm = cx.current;
-        if (!mm) return;
-        let xm;
+      (0, cD.useEffect)((() => {
+        const DD = sE.current;
+        if (!DD) return;
+        let ED;
         try {
-          xm = function(mm, xm) {
-            const Qm = new Xm.b(mm, !0, {
+          ED = function(DD, ED) {
+            const aD = new mD.c(DD, !0, {
                 stencil: !1
               }, !0),
-              am = new Om.e(Qm),
-              [Fm, bm, Vm] = Jm.G;
-            am.clearColor = new cm.f(Fm / 255, bm / 255, Vm / 255, 1);
-            const Dm = new nm.d("Heatmap3DCamera", Km.c.Zero(), am);
-            Dm.fov = xm, Dm.minZ = .05;
-            const um = new gm.c("Heatmap3DLight", new Km.c(.4, 1, -.6), am);
-            um.diffuse = cm.e.White(), um.groundColor = cm.e.Black(), um.specular = cm.e.Black();
-            const Pm = new Ym.c("Heatmap3DCellMaterial", am);
-            Pm.diffuseColor = new cm.e(.4, .4, .4), Pm.emissiveColor = new cm.e(.62, .62, .62), Pm.specularColor = cm.e.Black();
-            const tm = (0, ym.c)("Heatmap3DCells", {
+              cD = new kD.b(aD),
+              [SD, CD, FD] = WD.U;
+            cD.clearColor = new sD.g(SD / 255, CD / 255, FD / 255, 1);
+            const jD = new TD.d("Heatmap3DCamera", ID.b.Zero(), cD);
+            jD.fov = ED, jD.minZ = .05;
+            const VD = new vD.e("Heatmap3DLight", new ID.b(.4, 1, -.6), cD);
+            VD.diffuse = sD.e.White(), VD.groundColor = sD.e.Black(), VD.specular = sD.e.Black();
+            const eD = new nD.b("Heatmap3DCellMaterial", cD);
+            eD.diffuseColor = new sD.e(.4, .4, .4), eD.emissiveColor = new sD.e(.62, .62, .62), eD.specularColor = sD.e.Black();
+            const bD = (0, uD.d)("Heatmap3DCells", {
               size: 1
-            }, am);
-            tm.material = Pm, tm.mw = !1, tm.Jw = !0, tm.isVisible = !1;
-            const Am = (0, ym.c)("Heatmap3DTranslucentCells", {
+            }, cD);
+            bD.material = eD, bD.KJ = !1, bD.HJ = !0, bD.isVisible = !1;
+            const wD = (0, uD.d)("Heatmap3DTranslucentCells", {
               size: 1
-            }, am);
-            Am.material = Pm, Am.hasVertexAlpha = !0, Am.mw = !1, Am.Jw = !0, Am.isVisible = !1;
-            const Zm = new Ym.c("Heatmap3DSchematicMaterial", am);
-            Zm.diffuseColor = new cm.e(.6, .6, .6), Zm.emissiveColor = new cm.e(.4, .4, .4), Zm.specularColor = cm.e.Black();
-            const km = (0, ym.c)("Heatmap3DSchematicBlocks", {
+            }, cD);
+            wD.material = eD, wD.hasVertexAlpha = !0, wD.KJ = !1, wD.HJ = !0, wD.isVisible = !1;
+            const MD = new nD.b("Heatmap3DSchematicMaterial", cD);
+            MD.diffuseColor = new sD.e(.6, .6, .6), MD.emissiveColor = new sD.e(.4, .4, .4), MD.specularColor = sD.e.Black();
+            const AD = (0, uD.d)("Heatmap3DSchematicBlocks", {
               size: 1
-            }, am);
-            km.material = Zm, km.mw = !1, km.Jw = !0, km.isVisible = !1;
-            const om = (0, em.b)("Heatmap3DTarget", {
-              lines: mx([-.52, -.52, -.52], [.52, .52, .52])
-            }, am);
-            return om.color = new cm.e(.06, .14, .23), om.renderingGroupId = 1, om.mw = !1, om.isVisible = !1, {
-              engine: Qm,
-              xx: am,
-              camera: Dm,
-              cells: tm,
-              translucentCells: Am,
+            }, cD);
+            AD.material = MD, AD.KJ = !1, AD.HJ = !0, AD.isVisible = !1;
+            const PD = (0, yD.d)("Heatmap3DTarget", {
+              lines: dD([-.52, -.52, -.52], [.52, .52, .52])
+            }, cD);
+            return PD.color = new sD.e(.06, .14, .23), PD.renderingGroupId = 1, PD.KJ = !1, PD.isVisible = !1, {
+              engine: aD,
+              Ny: cD,
+              camera: jD,
+              cells: bD,
+              translucentCells: wD,
               translucent: {
-                wG: new Float32Array(0),
+                lK: new Float32Array(0),
                 colours: new Float32Array(0),
                 count: 0
               },
               translucentSortedFrom: null,
-              schematicBlocks: km,
-              targetOutline: om,
+              schematicBlocks: AD,
+              targetOutline: PD,
               chunkGrid: null,
               chunkGridCentre: null,
               chunkGridOrigin: null,
-              targetFieldOfView: xm,
+              targetFieldOfView: ED,
               needsRender: !0
             }
-          }(mm, Bx.current.fieldOfView)
-        } catch (Qm) {
-          return console.error("Failed to start the 3D heatmap", Qm), void Fx(!0)
+          }(DD, LE.current.fieldOfView)
+        } catch (aD) {
+          return console.error("Failed to start the 3D heatmap", aD), void SE(!0)
         }
-        return Kx.current = xm, xm.engine.runRenderLoop((() => {
-          const mm = xm.camera;
-          mm.fov !== xm.targetFieldOfView && (mm.fov += (xm.targetFieldOfView - mm.fov) * (mm.fov > xm.targetFieldOfView ? .3 : .2), Math.abs(xm.targetFieldOfView - mm.fov) < 5e-4 && (mm.fov = xm.targetFieldOfView), xm.needsRender = !0), xm.needsRender && (xm.xx.render(), xm.needsRender = !xm.xx.isReady() || !xm.engine.areAllEffectsReady())
+        return IE.current = ED, ED.engine.runRenderLoop((() => {
+          const DD = ED.camera;
+          DD.fov !== ED.targetFieldOfView && (DD.fov += (ED.targetFieldOfView - DD.fov) * (DD.fov > ED.targetFieldOfView ? .3 : .2), Math.abs(ED.targetFieldOfView - DD.fov) < 5e-4 && (DD.fov = ED.targetFieldOfView), ED.needsRender = !0), ED.needsRender && (ED.Ny.render(), ED.needsRender = !ED.Ny.isReady() || !ED.engine.areAllEffectsReady())
         })), () => {
-          Kx.current = null, xm.engine.dispose()
+          IE.current = null, ED.engine.dispose()
         }
-      }), []), (0, am.useEffect)((() => {
-        const mm = cx.current;
-        if (!mm) return;
-        const xm = () => {
-            Px.current = !1, Vx(document.pointerLockElement === mm)
+      }), []), (0, cD.useEffect)((() => {
+        const DD = sE.current;
+        if (!DD) return;
+        const ED = () => {
+            eE.current = !1, FE(document.pointerLockElement === DD)
           },
-          Qm = () => {
-            Px.current && (Px.current = !1, ux(!1))
+          aD = () => {
+            eE.current && (eE.current = !1, VE(!1))
           },
-          am = xm => {
-            const Qm = !Bx.current.canLock && document.activeElement === mm && 0 !== (1 & xm.buttons);
-            if (document.pointerLockElement !== mm && !Qm) return;
-            const am = Bx.current.mouseSensitivity * km.f;
-            rx((mm => function(mm, xm, Qm) {
-              const am = 2 * Math.PI;
+          cD = ED => {
+            const aD = !LE.current.canLock && document.activeElement === DD && 0 !== (1 & ED.buttons);
+            if (document.pointerLockElement !== DD && !aD) return;
+            const cD = LE.current.mouseSensitivity * AD.h;
+            tE((DD => function(DD, ED, aD) {
+              const cD = 2 * Math.PI;
               return {
-                ...mm,
-                heading: ((mm.heading + xm) % am + am) % am,
-                pitch: Math.max(-Im, Math.min(Im, mm.pitch + Qm))
+                ...DD,
+                heading: ((DD.heading + ED) % cD + cD) % cD,
+                pitch: Math.max(-XD, Math.min(XD, DD.pitch + aD))
               }
-            }(null !== mm && void 0 !== mm ? mm : Bx.current.fittedView, xm.movementX * am, xm.movementY * am)))
+            }(null !== DD && void 0 !== DD ? DD : LE.current.fittedView, ED.movementX * cD, ED.movementY * cD)))
           };
-        return document.addEventListener("pointerlockchange", xm), document.addEventListener("pointerlockerror", Qm), document.addEventListener("pointermove", am), () => {
-          document.removeEventListener("pointerlockchange", xm), document.removeEventListener("pointerlockerror", Qm), document.removeEventListener("pointermove", am), document.pointerLockElement === mm && (0, Zm.b)()
+        return document.addEventListener("pointerlockchange", ED), document.addEventListener("pointerlockerror", aD), document.addEventListener("pointermove", cD), () => {
+          document.removeEventListener("pointerlockchange", ED), document.removeEventListener("pointerlockerror", aD), document.removeEventListener("pointermove", cD), document.pointerLockElement === DD && (0, MD.b)()
         }
-      }), []), (0, am.useEffect)((() => {
-        const mm = Kx.current;
-        null !== mm && 0 !== yx.width && 0 !== yx.height && (mm.engine.resize(), mm.needsRender = !0)
-      }), [yx.width, yx.height]), (0, am.useEffect)((() => {
-        const mm = Kx.current;
-        null !== mm && (mm.targetFieldOfView = Ux * (Zx ? Tm : 1))
-      }), [Ux, Zx]), (0, am.useEffect)((() => {
-        const mm = Kx.current;
-        null !== mm && function(mm, xm, Qm, am) {
-          const Xm = [],
-            Om = [],
-            nm = [],
-            gm = [];
-          for (let Ym = 0; Ym < xm.count; Ym++) {
-            const mm = xm.values[Ym],
-              cm = (0, Jm.t)(mm, Qm, am);
-            if (cm <= 0) continue;
-            const [Km, ym, em] = (0, Jm.l)((0, Jm.z)(mm, Qm)), Fm = cm >= 1;
-            (Fm ? Xm : nm).push(xm.positions[3 * Ym] + .5, xm.positions[3 * Ym + 1] + .5, xm.positions[3 * Ym + 2] + .5), (Fm ? Om : gm).push(Km / 255, ym / 255, em / 255, cm)
+      }), []), (0, cD.useEffect)((() => {
+        const DD = IE.current;
+        null !== DD && 0 !== uE.width && 0 !== uE.height && (DD.engine.resize(), DD.needsRender = !0)
+      }), [uE.width, uE.height]), (0, cD.useEffect)((() => {
+        const DD = IE.current;
+        null !== DD && (DD.targetFieldOfView = BE * (ME ? GD : 1))
+      }), [BE, ME]), (0, cD.useEffect)((() => {
+        const DD = IE.current;
+        null !== DD && function(DD, ED, aD, cD) {
+          const mD = [],
+            kD = [],
+            TD = [],
+            vD = [];
+          for (let nD = 0; nD < ED.count; nD++) {
+            const DD = ED.values[nD],
+              sD = (0, WD.y)(DD, aD, cD);
+            if (sD <= 0) continue;
+            const [ID, uD, yD] = (0, WD.n)((0, WD.L)(DD, aD)), SD = sD >= 1;
+            (SD ? mD : TD).push(ED.positions[3 * nD] + .5, ED.positions[3 * nD + 1] + .5, ED.positions[3 * nD + 2] + .5), (SD ? kD : vD).push(ID / 255, uD / 255, yD / 255, sD)
           }
-          Rm(mm.cells, Float32Array.from(Xm), Float32Array.from(Om), Om.length / 4), mm.translucent = {
-            wG: Float32Array.from(nm),
-            colours: Float32Array.from(gm),
-            count: gm.length / 4
-          }, mm.translucentSortedFrom = null, Hm(mm), mm.needsRender = !0
-        }(mm, hx, Qm, hm)
-      }), [hx, Qm, hm]), (0, am.useEffect)((() => {
-        const mm = Kx.current;
-        null !== mm && function(mm, xm) {
-          mm.chunkGridOrigin = xm, mm.chunkGridCentre = null, Cm(mm)
-        }(mm, Em.min)
-      }), [Em]), (0, am.useEffect)((() => {
-        const mm = Kx.current;
-        null !== mm && function(mm, xm, Qm) {
-          const am = [],
-            Xm = [];
-          if (null !== xm) {
+          ZD(DD.cells, Float32Array.from(mD), Float32Array.from(kD), kD.length / 4), DD.translucent = {
+            lK: Float32Array.from(TD),
+            colours: Float32Array.from(vD),
+            count: vD.length / 4
+          }, DD.translucentSortedFrom = null, OD(DD), DD.needsRender = !0
+        }(DD, qE, aD, qD)
+      }), [qE, aD, qD]), (0, cD.useEffect)((() => {
+        const DD = IE.current;
+        null !== DD && function(DD, ED) {
+          DD.chunkGridOrigin = ED, DD.chunkGridCentre = null, gD(DD)
+        }(DD, oD.min)
+      }), [oD]), (0, cD.useEffect)((() => {
+        const DD = IE.current;
+        null !== DD && function(DD, ED, aD) {
+          const cD = [],
+            mD = [];
+          if (null !== ED) {
             const {
-              positions: mm,
-              colours: Om,
-              count: nm
-            } = xm.surface;
-            for (let xm = 0; xm < nm; xm++) {
-              const nm = [mm[3 * xm], mm[3 * xm + 1], mm[3 * xm + 2]];
-              [0, 1, 2].every((mm => nm[mm] >= Qm.min[mm] - fm && nm[mm] <= Qm.max[mm] + fm)) && (am.push(nm[0] - Qm.min[0] + .5, nm[1] - Qm.min[1] + .5, nm[2] - Qm.min[2] + .5), Xm.push(Om[3 * xm] / 255, Om[3 * xm + 1] / 255, Om[3 * xm + 2] / 255, 1))
+              positions: DD,
+              colours: kD,
+              count: TD
+            } = ED.surface;
+            for (let ED = 0; ED < TD; ED++) {
+              const TD = [DD[3 * ED], DD[3 * ED + 1], DD[3 * ED + 2]];
+              [0, 1, 2].every((DD => TD[DD] >= aD.min[DD] - rD && TD[DD] <= aD.max[DD] + rD)) && (cD.push(TD[0] - aD.min[0] + .5, TD[1] - aD.min[1] + .5, TD[2] - aD.min[2] + .5), mD.push(kD[3 * ED] / 255, kD[3 * ED + 1] / 255, kD[3 * ED + 2] / 255, 1))
             }
           }
-          Rm(mm.schematicBlocks, Float32Array.from(am), Float32Array.from(Xm), Xm.length / 4), mm.needsRender = !0
-        }(mm, pm, Em)
-      }), [pm, Em]), (0, am.useEffect)((() => {
-        const mm = Kx.current;
-        null !== mm && null !== mm.chunkGrid && (mm.chunkGrid.isVisible = ox, mm.needsRender = !0)
-      }), [ox, Em]), (0, am.useEffect)((() => {
-        const mm = Kx.current;
-        null !== mm && function(mm, xm, Qm) {
+          ZD(DD.schematicBlocks, Float32Array.from(cD), Float32Array.from(mD), mD.length / 4), DD.needsRender = !0
+        }(DD, xD, oD)
+      }), [xD, oD]), (0, cD.useEffect)((() => {
+        const DD = IE.current;
+        null !== DD && null !== DD.chunkGrid && (DD.chunkGrid.isVisible = PE, DD.needsRender = !0)
+      }), [PE, oD]), (0, cD.useEffect)((() => {
+        const DD = IE.current;
+        null !== DD && function(DD, ED, aD) {
           const {
-            camera: am
-          } = mm;
-          am.position.set(xm.position[0], xm.position[1], xm.position[2]), am.rotation.set(xm.pitch, xm.heading, 0);
-          const Xm = (Um + 1) * bm.g.vy * Math.sqrt(3);
-          am.maxZ = Math.max(Xm, Math.hypot(...gx(xm.position, Yx(Ox({
+            camera: cD
+          } = DD;
+          cD.position.set(ED.position[0], ED.position[1], ED.position[2]), cD.rotation.set(ED.pitch, ED.heading, 0);
+          const mD = (BD + 1) * CD.f.Sy * Math.sqrt(3);
+          cD.maxZ = Math.max(mD, Math.hypot(...TE(ED.position, vE(mE({
             min: [0, 0, 0],
-            max: Qm
-          }), -1))) + 2 * Math.hypot(...Qm)), Cm(mm), Hm(mm), mm.needsRender = !0
-        }(mm, Ex, fx)
-      }), [Ex, fx]), (0, am.useEffect)((() => {
-        const mm = Kx.current;
-        null !== mm && (mm.targetOutline.isVisible = null !== px, null !== px && mm.targetOutline.position.set(px.x - dx[0] + .5, px.y - dx[1] + .5, px.z - dx[2] + .5), mm.needsRender = !0)
-      }), [px, dx]);
-      return (0, om.jsxs)("div", {
+            max: aD
+          }), -1))) + 2 * Math.hypot(...aD)), gD(DD), OD(DD), DD.needsRender = !0
+        }(DD, oE, rE)
+      }), [oE, rE]), (0, cD.useEffect)((() => {
+        const DD = IE.current;
+        null !== DD && (DD.targetOutline.isVisible = null !== xE, null !== xE && DD.targetOutline.position.set(xE.x - KE[0] + .5, xE.y - KE[1] + .5, xE.z - KE[2] + .5), DD.needsRender = !0)
+      }), [xE, KE]);
+      return (0, PD.jsxs)("div", {
         className: "StudioHeatmapMap StudioHeatmap3D",
-        ref: vx,
-        children: [(0, om.jsx)("canvas", {
+        ref: nE,
+        children: [(0, PD.jsx)("canvas", {
           className: "StudioHeatmapMapCanvas",
           "data-click-sound": "off",
-          ref: cx,
+          ref: sE,
           style: {
-            width: `${yx.width}px`,
-            height: `${yx.height}px`
+            width: `${uE.width}px`,
+            height: `${uE.height}px`
           },
           tabIndex: 0,
-          "aria-label": zm("3D heatmap"),
+          "aria-label": UD("3D heatmap"),
           onClick: () => {
-            const mm = cx.current;
-            if (null === mm) return;
-            if (mm.focus({
+            const DD = sE.current;
+            if (null === DD) return;
+            if (DD.focus({
                 preventScroll: !0
-              }), bx || !Dx) return;
-            const xm = mm.requestPointerLock();
-            xm instanceof Promise ? xm.catch((mm => {
-              mm instanceof DOMException && ("WrongDocumentError" === mm.name || "NotSupportedError" === mm.name) && ux(!1)
-            })) : Px.current = !0
+              }), CE || !jE) return;
+            const ED = DD.requestPointerLock();
+            ED instanceof Promise ? ED.catch((DD => {
+              DD instanceof DOMException && ("WrongDocumentError" === DD.name || "NotSupportedError" === DD.name) && VE(!1)
+            })) : eE.current = !0
           },
-          ...lx,
-          onKeyDown: mm => {
-            if (Ax && rm.has(mm.code)) return mm.preventDefault(), void(() => {
-              const mm = cx.current;
-              null !== mm && document.pointerLockElement === mm ? (0, Zm.b)() : null === mm || void 0 === mm || mm.blur()
+          ...iE,
+          onKeyDown: DD => {
+            if (wE && tD.has(DD.code)) return DD.preventDefault(), void(() => {
+              const DD = sE.current;
+              null !== DD && document.pointerLockElement === DD ? (0, MD.b)() : null === DD || void 0 === DD || DD.blur()
             })();
-            const xm = dm[mm.code];
-            return Ax && void 0 !== xm ? (mm.preventDefault(), void Mm(xm)) : Ax && (0, Am.e)("replayPlayPause", mm.code) && !(0, Am.e)("Zoom", mm.code) ? (mm.preventDefault(), void(mm.repeat || Wm())) : Ax && mm.code === sm ? (mm.preventDefault(), void im()) : Ax && mm.code === wm ? (mm.preventDefault(), void rx(null)) : Ax && mm.code === Nm ? (mm.preventDefault(), void Sx((mm => !mm))) : void lx.onKeyDown(mm)
+            const ED = KD[DD.code];
+            return wE && void 0 !== ED ? (DD.preventDefault(), void zD(ED)) : wE && (0, wD.d)("replayPlayPause", DD.code) && !(0, wD.d)("Zoom", DD.code) ? (DD.preventDefault(), void(DD.repeat || lD())) : wE && DD.code === HD ? (DD.preventDefault(), void fD()) : wE && DD.code === RD ? (DD.preventDefault(), void tE(null)) : wE && DD.code === JD ? (DD.preventDefault(), void NE((DD => !DD))) : void iE.onKeyDown(DD)
           },
           onFocus: () => {
-            Jx(!0)
+            WE(!0)
           },
           onBlur: () => {
-            Jx(!1), lx.onBlur()
+            WE(!1), iE.onBlur()
           }
-        }), ex && (0, om.jsx)("div", {
+        }), yE && (0, PD.jsx)("div", {
           className: "StudioHeatmap3DUnavailable SmallTextLight",
-          children: zm("3D view isn't available in this browser.")
-        }), Ax && (0, om.jsx)("div", {
+          children: UD("3D view isn't available in this browser.")
+        }), wE && (0, PD.jsx)("div", {
           className: "StudioHeatmap3DCrosshair"
-        }), (0, om.jsx)("div", {
+        }), (0, PD.jsx)("div", {
           className: "StudioHeatmap3DCoordinates SmallTextLight",
-          children: Ex.position.map(((mm, xm) => (mm + dx[xm]).toFixed(2))).join(" ")
-        }), ox && (0, om.jsx)(Lm, {
-          heading: Ex.heading,
-          pitch: Ex.pitch,
-          onViewFrom: mm => {
-            const xm = Yx(mm, -1),
-              Qm = 0 === xm[1] ? {
-                heading: Math.atan2(xm[0], xm[2]),
+          children: oE.position.map(((DD, ED) => (DD + KE[ED]).toFixed(2))).join(" ")
+        }), PE && (0, PD.jsx)(pD, {
+          heading: oE.heading,
+          pitch: oE.pitch,
+          onViewFrom: DD => {
+            const ED = vE(DD, -1),
+              aD = 0 === ED[1] ? {
+                heading: Math.atan2(ED[0], ED[2]),
                 pitch: 0
               } : {
-                heading: Ex.heading,
-                pitch: xm[1] < 0 ? Im : -Im
+                heading: oE.heading,
+                pitch: ED[1] < 0 ? XD : -XD
               };
-            rx(ax(wx, Nx, Ux, Qm))
+            tE(aE(RE, JE, BE, aD))
           },
-          onTurn: (mm, xm) => {
-            rx((Qm => function(mm, xm, Qm, am) {
-              return Xx(mm, xm, {
-                heading: mm.heading + Qm * jm,
-                pitch: Math.max(-Im, Math.min(Im, mm.pitch + am * jm))
+          onTurn: (DD, ED) => {
+            tE((aD => function(DD, ED, aD, cD) {
+              return cE(DD, ED, {
+                heading: DD.heading + aD * hD,
+                pitch: Math.max(-XD, Math.min(XD, DD.pitch + cD * hD))
               })
-            }(null !== Qm && void 0 !== Qm ? Qm : Bx.current.fittedView, Ox(wx), mm, xm)))
+            }(null !== aD && void 0 !== aD ? aD : LE.current.fittedView, mE(RE), DD, ED)))
           },
           onFlip: () => {
-            rx((mm => function(mm, xm) {
-              return Xx(mm, xm, {
-                heading: mm.heading + Math.PI,
-                pitch: -mm.pitch
+            tE((DD => function(DD, ED) {
+              return cE(DD, ED, {
+                heading: DD.heading + Math.PI,
+                pitch: -DD.pitch
               })
-            }(null !== mm && void 0 !== mm ? mm : Bx.current.fittedView, Ox(wx))))
+            }(null !== DD && void 0 !== DD ? DD : LE.current.fittedView, mE(RE))))
           }
-        }), null !== px && (0, om.jsx)("div", {
+        }), null !== xE && (0, PD.jsx)("div", {
           className: "StudioHeatmapMapReadout SmallTextLight",
-          children: null === qm ? zm("studio:heatmapBlockReadout", {
-            x: px.x,
-            y: px.y,
-            z: px.z,
-            count: (0, Fm.E)(px.value)
-          }) : qm(px.x, px.y, px.z, px.value)
-        }), (0, om.jsxs)("div", {
+          children: null === YD ? UD("studio:heatmapBlockReadout", {
+            x: xE.x,
+            y: xE.y,
+            z: xE.z,
+            count: (0, SD.I)(xE.value)
+          }) : YD(xE.x, xE.y, xE.z, xE.value)
+        }), (0, PD.jsxs)("div", {
           className: "StudioHeatmapMapControls",
-          children: [lm, (0, om.jsx)(Pm._, {
-            active: null === Tx,
+          children: [iD, (0, PD.jsx)(eD.Y, {
+            active: null === GE,
             onClick: () => {
-              rx(null)
+              tE(null)
             },
-            children: (0, om.jsx)(tm.d, {
+            children: (0, PD.jsx)(bD.e, {
               name: "eye"
             })
           })]
@@ -448,330 +448,330 @@ export const modules = {
       })
     }
 
-    function Lm(mm) {
+    function pD(DD) {
       let {
-        heading: xm,
-        pitch: Qm,
-        onViewFrom: Xm,
-        onTurn: Om,
-        onFlip: nm
-      } = mm;
+        heading: ED,
+        pitch: aD,
+        onViewFrom: mD,
+        onTurn: kD,
+        onFlip: TD
+      } = DD;
       const {
-        t: gm
-      } = (0, Vm.A)(), Ym = (0, am.useRef)(null), cm = xx({
-        heading: xm,
-        pitch: Qm
-      }), Km = Qx(xm), ym = cx(cm, Km), em = Mm + im + 2, Fm = lm.flatMap((mm => [1, -1].map((xm => {
-        const Qm = Yx(mm.direction, xm);
+        t: vD
+      } = (0, FD.H)(), nD = (0, cD.useRef)(null), sD = DE({
+        heading: ED,
+        pitch: aD
+      }), ID = EE(ED), uD = sE(sD, ID), yD = zD + fD + 2, SD = iD.flatMap((DD => [1, -1].map((ED => {
+        const aD = vE(DD.direction, ED);
         return {
-          ...mm,
-          sign: xm,
-          direction: Qm,
-          endX: em + vx(Qm, Km) * Mm,
-          endY: em - vx(Qm, ym) * Mm,
-          depth: vx(Qm, cm)
+          ...DD,
+          sign: ED,
+          direction: aD,
+          endX: yD + nE(aD, ID) * zD,
+          endY: yD - nE(aD, uD) * zD,
+          depth: nE(aD, sD)
         }
-      })))).sort(((mm, xm) => xm.depth - mm.depth));
-      return (0, om.jsxs)("svg", {
+      })))).sort(((DD, ED) => ED.depth - DD.depth));
+      return (0, PD.jsxs)("svg", {
         className: "StudioHeatmap3DGizmo",
-        width: 2 * em,
-        height: 2 * em,
+        width: 2 * yD,
+        height: 2 * yD,
         "aria-hidden": !0,
-        onPointerDown: mm => {
-          var xm, Qm;
-          mm.currentTarget.setPointerCapture(mm.pointerId);
-          const am = mm.target,
-            Xm = am.getAttribute("data-end");
-          Ym.current = {
-            pointerId: mm.pointerId,
-            x: mm.clientX,
-            y: mm.clientY,
+        onPointerDown: DD => {
+          var ED, aD;
+          DD.currentTarget.setPointerCapture(DD.pointerId);
+          const cD = DD.target,
+            mD = cD.getAttribute("data-end");
+          nD.current = {
+            pointerId: DD.pointerId,
+            x: DD.clientX,
+            y: DD.clientY,
             travel: 0,
-            side: null === Xm ? null : null !== (xm = null === (Qm = Fm[Number(Xm)]) || void 0 === Qm ? void 0 : Qm.direction) && void 0 !== xm ? xm : null,
-            isOnMiddle: am.hasAttribute("data-middle")
+            side: null === mD ? null : null !== (ED = null === (aD = SD[Number(mD)]) || void 0 === aD ? void 0 : aD.direction) && void 0 !== ED ? ED : null,
+            isOnMiddle: cD.hasAttribute("data-middle")
           }
         },
-        onPointerMove: mm => {
-          const xm = Ym.current;
-          if (null === xm || xm.pointerId !== mm.pointerId) return;
-          const Qm = mm.clientX - xm.x,
-            am = mm.clientY - xm.y;
-          xm.x = mm.clientX, xm.y = mm.clientY, xm.travel += Math.abs(Qm) + Math.abs(am), xm.travel >= qm && Om(Qm, am)
+        onPointerMove: DD => {
+          const ED = nD.current;
+          if (null === ED || ED.pointerId !== DD.pointerId) return;
+          const aD = DD.clientX - ED.x,
+            cD = DD.clientY - ED.y;
+          ED.x = DD.clientX, ED.y = DD.clientY, ED.travel += Math.abs(aD) + Math.abs(cD), ED.travel >= YD && kD(aD, cD)
         },
-        onPointerUp: mm => {
-          const xm = Ym.current;
-          Ym.current = null, null === xm || xm.pointerId !== mm.pointerId || xm.travel >= qm || (null !== xm.side ? Xm(xm.side) : xm.isOnMiddle && nm())
+        onPointerUp: DD => {
+          const ED = nD.current;
+          nD.current = null, null === ED || ED.pointerId !== DD.pointerId || ED.travel >= YD || (null !== ED.side ? mD(ED.side) : ED.isOnMiddle && TD())
         },
         onPointerCancel: () => {
-          Ym.current = null
+          nD.current = null
         },
-        children: [Fm.map(((mm, xm) => {
-          const Qm = mm.sign > 0;
-          return (0, om.jsxs)("g", {
-            children: [(0, om.jsx)("line", {
-              x1: em,
-              y1: em,
-              x2: mm.endX,
-              y2: mm.endY,
-              stroke: mm.colour,
-              strokeOpacity: Qm ? 1 : .5,
+        children: [SD.map(((DD, ED) => {
+          const aD = DD.sign > 0;
+          return (0, PD.jsxs)("g", {
+            children: [(0, PD.jsx)("line", {
+              x1: yD,
+              y1: yD,
+              x2: DD.endX,
+              y2: DD.endY,
+              stroke: DD.colour,
+              strokeOpacity: aD ? 1 : .5,
               strokeWidth: 2,
               strokeLinecap: "round"
-            }), (0, om.jsx)("circle", {
+            }), (0, PD.jsx)("circle", {
               className: "StudioHeatmap3DGizmoEnd",
-              "data-end": xm,
-              cx: mm.endX,
-              cy: mm.endY,
-              r: Qm ? im : im - 1,
-              fill: mm.colour,
-              fillOpacity: Qm ? 1 : .3,
-              stroke: mm.colour,
-              strokeWidth: Qm ? 0 : 1.5,
-              children: (0, om.jsx)("title", {
-                children: `${gm("View from")} ${Qm?"+":"\u2212"}${mm.name}`
+              "data-end": ED,
+              cx: DD.endX,
+              cy: DD.endY,
+              r: aD ? fD : fD - 1,
+              fill: DD.colour,
+              fillOpacity: aD ? 1 : .3,
+              stroke: DD.colour,
+              strokeWidth: aD ? 0 : 1.5,
+              children: (0, PD.jsx)("title", {
+                children: `${vD("View from")} ${aD?"+":"\u2212"}${DD.name}`
               })
-            }), Qm && (0, om.jsx)("text", {
+            }), aD && (0, PD.jsx)("text", {
               pointerEvents: "none",
-              x: mm.endX,
-              y: mm.endY,
+              x: DD.endX,
+              y: DD.endY,
               fill: "#151515",
               fontSize: 9,
               fontWeight: "bold",
               textAnchor: "middle",
               dominantBaseline: "central",
-              children: mm.name
+              children: DD.name
             })]
-          }, `${Qm?"+":"-"}${mm.name}`)
-        })), (0, om.jsx)("circle", {
+          }, `${aD?"+":"-"}${DD.name}`)
+        })), (0, PD.jsx)("circle", {
           className: "StudioHeatmap3DGizmoEnd",
           "data-middle": !0,
-          cx: em,
-          cy: em,
-          r: Wm,
+          cx: yD,
+          cy: yD,
+          r: lD,
           fill: "#d0d0d0",
           fillOpacity: .85,
-          children: (0, om.jsx)("title", {
-            children: gm("View from the opposite side")
+          children: (0, PD.jsx)("title", {
+            children: vD("View from the opposite side")
           })
         })]
       })
     }
 
-    function Cm(mm) {
-      var xm, Qm, am;
+    function gD(DD) {
+      var ED, aD, cD;
       const {
-        chunkGridOrigin: Xm,
-        camera: Om
-      } = mm;
-      if (null === Xm) return;
-      const nm = [Om.position.x, Om.position.y, Om.position.z],
-        gm = [0, 2].map((mm => Math.floor((nm[mm] + Xm[mm]) / bm.g.vy))),
-        Ym = mm.chunkGridCentre;
-      if (null !== Ym && Ym.every(((mm, xm) => mm === gm[xm]))) return;
-      const ym = null === (xm = null === (Qm = mm.chunkGrid) || void 0 === Qm ? void 0 : Qm.isVisible) || void 0 === xm || xm;
-      null === (am = mm.chunkGrid) || void 0 === am || am.dispose();
-      const [Fm, Vm] = [0, 2].map(((mm, xm) => {
-        const Qm = [];
-        for (let am = gm[xm] - Um; am <= gm[xm] + Um + 1; am++) Qm.push(am * bm.g.vy - Xm[mm]);
-        return Qm
-      })), Dm = -Xm[1], um = [];
-      for (const cm of Vm) um.push([new Km.c(Fm[0], Dm, cm), new Km.c(Fm[Fm.length - 1], Dm, cm)]);
-      for (const cm of Fm) um.push([new Km.c(cm, Dm, Vm[0]), new Km.c(cm, Dm, Vm[Vm.length - 1])]);
-      const Pm = (0, em.b)("Heatmap3DChunkGrid", {
-        lines: um
-      }, mm.xx);
-      Pm.color = new cm.e(.45, .6, .78), Pm.mw = !1, Pm.isVisible = ym, mm.chunkGrid = Pm, mm.chunkGridCentre = gm, mm.needsRender = !0
+        chunkGridOrigin: mD,
+        camera: kD
+      } = DD;
+      if (null === mD) return;
+      const TD = [kD.position.x, kD.position.y, kD.position.z],
+        vD = [0, 2].map((DD => Math.floor((TD[DD] + mD[DD]) / CD.f.Sy))),
+        nD = DD.chunkGridCentre;
+      if (null !== nD && nD.every(((DD, ED) => DD === vD[ED]))) return;
+      const uD = null === (ED = null === (aD = DD.chunkGrid) || void 0 === aD ? void 0 : aD.isVisible) || void 0 === ED || ED;
+      null === (cD = DD.chunkGrid) || void 0 === cD || cD.dispose();
+      const [SD, FD] = [0, 2].map(((DD, ED) => {
+        const aD = [];
+        for (let cD = vD[ED] - BD; cD <= vD[ED] + BD + 1; cD++) aD.push(cD * CD.f.Sy - mD[DD]);
+        return aD
+      })), jD = -mD[1], VD = [];
+      for (const sD of FD) VD.push([new ID.b(SD[0], jD, sD), new ID.b(SD[SD.length - 1], jD, sD)]);
+      for (const sD of SD) VD.push([new ID.b(sD, jD, FD[0]), new ID.b(sD, jD, FD[FD.length - 1])]);
+      const eD = (0, yD.d)("Heatmap3DChunkGrid", {
+        lines: VD
+      }, DD.Ny);
+      eD.color = new sD.e(.45, .6, .78), eD.KJ = !1, eD.isVisible = uD, DD.chunkGrid = eD, DD.chunkGridCentre = vD, DD.needsRender = !0
     }
 
-    function Rm(mm, xm, Qm, am) {
-      mm.Mw("matrix", function(mm, xm) {
-        const Qm = new Float32Array(16 * xm);
-        for (let am = 0; am < xm; am++) {
-          const xm = 16 * am;
-          Qm[xm] = 1, Qm[xm + 5] = 1, Qm[xm + 10] = 1, Qm[xm + 12] = mm[3 * am], Qm[xm + 13] = mm[3 * am + 1], Qm[xm + 14] = mm[3 * am + 2], Qm[xm + 15] = 1
+    function ZD(DD, ED, aD, cD) {
+      DD.QJ("matrix", function(DD, ED) {
+        const aD = new Float32Array(16 * ED);
+        for (let cD = 0; cD < ED; cD++) {
+          const ED = 16 * cD;
+          aD[ED] = 1, aD[ED + 5] = 1, aD[ED + 10] = 1, aD[ED + 12] = DD[3 * cD], aD[ED + 13] = DD[3 * cD + 1], aD[ED + 14] = DD[3 * cD + 2], aD[ED + 15] = 1
         }
-        return Qm
-      }(xm, am), 16, !0), mm.Mw("color", Qm, 4, !0), mm.isVisible = am > 0
+        return aD
+      }(ED, cD), 16, !0), DD.QJ("color", aD, 4, !0), DD.isVisible = cD > 0
     }
 
-    function Hm(mm) {
+    function OD(DD) {
       const {
-        camera: xm,
-        translucent: Qm
-      } = mm, am = [xm.position.x, xm.position.y, xm.position.z], Xm = mm.translucentSortedFrom;
-      if (null !== Xm && Math.hypot(am[0] - Xm[0], am[1] - Xm[1], am[2] - Xm[2]) < hm) return;
-      mm.translucentSortedFrom = am;
-      const Om = new Float64Array(Qm.count),
-        nm = new Uint32Array(Qm.count);
-      for (let cm = 0; cm < Qm.count; cm++) {
-        const mm = Qm.wG[3 * cm] - am[0],
-          xm = Qm.wG[3 * cm + 1] - am[1],
-          Xm = Qm.wG[3 * cm + 2] - am[2];
-        Om[cm] = mm * mm + xm * xm + Xm * Xm, nm[cm] = cm
+        camera: ED,
+        translucent: aD
+      } = DD, cD = [ED.position.x, ED.position.y, ED.position.z], mD = DD.translucentSortedFrom;
+      if (null !== mD && Math.hypot(cD[0] - mD[0], cD[1] - mD[1], cD[2] - mD[2]) < qD) return;
+      DD.translucentSortedFrom = cD;
+      const kD = new Float64Array(aD.count),
+        TD = new Uint32Array(aD.count);
+      for (let sD = 0; sD < aD.count; sD++) {
+        const DD = aD.lK[3 * sD] - cD[0],
+          ED = aD.lK[3 * sD + 1] - cD[1],
+          mD = aD.lK[3 * sD + 2] - cD[2];
+        kD[sD] = DD * DD + ED * ED + mD * mD, TD[sD] = sD
       }
-      nm.sort(((mm, xm) => Om[xm] - Om[mm]));
-      const gm = new Float32Array(3 * Qm.count),
-        Ym = new Float32Array(4 * Qm.count);
-      nm.forEach(((mm, xm) => {
-        gm.set(Qm.wG.subarray(3 * mm, 3 * mm + 3), 3 * xm), Ym.set(Qm.colours.subarray(4 * mm, 4 * mm + 4), 4 * xm)
-      })), Rm(mm.translucentCells, gm, Ym, Qm.count), mm.needsRender = !0
+      TD.sort(((DD, ED) => kD[ED] - kD[DD]));
+      const vD = new Float32Array(3 * aD.count),
+        nD = new Float32Array(4 * aD.count);
+      TD.forEach(((DD, ED) => {
+        vD.set(aD.lK.subarray(3 * DD, 3 * DD + 3), 3 * ED), nD.set(aD.colours.subarray(4 * DD, 4 * DD + 4), 4 * ED)
+      })), ZD(DD.translucentCells, vD, nD, aD.count), DD.needsRender = !0
     }
 
-    function mx(mm, xm) {
-      const Qm = (Qm, am, Xm) => new Km.c(0 === Qm ? mm[0] : xm[0], 0 === am ? mm[1] : xm[1], 0 === Xm ? mm[2] : xm[2]),
-        am = [];
-      for (const Xm of [0, 1])
-        for (const mm of [0, 1]) am.push([Qm(0, Xm, mm), Qm(1, Xm, mm)], [Qm(Xm, 0, mm), Qm(Xm, 1, mm)], [Qm(Xm, mm, 0), Qm(Xm, mm, 1)]);
-      return am
+    function dD(DD, ED) {
+      const aD = (aD, cD, mD) => new ID.b(0 === aD ? DD[0] : ED[0], 0 === cD ? DD[1] : ED[1], 0 === mD ? DD[2] : ED[2]),
+        cD = [];
+      for (const mD of [0, 1])
+        for (const DD of [0, 1]) cD.push([aD(0, mD, DD), aD(1, mD, DD)], [aD(mD, 0, DD), aD(mD, 1, DD)], [aD(mD, DD, 0), aD(mD, DD, 1)]);
+      return cD
     }
 
-    function xx(mm) {
-      return [Math.sin(mm.heading) * Math.cos(mm.pitch), -Math.sin(mm.pitch), Math.cos(mm.heading) * Math.cos(mm.pitch)]
+    function DE(DD) {
+      return [Math.sin(DD.heading) * Math.cos(DD.pitch), -Math.sin(DD.pitch), Math.cos(DD.heading) * Math.cos(DD.pitch)]
     }
 
-    function Qx(mm) {
-      return [Math.cos(mm), 0, -Math.sin(mm)]
+    function EE(DD) {
+      return [Math.cos(DD), 0, -Math.sin(DD)]
     }
 
-    function ax(mm, xm, Qm) {
-      let am = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {
-        heading: Em,
-        pitch: Bm
+    function aE(DD, ED, aD) {
+      let cD = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {
+        heading: oD,
+        pitch: LD
       };
-      const Xm = [mm.max[0] - mm.min[0], mm.max[1] - mm.min[1], mm.max[2] - mm.min[2]],
-        Om = xx(am),
-        nm = Qx(am.heading),
-        gm = cx(Om, nm),
-        Ym = Math.tan(Qm / 2),
-        cm = Ym * xm;
-      let Km = 1;
-      for (const ym of [-Xm[0] / 2, Xm[0] / 2])
-        for (const mm of [-Xm[1] / 2, Xm[1] / 2])
-          for (const xm of [-Xm[2] / 2, Xm[2] / 2]) {
-            const Qm = [ym, mm, xm],
-              am = vx(Qm, Om);
-            Km = Math.max(Km, Math.abs(vx(Qm, nm)) / cm - am, Math.abs(vx(Qm, gm)) / Ym - am)
+      const mD = [DD.max[0] - DD.min[0], DD.max[1] - DD.min[1], DD.max[2] - DD.min[2]],
+        kD = DE(cD),
+        TD = EE(cD.heading),
+        vD = sE(kD, TD),
+        nD = Math.tan(aD / 2),
+        sD = nD * ED;
+      let ID = 1;
+      for (const uD of [-mD[0] / 2, mD[0] / 2])
+        for (const DD of [-mD[1] / 2, mD[1] / 2])
+          for (const ED of [-mD[2] / 2, mD[2] / 2]) {
+            const aD = [uD, DD, ED],
+              cD = nE(aD, kD);
+            ID = Math.max(ID, Math.abs(nE(aD, TD)) / sD - cD, Math.abs(nE(aD, vD)) / nD - cD)
           }
       return {
-        position: gx([mm.min[0] + Xm[0] / 2, mm.min[1] + Xm[1] / 2, mm.min[2] + Xm[2] / 2], Yx(Om, -Km * pm)),
-        heading: am.heading,
-        pitch: am.pitch
+        position: TE([DD.min[0] + mD[0] / 2, DD.min[1] + mD[1] / 2, DD.min[2] + mD[2] / 2], vE(kD, -ID * xD)),
+        heading: cD.heading,
+        pitch: cD.pitch
       }
     }
 
-    function Xx(mm, xm, Qm) {
-      const am = nx(mm),
-        Xm = nx(Qm),
-        Om = gx(mm.position, Yx(xm, -1)),
-        nm = [0, 1, 2].reduce(((mm, xm) => gx(mm, Yx(Xm[xm], vx(Om, am[xm])))), [0, 0, 0]);
+    function cE(DD, ED, aD) {
+      const cD = kE(DD),
+        mD = kE(aD),
+        kD = TE(DD.position, vE(ED, -1)),
+        TD = [0, 1, 2].reduce(((DD, ED) => TE(DD, vE(mD[ED], nE(kD, cD[ED])))), [0, 0, 0]);
       return {
-        position: gx(xm, nm),
-        heading: Qm.heading,
-        pitch: Qm.pitch
+        position: TE(ED, TD),
+        heading: aD.heading,
+        pitch: aD.pitch
       }
     }
 
-    function Ox(mm) {
-      return Yx(gx(mm.min, mm.max), .5)
+    function mE(DD) {
+      return vE(TE(DD.min, DD.max), .5)
     }
 
-    function nx(mm) {
-      const xm = xx(mm),
-        Qm = Qx(mm.heading);
-      return [xm, Qm, cx(xm, Qm)]
+    function kE(DD) {
+      const ED = DE(DD),
+        aD = EE(DD.heading);
+      return [ED, aD, sE(ED, aD)]
     }
 
-    function gx(mm, xm) {
-      return [mm[0] + xm[0], mm[1] + xm[1], mm[2] + xm[2]]
+    function TE(DD, ED) {
+      return [DD[0] + ED[0], DD[1] + ED[1], DD[2] + ED[2]]
     }
 
-    function Yx(mm, xm) {
-      return [mm[0] * xm, mm[1] * xm, mm[2] * xm]
+    function vE(DD, ED) {
+      return [DD[0] * ED, DD[1] * ED, DD[2] * ED]
     }
 
-    function vx(mm, xm) {
-      return mm[0] * xm[0] + mm[1] * xm[1] + mm[2] * xm[2]
+    function nE(DD, ED) {
+      return DD[0] * ED[0] + DD[1] * ED[1] + DD[2] * ED[2]
     }
 
-    function cx(mm, xm) {
-      return [mm[1] * xm[2] - mm[2] * xm[1], mm[2] * xm[0] - mm[0] * xm[2], mm[0] * xm[1] - mm[1] * xm[0]]
-    }
-  },
-  42797: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => am,
-      f: () => Xm,
-      i: () => em,
-      l: () => ym,
-      m: () => gm,
-      n: () => bm,
-      o: () => Vm,
-      r: () => cm,
-      v: () => Ym,
-      z: () => Km
-    });
-    const am = Math.PI / 2 - .001,
-      Xm = .0066 * Math.PI / 180,
-      Om = 2 * Math.PI,
-      nm = 1e-9;
-
-    function gm(mm, xm) {
-      xm.heading = mm.heading, xm.pitch = mm.pitch
-    }
-
-    function Ym(mm, xm) {
-      const Qm = xm - mm;
-      return Qm - Om * Math.floor((Qm + Math.PI) / Om)
-    }
-
-    function cm(mm) {
-      if (!Number.isFinite(mm)) return mm;
-      const xm = mm - Om * Math.floor(mm / Om);
-      return xm < Om ? xm : 0
-    }
-
-    function Km(mm, xm) {
-      return mm + Ym(mm, xm)
-    }
-
-    function ym(mm) {
-      return Math.max(-am, Math.min(am, mm))
-    }
-
-    function em(mm, xm, Qm) {
-      const am = Math.cos(xm);
-      return Qm[0] = am * Math.sin(mm), Qm[1] = -Math.sin(xm), Qm[2] = am * Math.cos(mm), Qm
-    }
-
-    function Fm(mm, xm, Qm, am) {
-      const Xm = Math.sqrt(mm * mm + Qm * Qm);
-      return Xm < nm && Math.abs(xm) < nm || (Xm >= nm && (am.heading = Math.atan2(mm, Qm)), am.pitch = ym(Math.atan2(-xm, Xm) + 0)), am
-    }
-
-    function bm(mm, xm) {
-      return Fm(mm[0], mm[1], mm[2], xm)
-    }
-
-    function Vm(mm, xm, Qm) {
-      return Fm(xm[0] - mm[0], xm[1] - mm[1], xm[2] - mm[2], Qm)
+    function sE(DD, ED) {
+      return [DD[1] * ED[2] - DD[2] * ED[1], DD[2] * ED[0] - DD[0] * ED[2], DD[0] * ED[1] - DD[1] * ED[0]]
     }
   },
-  44272: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => nm
+  43152: (DD, ED, aD) => {
+    aD.d(ED, {
+      A: () => nD,
+      B: () => ID,
+      d: () => cD,
+      h: () => mD,
+      i: () => yD,
+      k: () => uD,
+      o: () => vD,
+      r: () => CD,
+      v: () => FD,
+      w: () => sD
     });
-    var am = Qm(5031),
-      Xm = Qm(5038);
+    const cD = Math.PI / 2 - .001,
+      mD = .0066 * Math.PI / 180,
+      kD = 2 * Math.PI,
+      TD = 1e-9;
 
-    function Om() {
+    function vD(DD, ED) {
+      ED.heading = DD.heading, ED.pitch = DD.pitch
+    }
+
+    function nD(DD, ED) {
+      const aD = ED - DD;
+      return aD - kD * Math.floor((aD + Math.PI) / kD)
+    }
+
+    function sD(DD) {
+      if (!Number.isFinite(DD)) return DD;
+      const ED = DD - kD * Math.floor(DD / kD);
+      return ED < kD ? ED : 0
+    }
+
+    function ID(DD, ED) {
+      return DD + nD(DD, ED)
+    }
+
+    function uD(DD) {
+      return Math.max(-cD, Math.min(cD, DD))
+    }
+
+    function yD(DD, ED, aD) {
+      const cD = Math.cos(ED);
+      return aD[0] = cD * Math.sin(DD), aD[1] = -Math.sin(ED), aD[2] = cD * Math.cos(DD), aD
+    }
+
+    function SD(DD, ED, aD, cD) {
+      const mD = Math.sqrt(DD * DD + aD * aD);
+      return mD < TD && Math.abs(ED) < TD || (mD >= TD && (cD.heading = Math.atan2(DD, aD)), cD.pitch = uD(Math.atan2(-ED, mD) + 0)), cD
+    }
+
+    function CD(DD, ED) {
+      return SD(DD[0], DD[1], DD[2], ED)
+    }
+
+    function FD(DD, ED, aD) {
+      return SD(ED[0] - DD[0], ED[1] - DD[1], ED[2] - DD[2], aD)
+    }
+  },
+  44643: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => TD
+    });
+    var cD = aD(4936),
+      mD = aD(4945);
+
+    function kD() {
       document.pointerLockElement && document.exitPointerLock()
     }
 
-    function nm() {
-      let mm = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Om;
-      (0, Xm.q)(am.i.PointerLock, am.j.Releasing, 0, 0, 0), mm()
+    function TD() {
+      let DD = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : kD;
+      (0, mD.u)(cD.g.PointerLock, cD.i.Releasing, 0, 0, 0), DD()
     }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

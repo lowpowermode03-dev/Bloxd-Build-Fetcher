@@ -1,291 +1,291 @@
 export const id = 287;
 export const ids = [287];
 export const modules = {
-  39498: function(mm) {
-    var xm;
-    "undefined" !== typeof self && self, xm = function() {
-      return function(mm) {
-        var xm = {};
+  39811: function(DD) {
+    var ED;
+    "undefined" !== typeof self && self, ED = function() {
+      return function(DD) {
+        var ED = {};
 
-        function Qm(am) {
-          if (xm[am]) return xm[am].exports;
-          var Xm = xm[am] = {
-            i: am,
+        function aD(cD) {
+          if (ED[cD]) return ED[cD].exports;
+          var mD = ED[cD] = {
+            i: cD,
             l: !1,
             exports: {}
           };
-          return mm[am].call(Xm.exports, Xm, Xm.exports, Qm), Xm.l = !0, Xm.exports
+          return DD[cD].call(mD.exports, mD, mD.exports, aD), mD.l = !0, mD.exports
         }
-        return Qm.m = mm, Qm.c = xm, Qm.d = function(mm, xm, am) {
-          Qm.o(mm, xm) || Object.defineProperty(mm, xm, {
+        return aD.m = DD, aD.c = ED, aD.d = function(DD, ED, cD) {
+          aD.o(DD, ED) || Object.defineProperty(DD, ED, {
             configurable: !1,
             enumerable: !0,
-            get: am
+            get: cD
           })
-        }, Qm.n = function(mm) {
-          var xm = mm && mm.__esModule ? function() {
-            return mm.default
+        }, aD.n = function(DD) {
+          var ED = DD && DD.__esModule ? function() {
+            return DD.default
           } : function() {
-            return mm
+            return DD
           };
-          return Qm.d(xm, "a", xm), xm
-        }, Qm.o = function(mm, xm) {
-          return Object.prototype.hasOwnProperty.call(mm, xm)
-        }, Qm.p = "", Qm(Qm.s = 3)
-      }([function(mm, xm, Qm) {
-        Object.defineProperty(xm, "__esModule", {
+          return aD.d(ED, "a", ED), ED
+        }, aD.o = function(DD, ED) {
+          return Object.prototype.hasOwnProperty.call(DD, ED)
+        }, aD.p = "", aD(aD.s = 3)
+      }([function(DD, ED, aD) {
+        Object.defineProperty(ED, "__esModule", {
           value: !0
         });
-        var am = function() {
-          function mm(mm, xm) {
-            this.width = xm, this.height = mm.length / xm, this.data = mm
+        var cD = function() {
+          function DD(DD, ED) {
+            this.width = ED, this.height = DD.length / ED, this.data = DD
           }
-          return mm.createEmpty = function(xm, Qm) {
-            return new mm(new Uint8ClampedArray(xm * Qm), xm)
-          }, mm.prototype.get = function(mm, xm) {
-            return !(mm < 0 || mm >= this.width || xm < 0 || xm >= this.height) && !!this.data[xm * this.width + mm]
-          }, mm.prototype.set = function(mm, xm, Qm) {
-            this.data[xm * this.width + mm] = Qm ? 1 : 0
-          }, mm.prototype.setRegion = function(mm, xm, Qm, am, Xm) {
-            for (var Om = xm; Om < xm + am; Om++)
-              for (var nm = mm; nm < mm + Qm; nm++) this.set(nm, Om, !!Xm)
-          }, mm
+          return DD.createEmpty = function(ED, aD) {
+            return new DD(new Uint8ClampedArray(ED * aD), ED)
+          }, DD.prototype.get = function(DD, ED) {
+            return !(DD < 0 || DD >= this.width || ED < 0 || ED >= this.height) && !!this.data[ED * this.width + DD]
+          }, DD.prototype.set = function(DD, ED, aD) {
+            this.data[ED * this.width + DD] = aD ? 1 : 0
+          }, DD.prototype.setRegion = function(DD, ED, aD, cD, mD) {
+            for (var kD = ED; kD < ED + cD; kD++)
+              for (var TD = DD; TD < DD + aD; TD++) this.set(TD, kD, !!mD)
+          }, DD
         }();
-        xm.BitMatrix = am
-      }, function(mm, xm, Qm) {
-        Object.defineProperty(xm, "__esModule", {
+        ED.BitMatrix = cD
+      }, function(DD, ED, aD) {
+        Object.defineProperty(ED, "__esModule", {
           value: !0
         });
-        var am = Qm(2);
-        xm.addOrSubtractGF = function(mm, xm) {
-          return mm ^ xm
+        var cD = aD(2);
+        ED.addOrSubtractGF = function(DD, ED) {
+          return DD ^ ED
         };
-        var Xm = function() {
-          function mm(mm, xm, Qm) {
-            this.primitive = mm, this.size = xm, this.generatorBase = Qm, this.expTable = new Array(this.size), this.logTable = new Array(this.size);
-            for (var Xm = 1, Om = 0; Om < this.size; Om++) this.expTable[Om] = Xm, (Xm *= 2) >= this.size && (Xm = (Xm ^ this.primitive) & this.size - 1);
-            for (Om = 0; Om < this.size - 1; Om++) this.logTable[this.expTable[Om]] = Om;
-            this.zero = new am.default(this, Uint8ClampedArray.from([0])), this.one = new am.default(this, Uint8ClampedArray.from([1]))
+        var mD = function() {
+          function DD(DD, ED, aD) {
+            this.primitive = DD, this.size = ED, this.generatorBase = aD, this.expTable = new Array(this.size), this.logTable = new Array(this.size);
+            for (var mD = 1, kD = 0; kD < this.size; kD++) this.expTable[kD] = mD, (mD *= 2) >= this.size && (mD = (mD ^ this.primitive) & this.size - 1);
+            for (kD = 0; kD < this.size - 1; kD++) this.logTable[this.expTable[kD]] = kD;
+            this.zero = new cD.default(this, Uint8ClampedArray.from([0])), this.one = new cD.default(this, Uint8ClampedArray.from([1]))
           }
-          return mm.prototype.multiply = function(mm, xm) {
-            return 0 === mm || 0 === xm ? 0 : this.expTable[(this.logTable[mm] + this.logTable[xm]) % (this.size - 1)]
-          }, mm.prototype.inverse = function(mm) {
-            if (0 === mm) throw new Error("Can't invert 0");
-            return this.expTable[this.size - this.logTable[mm] - 1]
-          }, mm.prototype.buildMonomial = function(mm, xm) {
-            if (mm < 0) throw new Error("Invalid monomial degree less than 0");
-            if (0 === xm) return this.zero;
-            var Qm = new Uint8ClampedArray(mm + 1);
-            return Qm[0] = xm, new am.default(this, Qm)
-          }, mm.prototype.log = function(mm) {
-            if (0 === mm) throw new Error("Can't take log(0)");
-            return this.logTable[mm]
-          }, mm.prototype.exp = function(mm) {
-            return this.expTable[mm]
-          }, mm
+          return DD.prototype.multiply = function(DD, ED) {
+            return 0 === DD || 0 === ED ? 0 : this.expTable[(this.logTable[DD] + this.logTable[ED]) % (this.size - 1)]
+          }, DD.prototype.inverse = function(DD) {
+            if (0 === DD) throw new Error("Can't invert 0");
+            return this.expTable[this.size - this.logTable[DD] - 1]
+          }, DD.prototype.buildMonomial = function(DD, ED) {
+            if (DD < 0) throw new Error("Invalid monomial degree less than 0");
+            if (0 === ED) return this.zero;
+            var aD = new Uint8ClampedArray(DD + 1);
+            return aD[0] = ED, new cD.default(this, aD)
+          }, DD.prototype.log = function(DD) {
+            if (0 === DD) throw new Error("Can't take log(0)");
+            return this.logTable[DD]
+          }, DD.prototype.exp = function(DD) {
+            return this.expTable[DD]
+          }, DD
         }();
-        xm.default = Xm
-      }, function(mm, xm, Qm) {
-        Object.defineProperty(xm, "__esModule", {
+        ED.default = mD
+      }, function(DD, ED, aD) {
+        Object.defineProperty(ED, "__esModule", {
           value: !0
         });
-        var am = Qm(1),
-          Xm = function() {
-            function mm(mm, xm) {
-              if (0 === xm.length) throw new Error("No coefficients.");
-              this.field = mm;
-              var Qm = xm.length;
-              if (Qm > 1 && 0 === xm[0]) {
-                for (var am = 1; am < Qm && 0 === xm[am];) am++;
-                if (am === Qm) this.coefficients = mm.zero.coefficients;
+        var cD = aD(1),
+          mD = function() {
+            function DD(DD, ED) {
+              if (0 === ED.length) throw new Error("No coefficients.");
+              this.field = DD;
+              var aD = ED.length;
+              if (aD > 1 && 0 === ED[0]) {
+                for (var cD = 1; cD < aD && 0 === ED[cD];) cD++;
+                if (cD === aD) this.coefficients = DD.zero.coefficients;
                 else {
-                  this.coefficients = new Uint8ClampedArray(Qm - am);
-                  for (var Xm = 0; Xm < this.coefficients.length; Xm++) this.coefficients[Xm] = xm[am + Xm]
+                  this.coefficients = new Uint8ClampedArray(aD - cD);
+                  for (var mD = 0; mD < this.coefficients.length; mD++) this.coefficients[mD] = ED[cD + mD]
                 }
-              } else this.coefficients = xm
+              } else this.coefficients = ED
             }
-            return mm.prototype.degree = function() {
+            return DD.prototype.degree = function() {
               return this.coefficients.length - 1
-            }, mm.prototype.isZero = function() {
+            }, DD.prototype.isZero = function() {
               return 0 === this.coefficients[0]
-            }, mm.prototype.getCoefficient = function(mm) {
-              return this.coefficients[this.coefficients.length - 1 - mm]
-            }, mm.prototype.addOrSubtract = function(xm) {
-              var Qm;
-              if (this.isZero()) return xm;
-              if (xm.isZero()) return this;
-              var Xm = this.coefficients,
-                Om = xm.coefficients;
-              Xm.length > Om.length && (Xm = (Qm = [Om, Xm])[0], Om = Qm[1]);
-              for (var nm = new Uint8ClampedArray(Om.length), gm = Om.length - Xm.length, Ym = 0; Ym < gm; Ym++) nm[Ym] = Om[Ym];
-              for (Ym = gm; Ym < Om.length; Ym++) nm[Ym] = am.addOrSubtractGF(Xm[Ym - gm], Om[Ym]);
-              return new mm(this.field, nm)
-            }, mm.prototype.multiply = function(xm) {
-              if (0 === xm) return this.field.zero;
-              if (1 === xm) return this;
-              for (var Qm = this.coefficients.length, am = new Uint8ClampedArray(Qm), Xm = 0; Xm < Qm; Xm++) am[Xm] = this.field.multiply(this.coefficients[Xm], xm);
-              return new mm(this.field, am)
-            }, mm.prototype.multiplyPoly = function(xm) {
-              if (this.isZero() || xm.isZero()) return this.field.zero;
-              for (var Qm = this.coefficients, Xm = Qm.length, Om = xm.coefficients, nm = Om.length, gm = new Uint8ClampedArray(Xm + nm - 1), Ym = 0; Ym < Xm; Ym++)
-                for (var cm = Qm[Ym], Km = 0; Km < nm; Km++) gm[Ym + Km] = am.addOrSubtractGF(gm[Ym + Km], this.field.multiply(cm, Om[Km]));
-              return new mm(this.field, gm)
-            }, mm.prototype.multiplyByMonomial = function(xm, Qm) {
-              if (xm < 0) throw new Error("Invalid degree less than 0");
-              if (0 === Qm) return this.field.zero;
-              for (var am = this.coefficients.length, Xm = new Uint8ClampedArray(am + xm), Om = 0; Om < am; Om++) Xm[Om] = this.field.multiply(this.coefficients[Om], Qm);
-              return new mm(this.field, Xm)
-            }, mm.prototype.evaluateAt = function(mm) {
-              var xm = 0;
-              if (0 === mm) return this.getCoefficient(0);
-              var Qm = this.coefficients.length;
-              if (1 === mm) return this.coefficients.forEach((function(mm) {
-                xm = am.addOrSubtractGF(xm, mm)
-              })), xm;
-              xm = this.coefficients[0];
-              for (var Xm = 1; Xm < Qm; Xm++) xm = am.addOrSubtractGF(this.field.multiply(mm, xm), this.coefficients[Xm]);
-              return xm
-            }, mm
+            }, DD.prototype.getCoefficient = function(DD) {
+              return this.coefficients[this.coefficients.length - 1 - DD]
+            }, DD.prototype.addOrSubtract = function(ED) {
+              var aD;
+              if (this.isZero()) return ED;
+              if (ED.isZero()) return this;
+              var mD = this.coefficients,
+                kD = ED.coefficients;
+              mD.length > kD.length && (mD = (aD = [kD, mD])[0], kD = aD[1]);
+              for (var TD = new Uint8ClampedArray(kD.length), vD = kD.length - mD.length, nD = 0; nD < vD; nD++) TD[nD] = kD[nD];
+              for (nD = vD; nD < kD.length; nD++) TD[nD] = cD.addOrSubtractGF(mD[nD - vD], kD[nD]);
+              return new DD(this.field, TD)
+            }, DD.prototype.multiply = function(ED) {
+              if (0 === ED) return this.field.zero;
+              if (1 === ED) return this;
+              for (var aD = this.coefficients.length, cD = new Uint8ClampedArray(aD), mD = 0; mD < aD; mD++) cD[mD] = this.field.multiply(this.coefficients[mD], ED);
+              return new DD(this.field, cD)
+            }, DD.prototype.multiplyPoly = function(ED) {
+              if (this.isZero() || ED.isZero()) return this.field.zero;
+              for (var aD = this.coefficients, mD = aD.length, kD = ED.coefficients, TD = kD.length, vD = new Uint8ClampedArray(mD + TD - 1), nD = 0; nD < mD; nD++)
+                for (var sD = aD[nD], ID = 0; ID < TD; ID++) vD[nD + ID] = cD.addOrSubtractGF(vD[nD + ID], this.field.multiply(sD, kD[ID]));
+              return new DD(this.field, vD)
+            }, DD.prototype.multiplyByMonomial = function(ED, aD) {
+              if (ED < 0) throw new Error("Invalid degree less than 0");
+              if (0 === aD) return this.field.zero;
+              for (var cD = this.coefficients.length, mD = new Uint8ClampedArray(cD + ED), kD = 0; kD < cD; kD++) mD[kD] = this.field.multiply(this.coefficients[kD], aD);
+              return new DD(this.field, mD)
+            }, DD.prototype.evaluateAt = function(DD) {
+              var ED = 0;
+              if (0 === DD) return this.getCoefficient(0);
+              var aD = this.coefficients.length;
+              if (1 === DD) return this.coefficients.forEach((function(DD) {
+                ED = cD.addOrSubtractGF(ED, DD)
+              })), ED;
+              ED = this.coefficients[0];
+              for (var mD = 1; mD < aD; mD++) ED = cD.addOrSubtractGF(this.field.multiply(DD, ED), this.coefficients[mD]);
+              return ED
+            }, DD
           }();
-        xm.default = Xm
-      }, function(mm, xm, Qm) {
-        Object.defineProperty(xm, "__esModule", {
+        ED.default = mD
+      }, function(DD, ED, aD) {
+        Object.defineProperty(ED, "__esModule", {
           value: !0
         });
-        var am = Qm(4),
-          Xm = Qm(5),
-          Om = Qm(11),
-          nm = Qm(12);
+        var cD = aD(4),
+          mD = aD(5),
+          kD = aD(11),
+          TD = aD(12);
 
-        function gm(mm) {
-          var xm = nm.locate(mm);
-          if (!xm) return null;
-          for (var Qm = 0, am = xm; Qm < am.length; Qm++) {
-            var gm = am[Qm],
-              Ym = Om.extract(mm, gm),
-              cm = Xm.decode(Ym.matrix);
-            if (cm) return {
-              binaryData: cm.bytes,
-              data: cm.text,
-              chunks: cm.chunks,
-              version: cm.version,
+        function vD(DD) {
+          var ED = TD.locate(DD);
+          if (!ED) return null;
+          for (var aD = 0, cD = ED; aD < cD.length; aD++) {
+            var vD = cD[aD],
+              nD = kD.extract(DD, vD),
+              sD = mD.decode(nD.matrix);
+            if (sD) return {
+              binaryData: sD.bytes,
+              data: sD.text,
+              chunks: sD.chunks,
+              version: sD.version,
               location: {
-                topRightCorner: Ym.mappingFunction(gm.dimension, 0),
-                topLeftCorner: Ym.mappingFunction(0, 0),
-                bottomRightCorner: Ym.mappingFunction(gm.dimension, gm.dimension),
-                bottomLeftCorner: Ym.mappingFunction(0, gm.dimension),
-                topRightFinderPattern: gm.topRight,
-                topLeftFinderPattern: gm.topLeft,
-                bottomLeftFinderPattern: gm.bottomLeft,
-                bottomRightAlignmentPattern: gm.alignmentPattern
+                topRightCorner: nD.mappingFunction(vD.dimension, 0),
+                topLeftCorner: nD.mappingFunction(0, 0),
+                bottomRightCorner: nD.mappingFunction(vD.dimension, vD.dimension),
+                bottomLeftCorner: nD.mappingFunction(0, vD.dimension),
+                topRightFinderPattern: vD.topRight,
+                topLeftFinderPattern: vD.topLeft,
+                bottomLeftFinderPattern: vD.bottomLeft,
+                bottomRightAlignmentPattern: vD.alignmentPattern
               }
             }
           }
           return null
         }
-        var Ym = {
+        var nD = {
           inversionAttempts: "attemptBoth"
         };
 
-        function cm(mm, xm, Qm, Xm) {
-          void 0 === Xm && (Xm = {});
-          var Om = Ym;
-          Object.keys(Om || {}).forEach((function(mm) {
-            Om[mm] = Xm[mm] || Om[mm]
+        function sD(DD, ED, aD, mD) {
+          void 0 === mD && (mD = {});
+          var kD = nD;
+          Object.keys(kD || {}).forEach((function(DD) {
+            kD[DD] = mD[DD] || kD[DD]
           }));
-          var nm = "attemptBoth" === Om.inversionAttempts || "invertFirst" === Om.inversionAttempts,
-            cm = "onlyInvert" === Om.inversionAttempts || "invertFirst" === Om.inversionAttempts,
-            Km = am.binarize(mm, xm, Qm, nm),
-            ym = Km.binarized,
-            em = Km.inverted,
-            Fm = gm(cm ? em : ym);
-          return Fm || "attemptBoth" !== Om.inversionAttempts && "invertFirst" !== Om.inversionAttempts || (Fm = gm(cm ? ym : em)), Fm
+          var TD = "attemptBoth" === kD.inversionAttempts || "invertFirst" === kD.inversionAttempts,
+            sD = "onlyInvert" === kD.inversionAttempts || "invertFirst" === kD.inversionAttempts,
+            ID = cD.binarize(DD, ED, aD, TD),
+            uD = ID.binarized,
+            yD = ID.inverted,
+            SD = vD(sD ? yD : uD);
+          return SD || "attemptBoth" !== kD.inversionAttempts && "invertFirst" !== kD.inversionAttempts || (SD = vD(sD ? uD : yD)), SD
         }
-        cm.default = cm, xm.default = cm
-      }, function(mm, xm, Qm) {
-        Object.defineProperty(xm, "__esModule", {
+        sD.default = sD, ED.default = sD
+      }, function(DD, ED, aD) {
+        Object.defineProperty(ED, "__esModule", {
           value: !0
         });
-        var am = Qm(0);
+        var cD = aD(0);
 
-        function Xm(mm, xm, Qm) {
-          return mm < xm ? xm : mm > Qm ? Qm : mm
+        function mD(DD, ED, aD) {
+          return DD < ED ? ED : DD > aD ? aD : DD
         }
-        var Om = function() {
-          function mm(mm, xm) {
-            this.width = mm, this.data = new Uint8ClampedArray(mm * xm)
+        var kD = function() {
+          function DD(DD, ED) {
+            this.width = DD, this.data = new Uint8ClampedArray(DD * ED)
           }
-          return mm.prototype.get = function(mm, xm) {
-            return this.data[xm * this.width + mm]
-          }, mm.prototype.set = function(mm, xm, Qm) {
-            this.data[xm * this.width + mm] = Qm
-          }, mm
+          return DD.prototype.get = function(DD, ED) {
+            return this.data[ED * this.width + DD]
+          }, DD.prototype.set = function(DD, ED, aD) {
+            this.data[ED * this.width + DD] = aD
+          }, DD
         }();
-        xm.binarize = function(mm, xm, Qm, nm) {
-          if (mm.length !== xm * Qm * 4) throw new Error("Malformed data passed to binarizer.");
-          for (var gm = new Om(xm, Qm), Ym = 0; Ym < xm; Ym++)
-            for (var cm = 0; cm < Qm; cm++) {
-              var Km = mm[4 * (cm * xm + Ym) + 0],
-                ym = mm[4 * (cm * xm + Ym) + 1],
-                em = mm[4 * (cm * xm + Ym) + 2];
-              gm.set(Ym, cm, .2126 * Km + .7152 * ym + .0722 * em)
+        ED.binarize = function(DD, ED, aD, TD) {
+          if (DD.length !== ED * aD * 4) throw new Error("Malformed data passed to binarizer.");
+          for (var vD = new kD(ED, aD), nD = 0; nD < ED; nD++)
+            for (var sD = 0; sD < aD; sD++) {
+              var ID = DD[4 * (sD * ED + nD) + 0],
+                uD = DD[4 * (sD * ED + nD) + 1],
+                yD = DD[4 * (sD * ED + nD) + 2];
+              vD.set(nD, sD, .2126 * ID + .7152 * uD + .0722 * yD)
             }
-          for (var Fm = Math.ceil(xm / 8), bm = Math.ceil(Qm / 8), Vm = new Om(Fm, bm), Dm = 0; Dm < bm; Dm++)
-            for (var um = 0; um < Fm; um++) {
-              var Pm = 0,
-                tm = 1 / 0,
-                Jm = 0;
-              for (cm = 0; cm < 8; cm++)
-                for (Ym = 0; Ym < 8; Ym++) {
-                  var Am = gm.get(8 * um + Ym, 8 * Dm + cm);
-                  Pm += Am, tm = Math.min(tm, Am), Jm = Math.max(Jm, Am)
+          for (var SD = Math.ceil(ED / 8), CD = Math.ceil(aD / 8), FD = new kD(SD, CD), jD = 0; jD < CD; jD++)
+            for (var VD = 0; VD < SD; VD++) {
+              var eD = 0,
+                bD = 1 / 0,
+                WD = 0;
+              for (sD = 0; sD < 8; sD++)
+                for (nD = 0; nD < 8; nD++) {
+                  var wD = vD.get(8 * VD + nD, 8 * jD + sD);
+                  eD += wD, bD = Math.min(bD, wD), WD = Math.max(WD, wD)
                 }
-              var Zm = Pm / Math.pow(8, 2);
-              if (Jm - tm <= 24 && (Zm = tm / 2, Dm > 0 && um > 0)) {
-                var km = (Vm.get(um, Dm - 1) + 2 * Vm.get(um - 1, Dm) + Vm.get(um - 1, Dm - 1)) / 4;
-                tm < km && (Zm = km)
+              var MD = eD / Math.pow(8, 2);
+              if (WD - bD <= 24 && (MD = bD / 2, jD > 0 && VD > 0)) {
+                var AD = (FD.get(VD, jD - 1) + 2 * FD.get(VD - 1, jD) + FD.get(VD - 1, jD - 1)) / 4;
+                bD < AD && (MD = AD)
               }
-              Vm.set(um, Dm, Zm)
+              FD.set(VD, jD, MD)
             }
-          var om = am.BitMatrix.createEmpty(xm, Qm),
-            Sm = null;
-          for (nm && (Sm = am.BitMatrix.createEmpty(xm, Qm)), Dm = 0; Dm < bm; Dm++)
-            for (um = 0; um < Fm; um++) {
-              for (var Tm = Xm(um, 2, Fm - 3), rm = Xm(Dm, 2, bm - 3), dm = (Pm = 0, -2); dm <= 2; dm++)
-                for (var sm = -2; sm <= 2; sm++) Pm += Vm.get(Tm + dm, rm + sm);
-              var Gm = Pm / 25;
-              for (dm = 0; dm < 8; dm++)
-                for (sm = 0; sm < 8; sm++) {
-                  Ym = 8 * um + dm, cm = 8 * Dm + sm;
-                  var fm = gm.get(Ym, cm);
-                  om.set(Ym, cm, fm <= Gm), nm && Sm.set(Ym, cm, !(fm <= Gm))
+          var PD = cD.BitMatrix.createEmpty(ED, aD),
+            ND = null;
+          for (TD && (ND = cD.BitMatrix.createEmpty(ED, aD)), jD = 0; jD < CD; jD++)
+            for (VD = 0; VD < SD; VD++) {
+              for (var GD = mD(VD, 2, SD - 3), tD = mD(jD, 2, CD - 3), KD = (eD = 0, -2); KD <= 2; KD++)
+                for (var HD = -2; HD <= 2; HD++) eD += FD.get(GD + KD, tD + HD);
+              var QD = eD / 25;
+              for (KD = 0; KD < 8; KD++)
+                for (HD = 0; HD < 8; HD++) {
+                  nD = 8 * VD + KD, sD = 8 * jD + HD;
+                  var rD = vD.get(nD, sD);
+                  PD.set(nD, sD, rD <= QD), TD && ND.set(nD, sD, !(rD <= QD))
                 }
             }
-          return nm ? {
-            binarized: om,
-            inverted: Sm
+          return TD ? {
+            binarized: PD,
+            inverted: ND
           } : {
-            binarized: om
+            binarized: PD
           }
         }
-      }, function(mm, xm, Qm) {
-        Object.defineProperty(xm, "__esModule", {
+      }, function(DD, ED, aD) {
+        Object.defineProperty(ED, "__esModule", {
           value: !0
         });
-        var am = Qm(0),
-          Xm = Qm(6),
-          Om = Qm(9),
-          nm = Qm(10);
+        var cD = aD(0),
+          mD = aD(6),
+          kD = aD(9),
+          TD = aD(10);
 
-        function gm(mm, xm) {
-          for (var Qm = mm ^ xm, am = 0; Qm;) am++, Qm &= Qm - 1;
-          return am
+        function vD(DD, ED) {
+          for (var aD = DD ^ ED, cD = 0; aD;) cD++, aD &= aD - 1;
+          return cD
         }
 
-        function Ym(mm, xm) {
-          return xm << 1 | mm
+        function nD(DD, ED) {
+          return ED << 1 | DD
         }
-        var cm = [{
+        var sD = [{
             bits: 21522,
             formatInfo: {
               errorCorrectionLevel: 1,
@@ -478,295 +478,295 @@ export const modules = {
               dataMask: 7
             }
           }],
-          Km = [function(mm) {
-            return (mm.y + mm.x) % 2 === 0
-          }, function(mm) {
-            return mm.y % 2 === 0
-          }, function(mm) {
-            return mm.x % 3 === 0
-          }, function(mm) {
-            return (mm.y + mm.x) % 3 === 0
-          }, function(mm) {
-            return (Math.floor(mm.y / 2) + Math.floor(mm.x / 3)) % 2 === 0
-          }, function(mm) {
-            return mm.x * mm.y % 2 + mm.x * mm.y % 3 === 0
-          }, function(mm) {
-            return (mm.y * mm.x % 2 + mm.y * mm.x % 3) % 2 === 0
-          }, function(mm) {
-            return ((mm.y + mm.x) % 2 + mm.y * mm.x % 3) % 2 === 0
+          ID = [function(DD) {
+            return (DD.y + DD.x) % 2 === 0
+          }, function(DD) {
+            return DD.y % 2 === 0
+          }, function(DD) {
+            return DD.x % 3 === 0
+          }, function(DD) {
+            return (DD.y + DD.x) % 3 === 0
+          }, function(DD) {
+            return (Math.floor(DD.y / 2) + Math.floor(DD.x / 3)) % 2 === 0
+          }, function(DD) {
+            return DD.x * DD.y % 2 + DD.x * DD.y % 3 === 0
+          }, function(DD) {
+            return (DD.y * DD.x % 2 + DD.y * DD.x % 3) % 2 === 0
+          }, function(DD) {
+            return ((DD.y + DD.x) % 2 + DD.y * DD.x % 3) % 2 === 0
           }];
 
-        function ym(mm, xm, Qm) {
-          for (var Xm = Km[Qm.dataMask], Om = mm.height, nm = function(mm) {
-              var xm = 17 + 4 * mm.versionNumber,
-                Qm = am.BitMatrix.createEmpty(xm, xm);
-              Qm.setRegion(0, 0, 9, 9, !0), Qm.setRegion(xm - 8, 0, 8, 9, !0), Qm.setRegion(0, xm - 8, 9, 8, !0);
-              for (var Xm = 0, Om = mm.alignmentPatternCenters; Xm < Om.length; Xm++)
-                for (var nm = Om[Xm], gm = 0, Ym = mm.alignmentPatternCenters; gm < Ym.length; gm++) {
-                  var cm = Ym[gm];
-                  6 === nm && 6 === cm || 6 === nm && cm === xm - 7 || nm === xm - 7 && 6 === cm || Qm.setRegion(nm - 2, cm - 2, 5, 5, !0)
+        function uD(DD, ED, aD) {
+          for (var mD = ID[aD.dataMask], kD = DD.height, TD = function(DD) {
+              var ED = 17 + 4 * DD.versionNumber,
+                aD = cD.BitMatrix.createEmpty(ED, ED);
+              aD.setRegion(0, 0, 9, 9, !0), aD.setRegion(ED - 8, 0, 8, 9, !0), aD.setRegion(0, ED - 8, 9, 8, !0);
+              for (var mD = 0, kD = DD.alignmentPatternCenters; mD < kD.length; mD++)
+                for (var TD = kD[mD], vD = 0, nD = DD.alignmentPatternCenters; vD < nD.length; vD++) {
+                  var sD = nD[vD];
+                  6 === TD && 6 === sD || 6 === TD && sD === ED - 7 || TD === ED - 7 && 6 === sD || aD.setRegion(TD - 2, sD - 2, 5, 5, !0)
                 }
-              return Qm.setRegion(6, 9, 1, xm - 17, !0), Qm.setRegion(9, 6, xm - 17, 1, !0), mm.versionNumber > 6 && (Qm.setRegion(xm - 11, 0, 3, 6, !0), Qm.setRegion(0, xm - 11, 6, 3, !0)), Qm
-            }(xm), gm = [], cm = 0, ym = 0, em = !0, Fm = Om - 1; Fm > 0; Fm -= 2) {
-            6 === Fm && Fm--;
-            for (var bm = 0; bm < Om; bm++)
-              for (var Vm = em ? Om - 1 - bm : bm, Dm = 0; Dm < 2; Dm++) {
-                var um = Fm - Dm;
-                if (!nm.get(um, Vm)) {
-                  ym++;
-                  var Pm = mm.get(um, Vm);
-                  Xm({
-                    y: Vm,
-                    x: um
-                  }) && (Pm = !Pm), cm = Ym(Pm, cm), 8 === ym && (gm.push(cm), ym = 0, cm = 0)
+              return aD.setRegion(6, 9, 1, ED - 17, !0), aD.setRegion(9, 6, ED - 17, 1, !0), DD.versionNumber > 6 && (aD.setRegion(ED - 11, 0, 3, 6, !0), aD.setRegion(0, ED - 11, 6, 3, !0)), aD
+            }(ED), vD = [], sD = 0, uD = 0, yD = !0, SD = kD - 1; SD > 0; SD -= 2) {
+            6 === SD && SD--;
+            for (var CD = 0; CD < kD; CD++)
+              for (var FD = yD ? kD - 1 - CD : CD, jD = 0; jD < 2; jD++) {
+                var VD = SD - jD;
+                if (!TD.get(VD, FD)) {
+                  uD++;
+                  var eD = DD.get(VD, FD);
+                  mD({
+                    y: FD,
+                    x: VD
+                  }) && (eD = !eD), sD = nD(eD, sD), 8 === uD && (vD.push(sD), uD = 0, sD = 0)
                 }
               }
-            em = !em
+            yD = !yD
           }
-          return gm
+          return vD
         }
 
-        function em(mm) {
-          var xm = function(mm) {
-            var xm = mm.height,
-              Qm = Math.floor((xm - 17) / 4);
-            if (Qm <= 6) return nm.VERSIONS[Qm - 1];
-            for (var am = 0, Xm = 5; Xm >= 0; Xm--)
-              for (var Om = xm - 9; Om >= xm - 11; Om--) am = Ym(mm.get(Om, Xm), am);
-            var cm = 0;
-            for (Om = 5; Om >= 0; Om--)
-              for (Xm = xm - 9; Xm >= xm - 11; Xm--) cm = Ym(mm.get(Om, Xm), cm);
-            for (var Km, ym = 1 / 0, em = 0, Fm = nm.VERSIONS; em < Fm.length; em++) {
-              var bm = Fm[em];
-              if (bm.infoBits === am || bm.infoBits === cm) return bm;
-              var Vm = gm(am, bm.infoBits);
-              Vm < ym && (Km = bm, ym = Vm), (Vm = gm(cm, bm.infoBits)) < ym && (Km = bm, ym = Vm)
+        function yD(DD) {
+          var ED = function(DD) {
+            var ED = DD.height,
+              aD = Math.floor((ED - 17) / 4);
+            if (aD <= 6) return TD.VERSIONS[aD - 1];
+            for (var cD = 0, mD = 5; mD >= 0; mD--)
+              for (var kD = ED - 9; kD >= ED - 11; kD--) cD = nD(DD.get(kD, mD), cD);
+            var sD = 0;
+            for (kD = 5; kD >= 0; kD--)
+              for (mD = ED - 9; mD >= ED - 11; mD--) sD = nD(DD.get(kD, mD), sD);
+            for (var ID, uD = 1 / 0, yD = 0, SD = TD.VERSIONS; yD < SD.length; yD++) {
+              var CD = SD[yD];
+              if (CD.infoBits === cD || CD.infoBits === sD) return CD;
+              var FD = vD(cD, CD.infoBits);
+              FD < uD && (ID = CD, uD = FD), (FD = vD(sD, CD.infoBits)) < uD && (ID = CD, uD = FD)
             }
-            return ym <= 3 ? Km : void 0
-          }(mm);
-          if (!xm) return null;
-          var Qm = function(mm) {
-            for (var xm = 0, Qm = 0; Qm <= 8; Qm++) 6 !== Qm && (xm = Ym(mm.get(Qm, 8), xm));
-            for (var am = 7; am >= 0; am--) 6 !== am && (xm = Ym(mm.get(8, am), xm));
-            var Xm = mm.height,
-              Om = 0;
-            for (am = Xm - 1; am >= Xm - 7; am--) Om = Ym(mm.get(8, am), Om);
-            for (Qm = Xm - 8; Qm < Xm; Qm++) Om = Ym(mm.get(Qm, 8), Om);
-            for (var nm = 1 / 0, Km = null, ym = 0, em = cm; ym < em.length; ym++) {
-              var Fm = em[ym],
-                bm = Fm.bits,
-                Vm = Fm.formatInfo;
-              if (bm === xm || bm === Om) return Vm;
-              var Dm = gm(xm, bm);
-              Dm < nm && (Km = Vm, nm = Dm), xm !== Om && (Dm = gm(Om, bm)) < nm && (Km = Vm, nm = Dm)
+            return uD <= 3 ? ID : void 0
+          }(DD);
+          if (!ED) return null;
+          var aD = function(DD) {
+            for (var ED = 0, aD = 0; aD <= 8; aD++) 6 !== aD && (ED = nD(DD.get(aD, 8), ED));
+            for (var cD = 7; cD >= 0; cD--) 6 !== cD && (ED = nD(DD.get(8, cD), ED));
+            var mD = DD.height,
+              kD = 0;
+            for (cD = mD - 1; cD >= mD - 7; cD--) kD = nD(DD.get(8, cD), kD);
+            for (aD = mD - 8; aD < mD; aD++) kD = nD(DD.get(aD, 8), kD);
+            for (var TD = 1 / 0, ID = null, uD = 0, yD = sD; uD < yD.length; uD++) {
+              var SD = yD[uD],
+                CD = SD.bits,
+                FD = SD.formatInfo;
+              if (CD === ED || CD === kD) return FD;
+              var jD = vD(ED, CD);
+              jD < TD && (ID = FD, TD = jD), ED !== kD && (jD = vD(kD, CD)) < TD && (ID = FD, TD = jD)
             }
-            return nm <= 3 ? Km : null
-          }(mm);
-          if (!Qm) return null;
-          var am = function(mm, xm, Qm) {
-            var am = xm.errorCorrectionLevels[Qm],
-              Xm = [],
-              Om = 0;
-            if (am.ecBlocks.forEach((function(mm) {
-                for (var xm = 0; xm < mm.numBlocks; xm++) Xm.push({
-                  numDataCodewords: mm.dataCodewordsPerBlock,
+            return TD <= 3 ? ID : null
+          }(DD);
+          if (!aD) return null;
+          var cD = function(DD, ED, aD) {
+            var cD = ED.errorCorrectionLevels[aD],
+              mD = [],
+              kD = 0;
+            if (cD.ecBlocks.forEach((function(DD) {
+                for (var ED = 0; ED < DD.numBlocks; ED++) mD.push({
+                  numDataCodewords: DD.dataCodewordsPerBlock,
                   codewords: []
-                }), Om += mm.dataCodewordsPerBlock + am.ecCodewordsPerBlock
-              })), mm.length < Om) return null;
-            mm = mm.slice(0, Om);
-            for (var nm = am.ecBlocks[0].dataCodewordsPerBlock, gm = 0; gm < nm; gm++)
-              for (var Ym = 0, cm = Xm; Ym < cm.length; Ym++) cm[Ym].codewords.push(mm.shift());
-            if (am.ecBlocks.length > 1) {
-              var Km = am.ecBlocks[0].numBlocks,
-                ym = am.ecBlocks[1].numBlocks;
-              for (gm = 0; gm < ym; gm++) Xm[Km + gm].codewords.push(mm.shift())
+                }), kD += DD.dataCodewordsPerBlock + cD.ecCodewordsPerBlock
+              })), DD.length < kD) return null;
+            DD = DD.slice(0, kD);
+            for (var TD = cD.ecBlocks[0].dataCodewordsPerBlock, vD = 0; vD < TD; vD++)
+              for (var nD = 0, sD = mD; nD < sD.length; nD++) sD[nD].codewords.push(DD.shift());
+            if (cD.ecBlocks.length > 1) {
+              var ID = cD.ecBlocks[0].numBlocks,
+                uD = cD.ecBlocks[1].numBlocks;
+              for (vD = 0; vD < uD; vD++) mD[ID + vD].codewords.push(DD.shift())
             }
-            for (; mm.length > 0;)
-              for (var em = 0, Fm = Xm; em < Fm.length; em++) Fm[em].codewords.push(mm.shift());
-            return Xm
-          }(ym(mm, xm, Qm), xm, Qm.errorCorrectionLevel);
-          if (!am) return null;
-          for (var Km = am.reduce((function(mm, xm) {
-              return mm + xm.numDataCodewords
-            }), 0), em = new Uint8ClampedArray(Km), Fm = 0, bm = 0, Vm = am; bm < Vm.length; bm++) {
-            var Dm = Vm[bm],
-              um = Om.decode(Dm.codewords, Dm.codewords.length - Dm.numDataCodewords);
-            if (!um) return null;
-            for (var Pm = 0; Pm < Dm.numDataCodewords; Pm++) em[Fm++] = um[Pm]
+            for (; DD.length > 0;)
+              for (var yD = 0, SD = mD; yD < SD.length; yD++) SD[yD].codewords.push(DD.shift());
+            return mD
+          }(uD(DD, ED, aD), ED, aD.errorCorrectionLevel);
+          if (!cD) return null;
+          for (var ID = cD.reduce((function(DD, ED) {
+              return DD + ED.numDataCodewords
+            }), 0), yD = new Uint8ClampedArray(ID), SD = 0, CD = 0, FD = cD; CD < FD.length; CD++) {
+            var jD = FD[CD],
+              VD = kD.decode(jD.codewords, jD.codewords.length - jD.numDataCodewords);
+            if (!VD) return null;
+            for (var eD = 0; eD < jD.numDataCodewords; eD++) yD[SD++] = VD[eD]
           }
           try {
-            return Xm.decode(em, xm.versionNumber)
-          } catch (tm) {
+            return mD.decode(yD, ED.versionNumber)
+          } catch (bD) {
             return null
           }
         }
-        xm.decode = function(mm) {
-          if (null == mm) return null;
-          var xm = em(mm);
-          if (xm) return xm;
-          for (var Qm = 0; Qm < mm.width; Qm++)
-            for (var am = Qm + 1; am < mm.height; am++) mm.get(Qm, am) !== mm.get(am, Qm) && (mm.set(Qm, am, !mm.get(Qm, am)), mm.set(am, Qm, !mm.get(am, Qm)));
-          return em(mm)
+        ED.decode = function(DD) {
+          if (null == DD) return null;
+          var ED = yD(DD);
+          if (ED) return ED;
+          for (var aD = 0; aD < DD.width; aD++)
+            for (var cD = aD + 1; cD < DD.height; cD++) DD.get(aD, cD) !== DD.get(cD, aD) && (DD.set(aD, cD, !DD.get(aD, cD)), DD.set(cD, aD, !DD.get(cD, aD)));
+          return yD(DD)
         }
-      }, function(mm, xm, Qm) {
-        Object.defineProperty(xm, "__esModule", {
+      }, function(DD, ED, aD) {
+        Object.defineProperty(ED, "__esModule", {
           value: !0
         });
-        var am, Xm, Om = Qm(7),
-          nm = Qm(8);
+        var cD, mD, kD = aD(7),
+          TD = aD(8);
 
-        function gm(mm, xm) {
-          for (var Qm = [], am = "", Xm = [10, 12, 14][xm], Om = mm.readBits(Xm); Om >= 3;) {
-            if ((cm = mm.readBits(10)) >= 1e3) throw new Error("Invalid numeric value above 999");
-            var nm = Math.floor(cm / 100),
-              gm = Math.floor(cm / 10) % 10,
-              Ym = cm % 10;
-            Qm.push(48 + nm, 48 + gm, 48 + Ym), am += nm.toString() + gm.toString() + Ym.toString(), Om -= 3
+        function vD(DD, ED) {
+          for (var aD = [], cD = "", mD = [10, 12, 14][ED], kD = DD.readBits(mD); kD >= 3;) {
+            if ((sD = DD.readBits(10)) >= 1e3) throw new Error("Invalid numeric value above 999");
+            var TD = Math.floor(sD / 100),
+              vD = Math.floor(sD / 10) % 10,
+              nD = sD % 10;
+            aD.push(48 + TD, 48 + vD, 48 + nD), cD += TD.toString() + vD.toString() + nD.toString(), kD -= 3
           }
-          if (2 === Om) {
-            if ((cm = mm.readBits(7)) >= 100) throw new Error("Invalid numeric value above 99");
-            nm = Math.floor(cm / 10), gm = cm % 10, Qm.push(48 + nm, 48 + gm), am += nm.toString() + gm.toString()
-          } else if (1 === Om) {
-            var cm;
-            if ((cm = mm.readBits(4)) >= 10) throw new Error("Invalid numeric value above 9");
-            Qm.push(48 + cm), am += cm.toString()
+          if (2 === kD) {
+            if ((sD = DD.readBits(7)) >= 100) throw new Error("Invalid numeric value above 99");
+            TD = Math.floor(sD / 10), vD = sD % 10, aD.push(48 + TD, 48 + vD), cD += TD.toString() + vD.toString()
+          } else if (1 === kD) {
+            var sD;
+            if ((sD = DD.readBits(4)) >= 10) throw new Error("Invalid numeric value above 9");
+            aD.push(48 + sD), cD += sD.toString()
           }
           return {
-            bytes: Qm,
-            text: am
+            bytes: aD,
+            text: cD
           }
-        }! function(mm) {
-          mm.Numeric = "numeric", mm.Alphanumeric = "alphanumeric", mm.Byte = "byte", mm.Kanji = "kanji", mm.ECI = "eci"
-        }(am = xm.Mode || (xm.Mode = {})),
-        function(mm) {
-          mm[mm.Terminator = 0] = "Terminator", mm[mm.Numeric = 1] = "Numeric", mm[mm.Alphanumeric = 2] = "Alphanumeric", mm[mm.Byte = 4] = "Byte", mm[mm.Kanji = 8] = "Kanji", mm[mm.ECI = 7] = "ECI"
-        }(Xm || (Xm = {}));
-        var Ym = ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z", " ", "$", "%", "*", "+", "-", ".", "/", ":"];
+        }! function(DD) {
+          DD.Numeric = "numeric", DD.Alphanumeric = "alphanumeric", DD.Byte = "byte", DD.Kanji = "kanji", DD.ECI = "eci"
+        }(cD = ED.Mode || (ED.Mode = {})),
+        function(DD) {
+          DD[DD.Terminator = 0] = "Terminator", DD[DD.Numeric = 1] = "Numeric", DD[DD.Alphanumeric = 2] = "Alphanumeric", DD[DD.Byte = 4] = "Byte", DD[DD.Kanji = 8] = "Kanji", DD[DD.ECI = 7] = "ECI"
+        }(mD || (mD = {}));
+        var nD = ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z", " ", "$", "%", "*", "+", "-", ".", "/", ":"];
 
-        function cm(mm, xm) {
-          for (var Qm = [], am = "", Xm = [9, 11, 13][xm], Om = mm.readBits(Xm); Om >= 2;) {
-            var nm = mm.readBits(11),
-              gm = Math.floor(nm / 45),
-              cm = nm % 45;
-            Qm.push(Ym[gm].charCodeAt(0), Ym[cm].charCodeAt(0)), am += Ym[gm] + Ym[cm], Om -= 2
+        function sD(DD, ED) {
+          for (var aD = [], cD = "", mD = [9, 11, 13][ED], kD = DD.readBits(mD); kD >= 2;) {
+            var TD = DD.readBits(11),
+              vD = Math.floor(TD / 45),
+              sD = TD % 45;
+            aD.push(nD[vD].charCodeAt(0), nD[sD].charCodeAt(0)), cD += nD[vD] + nD[sD], kD -= 2
           }
-          return 1 === Om && (gm = mm.readBits(6), Qm.push(Ym[gm].charCodeAt(0)), am += Ym[gm]), {
-            bytes: Qm,
-            text: am
+          return 1 === kD && (vD = DD.readBits(6), aD.push(nD[vD].charCodeAt(0)), cD += nD[vD]), {
+            bytes: aD,
+            text: cD
           }
         }
 
-        function Km(mm, xm) {
-          for (var Qm = [], am = "", Xm = [8, 16, 16][xm], Om = mm.readBits(Xm), nm = 0; nm < Om; nm++) {
-            var gm = mm.readBits(8);
-            Qm.push(gm)
+        function ID(DD, ED) {
+          for (var aD = [], cD = "", mD = [8, 16, 16][ED], kD = DD.readBits(mD), TD = 0; TD < kD; TD++) {
+            var vD = DD.readBits(8);
+            aD.push(vD)
           }
           try {
-            am += decodeURIComponent(Qm.map((function(mm) {
-              return "%" + ("0" + mm.toString(16)).substr(-2)
+            cD += decodeURIComponent(aD.map((function(DD) {
+              return "%" + ("0" + DD.toString(16)).substr(-2)
             })).join(""))
-          } catch (Ym) {}
+          } catch (nD) {}
           return {
-            bytes: Qm,
-            text: am
+            bytes: aD,
+            text: cD
           }
         }
 
-        function ym(mm, xm) {
-          for (var Qm = [], am = "", Xm = [8, 10, 12][xm], Om = mm.readBits(Xm), gm = 0; gm < Om; gm++) {
-            var Ym = mm.readBits(13),
-              cm = Math.floor(Ym / 192) << 8 | Ym % 192;
-            cm += cm < 7936 ? 33088 : 49472, Qm.push(cm >> 8, 255 & cm), am += String.fromCharCode(nm.shiftJISTable[cm])
+        function uD(DD, ED) {
+          for (var aD = [], cD = "", mD = [8, 10, 12][ED], kD = DD.readBits(mD), vD = 0; vD < kD; vD++) {
+            var nD = DD.readBits(13),
+              sD = Math.floor(nD / 192) << 8 | nD % 192;
+            sD += sD < 7936 ? 33088 : 49472, aD.push(sD >> 8, 255 & sD), cD += String.fromCharCode(TD.shiftJISTable[sD])
           }
           return {
-            bytes: Qm,
-            text: am
+            bytes: aD,
+            text: cD
           }
         }
-        xm.decode = function(mm, xm) {
-          for (var Qm, nm, Ym, em, Fm = new Om.BitStream(mm), bm = xm <= 9 ? 0 : xm <= 26 ? 1 : 2, Vm = {
+        ED.decode = function(DD, ED) {
+          for (var aD, TD, nD, yD, SD = new kD.BitStream(DD), CD = ED <= 9 ? 0 : ED <= 26 ? 1 : 2, FD = {
               text: "",
               bytes: [],
               chunks: [],
-              version: xm
-            }; Fm.available() >= 4;) {
-            var Dm = Fm.readBits(4);
-            if (Dm === Xm.Terminator) return Vm;
-            if (Dm === Xm.ECI) 0 === Fm.readBits(1) ? Vm.chunks.push({
-              type: am.ECI,
-              assignmentNumber: Fm.readBits(7)
-            }) : 0 === Fm.readBits(1) ? Vm.chunks.push({
-              type: am.ECI,
-              assignmentNumber: Fm.readBits(14)
-            }) : 0 === Fm.readBits(1) ? Vm.chunks.push({
-              type: am.ECI,
-              assignmentNumber: Fm.readBits(21)
-            }) : Vm.chunks.push({
-              type: am.ECI,
+              version: ED
+            }; SD.available() >= 4;) {
+            var jD = SD.readBits(4);
+            if (jD === mD.Terminator) return FD;
+            if (jD === mD.ECI) 0 === SD.readBits(1) ? FD.chunks.push({
+              type: cD.ECI,
+              assignmentNumber: SD.readBits(7)
+            }) : 0 === SD.readBits(1) ? FD.chunks.push({
+              type: cD.ECI,
+              assignmentNumber: SD.readBits(14)
+            }) : 0 === SD.readBits(1) ? FD.chunks.push({
+              type: cD.ECI,
+              assignmentNumber: SD.readBits(21)
+            }) : FD.chunks.push({
+              type: cD.ECI,
               assignmentNumber: -1
             });
-            else if (Dm === Xm.Numeric) {
-              var um = gm(Fm, bm);
-              Vm.text += um.text, (Qm = Vm.bytes).push.apply(Qm, um.bytes), Vm.chunks.push({
-                type: am.Numeric,
-                text: um.text
+            else if (jD === mD.Numeric) {
+              var VD = vD(SD, CD);
+              FD.text += VD.text, (aD = FD.bytes).push.apply(aD, VD.bytes), FD.chunks.push({
+                type: cD.Numeric,
+                text: VD.text
               })
-            } else if (Dm === Xm.Alphanumeric) {
-              var Pm = cm(Fm, bm);
-              Vm.text += Pm.text, (nm = Vm.bytes).push.apply(nm, Pm.bytes), Vm.chunks.push({
-                type: am.Alphanumeric,
-                text: Pm.text
+            } else if (jD === mD.Alphanumeric) {
+              var eD = sD(SD, CD);
+              FD.text += eD.text, (TD = FD.bytes).push.apply(TD, eD.bytes), FD.chunks.push({
+                type: cD.Alphanumeric,
+                text: eD.text
               })
-            } else if (Dm === Xm.Byte) {
-              var tm = Km(Fm, bm);
-              Vm.text += tm.text, (Ym = Vm.bytes).push.apply(Ym, tm.bytes), Vm.chunks.push({
-                type: am.Byte,
-                bytes: tm.bytes,
-                text: tm.text
+            } else if (jD === mD.Byte) {
+              var bD = ID(SD, CD);
+              FD.text += bD.text, (nD = FD.bytes).push.apply(nD, bD.bytes), FD.chunks.push({
+                type: cD.Byte,
+                bytes: bD.bytes,
+                text: bD.text
               })
-            } else if (Dm === Xm.Kanji) {
-              var Jm = ym(Fm, bm);
-              Vm.text += Jm.text, (em = Vm.bytes).push.apply(em, Jm.bytes), Vm.chunks.push({
-                type: am.Kanji,
-                bytes: Jm.bytes,
-                text: Jm.text
+            } else if (jD === mD.Kanji) {
+              var WD = uD(SD, CD);
+              FD.text += WD.text, (yD = FD.bytes).push.apply(yD, WD.bytes), FD.chunks.push({
+                type: cD.Kanji,
+                bytes: WD.bytes,
+                text: WD.text
               })
             }
           }
-          if (0 === Fm.available() || 0 === Fm.readBits(Fm.available())) return Vm
+          if (0 === SD.available() || 0 === SD.readBits(SD.available())) return FD
         }
-      }, function(mm, xm, Qm) {
-        Object.defineProperty(xm, "__esModule", {
+      }, function(DD, ED, aD) {
+        Object.defineProperty(ED, "__esModule", {
           value: !0
         });
-        var am = function() {
-          function mm(mm) {
-            this.byteOffset = 0, this.bitOffset = 0, this.bytes = mm
+        var cD = function() {
+          function DD(DD) {
+            this.byteOffset = 0, this.bitOffset = 0, this.bytes = DD
           }
-          return mm.prototype.readBits = function(mm) {
-            if (mm < 1 || mm > 32 || mm > this.available()) throw new Error("Cannot read " + mm.toString() + " bits");
-            var xm = 0;
+          return DD.prototype.readBits = function(DD) {
+            if (DD < 1 || DD > 32 || DD > this.available()) throw new Error("Cannot read " + DD.toString() + " bits");
+            var ED = 0;
             if (this.bitOffset > 0) {
-              var Qm = 8 - this.bitOffset,
-                am = mm < Qm ? mm : Qm,
-                Xm = 255 >> 8 - am << (Om = Qm - am);
-              xm = (this.bytes[this.byteOffset] & Xm) >> Om, mm -= am, this.bitOffset += am, 8 === this.bitOffset && (this.bitOffset = 0, this.byteOffset++)
+              var aD = 8 - this.bitOffset,
+                cD = DD < aD ? DD : aD,
+                mD = 255 >> 8 - cD << (kD = aD - cD);
+              ED = (this.bytes[this.byteOffset] & mD) >> kD, DD -= cD, this.bitOffset += cD, 8 === this.bitOffset && (this.bitOffset = 0, this.byteOffset++)
             }
-            if (mm > 0) {
-              for (; mm >= 8;) xm = xm << 8 | 255 & this.bytes[this.byteOffset], this.byteOffset++, mm -= 8;
-              var Om;
-              if (mm > 0) Xm = 255 >> (Om = 8 - mm) << Om, xm = xm << mm | (this.bytes[this.byteOffset] & Xm) >> Om, this.bitOffset += mm
+            if (DD > 0) {
+              for (; DD >= 8;) ED = ED << 8 | 255 & this.bytes[this.byteOffset], this.byteOffset++, DD -= 8;
+              var kD;
+              if (DD > 0) mD = 255 >> (kD = 8 - DD) << kD, ED = ED << DD | (this.bytes[this.byteOffset] & mD) >> kD, this.bitOffset += DD
             }
-            return xm
-          }, mm.prototype.available = function() {
+            return ED
+          }, DD.prototype.available = function() {
             return 8 * (this.bytes.length - this.byteOffset) - this.bitOffset
-          }, mm
+          }, DD
         }();
-        xm.BitStream = am
-      }, function(mm, xm, Qm) {
-        Object.defineProperty(xm, "__esModule", {
+        ED.BitStream = cD
+      }, function(DD, ED, aD) {
+        Object.defineProperty(ED, "__esModule", {
           value: !0
-        }), xm.shiftJISTable = {
+        }), ED.shiftJISTable = {
           32: 32,
           33: 33,
           34: 34,
@@ -7805,66 +7805,66 @@ export const modules = {
           60067: 20956,
           60068: 29081
         }
-      }, function(mm, xm, Qm) {
-        Object.defineProperty(xm, "__esModule", {
+      }, function(DD, ED, aD) {
+        Object.defineProperty(ED, "__esModule", {
           value: !0
         });
-        var am = Qm(1),
-          Xm = Qm(2);
-        xm.decode = function(mm, xm) {
-          var Qm = new Uint8ClampedArray(mm.length);
-          Qm.set(mm);
-          for (var Om = new am.default(285, 256, 0), nm = new Xm.default(Om, Qm), gm = new Uint8ClampedArray(xm), Ym = !1, cm = 0; cm < xm; cm++) {
-            var Km = nm.evaluateAt(Om.exp(cm + Om.generatorBase));
-            gm[gm.length - 1 - cm] = Km, 0 !== Km && (Ym = !0)
+        var cD = aD(1),
+          mD = aD(2);
+        ED.decode = function(DD, ED) {
+          var aD = new Uint8ClampedArray(DD.length);
+          aD.set(DD);
+          for (var kD = new cD.default(285, 256, 0), TD = new mD.default(kD, aD), vD = new Uint8ClampedArray(ED), nD = !1, sD = 0; sD < ED; sD++) {
+            var ID = TD.evaluateAt(kD.exp(sD + kD.generatorBase));
+            vD[vD.length - 1 - sD] = ID, 0 !== ID && (nD = !0)
           }
-          if (!Ym) return Qm;
-          var ym = new Xm.default(Om, gm),
-            em = function(mm, xm, Qm, am) {
-              var Xm;
-              xm.degree() < Qm.degree() && (xm = (Xm = [Qm, xm])[0], Qm = Xm[1]);
-              for (var Om = xm, nm = Qm, gm = mm.zero, Ym = mm.one; nm.degree() >= am / 2;) {
-                var cm = Om,
-                  Km = gm;
-                if (gm = Ym, (Om = nm).isZero()) return null;
-                nm = cm;
-                for (var ym = mm.zero, em = Om.getCoefficient(Om.degree()), Fm = mm.inverse(em); nm.degree() >= Om.degree() && !nm.isZero();) {
-                  var bm = nm.degree() - Om.degree(),
-                    Vm = mm.multiply(nm.getCoefficient(nm.degree()), Fm);
-                  ym = ym.addOrSubtract(mm.buildMonomial(bm, Vm)), nm = nm.addOrSubtract(Om.multiplyByMonomial(bm, Vm))
+          if (!nD) return aD;
+          var uD = new mD.default(kD, vD),
+            yD = function(DD, ED, aD, cD) {
+              var mD;
+              ED.degree() < aD.degree() && (ED = (mD = [aD, ED])[0], aD = mD[1]);
+              for (var kD = ED, TD = aD, vD = DD.zero, nD = DD.one; TD.degree() >= cD / 2;) {
+                var sD = kD,
+                  ID = vD;
+                if (vD = nD, (kD = TD).isZero()) return null;
+                TD = sD;
+                for (var uD = DD.zero, yD = kD.getCoefficient(kD.degree()), SD = DD.inverse(yD); TD.degree() >= kD.degree() && !TD.isZero();) {
+                  var CD = TD.degree() - kD.degree(),
+                    FD = DD.multiply(TD.getCoefficient(TD.degree()), SD);
+                  uD = uD.addOrSubtract(DD.buildMonomial(CD, FD)), TD = TD.addOrSubtract(kD.multiplyByMonomial(CD, FD))
                 }
-                if (Ym = ym.multiplyPoly(gm).addOrSubtract(Km), nm.degree() >= Om.degree()) return null
+                if (nD = uD.multiplyPoly(vD).addOrSubtract(ID), TD.degree() >= kD.degree()) return null
               }
-              var Dm = Ym.getCoefficient(0);
-              if (0 === Dm) return null;
-              var um = mm.inverse(Dm);
-              return [Ym.multiply(um), nm.multiply(um)]
-            }(Om, Om.buildMonomial(xm, 1), ym, xm);
-          if (null === em) return null;
-          var Fm = function(mm, xm) {
-            var Qm = xm.degree();
-            if (1 === Qm) return [xm.getCoefficient(1)];
-            for (var am = new Array(Qm), Xm = 0, Om = 1; Om < mm.size && Xm < Qm; Om++) 0 === xm.evaluateAt(Om) && (am[Xm] = mm.inverse(Om), Xm++);
-            return Xm !== Qm ? null : am
-          }(Om, em[0]);
-          if (null == Fm) return null;
-          for (var bm = function(mm, xm, Qm) {
-              for (var Xm = Qm.length, Om = new Array(Xm), nm = 0; nm < Xm; nm++) {
-                for (var gm = mm.inverse(Qm[nm]), Ym = 1, cm = 0; cm < Xm; cm++) nm !== cm && (Ym = mm.multiply(Ym, am.addOrSubtractGF(1, mm.multiply(Qm[cm], gm))));
-                Om[nm] = mm.multiply(xm.evaluateAt(gm), mm.inverse(Ym)), 0 !== mm.generatorBase && (Om[nm] = mm.multiply(Om[nm], gm))
+              var jD = nD.getCoefficient(0);
+              if (0 === jD) return null;
+              var VD = DD.inverse(jD);
+              return [nD.multiply(VD), TD.multiply(VD)]
+            }(kD, kD.buildMonomial(ED, 1), uD, ED);
+          if (null === yD) return null;
+          var SD = function(DD, ED) {
+            var aD = ED.degree();
+            if (1 === aD) return [ED.getCoefficient(1)];
+            for (var cD = new Array(aD), mD = 0, kD = 1; kD < DD.size && mD < aD; kD++) 0 === ED.evaluateAt(kD) && (cD[mD] = DD.inverse(kD), mD++);
+            return mD !== aD ? null : cD
+          }(kD, yD[0]);
+          if (null == SD) return null;
+          for (var CD = function(DD, ED, aD) {
+              for (var mD = aD.length, kD = new Array(mD), TD = 0; TD < mD; TD++) {
+                for (var vD = DD.inverse(aD[TD]), nD = 1, sD = 0; sD < mD; sD++) TD !== sD && (nD = DD.multiply(nD, cD.addOrSubtractGF(1, DD.multiply(aD[sD], vD))));
+                kD[TD] = DD.multiply(ED.evaluateAt(vD), DD.inverse(nD)), 0 !== DD.generatorBase && (kD[TD] = DD.multiply(kD[TD], vD))
               }
-              return Om
-            }(Om, em[1], Fm), Vm = 0; Vm < Fm.length; Vm++) {
-            var Dm = Qm.length - 1 - Om.log(Fm[Vm]);
-            if (Dm < 0) return null;
-            Qm[Dm] = am.addOrSubtractGF(Qm[Dm], bm[Vm])
+              return kD
+            }(kD, yD[1], SD), FD = 0; FD < SD.length; FD++) {
+            var jD = aD.length - 1 - kD.log(SD[FD]);
+            if (jD < 0) return null;
+            aD[jD] = cD.addOrSubtractGF(aD[jD], CD[FD])
           }
-          return Qm
+          return aD
         }
-      }, function(mm, xm, Qm) {
-        Object.defineProperty(xm, "__esModule", {
+      }, function(DD, ED, aD) {
+        Object.defineProperty(ED, "__esModule", {
           value: !0
-        }), xm.VERSIONS = [{
+        }), ED.VERSIONS = [{
           infoBits: null,
           versionNumber: 1,
           alignmentPatternCenters: [],
@@ -9409,421 +9409,421 @@ export const modules = {
             }]
           }]
         }]
-      }, function(mm, xm, Qm) {
-        Object.defineProperty(xm, "__esModule", {
+      }, function(DD, ED, aD) {
+        Object.defineProperty(ED, "__esModule", {
           value: !0
         });
-        var am = Qm(0);
+        var cD = aD(0);
 
-        function Xm(mm, xm, Qm, am) {
-          var Xm = mm.x - xm.x + Qm.x - am.x,
-            Om = mm.y - xm.y + Qm.y - am.y;
-          if (0 === Xm && 0 === Om) return {
-            a11: xm.x - mm.x,
-            a12: xm.y - mm.y,
+        function mD(DD, ED, aD, cD) {
+          var mD = DD.x - ED.x + aD.x - cD.x,
+            kD = DD.y - ED.y + aD.y - cD.y;
+          if (0 === mD && 0 === kD) return {
+            a11: ED.x - DD.x,
+            a12: ED.y - DD.y,
             a13: 0,
-            a21: Qm.x - xm.x,
-            a22: Qm.y - xm.y,
+            a21: aD.x - ED.x,
+            a22: aD.y - ED.y,
             a23: 0,
-            a31: mm.x,
-            a32: mm.y,
+            a31: DD.x,
+            a32: DD.y,
             a33: 1
           };
-          var nm = xm.x - Qm.x,
-            gm = am.x - Qm.x,
-            Ym = xm.y - Qm.y,
-            cm = am.y - Qm.y,
-            Km = nm * cm - gm * Ym,
-            ym = (Xm * cm - gm * Om) / Km,
-            em = (nm * Om - Xm * Ym) / Km;
+          var TD = ED.x - aD.x,
+            vD = cD.x - aD.x,
+            nD = ED.y - aD.y,
+            sD = cD.y - aD.y,
+            ID = TD * sD - vD * nD,
+            uD = (mD * sD - vD * kD) / ID,
+            yD = (TD * kD - mD * nD) / ID;
           return {
-            a11: xm.x - mm.x + ym * xm.x,
-            a12: xm.y - mm.y + ym * xm.y,
-            a13: ym,
-            a21: am.x - mm.x + em * am.x,
-            a22: am.y - mm.y + em * am.y,
-            a23: em,
-            a31: mm.x,
-            a32: mm.y,
+            a11: ED.x - DD.x + uD * ED.x,
+            a12: ED.y - DD.y + uD * ED.y,
+            a13: uD,
+            a21: cD.x - DD.x + yD * cD.x,
+            a22: cD.y - DD.y + yD * cD.y,
+            a23: yD,
+            a31: DD.x,
+            a32: DD.y,
             a33: 1
           }
         }
-        xm.extract = function(mm, xm) {
-          for (var Qm, Om, nm = function(mm, xm, Qm, am) {
-              var Om = Xm(mm, xm, Qm, am);
+        ED.extract = function(DD, ED) {
+          for (var aD, kD, TD = function(DD, ED, aD, cD) {
+              var kD = mD(DD, ED, aD, cD);
               return {
-                a11: Om.a22 * Om.a33 - Om.a23 * Om.a32,
-                a12: Om.a13 * Om.a32 - Om.a12 * Om.a33,
-                a13: Om.a12 * Om.a23 - Om.a13 * Om.a22,
-                a21: Om.a23 * Om.a31 - Om.a21 * Om.a33,
-                a22: Om.a11 * Om.a33 - Om.a13 * Om.a31,
-                a23: Om.a13 * Om.a21 - Om.a11 * Om.a23,
-                a31: Om.a21 * Om.a32 - Om.a22 * Om.a31,
-                a32: Om.a12 * Om.a31 - Om.a11 * Om.a32,
-                a33: Om.a11 * Om.a22 - Om.a12 * Om.a21
+                a11: kD.a22 * kD.a33 - kD.a23 * kD.a32,
+                a12: kD.a13 * kD.a32 - kD.a12 * kD.a33,
+                a13: kD.a12 * kD.a23 - kD.a13 * kD.a22,
+                a21: kD.a23 * kD.a31 - kD.a21 * kD.a33,
+                a22: kD.a11 * kD.a33 - kD.a13 * kD.a31,
+                a23: kD.a13 * kD.a21 - kD.a11 * kD.a23,
+                a31: kD.a21 * kD.a32 - kD.a22 * kD.a31,
+                a32: kD.a12 * kD.a31 - kD.a11 * kD.a32,
+                a33: kD.a11 * kD.a22 - kD.a12 * kD.a21
               }
             }({
               x: 3.5,
               y: 3.5
             }, {
-              x: xm.dimension - 3.5,
+              x: ED.dimension - 3.5,
               y: 3.5
             }, {
-              x: xm.dimension - 6.5,
-              y: xm.dimension - 6.5
+              x: ED.dimension - 6.5,
+              y: ED.dimension - 6.5
             }, {
               x: 3.5,
-              y: xm.dimension - 3.5
-            }), gm = Xm(xm.topLeft, xm.topRight, xm.alignmentPattern, xm.bottomLeft), Ym = (Om = nm, {
-              a11: (Qm = gm).a11 * Om.a11 + Qm.a21 * Om.a12 + Qm.a31 * Om.a13,
-              a12: Qm.a12 * Om.a11 + Qm.a22 * Om.a12 + Qm.a32 * Om.a13,
-              a13: Qm.a13 * Om.a11 + Qm.a23 * Om.a12 + Qm.a33 * Om.a13,
-              a21: Qm.a11 * Om.a21 + Qm.a21 * Om.a22 + Qm.a31 * Om.a23,
-              a22: Qm.a12 * Om.a21 + Qm.a22 * Om.a22 + Qm.a32 * Om.a23,
-              a23: Qm.a13 * Om.a21 + Qm.a23 * Om.a22 + Qm.a33 * Om.a23,
-              a31: Qm.a11 * Om.a31 + Qm.a21 * Om.a32 + Qm.a31 * Om.a33,
-              a32: Qm.a12 * Om.a31 + Qm.a22 * Om.a32 + Qm.a32 * Om.a33,
-              a33: Qm.a13 * Om.a31 + Qm.a23 * Om.a32 + Qm.a33 * Om.a33
-            }), cm = am.BitMatrix.createEmpty(xm.dimension, xm.dimension), Km = function(mm, xm) {
-              var Qm = Ym.a13 * mm + Ym.a23 * xm + Ym.a33;
+              y: ED.dimension - 3.5
+            }), vD = mD(ED.topLeft, ED.topRight, ED.alignmentPattern, ED.bottomLeft), nD = (kD = TD, {
+              a11: (aD = vD).a11 * kD.a11 + aD.a21 * kD.a12 + aD.a31 * kD.a13,
+              a12: aD.a12 * kD.a11 + aD.a22 * kD.a12 + aD.a32 * kD.a13,
+              a13: aD.a13 * kD.a11 + aD.a23 * kD.a12 + aD.a33 * kD.a13,
+              a21: aD.a11 * kD.a21 + aD.a21 * kD.a22 + aD.a31 * kD.a23,
+              a22: aD.a12 * kD.a21 + aD.a22 * kD.a22 + aD.a32 * kD.a23,
+              a23: aD.a13 * kD.a21 + aD.a23 * kD.a22 + aD.a33 * kD.a23,
+              a31: aD.a11 * kD.a31 + aD.a21 * kD.a32 + aD.a31 * kD.a33,
+              a32: aD.a12 * kD.a31 + aD.a22 * kD.a32 + aD.a32 * kD.a33,
+              a33: aD.a13 * kD.a31 + aD.a23 * kD.a32 + aD.a33 * kD.a33
+            }), sD = cD.BitMatrix.createEmpty(ED.dimension, ED.dimension), ID = function(DD, ED) {
+              var aD = nD.a13 * DD + nD.a23 * ED + nD.a33;
               return {
-                x: (Ym.a11 * mm + Ym.a21 * xm + Ym.a31) / Qm,
-                y: (Ym.a12 * mm + Ym.a22 * xm + Ym.a32) / Qm
+                x: (nD.a11 * DD + nD.a21 * ED + nD.a31) / aD,
+                y: (nD.a12 * DD + nD.a22 * ED + nD.a32) / aD
               }
-            }, ym = 0; ym < xm.dimension; ym++)
-            for (var em = 0; em < xm.dimension; em++) {
-              var Fm = Km(em + .5, ym + .5);
-              cm.set(em, ym, mm.get(Math.floor(Fm.x), Math.floor(Fm.y)))
+            }, uD = 0; uD < ED.dimension; uD++)
+            for (var yD = 0; yD < ED.dimension; yD++) {
+              var SD = ID(yD + .5, uD + .5);
+              sD.set(yD, uD, DD.get(Math.floor(SD.x), Math.floor(SD.y)))
             }
           return {
-            matrix: cm,
-            mappingFunction: Km
+            matrix: sD,
+            mappingFunction: ID
           }
         }
-      }, function(mm, xm, Qm) {
-        Object.defineProperty(xm, "__esModule", {
+      }, function(DD, ED, aD) {
+        Object.defineProperty(ED, "__esModule", {
           value: !0
         });
-        var am = function(mm, xm) {
-          return Math.sqrt(Math.pow(xm.x - mm.x, 2) + Math.pow(xm.y - mm.y, 2))
+        var cD = function(DD, ED) {
+          return Math.sqrt(Math.pow(ED.x - DD.x, 2) + Math.pow(ED.y - DD.y, 2))
         };
 
-        function Xm(mm) {
-          return mm.reduce((function(mm, xm) {
-            return mm + xm
+        function mD(DD) {
+          return DD.reduce((function(DD, ED) {
+            return DD + ED
           }))
         }
 
-        function Om(mm, xm, Qm, Xm) {
-          var Om, nm, gm, Ym, cm = [{
-              x: Math.floor(mm.x),
-              y: Math.floor(mm.y)
+        function kD(DD, ED, aD, mD) {
+          var kD, TD, vD, nD, sD = [{
+              x: Math.floor(DD.x),
+              y: Math.floor(DD.y)
             }],
-            Km = Math.abs(xm.y - mm.y) > Math.abs(xm.x - mm.x);
-          Km ? (Om = Math.floor(mm.y), nm = Math.floor(mm.x), gm = Math.floor(xm.y), Ym = Math.floor(xm.x)) : (Om = Math.floor(mm.x), nm = Math.floor(mm.y), gm = Math.floor(xm.x), Ym = Math.floor(xm.y));
-          for (var ym = Math.abs(gm - Om), em = Math.abs(Ym - nm), Fm = Math.floor(-ym / 2), bm = Om < gm ? 1 : -1, Vm = nm < Ym ? 1 : -1, Dm = !0, um = Om, Pm = nm; um !== gm + bm; um += bm) {
-            var tm = Km ? Pm : um,
-              Jm = Km ? um : Pm;
-            if (Qm.get(tm, Jm) !== Dm && (Dm = !Dm, cm.push({
-                x: tm,
-                y: Jm
-              }), cm.length === Xm + 1)) break;
-            if ((Fm += em) > 0) {
-              if (Pm === Ym) break;
-              Pm += Vm, Fm -= ym
+            ID = Math.abs(ED.y - DD.y) > Math.abs(ED.x - DD.x);
+          ID ? (kD = Math.floor(DD.y), TD = Math.floor(DD.x), vD = Math.floor(ED.y), nD = Math.floor(ED.x)) : (kD = Math.floor(DD.x), TD = Math.floor(DD.y), vD = Math.floor(ED.x), nD = Math.floor(ED.y));
+          for (var uD = Math.abs(vD - kD), yD = Math.abs(nD - TD), SD = Math.floor(-uD / 2), CD = kD < vD ? 1 : -1, FD = TD < nD ? 1 : -1, jD = !0, VD = kD, eD = TD; VD !== vD + CD; VD += CD) {
+            var bD = ID ? eD : VD,
+              WD = ID ? VD : eD;
+            if (aD.get(bD, WD) !== jD && (jD = !jD, sD.push({
+                x: bD,
+                y: WD
+              }), sD.length === mD + 1)) break;
+            if ((SD += yD) > 0) {
+              if (eD === nD) break;
+              eD += FD, SD -= uD
             }
           }
-          for (var Am = [], Zm = 0; Zm < Xm; Zm++) cm[Zm] && cm[Zm + 1] ? Am.push(am(cm[Zm], cm[Zm + 1])) : Am.push(0);
-          return Am
+          for (var wD = [], MD = 0; MD < mD; MD++) sD[MD] && sD[MD + 1] ? wD.push(cD(sD[MD], sD[MD + 1])) : wD.push(0);
+          return wD
         }
 
-        function nm(mm, xm, Qm, am) {
-          var Xm, nm = xm.y - mm.y,
-            gm = xm.x - mm.x,
-            Ym = Om(mm, xm, Qm, Math.ceil(am / 2)),
-            cm = Om(mm, {
-              x: mm.x - gm,
-              y: mm.y - nm
-            }, Qm, Math.ceil(am / 2)),
-            Km = Ym.shift() + cm.shift() - 1;
-          return (Xm = cm.concat(Km)).concat.apply(Xm, Ym)
+        function TD(DD, ED, aD, cD) {
+          var mD, TD = ED.y - DD.y,
+            vD = ED.x - DD.x,
+            nD = kD(DD, ED, aD, Math.ceil(cD / 2)),
+            sD = kD(DD, {
+              x: DD.x - vD,
+              y: DD.y - TD
+            }, aD, Math.ceil(cD / 2)),
+            ID = nD.shift() + sD.shift() - 1;
+          return (mD = sD.concat(ID)).concat.apply(mD, nD)
         }
 
-        function gm(mm, xm) {
-          var Qm = Xm(mm) / Xm(xm),
-            am = 0;
-          return xm.forEach((function(xm, Xm) {
-            am += Math.pow(mm[Xm] - xm * Qm, 2)
+        function vD(DD, ED) {
+          var aD = mD(DD) / mD(ED),
+            cD = 0;
+          return ED.forEach((function(ED, mD) {
+            cD += Math.pow(DD[mD] - ED * aD, 2)
           })), {
-            averageSize: Qm,
-            error: am
+            averageSize: aD,
+            error: cD
           }
         }
 
-        function Ym(mm, xm, Qm) {
+        function nD(DD, ED, aD) {
           try {
-            var am = nm(mm, {
+            var cD = TD(DD, {
                 x: -1,
-                y: mm.y
-              }, Qm, xm.length),
-              Xm = nm(mm, {
-                x: mm.x,
+                y: DD.y
+              }, aD, ED.length),
+              mD = TD(DD, {
+                x: DD.x,
                 y: -1
-              }, Qm, xm.length),
-              Om = nm(mm, {
-                x: Math.max(0, mm.x - mm.y) - 1,
-                y: Math.max(0, mm.y - mm.x) - 1
-              }, Qm, xm.length),
-              Ym = nm(mm, {
-                x: Math.min(Qm.width, mm.x + mm.y) + 1,
-                y: Math.min(Qm.height, mm.y + mm.x) + 1
-              }, Qm, xm.length),
-              cm = gm(am, xm),
-              Km = gm(Xm, xm),
-              ym = gm(Om, xm),
-              em = gm(Ym, xm),
-              Fm = Math.sqrt(cm.error * cm.error + Km.error * Km.error + ym.error * ym.error + em.error * em.error),
-              bm = (cm.averageSize + Km.averageSize + ym.averageSize + em.averageSize) / 4;
-            return Fm + (Math.pow(cm.averageSize - bm, 2) + Math.pow(Km.averageSize - bm, 2) + Math.pow(ym.averageSize - bm, 2) + Math.pow(em.averageSize - bm, 2)) / bm
-          } catch (Vm) {
+              }, aD, ED.length),
+              kD = TD(DD, {
+                x: Math.max(0, DD.x - DD.y) - 1,
+                y: Math.max(0, DD.y - DD.x) - 1
+              }, aD, ED.length),
+              nD = TD(DD, {
+                x: Math.min(aD.width, DD.x + DD.y) + 1,
+                y: Math.min(aD.height, DD.y + DD.x) + 1
+              }, aD, ED.length),
+              sD = vD(cD, ED),
+              ID = vD(mD, ED),
+              uD = vD(kD, ED),
+              yD = vD(nD, ED),
+              SD = Math.sqrt(sD.error * sD.error + ID.error * ID.error + uD.error * uD.error + yD.error * yD.error),
+              CD = (sD.averageSize + ID.averageSize + uD.averageSize + yD.averageSize) / 4;
+            return SD + (Math.pow(sD.averageSize - CD, 2) + Math.pow(ID.averageSize - CD, 2) + Math.pow(uD.averageSize - CD, 2) + Math.pow(yD.averageSize - CD, 2)) / CD
+          } catch (FD) {
             return 1 / 0
           }
         }
 
-        function cm(mm, xm) {
-          for (var Qm = Math.round(xm.x); mm.get(Qm, Math.round(xm.y));) Qm--;
-          for (var am = Math.round(xm.x); mm.get(am, Math.round(xm.y));) am++;
-          for (var Xm = (Qm + am) / 2, Om = Math.round(xm.y); mm.get(Math.round(Xm), Om);) Om--;
-          for (var nm = Math.round(xm.y); mm.get(Math.round(Xm), nm);) nm++;
+        function sD(DD, ED) {
+          for (var aD = Math.round(ED.x); DD.get(aD, Math.round(ED.y));) aD--;
+          for (var cD = Math.round(ED.x); DD.get(cD, Math.round(ED.y));) cD++;
+          for (var mD = (aD + cD) / 2, kD = Math.round(ED.y); DD.get(Math.round(mD), kD);) kD--;
+          for (var TD = Math.round(ED.y); DD.get(Math.round(mD), TD);) TD++;
           return {
-            x: Xm,
-            y: (Om + nm) / 2
+            x: mD,
+            y: (kD + TD) / 2
           }
         }
 
-        function Km(mm, xm, Qm, Om, gm) {
-          var cm, Km, ym;
+        function ID(DD, ED, aD, kD, vD) {
+          var sD, ID, uD;
           try {
-            cm = function(mm, xm, Qm, Om) {
-              var gm = (Xm(nm(mm, Qm, Om, 5)) / 7 + Xm(nm(mm, xm, Om, 5)) / 7 + Xm(nm(Qm, mm, Om, 5)) / 7 + Xm(nm(xm, mm, Om, 5)) / 7) / 4;
-              if (gm < 1) throw new Error("Invalid module size");
-              var Ym = Math.round(am(mm, xm) / gm),
-                cm = Math.round(am(mm, Qm) / gm),
-                Km = Math.floor((Ym + cm) / 2) + 7;
-              switch (Km % 4) {
+            sD = function(DD, ED, aD, kD) {
+              var vD = (mD(TD(DD, aD, kD, 5)) / 7 + mD(TD(DD, ED, kD, 5)) / 7 + mD(TD(aD, DD, kD, 5)) / 7 + mD(TD(ED, DD, kD, 5)) / 7) / 4;
+              if (vD < 1) throw new Error("Invalid module size");
+              var nD = Math.round(cD(DD, ED) / vD),
+                sD = Math.round(cD(DD, aD) / vD),
+                ID = Math.floor((nD + sD) / 2) + 7;
+              switch (ID % 4) {
                 case 0:
-                  Km++;
+                  ID++;
                   break;
                 case 2:
-                  Km--
+                  ID--
               }
               return {
-                dimension: Km,
-                moduleSize: gm
+                dimension: ID,
+                moduleSize: vD
               }
-            }(Om, Qm, gm, mm), Km = cm.dimension, ym = cm.moduleSize
-          } catch (Pm) {
+            }(kD, aD, vD, DD), ID = sD.dimension, uD = sD.moduleSize
+          } catch (eD) {
             return null
           }
-          var em = Qm.x - Om.x + gm.x,
-            Fm = Qm.y - Om.y + gm.y,
-            bm = (am(Om, gm) + am(Om, Qm)) / 2 / ym,
-            Vm = 1 - 3 / bm,
-            Dm = {
-              x: Om.x + Vm * (em - Om.x),
-              y: Om.y + Vm * (Fm - Om.y)
+          var yD = aD.x - kD.x + vD.x,
+            SD = aD.y - kD.y + vD.y,
+            CD = (cD(kD, vD) + cD(kD, aD)) / 2 / uD,
+            FD = 1 - 3 / CD,
+            jD = {
+              x: kD.x + FD * (yD - kD.x),
+              y: kD.y + FD * (SD - kD.y)
             },
-            um = xm.map((function(xm) {
-              var Qm = (xm.top.startX + xm.top.endX + xm.bottom.startX + xm.bottom.endX) / 4,
-                Om = (xm.top.y + xm.bottom.y + 1) / 2;
-              if (mm.get(Math.floor(Qm), Math.floor(Om))) {
-                var nm = [xm.top.endX - xm.top.startX, xm.bottom.endX - xm.bottom.startX, xm.bottom.y - xm.top.y + 1];
-                return Xm(nm), {
-                  x: Qm,
-                  y: Om,
-                  score: Ym({
-                    x: Math.floor(Qm),
-                    y: Math.floor(Om)
-                  }, [1, 1, 1], mm) + am({
-                    x: Qm,
-                    y: Om
-                  }, Dm)
+            VD = ED.map((function(ED) {
+              var aD = (ED.top.startX + ED.top.endX + ED.bottom.startX + ED.bottom.endX) / 4,
+                kD = (ED.top.y + ED.bottom.y + 1) / 2;
+              if (DD.get(Math.floor(aD), Math.floor(kD))) {
+                var TD = [ED.top.endX - ED.top.startX, ED.bottom.endX - ED.bottom.startX, ED.bottom.y - ED.top.y + 1];
+                return mD(TD), {
+                  x: aD,
+                  y: kD,
+                  score: nD({
+                    x: Math.floor(aD),
+                    y: Math.floor(kD)
+                  }, [1, 1, 1], DD) + cD({
+                    x: aD,
+                    y: kD
+                  }, jD)
                 }
               }
-            })).filter((function(mm) {
-              return !!mm
-            })).sort((function(mm, xm) {
-              return mm.score - xm.score
+            })).filter((function(DD) {
+              return !!DD
+            })).sort((function(DD, ED) {
+              return DD.score - ED.score
             }));
           return {
-            alignmentPattern: bm >= 15 && um.length ? um[0] : Dm,
-            dimension: Km
+            alignmentPattern: CD >= 15 && VD.length ? VD[0] : jD,
+            dimension: ID
           }
         }
-        xm.locate = function(mm) {
-          for (var xm = [], Qm = [], Om = [], nm = [], gm = function(am) {
-              for (var gm = 0, Ym = !1, cm = [0, 0, 0, 0, 0], Km = function(xm) {
-                  var Om = mm.get(xm, am);
-                  if (Om === Ym) gm++;
+        ED.locate = function(DD) {
+          for (var ED = [], aD = [], kD = [], TD = [], vD = function(cD) {
+              for (var vD = 0, nD = !1, sD = [0, 0, 0, 0, 0], ID = function(ED) {
+                  var kD = DD.get(ED, cD);
+                  if (kD === nD) vD++;
                   else {
-                    cm = [cm[1], cm[2], cm[3], cm[4], gm], gm = 1, Ym = Om;
-                    var Km = Xm(cm) / 7,
-                      ym = Math.abs(cm[0] - Km) < Km && Math.abs(cm[1] - Km) < Km && Math.abs(cm[2] - 3 * Km) < 3 * Km && Math.abs(cm[3] - Km) < Km && Math.abs(cm[4] - Km) < Km && !Om,
-                      em = Xm(cm.slice(-3)) / 3,
-                      Fm = Math.abs(cm[2] - em) < em && Math.abs(cm[3] - em) < em && Math.abs(cm[4] - em) < em && Om;
-                    if (ym) {
-                      var bm = xm - cm[3] - cm[4],
-                        Vm = bm - cm[2],
-                        Dm = {
-                          startX: Vm,
-                          endX: bm,
-                          y: am
+                    sD = [sD[1], sD[2], sD[3], sD[4], vD], vD = 1, nD = kD;
+                    var ID = mD(sD) / 7,
+                      uD = Math.abs(sD[0] - ID) < ID && Math.abs(sD[1] - ID) < ID && Math.abs(sD[2] - 3 * ID) < 3 * ID && Math.abs(sD[3] - ID) < ID && Math.abs(sD[4] - ID) < ID && !kD,
+                      yD = mD(sD.slice(-3)) / 3,
+                      SD = Math.abs(sD[2] - yD) < yD && Math.abs(sD[3] - yD) < yD && Math.abs(sD[4] - yD) < yD && kD;
+                    if (uD) {
+                      var CD = ED - sD[3] - sD[4],
+                        FD = CD - sD[2],
+                        jD = {
+                          startX: FD,
+                          endX: CD,
+                          y: cD
                         };
-                      (um = Qm.filter((function(mm) {
-                        return Vm >= mm.bottom.startX && Vm <= mm.bottom.endX || bm >= mm.bottom.startX && Vm <= mm.bottom.endX || Vm <= mm.bottom.startX && bm >= mm.bottom.endX && cm[2] / (mm.bottom.endX - mm.bottom.startX) < 1.5 && cm[2] / (mm.bottom.endX - mm.bottom.startX) > .5
-                      }))).length > 0 ? um[0].bottom = Dm : Qm.push({
-                        top: Dm,
-                        bottom: Dm
+                      (VD = aD.filter((function(DD) {
+                        return FD >= DD.bottom.startX && FD <= DD.bottom.endX || CD >= DD.bottom.startX && FD <= DD.bottom.endX || FD <= DD.bottom.startX && CD >= DD.bottom.endX && sD[2] / (DD.bottom.endX - DD.bottom.startX) < 1.5 && sD[2] / (DD.bottom.endX - DD.bottom.startX) > .5
+                      }))).length > 0 ? VD[0].bottom = jD : aD.push({
+                        top: jD,
+                        bottom: jD
                       })
                     }
-                    if (Fm) {
-                      var um, Pm = xm - cm[4],
-                        tm = Pm - cm[3];
-                      Dm = {
-                        startX: tm,
-                        y: am,
-                        endX: Pm
-                      }, (um = nm.filter((function(mm) {
-                        return tm >= mm.bottom.startX && tm <= mm.bottom.endX || Pm >= mm.bottom.startX && tm <= mm.bottom.endX || tm <= mm.bottom.startX && Pm >= mm.bottom.endX && cm[2] / (mm.bottom.endX - mm.bottom.startX) < 1.5 && cm[2] / (mm.bottom.endX - mm.bottom.startX) > .5
-                      }))).length > 0 ? um[0].bottom = Dm : nm.push({
-                        top: Dm,
-                        bottom: Dm
+                    if (SD) {
+                      var VD, eD = ED - sD[4],
+                        bD = eD - sD[3];
+                      jD = {
+                        startX: bD,
+                        y: cD,
+                        endX: eD
+                      }, (VD = TD.filter((function(DD) {
+                        return bD >= DD.bottom.startX && bD <= DD.bottom.endX || eD >= DD.bottom.startX && bD <= DD.bottom.endX || bD <= DD.bottom.startX && eD >= DD.bottom.endX && sD[2] / (DD.bottom.endX - DD.bottom.startX) < 1.5 && sD[2] / (DD.bottom.endX - DD.bottom.startX) > .5
+                      }))).length > 0 ? VD[0].bottom = jD : TD.push({
+                        top: jD,
+                        bottom: jD
                       })
                     }
                   }
-                }, ym = -1; ym <= mm.width; ym++) Km(ym);
-              xm.push.apply(xm, Qm.filter((function(mm) {
-                return mm.bottom.y !== am && mm.bottom.y - mm.top.y >= 2
-              }))), Qm = Qm.filter((function(mm) {
-                return mm.bottom.y === am
-              })), Om.push.apply(Om, nm.filter((function(mm) {
-                return mm.bottom.y !== am
-              }))), nm = nm.filter((function(mm) {
-                return mm.bottom.y === am
+                }, uD = -1; uD <= DD.width; uD++) ID(uD);
+              ED.push.apply(ED, aD.filter((function(DD) {
+                return DD.bottom.y !== cD && DD.bottom.y - DD.top.y >= 2
+              }))), aD = aD.filter((function(DD) {
+                return DD.bottom.y === cD
+              })), kD.push.apply(kD, TD.filter((function(DD) {
+                return DD.bottom.y !== cD
+              }))), TD = TD.filter((function(DD) {
+                return DD.bottom.y === cD
               }))
-            }, ym = 0; ym <= mm.height; ym++) gm(ym);
-          xm.push.apply(xm, Qm.filter((function(mm) {
-            return mm.bottom.y - mm.top.y >= 2
-          }))), Om.push.apply(Om, nm);
-          var em = xm.filter((function(mm) {
-            return mm.bottom.y - mm.top.y >= 2
-          })).map((function(xm) {
-            var Qm = (xm.top.startX + xm.top.endX + xm.bottom.startX + xm.bottom.endX) / 4,
-              am = (xm.top.y + xm.bottom.y + 1) / 2;
-            if (mm.get(Math.round(Qm), Math.round(am))) {
-              var Om = [xm.top.endX - xm.top.startX, xm.bottom.endX - xm.bottom.startX, xm.bottom.y - xm.top.y + 1],
-                nm = Xm(Om) / Om.length;
+            }, uD = 0; uD <= DD.height; uD++) vD(uD);
+          ED.push.apply(ED, aD.filter((function(DD) {
+            return DD.bottom.y - DD.top.y >= 2
+          }))), kD.push.apply(kD, TD);
+          var yD = ED.filter((function(DD) {
+            return DD.bottom.y - DD.top.y >= 2
+          })).map((function(ED) {
+            var aD = (ED.top.startX + ED.top.endX + ED.bottom.startX + ED.bottom.endX) / 4,
+              cD = (ED.top.y + ED.bottom.y + 1) / 2;
+            if (DD.get(Math.round(aD), Math.round(cD))) {
+              var kD = [ED.top.endX - ED.top.startX, ED.bottom.endX - ED.bottom.startX, ED.bottom.y - ED.top.y + 1],
+                TD = mD(kD) / kD.length;
               return {
-                score: Ym({
-                  x: Math.round(Qm),
-                  y: Math.round(am)
-                }, [1, 1, 3, 1, 1], mm),
-                x: Qm,
-                y: am,
-                size: nm
+                score: nD({
+                  x: Math.round(aD),
+                  y: Math.round(cD)
+                }, [1, 1, 3, 1, 1], DD),
+                x: aD,
+                y: cD,
+                size: TD
               }
             }
-          })).filter((function(mm) {
-            return !!mm
-          })).sort((function(mm, xm) {
-            return mm.score - xm.score
-          })).map((function(mm, xm, Qm) {
-            if (xm > 4) return null;
-            var am = Qm.filter((function(mm, Qm) {
-              return xm !== Qm
-            })).map((function(xm) {
+          })).filter((function(DD) {
+            return !!DD
+          })).sort((function(DD, ED) {
+            return DD.score - ED.score
+          })).map((function(DD, ED, aD) {
+            if (ED > 4) return null;
+            var cD = aD.filter((function(DD, aD) {
+              return ED !== aD
+            })).map((function(ED) {
               return {
-                x: xm.x,
-                y: xm.y,
-                score: xm.score + Math.pow(xm.size - mm.size, 2) / mm.size,
-                size: xm.size
+                x: ED.x,
+                y: ED.y,
+                score: ED.score + Math.pow(ED.size - DD.size, 2) / DD.size,
+                size: ED.size
               }
-            })).sort((function(mm, xm) {
-              return mm.score - xm.score
+            })).sort((function(DD, ED) {
+              return DD.score - ED.score
             }));
-            if (am.length < 2) return null;
-            var Xm = mm.score + am[0].score + am[1].score;
+            if (cD.length < 2) return null;
+            var mD = DD.score + cD[0].score + cD[1].score;
             return {
-              points: [mm].concat(am.slice(0, 2)),
-              score: Xm
+              points: [DD].concat(cD.slice(0, 2)),
+              score: mD
             }
-          })).filter((function(mm) {
-            return !!mm
-          })).sort((function(mm, xm) {
-            return mm.score - xm.score
+          })).filter((function(DD) {
+            return !!DD
+          })).sort((function(DD, ED) {
+            return DD.score - ED.score
           }));
-          if (0 === em.length) return null;
-          var Fm = function(mm, xm, Qm) {
-              var Xm, Om, nm, gm, Ym, cm, Km, ym = am(mm, xm),
-                em = am(xm, Qm),
-                Fm = am(mm, Qm);
-              return em >= ym && em >= Fm ? (Ym = (Xm = [xm, mm, Qm])[0], cm = Xm[1], Km = Xm[2]) : Fm >= em && Fm >= ym ? (Ym = (Om = [mm, xm, Qm])[0], cm = Om[1], Km = Om[2]) : (Ym = (nm = [mm, Qm, xm])[0], cm = nm[1], Km = nm[2]), (Km.x - cm.x) * (Ym.y - cm.y) - (Km.y - cm.y) * (Ym.x - cm.x) < 0 && (Ym = (gm = [Km, Ym])[0], Km = gm[1]), {
-                bottomLeft: Ym,
-                topLeft: cm,
-                topRight: Km
+          if (0 === yD.length) return null;
+          var SD = function(DD, ED, aD) {
+              var mD, kD, TD, vD, nD, sD, ID, uD = cD(DD, ED),
+                yD = cD(ED, aD),
+                SD = cD(DD, aD);
+              return yD >= uD && yD >= SD ? (nD = (mD = [ED, DD, aD])[0], sD = mD[1], ID = mD[2]) : SD >= yD && SD >= uD ? (nD = (kD = [DD, ED, aD])[0], sD = kD[1], ID = kD[2]) : (nD = (TD = [DD, aD, ED])[0], sD = TD[1], ID = TD[2]), (ID.x - sD.x) * (nD.y - sD.y) - (ID.y - sD.y) * (nD.x - sD.x) < 0 && (nD = (vD = [ID, nD])[0], ID = vD[1]), {
+                bottomLeft: nD,
+                topLeft: sD,
+                topRight: ID
               }
-            }(em[0].points[0], em[0].points[1], em[0].points[2]),
-            bm = Fm.topRight,
-            Vm = Fm.topLeft,
-            Dm = Fm.bottomLeft,
-            um = Km(mm, Om, bm, Vm, Dm),
-            Pm = [];
-          um && Pm.push({
+            }(yD[0].points[0], yD[0].points[1], yD[0].points[2]),
+            CD = SD.topRight,
+            FD = SD.topLeft,
+            jD = SD.bottomLeft,
+            VD = ID(DD, kD, CD, FD, jD),
+            eD = [];
+          VD && eD.push({
             alignmentPattern: {
-              x: um.alignmentPattern.x,
-              y: um.alignmentPattern.y
+              x: VD.alignmentPattern.x,
+              y: VD.alignmentPattern.y
             },
             bottomLeft: {
-              x: Dm.x,
-              y: Dm.y
+              x: jD.x,
+              y: jD.y
             },
-            dimension: um.dimension,
+            dimension: VD.dimension,
             topLeft: {
-              x: Vm.x,
-              y: Vm.y
+              x: FD.x,
+              y: FD.y
             },
             topRight: {
-              x: bm.x,
-              y: bm.y
+              x: CD.x,
+              y: CD.y
             }
           });
-          var tm = cm(mm, bm),
-            Jm = cm(mm, Vm),
-            Am = cm(mm, Dm),
-            Zm = Km(mm, Om, tm, Jm, Am);
-          return Zm && Pm.push({
+          var bD = sD(DD, CD),
+            WD = sD(DD, FD),
+            wD = sD(DD, jD),
+            MD = ID(DD, kD, bD, WD, wD);
+          return MD && eD.push({
             alignmentPattern: {
-              x: Zm.alignmentPattern.x,
-              y: Zm.alignmentPattern.y
+              x: MD.alignmentPattern.x,
+              y: MD.alignmentPattern.y
             },
             bottomLeft: {
-              x: Am.x,
-              y: Am.y
+              x: wD.x,
+              y: wD.y
             },
             topLeft: {
-              x: Jm.x,
-              y: Jm.y
+              x: WD.x,
+              y: WD.y
             },
             topRight: {
-              x: tm.x,
-              y: tm.y
+              x: bD.x,
+              y: bD.y
             },
-            dimension: Zm.dimension
-          }), 0 === Pm.length ? null : Pm
+            dimension: MD.dimension
+          }), 0 === eD.length ? null : eD
         }
       }]).default
-    }, mm.exports = xm()
+    }, DD.exports = ED()
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

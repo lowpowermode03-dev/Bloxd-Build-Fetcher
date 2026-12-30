@@ -1,130 +1,130 @@
 export const id = 330;
 export const ids = [330];
 export const modules = {
-  44522: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      reportLowDroppedToClassic: () => Fm,
-      reportShaderPackCouldntRun: () => ym,
-      reportShaderPackFailedInGame: () => em,
-      reportShaderPackSession: () => bm
+  44931: (DD, ED, aD) => {
+    aD.r(ED), aD.d(ED, {
+      reportLowDroppedToClassic: () => SD,
+      reportShaderPackCouldntRun: () => uD,
+      reportShaderPackFailedInGame: () => yD,
+      reportShaderPackSession: () => CD
     });
-    var am = Qm(433),
-      Xm = Qm(896),
-      Om = Qm(1985),
-      nm = Qm(2469),
-      gm = Qm(1994),
-      Ym = Qm(42596),
-      cm = Qm(1189),
-      Km = Qm(42585);
+    var cD = aD(412),
+      mD = aD(875),
+      kD = aD(2053),
+      TD = aD(2536),
+      vD = aD(2062),
+      nD = aD(42972),
+      sD = aD(1254),
+      ID = aD(42967);
 
-    function ym(mm) {
-      (0, nm.reportClientError)("matchmake_failed", mm, am.k[am.k.SHADER_PACK])
+    function uD(DD) {
+      (0, TD.reportClientError)("matchmake_failed", DD, cD.p[cD.p.SHADER_PACK])
     }
 
-    function em() {
-      ym("shaderPack:failedToCompile"), Km.shaderPackPage.loadActivePreset().then((async mm => {
-        if (null !== mm && void 0 !== mm && mm.presetCopy) {
+    function yD() {
+      uD("shaderPack:failedToCompile"), ID.shaderPackPage.loadActivePreset().then((async DD => {
+        if (null !== DD && void 0 !== DD && DD.presetCopy) {
           const {
-            turnOffFailedPreset: xm
-          } = await Qm.e(203).then((() => Qm(11086)));
-          await xm(mm.presetCopy)
-        } else if (null !== mm && void 0 !== mm && mm.fromTestArm) {
+            turnOffFailedPreset: ED
+          } = await aD.e(203).then((() => aD(11115)));
+          await ED(DD.presetCopy)
+        } else if (null !== DD && void 0 !== DD && DD.fromTestArm) {
           const {
-            noteShaderPackPresetV2LowFailed: mm
-          } = await Promise.resolve().then((() => Qm(6511)));
-          mm()
+            noteShaderPackPresetV2LowFailed: DD
+          } = await Promise.resolve().then((() => aD(6503)));
+          DD()
         }
-      })).catch((mm => {
-        console.error("Failed to turn off the shader pack preset", mm)
+      })).catch((DD => {
+        console.error("Failed to turn off the shader pack preset", DD)
       }))
     }
 
-    function Fm() {
-      ym("shaderPack:lowDroppedToClassic"), Km.shaderPackPage.loadActivePreset().then((async mm => {
-        if (null !== mm && void 0 !== mm && mm.presetCopy) {
+    function SD() {
+      uD("shaderPack:lowDroppedToClassic"), ID.shaderPackPage.loadActivePreset().then((async DD => {
+        if (null !== DD && void 0 !== DD && DD.presetCopy) {
           const {
-            turnOffFailedPreset: xm
-          } = await Qm.e(203).then((() => Qm(11086)));
-          await xm(mm.presetCopy)
-        } else if (null !== mm && void 0 !== mm && mm.fromTestArm) {
+            turnOffFailedPreset: ED
+          } = await aD.e(203).then((() => aD(11115)));
+          await ED(DD.presetCopy)
+        } else if (null !== DD && void 0 !== DD && DD.fromTestArm) {
           const {
-            noteShaderPackPresetV2LowDroppedOnGl: mm
-          } = await Promise.resolve().then((() => Qm(6511)));
-          mm()
+            noteShaderPackPresetV2LowDroppedOnGl: DD
+          } = await Promise.resolve().then((() => aD(6503)));
+          DD()
         }
-      })).catch((mm => {
-        console.error("Failed to turn off the Low WebGL2 dropped", mm)
+      })).catch((DD => {
+        console.error("Failed to turn off the Low WebGL2 dropped", DD)
       }))
     }
-    async function bm(mm, xm) {
-      var Qm;
-      const am = null === (Qm = await Km.shaderPackPage.preload()) || void 0 === Qm ? void 0 : Qm.listing,
-        nm = (0, Ym.e)();
-      am && null !== nm && await gm.b.reportShaderPackSession(mm, {
-        packId: am.packId,
-        sourceHash: am.sourceHash,
-        game: (0, Om.i)(xm, Xm.K, "other"),
-        playSessionId: nm,
-        visitSessionId: (0, cm.g)()
+    async function CD(DD, ED) {
+      var aD;
+      const cD = null === (aD = await ID.shaderPackPage.preload()) || void 0 === aD ? void 0 : aD.listing,
+        TD = (0, nD.e)();
+      cD && null !== TD && await vD.b.reportShaderPackSession(DD, {
+        packId: cD.packId,
+        sourceHash: cD.sourceHash,
+        game: (0, kD.d)(ED, mD.L, "other"),
+        playSessionId: TD,
+        visitSessionId: (0, sD.j)()
       })
     }
   },
-  42596: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => em,
-      g: () => Km,
-      i: () => Fm,
-      m: () => ym
+  42972: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => yD,
+      i: () => ID,
+      j: () => SD,
+      n: () => uD
     });
-    var am = Qm(135),
-      Xm = Qm(1108),
-      Om = Qm(1197),
-      nm = Qm(32);
-    const gm = {
+    var cD = aD(148),
+      mD = aD(1135),
+      kD = aD(1260),
+      TD = aD(44);
+    const vD = {
         idStorageKey: "playSessionId",
         lastActivityStorageKey: "playSessionLastActivityMs",
         expiryMs: 3e5
       },
-      Ym = "playSessionGameNameWithVariation",
-      cm = "wasMatchmakePlayer";
+      nD = "playSessionGameNameWithVariation",
+      sD = "wasMatchmakePlayer";
 
-    function Km() {
-      let mm = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : nm.i;
-      (0, Om.i)(mm, gm)
+    function ID() {
+      let DD = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : TD.j;
+      (0, kD.i)(DD, vD)
     }
 
-    function ym() {
-      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : nm.i).setItem(cm, !0)
+    function uD() {
+      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : TD.j).setItem(sD, !0)
     }
 
-    function em() {
-      let mm = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : nm.i;
-      return (0, Om.c)(mm, gm)
+    function yD() {
+      let DD = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : TD.j;
+      return (0, kD.c)(DD, vD)
     }
 
-    function Fm(mm) {
-      let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : nm.i;
-      const Qm = (0, Om.c)(xm, gm),
-        Km = function(mm) {
-          const xm = mm.getItem(Ym);
-          return "string" !== typeof xm ? null : xm
-        }(xm),
-        ym = function() {
-          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : nm.i).getItem(cm)
-        }(xm);
-      let em;
-      return em = null !== Qm && null !== Km && (0, Om.e)(xm, gm) && function(mm, xm, Qm) {
-          const Xm = (0, am.qb)(mm),
-            Om = (0, am.qb)(xm),
-            nm = (0, am.ob)(mm),
-            gm = (0, am.ob)(xm);
-          return !(Xm !== Om || !Qm) || Xm === Om && nm === gm
-        }(Km, mm, ym) ? Qm : (0, Xm.g)(), (0, Om.k)(xm, gm, em), xm.setItem(Ym, mm),
+    function SD(DD) {
+      let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : TD.j;
+      const aD = (0, kD.c)(ED, vD),
+        ID = function(DD) {
+          const ED = DD.getItem(nD);
+          return "string" !== typeof ED ? null : ED
+        }(ED),
+        uD = function() {
+          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : TD.j).getItem(sD)
+        }(ED);
+      let yD;
+      return yD = null !== aD && null !== ID && (0, kD.e)(ED, vD) && function(DD, ED, aD) {
+          const mD = (0, cD.Gb)(DD),
+            kD = (0, cD.Gb)(ED),
+            TD = (0, cD.Ab)(DD),
+            vD = (0, cD.Ab)(ED);
+          return !(mD !== kD || !aD) || mD === kD && TD === vD
+        }(ID, DD, uD) ? aD : (0, mD.e)(), (0, kD.l)(ED, vD, yD), ED.setItem(nD, DD),
         function() {
-          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : nm.i).removeItem(cm)
-        }(xm), em
+          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : TD.j).removeItem(sD)
+        }(ED), yD
     }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

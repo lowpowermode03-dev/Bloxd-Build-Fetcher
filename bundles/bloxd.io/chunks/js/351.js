@@ -1,449 +1,449 @@
 export const id = 351;
 export const ids = [351];
 export const modules = {
-  44659: (mm, xm, Qm) => {
-    function am(mm) {
-      return "string" === typeof mm ? mm : mm.key
+  45089: (DD, ED, aD) => {
+    function cD(DD) {
+      return "string" === typeof DD ? DD : DD.key
     }
-    Qm.d(xm, {
-      c: () => Xm,
-      e: () => am
+    aD.d(ED, {
+      b: () => mD,
+      c: () => cD
     });
-    class Xm {
-      constructor(mm, xm) {
-        this.layout = xm, this.layers = new Map;
-        const Qm = mm.split("\n"),
-          am = xm.imagesPerAtlas.reduce(((mm, xm) => mm + xm), 0);
-        Qm.length === am && xm.blockAtlasUrls.length === xm.imagesPerAtlas.length ? Qm.forEach(((mm, xm) => {
-          this.layers.set(mm, xm)
-        })) : console.warn(`[blockIcon] icons draw from texture files: ${Qm.length} texture names for the built atlas's ${am} layers`)
+    class mD {
+      constructor(DD, ED) {
+        this.layout = ED, this.layers = new Map;
+        const aD = DD.split("\n"),
+          cD = ED.imagesPerAtlas.reduce(((DD, ED) => DD + ED), 0);
+        aD.length === cD && ED.blockAtlasUrls.length === ED.imagesPerAtlas.length ? aD.forEach(((DD, ED) => {
+          this.layers.set(DD, ED)
+        })) : console.warn(`[blockIcon] icons draw from texture files: ${aD.length} texture names for the built atlas's ${cD} layers`)
       }
-      cell(mm, xm) {
-        const Qm = this.layers.get(mm);
-        if (void 0 === Qm) return null;
+      cell(DD, ED) {
+        const aD = this.layers.get(DD);
+        if (void 0 === aD) return null;
         const {
-          blockAtlasUrls: am,
-          imagesPerAtlas: Xm,
-          blockAtlasWidth: Om
+          blockAtlasUrls: cD,
+          imagesPerAtlas: mD,
+          blockAtlasWidth: kD
         } = this.layout;
-        let nm = 0,
-          gm = Qm;
-        for (; gm >= Xm[nm];) gm -= Xm[nm], nm++;
+        let TD = 0,
+          vD = aD;
+        for (; vD >= mD[TD];) vD -= mD[TD], TD++;
         return {
-          key: `atlas:${Qm}`,
-          sheetUrl: am[nm],
-          top: gm * Om,
-          size: Om,
-          fileUrl: xm
+          key: `atlas:${aD}`,
+          sheetUrl: cD[TD],
+          top: vD * kD,
+          size: kD,
+          fileUrl: ED
         }
       }
     }
   },
-  44668: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => Xm,
-      i: () => Pm,
-      j: () => um,
-      l: () => Dm,
-      o: () => Vm,
-      p: () => Fm
+  45094: (DD, ED, aD) => {
+    aD.d(ED, {
+      d: () => mD,
+      f: () => eD,
+      j: () => VD,
+      k: () => jD,
+      n: () => FD,
+      r: () => SD
     });
-    const am = 4,
-      Xm = 1e4;
-    let Om = 0,
-      nm = 0,
-      gm = 0,
-      Ym = 0,
-      cm = 0,
-      Km = 0,
-      ym = !1;
-    const em = [];
+    const cD = 4,
+      mD = 1e4;
+    let kD = 0,
+      TD = 0,
+      vD = 0,
+      nD = 0,
+      sD = 0,
+      ID = 0,
+      uD = !1;
+    const yD = [];
 
-    function Fm(mm) {
-      em.push(mm), bm()
+    function SD(DD) {
+      yD.push(DD), CD()
     }
 
-    function bm() {
-      if (!ym) {
-        ym = !0;
+    function CD() {
+      if (!uD) {
+        uD = !0;
         try {
-          for (; Km < am && em.length > 0;) {
-            const mm = em.shift();
-            Km++;
-            let xm = !1;
-            const Qm = () => {
-                xm || (xm = !0, clearTimeout(am), Km--, bm())
+          for (; ID < cD && yD.length > 0;) {
+            const DD = yD.shift();
+            ID++;
+            let ED = !1;
+            const aD = () => {
+                ED || (ED = !0, clearTimeout(cD), ID--, CD())
               },
-              am = setTimeout(Qm, Xm);
-            mm(Qm)
+              cD = setTimeout(aD, mD);
+            DD(aD)
           }
         } finally {
-          ym = !1
+          uD = !1
         }
       }
     }
 
-    function Vm(mm, xm) {
-      let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-      Om += Qm, nm += Qm * mm, gm += Qm * xm
+    function FD(DD, ED) {
+      let aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      kD += aD, TD += aD * DD, vD += aD * ED
     }
 
-    function Dm() {
-      Ym++
+    function jD() {
+      nD++
     }
 
-    function um() {
-      cm++
+    function VD() {
+      sD++
     }
 
-    function Pm() {
+    function eD() {
       return {
-        keptImages: Om,
-        keptImageKiB: Math.round(nm / 1024),
-        keptDecodedKiB: Math.round(gm / 1024),
-        imageRedecodes: Ym,
-        imageRedecodeFailures: cm
+        keptImages: kD,
+        keptImageKiB: Math.round(TD / 1024),
+        keptDecodedKiB: Math.round(vD / 1024),
+        imageRedecodes: nD,
+        imageRedecodeFailures: sD
       }
     }
   },
-  44563: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => Zm,
-      c: () => em,
-      f: () => tm,
-      h: () => Am,
-      k: () => Jm,
-      o: () => km
+  44979: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => MD,
+      f: () => yD,
+      g: () => bD,
+      k: () => wD,
+      o: () => WD,
+      q: () => AD
     });
-    var am = Qm(882),
-      Xm = Qm(16),
-      Om = Qm(23),
-      nm = Qm(6670),
-      gm = Qm(1588),
-      Ym = Qm(39637),
-      cm = Qm(954),
-      Km = Qm(89),
-      ym = Qm(875);
+    var cD = aD(855),
+      mD = aD(25),
+      kD = aD(28),
+      TD = aD(6678),
+      vD = aD(1656),
+      nD = aD(39954),
+      sD = aD(944),
+      ID = aD(104),
+      uD = aD(847);
 
-    function em() {
-      var mm;
-      const xm = (0, nm.E)(),
-        Qm = function(mm, xm) {
+    function yD() {
+      var DD;
+      const ED = (0, TD.J)(),
+        aD = function(DD, ED) {
           return {
-            sampleCount: mm.antiAliasing ? 4 : 1,
-            n: (0, nm.v)(mm.pixelScale, xm),
-            pixelated: (0, nm.t)(mm.pixelSmoothing)
+            sampleCount: DD.antiAliasing ? 4 : 1,
+            n: (0, TD.z)(DD.pixelScale, ED),
+            pixelated: (0, TD.v)(DD.pixelSmoothing)
           }
-        }(Xm.e.get("clientEscMenuOptions"), xm);
-      return Qm.sampleCount > 1 && (0, Ym.e)() && (Qm.sampleCount = 1), Qm.n = null !== (mm = (0, Ym.B)()) && void 0 !== mm ? mm : Qm.n, am.i.includes((0, Km.getSoftwareRenderer)()) && (Qm.sampleCount = 1, Qm.n = Math.max(Qm.n, (0, nm.v)(ym.s.pixelScale, xm))), Qm
+        }(mD.d.get("clientEscMenuOptions"), ED);
+      return aD.sampleCount > 1 && (0, nD.d)() && (aD.sampleCount = 1), aD.n = null !== (DD = (0, nD.E)()) && void 0 !== DD ? DD : aD.n, cD.j.includes((0, ID.getSoftwareRenderer)()) && (aD.sampleCount = 1, aD.n = Math.max(aD.n, (0, TD.z)(uD.x.pixelScale, ED))), aD
     }
-    let Fm = null,
-      bm = null;
-    const Vm = new Set;
-    let Dm = null;
+    let SD = null,
+      CD = null;
+    const FD = new Set;
+    let jD = null;
 
-    function um() {
-      for (const mm of Vm) mm()
+    function VD() {
+      for (const DD of FD) DD()
     }
 
-    function Pm() {
-      if (null === Fm) {
-        const mm = document.createElement("div");
-        mm.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;visibility:hidden;pointer-events:none", mm.setAttribute("aria-hidden", "true"), document.body.append(mm), bm = mm, Fm = new nm.d(mm, um)
+    function eD() {
+      if (null === SD) {
+        const DD = document.createElement("div");
+        DD.style.cssText = "position:fixed;top:0;right:0;bottom:0;left:0;visibility:hidden;pointer-events:none", DD.setAttribute("aria-hidden", "true"), document.body.append(DD), CD = DD, SD = new TD.e(DD, VD)
       }
-      return Fm
+      return SD
     }
 
-    function tm(mm) {
-      const xm = (0, nm.j)(),
-        [Qm, am] = Pm().size(xm);
-      return (0, nm.h)(Qm, am, xm, mm.n)
+    function bD(DD) {
+      const ED = (0, TD.m)(),
+        [aD, cD] = eD().size(ED);
+      return (0, TD.k)(aD, cD, ED, DD.n)
     }
 
-    function Jm(mm) {
-      var xm, Qm, am, Xm;
-      const Om = (0, nm.j)(),
-        [Ym, cm] = Pm().size(Om);
-      if (Ym <= 0 || cm <= 0) return null;
-      const Km = (0, nm.h)(Ym, cm, Om, em().n);
-      return (0, nm.f)(mm, Km), mm.style.left = `${null!==(xm=null===(Qm=Dm)||void 0===Qm?void 0:Qm.rect.left)&&void 0!==xm?xm:0}px`, mm.style.top = `${null!==(am=null===(Xm=Dm)||void 0===Xm?void 0:Xm.rect.top)&&void 0!==am?am:0}px`, (0, gm.Bb)(mm.style, Dm), Km
+    function WD(DD) {
+      var ED, aD, cD, mD;
+      const kD = (0, TD.m)(),
+        [nD, sD] = eD().size(kD);
+      if (nD <= 0 || sD <= 0) return null;
+      const ID = (0, TD.k)(nD, sD, kD, yD().n);
+      return (0, TD.h)(DD, ID), DD.style.left = `${null!==(ED=null===(aD=jD)||void 0===aD?void 0:aD.rect.left)&&void 0!==ED?ED:0}px`, DD.style.top = `${null!==(cD=null===(mD=jD)||void 0===mD?void 0:mD.rect.top)&&void 0!==cD?cD:0}px`, (0, vD.Ib)(DD.style, jD), ID
     }
 
-    function Am(mm) {
-      Dm = mm, Pm(), (0, gm.xb)(bm.style, mm, ""), um()
+    function wD(DD) {
+      jD = DD, eD(), (0, vD.Bb)(CD.style, DD, ""), VD()
     }
 
-    function Zm(mm, xm) {
-      mm.style.imageRendering = (0, nm.G)(xm.pixelated)
+    function MD(DD, ED) {
+      DD.style.imageRendering = (0, TD.L)(ED.pixelated)
     }
 
-    function km(mm, xm) {
-      const Qm = (0, Om.n)("appManagerUpdated|clientEscMenuOptions", (() => {
-          Zm(mm, em()), xm()
+    function AD(DD, ED) {
+      const aD = (0, kD.m)("appManagerUpdated|clientEscMenuOptions", (() => {
+          MD(DD, yD()), ED()
         })),
-        am = (0, Ym.O)(xm),
-        Xm = (0, cm.s)(xm);
-      return Pm(), Vm.add(xm), () => {
-        Qm(), am(), Xm(), Vm.delete(xm)
+        cD = (0, nD.R)(ED),
+        mD = (0, sD.s)(ED);
+      return eD(), FD.add(ED), () => {
+        aD(), cD(), mD(), FD.delete(ED)
       }
     }
   },
-  44638: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      A: () => xx,
-      C: () => zm,
-      e: () => tm,
-      g: () => Am,
-      h: () => Mm,
-      i: () => Zm,
-      k: () => Rm,
-      n: () => Sm,
-      q: () => Im,
-      t: () => Cm,
-      x: () => Lm,
-      z: () => mx
+  45070: (DD, ED, aD) => {
+    aD.d(ED, {
+      A: () => DE,
+      C: () => UD,
+      c: () => bD,
+      f: () => wD,
+      g: () => zD,
+      k: () => MD,
+      l: () => ZD,
+      o: () => ND,
+      q: () => XD,
+      r: () => gD,
+      t: () => pD,
+      w: () => dD
     });
-    var am = Qm(4176),
-      Xm = Qm(1595),
-      Om = Qm(44642),
-      nm = Qm(1210),
-      gm = Qm(822),
-      Ym = Qm(44644),
-      cm = Qm(6571),
-      Km = Qm(6580),
-      ym = Qm(44668),
-      em = Qm(39642);
-    const Fm = 8388608,
-      bm = 65536;
-    const Vm = 1e3,
-      Dm = 3e4,
-      um = ym.e,
-      Pm = 2,
-      tm = 6e4,
-      Jm = 2;
-    class Am extends Error {
-      constructor(mm, xm, Qm) {
-        super(`${"fetch"===mm?"fetching":"decoding"} ${xm} failed`, Qm), this.stage = mm, this.source = xm, this.name = "ShellImageError"
+    var cD = aD(4148),
+      mD = aD(1665),
+      kD = aD(45077),
+      TD = aD(1276),
+      vD = aD(806),
+      nD = aD(45080),
+      sD = aD(6563),
+      ID = aD(6575),
+      uD = aD(45094),
+      yD = aD(39963);
+    const SD = 8388608,
+      CD = 65536;
+    const FD = 1e3,
+      jD = 3e4,
+      VD = uD.d,
+      eD = 2,
+      bD = 6e4,
+      WD = 2;
+    class wD extends Error {
+      constructor(DD, ED, aD) {
+        super(`${"fetch"===DD?"fetching":"decoding"} ${ED} failed`, aD), this.stage = DD, this.source = ED, this.name = "ShellImageError"
       }
     }
-    async function Zm(mm) {
-      let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : am.C,
-        Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none";
-      return Tm(await km(mm, xm), "string" === typeof mm ? mm : null, Qm)
+    async function MD(DD) {
+      let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : cD.E,
+        aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "none";
+      return GD(await AD(DD, ED), "string" === typeof DD ? DD : null, aD)
     }
-    async function km(mm, xm) {
-      if ("string" !== typeof mm) return mm;
+    async function AD(DD, ED) {
+      if ("string" !== typeof DD) return DD;
       try {
-        return await xm(mm)
-      } catch (Qm) {
-        throw new Am("fetch", mm, {
-          cause: Qm
+        return await ED(DD)
+      } catch (aD) {
+        throw new wD("fetch", DD, {
+          cause: aD
         })
       }
     }
-    let om = null;
+    let PD = null;
 
-    function Sm(mm) {
-      om = mm
+    function ND(DD) {
+      PD = DD
     }
-    async function Tm(mm, xm, Qm) {
-      const am = om,
-        Xm = null === am ? 0 : performance.now();
-      let Om, nm = 0;
+    async function GD(DD, ED, aD) {
+      const cD = PD,
+        mD = null === cD ? 0 : performance.now();
+      let kD, TD = 0;
       try {
-        const xm = new Blob([mm.slice()], {
+        const ED = new Blob([DD.slice()], {
             type: "image/png"
           }),
-          Xm = createImageBitmap(xm, {
+          mD = createImageBitmap(ED, {
             premultiplyAlpha: "none",
             colorSpaceConversion: "none",
-            imageOrientation: Qm
+            imageOrientation: aD
           });
-        nm = null === am ? 0 : performance.now(), Om = await Xm
-      } catch (gm) {
-        throw new Am("decode", null !== xm && void 0 !== xm ? xm : `${mm.byteLength} bytes`, {
-          cause: gm
+        TD = null === cD ? 0 : performance.now(), kD = await mD
+      } catch (vD) {
+        throw new wD("decode", null !== ED && void 0 !== ED ? ED : `${DD.byteLength} bytes`, {
+          cause: vD
         })
       }
-      if (null !== am) try {
-        am({
-          url: xm,
-          bytes: mm.byteLength,
-          width: Om.width,
-          height: Om.height,
-          startMs: Xm,
-          returnedMs: nm,
+      if (null !== cD) try {
+        cD({
+          url: ED,
+          bytes: DD.byteLength,
+          width: kD.width,
+          height: kD.height,
+          startMs: mD,
+          returnedMs: TD,
           resolvedMs: performance.now()
         })
-      } catch (Ym) {
-        console.warn("an image decode listener threw", Ym)
+      } catch (nD) {
+        console.warn("an image decode listener threw", nD)
       }
-      return Om
+      return kD
     }
-    async function rm(mm, xm, Qm) {
-      const am = URL.createObjectURL(new Blob([mm.slice()], {
+    async function tD(DD, ED, aD) {
+      const cD = URL.createObjectURL(new Blob([DD.slice()], {
         type: "image/png"
       }));
       try {
-        const mm = new Image;
-        return mm.src = am, await mm.decode(), await createImageBitmap(mm, {
+        const DD = new Image;
+        return DD.src = cD, await DD.decode(), await createImageBitmap(DD, {
           premultiplyAlpha: "none",
           colorSpaceConversion: "none",
-          imageOrientation: Qm
+          imageOrientation: aD
         })
-      } catch (Xm) {
-        throw new Am("decode", null !== xm && void 0 !== xm ? xm : `${mm.byteLength} bytes`, {
-          cause: Xm
+      } catch (mD) {
+        throw new wD("decode", null !== ED && void 0 !== ED ? ED : `${DD.byteLength} bytes`, {
+          cause: mD
         })
       } finally {
-        URL.revokeObjectURL(am)
+        URL.revokeObjectURL(cD)
       }
     }
-    let dm = null;
-    const sm = new Map;
-    let Gm = 1;
-    const fm = new Map;
+    let KD = null;
+    const HD = new Map;
+    let QD = 1;
+    const rD = new Map;
 
-    function hm(mm) {
+    function qD(DD) {
       if ("undefined" === typeof window) return null;
-      const xm = new URLSearchParams(window.location.search).get(mm);
-      if (null !== xm) return xm;
+      const ED = new URLSearchParams(window.location.search).get(DD);
+      if (null !== ED) return ED;
       try {
-        return window.localStorage.getItem(mm)
+        return window.localStorage.getItem(DD)
       } catch {
         return null
       }
     }
 
-    function Um() {
-      var mm;
-      if (void 0 === (null === (mm = dm) || void 0 === mm ? void 0 : mm.Fmm) || (0, Km.i)()) return !1;
-      const xm = hm("labImageLevels");
-      return "on" === xm || "off" === xm ? "on" === xm : (0, em.g)()
+    function BD() {
+      var DD;
+      if (void 0 === (null === (DD = KD) || void 0 === DD ? void 0 : DD.pDD) || (0, ID.f)()) return !1;
+      const ED = qD("labImageLevels");
+      return "on" === ED || "off" === ED ? "on" === ED : (0, yD.c)()
     }
-    let Nm = !1;
-    async function wm(mm, xm, Qm) {
-      if (!Um()) return null;
-      const am = Nm ? null : new Ym.d,
-        cm = await (0, Om.q)(mm, "flipY" === xm, Qm.bleed, am).catch((mm => (console.warn("[shellImages] an image's levels couldn't be asked for; it loads as a bitmap", mm), "not_sent")));
-      return "string" === typeof cm ? (function(mm, xm) {
-        Nm || null === xm || (Nm = !0, console.warn(`[shellImages] an image loads without its mip levels, which the GPU draws: ${mm} (said once a page)`), (0, Xm.logClientLineFromEveryPage)("image_levels_missing", {
-          ...(0, nm.b)(),
-          why: mm,
-          site: gm.siteUsed,
-          ...xm.report((0, Om.l)())
+    let JD = !1;
+    async function RD(DD, ED, aD) {
+      if (!BD()) return null;
+      const cD = JD ? null : new nD.d,
+        sD = await (0, kD.i)(DD, "flipY" === ED, aD.bleed, cD).catch((DD => (console.warn("[shellImages] an image's levels couldn't be asked for; it loads as a bitmap", DD), "not_sent")));
+      return "string" === typeof sD ? (function(DD, ED) {
+        JD || null === ED || (JD = !0, console.warn(`[shellImages] an image loads without its mip levels, which the GPU draws: ${DD} (said once a page)`), (0, mD.logClientLineFromEveryPage)("image_levels_missing", {
+          ...(0, TD.c)(),
+          why: DD,
+          site: vD.siteUsed,
+          ...ED.report((0, kD.e)())
         }))
-      }(cm, am), null) : (null === am || void 0 === am || am.end(), Em(cm))
+      }(sD, cD), null) : (null === cD || void 0 === cD || cD.end(), oD(sD))
     }
 
-    function Im(mm) {
-      return Um() ? Em(mm()) : null
+    function XD(DD) {
+      return BD() ? oD(DD()) : null
     }
 
-    function Em(mm) {
-      var xm;
+    function oD(DD) {
+      var ED;
       let {
-        width: Qm,
-        height: am,
-        texels: Xm
-      } = mm;
-      if (void 0 === (null === (xm = dm) || void 0 === xm ? void 0 : xm.Fmm)) return null;
-      const Om = Gm++;
-      return dm.Fmm(Om, Qm, am, Xm), {
-        id: Om,
-        width: Qm,
-        height: am
+        width: aD,
+        height: cD,
+        texels: mD
+      } = DD;
+      if (void 0 === (null === (ED = KD) || void 0 === ED ? void 0 : ED.pDD)) return null;
+      const kD = QD++;
+      return KD.pDD(kD, aD, cD, mD), {
+        id: kD,
+        width: aD,
+        height: cD
       }
     }
-    const Bm = new Map,
-      pm = new Map;
-    let lm = null;
+    const LD = new Map,
+      xD = new Map;
+    let iD = null;
 
-    function Mm(mm) {
-      var xm;
-      if (dm = mm, null !== mm) {
-        null === (xm = mm.dW) || void 0 === xm || xm.call(mm, jm), Um() && (0, Om.A)();
-        for (const [xm, Qm] of sm) im(mm, xm, Qm);
-        sm.clear()
+    function zD(DD) {
+      var ED;
+      if (KD = DD, null !== DD) {
+        null === (ED = DD.FY) || void 0 === ED || ED.call(DD, hD), BD() && (0, kD.p)();
+        for (const [ED, aD] of HD) fD(DD, ED, aD);
+        HD.clear()
       }
     }
 
-    function im(mm, xm, Qm) {
-      fm.has(xm) && void 0 !== mm.iW ? mm.iW(xm, Qm) : mm.UW(xm, Qm)
+    function fD(DD, ED, aD) {
+      rD.has(ED) && void 0 !== DD.rY ? DD.rY(ED, aD) : DD.VY(ED, aD)
     }
 
-    function Wm(mm, xm) {
-      dm ? im(dm, mm, xm) : sm.set(mm, xm)
+    function lD(DD, ED) {
+      KD ? fD(KD, DD, ED) : HD.set(DD, ED)
     }
 
-    function jm(mm) {
-      const xm = fm.get(mm);
-      void 0 !== xm && (xm.wanted = !0, qm(mm, xm))
+    function hD(DD) {
+      const ED = rD.get(DD);
+      void 0 !== ED && (ED.wanted = !0, YD(DD, ED))
     }
 
-    function qm(mm, xm) {
-      if (xm.trying || !xm.wanted || fm.get(mm) !== xm) return;
-      const Qm = function(mm) {
-        const xm = null === mm.rederive && "function" === typeof Image && "undefined" !== typeof URL && "function" === typeof URL.createObjectURL,
-          Qm = xm && mm.failures >= Jm && mm.failures % 2 === 0 ? "image" : "blob";
-        if (mm.unsettled[Qm] < Pm) return Qm;
-        const am = "image" === Qm ? "blob" : "image";
-        return ("blob" === am || xm) && mm.unsettled[am] < Pm ? am : null
-      }(xm);
-      null !== Qm ? (xm.trying = !0, (0, ym.p)((am => {
-        fm.get(mm) === xm && xm.wanted ? function(mm, xm, Qm, am) {
-          xm.unsettled[Qm]++;
-          let Xm = !1;
-          const Om = setTimeout((() => {
-              gm(new Error(`unsettled after ${um} ms`))
-            }), um),
-            nm = () => !Xm && (Xm = !0, clearTimeout(Om), xm.trying = !1, am(), !0),
-            gm = Qm => {
-              nm() && fm.get(mm) === xm && xm.wanted && (xm.failures++, (0, ym.j)(), 1 === xm.failures && console.warn(`shellImages: decoding image ${mm} again failed; trying again until it decodes`, Qm), setTimeout((() => {
-                qm(mm, xm)
-              }), Math.min(Vm * 2 ** (xm.failures - 1), Dm)))
+    function YD(DD, ED) {
+      if (ED.trying || !ED.wanted || rD.get(DD) !== ED) return;
+      const aD = function(DD) {
+        const ED = null === DD.rederive && "function" === typeof Image && "undefined" !== typeof URL && "function" === typeof URL.createObjectURL,
+          aD = ED && DD.failures >= WD && DD.failures % 2 === 0 ? "image" : "blob";
+        if (DD.unsettled[aD] < eD) return aD;
+        const cD = "image" === aD ? "blob" : "image";
+        return ("blob" === cD || ED) && DD.unsettled[cD] < eD ? cD : null
+      }(ED);
+      null !== aD ? (ED.trying = !0, (0, uD.r)((cD => {
+        rD.get(DD) === ED && ED.wanted ? function(DD, ED, aD, cD) {
+          ED.unsettled[aD]++;
+          let mD = !1;
+          const kD = setTimeout((() => {
+              vD(new Error(`unsettled after ${VD} ms`))
+            }), VD),
+            TD = () => !mD && (mD = !0, clearTimeout(kD), ED.trying = !1, cD(), !0),
+            vD = aD => {
+              TD() && rD.get(DD) === ED && ED.wanted && (ED.failures++, (0, uD.j)(), 1 === ED.failures && console.warn(`shellImages: decoding image ${DD} again failed; trying again until it decodes`, aD), setTimeout((() => {
+                YD(DD, ED)
+              }), Math.min(FD * 2 ** (ED.failures - 1), jD)))
             };
-          let Ym = !0;
-          const cm = () => {
-              Ym && (Ym = !1, xm.unsettled[Qm]--, xm.blocked && (xm.blocked = !1, qm(mm, xm)))
+          let nD = !0;
+          const sD = () => {
+              nD && (nD = !1, ED.unsettled[aD]--, ED.blocked && (ED.blocked = !1, YD(DD, ED)))
             },
-            Km = setTimeout(cm, tm),
-            em = () => {
-              clearTimeout(Km), cm()
+            ID = setTimeout(sD, bD),
+            yD = () => {
+              clearTimeout(ID), sD()
             };
-          (async function(mm, xm) {
-            if (null !== mm.rederive) return mm.rederive();
-            return ("image" === xm ? rm : Tm)(mm.bytes, mm.url, mm.orientation)
-          })(xm, Qm).then((Qm => {
-            nm(), fm.get(mm) === xm && xm.wanted ? (xm.wanted = !1, xm.failures = 0, (0, ym.l)(), Wm(mm, Qm)) : Qm.close(), em()
-          }), (mm => {
-            gm(mm), em()
+          (async function(DD, ED) {
+            if (null !== DD.rederive) return DD.rederive();
+            return ("image" === ED ? tD : GD)(DD.bytes, DD.url, DD.orientation)
+          })(ED, aD).then((aD => {
+            TD(), rD.get(DD) === ED && ED.wanted ? (ED.wanted = !1, ED.failures = 0, (0, uD.k)(), lD(DD, aD)) : aD.close(), yD()
+          }), (DD => {
+            vD(DD), yD()
           }))
-        }(mm, xm, Qm, am) : (xm.trying = !1, am())
-      }))) : xm.blocked = !0
+        }(DD, ED, aD, cD) : (ED.trying = !1, cD())
+      }))) : ED.blocked = !0
     }
 
-    function zm() {
-      var mm;
-      return "function" === typeof(null === (mm = dm) || void 0 === mm ? void 0 : mm.bmm)
+    function UD() {
+      var DD;
+      return "function" === typeof(null === (DD = KD) || void 0 === DD ? void 0 : DD.gDD)
     }
 
-    function Lm(mm, xm, Qm) {
-      const am = dm;
-      if (void 0 === (null === am || void 0 === am ? void 0 : am.bmm)) return null;
-      const Xm = Gm++;
-      return am.bmm(Xm, xm, Qm, mm), Xm
+    function pD(DD, ED, aD) {
+      const cD = KD;
+      if (void 0 === (null === cD || void 0 === cD ? void 0 : cD.gDD)) return null;
+      const mD = QD++;
+      return cD.gDD(mD, ED, aD, DD), mD
     }
 
-    function Cm(mm, xm, Qm, am) {
-      const Xm = Gm++;
-      if ((0, Km.i)()) {
-        const Om = mm.width * mm.height * 4;
-        fm.set(Xm, {
-          bytes: xm,
-          rederive: Qm,
-          decodedBytes: Om,
-          url: am,
+    function gD(DD, ED, aD, cD) {
+      const mD = QD++;
+      if ((0, ID.f)()) {
+        const kD = DD.width * DD.height * 4;
+        rD.set(mD, {
+          bytes: ED,
+          rederive: aD,
+          decodedBytes: kD,
+          url: cD,
           orientation: "none",
           wanted: !1,
           trying: !1,
@@ -453,65 +453,65 @@ export const modules = {
           },
           blocked: !1,
           failures: 0
-        }), (0, ym.o)(xm.byteLength, Om)
+        }), (0, uD.n)(ED.byteLength, kD)
       }
-      return Wm(Xm, mm), Xm
+      return lD(mD, DD), mD
     }
-    async function Rm(mm, xm) {
-      let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : am.C,
-        Xm = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "none",
-        Om = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-        nm = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null;
-      if (Om && "string" === typeof xm && function() {
-          if (null === lm) {
+    async function ZD(DD, ED) {
+      let aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : cD.E,
+        mD = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "none",
+        kD = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+        TD = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null;
+      if (kD && "string" === typeof ED && function() {
+          if (null === iD) {
             if ("undefined" === typeof window) return !1;
-            lm = "off" !== hm("labAtlasReuse")
+            iD = "off" !== qD("labAtlasReuse")
           }
-          return lm
+          return iD
         }()) {
-        const am = function(mm, xm, Qm, am) {
-          const Xm = `${Qm} ${mm}`,
-            Om = Bm.get(Xm);
-          if (void 0 === Om) {
-            const Om = {
-              key: Xm,
-              holders: new Set([am]),
-              loaded: Hm(mm, xm, Qm, !0)
+        const cD = function(DD, ED, aD, cD) {
+          const mD = `${aD} ${DD}`,
+            kD = LD.get(mD);
+          if (void 0 === kD) {
+            const kD = {
+              key: mD,
+              holders: new Set([cD]),
+              loaded: OD(DD, ED, aD, !0)
             };
-            return Bm.set(Xm, Om), Om.loaded.then((mm => {
-              pm.set(mm.id, Om)
+            return LD.set(mD, kD), kD.loaded.then((DD => {
+              xD.set(DD.id, kD)
             }), (() => {
-              Bm.get(Xm) === Om && Bm.delete(Xm)
-            })), Om.loaded
+              LD.get(mD) === kD && LD.delete(mD)
+            })), kD.loaded
           }
-          if (Om.holders.has(am)) return null;
-          return Om.holders.add(am), Om.loaded.catch((() => Hm(mm, xm, Qm, !0)))
-        }(xm, Qm, Xm, mm);
-        if (null !== am) return am
+          if (kD.holders.has(cD)) return null;
+          return kD.holders.add(cD), kD.loaded.catch((() => OD(DD, ED, aD, !0)))
+        }(ED, aD, mD, DD);
+        if (null !== cD) return cD
       }
-      return Hm(xm, Qm, Xm, Om, nm)
+      return OD(ED, aD, mD, kD, TD)
     }
-    async function Hm(mm, xm, Qm, am) {
-      let Xm = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
-      const Om = "string" === typeof mm ? mm : null,
-        nm = await km(mm, xm),
-        gm = null === Xm ? null : await wm(nm, Qm, Xm);
-      if (null !== gm) return gm;
-      const Ym = await Tm(nm, Om, Qm),
+    async function OD(DD, ED, aD, cD) {
+      let mD = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
+      const kD = "string" === typeof DD ? DD : null,
+        TD = await AD(DD, ED),
+        vD = null === mD ? null : await RD(TD, aD, mD);
+      if (null !== vD) return vD;
+      const nD = await GD(TD, kD, aD),
         {
-          width: em,
-          height: Vm
-        } = Ym,
-        Dm = Gm++,
-        um = em * Vm * 4;
-      if (am && um >= ((0, cm.h)() ? bm : Fm) || (0, Km.i)()) {
-        const mm = 0 === nm.byteOffset && nm.byteLength === nm.buffer.byteLength ? nm : nm.slice();
-        fm.set(Dm, {
-          bytes: mm,
+          width: yD,
+          height: FD
+        } = nD,
+        jD = QD++,
+        VD = yD * FD * 4;
+      if (cD && VD >= ((0, sD.i)() ? CD : SD) || (0, ID.f)()) {
+        const DD = 0 === TD.byteOffset && TD.byteLength === TD.buffer.byteLength ? TD : TD.slice();
+        rD.set(jD, {
+          bytes: DD,
           rederive: null,
-          decodedBytes: um,
-          url: Om,
-          orientation: Qm,
+          decodedBytes: VD,
+          url: kD,
+          orientation: aD,
           wanted: !1,
           trying: !1,
           unsettled: {
@@ -520,38 +520,38 @@ export const modules = {
           },
           blocked: !1,
           failures: 0
-        }), (0, ym.o)(mm.byteLength, um)
+        }), (0, uD.n)(DD.byteLength, VD)
       }
-      return Wm(Dm, Ym), {
-        id: Dm,
-        width: em,
-        height: Vm
+      return lD(jD, nD), {
+        id: jD,
+        width: yD,
+        height: FD
       }
     }
 
-    function mx(mm, xm) {
-      const Qm = pm.get(xm);
-      void 0 !== Qm && (!Qm.holders.delete(mm) || Qm.holders.size > 0) || Qx(xm)
+    function dD(DD, ED) {
+      const aD = xD.get(ED);
+      void 0 !== aD && (!aD.holders.delete(DD) || aD.holders.size > 0) || EE(ED)
     }
 
-    function xx(mm) {
-      const xm = pm.get(mm);
-      void 0 !== xm && xm.holders.size > 0 ? console.warn(`[lab-atlasreuse] image ${mm} is shared: releaseHeldImage releases it once its last holder does`) : Qx(mm)
+    function DE(DD) {
+      const ED = xD.get(DD);
+      void 0 !== ED && ED.holders.size > 0 ? console.warn(`[lab-atlasreuse] image ${DD} is shared: releaseHeldImage releases it once its last holder does`) : EE(DD)
     }
 
-    function Qx(mm) {
-      var xm;
-      const Qm = pm.get(mm);
-      void 0 !== Qm && (pm.delete(mm), Bm.get(Qm.key) === Qm && Bm.delete(Qm.key)),
-        function(mm) {
-          const xm = fm.get(mm);
-          void 0 !== xm && (fm.delete(mm), (0, ym.o)(xm.bytes.byteLength, xm.decodedBytes, -1))
-        }(mm);
-      const am = sm.get(mm);
-      if (am) return am.close(), void sm.delete(mm);
-      null === (xm = dm) || void 0 === xm || xm.jW(mm)
+    function EE(DD) {
+      var ED;
+      const aD = xD.get(DD);
+      void 0 !== aD && (xD.delete(DD), LD.get(aD.key) === aD && LD.delete(aD.key)),
+        function(DD) {
+          const ED = rD.get(DD);
+          void 0 !== ED && (rD.delete(DD), (0, uD.n)(ED.bytes.byteLength, ED.decodedBytes, -1))
+        }(DD);
+      const cD = HD.get(DD);
+      if (cD) return cD.close(), void HD.delete(DD);
+      null === (ED = KD) || void 0 === ED || ED.JY(DD)
     }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

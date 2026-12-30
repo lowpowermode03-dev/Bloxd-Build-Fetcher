@@ -1,30 +1,30 @@
 export const id = 79;
 export const ids = [79];
 export const modules = {
-  55951: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      startPageTexturePackFeed: () => nm
+  56364: (DD, ED, aD) => {
+    aD.r(ED), aD.d(ED, {
+      startPageTexturePackFeed: () => TD
     });
-    var am = Qm(1485),
-      Xm = Qm(32),
-      Om = Qm(55940);
+    var cD = aD(1530),
+      mD = aD(44),
+      kD = aD(56348);
 
-    function nm(mm, xm) {
-      const Qm = new Om.d({
-        store: Xm.e,
-        warn: mm,
-        oneShot: xm,
-        fetchLatest: async mm => {
-          const xm = await fetch(`${am.clientSideServerUrls.texturePackUrl}/${mm}.json`, {
+    function TD(DD, ED) {
+      const aD = new kD.b({
+        store: mD.d,
+        warn: DD,
+        oneShot: ED,
+        fetchLatest: async DD => {
+          const ED = await fetch(`${cD.clientSideServerUrls.texturePackUrl}/${DD}.json`, {
             cache: "reload"
           });
-          if (!xm.ok) throw new Error(`fetching texture pack ${mm} answered HTTP ${xm.status}`);
-          return await xm.json()
+          if (!ED.ok) throw new Error(`fetching texture pack ${DD} answered HTTP ${ED.status}`);
+          return await ED.json()
         }
       });
-      return (0, Om.h)(Qm), Qm
+      return (0, kD.f)(aD), aD
     }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

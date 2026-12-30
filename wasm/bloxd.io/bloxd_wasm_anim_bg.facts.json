@@ -2,10 +2,10 @@
  "context": {
   "module": "bloxd_wasm_anim_bg",
   "environment": "bloxd.io",
-  "build": "f61kqq.249dffbe",
-  "url": "https://bloxd.io/static/media/bloxd_wasm_anim_bg.10b983ce862ccdd6c573.wasm",
-  "sha256": "e974d3dc478344047d0475be9d3bf84ceefb2eba62f3043f502328b4fc40d05d",
-  "analyzed_at": "2026-12-31T01:33:19+09:00",
+  "build": "1snwdh.321deb68",
+  "url": "https://bloxd.io/static/media/bloxd_wasm_anim_bg.097f44c43854ca362beb.wasm",
+  "sha256": "8c71bf769aae552c30a42bbab819ce38da539fa97e11dd9535d2ad133dbd28b7",
+  "analyzed_at": "2026-12-31T04:02:07+09:00",
   "referenced_by": "bloxd-wasm-anim.js"
  },
  "facts": {
@@ -139,36 +139,36 @@
   },
   "imports": [
    {
-    "module": "PpoD",
-    "name": "TExG",
+    "module": "TQ2C",
+    "name": "WNvb",
     "kind": "func",
     "index": 0,
     "type": "(i32 i32) -> ()"
    },
    {
-    "module": "PpoD",
-    "name": "Alu3",
+    "module": "TQ2C",
+    "name": "Xh4M",
     "kind": "func",
     "index": 1,
     "type": "(i32) -> ()"
    },
    {
-    "module": "PpoD",
-    "name": "cYAC",
+    "module": "TQ2C",
+    "name": "IMjm",
     "kind": "func",
     "index": 2,
     "type": "(i32 i32) -> ()"
    },
    {
-    "module": "PpoD",
-    "name": "xwZ3",
+    "module": "TQ2C",
+    "name": "CMjw",
     "kind": "func",
     "index": 3,
     "type": "(i32 i32) -> (i32)"
    },
    {
-    "module": "PpoD",
-    "name": "RYEt",
+    "module": "TQ2C",
+    "name": "kifO",
     "kind": "func",
     "index": 4,
     "type": "(i32 i32) -> ()"
@@ -176,64 +176,64 @@
   ],
   "exports": [
    {
-    "name": "oHo3",
-    "kind": "global",
-    "index": 1,
-    "type": ""
-   },
-   {
-    "name": "tALX",
-    "kind": "global",
-    "index": 2,
-    "type": ""
-   },
-   {
-    "name": "teGy",
-    "kind": "func",
-    "index": 222,
-    "type": "(i32 i32) -> (i32)"
-   },
-   {
-    "name": "JyT6",
-    "kind": "func",
-    "index": 223,
-    "type": "(i32 i32 i32 i32) -> (i32)"
-   },
-   {
-    "name": "g2YL",
-    "kind": "func",
-    "index": 237,
-    "type": "(i32 i32 i32) -> ()"
-   },
-   {
     "name": "memory",
     "kind": "memory",
     "index": 0,
     "type": ""
    },
    {
-    "name": "xcaz",
+    "name": "IEBG",
     "kind": "func",
     "index": 228,
     "type": "(i32 i32 i32) -> (i32 i32)"
    },
    {
-    "name": "PLH4",
+    "name": "A9a5",
+    "kind": "global",
+    "index": 2,
+    "type": ""
+   },
+   {
+    "name": "b1k8",
+    "kind": "func",
+    "index": 223,
+    "type": "(i32 i32 i32 i32) -> (i32)"
+   },
+   {
+    "name": "b0HP",
     "kind": "func",
     "index": 213,
     "type": "(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32 i32 i32)"
    },
    {
-    "name": "vURh",
+    "name": "PRfO",
+    "kind": "global",
+    "index": 1,
+    "type": ""
+   },
+   {
+    "name": "UCRK",
     "kind": "func",
     "index": 261,
     "type": "() -> ()"
    },
    {
-    "name": "Ax6n",
+    "name": "HN0s",
+    "kind": "func",
+    "index": 237,
+    "type": "(i32 i32 i32) -> ()"
+   },
+   {
+    "name": "T2MO",
     "kind": "func",
     "index": 261,
     "type": "() -> ()"
+   },
+   {
+    "name": "R2HQ",
+    "kind": "func",
+    "index": 222,
+    "type": "(i32 i32) -> (i32)"
    }
   ],
   "globals": [
@@ -1223,7 +1223,7 @@
      "bytes": 23
     }
    ],
-   "module_name": "16881933fa53cd9c.821",
+   "module_name": "e373f46d3066a1b3.821",
    "producers": {}
   },
   "strings": [
@@ -1473,15 +1473,6 @@
  },
  "history": [
   {
-   "build": "n07lhx.7a0e17e6",
-   "at": "2026-12-23T01:01:56+09:00",
-   "size": 429190,
-   "sha256": "769b662ea827ada9",
-   "functions": 258,
-   "exports": 10,
-   "imports": 5
-  },
-  {
    "build": "txy4so.c1788b14",
    "at": "2026-12-23T03:01:33+09:00",
    "size": 429398,
@@ -1576,6 +1567,15 @@
    "at": "2026-12-31T01:33:19+09:00",
    "size": 429190,
    "sha256": "e974d3dc47834404",
+   "functions": 258,
+   "exports": 10,
+   "imports": 5
+  },
+  {
+   "build": "1snwdh.321deb68",
+   "at": "2026-12-31T04:02:07+09:00",
+   "size": 429190,
+   "sha256": "8c71bf769aae552c",
    "functions": 258,
    "exports": 10,
    "imports": 5

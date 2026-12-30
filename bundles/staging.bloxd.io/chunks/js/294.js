@@ -1,284 +1,284 @@
 export const id = 294;
 export const ids = [294];
 export const modules = {
-  41972: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => km,
-      g: () => om,
-      i: () => Tm
+  42351: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => AD,
+      f: () => PD,
+      j: () => GD
     });
-    var am = Qm(41957),
-      Xm = Qm(7114),
-      Om = Qm(41980),
-      nm = Qm(7117);
-    const gm = new(Qm(41985).b)(new URL(Qm.p + Qm.u(43), Qm.b), {
+    var cD = aD(42339),
+      mD = aD(7178),
+      kD = aD(42358),
+      TD = aD(7182);
+    const vD = new(aD(42366).b)(new URL(aD.p + aD.u(43), aD.b), {
       name: "figurePictureWorker",
       type: "module"
     });
-    var Ym = Qm(1123),
-      cm = Qm(89);
-    const Km = 3e4,
-      ym = 1e4;
-    let em = null,
-      Fm = !1,
-      bm = 0;
-    const Vm = new Map;
-    const Dm = !1;
+    var nD = aD(1144),
+      sD = aD(104);
+    const ID = 3e4,
+      uD = 1e4;
+    let yD = null,
+      SD = !1,
+      CD = 0;
+    const FD = new Map;
+    const jD = !1;
 
-    function um() {
-      return !Fm && "undefined" !== typeof Worker && "undefined" !== typeof OffscreenCanvas && "function" === typeof OffscreenCanvas.prototype.convertToBlob && "function" === typeof createImageBitmap && "undefined" !== typeof FileReader && !(0, cm.isWebKit)()
+    function VD() {
+      return !SD && "undefined" !== typeof Worker && "undefined" !== typeof OffscreenCanvas && "function" === typeof OffscreenCanvas.prototype.convertToBlob && "function" === typeof createImageBitmap && "undefined" !== typeof FileReader && !(0, sD.isWebKit)()
     }
 
-    function Pm(mm) {
-      var xm;
-      Fm || console.warn(`[loading-character] pictures are taken on the page, as their worker ${mm}`), Fm = !0, null === (xm = em) || void 0 === xm || xm.then((mm => {
-        mm.terminate()
-      }), (() => {})), em = null;
-      for (const Qm of Vm.values()) Qm("failed");
-      Vm.clear()
+    function eD(DD) {
+      var ED;
+      SD || console.warn(`[loading-character] pictures are taken on the page, as their worker ${DD}`), SD = !0, null === (ED = yD) || void 0 === ED || ED.then((DD => {
+        DD.terminate()
+      }), (() => {})), yD = null;
+      for (const aD of FD.values()) aD("failed");
+      FD.clear()
     }
 
-    function tm() {
-      return em ??= (async () => {
-        const mm = await async function() {
-          return await gm.ready(), gm.start()
-        }(), xm = new Promise(((xm, Qm) => {
-          mm.onmessage = Qm => {
-            var am;
+    function bD() {
+      return yD ??= (async () => {
+        const DD = await async function() {
+          return await vD.ready(), vD.start()
+        }(), ED = new Promise(((ED, aD) => {
+          DD.onmessage = aD => {
+            var cD;
             let {
-              data: Xm
-            } = Qm;
-            "started" !== Xm.type ? "failed" !== Xm.type ? (null === (am = Vm.get(Xm.id)) || void 0 === am || am(Xm.url), Vm.delete(Xm.id)) : Pm(`failed a picture (${Xm.message})`) : xm(mm)
-          }, mm.onerror = mm => {
-            mm.preventDefault();
-            const xm = mm.message || "its script did not load or run";
-            Pm(`stopped (${xm})`), Qm(new Error(xm))
+              data: mD
+            } = aD;
+            "started" !== mD.type ? "failed" !== mD.type ? (null === (cD = FD.get(mD.id)) || void 0 === cD || cD(mD.url), FD.delete(mD.id)) : eD(`failed a picture (${mD.message})`) : ED(DD)
+          }, DD.onerror = DD => {
+            DD.preventDefault();
+            const ED = DD.message || "its script did not load or run";
+            eD(`stopped (${ED})`), aD(new Error(ED))
           }
         }));
-        return (0, Ym.m)(xm, Km, `did not start in ${Km/1e3} s`).catch((xm => {
-          throw mm.terminate(), xm
+        return (0, nD.l)(ED, ID, `did not start in ${ID/1e3} s`).catch((ED => {
+          throw DD.terminate(), ED
         }))
-      })(), em
+      })(), yD
     }
-    const Jm = 480,
-      Am = {
+    const WD = 480,
+      wD = {
         page: "bloxd-figure-picture-page",
         snapshot: "bloxd-figure-picture-snapshot",
         worker: "bloxd-figure-picture-worker",
         keep: "bloxd-figure-picture-keep"
       };
 
-    function Zm(mm, xm) {
+    function MD(DD, ED) {
       try {
-        performance.measure(mm, {
-          start: xm,
+        performance.measure(DD, {
+          start: ED,
           end: performance.now()
         })
       } catch {}
     }
 
-    function km(mm) {
-      const xm = Math.min(mm.width, Math.round(mm.height * Xm.c));
+    function AD(DD) {
+      const ED = Math.min(DD.width, Math.round(DD.height * mD.h));
       return {
-        canvas: mm,
-        x: Math.round((mm.width - xm) / 2),
-        width: xm,
+        canvas: DD,
+        x: Math.round((DD.width - ED) / 2),
+        width: ED,
         y: 0,
-        height: mm.height
+        height: DD.height
       }
     }
 
-    function om(mm, xm, Qm, Xm) {
-      let Om = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : am.c;
-      return new Promise((am => {
-        let gm = !1;
-        const Km = Xm => {
-          Om((() => {
-            if (!xm() || !mm.isConnected) return void am();
-            const Om = km(mm),
-              em = Sm(Om);
-            if (null === em) return void am();
-            if ("RK" === Qm.wanted(em.height)) return Qm.RK(), void am();
-            const Jm = (0, nm.r)(),
-              om = () => {
-                Xm > 1 && xm() ? Km(Xm - 1) : am()
+    function PD(DD, ED, aD, mD) {
+      let kD = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : cD.b;
+      return new Promise((cD => {
+        let vD = !1;
+        const ID = mD => {
+          kD((() => {
+            if (!ED() || !DD.isConnected) return void cD();
+            const kD = AD(DD),
+              yD = ND(kD);
+            if (null === yD) return void cD();
+            if ("Dy" === aD.wanted(yD.height)) return aD.Dy(), void cD();
+            const WD = (0, TD.n)(),
+              PD = () => {
+                mD > 1 && ED() ? ID(mD - 1) : cD()
               },
-              rm = mm => {
-                const xm = performance.now();
-                Qm.taken(mm, em.height, Jm), Zm(Am.keep, xm)
+              tD = DD => {
+                const ED = performance.now();
+                aD.taken(DD, yD.height, WD), MD(wD.keep, ED)
               },
-              dm = performance.now(),
-              sm = !gm && Dm && um() ? function(mm, xm) {
+              KD = performance.now(),
+              HD = !vD && jD && VD() ? function(DD, ED) {
                 const {
-                  canvas: Qm,
-                  x: am,
-                  width: Xm
-                } = mm;
+                  canvas: aD,
+                  x: cD,
+                  width: mD
+                } = DD;
                 try {
-                  if ((0, cm.isBlink)()) {
-                    const mm = {
-                      resizeWidth: xm.width,
-                      resizeHeight: xm.height,
+                  if ((0, sD.isBlink)()) {
+                    const DD = {
+                      resizeWidth: ED.width,
+                      resizeHeight: ED.height,
                       resizeQuality: "low"
                     };
-                    return createImageBitmap(Qm, am, 0, Xm, Qm.height, mm).then((mm => ({
-                      bitmap: mm,
+                    return createImageBitmap(aD, cD, 0, mD, aD.height, DD).then((DD => ({
+                      bitmap: DD,
                       crop: {
                         x: 0,
-                        width: mm.width
+                        width: DD.width
                       }
                     })))
                   }
-                  return createImageBitmap(Qm).then((mm => ({
-                    bitmap: mm,
+                  return createImageBitmap(aD).then((DD => ({
+                    bitmap: DD,
                     crop: {
-                      x: am,
-                      width: Xm
+                      x: cD,
+                      width: mD
                     }
                   })))
                 } catch {
                   return null
                 }
-              }(Om, em) : null;
-            if (null === sm) {
-              const mm = Tm(Om);
-              return Zm(Am.page, dm), null === mm ? void om() : (rm(mm), void am())
+              }(kD, yD) : null;
+            if (null === HD) {
+              const DD = GD(kD);
+              return MD(wD.page, KD), null === DD ? void PD() : (tD(DD), void cD())
             }
-            Zm(Am.snapshot, dm);
+            MD(wD.snapshot, KD);
             (async () => {
-              let mm;
+              let DD;
               try {
-                mm = await sm
+                DD = await HD
               } catch {
-                return gm = !0, void om()
+                return vD = !0, void PD()
               }
-              const xm = await async function(mm, xm, Qm, am) {
-                let Xm = null;
-                if (!Fm) try {
-                  Xm = await tm()
-                } catch (Km) {
-                  Pm(`did not start (${String(Km)})`)
+              const ED = await async function(DD, ED, aD, cD) {
+                let mD = null;
+                if (!SD) try {
+                  mD = await bD()
+                } catch (ID) {
+                  eD(`did not start (${String(ID)})`)
                 }
-                if (null === Xm || Fm) return mm.close(), "failed";
-                const Om = ++bm,
-                  nm = new Promise((mm => {
-                    Vm.set(Om, mm)
+                if (null === mD || SD) return DD.close(), "failed";
+                const kD = ++CD,
+                  TD = new Promise((DD => {
+                    FD.set(kD, DD)
                   })),
-                  gm = {
+                  vD = {
                     type: "picture",
-                    id: Om,
-                    bitmap: mm,
-                    crop: xm,
-                    width: Qm,
-                    height: am
+                    id: kD,
+                    bitmap: DD,
+                    crop: ED,
+                    width: aD,
+                    height: cD
                   };
                 try {
-                  Xm.postMessage(gm, [mm])
-                } catch (Km) {
-                  return Vm.delete(Om), mm.close(), Pm(`refused a picture (${String(Km)})`), "failed"
+                  mD.postMessage(vD, [DD])
+                } catch (ID) {
+                  return FD.delete(kD), DD.close(), eD(`refused a picture (${String(ID)})`), "failed"
                 }
-                const cm = `did not answer in ${ym/1e3} s`;
-                return (0, Ym.m)(nm, ym, cm).catch((() => (Pm(cm), "failed")))
-              }(mm.bitmap, mm.crop, em.width, em.height).catch((() => "failed"));
-              Zm(Am.worker, dm), null !== xm && "failed" !== xm ? (rm(xm), am()) : om()
+                const sD = `did not answer in ${uD/1e3} s`;
+                return (0, nD.l)(TD, uD, sD).catch((() => (eD(sD), "failed")))
+              }(DD.bitmap, DD.crop, yD.width, yD.height).catch((() => "failed"));
+              MD(wD.worker, KD), null !== ED && "failed" !== ED ? (tD(ED), cD()) : PD()
             })()
           }))
         };
-        Km(Xm)
+        ID(mD)
       }))
     }
 
-    function Sm(mm) {
+    function ND(DD) {
       let {
-        width: xm,
-        height: Qm
-      } = mm;
-      if (xm <= 0 || Qm <= 0) return null;
-      const am = Math.min(1, Jm / Qm);
+        width: ED,
+        height: aD
+      } = DD;
+      if (ED <= 0 || aD <= 0) return null;
+      const cD = Math.min(1, WD / aD);
       return {
-        width: Math.max(1, Math.round(xm * am)),
-        height: Math.max(1, Math.round(Qm * am))
+        width: Math.max(1, Math.round(ED * cD)),
+        height: Math.max(1, Math.round(aD * cD))
       }
     }
 
-    function Tm(mm) {
-      const xm = Sm(mm);
-      if (null === xm) return null;
+    function GD(DD) {
+      const ED = ND(DD);
+      if (null === ED) return null;
       const {
-        canvas: Qm,
-        x: am,
-        width: Xm,
-        y: nm,
-        height: gm
-      } = mm, Ym = document.createElement("canvas");
-      Ym.width = xm.width, Ym.height = xm.height;
-      const cm = Ym.getContext("2d", {
+        canvas: aD,
+        x: cD,
+        width: mD,
+        y: TD,
+        height: vD
+      } = DD, nD = document.createElement("canvas");
+      nD.width = ED.width, nD.height = ED.height;
+      const sD = nD.getContext("2d", {
         willReadFrequently: !0
       });
-      return cm ? (cm.drawImage(Qm, am, nm, Xm, gm, 0, 0, Ym.width, Ym.height), (0, Om.c)(cm.getImageData(0, 0, Ym.width, Ym.height).data) ? Ym.toDataURL("image/webp", .85) : null) : null
+      return sD ? (sD.drawImage(aD, cD, TD, mD, vD, 0, 0, nD.width, nD.height), (0, kD.e)(sD.getImageData(0, 0, nD.width, nD.height).data) ? nD.toDataURL("image/webp", .85) : null) : null
     }
   },
-  41980: (mm, xm, Qm) => {
-    function am(mm) {
-      for (let xm = 3; xm < mm.length; xm += 4)
-        if (0 !== mm[xm]) return !0;
+  42358: (DD, ED, aD) => {
+    function cD(DD) {
+      for (let ED = 3; ED < DD.length; ED += 4)
+        if (0 !== DD[ED]) return !0;
       return !1
     }
-    Qm.d(xm, {
-      c: () => am
+    aD.d(ED, {
+      e: () => cD
     })
   },
-  39837: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => Om,
-      i: () => cm
+  40160: (DD, ED, aD) => {
+    aD.d(ED, {
+      d: () => kD,
+      f: () => sD
     });
-    var am = Qm(2059),
-      Xm = Qm(3804);
+    var cD = aD(2134),
+      mD = aD(3814);
 
-    function Om(mm) {
-      var xm;
+    function kD(DD) {
+      var ED;
       return {
-        ...Xm.c.store,
-        yaw: Xm.c.store.yaw + (null !== (xm = am.d[mm].previewYaw) && void 0 !== xm ? xm : 0)
+        ...mD.d.store,
+        yaw: mD.d.store.yaw + (null !== (ED = cD.d[DD].previewYaw) && void 0 !== ED ? ED : 0)
       }
     }
 
-    function nm(mm, xm) {
-      mm instanceof Promise ? mm.then(xm).catch((mm => {
-        console.error("Couldn't open the preview", mm)
-      })) : xm(mm)
+    function TD(DD, ED) {
+      DD instanceof Promise ? DD.then(ED).catch((DD => {
+        console.error("Couldn't open the preview", DD)
+      })) : ED(DD)
     }
-    class gm {
-      constructor(mm) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, nm(mm, (mm => {
-          this.closed ? mm.close() : (this.opened = mm, null !== this.size && mm.resize(this.size.width, this.size.height), null !== this.view && mm.show(this.view))
+    class vD {
+      constructor(DD) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, TD(DD, (DD => {
+          this.closed ? DD.close() : (this.opened = DD, null !== this.size && DD.resize(this.size.width, this.size.height), null !== this.view && DD.show(this.view))
         }))
       }
-      show(mm) {
-        var xm;
-        this.view = mm, null === (xm = this.opened) || void 0 === xm || xm.show(mm)
+      show(DD) {
+        var ED;
+        this.view = DD, null === (ED = this.opened) || void 0 === ED || ED.show(DD)
       }
-      resize(mm, xm) {
-        var Qm;
+      resize(DD, ED) {
+        var aD;
         this.size = {
-          width: mm,
-          height: xm
-        }, null === (Qm = this.opened) || void 0 === Qm || Qm.resize(mm, xm)
+          width: DD,
+          height: ED
+        }, null === (aD = this.opened) || void 0 === aD || aD.resize(DD, ED)
       }
       close() {
-        var mm;
-        this.closed = !0, null === (mm = this.opened) || void 0 === mm || mm.close(), this.opened = null
+        var DD;
+        this.closed = !0, null === (DD = this.opened) || void 0 === DD || DD.close(), this.opened = null
       }
     }
-    class Ym {
-      constructor(mm) {
-        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.sceneShown = !1, this.closed = !1, this.ready = Promise.resolve(mm).then((mm => mm.ready)), nm(mm, (mm => {
-          if (this.closed) mm.close();
+    class nD {
+      constructor(DD) {
+        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.sceneShown = !1, this.closed = !1, this.ready = Promise.resolve(DD).then((DD => DD.ready)), TD(DD, (DD => {
+          if (this.closed) DD.close();
           else {
-            this.opened = mm, null !== this.size && mm.resize(...this.size);
-            for (const [xm, Qm] of this.cosmetics) mm.setCosmetic(xm, Qm);
-            null !== this.armour && mm.setArmour(this.armour), this.still && mm.setStill(!0), this.sceneShown && mm.showScene(!0), this.parked && mm.setParked(!0)
+            this.opened = DD, null !== this.size && DD.resize(...this.size);
+            for (const [ED, aD] of this.cosmetics) DD.setCosmetic(ED, aD);
+            null !== this.armour && DD.setArmour(this.armour), this.still && DD.setStill(!0), this.sceneShown && DD.showScene(!0), this.parked && DD.setParked(!0)
           }
         }))
       }
@@ -286,89 +286,89 @@ export const modules = {
         return this.opened.dev
       }
       isReady() {
-        var mm, xm;
-        return null !== (mm = null === (xm = this.opened) || void 0 === xm ? void 0 : xm.isReady()) && void 0 !== mm && mm
+        var DD, ED;
+        return null !== (DD = null === (ED = this.opened) || void 0 === ED ? void 0 : ED.isReady()) && void 0 !== DD && DD
       }
-      setCosmetic(mm, xm) {
-        var Qm;
-        this.cosmetics.set(mm, xm), null === (Qm = this.opened) || void 0 === Qm || Qm.setCosmetic(mm, xm)
+      setCosmetic(DD, ED) {
+        var aD;
+        this.cosmetics.set(DD, ED), null === (aD = this.opened) || void 0 === aD || aD.setCosmetic(DD, ED)
       }
-      setNametag(mm) {
-        var xm;
-        null === (xm = this.opened) || void 0 === xm || xm.setNametag(mm)
+      setNametag(DD) {
+        var ED;
+        null === (ED = this.opened) || void 0 === ED || ED.setNametag(DD)
       }
-      playEmote(mm) {
-        var xm;
-        null === (xm = this.opened) || void 0 === xm || xm.playEmote(mm)
+      playEmote(DD) {
+        var ED;
+        null === (ED = this.opened) || void 0 === ED || ED.playEmote(DD)
       }
-      setArmour(mm) {
-        var xm;
-        this.armour = mm, null === (xm = this.opened) || void 0 === xm || xm.setArmour(mm)
+      setArmour(DD) {
+        var ED;
+        this.armour = DD, null === (ED = this.opened) || void 0 === ED || ED.setArmour(DD)
       }
-      showScene(mm) {
-        var xm;
-        this.sceneShown = mm, null === (xm = this.opened) || void 0 === xm || xm.showScene(mm)
+      showScene(DD) {
+        var ED;
+        this.sceneShown = DD, null === (ED = this.opened) || void 0 === ED || ED.showScene(DD)
       }
-      setParked(mm) {
-        var xm;
-        this.parked = mm, null === (xm = this.opened) || void 0 === xm || xm.setParked(mm)
+      setParked(DD) {
+        var ED;
+        this.parked = DD, null === (ED = this.opened) || void 0 === ED || ED.setParked(DD)
       }
-      setStill(mm) {
-        var xm;
-        this.still = mm, null === (xm = this.opened) || void 0 === xm || xm.setStill(mm)
+      setStill(DD) {
+        var ED;
+        this.still = DD, null === (ED = this.opened) || void 0 === ED || ED.setStill(DD)
       }
-      setOrbit(mm) {
-        var xm;
-        null === (xm = this.opened) || void 0 === xm || xm.setOrbit(mm)
+      setOrbit(DD) {
+        var ED;
+        null === (ED = this.opened) || void 0 === ED || ED.setOrbit(DD)
       }
       resetCamera() {
-        var mm;
-        null === (mm = this.opened) || void 0 === mm || mm.resetCamera()
+        var DD;
+        null === (DD = this.opened) || void 0 === DD || DD.resetCamera()
       }
-      setZoom(mm) {
-        var xm;
-        null === (xm = this.opened) || void 0 === xm || xm.setZoom(mm)
+      setZoom(DD) {
+        var ED;
+        null === (ED = this.opened) || void 0 === ED || ED.setZoom(DD)
       }
-      async untilDrawn(mm) {
-        var xm;
-        await this.ready, await (null === (xm = this.opened) || void 0 === xm ? void 0 : xm.untilDrawn(mm))
+      async untilDrawn(DD) {
+        var ED;
+        await this.ready, await (null === (ED = this.opened) || void 0 === ED ? void 0 : ED.untilDrawn(DD))
       }
       async untilShown() {
-        var mm, xm;
-        await this.ready, await (null === (mm = this.opened) || void 0 === mm || null === (xm = mm.untilShown) || void 0 === xm ? void 0 : xm.call(mm))
+        var DD, ED;
+        await this.ready, await (null === (DD = this.opened) || void 0 === DD || null === (ED = DD.untilShown) || void 0 === ED ? void 0 : ED.call(DD))
       }
       lastShown() {
-        var mm, xm;
-        return null !== (mm = null === (xm = this.opened) || void 0 === xm ? void 0 : xm.lastShown()) && void 0 !== mm ? mm : null
+        var DD, ED;
+        return null !== (DD = null === (ED = this.opened) || void 0 === ED ? void 0 : ED.lastShown()) && void 0 !== DD ? DD : null
       }
       drawWaitState() {
-        var mm, xm, Qm;
+        var DD, ED, aD;
         return null === this.opened ? {
           opened: "false"
-        } : null !== (mm = null === (xm = (Qm = this.opened).drawWaitState) || void 0 === xm ? void 0 : xm.call(Qm)) && void 0 !== mm ? mm : {}
+        } : null !== (DD = null === (ED = (aD = this.opened).drawWaitState) || void 0 === ED ? void 0 : ED.call(aD)) && void 0 !== DD ? DD : {}
       }
       cantDraw() {
-        var mm, xm, Qm;
-        return null !== (mm = null === (xm = this.opened) || void 0 === xm || null === (Qm = xm.cantDraw) || void 0 === Qm ? void 0 : Qm.call(xm)) && void 0 !== mm && mm
+        var DD, ED, aD;
+        return null !== (DD = null === (ED = this.opened) || void 0 === ED || null === (aD = ED.cantDraw) || void 0 === aD ? void 0 : aD.call(ED)) && void 0 !== DD && DD
       }
       resize() {
-        for (var mm, xm = arguments.length, Qm = new Array(xm), am = 0; am < xm; am++) Qm[am] = arguments[am];
-        this.size = Qm, null === (mm = this.opened) || void 0 === mm || mm.resize(...Qm)
+        for (var DD, ED = arguments.length, aD = new Array(ED), cD = 0; cD < ED; cD++) aD[cD] = arguments[cD];
+        this.size = aD, null === (DD = this.opened) || void 0 === DD || DD.resize(...aD)
       }
       close() {
-        var mm;
-        this.closed = !0, null === (mm = this.opened) || void 0 === mm || mm.close(), this.opened = null
+        var DD;
+        this.closed = !0, null === (DD = this.opened) || void 0 === DD || DD.close(), this.opened = null
       }
     }
-    const cm = new class {
+    const sD = new class {
       constructor() {
         this.host = null, this.makeDefault = null
       }
-      setHost(mm) {
-        this.host = mm
+      setHost(DD) {
+        this.host = DD
       }
-      setDefaultHost(mm) {
-        this.makeDefault = mm
+      setDefaultHost(DD) {
+        this.makeDefault = DD
       }
       hostNow() {
         return this.current()
@@ -380,207 +380,207 @@ export const modules = {
         }
         return this.host
       }
-      openMob(mm) {
-        return new gm(this.current().openMob(mm))
+      openMob(DD) {
+        return new vD(this.current().openMob(DD))
       }
-      openPet(mm) {
-        return new gm(this.current().openPet(mm))
+      openPet(DD) {
+        return new vD(this.current().openPet(DD))
       }
-      openMobLineup(mm) {
-        return new gm(this.current().openMobLineup(mm))
+      openMobLineup(DD) {
+        return new vD(this.current().openMobLineup(DD))
       }
       client() {
         return this.current().client
       }
-      openCharacter(mm, xm) {
-        return new Ym(this.current().openCharacter(mm, xm))
+      openCharacter(DD, ED) {
+        return new nD(this.current().openCharacter(DD, ED))
       }
     }
   },
-  39832: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => am.e,
-      d: () => Om,
-      f: () => am.i
+  40156: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => cD.d,
+      h: () => kD,
+      j: () => cD.f
     });
-    var am = Qm(39837);
-    class Xm {
+    var cD = aD(40160);
+    class mD {
       constructor() {
         this.client = "wasm"
       }
-      open(mm) {
-        return Qm.e(235).then((() => Qm(13729))).then((mm => mm.loadWasmPreviews())).then((() => {
-          const xm = am.i.hostNow();
-          if (xm === this) throw new Error("the wasm client's previews set no host");
-          return mm(xm)
+      open(DD) {
+        return aD.e(235).then((() => aD(13866))).then((DD => DD.loadWasmPreviews())).then((() => {
+          const ED = cD.f.hostNow();
+          if (ED === this) throw new Error("the wasm client's previews set no host");
+          return DD(ED)
         }))
       }
-      openMob(mm) {
-        return this.open((xm => xm.openMob(mm)))
+      openMob(DD) {
+        return this.open((ED => ED.openMob(DD)))
       }
-      openPet(mm) {
-        return this.open((xm => xm.openPet(mm)))
+      openPet(DD) {
+        return this.open((ED => ED.openPet(DD)))
       }
-      openMobLineup(mm) {
-        return this.open((xm => xm.openMobLineup(mm)))
+      openMobLineup(DD) {
+        return this.open((ED => ED.openMobLineup(DD)))
       }
-      openCharacter(mm, xm) {
-        return this.open((Qm => Qm.openCharacter(mm, xm)))
+      openCharacter(DD, ED) {
+        return this.open((aD => aD.openCharacter(DD, ED)))
       }
     }
 
-    function Om(mm) {
-      return am.i.openMobLineup(mm)
+    function kD(DD) {
+      return cD.f.openMobLineup(DD)
     }
-    am.i.setDefaultHost((() => new Xm))
+    cD.f.setDefaultHost((() => new mD))
   },
-  41957: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      A: () => rm,
-      E: () => Zm,
-      G: () => om,
-      c: () => fm,
-      g: () => tm,
-      i: () => Gm,
-      m: () => Sm,
-      n: () => Am,
-      o: () => km,
-      s: () => Jm,
-      w: () => hm,
-      z: () => Tm
+  42339: (DD, ED, aD) => {
+    aD.d(ED, {
+      A: () => PD,
+      b: () => rD,
+      d: () => bD,
+      e: () => QD,
+      f: () => ND,
+      h: () => wD,
+      j: () => AD,
+      l: () => WD,
+      o: () => qD,
+      p: () => GD,
+      t: () => tD,
+      x: () => MD
     });
-    var am = Qm(7826);
-    const Xm = 30,
-      Om = 4,
-      nm = 10,
-      gm = 5,
-      Ym = 3;
-    let cm = 0,
-      Km = [],
-      ym = !1,
-      em = !1,
-      Fm = null,
-      bm = !1,
-      Vm = Number.NEGATIVE_INFINITY,
-      Dm = [],
-      um = [],
-      Pm = [];
+    var cD = aD(7842);
+    const mD = 30,
+      kD = 4,
+      TD = 10,
+      vD = 5,
+      nD = 3;
+    let sD = 0,
+      ID = [],
+      uD = !1,
+      yD = !1,
+      SD = null,
+      CD = !1,
+      FD = Number.NEGATIVE_INFINITY,
+      jD = [],
+      VD = [],
+      eD = [];
 
-    function tm() {
-      0 === cm && (ym = !1, em = !1, Fm = null, bm = !1), cm++;
-      let mm = !1;
+    function bD() {
+      0 === sD && (uD = !1, yD = !1, SD = null, CD = !1), sD++;
+      let DD = !1;
       return () => {
-        mm || (mm = !0, cm--)
+        DD || (DD = !0, sD--)
       }
     }
 
-    function Jm() {
-      var mm;
-      let xm = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Xm,
-        Qm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      cm + Km.length === 0 && (ym = !1);
-      const am = {
-        fps: xm,
-        costAware: null !== (mm = Qm.costAware) && void 0 !== mm && mm
+    function WD() {
+      var DD;
+      let ED = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : mD,
+        aD = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+      sD + ID.length === 0 && (uD = !1);
+      const cD = {
+        fps: ED,
+        costAware: null !== (DD = aD.costAware) && void 0 !== DD && DD
       };
-      return am.costAware && !Km.some(dm) && (um = []), Km.push(am), () => {
-        const mm = Km.indexOf(am);
-        mm >= 0 && Km.splice(mm, 1)
+      return cD.costAware && !ID.some(KD) && (VD = []), ID.push(cD), () => {
+        const DD = ID.indexOf(cD);
+        DD >= 0 && ID.splice(DD, 1)
       }
     }
 
-    function Am(mm) {
-      mm && !em && (em = !0, Fm = performance.now())
+    function wD(DD) {
+      DD && !yD && (yD = !0, SD = performance.now())
     }
 
-    function Zm() {
-      return Fm
+    function MD() {
+      return SD
     }
 
-    function km(mm) {
-      bm = mm
+    function AD(DD) {
+      CD = DD
     }
 
-    function om() {
-      return bm
+    function PD() {
+      return CD
     }
 
-    function Sm(mm) {
-      ym = mm
+    function ND(DD) {
+      uD = DD
     }
 
-    function Tm() {
-      return cm > 0
+    function GD() {
+      return sD > 0
     }
 
-    function rm(mm) {
-      if ((0, am.c)(mm), cm + Km.length > 0) {
-        const xm = sm() ? um.length < Ym ? 0 : Math.min(...um) : 0;
-        if (ym || mm - Vm < function(mm, xm) {
-            return Math.max(1e3 / mm, nm * xm)
-          }(Math.min(cm > 0 ? Xm : 1 / 0, ...Km.map((mm => mm.fps))), xm) - Om) return !1
+    function tD(DD) {
+      if ((0, cD.c)(DD), sD + ID.length > 0) {
+        const ED = HD() ? VD.length < nD ? 0 : Math.min(...VD) : 0;
+        if (uD || DD - FD < function(DD, ED) {
+            return Math.max(1e3 / DD, TD * ED)
+          }(Math.min(sD > 0 ? mD : 1 / 0, ...ID.map((DD => DD.fps))), ED) - kD) return !1
       }
-      return Vm = mm, !0
+      return FD = DD, !0
     }
 
-    function dm(mm) {
-      return mm.costAware
+    function KD(DD) {
+      return DD.costAware
     }
 
-    function sm() {
-      return 0 === cm && Km.length > 0 && Km.every(dm)
+    function HD() {
+      return 0 === sD && ID.length > 0 && ID.every(KD)
     }
 
-    function Gm() {
-      const mm = {
+    function QD() {
+      const DD = {
         draws: 0,
         costMs: 0,
         maxMs: 0
       };
-      return Pm.push(mm), () => (Pm = Pm.filter((xm => xm !== mm)), mm)
+      return eD.push(DD), () => (eD = eD.filter((ED => ED !== DD)), DD)
     }
 
-    function fm(mm) {
-      return Dm.push(mm), () => {
-        Dm = Dm.filter((xm => xm !== mm))
+    function rD(DD) {
+      return jD.push(DD), () => {
+        jD = jD.filter((ED => ED !== DD))
       }
     }
 
-    function hm(mm) {
-      sm() && (um.push(mm), um.length > gm && um.shift());
-      for (const am of Pm) am.draws++, am.costMs += mm, am.maxMs = Math.max(am.maxMs, mm);
-      if (0 === Dm.length) return;
-      const xm = Dm;
-      Dm = [];
-      for (const am of xm) try {
-        am()
-      } catch (Qm) {
-        console.warn("[bloxd-previews] an after-draw callback threw", Qm)
+    function qD(DD) {
+      HD() && (VD.push(DD), VD.length > vD && VD.shift());
+      for (const cD of eD) cD.draws++, cD.costMs += DD, cD.maxMs = Math.max(cD.maxMs, DD);
+      if (0 === jD.length) return;
+      const ED = jD;
+      jD = [];
+      for (const cD of ED) try {
+        cD()
+      } catch (aD) {
+        console.warn("[bloxd-previews] an after-draw callback threw", aD)
       }
     }
   },
-  41985: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => Xm
+  42366: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => mD
     });
-    const am = {
-      wait: function(mm) {
-        return new Promise((xm => {
-          setTimeout(xm, mm)
+    const cD = {
+      wait: function(DD) {
+        return new Promise((ED => {
+          setTimeout(ED, DD)
         }))
       },
       stallMs: 2e4
     };
-    class Xm {
-      constructor(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : am;
-        this.url = mm, this.options = xm, this.timing = Qm, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = mm
+    class mD {
+      constructor(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : cD;
+        this.url = DD, this.options = ED, this.timing = aD, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = DD
       }
       ready() {
         if (null === this.fetched) {
-          const mm = new AbortController;
-          this.fetchAbort = mm, this.fetched = this.fetchWithRetries(mm.signal).then((xm => (this.fetchAbort === mm && (this.fetchAbort = null), xm)))
+          const DD = new AbortController;
+          this.fetchAbort = DD, this.fetched = this.fetchWithRetries(DD.signal).then((ED => (this.fetchAbort === DD && (this.fetchAbort = null), ED)))
         }
         return this.fetched
       }
@@ -596,51 +596,51 @@ export const modules = {
       start() {
         return new Worker(this.scriptUrl, this.options)
       }
-      async fetchWithRetries(mm) {
-        for (let xm = 0;; xm++) {
-          const Qm = new URL(this.url);
-          if (xm > 0 && Qm.searchParams.set("cache-bust", `${Date.now()}-${xm}`), await this.fetchWhole(Qm, mm)) return this.scriptUrl = Qm, !0;
-          if (xm >= 3 || mm.aborted) return !1;
-          if (await this.timing.wait(500 * 2 ** xm), mm.aborted) return !1
+      async fetchWithRetries(DD) {
+        for (let ED = 0;; ED++) {
+          const aD = new URL(this.url);
+          if (ED > 0 && aD.searchParams.set("cache-bust", `${Date.now()}-${ED}`), await this.fetchWhole(aD, DD)) return this.scriptUrl = aD, !0;
+          if (ED >= 3 || DD.aborted) return !1;
+          if (await this.timing.wait(500 * 2 ** ED), DD.aborted) return !1
         }
       }
-      async fetchWhole(mm, xm) {
-        const Qm = new AbortController;
-        let am;
-        const Xm = () => {
-            clearTimeout(am), am = setTimeout((() => {
-              Qm.abort()
+      async fetchWhole(DD, ED) {
+        const aD = new AbortController;
+        let cD;
+        const mD = () => {
+            clearTimeout(cD), cD = setTimeout((() => {
+              aD.abort()
             }), this.timing.stallMs)
           },
-          Om = () => {
-            Qm.abort()
+          kD = () => {
+            aD.abort()
           };
-        xm.addEventListener("abort", Om, {
+        ED.addEventListener("abort", kD, {
           once: !0
-        }), Xm();
+        }), mD();
         try {
-          var nm;
-          const xm = await fetch(mm, {
-            signal: Qm.signal
+          var TD;
+          const ED = await fetch(DD, {
+            signal: aD.signal
           });
-          if (!xm.ok) return !1;
-          const am = null === (nm = xm.body) || void 0 === nm ? void 0 : nm.getReader();
-          if (!am) return !1;
+          if (!ED.ok) return !1;
+          const cD = null === (TD = ED.body) || void 0 === TD ? void 0 : TD.getReader();
+          if (!cD) return !1;
           for (;;) {
             const {
-              done: mm
-            } = await am.read();
-            if (mm) return !0;
-            Xm()
+              done: DD
+            } = await cD.read();
+            if (DD) return !0;
+            mD()
           }
         } catch {
           return !1
         } finally {
-          clearTimeout(am), xm.removeEventListener("abort", Om)
+          clearTimeout(cD), ED.removeEventListener("abort", kD)
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

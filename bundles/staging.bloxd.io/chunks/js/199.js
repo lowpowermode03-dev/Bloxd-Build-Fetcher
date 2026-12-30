@@ -1,180 +1,180 @@
 export const id = 199;
 export const ids = [199];
 export const modules = {
-  11013: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => gm
+  11031: (DD, ED, aD) => {
+    aD.d(ED, {
+      c: () => vD
     });
-    var am = Qm(1349),
-      Xm = Qm.n(am),
-      Om = Qm(1469),
-      nm = Qm(1375);
+    var cD = aD(1399),
+      mD = aD.n(cD),
+      kD = aD(1522),
+      TD = aD(1435);
 
-    function gm(mm) {
+    function vD(DD) {
       let {
-        item: xm,
-        className: Qm
-      } = mm;
+        item: ED,
+        className: aD
+      } = DD;
       const {
-        t: am
-      } = (0, Om.A)();
-      return null === xm.renderId || xm.previewsOutdated ? (0, nm.jsx)("div", {
-        className: Xm()("ShaderPackPreviewsNotice", Qm),
-        children: (0, nm.jsx)("span", {
-          children: am(null === xm.renderId ? "shaderPackListing:screenshotsNotGenerated" : "shaderPackListing:screenshotsNotRegenerated")
+        t: cD
+      } = (0, kD.H)();
+      return null === ED.renderId || ED.previewsOutdated ? (0, TD.jsx)("div", {
+        className: mD()("ShaderPackPreviewsNotice", aD),
+        children: (0, TD.jsx)("span", {
+          children: cD(null === ED.renderId ? "shaderPackListing:screenshotsNotGenerated" : "shaderPackListing:screenshotsNotRegenerated")
         })
       }) : null
     }
   },
-  11025: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => cm
+  11053: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => sD
     });
-    var am = Qm(1349),
-      Xm = Qm.n(am),
-      Om = Qm(11011),
-      nm = Qm(1469),
-      gm = Qm(11007),
-      Ym = Qm(1375);
+    var cD = aD(1399),
+      mD = aD.n(cD),
+      kD = aD(11027),
+      TD = aD(1522),
+      vD = aD(11018),
+      nD = aD(1435);
 
-    function cm(mm) {
+    function sD(DD) {
       let {
-        selected: xm,
-        onSelect: Qm,
-        imageUrl: am
-      } = mm;
+        selected: ED,
+        onSelect: aD,
+        imageUrl: cD
+      } = DD;
       const {
-        t: cm
-      } = (0, nm.A)();
-      return (0, Ym.jsx)("div", {
+        t: sD
+      } = (0, TD.H)();
+      return (0, nD.jsx)("div", {
         className: "ShaderPackViewPicker",
-        children: Om.K.map((mm => {
-          const Om = am(mm);
-          return (0, Ym.jsxs)("button", {
+        children: kD.D.map((DD => {
+          const kD = cD(DD);
+          return (0, nD.jsxs)("button", {
             type: "button",
-            "aria-pressed": mm === xm,
-            className: Xm()("ShaderPackViewOption", {
-              Selected: mm === xm
+            "aria-pressed": DD === ED,
+            className: mD()("ShaderPackViewOption", {
+              Selected: DD === ED
             }),
             onClick: () => {
-              Qm(mm)
+              aD(DD)
             },
-            children: [null !== Om && (0, Ym.jsx)("img", {
-              src: Om,
+            children: [null !== kD && (0, nD.jsx)("img", {
+              src: kD,
               alt: "",
               loading: "lazy",
               draggable: !1
-            }), (0, Ym.jsx)("span", {
+            }), (0, nD.jsx)("span", {
               className: "SmallTextBold",
-              children: cm(gm.X[mm])
+              children: sD(vD.V[DD])
             })]
-          }, mm)
+          }, DD)
         }))
       })
     }
   },
-  11018: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => ym,
-      d: () => Km,
-      g: () => em
+  11035: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => uD,
+      c: () => ID,
+      e: () => yD
     });
-    var am = Qm(54),
-      Xm = Qm(11011),
-      Om = Qm(1994),
-      nm = Qm(11022),
-      gm = Qm(1394);
-    const Ym = "shaderPackListingView",
-      cm = "shaderPackListingFilterOpen";
+    var cD = aD(70),
+      mD = aD(11027),
+      kD = aD(2062),
+      TD = aD(11044),
+      vD = aD(1454);
+    const nD = "shaderPackListingView",
+      sD = "shaderPackListingFilterOpen";
 
-    function Km() {
-      var mm;
-      const [xm, Qm] = (0, nm.b)(Ym, Xm.K[0]);
-      return [null !== (mm = Xm.K.find((mm => mm === xm))) && void 0 !== mm ? mm : Xm.K[0], Qm]
+    function ID() {
+      var DD;
+      const [ED, aD] = (0, TD.e)(nD, mD.D[0]);
+      return [null !== (DD = mD.D.find((DD => DD === ED))) && void 0 !== DD ? DD : mD.D[0], aD]
     }
 
-    function ym() {
-      return (0, nm.b)(cm, !1)
+    function uD() {
+      return (0, TD.e)(sD, !1)
     }
 
-    function em() {
+    function yD() {
       const {
-        userContext: mm,
-        isUserContextUpdating: xm
-      } = (0, gm.d)(), [Qm, Xm] = (0, am.useState)(null), nm = (0, am.useRef)(new Set);
+        userContext: DD,
+        isUserContextUpdating: ED
+      } = (0, vD.d)(), [aD, mD] = (0, cD.useState)(null), TD = (0, cD.useRef)(new Set);
 
-      function Ym(mm, xm) {
-        Xm((Qm => {
-          const am = new Set(Qm);
-          return xm ? am.add(mm) : am.delete(mm), am
+      function nD(DD, ED) {
+        mD((aD => {
+          const cD = new Set(aD);
+          return ED ? cD.add(DD) : cD.delete(DD), cD
         }))
       }
-      return (0, am.useEffect)((() => {
-        if (xm) return;
-        let Qm = !1;
-        return Om.b.getFavouriteShaderPacks(mm).then((mm => {
-          Qm || Xm(new Set(mm))
-        })).catch((mm => {
-          console.error("Failed to get favourite shader packs", mm), Qm || Xm(new Set)
+      return (0, cD.useEffect)((() => {
+        if (ED) return;
+        let aD = !1;
+        return kD.b.getFavouriteShaderPacks(DD).then((DD => {
+          aD || mD(new Set(DD))
+        })).catch((DD => {
+          console.error("Failed to get favourite shader packs", DD), aD || mD(new Set)
         })), () => {
-          Qm = !0
+          aD = !0
         }
-      }), [mm, xm]), {
-        isFavourite: mm => null === Qm ? null : Qm.has(mm),
-        toggle: function(xm) {
-          if (null === Qm || nm.current.has(xm)) return;
-          nm.current.add(xm);
-          const am = !Qm.has(xm);
-          Ym(xm, am), (am ? Om.b.favouriteShaderPack(mm, xm) : Om.b.unfavouriteShaderPack(mm, xm)).catch((mm => {
-            console.error("Failed to change a favourite shader pack", mm), Ym(xm, !am)
+      }), [DD, ED]), {
+        isFavourite: DD => null === aD ? null : aD.has(DD),
+        toggle: function(ED) {
+          if (null === aD || TD.current.has(ED)) return;
+          TD.current.add(ED);
+          const cD = !aD.has(ED);
+          nD(ED, cD), (cD ? kD.b.favouriteShaderPack(DD, ED) : kD.b.unfavouriteShaderPack(DD, ED)).catch((DD => {
+            console.error("Failed to change a favourite shader pack", DD), nD(ED, !cD)
           })).finally((() => {
-            nm.current.delete(xm)
+            TD.current.delete(ED)
           }))
         }
       }
     }
   },
-  11007: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      A: () => om,
-      C: () => Tm,
-      F: () => em,
-      G: () => Nm,
-      K: () => hm,
-      O: () => Um,
-      P: () => cm,
-      R: () => gm,
-      T: () => Gm,
-      X: () => fm,
-      Y: () => Dm,
-      ab: () => Sm,
-      d: () => Ym,
-      e: () => Vm,
-      g: () => Zm,
-      h: () => Fm,
-      k: () => rm,
-      n: () => Km,
-      r: () => dm,
-      t: () => wm,
-      v: () => ym,
-      x: () => bm
+  11018: (DD, ED, aD) => {
+    aD.d(ED, {
+      B: () => PD,
+      F: () => GD,
+      H: () => yD,
+      K: () => JD,
+      L: () => qD,
+      P: () => BD,
+      Q: () => sD,
+      R: () => vD,
+      S: () => QD,
+      V: () => rD,
+      Z: () => jD,
+      _: () => ND,
+      d: () => nD,
+      f: () => FD,
+      g: () => MD,
+      k: () => SD,
+      n: () => tD,
+      q: () => ID,
+      r: () => KD,
+      v: () => RD,
+      w: () => uD,
+      y: () => CD
     });
-    var am = Qm(11011),
-      Xm = Qm(433),
-      Om = Qm(7712),
-      nm = Qm(7966);
-    const gm = `${nm.f}/publish`,
-      Ym = "/docs/shaders";
+    var cD = aD(11027),
+      mD = aD(412),
+      kD = aD(7748),
+      TD = aD(7976);
+    const vD = `${TD.f}/publish`,
+      nD = "/docs/shaders";
 
-    function cm(mm) {
-      return `${nm.f}/${encodeURIComponent(mm)}`
+    function sD(DD) {
+      return `${TD.f}/${encodeURIComponent(DD)}`
     }
 
-    function Km(mm) {
-      return mm.playerHasRank("developer") || mm.playerHasRank("admin")
+    function ID(DD) {
+      return DD.playerHasRank("developer") || DD.playerHasRank("admin")
     }
-    const ym = ["terrain", "water", "models", "sky", "sunShadows", "strict"],
-      em = {
+    const uD = ["terrain", "water", "models", "sky", "sunShadows", "strict"],
+      yD = {
         terrain: "shaderPackListing:filterTerrain",
         water: "shaderPackListing:filterWater",
         models: "shaderPackListing:filterModels",
@@ -183,89 +183,89 @@ export const modules = {
         strict: "shaderPackListing:filterAllGames"
       };
 
-    function Fm(mm, xm) {
-      return mm.withFeatures.includes(xm) ? "with" : mm.withoutFeatures.includes(xm) ? "without" : null
+    function SD(DD, ED) {
+      return DD.withFeatures.includes(ED) ? "with" : DD.withoutFeatures.includes(ED) ? "without" : null
     }
 
-    function bm(mm) {
-      return null === mm ? "with" : "with" === mm ? "without" : null
+    function CD(DD) {
+      return null === DD ? "with" : "with" === DD ? "without" : null
     }
 
-    function Vm(mm) {
-      return "with" === mm ? "only" : null === mm ? "include" : void 0
+    function FD(DD) {
+      return "with" === DD ? "only" : null === DD ? "include" : void 0
     }
 
-    function Dm(mm, xm) {
-      const Qm = Fm(mm, xm),
-        am = mm => mm.filter((mm => mm !== xm));
+    function jD(DD, ED) {
+      const aD = SD(DD, ED),
+        cD = DD => DD.filter((DD => DD !== ED));
       return {
-        withFeatures: null === Qm ? [...mm.withFeatures, xm] : am(mm.withFeatures),
-        withoutFeatures: "with" === Qm ? [...mm.withoutFeatures, xm] : am(mm.withoutFeatures)
+        withFeatures: null === aD ? [...DD.withFeatures, ED] : cD(DD.withFeatures),
+        withoutFeatures: "with" === aD ? [...DD.withoutFeatures, ED] : cD(DD.withoutFeatures)
       }
     }
-    const um = "section",
-      Pm = "sort",
-      tm = "filters",
-      Jm = "q",
-      Am = "banned",
-      Zm = "popular",
-      km = "strict";
+    const VD = "section",
+      eD = "sort",
+      bD = "filters",
+      WD = "q",
+      wD = "banned",
+      MD = "popular",
+      AD = "strict";
 
-    function om(mm) {
-      var xm, Qm, Xm;
-      const nm = mm.get(um),
-        gm = (null !== (xm = mm.get(tm)) && void 0 !== xm ? xm : km).split(","),
-        Ym = mm.get(Am);
+    function PD(DD) {
+      var ED, aD, mD;
+      const TD = DD.get(VD),
+        vD = (null !== (ED = DD.get(bD)) && void 0 !== ED ? ED : AD).split(","),
+        nD = DD.get(wD);
       return {
-        section: "favourites" === nm || "mine" === nm ? nm : "explore",
-        sort: null !== (Qm = am.D.find((xm => xm === mm.get(Pm)))) && void 0 !== Qm ? Qm : Zm,
-        withFeatures: ym.filter((mm => gm.includes(mm) && !gm.includes(`-${mm}`))),
-        withoutFeatures: ym.filter((mm => gm.includes(`-${mm}`))),
-        searchQuery: (null === (Xm = mm.get(Jm)) || void 0 === Xm ? void 0 : Xm.slice(0, am.R)) || null,
-        pageNumber: (0, Om.h)(mm.get(Om.e)),
-        banned: "only" === Ym ? "with" : "include" === Ym ? null : "without"
+        section: "favourites" === TD || "mine" === TD ? TD : "explore",
+        sort: null !== (aD = cD.v.find((ED => ED === DD.get(eD)))) && void 0 !== aD ? aD : MD,
+        withFeatures: uD.filter((DD => vD.includes(DD) && !vD.includes(`-${DD}`))),
+        withoutFeatures: uD.filter((DD => vD.includes(`-${DD}`))),
+        searchQuery: (null === (mD = DD.get(WD)) || void 0 === mD ? void 0 : mD.slice(0, cD.J)) || null,
+        pageNumber: (0, kD.h)(DD.get(kD.e)),
+        banned: "only" === nD ? "with" : "include" === nD ? null : "without"
       }
     }
 
-    function Sm(mm, xm) {
-      var Qm;
-      const am = sm(xm);
-      (0, Om.j)(mm, um, "explore" === xm.section ? null : xm.section), (0, Om.j)(mm, Pm, xm.sort === Zm ? null : xm.sort), (0, Om.j)(mm, tm, am === km ? null : am), (0, Om.j)(mm, Jm, xm.searchQuery), (0, Om.j)(mm, Am, null !== (Qm = Vm(xm.banned)) && void 0 !== Qm ? Qm : null), (0, Om.m)(mm, xm.pageNumber)
+    function ND(DD, ED) {
+      var aD;
+      const cD = HD(ED);
+      (0, kD.i)(DD, VD, "explore" === ED.section ? null : ED.section), (0, kD.i)(DD, eD, ED.sort === MD ? null : ED.sort), (0, kD.i)(DD, bD, cD === AD ? null : cD), (0, kD.i)(DD, WD, ED.searchQuery), (0, kD.i)(DD, wD, null !== (aD = FD(ED.banned)) && void 0 !== aD ? aD : null), (0, kD.k)(DD, ED.pageNumber)
     }
 
-    function Tm(mm) {
-      const xm = new URLSearchParams;
-      return Sm(xm, {
+    function GD(DD) {
+      const ED = new URLSearchParams;
+      return ND(ED, {
         section: "explore",
-        sort: Zm,
-        withFeatures: "strict" === mm ? [mm] : [mm, "strict"],
+        sort: MD,
+        withFeatures: "strict" === DD ? [DD] : [DD, "strict"],
         withoutFeatures: [],
         searchQuery: null,
         pageNumber: 1,
         banned: "without"
-      }), `${nm.f}?${xm.toString()}`
+      }), `${TD.f}?${ED.toString()}`
     }
 
-    function rm(mm) {
-      return sm(mm) === km
+    function tD(DD) {
+      return HD(DD) === AD
     }
 
-    function dm(mm) {
-      return null !== mm.searchQuery || "with" === mm.banned || sm(mm) !== km
+    function KD(DD) {
+      return null !== DD.searchQuery || "with" === DD.banned || HD(DD) !== AD
     }
 
-    function sm(mm) {
-      return ym.flatMap((xm => {
-        const Qm = Fm(mm, xm);
-        return "with" === Qm ? [xm] : "without" === Qm ? [`-${xm}`] : []
+    function HD(DD) {
+      return uD.flatMap((ED => {
+        const aD = SD(DD, ED);
+        return "with" === aD ? [ED] : "without" === aD ? [`-${ED}`] : []
       })).join(",")
     }
-    const Gm = {
+    const QD = {
         popular: "shaderPackListing:sortPopular",
         updated: "shaderPackListing:sortUpdated",
         newest: "shaderPackListing:sortNewest"
       },
-      fm = {
+      rD = {
         forest: "shaderPackListing:viewForest",
         desert: "shaderPackListing:viewDesert",
         water: "shaderPackListing:viewWater",
@@ -273,95 +273,95 @@ export const modules = {
         cave: "shaderPackListing:viewCave"
       };
 
-    function hm(mm) {
-      return Math.round(100 * Math.max(0, 1 - 1 / mm))
+    function qD(DD) {
+      return Math.round(100 * Math.max(0, 1 - 1 / DD))
     }
 
-    function Um(mm, xm, Qm, Xm) {
-      const Om = [];
-      mm.isBanned && Om.push({
+    function BD(DD, ED, aD, mD) {
+      const kD = [];
+      DD.isBanned && kD.push({
         tone: "warning",
-        text: Xm("shaderPackListing:ownerBanned"),
+        text: mD("shaderPackListing:ownerBanned"),
         detail: null
       });
       const {
-        pending: nm
-      } = mm;
-      if (null === mm.brokenError || nm && !nm.error || Om.push({
+        pending: TD
+      } = DD;
+      if (null === DD.brokenError || TD && !TD.error || kD.push({
           tone: "warning",
-          text: Xm("shaderPackListing:ownerBroken"),
-          detail: mm.brokenError
-        }), null !== nm && void 0 !== nm && nm.error) Om.push({
+          text: mD("shaderPackListing:ownerBroken"),
+          detail: DD.brokenError
+        }), null !== TD && void 0 !== TD && TD.error) kD.push({
         tone: "warning",
-        text: Xm(xm ? "shaderPackListing:ownerUpdateFailed" : "shaderPackListing:ownerFirstFailed"),
-        detail: (0, am.k)(nm.error) ? null : nm.error
+        text: mD(ED ? "shaderPackListing:ownerUpdateFailed" : "shaderPackListing:ownerFirstFailed"),
+        detail: (0, cD.i)(TD.error) ? null : TD.error
       });
-      else if (nm) {
-        const mm = null === nm.renderNotBefore ? 0 : nm.renderNotBefore - Qm,
-          am = String(Math.ceil(mm / 6e4)),
-          gm = Xm(xm ? mm > 0 ? "shaderPackListing:ownerUpdateWaiting" : "shaderPackListing:ownerUpdateSoon" : mm > 0 ? "shaderPackListing:ownerFirstWaiting" : "shaderPackListing:ownerFirstSoon", {
-            minutes: am
+      else if (TD) {
+        const DD = null === TD.renderNotBefore ? 0 : TD.renderNotBefore - aD,
+          cD = String(Math.ceil(DD / 6e4)),
+          vD = mD(ED ? DD > 0 ? "shaderPackListing:ownerUpdateWaiting" : "shaderPackListing:ownerUpdateSoon" : DD > 0 ? "shaderPackListing:ownerFirstWaiting" : "shaderPackListing:ownerFirstSoon", {
+            minutes: cD
           });
-        Om.push({
+        kD.push({
           tone: "info",
-          text: gm,
+          text: vD,
           detail: null
         })
       }
-      return mm.listed || Om.push({
+      return DD.listed || kD.push({
         tone: "info",
-        text: Xm("shaderPackListing:ownerUnlisted"),
+        text: mD("shaderPackListing:ownerUnlisted"),
         detail: null
-      }), Om
+      }), kD
     }
 
-    function Nm(mm) {
-      return Math.max(1, Math.round(mm / 1024))
+    function JD(DD) {
+      return Math.max(1, Math.round(DD / 1024))
     }
 
-    function wm(mm, xm, Qm) {
-      return mm instanceof Xm.d && mm.errorMessageForUser ? mm.errorMessageForUser : xm(Qm)
+    function RD(DD, ED, aD) {
+      return DD instanceof mD.e && DD.errorMessageForUser ? DD.errorMessageForUser : ED(aD)
     }
   },
-  11022: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => Om
+  11044: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => kD
     });
-    var am = Qm(54),
-      Xm = Qm(32);
+    var cD = aD(70),
+      mD = aD(44);
 
-    function Om(mm, xm) {
-      var Qm;
-      const [Om, nm] = (0, am.useState)(null !== (Qm = Xm.f.getItem(mm)) && void 0 !== Qm ? Qm : xm);
-      return [Om, xm => {
-        Xm.f.setItem(mm, xm), nm(xm)
+    function kD(DD, ED) {
+      var aD;
+      const [kD, TD] = (0, cD.useState)(null !== (aD = mD.h.getItem(DD)) && void 0 !== aD ? aD : ED);
+      return [kD, ED => {
+        mD.h.setItem(DD, ED), TD(ED)
       }]
     }
   },
-  11011: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      D: () => Om,
-      H: () => gm,
-      J: () => nm,
-      K: () => am,
-      N: () => em,
-      R: () => Km,
-      T: () => Am,
-      W: () => ym,
-      Z: () => cm,
-      b: () => Vm,
-      f: () => um,
-      g: () => Dm,
-      i: () => Fm,
-      k: () => Jm,
-      o: () => bm,
-      r: () => km,
-      t: () => Ym,
-      w: () => Xm,
-      z: () => Zm
+  11027: (DD, ED, aD) => {
+    aD.d(ED, {
+      A: () => TD,
+      D: () => cD,
+      F: () => yD,
+      J: () => ID,
+      K: () => wD,
+      L: () => uD,
+      P: () => sD,
+      c: () => FD,
+      d: () => VD,
+      f: () => jD,
+      h: () => SD,
+      i: () => WD,
+      m: () => CD,
+      o: () => AD,
+      p: () => nD,
+      r: () => mD,
+      u: () => MD,
+      v: () => kD,
+      w: () => vD
     });
-    const am = ["forest", "desert", "water", "night", "cave"];
-    const Xm = {
+    const cD = ["forest", "desert", "water", "night", "cave"];
+    const mD = {
         full: {
           width: 3840,
           height: 2160
@@ -375,59 +375,59 @@ export const modules = {
           height: 360
         }
       },
-      Om = ["popular", "updated", "newest"],
-      nm = 3,
-      gm = 32,
-      Ym = 300;
+      kD = ["popular", "updated", "newest"],
+      TD = 3,
+      vD = 32,
+      nD = 300;
 
-    function cm(mm, xm) {
-      return mm.slice(0, xm).replace(/[\uD800-\uDBFF]$/, "")
+    function sD(DD, ED) {
+      return DD.slice(0, ED).replace(/[\uD800-\uDBFF]$/, "")
     }
-    const Km = 64,
-      ym = 512,
-      em = 18e5;
+    const ID = 64,
+      uD = 512,
+      yD = 18e5;
 
-    function Fm(mm) {
-      const xm = mm,
-        Qm = null === xm || void 0 === xm ? void 0 : xm.files;
-      return "number" === typeof(null === xm || void 0 === xm ? void 0 : xm.apiVersion) && "string" === typeof xm.name && (null === xm.author || "string" === typeof xm.author) && (void 0 === xm.keepCircleShadows || "boolean" === typeof xm.keepCircleShadows) && "object" === typeof Qm && null !== Qm && Object.values(Qm).every((mm => "string" === typeof mm))
+    function SD(DD) {
+      const ED = DD,
+        aD = null === ED || void 0 === ED ? void 0 : ED.files;
+      return "number" === typeof(null === ED || void 0 === ED ? void 0 : ED.apiVersion) && "string" === typeof ED.name && (null === ED.author || "string" === typeof ED.author) && (void 0 === ED.keepCircleShadows || "boolean" === typeof ED.keepCircleShadows) && "object" === typeof aD && null !== aD && Object.values(aD).every((DD => "string" === typeof DD))
     }
 
-    function bm(mm, xm) {
+    function CD(DD, ED) {
       return {
-        apiVersion: xm.apiVersion,
-        name: mm.name,
-        author: mm.ownerName,
-        description: mm.description || null,
-        keepCircleShadows: !0 === xm.keepCircleShadows
+        apiVersion: ED.apiVersion,
+        name: DD.name,
+        author: DD.ownerName,
+        description: DD.description || null,
+        keepCircleShadows: !0 === ED.keepCircleShadows
       }
     }
-    const Vm = "Bloxdhub",
-      Dm = "https://bloxdhub.com/shaders";
+    const FD = "Bloxdhub",
+      jD = "https://bloxdhub.com/shaders";
 
-    function um(mm) {
-      return `https://bloxdhub.com/workshop/${encodeURIComponent(mm)}`
+    function VD(DD) {
+      return `https://bloxdhub.com/workshop/${encodeURIComponent(DD)}`
     }
-    const Pm = "Screenshot generation failed.",
-      tm = "Its screenshots couldn't be generated:";
+    const eD = "Screenshot generation failed.",
+      bD = "Its screenshots couldn't be generated:";
 
-    function Jm(mm) {
-      var xm;
-      return mm === Pm || null !== (xm = null === mm || void 0 === mm ? void 0 : mm.startsWith(tm)) && void 0 !== xm && xm
-    }
-
-    function Am(mm, xm) {
-      return `shaderPacks/${mm}/${xm}.json`
+    function WD(DD) {
+      var ED;
+      return DD === eD || null !== (ED = null === DD || void 0 === DD ? void 0 : DD.startsWith(bD)) && void 0 !== ED && ED
     }
 
-    function Zm(mm, xm, Qm, am) {
-      return null === xm.renderId ? km(mm, xm.baselineVersion, Qm, am) : `${mm}/${function(mm,xm,Qm,am){return`shaderPacks/${mm}/${xm}/${Qm}-${am}.webp`}(xm.packId,xm.renderId,Qm,am)}`
+    function wD(DD, ED) {
+      return `shaderPacks/${DD}/${ED}.json`
     }
 
-    function km(mm, xm, Qm, am) {
-      return `${mm}/${function(mm,xm,Qm){return`shaderPacks/baseline/${mm}/${xm}-${Qm}.webp`}(xm,Qm,am)}`
+    function MD(DD, ED, aD, cD) {
+      return null === ED.renderId ? AD(DD, ED.baselineVersion, aD, cD) : `${DD}/${function(DD,ED,aD,cD){return`shaderPacks/${DD}/${ED}/${aD}-${cD}.webp`}(ED.packId,ED.renderId,aD,cD)}`
+    }
+
+    function AD(DD, ED, aD, cD) {
+      return `${DD}/${function(DD,ED,aD){return`shaderPacks/baseline/${DD}/${ED}-${aD}.webp`}(ED,aD,cD)}`
     }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

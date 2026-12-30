@@ -1,608 +1,608 @@
 export const id = 230;
 export const ids = [230];
 export const modules = {
-  42764: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => Dm,
-      c: () => Pm,
-      f: () => Fm,
-      h: () => Jm,
-      i: () => em,
-      l: () => tm,
-      o: () => um
+  43128: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => jD,
+      e: () => eD,
+      f: () => SD,
+      i: () => WD,
+      k: () => yD,
+      o: () => bD,
+      q: () => VD
     });
-    var am = Qm(39728),
-      Xm = Qm(5094),
-      Om = Qm(5102),
-      nm = Qm(13482),
-      gm = Qm(1920),
-      Ym = Qm(7331),
-      cm = Qm(54),
-      Km = Qm(63),
-      ym = Qm(1375);
+    var cD = aD(40062),
+      mD = aD(4997),
+      kD = aD(5e3),
+      TD = aD(13602),
+      vD = aD(2e3),
+      nD = aD(7410),
+      sD = aD(70),
+      ID = aD(85),
+      uD = aD(1435);
 
-    function em() {
-      var mm;
-      return (0, gm.h)(Xm.f, (0, Xm.D)()), (0, ym.jsx)(ym.Fragment, {
-        children: null === (mm = (0, Xm.D)()) || void 0 === mm ? void 0 : mm.content
+    function yD() {
+      var DD;
+      return (0, vD.i)(mD.g, (0, mD.D)()), (0, uD.jsx)(uD.Fragment, {
+        children: null === (DD = (0, mD.D)()) || void 0 === DD ? void 0 : DD.content
       })
     }
 
-    function Fm(mm) {
-      var xm;
+    function SD(DD) {
+      var ED;
       let {
-        show: Qm
-      } = mm;
-      (0, gm.h)(Xm.f, (0, Xm.D)());
-      const Ym = null === (xm = (0, Xm.D)()) || void 0 === xm ? void 0 : xm.menu;
-      return (0, cm.useEffect)((() => {
-        var mm;
-        Qm || (null === Ym || void 0 === Ym || null === (mm = Ym.onClose) || void 0 === mm || mm.call(Ym), (0, Om.r)())
-      }), [Qm, Ym]), (0, cm.useEffect)((() => Qm ? (0, nm.i)(Om.A, Om.f) : void 0), [Qm]), (0, ym.jsx)(am.d, {
-        showing: Qm,
+        show: aD
+      } = DD;
+      (0, vD.i)(mD.g, (0, mD.D)());
+      const nD = null === (ED = (0, mD.D)()) || void 0 === ED ? void 0 : ED.menu;
+      return (0, sD.useEffect)((() => {
+        var DD;
+        aD || (null === nD || void 0 === nD || null === (DD = nD.onClose) || void 0 === DD || DD.call(nD), (0, kD.q)())
+      }), [aD, nD]), (0, sD.useEffect)((() => aD ? (0, TD.f)(kD.w, kD.e) : void 0), [aD]), (0, uD.jsx)(cD.e, {
+        showing: aD,
         globallyUniqueKey: "clientGameMenu",
-        children: null === Ym || void 0 === Ym ? void 0 : Ym.content
+        children: null === nD || void 0 === nD ? void 0 : nD.content
       })
     }
-    const bm = new Map;
+    const CD = new Map;
 
-    function Vm(mm) {
-      let xm = bm.get(mm);
-      return xm || (xm = new Ym.b, bm.set(mm, xm)), xm
+    function FD(DD) {
+      let ED = CD.get(DD);
+      return ED || (ED = new nD.d, CD.set(DD, ED)), ED
     }
 
-    function Dm(mm) {
+    function jD(DD) {
       let {
-        placement: xm = "bottom"
-      } = mm;
-      const Qm = (0, cm.useRef)(null);
-      return (0, cm.useLayoutEffect)((() => Vm(xm).claim(Qm.current)), [xm]), (0, ym.jsx)("div", {
-        ref: Qm,
-        id: `clientGameHud-${xm}`,
+        placement: ED = "bottom"
+      } = DD;
+      const aD = (0, sD.useRef)(null);
+      return (0, sD.useLayoutEffect)((() => FD(ED).claim(aD.current)), [ED]), (0, uD.jsx)("div", {
+        ref: aD,
+        id: `clientGameHud-${ED}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function um(mm) {
-      return (0, Ym.d)(Vm(mm))
+    function VD(DD) {
+      return (0, nD.h)(FD(DD))
     }
 
-    function Pm(mm) {
+    function eD(DD) {
       let {
-        children: xm,
-        placement: Qm = "bottom"
-      } = mm;
-      const am = um(Qm);
-      return am ? (0, Km.createPortal)(xm, am) : null
+        children: ED,
+        placement: aD = "bottom"
+      } = DD;
+      const cD = VD(aD);
+      return cD ? (0, ID.createPortal)(ED, cD) : null
     }
-    const tm = new Ym.b;
+    const bD = new nD.d;
 
-    function Jm() {
-      const mm = (0, Ym.d)(tm);
-      return (0, ym.jsx)("div", {
+    function WD() {
+      const DD = (0, nD.h)(bD);
+      return (0, uD.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === mm ? void 0 : {
-          "--top-hud-floor": `${mm}px`
+        style: null === DD ? void 0 : {
+          "--top-hud-floor": `${DD}px`
         },
-        children: (0, ym.jsx)(Dm, {
+        children: (0, uD.jsx)(jD, {
           placement: "topCentre"
         })
       })
     }
   },
-  39728: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => Om
+  40062: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => kD
     });
-    var am = Qm(7666),
-      Xm = Qm(7656);
+    var cD = aD(7705),
+      mD = aD(7689);
 
-    function Om(mm) {
+    function kD(DD) {
       let {
-        children: xm,
-        showing: Qm,
-        globallyUniqueKey: Om,
-        alwaysMountChildren: nm = !1,
-        doGameplayStartStopOnShow: gm = !0,
-        keepsMovement: Ym = !1
-      } = mm;
-      return (0, Xm.e)(!0, Qm, Om, Ym), (0, am.e)(gm, Qm), Qm || nm ? xm : null
+        children: ED,
+        showing: aD,
+        globallyUniqueKey: kD,
+        alwaysMountChildren: TD = !1,
+        doGameplayStartStopOnShow: vD = !0,
+        keepsMovement: nD = !1
+      } = DD;
+      return (0, mD.c)(!0, aD, kD, nD), (0, cD.d)(vD, aD), aD || TD ? ED : null
     }
   },
-  42781: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => nm,
-      c: () => Xm,
-      e: () => Om
+  43139: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => TD,
+      e: () => mD,
+      i: () => kD
     });
-    var am = Qm(54);
+    var cD = aD(70);
 
-    function Xm(mm) {
-      return gm(mm, Ym)
+    function mD(DD) {
+      return vD(DD, nD)
     }
 
-    function Om(mm) {
-      return gm(mm, cm)
+    function kD(DD) {
+      return vD(DD, sD)
     }
 
-    function nm(mm) {
-      return `${Math.floor(mm/60)}:${String(mm%60).padStart(2,"0")}`
+    function TD(DD) {
+      return `${Math.floor(DD/60)}:${String(DD%60).padStart(2,"0")}`
     }
 
-    function gm(mm, xm) {
-      const [, Qm] = (0, am.useState)(null);
-      return (0, am.useEffect)((() => {
-        if (0 === mm) return;
-        const am = window.setInterval((() => {
-          const am = xm(mm);
-          Qm((xm => (null === xm || void 0 === xm ? void 0 : xm.endsAt) === mm && xm.value === am ? xm : {
-            endsAt: mm,
-            value: am
+    function vD(DD, ED) {
+      const [, aD] = (0, cD.useState)(null);
+      return (0, cD.useEffect)((() => {
+        if (0 === DD) return;
+        const cD = window.setInterval((() => {
+          const cD = ED(DD);
+          aD((ED => (null === ED || void 0 === ED ? void 0 : ED.endsAt) === DD && ED.value === cD ? ED : {
+            endsAt: DD,
+            value: cD
           }))
         }), 250);
         return () => {
-          window.clearInterval(am)
+          window.clearInterval(cD)
         }
-      }), [mm, xm]), xm(mm)
+      }), [DD, ED]), ED(DD)
     }
 
-    function Ym(mm) {
-      return (mm - performance.now()) / 1e3
+    function nD(DD) {
+      return (DD - performance.now()) / 1e3
     }
 
-    function cm(mm) {
-      return Math.max(0, Math.ceil(Ym(mm)))
+    function sD(DD) {
+      return Math.max(0, Math.ceil(nD(DD)))
     }
   },
-  13482: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => Om,
-      i: () => Xm
+  13602: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => kD,
+      f: () => mD
     });
-    let am = null;
-    const Xm = function(mm) {
-        const xm = {
-          cycle: mm,
+    let cD = null;
+    const mD = function(DD) {
+        const ED = {
+          cycle: DD,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return am = xm, () => {
-          am === xm && (am = null)
+        return cD = ED, () => {
+          cD === ED && (cD = null)
         }
       },
-      Om = () => {
-        var mm;
-        return null !== (mm = am) && void 0 !== mm && mm.canCycle() ? am.cycle : null
+      kD = () => {
+        var DD;
+        return null !== (DD = cD) && void 0 !== DD && DD.canCycle() ? cD.cycle : null
       }
   },
-  65866: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => Xm
+  66301: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => mD
     });
-    const am = 1e3;
+    const cD = 1e3;
 
-    function Xm(mm, xm) {
-      const Qm = performance.now() + mm;
-      return 0 !== xm && Math.abs(Qm - xm) < am ? xm : Qm
+    function mD(DD, ED) {
+      const aD = performance.now() + DD;
+      return 0 !== ED && Math.abs(aD - ED) < cD ? ED : aD
     }
   },
-  65873: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => nm
+  66306: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => TD
     });
-    var am = Qm(2762),
-      Xm = Qm(65855),
-      Om = Qm(1375);
+    var cD = aD(2820),
+      mD = aD(66295),
+      kD = aD(1435);
 
-    function nm(mm) {
+    function TD(DD) {
       let {
-        status: xm,
-        cards: Qm
-      } = mm;
-      const nm = (0, am.k)("localPlayerAlive");
-      return (0, Xm.m)() ? null : (0, Om.jsxs)(Om.Fragment, {
-        children: [xm, nm && Qm]
+        status: ED,
+        cards: aD
+      } = DD;
+      const TD = (0, cD.j)("localPlayerAlive");
+      return (0, mD.m)() ? null : (0, kD.jsxs)(kD.Fragment, {
+        children: [ED, TD && aD]
       })
     }
   },
-  65875: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => Am,
-      c: () => km,
-      e: () => tm,
-      g: () => Zm
+  66312: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => wD,
+      f: () => AD,
+      g: () => bD,
+      h: () => MD
     });
-    var am = Qm(54),
-      Xm = Qm(1349),
-      Om = Qm.n(Xm),
-      nm = Qm(1835),
-      gm = Qm(1523),
-      Ym = Qm(7309),
-      cm = Qm(1391),
-      Km = Qm(42781),
-      ym = Qm(1136),
-      em = Qm(16),
-      Fm = Qm(1469),
-      bm = Qm(23),
-      Vm = Qm(65877),
-      Dm = Qm(65885),
-      um = Qm(1375);
-    const Pm = 10;
+    var cD = aD(70),
+      mD = aD(1399),
+      kD = aD.n(mD),
+      TD = aD(1911),
+      vD = aD(1583),
+      nD = aD(7400),
+      sD = aD(1450),
+      ID = aD(43139),
+      uD = aD(1170),
+      yD = aD(25),
+      SD = aD(1522),
+      CD = aD(28),
+      FD = aD(66315),
+      jD = aD(66324),
+      VD = aD(1435);
+    const eD = 10;
 
-    function tm(mm) {
+    function bD(DD) {
       let {
-        waiting: xm,
-        waitingFor: Qm,
-        startsAt: Xm,
-        lead: Om,
-        children: nm
-      } = mm;
-      const [Km, Fm] = (0, am.useState)(null), [Pm, tm] = (0, am.useState)(null), {
-        isTouchScreen: Am
-      } = (0, em.s)(["isTouchScreen"]), Zm = (0, ym.k)(cm.v) && Am, {
-        top: km,
-        belowToasts: om
-      } = (0, Ym.N)(Km, Pm, !1, Zm);
-      (0, Vm.d)(Zm ? null : Km, km);
-      const Sm = null === om ? km : Math.max(null !== km && void 0 !== km ? km : 0, om);
-      return (0, am.useLayoutEffect)((() => {
-        bm.k.LK(Dm.c)
-      }), [Sm]), (0, um.jsx)("div", {
-        ref: tm,
+        waiting: ED,
+        waitingFor: aD,
+        startsAt: mD,
+        lead: kD,
+        children: TD
+      } = DD;
+      const [ID, SD] = (0, cD.useState)(null), [eD, bD] = (0, cD.useState)(null), {
+        isTouchScreen: wD
+      } = (0, yD.n)(["isTouchScreen"]), MD = (0, uD.k)(sD.o) && wD, {
+        top: AD,
+        belowToasts: PD
+      } = (0, nD.Q)(ID, eD, !1, MD);
+      (0, FD.e)(MD ? null : ID, AD);
+      const ND = null === PD ? AD : Math.max(null !== AD && void 0 !== AD ? AD : 0, PD);
+      return (0, cD.useLayoutEffect)((() => {
+        CD.l.Ou(jD.b)
+      }), [ND]), (0, VD.jsx)("div", {
+        ref: bD,
         className: "LobbyStatusContainer",
-        style: null === Sm ? void 0 : {
-          top: Sm
+        style: null === ND ? void 0 : {
+          top: ND
         },
-        children: (0, um.jsxs)("div", {
-          ref: Fm,
+        children: (0, VD.jsxs)("div", {
+          ref: SD,
           className: "LobbyStatus",
-          children: [(0, um.jsx)(Jm, {
-            waiting: xm,
-            waitingFor: Qm,
-            startsAt: Xm,
-            lead: Om
-          }), void 0 !== nm && (0, um.jsx)(gm.e, {
+          children: [(0, VD.jsx)(WD, {
+            waiting: ED,
+            waitingFor: aD,
+            startsAt: mD,
+            lead: kD
+          }), void 0 !== TD && (0, VD.jsx)(vD.c, {
             level: 3,
             surface: "hud",
             className: "LobbyStatusRow",
-            children: nm
+            children: TD
           })]
         })
       })
     }
 
-    function Jm(mm) {
+    function WD(DD) {
       let {
-        waiting: xm,
-        waitingFor: Qm,
-        startsAt: am,
-        lead: Xm
-      } = mm;
+        waiting: ED,
+        waitingFor: aD,
+        startsAt: cD,
+        lead: mD
+      } = DD;
       const {
-        t: nm
-      } = (0, Fm.A)(), Ym = (0, Km.e)(xm ? 0 : am);
-      return (0, um.jsxs)(gm.e, {
+        t: TD
+      } = (0, SD.H)(), nD = (0, ID.i)(ED ? 0 : cD);
+      return (0, VD.jsxs)(vD.c, {
         level: 3,
         surface: "hud",
         className: "LobbyCountdown",
-        children: [void 0 !== Xm && (0, um.jsx)("span", {
+        children: [void 0 !== mD && (0, VD.jsx)("span", {
           className: "LobbyCountdownLead",
-          children: Xm
-        }), xm && (0, um.jsx)("span", {
+          children: mD
+        }), ED && (0, VD.jsx)("span", {
           className: "LobbyCountdownLabel",
-          children: void 0 === Qm ? nm("clientGameLobby:waiting") : nm(1 === Qm ? "clientGameLobby:waitingFor_one" : "clientGameLobby:waitingFor_many", {
-            count: Qm
+          children: void 0 === aD ? TD("clientGameLobby:waiting") : TD(1 === aD ? "clientGameLobby:waitingFor_one" : "clientGameLobby:waitingFor_many", {
+            count: aD
           })
-        }), !xm && (0, um.jsxs)(um.Fragment, {
-          children: [(0, um.jsx)("span", {
+        }), !ED && (0, VD.jsxs)(VD.Fragment, {
+          children: [(0, VD.jsx)("span", {
             className: "LobbyCountdownLabel",
-            children: nm("clientGameLobby:startingIn")
-          }), (0, um.jsx)("span", {
-            className: Om()("LobbyCountdownTime", {
-              Soon: Ym < Pm
+            children: TD("clientGameLobby:startingIn")
+          }), (0, VD.jsx)("span", {
+            className: kD()("LobbyCountdownTime", {
+              Soon: nD < eD
             }),
-            children: (0, Km.b)(Ym)
+            children: (0, ID.b)(nD)
           })]
         })]
       })
     }
 
-    function Am(mm) {
+    function wD(DD) {
       let {
-        count: xm,
-        cap: Qm,
-        mine: am,
-        style: Xm,
-        label: nm,
-        className: gm,
-        title: Ym
-      } = mm;
+        count: ED,
+        cap: aD,
+        mine: cD,
+        style: mD,
+        label: TD,
+        className: vD,
+        title: nD
+      } = DD;
       const {
-        t: cm
-      } = (0, Fm.A)();
-      return (0, um.jsxs)("span", {
-        className: Om()("LobbyPad", gm, {
-          Mine: am,
-          Full: xm >= Qm
+        t: sD
+      } = (0, SD.H)();
+      return (0, VD.jsxs)("span", {
+        className: kD()("LobbyPad", vD, {
+          Mine: cD,
+          Full: ED >= aD
         }),
-        style: Xm,
-        title: Ym,
-        children: [nm, (0, um.jsx)("span", {
+        style: mD,
+        title: nD,
+        children: [TD, (0, VD.jsx)("span", {
           className: "LobbyPadCount",
-          children: cm("clientGameLobby:teamCount", {
-            count: xm,
-            cap: Qm
+          children: sD("clientGameLobby:teamCount", {
+            count: ED,
+            cap: aD
           })
         })]
       })
     }
 
-    function Zm(mm) {
+    function MD(DD) {
       let {
-        onPad: xm
-      } = mm;
+        onPad: ED
+      } = DD;
       const {
-        t: Qm
-      } = (0, Fm.A)(), {
-        isTouchScreen: am
-      } = (0, em.s)(["isTouchScreen"]);
-      return (0, um.jsx)("span", {
+        t: aD
+      } = (0, SD.H)(), {
+        isTouchScreen: cD
+      } = (0, yD.n)(["isTouchScreen"]);
+      return (0, VD.jsx)("span", {
         className: "LobbyTeamHint",
-        children: Qm(am ? "clientGameLobby:teamHintTouch" : xm ? "clientGameLobby:teamHintSwitch" : "clientGameLobby:teamHintPick")
+        children: aD(cD ? "clientGameLobby:teamHintTouch" : ED ? "clientGameLobby:teamHintSwitch" : "clientGameLobby:teamHintPick")
       })
     }
 
-    function km(mm) {
+    function AD(DD) {
       let {
-        count: xm,
-        max: Qm
-      } = mm;
+        count: ED,
+        max: aD
+      } = DD;
       const {
-        t: am
-      } = (0, Fm.A)();
-      return (0, um.jsxs)("span", {
+        t: cD
+      } = (0, SD.H)();
+      return (0, VD.jsxs)("span", {
         className: "LobbyPlayers",
-        children: [(0, um.jsx)(nm.d, {
+        children: [(0, VD.jsx)(TD.e, {
           name: "user-group"
-        }), am("clientGameLobby:players", {
-          count: xm,
-          max: Qm
+        }), cD("clientGameLobby:players", {
+          count: ED,
+          max: aD
         })]
       })
     }
   },
-  65885: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => Km,
-      d: () => Pm
+  66324: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => ID,
+      e: () => eD
     });
-    var am = Qm(54),
-      Xm = Qm(5222),
-      Om = Qm(2884),
-      nm = Qm(7065),
-      gm = Qm(7309),
-      Ym = Qm(1391),
-      cm = Qm(23);
-    const Km = "lobbyStatusMoved",
-      ym = 4,
-      em = 1e3,
-      Fm = [".LobbyStatus"],
-      bm = [...Fm, ".ChatIconWrapper", ".ChatInputWrapper"],
-      Vm = [...bm, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      Dm = [".BottomMiddleElements > *", "#clientGameHud-bottom > *", ".MiddleTextBottom .MiddleText", ".ControlsTutorialDiv"],
-      um = [...Dm, ".HotBarContainer.Touch .TouchInventoryKey"];
+    var cD = aD(70),
+      mD = aD(5132),
+      kD = aD(2927),
+      TD = aD(7116),
+      vD = aD(7400),
+      nD = aD(1450),
+      sD = aD(28);
+    const ID = "lobbyStatusMoved",
+      uD = 4,
+      yD = 1e3,
+      SD = [".LobbyStatus"],
+      CD = [...SD, ".ChatIconWrapper", ".ChatInputWrapper"],
+      FD = [...CD, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      jD = [".BottomMiddleElements > *", "#clientGameHud-bottom > *", ".MiddleTextBottom .MiddleText", ".ControlsTutorialDiv"],
+      VD = [...jD, ".HotBarContainer.Touch .TouchInventoryKey"];
 
-    function Pm(mm, xm) {
-      const [Qm, Pm] = (0, am.useState)(null), tm = (0, am.useRef)(!1);
-      tm.current = null !== Qm;
-      const Jm = (0, am.useRef)(null);
-      return (0, am.useLayoutEffect)((() => {
-        if (!mm) return;
-        let Qm = !1;
-        const am = () => {
-          const xm = document.querySelector(gm.j);
-          return tm.current && null !== xm && (0, gm.E)(xm, mm.getBoundingClientRect(), ym)
+    function eD(DD, ED) {
+      const [aD, eD] = (0, cD.useState)(null), bD = (0, cD.useRef)(!1);
+      bD.current = null !== aD;
+      const WD = (0, cD.useRef)(null);
+      return (0, cD.useLayoutEffect)((() => {
+        if (!DD) return;
+        let aD = !1;
+        const cD = () => {
+          const ED = document.querySelector(vD.l);
+          return bD.current && null !== ED && (0, vD.K)(ED, DD.getBoundingClientRect(), uD)
         };
-        let Am = [];
-        const Zm = () => {
-          var Xm;
-          Am = (0, gm.B)(Sm, Am, [...document.querySelectorAll(`${gm.f}, ${gm.j}`)]);
-          const nm = mm.getBoundingClientRect(),
-            cm = mm => [...document.querySelectorAll(mm.join(","))].flatMap((mm => {
-              const xm = mm.getBoundingClientRect(),
-                Qm = (xm.left + xm.right) / 2,
-                am = (0, Om.d)(mm) && !mm.closest(".HudPreviewStage");
-              return xm.width > 0 && xm.height > 0 && Qm > nm.left && Qm < nm.right && am ? [xm] : []
+        let wD = [];
+        const MD = () => {
+          var mD;
+          wD = (0, vD.C)(ND, wD, [...document.querySelectorAll(`${vD.j}, ${vD.l}`)]);
+          const TD = DD.getBoundingClientRect(),
+            sD = DD => [...document.querySelectorAll(DD.join(","))].flatMap((DD => {
+              const ED = DD.getBoundingClientRect(),
+                aD = (ED.left + ED.right) / 2,
+                cD = (0, kD.b)(DD) && !DD.closest(".HudPreviewStage");
+              return ED.width > 0 && ED.height > 0 && aD > TD.left && aD < TD.right && cD ? [ED] : []
             })),
-            Km = xm && matchMedia("(orientation: portrait)").matches,
-            em = xm && ((0, Ym.v)(window.innerWidth, window.innerHeight) || matchMedia(Ym.e).matches);
-          let tm = Km ? bm : Fm;
-          em && (tm = Vm);
-          let Jm = null !== (Xm = (() => {
-            const mm = document.querySelector(gm.j),
-              xm = mm && (0, gm.D)(mm);
-            return Qm = null !== xm && (Qm || am()), Qm ? xm : null
-          })()) && void 0 !== Xm ? Xm : 0;
-          for (const mm of cm(tm)) Jm = Math.max(Jm, mm.bottom);
-          let Zm = Km && !em ? window.innerHeight / 2 : window.innerHeight;
-          for (const mm of cm(em ? Dm : um)) Zm = Math.min(Zm, mm.top);
-          const km = {
-            top: Jm + ym,
-            bottom: Math.max(Jm + ym, Zm - ym)
+            ID = ED && matchMedia("(orientation: portrait)").matches,
+            yD = ED && ((0, nD.o)(window.innerWidth, window.innerHeight) || matchMedia(nD.c).matches);
+          let bD = ID ? CD : SD;
+          yD && (bD = FD);
+          let WD = null !== (mD = (() => {
+            const DD = document.querySelector(vD.l),
+              ED = DD && (0, vD.H)(DD);
+            return aD = null !== ED && (aD || cD()), aD ? ED : null
+          })()) && void 0 !== mD ? mD : 0;
+          for (const DD of sD(bD)) WD = Math.max(WD, DD.bottom);
+          let MD = ID && !yD ? window.innerHeight / 2 : window.innerHeight;
+          for (const DD of sD(yD ? jD : VD)) MD = Math.min(MD, DD.top);
+          const AD = {
+            top: WD + uD,
+            bottom: Math.max(WD + uD, MD - uD)
           };
-          Pm((mm => (null === mm || void 0 === mm ? void 0 : mm.top) === km.top && mm.bottom === km.bottom ? mm : km))
+          eD((DD => (null === DD || void 0 === DD ? void 0 : DD.top) === AD.top && DD.bottom === AD.bottom ? DD : AD))
         };
-        let km = 0;
-        const om = () => {
-            cancelAnimationFrame(km), km = requestAnimationFrame(Zm)
+        let AD = 0;
+        const PD = () => {
+            cancelAnimationFrame(AD), AD = requestAnimationFrame(MD)
           },
-          Sm = new ResizeObserver(om);
-        Zm(), Jm.current = () => {
-          !Qm && am() && Zm()
+          ND = new ResizeObserver(PD);
+        MD(), WD.current = () => {
+          !aD && cD() && MD()
         };
-        const Tm = setInterval(Zm, em);
-        window.addEventListener("resize", om);
-        const rm = [(0, cm.n)(Xm.g, om), (0, cm.n)(nm.e, om), (0, cm.n)(Km, om), (0, cm.n)(gm.d, om)];
+        const GD = setInterval(MD, yD);
+        window.addEventListener("resize", PD);
+        const tD = [(0, sD.m)(mD.f, PD), (0, sD.m)(TD.c, PD), (0, sD.m)(ID, PD), (0, sD.m)(vD.h, PD)];
         return () => {
-          Jm.current = null, Sm.disconnect(), clearInterval(Tm), cancelAnimationFrame(km), window.removeEventListener("resize", om);
-          for (const mm of rm) mm()
+          WD.current = null, ND.disconnect(), clearInterval(GD), cancelAnimationFrame(AD), window.removeEventListener("resize", PD);
+          for (const DD of tD) DD()
         }
-      }), [mm, xm]), (0, am.useLayoutEffect)((() => {
-        var mm;
-        null === (mm = Jm.current) || void 0 === mm || mm.call(Jm)
-      }), [Qm]), Qm
+      }), [DD, ED]), (0, cD.useLayoutEffect)((() => {
+        var DD;
+        null === (DD = WD.current) || void 0 === DD || DD.call(WD)
+      }), [aD]), aD
     }
   },
-  65855: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => em,
-      c: () => Dm,
-      g: () => Vm,
-      i: () => Fm,
-      m: () => bm,
-      q: () => ym
+  66295: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => yD,
+      f: () => jD,
+      j: () => FD,
+      l: () => SD,
+      m: () => CD,
+      o: () => uD
     });
-    var am = Qm(54),
-      Xm = Qm(1349),
-      Om = Qm.n(Xm),
-      nm = Qm(2762),
-      gm = Qm(3758),
-      Ym = Qm(1523),
-      cm = Qm(1513),
-      Km = Qm(1375);
+    var cD = aD(70),
+      mD = aD(1399),
+      kD = aD.n(mD),
+      TD = aD(2820),
+      vD = aD(3769),
+      nD = aD(1583),
+      sD = aD(1572),
+      ID = aD(1435);
 
-    function ym() {
-      const mm = (0, nm.k)("hiddenPlayerNames");
-      return (0, am.useCallback)((xm => "" === xm ? "" : (0, cm.h)(xm, mm)), [mm])
+    function uD() {
+      const DD = (0, TD.j)("hiddenPlayerNames");
+      return (0, cD.useCallback)((ED => "" === ED ? "" : (0, sD.f)(ED, DD)), [DD])
     }
 
-    function em(mm) {
-      var xm;
+    function yD(DD) {
+      var ED;
       let {
-        playerId: Qm
-      } = mm;
-      const am = null === (xm = (0, nm.k)("players").byId[Qm]) || void 0 === xm ? void 0 : xm.cosmetics;
-      return (0, Km.jsx)(gm.d, {
-        cosmetics: null !== am && void 0 !== am ? am : {}
+        playerId: aD
+      } = DD;
+      const cD = null === (ED = (0, TD.j)("players").byId[aD]) || void 0 === ED ? void 0 : ED.cosmetics;
+      return (0, ID.jsx)(vD.e, {
+        cosmetics: null !== cD && void 0 !== cD ? cD : {}
       })
     }
 
-    function Fm() {
-      return (0, nm.h)("players", (mm => mm.localId))
+    function SD() {
+      return (0, TD.h)("players", (DD => DD.localId))
     }
 
-    function bm() {
-      return (0, nm.h)("connectedGame", (mm => mm.replay))
+    function CD() {
+      return (0, TD.h)("connectedGame", (DD => DD.replay))
     }
 
-    function Vm(mm) {
+    function FD(DD) {
       let {
-        icon: xm,
-        value: Qm,
-        label: am,
-        gold: Xm = !1,
-        surface: nm
-      } = mm;
-      return (0, Km.jsxs)(Ym.e, {
+        icon: ED,
+        value: aD,
+        label: cD,
+        gold: mD = !1,
+        surface: TD
+      } = DD;
+      return (0, ID.jsxs)(nD.c, {
         level: 2,
-        surface: nm,
+        surface: TD,
         className: "MatchStat",
-        children: [(0, Km.jsxs)("b", {
-          className: Om()("FullyFancyText", {
-            Gold: Xm
+        children: [(0, ID.jsxs)("b", {
+          className: kD()("FullyFancyText", {
+            Gold: mD
           }),
-          children: [xm, Qm]
-        }), (0, Km.jsx)("span", {
+          children: [ED, aD]
+        }), (0, ID.jsx)("span", {
           className: "SmallTextBold",
-          children: am
+          children: cD
         })]
       })
     }
 
-    function Dm(mm) {
+    function jD(DD) {
       let {
-        children: xm
-      } = mm;
-      return (0, Km.jsx)("div", {
+        children: ED
+      } = DD;
+      return (0, ID.jsx)("div", {
         className: "MatchResultsTitle FullyFancyText",
-        children: xm
+        children: ED
       })
     }
   },
-  65879: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => gm
+  66320: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => vD
     });
-    var am = Qm(54),
-      Xm = Qm(7309),
-      Om = Qm(23),
-      nm = Qm(2403);
+    var cD = aD(70),
+      mD = aD(7400),
+      kD = aD(28),
+      TD = aD(2478);
 
-    function gm(mm, xm, Qm, gm) {
-      const Ym = (0, am.useRef)(gm);
-      Ym.current = gm, (0, am.useLayoutEffect)((() => {
-        if (!mm) return;
+    function vD(DD, ED, aD, vD) {
+      const nD = (0, cD.useRef)(vD);
+      nD.current = vD, (0, cD.useLayoutEffect)((() => {
+        if (!DD) return;
         const {
-          offsetVar: xm,
-          gapRem: am,
-          find: gm,
-          watch: cm
-        } = Qm, Km = mm => {
-          const Qm = null === mm ? "" : `${mm}px`;
-          document.body.style.getPropertyValue(xm) !== Qm && (document.body.style.setProperty(xm, Qm), Om.k.LK(Xm.d))
-        }, ym = new ResizeObserver((() => {
-          Fm()
+          offsetVar: ED,
+          gapRem: cD,
+          find: vD,
+          watch: sD
+        } = aD, ID = DD => {
+          const aD = null === DD ? "" : `${DD}px`;
+          document.body.style.getPropertyValue(ED) !== aD && (document.body.style.setProperty(ED, aD), kD.l.Ou(mD.h))
+        }, uD = new ResizeObserver((() => {
+          SD()
         }));
-        ym.observe(mm);
-        let em = [];
-        const Fm = () => {
-          var xm;
+        uD.observe(DD);
+        let yD = [];
+        const SD = () => {
+          var ED;
           (() => {
-            const mm = [Xm.f, ...void 0 === cm ? [] : [cm]].map((mm => document.querySelector(mm))).filter((mm => null !== mm));
-            em = (0, Xm.B)(ym, em, mm)
+            const DD = [mD.j, ...void 0 === sD ? [] : [sD]].map((DD => document.querySelector(DD))).filter((DD => null !== DD));
+            yD = (0, mD.C)(uD, yD, DD)
           })();
-          const Qm = mm.getBoundingClientRect(),
-            Om = gm(Qm);
-          if (null === (xm = Ym.current) || void 0 === xm || xm.call(Ym, Om ? {
-              part: Om,
-              rect: Qm
-            } : null), !Om) return void Km(null);
-          const Fm = am * (0, nm.getRemInPx)(),
-            bm = Om.getBoundingClientRect().top - parseFloat(getComputedStyle(Om).marginTop);
-          Km(Math.max(Math.ceil(Fm), Math.ceil(Qm.bottom + Xm.o - bm)))
+          const aD = DD.getBoundingClientRect(),
+            kD = vD(aD);
+          if (null === (ED = nD.current) || void 0 === ED || ED.call(nD, kD ? {
+              part: kD,
+              rect: aD
+            } : null), !kD) return void ID(null);
+          const SD = cD * (0, TD.getRemInPx)(),
+            CD = kD.getBoundingClientRect().top - parseFloat(getComputedStyle(kD).marginTop);
+          ID(Math.max(Math.ceil(SD), Math.ceil(aD.bottom + mD.p - CD)))
         };
-        Fm(), window.addEventListener("resize", Fm);
-        const bm = setInterval(Fm, Xm.c);
+        SD(), window.addEventListener("resize", SD);
+        const CD = setInterval(SD, mD.e);
         return () => {
-          var mm;
-          clearInterval(bm), ym.disconnect(), window.removeEventListener("resize", Fm), Km(null), null === (mm = Ym.current) || void 0 === mm || mm.call(Ym, null)
+          var DD;
+          clearInterval(CD), uD.disconnect(), window.removeEventListener("resize", SD), ID(null), null === (DD = nD.current) || void 0 === DD || DD.call(nD, null)
         }
-      }), [mm, xm, Qm])
+      }), [DD, ED, aD])
     }
   },
-  65877: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => nm
+  66315: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => TD
     });
-    var am = Qm(7309),
-      Xm = Qm(65879);
-    const Om = {
+    var cD = aD(7400),
+      mD = aD(66320);
+    const kD = {
       offsetVar: "--clientGameToastsOffset",
       gapRem: .6,
-      find: mm => {
-        const xm = document.querySelector(am.j);
-        return xm && (0, am.C)(xm, mm) ? xm : null
+      find: DD => {
+        const ED = document.querySelector(cD.l);
+        return ED && (0, cD.D)(ED, DD) ? ED : null
       },
-      watch: am.j
+      watch: cD.l
     };
 
-    function nm(mm, xm, Qm) {
-      (0, Xm.c)(mm, xm, Om, Qm && (mm => {
-        Qm(null !== mm && (0, am.I)(mm.part, mm.rect))
+    function TD(DD, ED, aD) {
+      (0, mD.b)(DD, ED, kD, aD && (DD => {
+        aD(null !== DD && (0, cD.M)(DD.part, DD.rect))
       }))
     }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

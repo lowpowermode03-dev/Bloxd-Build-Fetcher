@@ -1,45 +1,45 @@
 export const id = 155;
 export const ids = [155];
 export const modules = {
-  10355: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      default: () => FQ
+  10438: (DD, ED, aD) => {
+    aD.r(ED), aD.d(ED, {
+      default: () => Sa
     });
-    Qm(8625);
-    var am = Qm(54),
-      Xm = Qm(2014),
-      Om = Qm(1469),
-      nm = Qm(1835),
-      gm = Qm(1949),
-      Ym = Qm(1934),
-      cm = Qm(1391),
-      Km = Qm(1394),
-      ym = Qm(1136),
-      em = Qm(10361),
-      Fm = Qm(10365),
-      bm = Qm(7984),
-      Vm = Qm(10378),
-      Dm = Qm(10316),
-      um = Qm(10327),
-      Pm = (Qm(10323), Qm(454)),
-      tm = Qm(1518),
-      Jm = Qm(715),
-      Am = Qm(1994),
-      Zm = Qm(7712),
-      km = Qm(2007),
-      om = Qm(8632),
-      Sm = Qm(1523),
-      Tm = Qm(2307),
-      rm = Qm(6399),
-      dm = Qm(3112),
-      sm = Qm(1375);
-    const Gm = 8,
-      fm = "q";
-    async function hm(mm, xm) {
-      const Qm = await Am.b.getPublishedGamePreviews(mm, {
-        searchQuery: xm,
+    aD(8675);
+    var cD = aD(70),
+      mD = aD(2092),
+      kD = aD(1522),
+      TD = aD(1911),
+      vD = aD(2025),
+      nD = aD(2012),
+      sD = aD(1450),
+      ID = aD(1454),
+      uD = aD(1170),
+      yD = aD(10441),
+      SD = aD(10447),
+      CD = aD(7997),
+      FD = aD(10459),
+      jD = aD(10404),
+      VD = aD(10413),
+      eD = (aD(10411), aD(442)),
+      bD = aD(1574),
+      WD = aD(715),
+      wD = aD(2062),
+      MD = aD(7748),
+      AD = aD(2079),
+      PD = aD(8683),
+      ND = aD(1583),
+      GD = aD(2361),
+      tD = aD(6395),
+      KD = aD(3166),
+      HD = aD(1435);
+    const QD = 8,
+      rD = "q";
+    async function qD(DD, ED) {
+      const aD = await wD.b.getPublishedGamePreviews(DD, {
+        searchQuery: ED,
         pageNumber: 1,
-        pageSize: Gm,
+        pageSize: QD,
         onlyFavouriteGames: !1,
         onlyOwnedGames: !1,
         onlyApprovedGames: !1,
@@ -47,647 +47,647 @@ export const modules = {
         gameCategories: [],
         upAndComing: !1
       });
-      return (0, Pm.ub)(Qm.results)
+      return (0, eD.pb)(aD.results)
     }
 
-    function Um(mm) {
-      var xm, Qm;
+    function BD(DD) {
+      var ED, aD;
       let {
-        game: am,
-        opening: Xm,
-        dimmed: Ym,
-        failed: cm,
-        onOpen: Km
-      } = mm;
+        game: cD,
+        opening: mD,
+        dimmed: nD,
+        failed: sD,
+        onOpen: ID
+      } = DD;
       const {
-        t: ym
-      } = (0, Om.A)();
-      return (0, sm.jsxs)("li", {
-        children: [(0, sm.jsxs)("button", {
+        t: uD
+      } = (0, kD.H)();
+      return (0, HD.jsxs)("li", {
+        children: [(0, HD.jsxs)("button", {
           type: "button",
           className: "StudioMonetiseGame",
-          "aria-disabled": Xm || Ym,
-          "aria-busy": Xm,
-          onClick: Km,
-          children: [(0, sm.jsx)("span", {
+          "aria-disabled": mD || nD,
+          "aria-busy": mD,
+          onClick: ID,
+          children: [(0, HD.jsx)("span", {
             className: "StudioMonetiseFoundThumbnail",
-            children: (0, sm.jsx)(om.c, {
-              game: am
+            children: (0, HD.jsx)(PD.d, {
+              game: cD
             })
-          }), (0, sm.jsxs)("span", {
+          }), (0, HD.jsxs)("span", {
             className: "StudioMonetiseGameText",
-            children: [(0, sm.jsx)("span", {
+            children: [(0, HD.jsx)("span", {
               className: "StudioMonetiseGameTitle",
-              children: am.name
-            }), (0, sm.jsxs)("span", {
+              children: cD.name
+            }), (0, HD.jsxs)("span", {
               className: "StudioMonetiseGameCounts",
-              children: [(0, sm.jsx)("span", {
-                children: ym("studio:liveCcu", {
-                  players: (0, Jm.E)(null !== (xm = am.ccu) && void 0 !== xm ? xm : 0)
+              children: [(0, HD.jsx)("span", {
+                children: uD("studio:liveCcu", {
+                  players: (0, WD.I)(null !== (ED = cD.ccu) && void 0 !== ED ? ED : 0)
                 })
-              }), (0, sm.jsxs)("span", {
-                title: ym("general:favourites"),
-                children: [(0, sm.jsx)(nm.d, {
+              }), (0, HD.jsxs)("span", {
+                title: uD("general:favourites"),
+                children: [(0, HD.jsx)(TD.e, {
                   name: "heart"
-                }), " ", (0, Jm.E)(null !== (Qm = am.favourites) && void 0 !== Qm ? Qm : 0)]
+                }), " ", (0, WD.I)(null !== (aD = cD.favourites) && void 0 !== aD ? aD : 0)]
               })]
             })]
-          }), Xm ? (0, sm.jsx)(gm.c, {
+          }), mD ? (0, HD.jsx)(vD.c, {
             loaderType: "Secondary"
-          }) : (0, sm.jsx)(nm.d, {
+          }) : (0, HD.jsx)(TD.e, {
             name: "arrow-right"
           })]
-        }), (0, sm.jsx)("div", {
+        }), (0, HD.jsx)("div", {
           className: "StudioMonetiseFoundFailed",
           role: "status",
-          children: cm && ym("creatorMonetise:findOpenFailed")
+          children: sD && uD("creatorMonetise:findOpenFailed")
         })]
       })
     }
 
-    function Nm(mm) {
+    function JD(DD) {
       let {
-        games: xm
-      } = mm;
+        games: ED
+      } = DD;
       const {
-        userContext: Qm
-      } = (0, Km.d)(), Xm = (0, km.useNavigatePreserveSearch)(), [Om, nm] = (0, am.useState)(null), [gm, Ym] = (0, am.useState)(null), cm = (0, dm.d)();
-      return (0, sm.jsx)(sm.Fragment, {
-        children: xm.map((mm => (0, sm.jsx)(Um, {
-          game: mm,
-          opening: Om === mm.schematicId,
-          dimmed: null !== Om && Om !== mm.schematicId,
-          failed: gm === mm.schematicId,
+        userContext: aD
+      } = (0, ID.d)(), mD = (0, AD.useNavigatePreserveSearch)(), [kD, TD] = (0, cD.useState)(null), [vD, nD] = (0, cD.useState)(null), sD = (0, KD.e)();
+      return (0, HD.jsx)(HD.Fragment, {
+        children: ED.map((DD => (0, HD.jsx)(BD, {
+          game: DD,
+          opening: kD === DD.schematicId,
+          dimmed: null !== kD && kD !== DD.schematicId,
+          failed: vD === DD.schematicId,
           onOpen: () => {
-            (async mm => {
-              if (null === Om) {
-                nm(mm), Ym(null);
+            (async DD => {
+              if (null === kD) {
+                TD(DD), nD(null);
                 try {
                   const {
-                    ownerDbId: xm
-                  } = await (0, Vm.g)(Qm, mm);
-                  cm.current && Xm((0, um.c)(xm, !0))
-                } catch (xm) {
-                  console.error("Failed to open a game's creator", xm), cm.current && (nm(null), Ym(mm))
+                    ownerDbId: ED
+                  } = await (0, FD.g)(aD, DD);
+                  sD.current && mD((0, VD.e)(ED, !0))
+                } catch (ED) {
+                  console.error("Failed to open a game's creator", ED), sD.current && (TD(null), nD(DD))
                 }
               }
-            })(mm.schematicId)
+            })(DD.schematicId)
           }
-        }, mm.schematicId)))
+        }, DD.schematicId)))
       })
     }
-    const wm = (0, am.memo)((function(mm) {
-      var xm;
+    const RD = (0, cD.memo)((function(DD) {
+      var ED;
       let {
-        player: Qm,
-        games: am
-      } = mm;
+        player: aD,
+        games: cD
+      } = DD;
       const {
-        t: Xm
-      } = (0, Om.A)(), gm = "fulfilled" === Qm.status ? Qm.value : null, Ym = "fulfilled" === am.status ? am.value : [], cm = null === gm && 0 === Ym.length, Km = "rejected" === Qm.status && "rejected" === am.status, ym = [cm && !Km ? (em = "rejected" === Qm.status, Fm = "rejected" === am.status, em ? "creatorMonetise:findNoGames" : Fm ? "creatorMonetise:findNoPlayer" : "creatorMonetise:findNothing") : null, "rejected" === Qm.status ? "creatorMonetise:findPlayersFailed" : null, "rejected" === am.status ? "creatorMonetise:findGamesFailed" : null];
-      var em, Fm;
-      return (0, sm.jsxs)(sm.Fragment, {
-        children: [!cm && (0, sm.jsxs)("ul", {
+        t: mD
+      } = (0, kD.H)(), vD = "fulfilled" === aD.status ? aD.value : null, nD = "fulfilled" === cD.status ? cD.value : [], sD = null === vD && 0 === nD.length, ID = "rejected" === aD.status && "rejected" === cD.status, uD = [sD && !ID ? (yD = "rejected" === aD.status, SD = "rejected" === cD.status, yD ? "creatorMonetise:findNoGames" : SD ? "creatorMonetise:findNoPlayer" : "creatorMonetise:findNothing") : null, "rejected" === aD.status ? "creatorMonetise:findPlayersFailed" : null, "rejected" === cD.status ? "creatorMonetise:findGamesFailed" : null];
+      var yD, SD;
+      return (0, HD.jsxs)(HD.Fragment, {
+        children: [!sD && (0, HD.jsxs)("ul", {
           className: "StudioMonetiseGames",
-          children: [null !== gm && (0, sm.jsx)("li", {
-            children: (0, sm.jsxs)(km.LinkPreserveSearch, {
+          children: [null !== vD && (0, HD.jsx)("li", {
+            children: (0, HD.jsxs)(AD.LinkPreserveSearch, {
               className: "StudioMonetiseGame",
-              to: (0, um.c)(gm.dbId, !0),
-              children: [(0, sm.jsxs)("span", {
+              to: (0, VD.e)(vD.dbId, !0),
+              children: [(0, HD.jsxs)("span", {
                 className: "StudioMonetiseGameText",
-                children: [(0, sm.jsx)("span", {
+                children: [(0, HD.jsx)("span", {
                   className: "StudioMonetiseGameTitle",
-                  children: null !== (xm = gm.name) && void 0 !== xm ? xm : gm.dbId
-                }), (0, sm.jsx)("span", {
+                  children: null !== (ED = vD.name) && void 0 !== ED ? ED : vD.dbId
+                }), (0, HD.jsx)("span", {
                   className: "StudioMonetiseGameCounts",
-                  children: Xm("creatorMonetise:findPlayer")
+                  children: mD("creatorMonetise:findPlayer")
                 })]
-              }), (0, sm.jsx)(nm.d, {
+              }), (0, HD.jsx)(TD.e, {
                 name: "arrow-right"
               })]
             })
-          }), (0, sm.jsx)(Nm, {
-            games: Ym
+          }), (0, HD.jsx)(JD, {
+            games: nD
           })]
-        }), ym.map((mm => null !== mm && (0, sm.jsx)("div", {
+        }), uD.map((DD => null !== DD && (0, HD.jsx)("div", {
           className: "StudioMonetiseSectionNone",
-          children: Xm(mm)
-        }, mm)))]
+          children: mD(DD)
+        }, DD)))]
       })
     }));
 
-    function Im() {
-      var mm, xm;
+    function XD() {
+      var DD, ED;
       const {
-        t: Qm
-      } = (0, Om.A)(), {
-        userContext: Xm
-      } = (0, Km.d)(), [gm, cm] = (0, Zm.p)(), ym = null !== (mm = null === (xm = gm.get(fm)) || void 0 === xm ? void 0 : xm.trim()) && void 0 !== mm ? mm : "", [em, Fm] = (0, am.useState)(ym), [Vm, Dm] = (0, am.useState)(!1), [um, Pm] = (0, am.useState)(null), Jm = (0, am.useRef)(0), Am = (0, am.useRef)(null), km = (0, am.useRef)(null), om = mm => {
-        const xm = ++Jm.current;
-        Dm(!0), async function(mm, xm) {
-          const [Qm, am] = await Promise.allSettled([xm.length > tm.g ? null : (0, bm.l)(mm, xm), hm(mm, xm)]);
-          for (const Xm of [Qm, am]) "rejected" === Xm.status && console.error("Failed to search for a creator", Xm.reason);
+        t: aD
+      } = (0, kD.H)(), {
+        userContext: mD
+      } = (0, ID.d)(), [vD, sD] = (0, MD.m)(), uD = null !== (DD = null === (ED = vD.get(rD)) || void 0 === ED ? void 0 : ED.trim()) && void 0 !== DD ? DD : "", [yD, SD] = (0, cD.useState)(uD), [FD, jD] = (0, cD.useState)(!1), [VD, eD] = (0, cD.useState)(null), WD = (0, cD.useRef)(0), wD = (0, cD.useRef)(null), AD = (0, cD.useRef)(null), PD = DD => {
+        const ED = ++WD.current;
+        jD(!0), async function(DD, ED) {
+          const [aD, cD] = await Promise.allSettled([ED.length > bD.j ? null : (0, CD.o)(DD, ED), qD(DD, ED)]);
+          for (const mD of [aD, cD]) "rejected" === mD.status && console.error("Failed to search for a creator", mD.reason);
           return {
-            player: Qm,
-            games: am
+            player: aD,
+            games: cD
           }
-        }(Xm, mm).then((mm => {
-          xm === Jm.current && (Pm({
-            ...mm,
-            search: xm
-          }), Dm(!1))
+        }(mD, DD).then((DD => {
+          ED === WD.current && (eD({
+            ...DD,
+            search: ED
+          }), jD(!1))
         }))
-      }, dm = () => {
-        const mm = em.trim();
-        mm !== ym ? cm((xm => {
-          (0, Zm.j)(xm, fm, "" === mm ? null : mm)
-        })) : "" === mm || Vm || om(mm)
+      }, KD = () => {
+        const DD = yD.trim();
+        DD !== uD ? sD((ED => {
+          (0, MD.i)(ED, rD, "" === DD ? null : DD)
+        })) : "" === DD || FD || PD(DD)
       };
-      return (0, am.useEffect)((() => {
-        Fm(ym), null !== Am.current && (Am.current.value = ym), "" === ym ? (Jm.current++, Pm(null), Dm(!1)) : om(ym)
-      }), [ym]), (0, rm.c)(km, Vm), (0, sm.jsxs)(Sm.e, {
+      return (0, cD.useEffect)((() => {
+        SD(uD), null !== wD.current && (wD.current.value = uD), "" === uD ? (WD.current++, eD(null), jD(!1)) : PD(uD)
+      }), [uD]), (0, tD.c)(AD, FD), (0, HD.jsxs)(ND.c, {
         level: 2,
         surface: "panel",
         as: "section",
         className: "StudioMonetiseSection StudioMonetiseCreatorFinder",
-        children: [(0, sm.jsxs)("h2", {
+        children: [(0, HD.jsxs)("h2", {
           className: "StudioMonetiseSectionTitle",
-          children: [(0, sm.jsx)(nm.d, {
+          children: [(0, HD.jsx)(TD.e, {
             name: "magnifying-glass"
-          }), Qm("creatorMonetise:findTitle")]
-        }), (0, sm.jsxs)("div", {
+          }), aD("creatorMonetise:findTitle")]
+        }), (0, HD.jsxs)("div", {
           className: "StudioMonetiseCreatorFinderSearch",
-          children: [(0, sm.jsx)(Tm.b, {
-            domRef: Am,
-            defaultValue: ym,
-            placeholderText: Qm("creatorMonetise:findPlaceholder"),
-            ariaLabel: Qm("creatorMonetise:findPlaceholder"),
-            onValueChange: Fm,
-            onEnter: dm,
+          children: [(0, HD.jsx)(GD.c, {
+            domRef: wD,
+            defaultValue: uD,
+            placeholderText: aD("creatorMonetise:findPlaceholder"),
+            ariaLabel: aD("creatorMonetise:findPlaceholder"),
+            onValueChange: SD,
+            onEnter: KD,
             enterKeyHint: "search"
-          }), (0, sm.jsx)(Ym.f, {
-            disabled: "" === em.trim() && "" === ym,
-            loading: Vm,
-            onClick: dm,
-            children: Qm("general:search")
+          }), (0, HD.jsx)(nD.h, {
+            disabled: "" === yD.trim() && "" === uD,
+            loading: FD,
+            onClick: KD,
+            children: aD("general:search")
           })]
-        }), null !== um && (0, sm.jsx)("div", {
-          ref: km,
+        }), null !== VD && (0, HD.jsx)("div", {
+          ref: AD,
           className: "StudioMonetiseFound",
-          children: (0, sm.jsx)(wm, {
-            player: um.player,
-            games: um.games
-          }, `${um.search}|${Vm}`)
+          children: (0, HD.jsx)(RD, {
+            player: VD.player,
+            games: VD.games
+          }, `${VD.search}|${FD}`)
         })]
       })
     }
-    var Em = Qm(10392),
-      Bm = Qm(2033),
-      pm = Qm(10401),
-      lm = Qm(10383),
-      Mm = Qm(10607);
-    const im = Em.m - 5;
+    var oD = aD(10471),
+      LD = aD(2108),
+      xD = aD(10480),
+      iD = aD(10465),
+      zD = aD(10660);
+    const fD = oD.n - 5;
 
-    function Wm(mm) {
+    function lD(DD) {
       let {
-        canEdit: xm
-      } = mm;
+        canEdit: ED
+      } = DD;
       const {
-        t: Qm
-      } = (0, Om.A)(), am = (0, Dm.p)(), Xm = (0, sm.jsxs)(sm.Fragment, {
-        children: [Qm("creatorMonetise:noGamesLink"), (0, sm.jsx)(nm.d, {
+        t: aD
+      } = (0, kD.H)(), cD = (0, jD.j)(), mD = (0, HD.jsxs)(HD.Fragment, {
+        children: [aD("creatorMonetise:noGamesLink"), (0, HD.jsx)(TD.e, {
           name: "arrow-right"
         })]
       });
-      return (0, sm.jsxs)(Sm.e, {
+      return (0, HD.jsxs)(ND.c, {
         level: 2,
         surface: "panel",
         className: "StudioMonetiseSection StudioMonetiseNoGames",
-        children: [(0, sm.jsx)(nm.d, {
+        children: [(0, HD.jsx)(TD.e, {
           name: "gamepad"
-        }), (0, sm.jsx)("p", {
-          children: Qm(xm ? "creatorMonetise:noGames" : "creatorMonetise:noGamesDev")
-        }), xm && am && (0, sm.jsx)("span", {
+        }), (0, HD.jsx)("p", {
+          children: aD(ED ? "creatorMonetise:noGames" : "creatorMonetise:noGamesDev")
+        }), ED && cD && (0, HD.jsx)("span", {
           className: "StudioMonetiseLink StudioMonetiseLinkOff StudioMonetiseNoGamesLink",
-          children: Xm
-        }), xm && !am && (0, sm.jsx)(km.LinkPreserveSearch, {
+          children: mD
+        }), ED && !cD && (0, HD.jsx)(AD.LinkPreserveSearch, {
           className: "StudioMonetiseLink StudioMonetiseNoGamesLink",
-          to: Bm.z.myGames,
-          children: Xm
+          to: LD.u.myGames,
+          children: mD
         })]
       })
     }
 
-    function jm(mm) {
+    function hD(DD) {
       let {
-        game: xm
-      } = mm;
+        game: ED
+      } = DD;
       const {
-        t: Qm
-      } = (0, Om.A)(), am = (0, Dm.p)(), Xm = xm.products.filter((mm => "membership" === mm.kind)).length, gm = xm.products.filter(Em.h).length, Ym = xm.products.filter(Mm.x).length;
-      return (0, sm.jsx)("li", {
-        children: (0, sm.jsxs)(km.LinkPreserveSearch, {
+        t: aD
+      } = (0, kD.H)(), cD = (0, jD.j)(), mD = ED.products.filter((DD => "membership" === DD.kind)).length, vD = ED.products.filter(oD.h).length, nD = ED.products.filter(zD.z).length;
+      return (0, HD.jsx)("li", {
+        children: (0, HD.jsxs)(AD.LinkPreserveSearch, {
           className: "StudioMonetiseGame",
-          to: (0, um.f)(xm.schematicId, am),
-          children: [(0, sm.jsxs)("span", {
+          to: (0, VD.i)(ED.schematicId, cD),
+          children: [(0, HD.jsxs)("span", {
             className: "StudioMonetiseGameText",
-            children: [(0, sm.jsx)("span", {
+            children: [(0, HD.jsx)("span", {
               className: "StudioMonetiseGameTitle",
-              children: xm.published ? xm.name : Qm("creatorMonetise:gameDraft", {
-                name: xm.name
+              children: ED.published ? ED.name : aD("creatorMonetise:gameDraft", {
+                name: ED.name
               })
-            }), (0, sm.jsxs)("span", {
+            }), (0, HD.jsxs)("span", {
               className: "StudioMonetiseGameCounts",
-              children: [Qm("creatorMonetise:gameCounts", {
-                products: xm.products.length - Xm,
-                memberships: Xm
-              }), Ym > 0 && (0, sm.jsx)("span", {
+              children: [aD("creatorMonetise:gameCounts", {
+                products: ED.products.length - mD,
+                memberships: mD
+              }), nD > 0 && (0, HD.jsx)("span", {
                 className: "StudioMonetiseGameRejected",
-                children: Qm("creatorMonetise:gameRejected", {
-                  count: Ym
+                children: aD("creatorMonetise:gameRejected", {
+                  count: nD
                 })
-              }), gm > 0 && (0, sm.jsx)("span", {
+              }), vD > 0 && (0, HD.jsx)("span", {
                 className: "StudioMonetiseGameInReview",
-                children: Qm("creatorMonetise:gameInReview", {
-                  count: gm
+                children: aD("creatorMonetise:gameInReview", {
+                  count: vD
                 })
               })]
             })]
-          }), (0, sm.jsx)(nm.d, {
+          }), (0, HD.jsx)(TD.e, {
             name: "arrow-right"
           })]
         })
       })
     }
 
-    function qm(mm) {
+    function YD(DD) {
       let {
-        owner: xm,
-        justAccepted: Qm,
-        state: am
-      } = mm;
+        owner: ED,
+        justAccepted: aD,
+        state: cD
+      } = DD;
       const {
-        t: Xm
-      } = (0, Om.A)(), Ym = null === xm, cm = "loaded" === am.status ? am.data : null, Km = null === cm ? 0 : (0, lm.b)(cm);
-      return (0, sm.jsxs)(sm.Fragment, {
-        children: [Qm && (0, sm.jsxs)("div", {
+        t: mD
+      } = (0, kD.H)(), nD = null === ED, sD = "loaded" === cD.status ? cD.data : null, ID = null === sD ? 0 : (0, iD.c)(sD);
+      return (0, HD.jsxs)(HD.Fragment, {
+        children: [aD && (0, HD.jsxs)("div", {
           className: "StudioMonetiseNotice StudioMonetiseNoticeSuccess",
-          children: [(0, sm.jsx)(nm.d, {
+          children: [(0, HD.jsx)(TD.e, {
             name: "circle-check"
-          }), Xm("creatorMonetise:accepted")]
-        }), "monetiseRevoked" === (null === xm || void 0 === xm ? void 0 : xm.tab) && (0, sm.jsxs)("div", {
+          }), mD("creatorMonetise:accepted")]
+        }), "monetiseRevoked" === (null === ED || void 0 === ED ? void 0 : ED.tab) && (0, HD.jsxs)("div", {
           className: "StudioMonetiseNotice",
-          children: [(0, sm.jsx)(nm.d, {
+          children: [(0, HD.jsx)(TD.e, {
             name: "ban"
-          }), Xm("creatorMonetise:offForCreator")]
-        }), "loading" === am.status && (0, sm.jsx)("div", {
+          }), mD("creatorMonetise:offForCreator")]
+        }), "loading" === cD.status && (0, HD.jsx)("div", {
           className: "StudioPageLoader",
-          children: (0, sm.jsx)(gm.c, {})
-        }), "error" === am.status && (0, sm.jsx)("div", {
+          children: (0, HD.jsx)(vD.c, {})
+        }), "error" === cD.status && (0, HD.jsx)("div", {
           className: "StudioPageMessage",
-          children: Xm("creatorMonetise:productsFailed")
-        }), null !== cm && 0 === cm.length && (0, sm.jsx)(Wm, {
-          canEdit: Ym
-        }), null !== cm && cm.length > 0 && (0, sm.jsxs)(Sm.e, {
+          children: mD("creatorMonetise:productsFailed")
+        }), null !== sD && 0 === sD.length && (0, HD.jsx)(lD, {
+          canEdit: nD
+        }), null !== sD && sD.length > 0 && (0, HD.jsxs)(ND.c, {
           level: 2,
           surface: "panel",
           as: "section",
           className: "StudioMonetiseSection",
-          children: [(0, sm.jsxs)("h2", {
+          children: [(0, HD.jsxs)("h2", {
             className: "StudioMonetiseSectionTitle",
-            children: [(0, sm.jsx)(nm.d, {
+            children: [(0, HD.jsx)(TD.e, {
               name: "gamepad"
-            }), Xm(Ym ? "creatorMonetise:gamesTitle" : "creatorMonetise:gamesTitleDev")]
-          }), Ym && Km >= im && (0, sm.jsxs)("div", {
+            }), mD(nD ? "creatorMonetise:gamesTitle" : "creatorMonetise:gamesTitleDev")]
+          }), nD && ID >= fD && (0, HD.jsxs)("div", {
             className: "StudioMonetiseNotice",
-            children: [(0, sm.jsx)(nm.d, {
+            children: [(0, HD.jsx)(TD.e, {
               name: "hourglass"
-            }), Xm("creatorMonetise:reviewCap", {
-              ...pm.d,
-              count: Km
+            }), mD("creatorMonetise:reviewCap", {
+              ...xD.e,
+              count: ID
             })]
-          }), (0, sm.jsx)("ul", {
+          }), (0, HD.jsx)("ul", {
             className: "StudioMonetiseGames",
-            children: cm.map((mm => (0, sm.jsx)(jm, {
-              game: mm
-            }, mm.schematicId)))
+            children: sD.map((DD => (0, HD.jsx)(hD, {
+              game: DD
+            }, DD.schematicId)))
           })]
         })]
       })
     }
-    var zm = Qm(8555),
-      Lm = Qm(10141),
-      Cm = Qm(10612);
+    var UD = aD(8598),
+      pD = aD(10254),
+      gD = aD(10667);
 
-    function Rm(mm, xm) {
-      const Qm = new Set(mm);
-      for (const am of xm) Qm.add(am.product.schematicId);
-      return [...Qm]
+    function ZD(DD, ED) {
+      const aD = new Set(DD);
+      for (const cD of ED) aD.add(cD.product.schematicId);
+      return [...aD]
     }
 
-    function Hm(mm) {
+    function OD(DD) {
       let {
-        items: xm,
-        games: Qm
-      } = mm;
-      return Qm.flatMap((mm => {
-        const Qm = xm.filter((xm => xm.product.schematicId === mm));
-        return 0 === Qm.length ? [] : [{
-          schematicId: mm,
-          items: Qm
+        items: ED,
+        games: aD
+      } = DD;
+      return aD.flatMap((DD => {
+        const aD = ED.filter((ED => ED.product.schematicId === DD));
+        return 0 === aD.length ? [] : [{
+          schematicId: DD,
+          items: aD
         }]
       }))
     }
 
-    function mx(mm) {
-      var xm;
+    function dD(DD) {
+      var ED;
       let {
-        schematicId: Qm,
-        items: am
-      } = mm;
-      return null !== (xm = am[0].gameName) && void 0 !== xm ? xm : Qm
+        schematicId: aD,
+        items: cD
+      } = DD;
+      return null !== (ED = cD[0].gameName) && void 0 !== ED ? ED : aD
     }
 
-    function xx(mm) {
+    function DE(DD) {
       let {
-        items: xm,
-        gamesWithMore: Qm,
-        cursor: am
-      } = mm;
+        items: ED,
+        gamesWithMore: aD,
+        cursor: cD
+      } = DD;
       return {
-        games: Hm({
-          items: xm,
-          games: Rm([], xm)
-        }).map((mm => ({
-          ...mm,
-          more: Qm.includes(mm.schematicId) ? {
+        games: OD({
+          items: ED,
+          games: ZD([], ED)
+        }).map((DD => ({
+          ...DD,
+          more: aD.includes(DD.schematicId) ? {
             from: null
           } : null
         }))),
-        cursor: am
+        cursor: cD
       }
     }
-    var Qx = Qm(10283),
-      ax = Qm(10616),
-      Xx = Qm(10648);
+    var EE = aD(10372),
+      aE = aD(10673),
+      cE = aD(10713);
 
-    function Ox() {}
-    const nx = (0, am.memo)((function(mm) {
-      var xm, Qm;
+    function mE() {}
+    const kE = (0, cD.memo)((function(DD) {
+      var ED, aD;
       let {
-        game: am,
-        counts: Xm,
-        players: gm,
-        assets: Ym,
-        review: cm,
-        footer: Km
-      } = mm;
+        game: cD,
+        counts: mD,
+        players: vD,
+        assets: nD,
+        review: sD,
+        footer: ID
+      } = DD;
       const {
-        t: ym
-      } = (0, Om.A)(), {
-        schematicId: em,
-        items: Fm
-      } = am, [{
-        product: bm,
-        ownerName: Vm
-      }] = Fm, Dm = void 0 !== cm, Pm = (null !== (xm = null === Xm || void 0 === Xm ? void 0 : Xm.sold) && void 0 !== xm ? xm : 0) > 0 || Fm.some((mm => "product" === mm.product.kind && null !== mm.product.live));
-      return (0, sm.jsxs)("li", {
+        t: uD
+      } = (0, kD.H)(), {
+        schematicId: yD,
+        items: SD
+      } = cD, [{
+        product: CD,
+        ownerName: FD
+      }] = SD, jD = void 0 !== sD, eD = (null !== (ED = null === mD || void 0 === mD ? void 0 : mD.sold) && void 0 !== ED ? ED : 0) > 0 || SD.some((DD => "product" === DD.product.kind && null !== DD.product.live));
+      return (0, HD.jsxs)("li", {
         className: "StudioMonetiseProductGame",
-        children: [(0, sm.jsxs)("div", {
+        children: [(0, HD.jsxs)("div", {
           className: "StudioMonetiseProductGameHead",
-          children: [(0, sm.jsxs)(km.LinkPreserveSearch, {
+          children: [(0, HD.jsxs)(AD.LinkPreserveSearch, {
             className: "StudioMonetiseLink StudioMonetiseArrowLink",
-            to: (0, um.f)(em),
-            children: [ym("creatorMonetise:queueOpen", {
-              game: mx(am),
-              creator: null !== Vm && void 0 !== Vm ? Vm : bm.ownerDbId
-            }), (0, sm.jsx)(nm.d, {
+            to: (0, VD.i)(yD),
+            children: [uD("creatorMonetise:queueOpen", {
+              game: dD(cD),
+              creator: null !== FD && void 0 !== FD ? FD : CD.ownerDbId
+            }), (0, HD.jsx)(TD.e, {
               name: "arrow-right"
             })]
-          }), (0, sm.jsxs)("div", {
+          }), (0, HD.jsxs)("div", {
             className: "StudioMonetiseProductGameSide",
-            children: [null !== gm && (0, sm.jsx)(Qx.e, {
-              ccu: gm
-            }), Pm && (0, sm.jsx)(Xx.c, {
-              schematicId: em,
-              name: mx(am),
-              count: null !== (Qm = null === Xm || void 0 === Xm ? void 0 : Xm.sold) && void 0 !== Qm ? Qm : null
+            children: [null !== vD && (0, HD.jsx)(EE.c, {
+              ccu: vD
+            }), eD && (0, HD.jsx)(cE.d, {
+              schematicId: yD,
+              name: dD(cD),
+              count: null !== (aD = null === mD || void 0 === mD ? void 0 : mD.sold) && void 0 !== aD ? aD : null
             })]
           })]
-        }), (0, sm.jsx)("ul", {
+        }), (0, HD.jsx)("ul", {
           className: "CreatorProductRows",
-          children: Fm.map((mm => {
-            var xm, Qm, am;
-            const Om = null === Xm || void 0 === Xm ? void 0 : Xm.bySku.find((xm => {
+          children: SD.map((DD => {
+            var ED, aD, cD;
+            const kD = null === mD || void 0 === mD ? void 0 : mD.bySku.find((ED => {
               let {
-                sku: Qm
-              } = xm;
-              return Qm === mm.product.sku
+                sku: aD
+              } = ED;
+              return aD === DD.product.sku
             }));
-            return (0, sm.jsx)(ax.b, {
-              product: mm.product,
-              count: null === Xm ? null : null !== (xm = null === Om || void 0 === Om ? void 0 : Om.count) && void 0 !== xm ? xm : 0,
-              assets: Ym,
-              isDeveloper: Dm,
-              onProduct: null !== (Qm = null === cm || void 0 === cm ? void 0 : cm.onProduct) && void 0 !== Qm ? Qm : Ox,
-              onDeleted: null !== (am = null === cm || void 0 === cm ? void 0 : cm.onDeleted) && void 0 !== am ? am : Ox,
-              inReviewQueue: Dm
-            }, mm.product.sku)
+            return (0, HD.jsx)(aE.c, {
+              product: DD.product,
+              count: null === mD ? null : null !== (ED = null === kD || void 0 === kD ? void 0 : kD.count) && void 0 !== ED ? ED : 0,
+              assets: nD,
+              isDeveloper: jD,
+              onProduct: null !== (aD = null === sD || void 0 === sD ? void 0 : sD.onProduct) && void 0 !== aD ? aD : mE,
+              onDeleted: null !== (cD = null === sD || void 0 === sD ? void 0 : sD.onDeleted) && void 0 !== cD ? cD : mE,
+              inReviewQueue: jD
+            }, DD.product.sku)
           }))
-        }), Km]
+        }), ID]
       })
     }));
 
-    function gx(mm) {
+    function TE(DD) {
       let {
-        icon: xm,
-        title: Qm,
-        failed: am,
-        empty: Xm,
-        more: Om,
-        status: cm,
-        hasGames: Km,
-        loadingMore: ym,
-        onMore: em,
-        children: Fm
-      } = mm;
-      return (0, sm.jsxs)(Sm.e, {
+        icon: ED,
+        title: aD,
+        failed: cD,
+        empty: mD,
+        more: kD,
+        status: sD,
+        hasGames: ID,
+        loadingMore: uD,
+        onMore: yD,
+        children: SD
+      } = DD;
+      return (0, HD.jsxs)(ND.c, {
         level: 2,
         surface: "panel",
         as: "section",
         className: "StudioMonetiseSection StudioMonetiseProductsByGame",
-        children: [(0, sm.jsxs)("h2", {
+        children: [(0, HD.jsxs)("h2", {
           className: "StudioMonetiseSectionTitle",
-          children: [(0, sm.jsx)(nm.d, {
-            name: xm
-          }), Qm]
-        }), "loading" === cm && (0, sm.jsx)("div", {
+          children: [(0, HD.jsx)(TD.e, {
+            name: ED
+          }), aD]
+        }), "loading" === sD && (0, HD.jsx)("div", {
           className: "StudioPageLoader",
-          children: (0, sm.jsx)(gm.c, {})
-        }), "error" === cm && (0, sm.jsx)("div", {
+          children: (0, HD.jsx)(vD.c, {})
+        }), "error" === sD && (0, HD.jsx)("div", {
           className: "StudioMonetiseSectionNone",
-          children: am
-        }), "loaded" === cm && !Km && null === em && (0, sm.jsx)("div", {
+          children: cD
+        }), "loaded" === sD && !ID && null === yD && (0, HD.jsx)("div", {
           className: "StudioMonetiseSectionNone",
-          children: Xm
-        }), Km && (0, sm.jsx)("ul", {
+          children: mD
+        }), ID && (0, HD.jsx)("ul", {
           className: "StudioMonetiseProductGames",
-          children: Fm
-        }), null !== em && (0, sm.jsx)(Ym.f, {
+          children: SD
+        }), null !== yD && (0, HD.jsx)(nD.h, {
           className: "StudioMonetiseProductsMore",
-          loading: ym,
-          onClick: em,
-          children: Om
+          loading: uD,
+          onClick: yD,
+          children: kD
         })]
       })
     }
-    var Yx = Qm(1805);
+    var vE = aD(1870);
 
-    function vx(mm) {
-      const [xm, Qm] = (0, am.useState)(!1);
-      return [xm, (0, am.useCallback)((xm => {
-        Qm(!0), xm.catch((xm => {
-          console.error(`Failed to load more: ${mm}`, xm), Yx.NotificationProvider.showAlertPopup({
-            title: mm
+    function nE(DD) {
+      const [ED, aD] = (0, cD.useState)(!1);
+      return [ED, (0, cD.useCallback)((ED => {
+        aD(!0), ED.catch((ED => {
+          console.error(`Failed to load more: ${DD}`, ED), vE.NotificationProvider.showAlertPopup({
+            title: DD
           })
         })).finally((() => {
-          Qm(!1)
+          aD(!1)
         }))
-      }), [mm])]
+      }), [DD])]
     }
-    const cx = 1500;
+    const sE = 1500;
 
-    function Kx(mm) {
+    function IE(DD) {
       const {
-        userContext: xm,
-        isUserContextUpdating: Qm
-      } = (0, Km.d)(), [Xm, Om] = (0, am.useState)(0), [nm, gm] = (0, am.useState)(0);
-      (0, am.useEffect)((() => {
-        const mm = setTimeout((() => {
-          gm(Xm)
-        }), cx);
+        userContext: ED,
+        isUserContextUpdating: aD
+      } = (0, ID.d)(), [mD, kD] = (0, cD.useState)(0), [TD, vD] = (0, cD.useState)(0);
+      (0, cD.useEffect)((() => {
+        const DD = setTimeout((() => {
+          vD(mD)
+        }), sE);
         return () => {
-          clearTimeout(mm)
+          clearTimeout(DD)
         }
-      }), [Xm]);
-      const [Ym, cm] = (0, Lm.g)((async () => xx(await (0, Vm.w)(xm, null))), [xm, nm], mm && !Qm, "Failed to load creator products on sale", {
+      }), [mD]);
+      const [nD, sD] = (0, pD.f)((async () => DE(await (0, FD.z)(ED, null))), [ED, TD], DD && !aD, "Failed to load creator products on sale", {
         keepOnReload: () => !0,
         keepOnFailedReload: !0
-      }), ym = (0, am.useCallback)((async mm => {
-        const Qm = await (0, Vm.w)(xm, mm);
-        cm((xm => function(mm, xm, Qm) {
-          if (mm.cursor !== xm) return mm;
+      }), uD = (0, cD.useCallback)((async DD => {
+        const aD = await (0, FD.z)(ED, DD);
+        sD((ED => function(DD, ED, aD) {
+          if (DD.cursor !== ED) return DD;
           const {
-            games: am,
-            cursor: Xm
-          } = xx(Qm);
+            games: cD,
+            cursor: mD
+          } = DE(aD);
           return {
-            games: [...mm.games, ...am],
-            cursor: Xm
+            games: [...DD.games, ...cD],
+            cursor: mD
           }
-        }(xm, mm, Qm)))
-      }), [xm, cm]), em = (0, am.useCallback)((async (mm, Qm) => {
-        const am = await (0, Vm.w)(xm, Qm, mm);
-        cm((xm => function(mm, xm, Qm, am) {
-          const Xm = mm.games.flatMap((mm => {
-            var Xm;
-            if (mm.schematicId !== xm || (null === (Xm = mm.more) || void 0 === Xm ? void 0 : Xm.from) !== Qm) return [mm];
-            const Om = null === Qm ? am.items : [...mm.items, ...am.items];
-            return 0 === Om.length ? [] : [{
-              schematicId: xm,
-              items: Om,
-              more: null === am.cursor ? null : {
-                from: am.cursor
+        }(ED, DD, aD)))
+      }), [ED, sD]), yD = (0, cD.useCallback)((async (DD, aD) => {
+        const cD = await (0, FD.z)(ED, aD, DD);
+        sD((ED => function(DD, ED, aD, cD) {
+          const mD = DD.games.flatMap((DD => {
+            var mD;
+            if (DD.schematicId !== ED || (null === (mD = DD.more) || void 0 === mD ? void 0 : mD.from) !== aD) return [DD];
+            const kD = null === aD ? cD.items : [...DD.items, ...cD.items];
+            return 0 === kD.length ? [] : [{
+              schematicId: ED,
+              items: kD,
+              more: null === cD.cursor ? null : {
+                from: cD.cursor
               }
             }]
           }));
           return {
-            ...mm,
-            games: Xm
+            ...DD,
+            games: mD
           }
-        }(xm, mm, Qm, am)))
-      }), [xm, cm]), Fm = (0, am.useCallback)((() => {
-        Om((mm => mm + 1))
+        }(ED, DD, aD, cD)))
+      }), [ED, sD]), SD = (0, cD.useCallback)((() => {
+        kD((DD => DD + 1))
       }), []);
-      return (0, am.useMemo)((() => ({
-        state: Ym,
-        loadMoreGames: ym,
-        loadMoreOfGame: em,
-        onReviewed: Fm
-      })), [Ym, ym, em, Fm])
+      return (0, cD.useMemo)((() => ({
+        state: nD,
+        loadMoreGames: uD,
+        loadMoreOfGame: yD,
+        onReviewed: SD
+      })), [nD, uD, yD, SD])
     }
-    const yx = (0, am.memo)((function(mm) {
+    const uE = (0, cD.memo)((function(DD) {
         let {
-          game: xm,
-          counts: Qm,
-          players: am,
-          assets: Xm,
-          loadMoreOfGame: nm
-        } = mm;
+          game: ED,
+          counts: aD,
+          players: cD,
+          assets: mD,
+          loadMoreOfGame: TD
+        } = DD;
         const {
-          t: gm
-        } = (0, Om.A)(), [cm, Km] = vx("creatorMonetise:onSaleFailed"), {
-          schematicId: ym,
-          more: em
-        } = xm;
-        return (0, sm.jsx)(nx, {
-          game: xm,
-          counts: Qm,
-          players: am,
-          assets: Xm,
-          footer: null !== em && (0, sm.jsx)(Ym.f, {
+          t: vD
+        } = (0, kD.H)(), [sD, ID] = nE("creatorMonetise:onSaleFailed"), {
+          schematicId: uD,
+          more: yD
+        } = ED;
+        return (0, HD.jsx)(kE, {
+          game: ED,
+          counts: aD,
+          players: cD,
+          assets: mD,
+          footer: null !== yD && (0, HD.jsx)(nD.h, {
             className: "StudioMonetiseProductsMore",
-            loading: cm,
+            loading: sD,
             onClick: () => {
-              Km(nm(ym, em.from))
+              ID(TD(uD, yD.from))
             },
-            children: gm("creatorMonetise:onSaleMoreOfGame", {
-              game: mx(xm)
+            children: vD("creatorMonetise:onSaleMoreOfGame", {
+              game: dD(ED)
             })
           })
         })
       })),
-      ex = (0, am.memo)((function(mm) {
+      yE = (0, cD.memo)((function(DD) {
         let {
           load: {
-            state: xm,
-            loadMoreGames: Qm,
-            loadMoreOfGame: am
+            state: ED,
+            loadMoreGames: aD,
+            loadMoreOfGame: cD
           }
-        } = mm;
+        } = DD;
         const {
-          t: Xm
-        } = (0, Om.A)(), nm = (0, zm.d)(), [gm, Ym] = vx("creatorMonetise:onSaleFailed"), cm = "loaded" === xm.status ? xm.data.games : [], Km = "loaded" === xm.status ? xm.data.cursor : null, ym = (0, Cm.g)(cm);
-        return (0, sm.jsx)(gx, {
+          t: mD
+        } = (0, kD.H)(), TD = (0, UD.e)(), [vD, nD] = nE("creatorMonetise:onSaleFailed"), sD = "loaded" === ED.status ? ED.data.games : [], ID = "loaded" === ED.status ? ED.data.cursor : null, uD = (0, gD.i)(sD);
+        return (0, HD.jsx)(TE, {
           icon: "store",
-          title: Xm("creatorMonetise:onSaleTitle"),
-          failed: Xm("creatorMonetise:onSaleFailed"),
-          empty: Xm("creatorMonetise:onSaleEmpty"),
-          more: Xm("creatorMonetise:onSaleMoreGames"),
-          status: xm.status,
-          hasGames: cm.length > 0,
-          loadingMore: gm,
-          onMore: null === Km ? null : () => {
-            Ym(Qm(Km))
+          title: mD("creatorMonetise:onSaleTitle"),
+          failed: mD("creatorMonetise:onSaleFailed"),
+          empty: mD("creatorMonetise:onSaleEmpty"),
+          more: mD("creatorMonetise:onSaleMoreGames"),
+          status: ED.status,
+          hasGames: sD.length > 0,
+          loadingMore: vD,
+          onMore: null === ID ? null : () => {
+            nD(aD(ID))
           },
-          children: cm.map((mm => (0, sm.jsx)(yx, {
-            game: mm,
-            ...ym(mm.schematicId),
-            assets: nm,
-            loadMoreOfGame: am
-          }, mm.schematicId)))
+          children: sD.map((DD => (0, HD.jsx)(uE, {
+            game: DD,
+            ...uD(DD.schematicId),
+            assets: TD,
+            loadMoreOfGame: cD
+          }, DD.schematicId)))
         })
       }));
-    var Fx = Qm(1349),
-      bx = Qm.n(Fx),
-      Vx = Qm(1351),
-      Dx = Qm(3032),
-      ux = Qm(4998),
-      Px = Qm(4073);
-    const tx = [{
+    var SE = aD(1399),
+      CE = aD.n(SE),
+      FE = aD(1407),
+      jE = aD(3104),
+      VE = aD(4904),
+      eE = aD(4072);
+    const bE = [{
       id: "Products",
-      icon: (0, sm.jsx)("img", {
-        src: Px.b[0],
+      icon: (0, HD.jsx)("img", {
+        src: eE.c[0],
         alt: "",
         draggable: !1
       }),
@@ -695,173 +695,173 @@ export const modules = {
       bodyKey: "creatorMonetise:productsBody"
     }, {
       id: "Memberships",
-      icon: (0, sm.jsx)(ux.g, {}),
+      icon: (0, HD.jsx)(VE.e, {}),
       titleKey: "creatorMonetise:membershipsTitle",
       bodyKey: "creatorMonetise:membershipsBody"
     }];
 
-    function Jx() {
+    function WE() {
       const {
-        t: mm
-      } = (0, Om.A)(), {
-        userContext: xm
-      } = (0, Km.d)(), Qm = (0, Dm.p)(), am = xm.isLoggedIn();
-      return (0, sm.jsx)(Ym._, {
+        t: DD
+      } = (0, kD.H)(), {
+        userContext: ED
+      } = (0, ID.d)(), aD = (0, jD.j)(), cD = ED.isLoggedIn();
+      return (0, HD.jsx)(nD.Y, {
         className: "StudioMonetiseFix",
-        disabled: Qm,
-        onClick: Qm ? void 0 : () => {
-          am ? Vx.d.openAccountSettings() : (0, Dx.e)({
+        disabled: aD,
+        onClick: aD ? void 0 : () => {
+          cD ? FE.f.openAccountSettings() : (0, jE.f)({
             titleKey: "creatorMonetise:logInTitle"
           })
         },
-        children: mm(am ? "creatorMonetise:accountLoginLink" : "creatorMonetise:accountLoginLogIn")
+        children: DD(cD ? "creatorMonetise:accountLoginLink" : "creatorMonetise:accountLoginLogIn")
       })
     }
 
-    function Ax() {
+    function wE() {
       const {
-        t: mm
-      } = (0, Om.A)(), xm = (0, Dm.p)();
-      return (0, sm.jsx)(Ym._, {
+        t: DD
+      } = (0, kD.H)(), ED = (0, jD.j)();
+      return (0, HD.jsx)(nD.Y, {
         className: "StudioMonetiseFix",
-        disabled: xm,
-        href: Bm.z.myGames,
+        disabled: ED,
+        href: LD.u.myGames,
         onClick: () => {
-          (0, km.navigatePreserveSearch)(Bm.z.myGames)
+          (0, AD.navigatePreserveSearch)(LD.u.myGames)
         },
-        children: mm("studio:myGames")
+        children: DD("studio:myGames")
       })
     }
 
-    function Zx(mm) {
+    function ME(DD) {
       let {
-        status: xm,
-        isOwn: Qm
-      } = mm;
+        status: ED,
+        isOwn: aD
+      } = DD;
       const {
-        t: am
-      } = (0, Om.A)();
-      return (0, sm.jsx)("ul", {
+        t: cD
+      } = (0, kD.H)();
+      return (0, HD.jsx)("ul", {
         className: "StudioMonetiseRequirementList",
-        children: bm.g.map((mm => {
-          const Xm = xm.requirements[mm];
-          return (0, sm.jsxs)(Sm.e, {
+        children: CD.k.map((DD => {
+          const mD = ED.requirements[DD];
+          return (0, HD.jsxs)(ND.c, {
             level: 2,
             surface: "card",
             as: "li",
-            className: bx()("StudioMonetiseRequirement", {
-              StudioMonetiseRequirementMet: Xm
+            className: CE()("StudioMonetiseRequirement", {
+              StudioMonetiseRequirementMet: mD
             }),
-            children: [(0, sm.jsx)("span", {
+            children: [(0, HD.jsx)("span", {
               className: "StudioMonetiseRequirementIcon",
-              children: (0, sm.jsx)(nm.d, {
-                name: Xm ? "check" : "xmark"
+              children: (0, HD.jsx)(TD.e, {
+                name: mD ? "check" : "xmark"
               })
-            }), (0, sm.jsxs)("div", {
+            }), (0, HD.jsxs)("div", {
               className: "StudioMonetiseRequirementText",
-              children: [(0, sm.jsx)("div", {
+              children: [(0, HD.jsx)("div", {
                 className: "StudioMonetiseRequirementTitle",
-                children: am(`creatorMonetise:${mm}`)
-              }), !Xm && (0, sm.jsx)("div", {
+                children: cD(`creatorMonetise:${DD}`)
+              }), !mD && (0, HD.jsx)("div", {
                 className: "StudioMonetiseRequirementHow",
-                children: am(`creatorMonetise:${mm}How`)
+                children: cD(`creatorMonetise:${DD}How`)
               })]
-            }), !Xm && Qm && "accountLogin" === mm && (0, sm.jsx)(Jx, {}), !Xm && Qm && "creatorRank" === mm && (0, sm.jsx)(Ax, {})]
-          }, mm)
+            }), !mD && aD && "accountLogin" === DD && (0, HD.jsx)(WE, {}), !mD && aD && "creatorRank" === DD && (0, HD.jsx)(wE, {})]
+          }, DD)
         }))
       })
     }
 
-    function kx(mm) {
+    function AE(DD) {
       let {
-        status: xm,
-        isOwn: Qm,
-        onAccepted: Xm
-      } = mm;
+        status: ED,
+        isOwn: aD,
+        onAccepted: mD
+      } = DD;
       const {
-        t: gm
-      } = (0, Om.A)(), [cm, Km] = (0, am.useState)(!1), ym = null !== xm.agreement, Fm = (0, Dm.p)(), {
-        unmetCount: Vm,
-        canAccept: um
-      } = (0, bm.q)(xm, Qm && !Fm), Pm = function(mm) {
-        return 0 === mm ? null : 1 === mm ? "creatorMonetise:acceptNeedsOne" : "creatorMonetise:acceptNeedsBoth"
-      }(Vm);
-      return (0, sm.jsxs)(sm.Fragment, {
-        children: [(0, sm.jsxs)(Sm.e, {
+        t: vD
+      } = (0, kD.H)(), [sD, ID] = (0, cD.useState)(!1), uD = null !== ED.agreement, SD = (0, jD.j)(), {
+        unmetCount: FD,
+        canAccept: VD
+      } = (0, CD.w)(ED, aD && !SD), eD = function(DD) {
+        return 0 === DD ? null : 1 === DD ? "creatorMonetise:acceptNeedsOne" : "creatorMonetise:acceptNeedsBoth"
+      }(FD);
+      return (0, HD.jsxs)(HD.Fragment, {
+        children: [(0, HD.jsxs)(ND.c, {
           level: 2,
           surface: "panel",
           as: "section",
           className: "StudioMonetiseOnboarding",
-          children: [(0, sm.jsx)(Ym.P, {}), (0, sm.jsxs)("header", {
+          children: [(0, HD.jsx)(nD.M, {}), (0, HD.jsxs)("header", {
             className: "StudioMonetiseHero",
-            children: [(0, sm.jsx)("span", {
+            children: [(0, HD.jsx)("span", {
               className: "StudioMonetiseHeroIcon",
-              children: (0, sm.jsx)(nm.d, {
+              children: (0, HD.jsx)(TD.e, {
                 name: "sparkle"
               })
-            }), (0, sm.jsx)("h1", {
+            }), (0, HD.jsx)("h1", {
               className: "StudioMonetiseHeroTitle",
-              children: Qm ? gm("creatorMonetise:onboardingTitle") : (0, bm.n)(gm, xm)
+              children: aD ? vD("creatorMonetise:onboardingTitle") : (0, CD.s)(vD, ED)
             })]
-          }), (0, sm.jsx)("ul", {
+          }), (0, HD.jsx)("ul", {
             className: "StudioMonetisePerks",
-            children: tx.map((mm => {
+            children: bE.map((DD => {
               let {
-                id: xm,
-                icon: Qm,
-                titleKey: am,
-                bodyKey: Xm
-              } = mm;
-              return (0, sm.jsxs)(Sm.e, {
+                id: ED,
+                icon: aD,
+                titleKey: cD,
+                bodyKey: mD
+              } = DD;
+              return (0, HD.jsxs)(ND.c, {
                 level: 2,
                 surface: "card",
                 as: "li",
                 className: "StudioMonetisePerk",
-                children: [(0, sm.jsx)("span", {
+                children: [(0, HD.jsx)("span", {
                   className: "StudioMonetisePerkIcon",
-                  children: Qm
-                }), (0, sm.jsx)("h2", {
+                  children: aD
+                }), (0, HD.jsx)("h2", {
                   className: "StudioMonetisePerkTitle",
-                  children: gm(am)
-                }), (0, sm.jsx)("p", {
+                  children: vD(cD)
+                }), (0, HD.jsx)("p", {
                   className: "StudioMonetisePerkBody",
-                  children: gm(Xm)
+                  children: vD(mD)
                 })]
-              }, xm)
+              }, ED)
             }))
-          }), Qm && ym && (0, sm.jsx)("p", {
+          }), aD && uD && (0, HD.jsx)("p", {
             className: "StudioMonetiseReaccept",
-            children: gm("creatorMonetise:reacceptLine")
-          }), !ym && (Vm > 0 || !Qm) && (0, sm.jsx)(Zx, {
-            status: xm,
-            isOwn: Qm
-          }), Qm && (0, sm.jsx)("div", {
+            children: vD("creatorMonetise:reacceptLine")
+          }), !uD && (FD > 0 || !aD) && (0, HD.jsx)(ME, {
+            status: ED,
+            isOwn: aD
+          }), aD && (0, HD.jsx)("div", {
             className: "StudioMonetiseAcceptRow",
-            children: (0, sm.jsxs)(Ym.l, {
+            children: (0, HD.jsxs)(nD.m, {
               className: "StudioMonetiseAccept",
-              disabled: !um,
-              onClick: Fm ? void 0 : () => {
-                Km(!0)
+              disabled: !VD,
+              onClick: SD ? void 0 : () => {
+                ID(!0)
               },
-              children: [(0, sm.jsx)(nm.d, {
-                name: 0 === Vm ? bm.o.icon : "lock"
-              }), gm(null !== Pm && void 0 !== Pm ? Pm : bm.o.labelKey)]
+              children: [(0, HD.jsx)(TD.e, {
+                name: 0 === FD ? CD.t.icon : "lock"
+              }), vD(null !== eD && void 0 !== eD ? eD : CD.t.labelKey)]
             })
           })]
-        }), cm && (0, sm.jsx)(em.b, {
+        }), sD && (0, HD.jsx)(yD.c, {
           close: () => {
-            Km(!1)
+            ID(!1)
           },
           mode: {
             kind: "accept",
-            onAccepted: Xm
+            onAccepted: mD
           }
         })]
       })
     }
-    var ox = Qm(1807),
-      Sx = Qm(8695);
-    const Tx = [{
+    var PE = aD(1877),
+      NE = aD(8743);
+    const GE = [{
       icon: "store",
       key: "creatorPayout:helpStores"
     }, {
@@ -875,66 +875,66 @@ export const modules = {
       key: "creatorPayout:helpTeam"
     }];
 
-    function rx() {
+    function tE() {
       const {
-        t: mm
-      } = (0, Om.A)(), [xm, Qm] = (0, am.useState)(!1), Xm = () => {
-        Qm(!1)
+        t: DD
+      } = (0, kD.H)(), [ED, aD] = (0, cD.useState)(!1), mD = () => {
+        aD(!1)
       };
-      return (0, sm.jsxs)(sm.Fragment, {
-        children: [(0, sm.jsx)("button", {
+      return (0, HD.jsxs)(HD.Fragment, {
+        children: [(0, HD.jsx)("button", {
           type: "button",
           className: "CreatorPayoutHelpButton",
-          "aria-label": mm("creatorPayout:help"),
+          "aria-label": DD("creatorPayout:help"),
           onClick: () => {
-            Qm(!0)
+            aD(!0)
           },
-          children: (0, sm.jsx)(nm.d, {
+          children: (0, HD.jsx)(TD.e, {
             name: "circle-question"
           })
-        }), xm && (0, sm.jsx)(ox.i, {
-          close: Xm,
+        }), ED && (0, HD.jsx)(PE.h, {
+          close: mD,
           exitButton: !0,
           tone: "neutral",
           title: "creatorPayout:helpTitle",
           className: "CreatorPayoutHelpPopup",
           confirm: {
             text: "creatorPayout:gotIt",
-            onClick: Xm
+            onClick: mD
           },
-          children: (0, sm.jsxs)(Sx.e, {
+          children: (0, HD.jsxs)(NE.b, {
             className: "CreatorPayoutHelpBody",
-            children: [(0, sm.jsx)("p", {
-              children: mm("creatorPayout:helpIntro")
-            }), (0, sm.jsx)("ul", {
-              children: Tx.map((xm => {
+            children: [(0, HD.jsx)("p", {
+              children: DD("creatorPayout:helpIntro")
+            }), (0, HD.jsx)("ul", {
+              children: GE.map((ED => {
                 let {
-                  icon: Qm,
-                  key: am
-                } = xm;
-                return (0, sm.jsxs)("li", {
-                  children: [(0, sm.jsx)(nm.d, {
-                    name: Qm
-                  }), mm(am)]
-                }, am)
+                  icon: aD,
+                  key: cD
+                } = ED;
+                return (0, HD.jsxs)("li", {
+                  children: [(0, HD.jsx)(TD.e, {
+                    name: aD
+                  }), DD(cD)]
+                }, cD)
               }))
-            }), (0, sm.jsx)("p", {
+            }), (0, HD.jsx)("p", {
               className: "CreatorPayoutHelpYours",
-              children: mm("creatorPayout:helpYours")
-            }), (0, sm.jsx)("p", {
+              children: DD("creatorPayout:helpYours")
+            }), (0, HD.jsx)("p", {
               className: "CreatorPayoutHelpSmall",
-              children: mm("creatorPayout:helpDiscounts")
+              children: DD("creatorPayout:helpDiscounts")
             })]
           })
         })]
       })
     }
-    var dx = Qm(7848);
-    const sx = 110.01100110011001,
-      Gx = sx / .23,
-      fx = 5.99;
-    const hx = [50, 100, 150, 250, 500, 750, 1e3],
-      Ux = [{
+    var KE = aD(7871);
+    const HE = 110.01100110011001,
+      QE = HE / .23,
+      rE = 5.99;
+    const qE = [50, 100, 150, 250, 500, 750, 1e3],
+      BE = [{
         fromUsd: 1e3,
         stepUsd: 250
       }, {
@@ -942,230 +942,230 @@ export const modules = {
         stepUsd: 1e3
       }];
 
-    function Nx(mm) {
-      const xm = hx.find((xm => xm > mm));
-      if (void 0 !== xm) return xm;
+    function JE(DD) {
+      const ED = qE.find((ED => ED > DD));
+      if (void 0 !== ED) return ED;
       const {
-        fromUsd: Qm,
-        stepUsd: am
-      } = Ux.reduce(((xm, Qm) => Qm.fromUsd <= mm ? Qm : xm));
-      return Qm + (Math.floor((mm - Qm) / am) + 1) * am
+        fromUsd: aD,
+        stepUsd: cD
+      } = BE.reduce(((ED, aD) => aD.fromUsd <= DD ? aD : ED));
+      return aD + (Math.floor((DD - aD) / cD) + 1) * cD
     }
 
-    function wx(mm) {
-      return Math.round(mm * Gx)
+    function RE(DD) {
+      return Math.round(DD * QE)
     }
 
-    function Ix(mm) {
-      const xm = [];
-      for (let Qm = Nx(0);; Qm = Nx(Qm)) {
-        const am = wx(Qm),
-          Xm = mm >= am;
-        if (xm.push({
-            payoutUsd: Qm,
-            barSuperGems: am,
-            reached: Xm
-          }), !Xm) return xm
+    function XE(DD) {
+      const ED = [];
+      for (let aD = JE(0);; aD = JE(aD)) {
+        const cD = RE(aD),
+          mD = DD >= cD;
+        if (ED.push({
+            payoutUsd: aD,
+            barSuperGems: cD,
+            reached: mD
+          }), !mD) return ED
       }
     }
-    var Ex = Qm(2651),
-      Bx = Qm(10667);
-    const px = {
+    var oE = aD(2722),
+      LE = aD(10724);
+    const xE = {
       superGems: 0,
       memberCoreDays: 0,
       barPosition: 0,
       rolledOver: 0,
       periodStart: null,
-      milestones: Ix(0),
+      milestones: XE(0),
       transactions: []
     };
 
-    function lx(mm, xm) {
+    function iE(DD, ED) {
       let {
-        visible: Qm,
-        fading: am
-      } = xm;
+        visible: aD,
+        fading: cD
+      } = ED;
       const {
-        milestones: Xm,
-        rolledOver: Om,
-        barPosition: nm
-      } = mm, gm = Xm.length - 1, Ym = Math.max(0, gm - (Qm - 1)), cm = 0 === Ym ? 0 : Xm[Ym - 1].payoutUsd, Km = 0 === Ym ? 0 : Xm[Ym - 1].barSuperGems, ym = Qm + am, em = [];
-      for (let km = Ym, om = cm; em.length < ym; km++) {
-        var Fm, bm;
-        const mm = km < Xm.length ? Xm[km] : null;
-        om = null !== (Fm = null === mm || void 0 === mm ? void 0 : mm.payoutUsd) && void 0 !== Fm ? Fm : Nx(om);
-        const xm = km < gm ? "reached" : km === gm ? "next" : "ahead",
-          am = Math.max(0, em.length + 1 - Qm);
-        em.push({
-          usd: om,
-          barSuperGems: null !== (bm = null === mm || void 0 === mm ? void 0 : mm.barSuperGems) && void 0 !== bm ? bm : wx(om),
-          state: xm,
-          distance: am
+        milestones: mD,
+        rolledOver: kD,
+        barPosition: TD
+      } = DD, vD = mD.length - 1, nD = Math.max(0, vD - (aD - 1)), sD = 0 === nD ? 0 : mD[nD - 1].payoutUsd, ID = 0 === nD ? 0 : mD[nD - 1].barSuperGems, uD = aD + cD, yD = [];
+      for (let AD = nD, PD = sD; yD.length < uD; AD++) {
+        var SD, CD;
+        const DD = AD < mD.length ? mD[AD] : null;
+        PD = null !== (SD = null === DD || void 0 === DD ? void 0 : DD.payoutUsd) && void 0 !== SD ? SD : JE(PD);
+        const ED = AD < vD ? "reached" : AD === vD ? "next" : "ahead",
+          cD = Math.max(0, yD.length + 1 - aD);
+        yD.push({
+          usd: PD,
+          barSuperGems: null !== (CD = null === DD || void 0 === DD ? void 0 : DD.barSuperGems) && void 0 !== CD ? CD : RE(PD),
+          state: ED,
+          distance: cD
         })
       }
-      const Vm = mm => {
-          let xm = Km;
-          for (const [Qm, am] of em.entries()) {
-            if (mm < am.barSuperGems) return (0, Ex.b)((Qm + (mm - xm) / (am.barSuperGems - xm)) / ym, 0, 1);
-            xm = am.barSuperGems
+      const FD = DD => {
+          let ED = ID;
+          for (const [aD, cD] of yD.entries()) {
+            if (DD < cD.barSuperGems) return (0, oE.e)((aD + (DD - ED) / (cD.barSuperGems - ED)) / uD, 0, 1);
+            ED = cD.barSuperGems
           }
           return 1
         },
-        Dm = Vm(nm),
-        um = Math.min(Dm, Vm(Om)),
-        Pm = Math.max(0, mm.superGems),
-        tm = (Jm = mm.memberCoreDays, Math.round(Jm * fx * sx / 7));
-      var Jm;
-      const Am = Pm + tm === 0 ? 0 : tm / (Pm + tm),
-        Zm = Dm - um;
+        jD = FD(TD),
+        VD = Math.min(jD, FD(kD)),
+        eD = Math.max(0, DD.superGems),
+        bD = (WD = DD.memberCoreDays, Math.round(WD * rE * HE / 7));
+      var WD;
+      const wD = eD + bD === 0 ? 0 : bD / (eD + bD),
+        MD = jD - VD;
       return {
-        startUsd: cm,
-        milestones: em,
-        fadeFrom: Qm / ym,
-        filled: Dm,
+        startUsd: sD,
+        milestones: yD,
+        fadeFrom: aD / uD,
+        filled: jD,
         fill: {
-          rolledOver: um,
-          superGems: Zm * (1 - Am),
-          memberCores: Zm * Am
+          rolledOver: VD,
+          superGems: MD * (1 - wD),
+          memberCores: MD * wD
         },
-        unlockedUsd: 0 === gm ? 0 : Xm[gm - 1].payoutUsd,
-        nextUsd: Xm[gm].payoutUsd
+        unlockedUsd: 0 === vD ? 0 : mD[vD - 1].payoutUsd,
+        nextUsd: mD[vD].payoutUsd
       }
     }
 
-    function Mx(mm) {
-      return mm < 1e4 ? mm.toLocaleString() : (0, Bx.d)(mm)
+    function zE(DD) {
+      return DD < 1e4 ? DD.toLocaleString() : (0, LE.b)(DD)
     }
-    var ix = Qm(10653),
-      Wx = Qm(10626);
+    var fE = aD(10719),
+      lE = aD(10686);
 
-    function jx(mm) {
+    function hE(DD) {
       let {
-        line: xm
-      } = mm;
+        line: ED
+      } = DD;
       const {
-        t: Qm
-      } = (0, Om.A)(), am = function(mm) {
-        return null !== mm.priceSuperGems && mm.barSuperGems < mm.priceSuperGems ? mm.priceSuperGems : null
-      }(xm);
-      return (0, sm.jsxs)("span", {
-        className: bx()("CreatorPayoutLineCount", {
-          CreatorPayoutLineCountLost: null !== am && xm.barSuperGems <= 0
+        t: aD
+      } = (0, kD.H)(), cD = function(DD) {
+        return null !== DD.priceSuperGems && DD.barSuperGems < DD.priceSuperGems ? DD.priceSuperGems : null
+      }(ED);
+      return (0, HD.jsxs)("span", {
+        className: CE()("CreatorPayoutLineCount", {
+          CreatorPayoutLineCountLost: null !== cD && ED.barSuperGems <= 0
         }),
-        children: [(0, sm.jsx)(ux.l, {}), null !== am && (0, sm.jsx)("s", {
+        children: [(0, HD.jsx)(VE.g, {}), null !== cD && (0, HD.jsx)("s", {
           className: "CreatorPayoutLineStruck",
-          children: am.toLocaleString()
-        }), xm.barSuperGems.toLocaleString(), null !== xm.reason && (0, sm.jsx)("span", {
+          children: cD.toLocaleString()
+        }), ED.barSuperGems.toLocaleString(), null !== ED.reason && (0, HD.jsx)("span", {
           className: "CreatorPayoutLineReason",
-          children: Qm(`creatorPayout:reason_${xm.reason}`)
+          children: aD(`creatorPayout:reason_${ED.reason}`)
         })]
       })
     }
 
-    function qx(mm, xm) {
-      var Qm, am;
-      switch (xm.kind) {
+    function YE(DD, ED) {
+      var aD, cD;
+      switch (ED.kind) {
         case "adjustment":
-          return null !== (Qm = xm.note) && void 0 !== Qm ? Qm : mm("creatorPayout:lineAdjustment");
+          return null !== (aD = ED.note) && void 0 !== aD ? aD : DD("creatorPayout:lineAdjustment");
         case "superGemSale":
-          return null !== (am = xm.productName) && void 0 !== am ? am : xm.sku
+          return null !== (cD = ED.productName) && void 0 !== cD ? cD : ED.sku
       }
     }
-    const zx = (0, am.memo)((function(mm) {
-        var xm, Qm;
+    const UE = (0, cD.memo)((function(DD) {
+        var ED, aD;
         let {
-          line: am,
-          isOwn: Xm
-        } = mm;
+          line: cD,
+          isOwn: mD
+        } = DD;
         const {
-          t: nm,
-          selectedLanguage: gm
-        } = (0, Om.A)(), Ym = (0, ix.b)(gm.code, null !== (xm = null === (Qm = am.purchase) || void 0 === Qm ? void 0 : Qm.at) && void 0 !== xm ? xm : am.at);
-        return (0, sm.jsxs)(Sm.e, {
+          t: TD,
+          selectedLanguage: vD
+        } = (0, kD.H)(), nD = (0, fE.d)(vD.code, null !== (ED = null === (aD = cD.purchase) || void 0 === aD ? void 0 : aD.at) && void 0 !== ED ? ED : cD.at);
+        return (0, HD.jsxs)(ND.c, {
           level: 2,
           surface: "card",
           as: "li",
           className: "CreatorPayoutLine",
-          children: [(0, sm.jsxs)("span", {
+          children: [(0, HD.jsxs)("span", {
             className: "CreatorPayoutLineText",
-            children: [(0, sm.jsx)("span", {
+            children: [(0, HD.jsx)("span", {
               className: "CreatorPayoutLineTitle",
-              children: qx(nm, am)
-            }), (0, sm.jsxs)("span", {
+              children: YE(TD, cD)
+            }), (0, HD.jsxs)("span", {
               className: "CreatorPayoutLineWhere",
-              children: [(null !== am.gameName || null !== am.purchase) && (0, sm.jsxs)("span", {
+              children: [(null !== cD.gameName || null !== cD.purchase) && (0, HD.jsxs)("span", {
                 className: "CreatorPayoutLineWho",
-                children: [null !== am.gameName && (0, sm.jsx)("span", {
+                children: [null !== cD.gameName && (0, HD.jsx)("span", {
                   className: "CreatorPayoutLineGame",
-                  children: am.gameName
-                }), null !== am.purchase && (0, sm.jsx)("span", {
+                  children: cD.gameName
+                }), null !== cD.purchase && (0, HD.jsx)("span", {
                   className: "CreatorPayoutLineBuyer",
-                  children: (0, Wx.b)(nm, am.purchase.buyerName, am.purchase.byCreator, Xm)
+                  children: (0, lE.b)(TD, cD.purchase.buyerName, cD.purchase.byCreator, mD)
                 })]
-              }), (0, sm.jsx)("span", {
+              }), (0, HD.jsx)("span", {
                 className: "CreatorPayoutLineWhen",
-                children: Ym
+                children: nD
               })]
             })]
-          }), (0, sm.jsx)(jx, {
-            line: am
+          }), (0, HD.jsx)(hE, {
+            line: cD
           })]
         })
       })),
-      Lx = 5,
-      Cx = 10;
+      pE = 5,
+      gE = 10;
 
-    function Rx(mm) {
+    function ZE(DD) {
       let {
-        children: xm
-      } = mm;
-      return (0, sm.jsx)(sm.Fragment, {
-        children: (0, dx.e)() && xm
+        children: ED
+      } = DD;
+      return (0, HD.jsx)(HD.Fragment, {
+        children: (0, KE.d)() && ED
       })
     }
 
-    function Hx(mm, xm, Qm) {
-      return (0, sm.jsx)(zx, {
-        line: mm,
-        isOwn: Qm
-      }, xm)
+    function OE(DD, ED, aD) {
+      return (0, HD.jsx)(UE, {
+        line: DD,
+        isOwn: aD
+      }, ED)
     }
 
-    function mQ(mm) {
+    function dE(DD) {
       let {
-        progress: xm,
-        isOwn: Qm
-      } = mm;
+        progress: ED,
+        isOwn: aD
+      } = DD;
       const {
-        t: Xm
-      } = (0, Om.A)(), [gm, Ym] = (0, am.useState)(!1), {
-        transactions: cm
-      } = xm, Km = cm.slice(0, gm ? Cx : Lx);
-      return (0, sm.jsxs)("div", {
+        t: mD
+      } = (0, kD.H)(), [vD, nD] = (0, cD.useState)(!1), {
+        transactions: sD
+      } = ED, ID = sD.slice(0, vD ? gE : pE);
+      return (0, HD.jsxs)("div", {
         className: "CreatorPayoutSales",
-        children: [(0, sm.jsx)("h3", {
+        children: [(0, HD.jsx)("h3", {
           className: "CreatorPayoutSubTitle",
-          children: Xm(null === xm.periodStart ? "creatorPayout:salesTitle" : "creatorPayout:salesTitleMonth")
-        }), 0 === cm.length && (0, sm.jsx)("p", {
+          children: mD(null === ED.periodStart ? "creatorPayout:salesTitle" : "creatorPayout:salesTitleMonth")
+        }), 0 === sD.length && (0, HD.jsx)("p", {
           className: "CreatorPayoutSalesNone",
-          children: Xm("creatorPayout:salesNone")
-        }), cm.length > 0 && (0, sm.jsxs)(sm.Fragment, {
-          children: [(0, sm.jsxs)("ul", {
+          children: mD("creatorPayout:salesNone")
+        }), sD.length > 0 && (0, HD.jsxs)(HD.Fragment, {
+          children: [(0, HD.jsxs)("ul", {
             className: "CreatorPayoutLines",
-            children: [Km.map(((mm, xm) => Hx(mm, xm, Qm))), gm && (0, sm.jsx)(Rx, {
-              children: cm.slice(Cx).map(((mm, xm) => Hx(mm, Cx + xm, Qm)))
+            children: [ID.map(((DD, ED) => OE(DD, ED, aD))), vD && (0, HD.jsx)(ZE, {
+              children: sD.slice(gE).map(((DD, ED) => OE(DD, gE + ED, aD)))
             })]
-          }), !gm && Km.length < cm.length && (0, sm.jsx)("div", {
+          }), !vD && ID.length < sD.length && (0, HD.jsx)("div", {
             className: "CreatorPayoutSalesFoot",
-            children: (0, sm.jsxs)("button", {
+            children: (0, HD.jsxs)("button", {
               type: "button",
               className: "StudioMonetiseLink StudioMonetiseArrowLink",
               onClick: () => {
-                Ym(!0)
+                nD(!0)
               },
-              children: [Xm("creatorPayout:showMore", {
-                count: cm.length - Km.length
-              }), (0, sm.jsx)(nm.d, {
+              children: [mD("creatorPayout:showMore", {
+                count: sD.length - ID.length
+              }), (0, HD.jsx)(TD.e, {
                 name: "angle-down"
               })]
             })
@@ -1173,545 +1173,545 @@ export const modules = {
         })]
       })
     }
-    const xQ = {
+    const Da = {
       rolledOver: "CreatorPayoutSwatch CreatorPayoutSwatchRolledOver",
       gems: "CreatorPayoutSwatch CreatorPayoutSwatchGems",
       cores: "CreatorPayoutSwatch CreatorPayoutSwatchCores"
     };
 
-    function QQ(mm) {
+    function Ea(DD) {
       let {
-        part: xm
-      } = mm;
-      return (0, sm.jsx)("span", {
-        className: xQ[xm]
+        part: ED
+      } = DD;
+      return (0, HD.jsx)("span", {
+        className: Da[ED]
       })
     }
-    var aQ = Qm(1955);
-    const XQ = 4,
-      OQ = {
+    var aa = aD(2032);
+    const ca = 4,
+      ma = {
         visible: 7,
         fading: 2
       },
-      nQ = {
+      ka = {
         visible: 3,
         fading: 1
       },
-      gQ = 992;
+      Ta = 992;
 
-    function YQ(mm, xm) {
-      return (0, cm.o)(mm, xm) || (0, cm.k)(mm, xm) && mm < gQ
+    function va(DD, ED) {
+      return (0, sD.h)(DD, ED) || (0, sD.f)(DD, ED) && DD < Ta
     }
-    const vQ = (0, am.memo)((function(mm) {
+    const na = (0, cD.memo)((function(DD) {
       let {
-        usd: xm,
-        barSuperGems: Qm,
-        state: Xm,
-        leftPercent: gm,
-        distance: Ym
-      } = mm;
+        usd: ED,
+        barSuperGems: aD,
+        state: mD,
+        leftPercent: vD,
+        distance: nD
+      } = DD;
       const {
-        t: cm
-      } = (0, Om.A)(), Km = (0, am.useRef)(null), ym = "next" === Xm;
-      return (0, aQ.c)(Km, ym), (0, sm.jsxs)("li", {
-        ref: Km,
-        className: bx()("CreatorPayoutTrackMilestone", `CreatorPayoutTrackMilestone_${Xm}`, Ym > 0 && `CreatorPayoutTrackMilestone_far${Ym}`),
+        t: sD
+      } = (0, kD.H)(), ID = (0, cD.useRef)(null), uD = "next" === mD;
+      return (0, aa.b)(ID, uD), (0, HD.jsxs)("li", {
+        ref: ID,
+        className: CE()("CreatorPayoutTrackMilestone", `CreatorPayoutTrackMilestone_${mD}`, nD > 0 && `CreatorPayoutTrackMilestone_far${nD}`),
         style: {
-          left: `${gm}%`
+          left: `${vD}%`
         },
-        children: [ym && (0, sm.jsx)("span", {
+        children: [uD && (0, HD.jsx)("span", {
           className: "CreatorPayoutTrackRays"
-        }), (0, sm.jsx)("span", {
+        }), (0, HD.jsx)("span", {
           className: "CreatorPayoutTrackUsd",
-          children: cm("creatorPayout:usd", {
-            amount: Mx(xm)
+          children: sD("creatorPayout:usd", {
+            amount: zE(ED)
           })
-        }), (0, sm.jsx)("span", {
+        }), (0, HD.jsx)("span", {
           className: "CreatorPayoutTrackMarker",
-          children: "reached" === Xm && (0, sm.jsx)(nm.d, {
+          children: "reached" === mD && (0, HD.jsx)(TD.e, {
             name: "check"
           })
-        }), (0, sm.jsxs)("span", {
+        }), (0, HD.jsxs)("span", {
           className: "CreatorPayoutTrackGems",
-          children: [(0, sm.jsx)(ux.l, {}), (0, Bx.d)(Qm)]
+          children: [(0, HD.jsx)(VE.g, {}), (0, LE.b)(aD)]
         })]
       })
     }));
 
-    function cQ(mm) {
+    function sa(DD) {
       let {
-        track: xm
-      } = mm;
+        track: ED
+      } = DD;
       const {
-        t: Qm
-      } = (0, Om.A)(), {
-        milestones: am,
-        fill: Xm,
-        filled: gm,
-        startUsd: Ym,
-        fadeFrom: cm,
-        nextUsd: Km
-      } = xm, ym = am.length, em = {
-        transform: `translateX(${0===gm?"-100%":`max(${100*(gm-1)}%, -100% + ${XQ}px)`})`
+        t: aD
+      } = (0, kD.H)(), {
+        milestones: cD,
+        fill: mD,
+        filled: vD,
+        startUsd: nD,
+        fadeFrom: sD,
+        nextUsd: ID
+      } = ED, uD = cD.length, yD = {
+        transform: `translateX(${0===vD?"-100%":`max(${100*(vD-1)}%, -100% + ${ca}px)`})`
       };
-      return (0, sm.jsx)("div", {
+      return (0, HD.jsx)("div", {
         className: "CreatorPayoutTrack",
-        children: (0, sm.jsxs)("div", {
+        children: (0, HD.jsxs)("div", {
           className: "CreatorPayoutTrackRoad",
-          children: [gm > 0 && (0, sm.jsx)("div", {
+          children: [vD > 0 && (0, HD.jsx)("div", {
             className: "CreatorPayoutTrackGlow",
             style: {
-              width: `max(${100*gm}%, ${XQ}px)`
+              width: `max(${100*vD}%, ${ca}px)`
             }
-          }), (0, sm.jsx)("div", {
+          }), (0, HD.jsx)("div", {
             className: "CreatorPayoutTrackBar",
             role: "progressbar",
-            "aria-label": Qm("creatorPayout:title"),
+            "aria-label": aD("creatorPayout:title"),
             "aria-valuemin": 0,
             "aria-valuemax": 100,
-            "aria-valuenow": Math.round(100 * gm),
-            "aria-valuetext": Qm("creatorPayout:progressNext", {
-              amount: Km.toLocaleString()
+            "aria-valuenow": Math.round(100 * vD),
+            "aria-valuetext": aD("creatorPayout:progressNext", {
+              amount: ID.toLocaleString()
             }),
-            children: (0, sm.jsxs)("div", {
+            children: (0, HD.jsxs)("div", {
               className: "CreatorPayoutTrackFill",
-              style: em,
-              children: [Xm.rolledOver > 0 && (0, sm.jsx)("span", {
+              style: yD,
+              children: [mD.rolledOver > 0 && (0, HD.jsx)("span", {
                 className: "CreatorPayoutFillRolledOver",
                 style: {
-                  width: 100 * Xm.rolledOver + "%"
+                  width: 100 * mD.rolledOver + "%"
                 }
-              }), Xm.memberCores > 0 && (0, sm.jsx)("span", {
+              }), mD.memberCores > 0 && (0, HD.jsx)("span", {
                 className: "CreatorPayoutFillCores",
                 style: {
-                  width: 100 * Xm.memberCores + "%"
+                  width: 100 * mD.memberCores + "%"
                 }
-              }), Xm.superGems > 0 && (0, sm.jsx)("span", {
+              }), mD.superGems > 0 && (0, HD.jsx)("span", {
                 className: "CreatorPayoutFillGems",
                 style: {
-                  width: 100 * Xm.superGems + "%"
+                  width: 100 * mD.superGems + "%"
                 }
               })]
             })
-          }), (0, sm.jsx)("div", {
+          }), (0, HD.jsx)("div", {
             className: "CreatorPayoutTrackRunner",
-            style: em,
-            children: (0, sm.jsx)("span", {
+            style: yD,
+            children: (0, HD.jsx)("span", {
               className: "CreatorPayoutTrackTraveller",
-              children: (0, sm.jsx)(nm.d, {
+              children: (0, HD.jsx)(TD.e, {
                 name: "person-running"
               })
             })
-          }), (0, sm.jsxs)("ol", {
+          }), (0, HD.jsxs)("ol", {
             className: "CreatorPayoutTrackMilestones",
-            children: [(0, sm.jsx)("li", {
-              className: bx()("CreatorPayoutTrackMilestone CreatorPayoutTrackMilestone_start", {
-                CreatorPayoutTrackMilestone_reached: Ym > 0
+            children: [(0, HD.jsx)("li", {
+              className: CE()("CreatorPayoutTrackMilestone CreatorPayoutTrackMilestone_start", {
+                CreatorPayoutTrackMilestone_reached: nD > 0
               }),
-              children: (0, sm.jsx)("span", {
+              children: (0, HD.jsx)("span", {
                 className: "CreatorPayoutTrackUsd",
-                children: Qm("creatorPayout:usd", {
-                  amount: Mx(Ym)
+                children: aD("creatorPayout:usd", {
+                  amount: zE(nD)
                 })
               })
-            }), am.map(((mm, xm) => {
+            }), cD.map(((DD, ED) => {
               let {
-                usd: Qm,
-                barSuperGems: am,
-                state: Xm,
-                distance: Om
-              } = mm;
-              return (0, sm.jsx)(vQ, {
-                usd: Qm,
-                barSuperGems: am,
-                state: Xm,
-                distance: Om,
-                leftPercent: (xm + 1) / ym * 100
-              }, Qm)
+                usd: aD,
+                barSuperGems: cD,
+                state: mD,
+                distance: kD
+              } = DD;
+              return (0, HD.jsx)(na, {
+                usd: aD,
+                barSuperGems: cD,
+                state: mD,
+                distance: kD,
+                leftPercent: (ED + 1) / uD * 100
+              }, aD)
             }))]
-          }), (0, sm.jsx)("div", {
+          }), (0, HD.jsx)("div", {
             className: "CreatorPayoutTrackFade",
             style: {
-              left: 100 * cm + "%"
+              left: 100 * sD + "%"
             }
           })]
         })
       })
     }
 
-    function KQ(mm) {
+    function Ia(DD) {
       let {
-        progress: xm,
-        joined: Qm
-      } = mm;
+        progress: ED,
+        joined: aD
+      } = DD;
       const {
-        t: am
-      } = (0, Om.A)(), Xm = lx(xm, (0, ym.k)(YQ) ? nQ : OQ), {
-        fill: gm,
-        unlockedUsd: cm
-      } = Xm;
-      return (0, sm.jsxs)(sm.Fragment, {
-        children: [(0, sm.jsx)(cQ, {
-          track: Xm
-        }), Qm && (0, sm.jsxs)("div", {
+        t: cD
+      } = (0, kD.H)(), mD = iE(ED, (0, uD.k)(va) ? ka : ma), {
+        fill: vD,
+        unlockedUsd: sD
+      } = mD;
+      return (0, HD.jsxs)(HD.Fragment, {
+        children: [(0, HD.jsx)(sa, {
+          track: mD
+        }), aD && (0, HD.jsxs)("div", {
           className: "CreatorPayoutFoot",
-          children: [(0, sm.jsxs)("span", {
+          children: [(0, HD.jsxs)("span", {
             className: "CreatorPayoutLegend",
-            children: [gm.rolledOver > 0 && (0, sm.jsxs)("span", {
+            children: [vD.rolledOver > 0 && (0, HD.jsxs)("span", {
               className: "CreatorPayoutLegendItem",
-              children: [(0, sm.jsx)(QQ, {
+              children: [(0, HD.jsx)(Ea, {
                 part: "rolledOver"
-              }), am("creatorPayout:legendRolledOver")]
-            }), (0, sm.jsxs)("span", {
+              }), cD("creatorPayout:legendRolledOver")]
+            }), (0, HD.jsxs)("span", {
               className: "CreatorPayoutLegendItem",
-              children: [(0, sm.jsx)(QQ, {
+              children: [(0, HD.jsx)(Ea, {
                 part: "gems"
-              }), am(1 === xm.superGems ? "creatorPayout:legendGems_one" : "creatorPayout:legendGems_other", {
-                amount: xm.superGems.toLocaleString()
+              }), cD(1 === ED.superGems ? "creatorPayout:legendGems_one" : "creatorPayout:legendGems_other", {
+                amount: ED.superGems.toLocaleString()
               })]
-            }), (0, sm.jsxs)("span", {
+            }), (0, HD.jsxs)("span", {
               className: "CreatorPayoutLegendItem",
-              children: [(0, sm.jsx)(QQ, {
+              children: [(0, HD.jsx)(Ea, {
                 part: "cores"
-              }), am(1 === xm.memberCoreDays ? "creatorPayout:legendCores_one" : "creatorPayout:legendCores_other", {
-                amount: xm.memberCoreDays.toLocaleString()
+              }), cD(1 === ED.memberCoreDays ? "creatorPayout:legendCores_one" : "creatorPayout:legendCores_other", {
+                amount: ED.memberCoreDays.toLocaleString()
               })]
             })]
-          }), (0, sm.jsxs)("div", {
+          }), (0, HD.jsxs)("div", {
             className: "CreatorPayoutWithdraw",
-            children: [(0, sm.jsxs)(Ym.l, {
+            children: [(0, HD.jsxs)(nD.m, {
               className: "CreatorPayoutWithdrawButton",
               disabled: !0,
-              children: [(0, sm.jsx)(nm.d, {
+              children: [(0, HD.jsx)(TD.e, {
                 name: "lock"
-              }), cm > 0 ? am("creatorPayout:withdrawAmount", {
-                amount: cm.toLocaleString()
-              }) : am("creatorPayout:withdraw")]
-            }), (0, sm.jsxs)("span", {
+              }), sD > 0 ? cD("creatorPayout:withdrawAmount", {
+                amount: sD.toLocaleString()
+              }) : cD("creatorPayout:withdraw")]
+            }), (0, HD.jsxs)("span", {
               className: "CreatorPayoutWithdrawNote",
-              children: [(0, sm.jsx)(nm.d, {
+              children: [(0, HD.jsx)(TD.e, {
                 name: "calendar"
-              }), am("creatorPayout:withdrawNote")]
+              }), cD("creatorPayout:withdrawNote")]
             })]
           })]
         })]
       })
     }
 
-    function yQ(mm) {
+    function ua(DD) {
       let {
-        isOwn: xm,
-        joined: Qm,
-        state: am
-      } = mm;
+        isOwn: ED,
+        joined: aD,
+        state: cD
+      } = DD;
       const {
-        t: Xm
-      } = (0, Om.A)();
-      let Ym = px;
-      return Qm && (Ym = "loaded" === am.status ? am.data : null), (0, sm.jsxs)(Sm.e, {
+        t: mD
+      } = (0, kD.H)();
+      let nD = xE;
+      return aD && (nD = "loaded" === cD.status ? cD.data : null), (0, HD.jsxs)(ND.c, {
         level: 2,
         surface: "panel",
         as: "section",
         className: "StudioMonetiseSection StudioMonetisePayout",
-        children: [(0, sm.jsxs)("div", {
+        children: [(0, HD.jsxs)("div", {
           className: "CreatorPayoutTitleRow",
-          children: [(0, sm.jsxs)("h2", {
+          children: [(0, HD.jsxs)("h2", {
             className: "StudioMonetiseSectionTitle",
-            children: [(0, sm.jsx)(nm.d, {
+            children: [(0, HD.jsx)(TD.e, {
               name: "coins"
-            }), Xm(xm ? "creatorPayout:title" : "creatorPayout:titleDev")]
-          }), (0, sm.jsx)(rx, {})]
-        }), (0, sm.jsx)("p", {
+            }), mD(ED ? "creatorPayout:title" : "creatorPayout:titleDev")]
+          }), (0, HD.jsx)(tE, {})]
+        }), (0, HD.jsx)("p", {
           className: "StudioMonetiseSectionIntro",
-          children: Xm(Qm ? "creatorPayout:intro" : "creatorPayout:introNotYet")
-        }), Qm && "loading" === am.status && (0, sm.jsx)("div", {
+          children: mD(aD ? "creatorPayout:intro" : "creatorPayout:introNotYet")
+        }), aD && "loading" === cD.status && (0, HD.jsx)("div", {
           className: "StudioPageLoader",
-          children: (0, sm.jsx)(gm.c, {})
-        }), Qm && "error" === am.status && (0, sm.jsx)("p", {
+          children: (0, HD.jsx)(vD.c, {})
+        }), aD && "error" === cD.status && (0, HD.jsx)("p", {
           className: "StudioMonetiseSectionNone",
-          children: Xm("creatorPayout:failedToLoad")
-        }), null !== Ym && (0, sm.jsxs)(sm.Fragment, {
-          children: [(0, sm.jsx)(KQ, {
-            progress: Ym,
-            joined: Qm
-          }), Qm && (0, sm.jsx)(mQ, {
-            progress: Ym,
-            isOwn: xm
+          children: mD("creatorPayout:failedToLoad")
+        }), null !== nD && (0, HD.jsxs)(HD.Fragment, {
+          children: [(0, HD.jsx)(Ia, {
+            progress: nD,
+            joined: aD
+          }), aD && (0, HD.jsx)(dE, {
+            progress: nD,
+            isOwn: ED
           })]
         })]
       })
     }
 
-    function eQ(mm) {
-      var xm;
+    function ya(DD) {
+      var ED;
       let {
         load: {
-          state: Qm,
-          loadingMore: Xm,
-          loadMore: nm,
-          onProduct: gm,
-          onDeleted: Ym
+          state: aD,
+          loadingMore: mD,
+          loadMore: TD,
+          onProduct: vD,
+          onDeleted: nD
         }
-      } = mm;
+      } = DD;
       const {
-        t: cm
-      } = (0, Om.A)(), Km = (0, zm.d)(), ym = "loaded" === Qm.status ? Qm.data : null, em = (0, am.useMemo)((() => null === ym ? [] : Hm(ym)), [ym]), Fm = (0, Cm.g)(em), bm = (0, am.useMemo)((() => ({
-        onProduct: gm,
-        onDeleted: Ym
-      })), [gm, Ym]), Vm = null !== (xm = null === ym || void 0 === ym ? void 0 : ym.cursor) && void 0 !== xm ? xm : null;
-      return (0, sm.jsx)(gx, {
+        t: sD
+      } = (0, kD.H)(), ID = (0, UD.e)(), uD = "loaded" === aD.status ? aD.data : null, yD = (0, cD.useMemo)((() => null === uD ? [] : OD(uD)), [uD]), SD = (0, gD.i)(yD), CD = (0, cD.useMemo)((() => ({
+        onProduct: vD,
+        onDeleted: nD
+      })), [vD, nD]), FD = null !== (ED = null === uD || void 0 === uD ? void 0 : uD.cursor) && void 0 !== ED ? ED : null;
+      return (0, HD.jsx)(TE, {
         icon: "shield-halved",
-        title: cm("creatorMonetise:queueTitle"),
-        failed: cm("creatorMonetise:queueFailed"),
-        empty: cm("creatorMonetise:queueEmpty"),
-        more: cm("creatorMonetise:queueMore"),
-        status: Qm.status,
-        hasGames: em.length > 0,
-        loadingMore: Xm,
-        onMore: null === Vm ? null : () => {
-          nm(Vm)
+        title: sD("creatorMonetise:queueTitle"),
+        failed: sD("creatorMonetise:queueFailed"),
+        empty: sD("creatorMonetise:queueEmpty"),
+        more: sD("creatorMonetise:queueMore"),
+        status: aD.status,
+        hasGames: yD.length > 0,
+        loadingMore: mD,
+        onMore: null === FD ? null : () => {
+          TD(FD)
         },
-        children: em.map((mm => (0, sm.jsx)(nx, {
-          game: mm,
-          ...Fm(mm.schematicId),
-          assets: Km,
-          review: bm
-        }, mm.schematicId)))
+        children: yD.map((DD => (0, HD.jsx)(kE, {
+          game: DD,
+          ...SD(DD.schematicId),
+          assets: ID,
+          review: CD
+        }, DD.schematicId)))
       })
     }
 
-    function FQ() {
+    function Sa() {
       const {
-        dbId: mm
-      } = (0, Xm.C)(), xm = (0, Dm.l)() && void 0 !== mm;
-      return (0, sm.jsx)(Dm.h.Provider, {
-        value: xm,
-        children: (0, sm.jsx)(bQ, {
-          dbId: mm
-        }, `${xm}|${mm}`)
+        dbId: DD
+      } = (0, mD.z)(), ED = (0, jD.f)() && void 0 !== DD;
+      return (0, HD.jsx)(jD.d.Provider, {
+        value: ED,
+        children: (0, HD.jsx)(Ca, {
+          dbId: DD
+        }, `${ED}|${DD}`)
       })
     }
 
-    function bQ(mm) {
+    function Ca(DD) {
       let {
-        dbId: xm
-      } = mm;
+        dbId: ED
+      } = DD;
       const {
-        t: Qm
-      } = (0, Om.A)(), Xm = (0, Dm.p)(), {
-        userContext: Pm
-      } = (0, Km.d)(), tm = (0, bm.s)(xm, {
+        t: aD
+      } = (0, kD.H)(), mD = (0, jD.j)(), {
+        userContext: eD
+      } = (0, ID.d)(), bD = (0, CD.y)(ED, {
         refresh: !0
-      }), [Jm, Am] = (0, am.useState)(!1), [Zm, km] = (0, am.useState)(!1), om = (0, am.useRef)(null), Sm = () => {
-        om.current ??= bm.e.prefetch(Pm)
+      }), [WD, wD] = (0, cD.useState)(!1), [MD, AD] = (0, cD.useState)(!1), PD = (0, cD.useRef)(null), ND = () => {
+        PD.current ??= CD.h.prefetch(eD)
       };
-      (0, am.useEffect)((() => () => {
-        var mm;
-        null === (mm = om.current) || void 0 === mm || mm.call(om)
+      (0, cD.useEffect)((() => () => {
+        var DD;
+        null === (DD = PD.current) || void 0 === DD || DD.call(PD)
       }), []);
-      const Tm = void 0 === xm,
-        rm = Tm || Xm,
-        dm = "loaded" === tm.kind ? tm.status.tab : null,
-        Gm = "loaded" === tm.kind && "monetiseOnboarding" === dm && null !== tm.status.agreement,
-        fm = "monetiseManage" === dm || "monetiseRevoked" === dm || Gm,
-        hm = "monetiseManage" === dm || "monetiseRevoked" === dm && !rm,
-        Um = (0, Vm.J)(xm, hm),
-        Nm = (0, Vm.K)(xm, fm),
-        [wm, Bm] = (0, am.useState)(null);
-      null === wm && "loading" !== Nm.status && Bm("loaded" === Nm.status && Nm.data.transactions.length > 0);
-      const pm = (0, ym.k)(cm.u),
-        lm = pm && !1 === wm,
-        Mm = pm && hm && null === wm,
-        im = Pm.playerHasRank("developer"),
-        Wm = Tm && im,
-        jm = Kx(Wm),
+      const GD = void 0 === ED,
+        tD = GD || mD,
+        KD = "loaded" === bD.kind ? bD.status.tab : null,
+        QD = "loaded" === bD.kind && "monetiseOnboarding" === KD && null !== bD.status.agreement,
+        rD = "monetiseManage" === KD || "monetiseRevoked" === KD || QD,
+        qD = "monetiseManage" === KD || "monetiseRevoked" === KD && !tD,
+        BD = (0, FD.L)(ED, qD),
+        JD = (0, FD.O)(ED, rD),
+        [RD, LD] = (0, cD.useState)(null);
+      null === RD && "loading" !== JD.status && LD("loaded" === JD.status && JD.data.transactions.length > 0);
+      const xD = (0, uD.k)(sD.k),
+        iD = xD && !1 === RD,
+        zD = xD && qD && null === RD,
+        fD = eD.playerHasRank("developer"),
+        lD = GD && fD,
+        hD = IE(lD),
         {
-          onProduct: zm
-        } = Um,
+          onProduct: UD
+        } = BD,
         {
-          onReviewed: Cm
-        } = jm,
-        Hm = function(mm, xm) {
+          onReviewed: gD
+        } = hD,
+        OD = function(DD, ED) {
           const {
-            userContext: Qm,
-            isUserContextUpdating: Xm
-          } = (0, Km.d)(), [Om, nm] = (0, Lm.g)((async () => {
-            const mm = await (0, Vm.t)(Qm, null);
+            userContext: aD,
+            isUserContextUpdating: mD
+          } = (0, ID.d)(), [kD, TD] = (0, pD.f)((async () => {
+            const DD = await (0, FD.w)(aD, null);
             return {
-              ...mm,
-              games: Rm([], mm.items)
+              ...DD,
+              games: ZD([], DD.items)
             }
-          }), [Qm], mm && !Xm, "Failed to load the creator product review queue", {
+          }), [aD], DD && !mD, "Failed to load the creator product review queue", {
             keepOnReload: () => !0
-          }), [gm, Ym] = vx("creatorMonetise:queueFailed");
+          }), [vD, nD] = nE("creatorMonetise:queueFailed");
           return {
-            state: Om,
-            loadingMore: gm,
-            loadMore: mm => {
-              Ym((0, Vm.t)(Qm, mm).then((mm => {
-                nm((xm => ({
-                  items: [...xm.items, ...mm.items],
-                  cursor: mm.cursor,
-                  games: Rm(xm.games, mm.items)
+            state: kD,
+            loadingMore: vD,
+            loadMore: DD => {
+              nD((0, FD.w)(aD, DD).then((DD => {
+                TD((ED => ({
+                  items: [...ED.items, ...DD.items],
+                  cursor: DD.cursor,
+                  games: ZD(ED.games, DD.items)
                 })))
               })))
             },
-            onProduct: (0, am.useCallback)((mm => {
-              nm((xm => {
-                const Qm = xm.items.flatMap((xm => xm.product.schematicId !== mm.schematicId || xm.product.sku !== mm.sku ? [xm] : (0, Em.h)(mm) ? [{
-                  ...xm,
-                  product: mm
+            onProduct: (0, cD.useCallback)((DD => {
+              TD((ED => {
+                const aD = ED.items.flatMap((ED => ED.product.schematicId !== DD.schematicId || ED.product.sku !== DD.sku ? [ED] : (0, oD.h)(DD) ? [{
+                  ...ED,
+                  product: DD
                 }] : []));
                 return {
-                  ...xm,
-                  items: Qm
+                  ...ED,
+                  items: aD
                 }
-              })), xm(mm)
-            }), [nm, xm]),
-            onDeleted: (0, am.useCallback)((mm => {
-              nm((xm => {
-                const Qm = xm.items.filter((xm => xm.product.schematicId !== mm.schematicId || xm.product.sku !== mm.sku));
+              })), ED(DD)
+            }), [TD, ED]),
+            onDeleted: (0, cD.useCallback)((DD => {
+              TD((ED => {
+                const aD = ED.items.filter((ED => ED.product.schematicId !== DD.schematicId || ED.product.sku !== DD.sku));
                 return {
-                  ...xm,
-                  items: Qm
+                  ...ED,
+                  items: aD
                 }
               }))
-            }), [nm])
+            }), [TD])
           }
-        }(Wm, (0, am.useCallback)((mm => {
-          zm(mm), Cm()
-        }), [zm, Cm])),
-        [mx, xx] = (0, am.useState)(!1);
-      !mx && "loaded" === Hm.state.status && Hm.state.data.games.length > 0 && xx(!0);
-      const Qx = (0, sm.jsxs)(sm.Fragment, {
-        children: [Xm && void 0 !== xm && (0, sm.jsx)(Dm.d, {
-          name: "loaded" === tm.kind ? tm.status.name : null,
-          exitTo: (0, um.c)(xm)
-        }), !rm && im && (0, sm.jsx)(Dm.j, {
-          to: (0, um.c)(xm, !0)
+        }(lD, (0, cD.useCallback)((DD => {
+          UD(DD), gD()
+        }), [UD, gD])),
+        [dD, DE] = (0, cD.useState)(!1);
+      !dD && "loaded" === OD.state.status && OD.state.data.games.length > 0 && DE(!0);
+      const EE = (0, HD.jsxs)(HD.Fragment, {
+        children: [mD && void 0 !== ED && (0, HD.jsx)(jD.b, {
+          name: "loaded" === bD.kind ? bD.status.name : null,
+          exitTo: (0, VD.e)(ED)
+        }), !tD && fD && (0, HD.jsx)(jD.e, {
+          to: (0, VD.e)(ED, !0)
         })]
       });
-      if ("loading" === tm.kind || Wm && "loading" === Hm.state.status || Mm) return (0, sm.jsxs)("div", {
+      if ("loading" === bD.kind || lD && "loading" === OD.state.status || zD) return (0, HD.jsxs)("div", {
         className: "StudioPage",
-        children: [Qx, (0, sm.jsx)("div", {
+        children: [EE, (0, HD.jsx)("div", {
           className: "StudioPageLoader AnimFadeIn",
-          children: (0, sm.jsx)(gm.c, {})
+          children: (0, HD.jsx)(vD.c, {})
         })]
       });
-      if ("error" === tm.kind) return (0, sm.jsxs)("div", {
+      if ("error" === bD.kind) return (0, HD.jsxs)("div", {
         className: "StudioPage",
-        children: [Qx, (0, sm.jsx)("div", {
+        children: [EE, (0, HD.jsx)("div", {
           className: "StudioPageMessage AnimFadeIn",
-          children: Qm("creatorMonetise:failedToLoad")
+          children: aD("creatorMonetise:failedToLoad")
         })]
       });
       const {
-        status: ax
-      } = tm, Xx = rm && "monetiseManage" === ax.tab ? ax.agreement : null, Ox = {
-        onPointerEnter: Sm,
-        onPointerDown: Sm,
+        status: aE
+      } = bD, cE = tD && "monetiseManage" === aE.tab ? aE.agreement : null, mE = {
+        onPointerEnter: ND,
+        onPointerDown: ND,
         onClick: () => {
-          Sm(), om.current = null, km(!0)
+          ND(), PD.current = null, AD(!0)
         }
-      }, nx = (0, sm.jsxs)(sm.Fragment, {
-        children: [(0, sm.jsx)(nm.d, {
+      }, kE = (0, HD.jsxs)(HD.Fragment, {
+        children: [(0, HD.jsx)(TD.e, {
           name: "file-lines"
-        }), Qm("creatorMonetise:agreementTitle")]
-      }), gx = (0, sm.jsx)(eQ, {
-        load: Hm
-      }), Yx = hm && (0, sm.jsx)(qm, {
-        owner: rm ? null : ax,
-        justAccepted: Tm && Jm,
-        state: Um.state
+        }), aD("creatorMonetise:agreementTitle")]
+      }), TE = (0, HD.jsx)(ya, {
+        load: OD
+      }), vE = qD && (0, HD.jsx)(YD, {
+        owner: tD ? null : aE,
+        justAccepted: GD && WD,
+        state: BD.state
       });
-      return (0, sm.jsxs)("div", {
+      return (0, HD.jsxs)("div", {
         className: "StudioPage StudioMonetise AnimFadeIn",
-        children: [Qx, hm && (0, sm.jsxs)("div", {
+        children: [EE, qD && (0, HD.jsxs)("div", {
           className: "StudioPageHeader",
-          children: [(0, sm.jsx)("h1", {
+          children: [(0, HD.jsx)("h1", {
             className: "StudioPageTitle",
-            children: rm ? Qm("creatorMonetise:tab") : (0, bm.n)(Qm, ax)
-          }), Xx && !Xm && (0, sm.jsx)(Ym.g, {
-            ...Ox,
-            children: nx
-          }), Xx && Xm && (0, sm.jsxs)("div", {
+            children: tD ? aD("creatorMonetise:tab") : (0, CD.s)(aD, aE)
+          }), cE && !mD && (0, HD.jsx)(nD.i, {
+            ...mE,
+            children: kE
+          }), cE && mD && (0, HD.jsxs)("div", {
             className: "CreatorViewAgreement",
-            children: [(0, sm.jsx)(Ym.g, {
+            children: [(0, HD.jsx)(nD.i, {
               disabled: !0,
-              children: nx
-            }), (0, sm.jsx)("span", {
+              children: kE
+            }), (0, HD.jsx)("span", {
               className: "CreatorViewNote",
-              children: Qm("creatorMonetise:viewAgreementOff")
+              children: aD("creatorMonetise:viewAgreementOff")
             })]
           })]
-        }), Wm && (0, sm.jsx)(Im, {}), Wm && mx && gx, "monetiseOnboarding" === ax.tab && (0, sm.jsx)(kx, {
-          status: ax,
-          isOwn: rm,
+        }), lD && (0, HD.jsx)(XD, {}), lD && dD && TE, "monetiseOnboarding" === aE.tab && (0, HD.jsx)(AE, {
+          status: aE,
+          isOwn: tD,
           onAccepted: () => {
-            Am(!0)
+            wD(!0)
           }
-        }), "monetiseRevoked" === ax.tab && rm && (0, sm.jsx)(Fm.d, {
-          status: ax
-        }), lm && Yx, (fm || "monetiseOnboarding" === ax.tab && rm) && (0, sm.jsx)(yQ, {
-          isOwn: rm,
-          joined: fm,
-          state: Nm
-        }), !lm && Yx, Wm && !mx && gx, Wm && (0, sm.jsx)(ex, {
-          load: jm
-        }), Zm && Xx && (0, sm.jsx)(em.b, {
+        }), "monetiseRevoked" === aE.tab && tD && (0, HD.jsx)(SD.d, {
+          status: aE
+        }), iD && vE, (rD || "monetiseOnboarding" === aE.tab && tD) && (0, HD.jsx)(ua, {
+          isOwn: tD,
+          joined: rD,
+          state: JD
+        }), !iD && vE, lD && !dD && TE, lD && (0, HD.jsx)(yE, {
+          load: hD
+        }), MD && cE && (0, HD.jsx)(yD.c, {
           close: () => {
-            km(!1)
+            AD(!1)
           },
           mode: {
             kind: "read",
-            accepted: Xx
+            accepted: cE
           }
         })]
       })
     }
   },
-  8695: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      e: () => Ym
+  8743: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => nD
     });
-    var am = Qm(54),
-      Xm = Qm(1349),
-      Om = Qm.n(Xm),
-      nm = Qm(2325),
-      gm = Qm(1375);
+    var cD = aD(70),
+      mD = aD(1399),
+      kD = aD.n(mD),
+      TD = aD(2371),
+      vD = aD(1435);
 
-    function Ym(mm) {
+    function nD(DD) {
       let {
-        children: xm,
-        className: Qm,
-        padDefaultFocus: Xm = !1,
-        onScrolledToEnd: Ym
-      } = mm;
-      const cm = (0, am.useRef)(null),
+        children: ED,
+        className: aD,
+        padDefaultFocus: mD = !1,
+        onScrolledToEnd: nD
+      } = DD;
+      const sD = (0, cD.useRef)(null),
         {
-          after: Km
-        } = (0, nm.i)(cm, "y");
-      return (0, am.useEffect)((() => {
-        Km || null === Ym || void 0 === Ym || Ym()
-      }), [Km, Ym]), (0, gm.jsx)("div", {
-        ref: cm,
-        className: Om()("ScrollToEndText", Qm, {
-          ScrollToEndTextMoreBelow: Km
+          after: ID
+        } = (0, TD.j)(sD, "y");
+      return (0, cD.useEffect)((() => {
+        ID || null === nD || void 0 === nD || nD()
+      }), [ID, nD]), (0, vD.jsx)("div", {
+        ref: sD,
+        className: kD()("ScrollToEndText", aD, {
+          ScrollToEndTextMoreBelow: ID
         }),
         tabIndex: 0,
         "data-pad-focusable": !0,
         "data-click-sound": "off",
-        "data-pad-default-focus": Xm || void 0,
-        children: xm
+        "data-pad-default-focus": mD || void 0,
+        children: ED
       })
     }
   },
-  10667: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => Xm,
-      f: () => nm
+  10724: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => mD,
+      f: () => TD
     });
-    const am = [{
+    const cD = [{
       threshold: 10n ** 180n,
       suffix: "NoQig"
     }, {
@@ -1893,166 +1893,166 @@ export const modules = {
       suffix: "K"
     }];
 
-    function Xm(mm) {
-      let xm, Qm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
-      if ("number" === typeof mm) {
-        if (!Number.isFinite(mm)) return "0";
-        if (Math.abs(mm) < 100) {
-          const xm = mm < 0 ? "-" : "",
-            Qm = Math.abs(mm);
-          return Qm >= 10 ? `${xm}${Qm.toFixed(1).replace(/\.0$/,"")}` : `${xm}${Qm.toFixed(2).replace(/\.?0+$/,"")}`
+    function mD(DD) {
+      let ED, aD = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
+      if ("number" === typeof DD) {
+        if (!Number.isFinite(DD)) return "0";
+        if (Math.abs(DD) < 100) {
+          const ED = DD < 0 ? "-" : "",
+            aD = Math.abs(DD);
+          return aD >= 10 ? `${ED}${aD.toFixed(1).replace(/\.0$/,"")}` : `${ED}${aD.toFixed(2).replace(/\.?0+$/,"")}`
         }
-        xm = BigInt(Math.floor(mm))
-      } else xm = mm;
-      const Xm = xm < 0n ? -xm : xm,
-        Om = xm < 0n ? "-" : "",
-        nm = Xm.toString();
-      if (nm.length <= Qm) return `${Om}${nm}`;
-      const gm = 3 * Math.floor((nm.length - 1) / 3);
-      if (gm < 3) return `${Om}${nm}`;
-      if (gm > 3 * am.length) {
-        const mm = nm[0],
-          xm = nm.slice(1, 3).replace(/0+$/, "");
-        return `${Om}${xm?`${mm}.${xm}`:mm}e${nm.length-1}`
+        ED = BigInt(Math.floor(DD))
+      } else ED = DD;
+      const mD = ED < 0n ? -ED : ED,
+        kD = ED < 0n ? "-" : "",
+        TD = mD.toString();
+      if (TD.length <= aD) return `${kD}${TD}`;
+      const vD = 3 * Math.floor((TD.length - 1) / 3);
+      if (vD < 3) return `${kD}${TD}`;
+      if (vD > 3 * cD.length) {
+        const DD = TD[0],
+          ED = TD.slice(1, 3).replace(/0+$/, "");
+        return `${kD}${ED?`${DD}.${ED}`:DD}e${TD.length-1}`
       }
       const {
-        threshold: Ym,
-        suffix: cm
-      } = am[am.length - gm / 3], Km = Xm / Ym, ym = Number(1000n * (Xm % Ym) / Ym), em = Number(Km) + ym / 1e3;
-      let Fm;
-      return Fm = em >= 100 ? Math.floor(em).toString() : em >= 10 ? em.toFixed(1).replace(/\.0$/, "") : em.toFixed(2).replace(/\.?0+$/, ""), `${Om}${Fm}${cm}`
+        threshold: nD,
+        suffix: sD
+      } = cD[cD.length - vD / 3], ID = mD / nD, uD = Number(1000n * (mD % nD) / nD), yD = Number(ID) + uD / 1e3;
+      let SD;
+      return SD = yD >= 100 ? Math.floor(yD).toString() : yD >= 10 ? yD.toFixed(1).replace(/\.0$/, "") : yD.toFixed(2).replace(/\.?0+$/, ""), `${kD}${SD}${sD}`
     }
-    const Om = am.map((mm => {
+    const kD = cD.map((DD => {
       let {
-        threshold: xm,
-        suffix: Qm
-      } = mm;
+        threshold: ED,
+        suffix: aD
+      } = DD;
       return {
-        threshold: Number(xm),
-        suffix: Qm
+        threshold: Number(ED),
+        suffix: aD
       }
-    })).filter((mm => {
+    })).filter((DD => {
       let {
-        threshold: xm
-      } = mm;
-      return Number.isFinite(xm)
+        threshold: ED
+      } = DD;
+      return Number.isFinite(ED)
     }));
 
-    function nm(mm) {
-      const xm = Math.abs(mm),
-        Qm = mm < 0 ? "-" : "";
+    function TD(DD) {
+      const ED = Math.abs(DD),
+        aD = DD < 0 ? "-" : "";
       for (const {
-          threshold: am,
-          suffix: Xm
+          threshold: cD,
+          suffix: mD
         }
-        of Om)
-        if (xm >= am) {
-          const mm = xm / am;
-          if (mm >= 1e3) return `${Qm}${xm.toExponential(2).replace("e+","e")}`;
-          let Om;
-          return Om = mm >= 100 ? Math.floor(mm).toString() : mm >= 10 ? mm.toFixed(1).replace(/\.0$/, "") : mm.toFixed(2).replace(/\.?0+$/, ""), `${Qm}${Om}${Xm}`
-        } return `${Qm}${xm}`
+        of kD)
+        if (ED >= cD) {
+          const DD = ED / cD;
+          if (DD >= 1e3) return `${aD}${ED.toExponential(2).replace("e+","e")}`;
+          let kD;
+          return kD = DD >= 100 ? Math.floor(DD).toString() : DD >= 10 ? DD.toFixed(1).replace(/\.0$/, "") : DD.toFixed(2).replace(/\.?0+$/, ""), `${aD}${kD}${mD}`
+        } return `${aD}${ED}`
     }
   },
-  10163: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      B: () => Zm,
-      F: () => Dm,
-      G: () => tm,
-      J: () => Am,
-      K: () => Pm,
-      N: () => ym,
-      P: () => cm,
-      R: () => Fm,
-      e: () => bm,
-      f: () => gm,
-      h: () => nm,
-      j: () => Vm,
-      n: () => em,
-      p: () => Km,
-      s: () => Om,
-      w: () => Xm,
-      x: () => Jm
+  10271: (DD, ED, aD) => {
+    aD.d(ED, {
+      B: () => bD,
+      C: () => wD,
+      G: () => eD,
+      H: () => uD,
+      J: () => sD,
+      N: () => SD,
+      d: () => CD,
+      e: () => vD,
+      g: () => TD,
+      j: () => FD,
+      n: () => yD,
+      p: () => ID,
+      q: () => kD,
+      r: () => mD,
+      t: () => WD,
+      u: () => MD,
+      y: () => jD
     });
-    var am = Qm(8612);
-    const Xm = 2e3,
-      Om = 2e4;
+    var cD = aD(8662);
+    const mD = 2e3,
+      kD = 2e4;
 
-    function nm(mm) {
-      return mm.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
+    function TD(DD) {
+      return DD.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
     }
 
-    function gm(mm) {
-      return mm.replace(/\$/g, "\\$")
+    function vD(DD) {
+      return DD.replace(/\$/g, "\\$")
     }
-    const Ym = /[.!?](?=\s|\*|_|$)|\n|$/g;
+    const nD = /[.!?](?=\s|\*|_|$)|\n|$/g;
 
-    function cm(mm, xm) {
-      Ym.lastIndex = xm;
-      const Qm = Ym.exec(mm);
-      return Qm.index + Qm[0].length
-    }
-
-    function Km(mm) {
-      return (0, am.x)(mm, /\s+/g, (0, am.t)(".!?")).flatMap((mm => mm.split("\n")))
+    function sD(DD, ED) {
+      nD.lastIndex = ED;
+      const aD = nD.exec(DD);
+      return aD.index + aD[0].length
     }
 
-    function ym(mm, xm) {
-      let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : xm;
-      const am = [...mm.matchAll(/[.!?](?!\d)(?=\s|$)/g)].map((mm => mm.index)),
-        Xm = am.filter((mm => mm < xm)),
-        Om = am.find((mm => mm >= Qm));
-      return [0 === Xm.length ? 0 : Xm.at(-1) + 1, void 0 === Om ? mm.length : Om + 1]
+    function ID(DD) {
+      return (0, cD.z)(DD, /\s+/g, (0, cD.t)(".!?")).flatMap((DD => DD.split("\n")))
     }
 
-    function em(mm, xm) {
-      const Qm = mm.charCodeAt(xm - 1);
-      return mm.slice(0, xm > 0 && xm < mm.length && Qm >= 55296 && Qm <= 56319 ? xm - 1 : xm)
+    function uD(DD, ED) {
+      let aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : ED;
+      const cD = [...DD.matchAll(/[.!?](?!\d)(?=\s|$)/g)].map((DD => DD.index)),
+        mD = cD.filter((DD => DD < ED)),
+        kD = cD.find((DD => DD >= aD));
+      return [0 === mD.length ? 0 : mD.at(-1) + 1, void 0 === kD ? DD.length : kD + 1]
     }
 
-    function Fm(mm, xm) {
-      return `${xm}${mm.replace(/\\/g,"\\\\").split(xm).join(`\\${xm}`)}${xm}`
+    function yD(DD, ED) {
+      const aD = DD.charCodeAt(ED - 1);
+      return DD.slice(0, ED > 0 && ED < DD.length && aD >= 55296 && aD <= 56319 ? ED - 1 : ED)
     }
 
-    function bm(mm) {
-      return mm.charAt(0).toUpperCase() + mm.slice(1)
+    function SD(DD, ED) {
+      return `${ED}${DD.replace(/\\/g,"\\\\").split(ED).join(`\\${ED}`)}${ED}`
     }
 
-    function Vm(mm) {
-      return Math.round(mm).toLocaleString("en-US")
+    function CD(DD) {
+      return DD.charAt(0).toUpperCase() + DD.slice(1)
     }
 
-    function Dm(mm) {
-      return mm.replace(/([a-z\d])([A-Z])/g, "$1 $2").toLowerCase().split(/[^a-z\d]+/).filter((mm => "" !== mm))
-    }
-    const um = 3;
-
-    function Pm(mm, xm) {
-      return Dm(mm).filter((mm => mm.length >= um && !/\d/.test(mm))).map((mm => `${mm} ${xm}`))
+    function FD(DD) {
+      return Math.round(DD).toLocaleString("en-US")
     }
 
-    function tm(mm) {
-      return mm.split(/[\s:_]+/).filter((mm => "" !== mm)).map(nm).join("[`:_\\s]+")
+    function jD(DD) {
+      return DD.replace(/([a-z\d])([A-Z])/g, "$1 $2").toLowerCase().split(/[^a-z\d]+/).filter((DD => "" !== DD))
+    }
+    const VD = 3;
+
+    function eD(DD, ED) {
+      return jD(DD).filter((DD => DD.length >= VD && !/\d/.test(DD))).map((DD => `${DD} ${ED}`))
     }
 
-    function Jm(mm) {
-      return Dm(mm.split(".").pop())
+    function bD(DD) {
+      return DD.split(/[\s:_]+/).filter((DD => "" !== DD)).map(TD).join("[`:_\\s]+")
     }
 
-    function Am(mm) {
-      return mm.replace(/([a-z0-9])([A-Z])/g, "$1 $2").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim()
+    function WD(DD) {
+      return jD(DD.split(".").pop())
     }
 
-    function Zm(mm) {
-      let xm = null;
+    function wD(DD) {
+      return DD.replace(/([a-z0-9])([A-Z])/g, "$1 $2").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim()
+    }
+
+    function MD(DD) {
+      let ED = null;
       return () => {
-        const Qm = xm ??= mm();
-        return Qm.catch((() => {
-          xm === Qm && (xm = null)
-        })), Qm
+        const aD = ED ??= DD();
+        return aD.catch((() => {
+          ED === aD && (ED = null)
+        })), aD
       }
     }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

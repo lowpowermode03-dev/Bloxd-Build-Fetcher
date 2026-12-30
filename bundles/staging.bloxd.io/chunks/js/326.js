@@ -1,68 +1,68 @@
 export const id = 326;
 export const ids = [326];
 export const modules = {
-  42543: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      PartyStripFigures: () => Jm
+  42921: (DD, ED, aD) => {
+    aD.r(ED), aD.d(ED, {
+      PartyStripFigures: () => WD
     });
-    var am = Qm(54),
-      Xm = Qm(7844),
-      Om = Qm(39832),
-      nm = Qm(42546),
-      gm = Qm(42559),
-      Ym = Qm(7838),
-      cm = Qm(41957),
-      Km = Qm(41972),
-      ym = Qm(7842);
+    var cD = aD(70),
+      mD = aD(7866),
+      kD = aD(40156),
+      TD = aD(42927),
+      vD = aD(42939),
+      nD = aD(7855),
+      sD = aD(42339),
+      ID = aD(42351),
+      uD = aD(7857);
 
-    function em(mm) {
-      return (0, cm.c)(mm)
+    function yD(DD) {
+      return (0, sD.b)(DD)
     }
-    class Fm {
-      constructor(mm, xm, Qm) {
-        this.container = mm, this.onDone = Qm, this.keys = void 0, this.shownSince = new Map, this.frame = 0, this.cancelFrame = void 0, this.timeoutIds = [], this.drawnSeen = !1, this.stopped = !1, this.Py = () => {
+    class SD {
+      constructor(DD, ED, aD) {
+        this.container = DD, this.onDone = aD, this.keys = void 0, this.shownSince = new Map, this.frame = 0, this.cancelFrame = void 0, this.timeoutIds = [], this.drawnSeen = !1, this.stopped = !1, this.My = () => {
           this.frame++;
-          let mm = !1,
-            xm = 0;
-          if (this.keys.forEach(((Qm, am) => {
-              var Xm;
-              if (void 0 !== ym.e.current().still(Qm)) return;
-              xm++;
-              const Om = function(mm, xm, Qm) {
-                const am = mm.getBoundingClientRect(),
-                  Xm = am.left + xm * am.width / Qm,
-                  Om = am.left + (xm + 1) * am.width / Qm,
-                  nm = (Xm + Om) / 2;
-                let gm = null;
-                for (const Vm of mm.querySelectorAll("canvas")) {
-                  const mm = Vm.getBoundingClientRect();
-                  "hidden" === Vm.style.visibility || 0 === mm.width || nm < mm.left || nm >= mm.right || (null === gm || Math.abs(mm.left + mm.width / 2 - nm) < Math.abs(gm.rect.left + gm.rect.width / 2 - nm)) && (gm = {
-                    canvas: Vm,
-                    rect: mm
+          let DD = !1,
+            ED = 0;
+          if (this.keys.forEach(((aD, cD) => {
+              var mD;
+              if (void 0 !== uD.f.current().still(aD)) return;
+              ED++;
+              const kD = function(DD, ED, aD) {
+                const cD = DD.getBoundingClientRect(),
+                  mD = cD.left + ED * cD.width / aD,
+                  kD = cD.left + (ED + 1) * cD.width / aD,
+                  TD = (mD + kD) / 2;
+                let vD = null;
+                for (const FD of DD.querySelectorAll("canvas")) {
+                  const DD = FD.getBoundingClientRect();
+                  "hidden" === FD.style.visibility || 0 === DD.width || TD < DD.left || TD >= DD.right || (null === vD || Math.abs(DD.left + DD.width / 2 - TD) < Math.abs(vD.rect.left + vD.rect.width / 2 - TD)) && (vD = {
+                    canvas: FD,
+                    rect: DD
                   })
                 }
-                if (null === gm) return null;
+                if (null === vD) return null;
                 const {
-                  canvas: Ym,
-                  rect: cm
-                } = gm, Km = Ym.width / cm.width, ym = Math.max(cm.top, am.top), em = Math.min(cm.bottom, am.bottom), Fm = Math.round((Math.max(cm.left, Xm) - cm.left) * Km), bm = Math.round((ym - cm.top) * Km);
+                  canvas: nD,
+                  rect: sD
+                } = vD, ID = nD.width / sD.width, uD = Math.max(sD.top, cD.top), yD = Math.min(sD.bottom, cD.bottom), SD = Math.round((Math.max(sD.left, mD) - sD.left) * ID), CD = Math.round((uD - sD.top) * ID);
                 return {
-                  canvas: Ym,
-                  x: Fm,
-                  y: bm,
-                  width: Math.round((Math.min(cm.right, Om) - cm.left) * Km) - Fm,
-                  height: Math.round((em - cm.top) * Km) - bm
+                  canvas: nD,
+                  x: SD,
+                  y: CD,
+                  width: Math.round((Math.min(sD.right, kD) - sD.left) * ID) - SD,
+                  height: Math.round((yD - sD.top) * ID) - CD
                 }
-              }(this.container, am, this.keys.length);
-              if (null === Om) return void this.shownSince.delete(am);
-              const nm = null !== (Xm = this.shownSince.get(am)) && void 0 !== Xm ? Xm : this.frame;
-              if (this.shownSince.set(am, nm), mm || this.frame - nm < 20) return;
-              mm = !0;
-              const gm = (0, Km.i)(Om);
-              null !== gm ? (ym.e.keep(Qm, gm), xm--) : this.shownSince.set(am, this.frame)
-            })), 0 === xm) return this.stop(), void this.onDone();
-          this.cancelFrame = em(this.Py)
-        }, this.keys = (0, ym.c)(xm), this.endAfter(6e4), this.cancelFrame = em(this.Py)
+              }(this.container, cD, this.keys.length);
+              if (null === kD) return void this.shownSince.delete(cD);
+              const TD = null !== (mD = this.shownSince.get(cD)) && void 0 !== mD ? mD : this.frame;
+              if (this.shownSince.set(cD, TD), DD || this.frame - TD < 20) return;
+              DD = !0;
+              const vD = (0, ID.j)(kD);
+              null !== vD ? (uD.f.keep(aD, vD), ED--) : this.shownSince.set(cD, this.frame)
+            })), 0 === ED) return this.stop(), void this.onDone();
+          this.cancelFrame = yD(this.My)
+        }, this.keys = (0, uD.d)(ED), this.endAfter(6e4), this.cancelFrame = yD(this.My)
       }
       drawn() {
         this.drawnSeen || this.stopped || (this.drawnSeen = !0, this.endAfter(1e4))
@@ -70,196 +70,196 @@ export const modules = {
       stop() {
         this.stopped = !0, this.timeoutIds.forEach(clearTimeout), this.cancelFrame()
       }
-      endAfter(mm) {
+      endAfter(DD) {
         this.timeoutIds.push(setTimeout((() => {
           this.stop(), this.onDone()
-        }), mm))
+        }), DD))
       }
     }
-    var bm = Qm(5470),
-      Vm = Qm(3771),
-      Dm = Qm(135),
-      um = Qm(5824);
+    var CD = aD(5382),
+      FD = aD(3786),
+      jD = aD(148),
+      VD = aD(5771);
 
-    function Pm(mm, xm) {
-      const [Qm, Xm] = (0, am.useState)(new Map), Om = (0, am.useRef)(mm);
-      Om.current = mm;
-      const nm = JSON.stringify(mm.map((mm => mm.name)));
-      return (0, am.useEffect)((() => {
-        const mm = Om.current.map((mm => mm.name)).filter((mm => "" !== mm));
-        if (!xm || 0 === mm.length) return;
-        const Qm = new Set,
-          am = (mm, xm) => {
-            const am = setTimeout((() => {
-              Qm.delete(am), xm()
-            }), mm);
-            Qm.add(am)
+    function eD(DD, ED) {
+      const [aD, mD] = (0, cD.useState)(new Map), kD = (0, cD.useRef)(DD);
+      kD.current = DD;
+      const TD = JSON.stringify(DD.map((DD => DD.name)));
+      return (0, cD.useEffect)((() => {
+        const DD = kD.current.map((DD => DD.name)).filter((DD => "" !== DD));
+        if (!ED || 0 === DD.length) return;
+        const aD = new Set,
+          cD = (DD, ED) => {
+            const cD = setTimeout((() => {
+              aD.delete(cD), ED()
+            }), DD);
+            aD.add(cD)
           },
-          nm = mm => {
-            am(2e4 + 2e4 * Math.random(), (() => {
-              const xm = Om.current.find((xm => xm.name === mm));
-              if (void 0 === xm) return;
-              if (document.hidden) return void nm(mm);
-              const Qm = (0, Dm.Jb)(function(mm) {
-                const xm = (0, bm.f)(mm.cosmetics.emote);
-                return xm.length > 0 ? xm : Vm.d
-              }(xm));
-              Xm((xm => new Map(xm).set(mm, Qm))), am((0, um.b)(Qm) + 250, (() => {
-                Xm((xm => {
-                  const Qm = new Map(xm);
-                  return Qm.delete(mm), Qm
-                })), nm(mm)
+          TD = DD => {
+            cD(2e4 + 2e4 * Math.random(), (() => {
+              const ED = kD.current.find((ED => ED.name === DD));
+              if (void 0 === ED) return;
+              if (document.hidden) return void TD(DD);
+              const aD = (0, jD.Wb)(function(DD) {
+                const ED = (0, CD.j)(DD.cosmetics.emote);
+                return ED.length > 0 ? ED : FD.d
+              }(ED));
+              mD((ED => new Map(ED).set(DD, aD))), cD((0, VD.e)(aD) + 250, (() => {
+                mD((ED => {
+                  const aD = new Map(ED);
+                  return aD.delete(DD), aD
+                })), TD(DD)
               }))
             }))
           };
-        for (const xm of mm) nm(xm);
+        for (const ED of DD) TD(ED);
         return () => {
-          for (const mm of Qm) clearTimeout(mm);
-          Xm(new Map)
+          for (const DD of aD) clearTimeout(DD);
+          mD(new Map)
         }
-      }), [xm, nm]), (0, am.useMemo)((() => {
-        if (0 !== Qm.size) return mm.map((mm => {
-          var xm;
-          return null !== (xm = Qm.get(mm.name)) && void 0 !== xm ? xm : null
+      }), [ED, TD]), (0, cD.useMemo)((() => {
+        if (0 !== aD.size) return DD.map((DD => {
+          var ED;
+          return null !== (ED = aD.get(DD.name)) && void 0 !== ED ? ED : null
         }))
-      }), [mm, Qm])
+      }), [DD, aD])
     }
-    var tm = Qm(1375);
-    const Jm = (0, am.memo)((function(mm) {
+    var bD = aD(1435);
+    const WD = (0, cD.memo)((function(DD) {
       let {
-        people: xm,
-        onShown: Qm,
-        onStills: cm
-      } = mm;
-      const Km = (0, am.useRef)(null),
-        ym = (0, am.useRef)(Qm);
-      ym.current = Qm;
-      const em = (0, am.useRef)(!1),
-        bm = (0, am.useRef)(null),
-        Vm = xm.map((mm => Object.entries((0, Xm.m)(mm.cosmetics)))),
-        Dm = JSON.stringify(Vm),
-        um = (0, am.useMemo)((() => {
-          const mm = Vm.map(((mm, xm) => ({
-            cosmetics: mm,
-            size: 0 === xm ? Ym.f : Ym.h,
-            nG: null,
-            animation: nm.h,
-            lift: Ym.d
+        people: ED,
+        onShown: aD,
+        onStills: sD
+      } = DD;
+      const ID = (0, cD.useRef)(null),
+        uD = (0, cD.useRef)(aD);
+      uD.current = aD;
+      const yD = (0, cD.useRef)(!1),
+        CD = (0, cD.useRef)(null),
+        FD = ED.map((DD => Object.entries((0, mD.p)(DD.cosmetics)))),
+        jD = JSON.stringify(FD),
+        VD = (0, cD.useMemo)((() => {
+          const DD = FD.map(((DD, ED) => ({
+            cosmetics: DD,
+            size: 0 === ED ? nD.d : nD.e,
+            hG: null,
+            animation: TD.j,
+            lift: nD.b
           })));
           return {
-            figures: mm,
-            shown: mm.map((() => !0)),
+            figures: DD,
+            shown: DD.map((() => !0)),
             onDrawn: () => {
-              var mm, xm;
-              em.current = !0, null === (mm = bm.current) || void 0 === mm || mm.drawn(), null === (xm = ym.current) || void 0 === xm || xm.call(ym, !0)
+              var DD, ED;
+              yD.current = !0, null === (DD = CD.current) || void 0 === DD || DD.drawn(), null === (ED = uD.current) || void 0 === ED || ED.call(uD, !0)
             }
           }
-        }), [Dm]),
-        Jm = void 0 !== cm,
-        Am = Pm(xm, !Jm),
-        Zm = (0, am.useMemo)((() => void 0 === Am ? um : {
-          ...um,
-          emotes: Am
-        }), [um, Am]);
-      return (0, gm.b)(Km, Om.d, Zm), (0, am.useEffect)((() => {
-        var mm;
-        em.current = !1, null === (mm = ym.current) || void 0 === mm || mm.call(ym, !1)
-      }), [um]), (0, am.useEffect)((() => {
-        if (!Jm) return;
-        const mm = new Fm(Km.current, xm, cm);
-        return em.current && mm.drawn(), bm.current = mm, () => {
-          mm.stop(), bm.current = null
+        }), [jD]),
+        WD = void 0 !== sD,
+        wD = eD(ED, !WD),
+        MD = (0, cD.useMemo)((() => void 0 === wD ? VD : {
+          ...VD,
+          emotes: wD
+        }), [VD, wD]);
+      return (0, vD.b)(ID, kD.h, MD), (0, cD.useEffect)((() => {
+        var DD;
+        yD.current = !1, null === (DD = uD.current) || void 0 === DD || DD.call(uD, !1)
+      }), [VD]), (0, cD.useEffect)((() => {
+        if (!WD) return;
+        const DD = new SD(ID.current, ED, sD);
+        return yD.current && DD.drawn(), CD.current = DD, () => {
+          DD.stop(), CD.current = null
         }
-      }), [Jm, Dm]), (0, tm.jsx)("div", {
+      }), [WD, jD]), (0, bD.jsx)("div", {
         className: "PartyStripFigures",
-        ref: Km
+        ref: ID
       })
     }))
   },
-  42559: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => Om
+  42939: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => kD
     });
-    var am = Qm(54),
-      Xm = Qm(6397);
+    var cD = aD(70),
+      mD = aD(6387);
 
-    function Om(mm, xm, Qm) {
-      const Om = (0, am.useRef)(null),
+    function kD(DD, ED, aD) {
+      const kD = (0, cD.useRef)(null),
         {
-          width: nm,
-          height: gm
-        } = (0, Xm.d)(mm);
-      (0, am.useEffect)((() => {
-        const Qm = xm(mm.current);
-        return Om.current = Qm, () => {
-          Qm.close(), Om.current = null
+          width: TD,
+          height: vD
+        } = (0, mD.b)(DD);
+      (0, cD.useEffect)((() => {
+        const aD = ED(DD.current);
+        return kD.current = aD, () => {
+          aD.close(), kD.current = null
         }
-      }), [mm, xm]), (0, am.useEffect)((() => {
-        nm <= 0 || gm <= 0 || Om.current.resize(nm, gm)
-      }), [nm, gm]), (0, am.useEffect)((() => {
-        Om.current.show(Qm)
-      }), [Qm])
+      }), [DD, ED]), (0, cD.useEffect)((() => {
+        TD <= 0 || vD <= 0 || kD.current.resize(TD, vD)
+      }), [TD, vD]), (0, cD.useEffect)((() => {
+        kD.current.show(aD)
+      }), [aD])
     }
   },
-  42546: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => em,
-      f: () => ym,
-      h: () => Ym
+  42927: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => yD,
+      i: () => uD,
+      j: () => nD
     });
-    var am = Qm(42556),
-      Xm = Qm(42552);
+    var cD = aD(42934),
+      mD = aD(42930);
 
-    function Om(mm, xm) {
-      let [Qm, am, Xm] = mm;
-      return [0, .5, 1].map((mm => ({
-        timeFraction: mm,
+    function kD(DD, ED) {
+      let [aD, cD, mD] = DD;
+      return [0, .5, 1].map((DD => ({
+        timeFraction: DD,
         rotation: {
-          Bm: "catmull-rom-spline",
-          point: [Qm, am, Xm + (.5 === mm ? xm : 0)]
+          LD: "catmull-rom-spline",
+          point: [aD, cD, mD + (.5 === DD ? ED : 0)]
         }
       })))
     }
 
-    function nm(mm, xm, Qm) {
+    function TD(DD, ED, aD) {
       return {
-        Um: 3200,
+        BD: 3200,
         loop: !0,
-        wm: {
+        RD: {
           Root: {
-            timeline: [0, .5, 1].map((mm => ({
-              timeFraction: mm,
+            timeline: [0, .5, 1].map((DD => ({
+              timeFraction: DD,
               position: {
-                Bm: "catmull-rom-spline",
-                point: [0, .5 === mm ? .18 : 0, 0]
+                LD: "catmull-rom-spline",
+                point: [0, .5 === DD ? .18 : 0, 0]
               }
             })))
           },
           HeadMesh: {
-            timeline: [0, .25, .75, 1].map((mm => ({
-              timeFraction: mm,
+            timeline: [0, .25, .75, 1].map((DD => ({
+              timeFraction: DD,
               rotation: {
-                Bm: "catmull-rom-spline",
-                point: [0, .25 === mm ? .12 : .75 === mm ? -.12 : 0, 0]
+                LD: "catmull-rom-spline",
+                point: [0, .25 === DD ? .12 : .75 === DD ? -.12 : 0, 0]
               }
             })))
           },
           ArmLeftMesh: {
-            timeline: Om(mm, Qm)
+            timeline: kD(DD, aD)
           },
           ArmRightMesh: {
-            timeline: Om(xm, -Qm)
+            timeline: kD(ED, -aD)
           }
         }
       }
     }
-    const gm = nm([0, 0, 0], [0, 0, 0], .07),
-      Ym = (0, Xm.e)((0, am.b)(gm), "mobIdle"),
-      cm = nm([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
-      Km = nm([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
-      ym = (0, Xm.e)((0, am.b)(cm), "gunReady"),
-      em = (0, Xm.e)((0, am.b)(Km), "gunAimed")
+    const vD = TD([0, 0, 0], [0, 0, 0], .07),
+      nD = (0, mD.d)((0, cD.b)(vD), "mobIdle"),
+      sD = TD([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      ID = TD([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      uD = (0, mD.d)((0, cD.b)(sD), "gunReady"),
+      yD = (0, mD.d)((0, cD.b)(ID), "gunAimed")
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

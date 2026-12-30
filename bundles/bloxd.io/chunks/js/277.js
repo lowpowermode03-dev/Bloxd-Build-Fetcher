@@ -1,427 +1,427 @@
 export const id = 277;
 export const ids = [277];
 export const modules = {
-  39414: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      encode: () => Nm
+  39729: (DD, ED, aD) => {
+    aD.d(ED, {
+      encode: () => JD
     });
-    var am = (mm => (mm[mm.Border = -1] = "Border", mm[mm.Data = 0] = "Data", mm[mm.Function = 1] = "Function", mm[mm.Position = 2] = "Position", mm[mm.Timing = 3] = "Timing", mm[mm.Alignment = 4] = "Alignment", mm))(am || {});
-    const Xm = [1, 0],
-      Om = [2, 3],
-      nm = [3, 2],
-      gm = {
+    var cD = (DD => (DD[DD.Border = -1] = "Border", DD[DD.Data = 0] = "Data", DD[DD.Function = 1] = "Function", DD[DD.Position = 2] = "Position", DD[DD.Timing = 3] = "Timing", DD[DD.Alignment = 4] = "Alignment", DD))(cD || {});
+    const mD = [1, 0],
+      kD = [2, 3],
+      TD = [3, 2],
+      vD = {
         L: [0, 1],
-        M: Xm,
-        Q: Om,
-        H: nm
+        M: mD,
+        Q: kD,
+        H: TD
       },
-      Ym = /^\d*$/,
-      cm = /^[A-Z0-9 $%*+./:-]*$/,
-      Km = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ $%*+-./:",
-      ym = 1,
-      em = 40,
-      Fm = [
+      nD = /^\d*$/,
+      sD = /^[A-Z0-9 $%*+./:-]*$/,
+      ID = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ $%*+-./:",
+      uD = 1,
+      yD = 40,
+      SD = [
         [-1, 7, 10, 15, 20, 26, 18, 20, 24, 30, 18, 20, 24, 26, 30, 22, 24, 28, 30, 28, 28, 28, 28, 30, 30, 26, 28, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30],
         [-1, 10, 16, 26, 18, 24, 16, 18, 22, 22, 26, 30, 22, 22, 24, 24, 28, 28, 26, 26, 26, 26, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28, 28],
         [-1, 13, 22, 18, 26, 18, 24, 18, 22, 20, 24, 28, 26, 24, 20, 30, 24, 28, 28, 26, 30, 28, 30, 30, 30, 30, 28, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30],
         [-1, 17, 28, 22, 16, 22, 28, 26, 26, 24, 28, 24, 28, 22, 24, 24, 30, 28, 28, 26, 28, 30, 24, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30, 30]
       ],
-      bm = [
+      CD = [
         [-1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 4, 4, 4, 4, 4, 6, 6, 6, 6, 7, 8, 8, 9, 9, 10, 12, 12, 12, 13, 14, 15, 16, 17, 18, 19, 19, 20, 21, 22, 24, 25],
         [-1, 1, 1, 1, 2, 2, 4, 4, 4, 5, 5, 5, 8, 9, 9, 10, 10, 11, 13, 14, 16, 17, 17, 18, 20, 21, 23, 25, 26, 28, 29, 31, 33, 35, 37, 38, 40, 43, 45, 47, 49],
         [-1, 1, 1, 2, 2, 4, 4, 6, 6, 8, 8, 8, 10, 12, 16, 12, 17, 16, 18, 21, 20, 23, 23, 25, 27, 29, 34, 34, 35, 38, 40, 43, 45, 48, 51, 53, 56, 59, 62, 65, 68],
         [-1, 1, 1, 2, 4, 4, 4, 5, 6, 8, 8, 11, 11, 16, 16, 18, 16, 19, 21, 25, 25, 25, 34, 30, 32, 35, 37, 40, 42, 45, 48, 51, 54, 57, 60, 63, 66, 70, 74, 77, 81]
       ];
-    class Vm {
-      constructor(mm, xm, Qm, am) {
-        if (this.version = mm, this.ecc = xm, mm < ym || mm > em) throw new RangeError("Version value out of range");
-        if (am < -1 || am > 7) throw new RangeError("Mask value out of range");
-        this.size = 4 * mm + 17;
-        const Xm = Array.from({
+    class FD {
+      constructor(DD, ED, aD, cD) {
+        if (this.version = DD, this.ecc = ED, DD < uD || DD > yD) throw new RangeError("Version value out of range");
+        if (cD < -1 || cD > 7) throw new RangeError("Mask value out of range");
+        this.size = 4 * DD + 17;
+        const mD = Array.from({
           length: this.size
         }).fill(!1);
-        for (let nm = 0; nm < this.size; nm++) this.modules.push(Xm.slice()), this.types.push(Xm.map((() => 0)));
+        for (let TD = 0; TD < this.size; TD++) this.modules.push(mD.slice()), this.types.push(mD.map((() => 0)));
         this.drawFunctionPatterns();
-        const Om = this.addEccAndInterleave(Qm);
-        if (this.drawCodewords(Om), -1 === am) {
-          let mm = 1e9;
-          for (let xm = 0; xm < 8; xm++) {
-            this.applyMask(xm), this.drawFormatBits(xm);
-            const Qm = this.getPenaltyScore();
-            Qm < mm && (am = xm, mm = Qm), this.applyMask(xm)
+        const kD = this.addEccAndInterleave(aD);
+        if (this.drawCodewords(kD), -1 === cD) {
+          let DD = 1e9;
+          for (let ED = 0; ED < 8; ED++) {
+            this.applyMask(ED), this.drawFormatBits(ED);
+            const aD = this.getPenaltyScore();
+            aD < DD && (cD = ED, DD = aD), this.applyMask(ED)
           }
         }
-        this.mask = am, this.applyMask(am), this.drawFormatBits(am)
+        this.mask = cD, this.applyMask(cD), this.drawFormatBits(cD)
       }
       size;
       mask;
       modules = [];
       types = [];
-      getModule(mm, xm) {
-        return mm >= 0 && mm < this.size && xm >= 0 && xm < this.size && this.modules[xm][mm]
+      getModule(DD, ED) {
+        return DD >= 0 && DD < this.size && ED >= 0 && ED < this.size && this.modules[ED][DD]
       }
       drawFunctionPatterns() {
-        for (let Qm = 0; Qm < this.size; Qm++) this.setFunctionModule(6, Qm, Qm % 2 === 0, am.Timing), this.setFunctionModule(Qm, 6, Qm % 2 === 0, am.Timing);
+        for (let aD = 0; aD < this.size; aD++) this.setFunctionModule(6, aD, aD % 2 === 0, cD.Timing), this.setFunctionModule(aD, 6, aD % 2 === 0, cD.Timing);
         this.drawFinderPattern(3, 3), this.drawFinderPattern(this.size - 4, 3), this.drawFinderPattern(3, this.size - 4);
-        const mm = this.getAlignmentPatternPositions(),
-          xm = mm.length;
-        for (let Qm = 0; Qm < xm; Qm++)
-          for (let am = 0; am < xm; am++) 0 === Qm && 0 === am || 0 === Qm && am === xm - 1 || Qm === xm - 1 && 0 === am || this.drawAlignmentPattern(mm[Qm], mm[am]);
+        const DD = this.getAlignmentPatternPositions(),
+          ED = DD.length;
+        for (let aD = 0; aD < ED; aD++)
+          for (let cD = 0; cD < ED; cD++) 0 === aD && 0 === cD || 0 === aD && cD === ED - 1 || aD === ED - 1 && 0 === cD || this.drawAlignmentPattern(DD[aD], DD[cD]);
         this.drawFormatBits(0), this.drawVersion()
       }
-      drawFormatBits(mm) {
-        const xm = this.ecc[1] << 3 | mm;
-        let Qm = xm;
-        for (let Xm = 0; Xm < 10; Xm++) Qm = Qm << 1 ^ 1335 * (Qm >>> 9);
-        const am = 21522 ^ (xm << 10 | Qm);
-        for (let Xm = 0; Xm <= 5; Xm++) this.setFunctionModule(8, Xm, um(am, Xm));
-        this.setFunctionModule(8, 7, um(am, 6)), this.setFunctionModule(8, 8, um(am, 7)), this.setFunctionModule(7, 8, um(am, 8));
-        for (let Xm = 9; Xm < 15; Xm++) this.setFunctionModule(14 - Xm, 8, um(am, Xm));
-        for (let Xm = 0; Xm < 8; Xm++) this.setFunctionModule(this.size - 1 - Xm, 8, um(am, Xm));
-        for (let Xm = 8; Xm < 15; Xm++) this.setFunctionModule(8, this.size - 15 + Xm, um(am, Xm));
+      drawFormatBits(DD) {
+        const ED = this.ecc[1] << 3 | DD;
+        let aD = ED;
+        for (let mD = 0; mD < 10; mD++) aD = aD << 1 ^ 1335 * (aD >>> 9);
+        const cD = 21522 ^ (ED << 10 | aD);
+        for (let mD = 0; mD <= 5; mD++) this.setFunctionModule(8, mD, VD(cD, mD));
+        this.setFunctionModule(8, 7, VD(cD, 6)), this.setFunctionModule(8, 8, VD(cD, 7)), this.setFunctionModule(7, 8, VD(cD, 8));
+        for (let mD = 9; mD < 15; mD++) this.setFunctionModule(14 - mD, 8, VD(cD, mD));
+        for (let mD = 0; mD < 8; mD++) this.setFunctionModule(this.size - 1 - mD, 8, VD(cD, mD));
+        for (let mD = 8; mD < 15; mD++) this.setFunctionModule(8, this.size - 15 + mD, VD(cD, mD));
         this.setFunctionModule(8, this.size - 8, !0)
       }
       drawVersion() {
         if (this.version < 7) return;
-        let mm = this.version;
-        for (let Qm = 0; Qm < 12; Qm++) mm = mm << 1 ^ 7973 * (mm >>> 11);
-        const xm = this.version << 12 | mm;
-        for (let Qm = 0; Qm < 18; Qm++) {
-          const mm = um(xm, Qm),
-            am = this.size - 11 + Qm % 3,
-            Xm = Math.floor(Qm / 3);
-          this.setFunctionModule(am, Xm, mm), this.setFunctionModule(Xm, am, mm)
+        let DD = this.version;
+        for (let aD = 0; aD < 12; aD++) DD = DD << 1 ^ 7973 * (DD >>> 11);
+        const ED = this.version << 12 | DD;
+        for (let aD = 0; aD < 18; aD++) {
+          const DD = VD(ED, aD),
+            cD = this.size - 11 + aD % 3,
+            mD = Math.floor(aD / 3);
+          this.setFunctionModule(cD, mD, DD), this.setFunctionModule(mD, cD, DD)
         }
       }
-      drawFinderPattern(mm, xm) {
-        for (let Qm = -4; Qm <= 4; Qm++)
-          for (let Xm = -4; Xm <= 4; Xm++) {
-            const Om = Math.max(Math.abs(Xm), Math.abs(Qm)),
-              nm = mm + Xm,
-              gm = xm + Qm;
-            nm >= 0 && nm < this.size && gm >= 0 && gm < this.size && this.setFunctionModule(nm, gm, 2 !== Om && 4 !== Om, am.Position)
+      drawFinderPattern(DD, ED) {
+        for (let aD = -4; aD <= 4; aD++)
+          for (let mD = -4; mD <= 4; mD++) {
+            const kD = Math.max(Math.abs(mD), Math.abs(aD)),
+              TD = DD + mD,
+              vD = ED + aD;
+            TD >= 0 && TD < this.size && vD >= 0 && vD < this.size && this.setFunctionModule(TD, vD, 2 !== kD && 4 !== kD, cD.Position)
           }
       }
-      drawAlignmentPattern(mm, xm) {
-        for (let Qm = -2; Qm <= 2; Qm++)
-          for (let Xm = -2; Xm <= 2; Xm++) this.setFunctionModule(mm + Xm, xm + Qm, 1 !== Math.max(Math.abs(Xm), Math.abs(Qm)), am.Alignment)
+      drawAlignmentPattern(DD, ED) {
+        for (let aD = -2; aD <= 2; aD++)
+          for (let mD = -2; mD <= 2; mD++) this.setFunctionModule(DD + mD, ED + aD, 1 !== Math.max(Math.abs(mD), Math.abs(aD)), cD.Alignment)
       }
-      setFunctionModule(mm, xm, Qm) {
-        let Xm = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : am.Function;
-        this.modules[xm][mm] = Qm, this.types[xm][mm] = Xm
+      setFunctionModule(DD, ED, aD) {
+        let mD = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : cD.Function;
+        this.modules[ED][DD] = aD, this.types[ED][DD] = mD
       }
-      addEccAndInterleave(mm) {
-        const xm = this.version,
-          Qm = this.ecc;
-        if (mm.length !== fm(xm, Qm)) throw new RangeError("Invalid argument");
-        const am = bm[Qm[0]][xm],
-          Xm = Fm[Qm[0]][xm],
-          Om = Math.floor(Gm(xm) / 8),
-          nm = am - Om % am,
-          gm = Math.floor(Om / am),
-          Ym = [],
-          cm = function(mm) {
-            if (mm < 1 || mm > 255) throw new RangeError("Degree out of range");
-            const xm = [];
-            for (let am = 0; am < mm - 1; am++) xm.push(0);
-            xm.push(1);
-            let Qm = 1;
-            for (let am = 0; am < mm; am++) {
-              for (let mm = 0; mm < xm.length; mm++) xm[mm] = Um(xm[mm], Qm), mm + 1 < xm.length && (xm[mm] ^= xm[mm + 1]);
-              Qm = Um(Qm, 2)
+      addEccAndInterleave(DD) {
+        const ED = this.version,
+          aD = this.ecc;
+        if (DD.length !== rD(ED, aD)) throw new RangeError("Invalid argument");
+        const cD = CD[aD[0]][ED],
+          mD = SD[aD[0]][ED],
+          kD = Math.floor(QD(ED) / 8),
+          TD = cD - kD % cD,
+          vD = Math.floor(kD / cD),
+          nD = [],
+          sD = function(DD) {
+            if (DD < 1 || DD > 255) throw new RangeError("Degree out of range");
+            const ED = [];
+            for (let cD = 0; cD < DD - 1; cD++) ED.push(0);
+            ED.push(1);
+            let aD = 1;
+            for (let cD = 0; cD < DD; cD++) {
+              for (let DD = 0; DD < ED.length; DD++) ED[DD] = BD(ED[DD], aD), DD + 1 < ED.length && (ED[DD] ^= ED[DD + 1]);
+              aD = BD(aD, 2)
             }
-            return xm
-          }(Xm);
-        for (let ym = 0, em = 0; ym < am; ym++) {
-          const xm = mm.slice(em, em + gm - Xm + (ym < nm ? 0 : 1));
-          em += xm.length;
-          const Qm = hm(xm, cm);
-          ym < nm && xm.push(0), Ym.push(xm.concat(Qm))
+            return ED
+          }(mD);
+        for (let uD = 0, yD = 0; uD < cD; uD++) {
+          const ED = DD.slice(yD, yD + vD - mD + (uD < TD ? 0 : 1));
+          yD += ED.length;
+          const aD = qD(ED, sD);
+          uD < TD && ED.push(0), nD.push(ED.concat(aD))
         }
-        const Km = [];
-        for (let ym = 0; ym < Ym[0].length; ym++) Ym.forEach(((mm, xm) => {
-          (ym !== gm - Xm || xm >= nm) && Km.push(mm[ym])
+        const ID = [];
+        for (let uD = 0; uD < nD[0].length; uD++) nD.forEach(((DD, ED) => {
+          (uD !== vD - mD || ED >= TD) && ID.push(DD[uD])
         }));
-        return Km
+        return ID
       }
-      drawCodewords(mm) {
-        if (mm.length !== Math.floor(Gm(this.version) / 8)) throw new RangeError("Invalid argument");
-        let xm = 0;
-        for (let Qm = this.size - 1; Qm >= 1; Qm -= 2) {
-          6 === Qm && (Qm = 5);
-          for (let am = 0; am < this.size; am++)
-            for (let Xm = 0; Xm < 2; Xm++) {
-              const Om = Qm - Xm,
-                nm = 0 === (Qm + 1 & 2) ? this.size - 1 - am : am;
-              !this.types[nm][Om] && xm < 8 * mm.length && (this.modules[nm][Om] = um(mm[xm >>> 3], 7 - (7 & xm)), xm++)
+      drawCodewords(DD) {
+        if (DD.length !== Math.floor(QD(this.version) / 8)) throw new RangeError("Invalid argument");
+        let ED = 0;
+        for (let aD = this.size - 1; aD >= 1; aD -= 2) {
+          6 === aD && (aD = 5);
+          for (let cD = 0; cD < this.size; cD++)
+            for (let mD = 0; mD < 2; mD++) {
+              const kD = aD - mD,
+                TD = 0 === (aD + 1 & 2) ? this.size - 1 - cD : cD;
+              !this.types[TD][kD] && ED < 8 * DD.length && (this.modules[TD][kD] = VD(DD[ED >>> 3], 7 - (7 & ED)), ED++)
             }
         }
       }
-      applyMask(mm) {
-        if (mm < 0 || mm > 7) throw new RangeError("Mask value out of range");
-        for (let xm = 0; xm < this.size; xm++)
-          for (let Qm = 0; Qm < this.size; Qm++) {
-            let am;
-            switch (mm) {
+      applyMask(DD) {
+        if (DD < 0 || DD > 7) throw new RangeError("Mask value out of range");
+        for (let ED = 0; ED < this.size; ED++)
+          for (let aD = 0; aD < this.size; aD++) {
+            let cD;
+            switch (DD) {
               case 0:
-                am = (Qm + xm) % 2 === 0;
+                cD = (aD + ED) % 2 === 0;
                 break;
               case 1:
-                am = xm % 2 === 0;
+                cD = ED % 2 === 0;
                 break;
               case 2:
-                am = Qm % 3 === 0;
+                cD = aD % 3 === 0;
                 break;
               case 3:
-                am = (Qm + xm) % 3 === 0;
+                cD = (aD + ED) % 3 === 0;
                 break;
               case 4:
-                am = (Math.floor(Qm / 3) + Math.floor(xm / 2)) % 2 === 0;
+                cD = (Math.floor(aD / 3) + Math.floor(ED / 2)) % 2 === 0;
                 break;
               case 5:
-                am = Qm * xm % 2 + Qm * xm % 3 === 0;
+                cD = aD * ED % 2 + aD * ED % 3 === 0;
                 break;
               case 6:
-                am = (Qm * xm % 2 + Qm * xm % 3) % 2 === 0;
+                cD = (aD * ED % 2 + aD * ED % 3) % 2 === 0;
                 break;
               case 7:
-                am = ((Qm + xm) % 2 + Qm * xm % 3) % 2 === 0;
+                cD = ((aD + ED) % 2 + aD * ED % 3) % 2 === 0;
                 break;
               default:
                 throw new Error("Unreachable")
-            }!this.types[xm][Qm] && am && (this.modules[xm][Qm] = !this.modules[xm][Qm])
+            }!this.types[ED][aD] && cD && (this.modules[ED][aD] = !this.modules[ED][aD])
           }
       }
       getPenaltyScore() {
-        let mm = 0;
-        for (let am = 0; am < this.size; am++) {
-          let xm = !1,
-            Qm = 0;
-          const Xm = [0, 0, 0, 0, 0, 0, 0];
-          for (let Om = 0; Om < this.size; Om++) this.modules[am][Om] === xm ? (Qm++, 5 === Qm ? mm += 3 : Qm > 5 && mm++) : (this.finderPenaltyAddHistory(Qm, Xm), xm || (mm += 40 * this.finderPenaltyCountPatterns(Xm)), xm = this.modules[am][Om], Qm = 1);
-          mm += 40 * this.finderPenaltyTerminateAndCount(xm, Qm, Xm)
+        let DD = 0;
+        for (let cD = 0; cD < this.size; cD++) {
+          let ED = !1,
+            aD = 0;
+          const mD = [0, 0, 0, 0, 0, 0, 0];
+          for (let kD = 0; kD < this.size; kD++) this.modules[cD][kD] === ED ? (aD++, 5 === aD ? DD += 3 : aD > 5 && DD++) : (this.finderPenaltyAddHistory(aD, mD), ED || (DD += 40 * this.finderPenaltyCountPatterns(mD)), ED = this.modules[cD][kD], aD = 1);
+          DD += 40 * this.finderPenaltyTerminateAndCount(ED, aD, mD)
         }
-        for (let am = 0; am < this.size; am++) {
-          let xm = !1,
-            Qm = 0;
-          const Xm = [0, 0, 0, 0, 0, 0, 0];
-          for (let Om = 0; Om < this.size; Om++) this.modules[Om][am] === xm ? (Qm++, 5 === Qm ? mm += 3 : Qm > 5 && mm++) : (this.finderPenaltyAddHistory(Qm, Xm), xm || (mm += 40 * this.finderPenaltyCountPatterns(Xm)), xm = this.modules[Om][am], Qm = 1);
-          mm += 40 * this.finderPenaltyTerminateAndCount(xm, Qm, Xm)
+        for (let cD = 0; cD < this.size; cD++) {
+          let ED = !1,
+            aD = 0;
+          const mD = [0, 0, 0, 0, 0, 0, 0];
+          for (let kD = 0; kD < this.size; kD++) this.modules[kD][cD] === ED ? (aD++, 5 === aD ? DD += 3 : aD > 5 && DD++) : (this.finderPenaltyAddHistory(aD, mD), ED || (DD += 40 * this.finderPenaltyCountPatterns(mD)), ED = this.modules[kD][cD], aD = 1);
+          DD += 40 * this.finderPenaltyTerminateAndCount(ED, aD, mD)
         }
-        for (let am = 0; am < this.size - 1; am++)
-          for (let xm = 0; xm < this.size - 1; xm++) {
-            const Qm = this.modules[am][xm];
-            Qm === this.modules[am][xm + 1] && Qm === this.modules[am + 1][xm] && Qm === this.modules[am + 1][xm + 1] && (mm += 3)
+        for (let cD = 0; cD < this.size - 1; cD++)
+          for (let ED = 0; ED < this.size - 1; ED++) {
+            const aD = this.modules[cD][ED];
+            aD === this.modules[cD][ED + 1] && aD === this.modules[cD + 1][ED] && aD === this.modules[cD + 1][ED + 1] && (DD += 3)
           }
-        let xm = 0;
-        for (const am of this.modules) xm = am.reduce(((mm, xm) => mm + (xm ? 1 : 0)), xm);
-        const Qm = this.size * this.size;
-        return mm += 10 * (Math.ceil(Math.abs(20 * xm - 10 * Qm) / Qm) - 1), mm
+        let ED = 0;
+        for (const cD of this.modules) ED = cD.reduce(((DD, ED) => DD + (ED ? 1 : 0)), ED);
+        const aD = this.size * this.size;
+        return DD += 10 * (Math.ceil(Math.abs(20 * ED - 10 * aD) / aD) - 1), DD
       }
       getAlignmentPatternPositions() {
         if (1 === this.version) return [];
         {
-          const mm = Math.floor(this.version / 7) + 2,
-            xm = 32 === this.version ? 26 : 2 * Math.ceil((4 * this.version + 4) / (2 * mm - 2)),
-            Qm = [6];
-          for (let am = this.size - 7; Qm.length < mm; am -= xm) Qm.splice(1, 0, am);
-          return Qm
+          const DD = Math.floor(this.version / 7) + 2,
+            ED = 32 === this.version ? 26 : 2 * Math.ceil((4 * this.version + 4) / (2 * DD - 2)),
+            aD = [6];
+          for (let cD = this.size - 7; aD.length < DD; cD -= ED) aD.splice(1, 0, cD);
+          return aD
         }
       }
-      finderPenaltyCountPatterns(mm) {
-        const xm = mm[1],
-          Qm = xm > 0 && mm[2] === xm && mm[3] === 3 * xm && mm[4] === xm && mm[5] === xm;
-        return (Qm && mm[0] >= 4 * xm && mm[6] >= xm ? 1 : 0) + (Qm && mm[6] >= 4 * xm && mm[0] >= xm ? 1 : 0)
+      finderPenaltyCountPatterns(DD) {
+        const ED = DD[1],
+          aD = ED > 0 && DD[2] === ED && DD[3] === 3 * ED && DD[4] === ED && DD[5] === ED;
+        return (aD && DD[0] >= 4 * ED && DD[6] >= ED ? 1 : 0) + (aD && DD[6] >= 4 * ED && DD[0] >= ED ? 1 : 0)
       }
-      finderPenaltyTerminateAndCount(mm, xm, Qm) {
-        return mm && (this.finderPenaltyAddHistory(xm, Qm), xm = 0), xm += this.size, this.finderPenaltyAddHistory(xm, Qm), this.finderPenaltyCountPatterns(Qm)
+      finderPenaltyTerminateAndCount(DD, ED, aD) {
+        return DD && (this.finderPenaltyAddHistory(ED, aD), ED = 0), ED += this.size, this.finderPenaltyAddHistory(ED, aD), this.finderPenaltyCountPatterns(aD)
       }
-      finderPenaltyAddHistory(mm, xm) {
-        0 === xm[0] && (mm += this.size), xm.pop(), xm.unshift(mm)
+      finderPenaltyAddHistory(DD, ED) {
+        0 === ED[0] && (DD += this.size), ED.pop(), ED.unshift(DD)
       }
     }
 
-    function Dm(mm, xm, Qm) {
-      if (xm < 0 || xm > 31 || mm >>> xm !== 0) throw new RangeError("Value out of range");
-      for (let am = xm - 1; am >= 0; am--) Qm.push(mm >>> am & 1)
+    function jD(DD, ED, aD) {
+      if (ED < 0 || ED > 31 || DD >>> ED !== 0) throw new RangeError("Value out of range");
+      for (let cD = ED - 1; cD >= 0; cD--) aD.push(DD >>> cD & 1)
     }
 
-    function um(mm, xm) {
-      return 0 !== (mm >>> xm & 1)
+    function VD(DD, ED) {
+      return 0 !== (DD >>> ED & 1)
     }
-    class Pm {
-      constructor(mm, xm, Qm) {
-        if (this.mode = mm, this.numChars = xm, this.bitData = Qm, xm < 0) throw new RangeError("Invalid argument");
-        this.bitData = Qm.slice()
+    class eD {
+      constructor(DD, ED, aD) {
+        if (this.mode = DD, this.numChars = ED, this.bitData = aD, ED < 0) throw new RangeError("Invalid argument");
+        this.bitData = aD.slice()
       }
       getData() {
         return this.bitData.slice()
       }
     }
-    const tm = [1, 10, 12, 14],
-      Jm = [2, 9, 11, 13],
-      Am = [4, 8, 16, 16];
+    const bD = [1, 10, 12, 14],
+      WD = [2, 9, 11, 13],
+      wD = [4, 8, 16, 16];
 
-    function Zm(mm, xm) {
-      return mm[Math.floor((xm + 7) / 17) + 1]
+    function MD(DD, ED) {
+      return DD[Math.floor((ED + 7) / 17) + 1]
     }
 
-    function km(mm) {
-      const xm = [];
-      for (const Qm of mm) Dm(Qm, 8, xm);
-      return new Pm(Am, mm.length, xm)
+    function AD(DD) {
+      const ED = [];
+      for (const aD of DD) jD(aD, 8, ED);
+      return new eD(wD, DD.length, ED)
     }
 
-    function om(mm) {
-      if (!Tm(mm)) throw new RangeError("String contains non-numeric characters");
-      const xm = [];
-      for (let Qm = 0; Qm < mm.length;) {
-        const am = Math.min(mm.length - Qm, 3);
-        Dm(Number.parseInt(mm.substring(Qm, Qm + am), 10), 3 * am + 1, xm), Qm += am
+    function PD(DD) {
+      if (!GD(DD)) throw new RangeError("String contains non-numeric characters");
+      const ED = [];
+      for (let aD = 0; aD < DD.length;) {
+        const cD = Math.min(DD.length - aD, 3);
+        jD(Number.parseInt(DD.substring(aD, aD + cD), 10), 3 * cD + 1, ED), aD += cD
       }
-      return new Pm(tm, mm.length, xm)
+      return new eD(bD, DD.length, ED)
     }
 
-    function Sm(mm) {
-      if (!rm(mm)) throw new RangeError("String contains unencodable characters in alphanumeric mode");
-      const xm = [];
-      let Qm;
-      for (Qm = 0; Qm + 2 <= mm.length; Qm += 2) {
-        let am = 45 * Km.indexOf(mm.charAt(Qm));
-        am += Km.indexOf(mm.charAt(Qm + 1)), Dm(am, 11, xm)
+    function ND(DD) {
+      if (!tD(DD)) throw new RangeError("String contains unencodable characters in alphanumeric mode");
+      const ED = [];
+      let aD;
+      for (aD = 0; aD + 2 <= DD.length; aD += 2) {
+        let cD = 45 * ID.indexOf(DD.charAt(aD));
+        cD += ID.indexOf(DD.charAt(aD + 1)), jD(cD, 11, ED)
       }
-      return Qm < mm.length && Dm(Km.indexOf(mm.charAt(Qm)), 6, xm), new Pm(Jm, mm.length, xm)
+      return aD < DD.length && jD(ID.indexOf(DD.charAt(aD)), 6, ED), new eD(WD, DD.length, ED)
     }
 
-    function Tm(mm) {
-      return Ym.test(mm)
+    function GD(DD) {
+      return nD.test(DD)
     }
 
-    function rm(mm) {
-      return cm.test(mm)
+    function tD(DD) {
+      return sD.test(DD)
     }
 
-    function dm(mm, xm) {
-      let Qm = 0;
-      for (const am of mm) {
-        const mm = Zm(am.mode, xm);
-        if (am.numChars >= 1 << mm) return Number.POSITIVE_INFINITY;
-        Qm += 4 + mm + am.bitData.length
+    function KD(DD, ED) {
+      let aD = 0;
+      for (const cD of DD) {
+        const DD = MD(cD.mode, ED);
+        if (cD.numChars >= 1 << DD) return Number.POSITIVE_INFINITY;
+        aD += 4 + DD + cD.bitData.length
       }
-      return Qm
+      return aD
     }
 
-    function sm(mm) {
-      mm = encodeURI(mm);
-      const xm = [];
-      for (let Qm = 0; Qm < mm.length; Qm++) "%" !== mm.charAt(Qm) ? xm.push(mm.charCodeAt(Qm)) : (xm.push(Number.parseInt(mm.substring(Qm + 1, Qm + 3), 16)), Qm += 2);
-      return xm
+    function HD(DD) {
+      DD = encodeURI(DD);
+      const ED = [];
+      for (let aD = 0; aD < DD.length; aD++) "%" !== DD.charAt(aD) ? ED.push(DD.charCodeAt(aD)) : (ED.push(Number.parseInt(DD.substring(aD + 1, aD + 3), 16)), aD += 2);
+      return ED
     }
 
-    function Gm(mm) {
-      if (mm < ym || mm > em) throw new RangeError("Version number out of range");
-      let xm = (16 * mm + 128) * mm + 64;
-      if (mm >= 2) {
-        const Qm = Math.floor(mm / 7) + 2;
-        xm -= (25 * Qm - 10) * Qm - 55, mm >= 7 && (xm -= 36)
+    function QD(DD) {
+      if (DD < uD || DD > yD) throw new RangeError("Version number out of range");
+      let ED = (16 * DD + 128) * DD + 64;
+      if (DD >= 2) {
+        const aD = Math.floor(DD / 7) + 2;
+        ED -= (25 * aD - 10) * aD - 55, DD >= 7 && (ED -= 36)
       }
-      return xm
+      return ED
     }
 
-    function fm(mm, xm) {
-      return Math.floor(Gm(mm) / 8) - Fm[xm[0]][mm] * bm[xm[0]][mm]
+    function rD(DD, ED) {
+      return Math.floor(QD(DD) / 8) - SD[ED[0]][DD] * CD[ED[0]][DD]
     }
 
-    function hm(mm, xm) {
-      const Qm = xm.map((mm => 0));
-      for (const am of mm) {
-        const mm = am ^ Qm.shift();
-        Qm.push(0), xm.forEach(((xm, am) => Qm[am] ^= Um(xm, mm)))
+    function qD(DD, ED) {
+      const aD = ED.map((DD => 0));
+      for (const cD of DD) {
+        const DD = cD ^ aD.shift();
+        aD.push(0), ED.forEach(((ED, cD) => aD[cD] ^= BD(ED, DD)))
       }
-      return Qm
+      return aD
     }
 
-    function Um(mm, xm) {
-      if (mm >>> 8 !== 0 || xm >>> 8 !== 0) throw new RangeError("Byte out of range");
-      let Qm = 0;
-      for (let am = 7; am >= 0; am--) Qm = Qm << 1 ^ 285 * (Qm >>> 7), Qm ^= (xm >>> am & 1) * mm;
-      return Qm
+    function BD(DD, ED) {
+      if (DD >>> 8 !== 0 || ED >>> 8 !== 0) throw new RangeError("Byte out of range");
+      let aD = 0;
+      for (let cD = 7; cD >= 0; cD--) aD = aD << 1 ^ 285 * (aD >>> 7), aD ^= (ED >>> cD & 1) * DD;
+      return aD
     }
 
-    function Nm(mm, xm) {
+    function JD(DD, ED) {
       const {
-        ecc: Qm = "L",
-        boostEcc: Ym = !1,
-        minVersion: cm = 1,
-        maxVersion: Km = 40,
-        maskPattern: Fm = -1,
-        border: bm = 1
-      } = xm || {}, um = "string" === typeof mm ? "" === (Pm = mm) ? [] : Tm(Pm) ? [om(Pm)] : rm(Pm) ? [Sm(Pm)] : [km(sm(Pm))] : Array.isArray(mm) ? [km(mm)] : void 0;
-      var Pm;
-      if (!um) throw new Error("uqr only supports encoding string and binary data, but got: " + typeof mm);
-      const tm = function(mm, xm) {
-          let Qm, am, gm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
-            Ym = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 40,
-            cm = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
-            Km = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
-          if (!(ym <= gm && gm <= Ym && Ym <= em) || cm < -1 || cm > 7) throw new RangeError("Invalid value");
-          for (Qm = gm;; Qm++) {
-            const Xm = 8 * fm(Qm, xm),
-              Om = dm(mm, Qm);
-            if (Om <= Xm) {
-              am = Om;
+        ecc: aD = "L",
+        boostEcc: nD = !1,
+        minVersion: sD = 1,
+        maxVersion: ID = 40,
+        maskPattern: SD = -1,
+        border: CD = 1
+      } = ED || {}, VD = "string" === typeof DD ? "" === (eD = DD) ? [] : GD(eD) ? [PD(eD)] : tD(eD) ? [ND(eD)] : [AD(HD(eD))] : Array.isArray(DD) ? [AD(DD)] : void 0;
+      var eD;
+      if (!VD) throw new Error("uqr only supports encoding string and binary data, but got: " + typeof DD);
+      const bD = function(DD, ED) {
+          let aD, cD, vD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1,
+            nD = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 40,
+            sD = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
+            ID = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
+          if (!(uD <= vD && vD <= nD && nD <= yD) || sD < -1 || sD > 7) throw new RangeError("Invalid value");
+          for (aD = vD;; aD++) {
+            const mD = 8 * rD(aD, ED),
+              kD = KD(DD, aD);
+            if (kD <= mD) {
+              cD = kD;
               break
             }
-            if (Qm >= Ym) throw new RangeError("Data too long")
+            if (aD >= nD) throw new RangeError("Data too long")
           }
-          for (const ym of [Xm, Om, nm]) Km && am <= 8 * fm(Qm, ym) && (xm = ym);
-          const Fm = [];
-          for (const Xm of mm) {
-            Dm(Xm.mode[0], 4, Fm), Dm(Xm.numChars, Zm(Xm.mode, Qm), Fm);
-            for (const mm of Xm.getData()) Fm.push(mm)
+          for (const uD of [mD, kD, TD]) ID && cD <= 8 * rD(aD, uD) && (ED = uD);
+          const SD = [];
+          for (const mD of DD) {
+            jD(mD.mode[0], 4, SD), jD(mD.numChars, MD(mD.mode, aD), SD);
+            for (const DD of mD.getData()) SD.push(DD)
           }
-          const bm = 8 * fm(Qm, xm);
-          Dm(0, Math.min(4, bm - Fm.length), Fm), Dm(0, (8 - Fm.length % 8) % 8, Fm);
-          for (let Xm = 236; Fm.length < bm; Xm ^= 253) Dm(Xm, 8, Fm);
-          const um = Array.from({
-            length: Math.ceil(Fm.length / 8)
+          const CD = 8 * rD(aD, ED);
+          jD(0, Math.min(4, CD - SD.length), SD), jD(0, (8 - SD.length % 8) % 8, SD);
+          for (let mD = 236; SD.length < CD; mD ^= 253) jD(mD, 8, SD);
+          const VD = Array.from({
+            length: Math.ceil(SD.length / 8)
           }, (() => 0));
-          return Fm.forEach(((mm, xm) => um[xm >>> 3] |= mm << 7 - (7 & xm))), new Vm(Qm, xm, um, cm)
-        }(um, gm[Qm], cm, Km, Fm, Ym),
-        Jm = function(mm) {
-          let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-          if (!xm) return mm;
+          return SD.forEach(((DD, ED) => VD[ED >>> 3] |= DD << 7 - (7 & ED))), new FD(aD, ED, VD, sD)
+        }(VD, vD[aD], sD, ID, SD, nD),
+        WD = function(DD) {
+          let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+          if (!ED) return DD;
           const {
-            size: Qm
-          } = mm, Xm = Qm + 2 * xm;
-          mm.size = Xm, mm.data.forEach((mm => {
-            for (let Qm = 0; Qm < xm; Qm++) mm.unshift(!1), mm.push(!1)
+            size: aD
+          } = DD, mD = aD + 2 * ED;
+          DD.size = mD, DD.data.forEach((DD => {
+            for (let aD = 0; aD < ED; aD++) DD.unshift(!1), DD.push(!1)
           }));
-          for (let am = 0; am < xm; am++) mm.data.unshift(Array.from({
-            length: Xm
-          }, (mm => !1))), mm.data.push(Array.from({
-            length: Xm
-          }, (mm => !1)));
-          const Om = am.Border;
-          mm.types.forEach((mm => {
-            for (let Qm = 0; Qm < xm; Qm++) mm.unshift(Om), mm.push(Om)
+          for (let cD = 0; cD < ED; cD++) DD.data.unshift(Array.from({
+            length: mD
+          }, (DD => !1))), DD.data.push(Array.from({
+            length: mD
+          }, (DD => !1)));
+          const kD = cD.Border;
+          DD.types.forEach((DD => {
+            for (let aD = 0; aD < ED; aD++) DD.unshift(kD), DD.push(kD)
           }));
-          for (let am = 0; am < xm; am++) mm.types.unshift(Array.from({
-            length: Xm
-          }, (mm => Om))), mm.types.push(Array.from({
-            length: Xm
-          }, (mm => Om)));
-          return mm
+          for (let cD = 0; cD < ED; cD++) DD.types.unshift(Array.from({
+            length: mD
+          }, (DD => kD))), DD.types.push(Array.from({
+            length: mD
+          }, (DD => kD)));
+          return DD
         }({
-          version: tm.version,
-          maskPattern: tm.mask,
-          size: tm.size,
-          data: tm.modules,
-          types: tm.types
-        }, bm);
-      return xm?.invert && (Jm.data = Jm.data.map((mm => mm.map((mm => !mm))))), xm?.onEncoded?.(Jm), Jm
+          version: bD.version,
+          maskPattern: bD.mask,
+          size: bD.size,
+          data: bD.modules,
+          types: bD.types
+        }, CD);
+      return ED?.invert && (WD.data = WD.data.map((DD => DD.map((DD => !DD))))), ED?.onEncoded?.(WD), WD
     }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

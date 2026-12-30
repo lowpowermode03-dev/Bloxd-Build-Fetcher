@@ -1,94 +1,94 @@
 export const id = 83;
 export const ids = [83];
 export const modules = {
-  10254: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => bm,
-      c: () => Jm,
-      f: () => um,
-      h: () => Pm,
-      l: () => Dm
+  10334: (DD, ED, aD) => {
+    aD.d(ED, {
+      d: () => CD,
+      g: () => WD,
+      i: () => VD,
+      m: () => eD,
+      o: () => jD
     });
-    var am = Qm(10263),
-      Xm = Qm(1567),
-      Om = Qm(32),
-      nm = Qm(822),
-      gm = Qm(1493),
-      Ym = Qm(2365),
-      cm = Qm(10258),
-      Km = Qm(2507),
-      ym = Qm(1717),
-      em = Qm(1700);
-    const Fm = 216e5,
-      bm = new Set(["seat_lost", "socket_unopened", "socket_timeout_unopened"]),
-      Vm = "gameServerRoute";
+    var cD = aD(10349),
+      mD = aD(1632),
+      kD = aD(44),
+      TD = aD(806),
+      vD = aD(1546),
+      nD = aD(2438),
+      sD = aD(10341),
+      ID = aD(2571),
+      uD = aD(1790),
+      yD = aD(1762);
+    const SD = 216e5,
+      CD = new Set(["seat_lost", "socket_unopened", "socket_timeout_unopened"]),
+      FD = "gameServerRoute";
 
-    function Dm(mm, xm) {
-      return mm.replace(/\/\/[^/:?]+/, `//${xm}`)
+    function jD(DD, ED) {
+      return DD.replace(/\/\/[^/:?]+/, `//${ED}`)
     }
 
-    function um(mm) {
-      return new URL(mm).hostname
+    function VD(DD) {
+      return new URL(DD).hostname
     }
-    async function Pm(mm, xm) {
-      const Qm = performance.now(),
-        am = await (0, gm.p)(mm, {
+    async function eD(DD, ED) {
+      const aD = performance.now(),
+        cD = await (0, vD.u)(DD, {
           cache: "no-store"
-        }, xm, (async mm => {
-          const xm = Math.round(performance.now() - Qm);
+        }, ED, (async DD => {
+          const ED = Math.round(performance.now() - aD);
           return {
-            answer: await tm(mm),
-            ms: xm
+            answer: await bD(DD),
+            ms: ED
           }
         }));
-      return null !== am && void 0 !== am ? am : {
+      return null !== cD && void 0 !== cD ? cD : {
         answer: "none",
         ms: 0
       }
     }
-    async function tm(mm) {
-      if (!mm.ok) {
-        const xm = await mm.text().catch((() => ""));
-        return 403 === mm.status && xm === am.e ? "ipv6Refused" : "other"
+    async function bD(DD) {
+      if (!DD.ok) {
+        const ED = await DD.text().catch((() => ""));
+        return 403 === DD.status && ED === cD.c ? "ipv6Refused" : "other"
       }
-      const xm = await mm.json().catch((() => null));
-      return "object" === typeof xm && null !== xm && Number.isFinite(xm.version) ? "ours" : "other"
+      const ED = await DD.json().catch((() => null));
+      return "object" === typeof ED && null !== ED && Number.isFinite(ED.version) ? "ours" : "other"
     }
-    const Jm = new class {
-      constructor(mm) {
-        this.deps = mm, this.autoRetriesLeft = 1, this.aliasFailedAt = null, this.directRttTimed = !1
+    const WD = new class {
+      constructor(DD) {
+        this.deps = DD, this.autoRetriesLeft = 1, this.aliasFailedAt = null, this.directRttTimed = !1
       }
-      hostFor(mm) {
-        return (0, am.p)(mm) && this.holdsAlias() ? (0, am.h)(mm) : mm
+      hostFor(DD) {
+        return (0, cD.l)(DD) && this.holdsAlias() ? (0, cD.e)(DD) : DD
       }
-      async afterJoinFailed(mm, xm) {
-        let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      async afterJoinFailed(DD, ED) {
+        let aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
         if (!this.deps.enabled) return null;
-        const Xm = um(mm);
-        return (0, am.n)(Xm) ? await this.afterAliasJoinFailed(Xm, xm, Qm) : void 0 !== xm.gameServerUnreachable && this.checksJoinsTo(Xm) && this.settle(await this.check(Xm)) ? "reroute" : null
+        const mD = VD(DD);
+        return (0, cD.k)(mD) ? await this.afterAliasJoinFailed(mD, ED, aD) : void 0 !== ED.gameServerUnreachable && this.checksJoinsTo(mD) && this.settle(await this.check(mD)) ? "reroute" : null
       }
-      afterAttemptFailed(mm, xm) {
+      afterAttemptFailed(DD, ED) {
         let {
-          joinFailure: Qm
-        } = xm;
-        this.deps.enabled && void 0 !== Qm && "refused" !== Qm.at && (0, am.p)(um(mm)) && this.deps.report("game_server_route", `direct_join_failed:${Qm.at}`, Qm.code)
+          joinFailure: aD
+        } = ED;
+        this.deps.enabled && void 0 !== aD && "refused" !== aD.at && (0, cD.l)(VD(DD)) && this.deps.report("game_server_route", `direct_join_failed:${aD.at}`, aD.code)
       }
-      async afterEarlySilence(mm, xm) {
-        const Qm = um(mm),
-          Xm = this.stored();
-        if ((0, am.n)(Qm) && "cloudflare" === (null === Xm || void 0 === Xm ? void 0 : Xm.route) && Xm.until - this.deps.now() <= Fm && this.deps.storage.removeItem(Vm), !this.deps.enabled || !(0, am.p)(Qm)) return null;
-        const Om = (0, am.h)(Qm),
-          nm = this.probeHost(Om, 4e3);
+      async afterEarlySilence(DD, ED) {
+        const aD = VD(DD),
+          mD = this.stored();
+        if ((0, cD.k)(aD) && "cloudflare" === (null === mD || void 0 === mD ? void 0 : mD.route) && mD.until - this.deps.now() <= SD && this.deps.storage.removeItem(FD), !this.deps.enabled || !(0, cD.l)(aD)) return null;
+        const kD = (0, cD.e)(aD),
+          TD = this.probeHost(kD, 4e3);
         if (await this.deps.silenceSwitchOff()) return null;
         const {
-          answer: gm
-        } = await nm;
-        return "ours" !== gm ? "none" === gm ? "unanswered" : null : (this.deps.report("game_server_route", "early_silence", xm), Dm(mm, Om))
+          answer: vD
+        } = await TD;
+        return "ours" !== vD ? "none" === vD ? "unanswered" : null : (this.deps.report("game_server_route", "early_silence", ED), jD(DD, kD))
       }
-      afterCarried(mm) {
-        this.deps.report("game_server_route", "early_silence_carried", mm), "cloudflare" !== this.heldRoute() && this.store({
+      afterCarried(DD) {
+        this.deps.report("game_server_route", "early_silence_carried", DD), "cloudflare" !== this.heldRoute() && this.store({
           route: "cloudflare",
-          until: this.deps.now() + Fm
+          until: this.deps.now() + SD
         })
       }
       holdsAlias() {
@@ -103,169 +103,169 @@ export const modules = {
       takeAutoRetry() {
         return !(this.autoRetriesLeft <= 0) && (this.autoRetriesLeft--, !0)
       }
-      async waitToRetry(mm) {
-        const xm = 1e3 + 2e3 * this.deps.random();
-        return await this.deps.sleep(xm, mm).then((() => !0), (() => !1))
+      async waitToRetry(DD) {
+        const ED = 1e3 + 2e3 * this.deps.random();
+        return await this.deps.sleep(ED, DD).then((() => !0), (() => !1))
       }
-      afterAutoRetryJoined(mm) {
-        this.deps.enabled && this.deps.report("game_server_route", "cf_retry_joined", mm)
+      afterAutoRetryJoined(DD) {
+        this.deps.enabled && this.deps.report("game_server_route", "cf_retry_joined", DD)
       }
-      afterAutoRetryFailed(mm) {
+      afterAutoRetryFailed(DD) {
         if (!this.deps.enabled) return;
-        if (null === mm) return void this.deps.report("game_server_route", "cf_retry_failed:matchmake", 0);
+        if (null === DD) return void this.deps.report("game_server_route", "cf_retry_failed:matchmake", 0);
         const {
-          joinFailure: xm
-        } = mm;
-        void 0 === xm ? this.deps.report("game_server_route", "cf_retry_failed:other", 0) : "refused" === xm.at ? this.deps.report("game_server_route", "cf_retry_failed:refused", xm.code) : this.deps.report("game_server_route", `cf_retry_failed:${xm.at}`, xm.code)
+          joinFailure: ED
+        } = DD;
+        void 0 === ED ? this.deps.report("game_server_route", "cf_retry_failed:other", 0) : "refused" === ED.at ? this.deps.report("game_server_route", "cf_retry_failed:refused", ED.code) : this.deps.report("game_server_route", `cf_retry_failed:${ED.at}`, ED.code)
       }
-      afterMatchmade(mm) {
+      afterMatchmade(DD) {
         if (!this.deps.enabled || null === this.aliasFailedAt) return;
-        const xm = (0, am.n)(um(mm));
-        this.deps.report("game_server_route", xm ? "manual_retry_cf" : "manual_retry_direct", this.deps.now() - this.aliasFailedAt), this.aliasFailedAt = null
+        const ED = (0, cD.k)(VD(DD));
+        this.deps.report("game_server_route", ED ? "manual_retry_cf" : "manual_retry_direct", this.deps.now() - this.aliasFailedAt), this.aliasFailedAt = null
       }
-      async checkStalledJoin(mm, xm, Qm) {
-        const am = um(mm);
-        if (!this.deps.enabled || !this.checksJoinsTo(am) || !await this.deps.seatLegs.whenSlow(xm)) return null;
-        const Xm = this.deps.seatLegs.answered,
-          Om = await this.check(am);
-        return Qm() ? this.settle(Om) ? "blocked" : "reported" : "blocked" !== Om.outcome || xm.aborted || this.deps.seatLegs.answered !== Xm ? null : (this.settle(Om), "blocked")
+      async checkStalledJoin(DD, ED, aD) {
+        const cD = VD(DD);
+        if (!this.deps.enabled || !this.checksJoinsTo(cD) || !await this.deps.seatLegs.whenSlow(ED)) return null;
+        const mD = this.deps.seatLegs.answered,
+          kD = await this.check(cD);
+        return aD() ? this.settle(kD) ? "blocked" : "reported" : "blocked" !== kD.outcome || ED.aborted || this.deps.seatLegs.answered !== mD ? null : (this.settle(kD), "blocked")
       }
-      afterAliasJoinLeft(mm) {
-        this.deps.enabled && this.deps.report("game_server_route", "cf_join_left", mm)
+      afterAliasJoinLeft(DD) {
+        this.deps.enabled && this.deps.report("game_server_route", "cf_join_left", DD)
       }
-      afterJoined(mm) {
+      afterJoined(DD) {
         if (!this.deps.enabled) return;
         this.aliasFailedAt = null;
-        const xm = um(mm),
-          Qm = (0, am.n)(xm);
-        if (!Qm && !(0, am.p)(xm)) return;
-        Qm && this.deps.report("game_server_route", "cf_join", 0);
-        const Xm = Qm || this.deps.random() < .01,
-          Om = this.deps.sampledPage && !this.directRttTimed;
-        if (!Xm && !Om) return;
+        const ED = VD(DD),
+          aD = (0, cD.k)(ED);
+        if (!aD && !(0, cD.l)(ED)) return;
+        aD && this.deps.report("game_server_route", "cf_join", 0);
+        const mD = aD || this.deps.random() < .01,
+          kD = this.deps.sampledPage && !this.directRttTimed;
+        if (!mD && !kD) return;
         this.directRttTimed = !0;
-        const nm = Qm ? (0, am.k)(xm) : xm;
+        const TD = aD ? (0, cD.g)(ED) : ED;
         this.deps.delay(2e4).then((async () => {
-          await this.reportRtt(nm, "direct", "direct_failed"), Xm && await this.reportRtt((0, am.h)(nm), "cf", "cf_failed")
+          await this.reportRtt(TD, "direct", "direct_failed"), mD && await this.reportRtt((0, cD.e)(TD), "cf", "cf_failed")
         }))
       }
-      async afterAliasJoinFailed(mm, xm, Qm) {
-        var am;
+      async afterAliasJoinFailed(DD, ED, aD) {
+        var cD;
         let {
-          gameServerUnreachable: Xm,
-          joinFailure: Om
-        } = xm;
-        return void 0 === Om ? null : "refused" === Om.at ? (this.deps.report("game_server_route", "cf_join_refused", Om.code), null) : (this.deps.report("game_server_route", `cf_join_failed:${Om.at}`, Om.code), null !== Qm && this.deps.report("game_server_route", "cf_failed_since_route", Qm), this.aliasFailedAt = this.deps.now(), void 0 === Xm ? null : "cloudflare" === (null === (am = this.stored()) || void 0 === am ? void 0 : am.route) && "ours" === (await this.probeHost(mm)).answer ? "cloudflare" === this.heldRoute() && bm.has(Om.at) ? "retry" : null : (this.deps.report("game_server_route", "cf_unreachable", 0), this.store({
+          gameServerUnreachable: mD,
+          joinFailure: kD
+        } = ED;
+        return void 0 === kD ? null : "refused" === kD.at ? (this.deps.report("game_server_route", "cf_join_refused", kD.code), null) : (this.deps.report("game_server_route", `cf_join_failed:${kD.at}`, kD.code), null !== aD && this.deps.report("game_server_route", "cf_failed_since_route", aD), this.aliasFailedAt = this.deps.now(), void 0 === mD ? null : "cloudflare" === (null === (cD = this.stored()) || void 0 === cD ? void 0 : cD.route) && "ours" === (await this.probeHost(DD)).answer ? "cloudflare" === this.heldRoute() && CD.has(kD.at) ? "retry" : null : (this.deps.report("game_server_route", "cf_unreachable", 0), this.store({
           route: "direct",
           until: this.deps.now() + 36e5
         }), null))
       }
-      checksJoinsTo(mm) {
-        return (0, am.p)(mm) && "direct" !== this.heldRoute()
+      checksJoinsTo(DD) {
+        return (0, cD.l)(DD) && "direct" !== this.heldRoute()
       }
-      settle(mm) {
+      settle(DD) {
         let {
-          outcome: xm,
-          cfMs: Qm
-        } = mm;
-        return this.deps.report("game_server_route", xm, Qm), "blocked" === xm && (this.store({
+          outcome: ED,
+          cfMs: aD
+        } = DD;
+        return this.deps.report("game_server_route", ED, aD), "blocked" === ED && (this.store({
           route: "cloudflare",
           until: this.deps.now() + 1728e5
         }), !0)
       }
-      async check(mm) {
-        const xm = this.probeHost((0, am.h)(mm));
-        if ("none" !== (await this.probeHost(mm)).answer) return {
+      async check(DD) {
+        const ED = this.probeHost((0, cD.e)(DD));
+        if ("none" !== (await this.probeHost(DD)).answer) return {
           outcome: "direct_reachable",
           cfMs: 0
         };
         const {
-          answer: Qm,
-          ms: Xm
-        } = await xm;
-        return "ours" !== Qm && "ipv6Refused" !== Qm ? {
+          answer: aD,
+          ms: mD
+        } = await ED;
+        return "ours" !== aD && "ipv6Refused" !== aD ? {
           outcome: "cf_unreachable",
           cfMs: 0
-        } : "none" !== (await this.probeHost(mm)).answer ? {
+        } : "none" !== (await this.probeHost(DD)).answer ? {
           outcome: "direct_reachable",
-          cfMs: Xm
+          cfMs: mD
         } : {
-          outcome: "ipv6Refused" === Qm ? "blocked_ipv6" : "blocked",
-          cfMs: Xm
+          outcome: "ipv6Refused" === aD ? "blocked_ipv6" : "blocked",
+          cfMs: mD
         }
       }
-      async reportRtt(mm, xm, Qm) {
-        const am = "ours" === (await this.probeHost(mm)).answer ? await this.probeHost(mm) : null;
-        "ours" === (null === am || void 0 === am ? void 0 : am.answer) ? this.deps.report("game_server_rtt", xm, am.ms): this.deps.report("game_server_rtt", Qm, 0)
+      async reportRtt(DD, ED, aD) {
+        const cD = "ours" === (await this.probeHost(DD)).answer ? await this.probeHost(DD) : null;
+        "ours" === (null === cD || void 0 === cD ? void 0 : cD.answer) ? this.deps.report("game_server_rtt", ED, cD.ms): this.deps.report("game_server_rtt", aD, 0)
       }
-      probeHost(mm) {
-        let xm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 8e3;
-        return this.deps.probe(`https://${mm}/version`, xm)
+      probeHost(DD) {
+        let ED = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 8e3;
+        return this.deps.probe(`https://${DD}/version`, ED)
       }
       stored() {
-        return function(mm) {
-          if ("object" !== typeof mm || null === mm) return null;
+        return function(DD) {
+          if ("object" !== typeof DD || null === DD) return null;
           const {
-            route: xm,
-            until: Qm
-          } = mm;
-          return "cloudflare" !== xm && "direct" !== xm || "number" !== typeof Qm ? null : {
-            route: xm,
-            until: Qm
+            route: ED,
+            until: aD
+          } = DD;
+          return "cloudflare" !== ED && "direct" !== ED || "number" !== typeof aD ? null : {
+            route: ED,
+            until: aD
           }
-        }(this.deps.storage.getItem(Vm))
+        }(this.deps.storage.getItem(FD))
       }
       heldRoute() {
-        const mm = this.stored();
-        return null !== mm && mm.until > this.deps.now() ? mm.route : null
+        const DD = this.stored();
+        return null !== DD && DD.until > this.deps.now() ? DD.route : null
       }
-      store(mm) {
-        this.deps.storage.setItem(Vm, mm)
+      store(DD) {
+        this.deps.storage.setItem(FD, DD)
       }
     }({
-      storage: Om.f,
-      silenceSwitchOff: () => (0, em.c)(Xm.m, {
+      storage: kD.h,
+      silenceSwitchOff: () => (0, yD.b)(mD.j, {
         maxAgeMs: 0,
         timeoutMs: 4e3
       }),
-      probe: Pm,
-      report: Km.P,
-      sampledPage: ym.e,
-      enabled: !(0, nm.isDiscordClient)(),
+      probe: eD,
+      report: ID.O,
+      sampledPage: uD.e,
+      enabled: !(0, TD.isDiscordClient)(),
       now: Date.now,
       random: Math.random,
-      delay: mm => new Promise((xm => {
-        setTimeout(xm, mm)
+      delay: DD => new Promise((ED => {
+        setTimeout(ED, DD)
       })),
-      sleep: Ym.d,
-      seatLegs: cm.i
+      sleep: nD.e,
+      seatLegs: sD.k
     })
   },
-  44412: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => Xm,
-      h: () => Km
+  44792: (DD, ED, aD) => {
+    aD.d(ED, {
+      c: () => mD,
+      d: () => ID
     });
-    const am = new TextDecoder;
+    const cD = new TextDecoder;
 
-    function Xm(mm) {
-      const xm = new Om(mm),
-        Qm = xm.value();
-      if (xm.at !== mm.length) throw new Error(`msgpack: ${mm.length-xm.at} bytes after the value`);
-      return Qm
+    function mD(DD) {
+      const ED = new kD(DD),
+        aD = ED.value();
+      if (ED.at !== DD.length) throw new Error(`msgpack: ${DD.length-ED.at} bytes after the value`);
+      return aD
     }
-    class Om {
-      constructor(mm) {
-        this.bytes = mm, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(mm.buffer, mm.byteOffset, mm.byteLength)
+    class kD {
+      constructor(DD) {
+        this.bytes = DD, this.at = 0, this.depth = 0, this.view = void 0, this.view = new DataView(DD.buffer, DD.byteOffset, DD.byteLength)
       }
       value() {
-        const mm = this.u8();
-        if (mm <= 127) return mm;
-        if (mm >= 224) return mm - 256;
-        if (mm >= 128 && mm <= 143) return this.map(15 & mm);
-        if (mm >= 144 && mm <= 159) return this.array(15 & mm);
-        if (mm >= 160 && mm <= 191) return this.str(31 & mm);
-        switch (mm) {
+        const DD = this.u8();
+        if (DD <= 127) return DD;
+        if (DD >= 224) return DD - 256;
+        if (DD >= 128 && DD <= 143) return this.map(15 & DD);
+        if (DD >= 144 && DD <= 159) return this.array(15 & DD);
+        if (DD >= 160 && DD <= 191) return this.str(31 & DD);
+        switch (DD) {
           case 192:
             return null;
           case 194:
@@ -329,13 +329,13 @@ export const modules = {
           case 223:
             return this.map(this.u32());
           default:
-            throw new Error(`msgpack: unknown byte 0x${mm.toString(16)} at ${this.at-1}`)
+            throw new Error(`msgpack: unknown byte 0x${DD.toString(16)} at ${this.at-1}`)
         }
       }
-      take(mm) {
-        const xm = this.at;
-        if (xm + mm > this.bytes.length) throw new Error(`msgpack: ${mm} bytes past the end at ${xm}`);
-        return this.at = xm + mm, xm
+      take(DD) {
+        const ED = this.at;
+        if (ED + DD > this.bytes.length) throw new Error(`msgpack: ${DD} bytes past the end at ${ED}`);
+        return this.at = ED + DD, ED
       }
       u8() {
         return this.view.getUint8(this.take(1))
@@ -346,401 +346,401 @@ export const modules = {
       u32() {
         return this.view.getUint32(this.take(4), !1)
       }
-      int64(mm) {
-        const xm = this.take(8);
-        return mm ? this.view.getBigInt64(xm, !1) : this.view.getBigUint64(xm, !1)
+      int64(DD) {
+        const ED = this.take(8);
+        return DD ? this.view.getBigInt64(ED, !1) : this.view.getBigUint64(ED, !1)
       }
-      str(mm) {
-        const xm = this.take(mm),
-          Qm = this.bytes;
-        if (mm < 16) {
-          let Xm = "";
-          for (let Om = xm; Om < xm + mm; Om++) {
-            const nm = Qm[Om];
-            if (nm >= 128) return am.decode(Qm.subarray(xm, xm + mm));
-            Xm += String.fromCharCode(nm)
+      str(DD) {
+        const ED = this.take(DD),
+          aD = this.bytes;
+        if (DD < 16) {
+          let mD = "";
+          for (let kD = ED; kD < ED + DD; kD++) {
+            const TD = aD[kD];
+            if (TD >= 128) return cD.decode(aD.subarray(ED, ED + DD));
+            mD += String.fromCharCode(TD)
           }
-          return Xm
+          return mD
         }
-        return am.decode(Qm.subarray(xm, xm + mm))
+        return cD.decode(aD.subarray(ED, ED + DD))
       }
-      bin(mm) {
-        const xm = this.take(mm);
-        return this.bytes.subarray(xm, xm + mm)
+      bin(DD) {
+        const ED = this.take(DD);
+        return this.bytes.subarray(ED, ED + DD)
       }
       enter() {
         if (++this.depth > 512) throw new Error("msgpack: nested too deep")
       }
-      array(mm) {
+      array(DD) {
         this.enter();
-        const xm = [];
-        for (let Qm = 0; Qm < mm; Qm++) xm.push(this.value());
-        return this.depth--, xm
+        const ED = [];
+        for (let aD = 0; aD < DD; aD++) ED.push(this.value());
+        return this.depth--, ED
       }
-      map(mm) {
+      map(DD) {
         this.enter();
-        const xm = {};
-        for (let Qm = 0; Qm < mm; Qm++) {
-          const mm = this.value(),
-            Qm = this.value();
-          xm["__proto__" === mm ? "__proto_" : String(mm)] = Qm
+        const ED = {};
+        for (let aD = 0; aD < DD; aD++) {
+          const DD = this.value(),
+            aD = this.value();
+          ED["__proto__" === DD ? "__proto_" : String(DD)] = aD
         }
-        return this.depth--, xm
+        return this.depth--, ED
       }
-      ext(mm) {
-        const xm = this.view.getInt8(this.take(1)),
-          Qm = this.take(mm);
-        if (0 !== xm) {
-          if (-1 === xm) {
-            if (1 === mm) return new Date(NaN);
-            if (4 === mm) return new Date(1e3 * this.view.getUint32(Qm, !1));
-            if (8 === mm) {
-              const mm = this.view.getUint32(Qm, !1),
-                xm = mm >>> 2,
-                am = 4294967296 * (3 & mm) + this.view.getUint32(Qm + 4, !1);
-              return new Date(1e3 * am + xm / 1e6)
+      ext(DD) {
+        const ED = this.view.getInt8(this.take(1)),
+          aD = this.take(DD);
+        if (0 !== ED) {
+          if (-1 === ED) {
+            if (1 === DD) return new Date(NaN);
+            if (4 === DD) return new Date(1e3 * this.view.getUint32(aD, !1));
+            if (8 === DD) {
+              const DD = this.view.getUint32(aD, !1),
+                ED = DD >>> 2,
+                cD = 4294967296 * (3 & DD) + this.view.getUint32(aD + 4, !1);
+              return new Date(1e3 * cD + ED / 1e6)
             }
-            if (12 === mm) {
-              const mm = this.view.getUint32(Qm, !1),
-                xm = 4294967296 * this.view.getInt32(Qm + 4, !1) + this.view.getUint32(Qm + 8, !1);
-              return new Date(1e3 * xm + mm / 1e6)
+            if (12 === DD) {
+              const DD = this.view.getUint32(aD, !1),
+                ED = 4294967296 * this.view.getInt32(aD + 4, !1) + this.view.getUint32(aD + 8, !1);
+              return new Date(1e3 * ED + DD / 1e6)
             }
           }
-          throw new Error(`msgpack: ext type ${xm} of ${mm} bytes`)
+          throw new Error(`msgpack: ext type ${ED} of ${DD} bytes`)
         }
       }
     }
-    const nm = new TextEncoder,
-      gm = -(2n ** 63n),
-      Ym = 2n ** 63n - 1n,
-      cm = 2n ** 64n - 1n;
+    const TD = new TextEncoder,
+      vD = -(2n ** 63n),
+      nD = 2n ** 63n - 1n,
+      sD = 2n ** 64n - 1n;
 
-    function Km(mm) {
-      const xm = new ym;
-      return xm.value(mm, 0), xm.bytes()
+    function ID(DD) {
+      const ED = new uD;
+      return ED.value(DD, 0), ED.bytes()
     }
-    class ym {
+    class uD {
       constructor() {
         this.buf = new Uint8Array(64), this.view = new DataView(this.buf.buffer), this.at = 0
       }
       bytes() {
         return this.buf.subarray(0, this.at)
       }
-      value(mm, xm) {
-        if (xm > 512) throw new Error("msgpack: nested too deep");
-        switch (typeof mm) {
+      value(DD, ED) {
+        if (ED > 512) throw new Error("msgpack: nested too deep");
+        switch (typeof DD) {
           case "undefined":
             return this.u8(212), this.u8(0), void this.u8(0);
           case "boolean":
-            return void this.u8(mm ? 195 : 194);
+            return void this.u8(DD ? 195 : 194);
           case "number":
-            return void this.number(mm);
+            return void this.number(DD);
           case "bigint":
-            return void this.bigint(mm);
+            return void this.bigint(DD);
           case "string":
-            return void this.string(mm);
+            return void this.string(DD);
           case "object":
-            if (null === mm) this.u8(192);
-            else if (mm instanceof Uint8Array) this.head(mm.length, 196, -1, 197, 198), this.room(mm.length), this.buf.set(mm, this.at), this.at += mm.length;
-            else if (Array.isArray(mm)) {
-              this.head(mm.length, 220, 144, 220, 221);
-              for (const Qm of mm) this.value(Qm, xm + 1)
+            if (null === DD) this.u8(192);
+            else if (DD instanceof Uint8Array) this.head(DD.length, 196, -1, 197, 198), this.room(DD.length), this.buf.set(DD, this.at), this.at += DD.length;
+            else if (Array.isArray(DD)) {
+              this.head(DD.length, 220, 144, 220, 221);
+              for (const aD of DD) this.value(aD, ED + 1)
             } else {
-              var Qm, am;
-              if (Object.getPrototypeOf(mm) !== Object.prototype && null !== Object.getPrototypeOf(mm)) throw new Error(`msgpack: can't encode a ${null!==(Qm=null===(am=mm.constructor)||void 0===am?void 0:am.name)&&void 0!==Qm?Qm:"object"}`);
+              var aD, cD;
+              if (Object.getPrototypeOf(DD) !== Object.prototype && null !== Object.getPrototypeOf(DD)) throw new Error(`msgpack: can't encode a ${null!==(aD=null===(cD=DD.constructor)||void 0===cD?void 0:cD.name)&&void 0!==aD?aD:"object"}`);
               {
-                const Qm = Object.keys(mm);
-                this.head(Qm.length, 222, 128, 222, 223);
-                for (const am of Qm) this.string(am), this.value(mm[am], xm + 1)
+                const aD = Object.keys(DD);
+                this.head(aD.length, 222, 128, 222, 223);
+                for (const cD of aD) this.string(cD), this.value(DD[cD], ED + 1)
               }
             }
             return;
           default:
-            throw new Error("msgpack: can't encode a " + typeof mm)
+            throw new Error("msgpack: can't encode a " + typeof DD)
         }
       }
-      number(mm) {
-        Number.isInteger(mm) && mm >= -2147483648 && mm <= 4294967295 ? mm >= 0 ? mm < 128 ? this.u8(mm) : mm < 256 ? (this.u8(204), this.u8(mm)) : mm < 65536 ? (this.u8(205), this.u16(mm)) : (this.u8(206), this.u32(mm)) : mm >= -32 ? this.u8(mm + 256) : mm >= -128 ? (this.u8(208), this.u8(mm + 256)) : mm >= -32768 ? (this.u8(209), this.u16(mm + 65536)) : (this.u8(210), this.u32(mm >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, mm, !1), this.at += 8)
+      number(DD) {
+        Number.isInteger(DD) && DD >= -2147483648 && DD <= 4294967295 ? DD >= 0 ? DD < 128 ? this.u8(DD) : DD < 256 ? (this.u8(204), this.u8(DD)) : DD < 65536 ? (this.u8(205), this.u16(DD)) : (this.u8(206), this.u32(DD)) : DD >= -32 ? this.u8(DD + 256) : DD >= -128 ? (this.u8(208), this.u8(DD + 256)) : DD >= -32768 ? (this.u8(209), this.u16(DD + 65536)) : (this.u8(210), this.u32(DD >>> 0)) : (this.u8(203), this.room(8), this.view.setFloat64(this.at, DD, !1), this.at += 8)
       }
-      bigint(mm) {
-        const xm = mm >= gm && mm <= Ym;
-        if (!xm && (mm < 0n || mm > cm)) throw new Error("msgpack: a BigInt past 64 bits");
-        this.u8(xm ? 211 : 207), this.room(8), xm ? this.view.setBigInt64(this.at, mm, !1) : this.view.setBigUint64(this.at, mm, !1), this.at += 8
+      bigint(DD) {
+        const ED = DD >= vD && DD <= nD;
+        if (!ED && (DD < 0n || DD > sD)) throw new Error("msgpack: a BigInt past 64 bits");
+        this.u8(ED ? 211 : 207), this.room(8), ED ? this.view.setBigInt64(this.at, DD, !1) : this.view.setBigUint64(this.at, DD, !1), this.at += 8
       }
-      string(mm) {
-        const xm = nm.encode(mm);
-        this.head(xm.length, 217, 160, 218, 219), this.room(xm.length), this.buf.set(xm, this.at), this.at += xm.length
+      string(DD) {
+        const ED = TD.encode(DD);
+        this.head(ED.length, 217, 160, 218, 219), this.room(ED.length), this.buf.set(ED, this.at), this.at += ED.length
       }
-      head(mm, xm, Qm, am, Xm) {
-        Qm >= 0 && mm < (160 === Qm ? 32 : 16) ? this.u8(Qm | mm) : xm !== am && mm < 256 ? (this.u8(xm), this.u8(mm)) : mm < 65536 ? (this.u8(am), this.u16(mm)) : (this.u8(Xm), this.u32(mm))
+      head(DD, ED, aD, cD, mD) {
+        aD >= 0 && DD < (160 === aD ? 32 : 16) ? this.u8(aD | DD) : ED !== cD && DD < 256 ? (this.u8(ED), this.u8(DD)) : DD < 65536 ? (this.u8(cD), this.u16(DD)) : (this.u8(mD), this.u32(DD))
       }
-      room(mm) {
-        if (this.at + mm <= this.buf.length) return;
-        let xm = 2 * this.buf.length;
-        for (; xm < this.at + mm;) xm *= 2;
-        const Qm = new Uint8Array(xm);
-        Qm.set(this.buf.subarray(0, this.at)), this.buf = Qm, this.view = new DataView(Qm.buffer)
+      room(DD) {
+        if (this.at + DD <= this.buf.length) return;
+        let ED = 2 * this.buf.length;
+        for (; ED < this.at + DD;) ED *= 2;
+        const aD = new Uint8Array(ED);
+        aD.set(this.buf.subarray(0, this.at)), this.buf = aD, this.view = new DataView(aD.buffer)
       }
-      u8(mm) {
-        this.room(1), this.buf[this.at++] = mm
+      u8(DD) {
+        this.room(1), this.buf[this.at++] = DD
       }
-      u16(mm) {
-        this.room(2), this.view.setUint16(this.at, mm, !1), this.at += 2
+      u16(DD) {
+        this.room(2), this.view.setUint16(this.at, DD, !1), this.at += 2
       }
-      u32(mm) {
-        this.room(4), this.view.setUint32(this.at, mm, !1), this.at += 4
+      u32(DD) {
+        this.room(4), this.view.setUint32(this.at, DD, !1), this.at += 4
       }
     }
   },
-  55893: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      gameServerRoute: () => tm.c,
-      joinRoom: () => em,
-      leaveHeldSeat: () => Pm,
-      reconnectBothWays: () => rm,
-      resumeRoom: () => bm
+  56292: (DD, ED, aD) => {
+    aD.r(ED), aD.d(ED, {
+      gameServerRoute: () => bD.g,
+      joinRoom: () => yD,
+      leaveHeldSeat: () => eD,
+      reconnectBothWays: () => tD,
+      resumeRoom: () => CD
     });
-    var am = Qm(433),
-      Xm = Qm(1588),
-      Om = Qm(1493),
-      nm = Qm(10258),
-      gm = Qm(44412),
-      Ym = Qm(8528),
-      cm = Qm(42317),
-      Km = Qm(44590);
-    const ym = Uint8Array.of(13, ...(0, gm.h)(am.f));
-    async function em(mm, xm) {
-      let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+    var cD = aD(412),
+      mD = aD(1656),
+      kD = aD(1546),
+      TD = aD(10341),
+      vD = aD(44792),
+      nD = aD(8576),
+      sD = aD(42694),
+      ID = aD(45006);
+    const uD = Uint8Array.of(13, ...(0, vD.d)(cD.g));
+    async function yD(DD, ED) {
+      let aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
       try {
-        return await Fm(mm, xm, Qm)
-      } catch (Xm) {
-        var am;
-        const Om = await (null === (am = xm.optionsAfterRefusal) || void 0 === am ? void 0 : am.call(xm, Xm));
-        if (!Om) throw Xm;
-        return Fm(mm, {
-          ...xm,
-          joinOptions: Om
+        return await SD(DD, ED, aD)
+      } catch (mD) {
+        var cD;
+        const kD = await (null === (cD = ED.optionsAfterRefusal) || void 0 === cD ? void 0 : cD.call(ED, mD));
+        if (!kD) throw mD;
+        return SD(DD, {
+          ...ED,
+          joinOptions: kD
         }, {
-          ...Qm,
+          ...aD,
           early: void 0
         })
       }
     }
-    async function Fm(mm, xm, Qm) {
-      var am, Xm;
+    async function SD(DD, ED, aD) {
+      var cD, mD;
       const {
-        signal: nm
-      } = Qm, gm = () => (0, Km.g)(xm.endpoint, xm.roomName, xm.joinOptions, Qm), {
-        early: Ym
-      } = Qm, cm = Ym ? null !== (am = await Ym.take(nm)) && void 0 !== am ? am : await Ym.reserveInstead(gm, nm) : await gm();
-      return (0, Om.u)(nm), null === (Xm = mm.seatTaken) || void 0 === Xm || Xm.call(mm, cm), um(mm, xm.endpoint, cm, Qm, !1)
+        signal: TD
+      } = aD, vD = () => (0, ID.j)(ED.endpoint, ED.roomName, ED.joinOptions, aD), {
+        early: nD
+      } = aD, sD = nD ? null !== (cD = await nD.take(TD)) && void 0 !== cD ? cD : await nD.reserveInstead(vD, TD) : await vD();
+      return (0, kD.C)(TD), null === (mD = DD.seatTaken) || void 0 === mD || mD.call(DD, sD), VD(DD, ED.endpoint, sD, aD, !1)
     }
-    async function bm(mm, xm, Qm, am) {
-      let Xm = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
-      const nm = await (0, Km.f)(xm, Qm, am, Xm);
-      return (0, Om.u)(Xm.signal), um(mm, xm, nm, Xm, !0)
-    }
-
-    function Vm(mm, xm, Qm) {
-      const am = (0, Km.j)(mm, xm);
-      return Qm.createSocket ? Qm.createSocket(am) : new WebSocket(am)
+    async function CD(DD, ED, aD, cD) {
+      let mD = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
+      const TD = await (0, ID.h)(ED, aD, cD, mD);
+      return (0, kD.C)(mD.signal), VD(DD, ED, TD, mD, !0)
     }
 
-    function Dm(mm, xm, Qm) {
-      var am;
-      let Xm = !1;
-      return (null !== (am = mm.setTimer) && void 0 !== am ? am : (mm, xm) => {
-        setTimeout(mm, xm)
+    function FD(DD, ED, aD) {
+      const cD = (0, ID.l)(DD, ED);
+      return aD.createSocket ? aD.createSocket(cD) : new WebSocket(cD)
+    }
+
+    function jD(DD, ED, aD) {
+      var cD;
+      let mD = !1;
+      return (null !== (cD = DD.setTimer) && void 0 !== cD ? cD : (DD, ED) => {
+        setTimeout(DD, ED)
       })((() => {
-        Xm || xm()
-      }), Qm), () => {
-        Xm = !0
+        mD || ED()
+      }), aD), () => {
+        mD = !0
       }
     }
-    async function um(mm, xm, Qm, am, gm) {
+    async function VD(DD, ED, aD, cD, vD) {
       const {
-        signal: Km
-      } = am;
-      gm || (0, Xm.db)("wasm_socket_asked", performance.now());
-      const em = Vm(xm, Qm, am);
-      let Fm = !1,
-        bm = null,
-        um = null;
-      const Pm = [];
-      let tm = !1,
-        Jm = !1;
-      const Am = mm => {
-        var xm;
-        Jm = !0, null === (xm = um) || void 0 === xm || xm.reject(new cm.d("the room socket closed before the resume", "closed", mm.code))
+        signal: ID
+      } = cD;
+      vD || (0, mD.hb)("wasm_socket_asked", performance.now());
+      const yD = FD(ED, aD, cD);
+      let SD = !1,
+        CD = null,
+        VD = null;
+      const eD = [];
+      let bD = !1,
+        WD = !1;
+      const wD = DD => {
+        var ED;
+        WD = !0, null === (ED = VD) || void 0 === ED || ED.reject(new sD.d("the room socket closed before the resume", "closed", DD.code))
       };
-      gm && em.addEventListener("close", Am);
-      const Zm = (mm, xm) => {
-          var Qm;
-          if (mm === (gm ? Ym.N.Resumed : Ym.N.Activated)) tm = !0, null === (Qm = um) || void 0 === Qm || Qm.resolve();
-          else if (!gm || mm !== Ym.N.ResumeRefused && mm !== Ym.N.Activated)
-            if (mm === Ym.N.Error) {
-              var am;
-              null === (am = um) || void 0 === am || am.reject(new cm.d(`the room refused the join (code ${xm})`, "roomError", xm))
+      vD && yD.addEventListener("close", wD);
+      const MD = (DD, ED) => {
+          var aD;
+          if (DD === (vD ? nD.S.Resumed : nD.S.Activated)) bD = !0, null === (aD = VD) || void 0 === aD || aD.resolve();
+          else if (!vD || DD !== nD.S.ResumeRefused && DD !== nD.S.Activated)
+            if (DD === nD.S.Error) {
+              var cD;
+              null === (cD = VD) || void 0 === cD || cD.reject(new sD.d(`the room refused the join (code ${ED})`, "roomError", ED))
             } else {
-              var Xm;
-              null === (Xm = um) || void 0 === Xm || Xm.reject(new cm.d("the room socket closed before the join", "closed", xm, null, Fm))
+              var mD;
+              null === (mD = VD) || void 0 === mD || mD.reject(new sD.d("the room socket closed before the join", "closed", ED, null, SD))
             }
           else {
-            var Om;
-            null === (Om = um) || void 0 === Om || Om.reject(new cm.q("the core refused the resume: it held no game"))
+            var kD;
+            null === (kD = VD) || void 0 === kD || kD.reject(new sD.o("the core refused the resume: it held no game"))
           }
         },
-        km = mm.onConnection(((mm, xm, Qm) => {
-          null === bm ? Pm.push([mm, xm, Qm]) : mm === bm && Zm(xm, Qm)
+        AD = DD.onConnection(((DD, ED, aD) => {
+          null === CD ? eD.push([DD, ED, aD]) : DD === CD && MD(ED, aD)
         })),
-        om = mm.attachSocket(em);
-      if (null === om) throw km(), new cm.d("the core could not take the room socket", "attach");
-      var Sm;
-      (bm = om, gm) && (null === (Sm = am.onAttached) || void 0 === Sm || Sm.call(am));
-      const Tm = gm ? null : new nm.d((() => {
-        var xm, Qm;
-        null === (xm = mm.flushNet) || void 0 === xm || xm.call(mm), null === (Qm = um) || void 0 === Qm || Qm.reject(new nm.h(Fm ? "socket" : "socket_unopened"))
+        PD = DD.attachSocket(yD);
+      if (null === PD) throw AD(), new sD.d("the core could not take the room socket", "attach");
+      var ND;
+      (CD = PD, vD) && (null === (ND = cD.onAttached) || void 0 === ND || ND.call(cD));
+      const GD = vD ? null : new TD.d((() => {
+        var ED, aD;
+        null === (ED = DD.flushNet) || void 0 === ED || ED.call(DD), null === (aD = VD) || void 0 === aD || aD.reject(new TD.g(SD ? "socket" : "socket_unopened"))
       }));
-      em.addEventListener("open", (() => {
-        Fm = !0, null === Tm || void 0 === Tm || Tm.socketOpened()
+      yD.addEventListener("open", (() => {
+        SD = !0, null === GD || void 0 === GD || GD.socketOpened()
       }), {
         once: !0
       });
-      let rm = !1;
-      const dm = () => {
-        if (rm) return;
-        if (rm = !0, km(), gm && (em.removeEventListener("close", Am), !tm && !(null !== Km && void 0 !== Km && Km.aborted && (0, Om.h)(Km) instanceof cm.t))) return void(Jm || mm.closeSocket(om));
-        tm && mm.leaveRoom(om) || mm.sendRaw(om, cm.k) ? Dm(am, (() => {
-          mm.closeSocket(om)
-        }), cm.e) : mm.closeSocket(om)
+      let tD = !1;
+      const KD = () => {
+        if (tD) return;
+        if (tD = !0, AD(), vD && (yD.removeEventListener("close", wD), !bD && !(null !== ID && void 0 !== ID && ID.aborted && (0, kD.g)(ID) instanceof sD.s))) return void(WD || DD.closeSocket(PD));
+        bD && DD.leaveRoom(PD) || DD.sendRaw(PD, sD.i) ? jD(cD, (() => {
+          DD.closeSocket(PD)
+        }), sD.g) : DD.closeSocket(PD)
       };
       try {
-        await new Promise(((xm, Qm) => {
-          const am = () => {
-            var xm;
-            gm && (null === (xm = mm.flushNet) || void 0 === xm || xm.call(mm));
-            Qm((0, Om.h)(Km))
+        await new Promise(((ED, aD) => {
+          const cD = () => {
+            var ED;
+            vD && (null === (ED = DD.flushNet) || void 0 === ED || ED.call(DD));
+            aD((0, kD.g)(ID))
           };
-          null === Km || void 0 === Km || Km.addEventListener("abort", am, {
+          null === ID || void 0 === ID || ID.addEventListener("abort", cD, {
             once: !0
-          }), um = {
+          }), VD = {
             resolve: () => {
-              null === Km || void 0 === Km || Km.removeEventListener("abort", am), xm()
+              null === ID || void 0 === ID || ID.removeEventListener("abort", cD), ED()
             },
-            reject: mm => {
-              null === Km || void 0 === Km || Km.removeEventListener("abort", am), Qm(mm)
+            reject: DD => {
+              null === ID || void 0 === ID || ID.removeEventListener("abort", cD), aD(DD)
             }
           };
-          for (const [mm, Xm, Om] of Pm.splice(0)) mm === bm && Zm(Xm, Om)
-        })), null === Tm || void 0 === Tm || Tm.answered()
-      } catch (sm) {
-        throw dm(), sm
+          for (const [DD, mD, kD] of eD.splice(0)) DD === CD && MD(mD, kD)
+        })), null === GD || void 0 === GD || GD.answered()
+      } catch (HD) {
+        throw KD(), HD
       } finally {
-        null === Tm || void 0 === Tm || Tm.stop()
+        null === GD || void 0 === GD || GD.stop()
       }
-      gm && em.removeEventListener("close", Am);
+      vD && yD.removeEventListener("close", wD);
       return {
-        conn: om,
-        seat: Qm,
-        leave: dm,
+        conn: PD,
+        seat: aD,
+        leave: KD,
         detach: () => {
-          rm = !0, km()
+          tD = !0, AD()
         },
-        endJoinAd: () => !rm && mm.sendRaw(om, ym)
+        endJoinAd: () => !tD && DD.sendRaw(PD, uD)
       }
     }
-    async function Pm(mm, xm, Qm) {
-      let am = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
+    async function eD(DD, ED, aD) {
+      let cD = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
       try {
-        const Xm = Vm(mm, await (0, Km.f)(mm, xm, Qm, am), am);
-        Xm.binaryType = "arraybuffer", await new Promise((mm => {
-          const xm = Dm(am, (() => {
-            Xm.close(), mm()
-          }), cm.e);
-          Xm.addEventListener("open", (() => {
-            Xm.send(cm.k)
-          })), Xm.addEventListener("close", (() => {
-            xm(), mm()
+        const mD = FD(DD, await (0, ID.h)(DD, ED, aD, cD), cD);
+        mD.binaryType = "arraybuffer", await new Promise((DD => {
+          const ED = jD(cD, (() => {
+            mD.close(), DD()
+          }), sD.g);
+          mD.addEventListener("open", (() => {
+            mD.send(sD.i)
+          })), mD.addEventListener("close", (() => {
+            ED(), DD()
           }))
         }))
-      } catch (Xm) {
-        console.warn("[bloxd-wasm-client] the held seat of a game left while it reconnected couldn't be released", Xm)
+      } catch (mD) {
+        console.warn("[bloxd-wasm-client] the held seat of a game left while it reconnected couldn't be released", mD)
       }
     }
-    var tm = Qm(10254),
-      Jm = Qm(10263),
-      Am = Qm(1567),
-      Zm = Qm(2507),
-      km = Qm(2365),
-      om = Qm(822),
-      Sm = Qm(798),
-      Tm = Qm(1700);
-    const rm = new class {
-      constructor(mm) {
-        this.deps = mm
+    var bD = aD(10334),
+      WD = aD(10349),
+      wD = aD(1632),
+      MD = aD(2571),
+      AD = aD(2438),
+      PD = aD(806),
+      ND = aD(785),
+      GD = aD(1762);
+    const tD = new class {
+      constructor(DD) {
+        this.deps = DD
       }
-      onDropped(mm) {
-        null !== this.bucketFor(mm) && this.deps.markExposed()
+      onDropped(DD) {
+        null !== this.bucketFor(DD) && this.deps.markExposed()
       }
-      report(mm, xm, Qm) {
-        null !== this.bucketFor(mm) && this.deps.report("game_server_route", xm, Qm)
+      report(DD, ED, aD) {
+        null !== this.bucketFor(DD) && this.deps.report("game_server_route", ED, aD)
       }
-      async firstToAnswer(mm, xm, Qm) {
-        var am, Xm;
-        if ("both" !== this.bucketFor(mm)) return "off";
-        const nm = {
-            own: mm,
-            cf: (0, tm.l)(mm, (0, Jm.h)((0, tm.f)(mm)))
+      async firstToAnswer(DD, ED, aD) {
+        var cD, mD;
+        if ("both" !== this.bucketFor(DD)) return "off";
+        const TD = {
+            own: DD,
+            cf: (0, bD.o)(DD, (0, WD.e)((0, bD.i)(DD)))
           },
-          gm = new Om.e(Qm),
-          Ym = new Set,
-          cm = async mm => {
-            Ym.add(mm);
-            const xm = `https://${(0,tm.f)(nm[mm])}/version`;
-            if ("own" === mm) {
-              const Qm = this.deps.sleep(4e3).then((() => null)),
-                am = await Promise.race([this.deps.probe(xm, 2e4), Qm]);
-              return "ours" === (null === am || void 0 === am ? void 0 : am.answer) ? mm : null
+          vD = new kD.d(aD),
+          nD = new Set,
+          sD = async DD => {
+            nD.add(DD);
+            const ED = `https://${(0,bD.i)(TD[DD])}/version`;
+            if ("own" === DD) {
+              const aD = this.deps.sleep(4e3).then((() => null)),
+                cD = await Promise.race([this.deps.probe(ED, 2e4), aD]);
+              return "ours" === (null === cD || void 0 === cD ? void 0 : cD.answer) ? DD : null
             }
-            const Qm = this.deps.probe(xm, 4e3);
-            return await this.deps.isOnNow() ? "ours" === (await Qm).answer ? mm : null : "off"
-          }, Km = null !== (am = null === xm || void 0 === xm ? void 0 : xm.way) && void 0 !== am ? am : "own", ym = "headStart" === (null === xm || void 0 === xm ? void 0 : xm.by), em = cm(Km), Fm = (async () => {
-            const mm = this.deps.sleep((ym ? 2e3 : 0) + 1e3 * this.deps.random(), gm.signal).then((() => !0));
-            return await Promise.race(ym ? [mm, em.then((() => !1))] : [mm]) ? await cm("own" === Km ? "cf" : "own") : null
-          })().catch((() => null)), bm = "preference" === (null === xm || void 0 === xm ? void 0 : xm.by) ? null !== (Xm = await em) && void 0 !== Xm ? Xm : await Fm : await (Vm = [em, Fm], new Promise((mm => {
-            let xm = Vm.length;
-            for (const Qm of Vm) Qm.then((Qm => {
-              xm--, null === Qm && 0 !== xm || mm(Qm)
+            const aD = this.deps.probe(ED, 4e3);
+            return await this.deps.isOnNow() ? "ours" === (await aD).answer ? DD : null : "off"
+          }, ID = null !== (cD = null === ED || void 0 === ED ? void 0 : ED.way) && void 0 !== cD ? cD : "own", uD = "headStart" === (null === ED || void 0 === ED ? void 0 : ED.by), yD = sD(ID), SD = (async () => {
+            const DD = this.deps.sleep((uD ? 2e3 : 0) + 1e3 * this.deps.random(), vD.signal).then((() => !0));
+            return await Promise.race(uD ? [DD, yD.then((() => !1))] : [DD]) ? await sD("own" === ID ? "cf" : "own") : null
+          })().catch((() => null)), CD = "preference" === (null === ED || void 0 === ED ? void 0 : ED.by) ? null !== (mD = await yD) && void 0 !== mD ? mD : await SD : await (FD = [yD, SD], new Promise((DD => {
+            let ED = FD.length;
+            for (const aD of FD) aD.then((aD => {
+              ED--, null === aD && 0 !== ED || DD(aD)
             }))
           })));
-        var Vm;
-        if (gm.unfollow(), gm.controller.abort(), null === bm || "off" === bm) return "unanswered";
-        const Dm = ("own" === Km ? em : Fm).then((mm => Ym.has("own") && null === mm));
+        var FD;
+        if (vD.unfollow(), vD.controller.abort(), null === CD || "off" === CD) return "unanswered";
+        const jD = ("own" === ID ? yD : SD).then((DD => nD.has("own") && null === DD));
         return {
-          way: bm,
-          endpoint: nm[bm],
-          ownFailed: Dm
+          way: CD,
+          endpoint: TD[CD],
+          ownFailed: jD
         }
       }
-      bucketFor(mm) {
-        return this.deps.enabled && (0, Jm.p)((0, tm.f)(mm)) ? this.deps.bucket() : null
+      bucketFor(DD) {
+        return this.deps.enabled && (0, WD.l)((0, bD.i)(DD)) ? this.deps.bucket() : null
       }
     }({
-      enabled: !(0, om.isDiscordClient)(),
-      bucket: () => !0 === (0, Tm.f)(Am.mb) ? Sm.e.reconnect_both_ways_v1 : null,
-      isOnNow: async () => !0 === await (0, Tm.o)(Am.mb, {
+      enabled: !(0, PD.isDiscordClient)(),
+      bucket: () => !0 === (0, GD.f)(wD.Z) ? ND.b.reconnect_both_ways_v1 : null,
+      isOnNow: async () => !0 === await (0, GD.r)(wD.Z, {
         maxAgeMs: 3e4,
         timeoutMs: 1e3
       }),
       markExposed: () => {
-        (0, Sm.n)("reconnect_both_ways_v1")
+        (0, ND.g)("reconnect_both_ways_v1")
       },
-      probe: tm.h,
-      report: Zm.P,
-      sleep: km.d,
+      probe: bD.m,
+      report: MD.O,
+      sleep: AD.e,
       random: Math.random
     })
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

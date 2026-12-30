@@ -1,34 +1,34 @@
 export const id = 373;
 export const ids = [373];
 export const modules = {
-  55466: (mm, xm, Qm) => {
-    Qm.r(xm), Qm.d(xm, {
-      openSeasonPassRewardsCreditedPopup: () => nm
+  55886: (DD, ED, aD) => {
+    aD.r(ED), aD.d(ED, {
+      openSeasonPassRewardsCreditedPopup: () => TD
     });
-    var am = Qm(1805),
-      Xm = Qm(1807),
-      Om = Qm(1375);
+    var cD = aD(1870),
+      mD = aD(1877),
+      kD = aD(1435);
 
-    function nm(mm) {
-      am.NotificationProvider.showCustomPopup({
-        body: xm => (0, Om.jsx)(Xm.j, {
+    function TD(DD) {
+      cD.NotificationProvider.showCustomPopup({
+        body: ED => (0, kD.jsx)(mD.k, {
           className: "SeasonPassRewardsCreditedPopup",
           title: "seasonPass:rewardsCreditedTitle",
           subtitle: "seasonPass:rewardsCreditedText",
           confirm: {
             text: "general:ok",
-            onClick: xm
+            onClick: ED
           },
-          children: (0, Om.jsx)("ul", {
+          children: (0, kD.jsx)("ul", {
             className: "SeasonPassRewardsCreditedList",
-            children: mm.map((mm => {
+            children: DD.map((DD => {
               let {
-                name: xm,
-                amount: Qm
-              } = mm;
-              return (0, Om.jsx)("li", {
-                children: `+${Qm.toLocaleString()} ${xm}`
-              }, xm)
+                name: ED,
+                amount: aD
+              } = DD;
+              return (0, kD.jsx)("li", {
+                children: `+${aD.toLocaleString()} ${ED}`
+              }, ED)
             }))
           })
         }),
@@ -38,4 +38,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

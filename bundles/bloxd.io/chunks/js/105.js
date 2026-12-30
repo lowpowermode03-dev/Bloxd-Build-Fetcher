@@ -1,18 +1,18 @@
 export const id = 105;
 export const ids = [105];
 export const modules = {
-  10591: (mm, xm, Qm) => {
-    if (Qm.d(xm, {
-        c: () => Ym,
-        g: () => Xm,
-        k: () => nm,
-        m: () => Om,
-        n: () => Am,
-        q: () => um
-      }), 56 == Qm.j) var am = Qm(10594);
-    const Xm = ["Wood", "Stone", "Iron", "Gold", "Diamond", "Moonstone", "Magmasteel", "Sanguine", "Astral"],
-      Om = ["Blade", "Guard", "Handle"],
-      nm = {
+  10647: (DD, ED, aD) => {
+    if (aD.d(ED, {
+        d: () => nD,
+        f: () => mD,
+        j: () => TD,
+        n: () => kD,
+        p: () => wD,
+        s: () => VD
+      }), 56 == aD.j) var cD = aD(10649);
+    const mD = ["Wood", "Stone", "Iron", "Gold", "Diamond", "Moonstone", "Magmasteel", "Sanguine", "Astral"],
+      kD = ["Blade", "Guard", "Handle"],
+      TD = {
         Wood: {
           material: "Wood",
           baseSword: "Wood Sword",
@@ -131,59 +131,59 @@ export const modules = {
           handleReach: .5
         }
       },
-      gm = 4,
-      Ym = "Coal",
-      cm = {
+      vD = 4,
+      nD = "Coal",
+      sD = {
         Blade: 1,
         Guard: .6,
         Handle: .4
       },
-      Km = 1.15,
-      ym = 1.35,
-      em = .06,
-      Fm = {
+      ID = 1.15,
+      uD = 1.35,
+      yD = .06,
+      SD = {
         defence: {
           name: "Bulwark",
           amount: .06,
-          describe: mm => `${om(.06*mm)} less damage taken`
+          describe: DD => `${PD(.06*DD)} less damage taken`
         },
         coins: {
           name: "Midas",
           amount: 4,
-          describe: mm => `Mobs you slay drop ${Math.round(4*mm)}+ extra coins`
+          describe: DD => `Mobs you slay drop ${Math.round(4*DD)}+ extra coins`
         },
         crit: {
           name: "Keen Edge",
           chance: .12,
           amount: .6,
-          describe: mm => `${om(.12*mm)} chance to strike for +60% damage`
+          describe: DD => `${PD(.12*DD)} chance to strike for +60% damage`
         },
         bossBane: {
           name: "Bossbane",
           amount: .2,
-          describe: mm => `+${om(.2*mm)} damage to bosses`
+          describe: DD => `+${PD(.2*DD)} damage to bosses`
         },
         firePool: {
           name: "Magma Pool",
           chance: .15,
           amount: .12,
           cooldownMs: 3e3,
-          describe: mm => `${om(.15*mm)} chance to leave a fire pool under the mob that burns for 3s`
+          describe: DD => `${PD(.15*DD)} chance to leave a fire pool under the mob that burns for 3s`
         },
         lifesteal: {
           name: "Bloodthirst",
           amount: .06,
-          describe: mm => `Heal ${om(.06*mm)} of the damage you deal`
+          describe: DD => `Heal ${PD(.06*DD)} of the damage you deal`
         },
         starfall: {
           name: "Starfall",
           chance: .1,
           amount: .6,
           cooldownMs: 4e3,
-          describe: mm => `${om(.1*mm)} chance to call a falling star that hits nearby mobs and slows them`
+          describe: DD => `${PD(.1*DD)} chance to call a falling star that hits nearby mobs and slows them`
         }
       },
-      bm = {
+      CD = {
         eclipseField: {
           name: "Eclipse Field",
           description: "Right-click: slow every mob within 6 blocks for 3s",
@@ -225,120 +225,120 @@ export const modules = {
           cooldownMs: 25e3
         }
       },
-      Vm = 56 == Qm.j ? am.c : null,
-      Dm = "skyblock:forged:";
+      FD = 56 == aD.j ? cD.b : null,
+      jD = "skyblock:forged:";
 
-    function um(mm, xm) {
-      return `${mm} ${xm}`
+    function VD(DD, ED) {
+      return `${DD} ${ED}`
     }
-    Xm.flatMap((mm => Om.map((xm => um(mm, xm)))));
+    mD.flatMap((DD => kD.map((ED => VD(DD, ED)))));
 
-    function Pm(mm) {
+    function eD(DD) {
       let {
-        blade: xm,
-        guard: Qm,
-        handle: am
-      } = mm;
-      return `${Dm}${xm.toLowerCase()}-${Qm.toLowerCase()}-${am.toLowerCase()}`
+        blade: ED,
+        guard: aD,
+        handle: cD
+      } = DD;
+      return `${jD}${ED.toLowerCase()}-${aD.toLowerCase()}-${cD.toLowerCase()}`
     }
 
-    function tm(mm) {
-      if (! function(mm) {
-          return "string" === typeof mm && mm.startsWith(Dm)
-        }(mm)) return null;
-      const xm = mm.slice(Dm.length).split("-").map((mm => Xm.find((xm => xm.toLowerCase() === mm))));
-      return 3 !== xm.length || xm.includes(void 0) ? null : {
-        blade: xm[0],
-        guard: xm[1],
-        handle: xm[2]
+    function bD(DD) {
+      if (! function(DD) {
+          return "string" === typeof DD && DD.startsWith(jD)
+        }(DD)) return null;
+      const ED = DD.slice(jD.length).split("-").map((DD => mD.find((ED => ED.toLowerCase() === DD))));
+      return 3 !== ED.length || ED.includes(void 0) ? null : {
+        blade: ED[0],
+        guard: ED[1],
+        handle: ED[2]
       }
     }
-    const Jm = new Map;
+    const WD = new Map;
 
-    function Am(mm) {
-      var xm;
-      let Qm = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Vm;
-      const am = "string" === typeof mm ? tm(mm) : mm;
-      if (null === am) return null;
-      const Xm = Pm(am),
-        Ym = Qm === Vm ? Jm.get(Xm) : void 0;
-      if (void 0 !== Ym) return Ym;
-      const Dm = function(mm, xm) {
-        var Qm, am, Xm, Ym, Vm, Dm, um, tm, Jm;
+    function wD(DD) {
+      var ED;
+      let aD = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : FD;
+      const cD = "string" === typeof DD ? bD(DD) : DD;
+      if (null === cD) return null;
+      const mD = eD(cD),
+        nD = aD === FD ? WD.get(mD) : void 0;
+      if (void 0 !== nD) return nD;
+      const jD = function(DD, ED) {
+        var aD, cD, mD, nD, FD, jD, VD, bD, WD;
         const {
-          blade: Am,
-          guard: Tm,
-          handle: rm
-        } = mm, dm = nm, sm = Am === Tm && Tm === rm, Gm = km((1 + dm[Am].bladeDamage) * (sm ? 1 + em : 1)), fm = null !== (Qm = xm.damageMultiplier) && void 0 !== Qm ? Qm : Gm, hm = null !== (am = xm.cooldownMultiplier) && void 0 !== am ? am : dm[rm].handleCooldown, Um = null !== (Xm = xm.knockbackMultiplier) && void 0 !== Xm ? Xm : km(1 + dm[rm].handleKnockback), Nm = null !== (Ym = xm.reachBonus) && void 0 !== Ym ? Ym : dm[rm].handleReach, wm = null !== (Vm = xm.damageReduction) && void 0 !== Vm ? Vm : dm[Tm].guardReduction, Im = null !== (Dm = xm.traits) && void 0 !== Dm ? Dm : function(mm) {
-          const xm = {},
-            Qm = {};
-          for (const gm of Om) {
-            var am, Xm;
-            const Om = nm[Zm(mm, gm)].trait;
-            null !== Om && (xm[Om] = (null !== (am = xm[Om]) && void 0 !== am ? am : 0) + cm[gm], Qm[Om] = (null !== (Xm = Qm[Om]) && void 0 !== Xm ? Xm : 0) + 1)
+          blade: wD,
+          guard: GD,
+          handle: tD
+        } = DD, KD = TD, HD = wD === GD && GD === tD, QD = AD((1 + KD[wD].bladeDamage) * (HD ? 1 + yD : 1)), rD = null !== (aD = ED.damageMultiplier) && void 0 !== aD ? aD : QD, qD = null !== (cD = ED.cooldownMultiplier) && void 0 !== cD ? cD : KD[tD].handleCooldown, BD = null !== (mD = ED.knockbackMultiplier) && void 0 !== mD ? mD : AD(1 + KD[tD].handleKnockback), JD = null !== (nD = ED.reachBonus) && void 0 !== nD ? nD : KD[tD].handleReach, RD = null !== (FD = ED.damageReduction) && void 0 !== FD ? FD : KD[GD].guardReduction, XD = null !== (jD = ED.traits) && void 0 !== jD ? jD : function(DD) {
+          const ED = {},
+            aD = {};
+          for (const vD of kD) {
+            var cD, mD;
+            const kD = TD[MD(DD, vD)].trait;
+            null !== kD && (ED[kD] = (null !== (cD = ED[kD]) && void 0 !== cD ? cD : 0) + sD[vD], aD[kD] = (null !== (mD = aD[kD]) && void 0 !== mD ? mD : 0) + 1)
           }
-          for (const Om of Object.keys(xm)) {
-            const mm = 3 === Qm[Om] ? ym : 2 === Qm[Om] ? Km : 1;
-            xm[Om] = km(xm[Om] * mm)
+          for (const kD of Object.keys(ED)) {
+            const DD = 3 === aD[kD] ? uD : 2 === aD[kD] ? ID : 1;
+            ED[kD] = AD(ED[kD] * DD)
           }
-          return xm
-        }(mm), Em = null !== (um = xm.ability) && void 0 !== um ? um : null, Bm = void 0 !== xm.name, pm = null !== (tm = xm.name) && void 0 !== tm ? tm : sm ? `Pure ${Am} Sword` : `${dm[Tm].epithet} ${Am} Sword`, lm = null !== (Jm = xm.lore) && void 0 !== Jm ? Jm : `Forged by the Forge Mother from a ${Am.toLowerCase()} blade, ${Tm.toLowerCase()} guard and ${rm.toLowerCase()} handle.`, Mm = function(mm) {
+          return ED
+        }(DD), oD = null !== (VD = ED.ability) && void 0 !== VD ? VD : null, LD = void 0 !== ED.name, xD = null !== (bD = ED.name) && void 0 !== bD ? bD : HD ? `Pure ${wD} Sword` : `${KD[GD].epithet} ${wD} Sword`, iD = null !== (WD = ED.lore) && void 0 !== WD ? WD : `Forged by the Forge Mother from a ${wD.toLowerCase()} blade, ${GD.toLowerCase()} guard and ${tD.toLowerCase()} handle.`, zD = function(DD) {
           let {
-            blade: xm,
-            guard: Qm,
-            handle: am
-          } = mm;
-          const Xm = nm;
-          return gm * (Xm[xm].value + Xm[Qm].value + Xm[am].value)
-        }(mm), im = dm[Am].value + dm[Tm].value + dm[rm].value, Wm = Bm ? "Tier 5" : im <= 4 ? "Tier 1" : im <= 8 ? "Tier 2" : im <= 14 ? "Tier 3" : im <= 22 ? "Tier 4" : "Tier 5", jm = [];
-        1 !== fm && jm.push(`${Sm(fm-1)} damage`);
-        1 !== hm && jm.push(`${om(1/hm-1)} faster strikes`);
-        1 !== Um && jm.push(`${Sm(Um-1)} knockback`);
-        Nm > 0 && jm.push(`+${Nm} reach`);
-        wm > 0 && jm.push(`${om(wm)} less damage taken while held`);
-        const qm = [];
-        for (const Om of Object.keys(Im)) qm.push(`${Fm[Om].name}: ${Fm[Om].describe(Im[Om])}`);
-        null !== Em && qm.push(`${bm[Em].name}: ${bm[Em].description}`);
-        return jm.push(...qm), {
-          id: Pm(mm),
-          parts: mm,
-          baseSword: dm[Am].baseSword,
-          displayName: pm,
-          lore: lm,
-          properties: jm,
-          effects: qm,
-          named: Bm,
-          damageMultiplier: fm,
-          cooldownMultiplier: hm,
-          knockbackMultiplier: Um,
-          reachBonus: Nm,
-          damageReduction: wm,
-          traits: Im,
-          ability: Em,
-          coalCost: Mm,
-          enchantmentTier: Wm,
-          powerMultiplier: km(fm / hm)
+            blade: ED,
+            guard: aD,
+            handle: cD
+          } = DD;
+          const mD = TD;
+          return vD * (mD[ED].value + mD[aD].value + mD[cD].value)
+        }(DD), fD = KD[wD].value + KD[GD].value + KD[tD].value, lD = LD ? "Tier 5" : fD <= 4 ? "Tier 1" : fD <= 8 ? "Tier 2" : fD <= 14 ? "Tier 3" : fD <= 22 ? "Tier 4" : "Tier 5", hD = [];
+        1 !== rD && hD.push(`${ND(rD-1)} damage`);
+        1 !== qD && hD.push(`${PD(1/qD-1)} faster strikes`);
+        1 !== BD && hD.push(`${ND(BD-1)} knockback`);
+        JD > 0 && hD.push(`+${JD} reach`);
+        RD > 0 && hD.push(`${PD(RD)} less damage taken while held`);
+        const YD = [];
+        for (const kD of Object.keys(XD)) YD.push(`${SD[kD].name}: ${SD[kD].describe(XD[kD])}`);
+        null !== oD && YD.push(`${CD[oD].name}: ${CD[oD].description}`);
+        return hD.push(...YD), {
+          id: eD(DD),
+          parts: DD,
+          baseSword: KD[wD].baseSword,
+          displayName: xD,
+          lore: iD,
+          properties: hD,
+          effects: YD,
+          named: LD,
+          damageMultiplier: rD,
+          cooldownMultiplier: qD,
+          knockbackMultiplier: BD,
+          reachBonus: JD,
+          damageReduction: RD,
+          traits: XD,
+          ability: oD,
+          coalCost: zD,
+          enchantmentTier: lD,
+          powerMultiplier: AD(rD / qD)
         }
-      }(am, null !== (xm = Qm[Xm]) && void 0 !== xm ? xm : {});
-      return Qm === Vm && Jm.set(Xm, Dm), Dm
+      }(cD, null !== (ED = aD[mD]) && void 0 !== ED ? ED : {});
+      return aD === FD && WD.set(mD, jD), jD
     }
 
-    function Zm(mm, xm) {
-      return "Blade" === xm ? mm.blade : "Guard" === xm ? mm.guard : mm.handle
+    function MD(DD, ED) {
+      return "Blade" === ED ? DD.blade : "Guard" === ED ? DD.guard : DD.handle
     }
 
-    function km(mm) {
-      return Math.round(100 * mm) / 100
+    function AD(DD) {
+      return Math.round(100 * DD) / 100
     }
 
-    function om(mm) {
-      return `${Math.round(100*mm)}%`
+    function PD(DD) {
+      return `${Math.round(100*DD)}%`
     }
 
-    function Sm(mm) {
-      return `${mm>=0?"+":""}${om(mm)}`
+    function ND(DD) {
+      return `${DD>=0?"+":""}${PD(DD)}`
     }
   }
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);

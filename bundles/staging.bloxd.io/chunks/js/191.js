@@ -1,42 +1,42 @@
 export const id = 191;
 export const ids = [191];
 export const modules = {
-  10923: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      C: () => dm,
-      E: () => Gm,
-      H: () => tm,
-      K: () => Zm,
-      O: () => km,
-      S: () => fm,
-      U: () => om,
-      c: () => Pm,
-      e: () => bm,
-      h: () => Sm,
-      k: () => Vm,
-      l: () => Am,
-      n: () => um,
-      p: () => Dm,
-      r: () => rm,
-      u: () => Jm,
-      w: () => Tm,
-      z: () => sm
+  10943: (DD, ED, aD) => {
+    aD.d(ED, {
+      A: () => HD,
+      C: () => KD,
+      G: () => QD,
+      H: () => bD,
+      I: () => MD,
+      M: () => AD,
+      N: () => rD,
+      R: () => PD,
+      d: () => eD,
+      e: () => CD,
+      f: () => ND,
+      i: () => FD,
+      k: () => wD,
+      m: () => VD,
+      q: () => jD,
+      t: () => tD,
+      u: () => WD,
+      w: () => GD
     });
-    var am = Qm(135),
-      Xm = Qm(123),
-      Om = Qm(433),
-      nm = Qm(10870),
-      gm = Qm(104),
-      Ym = Qm(110),
-      cm = Qm(10860),
-      Km = Qm(10845),
-      ym = Qm(10850);
-    const em = {
+    var cD = aD(148),
+      mD = aD(140),
+      kD = aD(412),
+      TD = aD(10905),
+      vD = aD(120),
+      nD = aD(128),
+      sD = aD(10901),
+      ID = aD(10880),
+      uD = aD(10894);
+    const yD = {
         win: "matchHistory:win",
         loss: "matchHistory:loss",
         draw: "matchHistory:draw"
       },
-      Fm = {
+      SD = {
         finalKills: {
           icon: "skull",
           labelKey: "postMatch:finalKills",
@@ -49,233 +49,233 @@ export const modules = {
         }
       };
 
-    function bm(mm) {
-      const xm = null === mm.team ? void 0 : (0, am.Z)(mm.team),
-        Qm = void 0 === xm ? null : (0, ym.e)(xm);
+    function CD(DD) {
+      const ED = null === DD.team ? void 0 : (0, cD.gb)(DD.team),
+        aD = void 0 === ED ? null : (0, uD.e)(ED);
       return {
-        result: mm.result,
-        resultKey: null === mm.result ? null : em[mm.result],
-        teamColour: Qm,
-        teamName: null === Qm ? null : mm.team,
-        place: mm.left ? null : mm.place,
-        kd: (Om = mm.kills, nm = mm.deaths, null === Om || null === nm ? null : {
-          kills: Om,
-          deaths: nm,
-          ratio: 0 === nm ? 0 === Om ? "0.00" : null : (Om / nm).toFixed(2)
+        result: DD.result,
+        resultKey: null === DD.result ? null : yD[DD.result],
+        teamColour: aD,
+        teamName: null === aD ? null : DD.team,
+        place: DD.left ? null : DD.place,
+        kd: (kD = DD.kills, TD = DD.deaths, null === kD || null === TD ? null : {
+          kills: kD,
+          deaths: TD,
+          ratio: 0 === TD ? 0 === kD ? "0.00" : null : (kD / TD).toFixed(2)
         }),
-        stats: mm.stats.flatMap((mm => {
-          const xm = (0, Xm.b)(Fm, mm.key);
-          return void 0 === xm ? [] : [{
-            key: mm.key,
-            value: mm.value,
-            ...xm
+        stats: DD.stats.flatMap((DD => {
+          const ED = (0, mD.b)(SD, DD.key);
+          return void 0 === ED ? [] : [{
+            key: DD.key,
+            value: DD.value,
+            ...ED
           }]
         })),
-        award: mm.award,
-        potg: null !== mm.potgEntityId,
-        saved: mm.saved,
-        left: mm.left
+        award: DD.award,
+        potg: null !== DD.potgEntityId,
+        saved: DD.saved,
+        left: DD.left
       };
-      var Om, nm
+      var kD, TD
     }
 
-    function Vm(mm) {
-      return Array.isArray(null === mm || void 0 === mm ? void 0 : mm.entries)
+    function FD(DD) {
+      return Array.isArray(null === DD || void 0 === DD ? void 0 : DD.entries)
     }
 
-    function Dm(mm) {
-      const xm = mm,
-        Qm = null === xm || void 0 === xm ? void 0 : xm.report;
-      return void 0 !== (null === xm || void 0 === xm ? void 0 : xm.potg) && [null === Qm || void 0 === Qm ? void 0 : Qm.players, null === Qm || void 0 === Qm ? void 0 : Qm.winnerIndices, null === Qm || void 0 === Qm ? void 0 : Qm.svpIndices, null === Qm || void 0 === Qm ? void 0 : Qm.columns, null === Qm || void 0 === Qm ? void 0 : Qm.advanced].every((mm => Array.isArray(mm)))
+    function jD(DD) {
+      const ED = DD,
+        aD = null === ED || void 0 === ED ? void 0 : ED.report;
+      return void 0 !== (null === ED || void 0 === ED ? void 0 : ED.potg) && [null === aD || void 0 === aD ? void 0 : aD.players, null === aD || void 0 === aD ? void 0 : aD.winnerIndices, null === aD || void 0 === aD ? void 0 : aD.svpIndices, null === aD || void 0 === aD ? void 0 : aD.columns, null === aD || void 0 === aD ? void 0 : aD.advanced].every((DD => Array.isArray(DD)))
     }
 
-    function um(mm) {
-      return mm instanceof Om.d && 435 === mm.httpCode && (0, nm.h)(mm.responseBody)
+    function VD(DD) {
+      return DD instanceof kD.e && 435 === DD.httpCode && (0, TD.k)(DD.responseBody)
     }
 
-    function Pm(mm) {
-      const xm = Math.max(0, Math.round(mm / 1e3)),
-        Qm = Math.floor(xm / 3600),
-        am = Math.floor(xm % 3600 / 60),
-        Xm = String(xm % 60).padStart(2, "0");
-      return Qm > 0 ? `${Qm}:${String(am).padStart(2,"0")}:${Xm}` : `${am}:${Xm}`
+    function eD(DD) {
+      const ED = Math.max(0, Math.round(DD / 1e3)),
+        aD = Math.floor(ED / 3600),
+        cD = Math.floor(ED % 3600 / 60),
+        mD = String(ED % 60).padStart(2, "0");
+      return aD > 0 ? `${aD}:${String(cD).padStart(2,"0")}:${mD}` : `${cD}:${mD}`
     }
 
-    function tm(mm, xm, Qm) {
-      return (0, am.K)(mm, xm, Qm)
+    function bD(DD, ED, aD) {
+      return (0, cD.U)(DD, ED, aD)
     }
 
-    function Jm(mm) {
-      var xm, Qm;
-      const am = Ym.c,
-        Om = null !== (xm = (0, Xm.b)(am, mm)) && void 0 !== xm ? xm : (0, Xm.b)(am, mm.split("_")[0]);
-      return null !== (Qm = null === Om || void 0 === Om ? void 0 : Om.title) && void 0 !== Qm ? Qm : null
+    function WD(DD) {
+      var ED, aD;
+      const cD = nD.c,
+        kD = null !== (ED = (0, mD.b)(cD, DD)) && void 0 !== ED ? ED : (0, mD.b)(cD, DD.split("_")[0]);
+      return null !== (aD = null === kD || void 0 === kD ? void 0 : kD.title) && void 0 !== aD ? aD : null
     }
 
-    function Am(mm, xm, Qm) {
-      return !xm && mm + nm.g < Qm
+    function wD(DD, ED, aD) {
+      return !ED && DD + TD.g < aD
     }
 
-    function Zm(mm, xm) {
-      return null !== xm && void 0 !== xm ? xm : mm
+    function MD(DD, ED) {
+      return null !== ED && void 0 !== ED ? ED : DD
     }
 
-    function km(mm, xm, Qm) {
-      var am;
-      const Xm = null !== (am = Qm.saved.get(mm)) && void 0 !== am ? am : xm;
-      return null !== Xm && Qm.removed.has(Xm) ? null : Xm
+    function AD(DD, ED, aD) {
+      var cD;
+      const mD = null !== (cD = aD.saved.get(DD)) && void 0 !== cD ? cD : ED;
+      return null !== mD && aD.removed.has(mD) ? null : mD
     }
 
-    function om(mm, xm) {
-      const Qm = km(mm.key, mm.savedKey, xm),
-        am = null !== Qm;
-      return am === mm.saved && Qm === mm.savedKey ? mm : {
-        ...mm,
-        saved: am,
-        savedKey: Qm
+    function PD(DD, ED) {
+      const aD = AD(DD.key, DD.savedKey, ED),
+        cD = null !== aD;
+      return cD === DD.saved && aD === DD.savedKey ? DD : {
+        ...DD,
+        saved: cD,
+        savedKey: aD
       }
     }
 
-    function Sm(mm) {
-      var xm;
-      const Qm = null === mm.viewerIndex || mm.viewerIndex === mm.ownerIndex ? void 0 : mm.report.players[mm.viewerIndex];
-      return (0, Km.k)(mm.report, Tm(mm), null !== (xm = null === Qm || void 0 === Qm ? void 0 : Qm.id) && void 0 !== xm ? xm : null)
+    function ND(DD) {
+      var ED;
+      const aD = null === DD.viewerIndex || DD.viewerIndex === DD.ownerIndex ? void 0 : DD.report.players[DD.viewerIndex];
+      return (0, ID.k)(DD.report, GD(DD), null !== (ED = null === aD || void 0 === aD ? void 0 : aD.id) && void 0 !== ED ? ED : null)
     }
 
-    function Tm(mm) {
-      var xm, Qm;
-      return null === mm.ownerIndex ? null : null !== (xm = null === (Qm = mm.report.players[mm.ownerIndex]) || void 0 === Qm ? void 0 : Qm.id) && void 0 !== xm ? xm : null
+    function GD(DD) {
+      var ED, aD;
+      return null === DD.ownerIndex ? null : null !== (ED = null === (aD = DD.report.players[DD.ownerIndex]) || void 0 === aD ? void 0 : aD.id) && void 0 !== ED ? ED : null
     }
 
-    function rm(mm) {
-      return null !== mm.potg && null !== mm.potg.playerIndex && mm.potg.playerIndex === mm.viewerIndex
+    function tD(DD) {
+      return null !== DD.potg && null !== DD.potg.playerIndex && DD.potg.playerIndex === DD.viewerIndex
     }
 
-    function dm(mm) {
-      var xm, Qm, am, Xm;
-      const Om = null !== (xm = null === (Qm = mm.potg) || void 0 === Qm ? void 0 : Qm.playerIndex) && void 0 !== xm ? xm : null;
-      return null === Om ? null : null !== (am = null === (Xm = mm.report.players[Om]) || void 0 === Xm ? void 0 : Xm.name) && void 0 !== am ? am : null
+    function KD(DD) {
+      var ED, aD, cD, mD;
+      const kD = null !== (ED = null === (aD = DD.potg) || void 0 === aD ? void 0 : aD.playerIndex) && void 0 !== ED ? ED : null;
+      return null === kD ? null : null !== (cD = null === (mD = DD.report.players[kD]) || void 0 === mD ? void 0 : mD.name) && void 0 !== cD ? cD : null
     }
 
-    function sm(mm) {
-      var xm;
-      return null === mm.potg ? null : null !== (xm = Reflect.get(mm.potg, "entityId")) && void 0 !== xm ? xm : null
+    function HD(DD) {
+      var ED;
+      return null === DD.potg ? null : null !== (ED = Reflect.get(DD.potg, "entityId")) && void 0 !== ED ? ED : null
     }
 
-    function Gm(mm, xm) {
-      let Qm = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {
+    function QD(DD, ED) {
+      let aD = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {
         from: "start",
         followEntityId: null
       };
-      return (0, cm.h)((0, gm.d)(xm), (0, cm.n)(mm, Qm))
+      return (0, sD.c)((0, vD.e)(ED), (0, sD.i)(DD, aD))
     }
 
-    function fm(mm) {
-      return void 0 === mm.highlights || !0 === mm.savedMatchesHidden ? null : mm.highlights
+    function rD(DD) {
+      return void 0 === DD.highlights || !0 === DD.savedMatchesHidden ? null : DD.highlights
     }
   },
-  10953: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      c: () => Vm,
-      f: () => Dm
+  10974: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => FD,
+      f: () => jD
     });
-    var am = Qm(54),
-      Xm = Qm(3937),
-      Om = Qm(10926),
-      nm = Qm(1994),
-      gm = Qm(10923),
-      Ym = Qm(10931);
-    const cm = {
-      save: Om.l,
-      remove: Om.k
+    var cD = aD(70),
+      mD = aD(3966),
+      kD = aD(10946),
+      TD = aD(2062),
+      vD = aD(10943),
+      nD = aD(10953);
+    const sD = {
+      save: kD.k,
+      remove: kD.h
     };
 
-    function Km(mm) {
-      const xm = new Error(`Social answered with no ${mm}`);
-      return console.error(xm), xm
+    function ID(DD) {
+      const ED = new Error(`Social answered with no ${DD}`);
+      return console.error(ED), ED
     }
 
-    function ym() {
+    function uD() {
       return Promise.reject(new Error("No sample data in player builds"))
     }
-    const em = [];
+    const yD = [];
 
-    function Fm(mm) {
-      return "ok" in mm && mm.ok && em.unshift(mm.clip), mm
+    function SD(DD) {
+      return "ok" in DD && DD.ok && yD.unshift(DD.clip), DD
     }
-    const bm = {
-      save: mm => ym().then((xm => xm.labMatchSaver().save(mm))).then(Fm),
-      remove: mm => ym().then((xm => xm.labMatchSaver().remove(mm))).then((xm => {
-        const Qm = em.findIndex((xm => xm.clipId === mm));
-        return xm && Qm >= 0 && em.splice(Qm, 1), xm
+    const CD = {
+      save: DD => uD().then((ED => ED.labMatchSaver().save(DD))).then(SD),
+      remove: DD => uD().then((ED => ED.labMatchSaver().remove(DD))).then((ED => {
+        const aD = yD.findIndex((ED => ED.clipId === DD));
+        return ED && aD >= 0 && yD.splice(aD, 1), ED
       }))
     };
 
-    function Vm(mm, xm, Qm, am) {
-      return Qm && am ? function() {
-        const mm = Date.now();
-        let xm = null;
-        const Qm = () => (xm ??= ym().then((xm => xm.labMatchHistorySource("matches", mm))), xm);
+    function FD(DD, ED, aD, cD) {
+      return aD && cD ? function() {
+        const DD = Date.now();
+        let ED = null;
+        const aD = () => (ED ??= uD().then((ED => ED.labMatchHistorySource("matches", DD))), ED);
         return {
-          getPage: (mm, xm) => Qm().then((Qm => Qm.getPage(mm, xm))),
-          getReport: mm => Qm().then((xm => xm.getReport(mm))),
-          saver: bm
+          getPage: (DD, ED) => aD().then((aD => aD.getPage(DD, ED))),
+          getReport: DD => aD().then((ED => ED.getReport(DD))),
+          saver: CD
         }
-      }() : function(mm, xm, Qm) {
+      }() : function(DD, ED, aD) {
         return {
-          async getPage(Qm, am) {
-            const Xm = await nm.b.getMatchHistory(mm, xm, Qm, am);
-            if (!(0, gm.k)(Xm)) throw Km("match history page");
-            return Xm
+          async getPage(aD, cD) {
+            const mD = await TD.b.getMatchHistory(DD, ED, aD, cD);
+            if (!(0, vD.i)(mD)) throw ID("match history page");
+            return mD
           },
-          async getReport(am) {
-            const Xm = await nm.b.getMatchReport(mm, am, Qm ? null : xm);
-            if (!(0, gm.p)(Xm)) throw Km("match report");
-            return Xm
+          async getReport(cD) {
+            const mD = await TD.b.getMatchReport(DD, cD, aD ? null : ED);
+            if (!(0, vD.q)(mD)) throw ID("match report");
+            return mD
           },
-          saver: Qm && (0, Ym.b)(mm.type) ? cm : null
+          saver: aD && (0, nD.b)(DD.type) ? sD : null
         }
-      }(mm, xm, Qm)
+      }(DD, ED, aD)
     }
 
-    function Dm(mm, xm) {
-      const Qm = (0, Xm.g)("matchHistory") && mm,
-        [nm, gm] = (0, am.useState)(null),
-        Ym = (0, Om.o)().version;
-      return (0, am.useEffect)((() => {
-        if (!Qm) return;
-        let mm = !1;
-        return ym().then((xm => {
-          mm || gm([...em, ...xm.labSavedClips(Date.now())])
-        }), (mm => {
-          console.warn("Failed to load sample saved matches", mm)
+    function jD(DD, ED) {
+      const aD = (0, mD.g)("matchHistory") && DD,
+        [TD, vD] = (0, cD.useState)(null),
+        nD = (0, kD.o)().version;
+      return (0, cD.useEffect)((() => {
+        if (!aD) return;
+        let DD = !1;
+        return uD().then((ED => {
+          DD || vD([...yD, ...ED.labSavedClips(Date.now())])
+        }), (DD => {
+          console.warn("Failed to load sample saved matches", DD)
         })), () => {
-          mm = !0
+          DD = !0
         }
-      }), [Qm, Ym]), Qm ? {
-        clips: nm,
-        saver: bm,
-        sample: Qm
+      }), [aD, nD]), aD ? {
+        clips: TD,
+        saver: CD,
+        sample: aD
       } : {
-        clips: xm,
-        saver: mm ? cm : null,
-        sample: Qm
+        clips: ED,
+        saver: DD ? sD : null,
+        sample: aD
       }
     }
   },
-  10931: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => Xm,
-      f: () => Om
+  10953: (DD, ED, aD) => {
+    aD.d(ED, {
+      b: () => mD,
+      e: () => kD
     });
-    var am = Qm(1165);
+    var cD = aD(1222);
 
-    function Xm(mm) {
-      return null !== mm && mm !== am.b.ANONYMOUS
+    function mD(DD) {
+      return null !== DD && DD !== cD.e.ANONYMOUS
     }
 
-    function Om(mm) {
-      switch (mm) {
+    function kD(DD) {
+      switch (DD) {
         case "saved":
           return {
             saved: !0, disabled: !0, loading: !1, note: null
@@ -315,78 +315,78 @@ export const modules = {
       }
     }
   },
-  10926: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      d: () => cm,
-      h: () => Km,
-      k: () => gm,
-      l: () => nm,
-      o: () => ym
+  10946: (DD, ED, aD) => {
+    aD.d(ED, {
+      e: () => sD,
+      g: () => ID,
+      h: () => vD,
+      k: () => TD,
+      o: () => uD
     });
-    var am = Qm(1994),
-      Xm = Qm(1397),
-      Om = Qm(7239);
-    async function nm(mm) {
+    var cD = aD(2062),
+      mD = aD(1456),
+      kD = aD(7321);
+    async function TD(DD) {
       try {
-        return await am.b.saveMatchHighlight(await Xm.userContextManager.getCurrentUserContext(), mm)
-      } catch (xm) {
-        return console.warn("Couldn't save the match", xm), {
+        return await cD.b.saveMatchHighlight(await mD.userContextManager.getCurrentUserContext(), DD)
+      } catch (ED) {
+        return console.warn("Couldn't save the match", ED), {
           error: "failed"
         }
       }
     }
-    async function gm(mm) {
+    async function vD(DD) {
       try {
-        return await am.b.removeMatchHighlight(await Xm.userContextManager.getCurrentUserContext(), mm), !0
-      } catch (xm) {
-        return console.warn("Couldn't remove the saved match", xm), !1
+        return await cD.b.removeMatchHighlight(await mD.userContextManager.getCurrentUserContext(), DD), !0
+      } catch (ED) {
+        return console.warn("Couldn't remove the saved match", ED), !1
       }
     }
-    const Ym = new Om.e({
+    const nD = new kD.e({
       saved: new Map,
       removed: new Set,
       version: 0
     });
 
-    function cm(mm, xm) {
+    function sD(DD, ED) {
       const {
-        saved: Qm,
-        removed: am,
-        version: Xm
-      } = Ym.get(), Om = new Set(am);
-      Om.delete(xm), Ym.set({
-        saved: new Map(Qm).set(mm, xm),
-        removed: Om,
-        version: Xm + 1
+        saved: aD,
+        removed: cD,
+        version: mD
+      } = nD.get(), kD = new Set(cD);
+      kD.delete(ED), nD.set({
+        saved: new Map(aD).set(DD, ED),
+        removed: kD,
+        version: mD + 1
       })
     }
 
-    function Km(mm) {
+    function ID(DD) {
       const {
-        saved: xm,
-        removed: Qm,
-        version: am
-      } = Ym.get();
-      Ym.set({
-        saved: xm,
-        removed: new Set(Qm).add(mm),
-        version: am + 1
+        saved: ED,
+        removed: aD,
+        version: cD
+      } = nD.get();
+      nD.set({
+        saved: ED,
+        removed: new Set(aD).add(DD),
+        version: cD + 1
       })
     }
 
-    function ym() {
-      return (0, Om.g)(Ym)
+    function uD() {
+      return (0, kD.i)(nD)
     }
   },
-  10940: (mm, xm, Qm) => {
-    Qm.d(xm, {
-      b: () => Xm,
-      d: () => am
+  10964: (DD, ED, aD) => {
+    aD.d(ED, {
+      d: () => mD,
+      g: () => cD
     });
-    const am = 3,
-      Xm = 20
+    const cD = 3,
+      mD = 20
   },
-  10823: () => {}
+  10867: () => {}
 };
 Object.freeze(modules);
-for (const mm in modules) Object.freeze(modules[mm]);
+for (const DD in modules) Object.freeze(modules[DD]);
