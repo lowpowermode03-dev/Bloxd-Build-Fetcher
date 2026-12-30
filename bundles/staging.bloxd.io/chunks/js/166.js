@@ -1,35 +1,35 @@
 export const id = 166;
 export const ids = [166, 167, 206];
 export const modules = {
-  8871: (KK, wK, iK) => {
-    iK.d(wK, {
-      d: () => pK.e,
-      e: () => aK,
-      h: () => pK.m
+  8742: (ww, dw, xw) => {
+    xw.d(dw, {
+      e: () => sw.h,
+      i: () => Kw,
+      l: () => sw.o
     });
-    var pK = iK(8877);
-    const aK = [!1, !0].flatMap((KK => ["terrain", "liquid", "model", "sky"].map((wK => ({
-      strict: KK,
-      program: wK
+    var sw = xw(8748);
+    const Kw = [!1, !0].flatMap((ww => ["terrain", "liquid", "model", "sky"].map((dw => ({
+      strict: ww,
+      program: dw
     })))))
   },
-  42657: (KK, wK, iK) => {
-    iK.r(wK), iK.d(wK, {
-      ShaderPackPage: () => sK,
-      harnessShaderPackMode: () => cK,
-      setHarnessUrlShaderPack: () => RK,
-      shaderPackPage: () => tK
+  42738: (ww, dw, xw) => {
+    xw.r(dw), xw.d(dw, {
+      ShaderPackPage: () => mw,
+      harnessShaderPackMode: () => Mw,
+      setHarnessUrlShaderPack: () => tw,
+      shaderPackPage: () => Yw
     });
-    var pK = iK(96),
-      aK = (iK(6456), iK(6479)),
-      AK = iK(6465),
-      XK = (iK(8871), iK(6452)),
-      VK = iK(1055),
-      rK = iK(11239),
-      QK = iK(6438),
-      WK = iK(6471);
-    iK(11216);
-    const UK = {
+    var sw = xw(106),
+      Kw = (xw(6402), xw(6421)),
+      ow = xw(6407),
+      vw = (xw(8742), xw(6396)),
+      Ow = xw(1133),
+      Ww = xw(11024),
+      Sw = xw(6384),
+      Cw = xw(6419);
+    xw(11e3);
+    const Hw = {
         status: "active",
         pack: {
           name: "Low Preset",
@@ -38,333 +38,333 @@ export const modules = {
           fromTestArm: !0
         }
       },
-      vK = {
+      bw = {
         status: "none"
       };
-    class sK {
+    class mw {
       constructor() {
         this.stored = null, this.compiling = null, this.pagePack = null, this.resolved = null, this.taken = !1
       }
       preload() {
         if (null === this.stored) {
-          if ((0, XK.h)(pK.featureFlags.settings.canUseShaderPacks) && !(0, WK.shaderPackPresetV2StartsHere)()) return this.stored = Promise.resolve(null), jK().then((KK => {
-            KK && (0, VK.i)(null)
+          if ((0, vw.g)(sw.featureFlags.settings.canUseShaderPacks) && !(0, Cw.shaderPackPresetV2StartsHere)()) return this.stored = Promise.resolve(null), Dw().then((ww => {
+            ww && (0, Ow.i)(null)
           })), this.stored;
-          this.prefetchHint() && !(0, VK.h)() && this.compiler().catch((() => {})), this.stored = this.readStored()
+          this.prefetchHint() && !(0, Ow.g)() && this.compiler().catch((() => {})), this.stored = this.readStored()
         }
         return this.stored
       }
       prefetchHint() {
-        return (0, XK.f)(pK.featureFlags.settings.canUseShaderPacks)
+        return (0, vw.e)(sw.featureFlags.settings.canUseShaderPacks)
       }
       async loadActivePreset() {
-        const KK = await this.load();
-        return "active" === KK.status ? KK.pack : null
+        const ww = await this.load();
+        return "active" === ww.status ? ww.pack : null
       }
       loadAhead() {
         return this.loadOnce()
       }
       load() {
-        return !this.taken && (0, AK.e)() && (this.stored = null, this.pagePack = null, this.resolved = null), this.taken = !0, this.loadOnce().then((KK => "active" === KK.status && (0, QK.shaderPackPresetTestDroppedHere)(KK.pack) ? vK : KK))
+        return !this.taken && (0, ow.b)() && (this.stored = null, this.pagePack = null, this.resolved = null), this.taken = !0, this.loadOnce().then((ww => "active" === ww.status && (0, Sw.shaderPackPresetTestDroppedHere)(ww.pack) ? bw : ww))
       }
       hasNone() {
-        var KK;
-        return "none" === (null === (KK = this.resolved) || void 0 === KK ? void 0 : KK.status)
+        var ww;
+        return "none" === (null === (ww = this.resolved) || void 0 === ww ? void 0 : ww.status)
       }
-      presetLabel(KK) {
-        var wK, iK;
-        return KK && "active" === (null === (wK = this.resolved) || void 0 === wK ? void 0 : wK.status) ? null !== (iK = this.resolved.pack.preset) && void 0 !== iK ? iK : "custom" : "none"
+      presetLabel(ww) {
+        var dw, xw;
+        return ww && "active" === (null === (dw = this.resolved) || void 0 === dw ? void 0 : dw.status) ? null !== (xw = this.resolved.pack.preset) && void 0 !== xw ? xw : "custom" : "none"
       }
-      block(KK) {
+      block(ww) {
         this.resolved = {
           status: "blocked",
-          messageKey: KK,
+          messageKey: ww,
           variants: null
         }, this.pagePack = Promise.resolve(this.resolved)
       }
       loadOnce() {
         if (null === this.pagePack) {
-          const KK = this.read().catch((KK => (console.error("Failed to load the shader pack", KK), vK))).then((wK => (this.pagePack === KK && (this.resolved = wK), wK)));
-          this.pagePack = KK
+          const ww = this.read().catch((ww => (console.error("Failed to load the shader pack", ww), bw))).then((dw => (this.pagePack === ww && (this.resolved = dw), dw)));
+          this.pagePack = ww
         }
         return this.pagePack
       }
       compiler() {
-        return this.compiling ??= Promise.all([iK.e(106), iK.e(202), iK.e(203), iK.e(209)]).then((() => iK(55200))).then((KK => (KK.prefetchCompiler(), KK))), this.compiling
+        return this.compiling ??= Promise.all([xw.e(106), xw.e(202), xw.e(203), xw.e(209)]).then((() => xw(55063))).then((ww => (ww.prefetchCompiler(), ww))), this.compiling
       }
       async readStored() {
-        const KK = await jK();
-        if (!KK) return KK;
-        const wK = null !== (0, aK.k)(KK);
-        void 0 === KK.preset || wK || iK.e(341).then((() => iK(44345))).catch((() => {}));
-        return (wK ? iK.e(210).then((() => iK(11236))).then((KK => {
+        const ww = await Dw();
+        if (!ww) return ww;
+        const dw = null !== (0, Kw.l)(ww);
+        void 0 === ww.preset || dw || xw.e(341).then((() => xw(44376))).catch((() => {}));
+        return (dw ? xw.e(210).then((() => xw(11021))).then((ww => {
           let {
-            reconcileStoredShaderPackHint: wK
-          } = KK;
-          return () => wK(null)
-        })) : this.compiler().then((KK => KK.reconcileHint))).then((async KK => (await this.pagePack, KK()))).catch((KK => {
-          console.error("Failed to correct the shader pack hint", KK)
-        })), KK
+            reconcileStoredShaderPackHint: dw
+          } = ww;
+          return () => dw(null)
+        })) : this.compiler().then((ww => ww.reconcileHint))).then((async ww => (await this.pagePack, ww()))).catch((ww => {
+          console.error("Failed to correct the shader pack hint", ww)
+        })), ww
       }
       async read() {
-        const KK = await this.preload();
-        if (!KK) return (0, WK.shaderPackPresetV2LowHere)() ? UK : null !== null ? null : vK;
-        const wK = (0, aK.k)(KK);
-        if (null === wK) return (await this.compiler()).compilePagePack(KK);
-        if (!await (0, aK.n)(KK)) return vK;
+        const ww = await this.preload();
+        if (!ww) return (0, Cw.shaderPackPresetV2LowHere)() ? Hw : null !== null ? null : bw;
+        const dw = (0, Kw.l)(ww);
+        if (null === dw) return (await this.compiler()).compilePagePack(ww);
+        if (!await (0, Kw.p)(ww)) return bw;
         const {
-          name: iK
-        } = KK.manifest;
+          name: xw
+        } = ww.manifest;
         return {
           status: "active",
           pack: {
-            name: iK,
-            builtIn: wK,
-            ...KK.preset && {
-              preset: KK.preset,
-              presetCopy: KK
+            name: xw,
+            builtIn: dw,
+            ...ww.preset && {
+              preset: ww.preset,
+              presetCopy: ww
             }
           }
         }
       }
     }
-    async function jK() {
-      if (!(0, XK.i)(pK.featureFlags.settings.canUseShaderPacks)) return null;
+    async function Dw() {
+      if (!(0, vw.j)(sw.featureFlags.settings.canUseShaderPacks)) return null;
       try {
-        const KK = await (0, rK.g)(!0);
-        return KK || (0, VK.i)("none"), await (0, WK.startShaderPackPresetV2)(KK), KK
-      } catch (KK) {
-        return console.error("Failed to read the stored shader pack", KK), (0, VK.i)(null), null
+        const ww = await (0, Ww.e)(!0);
+        return ww || (0, Ow.i)("none"), await (0, Cw.startShaderPackPresetV2)(ww), ww
+      } catch (ww) {
+        return console.error("Failed to read the stored shader pack", ww), (0, Ow.i)(null), null
       }
     }
-    const tK = new sK;
+    const Yw = new mw;
 
-    function RK(KK, wK) {}
+    function tw(ww, dw) {}
 
-    function cK() {
+    function Mw() {
       return null
     }
   },
-  11239: (KK, wK, iK) => {
-    iK.d(wK, {
-      e: () => aK,
-      g: () => AK
+  11024: (ww, dw, xw) => {
+    xw.d(dw, {
+      c: () => Kw,
+      e: () => ow
     });
-    var pK = iK(36);
-    const aK = "shaderPack";
-    async function AK() {
-      var KK;
-      let wK = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-      return null !== (KK = await pK.c.getItem(aK, wK)) && void 0 !== KK ? KK : null
+    var sw = xw(30);
+    const Kw = "shaderPack";
+    async function ow() {
+      var ww;
+      let dw = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+      return null !== (ww = await sw.h.getItem(Kw, dw)) && void 0 !== ww ? ww : null
     }
   },
-  11216: (KK, wK, iK) => {
-    iK.d(wK, {
-      d: () => XK,
-      shaderPackTextures: () => VK
+  11e3: (ww, dw, xw) => {
+    xw.d(dw, {
+      d: () => vw,
+      shaderPackTextures: () => Ow
     });
-    var pK = iK(8877);
-    let aK = null,
-      AK = null;
+    var sw = xw(8748);
+    let Kw = null,
+      ow = null;
 
-    function XK() {
-      return AK ??= Promise.all([iK.e(102), iK.e(178)]).then((() => iK(44337))).then((KK => {
+    function vw() {
+      return ow ??= Promise.all([xw.e(102), xw.e(178)]).then((() => xw(44371))).then((ww => {
         let {
-          FORMER_BLOCK_IMAGE_NAMES: wK,
-          textureNameToIndex: iK,
-          textureAnimationData: AK
-        } = KK;
-        return aK ??= (0, pK.h)(iK, AK, wK), aK
-      })), AK
+          FORMER_BLOCK_IMAGE_NAMES: dw,
+          textureNameToIndex: xw,
+          textureAnimationData: ow
+        } = ww;
+        return Kw ??= (0, sw.l)(xw, ow, dw), Kw
+      })), ow
     }
 
-    function VK() {
-      if (null === aK) throw new Error("Shader pack textures read before loadShaderPackTextures");
-      return aK
+    function Ow() {
+      if (null === Kw) throw new Error("Shader pack textures read before loadShaderPackTextures");
+      return Kw
     }
   },
-  8877: (KK, wK, iK) => {
-    iK.d(wK, {
-      A: () => vK,
-      c: () => VK,
-      d: () => XK,
-      e: () => pK,
-      h: () => tK,
-      i: () => UK,
-      m: () => aK,
-      q: () => AK,
-      t: () => QK,
-      x: () => WK
+  8748: (ww, dw, xw) => {
+    xw.d(dw, {
+      A: () => bw,
+      b: () => Ow,
+      f: () => vw,
+      h: () => sw,
+      l: () => Yw,
+      m: () => Hw,
+      o: () => Kw,
+      s: () => ow,
+      u: () => Sw,
+      w: () => Cw
     });
-    const pK = 5;
+    const sw = 5;
 
-    function aK(KK) {
-      return KK === pK
+    function Kw(ww) {
+      return ww === sw
     }
 
-    function AK(KK) {
-      return [...KK.features]
+    function ow(ww) {
+      return [...ww.features]
     }
-    const XK = 262144,
-      VK = 256,
-      rK = 256;
+    const vw = 262144,
+      Ow = 256,
+      Ww = 256;
 
-    function QK(KK) {
-      if ("object" !== typeof KK || null === KK || Array.isArray(KK)) return "The pack has no files.";
-      const wK = [];
-      for (const [iK, pK] of Object.entries(KK)) {
-        if ("string" !== typeof pK) return `${iK} isn't text.`;
-        wK.push({
-          path: iK,
-          source: pK
+    function Sw(ww) {
+      if ("object" !== typeof ww || null === ww || Array.isArray(ww)) return "The pack has no files.";
+      const dw = [];
+      for (const [xw, sw] of Object.entries(ww)) {
+        if ("string" !== typeof sw) return `${xw} isn't text.`;
+        dw.push({
+          path: xw,
+          source: sw
         })
       }
-      return wK.sort(((KK, wK) => UK(KK.path, wK.path))),
-        function(KK) {
-          if (0 === KK.length) return "The pack has no .wgsl files.";
-          if (KK.length > VK) return `The pack has more than ${VK} .wgsl files.`;
-          const wK = new Set;
+      return dw.sort(((ww, dw) => Hw(ww.path, dw.path))),
+        function(ww) {
+          if (0 === ww.length) return "The pack has no .wgsl files.";
+          if (ww.length > Ow) return `The pack has more than ${Ow} .wgsl files.`;
+          const dw = new Set;
           for (const {
-              path: iK
+              path: xw
             }
-            of KK) {
-            const KK = sK(iK);
-            if (null !== KK) return KK;
-            if (wK.has(iK)) return `The pack has two files at ${iK}.`;
-            wK.add(iK)
+            of ww) {
+            const ww = mw(xw);
+            if (null !== ww) return ww;
+            if (dw.has(xw)) return `The pack has two files at ${xw}.`;
+            dw.add(xw)
           }
-          return vK(KK) > XK ? `The pack's .wgsl files are over ${XK/1024} KB in total.` : null
-        }(wK) ?? wK
+          return bw(ww) > vw ? `The pack's .wgsl files are over ${vw/1024} KB in total.` : null
+        }(dw) ?? dw
     }
 
-    function WK(KK) {
-      const wK = {};
-      for (const iK of KK) wK[iK.path] = iK.source;
-      return wK
+    function Cw(ww) {
+      const dw = {};
+      for (const xw of ww) dw[xw.path] = xw.source;
+      return dw
     }
 
-    function UK(KK, wK) {
-      return KK < wK ? -1 : KK > wK ? 1 : 0
+    function Hw(ww, dw) {
+      return ww < dw ? -1 : ww > dw ? 1 : 0
     }
 
-    function vK(KK) {
-      const wK = new TextEncoder;
-      let iK = 0;
+    function bw(ww) {
+      const dw = new TextEncoder;
+      let xw = 0;
       for (const {
-          source: pK
+          source: sw
         }
-        of KK) iK += wK.encode(pK).byteLength;
-      return iK
+        of ww) xw += dw.encode(sw).byteLength;
+      return xw
     }
 
-    function sK(KK) {
-      if (!KK.toLowerCase().endsWith(".wgsl")) return `${KK} isn't a .wgsl file.`;
-      if (KK.length > rK) return `A file path is over ${rK} characters.`;
-      if (KK.includes("\\") || /[\u0000-\u001f]/.test(KK)) return `${KK} isn't a valid file path.`;
-      return KK.split("/").some((KK => "" === KK || "." === KK || ".." === KK)) ? `${KK} isn't a valid file path.` : null
+    function mw(ww) {
+      if (!ww.toLowerCase().endsWith(".wgsl")) return `${ww} isn't a .wgsl file.`;
+      if (ww.length > Ww) return `A file path is over ${Ww} characters.`;
+      if (ww.includes("\\") || /[\u0000-\u001f]/.test(ww)) return `${ww} isn't a valid file path.`;
+      return ww.split("/").some((ww => "" === ww || "." === ww || ".." === ww)) ? `${ww} isn't a valid file path.` : null
     }
-    const jK = /^(.*)\[rot\[([1-4])$/;
+    const Dw = /^(.*)\[rot\[([1-4])$/;
 
-    function tK(KK, wK) {
-      let iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
-      const pK = new Map;
-      wK.forEach(((KK, wK) => {
+    function Yw(ww, dw) {
+      let xw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
+      const sw = new Map;
+      dw.forEach(((ww, dw) => {
         let {
-          numAnimStates: iK,
-          animStartIdx: aK
-        } = KK;
-        for (let AK = 1; AK < iK; AK++) pK.set(aK + AK - 1, wK)
+          numAnimStates: xw,
+          animStartIdx: Kw
+        } = ww;
+        for (let ow = 1; ow < xw; ow++) sw.set(Kw + ow - 1, dw)
       }));
-      const aK = Object.entries(KK),
-        AK = new Map;
-      for (const [tK, RK] of aK) {
-        const KK = jK.exec(tK);
-        "1" === KK?.[2] && AK.set(KK[1], RK + 1)
+      const Kw = Object.entries(ww),
+        ow = new Map;
+      for (const [Yw, tw] of Kw) {
+        const ww = Dw.exec(Yw);
+        "1" === ww?.[2] && ow.set(ww[1], tw + 1)
       }
-      const XK = KK => {
-          const wK = jK.exec(KK);
-          return wK && AK.has(wK[1]) ? {
-            root: wK[1],
-            rotation: Number(wK[2]) - 1
+      const vw = ww => {
+          const dw = Dw.exec(ww);
+          return dw && ow.has(dw[1]) ? {
+            root: dw[1],
+            rotation: Number(dw[2]) - 1
           } : null
         },
-        VK = new Set(aK.map((KK => {
-          let [wK] = KK;
-          return XK(wK)?.root ?? wK
+        Ow = new Set(Kw.map((ww => {
+          let [dw] = ww;
+          return vw(dw)?.root ?? dw
         }))),
-        rK = (KK, iK) => {
-          const pK = KK.replace(/_?0$/, "");
-          return (wK[iK]?.numAnimStates ?? 0) > 1 && !VK.has(pK) ? pK : KK
+        Ww = (ww, xw) => {
+          const sw = ww.replace(/_?0$/, "");
+          return (dw[xw]?.numAnimStates ?? 0) > 1 && !Ow.has(sw) ? sw : ww
         },
-        QK = new Map;
-      for (const [jK, tK] of aK) QK.set(tK, rK(XK(jK)?.root ?? jK, tK));
-      const WK = aK.reduce(((KK, wK) => {
-          let [, iK] = wK;
-          return Math.max(KK, iK + 1)
+        Sw = new Map;
+      for (const [Dw, Yw] of Kw) Sw.set(Yw, Ww(vw(Dw)?.root ?? Dw, Yw));
+      const Cw = Kw.reduce(((ww, dw) => {
+          let [, xw] = dw;
+          return Math.max(ww, xw + 1)
         }), 0),
-        UK = Array.from({
-          length: WK
-        }, ((KK, wK) => ({
-          id: wK + 1,
+        Hw = Array.from({
+          length: Cw
+        }, ((ww, dw) => ({
+          id: dw + 1,
           rotation: 0
         }))),
-        vK = new Map,
-        sK = new Map;
-      for (const [jK, tK] of aK) {
-        const KK = XK(jK),
-          wK = pK.get(tK);
-        if (void 0 !== wK) {
-          const iK = QK.get(wK);
-          sK.set(jK, {
-            name: jK,
-            texture: iK,
+        bw = new Map,
+        mw = new Map;
+      for (const [Dw, Yw] of Kw) {
+        const ww = vw(Dw),
+          dw = sw.get(Yw);
+        if (void 0 !== dw) {
+          const xw = Sw.get(dw);
+          mw.set(Dw, {
+            name: Dw,
+            texture: xw,
             kind: "frame"
-          }), KK && !sK.has(KK.root) && sK.set(KK.root, {
-            name: KK.root,
-            texture: iK,
+          }), ww && !mw.has(ww.root) && mw.set(ww.root, {
+            name: ww.root,
+            texture: xw,
             kind: "frame"
           });
           continue
         }
-        const iK = QK.get(tK),
-          aK = KK?.root ?? jK;
-        if (iK !== aK && sK.set(aK, {
-            name: aK,
-            texture: iK,
+        const xw = Sw.get(Yw),
+          Kw = ww?.root ?? Dw;
+        if (xw !== Kw && mw.set(Kw, {
+            name: Kw,
+            texture: xw,
             kind: "frame"
-          }), KK) {
-          const wK = AK.get(KK.root);
-          UK[tK] = {
-            id: wK,
-            rotation: KK.rotation
-          }, vK.set(iK, wK), sK.set(jK, {
-            name: jK,
-            texture: iK,
+          }), ww) {
+          const dw = ow.get(ww.root);
+          Hw[Yw] = {
+            id: dw,
+            rotation: ww.rotation
+          }, bw.set(xw, dw), mw.set(Dw, {
+            name: Dw,
+            texture: xw,
             kind: "rotation"
           })
-        } else vK.set(iK, tK + 1)
+        } else bw.set(xw, Yw + 1)
       }
-      for (const jK of vK.keys()) sK.delete(jK);
-      for (const [jK, tK] of iK) {
-        const KK = vK.get(tK);
-        void 0 === KK || vK.has(jK) || (vK.set(jK, KK), sK.delete(jK))
+      for (const Dw of bw.keys()) mw.delete(Dw);
+      for (const [Dw, Yw] of xw) {
+        const ww = bw.get(Yw);
+        void 0 === ww || bw.has(Dw) || (bw.set(Dw, ww), mw.delete(Dw))
       }
       return {
-        named: [...vK].sort(((KK, wK) => {
-          let [iK] = KK, [pK] = wK;
-          return iK < pK ? -1 : iK > pK ? 1 : 0
-        })).map((KK => {
-          let [wK, iK] = KK;
+        named: [...bw].sort(((ww, dw) => {
+          let [xw] = ww, [sw] = dw;
+          return xw < sw ? -1 : xw > sw ? 1 : 0
+        })).map((ww => {
+          let [dw, xw] = ww;
           return {
-            name: wK,
-            id: iK
+            name: dw,
+            id: xw
           }
         })),
-        aliases: [...sK.values()],
-        layers: UK
+        aliases: [...mw.values()],
+        layers: Hw
       }
     }
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

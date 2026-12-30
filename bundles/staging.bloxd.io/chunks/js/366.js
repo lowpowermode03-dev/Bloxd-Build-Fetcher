@@ -1,26 +1,26 @@
 export const id = 366;
 export const ids = [366];
 export const modules = {
-  55374: (KK, wK, iK) => {
-    function pK() {
-      return pK = Object.assign ? Object.assign.bind() : function(KK) {
-        for (var wK = 1; wK < arguments.length; wK++) {
-          var iK = arguments[wK];
-          for (var pK in iK)({}).hasOwnProperty.call(iK, pK) && (KK[pK] = iK[pK])
+  55210: (ww, dw, xw) => {
+    function sw() {
+      return sw = Object.assign ? Object.assign.bind() : function(ww) {
+        for (var dw = 1; dw < arguments.length; dw++) {
+          var xw = arguments[dw];
+          for (var sw in xw)({}).hasOwnProperty.call(xw, sw) && (ww[sw] = xw[sw])
         }
-        return KK
-      }, pK.apply(null, arguments)
+        return ww
+      }, sw.apply(null, arguments)
     }
-    iK.d(wK, {
-      b: () => vK,
-      e: () => VK
+    xw.d(dw, {
+      d: () => bw,
+      e: () => Ow
     });
-    var aK = !1;
+    var Kw = !1;
     try {
-      aK = "undefined" !== typeof localStorage
-    } catch (jK) {}
-    var AK = "undefined" !== typeof process,
-      XK = aK && "function" === typeof localStorage.getItem && localStorage.getItem("DEBUG") || AK && {
+      Kw = "undefined" !== typeof localStorage
+    } catch (Dw) {}
+    var ow = "undefined" !== typeof process,
+      vw = Kw && "function" === typeof localStorage.getItem && localStorage.getItem("DEBUG") || ow && {
         NODE_ENV: "production",
         PUBLIC_URL: "",
         WDS_SOCKET_HOST: void 0,
@@ -28,141 +28,141 @@ export const modules = {
         WDS_SOCKET_PORT: void 0,
         FAST_REFRESH: !0,
         REACT_APP_DEV_URLS: "false"
-      }.DEBUG ? console.log : function(KK) {
+      }.DEBUG ? console.log : function(ww) {
         return ""
       };
 
-    function VK(KK, wK, iK, aK, AK) {
-      void 0 === aK && (aK = {});
-      var XK = pK({}, WK(iK), aK),
-        VK = function(KK, wK, iK, aK, AK) {
-          var XK = [].concat(wK),
-            VK = sK(KK, iK, aK),
-            rK = VK.compilerHost,
-            QK = VK.updateFile,
-            WK = VK.deleteFile,
-            UK = new Map,
-            vK = 0,
-            jK = pK({}, rK, {
+    function Ow(ww, dw, xw, Kw, ow) {
+      void 0 === Kw && (Kw = {});
+      var vw = sw({}, Cw(xw), Kw),
+        Ow = function(ww, dw, xw, Kw, ow) {
+          var vw = [].concat(dw),
+            Ow = mw(ww, xw, Kw),
+            Ww = Ow.compilerHost,
+            Sw = Ow.updateFile,
+            Cw = Ow.deleteFile,
+            Hw = new Map,
+            bw = 0,
+            Dw = sw({}, Ww, {
               getProjectVersion: function() {
-                return vK.toString()
+                return bw.toString()
               },
               getCompilationSettings: function() {
-                return iK
+                return xw
               },
               getCustomTransformers: function() {
-                return AK
+                return ow
               },
               getScriptFileNames: function() {
-                return XK.slice()
+                return vw.slice()
               },
-              getScriptSnapshot: function(wK) {
-                var iK = KK.readFile(wK);
-                if (iK && "string" === typeof iK) return aK.ScriptSnapshot.fromString(iK)
+              getScriptSnapshot: function(dw) {
+                var xw = ww.readFile(dw);
+                if (xw && "string" === typeof xw) return Kw.ScriptSnapshot.fromString(xw)
               },
-              getScriptVersion: function(KK) {
-                return UK.get(KK) || "0"
+              getScriptVersion: function(ww) {
+                return Hw.get(ww) || "0"
               },
-              writeFile: KK.writeFile
+              writeFile: ww.writeFile
             }),
-            tK = {
-              languageServiceHost: jK,
-              updateFile: function(KK) {
-                vK++, UK.set(KK.fileName, vK.toString()), XK.includes(KK.fileName) || XK.push(KK.fileName), QK(KK)
+            Yw = {
+              languageServiceHost: Dw,
+              updateFile: function(ww) {
+                bw++, Hw.set(ww.fileName, bw.toString()), vw.includes(ww.fileName) || vw.push(ww.fileName), Sw(ww)
               },
-              deleteFile: function(KK) {
-                vK++, UK.set(KK.fileName, vK.toString());
-                var wK = XK.indexOf(KK.fileName); - 1 !== wK && XK.splice(wK, 1), WK(KK)
+              deleteFile: function(ww) {
+                bw++, Hw.set(ww.fileName, bw.toString());
+                var dw = vw.indexOf(ww.fileName); - 1 !== dw && vw.splice(dw, 1), Cw(ww)
               }
             };
-          return tK
-        }(KK, wK, XK, iK, AK),
-        rK = VK.languageServiceHost,
-        QK = VK.updateFile,
-        UK = VK.deleteFile,
-        vK = iK.createLanguageService(rK),
-        jK = vK.getCompilerOptionsDiagnostics();
-      if (jK.length) {
-        var tK = sK(KK, aK, iK);
-        throw new Error(iK.formatDiagnostics(jK, tK.compilerHost))
+          return Yw
+        }(ww, dw, vw, xw, ow),
+        Ww = Ow.languageServiceHost,
+        Sw = Ow.updateFile,
+        Hw = Ow.deleteFile,
+        bw = xw.createLanguageService(Ww),
+        Dw = bw.getCompilerOptionsDiagnostics();
+      if (Dw.length) {
+        var Yw = mw(ww, Kw, xw);
+        throw new Error(xw.formatDiagnostics(Dw, Yw.compilerHost))
       }
       return {
         name: "vfs",
-        sys: KK,
-        languageService: vK,
-        getSourceFile: function(KK) {
-          var wK;
-          return null == (wK = vK.getProgram()) ? void 0 : wK.getSourceFile(KK)
+        sys: ww,
+        languageService: bw,
+        getSourceFile: function(ww) {
+          var dw;
+          return null == (dw = bw.getProgram()) ? void 0 : dw.getSourceFile(ww)
         },
-        createFile: function(KK, wK) {
-          QK(iK.createSourceFile(KK, wK, XK.target, !1))
+        createFile: function(ww, dw) {
+          Sw(xw.createSourceFile(ww, dw, vw.target, !1))
         },
-        updateFile: function(KK, wK, pK) {
-          var aK = vK.getProgram().getSourceFile(KK);
-          if (!aK) throw new Error("Did not find a source file for " + KK);
-          var AK = aK.text,
-            XK = null != pK ? pK : iK.createTextSpan(0, AK.length),
-            VK = AK.slice(0, XK.start) + wK + AK.slice(XK.start + XK.length),
-            rK = iK.updateSourceFile(aK, VK, {
-              span: XK,
-              newLength: wK.length
+        updateFile: function(ww, dw, sw) {
+          var Kw = bw.getProgram().getSourceFile(ww);
+          if (!Kw) throw new Error("Did not find a source file for " + ww);
+          var ow = Kw.text,
+            vw = null != sw ? sw : xw.createTextSpan(0, ow.length),
+            Ow = ow.slice(0, vw.start) + dw + ow.slice(vw.start + vw.length),
+            Ww = xw.updateSourceFile(Kw, Ow, {
+              span: vw,
+              newLength: dw.length
             });
-          QK(rK)
+          Sw(Ww)
         },
-        deleteFile: function(KK) {
-          var wK = vK.getProgram().getSourceFile(KK);
-          wK && UK(wK)
+        deleteFile: function(ww) {
+          var dw = bw.getProgram().getSourceFile(ww);
+          dw && Hw(dw)
         }
       }
     }
 
-    function rK(KK) {
-      throw new Error("Method '" + KK + "' is not implemented.")
+    function Ww(ww) {
+      throw new Error("Method '" + ww + "' is not implemented.")
     }
 
-    function QK(KK, wK) {
+    function Sw(ww, dw) {
       return function() {
-        for (var iK = arguments.length, pK = new Array(iK), aK = 0; aK < iK; aK++) pK[aK] = arguments[aK];
-        var AK = wK.apply(void 0, pK),
-          VK = "string" === typeof AK ? AK.slice(0, 80) + "..." : AK;
-        return XK.apply(void 0, ["> " + KK].concat(pK)), XK("< " + VK), AK
+        for (var xw = arguments.length, sw = new Array(xw), Kw = 0; Kw < xw; Kw++) sw[Kw] = arguments[Kw];
+        var ow = dw.apply(void 0, sw),
+          Ow = "string" === typeof ow ? ow.slice(0, 80) + "..." : ow;
+        return vw.apply(void 0, ["> " + ww].concat(sw)), vw("< " + Ow), ow
       }
     }
-    var WK = function(KK) {
-        return pK({}, KK.getDefaultCompilerOptions(), {
-          jsx: KK.JsxEmit.React,
+    var Cw = function(ww) {
+        return sw({}, ww.getDefaultCompilerOptions(), {
+          jsx: ww.JsxEmit.React,
           strict: !0,
           esModuleInterop: !0,
-          module: KK.ModuleKind.ESNext,
+          module: ww.ModuleKind.ESNext,
           suppressOutputPathCheck: !0,
           skipLibCheck: !0,
           skipDefaultLibCheck: !0
-        }, KK.versionMajorMinor && Number(KK.versionMajorMinor.split(".")[0]) >= 6 ? {
+        }, ww.versionMajorMinor && Number(ww.versionMajorMinor.split(".")[0]) >= 6 ? {
           ignoreDeprecations: "6.0"
         } : {
-          moduleResolution: KK.ModuleResolutionKind.NodeJs
+          moduleResolution: ww.ModuleResolutionKind.NodeJs
         })
       },
-      UK = function(KK) {
-        return KK.replace("/", "/lib.").toLowerCase()
+      Hw = function(ww) {
+        return ww.replace("/", "/lib.").toLowerCase()
       };
 
-    function vK(KK) {
+    function bw(ww) {
       return {
         args: [],
         createDirectory: function() {
-          return rK("createDirectory")
+          return Ww("createDirectory")
         },
-        directoryExists: QK("directoryExists", (function(wK) {
-          return Array.from(KK.keys()).some((function(KK) {
-            return KK.startsWith(wK)
+        directoryExists: Sw("directoryExists", (function(dw) {
+          return Array.from(ww.keys()).some((function(ww) {
+            return ww.startsWith(dw)
           }))
         })),
         exit: function() {
-          return rK("exit")
+          return Ww("exit")
         },
-        fileExists: QK("fileExists", (function(wK) {
-          return KK.has(wK) || KK.has(UK(wK))
+        fileExists: Sw("fileExists", (function(dw) {
+          return ww.has(dw) || ww.has(Hw(dw))
         })),
         getCurrentDirectory: function() {
           return "/"
@@ -171,64 +171,64 @@ export const modules = {
           return []
         },
         getExecutingFilePath: function() {
-          return rK("getExecutingFilePath")
+          return Ww("getExecutingFilePath")
         },
-        readDirectory: QK("readDirectory", (function(wK) {
-          return "/" === wK ? Array.from(KK.keys()) : []
+        readDirectory: Sw("readDirectory", (function(dw) {
+          return "/" === dw ? Array.from(ww.keys()) : []
         })),
-        readFile: QK("readFile", (function(wK) {
-          var iK;
-          return null != (iK = KK.get(wK)) ? iK : KK.get(UK(wK))
+        readFile: Sw("readFile", (function(dw) {
+          var xw;
+          return null != (xw = ww.get(dw)) ? xw : ww.get(Hw(dw))
         })),
-        resolvePath: function(KK) {
-          return KK
+        resolvePath: function(ww) {
+          return ww
         },
         newLine: "\n",
         useCaseSensitiveFileNames: !0,
         write: function() {
-          return rK("write")
+          return Ww("write")
         },
-        writeFile: function(wK, iK) {
-          KK.set(wK, iK)
+        writeFile: function(dw, xw) {
+          ww.set(dw, xw)
         },
-        deleteFile: function(wK) {
-          KK.delete(wK)
+        deleteFile: function(dw) {
+          ww.delete(dw)
         }
       }
     }
 
-    function sK(KK, wK, iK) {
-      var aK = new Map;
+    function mw(ww, dw, xw) {
+      var Kw = new Map;
       return {
-        compilerHost: pK({}, KK, {
-          getCanonicalFileName: function(KK) {
-            return KK
+        compilerHost: sw({}, ww, {
+          getCanonicalFileName: function(ww) {
+            return ww
           },
           getDefaultLibFileName: function() {
-            return "/" + iK.getDefaultLibFileName(wK)
+            return "/" + xw.getDefaultLibFileName(dw)
           },
           getNewLine: function() {
-            return KK.newLine
+            return ww.newLine
           },
-          getSourceFile: function(pK, AK) {
-            var XK, VK;
-            return aK.get(pK) || (VK = iK.createSourceFile(pK, KK.readFile(pK), null != (XK = null != AK ? AK : wK.target) ? XK : WK(iK).target, !1), aK.set(VK.fileName, VK), VK)
+          getSourceFile: function(sw, ow) {
+            var vw, Ow;
+            return Kw.get(sw) || (Ow = xw.createSourceFile(sw, ww.readFile(sw), null != (vw = null != ow ? ow : dw.target) ? vw : Cw(xw).target, !1), Kw.set(Ow.fileName, Ow), Ow)
           },
           useCaseSensitiveFileNames: function() {
-            return KK.useCaseSensitiveFileNames
+            return ww.useCaseSensitiveFileNames
           }
         }),
-        updateFile: function(wK) {
-          var iK = aK.has(wK.fileName);
-          return KK.writeFile(wK.fileName, wK.text), aK.set(wK.fileName, wK), iK
+        updateFile: function(dw) {
+          var xw = Kw.has(dw.fileName);
+          return ww.writeFile(dw.fileName, dw.text), Kw.set(dw.fileName, dw), xw
         },
-        deleteFile: function(wK) {
-          var iK = aK.has(wK.fileName);
-          return aK.delete(wK.fileName), KK.deleteFile(wK.fileName), iK
+        deleteFile: function(dw) {
+          var xw = Kw.has(dw.fileName);
+          return Kw.delete(dw.fileName), ww.deleteFile(dw.fileName), xw
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

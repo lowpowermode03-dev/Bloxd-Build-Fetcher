@@ -1,58 +1,58 @@
 export const id = 125;
 export const ids = [125];
 export const modules = {
-  42574: (KK, wK, iK) => {
-    iK.d(wK, {
-      c: () => WK,
-      d: () => VK,
-      e: () => QK,
-      g: () => rK,
-      i: () => uK
+  42650: (ww, dw, xw) => {
+    xw.d(dw, {
+      b: () => Cw,
+      f: () => Ow,
+      i: () => Sw,
+      l: () => Ww,
+      o: () => Vw
     });
-    var pK = iK(432),
-      aK = iK(2480),
-      AK = iK(8645);
-    class XK {
-      constructor(KK, wK) {
-        this.width = KK, this.capacity = wK, this.data = void 0, this.next = 0, this.size = 0, this.data = new Float64Array(KK * wK)
+    var sw = xw(483),
+      Kw = xw(2582),
+      ow = xw(8527);
+    class vw {
+      constructor(ww, dw) {
+        this.width = ww, this.capacity = dw, this.data = void 0, this.next = 0, this.size = 0, this.data = new Float64Array(ww * dw)
       }
-      push(KK) {
-        let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        const iK = this.data,
-          pK = this.next * this.width;
-        for (let aK = 0; aK < this.width; aK++) iK[pK + aK] = KK[wK + aK];
+      push(ww) {
+        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        const xw = this.data,
+          sw = this.next * this.width;
+        for (let Kw = 0; Kw < this.width; Kw++) xw[sw + Kw] = ww[dw + Kw];
         this.next = (this.next + 1) % this.capacity, this.size = Math.min(this.size + 1, this.capacity)
       }
       rows() {
-        let KK = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1 / 0;
-        const iK = [],
-          pK = (this.next - this.size + this.capacity) % this.capacity;
-        for (let aK = 0; aK < this.size; aK++) {
-          const AK = (pK + aK) % this.capacity * this.width;
-          this.data[AK + KK] >= wK && iK.push(Array.from(this.data.subarray(AK, AK + this.width)))
+        let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1 / 0;
+        const xw = [],
+          sw = (this.next - this.size + this.capacity) % this.capacity;
+        for (let Kw = 0; Kw < this.size; Kw++) {
+          const ow = (sw + Kw) % this.capacity * this.width;
+          this.data[ow + ww] >= dw && xw.push(Array.from(this.data.subarray(ow, ow + this.width)))
         }
-        return iK
+        return xw
       }
       lines() {
-        return this.rows().map((KK => KK.join(",")))
+        return this.rows().map((ww => ww.join(",")))
       }
     }
-    const VK = 16,
-      rK = {
+    const Ow = 16,
+      Ww = {
         idle: 0,
-        fU: 1,
-        VZ: 2,
-        sZ: 3,
-        Rj: 4
+        Vb: 1,
+        Wk: 2,
+        Yk: 3,
+        aD: 4
       },
-      QK = {
+      Sw = {
         none: 0,
         skipped: 1,
         paced: 2,
         drawn: 3
       },
-      WK = {
+      Cw = {
         lockGained: 1,
         lockLost: 2,
         lockError: 3,
@@ -66,91 +66,91 @@ export const modules = {
         stepsLost: 11,
         cameraSetsLost: 12
       },
-      UK = 12e3,
-      vK = ["nowMs", "dtMs", "rawX", "rawY", "turnedX", "turnedY", "outcome", "velocityX", "velocityY", "limit", "menu", "lookFrozen", "lockless", "unpointedDrops", "menuDrops", "frozenDrops"],
-      sK = ["timeStamp", "nowMs", "movementX", "movementY", "locked"],
-      jK = ["nowMs", "dtMs", "heading", "pitch", "kind"],
-      tK = ["nowMs", "source", "headingBefore", "pitchBefore", "headingAfter", "pitchAfter"],
-      RK = ["nowMs", "change", "count"];
+      Hw = 12e3,
+      bw = ["nowMs", "dtMs", "rawX", "rawY", "turnedX", "turnedY", "outcome", "velocityX", "velocityY", "limit", "menu", "lookFrozen", "lockless", "unpointedDrops", "menuDrops", "frozenDrops"],
+      mw = ["timeStamp", "nowMs", "movementX", "movementY", "locked"],
+      Dw = ["nowMs", "dtMs", "heading", "pitch", "kind"],
+      Yw = ["nowMs", "source", "headingBefore", "pitchBefore", "headingAfter", "pitchAfter"],
+      tw = ["nowMs", "change", "count"];
 
-    function cK(KK) {
-      return "js" === KK ? WK.jsClient : WK.wasmClient
+    function Mw(ww) {
+      return "js" === ww ? Cw.jsClient : Cw.wasmClient
     }
-    class PK {
+    class nw {
       constructor() {
-        this.steps = new XK(VK, UK), this.events = new XK(sK.length, UK), this.frames = new XK(jK.length, UK), this.cameraSets = new XK(AK.u, 256), this.changes = new XK(RK.length, 256)
+        this.steps = new vw(Ow, Hw), this.events = new vw(mw.length, Hw), this.frames = new vw(Dw.length, Hw), this.cameraSets = new vw(ow.w, 256), this.changes = new vw(tw.length, 256)
       }
     }
-    const uK = new class {
+    const Vw = new class {
       constructor() {
-        this.rings = null, this.sample = new Float64Array(sK.length), this.startedClient = null, this.startedAtMs = 0
+        this.rings = null, this.sample = new Float64Array(mw.length), this.startedClient = null, this.startedAtMs = 0
       }
       get client() {
         return this.startedClient
       }
-      start(KK, wK) {
-        this.startedClient = KK, this.startedAtMs = performance.now(), null !== this.rings ? this.change(cK(KK)) : wK && this.allocate()
+      start(ww, dw) {
+        this.startedClient = ww, this.startedAtMs = performance.now(), null !== this.rings ? this.change(Mw(ww)) : dw && this.allocate()
       }
       lockGained() {
-        this.allocate(), this.change(WK.lockGained)
+        this.allocate(), this.change(Cw.lockGained)
       }
       allocate() {
-        null === this.rings && (this.rings = new PK, null !== this.startedClient && this.changeAt(this.startedAtMs, cK(this.startedClient), 1))
+        null === this.rings && (this.rings = new nw, null !== this.startedClient && this.changeAt(this.startedAtMs, Mw(this.startedClient), 1))
       }
-      step(KK, wK) {
-        var iK;
-        KK[wK + 6] !== rK.Rj && (null === (iK = this.rings) || void 0 === iK || iK.steps.push(KK, wK))
+      step(ww, dw) {
+        var xw;
+        ww[dw + 6] !== Ww.aD && (null === (xw = this.rings) || void 0 === xw || xw.steps.push(ww, dw))
       }
-      cameraSet(KK, wK) {
-        var iK;
-        null === (iK = this.rings) || void 0 === iK || iK.cameraSets.push(KK, wK)
+      cameraSet(ww, dw) {
+        var xw;
+        null === (xw = this.rings) || void 0 === xw || xw.cameraSets.push(ww, dw)
       }
-      mouseMove(KK, wK) {
-        const iK = this.rings;
-        if (null === iK) return;
-        const pK = this.sample;
-        pK[0] = KK.timeStamp, pK[1] = performance.now(), pK[2] = KK.movementX, pK[3] = KK.movementY, pK[4] = wK ? 1 : 0, iK.events.push(pK)
+      mouseMove(ww, dw) {
+        const xw = this.rings;
+        if (null === xw) return;
+        const sw = this.sample;
+        sw[0] = ww.timeStamp, sw[1] = performance.now(), sw[2] = ww.movementX, sw[3] = ww.movementY, sw[4] = dw ? 1 : 0, xw.events.push(sw)
       }
-      frame(KK, wK, iK, pK) {
-        const aK = this.rings;
-        if (null === aK || pK === QK.none) return;
-        const AK = this.sample;
-        AK[0] = performance.now(), AK[1] = KK, AK[2] = wK, AK[3] = iK, AK[4] = pK, aK.frames.push(AK)
+      frame(ww, dw, xw, sw) {
+        const Kw = this.rings;
+        if (null === Kw || sw === Sw.none) return;
+        const ow = this.sample;
+        ow[0] = performance.now(), ow[1] = ww, ow[2] = dw, ow[3] = xw, ow[4] = sw, Kw.frames.push(ow)
       }
-      change(KK) {
-        let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        this.changeAt(performance.now(), KK, wK)
+      change(ww) {
+        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        this.changeAt(performance.now(), ww, dw)
       }
-      changeAt(KK, wK, iK) {
-        const pK = this.rings;
-        if (null === pK) return;
-        const aK = this.sample;
-        aK[0] = KK, aK[1] = wK, aK[2] = iK, pK.changes.push(aK)
+      changeAt(ww, dw, xw) {
+        const sw = this.rings;
+        if (null === sw) return;
+        const Kw = this.sample;
+        Kw[0] = ww, Kw[1] = dw, Kw[2] = xw, sw.changes.push(Kw)
       }
       dumpText() {
-        var KK, wK;
-        const iK = this.rings;
-        return [`look records (${this.startedClient}): ${vK.join(",")}`, ...null !== (KK = null === iK || void 0 === iK ? void 0 : iK.steps.lines()) && void 0 !== KK ? KK : [], `mousemove events: ${sK.join(",")}`, ...null !== (wK = null === iK || void 0 === iK ? void 0 : iK.events.lines()) && void 0 !== wK ? wK : []].join("\n")
+        var ww, dw;
+        const xw = this.rings;
+        return [`look records (${this.startedClient}): ${bw.join(",")}`, ...null !== (ww = null === xw || void 0 === xw ? void 0 : xw.steps.lines()) && void 0 !== ww ? ww : [], `mousemove events: ${mw.join(",")}`, ...null !== (dw = null === xw || void 0 === xw ? void 0 : xw.events.lines()) && void 0 !== dw ? dw : []].join("\n")
       }
-      toJson(KK, wK) {
-        var iK;
-        const aK = KK - 6e4,
-          AK = this.rings,
-          XK = function(KK, wK) {
-            var iK;
-            let pK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-            const AK = null !== (iK = null === KK || void 0 === KK ? void 0 : KK.rows(pK, aK)) && void 0 !== iK ? iK : [];
+      toJson(ww, dw) {
+        var xw;
+        const Kw = ww - 6e4,
+          ow = this.rings,
+          vw = function(ww, dw) {
+            var xw;
+            let sw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+            const ow = null !== (xw = null === ww || void 0 === ww ? void 0 : ww.rows(sw, Kw)) && void 0 !== xw ? xw : [];
             return {
-              columns: wK,
-              fromMs: 0 === AK.length ? null : AK[0][pK],
-              rows: AK
+              columns: dw,
+              fromMs: 0 === ow.length ? null : ow[0][sw],
+              rows: ow
             }
           };
         return {
-          version: pK.b,
-          client: null !== (iK = this.startedClient) && void 0 !== iK ? iK : "not started",
+          version: sw.e,
+          client: null !== (xw = this.startedClient) && void 0 !== xw ? xw : "not started",
           savedAt: (new Date).toISOString(),
-          savedAtMs: KK,
+          savedAtMs: ww,
           keptMs: 6e4,
           page: window.location.href,
           userAgent: navigator.userAgent,
@@ -159,66 +159,66 @@ export const modules = {
             width: window.screen.width,
             height: window.screen.height
           },
-          vj: null !== document.pointerLockElement,
+          JD: null !== document.pointerLockElement,
           visibility: document.visibilityState,
-          ...wK,
-          outcomes: rK,
-          frameKinds: QK,
-          changes: WK,
-          lookSteps: XK(null === AK || void 0 === AK ? void 0 : AK.steps, vK),
-          mouseMoves: XK(null === AK || void 0 === AK ? void 0 : AK.events, sK, 1),
-          frames: XK(null === AK || void 0 === AK ? void 0 : AK.frames, jK),
-          cameraSets: XK(null === AK || void 0 === AK ? void 0 : AK.cameraSets, tK),
-          pageChanges: XK(null === AK || void 0 === AK ? void 0 : AK.changes, RK)
+          ...dw,
+          outcomes: Ww,
+          frameKinds: Sw,
+          changes: Cw,
+          lookSteps: vw(null === ow || void 0 === ow ? void 0 : ow.steps, bw),
+          mouseMoves: vw(null === ow || void 0 === ow ? void 0 : ow.events, mw, 1),
+          frames: vw(null === ow || void 0 === ow ? void 0 : ow.frames, Dw),
+          cameraSets: vw(null === ow || void 0 === ow ? void 0 : ow.cameraSets, Yw),
+          pageChanges: vw(null === ow || void 0 === ow ? void 0 : ow.changes, tw)
         }
       }
-      save(KK) {
-        const wK = JSON.stringify(this.toJson(performance.now(), KK));
-        (0, aK.d)(new Blob([wK], {
+      save(ww) {
+        const dw = JSON.stringify(this.toJson(performance.now(), ww));
+        (0, Kw.e)(new Blob([dw], {
           type: "application/json"
         }), `bloxd-mouse-look-${(new Date).toISOString().replace(/[:.]/g,"-")}.json`)
       }
     }
   },
-  42565: (KK, wK, iK) => {
-    iK.r(wK), iK.d(wK, {
-      LOOK_DEBUG_HEADER: () => UK,
-      endLookDebugTake: () => PK,
-      saveLookCapture: () => uK,
-      startLookDebug: () => cK
+  42648: (ww, dw, xw) => {
+    xw.r(dw), xw.d(dw, {
+      LOOK_DEBUG_HEADER: () => Hw,
+      endLookDebugTake: () => nw,
+      saveLookCapture: () => Vw,
+      startLookDebug: () => Mw
     });
-    var pK = iK(8645),
-      aK = iK(2373),
-      AK = iK(2708);
-    const XK = new Map(Object.entries(pK.F).map((KK => {
-      let [wK, iK] = KK;
-      return [iK, wK]
+    var sw = xw(8527),
+      Kw = xw(2482),
+      ow = xw(2792);
+    const vw = new Map(Object.entries(sw.F).map((ww => {
+      let [dw, xw] = ww;
+      return [xw, dw]
     })));
 
-    function VK(KK) {
-      return (0, AK.p)(KK).toFixed(1)
+    function Ow(ww) {
+      return (0, ow.v)(ww).toFixed(1)
     }
 
-    function rK(KK, wK) {
-      return `camera set by ${XK.get(KK[wK+1])}: heading ${`${VK(KK[wK+2])} -> ${VK(KK[wK+4])}`} deg, pitch ${`${VK(KK[wK+3])} -> ${VK(KK[wK+5])}`} deg, at ${KK[wK].toFixed(1)} ms`
+    function Ww(ww, dw) {
+      return `camera set by ${vw.get(ww[dw+1])}: heading ${`${Ow(ww[dw+2])} -> ${Ow(ww[dw+4])}`} deg, pitch ${`${Ow(ww[dw+3])} -> ${Ow(ww[dw+5])}`} deg, at ${ww[dw].toFixed(1)} ms`
     }
-    var QK = iK(42574),
-      WK = iK(1200);
-    const UK = 2;
+    var Sw = xw(42650),
+      Cw = xw(1271);
+    const Hw = 2;
 
-    function vK(KK) {
-      return Number.isFinite(KK) ? String(Math.round(10 * KK) / 10) : String(KK)
+    function bw(ww) {
+      return Number.isFinite(ww) ? String(Math.round(10 * ww) / 10) : String(ww)
     }
 
-    function sK(KK) {
-      return Number.isFinite(KK) ? KK.toFixed(1) : String(KK)
+    function mw(ww) {
+      return Number.isFinite(ww) ? ww.toFixed(1) : String(ww)
     }
-    class jK {
+    class Dw {
       constructor() {
-        this.frames = 0, this.looked = 0, this.idle = 0, this.VZ = 0, this.pastLimit = 0, this.lockSkips = 0, this.Rj = 0, this.lost = 0, this.dropped = 0, this.longFrames = 0, this.dtMin = 1 / 0, this.dtMax = 0, this.dtSum = 0, this.raw = [0, 0], this.rawFrames = 0, this.turned = [0, 0], this.peakRate = 0, this.events = 0, this.eventMax = 0, this.bigEvents = 0, this.cameraSets = 0, this.cameraSetsLost = 0, this.menuFrames = 0, this.frozenFrames = 0, this.locklessFrames = 0, this.unpointedDrops = 0, this.menuDrops = 0, this.frozenDrops = 0, this.pointers = new Map, this.pointerMoves = 0, this.outliers = 0, this.eventLines = 0, this.suppressed = 0
+        this.frames = 0, this.looked = 0, this.idle = 0, this.Wk = 0, this.pastLimit = 0, this.lockSkips = 0, this.aD = 0, this.lost = 0, this.dropped = 0, this.longFrames = 0, this.dtMin = 1 / 0, this.dtMax = 0, this.dtSum = 0, this.raw = [0, 0], this.rawFrames = 0, this.turned = [0, 0], this.peakRate = 0, this.events = 0, this.eventMax = 0, this.bigEvents = 0, this.cameraSets = 0, this.cameraSetsLost = 0, this.menuFrames = 0, this.frozenFrames = 0, this.locklessFrames = 0, this.unpointedDrops = 0, this.menuDrops = 0, this.frozenDrops = 0, this.pointers = new Map, this.pointerMoves = 0, this.outliers = 0, this.eventLines = 0, this.suppressed = 0
       }
       moved() {
-        return this.events > 0 || 0 !== this.raw[0] || 0 !== this.raw[1] || this.lockSkips > 0 || this.VZ > 0 || this.dropped > 0 || this.cameraSets > 0
+        return this.events > 0 || 0 !== this.raw[0] || 0 !== this.raw[1] || this.lockSkips > 0 || this.Wk > 0 || this.dropped > 0 || this.cameraSets > 0
       }
       unlooked() {
         return this.locklessFrames > 0 && this.pointerMoves >= 2 && 0 === this.rawFrames
@@ -227,216 +227,216 @@ export const modules = {
         return this.locklessFrames > 0 || this.unpointedDrops > 0 || this.menuDrops > 0 || this.frozenDrops > 0
       }
       hasEvent() {
-        return this.VZ > 0 || this.pastLimit > 0 || this.bigEvents > 0 || this.dropped > 0 || this.cameraSets > 0
+        return this.Wk > 0 || this.pastLimit > 0 || this.bigEvents > 0 || this.dropped > 0 || this.cameraSets > 0
       }
     }
-    class tK {
+    class Yw {
       constructor() {
-        var KK = this;
-        this.topicOn = (0, aK.p)("look"), this.remote = (0, aK.r)(), this.tally = new jK, this.takes = null, this.started = !1, this.unlookedAtMs = -1 / 0, this.record = function(wK) {
-          let iK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-          if (QK.i.step(wK, iK), !KK.topicOn) return;
-          const pK = wK[iK],
-            aK = wK[iK + 1],
-            AK = wK[iK + 2],
-            XK = wK[iK + 3],
-            VK = wK[iK + 4],
-            rK = wK[iK + 5],
-            WK = wK[iK + 6],
-            UK = wK[iK + 7],
-            jK = wK[iK + 8],
-            tK = wK[iK + 9],
-            RK = KK.tally;
-          switch (RK.frames++, RK.menuFrames += wK[iK + 10], RK.frozenFrames += wK[iK + 11], RK.locklessFrames += wK[iK + 12], RK.unpointedDrops += wK[iK + 13], RK.menuDrops += wK[iK + 14], RK.frozenDrops += wK[iK + 15], WK) {
-            case QK.g.idle:
-              return void RK.idle++;
-            case QK.g.Rj:
-              return void RK.Rj++;
-            case QK.g.sZ:
-              return RK.lockSkips++, void(0 === AK && 0 === XK || KK.outlier(`lock skip dropped raw (${vK(AK)}, ${vK(XK)}) at ${sK(pK)} ms`))
+        var ww = this;
+        this.topicOn = (0, Kw.m)("look"), this.remote = (0, Kw.p)(), this.tally = new Dw, this.takes = null, this.started = !1, this.unlookedAtMs = -1 / 0, this.record = function(dw) {
+          let xw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+          if (Sw.o.step(dw, xw), !ww.topicOn) return;
+          const sw = dw[xw],
+            Kw = dw[xw + 1],
+            ow = dw[xw + 2],
+            vw = dw[xw + 3],
+            Ow = dw[xw + 4],
+            Ww = dw[xw + 5],
+            Cw = dw[xw + 6],
+            Hw = dw[xw + 7],
+            Dw = dw[xw + 8],
+            Yw = dw[xw + 9],
+            tw = ww.tally;
+          switch (tw.frames++, tw.menuFrames += dw[xw + 10], tw.frozenFrames += dw[xw + 11], tw.locklessFrames += dw[xw + 12], tw.unpointedDrops += dw[xw + 13], tw.menuDrops += dw[xw + 14], tw.frozenDrops += dw[xw + 15], Cw) {
+            case Sw.l.idle:
+              return void tw.idle++;
+            case Sw.l.aD:
+              return void tw.aD++;
+            case Sw.l.Yk:
+              return tw.lockSkips++, void(0 === ow && 0 === vw || ww.outlier(`lock skip dropped raw (${bw(ow)}, ${bw(vw)}) at ${mw(sw)} ms`))
           }
-          RK.looked++, Number.isFinite(aK) && (RK.dtMin = Math.min(RK.dtMin, aK), RK.dtMax = Math.max(RK.dtMax, aK), RK.dtSum += aK, aK > 0 && (RK.peakRate = Math.max(RK.peakRate, Math.hypot(VK, rK) / aK))), RK.raw[0] += AK, RK.raw[1] += XK, 0 === AK && 0 === XK || RK.rawFrames++, RK.turned[0] += VK, RK.turned[1] += rK;
-          const cK = Math.abs(AK) > tK || Math.abs(XK) > tK,
-            PK = `raw (${vK(AK)}, ${vK(XK)}) over ${sK(aK)} ms, limit ${vK(tK)}, filter v (${UK.toFixed(3)}, ${jK.toFixed(3)}) px/ms, at ${sK(pK)} ms`;
-          WK === QK.g.VZ ? (RK.VZ++, KK.outlier(`spike put right: ${PK} -> turned (${vK(VK)}, ${vK(rK)})`)) : cK ? (RK.pastLimit++, KK.outlier(`kept past limit: ${PK}`)) : aK > 50 && (RK.longFrames++, KK.remote || KK.outlier(`long frame: ${PK}, turned in full`))
-        }, this.pointerType = "none", this.pointerMoved = !1, this.onPointer = KK => {
-          this.pointerType = KK.pointerType, this.pointerMoved = "pointermove" === KK.type
-        }, this.onMouseMove = KK => {
-          var wK;
-          const iK = null !== document.pointerLockElement;
-          if (QK.i.mouseMove(KK, iK), !this.topicOn) return;
-          const pK = this.tally,
+          tw.looked++, Number.isFinite(Kw) && (tw.dtMin = Math.min(tw.dtMin, Kw), tw.dtMax = Math.max(tw.dtMax, Kw), tw.dtSum += Kw, Kw > 0 && (tw.peakRate = Math.max(tw.peakRate, Math.hypot(Ow, Ww) / Kw))), tw.raw[0] += ow, tw.raw[1] += vw, 0 === ow && 0 === vw || tw.rawFrames++, tw.turned[0] += Ow, tw.turned[1] += Ww;
+          const Mw = Math.abs(ow) > Yw || Math.abs(vw) > Yw,
+            nw = `raw (${bw(ow)}, ${bw(vw)}) over ${mw(Kw)} ms, limit ${bw(Yw)}, filter v (${Hw.toFixed(3)}, ${Dw.toFixed(3)}) px/ms, at ${mw(sw)} ms`;
+          Cw === Sw.l.Wk ? (tw.Wk++, ww.outlier(`spike put right: ${nw} -> turned (${bw(Ow)}, ${bw(Ww)})`)) : Mw ? (tw.pastLimit++, ww.outlier(`kept past limit: ${nw}`)) : Kw > 50 && (tw.longFrames++, ww.remote || ww.outlier(`long frame: ${nw}, turned in full`))
+        }, this.pointerType = "none", this.pointerMoved = !1, this.onPointer = ww => {
+          this.pointerType = ww.pointerType, this.pointerMoved = "pointermove" === ww.type
+        }, this.onMouseMove = ww => {
+          var dw;
+          const xw = null !== document.pointerLockElement;
+          if (Sw.o.mouseMove(ww, xw), !this.topicOn) return;
+          const sw = this.tally,
             {
-              movementX: aK,
-              movementY: AK
-            } = KK;
-          pK.events++, pK.pointers.set(this.pointerType, (null !== (wK = pK.pointers.get(this.pointerType)) && void 0 !== wK ? wK : 0) + 1);
-          const XK = Math.max(Math.abs(aK), Math.abs(AK));
-          pK.eventMax = Math.max(pK.eventMax, XK), XK > 0 && ("touch" !== this.pointerType || this.pointerMoved) && pK.pointerMoves++, XK >= 200 && (pK.bigEvents++, this.eventOutlier(`big mousemove (${aK}, ${AK}) at ${sK(KK.timeStamp)} ms, lock ${iK?"held":"free"}`))
+              movementX: Kw,
+              movementY: ow
+            } = ww;
+          sw.events++, sw.pointers.set(this.pointerType, (null !== (dw = sw.pointers.get(this.pointerType)) && void 0 !== dw ? dw : 0) + 1);
+          const vw = Math.max(Math.abs(Kw), Math.abs(ow));
+          sw.eventMax = Math.max(sw.eventMax, vw), vw > 0 && ("touch" !== this.pointerType || this.pointerMoved) && sw.pointerMoves++, vw >= 200 && (sw.bigEvents++, this.eventOutlier(`big mousemove (${Kw}, ${ow}) at ${mw(ww.timeStamp)} ms, lock ${xw?"held":"free"}`))
         }, this.onLockChange = () => {
-          const KK = document.pointerLockElement;
-          KK ? QK.i.lockGained() : QK.i.change(QK.c.lockLost), this.topicOn && (0, aK.l)("look", `pointer lock ${KK?`gained (${KK.tagName.toLowerCase()})`:"lost"} at ${sK(performance.now())} ms`)
+          const ww = document.pointerLockElement;
+          ww ? Sw.o.lockGained() : Sw.o.change(Sw.b.lockLost), this.topicOn && (0, Kw.h)("look", `pointer lock ${ww?`gained (${ww.tagName.toLowerCase()})`:"lost"} at ${mw(performance.now())} ms`)
         }, this.onLockError = () => {
-          QK.i.change(QK.c.lockError), this.topicOn && (0, aK.l)("look", `pointer lock request failed at ${sK(performance.now())} ms`)
+          Sw.o.change(Sw.b.lockError), this.topicOn && (0, Kw.h)("look", `pointer lock request failed at ${mw(performance.now())} ms`)
         }, this.onVisibility = () => {
-          QK.i.change("hidden" === document.visibilityState ? QK.c.hidden : QK.c.visible), this.topicOn && (0, aK.l)("look", `page ${document.visibilityState} at ${sK(performance.now())} ms`)
+          Sw.o.change("hidden" === document.visibilityState ? Sw.b.hidden : Sw.b.visible), this.topicOn && (0, Kw.h)("look", `page ${document.visibilityState} at ${mw(performance.now())} ms`)
         }, this.onFocus = () => {
-          QK.i.change(QK.c.focus)
+          Sw.o.change(Sw.b.focus)
         }, this.onBlur = () => {
-          QK.i.change(QK.c.blur)
+          Sw.o.change(Sw.b.blur)
         }, this.flush = () => {
           if (this.takeRecords(), !this.topicOn) return;
-          const KK = this.tally;
-          if (this.tally = new jK, !KK.moved()) return;
-          if (this.remote && !KK.hasEvent()) {
-            const wK = performance.now();
-            if (!KK.unlooked() || wK - this.unlookedAtMs < 1e4) return;
-            this.unlookedAtMs = wK
+          const ww = this.tally;
+          if (this.tally = new Dw, !ww.moved()) return;
+          if (this.remote && !ww.hasEvent()) {
+            const dw = performance.now();
+            if (!ww.unlooked() || dw - this.unlookedAtMs < 1e4) return;
+            this.unlookedAtMs = dw
           }
-          const wK = KK.looked > 0 ? KK.dtSum / KK.looked : NaN,
-            iK = [`${KK.frames} frames (${KK.looked} looked, ${KK.idle} idle${"wasm"===QK.i.client?`, ${KK.Rj} carried`:""})`, `dt avg ${sK(wK)} min ${sK(KK.dtMin)} max ${sK(KK.dtMax)}, ${KK.longFrames} long`, `${KK.events} mousemoves (max ${vK(KK.eventMax)} px, ${KK.bigEvents} big)`, `raw (${vK(KK.raw[0])}, ${vK(KK.raw[1])}) turned (${vK(KK.turned[0])}, ${vK(KK.turned[1])})`, `peak ${KK.peakRate.toFixed(2)} px/ms`, `put right ${KK.VZ}, past limit ${KK.pastLimit}, lock skips ${KK.lockSkips}`, "lock " + (document.pointerLockElement ? "held" : "free")];
-          KK.dropped > 0 && iK.push(`${KK.dropped} doubled spike copies dropped`), KK.cameraSets > 0 && iK.push(`${KK.cameraSets} camera sets`), KK.cameraSetsLost > 0 && iK.push(`${KK.cameraSetsLost} camera set records lost`), KK.lost > 0 && iK.push(`${KK.lost} records lost`), KK.suppressed > 0 && iK.push(`${KK.suppressed} outlier lines not shown`), (0, aK.l)("look", `1s: ${iK.join("; ")}`);
-          const pK = [];
-          KK.events > 0 && pK.push(`moves by pointer: ${Array.from(KK.pointers,(KK=>{let[wK,iK]=KK;return`${wK} ${iK}`})).join(", ")}`), "wasm" === QK.i.client && pK.push(`menu ${KK.menuFrames}, frozen ${KK.frozenFrames}, lockless ${KK.locklessFrames} frames`, `moves dropped: unpointed ${KK.unpointedDrops}, menu ${KK.menuDrops}, frozen ${KK.frozenDrops}`), pK.length > 0 && (!this.remote || KK.inputWorthLogging()) && (0, aK.l)("look", `1s input: ${pK.join("; ")}`)
+          const dw = ww.looked > 0 ? ww.dtSum / ww.looked : NaN,
+            xw = [`${ww.frames} frames (${ww.looked} looked, ${ww.idle} idle${"wasm"===Sw.o.client?`, ${ww.aD} carried`:""})`, `dt avg ${mw(dw)} min ${mw(ww.dtMin)} max ${mw(ww.dtMax)}, ${ww.longFrames} long`, `${ww.events} mousemoves (max ${bw(ww.eventMax)} px, ${ww.bigEvents} big)`, `raw (${bw(ww.raw[0])}, ${bw(ww.raw[1])}) turned (${bw(ww.turned[0])}, ${bw(ww.turned[1])})`, `peak ${ww.peakRate.toFixed(2)} px/ms`, `put right ${ww.Wk}, past limit ${ww.pastLimit}, lock skips ${ww.lockSkips}`, "lock " + (document.pointerLockElement ? "held" : "free")];
+          ww.dropped > 0 && xw.push(`${ww.dropped} doubled spike copies dropped`), ww.cameraSets > 0 && xw.push(`${ww.cameraSets} camera sets`), ww.cameraSetsLost > 0 && xw.push(`${ww.cameraSetsLost} camera set records lost`), ww.lost > 0 && xw.push(`${ww.lost} records lost`), ww.suppressed > 0 && xw.push(`${ww.suppressed} outlier lines not shown`), (0, Kw.h)("look", `1s: ${xw.join("; ")}`);
+          const sw = [];
+          ww.events > 0 && sw.push(`moves by pointer: ${Array.from(ww.pointers,(ww=>{let[dw,xw]=ww;return`${dw} ${xw}`})).join(", ")}`), "wasm" === Sw.o.client && sw.push(`menu ${ww.menuFrames}, frozen ${ww.frozenFrames}, lockless ${ww.locklessFrames} frames`, `moves dropped: unpointed ${ww.unpointedDrops}, menu ${ww.menuDrops}, frozen ${ww.frozenDrops}`), sw.length > 0 && (!this.remote || ww.inputWorthLogging()) && (0, Kw.h)("look", `1s input: ${sw.join("; ")}`)
         }
       }
-      start(KK, wK) {
-        if (QK.i.start(KK, null !== document.pointerLockElement), this.takes = wK, this.topicOn) {
+      start(ww, dw) {
+        if (Sw.o.start(ww, null !== document.pointerLockElement), this.takes = dw, this.topicOn) {
           const {
-            screen: wK
+            screen: dw
           } = window;
-          (0, aK.l)("look", `start: ${KK} client, dpr ${window.devicePixelRatio}, screen ${wK.width}x${wK.height}, pointer lock ${document.pointerLockElement?"held":"free"}`)
+          (0, Kw.h)("look", `start: ${ww} client, dpr ${window.devicePixelRatio}, screen ${dw.width}x${dw.height}, pointer lock ${document.pointerLockElement?"held":"free"}`)
         }
         if (!this.started) {
-          if (this.started = !0, (0, WK.b)("mousemove", this.onMouseMove), window.addEventListener("focus", this.onFocus), window.addEventListener("blur", this.onBlur), document.addEventListener("pointerlockchange", this.onLockChange), document.addEventListener("pointerlockerror", this.onLockError), document.addEventListener("visibilitychange", this.onVisibility), setInterval(this.flush, 1e3), this.topicOn)
-            for (const KK of ["pointermove", "pointerdown", "pointerup"]) window.addEventListener(KK, this.onPointer, {
+          if (this.started = !0, (0, Cw.e)("mousemove", this.onMouseMove), window.addEventListener("focus", this.onFocus), window.addEventListener("blur", this.onBlur), document.addEventListener("pointerlockchange", this.onLockChange), document.addEventListener("pointerlockerror", this.onLockError), document.addEventListener("visibilitychange", this.onVisibility), setInterval(this.flush, 1e3), this.topicOn)
+            for (const ww of ["pointermove", "pointerdown", "pointerup"]) window.addEventListener(ww, this.onPointer, {
               capture: !0,
               passive: !0
             });
-          this.topicOn && !this.remote && (0, aK.h)("look", (() => QK.i.dumpText()))
+          this.topicOn && !this.remote && (0, Kw.g)("look", (() => Sw.o.dumpText()))
         }
       }
-      outlier(KK) {
-        const wK = this.tally;
-        wK.outliers >= 20 ? wK.suppressed++ : (wK.outliers++, (0, aK.l)("look", KK))
+      outlier(ww) {
+        const dw = this.tally;
+        dw.outliers >= 20 ? dw.suppressed++ : (dw.outliers++, (0, Kw.h)("look", ww))
       }
-      eventOutlier(KK) {
-        const wK = this.tally;
-        wK.eventLines >= 10 ? wK.suppressed++ : (wK.eventLines++, (0, aK.l)("look", KK))
+      eventOutlier(ww) {
+        const dw = this.tally;
+        dw.eventLines >= 10 ? dw.suppressed++ : (dw.eventLines++, (0, Kw.h)("look", ww))
       }
       takeRecords() {
         if (null === this.takes) return;
-        const KK = this.takes.look();
-        if (KK.length >= UK) {
-          this.counted(QK.c.stepsLost, KK[0]), this.counted(QK.c.droppedCopies, KK[1]);
-          for (let wK = UK; wK + QK.d <= KK.length; wK += QK.d) this.record(KK, wK)
+        const ww = this.takes.look();
+        if (ww.length >= Hw) {
+          this.counted(Sw.b.stepsLost, ww[0]), this.counted(Sw.b.droppedCopies, ww[1]);
+          for (let dw = Hw; dw + Sw.f <= ww.length; dw += Sw.f) this.record(ww, dw)
         }
-        const wK = this.takes.cameraSets();
-        if (wK.length >= pK.s) {
-          this.counted(QK.c.cameraSetsLost, wK[0]);
-          for (let KK = pK.s; KK + pK.u <= wK.length; KK += pK.u) QK.i.cameraSet(wK, KK), this.topicOn && (this.tally.cameraSets++, this.outlier(rK(wK, KK)))
+        const dw = this.takes.cameraSets();
+        if (dw.length >= sw.v) {
+          this.counted(Sw.b.cameraSetsLost, dw[0]);
+          for (let ww = sw.v; ww + sw.w <= dw.length; ww += sw.w) Sw.o.cameraSet(dw, ww), this.topicOn && (this.tally.cameraSets++, this.outlier(Ww(dw, ww)))
         }
       }
-      counted(KK, wK) {
-        if (0 === wK) return;
-        if (QK.i.change(KK, wK), !this.topicOn) return;
-        const iK = this.tally;
-        KK === QK.c.droppedCopies ? iK.dropped += wK : KK === QK.c.stepsLost ? iK.lost += wK : iK.cameraSetsLost += wK
+      counted(ww, dw) {
+        if (0 === dw) return;
+        if (Sw.o.change(ww, dw), !this.topicOn) return;
+        const xw = this.tally;
+        ww === Sw.b.droppedCopies ? xw.dropped += dw : ww === Sw.b.stepsLost ? xw.lost += dw : xw.cameraSetsLost += dw
       }
       endTake() {
         this.takeRecords(), this.takes = null
       }
     }
-    let RK = null;
+    let tw = null;
 
-    function cK(KK) {
-      let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-      return RK ??= new tK, RK.start(KK, wK), RK.record
+    function Mw(ww) {
+      let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      return tw ??= new Yw, tw.start(ww, dw), tw.record
     }
 
-    function PK() {
-      var KK;
-      null === (KK = RK) || void 0 === KK || KK.endTake()
+    function nw() {
+      var ww;
+      null === (ww = tw) || void 0 === ww || ww.endTake()
     }
-    async function uK(KK) {
-      var wK;
-      null === (wK = RK) || void 0 === wK || wK.takeRecords();
+    async function Vw(ww) {
+      var dw;
+      null === (dw = tw) || void 0 === dw || dw.takeRecords();
       const {
-        clientHintsRead: pK,
-        debugDeviceLines: aK
-      } = await iK.e(38).then((() => iK(14413)));
-      await pK, QK.i.save({
-        ...KK,
-        device: aK()
+        clientHintsRead: sw,
+        debugDeviceLines: Kw
+      } = await xw.e(38).then((() => xw(14146)));
+      await sw, Sw.o.save({
+        ...ww,
+        device: Kw()
       })
     }
   },
-  8645: (KK, wK, iK) => {
-    iK.d(wK, {
-      $: () => dK,
-      $b: () => BK,
-      A: () => PK,
-      Bb: () => OK,
-      Cc: () => Kw,
-      D: () => cK,
-      Db: () => QK,
-      Ec: () => ww,
-      F: () => JK,
-      Hb: () => hK,
-      Hc: () => oK,
-      Ib: () => HK,
-      J: () => Vw,
-      Jb: () => yK,
-      Kc: () => FK,
-      L: () => jK,
-      Lc: () => Aw,
-      Mb: () => SK,
-      N: () => eK,
-      Nc: () => aK,
-      Ob: () => mK,
-      Qc: () => Qw,
-      R: () => Xw,
-      Sb: () => zK,
-      Tb: () => TK,
-      Ub: () => aw,
-      V: () => RK,
-      X: () => fK,
-      Yb: () => iw,
-      ac: () => GK,
-      cb: () => XK,
-      dc: () => lK,
-      e: () => LK,
-      g: () => IK,
-      gb: () => VK,
-      hc: () => EK,
-      i: () => qK,
-      jb: () => pK,
-      k: () => gK,
-      lc: () => NK,
-      mb: () => AK,
-      nb: () => MK,
-      o: () => uK,
-      ob: () => Ww,
-      oc: () => bK,
-      p: () => YK,
-      pc: () => xK,
-      q: () => tK,
-      qb: () => vK,
-      s: () => DK,
-      sc: () => ZK,
-      tb: () => sK,
-      u: () => CK,
-      vb: () => UK,
-      w: () => rw,
-      wc: () => kK,
-      xb: () => WK,
-      xc: () => pw,
-      yb: () => rK,
-      zc: () => nK
+  8527: (ww, dw, xw) => {
+    xw.d(dw, {
+      $: () => hw,
+      A: () => Sd,
+      Ac: () => Kd,
+      Bb: () => Ww,
+      C: () => nw,
+      Db: () => jw,
+      E: () => Mw,
+      Ec: () => gw,
+      F: () => aw,
+      Fb: () => Sw,
+      Gc: () => dd,
+      I: () => Wd,
+      Ib: () => Jw,
+      Ic: () => xd,
+      Jb: () => fw,
+      Kc: () => rw,
+      Lb: () => Rw,
+      M: () => Dw,
+      Nc: () => lw,
+      P: () => uw,
+      Pb: () => ew,
+      Qc: () => vd,
+      Rb: () => Gw,
+      Sb: () => zw,
+      T: () => Od,
+      Tb: () => Fw,
+      Uc: () => Kw,
+      Wc: () => Cd,
+      X: () => tw,
+      Xb: () => od,
+      Y: () => qw,
+      Zb: () => sd,
+      b: () => Ew,
+      bb: () => vw,
+      bc: () => wd,
+      dc: () => Zw,
+      eb: () => Ow,
+      f: () => yw,
+      fc: () => Lw,
+      h: () => Nw,
+      hc: () => Xw,
+      ib: () => sw,
+      jb: () => ow,
+      k: () => Pw,
+      lc: () => pw,
+      mb: () => Aw,
+      n: () => Vw,
+      nb: () => Hd,
+      ob: () => bw,
+      oc: () => Tw,
+      p: () => Iw,
+      qc: () => Qw,
+      r: () => Yw,
+      sb: () => mw,
+      uc: () => kw,
+      v: () => iw,
+      w: () => Uw,
+      wb: () => Hw,
+      xb: () => Cw,
+      xc: () => Bw
     });
-    const pK = 42,
-      aK = 33.333333333333336,
-      AK = {
+    const sw = 42,
+      Kw = 33.333333333333336,
+      ow = {
         AbiVersion: 0,
         Status: 1,
         LastError: 2,
@@ -480,30 +480,30 @@ export const modules = {
         UploadLargestImage: 40,
         GrowthCopyBytes: 41
       },
-      XK = {
+      vw = {
         NotYet: 0,
         Drawn: 1,
         Backstop: 2,
         HeldBackstop: 3
       },
-      VK = {
+      Ow = {
         NotDrawn: 0,
         Drawn: 1,
         Paced: 2
       },
-      rK = {
+      Ww = {
         Refused: 0,
         Drawn: 1,
         Paced: 2,
         NotDrawn: 3
       },
-      QK = {
+      Sw = {
         AheadMask: 15,
         Defaulted: 128,
         LagsShift: 8,
         CountMask: 4095
       },
-      WK = {
+      Cw = {
         TerrainDrawn: 1,
         ChunkRequested: 2,
         ChunkStored: 4,
@@ -515,13 +515,13 @@ export const modules = {
         PlacedLateNear: 1024,
         PlacedLateFar: 2048
       },
-      UK = {
+      Hw = {
         PlayerBound: 32,
         JoinPreload: 64,
         ProgramsAlone: 4096
       },
-      vK = 22,
-      sK = {
+      bw = 22,
+      mw = {
         ChunksReceived: 0,
         ChunksStored: 1,
         JobsSent: 2,
@@ -545,13 +545,13 @@ export const modules = {
         ChunksWanted: 20,
         JobsQueued: 21
       },
-      jK = {
+      Dw = {
         Look: 0,
         Remesh: 1,
         CameraSet: 2,
         Break: 3
       },
-      tK = {
+      Yw = {
         Block: 0,
         CanChange: 1,
         Rule: 2,
@@ -564,27 +564,27 @@ export const modules = {
         BreakHeld: 16,
         Words: 17
       },
-      RK = {
+      tw = {
         Default: 0,
         Cell: 1,
         Area: 2,
         Type: 3
       },
-      cK = {
+      Mw = {
         Length: 1,
         NotFinite: 2,
         ZeroDirection: 3,
         OutOfRange: 4,
         UnknownKind: 5
       },
-      PK = {
+      nw = {
         SetCamDir: 1,
         SetCameraZoom: 2,
         PlayerZoom: 3,
         ForcedDirection: 4,
         ScriptedPose: 449
       },
-      uK = {
+      Vw = {
         Leaves: 1,
         SnowDrop: 2,
         SnowFlurry: 4,
@@ -595,7 +595,7 @@ export const modules = {
         CrystalGlint: 128,
         OreGlint: 256
       },
-      YK = {
+      Iw = {
         LabLow: 0,
         Default: 1,
         High: 2,
@@ -603,17 +603,17 @@ export const modules = {
         Phone: 4,
         PhoneLowPack: 5
       },
-      qK = {
+      Nw = {
         LowPack: 0,
         Phone: 0,
         PhoneLowPack: 0
       },
-      gK = 16,
-      IK = 524288,
-      LK = 1048576,
-      HK = 8,
-      hK = 1,
-      NK = {
+      Pw = 16,
+      yw = 524288,
+      Ew = 1048576,
+      fw = 8,
+      Jw = 1,
+      pw = {
         Edit: 0,
         Sent: 1,
         Done: 2,
@@ -624,22 +624,22 @@ export const modules = {
         Stale: 7,
         Audit: 8
       },
-      bK = {
+      Tw = {
         Empty: 1,
         OldGeneration: 2,
         Waiting: 4,
         KeptLast: 8
       },
-      CK = 6,
-      DK = 1,
-      JK = {
+      Uw = 6,
+      iw = 1,
+      aw = {
         SetCamDir: 0,
         Forced: 1,
         ScriptedTake: 2,
         ScriptedPose: 3,
         ScriptedRelease: 4
       },
-      MK = {
+      Aw = {
         KeyDown: 1,
         KeyUp: 2,
         MouseMove: 3,
@@ -667,12 +667,12 @@ export const modules = {
         PadLook: 25,
         EnvPrefs: 32
       },
-      OK = {
+      jw = {
         Frame: 1,
         Open: 2,
         Close: 3
       },
-      dK = {
+      hw = {
         RawMessage: 1,
         CoreErrors: 2,
         LocalHurt: 16,
@@ -726,7 +726,7 @@ export const modules = {
         RenderReload: 3,
         TerrainTexturesWanted: 4
       },
-      fK = {
+      qw = {
         EntityInfo: 1,
         EntityTable: 2,
         CoreErrors: 4,
@@ -736,10 +736,10 @@ export const modules = {
         PlayerHud: 64,
         GameCalls: 128
       },
-      eK = 4,
-      oK = 4,
-      FK = 65535,
-      ZK = {
+      uw = 4,
+      rw = 4,
+      lw = 65535,
+      kw = {
         Open: 1,
         TooLarge: 2,
         NothingStaged: 3,
@@ -752,7 +752,7 @@ export const modules = {
         ModuleTrap: 10,
         Port: 11
       },
-      xK = {
+      Qw = {
         Busy: 0,
         Range: 1,
         OtherBody: 2,
@@ -760,12 +760,12 @@ export const modules = {
         Corrupt: 4,
         Ended: 5
       },
-      yK = 88,
-      zK = 0,
-      SK = 24,
-      mK = 48,
-      TK = 80,
-      GK = {
+      Rw = 88,
+      zw = 0,
+      ew = 24,
+      Gw = 48,
+      Fw = 80,
+      Zw = {
         FilePartDone: 526,
         FileDone: 527,
         Control: 528,
@@ -776,18 +776,18 @@ export const modules = {
         Killfeed: 533,
         Session: 534
       },
-      EK = {
+      Xw = {
         ToggleRecording: 0,
         SaveClip: 1,
         ViewerOpened: 2,
         ViewerClosed: 3
       },
-      kK = {
+      Bw = {
         Clip: 0,
         Recording: 1,
         Edited: 2
       },
-      lK = {
+      Lw = {
         RecordingStarted: 0,
         RecordingStopped: 1,
         RecordingDiscarded: 2,
@@ -805,34 +805,34 @@ export const modules = {
         SaveFailed: 14,
         RecordingTurnedOff: 15
       },
-      nK = {
+      gw = {
         Cleared: 0,
         Text: 1,
         Int: 2,
         Double: 3
       },
-      BK = 65535,
-      Kw = {
+      wd = 65535,
+      dd = {
         FlyingText: 1,
         PlayerKilled: 2,
         Killfeed: 3
       },
-      ww = {
+      xd = {
         None: 0,
         Paused: 1,
         Playing: 2,
         Cropping: 3,
         Loading: 4
       },
-      iw = 2,
-      pw = {
+      sd = 2,
+      Kd = {
         UiText: 0,
         Environment: 6,
         Hud: 12,
         Count: 19
       },
-      aw = ["RightInfoText", "middleTextTop", "middleTextUpper", "middleTextLower", "crosshairText", "headerChips", "skyBox", "fogColourOverride", "fogChunkDistanceOverride", "cameraTint", "fogOnSkybox", "fogBlockDistanceOverride", "_health", "_totalMaxHealth", "_shield", "maxShield", "_aura", "auraPerLevel", "maxAuraLevel"],
-      Aw = {
+      od = ["RightInfoText", "middleTextTop", "middleTextUpper", "middleTextLower", "crosshairText", "headerChips", "skyBox", "fogColourOverride", "fogChunkDistanceOverride", "cameraTint", "fogOnSkybox", "fogBlockDistanceOverride", "_health", "_totalMaxHealth", "_shield", "maxShield", "_aura", "auraPerLevel", "maxAuraLevel"],
+      vd = {
         SkyTable: 600,
         SkyImagesReady: 601,
         SkyTableHeaderBytes: 8,
@@ -846,7 +846,7 @@ export const modules = {
         CubeFaces: 6,
         Failed: 0
       },
-      Xw = {
+      Od = {
         Bytes: 88,
         Inclination: 0,
         Turbidity: 1,
@@ -873,7 +873,7 @@ export const modules = {
         PresentAt: 80,
         FlagsAt: 84
       },
-      Vw = {
+      Wd = {
         None: 0,
         InputOverCapacity: 1,
         InputTruncated: 2,
@@ -1031,8 +1031,8 @@ export const modules = {
         ReplayDrops: 87,
         ReplayRecorderDrops: 304
       },
-      rw = 8,
-      Qw = {
+      Sd = 8,
+      Cd = {
         GameCodeMessage: 4,
         NewOtherEntitySettings: 23,
         NewClientOptions: 37,
@@ -1058,8 +1058,8 @@ export const modules = {
         WorldVariation: 5,
         EditItemCraftingRecipes: 78
       },
-      Ww = ["interactionPrompt", "showDamageAmounts", "killfeedColour", "colorInLobbyLeaderboard", "lobbyLeaderboardValues", "lobbyLeaderboardTags", "alwaysInInterest"]
+      Hd = ["interactionPrompt", "showDamageAmounts", "killfeedColour", "colorInLobbyLeaderboard", "lobbyLeaderboardValues", "lobbyLeaderboardTags", "alwaysInInterest"]
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

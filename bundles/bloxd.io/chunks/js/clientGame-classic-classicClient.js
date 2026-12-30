@@ -1,35 +1,35 @@
 export const id = 14;
 export const ids = [14, 15];
 export const modules = {
-  66222: (KK, wK, iK) => {
-    iK.d(wK, {
-      b: () => XK
+  65805: (ww, dw, xw) => {
+    xw.d(dw, {
+      d: () => vw
     });
-    var pK = iK(45790);
-    const aK = [0, 0, 0];
-    class AK {
-      constructor(KK) {
-        let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : aK;
-        this.pool = KK, this.origin = wK, this.count = 0, this.free = []
+    var sw = xw(45832);
+    const Kw = [0, 0, 0];
+    class ow {
+      constructor(ww) {
+        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Kw;
+        this.pool = ww, this.origin = dw, this.count = 0, this.free = []
       }
       take() {
-        var KK;
-        const wK = null !== (KK = this.free.pop()) && void 0 !== KK ? KK : this.count++;
-        return wK >= this.pool.capacity && this.pool.grow(Math.max(2 * this.pool.capacity, wK + 1)), this.hide(wK), wK
+        var ww;
+        const dw = null !== (ww = this.free.pop()) && void 0 !== ww ? ww : this.count++;
+        return dw >= this.pool.capacity && this.pool.grow(Math.max(2 * this.pool.capacity, dw + 1)), this.hide(dw), dw
       }
-      release(KK) {
-        this.hide(KK), this.free.push(KK)
+      release(ww) {
+        this.hide(ww), this.free.push(ww)
       }
-      write(KK, wK, iK, aK) {
+      write(ww, dw, xw, Kw) {
         const {
-          records: AK
+          records: ow
         } = this.pool, {
-          origin: XK
-        } = this, VK = KK * pK.b;
-        AK[VK] = wK - XK[0], AK[VK + 1] = iK - XK[1], AK[VK + 2] = aK - XK[2], AK[VK + pK.e] = 0, this.pool.markDirty(KK)
+          origin: vw
+        } = this, Ow = ww * sw.b;
+        ow[Ow] = dw - vw[0], ow[Ow + 1] = xw - vw[1], ow[Ow + 2] = Kw - vw[2], ow[Ow + sw.c] = 0, this.pool.markDirty(ww)
       }
-      hide(KK) {
-        this.pool.records[KK * pK.b + pK.e] = 1, this.pool.markDirty(KK)
+      hide(ww) {
+        this.pool.records[ww * sw.b + sw.c] = 1, this.pool.markDirty(ww)
       }
       commit() {
         this.pool.commit(this.count)
@@ -38,170 +38,170 @@ export const modules = {
         this.pool.dispose()
       }
     }
-    class XK {
-      constructor(KK, wK, iK) {
-        this.api = KK, this.model = wK, this.initialCapacity = iK, this.kinds = new Map, this.origin = [0, 0, 0]
+    class vw {
+      constructor(ww, dw, xw) {
+        this.api = ww, this.model = dw, this.initialCapacity = xw, this.kinds = new Map, this.origin = [0, 0, 0]
       }
-      kindOf(KK) {
-        let wK = this.kinds.get(KK);
-        if (void 0 === wK) {
-          const iK = this.api.createInstancePool({
+      kindOf(ww) {
+        let dw = this.kinds.get(ww);
+        if (void 0 === dw) {
+          const xw = this.api.createInstancePool({
             ...this.model,
-            item: KK
+            item: ww
           }, this.initialCapacity);
-          null === iK || void 0 === iK || iK.setOrigin(this.origin[0], this.origin[1], this.origin[2]), wK = iK && new AK(iK, this.origin), this.kinds.set(KK, wK)
+          null === xw || void 0 === xw || xw.setOrigin(this.origin[0], this.origin[1], this.origin[2]), dw = xw && new ow(xw, this.origin), this.kinds.set(ww, dw)
         }
-        return wK
+        return dw
       }
-      follow(KK) {
+      follow(ww) {
         const {
-          origin: wK
+          origin: dw
         } = this;
-        if (Math.abs(KK[0] - wK[0]) <= 512 && Math.abs(KK[1] - wK[1]) <= 512 && Math.abs(KK[2] - wK[2]) <= 512) return !1;
-        wK[0] = Math.floor(KK[0]), wK[1] = Math.floor(KK[1]), wK[2] = Math.floor(KK[2]);
-        for (const iK of this.kinds.values()) null === iK || void 0 === iK || iK.pool.setOrigin(wK[0], wK[1], wK[2]);
+        if (Math.abs(ww[0] - dw[0]) <= 512 && Math.abs(ww[1] - dw[1]) <= 512 && Math.abs(ww[2] - dw[2]) <= 512) return !1;
+        dw[0] = Math.floor(ww[0]), dw[1] = Math.floor(ww[1]), dw[2] = Math.floor(ww[2]);
+        for (const xw of this.kinds.values()) null === xw || void 0 === xw || xw.pool.setOrigin(dw[0], dw[1], dw[2]);
         return !0
       }
       commit() {
-        for (const KK of this.kinds.values()) null === KK || void 0 === KK || KK.commit()
+        for (const ww of this.kinds.values()) null === ww || void 0 === ww || ww.commit()
       }
       dispose() {
-        for (const KK of this.kinds.values()) null === KK || void 0 === KK || KK.dispose();
+        for (const ww of this.kinds.values()) null === ww || void 0 === ww || ww.dispose();
         this.kinds.clear()
       }
     }
   },
-  66240: (KK, wK, iK) => {
-    iK.r(wK), iK.d(wK, {
-      default: () => sK
+  65834: (ww, dw, xw) => {
+    xw.r(dw), xw.d(dw, {
+      default: () => mw
     });
-    const pK = "Pipe",
-      aK = "Extractor Pipe",
-      AK = (new Set([pK, aK]), new Set([pK, aK, "Splitter Pipe", "Filter Pipe", "Merger Pipe", "Wire"]));
-    var XK = iK(66222);
+    const sw = "Pipe",
+      Kw = "Extractor Pipe",
+      ow = (new Set([sw, Kw]), new Set([sw, Kw, "Splitter Pipe", "Filter Pipe", "Merger Pipe", "Wire"]));
+    var vw = xw(65805);
 
-    function VK(KK) {
-      return (KK.waypoints.length - 1) / 2 * 1e3
+    function Ow(ww) {
+      return (ww.waypoints.length - 1) / 2 * 1e3
     }
-    class rK {
-      constructor(KK) {
-        this.api = KK, this.items = new Map, this.unshown = new Set, this.kinds = void 0, this.kinds = new XK.b(KK, {
+    class Ww {
+      constructor(ww) {
+        this.api = ww, this.items = new Map, this.unshown = new Set, this.kinds = void 0, this.kinds = new vw.d(ww, {
           scale: .3,
           yaw: 0
         }, 16)
       }
-      onSpawn(KK) {
-        if (KK.waypoints.length < 2) return void console.warn(`[PipeItemVisualizer] Ignoring pipe item ${KK.id} with < 2 waypoints`);
-        const wK = this.kinds.kindOf(KK.itemName);
-        if (!wK) return void(this.unshown.has(KK.itemName) || (this.unshown.add(KK.itemName), console.warn(`[PipeItemVisualizer] No model for pipe item "${KK.itemName}"`)));
-        this.remove(KK.id);
-        const iK = wK.take();
-        this.items.set(KK.id, {
-          kind: wK,
-          slot: iK,
-          waypoints: KK.waypoints,
+      onSpawn(ww) {
+        if (ww.waypoints.length < 2) return void console.warn(`[PipeItemVisualizer] Ignoring pipe item ${ww.id} with < 2 waypoints`);
+        const dw = this.kinds.kindOf(ww.itemName);
+        if (!dw) return void(this.unshown.has(ww.itemName) || (this.unshown.add(ww.itemName), console.warn(`[PipeItemVisualizer] No model for pipe item "${ww.itemName}"`)));
+        this.remove(ww.id);
+        const xw = dw.take();
+        this.items.set(ww.id, {
+          kind: dw,
+          slot: xw,
+          waypoints: ww.waypoints,
           arrivedAtMs: performance.now(),
-          durationMs: VK(KK)
+          durationMs: Ow(ww)
         })
       }
-      onEnd(KK) {
-        this.remove(KK.id)
+      onEnd(ww) {
+        this.remove(ww.id)
       }
       vI() {
         if (0 === this.items.size) return void this.kinds.commit();
-        const KK = performance.now();
+        const ww = performance.now();
         this.kinds.follow(this.api.getCameraPosition());
-        for (const [wK, iK] of this.items) KK - iK.arrivedAtMs > iK.durationMs + 2e3 ? this.remove(wK) : this.write(iK, KK);
+        for (const [dw, xw] of this.items) ww - xw.arrivedAtMs > xw.durationMs + 2e3 ? this.remove(dw) : this.write(xw, ww);
         this.kinds.commit()
       }
       dispose() {
         this.kinds.dispose(), this.items.clear()
       }
-      remove(KK) {
-        const wK = this.items.get(KK);
-        wK && (wK.kind.release(wK.slot), this.items.delete(KK))
+      remove(ww) {
+        const dw = this.items.get(ww);
+        dw && (dw.kind.release(dw.slot), this.items.delete(ww))
       }
-      write(KK, wK) {
-        const iK = KK.waypoints.length - 1,
-          pK = Math.min(1, (wK - KK.arrivedAtMs) / KK.durationMs) * iK;
-        let aK = Math.floor(pK);
-        aK >= iK && (aK = iK - 1);
-        const AK = pK - aK,
-          [XK, VK, rK] = KK.waypoints[aK],
-          [QK, WK, UK] = KK.waypoints[aK + 1];
-        KK.kind.write(KK.slot, XK + (QK - XK) * AK + .5, VK + (WK - VK) * AK + .5, rK + (UK - rK) * AK + .5)
+      write(ww, dw) {
+        const xw = ww.waypoints.length - 1,
+          sw = Math.min(1, (dw - ww.arrivedAtMs) / ww.durationMs) * xw;
+        let Kw = Math.floor(sw);
+        Kw >= xw && (Kw = xw - 1);
+        const ow = sw - Kw,
+          [vw, Ow, Ww] = ww.waypoints[Kw],
+          [Sw, Cw, Hw] = ww.waypoints[Kw + 1];
+        ww.kind.write(ww.slot, vw + (Sw - vw) * ow + .5, Ow + (Cw - Ow) * ow + .5, Ww + (Hw - Ww) * ow + .5)
       }
     }
-    const QK = ["Auto Crafter", "Lunite Auto Crafter", "Auto Harvester", "Lunite Auto Harvester", "Filter Pipe", "Merger Pipe", "Auto Miner", "_Auto Miner Body", "_Auto Miner Drill Front", "_Auto Miner Drill Back", "_Auto Miner Foot Front", "Lunite Auto Miner", "_Lunite Auto Miner Body", "_Lunite Auto Miner Drill Front", "_Lunite Auto Miner Drill Back", "_Lunite Auto Miner Foot Front"],
-      WK = new Set(QK);
-    class UK {
+    const Sw = ["Auto Crafter", "Lunite Auto Crafter", "Auto Harvester", "Lunite Auto Harvester", "Filter Pipe", "Merger Pipe", "Auto Miner", "_Auto Miner Body", "_Auto Miner Drill Front", "_Auto Miner Drill Back", "_Auto Miner Foot Front", "Lunite Auto Miner", "_Lunite Auto Miner Body", "_Lunite Auto Miner Drill Front", "_Lunite Auto Miner Drill Back", "_Lunite Auto Miner Foot Front"],
+      Cw = new Set(Sw);
+    class Hw {
       constructor() {
         this.pipeVisualizer = null, this.api = void 0
       }
-      onCreate(KK) {
-        this.api = KK, this.pipeVisualizer = new rK(KK)
+      onCreate(ww) {
+        this.api = ww, this.pipeVisualizer = new Ww(ww)
       }
       onClose() {
-        var KK;
-        null === (KK = this.pipeVisualizer) || void 0 === KK || KK.dispose(), this.pipeVisualizer = null
+        var ww;
+        null === (ww = this.pipeVisualizer) || void 0 === ww || ww.dispose(), this.pipeVisualizer = null
       }
-      onReceivedMessageFromServer(KK, wK) {
+      onReceivedMessageFromServer(ww, dw) {
         const {
-          pipeVisualizer: iK
+          pipeVisualizer: xw
         } = this;
-        if (iK)
-          if ("pipeItemSpawnBatch" === KK)
-            for (const pK of wK.items) iK.onSpawn(pK);
-          else if ("pipeItemEndBatch" === KK)
-          for (const pK of wK.items) iK.onEnd(pK)
+        if (xw)
+          if ("pipeItemSpawnBatch" === ww)
+            for (const sw of dw.items) xw.onSpawn(sw);
+          else if ("pipeItemEndBatch" === ww)
+          for (const sw of dw.items) xw.onEnd(sw)
       }
       vI() {
-        var KK;
-        null === (KK = this.pipeVisualizer) || void 0 === KK || KK.vI()
+        var ww;
+        null === (ww = this.pipeVisualizer) || void 0 === ww || ww.vI()
       }
-      onPlayerAttemptAltAction(KK, wK, iK, pK, aK, XK) {
-        var VK;
-        if (!WK.has(this.api.getMetaInfo(aK).rootName)) return;
-        const rK = null === (VK = this.api.vy(KK)) || void 0 === VK ? void 0 : VK.name;
-        return void 0 !== rK && AK.has(rK) ? "preventAction" : void 0
+      onPlayerAttemptAltAction(ww, dw, xw, sw, Kw, vw) {
+        var Ow;
+        if (!Cw.has(this.api.getMetaInfo(Kw).rootName)) return;
+        const Ww = null === (Ow = this.api.Lk(ww)) || void 0 === Ow ? void 0 : Ow.name;
+        return void 0 !== Ww && ow.has(Ww) ? "preventAction" : void 0
       }
     }
-    var vK = iK(66249);
-    const sK = function(KK, wK, iK) {
-      if ("smp2" === iK) return (0, vK.makeSmp2ClientGame)();
-      if ("survivalFactory" !== iK && "survivalFactoryPersistent" !== iK) {
+    var bw = xw(65840);
+    const mw = function(ww, dw, xw) {
+      if ("smp2" === xw) return (0, bw.makeSmp2ClientGame)();
+      if ("survivalFactory" !== xw && "survivalFactoryPersistent" !== xw) {
         return {}
       }
-      const pK = new UK;
+      const sw = new Hw;
       return {
-        onCreate: KK => {
-          pK.onCreate(KK)
+        onCreate: ww => {
+          sw.onCreate(ww)
         },
         onClose: () => {
-          pK.onClose()
+          sw.onClose()
         },
-        onReceivedMessageFromServer: (KK, wK) => {
-          pK.onReceivedMessageFromServer(KK, wK)
+        onReceivedMessageFromServer: (ww, dw) => {
+          sw.onReceivedMessageFromServer(ww, dw)
         },
-        wv: () => {
-          pK.vI()
+        rb: () => {
+          sw.vI()
         },
-        altVetoBlocks: QK,
-        onPlayerAttemptAltAction: (KK, wK, iK, aK, AK, XK) => pK.onPlayerAttemptAltAction(KK, wK, iK, aK, AK, XK)
+        altVetoBlocks: Sw,
+        onPlayerAttemptAltAction: (ww, dw, xw, Kw, ow, vw) => sw.onPlayerAttemptAltAction(ww, dw, xw, Kw, ow, vw)
       }
     }
   },
-  66252: (KK, wK, iK) => {
-    iK.d(wK, {
-      b: () => AK,
-      d: () => XK,
-      g: () => VK
+  65845: (ww, dw, xw) => {
+    xw.d(dw, {
+      c: () => ow,
+      g: () => vw,
+      j: () => Ow
     });
-    var pK = iK(66259),
-      aK = iK(29);
-    const AK = "smp2OnboardingView",
-      XK = 5e3;
-    class VK {
+    var sw = xw(65849),
+      Kw = xw(17);
+    const ow = "smp2OnboardingView",
+      vw = 5e3;
+    class Ow {
       constructor() {
         this.view = {
           path: null,
@@ -211,121 +211,121 @@ export const modules = {
       get() {
         return this.view
       }
-      receivePath(KK) {
-        let [wK, iK, aK] = KK;
-        const AK = pK.c[wK];
-        if (void 0 === AK) return;
+      receivePath(ww) {
+        let [dw, xw, Kw] = ww;
+        const ow = sw.d[dw];
+        if (void 0 === ow) return;
         const {
-          title: XK,
-          steps: VK
-        } = pK.b[AK];
-        this.OU({
+          title: vw,
+          steps: Ow
+        } = sw.b[ow];
+        this.Mb({
           ...this.view,
-          path: iK < VK.length ? {
-            title: XK,
-            steps: VK,
-            step: iK,
-            progress: aK
+          path: xw < Ow.length ? {
+            title: vw,
+            steps: Ow,
+            step: xw,
+            progress: Kw
           } : null
         })
       }
-      receiveReward(KK) {
-        let [wK, iK] = KK;
-        const aK = pK.d[wK];
-        if (void 0 !== aK && !this.seenRewardIds.has(iK)) {
-          var AK;
-          if (this.seenRewardIds.add(iK), this.queued.push({
-              ...aK,
-              id: iK
-            }), null === this.view.reward) this.OU({
+      receiveReward(ww) {
+        let [dw, xw] = ww;
+        const Kw = sw.h[dw];
+        if (void 0 !== Kw && !this.seenRewardIds.has(xw)) {
+          var ow;
+          if (this.seenRewardIds.add(xw), this.queued.push({
+              ...Kw,
+              id: xw
+            }), null === this.view.reward) this.Mb({
             ...this.view,
-            reward: null !== (AK = this.queued.shift()) && void 0 !== AK ? AK : null
+            reward: null !== (ow = this.queued.shift()) && void 0 !== ow ? ow : null
           });
           this.runTimers()
         }
       }
-      setShowing(KK) {
-        this.showing = KK, this.runTimers()
+      setShowing(ww) {
+        this.showing = ww, this.runTimers()
       }
       dispose() {
         this.clearTimers()
       }
       runTimers() {
         this.showing ? this.view.reward && null === this.rewardTimer && (this.rewardTimer = setTimeout((() => {
-          var KK;
-          this.rewardTimer = null, this.OU({
+          var ww;
+          this.rewardTimer = null, this.Mb({
             ...this.view,
-            reward: null !== (KK = this.queued.shift()) && void 0 !== KK ? KK : null
+            reward: null !== (ww = this.queued.shift()) && void 0 !== ww ? ww : null
           }), this.runTimers()
-        }), XK)) : this.clearTimers()
+        }), vw)) : this.clearTimers()
       }
       clearTimers() {
         null !== this.rewardTimer && (clearTimeout(this.rewardTimer), this.rewardTimer = null)
       }
-      OU(KK) {
-        this.view = KK, aK.m.OU(AK, KK)
+      Mb(ww) {
+        this.view = ww, Kw.m.Mb(ow, ww)
       }
     }
   },
-  66249: (KK, wK, iK) => {
-    iK.r(wK), iK.d(wK, {
-      makeSmp2ClientGame: () => UK
+  65840: (ww, dw, xw) => {
+    xw.r(dw), xw.d(dw, {
+      makeSmp2ClientGame: () => Hw
     });
-    var pK = iK(59);
-    const aK = "smp2FirstSpawn",
-      AK = "smp2Path",
-      XK = "smp2Reward";
-    var VK = iK(2305),
-      rK = iK(1838),
-      QK = iK(5036),
-      WK = iK(66252);
+    var sw = xw(66);
+    const Kw = "smp2FirstSpawn",
+      ow = "smp2Path",
+      vw = "smp2Reward";
+    var Ow = xw(2424),
+      Ww = xw(1878),
+      Sw = xw(5027),
+      Cw = xw(65845);
 
-    function UK() {
-      let KK = !1,
-        wK = !1,
-        UK = "loading",
-        vK = !1;
-      const sK = () => {
-          !KK || wK || vK || "loading" === UK || (wK = !0, (0, VK.d)({
+    function Hw() {
+      let ww = !1,
+        dw = !1,
+        Hw = "loading",
+        bw = !1;
+      const mw = () => {
+          !ww || dw || bw || "loading" === Hw || (dw = !0, (0, Ow.h)({
             id: "smp2.first_spawn",
-            value: UK
+            value: Hw
           }))
         },
-        jK = new WK.g;
-      let tK = null;
+        Dw = new Cw.j;
+      let Yw = null;
       return {
         onCreate: () => {
-          iK.e(231).then((() => iK(68698))).then((KK => {
+          xw.e(231).then((() => xw(68352))).then((ww => {
             let {
-              Smp2OnboardingUi: wK
-            } = KK;
-            vK || (tK = (0, QK.R)((0, pK.createElement)(wK, {
-              store: jK
-            })), UK = "cards")
-          })).catch((KK => {
-            vK || (UK = "no_cards", console.error("SMP: couldn't load the onboarding cards" + ((0, rK.f)(KK) ? " (chunk load failed)" : ""), KK))
-          })).finally(sK)
+              Smp2OnboardingUi: dw
+            } = ww;
+            bw || (Yw = (0, Sw.O)((0, sw.createElement)(dw, {
+              store: Dw
+            })), Hw = "cards")
+          })).catch((ww => {
+            bw || (Hw = "no_cards", console.error("SMP: couldn't load the onboarding cards" + ((0, Ww.f)(ww) ? " (chunk load failed)" : ""), ww))
+          })).finally(mw)
         },
         onClose: () => {
-          var KK;
-          "loading" === UK && (UK = "no_cards"), sK(), vK = !0, null === (KK = tK) || void 0 === KK || KK(), jK.dispose()
+          var ww;
+          "loading" === Hw && (Hw = "no_cards"), mw(), bw = !0, null === (ww = Yw) || void 0 === ww || ww(), Dw.dispose()
         },
-        onReceivedMessageFromServer: (wK, iK) => {
-          wK === aK ? (KK = !0, sK()) : wK === AK ? jK.receivePath(iK) : wK === XK && jK.receiveReward(iK)
+        onReceivedMessageFromServer: (dw, xw) => {
+          dw === Kw ? (ww = !0, mw()) : dw === ow ? Dw.receivePath(xw) : dw === vw && Dw.receiveReward(xw)
         }
       }
     }
   },
-  66259: (KK, wK, iK) => {
-    iK.d(wK, {
-      b: () => AK,
-      c: () => pK,
-      d: () => VK,
-      f: () => XK
+  65849: (ww, dw, xw) => {
+    xw.d(dw, {
+      b: () => ow,
+      d: () => sw,
+      h: () => Ow,
+      j: () => vw
     });
-    const pK = ["starter_path", "portal_first"],
-      aK = "Iron Pickaxe",
-      AK = {
+    const sw = ["starter_path", "portal_first"],
+      Kw = "Iron Pickaxe",
+      ow = {
         starter_path: {
           title: "Starter Path",
           steps: [{
@@ -375,10 +375,10 @@ export const modules = {
         }
       };
 
-    function XK(KK) {
-      return "logs" === KK.goal ? KK.amount : 1
+    function vw(ww) {
+      return "logs" === ww.goal ? ww.amount : 1
     }
-    const VK = [{
+    const Ow = [{
       title: "Starter Path done!",
       text: "+100 gold. The world is yours.",
       icon: "Gold Coin"
@@ -388,19 +388,19 @@ export const modules = {
       icon: "Wood Pickaxe"
     }, {
       title: "Come back tomorrow",
-      text: `A free ${aK} is waiting for you`,
-      icon: aK
+      text: `A free ${Kw} is waiting for you`,
+      icon: Kw
     }, {
       title: "Welcome back!",
-      text: `Here's your ${aK}`,
-      icon: aK
+      text: `Here's your ${Kw}`,
+      icon: Kw
     }, {
       title: "Nice!",
       text: "Keep exploring: the hub's traders buy what you find",
       icon: "Maple Log"
     }];
-    pK.flatMap((KK => [...AK[KK].steps.map((wK => `${KK}:${wK.key}`)), `${KK}:done`]))
+    sw.flatMap((ww => [...ow[ww].steps.map((dw => `${ww}:${dw.key}`)), `${ww}:done`]))
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

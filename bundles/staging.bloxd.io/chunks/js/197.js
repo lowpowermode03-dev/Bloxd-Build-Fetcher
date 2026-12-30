@@ -1,431 +1,431 @@
 export const id = 197;
 export const ids = [197];
 export const modules = {
-  11145: (KK, wK, iK) => {
-    iK.r(wK), iK.d(wK, {
-      default: () => eK
+  10926: (ww, dw, xw) => {
+    xw.r(dw), xw.d(dw, {
+      default: () => uw
     });
-    var pK = iK(7949),
-      aK = iK(59),
-      AK = iK(2037),
-      XK = iK(1340),
-      VK = iK.n(XK),
-      rK = iK(11163),
-      QK = iK(1884),
-      WK = iK(2029),
-      UK = iK(7734),
-      vK = iK(1974),
-      sK = iK(6021),
-      jK = iK(7743),
-      tK = iK(2337),
-      RK = iK(7725),
-      cK = iK(1397),
-      PK = iK(2018),
-      uK = iK(1505),
-      YK = iK(96),
-      qK = iK(1496),
-      gK = iK(1988),
-      IK = iK(710),
-      LK = iK(11154),
-      HK = iK(11165),
-      hK = iK(1574),
-      NK = iK(1368);
+    var sw = xw(7883),
+      Kw = xw(66),
+      ow = xw(2138),
+      vw = xw(1412),
+      Ow = xw.n(vw),
+      Ww = xw(10936),
+      Sw = xw(1943),
+      Cw = xw(2125),
+      Hw = xw(7659),
+      bw = xw(2053),
+      mw = xw(5981),
+      Dw = xw(7667),
+      Yw = xw(2456),
+      tw = xw(7656),
+      Mw = xw(1473),
+      nw = xw(2100),
+      Vw = xw(1584),
+      Iw = xw(106),
+      Nw = xw(1567),
+      Pw = xw(2059),
+      yw = xw(801),
+      Ew = xw(10930),
+      fw = xw(10941),
+      Jw = xw(1649),
+      pw = xw(1446);
 
-    function bK(KK) {
+    function Tw(ww) {
       let {
-        pack: wK,
-        view: iK,
-        favourite: pK,
-        notice: aK
-      } = KK;
+        pack: dw,
+        view: xw,
+        favourite: sw,
+        notice: Kw
+      } = ww;
       const {
-        width: AK,
-        height: XK
-      } = rK.t.thumb, {
-        live: UK
-      } = wK;
-      return (0, NK.jsx)("div", {
+        width: ow,
+        height: vw
+      } = Ww.v.thumb, {
+        live: Hw
+      } = dw;
+      return (0, pw.jsx)("div", {
         className: "ShaderPackCard",
-        children: (0, NK.jsx)(hK.d, {
+        children: (0, pw.jsx)(Jw.e, {
           level: 3,
           size: "medium",
           interactive: !0,
           surface: "raised",
           className: "ShaderPackCardTile",
-          children: (0, NK.jsxs)("div", {
+          children: (0, pw.jsxs)("div", {
             className: "ShaderPackCardClip",
-            children: [(0, NK.jsxs)(WK.LinkPreserveSearch, {
-              to: (0, LK.W)(wK.packId),
+            children: [(0, pw.jsxs)(Cw.LinkPreserveSearch, {
+              to: (0, Ew.S)(dw.packId),
               className: "ShaderPackCardLink",
-              children: [UK && (0, NK.jsx)("img", {
+              children: [Hw && (0, pw.jsx)("img", {
                 className: "ShaderPackCardImage",
-                src: (0, rK.u)(uK.clientSideServerUrls.s3Url, UK, iK, "thumb"),
-                width: AK,
-                height: XK,
+                src: (0, Ww.y)(Vw.clientSideServerUrls.s3Url, Hw, xw, "thumb"),
+                width: ow,
+                height: vw,
                 loading: "lazy",
                 alt: "",
                 draggable: !1
-              }), UK && (0, NK.jsx)(HK.d, {
-                item: UK
-              }), !UK && (0, NK.jsx)("div", {
+              }), Hw && (0, pw.jsx)(fw.d, {
+                item: Hw
+              }), !Hw && (0, pw.jsx)("div", {
                 className: "ShaderPackCardImage ShaderPackCardImagePending",
-                children: (0, NK.jsx)(QK.b, {
+                children: (0, pw.jsx)(Sw.b, {
                   name: "hourglass"
                 })
-              }), (0, NK.jsxs)("div", {
+              }), (0, pw.jsxs)("div", {
                 className: "ShaderPackCardText",
-                children: [aK && (0, NK.jsx)("div", {
-                  className: VK()("ShaderPackCardNotice", {
-                    Warning: "warning" === aK.tone
+                children: [Kw && (0, pw.jsx)("div", {
+                  className: Ow()("ShaderPackCardNotice", {
+                    Warning: "warning" === Kw.tone
                   }),
-                  children: aK.text
-                }), (0, NK.jsx)("div", {
+                  children: Kw.text
+                }), (0, pw.jsx)("div", {
                   className: "ShaderPackCardName SmallTextBold",
-                  children: wK.name
+                  children: dw.name
                 })]
               })]
-            }), UK && (0, NK.jsxs)("div", {
+            }), Hw && (0, pw.jsxs)("div", {
               className: "ShaderPackCardStats",
-              children: [(0, NK.jsxs)("div", {
+              children: [(0, pw.jsxs)("div", {
                 className: "ShaderPackCardUses SmallTextBold",
-                children: [(0, NK.jsx)(QK.b, {
+                children: [(0, pw.jsx)(Sw.b, {
                   name: "download"
-                }), (0, IK.I)(UK.downloads)]
-              }), pK && (0, NK.jsx)(vK.x, {
-                onClick: pK.onToggle,
-                isLiked: !0 === pK.isFavourite,
-                isLoading: null === pK.isFavourite
+                }), (0, yw.J)(Hw.downloads)]
+              }), sw && (0, pw.jsx)(bw.v, {
+                onClick: sw.onToggle,
+                isLiked: !0 === sw.isFavourite,
+                isLoading: null === sw.isFavourite
               })]
             })]
           })
         })
       })
     }
-    var CK = iK(11171);
+    var Uw = xw(10943);
 
-    function DK(KK) {
+    function iw(ww) {
       let {
-        results: wK,
-        loading: iK,
-        failed: pK,
-        onRetry: aK,
-        view: AK,
-        previewView: XK
-      } = KK;
+        results: dw,
+        loading: xw,
+        failed: sw,
+        onRetry: Kw,
+        view: ow,
+        previewView: vw
+      } = ww;
       const {
-        t: rK
-      } = (0, qK.C)(), QK = (0, CK.g)(), WK = Date.now(), UK = null === wK ? 0 : "owned" === wK.kind ? wK.packs.length : wK.page.results.length;
-      return (0, NK.jsxs)("div", {
-        className: VK()("ShaderPackBrowseResults", {
-          Loading: iK && null !== wK
+        t: Ww
+      } = (0, Nw.I)(), Sw = (0, Uw.j)(), Cw = Date.now(), Hw = null === dw ? 0 : "owned" === dw.kind ? dw.packs.length : dw.page.results.length;
+      return (0, pw.jsxs)("div", {
+        className: Ow()("ShaderPackBrowseResults", {
+          Loading: xw && null !== dw
         }),
-        children: [iK && null === wK && (0, NK.jsx)("div", {
+        children: [xw && null === dw && (0, pw.jsx)("div", {
           className: "ShaderPackBrowseMessage",
-          children: (0, NK.jsx)(gK.e, {})
-        }), pK && (0, NK.jsxs)("div", {
+          children: (0, pw.jsx)(Pw.b, {})
+        }), sw && (0, pw.jsxs)("div", {
           className: "ShaderPackBrowseMessage",
-          children: [rK("shaderPackListing:loadFailed"), (0, NK.jsx)(vK.f, {
-            onClick: aK,
-            children: rK("general:tryAgain")
+          children: [Ww("shaderPackListing:loadFailed"), (0, pw.jsx)(bw.f, {
+            onClick: Kw,
+            children: Ww("general:tryAgain")
           })]
-        }), "listing" === (null === wK || void 0 === wK ? void 0 : wK.kind) && UK > 0 && (0, NK.jsx)("div", {
+        }), "listing" === (null === dw || void 0 === dw ? void 0 : dw.kind) && Hw > 0 && (0, pw.jsx)("div", {
           className: "ShaderPackBrowseGrid",
-          children: wK.page.results.map((KK => (0, NK.jsx)(bK, {
+          children: dw.page.results.map((ww => (0, pw.jsx)(Tw, {
             pack: {
-              packId: KK.packId,
-              name: KK.name,
-              live: KK
+              packId: ww.packId,
+              name: ww.name,
+              live: ww
             },
-            view: XK,
+            view: vw,
             favourite: {
-              isFavourite: QK.isFavourite(KK.packId),
+              isFavourite: Sw.isFavourite(ww.packId),
               onToggle: () => {
-                QK.toggle(KK.packId)
+                Sw.toggle(ww.packId)
               }
             }
-          }, KK.packId)))
-        }), "owned" === (null === wK || void 0 === wK ? void 0 : wK.kind) && UK > 0 && (0, NK.jsx)("div", {
+          }, ww.packId)))
+        }), "owned" === (null === dw || void 0 === dw ? void 0 : dw.kind) && Hw > 0 && (0, pw.jsx)("div", {
           className: "ShaderPackBrowseGrid",
-          children: wK.packs.map((KK => {
-            var wK;
-            return (0, NK.jsx)(bK, {
-              pack: KK,
-              view: XK,
-              notice: KK.owner ? (0, LK.U)(KK.owner, !(null === (wK = KK.live) || void 0 === wK || !wK.renderId), WK, rK)[0] : void 0
-            }, KK.packId)
+          children: dw.packs.map((ww => {
+            var dw;
+            return (0, pw.jsx)(Tw, {
+              pack: ww,
+              view: vw,
+              notice: ww.owner ? (0, Ew.R)(ww.owner, !(null === (dw = ww.live) || void 0 === dw || !dw.renderId), Cw, Ww)[0] : void 0
+            }, ww.packId)
           }))
-        }), null !== wK && 0 === UK && (0, NK.jsx)("div", {
+        }), null !== dw && 0 === Hw && (0, pw.jsx)("div", {
           className: "ShaderPackBrowseMessage",
-          children: rK(JK(AK))
+          children: Ww(aw(ow))
         })]
       })
     }
 
-    function JK(KK) {
-      return "mine" === KK.section ? "shaderPackListing:noOwnPacks" : (0, LK.s)(KK) ? "general:noResults" : "favourites" === KK.section ? "shaderPackListing:noFavourites" : "general:noResults"
+    function aw(ww) {
+      return "mine" === ww.section ? "shaderPackListing:noOwnPacks" : (0, Ew.u)(ww) ? "general:noResults" : "favourites" === ww.section ? "shaderPackListing:noFavourites" : "general:noResults"
     }
-    var MK = iK(8014),
-      OK = iK(11182);
-    const dK = 24,
-      fK = {
+    var Aw = xw(7937),
+      jw = xw(10948);
+    const hw = 24,
+      qw = {
         favourites: "general:favourites",
         mine: "shaderPackListing:mine"
       };
 
-    function eK() {
-      var KK, wK, iK, XK;
+    function uw() {
+      var ww, dw, xw, vw;
       const {
-        t: gK
-      } = (0, qK.C)(), IK = (0, WK.useNavigatePreserveSearch)(), HK = (0, AK.r)(), {
-        userContext: hK,
-        isUserContextUpdating: bK
-      } = (0, cK.c)(), [JK, eK] = (0, CK.c)(), [oK, FK] = (0, CK.b)(), ZK = (0, aK.useRef)(!1), [xK, yK] = (0, UK.o)(), zK = (0, LK.F)(xK), [SK, mK] = (0, aK.useState)(null !== (KK = zK.searchQuery) && void 0 !== KK ? KK : ""), TK = (0, aK.useRef)(null), {
-        searchQuery: GK
-      } = zK;
-      (0, aK.useEffect)((() => {
-        mK(null !== GK && void 0 !== GK ? GK : ""), TK.current && (TK.current.value = null !== GK && void 0 !== GK ? GK : "")
-      }), [GK]);
-      const [EK, kK] = (0, aK.useState)(null), [lK, nK] = (0, aK.useState)(!1), [BK, Kw] = (0, aK.useState)(!1), [ww, iw] = (0, aK.useState)(0), pw = (0, aK.useRef)(0), aw = JSON.stringify(zK), {
-        label: Aw,
-        goBack: Xw
-      } = (0, MK.k)();
+        t: Pw
+      } = (0, Nw.I)(), yw = (0, Cw.useNavigatePreserveSearch)(), fw = (0, ow.s)(), {
+        userContext: Jw,
+        isUserContextUpdating: Tw
+      } = (0, Mw.b)(), [aw, uw] = (0, Uw.f)(), [rw, lw] = (0, Uw.b)(), kw = (0, Kw.useRef)(!1), [Qw, Rw] = (0, Hw.o)(), zw = (0, Ew.D)(Qw), [ew, Gw] = (0, Kw.useState)(null !== (ww = zw.searchQuery) && void 0 !== ww ? ww : ""), Fw = (0, Kw.useRef)(null), {
+        searchQuery: Zw
+      } = zw;
+      (0, Kw.useEffect)((() => {
+        Gw(null !== Zw && void 0 !== Zw ? Zw : ""), Fw.current && (Fw.current.value = null !== Zw && void 0 !== Zw ? Zw : "")
+      }), [Zw]);
+      const [Xw, Bw] = (0, Kw.useState)(null), [Lw, gw] = (0, Kw.useState)(!1), [wd, dd] = (0, Kw.useState)(!1), [xd, sd] = (0, Kw.useState)(0), Kd = (0, Kw.useRef)(0), od = JSON.stringify(zw), {
+        label: vd,
+        goBack: Od
+      } = (0, Aw.k)();
 
-      function Vw(KK) {
-        yK((wK => {
-          (0, LK.hb)(wK, {
-            ...zK,
+      function Wd(ww) {
+        Rw((dw => {
+          (0, Ew.eb)(dw, {
+            ...zw,
             pageNumber: 1,
-            ...KK
+            ...ww
           })
         }))
       }
 
-      function rw() {
-        const KK = SK.trim() || null;
-        Vw({
-          searchQuery: KK,
-          ...null !== KK && !ZK.current && (0, LK.l)(zK) && {
+      function Sd() {
+        const ww = ew.trim() || null;
+        Wd({
+          searchQuery: ww,
+          ...null !== ww && !kw.current && (0, Ew.n)(zw) && {
             withFeatures: [],
             withoutFeatures: []
           }
         })
-      }(0, RK.c)(Xw), (0, aK.useEffect)((() => {
-        if (bK) return;
-        const KK = ++pw.current,
-          wK = JSON.parse(aw);
-        nK(!0), Kw(!1), async function(KK) {
-          if ("mine" === KK.section) return {
+      }(0, tw.e)(Od), (0, Kw.useEffect)((() => {
+        if (Tw) return;
+        const ww = ++Kd.current,
+          dw = JSON.parse(od);
+        gw(!0), dd(!1), async function(ww) {
+          if ("mine" === ww.section) return {
             kind: "owned",
-            packs: await PK.e.getOwnedShaderPacks(hK)
+            packs: await nw.d.getOwnedShaderPacks(Jw)
           };
-          const wK = "favourites" === KK.section,
-            iK = wK && (0, LK.l)(KK),
-            pK = await PK.e.getShaderPacks(hK, {
-              sort: wK ? LK.i : KK.sort,
-              features: iK ? [] : KK.withFeatures,
-              withoutFeatures: iK ? [] : KK.withoutFeatures,
-              searchQuery: KK.searchQuery,
-              pageNumber: KK.pageNumber,
-              pageSize: dK,
-              onlyFavourites: wK,
-              banned: (0, LK.o)(hK) ? (0, LK.f)(KK.banned) : void 0
+          const dw = "favourites" === ww.section,
+            xw = dw && (0, Ew.n)(ww),
+            sw = await nw.d.getShaderPacks(Jw, {
+              sort: dw ? Ew.h : ww.sort,
+              features: xw ? [] : ww.withFeatures,
+              withoutFeatures: xw ? [] : ww.withoutFeatures,
+              searchQuery: ww.searchQuery,
+              pageNumber: ww.pageNumber,
+              pageSize: hw,
+              onlyFavourites: dw,
+              banned: (0, Ew.q)(Jw) ? (0, Ew.g)(ww.banned) : void 0
             });
           return {
             kind: "listing",
-            page: pK
+            page: sw
           }
-        }(wK).then((wK => {
-          pw.current === KK && kK(wK)
-        })).catch((wK => {
-          pw.current === KK && (console.error("Failed to get shader packs", wK), kK(null), Kw(!0))
+        }(dw).then((dw => {
+          Kd.current === ww && Bw(dw)
+        })).catch((dw => {
+          Kd.current === ww && (console.error("Failed to get shader packs", dw), Bw(null), dd(!0))
         })).finally((() => {
-          pw.current === KK && nK(!1)
+          Kd.current === ww && gw(!1)
         }))
-      }), [aw, hK, bK, ww]);
-      const [Qw, Ww] = (0, aK.useState)(null), Uw = null !== (iK = null === (XK = ("listing" === (null === EK || void 0 === EK ? void 0 : EK.kind) ? EK.page.results : (null !== (wK = null === EK || void 0 === EK ? void 0 : EK.packs) && void 0 !== wK ? wK : []).flatMap((KK => KK.live ? [KK.live] : [])))[0]) || void 0 === XK ? void 0 : XK.baselineVersion) && void 0 !== iK ? iK : null;
-      (0, aK.useEffect)((() => {
-        null !== Uw && Ww(Uw)
-      }), [Uw]);
-      const vw = "mine" === zK.section,
-        sw = (0, LK.o)(hK),
-        jw = KK => {
-          "explore" !== zK.section && (KK.stopPropagation(), KK.preventDefault(), Vw({
+      }), [od, Jw, Tw, xd]);
+      const [Cd, Hd] = (0, Kw.useState)(null), bd = null !== (xw = null === (vw = ("listing" === (null === Xw || void 0 === Xw ? void 0 : Xw.kind) ? Xw.page.results : (null !== (dw = null === Xw || void 0 === Xw ? void 0 : Xw.packs) && void 0 !== dw ? dw : []).flatMap((ww => ww.live ? [ww.live] : [])))[0]) || void 0 === vw ? void 0 : vw.baselineVersion) && void 0 !== xw ? xw : null;
+      (0, Kw.useEffect)((() => {
+        null !== bd && Hd(bd)
+      }), [bd]);
+      const md = "mine" === zw.section,
+        Dd = (0, Ew.q)(Jw),
+        Yd = ww => {
+          "explore" !== zw.section && (ww.stopPropagation(), ww.preventDefault(), Wd({
             section: "explore"
           }))
         };
-      return (0, NK.jsxs)("div", {
-        className: VK()("ShaderPackBrowse AnimFadeIn", (0, pK.o)()),
-        children: [(0, NK.jsx)(vK.b, {
-          onClick: Xw,
-          children: Aw
-        }), (0, NK.jsxs)("div", {
+      return (0, pw.jsxs)("div", {
+        className: Ow()("ShaderPackBrowse AnimFadeIn", (0, sw.j)()),
+        children: [(0, pw.jsx)(bw.c, {
+          onClick: Od,
+          children: vd
+        }), (0, pw.jsxs)("div", {
           className: "ShaderPackBrowseHeader",
-          children: [(0, NK.jsxs)("div", {
+          children: [(0, pw.jsxs)("div", {
             className: "ShaderPackBrowseHeaderRow",
-            children: [(0, NK.jsx)("h1", {
+            children: [(0, pw.jsx)("h1", {
               className: "VisuallyHidden",
-              children: gK("shaderPackListing:title")
-            }), (0, NK.jsxs)("div", {
+              children: Pw("shaderPackListing:title")
+            }), (0, pw.jsxs)("div", {
               className: "ShaderPackBrowseTabs",
-              children: [(0, NK.jsx)("div", {
-                className: VK()("ShaderPackBrowseSort", {
-                  Active: "explore" === zK.section
+              children: [(0, pw.jsx)("div", {
+                className: Ow()("ShaderPackBrowseSort", {
+                  Active: "explore" === zw.section
                 }),
-                onMouseDownCapture: jw,
-                onTouchEndCapture: jw,
-                children: (0, NK.jsx)(sK.d, {
-                  options: rK.y.map((KK => ({
-                    value: KK,
-                    label: gK(LK._[KK])
+                onMouseDownCapture: Yd,
+                onTouchEndCapture: Yd,
+                children: (0, pw.jsx)(mw.c, {
+                  options: Ww.z.map((ww => ({
+                    value: ww,
+                    label: Pw(Ew.X[ww])
                   }))),
-                  value: zK.sort,
-                  onChange: KK => {
-                    Vw({
+                  value: zw.sort,
+                  onChange: ww => {
+                    Wd({
                       section: "explore",
-                      sort: KK.value
+                      sort: ww.value
                     })
                   }
                 })
-              }), Object.keys(fK).map((KK => (0, NK.jsx)(vK._, {
-                active: zK.section === KK,
+              }), Object.keys(qw).map((ww => (0, pw.jsx)(bw.Y, {
+                active: zw.section === ww,
                 onClick: () => {
-                  Vw({
-                    section: KK
+                  Wd({
+                    section: ww
                   })
                 },
-                children: gK(fK[KK])
-              }, KK)))]
-            }), !vw && (0, NK.jsx)("div", {
+                children: Pw(qw[ww])
+              }, ww)))]
+            }), !md && (0, pw.jsx)("div", {
               className: "ShaderPackBrowseDivider"
-            }), !vw && (0, NK.jsxs)("div", {
+            }), !md && (0, pw.jsxs)("div", {
               className: "ShaderPackBrowseSearch",
-              children: [(0, NK.jsx)("div", {
+              children: [(0, pw.jsx)("div", {
                 className: "ShaderPackBrowseSearchIcon",
-                children: (0, NK.jsx)(QK.b, {
+                children: (0, pw.jsx)(Sw.b, {
                   name: "magnifying-glass"
                 })
-              }), (0, NK.jsx)(tK.d, {
+              }), (0, pw.jsx)(Yw.b, {
                 className: "ShaderPackBrowseSearchInput",
-                placeholderText: gK("shaderPackListing:searchPlaceholder"),
-                maxLength: rK.M,
-                defaultValue: SK,
-                domRef: TK,
-                onValueChange: mK,
-                onEnter: rw
-              }), (0, NK.jsx)(vK.f, {
-                onClick: rw,
-                children: gK("general:search")
+                placeholderText: Pw("shaderPackListing:searchPlaceholder"),
+                maxLength: Ww.M,
+                defaultValue: ew,
+                domRef: Fw,
+                onValueChange: Gw,
+                onEnter: Sd
+              }), (0, pw.jsx)(bw.f, {
+                onClick: Sd,
+                children: Pw("general:search")
               })]
-            }), !vw && (0, NK.jsxs)(vK._, {
-              className: VK()("ShaderPackBrowseFilterToggle", {
-                Open: oK
+            }), !md && (0, pw.jsxs)(bw.Y, {
+              className: Ow()("ShaderPackBrowseFilterToggle", {
+                Open: rw
               }),
-              pressed: oK,
+              pressed: rw,
               onClick: () => {
-                FK(!oK)
+                lw(!rw)
               },
-              children: [gK("shaderPackListing:filter"), " ", (0, NK.jsx)(QK.b, {
-                name: oK ? "angle-up" : "angle-down"
+              children: [Pw("shaderPackListing:filter"), " ", (0, pw.jsx)(Sw.b, {
+                name: rw ? "angle-up" : "angle-down"
               })]
-            }), (0, NK.jsx)("div", {
+            }), (0, pw.jsx)("div", {
               className: "ShaderPackBrowseSpace"
-            }), YK.featureFlags.settings.canUseShaderPacks && (0, NK.jsxs)(vK.k, {
+            }), Iw.featureFlags.settings.canUseShaderPacks && (0, pw.jsxs)(bw.m, {
               onClick: () => {
-                IK(LK.Z)
+                yw(Ew.W)
               },
-              children: [(0, NK.jsx)(QK.b, {
+              children: [(0, pw.jsx)(Sw.b, {
                 name: "upload"
-              }), " ", gK("shaderPackListing:publish")]
+              }), " ", Pw("shaderPackListing:publish")]
             })]
-          }), !vw && oK && (0, NK.jsxs)("div", {
+          }), !md && rw && (0, pw.jsxs)("div", {
             className: "ShaderPackBrowseFeatures",
-            children: [LK.y.map((KK => {
-              const wK = (0, LK.k)(zK, KK),
-                iK = gK(LK.M[KK]);
-              return (0, NK.jsx)(vK._, {
-                className: VK()("ShaderPackBrowseFeature", {
-                  Without: "without" === wK
+            children: [Ew.A.map((ww => {
+              const dw = (0, Ew.k)(zw, ww),
+                xw = Pw(Ew.J[ww]);
+              return (0, pw.jsx)(bw.Y, {
+                className: Ow()("ShaderPackBrowseFeature", {
+                  Without: "without" === dw
                 }),
-                active: "with" === wK,
-                pressed: null !== wK,
+                active: "with" === dw,
+                pressed: null !== dw,
                 onClick: () => {
-                  ZK.current = !0, Vw((0, LK.eb)(zK, KK))
+                  kw.current = !0, Wd((0, Ew.bb)(zw, ww))
                 },
-                children: (0, NK.jsxs)("span", {
+                children: (0, pw.jsxs)("span", {
                   className: "ShaderPackBrowseFeatureLabel",
-                  children: [(0, NK.jsxs)("span", {
+                  children: [(0, pw.jsxs)("span", {
                     className: "ShaderPackBrowseFeatureReserve",
-                    children: [(0, NK.jsx)(QK.b, {
+                    children: [(0, pw.jsx)(Sw.b, {
                       name: "check"
-                    }), " ", iK]
-                  }), (0, NK.jsxs)("span", {
-                    children: [null !== wK && (0, NK.jsx)(QK.b, {
-                      name: "with" === wK ? "check" : "xmark"
-                    }), " ", iK]
+                    }), " ", xw]
+                  }), (0, pw.jsxs)("span", {
+                    children: [null !== dw && (0, pw.jsx)(Sw.b, {
+                      name: "with" === dw ? "check" : "xmark"
+                    }), " ", xw]
                   })]
                 })
-              }, KK)
-            })), sw && (0, NK.jsx)(vK._, {
-              className: VK()("ShaderPackBrowseFeature", {
-                Without: "without" === zK.banned
+              }, ww)
+            })), Dd && (0, pw.jsx)(bw.Y, {
+              className: Ow()("ShaderPackBrowseFeature", {
+                Without: "without" === zw.banned
               }),
-              active: "with" === zK.banned,
-              pressed: null !== zK.banned,
+              active: "with" === zw.banned,
+              pressed: null !== zw.banned,
               onClick: () => {
-                const KK = "without" === zK.banned && !ZK.current && (0, LK.l)(zK);
-                Vw({
-                  banned: (0, LK.B)(zK.banned),
-                  ...KK && {
+                const ww = "without" === zw.banned && !kw.current && (0, Ew.n)(zw);
+                Wd({
+                  banned: (0, Ew.B)(zw.banned),
+                  ...ww && {
                     withFeatures: [],
                     withoutFeatures: []
                   }
                 })
               },
-              children: (0, NK.jsxs)("span", {
+              children: (0, pw.jsxs)("span", {
                 className: "ShaderPackBrowseFeatureLabel",
-                children: [(0, NK.jsxs)("span", {
+                children: [(0, pw.jsxs)("span", {
                   className: "ShaderPackBrowseFeatureReserve",
-                  children: [(0, NK.jsx)(QK.b, {
+                  children: [(0, pw.jsx)(Sw.b, {
                     name: "check"
                   }), " BANNED"]
-                }), (0, NK.jsxs)("span", {
-                  children: [null !== zK.banned && (0, NK.jsx)(QK.b, {
-                    name: "with" === zK.banned ? "check" : "xmark"
+                }), (0, pw.jsxs)("span", {
+                  children: [null !== zw.banned && (0, pw.jsx)(Sw.b, {
+                    name: "with" === zw.banned ? "check" : "xmark"
                   }), " BANNED"]
                 })]
               })
             })]
           })]
-        }), (!vw || null !== Qw) && (0, NK.jsx)("div", {
+        }), (!md || null !== Cd) && (0, pw.jsx)("div", {
           className: "ShaderPackBrowseScenes",
-          children: (0, NK.jsx)(OK.e, {
-            selected: JK,
-            onSelect: eK,
-            imageUrl: KK => null === Qw ? null : (0, rK.q)(uK.clientSideServerUrls.s3Url, Qw, KK, "thumb")
+          children: (0, pw.jsx)(jw.e, {
+            selected: aw,
+            onSelect: uw,
+            imageUrl: ww => null === Cd ? null : (0, Ww.o)(Vw.clientSideServerUrls.s3Url, Cd, ww, "thumb")
           })
-        }), (0, NK.jsx)(DK, {
-          results: EK,
-          loading: lK,
-          failed: BK,
+        }), (0, pw.jsx)(iw, {
+          results: Xw,
+          loading: Lw,
+          failed: wd,
           onRetry: () => {
-            iw((KK => KK + 1))
+            sd((ww => ww + 1))
           },
-          view: zK,
-          previewView: JK
-        }), "listing" === (null === EK || void 0 === EK ? void 0 : EK.kind) && (0, NK.jsx)(jK.e, {
+          view: zw,
+          previewView: aw
+        }), "listing" === (null === Xw || void 0 === Xw ? void 0 : Xw.kind) && (0, pw.jsx)(Dw.c, {
           className: "ShaderPackBrowsePagination",
-          page: EK.page.pageNumber,
-          totalPages: EK.page.totalPages,
-          onSetPage: KK => {
-            yK((wK => {
-              (0, UK.l)(wK, KK)
+          page: Xw.page.pageNumber,
+          totalPages: Xw.page.totalPages,
+          onSetPage: ww => {
+            Rw((dw => {
+              (0, Hw.l)(dw, ww)
             }))
           },
-          getPageHref: function(KK) {
-            const wK = new URLSearchParams(xK);
-            (0, UK.l)(wK, KK);
-            const iK = wK.toString();
-            return iK ? `${HK.pathname}?${iK}` : HK.pathname
+          getPageHref: function(ww) {
+            const dw = new URLSearchParams(Qw);
+            (0, Hw.l)(dw, ww);
+            const xw = dw.toString();
+            return xw ? `${fw.pathname}?${xw}` : fw.pathname
           }
         })]
       })
@@ -433,4 +433,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

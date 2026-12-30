@@ -1,46 +1,46 @@
 export const id = 90;
 export const ids = [90];
 export const modules = {
-  42679: (KK, wK, iK) => {
-    iK.d(wK, {
-      c: () => VK,
-      e: () => XK,
-      g: () => rK,
-      j: () => QK
+  42757: (ww, dw, xw) => {
+    xw.d(dw, {
+      d: () => Ow,
+      h: () => vw,
+      j: () => Ww,
+      m: () => Sw
     });
-    let pK = 0;
-    const aK = new Set;
+    let sw = 0;
+    const Kw = new Set;
 
-    function AK() {
-      for (const KK of [...aK]) KK()
+    function ow() {
+      for (const ww of [...Kw]) ww()
     }
 
-    function XK(KK) {
-      let wK = !0;
-      pK++, 1 === pK && AK();
-      const iK = () => {
-        wK && (wK = !1, null === KK || void 0 === KK || KK.removeEventListener("abort", iK), pK--, 0 === pK && AK())
+    function vw(ww) {
+      let dw = !0;
+      sw++, 1 === sw && ow();
+      const xw = () => {
+        dw && (dw = !1, null === ww || void 0 === ww || ww.removeEventListener("abort", xw), sw--, 0 === sw && ow())
       };
-      return null !== KK && void 0 !== KK && KK.aborted ? iK() : null === KK || void 0 === KK || KK.addEventListener("abort", iK, {
+      return null !== ww && void 0 !== ww && ww.aborted ? xw() : null === ww || void 0 === ww || ww.addEventListener("abort", xw, {
         once: !0
-      }), iK
+      }), xw
     }
 
-    function VK(KK, wK) {
-      const iK = XK(wK);
-      return KK.then(iK, iK), KK
+    function Ow(ww, dw) {
+      const xw = vw(dw);
+      return ww.then(xw, xw), ww
     }
 
-    function rK() {
-      return pK > 0
+    function Ww() {
+      return sw > 0
     }
 
-    function QK(KK) {
-      return aK.add(KK), () => {
-        aK.delete(KK)
+    function Sw(ww) {
+      return Kw.add(ww), () => {
+        Kw.delete(ww)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

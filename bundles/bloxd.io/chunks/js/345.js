@@ -1,114 +1,114 @@
-/*! For license information please see 49qi7v.345.22004031.chunk.js.LICENSE.txt */
+/*! For license information please see damc28.345.c3053280.chunk.js.LICENSE.txt */
 export const id = 345;
 export const ids = [345];
 export const modules = {
-    44384: (KK, wK, iK) => {
-        iK.r(wK), iK.d(wK, {
-          ActionCodeOperation: () => vK,
-          ActionCodeURL: () => nw,
-          AuthCredential: () => Fw,
-          AuthErrorCodes: () => cK,
-          EmailAuthCredential: () => Tw,
-          EmailAuthProvider: () => Ki,
-          FacebookAuthProvider: () => Ai,
-          FactorId: () => rK,
-          GithubAuthProvider: () => Vi,
-          GoogleAuthProvider: () => Xi,
-          OAuthCredential: () => Ew,
-          OAuthProvider: () => ai,
-          OperationType: () => UK,
-          PhoneAuthCredential: () => lw,
-          PhoneAuthProvider: () => Aa,
-          PhoneMultiFactorGenerator: () => aA,
-          ProviderId: () => QK,
-          RecaptchaVerifier: () => np,
-          SAMLAuthProvider: () => Qi,
-          SignInMethod: () => WK,
-          TotpMultiFactorGenerator: () => AA,
-          TotpSecret: () => VA,
-          TwitterAuthProvider: () => Wi,
-          applyActionCode: () => di,
-          beforeAuthStateChanged: () => Vp,
-          browserLocalPersistence: () => Ip,
-          browserPopupRedirectResolver: () => wA,
-          browserSessionPersistence: () => Hp,
-          checkActionCode: () => fi,
-          confirmPasswordReset: () => Oi,
-          connectAuthEmulator: () => fw,
-          createUserWithEmailAndPassword: () => oi,
-          debugErrorMap: () => jK,
-          deleteUser: () => vp,
-          fetchSignInMethodsForEmail: () => zi,
-          getAdditionalUserInfo: () => pp,
-          getAuth: () => tA,
-          getIdToken: () => mK,
-          getIdTokenResult: () => TK,
-          getMultiFactorResolver: () => tp,
-          getRedirectResult: () => Na,
-          inMemoryPersistence: () => Vw,
-          indexedDBLocalPersistence: () => xp,
-          initializeAuth: () => dw,
-          initializeRecaptchaConfig: () => Ap,
-          isSignInWithEmailLink: () => xi,
-          linkWithCredential: () => Li,
-          linkWithPhoneNumber: () => wa,
-          linkWithPopup: () => ta,
-          linkWithRedirect: () => ha,
-          multiFactor: () => Pp,
-          onAuthStateChanged: () => rp,
-          onIdTokenChanged: () => Xp,
-          parseActionCodeURL: () => Bw,
-          prodErrorMap: () => tK,
-          reauthenticateWithCredential: () => Hi,
-          reauthenticateWithPhoneNumber: () => ia,
-          reauthenticateWithPopup: () => ja,
-          reauthenticateWithRedirect: () => Ha,
-          reload: () => Kw,
-          sendEmailVerification: () => Si,
-          sendPasswordResetEmail: () => Mi,
-          sendSignInLinkToEmail: () => Zi,
-          setPersistence: () => ap,
-          signInAnonymously: () => ji,
-          signInWithCredential: () => Ii,
-          signInWithCustomToken: () => Ni,
-          signInWithEmailAndPassword: () => Fi,
-          signInWithEmailLink: () => yi,
-          signInWithPhoneNumber: () => Ka,
-          signInWithPopup: () => sa,
-          signInWithRedirect: () => La,
-          signOut: () => Up,
-          unlink: () => Pi,
-          updateCurrentUser: () => Wp,
-          updateEmail: () => Gi,
-          updatePassword: () => Ei,
-          updatePhoneNumber: () => aa,
-          updateProfile: () => Ti,
-          useDeviceLanguage: () => Qp,
-          verifyBeforeUpdateEmail: () => mi,
-          verifyPasswordResetCode: () => ei
+    44413: (ww, dw, xw) => {
+        xw.r(dw), xw.d(dw, {
+          ActionCodeOperation: () => bw,
+          ActionCodeURL: () => wx,
+          AuthCredential: () => kd,
+          AuthErrorCodes: () => Mw,
+          EmailAuthCredential: () => Zd,
+          EmailAuthProvider: () => xx,
+          FacebookAuthProvider: () => vx,
+          FactorId: () => Ww,
+          GithubAuthProvider: () => Wx,
+          GoogleAuthProvider: () => Ox,
+          OAuthCredential: () => Bd,
+          OAuthProvider: () => ox,
+          OperationType: () => Hw,
+          PhoneAuthCredential: () => gd,
+          PhoneAuthProvider: () => OK,
+          PhoneMultiFactorGenerator: () => Oo,
+          ProviderId: () => Sw,
+          RecaptchaVerifier: () => wK,
+          SAMLAuthProvider: () => Cx,
+          SignInMethod: () => Cw,
+          TotpMultiFactorGenerator: () => Wo,
+          TotpSecret: () => Co,
+          TwitterAuthProvider: () => Hx,
+          applyActionCode: () => jx,
+          beforeAuthStateChanged: () => Os,
+          browserLocalPersistence: () => Ns,
+          browserPopupRedirectResolver: () => Ko,
+          browserSessionPersistence: () => ys,
+          checkActionCode: () => hx,
+          confirmPasswordReset: () => Ax,
+          connectAuthEmulator: () => ud,
+          createUserWithEmailAndPassword: () => ux,
+          debugErrorMap: () => Dw,
+          deleteUser: () => bs,
+          fetchSignInMethodsForEmail: () => Rx,
+          getAdditionalUserInfo: () => ss,
+          getAuth: () => Mo,
+          getIdToken: () => Gw,
+          getIdTokenResult: () => Fw,
+          getMultiFactorResolver: () => Ys,
+          getRedirectResult: () => TK,
+          inMemoryPersistence: () => Wd,
+          indexedDBLocalPersistence: () => Rs,
+          initializeAuth: () => qd,
+          initializeRecaptchaConfig: () => os,
+          isSignInWithEmailLink: () => kx,
+          linkWithCredential: () => Ex,
+          linkWithPhoneNumber: () => sK,
+          linkWithPopup: () => cK,
+          linkWithRedirect: () => pK,
+          multiFactor: () => Ms,
+          onAuthStateChanged: () => Ws,
+          onIdTokenChanged: () => vs,
+          parseActionCodeURL: () => dx,
+          prodErrorMap: () => Yw,
+          reauthenticateWithCredential: () => fx,
+          reauthenticateWithPhoneNumber: () => KK,
+          reauthenticateWithPopup: () => tK,
+          reauthenticateWithRedirect: () => JK,
+          reload: () => dd,
+          sendEmailVerification: () => zx,
+          sendPasswordResetEmail: () => ax,
+          sendSignInLinkToEmail: () => lx,
+          setPersistence: () => Ks,
+          signInAnonymously: () => Yx,
+          signInWithCredential: () => yx,
+          signInWithCustomToken: () => Jx,
+          signInWithEmailAndPassword: () => rx,
+          signInWithEmailLink: () => Qx,
+          signInWithPhoneNumber: () => xK,
+          signInWithPopup: () => YK,
+          signInWithRedirect: () => fK,
+          signOut: () => Hs,
+          unlink: () => nx,
+          updateCurrentUser: () => Cs,
+          updateEmail: () => Fx,
+          updatePassword: () => Zx,
+          updatePhoneNumber: () => vK,
+          updateProfile: () => Gx,
+          useDeviceLanguage: () => Ss,
+          verifyBeforeUpdateEmail: () => ex,
+          verifyPasswordResetCode: () => qx
         });
-        var pK = iK(44374),
-          aK = iK(44365);
+        var sw = xw(44401),
+          Kw = xw(44390);
 
-        function AK(KK, wK) {
-          var iK = {};
-          for (var pK in KK) Object.prototype.hasOwnProperty.call(KK, pK) && wK.indexOf(pK) < 0 && (iK[pK] = KK[pK]);
-          if (null != KK && "function" === typeof Object.getOwnPropertySymbols) {
-            var aK = 0;
-            for (pK = Object.getOwnPropertySymbols(KK); aK < pK.length; aK++) wK.indexOf(pK[aK]) < 0 && Object.prototype.propertyIsEnumerable.call(KK, pK[aK]) && (iK[pK[aK]] = KK[pK[aK]])
+        function ow(ww, dw) {
+          var xw = {};
+          for (var sw in ww) Object.prototype.hasOwnProperty.call(ww, sw) && dw.indexOf(sw) < 0 && (xw[sw] = ww[sw]);
+          if (null != ww && "function" === typeof Object.getOwnPropertySymbols) {
+            var Kw = 0;
+            for (sw = Object.getOwnPropertySymbols(ww); Kw < sw.length; Kw++) dw.indexOf(sw[Kw]) < 0 && Object.prototype.propertyIsEnumerable.call(ww, sw[Kw]) && (xw[sw[Kw]] = ww[sw[Kw]])
           }
-          return iK
+          return xw
         }
         Object.create;
         Object.create;
         "function" === typeof SuppressedError && SuppressedError;
-        var XK = iK(44376),
-          VK = iK(44371);
-        const rK = {
+        var vw = xw(44403),
+          Ow = xw(44399);
+        const Ww = {
             PHONE: "phone",
             TOTP: "totp"
           },
-          QK = {
+          Sw = {
             FACEBOOK: "facebook.com",
             GITHUB: "github.com",
             GOOGLE: "google.com",
@@ -116,7 +116,7 @@ export const modules = {
             PHONE: "phone",
             TWITTER: "twitter.com"
           },
-          WK = {
+          Cw = {
             EMAIL_LINK: "emailLink",
             EMAIL_PASSWORD: "password",
             FACEBOOK: "facebook.com",
@@ -125,12 +125,12 @@ export const modules = {
             PHONE: "phone",
             TWITTER: "twitter.com"
           },
-          UK = {
+          Hw = {
             LINK: "link",
             REAUTHENTICATE: "reauthenticate",
             SIGN_IN: "signIn"
           },
-          vK = {
+          bw = {
             EMAIL_SIGNIN: "EMAIL_SIGNIN",
             PASSWORD_RESET: "PASSWORD_RESET",
             RECOVER_EMAIL: "RECOVER_EMAIL",
@@ -139,12 +139,12 @@ export const modules = {
             VERIFY_EMAIL: "VERIFY_EMAIL"
           };
 
-        function sK() {
+        function mw() {
           return {
             "dependent-sdk-initialized-before-auth": "Another Firebase SDK was initialized and is trying to use Auth before Auth is initialized. Please be sure to call `initializeAuth` or `getAuth` before starting any other Firebase SDK."
           }
         }
-        const jK = function() {
+        const Dw = function() {
             return {
               "admin-restricted-operation": "This operation is restricted to administrators only.",
               "argument-error": "",
@@ -253,11 +253,11 @@ export const modules = {
               "invalid-recaptcha-version": "The reCAPTCHA version is invalid when sending request to the backend."
             }
           },
-          tK = sK,
-          RK = new pK.i("auth", "Firebase", {
+          Yw = mw,
+          tw = new sw.g("auth", "Firebase", {
             "dependent-sdk-initialized-before-auth": "Another Firebase SDK was initialized and is trying to use Auth before Auth is initialized. Please be sure to call `initializeAuth` or `getAuth` before starting any other Firebase SDK."
           }),
-          cK = {
+          Mw = {
             ADMIN_ONLY_OPERATION: "auth/admin-restricted-operation",
             ARGUMENT_ERROR: "auth/argument-error",
             APP_NOT_AUTHORIZED: "auth/app-not-authorized",
@@ -362,108 +362,108 @@ export const modules = {
             INVALID_RECAPTCHA_VERSION: "auth/invalid-recaptcha-version",
             INVALID_REQ_TYPE: "auth/invalid-req-type"
           },
-          PK = new XK.d("@firebase/auth");
+          nw = new vw.d("@firebase/auth");
 
-        function uK(KK) {
-          if (PK.logLevel <= XK.c.ERROR) {
-            for (var wK = arguments.length, iK = new Array(wK > 1 ? wK - 1 : 0), pK = 1; pK < wK; pK++) iK[pK - 1] = arguments[pK];
-            PK.error(`Auth (${aK.f}): ${KK}`, ...iK)
+        function Vw(ww) {
+          if (nw.logLevel <= vw.b.ERROR) {
+            for (var dw = arguments.length, xw = new Array(dw > 1 ? dw - 1 : 0), sw = 1; sw < dw; sw++) xw[sw - 1] = arguments[sw];
+            nw.error(`Auth (${Kw.h}): ${ww}`, ...xw)
           }
         }
 
-        function YK(KK) {
-          for (var wK = arguments.length, iK = new Array(wK > 1 ? wK - 1 : 0), pK = 1; pK < wK; pK++) iK[pK - 1] = arguments[pK];
-          throw LK(KK, ...iK)
+        function Iw(ww) {
+          for (var dw = arguments.length, xw = new Array(dw > 1 ? dw - 1 : 0), sw = 1; sw < dw; sw++) xw[sw - 1] = arguments[sw];
+          throw Ew(ww, ...xw)
         }
 
-        function qK(KK) {
-          for (var wK = arguments.length, iK = new Array(wK > 1 ? wK - 1 : 0), pK = 1; pK < wK; pK++) iK[pK - 1] = arguments[pK];
-          return LK(KK, ...iK)
+        function Nw(ww) {
+          for (var dw = arguments.length, xw = new Array(dw > 1 ? dw - 1 : 0), sw = 1; sw < dw; sw++) xw[sw - 1] = arguments[sw];
+          return Ew(ww, ...xw)
         }
 
-        function gK(KK, wK, iK) {
-          const aK = Object.assign(Object.assign({}, tK()), {
-            [wK]: iK
+        function Pw(ww, dw, xw) {
+          const Kw = Object.assign(Object.assign({}, Yw()), {
+            [dw]: xw
           });
-          return new pK.i("auth", "Firebase", aK).create(wK, {
-            appName: KK.name
+          return new sw.g("auth", "Firebase", Kw).create(dw, {
+            appName: ww.name
           })
         }
 
-        function IK(KK, wK, iK) {
-          if (!(wK instanceof iK)) throw iK.name !== wK.constructor.name && YK(KK, "argument-error"), gK(KK, "argument-error", `Type of ${wK.constructor.name} does not match expected instance.Did you pass a reference from a different Auth SDK?`)
+        function yw(ww, dw, xw) {
+          if (!(dw instanceof xw)) throw xw.name !== dw.constructor.name && Iw(ww, "argument-error"), Pw(ww, "argument-error", `Type of ${dw.constructor.name} does not match expected instance.Did you pass a reference from a different Auth SDK?`)
         }
 
-        function LK(KK) {
-          for (var wK = arguments.length, iK = new Array(wK > 1 ? wK - 1 : 0), pK = 1; pK < wK; pK++) iK[pK - 1] = arguments[pK];
-          if ("string" !== typeof KK) {
-            const wK = iK[0],
-              pK = [...iK.slice(1)];
-            return pK[0] && (pK[0].appName = KK.name), KK._errorFactory.create(wK, ...pK)
+        function Ew(ww) {
+          for (var dw = arguments.length, xw = new Array(dw > 1 ? dw - 1 : 0), sw = 1; sw < dw; sw++) xw[sw - 1] = arguments[sw];
+          if ("string" !== typeof ww) {
+            const dw = xw[0],
+              sw = [...xw.slice(1)];
+            return sw[0] && (sw[0].appName = ww.name), ww._errorFactory.create(dw, ...sw)
           }
-          return RK.create(KK, ...iK)
+          return tw.create(ww, ...xw)
         }
 
-        function HK(KK, wK) {
-          if (!KK) {
-            for (var iK = arguments.length, pK = new Array(iK > 2 ? iK - 2 : 0), aK = 2; aK < iK; aK++) pK[aK - 2] = arguments[aK];
-            throw LK(wK, ...pK)
+        function fw(ww, dw) {
+          if (!ww) {
+            for (var xw = arguments.length, sw = new Array(xw > 2 ? xw - 2 : 0), Kw = 2; Kw < xw; Kw++) sw[Kw - 2] = arguments[Kw];
+            throw Ew(dw, ...sw)
           }
         }
 
-        function hK(KK) {
-          const wK = "INTERNAL ASSERTION FAILED: " + KK;
-          throw uK(wK), new Error(wK)
+        function Jw(ww) {
+          const dw = "INTERNAL ASSERTION FAILED: " + ww;
+          throw Vw(dw), new Error(dw)
         }
 
-        function NK(KK, wK) {
-          KK || hK(wK)
+        function pw(ww, dw) {
+          ww || Jw(dw)
         }
 
-        function bK() {
-          var KK;
-          return "undefined" !== typeof self && (null === (KK = self.location) || void 0 === KK ? void 0 : KK.href) || ""
+        function Tw() {
+          var ww;
+          return "undefined" !== typeof self && (null === (ww = self.location) || void 0 === ww ? void 0 : ww.href) || ""
         }
 
-        function CK() {
-          return "http:" === DK() || "https:" === DK()
+        function Uw() {
+          return "http:" === iw() || "https:" === iw()
         }
 
-        function DK() {
-          var KK;
-          return "undefined" !== typeof self && (null === (KK = self.location) || void 0 === KK ? void 0 : KK.protocol) || null
+        function iw() {
+          var ww;
+          return "undefined" !== typeof self && (null === (ww = self.location) || void 0 === ww ? void 0 : ww.protocol) || null
         }
-        class JK {
-          constructor(KK, wK) {
-            this.shortDelay = KK, this.longDelay = wK, NK(wK > KK, "Short delay should be less than long delay!"), this.isMobile = (0, pK.bb)() || (0, pK.db)()
+        class aw {
+          constructor(ww, dw) {
+            this.shortDelay = ww, this.longDelay = dw, pw(dw > ww, "Short delay should be less than long delay!"), this.isMobile = (0, sw.Y)() || (0, sw.ab)()
           }
           get() {
-            return "undefined" !== typeof navigator && navigator && "onLine" in navigator && "boolean" === typeof navigator.onLine && (CK() || (0, pK.R)() || "connection" in navigator) && !navigator.onLine ? Math.min(5e3, this.shortDelay) : this.isMobile ? this.longDelay : this.shortDelay
+            return "undefined" !== typeof navigator && navigator && "onLine" in navigator && "boolean" === typeof navigator.onLine && (Uw() || (0, sw.R)() || "connection" in navigator) && !navigator.onLine ? Math.min(5e3, this.shortDelay) : this.isMobile ? this.longDelay : this.shortDelay
           }
         }
 
-        function MK(KK, wK) {
-          NK(KK.emulator, "Emulator should always be set here");
+        function Aw(ww, dw) {
+          pw(ww.emulator, "Emulator should always be set here");
           const {
-            url: iK
-          } = KK.emulator;
-          return wK ? `${iK}${wK.startsWith("/")?wK.slice(1):wK}` : iK
+            url: xw
+          } = ww.emulator;
+          return dw ? `${xw}${dw.startsWith("/")?dw.slice(1):dw}` : xw
         }
-        class OK {
-          static initialize(KK, wK, iK) {
-            this.fetchImpl = KK, wK && (this.headersImpl = wK), iK && (this.responseImpl = iK)
+        class jw {
+          static initialize(ww, dw, xw) {
+            this.fetchImpl = ww, dw && (this.headersImpl = dw), xw && (this.responseImpl = xw)
           }
           static fetch() {
-            return this.fetchImpl ? this.fetchImpl : "undefined" !== typeof self && "fetch" in self ? self.fetch : void hK("Could not find fetch implementation, make sure you call FetchProvider.initialize() with an appropriate polyfill")
+            return this.fetchImpl ? this.fetchImpl : "undefined" !== typeof self && "fetch" in self ? self.fetch : void Jw("Could not find fetch implementation, make sure you call FetchProvider.initialize() with an appropriate polyfill")
           }
           static headers() {
-            return this.headersImpl ? this.headersImpl : "undefined" !== typeof self && "Headers" in self ? self.Headers : void hK("Could not find Headers implementation, make sure you call FetchProvider.initialize() with an appropriate polyfill")
+            return this.headersImpl ? this.headersImpl : "undefined" !== typeof self && "Headers" in self ? self.Headers : void Jw("Could not find Headers implementation, make sure you call FetchProvider.initialize() with an appropriate polyfill")
           }
           static response() {
-            return this.responseImpl ? this.responseImpl : "undefined" !== typeof self && "Response" in self ? self.Response : void hK("Could not find Response implementation, make sure you call FetchProvider.initialize() with an appropriate polyfill")
+            return this.responseImpl ? this.responseImpl : "undefined" !== typeof self && "Response" in self ? self.Response : void Jw("Could not find Response implementation, make sure you call FetchProvider.initialize() with an appropriate polyfill")
           }
         }
-        const dK = {
+        const hw = {
             CREDENTIAL_MISMATCH: "custom-token-mismatch",
             MISSING_CUSTOM_TOKEN: "internal-error",
             INVALID_IDENTIFIER: "invalid-email",
@@ -511,74 +511,74 @@ export const modules = {
             INVALID_RECAPTCHA_VERSION: "invalid-recaptcha-version",
             INVALID_REQ_TYPE: "invalid-req-type"
           },
-          fK = new JK(3e4, 6e4);
+          qw = new aw(3e4, 6e4);
 
-        function eK(KK, wK) {
-          return KK.tenantId && !wK.tenantId ? Object.assign(Object.assign({}, wK), {
-            tenantId: KK.tenantId
-          }) : wK
+        function uw(ww, dw) {
+          return ww.tenantId && !dw.tenantId ? Object.assign(Object.assign({}, dw), {
+            tenantId: ww.tenantId
+          }) : dw
         }
-        async function oK(KK, wK, iK, aK) {
-          return FK(KK, arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {}, (async () => {
-            let AK = {},
-              XK = {};
-            aK && ("GET" === wK ? XK = aK : AK = {
-              body: JSON.stringify(aK)
+        async function rw(ww, dw, xw, Kw) {
+          return lw(ww, arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {}, (async () => {
+            let ow = {},
+              vw = {};
+            Kw && ("GET" === dw ? vw = Kw : ow = {
+              body: JSON.stringify(Kw)
             });
-            const VK = (0, pK.kb)(Object.assign({
-                key: KK.config.apiKey
-              }, XK)).slice(1),
-              rK = await KK._getAdditionalHeaders();
-            return rK["Content-Type"] = "application/json", KK.languageCode && (rK["X-Firebase-Locale"] = KK.languageCode), OK.fetch()(xK(KK, KK.config.apiHost, iK, VK), Object.assign({
-              method: wK,
-              headers: rK,
+            const Ow = (0, sw.eb)(Object.assign({
+                key: ww.config.apiKey
+              }, vw)).slice(1),
+              Ww = await ww._getAdditionalHeaders();
+            return Ww["Content-Type"] = "application/json", ww.languageCode && (Ww["X-Firebase-Locale"] = ww.languageCode), jw.fetch()(Qw(ww, ww.config.apiHost, xw, Ow), Object.assign({
+              method: dw,
+              headers: Ww,
               referrerPolicy: "no-referrer"
-            }, AK))
+            }, ow))
           }))
         }
-        async function FK(KK, wK, iK) {
-          KK._canInitEmulator = !1;
-          const aK = Object.assign(Object.assign({}, dK), wK);
+        async function lw(ww, dw, xw) {
+          ww._canInitEmulator = !1;
+          const Kw = Object.assign(Object.assign({}, hw), dw);
           try {
-            const wK = new yK(KK),
-              pK = await Promise.race([iK(), wK.promise]);
-            wK.clearNetworkTimeout();
-            const AK = await pK.json();
-            if ("needConfirmation" in AK) throw zK(KK, "account-exists-with-different-credential", AK);
-            if (pK.ok && !("errorMessage" in AK)) return AK;
+            const dw = new Rw(ww),
+              sw = await Promise.race([xw(), dw.promise]);
+            dw.clearNetworkTimeout();
+            const ow = await sw.json();
+            if ("needConfirmation" in ow) throw zw(ww, "account-exists-with-different-credential", ow);
+            if (sw.ok && !("errorMessage" in ow)) return ow;
             {
-              const wK = pK.ok ? AK.errorMessage : AK.error.message,
-                [iK, XK] = wK.split(" : ");
-              if ("FEDERATED_USER_ID_ALREADY_LINKED" === iK) throw zK(KK, "credential-already-in-use", AK);
-              if ("EMAIL_EXISTS" === iK) throw zK(KK, "email-already-in-use", AK);
-              if ("USER_DISABLED" === iK) throw zK(KK, "user-disabled", AK);
-              const VK = aK[iK] || iK.toLowerCase().replace(/[_\s]+/g, "-");
-              if (XK) throw gK(KK, VK, XK);
-              YK(KK, VK)
+              const dw = sw.ok ? ow.errorMessage : ow.error.message,
+                [xw, vw] = dw.split(" : ");
+              if ("FEDERATED_USER_ID_ALREADY_LINKED" === xw) throw zw(ww, "credential-already-in-use", ow);
+              if ("EMAIL_EXISTS" === xw) throw zw(ww, "email-already-in-use", ow);
+              if ("USER_DISABLED" === xw) throw zw(ww, "user-disabled", ow);
+              const Ow = Kw[xw] || xw.toLowerCase().replace(/[_\s]+/g, "-");
+              if (vw) throw Pw(ww, Ow, vw);
+              Iw(ww, Ow)
             }
-          } catch (AK) {
-            if (AK instanceof pK.j) throw AK;
-            YK(KK, "network-request-failed", {
-              message: String(AK)
+          } catch (ow) {
+            if (ow instanceof sw.k) throw ow;
+            Iw(ww, "network-request-failed", {
+              message: String(ow)
             })
           }
         }
-        async function ZK(KK, wK, iK, pK) {
-          let aK = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
-          const AK = await oK(KK, wK, iK, pK, aK);
-          return "mfaPendingCredential" in AK && YK(KK, "multi-factor-auth-required", {
-            _serverResponse: AK
-          }), AK
+        async function kw(ww, dw, xw, sw) {
+          let Kw = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
+          const ow = await rw(ww, dw, xw, sw, Kw);
+          return "mfaPendingCredential" in ow && Iw(ww, "multi-factor-auth-required", {
+            _serverResponse: ow
+          }), ow
         }
 
-        function xK(KK, wK, iK, pK) {
-          const aK = `${wK}${iK}?${pK}`;
-          return KK.config.emulator ? MK(KK.config, aK) : `${KK.config.apiScheme}://${aK}`
+        function Qw(ww, dw, xw, sw) {
+          const Kw = `${dw}${xw}?${sw}`;
+          return ww.config.emulator ? Aw(ww.config, Kw) : `${ww.config.apiScheme}://${Kw}`
         }
-        class yK {
-          constructor(KK) {
-            this.auth = KK, this.timer = null, this.promise = new Promise(((KK, wK) => {
-              this.timer = setTimeout((() => wK(qK(this.auth, "network-request-failed"))), fK.get())
+        class Rw {
+          constructor(ww) {
+            this.auth = ww, this.timer = null, this.promise = new Promise(((ww, dw) => {
+              this.timer = setTimeout((() => dw(Nw(this.auth, "network-request-failed"))), qw.get())
             }))
           }
           clearNetworkTimeout() {
@@ -586,75 +586,75 @@ export const modules = {
           }
         }
 
-        function zK(KK, wK, iK) {
-          const pK = {
-            appName: KK.name
+        function zw(ww, dw, xw) {
+          const sw = {
+            appName: ww.name
           };
-          iK.email && (pK.email = iK.email), iK.phoneNumber && (pK.phoneNumber = iK.phoneNumber);
-          const aK = qK(KK, wK, pK);
-          return aK.customData._tokenResponse = iK, aK
+          xw.email && (sw.email = xw.email), xw.phoneNumber && (sw.phoneNumber = xw.phoneNumber);
+          const Kw = Nw(ww, dw, sw);
+          return Kw.customData._tokenResponse = xw, Kw
         }
 
-        function SK(KK) {
-          if (KK) try {
-            const wK = new Date(Number(KK));
-            if (!isNaN(wK.getTime())) return wK.toUTCString()
-          } catch (wK) {}
+        function ew(ww) {
+          if (ww) try {
+            const dw = new Date(Number(ww));
+            if (!isNaN(dw.getTime())) return dw.toUTCString()
+          } catch (dw) {}
         }
 
-        function mK(KK) {
-          let wK = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-          return (0, pK.N)(KK).getIdToken(wK)
+        function Gw(ww) {
+          let dw = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+          return (0, sw.N)(ww).getIdToken(dw)
         }
-        async function TK(KK) {
-          let wK = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-          const iK = (0, pK.N)(KK),
-            aK = await iK.getIdToken(wK),
-            AK = EK(aK);
-          HK(AK && AK.exp && AK.auth_time && AK.iat, iK.auth, "internal-error");
-          const XK = "object" === typeof AK.firebase ? AK.firebase : void 0,
-            VK = null === XK || void 0 === XK ? void 0 : XK.sign_in_provider;
+        async function Fw(ww) {
+          let dw = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+          const xw = (0, sw.N)(ww),
+            Kw = await xw.getIdToken(dw),
+            ow = Xw(Kw);
+          fw(ow && ow.exp && ow.auth_time && ow.iat, xw.auth, "internal-error");
+          const vw = "object" === typeof ow.firebase ? ow.firebase : void 0,
+            Ow = null === vw || void 0 === vw ? void 0 : vw.sign_in_provider;
           return {
-            claims: AK,
-            token: aK,
-            authTime: SK(GK(AK.auth_time)),
-            issuedAtTime: SK(GK(AK.iat)),
-            expirationTime: SK(GK(AK.exp)),
-            signInProvider: VK || null,
-            signInSecondFactor: (null === XK || void 0 === XK ? void 0 : XK.sign_in_second_factor) || null
+            claims: ow,
+            token: Kw,
+            authTime: ew(Zw(ow.auth_time)),
+            issuedAtTime: ew(Zw(ow.iat)),
+            expirationTime: ew(Zw(ow.exp)),
+            signInProvider: Ow || null,
+            signInSecondFactor: (null === vw || void 0 === vw ? void 0 : vw.sign_in_second_factor) || null
           }
         }
 
-        function GK(KK) {
-          return 1e3 * Number(KK)
+        function Zw(ww) {
+          return 1e3 * Number(ww)
         }
 
-        function EK(KK) {
-          const [wK, iK, aK] = KK.split(".");
-          if (void 0 === wK || void 0 === iK || void 0 === aK) return uK("JWT malformed, contained fewer than 3 sections"), null;
+        function Xw(ww) {
+          const [dw, xw, Kw] = ww.split(".");
+          if (void 0 === dw || void 0 === xw || void 0 === Kw) return Vw("JWT malformed, contained fewer than 3 sections"), null;
           try {
-            const KK = (0, pK.q)(iK);
-            return KK ? JSON.parse(KK) : (uK("Failed to decode base64 JWT payload"), null)
-          } catch (AK) {
-            return uK("Caught error parsing JWT payload as JSON", null === AK || void 0 === AK ? void 0 : AK.toString()), null
+            const ww = (0, sw.q)(xw);
+            return ww ? JSON.parse(ww) : (Vw("Failed to decode base64 JWT payload"), null)
+          } catch (ow) {
+            return Vw("Caught error parsing JWT payload as JSON", null === ow || void 0 === ow ? void 0 : ow.toString()), null
           }
         }
-        async function kK(KK, wK) {
-          if (arguments.length > 2 && void 0 !== arguments[2] && arguments[2]) return wK;
+        async function Bw(ww, dw) {
+          if (arguments.length > 2 && void 0 !== arguments[2] && arguments[2]) return dw;
           try {
-            return await wK
-          } catch (iK) {
-            throw iK instanceof pK.j && function(KK) {
+            return await dw
+          } catch (xw) {
+            throw xw instanceof sw.k && function(ww) {
               let {
-                code: wK
-              } = KK;
-              return "auth/user-disabled" === wK || "auth/user-token-expired" === wK
-            }(iK) && KK.auth.currentUser === KK && await KK.auth.signOut(), iK
+                code: dw
+              } = ww;
+              return "auth/user-disabled" === dw || "auth/user-token-expired" === dw
+            }(xw) && ww.auth.currentUser === ww && await ww.auth.signOut(), xw
           }
         }
-        class lK {
-          constructor(KK) {
-            this.user = KK, this.isRunning = !1, this.timerId = null, this.errorBackoff = 3e4
+        class Lw {
+          constructor(ww) {
+            this.user = ww, this.isRunning = !1, this.timerId = null, this.errorBackoff = 3e4
           }
           _start() {
             this.isRunning || (this.isRunning = !0, this.schedule())
@@ -662,43 +662,43 @@ export const modules = {
           _stop() {
             this.isRunning && (this.isRunning = !1, null !== this.timerId && clearTimeout(this.timerId))
           }
-          getInterval(KK) {
-            var wK;
-            if (KK) {
-              const KK = this.errorBackoff;
-              return this.errorBackoff = Math.min(2 * this.errorBackoff, 96e4), KK
+          getInterval(ww) {
+            var dw;
+            if (ww) {
+              const ww = this.errorBackoff;
+              return this.errorBackoff = Math.min(2 * this.errorBackoff, 96e4), ww
             } {
               this.errorBackoff = 3e4;
-              const KK = (null !== (wK = this.user.stsTokenManager.expirationTime) && void 0 !== wK ? wK : 0) - Date.now() - 3e5;
-              return Math.max(0, KK)
+              const ww = (null !== (dw = this.user.stsTokenManager.expirationTime) && void 0 !== dw ? dw : 0) - Date.now() - 3e5;
+              return Math.max(0, ww)
             }
           }
           schedule() {
-            let KK = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+            let ww = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
             if (!this.isRunning) return;
-            const wK = this.getInterval(KK);
+            const dw = this.getInterval(ww);
             this.timerId = setTimeout((async () => {
               await this.iteration()
-            }), wK)
+            }), dw)
           }
           async iteration() {
             try {
               await this.user.getIdToken(!0)
-            } catch (KK) {
-              return void("auth/network-request-failed" === (null === KK || void 0 === KK ? void 0 : KK.code) && this.schedule(!0))
+            } catch (ww) {
+              return void("auth/network-request-failed" === (null === ww || void 0 === ww ? void 0 : ww.code) && this.schedule(!0))
             }
             this.schedule()
           }
         }
-        class nK {
-          constructor(KK, wK) {
-            this.createdAt = KK, this.lastLoginAt = wK, this._initializeTime()
+        class gw {
+          constructor(ww, dw) {
+            this.createdAt = ww, this.lastLoginAt = dw, this._initializeTime()
           }
           _initializeTime() {
-            this.lastSignInTime = SK(this.lastLoginAt), this.creationTime = SK(this.createdAt)
+            this.lastSignInTime = ew(this.lastLoginAt), this.creationTime = ew(this.createdAt)
           }
-          _copy(KK) {
-            this.createdAt = KK.createdAt, this.lastLoginAt = KK.lastLoginAt, this._initializeTime()
+          _copy(ww) {
+            this.createdAt = ww.createdAt, this.lastLoginAt = ww.lastLoginAt, this._initializeTime()
           }
           toJSON() {
             return {
@@ -707,123 +707,123 @@ export const modules = {
             }
           }
         }
-        async function BK(KK) {
-          var wK;
-          const iK = KK.auth,
-            pK = await KK.getIdToken(),
-            aK = await kK(KK, async function(KK, wK) {
-              return oK(KK, "POST", "/v1/accounts:lookup", wK)
-            }(iK, {
-              idToken: pK
+        async function wd(ww) {
+          var dw;
+          const xw = ww.auth,
+            sw = await ww.getIdToken(),
+            Kw = await Bw(ww, async function(ww, dw) {
+              return rw(ww, "POST", "/v1/accounts:lookup", dw)
+            }(xw, {
+              idToken: sw
             }));
-          HK(null === aK || void 0 === aK ? void 0 : aK.users.length, iK, "internal-error");
-          const XK = aK.users[0];
-          KK._notifyReloadListener(XK);
-          const VK = (null === (wK = XK.providerUserInfo) || void 0 === wK ? void 0 : wK.length) ? XK.providerUserInfo.map((KK => {
+          fw(null === Kw || void 0 === Kw ? void 0 : Kw.users.length, xw, "internal-error");
+          const vw = Kw.users[0];
+          ww._notifyReloadListener(vw);
+          const Ow = (null === (dw = vw.providerUserInfo) || void 0 === dw ? void 0 : dw.length) ? vw.providerUserInfo.map((ww => {
             var {
-              providerId: wK
-            } = KK, iK = AK(KK, ["providerId"]);
+              providerId: dw
+            } = ww, xw = ow(ww, ["providerId"]);
             return {
-              providerId: wK,
-              uid: iK.rawId || "",
-              displayName: iK.displayName || null,
-              email: iK.email || null,
-              phoneNumber: iK.phoneNumber || null,
-              photoURL: iK.photoUrl || null
+              providerId: dw,
+              uid: xw.rawId || "",
+              displayName: xw.displayName || null,
+              email: xw.email || null,
+              phoneNumber: xw.phoneNumber || null,
+              photoURL: xw.photoUrl || null
             }
           })) : [];
-          const rK = (QK = KK.providerData, WK = VK, [...QK.filter((KK => !WK.some((wK => wK.providerId === KK.providerId)))), ...WK]);
-          var QK, WK;
-          const UK = KK.isAnonymous,
-            vK = !(KK.email && XK.passwordHash) && !(null === rK || void 0 === rK ? void 0 : rK.length),
-            sK = !!UK && vK,
-            jK = {
-              uid: XK.localId,
-              displayName: XK.displayName || null,
-              photoURL: XK.photoUrl || null,
-              email: XK.email || null,
-              emailVerified: XK.emailVerified || !1,
-              phoneNumber: XK.phoneNumber || null,
-              tenantId: XK.tenantId || null,
-              providerData: rK,
-              metadata: new nK(XK.createdAt, XK.lastLoginAt),
-              isAnonymous: sK
+          const Ww = (Sw = ww.providerData, Cw = Ow, [...Sw.filter((ww => !Cw.some((dw => dw.providerId === ww.providerId)))), ...Cw]);
+          var Sw, Cw;
+          const Hw = ww.isAnonymous,
+            bw = !(ww.email && vw.passwordHash) && !(null === Ww || void 0 === Ww ? void 0 : Ww.length),
+            mw = !!Hw && bw,
+            Dw = {
+              uid: vw.localId,
+              displayName: vw.displayName || null,
+              photoURL: vw.photoUrl || null,
+              email: vw.email || null,
+              emailVerified: vw.emailVerified || !1,
+              phoneNumber: vw.phoneNumber || null,
+              tenantId: vw.tenantId || null,
+              providerData: Ww,
+              metadata: new gw(vw.createdAt, vw.lastLoginAt),
+              isAnonymous: mw
             };
-          Object.assign(KK, jK)
+          Object.assign(ww, Dw)
         }
-        async function Kw(KK) {
-          const wK = (0, pK.N)(KK);
-          await BK(wK), await wK.auth._persistUserIfCurrent(wK), wK.auth._notifyListenersIfCurrent(wK)
+        async function dd(ww) {
+          const dw = (0, sw.N)(ww);
+          await wd(dw), await dw.auth._persistUserIfCurrent(dw), dw.auth._notifyListenersIfCurrent(dw)
         }
-        class ww {
+        class xd {
           constructor() {
             this.refreshToken = null, this.accessToken = null, this.expirationTime = null
           }
           get isExpired() {
             return !this.expirationTime || Date.now() > this.expirationTime - 3e4
           }
-          updateFromServerResponse(KK) {
-            HK(KK.idToken, "internal-error"), HK("undefined" !== typeof KK.idToken, "internal-error"), HK("undefined" !== typeof KK.refreshToken, "internal-error");
-            const wK = "expiresIn" in KK && "undefined" !== typeof KK.expiresIn ? Number(KK.expiresIn) : function(KK) {
-              const wK = EK(KK);
-              return HK(wK, "internal-error"), HK("undefined" !== typeof wK.exp, "internal-error"), HK("undefined" !== typeof wK.iat, "internal-error"), Number(wK.exp) - Number(wK.iat)
-            }(KK.idToken);
-            this.updateTokensAndExpiration(KK.idToken, KK.refreshToken, wK)
+          updateFromServerResponse(ww) {
+            fw(ww.idToken, "internal-error"), fw("undefined" !== typeof ww.idToken, "internal-error"), fw("undefined" !== typeof ww.refreshToken, "internal-error");
+            const dw = "expiresIn" in ww && "undefined" !== typeof ww.expiresIn ? Number(ww.expiresIn) : function(ww) {
+              const dw = Xw(ww);
+              return fw(dw, "internal-error"), fw("undefined" !== typeof dw.exp, "internal-error"), fw("undefined" !== typeof dw.iat, "internal-error"), Number(dw.exp) - Number(dw.iat)
+            }(ww.idToken);
+            this.updateTokensAndExpiration(ww.idToken, ww.refreshToken, dw)
           }
-          async getToken(KK) {
-            let wK = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-            return HK(!this.accessToken || this.refreshToken, KK, "user-token-expired"), wK || !this.accessToken || this.isExpired ? this.refreshToken ? (await this.refresh(KK, this.refreshToken), this.accessToken) : null : this.accessToken
+          async getToken(ww) {
+            let dw = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+            return fw(!this.accessToken || this.refreshToken, ww, "user-token-expired"), dw || !this.accessToken || this.isExpired ? this.refreshToken ? (await this.refresh(ww, this.refreshToken), this.accessToken) : null : this.accessToken
           }
           clearRefreshToken() {
             this.refreshToken = null
           }
-          async refresh(KK, wK) {
+          async refresh(ww, dw) {
             const {
-              accessToken: iK,
-              refreshToken: aK,
-              expiresIn: AK
-            } = await async function(KK, wK) {
-              const iK = await FK(KK, {}, (async () => {
-                const iK = (0, pK.kb)({
+              accessToken: xw,
+              refreshToken: Kw,
+              expiresIn: ow
+            } = await async function(ww, dw) {
+              const xw = await lw(ww, {}, (async () => {
+                const xw = (0, sw.eb)({
                     grant_type: "refresh_token",
-                    refresh_token: wK
+                    refresh_token: dw
                   }).slice(1),
                   {
-                    tokenApiHost: aK,
-                    apiKey: AK
-                  } = KK.config,
-                  XK = xK(KK, aK, "/v1/token", `key=${AK}`),
-                  VK = await KK._getAdditionalHeaders();
-                return VK["Content-Type"] = "application/x-www-form-urlencoded", OK.fetch()(XK, {
+                    tokenApiHost: Kw,
+                    apiKey: ow
+                  } = ww.config,
+                  vw = Qw(ww, Kw, "/v1/token", `key=${ow}`),
+                  Ow = await ww._getAdditionalHeaders();
+                return Ow["Content-Type"] = "application/x-www-form-urlencoded", jw.fetch()(vw, {
                   method: "POST",
-                  headers: VK,
-                  body: iK
+                  headers: Ow,
+                  body: xw
                 })
               }));
               return {
-                accessToken: iK.access_token,
-                expiresIn: iK.expires_in,
-                refreshToken: iK.refresh_token
+                accessToken: xw.access_token,
+                expiresIn: xw.expires_in,
+                refreshToken: xw.refresh_token
               }
-            }(KK, wK);
-            this.updateTokensAndExpiration(iK, aK, Number(AK))
+            }(ww, dw);
+            this.updateTokensAndExpiration(xw, Kw, Number(ow))
           }
-          updateTokensAndExpiration(KK, wK, iK) {
-            this.refreshToken = wK || null, this.accessToken = KK || null, this.expirationTime = Date.now() + 1e3 * iK
+          updateTokensAndExpiration(ww, dw, xw) {
+            this.refreshToken = dw || null, this.accessToken = ww || null, this.expirationTime = Date.now() + 1e3 * xw
           }
-          static fromJSON(KK, wK) {
+          static fromJSON(ww, dw) {
             const {
-              refreshToken: iK,
-              accessToken: pK,
-              expirationTime: aK
-            } = wK, AK = new ww;
-            return iK && (HK("string" === typeof iK, "internal-error", {
-              appName: KK
-            }), AK.refreshToken = iK), pK && (HK("string" === typeof pK, "internal-error", {
-              appName: KK
-            }), AK.accessToken = pK), aK && (HK("number" === typeof aK, "internal-error", {
-              appName: KK
-            }), AK.expirationTime = aK), AK
+              refreshToken: xw,
+              accessToken: sw,
+              expirationTime: Kw
+            } = dw, ow = new xd;
+            return xw && (fw("string" === typeof xw, "internal-error", {
+              appName: ww
+            }), ow.refreshToken = xw), sw && (fw("string" === typeof sw, "internal-error", {
+              appName: ww
+            }), ow.accessToken = sw), Kw && (fw("number" === typeof Kw, "internal-error", {
+              appName: ww
+            }), ow.expirationTime = Kw), ow
           }
           toJSON() {
             return {
@@ -832,56 +832,56 @@ export const modules = {
               expirationTime: this.expirationTime
             }
           }
-          _assign(KK) {
-            this.accessToken = KK.accessToken, this.refreshToken = KK.refreshToken, this.expirationTime = KK.expirationTime
+          _assign(ww) {
+            this.accessToken = ww.accessToken, this.refreshToken = ww.refreshToken, this.expirationTime = ww.expirationTime
           }
           _clone() {
-            return Object.assign(new ww, this.toJSON())
+            return Object.assign(new xd, this.toJSON())
           }
           _performRefresh() {
-            return hK("not implemented")
+            return Jw("not implemented")
           }
         }
 
-        function iw(KK, wK) {
-          HK("string" === typeof KK || "undefined" === typeof KK, "internal-error", {
-            appName: wK
+        function sd(ww, dw) {
+          fw("string" === typeof ww || "undefined" === typeof ww, "internal-error", {
+            appName: dw
           })
         }
-        class pw {
-          constructor(KK) {
+        class Kd {
+          constructor(ww) {
             var {
-              uid: wK,
-              auth: iK,
-              stsTokenManager: pK
-            } = KK, aK = AK(KK, ["uid", "auth", "stsTokenManager"]);
-            this.providerId = "firebase", this.proactiveRefresh = new lK(this), this.reloadUserInfo = null, this.reloadListener = null, this.uid = wK, this.auth = iK, this.stsTokenManager = pK, this.accessToken = pK.accessToken, this.displayName = aK.displayName || null, this.email = aK.email || null, this.emailVerified = aK.emailVerified || !1, this.phoneNumber = aK.phoneNumber || null, this.photoURL = aK.photoURL || null, this.isAnonymous = aK.isAnonymous || !1, this.tenantId = aK.tenantId || null, this.providerData = aK.providerData ? [...aK.providerData] : [], this.metadata = new nK(aK.createdAt || void 0, aK.lastLoginAt || void 0)
+              uid: dw,
+              auth: xw,
+              stsTokenManager: sw
+            } = ww, Kw = ow(ww, ["uid", "auth", "stsTokenManager"]);
+            this.providerId = "firebase", this.proactiveRefresh = new Lw(this), this.reloadUserInfo = null, this.reloadListener = null, this.uid = dw, this.auth = xw, this.stsTokenManager = sw, this.accessToken = sw.accessToken, this.displayName = Kw.displayName || null, this.email = Kw.email || null, this.emailVerified = Kw.emailVerified || !1, this.phoneNumber = Kw.phoneNumber || null, this.photoURL = Kw.photoURL || null, this.isAnonymous = Kw.isAnonymous || !1, this.tenantId = Kw.tenantId || null, this.providerData = Kw.providerData ? [...Kw.providerData] : [], this.metadata = new gw(Kw.createdAt || void 0, Kw.lastLoginAt || void 0)
           }
-          async getIdToken(KK) {
-            const wK = await kK(this, this.stsTokenManager.getToken(this.auth, KK));
-            return HK(wK, this.auth, "internal-error"), this.accessToken !== wK && (this.accessToken = wK, await this.auth._persistUserIfCurrent(this), this.auth._notifyListenersIfCurrent(this)), wK
+          async getIdToken(ww) {
+            const dw = await Bw(this, this.stsTokenManager.getToken(this.auth, ww));
+            return fw(dw, this.auth, "internal-error"), this.accessToken !== dw && (this.accessToken = dw, await this.auth._persistUserIfCurrent(this), this.auth._notifyListenersIfCurrent(this)), dw
           }
-          getIdTokenResult(KK) {
-            return TK(this, KK)
+          getIdTokenResult(ww) {
+            return Fw(this, ww)
           }
           reload() {
-            return Kw(this)
+            return dd(this)
           }
-          _assign(KK) {
-            this !== KK && (HK(this.uid === KK.uid, this.auth, "internal-error"), this.displayName = KK.displayName, this.photoURL = KK.photoURL, this.email = KK.email, this.emailVerified = KK.emailVerified, this.phoneNumber = KK.phoneNumber, this.isAnonymous = KK.isAnonymous, this.tenantId = KK.tenantId, this.providerData = KK.providerData.map((KK => Object.assign({}, KK))), this.metadata._copy(KK.metadata), this.stsTokenManager._assign(KK.stsTokenManager))
+          _assign(ww) {
+            this !== ww && (fw(this.uid === ww.uid, this.auth, "internal-error"), this.displayName = ww.displayName, this.photoURL = ww.photoURL, this.email = ww.email, this.emailVerified = ww.emailVerified, this.phoneNumber = ww.phoneNumber, this.isAnonymous = ww.isAnonymous, this.tenantId = ww.tenantId, this.providerData = ww.providerData.map((ww => Object.assign({}, ww))), this.metadata._copy(ww.metadata), this.stsTokenManager._assign(ww.stsTokenManager))
           }
-          _clone(KK) {
-            const wK = new pw(Object.assign(Object.assign({}, this), {
-              auth: KK,
+          _clone(ww) {
+            const dw = new Kd(Object.assign(Object.assign({}, this), {
+              auth: ww,
               stsTokenManager: this.stsTokenManager._clone()
             }));
-            return wK.metadata._copy(this.metadata), wK
+            return dw.metadata._copy(this.metadata), dw
           }
-          _onReload(KK) {
-            HK(!this.reloadListener, this.auth, "internal-error"), this.reloadListener = KK, this.reloadUserInfo && (this._notifyReloadListener(this.reloadUserInfo), this.reloadUserInfo = null)
+          _onReload(ww) {
+            fw(!this.reloadListener, this.auth, "internal-error"), this.reloadListener = ww, this.reloadUserInfo && (this._notifyReloadListener(this.reloadUserInfo), this.reloadUserInfo = null)
           }
-          _notifyReloadListener(KK) {
-            this.reloadListener ? this.reloadListener(KK) : this.reloadUserInfo = KK
+          _notifyReloadListener(ww) {
+            this.reloadListener ? this.reloadListener(ww) : this.reloadUserInfo = ww
           }
           _startProactiveRefresh() {
             this.proactiveRefresh._start()
@@ -889,17 +889,17 @@ export const modules = {
           _stopProactiveRefresh() {
             this.proactiveRefresh._stop()
           }
-          async _updateTokensIfNecessary(KK) {
-            let wK = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-              iK = !1;
-            KK.idToken && KK.idToken !== this.stsTokenManager.accessToken && (this.stsTokenManager.updateFromServerResponse(KK), iK = !0), wK && await BK(this), await this.auth._persistUserIfCurrent(this), iK && this.auth._notifyListenersIfCurrent(this)
+          async _updateTokensIfNecessary(ww) {
+            let dw = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+              xw = !1;
+            ww.idToken && ww.idToken !== this.stsTokenManager.accessToken && (this.stsTokenManager.updateFromServerResponse(ww), xw = !0), dw && await wd(this), await this.auth._persistUserIfCurrent(this), xw && this.auth._notifyListenersIfCurrent(this)
           }
           async delete() {
-            const KK = await this.getIdToken();
-            return await kK(this, async function(KK, wK) {
-              return oK(KK, "POST", "/v1/accounts:delete", wK)
+            const ww = await this.getIdToken();
+            return await Bw(this, async function(ww, dw) {
+              return rw(ww, "POST", "/v1/accounts:delete", dw)
             }(this.auth, {
-              idToken: KK
+              idToken: ww
             })), this.stsTokenManager.clearRefreshToken(), this.auth.signOut()
           }
           toJSON() {
@@ -912,7 +912,7 @@ export const modules = {
               photoURL: this.photoURL || void 0,
               phoneNumber: this.phoneNumber || void 0,
               tenantId: this.tenantId || void 0,
-              providerData: this.providerData.map((KK => Object.assign({}, KK))),
+              providerData: this.providerData.map((ww => Object.assign({}, ww))),
               stsTokenManager: this.stsTokenManager.toJSON(),
               _redirectEventId: this._redirectEventId
             }, this.metadata.toJSON()), {
@@ -923,103 +923,103 @@ export const modules = {
           get refreshToken() {
             return this.stsTokenManager.refreshToken || ""
           }
-          static _fromJSON(KK, wK) {
-            var iK, pK, aK, AK, XK, VK, rK, QK;
-            const WK = null !== (iK = wK.displayName) && void 0 !== iK ? iK : void 0,
-              UK = null !== (pK = wK.email) && void 0 !== pK ? pK : void 0,
-              vK = null !== (aK = wK.phoneNumber) && void 0 !== aK ? aK : void 0,
-              sK = null !== (AK = wK.photoURL) && void 0 !== AK ? AK : void 0,
-              jK = null !== (XK = wK.tenantId) && void 0 !== XK ? XK : void 0,
-              tK = null !== (VK = wK._redirectEventId) && void 0 !== VK ? VK : void 0,
-              RK = null !== (rK = wK.createdAt) && void 0 !== rK ? rK : void 0,
-              cK = null !== (QK = wK.lastLoginAt) && void 0 !== QK ? QK : void 0,
+          static _fromJSON(ww, dw) {
+            var xw, sw, Kw, ow, vw, Ow, Ww, Sw;
+            const Cw = null !== (xw = dw.displayName) && void 0 !== xw ? xw : void 0,
+              Hw = null !== (sw = dw.email) && void 0 !== sw ? sw : void 0,
+              bw = null !== (Kw = dw.phoneNumber) && void 0 !== Kw ? Kw : void 0,
+              mw = null !== (ow = dw.photoURL) && void 0 !== ow ? ow : void 0,
+              Dw = null !== (vw = dw.tenantId) && void 0 !== vw ? vw : void 0,
+              Yw = null !== (Ow = dw._redirectEventId) && void 0 !== Ow ? Ow : void 0,
+              tw = null !== (Ww = dw.createdAt) && void 0 !== Ww ? Ww : void 0,
+              Mw = null !== (Sw = dw.lastLoginAt) && void 0 !== Sw ? Sw : void 0,
               {
-                uid: PK,
-                emailVerified: uK,
-                isAnonymous: YK,
-                providerData: qK,
-                stsTokenManager: gK
-              } = wK;
-            HK(PK && gK, KK, "internal-error");
-            const IK = ww.fromJSON(this.name, gK);
-            HK("string" === typeof PK, KK, "internal-error"), iw(WK, KK.name), iw(UK, KK.name), HK("boolean" === typeof uK, KK, "internal-error"), HK("boolean" === typeof YK, KK, "internal-error"), iw(vK, KK.name), iw(sK, KK.name), iw(jK, KK.name), iw(tK, KK.name), iw(RK, KK.name), iw(cK, KK.name);
-            const LK = new pw({
-              uid: PK,
-              auth: KK,
-              email: UK,
-              emailVerified: uK,
-              displayName: WK,
-              isAnonymous: YK,
-              photoURL: sK,
-              phoneNumber: vK,
-              tenantId: jK,
-              stsTokenManager: IK,
-              createdAt: RK,
-              lastLoginAt: cK
+                uid: nw,
+                emailVerified: Vw,
+                isAnonymous: Iw,
+                providerData: Nw,
+                stsTokenManager: Pw
+              } = dw;
+            fw(nw && Pw, ww, "internal-error");
+            const yw = xd.fromJSON(this.name, Pw);
+            fw("string" === typeof nw, ww, "internal-error"), sd(Cw, ww.name), sd(Hw, ww.name), fw("boolean" === typeof Vw, ww, "internal-error"), fw("boolean" === typeof Iw, ww, "internal-error"), sd(bw, ww.name), sd(mw, ww.name), sd(Dw, ww.name), sd(Yw, ww.name), sd(tw, ww.name), sd(Mw, ww.name);
+            const Ew = new Kd({
+              uid: nw,
+              auth: ww,
+              email: Hw,
+              emailVerified: Vw,
+              displayName: Cw,
+              isAnonymous: Iw,
+              photoURL: mw,
+              phoneNumber: bw,
+              tenantId: Dw,
+              stsTokenManager: yw,
+              createdAt: tw,
+              lastLoginAt: Mw
             });
-            return qK && Array.isArray(qK) && (LK.providerData = qK.map((KK => Object.assign({}, KK)))), tK && (LK._redirectEventId = tK), LK
+            return Nw && Array.isArray(Nw) && (Ew.providerData = Nw.map((ww => Object.assign({}, ww)))), Yw && (Ew._redirectEventId = Yw), Ew
           }
-          static async _fromIdTokenResponse(KK, wK) {
-            let iK = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-            const pK = new ww;
-            pK.updateFromServerResponse(wK);
-            const aK = new pw({
-              uid: wK.localId,
-              auth: KK,
-              stsTokenManager: pK,
-              isAnonymous: iK
+          static async _fromIdTokenResponse(ww, dw) {
+            let xw = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+            const sw = new xd;
+            sw.updateFromServerResponse(dw);
+            const Kw = new Kd({
+              uid: dw.localId,
+              auth: ww,
+              stsTokenManager: sw,
+              isAnonymous: xw
             });
-            return await BK(aK), aK
+            return await wd(Kw), Kw
           }
         }
-        const aw = new Map;
+        const od = new Map;
 
-        function Aw(KK) {
-          NK(KK instanceof Function, "Expected a class definition");
-          let wK = aw.get(KK);
-          return wK ? (NK(wK instanceof KK, "Instance stored in cache mismatched with class"), wK) : (wK = new KK, aw.set(KK, wK), wK)
+        function vd(ww) {
+          pw(ww instanceof Function, "Expected a class definition");
+          let dw = od.get(ww);
+          return dw ? (pw(dw instanceof ww, "Instance stored in cache mismatched with class"), dw) : (dw = new ww, od.set(ww, dw), dw)
         }
-        class Xw {
+        class Od {
           constructor() {
             this.type = "NONE", this.storage = {}
           }
           async _isAvailable() {
             return !0
           }
-          async _set(KK, wK) {
-            this.storage[KK] = wK
+          async _set(ww, dw) {
+            this.storage[ww] = dw
           }
-          async _get(KK) {
-            const wK = this.storage[KK];
-            return void 0 === wK ? null : wK
+          async _get(ww) {
+            const dw = this.storage[ww];
+            return void 0 === dw ? null : dw
           }
-          async _remove(KK) {
-            delete this.storage[KK]
+          async _remove(ww) {
+            delete this.storage[ww]
           }
-          _addListener(KK, wK) {}
-          _removeListener(KK, wK) {}
+          _addListener(ww, dw) {}
+          _removeListener(ww, dw) {}
         }
-        Xw.type = "NONE";
-        const Vw = Xw;
+        Od.type = "NONE";
+        const Wd = Od;
 
-        function rw(KK, wK, iK) {
-          return `firebase:${KK}:${wK}:${iK}`
+        function Sd(ww, dw, xw) {
+          return `firebase:${ww}:${dw}:${xw}`
         }
-        class Qw {
-          constructor(KK, wK, iK) {
-            this.persistence = KK, this.auth = wK, this.userKey = iK;
+        class Cd {
+          constructor(ww, dw, xw) {
+            this.persistence = ww, this.auth = dw, this.userKey = xw;
             const {
-              config: pK,
-              name: aK
+              config: sw,
+              name: Kw
             } = this.auth;
-            this.fullUserKey = rw(this.userKey, pK.apiKey, aK), this.fullPersistenceKey = rw("persistence", pK.apiKey, aK), this.boundEventHandler = wK._onStorageEvent.bind(wK), this.persistence._addListener(this.fullUserKey, this.boundEventHandler)
+            this.fullUserKey = Sd(this.userKey, sw.apiKey, Kw), this.fullPersistenceKey = Sd("persistence", sw.apiKey, Kw), this.boundEventHandler = dw._onStorageEvent.bind(dw), this.persistence._addListener(this.fullUserKey, this.boundEventHandler)
           }
-          setCurrentUser(KK) {
-            return this.persistence._set(this.fullUserKey, KK.toJSON())
+          setCurrentUser(ww) {
+            return this.persistence._set(this.fullUserKey, ww.toJSON())
           }
           async getCurrentUser() {
-            const KK = await this.persistence._get(this.fullUserKey);
-            return KK ? pw._fromJSON(this.auth, KK) : null
+            const ww = await this.persistence._get(this.fullUserKey);
+            return ww ? Kd._fromJSON(this.auth, ww) : null
           }
           removeCurrentUser() {
             return this.persistence._remove(this.fullUserKey)
@@ -1027,364 +1027,364 @@ export const modules = {
           savePersistenceForRedirect() {
             return this.persistence._set(this.fullPersistenceKey, this.persistence.type)
           }
-          async setPersistence(KK) {
-            if (this.persistence === KK) return;
-            const wK = await this.getCurrentUser();
-            return await this.removeCurrentUser(), this.persistence = KK, wK ? this.setCurrentUser(wK) : void 0
+          async setPersistence(ww) {
+            if (this.persistence === ww) return;
+            const dw = await this.getCurrentUser();
+            return await this.removeCurrentUser(), this.persistence = ww, dw ? this.setCurrentUser(dw) : void 0
           }
           delete() {
             this.persistence._removeListener(this.fullUserKey, this.boundEventHandler)
           }
-          static async create(KK, wK) {
-            let iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "authUser";
-            if (!wK.length) return new Qw(Aw(Vw), KK, iK);
-            const pK = (await Promise.all(wK.map((async KK => {
-              if (await KK._isAvailable()) return KK
-            })))).filter((KK => KK));
-            let aK = pK[0] || Aw(Vw);
-            const AK = rw(iK, KK.config.apiKey, KK.name);
-            let XK = null;
-            for (const QK of wK) try {
-              const wK = await QK._get(AK);
-              if (wK) {
-                const iK = pw._fromJSON(KK, wK);
-                QK !== aK && (XK = iK), aK = QK;
+          static async create(ww, dw) {
+            let xw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "authUser";
+            if (!dw.length) return new Cd(vd(Wd), ww, xw);
+            const sw = (await Promise.all(dw.map((async ww => {
+              if (await ww._isAvailable()) return ww
+            })))).filter((ww => ww));
+            let Kw = sw[0] || vd(Wd);
+            const ow = Sd(xw, ww.config.apiKey, ww.name);
+            let vw = null;
+            for (const Sw of dw) try {
+              const dw = await Sw._get(ow);
+              if (dw) {
+                const xw = Kd._fromJSON(ww, dw);
+                Sw !== Kw && (vw = xw), Kw = Sw;
                 break
               }
-            } catch (rK) {}
-            const VK = pK.filter((KK => KK._shouldAllowMigration));
-            return aK._shouldAllowMigration && VK.length ? (aK = VK[0], XK && await aK._set(AK, XK.toJSON()), await Promise.all(wK.map((async KK => {
-              if (KK !== aK) try {
-                await KK._remove(AK)
-              } catch (rK) {}
-            }))), new Qw(aK, KK, iK)) : new Qw(aK, KK, iK)
+            } catch (Ww) {}
+            const Ow = sw.filter((ww => ww._shouldAllowMigration));
+            return Kw._shouldAllowMigration && Ow.length ? (Kw = Ow[0], vw && await Kw._set(ow, vw.toJSON()), await Promise.all(dw.map((async ww => {
+              if (ww !== Kw) try {
+                await ww._remove(ow)
+              } catch (Ww) {}
+            }))), new Cd(Kw, ww, xw)) : new Cd(Kw, ww, xw)
           }
         }
 
-        function Ww(KK) {
-          const wK = KK.toLowerCase();
-          if (wK.includes("opera/") || wK.includes("opr/") || wK.includes("opios/")) return "Opera";
-          if (jw(wK)) return "IEMobile";
-          if (wK.includes("msie") || wK.includes("trident/")) return "IE";
-          if (wK.includes("edge/")) return "Edge";
-          if (Uw(wK)) return "Firefox";
-          if (wK.includes("silk/")) return "Silk";
-          if (Rw(wK)) return "Blackberry";
-          if (Pw(wK)) return "Webos";
-          if (vw(wK)) return "Safari";
-          if ((wK.includes("chrome/") || sw(wK)) && !wK.includes("edge/")) return "Chrome";
-          if (tw(wK)) return "Android";
+        function Hd(ww) {
+          const dw = ww.toLowerCase();
+          if (dw.includes("opera/") || dw.includes("opr/") || dw.includes("opios/")) return "Opera";
+          if (Yd(dw)) return "IEMobile";
+          if (dw.includes("msie") || dw.includes("trident/")) return "IE";
+          if (dw.includes("edge/")) return "Edge";
+          if (bd(dw)) return "Firefox";
+          if (dw.includes("silk/")) return "Silk";
+          if (cd(dw)) return "Blackberry";
+          if (Md(dw)) return "Webos";
+          if (md(dw)) return "Safari";
+          if ((dw.includes("chrome/") || Dd(dw)) && !dw.includes("edge/")) return "Chrome";
+          if (td(dw)) return "Android";
           {
-            const wK = /([a-zA-Z\d\.]+)\/[a-zA-Z\d\.]*$/,
-              iK = KK.match(wK);
-            if (2 === (null === iK || void 0 === iK ? void 0 : iK.length)) return iK[1]
+            const dw = /([a-zA-Z\d\.]+)\/[a-zA-Z\d\.]*$/,
+              xw = ww.match(dw);
+            if (2 === (null === xw || void 0 === xw ? void 0 : xw.length)) return xw[1]
           }
           return "Other"
         }
 
-        function Uw() {
-          let KK = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : (0, pK.Q)();
-          return /firefox\//i.test(KK)
+        function bd() {
+          let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : (0, sw.P)();
+          return /firefox\//i.test(ww)
         }
 
-        function vw() {
-          const KK = (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : (0, pK.Q)()).toLowerCase();
-          return KK.includes("safari/") && !KK.includes("chrome/") && !KK.includes("crios/") && !KK.includes("android")
+        function md() {
+          const ww = (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : (0, sw.P)()).toLowerCase();
+          return ww.includes("safari/") && !ww.includes("chrome/") && !ww.includes("crios/") && !ww.includes("android")
         }
 
-        function sw() {
-          let KK = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : (0, pK.Q)();
-          return /crios\//i.test(KK)
+        function Dd() {
+          let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : (0, sw.P)();
+          return /crios\//i.test(ww)
         }
 
-        function jw() {
-          let KK = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : (0, pK.Q)();
-          return /iemobile/i.test(KK)
+        function Yd() {
+          let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : (0, sw.P)();
+          return /iemobile/i.test(ww)
         }
 
-        function tw() {
-          let KK = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : (0, pK.Q)();
-          return /android/i.test(KK)
+        function td() {
+          let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : (0, sw.P)();
+          return /android/i.test(ww)
         }
 
-        function Rw() {
-          let KK = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : (0, pK.Q)();
-          return /blackberry/i.test(KK)
+        function cd() {
+          let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : (0, sw.P)();
+          return /blackberry/i.test(ww)
         }
 
-        function Pw() {
-          let KK = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : (0, pK.Q)();
-          return /webos/i.test(KK)
+        function Md() {
+          let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : (0, sw.P)();
+          return /webos/i.test(ww)
         }
 
-        function uw() {
-          let KK = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : (0, pK.Q)();
-          return /iphone|ipad|ipod/i.test(KK) || /macintosh/i.test(KK) && /mobile/i.test(KK)
+        function nd() {
+          let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : (0, sw.P)();
+          return /iphone|ipad|ipod/i.test(ww) || /macintosh/i.test(ww) && /mobile/i.test(ww)
         }
 
-        function Yw() {
-          let KK = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : (0, pK.Q)();
-          return uw(KK) || tw(KK) || Pw(KK) || Rw(KK) || /windows phone/i.test(KK) || jw(KK)
+        function Vd() {
+          let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : (0, sw.P)();
+          return nd(ww) || td(ww) || Md(ww) || cd(ww) || /windows phone/i.test(ww) || Yd(ww)
         }
 
-        function qw(KK) {
-          let wK, iK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
-          switch (KK) {
+        function Id(ww) {
+          let dw, xw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
+          switch (ww) {
             case "Browser":
-              wK = Ww((0, pK.Q)());
+              dw = Hd((0, sw.P)());
               break;
             case "Worker":
-              wK = `${Ww((0,pK.Q)())}-${KK}`;
+              dw = `${Hd((0,sw.P)())}-${ww}`;
               break;
             default:
-              wK = KK
+              dw = ww
           }
-          const AK = iK.length ? iK.join(",") : "FirebaseCore-web";
-          return `${wK}/JsCore/${aK.f}/${AK}`
+          const ow = xw.length ? xw.join(",") : "FirebaseCore-web";
+          return `${dw}/JsCore/${Kw.h}/${ow}`
         }
-        async function gw(KK, wK) {
-          return oK(KK, "GET", "/v2/recaptchaConfig", eK(KK, wK))
-        }
-
-        function Iw(KK) {
-          return void 0 !== KK && void 0 !== KK.getResponse
+        async function Nd(ww, dw) {
+          return rw(ww, "GET", "/v2/recaptchaConfig", uw(ww, dw))
         }
 
-        function Lw(KK) {
-          return void 0 !== KK && void 0 !== KK.enterprise
+        function Pd(ww) {
+          return void 0 !== ww && void 0 !== ww.getResponse
         }
-        class Hw {
-          constructor(KK) {
-            if (this.siteKey = "", this.emailPasswordEnabled = !1, void 0 === KK.recaptchaKey) throw new Error("recaptchaKey undefined");
-            this.siteKey = KK.recaptchaKey.split("/")[3], this.emailPasswordEnabled = KK.recaptchaEnforcementState.some((KK => "EMAIL_PASSWORD_PROVIDER" === KK.provider && "OFF" !== KK.enforcementState))
+
+        function yd(ww) {
+          return void 0 !== ww && void 0 !== ww.enterprise
+        }
+        class Ed {
+          constructor(ww) {
+            if (this.siteKey = "", this.emailPasswordEnabled = !1, void 0 === ww.recaptchaKey) throw new Error("recaptchaKey undefined");
+            this.siteKey = ww.recaptchaKey.split("/")[3], this.emailPasswordEnabled = ww.recaptchaEnforcementState.some((ww => "EMAIL_PASSWORD_PROVIDER" === ww.provider && "OFF" !== ww.enforcementState))
           }
         }
 
-        function hw(KK) {
-          return new Promise(((wK, iK) => {
-            const pK = document.createElement("script");
-            pK.setAttribute("src", KK), pK.onload = wK, pK.onerror = KK => {
-                const wK = qK("internal-error");
-                wK.customData = KK, iK(wK)
-              }, pK.type = "text/javascript", pK.charset = "UTF-8",
+        function fd(ww) {
+          return new Promise(((dw, xw) => {
+            const sw = document.createElement("script");
+            sw.setAttribute("src", ww), sw.onload = dw, sw.onerror = ww => {
+                const dw = Nw("internal-error");
+                dw.customData = ww, xw(dw)
+              }, sw.type = "text/javascript", sw.charset = "UTF-8",
               function() {
-                var KK, wK;
-                return null !== (wK = null === (KK = document.getElementsByTagName("head")) || void 0 === KK ? void 0 : KK[0]) && void 0 !== wK ? wK : document
-              }().appendChild(pK)
+                var ww, dw;
+                return null !== (dw = null === (ww = document.getElementsByTagName("head")) || void 0 === ww ? void 0 : ww[0]) && void 0 !== dw ? dw : document
+              }().appendChild(sw)
           }))
         }
 
-        function Nw(KK) {
-          return `__${KK}${Math.floor(1e6*Math.random())}`
+        function Jd(ww) {
+          return `__${ww}${Math.floor(1e6*Math.random())}`
         }
-        class bw {
-          constructor(KK) {
-            this.type = "recaptcha-enterprise", this.auth = Mw(KK)
+        class pd {
+          constructor(ww) {
+            this.type = "recaptcha-enterprise", this.auth = jd(ww)
           }
           async verify() {
-            let KK = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "verify",
-              wK = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+            let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "verify",
+              dw = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
 
-            function iK(wK, iK, pK) {
-              const aK = window.grecaptcha;
-              Lw(aK) ? aK.enterprise.ready((() => {
-                aK.enterprise.execute(wK, {
-                  action: KK
-                }).then((KK => {
-                  iK(KK)
+            function xw(dw, xw, sw) {
+              const Kw = window.grecaptcha;
+              yd(Kw) ? Kw.enterprise.ready((() => {
+                Kw.enterprise.execute(dw, {
+                  action: ww
+                }).then((ww => {
+                  xw(ww)
                 })).catch((() => {
-                  iK("NO_RECAPTCHA")
+                  xw("NO_RECAPTCHA")
                 }))
-              })) : pK(Error("No reCAPTCHA enterprise script loaded."))
+              })) : sw(Error("No reCAPTCHA enterprise script loaded."))
             }
-            return new Promise(((KK, pK) => {
-              (async function(KK) {
-                if (!wK) {
-                  if (null == KK.tenantId && null != KK._agentRecaptchaConfig) return KK._agentRecaptchaConfig.siteKey;
-                  if (null != KK.tenantId && void 0 !== KK._tenantRecaptchaConfigs[KK.tenantId]) return KK._tenantRecaptchaConfigs[KK.tenantId].siteKey
+            return new Promise(((ww, sw) => {
+              (async function(ww) {
+                if (!dw) {
+                  if (null == ww.tenantId && null != ww._agentRecaptchaConfig) return ww._agentRecaptchaConfig.siteKey;
+                  if (null != ww.tenantId && void 0 !== ww._tenantRecaptchaConfigs[ww.tenantId]) return ww._tenantRecaptchaConfigs[ww.tenantId].siteKey
                 }
-                return new Promise((async (wK, iK) => {
-                  gw(KK, {
+                return new Promise((async (dw, xw) => {
+                  Nd(ww, {
                     clientType: "CLIENT_TYPE_WEB",
                     version: "RECAPTCHA_ENTERPRISE"
-                  }).then((pK => {
-                    if (void 0 !== pK.recaptchaKey) {
-                      const iK = new Hw(pK);
-                      return null == KK.tenantId ? KK._agentRecaptchaConfig = iK : KK._tenantRecaptchaConfigs[KK.tenantId] = iK, wK(iK.siteKey)
+                  }).then((sw => {
+                    if (void 0 !== sw.recaptchaKey) {
+                      const xw = new Ed(sw);
+                      return null == ww.tenantId ? ww._agentRecaptchaConfig = xw : ww._tenantRecaptchaConfigs[ww.tenantId] = xw, dw(xw.siteKey)
                     }
-                    iK(new Error("recaptcha Enterprise site key undefined"))
-                  })).catch((KK => {
-                    iK(KK)
+                    xw(new Error("recaptcha Enterprise site key undefined"))
+                  })).catch((ww => {
+                    xw(ww)
                   }))
                 }))
-              })(this.auth).then((aK => {
-                if (!wK && Lw(window.grecaptcha)) iK(aK, KK, pK);
+              })(this.auth).then((Kw => {
+                if (!dw && yd(window.grecaptcha)) xw(Kw, ww, sw);
                 else {
-                  if ("undefined" === typeof window) return void pK(new Error("RecaptchaVerifier is only supported in browser"));
-                  hw("https://www.google.com/recaptcha/enterprise.js?render=" + aK).then((() => {
-                    iK(aK, KK, pK)
-                  })).catch((KK => {
-                    pK(KK)
+                  if ("undefined" === typeof window) return void sw(new Error("RecaptchaVerifier is only supported in browser"));
+                  fd("https://www.google.com/recaptcha/enterprise.js?render=" + Kw).then((() => {
+                    xw(Kw, ww, sw)
+                  })).catch((ww => {
+                    sw(ww)
                   }))
                 }
-              })).catch((KK => {
-                pK(KK)
+              })).catch((ww => {
+                sw(ww)
               }))
             }))
           }
         }
-        async function Cw(KK, wK, iK) {
-          let pK = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-          const aK = new bw(KK);
-          let AK;
+        async function Td(ww, dw, xw) {
+          let sw = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+          const Kw = new pd(ww);
+          let ow;
           try {
-            AK = await aK.verify(iK)
-          } catch (VK) {
-            AK = await aK.verify(iK, !0)
+            ow = await Kw.verify(xw)
+          } catch (Ow) {
+            ow = await Kw.verify(xw, !0)
           }
-          const XK = Object.assign({}, wK);
-          return pK ? Object.assign(XK, {
-            captchaResp: AK
-          }) : Object.assign(XK, {
-            captchaResponse: AK
-          }), Object.assign(XK, {
+          const vw = Object.assign({}, dw);
+          return sw ? Object.assign(vw, {
+            captchaResp: ow
+          }) : Object.assign(vw, {
+            captchaResponse: ow
+          }), Object.assign(vw, {
             clientType: "CLIENT_TYPE_WEB"
-          }), Object.assign(XK, {
+          }), Object.assign(vw, {
             recaptchaVersion: "RECAPTCHA_ENTERPRISE"
-          }), XK
+          }), vw
         }
-        class Dw {
-          constructor(KK) {
-            this.auth = KK, this.queue = []
+        class Ud {
+          constructor(ww) {
+            this.auth = ww, this.queue = []
           }
-          pushCallback(KK, wK) {
-            const iK = wK => new Promise(((iK, pK) => {
+          pushCallback(ww, dw) {
+            const xw = dw => new Promise(((xw, sw) => {
               try {
-                iK(KK(wK))
-              } catch (aK) {
-                pK(aK)
+                xw(ww(dw))
+              } catch (Kw) {
+                sw(Kw)
               }
             }));
-            iK.onAbort = wK, this.queue.push(iK);
-            const pK = this.queue.length - 1;
+            xw.onAbort = dw, this.queue.push(xw);
+            const sw = this.queue.length - 1;
             return () => {
-              this.queue[pK] = () => Promise.resolve()
+              this.queue[sw] = () => Promise.resolve()
             }
           }
-          async runMiddleware(KK) {
-            if (this.auth.currentUser === KK) return;
-            const wK = [];
+          async runMiddleware(ww) {
+            if (this.auth.currentUser === ww) return;
+            const dw = [];
             try {
-              for (const iK of this.queue) await iK(KK), iK.onAbort && wK.push(iK.onAbort)
-            } catch (iK) {
-              wK.reverse();
-              for (const KK of wK) try {
-                KK()
-              } catch (pK) {}
+              for (const xw of this.queue) await xw(ww), xw.onAbort && dw.push(xw.onAbort)
+            } catch (xw) {
+              dw.reverse();
+              for (const ww of dw) try {
+                ww()
+              } catch (sw) {}
               throw this.auth._errorFactory.create("login-blocked", {
-                originalMessage: null === iK || void 0 === iK ? void 0 : iK.message
+                originalMessage: null === xw || void 0 === xw ? void 0 : xw.message
               })
             }
           }
         }
-        class Jw {
-          constructor(KK, wK, iK, pK) {
-            this.app = KK, this.heartbeatServiceProvider = wK, this.appCheckServiceProvider = iK, this.config = pK, this.currentUser = null, this.emulatorConfig = null, this.operations = Promise.resolve(), this.authStateSubscription = new Ow(this), this.idTokenSubscription = new Ow(this), this.beforeStateQueue = new Dw(this), this.redirectUser = null, this.isProactiveRefreshEnabled = !1, this._canInitEmulator = !0, this._isInitialized = !1, this._deleted = !1, this._initializationPromise = null, this._popupRedirectResolver = null, this._errorFactory = RK, this._agentRecaptchaConfig = null, this._tenantRecaptchaConfigs = {}, this.lastNotifiedUid = void 0, this.languageCode = null, this.tenantId = null, this.settings = {
+        class Ad {
+          constructor(ww, dw, xw, sw) {
+            this.app = ww, this.heartbeatServiceProvider = dw, this.appCheckServiceProvider = xw, this.config = sw, this.currentUser = null, this.emulatorConfig = null, this.operations = Promise.resolve(), this.authStateSubscription = new hd(this), this.idTokenSubscription = new hd(this), this.beforeStateQueue = new Ud(this), this.redirectUser = null, this.isProactiveRefreshEnabled = !1, this._canInitEmulator = !0, this._isInitialized = !1, this._deleted = !1, this._initializationPromise = null, this._popupRedirectResolver = null, this._errorFactory = tw, this._agentRecaptchaConfig = null, this._tenantRecaptchaConfigs = {}, this.lastNotifiedUid = void 0, this.languageCode = null, this.tenantId = null, this.settings = {
               appVerificationDisabledForTesting: !1
-            }, this.frameworks = [], this.name = KK.name, this.clientVersion = pK.sdkClientVersion
+            }, this.frameworks = [], this.name = ww.name, this.clientVersion = sw.sdkClientVersion
           }
-          _initializeWithPersistence(KK, wK) {
-            return wK && (this._popupRedirectResolver = Aw(wK)), this._initializationPromise = this.queue((async () => {
-              var iK, pK;
-              if (!this._deleted && (this.persistenceManager = await Qw.create(this, KK), !this._deleted)) {
-                if (null === (iK = this._popupRedirectResolver) || void 0 === iK ? void 0 : iK._shouldInitProactively) try {
+          _initializeWithPersistence(ww, dw) {
+            return dw && (this._popupRedirectResolver = vd(dw)), this._initializationPromise = this.queue((async () => {
+              var xw, sw;
+              if (!this._deleted && (this.persistenceManager = await Cd.create(this, ww), !this._deleted)) {
+                if (null === (xw = this._popupRedirectResolver) || void 0 === xw ? void 0 : xw._shouldInitProactively) try {
                   await this._popupRedirectResolver._initialize(this)
-                } catch (aK) {}
-                await this.initializeCurrentUser(wK), this.lastNotifiedUid = (null === (pK = this.currentUser) || void 0 === pK ? void 0 : pK.uid) || null, this._deleted || (this._isInitialized = !0)
+                } catch (Kw) {}
+                await this.initializeCurrentUser(dw), this.lastNotifiedUid = (null === (sw = this.currentUser) || void 0 === sw ? void 0 : sw.uid) || null, this._deleted || (this._isInitialized = !0)
               }
             })), this._initializationPromise
           }
           async _onStorageEvent() {
             if (this._deleted) return;
-            const KK = await this.assertedPersistence.getCurrentUser();
-            return this.currentUser || KK ? this.currentUser && KK && this.currentUser.uid === KK.uid ? (this._currentUser._assign(KK), void await this.currentUser.getIdToken()) : void await this._updateCurrentUser(KK, !0) : void 0
+            const ww = await this.assertedPersistence.getCurrentUser();
+            return this.currentUser || ww ? this.currentUser && ww && this.currentUser.uid === ww.uid ? (this._currentUser._assign(ww), void await this.currentUser.getIdToken()) : void await this._updateCurrentUser(ww, !0) : void 0
           }
-          async initializeCurrentUser(KK) {
-            var wK;
-            const iK = await this.assertedPersistence.getCurrentUser();
-            let pK = iK,
-              aK = !1;
-            if (KK && this.config.authDomain) {
+          async initializeCurrentUser(ww) {
+            var dw;
+            const xw = await this.assertedPersistence.getCurrentUser();
+            let sw = xw,
+              Kw = !1;
+            if (ww && this.config.authDomain) {
               await this.getOrInitRedirectPersistenceManager();
-              const iK = null === (wK = this.redirectUser) || void 0 === wK ? void 0 : wK._redirectEventId,
-                AK = null === pK || void 0 === pK ? void 0 : pK._redirectEventId,
-                XK = await this.tryRedirectSignIn(KK);
-              iK && iK !== AK || !(null === XK || void 0 === XK ? void 0 : XK.user) || (pK = XK.user, aK = !0)
+              const xw = null === (dw = this.redirectUser) || void 0 === dw ? void 0 : dw._redirectEventId,
+                ow = null === sw || void 0 === sw ? void 0 : sw._redirectEventId,
+                vw = await this.tryRedirectSignIn(ww);
+              xw && xw !== ow || !(null === vw || void 0 === vw ? void 0 : vw.user) || (sw = vw.user, Kw = !0)
             }
-            if (!pK) return this.directlySetCurrentUser(null);
-            if (!pK._redirectEventId) {
-              if (aK) try {
-                await this.beforeStateQueue.runMiddleware(pK)
-              } catch (AK) {
-                pK = iK, this._popupRedirectResolver._overrideRedirectResult(this, (() => Promise.reject(AK)))
+            if (!sw) return this.directlySetCurrentUser(null);
+            if (!sw._redirectEventId) {
+              if (Kw) try {
+                await this.beforeStateQueue.runMiddleware(sw)
+              } catch (ow) {
+                sw = xw, this._popupRedirectResolver._overrideRedirectResult(this, (() => Promise.reject(ow)))
               }
-              return pK ? this.reloadAndSetCurrentUserOrClear(pK) : this.directlySetCurrentUser(null)
+              return sw ? this.reloadAndSetCurrentUserOrClear(sw) : this.directlySetCurrentUser(null)
             }
-            return HK(this._popupRedirectResolver, this, "argument-error"), await this.getOrInitRedirectPersistenceManager(), this.redirectUser && this.redirectUser._redirectEventId === pK._redirectEventId ? this.directlySetCurrentUser(pK) : this.reloadAndSetCurrentUserOrClear(pK)
+            return fw(this._popupRedirectResolver, this, "argument-error"), await this.getOrInitRedirectPersistenceManager(), this.redirectUser && this.redirectUser._redirectEventId === sw._redirectEventId ? this.directlySetCurrentUser(sw) : this.reloadAndSetCurrentUserOrClear(sw)
           }
-          async tryRedirectSignIn(KK) {
-            let wK = null;
+          async tryRedirectSignIn(ww) {
+            let dw = null;
             try {
-              wK = await this._popupRedirectResolver._completeRedirectFn(this, KK, !0)
-            } catch (iK) {
+              dw = await this._popupRedirectResolver._completeRedirectFn(this, ww, !0)
+            } catch (xw) {
               await this._setRedirectUser(null)
             }
-            return wK
+            return dw
           }
-          async reloadAndSetCurrentUserOrClear(KK) {
+          async reloadAndSetCurrentUserOrClear(ww) {
             try {
-              await BK(KK)
-            } catch (wK) {
-              if ("auth/network-request-failed" !== (null === wK || void 0 === wK ? void 0 : wK.code)) return this.directlySetCurrentUser(null)
+              await wd(ww)
+            } catch (dw) {
+              if ("auth/network-request-failed" !== (null === dw || void 0 === dw ? void 0 : dw.code)) return this.directlySetCurrentUser(null)
             }
-            return this.directlySetCurrentUser(KK)
+            return this.directlySetCurrentUser(ww)
           }
           useDeviceLanguage() {
             this.languageCode = function() {
               if ("undefined" === typeof navigator) return null;
-              const KK = navigator;
-              return KK.languages && KK.languages[0] || KK.language || null
+              const ww = navigator;
+              return ww.languages && ww.languages[0] || ww.language || null
             }()
           }
           async _delete() {
             this._deleted = !0
           }
-          async updateCurrentUser(KK) {
-            const wK = KK ? (0, pK.N)(KK) : null;
-            return wK && HK(wK.auth.config.apiKey === this.config.apiKey, this, "invalid-user-token"), this._updateCurrentUser(wK && wK._clone(this))
+          async updateCurrentUser(ww) {
+            const dw = ww ? (0, sw.N)(ww) : null;
+            return dw && fw(dw.auth.config.apiKey === this.config.apiKey, this, "invalid-user-token"), this._updateCurrentUser(dw && dw._clone(this))
           }
-          async _updateCurrentUser(KK) {
-            let wK = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-            if (!this._deleted) return KK && HK(this.tenantId === KK.tenantId, this, "tenant-id-mismatch"), wK || await this.beforeStateQueue.runMiddleware(KK), this.queue((async () => {
-              await this.directlySetCurrentUser(KK), this.notifyAuthListeners()
+          async _updateCurrentUser(ww) {
+            let dw = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+            if (!this._deleted) return ww && fw(this.tenantId === ww.tenantId, this, "tenant-id-mismatch"), dw || await this.beforeStateQueue.runMiddleware(ww), this.queue((async () => {
+              await this.directlySetCurrentUser(ww), this.notifyAuthListeners()
             }))
           }
           async signOut() {
             return await this.beforeStateQueue.runMiddleware(null), (this.redirectPersistenceManager || this._popupRedirectResolver) && await this._setRedirectUser(null), this._updateCurrentUser(null, !0)
           }
-          setPersistence(KK) {
+          setPersistence(ww) {
             return this.queue((async () => {
-              await this.assertedPersistence.setPersistence(Aw(KK))
+              await this.assertedPersistence.setPersistence(vd(ww))
             }))
           }
           async initializeRecaptchaConfig() {
-            const KK = await gw(this, {
+            const ww = await Nd(this, {
                 clientType: "CLIENT_TYPE_WEB",
                 version: "RECAPTCHA_ENTERPRISE"
               }),
-              wK = new Hw(KK);
-            if (null == this.tenantId ? this._agentRecaptchaConfig = wK : this._tenantRecaptchaConfigs[this.tenantId] = wK, wK.emailPasswordEnabled) {
-              new bw(this).verify()
+              dw = new Ed(ww);
+            if (null == this.tenantId ? this._agentRecaptchaConfig = dw : this._tenantRecaptchaConfigs[this.tenantId] = dw, dw.emailPasswordEnabled) {
+              new pd(this).verify()
             }
           }
           _getRecaptchaConfig() {
@@ -1393,47 +1393,47 @@ export const modules = {
           _getPersistence() {
             return this.assertedPersistence.persistence.type
           }
-          _updateErrorMap(KK) {
-            this._errorFactory = new pK.i("auth", "Firebase", KK())
+          _updateErrorMap(ww) {
+            this._errorFactory = new sw.g("auth", "Firebase", ww())
           }
-          onAuthStateChanged(KK, wK, iK) {
-            return this.registerStateListener(this.authStateSubscription, KK, wK, iK)
+          onAuthStateChanged(ww, dw, xw) {
+            return this.registerStateListener(this.authStateSubscription, ww, dw, xw)
           }
-          beforeAuthStateChanged(KK, wK) {
-            return this.beforeStateQueue.pushCallback(KK, wK)
+          beforeAuthStateChanged(ww, dw) {
+            return this.beforeStateQueue.pushCallback(ww, dw)
           }
-          onIdTokenChanged(KK, wK, iK) {
-            return this.registerStateListener(this.idTokenSubscription, KK, wK, iK)
+          onIdTokenChanged(ww, dw, xw) {
+            return this.registerStateListener(this.idTokenSubscription, ww, dw, xw)
           }
           toJSON() {
-            var KK;
+            var ww;
             return {
               apiKey: this.config.apiKey,
               authDomain: this.config.authDomain,
               appName: this.name,
-              currentUser: null === (KK = this._currentUser) || void 0 === KK ? void 0 : KK.toJSON()
+              currentUser: null === (ww = this._currentUser) || void 0 === ww ? void 0 : ww.toJSON()
             }
           }
-          async _setRedirectUser(KK, wK) {
-            const iK = await this.getOrInitRedirectPersistenceManager(wK);
-            return null === KK ? iK.removeCurrentUser() : iK.setCurrentUser(KK)
+          async _setRedirectUser(ww, dw) {
+            const xw = await this.getOrInitRedirectPersistenceManager(dw);
+            return null === ww ? xw.removeCurrentUser() : xw.setCurrentUser(ww)
           }
-          async getOrInitRedirectPersistenceManager(KK) {
+          async getOrInitRedirectPersistenceManager(ww) {
             if (!this.redirectPersistenceManager) {
-              const wK = KK && Aw(KK) || this._popupRedirectResolver;
-              HK(wK, this, "argument-error"), this.redirectPersistenceManager = await Qw.create(this, [Aw(wK._redirectPersistence)], "redirectUser"), this.redirectUser = await this.redirectPersistenceManager.getCurrentUser()
+              const dw = ww && vd(ww) || this._popupRedirectResolver;
+              fw(dw, this, "argument-error"), this.redirectPersistenceManager = await Cd.create(this, [vd(dw._redirectPersistence)], "redirectUser"), this.redirectUser = await this.redirectPersistenceManager.getCurrentUser()
             }
             return this.redirectPersistenceManager
           }
-          async _redirectUserForId(KK) {
-            var wK, iK;
-            return this._isInitialized && await this.queue((async () => {})), (null === (wK = this._currentUser) || void 0 === wK ? void 0 : wK._redirectEventId) === KK ? this._currentUser : (null === (iK = this.redirectUser) || void 0 === iK ? void 0 : iK._redirectEventId) === KK ? this.redirectUser : null
+          async _redirectUserForId(ww) {
+            var dw, xw;
+            return this._isInitialized && await this.queue((async () => {})), (null === (dw = this._currentUser) || void 0 === dw ? void 0 : dw._redirectEventId) === ww ? this._currentUser : (null === (xw = this.redirectUser) || void 0 === xw ? void 0 : xw._redirectEventId) === ww ? this.redirectUser : null
           }
-          async _persistUserIfCurrent(KK) {
-            if (KK === this.currentUser) return this.queue((async () => this.directlySetCurrentUser(KK)))
+          async _persistUserIfCurrent(ww) {
+            if (ww === this.currentUser) return this.queue((async () => this.directlySetCurrentUser(ww)))
           }
-          _notifyListenersIfCurrent(KK) {
-            KK === this.currentUser && this.notifyAuthListeners()
+          _notifyListenersIfCurrent(ww) {
+            ww === this.currentUser && this.notifyAuthListeners()
           }
           _key() {
             return `${this.config.authDomain}:${this.config.apiKey}:${this.name}`
@@ -1448,192 +1448,192 @@ export const modules = {
             return this.currentUser
           }
           notifyAuthListeners() {
-            var KK, wK;
+            var ww, dw;
             if (!this._isInitialized) return;
             this.idTokenSubscription.next(this.currentUser);
-            const iK = null !== (wK = null === (KK = this.currentUser) || void 0 === KK ? void 0 : KK.uid) && void 0 !== wK ? wK : null;
-            this.lastNotifiedUid !== iK && (this.lastNotifiedUid = iK, this.authStateSubscription.next(this.currentUser))
+            const xw = null !== (dw = null === (ww = this.currentUser) || void 0 === ww ? void 0 : ww.uid) && void 0 !== dw ? dw : null;
+            this.lastNotifiedUid !== xw && (this.lastNotifiedUid = xw, this.authStateSubscription.next(this.currentUser))
           }
-          registerStateListener(KK, wK, iK, pK) {
+          registerStateListener(ww, dw, xw, sw) {
             if (this._deleted) return () => {};
-            const aK = "function" === typeof wK ? wK : wK.next.bind(wK),
-              AK = this._isInitialized ? Promise.resolve() : this._initializationPromise;
-            return HK(AK, this, "internal-error"), AK.then((() => aK(this.currentUser))), "function" === typeof wK ? KK.addObserver(wK, iK, pK) : KK.addObserver(wK)
+            const Kw = "function" === typeof dw ? dw : dw.next.bind(dw),
+              ow = this._isInitialized ? Promise.resolve() : this._initializationPromise;
+            return fw(ow, this, "internal-error"), ow.then((() => Kw(this.currentUser))), "function" === typeof dw ? ww.addObserver(dw, xw, sw) : ww.addObserver(dw)
           }
-          async directlySetCurrentUser(KK) {
-            this.currentUser && this.currentUser !== KK && this._currentUser._stopProactiveRefresh(), KK && this.isProactiveRefreshEnabled && KK._startProactiveRefresh(), this.currentUser = KK, KK ? await this.assertedPersistence.setCurrentUser(KK) : await this.assertedPersistence.removeCurrentUser()
+          async directlySetCurrentUser(ww) {
+            this.currentUser && this.currentUser !== ww && this._currentUser._stopProactiveRefresh(), ww && this.isProactiveRefreshEnabled && ww._startProactiveRefresh(), this.currentUser = ww, ww ? await this.assertedPersistence.setCurrentUser(ww) : await this.assertedPersistence.removeCurrentUser()
           }
-          queue(KK) {
-            return this.operations = this.operations.then(KK, KK), this.operations
+          queue(ww) {
+            return this.operations = this.operations.then(ww, ww), this.operations
           }
           get assertedPersistence() {
-            return HK(this.persistenceManager, this, "internal-error"), this.persistenceManager
+            return fw(this.persistenceManager, this, "internal-error"), this.persistenceManager
           }
-          _logFramework(KK) {
-            KK && !this.frameworks.includes(KK) && (this.frameworks.push(KK), this.frameworks.sort(), this.clientVersion = qw(this.config.clientPlatform, this._getFrameworks()))
+          _logFramework(ww) {
+            ww && !this.frameworks.includes(ww) && (this.frameworks.push(ww), this.frameworks.sort(), this.clientVersion = Id(this.config.clientPlatform, this._getFrameworks()))
           }
           _getFrameworks() {
             return this.frameworks
           }
           async _getAdditionalHeaders() {
-            var KK;
-            const wK = {
+            var ww;
+            const dw = {
               "X-Client-Version": this.clientVersion
             };
-            this.app.options.appId && (wK["X-Firebase-gmpid"] = this.app.options.appId);
-            const iK = await (null === (KK = this.heartbeatServiceProvider.getImmediate({
+            this.app.options.appId && (dw["X-Firebase-gmpid"] = this.app.options.appId);
+            const xw = await (null === (ww = this.heartbeatServiceProvider.getImmediate({
               optional: !0
-            })) || void 0 === KK ? void 0 : KK.getHeartbeatsHeader());
-            iK && (wK["X-Firebase-Client"] = iK);
-            const pK = await this._getAppCheckToken();
-            return pK && (wK["X-Firebase-AppCheck"] = pK), wK
+            })) || void 0 === ww ? void 0 : ww.getHeartbeatsHeader());
+            xw && (dw["X-Firebase-Client"] = xw);
+            const sw = await this._getAppCheckToken();
+            return sw && (dw["X-Firebase-AppCheck"] = sw), dw
           }
           async _getAppCheckToken() {
-            var KK;
-            const wK = await (null === (KK = this.appCheckServiceProvider.getImmediate({
+            var ww;
+            const dw = await (null === (ww = this.appCheckServiceProvider.getImmediate({
               optional: !0
-            })) || void 0 === KK ? void 0 : KK.getToken());
-            return (null === wK || void 0 === wK ? void 0 : wK.error) && function(KK) {
-              if (PK.logLevel <= XK.c.WARN) {
-                for (var wK = arguments.length, iK = new Array(wK > 1 ? wK - 1 : 0), pK = 1; pK < wK; pK++) iK[pK - 1] = arguments[pK];
-                PK.warn(`Auth (${aK.f}): ${KK}`, ...iK)
+            })) || void 0 === ww ? void 0 : ww.getToken());
+            return (null === dw || void 0 === dw ? void 0 : dw.error) && function(ww) {
+              if (nw.logLevel <= vw.b.WARN) {
+                for (var dw = arguments.length, xw = new Array(dw > 1 ? dw - 1 : 0), sw = 1; sw < dw; sw++) xw[sw - 1] = arguments[sw];
+                nw.warn(`Auth (${Kw.h}): ${ww}`, ...xw)
               }
-            }(`Error while retrieving App Check token: ${wK.error}`), null === wK || void 0 === wK ? void 0 : wK.token
+            }(`Error while retrieving App Check token: ${dw.error}`), null === dw || void 0 === dw ? void 0 : dw.token
           }
         }
 
-        function Mw(KK) {
-          return (0, pK.N)(KK)
+        function jd(ww) {
+          return (0, sw.N)(ww)
         }
-        class Ow {
-          constructor(KK) {
-            this.auth = KK, this.observer = null, this.addObserver = (0, pK.x)((KK => this.observer = KK))
+        class hd {
+          constructor(ww) {
+            this.auth = ww, this.observer = null, this.addObserver = (0, sw.z)((ww => this.observer = ww))
           }
           get next() {
-            return HK(this.observer, this.auth, "internal-error"), this.observer.next.bind(this.observer)
+            return fw(this.observer, this.auth, "internal-error"), this.observer.next.bind(this.observer)
           }
         }
 
-        function dw(KK, wK) {
-          const iK = (0, aK.o)(KK, "auth");
-          if (iK.isInitialized()) {
-            const KK = iK.getImmediate(),
-              aK = iK.getOptions();
-            if ((0, pK.B)(aK, null !== wK && void 0 !== wK ? wK : {})) return KK;
-            YK(KK, "already-initialized")
+        function qd(ww, dw) {
+          const xw = (0, Kw.B)(ww, "auth");
+          if (xw.isInitialized()) {
+            const ww = xw.getImmediate(),
+              Kw = xw.getOptions();
+            if ((0, sw.B)(Kw, null !== dw && void 0 !== dw ? dw : {})) return ww;
+            Iw(ww, "already-initialized")
           }
-          return iK.initialize({
-            options: wK
+          return xw.initialize({
+            options: dw
           })
         }
 
-        function fw(KK, wK, iK) {
-          const pK = Mw(KK);
-          HK(pK._canInitEmulator, pK, "emulator-config-failed"), HK(/^https?:\/\//.test(wK), pK, "invalid-emulator-scheme");
-          const aK = !!(null === iK || void 0 === iK ? void 0 : iK.disableWarnings),
-            AK = ew(wK),
+        function ud(ww, dw, xw) {
+          const sw = jd(ww);
+          fw(sw._canInitEmulator, sw, "emulator-config-failed"), fw(/^https?:\/\//.test(dw), sw, "invalid-emulator-scheme");
+          const Kw = !!(null === xw || void 0 === xw ? void 0 : xw.disableWarnings),
+            ow = rd(dw),
             {
-              host: XK,
-              port: VK
-            } = function(KK) {
-              const wK = ew(KK),
-                iK = /(\/\/)?([^?#/]+)/.exec(KK.substr(wK.length));
-              if (!iK) return {
+              host: vw,
+              port: Ow
+            } = function(ww) {
+              const dw = rd(ww),
+                xw = /(\/\/)?([^?#/]+)/.exec(ww.substr(dw.length));
+              if (!xw) return {
                 host: "",
                 port: null
               };
-              const pK = iK[2].split("@").pop() || "",
-                aK = /^(\[[^\]]+\])(:|$)/.exec(pK);
-              if (aK) {
-                const KK = aK[1];
+              const sw = xw[2].split("@").pop() || "",
+                Kw = /^(\[[^\]]+\])(:|$)/.exec(sw);
+              if (Kw) {
+                const ww = Kw[1];
                 return {
-                  host: KK,
-                  port: ow(pK.substr(KK.length + 1))
+                  host: ww,
+                  port: ld(sw.substr(ww.length + 1))
                 }
               } {
-                const [KK, wK] = pK.split(":");
+                const [ww, dw] = sw.split(":");
                 return {
-                  host: KK,
-                  port: ow(wK)
+                  host: ww,
+                  port: ld(dw)
                 }
               }
-            }(wK),
-            rK = null === VK ? "" : `:${VK}`;
-          pK.config.emulator = {
-            url: `${AK}//${XK}${rK}/`
-          }, pK.settings.appVerificationDisabledForTesting = !0, pK.emulatorConfig = Object.freeze({
-            host: XK,
-            port: VK,
-            protocol: AK.replace(":", ""),
+            }(dw),
+            Ww = null === Ow ? "" : `:${Ow}`;
+          sw.config.emulator = {
+            url: `${ow}//${vw}${Ww}/`
+          }, sw.settings.appVerificationDisabledForTesting = !0, sw.emulatorConfig = Object.freeze({
+            host: vw,
+            port: Ow,
+            protocol: ow.replace(":", ""),
             options: Object.freeze({
-              disableWarnings: aK
+              disableWarnings: Kw
             })
-          }), aK || function() {
-            function KK() {
-              const KK = document.createElement("p"),
-                wK = KK.style;
-              KK.innerText = "Running in emulator mode. Do not use with production credentials.", wK.position = "fixed", wK.width = "100%", wK.backgroundColor = "#ffffff", wK.border = ".1em solid #000000", wK.color = "#b50000", wK.bottom = "0px", wK.left = "0px", wK.margin = "0px", wK.zIndex = "10000", wK.textAlign = "center", KK.classList.add("firebase-emulator-warning"), document.body.appendChild(KK)
+          }), Kw || function() {
+            function ww() {
+              const ww = document.createElement("p"),
+                dw = ww.style;
+              ww.innerText = "Running in emulator mode. Do not use with production credentials.", dw.position = "fixed", dw.width = "100%", dw.backgroundColor = "#ffffff", dw.border = ".1em solid #000000", dw.color = "#b50000", dw.bottom = "0px", dw.left = "0px", dw.margin = "0px", dw.zIndex = "10000", dw.textAlign = "center", ww.classList.add("firebase-emulator-warning"), document.body.appendChild(ww)
             }
             "undefined" !== typeof console && "function" === typeof console.info && console.info("WARNING: You are using the Auth Emulator, which is intended for local testing only.  Do not use with production credentials.");
-            "undefined" !== typeof window && "undefined" !== typeof document && ("loading" === document.readyState ? window.addEventListener("DOMContentLoaded", KK) : KK())
+            "undefined" !== typeof window && "undefined" !== typeof document && ("loading" === document.readyState ? window.addEventListener("DOMContentLoaded", ww) : ww())
           }()
         }
 
-        function ew(KK) {
-          const wK = KK.indexOf(":");
-          return wK < 0 ? "" : KK.substr(0, wK + 1)
+        function rd(ww) {
+          const dw = ww.indexOf(":");
+          return dw < 0 ? "" : ww.substr(0, dw + 1)
         }
 
-        function ow(KK) {
-          if (!KK) return null;
-          const wK = Number(KK);
-          return isNaN(wK) ? null : wK
+        function ld(ww) {
+          if (!ww) return null;
+          const dw = Number(ww);
+          return isNaN(dw) ? null : dw
         }
-        class Fw {
-          constructor(KK, wK) {
-            this.providerId = KK, this.signInMethod = wK
+        class kd {
+          constructor(ww, dw) {
+            this.providerId = ww, this.signInMethod = dw
           }
           toJSON() {
-            return hK("not implemented")
+            return Jw("not implemented")
           }
-          _getIdTokenResponse(KK) {
-            return hK("not implemented")
+          _getIdTokenResponse(ww) {
+            return Jw("not implemented")
           }
-          _linkToIdToken(KK, wK) {
-            return hK("not implemented")
+          _linkToIdToken(ww, dw) {
+            return Jw("not implemented")
           }
-          _getReauthenticationResolver(KK) {
-            return hK("not implemented")
+          _getReauthenticationResolver(ww) {
+            return Jw("not implemented")
           }
         }
-        async function Zw(KK, wK) {
-          return oK(KK, "POST", "/v1/accounts:resetPassword", eK(KK, wK))
+        async function Qd(ww, dw) {
+          return rw(ww, "POST", "/v1/accounts:resetPassword", uw(ww, dw))
         }
-        async function xw(KK, wK) {
-          return oK(KK, "POST", "/v1/accounts:update", wK)
+        async function Rd(ww, dw) {
+          return rw(ww, "POST", "/v1/accounts:update", dw)
         }
-        async function yw(KK, wK) {
-          return ZK(KK, "POST", "/v1/accounts:signInWithPassword", eK(KK, wK))
+        async function zd(ww, dw) {
+          return kw(ww, "POST", "/v1/accounts:signInWithPassword", uw(ww, dw))
         }
-        async function zw(KK, wK) {
-          return oK(KK, "POST", "/v1/accounts:sendOobCode", eK(KK, wK))
+        async function ed(ww, dw) {
+          return rw(ww, "POST", "/v1/accounts:sendOobCode", uw(ww, dw))
         }
-        async function Sw(KK, wK) {
-          return zw(KK, wK)
+        async function Gd(ww, dw) {
+          return ed(ww, dw)
         }
-        async function mw(KK, wK) {
-          return zw(KK, wK)
+        async function Fd(ww, dw) {
+          return ed(ww, dw)
         }
-        class Tw extends Fw {
-          constructor(KK, wK, iK) {
-            let pK = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-            super("password", iK), this._email = KK, this._password = wK, this._tenantId = pK
+        class Zd extends kd {
+          constructor(ww, dw, xw) {
+            let sw = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+            super("password", xw), this._email = ww, this._password = dw, this._tenantId = sw
           }
-          static _fromEmailAndPassword(KK, wK) {
-            return new Tw(KK, wK, "password")
+          static _fromEmailAndPassword(ww, dw) {
+            return new Zd(ww, dw, "password")
           }
-          static _fromEmailAndCode(KK, wK) {
-            return new Tw(KK, wK, "emailLink", arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
+          static _fromEmailAndCode(ww, dw) {
+            return new Zd(ww, dw, "emailLink", arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
           }
           toJSON() {
             return {
@@ -1643,82 +1643,82 @@ export const modules = {
               tenantId: this._tenantId
             }
           }
-          static fromJSON(KK) {
-            const wK = "string" === typeof KK ? JSON.parse(KK) : KK;
-            if ((null === wK || void 0 === wK ? void 0 : wK.email) && (null === wK || void 0 === wK ? void 0 : wK.password)) {
-              if ("password" === wK.signInMethod) return this._fromEmailAndPassword(wK.email, wK.password);
-              if ("emailLink" === wK.signInMethod) return this._fromEmailAndCode(wK.email, wK.password, wK.tenantId)
+          static fromJSON(ww) {
+            const dw = "string" === typeof ww ? JSON.parse(ww) : ww;
+            if ((null === dw || void 0 === dw ? void 0 : dw.email) && (null === dw || void 0 === dw ? void 0 : dw.password)) {
+              if ("password" === dw.signInMethod) return this._fromEmailAndPassword(dw.email, dw.password);
+              if ("emailLink" === dw.signInMethod) return this._fromEmailAndCode(dw.email, dw.password, dw.tenantId)
             }
             return null
           }
-          async _getIdTokenResponse(KK) {
-            var wK;
+          async _getIdTokenResponse(ww) {
+            var dw;
             switch (this.signInMethod) {
               case "password":
-                const iK = {
+                const xw = {
                   returnSecureToken: !0,
                   email: this._email,
                   password: this._password,
                   clientType: "CLIENT_TYPE_WEB"
                 };
-                if (null === (wK = KK._getRecaptchaConfig()) || void 0 === wK ? void 0 : wK.emailPasswordEnabled) {
-                  const wK = await Cw(KK, iK, "signInWithPassword");
-                  return yw(KK, wK)
+                if (null === (dw = ww._getRecaptchaConfig()) || void 0 === dw ? void 0 : dw.emailPasswordEnabled) {
+                  const dw = await Td(ww, xw, "signInWithPassword");
+                  return zd(ww, dw)
                 }
-                return yw(KK, iK).catch((async wK => {
-                  if ("auth/missing-recaptcha-token" === wK.code) {
+                return zd(ww, xw).catch((async dw => {
+                  if ("auth/missing-recaptcha-token" === dw.code) {
                     console.log("Sign-in with email address and password is protected by reCAPTCHA for this project. Automatically triggering the reCAPTCHA flow and restarting the sign-in flow.");
-                    const wK = await Cw(KK, iK, "signInWithPassword");
-                    return yw(KK, wK)
+                    const dw = await Td(ww, xw, "signInWithPassword");
+                    return zd(ww, dw)
                   }
-                  return Promise.reject(wK)
+                  return Promise.reject(dw)
                 }));
               case "emailLink":
-                return async function(KK, wK) {
-                  return ZK(KK, "POST", "/v1/accounts:signInWithEmailLink", eK(KK, wK))
-                }(KK, {
+                return async function(ww, dw) {
+                  return kw(ww, "POST", "/v1/accounts:signInWithEmailLink", uw(ww, dw))
+                }(ww, {
                   email: this._email,
                   oobCode: this._password
                 });
               default:
-                YK(KK, "internal-error")
+                Iw(ww, "internal-error")
             }
           }
-          async _linkToIdToken(KK, wK) {
+          async _linkToIdToken(ww, dw) {
             switch (this.signInMethod) {
               case "password":
-                return xw(KK, {
-                  idToken: wK,
+                return Rd(ww, {
+                  idToken: dw,
                   returnSecureToken: !0,
                   email: this._email,
                   password: this._password
                 });
               case "emailLink":
-                return async function(KK, wK) {
-                  return ZK(KK, "POST", "/v1/accounts:signInWithEmailLink", eK(KK, wK))
-                }(KK, {
-                  idToken: wK,
+                return async function(ww, dw) {
+                  return kw(ww, "POST", "/v1/accounts:signInWithEmailLink", uw(ww, dw))
+                }(ww, {
+                  idToken: dw,
                   email: this._email,
                   oobCode: this._password
                 });
               default:
-                YK(KK, "internal-error")
+                Iw(ww, "internal-error")
             }
           }
-          _getReauthenticationResolver(KK) {
-            return this._getIdTokenResponse(KK)
+          _getReauthenticationResolver(ww) {
+            return this._getIdTokenResponse(ww)
           }
         }
-        async function Gw(KK, wK) {
-          return ZK(KK, "POST", "/v1/accounts:signInWithIdp", eK(KK, wK))
+        async function Xd(ww, dw) {
+          return kw(ww, "POST", "/v1/accounts:signInWithIdp", uw(ww, dw))
         }
-        class Ew extends Fw {
+        class Bd extends kd {
           constructor() {
             super(...arguments), this.pendingToken = null
           }
-          static _fromParams(KK) {
-            const wK = new Ew(KK.providerId, KK.signInMethod);
-            return KK.idToken || KK.accessToken ? (KK.idToken && (wK.idToken = KK.idToken), KK.accessToken && (wK.accessToken = KK.accessToken), KK.nonce && !KK.pendingToken && (wK.nonce = KK.nonce), KK.pendingToken && (wK.pendingToken = KK.pendingToken)) : KK.oauthToken && KK.oauthTokenSecret ? (wK.accessToken = KK.oauthToken, wK.secret = KK.oauthTokenSecret) : YK("argument-error"), wK
+          static _fromParams(ww) {
+            const dw = new Bd(ww.providerId, ww.signInMethod);
+            return ww.idToken || ww.accessToken ? (ww.idToken && (dw.idToken = ww.idToken), ww.accessToken && (dw.accessToken = ww.accessToken), ww.nonce && !ww.pendingToken && (dw.nonce = ww.nonce), ww.pendingToken && (dw.pendingToken = ww.pendingToken)) : ww.oauthToken && ww.oauthTokenSecret ? (dw.accessToken = ww.oauthToken, dw.secret = ww.oauthTokenSecret) : Iw("argument-error"), dw
           }
           toJSON() {
             return {
@@ -1731,126 +1731,126 @@ export const modules = {
               signInMethod: this.signInMethod
             }
           }
-          static fromJSON(KK) {
-            const wK = "string" === typeof KK ? JSON.parse(KK) : KK,
+          static fromJSON(ww) {
+            const dw = "string" === typeof ww ? JSON.parse(ww) : ww,
               {
-                providerId: iK,
-                signInMethod: pK
-              } = wK,
-              aK = AK(wK, ["providerId", "signInMethod"]);
-            if (!iK || !pK) return null;
-            const XK = new Ew(iK, pK);
-            return XK.idToken = aK.idToken || void 0, XK.accessToken = aK.accessToken || void 0, XK.secret = aK.secret, XK.nonce = aK.nonce, XK.pendingToken = aK.pendingToken || null, XK
+                providerId: xw,
+                signInMethod: sw
+              } = dw,
+              Kw = ow(dw, ["providerId", "signInMethod"]);
+            if (!xw || !sw) return null;
+            const vw = new Bd(xw, sw);
+            return vw.idToken = Kw.idToken || void 0, vw.accessToken = Kw.accessToken || void 0, vw.secret = Kw.secret, vw.nonce = Kw.nonce, vw.pendingToken = Kw.pendingToken || null, vw
           }
-          _getIdTokenResponse(KK) {
-            return Gw(KK, this.buildRequest())
+          _getIdTokenResponse(ww) {
+            return Xd(ww, this.buildRequest())
           }
-          _linkToIdToken(KK, wK) {
-            const iK = this.buildRequest();
-            return iK.idToken = wK, Gw(KK, iK)
+          _linkToIdToken(ww, dw) {
+            const xw = this.buildRequest();
+            return xw.idToken = dw, Xd(ww, xw)
           }
-          _getReauthenticationResolver(KK) {
-            const wK = this.buildRequest();
-            return wK.autoCreate = !1, Gw(KK, wK)
+          _getReauthenticationResolver(ww) {
+            const dw = this.buildRequest();
+            return dw.autoCreate = !1, Xd(ww, dw)
           }
           buildRequest() {
-            const KK = {
+            const ww = {
               requestUri: "http://localhost",
               returnSecureToken: !0
             };
-            if (this.pendingToken) KK.pendingToken = this.pendingToken;
+            if (this.pendingToken) ww.pendingToken = this.pendingToken;
             else {
-              const wK = {};
-              this.idToken && (wK.id_token = this.idToken), this.accessToken && (wK.access_token = this.accessToken), this.secret && (wK.oauth_token_secret = this.secret), wK.providerId = this.providerId, this.nonce && !this.pendingToken && (wK.nonce = this.nonce), KK.postBody = (0, pK.kb)(wK)
+              const dw = {};
+              this.idToken && (dw.id_token = this.idToken), this.accessToken && (dw.access_token = this.accessToken), this.secret && (dw.oauth_token_secret = this.secret), dw.providerId = this.providerId, this.nonce && !this.pendingToken && (dw.nonce = this.nonce), ww.postBody = (0, sw.eb)(dw)
             }
-            return KK
+            return ww
           }
         }
-        const kw = {
+        const Ld = {
           USER_NOT_FOUND: "user-not-found"
         };
-        class lw extends Fw {
-          constructor(KK) {
-            super("phone", "phone"), this.params = KK
+        class gd extends kd {
+          constructor(ww) {
+            super("phone", "phone"), this.params = ww
           }
-          static _fromVerification(KK, wK) {
-            return new lw({
-              verificationId: KK,
-              verificationCode: wK
+          static _fromVerification(ww, dw) {
+            return new gd({
+              verificationId: ww,
+              verificationCode: dw
             })
           }
-          static _fromTokenResponse(KK, wK) {
-            return new lw({
-              phoneNumber: KK,
-              temporaryProof: wK
+          static _fromTokenResponse(ww, dw) {
+            return new gd({
+              phoneNumber: ww,
+              temporaryProof: dw
             })
           }
-          _getIdTokenResponse(KK) {
-            return async function(KK, wK) {
-              return ZK(KK, "POST", "/v1/accounts:signInWithPhoneNumber", eK(KK, wK))
-            }(KK, this._makeVerificationRequest())
+          _getIdTokenResponse(ww) {
+            return async function(ww, dw) {
+              return kw(ww, "POST", "/v1/accounts:signInWithPhoneNumber", uw(ww, dw))
+            }(ww, this._makeVerificationRequest())
           }
-          _linkToIdToken(KK, wK) {
-            return async function(KK, wK) {
-              const iK = await ZK(KK, "POST", "/v1/accounts:signInWithPhoneNumber", eK(KK, wK));
-              if (iK.temporaryProof) throw zK(KK, "account-exists-with-different-credential", iK);
-              return iK
-            }(KK, Object.assign({
-              idToken: wK
+          _linkToIdToken(ww, dw) {
+            return async function(ww, dw) {
+              const xw = await kw(ww, "POST", "/v1/accounts:signInWithPhoneNumber", uw(ww, dw));
+              if (xw.temporaryProof) throw zw(ww, "account-exists-with-different-credential", xw);
+              return xw
+            }(ww, Object.assign({
+              idToken: dw
             }, this._makeVerificationRequest()))
           }
-          _getReauthenticationResolver(KK) {
-            return async function(KK, wK) {
-              return ZK(KK, "POST", "/v1/accounts:signInWithPhoneNumber", eK(KK, Object.assign(Object.assign({}, wK), {
+          _getReauthenticationResolver(ww) {
+            return async function(ww, dw) {
+              return kw(ww, "POST", "/v1/accounts:signInWithPhoneNumber", uw(ww, Object.assign(Object.assign({}, dw), {
                 operation: "REAUTH"
-              })), kw)
-            }(KK, this._makeVerificationRequest())
+              })), Ld)
+            }(ww, this._makeVerificationRequest())
           }
           _makeVerificationRequest() {
             const {
-              temporaryProof: KK,
-              phoneNumber: wK,
-              verificationId: iK,
-              verificationCode: pK
+              temporaryProof: ww,
+              phoneNumber: dw,
+              verificationId: xw,
+              verificationCode: sw
             } = this.params;
-            return KK && wK ? {
-              temporaryProof: KK,
-              phoneNumber: wK
+            return ww && dw ? {
+              temporaryProof: ww,
+              phoneNumber: dw
             } : {
-              sessionInfo: iK,
-              code: pK
+              sessionInfo: xw,
+              code: sw
             }
           }
           toJSON() {
-            const KK = {
+            const ww = {
               providerId: this.providerId
             };
-            return this.params.phoneNumber && (KK.phoneNumber = this.params.phoneNumber), this.params.temporaryProof && (KK.temporaryProof = this.params.temporaryProof), this.params.verificationCode && (KK.verificationCode = this.params.verificationCode), this.params.verificationId && (KK.verificationId = this.params.verificationId), KK
+            return this.params.phoneNumber && (ww.phoneNumber = this.params.phoneNumber), this.params.temporaryProof && (ww.temporaryProof = this.params.temporaryProof), this.params.verificationCode && (ww.verificationCode = this.params.verificationCode), this.params.verificationId && (ww.verificationId = this.params.verificationId), ww
           }
-          static fromJSON(KK) {
-            "string" === typeof KK && (KK = JSON.parse(KK));
+          static fromJSON(ww) {
+            "string" === typeof ww && (ww = JSON.parse(ww));
             const {
-              verificationId: wK,
-              verificationCode: iK,
-              phoneNumber: pK,
-              temporaryProof: aK
-            } = KK;
-            return iK || wK || pK || aK ? new lw({
-              verificationId: wK,
-              verificationCode: iK,
-              phoneNumber: pK,
-              temporaryProof: aK
+              verificationId: dw,
+              verificationCode: xw,
+              phoneNumber: sw,
+              temporaryProof: Kw
+            } = ww;
+            return xw || dw || sw || Kw ? new gd({
+              verificationId: dw,
+              verificationCode: xw,
+              phoneNumber: sw,
+              temporaryProof: Kw
             }) : null
           }
         }
-        class nw {
-          constructor(KK) {
-            var wK, iK, aK, AK, XK, VK;
-            const rK = (0, pK.gb)((0, pK.C)(KK)),
-              QK = null !== (wK = rK.apiKey) && void 0 !== wK ? wK : null,
-              WK = null !== (iK = rK.oobCode) && void 0 !== iK ? iK : null,
-              UK = function(KK) {
-                switch (KK) {
+        class wx {
+          constructor(ww) {
+            var dw, xw, Kw, ow, vw, Ow;
+            const Ww = (0, sw.cb)((0, sw.D)(ww)),
+              Sw = null !== (dw = Ww.apiKey) && void 0 !== dw ? dw : null,
+              Cw = null !== (xw = Ww.oobCode) && void 0 !== xw ? xw : null,
+              Hw = function(ww) {
+                switch (ww) {
                   case "recoverEmail":
                     return "RECOVER_EMAIL";
                   case "resetPassword":
@@ -1866,226 +1866,226 @@ export const modules = {
                   default:
                     return null
                 }
-              }(null !== (aK = rK.mode) && void 0 !== aK ? aK : null);
-            HK(QK && WK && UK, "argument-error"), this.apiKey = QK, this.operation = UK, this.code = WK, this.continueUrl = null !== (AK = rK.continueUrl) && void 0 !== AK ? AK : null, this.languageCode = null !== (XK = rK.languageCode) && void 0 !== XK ? XK : null, this.tenantId = null !== (VK = rK.tenantId) && void 0 !== VK ? VK : null
+              }(null !== (Kw = Ww.mode) && void 0 !== Kw ? Kw : null);
+            fw(Sw && Cw && Hw, "argument-error"), this.apiKey = Sw, this.operation = Hw, this.code = Cw, this.continueUrl = null !== (ow = Ww.continueUrl) && void 0 !== ow ? ow : null, this.languageCode = null !== (vw = Ww.languageCode) && void 0 !== vw ? vw : null, this.tenantId = null !== (Ow = Ww.tenantId) && void 0 !== Ow ? Ow : null
           }
-          static parseLink(KK) {
-            const wK = function(KK) {
-              const wK = (0, pK.gb)((0, pK.C)(KK)).link,
-                iK = wK ? (0, pK.gb)((0, pK.C)(wK)).deep_link_id : null,
-                aK = (0, pK.gb)((0, pK.C)(KK)).deep_link_id;
-              return (aK ? (0, pK.gb)((0, pK.C)(aK)).link : null) || aK || iK || wK || KK
-            }(KK);
+          static parseLink(ww) {
+            const dw = function(ww) {
+              const dw = (0, sw.cb)((0, sw.D)(ww)).link,
+                xw = dw ? (0, sw.cb)((0, sw.D)(dw)).deep_link_id : null,
+                Kw = (0, sw.cb)((0, sw.D)(ww)).deep_link_id;
+              return (Kw ? (0, sw.cb)((0, sw.D)(Kw)).link : null) || Kw || xw || dw || ww
+            }(ww);
             try {
-              return new nw(wK)
-            } catch (iK) {
+              return new wx(dw)
+            } catch (xw) {
               return null
             }
           }
         }
 
-        function Bw(KK) {
-          return nw.parseLink(KK)
+        function dx(ww) {
+          return wx.parseLink(ww)
         }
-        class Ki {
+        class xx {
           constructor() {
-            this.providerId = Ki.PROVIDER_ID
+            this.providerId = xx.PROVIDER_ID
           }
-          static credential(KK, wK) {
-            return Tw._fromEmailAndPassword(KK, wK)
+          static credential(ww, dw) {
+            return Zd._fromEmailAndPassword(ww, dw)
           }
-          static credentialWithLink(KK, wK) {
-            const iK = nw.parseLink(wK);
-            return HK(iK, "argument-error"), Tw._fromEmailAndCode(KK, iK.code, iK.tenantId)
+          static credentialWithLink(ww, dw) {
+            const xw = wx.parseLink(dw);
+            return fw(xw, "argument-error"), Zd._fromEmailAndCode(ww, xw.code, xw.tenantId)
           }
         }
-        Ki.PROVIDER_ID = "password", Ki.EMAIL_PASSWORD_SIGN_IN_METHOD = "password", Ki.EMAIL_LINK_SIGN_IN_METHOD = "emailLink";
-        class wi {
-          constructor(KK) {
-            this.providerId = KK, this.defaultLanguageCode = null, this.customParameters = {}
+        xx.PROVIDER_ID = "password", xx.EMAIL_PASSWORD_SIGN_IN_METHOD = "password", xx.EMAIL_LINK_SIGN_IN_METHOD = "emailLink";
+        class sx {
+          constructor(ww) {
+            this.providerId = ww, this.defaultLanguageCode = null, this.customParameters = {}
           }
-          setDefaultLanguage(KK) {
-            this.defaultLanguageCode = KK
+          setDefaultLanguage(ww) {
+            this.defaultLanguageCode = ww
           }
-          setCustomParameters(KK) {
-            return this.customParameters = KK, this
+          setCustomParameters(ww) {
+            return this.customParameters = ww, this
           }
           getCustomParameters() {
             return this.customParameters
           }
         }
-        class ii extends wi {
+        class Kx extends sx {
           constructor() {
             super(...arguments), this.scopes = []
           }
-          addScope(KK) {
-            return this.scopes.includes(KK) || this.scopes.push(KK), this
+          addScope(ww) {
+            return this.scopes.includes(ww) || this.scopes.push(ww), this
           }
           getScopes() {
             return [...this.scopes]
           }
         }
-        class ai extends ii {
-          static credentialFromJSON(KK) {
-            const wK = "string" === typeof KK ? JSON.parse(KK) : KK;
-            return HK("providerId" in wK && "signInMethod" in wK, "argument-error"), Ew._fromParams(wK)
+        class ox extends Kx {
+          static credentialFromJSON(ww) {
+            const dw = "string" === typeof ww ? JSON.parse(ww) : ww;
+            return fw("providerId" in dw && "signInMethod" in dw, "argument-error"), Bd._fromParams(dw)
           }
-          credential(KK) {
-            return this._credential(Object.assign(Object.assign({}, KK), {
-              nonce: KK.rawNonce
+          credential(ww) {
+            return this._credential(Object.assign(Object.assign({}, ww), {
+              nonce: ww.rawNonce
             }))
           }
-          _credential(KK) {
-            return HK(KK.idToken || KK.accessToken, "argument-error"), Ew._fromParams(Object.assign(Object.assign({}, KK), {
+          _credential(ww) {
+            return fw(ww.idToken || ww.accessToken, "argument-error"), Bd._fromParams(Object.assign(Object.assign({}, ww), {
               providerId: this.providerId,
               signInMethod: this.providerId
             }))
           }
-          static credentialFromResult(KK) {
-            return ai.oauthCredentialFromTaggedObject(KK)
+          static credentialFromResult(ww) {
+            return ox.oauthCredentialFromTaggedObject(ww)
           }
-          static credentialFromError(KK) {
-            return ai.oauthCredentialFromTaggedObject(KK.customData || {})
+          static credentialFromError(ww) {
+            return ox.oauthCredentialFromTaggedObject(ww.customData || {})
           }
-          static oauthCredentialFromTaggedObject(KK) {
+          static oauthCredentialFromTaggedObject(ww) {
             let {
-              _tokenResponse: wK
-            } = KK;
-            if (!wK) return null;
+              _tokenResponse: dw
+            } = ww;
+            if (!dw) return null;
             const {
-              oauthIdToken: iK,
-              oauthAccessToken: pK,
-              oauthTokenSecret: aK,
-              pendingToken: AK,
-              nonce: XK,
-              providerId: VK
-            } = wK;
-            if (!pK && !aK && !iK && !AK) return null;
-            if (!VK) return null;
+              oauthIdToken: xw,
+              oauthAccessToken: sw,
+              oauthTokenSecret: Kw,
+              pendingToken: ow,
+              nonce: vw,
+              providerId: Ow
+            } = dw;
+            if (!sw && !Kw && !xw && !ow) return null;
+            if (!Ow) return null;
             try {
-              return new ai(VK)._credential({
-                idToken: iK,
-                accessToken: pK,
-                nonce: XK,
-                pendingToken: AK
+              return new ox(Ow)._credential({
+                idToken: xw,
+                accessToken: sw,
+                nonce: vw,
+                pendingToken: ow
               })
-            } catch (rK) {
+            } catch (Ww) {
               return null
             }
           }
         }
-        class Ai extends ii {
+        class vx extends Kx {
           constructor() {
             super("facebook.com")
           }
-          static credential(KK) {
-            return Ew._fromParams({
-              providerId: Ai.PROVIDER_ID,
-              signInMethod: Ai.FACEBOOK_SIGN_IN_METHOD,
-              accessToken: KK
+          static credential(ww) {
+            return Bd._fromParams({
+              providerId: vx.PROVIDER_ID,
+              signInMethod: vx.FACEBOOK_SIGN_IN_METHOD,
+              accessToken: ww
             })
           }
-          static credentialFromResult(KK) {
-            return Ai.credentialFromTaggedObject(KK)
+          static credentialFromResult(ww) {
+            return vx.credentialFromTaggedObject(ww)
           }
-          static credentialFromError(KK) {
-            return Ai.credentialFromTaggedObject(KK.customData || {})
+          static credentialFromError(ww) {
+            return vx.credentialFromTaggedObject(ww.customData || {})
           }
-          static credentialFromTaggedObject(KK) {
+          static credentialFromTaggedObject(ww) {
             let {
-              _tokenResponse: wK
-            } = KK;
-            if (!wK || !("oauthAccessToken" in wK)) return null;
-            if (!wK.oauthAccessToken) return null;
+              _tokenResponse: dw
+            } = ww;
+            if (!dw || !("oauthAccessToken" in dw)) return null;
+            if (!dw.oauthAccessToken) return null;
             try {
-              return Ai.credential(wK.oauthAccessToken)
-            } catch (iK) {
+              return vx.credential(dw.oauthAccessToken)
+            } catch (xw) {
               return null
             }
           }
         }
-        Ai.FACEBOOK_SIGN_IN_METHOD = "facebook.com", Ai.PROVIDER_ID = "facebook.com";
-        class Xi extends ii {
+        vx.FACEBOOK_SIGN_IN_METHOD = "facebook.com", vx.PROVIDER_ID = "facebook.com";
+        class Ox extends Kx {
           constructor() {
             super("google.com"), this.addScope("profile")
           }
-          static credential(KK, wK) {
-            return Ew._fromParams({
-              providerId: Xi.PROVIDER_ID,
-              signInMethod: Xi.GOOGLE_SIGN_IN_METHOD,
-              idToken: KK,
-              accessToken: wK
+          static credential(ww, dw) {
+            return Bd._fromParams({
+              providerId: Ox.PROVIDER_ID,
+              signInMethod: Ox.GOOGLE_SIGN_IN_METHOD,
+              idToken: ww,
+              accessToken: dw
             })
           }
-          static credentialFromResult(KK) {
-            return Xi.credentialFromTaggedObject(KK)
+          static credentialFromResult(ww) {
+            return Ox.credentialFromTaggedObject(ww)
           }
-          static credentialFromError(KK) {
-            return Xi.credentialFromTaggedObject(KK.customData || {})
+          static credentialFromError(ww) {
+            return Ox.credentialFromTaggedObject(ww.customData || {})
           }
-          static credentialFromTaggedObject(KK) {
+          static credentialFromTaggedObject(ww) {
             let {
-              _tokenResponse: wK
-            } = KK;
-            if (!wK) return null;
+              _tokenResponse: dw
+            } = ww;
+            if (!dw) return null;
             const {
-              oauthIdToken: iK,
-              oauthAccessToken: pK
-            } = wK;
-            if (!iK && !pK) return null;
+              oauthIdToken: xw,
+              oauthAccessToken: sw
+            } = dw;
+            if (!xw && !sw) return null;
             try {
-              return Xi.credential(iK, pK)
-            } catch (aK) {
+              return Ox.credential(xw, sw)
+            } catch (Kw) {
               return null
             }
           }
         }
-        Xi.GOOGLE_SIGN_IN_METHOD = "google.com", Xi.PROVIDER_ID = "google.com";
-        class Vi extends ii {
+        Ox.GOOGLE_SIGN_IN_METHOD = "google.com", Ox.PROVIDER_ID = "google.com";
+        class Wx extends Kx {
           constructor() {
             super("github.com")
           }
-          static credential(KK) {
-            return Ew._fromParams({
-              providerId: Vi.PROVIDER_ID,
-              signInMethod: Vi.GITHUB_SIGN_IN_METHOD,
-              accessToken: KK
+          static credential(ww) {
+            return Bd._fromParams({
+              providerId: Wx.PROVIDER_ID,
+              signInMethod: Wx.GITHUB_SIGN_IN_METHOD,
+              accessToken: ww
             })
           }
-          static credentialFromResult(KK) {
-            return Vi.credentialFromTaggedObject(KK)
+          static credentialFromResult(ww) {
+            return Wx.credentialFromTaggedObject(ww)
           }
-          static credentialFromError(KK) {
-            return Vi.credentialFromTaggedObject(KK.customData || {})
+          static credentialFromError(ww) {
+            return Wx.credentialFromTaggedObject(ww.customData || {})
           }
-          static credentialFromTaggedObject(KK) {
+          static credentialFromTaggedObject(ww) {
             let {
-              _tokenResponse: wK
-            } = KK;
-            if (!wK || !("oauthAccessToken" in wK)) return null;
-            if (!wK.oauthAccessToken) return null;
+              _tokenResponse: dw
+            } = ww;
+            if (!dw || !("oauthAccessToken" in dw)) return null;
+            if (!dw.oauthAccessToken) return null;
             try {
-              return Vi.credential(wK.oauthAccessToken)
-            } catch (iK) {
+              return Wx.credential(dw.oauthAccessToken)
+            } catch (xw) {
               return null
             }
           }
         }
-        Vi.GITHUB_SIGN_IN_METHOD = "github.com", Vi.PROVIDER_ID = "github.com";
-        class ri extends Fw {
-          constructor(KK, wK) {
-            super(KK, KK), this.pendingToken = wK
+        Wx.GITHUB_SIGN_IN_METHOD = "github.com", Wx.PROVIDER_ID = "github.com";
+        class Sx extends kd {
+          constructor(ww, dw) {
+            super(ww, ww), this.pendingToken = dw
           }
-          _getIdTokenResponse(KK) {
-            return Gw(KK, this.buildRequest())
+          _getIdTokenResponse(ww) {
+            return Xd(ww, this.buildRequest())
           }
-          _linkToIdToken(KK, wK) {
-            const iK = this.buildRequest();
-            return iK.idToken = wK, Gw(KK, iK)
+          _linkToIdToken(ww, dw) {
+            const xw = this.buildRequest();
+            return xw.idToken = dw, Xd(ww, xw)
           }
-          _getReauthenticationResolver(KK) {
-            const wK = this.buildRequest();
-            return wK.autoCreate = !1, Gw(KK, wK)
+          _getReauthenticationResolver(ww) {
+            const dw = this.buildRequest();
+            return dw.autoCreate = !1, Xd(ww, dw)
           }
           toJSON() {
             return {
@@ -2094,17 +2094,17 @@ export const modules = {
               pendingToken: this.pendingToken
             }
           }
-          static fromJSON(KK) {
-            const wK = "string" === typeof KK ? JSON.parse(KK) : KK,
+          static fromJSON(ww) {
+            const dw = "string" === typeof ww ? JSON.parse(ww) : ww,
               {
-                providerId: iK,
-                signInMethod: pK,
-                pendingToken: aK
-              } = wK;
-            return iK && pK && aK && iK === pK ? new ri(iK, aK) : null
+                providerId: xw,
+                signInMethod: sw,
+                pendingToken: Kw
+              } = dw;
+            return xw && sw && Kw && xw === sw ? new Sx(xw, Kw) : null
           }
-          static _create(KK, wK) {
-            return new ri(KK, wK)
+          static _create(ww, dw) {
+            return new Sx(ww, dw)
           }
           buildRequest() {
             return {
@@ -2114,753 +2114,753 @@ export const modules = {
             }
           }
         }
-        class Qi extends wi {
-          constructor(KK) {
-            HK(KK.startsWith("saml."), "argument-error"), super(KK)
+        class Cx extends sx {
+          constructor(ww) {
+            fw(ww.startsWith("saml."), "argument-error"), super(ww)
           }
-          static credentialFromResult(KK) {
-            return Qi.samlCredentialFromTaggedObject(KK)
+          static credentialFromResult(ww) {
+            return Cx.samlCredentialFromTaggedObject(ww)
           }
-          static credentialFromError(KK) {
-            return Qi.samlCredentialFromTaggedObject(KK.customData || {})
+          static credentialFromError(ww) {
+            return Cx.samlCredentialFromTaggedObject(ww.customData || {})
           }
-          static credentialFromJSON(KK) {
-            const wK = ri.fromJSON(KK);
-            return HK(wK, "argument-error"), wK
+          static credentialFromJSON(ww) {
+            const dw = Sx.fromJSON(ww);
+            return fw(dw, "argument-error"), dw
           }
-          static samlCredentialFromTaggedObject(KK) {
+          static samlCredentialFromTaggedObject(ww) {
             let {
-              _tokenResponse: wK
-            } = KK;
-            if (!wK) return null;
+              _tokenResponse: dw
+            } = ww;
+            if (!dw) return null;
             const {
-              pendingToken: iK,
-              providerId: pK
-            } = wK;
-            if (!iK || !pK) return null;
+              pendingToken: xw,
+              providerId: sw
+            } = dw;
+            if (!xw || !sw) return null;
             try {
-              return ri._create(pK, iK)
-            } catch (aK) {
+              return Sx._create(sw, xw)
+            } catch (Kw) {
               return null
             }
           }
         }
-        class Wi extends ii {
+        class Hx extends Kx {
           constructor() {
             super("twitter.com")
           }
-          static credential(KK, wK) {
-            return Ew._fromParams({
-              providerId: Wi.PROVIDER_ID,
-              signInMethod: Wi.TWITTER_SIGN_IN_METHOD,
-              oauthToken: KK,
-              oauthTokenSecret: wK
+          static credential(ww, dw) {
+            return Bd._fromParams({
+              providerId: Hx.PROVIDER_ID,
+              signInMethod: Hx.TWITTER_SIGN_IN_METHOD,
+              oauthToken: ww,
+              oauthTokenSecret: dw
             })
           }
-          static credentialFromResult(KK) {
-            return Wi.credentialFromTaggedObject(KK)
+          static credentialFromResult(ww) {
+            return Hx.credentialFromTaggedObject(ww)
           }
-          static credentialFromError(KK) {
-            return Wi.credentialFromTaggedObject(KK.customData || {})
+          static credentialFromError(ww) {
+            return Hx.credentialFromTaggedObject(ww.customData || {})
           }
-          static credentialFromTaggedObject(KK) {
+          static credentialFromTaggedObject(ww) {
             let {
-              _tokenResponse: wK
-            } = KK;
-            if (!wK) return null;
+              _tokenResponse: dw
+            } = ww;
+            if (!dw) return null;
             const {
-              oauthAccessToken: iK,
-              oauthTokenSecret: pK
-            } = wK;
-            if (!iK || !pK) return null;
+              oauthAccessToken: xw,
+              oauthTokenSecret: sw
+            } = dw;
+            if (!xw || !sw) return null;
             try {
-              return Wi.credential(iK, pK)
-            } catch (aK) {
+              return Hx.credential(xw, sw)
+            } catch (Kw) {
               return null
             }
           }
         }
-        async function Ui(KK, wK) {
-          return ZK(KK, "POST", "/v1/accounts:signUp", eK(KK, wK))
+        async function bx(ww, dw) {
+          return kw(ww, "POST", "/v1/accounts:signUp", uw(ww, dw))
         }
-        Wi.TWITTER_SIGN_IN_METHOD = "twitter.com", Wi.PROVIDER_ID = "twitter.com";
-        class vi {
-          constructor(KK) {
-            this.user = KK.user, this.providerId = KK.providerId, this._tokenResponse = KK._tokenResponse, this.operationType = KK.operationType
+        Hx.TWITTER_SIGN_IN_METHOD = "twitter.com", Hx.PROVIDER_ID = "twitter.com";
+        class mx {
+          constructor(ww) {
+            this.user = ww.user, this.providerId = ww.providerId, this._tokenResponse = ww._tokenResponse, this.operationType = ww.operationType
           }
-          static async _fromIdTokenResponse(KK, wK, iK) {
-            let pK = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-            const aK = await pw._fromIdTokenResponse(KK, iK, pK),
-              AK = si(iK);
-            return new vi({
-              user: aK,
-              providerId: AK,
-              _tokenResponse: iK,
-              operationType: wK
+          static async _fromIdTokenResponse(ww, dw, xw) {
+            let sw = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+            const Kw = await Kd._fromIdTokenResponse(ww, xw, sw),
+              ow = Dx(xw);
+            return new mx({
+              user: Kw,
+              providerId: ow,
+              _tokenResponse: xw,
+              operationType: dw
             })
           }
-          static async _forOperation(KK, wK, iK) {
-            await KK._updateTokensIfNecessary(iK, !0);
-            const pK = si(iK);
-            return new vi({
-              user: KK,
-              providerId: pK,
-              _tokenResponse: iK,
-              operationType: wK
+          static async _forOperation(ww, dw, xw) {
+            await ww._updateTokensIfNecessary(xw, !0);
+            const sw = Dx(xw);
+            return new mx({
+              user: ww,
+              providerId: sw,
+              _tokenResponse: xw,
+              operationType: dw
             })
           }
         }
 
-        function si(KK) {
-          return KK.providerId ? KK.providerId : "phoneNumber" in KK ? "phone" : null
+        function Dx(ww) {
+          return ww.providerId ? ww.providerId : "phoneNumber" in ww ? "phone" : null
         }
-        async function ji(KK) {
-          var wK;
-          const iK = Mw(KK);
-          if (await iK._initializationPromise, null === (wK = iK.currentUser) || void 0 === wK ? void 0 : wK.isAnonymous) return new vi({
-            user: iK.currentUser,
+        async function Yx(ww) {
+          var dw;
+          const xw = jd(ww);
+          if (await xw._initializationPromise, null === (dw = xw.currentUser) || void 0 === dw ? void 0 : dw.isAnonymous) return new mx({
+            user: xw.currentUser,
             providerId: null,
             operationType: "signIn"
           });
-          const pK = await Ui(iK, {
+          const sw = await bx(xw, {
               returnSecureToken: !0
             }),
-            aK = await vi._fromIdTokenResponse(iK, "signIn", pK, !0);
-          return await iK._updateCurrentUser(aK.user), aK
+            Kw = await mx._fromIdTokenResponse(xw, "signIn", sw, !0);
+          return await xw._updateCurrentUser(Kw.user), Kw
         }
-        class ti extends pK.j {
-          constructor(KK, wK, iK, pK) {
-            var aK;
-            super(wK.code, wK.message), this.operationType = iK, this.user = pK, Object.setPrototypeOf(this, ti.prototype), this.customData = {
-              appName: KK.name,
-              tenantId: null !== (aK = KK.tenantId) && void 0 !== aK ? aK : void 0,
-              _serverResponse: wK.customData._serverResponse,
-              operationType: iK
+        class tx extends sw.k {
+          constructor(ww, dw, xw, sw) {
+            var Kw;
+            super(dw.code, dw.message), this.operationType = xw, this.user = sw, Object.setPrototypeOf(this, tx.prototype), this.customData = {
+              appName: ww.name,
+              tenantId: null !== (Kw = ww.tenantId) && void 0 !== Kw ? Kw : void 0,
+              _serverResponse: dw.customData._serverResponse,
+              operationType: xw
             }
           }
-          static _fromErrorAndOperation(KK, wK, iK, pK) {
-            return new ti(KK, wK, iK, pK)
+          static _fromErrorAndOperation(ww, dw, xw, sw) {
+            return new tx(ww, dw, xw, sw)
           }
         }
 
-        function Ri(KK, wK, iK, pK) {
-          return ("reauthenticate" === wK ? iK._getReauthenticationResolver(KK) : iK._getIdTokenResponse(KK)).catch((iK => {
-            if ("auth/multi-factor-auth-required" === iK.code) throw ti._fromErrorAndOperation(KK, iK, wK, pK);
-            throw iK
+        function cx(ww, dw, xw, sw) {
+          return ("reauthenticate" === dw ? xw._getReauthenticationResolver(ww) : xw._getIdTokenResponse(ww)).catch((xw => {
+            if ("auth/multi-factor-auth-required" === xw.code) throw tx._fromErrorAndOperation(ww, xw, dw, sw);
+            throw xw
           }))
         }
 
-        function ci(KK) {
-          return new Set(KK.map((KK => {
+        function Mx(ww) {
+          return new Set(ww.map((ww => {
             let {
-              providerId: wK
-            } = KK;
-            return wK
-          })).filter((KK => !!KK)))
+              providerId: dw
+            } = ww;
+            return dw
+          })).filter((ww => !!ww)))
         }
-        async function Pi(KK, wK) {
-          const iK = (0, pK.N)(KK);
-          await Yi(!0, iK, wK);
+        async function nx(ww, dw) {
+          const xw = (0, sw.N)(ww);
+          await Ix(!0, xw, dw);
           const {
-            providerUserInfo: aK
-          } = await async function(KK, wK) {
-            return oK(KK, "POST", "/v1/accounts:update", wK)
-          }(iK.auth, {
-            idToken: await iK.getIdToken(),
-            deleteProvider: [wK]
-          }), AK = ci(aK || []);
-          return iK.providerData = iK.providerData.filter((KK => AK.has(KK.providerId))), AK.has("phone") || (iK.phoneNumber = null), await iK.auth._persistUserIfCurrent(iK), iK
+            providerUserInfo: Kw
+          } = await async function(ww, dw) {
+            return rw(ww, "POST", "/v1/accounts:update", dw)
+          }(xw.auth, {
+            idToken: await xw.getIdToken(),
+            deleteProvider: [dw]
+          }), ow = Mx(Kw || []);
+          return xw.providerData = xw.providerData.filter((ww => ow.has(ww.providerId))), ow.has("phone") || (xw.phoneNumber = null), await xw.auth._persistUserIfCurrent(xw), xw
         }
-        async function ui(KK, wK) {
-          let iK = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-          const pK = await kK(KK, wK._linkToIdToken(KK.auth, await KK.getIdToken()), iK);
-          return vi._forOperation(KK, "link", pK)
+        async function Vx(ww, dw) {
+          let xw = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+          const sw = await Bw(ww, dw._linkToIdToken(ww.auth, await ww.getIdToken()), xw);
+          return mx._forOperation(ww, "link", sw)
         }
-        async function Yi(KK, wK, iK) {
-          await BK(wK);
-          const pK = !1 === KK ? "provider-already-linked" : "no-such-provider";
-          HK(ci(wK.providerData).has(iK) === KK, wK.auth, pK)
+        async function Ix(ww, dw, xw) {
+          await wd(dw);
+          const sw = !1 === ww ? "provider-already-linked" : "no-such-provider";
+          fw(Mx(dw.providerData).has(xw) === ww, dw.auth, sw)
         }
-        async function qi(KK, wK) {
-          let iK = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        async function Nx(ww, dw) {
+          let xw = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
           const {
-            auth: pK
-          } = KK, aK = "reauthenticate";
+            auth: sw
+          } = ww, Kw = "reauthenticate";
           try {
-            const AK = await kK(KK, Ri(pK, aK, wK, KK), iK);
-            HK(AK.idToken, pK, "internal-error");
-            const XK = EK(AK.idToken);
-            HK(XK, pK, "internal-error");
+            const ow = await Bw(ww, cx(sw, Kw, dw, ww), xw);
+            fw(ow.idToken, sw, "internal-error");
+            const vw = Xw(ow.idToken);
+            fw(vw, sw, "internal-error");
             const {
-              sub: VK
-            } = XK;
-            return HK(KK.uid === VK, pK, "user-mismatch"), vi._forOperation(KK, aK, AK)
-          } catch (AK) {
-            throw "auth/user-not-found" === (null === AK || void 0 === AK ? void 0 : AK.code) && YK(pK, "user-mismatch"), AK
+              sub: Ow
+            } = vw;
+            return fw(ww.uid === Ow, sw, "user-mismatch"), mx._forOperation(ww, Kw, ow)
+          } catch (ow) {
+            throw "auth/user-not-found" === (null === ow || void 0 === ow ? void 0 : ow.code) && Iw(sw, "user-mismatch"), ow
           }
         }
-        async function gi(KK, wK) {
-          let iK = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-          const pK = "signIn",
-            aK = await Ri(KK, pK, wK),
-            AK = await vi._fromIdTokenResponse(KK, pK, aK);
-          return iK || await KK._updateCurrentUser(AK.user), AK
+        async function Px(ww, dw) {
+          let xw = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+          const sw = "signIn",
+            Kw = await cx(ww, sw, dw),
+            ow = await mx._fromIdTokenResponse(ww, sw, Kw);
+          return xw || await ww._updateCurrentUser(ow.user), ow
         }
-        async function Ii(KK, wK) {
-          return gi(Mw(KK), wK)
+        async function yx(ww, dw) {
+          return Px(jd(ww), dw)
         }
-        async function Li(KK, wK) {
-          const iK = (0, pK.N)(KK);
-          return await Yi(!1, iK, wK.providerId), ui(iK, wK)
+        async function Ex(ww, dw) {
+          const xw = (0, sw.N)(ww);
+          return await Ix(!1, xw, dw.providerId), Vx(xw, dw)
         }
-        async function Hi(KK, wK) {
-          return qi((0, pK.N)(KK), wK)
+        async function fx(ww, dw) {
+          return Nx((0, sw.N)(ww), dw)
         }
-        async function Ni(KK, wK) {
-          const iK = Mw(KK),
-            pK = await async function(KK, wK) {
-              return ZK(KK, "POST", "/v1/accounts:signInWithCustomToken", eK(KK, wK))
-            }(iK, {
-              token: wK,
+        async function Jx(ww, dw) {
+          const xw = jd(ww),
+            sw = await async function(ww, dw) {
+              return kw(ww, "POST", "/v1/accounts:signInWithCustomToken", uw(ww, dw))
+            }(xw, {
+              token: dw,
               returnSecureToken: !0
-            }), aK = await vi._fromIdTokenResponse(iK, "signIn", pK);
-          return await iK._updateCurrentUser(aK.user), aK
+            }), Kw = await mx._fromIdTokenResponse(xw, "signIn", sw);
+          return await xw._updateCurrentUser(Kw.user), Kw
         }
-        class bi {
-          constructor(KK, wK) {
-            this.factorId = KK, this.uid = wK.mfaEnrollmentId, this.enrollmentTime = new Date(wK.enrolledAt).toUTCString(), this.displayName = wK.displayName
+        class px {
+          constructor(ww, dw) {
+            this.factorId = ww, this.uid = dw.mfaEnrollmentId, this.enrollmentTime = new Date(dw.enrolledAt).toUTCString(), this.displayName = dw.displayName
           }
-          static _fromServerResponse(KK, wK) {
-            return "phoneInfo" in wK ? Ci._fromServerResponse(KK, wK) : "totpInfo" in wK ? Di._fromServerResponse(KK, wK) : YK(KK, "internal-error")
-          }
-        }
-        class Ci extends bi {
-          constructor(KK) {
-            super("phone", KK), this.phoneNumber = KK.phoneInfo
-          }
-          static _fromServerResponse(KK, wK) {
-            return new Ci(wK)
+          static _fromServerResponse(ww, dw) {
+            return "phoneInfo" in dw ? Tx._fromServerResponse(ww, dw) : "totpInfo" in dw ? Ux._fromServerResponse(ww, dw) : Iw(ww, "internal-error")
           }
         }
-        class Di extends bi {
-          constructor(KK) {
-            super("totp", KK)
+        class Tx extends px {
+          constructor(ww) {
+            super("phone", ww), this.phoneNumber = ww.phoneInfo
           }
-          static _fromServerResponse(KK, wK) {
-            return new Di(wK)
+          static _fromServerResponse(ww, dw) {
+            return new Tx(dw)
+          }
+        }
+        class Ux extends px {
+          constructor(ww) {
+            super("totp", ww)
+          }
+          static _fromServerResponse(ww, dw) {
+            return new Ux(dw)
           }
         }
 
-        function Ji(KK, wK, iK) {
-          var pK;
-          HK((null === (pK = iK.url) || void 0 === pK ? void 0 : pK.length) > 0, KK, "invalid-continue-uri"), HK("undefined" === typeof iK.dynamicLinkDomain || iK.dynamicLinkDomain.length > 0, KK, "invalid-dynamic-link-domain"), wK.continueUrl = iK.url, wK.dynamicLinkDomain = iK.dynamicLinkDomain, wK.canHandleCodeInApp = iK.handleCodeInApp, iK.iOS && (HK(iK.iOS.bundleId.length > 0, KK, "missing-ios-bundle-id"), wK.iOSBundleId = iK.iOS.bundleId), iK.android && (HK(iK.android.packageName.length > 0, KK, "missing-android-pkg-name"), wK.androidInstallApp = iK.android.installApp, wK.androidMinimumVersionCode = iK.android.minimumVersion, wK.androidPackageName = iK.android.packageName)
+        function ix(ww, dw, xw) {
+          var sw;
+          fw((null === (sw = xw.url) || void 0 === sw ? void 0 : sw.length) > 0, ww, "invalid-continue-uri"), fw("undefined" === typeof xw.dynamicLinkDomain || xw.dynamicLinkDomain.length > 0, ww, "invalid-dynamic-link-domain"), dw.continueUrl = xw.url, dw.dynamicLinkDomain = xw.dynamicLinkDomain, dw.canHandleCodeInApp = xw.handleCodeInApp, xw.iOS && (fw(xw.iOS.bundleId.length > 0, ww, "missing-ios-bundle-id"), dw.iOSBundleId = xw.iOS.bundleId), xw.android && (fw(xw.android.packageName.length > 0, ww, "missing-android-pkg-name"), dw.androidInstallApp = xw.android.installApp, dw.androidMinimumVersionCode = xw.android.minimumVersion, dw.androidPackageName = xw.android.packageName)
         }
-        async function Mi(KK, wK, iK) {
-          var pK;
-          const aK = Mw(KK),
-            AK = {
+        async function ax(ww, dw, xw) {
+          var sw;
+          const Kw = jd(ww),
+            ow = {
               requestType: "PASSWORD_RESET",
-              email: wK,
+              email: dw,
               clientType: "CLIENT_TYPE_WEB"
             };
-          if (null === (pK = aK._getRecaptchaConfig()) || void 0 === pK ? void 0 : pK.emailPasswordEnabled) {
-            const KK = await Cw(aK, AK, "getOobCode", !0);
-            iK && Ji(aK, KK, iK), await Sw(aK, KK)
-          } else iK && Ji(aK, AK, iK), await Sw(aK, AK).catch((async KK => {
-            if ("auth/missing-recaptcha-token" !== KK.code) return Promise.reject(KK);
+          if (null === (sw = Kw._getRecaptchaConfig()) || void 0 === sw ? void 0 : sw.emailPasswordEnabled) {
+            const ww = await Td(Kw, ow, "getOobCode", !0);
+            xw && ix(Kw, ww, xw), await Gd(Kw, ww)
+          } else xw && ix(Kw, ow, xw), await Gd(Kw, ow).catch((async ww => {
+            if ("auth/missing-recaptcha-token" !== ww.code) return Promise.reject(ww);
             {
               console.log("Password resets are protected by reCAPTCHA for this project. Automatically triggering the reCAPTCHA flow and restarting the password reset flow.");
-              const KK = await Cw(aK, AK, "getOobCode", !0);
-              iK && Ji(aK, KK, iK), await Sw(aK, KK)
+              const ww = await Td(Kw, ow, "getOobCode", !0);
+              xw && ix(Kw, ww, xw), await Gd(Kw, ww)
             }
           }))
         }
-        async function Oi(KK, wK, iK) {
-          await Zw((0, pK.N)(KK), {
-            oobCode: wK,
-            newPassword: iK
+        async function Ax(ww, dw, xw) {
+          await Qd((0, sw.N)(ww), {
+            oobCode: dw,
+            newPassword: xw
           })
         }
-        async function di(KK, wK) {
-          await async function(KK, wK) {
-            return oK(KK, "POST", "/v1/accounts:update", eK(KK, wK))
-          }((0, pK.N)(KK), {
-            oobCode: wK
+        async function jx(ww, dw) {
+          await async function(ww, dw) {
+            return rw(ww, "POST", "/v1/accounts:update", uw(ww, dw))
+          }((0, sw.N)(ww), {
+            oobCode: dw
           })
         }
-        async function fi(KK, wK) {
-          const iK = (0, pK.N)(KK),
-            aK = await Zw(iK, {
-              oobCode: wK
+        async function hx(ww, dw) {
+          const xw = (0, sw.N)(ww),
+            Kw = await Qd(xw, {
+              oobCode: dw
             }),
-            AK = aK.requestType;
-          switch (HK(AK, iK, "internal-error"), AK) {
+            ow = Kw.requestType;
+          switch (fw(ow, xw, "internal-error"), ow) {
             case "EMAIL_SIGNIN":
               break;
             case "VERIFY_AND_CHANGE_EMAIL":
-              HK(aK.newEmail, iK, "internal-error");
+              fw(Kw.newEmail, xw, "internal-error");
               break;
             case "REVERT_SECOND_FACTOR_ADDITION":
-              HK(aK.mfaInfo, iK, "internal-error");
+              fw(Kw.mfaInfo, xw, "internal-error");
             default:
-              HK(aK.email, iK, "internal-error")
+              fw(Kw.email, xw, "internal-error")
           }
-          let XK = null;
-          return aK.mfaInfo && (XK = bi._fromServerResponse(Mw(iK), aK.mfaInfo)), {
+          let vw = null;
+          return Kw.mfaInfo && (vw = px._fromServerResponse(jd(xw), Kw.mfaInfo)), {
             data: {
-              email: ("VERIFY_AND_CHANGE_EMAIL" === aK.requestType ? aK.newEmail : aK.email) || null,
-              previousEmail: ("VERIFY_AND_CHANGE_EMAIL" === aK.requestType ? aK.email : aK.newEmail) || null,
-              multiFactorInfo: XK
+              email: ("VERIFY_AND_CHANGE_EMAIL" === Kw.requestType ? Kw.newEmail : Kw.email) || null,
+              previousEmail: ("VERIFY_AND_CHANGE_EMAIL" === Kw.requestType ? Kw.email : Kw.newEmail) || null,
+              multiFactorInfo: vw
             },
-            operation: AK
+            operation: ow
           }
         }
-        async function ei(KK, wK) {
+        async function qx(ww, dw) {
           const {
-            data: iK
-          } = await fi((0, pK.N)(KK), wK);
-          return iK.email
+            data: xw
+          } = await hx((0, sw.N)(ww), dw);
+          return xw.email
         }
-        async function oi(KK, wK, iK) {
-          var pK;
-          const aK = Mw(KK),
-            AK = {
+        async function ux(ww, dw, xw) {
+          var sw;
+          const Kw = jd(ww),
+            ow = {
               returnSecureToken: !0,
-              email: wK,
-              password: iK,
+              email: dw,
+              password: xw,
               clientType: "CLIENT_TYPE_WEB"
             };
-          let XK;
-          if (null === (pK = aK._getRecaptchaConfig()) || void 0 === pK ? void 0 : pK.emailPasswordEnabled) {
-            const KK = await Cw(aK, AK, "signUpPassword");
-            XK = Ui(aK, KK)
-          } else XK = Ui(aK, AK).catch((async KK => {
-            if ("auth/missing-recaptcha-token" === KK.code) {
+          let vw;
+          if (null === (sw = Kw._getRecaptchaConfig()) || void 0 === sw ? void 0 : sw.emailPasswordEnabled) {
+            const ww = await Td(Kw, ow, "signUpPassword");
+            vw = bx(Kw, ww)
+          } else vw = bx(Kw, ow).catch((async ww => {
+            if ("auth/missing-recaptcha-token" === ww.code) {
               console.log("Sign-up is protected by reCAPTCHA for this project. Automatically triggering the reCAPTCHA flow and restarting the sign-up flow.");
-              const KK = await Cw(aK, AK, "signUpPassword");
-              return Ui(aK, KK)
+              const ww = await Td(Kw, ow, "signUpPassword");
+              return bx(Kw, ww)
             }
-            return Promise.reject(KK)
+            return Promise.reject(ww)
           }));
-          const VK = await XK.catch((KK => Promise.reject(KK))),
-            rK = await vi._fromIdTokenResponse(aK, "signIn", VK);
-          return await aK._updateCurrentUser(rK.user), rK
+          const Ow = await vw.catch((ww => Promise.reject(ww))),
+            Ww = await mx._fromIdTokenResponse(Kw, "signIn", Ow);
+          return await Kw._updateCurrentUser(Ww.user), Ww
         }
 
-        function Fi(KK, wK, iK) {
-          return Ii((0, pK.N)(KK), Ki.credential(wK, iK))
+        function rx(ww, dw, xw) {
+          return yx((0, sw.N)(ww), xx.credential(dw, xw))
         }
-        async function Zi(KK, wK, iK) {
-          var pK;
-          const aK = Mw(KK),
-            AK = {
+        async function lx(ww, dw, xw) {
+          var sw;
+          const Kw = jd(ww),
+            ow = {
               requestType: "EMAIL_SIGNIN",
-              email: wK,
+              email: dw,
               clientType: "CLIENT_TYPE_WEB"
             };
 
-          function XK(KK, wK) {
-            HK(wK.handleCodeInApp, aK, "argument-error"), wK && Ji(aK, KK, wK)
+          function vw(ww, dw) {
+            fw(dw.handleCodeInApp, Kw, "argument-error"), dw && ix(Kw, ww, dw)
           }
-          if (null === (pK = aK._getRecaptchaConfig()) || void 0 === pK ? void 0 : pK.emailPasswordEnabled) {
-            const KK = await Cw(aK, AK, "getOobCode", !0);
-            XK(KK, iK), await mw(aK, KK)
-          } else XK(AK, iK), await mw(aK, AK).catch((async KK => {
-            if ("auth/missing-recaptcha-token" !== KK.code) return Promise.reject(KK);
+          if (null === (sw = Kw._getRecaptchaConfig()) || void 0 === sw ? void 0 : sw.emailPasswordEnabled) {
+            const ww = await Td(Kw, ow, "getOobCode", !0);
+            vw(ww, xw), await Fd(Kw, ww)
+          } else vw(ow, xw), await Fd(Kw, ow).catch((async ww => {
+            if ("auth/missing-recaptcha-token" !== ww.code) return Promise.reject(ww);
             {
               console.log("Email link sign-in is protected by reCAPTCHA for this project. Automatically triggering the reCAPTCHA flow and restarting the sign-in flow.");
-              const KK = await Cw(aK, AK, "getOobCode", !0);
-              XK(KK, iK), await mw(aK, KK)
+              const ww = await Td(Kw, ow, "getOobCode", !0);
+              vw(ww, xw), await Fd(Kw, ww)
             }
           }))
         }
 
-        function xi(KK, wK) {
-          const iK = nw.parseLink(wK);
-          return "EMAIL_SIGNIN" === (null === iK || void 0 === iK ? void 0 : iK.operation)
+        function kx(ww, dw) {
+          const xw = wx.parseLink(dw);
+          return "EMAIL_SIGNIN" === (null === xw || void 0 === xw ? void 0 : xw.operation)
         }
-        async function yi(KK, wK, iK) {
-          const aK = (0, pK.N)(KK),
-            AK = Ki.credentialWithLink(wK, iK || bK());
-          return HK(AK._tenantId === (aK.tenantId || null), aK, "tenant-id-mismatch"), Ii(aK, AK)
+        async function Qx(ww, dw, xw) {
+          const Kw = (0, sw.N)(ww),
+            ow = xx.credentialWithLink(dw, xw || Tw());
+          return fw(ow._tenantId === (Kw.tenantId || null), Kw, "tenant-id-mismatch"), yx(Kw, ow)
         }
-        async function zi(KK, wK) {
-          const iK = {
-              identifier: wK,
-              continueUri: CK() ? bK() : "http://localhost"
+        async function Rx(ww, dw) {
+          const xw = {
+              identifier: dw,
+              continueUri: Uw() ? Tw() : "http://localhost"
             },
             {
-              signinMethods: aK
-            } = await async function(KK, wK) {
-              return oK(KK, "POST", "/v1/accounts:createAuthUri", eK(KK, wK))
-            }((0, pK.N)(KK), iK);
-          return aK || []
+              signinMethods: Kw
+            } = await async function(ww, dw) {
+              return rw(ww, "POST", "/v1/accounts:createAuthUri", uw(ww, dw))
+            }((0, sw.N)(ww), xw);
+          return Kw || []
         }
-        async function Si(KK, wK) {
-          const iK = (0, pK.N)(KK),
-            aK = {
+        async function zx(ww, dw) {
+          const xw = (0, sw.N)(ww),
+            Kw = {
               requestType: "VERIFY_EMAIL",
-              idToken: await KK.getIdToken()
+              idToken: await ww.getIdToken()
             };
-          wK && Ji(iK.auth, aK, wK);
+          dw && ix(xw.auth, Kw, dw);
           const {
-            email: AK
-          } = await async function(KK, wK) {
-            return zw(KK, wK)
-          }(iK.auth, aK);
-          AK !== KK.email && await KK.reload()
+            email: ow
+          } = await async function(ww, dw) {
+            return ed(ww, dw)
+          }(xw.auth, Kw);
+          ow !== ww.email && await ww.reload()
         }
-        async function mi(KK, wK, iK) {
-          const aK = (0, pK.N)(KK),
-            AK = {
+        async function ex(ww, dw, xw) {
+          const Kw = (0, sw.N)(ww),
+            ow = {
               requestType: "VERIFY_AND_CHANGE_EMAIL",
-              idToken: await KK.getIdToken(),
-              newEmail: wK
+              idToken: await ww.getIdToken(),
+              newEmail: dw
             };
-          iK && Ji(aK.auth, AK, iK);
+          xw && ix(Kw.auth, ow, xw);
           const {
-            email: XK
-          } = await async function(KK, wK) {
-            return zw(KK, wK)
-          }(aK.auth, AK);
-          XK !== KK.email && await KK.reload()
+            email: vw
+          } = await async function(ww, dw) {
+            return ed(ww, dw)
+          }(Kw.auth, ow);
+          vw !== ww.email && await ww.reload()
         }
-        async function Ti(KK, wK) {
+        async function Gx(ww, dw) {
           let {
-            displayName: iK,
-            photoURL: aK
-          } = wK;
-          if (void 0 === iK && void 0 === aK) return;
-          const AK = (0, pK.N)(KK),
-            XK = {
-              idToken: await AK.getIdToken(),
-              displayName: iK,
-              photoUrl: aK,
+            displayName: xw,
+            photoURL: Kw
+          } = dw;
+          if (void 0 === xw && void 0 === Kw) return;
+          const ow = (0, sw.N)(ww),
+            vw = {
+              idToken: await ow.getIdToken(),
+              displayName: xw,
+              photoUrl: Kw,
               returnSecureToken: !0
             },
-            VK = await kK(AK, async function(KK, wK) {
-              return oK(KK, "POST", "/v1/accounts:update", wK)
-            }(AK.auth, XK));
-          AK.displayName = VK.displayName || null, AK.photoURL = VK.photoUrl || null;
-          const rK = AK.providerData.find((KK => {
+            Ow = await Bw(ow, async function(ww, dw) {
+              return rw(ww, "POST", "/v1/accounts:update", dw)
+            }(ow.auth, vw));
+          ow.displayName = Ow.displayName || null, ow.photoURL = Ow.photoUrl || null;
+          const Ww = ow.providerData.find((ww => {
             let {
-              providerId: wK
-            } = KK;
-            return "password" === wK
+              providerId: dw
+            } = ww;
+            return "password" === dw
           }));
-          rK && (rK.displayName = AK.displayName, rK.photoURL = AK.photoURL), await AK._updateTokensIfNecessary(VK)
+          Ww && (Ww.displayName = ow.displayName, Ww.photoURL = ow.photoURL), await ow._updateTokensIfNecessary(Ow)
         }
 
-        function Gi(KK, wK) {
-          return ki((0, pK.N)(KK), wK, null)
+        function Fx(ww, dw) {
+          return Xx((0, sw.N)(ww), dw, null)
         }
 
-        function Ei(KK, wK) {
-          return ki((0, pK.N)(KK), null, wK)
+        function Zx(ww, dw) {
+          return Xx((0, sw.N)(ww), null, dw)
         }
-        async function ki(KK, wK, iK) {
+        async function Xx(ww, dw, xw) {
           const {
-            auth: pK
-          } = KK, aK = {
-            idToken: await KK.getIdToken(),
+            auth: sw
+          } = ww, Kw = {
+            idToken: await ww.getIdToken(),
             returnSecureToken: !0
           };
-          wK && (aK.email = wK), iK && (aK.password = iK);
-          const AK = await kK(KK, xw(pK, aK));
-          await KK._updateTokensIfNecessary(AK, !0)
+          dw && (Kw.email = dw), xw && (Kw.password = xw);
+          const ow = await Bw(ww, Rd(sw, Kw));
+          await ww._updateTokensIfNecessary(ow, !0)
         }
-        class li {
-          constructor(KK, wK) {
-            let iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-            this.isNewUser = KK, this.providerId = wK, this.profile = iK
+        class Bx {
+          constructor(ww, dw) {
+            let xw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+            this.isNewUser = ww, this.providerId = dw, this.profile = xw
           }
         }
-        class ni extends li {
-          constructor(KK, wK, iK, pK) {
-            super(KK, wK, iK), this.username = pK
+        class Lx extends Bx {
+          constructor(ww, dw, xw, sw) {
+            super(ww, dw, xw), this.username = sw
           }
         }
-        class Bi extends li {
-          constructor(KK, wK) {
-            super(KK, "facebook.com", wK)
+        class gx extends Bx {
+          constructor(ww, dw) {
+            super(ww, "facebook.com", dw)
           }
         }
-        class Kp extends ni {
-          constructor(KK, wK) {
-            super(KK, "github.com", wK, "string" === typeof(null === wK || void 0 === wK ? void 0 : wK.login) ? null === wK || void 0 === wK ? void 0 : wK.login : null)
+        class ws extends Lx {
+          constructor(ww, dw) {
+            super(ww, "github.com", dw, "string" === typeof(null === dw || void 0 === dw ? void 0 : dw.login) ? null === dw || void 0 === dw ? void 0 : dw.login : null)
           }
         }
-        class wp extends li {
-          constructor(KK, wK) {
-            super(KK, "google.com", wK)
+        class ds extends Bx {
+          constructor(ww, dw) {
+            super(ww, "google.com", dw)
           }
         }
-        class ip extends ni {
-          constructor(KK, wK, iK) {
-            super(KK, "twitter.com", wK, iK)
+        class xs extends Lx {
+          constructor(ww, dw, xw) {
+            super(ww, "twitter.com", dw, xw)
           }
         }
 
-        function pp(KK) {
+        function ss(ww) {
           const {
-            user: wK,
-            _tokenResponse: iK
-          } = KK;
-          return wK.isAnonymous && !iK ? {
+            user: dw,
+            _tokenResponse: xw
+          } = ww;
+          return dw.isAnonymous && !xw ? {
             providerId: null,
             isNewUser: !1,
             profile: null
-          } : function(KK) {
-            var wK, iK;
-            if (!KK) return null;
+          } : function(ww) {
+            var dw, xw;
+            if (!ww) return null;
             const {
-              providerId: pK
-            } = KK, aK = KK.rawUserInfo ? JSON.parse(KK.rawUserInfo) : {}, AK = KK.isNewUser || "identitytoolkit#SignupNewUserResponse" === KK.kind;
-            if (!pK && (null === KK || void 0 === KK ? void 0 : KK.idToken)) {
-              const pK = null === (iK = null === (wK = EK(KK.idToken)) || void 0 === wK ? void 0 : wK.firebase) || void 0 === iK ? void 0 : iK.sign_in_provider;
-              if (pK) return new li(AK, "anonymous" !== pK && "custom" !== pK ? pK : null)
+              providerId: sw
+            } = ww, Kw = ww.rawUserInfo ? JSON.parse(ww.rawUserInfo) : {}, ow = ww.isNewUser || "identitytoolkit#SignupNewUserResponse" === ww.kind;
+            if (!sw && (null === ww || void 0 === ww ? void 0 : ww.idToken)) {
+              const sw = null === (xw = null === (dw = Xw(ww.idToken)) || void 0 === dw ? void 0 : dw.firebase) || void 0 === xw ? void 0 : xw.sign_in_provider;
+              if (sw) return new Bx(ow, "anonymous" !== sw && "custom" !== sw ? sw : null)
             }
-            if (!pK) return null;
-            switch (pK) {
+            if (!sw) return null;
+            switch (sw) {
               case "facebook.com":
-                return new Bi(AK, aK);
+                return new gx(ow, Kw);
               case "github.com":
-                return new Kp(AK, aK);
+                return new ws(ow, Kw);
               case "google.com":
-                return new wp(AK, aK);
+                return new ds(ow, Kw);
               case "twitter.com":
-                return new ip(AK, aK, KK.screenName || null);
+                return new xs(ow, Kw, ww.screenName || null);
               case "custom":
               case "anonymous":
-                return new li(AK, null);
+                return new Bx(ow, null);
               default:
-                return new li(AK, pK, aK)
+                return new Bx(ow, sw, Kw)
             }
-          }(iK)
+          }(xw)
         }
 
-        function ap(KK, wK) {
-          return (0, pK.N)(KK).setPersistence(wK)
+        function Ks(ww, dw) {
+          return (0, sw.N)(ww).setPersistence(dw)
         }
 
-        function Ap(KK) {
-          return Mw(KK).initializeRecaptchaConfig()
+        function os(ww) {
+          return jd(ww).initializeRecaptchaConfig()
         }
 
-        function Xp(KK, wK, iK, aK) {
-          return (0, pK.N)(KK).onIdTokenChanged(wK, iK, aK)
+        function vs(ww, dw, xw, Kw) {
+          return (0, sw.N)(ww).onIdTokenChanged(dw, xw, Kw)
         }
 
-        function Vp(KK, wK, iK) {
-          return (0, pK.N)(KK).beforeAuthStateChanged(wK, iK)
+        function Os(ww, dw, xw) {
+          return (0, sw.N)(ww).beforeAuthStateChanged(dw, xw)
         }
 
-        function rp(KK, wK, iK, aK) {
-          return (0, pK.N)(KK).onAuthStateChanged(wK, iK, aK)
+        function Ws(ww, dw, xw, Kw) {
+          return (0, sw.N)(ww).onAuthStateChanged(dw, xw, Kw)
         }
 
-        function Qp(KK) {
-          (0, pK.N)(KK).useDeviceLanguage()
+        function Ss(ww) {
+          (0, sw.N)(ww).useDeviceLanguage()
         }
 
-        function Wp(KK, wK) {
-          return (0, pK.N)(KK).updateCurrentUser(wK)
+        function Cs(ww, dw) {
+          return (0, sw.N)(ww).updateCurrentUser(dw)
         }
 
-        function Up(KK) {
-          return (0, pK.N)(KK).signOut()
+        function Hs(ww) {
+          return (0, sw.N)(ww).signOut()
         }
-        async function vp(KK) {
-          return (0, pK.N)(KK).delete()
+        async function bs(ww) {
+          return (0, sw.N)(ww).delete()
         }
-        class sp {
-          constructor(KK, wK, iK) {
-            this.type = KK, this.credential = wK, this.auth = iK
+        class ms {
+          constructor(ww, dw, xw) {
+            this.type = ww, this.credential = dw, this.auth = xw
           }
-          static _fromIdtoken(KK, wK) {
-            return new sp("enroll", KK, wK)
+          static _fromIdtoken(ww, dw) {
+            return new ms("enroll", ww, dw)
           }
-          static _fromMfaPendingCredential(KK) {
-            return new sp("signin", KK)
+          static _fromMfaPendingCredential(ww) {
+            return new ms("signin", ww)
           }
           toJSON() {
-            const KK = "enroll" === this.type ? "idToken" : "pendingCredential";
+            const ww = "enroll" === this.type ? "idToken" : "pendingCredential";
             return {
               multiFactorSession: {
-                [KK]: this.credential
+                [ww]: this.credential
               }
             }
           }
-          static fromJSON(KK) {
-            var wK, iK;
-            if (null === KK || void 0 === KK ? void 0 : KK.multiFactorSession) {
-              if (null === (wK = KK.multiFactorSession) || void 0 === wK ? void 0 : wK.pendingCredential) return sp._fromMfaPendingCredential(KK.multiFactorSession.pendingCredential);
-              if (null === (iK = KK.multiFactorSession) || void 0 === iK ? void 0 : iK.idToken) return sp._fromIdtoken(KK.multiFactorSession.idToken)
+          static fromJSON(ww) {
+            var dw, xw;
+            if (null === ww || void 0 === ww ? void 0 : ww.multiFactorSession) {
+              if (null === (dw = ww.multiFactorSession) || void 0 === dw ? void 0 : dw.pendingCredential) return ms._fromMfaPendingCredential(ww.multiFactorSession.pendingCredential);
+              if (null === (xw = ww.multiFactorSession) || void 0 === xw ? void 0 : xw.idToken) return ms._fromIdtoken(ww.multiFactorSession.idToken)
             }
             return null
           }
         }
-        class jp {
-          constructor(KK, wK, iK) {
-            this.session = KK, this.hints = wK, this.signInResolver = iK
+        class Ds {
+          constructor(ww, dw, xw) {
+            this.session = ww, this.hints = dw, this.signInResolver = xw
           }
-          static _fromError(KK, wK) {
-            const iK = Mw(KK),
-              pK = wK.customData._serverResponse,
-              aK = (pK.mfaInfo || []).map((KK => bi._fromServerResponse(iK, KK)));
-            HK(pK.mfaPendingCredential, iK, "internal-error");
-            const AK = sp._fromMfaPendingCredential(pK.mfaPendingCredential);
-            return new jp(AK, aK, (async KK => {
-              const aK = await KK._process(iK, AK);
-              delete pK.mfaInfo, delete pK.mfaPendingCredential;
-              const XK = Object.assign(Object.assign({}, pK), {
-                idToken: aK.idToken,
-                refreshToken: aK.refreshToken
+          static _fromError(ww, dw) {
+            const xw = jd(ww),
+              sw = dw.customData._serverResponse,
+              Kw = (sw.mfaInfo || []).map((ww => px._fromServerResponse(xw, ww)));
+            fw(sw.mfaPendingCredential, xw, "internal-error");
+            const ow = ms._fromMfaPendingCredential(sw.mfaPendingCredential);
+            return new Ds(ow, Kw, (async ww => {
+              const Kw = await ww._process(xw, ow);
+              delete sw.mfaInfo, delete sw.mfaPendingCredential;
+              const vw = Object.assign(Object.assign({}, sw), {
+                idToken: Kw.idToken,
+                refreshToken: Kw.refreshToken
               });
-              switch (wK.operationType) {
+              switch (dw.operationType) {
                 case "signIn":
-                  const KK = await vi._fromIdTokenResponse(iK, wK.operationType, XK);
-                  return await iK._updateCurrentUser(KK.user), KK;
+                  const ww = await mx._fromIdTokenResponse(xw, dw.operationType, vw);
+                  return await xw._updateCurrentUser(ww.user), ww;
                 case "reauthenticate":
-                  return HK(wK.user, iK, "internal-error"), vi._forOperation(wK.user, wK.operationType, XK);
+                  return fw(dw.user, xw, "internal-error"), mx._forOperation(dw.user, dw.operationType, vw);
                 default:
-                  YK(iK, "internal-error")
+                  Iw(xw, "internal-error")
               }
             }))
           }
-          async resolveSignIn(KK) {
-            const wK = KK;
-            return this.signInResolver(wK)
+          async resolveSignIn(ww) {
+            const dw = ww;
+            return this.signInResolver(dw)
           }
         }
 
-        function tp(KK, wK) {
-          var iK;
-          const aK = (0, pK.N)(KK),
-            AK = wK;
-          return HK(wK.customData.operationType, aK, "argument-error"), HK(null === (iK = AK.customData._serverResponse) || void 0 === iK ? void 0 : iK.mfaPendingCredential, aK, "argument-error"), jp._fromError(aK, AK)
+        function Ys(ww, dw) {
+          var xw;
+          const Kw = (0, sw.N)(ww),
+            ow = dw;
+          return fw(dw.customData.operationType, Kw, "argument-error"), fw(null === (xw = ow.customData._serverResponse) || void 0 === xw ? void 0 : xw.mfaPendingCredential, Kw, "argument-error"), Ds._fromError(Kw, ow)
         }
-        class Rp {
-          constructor(KK) {
-            this.user = KK, this.enrolledFactors = [], KK._onReload((wK => {
-              wK.mfaInfo && (this.enrolledFactors = wK.mfaInfo.map((wK => bi._fromServerResponse(KK.auth, wK))))
+        class ts {
+          constructor(ww) {
+            this.user = ww, this.enrolledFactors = [], ww._onReload((dw => {
+              dw.mfaInfo && (this.enrolledFactors = dw.mfaInfo.map((dw => px._fromServerResponse(ww.auth, dw))))
             }))
           }
-          static _fromUser(KK) {
-            return new Rp(KK)
+          static _fromUser(ww) {
+            return new ts(ww)
           }
           async getSession() {
-            return sp._fromIdtoken(await this.user.getIdToken(), this.user.auth)
+            return ms._fromIdtoken(await this.user.getIdToken(), this.user.auth)
           }
-          async enroll(KK, wK) {
-            const iK = KK,
-              pK = await this.getSession(),
-              aK = await kK(this.user, iK._process(this.user.auth, pK, wK));
-            return await this.user._updateTokensIfNecessary(aK), this.user.reload()
+          async enroll(ww, dw) {
+            const xw = ww,
+              sw = await this.getSession(),
+              Kw = await Bw(this.user, xw._process(this.user.auth, sw, dw));
+            return await this.user._updateTokensIfNecessary(Kw), this.user.reload()
           }
-          async unenroll(KK) {
-            const wK = "string" === typeof KK ? KK : KK.uid,
-              iK = await this.user.getIdToken();
+          async unenroll(ww) {
+            const dw = "string" === typeof ww ? ww : ww.uid,
+              xw = await this.user.getIdToken();
             try {
-              const KK = await kK(this.user, (pK = this.user.auth, aK = {
-                idToken: iK,
-                mfaEnrollmentId: wK
-              }, oK(pK, "POST", "/v2/accounts/mfaEnrollment:withdraw", eK(pK, aK))));
-              this.enrolledFactors = this.enrolledFactors.filter((KK => {
+              const ww = await Bw(this.user, (sw = this.user.auth, Kw = {
+                idToken: xw,
+                mfaEnrollmentId: dw
+              }, rw(sw, "POST", "/v2/accounts/mfaEnrollment:withdraw", uw(sw, Kw))));
+              this.enrolledFactors = this.enrolledFactors.filter((ww => {
                 let {
-                  uid: iK
-                } = KK;
-                return iK !== wK
-              })), await this.user._updateTokensIfNecessary(KK), await this.user.reload()
-            } catch (AK) {
-              throw AK
+                  uid: xw
+                } = ww;
+                return xw !== dw
+              })), await this.user._updateTokensIfNecessary(ww), await this.user.reload()
+            } catch (ow) {
+              throw ow
             }
-            var pK, aK
+            var sw, Kw
           }
         }
-        const cp = new WeakMap;
+        const cs = new WeakMap;
 
-        function Pp(KK) {
-          const wK = (0, pK.N)(KK);
-          return cp.has(wK) || cp.set(wK, Rp._fromUser(wK)), cp.get(wK)
+        function Ms(ww) {
+          const dw = (0, sw.N)(ww);
+          return cs.has(dw) || cs.set(dw, ts._fromUser(dw)), cs.get(dw)
         }
-        const Yp = "__sak";
-        class qp {
-          constructor(KK, wK) {
-            this.storageRetriever = KK, this.type = wK
+        const ns = "__sak";
+        class Vs {
+          constructor(ww, dw) {
+            this.storageRetriever = ww, this.type = dw
           }
           _isAvailable() {
             try {
-              return this.storage ? (this.storage.setItem(Yp, "1"), this.storage.removeItem(Yp), Promise.resolve(!0)) : Promise.resolve(!1)
-            } catch (KK) {
+              return this.storage ? (this.storage.setItem(ns, "1"), this.storage.removeItem(ns), Promise.resolve(!0)) : Promise.resolve(!1)
+            } catch (ww) {
               return Promise.resolve(!1)
             }
           }
-          _set(KK, wK) {
-            return this.storage.setItem(KK, JSON.stringify(wK)), Promise.resolve()
+          _set(ww, dw) {
+            return this.storage.setItem(ww, JSON.stringify(dw)), Promise.resolve()
           }
-          _get(KK) {
-            const wK = this.storage.getItem(KK);
-            return Promise.resolve(wK ? JSON.parse(wK) : null)
+          _get(ww) {
+            const dw = this.storage.getItem(ww);
+            return Promise.resolve(dw ? JSON.parse(dw) : null)
           }
-          _remove(KK) {
-            return this.storage.removeItem(KK), Promise.resolve()
+          _remove(ww) {
+            return this.storage.removeItem(ww), Promise.resolve()
           }
           get storage() {
             return this.storageRetriever()
           }
         }
-        class gp extends qp {
+        class Is extends Vs {
           constructor() {
-            super((() => window.localStorage), "LOCAL"), this.boundEventHandler = (KK, wK) => this.onStorageEvent(KK, wK), this.listeners = {}, this.localCache = {}, this.pollTimer = null, this.safariLocalStorageNotSynced = function() {
-              const KK = (0, pK.Q)();
-              return vw(KK) || uw(KK)
+            super((() => window.localStorage), "LOCAL"), this.boundEventHandler = (ww, dw) => this.onStorageEvent(ww, dw), this.listeners = {}, this.localCache = {}, this.pollTimer = null, this.safariLocalStorageNotSynced = function() {
+              const ww = (0, sw.P)();
+              return md(ww) || nd(ww)
             }() && function() {
               try {
                 return !(!window || window === window.top)
-              } catch (KK) {
+              } catch (ww) {
                 return !1
               }
-            }(), this.fallbackToPolling = Yw(), this._shouldAllowMigration = !0
+            }(), this.fallbackToPolling = Vd(), this._shouldAllowMigration = !0
           }
-          forAllChangedKeys(KK) {
-            for (const wK of Object.keys(this.listeners)) {
-              const iK = this.storage.getItem(wK),
-                pK = this.localCache[wK];
-              iK !== pK && KK(wK, pK, iK)
+          forAllChangedKeys(ww) {
+            for (const dw of Object.keys(this.listeners)) {
+              const xw = this.storage.getItem(dw),
+                sw = this.localCache[dw];
+              xw !== sw && ww(dw, sw, xw)
             }
           }
-          onStorageEvent(KK) {
-            let wK = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-            if (!KK.key) return void this.forAllChangedKeys(((KK, wK, iK) => {
-              this.notifyListeners(KK, iK)
+          onStorageEvent(ww) {
+            let dw = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+            if (!ww.key) return void this.forAllChangedKeys(((ww, dw, xw) => {
+              this.notifyListeners(ww, xw)
             }));
-            const iK = KK.key;
-            if (wK ? this.detachListener() : this.stopPolling(), this.safariLocalStorageNotSynced) {
-              const pK = this.storage.getItem(iK);
-              if (KK.newValue !== pK) null !== KK.newValue ? this.storage.setItem(iK, KK.newValue) : this.storage.removeItem(iK);
-              else if (this.localCache[iK] === KK.newValue && !wK) return
+            const xw = ww.key;
+            if (dw ? this.detachListener() : this.stopPolling(), this.safariLocalStorageNotSynced) {
+              const sw = this.storage.getItem(xw);
+              if (ww.newValue !== sw) null !== ww.newValue ? this.storage.setItem(xw, ww.newValue) : this.storage.removeItem(xw);
+              else if (this.localCache[xw] === ww.newValue && !dw) return
             }
-            const aK = () => {
-                const KK = this.storage.getItem(iK);
-                (wK || this.localCache[iK] !== KK) && this.notifyListeners(iK, KK)
+            const Kw = () => {
+                const ww = this.storage.getItem(xw);
+                (dw || this.localCache[xw] !== ww) && this.notifyListeners(xw, ww)
               },
-              AK = this.storage.getItem(iK);
-            (0, pK.X)() && 10 === document.documentMode && AK !== KK.newValue && KK.newValue !== KK.oldValue ? setTimeout(aK, 10) : aK()
+              ow = this.storage.getItem(xw);
+            (0, sw.W)() && 10 === document.documentMode && ow !== ww.newValue && ww.newValue !== ww.oldValue ? setTimeout(Kw, 10) : Kw()
           }
-          notifyListeners(KK, wK) {
-            this.localCache[KK] = wK;
-            const iK = this.listeners[KK];
-            if (iK)
-              for (const pK of Array.from(iK)) pK(wK ? JSON.parse(wK) : wK)
+          notifyListeners(ww, dw) {
+            this.localCache[ww] = dw;
+            const xw = this.listeners[ww];
+            if (xw)
+              for (const sw of Array.from(xw)) sw(dw ? JSON.parse(dw) : dw)
           }
           startPolling() {
             this.stopPolling(), this.pollTimer = setInterval((() => {
-              this.forAllChangedKeys(((KK, wK, iK) => {
+              this.forAllChangedKeys(((ww, dw, xw) => {
                 this.onStorageEvent(new StorageEvent("storage", {
-                  key: KK,
-                  oldValue: wK,
-                  newValue: iK
+                  key: ww,
+                  oldValue: dw,
+                  newValue: xw
                 }), !0)
               }))
             }), 1e3)
@@ -2874,313 +2874,313 @@ export const modules = {
           detachListener() {
             window.removeEventListener("storage", this.boundEventHandler)
           }
-          _addListener(KK, wK) {
-            0 === Object.keys(this.listeners).length && (this.fallbackToPolling ? this.startPolling() : this.attachListener()), this.listeners[KK] || (this.listeners[KK] = new Set, this.localCache[KK] = this.storage.getItem(KK)), this.listeners[KK].add(wK)
+          _addListener(ww, dw) {
+            0 === Object.keys(this.listeners).length && (this.fallbackToPolling ? this.startPolling() : this.attachListener()), this.listeners[ww] || (this.listeners[ww] = new Set, this.localCache[ww] = this.storage.getItem(ww)), this.listeners[ww].add(dw)
           }
-          _removeListener(KK, wK) {
-            this.listeners[KK] && (this.listeners[KK].delete(wK), 0 === this.listeners[KK].size && delete this.listeners[KK]), 0 === Object.keys(this.listeners).length && (this.detachListener(), this.stopPolling())
+          _removeListener(ww, dw) {
+            this.listeners[ww] && (this.listeners[ww].delete(dw), 0 === this.listeners[ww].size && delete this.listeners[ww]), 0 === Object.keys(this.listeners).length && (this.detachListener(), this.stopPolling())
           }
-          async _set(KK, wK) {
-            await super._set(KK, wK), this.localCache[KK] = JSON.stringify(wK)
+          async _set(ww, dw) {
+            await super._set(ww, dw), this.localCache[ww] = JSON.stringify(dw)
           }
-          async _get(KK) {
-            const wK = await super._get(KK);
-            return this.localCache[KK] = JSON.stringify(wK), wK
+          async _get(ww) {
+            const dw = await super._get(ww);
+            return this.localCache[ww] = JSON.stringify(dw), dw
           }
-          async _remove(KK) {
-            await super._remove(KK), delete this.localCache[KK]
+          async _remove(ww) {
+            await super._remove(ww), delete this.localCache[ww]
           }
         }
-        gp.type = "LOCAL";
-        const Ip = gp;
-        class Lp extends qp {
+        Is.type = "LOCAL";
+        const Ns = Is;
+        class Ps extends Vs {
           constructor() {
             super((() => window.sessionStorage), "SESSION")
           }
-          _addListener(KK, wK) {}
-          _removeListener(KK, wK) {}
+          _addListener(ww, dw) {}
+          _removeListener(ww, dw) {}
         }
-        Lp.type = "SESSION";
-        const Hp = Lp;
-        class hp {
-          constructor(KK) {
-            this.eventTarget = KK, this.handlersMap = {}, this.boundEventHandler = this.handleEvent.bind(this)
+        Ps.type = "SESSION";
+        const ys = Ps;
+        class Es {
+          constructor(ww) {
+            this.eventTarget = ww, this.handlersMap = {}, this.boundEventHandler = this.handleEvent.bind(this)
           }
-          static _getInstance(KK) {
-            const wK = this.receivers.find((wK => wK.isListeningto(KK)));
-            if (wK) return wK;
-            const iK = new hp(KK);
-            return this.receivers.push(iK), iK
+          static _getInstance(ww) {
+            const dw = this.receivers.find((dw => dw.isListeningto(ww)));
+            if (dw) return dw;
+            const xw = new Es(ww);
+            return this.receivers.push(xw), xw
           }
-          isListeningto(KK) {
-            return this.eventTarget === KK
+          isListeningto(ww) {
+            return this.eventTarget === ww
           }
-          async handleEvent(KK) {
-            const wK = KK,
+          async handleEvent(ww) {
+            const dw = ww,
               {
-                eventId: iK,
-                eventType: pK,
-                data: aK
-              } = wK.data,
-              AK = this.handlersMap[pK];
-            if (!(null === AK || void 0 === AK ? void 0 : AK.size)) return;
-            wK.ports[0].postMessage({
+                eventId: xw,
+                eventType: sw,
+                data: Kw
+              } = dw.data,
+              ow = this.handlersMap[sw];
+            if (!(null === ow || void 0 === ow ? void 0 : ow.size)) return;
+            dw.ports[0].postMessage({
               status: "ack",
-              eventId: iK,
-              eventType: pK
+              eventId: xw,
+              eventType: sw
             });
-            const XK = Array.from(AK).map((async KK => KK(wK.origin, aK))),
-              VK = await
-            function(KK) {
-              return Promise.all(KK.map((async KK => {
+            const vw = Array.from(ow).map((async ww => ww(dw.origin, Kw))),
+              Ow = await
+            function(ww) {
+              return Promise.all(ww.map((async ww => {
                 try {
                   return {
                     fulfilled: !0,
-                    value: await KK
+                    value: await ww
                   }
-                } catch (wK) {
+                } catch (dw) {
                   return {
                     fulfilled: !1,
-                    reason: wK
+                    reason: dw
                   }
                 }
               })))
-            }(XK);
-            wK.ports[0].postMessage({
+            }(vw);
+            dw.ports[0].postMessage({
               status: "done",
-              eventId: iK,
-              eventType: pK,
-              response: VK
+              eventId: xw,
+              eventType: sw,
+              response: Ow
             })
           }
-          _subscribe(KK, wK) {
-            0 === Object.keys(this.handlersMap).length && this.eventTarget.addEventListener("message", this.boundEventHandler), this.handlersMap[KK] || (this.handlersMap[KK] = new Set), this.handlersMap[KK].add(wK)
+          _subscribe(ww, dw) {
+            0 === Object.keys(this.handlersMap).length && this.eventTarget.addEventListener("message", this.boundEventHandler), this.handlersMap[ww] || (this.handlersMap[ww] = new Set), this.handlersMap[ww].add(dw)
           }
-          _unsubscribe(KK, wK) {
-            this.handlersMap[KK] && wK && this.handlersMap[KK].delete(wK), wK && 0 !== this.handlersMap[KK].size || delete this.handlersMap[KK], 0 === Object.keys(this.handlersMap).length && this.eventTarget.removeEventListener("message", this.boundEventHandler)
+          _unsubscribe(ww, dw) {
+            this.handlersMap[ww] && dw && this.handlersMap[ww].delete(dw), dw && 0 !== this.handlersMap[ww].size || delete this.handlersMap[ww], 0 === Object.keys(this.handlersMap).length && this.eventTarget.removeEventListener("message", this.boundEventHandler)
           }
         }
 
-        function Np() {
-          let KK = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "",
-            wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 10,
-            iK = "";
-          for (let pK = 0; pK < wK; pK++) iK += Math.floor(10 * Math.random());
-          return KK + iK
+        function fs() {
+          let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "",
+            dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 10,
+            xw = "";
+          for (let sw = 0; sw < dw; sw++) xw += Math.floor(10 * Math.random());
+          return ww + xw
         }
-        hp.receivers = [];
-        class bp {
-          constructor(KK) {
-            this.target = KK, this.handlers = new Set
+        Es.receivers = [];
+        class ps {
+          constructor(ww) {
+            this.target = ww, this.handlers = new Set
           }
-          removeMessageHandler(KK) {
-            KK.messageChannel && (KK.messageChannel.port1.removeEventListener("message", KK.Nv), KK.messageChannel.port1.close()), this.handlers.delete(KK)
+          removeMessageHandler(ww) {
+            ww.messageChannel && (ww.messageChannel.port1.removeEventListener("message", ww.Gb), ww.messageChannel.port1.close()), this.handlers.delete(ww)
           }
-          async _send(KK, wK) {
-            let iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 50;
-            const pK = "undefined" !== typeof MessageChannel ? new MessageChannel : null;
-            if (!pK) throw new Error("connection_unavailable");
-            let aK, AK;
-            return new Promise(((XK, VK) => {
-              const rK = Np("", 20);
-              pK.port1.start();
-              const QK = setTimeout((() => {
-                VK(new Error("unsupported_event"))
-              }), iK);
-              AK = {
-                messageChannel: pK,
-                Nv(KK) {
-                  const wK = KK;
-                  if (wK.data.eventId === rK) switch (wK.data.status) {
+          async _send(ww, dw) {
+            let xw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 50;
+            const sw = "undefined" !== typeof MessageChannel ? new MessageChannel : null;
+            if (!sw) throw new Error("connection_unavailable");
+            let Kw, ow;
+            return new Promise(((vw, Ow) => {
+              const Ww = fs("", 20);
+              sw.port1.start();
+              const Sw = setTimeout((() => {
+                Ow(new Error("unsupported_event"))
+              }), xw);
+              ow = {
+                messageChannel: sw,
+                Gb(ww) {
+                  const dw = ww;
+                  if (dw.data.eventId === Ww) switch (dw.data.status) {
                     case "ack":
-                      clearTimeout(QK), aK = setTimeout((() => {
-                        VK(new Error("timeout"))
+                      clearTimeout(Sw), Kw = setTimeout((() => {
+                        Ow(new Error("timeout"))
                       }), 3e3);
                       break;
                     case "done":
-                      clearTimeout(aK), XK(wK.data.response);
+                      clearTimeout(Kw), vw(dw.data.response);
                       break;
                     default:
-                      clearTimeout(QK), clearTimeout(aK), VK(new Error("invalid_response"))
+                      clearTimeout(Sw), clearTimeout(Kw), Ow(new Error("invalid_response"))
                   }
                 }
-              }, this.handlers.add(AK), pK.port1.addEventListener("message", AK.Nv), this.target.postMessage({
-                eventType: KK,
-                eventId: rK,
-                data: wK
-              }, [pK.port2])
+              }, this.handlers.add(ow), sw.port1.addEventListener("message", ow.Gb), this.target.postMessage({
+                eventType: ww,
+                eventId: Ww,
+                data: dw
+              }, [sw.port2])
             })).finally((() => {
-              AK && this.removeMessageHandler(AK)
+              ow && this.removeMessageHandler(ow)
             }))
           }
         }
 
-        function Cp() {
+        function Ts() {
           return window
         }
 
-        function Dp() {
-          return "undefined" !== typeof Cp().WorkerGlobalScope && "function" === typeof Cp().importScripts
+        function Us() {
+          return "undefined" !== typeof Ts().WorkerGlobalScope && "function" === typeof Ts().importScripts
         }
-        const Jp = "firebaseLocalStorageDb",
-          Mp = "firebaseLocalStorage",
-          Op = "fbase_key";
-        class dp {
-          constructor(KK) {
-            this.request = KK
+        const as = "firebaseLocalStorageDb",
+          As = "firebaseLocalStorage",
+          hs = "fbase_key";
+        class qs {
+          constructor(ww) {
+            this.request = ww
           }
           toPromise() {
-            return new Promise(((KK, wK) => {
+            return new Promise(((ww, dw) => {
               this.request.addEventListener("success", (() => {
-                KK(this.request.result)
+                ww(this.request.result)
               })), this.request.addEventListener("error", (() => {
-                wK(this.request.error)
+                dw(this.request.error)
               }))
             }))
           }
         }
 
-        function fp(KK, wK) {
-          return KK.transaction([Mp], wK ? "readwrite" : "readonly").objectStore(Mp)
+        function us(ww, dw) {
+          return ww.transaction([As], dw ? "readwrite" : "readonly").objectStore(As)
         }
 
-        function ep() {
-          const KK = indexedDB.open(Jp, 1);
-          return new Promise(((wK, iK) => {
-            KK.addEventListener("error", (() => {
-              iK(KK.error)
-            })), KK.addEventListener("upgradeneeded", (() => {
-              const wK = KK.result;
+        function rs() {
+          const ww = indexedDB.open(as, 1);
+          return new Promise(((dw, xw) => {
+            ww.addEventListener("error", (() => {
+              xw(ww.error)
+            })), ww.addEventListener("upgradeneeded", (() => {
+              const dw = ww.result;
               try {
-                wK.createObjectStore(Mp, {
-                  keyPath: Op
+                dw.createObjectStore(As, {
+                  keyPath: hs
                 })
-              } catch (pK) {
-                iK(pK)
+              } catch (sw) {
+                xw(sw)
               }
-            })), KK.addEventListener("success", (async () => {
-              const iK = KK.result;
-              iK.objectStoreNames.contains(Mp) ? wK(iK) : (iK.close(), await
+            })), ww.addEventListener("success", (async () => {
+              const xw = ww.result;
+              xw.objectStoreNames.contains(As) ? dw(xw) : (xw.close(), await
                 function() {
-                  const KK = indexedDB.deleteDatabase(Jp);
-                  return new dp(KK).toPromise()
-                }(), wK(await ep()))
+                  const ww = indexedDB.deleteDatabase(as);
+                  return new qs(ww).toPromise()
+                }(), dw(await rs()))
             }))
           }))
         }
-        async function op(KK, wK, iK) {
-          const pK = fp(KK, !0).put({
-            [Op]: wK,
-            value: iK
+        async function ls(ww, dw, xw) {
+          const sw = us(ww, !0).put({
+            [hs]: dw,
+            value: xw
           });
-          return new dp(pK).toPromise()
+          return new qs(sw).toPromise()
         }
 
-        function Fp(KK, wK) {
-          const iK = fp(KK, !0).delete(wK);
-          return new dp(iK).toPromise()
+        function ks(ww, dw) {
+          const xw = us(ww, !0).delete(dw);
+          return new qs(xw).toPromise()
         }
-        class Zp {
+        class Qs {
           constructor() {
             this.type = "LOCAL", this._shouldAllowMigration = !0, this.listeners = {}, this.localCache = {}, this.pollTimer = null, this.pendingWrites = 0, this.receiver = null, this.sender = null, this.serviceWorkerReceiverAvailable = !1, this.activeServiceWorker = null, this._workerInitializationPromise = this.initializeServiceWorkerMessaging().then((() => {}), (() => {}))
           }
           async _openDb() {
-            return this.db || (this.db = await ep()), this.db
+            return this.db || (this.db = await rs()), this.db
           }
-          async _withRetries(KK) {
-            let wK = 0;
+          async _withRetries(ww) {
+            let dw = 0;
             for (;;) try {
-              const wK = await this._openDb();
-              return await KK(wK)
-            } catch (iK) {
-              if (wK++ > 3) throw iK;
+              const dw = await this._openDb();
+              return await ww(dw)
+            } catch (xw) {
+              if (dw++ > 3) throw xw;
               this.db && (this.db.close(), this.db = void 0)
             }
           }
           async initializeServiceWorkerMessaging() {
-            return Dp() ? this.initializeReceiver() : this.initializeSender()
+            return Us() ? this.initializeReceiver() : this.initializeSender()
           }
           async initializeReceiver() {
-            this.receiver = hp._getInstance(Dp() ? self : null), this.receiver._subscribe("keyChanged", (async (KK, wK) => ({
-              keyProcessed: (await this._poll()).includes(wK.key)
-            }))), this.receiver._subscribe("ping", (async (KK, wK) => ["keyChanged"]))
+            this.receiver = Es._getInstance(Us() ? self : null), this.receiver._subscribe("keyChanged", (async (ww, dw) => ({
+              keyProcessed: (await this._poll()).includes(dw.key)
+            }))), this.receiver._subscribe("ping", (async (ww, dw) => ["keyChanged"]))
           }
           async initializeSender() {
-            var KK, wK;
+            var ww, dw;
             if (this.activeServiceWorker = await async function() {
                 if (!(null === navigator || void 0 === navigator ? void 0 : navigator.serviceWorker)) return null;
                 try {
                   return (await navigator.serviceWorker.ready).active
-                } catch (KK) {
+                } catch (ww) {
                   return null
                 }
               }(), !this.activeServiceWorker) return;
-            this.sender = new bp(this.activeServiceWorker);
-            const iK = await this.sender._send("ping", {}, 800);
-            iK && (null === (KK = iK[0]) || void 0 === KK ? void 0 : KK.fulfilled) && (null === (wK = iK[0]) || void 0 === wK ? void 0 : wK.value.includes("keyChanged")) && (this.serviceWorkerReceiverAvailable = !0)
+            this.sender = new ps(this.activeServiceWorker);
+            const xw = await this.sender._send("ping", {}, 800);
+            xw && (null === (ww = xw[0]) || void 0 === ww ? void 0 : ww.fulfilled) && (null === (dw = xw[0]) || void 0 === dw ? void 0 : dw.value.includes("keyChanged")) && (this.serviceWorkerReceiverAvailable = !0)
           }
-          async notifyServiceWorker(KK) {
+          async notifyServiceWorker(ww) {
             if (this.sender && this.activeServiceWorker && function() {
-                var KK;
-                return (null === (KK = null === navigator || void 0 === navigator ? void 0 : navigator.serviceWorker) || void 0 === KK ? void 0 : KK.controller) || null
+                var ww;
+                return (null === (ww = null === navigator || void 0 === navigator ? void 0 : navigator.serviceWorker) || void 0 === ww ? void 0 : ww.controller) || null
               }() === this.activeServiceWorker) try {
               await this.sender._send("keyChanged", {
-                key: KK
+                key: ww
               }, this.serviceWorkerReceiverAvailable ? 800 : 50)
-            } catch (wK) {}
+            } catch (dw) {}
           }
           async _isAvailable() {
             try {
               if (!indexedDB) return !1;
-              const KK = await ep();
-              return await op(KK, Yp, "1"), await Fp(KK, Yp), !0
-            } catch (KK) {}
+              const ww = await rs();
+              return await ls(ww, ns, "1"), await ks(ww, ns), !0
+            } catch (ww) {}
             return !1
           }
-          async _withPendingWrite(KK) {
+          async _withPendingWrite(ww) {
             this.pendingWrites++;
             try {
-              await KK()
+              await ww()
             } finally {
               this.pendingWrites--
             }
           }
-          async _set(KK, wK) {
-            return this._withPendingWrite((async () => (await this._withRetries((iK => op(iK, KK, wK))), this.localCache[KK] = wK, this.notifyServiceWorker(KK))))
+          async _set(ww, dw) {
+            return this._withPendingWrite((async () => (await this._withRetries((xw => ls(xw, ww, dw))), this.localCache[ww] = dw, this.notifyServiceWorker(ww))))
           }
-          async _get(KK) {
-            const wK = await this._withRetries((wK => async function(KK, wK) {
-              const iK = fp(KK, !1).get(wK),
-                pK = await new dp(iK).toPromise();
-              return void 0 === pK ? null : pK.value
-            }(wK, KK)));
-            return this.localCache[KK] = wK, wK
+          async _get(ww) {
+            const dw = await this._withRetries((dw => async function(ww, dw) {
+              const xw = us(ww, !1).get(dw),
+                sw = await new qs(xw).toPromise();
+              return void 0 === sw ? null : sw.value
+            }(dw, ww)));
+            return this.localCache[ww] = dw, dw
           }
-          async _remove(KK) {
-            return this._withPendingWrite((async () => (await this._withRetries((wK => Fp(wK, KK))), delete this.localCache[KK], this.notifyServiceWorker(KK))))
+          async _remove(ww) {
+            return this._withPendingWrite((async () => (await this._withRetries((dw => ks(dw, ww))), delete this.localCache[ww], this.notifyServiceWorker(ww))))
           }
           async _poll() {
-            const KK = await this._withRetries((KK => {
-              const wK = fp(KK, !1).getAll();
-              return new dp(wK).toPromise()
+            const ww = await this._withRetries((ww => {
+              const dw = us(ww, !1).getAll();
+              return new qs(dw).toPromise()
             }));
-            if (!KK) return [];
+            if (!ww) return [];
             if (0 !== this.pendingWrites) return [];
-            const wK = [],
-              iK = new Set;
+            const dw = [],
+              xw = new Set;
             for (const {
-                fbase_key: pK,
-                value: aK
+                fbase_key: sw,
+                value: Kw
               }
-              of KK) iK.add(pK), JSON.stringify(this.localCache[pK]) !== JSON.stringify(aK) && (this.notifyListeners(pK, aK), wK.push(pK));
-            for (const pK of Object.keys(this.localCache)) this.localCache[pK] && !iK.has(pK) && (this.notifyListeners(pK, null), wK.push(pK));
-            return wK
+              of ww) xw.add(sw), JSON.stringify(this.localCache[sw]) !== JSON.stringify(Kw) && (this.notifyListeners(sw, Kw), dw.push(sw));
+            for (const sw of Object.keys(this.localCache)) this.localCache[sw] && !xw.has(sw) && (this.notifyListeners(sw, null), dw.push(sw));
+            return dw
           }
-          notifyListeners(KK, wK) {
-            this.localCache[KK] = wK;
-            const iK = this.listeners[KK];
-            if (iK)
-              for (const pK of Array.from(iK)) pK(wK)
+          notifyListeners(ww, dw) {
+            this.localCache[ww] = dw;
+            const xw = this.listeners[ww];
+            if (xw)
+              for (const sw of Array.from(xw)) sw(dw)
           }
           startPolling() {
             this.stopPolling(), this.pollTimer = setInterval((async () => this._poll()), 800)
@@ -3188,49 +3188,49 @@ export const modules = {
           stopPolling() {
             this.pollTimer && (clearInterval(this.pollTimer), this.pollTimer = null)
           }
-          _addListener(KK, wK) {
-            0 === Object.keys(this.listeners).length && this.startPolling(), this.listeners[KK] || (this.listeners[KK] = new Set, this._get(KK)), this.listeners[KK].add(wK)
+          _addListener(ww, dw) {
+            0 === Object.keys(this.listeners).length && this.startPolling(), this.listeners[ww] || (this.listeners[ww] = new Set, this._get(ww)), this.listeners[ww].add(dw)
           }
-          _removeListener(KK, wK) {
-            this.listeners[KK] && (this.listeners[KK].delete(wK), 0 === this.listeners[KK].size && delete this.listeners[KK]), 0 === Object.keys(this.listeners).length && this.stopPolling()
-          }
-        }
-        Zp.type = "LOCAL";
-        const xp = Zp;
-        const yp = 1e12;
-        class zp {
-          constructor(KK) {
-            this.auth = KK, this.counter = yp, this._widgets = new Map
-          }
-          render(KK, wK) {
-            const iK = this.counter;
-            return this._widgets.set(iK, new Sp(KK, this.auth.name, wK || {})), this.counter++, iK
-          }
-          reset(KK) {
-            var wK;
-            const iK = KK || yp;
-            null === (wK = this._widgets.get(iK)) || void 0 === wK || wK.delete(), this._widgets.delete(iK)
-          }
-          getResponse(KK) {
-            var wK;
-            const iK = KK || yp;
-            return (null === (wK = this._widgets.get(iK)) || void 0 === wK ? void 0 : wK.getResponse()) || ""
-          }
-          async execute(KK) {
-            var wK;
-            const iK = KK || yp;
-            return null === (wK = this._widgets.get(iK)) || void 0 === wK || wK.execute(), ""
+          _removeListener(ww, dw) {
+            this.listeners[ww] && (this.listeners[ww].delete(dw), 0 === this.listeners[ww].size && delete this.listeners[ww]), 0 === Object.keys(this.listeners).length && this.stopPolling()
           }
         }
-        class Sp {
-          constructor(KK, wK, iK) {
-            this.params = iK, this.timerId = null, this.deleted = !1, this.responseToken = null, this.clickHandler = () => {
+        Qs.type = "LOCAL";
+        const Rs = Qs;
+        const zs = 1e12;
+        class es {
+          constructor(ww) {
+            this.auth = ww, this.counter = zs, this._widgets = new Map
+          }
+          render(ww, dw) {
+            const xw = this.counter;
+            return this._widgets.set(xw, new Gs(ww, this.auth.name, dw || {})), this.counter++, xw
+          }
+          reset(ww) {
+            var dw;
+            const xw = ww || zs;
+            null === (dw = this._widgets.get(xw)) || void 0 === dw || dw.delete(), this._widgets.delete(xw)
+          }
+          getResponse(ww) {
+            var dw;
+            const xw = ww || zs;
+            return (null === (dw = this._widgets.get(xw)) || void 0 === dw ? void 0 : dw.getResponse()) || ""
+          }
+          async execute(ww) {
+            var dw;
+            const xw = ww || zs;
+            return null === (dw = this._widgets.get(xw)) || void 0 === dw || dw.execute(), ""
+          }
+        }
+        class Gs {
+          constructor(ww, dw, xw) {
+            this.params = xw, this.timerId = null, this.deleted = !1, this.responseToken = null, this.clickHandler = () => {
               this.execute()
             };
-            const pK = "string" === typeof KK ? document.getElementById(KK) : KK;
-            HK(pK, "argument-error", {
-              appName: wK
-            }), this.container = pK, this.isVisible = "invisible" !== this.params.size, this.isVisible ? this.execute() : this.container.addEventListener("click", this.clickHandler)
+            const sw = "string" === typeof ww ? document.getElementById(ww) : ww;
+            fw(sw, "argument-error", {
+              appName: dw
+            }), this.container = sw, this.isVisible = "invisible" !== this.params.size, this.isVisible ? this.execute() : this.container.addEventListener("click", this.clickHandler)
           }
           getResponse() {
             return this.checkIfDeleted(), this.responseToken
@@ -3240,23 +3240,23 @@ export const modules = {
           }
           execute() {
             this.checkIfDeleted(), this.timerId || (this.timerId = window.setTimeout((() => {
-              this.responseToken = function(KK) {
-                const wK = [],
-                  iK = "1234567890abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ";
-                for (let pK = 0; pK < KK; pK++) wK.push(iK.charAt(Math.floor(Math.random() * iK.length)));
-                return wK.join("")
+              this.responseToken = function(ww) {
+                const dw = [],
+                  xw = "1234567890abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ";
+                for (let sw = 0; sw < ww; sw++) dw.push(xw.charAt(Math.floor(Math.random() * xw.length)));
+                return dw.join("")
               }(50);
               const {
-                callback: KK,
-                "expired-callback": wK
+                callback: ww,
+                "expired-callback": dw
               } = this.params;
-              if (KK) try {
-                KK(this.responseToken)
-              } catch (iK) {}
+              if (ww) try {
+                ww(this.responseToken)
+              } catch (xw) {}
               this.timerId = window.setTimeout((() => {
-                if (this.timerId = null, this.responseToken = null, wK) try {
-                  wK()
-                } catch (iK) {}
+                if (this.timerId = null, this.responseToken = null, dw) try {
+                  dw()
+                } catch (xw) {}
                 this.isVisible && this.execute()
               }), 6e4)
             }), 500))
@@ -3265,268 +3265,268 @@ export const modules = {
             if (this.deleted) throw new Error("reCAPTCHA mock was already deleted!")
           }
         }
-        const mp = Nw("rcb"),
-          Tp = new JK(3e4, 6e4);
-        class Gp {
+        const Fs = Jd("rcb"),
+          Zs = new aw(3e4, 6e4);
+        class Xs {
           constructor() {
-            var KK;
-            this.hostLanguage = "", this.counter = 0, this.librarySeparatelyLoaded = !!(null === (KK = Cp().grecaptcha) || void 0 === KK ? void 0 : KK.render)
+            var ww;
+            this.hostLanguage = "", this.counter = 0, this.librarySeparatelyLoaded = !!(null === (ww = Ts().grecaptcha) || void 0 === ww ? void 0 : ww.render)
           }
-          load(KK) {
-            let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "";
-            return HK(function(KK) {
-              return KK.length <= 6 && /^\s*[a-zA-Z0-9\-]*\s*$/.test(KK)
-            }(wK), KK, "argument-error"), this.shouldResolveImmediately(wK) && Iw(Cp().grecaptcha) ? Promise.resolve(Cp().grecaptcha) : new Promise(((iK, aK) => {
-              const AK = Cp().setTimeout((() => {
-                aK(qK(KK, "network-request-failed"))
-              }), Tp.get());
-              Cp()[mp] = () => {
-                Cp().clearTimeout(AK), delete Cp()[mp];
-                const pK = Cp().grecaptcha;
-                if (!pK || !Iw(pK)) return void aK(qK(KK, "internal-error"));
-                const XK = pK.render;
-                pK.render = (KK, wK) => {
-                  const iK = XK(KK, wK);
-                  return this.counter++, iK
-                }, this.hostLanguage = wK, iK(pK)
+          load(ww) {
+            let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "";
+            return fw(function(ww) {
+              return ww.length <= 6 && /^\s*[a-zA-Z0-9\-]*\s*$/.test(ww)
+            }(dw), ww, "argument-error"), this.shouldResolveImmediately(dw) && Pd(Ts().grecaptcha) ? Promise.resolve(Ts().grecaptcha) : new Promise(((xw, Kw) => {
+              const ow = Ts().setTimeout((() => {
+                Kw(Nw(ww, "network-request-failed"))
+              }), Zs.get());
+              Ts()[Fs] = () => {
+                Ts().clearTimeout(ow), delete Ts()[Fs];
+                const sw = Ts().grecaptcha;
+                if (!sw || !Pd(sw)) return void Kw(Nw(ww, "internal-error"));
+                const vw = sw.render;
+                sw.render = (ww, dw) => {
+                  const xw = vw(ww, dw);
+                  return this.counter++, xw
+                }, this.hostLanguage = dw, xw(sw)
               };
-              hw(`https://www.google.com/recaptcha/api.js??${(0,pK.kb)({onload:mp,render:"explicit",hl:wK})}`).catch((() => {
-                clearTimeout(AK), aK(qK(KK, "internal-error"))
+              fd(`https://www.google.com/recaptcha/api.js??${(0,sw.eb)({onload:Fs,render:"explicit",hl:dw})}`).catch((() => {
+                clearTimeout(ow), Kw(Nw(ww, "internal-error"))
               }))
             }))
           }
           clearedOneInstance() {
             this.counter--
           }
-          shouldResolveImmediately(KK) {
-            var wK;
-            return !!(null === (wK = Cp().grecaptcha) || void 0 === wK ? void 0 : wK.render) && (KK === this.hostLanguage || this.counter > 0 || this.librarySeparatelyLoaded)
+          shouldResolveImmediately(ww) {
+            var dw;
+            return !!(null === (dw = Ts().grecaptcha) || void 0 === dw ? void 0 : dw.render) && (ww === this.hostLanguage || this.counter > 0 || this.librarySeparatelyLoaded)
           }
         }
-        class Ep {
-          async load(KK) {
-            return new zp(KK)
+        class Bs {
+          async load(ww) {
+            return new es(ww)
           }
           clearedOneInstance() {}
         }
-        const kp = "recaptcha",
-          lp = {
+        const Ls = "recaptcha",
+          gs = {
             theme: "light",
             type: "image"
           };
-        class np {
-          constructor(KK) {
-            let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Object.assign({}, lp),
-              iK = arguments.length > 2 ? arguments[2] : void 0;
-            this.parameters = wK, this.type = kp, this.destroyed = !1, this.widgetId = null, this.tokenChangeListeners = new Set, this.renderPromise = null, this.recaptcha = null, this.auth = Mw(iK), this.isInvisible = "invisible" === this.parameters.size, HK("undefined" !== typeof document, this.auth, "operation-not-supported-in-this-environment");
-            const pK = "string" === typeof KK ? document.getElementById(KK) : KK;
-            HK(pK, this.auth, "argument-error"), this.container = pK, this.parameters.callback = this.makeTokenCallback(this.parameters.callback), this._recaptchaLoader = this.auth.settings.appVerificationDisabledForTesting ? new Ep : new Gp, this.validateStartingState()
+        class wK {
+          constructor(ww) {
+            let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Object.assign({}, gs),
+              xw = arguments.length > 2 ? arguments[2] : void 0;
+            this.parameters = dw, this.type = Ls, this.destroyed = !1, this.widgetId = null, this.tokenChangeListeners = new Set, this.renderPromise = null, this.recaptcha = null, this.auth = jd(xw), this.isInvisible = "invisible" === this.parameters.size, fw("undefined" !== typeof document, this.auth, "operation-not-supported-in-this-environment");
+            const sw = "string" === typeof ww ? document.getElementById(ww) : ww;
+            fw(sw, this.auth, "argument-error"), this.container = sw, this.parameters.callback = this.makeTokenCallback(this.parameters.callback), this._recaptchaLoader = this.auth.settings.appVerificationDisabledForTesting ? new Bs : new Xs, this.validateStartingState()
           }
           async verify() {
             this.assertNotDestroyed();
-            const KK = await this.render(),
-              wK = this.getAssertedRecaptcha(),
-              iK = wK.getResponse(KK);
-            return iK || new Promise((iK => {
-              const pK = KK => {
-                KK && (this.tokenChangeListeners.delete(pK), iK(KK))
+            const ww = await this.render(),
+              dw = this.getAssertedRecaptcha(),
+              xw = dw.getResponse(ww);
+            return xw || new Promise((xw => {
+              const sw = ww => {
+                ww && (this.tokenChangeListeners.delete(sw), xw(ww))
               };
-              this.tokenChangeListeners.add(pK), this.isInvisible && wK.execute(KK)
+              this.tokenChangeListeners.add(sw), this.isInvisible && dw.execute(ww)
             }))
           }
           render() {
             try {
               this.assertNotDestroyed()
-            } catch (KK) {
-              return Promise.reject(KK)
+            } catch (ww) {
+              return Promise.reject(ww)
             }
-            return this.renderPromise || (this.renderPromise = this.makeRenderPromise().catch((KK => {
-              throw this.renderPromise = null, KK
+            return this.renderPromise || (this.renderPromise = this.makeRenderPromise().catch((ww => {
+              throw this.renderPromise = null, ww
             }))), this.renderPromise
           }
           _reset() {
             this.assertNotDestroyed(), null !== this.widgetId && this.getAssertedRecaptcha().reset(this.widgetId)
           }
           clear() {
-            this.assertNotDestroyed(), this.destroyed = !0, this._recaptchaLoader.clearedOneInstance(), this.isInvisible || this.container.childNodes.forEach((KK => {
-              this.container.removeChild(KK)
+            this.assertNotDestroyed(), this.destroyed = !0, this._recaptchaLoader.clearedOneInstance(), this.isInvisible || this.container.childNodes.forEach((ww => {
+              this.container.removeChild(ww)
             }))
           }
           validateStartingState() {
-            HK(!this.parameters.sitekey, this.auth, "argument-error"), HK(this.isInvisible || !this.container.hasChildNodes(), this.auth, "argument-error"), HK("undefined" !== typeof document, this.auth, "operation-not-supported-in-this-environment")
+            fw(!this.parameters.sitekey, this.auth, "argument-error"), fw(this.isInvisible || !this.container.hasChildNodes(), this.auth, "argument-error"), fw("undefined" !== typeof document, this.auth, "operation-not-supported-in-this-environment")
           }
-          makeTokenCallback(KK) {
-            return wK => {
-              if (this.tokenChangeListeners.forEach((KK => KK(wK))), "function" === typeof KK) KK(wK);
-              else if ("string" === typeof KK) {
-                const iK = Cp()[KK];
-                "function" === typeof iK && iK(wK)
+          makeTokenCallback(ww) {
+            return dw => {
+              if (this.tokenChangeListeners.forEach((ww => ww(dw))), "function" === typeof ww) ww(dw);
+              else if ("string" === typeof ww) {
+                const xw = Ts()[ww];
+                "function" === typeof xw && xw(dw)
               }
             }
           }
           assertNotDestroyed() {
-            HK(!this.destroyed, this.auth, "internal-error")
+            fw(!this.destroyed, this.auth, "internal-error")
           }
           async makeRenderPromise() {
             if (await this.init(), !this.widgetId) {
-              let KK = this.container;
+              let ww = this.container;
               if (!this.isInvisible) {
-                const wK = document.createElement("div");
-                KK.appendChild(wK), KK = wK
+                const dw = document.createElement("div");
+                ww.appendChild(dw), ww = dw
               }
-              this.widgetId = this.getAssertedRecaptcha().render(KK, this.parameters)
+              this.widgetId = this.getAssertedRecaptcha().render(ww, this.parameters)
             }
             return this.widgetId
           }
           async init() {
-            HK(CK() && !Dp(), this.auth, "internal-error"), await
+            fw(Uw() && !Us(), this.auth, "internal-error"), await
             function() {
-              let KK = null;
-              return new Promise((wK => {
-                "complete" !== document.readyState ? (KK = () => wK(), window.addEventListener("load", KK)) : wK()
-              })).catch((wK => {
-                throw KK && window.removeEventListener("load", KK), wK
+              let ww = null;
+              return new Promise((dw => {
+                "complete" !== document.readyState ? (ww = () => dw(), window.addEventListener("load", ww)) : dw()
+              })).catch((dw => {
+                throw ww && window.removeEventListener("load", ww), dw
               }))
             }(), this.recaptcha = await this._recaptchaLoader.load(this.auth, this.auth.languageCode || void 0);
-            const KK = await async function(KK) {
-              return (await oK(KK, "GET", "/v1/recaptchaParams")).recaptchaSiteKey || ""
+            const ww = await async function(ww) {
+              return (await rw(ww, "GET", "/v1/recaptchaParams")).recaptchaSiteKey || ""
             }(this.auth);
-            HK(KK, this.auth, "internal-error"), this.parameters.sitekey = KK
+            fw(ww, this.auth, "internal-error"), this.parameters.sitekey = ww
           }
           getAssertedRecaptcha() {
-            return HK(this.recaptcha, this.auth, "internal-error"), this.recaptcha
+            return fw(this.recaptcha, this.auth, "internal-error"), this.recaptcha
           }
         }
-        class Bp {
-          constructor(KK, wK) {
-            this.verificationId = KK, this.onConfirmation = wK
+        class dK {
+          constructor(ww, dw) {
+            this.verificationId = ww, this.onConfirmation = dw
           }
-          confirm(KK) {
-            const wK = lw._fromVerification(this.verificationId, KK);
-            return this.onConfirmation(wK)
+          confirm(ww) {
+            const dw = gd._fromVerification(this.verificationId, ww);
+            return this.onConfirmation(dw)
           }
         }
-        async function Ka(KK, wK, iK) {
-          const aK = Mw(KK),
-            AK = await pa(aK, wK, (0, pK.N)(iK));
-          return new Bp(AK, (KK => Ii(aK, KK)))
+        async function xK(ww, dw, xw) {
+          const Kw = jd(ww),
+            ow = await oK(Kw, dw, (0, sw.N)(xw));
+          return new dK(ow, (ww => yx(Kw, ww)))
         }
-        async function wa(KK, wK, iK) {
-          const aK = (0, pK.N)(KK);
-          await Yi(!1, aK, "phone");
-          const AK = await pa(aK.auth, wK, (0, pK.N)(iK));
-          return new Bp(AK, (KK => Li(aK, KK)))
+        async function sK(ww, dw, xw) {
+          const Kw = (0, sw.N)(ww);
+          await Ix(!1, Kw, "phone");
+          const ow = await oK(Kw.auth, dw, (0, sw.N)(xw));
+          return new dK(ow, (ww => Ex(Kw, ww)))
         }
-        async function ia(KK, wK, iK) {
-          const aK = (0, pK.N)(KK),
-            AK = await pa(aK.auth, wK, (0, pK.N)(iK));
-          return new Bp(AK, (KK => Hi(aK, KK)))
+        async function KK(ww, dw, xw) {
+          const Kw = (0, sw.N)(ww),
+            ow = await oK(Kw.auth, dw, (0, sw.N)(xw));
+          return new dK(ow, (ww => fx(Kw, ww)))
         }
-        async function pa(KK, wK, iK) {
-          var pK;
-          const aK = await iK.verify();
+        async function oK(ww, dw, xw) {
+          var sw;
+          const Kw = await xw.verify();
           try {
-            let AK;
-            if (HK("string" === typeof aK, KK, "argument-error"), HK(iK.type === kp, KK, "argument-error"), AK = "string" === typeof wK ? {
-                phoneNumber: wK
-              } : wK, "session" in AK) {
-              const wK = AK.session;
-              if ("phoneNumber" in AK) {
-                HK("enroll" === wK.type, KK, "internal-error");
-                const iK = await
-                function(KK, wK) {
-                  return oK(KK, "POST", "/v2/accounts/mfaEnrollment:start", eK(KK, wK))
-                }(KK, {
-                  idToken: wK.credential,
+            let ow;
+            if (fw("string" === typeof Kw, ww, "argument-error"), fw(xw.type === Ls, ww, "argument-error"), ow = "string" === typeof dw ? {
+                phoneNumber: dw
+              } : dw, "session" in ow) {
+              const dw = ow.session;
+              if ("phoneNumber" in ow) {
+                fw("enroll" === dw.type, ww, "internal-error");
+                const xw = await
+                function(ww, dw) {
+                  return rw(ww, "POST", "/v2/accounts/mfaEnrollment:start", uw(ww, dw))
+                }(ww, {
+                  idToken: dw.credential,
                   phoneEnrollmentInfo: {
-                    phoneNumber: AK.phoneNumber,
-                    recaptchaToken: aK
+                    phoneNumber: ow.phoneNumber,
+                    recaptchaToken: Kw
                   }
                 });
-                return iK.phoneSessionInfo.sessionInfo
+                return xw.phoneSessionInfo.sessionInfo
               } {
-                HK("signin" === wK.type, KK, "internal-error");
-                const iK = (null === (pK = AK.multiFactorHint) || void 0 === pK ? void 0 : pK.uid) || AK.multiFactorUid;
-                HK(iK, KK, "missing-multi-factor-info");
-                const XK = await
-                function(KK, wK) {
-                  return oK(KK, "POST", "/v2/accounts/mfaSignIn:start", eK(KK, wK))
-                }(KK, {
-                  mfaPendingCredential: wK.credential,
-                  mfaEnrollmentId: iK,
+                fw("signin" === dw.type, ww, "internal-error");
+                const xw = (null === (sw = ow.multiFactorHint) || void 0 === sw ? void 0 : sw.uid) || ow.multiFactorUid;
+                fw(xw, ww, "missing-multi-factor-info");
+                const vw = await
+                function(ww, dw) {
+                  return rw(ww, "POST", "/v2/accounts/mfaSignIn:start", uw(ww, dw))
+                }(ww, {
+                  mfaPendingCredential: dw.credential,
+                  mfaEnrollmentId: xw,
                   phoneSignInInfo: {
-                    recaptchaToken: aK
+                    recaptchaToken: Kw
                   }
                 });
-                return XK.phoneResponseInfo.sessionInfo
+                return vw.phoneResponseInfo.sessionInfo
               }
             } {
               const {
-                sessionInfo: wK
-              } = await async function(KK, wK) {
-                return oK(KK, "POST", "/v1/accounts:sendVerificationCode", eK(KK, wK))
-              }(KK, {
-                phoneNumber: AK.phoneNumber,
-                recaptchaToken: aK
+                sessionInfo: dw
+              } = await async function(ww, dw) {
+                return rw(ww, "POST", "/v1/accounts:sendVerificationCode", uw(ww, dw))
+              }(ww, {
+                phoneNumber: ow.phoneNumber,
+                recaptchaToken: Kw
               });
-              return wK
+              return dw
             }
           } finally {
-            iK._reset()
+            xw._reset()
           }
         }
-        async function aa(KK, wK) {
-          await ui((0, pK.N)(KK), wK)
+        async function vK(ww, dw) {
+          await Vx((0, sw.N)(ww), dw)
         }
-        class Aa {
-          constructor(KK) {
-            this.providerId = Aa.PROVIDER_ID, this.auth = Mw(KK)
+        class OK {
+          constructor(ww) {
+            this.providerId = OK.PROVIDER_ID, this.auth = jd(ww)
           }
-          verifyPhoneNumber(KK, wK) {
-            return pa(this.auth, KK, (0, pK.N)(wK))
+          verifyPhoneNumber(ww, dw) {
+            return oK(this.auth, ww, (0, sw.N)(dw))
           }
-          static credential(KK, wK) {
-            return lw._fromVerification(KK, wK)
+          static credential(ww, dw) {
+            return gd._fromVerification(ww, dw)
           }
-          static credentialFromResult(KK) {
-            const wK = KK;
-            return Aa.credentialFromTaggedObject(wK)
+          static credentialFromResult(ww) {
+            const dw = ww;
+            return OK.credentialFromTaggedObject(dw)
           }
-          static credentialFromError(KK) {
-            return Aa.credentialFromTaggedObject(KK.customData || {})
+          static credentialFromError(ww) {
+            return OK.credentialFromTaggedObject(ww.customData || {})
           }
-          static credentialFromTaggedObject(KK) {
+          static credentialFromTaggedObject(ww) {
             let {
-              _tokenResponse: wK
-            } = KK;
-            if (!wK) return null;
+              _tokenResponse: dw
+            } = ww;
+            if (!dw) return null;
             const {
-              phoneNumber: iK,
-              temporaryProof: pK
-            } = wK;
-            return iK && pK ? lw._fromTokenResponse(iK, pK) : null
+              phoneNumber: xw,
+              temporaryProof: sw
+            } = dw;
+            return xw && sw ? gd._fromTokenResponse(xw, sw) : null
           }
         }
 
-        function Xa(KK, wK) {
-          return wK ? Aw(wK) : (HK(KK._popupRedirectResolver, KK, "argument-error"), KK._popupRedirectResolver)
+        function WK(ww, dw) {
+          return dw ? vd(dw) : (fw(ww._popupRedirectResolver, ww, "argument-error"), ww._popupRedirectResolver)
         }
-        Aa.PROVIDER_ID = "phone", Aa.PHONE_SIGN_IN_METHOD = "phone";
-        class Va extends Fw {
-          constructor(KK) {
-            super("custom", "custom"), this.params = KK
+        OK.PROVIDER_ID = "phone", OK.PHONE_SIGN_IN_METHOD = "phone";
+        class SK extends kd {
+          constructor(ww) {
+            super("custom", "custom"), this.params = ww
           }
-          _getIdTokenResponse(KK) {
-            return Gw(KK, this._buildIdpRequest())
+          _getIdTokenResponse(ww) {
+            return Xd(ww, this._buildIdpRequest())
           }
-          _linkToIdToken(KK, wK) {
-            return Gw(KK, this._buildIdpRequest(wK))
+          _linkToIdToken(ww, dw) {
+            return Xd(ww, this._buildIdpRequest(dw))
           }
-          _getReauthenticationResolver(KK) {
-            return Gw(KK, this._buildIdpRequest())
+          _getReauthenticationResolver(ww) {
+            return Xd(ww, this._buildIdpRequest())
           }
-          _buildIdpRequest(KK) {
-            const wK = {
+          _buildIdpRequest(ww) {
+            const dw = {
               requestUri: this.params.requestUri,
               sessionId: this.params.sessionId,
               postBody: this.params.postBody,
@@ -3535,187 +3535,187 @@ export const modules = {
               returnSecureToken: !0,
               returnIdpCredential: !0
             };
-            return KK && (wK.idToken = KK), wK
+            return ww && (dw.idToken = ww), dw
           }
         }
 
-        function ra(KK) {
-          return gi(KK.auth, new Va(KK), KK.bypassAuthState)
+        function CK(ww) {
+          return Px(ww.auth, new SK(ww), ww.bypassAuthState)
         }
 
-        function Qa(KK) {
+        function HK(ww) {
           const {
-            auth: wK,
-            user: iK
-          } = KK;
-          return HK(iK, wK, "internal-error"), qi(iK, new Va(KK), KK.bypassAuthState)
+            auth: dw,
+            user: xw
+          } = ww;
+          return fw(xw, dw, "internal-error"), Nx(xw, new SK(ww), ww.bypassAuthState)
         }
-        async function Wa(KK) {
+        async function bK(ww) {
           const {
-            auth: wK,
-            user: iK
-          } = KK;
-          return HK(iK, wK, "internal-error"), ui(iK, new Va(KK), KK.bypassAuthState)
+            auth: dw,
+            user: xw
+          } = ww;
+          return fw(xw, dw, "internal-error"), Vx(xw, new SK(ww), ww.bypassAuthState)
         }
-        class Ua {
-          constructor(KK, wK, iK, pK) {
-            let aK = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
-            this.auth = KK, this.resolver = iK, this.user = pK, this.bypassAuthState = aK, this.pendingPromise = null, this.eventManager = null, this.filter = Array.isArray(wK) ? wK : [wK]
+        class mK {
+          constructor(ww, dw, xw, sw) {
+            let Kw = arguments.length > 4 && void 0 !== arguments[4] && arguments[4];
+            this.auth = ww, this.resolver = xw, this.user = sw, this.bypassAuthState = Kw, this.pendingPromise = null, this.eventManager = null, this.filter = Array.isArray(dw) ? dw : [dw]
           }
           execute() {
-            return new Promise((async (KK, wK) => {
+            return new Promise((async (ww, dw) => {
               this.pendingPromise = {
-                resolve: KK,
-                reject: wK
+                resolve: ww,
+                reject: dw
               };
               try {
                 this.eventManager = await this.resolver._initialize(this.auth), await this.onExecution(), this.eventManager.registerConsumer(this)
-              } catch (iK) {
-                this.reject(iK)
+              } catch (xw) {
+                this.reject(xw)
               }
             }))
           }
-          async onAuthEvent(KK) {
+          async onAuthEvent(ww) {
             const {
-              urlResponse: wK,
-              sessionId: iK,
-              postBody: pK,
-              tenantId: aK,
-              error: AK,
-              type: XK
-            } = KK;
-            if (AK) return void this.reject(AK);
-            const VK = {
+              urlResponse: dw,
+              sessionId: xw,
+              postBody: sw,
+              tenantId: Kw,
+              error: ow,
+              type: vw
+            } = ww;
+            if (ow) return void this.reject(ow);
+            const Ow = {
               auth: this.auth,
-              requestUri: wK,
-              sessionId: iK,
-              tenantId: aK || void 0,
-              postBody: pK || void 0,
+              requestUri: dw,
+              sessionId: xw,
+              tenantId: Kw || void 0,
+              postBody: sw || void 0,
               user: this.user,
               bypassAuthState: this.bypassAuthState
             };
             try {
-              this.resolve(await this.getIdpTask(XK)(VK))
-            } catch (rK) {
-              this.reject(rK)
+              this.resolve(await this.getIdpTask(vw)(Ow))
+            } catch (Ww) {
+              this.reject(Ww)
             }
           }
-          onError(KK) {
-            this.reject(KK)
+          onError(ww) {
+            this.reject(ww)
           }
-          getIdpTask(KK) {
-            switch (KK) {
+          getIdpTask(ww) {
+            switch (ww) {
               case "signInViaPopup":
               case "signInViaRedirect":
-                return ra;
+                return CK;
               case "linkViaPopup":
               case "linkViaRedirect":
-                return Wa;
+                return bK;
               case "reauthViaPopup":
               case "reauthViaRedirect":
-                return Qa;
+                return HK;
               default:
-                YK(this.auth, "internal-error")
+                Iw(this.auth, "internal-error")
             }
           }
-          resolve(KK) {
-            NK(this.pendingPromise, "Pending promise was never set"), this.pendingPromise.resolve(KK), this.unregisterAndCleanUp()
+          resolve(ww) {
+            pw(this.pendingPromise, "Pending promise was never set"), this.pendingPromise.resolve(ww), this.unregisterAndCleanUp()
           }
-          reject(KK) {
-            NK(this.pendingPromise, "Pending promise was never set"), this.pendingPromise.reject(KK), this.unregisterAndCleanUp()
+          reject(ww) {
+            pw(this.pendingPromise, "Pending promise was never set"), this.pendingPromise.reject(ww), this.unregisterAndCleanUp()
           }
           unregisterAndCleanUp() {
             this.eventManager && this.eventManager.unregisterConsumer(this), this.pendingPromise = null, this.cleanUp()
           }
         }
-        const va = new JK(2e3, 1e4);
-        async function sa(KK, wK, iK) {
-          const pK = Mw(KK);
-          IK(KK, wK, wi);
-          const aK = Xa(pK, iK);
-          return new Ra(pK, "signInViaPopup", wK, aK).executeNotNull()
+        const DK = new aw(2e3, 1e4);
+        async function YK(ww, dw, xw) {
+          const sw = jd(ww);
+          yw(ww, dw, sx);
+          const Kw = WK(sw, xw);
+          return new MK(sw, "signInViaPopup", dw, Kw).executeNotNull()
         }
-        async function ja(KK, wK, iK) {
-          const aK = (0, pK.N)(KK);
-          IK(aK.auth, wK, wi);
-          const AK = Xa(aK.auth, iK);
-          return new Ra(aK.auth, "reauthViaPopup", wK, AK, aK).executeNotNull()
+        async function tK(ww, dw, xw) {
+          const Kw = (0, sw.N)(ww);
+          yw(Kw.auth, dw, sx);
+          const ow = WK(Kw.auth, xw);
+          return new MK(Kw.auth, "reauthViaPopup", dw, ow, Kw).executeNotNull()
         }
-        async function ta(KK, wK, iK) {
-          const aK = (0, pK.N)(KK);
-          IK(aK.auth, wK, wi);
-          const AK = Xa(aK.auth, iK);
-          return new Ra(aK.auth, "linkViaPopup", wK, AK, aK).executeNotNull()
+        async function cK(ww, dw, xw) {
+          const Kw = (0, sw.N)(ww);
+          yw(Kw.auth, dw, sx);
+          const ow = WK(Kw.auth, xw);
+          return new MK(Kw.auth, "linkViaPopup", dw, ow, Kw).executeNotNull()
         }
-        class Ra extends Ua {
-          constructor(KK, wK, iK, pK, aK) {
-            super(KK, wK, pK, aK), this.provider = iK, this.authWindow = null, this.pollId = null, Ra.currentPopupAction && Ra.currentPopupAction.cancel(), Ra.currentPopupAction = this
+        class MK extends mK {
+          constructor(ww, dw, xw, sw, Kw) {
+            super(ww, dw, sw, Kw), this.provider = xw, this.authWindow = null, this.pollId = null, MK.currentPopupAction && MK.currentPopupAction.cancel(), MK.currentPopupAction = this
           }
           async executeNotNull() {
-            const KK = await this.execute();
-            return HK(KK, this.auth, "internal-error"), KK
+            const ww = await this.execute();
+            return fw(ww, this.auth, "internal-error"), ww
           }
           async onExecution() {
-            NK(1 === this.filter.length, "Popup operations only handle one event");
-            const KK = Np();
-            this.authWindow = await this.resolver._openPopup(this.auth, this.provider, this.filter[0], KK), this.authWindow.associatedEvent = KK, this.resolver._originValidation(this.auth).catch((KK => {
-              this.reject(KK)
-            })), this.resolver._isIframeWebStorageSupported(this.auth, (KK => {
-              KK || this.reject(qK(this.auth, "web-storage-unsupported"))
+            pw(1 === this.filter.length, "Popup operations only handle one event");
+            const ww = fs();
+            this.authWindow = await this.resolver._openPopup(this.auth, this.provider, this.filter[0], ww), this.authWindow.associatedEvent = ww, this.resolver._originValidation(this.auth).catch((ww => {
+              this.reject(ww)
+            })), this.resolver._isIframeWebStorageSupported(this.auth, (ww => {
+              ww || this.reject(Nw(this.auth, "web-storage-unsupported"))
             })), this.pollUserCancellation()
           }
           get eventId() {
-            var KK;
-            return (null === (KK = this.authWindow) || void 0 === KK ? void 0 : KK.associatedEvent) || null
+            var ww;
+            return (null === (ww = this.authWindow) || void 0 === ww ? void 0 : ww.associatedEvent) || null
           }
           cancel() {
-            this.reject(qK(this.auth, "cancelled-popup-request"))
+            this.reject(Nw(this.auth, "cancelled-popup-request"))
           }
           cleanUp() {
-            this.authWindow && this.authWindow.close(), this.pollId && window.clearTimeout(this.pollId), this.authWindow = null, this.pollId = null, Ra.currentPopupAction = null
+            this.authWindow && this.authWindow.close(), this.pollId && window.clearTimeout(this.pollId), this.authWindow = null, this.pollId = null, MK.currentPopupAction = null
           }
           pollUserCancellation() {
-            const KK = () => {
-              var wK, iK;
-              (null === (iK = null === (wK = this.authWindow) || void 0 === wK ? void 0 : wK.window) || void 0 === iK ? void 0 : iK.closed) ? this.pollId = window.setTimeout((() => {
-                this.pollId = null, this.reject(qK(this.auth, "popup-closed-by-user"))
-              }), 8e3): this.pollId = window.setTimeout(KK, va.get())
+            const ww = () => {
+              var dw, xw;
+              (null === (xw = null === (dw = this.authWindow) || void 0 === dw ? void 0 : dw.window) || void 0 === xw ? void 0 : xw.closed) ? this.pollId = window.setTimeout((() => {
+                this.pollId = null, this.reject(Nw(this.auth, "popup-closed-by-user"))
+              }), 8e3): this.pollId = window.setTimeout(ww, DK.get())
             };
-            KK()
+            ww()
           }
         }
-        Ra.currentPopupAction = null;
-        const ca = "pendingRedirect",
-          Pa = new Map;
-        class ua extends Ua {
-          constructor(KK, wK) {
-            super(KK, ["signInViaRedirect", "linkViaRedirect", "reauthViaRedirect", "unknown"], wK, void 0, arguments.length > 2 && void 0 !== arguments[2] && arguments[2]), this.eventId = null
+        MK.currentPopupAction = null;
+        const nK = "pendingRedirect",
+          VK = new Map;
+        class IK extends mK {
+          constructor(ww, dw) {
+            super(ww, ["signInViaRedirect", "linkViaRedirect", "reauthViaRedirect", "unknown"], dw, void 0, arguments.length > 2 && void 0 !== arguments[2] && arguments[2]), this.eventId = null
           }
           async execute() {
-            let KK = Pa.get(this.auth._key());
-            if (!KK) {
+            let ww = VK.get(this.auth._key());
+            if (!ww) {
               try {
-                const wK = await async function(KK, wK) {
-                  const iK = Ia(wK),
-                    pK = ga(KK);
-                  if (!await pK._isAvailable()) return !1;
-                  const aK = "true" === await pK._get(iK);
-                  return await pK._remove(iK), aK
+                const dw = await async function(ww, dw) {
+                  const xw = EK(dw),
+                    sw = yK(ww);
+                  if (!await sw._isAvailable()) return !1;
+                  const Kw = "true" === await sw._get(xw);
+                  return await sw._remove(xw), Kw
                 }(this.resolver, this.auth) ? await super.execute() : null;
-                KK = () => Promise.resolve(wK)
-              } catch (wK) {
-                KK = () => Promise.reject(wK)
+                ww = () => Promise.resolve(dw)
+              } catch (dw) {
+                ww = () => Promise.reject(dw)
               }
-              Pa.set(this.auth._key(), KK)
+              VK.set(this.auth._key(), ww)
             }
-            return this.bypassAuthState || Pa.set(this.auth._key(), (() => Promise.resolve(null))), KK()
+            return this.bypassAuthState || VK.set(this.auth._key(), (() => Promise.resolve(null))), ww()
           }
-          async onAuthEvent(KK) {
-            if ("signInViaRedirect" === KK.type) return super.onAuthEvent(KK);
-            if ("unknown" !== KK.type) {
-              if (KK.eventId) {
-                const wK = await this.auth._redirectUserForId(KK.eventId);
-                if (wK) return this.user = wK, super.onAuthEvent(KK);
+          async onAuthEvent(ww) {
+            if ("signInViaRedirect" === ww.type) return super.onAuthEvent(ww);
+            if ("unknown" !== ww.type) {
+              if (ww.eventId) {
+                const dw = await this.auth._redirectUserForId(ww.eventId);
+                if (dw) return this.user = dw, super.onAuthEvent(ww);
                 this.resolve(null)
               }
             } else this.resolve(null)
@@ -3723,199 +3723,199 @@ export const modules = {
           async onExecution() {}
           cleanUp() {}
         }
-        async function Ya(KK, wK) {
-          return ga(KK)._set(Ia(wK), "true")
+        async function NK(ww, dw) {
+          return yK(ww)._set(EK(dw), "true")
         }
 
-        function qa(KK, wK) {
-          Pa.set(KK._key(), wK)
+        function PK(ww, dw) {
+          VK.set(ww._key(), dw)
         }
 
-        function ga(KK) {
-          return Aw(KK._redirectPersistence)
+        function yK(ww) {
+          return vd(ww._redirectPersistence)
         }
 
-        function Ia(KK) {
-          return rw(ca, KK.config.apiKey, KK.name)
+        function EK(ww) {
+          return Sd(nK, ww.config.apiKey, ww.name)
         }
 
-        function La(KK, wK, iK) {
-          return async function(KK, wK, iK) {
-            const pK = Mw(KK);
-            IK(KK, wK, wi), await pK._initializationPromise;
-            const aK = Xa(pK, iK);
-            return await Ya(aK, pK), aK._openRedirect(pK, wK, "signInViaRedirect")
-          }(KK, wK, iK)
+        function fK(ww, dw, xw) {
+          return async function(ww, dw, xw) {
+            const sw = jd(ww);
+            yw(ww, dw, sx), await sw._initializationPromise;
+            const Kw = WK(sw, xw);
+            return await NK(Kw, sw), Kw._openRedirect(sw, dw, "signInViaRedirect")
+          }(ww, dw, xw)
         }
 
-        function Ha(KK, wK, iK) {
-          return async function(KK, wK, iK) {
-            const aK = (0, pK.N)(KK);
-            IK(aK.auth, wK, wi), await aK.auth._initializationPromise;
-            const AK = Xa(aK.auth, iK);
-            await Ya(AK, aK.auth);
-            const XK = await Ca(aK);
-            return AK._openRedirect(aK.auth, wK, "reauthViaRedirect", XK)
-          }(KK, wK, iK)
+        function JK(ww, dw, xw) {
+          return async function(ww, dw, xw) {
+            const Kw = (0, sw.N)(ww);
+            yw(Kw.auth, dw, sx), await Kw.auth._initializationPromise;
+            const ow = WK(Kw.auth, xw);
+            await NK(ow, Kw.auth);
+            const vw = await iK(Kw);
+            return ow._openRedirect(Kw.auth, dw, "reauthViaRedirect", vw)
+          }(ww, dw, xw)
         }
 
-        function ha(KK, wK, iK) {
-          return async function(KK, wK, iK) {
-            const aK = (0, pK.N)(KK);
-            IK(aK.auth, wK, wi), await aK.auth._initializationPromise;
-            const AK = Xa(aK.auth, iK);
-            await Yi(!1, aK, wK.providerId), await Ya(AK, aK.auth);
-            const XK = await Ca(aK);
-            return AK._openRedirect(aK.auth, wK, "linkViaRedirect", XK)
-          }(KK, wK, iK)
+        function pK(ww, dw, xw) {
+          return async function(ww, dw, xw) {
+            const Kw = (0, sw.N)(ww);
+            yw(Kw.auth, dw, sx), await Kw.auth._initializationPromise;
+            const ow = WK(Kw.auth, xw);
+            await Ix(!1, Kw, dw.providerId), await NK(ow, Kw.auth);
+            const vw = await iK(Kw);
+            return ow._openRedirect(Kw.auth, dw, "linkViaRedirect", vw)
+          }(ww, dw, xw)
         }
-        async function Na(KK, wK) {
-          return await Mw(KK)._initializationPromise, ba(KK, wK, !1)
+        async function TK(ww, dw) {
+          return await jd(ww)._initializationPromise, UK(ww, dw, !1)
         }
-        async function ba(KK, wK) {
-          let iK = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-          const pK = Mw(KK),
-            aK = Xa(pK, wK),
-            AK = new ua(pK, aK, iK),
-            XK = await AK.execute();
-          return XK && !iK && (delete XK.user._redirectEventId, await pK._persistUserIfCurrent(XK.user), await pK._setRedirectUser(null, wK)), XK
+        async function UK(ww, dw) {
+          let xw = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+          const sw = jd(ww),
+            Kw = WK(sw, dw),
+            ow = new IK(sw, Kw, xw),
+            vw = await ow.execute();
+          return vw && !xw && (delete vw.user._redirectEventId, await sw._persistUserIfCurrent(vw.user), await sw._setRedirectUser(null, dw)), vw
         }
-        async function Ca(KK) {
-          const wK = Np(`${KK.uid}:::`);
-          return KK._redirectEventId = wK, await KK.auth._setRedirectUser(KK), await KK.auth._persistUserIfCurrent(KK), wK
+        async function iK(ww) {
+          const dw = fs(`${ww.uid}:::`);
+          return ww._redirectEventId = dw, await ww.auth._setRedirectUser(ww), await ww.auth._persistUserIfCurrent(ww), dw
         }
-        class Da {
-          constructor(KK) {
-            this.auth = KK, this.cachedEventUids = new Set, this.consumers = new Set, this.queuedRedirectEvent = null, this.hasHandledPotentialRedirect = !1, this.lastProcessedEventTime = Date.now()
+        class aK {
+          constructor(ww) {
+            this.auth = ww, this.cachedEventUids = new Set, this.consumers = new Set, this.queuedRedirectEvent = null, this.hasHandledPotentialRedirect = !1, this.lastProcessedEventTime = Date.now()
           }
-          registerConsumer(KK) {
-            this.consumers.add(KK), this.queuedRedirectEvent && this.isEventForConsumer(this.queuedRedirectEvent, KK) && (this.sendToConsumer(this.queuedRedirectEvent, KK), this.saveEventToCache(this.queuedRedirectEvent), this.queuedRedirectEvent = null)
+          registerConsumer(ww) {
+            this.consumers.add(ww), this.queuedRedirectEvent && this.isEventForConsumer(this.queuedRedirectEvent, ww) && (this.sendToConsumer(this.queuedRedirectEvent, ww), this.saveEventToCache(this.queuedRedirectEvent), this.queuedRedirectEvent = null)
           }
-          unregisterConsumer(KK) {
-            this.consumers.delete(KK)
+          unregisterConsumer(ww) {
+            this.consumers.delete(ww)
           }
-          onEvent(KK) {
-            if (this.hasEventBeenHandled(KK)) return !1;
-            let wK = !1;
-            return this.consumers.forEach((iK => {
-              this.isEventForConsumer(KK, iK) && (wK = !0, this.sendToConsumer(KK, iK), this.saveEventToCache(KK))
-            })), this.hasHandledPotentialRedirect || ! function(KK) {
-              switch (KK.type) {
+          onEvent(ww) {
+            if (this.hasEventBeenHandled(ww)) return !1;
+            let dw = !1;
+            return this.consumers.forEach((xw => {
+              this.isEventForConsumer(ww, xw) && (dw = !0, this.sendToConsumer(ww, xw), this.saveEventToCache(ww))
+            })), this.hasHandledPotentialRedirect || ! function(ww) {
+              switch (ww.type) {
                 case "signInViaRedirect":
                 case "linkViaRedirect":
                 case "reauthViaRedirect":
                   return !0;
                 case "unknown":
-                  return Ma(KK);
+                  return jK(ww);
                 default:
                   return !1
               }
-            }(KK) || (this.hasHandledPotentialRedirect = !0, wK || (this.queuedRedirectEvent = KK, wK = !0)), wK
+            }(ww) || (this.hasHandledPotentialRedirect = !0, dw || (this.queuedRedirectEvent = ww, dw = !0)), dw
           }
-          sendToConsumer(KK, wK) {
-            var iK;
-            if (KK.error && !Ma(KK)) {
-              const pK = (null === (iK = KK.error.code) || void 0 === iK ? void 0 : iK.split("auth/")[1]) || "internal-error";
-              wK.onError(qK(this.auth, pK))
-            } else wK.onAuthEvent(KK)
+          sendToConsumer(ww, dw) {
+            var xw;
+            if (ww.error && !jK(ww)) {
+              const sw = (null === (xw = ww.error.code) || void 0 === xw ? void 0 : xw.split("auth/")[1]) || "internal-error";
+              dw.onError(Nw(this.auth, sw))
+            } else dw.onAuthEvent(ww)
           }
-          isEventForConsumer(KK, wK) {
-            const iK = null === wK.eventId || !!KK.eventId && KK.eventId === wK.eventId;
-            return wK.filter.includes(KK.type) && iK
+          isEventForConsumer(ww, dw) {
+            const xw = null === dw.eventId || !!ww.eventId && ww.eventId === dw.eventId;
+            return dw.filter.includes(ww.type) && xw
           }
-          hasEventBeenHandled(KK) {
-            return Date.now() - this.lastProcessedEventTime >= 6e5 && this.cachedEventUids.clear(), this.cachedEventUids.has(Ja(KK))
+          hasEventBeenHandled(ww) {
+            return Date.now() - this.lastProcessedEventTime >= 6e5 && this.cachedEventUids.clear(), this.cachedEventUids.has(AK(ww))
           }
-          saveEventToCache(KK) {
-            this.cachedEventUids.add(Ja(KK)), this.lastProcessedEventTime = Date.now()
+          saveEventToCache(ww) {
+            this.cachedEventUids.add(AK(ww)), this.lastProcessedEventTime = Date.now()
           }
         }
 
-        function Ja(KK) {
-          return [KK.type, KK.eventId, KK.sessionId, KK.tenantId].filter((KK => KK)).join("-")
+        function AK(ww) {
+          return [ww.type, ww.eventId, ww.sessionId, ww.tenantId].filter((ww => ww)).join("-")
         }
 
-        function Ma(KK) {
+        function jK(ww) {
           let {
-            type: wK,
-            error: iK
-          } = KK;
-          return "unknown" === wK && "auth/no-auth-event" === (null === iK || void 0 === iK ? void 0 : iK.code)
+            type: dw,
+            error: xw
+          } = ww;
+          return "unknown" === dw && "auth/no-auth-event" === (null === xw || void 0 === xw ? void 0 : xw.code)
         }
-        const Oa = /^\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}$/,
-          da = /^https?/;
-        async function fa(KK) {
-          if (KK.config.emulator) return;
+        const hK = /^\d{1,3}\.\d{1,3}\.\d{1,3}\.\d{1,3}$/,
+          qK = /^https?/;
+        async function uK(ww) {
+          if (ww.config.emulator) return;
           const {
-            authorizedDomains: wK
-          } = await async function(KK) {
-            return oK(KK, "GET", "/v1/projects", arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {})
-          }(KK);
-          for (const pK of wK) try {
-            if (ea(pK)) return
-          } catch (iK) {}
-          YK(KK, "unauthorized-domain")
+            authorizedDomains: dw
+          } = await async function(ww) {
+            return rw(ww, "GET", "/v1/projects", arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {})
+          }(ww);
+          for (const sw of dw) try {
+            if (rK(sw)) return
+          } catch (xw) {}
+          Iw(ww, "unauthorized-domain")
         }
 
-        function ea(KK) {
-          const wK = bK(),
+        function rK(ww) {
+          const dw = Tw(),
             {
-              protocol: iK,
-              hostname: pK
-            } = new URL(wK);
-          if (KK.startsWith("chrome-extension://")) {
-            const aK = new URL(KK);
-            return "" === aK.hostname && "" === pK ? "chrome-extension:" === iK && KK.replace("chrome-extension://", "") === wK.replace("chrome-extension://", "") : "chrome-extension:" === iK && aK.hostname === pK
+              protocol: xw,
+              hostname: sw
+            } = new URL(dw);
+          if (ww.startsWith("chrome-extension://")) {
+            const Kw = new URL(ww);
+            return "" === Kw.hostname && "" === sw ? "chrome-extension:" === xw && ww.replace("chrome-extension://", "") === dw.replace("chrome-extension://", "") : "chrome-extension:" === xw && Kw.hostname === sw
           }
-          if (!da.test(iK)) return !1;
-          if (Oa.test(KK)) return pK === KK;
-          const aK = KK.replace(/\./g, "\\.");
-          return new RegExp("^(.+\\." + aK + "|" + aK + ")$", "i").test(pK)
+          if (!qK.test(xw)) return !1;
+          if (hK.test(ww)) return sw === ww;
+          const Kw = ww.replace(/\./g, "\\.");
+          return new RegExp("^(.+\\." + Kw + "|" + Kw + ")$", "i").test(sw)
         }
-        const oa = new JK(3e4, 6e4);
+        const lK = new aw(3e4, 6e4);
 
-        function Fa() {
-          const KK = Cp().___jsl;
-          if (null === KK || void 0 === KK ? void 0 : KK.H)
-            for (const wK of Object.keys(KK.H))
-              if (KK.H[wK].r = KK.H[wK].r || [], KK.H[wK].L = KK.H[wK].L || [], KK.H[wK].r = [...KK.H[wK].L], KK.CP)
-                for (let iK = 0; iK < KK.CP.length; iK++) KK.CP[iK] = null
+        function kK() {
+          const ww = Ts().___jsl;
+          if (null === ww || void 0 === ww ? void 0 : ww.H)
+            for (const dw of Object.keys(ww.H))
+              if (ww.H[dw].r = ww.H[dw].r || [], ww.H[dw].L = ww.H[dw].L || [], ww.H[dw].r = [...ww.H[dw].L], ww.CP)
+                for (let xw = 0; xw < ww.CP.length; xw++) ww.CP[xw] = null
         }
-        let Za = null;
+        let QK = null;
 
-        function xa(KK) {
-          return Za = Za || function(KK) {
-            return new Promise(((wK, iK) => {
-              var pK, aK, AK;
+        function RK(ww) {
+          return QK = QK || function(ww) {
+            return new Promise(((dw, xw) => {
+              var sw, Kw, ow;
 
-              function XK() {
-                Fa(), gapi.load("gapi.iframes", {
+              function vw() {
+                kK(), gapi.load("gapi.iframes", {
                   callback: () => {
-                    wK(gapi.iframes.getContext())
+                    dw(gapi.iframes.getContext())
                   },
                   ontimeout: () => {
-                    Fa(), iK(qK(KK, "network-request-failed"))
+                    kK(), xw(Nw(ww, "network-request-failed"))
                   },
-                  timeout: oa.get()
+                  timeout: lK.get()
                 })
               }
-              if (null === (aK = null === (pK = Cp().gapi) || void 0 === pK ? void 0 : pK.iframes) || void 0 === aK ? void 0 : aK.Iframe) wK(gapi.iframes.getContext());
+              if (null === (Kw = null === (sw = Ts().gapi) || void 0 === sw ? void 0 : sw.iframes) || void 0 === Kw ? void 0 : Kw.Iframe) dw(gapi.iframes.getContext());
               else {
-                if (!(null === (AK = Cp().gapi) || void 0 === AK ? void 0 : AK.load)) {
-                  const wK = Nw("iframefcb");
-                  return Cp()[wK] = () => {
-                    gapi.load ? XK() : iK(qK(KK, "network-request-failed"))
-                  }, hw(`https://apis.google.com/js/api.js?onload=${wK}`).catch((KK => iK(KK)))
+                if (!(null === (ow = Ts().gapi) || void 0 === ow ? void 0 : ow.load)) {
+                  const dw = Jd("iframefcb");
+                  return Ts()[dw] = () => {
+                    gapi.load ? vw() : xw(Nw(ww, "network-request-failed"))
+                  }, fd(`https://apis.google.com/js/api.js?onload=${dw}`).catch((ww => xw(ww)))
                 }
-                XK()
+                vw()
               }
-            })).catch((KK => {
-              throw Za = null, KK
+            })).catch((ww => {
+              throw QK = null, ww
             }))
-          }(KK), Za
+          }(ww), QK
         }
-        const ya = new JK(5e3, 15e3),
-          za = {
+        const zK = new aw(5e3, 15e3),
+          eK = {
             style: {
               position: "absolute",
               top: "-100px",
@@ -3925,102 +3925,102 @@ export const modules = {
             "aria-hidden": "true",
             tabindex: "-1"
           },
-          Sa = new Map([
+          GK = new Map([
             ["identitytoolkit.googleapis.com", "p"],
             ["staging-identitytoolkit.sandbox.googleapis.com", "s"],
             ["test-identitytoolkit.sandbox.googleapis.com", "t"]
           ]);
 
-        function ma(KK) {
-          const wK = KK.config;
-          HK(wK.authDomain, KK, "auth-domain-config-required");
-          const iK = wK.emulator ? MK(wK, "emulator/auth/iframe") : `https://${KK.config.authDomain}/__/auth/iframe`,
-            AK = {
-              apiKey: wK.apiKey,
-              appName: KK.name,
-              v: aK.f
+        function FK(ww) {
+          const dw = ww.config;
+          fw(dw.authDomain, ww, "auth-domain-config-required");
+          const xw = dw.emulator ? Aw(dw, "emulator/auth/iframe") : `https://${ww.config.authDomain}/__/auth/iframe`,
+            ow = {
+              apiKey: dw.apiKey,
+              appName: ww.name,
+              v: Kw.h
             },
-            XK = Sa.get(KK.config.apiHost);
-          XK && (AK.eid = XK);
-          const VK = KK._getFrameworks();
-          return VK.length && (AK.fw = VK.join(",")), `${iK}?${(0,pK.kb)(AK).slice(1)}`
+            vw = GK.get(ww.config.apiHost);
+          vw && (ow.eid = vw);
+          const Ow = ww._getFrameworks();
+          return Ow.length && (ow.fw = Ow.join(",")), `${xw}?${(0,sw.eb)(ow).slice(1)}`
         }
-        const Ta = {
+        const ZK = {
           location: "yes",
           resizable: "yes",
           statusbar: "yes",
           toolbar: "no"
         };
-        class Ga {
-          constructor(KK) {
-            this.window = KK, this.associatedEvent = null
+        class XK {
+          constructor(ww) {
+            this.window = ww, this.associatedEvent = null
           }
           close() {
             if (this.window) try {
               this.window.close()
-            } catch (KK) {}
+            } catch (ww) {}
           }
         }
 
-        function Ea(KK, wK, iK) {
-          let aK = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 500,
-            AK = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 600;
-          const XK = Math.max((window.screen.availHeight - AK) / 2, 0).toString(),
-            VK = Math.max((window.screen.availWidth - aK) / 2, 0).toString();
-          let rK = "";
-          const QK = Object.assign(Object.assign({}, Ta), {
-              width: aK.toString(),
-              height: AK.toString(),
-              top: XK,
-              left: VK
+        function BK(ww, dw, xw) {
+          let Kw = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 500,
+            ow = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 600;
+          const vw = Math.max((window.screen.availHeight - ow) / 2, 0).toString(),
+            Ow = Math.max((window.screen.availWidth - Kw) / 2, 0).toString();
+          let Ww = "";
+          const Sw = Object.assign(Object.assign({}, ZK), {
+              width: Kw.toString(),
+              height: ow.toString(),
+              top: vw,
+              left: Ow
             }),
-            WK = (0, pK.Q)().toLowerCase();
-          iK && (rK = sw(WK) ? "_blank" : iK), Uw(WK) && (wK = wK || "http://localhost", QK.scrollbars = "yes");
-          const UK = Object.entries(QK).reduce(((KK, wK) => {
-            let [iK, pK] = wK;
-            return `${KK}${iK}=${pK},`
+            Cw = (0, sw.P)().toLowerCase();
+          xw && (Ww = Dd(Cw) ? "_blank" : xw), bd(Cw) && (dw = dw || "http://localhost", Sw.scrollbars = "yes");
+          const Hw = Object.entries(Sw).reduce(((ww, dw) => {
+            let [xw, sw] = dw;
+            return `${ww}${xw}=${sw},`
           }), "");
           if (function() {
-              var KK;
-              return uw(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : (0, pK.Q)()) && !!(null === (KK = window.navigator) || void 0 === KK ? void 0 : KK.standalone)
-            }(WK) && "_self" !== rK) return function(KK, wK) {
-            const iK = document.createElement("a");
-            iK.href = KK, iK.target = wK;
-            const pK = document.createEvent("MouseEvent");
-            pK.initMouseEvent("click", !0, !0, window, 1, 0, 0, 0, 0, !1, !1, !1, !1, 1, null), iK.dispatchEvent(pK)
-          }(wK || "", rK), new Ga(null);
-          const vK = window.open(wK || "", rK, UK);
-          HK(vK, KK, "popup-blocked");
+              var ww;
+              return nd(arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : (0, sw.P)()) && !!(null === (ww = window.navigator) || void 0 === ww ? void 0 : ww.standalone)
+            }(Cw) && "_self" !== Ww) return function(ww, dw) {
+            const xw = document.createElement("a");
+            xw.href = ww, xw.target = dw;
+            const sw = document.createEvent("MouseEvent");
+            sw.initMouseEvent("click", !0, !0, window, 1, 0, 0, 0, 0, !1, !1, !1, !1, 1, null), xw.dispatchEvent(sw)
+          }(dw || "", Ww), new XK(null);
+          const bw = window.open(dw || "", Ww, Hw);
+          fw(bw, ww, "popup-blocked");
           try {
-            vK.focus()
-          } catch (sK) {}
-          return new Ga(vK)
+            bw.focus()
+          } catch (mw) {}
+          return new XK(bw)
         }
-        const ka = "__/auth/handler",
-          la = "emulator/auth/handler",
-          na = encodeURIComponent("fac");
-        async function Ba(KK, wK, iK, AK, XK, VK) {
-            HK(KK.config.authDomain, KK, "auth-domain-config-required"), HK(KK.config.apiKey, KK, "invalid-api-key");
-            const rK = {
-              apiKey: KK.config.apiKey,
-              appName: KK.name,
-              authType: iK,
-              redirectUrl: AK,
-              v: aK.f,
-              eventId: XK
+        const LK = "__/auth/handler",
+          gK = "emulator/auth/handler",
+          wo = encodeURIComponent("fac");
+        async function xo(ww, dw, xw, ow, vw, Ow) {
+            fw(ww.config.authDomain, ww, "auth-domain-config-required"), fw(ww.config.apiKey, ww, "invalid-api-key");
+            const Ww = {
+              apiKey: ww.config.apiKey,
+              appName: ww.name,
+              authType: xw,
+              redirectUrl: ow,
+              v: Kw.h,
+              eventId: vw
             };
-            if (wK instanceof wi) {
-              wK.setDefaultLanguage(KK.languageCode), rK.providerId = wK.providerId || "", (0, pK.T)(wK.getCustomParameters()) || (rK.customParameters = JSON.stringify(wK.getCustomParameters()));
-              for (const [KK, wK] of Object.entries(VK || {})) rK[KK] = wK
+            if (dw instanceof sx) {
+              dw.setDefaultLanguage(ww.languageCode), Ww.providerId = dw.providerId || "", (0, sw.T)(dw.getCustomParameters()) || (Ww.customParameters = JSON.stringify(dw.getCustomParameters()));
+              for (const [ww, dw] of Object.entries(Ow || {})) Ww[ww] = dw
             }
-            if (wK instanceof ii) {
-              const KK = wK.getScopes().filter((KK => "" !== KK));
-              KK.length > 0 && (rK.scopes = KK.join(","))
+            if (dw instanceof Kx) {
+              const ww = dw.getScopes().filter((ww => "" !== ww));
+              ww.length > 0 && (Ww.scopes = ww.join(","))
             }
-            KK.tenantId && (rK.tid = KK.tenantId);
-            const QK = rK;
-            for (const pK of Object.keys(QK)) void 0 === QK[pK] && delete QK[pK];
-            const WK = await KK._getAppCheckToken(),
-              UK = WK ? `#${na}=${encodeURIComponent(WK)}` : "";
-            return `${function(KK){let{config:wK}=KK;if(!wK.emulator)return`
-            https: //${wK.authDomain}/${ka}`;return MK(wK,la)}(KK)}?${(0,pK.kb)(QK).slice(1)}${UK}`}const KA="webStorageSupport";const wA=class{constructor(){this.eventManagers={},this.iframes={},this.originValidationPromises={},this._redirectPersistence=Hp,this._completeRedirectFn=ba,this._overrideRedirectResult=qa}async _openPopup(KK,wK,iK,pK){var aK;NK(null===(aK=this.eventManagers[KK._key()])||void 0===aK?void 0:aK.manager,"_initialize() not called before _openPopup()");return Ea(KK,await Ba(KK,wK,iK,bK(),pK),Np())}async _openRedirect(KK,wK,iK,pK){await this._originValidation(KK);return function(KK){Cp().location.href=KK}(await Ba(KK,wK,iK,bK(),pK)),new Promise((()=>{}))}_initialize(KK){const wK=KK._key();if(this.eventManagers[wK]){const{manager:KK,promise:iK}=this.eventManagers[wK];return KK?Promise.resolve(KK):(NK(iK,"If manager is not set, promise should be"),iK)}const iK=this.initAndGetManager(KK);return this.eventManagers[wK]={promise:iK},iK.catch((()=>{delete this.eventManagers[wK]})),iK}async initAndGetManager(KK){const wK=await async function(KK){const wK=await xa(KK),iK=Cp().gapi;return HK(iK,KK,"internal-error"),wK.open({where:document.body,url:ma(KK),messageHandlersFilter:iK.iframes.CROSS_ORIGIN_IFRAMES_FILTER,attributes:za,dontclear:!0},(wK=>new Promise((async(iK,pK)=>{await wK.restyle({setHideOnLeave:!1});const aK=qK(KK,"network-request-failed"),AK=Cp().setTimeout((()=>{pK(aK)}),ya.get());function XK(){Cp().clearTimeout(AK),iK(wK)}wK.ping(XK).then(XK,(()=>{pK(aK)}))}))))}(KK),iK=new Da(KK);return wK.register("authEvent",(wK=>{HK(null===wK||void 0===wK?void 0:wK.authEvent,KK,"invalid-auth-event");return{status:iK.onEvent(wK.authEvent)?"ACK":"ERROR"}}),gapi.iframes.CROSS_ORIGIN_IFRAMES_FILTER),this.eventManagers[KK._key()]={manager:iK},this.iframes[KK._key()]=wK,iK}_isIframeWebStorageSupported(KK,wK){this.iframes[KK._key()].send(KA,{type:KA},(iK=>{var pK;const aK=null===(pK=null===iK||void 0===iK?void 0:iK[0])||void 0===pK?void 0:pK[KA];void 0!==aK&&wK(!!aK),YK(KK,"internal-error")}),gapi.iframes.CROSS_ORIGIN_IFRAMES_FILTER)}_originValidation(KK){const wK=KK._key();return this.originValidationPromises[wK]||(this.originValidationPromises[wK]=fa(KK)),this.originValidationPromises[wK]}get _shouldInitProactively(){return Yw()||vw()||uw()}};class iA{constructor(KK){this.factorId=KK}_process(KK,wK,iK){switch(wK.type){case"enroll":return this._finalizeEnroll(KK,wK.credential,iK);case"signin":return this._finalizeSignIn(KK,wK.credential);default:return hK("unexpected MultiFactorSessionType")}}}class pA extends iA{constructor(KK){super("phone"),this.credential=KK}static _fromCredential(KK){return new pA(KK)}_finalizeEnroll(KK,wK,iK){return function(KK,wK){return oK(KK,"POST","/v2/accounts/mfaEnrollment:finalize",eK(KK,wK))}(KK,{idToken:wK,displayName:iK,phoneVerificationInfo:this.credential._makeVerificationRequest()})}_finalizeSignIn(KK,wK){return function(KK,wK){return oK(KK,"POST","/v2/accounts/mfaSignIn:finalize",eK(KK,wK))}(KK,{mfaPendingCredential:wK,phoneVerificationInfo:this.credential._makeVerificationRequest()})}}class aA{constructor(){}static assertion(KK){return pA._fromCredential(KK)}}aA.FACTOR_ID="phone";class AA{static assertionForEnrollment(KK,wK){return XA._fromSecret(KK,wK)}static assertionForSignIn(KK,wK){return XA._fromEnrollmentId(KK,wK)}static async generateSecret(KK){const wK=KK;HK("undefined"!==typeof wK.auth,"internal-error");const iK=await(pK=wK.auth,aK={idToken:wK.credential,totpEnrollmentInfo:{}},oK(pK,"POST","/v2/accounts/mfaEnrollment:start",eK(pK,aK)));var pK,aK;return VA._fromStartTotpMfaEnrollmentResponse(iK,wK.auth)}}AA.FACTOR_ID="totp";class XA extends iA{constructor(KK,wK,iK){super("totp"),this.otp=KK,this.enrollmentId=wK,this.secret=iK}static _fromSecret(KK,wK){return new XA(wK,void 0,KK)}static _fromEnrollmentId(KK,wK){return new XA(wK,KK)}async _finalizeEnroll(KK,wK,iK){return HK("undefined"!==typeof this.secret,KK,"argument-error"),function(KK,wK){return oK(KK,"POST","/v2/accounts/mfaEnrollment:finalize",eK(KK,wK))}(KK,{idToken:wK,displayName:iK,totpVerificationInfo:this.secret._makeTotpVerificationInfo(this.otp)})}async _finalizeSignIn(KK,wK){HK(void 0!==this.enrollmentId&&void 0!==this.otp,KK,"argument-error");const iK={verificationCode:this.otp};return function(KK,wK){return oK(KK,"POST","/v2/accounts/mfaSignIn:finalize",eK(KK,wK))}(KK,{mfaPendingCredential:wK,mfaEnrollmentId:this.enrollmentId,totpVerificationInfo:iK})}}class VA{constructor(KK,wK,iK,pK,aK,AK,XK){this.sessionInfo=AK,this.auth=XK,this.secretKey=KK,this.hashingAlgorithm=wK,this.codeLength=iK,this.codeIntervalSeconds=pK,this.enrollmentCompletionDeadline=aK}static _fromStartTotpMfaEnrollmentResponse(KK,wK){return new VA(KK.totpSessionInfo.sharedSecretKey,KK.totpSessionInfo.hashingAlgorithm,KK.totpSessionInfo.verificationCodeLength,KK.totpSessionInfo.periodSec,new Date(KK.totpSessionInfo.finalizeEnrollmentTime).toUTCString(),KK.totpSessionInfo.sessionInfo,wK)}_makeTotpVerificationInfo(KK){return{sessionInfo:this.sessionInfo,verificationCode:KK}}generateQrCodeUrl(KK,wK){var iK;let pK=!1;return(rA(KK)||rA(wK))&&(pK=!0),pK&&(rA(KK)&&(KK=(null===(iK=this.auth.currentUser)||void 0===iK?void 0:iK.email)||"unknownuser"),rA(wK)&&(wK=this.auth.name)),`otpauth://totp/${wK}:${KK}?secret=${this.secretKey}&issuer=${wK}&algorithm=${this.hashingAlgorithm}&digits=${this.codeLength}`}}function rA(KK){return"undefined"===typeof KK||0===(null===KK||void 0===KK?void 0:KK.length)}var QA="@firebase/auth",WA="0.23.2";class UA{constructor(KK){this.auth=KK,this.internalListeners=new Map}getUid(){var KK;return this.assertAuthConfigured(),(null===(KK=this.auth.currentUser)||void 0===KK?void 0:KK.uid)||null}async getToken(KK){if(this.assertAuthConfigured(),await this.auth._initializationPromise,!this.auth.currentUser)return null;return{accessToken:await this.auth.currentUser.getIdToken(KK)}}addAuthTokenListener(KK){if(this.assertAuthConfigured(),this.internalListeners.has(KK))return;const wK=this.auth.onIdTokenChanged((wK=>{KK((null===wK||void 0===wK?void 0:wK.stsTokenManager.accessToken)||null)}));this.internalListeners.set(KK,wK),this.updateProactiveRefresh()}removeAuthTokenListener(KK){this.assertAuthConfigured();const wK=this.internalListeners.get(KK);wK&&(this.internalListeners.delete(KK),wK(),this.updateProactiveRefresh())}assertAuthConfigured(){HK(this.auth._initializationPromise,"dependent-sdk-initialized-before-auth")}updateProactiveRefresh(){this.internalListeners.size>0?this.auth._startProactiveRefresh():this.auth._stopProactiveRefresh()}}const vA=(0,pK.L)("authIdTokenMaxAge")||300;let sA=null;const jA=KK=>async wK=>{const iK=wK&&await wK.getIdTokenResult(),pK=iK&&((new Date).getTime()-Date.parse(iK.issuedAtTime))/1e3;if(pK&&pK>vA)return;const aK=null===iK||void 0===iK?void 0:iK.token;sA!==aK&&(sA=aK,await fetch(KK,{method:aK?"POST":"DELETE",headers:aK?{Authorization:`Bearer ${aK}`}:{}}))};function tA(){let KK=arguments.length>0&&void 0!==arguments[0]?arguments[0]:(0,aK.E)();const wK=(0,aK.o)(KK,"auth");if(wK.isInitialized())return wK.getImmediate();const iK=dw(KK,{popupRedirectResolver:wA,persistence:[xp,Ip,Hp]}),AK=(0,pK.L)("authTokenSyncURL");if(AK){const KK=jA(AK);Vp(iK,KK,(()=>KK(iK.currentUser))),Xp(iK,(wK=>KK(wK)))}const XK=(0,pK.I)("auth");return XK&&fw(iK,`http://${XK}`),iK}var RA;RA="Browser",(0,aK.r)(new VK.e("auth",((KK,wK)=>{let{options:iK}=wK;const pK=KK.getProvider("app").getImmediate(),aK=KK.getProvider("heartbeat"),AK=KK.getProvider("app-check-internal"),{apiKey:XK,authDomain:VK}=pK.options;HK(XK&&!XK.includes(":"),"invalid-api-key",{appName:pK.name});const rK={apiKey:XK,authDomain:VK,clientPlatform:RA,apiHost:"identitytoolkit.googleapis.com",tokenApiHost:"securetoken.googleapis.com",apiScheme:"https",sdkClientVersion:qw(RA)},QK=new Jw(pK,aK,AK,rK);return function(KK,wK){const iK=(null===wK||void 0===wK?void 0:wK.persistence)||[],pK=(Array.isArray(iK)?iK:[iK]).map(Aw);(null===wK||void 0===wK?void 0:wK.errorMap)&&KK._updateErrorMap(wK.errorMap),KK._initializeWithPersistence(pK,null===wK||void 0===wK?void 0:wK.popupRedirectResolver)}(QK,iK),QK}),"PUBLIC").setInstantiationMode("EXPLICIT").setInstanceCreatedCallback(((KK,wK,iK)=>{KK.getProvider("auth-internal").initialize()}))),(0,aK.r)(new VK.e("auth-internal",(KK=>(KK=>new UA(KK))(Mw(KK.getProvider("auth").getImmediate()))),"PRIVATE").setInstantiationMode("EXPLICIT")),(0,aK.P)(QA,WA,function(KK){switch(KK){case"Node":return"node";case"ReactNative":return"rn";case"Worker":return"webworker";case"Cordova":return"cordova";default:return}}(RA)),(0,aK.P)(QA,WA,"esm2017")}};Object.freeze(modules);for(const KK in modules)Object.freeze(modules[KK]);
+            ww.tenantId && (Ww.tid = ww.tenantId);
+            const Sw = Ww;
+            for (const sw of Object.keys(Sw)) void 0 === Sw[sw] && delete Sw[sw];
+            const Cw = await ww._getAppCheckToken(),
+              Hw = Cw ? `#${wo}=${encodeURIComponent(Cw)}` : "";
+            return `${function(ww){let{config:dw}=ww;if(!dw.emulator)return`
+            https: //${dw.authDomain}/${LK}`;return Aw(dw,gK)}(ww)}?${(0,sw.eb)(Sw).slice(1)}${Hw}`}const so="webStorageSupport";const Ko=class{constructor(){this.eventManagers={},this.iframes={},this.originValidationPromises={},this._redirectPersistence=ys,this._completeRedirectFn=UK,this._overrideRedirectResult=PK}async _openPopup(ww,dw,xw,sw){var Kw;pw(null===(Kw=this.eventManagers[ww._key()])||void 0===Kw?void 0:Kw.manager,"_initialize() not called before _openPopup()");return BK(ww,await xo(ww,dw,xw,Tw(),sw),fs())}async _openRedirect(ww,dw,xw,sw){await this._originValidation(ww);return function(ww){Ts().location.href=ww}(await xo(ww,dw,xw,Tw(),sw)),new Promise((()=>{}))}_initialize(ww){const dw=ww._key();if(this.eventManagers[dw]){const{manager:ww,promise:xw}=this.eventManagers[dw];return ww?Promise.resolve(ww):(pw(xw,"If manager is not set, promise should be"),xw)}const xw=this.initAndGetManager(ww);return this.eventManagers[dw]={promise:xw},xw.catch((()=>{delete this.eventManagers[dw]})),xw}async initAndGetManager(ww){const dw=await async function(ww){const dw=await RK(ww),xw=Ts().gapi;return fw(xw,ww,"internal-error"),dw.open({where:document.body,url:FK(ww),messageHandlersFilter:xw.iframes.CROSS_ORIGIN_IFRAMES_FILTER,attributes:eK,dontclear:!0},(dw=>new Promise((async(xw,sw)=>{await dw.restyle({setHideOnLeave:!1});const Kw=Nw(ww,"network-request-failed"),ow=Ts().setTimeout((()=>{sw(Kw)}),zK.get());function vw(){Ts().clearTimeout(ow),xw(dw)}dw.ping(vw).then(vw,(()=>{sw(Kw)}))}))))}(ww),xw=new aK(ww);return dw.register("authEvent",(dw=>{fw(null===dw||void 0===dw?void 0:dw.authEvent,ww,"invalid-auth-event");return{status:xw.onEvent(dw.authEvent)?"ACK":"ERROR"}}),gapi.iframes.CROSS_ORIGIN_IFRAMES_FILTER),this.eventManagers[ww._key()]={manager:xw},this.iframes[ww._key()]=dw,xw}_isIframeWebStorageSupported(ww,dw){this.iframes[ww._key()].send(so,{type:so},(xw=>{var sw;const Kw=null===(sw=null===xw||void 0===xw?void 0:xw[0])||void 0===sw?void 0:sw[so];void 0!==Kw&&dw(!!Kw),Iw(ww,"internal-error")}),gapi.iframes.CROSS_ORIGIN_IFRAMES_FILTER)}_originValidation(ww){const dw=ww._key();return this.originValidationPromises[dw]||(this.originValidationPromises[dw]=uK(ww)),this.originValidationPromises[dw]}get _shouldInitProactively(){return Vd()||md()||nd()}};class oo{constructor(ww){this.factorId=ww}_process(ww,dw,xw){switch(dw.type){case"enroll":return this._finalizeEnroll(ww,dw.credential,xw);case"signin":return this._finalizeSignIn(ww,dw.credential);default:return Jw("unexpected MultiFactorSessionType")}}}class vo extends oo{constructor(ww){super("phone"),this.credential=ww}static _fromCredential(ww){return new vo(ww)}_finalizeEnroll(ww,dw,xw){return function(ww,dw){return rw(ww,"POST","/v2/accounts/mfaEnrollment:finalize",uw(ww,dw))}(ww,{idToken:dw,displayName:xw,phoneVerificationInfo:this.credential._makeVerificationRequest()})}_finalizeSignIn(ww,dw){return function(ww,dw){return rw(ww,"POST","/v2/accounts/mfaSignIn:finalize",uw(ww,dw))}(ww,{mfaPendingCredential:dw,phoneVerificationInfo:this.credential._makeVerificationRequest()})}}class Oo{constructor(){}static assertion(ww){return vo._fromCredential(ww)}}Oo.FACTOR_ID="phone";class Wo{static assertionForEnrollment(ww,dw){return So._fromSecret(ww,dw)}static assertionForSignIn(ww,dw){return So._fromEnrollmentId(ww,dw)}static async generateSecret(ww){const dw=ww;fw("undefined"!==typeof dw.auth,"internal-error");const xw=await(sw=dw.auth,Kw={idToken:dw.credential,totpEnrollmentInfo:{}},rw(sw,"POST","/v2/accounts/mfaEnrollment:start",uw(sw,Kw)));var sw,Kw;return Co._fromStartTotpMfaEnrollmentResponse(xw,dw.auth)}}Wo.FACTOR_ID="totp";class So extends oo{constructor(ww,dw,xw){super("totp"),this.otp=ww,this.enrollmentId=dw,this.secret=xw}static _fromSecret(ww,dw){return new So(dw,void 0,ww)}static _fromEnrollmentId(ww,dw){return new So(dw,ww)}async _finalizeEnroll(ww,dw,xw){return fw("undefined"!==typeof this.secret,ww,"argument-error"),function(ww,dw){return rw(ww,"POST","/v2/accounts/mfaEnrollment:finalize",uw(ww,dw))}(ww,{idToken:dw,displayName:xw,totpVerificationInfo:this.secret._makeTotpVerificationInfo(this.otp)})}async _finalizeSignIn(ww,dw){fw(void 0!==this.enrollmentId&&void 0!==this.otp,ww,"argument-error");const xw={verificationCode:this.otp};return function(ww,dw){return rw(ww,"POST","/v2/accounts/mfaSignIn:finalize",uw(ww,dw))}(ww,{mfaPendingCredential:dw,mfaEnrollmentId:this.enrollmentId,totpVerificationInfo:xw})}}class Co{constructor(ww,dw,xw,sw,Kw,ow,vw){this.sessionInfo=ow,this.auth=vw,this.secretKey=ww,this.hashingAlgorithm=dw,this.codeLength=xw,this.codeIntervalSeconds=sw,this.enrollmentCompletionDeadline=Kw}static _fromStartTotpMfaEnrollmentResponse(ww,dw){return new Co(ww.totpSessionInfo.sharedSecretKey,ww.totpSessionInfo.hashingAlgorithm,ww.totpSessionInfo.verificationCodeLength,ww.totpSessionInfo.periodSec,new Date(ww.totpSessionInfo.finalizeEnrollmentTime).toUTCString(),ww.totpSessionInfo.sessionInfo,dw)}_makeTotpVerificationInfo(ww){return{sessionInfo:this.sessionInfo,verificationCode:ww}}generateQrCodeUrl(ww,dw){var xw;let sw=!1;return(Ho(ww)||Ho(dw))&&(sw=!0),sw&&(Ho(ww)&&(ww=(null===(xw=this.auth.currentUser)||void 0===xw?void 0:xw.email)||"unknownuser"),Ho(dw)&&(dw=this.auth.name)),`otpauth://totp/${dw}:${ww}?secret=${this.secretKey}&issuer=${dw}&algorithm=${this.hashingAlgorithm}&digits=${this.codeLength}`}}function Ho(ww){return"undefined"===typeof ww||0===(null===ww||void 0===ww?void 0:ww.length)}var bo="@firebase/auth",mo="0.23.2";class Do{constructor(ww){this.auth=ww,this.internalListeners=new Map}getUid(){var ww;return this.assertAuthConfigured(),(null===(ww=this.auth.currentUser)||void 0===ww?void 0:ww.uid)||null}async getToken(ww){if(this.assertAuthConfigured(),await this.auth._initializationPromise,!this.auth.currentUser)return null;return{accessToken:await this.auth.currentUser.getIdToken(ww)}}addAuthTokenListener(ww){if(this.assertAuthConfigured(),this.internalListeners.has(ww))return;const dw=this.auth.onIdTokenChanged((dw=>{ww((null===dw||void 0===dw?void 0:dw.stsTokenManager.accessToken)||null)}));this.internalListeners.set(ww,dw),this.updateProactiveRefresh()}removeAuthTokenListener(ww){this.assertAuthConfigured();const dw=this.internalListeners.get(ww);dw&&(this.internalListeners.delete(ww),dw(),this.updateProactiveRefresh())}assertAuthConfigured(){fw(this.auth._initializationPromise,"dependent-sdk-initialized-before-auth")}updateProactiveRefresh(){this.internalListeners.size>0?this.auth._startProactiveRefresh():this.auth._stopProactiveRefresh()}}const Yo=(0,sw.L)("authIdTokenMaxAge")||300;let to=null;const co=ww=>async dw=>{const xw=dw&&await dw.getIdTokenResult(),sw=xw&&((new Date).getTime()-Date.parse(xw.issuedAtTime))/1e3;if(sw&&sw>Yo)return;const Kw=null===xw||void 0===xw?void 0:xw.token;to!==Kw&&(to=Kw,await fetch(ww,{method:Kw?"POST":"DELETE",headers:Kw?{Authorization:`Bearer ${Kw}`}:{}}))};function Mo(){let ww=arguments.length>0&&void 0!==arguments[0]?arguments[0]:(0,Kw.O)();const dw=(0,Kw.B)(ww,"auth");if(dw.isInitialized())return dw.getImmediate();const xw=qd(ww,{popupRedirectResolver:Ko,persistence:[Rs,Ns,ys]}),ow=(0,sw.L)("authTokenSyncURL");if(ow){const ww=co(ow);Os(xw,ww,(()=>ww(xw.currentUser))),vs(xw,(dw=>ww(dw)))}const vw=(0,sw.J)("auth");return vw&&ud(xw,`http://${vw}`),xw}var no;no="Browser",(0,Kw.E)(new Ow.f("auth",((ww,dw)=>{let{options:xw}=dw;const sw=ww.getProvider("app").getImmediate(),Kw=ww.getProvider("heartbeat"),ow=ww.getProvider("app-check-internal"),{apiKey:vw,authDomain:Ow}=sw.options;fw(vw&&!vw.includes(":"),"invalid-api-key",{appName:sw.name});const Ww={apiKey:vw,authDomain:Ow,clientPlatform:no,apiHost:"identitytoolkit.googleapis.com",tokenApiHost:"securetoken.googleapis.com",apiScheme:"https",sdkClientVersion:Id(no)},Sw=new Ad(sw,Kw,ow,Ww);return function(ww,dw){const xw=(null===dw||void 0===dw?void 0:dw.persistence)||[],sw=(Array.isArray(xw)?xw:[xw]).map(vd);(null===dw||void 0===dw?void 0:dw.errorMap)&&ww._updateErrorMap(dw.errorMap),ww._initializeWithPersistence(sw,null===dw||void 0===dw?void 0:dw.popupRedirectResolver)}(Sw,xw),Sw}),"PUBLIC").setInstantiationMode("EXPLICIT").setInstanceCreatedCallback(((ww,dw,xw)=>{ww.getProvider("auth-internal").initialize()}))),(0,Kw.E)(new Ow.f("auth-internal",(ww=>(ww=>new Do(ww))(jd(ww.getProvider("auth").getImmediate()))),"PRIVATE").setInstantiationMode("EXPLICIT")),(0,Kw.U)(bo,mo,function(ww){switch(ww){case"Node":return"node";case"ReactNative":return"rn";case"Worker":return"webworker";case"Cordova":return"cordova";default:return}}(no)),(0,Kw.U)(bo,mo,"esm2017")}};Object.freeze(modules);for(const ww in modules)Object.freeze(modules[ww]);

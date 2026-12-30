@@ -1,608 +1,608 @@
 export const id = 229;
 export const ids = [229];
 export const modules = {
-  42830: (KK, wK, iK) => {
-    iK.d(wK, {
-      c: () => RK,
-      g: () => PK,
-      j: () => sK,
-      k: () => YK,
-      o: () => vK,
-      q: () => uK,
-      r: () => cK
+  42888: (ww, dw, xw) => {
+    xw.d(dw, {
+      e: () => tw,
+      h: () => nw,
+      j: () => mw,
+      m: () => Iw,
+      q: () => bw,
+      t: () => Vw,
+      v: () => Mw
     });
-    var pK = iK(39786),
-      aK = iK(5036),
-      AK = iK(5038),
-      XK = iK(13716),
-      VK = iK(1966),
-      rK = iK(7344),
-      QK = iK(59),
-      WK = iK(78),
-      UK = iK(1368);
+    var sw = xw(39867),
+      Kw = xw(5027),
+      ow = xw(5035),
+      vw = xw(13466),
+      Ow = xw(2038),
+      Ww = xw(7286),
+      Sw = xw(66),
+      Cw = xw(77),
+      Hw = xw(1446);
 
-    function vK() {
-      var KK;
-      return (0, VK.i)(aK.f, (0, aK.z)()), (0, UK.jsx)(UK.Fragment, {
-        children: null === (KK = (0, aK.z)()) || void 0 === KK ? void 0 : KK.content
+    function bw() {
+      var ww;
+      return (0, Ow.j)(Kw.e, (0, Kw.z)()), (0, Hw.jsx)(Hw.Fragment, {
+        children: null === (ww = (0, Kw.z)()) || void 0 === ww ? void 0 : ww.content
       })
     }
 
-    function sK(KK) {
-      var wK;
+    function mw(ww) {
+      var dw;
       let {
-        show: iK
-      } = KK;
-      (0, VK.i)(aK.f, (0, aK.z)());
-      const rK = null === (wK = (0, aK.z)()) || void 0 === wK ? void 0 : wK.menu;
-      return (0, QK.useEffect)((() => {
-        var KK;
-        iK || (null === rK || void 0 === rK || null === (KK = rK.onClose) || void 0 === KK || KK.call(rK), (0, AK.h)())
-      }), [iK, rK]), (0, QK.useEffect)((() => iK ? (0, XK.e)(AK.o, AK.c) : void 0), [iK]), (0, UK.jsx)(pK.c, {
-        showing: iK,
+        show: xw
+      } = ww;
+      (0, Ow.j)(Kw.e, (0, Kw.z)());
+      const Ww = null === (dw = (0, Kw.z)()) || void 0 === dw ? void 0 : dw.menu;
+      return (0, Sw.useEffect)((() => {
+        var ww;
+        xw || (null === Ww || void 0 === Ww || null === (ww = Ww.onClose) || void 0 === ww || ww.call(Ww), (0, ow.o)())
+      }), [xw, Ww]), (0, Sw.useEffect)((() => xw ? (0, vw.f)(ow.t, ow.e) : void 0), [xw]), (0, Hw.jsx)(sw.c, {
+        showing: xw,
         globallyUniqueKey: "clientGameMenu",
-        children: null === rK || void 0 === rK ? void 0 : rK.content
+        children: null === Ww || void 0 === Ww ? void 0 : Ww.content
       })
     }
-    const jK = new Map;
+    const Dw = new Map;
 
-    function tK(KK) {
-      let wK = jK.get(KK);
-      return wK || (wK = new rK.b, jK.set(KK, wK)), wK
+    function Yw(ww) {
+      let dw = Dw.get(ww);
+      return dw || (dw = new Ww.e, Dw.set(ww, dw)), dw
     }
 
-    function RK(KK) {
+    function tw(ww) {
       let {
-        placement: wK = "bottom"
-      } = KK;
-      const iK = (0, QK.useRef)(null);
-      return (0, QK.useLayoutEffect)((() => tK(wK).claim(iK.current)), [wK]), (0, UK.jsx)("div", {
-        ref: iK,
-        id: `clientGameHud-${wK}`,
+        placement: dw = "bottom"
+      } = ww;
+      const xw = (0, Sw.useRef)(null);
+      return (0, Sw.useLayoutEffect)((() => Yw(dw).claim(xw.current)), [dw]), (0, Hw.jsx)("div", {
+        ref: xw,
+        id: `clientGameHud-${dw}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function cK(KK) {
-      return (0, rK.e)(tK(KK))
+    function Mw(ww) {
+      return (0, Ww.f)(Yw(ww))
     }
 
-    function PK(KK) {
+    function nw(ww) {
       let {
-        children: wK,
-        placement: iK = "bottom"
-      } = KK;
-      const pK = cK(iK);
-      return pK ? (0, WK.createPortal)(wK, pK) : null
+        children: dw,
+        placement: xw = "bottom"
+      } = ww;
+      const sw = Mw(xw);
+      return sw ? (0, Cw.createPortal)(dw, sw) : null
     }
-    const uK = new rK.b;
+    const Vw = new Ww.e;
 
-    function YK() {
-      const KK = (0, rK.e)(uK);
-      return (0, UK.jsx)("div", {
+    function Iw() {
+      const ww = (0, Ww.f)(Vw);
+      return (0, Hw.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === KK ? void 0 : {
-          "--top-hud-floor": `${KK}px`
+        style: null === ww ? void 0 : {
+          "--top-hud-floor": `${ww}px`
         },
-        children: (0, UK.jsx)(RK, {
+        children: (0, Hw.jsx)(tw, {
           placement: "topCentre"
         })
       })
     }
   },
-  39786: (KK, wK, iK) => {
-    iK.d(wK, {
-      c: () => AK
+  39867: (ww, dw, xw) => {
+    xw.d(dw, {
+      c: () => ow
     });
-    var pK = iK(7706),
-      aK = iK(7692);
+    var sw = xw(7630),
+      Kw = xw(7617);
 
-    function AK(KK) {
+    function ow(ww) {
       let {
-        children: wK,
-        showing: iK,
-        globallyUniqueKey: AK,
-        alwaysMountChildren: XK = !1,
-        doGameplayStartStopOnShow: VK = !0,
-        keepsMovement: rK = !1
-      } = KK;
-      return (0, aK.b)(!0, iK, AK, rK), (0, pK.d)(VK, iK), iK || XK ? wK : null
+        children: dw,
+        showing: xw,
+        globallyUniqueKey: ow,
+        alwaysMountChildren: vw = !1,
+        doGameplayStartStopOnShow: Ow = !0,
+        keepsMovement: Ww = !1
+      } = ww;
+      return (0, Kw.c)(!0, xw, ow, Ww), (0, sw.b)(Ow, xw), xw || vw ? dw : null
     }
   },
-  42840: (KK, wK, iK) => {
-    iK.d(wK, {
-      e: () => XK,
-      h: () => aK,
-      j: () => AK
+  42896: (ww, dw, xw) => {
+    xw.d(dw, {
+      d: () => vw,
+      h: () => Kw,
+      l: () => ow
     });
-    var pK = iK(59);
+    var sw = xw(66);
 
-    function aK(KK) {
-      return VK(KK, rK)
+    function Kw(ww) {
+      return Ow(ww, Ww)
     }
 
-    function AK(KK) {
-      return VK(KK, QK)
+    function ow(ww) {
+      return Ow(ww, Sw)
     }
 
-    function XK(KK) {
-      return `${Math.floor(KK/60)}:${String(KK%60).padStart(2,"0")}`
+    function vw(ww) {
+      return `${Math.floor(ww/60)}:${String(ww%60).padStart(2,"0")}`
     }
 
-    function VK(KK, wK) {
-      const [, iK] = (0, pK.useState)(null);
-      return (0, pK.useEffect)((() => {
-        if (0 === KK) return;
-        const pK = window.setInterval((() => {
-          const pK = wK(KK);
-          iK((wK => (null === wK || void 0 === wK ? void 0 : wK.endsAt) === KK && wK.value === pK ? wK : {
-            endsAt: KK,
-            value: pK
+    function Ow(ww, dw) {
+      const [, xw] = (0, sw.useState)(null);
+      return (0, sw.useEffect)((() => {
+        if (0 === ww) return;
+        const sw = window.setInterval((() => {
+          const sw = dw(ww);
+          xw((dw => (null === dw || void 0 === dw ? void 0 : dw.endsAt) === ww && dw.value === sw ? dw : {
+            endsAt: ww,
+            value: sw
           }))
         }), 250);
         return () => {
-          window.clearInterval(pK)
+          window.clearInterval(sw)
         }
-      }), [KK, wK]), wK(KK)
+      }), [ww, dw]), dw(ww)
     }
 
-    function rK(KK) {
-      return (KK - performance.now()) / 1e3
+    function Ww(ww) {
+      return (ww - performance.now()) / 1e3
     }
 
-    function QK(KK) {
-      return Math.max(0, Math.ceil(rK(KK)))
+    function Sw(ww) {
+      return Math.max(0, Math.ceil(Ww(ww)))
     }
   },
-  13716: (KK, wK, iK) => {
-    iK.d(wK, {
-      d: () => AK,
-      e: () => aK
+  13466: (ww, dw, xw) => {
+    xw.d(dw, {
+      d: () => ow,
+      f: () => Kw
     });
-    let pK = null;
-    const aK = function(KK) {
-        const wK = {
-          cycle: KK,
+    let sw = null;
+    const Kw = function(ww) {
+        const dw = {
+          cycle: ww,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return pK = wK, () => {
-          pK === wK && (pK = null)
+        return sw = dw, () => {
+          sw === dw && (sw = null)
         }
       },
-      AK = () => {
-        var KK;
-        return null !== (KK = pK) && void 0 !== KK && KK.canCycle() ? pK.cycle : null
+      ow = () => {
+        var ww;
+        return null !== (ww = sw) && void 0 !== ww && ww.canCycle() ? sw.cycle : null
       }
   },
-  66111: (KK, wK, iK) => {
-    iK.d(wK, {
-      e: () => aK
+  65709: (ww, dw, xw) => {
+    xw.d(dw, {
+      c: () => Kw
     });
-    const pK = 1e3;
+    const sw = 1e3;
 
-    function aK(KK, wK) {
-      const iK = performance.now() + KK;
-      return 0 !== wK && Math.abs(iK - wK) < pK ? wK : iK
+    function Kw(ww, dw) {
+      const xw = performance.now() + ww;
+      return 0 !== dw && Math.abs(xw - dw) < sw ? dw : xw
     }
   },
-  66118: (KK, wK, iK) => {
-    iK.d(wK, {
-      d: () => XK
+  65711: (ww, dw, xw) => {
+    xw.d(dw, {
+      e: () => vw
     });
-    var pK = iK(2796),
-      aK = iK(66101),
-      AK = iK(1368);
+    var sw = xw(2877),
+      Kw = xw(65698),
+      ow = xw(1446);
 
-    function XK(KK) {
+    function vw(ww) {
       let {
-        status: wK,
-        cards: iK
-      } = KK;
-      const XK = (0, pK.k)("localPlayerAlive");
-      return (0, aK.m)() ? null : (0, AK.jsxs)(AK.Fragment, {
-        children: [wK, XK && iK]
+        status: dw,
+        cards: xw
+      } = ww;
+      const vw = (0, sw.k)("localPlayerAlive");
+      return (0, Kw.n)() ? null : (0, ow.jsxs)(ow.Fragment, {
+        children: [dw, vw && xw]
       })
     }
   },
-  66124: (KK, wK, iK) => {
-    iK.d(wK, {
-      c: () => qK,
-      e: () => IK,
-      i: () => uK,
-      m: () => gK
+  65716: (ww, dw, xw) => {
+    xw.d(dw, {
+      e: () => Nw,
+      i: () => yw,
+      k: () => Vw,
+      n: () => Pw
     });
-    var pK = iK(59),
-      aK = iK(1340),
-      AK = iK.n(aK),
-      XK = iK(1884),
-      VK = iK(1574),
-      rK = iK(7335),
-      QK = iK(1388),
-      WK = iK(42840),
-      UK = iK(1135),
-      vK = iK(26),
-      sK = iK(1496),
-      jK = iK(29),
-      tK = iK(66133),
-      RK = iK(66151),
-      cK = iK(1368);
-    const PK = 10;
+    var sw = xw(66),
+      Kw = xw(1412),
+      ow = xw.n(Kw),
+      vw = xw(1943),
+      Ow = xw(1649),
+      Ww = xw(7265),
+      Sw = xw(1470),
+      Cw = xw(42896),
+      Hw = xw(1189),
+      bw = xw(14),
+      mw = xw(1567),
+      Dw = xw(17),
+      Yw = xw(65718),
+      tw = xw(65725),
+      Mw = xw(1446);
+    const nw = 10;
 
-    function uK(KK) {
+    function Vw(ww) {
       let {
-        waiting: wK,
-        waitingFor: iK,
-        startsAt: aK,
-        lead: AK,
-        children: XK
-      } = KK;
-      const [WK, sK] = (0, pK.useState)(null), [PK, uK] = (0, pK.useState)(null), {
-        isTouchScreen: qK
-      } = (0, vK.t)(["isTouchScreen"]), gK = (0, UK.l)(QK.s) && qK, {
-        top: IK,
-        belowToasts: LK
-      } = (0, rK.ab)(WK, PK, !1, gK);
-      (0, tK.b)(gK ? null : WK, IK);
-      const HK = null === LK ? IK : Math.max(null !== IK && void 0 !== IK ? IK : 0, LK);
-      return (0, pK.useLayoutEffect)((() => {
-        jK.m.OU(RK.d)
-      }), [HK]), (0, cK.jsx)("div", {
-        ref: uK,
+        waiting: dw,
+        waitingFor: xw,
+        startsAt: Kw,
+        lead: ow,
+        children: vw
+      } = ww;
+      const [Cw, mw] = (0, sw.useState)(null), [nw, Vw] = (0, sw.useState)(null), {
+        isTouchScreen: Nw
+      } = (0, bw.o)(["isTouchScreen"]), Pw = (0, Hw.j)(Sw.l) && Nw, {
+        top: yw,
+        belowToasts: Ew
+      } = (0, Ww._)(Cw, nw, !1, Pw);
+      (0, Yw.e)(Pw ? null : Cw, yw);
+      const fw = null === Ew ? yw : Math.max(null !== yw && void 0 !== yw ? yw : 0, Ew);
+      return (0, sw.useLayoutEffect)((() => {
+        Dw.m.Mb(tw.e)
+      }), [fw]), (0, Mw.jsx)("div", {
+        ref: Vw,
         className: "LobbyStatusContainer",
-        style: null === HK ? void 0 : {
-          top: HK
+        style: null === fw ? void 0 : {
+          top: fw
         },
-        children: (0, cK.jsxs)("div", {
-          ref: sK,
+        children: (0, Mw.jsxs)("div", {
+          ref: mw,
           className: "LobbyStatus",
-          children: [(0, cK.jsx)(YK, {
-            waiting: wK,
-            waitingFor: iK,
-            startsAt: aK,
-            lead: AK
-          }), void 0 !== XK && (0, cK.jsx)(VK.d, {
+          children: [(0, Mw.jsx)(Iw, {
+            waiting: dw,
+            waitingFor: xw,
+            startsAt: Kw,
+            lead: ow
+          }), void 0 !== vw && (0, Mw.jsx)(Ow.e, {
             level: 3,
             surface: "hud",
             className: "LobbyStatusRow",
-            children: XK
+            children: vw
           })]
         })
       })
     }
 
-    function YK(KK) {
+    function Iw(ww) {
       let {
-        waiting: wK,
-        waitingFor: iK,
-        startsAt: pK,
-        lead: aK
-      } = KK;
+        waiting: dw,
+        waitingFor: xw,
+        startsAt: sw,
+        lead: Kw
+      } = ww;
       const {
-        t: XK
-      } = (0, sK.C)(), rK = (0, WK.j)(wK ? 0 : pK);
-      return (0, cK.jsxs)(VK.d, {
+        t: vw
+      } = (0, mw.I)(), Ww = (0, Cw.l)(dw ? 0 : sw);
+      return (0, Mw.jsxs)(Ow.e, {
         level: 3,
         surface: "hud",
         className: "LobbyCountdown",
-        children: [void 0 !== aK && (0, cK.jsx)("span", {
+        children: [void 0 !== Kw && (0, Mw.jsx)("span", {
           className: "LobbyCountdownLead",
-          children: aK
-        }), wK && (0, cK.jsx)("span", {
+          children: Kw
+        }), dw && (0, Mw.jsx)("span", {
           className: "LobbyCountdownLabel",
-          children: void 0 === iK ? XK("clientGameLobby:waiting") : XK(1 === iK ? "clientGameLobby:waitingFor_one" : "clientGameLobby:waitingFor_many", {
-            count: iK
+          children: void 0 === xw ? vw("clientGameLobby:waiting") : vw(1 === xw ? "clientGameLobby:waitingFor_one" : "clientGameLobby:waitingFor_many", {
+            count: xw
           })
-        }), !wK && (0, cK.jsxs)(cK.Fragment, {
-          children: [(0, cK.jsx)("span", {
+        }), !dw && (0, Mw.jsxs)(Mw.Fragment, {
+          children: [(0, Mw.jsx)("span", {
             className: "LobbyCountdownLabel",
-            children: XK("clientGameLobby:startingIn")
-          }), (0, cK.jsx)("span", {
-            className: AK()("LobbyCountdownTime", {
-              Soon: rK < PK
+            children: vw("clientGameLobby:startingIn")
+          }), (0, Mw.jsx)("span", {
+            className: ow()("LobbyCountdownTime", {
+              Soon: Ww < nw
             }),
-            children: (0, WK.e)(rK)
+            children: (0, Cw.d)(Ww)
           })]
         })]
       })
     }
 
-    function qK(KK) {
+    function Nw(ww) {
       let {
-        count: wK,
-        cap: iK,
-        mine: pK,
-        style: aK,
-        label: XK,
-        className: VK,
-        title: rK
-      } = KK;
+        count: dw,
+        cap: xw,
+        mine: sw,
+        style: Kw,
+        label: vw,
+        className: Ow,
+        title: Ww
+      } = ww;
       const {
-        t: QK
-      } = (0, sK.C)();
-      return (0, cK.jsxs)("span", {
-        className: AK()("LobbyPad", VK, {
-          Mine: pK,
-          Full: wK >= iK
+        t: Sw
+      } = (0, mw.I)();
+      return (0, Mw.jsxs)("span", {
+        className: ow()("LobbyPad", Ow, {
+          Mine: sw,
+          Full: dw >= xw
         }),
-        style: aK,
-        title: rK,
-        children: [XK, (0, cK.jsx)("span", {
+        style: Kw,
+        title: Ww,
+        children: [vw, (0, Mw.jsx)("span", {
           className: "LobbyPadCount",
-          children: QK("clientGameLobby:teamCount", {
-            count: wK,
-            cap: iK
+          children: Sw("clientGameLobby:teamCount", {
+            count: dw,
+            cap: xw
           })
         })]
       })
     }
 
-    function gK(KK) {
+    function Pw(ww) {
       let {
-        onPad: wK
-      } = KK;
+        onPad: dw
+      } = ww;
       const {
-        t: iK
-      } = (0, sK.C)(), {
-        isTouchScreen: pK
-      } = (0, vK.t)(["isTouchScreen"]);
-      return (0, cK.jsx)("span", {
+        t: xw
+      } = (0, mw.I)(), {
+        isTouchScreen: sw
+      } = (0, bw.o)(["isTouchScreen"]);
+      return (0, Mw.jsx)("span", {
         className: "LobbyTeamHint",
-        children: iK(pK ? "clientGameLobby:teamHintTouch" : wK ? "clientGameLobby:teamHintSwitch" : "clientGameLobby:teamHintPick")
+        children: xw(sw ? "clientGameLobby:teamHintTouch" : dw ? "clientGameLobby:teamHintSwitch" : "clientGameLobby:teamHintPick")
       })
     }
 
-    function IK(KK) {
+    function yw(ww) {
       let {
-        count: wK,
-        max: iK
-      } = KK;
+        count: dw,
+        max: xw
+      } = ww;
       const {
-        t: pK
-      } = (0, sK.C)();
-      return (0, cK.jsxs)("span", {
+        t: sw
+      } = (0, mw.I)();
+      return (0, Mw.jsxs)("span", {
         className: "LobbyPlayers",
-        children: [(0, cK.jsx)(XK.b, {
+        children: [(0, Mw.jsx)(vw.b, {
           name: "user-group"
-        }), pK("clientGameLobby:players", {
-          count: wK,
-          max: iK
+        }), sw("clientGameLobby:players", {
+          count: dw,
+          max: xw
         })]
       })
     }
   },
-  66151: (KK, wK, iK) => {
-    iK.d(wK, {
-      d: () => WK,
-      g: () => PK
+  65725: (ww, dw, xw) => {
+    xw.d(dw, {
+      e: () => Cw,
+      f: () => nw
     });
-    var pK = iK(59),
-      aK = iK(5157),
-      AK = iK(2925),
-      XK = iK(7061),
-      VK = iK(7335),
-      rK = iK(1388),
-      QK = iK(29);
-    const WK = "lobbyStatusMoved",
-      UK = 4,
-      vK = 1e3,
-      sK = [".LobbyStatus"],
-      jK = [...sK, ".ChatIconWrapper", ".ChatInputWrapper"],
-      tK = [...jK, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
-      RK = [".BottomMiddleElements > *", "#clientGameHud-bottom > *", ".MiddleTextBottom .MiddleText", ".ControlsTutorialDiv"],
-      cK = [...RK, ".HotBarContainer.Touch .TouchInventoryKey"];
+    var sw = xw(66),
+      Kw = xw(5132),
+      ow = xw(3009),
+      vw = xw(6990),
+      Ow = xw(7265),
+      Ww = xw(1470),
+      Sw = xw(17);
+    const Cw = "lobbyStatusMoved",
+      Hw = 4,
+      bw = 1e3,
+      mw = [".LobbyStatus"],
+      Dw = [...mw, ".ChatIconWrapper", ".ChatInputWrapper"],
+      Yw = [...Dw, ".InGameUi .TopRightIcons", ".InGameUi .TopRightElementsRight"],
+      tw = [".BottomMiddleElements > *", "#clientGameHud-bottom > *", ".MiddleTextBottom .MiddleText", ".ControlsTutorialDiv"],
+      Mw = [...tw, ".HotBarContainer.Touch .TouchInventoryKey"];
 
-    function PK(KK, wK) {
-      const [iK, PK] = (0, pK.useState)(null), uK = (0, pK.useRef)(!1);
-      uK.current = null !== iK;
-      const YK = (0, pK.useRef)(null);
-      return (0, pK.useLayoutEffect)((() => {
-        if (!KK) return;
-        let iK = !1;
-        const pK = () => {
-          const wK = document.querySelector(VK.p);
-          return uK.current && null !== wK && (0, VK.S)(wK, KK.getBoundingClientRect(), UK)
+    function nw(ww, dw) {
+      const [xw, nw] = (0, sw.useState)(null), Vw = (0, sw.useRef)(!1);
+      Vw.current = null !== xw;
+      const Iw = (0, sw.useRef)(null);
+      return (0, sw.useLayoutEffect)((() => {
+        if (!ww) return;
+        let xw = !1;
+        const sw = () => {
+          const dw = document.querySelector(Ow.p);
+          return Vw.current && null !== dw && (0, Ow.S)(dw, ww.getBoundingClientRect(), Hw)
         };
-        let qK = [];
-        const gK = () => {
-          var aK;
-          qK = (0, VK.I)(HK, qK, [...document.querySelectorAll(`${VK.m}, ${VK.p}`)]);
-          const XK = KK.getBoundingClientRect(),
-            QK = KK => [...document.querySelectorAll(KK.join(","))].flatMap((KK => {
-              const wK = KK.getBoundingClientRect(),
-                iK = (wK.left + wK.right) / 2,
-                pK = (0, AK.d)(KK) && !KK.closest(".HudPreviewStage");
-              return wK.width > 0 && wK.height > 0 && iK > XK.left && iK < XK.right && pK ? [wK] : []
+        let Nw = [];
+        const Pw = () => {
+          var Kw;
+          Nw = (0, Ow.J)(fw, Nw, [...document.querySelectorAll(`${Ow.l}, ${Ow.p}`)]);
+          const vw = ww.getBoundingClientRect(),
+            Sw = ww => [...document.querySelectorAll(ww.join(","))].flatMap((ww => {
+              const dw = ww.getBoundingClientRect(),
+                xw = (dw.left + dw.right) / 2,
+                sw = (0, ow.e)(ww) && !ww.closest(".HudPreviewStage");
+              return dw.width > 0 && dw.height > 0 && xw > vw.left && xw < vw.right && sw ? [dw] : []
             })),
-            WK = wK && matchMedia("(orientation: portrait)").matches,
-            vK = wK && ((0, rK.s)(window.innerWidth, window.innerHeight) || matchMedia(rK.e).matches);
-          let uK = WK ? jK : sK;
-          vK && (uK = tK);
-          let YK = null !== (aK = (() => {
-            const KK = document.querySelector(VK.p),
-              wK = KK && (0, VK.Q)(KK);
-            return iK = null !== wK && (iK || pK()), iK ? wK : null
-          })()) && void 0 !== aK ? aK : 0;
-          for (const KK of QK(uK)) YK = Math.max(YK, KK.bottom);
-          let gK = WK && !vK ? window.innerHeight / 2 : window.innerHeight;
-          for (const KK of QK(vK ? RK : cK)) gK = Math.min(gK, KK.top);
-          const IK = {
-            top: YK + UK,
-            bottom: Math.max(YK + UK, gK - UK)
+            Cw = dw && matchMedia("(orientation: portrait)").matches,
+            bw = dw && ((0, Ww.l)(window.innerWidth, window.innerHeight) || matchMedia(Ww.b).matches);
+          let Vw = Cw ? Dw : mw;
+          bw && (Vw = Yw);
+          let Iw = null !== (Kw = (() => {
+            const ww = document.querySelector(Ow.p),
+              dw = ww && (0, Ow.O)(ww);
+            return xw = null !== dw && (xw || sw()), xw ? dw : null
+          })()) && void 0 !== Kw ? Kw : 0;
+          for (const ww of Sw(Vw)) Iw = Math.max(Iw, ww.bottom);
+          let Pw = Cw && !bw ? window.innerHeight / 2 : window.innerHeight;
+          for (const ww of Sw(bw ? tw : Mw)) Pw = Math.min(Pw, ww.top);
+          const yw = {
+            top: Iw + Hw,
+            bottom: Math.max(Iw + Hw, Pw - Hw)
           };
-          PK((KK => (null === KK || void 0 === KK ? void 0 : KK.top) === IK.top && KK.bottom === IK.bottom ? KK : IK))
+          nw((ww => (null === ww || void 0 === ww ? void 0 : ww.top) === yw.top && ww.bottom === yw.bottom ? ww : yw))
         };
-        let IK = 0;
-        const LK = () => {
-            cancelAnimationFrame(IK), IK = requestAnimationFrame(gK)
+        let yw = 0;
+        const Ew = () => {
+            cancelAnimationFrame(yw), yw = requestAnimationFrame(Pw)
           },
-          HK = new ResizeObserver(LK);
-        gK(), YK.current = () => {
-          !iK && pK() && gK()
+          fw = new ResizeObserver(Ew);
+        Pw(), Iw.current = () => {
+          !xw && sw() && Pw()
         };
-        const hK = setInterval(gK, vK);
-        window.addEventListener("resize", LK);
-        const NK = [(0, QK.o)(aK.g, LK), (0, QK.o)(XK.d, LK), (0, QK.o)(WK, LK), (0, QK.o)(VK.e, LK)];
+        const Jw = setInterval(Pw, bw);
+        window.addEventListener("resize", Ew);
+        const pw = [(0, Sw.q)(Kw.d, Ew), (0, Sw.q)(vw.b, Ew), (0, Sw.q)(Cw, Ew), (0, Sw.q)(Ow.e, Ew)];
         return () => {
-          YK.current = null, HK.disconnect(), clearInterval(hK), cancelAnimationFrame(IK), window.removeEventListener("resize", LK);
-          for (const KK of NK) KK()
+          Iw.current = null, fw.disconnect(), clearInterval(Jw), cancelAnimationFrame(yw), window.removeEventListener("resize", Ew);
+          for (const ww of pw) ww()
         }
-      }), [KK, wK]), (0, pK.useLayoutEffect)((() => {
-        var KK;
-        null === (KK = YK.current) || void 0 === KK || KK.call(YK)
-      }), [iK]), iK
+      }), [ww, dw]), (0, sw.useLayoutEffect)((() => {
+        var ww;
+        null === (ww = Iw.current) || void 0 === ww || ww.call(Iw)
+      }), [xw]), xw
     }
   },
-  66101: (KK, wK, iK) => {
-    iK.d(wK, {
-      d: () => vK,
-      h: () => RK,
-      j: () => tK,
-      k: () => sK,
-      m: () => jK,
-      n: () => UK
+  65698: (ww, dw, xw) => {
+    xw.d(dw, {
+      e: () => bw,
+      g: () => tw,
+      i: () => Yw,
+      j: () => mw,
+      n: () => Dw,
+      r: () => Hw
     });
-    var pK = iK(59),
-      aK = iK(1340),
-      AK = iK.n(aK),
-      XK = iK(2796),
-      VK = iK(3745),
-      rK = iK(1574),
-      QK = iK(1552),
-      WK = iK(1368);
+    var sw = xw(66),
+      Kw = xw(1412),
+      ow = xw.n(Kw),
+      vw = xw(2877),
+      Ow = xw(3765),
+      Ww = xw(1649),
+      Sw = xw(1631),
+      Cw = xw(1446);
 
-    function UK() {
-      const KK = (0, XK.k)("hiddenPlayerNames");
-      return (0, pK.useCallback)((wK => "" === wK ? "" : (0, QK.g)(wK, KK)), [KK])
+    function Hw() {
+      const ww = (0, vw.k)("hiddenPlayerNames");
+      return (0, sw.useCallback)((dw => "" === dw ? "" : (0, Sw.g)(dw, ww)), [ww])
     }
 
-    function vK(KK) {
-      var wK;
+    function bw(ww) {
+      var dw;
       let {
-        playerId: iK
-      } = KK;
-      const pK = null === (wK = (0, XK.k)("players").byId[iK]) || void 0 === wK ? void 0 : wK.cosmetics;
-      return (0, WK.jsx)(VK.b, {
-        cosmetics: null !== pK && void 0 !== pK ? pK : {}
+        playerId: xw
+      } = ww;
+      const sw = null === (dw = (0, vw.k)("players").byId[xw]) || void 0 === dw ? void 0 : dw.cosmetics;
+      return (0, Cw.jsx)(Ow.e, {
+        cosmetics: null !== sw && void 0 !== sw ? sw : {}
       })
     }
 
-    function sK() {
-      return (0, XK.h)("players", (KK => KK.localId))
+    function mw() {
+      return (0, vw.j)("players", (ww => ww.localId))
     }
 
-    function jK() {
-      return (0, XK.h)("connectedGame", (KK => KK.replay))
+    function Dw() {
+      return (0, vw.j)("connectedGame", (ww => ww.replay))
     }
 
-    function tK(KK) {
+    function Yw(ww) {
       let {
-        icon: wK,
-        value: iK,
-        label: pK,
-        gold: aK = !1,
-        surface: XK
-      } = KK;
-      return (0, WK.jsxs)(rK.d, {
+        icon: dw,
+        value: xw,
+        label: sw,
+        gold: Kw = !1,
+        surface: vw
+      } = ww;
+      return (0, Cw.jsxs)(Ww.e, {
         level: 2,
-        surface: XK,
+        surface: vw,
         className: "MatchStat",
-        children: [(0, WK.jsxs)("b", {
-          className: AK()("FullyFancyText", {
-            Gold: aK
+        children: [(0, Cw.jsxs)("b", {
+          className: ow()("FullyFancyText", {
+            Gold: Kw
           }),
-          children: [wK, iK]
-        }), (0, WK.jsx)("span", {
+          children: [dw, xw]
+        }), (0, Cw.jsx)("span", {
           className: "SmallTextBold",
-          children: pK
+          children: sw
         })]
       })
     }
 
-    function RK(KK) {
+    function tw(ww) {
       let {
-        children: wK
-      } = KK;
-      return (0, WK.jsx)("div", {
+        children: dw
+      } = ww;
+      return (0, Cw.jsx)("div", {
         className: "MatchResultsTitle FullyFancyText",
-        children: wK
+        children: dw
       })
     }
   },
-  66142: (KK, wK, iK) => {
-    iK.d(wK, {
-      c: () => VK
+  65721: (ww, dw, xw) => {
+    xw.d(dw, {
+      c: () => Ow
     });
-    var pK = iK(59),
-      aK = iK(7335),
-      AK = iK(29),
-      XK = iK(2477);
+    var sw = xw(66),
+      Kw = xw(7265),
+      ow = xw(17),
+      vw = xw(2579);
 
-    function VK(KK, wK, iK, VK) {
-      const rK = (0, pK.useRef)(VK);
-      rK.current = VK, (0, pK.useLayoutEffect)((() => {
-        if (!KK) return;
+    function Ow(ww, dw, xw, Ow) {
+      const Ww = (0, sw.useRef)(Ow);
+      Ww.current = Ow, (0, sw.useLayoutEffect)((() => {
+        if (!ww) return;
         const {
-          offsetVar: wK,
-          gapRem: pK,
-          find: VK,
-          watch: QK
-        } = iK, WK = KK => {
-          const iK = null === KK ? "" : `${KK}px`;
-          document.body.style.getPropertyValue(wK) !== iK && (document.body.style.setProperty(wK, iK), AK.m.OU(aK.e))
-        }, UK = new ResizeObserver((() => {
-          sK()
+          offsetVar: dw,
+          gapRem: sw,
+          find: Ow,
+          watch: Sw
+        } = xw, Cw = ww => {
+          const xw = null === ww ? "" : `${ww}px`;
+          document.body.style.getPropertyValue(dw) !== xw && (document.body.style.setProperty(dw, xw), ow.m.Mb(Kw.e))
+        }, Hw = new ResizeObserver((() => {
+          mw()
         }));
-        UK.observe(KK);
-        let vK = [];
-        const sK = () => {
-          var wK;
+        Hw.observe(ww);
+        let bw = [];
+        const mw = () => {
+          var dw;
           (() => {
-            const KK = [aK.m, ...void 0 === QK ? [] : [QK]].map((KK => document.querySelector(KK))).filter((KK => null !== KK));
-            vK = (0, aK.I)(UK, vK, KK)
+            const ww = [Kw.l, ...void 0 === Sw ? [] : [Sw]].map((ww => document.querySelector(ww))).filter((ww => null !== ww));
+            bw = (0, Kw.J)(Hw, bw, ww)
           })();
-          const iK = KK.getBoundingClientRect(),
-            AK = VK(iK);
-          if (null === (wK = rK.current) || void 0 === wK || wK.call(rK, AK ? {
-              part: AK,
-              rect: iK
-            } : null), !AK) return void WK(null);
-          const sK = pK * (0, XK.getRemInPx)(),
-            jK = AK.getBoundingClientRect().top - parseFloat(getComputedStyle(AK).marginTop);
-          WK(Math.max(Math.ceil(sK), Math.ceil(iK.bottom + aK.v - jK)))
+          const xw = ww.getBoundingClientRect(),
+            ow = Ow(xw);
+          if (null === (dw = Ww.current) || void 0 === dw || dw.call(Ww, ow ? {
+              part: ow,
+              rect: xw
+            } : null), !ow) return void Cw(null);
+          const mw = sw * (0, vw.getRemInPx)(),
+            Dw = ow.getBoundingClientRect().top - parseFloat(getComputedStyle(ow).marginTop);
+          Cw(Math.max(Math.ceil(mw), Math.ceil(xw.bottom + Kw.x - Dw)))
         };
-        sK(), window.addEventListener("resize", sK);
-        const jK = setInterval(sK, aK.d);
+        mw(), window.addEventListener("resize", mw);
+        const Dw = setInterval(mw, Kw.b);
         return () => {
-          var KK;
-          clearInterval(jK), UK.disconnect(), window.removeEventListener("resize", sK), WK(null), null === (KK = rK.current) || void 0 === KK || KK.call(rK, null)
+          var ww;
+          clearInterval(Dw), Hw.disconnect(), window.removeEventListener("resize", mw), Cw(null), null === (ww = Ww.current) || void 0 === ww || ww.call(Ww, null)
         }
-      }), [KK, wK, iK])
+      }), [ww, dw, xw])
     }
   },
-  66133: (KK, wK, iK) => {
-    iK.d(wK, {
-      b: () => XK
+  65718: (ww, dw, xw) => {
+    xw.d(dw, {
+      e: () => vw
     });
-    var pK = iK(7335),
-      aK = iK(66142);
-    const AK = {
+    var sw = xw(7265),
+      Kw = xw(65721);
+    const ow = {
       offsetVar: "--clientGameToastsOffset",
       gapRem: .6,
-      find: KK => {
-        const wK = document.querySelector(pK.p);
-        return wK && (0, pK.M)(wK, KK) ? wK : null
+      find: ww => {
+        const dw = document.querySelector(sw.p);
+        return dw && (0, sw.K)(dw, ww) ? dw : null
       },
-      watch: pK.p
+      watch: sw.p
     };
 
-    function XK(KK, wK, iK) {
-      (0, aK.c)(KK, wK, AK, iK && (KK => {
-        iK(null !== KK && (0, pK.W)(KK.part, KK.rect))
+    function vw(ww, dw, xw) {
+      (0, Kw.c)(ww, dw, ow, xw && (ww => {
+        xw(null !== ww && (0, sw.U)(ww.part, ww.rect))
       }))
     }
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

@@ -1,253 +1,253 @@
 export const id = 65;
 export const ids = [65];
 export const modules = {
-  44867: (KK, wK, iK) => {
-    iK.d(wK, {
-      b: () => rK,
-      f: () => AK,
-      h: () => aK
+  44901: (ww, dw, xw) => {
+    xw.d(dw, {
+      d: () => Ww,
+      e: () => ow,
+      i: () => Kw
     });
-    const pK = 6e3;
+    const sw = 6e3;
 
-    function aK(KK, wK) {
-      return [Math.floor(KK[0] / wK) * wK, Math.floor(KK[1] / wK) * wK, Math.floor(KK[2] / wK) * wK]
+    function Kw(ww, dw) {
+      return [Math.floor(ww[0] / dw) * dw, Math.floor(ww[1] / dw) * dw, Math.floor(ww[2] / dw) * dw]
     }
 
-    function AK(KK) {
-      const wK = (null !== KK && void 0 !== KK ? KK : "").match(/-?\d+(?:\.\d+)?/g);
-      return wK && wK.length >= 3 ? [Number(wK[0]), Number(wK[1]), Number(wK[2])] : null
+    function ow(ww) {
+      const dw = (null !== ww && void 0 !== ww ? ww : "").match(/-?\d+(?:\.\d+)?/g);
+      return dw && dw.length >= 3 ? [Number(dw[0]), Number(dw[1]), Number(dw[2])] : null
     }
 
-    function XK(KK, wK) {
-      return KK === wK ? String(KK) : `${KK}-${wK}`
+    function vw(ww, dw) {
+      return ww === dw ? String(ww) : `${ww}-${dw}`
     }
 
-    function VK(KK, wK, iK, pK) {
-      const aK = [];
-      let AK = new Map;
-      for (let XK = KK[2]; XK < KK[2] + wK; XK++) {
-        const VK = new Map;
-        let rK = KK[0];
-        for (; rK < KK[0] + wK;) {
-          const aK = pK(rK, iK, XK);
-          let QK = rK;
-          for (; QK + 1 < KK[0] + wK && pK(QK + 1, iK, XK) === aK;) QK++;
-          if (null !== aK) {
-            const KK = `${rK} ${QK} ${aK}`,
-              wK = AK.get(KK);
-            wK ? (wK.z1 = XK, AK.delete(KK), VK.set(KK, wK)) : VK.set(KK, {
-              x0: rK,
-              x1: QK,
-              z0: XK,
-              z1: XK,
-              name: aK
+    function Ow(ww, dw, xw, sw) {
+      const Kw = [];
+      let ow = new Map;
+      for (let vw = ww[2]; vw < ww[2] + dw; vw++) {
+        const Ow = new Map;
+        let Ww = ww[0];
+        for (; Ww < ww[0] + dw;) {
+          const Kw = sw(Ww, xw, vw);
+          let Sw = Ww;
+          for (; Sw + 1 < ww[0] + dw && sw(Sw + 1, xw, vw) === Kw;) Sw++;
+          if (null !== Kw) {
+            const ww = `${Ww} ${Sw} ${Kw}`,
+              dw = ow.get(ww);
+            dw ? (dw.z1 = vw, ow.delete(ww), Ow.set(ww, dw)) : Ow.set(ww, {
+              x0: Ww,
+              x1: Sw,
+              z0: vw,
+              z1: vw,
+              name: Kw
             })
           }
-          rK = QK + 1
+          Ww = Sw + 1
         }
-        aK.push(...AK.values()), AK = VK
+        Kw.push(...ow.values()), ow = Ow
       }
-      return aK.push(...AK.values()), aK.sort(((KK, wK) => KK.z0 - wK.z0 || KK.x0 - wK.x0)).map((KK => `x${XK(KK.x0,KK.x1)} z${XK(KK.z0,KK.z1)} ${KK.name}`))
+      return Kw.push(...ow.values()), Kw.sort(((ww, dw) => ww.z0 - dw.z0 || ww.x0 - dw.x0)).map((ww => `x${vw(ww.x0,ww.x1)} z${vw(ww.z0,ww.z1)} ${ww.name}`))
     }
 
-    function rK(KK, wK, iK, aK) {
-      let AK = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : pK;
-      const rK = [KK[0] + wK - 1, KK[1] + wK - 1, KK[2] + wK - 1],
-        QK = null !== aK && aK.every(((wK, iK) => Math.floor(wK) >= KK[iK] && Math.floor(wK) <= rK[iK])),
-        WK = [`The chunk from ${KK.join(" ")} to ${rK.join(" ")}. Each line is one layer (y), with boxes of one block: x from-to, z from-to, then the block. Air is left out.`];
-      null !== aK && WK.push(`The player's feet are at ${aK.map(Math.floor).join(" ")}, ${QK?"in this chunk":"outside this chunk"}.`);
-      const UK = [];
-      for (let pK = KK[1]; pK <= rK[1]; pK++) {
-        const aK = VK(KK, wK, pK, iK).join("; "),
-          AK = UK[UK.length - 1];
-        (null === AK || void 0 === AK ? void 0 : AK.boxes) === aK ? AK.to = pK : UK.push({
-          from: pK,
-          to: pK,
-          boxes: aK
+    function Ww(ww, dw, xw, Kw) {
+      let ow = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : sw;
+      const Ww = [ww[0] + dw - 1, ww[1] + dw - 1, ww[2] + dw - 1],
+        Sw = null !== Kw && Kw.every(((dw, xw) => Math.floor(dw) >= ww[xw] && Math.floor(dw) <= Ww[xw])),
+        Cw = [`The chunk from ${ww.join(" ")} to ${Ww.join(" ")}. Each line is one layer (y), with boxes of one block: x from-to, z from-to, then the block. Air is left out.`];
+      null !== Kw && Cw.push(`The player's feet are at ${Kw.map(Math.floor).join(" ")}, ${Sw?"in this chunk":"outside this chunk"}.`);
+      const Hw = [];
+      for (let sw = ww[1]; sw <= Ww[1]; sw++) {
+        const Kw = Ow(ww, dw, sw, xw).join("; "),
+          ow = Hw[Hw.length - 1];
+        (null === ow || void 0 === ow ? void 0 : ow.boxes) === Kw ? ow.to = sw : Hw.push({
+          from: sw,
+          to: sw,
+          boxes: Kw
         })
       }
-      const vK = UK.filter((KK => "" !== KK.boxes));
-      0 === vK.length && WK.push("It is all air.");
-      let sK = WK.join("\n").length;
-      for (const pK of vK) {
-        const KK = `y${XK(pK.from,pK.to)}: ${pK.boxes}`;
-        if (sK += KK.length + 1, sK > AK) {
-          WK.push(`Cut short: the layers from y${pK.from} up aren't shown, as there are too many blocks.`);
+      const bw = Hw.filter((ww => "" !== ww.boxes));
+      0 === bw.length && Cw.push("It is all air.");
+      let mw = Cw.join("\n").length;
+      for (const sw of bw) {
+        const ww = `y${vw(sw.from,sw.to)}: ${sw.boxes}`;
+        if (mw += ww.length + 1, mw > ow) {
+          Cw.push(`Cut short: the layers from y${sw.from} up aren't shown, as there are too many blocks.`);
           break
         }
-        WK.push(KK)
+        Cw.push(ww)
       }
-      return WK.join("\n")
+      return Cw.join("\n")
     }
   },
-  13815: (KK, wK, iK) => {
-    iK.d(wK, {
-      e: () => aK
+  13565: (ww, dw, xw) => {
+    xw.d(dw, {
+      b: () => Kw
     });
-    var pK = iK(26);
+    var sw = xw(14);
 
-    function aK() {
-      return !pK.e.get("isTouchScreen") && null !== document.pointerLockElement
+    function Kw() {
+      return !sw.c.get("isTouchScreen") && null !== document.pointerLockElement
     }
   },
-  43097: (KK, wK, iK) => {
-    iK.d(wK, {
-      b: () => XK,
-      d: () => AK,
-      g: () => aK
+  43146: (ww, dw, xw) => {
+    xw.d(dw, {
+      b: () => vw,
+      d: () => ow,
+      f: () => Kw
     });
-    const pK = [.25, .5, 1, 2, 4, 8, 16];
+    const sw = [.25, .5, 1, 2, 4, 8, 16];
 
-    function aK(KK, wK) {
-      const iK = pK;
-      let aK = iK.indexOf(KK);
-      return -1 === aK && (aK = iK.findIndex((wK => wK >= KK)), -1 === aK && (aK = iK.length - 1)), "up" === wK ? iK[Math.min(aK + 1, iK.length - 1)] : iK[Math.max(aK - 1, 0)]
+    function Kw(ww, dw) {
+      const xw = sw;
+      let Kw = xw.indexOf(ww);
+      return -1 === Kw && (Kw = xw.findIndex((dw => dw >= ww)), -1 === Kw && (Kw = xw.length - 1)), "up" === dw ? xw[Math.min(Kw + 1, xw.length - 1)] : xw[Math.max(Kw - 1, 0)]
     }
 
-    function AK(KK) {
-      return KK <= pK[0]
+    function ow(ww) {
+      return ww <= sw[0]
     }
 
-    function XK(KK) {
-      return KK >= pK[pK.length - 1]
+    function vw(ww) {
+      return ww >= sw[sw.length - 1]
     }
   },
-  13733: (KK, wK, iK) => {
-    iK.d(wK, {
-      b: () => VK,
-      d: () => WK,
-      e: () => XK,
-      g: () => rK,
-      h: () => QK,
-      j: () => UK
+  13484: (ww, dw, xw) => {
+    xw.d(dw, {
+      d: () => Ow,
+      e: () => Cw,
+      f: () => vw,
+      h: () => Ww,
+      l: () => Sw,
+      p: () => Hw
     });
-    var pK = iK(29),
-      aK = iK(2765);
+    var sw = xw(17),
+      Kw = xw(2849);
 
-    function AK() {
-      var KK, wK;
-      return null !== (KK = null === (wK = aK.e.get("_spectatorHud")) || void 0 === wK ? void 0 : wK.watchingId) && void 0 !== KK ? KK : null
+    function ow() {
+      var ww, dw;
+      return null !== (ww = null === (dw = Kw.c.get("_spectatorHud")) || void 0 === dw ? void 0 : dw.watchingId) && void 0 !== ww ? ww : null
     }
 
-    function XK() {
-      return null !== AK()
+    function vw() {
+      return null !== ow()
     }
 
-    function VK() {
-      var KK;
-      return null !== (null !== (KK = aK.e.get("_spectatorHud")) && void 0 !== KK ? KK : null)
+    function Ow() {
+      var ww;
+      return null !== (null !== (ww = Kw.c.get("_spectatorHud")) && void 0 !== ww ? ww : null)
     }
 
-    function rK(KK) {
+    function Ww(ww) {
       return function() {
-        XK() || KK(...arguments)
+        vw() || ww(...arguments)
       }
     }
 
-    function QK(KK) {
-      const wK = rK(KK),
-        iK = [(0, pK.o)("yourAttackHit", wK), (0, pK.o)("damagedByOtherPlayer", wK), (0, pK.o)("localGunHitmarker", KK)];
+    function Sw(ww) {
+      const dw = Ww(ww),
+        xw = [(0, sw.q)("yourAttackHit", dw), (0, sw.q)("damagedByOtherPlayer", dw), (0, sw.q)("localGunHitmarker", ww)];
       return () => {
-        for (const KK of iK) KK()
+        for (const ww of xw) ww()
       }
     }
 
-    function WK(KK, wK) {
-      if (null === KK || void 0 === KK) return !1;
-      const iK = AK();
-      return null === iK ? wK(KK) : `${KK}` === `${iK}`
+    function Cw(ww, dw) {
+      if (null === ww || void 0 === ww) return !1;
+      const xw = ow();
+      return null === xw ? dw(ww) : `${ww}` === `${xw}`
     }
 
-    function UK(KK) {
-      let wK = AK();
-      return aK.e.subscribe("_spectatorHud", (() => {
-        const iK = AK();
-        iK !== wK && (wK = iK, KK(iK))
+    function Hw(ww) {
+      let dw = ow();
+      return Kw.c.subscribe("_spectatorHud", (() => {
+        const xw = ow();
+        xw !== dw && (dw = xw, ww(xw))
       }))
     }
   },
-  42192: (KK, wK, iK) => {
-    iK.d(wK, {
-      c: () => VK,
-      g: () => XK
+  42284: (ww, dw, xw) => {
+    xw.d(dw, {
+      e: () => Ow,
+      g: () => vw
     });
-    var pK = iK(6927);
-    let aK = null,
-      AK = null;
+    var sw = xw(6871);
+    let Kw = null,
+      ow = null;
 
-    function XK() {
-      return AK ??= iK.e(309).then((() => iK(42044))).then((KK => {
+    function vw() {
+      return ow ??= xw.e(309).then((() => xw(42112))).then((ww => {
         let {
-          ITEM_SPRITES: wK,
-          ITEM_SPRITES_WITHOUT_FILE: iK,
-          ITEM_FILES_WITHOUT_SPRITE: AK
-        } = KK;
-        aK = function(KK, wK, iK) {
-          const aK = new Set,
-            AK = (0, pK.w)(wK);
-          let XK = 0;
-          for (const [pK, VK] of KK.entries()) pK === AK[XK] ? XK++ : aK.add(VK);
-          if ("" !== iK)
-            for (const VK of iK.split(pK.u)) aK.add(VK);
-          return aK
-        }(wK.split(pK.u), iK, AK)
-      }), (KK => {
-        throw AK = null, KK
-      })), AK
+          ITEM_SPRITES: dw,
+          ITEM_SPRITES_WITHOUT_FILE: xw,
+          ITEM_FILES_WITHOUT_SPRITE: ow
+        } = ww;
+        Kw = function(ww, dw, xw) {
+          const Kw = new Set,
+            ow = (0, sw.t)(dw);
+          let vw = 0;
+          for (const [sw, Ow] of ww.entries()) sw === ow[vw] ? vw++ : Kw.add(Ow);
+          if ("" !== xw)
+            for (const Ow of xw.split(sw.r)) Kw.add(Ow);
+          return Kw
+        }(dw.split(sw.r), xw, ow)
+      }), (ww => {
+        throw ow = null, ww
+      })), ow
     }
 
-    function VK(KK) {
-      var wK, iK;
-      return null !== (wK = null === (iK = aK) || void 0 === iK ? void 0 : iK.has(KK)) && void 0 !== wK && wK
+    function Ow(ww) {
+      var dw, xw;
+      return null !== (dw = null === (xw = Kw) || void 0 === xw ? void 0 : xw.has(ww)) && void 0 !== dw && dw
     }
   },
-  8622: (KK, wK, iK) => {
-    iK.d(wK, {
-      e: () => YK,
-      g: () => cK
+  8500: (ww, dw, xw) => {
+    xw.d(dw, {
+      c: () => Iw,
+      f: () => Mw
     });
-    var pK = iK(1765),
-      aK = iK(29);
-    var AK = iK(146);
-    var XK = iK(430);
-    var VK = iK(4964),
-      rK = iK(8627),
-      QK = iK(8654),
-      WK = iK(8414);
-    class UK {
-      constructor(KK, wK, iK, pK, aK, AK) {
-        this.id = KK, this.type = wK, this.parameters = iK, this.tearDownNotification = pK, this.onDonePromise = aK, this.resolveRequest = AK
+    var sw = xw(1825),
+      Kw = xw(17);
+    var ow = xw(161);
+    var vw = xw(476);
+    var Ow = xw(4964),
+      Ww = xw(8507),
+      Sw = xw(8531),
+      Cw = xw(8301);
+    class Hw {
+      constructor(ww, dw, xw, sw, Kw, ow) {
+        this.id = ww, this.type = dw, this.parameters = xw, this.tearDownNotification = sw, this.onDonePromise = Kw, this.resolveRequest = ow
       }
     }
-    const vK = new Set(["primary-fire", "alt-fire", "TouchDig", "TouchInteract", "TouchBoost"]);
-    class sK {
-      constructor(KK, wK, iK, pK, aK, AK) {
-        this.id = KK, this.type = wK, this.parameters = iK, this.resolveRequest = pK, this.onDonePromise = aK, this.tearDownNotification = AK, this.mouseSub = null, this.stopInputActions = null, this.stopShellTicks = null, this.tickSub = null, this.implementation = void 0, this.isCompleted = !1;
-        const XK = cK[wK];
-        if (!XK) throw console.error(`No QTE implementation registered for type: ${wK}`), new Error(`No QTE implementation registered for type: ${wK}`);
-        this.implementation = new XK(iK, (KK => {
-          this.isCompleted = !0, this.resolveRequest(KK)
+    const bw = new Set(["primary-fire", "alt-fire", "TouchDig", "TouchInteract", "TouchBoost"]);
+    class mw {
+      constructor(ww, dw, xw, sw, Kw, ow) {
+        this.id = ww, this.type = dw, this.parameters = xw, this.resolveRequest = sw, this.onDonePromise = Kw, this.tearDownNotification = ow, this.mouseSub = null, this.stopInputActions = null, this.stopShellTicks = null, this.tickSub = null, this.implementation = void 0, this.isCompleted = !1;
+        const vw = Mw[dw];
+        if (!vw) throw console.error(`No QTE implementation registered for type: ${dw}`), new Error(`No QTE implementation registered for type: ${dw}`);
+        this.implementation = new vw(xw, (ww => {
+          this.isCompleted = !0, this.resolveRequest(ww)
         }), this.tearDownNotification), this.setupInputHandlers()
       }
       setupInputHandlers() {
-        this.mouseSub = aK.m.subscribe("QTEMouseState", (KK => {
+        this.mouseSub = Kw.m.subscribe("QTEMouseState", (ww => {
           let {
-            isDown: wK
-          } = KK;
-          this.isCompleted || this.implementation.handleMouseInput(wK)
-        })), this.stopInputActions = (0, QK.i)((KK => {
-          this.isCompleted || !vK.has(KK.action) && !(0, QK.e)(KK) || this.implementation.handleMouseInput(KK.down)
-        })), this.tickSub = aK.m.subscribe("noaTick", (KK => {
+            isDown: dw
+          } = ww;
+          this.isCompleted || this.implementation.handleMouseInput(dw)
+        })), this.stopInputActions = (0, Sw.i)((ww => {
+          this.isCompleted || !bw.has(ww.action) && !(0, Sw.e)(ww) || this.implementation.handleMouseInput(ww.down)
+        })), this.tickSub = Kw.m.subscribe("noaTick", (ww => {
           if (this.isCompleted) return;
-          const wK = KK / 1e3;
-          this.implementation.handleTick(wK)
-        })), this.stopShellTicks = (0, rK.r)((() => {
-          this.isCompleted || this.implementation.handleTick(VK.s / 1e3)
+          const dw = ww / 1e3;
+          this.implementation.handleTick(dw)
+        })), this.stopShellTicks = (0, Ww.z)((() => {
+          this.isCompleted || this.implementation.handleTick(Ow.r / 1e3)
         }))
       }
       cleanup() {
-        var KK, wK;
-        this.mouseSub && (aK.m.unsubscribe(this.mouseSub), this.mouseSub = null), null === (KK = this.stopInputActions) || void 0 === KK || KK.call(this), this.stopInputActions = null, null === (wK = this.stopShellTicks) || void 0 === wK || wK.call(this), this.stopShellTicks = null, this.tickSub && (aK.m.unsubscribe(this.tickSub), this.tickSub = null)
+        var ww, dw;
+        this.mouseSub && (Kw.m.unsubscribe(this.mouseSub), this.mouseSub = null), null === (ww = this.stopInputActions) || void 0 === ww || ww.call(this), this.stopInputActions = null, null === (dw = this.stopShellTicks) || void 0 === dw || dw.call(this), this.stopShellTicks = null, this.tickSub && (Kw.m.unsubscribe(this.tickSub), this.tickSub = null)
       }
       async waitUntilDone() {
         await this.onDonePromise
@@ -259,28 +259,28 @@ export const modules = {
         this.isCompleted = !0, this.cleanup(), this.implementation.tearDown()
       }
     }
-    const jK = new pK.e,
-      tK = new Map;
-    let RK = null;
-    const cK = {
+    const Dw = new sw.b,
+      Yw = new Map;
+    let tw = null;
+    const Mw = {
       progressBar: class {
-        constructor(KK, wK, iK) {
-          var pK, aK, AK, XK;
-          this.resolveRequest = wK, this.tearDownNotification = iK, this.progress = 0, this.ga = void 0, this.Ia = void 0, this.La = void 0, this.isCompleted = !1, this.clickCount = 0, this.parameters = void 0, this.type = "progressBar";
-          const VK = KK;
-          this.ga = null !== (pK = VK.ga) && void 0 !== pK ? pK : .075, this.Ia = null !== (aK = VK.Ia) && void 0 !== aK ? aK : 1, this.progress = null !== (AK = VK.qa) && void 0 !== AK ? AK : 30, this.La = null !== (XK = VK.La) && void 0 !== XK && XK, this.parameters = VK
+        constructor(ww, dw, xw) {
+          var sw, Kw, ow, vw;
+          this.resolveRequest = dw, this.tearDownNotification = xw, this.progress = 0, this.kK = void 0, this.QK = void 0, this.RK = void 0, this.isCompleted = !1, this.clickCount = 0, this.parameters = void 0, this.type = "progressBar";
+          const Ow = ww;
+          this.kK = null !== (sw = Ow.kK) && void 0 !== sw ? sw : .075, this.QK = null !== (Kw = Ow.QK) && void 0 !== Kw ? Kw : 1, this.progress = null !== (ow = Ow.lK) && void 0 !== ow ? ow : 30, this.RK = null !== (vw = Ow.RK) && void 0 !== vw && vw, this.parameters = Ow
         }
-        handleMouseInput(KK) {
-          KK && !this.isCompleted && (this.clickCount++, this.progress += this.Ia, this.progress >= 100 && this.complete(!0))
+        handleMouseInput(ww) {
+          ww && !this.isCompleted && (this.clickCount++, this.progress += this.QK, this.progress >= 100 && this.complete(!0))
         }
         handleTick() {
           if (!this.isCompleted)
-            if (this.progress -= this.ga, this.La && this.progress <= 0) this.complete(!1);
+            if (this.progress -= this.kK, this.RK && this.progress <= 0) this.complete(!1);
             else if (this.progress <= 0) this.progress = 0;
           else if (this.progress >= 100) return void this.complete(!0)
         }
-        complete(KK) {
-          this.isCompleted = !0, this.resolveRequest(KK)
+        complete(ww) {
+          this.isCompleted = !0, this.resolveRequest(ww)
         }
         getState() {
           return {
@@ -298,30 +298,30 @@ export const modules = {
         }
       },
       timedClick: class {
-        constructor(KK, wK, iK) {
-          var pK;
-          this.resolveRequest = wK, this.tearDownNotification = iK, this.startTime = void 0, this.timeWindowMs = void 0, this.isCompleted = !1, this.parameters = void 0, this.type = "timedClick", this.parameters = KK, this.timeWindowMs = null !== (pK = this.parameters.Na) && void 0 !== pK ? pK : 3e3, this.startTime = Date.now()
+        constructor(ww, dw, xw) {
+          var sw;
+          this.resolveRequest = dw, this.tearDownNotification = xw, this.startTime = void 0, this.timeWindowMs = void 0, this.isCompleted = !1, this.parameters = void 0, this.type = "timedClick", this.parameters = ww, this.timeWindowMs = null !== (sw = this.parameters.GK) && void 0 !== sw ? sw : 3e3, this.startTime = Date.now()
         }
-        handleMouseInput(KK) {
-          if (!KK || this.isCompleted) return;
+        handleMouseInput(ww) {
+          if (!ww || this.isCompleted) return;
           Date.now() - this.startTime <= this.timeWindowMs && this.complete(!0)
         }
         handleTick() {
           if (this.isCompleted) return;
           Date.now() - this.startTime > this.timeWindowMs && this.complete(!1)
         }
-        complete(KK) {
-          this.isCompleted = !0, this.resolveRequest(KK)
+        complete(ww) {
+          this.isCompleted = !0, this.resolveRequest(ww)
         }
         getState() {
-          const KK = Date.now() - this.startTime,
-            wK = Math.max(0, this.timeWindowMs - KK);
+          const ww = Date.now() - this.startTime,
+            dw = Math.max(0, this.timeWindowMs - ww);
           return {
             type: this.type,
             parameters: this.parameters,
             state: {
-              timeRemaining: wK,
-              Na: this.timeWindowMs
+              timeRemaining: dw,
+              GK: this.timeWindowMs
             },
             isActive: !0
           }
@@ -331,49 +331,49 @@ export const modules = {
         }
       },
       gravityBar: class {
-        constructor(KK, wK, iK) {
-          var pK;
-          this.resolveRequest = wK, this.tearDownNotification = iK, this.parameters = void 0, this.type = "gravityBar", this.catchZonePosition = .5, this.catchZoneVelocity = 0, this.isMouseDown = !1, this.moverPosition = .5, this.moverTarget = Math.random(), this.ticksUntilDirectionChange = void 0, this.progress = void 0, this.isCompleted = !1;
-          const aK = KK;
+        constructor(ww, dw, xw) {
+          var sw;
+          this.resolveRequest = dw, this.tearDownNotification = xw, this.parameters = void 0, this.type = "gravityBar", this.catchZonePosition = .5, this.catchZoneVelocity = 0, this.isMouseDown = !1, this.moverPosition = .5, this.moverTarget = Math.random(), this.ticksUntilDirectionChange = void 0, this.progress = void 0, this.isCompleted = !1;
+          const Kw = ww;
           this.parameters = {
-            ...aK,
-            Ja: AK.b.clamp(aK.Ja, .05, 1)
-          }, this.progress = null !== (pK = aK.qa) && void 0 !== pK ? pK : 30, this.ticksUntilDirectionChange = this.randomNumTicksUntilDirectionChange()
+            ...Kw,
+            BK: ow.d.clamp(Kw.BK, .05, 1)
+          }, this.progress = null !== (sw = Kw.lK) && void 0 !== sw ? sw : 30, this.ticksUntilDirectionChange = this.randomNumTicksUntilDirectionChange()
         }
-        handleMouseInput(KK) {
-          this.isMouseDown = KK
+        handleMouseInput(ww) {
+          this.isMouseDown = ww
         }
-        handleTick(KK) {
-          this.isCompleted || (this.updateMover(), this.updateCatchZone(), this.updateProgress(KK))
+        handleTick(ww) {
+          this.isCompleted || (this.updateMover(), this.updateCatchZone(), this.updateProgress(ww))
         }
         updateMover() {
           this.ticksUntilDirectionChange--, (this.ticksUntilDirectionChange <= 0 || Math.abs(this.moverPosition - this.moverTarget) < .02) && this.pickNewMoverTarget();
-          const KK = Math.sign(this.moverTarget - this.moverPosition);
-          this.moverPosition += KK * this.parameters.Ma * .004, this.moverPosition = Math.max(0, Math.min(1, this.moverPosition))
+          const ww = Math.sign(this.moverTarget - this.moverPosition);
+          this.moverPosition += ww * this.parameters.LK * .004, this.moverPosition = Math.max(0, Math.min(1, this.moverPosition))
         }
         pickNewMoverTarget() {
           this.moverTarget = Math.random(), this.ticksUntilDirectionChange = this.randomNumTicksUntilDirectionChange()
         }
         randomNumTicksUntilDirectionChange() {
-          const KK = AK.b.clamp(1 - .7 * this.parameters.Oa, 0, 1.4);
-          return Math.floor(60 * KK + 40 * Math.random())
+          const ww = ow.d.clamp(1 - .7 * this.parameters.gK, 0, 1.4);
+          return Math.floor(60 * ww + 40 * Math.random())
         }
         updateCatchZone() {
-          this.isMouseDown ? this.catchZoneVelocity += .001 * this.parameters.da : this.catchZoneVelocity -= .001 * this.parameters.gravity, this.catchZoneVelocity *= .92, this.catchZoneVelocity = AK.b.clampAbs(this.catchZoneVelocity, .03), this.catchZonePosition += this.catchZoneVelocity;
-          const KK = this.parameters.Ja / 2,
-            wK = KK,
-            iK = 1 - KK;
-          this.catchZonePosition <= wK ? (this.catchZonePosition = wK, this.catchZoneVelocity = 0) : this.catchZonePosition >= iK && (this.catchZonePosition = iK, this.catchZoneVelocity = 0)
+          this.isMouseDown ? this.catchZoneVelocity += .001 * this.parameters.wo : this.catchZoneVelocity -= .001 * this.parameters.gravity, this.catchZoneVelocity *= .92, this.catchZoneVelocity = ow.d.clampAbs(this.catchZoneVelocity, .03), this.catchZonePosition += this.catchZoneVelocity;
+          const ww = this.parameters.BK / 2,
+            dw = ww,
+            xw = 1 - ww;
+          this.catchZonePosition <= dw ? (this.catchZonePosition = dw, this.catchZoneVelocity = 0) : this.catchZonePosition >= xw && (this.catchZonePosition = xw, this.catchZoneVelocity = 0)
         }
         isMoverInCatchZone() {
-          const KK = this.parameters.Ja / 2;
-          return this.moverPosition >= this.catchZonePosition - KK && this.moverPosition <= this.catchZonePosition + KK
+          const ww = this.parameters.BK / 2;
+          return this.moverPosition >= this.catchZonePosition - ww && this.moverPosition <= this.catchZonePosition + ww
         }
-        updateProgress(KK) {
-          this.isMoverInCatchZone() ? this.progress += this.parameters.fa * KK : this.progress -= this.parameters.ea * KK, this.progress >= 100 ? (this.progress = 100, this.complete(!0)) : this.parameters.La && this.progress <= 0 ? (this.progress = 0, this.complete(!1)) : this.progress < 0 && (this.progress = 0)
+        updateProgress(ww) {
+          this.isMoverInCatchZone() ? this.progress += this.parameters.xo * ww : this.progress -= this.parameters.Ko * ww, this.progress >= 100 ? (this.progress = 100, this.complete(!0)) : this.parameters.RK && this.progress <= 0 ? (this.progress = 0, this.complete(!1)) : this.progress < 0 && (this.progress = 0)
         }
-        complete(KK) {
-          this.isCompleted = !0, this.resolveRequest(KK)
+        complete(ww) {
+          this.isCompleted = !0, this.resolveRequest(ww)
         }
         getState() {
           return {
@@ -381,7 +381,7 @@ export const modules = {
             parameters: this.parameters,
             state: {
               catchZonePosition: this.catchZonePosition,
-              Ja: this.parameters.Ja,
+              BK: this.parameters.BK,
               moverPosition: this.moverPosition,
               progress: this.progress,
               isCatching: this.isMoverInCatchZone()
@@ -394,38 +394,38 @@ export const modules = {
         }
       },
       precisionBar: class {
-        constructor(KK, wK, iK) {
-          var pK, aK, XK, VK, rK;
-          this.resolveRequest = wK, this.tearDownNotification = iK, this.startTime = void 0, this.speed = void 0, this.Fa = void 0, this.isCompleted = !1, this.markerPosition = 0, this.parameters = void 0, this.type = "precisionBar";
-          const QK = KK;
+        constructor(ww, dw, xw) {
+          var sw, Kw, vw, Ow, Ww;
+          this.resolveRequest = dw, this.tearDownNotification = xw, this.startTime = void 0, this.speed = void 0, this.vo = void 0, this.isCompleted = !1, this.markerPosition = 0, this.parameters = void 0, this.type = "precisionBar";
+          const Sw = ww;
           this.parameters = {
-            ...QK,
-            speed: null !== (pK = QK.speed) && void 0 !== pK ? pK : .5,
-            Fa: AK.b.clamp(QK.Fa, .05, 1),
-            label: null !== (aK = QK.label) && void 0 !== aK ? aK : [{
+            ...Sw,
+            speed: null !== (sw = Sw.speed) && void 0 !== sw ? sw : .5,
+            vo: ow.d.clamp(Sw.vo, .05, 1),
+            label: null !== (Kw = Sw.label) && void 0 !== Kw ? Kw : [{
               str: "Click when the marker is within the green zone."
             }],
-            icon: null !== (XK = QK.icon) && void 0 !== XK ? XK : null,
-            scale: null !== (VK = QK.scale) && void 0 !== VK ? VK : 1,
-            rotation: null !== (rK = QK.rotation) && void 0 !== rK ? rK : 0
-          }, this.speed = this.parameters.speed, this.Fa = this.parameters.Fa, this.startTime = Date.now()
+            icon: null !== (vw = Sw.icon) && void 0 !== vw ? vw : null,
+            scale: null !== (Ow = Sw.scale) && void 0 !== Ow ? Ow : 1,
+            rotation: null !== (Ww = Sw.rotation) && void 0 !== Ww ? Ww : 0
+          }, this.speed = this.parameters.speed, this.vo = this.parameters.vo, this.startTime = Date.now()
         }
-        handleMouseInput(KK) {
-          if (KK) {
+        handleMouseInput(ww) {
+          if (ww) {
             this.updateMarkerPosition();
-            const KK = Math.abs(this.markerPosition - .5) <= this.Fa / 2;
-            this.complete(KK)
+            const ww = Math.abs(this.markerPosition - .5) <= this.vo / 2;
+            this.complete(ww)
           }
         }
         handleTick() {
           this.isCompleted || this.updateMarkerPosition()
         }
         updateMarkerPosition() {
-          const KK = (Date.now() - this.startTime) / 1e3 * this.speed % 1;
-          this.markerPosition = KK <= .5 ? 2 * KK : 2 - 2 * KK
+          const ww = (Date.now() - this.startTime) / 1e3 * this.speed % 1;
+          this.markerPosition = ww <= .5 ? 2 * ww : 2 - 2 * ww
         }
-        complete(KK) {
-          this.isCompleted = !0, this.resolveRequest(KK)
+        complete(ww) {
+          this.isCompleted = !0, this.resolveRequest(ww)
         }
         getState() {
           return this.updateMarkerPosition(), {
@@ -442,29 +442,29 @@ export const modules = {
         }
       },
       rhythmClick: class {
-        constructor(KK, wK, iK) {
-          this.resolveRequest = wK, this.tearDownNotification = iK, this.parameters = void 0, this.type = "rhythmClick", this.shrinkStartTime = void 0, this.isCompleted = !1, this.successes = 0, this.misses = 0, this.lastClickResult = null, this.parameters = KK, this.shrinkStartTime = Date.now()
+        constructor(ww, dw, xw) {
+          this.resolveRequest = dw, this.tearDownNotification = xw, this.parameters = void 0, this.type = "rhythmClick", this.shrinkStartTime = void 0, this.isCompleted = !1, this.successes = 0, this.misses = 0, this.lastClickResult = null, this.parameters = ww, this.shrinkStartTime = Date.now()
         }
-        handleMouseInput(KK) {
-          if (!KK || this.isCompleted) return;
-          const wK = this.getOuterCircleProgress();
-          if (wK <= this.parameters.Sa && wK >= -this.parameters.Sa) {
-            if (this.successes++, this.lastClickResult = !0, this.successes >= this.parameters.ya) return void this.complete(!0)
+        handleMouseInput(ww) {
+          if (!ww || this.isCompleted) return;
+          const dw = this.getOuterCircleProgress();
+          if (dw <= this.parameters.Ho && dw >= -this.parameters.Ho) {
+            if (this.successes++, this.lastClickResult = !0, this.successes >= this.parameters.Wo) return void this.complete(!0)
           } else this.handleMiss();
           this.shrinkStartTime = Date.now()
         }
         handleMiss() {
-          this.misses++, this.lastClickResult = !1, !(0, XK.K)(this.parameters.ma) && this.misses > this.parameters.ma ? this.complete(!1) : this.shrinkStartTime = Date.now()
+          this.misses++, this.lastClickResult = !1, !(0, vw.J)(this.parameters.bo) && this.misses > this.parameters.bo ? this.complete(!1) : this.shrinkStartTime = Date.now()
         }
         handleTick() {
           if (this.isCompleted) return;
-          this.getOuterCircleProgress() < -this.parameters.Sa && this.handleMiss()
+          this.getOuterCircleProgress() < -this.parameters.Ho && this.handleMiss()
         }
         getOuterCircleProgress() {
-          return 1 - (Date.now() - this.shrinkStartTime) / this.parameters.za
+          return 1 - (Date.now() - this.shrinkStartTime) / this.parameters.Co
         }
-        complete(KK) {
-          this.isCompleted = !0, this.resolveRequest(KK)
+        complete(ww) {
+          this.isCompleted = !0, this.resolveRequest(ww)
         }
         getState() {
           return {
@@ -473,7 +473,7 @@ export const modules = {
             state: {
               outerCircleProgress: this.getOuterCircleProgress(),
               successes: this.successes,
-              ya: this.parameters.ya,
+              Wo: this.parameters.Wo,
               misses: this.misses,
               lastClickResult: this.lastClickResult
             },
@@ -486,61 +486,61 @@ export const modules = {
       }
     };
 
-    function PK() {
-      (0, WK.g)(VK.u.Qte, RK ? VK.u.Qte : 0), RK ? aK.m.OU("qteStateUpdated", RK.getState()) : aK.m.OU("qteStateUpdated", {
+    function nw() {
+      (0, Cw.j)(Ow.v.Qte, tw ? Ow.v.Qte : 0), tw ? Kw.m.Mb("qteStateUpdated", tw.getState()) : Kw.m.Mb("qteStateUpdated", {
         type: null,
         typeSpecificParameters: null,
         isActive: !1
       })
     }
-    class uK {
-      constructor(KK, wK) {
-        this.resultPromise = KK, this.tearDownQTE = wK
+    class Vw {
+      constructor(ww, dw) {
+        this.resultPromise = ww, this.tearDownQTE = dw
       }
-      static create(KK, wK, iK) {
-        const pK = Promise.race([KK, wK]);
-        return new uK(pK, iK)
+      static create(ww, dw, xw) {
+        const sw = Promise.race([ww, dw]);
+        return new Vw(sw, xw)
       }
       async getResult() {
         return await this.resultPromise
       }
     }
-    class YK {
-      static queueQTE(KK, wK, iK) {
-        let pK, aK;
-        const AK = new Promise((KK => {
-            pK = KK
+    class Iw {
+      static queueQTE(ww, dw, xw) {
+        let sw, Kw;
+        const ow = new Promise((ww => {
+            sw = ww
           })),
-          XK = new Promise((KK => {
-            aK = () => {
-              KK("qteTornDown")
+          vw = new Promise((ww => {
+            Kw = () => {
+              ww("qteTornDown")
             }
           })),
-          VK = Promise.race([AK, XK]).then((() => {})),
-          rK = new UK(KK, wK, iK, aK, VK, pK);
-        return tK.set(KK, rK), jK.enqueue(rK), RK || this.processNextQTE(), uK.create(AK, XK, aK)
+          Ow = Promise.race([ow, vw]).then((() => {})),
+          Ww = new Hw(ww, dw, xw, Kw, Ow, sw);
+        return Yw.set(ww, Ww), Dw.enqueue(Ww), tw || this.processNextQTE(), Vw.create(ow, vw, Kw)
       }
       static async processNextQTE() {
-        if (RK || jK.isEmpty()) return void(jK.isEmpty() && RK && (RK = null, PK()));
-        const KK = await jK.dequeue();
-        if (!tK.has(KK.id)) return void await this.processNextQTE();
-        tK.delete(KK.id);
-        const wK = new sK(KK.id, KK.type, KK.parameters, KK.resolveRequest, KK.onDonePromise, KK.tearDownNotification);
-        RK = wK, PK();
+        if (tw || Dw.isEmpty()) return void(Dw.isEmpty() && tw && (tw = null, nw()));
+        const ww = await Dw.dequeue();
+        if (!Yw.has(ww.id)) return void await this.processNextQTE();
+        Yw.delete(ww.id);
+        const dw = new mw(ww.id, ww.type, ww.parameters, ww.resolveRequest, ww.onDonePromise, ww.tearDownNotification);
+        tw = dw, nw();
         try {
-          await wK.waitUntilDone()
-        } catch (iK) {
-          console.error("Error while waiting for QTE to resolve:", iK.stack)
+          await dw.waitUntilDone()
+        } catch (xw) {
+          console.error("Error while waiting for QTE to resolve:", xw.stack)
         }
-        RK === wK && (RK.cleanup(), RK = null, PK()), await this.processNextQTE()
+        tw === dw && (tw.cleanup(), tw = null, nw()), await this.processNextQTE()
       }
-      static cancelQTE(KK) {
-        if (RK && RK.id === KK) return RK.tearDown(), RK = null, PK(), void this.processNextQTE();
-        const wK = tK.get(KK);
-        wK && (tK.delete(KK), wK.tearDownNotification())
+      static cancelQTE(ww) {
+        if (tw && tw.id === ww) return tw.tearDown(), tw = null, nw(), void this.processNextQTE();
+        const dw = Yw.get(ww);
+        dw && (Yw.delete(ww), dw.tearDownNotification())
       }
       static getCurrentState() {
-        return RK ? RK.getState() : {
+        return tw ? tw.getState() : {
           type: null,
           parameters: null,
           state: null,
@@ -548,72 +548,72 @@ export const modules = {
         }
       }
       static reset() {
-        RK && (RK.tearDown(), RK = null), tK.forEach(((KK, wK) => {
-          this.cancelQTE(wK)
-        })), jK.emptyQueue(), tK.clear(), PK()
+        tw && (tw.tearDown(), tw = null), Yw.forEach(((ww, dw) => {
+          this.cancelQTE(dw)
+        })), Dw.emptyQueue(), Yw.clear(), nw()
       }
     }
   },
-  14166: (KK, wK, iK) => {
-    iK.d(wK, {
-      b: () => AK
+  13918: (ww, dw, xw) => {
+    xw.d(dw, {
+      e: () => ow
     });
-    let pK = null,
-      aK = null;
+    let sw = null,
+      Kw = null;
 
-    function AK() {
-      return pK ??= Promise.all([iK.e(312), iK.e(1)]).then((() => iK(44964))).then((KK => (aK = KK, KK)), (KK => {
-        throw pK = null, KK
-      })), pK
+    function ow() {
+      return sw ??= Promise.all([xw.e(312), xw.e(1)]).then((() => xw(45021))).then((ww => (Kw = ww, ww)), (ww => {
+        throw sw = null, ww
+      })), sw
     }
   },
-  13721: (KK, wK, iK) => {
-    iK.d(wK, {
-      c: () => aK
+  13472: (ww, dw, xw) => {
+    xw.d(dw, {
+      e: () => Kw
     });
-    var pK = iK(1545);
+    var sw = xw(1622);
 
-    function aK(KK, wK) {
-      var iK, aK;
+    function Kw(ww, dw) {
+      var xw, Kw;
       try {
-        const iK = (0, pK.d)();
-        if ("function" === typeof iK) {
-          const pK = new iK(KK, wK);
-          if (pK.type === KK) return pK
+        const xw = (0, sw.b)();
+        if ("function" === typeof xw) {
+          const sw = new xw(ww, dw);
+          if (sw.type === ww) return sw
         }
       } catch {}
-      const AK = document.createEvent("Event");
-      return AK.initEvent(KK, null !== (iK = null === wK || void 0 === wK ? void 0 : wK.bubbles) && void 0 !== iK && iK, null !== (aK = null === wK || void 0 === wK ? void 0 : wK.cancelable) && void 0 !== aK && aK), AK
+      const ow = document.createEvent("Event");
+      return ow.initEvent(ww, null !== (xw = null === dw || void 0 === dw ? void 0 : dw.bubbles) && void 0 !== xw && xw, null !== (Kw = null === dw || void 0 === dw ? void 0 : dw.cancelable) && void 0 !== Kw && Kw), ow
     }
   },
-  44820: (KK, wK, iK) => {
-    iK.r(wK), iK.d(wK, {
-      attachPlayGameSources: () => xa,
-      playGameSources: () => Za
+  44845: (ww, dw, xw) => {
+    xw.r(dw), xw.d(dw, {
+      attachPlayGameSources: () => RK,
+      playGameSources: () => QK
     });
-    var pK = iK(2742),
-      aK = iK(43284),
-      AK = iK(8627),
-      XK = iK(42387),
-      VK = iK(44796),
-      rK = iK(5008),
-      QK = iK(2765);
+    var sw = xw(2826),
+      Kw = xw(43340),
+      ow = xw(8507),
+      vw = xw(42468),
+      Ow = xw(44821),
+      Ww = xw(5004),
+      Sw = xw(2849);
 
-    function WK(KK) {
-      return (0, rK.f)(QK.e.get("_spectatorHud"), KK, QK.e.get(KK))
+    function Cw(ww) {
+      return (0, Ww.e)(Sw.c.get("_spectatorHud"), ww, Sw.c.get(ww))
     }
-    var UK = iK(29),
-      vK = iK(2778);
-    const sK = (0, vK.m)((function() {
-        var KK, wK, iK, pK;
+    var Hw = xw(17),
+      bw = xw(2864);
+    const mw = (0, bw.l)((function() {
+        var ww, dw, xw, sw;
         return {
-          health: null !== (KK = WK("_health")) && void 0 !== KK ? KK : null,
-          maxHealth: null !== (wK = WK("_totalMaxHealth")) && void 0 !== wK ? wK : null,
-          shield: null !== (iK = WK("_shield")) && void 0 !== iK ? iK : null,
-          maxShield: null !== (pK = WK("maxShield")) && void 0 !== pK ? pK : null
+          health: null !== (ww = Cw("_health")) && void 0 !== ww ? ww : null,
+          maxHealth: null !== (dw = Cw("_totalMaxHealth")) && void 0 !== dw ? dw : null,
+          shield: null !== (xw = Cw("_shield")) && void 0 !== xw ? xw : null,
+          maxShield: null !== (sw = Cw("maxShield")) && void 0 !== sw ? sw : null
         }
-      }), [], (0, vK.i)("_health", "_totalMaxHealth", "_shield", "maxShield", "_spectatorHud")),
-      jK = [{
+      }), [], (0, bw.j)("_health", "_totalMaxHealth", "_shield", "maxShield", "_spectatorHud")),
+      Dw = [{
         canFly: !1,
         flying: !1
       }, {
@@ -627,291 +627,291 @@ export const modules = {
         flying: !0
       }];
 
-    function tK(KK, wK) {
-      return jK[(KK ? 2 : 0) + (wK ? 1 : 0)]
+    function Yw(ww, dw) {
+      return Dw[(ww ? 2 : 0) + (dw ? 1 : 0)]
     }
-    const RK = (0, vK.m)((function() {
-      var KK;
-      return null !== (KK = WK("_aura")) && void 0 !== KK ? KK : null
-    }), [], (0, vK.i)("_aura", "_spectatorHud"));
-    const cK = (0, vK.b)("chatRemoved");
-    class PK {
+    const tw = (0, bw.l)((function() {
+      var ww;
+      return null !== (ww = Cw("_aura")) && void 0 !== ww ? ww : null
+    }), [], (0, bw.j)("_aura", "_spectatorHud"));
+    const Mw = (0, bw.d)("chatRemoved");
+    class nw {
       constructor() {
         this.shown = null, this.needed = null, this.neededSince = 0
       }
-      update(KK) {
-        let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
-        const iK = this.shown;
-        return KK !== this.needed && (this.needed = KK, this.neededSince = wK, null === KK && (this.shown = null)), this.shown !== this.needed && wK - this.neededSince > 200 && (this.shown = this.needed), this.shown !== iK
+      update(ww) {
+        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Date.now();
+        const xw = this.shown;
+        return ww !== this.needed && (this.needed = ww, this.neededSince = dw, null === ww && (this.shown = null)), this.shown !== this.needed && dw - this.neededSince > 200 && (this.shown = this.needed), this.shown !== xw
       }
     }
 
-    function uK(KK) {
+    function Vw(ww) {
       return [{
-        translationKey: `touchKeys:${KK}`
+        translationKey: `touchKeys:${ww}`
       }]
     }
-    const YK = {
-      open: uK("open"),
-      close: uK("close"),
-      milk: uK("milk"),
-      shear: uK("shear"),
-      tame: uK("tame"),
-      feed: uK("feed"),
-      ride: uK("ride")
+    const Iw = {
+      open: Vw("open"),
+      close: Vw("close"),
+      milk: Vw("milk"),
+      shear: Vw("shear"),
+      tame: Vw("tame"),
+      feed: Vw("feed"),
+      ride: Vw("ride")
     };
-    var qK = iK(8645),
-      gK = iK(8638),
-      IK = iK(44443),
-      LK = iK(44458),
-      HK = iK(44826),
-      hK = iK(44453);
-    (0, hK.g)(qK.Qc.Chat, (KK => {
-      if (KK.payloadKind !== gK.Gc.Msgpack) return;
-      const wK = function(KK) {
-        if (null === KK || "object" !== typeof KK || !("content" in KK)) return null;
+    var Nw = xw(8527),
+      Pw = xw(8524),
+      yw = xw(44478),
+      Ew = xw(44498),
+      fw = xw(44852),
+      Jw = xw(44487);
+    (0, Jw.l)(Nw.Wc.Chat, (ww => {
+      if (ww.payloadKind !== Pw.Cc.Msgpack) return;
+      const dw = function(ww) {
+        if (null === ww || "object" !== typeof ww || !("content" in ww)) return null;
         const {
-          chatMsgId: wK,
-          worldCodeLineId: iK,
-          content: pK,
-          chatterEId: aK,
-          chatterObjectsToReplay: AK,
-          worldCodeOutput: XK
-        } = KK;
+          chatMsgId: dw,
+          worldCodeLineId: xw,
+          content: sw,
+          chatterEId: Kw,
+          chatterObjectsToReplay: ow,
+          worldCodeOutput: vw
+        } = ww;
         return {
-          serverChatMsgId: null !== wK && void 0 !== wK ? wK : void 0,
-          worldCodeLineId: null !== iK && void 0 !== iK ? iK : void 0,
-          content: pK,
-          chatterEId: void 0 === aK || null === aK ? void 0 : String(aK),
-          chatterObjectsToReplay: AK,
-          worldCodeOutput: null !== XK && void 0 !== XK ? XK : void 0
+          serverChatMsgId: null !== dw && void 0 !== dw ? dw : void 0,
+          worldCodeLineId: null !== xw && void 0 !== xw ? xw : void 0,
+          content: sw,
+          chatterEId: void 0 === Kw || null === Kw ? void 0 : String(Kw),
+          chatterObjectsToReplay: ow,
+          worldCodeOutput: null !== vw && void 0 !== vw ? vw : void 0
         }
-      }((0, IK.e)(KK.payload));
-      null !== wK && UK.m.OU("chat", wK, !0)
-    })), (0, hK.g)(qK.Qc.ChatRemoved, (KK => {
-      if (KK.payloadKind === gK.Gc.Msgpack) {
+      }((0, yw.c)(ww.payload));
+      null !== dw && Hw.m.Mb("chat", dw, !0)
+    })), (0, Jw.l)(Nw.Wc.ChatRemoved, (ww => {
+      if (ww.payloadKind === Pw.Cc.Msgpack) {
         const {
-          chatMsgId: wK
-        } = (0, IK.e)(KK.payload);
-        UK.m.OU("chatRemoved", wK, !0)
+          chatMsgId: dw
+        } = (0, yw.c)(ww.payload);
+        Hw.m.Mb("chatRemoved", dw, !0)
       }
     }));
-    const NK = {
-      chatReceived: (bK = function(KK) {
-        var wK, iK, pK;
+    const pw = {
+      chatReceived: (Tw = function(ww) {
+        var dw, xw, sw;
         return {
-          id: KK,
-          name: null !== (wK = HK.f.getName(KK)) && void 0 !== wK ? wK : null,
-          local: (0, LK.d)() === KK,
-          profileEffect: null !== (iK = null === (pK = (0, HK.j)(KK)) || void 0 === pK ? void 0 : pK.profileEffect) && void 0 !== iK ? iK : null
+          id: ww,
+          name: null !== (dw = fw.g.getName(ww)) && void 0 !== dw ? dw : null,
+          local: (0, Ew.c)() === ww,
+          profileEffect: null !== (xw = null === (sw = (0, fw.h)(ww)) || void 0 === sw ? void 0 : sw.profileEffect) && void 0 !== xw ? xw : null
         }
       }, {
-        watch: KK => (0, UK.o)("chat", (wK => {
+        watch: ww => (0, Hw.q)("chat", (dw => {
           let {
-            serverChatMsgId: iK,
-            worldCodeLineId: pK,
-            content: aK,
-            chatterEId: AK,
-            chatterObjectsToReplay: XK,
-            worldCodeOutput: VK
-          } = wK;
-          null !== VK && void 0 !== VK && VK.consoleOnly || KK({
-            serverChatMsgId: null !== iK && void 0 !== iK ? iK : null,
-            worldCodeLineId: null !== pK && void 0 !== pK ? pK : null,
-            content: aK,
-            author: AK ? bK(AK) : null,
-            hiddenFromReplay: !0 === XK
+            serverChatMsgId: xw,
+            worldCodeLineId: sw,
+            content: Kw,
+            chatterEId: ow,
+            chatterObjectsToReplay: vw,
+            worldCodeOutput: Ow
+          } = dw;
+          null !== Ow && void 0 !== Ow && Ow.consoleOnly || ww({
+            serverChatMsgId: null !== xw && void 0 !== xw ? xw : null,
+            worldCodeLineId: null !== sw && void 0 !== sw ? sw : null,
+            content: Kw,
+            author: ow ? Tw(ow) : null,
+            hiddenFromReplay: !0 === vw
           })
         }))
       }),
-      chatRemoved: cK
+      chatRemoved: Mw
     };
-    var bK;
-    const CK = {
-      sendChatMessage(KK) {
-        var wK, iK;
+    var Tw;
+    const Uw = {
+      sendChatMessage(ww) {
+        var dw, xw;
         let {
-          EX: pK,
-          channelName: aK
-        } = KK;
-        return null !== (wK = null === (iK = (0, XK.j)()) || void 0 === iK ? void 0 : iK.clientApi.sendChat(pK, aK)) && void 0 !== wK && wK
+          yO: sw,
+          channelName: Kw
+        } = ww;
+        return null !== (dw = null === (xw = (0, vw.i)()) || void 0 === xw ? void 0 : xw.clientApi.sendChat(sw, Kw)) && void 0 !== dw && dw
       }
     };
-    var DK = iK(866),
-      JK = iK(44404),
-      MK = iK(2708);
-    const OK = [0, 0, 0],
-      dK = {
-        codeBlockClickable(KK) {
-          var wK;
-          const iK = (0, XK.j)();
-          if (null === iK || void 0 === iK || !iK.isSessionLive) return !1;
-          const pK = iK.api;
-          if (0 !== (JK.r.playerFlags(pK.apiView, 0) & JK.rd.Crouching)) return !1;
-          const aK = pK.queries.directorEntity(pK.localId) >= JK.pb.BYTES ? pK.memoryData(pK.scratch(), JK.pb.BYTES, 8, "the local player's DirectorEntity") : null;
-          if (null === aK) return !1;
-          for (let AK = 0; AK < 3; AK++) OK[AK] = JK.pb.feet(aK, 0, AK);
-          return OK[1] += JK.pb.eyeHeight(aK, 0),
-            function(KK, wK, iK) {
-              return (0, MK.i)(KK, wK) < iK
-            }(OK, KK, null !== (wK = QK.e.get("blockReach")) && void 0 !== wK ? wK : DK.k.Yj)
+    var iw = xw(952),
+      aw = xw(44435),
+      Aw = xw(2792);
+    const jw = [0, 0, 0],
+      hw = {
+        codeBlockClickable(ww) {
+          var dw;
+          const xw = (0, vw.i)();
+          if (null === xw || void 0 === xw || !xw.isSessionLive) return !1;
+          const sw = xw.api;
+          if (0 !== (aw.u.playerFlags(sw.apiView, 0) & aw.Td.Crouching)) return !1;
+          const Kw = sw.queries.directorEntity(sw.localId) >= aw.wb.BYTES ? sw.memoryData(sw.scratch(), aw.wb.BYTES, 8, "the local player's DirectorEntity") : null;
+          if (null === Kw) return !1;
+          for (let ow = 0; ow < 3; ow++) jw[ow] = aw.wb.feet(Kw, 0, ow);
+          return jw[1] += aw.wb.eyeHeight(Kw, 0),
+            function(ww, dw, xw) {
+              return (0, Aw.o)(ww, dw) < xw
+            }(jw, ww, null !== (dw = Sw.c.get("blockReach")) && void 0 !== dw ? dw : iw.f.uD)
         }
       },
-      fK = {
-        clickCodeBlock(KK) {
-          var wK;
-          null === (wK = (0, XK.j)()) || void 0 === wK || wK.clickCodeBlock(KK)
+      qw = {
+        clickCodeBlock(ww) {
+          var dw;
+          null === (dw = (0, vw.i)()) || void 0 === dw || dw.clickCodeBlock(ww)
         }
       };
-    var eK = iK(44422),
-      oK = iK(44829),
-      FK = iK(140);
-    const ZK = ["description", "label"];
-    var xK = iK(8622),
-      yK = iK(44434),
-      zK = iK(44417),
-      SK = iK(44436);
+    var uw = xw(44455),
+      rw = xw(44855),
+      lw = xw(156);
+    const kw = ["description", "label"];
+    var Qw = xw(8500),
+      Rw = xw(44466),
+      zw = xw(44449),
+      ew = xw(44471);
 
-    function mK(KK) {
-      if (null === KK) return null;
-      const wK = [];
-      for (const iK of KK) {
-        const KK = Object.keys(iK)[0];
-        if ("Kp" === KK) {
+    function Gw(ww) {
+      if (null === ww) return null;
+      const dw = [];
+      for (const xw of ww) {
+        const ww = Object.keys(xw)[0];
+        if ("Cs" === ww) {
           const {
-            str: KK,
-            style: pK,
-            clickableUrl: aK
-          } = iK.Kp, AK = Object.keys(KK)[0], XK = KK[AK];
-          "string" !== AK && "styledEntityName" !== AK && "styledTranslatedText" !== AK || wK.push({
-            str: XK,
-            style: pK,
-            clickableUrl: aK
+            str: ww,
+            style: sw,
+            clickableUrl: Kw
+          } = xw.Cs, ow = Object.keys(ww)[0], vw = ww[ow];
+          "string" !== ow && "styledEntityName" !== ow && "styledTranslatedText" !== ow || dw.push({
+            str: vw,
+            style: sw,
+            clickableUrl: Kw
           })
-        } else wK.push(iK[KK])
+        } else dw.push(xw[ww])
       }
-      return wK
+      return dw
     }
-    const TK = {
-      screenPos(KK) {
-        var wK, iK;
-        return null !== (wK = null === (iK = (0, XK.j)()) || void 0 === iK ? void 0 : iK.renderFrame.projectWorldPosToScreenPos(KK)) && void 0 !== wK ? wK : {
+    const Fw = {
+      screenPos(ww) {
+        var dw, xw;
+        return null !== (dw = null === (xw = (0, vw.i)()) || void 0 === xw ? void 0 : xw.renderFrame.projectWorldPosToScreenPos(ww)) && void 0 !== dw ? dw : {
           x: 0,
           y: 0
         }
       }
     };
-    let GK = !1;
+    let Zw = !1;
 
-    function EK() {
-      GK || (GK = !0, (0, hK.g)(qK.Qc.ProgressBarUpdate, (KK => {
-        const wK = (0, SK.i)(KK);
-        (0, SK.e)(wK) && UK.m.OU("progressBarUpdate", wK, !0)
-      })), (0, hK.g)(yK.x, (KK => {
-        const wK = (0, SK.g)(yK.x, KK);
-        wK && UK.m.OU("middleScreenBarInitiate", {
-          duration: wK.qX,
-          gX: wK.gX,
-          horizBarRemOffset: wK.IX
+    function Xw() {
+      Zw || (Zw = !0, (0, Jw.l)(Nw.Wc.ProgressBarUpdate, (ww => {
+        const dw = (0, ew.f)(ww);
+        (0, ew.b)(dw) && Hw.m.Mb("progressBarUpdate", dw, !0)
+      })), (0, Jw.l)(Rw.t, (ww => {
+        const dw = (0, ew.d)(Rw.t, ww);
+        dw && Hw.m.Mb("middleScreenBarInitiate", {
+          duration: dw.Bv,
+          Lv: dw.Lv,
+          horizBarRemOffset: dw.gv
         }, !0)
-      })), (0, hK.g)(qK.Qc.RemoveMiddleScreenBar, (() => {
-        UK.m.OU("middleScreenBarRemove")
-      })), (0, hK.g)(yK.jb, (KK => {
-        const wK = (0, SK.g)(yK.jb, KK);
-        if (wK) {
-          var iK;
-          const KK = wK.JA ? null === (iK = (0, XK.j)()) || void 0 === iK ? void 0 : iK.renderFrame.projectDirectionToScreenPos(wK.JA) : void 0;
-          UK.m.OU("sendHitmarker", {
-            DA: wK.DA,
-            screenPos: KK
+      })), (0, Jw.l)(Nw.Wc.RemoveMiddleScreenBar, (() => {
+        Hw.m.Mb("middleScreenBarRemove")
+      })), (0, Jw.l)(Rw.ab, (ww => {
+        const dw = (0, ew.d)(Rw.ab, ww);
+        if (dw) {
+          var xw;
+          const ww = dw.Wv ? null === (xw = (0, vw.i)()) || void 0 === xw ? void 0 : xw.renderFrame.projectDirectionToScreenPos(dw.Wv) : void 0;
+          Hw.m.Mb("sendHitmarker", {
+            Ov: dw.Ov,
+            screenPos: ww
           }, !0)
         }
-      })), (0, hK.g)(yK.ob, (KK => {
-        const wK = (0, SK.g)(yK.ob, KK);
-        if (wK) {
+      })), (0, Jw.l)(Rw.db, (ww => {
+        const dw = (0, ew.d)(Rw.db, ww);
+        if (dw) {
           const {
-            id: KK,
-            position: iK,
-            style: pK,
-            ja: aK,
-            Ra: AK
-          } = wK;
-          UK.m.OU("setDirectionArrow", {
-            id: KK,
-            position: iK,
-            style: pK,
-            text: mK(aK),
-            Ra: AK
+            id: ww,
+            position: xw,
+            style: sw,
+            aK: Kw,
+            jK: ow
+          } = dw;
+          Hw.m.Mb("setDirectionArrow", {
+            id: ww,
+            position: xw,
+            style: sw,
+            text: Gw(Kw),
+            jK: ow
           }, !0)
         }
-      })), (0, hK.g)(yK.e, (KK => {
-        const wK = (0, SK.g)(yK.e, KK);
-        wK && UK.m.OU("clearDirectionArrow", {
-          id: wK.id
+      })), (0, Jw.l)(Rw.d, (ww => {
+        const dw = (0, ew.d)(Rw.d, ww);
+        dw && Hw.m.Mb("clearDirectionArrow", {
+          id: dw.id
         }, !0)
-      })), (0, hK.g)(yK.p, (KK => {
-        const wK = (0, SK.g)(yK.p, KK);
-        wK && UK.m.OU("flyingMiddleMessage", {
-          content: mK(wK.Bi),
-          pp: wK.pp,
-          ap: wK.ap
+      })), (0, Jw.l)(Rw.m, (ww => {
+        const dw = (0, ew.d)(Rw.m, ww);
+        dw && Hw.m.Mb("flyingMiddleMessage", {
+          content: Gw(dw.Ss),
+          bs: dw.bs,
+          Ds: dw.Ds
         }, !0)
-      })), (0, hK.g)(qK.Qc.WorldVariation, (KK => {
-        const wK = (0, SK.i)(KK);
-        if ("string" === typeof wK) {
-          const KK = wK === FK.f ? null : {
-            message: `Currently loaded as variation: ${wK}`,
+      })), (0, Jw.l)(Nw.Wc.WorldVariation, (ww => {
+        const dw = (0, ew.f)(ww);
+        if ("string" === typeof dw) {
+          const ww = dw === lw.f ? null : {
+            message: `Currently loaded as variation: ${dw}`,
             type: "Warning"
           };
-          UK.m.OU("showPermanentBottomMessage", KK, !0)
+          Hw.m.Mb("showPermanentBottomMessage", ww, !0)
         }
-      })), (0, hK.g)(yK.O, (KK => {
-        const wK = (0, SK.g)(yK.O, KK);
-        wK && function(KK, wK) {
+      })), (0, Jw.l)(Rw.H, (ww => {
+        const dw = (0, ew.d)(Rw.H, ww);
+        dw && function(ww, dw) {
           const {
-            type: iK,
-            params: pK
-          } = function(KK) {
-            const wK = KK.type;
+            type: xw,
+            params: sw
+          } = function(ww) {
+            const dw = ww.type;
             return {
-              type: wK,
-              params: KK[wK]
+              type: dw,
+              params: ww[dw]
             }
-          }(wK), aK = {
-            ...pK
+          }(dw), Kw = {
+            ...sw
           };
-          for (const AK of ZK) aK[AK] && (aK[AK] = mK(aK[AK]));
-          xK.e.queueQTE(KK, iK, aK).getResult().then((wK => {
-            var iK;
-            "boolean" === typeof wK && (null === (iK = (0, XK.j)()) || void 0 === iK || iK.send(zK.c.QteResponse, {
-              qteId: KK,
-              qteResponse: wK
+          for (const ow of kw) Kw[ow] && (Kw[ow] = Gw(Kw[ow]));
+          Qw.c.queueQTE(ww, xw, Kw).getResult().then((dw => {
+            var xw;
+            "boolean" === typeof dw && (null === (xw = (0, vw.i)()) || void 0 === xw || xw.send(zw.e.QteResponse, {
+              qteId: ww,
+              qteResponse: dw
             }))
           }))
-        }(wK.id, wK.ca)
-      })), (0, hK.g)(yK.Z, (KK => {
-        const wK = (0, SK.g)(yK.Z, KK);
-        "number" === typeof wK && xK.e.cancelQTE(wK)
-      })), (0, hK.c)((() => {
-        xK.e.reset()
-      })), (0, hK.f)((() => {
-        xK.e.reset()
-      })), (0, hK.g)(qK.Qc.EditItemCraftingRecipes, (KK => {
-        const wK = (0, SK.i)(KK);
-        (0, SK.e)(wK) && UK.m.OU("craftingRecipesEdited", {
-          itemName: wK.craftingRecipeItemName,
-          recipesForItem: wK.recipesForItem
+        }(dw.id, dw.hK)
+      })), (0, Jw.l)(Rw.S, (ww => {
+        const dw = (0, ew.d)(Rw.S, ww);
+        "number" === typeof dw && Qw.c.cancelQTE(dw)
+      })), (0, Jw.h)((() => {
+        Qw.c.reset()
+      })), (0, Jw.j)((() => {
+        Qw.c.reset()
+      })), (0, Jw.l)(Nw.Wc.EditItemCraftingRecipes, (ww => {
+        const dw = (0, ew.f)(ww);
+        (0, ew.b)(dw) && Hw.m.Mb("craftingRecipesEdited", {
+          itemName: dw.craftingRecipeItemName,
+          recipesForItem: dw.recipesForItem
         })
-      })), (0, hK.g)(yK.X, (KK => {
-        const wK = (0, SK.g)(yK.X, KK);
-        wK && UK.m.OU("craftingRecipesEdited", {
-          itemName: wK.rK,
+      })), (0, Jw.l)(Rw.Q, (ww => {
+        const dw = (0, ew.d)(Rw.Q, ww);
+        dw && Hw.m.Mb("craftingRecipesEdited", {
+          itemName: dw.Cw,
           recipesForItem: []
         })
       })))
     }
-    var kK = iK(26);
-    const lK = [{
+    var Bw = xw(14);
+    const Lw = [{
       allowed: !1,
       movesFly: !1
     }, {
@@ -925,1952 +925,1952 @@ export const modules = {
       movesFly: !0
     }];
 
-    function nK(KK) {
-      return JK.r.playerFlags(KK.api.apiView, 0)
+    function gw(ww) {
+      return aw.u.playerFlags(ww.api.apiView, 0)
     }
-    const BK = {
-        freeCamera: (0, LK.b)((KK => () => {
-          const wK = KK.isSessionLive && 0 !== (nK(KK) & JK.rd.FreeCamMoves),
-            iK = KK.freeCameraAllowed() && null === kK.e.get("scriptedCameraFacing");
-          return lK[(iK ? 2 : 0) + (wK ? 1 : 0)]
-        }), lK[0], (KK => (0, AK.p)(KK)))
+    const wd = {
+        freeCamera: (0, Ew.b)((ww => () => {
+          const dw = ww.isSessionLive && 0 !== (gw(ww) & aw.Td.FreeCamMoves),
+            xw = ww.freeCameraAllowed() && null === Bw.c.get("scriptedCameraFacing");
+          return Lw[(xw ? 2 : 0) + (dw ? 1 : 0)]
+        }), Lw[0], (ww => (0, ow.v)(ww)))
       },
-      Kw = {
-        setFreeCameraMovesFly: KK => {
-          var wK;
-          null === (wK = (0, XK.j)()) || void 0 === wK || wK.setFreeCameraMovesFly(KK)
+      dd = {
+        setFreeCameraMovesFly: ww => {
+          var dw;
+          null === (dw = (0, vw.i)()) || void 0 === dw || dw.setFreeCameraMovesFly(ww)
         }
       },
-      ww = {
+      xd = {
         freeCameraPos: () => {
-          const KK = (0, XK.j)();
-          return null !== KK && void 0 !== KK && KK.isSessionLive && KK.renderFrame.hasView && 0 !== (nK(KK) & JK.rd.FreeCam) ? KK.renderFrame.cameraPosition : null
+          const ww = (0, vw.i)();
+          return null !== ww && void 0 !== ww && ww.isSessionLive && ww.renderFrame.hasView && 0 !== (gw(ww) & aw.Td.FreeCam) ? ww.renderFrame.cameraPosition : null
         }
       };
-    var iw = iK(2722);
-    let pw = !1,
-      aw = !1;
+    var sd = xw(2805);
+    let Kd = !1,
+      od = !1;
 
-    function Aw() {
-      const KK = (0, XK.j)();
-      if (null === KK || void 0 === KK || !KK.isSessionLive) return void(pw = !1);
-      const wK = 0 !== (JK.r.playerFlags(KK.api.apiView, 0) & JK.rd.FreeCam);
-      wK !== pw && (pw = wK, function(KK) {
-        var wK, iK;
-        const pK = (0, iw.n)(null !== (wK = null === (iK = iw.A.toggleFreeCam) || void 0 === iK ? void 0 : iK[0]) && void 0 !== wK ? wK : null);
-        UK.m.OU("showBottomMessage", {
-          message: `Free Camera ${KK?"Enabled":"Disabled"}${pK?` - Press ${pK} to toggle`:""}`,
+    function vd() {
+      const ww = (0, vw.i)();
+      if (null === ww || void 0 === ww || !ww.isSessionLive) return void(Kd = !1);
+      const dw = 0 !== (aw.u.playerFlags(ww.api.apiView, 0) & aw.Td.FreeCam);
+      dw !== Kd && (Kd = dw, function(ww) {
+        var dw, xw;
+        const sw = (0, sd.l)(null !== (dw = null === (xw = sd.v.toggleFreeCam) || void 0 === xw ? void 0 : xw[0]) && void 0 !== dw ? dw : null);
+        Hw.m.Mb("showBottomMessage", {
+          message: `Free Camera ${ww?"Enabled":"Disabled"}${sw?` - Press ${sw} to toggle`:""}`,
           timeoutLength: 2e3,
           type: "Warning"
         })
-      }(wK))
+      }(dw))
     }
-    var Xw = iK(146),
-      Vw = iK(10583);
-    var rw = iK(44837),
-      Qw = iK(44455);
-    const Ww = {
+    var Od = xw(161),
+      Wd = xw(10386);
+    var Sd = xw(44864),
+      Cd = xw(44493);
+    const Hd = {
       interactPrompt: null,
       blockText: null,
       neededTool: null
     };
-    let Uw = "off";
+    let bd = "off";
 
-    function vw(KK) {
-      var wK;
-      return null === KK ? null : {
-        label: null !== (wK = (0, rw.b)(KK, "interactionPrompt")) && void 0 !== wK ? wK : null
+    function md(ww) {
+      var dw;
+      return null === ww ? null : {
+        label: null !== (dw = (0, Sd.b)(ww, "interactionPrompt")) && void 0 !== dw ? dw : null
       }
     }
-    const sw = new Map([
-      [JK.lc.Open, {
-        label: YK.open
+    const Dd = new Map([
+      [aw.zc.Open, {
+        label: Iw.open
       }],
-      [JK.lc.Close, {
-        label: YK.close
+      [aw.zc.Close, {
+        label: Iw.close
       }],
-      [JK.lc.Milk, {
-        label: YK.milk
+      [aw.zc.Milk, {
+        label: Iw.milk
       }],
-      [JK.lc.Shear, {
-        label: YK.shear
+      [aw.zc.Shear, {
+        label: Iw.shear
       }],
-      [JK.lc.Tame, {
-        label: YK.tame
+      [aw.zc.Tame, {
+        label: Iw.tame
       }],
-      [JK.lc.Feed, {
-        label: YK.feed
+      [aw.zc.Feed, {
+        label: Iw.feed
       }],
-      [JK.lc.Ride, {
-        label: YK.ride
+      [aw.zc.Ride, {
+        label: Iw.ride
       }]
     ]);
-    class jw {
+    class Yd {
       constructor() {
-        this.target = Ww, this.jr = JK.Qc, this.optionName = null, this.pickaxe = new PK
+        this.target = Hd, this.eW = aw.qd, this.optionName = null, this.pickaxe = new nw
       }
-      read(KK) {
-        var wK;
-        const iK = JK.r.targetBlockId(KK.api.apiView, 0);
-        iK !== this.jr && (this.jr = iK, this.optionName = iK === JK.Qc ? null : `${KK.tables.getMetaInfo(iK).rootName}CrosshairText`);
-        const pK = null === this.optionName ? null : null !== (wK = KK.tables.getClientOption(this.optionName)) && void 0 !== wK ? wK : null;
-        this.pickaxe.update(function(KK, wK) {
-          var iK, pK, aK;
-          if (0 === (JK.r.playerFlags(KK.api.apiView, 0) & JK.rd.Breaking) || wK === JK.Qc || 0 === wK) return null;
+      read(ww) {
+        var dw;
+        const xw = aw.u.targetBlockId(ww.api.apiView, 0);
+        xw !== this.eW && (this.eW = xw, this.optionName = xw === aw.qd ? null : `${ww.tables.getMetaInfo(xw).rootName}CrosshairText`);
+        const sw = null === this.optionName ? null : null !== (dw = ww.tables.getClientOption(this.optionName)) && void 0 !== dw ? dw : null;
+        this.pickaxe.update(function(ww, dw) {
+          var xw, sw, Kw;
+          if (0 === (aw.u.playerFlags(ww.api.apiView, 0) & aw.Td.Breaking) || dw === aw.qd || 0 === dw) return null;
           const {
-            tables: AK
-          } = KK;
-          if (!0 === AK.getClientOption("creative")) return null;
-          const XK = AK.nameOfId(wK),
-            VK = null === (iK = KK.items.held()) || void 0 === iK ? void 0 : iK.name,
-            rK = null !== (pK = AK.getItemStat(XK, "harvestLevel")) && void 0 !== pK ? pK : 0;
-          return (0, Xw.jc)({
-            blockHarvestType: AK.getDefaultItemStat(XK, "harvestType"),
-            blockHarvestLevel: AK.getDefaultItemStat(XK, "harvestLevel"),
-            harvestLevel: rK,
-            heldToolType: void 0 === VK ? void 0 : AK.getDefaultItemStat(VK, "harvests"),
-            heldToolLevel: void 0 === VK ? void 0 : AK.getDefaultItemStat(VK, "level")
-          }) && null !== (aK = Vw.i[rK]) && void 0 !== aK ? aK : null
-        }(KK, iK)), KK.watchPromptPick(Uw);
-        const aK = "touch" === Uw ? function(KK) {
-          var wK;
-          const iK = KK.interactLabel;
-          return iK === JK.lc.Entity ? vw(KK.promptEntity) : iK === JK.lc.TameWith ? {
-            label: (pK = KK.tables.nameOfId(KK.interactIcon), [{
+            tables: ow
+          } = ww;
+          if (!0 === ow.getClientOption("creative")) return null;
+          const vw = ow.nameOfId(dw),
+            Ow = null === (xw = ww.items.held()) || void 0 === xw ? void 0 : xw.name,
+            Ww = null !== (sw = ow.getItemStat(vw, "harvestLevel")) && void 0 !== sw ? sw : 0;
+          return (0, Od.kc)({
+            blockHarvestType: ow.getDefaultItemStat(vw, "harvestType"),
+            blockHarvestLevel: ow.getDefaultItemStat(vw, "harvestLevel"),
+            harvestLevel: Ww,
+            heldToolType: void 0 === Ow ? void 0 : ow.getDefaultItemStat(Ow, "harvests"),
+            heldToolLevel: void 0 === Ow ? void 0 : ow.getDefaultItemStat(Ow, "level")
+          }) && null !== (Kw = Wd.h[Ww]) && void 0 !== Kw ? Kw : null
+        }(ww, xw)), ww.watchPromptPick(bd);
+        const Kw = "touch" === bd ? function(ww) {
+          var dw;
+          const xw = ww.interactLabel;
+          return xw === aw.zc.Entity ? md(ww.promptEntity) : xw === aw.zc.TameWith ? {
+            label: (sw = ww.tables.nameOfId(ww.interactIcon), [{
               translationKey: "touchKeys:tameWith"
             }, " ", {
-              icon: pK
+              icon: sw
             }])
-          } : null !== (wK = sw.get(iK)) && void 0 !== wK ? wK : null;
-          var pK
-        }(KK) : vw(KK.promptEntity);
-        return this.target = (0, vK.o)(this.target, {
-          interactPrompt: aK,
-          blockText: pK,
+          } : null !== (dw = Dd.get(xw)) && void 0 !== dw ? dw : null;
+          var sw
+        }(ww) : md(ww.promptEntity);
+        return this.target = (0, bw.m)(this.target, {
+          interactPrompt: Kw,
+          blockText: sw,
           neededTool: this.pickaxe.shown
         }), this.target
       }
     }
-    let tw = null;
-    const Rw = {
+    let td = null;
+    const cd = {
         current: () => {
-          var KK, wK;
-          return null !== (KK = null === (wK = tw) || void 0 === wK ? void 0 : wK.target) && void 0 !== KK ? KK : Ww
+          var ww, dw;
+          return null !== (ww = null === (dw = td) || void 0 === dw ? void 0 : dw.target) && void 0 !== ww ? ww : Hd
         },
-        watch: KK => {
-          let wK = null;
-          const iK = (0, LK.g)((iK => {
-            const pK = new jw;
-            wK = pK, tw = pK;
-            let aK = pK.read(iK);
-            KK(aK);
-            const XK = (0, AK.r)((() => {
-              const wK = pK.read(iK);
-              wK !== aK && (aK = wK, KK(wK))
+        watch: ww => {
+          let dw = null;
+          const xw = (0, Ew.g)((xw => {
+            const sw = new Yd;
+            dw = sw, td = sw;
+            let Kw = sw.read(xw);
+            ww(Kw);
+            const vw = (0, ow.z)((() => {
+              const dw = sw.read(xw);
+              dw !== Kw && (Kw = dw, ww(dw))
             }));
             return () => {
-              XK(), iK.watchPromptPick("off")
+              vw(), xw.watchPromptPick("off")
             }
           }));
           return () => {
-            iK(), tw === wK && (tw = null)
+            xw(), td === dw && (td = null)
           }
         }
       },
-      Pw = new class {
+      Md = new class {
         constructor() {
-          let KK = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-          this.shown = 0, this.lastReadAt = 0, this.breakingSince = 0, this.lastBreakingAt = Number.NEGATIVE_INFINITY, this.settleMs = void 0, this.settleMs = KK
+          let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+          this.shown = 0, this.lastReadAt = 0, this.breakingSince = 0, this.lastBreakingAt = Number.NEGATIVE_INFINITY, this.settleMs = void 0, this.settleMs = ww
         }
-        read(KK, wK, iK) {
-          const pK = Math.max(this.lastReadAt, this.lastBreakingAt + 200),
-            aK = Math.max(0, this.shown - Math.max(0, KK - pK) / 1500);
-          if (wK) {
-            KK - this.lastBreakingAt > 200 && (this.breakingSince = KK), this.lastBreakingAt = KK;
-            const wK = Math.min(1, Math.max(0, iK));
-            this.shown = KK - this.breakingSince < this.settleMs ? Math.min(aK, wK) : wK
-          } else this.shown = aK;
-          return this.lastReadAt = KK, this.shown
+        read(ww, dw, xw) {
+          const sw = Math.max(this.lastReadAt, this.lastBreakingAt + 200),
+            Kw = Math.max(0, this.shown - Math.max(0, ww - sw) / 1500);
+          if (dw) {
+            ww - this.lastBreakingAt > 200 && (this.breakingSince = ww), this.lastBreakingAt = ww;
+            const dw = Math.min(1, Math.max(0, xw));
+            this.shown = ww - this.breakingSince < this.settleMs ? Math.min(Kw, dw) : dw
+          } else this.shown = Kw;
+          return this.lastReadAt = ww, this.shown
         }
         reset() {
           this.shown = 0, this.lastBreakingAt = Number.NEGATIVE_INFINITY
         }
       }(100);
-    const uw = {
-        health: sK,
-        aura: RK,
-        hotbar: Qw.b.states.hotbar,
-        heldItemAim: Qw.b.states.heldItemAim,
-        crouching: (0, LK.b)((KK => function(KK) {
-          const wK = () => 0 !== (JK.r.playerFlags(KK.apiView, 0) & JK.rd.Crouching);
+    const nd = {
+        health: mw,
+        aura: tw,
+        hotbar: Cd.d.states.hotbar,
+        heldItemAim: Cd.d.states.heldItemAim,
+        crouching: (0, Ew.b)((ww => function(ww) {
+          const dw = () => 0 !== (aw.u.playerFlags(ww.apiView, 0) & aw.Td.Crouching);
           return {
-            current: wK,
-            watch(KK) {
-              let iK = wK();
-              return (0, AK.p)((() => {
-                const pK = wK();
-                pK !== iK && (iK = pK, KK(pK))
+            current: dw,
+            watch(ww) {
+              let xw = dw();
+              return (0, ow.v)((() => {
+                const sw = dw();
+                sw !== xw && (xw = sw, ww(sw))
               }))
             }
           }
-        }(KK.api).current), !1, (KK => (0, AK.p)(KK))),
-        flight: (0, LK.b)((KK => () => function(KK) {
-          const wK = JK.r.playerFlags(KK.apiView, 0);
-          return tK(0 !== (wK & JK.rd.CanFly), 0 !== (wK & JK.rd.Flying))
-        }(KK.api)), tK(!1, !1), (KK => (0, AK.p)(KK))),
-        gliderBoostFuel: (0, LK.b)((KK => () => JK.r.gliderBoostFuel(KK.api.apiView, 0)), 0, (KK => (0, AK.p)(KK))),
-        crosshairTarget: Rw
+        }(ww.api).current), !1, (ww => (0, ow.v)(ww))),
+        flight: (0, Ew.b)((ww => () => function(ww) {
+          const dw = aw.u.playerFlags(ww.apiView, 0);
+          return Yw(0 !== (dw & aw.Td.CanFly), 0 !== (dw & aw.Td.Flying))
+        }(ww.api)), Yw(!1, !1), (ww => (0, ow.v)(ww))),
+        gliderBoostFuel: (0, Ew.b)((ww => () => aw.u.gliderBoostFuel(ww.api.apiView, 0)), 0, (ww => (0, ow.v)(ww))),
+        crosshairTarget: cd
       },
-      Yw = {
-        hotbarSlotRequested: Qw.b.events.hotbarSlotRequested,
-        hotbarScrolled: Qw.b.events.hotbarScrolled,
-        numberKeyPressed: Qw.b.events.numberKeyPressed,
-        shotDamageToShow: (qw = KK => !0 === (0, rw.b)(KK, "showDamageAmounts"), {
-          watch: KK => (0, UK.o)("shotPlayer", (wK => {
+      Vd = {
+        hotbarSlotRequested: Cd.d.events.hotbarSlotRequested,
+        hotbarScrolled: Cd.d.events.hotbarScrolled,
+        numberKeyPressed: Cd.d.events.numberKeyPressed,
+        shotDamageToShow: (Id = ww => !0 === (0, Sd.b)(ww, "showDamageAmounts"), {
+          watch: ww => (0, Hw.q)("shotPlayer", (dw => {
             let {
-              playerId: iK,
-              damage: pK,
-              wasCrit: aK,
-              distance: AK
-            } = wK;
-            qw(iK) && KK({
-              damage: pK,
-              wasCrit: aK,
-              distance: AK
+              playerId: xw,
+              damage: sw,
+              wasCrit: Kw,
+              distance: ow
+            } = dw;
+            Id(xw) && ww({
+              damage: sw,
+              wasCrit: Kw,
+              distance: ow
             })
           }))
         })
       };
-    var qw;
-    const gw = {
-        selectHotbarSlot: Qw.b.commands.selectHotbarSlot,
-        setCrosshairInteractPrompt: KK => {
-          Uw = KK
+    var Id;
+    const Nd = {
+        selectHotbarSlot: Cd.d.commands.selectHotbarSlot,
+        setCrosshairInteractPrompt: ww => {
+          bd = ww
         }
       },
-      Iw = {
+      Pd = {
         momentumFrac: function() {
-          var KK, wK, iK;
-          const pK = (0, XK.j)(),
-            aK = null === pK || void 0 === pK || null === (KK = pK.items.held()) || void 0 === KK || null === (wK = KK.attributes) || void 0 === wK || null === (iK = wK.customAttributes) || void 0 === iK ? void 0 : iK.enchantments;
-          if (null === pK || null === aK || void 0 === aK || !aK.Momentum) return Pw.reset(), 0;
-          const AK = pK.api.apiView,
-            VK = 0 !== (JK.r.playerFlags(AK, 0) & JK.rd.Breaking);
-          return Pw.read(performance.now(), VK, JK.r.momentumFrac(AK, 0))
+          var ww, dw, xw;
+          const sw = (0, vw.i)(),
+            Kw = null === sw || void 0 === sw || null === (ww = sw.items.held()) || void 0 === ww || null === (dw = ww.attributes) || void 0 === dw || null === (xw = dw.customAttributes) || void 0 === xw ? void 0 : xw.enchantments;
+          if (null === sw || null === Kw || void 0 === Kw || !Kw.Momentum) return Md.reset(), 0;
+          const ow = sw.api.apiView,
+            Ow = 0 !== (aw.u.playerFlags(ow, 0) & aw.Td.Breaking);
+          return Md.read(performance.now(), Ow, aw.u.momentumFrac(ow, 0))
         }
       };
-    var Lw = iK(44410);
-    const Hw = {
-      lobbyManage(KK) {
-        var wK;
-        null === (wK = (0, XK.j)()) || void 0 === wK || wK.send(zK.c.LobbyManage, KK)
+    var yd = xw(44441);
+    const Ed = {
+      lobbyManage(ww) {
+        var dw;
+        null === (dw = (0, vw.i)()) || void 0 === dw || dw.send(zw.e.LobbyManage, ww)
       }
     };
-    var hw = iK(722),
-      Nw = iK(42693),
-      bw = iK(13815),
-      Cw = iK(2190),
-      Dw = iK(4964),
-      Jw = iK(8654);
-    let Mw = !1;
+    var fd = xw(821),
+      Jd = xw(42768),
+      pd = xw(13565),
+      Td = xw(2303),
+      Ud = xw(4964),
+      Ad = xw(8531);
+    let jd = !1;
 
-    function Ow(KK) {
-      Mw = KK
+    function hd(ww) {
+      jd = ww
     }
 
-    function dw() {
-      "inGame" !== kK.e.get("gameState") || (0, Cw.s)() || UK.m.OU("ctrlCrouchWithoutFullscreen")
+    function qd() {
+      "inGame" !== Bw.c.get("gameState") || (0, Td.q)() || Hw.m.Mb("ctrlCrouchWithoutFullscreen")
     }
-    let fw = !1;
-    const ew = {
+    let ud = !1;
+    const rd = {
         OpenEmoteWheel: () => {
-          Ow(!0), fw = !0, queueMicrotask((() => {
-            fw && (fw = !1, UK.m.OU("requestEmoteWheelHoldOpen"))
+          hd(!0), ud = !0, queueMicrotask((() => {
+            ud && (ud = !1, Hw.m.Mb("requestEmoteWheelHoldOpen"))
           }))
         },
         ToggleFullCoordinateOverlay: () => {
-          UK.m.OU("toggleFullCoordinateOverlay")
+          Hw.m.Mb("toggleFullCoordinateOverlay")
         },
         KeyYPressed: () => {
-          (0, Nw.b)() || UK.m.OU("YKeyPressed")
+          (0, Jd.e)() || Hw.m.Mb("YKeyPressed")
         },
         KeyXPressed: () => {
-          (0, Nw.b)() || UK.m.OU("XKeyPressed")
+          (0, Jd.e)() || Hw.m.Mb("XKeyPressed")
         },
-        CtrlCrouch: dw,
+        CtrlCrouch: qd,
         "primary-fire": () => {
-          UK.m.OU("mouseState", {
-            Zr: hw.c.DownFirePrimary,
+          Hw.m.Mb("mouseState", {
+            DS: fd.b.DownFirePrimary,
             isDown: !0
           })
         },
         "alt-fire": () => {
-          UK.m.OU("mouseState", {
-            Zr: hw.c.DownFireSecondary,
+          Hw.m.Mb("mouseState", {
+            DS: fd.b.DownFireSecondary,
             isDown: !0
           })
         },
         TouchHold: () => {
-          UK.m.OU("mouseState", {
-            Zr: hw.c.TouchDownLong,
+          Hw.m.Mb("mouseState", {
+            DS: fd.b.TouchDownLong,
             isDown: !0
           })
         }
       },
-      ow = {
+      ld = {
         OpenEmoteWheel: () => {
-          Ow(!1), fw ? (fw = !1, (0, bw.e)() || UK.m.OU("requestEmoteWheelHoldOpen")) : UK.m.OU("requestEmoteWheelHoldRelease")
+          hd(!1), ud ? (ud = !1, (0, pd.b)() || Hw.m.Mb("requestEmoteWheelHoldOpen")) : Hw.m.Mb("requestEmoteWheelHoldRelease")
         },
-        CtrlCrouch: dw,
+        CtrlCrouch: qd,
         "primary-fire": () => {
-          UK.m.OU("mouseState", {
-            Zr: hw.c.UpFirePrimary,
+          Hw.m.Mb("mouseState", {
+            DS: fd.b.UpFirePrimary,
             isDown: !1
           })
         },
         "alt-fire": () => {
-          UK.m.OU("mouseState", {
-            Zr: hw.c.UpFireSecondary,
+          Hw.m.Mb("mouseState", {
+            DS: fd.b.UpFireSecondary,
             isDown: !1
           })
         },
         TouchDig: () => {
-          UK.m.OU("mouseState", {
-            Zr: hw.c.UpFirePrimary,
+          Hw.m.Mb("mouseState", {
+            DS: fd.b.UpFirePrimary,
             isDown: !1
           })
         }
       };
-    let Fw = !1;
+    let kd = !1;
 
-    function Zw() {
-      Fw || (Fw = !0, (0, Jw.i)((KK => {
-        if ((0, aK.d)()) return;
-        const wK = (0, Jw.e)(KK) ? "primary-fire" : KK.action;
-        var iK;
-        if (KK.down) {
-          if (0 === (KK.flags & Dw.c.Synthetic)) {
-            var pK;
-            null === (pK = ew[wK]) || void 0 === pK || pK.call(ew)
+    function Qd() {
+      kd || (kd = !0, (0, Ad.i)((ww => {
+        if ((0, Kw.c)()) return;
+        const dw = (0, Ad.e)(ww) ? "primary-fire" : ww.action;
+        var xw;
+        if (ww.down) {
+          if (0 === (ww.flags & Ud.d.Synthetic)) {
+            var sw;
+            null === (sw = rd[dw]) || void 0 === sw || sw.call(rd)
           }
-        } else null === (iK = ow[wK]) || void 0 === iK || iK.call(ow)
+        } else null === (xw = ld[dw]) || void 0 === xw || xw.call(ld)
       })))
     }
-    var xw = iK(438),
-      yw = iK(1342),
-      zw = iK(96),
-      Sw = iK(5043),
-      mw = iK(36),
-      Tw = iK(44618),
-      Gw = iK(44845),
-      Ew = iK(1787),
-      kw = iK(4986);
-    let lw = !1;
-    const nw = {
-      sendCodeCollab(KK) {
-        var wK;
-        null === (wK = (0, XK.j)()) || void 0 === wK || wK.send(zK.c.CodeCollab, (0, zK.q)(KK), (0, kw.m)(KK))
+    var Rd = xw(486),
+      zd = xw(1417),
+      ed = xw(106),
+      Gd = xw(5041),
+      Fd = xw(30),
+      Zd = xw(44639),
+      Xd = xw(44872),
+      Bd = xw(1847),
+      Ld = xw(4982);
+    let gd = !1;
+    const wx = {
+      sendCodeCollab(ww) {
+        var dw;
+        null === (dw = (0, vw.i)()) || void 0 === dw || dw.send(zw.e.CodeCollab, (0, zw.p)(ww), (0, Ld.i)(ww))
       }
     };
-    var Bw = iK(5063),
-      Ki = iK(13721);
-    let wi = null,
-      ii = !1,
-      ai = null;
+    var dx = xw(5056),
+      xx = xw(13472);
+    let sx = null,
+      Kx = !1,
+      ox = null;
 
-    function Ai() {
-      return "inGame" === kK.e.get("gameState") && !(0, Nw.b)()
+    function vx() {
+      return "inGame" === Bw.c.get("gameState") && !(0, Jd.e)()
     }
-    const Xi = {
-        OpenInventory: KK => {
-          (0, Cw.O)(KK, "inventory", (0, Lw.l)())
+    const Ox = {
+        OpenInventory: ww => {
+          (0, Td.H)(ww, "inventory", (0, yd.m)())
         },
-        OpenShop: KK => {
-          wi && Ai() && (0, Cw.T)(KK, xw.q.SHOP, !wi.shopIsEmpty(QK.e.get("shopInfo")))
+        OpenShop: ww => {
+          sx && vx() && (0, Td.M)(ww, Rd.r.SHOP, !sx.shopIsEmpty(Sw.c.get("shopInfo")))
         },
-        OpenLobbyLeaderboard: KK => {
-          var wK, iK;
-          Ai() && (0, Cw.U)(KK, (0, Bw.d)({
-            lobbyLeaderboardInfo: QK.e.get("lobbyLeaderboardInfo"),
-            lobbyManage: QK.e.get("lobbyManage")
-          }), null !== (wK = null === (iK = wi) || void 0 === iK ? void 0 : iK.getClientGameLeaderboardKey()) && void 0 !== wK ? wK : null)
+        OpenLobbyLeaderboard: ww => {
+          var dw, xw;
+          vx() && (0, Td.Q)(ww, (0, dx.e)({
+            lobbyLeaderboardInfo: Sw.c.get("lobbyLeaderboardInfo"),
+            lobbyManage: Sw.c.get("lobbyManage")
+          }), null !== (dw = null === (xw = sx) || void 0 === xw ? void 0 : xw.getClientGameLeaderboardKey()) && void 0 !== dw ? dw : null)
         },
-        OpenTasksAndLeaderboard: KK => {
-          var wK;
-          const iK = null === (wK = wi) || void 0 === wK ? void 0 : wK.getClientGameMapKey();
-          iK ? (0, Cw.Y)(KK, !0, iK) : (0, Cw.O)(KK, "retentionFeatures", !(!QK.e.get("_tasks") && !QK.e.get("_availableLeaderboards")))
+        OpenTasksAndLeaderboard: ww => {
+          var dw;
+          const xw = null === (dw = sx) || void 0 === dw ? void 0 : dw.getClientGameMapKey();
+          xw ? (0, Td.T)(ww, !0, xw) : (0, Td.H)(ww, "retentionFeatures", !(!Sw.c.get("_tasks") && !Sw.c.get("_availableLeaderboards")))
         },
-        OpenInviteLink: Sw.f,
-        OpenCodeEditor: KK => {
-          Ai() && function(KK) {
-            const wK = (0, XK.j)(),
-              iK = null !== wK && void 0 !== wK && wK.isSessionLive ? wK.api : null,
-              pK = iK ? iK.yI(iK.localId) : null;
-            (0, Cw._)(KK, null !== pK && (0, kw.i)((0, Ew.b)()), (() => {
-              (0, kw.v)(pK, "key")
+        OpenInviteLink: Gd.d,
+        OpenCodeEditor: ww => {
+          vx() && function(ww) {
+            const dw = (0, vw.i)(),
+              xw = null !== dw && void 0 !== dw && dw.isSessionLive ? dw.api : null,
+              sw = xw ? xw.yI(xw.localId) : null;
+            (0, Td.X)(ww, null !== sw && (0, Ld.e)((0, Bd.e)()), (() => {
+              (0, Ld.o)(sw, "key")
             }))
-          }(KK)
+          }(ww)
         },
         HideUi: () => {
-          UK.m.OU("showUi", !1)
+          Hw.m.Mb("showUi", !1)
         }
       },
-      Vi = {
+      Wx = {
         HideUi: () => {
-          UK.m.OU("showUi", !0)
+          Hw.m.Mb("showUi", !0)
         }
       };
 
-    function ri() {
-      ii || (ii = !0, iK.e(232).then((() => iK(65970))).then((KK => {
-        wi = KK
-      }), (KK => {
-        console.error("[bloxd-wasm-client] the menu keys' checks did not load", KK)
-      })), (0, Tw.K)((KK => {
-        KK || !(0, Tw.h)() || (0, zw.isMobile)() || !mw.f.getItem("disableFullscreen") || (0, Cw.s)() || (yw.h.openEscMenu(), (0, Gw.g)())
-      })), (0, Jw.i)((KK => {
+    function Sx() {
+      Kx || (Kx = !0, xw.e(232).then((() => xw(65546))).then((ww => {
+        sx = ww
+      }), (ww => {
+        console.error("[bloxd-wasm-client] the menu keys' checks did not load", ww)
+      })), (0, Zd.z)((ww => {
+        ww || !(0, Zd.f)() || (0, ed.isMobile)() || !Fd.k.getItem("disableFullscreen") || (0, Td.q)() || (zd.f.openEscMenu(), (0, Xd.k)())
+      })), (0, Ad.i)((ww => {
         let {
-          action: wK,
-          down: iK,
-          press: pK
-        } = KK;
-        var AK, XK;
-        (0, aK.d)() || (iK ? null === (AK = Xi[wK]) || void 0 === AK || AK.call(Xi, function(KK) {
-          var wK;
-          if (0 === KK || (null === (wK = ai) || void 0 === wK ? void 0 : wK.press) !== KK) {
-            const wK = {
-              press: KK,
-              event: (0, Ki.c)("inputAction")
+          action: dw,
+          down: xw,
+          press: sw
+        } = ww;
+        var ow, vw;
+        (0, Kw.c)() || (xw ? null === (ow = Ox[dw]) || void 0 === ow || ow.call(Ox, function(ww) {
+          var dw;
+          if (0 === ww || (null === (dw = ox) || void 0 === dw ? void 0 : dw.press) !== ww) {
+            const dw = {
+              press: ww,
+              event: (0, xx.e)("inputAction")
             };
-            ai = wK, queueMicrotask((() => {
-              ai === wK && (ai = null)
+            ox = dw, queueMicrotask((() => {
+              ox === dw && (ox = null)
             }))
           }
-          return ai.event
-        }(pK)) : null === (XK = Vi[wK]) || void 0 === XK || XK.call(Vi))
+          return ox.event
+        }(sw)) : null === (vw = Wx[dw]) || void 0 === vw || vw.call(Wx))
       })))
     }
 
-    function Qi(KK) {
+    function Cx(ww) {
       let {
-        taskId: wK,
-        progress: iK
-      } = KK;
-      const pK = QK.e.get("_tasks");
-      null !== pK && void 0 !== pK && pK[wK] && QK.e.apply({
+        taskId: dw,
+        progress: xw
+      } = ww;
+      const sw = Sw.c.get("_tasks");
+      null !== sw && void 0 !== sw && sw[dw] && Sw.c.apply({
         _tasks: {
-          ...pK,
-          [wK]: {
-            ...pK[wK],
-            progress: iK
+          ...sw,
+          [dw]: {
+            ...sw[dw],
+            progress: xw
           }
         }
       })
     }
-    UK.m.subscribe("clientTaskProgress", (KK => {
-      Qi(KK)
+    Hw.m.subscribe("clientTaskProgress", (ww => {
+      Cx(ww)
     }));
-    var Wi = iK(710),
-      Ui = iK(110),
-      vi = iK(1777),
-      si = iK(2029),
-      ji = iK(42668);
-    var ti = iK(1854),
-      Ri = iK(1552);
-    const ci = new Map;
+    var Hx = xw(801),
+      bx = xw(122),
+      mx = xw(1838),
+      Dx = xw(2125),
+      Yx = xw(42750);
+    var tx = xw(1897),
+      cx = xw(1631);
+    const Mx = new Map;
 
-    function Pi() {
-      UK.m.OU("clearUiRequests");
-      for (const KK of ci.values()) KK.tearDownNotification();
-      ci.clear()
+    function nx() {
+      Hw.m.Mb("clearUiRequests");
+      for (const ww of Mx.values()) ww.tearDownNotification();
+      Mx.clear()
     }
-    const ui = {
-      completeTask(KK) {
-        var wK;
-        null === (wK = (0, XK.j)()) || void 0 === wK || wK.send(zK.c.CompleteTask, (0, zK.u)(KK))
+    const Vx = {
+      completeTask(ww) {
+        var dw;
+        null === (dw = (0, vw.i)()) || void 0 === dw || dw.send(zw.e.CompleteTask, (0, zw.q)(ww))
       },
-      setServerCookie(KK) {
-        var wK;
+      setServerCookie(ww) {
+        var dw;
         let {
-          key: iK,
-          value: pK
-        } = KK;
-        null === (wK = (0, XK.j)()) || void 0 === wK || wK.send(zK.c.GeneralCookieSet, (0, zK.E)({
-          qr: iK,
-          gr: pK
+          key: xw,
+          value: sw
+        } = ww;
+        null === (dw = (0, vw.i)()) || void 0 === dw || dw.send(zw.e.GeneralCookieSet, (0, zw.A)({
+          gW: xw,
+          wS: sw
         }))
       },
-      achievementRequest(KK) {
-        var wK;
-        null === (wK = (0, XK.j)()) || void 0 === wK || wK.send(zK.c.AchievementRequest, (0, zK.g)(JSON.stringify(KK)))
+      achievementRequest(ww) {
+        var dw;
+        null === (dw = (0, vw.i)()) || void 0 === dw || dw.send(zw.e.AchievementRequest, (0, zw.f)(JSON.stringify(ww)))
       },
-      answerUiRequest(KK) {
-        var wK;
+      answerUiRequest(ww) {
+        var dw;
         let {
-          id: iK,
-          accepted: pK
-        } = KK;
-        null === (wK = (0, XK.j)()) || void 0 === wK || wK.send(zK.c.UiRequestResp, (0, zK.X)({
-          pV: iK,
-          aV: pK,
-          AV: 5
+          id: xw,
+          accepted: sw
+        } = ww;
+        null === (dw = (0, vw.i)()) || void 0 === dw || dw.send(zw.e.UiRequestResp, (0, zw.eb)({
+          AO: xw,
+          jO: sw,
+          hO: 5
         }))
       },
-      chooseRewardedAd(KK) {
-        var wK;
+      chooseRewardedAd(ww) {
+        var dw;
         let {
-          id: iK,
-          accepted: pK
-        } = KK;
-        null === (wK = (0, XK.j)()) || void 0 === wK || wK.send(zK.c.UiRequestResponded, (0, zK.T)({
-          id: iK,
-          accepted: pK
+          id: xw,
+          accepted: sw
+        } = ww;
+        null === (dw = (0, vw.i)()) || void 0 === dw || dw.send(zw.e.UiRequestResponded, (0, zw.ab)({
+          id: xw,
+          accepted: sw
         }))
       },
-      answerCreatorPurchase(KK) {
-        var wK;
-        null === (wK = (0, XK.j)()) || void 0 === wK || wK.send(zK.c.CreatorPurchaseAnswer, (0, zK.y)(KK))
+      answerCreatorPurchase(ww) {
+        var dw;
+        null === (dw = (0, vw.i)()) || void 0 === dw || dw.send(zw.e.CreatorPurchaseAnswer, (0, zw.s)(ww))
       },
-      requestLeaderboard(KK) {
-        var wK;
+      requestLeaderboard(ww) {
+        var dw;
         let {
-          category: iK,
-          timeframe: pK,
-          seeTop: aK
-        } = KK;
-        null === (wK = (0, XK.j)()) || void 0 === wK || wK.send(zK.c.LeaderboardRequest, {
-          category: iK,
-          timeframe: pK,
-          seeTop: aK
+          category: xw,
+          timeframe: sw,
+          seeTop: Kw
+        } = ww;
+        null === (dw = (0, vw.i)()) || void 0 === dw || dw.send(zw.e.LeaderboardRequest, {
+          category: xw,
+          timeframe: sw,
+          seeTop: Kw
         })
       }
     };
-    let Yi = !1;
+    let Ix = !1;
 
-    function qi() {
-      Yi || (Yi = !0, (0, hK.g)(yK.j, (KK => {
-        const wK = (0, SK.g)(yK.j, KK);
-        "string" === typeof wK && Promise.resolve().then((() => iK(5317))).then((KK => {
+    function Nx() {
+      Ix || (Ix = !0, (0, Jw.l)(Rw.f, (ww => {
+        const dw = (0, ew.d)(Rw.f, ww);
+        "string" === typeof dw && Promise.resolve().then((() => xw(5284))).then((ww => {
           let {
-            onCosmeticPackGranted: iK
-          } = KK;
-          iK(wK)
+            onCosmeticPackGranted: xw
+          } = ww;
+          xw(dw)
         }))
-      })), (0, hK.g)(yK.lb, (KK => {
-        const wK = (0, SK.g)(yK.lb, KK);
-        "number" === typeof wK && UK.m.OU("serverUpdating", Date.now() + wK, !0)
-      })), (0, hK.g)(yK.L, (KK => {
-        const wK = (0, SK.g)(yK.L, KK);
-        if ((0, SK.e)(wK)) {
+      })), (0, Jw.l)(Rw.bb, (ww => {
+        const dw = (0, ew.d)(Rw.bb, ww);
+        "number" === typeof dw && Hw.m.Mb("serverUpdating", Date.now() + dw, !0)
+      })), (0, Jw.l)(Rw.E, (ww => {
+        const dw = (0, ew.d)(Rw.E, ww);
+        if ((0, ew.b)(dw)) {
           const {
-            Qa: KK,
-            Wa: iK
-          } = wK;
-          ! function(KK) {
+            JK: ww,
+            pK: xw
+          } = dw;
+          ! function(ww) {
             let {
-              Qa: wK,
-              Wa: iK
-            } = KK;
-            const pK = null !== wK && void 0 !== wK ? wK : (0, Ew.b)().gameNameWithVariation;
-            (0, Wi.y)(pK) && ((0, ji.h)(), (0, vi.kb)((() => {
-              console.log("Received matchmaking order from game server to game", wK), (0, kK.p)("inGameReplay"), (0, si.navigatePreserveSearch)((0, Ui.d)(pK, null !== iK && void 0 !== iK ? iK : void 0))
+              JK: dw,
+              pK: xw
+            } = ww;
+            const sw = null !== dw && void 0 !== dw ? dw : (0, Bd.e)().gameNameWithVariation;
+            (0, Hx.z)(sw) && ((0, Yx.m)(), (0, mx.nb)((() => {
+              console.log("Received matchmaking order from game server to game", dw), (0, Bw.k)("inGameReplay"), (0, Dx.navigatePreserveSearch)((0, bx.c)(sw, null !== xw && void 0 !== xw ? xw : void 0))
             }), "video_start"))
           }({
-            Qa: "string" === typeof KK ? KK : null,
-            Wa: "string" === typeof iK ? iK : null
+            JK: "string" === typeof ww ? ww : null,
+            pK: "string" === typeof xw ? xw : null
           })
         }
-      })), (0, hK.g)(qK.Qc.NewUiRequest, (KK => {
-        const wK = (0, SK.i)(KK);
-        (0, SK.e)(wK) && "number" === typeof wK.id && (0, SK.e)(wK.clientParameters) && function(KK, wK) {
-          UK.m.OU("newUiRequest", {
-            id: KK,
-            clientParameters: wK
+      })), (0, Jw.l)(Nw.Wc.NewUiRequest, (ww => {
+        const dw = (0, ew.f)(ww);
+        (0, ew.b)(dw) && "number" === typeof dw.id && (0, ew.b)(dw.clientParameters) && function(ww, dw) {
+          Hw.m.Mb("newUiRequest", {
+            id: ww,
+            clientParameters: dw
           }, !0)
-        }(wK.id, wK.clientParameters)
-      })), (0, hK.g)(yK.bb, (KK => {
-        const wK = (0, SK.g)(yK.bb, KK);
-        "number" === typeof wK && function(KK) {
-          UK.m.OU("removeUiRequest", KK, !0);
-          const wK = ci.get(KK);
-          wK && (wK.tearDownNotification(), ci.delete(KK))
-        }(wK)
-      })), (0, hK.f)(Pi), (0, hK.g)(qK.Qc.UiRequestPopup, (KK => {
-        const wK = (0, SK.i)(KK);
-        if ((0, SK.e)(wK) && "number" === typeof wK.id && ("string" === typeof wK.text || (0, SK.e)(wK.text) && "string" === typeof wK.text.translationKey)) {
-          const KK = wK.id;
-          ! function(KK, wK, iK, aK) {
-            const AK = "string" === typeof wK ? {
-                translationKey: wK
-              } : wK,
-              XK = ti.NotificationProvider.showPromptPopup({
-                title: AK.translationKey,
+        }(dw.id, dw.clientParameters)
+      })), (0, Jw.l)(Rw.V, (ww => {
+        const dw = (0, ew.d)(Rw.V, ww);
+        "number" === typeof dw && function(ww) {
+          Hw.m.Mb("removeUiRequest", ww, !0);
+          const dw = Mx.get(ww);
+          dw && (dw.tearDownNotification(), Mx.delete(ww))
+        }(dw)
+      })), (0, Jw.j)(nx), (0, Jw.l)(Nw.Wc.UiRequestPopup, (ww => {
+        const dw = (0, ew.f)(ww);
+        if ((0, ew.b)(dw) && "number" === typeof dw.id && ("string" === typeof dw.text || (0, ew.b)(dw.text) && "string" === typeof dw.text.translationKey)) {
+          const ww = dw.id;
+          ! function(ww, dw, xw, Kw) {
+            const ow = "string" === typeof dw ? {
+                translationKey: dw
+              } : dw,
+              vw = tx.NotificationProvider.showPromptPopup({
+                title: ow.translationKey,
                 textOpts: {
-                  title: (0, Ri.k)(AK.params, pK.gameBridge.latest("hiddenPlayerNames"))
+                  title: (0, cx.k)(ow.params, sw.gameBridge.latest("hiddenPlayerNames"))
                 },
                 confirmText: "general:yes",
                 cancelText: "general:no",
-                tone: iK ? "destructive" : "default",
+                tone: xw ? "destructive" : "default",
                 unlockPointerKey: "uiRequestPopup"
               });
-            ci.set(KK, XK), XK.getResult().then((wK => {
-              ci.delete(KK), "notificationTornDown" !== wK && aK(wK)
+            Mx.set(ww, vw), vw.getResult().then((dw => {
+              Mx.delete(ww), "notificationTornDown" !== dw && Kw(dw)
             }))
-          }(KK, wK.text, !0 === wK.destructive, (wK => {
-            ui.answerUiRequest({
-              id: KK,
-              accepted: wK
+          }(ww, dw.text, !0 === dw.destructive, (dw => {
+            Vx.answerUiRequest({
+              id: ww,
+              accepted: dw
             })
           }))
         }
-      })), (0, hK.g)(qK.Qc.TopRightHelper, (KK => {
-        const wK = (0, SK.i)(KK);
-        void 0 !== wK && UK.m.OU("TopRightHelper", wK, !0)
-      })), (0, hK.g)(qK.Qc.TaskProgress, (KK => {
-        const wK = (0, SK.i)(KK);
-        (0, SK.e)(wK) && "string" === typeof wK.taskId && "number" === typeof wK.progress && Qi({
-          taskId: wK.taskId,
-          progress: wK.progress
+      })), (0, Jw.l)(Nw.Wc.TopRightHelper, (ww => {
+        const dw = (0, ew.f)(ww);
+        void 0 !== dw && Hw.m.Mb("TopRightHelper", dw, !0)
+      })), (0, Jw.l)(Nw.Wc.TaskProgress, (ww => {
+        const dw = (0, ew.f)(ww);
+        (0, ew.b)(dw) && "string" === typeof dw.taskId && "number" === typeof dw.progress && Cx({
+          taskId: dw.taskId,
+          progress: dw.progress
         })
       })))
     }
-    const gi = DK.k.cj / 2,
-      Ii = [gi, -gi, -gi, -gi, gi, gi, -gi, gi],
-      Li = [0, 0, 0];
+    const Px = iw.f.jD / 2,
+      yx = [Px, -Px, -Px, -Px, Px, Px, -Px, Px],
+      Ex = [0, 0, 0];
 
-    function Hi(KK, wK, iK) {
-      for (let pK = 0; pK < KK.length; pK += 2)
-        if (KK[pK] === wK && KK[pK + 1] === iK) return !0;
+    function fx(ww, dw, xw) {
+      for (let sw = 0; sw < ww.length; sw += 2)
+        if (ww[sw] === dw && ww[sw + 1] === xw) return !0;
       return !1
     }
-    const Ni = {
+    const Jx = {
       blocksStandingOn: function() {
-        const KK = (0, XK.j)();
-        if (null === KK) return [];
+        const ww = (0, vw.i)();
+        if (null === ww) return [];
         const {
-          api: wK,
-          chunks: iK,
-          tables: pK
-        } = KK;
-        if (!wK.readPosition(wK.localId, Li)) return [];
-        const [aK, AK, VK] = Li, rK = Math.ceil(AK) - 1, QK = [], WK = [];
-        for (let XK = 0; XK < Ii.length; XK += 2) {
-          const KK = aK + Ii[XK],
-            wK = VK + Ii[XK + 1];
-          if (Number.isInteger(KK) || Number.isInteger(wK)) continue;
-          const AK = Math.floor(KK),
-            UK = Math.floor(wK);
-          if (Hi(WK, AK, UK)) continue;
-          const vK = iK.jr(AK, rK, UK);
-          pK.isSolidBlockId(vK) && (WK.push(AK, UK), QK.push(pK.nameOfId(vK)))
+          api: dw,
+          chunks: xw,
+          tables: sw
+        } = ww;
+        if (!dw.readPosition(dw.localId, Ex)) return [];
+        const [Kw, ow, Ow] = Ex, Ww = Math.ceil(ow) - 1, Sw = [], Cw = [];
+        for (let vw = 0; vw < yx.length; vw += 2) {
+          const ww = Kw + yx[vw],
+            dw = Ow + yx[vw + 1];
+          if (Number.isInteger(ww) || Number.isInteger(dw)) continue;
+          const ow = Math.floor(ww),
+            Hw = Math.floor(dw);
+          if (fx(Cw, ow, Hw)) continue;
+          const bw = xw.eW(ow, Ww, Hw);
+          sw.isSolidBlockId(bw) && (Cw.push(ow, Hw), Sw.push(sw.nameOfId(bw)))
         }
-        return QK
+        return Sw
       },
       dropAhead: function() {
-        const KK = (0, XK.j)();
-        return null !== KK && 0 !== (JK.r.playerFlags(KK.api.apiView, 0) & JK.rd.DropAhead)
+        const ww = (0, vw.i)();
+        return null !== ww && 0 !== (aw.u.playerFlags(ww.api.apiView, 0) & aw.Td.DropAhead)
       }
     };
-    var bi = iK(43097),
-      Ci = iK(44573),
-      Di = iK(11045),
-      Ji = iK(44467);
-    const Mi = new Set(["replayLoad", "replaySave", "replaySaveAs", "replayTimelineZoomIn", "replayTimelineZoomOut"]),
-      Oi = new Set(["replaySkipBack", "replaySkipForward", "replaySpeedUp", "replaySpeedDown", "replayRecordKeyframe"]);
+    var px = xw(43146),
+      Tx = xw(44600),
+      Ux = xw(10839),
+      ix = xw(44507);
+    const ax = new Set(["replayLoad", "replaySave", "replaySaveAs", "replayTimelineZoomIn", "replayTimelineZoomOut"]),
+      Ax = new Set(["replaySkipBack", "replaySkipForward", "replaySpeedUp", "replaySpeedDown", "replayRecordKeyframe"]);
 
-    function di() {
-      const KK = new Set;
+    function jx() {
+      const ww = new Set;
       return {
-        add: wK => (KK.add(wK), () => {
-          KK.delete(wK)
+        add: dw => (ww.add(dw), () => {
+          ww.delete(dw)
         }),
         fire() {
-          for (const wK of KK) wK()
+          for (const dw of ww) dw()
         }
       }
     }
-    const fi = Object.freeze([]);
+    const hx = Object.freeze([]);
 
-    function ei(KK, wK) {
-      let iK, {
-        rereads: pK,
-        followLocalId: aK
-      } = wK;
-      const XK = () => (iK = (0, vK.o)(iK, KK()), iK);
+    function qx(ww, dw) {
+      let xw, {
+        rereads: sw,
+        followLocalId: Kw
+      } = dw;
+      const vw = () => (xw = (0, bw.m)(xw, ww()), xw);
       return {
-        current: XK,
-        watch(KK) {
-          const wK = (0, HK.c)((wK => {
-            pK(wK) && KK(XK())
+        current: vw,
+        watch(ww) {
+          const dw = (0, fw.e)((dw => {
+            sw(dw) && ww(vw())
           }));
-          if (!aK) return wK;
-          let iK = (0, LK.d)();
-          const VK = (0, AK.r)((() => {
-            const wK = (0, LK.d)();
-            wK !== iK && (iK = wK, KK(XK()))
+          if (!Kw) return dw;
+          let xw = (0, Ew.c)();
+          const Ow = (0, ow.z)((() => {
+            const dw = (0, Ew.c)();
+            dw !== xw && (xw = dw, ww(vw()))
           }));
           return () => {
-            wK(), VK()
+            dw(), Ow()
           }
         }
       }
     }
-    const oi = {
-        players: ei((function() {
-          const KK = HK.f.ids(),
-            wK = {};
-          for (const AK of KK) {
-            var iK, pK, aK;
-            wK[AK] = {
-              name: null !== (iK = HK.f.getName(AK)) && void 0 !== iK ? iK : null,
-              ranks: null !== (pK = HK.f.getSetting(AK, "ranks")) && void 0 !== pK ? pK : fi,
-              cosmetics: null !== (aK = (0, HK.j)(AK)) && void 0 !== aK ? aK : null
+    const ux = {
+        players: qx((function() {
+          const ww = fw.g.ids(),
+            dw = {};
+          for (const ow of ww) {
+            var xw, sw, Kw;
+            dw[ow] = {
+              name: null !== (xw = fw.g.getName(ow)) && void 0 !== xw ? xw : null,
+              ranks: null !== (sw = fw.g.getSetting(ow, "ranks")) && void 0 !== sw ? sw : hx,
+              cosmetics: null !== (Kw = (0, fw.h)(ow)) && void 0 !== Kw ? Kw : null
             }
           }
           return {
-            ids: KK,
-            byId: wK,
-            localId: (0, LK.d)()
+            ids: ww,
+            byId: dw,
+            localId: (0, Ew.c)()
           }
         }), {
-          rereads: KK => "roster" !== KK.kind || KK.members || KK.settings.has("ranks"),
+          rereads: ww => "roster" !== ww.kind || ww.members || ww.settings.has("ranks"),
           followLocalId: !0
         }),
-        lobbyLeaderboardRows: ei((function() {
-          const KK = {};
-          for (const aK of HK.f.ids()) {
-            var wK, iK, pK;
-            KK[aK] = {
-              colour: null !== (wK = HK.f.getSetting(aK, "colorInLobbyLeaderboard")) && void 0 !== wK ? wK : null,
-              values: null !== (iK = HK.f.getSetting(aK, "lobbyLeaderboardValues")) && void 0 !== iK ? iK : null,
-              tags: null !== (pK = HK.f.getSetting(aK, "lobbyLeaderboardTags")) && void 0 !== pK ? pK : null
+        lobbyLeaderboardRows: qx((function() {
+          const ww = {};
+          for (const Kw of fw.g.ids()) {
+            var dw, xw, sw;
+            ww[Kw] = {
+              colour: null !== (dw = fw.g.getSetting(Kw, "colorInLobbyLeaderboard")) && void 0 !== dw ? dw : null,
+              values: null !== (xw = fw.g.getSetting(Kw, "lobbyLeaderboardValues")) && void 0 !== xw ? xw : null,
+              tags: null !== (sw = fw.g.getSetting(Kw, "lobbyLeaderboardTags")) && void 0 !== sw ? sw : null
             }
           }
-          return KK
+          return ww
         }), {
-          rereads: function(KK) {
-            if ("roster" !== KK.kind) return "reset" === KK.kind;
+          rereads: function(ww) {
+            if ("roster" !== ww.kind) return "reset" === ww.kind;
             const {
-              members: wK,
-              settings: iK
-            } = KK;
-            return wK || iK.has("colorInLobbyLeaderboard") || iK.has("lobbyLeaderboardValues") || iK.has("lobbyLeaderboardTags")
+              members: dw,
+              settings: xw
+            } = ww;
+            return dw || xw.has("colorInLobbyLeaderboard") || xw.has("lobbyLeaderboardValues") || xw.has("lobbyLeaderboardTags")
           },
           followLocalId: !1
         })
       },
-      Fi = {
+      rx = {
         cosmeticsUpdated: {
-          watch: KK => (0, HK.c)((wK => {
-            if ("cosmetics" !== wK.kind) return;
-            const iK = (0, LK.d)();
-            KK(wK.updates.map((KK => {
+          watch: ww => (0, fw.e)((dw => {
+            if ("cosmetics" !== dw.kind) return;
+            const xw = (0, Ew.c)();
+            ww(dw.updates.map((ww => {
               let {
-                Ka: wK,
-                wa: pK,
-                ia: aK
-              } = KK;
+                MK: dw,
+                nK: sw,
+                VK: Kw
+              } = ww;
               return {
-                local: wK === iK,
-                wa: pK,
-                ia: aK
+                local: dw === xw,
+                nK: sw,
+                VK: Kw
               }
             })))
           }))
         }
       };
-    var Zi = iK(6393),
-      xi = iK(2477),
-      yi = iK(1193),
-      zi = iK(44685);
-    let Si = !1,
-      mi = null;
-    var Ti = iK(39829),
-      Gi = iK(42947);
-    const Ei = {
-      setShopOpen(KK) {
-        var wK;
-        null === (wK = (0, XK.j)()) || void 0 === wK || wK.send(zK.c.ShopMenuChanged, (0, zK.Q)(KK))
+    var lx = xw(6337),
+      kx = xw(2579),
+      Qx = xw(1263),
+      Rx = xw(44704);
+    let zx = !1,
+      ex = null;
+    var Gx = xw(39919),
+      Fx = xw(43002);
+    const Zx = {
+      setShopOpen(ww) {
+        var dw;
+        null === (dw = (0, vw.i)()) || void 0 === dw || dw.send(zw.e.ShopMenuChanged, (0, zw.U)(ww))
       },
-      buyShopItem(KK) {
-        var wK;
+      buyShopItem(ww) {
+        var dw;
         let {
-          categoryKey: iK,
-          itemKey: pK,
-          userInput: aK
-        } = KK;
-        null === (wK = (0, XK.j)()) || void 0 === wK || wK.send(zK.c.ItemBought, {
-          categoryKey: iK,
-          itemKey: pK,
-          shopVersion: QK.e.get("_shopVersion"),
-          userInput: aK
+          categoryKey: xw,
+          itemKey: sw,
+          userInput: Kw
+        } = ww;
+        null === (dw = (0, vw.i)()) || void 0 === dw || dw.send(zw.e.ItemBought, {
+          categoryKey: xw,
+          itemKey: sw,
+          shopVersion: Sw.c.get("_shopVersion"),
+          userInput: Kw
         })
       },
-      saveBedwarsQuickBuy(KK) {
-        var wK;
+      saveBedwarsQuickBuy(ww) {
+        var dw;
         let {
-          pins: iK
-        } = KK;
-        null === (wK = (0, XK.j)()) || void 0 === wK || wK.clientApi.sendMessageToServer(Ti.d, {
-          bedwarsQuickBuyPins: iK
+          pins: xw
+        } = ww;
+        null === (dw = (0, vw.i)()) || void 0 === dw || dw.clientApi.sendMessageToServer(Gx.c, {
+          bedwarsQuickBuyPins: xw
         })
       },
-      setLobbyPromoShown(KK) {
-        var wK;
-        null === (wK = (0, XK.j)()) || void 0 === wK || wK.clientApi.sendMessageToServer(Gi.i, {
-          shown: KK
+      setLobbyPromoShown(ww) {
+        var dw;
+        null === (dw = (0, vw.i)()) || void 0 === dw || dw.clientApi.sendMessageToServer(Fx.l, {
+          shown: ww
         })
       }
     };
-    let ki = !1;
-    var li = iK(8414);
-    const ni = Dw.u.LookFrozen | Dw.u.ClicksSuppressed;
+    let Xx = !1;
+    var Bx = xw(8301);
+    const Lx = Ud.v.LookFrozen | Ud.v.ClicksSuppressed;
 
-    function Bi(KK, wK) {
-      var iK;
-      null !== (iK = (0, XK.j)()) && void 0 !== iK && iK.send(KK, wK) || console.warn(`[bloxd-wasm-client] message ${KK} not sent: no live game or the core's command ring is full`)
-    }(0, hK.g)(yK.sb, (KK => {
-      const wK = (0, SK.g)(yK.sb, KK);
-      void 0 !== wK && UK.m.OU("setDiscordReportKey", wK)
+    function gx(ww, dw) {
+      var xw;
+      null !== (xw = (0, vw.i)()) && void 0 !== xw && xw.send(ww, dw) || console.warn(`[bloxd-wasm-client] message ${ww} not sent: no live game or the core's command ring is full`)
+    }(0, Jw.l)(Rw.hb, (ww => {
+      const dw = (0, ew.d)(Rw.hb, ww);
+      void 0 !== dw && Hw.m.Mb("setDiscordReportKey", dw)
     }));
-    const Kp = {
-      ignorePlayer(KK) {
-        Bi(zK.c.IgnoreUser, (0, zK.F)({
-          lX: KK
+    const ws = {
+      ignorePlayer(ww) {
+        gx(zw.e.IgnoreUser, (0, zw.D)({
+          fO: ww
         }))
       },
-      reportPlayer(KK) {
+      reportPlayer(ww) {
         let {
-          playerId: wK,
-          chatMsgId: iK,
-          contextChatMsgIds: pK,
-          policy: aK,
-          details: AK
-        } = KK;
-        Bi(zK.c.UserReport, (0, zK.gb)({
-          Pr: wK,
-          ur: iK,
-          policy: aK,
-          vr: AK,
-          Yr: pK
+          playerId: dw,
+          chatMsgId: xw,
+          contextChatMsgIds: sw,
+          policy: Kw,
+          details: ow
+        } = ww;
+        gx(zw.e.UserReport, (0, zw.pb)({
+          XW: dw,
+          BW: xw,
+          policy: Kw,
+          RW: ow,
+          LW: sw
         }))
       },
-      reportWorldCodeChat(KK) {
+      reportWorldCodeChat(ww) {
         let {
-          chatMsgId: wK,
-          policy: iK,
-          details: pK
-        } = KK;
-        Bi(zK.c.UserReport, (0, zK.gb)({
-          Pr: "",
-          ur: wK,
-          policy: iK,
-          vr: pK,
-          Yr: []
+          chatMsgId: dw,
+          policy: xw,
+          details: sw
+        } = ww;
+        gx(zw.e.UserReport, (0, zw.pb)({
+          XW: "",
+          BW: dw,
+          policy: xw,
+          RW: sw,
+          LW: []
         }))
       },
-      requestDiscordReportKey(KK) {
-        Bi(zK.c.ReqDiscordReportKey, (0, zK.N)(KK))
+      requestDiscordReportKey(ww) {
+        gx(zw.e.ReqDiscordReportKey, (0, zw.M)(ww))
       },
-      reportLobbyOrGame(KK) {
+      reportLobbyOrGame(ww) {
         let {
-          target: wK,
-          policy: iK,
-          details: pK
-        } = KK;
-        "customGame" === wK ? Bi(zK.c.CustomGameReport, (0, zK.A)({
-          policy: iK,
-          vr: pK
-        })) : Bi(zK.c.LobbyReport, (0, zK.G)({
-          policy: iK,
-          vr: pK
+          target: dw,
+          policy: xw,
+          details: sw
+        } = ww;
+        "customGame" === dw ? gx(zw.e.CustomGameReport, (0, zw.w)({
+          policy: xw,
+          RW: sw
+        })) : gx(zw.e.LobbyReport, (0, zw.H)({
+          policy: xw,
+          RW: sw
         }))
       },
-      updateMyCosmetic(KK) {
-        Bi(zK.c.UpdateMyCosmetic, (0, zK.fb)(KK))
+      updateMyCosmetic(ww) {
+        gx(zw.e.UpdateMyCosmetic, (0, zw.ob)(ww))
       },
-      holdEmoteWheel(KK) {
-        !KK || Mw ? (0, li.g)(ni, KK ? ni : 0) : UK.m.OU("requestEmoteWheelHoldRelease")
+      holdEmoteWheel(ww) {
+        !ww || jd ? (0, Bx.j)(Lx, ww ? Lx : 0) : Hw.m.Mb("requestEmoteWheelHoldRelease")
       }
     };
-    var wp = iK(44853),
-      ip = iK(10591);
-    const pp = [0, 0, 0],
-      ap = [0, 0, 0],
-      Ap = [0, 0, 0],
-      Xp = {
-        blockAtViewPoint(KK) {
+    var ds = xw(44876),
+      xs = xw(10389);
+    const ss = [0, 0, 0],
+      Ks = [0, 0, 0],
+      os = [0, 0, 0],
+      vs = {
+        blockAtViewPoint(ww) {
           let {
-            x: wK,
-            y: iK
-          } = KK;
-          const pK = (0, XK.j)();
-          if (null === pK || void 0 === pK || !pK.renderFrame.hasView) return null;
+            x: dw,
+            y: xw
+          } = ww;
+          const sw = (0, vw.i)();
+          if (null === sw || void 0 === sw || !sw.renderFrame.hasView) return null;
           const {
-            renderFrame: aK,
-            clientApi: AK,
-            api: VK
-          } = pK;
-          let rK = 0;
-          return function(KK, wK, iK, pK, aK, AK) {
-            const XK = [Math.floor(wK[0]), Math.floor(wK[1]), Math.floor(wK[2])],
-              VK = [0, 0, 0],
-              rK = [1 / 0, 1 / 0, 1 / 0],
-              QK = [1 / 0, 1 / 0, 1 / 0];
-            for (let vK = 0; vK < 3; vK++) VK[vK] = Math.sign(iK[vK]), 0 !== VK[vK] && (QK[vK] = Math.abs(1 / iK[vK]), rK[vK] = (XK[vK] + (VK[vK] > 0 ? 1 : 0) - wK[vK]) / iK[vK]);
-            let WK = 0,
-              UK = Math.abs(iK[0]) > Math.abs(iK[1]) ? 0 : 1;
-            for (Math.abs(iK[2]) > Math.abs(iK[UK]) && (UK = 2); WK <= pK;) {
-              if (KK(XK[0], XK[1], XK[2])) return aK[0] = XK[0], aK[1] = XK[1], aK[2] = XK[2], AK[0] = 0, AK[1] = 0, AK[2] = 0, AK[UK] = -VK[UK], !0;
-              UK = rK[0] < rK[1] ? 0 : 1, rK[2] < rK[UK] && (UK = 2), WK = rK[UK], XK[UK] += VK[UK], rK[UK] += QK[UK]
+            renderFrame: Kw,
+            clientApi: ow,
+            api: Ow
+          } = sw;
+          let Ww = 0;
+          return function(ww, dw, xw, sw, Kw, ow) {
+            const vw = [Math.floor(dw[0]), Math.floor(dw[1]), Math.floor(dw[2])],
+              Ow = [0, 0, 0],
+              Ww = [1 / 0, 1 / 0, 1 / 0],
+              Sw = [1 / 0, 1 / 0, 1 / 0];
+            for (let bw = 0; bw < 3; bw++) Ow[bw] = Math.sign(xw[bw]), 0 !== Ow[bw] && (Sw[bw] = Math.abs(1 / xw[bw]), Ww[bw] = (vw[bw] + (Ow[bw] > 0 ? 1 : 0) - dw[bw]) / xw[bw]);
+            let Cw = 0,
+              Hw = Math.abs(xw[0]) > Math.abs(xw[1]) ? 0 : 1;
+            for (Math.abs(xw[2]) > Math.abs(xw[Hw]) && (Hw = 2); Cw <= sw;) {
+              if (ww(vw[0], vw[1], vw[2])) return Kw[0] = vw[0], Kw[1] = vw[1], Kw[2] = vw[2], ow[0] = 0, ow[1] = 0, ow[2] = 0, ow[Hw] = -Ow[Hw], !0;
+              Hw = Ww[0] < Ww[1] ? 0 : 1, Ww[2] < Ww[Hw] && (Hw = 2), Cw = Ww[Hw], vw[Hw] += Ow[Hw], Ww[Hw] += Sw[Hw]
             }
             return !1
-          }(((KK, wK, iK) => (rK = AK.getBlockId(KK, wK, iK), 0 !== rK)), aK.cameraPosition, function(KK, wK, iK, pK) {
-            const aK = 2 * wK - 1,
-              AK = 1 - 2 * iK,
-              XK = KK(0) - aK * KK(3),
-              VK = KK(4) - aK * KK(7),
-              rK = KK(8) - aK * KK(11),
-              QK = KK(1) - AK * KK(3),
-              WK = KK(5) - AK * KK(7),
-              UK = KK(9) - AK * KK(11);
-            pK[0] = VK * UK - rK * WK, pK[1] = rK * QK - XK * UK, pK[2] = XK * WK - VK * QK;
-            const vK = pK[0] * KK(3) + pK[1] * KK(7) + pK[2] * KK(11) < 0 ? -1 : 1,
-              sK = Math.hypot(pK[0], pK[1], pK[2]) * vK;
-            return pK[0] /= sK, pK[1] /= sK, pK[2] /= sK, pK
-          }((KK => JK.r.viewProj(VK.apiView, 0, KK)), wK, iK, pp), 128, ap, Ap) ? {
-            pos: [ap[0], ap[1], ap[2]],
-            normal: [Ap[0], Ap[1], Ap[2]],
-            name: (0, ip.h)(rK)
+          }(((ww, dw, xw) => (Ww = ow.getBlockId(ww, dw, xw), 0 !== Ww)), Kw.cameraPosition, function(ww, dw, xw, sw) {
+            const Kw = 2 * dw - 1,
+              ow = 1 - 2 * xw,
+              vw = ww(0) - Kw * ww(3),
+              Ow = ww(4) - Kw * ww(7),
+              Ww = ww(8) - Kw * ww(11),
+              Sw = ww(1) - ow * ww(3),
+              Cw = ww(5) - ow * ww(7),
+              Hw = ww(9) - ow * ww(11);
+            sw[0] = Ow * Hw - Ww * Cw, sw[1] = Ww * Sw - vw * Hw, sw[2] = vw * Cw - Ow * Sw;
+            const bw = sw[0] * ww(3) + sw[1] * ww(7) + sw[2] * ww(11) < 0 ? -1 : 1,
+              mw = Math.hypot(sw[0], sw[1], sw[2]) * bw;
+            return sw[0] /= mw, sw[1] /= mw, sw[2] /= mw, sw
+          }((ww => aw.u.viewProj(Ow.apiView, 0, ww)), dw, xw, ss), 128, Ks, os) ? {
+            pos: [Ks[0], Ks[1], Ks[2]],
+            normal: [os[0], os[1], os[2]],
+            name: (0, xs.j)(Ww)
           } : null
         }
       },
-      Vp = {
-        setBlockHighlight(KK) {
-          var wK;
-          null === (wK = (0, XK.j)()) || void 0 === wK || wK.setBlockHighlight(KK)
+      Os = {
+        setBlockHighlight(ww) {
+          var dw;
+          null === (dw = (0, vw.i)()) || void 0 === dw || dw.setBlockHighlight(ww)
         }
       };
-    var rp = iK(2751),
-      Qp = iK(44706),
-      Wp = iK(44665),
-      Up = iK(44858),
-      vp = iK(2921),
-      sp = iK(896);
-    const jp = {
+    var Ws = xw(2838),
+      Ss = xw(44728),
+      Cs = xw(44674),
+      Hs = xw(44885),
+      bs = xw(3003),
+      ms = xw(986);
+    const Ds = {
         icon: ".EntireInventoryWrapper .InvenBodyRight .InvenItem .DrawnBlockIcon",
         fallbackRem: 4,
         asked: new Set
       },
-      tp = {
+      Ys = {
         icon: ".EntireInventoryWrapper .LazyLoadedItemWrapper .InvenItem .DrawnBlockIcon",
-        fallbackRem: .9 * jp.fallbackRem,
+        fallbackRem: .9 * Ds.fallbackRem,
         asked: new Set
       },
-      Rp = 2e3,
-      cp = 4;
-    let Pp = [],
-      Yp = !1,
-      qp = !1,
-      gp = !1;
-    const Ip = new Set,
-      Lp = [];
-    let Hp = 0,
-      hp = null;
+      ts = 2e3,
+      cs = 4;
+    let Ms = [],
+      ns = !1,
+      Vs = !1,
+      Is = !1;
+    const Ns = new Set,
+      Ps = [];
+    let ys = 0,
+      Es = null;
 
-    function Np() {
-      return Yp && (0, Qp.l)()
+    function fs() {
+      return ns && (0, Ss.f)()
     }
 
-    function bp() {
-      let KK = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : pK.gameBridge.latest("inventory");
-      if (gp && !qp) {
-        for (const iK of KK.player) {
-          var wK;
-          if (null !== iK) Cp(null !== (wK = iK.icon) && void 0 !== wK ? wK : iK.name, jp)
+    function ps() {
+      let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : sw.gameBridge.latest("inventory");
+      if (Is && !Vs) {
+        for (const xw of ww.player) {
+          var dw;
+          if (null !== xw) Ts(null !== (dw = xw.icon) && void 0 !== dw ? dw : xw.name, Ds)
         }
-        for (const KK of [...JK.I, ...Pp]) Cp(KK, tp);
-        Jp()
+        for (const ww of [...aw.P, ...Ms]) Ts(ww, Ys);
+        as()
       }
     }
 
-    function Cp(KK, wK) {
-      wK.asked.has(KK) || Ip.has(KK) || ("model" === pK.gameBridge.lookup("itemIcon", KK).kind ? (wK.asked.add(KK), Lp.push({
-        name: KK,
-        slot: wK
-      })) : Ip.add(KK))
+    function Ts(ww, dw) {
+      dw.asked.has(ww) || Ns.has(ww) || ("model" === sw.gameBridge.lookup("itemIcon", ww).kind ? (dw.asked.add(ww), Ps.push({
+        name: ww,
+        slot: dw
+      })) : Ns.add(ww))
     }
 
-    function Dp(KK) {
-      Pp = KK, bp()
+    function Us(ww) {
+      Ms = ww, ps()
     }
 
-    function Jp() {
-      !gp || qp || null !== hp || 0 === Lp.length || Hp >= cp || (hp = (0, sp.f)((() => {
-        hp = null;
-        const KK = Lp.shift();
-        void 0 !== KK && gp && (Hp++, async function(KK, wK) {
-          var iK, aK;
-          if (await (0, Qp.t)(), !gp) return void wK.asked.delete(KK);
-          if (!(0, Qp.l)()) return void(qp = !0);
-          const AK = window.devicePixelRatio,
-            XK = null !== (iK = null === (aK = document.querySelector(wK.icon)) || void 0 === aK ? void 0 : aK.getBoundingClientRect().width) && void 0 !== iK ? iK : 0,
-            VK = parseFloat(getComputedStyle(document.documentElement).fontSize) || 16,
-            rK = Math.round((XK > 0 ? XK : wK.fallbackRem * VK) * AK);
+    function as() {
+      !Is || Vs || null !== Es || 0 === Ps.length || ys >= cs || (Es = (0, ms.e)((() => {
+        Es = null;
+        const ww = Ps.shift();
+        void 0 !== ww && Is && (ys++, async function(ww, dw) {
+          var xw, Kw;
+          if (await (0, Ss.n)(), !Is) return void dw.asked.delete(ww);
+          if (!(0, Ss.f)()) return void(Vs = !0);
+          const ow = window.devicePixelRatio,
+            vw = null !== (xw = null === (Kw = document.querySelector(dw.icon)) || void 0 === Kw ? void 0 : Kw.getBoundingClientRect().width) && void 0 !== xw ? xw : 0,
+            Ow = parseFloat(getComputedStyle(document.documentElement).fontSize) || 16,
+            Ww = Math.round((vw > 0 ? vw : dw.fallbackRem * Ow) * ow);
           try {
-            await pK.gameBridge.query("blockIcon", {
-              name: KK,
-              size: rK,
-              lineWidth: (0, vp.e)(AK)
-            }) || wK.asked.delete(KK)
+            await sw.gameBridge.query("blockIcon", {
+              name: ww,
+              size: Ww,
+              lineWidth: (0, bs.c)(ow)
+            }) || dw.asked.delete(ww)
           } catch {
-            wK.asked.delete(KK)
+            dw.asked.delete(ww)
           }
-        }(KK.name, KK.slot).finally((() => {
-          Hp--, Jp()
-        })), Jp())
+        }(ww.name, ww.slot).finally((() => {
+          ys--, as()
+        })), as())
       }), {
-        timeoutMs: Rp
+        timeoutMs: ts
       }))
     }
-    var Mp = iK(10580),
-      Op = iK(8681);
-    const dp = "particle-",
-      fp = new Set(Op.d);
+    var As = xw(10384),
+      hs = xw(8562);
+    const qs = "particle-",
+      us = new Set(hs.b);
 
-    function ep(KK) {
-      return fp.has(KK)
+    function rs(ww) {
+      return us.has(ww)
     }
-    var op = iK(44862),
-      Fp = iK(6918),
-      Zp = iK(6927);
-    let xp = null,
-      yp = null;
+    var ls = xw(44894),
+      ks = xw(6864),
+      Qs = xw(6871);
+    let Rs = null,
+      zs = null;
 
-    function zp(KK) {
-      const wK = KK.startsWith(Zp.i),
-        iK = KK.startsWith(Zp.j),
-        [pK, aK = pK, AK = pK] = (wK ? KK.slice(Zp.i.length) : iK ? KK.slice(Zp.j.length) : KK).split(Zp.g);
+    function es(ww) {
+      const dw = ww.startsWith(Qs.i),
+        xw = ww.startsWith(Qs.k),
+        [sw, Kw = sw, ow = sw] = (dw ? ww.slice(Qs.i.length) : xw ? ww.slice(Qs.k.length) : ww).split(Qs.g);
       return {
-        top: pK,
-        left: aK,
-        right: AK,
-        half: wK,
-        pane: iK
+        top: sw,
+        left: Kw,
+        right: ow,
+        half: dw,
+        pane: xw
       }
     }
 
-    function Sp(KK) {
-      const wK = null === xp ? void 0 : (0, Fp.b)(KK),
-        iK = void 0 === wK ? 0 : xp.codes[wK];
-      return 0 === iK ? void 0 : xp.pool[iK - 1]
+    function Gs(ww) {
+      const dw = null === Rs ? void 0 : (0, ks.d)(ww),
+        xw = void 0 === dw ? 0 : Rs.codes[dw];
+      return 0 === xw ? void 0 : Rs.pool[xw - 1]
     }
-    var mp = iK(6916),
-      Tp = iK(14166);
-    let Gp = null,
-      Ep = null;
+    var Fs = xw(6855),
+      Zs = xw(13918);
+    let Xs = null,
+      Bs = null;
 
-    function kp(KK) {
-      var wK, iK;
-      return null !== (wK = null === (iK = Ep) || void 0 === iK ? void 0 : iK.drawnBlockModelIconUrl(KK)) && void 0 !== wK ? wK : null
+    function Ls(ww) {
+      var dw, xw;
+      return null !== (dw = null === (xw = Bs) || void 0 === xw ? void 0 : xw.drawnBlockModelIconUrl(ww)) && void 0 !== dw ? dw : null
     }
-    var lp = iK(44613),
-      np = iK(44729);
-    let Bp = null,
-      Ka = !1,
-      wa = null,
-      ia = null,
-      pa = null;
+    var gs = xw(44635),
+      wK = xw(44749);
+    let dK = null,
+      xK = !1,
+      sK = null,
+      KK = null,
+      oK = null;
 
-    function aa() {
-      return Bp ??= iK.e(9).then((() => iK(40069))).then((KK => (Ka && (Ka = !1, (0, rp.b)()), {
-        rotated: KK.rotatedBlockTextures,
-        animated: KK.animatedBlockTextures,
-        layout: KK
-      })), (KK => (Bp = null, Ka = !0, console.warn("[bloxd-wasm-client] the built block atlas did not load, so block icons with no file of their own stay blank", KK), null))), Bp
+    function vK() {
+      return dK ??= xw.e(9).then((() => xw(40154))).then((ww => (xK && (xK = !1, (0, Ws.d)()), {
+        rotated: ww.rotatedBlockTextures,
+        animated: ww.animatedBlockTextures,
+        layout: ww
+      })), (ww => (dK = null, xK = !0, console.warn("[bloxd-wasm-client] the built block atlas did not load, so block icons with no file of their own stay blank", ww), null))), dK
     }
-    async function Aa() {
-      if (null === wa) {
-        ia ??= async function() {
+    async function OK() {
+      if (null === sK) {
+        KK ??= async function() {
           try {
-            const [KK, wK] = await Promise.all([aa(), (0, lp.b)()]);
-            null !== KK && (wa = new np.b(wK, KK.layout))
-          } catch (KK) {
-            console.warn("[blockIcon] icons draw from texture files: the built atlas's texture names did not load", KK)
+            const [ww, dw] = await Promise.all([vK(), (0, gs.b)()]);
+            null !== ww && (sK = new wK.e(dw, ww.layout))
+          } catch (ww) {
+            console.warn("[blockIcon] icons draw from texture files: the built atlas's texture names did not load", ww)
           }
         }();
-        const KK = ia;
-        pa ??= new Promise((wK => {
-          const iK = setTimeout(wK, 250);
-          KK.then((() => {
-            clearTimeout(iK), wK()
+        const ww = KK;
+        oK ??= new Promise((dw => {
+          const xw = setTimeout(dw, 250);
+          ww.then((() => {
+            clearTimeout(xw), dw()
           }))
-        })), await pa
+        })), await oK
       }
-      return wa
+      return sK
     }
-    var Xa = iK(42161),
-      Va = iK(42187);
-    const ra = "item:";
-    let Qa = null,
-      Wa = null,
-      Ua = null,
-      va = !1;
+    var WK = xw(42255),
+      SK = xw(42281);
+    const CK = "item:";
+    let HK = null,
+      bK = null,
+      mK = null,
+      DK = !1;
 
-    function sa() {
-      return va || (va = !0, (Gp ??= iK.e(3).then((() => iK(65987))).then((KK => (Ep = KK, !0)), (KK => (console.warn("Block model icons failed to load, so model blocks show their flat sprite", KK), !1))), Gp).then((KK => {
-        KK && (0, rp.b)()
-      }))), Ua ??= Promise.all([(0, mp.e)(), (yp ??= iK.e(0).then((() => iK(65982))).then((KK => {
+    function YK() {
+      return DK || (DK = !0, (Xs ??= xw.e(3).then((() => xw(65562))).then((ww => (Bs = ww, !0)), (ww => (console.warn("Block model icons failed to load, so model blocks show their flat sprite", ww), !1))), Xs).then((ww => {
+        ww && (0, Ws.d)()
+      }))), mK ??= Promise.all([(0, Fs.i)(), (zs ??= xw.e(0).then((() => xw(65554))).then((ww => {
         let {
-          BLOCK_FACE_RUNS: wK,
-          BLOCK_FACES: iK,
-          MAX_FACE_ITEM_ID: pK
-        } = KK;
-        xp = {
-          codes: (0, Zp.y)(wK, pK + 1),
-          pool: iK.split(Zp.u).map(zp)
+          BLOCK_FACE_RUNS: dw,
+          BLOCK_FACES: xw,
+          MAX_FACE_ITEM_ID: sw
+        } = ww;
+        Rs = {
+          codes: (0, Qs.w)(dw, sw + 1),
+          pool: xw.split(Qs.r).map(es)
         }
-      }), (KK => {
-        throw yp = null, KK
-      })), yp), (0, Va.d)(), iK.e(291).then((() => iK(39822)))]).then((KK => {
-        let [, , wK, iK] = KK;
-        wK.followBundledTextures(), Qa = wK, Wa = iK, (0, rp.b)()
-      }), (KK => {
-        Ua = null, console.warn("[bloxd-wasm-client] the item icon tables did not load, so item icons stay blank", KK)
-      })), Ua
+      }), (ww => {
+        throw zs = null, ww
+      })), zs), (0, SK.i)(), xw.e(291).then((() => xw(39904)))]).then((ww => {
+        let [, , dw, xw] = ww;
+        dw.followBundledTextures(), HK = dw, bK = xw, (0, Ws.d)()
+      }), (ww => {
+        mK = null, console.warn("[bloxd-wasm-client] the item icon tables did not load, so item icons stay blank", ww)
+      })), mK
     }
 
-    function ja(KK) {
-      var wK, iK;
-      return null !== (wK = null === (iK = (0, Xa.l)()) || void 0 === iK ? void 0 : iK.textureUrl(KK)) && void 0 !== wK ? wK : Qa.itemSpriteUrl(KK)
+    function tK(ww) {
+      var dw, xw;
+      return null !== (dw = null === (xw = (0, WK.h)()) || void 0 === xw ? void 0 : xw.textureUrl(ww)) && void 0 !== dw ? dw : HK.itemSpriteUrl(ww)
     }
 
-    function ta(KK) {
-      var wK, iK;
-      return null !== (wK = null === (iK = (0, Xa.l)()) || void 0 === iK ? void 0 : iK.textureUrl(KK)) && void 0 !== wK ? wK : null
+    function cK(ww) {
+      var dw, xw;
+      return null !== (dw = null === (xw = (0, WK.h)()) || void 0 === xw ? void 0 : xw.textureUrl(ww)) && void 0 !== dw ? dw : null
     }
 
-    function Ra(KK) {
-      var wK;
-      return null !== (wK = ta(KK)) && void 0 !== wK ? wK : Qa.blockTextureUrl(KK)
+    function MK(ww) {
+      var dw;
+      return null !== (dw = cK(ww)) && void 0 !== dw ? dw : HK.blockTextureUrl(ww)
     }
 
-    function ca(KK) {
-      var wK;
-      return null !== (wK = (0, mp.c)(KK)) && void 0 !== wK ? wK : KK
+    function nK(ww) {
+      var dw;
+      return null !== (dw = (0, Fs.e)(ww)) && void 0 !== dw ? dw : ww
     }
 
-    function Pa(KK) {
-      const wK = (0, Xa.l)();
-      return null !== wK && (null !== wK.textureUrl(ca(KK)) || function(KK) {
-        var wK, iK;
-        return null !== (wK = null === (iK = Ep) || void 0 === iK ? void 0 : iK.blockModelIconModels(KK)) && void 0 !== wK ? wK : [KK]
-      }(KK).some((KK => null !== wK.modelUrl(KK))))
+    function VK(ww) {
+      const dw = (0, WK.h)();
+      return null !== dw && (null !== dw.textureUrl(nK(ww)) || function(ww) {
+        var dw, xw;
+        return null !== (dw = null === (xw = Bs) || void 0 === xw ? void 0 : xw.blockModelIconModels(ww)) && void 0 !== dw ? dw : [ww]
+      }(ww).some((ww => null !== dw.modelUrl(ww))))
     }
 
-    function ua(KK) {
-      return void 0 !== (0, Fp.b)(KK) ? KK : /^[1-9][0-9]*$/.test(KK) ? (0, Fp.f)(Number(KK)) : void 0
+    function IK(ww) {
+      return void 0 !== (0, ks.d)(ww) ? ww : /^[1-9][0-9]*$/.test(ww) ? (0, ks.e)(Number(ww)) : void 0
     }
 
-    function Ya(KK) {
-      var wK;
-      if (KK.startsWith(ra)) {
-        var iK;
-        const wK = (0, mp.c)(KK.slice(5));
-        return null !== (iK = void 0 === wK ? null : ja(wK)) && void 0 !== iK ? iK : Qa.notFoundUrl()
+    function NK(ww) {
+      var dw;
+      if (ww.startsWith(CK)) {
+        var xw;
+        const dw = (0, Fs.e)(ww.slice(5));
+        return null !== (xw = void 0 === dw ? null : tK(dw)) && void 0 !== xw ? xw : HK.notFoundUrl()
       }
-      return null !== (wK = Qa.particleUrl(KK)) && void 0 !== wK ? wK : Qa.notFoundUrl()
+      return null !== (dw = HK.particleUrl(ww)) && void 0 !== dw ? dw : HK.notFoundUrl()
     }
 
-    function qa(KK, wK) {
+    function PK(ww, dw) {
       let {
-        half: iK,
-        pane: pK
-      } = wK;
-      return pK ? "PaneBlock" : "StairsBlock" === KK ? KK : iK ? "SlabBlock" : "CubeBlock"
+        half: xw,
+        pane: sw
+      } = dw;
+      return sw ? "PaneBlock" : "StairsBlock" === ww ? ww : xw ? "SlabBlock" : "CubeBlock"
     }
-    const ga = {
-        async blockIcon(KK) {
-          var wK;
+    const yK = {
+        async blockIcon(ww) {
+          var dw;
           let {
-            name: iK,
-            size: pK,
-            lineWidth: aK
-          } = KK;
-          await sa();
-          const AK = null !== (wK = ua(iK)) && void 0 !== wK ? wK : iK,
-            XK = function(KK, wK, iK) {
-              return null !== Ep && Ep.hasBlockModelIcon(KK) ? Ep.getBlockModelIconUrl(KK, wK, iK) : null
-            }(AK, pK, aK);
-          if (null !== XK) return XK;
-          const VK = Sp(AK),
-            rK = (0, Fp.b)(AK),
-            QK = void 0 === rK || null === Wa ? void 0 : Wa.itemTypeNameOf(rK);
-          if (null === Qa || void 0 === VK) return "";
-          const WK = await Aa(),
-            UK = [VK.top, VK.left, VK.right].some((KK => null === Ra(KK))),
-            vK = UK ? await aa() : null;
-          if (UK && null === vK) return "";
-          const sK = KK => {
-              var wK;
-              const iK = ta(KK);
-              if (null !== iK) return iK;
-              const pK = function(KK, wK) {
-                var iK, pK, aK;
-                return null !== (iK = null !== (pK = null !== (aK = Ra(KK)) && void 0 !== aK ? aK : null === wK || void 0 === wK ? void 0 : wK.rotated[KK]) && void 0 !== pK ? pK : null === wK || void 0 === wK ? void 0 : wK.animated[KK]) && void 0 !== iK ? iK : Qa.notFoundUrl()
-              }(KK, vK);
-              return null !== (wK = null === WK || void 0 === WK ? void 0 : WK.cell(KK, pK)) && void 0 !== wK ? wK : pK
+            name: xw,
+            size: sw,
+            lineWidth: Kw
+          } = ww;
+          await YK();
+          const ow = null !== (dw = IK(xw)) && void 0 !== dw ? dw : xw,
+            vw = function(ww, dw, xw) {
+              return null !== Bs && Bs.hasBlockModelIcon(ww) ? Bs.getBlockModelIconUrl(ww, dw, xw) : null
+            }(ow, sw, Kw);
+          if (null !== vw) return vw;
+          const Ow = Gs(ow),
+            Ww = (0, ks.d)(ow),
+            Sw = void 0 === Ww || null === bK ? void 0 : bK.itemTypeNameOf(Ww);
+          if (null === HK || void 0 === Ow) return "";
+          const Cw = await OK(),
+            Hw = [Ow.top, Ow.left, Ow.right].some((ww => null === MK(ww))),
+            bw = Hw ? await vK() : null;
+          if (Hw && null === bw) return "";
+          const mw = ww => {
+              var dw;
+              const xw = cK(ww);
+              if (null !== xw) return xw;
+              const sw = function(ww, dw) {
+                var xw, sw, Kw;
+                return null !== (xw = null !== (sw = null !== (Kw = MK(ww)) && void 0 !== Kw ? Kw : null === dw || void 0 === dw ? void 0 : dw.rotated[ww]) && void 0 !== sw ? sw : null === dw || void 0 === dw ? void 0 : dw.animated[ww]) && void 0 !== xw ? xw : HK.notFoundUrl()
+              }(ww, bw);
+              return null !== (dw = null === Cw || void 0 === Cw ? void 0 : Cw.cell(ww, sw)) && void 0 !== dw ? dw : sw
             },
-            jK = {
-              top: sK(VK.top),
-              left: sK(VK.left),
-              right: sK(VK.right),
-              itemType: qa(QK, VK)
+            Dw = {
+              top: mw(Ow.top),
+              left: mw(Ow.left),
+              right: mw(Ow.right),
+              itemType: PK(Sw, Ow)
             },
-            tK = (0, Xa.h)(),
-            RK = 0 === tK ? AK : `${AK}#${tK}`;
-          return (await (0, Tp.b)()).drawBlockIconUrl(RK, pK, aK, (() => jK))
+            Yw = (0, WK.g)(),
+            tw = 0 === Yw ? ow : `${ow}#${Yw}`;
+          return (await (0, Zs.e)()).drawBlockIconUrl(tw, sw, Kw, (() => Dw))
         }
       },
-      Ia = {
-        itemIcon: function(KK) {
-          var wK, iK, aK, AK;
-          if (null === Qa) return sa(), pK.DEFAULT_CLIENT_PAGE_SOURCES.lookups.itemIcon(KK);
-          if (ep(KK)) return {
+      EK = {
+        itemIcon: function(ww) {
+          var dw, xw, Kw, ow;
+          if (null === HK) return YK(), sw.DEFAULT_CLIENT_PAGE_SOURCES.lookups.itemIcon(ww);
+          if (rs(ww)) return {
             kind: "icon",
-            url: null !== (iK = null !== (aK = null === (AK = (0, Xa.l)()) || void 0 === AK ? void 0 : AK.textureUrl(KK)) && void 0 !== aK ? aK : Qa.ingameIconUrl(KK)) && void 0 !== iK ? iK : Qa.notFoundUrl()
+            url: null !== (xw = null !== (Kw = null === (ow = (0, WK.h)()) || void 0 === ow ? void 0 : ow.textureUrl(ww)) && void 0 !== Kw ? Kw : HK.ingameIconUrl(ww)) && void 0 !== xw ? xw : HK.notFoundUrl()
           };
-          if (KK.startsWith(dp)) return {
+          if (ww.startsWith(qs)) return {
             kind: "icon",
-            url: Ya(KK.slice(9))
+            url: NK(ww.slice(9))
           };
-          if (0 === (0, Fp.i)()) return (0, op.c)(), pK.DEFAULT_CLIENT_PAGE_SOURCES.lookups.itemIcon(KK);
-          const XK = null !== (wK = ua(KK)) && void 0 !== wK ? wK : KK,
-            VK = (0, Fp.b)(XK),
-            rK = void 0 === VK ? void 0 : Wa.itemTypeNameOf(VK);
-          if (void 0 !== Sp(XK)) return {
+          if (0 === (0, ks.f)()) return (0, ls.e)(), sw.DEFAULT_CLIENT_PAGE_SOURCES.lookups.itemIcon(ww);
+          const vw = null !== (dw = IK(ww)) && void 0 !== dw ? dw : ww,
+            Ow = (0, ks.d)(vw),
+            Ww = void 0 === Ow ? void 0 : bK.itemTypeNameOf(Ow);
+          if (void 0 !== Gs(vw)) return {
             kind: "drawnBlock"
           };
-          const QK = function(KK) {
-            var wK;
-            return null !== (wK = ja(ca(KK))) && void 0 !== wK ? wK : Qa.notFoundUrl()
-          }(XK);
-          if (function(KK) {
-              return null !== Ep && Ep.hasBlockModelIcon(KK)
-            }(XK) && !Pa(XK)) return {
+          const Sw = function(ww) {
+            var dw;
+            return null !== (dw = tK(nK(ww))) && void 0 !== dw ? dw : HK.notFoundUrl()
+          }(vw);
+          if (function(ww) {
+              return null !== Bs && Bs.hasBlockModelIcon(ww)
+            }(vw) && !VK(vw)) return {
             kind: "model",
-            url: QK,
-            drawn: kp(XK)
+            url: Sw,
+            drawn: Ls(vw)
           };
-          if ("Gun" === rK) return {
+          if ("Gun" === Ww) return {
             kind: "gun",
-            url: QK
+            url: Sw
           };
-          if (void 0 !== VK && "GrayscaleArmour" === Wa.itemTypeOf(VK) || Object.hasOwn(Mp.c, XK)) {
-            var WK;
-            const wK = null !== (WK = (0, Mp.d)(KK)) && void 0 !== WK ? WK : (0, Mp.d)(XK);
-            if (wK) return {
+          if (void 0 !== Ow && "GrayscaleArmour" === bK.itemTypeOf(Ow) || Object.hasOwn(As.e, vw)) {
+            var Cw;
+            const dw = null !== (Cw = (0, As.h)(ww)) && void 0 !== Cw ? Cw : (0, As.h)(vw);
+            if (dw) return {
               kind: "item",
-              url: QK,
-              tint: wK
+              url: Sw,
+              tint: dw
             }
           }
           return {
             kind: "item",
-            url: QK
+            url: Sw
           }
         },
-        hasIcon: function(KK) {
-          return void 0 !== ua(KK) || ep(KK) || KK.startsWith(dp)
+        hasIcon: function(ww) {
+          return void 0 !== IK(ww) || rs(ww) || ww.startsWith(qs)
         },
-        isItemName: function(KK) {
-          return void 0 !== ua(KK)
+        isItemName: function(ww) {
+          return void 0 !== IK(ww)
         }
       };
-    var La = iK(3178);
-    let Ha = !1,
-      ha = null;
+    var fK = xw(3236);
+    let JK = !1,
+      pK = null;
 
-    function Na() {
-      UK.m.subscribe("gamePlayable", (() => {
+    function TK() {
+      Hw.m.subscribe("gamePlayable", (() => {
         !async function() {
-          const KK = "static/media/itemsprites.517792f38297d544.bin";
-          if (void 0 === KK || Ha || null !== (0, La.l)()) return;
-          Ha = !0;
+          const ww = "static/media/itemsprites.517792f38297d544.bin";
+          if (void 0 === ww || JK || null !== (0, fK.k)()) return;
+          JK = !0;
           try {
-            const [wK, {
-              readItemSpriteSheet: pK
+            const [dw, {
+              readItemSpriteSheet: sw
             }, {
-              PacedItemSprites: aK
+              PacedItemSprites: Kw
             }, {
-              gunzipped: AK
-            }, XK] = await Promise.all([ba(`${iK.p}${KK}`), iK.e(52).then((() => iK(65996))), iK.e(52).then((() => iK(66002))), iK.e(361).then((() => iK(55226))), (0, Va.d)()]);
-            ha = new aK(pK(await AK(wK))), XK.answerFromItemSpriteSheet(ha), (0, kK.l)(kK.e.get("gameState")) || ha.resume()
-          } catch (wK) {
-            Ha = !1, console.warn("[bloxd-wasm-client] the item sprite sheet did not load (the next join fetches it again)", wK)
+              gunzipped: ow
+            }, vw] = await Promise.all([UK(`${xw.p}${ww}`), xw.e(52).then((() => xw(65570))), xw.e(52).then((() => xw(65573))), xw.e(361).then((() => xw(55093))), (0, SK.i)()]);
+            pK = new Kw(sw(await ow(dw))), vw.answerFromItemSpriteSheet(pK), (0, Bw.i)(Bw.c.get("gameState")) || pK.resume()
+          } catch (dw) {
+            JK = !1, console.warn("[bloxd-wasm-client] the item sprite sheet did not load (the next join fetches it again)", dw)
           }
         }()
-      })), UK.m.subscribe("appManagerUpdated|gameState", (KK => {
-        var wK, iK;
-        (0, kK.l)(KK) ? null === (wK = ha) || void 0 === wK || wK.pause(): null === (iK = ha) || void 0 === iK || iK.resume()
+      })), Hw.m.subscribe("appManagerUpdated|gameState", (ww => {
+        var dw, xw;
+        (0, Bw.i)(ww) ? null === (dw = pK) || void 0 === dw || dw.pause(): null === (xw = pK) || void 0 === xw || xw.resume()
       }))
     }
-    async function ba(KK) {
-      const wK = await fetch(KK);
-      if (!wK.ok) throw new Error(`HTTP ${wK.status}`);
-      return new Uint8Array(await wK.arrayBuffer())
+    async function UK(ww) {
+      const dw = await fetch(ww);
+      if (!dw.ok) throw new Error(`HTTP ${dw.status}`);
+      return new Uint8Array(await dw.arrayBuffer())
     }
 
-    function Ca() {
-      (0, pK.installPageSources)({
+    function iK() {
+      (0, sw.installPageSources)({
         commands: {
-          ...pK.DEFAULT_CLIENT_PAGE_SOURCES.commands,
-          setChunkAddDistance: Wp.m,
-          prewarmCreativeIcons: Dp
+          ...sw.DEFAULT_CLIENT_PAGE_SOURCES.commands,
+          setChunkAddDistance: Cs.q,
+          prewarmCreativeIcons: Us
         },
-        queries: ga,
+        queries: yK,
         lookups: {
-          ...pK.DEFAULT_CLIENT_PAGE_SOURCES.lookups,
-          ...Ia,
-          uL: Wp.h,
-          drawCallStats: Up.j,
-          iconsDrawAhead: Np
+          ...sw.DEFAULT_CLIENT_PAGE_SOURCES.lookups,
+          ...EK,
+          oN: Cs.f,
+          drawCallStats: Hs.h,
+          iconsDrawAhead: fs
         }
-      }), (0, rp.b)(), sa(), (0, zw.isWebKit)() || (0, Qp.t)(), Yp || (Yp = !0, UK.m.subscribe("gameJoined", (() => {
-        var KK;
-        gp = !1, null === (KK = hp) || void 0 === KK || KK(), hp = null;
+      }), (0, Ws.d)(), YK(), (0, ed.isWebKit)() || (0, Ss.n)(), ns || (ns = !0, Hw.m.subscribe("gameJoined", (() => {
+        var ww;
+        Is = !1, null === (ww = Es) || void 0 === ww || ww(), Es = null;
         for (const {
-            name: wK,
-            slot: iK
+            name: dw,
+            slot: xw
           }
-          of Lp.splice(0)) iK.asked.delete(wK)
-      })), UK.m.subscribe("gamePlayable", (() => {
-        gp = !0, bp()
-      })), pK.gameBridge.subscribe("inventory", bp), pK.gameBridge.subscribe("itemIconsVersion", (() => {
-        Ip.clear(), bp()
-      }))), Na()
+          of Ps.splice(0)) xw.asked.delete(dw)
+      })), Hw.m.subscribe("gamePlayable", (() => {
+        Is = !0, ps()
+      })), sw.gameBridge.subscribe("inventory", ps), sw.gameBridge.subscribe("itemIconsVersion", (() => {
+        Ns.clear(), ps()
+      }))), TK()
     }
-    var Da = iK(420),
-      Ja = iK(44867);
+    var aK = xw(460),
+      AK = xw(44901);
 
-    function Ma(KK) {
-      return KK.map(Math.floor).join(" ")
+    function jK(ww) {
+      return ww.map(Math.floor).join(" ")
     }
 
-    function Oa(KK) {
-      return null === KK.amount || 1 === KK.amount ? KK.name : `${KK.amount} ${KK.name}`
+    function hK(ww) {
+      return null === ww.amount || 1 === ww.amount ? ww.name : `${ww.amount} ${ww.name}`
     }
-    var da = iK(44474);
+    var qK = xw(44512);
 
-    function fa(KK) {
-      var wK, iK, pK;
-      if (!KK) return da.h;
-      const aK = KK.playerFeet();
-      if (!aK) return "The player isn't in the world yet, so nothing in it can be seen.";
+    function uK(ww) {
+      var dw, xw, sw;
+      if (!ww) return qK.e;
+      const Kw = ww.playerFeet();
+      if (!Kw) return "The player isn't in the world yet, so nothing in it can be seen.";
       const {
-        slots: AK,
-        heldSlot: XK
-      } = KK.inventory();
-      return function(KK) {
-        const wK = [];
-        null !== KK.game && wK.push(`Game: ${KK.game}.`);
-        const iK = null === KK.health ? "" : `, health ${Math.round(KK.health)}${null===KK.maxHealth?"":` of ${Math.round(KK.maxHealth)}`}`;
-        wK.push(`The player (the creator) stands at ${Ma(KK.position)}${iK}, ${KK.creative?"in":"not in"} creative mode.`);
-        const pK = KK.slots[KK.heldSlot];
-        wK.push(pK ? `Holding (slot ${KK.heldSlot}): ${Oa(pK)}.` : `Holding nothing (slot ${KK.heldSlot} is empty).`);
-        const aK = KK.slots.flatMap(((KK, wK) => KK ? [`slot ${wK}: ${Oa(KK)}`] : []));
-        wK.push(aK.length > 0 ? `Inventory: ${aK.join(", ")}.` : "Inventory: empty.");
-        const AK = wK => Math.hypot(wK.position[0] - KK.position[0], wK.position[1] - KK.position[1], wK.position[2] - KK.position[2]),
-          XK = [...KK.nearby].sort(((KK, wK) => AK(KK) - AK(wK)));
-        if (0 === XK.length) wK.push("No other players or mobs are near enough to see.");
+        slots: ow,
+        heldSlot: vw
+      } = ww.inventory();
+      return function(ww) {
+        const dw = [];
+        null !== ww.game && dw.push(`Game: ${ww.game}.`);
+        const xw = null === ww.health ? "" : `, health ${Math.round(ww.health)}${null===ww.maxHealth?"":` of ${Math.round(ww.maxHealth)}`}`;
+        dw.push(`The player (the creator) stands at ${jK(ww.position)}${xw}, ${ww.creative?"in":"not in"} creative mode.`);
+        const sw = ww.slots[ww.heldSlot];
+        dw.push(sw ? `Holding (slot ${ww.heldSlot}): ${hK(sw)}.` : `Holding nothing (slot ${ww.heldSlot} is empty).`);
+        const Kw = ww.slots.flatMap(((ww, dw) => ww ? [`slot ${dw}: ${hK(ww)}`] : []));
+        dw.push(Kw.length > 0 ? `Inventory: ${Kw.join(", ")}.` : "Inventory: empty.");
+        const ow = dw => Math.hypot(dw.position[0] - ww.position[0], dw.position[1] - ww.position[1], dw.position[2] - ww.position[2]),
+          vw = [...ww.nearby].sort(((ww, dw) => ow(ww) - ow(dw)));
+        if (0 === vw.length) dw.push("No other players or mobs are near enough to see.");
         else {
-          wK.push("Near them, nearest first:");
-          for (const KK of XK.slice(0, 20)) {
-            const iK = "player" === KK.kind ? `player "${KK.name||"?"}"` : KK.name && KK.name !== KK.kind ? `${KK.kind} "${KK.name}"` : KK.kind,
-              pK = Math.round(AK(KK));
-            wK.push(`- ${iK} at ${Ma(KK.position)}, ${pK} block${1===pK?"":"s"} away`)
+          dw.push("Near them, nearest first:");
+          for (const ww of vw.slice(0, 20)) {
+            const xw = "player" === ww.kind ? `player "${ww.name||"?"}"` : ww.name && ww.name !== ww.kind ? `${ww.kind} "${ww.name}"` : ww.kind,
+              sw = Math.round(ow(ww));
+            dw.push(`- ${xw} at ${jK(ww.position)}, ${sw} block${1===sw?"":"s"} away`)
           }
-          XK.length > 20 && wK.push(`- and ${XK.length-20} more further away`)
+          vw.length > 20 && dw.push(`- and ${vw.length-20} more further away`)
         }
-        return KK.droppedItems > 0 && wK.push(`${KK.droppedItems} dropped item${1===KK.droppedItems?" is":"s are"} on the ground nearby.`), wK.join("\n")
+        return ww.droppedItems > 0 && dw.push(`${ww.droppedItems} dropped item${1===ww.droppedItems?" is":"s are"} on the ground nearby.`), dw.join("\n")
       }({
-        game: null !== (wK = (0, Ew.b)().gameNameWithVariation) && void 0 !== wK ? wK : null,
-        position: aK,
-        health: null !== (iK = QK.e.get("_health")) && void 0 !== iK ? iK : null,
-        maxHealth: null !== (pK = QK.e.get("_totalMaxHealth")) && void 0 !== pK ? pK : null,
-        creative: !0 === QK.e.get("creative"),
-        heldSlot: XK,
-        slots: AK,
-        nearby: KK.nearby(),
-        droppedItems: KK.droppedItems()
+        game: null !== (dw = (0, Bd.e)().gameNameWithVariation) && void 0 !== dw ? dw : null,
+        position: Kw,
+        health: null !== (xw = Sw.c.get("_health")) && void 0 !== xw ? xw : null,
+        maxHealth: null !== (sw = Sw.c.get("_totalMaxHealth")) && void 0 !== sw ? sw : null,
+        creative: !0 === Sw.c.get("creative"),
+        heldSlot: vw,
+        slots: ow,
+        nearby: ww.nearby(),
+        droppedItems: ww.droppedItems()
       })
     }
 
-    function ea(KK) {
-      if (null === KK || void 0 === KK || !KK.isCoreRunning) return null;
+    function rK(ww) {
+      if (null === ww || void 0 === ww || !ww.isCoreRunning) return null;
       const {
-        api: wK,
-        chunks: iK,
-        items: pK,
-        tables: aK
-      } = KK;
+        api: dw,
+        chunks: xw,
+        items: sw,
+        tables: Kw
+      } = ww;
       return {
         playerFeet() {
-          const KK = wK.yI(wK.localId);
-          return null !== KK && void 0 !== KK && KK.every(Number.isFinite) ? KK : null
+          const ww = dw.yI(dw.localId);
+          return null !== ww && void 0 !== ww && ww.every(Number.isFinite) ? ww : null
         },
-        chunkBlocks: KK => iK.isLoaded(KK[0], KK[1], KK[2]) ? (KK, wK, pK) => iK.jr(KK, wK, pK) : null,
-        blockName: KK => aK.nameOfId(KK),
+        chunkBlocks: ww => xw.isLoaded(ww[0], ww[1], ww[2]) ? (ww, dw, sw) => xw.eW(ww, dw, sw) : null,
+        blockName: ww => Kw.nameOfId(ww),
         inventory: () => ({
-          slots: pK.playerItems().map((KK => KK ? {
-            name: KK.name,
-            amount: KK.amount
+          slots: sw.playerItems().map((ww => ww ? {
+            name: ww.name,
+            amount: ww.amount
           } : null)),
-          heldSlot: pK.selectedSlot
+          heldSlot: sw.selectedSlot
         }),
         nearby() {
-          const iK = [];
-          for (let aK = 0; aK < wK.idStr.length; aK++) {
-            var pK;
-            const AK = wK.idStr[aK],
-              XK = wK.serverIds[aK],
-              VK = wK.kinds[aK];
-            if (null === AK || wK.isLocal(XK) || VK >>> JK.c !== JK.n.Lifeform) continue;
-            const rK = wK.yI(XK),
-              QK = Da.j[VK & JK.e];
-            rK && void 0 !== QK && iK.push({
-              kind: "Player" === QK ? "player" : QK,
-              name: null !== (pK = KK.clientApi.getEntityName(AK)) && void 0 !== pK ? pK : null,
-              position: rK
+          const xw = [];
+          for (let Kw = 0; Kw < dw.idStr.length; Kw++) {
+            var sw;
+            const ow = dw.idStr[Kw],
+              vw = dw.serverIds[Kw],
+              Ow = dw.kinds[Kw];
+            if (null === ow || dw.isLocal(vw) || Ow >>> aw.d !== aw.r.Lifeform) continue;
+            const Ww = dw.yI(vw),
+              Sw = aK.i[Ow & aw.e];
+            Ww && void 0 !== Sw && xw.push({
+              kind: "Player" === Sw ? "player" : Sw,
+              name: null !== (sw = ww.clientApi.getEntityName(ow)) && void 0 !== sw ? sw : null,
+              position: Ww
             })
           }
-          return iK
+          return xw
         },
         droppedItems() {
-          let KK = 0;
-          for (let iK = 0; iK < wK.idStr.length; iK++) null !== wK.idStr[iK] && wK.kinds[iK] >>> JK.c === JK.n.Item && KK++;
-          return KK
+          let ww = 0;
+          for (let xw = 0; xw < dw.idStr.length; xw++) null !== dw.idStr[xw] && dw.kinds[xw] >>> aw.d === aw.r.Item && ww++;
+          return ww
         }
       }
     }
-    const oa = {
-        worldCodeAiChunk: KK => Promise.resolve(function(KK, wK) {
-          if (!KK) return da.d;
-          const iK = KK.playerFeet();
-          if (!iK) return "The player isn't in the world yet, so no blocks can be seen.";
-          const pK = DK.k.TU,
-            aK = (0, Ja.h)(null !== wK && void 0 !== wK ? wK : iK, pK),
-            AK = KK.chunkBlocks(aK);
-          return AK ? (0, Ja.b)(aK, pK, ((wK, iK, pK) => {
-            const aK = AK(wK, iK, pK);
-            return 0 === aK ? null : KK.blockName(aK).split("|")[0]
-          }), iK) : `The chunk from ${aK.join(" ")} isn't loaded: only chunks near the player are. The player's feet are at ${iK.map(Math.floor).join(" ")}.`
-        }(ea((0, XK.j)()), KK)),
-        worldCodeAiGameState: () => Promise.resolve(fa(ea((0, XK.j)())))
+    const lK = {
+        worldCodeAiChunk: ww => Promise.resolve(function(ww, dw) {
+          if (!ww) return qK.b;
+          const xw = ww.playerFeet();
+          if (!xw) return "The player isn't in the world yet, so no blocks can be seen.";
+          const sw = iw.f.Ub,
+            Kw = (0, AK.i)(null !== dw && void 0 !== dw ? dw : xw, sw),
+            ow = ww.chunkBlocks(Kw);
+          return ow ? (0, AK.d)(Kw, sw, ((dw, xw, sw) => {
+            const Kw = ow(dw, xw, sw);
+            return 0 === Kw ? null : ww.blockName(Kw).split("|")[0]
+          }), xw) : `The chunk from ${Kw.join(" ")} isn't loaded: only chunks near the player are. The player's feet are at ${xw.map(Math.floor).join(" ")}.`
+        }(rK((0, vw.i)()), ww)),
+        worldCodeAiGameState: () => Promise.resolve(uK(rK((0, vw.i)())))
       },
-      Fa = function(KK) {
-        const wK = di(),
-          pK = di(),
-          aK = new Set,
-          AK = new Set,
-          XK = () => {
-            var wK, iK;
-            return null !== (wK = null === (iK = KK.runtime()) || void 0 === iK ? void 0 : iK.currentViewer) && void 0 !== wK ? wK : null
+      kK = function(ww) {
+        const dw = jx(),
+          sw = jx(),
+          Kw = new Set,
+          ow = new Set,
+          vw = () => {
+            var dw, xw;
+            return null !== (dw = null === (xw = ww.runtime()) || void 0 === xw ? void 0 : xw.currentViewer) && void 0 !== dw ? dw : null
           };
-        let VK = null,
-          rK = null;
-        const QK = (KK, wK) => ({
-            current: KK,
-            watch(iK) {
-              let pK = KK();
-              return wK.add((() => {
-                const wK = KK();
-                wK !== pK && (pK = wK, iK(wK))
+        let Ow = null,
+          Ww = null;
+        const Sw = (ww, dw) => ({
+            current: ww,
+            watch(xw) {
+              let sw = ww();
+              return dw.add((() => {
+                const dw = ww();
+                dw !== sw && (sw = dw, xw(dw))
               }))
             }
           }),
-          WK = KK => ({
-            watch: wK => (KK.add(wK), () => {
-              KK.delete(wK)
+          Cw = ww => ({
+            watch: dw => (ww.add(dw), () => {
+              ww.delete(dw)
             })
           }),
-          sK = KK => {
-            const wK = XK(),
-              iK = null === wK || void 0 === wK ? void 0 : wK.view;
-            wK && iK && wK.seek(Math.max(0, Math.min(iK.totalTicks - 1, iK.wv + KK * gK.Vd)))
+          mw = ww => {
+            const dw = vw(),
+              xw = null === dw || void 0 === dw ? void 0 : dw.view;
+            dw && xw && dw.seek(Math.max(0, Math.min(xw.totalTicks - 1, xw.rb + ww * Pw.$d)))
           },
-          jK = {
-            replay: QK((() => {
-              var KK;
-              const wK = XK(),
-                iK = null !== (KK = null === wK || void 0 === wK ? void 0 : wK.view) && void 0 !== KK ? KK : null;
-              return null === wK || null === iK || iK.state === gK.Fd.None ? (VK = null, null) : (VK = (0, vK.o)(VK, {
-                id: wK.id,
-                wv: iK.wv,
-                totalTicks: iK.totalTicks,
-                Ov: gK.Vd,
-                playing: iK.state === gK.Fd.Playing,
-                speed: iK.speed,
-                cameraMode: iK.cameraMode,
-                freecam: "freecam" === iK.cameraMode
-              }), VK)
-            }), wK),
-            replayEdits: QK((() => {
-              var KK;
-              const wK = XK(),
-                iK = null !== (KK = null === wK || void 0 === wK ? void 0 : wK.view) && void 0 !== KK ? KK : null;
-              return null === wK || null === iK || iK.state === gK.Fd.None ? (rK = null, null) : (rK = (0, vK.o)(rK, {
-                cameraKeyframes: [...wK.keyframes],
-                playbackMark: iK.mark,
-                fileName: wK.fileName,
-                unsavedChanges: wK.unsavedChanges,
-                suggestSaveAs: wK.suggestSaveAs
-              }), rK)
-            }), wK),
-            replayRecorder: QK((() => {
-              var wK, iK;
-              return null !== (wK = null === (iK = KK.runtime()) || void 0 === iK ? void 0 : iK.recorder.current) && void 0 !== wK ? wK : Ji.e.states.replayRecorder.current()
-            }), pK),
+          Dw = {
+            replay: Sw((() => {
+              var ww;
+              const dw = vw(),
+                xw = null !== (ww = null === dw || void 0 === dw ? void 0 : dw.view) && void 0 !== ww ? ww : null;
+              return null === dw || null === xw || xw.state === Pw.Hd.None ? (Ow = null, null) : (Ow = (0, bw.m)(Ow, {
+                id: dw.id,
+                rb: xw.rb,
+                totalTicks: xw.totalTicks,
+                gb: Pw.$d,
+                playing: xw.state === Pw.Hd.Playing,
+                speed: xw.speed,
+                cameraMode: xw.cameraMode,
+                freecam: "freecam" === xw.cameraMode
+              }), Ow)
+            }), dw),
+            replayEdits: Sw((() => {
+              var ww;
+              const dw = vw(),
+                xw = null !== (ww = null === dw || void 0 === dw ? void 0 : dw.view) && void 0 !== ww ? ww : null;
+              return null === dw || null === xw || xw.state === Pw.Hd.None ? (Ww = null, null) : (Ww = (0, bw.m)(Ww, {
+                cameraKeyframes: [...dw.keyframes],
+                playbackMark: xw.mark,
+                fileName: dw.fileName,
+                unsavedChanges: dw.unsavedChanges,
+                suggestSaveAs: dw.suggestSaveAs
+              }), Ww)
+            }), dw),
+            replayRecorder: Sw((() => {
+              var dw, xw;
+              return null !== (dw = null === (xw = ww.runtime()) || void 0 === xw ? void 0 : xw.recorder.current) && void 0 !== dw ? dw : ix.b.states.replayRecorder.current()
+            }), sw),
             replayVideoExporting: {
-              current: Ci.b,
-              watch: KK => (0, UK.o)("replayViewer|videoExportChanged", (() => {
-                KK((0, Ci.b)())
+              current: Tx.d,
+              watch: ww => (0, Hw.q)("replayViewer|videoExportChanged", (() => {
+                ww((0, Tx.d)())
               }))
             }
           },
-          tK = {
-            replayUiActionRequested: WK(AK),
-            replayViewerRequested: WK(aK)
+          Yw = {
+            replayUiActionRequested: Cw(ow),
+            replayViewerRequested: Cw(Kw)
           },
-          RK = KK => {
-            for (const wK of aK) wK(KK)
+          tw = ww => {
+            for (const dw of Kw) dw(ww)
           },
-          cK = () => {
-            var pK;
-            !0 === (null === (pK = XK()) || void 0 === pK ? void 0 : pK.isOpen) && Promise.all([iK.e(139), iK.e(94)]).then((() => iK(65973))).then((iK => {
+          Mw = () => {
+            var sw;
+            !0 === (null === (sw = vw()) || void 0 === sw ? void 0 : sw.isOpen) && Promise.all([xw.e(139), xw.e(94)]).then((() => xw(65548))).then((xw => {
               let {
-                startWasmReplayVideoExport: pK
-              } = iK;
-              return pK({
-                viewer: XK,
+                startWasmReplayVideoExport: sw
+              } = xw;
+              return sw({
+                viewer: vw,
                 canvas: () => {
-                  var wK, iK;
-                  return null !== (wK = null === (iK = KK.canvas) || void 0 === iK ? void 0 : iK.call(KK)) && void 0 !== wK ? wK : null
+                  var dw, xw;
+                  return null !== (dw = null === (xw = ww.canvas) || void 0 === xw ? void 0 : xw.call(ww)) && void 0 !== dw ? dw : null
                 },
-                watchViewer: wK.add,
-                requestViewer: RK
+                watchViewer: dw.add,
+                requestViewer: tw
               })
-            }), (KK => {
-              console.error("Couldn't load the video export", KK), ti.NotificationProvider.showAlertPopup({
+            }), (ww => {
+              console.error("Couldn't load the video export", ww), tx.NotificationProvider.showAlertPopup({
                 title: "Video export failed",
                 subtitle: "Check your connection, then try again."
               })
-            })).catch((KK => {
-              console.error("The video export failed", KK)
+            })).catch((ww => {
+              console.error("The video export failed", ww)
             }))
           },
-          PK = {
-            replayAction(KK) {
-              if ((0, Ci.b)()) return;
-              const wK = XK();
-              switch (KK) {
+          nw = {
+            replayAction(ww) {
+              if ((0, Tx.d)()) return;
+              const dw = vw();
+              switch (ww) {
                 case "replaySkipBack":
-                  sK(-1);
+                  mw(-1);
                   break;
                 case "replaySkipForward":
-                  sK(1);
+                  mw(1);
                   break;
                 case "replaySpeedUp":
                 case "replaySpeedDown":
-                  null !== wK && void 0 !== wK && wK.view && wK.setSpeed((0, bi.g)(wK.view.speed, "replaySpeedUp" === KK ? "up" : "down"));
+                  null !== dw && void 0 !== dw && dw.view && dw.setSpeed((0, px.f)(dw.view.speed, "replaySpeedUp" === ww ? "up" : "down"));
                   break;
                 case "replayRecordKeyframe":
-                  null === wK || void 0 === wK || wK.addKeyframe()
+                  null === dw || void 0 === dw || dw.addKeyframe()
               }
             },
-            setReplayPlaying(KK) {
-              var wK, iK;
-              (0, Ci.b)() || (KK ? null === (wK = XK()) || void 0 === wK || wK.play() : null === (iK = XK()) || void 0 === iK || iK.pause())
+            setReplayPlaying(ww) {
+              var dw, xw;
+              (0, Tx.d)() || (ww ? null === (dw = vw()) || void 0 === dw || dw.play() : null === (xw = vw()) || void 0 === xw || xw.pause())
             },
-            seekReplay(KK) {
-              var wK;
+            seekReplay(ww) {
+              var dw;
               let {
-                wv: iK,
-                ignorePlaybackMark: pK
-              } = KK;
-              null === (wK = XK()) || void 0 === wK || wK.seek(iK, null !== pK && void 0 !== pK && pK)
+                rb: xw,
+                ignorePlaybackMark: sw
+              } = ww;
+              null === (dw = vw()) || void 0 === dw || dw.seek(xw, null !== sw && void 0 !== sw && sw)
             },
-            setReplayCameraMode(KK) {
-              var wK;
-              null === (wK = XK()) || void 0 === wK || wK.setCameraMode(KK)
+            setReplayCameraMode(ww) {
+              var dw;
+              null === (dw = vw()) || void 0 === dw || dw.setCameraMode(ww)
             },
             syncReplayCameraMode() {},
-            setReplayCameraKeyframe(KK) {
-              var wK;
-              null === (wK = XK()) || void 0 === wK || wK.setKeyframe(KK)
+            setReplayCameraKeyframe(ww) {
+              var dw;
+              null === (dw = vw()) || void 0 === dw || dw.setKeyframe(ww)
             },
-            moveReplayCameraKeyframe(KK) {
-              var wK;
+            moveReplayCameraKeyframe(ww) {
+              var dw;
               let {
-                from: iK,
-                to: pK
-              } = KK;
-              null === (wK = XK()) || void 0 === wK || wK.moveKeyframe(iK, pK)
+                from: xw,
+                to: sw
+              } = ww;
+              null === (dw = vw()) || void 0 === dw || dw.moveKeyframe(xw, sw)
             },
-            deleteReplayCameraKeyframes(KK) {
-              var wK;
+            deleteReplayCameraKeyframes(ww) {
+              var dw;
               let {
-                start: iK,
-                end: pK
-              } = KK;
-              null === (wK = XK()) || void 0 === wK || wK.deleteKeyframes(iK, pK)
+                start: xw,
+                end: sw
+              } = ww;
+              null === (dw = vw()) || void 0 === dw || dw.deleteKeyframes(xw, sw)
             },
-            setReplayPlaybackMark(KK) {
-              var wK;
-              null === (wK = XK()) || void 0 === wK || wK.setMark(KK)
+            setReplayPlaybackMark(ww) {
+              var dw;
+              null === (dw = vw()) || void 0 === dw || dw.setMark(ww)
             },
             playReplayFromStart() {
-              var KK;
-              null === (KK = XK()) || void 0 === KK || KK.playFromStart()
+              var ww;
+              null === (ww = vw()) || void 0 === ww || ww.playFromStart()
             },
-            cropReplay(KK) {
-              var wK, iK;
+            cropReplay(ww) {
+              var dw, xw;
               let {
-                start: pK,
-                end: aK
-              } = KK;
-              return !(0, Ci.b)() && (null !== (wK = null === (iK = XK()) || void 0 === iK ? void 0 : iK.crop(pK, aK)) && void 0 !== wK && wK)
+                start: sw,
+                end: Kw
+              } = ww;
+              return !(0, Tx.d)() && (null !== (dw = null === (xw = vw()) || void 0 === xw ? void 0 : xw.crop(sw, Kw)) && void 0 !== dw && dw)
             },
-            holdReplayForShaderPackFailure(KK) {
-              const wK = XK();
-              wK && (wK.holdForShaderPackFailure(), function(KK) {
-                iK.e(166).then((() => iK(42657))).then((wK => {
+            holdReplayForShaderPackFailure(ww) {
+              const dw = vw();
+              dw && (dw.holdForShaderPackFailure(), function(ww) {
+                xw.e(166).then((() => xw(42738))).then((dw => {
                   let {
-                    shaderPackPage: iK
-                  } = wK;
-                  iK.block(KK)
-                })).catch((KK => {
-                  console.warn("[bloxd-wasm-client] the shader pack could not be blocked", KK)
+                    shaderPackPage: xw
+                  } = dw;
+                  xw.block(ww)
+                })).catch((ww => {
+                  console.warn("[bloxd-wasm-client] the shader pack could not be blocked", ww)
                 }))
-              }(KK))
+              }(ww))
             },
             exportReplayVideo() {
-              cK()
+              Mw()
             },
             toggleRecording() {
-              var wK;
-              null === (wK = KK.runtime()) || void 0 === wK || wK.recorder.toggleRecording()
+              var dw;
+              null === (dw = ww.runtime()) || void 0 === dw || dw.recorder.toggleRecording()
             },
             saveClip() {
-              var wK;
-              null === (wK = KK.runtime()) || void 0 === wK || wK.recorder.saveClip()
+              var dw;
+              null === (dw = ww.runtime()) || void 0 === dw || dw.recorder.saveClip()
             },
-            setRecorderPrefs(wK) {
-              var iK;
+            setRecorderPrefs(dw) {
+              var xw;
               let {
-                clipping: pK,
-                clipSeconds: aK
-              } = wK;
-              null === (iK = KK.runtime()) || void 0 === iK || iK.recorder.setPrefs(pK, aK)
+                clipping: sw,
+                clipSeconds: Kw
+              } = dw;
+              null === (xw = ww.runtime()) || void 0 === xw || xw.recorder.setPrefs(sw, Kw)
             },
-            setReplayViewerOpen(wK) {
-              var iK;
-              (0, Nw.c)(wK) && (null === (iK = KK.runtime()) || void 0 === iK || iK.recorder.viewerShown(wK))
+            setReplayViewerOpen(dw) {
+              var xw;
+              (0, Jd.h)(dw) && (null === (xw = ww.runtime()) || void 0 === xw || xw.recorder.viewerShown(dw))
             },
-            recordFlyingMiddleText(wK) {
-              var iK;
+            recordFlyingMiddleText(dw) {
+              var xw;
               let {
-                content: pK,
-                pp: aK,
-                angle: AK,
-                ap: XK
-              } = wK;
-              null === (iK = KK.runtime()) || void 0 === iK || iK.recorder.recordFlyingText(JSON.stringify(pK), aK, AK, XK)
+                content: sw,
+                bs: Kw,
+                angle: ow,
+                Ds: vw
+              } = dw;
+              null === (xw = ww.runtime()) || void 0 === xw || xw.recorder.recordFlyingText(JSON.stringify(sw), Kw, ow, vw)
             },
-            dragReplayCamera(wK) {
-              var iK;
+            dragReplayCamera(dw) {
+              var xw;
               let {
-                dx: pK,
-                dy: aK
-              } = wK;
-              null === (iK = KK.freecam()) || void 0 === iK || iK.drag(pK, aK)
+                dx: sw,
+                dy: Kw
+              } = dw;
+              null === (xw = ww.freecam()) || void 0 === xw || xw.drag(sw, Kw)
             },
-            moveReplayFreecam(wK) {
-              var iK;
-              null === (iK = KK.freecam()) || void 0 === iK || iK.move(wK)
+            moveReplayFreecam(dw) {
+              var xw;
+              null === (xw = ww.freecam()) || void 0 === xw || xw.move(dw)
             },
-            holdReplayFreecamVertical(wK) {
-              var iK;
+            holdReplayFreecamVertical(dw) {
+              var xw;
               let {
-                action: pK,
-                held: aK
-              } = wK;
-              null === (iK = KK.freecam()) || void 0 === iK || iK.holdVertical(pK, aK)
+                action: sw,
+                held: Kw
+              } = dw;
+              null === (xw = ww.freecam()) || void 0 === xw || xw.holdVertical(sw, Kw)
             }
           },
-          uK = KK => {
-            var wK;
-            const iK = XK(),
-              pK = null !== (wK = null === iK || void 0 === iK ? void 0 : iK.view) && void 0 !== wK ? wK : null;
-            Mi.has(KK) ? (KK => {
-              for (const wK of AK) wK(KK)
-            })(KK) : Oi.has(KK) ? PK.replayAction(KK) : "replayPlayPause" === KK ? iK && pK && pK.state !== gK.Fd.None && PK.setReplayPlaying(pK.state !== gK.Fd.Playing) : "replayChangeCameraMode" === KK ? null === iK || void 0 === iK || iK.cycleCameraMode() : "replayExit" === KK ? !0 === (null === iK || void 0 === iK ? void 0 : iK.inPlayback) && (0, Ew.p)((0, Di.e)()) : "replayExportVideo" === KK && cK()
+          Vw = ww => {
+            var dw;
+            const xw = vw(),
+              sw = null !== (dw = null === xw || void 0 === xw ? void 0 : xw.view) && void 0 !== dw ? dw : null;
+            ax.has(ww) ? (ww => {
+              for (const dw of ow) dw(ww)
+            })(ww) : Ax.has(ww) ? nw.replayAction(ww) : "replayPlayPause" === ww ? xw && sw && sw.state !== Pw.Hd.None && nw.setReplayPlaying(sw.state !== Pw.Hd.Playing) : "replayChangeCameraMode" === ww ? null === xw || void 0 === xw || xw.cycleCameraMode() : "replayExit" === ww ? !0 === (null === xw || void 0 === xw ? void 0 : xw.inPlayback) && (0, Bd.p)((0, Ux.f)()) : "replayExportVideo" === ww && Mw()
           };
-        let YK = !1;
+        let Iw = !1;
         return {
-          states: jK,
-          events: tK,
-          commands: PK,
+          states: Dw,
+          events: Yw,
+          commands: nw,
           lookups: {
             replayCamera() {
-              var wK, iK, pK;
-              return !0 !== (null === (wK = XK()) || void 0 === wK ? void 0 : wK.isOpen) ? null : null !== (iK = null === (pK = KK.cameraView) || void 0 === pK ? void 0 : pK.call(KK)) && void 0 !== iK ? iK : null
+              var dw, xw, sw;
+              return !0 !== (null === (dw = vw()) || void 0 === dw ? void 0 : dw.isOpen) ? null : null !== (xw = null === (sw = ww.cameraView) || void 0 === sw ? void 0 : sw.call(ww)) && void 0 !== xw ? xw : null
             },
             leaveGameReloadsPage() {
-              var KK;
-              return !0 === (null === (KK = XK()) || void 0 === KK ? void 0 : KK.inPlayback)
+              var ww;
+              return !0 === (null === (ww = vw()) || void 0 === ww ? void 0 : ww.inPlayback)
             }
           },
           feed: {
             viewerChanged: () => {
-              var KK;
-              const iK = !0 === (null === (KK = XK()) || void 0 === KK ? void 0 : KK.inPlayback);
-              iK !== YK && (YK = iK, UK.m.OU("connectedGameChanged")), wK.fire()
+              var ww;
+              const xw = !0 === (null === (ww = vw()) || void 0 === ww ? void 0 : ww.inPlayback);
+              xw !== Iw && (Iw = xw, Hw.m.Mb("connectedGameChanged")), dw.fire()
             },
-            recorderChanged: pK.fire,
-            keyDown: KK => {
-              var wK;
-              switch (KK) {
+            recorderChanged: sw.fire,
+            keyDown: ww => {
+              var dw;
+              switch (ww) {
                 case "recordGame":
-                  return void PK.toggleRecording();
+                  return void nw.toggleRecording();
                 case "recordClip":
-                  return void((0, Nw.b)() || PK.saveClip())
-              }(0, Ci.b)() || ("replayViewerOpen" !== KK ? KK.startsWith("replay") && ((0, Nw.b)() || !0 === (null === (wK = XK()) || void 0 === wK ? void 0 : wK.inPlayback)) && uK(KK) : RK("toggle"))
+                  return void((0, Jd.e)() || nw.saveClip())
+              }(0, Tx.d)() || ("replayViewerOpen" !== ww ? ww.startsWith("replay") && ((0, Jd.e)() || !0 === (null === (dw = vw()) || void 0 === dw ? void 0 : dw.inPlayback)) && Vw(ww) : tw("toggle"))
             }
           }
         }
       }({
-        runtime: aK.p,
+        runtime: Kw.p,
         cameraView: () => {
-          var KK;
-          const wK = null === (KK = (0, XK.j)()) || void 0 === KK ? void 0 : KK.renderFrame;
-          if (!wK) return null;
-          const [iK, pK, aK] = wK.cameraPosition, [AK, VK, rK] = wK.cameraDirection;
+          var ww;
+          const dw = null === (ww = (0, vw.i)()) || void 0 === ww ? void 0 : ww.renderFrame;
+          if (!dw) return null;
+          const [xw, sw, Kw] = dw.cameraPosition, [ow, Ow, Ww] = dw.cameraDirection;
           return {
-            position: [iK, pK, aK],
-            direction: [AK, VK, rK]
+            position: [xw, sw, Kw],
+            direction: [ow, Ow, Ww]
           }
         },
         canvas: () => {
-          var KK, wK, iK;
-          return null !== (KK = null === (wK = (iK = (0, AK.E)()).canvas) || void 0 === wK ? void 0 : wK.call(iK)) && void 0 !== KK ? KK : null
+          var ww, dw, xw;
+          return null !== (ww = null === (dw = (xw = (0, ow.P)()).canvas) || void 0 === dw ? void 0 : dw.call(xw)) && void 0 !== ww ? ww : null
         },
-        freecam: aK.o
+        freecam: Kw.l
       }),
-      Za = {
+      QK = {
         states: {
-          ...uw,
-          ...Lw.k,
-          ...Fa.states,
-          ...oi,
-          ...BK
+          ...nd,
+          ...yd.i,
+          ...kK.states,
+          ...ux,
+          ...wd
         },
         events: {
-          ...Yw,
-          ...NK,
-          ...Lw.d,
-          ...oK.b,
-          ...wp.g,
-          ...Fa.events,
-          ...Fi,
-          ...eK.h
+          ...Vd,
+          ...pw,
+          ...yd.e,
+          ...rw.b,
+          ...ds.d,
+          ...kK.events,
+          ...rx,
+          ...uw.g
         },
         commands: {
-          ...fK,
-          ...gw,
-          ...CK,
-          ...Lw.b,
-          ...ui,
-          ...Kp,
-          ...eK.e,
-          ...nw,
-          ...Fa.commands,
-          ...Ei,
-          ...Kw,
-          ...Vp,
-          ...Hw
+          ...qw,
+          ...Nd,
+          ...Uw,
+          ...yd.d,
+          ...Vx,
+          ...ws,
+          ...uw.e,
+          ...wx,
+          ...kK.commands,
+          ...Zx,
+          ...dd,
+          ...Os,
+          ...Ed
         },
         queries: {
-          ...Lw.g,
-          ...oa
+          ...yd.h,
+          ...lK
         },
         lookups: {
-          ...Iw,
-          ...TK,
-          ...wp.i,
-          ...Fa.lookups,
-          ...dK,
-          ...Ni,
-          ...Xp,
-          ...ww
+          ...Pd,
+          ...Fw,
+          ...ds.h,
+          ...kK.lookups,
+          ...hw,
+          ...Jx,
+          ...vs,
+          ...xd
         }
       };
 
-    function xa() {
-      (0, VK.i)(hK.k), (0, aK.s)(Fa.feed), (0, oK.e)(), qi(), ki || (ki = !0, (0, hK.g)(yK.s, (KK => {
-        const wK = (0, SK.g)(yK.s, KK);
-        (0, SK.e)(wK) && UK.m.OU("showShopFromServer", {
-          toggle: wK.QK,
-          WK: wK.WK
+    function RK() {
+      (0, Ow.e)(Jw.o), (0, Kw.t)(kK.feed), (0, rw.e)(), Nx(), Xx || (Xx = !0, (0, Jw.l)(Rw.o, (ww => {
+        const dw = (0, ew.d)(Rw.o, ww);
+        (0, ew.b)(dw) && Hw.m.Mb("showShopFromServer", {
+          toggle: dw.Hw,
+          bw: dw.bw
         }, !0)
-      })), (0, hK.g)(qK.Qc.OverShopInfo, (KK => {
-        const wK = (0, SK.i)(KK);
-        (0, SK.e)(wK) && UK.m.OU("overShopInfo", wK.info, !0)
-      })), (0, hK.g)(qK.Qc.ShowShopTutorial, (() => {
-        UK.m.OU("showShopTutorial", null, !0)
-      }))), Si || (Si = !0, (0, hK.c)((() => {
-        var KK;
-        (0, Zi.resetLeaveEvents)(), null === (KK = mi) || void 0 === KK || KK(), mi = (0, hK.b)() ? (0, yi.r)(hK.b) : null, (0, hK.b)() || UK.m.aY()
-      })), (0, hK.g)(qK.Qc.SetCookie, (KK => {
-        const wK = (0, SK.i)(KK),
-          iK = (0, Ew.b)().gameNameWithVariation;
-        (0, SK.e)(wK) && "string" === typeof wK.key && null !== iK && (0, xi.setCookie)(iK, wK.key, wK.value)
-      })), (0, hK.g)(qK.Qc.LeaveValues, (KK => {
-        const wK = (0, SK.i)(KK);
-        if ((0, SK.e)(wK) && "string" === typeof wK.leaveEventType) {
+      })), (0, Jw.l)(Nw.Wc.OverShopInfo, (ww => {
+        const dw = (0, ew.f)(ww);
+        (0, ew.b)(dw) && Hw.m.Mb("overShopInfo", dw.info, !0)
+      })), (0, Jw.l)(Nw.Wc.ShowShopTutorial, (() => {
+        Hw.m.Mb("showShopTutorial", null, !0)
+      }))), zx || (zx = !0, (0, Jw.h)((() => {
+        var ww;
+        (0, lx.resetLeaveEvents)(), null === (ww = ex) || void 0 === ww || ww(), ex = (0, Jw.e)() ? (0, Qx.n)(Jw.e) : null, (0, Jw.e)() || Hw.m.TY()
+      })), (0, Jw.l)(Nw.Wc.SetCookie, (ww => {
+        const dw = (0, ew.f)(ww),
+          xw = (0, Bd.e)().gameNameWithVariation;
+        (0, ew.b)(dw) && "string" === typeof dw.key && null !== xw && (0, kx.setCookie)(xw, dw.key, dw.value)
+      })), (0, Jw.l)(Nw.Wc.LeaveValues, (ww => {
+        const dw = (0, ew.f)(ww);
+        if ((0, ew.b)(dw) && "string" === typeof dw.leaveEventType) {
           const {
-            leaveEventType: KK,
-            category: iK,
-            subCategory: pK,
-            value: aK
-          } = wK;
-          (0, Zi.updateLeaveValue)({
-            leaveEventType: KK,
-            category: iK,
-            subCategory: pK,
-            value: aK
+            leaveEventType: ww,
+            category: xw,
+            subCategory: sw,
+            value: Kw
+          } = dw;
+          (0, lx.updateLeaveValue)({
+            leaveEventType: ww,
+            category: xw,
+            subCategory: sw,
+            value: Kw
           })
         }
-      })), (0, hK.g)(qK.Qc.CustomAnalyticsEvent, (KK => {
-        const wK = (0, SK.i)(KK);
-        if ((0, SK.e)(wK) && "string" === typeof wK.cat1) {
+      })), (0, Jw.l)(Nw.Wc.CustomAnalyticsEvent, (ww => {
+        const dw = (0, ew.f)(ww);
+        if ((0, ew.b)(dw) && "string" === typeof dw.cat1) {
           const {
-            cat1: KK,
-            cat2: iK,
-            cat3: pK,
-            value: aK
-          } = wK;
-          (0, Zi.logCustomAnalyticsEvent)({
-            cat1: KK,
-            cat2: iK,
-            cat3: pK,
-            value: aK
+            cat1: ww,
+            cat2: xw,
+            cat3: sw,
+            value: Kw
+          } = dw;
+          (0, lx.logCustomAnalyticsEvent)({
+            cat1: ww,
+            cat2: xw,
+            cat3: sw,
+            value: Kw
           })
         }
-      })), (0, hK.g)(qK.Qc.ProgressionEvent, (KK => {
-        const wK = (0, SK.i)(KK);
-        if ((0, SK.e)(wK)) {
+      })), (0, Jw.l)(Nw.Wc.ProgressionEvent, (ww => {
+        const dw = (0, ew.f)(ww);
+        if ((0, ew.b)(dw)) {
           const {
-            type: KK,
-            location1: iK,
-            location2: pK,
-            location3: aK,
-            score: AK
-          } = wK;
-          (0, Zi.logProgressionEvent)({
-            type: KK,
-            location1: iK,
-            location2: pK,
-            location3: aK,
-            score: AK
+            type: ww,
+            location1: xw,
+            location2: sw,
+            location3: Kw,
+            score: ow
+          } = dw;
+          (0, lx.logProgressionEvent)({
+            type: ww,
+            location1: xw,
+            location2: sw,
+            location3: Kw,
+            score: ow
           })
         }
-      })), (0, hK.g)(qK.Qc.ResourceEvent, (KK => {
-        const wK = (0, SK.i)(KK);
-        if ((0, SK.e)(wK)) {
+      })), (0, Jw.l)(Nw.Wc.ResourceEvent, (ww => {
+        const dw = (0, ew.f)(ww);
+        if ((0, ew.b)(dw)) {
           const {
-            type: KK,
-            resourceType: iK,
-            amount: pK,
-            category: aK,
-            itemName: AK
-          } = wK;
-          (0, Zi.logResourceEvent)({
-            type: KK,
-            resourceType: iK,
-            amount: pK,
-            category: aK,
-            itemName: AK
+            type: ww,
+            resourceType: xw,
+            amount: sw,
+            category: Kw,
+            itemName: ow
+          } = dw;
+          (0, lx.logResourceEvent)({
+            type: ww,
+            resourceType: xw,
+            amount: sw,
+            category: Kw,
+            itemName: ow
           })
         }
-      })), (0, hK.g)(qK.Qc.LeaderboardResponse, (KK => {
-        const wK = (0, SK.i)(KK);
-        if ((0, SK.e)(wK)) {
+      })), (0, Jw.l)(Nw.Wc.LeaderboardResponse, (ww => {
+        const dw = (0, ew.f)(ww);
+        if ((0, ew.b)(dw)) {
           const {
-            category: KK,
-            timeframe: iK,
-            seeTop: pK,
-            data: aK
-          } = wK;
-          UK.m.OU("leaderboardResponse", {
-            category: KK,
-            timeframe: iK,
-            seeTop: pK,
-            data: aK
+            category: ww,
+            timeframe: xw,
+            seeTop: sw,
+            data: Kw
+          } = dw;
+          Hw.m.Mb("leaderboardResponse", {
+            category: ww,
+            timeframe: xw,
+            seeTop: sw,
+            data: Kw
           })
         }
-      })), (0, hK.g)(yK.B, (KK => {
-        const wK = (0, SK.g)(yK.B, KK);
-        "string" === typeof wK && (0, zi.d)(KK.conn, wK)
-      })), (0, hK.g)(yK.F, (KK => {
-        const wK = (0, SK.g)(yK.F, KK);
-        "string" === typeof wK && console.error(`[logErrorToConsole]: ${wK}`)
-      }))), EK(), (0, wp.c)(), lw || (lw = !0, (0, hK.g)(yK.f, (KK => {
-        const wK = (0, SK.g)(yK.f, KK);
-        void 0 !== wK && (0, kw.w)(wK)
-      }))), ri(), Zw(), aw || (aw = !0, (0, AK.p)(Aw)), pK.gameBridge.attach(Za), Ca()
+      })), (0, Jw.l)(Rw.x, (ww => {
+        const dw = (0, ew.d)(Rw.x, ww);
+        "string" === typeof dw && (0, Rx.e)(ww.conn, dw)
+      })), (0, Jw.l)(Rw.y, (ww => {
+        const dw = (0, ew.d)(Rw.y, ww);
+        "string" === typeof dw && console.error(`[logErrorToConsole]: ${dw}`)
+      }))), Xw(), (0, ds.b)(), gd || (gd = !0, (0, Jw.l)(Rw.e, (ww => {
+        const dw = (0, ew.d)(Rw.e, ww);
+        void 0 !== dw && (0, Ld.r)(dw)
+      }))), Sx(), Qd(), od || (od = !0, (0, ow.v)(vd)), sw.gameBridge.attach(QK), iK()
     }
   },
-  42187: (KK, wK, iK) => {
-    iK.d(wK, {
-      c: () => XK,
-      d: () => VK
+  42281: (ww, dw, xw) => {
+    xw.d(dw, {
+      e: () => vw,
+      i: () => Ow
     });
-    var pK = iK(42192);
-    let aK = null,
-      AK = null;
+    var sw = xw(42284);
+    let Kw = null,
+      ow = null;
 
-    function XK() {
-      return aK ??= iK.e(87).then((() => iK(45065))).catch((KK => {
-        throw aK = null, KK
-      })), aK
+    function vw() {
+      return Kw ??= xw.e(87).then((() => xw(45118))).catch((ww => {
+        throw Kw = null, ww
+      })), Kw
     }
 
-    function VK() {
-      return AK ??= Promise.all([XK(), (0, pK.g)()]).then((KK => {
-        let [wK] = KK;
-        return wK
-      }), (KK => {
-        throw AK = null, KK
-      })), AK
+    function Ow() {
+      return ow ??= Promise.all([vw(), (0, sw.g)()]).then((ww => {
+        let [dw] = ww;
+        return dw
+      }), (ww => {
+        throw ow = null, ww
+      })), ow
     }
   },
-  10580: (KK, wK, iK) => {
-    function pK(KK) {
-      let wK = AK[KK];
-      const iK = KK.split(" ");
-      if (iK.splice(iK.length - 2, 2), iK.length > 0) {
-        const KK = iK.join(" "),
-          pK = aK[KK];
-        pK && (wK = pK)
+  10384: (ww, dw, xw) => {
+    function sw(ww) {
+      let dw = ow[ww];
+      const xw = ww.split(" ");
+      if (xw.splice(xw.length - 2, 2), xw.length > 0) {
+        const ww = xw.join(" "),
+          sw = Kw[ww];
+        sw && (dw = sw)
       }
-      return wK
+      return dw
     }
-    iK.d(wK, {
-      c: () => AK,
-      d: () => pK
+    xw.d(dw, {
+      e: () => ow,
+      h: () => sw
     });
-    const aK = {
+    const Kw = {
         Black: [29, 29, 33],
         Red: [176, 46, 38],
         Green: [94, 124, 22],
@@ -2888,7 +2888,7 @@ export const modules = {
         Orange: [249, 128, 29],
         White: [249, 255, 254]
       },
-      AK = {
+      ow = {
         "Wood Helmet": [163, 120, 69],
         "Wood Chestplate": [163, 120, 69],
         "Wood Leggings": [163, 120, 69],
@@ -2896,33 +2896,33 @@ export const modules = {
         "Wood Gauntlets": [163, 120, 69]
       }
   },
-  42947: (KK, wK, iK) => {
-    iK.d(wK, {
-      b: () => XK,
-      c: () => aK,
-      f: () => AK,
-      i: () => VK,
-      k: () => rK
+  43002: (ww, dw, xw) => {
+    xw.d(dw, {
+      d: () => vw,
+      e: () => Kw,
+      i: () => ow,
+      l: () => Ow,
+      p: () => Ww
     });
-    var pK = iK(722);
-    const aK = "Plugin|LobbyPromo|Offer",
-      AK = "Plugin|LobbyPromo|Open",
-      XK = "Plugin|LobbyPromo|Close",
-      VK = "lobbyPromoShown";
+    var sw = xw(821);
+    const Kw = "Plugin|LobbyPromo|Offer",
+      ow = "Plugin|LobbyPromo|Open",
+      vw = "Plugin|LobbyPromo|Close",
+      Ow = "lobbyPromoShown";
 
-    function rK(KK) {
-      if (null === KK || "object" !== typeof KK) return null;
-      const wK = KK.pack;
-      return (0, pK.J)(wK) ? {
-        pack: wK
+    function Ww(ww) {
+      if (null === ww || "object" !== typeof ww) return null;
+      const dw = ww.pack;
+      return (0, sw.L)(dw) ? {
+        pack: dw
       } : null
     }
   },
-  10752: (KK, wK, iK) => {
-    iK.d(wK, {
-      e: () => pK
+  10532: (ww, dw, xw) => {
+    xw.d(dw, {
+      c: () => sw
     });
-    const pK = {
+    const sw = {
       "skyblock:forged:astral-astral-astral": {
         name: "Heart of the Cosmos",
         lore: "Three shards of the night sky, forged as one. The stars answer whoever holds it.",
@@ -3082,20 +3082,20 @@ export const modules = {
       }
     }
   },
-  39829: (KK, wK, iK) => {
-    iK.d(wK, {
-      d: () => pK,
-      g: () => aK
+  39919: (ww, dw, xw) => {
+    xw.d(dw, {
+      c: () => sw,
+      g: () => Kw
     });
-    const pK = "bedwarsQuickBuy",
-      aK = ["damage", "protection", "generator"]
+    const sw = "bedwarsQuickBuy",
+      Kw = ["damage", "protection", "generator"]
   },
-  8681: (KK, wK, iK) => {
-    iK.d(wK, {
-      d: () => pK
+  8562: (ww, dw, xw) => {
+    xw.d(dw, {
+      b: () => sw
     });
-    const pK = ["Damage", "Damage Reduction", "Speed", "VoidJump", "Fist", "Frozen", "Hydrated", "Invisible", "Jump Boost", "Poisoned", "Slowness", "Weakness", "Health Regen", "Healing Pulse", "Haste", "Double Jump", "Heat Resistance", "Gliding", "Boating", "Obsidian Boating", "Riding", "Bunny Hop", "FallDamage", "Feather Falling", "Thief", "X-Ray Vision", "Mining Yield", "Brain Rot", "Rested Damage", "Rested Haste", "Rested Speed", "Rested Farming Yield", "Rested Aura", "Blindness", "Pickpocketer", "Lifesteal", "Bounciness", "Air Walk", "Wall Climbing", "Thorns", "Poopy", "Glowing", "Night Vision", "Irradiated", "Draugr Knight Head", "Draugr Warper Head", "Magma Golem Head", "Mystery Fish", "Damage Enchantment", "Critical Damage Enchantment", "Attack Speed Enchantment", "Protection Enchantment", "Health Enchantment", "Health Regen Enchantment", "Stomp Damage Enchantment", "Knockback Resist Enchantment", "Arrow Speed Enchantment", "Arrow Damage Enchantment", "Quick Charge Enchantment", "Break Speed Enchantment", "Momentum Enchantment", "Mining Yield Enchantment", "Farming Yield Enchantment", "Mining Aura Enchantment", "Digging Aura Enchantment", "Lumber Aura Enchantment", "Farming Aura Enchantment", "Vertical Knockback Enchantment", "Horizontal Knockback Enchantment", "Firecracker Cooldown Enchantment", "Firecracker Boost Enchantment", "Gliding Speed Enchantment", "Self Yield", "Friends", "Riding Speed", "Feed Aura", "Double Poop", "Mob Slayer", "Rainbow Wool", "Pack Leader", "Max Health", "Poison Claws", "Mob Yield", "Antlers Bonus", "Health", "HealthShield", "Cross", "Friendship", "Dotted Friendship", "Hunger", "Empty Hunger", "Pixelated Heart", "Question Mark", "Trader Black", "Trader Blue", "Trader Piggy"]
+    const sw = ["Damage", "Damage Reduction", "Speed", "VoidJump", "Fist", "Frozen", "Hydrated", "Invisible", "Jump Boost", "Poisoned", "Slowness", "Weakness", "Health Regen", "Healing Pulse", "Haste", "Double Jump", "Heat Resistance", "Gliding", "Boating", "Obsidian Boating", "Riding", "Bunny Hop", "FallDamage", "Feather Falling", "Thief", "X-Ray Vision", "Mining Yield", "Brain Rot", "Rested Damage", "Rested Haste", "Rested Speed", "Rested Farming Yield", "Rested Aura", "Blindness", "Pickpocketer", "Lifesteal", "Bounciness", "Air Walk", "Wall Climbing", "Thorns", "Poopy", "Glowing", "Night Vision", "Irradiated", "Draugr Knight Head", "Draugr Warper Head", "Magma Golem Head", "Mystery Fish", "Damage Enchantment", "Critical Damage Enchantment", "Attack Speed Enchantment", "Protection Enchantment", "Health Enchantment", "Health Regen Enchantment", "Stomp Damage Enchantment", "Knockback Resist Enchantment", "Arrow Speed Enchantment", "Arrow Damage Enchantment", "Quick Charge Enchantment", "Break Speed Enchantment", "Momentum Enchantment", "Mining Yield Enchantment", "Farming Yield Enchantment", "Mining Aura Enchantment", "Digging Aura Enchantment", "Lumber Aura Enchantment", "Farming Aura Enchantment", "Vertical Knockback Enchantment", "Horizontal Knockback Enchantment", "Firecracker Cooldown Enchantment", "Firecracker Boost Enchantment", "Gliding Speed Enchantment", "Self Yield", "Friends", "Riding Speed", "Feed Aura", "Double Poop", "Mob Slayer", "Rainbow Wool", "Pack Leader", "Max Health", "Poison Claws", "Mob Yield", "Antlers Bonus", "Health", "HealthShield", "Cross", "Friendship", "Dotted Friendship", "Hunger", "Empty Hunger", "Pixelated Heart", "Question Mark", "Trader Black", "Trader Blue", "Trader Piggy"]
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

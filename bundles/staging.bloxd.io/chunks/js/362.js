@@ -1,67 +1,67 @@
 export const id = 362;
 export const ids = [362];
 export const modules = {
-  55265: (KK, wK, iK) => {
-    iK.r(wK), iK.d(wK, {
-      default: () => Xp
+  55119: (ww, dw, xw) => {
+    xw.r(dw), xw.d(dw, {
+      default: () => vs
     });
-    var pK = iK(55273),
-      aK = iK(55327),
-      AK = iK(55334),
-      XK = iK(59),
-      VK = iK(78),
-      rK = iK(55354),
-      QK = iK(55362),
-      WK = iK(8609),
-      UK = iK(55365),
-      vK = iK(2713),
-      sK = iK(55374),
-      jK = iK(55390),
-      tK = iK.n(jK),
-      RK = iK(55338),
-      cK = iK(55347),
-      PK = iK(1988),
-      uK = iK(42959),
-      YK = iK(722),
-      qK = iK(4988),
-      gK = iK(42153),
-      IK = iK(1966),
-      LK = iK(430),
-      HK = iK(1536),
-      hK = iK(55444),
-      NK = iK(55280),
-      bK = iK(55282),
-      CK = iK(2742),
-      DK = iK(4211),
-      JK = iK(29),
-      MK = iK(1403),
-      OK = iK(43045);
-    const dK = 1e4,
-      fK = 250,
-      eK = 250;
-    var oK = iK(55303);
-    const FK = 50,
-      ZK = 100;
-    const xK = 2e3,
-      yK = NK.E.define(),
-      zK = NK.E.define(),
-      SK = NK.E.define();
-    class mK extends bK.m {
-      constructor(KK, wK, iK) {
-        super(), this.colour = KK, this.playerName = wK, this.showName = iK
+    var sw = xw(55126),
+      Kw = xw(55164),
+      ow = xw(55172),
+      vw = xw(66),
+      Ow = xw(77),
+      Ww = xw(55196),
+      Sw = xw(55204),
+      Cw = xw(8482),
+      Hw = xw(55206),
+      bw = xw(2797),
+      mw = xw(55210),
+      Dw = xw(55227),
+      Yw = xw.n(Dw),
+      tw = xw(55180),
+      Mw = xw(55188),
+      nw = xw(2059),
+      Vw = xw(43022),
+      Iw = xw(821),
+      Nw = xw(4987),
+      Pw = xw(42243),
+      yw = xw(2038),
+      Ew = xw(476),
+      fw = xw(1612),
+      Jw = xw(55290),
+      pw = xw(55133),
+      Tw = xw(55142),
+      Uw = xw(2826),
+      iw = xw(4242),
+      aw = xw(17),
+      Aw = xw(1481),
+      jw = xw(43101);
+    const hw = 1e4,
+      qw = 250,
+      uw = 250;
+    var rw = xw(55153);
+    const lw = 50,
+      kw = 100;
+    const Qw = 2e3,
+      Rw = pw.B.define(),
+      zw = pw.B.define(),
+      ew = pw.B.define();
+    class Gw extends Tw.n {
+      constructor(ww, dw, xw) {
+        super(), this.colour = ww, this.playerName = dw, this.showName = xw
       }
       toDOM() {
-        const KK = document.createElement("span");
-        KK.className = "cm-remote-cursor-wrapper", KK.style.borderLeftColor = this.colour;
-        const wK = document.createElement("span");
-        if (wK.className = "cm-remote-cursor", wK.style.borderLeftColor = this.colour, KK.appendChild(wK), this.showName) {
-          const wK = document.createElement("span");
-          wK.className = "cm-remote-cursor-name", wK.style.backgroundColor = this.colour, wK.textContent = this.playerName, KK.appendChild(wK)
+        const ww = document.createElement("span");
+        ww.className = "cm-remote-cursor-wrapper", ww.style.borderLeftColor = this.colour;
+        const dw = document.createElement("span");
+        if (dw.className = "cm-remote-cursor", dw.style.borderLeftColor = this.colour, ww.appendChild(dw), this.showName) {
+          const dw = document.createElement("span");
+          dw.className = "cm-remote-cursor-name", dw.style.backgroundColor = this.colour, dw.textContent = this.playerName, ww.appendChild(dw)
         }
-        return KK
+        return ww
       }
-      eq(KK) {
-        return this.colour === KK.colour && this.playerName === KK.playerName && this.showName === KK.showName
+      eq(ww) {
+        return this.colour === ww.colour && this.playerName === ww.playerName && this.showName === ww.showName
       }
       get estimatedHeight() {
         return -1
@@ -71,136 +71,136 @@ export const modules = {
       }
     }
 
-    function TK(KK, wK) {
-      const iK = [],
-        pK = [];
-      for (const [, XK] of KK) {
-        const KK = wK - XK.lastMoved < xK;
-        if (iK.push({
-            pos: XK.head,
-            decoration: bK.b.widget({
-              widget: new mK(XK.colour, XK.playerName, KK),
+    function Fw(ww, dw) {
+      const xw = [],
+        sw = [];
+      for (const [, vw] of ww) {
+        const ww = dw - vw.lastMoved < Qw;
+        if (xw.push({
+            pos: vw.head,
+            decoration: Tw.d.widget({
+              widget: new Gw(vw.colour, vw.playerName, ww),
               side: 1
             })
-          }), XK.anchor !== XK.head) {
-          const KK = Math.min(XK.anchor, XK.head),
-            wK = Math.max(XK.anchor, XK.head);
-          pK.push({
-            from: KK,
-            to: wK,
-            decoration: bK.b.mark({
+          }), vw.anchor !== vw.head) {
+          const ww = Math.min(vw.anchor, vw.head),
+            dw = Math.max(vw.anchor, vw.head);
+          sw.push({
+            from: ww,
+            to: dw,
+            decoration: Tw.d.mark({
               class: "cm-remote-selection",
               attributes: {
-                style: `background-color: ${XK.colour}33`
+                style: `background-color: ${vw.colour}33`
               }
             })
           })
         }
       }
-      const aK = new NK.x,
-        AK = [];
-      for (const XK of iK) AK.push({
+      const Kw = new pw.u,
+        ow = [];
+      for (const vw of xw) ow.push({
         bias: 1,
-        deco: XK.decoration,
-        from: XK.pos,
-        to: XK.pos
+        deco: vw.decoration,
+        from: vw.pos,
+        to: vw.pos
       });
-      for (const XK of pK) AK.push({
+      for (const vw of sw) ow.push({
         bias: 0,
-        deco: XK.decoration,
-        from: XK.from,
-        to: XK.to
+        deco: vw.decoration,
+        from: vw.from,
+        to: vw.to
       });
-      AK.sort(((KK, wK) => KK.from - wK.from || KK.deco.startSide - wK.deco.startSide || KK.bias - wK.bias));
-      for (const XK of AK) aK.add(XK.from, XK.to, XK.deco);
-      return aK.finish()
+      ow.sort(((ww, dw) => ww.from - dw.from || ww.deco.startSide - dw.deco.startSide || ww.bias - dw.bias));
+      for (const vw of ow) Kw.add(vw.from, vw.to, vw.deco);
+      return Kw.finish()
     }
-    const GK = NK.H.define({
+    const Zw = pw.F.define({
       create: () => ({
         cursors: new Map,
-        Yw: bK.b.none
+        Nd: Tw.d.none
       }),
-      update(KK, wK) {
-        let iK = KK.cursors,
-          pK = !1;
-        if (wK.docChanged) {
-          const KK = new Map;
-          for (const [pK, aK] of iK) KK.set(pK, {
-            ...aK,
-            anchor: wK.changes.mapPos(aK.anchor, 1),
-            head: wK.changes.mapPos(aK.head, 1)
+      update(ww, dw) {
+        let xw = ww.cursors,
+          sw = !1;
+        if (dw.docChanged) {
+          const ww = new Map;
+          for (const [sw, Kw] of xw) ww.set(sw, {
+            ...Kw,
+            anchor: dw.changes.mapPos(Kw.anchor, 1),
+            head: dw.changes.mapPos(Kw.head, 1)
           });
-          iK = KK, pK = !0
+          xw = ww, sw = !0
         }
-        for (const aK of wK.effects)
-          if (aK.is(yK)) {
-            if (!Number.isInteger(aK.value.anchor) || !Number.isInteger(aK.value.head)) {
-              console.warn(`Code Editor: ignored player ${aK.value.playerId}'s cursor at ${aK.value.anchor}-${aK.value.head}`);
+        for (const Kw of dw.effects)
+          if (Kw.is(Rw)) {
+            if (!Number.isInteger(Kw.value.anchor) || !Number.isInteger(Kw.value.head)) {
+              console.warn(`Code Editor: ignored player ${Kw.value.playerId}'s cursor at ${Kw.value.anchor}-${Kw.value.head}`);
               continue
             }
-            const AK = wK.state.doc.length,
-              XK = {
-                ...aK.value,
-                anchor: Math.min(aK.value.anchor, AK),
-                head: Math.min(aK.value.head, AK)
+            const ow = dw.state.doc.length,
+              vw = {
+                ...Kw.value,
+                anchor: Math.min(Kw.value.anchor, ow),
+                head: Math.min(Kw.value.head, ow)
               };
-            iK === KK.cursors && (iK = new Map(iK)), iK.set(XK.playerId, XK), pK = !0
-          } else aK.is(zK) ? iK.has(aK.value) && (iK === KK.cursors && (iK = new Map(iK)), iK.delete(aK.value), pK = !0) : aK.is(SK) && (pK = !0);
-        return pK ? {
-          cursors: iK,
-          Yw: TK(iK, Date.now())
-        } : KK
+            xw === ww.cursors && (xw = new Map(xw)), xw.set(vw.playerId, vw), sw = !0
+          } else Kw.is(zw) ? xw.has(Kw.value) && (xw === ww.cursors && (xw = new Map(xw)), xw.delete(Kw.value), sw = !0) : Kw.is(ew) && (sw = !0);
+        return sw ? {
+          cursors: xw,
+          Nd: Fw(xw, Date.now())
+        } : ww
       },
-      provide: KK => bK.h.Yw.from(KK, (KK => KK.Yw))
+      provide: ww => Tw.g.Nd.from(ww, (ww => ww.Nd))
     });
-    const EK = NK.E.define(),
-      kK = bK.b.mark({
+    const Xw = pw.B.define(),
+      Bw = Tw.d.mark({
         class: "CodeInsertFlash"
       }),
-      lK = NK.H.define({
-        create: () => bK.b.none,
-        update(KK, wK) {
-          let iK = KK.map(wK.changes);
-          for (const pK of wK.effects) pK.is(EK) && (iK = pK.value ? bK.b.set(kK.range(pK.value.from, pK.value.to)) : bK.b.none);
-          return iK
+      Lw = pw.F.define({
+        create: () => Tw.d.none,
+        update(ww, dw) {
+          let xw = ww.map(dw.changes);
+          for (const sw of dw.effects) sw.is(Xw) && (xw = sw.value ? Tw.d.set(Bw.range(sw.value.from, sw.value.to)) : Tw.d.none);
+          return xw
         },
-        provide: KK => bK.h.Yw.from(KK)
+        provide: ww => Tw.g.Nd.from(ww)
       }),
-      nK = NK.H.define({
+      gw = pw.F.define({
         create: () => !1,
-        update: (KK, wK) => KK || void 0 !== wK.annotation(NK.K.userEvent) && !wK.annotation(NK.K.remote)
+        update: (ww, dw) => ww || void 0 !== dw.annotation(pw.J.userEvent) && !dw.annotation(pw.J.remote)
       }),
-      BK = [lK, nK];
+      wd = [Lw, gw];
 
-    function Kw(KK) {
-      return KK.field(nK)
+    function dd(ww) {
+      return ww.field(gw)
     }
-    const ww = NK.E.define(),
-      iw = ["CodeLineFlash", "CodeLineFlashAgain"].map((KK => bK.b.line({
+    const xd = pw.B.define(),
+      sd = ["CodeLineFlash", "CodeLineFlashAgain"].map((ww => Tw.d.line({
         class: "CodeLineFlash",
         attributes: {
-          style: `animation: ${KK} 1500ms ease-out`
+          style: `animation: ${ww} 1500ms ease-out`
         }
       }))),
-      pw = [NK.H.define({
-        create: () => bK.b.none,
-        update(KK, wK) {
-          let iK = KK.map(wK.changes);
-          for (const pK of wK.effects)
-            if (pK.is(ww)) {
-              const KK = iw[iK.iter().value === iw[0] ? 1 : 0];
-              iK = null === pK.value ? bK.b.none : bK.b.set(KK.range(pK.value))
-            } return iK
+      Kd = [pw.F.define({
+        create: () => Tw.d.none,
+        update(ww, dw) {
+          let xw = ww.map(dw.changes);
+          for (const sw of dw.effects)
+            if (sw.is(xd)) {
+              const ww = sd[xw.iter().value === sd[0] ? 1 : 0];
+              xw = null === sw.value ? Tw.d.none : Tw.d.set(ww.range(sw.value))
+            } return xw
         },
-        provide: KK => bK.h.Yw.from(KK)
-      }), bK.k.fromClass(class {
-        constructor(KK) {
-          this.view = KK, this.timer = void 0
+        provide: ww => Tw.g.Nd.from(ww)
+      }), Tw.j.fromClass(class {
+        constructor(ww) {
+          this.view = ww, this.timer = void 0
         }
-        update(KK) {
-          KK.transactions.some((KK => KK.effects.some((KK => KK.is(ww) && null !== KK.value)))) && (window.clearTimeout(this.timer), this.timer = window.setTimeout((() => {
+        update(ww) {
+          ww.transactions.some((ww => ww.effects.some((ww => ww.is(xd) && null !== ww.value)))) && (window.clearTimeout(this.timer), this.timer = window.setTimeout((() => {
             this.view.dispatch({
-              effects: ww.of(null)
+              effects: xd.of(null)
             })
           }), 1500))
         }
@@ -208,331 +208,331 @@ export const modules = {
           window.clearTimeout(this.timer)
         }
       })],
-      aw = 3e4;
+      od = 3e4;
 
-    function Aw(KK, wK) {
-      const iK = (0, XK.useRef)(null);
-      (0, XK.useEffect)((() => {
-        var KK;
-        (null === (KK = iK.current) || void 0 === KK ? void 0 : KK.path) !== wK && (iK.current = null)
-      }), [wK]);
-      const pK = KK => {
-        var pK;
-        const aK = iK.current;
-        if (null === KK || void 0 === KK || !KK.dom.isConnected || !aK || aK.path !== wK) return;
-        iK.current = null;
+    function vd(ww, dw) {
+      const xw = (0, vw.useRef)(null);
+      (0, vw.useEffect)((() => {
+        var ww;
+        (null === (ww = xw.current) || void 0 === ww ? void 0 : ww.path) !== dw && (xw.current = null)
+      }), [dw]);
+      const sw = ww => {
+        var sw;
+        const Kw = xw.current;
+        if (null === ww || void 0 === ww || !ww.dom.isConnected || !Kw || Kw.path !== dw) return;
+        xw.current = null;
         const {
-          fU: XK
-        } = aK;
-        if (XK && null !== XK.text && performance.now() - XK.at < aw) {
-          const wK = function(KK, wK) {
-            if (KK === wK) return null;
-            const iK = Math.min(KK.length, wK.length);
-            let pK = 0;
-            for (; pK < iK && KK[pK] === wK[pK];) pK++;
-            let aK = 0;
-            for (; aK < iK - pK && KK[KK.length - 1 - aK] === wK[wK.length - 1 - aK];) aK++;
+          Vb: vw
+        } = Kw;
+        if (vw && null !== vw.text && performance.now() - vw.at < od) {
+          const dw = function(ww, dw) {
+            if (ww === dw) return null;
+            const xw = Math.min(ww.length, dw.length);
+            let sw = 0;
+            for (; sw < xw && ww[sw] === dw[sw];) sw++;
+            let Kw = 0;
+            for (; Kw < xw - sw && ww[ww.length - 1 - Kw] === dw[dw.length - 1 - Kw];) Kw++;
             return {
-              from: pK,
-              to: KK.length - aK,
-              insert: wK.slice(pK, wK.length - aK)
+              from: sw,
+              to: ww.length - Kw,
+              insert: dw.slice(sw, dw.length - Kw)
             }
-          }(KK.state.doc.toString(), XK.text);
-          null !== wK && KK.dispatch({
-            changes: wK,
-            userEvent: XK.placed ? "input" : void 0
+          }(ww.state.doc.toString(), vw.text);
+          null !== dw && ww.dispatch({
+            changes: dw,
+            userEvent: vw.placed ? "input" : void 0
           })
         }
         const {
-          doc: VK
-        } = KK.state, rK = VK.line(Math.min(Math.max(aK.line, 1), VK.lines)), QK = rK.from + Math.min(null !== (pK = aK.column) && void 0 !== pK ? pK : 0, rK.length), WK = [AK.b.scrollIntoView(QK, {
+          doc: Ow
+        } = ww.state, Ww = Ow.line(Math.min(Math.max(Kw.line, 1), Ow.lines)), Sw = Ww.from + Math.min(null !== (sw = Kw.column) && void 0 !== sw ? sw : 0, Ww.length), Cw = [ow.c.scrollIntoView(Sw, {
           y: "center"
-        }), ...XK ? [] : [ww.of(rK.from)]];
-        KK.dispatch({
+        }), ...vw ? [] : [xd.of(Ww.from)]];
+        ww.dispatch({
           selection: {
-            anchor: QK
+            anchor: Sw
           },
-          effects: WK,
-          userEvent: null !== XK && void 0 !== XK && XK.placed ? "select" : void 0
-        }), !1 !== (null === XK || void 0 === XK ? void 0 : XK.focused) && KK.focus()
+          effects: Cw,
+          userEvent: null !== vw && void 0 !== vw && vw.placed ? "select" : void 0
+        }), !1 !== (null === vw || void 0 === vw ? void 0 : vw.focused) && ww.focus()
       };
-      return (0, IK.f)("CodeEditorGoToLine", (wK => {
-        iK.current = wK, pK(KK.current)
-      })), (0, IK.f)("CodeEditorKeepEdits", (() => {
-        const pK = KK.current;
-        if (null === pK || !pK.dom.isConnected || null === wK) return;
+      return (0, yw.h)("CodeEditorGoToLine", (dw => {
+        xw.current = dw, sw(ww.current)
+      })), (0, yw.h)("CodeEditorKeepEdits", (() => {
+        const sw = ww.current;
+        if (null === sw || !sw.dom.isConnected || null === dw) return;
         const {
-          doc: aK,
-          selection: AK
-        } = pK.state, {
-          head: XK
-        } = AK.main, VK = aK.lineAt(XK), rK = {
-          text: (0, hK.i)(pK.state).length > 0 ? aK.toString() : null,
+          doc: Kw,
+          selection: ow
+        } = sw.state, {
+          head: vw
+        } = ow.main, Ow = Kw.lineAt(vw), Ww = {
+          text: (0, Jw.k)(sw.state).length > 0 ? Kw.toString() : null,
           at: performance.now(),
-          focused: pK.hasFocus,
-          placed: Kw(pK.state)
+          focused: sw.hasFocus,
+          placed: dd(sw.state)
         };
-        iK.current = {
-          path: wK,
-          line: VK.number,
-          column: XK - VK.from,
-          fU: rK
+        xw.current = {
+          path: dw,
+          line: Ow.number,
+          column: vw - Ow.from,
+          Vb: Ww
         }
-      })), KK => {
-        var aK;
-        const AK = iK.current;
-        !1 === (null === AK || void 0 === AK || null === (aK = AK.fU) || void 0 === aK ? void 0 : aK.focused) && AK.path === wK || KK.focus(), pK(KK)
+      })), ww => {
+        var Kw;
+        const ow = xw.current;
+        !1 === (null === ow || void 0 === ow || null === (Kw = ow.Vb) || void 0 === Kw ? void 0 : Kw.focused) && ow.path === dw || ww.focus(), sw(ww)
       }
     }
-    var Xw = iK(6135),
-      Vw = iK(1496);
+    var Od = xw(6096),
+      Wd = xw(1567);
 
-    function rw(KK, wK) {
+    function Sd(ww, dw) {
       const {
-        t: iK
-      } = (0, Vw.C)();
-      (0, IK.f)("CodeEditorInsertText", (pK => {
+        t: xw
+      } = (0, Wd.I)();
+      (0, yw.h)("CodeEditorInsertText", (sw => {
         let {
-          text: aK,
-          focus: AK
-        } = pK;
-        const XK = KK.current,
-          VK = null !== XK && void 0 !== XK && XK.dom.isConnected ? function(KK, wK) {
-            if (!Kw(KK)) return null;
+          text: Kw,
+          focus: ow
+        } = sw;
+        const vw = ww.current,
+          Ow = null !== vw && void 0 !== vw && vw.dom.isConnected ? function(ww, dw) {
+            if (!dd(ww)) return null;
             const {
-              from: iK,
-              to: pK
-            } = KK.selection.main, aK = iK + wK.length;
+              from: xw,
+              to: sw
+            } = ww.selection.main, Kw = xw + dw.length;
             return {
               changes: {
-                from: iK,
-                to: pK,
-                insert: wK
+                from: xw,
+                to: sw,
+                insert: dw
               },
               selection: {
-                anchor: aK
+                anchor: Kw
               },
-              effects: [bK.h.scrollIntoView(aK, {
+              effects: [Tw.g.scrollIntoView(Kw, {
                 y: "center"
-              }), EK.of({
-                from: iK,
-                to: aK
+              }), Xw.of({
+                from: xw,
+                to: Kw
               })],
               userEvent: "input"
             }
-          }(XK.state, aK) : null;
-        null !== XK && null !== VK ? (XK.dispatch(VK), AK && XK.focus(), setTimeout((() => {
-          XK.dom.isConnected && XK.dispatch({
-            effects: EK.of(null)
+          }(vw.state, Kw) : null;
+        null !== vw && null !== Ow ? (vw.dispatch(Ow), ow && vw.focus(), setTimeout((() => {
+          vw.dom.isConnected && vw.dispatch({
+            effects: Xw.of(null)
           })
-        }), 1500)) : (0, Xw.h)(aK).then((() => {
-          wK({
-            message: iK("codeEditorWorld:pickCopied", {
-              coords: aK
+        }), 1500)) : (0, Od.g)(Kw).then((() => {
+          dw({
+            message: xw("codeEditorWorld:pickCopied", {
+              coords: Kw
             }),
             type: "success"
           })
-        }), (KK => {
-          console.error("Pick could not copy the coordinates", KK), wK({
-            message: iK("codeEditorWorld:pickPlaceCursor", {
-              coords: aK
+        }), (ww => {
+          console.error("Pick could not copy the coordinates", ww), dw({
+            message: xw("codeEditorWorld:pickPlaceCursor", {
+              coords: Kw
             }),
             type: "warning"
           })
         }))
       }))
     }
-    var Qw = iK(43042);
+    var Cd = xw(43095);
 
-    function Ww(KK, wK) {
-      var iK;
-      if ("ExportDeclaration" === KK.name) {
-        var pK;
-        const iK = null !== (pK = KK.getChild("FunctionDeclaration")) && void 0 !== pK ? pK : KK.getChild("VariableDeclaration");
-        return iK ? Ww(iK, wK) : []
+    function Hd(ww, dw) {
+      var xw;
+      if ("ExportDeclaration" === ww.name) {
+        var sw;
+        const xw = null !== (sw = ww.getChild("FunctionDeclaration")) && void 0 !== sw ? sw : ww.getChild("VariableDeclaration");
+        return xw ? Hd(xw, dw) : []
       }
-      if ("FunctionDeclaration" === KK.name || "VariableDeclaration" === KK.name) return KK.getChildren("VariableDefinition");
-      const aK = "ExpressionStatement" === KK.name ? null === (iK = KK.getChild("AssignmentExpression")) || void 0 === iK ? void 0 : iK.firstChild : null;
-      return "VariableName" === (null === aK || void 0 === aK ? void 0 : aK.name) ? [aK] : "MemberExpression" === (null === aK || void 0 === aK ? void 0 : aK.name) && "globalThis." === wK(aK.from, aK.from + 11) && aK.lastChild ? [aK.lastChild] : []
+      if ("FunctionDeclaration" === ww.name || "VariableDeclaration" === ww.name) return ww.getChildren("VariableDefinition");
+      const Kw = "ExpressionStatement" === ww.name ? null === (xw = ww.getChild("AssignmentExpression")) || void 0 === xw ? void 0 : xw.firstChild : null;
+      return "VariableName" === (null === Kw || void 0 === Kw ? void 0 : Kw.name) ? [Kw] : "MemberExpression" === (null === Kw || void 0 === Kw ? void 0 : Kw.name) && "globalThis." === dw(Kw.from, Kw.from + 11) && Kw.lastChild ? [Kw.lastChild] : []
     }
-    var Uw = iK(42943);
-    const vw = 3e3;
+    var bd = xw(43e3);
+    const md = 3e3;
 
-    function sw(KK) {
-      return KK >= 10 ? 5 * Math.round(KK / 5) : Math.max(1, Math.round(KK))
-    }
-
-    function jw(KK) {
-      return KK < 10 ? Math.round(10 * KK) / 10 : KK < 1e3 ? Math.round(KK) : 100 * Math.round(KK / 100)
+    function Dd(ww) {
+      return ww >= 10 ? 5 * Math.round(ww / 5) : Math.max(1, Math.round(ww))
     }
 
-    function tw(KK) {
-      const wK = Math.floor(KK / 1e3);
-      return wK < 60 ? {
+    function Yd(ww) {
+      return ww < 10 ? Math.round(10 * ww) / 10 : ww < 1e3 ? Math.round(ww) : 100 * Math.round(ww / 100)
+    }
+
+    function td(ww) {
+      const dw = Math.floor(ww / 1e3);
+      return dw < 60 ? {
         unit: "s",
-        count: wK
+        count: dw
       } : {
         unit: "min",
-        count: Math.floor(wK / 60)
+        count: Math.floor(dw / 60)
       }
     }
-    var Rw = iK(10354),
-      Pw = iK(1538);
+    var cd = xw(10181),
+      Md = xw(1619);
 
-    function uw(KK, wK) {
-      return (0, Vw.z)(Pw.g.get().getCurrentLanguageCode(), KK, wK)
+    function nd(ww, dw) {
+      return (0, Wd.D)(Md.f.get().getCurrentLanguageCode(), ww, dw)
     }
 
-    function Yw() {
-      return Pw.g.get().getCurrentLanguageCode() === Pw.c.ENGLISH ? Rw.p : new Map
+    function Vd() {
+      return Md.f.get().getCurrentLanguageCode() === Md.e.ENGLISH ? cd.p : new Map
     }
 
-    function qw(KK, wK) {
+    function Id(ww, dw) {
       let {
-        agoMs: iK
-      } = KK;
-      if (null === iK || iK < 1e3) return wK("codeEditorWhatRan:justNow");
+        agoMs: xw
+      } = ww;
+      if (null === xw || xw < 1e3) return dw("codeEditorWhatRan:justNow");
       const {
-        unit: pK,
-        count: aK
-      } = tw(iK);
-      return wK("s" === pK ? "codeEditorWhatRan:secondsAgo" : "codeEditorWhatRan:minutesAgo", {
-        count: String(aK)
+        unit: sw,
+        count: Kw
+      } = td(xw);
+      return dw("s" === sw ? "codeEditorWhatRan:secondsAgo" : "codeEditorWhatRan:minutesAgo", {
+        count: String(Kw)
       })
     }
 
-    function gw(KK, wK) {
+    function Nd(ww, dw) {
       let {
-        errors: iK
-      } = KK;
-      return 1 === iK ? wK("codeEditorConsole:activityErrorsOne") : wK("codeEditorConsole:activityErrors", {
-        count: String(iK)
+        errors: xw
+      } = ww;
+      return 1 === xw ? dw("codeEditorConsole:activityErrorsOne") : dw("codeEditorConsole:activityErrors", {
+        count: String(xw)
       })
     }
 
-    function Iw(KK, wK) {
+    function Pd(ww, dw) {
       let {
-        ms: iK
-      } = KK;
-      const pK = jw(iK);
-      return pK < 1e3 ? wK("codeEditorWhatRan:msTotal", {
-        ms: String(pK)
-      }) : wK("codeEditorWhatRan:secondsTotal", {
-        seconds: (pK / 1e3).toFixed(1)
+        ms: xw
+      } = ww;
+      const sw = Yd(xw);
+      return sw < 1e3 ? dw("codeEditorWhatRan:msTotal", {
+        ms: String(sw)
+      }) : dw("codeEditorWhatRan:secondsTotal", {
+        seconds: (sw / 1e3).toFixed(1)
       })
     }
 
-    function Lw(KK, wK) {
-      let iK;
-      return "waiting" === KK.state ? wK("codeEditorWhatRan:notYet") : (iK = "running" === KK.state ? wK("codeEditorWhatRan:running", {
-        count: String(sw(KK.perSecond))
-      }) : 1 === KK.runs ? wK("codeEditorWhatRan:ranOnce", {
-        ago: qw(KK, wK)
-      }) : wK("codeEditorWhatRan:ranTimes", {
-        count: String(KK.runs),
-        ago: qw(KK, wK)
-      }), iK = wK("codeEditorWhatRan:withTotal", {
-        label: iK,
-        total: Iw(KK, wK)
-      }), KK.errors > 0 ? wK("codeEditorWhatRan:withErrors", {
-        label: iK,
-        errors: gw(KK, wK)
-      }) : iK)
+    function yd(ww, dw) {
+      let xw;
+      return "waiting" === ww.state ? dw("codeEditorWhatRan:notYet") : (xw = "running" === ww.state ? dw("codeEditorWhatRan:running", {
+        count: String(Dd(ww.perSecond))
+      }) : 1 === ww.runs ? dw("codeEditorWhatRan:ranOnce", {
+        ago: Id(ww, dw)
+      }) : dw("codeEditorWhatRan:ranTimes", {
+        count: String(ww.runs),
+        ago: Id(ww, dw)
+      }), xw = dw("codeEditorWhatRan:withTotal", {
+        label: xw,
+        total: Pd(ww, dw)
+      }), ww.errors > 0 ? dw("codeEditorWhatRan:withErrors", {
+        label: xw,
+        errors: Nd(ww, dw)
+      }) : xw)
     }
 
-    function Hw(KK, wK, iK) {
-      const pK = iK.get(KK);
-      return void 0 === pK ? wK("codeEditorWhatRan:waitsForUnknown") : wK("codeEditorWhatRan:waitsFor", {
-        when: pK
+    function Ed(ww, dw, xw) {
+      const sw = xw.get(ww);
+      return void 0 === sw ? dw("codeEditorWhatRan:waitsForUnknown") : dw("codeEditorWhatRan:waitsFor", {
+        when: sw
       })
     }
-    const hw = 1e3,
-      Nw = 3e3,
-      bw = NK.E.define(),
-      Cw = NK.H.define({
+    const fd = 1e3,
+      Jd = 3e3,
+      pd = pw.B.define(),
+      Td = pw.F.define({
         create: () => null,
-        update(KK, wK) {
-          for (const iK of wK.effects) iK.is(bw) && (KK = iK.value);
-          return KK
+        update(ww, dw) {
+          for (const xw of dw.effects) xw.is(pd) && (ww = xw.value);
+          return ww
         }
       });
 
-    function Dw(KK) {
-      var wK;
-      return JSON.stringify(null !== (wK = null === KK || void 0 === KK ? void 0 : KK.map((KK => {
+    function Ud(ww) {
+      var dw;
+      return JSON.stringify(null !== (dw = null === ww || void 0 === ww ? void 0 : ww.map((ww => {
         let {
-          callback: wK,
-          state: iK,
-          runs: pK,
-          errors: aK,
-          ms: AK,
-          fresh: XK,
-          perSecond: VK,
-          agoMs: rK
-        } = KK;
-        return [wK, iK, pK, aK, jw(AK), XK, sw(VK), null === rK ? null : tw(rK)]
-      }))) && void 0 !== wK ? wK : null)
+          callback: dw,
+          state: xw,
+          runs: sw,
+          errors: Kw,
+          ms: ow,
+          fresh: vw,
+          perSecond: Ow,
+          agoMs: Ww
+        } = ww;
+        return [dw, xw, sw, Kw, Yd(ow), vw, Dd(Ow), null === Ww ? null : td(Ww)]
+      }))) && void 0 !== dw ? dw : null)
     }
 
-    function Jw(KK) {
-      var wK;
+    function Ad(ww) {
+      var dw;
       let {
-        source: iK,
-        now: pK
-      } = KK;
+        source: xw,
+        now: sw
+      } = ww;
       const {
-        activity: aK,
-        runs: AK
-      } = iK.getState();
-      return null === aK || "notStarted" === (null === (wK = (0, Qw.h)(AK)) || void 0 === wK ? void 0 : wK.verdict) ? null : function(KK, wK) {
-        const iK = Math.max(1, KK.windowMs / 1e3);
-        return KK.callbacks.filter((KK => {
+        activity: Kw,
+        runs: ow
+      } = xw.getState();
+      return null === Kw || "notStarted" === (null === (dw = (0, Cd.j)(ow)) || void 0 === dw ? void 0 : dw.verdict) ? null : function(ww, dw) {
+        const xw = Math.max(1, ww.windowMs / 1e3);
+        return ww.callbacks.filter((ww => {
           let {
-            callback: wK
-          } = KK;
-          return wK !== Uw.g
-        })).map((KK => {
+            callback: dw
+          } = ww;
+          return dw !== bd.k
+        })).map((ww => {
           let {
-            callback: pK,
-            runs: aK,
-            recentRuns: AK,
-            errors: XK,
-            ms: VK,
-            lastRanAt: rK
-          } = KK;
-          const QK = null === rK ? null : Math.max(0, wK - rK),
-            WK = AK / iK;
-          let UK = "waiting";
-          return null !== QK && (UK = WK > 1 ? "running" : "ran"), {
-            callback: pK,
-            state: UK,
-            runs: aK,
-            errors: XK,
-            ms: VK,
-            fresh: null !== QK && QK <= vw,
-            perSecond: WK,
-            agoMs: QK
+            callback: sw,
+            runs: Kw,
+            recentRuns: ow,
+            errors: vw,
+            ms: Ow,
+            lastRanAt: Ww
+          } = ww;
+          const Sw = null === Ww ? null : Math.max(0, dw - Ww),
+            Cw = ow / xw;
+          let Hw = "waiting";
+          return null !== Sw && (Hw = Cw > 1 ? "running" : "ran"), {
+            callback: sw,
+            state: Hw,
+            runs: Kw,
+            errors: vw,
+            ms: Ow,
+            fresh: null !== Sw && Sw <= md,
+            perSecond: Cw,
+            agoMs: Sw
           }
         }))
-      }(aK, pK())
+      }(Kw, sw())
     }
 
-    function Mw(KK) {
-      return bK.k.fromClass(class {
-        constructor(wK) {
-          this.view = wK, this.shown = void 0, this.clearedAt = null, this.unsubscribe = void 0, this.clock = void 0, this.shown = Dw(wK.state.field(Cw)), this.unsubscribe = KK.source.subscribe((() => {
+    function jd(ww) {
+      return Tw.j.fromClass(class {
+        constructor(dw) {
+          this.view = dw, this.shown = void 0, this.clearedAt = null, this.unsubscribe = void 0, this.clock = void 0, this.shown = Ud(dw.state.field(Td)), this.unsubscribe = ww.source.subscribe((() => {
             this.refresh()
           })), this.clock = window.setInterval((() => {
             this.refresh()
-          }), hw)
+          }), fd)
         }
         refresh() {
-          let wK = Jw(KK);
-          const iK = this.view.state.field(Cw);
-          null === wK && null !== iK ? (this.clearedAt ??= KK.now(), KK.now() - this.clearedAt < Nw && (wK = iK)) : this.clearedAt = null;
-          const pK = Dw(wK);
-          pK !== this.shown && (this.shown = pK, this.view.dispatch({
-            effects: bw.of(wK)
+          let dw = Ad(ww);
+          const xw = this.view.state.field(Td);
+          null === dw && null !== xw ? (this.clearedAt ??= ww.now(), ww.now() - this.clearedAt < Jd && (dw = xw)) : this.clearedAt = null;
+          const sw = Ud(dw);
+          sw !== this.shown && (this.shown = sw, this.view.dispatch({
+            effects: pd.of(dw)
           }))
         }
         destroy() {
@@ -540,129 +540,129 @@ export const modules = {
         }
       })
     }
-    class Ow extends bK.m {
-      constructor(KK, wK) {
-        super(), this.text = KK, this.className = wK
+    class hd extends Tw.n {
+      constructor(ww, dw) {
+        super(), this.text = ww, this.className = dw
       }
-      eq(KK) {
-        return KK.text === this.text && KK.className === this.className
+      eq(ww) {
+        return ww.text === this.text && ww.className === this.className
       }
       toDOM() {
-        const KK = document.createElement("span");
-        return KK.className = this.className, KK.textContent = this.text, KK
+        const ww = document.createElement("span");
+        return ww.className = this.className, ww.textContent = this.text, ww
       }
     }
-    class dw extends bK.m {
-      constructor(KK, wK) {
-        super(), this.title = KK, this.text = wK
+    class qd extends Tw.n {
+      constructor(ww, dw) {
+        super(), this.title = ww, this.text = dw
       }
-      eq(KK) {
-        return KK.title === this.title && KK.text === this.text
+      eq(ww) {
+        return ww.title === this.title && ww.text === this.text
       }
       toDOM() {
-        const KK = document.createElement("div");
-        KK.className = "WhatRanWaitingBox";
-        const wK = document.createElement("strong");
-        return wK.textContent = this.title, KK.append(wK, ` ${this.text}`), KK
+        const ww = document.createElement("div");
+        ww.className = "WhatRanWaitingBox";
+        const dw = document.createElement("strong");
+        return dw.textContent = this.title, ww.append(dw, ` ${this.text}`), ww
       }
     }
 
-    function fw(KK) {
+    function ud(ww) {
       let {
-        state: wK,
-        fresh: iK,
-        errors: pK
-      } = KK;
-      return `WhatRan-${wK}${iK?" WhatRanFresh":""}${pK>0?" WhatRanErrors":""}`
+        state: dw,
+        fresh: xw,
+        errors: sw
+      } = ww;
+      return `WhatRan-${dw}${xw?" WhatRanFresh":""}${sw>0?" WhatRanErrors":""}`
     }
 
-    function ew(KK, wK) {
+    function rd(ww, dw) {
       let {
-        translate: iK,
-        plainWords: pK
-      } = wK;
-      const aK = KK.field(Cw);
-      if (null === aK) return bK.b.none;
-      const AK = new Map(aK.map((KK => [KK.callback, KK]))),
-        XK = (wK, iK) => KK.sliceDoc(wK, iK),
-        VK = pK(),
-        rK = [];
+        translate: xw,
+        plainWords: sw
+      } = dw;
+      const Kw = ww.field(Td);
+      if (null === Kw) return Tw.d.none;
+      const ow = new Map(Kw.map((ww => [ww.callback, ww]))),
+        vw = (dw, xw) => ww.sliceDoc(dw, xw),
+        Ow = sw(),
+        Ww = [];
       for (const {
-          callback: QK,
-          from: WK,
-          to: UK
+          callback: Sw,
+          from: Cw,
+          to: Hw
         }
         of
-        function(KK, wK, iK) {
-          const pK = new Map;
-          for (let aK = KK.topNode.firstChild; null !== aK; aK = aK.nextSibling)
-            for (const KK of Ww(aK, wK)) {
-              const AK = wK(KK.from, KK.to);
-              iK.has(AK) && (pK.delete(AK), pK.set(AK, {
-                callback: AK,
-                from: aK.from,
-                to: aK.to
+        function(ww, dw, xw) {
+          const sw = new Map;
+          for (let Kw = ww.topNode.firstChild; null !== Kw; Kw = Kw.nextSibling)
+            for (const ww of Hd(Kw, dw)) {
+              const ow = dw(ww.from, ww.to);
+              xw.has(ow) && (sw.delete(ow), sw.set(ow, {
+                callback: ow,
+                from: Kw.from,
+                to: Kw.to
               }))
             }
-          return [...pK.values()]
-        }((0, oK.db)(KK), XK, new Set(AK.keys()))) {
-        const wK = AK.get(QK),
-          pK = fw(wK),
-          aK = bK.b.line({
-            class: `WhatRanLine ${pK}`
+          return [...sw.values()]
+        }((0, rw.kb)(ww), vw, new Set(ow.keys()))) {
+        const dw = ow.get(Sw),
+          sw = ud(dw),
+          Kw = Tw.d.line({
+            class: `WhatRanLine ${sw}`
           }),
-          XK = KK.doc.lineAt(WK),
-          vK = KK.doc.lineAt(UK);
-        for (let iK = XK.number; iK <= vK.number; iK++) rK.push(aK.range(KK.doc.line(iK).from));
-        const sK = new Ow(Lw(wK, iK), `WhatRanLabel ${pK}`);
-        if (rK.push(bK.b.widget({
-            widget: sK,
+          vw = ww.doc.lineAt(Cw),
+          bw = ww.doc.lineAt(Hw);
+        for (let xw = vw.number; xw <= bw.number; xw++) Ww.push(Kw.range(ww.doc.line(xw).from));
+        const mw = new hd(yd(dw, xw), `WhatRanLabel ${sw}`);
+        if (Ww.push(Tw.d.widget({
+            widget: mw,
             side: 1
-          }).range(XK.to)), "waiting" === wK.state) {
-          const KK = new dw(iK("codeEditorWhatRan:waitingTitle"), Hw(QK, iK, VK));
-          rK.push(bK.b.widget({
-            widget: KK,
+          }).range(vw.to)), "waiting" === dw.state) {
+          const ww = new qd(xw("codeEditorWhatRan:waitingTitle"), Ed(Sw, xw, Ow));
+          Ww.push(Tw.d.widget({
+            widget: ww,
             block: !0,
             side: 2
-          }).range(XK.to))
+          }).range(vw.to))
         }
       }
-      return bK.b.set(rK, !0)
+      return Tw.d.set(Ww, !0)
     }
 
-    function ow(KK) {
-      return NK.H.define({
-        create: wK => ew(wK, KK),
-        update: (wK, iK) => iK.state.field(Cw) !== iK.startState.field(Cw, !1) || iK.docChanged || (0, oK.db)(iK.state) !== (0, oK.db)(iK.startState) ? ew(iK.state, KK) : wK,
-        provide: KK => bK.h.Yw.from(KK)
+    function ld(ww) {
+      return pw.F.define({
+        create: dw => rd(dw, ww),
+        update: (dw, xw) => xw.state.field(Td) !== xw.startState.field(Td, !1) || xw.docChanged || (0, rw.kb)(xw.state) !== (0, rw.kb)(xw.startState) ? rd(xw.state, ww) : dw,
+        provide: ww => Tw.g.Nd.from(ww)
       })
     }
-    var Fw = iK(55319);
-    const Zw = "#e45649",
-      xw = "#383a42",
-      yw = "#696c77",
-      zw = "#986801",
-      Sw = "#e5e5e6",
-      mw = "#fafafa",
-      Tw = "#eaeaeb",
-      Gw = "#526fff",
-      Ew = bK.h.theme({
+    var kd = xw(55160);
+    const Qd = "#e45649",
+      Rd = "#383a42",
+      zd = "#696c77",
+      ed = "#986801",
+      Gd = "#e5e5e6",
+      Fd = "#fafafa",
+      Zd = "#eaeaeb",
+      Xd = "#526fff",
+      Bd = Tw.g.theme({
         "&": {
-          color: xw,
-          backgroundColor: mw
+          color: Rd,
+          backgroundColor: Fd
         },
         ".cm-content": {
-          caretColor: Gw
+          caretColor: Xd
         },
         ".cm-cursor, .cm-dropCursor": {
-          borderLeftColor: Gw
+          borderLeftColor: Xd
         },
         "&.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground, .cm-selectionBackground, .cm-content ::selection": {
           backgroundColor: "#d7d8de"
         },
         ".cm-panels": {
           backgroundColor: "#f0f0f1",
-          color: xw
+          color: Rd
         },
         ".cm-panels.cm-panels-top": {
           borderBottom: "2px solid #d4d4d6"
@@ -687,12 +687,12 @@ export const modules = {
           backgroundColor: "#4078f233"
         },
         ".cm-gutters": {
-          backgroundColor: mw,
-          color: yw,
+          backgroundColor: Fd,
+          color: zd,
           border: "none"
         },
         ".cm-activeLineGutter": {
-          backgroundColor: Sw
+          backgroundColor: Gd
         },
         ".cm-foldPlaceholder": {
           backgroundColor: "transparent",
@@ -701,88 +701,88 @@ export const modules = {
         },
         ".cm-tooltip": {
           border: "none",
-          backgroundColor: Tw
+          backgroundColor: Zd
         },
         ".cm-tooltip .cm-tooltip-arrow:before": {
           borderTopColor: "transparent",
           borderBottomColor: "transparent"
         },
         ".cm-tooltip .cm-tooltip-arrow:after": {
-          borderTopColor: Tw,
-          borderBottomColor: Tw
+          borderTopColor: Zd,
+          borderBottomColor: Zd
         },
         ".cm-tooltip-autocomplete": {
           "& > ul > li[aria-selected]": {
-            backgroundColor: Sw,
-            color: xw
+            backgroundColor: Gd,
+            color: Rd
           }
         }
       }, {
         dark: !1
       }),
-      kw = oK.d.define([{
-        tag: Fw.l.keyword,
+      Ld = rw.e.define([{
+        tag: kd.l.keyword,
         color: "#a626a4"
       }, {
-        tag: [Fw.l.name, Fw.l.deleted, Fw.l.character, Fw.l.propertyName, Fw.l.macroName],
-        color: Zw
+        tag: [kd.l.name, kd.l.deleted, kd.l.character, kd.l.propertyName, kd.l.macroName],
+        color: Qd
       }, {
-        tag: [Fw.l.function(Fw.l.variableName), Fw.l.labelName],
+        tag: [kd.l.function(kd.l.variableName), kd.l.labelName],
         color: "#4078f2"
       }, {
-        tag: [Fw.l.color, Fw.l.constant(Fw.l.name), Fw.l.standard(Fw.l.name)],
-        color: zw
+        tag: [kd.l.color, kd.l.constant(kd.l.name), kd.l.standard(kd.l.name)],
+        color: ed
       }, {
-        tag: [Fw.l.definition(Fw.l.name), Fw.l.separator],
-        color: xw
+        tag: [kd.l.definition(kd.l.name), kd.l.separator],
+        color: Rd
       }, {
-        tag: [Fw.l.typeName, Fw.l.className, Fw.l.number, Fw.l.changed, Fw.l.annotation, Fw.l.modifier, Fw.l.self, Fw.l.namespace],
+        tag: [kd.l.typeName, kd.l.className, kd.l.number, kd.l.changed, kd.l.annotation, kd.l.modifier, kd.l.self, kd.l.namespace],
         color: "#c18401"
       }, {
-        tag: [Fw.l.operator, Fw.l.operatorKeyword, Fw.l.url, Fw.l.escape, Fw.l.regexp, Fw.l.link, Fw.l.special(Fw.l.string)],
+        tag: [kd.l.operator, kd.l.operatorKeyword, kd.l.url, kd.l.escape, kd.l.regexp, kd.l.link, kd.l.special(kd.l.string)],
         color: "#0184bc"
       }, {
-        tag: [Fw.l.meta, Fw.l.comment],
-        color: yw
+        tag: [kd.l.meta, kd.l.comment],
+        color: zd
       }, {
-        tag: Fw.l.strong,
+        tag: kd.l.strong,
         fontWeight: "bold"
       }, {
-        tag: Fw.l.emphasis,
+        tag: kd.l.emphasis,
         fontStyle: "italic"
       }, {
-        tag: Fw.l.strikethrough,
+        tag: kd.l.strikethrough,
         textDecoration: "line-through"
       }, {
-        tag: Fw.l.link,
-        color: yw,
+        tag: kd.l.link,
+        color: zd,
         textDecoration: "underline"
       }, {
-        tag: Fw.l.heading,
+        tag: kd.l.heading,
         fontWeight: "bold",
-        color: Zw
+        color: Qd
       }, {
-        tag: [Fw.l.atom, Fw.l.bool, Fw.l.special(Fw.l.variableName)],
-        color: zw
+        tag: [kd.l.atom, kd.l.bool, kd.l.special(kd.l.variableName)],
+        color: ed
       }, {
-        tag: [Fw.l.processingInstruction, Fw.l.string, Fw.l.inserted],
+        tag: [kd.l.processingInstruction, kd.l.string, kd.l.inserted],
         color: "#50a14f"
       }, {
-        tag: Fw.l.invalid,
+        tag: kd.l.invalid,
         color: "#000000"
       }]),
-      lw = [Ew, (0, oK.$)(kw)];
-    var nw = iK(43062),
-      Bw = iK(55450);
-    const Ki = AK.d.define(),
-      wi = AK.e.define({
+      gd = [Bd, (0, rw.gb)(Ld)];
+    var wx = xw(43115),
+      dx = xw(55297);
+    const xx = ow.h.define(),
+      sx = ow.i.define({
         create: () => !1,
-        update(KK, wK) {
-          for (const iK of wK.effects) iK.is(Ki) && (KK = iK.value);
-          return KK
+        update(ww, dw) {
+          for (const xw of dw.effects) xw.is(xx) && (ww = xw.value);
+          return ww
         }
       }),
-      ii = [{
+      Kx = [{
         action: "explain",
         label: "Explain this"
       }, {
@@ -793,661 +793,661 @@ export const modules = {
         label: "Change this\u2026"
       }];
 
-    function ai(KK, wK) {
-      return [wi, AK.f.fromClass(class {
-        constructor(KK) {
-          this.view = KK, this.onDown = KK => {
-            const wK = KK.target instanceof Element && null !== KK.target.closest(".cm-tooltip");
-            0 !== KK.button || wK || this.view.state.field(wi) || this.view.dispatch({
-              effects: Ki.of(!0)
+    function ox(ww, dw) {
+      return [sx, ow.l.fromClass(class {
+        constructor(ww) {
+          this.view = ww, this.onDown = ww => {
+            const dw = ww.target instanceof Element && null !== ww.target.closest(".cm-tooltip");
+            0 !== ww.button || dw || this.view.state.field(sx) || this.view.dispatch({
+              effects: xx.of(!0)
             })
           }, this.onUp = () => {
-            this.view.state.field(wi) && this.view.dispatch({
-              effects: Ki.of(!1)
+            this.view.state.field(sx) && this.view.dispatch({
+              effects: xx.of(!1)
             })
-          }, KK.dom.addEventListener("mousedown", this.onDown), document.addEventListener("mouseup", this.onUp), window.addEventListener("blur", this.onUp)
+          }, ww.dom.addEventListener("mousedown", this.onDown), document.addEventListener("mouseup", this.onUp), window.addEventListener("blur", this.onUp)
         }
         destroy() {
           this.view.dom.removeEventListener("mousedown", this.onDown), document.removeEventListener("mouseup", this.onUp), window.removeEventListener("blur", this.onUp)
         }
-      }), AK.o.compute(["selection", wi], (iK => function(KK, wK, iK) {
-        const pK = KK.selection.main;
-        return pK.empty || KK.field(wi) || KK.sliceDoc(pK.from, pK.to).trim().length < 2 ? null : {
-          pos: pK.from,
+      }), ow.s.compute(["selection", sx], (xw => function(ww, dw, xw) {
+        const sw = ww.selection.main;
+        return sw.empty || ww.field(sx) || ww.sliceDoc(sw.from, sw.to).trim().length < 2 ? null : {
+          pos: sw.from,
           above: !0,
-          create: KK => {
-            const pK = document.createElement("div");
-            pK.className = "CodeSelectionActions", pK.setAttribute("role", "toolbar"), pK.setAttribute("aria-label", "AI Helper: picked code");
+          create: ww => {
+            const sw = document.createElement("div");
+            sw.className = "CodeSelectionActions", sw.setAttribute("role", "toolbar"), sw.setAttribute("aria-label", "AI Helper: picked code");
             for (const {
-                action: aK,
-                label: AK
+                action: Kw,
+                label: ow
               }
-              of ii) {
-              if (!iK && "explain" !== aK) continue;
-              const XK = document.createElement("button");
-              XK.type = "button", XK.textContent = AK, "change" !== aK && (XK.title = Bw.b, XK.dataset.asksAi = "true"), XK.addEventListener("mousedown", (KK => {
-                KK.preventDefault()
-              })), XK.addEventListener("click", (() => {
-                const iK = KK.state.selection.main;
-                if (iK.empty) return;
-                const pK = {
-                  action: aK,
-                  path: wK,
-                  fromLine: KK.state.doc.lineAt(iK.from).number,
-                  toLine: KK.state.doc.lineAt(iK.to > iK.from && KK.state.doc.lineAt(iK.to).from === iK.to ? iK.to - 1 : iK.to).number,
-                  text: KK.state.sliceDoc(iK.from, iK.to)
+              of Kx) {
+              if (!xw && "explain" !== Kw) continue;
+              const vw = document.createElement("button");
+              vw.type = "button", vw.textContent = ow, "change" !== Kw && (vw.title = dx.c, vw.dataset.asksAi = "true"), vw.addEventListener("mousedown", (ww => {
+                ww.preventDefault()
+              })), vw.addEventListener("click", (() => {
+                const xw = ww.state.selection.main;
+                if (xw.empty) return;
+                const sw = {
+                  action: Kw,
+                  path: dw,
+                  fromLine: ww.state.doc.lineAt(xw.from).number,
+                  toLine: ww.state.doc.lineAt(xw.to > xw.from && ww.state.doc.lineAt(xw.to).from === xw.to ? xw.to - 1 : xw.to).number,
+                  text: ww.state.sliceDoc(xw.from, xw.to)
                 };
-                JK.m.OU("WorldCodeAiSelection", pK), KK.dispatch({
+                aw.m.Mb("WorldCodeAiSelection", sw), ww.dispatch({
                   selection: {
-                    anchor: iK.to
+                    anchor: xw.to
                   }
                 })
-              })), pK.appendChild(XK)
+              })), sw.appendChild(vw)
             }
             return {
-              dom: pK
+              dom: sw
             }
           }
         }
-      }(iK, KK, wK)))]
+      }(xw, ww, dw)))]
     }
-    var Ai = iK(43036);
-    const Xi = /(?:api|console)\s*\.\s*log\s*\(\s*/y,
-      Vi = {
+    var vx = xw(43088);
+    const Ox = /(?:api|console)\s*\.\s*log\s*\(\s*/y,
+      Wx = {
         n: "\n",
         t: "\t",
         r: "\r"
       };
 
-    function ri(KK, wK) {
-      const iK = KK[wK];
-      let pK = "",
-        aK = !1,
-        AK = wK + 1;
-      for (; AK < KK.length && KK[AK] !== iK && ("`" === iK || "\n" !== KK[AK]);)
-        if ("\\" !== KK[AK]) "`" === iK && "$" === KK[AK] && "{" === KK[AK + 1] && (aK = !0), aK || (pK += KK[AK]), AK++;
+    function Sx(ww, dw) {
+      const xw = ww[dw];
+      let sw = "",
+        Kw = !1,
+        ow = dw + 1;
+      for (; ow < ww.length && ww[ow] !== xw && ("`" === xw || "\n" !== ww[ow]);)
+        if ("\\" !== ww[ow]) "`" === xw && "$" === ww[ow] && "{" === ww[ow + 1] && (Kw = !0), Kw || (sw += ww[ow]), ow++;
         else {
-          var XK;
-          const wK = null !== (XK = KK[AK + 1]) && void 0 !== XK ? XK : "";
-          var VK;
-          aK || (pK += null !== (VK = Vi[wK]) && void 0 !== VK ? VK : wK), AK += 2
+          var vw;
+          const dw = null !== (vw = ww[ow + 1]) && void 0 !== vw ? vw : "";
+          var Ow;
+          Kw || (sw += null !== (Ow = Wx[dw]) && void 0 !== Ow ? Ow : dw), ow += 2
         } return {
-        end: AK + 1,
-        text: pK,
-        dynamic: aK
+        end: ow + 1,
+        text: sw,
+        dynamic: Kw
       }
     }
 
-    function Qi(KK) {
-      const wK = [],
-        iK = new Map,
-        pK = [];
-      let aK = 1,
-        AK = 0;
-      for (; AK < KK.length;) {
-        const VK = KK[AK];
-        if ("\n" === VK) aK++, AK++;
-        else if ("/" === VK && "/" === KK[AK + 1]) AK = KK.indexOf("\n", AK), AK = -1 === AK ? KK.length : AK;
-        else if ("/" === VK && "*" === KK[AK + 1]) {
-          const wK = KK.indexOf("*/", AK + 2),
-            iK = -1 === wK ? KK.length : wK + 2;
-          aK += KK.slice(AK, iK).split("\n").length - 1, AK = iK
-        } else if ("'" === VK || '"' === VK || "`" === VK) {
+    function Cx(ww) {
+      const dw = [],
+        xw = new Map,
+        sw = [];
+      let Kw = 1,
+        ow = 0;
+      for (; ow < ww.length;) {
+        const Ow = ww[ow];
+        if ("\n" === Ow) Kw++, ow++;
+        else if ("/" === Ow && "/" === ww[ow + 1]) ow = ww.indexOf("\n", ow), ow = -1 === ow ? ww.length : ow;
+        else if ("/" === Ow && "*" === ww[ow + 1]) {
+          const dw = ww.indexOf("*/", ow + 2),
+            xw = -1 === dw ? ww.length : dw + 2;
+          Kw += ww.slice(ow, xw).split("\n").length - 1, ow = xw
+        } else if ("'" === Ow || '"' === Ow || "`" === Ow) {
           const {
-            end: wK
-          } = ri(KK, AK);
-          aK += KK.slice(AK, wK).split("\n").length - 1, AK = wK
-        } else if ("{" === VK) pK.push(AK++);
-        else if ("}" === VK) {
-          const KK = pK.pop();
-          void 0 !== KK && iK.set(KK, AK), AK++
+            end: dw
+          } = Sx(ww, ow);
+          Kw += ww.slice(ow, dw).split("\n").length - 1, ow = dw
+        } else if ("{" === Ow) sw.push(ow++);
+        else if ("}" === Ow) {
+          const ww = sw.pop();
+          void 0 !== ww && xw.set(ww, ow), ow++
         } else {
-          var XK;
-          Xi.lastIndex = AK;
-          if (!(/[\w$.]/.test(null !== (XK = KK[AK - 1]) && void 0 !== XK ? XK : "") ? null : Xi.exec(KK))) {
-            AK++;
+          var vw;
+          Ox.lastIndex = ow;
+          if (!(/[\w$.]/.test(null !== (vw = ww[ow - 1]) && void 0 !== vw ? vw : "") ? null : Ox.exec(ww))) {
+            ow++;
             continue
           }
-          const iK = Xi.lastIndex,
-            pK = KK[iK],
-            VK = "'" === pK || '"' === pK || "`" === pK ? ri(KK, iK).text : "";
-          wK.push({
-            pos: AK,
-            line: aK,
-            literal: "" === VK ? null : VK
-          }), AK = iK
+          const xw = Ox.lastIndex,
+            sw = ww[xw],
+            Ow = "'" === sw || '"' === sw || "`" === sw ? Sx(ww, xw).text : "";
+          dw.push({
+            pos: ow,
+            line: Kw,
+            literal: "" === Ow ? null : Ow
+          }), ow = xw
         }
       }
       return {
-        code: KK,
-        logCalls: wK,
-        closingBrace: iK
+        code: ww,
+        logCalls: dw,
+        closingBrace: xw
       }
     }
 
-    function Wi(KK, wK) {
-      const iK = new RegExp(`^[ \\t]*(?:export[ \\t]+)?(?:(?:const|let|var|function)[ \\t]+|globalThis[ \\t]*\\.[ \\t]*)?${pK=wK,pK.replace(/[$.*+?^()[\]{}|\\]/g,"\\$&")}[ \\t]*(?:=(?!=)|\\()`, "gm");
-      var pK;
-      const aK = [...KK.matchAll(iK)];
-      if (1 !== aK.length) return;
+    function Hx(ww, dw) {
+      const xw = new RegExp(`^[ \\t]*(?:export[ \\t]+)?(?:(?:const|let|var|function)[ \\t]+|globalThis[ \\t]*\\.[ \\t]*)?${sw=dw,sw.replace(/[$.*+?^()[\]{}|\\]/g,"\\$&")}[ \\t]*(?:=(?!=)|\\()`, "gm");
+      var sw;
+      const Kw = [...ww.matchAll(xw)];
+      if (1 !== Kw.length) return;
       const {
-        index: AK
-      } = aK[0];
+        index: ow
+      } = Kw[0];
       return {
-        line: KK.slice(0, AK).split("\n").length,
-        index: AK,
-        end: AK + aK[0][0].length
+        line: ww.slice(0, ow).split("\n").length,
+        index: ow,
+        end: ow + Kw[0][0].length
       }
     }
 
-    function Ui(KK, wK) {
-      var iK;
-      return null === (iK = Wi(KK, wK)) || void 0 === iK ? void 0 : iK.line
+    function bx(ww, dw) {
+      var xw;
+      return null === (xw = Hx(ww, dw)) || void 0 === xw ? void 0 : xw.line
     }
 
-    function vi(KK, wK) {
-      const iK = Wi(KK.code, wK);
-      if (!iK) return;
-      const pK = KK.code.indexOf("\n", KK.code.indexOf("\n", iK.end) + 1),
-        aK = -1 === pK ? KK.code.length : pK;
-      for (const [AK, XK] of KK.closingBrace)
-        if (AK >= iK.end && AK < aK) return {
-          from: AK,
-          to: XK
+    function mx(ww, dw) {
+      const xw = Hx(ww.code, dw);
+      if (!xw) return;
+      const sw = ww.code.indexOf("\n", ww.code.indexOf("\n", xw.end) + 1),
+        Kw = -1 === sw ? ww.code.length : sw;
+      for (const [ow, vw] of ww.closingBrace)
+        if (ow >= xw.end && ow < Kw) return {
+          from: ow,
+          to: vw
         }
     }
 
-    function si(KK, wK, iK, pK) {
-      const aK = new Map;
-      for (const XK of new Set([...pK, iK])) {
-        const wK = vi(KK, XK);
-        wK && aK.set(XK, wK)
+    function Dx(ww, dw, xw, sw) {
+      const Kw = new Map;
+      for (const vw of new Set([...sw, xw])) {
+        const dw = mx(ww, vw);
+        dw && Kw.set(vw, dw)
       }
-      if (iK !== Uw.g && !aK.has(iK)) return;
-      const AK = KK.logCalls.filter((KK => {
-        if (null !== KK.literal && !wK.startsWith(`"${KK.literal}`)) return !1;
-        for (const [wK, pK] of aK)
-          if (wK !== iK && KK.pos > pK.from && KK.pos < pK.to) return !1;
+      if (xw !== bd.k && !Kw.has(xw)) return;
+      const ow = ww.logCalls.filter((ww => {
+        if (null !== ww.literal && !dw.startsWith(`"${ww.literal}`)) return !1;
+        for (const [dw, sw] of Kw)
+          if (dw !== xw && ww.pos > sw.from && ww.pos < sw.to) return !1;
         return !0
       }));
-      return 1 === AK.length ? AK[0].line : void 0
+      return 1 === ow.length ? ow[0].line : void 0
     }
 
-    function ji(KK) {
-      var wK;
-      const iK = KK.runs.at(-1);
-      return "pending" === (null === iK || void 0 === iK ? void 0 : iK.verdict) ? null : null !== (wK = null === iK || void 0 === iK ? void 0 : iK.id) && void 0 !== wK ? wK : 0
+    function Yx(ww) {
+      var dw;
+      const xw = ww.runs.at(-1);
+      return "pending" === (null === xw || void 0 === xw ? void 0 : xw.verdict) ? null : null !== (dw = null === xw || void 0 === xw ? void 0 : xw.id) && void 0 !== dw ? dw : 0
     }
 
-    function ti(KK, wK) {
-      return "notStarted" === KK.kind || "notStarted" !== (null === wK || void 0 === wK ? void 0 : wK.verdict) && ("error" === KK.kind || "log" === KK.kind)
+    function tx(ww, dw) {
+      return "notStarted" === ww.kind || "notStarted" !== (null === dw || void 0 === dw ? void 0 : dw.verdict) && ("error" === ww.kind || "log" === ww.kind)
     }
 
-    function Ri(KK, wK, iK) {
-      const pK = (0, Uw.o)(KK.kind);
+    function cx(ww, dw, xw) {
+      const sw = (0, bd.o)(ww.kind);
       return {
-        line: wK,
-        kind: pK ? "error" : "log",
-        anchor: iK,
-        ...void 0 !== KK.callback ? {
-          callback: KK.callback
+        line: dw,
+        kind: sw ? "error" : "log",
+        anchor: xw,
+        ...void 0 !== ww.callback ? {
+          callback: ww.callback
         } : {},
-        text: pK ? (0, Ai.e)(KK.text).text : KK.text,
-        raw: KK.text,
-        count: KK.count,
-        lastAt: KK.lastAt,
-        emptyValue: pK && /\b(?:undefined|null)\b/.test(KK.text),
-        entryIds: [KK.id]
+        text: sw ? (0, vx.e)(ww.text).text : ww.text,
+        raw: ww.text,
+        count: ww.count,
+        lastAt: ww.lastAt,
+        emptyValue: sw && /\b(?:undefined|null)\b/.test(ww.text),
+        entryIds: [ww.id]
       }
     }
 
-    function ci(KK) {
-      return ("error" === KK.kind ? 2 : 0) + ("line" === KK.anchor ? 1 : 0)
+    function Mx(ww) {
+      return ("error" === ww.kind ? 2 : 0) + ("line" === ww.anchor ? 1 : 0)
     }
 
-    function Pi(KK, wK, iK, pK) {
-      var aK;
-      const AK = KK.runs.at(-1),
-        XK = null !== (aK = null === AK || void 0 === AK ? void 0 : AK.callbacks) && void 0 !== aK ? aK : [],
-        VK = new Map,
-        rK = KK => {
-          const wK = VK.get(KK.line);
-          VK.set(KK.line, wK ? function(KK, wK) {
-            const [iK, pK] = ci(wK) > ci(KK) || ci(wK) === ci(KK) && wK.lastAt >= KK.lastAt ? [wK, KK] : [KK, wK];
+    function nx(ww, dw, xw, sw) {
+      var Kw;
+      const ow = ww.runs.at(-1),
+        vw = null !== (Kw = null === ow || void 0 === ow ? void 0 : ow.callbacks) && void 0 !== Kw ? Kw : [],
+        Ow = new Map,
+        Ww = ww => {
+          const dw = Ow.get(ww.line);
+          Ow.set(ww.line, dw ? function(ww, dw) {
+            const [xw, sw] = Mx(dw) > Mx(ww) || Mx(dw) === Mx(ww) && dw.lastAt >= ww.lastAt ? [dw, ww] : [ww, dw];
             return {
-              ...iK,
-              count: iK.kind === pK.kind ? iK.count + pK.count : iK.count,
-              lastAt: Math.max(iK.lastAt, pK.lastAt),
-              entryIds: [...iK.entryIds, ...pK.entryIds]
+              ...xw,
+              count: xw.kind === sw.kind ? xw.count + sw.count : xw.count,
+              lastAt: Math.max(xw.lastAt, sw.lastAt),
+              entryIds: [...xw.entryIds, ...sw.entryIds]
             }
-          }(wK, KK) : KK)
+          }(dw, ww) : ww)
         };
-      let QK;
-      for (const WK of function(KK) {
-          const wK = ji(KK);
-          return KK.entries.filter((KK => KK.runId === wK))
-        }(KK)) {
-        if (!ti(WK, AK) || !((0, Uw.o)(WK.kind) ? pK.errors : pK.logs)) continue;
-        if (WK.location) {
-          WK.location.path === wK && rK(Ri(WK, WK.location.line, "line"));
+      let Sw;
+      for (const Cw of function(ww) {
+          const dw = Yx(ww);
+          return ww.entries.filter((ww => ww.runId === dw))
+        }(ww)) {
+        if (!tx(Cw, ow) || !((0, bd.o)(Cw.kind) ? sw.errors : sw.logs)) continue;
+        if (Cw.location) {
+          Cw.location.path === dw && Ww(cx(Cw, Cw.location.line, "line"));
           continue
         }
-        const KK = WK.codeBlock && wK === nw.e ? Uw.g : WK.callback;
-        if (void 0 === KK) continue;
-        if ("log" === WK.kind) {
-          QK ??= Qi(iK);
-          const wK = si(QK, WK.text, KK, XK);
-          void 0 !== wK && rK(Ri(WK, wK, "line"));
+        const ww = Cw.codeBlock && dw === wx.e ? bd.k : Cw.callback;
+        if (void 0 === ww) continue;
+        if ("log" === Cw.kind) {
+          Sw ??= Cx(xw);
+          const dw = Dx(Sw, Cw.text, ww, vw);
+          void 0 !== dw && Ww(cx(Cw, dw, "line"));
           continue
         }
-        const aK = KK === Uw.g ? void 0 : Ui(iK, KK);
-        void 0 !== aK && rK(Ri(WK, aK, "callback"))
+        const Kw = ww === bd.k ? void 0 : bx(xw, ww);
+        void 0 !== Kw && Ww(cx(Cw, Kw, "callback"))
       }
-      return [...VK.values()].sort(((KK, wK) => KK.line - wK.line))
+      return [...Ow.values()].sort(((ww, dw) => ww.line - dw.line))
     }
 
-    function ui(KK, wK) {
-      return (0, Vw.z)(Pw.g.get().getCurrentLanguageCode(), `codeEditorConsoleNotes:${KK}`, wK)
+    function Vx(ww, dw) {
+      return (0, Wd.D)(Md.f.get().getCurrentLanguageCode(), `codeEditorConsoleNotes:${ww}`, dw)
     }
 
-    function Yi(KK, wK, iK) {
-      const pK = document.createElement(KK);
-      return pK.className = wK, iK.appendChild(pK), pK
+    function Ix(ww, dw, xw) {
+      const sw = document.createElement(ww);
+      return sw.className = dw, xw.appendChild(sw), sw
     }
-    class qi {
-      constructor(KK) {
+    class Nx {
+      constructor(ww) {
         this.dom = document.createElement("div"), this.title = void 0, this.value = void 0, this.count = void 0, this.where = void 0, this.stale = void 0, this.raw = void 0, this.rawText = void 0, this.dom.className = "cm-codeNotePopover", this.dom.setAttribute("role", "dialog");
-        const wK = Yi("div", "cm-codeNotePopoverHeader", this.dom);
-        this.title = Yi("strong", "cm-codeNotePopoverTitle", wK);
-        const iK = Yi("button", "cm-codeNotePopoverClose", wK);
-        iK.type = "button", iK.textContent = "\xd7", iK.setAttribute("aria-label", ui("close")), iK.addEventListener("mousedown", (KK => {
-          KK.preventDefault()
-        })), iK.addEventListener("click", KK), this.value = Yi("pre", "cm-codeNotePopoverValue", this.dom), this.count = Yi("div", "cm-codeNotePopoverCount", this.dom), this.where = Yi("div", "cm-codeNotePopoverWhere", this.dom), this.stale = Yi("div", "cm-codeNotePopoverStale", this.dom), this.stale.textContent = ui("stale"), this.raw = Yi("details", "cm-codeNotePopoverRaw", this.dom), Yi("summary", "", this.raw).textContent = ui("raw"), this.rawText = Yi("pre", "", this.raw)
+        const dw = Ix("div", "cm-codeNotePopoverHeader", this.dom);
+        this.title = Ix("strong", "cm-codeNotePopoverTitle", dw);
+        const xw = Ix("button", "cm-codeNotePopoverClose", dw);
+        xw.type = "button", xw.textContent = "\xd7", xw.setAttribute("aria-label", Vx("close")), xw.addEventListener("mousedown", (ww => {
+          ww.preventDefault()
+        })), xw.addEventListener("click", ww), this.value = Ix("pre", "cm-codeNotePopoverValue", this.dom), this.count = Ix("div", "cm-codeNotePopoverCount", this.dom), this.where = Ix("div", "cm-codeNotePopoverWhere", this.dom), this.stale = Ix("div", "cm-codeNotePopoverStale", this.dom), this.stale.textContent = Vx("stale"), this.raw = Ix("details", "cm-codeNotePopoverRaw", this.dom), Ix("summary", "", this.raw).textContent = Vx("raw"), this.rawText = Ix("pre", "", this.raw)
       }
-      show(KK) {
-        var wK;
-        const iK = "error" === KK.kind;
-        this.dom.classList.toggle("cm-codeNotePopoverError", iK), this.title.textContent = iK ? KK.text : ui("logTitle"), this.value.hidden = iK, this.value.textContent = iK ? "" : KK.text, this.count.hidden = KK.count < 2, this.count.textContent = ui(iK ? "happened" : "printed", {
-          count: String(KK.count)
-        }), this.where.textContent = ui(function(KK) {
-          return "log" === KK.kind ? "whereLog" : "callback" === KK.anchor ? "whereCallback" : KK.emptyValue ? "whereEmpty" : "whereLine"
-        }(KK), {
-          callback: null !== (wK = KK.callback) && void 0 !== wK ? wK : ""
-        }), this.stale.hidden = !KK.stale, this.raw.hidden = !iK || KK.raw === KK.text, this.rawText.textContent = KK.raw
+      show(ww) {
+        var dw;
+        const xw = "error" === ww.kind;
+        this.dom.classList.toggle("cm-codeNotePopoverError", xw), this.title.textContent = xw ? ww.text : Vx("logTitle"), this.value.hidden = xw, this.value.textContent = xw ? "" : ww.text, this.count.hidden = ww.count < 2, this.count.textContent = Vx(xw ? "happened" : "printed", {
+          count: String(ww.count)
+        }), this.where.textContent = Vx(function(ww) {
+          return "log" === ww.kind ? "whereLog" : "callback" === ww.anchor ? "whereCallback" : ww.emptyValue ? "whereEmpty" : "whereLine"
+        }(ww), {
+          callback: null !== (dw = ww.callback) && void 0 !== dw ? dw : ""
+        }), this.stale.hidden = !ww.stale, this.raw.hidden = !xw || ww.raw === ww.text, this.rawText.textContent = ww.raw
       }
     }
-    const gi = 3,
-      Ii = 250,
-      Li = new WeakMap,
-      Hi = NK.E.define(),
-      Ni = NK.E.define();
+    const Px = 3,
+      yx = 250,
+      Ex = new WeakMap,
+      fx = pw.B.define(),
+      Jx = pw.B.define();
 
-    function bi(KK, wK, iK) {
-      return wK.notes.flatMap((pK => {
-        const aK = function(KK, wK, iK) {
-          if (iK < 1 || iK > KK.lines) return null;
+    function px(ww, dw, xw) {
+      return dw.notes.flatMap((sw => {
+        const Kw = function(ww, dw, xw) {
+          if (xw < 1 || xw > ww.lines) return null;
           const {
-            from: pK,
-            to: aK
-          } = KK.line(iK);
+            from: sw,
+            to: Kw
+          } = ww.line(xw);
           return {
-            pos: wK.mapPos(pK, 1),
-            stale: !1 !== wK.touchesRange(pK, aK)
+            pos: dw.mapPos(sw, 1),
+            stale: !1 !== dw.touchesRange(sw, Kw)
           }
-        }(wK.ran, wK.changes, pK.line);
-        return aK ? [{
-          ...pK,
-          path: KK,
-          lineNow: iK.lineAt(aK.pos).number,
-          stale: aK.stale || wK.lostEdits
+        }(dw.ran, dw.changes, sw.line);
+        return Kw ? [{
+          ...sw,
+          path: ww,
+          lineNow: xw.lineAt(Kw.pos).number,
+          stale: Kw.stale || dw.lostEdits
         }] : []
       }))
     }
 
-    function Ci(KK) {
-      return JSON.stringify(KK.map((KK => {
+    function Tx(ww) {
+      return JSON.stringify(ww.map((ww => {
         let {
-          line: wK,
-          kind: iK,
-          anchor: pK,
-          count: aK,
-          text: AK
-        } = KK;
-        return [wK, iK, pK, aK, AK]
+          line: dw,
+          kind: xw,
+          anchor: sw,
+          count: Kw,
+          text: ow
+        } = ww;
+        return [dw, xw, sw, Kw, ow]
       })))
     }
-    class Di extends bK.m {
-      constructor(KK, wK) {
-        super(), this.note = KK, this.toggle = wK
+    class Ux extends Tw.n {
+      constructor(ww, dw) {
+        super(), this.note = ww, this.toggle = dw
       }
-      eq(KK) {
-        const [wK, iK] = [this.note, KK.note];
-        return wK.line === iK.line && wK.kind === iK.kind && wK.anchor === iK.anchor && wK.text === iK.text && wK.count === iK.count && wK.stale === iK.stale
+      eq(ww) {
+        const [dw, xw] = [this.note, ww.note];
+        return dw.line === xw.line && dw.kind === xw.kind && dw.anchor === xw.anchor && dw.text === xw.text && dw.count === xw.count && dw.stale === xw.stale
       }
       toDOM() {
         const {
-          note: KK
-        } = this, wK = document.createElement("span");
-        wK.className = `cm-codeNoteChip cm-codeNote-${KK.kind}`, wK.classList.toggle("cm-codeNoteSomewhere", "callback" === KK.anchor), wK.classList.toggle("cm-codeNoteStale", KK.stale), wK.setAttribute("role", "button"), wK.title = KK.text;
-        const iK = document.createElement("span");
-        if (iK.className = "cm-codeNoteChipText", iK.textContent = function(KK) {
-            return "log" === KK.kind ? KK.text : (0, Ai.e)(KK.raw, void 0, !1).text.replace(/^Your code hit an error: /, "")
-          }(KK), wK.appendChild(iK), KK.count > 1) {
-          const iK = document.createElement("span");
-          iK.className = "cm-codeNoteChipCount", iK.textContent = `\xd7${KK.count}`, wK.appendChild(iK)
+          note: ww
+        } = this, dw = document.createElement("span");
+        dw.className = `cm-codeNoteChip cm-codeNote-${ww.kind}`, dw.classList.toggle("cm-codeNoteSomewhere", "callback" === ww.anchor), dw.classList.toggle("cm-codeNoteStale", ww.stale), dw.setAttribute("role", "button"), dw.title = ww.text;
+        const xw = document.createElement("span");
+        if (xw.className = "cm-codeNoteChipText", xw.textContent = function(ww) {
+            return "log" === ww.kind ? ww.text : (0, vx.e)(ww.raw, void 0, !1).text.replace(/^Your code hit an error: /, "")
+          }(ww), dw.appendChild(xw), ww.count > 1) {
+          const xw = document.createElement("span");
+          xw.className = "cm-codeNoteChipCount", xw.textContent = `\xd7${ww.count}`, dw.appendChild(xw)
         }
-        return wK.addEventListener("mousedown", (KK => {
-          KK.preventDefault()
-        })), wK.addEventListener("click", (() => {
-          this.toggle(KK.line)
-        })), wK
+        return dw.addEventListener("mousedown", (ww => {
+          ww.preventDefault()
+        })), dw.addEventListener("click", (() => {
+          this.toggle(ww.line)
+        })), dw
       }
     }
-    class Ji extends bK.j {
-      constructor(KK) {
-        super(), this.note = KK
+    class ix extends Tw.h {
+      constructor(ww) {
+        super(), this.note = ww
       }
-      eq(KK) {
-        var wK, iK, pK, aK, AK, XK;
-        return (null === (wK = this.note) || void 0 === wK ? void 0 : wK.kind) === (null === (iK = KK.note) || void 0 === iK ? void 0 : iK.kind) && (null === (pK = this.note) || void 0 === pK ? void 0 : pK.anchor) === (null === (aK = KK.note) || void 0 === aK ? void 0 : aK.anchor) && (null === (AK = this.note) || void 0 === AK ? void 0 : AK.stale) === (null === (XK = KK.note) || void 0 === XK ? void 0 : XK.stale)
+      eq(ww) {
+        var dw, xw, sw, Kw, ow, vw;
+        return (null === (dw = this.note) || void 0 === dw ? void 0 : dw.kind) === (null === (xw = ww.note) || void 0 === xw ? void 0 : xw.kind) && (null === (sw = this.note) || void 0 === sw ? void 0 : sw.anchor) === (null === (Kw = ww.note) || void 0 === Kw ? void 0 : Kw.anchor) && (null === (ow = this.note) || void 0 === ow ? void 0 : ow.stale) === (null === (vw = ww.note) || void 0 === vw ? void 0 : vw.stale)
       }
       toDOM() {
-        const KK = document.createElement("span"),
+        const ww = document.createElement("span"),
           {
-            note: wK
+            note: dw
           } = this;
-        return KK.className = wK ? `cm-codeNoteDot cm-codeNote-${wK.kind}` : "cm-codeNoteDot", KK.classList.toggle("cm-codeNoteSomewhere", "callback" === (null === wK || void 0 === wK ? void 0 : wK.anchor)), KK.classList.toggle("cm-codeNoteStale", !0 === (null === wK || void 0 === wK ? void 0 : wK.stale)), KK
+        return ww.className = dw ? `cm-codeNoteDot cm-codeNote-${dw.kind}` : "cm-codeNoteDot", ww.classList.toggle("cm-codeNoteSomewhere", "callback" === (null === dw || void 0 === dw ? void 0 : dw.anchor)), ww.classList.toggle("cm-codeNoteStale", !0 === (null === dw || void 0 === dw ? void 0 : dw.stale)), ww
       }
     }
 
-    function Mi(KK, wK, iK) {
-      var pK;
-      if (!wK.errors && !wK.logs) return [];
-      const aK = null !== (pK = Li.get(iK)) && void 0 !== pK ? pK : new Map;
-      Li.set(iK, aK);
-      const AK = NK.H.define({
-          create(pK) {
-            const AK = iK.getState(),
-              XK = ji(AK),
-              VK = aK.get(KK),
-              rK = {
-                ran: pK.doc,
-                changes: NK.ChangeSet.empty(pK.doc.length),
+    function ax(ww, dw, xw) {
+      var sw;
+      if (!dw.errors && !dw.logs) return [];
+      const Kw = null !== (sw = Ex.get(xw)) && void 0 !== sw ? sw : new Map;
+      Ex.set(xw, Kw);
+      const ow = pw.F.define({
+          create(sw) {
+            const ow = xw.getState(),
+              vw = Yx(ow),
+              Ow = Kw.get(ww),
+              Ww = {
+                ran: sw.doc,
+                changes: pw.ChangeSet.empty(sw.doc.length),
                 lostEdits: !1
               };
-            let QK = rK;
-            VK && VK.runKey === XK && (QK = VK.changes.apply(VK.ran).eq(pK.doc) ? VK : {
-              ...rK,
+            let Sw = Ww;
+            Ow && Ow.runKey === vw && (Sw = Ow.changes.apply(Ow.ran).eq(sw.doc) ? Ow : {
+              ...Ww,
               lostEdits: !0
             });
-            const WK = null === XK ? [] : Pi(AK, KK, QK.ran.toString(), wK),
-              UK = {
-                runKey: XK,
-                ran: QK.ran,
-                changes: QK.changes,
-                lostEdits: QK.lostEdits,
-                notes: WK,
+            const Cw = null === vw ? [] : nx(ow, ww, Sw.ran.toString(), dw),
+              Hw = {
+                runKey: vw,
+                ran: Sw.ran,
+                changes: Sw.changes,
+                lostEdits: Sw.lostEdits,
+                notes: Cw,
                 openLine: null
               };
             return {
-              ...UK,
-              placed: bi(KK, UK, pK.doc)
+              ...Hw,
+              placed: px(ww, Hw, sw.doc)
             }
           },
-          update(wK, iK) {
-            let pK = wK;
-            iK.docChanged && (pK = {
-              ...pK,
-              changes: pK.changes.compose(iK.changes)
+          update(dw, xw) {
+            let sw = dw;
+            xw.docChanged && (sw = {
+              ...sw,
+              changes: sw.changes.compose(xw.changes)
             });
-            for (const KK of iK.effects)
-              if (KK.is(Hi)) {
+            for (const ww of xw.effects)
+              if (ww.is(fx)) {
                 const {
-                  runKey: wK,
-                  notes: aK
-                } = KK.value, AK = wK !== pK.runKey;
-                AK && null !== pK.runKey && (pK = {
-                  ...pK,
-                  ran: iK.state.doc,
-                  changes: NK.ChangeSet.empty(iK.state.doc.length),
+                  runKey: dw,
+                  notes: Kw
+                } = ww.value, ow = dw !== sw.runKey;
+                ow && null !== sw.runKey && (sw = {
+                  ...sw,
+                  ran: xw.state.doc,
+                  changes: pw.ChangeSet.empty(xw.state.doc.length),
                   lostEdits: !1
-                }), pK = {
-                  ...pK,
-                  runKey: wK,
-                  notes: aK,
-                  openLine: AK ? null : pK.openLine
+                }), sw = {
+                  ...sw,
+                  runKey: dw,
+                  notes: Kw,
+                  openLine: ow ? null : sw.openLine
                 }
-              } else KK.is(Ni) && (pK = {
-                ...pK,
-                openLine: KK.value
+              } else ww.is(Jx) && (sw = {
+                ...sw,
+                openLine: ww.value
               });
-            return pK === wK ? wK : {
-              ...pK,
-              placed: bi(KK, pK, iK.state.doc)
+            return sw === dw ? dw : {
+              ...sw,
+              placed: px(ww, sw, xw.state.doc)
             }
           },
-          provide: KK => bK.bb.compute([KK], (wK => {
+          provide: ww => Tw.kb.compute([ww], (dw => {
             const {
-              openLine: iK,
-              placed: pK
-            } = wK.field(KK), aK = pK.find((KK => KK.line === iK));
-            return aK ? {
-              pos: wK.doc.line(aK.lineNow).to,
+              openLine: xw,
+              placed: sw
+            } = dw.field(ww), Kw = sw.find((ww => ww.line === xw));
+            return Kw ? {
+              pos: dw.doc.line(Kw.lineNow).to,
               above: !1,
-              create: VK(aK.line)
+              create: Ow(Kw.line)
             } : null
           }))
         }),
-        XK = new Map;
+        vw = new Map;
 
-      function VK(KK) {
-        let wK = XK.get(KK);
-        return wK || (wK = wK => {
-          const iK = new qi((() => {
-              wK.dispatch({
-                effects: Ni.of(null)
+      function Ow(ww) {
+        let dw = vw.get(ww);
+        return dw || (dw = dw => {
+          const xw = new Nx((() => {
+              dw.dispatch({
+                effects: Jx.of(null)
               })
             })),
-            pK = wK => {
-              const pK = wK.field(AK).placed.find((wK => wK.line === KK));
-              pK && iK.show(pK)
+            sw = dw => {
+              const sw = dw.field(ow).placed.find((dw => dw.line === ww));
+              sw && xw.show(sw)
             };
-          return pK(wK.state), {
-            dom: iK.dom,
-            update: KK => {
-              pK(KK.state)
+          return sw(dw.state), {
+            dom: xw.dom,
+            update: ww => {
+              sw(ww.state)
             }
           }
-        }, XK.set(KK, wK)), wK
+        }, vw.set(ww, dw)), dw
       }
-      const rK = bK.k.fromClass(class {
-        constructor(KK) {
-          this.view = KK, this.Yw = void 0, this.timer = null, this.unsubscribe = void 0, this.toggle = KK => {
-            const wK = this.view.state.field(AK).openLine;
+      const Ww = Tw.j.fromClass(class {
+        constructor(ww) {
+          this.view = ww, this.Nd = void 0, this.timer = null, this.unsubscribe = void 0, this.toggle = ww => {
+            const dw = this.view.state.field(ow).openLine;
             this.view.dispatch({
-              effects: Ni.of(wK === KK ? null : KK)
+              effects: Jx.of(dw === ww ? null : ww)
             })
-          }, this.Yw = this.chips(), this.unsubscribe = iK.subscribe((() => {
+          }, this.Nd = this.chips(), this.unsubscribe = xw.subscribe((() => {
             this.schedule()
           }))
         }
-        update(wK) {
-          const iK = wK.state.field(AK);
-          (wK.docChanged || wK.viewportChanged || wK.startState.field(AK) !== iK) && (this.Yw = this.chips()), wK.docChanged && this.schedule(), aK.set(KK, iK)
+        update(dw) {
+          const xw = dw.state.field(ow);
+          (dw.docChanged || dw.viewportChanged || dw.startState.field(ow) !== xw) && (this.Nd = this.chips()), dw.docChanged && this.schedule(), Kw.set(ww, xw)
         }
         destroy() {
-          var KK;
-          window.clearTimeout(null !== (KK = this.timer) && void 0 !== KK ? KK : void 0), this.unsubscribe()
+          var ww;
+          window.clearTimeout(null !== (ww = this.timer) && void 0 !== ww ? ww : void 0), this.unsubscribe()
         }
         chips() {
           const {
-            state: KK
-          } = this.view, wK = [... function(KK, wK, iK) {
-            const pK = KK.filter(wK).sort(((KK, wK) => ci(wK) - ci(KK) || KK.line - wK.line));
-            return new Set(pK.slice(0, iK))
-          }(KK.field(AK).placed, (wK => {
+            state: ww
+          } = this.view, dw = [... function(ww, dw, xw) {
+            const sw = ww.filter(dw).sort(((ww, dw) => Mx(dw) - Mx(ww) || ww.line - dw.line));
+            return new Set(sw.slice(0, xw))
+          }(ww.field(ow).placed, (dw => {
             const {
-              from: iK,
-              to: pK
-            } = KK.doc.line(wK.lineNow);
-            return this.view.lwK.some((KK => KK.from <= pK && KK.to >= iK))
-          }), gi)].map((wK => bK.b.widget({
-            widget: new Di(wK, this.toggle),
+              from: xw,
+              to: sw
+            } = ww.doc.line(dw.lineNow);
+            return this.view.Sxw.some((ww => ww.from <= sw && ww.to >= xw))
+          }), Px)].map((dw => Tw.d.widget({
+            widget: new Ux(dw, this.toggle),
             side: 1
-          }).range(KK.doc.line(wK.lineNow).to)));
-          return bK.b.set(wK, !0)
+          }).range(ww.doc.line(dw.lineNow).to)));
+          return Tw.d.set(dw, !0)
         }
         schedule() {
           null === this.timer && (this.timer = window.setTimeout((() => {
             this.timer = null, this.refresh()
-          }), Ii))
+          }), yx))
         }
         refresh() {
-          const pK = iK.getState(),
-            aK = ji(pK),
-            XK = this.view.state.field(AK),
-            VK = aK !== XK.runKey && null !== XK.runKey ? this.view.state.doc : XK.ran,
-            rK = null === aK ? [] : Pi(pK, KK, VK.toString(), wK);
-          aK === XK.runKey && Ci(rK) === Ci(XK.notes) || this.view.dispatch({
-            effects: Hi.of({
-              runKey: aK,
-              notes: rK
+          const sw = xw.getState(),
+            Kw = Yx(sw),
+            vw = this.view.state.field(ow),
+            Ow = Kw !== vw.runKey && null !== vw.runKey ? this.view.state.doc : vw.ran,
+            Ww = null === Kw ? [] : nx(sw, ww, Ow.toString(), dw);
+          Kw === vw.runKey && Tx(Ww) === Tx(vw.notes) || this.view.dispatch({
+            effects: fx.of({
+              runKey: Kw,
+              notes: Ww
             })
           })
         }
       }, {
-        provide: KK => bK.h.Yw.of((wK => {
-          var iK, pK;
-          return null !== (iK = null === (pK = wK.plugin(KK)) || void 0 === pK ? void 0 : pK.Yw) && void 0 !== iK ? iK : bK.b.none
+        provide: ww => Tw.g.Nd.of((dw => {
+          var xw, sw;
+          return null !== (xw = null === (sw = dw.plugin(ww)) || void 0 === sw ? void 0 : sw.Nd) && void 0 !== xw ? xw : Tw.d.none
         }))
       });
-      return [AK, rK, (0, bK.y)({
+      return [ow, Ww, (0, Tw.D)({
         class: "cm-codeNotesGutter",
-        markers: KK => {
+        markers: ww => {
           const {
-            doc: wK
-          } = KK.state, iK = KK.state.field(AK).placed.map((KK => new Ji(KK).range(wK.line(KK.lineNow).from)));
-          return NK.B.of(iK, !0)
+            doc: dw
+          } = ww.state, xw = ww.state.field(ow).placed.map((ww => new ix(ww).range(dw.line(ww.lineNow).from)));
+          return pw.x.of(xw, !0)
         },
-        initialSpacer: () => new Ji(null),
+        initialSpacer: () => new ix(null),
         domEventHandlers: {
-          mousedown: (KK, wK, iK) => {
-            const pK = ((KK, wK) => {
+          mousedown: (ww, dw, xw) => {
+            const sw = ((ww, dw) => {
               const {
-                placed: iK,
-                openLine: pK
-              } = KK.state.field(AK), aK = iK.find((KK => KK.lineNow === wK));
-              return !!aK && (KK.dispatch({
-                effects: Ni.of(pK === aK.line ? null : aK.line)
+                placed: xw,
+                openLine: sw
+              } = ww.state.field(ow), Kw = xw.find((ww => ww.lineNow === dw));
+              return !!Kw && (ww.dispatch({
+                effects: Jx.of(sw === Kw.line ? null : Kw.line)
               }), !0)
-            })(KK, KK.state.doc.lineAt(wK.from).number);
-            return pK && iK.preventDefault(), pK
+            })(ww, ww.state.doc.lineAt(dw.from).number);
+            return sw && xw.preventDefault(), sw
           }
         }
       })]
     }
-    var Oi = iK(43022);
+    var Ax = xw(43060);
 
-    function di(KK, wK, iK) {
-      const pK = iK || "\n",
-        aK = KK.getSourceFile(wK);
-      (null === aK || void 0 === aK ? void 0 : aK.text) !== pK && (aK && KK.deleteFile(wK), KK.createFile(wK, pK))
+    function jx(ww, dw, xw) {
+      const sw = xw || "\n",
+        Kw = ww.getSourceFile(dw);
+      (null === Kw || void 0 === Kw ? void 0 : Kw.text) !== sw && (Kw && ww.deleteFile(dw), ww.createFile(dw, sw))
     }
-    const fi = new WeakMap;
+    const hx = new WeakMap;
 
-    function ei(KK, wK) {
-      let iK;
-      const pK = new Map;
-      return aK => {
-        var AK, XK, VK;
-        null === (AK = iK) || void 0 === AK || AK.disconnect(), iK = new Fi;
-        const rK = iK.whenVisible,
-          QK = KK.languageService.getCompletionsAtPosition(wK, aK.pos, {}),
-          WK = KK.getSourceFile(wK);
-        if (!QK) return {
-          from: aK.pos,
+    function qx(ww, dw) {
+      let xw;
+      const sw = new Map;
+      return Kw => {
+        var ow, vw, Ow;
+        null === (ow = xw) || void 0 === ow || ow.disconnect(), xw = new rx;
+        const Ww = xw.whenVisible,
+          Sw = ww.languageService.getCompletionsAtPosition(dw, Kw.pos, {}),
+          Cw = ww.getSourceFile(dw);
+        if (!Sw) return {
+          from: Kw.pos,
           options: []
         };
-        let UK = null !== (XK = null === (VK = QK.optionalReplacementSpan) || void 0 === VK ? void 0 : VK.start) && void 0 !== XK ? XK : aK.pos;
-        if (!QK.optionalReplacementSpan) {
-          const KK = aK.state.doc.sliceString(0, aK.pos);
-          for (; UK > 0 && /[\w$]/.test(KK[UK - 1]);) UK--
+        let Hw = null !== (vw = null === (Ow = Sw.optionalReplacementSpan) || void 0 === Ow ? void 0 : Ow.start) && void 0 !== vw ? vw : Kw.pos;
+        if (!Sw.optionalReplacementSpan) {
+          const ww = Kw.state.doc.sliceString(0, Kw.pos);
+          for (; Hw > 0 && /[\w$]/.test(ww[Hw - 1]);) Hw--
         }
-        const vK = QK.entries.filter((KK => KK.kind !== tK().ScriptElementKind.warning));
+        const bw = Sw.entries.filter((ww => ww.kind !== Yw().ScriptElementKind.warning));
         return {
-          from: UK,
-          options: vK.map((iK => {
-            var AK, XK, VK, QK;
-            const vK = null !== (AK = null === (XK = iK.replacementSpan) || void 0 === XK ? void 0 : XK.start) && void 0 !== AK ? AK : UK,
-              sK = iK.replacementSpan ? iK.replacementSpan.start + iK.replacementSpan.length : aK.pos,
-              jK = null !== (VK = iK.insertText) && void 0 !== VK ? VK : iK.name;
-            let RK;
-            const cK = () => (RK || KK.getSourceFile(wK) !== WK || (RK = KK.languageService.getCompletionEntryDetails(wK, aK.pos, iK.name, {}, iK.source, {}, iK.data)), RK),
-              PK = {
-                label: iK.name,
+          from: Hw,
+          options: bw.map((xw => {
+            var ow, vw, Ow, Sw;
+            const bw = null !== (ow = null === (vw = xw.replacementSpan) || void 0 === vw ? void 0 : vw.start) && void 0 !== ow ? ow : Hw,
+              mw = xw.replacementSpan ? xw.replacementSpan.start + xw.replacementSpan.length : Kw.pos,
+              Dw = null !== (Ow = xw.insertText) && void 0 !== Ow ? Ow : xw.name;
+            let tw;
+            const Mw = () => (tw || ww.getSourceFile(dw) !== Cw || (tw = ww.languageService.getCompletionEntryDetails(dw, Kw.pos, xw.name, {}, xw.source, {}, xw.data)), tw),
+              nw = {
+                label: xw.name,
                 info: () => {
-                  var KK;
-                  const wK = tK().displayPartsToString(null === (KK = cK()) || void 0 === KK ? void 0 : KK.documentation);
-                  return wK ? document.createTextNode(wK) : null
+                  var ww;
+                  const dw = Yw().displayPartsToString(null === (ww = Mw()) || void 0 === ww ? void 0 : ww.documentation);
+                  return dw ? document.createTextNode(dw) : null
                 },
-                apply: KK => {
-                  KK.dispatch({
+                apply: ww => {
+                  ww.dispatch({
                     changes: {
-                      from: vK,
-                      to: sK,
-                      insert: jK
+                      from: bw,
+                      to: mw,
+                      insert: Dw
                     },
                     selection: {
-                      anchor: vK + jK.length
+                      anchor: bw + Dw.length
                     }
                   })
                 }
               };
-            return fi.set(PK, {
-              details: cK,
-              whenVisible: rK,
-              knownType: pK,
-              typeKey: `${iK.name}\0${null!==(QK=iK.source)&&void 0!==QK?QK:""}`
-            }), PK
+            return hx.set(nw, {
+              details: Mw,
+              whenVisible: Ww,
+              knownType: sw,
+              typeKey: `${xw.name}\0${null!==(Sw=xw.source)&&void 0!==Sw?Sw:""}`
+            }), nw
           }))
         }
       }
     }
-    const oi = {
+    const ux = {
       position: 80,
-      render(KK) {
-        const wK = fi.get(KK);
-        if (!wK) return null;
-        const iK = document.createElement("span");
-        return iK.className = "cm-completionDetail", iK.textContent = wK.knownType.get(wK.typeKey) || "\xa0", wK.whenVisible(iK, (() => {
-          const KK = wK.details();
-          if (KK) {
-            const pK = tK().displayPartsToString(KK.displayParts);
-            wK.knownType.set(wK.typeKey, pK), iK.textContent = pK || "\xa0"
+      render(ww) {
+        const dw = hx.get(ww);
+        if (!dw) return null;
+        const xw = document.createElement("span");
+        return xw.className = "cm-completionDetail", xw.textContent = dw.knownType.get(dw.typeKey) || "\xa0", dw.whenVisible(xw, (() => {
+          const ww = dw.details();
+          if (ww) {
+            const sw = Yw().displayPartsToString(ww.displayParts);
+            dw.knownType.set(dw.typeKey, sw), xw.textContent = sw || "\xa0"
           }
-        })), iK
+        })), xw
       }
     };
-    class Fi {
+    class rx {
       constructor() {
-        this.callbacks = new WeakMap, this.observer = "undefined" === typeof IntersectionObserver ? void 0 : new IntersectionObserver((KK => {
-          for (const pK of KK) {
-            var wK, iK;
-            if (pK.isIntersecting) null === (wK = this.observer) || void 0 === wK || wK.unobserve(pK.target), null === (iK = this.callbacks.get(pK.target)) || void 0 === iK || iK()
+        this.callbacks = new WeakMap, this.observer = "undefined" === typeof IntersectionObserver ? void 0 : new IntersectionObserver((ww => {
+          for (const sw of ww) {
+            var dw, xw;
+            if (sw.isIntersecting) null === (dw = this.observer) || void 0 === dw || dw.unobserve(sw.target), null === (xw = this.callbacks.get(sw.target)) || void 0 === xw || xw()
           }
-        })), this.whenVisible = (KK, wK) => {
-          this.observer ? (this.callbacks.set(KK, wK), this.observer.observe(KK)) : wK()
+        })), this.whenVisible = (ww, dw) => {
+          this.observer ? (this.callbacks.set(ww, dw), this.observer.observe(ww)) : dw()
         }
       }
       disconnect() {
-        var KK;
-        null === (KK = this.observer) || void 0 === KK || KK.disconnect()
+        var ww;
+        null === (ww = this.observer) || void 0 === ww || ww.disconnect()
       }
     }
-    var Zi = iK(1368);
-    const xi = new Set(["(", "{", "[", "<"]),
-      yi = new Set([")", "}", "]", ">"]),
-      zi = {
+    var lx = xw(1446);
+    const kx = new Set(["(", "{", "[", "<"]),
+      Qx = new Set([")", "}", "]", ">"]),
+      Rx = {
         text: "var(--codeTooltipText, white)",
         parameterName: "var(--codeTooltipParameterName, orange)",
         parameter: "var(--codeTooltipParameter, cyan)",
@@ -1455,170 +1455,170 @@ export const modules = {
         docs: "var(--codeTooltipDocs, gray)"
       };
 
-    function Si(KK) {
-      let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+    function zx(ww) {
+      let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
 
-      function iK(KK, wK) {
-        let iK = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const pK = [];
-        for (const aK of KK) {
-          let KK;
-          KK = "punctuation" === aK.kind ? zi.text : "parameterName" === aK.kind ? zi.parameterName : wK, pK.push({
-            str: aK.text,
+      function xw(ww, dw) {
+        let xw = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const sw = [];
+        for (const Kw of ww) {
+          let ww;
+          ww = "punctuation" === Kw.kind ? Rx.text : "parameterName" === Kw.kind ? Rx.parameterName : dw, sw.push({
+            str: Kw.text,
             style: {
-              color: KK,
-              opacity: iK ? .5 : void 0
+              color: ww,
+              opacity: xw ? .5 : void 0
             }
           })
         }
-        return pK
+        return sw
       }
-      const pK = [];
-      if (pK.push(...iK(KK.prefixDisplayParts, zi.text)), KK.parameters.length > 0) {
-        pK.push("\n");
-        for (let aK = 0; aK < KK.parameters.length; aK++) {
-          const AK = KK.parameters[aK];
-          pK.push("\t"), pK.push(...iK(AK.displayParts, zi.parameter, null !== wK && aK !== wK)), pK.push("\n")
+      const sw = [];
+      if (sw.push(...xw(ww.prefixDisplayParts, Rx.text)), ww.parameters.length > 0) {
+        sw.push("\n");
+        for (let Kw = 0; Kw < ww.parameters.length; Kw++) {
+          const ow = ww.parameters[Kw];
+          sw.push("\t"), sw.push(...xw(ow.displayParts, Rx.parameter, null !== dw && Kw !== dw)), sw.push("\n")
         }
       }
-      return pK.push(...iK(KK.suffixDisplayParts, zi.suffix)), KK.documentation && (pK.push("\n\n"), pK.push(...iK(KK.documentation, zi.docs))), pK
+      return sw.push(...xw(ww.suffixDisplayParts, Rx.suffix)), ww.documentation && (sw.push("\n\n"), sw.push(...xw(ww.documentation, Rx.docs))), sw
     }
-    var mi = function(KK) {
-      return KK[KK.VariableDefinedElsewhere = 2304] = "VariableDefinedElsewhere", KK[KK.DuplicateIdentifier = 2300] = "DuplicateIdentifier", KK
-    }(mi || {});
-    const Ti = new Set([mi.DuplicateIdentifier]),
-      Gi = new Set([mi.VariableDefinedElsewhere]),
-      Ei = new Set([]),
-      ki = "/index.js";
+    var ex = function(ww) {
+      return ww[ww.VariableDefinedElsewhere = 2304] = "VariableDefinedElsewhere", ww[ww.DuplicateIdentifier = 2300] = "DuplicateIdentifier", ww
+    }(ex || {});
+    const Gx = new Set([ex.DuplicateIdentifier]),
+      Fx = new Set([ex.VariableDefinedElsewhere]),
+      Zx = new Set([]),
+      Xx = "/index.js";
 
-    function li(KK) {
-      return "/" + KK
-    }
-
-    function ni(KK) {
-      return !!KK && ((0, qK.l)(KK) || (0, qK.h)(KK))
+    function Bx(ww) {
+      return "/" + ww
     }
 
-    function Bi(KK, wK, iK) {
+    function Lx(ww) {
+      return !!ww && ((0, Nw.o)(ww) || (0, Nw.n)(ww))
+    }
+
+    function gx(ww, dw, xw) {
       return () => {
-        let pK = [...wK.languageService.getSemanticDiagnostics(iK), ...wK.languageService.getSyntacticDiagnostics(iK)];
-        return pK = pK.filter((KK => !(0, LK.K)(KK.start) && !(0, LK.K)(KK.length) && !Ti.has(KK.code))), KK || (pK = pK.filter((KK => !Gi.has(KK.code)))), pK.map((KK => ({
-          from: KK.start,
-          to: KK.start + KK.length,
-          message: "string" === typeof KK.messageText ? KK.messageText : KK.messageText.messageText,
-          severity: Ei.has(KK.code) ? "warning" : "error"
+        let sw = [...dw.languageService.getSemanticDiagnostics(xw), ...dw.languageService.getSyntacticDiagnostics(xw)];
+        return sw = sw.filter((ww => !(0, Ew.J)(ww.start) && !(0, Ew.J)(ww.length) && !Gx.has(ww.code))), ww || (sw = sw.filter((ww => !Fx.has(ww.code)))), sw.map((ww => ({
+          from: ww.start,
+          to: ww.start + ww.length,
+          message: "string" === typeof ww.messageText ? ww.messageText : ww.messageText.messageText,
+          severity: Zx.has(ww.code) ? "warning" : "error"
         })))
       }
     }
 
-    function Kp(KK) {
-      return wK => {
-        const iK = document.createElement("div");
-        iK.className = "CodeEditorTooltip";
-        let pK = !1;
+    function ws(ww) {
+      return dw => {
+        const xw = document.createElement("div");
+        xw.className = "CodeEditorTooltip";
+        let sw = !1;
         return queueMicrotask((() => {
-          pK || (VK.render((0, Zi.jsx)(vK.b, {
-            text: KK
-          }), iK), wK.requestMeasure())
+          sw || (Ow.render((0, lx.jsx)(bw.c, {
+            text: ww
+          }), xw), dw.requestMeasure())
         })), {
-          dom: iK,
+          dom: xw,
           destroy() {
-            pK = !0, queueMicrotask((() => {
-              VK.unmountComponentAtNode(iK)
+            sw = !0, queueMicrotask((() => {
+              Ow.unmountComponentAtNode(xw)
             }))
           }
         }
       }
     }
 
-    function wp(KK, wK, iK) {
-      return pK => {
-        var aK;
-        if (!wK) return [];
-        const AK = null === (aK = pK.selection.bv[0]) || void 0 === aK ? void 0 : aK.head;
-        if (void 0 === AK) return [];
-        const XK = KK.languageService.getSignatureHelpItems(iK, AK, {});
-        if (!XK || !XK.items.length) return [];
-        const VK = XK.applicableSpan.start - XK.items[0].prefixDisplayParts.map((KK => KK.text)).join("").length,
-          rK = XK.applicableSpan.start,
-          QK = pK.doc.lineAt(AK),
-          WK = QK.from,
-          UK = Math.min(QK.to, AK);
-        let vK, sK;
-        return VK < WK ? (vK = WK, sK = UK) : (vK = VK, sK = rK), [{
-          pos: vK,
-          end: sK,
+    function ds(ww, dw, xw) {
+      return sw => {
+        var Kw;
+        if (!dw) return [];
+        const ow = null === (Kw = sw.selection.Fb[0]) || void 0 === Kw ? void 0 : Kw.head;
+        if (void 0 === ow) return [];
+        const vw = ww.languageService.getSignatureHelpItems(xw, ow, {});
+        if (!vw || !vw.items.length) return [];
+        const Ow = vw.applicableSpan.start - vw.items[0].prefixDisplayParts.map((ww => ww.text)).join("").length,
+          Ww = vw.applicableSpan.start,
+          Sw = sw.doc.lineAt(ow),
+          Cw = Sw.from,
+          Hw = Math.min(Sw.to, ow);
+        let bw, mw;
+        return Ow < Cw ? (bw = Cw, mw = Hw) : (bw = Ow, mw = Ww), [{
+          pos: bw,
+          end: mw,
           above: !1,
-          create: Kp(Si(XK.items[0], XK.argumentIndex))
+          create: ws(zx(vw.items[0], vw.argumentIndex))
         }]
       }
     }
 
-    function ip(KK, wK) {
-      return (iK, pK, aK) => {
-        const AK = KK.languageService.getQuickInfoAtPosition(wK, pK);
-        if (!AK) return [];
-        const XK = AK.textSpan.start,
-          VK = AK.textSpan.start + AK.textSpan.length;
-        if (pK < XK || pK >= VK) return [];
-        if (AK.kind === tK().ScriptElementKind.memberFunctionElement || AK.kind === tK().ScriptElementKind.variableElement && "declare" === AK.kindModifiers) {
-          const KK = AK.displayParts.findIndex((KK => "space" === KK.kind)); - 1 !== KK && (AK.displayParts = AK.displayParts.slice(KK));
-          const wK = {
+    function xs(ww, dw) {
+      return (xw, sw, Kw) => {
+        const ow = ww.languageService.getQuickInfoAtPosition(dw, sw);
+        if (!ow) return [];
+        const vw = ow.textSpan.start,
+          Ow = ow.textSpan.start + ow.textSpan.length;
+        if (sw < vw || sw >= Ow) return [];
+        if (ow.kind === Yw().ScriptElementKind.memberFunctionElement || ow.kind === Yw().ScriptElementKind.variableElement && "declare" === ow.kindModifiers) {
+          const ww = ow.displayParts.findIndex((ww => "space" === ww.kind)); - 1 !== ww && (ow.displayParts = ow.displayParts.slice(ww));
+          const dw = {
               prefixDisplayParts: [],
               parameters: [],
               suffixDisplayParts: [],
               documentation: []
             },
-            iK = AK.displayParts.findIndex((KK => "punctuation" === KK.kind && "(" === KK.text)); - 1 !== iK && (wK.prefixDisplayParts = AK.displayParts.slice(0, iK + 1), AK.displayParts = AK.displayParts.slice(iK + 1));
-          const pK = AK.displayParts.findLastIndex((KK => "punctuation" === KK.kind && ")" === KK.text)); - 1 !== pK && (wK.suffixDisplayParts = AK.displayParts.slice(pK), AK.displayParts = AK.displayParts.slice(0, pK));
-          let aK = 0,
-            rK = [];
-          for (const XK of AK.displayParts)
-            if (xi.has(XK.text) ? aK++ : yi.has(XK.text) && aK--, "lineBreak" !== XK.kind) {
-              if ("space" === XK.kind) {
-                if (0 === rK.length) continue;
-                rK.push({
+            xw = ow.displayParts.findIndex((ww => "punctuation" === ww.kind && "(" === ww.text)); - 1 !== xw && (dw.prefixDisplayParts = ow.displayParts.slice(0, xw + 1), ow.displayParts = ow.displayParts.slice(xw + 1));
+          const sw = ow.displayParts.findLastIndex((ww => "punctuation" === ww.kind && ")" === ww.text)); - 1 !== sw && (dw.suffixDisplayParts = ow.displayParts.slice(sw), ow.displayParts = ow.displayParts.slice(0, sw));
+          let Kw = 0,
+            Ww = [];
+          for (const vw of ow.displayParts)
+            if (kx.has(vw.text) ? Kw++ : Qx.has(vw.text) && Kw--, "lineBreak" !== vw.kind) {
+              if ("space" === vw.kind) {
+                if (0 === Ww.length) continue;
+                Ww.push({
                   kind: "space",
                   text: " "
                 })
-              } else rK.push(XK);
-              0 === aK && "," === XK.text && (wK.parameters.push({
-                displayParts: rK
-              }), rK = [])
-            } return rK.length > 0 && wK.parameters.push({
-            displayParts: rK
-          }), wK.documentation = AK.documentation, [{
-            pos: XK,
-            end: VK,
+              } else Ww.push(vw);
+              0 === Kw && "," === vw.text && (dw.parameters.push({
+                displayParts: Ww
+              }), Ww = [])
+            } return Ww.length > 0 && dw.parameters.push({
+            displayParts: Ww
+          }), dw.documentation = ow.documentation, [{
+            pos: vw,
+            end: Ow,
             above: !0,
-            create: Kp(Si(wK))
+            create: ws(zx(dw))
           }]
         }
-        const rK = [];
-        for (const KK of AK.displayParts) rK.push({
-          str: KK.text,
+        const Ww = [];
+        for (const ww of ow.displayParts) Ww.push({
+          str: ww.text,
           style: {
-            color: zi.text
+            color: Rx.text
           }
         });
-        if (AK.documentation) {
-          rK.push("\n\n");
-          for (const KK of AK.documentation) rK.push({
-            str: KK.text,
+        if (ow.documentation) {
+          Ww.push("\n\n");
+          for (const ww of ow.documentation) Ww.push({
+            str: ww.text,
             style: {
-              color: zi.docs
+              color: Rx.docs
             }
           })
         }
         return [{
-          pos: XK,
-          end: VK,
+          pos: vw,
+          end: Ow,
           above: !0,
-          create: Kp(rK)
+          create: ws(Ww)
         }]
       }
     }
-    const pp = {
+    const ss = {
       indentSize: 4,
       tabSize: 4,
       newLineCharacter: "\n",
@@ -1637,213 +1637,213 @@ export const modules = {
       insertSpaceAfterTypeAssertion: !1,
       placeOpenBraceOnNewLineForFunctions: !1,
       placeOpenBraceOnNewLineForControlBlocks: !1,
-      semicolons: tK().SemicolonPreference.Insert
+      semicolons: Yw().SemicolonPreference.Insert
     };
-    const ap = AK.d.define(),
-      Ap = {
+    const Ks = ow.h.define(),
+      os = {
         lineNumbers: !0,
         tabSize: 4
       };
 
-    function Xp(KK) {
+    function vs(ww) {
       let {
-        isLobbyCode: wK,
-        code: iK,
-        onChange: VK,
-        canEditCode: vK,
-        setTemporaryMessage: jK,
-        onEscape: LK,
-        showTooltips: mK,
-        lightMode: TK,
-        collabState: EK,
-        onRemoteDocChange: kK,
-        files: lK,
-        activePath: nK,
-        pluginName: Kw,
-        pluginFile: ww,
-        pluginSource: iw,
-        setActiveDocReplacer: aw,
-        showAiHints: Xw,
-        canAiChangeCode: Vw = vK,
-        consoleStore: Qw
-      } = KK;
-      const [Ww, Uw] = (0, XK.useState)(null), vw = null === EK || void 0 === EK ? void 0 : EK.version, sw = null === EK || void 0 === EK ? void 0 : EK.clientID, jw = (0, XK.useRef)({
-        isLobbyCode: wK,
-        files: lK,
-        code: iK,
-        activePath: nK
-      }), tw = (0, XK.useRef)(kK);
-      tw.current = kK;
-      const Rw = (0, XK.useRef)(null),
-        Pw = (0, XK.useRef)(EK);
-      Pw.current = EK;
-      const qw = (0, XK.useRef)(null),
-        gw = (0, XK.useRef)(null),
-        Iw = (0, XK.useRef)(null),
-        Lw = (0, XK.useRef)(LK);
-      Lw.current = LK;
-      const Hw = (0, XK.useRef)(iK);
-      Hw.current = iK;
-      const hw = (0, XK.useRef)(iw);
-      hw.current = iw;
-      const [Nw] = (0, Oi.w)(Oi.m), [bw] = (0, Oi.w)(Oi.q), [Dw] = (0, Oi.w)(Oi.u), Ow = function(KK, wK, iK, pK) {
-        return iK ? `/plugin-preview/${iK}/${null!==pK&&void 0!==pK?pK:"index.ts"}` : KK ? li(null !== wK && void 0 !== wK ? wK : YK.d) : ki
-      }(wK, nK, Kw, ww);
-      (0, XK.useEffect)((() => {
+        isLobbyCode: dw,
+        code: xw,
+        onChange: Ow,
+        canEditCode: bw,
+        setTemporaryMessage: Dw,
+        onEscape: Ew,
+        showTooltips: Gw,
+        lightMode: Fw,
+        collabState: Xw,
+        onRemoteDocChange: Bw,
+        files: Lw,
+        activePath: gw,
+        pluginName: dd,
+        pluginFile: xd,
+        pluginSource: sd,
+        setActiveDocReplacer: od,
+        showAiHints: Od,
+        canAiChangeCode: Wd = bw,
+        consoleStore: Cd
+      } = ww;
+      const [Hd, bd] = (0, vw.useState)(null), md = null === Xw || void 0 === Xw ? void 0 : Xw.version, Dd = null === Xw || void 0 === Xw ? void 0 : Xw.clientID, Yd = (0, vw.useRef)({
+        isLobbyCode: dw,
+        files: Lw,
+        code: xw,
+        activePath: gw
+      }), td = (0, vw.useRef)(Bw);
+      td.current = Bw;
+      const cd = (0, vw.useRef)(null),
+        Md = (0, vw.useRef)(Xw);
+      Md.current = Xw;
+      const Id = (0, vw.useRef)(null),
+        Nd = (0, vw.useRef)(null),
+        Pd = (0, vw.useRef)(null),
+        yd = (0, vw.useRef)(Ew);
+      yd.current = Ew;
+      const Ed = (0, vw.useRef)(xw);
+      Ed.current = xw;
+      const fd = (0, vw.useRef)(sd);
+      fd.current = sd;
+      const [Jd] = (0, Ax.v)(Ax.j), [pd] = (0, Ax.v)(Ax.o), [Ud] = (0, Ax.v)(Ax.s), hd = function(ww, dw, xw, sw) {
+        return xw ? `/plugin-preview/${xw}/${null!==sw&&void 0!==sw?sw:"index.ts"}` : ww ? Bx(null !== dw && void 0 !== dw ? dw : Iw.f) : Xx
+      }(dw, gw, dd, xd);
+      (0, vw.useEffect)((() => {
         !async function() {
           const {
-            isLobbyCode: KK,
-            files: wK,
-            code: iK,
-            activePath: pK
-          } = jw.current, aK = {
+            isLobbyCode: ww,
+            files: dw,
+            code: xw,
+            activePath: sw
+          } = Yd.current, Kw = {
             allowJs: !0,
             checkJs: !1,
             noLib: !0,
             strict: !1,
-            module: tK().ModuleKind.ESNext,
-            moduleResolution: tK().ModuleResolutionKind.Bundler,
-            target: tK().ScriptTarget.ES2015,
+            module: Yw().ModuleKind.ESNext,
+            moduleResolution: Yw().ModuleResolutionKind.Bundler,
+            target: Yw().ScriptTarget.ES2015,
             paths: {
               "@bloxd": ["/node_modules/@bloxd/index.d.ts"],
-              ...Object.fromEntries(Object.values(uK.d).map((KK => [KK.specifier, [KK.typesVfsPath]])))
+              ...Object.fromEntries(Object.values(Vw.f).map((ww => [ww.specifier, [ww.typesVfsPath]])))
             }
-          }, AK = new Map, XK = [];
-          if (KK) {
-            const KK = null !== wK && void 0 !== wK ? wK : {
-              [YK.d]: iK || "\n"
+          }, ow = new Map, vw = [];
+          if (ww) {
+            const ww = null !== dw && void 0 !== dw ? dw : {
+              [Iw.f]: xw || "\n"
             };
-            for (const [wK, iK] of Object.entries(KK)) {
-              const KK = li(wK);
-              AK.set(KK, iK || "\n"), XK.push(KK)
+            for (const [dw, xw] of Object.entries(ww)) {
+              const ww = Bx(dw);
+              ow.set(ww, xw || "\n"), vw.push(ww)
             }
-            const aK = li(null !== pK && void 0 !== pK ? pK : YK.d);
-            AK.has(aK) ? AK.set(aK, iK || "\n") : (AK.set(aK, iK || "\n"), XK.push(aK)), AK.set("/node_modules/@bloxd/index.d.ts", WK.default), XK.push("/node_modules/@bloxd/index.d.ts");
-            for (const wK of Object.values(uK.d)) {
-              AK.set(wK.typesVfsPath, wK.types), XK.push(wK.typesVfsPath);
-              for (const [KK, iK] of Object.entries(wK.files)) {
-                const pK = `/plugin-preview/${wK.name}/${KK}`;
-                AK.set(pK, iK || "\n"), XK.push(pK)
+            const Kw = Bx(null !== sw && void 0 !== sw ? sw : Iw.f);
+            ow.has(Kw) ? ow.set(Kw, xw || "\n") : (ow.set(Kw, xw || "\n"), vw.push(Kw)), ow.set("/node_modules/@bloxd/index.d.ts", Cw.default), vw.push("/node_modules/@bloxd/index.d.ts");
+            for (const dw of Object.values(Vw.f)) {
+              ow.set(dw.typesVfsPath, dw.types), vw.push(dw.typesVfsPath);
+              for (const [ww, xw] of Object.entries(dw.files)) {
+                const sw = `/plugin-preview/${dw.name}/${ww}`;
+                ow.set(sw, xw || "\n"), vw.push(sw)
               }
             }
-          } else AK.set(ki, iK || "\n"), XK.push(ki);
-          AK.set("/globals.d.ts", KK ? QK.c : rK.b), AK.set("/lib.d.ts", UK.c), XK.push("/globals.d.ts", "/lib.d.ts");
-          const VK = sK.b(AK),
-            vK = sK.e(VK, XK, tK(), aK);
-          Uw({
-            kU: vK,
-            fsMap: AK
+          } else ow.set(Xx, xw || "\n"), vw.push(Xx);
+          ow.set("/globals.d.ts", ww ? Sw.c : Ww.e), ow.set("/lib.d.ts", Hw.e), vw.push("/globals.d.ts", "/lib.d.ts");
+          const Ow = mw.d(ow),
+            bw = mw.e(Ow, vw, Yw(), Kw);
+          bd({
+            Ab: bw,
+            fsMap: ow
           })
         }()
-      }), []), (0, XK.useEffect)((() => {
-        var KK, pK;
-        if (!Ww || !wK) return;
+      }), []), (0, vw.useEffect)((() => {
+        var ww, sw;
+        if (!Hd || !dw) return;
         const {
-          kU: aK,
-          fsMap: AK
-        } = Ww;
-        if (function(KK, wK, iK) {
-            const pK = new Set;
-            for (const [aK, AK] of Object.entries(iK)) {
-              const iK = li(aK);
-              pK.add(iK);
-              const XK = AK || "\n";
-              wK.get(iK) !== XK && (wK.set(iK, XK), di(KK, iK, XK))
+          Ab: Kw,
+          fsMap: ow
+        } = Hd;
+        if (function(ww, dw, xw) {
+            const sw = new Set;
+            for (const [Kw, ow] of Object.entries(xw)) {
+              const xw = Bx(Kw);
+              sw.add(xw);
+              const vw = ow || "\n";
+              dw.get(xw) !== vw && (dw.set(xw, vw), jx(ww, xw, vw))
             }
-            for (const aK of [...wK.keys()]) "/globals.d.ts" === aK || "/lib.d.ts" === aK || aK.startsWith("/node_modules/") || aK.startsWith("/plugin-preview/") || pK.has(aK) || (wK.delete(aK), KK.getSourceFile(aK) && KK.deleteFile(aK))
-          }(aK, AK, null !== lK && void 0 !== lK ? lK : {
-            [YK.d]: iK || "\n"
-          }), Kw) return void di(aK, Ow, iw || "\n");
-        const XK = null !== (KK = null === (pK = Rw.current) || void 0 === pK ? void 0 : pK.state.doc.toString()) && void 0 !== KK ? KK : iK;
-        di(aK, Ow, XK || "\n")
-      }), [lK, nK, Ww, Kw, iw, Ow, iK, wK]), (0, XK.useEffect)((() => {
-        if (!Ww) return;
+            for (const Kw of [...dw.keys()]) "/globals.d.ts" === Kw || "/lib.d.ts" === Kw || Kw.startsWith("/node_modules/") || Kw.startsWith("/plugin-preview/") || sw.has(Kw) || (dw.delete(Kw), ww.getSourceFile(Kw) && ww.deleteFile(Kw))
+          }(Kw, ow, null !== Lw && void 0 !== Lw ? Lw : {
+            [Iw.f]: xw || "\n"
+          }), dd) return void jx(Kw, hd, sd || "\n");
+        const vw = null !== (ww = null === (sw = cd.current) || void 0 === sw ? void 0 : sw.state.doc.toString()) && void 0 !== ww ? ww : xw;
+        jx(Kw, hd, vw || "\n")
+      }), [Lw, gw, Hd, dd, sd, hd, xw, dw]), (0, vw.useEffect)((() => {
+        if (!Hd) return;
         const {
-          kU: KK
-        } = Ww;
-        di(KK, Ow, (Kw ? iw : iK) || "\n")
-      }), [iK, Kw, iw, Ow, Ww]), (0, XK.useEffect)((() => () => {
-        gw.current && (gw.current(), gw.current = null)
-      }), []), (0, XK.useEffect)((() => (aw(((KK, wK) => {
-        if (Kw) return !1;
-        const iK = Rw.current,
-          pK = Pw.current,
-          aK = pK ? (0, qK.u)(pK.docKey) : null;
-        if (!iK || !pK || qw.current !== pK.clientID || KK !== aK) return !1;
-        const AK = iK.state.doc.toString();
-        return AK !== wK && iK.dispatch({
+          Ab: ww
+        } = Hd;
+        jx(ww, hd, (dd ? sd : xw) || "\n")
+      }), [xw, dd, sd, hd, Hd]), (0, vw.useEffect)((() => () => {
+        Nd.current && (Nd.current(), Nd.current = null)
+      }), []), (0, vw.useEffect)((() => (od(((ww, dw) => {
+        if (dd) return !1;
+        const xw = cd.current,
+          sw = Md.current,
+          Kw = sw ? (0, Nw.z)(sw.docKey) : null;
+        if (!xw || !sw || Id.current !== sw.clientID || ww !== Kw) return !1;
+        const ow = xw.state.doc.toString();
+        return ow !== dw && xw.dispatch({
           changes: {
             from: 0,
-            to: AK.length,
-            insert: wK
+            to: ow.length,
+            insert: dw
           }
         }), !0
       })), () => {
-        Rw.current = null, qw.current = null, aw(null)
-      })), [aw, Kw]);
-      const dw = wK ? Kw ? null : null !== nK && void 0 !== nK ? nK : YK.d : nw.e,
-        fw = Aw(Rw, dw);
-      rw(Rw, jK), (0, IK.f)("FormatCode", (() => {
-        if (!Ww || !Rw.current || Kw) return;
+        cd.current = null, Id.current = null, od(null)
+      })), [od, dd]);
+      const qd = dw ? dd ? null : null !== gw && void 0 !== gw ? gw : Iw.f : wx.e,
+        ud = vd(cd, qd);
+      Sd(cd, Dw), (0, yw.h)("FormatCode", (() => {
+        if (!Hd || !cd.current || dd) return;
         const {
-          kU: KK,
-          fsMap: iK
-        } = Ww, pK = KK.getSourceFile(Ow).getFullText();
-        let aK = 0;
-        if (wK && lK)
-          for (const [wK, VK] of Object.entries(lK)) wK !== (null !== nK && void 0 !== nK ? nK : YK.d) && (aK += VK.length);
-        const AK = function(KK, wK, iK, pK, aK) {
-          const AK = KK.languageService.getFormattingEditsForDocument(pK, pp);
-          if (!AK.length) return HK.c.error("Code is already formatted.");
-          AK.sort(((KK, wK) => wK.span.start - KK.span.start));
-          let XK = KK.getSourceFile(pK).getFullText();
-          for (const VK of AK) XK = XK.slice(0, VK.span.start) + VK.dr + XK.slice(VK.span.start + VK.span.length);
-          return XK !== (iK ? (0, gK.o)(XK, aK) : (0, gK.k)(XK)) ? HK.c.error("Formatting the code will go beyond the character limit.") : HK.c.value(XK)
-        }(KK, 0, wK, Ow, aK);
-        if (AK.isError()) return void jK({
-          message: AK.asError().message,
+          Ab: ww,
+          fsMap: xw
+        } = Hd, sw = ww.getSourceFile(hd).getFullText();
+        let Kw = 0;
+        if (dw && Lw)
+          for (const [dw, Ow] of Object.entries(Lw)) dw !== (null !== gw && void 0 !== gw ? gw : Iw.f) && (Kw += Ow.length);
+        const ow = function(ww, dw, xw, sw, Kw) {
+          const ow = ww.languageService.getFormattingEditsForDocument(sw, ss);
+          if (!ow.length) return fw.b.error("Code is already formatted.");
+          ow.sort(((ww, dw) => dw.span.start - ww.span.start));
+          let vw = ww.getSourceFile(sw).getFullText();
+          for (const Ow of ow) vw = vw.slice(0, Ow.span.start) + Ow.HS + vw.slice(Ow.span.start + Ow.span.length);
+          return vw !== (xw ? (0, Pw.k)(vw, Kw) : (0, Pw.h)(vw)) ? fw.b.error("Formatting the code will go beyond the character limit.") : fw.b.value(vw)
+        }(ww, 0, dw, hd, Kw);
+        if (ow.isError()) return void Dw({
+          message: ow.asError().message,
           type: "warning"
         });
-        const XK = AK.getValue();
-        XK && (Rw.current.dispatch({
+        const vw = ow.getValue();
+        vw && (cd.current.dispatch({
           changes: {
             from: 0,
-            to: pK.length,
-            insert: XK
+            to: sw.length,
+            insert: vw
           },
           selection: {
-            anchor: XK.length
+            anchor: vw.length
           }
-        }), di(KK, Ow, XK), VK(XK))
+        }), jx(ww, hd, vw), Ow(vw))
       }));
-      const ew = (0, XK.useMemo)((() => {
-        if (!Ww) return [];
+      const rd = (0, vw.useMemo)((() => {
+        if (!Hd) return [];
         const {
-          kU: KK,
-          fsMap: iK
-        } = Ww;
-        ! function(KK, wK, iK, pK) {
-          if (KK.getSourceFile(iK)) return;
-          const aK = pK || "\n";
-          wK.set(iK, aK), KK.createFile(iK, aK)
-        }(KK, iK, Ow, (Kw ? hw.current : Hw.current) || "\n");
-        const XK = wK && ni(Kw ? null !== ww && void 0 !== ww ? ww : "index.ts" : nK),
-          VK = [(0, aK.e)({
+          Ab: ww,
+          fsMap: xw
+        } = Hd;
+        ! function(ww, dw, xw, sw) {
+          if (ww.getSourceFile(xw)) return;
+          const Kw = sw || "\n";
+          dw.set(xw, Kw), ww.createFile(xw, Kw)
+        }(ww, xw, hd, (dd ? fd.current : Ed.current) || "\n");
+        const vw = dw && Lx(dd ? null !== xd && void 0 !== xd ? xd : "index.ts" : gw),
+          Ow = [(0, Kw.b)({
             jsx: !1,
-            typescript: XK
-          }), AK.c.highest(AK.b.domEventHandlers({
-            keydown: KK => (KK.stopPropagation(), !1)
-          })), AK.c.lowest(AK.b.domEventHandlers({
-            keydown: KK => "Escape" === KK.key && (Lw.current(), !0)
-          })), (0, pK.d)({
-            override: [ei(KK, Ow)],
-            addToOptions: [oi]
-          }), bK.k.fromClass(class {
-            constructor(KK) {
-              this.view = KK, this.timeout = null, this.scheduleParse()
+            typescript: vw
+          }), ow.f.highest(ow.c.domEventHandlers({
+            keydown: ww => (ww.stopPropagation(), !1)
+          })), ow.f.lowest(ow.c.domEventHandlers({
+            keydown: ww => "Escape" === ww.key && (yd.current(), !0)
+          })), (0, sw.e)({
+            override: [qx(ww, hd)],
+            addToOptions: [ux]
+          }), Tw.j.fromClass(class {
+            constructor(ww) {
+              this.view = ww, this.timeout = null, this.scheduleParse()
             }
-            update(KK) {
-              (KK.docChanged || KK.viewportChanged) && this.scheduleParse()
+            update(ww) {
+              (ww.docChanged || ww.viewportChanged) && this.scheduleParse()
             }
             destroy() {
               null !== this.timeout && (clearTimeout(this.timeout), this.timeout = null)
@@ -1851,243 +1851,243 @@ export const modules = {
             scheduleParse() {
               null === this.timeout && (this.timeout = setTimeout((() => {
                 this.timeout = null;
-                const KK = this.view.viewport.to;
-                (0, oK.bb)(this.view.state, KK) || (0, oK.H)(this.view, KK, FK) || this.scheduleParse()
-              }), ZK))
+                const ww = this.view.viewport.to;
+                (0, rw.ib)(this.view.state, ww) || (0, rw.P)(this.view, ww, lw) || this.scheduleParse()
+              }), kw))
             }
-          }), ...BK, ...pw, AK.b.lineWrapping, AK.e.define({
-            create: wp(KK, mK, Ow),
-            update(wK, iK) {
-              const pK = iK.effects.some((KK => KK.is(ap)));
-              return iK.docChanged || iK.selection || pK ? (di(KK, Ow, iK.state.doc.toString()), wp(KK, mK, Ow)(iK.state)) : wK
+          }), ...wd, ...Kd, ow.c.lineWrapping, ow.i.define({
+            create: ds(ww, Gw, hd),
+            update(dw, xw) {
+              const sw = xw.effects.some((ww => ww.is(Ks)));
+              return xw.docChanged || xw.selection || sw ? (jx(ww, hd, xw.state.doc.toString()), ds(ww, Gw, hd)(xw.state)) : dw
             },
-            provide: KK => AK.o.computeN([KK], (wK => wK.field(KK)))
-          }), (0, AK.m)(ip(KK, Ow)), (0, cK.e)(Bi(wK, KK, Ow)), AK.f.fromClass(class {
-            constructor(KK) {
-              this.view = KK, this.searchPanel = null
+            provide: ww => ow.s.computeN([ww], (dw => dw.field(ww)))
+          }), (0, ow.o)(xs(ww, hd)), (0, Mw.e)(gx(dw, ww, hd)), ow.l.fromClass(class {
+            constructor(ww) {
+              this.view = ww, this.searchPanel = null
             }
-            update(KK) {
-              const wK = KK.view.dom.querySelector(".cm-search");
-              if (wK !== this.searchPanel) {
-                if (this.searchPanel = wK, !this.searchPanel) return;
-                this.searchPanel.addEventListener("keydown", (KK => {
-                  "Escape" === KK.key && (0, RK.c)(this.view), KK.stopPropagation()
+            update(ww) {
+              const dw = ww.view.dom.querySelector(".cm-search");
+              if (dw !== this.searchPanel) {
+                if (this.searchPanel = dw, !this.searchPanel) return;
+                this.searchPanel.addEventListener("keydown", (ww => {
+                  "Escape" === ww.key && (0, tw.b)(this.view), ww.stopPropagation()
                 }))
               }
             }
           })];
-        var rK;
-        wK && !Kw && Dw && VK.push((rK = {
-          source: OK.c,
+        var Ww;
+        dw && !dd && Ud && Ow.push((Ww = {
+          source: jw.e,
           now: Date.now,
-          translate: uw,
-          plainWords: Yw
-        }, [Cw.init((() => Jw(rK))), Mw(rK), ow(rK)])), Xw && !Kw && VK.push(ai(wK ? null !== nK && void 0 !== nK ? nK : YK.d : nw.e, Vw)), Qw && !Kw && VK.push(Mi(wK ? null !== nK && void 0 !== nK ? nK : YK.d : nw.e, {
-          errors: Nw,
-          logs: bw
-        }, Qw));
-        const QK = Pw.current;
-        if (QK && !Kw) {
-          VK.push(... function(KK, wK, iK, pK, aK) {
-            let AK = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
-            const XK = (0, qK.u)(iK),
-              VK = bK.k.fromClass(class {
-                constructor(KK) {
-                  this.view = KK, this.pushing = !1, this.pushTimeout = null, this.pushDelayTimeout = null, this.cursorTimeout = null, this.lastPushTime = 0, this.pulling = !1, this.pullPending = !1, this.lastCursorSent = 0, this.destroyed = !1, this.subToken = void 0, this.queuedRuns = [], this.runToken = void 0, this.subToken = JK.m.subscribe("codeCollab", (KK => {
-                    KK.docKey === XK && KK.type === qK.c.Updates && (KK.updates ? this.applyUpdates(KK.updates) : this.pull())
-                  })), this.runToken = JK.m.subscribe("codeCollabRun", (KK => {
-                    KK.docKey === XK && (this.queuedRuns.push({
-                      runId: KK.runId,
+          translate: nd,
+          plainWords: Vd
+        }, [Td.init((() => Ad(Ww))), jd(Ww), ld(Ww)])), Od && !dd && Ow.push(ox(dw ? null !== gw && void 0 !== gw ? gw : Iw.f : wx.e, Wd)), Cd && !dd && Ow.push(ax(dw ? null !== gw && void 0 !== gw ? gw : Iw.f : wx.e, {
+          errors: Jd,
+          logs: pd
+        }, Cd));
+        const Sw = Md.current;
+        if (Sw && !dd) {
+          Ow.push(... function(ww, dw, xw, sw, Kw) {
+            let ow = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
+            const vw = (0, Nw.z)(xw),
+              Ow = Tw.j.fromClass(class {
+                constructor(ww) {
+                  this.view = ww, this.pushing = !1, this.pushTimeout = null, this.pushDelayTimeout = null, this.cursorTimeout = null, this.lastPushTime = 0, this.pulling = !1, this.pullPending = !1, this.lastCursorSent = 0, this.destroyed = !1, this.subToken = void 0, this.queuedRuns = [], this.runToken = void 0, this.subToken = aw.m.subscribe("codeCollab", (ww => {
+                    ww.docKey === vw && ww.type === Nw.g.Updates && (ww.updates ? this.applyUpdates(ww.updates) : this.pull())
+                  })), this.runToken = aw.m.subscribe("codeCollabRun", (ww => {
+                    ww.docKey === vw && (this.queuedRuns.push({
+                      runId: ww.runId,
                       queuedAt: Date.now()
                     }), this.sendRuns())
                   })), this.pull()
                 }
                 sendRuns() {
-                  if ((0, hK.i)(this.view.state).length > 0) return;
-                  const KK = Date.now() - OK.b / 2;
+                  if ((0, Jw.k)(this.view.state).length > 0) return;
+                  const ww = Date.now() - jw.c / 2;
                   for (const {
-                      runId: wK,
-                      queuedAt: iK
+                      runId: dw,
+                      queuedAt: xw
                     }
-                    of this.queuedRuns) iK >= KK && CK.gameBridge.send("sendCodeCollab", {
-                    Vp: qK.b.Run,
-                    rp: XK,
-                    Qp: wK
+                    of this.queuedRuns) xw >= ww && Uw.gameBridge.send("sendCodeCollab", {
+                    Ms: Nw.d.Run,
+                    Vs: vw,
+                    Is: dw
                   });
                   this.queuedRuns = []
                 }
-                applyUpdates(KK) {
-                  const wK = JSON.parse(KK).map((KK => ({
-                    clientID: KK.clientID,
-                    changes: NK.ChangeSet.fromJSON(KK.changes)
+                applyUpdates(ww) {
+                  const dw = JSON.parse(ww).map((ww => ({
+                    clientID: ww.clientID,
+                    changes: pw.ChangeSet.fromJSON(ww.changes)
                   })));
-                  wK.length > 0 && (this.view.dispatch((0, hK.h)(this.view.state, wK)), aK && aK(this.view.state.doc.toString())), this.clearPushState(), this.push(), this.sendRuns()
+                  dw.length > 0 && (this.view.dispatch((0, Jw.h)(this.view.state, dw)), Kw && Kw(this.view.state.doc.toString())), this.clearPushState(), this.push(), this.sendRuns()
                 }
                 clearPushState() {
                   this.pushing = !1, this.pushTimeout && (clearTimeout(this.pushTimeout), this.pushTimeout = null), this.pushDelayTimeout && (clearTimeout(this.pushDelayTimeout), this.pushDelayTimeout = null)
                 }
-                update(KK) {
-                  AK && (KK.docChanged && this.push(), this.sendCursor())
+                update(ww) {
+                  ow && (ww.docChanged && this.push(), this.sendCursor())
                 }
                 push() {
-                  const KK = (0, hK.i)(this.view.state);
-                  if (this.pushing || !KK.length) return;
-                  const wK = Date.now() - this.lastPushTime;
-                  if (wK < eK) return void(this.pushDelayTimeout || (this.pushDelayTimeout = setTimeout((() => {
+                  const ww = (0, Jw.k)(this.view.state);
+                  if (this.pushing || !ww.length) return;
+                  const dw = Date.now() - this.lastPushTime;
+                  if (dw < uw) return void(this.pushDelayTimeout || (this.pushDelayTimeout = setTimeout((() => {
                     this.pushDelayTimeout = null, this.push()
-                  }), eK - wK)));
+                  }), uw - dw)));
                   this.pushing = !0, this.lastPushTime = Date.now(), this.pushTimeout = setTimeout((() => {
                     this.clearPushState(), this.push()
-                  }), dK);
-                  const iK = (0, hK.g)(this.view.state),
-                    aK = KK.map((KK => ({
-                      clientID: KK.clientID,
-                      changes: KK.changes.toJSON()
+                  }), hw);
+                  const xw = (0, Jw.g)(this.view.state),
+                    Kw = ww.map((ww => ({
+                      clientID: ww.clientID,
+                      changes: ww.changes.toJSON()
                     }))),
-                    AK = JSON.stringify(aK);
-                  AK.length <= qK.d ? CK.gameBridge.send("sendCodeCollab", {
-                    Vp: qK.b.Push,
-                    rp: XK,
-                    Qp: iK,
-                    vp: AK
-                  }) : (0, MK.postJsonWithMetricsCookiesAndJsonResponse)(`${pK.gsUrl}/code/collab-push`, DK.i["collab-push"].toBuffer({
-                    gameNameWithVariation: pK.gameNameWithVariation,
-                    lobbyName: pK.lobbyName,
-                    docKey: XK,
-                    version: iK,
-                    updates: AK
+                    ow = JSON.stringify(Kw);
+                  ow.length <= Nw.k ? Uw.gameBridge.send("sendCodeCollab", {
+                    Ms: Nw.d.Push,
+                    Vs: vw,
+                    Is: xw,
+                    ys: ow
+                  }) : (0, Aw.postJsonWithMetricsCookiesAndJsonResponse)(`${sw.gsUrl}/code/collab-push`, iw.i["collab-push"].toBuffer({
+                    gameNameWithVariation: sw.gameNameWithVariation,
+                    lobbyName: sw.lobbyName,
+                    docKey: vw,
+                    version: xw,
+                    updates: ow
                   }), {
                     retries: 0
-                  }).catch((KK => {
-                    console.error("[CodeCollab] HTTP push failed", KK)
+                  }).catch((ww => {
+                    console.error("[CodeCollab] HTTP push failed", ww)
                   }))
                 }
                 pull() {
                   if (this.destroyed) return;
                   if (this.pulling) return void(this.pullPending = !0);
                   this.pulling = !0, this.pullPending = !1;
-                  const KK = (0, hK.g)(this.view.state);
-                  (0, MK.postJsonWithMetricsCookiesAndJsonResponse)(`${pK.gsUrl}/code/collab-pull`, DK.i["collab-pull"].toBuffer({
-                    gameNameWithVariation: pK.gameNameWithVariation,
-                    lobbyName: pK.lobbyName,
-                    docKey: XK,
-                    fromVersion: KK
+                  const ww = (0, Jw.g)(this.view.state);
+                  (0, Aw.postJsonWithMetricsCookiesAndJsonResponse)(`${sw.gsUrl}/code/collab-pull`, iw.i["collab-pull"].toBuffer({
+                    gameNameWithVariation: sw.gameNameWithVariation,
+                    lobbyName: sw.lobbyName,
+                    docKey: vw,
+                    fromVersion: ww
                   }), {
                     retries: 1
-                  }).then((KK => {
-                    this.destroyed || (KK.fullDoc ? JK.m.OU("codeCollabRejoin", {
-                      docKey: XK,
-                      doc: KK.fullDoc,
-                      version: KK.version
-                    }) : this.applyUpdates(KK.updates))
-                  })).catch((KK => {
-                    console.error("[CodeCollab] Pull failed", KK)
+                  }).then((ww => {
+                    this.destroyed || (ww.fullDoc ? aw.m.Mb("codeCollabRejoin", {
+                      docKey: vw,
+                      doc: ww.fullDoc,
+                      version: ww.version
+                    }) : this.applyUpdates(ww.updates))
+                  })).catch((ww => {
+                    console.error("[CodeCollab] Pull failed", ww)
                   })).finally((() => {
                     this.pulling = !1, this.pullPending && this.pull()
                   }))
                 }
                 sendCursor() {
-                  const KK = Date.now();
-                  if (KK - this.lastCursorSent < fK) return void(this.cursorTimeout || (this.cursorTimeout = setTimeout((() => {
+                  const ww = Date.now();
+                  if (ww - this.lastCursorSent < qw) return void(this.cursorTimeout || (this.cursorTimeout = setTimeout((() => {
                     this.cursorTimeout = null, this.sendCursor()
-                  }), fK)));
-                  this.lastCursorSent = KK;
-                  const wK = this.view.state.selection.main;
-                  CK.gameBridge.send("sendCodeCollab", {
-                    Vp: qK.b.Cursor,
-                    rp: XK,
-                    Rp: wK.anchor,
-                    cp: wK.head
+                  }), qw)));
+                  this.lastCursorSent = ww;
+                  const dw = this.view.state.selection.main;
+                  Uw.gameBridge.send("sendCodeCollab", {
+                    Ms: Nw.d.Cursor,
+                    Vs: vw,
+                    Us: dw.anchor,
+                    hs: dw.head
                   })
                 }
                 destroy() {
-                  this.destroyed = !0, JK.m.unsubscribe(this.subToken), JK.m.unsubscribe(this.runToken), this.clearPushState(), this.cursorTimeout && clearTimeout(this.cursorTimeout)
+                  this.destroyed = !0, aw.m.unsubscribe(this.subToken), aw.m.unsubscribe(this.runToken), this.clearPushState(), this.cursorTimeout && clearTimeout(this.cursorTimeout)
                 }
               });
-            return [(0, hK.d)({
-              startVersion: KK,
-              clientID: wK
-            }), VK]
-          }(vw, sw, QK.docKey, QK.httpConfig, (KK => {
-            var wK;
-            null === (wK = tw.current) || void 0 === wK || wK.call(tw, KK)
-          }), vK));
-          const KK = function(KK, wK) {
-            const iK = (0, qK.u)(KK);
+            return [(0, Jw.d)({
+              startVersion: ww,
+              clientID: dw
+            }), Ow]
+          }(md, Dd, Sw.docKey, Sw.httpConfig, (ww => {
+            var dw;
+            null === (dw = td.current) || void 0 === dw || dw.call(td, ww)
+          }), bw));
+          const ww = function(ww, dw) {
+            const xw = (0, Nw.z)(ww);
             return {
-              extensions: [GK],
-              connect(KK) {
-                if (wK) {
-                  const iK = wK.map((KK => yK.of({
-                    playerId: KK.playerId,
-                    playerName: KK.playerName,
-                    colour: KK.colour,
-                    anchor: KK.anchor,
-                    head: KK.head,
+              extensions: [Zw],
+              connect(ww) {
+                if (dw) {
+                  const xw = dw.map((ww => Rw.of({
+                    playerId: ww.playerId,
+                    playerName: ww.playerName,
+                    colour: ww.colour,
+                    anchor: ww.anchor,
+                    head: ww.head,
                     lastMoved: Date.now()
                   })));
-                  iK.length > 0 && KK.dispatch({
-                    effects: iK
+                  xw.length > 0 && ww.dispatch({
+                    effects: xw
                   })
                 }
-                const pK = JK.m.subscribe("codeCollab", (wK => {
-                    if (wK.docKey === iK)
-                      if (wK.type === qK.c.RemoteCursor) KK.dispatch({
-                        effects: yK.of({
-                          playerId: wK.playerId,
-                          playerName: wK.playerName,
-                          colour: wK.colour,
-                          anchor: wK.anchor,
-                          head: wK.head,
+                const sw = aw.m.subscribe("codeCollab", (dw => {
+                    if (dw.docKey === xw)
+                      if (dw.type === Nw.g.RemoteCursor) ww.dispatch({
+                        effects: Rw.of({
+                          playerId: dw.playerId,
+                          playerName: dw.playerName,
+                          colour: dw.colour,
+                          anchor: dw.anchor,
+                          head: dw.head,
                           lastMoved: Date.now()
                         })
                       });
-                      else if (wK.type === qK.c.Presence) {
-                      const iK = JSON.parse(wK.peers),
-                        pK = new Set(iK.map((KK => KK.playerId))),
-                        aK = KK.state.field(GK),
-                        AK = [];
-                      for (const [KK] of aK.cursors) pK.has(KK) || AK.push(zK.of(KK));
-                      AK.length > 0 && KK.dispatch({
-                        effects: AK
+                      else if (dw.type === Nw.g.Presence) {
+                      const xw = JSON.parse(dw.peers),
+                        sw = new Set(xw.map((ww => ww.playerId))),
+                        Kw = ww.state.field(Zw),
+                        ow = [];
+                      for (const [ww] of Kw.cursors) sw.has(ww) || ow.push(zw.of(ww));
+                      ow.length > 0 && ww.dispatch({
+                        effects: ow
                       })
                     }
                   })),
-                  aK = setInterval((() => {
-                    KK.dom.isConnected ? KK.dispatch({
-                      effects: SK.of(Date.now())
-                    }) : clearInterval(aK)
-                  }), xK);
+                  Kw = setInterval((() => {
+                    ww.dom.isConnected ? ww.dispatch({
+                      effects: ew.of(Date.now())
+                    }) : clearInterval(Kw)
+                  }), Qw);
                 return () => {
-                  JK.m.unsubscribe(pK), clearInterval(aK)
+                  aw.m.unsubscribe(sw), clearInterval(Kw)
                 }
               }
             }
-          }(QK.docKey, QK.existingCursors);
-          VK.push(...KK.extensions), Iw.current = KK.connect
-        } else Iw.current = null;
-        return VK
-      }), [wK, Ww, mK, vw, sw, Ow, nK, Kw, ww, vK, Xw, Vw, Nw, bw, Dw, Qw]);
-      if (!Ww || !EK && !Kw) return (0, Zi.jsx)("div", {
+          }(Sw.docKey, Sw.existingCursors);
+          Ow.push(...ww.extensions), Pd.current = ww.connect
+        } else Pd.current = null;
+        return Ow
+      }), [dw, Hd, Gw, md, Dd, hd, gw, dd, xd, bw, Od, Wd, Jd, pd, Ud, Cd]);
+      if (!Hd || !Xw && !dd) return (0, lx.jsx)("div", {
         className: "CodeEditorContent",
-        children: (0, Zi.jsx)(PK.e, {})
+        children: (0, lx.jsx)(nw.b, {})
       });
-      const Fw = Kw ? `plugin-${Kw}-${null!==ww&&void 0!==ww?ww:"index.ts"}` : EK ? `collab-${EK.clientID}` : `local-${wK}`;
-      return (0, Zi.jsx)(AK.j, {
-        value: Kw ? null !== iw && void 0 !== iw ? iw : "" : iK,
-        onChange: VK,
-        extensions: ew,
+      const kd = dd ? `plugin-${dd}-${null!==xd&&void 0!==xd?xd:"index.ts"}` : Xw ? `collab-${Xw.clientID}` : `local-${dw}`;
+      return (0, lx.jsx)(ow.n, {
+        value: dd ? null !== sd && void 0 !== sd ? sd : "" : xw,
+        onChange: Ow,
+        extensions: rd,
         className: "CodeEditorContent",
-        theme: TK ? lw : "dark",
-        editable: vK && !Kw,
-        basicSetup: Ap,
-        onCreateEditor: KK => {
-          var wK;
-          Rw.current = KK, qw.current = null !== (wK = null === EK || void 0 === EK ? void 0 : EK.clientID) && void 0 !== wK ? wK : null, fw(KK), gw.current && gw.current(), Iw.current && (gw.current = Iw.current(KK))
+        theme: Fw ? gd : "dark",
+        editable: bw && !dd,
+        basicSetup: os,
+        onCreateEditor: ww => {
+          var dw;
+          cd.current = ww, Id.current = null !== (dw = null === Xw || void 0 === Xw ? void 0 : Xw.clientID) && void 0 !== dw ? dw : null, ud(ww), Nd.current && Nd.current(), Pd.current && (Nd.current = Pd.current(ww))
         }
-      }, Fw)
+      }, kd)
     }
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

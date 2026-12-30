@@ -1,25 +1,25 @@
 export const id = 71;
 export const ids = [71];
 export const modules = {
-  8350: (KK, wK, iK) => {
-    iK.r(wK), iK.d(wK, {
-      MAX_LINES: () => VK,
-      MAX_SETTLE_MS: () => XK,
-      SETTLE_MS: () => AK,
-      ScrollDebugLog: () => YK,
-      changeText: () => RK,
-      elementText: () => PK,
-      fullStateText: () => tK,
-      startScrollDebug: () => qK,
-      touchedText: () => uK
+  8254: (ww, dw, xw) => {
+    xw.r(dw), xw.d(dw, {
+      MAX_LINES: () => Ow,
+      MAX_SETTLE_MS: () => vw,
+      SETTLE_MS: () => ow,
+      ScrollDebugLog: () => Iw,
+      changeText: () => tw,
+      elementText: () => nw,
+      fullStateText: () => Yw,
+      startScrollDebug: () => Nw,
+      touchedText: () => Vw
     });
-    var pK = iK(26),
-      aK = iK(2373);
-    const AK = 300,
-      XK = 2e3,
-      VK = 40,
-      rK = 2,
-      QK = {
+    var sw = xw(14),
+      Kw = xw(2482);
+    const ow = 300,
+      vw = 2e3,
+      Ow = 40,
+      Ww = 2,
+      Sw = {
         vvOffsetTop: "vv offsetTop",
         vvOffsetLeft: "vv offsetLeft",
         vvPageTop: "vv pageTop",
@@ -31,142 +31,142 @@ export const modules = {
         scrollHeight: "scrollHeight",
         innerHeight: "innerHeight"
       },
-      WK = Object.keys(QK),
-      UK = new Set(["scrollHeight", "innerHeight"]);
+      Cw = Object.keys(Sw),
+      Hw = new Set(["scrollHeight", "innerHeight"]);
 
-    function vK(KK, wK) {
-      const iK = 10 ** wK;
-      return Math.round(KK * iK) / iK
+    function bw(ww, dw) {
+      const xw = 10 ** dw;
+      return Math.round(ww * xw) / xw
     }
 
-    function sK() {
-      const KK = window.visualViewport;
+    function mw() {
+      const ww = window.visualViewport;
       return {
-        vvOffsetTop: vK(KK.offsetTop, 1),
-        vvOffsetLeft: vK(KK.offsetLeft, 1),
-        vvPageTop: vK(KK.pageTop, 1),
-        vvPageLeft: vK(KK.pageLeft, 1),
-        vvHeight: vK(KK.height, 1),
-        vvScale: vK(KK.scale, 3),
-        scrollX: vK(window.scrollX, 1),
-        scrollY: vK(window.scrollY, 1),
+        vvOffsetTop: bw(ww.offsetTop, 1),
+        vvOffsetLeft: bw(ww.offsetLeft, 1),
+        vvPageTop: bw(ww.pageTop, 1),
+        vvPageLeft: bw(ww.pageLeft, 1),
+        vvHeight: bw(ww.height, 1),
+        vvScale: bw(ww.scale, 3),
+        scrollX: bw(window.scrollX, 1),
+        scrollY: bw(window.scrollY, 1),
         scrollHeight: document.documentElement.scrollHeight,
         innerHeight: window.innerHeight
       }
     }
 
-    function jK(KK, wK) {
-      return `${QK[KK]} ${wK}`
+    function Dw(ww, dw) {
+      return `${Sw[ww]} ${dw}`
     }
 
-    function tK(KK) {
-      return WK.map((wK => jK(wK, String(KK[wK])))).join(", ")
+    function Yw(ww) {
+      return Cw.map((dw => Dw(dw, String(ww[dw])))).join(", ")
     }
 
-    function RK(KK, wK, iK, pK) {
-      return WK.flatMap((aK => {
-        const AK = KK[aK] !== wK[aK],
-          XK = iK[aK] < Math.min(KK[aK], wK[aK]) || pK[aK] > Math.max(KK[aK], wK[aK]);
-        if (!AK && !XK && !UK.has(aK)) return [];
-        return [jK(aK, `${AK?`${KK[aK]} -> ${wK[aK]}`:String(wK[aK])}${XK?` (via ${iK[aK]}..${pK[aK]})`:""}`)]
+    function tw(ww, dw, xw, sw) {
+      return Cw.flatMap((Kw => {
+        const ow = ww[Kw] !== dw[Kw],
+          vw = xw[Kw] < Math.min(ww[Kw], dw[Kw]) || sw[Kw] > Math.max(ww[Kw], dw[Kw]);
+        if (!ow && !vw && !Hw.has(Kw)) return [];
+        return [Dw(Kw, `${ow?`${ww[Kw]} -> ${dw[Kw]}`:String(dw[Kw])}${vw?` (via ${xw[Kw]}..${sw[Kw]})`:""}`)]
       })).join(", ")
     }
 
-    function cK(KK, wK, iK) {
-      return Object.fromEntries(WK.map((pK => [pK, iK(KK[pK], wK[pK])])))
+    function Mw(ww, dw, xw) {
+      return Object.fromEntries(Cw.map((sw => [sw, xw(ww[sw], dw[sw])])))
     }
 
-    function PK(KK) {
-      var wK;
-      const iK = (null !== (wK = KK.getAttribute("class")) && void 0 !== wK ? wK : "").trim().replace(/\s+/g, ".").slice(0, 40);
-      return `${KK.tagName.toLowerCase()}${iK?`.${iK}`:""}`
+    function nw(ww) {
+      var dw;
+      const xw = (null !== (dw = ww.getAttribute("class")) && void 0 !== dw ? dw : "").trim().replace(/\s+/g, ".").slice(0, 40);
+      return `${ww.tagName.toLowerCase()}${xw?`.${xw}`:""}`
     }
 
-    function uK(KK, wK) {
-      const iK = [];
-      for (let pK = KK.parentElement; null !== pK && iK.length < rK; pK = pK.parentElement) {
-        const KK = wK(pK);
-        "auto" !== KK && iK.push(`${KK} on ${PK(pK)}`)
+    function Vw(ww, dw) {
+      const xw = [];
+      for (let sw = ww.parentElement; null !== sw && xw.length < Ww; sw = sw.parentElement) {
+        const ww = dw(sw);
+        "auto" !== ww && xw.push(`${ww} on ${nw(sw)}`)
       }
-      return `${PK(KK)} touch-action ${wK(KK)}${iK.length>0?` (${iK.join(", ")})`:""}`
+      return `${nw(ww)} touch-action ${dw(ww)}${xw.length>0?` (${xw.join(", ")})`:""}`
     }
-    class YK {
-      constructor(KK) {
-        this.deps = KK, this.last = void 0, this.low = void 0, this.high = void 0, this.innerScrolled = null, this.burstInGame = !1, this.burstTouch = null, this.lines = 0, this.capped = !1, this.burstStartMs = 0, this.lastEventMs = 0, this.timer = null, this.settle = () => {
-          const KK = this.deps.now(),
-            wK = KK - this.lastEventMs;
-          if (wK < AK && KK - this.burstStartMs < XK) return void(this.timer = setTimeout(this.settle, AK - wK));
+    class Iw {
+      constructor(ww) {
+        this.deps = ww, this.last = void 0, this.low = void 0, this.high = void 0, this.innerScrolled = null, this.burstInGame = !1, this.burstTouch = null, this.lines = 0, this.capped = !1, this.burstStartMs = 0, this.lastEventMs = 0, this.timer = null, this.settle = () => {
+          const ww = this.deps.now(),
+            dw = ww - this.lastEventMs;
+          if (dw < ow && ww - this.burstStartMs < vw) return void(this.timer = setTimeout(this.settle, ow - dw));
           this.timer = null;
-          const iK = this.deps.read(),
+          const xw = this.deps.read(),
             {
-              last: pK,
-              innerScrolled: aK,
-              burstTouch: rK
+              last: sw,
+              innerScrolled: Kw,
+              burstTouch: Ww
             } = this,
-            QK = cK(this.low, iK, Math.min),
-            UK = cK(this.high, iK, Math.max);
-          if (this.last = iK, this.low = iK, this.high = iK, this.innerScrolled = null, sK = QK, jK = UK, WK.every((KK => sK[KK] === jK[KK])) || !this.burstInGame || !this.deps.inGame()) return;
-          var sK, jK;
-          if (this.lines === VK) return this.capped = !0, void this.deps.log(`further changes unlogged: ${VK} lines logged`);
+            Sw = Mw(this.low, xw, Math.min),
+            Hw = Mw(this.high, xw, Math.max);
+          if (this.last = xw, this.low = xw, this.high = xw, this.innerScrolled = null, mw = Sw, Dw = Hw, Cw.every((ww => mw[ww] === Dw[ww])) || !this.burstInGame || !this.deps.inGame()) return;
+          var mw, Dw;
+          if (this.lines === Ow) return this.capped = !0, void this.deps.log(`further changes unlogged: ${Ow} lines logged`);
           this.lines++;
-          const tK = null === rK ? "no touch yet" : `touch on ${rK.text}, ${Math.round(this.burstStartMs-rK.atMs)} ms before`,
-            uK = null === aK ? "" : `; inner scroll ${PK(aK)} scrollTop ${vK(aK.scrollTop,1)}`;
-          this.deps.log(`moved over ${Math.round(KK-this.burstStartMs)} ms; ${tK}${uK}: ${RK(pK,iK,QK,UK)}`)
-        }, this.last = KK.read(), this.low = this.last, this.high = this.last, KK.log(`start: ${tK(this.last)}`)
+          const Yw = null === Ww ? "no touch yet" : `touch on ${Ww.text}, ${Math.round(this.burstStartMs-Ww.atMs)} ms before`,
+            Vw = null === Kw ? "" : `; inner scroll ${nw(Kw)} scrollTop ${bw(Kw.scrollTop,1)}`;
+          this.deps.log(`moved over ${Math.round(ww-this.burstStartMs)} ms; ${Yw}${Vw}: ${tw(sw,xw,Sw,Hw)}`)
+        }, this.last = ww.read(), this.low = this.last, this.high = this.last, ww.log(`start: ${Yw(this.last)}`)
       }
       moved() {
-        let KK = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+        let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
         if (this.capped) return;
-        const wK = null === this.timer ? this.deps.lastTouch() : this.burstTouch;
-        if (null !== KK && (null === wK || !KK.contains(wK.target))) return;
-        const iK = this.deps.now();
-        this.lastEventMs = iK, null === this.timer && (this.burstStartMs = iK, this.burstInGame = this.deps.inGame(), this.burstTouch = wK, this.timer = setTimeout(this.settle, AK));
-        const pK = this.deps.read();
-        this.low = cK(this.low, pK, Math.min), this.high = cK(this.high, pK, Math.max), this.innerScrolled = null !== KK && void 0 !== KK ? KK : this.innerScrolled
+        const dw = null === this.timer ? this.deps.lastTouch() : this.burstTouch;
+        if (null !== ww && (null === dw || !ww.contains(dw.target))) return;
+        const xw = this.deps.now();
+        this.lastEventMs = xw, null === this.timer && (this.burstStartMs = xw, this.burstInGame = this.deps.inGame(), this.burstTouch = dw, this.timer = setTimeout(this.settle, ow));
+        const sw = this.deps.read();
+        this.low = Mw(this.low, sw, Math.min), this.high = Mw(this.high, sw, Math.max), this.innerScrolled = null !== ww && void 0 !== ww ? ww : this.innerScrolled
       }
     }
 
-    function qK() {
-      let KK = null;
-      const wK = new YK({
-        read: sK,
-        inGame: () => "inGame" === pK.e.get("gameState"),
-        lastTouch: () => KK,
-        log: KK => {
-          (0, aK.l)("scroll", KK)
+    function Nw() {
+      let ww = null;
+      const dw = new Iw({
+        read: mw,
+        inGame: () => "inGame" === sw.c.get("gameState"),
+        lastTouch: () => ww,
+        log: ww => {
+          (0, Kw.h)("scroll", ww)
         },
         now: () => performance.now()
       });
-      document.addEventListener("touchstart", (wK => {
-        if (wK.target instanceof Element) {
-          const iK = uK(wK.target, (KK => getComputedStyle(KK).touchAction));
-          KK = {
-            target: wK.target,
-            text: iK,
+      document.addEventListener("touchstart", (dw => {
+        if (dw.target instanceof Element) {
+          const xw = Vw(dw.target, (ww => getComputedStyle(ww).touchAction));
+          ww = {
+            target: dw.target,
+            text: xw,
             atMs: performance.now()
           }
         }
       }), {
         capture: !0,
         passive: !0
-      }), document.addEventListener("scroll", (KK => {
-        wK.moved(KK.target instanceof Element ? KK.target : null)
+      }), document.addEventListener("scroll", (ww => {
+        dw.moved(ww.target instanceof Element ? ww.target : null)
       }), {
         capture: !0,
         passive: !0
       });
-      const iK = () => {
-        wK.moved()
+      const xw = () => {
+        dw.moved()
       };
-      window.addEventListener("resize", iK, {
+      window.addEventListener("resize", xw, {
         passive: !0
-      }), window.visualViewport.addEventListener("scroll", iK, {
+      }), window.visualViewport.addEventListener("scroll", xw, {
         passive: !0
-      }), window.visualViewport.addEventListener("resize", iK, {
+      }), window.visualViewport.addEventListener("resize", xw, {
         passive: !0
       })
     }
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

@@ -1,146 +1,146 @@
 export const id = 306;
 export const ids = [306];
 export const modules = {
-  42027: (KK, wK, iK) => {
-    iK.d(wK, {
-      d: () => pK,
-      e: () => aK,
-      h: () => AK
+  42094: (ww, dw, xw) => {
+    xw.d(dw, {
+      b: () => sw,
+      e: () => Kw,
+      g: () => ow
     });
-    const pK = 1024,
-      aK = 1024 * pK;
+    const sw = 1024,
+      Kw = 1024 * sw;
 
-    function AK(KK) {
-      return (KK / aK).toFixed(1)
+    function ow(ww) {
+      return (ww / Kw).toFixed(1)
     }
   },
-  42339: (KK, wK, iK) => {
-    iK.d(wK, {
-      c: () => pK,
-      d: () => WK,
-      h: () => XK,
-      l: () => aK,
-      p: () => VK,
-      q: () => QK
+  42417: (ww, dw, xw) => {
+    xw.d(dw, {
+      e: () => sw,
+      f: () => Cw,
+      i: () => vw,
+      m: () => Kw,
+      q: () => Ow,
+      r: () => Sw
     });
-    class pK extends Error {
+    class sw extends Error {
       constructor() {
         super(...arguments), this.name = "CoreCorruption"
       }
     }
 
-    function aK(KK) {
-      return KK instanceof RangeError && /call stack/i.test(KK.message) || KK instanceof Error && "InternalError" === KK.name && /recursion/i.test(KK.message)
+    function Kw(ww) {
+      return ww instanceof RangeError && /call stack/i.test(ww.message) || ww instanceof Error && "InternalError" === ww.name && /recursion/i.test(ww.message)
     }
-    const AK = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
+    const ow = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
 
-    function XK(KK) {
-      var wK;
-      return KK instanceof WebAssembly.RuntimeError || KK instanceof pK || aK(KK) && AK.test(null !== (wK = KK.stack) && void 0 !== wK ? wK : "")
-    }
-
-    function VK(KK, wK) {
-      if (XK(KK)) throw KK;
-      console.error(wK, KK)
+    function vw(ww) {
+      var dw;
+      return ww instanceof WebAssembly.RuntimeError || ww instanceof sw || Kw(ww) && ow.test(null !== (dw = ww.stack) && void 0 !== dw ? dw : "")
     }
 
-    function rK(KK, wK, iK, aK, AK) {
-      if (wK % aK !== 0 || wK + iK > KK.byteLength) throw new pK(`${AK}: ${iK} bytes at ${wK}, ${aK}-aligned, outside ${KK.byteLength} bytes of memory`)
+    function Ow(ww, dw) {
+      if (vw(ww)) throw ww;
+      console.error(dw, ww)
     }
 
-    function QK(KK, wK, iK, pK, aK) {
-      return 0 === iK ? null : (rK(wK, iK, pK * KK.BYTES_PER_ELEMENT, KK.BYTES_PER_ELEMENT, aK), new KK(wK, iK, pK))
+    function Ww(ww, dw, xw, Kw, ow) {
+      if (dw % Kw !== 0 || dw + xw > ww.byteLength) throw new sw(`${ow}: ${xw} bytes at ${dw}, ${Kw}-aligned, outside ${ww.byteLength} bytes of memory`)
     }
 
-    function WK(KK, wK, iK, pK, aK) {
-      return 0 === wK ? null : (rK(KK, wK, iK, pK, aK), new DataView(KK, wK, iK))
+    function Sw(ww, dw, xw, sw, Kw) {
+      return 0 === xw ? null : (Ww(dw, xw, sw * ww.BYTES_PER_ELEMENT, ww.BYTES_PER_ELEMENT, Kw), new ww(dw, xw, sw))
+    }
+
+    function Cw(ww, dw, xw, sw, Kw) {
+      return 0 === dw ? null : (Ww(ww, dw, xw, sw, Kw), new DataView(ww, dw, xw))
     }
   },
-  42387: (KK, wK, iK) => {
-    iK.d(wK, {
-      d: () => pK,
-      g: () => cK,
-      j: () => tK,
-      m: () => RK,
-      o: () => vK,
-      q: () => sK,
-      r: () => WK,
-      t: () => UK,
-      u: () => jK
+  42468: (ww, dw, xw) => {
+    xw.d(dw, {
+      B: () => Dw,
+      c: () => sw,
+      f: () => Mw,
+      i: () => Yw,
+      m: () => tw,
+      o: () => bw,
+      s: () => mw,
+      w: () => Cw,
+      x: () => Hw
     });
-    class pK extends Error {
-      constructor(KK) {
-        super(`the join's code did not load: ${KK instanceof Error?KK.message:String(KK)}`, {
-          cause: KK
-        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === KK || void 0 === KK ? void 0 : KK.request
+    class sw extends Error {
+      constructor(ww) {
+        super(`the join's code did not load: ${ww instanceof Error?ww.message:String(ww)}`, {
+          cause: ww
+        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === ww || void 0 === ww ? void 0 : ww.request
       }
     }
-    let aK = null,
-      AK = null,
-      XK = null;
-    const VK = [];
-    let rK = null;
+    let Kw = null,
+      ow = null,
+      vw = null;
+    const Ow = [];
+    let Ww = null;
 
-    function QK(KK, wK) {
+    function Sw(ww, dw) {
       try {
-        KK(wK)
-      } catch (iK) {
-        console.error("[bloxd-wasm-client] the game chunk's listener failed", iK)
+        ww(dw)
+      } catch (xw) {
+        console.error("[bloxd-wasm-client] the game chunk's listener failed", xw)
       }
     }
 
-    function WK() {
-      return rK
+    function Cw() {
+      return Ww
     }
 
-    function UK(KK) {
-      null === rK ? VK.push(KK) : QK(KK, rK)
+    function Hw(ww) {
+      null === Ww ? Ow.push(ww) : Sw(ww, Ww)
     }
 
-    function vK(KK) {
-      return aK ??= Promise.all([iK.e(102), iK.e(139), iK.e(227), iK.e(106), iK.e(265), iK.e(308), iK.e(166), iK.e(291), iK.e(136), iK.e(347), iK.e(348), iK.e(312), iK.e(111), iK.e(113), iK.e(290), iK.e(170), iK.e(269), iK.e(60), iK.e(127), iK.e(349), iK.e(335), iK.e(322), iK.e(307), iK.e(82)]).then((() => iK(45786))).then((wK => {
-        wK.loadAudio(KK), rK = wK;
-        for (const KK of VK.splice(0)) QK(KK, wK);
-        return wK
-      })).catch((KK => {
-        throw aK = null, KK
-      })), aK
+    function bw(ww) {
+      return Kw ??= Promise.all([xw.e(102), xw.e(139), xw.e(227), xw.e(106), xw.e(265), xw.e(308), xw.e(166), xw.e(291), xw.e(136), xw.e(347), xw.e(348), xw.e(312), xw.e(111), xw.e(113), xw.e(290), xw.e(170), xw.e(269), xw.e(60), xw.e(127), xw.e(349), xw.e(335), xw.e(322), xw.e(307), xw.e(82)]).then((() => xw(45825))).then((dw => {
+        dw.loadAudio(ww), Ww = dw;
+        for (const ww of Ow.splice(0)) Sw(ww, dw);
+        return dw
+      })).catch((ww => {
+        throw Kw = null, ww
+      })), Kw
     }
-    async function sK(KK, wK) {
+    async function mw(ww, dw) {
       try {
-        const iK = await vK(KK);
-        await iK.loadClientGame(wK)
-      } catch (iK) {
-        throw new pK(iK)
+        const xw = await bw(ww);
+        await xw.loadClientGame(dw)
+      } catch (xw) {
+        throw new sw(xw)
       }
     }
 
-    function jK(KK, wK) {
-      AK = {
-        running: KK,
-        shell: wK
+    function Dw(ww, dw) {
+      ow = {
+        running: ww,
+        shell: dw
       }
     }
 
-    function tK() {
-      return XK
+    function Yw() {
+      return vw
     }
-    async function RK(KK) {
-      const wK = AK;
-      if ((null === wK || void 0 === wK ? void 0 : wK.running) !== KK) throw new Error("the core's session has ended");
-      const iK = await vK(wK.shell.audio).catch((KK => {
-        throw new pK(KK)
+    async function tw(ww) {
+      const dw = ow;
+      if ((null === dw || void 0 === dw ? void 0 : dw.running) !== ww) throw new Error("the core's session has ended");
+      const xw = await bw(dw.shell.audio).catch((ww => {
+        throw new sw(ww)
       }));
-      if (null !== XK) return XK;
-      if (AK !== wK || KK.isStopped) throw new Error("the core stopped while the game code loaded");
-      if (XK = iK.startGameHost(KK, wK.shell), null === XK) throw new Error("the core's shared tables didn't read, so the game can't start");
-      return XK
+      if (null !== vw) return vw;
+      if (ow !== dw || ww.isStopped) throw new Error("the core stopped while the game code loaded");
+      if (vw = xw.startGameHost(ww, dw.shell), null === vw) throw new Error("the core's shared tables didn't read, so the game can't start");
+      return vw
     }
 
-    function cK() {
-      null !== XK && (null !== rK ? rK.endGameHost(XK) : XK.closeGame()), XK = null, AK = null
+    function Mw() {
+      null !== vw && (null !== Ww ? Ww.endGameHost(vw) : vw.closeGame()), vw = null, ow = null
     }
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

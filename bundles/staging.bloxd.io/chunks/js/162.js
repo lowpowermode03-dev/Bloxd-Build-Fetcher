@@ -1,66 +1,66 @@
 export const id = 162;
 export const ids = [162, 167, 206];
 export const modules = {
-  8883: (KK, wK, iK) => {
-    iK.d(wK, {
-      d: () => WK,
-      g: () => QK
+  8755: (ww, dw, xw) => {
+    xw.d(dw, {
+      d: () => Cw,
+      g: () => Sw
     });
-    var pK = iK(59),
-      aK = iK(1974),
-      AK = iK(1496),
-      XK = iK(96),
-      VK = iK(6709),
-      rK = iK(1368);
+    var sw = xw(66),
+      Kw = xw(2053),
+      ow = xw(1567),
+      vw = xw(106),
+      Ow = xw(6629),
+      Ww = xw(1446);
 
-    function QK() {
-      return !(0, XK.isMobile)()
+    function Sw() {
+      return !(0, vw.isMobile)()
     }
 
-    function WK(KK) {
+    function Cw(ww) {
       let {
-        disabled: wK,
-        openFolderPicker: iK,
-        onFiles: XK
-      } = KK;
+        disabled: dw,
+        openFolderPicker: xw,
+        onFiles: vw
+      } = ww;
       const {
-        t: WK
-      } = (0, AK.C)(), UK = (0, pK.useRef)(null);
-      return (0, rK.jsxs)("div", {
+        t: Cw
+      } = (0, ow.I)(), Hw = (0, sw.useRef)(null);
+      return (0, Ww.jsxs)("div", {
         className: "PackPickButtons",
         "data-pad-mouse-only": !0,
-        children: [(0, rK.jsx)("input", {
-          ref: UK,
+        children: [(0, Ww.jsx)("input", {
+          ref: Hw,
           type: "file",
           accept: ".zip,application/zip",
           hidden: !0,
-          onChange: function(KK) {
-            const wK = Array.from(KK.target.files);
-            KK.target.value = "", XK(wK)
+          onChange: function(ww) {
+            const dw = Array.from(ww.target.files);
+            ww.target.value = "", vw(dw)
           }
-        }), QK() && (0, rK.jsx)(aK.f, {
-          disabled: wK,
-          onClick: iK,
-          children: WK("general:chooseFolder")
-        }), (0, rK.jsx)(aK.f, {
-          disabled: wK,
+        }), Sw() && (0, Ww.jsx)(Kw.f, {
+          disabled: dw,
+          onClick: xw,
+          children: Cw("general:chooseFolder")
+        }), (0, Ww.jsx)(Kw.f, {
+          disabled: dw,
           onClick: () => {
-            (0, VK.c)(UK.current)
+            (0, Ow.g)(Hw.current)
           },
-          children: WK("general:chooseZip")
+          children: Cw("general:chooseZip")
         })]
       })
     }
   },
-  11192: (KK, wK, iK) => {
-    iK.d(wK, {
-      c: () => VK,
-      d: () => rK
+  10964: (ww, dw, xw) => {
+    xw.d(dw, {
+      c: () => Ow,
+      g: () => Ww
     });
-    var pK = iK(1884),
-      aK = iK(8867),
-      AK = iK(1368);
-    const XK = {
+    var sw = xw(1943),
+      Kw = xw(8739),
+      ow = xw(1446);
+    const vw = {
       strict: "shaderPack:variantStrict",
       nonStrict: "shaderPack:variantNonStrict",
       terrain: "shaderPack:variantTerrain",
@@ -69,816 +69,816 @@ export const modules = {
       sky: "shaderPack:variantSky"
     };
 
-    function VK(KK) {
+    function Ow(ww) {
       let {
-        diagnostics: wK,
-        more: iK = 0,
-        t: pK
-      } = KK;
-      return (0, AK.jsxs)("ul", {
+        diagnostics: dw,
+        more: xw = 0,
+        t: sw
+      } = ww;
+      return (0, ow.jsxs)("ul", {
         className: "ShaderPackDiagnostics",
-        children: [wK.map(((KK, wK) => {
-          const iK = (0, aK.c)(KK),
-            VK = function(KK, wK) {
-              const iK = (0, aK.b)(null !== KK && void 0 !== KK ? KK : []);
-              if (0 === iK.length) return null;
-              return iK.map((KK => KK.map((KK => wK(XK[KK]))).join(", "))).join("; ")
-            }(KK.variants, pK);
-          return (0, AK.jsxs)("li", {
-            children: [iK && (0, AK.jsx)("span", {
+        children: [dw.map(((ww, dw) => {
+          const xw = (0, Kw.e)(ww),
+            Ow = function(ww, dw) {
+              const xw = (0, Kw.b)(null !== ww && void 0 !== ww ? ww : []);
+              if (0 === xw.length) return null;
+              return xw.map((ww => ww.map((ww => dw(vw[ww]))).join(", "))).join("; ")
+            }(ww.variants, sw);
+          return (0, ow.jsxs)("li", {
+            children: [xw && (0, ow.jsx)("span", {
               className: "ShaderPackDiagnosticLocation",
-              children: iK
-            }), KK.message, VK && (0, AK.jsx)("span", {
+              children: xw
+            }), ww.message, Ow && (0, ow.jsx)("span", {
               className: "ShaderPackDiagnosticVariants",
-              children: pK("shaderPack:onlyIn", {
-                variants: VK
+              children: sw("shaderPack:onlyIn", {
+                variants: Ow
               })
             })]
-          }, wK)
-        })), iK > 0 && (0, AK.jsx)("li", {
-          children: pK("shaderPack:moreErrors", {
-            count: String(iK)
+          }, dw)
+        })), xw > 0 && (0, ow.jsx)("li", {
+          children: sw("shaderPack:moreErrors", {
+            count: String(xw)
           })
         })]
       })
     }
 
-    function rK(KK) {
+    function Ww(ww) {
       let {
-        className: wK,
-        label: iK,
-        diagnostics: aK,
-        t: XK
-      } = KK;
-      return 0 === aK.length ? null : (0, AK.jsxs)(AK.Fragment, {
-        children: [(0, AK.jsxs)("div", {
-          className: wK,
-          children: [(0, AK.jsx)(pK.b, {
+        className: dw,
+        label: xw,
+        diagnostics: Kw,
+        t: vw
+      } = ww;
+      return 0 === Kw.length ? null : (0, ow.jsxs)(ow.Fragment, {
+        children: [(0, ow.jsxs)("div", {
+          className: dw,
+          children: [(0, ow.jsx)(sw.b, {
             name: "triangle-exclamation"
-          }), " ", XK(iK)]
-        }), (0, AK.jsx)(VK, {
-          diagnostics: aK,
-          t: XK
+          }), " ", vw(xw)]
+        }), (0, ow.jsx)(Ow, {
+          diagnostics: Kw,
+          t: vw
         })]
       })
     }
   },
-  11197: (KK, wK, iK) => {
-    iK.d(wK, {
-      c: () => tK,
-      g: () => RK
+  10972: (ww, dw, xw) => {
+    xw.d(dw, {
+      b: () => Yw,
+      f: () => tw
     });
-    var pK = iK(59),
-      aK = iK(1340),
-      AK = iK.n(aK),
-      XK = iK(8810),
-      VK = iK(1988),
-      rK = iK(1884),
-      QK = iK(1496),
-      WK = iK(11199),
-      UK = iK(6786),
-      vK = iK(8867),
-      sK = iK(8883),
-      jK = iK(1368);
+    var sw = xw(66),
+      Kw = xw(1412),
+      ow = xw.n(Kw),
+      vw = xw(8704),
+      Ow = xw(2059),
+      Ww = xw(1943),
+      Sw = xw(1567),
+      Cw = xw(10977),
+      Hw = xw(6713),
+      bw = xw(8739),
+      mw = xw(8755),
+      Dw = xw(1446);
 
-    function tK(KK) {
+    function Yw(ww) {
       let {
-        busy: wK,
-        disabled: iK,
-        onFiles: pK,
-        footer: aK
-      } = KK;
+        busy: dw,
+        disabled: xw,
+        onFiles: sw,
+        footer: Kw
+      } = ww;
       const {
-        t: WK
-      } = (0, QK.C)(), {
-        getRootProps: UK,
-        getInputProps: vK,
-        isDragActive: tK,
-        open: RK
-      } = (0, XK.d)({
-        onDrop: pK,
+        t: Cw
+      } = (0, Sw.I)(), {
+        getRootProps: Hw,
+        getInputProps: bw,
+        isDragActive: Yw,
+        open: tw
+      } = (0, vw.c)({
+        onDrop: sw,
         noClick: !0,
         noKeyboard: !0,
         useFsAccessApi: !1,
-        disabled: iK
+        disabled: xw
       });
-      return (0, jK.jsxs)("div", {
-        ...UK({
-          className: AK()("ShaderPackDropZone", {
-            ActiveDrag: tK,
-            Disabled: iK
+      return (0, Dw.jsxs)("div", {
+        ...Hw({
+          className: ow()("ShaderPackDropZone", {
+            ActiveDrag: Yw,
+            Disabled: xw
           })
         }),
-        children: [(0, jK.jsx)("input", {
-          ...vK({
+        children: [(0, Dw.jsx)("input", {
+          ...bw({
             webkitdirectory: "true"
           })
-        }), (0, jK.jsxs)("div", {
+        }), (0, Dw.jsxs)("div", {
           className: "ShaderPackDropZoneBody",
-          children: [wK && (0, jK.jsx)(VK.e, {}), !wK && (0, jK.jsxs)(jK.Fragment, {
-            children: [(0, jK.jsx)("div", {
+          children: [dw && (0, Dw.jsx)(Ow.b, {}), !dw && (0, Dw.jsxs)(Dw.Fragment, {
+            children: [(0, Dw.jsx)("div", {
               className: "ShaderPackDropZoneIcon",
-              children: (0, jK.jsx)(rK.b, {
+              children: (0, Dw.jsx)(Ww.b, {
                 name: "up-from-bracket"
               })
-            }), (0, jK.jsx)("div", {
+            }), (0, Dw.jsx)("div", {
               className: "ShaderPackDropZoneInstructions",
-              children: WK((0, sK.g)() ? "shaderPack:dropHere" : "shaderPack:chooseZipInstructions")
-            }), (0, jK.jsx)(sK.d, {
-              disabled: iK,
-              openFolderPicker: RK,
-              onFiles: pK
+              children: Cw((0, mw.g)() ? "shaderPack:dropHere" : "shaderPack:chooseZipInstructions")
+            }), (0, Dw.jsx)(mw.d, {
+              disabled: xw,
+              openFolderPicker: tw,
+              onFiles: sw
             })]
           })]
-        }), aK && (0, jK.jsx)("div", {
+        }), Kw && (0, Dw.jsx)("div", {
           className: "ShaderPackDropZoneFooter",
-          onDrop: KK => {
-            KK.preventDefault()
+          onDrop: ww => {
+            ww.preventDefault()
           },
-          children: aK
+          children: Kw
         })]
       })
     }
 
-    function RK(KK) {
+    function tw(ww) {
       const {
-        t: wK
-      } = (0, QK.C)(), [iK, aK] = (0, pK.useState)(!1), [AK, XK] = (0, pK.useState)(null), VK = (0, pK.useRef)(!1);
+        t: dw
+      } = (0, Sw.I)(), [xw, Kw] = (0, sw.useState)(!1), [ow, vw] = (0, sw.useState)(null), Ow = (0, sw.useRef)(!1);
       return {
-        loading: iK,
-        error: AK,
-        setError: XK,
-        onFiles: async function(iK) {
-          if (!VK.current) {
-            VK.current = !0, aK(!0), XK(null);
+        loading: xw,
+        error: ow,
+        setError: vw,
+        onFiles: async function(xw) {
+          if (!Ow.current) {
+            Ow.current = !0, Kw(!0), vw(null);
             try {
-              await KK(await (0, WK.c)(iK))
-            } catch (pK) {
-              pK instanceof UK.c ? XK((0, vK.f)(wK, pK.translationKey, pK.params)) : (console.error("Failed to load the shader pack", pK), XK(wK("shaderPack:unexpectedError")))
+              await ww(await (0, Cw.d)(xw))
+            } catch (sw) {
+              sw instanceof Hw.d ? vw((0, bw.i)(dw, sw.translationKey, sw.params)) : (console.error("Failed to load the shader pack", sw), vw(dw("shaderPack:unexpectedError")))
             } finally {
-              VK.current = !1, aK(!1)
+              Ow.current = !1, Kw(!1)
             }
           }
         }
       }
     }
   },
-  8867: (KK, wK, iK) => {
-    iK.d(wK, {
-      b: () => VK,
-      c: () => XK,
-      f: () => AK
+  8739: (ww, dw, xw) => {
+    xw.d(dw, {
+      b: () => Ow,
+      e: () => vw,
+      i: () => ow
     });
-    var pK = iK(8871);
-    const aK = [KK => KK.strict ? "strict" : "nonStrict", KK => KK.program];
+    var sw = xw(8742);
+    const Kw = [ww => ww.strict ? "strict" : "nonStrict", ww => ww.program];
 
-    function AK(KK, wK) {
-      let iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const pK = {};
-      for (const aK in iK) pK[aK] = `\0${aK}\0`;
-      return KK(wK, pK).replace(/\0(\w+)\0/g, ((KK, wK) => iK[wK]))
+    function ow(ww, dw) {
+      let xw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const sw = {};
+      for (const Kw in xw) sw[Kw] = `\0${Kw}\0`;
+      return ww(dw, sw).replace(/\0(\w+)\0/g, ((ww, dw) => xw[dw]))
     }
 
-    function XK(KK) {
-      return null === KK.file ? null : KK.line > 0 ? `${KK.file}:${KK.line}` : KK.file
+    function vw(ww) {
+      return null === ww.file ? null : ww.line > 0 ? `${ww.file}:${ww.line}` : ww.file
     }
 
-    function VK(KK) {
-      const wK = new Map(KK.map((KK => [rK(KK).join("."), KK])));
-      if (0 === wK.size) return [];
-      const iK = WK([...wK.values()]);
-      return 0 === iK[0].length ? [] : iK
+    function Ow(ww) {
+      const dw = new Map(ww.map((ww => [Ww(ww).join("."), ww])));
+      if (0 === dw.size) return [];
+      const xw = Cw([...dw.values()]);
+      return 0 === xw[0].length ? [] : xw
     }
 
-    function rK(KK) {
-      return aK.map((wK => wK(KK)))
+    function Ww(ww) {
+      return Kw.map((dw => dw(ww)))
     }
-    const QK = aK.map((KK => new Set(pK.e.map(KK)).size));
+    const Sw = Kw.map((ww => new Set(sw.i.map(ww)).size));
 
-    function WK(KK) {
-      const wK = aK.map((wK => new Set(KK.map(wK)))),
-        iK = wK.reduce(((KK, wK) => KK * wK.size), 1),
-        pK = wK.every(((KK, wK) => 1 === KK.size || KK.size === QK[wK]));
-      if (iK === KK.length && pK) return [aK.filter(((KK, iK) => 1 === wK[iK].size)).map((wK => wK(KK[0])))];
-      let AK = null;
-      for (let XK = 0; XK < aK.length; XK++) {
-        if (1 === wK[XK].size) continue;
-        const iK = UK(KK, aK[XK]).flatMap(WK);
-        (null === AK || iK.length < AK.length) && (AK = iK)
+    function Cw(ww) {
+      const dw = Kw.map((dw => new Set(ww.map(dw)))),
+        xw = dw.reduce(((ww, dw) => ww * dw.size), 1),
+        sw = dw.every(((ww, dw) => 1 === ww.size || ww.size === Sw[dw]));
+      if (xw === ww.length && sw) return [Kw.filter(((ww, xw) => 1 === dw[xw].size)).map((dw => dw(ww[0])))];
+      let ow = null;
+      for (let vw = 0; vw < Kw.length; vw++) {
+        if (1 === dw[vw].size) continue;
+        const xw = Hw(ww, Kw[vw]).flatMap(Cw);
+        (null === ow || xw.length < ow.length) && (ow = xw)
       }
-      return AK
+      return ow
     }
 
-    function UK(KK, wK) {
-      const iK = new Map;
-      for (const aK of KK) {
-        var pK;
-        const KK = wK(aK);
-        iK.set(KK, [...null !== (pK = iK.get(KK)) && void 0 !== pK ? pK : [], aK])
+    function Hw(ww, dw) {
+      const xw = new Map;
+      for (const Kw of ww) {
+        var sw;
+        const ww = dw(Kw);
+        xw.set(ww, [...null !== (sw = xw.get(ww)) && void 0 !== sw ? sw : [], Kw])
       }
-      return [...iK.values()]
+      return [...xw.values()]
     }
   },
-  11245: (KK, wK, iK) => {
-    iK.d(wK, {
-      c: () => vK
+  11026: (ww, dw, xw) => {
+    xw.d(dw, {
+      e: () => bw
     });
-    var pK = iK(59),
-      aK = iK(11163),
-      AK = iK(1496),
-      XK = iK(11154),
-      VK = iK(1368);
-    const rK = "\ue000",
-      QK = "\ue001",
-      WK = new RegExp(`([${rK}${QK}])`);
+    var sw = xw(66),
+      Kw = xw(10936),
+      ow = xw(1567),
+      vw = xw(10930),
+      Ow = xw(1446);
+    const Ww = "\ue000",
+      Sw = "\ue001",
+      Cw = new RegExp(`([${Ww}${Sw}])`);
 
-    function UK(KK) {
+    function Hw(ww) {
       let {
-        href: wK,
-        text: iK
-      } = KK;
-      return (0, VK.jsx)("a", {
+        href: dw,
+        text: xw
+      } = ww;
+      return (0, Ow.jsx)("a", {
         className: "ShaderPackHelpLink",
-        href: wK,
+        href: dw,
         target: "_blank",
         rel: "noopener noreferrer",
-        children: iK
+        children: xw
       })
     }
 
-    function vK(KK) {
+    function bw(ww) {
       let {
-        className: wK
-      } = KK;
+        className: dw
+      } = ww;
       const {
-        t: iK
-      } = (0, AK.C)(), vK = iK("shaderPackListing:bloxdhubHelp", {
-        site: rK,
-        docs: QK
-      }).split(WK);
-      return (0, VK.jsx)("p", {
-        className: wK,
-        children: vK.map(((KK, wK) => KK === rK ? (0, VK.jsx)(UK, {
-          href: aK.j,
-          text: aK.c
-        }, wK) : KK === QK ? (0, VK.jsx)(UK, {
-          href: XK.d,
-          text: iK("shaderPackListing:docsLinkText")
-        }, wK) : (0, VK.jsx)(pK.Fragment, {
-          children: KK
-        }, wK)))
+        t: xw
+      } = (0, ow.I)(), bw = xw("shaderPackListing:bloxdhubHelp", {
+        site: Ww,
+        docs: Sw
+      }).split(Cw);
+      return (0, Ow.jsx)("p", {
+        className: dw,
+        children: bw.map(((ww, dw) => ww === Ww ? (0, Ow.jsx)(Hw, {
+          href: Kw.h,
+          text: Kw.d
+        }, dw) : ww === Sw ? (0, Ow.jsx)(Hw, {
+          href: vw.c,
+          text: xw("shaderPackListing:docsLinkText")
+        }, dw) : (0, Ow.jsx)(sw.Fragment, {
+          children: ww
+        }, dw)))
       })
     }
   },
-  11189: (KK, wK, iK) => {
-    iK.r(wK), iK.d(wK, {
-      ShaderPackPublishForm: () => YK
+  10958: (ww, dw, xw) => {
+    xw.r(dw), xw.d(dw, {
+      ShaderPackPublishForm: () => Iw
     });
-    var pK = iK(59),
-      aK = iK(11163),
-      AK = iK(693),
-      XK = iK(8877),
-      VK = iK(1884),
-      rK = iK(1974),
-      QK = iK(2337),
-      WK = iK(1397),
-      UK = iK(11192),
-      vK = iK(11197),
-      sK = iK(2018),
-      jK = iK(1496),
-      tK = iK(11204),
-      RK = iK(11225),
-      cK = iK(11154),
-      PK = iK(11245),
-      uK = iK(1368);
+    var sw = xw(66),
+      Kw = xw(10936),
+      ow = xw(776),
+      vw = xw(8748),
+      Ow = xw(1943),
+      Ww = xw(2053),
+      Sw = xw(2456),
+      Cw = xw(1473),
+      Hw = xw(10964),
+      bw = xw(10972),
+      mw = xw(2100),
+      Dw = xw(1567),
+      Yw = xw(10986),
+      tw = xw(11009),
+      Mw = xw(10930),
+      nw = xw(11026),
+      Vw = xw(1446);
 
-    function YK(KK) {
-      var wK, iK, UK;
+    function Iw(ww) {
+      var dw, xw, Hw;
       let {
-        existing: YK,
-        onPublished: gK
-      } = KK;
+        existing: Iw,
+        onPublished: Pw
+      } = ww;
       const {
-        t: IK
-      } = (0, jK.C)(), {
-        userContext: LK,
-        isUserContextUpdating: HK
-      } = (0, WK.c)(), [hK, NK] = (0, pK.useState)(null), [bK, CK] = (0, pK.useState)(0), [DK, JK] = (0, pK.useState)(null !== (wK = null === YK || void 0 === YK ? void 0 : YK.name) && void 0 !== wK ? wK : ""), MK = (0, pK.useRef)(DK), OK = (0, pK.useRef)(""), dK = KK => {
-        MK.current = KK, JK(KK)
-      }, [fK, eK] = (0, pK.useState)(null !== (iK = null === YK || void 0 === YK ? void 0 : YK.description) && void 0 !== iK ? iK : ""), oK = (0, pK.useRef)(fK), FK = (0, pK.useRef)(""), ZK = KK => {
-        oK.current = KK, eK(KK)
-      }, [xK, yK] = (0, pK.useState)(!1), {
-        loading: zK,
-        error: SK,
-        setError: mK,
-        onFiles: TK
-      } = (0, vK.g)((async KK => {
-        const wK = await (0, tK.loadPageShaderPackCompiler)();
-        if (!wK) return void mK(IK("shaderPack:compilerUnavailable"));
-        const iK = await (0, RK.h)(wK, KK.files);
-        if (NK({
-            pack: KK,
-            validation: iK,
-            sourceBytes: (0, XK.A)(KK.files)
-          }), !YK) {
-          var pK;
-          if ("" !== MK.current.trim() && MK.current !== OK.current || (OK.current = (0, aK.S)(KK.manifest.name.trim(), aK.C), dK(OK.current)), "" === oK.current.trim() || oK.current === FK.current) FK.current = (0, aK.S)((null !== (pK = KK.manifest.description) && void 0 !== pK ? pK : "").trim(), aK.r), ZK(FK.current);
-          CK((KK => KK + 1))
+        t: yw
+      } = (0, Dw.I)(), {
+        userContext: Ew,
+        isUserContextUpdating: fw
+      } = (0, Cw.b)(), [Jw, pw] = (0, sw.useState)(null), [Tw, Uw] = (0, sw.useState)(0), [iw, aw] = (0, sw.useState)(null !== (dw = null === Iw || void 0 === Iw ? void 0 : Iw.name) && void 0 !== dw ? dw : ""), Aw = (0, sw.useRef)(iw), jw = (0, sw.useRef)(""), hw = ww => {
+        Aw.current = ww, aw(ww)
+      }, [qw, uw] = (0, sw.useState)(null !== (xw = null === Iw || void 0 === Iw ? void 0 : Iw.description) && void 0 !== xw ? xw : ""), rw = (0, sw.useRef)(qw), lw = (0, sw.useRef)(""), kw = ww => {
+        rw.current = ww, uw(ww)
+      }, [Qw, Rw] = (0, sw.useState)(!1), {
+        loading: zw,
+        error: ew,
+        setError: Gw,
+        onFiles: Fw
+      } = (0, bw.f)((async ww => {
+        const dw = await (0, Yw.loadPageShaderPackCompiler)();
+        if (!dw) return void Gw(yw("shaderPack:compilerUnavailable"));
+        const xw = await (0, tw.j)(dw, ww.files);
+        if (pw({
+            pack: ww,
+            validation: xw,
+            sourceBytes: (0, vw.A)(ww.files)
+          }), !Iw) {
+          var sw;
+          if ("" !== Aw.current.trim() && Aw.current !== jw.current || (jw.current = (0, Kw.W)(ww.manifest.name.trim(), Kw.D), hw(jw.current)), "" === rw.current.trim() || rw.current === lw.current) lw.current = (0, Kw.W)((null !== (sw = ww.manifest.description) && void 0 !== sw ? sw : "").trim(), Kw.s), kw(lw.current);
+          Uw((ww => ww + 1))
         }
-      })), GK = !HK && !LK.isLoggedIn() && !AK.e.offlineMode, EK = DK.trim(), kK = EK.length < aK.D, lK = null !== hK && !1 !== (null === (UK = hK.validation) || void 0 === UK ? void 0 : UK.ok) && !zK && !kK && !GK && !HK;
-      return (0, uK.jsxs)("div", {
+      })), Zw = !fw && !Ew.isLoggedIn() && !ow.c.offlineMode, Xw = iw.trim(), Bw = Xw.length < Kw.F, Lw = null !== Jw && !1 !== (null === (Hw = Jw.validation) || void 0 === Hw ? void 0 : Hw.ok) && !zw && !Bw && !Zw && !fw;
+      return (0, Vw.jsxs)("div", {
         className: "ShaderPackPublishForm",
-        children: [(0, uK.jsx)("p", {
+        children: [(0, Vw.jsx)("p", {
           className: "ShaderPackPublishIntro",
-          children: YK ? IK("shaderPackListing:uploadIntro", {
-            minutes: String(aK.I / 6e4)
-          }) : IK("shaderPackListing:publishIntro")
-        }), (0, uK.jsx)(PK.c, {
+          children: Iw ? yw("shaderPackListing:uploadIntro", {
+            minutes: String(Kw.I / 6e4)
+          }) : yw("shaderPackListing:publishIntro")
+        }), (0, Vw.jsx)(nw.e, {
           className: "ShaderPackPublishIntro"
-        }), GK && (0, uK.jsx)("div", {
+        }), Zw && (0, Vw.jsx)("div", {
           className: "ShaderPackPublishNote Warning",
-          children: IK("shaderPackListing:publishNeedsLogin")
-        }), (0, uK.jsx)(vK.c, {
-          busy: zK,
-          disabled: zK || xK,
-          onFiles: KK => {
-            NK(null), TK(KK)
+          children: yw("shaderPackListing:publishNeedsLogin")
+        }), (0, Vw.jsx)(bw.b, {
+          busy: zw,
+          disabled: zw || Qw,
+          onFiles: ww => {
+            pw(null), Fw(ww)
           }
-        }), hK && (0, uK.jsxs)("div", {
+        }), Jw && (0, Vw.jsxs)("div", {
           className: "ShaderPackPublishSummary",
-          children: [(0, uK.jsx)("div", {
+          children: [(0, Vw.jsx)("div", {
             className: "ShaderPackPublishPackName",
-            children: hK.pack.manifest.name
-          }), (0, uK.jsxs)("div", {
+            children: Jw.pack.manifest.name
+          }), (0, Vw.jsxs)("div", {
             className: "ShaderPackPublishPackSize",
-            children: [IK("shaderPackListing:sizeValue", {
-              kilobytes: String((0, cK.P)(hK.sourceBytes))
-            }), " \xb7", " ", IK("shaderPackListing:filesValue", {
-              files: String(hK.pack.files.length)
+            children: [yw("shaderPackListing:sizeValue", {
+              kilobytes: String((0, Mw.L)(Jw.sourceBytes))
+            }), " \xb7", " ", yw("shaderPackListing:filesValue", {
+              files: String(Jw.pack.files.length)
             })]
-          }), (0, uK.jsx)(qK, {
-            picked: hK
+          }), (0, Vw.jsx)(Nw, {
+            picked: Jw
           })]
-        }), !YK && (0, uK.jsxs)(uK.Fragment, {
-          children: [(0, uK.jsxs)("label", {
+        }), !Iw && (0, Vw.jsxs)(Vw.Fragment, {
+          children: [(0, Vw.jsxs)("label", {
             className: "ShaderPackPublishField",
-            children: [(0, uK.jsx)("span", {
-              children: IK("general:name")
-            }), (0, uK.jsx)(QK.d, {
+            children: [(0, Vw.jsx)("span", {
+              children: yw("general:name")
+            }), (0, Vw.jsx)(Sw.b, {
               className: "ShaderPackPublishInput",
-              defaultValue: DK,
-              maxLength: aK.C,
-              onValueChange: dK
-            }, bK), hK && kK && (0, uK.jsx)("span", {
+              defaultValue: iw,
+              maxLength: Kw.D,
+              onValueChange: hw
+            }, Tw), Jw && Bw && (0, Vw.jsx)("span", {
               className: "ShaderPackPublishHint",
-              children: IK("shaderPackListing:nameTooShort", {
-                min: String(aK.D)
+              children: yw("shaderPackListing:nameTooShort", {
+                min: String(Kw.F)
               })
             })]
-          }), (0, uK.jsxs)("label", {
+          }), (0, Vw.jsxs)("label", {
             className: "ShaderPackPublishField",
-            children: [(0, uK.jsx)("span", {
-              children: IK("general:description")
-            }), (0, uK.jsx)(QK.d, {
+            children: [(0, Vw.jsx)("span", {
+              children: yw("general:description")
+            }), (0, Vw.jsx)(Sw.b, {
               className: "ShaderPackPublishInput ShaderPackPublishDescription",
-              defaultValue: fK,
-              maxLength: aK.r,
-              onValueChange: ZK,
+              defaultValue: qw,
+              maxLength: Kw.s,
+              onValueChange: kw,
               useTextarea: !0
-            }, bK)]
+            }, Tw)]
           })]
-        }), SK && (0, uK.jsx)("div", {
+        }), ew && (0, Vw.jsx)("div", {
           className: "ShaderPackPublishNote Error",
-          children: SK
-        }), (0, uK.jsxs)(rK.k, {
+          children: ew
+        }), (0, Vw.jsxs)(Ww.m, {
           className: "ShaderPackPublishButton",
-          disabled: !lK,
-          loading: xK,
+          disabled: !Lw,
+          loading: Qw,
           onClick: () => {
             !async function() {
-              var KK;
-              if (!hK) return;
+              var ww;
+              if (!Jw) return;
               const {
-                name: wK,
-                description: iK
-              } = null !== YK && void 0 !== YK ? YK : {
-                name: EK,
-                description: fK.trim()
-              }, pK = {
-                packId: null !== (KK = null === YK || void 0 === YK ? void 0 : YK.packId) && void 0 !== KK ? KK : null,
-                name: wK,
-                description: iK,
-                apiVersion: hK.pack.manifest.apiVersion,
-                files: (0, XK.x)(hK.pack.files),
-                keepCircleShadows: !0 === hK.pack.manifest.keepCircleShadows
+                name: dw,
+                description: xw
+              } = null !== Iw && void 0 !== Iw ? Iw : {
+                name: Xw,
+                description: qw.trim()
+              }, sw = {
+                packId: null !== (ww = null === Iw || void 0 === Iw ? void 0 : Iw.packId) && void 0 !== ww ? ww : null,
+                name: dw,
+                description: xw,
+                apiVersion: Jw.pack.manifest.apiVersion,
+                files: (0, vw.w)(Jw.pack.files),
+                keepCircleShadows: !0 === Jw.pack.manifest.keepCircleShadows
               };
-              if ((new TextEncoder).encode(JSON.stringify(pK)).byteLength > 1024 * aK.Q) mK(IK("shaderPackListing:publishTooBig", {
-                kilobytes: String(aK.Q)
+              if ((new TextEncoder).encode(JSON.stringify(sw)).byteLength > 1024 * Kw.T) Gw(yw("shaderPackListing:publishTooBig", {
+                kilobytes: String(Kw.T)
               }));
               else {
-                yK(!0), mK(null);
+                Rw(!0), Gw(null);
                 try {
-                  gK(await sK.e.publishShaderPack(LK, pK))
-                } catch (AK) {
-                  console.error("Failed to publish the shader pack", AK), mK((0, cK.w)(AK, IK, "shaderPackListing:publishFailed"))
+                  Pw(await mw.d.publishShaderPack(Ew, sw))
+                } catch (ow) {
+                  console.error("Failed to publish the shader pack", ow), Gw((0, Mw.x)(ow, yw, "shaderPackListing:publishFailed"))
                 } finally {
-                  yK(!1)
+                  Rw(!1)
                 }
               }
             }()
           },
-          children: [(0, uK.jsx)(VK.b, {
+          children: [(0, Vw.jsx)(Ow.b, {
             name: "upload"
-          }), " ", IK(YK ? "shaderPackListing:uploadButton" : "shaderPackListing:publishButton")]
+          }), " ", yw(Iw ? "shaderPackListing:uploadButton" : "shaderPackListing:publishButton")]
         })]
       })
     }
 
-    function qK(KK) {
-      var wK;
+    function Nw(ww) {
+      var dw;
       let {
-        picked: iK
-      } = KK;
+        picked: xw
+      } = ww;
       const {
-        t: pK
-      } = (0, jK.C)(), {
-        validation: aK
-      } = iK;
-      if (null === aK) return (0, uK.jsx)("div", {
+        t: sw
+      } = (0, Dw.I)(), {
+        validation: Kw
+      } = xw;
+      if (null === Kw) return (0, Vw.jsx)("div", {
         className: "ShaderPackPublishNote",
-        children: pK("shaderPackListing:publishUnchecked")
+        children: sw("shaderPackListing:publishUnchecked")
       });
-      if (!aK.ok) {
+      if (!Kw.ok) {
         const {
-          forWarnings: KK,
-          errors: wK,
-          warnings: iK
-        } = (0, RK.e)(aK);
-        return (0, uK.jsxs)(uK.Fragment, {
-          children: [(0, uK.jsxs)("div", {
+          forWarnings: ww,
+          errors: dw,
+          warnings: xw
+        } = (0, tw.c)(Kw);
+        return (0, Vw.jsxs)(Vw.Fragment, {
+          children: [(0, Vw.jsxs)("div", {
             className: "ShaderPackPublishNote Error",
-            children: [(0, uK.jsx)(VK.b, {
+            children: [(0, Vw.jsx)(Ow.b, {
               name: "triangle-exclamation"
-            }), " ", pK(KK ? "shaderPack:notThisBrowser" : "shaderPackListing:publishHasErrors")]
-          }), (0, uK.jsx)(UK.c, {
-            diagnostics: wK,
-            more: aK.moreErrors,
-            t: pK
-          }), (0, uK.jsx)(UK.d, {
+            }), " ", sw(ww ? "shaderPack:notThisBrowser" : "shaderPackListing:publishHasErrors")]
+          }), (0, Vw.jsx)(Hw.c, {
+            diagnostics: dw,
+            more: Kw.moreErrors,
+            t: sw
+          }), (0, Vw.jsx)(Hw.g, {
             className: "ShaderPackPublishNote Warning",
             label: "shaderPack:notEveryBrowser",
-            diagnostics: iK,
-            t: pK
+            diagnostics: xw,
+            t: sw
           })]
         })
       }
-      return (0, uK.jsxs)(uK.Fragment, {
-        children: [(0, uK.jsxs)("div", {
+      return (0, Vw.jsxs)(Vw.Fragment, {
+        children: [(0, Vw.jsxs)("div", {
           className: "ShaderPackPublishNote Ready",
-          children: [(0, uK.jsx)(VK.b, {
+          children: [(0, Vw.jsx)(Ow.b, {
             name: "circle-check"
-          }), " ", pK("shaderPackListing:publishReady")]
-        }), (0, uK.jsx)(UK.d, {
+          }), " ", sw("shaderPackListing:publishReady")]
+        }), (0, Vw.jsx)(Hw.g, {
           className: "ShaderPackPublishNote Warning",
           label: "shaderPack:offInStrict",
-          diagnostics: aK.offInStrict,
-          t: pK
-        }), (0, uK.jsx)(UK.d, {
+          diagnostics: Kw.offInStrict,
+          t: sw
+        }), (0, Vw.jsx)(Hw.g, {
           className: "ShaderPackPublishNote Warning",
           label: "shaderPack:notEveryBrowser",
-          diagnostics: null !== (wK = aK.warnings) && void 0 !== wK ? wK : [],
-          t: pK
+          diagnostics: null !== (dw = Kw.warnings) && void 0 !== dw ? dw : [],
+          t: sw
         })]
       })
     }
   },
-  8871: (KK, wK, iK) => {
-    iK.d(wK, {
-      d: () => pK.e,
-      e: () => aK,
-      h: () => pK.m
+  8742: (ww, dw, xw) => {
+    xw.d(dw, {
+      e: () => sw.h,
+      i: () => Kw,
+      l: () => sw.o
     });
-    var pK = iK(8877);
-    const aK = [!1, !0].flatMap((KK => ["terrain", "liquid", "model", "sky"].map((wK => ({
-      strict: KK,
-      program: wK
+    var sw = xw(8748);
+    const Kw = [!1, !0].flatMap((ww => ["terrain", "liquid", "model", "sky"].map((dw => ({
+      strict: ww,
+      program: dw
     })))))
   },
-  11216: (KK, wK, iK) => {
-    iK.d(wK, {
-      d: () => XK,
-      shaderPackTextures: () => VK
+  11e3: (ww, dw, xw) => {
+    xw.d(dw, {
+      d: () => vw,
+      shaderPackTextures: () => Ow
     });
-    var pK = iK(8877);
-    let aK = null,
-      AK = null;
+    var sw = xw(8748);
+    let Kw = null,
+      ow = null;
 
-    function XK() {
-      return AK ??= Promise.all([iK.e(102), iK.e(178)]).then((() => iK(44337))).then((KK => {
+    function vw() {
+      return ow ??= Promise.all([xw.e(102), xw.e(178)]).then((() => xw(44371))).then((ww => {
         let {
-          FORMER_BLOCK_IMAGE_NAMES: wK,
-          textureNameToIndex: iK,
-          textureAnimationData: AK
-        } = KK;
-        return aK ??= (0, pK.h)(iK, AK, wK), aK
-      })), AK
+          FORMER_BLOCK_IMAGE_NAMES: dw,
+          textureNameToIndex: xw,
+          textureAnimationData: ow
+        } = ww;
+        return Kw ??= (0, sw.l)(xw, ow, dw), Kw
+      })), ow
     }
 
-    function VK() {
-      if (null === aK) throw new Error("Shader pack textures read before loadShaderPackTextures");
-      return aK
+    function Ow() {
+      if (null === Kw) throw new Error("Shader pack textures read before loadShaderPackTextures");
+      return Kw
     }
   },
-  11225: (KK, wK, iK) => {
-    iK.d(wK, {
-      e: () => WK,
-      f: () => sK,
-      h: () => UK
+  11009: (ww, dw, xw) => {
+    xw.d(dw, {
+      c: () => Cw,
+      f: () => mw,
+      j: () => Hw
     });
-    var pK = iK(6479),
-      aK = iK(11228),
-      AK = iK(11236),
-      XK = iK(11216),
-      VK = iK(739);
-    const rK = 100,
-      QK = ["Not implemented as constant expression", "invalid `switch` case selector value"];
+    var sw = xw(6421),
+      Kw = xw(11018),
+      ow = xw(11021),
+      vw = xw(11e3),
+      Ow = xw(842);
+    const Ww = 100,
+      Sw = ["Not implemented as constant expression", "invalid `switch` case selector value"];
 
-    function WK(KK) {
-      var wK;
-      const iK = null !== (wK = KK.warnings) && void 0 !== wK ? wK : [],
-        pK = KK.errors.length > 0 && 0 === KK.moreErrors && KK.errors.every((KK => null !== KK.file && QK.some((wK => KK.message.includes(wK))) && iK.some((wK => wK.file === KK.file && wK.line === KK.line))));
-      return pK ? {
-        forWarnings: pK,
-        errors: iK,
+    function Cw(ww) {
+      var dw;
+      const xw = null !== (dw = ww.warnings) && void 0 !== dw ? dw : [],
+        sw = ww.errors.length > 0 && 0 === ww.moreErrors && ww.errors.every((ww => null !== ww.file && Sw.some((dw => ww.message.includes(dw))) && xw.some((dw => dw.file === ww.file && dw.line === ww.line))));
+      return sw ? {
+        forWarnings: sw,
+        errors: xw,
         warnings: []
       } : {
-        forWarnings: pK,
-        errors: KK.errors,
-        warnings: iK
+        forWarnings: sw,
+        errors: ww.errors,
+        warnings: xw
       }
     }
 
-    function UK(KK, wK, iK) {
-      let pK = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, VK.y)();
-      return vK(KK, KK.Tm(wK, (0, XK.shaderPackTextures)()), iK, pK)
+    function Hw(ww, dw, xw) {
+      let sw = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, Ow.t)();
+      return bw(ww, ww.mG(dw, (0, vw.shaderPackTextures)()), xw, sw)
     }
-    async function vK(KK, wK, iK, aK) {
-      if (wK.errors.length > 0) return jK(KK, wK.errors, wK);
-      const AK = await
-      function(KK) {
-        return (0, VK.b)(KK, "validate the shader pack")
-      }(aK);
-      if (!AK) return null;
-      if (void 0 !== iK && (0, pK.s)(iK)) return jK(KK, [], wK);
-      const XK = await async function(KK) {
+    async function bw(ww, dw, xw, Kw) {
+      if (dw.errors.length > 0) return Dw(ww, dw.errors, dw);
+      const ow = await
+      function(ww) {
+        return (0, Ow.b)(ww, "validate the shader pack")
+      }(Kw);
+      if (!ow) return null;
+      if (void 0 !== xw && (0, sw.v)(xw)) return Dw(ww, [], dw);
+      const vw = await async function(ww) {
         try {
-          return await KK.requestDevice()
-        } catch (wK) {
-          return console.error("Couldn't get a WebGPU device to validate the shader pack.", wK), null
+          return await ww.requestDevice()
+        } catch (dw) {
+          return console.error("Couldn't get a WebGPU device to validate the shader pack.", dw), null
         }
-      }(AK);
-      if (!XK) return null;
-      let rK = !1;
-      XK.lost.then((() => {
-        rK = !0
+      }(ow);
+      if (!vw) return null;
+      let Ww = !1;
+      vw.lost.then((() => {
+        Ww = !0
       }));
       try {
-        const iK = await Promise.all(wK.validationModules.map((wK => async function(KK, wK, iK) {
-          wK.pushErrorScope("validation");
-          const pK = wK.createShaderModule({
-              code: iK.code
+        const xw = await Promise.all(dw.validationModules.map((dw => async function(ww, dw, xw) {
+          dw.pushErrorScope("validation");
+          const sw = dw.createShaderModule({
+              code: xw.code
             }),
-            aK = wK.popErrorScope(),
+            Kw = dw.popErrorScope(),
             {
-              messages: AK
-            } = await pK.getCompilationInfo(),
-            XK = AK.filter((KK => "error" === KK.type)).map((wK => KK.mapValidationMessage(iK, wK))),
-            VK = await aK;
-          VK && 0 === XK.length && XK.push({
+              messages: ow
+            } = await sw.getCompilationInfo(),
+            vw = ow.filter((ww => "error" === ww.type)).map((dw => ww.mapValidationMessage(xw, dw))),
+            Ow = await Kw;
+          Ow && 0 === vw.length && vw.push({
             file: null,
             line: 0,
-            message: VK.message,
-            variants: [iK.key]
+            message: Ow.message,
+            variants: [xw.key]
           });
-          return XK
-        }(KK, XK, wK))));
-        return rK ? null : jK(KK, KK.XT(iK.flat()), wK)
-      } catch (QK) {
-        return console.error("Couldn't validate the shader pack on WebGPU.", QK), null
+          return vw
+        }(ww, vw, dw))));
+        return Ww ? null : Dw(ww, ww.YG(xw.flat()), dw)
+      } catch (Sw) {
+        return console.error("Couldn't validate the shader pack on WebGPU.", Sw), null
       } finally {
-        XK.destroy()
+        vw.destroy()
       }
     }
-    async function sK(KK, wK) {
-      var iK, pK;
-      let rK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => wK.Tm((0, AK.storedShaderPackFiles)(KK), (0, XK.shaderPackTextures)());
-      if (!(0, AK.shaderPackNeedsCheck)(KK, wK) || (0, AK.isOtherApiVersion)(KK) || null !== (iK = KK.validation) && void 0 !== iK && iK.failedInGame) return KK;
-      const QK = await vK(wK, rK(), (0, aK.shippedPresetOf)(KK), (0, VK.y)());
-      if (!QK) return KK;
-      const WK = !1 === (null === (pK = KK.validation) || void 0 === pK ? void 0 : pK.ok) && !KK.validation.fromRecheck,
-        UK = {
-          ...KK,
-          validation: WK ? QK : {
-            ...QK,
+    async function mw(ww, dw) {
+      var xw, sw;
+      let Ww = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => dw.mG((0, ow.storedShaderPackFiles)(ww), (0, vw.shaderPackTextures)());
+      if (!(0, ow.shaderPackNeedsCheck)(ww, dw) || (0, ow.isOtherApiVersion)(ww) || null !== (xw = ww.validation) && void 0 !== xw && xw.failedInGame) return ww;
+      const Sw = await bw(dw, Ww(), (0, Kw.shippedPresetOf)(ww), (0, Ow.t)());
+      if (!Sw) return ww;
+      const Cw = !1 === (null === (sw = ww.validation) || void 0 === sw ? void 0 : sw.ok) && !ww.validation.fromRecheck,
+        Hw = {
+          ...ww,
+          validation: Cw ? Sw : {
+            ...Sw,
             fromRecheck: !0
           }
         };
-      return await (0, AK.replaceShaderPack)(KK, UK, wK) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), UK
+      return await (0, ow.replaceShaderPack)(ww, Hw, dw) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), Hw
     }
 
-    function jK(KK, wK, iK) {
+    function Dw(ww, dw, xw) {
       return {
-        headerVersion: (0, AK.pageShaderPackValidationVersion)(KK),
-        ok: 0 === wK.length,
-        errors: wK.slice(0, rK),
-        moreErrors: Math.max(0, wK.length - rK),
-        offInStrict: iK.offInStrict,
-        warnings: iK.warnings
+        headerVersion: (0, ow.pageShaderPackValidationVersion)(ww),
+        ok: 0 === dw.length,
+        errors: dw.slice(0, Ww),
+        moreErrors: Math.max(0, dw.length - Ww),
+        offInStrict: xw.offInStrict,
+        warnings: xw.warnings
       }
     }
   },
-  8877: (KK, wK, iK) => {
-    iK.d(wK, {
-      A: () => vK,
-      c: () => VK,
-      d: () => XK,
-      e: () => pK,
-      h: () => tK,
-      i: () => UK,
-      m: () => aK,
-      q: () => AK,
-      t: () => QK,
-      x: () => WK
+  8748: (ww, dw, xw) => {
+    xw.d(dw, {
+      A: () => bw,
+      b: () => Ow,
+      f: () => vw,
+      h: () => sw,
+      l: () => Yw,
+      m: () => Hw,
+      o: () => Kw,
+      s: () => ow,
+      u: () => Sw,
+      w: () => Cw
     });
-    const pK = 5;
+    const sw = 5;
 
-    function aK(KK) {
-      return KK === pK
+    function Kw(ww) {
+      return ww === sw
     }
 
-    function AK(KK) {
-      return [...KK.features]
+    function ow(ww) {
+      return [...ww.features]
     }
-    const XK = 262144,
-      VK = 256,
-      rK = 256;
+    const vw = 262144,
+      Ow = 256,
+      Ww = 256;
 
-    function QK(KK) {
-      if ("object" !== typeof KK || null === KK || Array.isArray(KK)) return "The pack has no files.";
-      const wK = [];
-      for (const [iK, pK] of Object.entries(KK)) {
-        if ("string" !== typeof pK) return `${iK} isn't text.`;
-        wK.push({
-          path: iK,
-          source: pK
+    function Sw(ww) {
+      if ("object" !== typeof ww || null === ww || Array.isArray(ww)) return "The pack has no files.";
+      const dw = [];
+      for (const [xw, sw] of Object.entries(ww)) {
+        if ("string" !== typeof sw) return `${xw} isn't text.`;
+        dw.push({
+          path: xw,
+          source: sw
         })
       }
-      return wK.sort(((KK, wK) => UK(KK.path, wK.path))),
-        function(KK) {
-          if (0 === KK.length) return "The pack has no .wgsl files.";
-          if (KK.length > VK) return `The pack has more than ${VK} .wgsl files.`;
-          const wK = new Set;
+      return dw.sort(((ww, dw) => Hw(ww.path, dw.path))),
+        function(ww) {
+          if (0 === ww.length) return "The pack has no .wgsl files.";
+          if (ww.length > Ow) return `The pack has more than ${Ow} .wgsl files.`;
+          const dw = new Set;
           for (const {
-              path: iK
+              path: xw
             }
-            of KK) {
-            const KK = sK(iK);
-            if (null !== KK) return KK;
-            if (wK.has(iK)) return `The pack has two files at ${iK}.`;
-            wK.add(iK)
+            of ww) {
+            const ww = mw(xw);
+            if (null !== ww) return ww;
+            if (dw.has(xw)) return `The pack has two files at ${xw}.`;
+            dw.add(xw)
           }
-          return vK(KK) > XK ? `The pack's .wgsl files are over ${XK/1024} KB in total.` : null
-        }(wK) ?? wK
+          return bw(ww) > vw ? `The pack's .wgsl files are over ${vw/1024} KB in total.` : null
+        }(dw) ?? dw
     }
 
-    function WK(KK) {
-      const wK = {};
-      for (const iK of KK) wK[iK.path] = iK.source;
-      return wK
+    function Cw(ww) {
+      const dw = {};
+      for (const xw of ww) dw[xw.path] = xw.source;
+      return dw
     }
 
-    function UK(KK, wK) {
-      return KK < wK ? -1 : KK > wK ? 1 : 0
+    function Hw(ww, dw) {
+      return ww < dw ? -1 : ww > dw ? 1 : 0
     }
 
-    function vK(KK) {
-      const wK = new TextEncoder;
-      let iK = 0;
+    function bw(ww) {
+      const dw = new TextEncoder;
+      let xw = 0;
       for (const {
-          source: pK
+          source: sw
         }
-        of KK) iK += wK.encode(pK).byteLength;
-      return iK
+        of ww) xw += dw.encode(sw).byteLength;
+      return xw
     }
 
-    function sK(KK) {
-      if (!KK.toLowerCase().endsWith(".wgsl")) return `${KK} isn't a .wgsl file.`;
-      if (KK.length > rK) return `A file path is over ${rK} characters.`;
-      if (KK.includes("\\") || /[\u0000-\u001f]/.test(KK)) return `${KK} isn't a valid file path.`;
-      return KK.split("/").some((KK => "" === KK || "." === KK || ".." === KK)) ? `${KK} isn't a valid file path.` : null
+    function mw(ww) {
+      if (!ww.toLowerCase().endsWith(".wgsl")) return `${ww} isn't a .wgsl file.`;
+      if (ww.length > Ww) return `A file path is over ${Ww} characters.`;
+      if (ww.includes("\\") || /[\u0000-\u001f]/.test(ww)) return `${ww} isn't a valid file path.`;
+      return ww.split("/").some((ww => "" === ww || "." === ww || ".." === ww)) ? `${ww} isn't a valid file path.` : null
     }
-    const jK = /^(.*)\[rot\[([1-4])$/;
+    const Dw = /^(.*)\[rot\[([1-4])$/;
 
-    function tK(KK, wK) {
-      let iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
-      const pK = new Map;
-      wK.forEach(((KK, wK) => {
+    function Yw(ww, dw) {
+      let xw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
+      const sw = new Map;
+      dw.forEach(((ww, dw) => {
         let {
-          numAnimStates: iK,
-          animStartIdx: aK
-        } = KK;
-        for (let AK = 1; AK < iK; AK++) pK.set(aK + AK - 1, wK)
+          numAnimStates: xw,
+          animStartIdx: Kw
+        } = ww;
+        for (let ow = 1; ow < xw; ow++) sw.set(Kw + ow - 1, dw)
       }));
-      const aK = Object.entries(KK),
-        AK = new Map;
-      for (const [tK, RK] of aK) {
-        const KK = jK.exec(tK);
-        "1" === KK?.[2] && AK.set(KK[1], RK + 1)
+      const Kw = Object.entries(ww),
+        ow = new Map;
+      for (const [Yw, tw] of Kw) {
+        const ww = Dw.exec(Yw);
+        "1" === ww?.[2] && ow.set(ww[1], tw + 1)
       }
-      const XK = KK => {
-          const wK = jK.exec(KK);
-          return wK && AK.has(wK[1]) ? {
-            root: wK[1],
-            rotation: Number(wK[2]) - 1
+      const vw = ww => {
+          const dw = Dw.exec(ww);
+          return dw && ow.has(dw[1]) ? {
+            root: dw[1],
+            rotation: Number(dw[2]) - 1
           } : null
         },
-        VK = new Set(aK.map((KK => {
-          let [wK] = KK;
-          return XK(wK)?.root ?? wK
+        Ow = new Set(Kw.map((ww => {
+          let [dw] = ww;
+          return vw(dw)?.root ?? dw
         }))),
-        rK = (KK, iK) => {
-          const pK = KK.replace(/_?0$/, "");
-          return (wK[iK]?.numAnimStates ?? 0) > 1 && !VK.has(pK) ? pK : KK
+        Ww = (ww, xw) => {
+          const sw = ww.replace(/_?0$/, "");
+          return (dw[xw]?.numAnimStates ?? 0) > 1 && !Ow.has(sw) ? sw : ww
         },
-        QK = new Map;
-      for (const [jK, tK] of aK) QK.set(tK, rK(XK(jK)?.root ?? jK, tK));
-      const WK = aK.reduce(((KK, wK) => {
-          let [, iK] = wK;
-          return Math.max(KK, iK + 1)
+        Sw = new Map;
+      for (const [Dw, Yw] of Kw) Sw.set(Yw, Ww(vw(Dw)?.root ?? Dw, Yw));
+      const Cw = Kw.reduce(((ww, dw) => {
+          let [, xw] = dw;
+          return Math.max(ww, xw + 1)
         }), 0),
-        UK = Array.from({
-          length: WK
-        }, ((KK, wK) => ({
-          id: wK + 1,
+        Hw = Array.from({
+          length: Cw
+        }, ((ww, dw) => ({
+          id: dw + 1,
           rotation: 0
         }))),
-        vK = new Map,
-        sK = new Map;
-      for (const [jK, tK] of aK) {
-        const KK = XK(jK),
-          wK = pK.get(tK);
-        if (void 0 !== wK) {
-          const iK = QK.get(wK);
-          sK.set(jK, {
-            name: jK,
-            texture: iK,
+        bw = new Map,
+        mw = new Map;
+      for (const [Dw, Yw] of Kw) {
+        const ww = vw(Dw),
+          dw = sw.get(Yw);
+        if (void 0 !== dw) {
+          const xw = Sw.get(dw);
+          mw.set(Dw, {
+            name: Dw,
+            texture: xw,
             kind: "frame"
-          }), KK && !sK.has(KK.root) && sK.set(KK.root, {
-            name: KK.root,
-            texture: iK,
+          }), ww && !mw.has(ww.root) && mw.set(ww.root, {
+            name: ww.root,
+            texture: xw,
             kind: "frame"
           });
           continue
         }
-        const iK = QK.get(tK),
-          aK = KK?.root ?? jK;
-        if (iK !== aK && sK.set(aK, {
-            name: aK,
-            texture: iK,
+        const xw = Sw.get(Yw),
+          Kw = ww?.root ?? Dw;
+        if (xw !== Kw && mw.set(Kw, {
+            name: Kw,
+            texture: xw,
             kind: "frame"
-          }), KK) {
-          const wK = AK.get(KK.root);
-          UK[tK] = {
-            id: wK,
-            rotation: KK.rotation
-          }, vK.set(iK, wK), sK.set(jK, {
-            name: jK,
-            texture: iK,
+          }), ww) {
+          const dw = ow.get(ww.root);
+          Hw[Yw] = {
+            id: dw,
+            rotation: ww.rotation
+          }, bw.set(xw, dw), mw.set(Dw, {
+            name: Dw,
+            texture: xw,
             kind: "rotation"
           })
-        } else vK.set(iK, tK + 1)
+        } else bw.set(xw, Yw + 1)
       }
-      for (const jK of vK.keys()) sK.delete(jK);
-      for (const [jK, tK] of iK) {
-        const KK = vK.get(tK);
-        void 0 === KK || vK.has(jK) || (vK.set(jK, KK), sK.delete(jK))
+      for (const Dw of bw.keys()) mw.delete(Dw);
+      for (const [Dw, Yw] of xw) {
+        const ww = bw.get(Yw);
+        void 0 === ww || bw.has(Dw) || (bw.set(Dw, ww), mw.delete(Dw))
       }
       return {
-        named: [...vK].sort(((KK, wK) => {
-          let [iK] = KK, [pK] = wK;
-          return iK < pK ? -1 : iK > pK ? 1 : 0
-        })).map((KK => {
-          let [wK, iK] = KK;
+        named: [...bw].sort(((ww, dw) => {
+          let [xw] = ww, [sw] = dw;
+          return xw < sw ? -1 : xw > sw ? 1 : 0
+        })).map((ww => {
+          let [dw, xw] = ww;
           return {
-            name: wK,
-            id: iK
+            name: dw,
+            id: xw
           }
         })),
-        aliases: [...sK.values()],
-        layers: UK
+        aliases: [...mw.values()],
+        layers: Hw
       }
     }
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

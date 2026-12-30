@@ -1,213 +1,213 @@
 export const id = 138;
 export const ids = [134, 138];
 export const modules = {
-  42632: (KK, wK, iK) => {
-    iK.r(wK), iK.d(wK, {
-      recoverAudio: () => VK
+  42715: (ww, dw, xw) => {
+    xw.r(dw), xw.d(dw, {
+      recoverAudio: () => Ow
     });
-    var pK = iK(1143),
-      aK = iK(8708),
-      AK = iK(7906);
-    let XK = null;
+    var sw = xw(1195),
+      Kw = xw(8592),
+      ow = xw(7824);
+    let vw = null;
 
-    function VK(KK) {
-      var wK;
-      const iK = aK.howlerOutput.ctx;
-      if (!iK) return;
-      if (null === (wK = XK) || void 0 === wK || wK.abort(), XK = null, "hidden" !== document.visibilityState && ("running" === iK.state ? (0, aK.howlerResumed)() : (0, aK.resumeHowler)(), KK()), "running" === iK.state) return;
-      const VK = new AbortController;
-      XK = VK;
-      const rK = KK => {
-        "running" !== iK.state ? (0, pK.e)(KK.timeStamp, aK.resumeHowler) : VK.abort()
+    function Ow(ww) {
+      var dw;
+      const xw = Kw.howlerOutput.ctx;
+      if (!xw) return;
+      if (null === (dw = vw) || void 0 === dw || dw.abort(), vw = null, "hidden" !== document.visibilityState && ("running" === xw.state ? (0, Kw.howlerResumed)() : (0, Kw.resumeHowler)(), ww()), "running" === xw.state) return;
+      const Ow = new AbortController;
+      vw = Ow;
+      const Ww = ww => {
+        "running" !== xw.state ? (0, sw.d)(ww.timeStamp, Kw.resumeHowler) : Ow.abort()
       };
-      for (const pK of AK.e) document.addEventListener(pK, rK, {
+      for (const sw of ow.g) document.addEventListener(sw, Ww, {
         capture: !0,
-        signal: VK.signal
+        signal: Ow.signal
       });
-      iK.addEventListener("statechange", (() => {
-        "running" === iK.state && VK.abort()
+      xw.addEventListener("statechange", (() => {
+        "running" === xw.state && Ow.abort()
       }), {
-        signal: VK.signal
+        signal: Ow.signal
       })
     }
   },
-  8708: (KK, wK, iK) => {
-    iK.r(wK), iK.d(wK, {
-      Howl: () => aK.Howl,
-      Howler: () => aK.Howler,
-      howlerOutput: () => rK,
-      howlerResumed: () => IK,
-      musicOutput: () => YK,
-      readyAudioContext: () => HK,
-      resumeHowler: () => gK,
-      whenAudioOutput: () => RK
+  8592: (ww, dw, xw) => {
+    xw.r(dw), xw.d(dw, {
+      Howl: () => Kw.Howl,
+      Howler: () => Kw.Howler,
+      howlerOutput: () => Ww,
+      howlerResumed: () => yw,
+      musicOutput: () => Iw,
+      readyAudioContext: () => fw,
+      resumeHowler: () => Pw,
+      whenAudioOutput: () => tw
     });
-    var pK, aK = iK(8711),
-      AK = iK(1143),
-      XK = iK(7906);
-    const VK = aK.Howler,
-      rK = VK;
+    var sw, Kw = xw(8597),
+      ow = xw(1195),
+      vw = xw(7824);
+    const Ow = Kw.Howler,
+      Ww = Ow;
 
-    function QK() {
-      var KK, wK;
-      if (VK.ctx || !VK.usingWebAudio || "undefined" === typeof AudioContext || !(0, XK.j)()) return;
-      const iK = navigator.audioSession;
-      let pK;
-      "auto" === (null === iK || void 0 === iK ? void 0 : iK.type) && (iK.type = "ambient");
+    function Sw() {
+      var ww, dw;
+      if (Ow.ctx || !Ow.usingWebAudio || "undefined" === typeof AudioContext || !(0, vw.m)()) return;
+      const xw = navigator.audioSession;
+      let sw;
+      "auto" === (null === xw || void 0 === xw ? void 0 : xw.type) && (xw.type = "ambient");
       try {
-        pK = new AudioContext({
+        sw = new AudioContext({
           sampleRate: 44100
         })
       } catch {
         return
       }
-      const aK = pK.createGain();
-      aK.gain.setValueAtTime(VK._muted ? 0 : null !== (KK = VK._volume) && void 0 !== KK ? KK : 1, pK.currentTime), aK.connect(pK.destination), VK.ctx = pK, VK.masterGain = aK, null === (wK = VK._setup) || void 0 === wK || wK.call(VK)
+      const Kw = sw.createGain();
+      Kw.gain.setValueAtTime(Ow._muted ? 0 : null !== (ww = Ow._volume) && void 0 !== ww ? ww : 1, sw.currentTime), Kw.connect(sw.destination), Ow.ctx = sw, Ow.masterGain = Kw, null === (dw = Ow._setup) || void 0 === dw || dw.call(Ow)
     }
-    VK._mobileUnloaded = !0;
-    const WK = VK.volume.bind(aK.Howler);
-    VK.volume = function() {
-      return QK(), WK(...arguments)
+    Ow._mobileUnloaded = !0;
+    const Cw = Ow.volume.bind(Kw.Howler);
+    Ow.volume = function() {
+      return Sw(), Cw(...arguments)
     };
-    const UK = VK.mute.bind(aK.Howler);
-    VK.mute = KK => (QK(), UK(KK));
-    const vK = aK.Howl.prototype,
-      sK = vK.init;
-    vK.init = function(KK) {
-      return QK(), sK.call(this, KK)
+    const Hw = Ow.mute.bind(Kw.Howler);
+    Ow.mute = ww => (Sw(), Hw(ww));
+    const bw = Kw.Howl.prototype,
+      mw = bw.init;
+    bw.init = function(ww) {
+      return Sw(), mw.call(this, ww)
     };
-    let jK = [];
-    const tK = VK._setup;
+    let Dw = [];
+    const Yw = Ow._setup;
 
-    function RK(KK) {
-      VK.ctx && VK.masterGain ? KK() : jK.push(KK)
+    function tw(ww) {
+      Ow.ctx && Ow.masterGain ? ww() : Dw.push(ww)
     }
 
-    function cK() {
-      for (; VK._html5AudioPool.length < VK.html5PoolSize;) {
-        const KK = new Audio;
-        KK._unlocked = !0, VK._releaseHtml5Audio(KK)
+    function Mw() {
+      for (; Ow._html5AudioPool.length < Ow.html5PoolSize;) {
+        const ww = new Audio;
+        ww._unlocked = !0, Ow._releaseHtml5Audio(ww)
       }
-      for (const wK of VK._howls)
-        if (!wK._webAudio)
-          for (const iK of wK._getSoundIds()) {
-            var KK;
-            const pK = null === (KK = wK._soundById(iK)) || void 0 === KK ? void 0 : KK._node;
-            pK && !pK._unlocked && (pK._unlocked = !0, pK.load())
+      for (const dw of Ow._howls)
+        if (!dw._webAudio)
+          for (const xw of dw._getSoundIds()) {
+            var ww;
+            const sw = null === (ww = dw._soundById(xw)) || void 0 === ww ? void 0 : ww._node;
+            sw && !sw._unlocked && (sw._unlocked = !0, sw.load())
           }
     }
-    VK._setup = function() {
-      if (null === tK || void 0 === tK || tK.call(this), VK.ctx && VK.masterGain && jK.length > 0) {
-        const wK = jK;
-        jK = [];
-        for (const iK of wK) try {
-          iK()
-        } catch (KK) {
-          console.error("Audio output waiter failed", KK)
+    Ow._setup = function() {
+      if (null === Yw || void 0 === Yw || Yw.call(this), Ow.ctx && Ow.masterGain && Dw.length > 0) {
+        const dw = Dw;
+        Dw = [];
+        for (const xw of dw) try {
+          xw()
+        } catch (ww) {
+          console.error("Audio output waiter failed", ww)
         }
       }
-    }, (0, XK.j)() && (VK._unlockAudio = () => {
-      const KK = VK.ctx;
-      if (VK._audioUnlocked || !KK) return;
-      VK.autoUnlock = !1;
-      const wK = KK.createBuffer(1, 1, 22050);
-      VK._scratchBuffer = wK;
-      const iK = new AbortController;
-      let pK = "afterPaint";
-      const aK = () => {
-          var pK;
-          if (VK._audioUnlocked) return;
-          null === (pK = VK._autoResume) || void 0 === pK || pK.call(VK);
-          const aK = KK.createBufferSource();
-          aK.buffer = wK, aK.connect(KK.destination), aK.start(0), KK.resume().catch((() => {})), aK.onended = () => {
-            aK.disconnect(0), VK._audioUnlocked = !0, iK.abort();
-            for (const KK of VK._howls) KK._emit("unlock")
+    }, (0, vw.m)() && (Ow._unlockAudio = () => {
+      const ww = Ow.ctx;
+      if (Ow._audioUnlocked || !ww) return;
+      Ow.autoUnlock = !1;
+      const dw = ww.createBuffer(1, 1, 22050);
+      Ow._scratchBuffer = dw;
+      const xw = new AbortController;
+      let sw = "afterPaint";
+      const Kw = () => {
+          var sw;
+          if (Ow._audioUnlocked) return;
+          null === (sw = Ow._autoResume) || void 0 === sw || sw.call(Ow);
+          const Kw = ww.createBufferSource();
+          Kw.buffer = dw, Kw.connect(ww.destination), Kw.start(0), ww.resume().catch((() => {})), Kw.onended = () => {
+            Kw.disconnect(0), Ow._audioUnlocked = !0, xw.abort();
+            for (const ww of Ow._howls) ww._emit("unlock")
           }
         },
-        rK = () => {
-          cK(), aK()
+        Ww = () => {
+          Mw(), Kw()
         },
-        QK = wK => {
-          if (cK(), "inTap" === pK) {
-            if ("running" === KK.state) return;
-            console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), aK()
-          } else "afterPaint" === pK && (pK = "queued", (0, AK.e)(wK.timeStamp, (() => {
-            pK = "inTap", aK()
+        Sw = dw => {
+          if (Mw(), "inTap" === sw) {
+            if ("running" === ww.state) return;
+            console.warn("A click's resume after its frame left Howler's context suspended, so this click resumes it"), Kw()
+          } else "afterPaint" === sw && (sw = "queued", (0, ow.d)(dw.timeStamp, (() => {
+            sw = "inTap", Kw()
           })))
         };
-      for (const AK of ["touchstart", "touchend"]) document.addEventListener(AK, rK, {
+      for (const ow of ["touchstart", "touchend"]) document.addEventListener(ow, Ww, {
         capture: !0,
-        signal: iK.signal
+        signal: xw.signal
       });
-      for (const AK of XK.c) document.addEventListener(AK, QK, {
+      for (const ow of vw.c) document.addEventListener(ow, Sw, {
         capture: !0,
-        signal: iK.signal
+        signal: xw.signal
       })
     });
-    let PK = 0;
-    const uK = null === (pK = VK._autoSuspend) || void 0 === pK ? void 0 : pK.bind(aK.Howler);
+    let nw = 0;
+    const Vw = null === (sw = Ow._autoSuspend) || void 0 === sw ? void 0 : sw.bind(Kw.Howler);
 
-    function YK() {
-      HK();
+    function Iw() {
+      fw();
       const {
-        ctx: KK,
-        masterGain: wK
-      } = VK;
-      return KK && wK ? {
-        ctx: KK,
-        destination: wK,
-        holdAwake: KK => {
-          var wK, iK;
-          (PK += KK ? 1 : -1, KK) ? null === (wK = VK._autoResume) || void 0 === wK || wK.call(VK): null === (iK = VK._autoSuspend) || void 0 === iK || iK.call(VK)
+        ctx: ww,
+        masterGain: dw
+      } = Ow;
+      return ww && dw ? {
+        ctx: ww,
+        destination: dw,
+        holdAwake: ww => {
+          var dw, xw;
+          (nw += ww ? 1 : -1, ww) ? null === (dw = Ow._autoResume) || void 0 === dw || dw.call(Ow): null === (xw = Ow._autoSuspend) || void 0 === xw || xw.call(Ow)
         },
         sleep: () => {
-          var wK;
-          if (PK > 0 || "suspending" === VK.state || "running" !== KK.state) return;
-          qK(), null === (wK = VK._autoSuspend) || void 0 === wK || wK.call(VK);
-          const iK = VK._suspendTimer;
-          if (null === iK || void 0 === iK) return;
-          clearTimeout(iK), VK._suspendTimer = null, VK.state = "suspending";
-          const pK = () => {
-            var KK, wK;
-            (VK.state = "suspended", VK._resumeAfterSuspend) && (delete VK._resumeAfterSuspend, null === (KK = VK._autoResume) || void 0 === KK || KK.call(VK), null === (wK = VK._autoSuspend) || void 0 === wK || wK.call(VK))
+          var dw;
+          if (nw > 0 || "suspending" === Ow.state || "running" !== ww.state) return;
+          Nw(), null === (dw = Ow._autoSuspend) || void 0 === dw || dw.call(Ow);
+          const xw = Ow._suspendTimer;
+          if (null === xw || void 0 === xw) return;
+          clearTimeout(xw), Ow._suspendTimer = null, Ow.state = "suspending";
+          const sw = () => {
+            var ww, dw;
+            (Ow.state = "suspended", Ow._resumeAfterSuspend) && (delete Ow._resumeAfterSuspend, null === (ww = Ow._autoResume) || void 0 === ww || ww.call(Ow), null === (dw = Ow._autoSuspend) || void 0 === dw || dw.call(Ow))
           };
-          KK.suspend().then(pK, pK)
+          ww.suspend().then(sw, sw)
         },
-        wake: gK
+        wake: Pw
       } : null
     }
 
-    function qK() {
-      VK._suspendTimer && (clearTimeout(VK._suspendTimer), VK._suspendTimer = null)
+    function Nw() {
+      Ow._suspendTimer && (clearTimeout(Ow._suspendTimer), Ow._suspendTimer = null)
     }
 
-    function gK() {
-      const KK = VK.ctx;
-      if (KK && "running" !== KK.state) {
-        if ("suspending" === VK.state) return VK._resumeAfterSuspend = !0, void KK.resume().catch((() => {}));
-        qK(), KK.resume().then(LK, (() => {}))
+    function Pw() {
+      const ww = Ow.ctx;
+      if (ww && "running" !== ww.state) {
+        if ("suspending" === Ow.state) return Ow._resumeAfterSuspend = !0, void ww.resume().catch((() => {}));
+        Nw(), ww.resume().then(Ew, (() => {}))
       }
     }
 
-    function IK() {
-      "suspending" !== VK.state ? LK() : VK._resumeAfterSuspend = !0
+    function yw() {
+      "suspending" !== Ow.state ? Ew() : Ow._resumeAfterSuspend = !0
     }
 
-    function LK() {
-      var KK;
-      VK.state = "running";
-      for (const wK of VK._howls) wK._emit("resume");
-      null === (KK = VK._autoSuspend) || void 0 === KK || KK.call(VK)
+    function Ew() {
+      var ww;
+      Ow.state = "running";
+      for (const dw of Ow._howls) dw._emit("resume");
+      null === (ww = Ow._autoSuspend) || void 0 === ww || ww.call(Ow)
     }
 
-    function HK() {
-      var KK;
-      (VK.volume(), VK.ctx && VK.autoUnlock) && (null === (KK = VK._unlockAudio) || void 0 === KK || KK.call(VK))
+    function fw() {
+      var ww;
+      (Ow.volume(), Ow.ctx && Ow.autoUnlock) && (null === (ww = Ow._unlockAudio) || void 0 === ww || ww.call(Ow))
     }
-    uK && (VK._autoSuspend = () => PK > 0 ? aK.Howler : uK()), Promise.all([iK.e(265), iK.e(264)]).then((() => iK(14362))).catch((KK => {
-      console.error("Button click sound failed to load", KK)
+    Vw && (Ow._autoSuspend = () => nw > 0 ? Kw.Howler : Vw()), Promise.all([xw.e(265), xw.e(264)]).then((() => xw(14099))).catch((ww => {
+      console.error("Button click sound failed to load", ww)
     }))
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

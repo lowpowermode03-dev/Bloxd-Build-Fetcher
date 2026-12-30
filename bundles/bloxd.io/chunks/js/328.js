@@ -1,130 +1,130 @@
 export const id = 328;
 export const ids = [328];
 export const modules = {
-  44576: (KK, wK, iK) => {
-    iK.r(wK), iK.d(wK, {
-      reportLowDroppedToClassic: () => sK,
-      reportShaderPackCouldntRun: () => UK,
-      reportShaderPackFailedInGame: () => vK,
-      reportShaderPackSession: () => jK
+  44609: (ww, dw, xw) => {
+    xw.r(dw), xw.d(dw, {
+      reportLowDroppedToClassic: () => mw,
+      reportShaderPackCouldntRun: () => Hw,
+      reportShaderPackFailedInGame: () => bw,
+      reportShaderPackSession: () => Dw
     });
-    var pK = iK(414),
-      aK = iK(857),
-      AK = iK(2011),
-      XK = iK(2512),
-      VK = iK(2018),
-      rK = iK(42668),
-      QK = iK(1193),
-      WK = iK(42657);
+    var sw = xw(456),
+      Kw = xw(946),
+      ow = xw(2083),
+      vw = xw(2606),
+      Ow = xw(2100),
+      Ww = xw(42750),
+      Sw = xw(1263),
+      Cw = xw(42738);
 
-    function UK(KK) {
-      (0, XK.reportClientError)("matchmake_failed", KK, pK.m[pK.m.SHADER_PACK])
+    function Hw(ww) {
+      (0, vw.reportClientError)("matchmake_failed", ww, sw.n[sw.n.SHADER_PACK])
     }
 
-    function vK() {
-      UK("shaderPack:failedToCompile"), WK.shaderPackPage.loadActivePreset().then((async KK => {
-        if (null !== KK && void 0 !== KK && KK.presetCopy) {
+    function bw() {
+      Hw("shaderPack:failedToCompile"), Cw.shaderPackPage.loadActivePreset().then((async ww => {
+        if (null !== ww && void 0 !== ww && ww.presetCopy) {
           const {
-            turnOffFailedPreset: wK
-          } = await iK.e(202).then((() => iK(11228)));
-          await wK(KK.presetCopy)
-        } else if (null !== KK && void 0 !== KK && KK.fromTestArm) {
+            turnOffFailedPreset: dw
+          } = await xw.e(202).then((() => xw(11018)));
+          await dw(ww.presetCopy)
+        } else if (null !== ww && void 0 !== ww && ww.fromTestArm) {
           const {
-            noteShaderPackPresetV2LowFailed: KK
-          } = await Promise.resolve().then((() => iK(6471)));
-          KK()
+            noteShaderPackPresetV2LowFailed: ww
+          } = await Promise.resolve().then((() => xw(6419)));
+          ww()
         }
-      })).catch((KK => {
-        console.error("Failed to turn off the shader pack preset", KK)
+      })).catch((ww => {
+        console.error("Failed to turn off the shader pack preset", ww)
       }))
     }
 
-    function sK() {
-      UK("shaderPack:lowDroppedToClassic"), WK.shaderPackPage.loadActivePreset().then((async KK => {
-        if (null !== KK && void 0 !== KK && KK.presetCopy) {
+    function mw() {
+      Hw("shaderPack:lowDroppedToClassic"), Cw.shaderPackPage.loadActivePreset().then((async ww => {
+        if (null !== ww && void 0 !== ww && ww.presetCopy) {
           const {
-            turnOffFailedPreset: wK
-          } = await iK.e(202).then((() => iK(11228)));
-          await wK(KK.presetCopy)
-        } else if (null !== KK && void 0 !== KK && KK.fromTestArm) {
+            turnOffFailedPreset: dw
+          } = await xw.e(202).then((() => xw(11018)));
+          await dw(ww.presetCopy)
+        } else if (null !== ww && void 0 !== ww && ww.fromTestArm) {
           const {
-            noteShaderPackPresetV2LowDroppedOnGl: KK
-          } = await Promise.resolve().then((() => iK(6471)));
-          KK()
+            noteShaderPackPresetV2LowDroppedOnGl: ww
+          } = await Promise.resolve().then((() => xw(6419)));
+          ww()
         }
-      })).catch((KK => {
-        console.error("Failed to turn off the Low WebGL2 dropped", KK)
+      })).catch((ww => {
+        console.error("Failed to turn off the Low WebGL2 dropped", ww)
       }))
     }
-    async function jK(KK, wK) {
-      var iK;
-      const pK = null === (iK = await WK.shaderPackPage.preload()) || void 0 === iK ? void 0 : iK.listing,
-        XK = (0, rK.b)();
-      pK && null !== XK && await VK.e.reportShaderPackSession(KK, {
-        packId: pK.packId,
-        sourceHash: pK.sourceHash,
-        game: (0, AK.g)(wK, aK.I, "other"),
-        playSessionId: XK,
-        visitSessionId: (0, QK.m)()
+    async function Dw(ww, dw) {
+      var xw;
+      const sw = null === (xw = await Cw.shaderPackPage.preload()) || void 0 === xw ? void 0 : xw.listing,
+        vw = (0, Ww.d)();
+      sw && null !== vw && await Ow.d.reportShaderPackSession(ww, {
+        packId: sw.packId,
+        sourceHash: sw.sourceHash,
+        game: (0, ow.f)(dw, Kw.L, "other"),
+        playSessionId: vw,
+        visitSessionId: (0, Sw.h)()
       })
     }
   },
-  42668: (KK, wK, iK) => {
-    iK.d(wK, {
-      b: () => vK,
-      f: () => WK,
-      g: () => sK,
-      h: () => UK
+  42750: (ww, dw, xw) => {
+    xw.d(dw, {
+      d: () => bw,
+      e: () => Cw,
+      i: () => mw,
+      m: () => Hw
     });
-    var pK = iK(146),
-      aK = iK(1105),
-      AK = iK(1197),
-      XK = iK(36);
-    const VK = {
+    var sw = xw(161),
+      Kw = xw(1164),
+      ow = xw(1267),
+      vw = xw(30);
+    const Ow = {
         idStorageKey: "playSessionId",
         lastActivityStorageKey: "playSessionLastActivityMs",
         expiryMs: 3e5
       },
-      rK = "playSessionGameNameWithVariation",
-      QK = "wasMatchmakePlayer";
+      Ww = "playSessionGameNameWithVariation",
+      Sw = "wasMatchmakePlayer";
 
-    function WK() {
-      let KK = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : XK.g;
-      (0, AK.j)(KK, VK)
+    function Cw() {
+      let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : vw.n;
+      (0, ow.h)(ww, Ow)
     }
 
-    function UK() {
-      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : XK.g).setItem(QK, !0)
+    function Hw() {
+      (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : vw.n).setItem(Sw, !0)
     }
 
-    function vK() {
-      let KK = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : XK.g;
-      return (0, AK.c)(KK, VK)
+    function bw() {
+      let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : vw.n;
+      return (0, ow.b)(ww, Ow)
     }
 
-    function sK(KK) {
-      let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : XK.g;
-      const iK = (0, AK.c)(wK, VK),
-        WK = function(KK) {
-          const wK = KK.getItem(rK);
-          return "string" !== typeof wK ? null : wK
-        }(wK),
-        UK = function() {
-          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : XK.g).getItem(QK)
-        }(wK);
-      let vK;
-      return vK = null !== iK && null !== WK && (0, AK.f)(wK, VK) && function(KK, wK, iK) {
-          const aK = (0, pK.yb)(KK),
-            AK = (0, pK.yb)(wK),
-            XK = (0, pK.tb)(KK),
-            VK = (0, pK.tb)(wK);
-          return !(aK !== AK || !iK) || aK === AK && XK === VK
-        }(WK, KK, UK) ? iK : (0, aK.d)(), (0, AK.n)(wK, VK, vK), wK.setItem(rK, KK),
+    function mw(ww) {
+      let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : vw.n;
+      const xw = (0, ow.b)(dw, Ow),
+        Cw = function(ww) {
+          const dw = ww.getItem(Ww);
+          return "string" !== typeof dw ? null : dw
+        }(dw),
+        Hw = function() {
+          return !0 === (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : vw.n).getItem(Sw)
+        }(dw);
+      let bw;
+      return bw = null !== xw && null !== Cw && (0, ow.d)(dw, Ow) && function(ww, dw, xw) {
+          const Kw = (0, sw.Ib)(ww),
+            ow = (0, sw.Ib)(dw),
+            vw = (0, sw.Bb)(ww),
+            Ow = (0, sw.Bb)(dw);
+          return !(Kw !== ow || !xw) || Kw === ow && vw === Ow
+        }(Cw, ww, Hw) ? xw : (0, Kw.f)(), (0, ow.k)(dw, Ow, bw), dw.setItem(Ww, ww),
         function() {
-          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : XK.g).removeItem(QK)
-        }(wK), vK
+          (arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : vw.n).removeItem(Sw)
+        }(dw), bw
     }
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

@@ -1,30 +1,30 @@
 export const id = 79;
 export const ids = [79];
 export const modules = {
-  56155: (KK, wK, iK) => {
-    iK.r(wK), iK.d(wK, {
-      startPageTexturePackFeed: () => XK
+  55973: (ww, dw, xw) => {
+    xw.r(dw), xw.d(dw, {
+      startPageTexturePackFeed: () => vw
     });
-    var pK = iK(1505),
-      aK = iK(36),
-      AK = iK(56144);
+    var sw = xw(1584),
+      Kw = xw(30),
+      ow = xw(55964);
 
-    function XK(KK, wK) {
-      const iK = new AK.d({
-        store: aK.c,
-        warn: KK,
-        oneShot: wK,
-        fetchLatest: async KK => {
-          const wK = await fetch(`${pK.clientSideServerUrls.texturePackUrl}/${KK}.json`, {
+    function vw(ww, dw) {
+      const xw = new ow.e({
+        store: Kw.h,
+        warn: ww,
+        oneShot: dw,
+        fetchLatest: async ww => {
+          const dw = await fetch(`${sw.clientSideServerUrls.texturePackUrl}/${ww}.json`, {
             cache: "reload"
           });
-          if (!wK.ok) throw new Error(`fetching texture pack ${KK} answered HTTP ${wK.status}`);
-          return await wK.json()
+          if (!dw.ok) throw new Error(`fetching texture pack ${ww} answered HTTP ${dw.status}`);
+          return await dw.json()
         }
       });
-      return (0, AK.e)(iK), iK
+      return (0, ow.g)(xw), xw
     }
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

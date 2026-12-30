@@ -1,39 +1,39 @@
 export const id = 304;
 export const ids = [304];
 export const modules = {
-  42018: (KK, wK, iK) => {
-    iK.r(wK), iK.d(wK, {
-      CAPPED_COUNTS_VISIT_CAP: () => AK,
-      reportCappedWasmFailure: () => rK,
-      reportUncappedWasmFailure: () => VK,
-      reportWasmCrash: () => aK,
-      reportWasmFailure: () => XK
+  42086: (ww, dw, xw) => {
+    xw.r(dw), xw.d(dw, {
+      CAPPED_COUNTS_VISIT_CAP: () => ow,
+      reportCappedWasmFailure: () => Ww,
+      reportUncappedWasmFailure: () => Ow,
+      reportWasmCrash: () => Kw,
+      reportWasmFailure: () => vw
     });
-    var pK = iK(2512);
+    var sw = xw(2606);
 
-    function aK(KK) {
-      (0, pK.reportClientError)("wasm_load", KK.message, KK.code)
+    function Kw(ww) {
+      (0, sw.reportClientError)("wasm_load", ww.message, ww.code)
     }
-    const AK = pK.MAX_ERRORS_PER_VISIT - 4;
+    const ow = sw.MAX_ERRORS_PER_VISIT - 4;
 
-    function XK(KK, wK, iK, aK) {
-      (0, pK.reportClientError)(KK, wK, iK, !1, pK.MAX_ERRORS_PER_VISIT, {
-        context: aK
+    function vw(ww, dw, xw, Kw) {
+      (0, sw.reportClientError)(ww, dw, xw, !1, sw.MAX_ERRORS_PER_VISIT, {
+        context: Kw
       })
     }
 
-    function VK(KK, wK, iK, aK) {
-      (0, pK.reportClientError)(KK, wK, iK, !1, 1 / 0, {
-        context: aK
+    function Ow(ww, dw, xw, Kw) {
+      (0, sw.reportClientError)(ww, dw, xw, !1, 1 / 0, {
+        context: Kw
       })
     }
 
-    function rK(KK, wK, iK, aK) {
-      (0, pK.reportClientError)(KK, wK, iK, !1, AK, {
-        context: aK
+    function Ww(ww, dw, xw, Kw) {
+      (0, sw.reportClientError)(ww, dw, xw, !1, ow, {
+        context: Kw
       })
     }
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

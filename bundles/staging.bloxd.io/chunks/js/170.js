@@ -1,11 +1,11 @@
 export const id = 170;
 export const ids = [170];
 export const modules = {
-  10349: (KK, wK, iK) => {
-    iK.d(wK, {
-      d: () => pK
+  10176: (ww, dw, xw) => {
+    xw.d(dw, {
+      e: () => sw
     });
-    const pK = {
+    const sw = {
       canChange: !0,
       blockReach: 6,
       ezBridging: !0,
@@ -173,7 +173,7 @@ export const modules = {
       _health: null,
       _tasks: null,
       _availableLeaderboards: null,
-      _shopVersion: iK(2773).e,
+      _shopVersion: xw(2858).d,
       _canSeeWorldCode: !1,
       _pendingSpawn: null,
       _totalMaxHealth: null,
@@ -186,4 +186,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

@@ -1,178 +1,178 @@
 export const id = 208;
 export const ids = [208];
 export const modules = {
-  11221: (KK, wK, iK) => {
-    iK.d(wK, {
-      c: () => bK,
-      e: () => CK,
-      h: () => HK,
-      l: () => LK
+  11002: (ww, dw, xw) => {
+    xw.d(dw, {
+      b: () => Tw,
+      f: () => Uw,
+      j: () => fw,
+      l: () => Ew
     });
-    var pK = iK(6489);
-    const aK = 8,
-      AK = 3,
-      XK = 1,
-      VK = 2,
-      rK = 4,
-      QK = 8,
-      WK = 16,
-      UK = 32,
-      vK = 64,
-      sK = 128,
-      jK = 256,
-      tK = 512,
-      RK = 1024,
-      cK = 2048,
-      PK = 4096,
-      uK = 16384,
-      YK = 32768,
-      qK = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", pK.i, pK.e];
+    var sw = xw(6436);
+    const Kw = 8,
+      ow = 3,
+      vw = 1,
+      Ow = 2,
+      Ww = 4,
+      Sw = 8,
+      Cw = 16,
+      Hw = 32,
+      bw = 64,
+      mw = 128,
+      Dw = 256,
+      Yw = 512,
+      tw = 1024,
+      Mw = 2048,
+      nw = 4096,
+      Vw = 16384,
+      Iw = 32768,
+      Nw = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", sw.k, sw.i];
 
-    function gK(KK) {
-      if (!KK) return 0;
-      const wK = qK.indexOf(KK);
-      if (wK <= 0) throw new Error(`"${KK}" is not a shader pack hook function`);
-      return wK
+    function Pw(ww) {
+      if (!ww) return 0;
+      const dw = Nw.indexOf(ww);
+      if (dw <= 0) throw new Error(`"${ww}" is not a shader pack hook function`);
+      return dw
     }
 
-    function IK(KK) {
-      if (0 === KK) return null;
-      const wK = qK[KK];
-      if (void 0 === wK) throw new Error(`${KK} is not a shader pack hook function id`);
-      return wK
+    function yw(ww) {
+      if (0 === ww) return null;
+      const dw = Nw[ww];
+      if (void 0 === dw) throw new Error(`${ww} is not a shader pack hook function id`);
+      return dw
     }
 
-    function LK(KK) {
-      const wK = pK.b.length;
+    function Ew(ww) {
+      const dw = sw.d.length;
       return {
-        strict: KK >= wK,
-        program: pK.b[KK % wK]
+        strict: ww >= dw,
+        program: sw.d[ww % dw]
       }
     }
 
-    function HK(KK) {
-      return Number(KK.strict) * pK.b.length + pK.b.indexOf(KK.program)
+    function fw(ww) {
+      return Number(ww.strict) * sw.d.length + sw.d.indexOf(ww.program)
     }
 
-    function hK(KK) {
-      return "" === KK ? [] : KK.split(" ")
+    function Jw(ww) {
+      return "" === ww ? [] : ww.split(" ")
     }
 
-    function NK(KK) {
-      if (null === KK) return 0;
-      if (KK === pK.i) return jK;
-      if (KK === pK.e) return tK;
-      throw new Error(`"${KK}" is not what bloxdSky calls`)
+    function pw(ww) {
+      if (null === ww) return 0;
+      if (ww === sw.k) return Dw;
+      if (ww === sw.i) return Yw;
+      throw new Error(`"${ww}" is not what bloxdSky calls`)
     }
 
-    function bK(KK) {
-      const wK = {
-        variantFlags: new Uint16Array(aK),
-        hooks: new Uint8Array(aK * AK),
-        moduleCodes: Array(aK).fill(""),
-        reads: Array(2 * aK).fill("")
+    function Tw(ww) {
+      const dw = {
+        variantFlags: new Uint16Array(Kw),
+        hooks: new Uint8Array(Kw * ow),
+        moduleCodes: Array(Kw).fill(""),
+        reads: Array(2 * Kw).fill("")
       };
-      for (const iK of KK) {
-        const KK = HK(iK.key),
-          pK = (KK, wK) => null === iK.hooks.surface || iK.reads.fragment.includes(KK) ? 0 : wK;
-        wK.variantFlags[KK] = (iK.sceneDepth ? XK : 0) | (iK.movesVertices ? VK : 0) | (iK.sunShadow ? rK : 0) | (iK.airShadow ? QK : 0) | (iK.discards ? WK : 0) | pK("localPosition", UK) | pK("enchantSpeed", vK) | pK("enchantTier", sK) | NK(iK.sky) | (iK.noise ? RK : 0) | (iK.stars ? cK : 0) | (iK.fogsLast ? PK : 0) | (iK.texel ? uK : 0) | (iK.skyCells ? YK : 0), wK.hooks[KK * AK] = gK(iK.hooks.vertex), wK.hooks[KK * AK + 1] = gK(iK.hooks.surface), wK.hooks[KK * AK + 2] = gK(iK.hooks.light), wK.moduleCodes[KK] = iK.moduleCode, wK.reads[2 * KK] = iK.reads.vertex.join(" "), wK.reads[2 * KK + 1] = iK.reads.fragment.join(" ")
+      for (const xw of ww) {
+        const ww = fw(xw.key),
+          sw = (ww, dw) => null === xw.hooks.surface || xw.reads.fragment.includes(ww) ? 0 : dw;
+        dw.variantFlags[ww] = (xw.sceneDepth ? vw : 0) | (xw.movesVertices ? Ow : 0) | (xw.sunShadow ? Ww : 0) | (xw.airShadow ? Sw : 0) | (xw.discards ? Cw : 0) | sw("localPosition", Hw) | sw("enchantSpeed", bw) | sw("enchantTier", mw) | pw(xw.sky) | (xw.noise ? tw : 0) | (xw.stars ? Mw : 0) | (xw.fogsLast ? nw : 0) | (xw.texel ? Vw : 0) | (xw.skyCells ? Iw : 0), dw.hooks[ww * ow] = Pw(xw.hooks.vertex), dw.hooks[ww * ow + 1] = Pw(xw.hooks.surface), dw.hooks[ww * ow + 2] = Pw(xw.hooks.light), dw.moduleCodes[ww] = xw.moduleCode, dw.reads[2 * ww] = xw.reads.vertex.join(" "), dw.reads[2 * ww + 1] = xw.reads.fragment.join(" ")
       }
-      if (KK.some((KK => void 0 !== KK.retryModuleCode))) {
-        const iK = Array(aK).fill("");
-        for (const wK of KK) iK[HK(wK.key)] = wK.retryModuleCode ?? "";
-        wK.moduleCodes.push(...iK)
+      if (ww.some((ww => void 0 !== ww.retryModuleCode))) {
+        const xw = Array(Kw).fill("");
+        for (const dw of ww) xw[fw(dw.key)] = dw.retryModuleCode ?? "";
+        dw.moduleCodes.push(...xw)
       }
-      return wK
+      return dw
     }
 
-    function CK(KK) {
+    function Uw(ww) {
       const {
-        hooks: wK,
-        moduleCodes: iK,
-        reads: UK
-      } = KK;
-      return Array.from(KK.variantFlags, ((KK, vK) => {
-        const sK = vK * AK,
-          qK = iK[aK + vK];
+        hooks: dw,
+        moduleCodes: xw,
+        reads: Hw
+      } = ww;
+      return Array.from(ww.variantFlags, ((ww, bw) => {
+        const mw = bw * ow,
+          Nw = xw[Kw + bw];
         return {
-          key: LK(vK),
+          key: Ew(bw),
           hooks: {
-            vertex: IK(wK[sK]),
-            surface: IK(wK[sK + 1]),
-            light: IK(wK[sK + 2])
+            vertex: yw(dw[mw]),
+            surface: yw(dw[mw + 1]),
+            light: yw(dw[mw + 2])
           },
-          moduleCode: iK[vK],
-          sceneDepth: 0 !== (KK & XK),
-          sunShadow: 0 !== (KK & rK),
-          airShadow: 0 !== (KK & QK),
-          movesVertices: 0 !== (KK & VK),
-          discards: 0 !== (KK & WK),
-          sky: 0 !== (KK & jK) ? pK.i : 0 !== (KK & tK) ? pK.e : null,
-          noise: 0 !== (KK & RK),
-          stars: 0 !== (KK & cK),
-          fogsLast: 0 !== (KK & PK),
-          texel: 0 !== (KK & uK),
-          skyCells: 0 !== (KK & YK),
-          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(iK[vK]),
+          moduleCode: xw[bw],
+          sceneDepth: 0 !== (ww & vw),
+          sunShadow: 0 !== (ww & Ww),
+          airShadow: 0 !== (ww & Sw),
+          movesVertices: 0 !== (ww & Ow),
+          discards: 0 !== (ww & Cw),
+          sky: 0 !== (ww & Dw) ? sw.k : 0 !== (ww & Yw) ? sw.i : null,
+          noise: 0 !== (ww & tw),
+          stars: 0 !== (ww & Mw),
+          fogsLast: 0 !== (ww & nw),
+          texel: 0 !== (ww & Vw),
+          skyCells: 0 !== (ww & Iw),
+          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(xw[bw]),
           reads: {
-            vertex: hK(UK[2 * vK]),
-            fragment: hK(UK[2 * vK + 1])
+            vertex: Jw(Hw[2 * bw]),
+            fragment: Jw(Hw[2 * bw + 1])
           },
-          ...qK ? {
-            retryModuleCode: qK
+          ...Nw ? {
+            retryModuleCode: Nw
           } : {}
         }
       }))
     }
   },
-  42426: (KK, wK, iK) => {
-    iK.d(wK, {
-      A: () => rK,
-      B: () => XK,
-      C: () => uK,
-      D: () => RK,
-      H: () => cK,
-      K: () => PK,
-      e: () => aK,
-      g: () => pK,
-      i: () => tK,
-      m: () => sK,
-      o: () => YK,
-      s: () => WK,
-      t: () => UK,
-      u: () => AK,
-      v: () => QK,
-      w: () => VK
+  42504: (ww, dw, xw) => {
+    xw.d(dw, {
+      B: () => Ww,
+      F: () => vw,
+      H: () => Vw,
+      J: () => tw,
+      K: () => Mw,
+      M: () => nw,
+      d: () => Kw,
+      f: () => sw,
+      g: () => Yw,
+      k: () => mw,
+      m: () => Iw,
+      p: () => Cw,
+      q: () => Hw,
+      s: () => ow,
+      v: () => Sw,
+      x: () => Ow
     });
-    const pK = 3,
-      aK = 0,
-      AK = 1,
-      XK = 2,
-      VK = {
+    const sw = 3,
+      Kw = 0,
+      ow = 1,
+      vw = 2,
+      Ow = {
         uniform: 3,
-        Gs: 4,
+        oD: 4,
         special: 5,
         volume: 6,
         sampler: 7,
         entities: 8,
         entityGrids: 9
       },
-      rK = 10,
-      QK = {
+      Ww = 10,
+      Sw = {
         uniform: 11,
         cube: 12,
         sampler: 13,
         lookup: 22,
         lookupSampler: 23
       },
-      WK = {
+      Cw = {
         texture: 14,
         sampler: 15
       },
-      UK = 256,
-      vK = "BloxdPackInputs",
-      sK = "bloxdPackInputs",
-      jK = [{
+      Hw = 256,
+      bw = "BloxdPackInputs",
+      mw = "bloxdPackInputs",
+      Dw = [{
         name: "seconds",
         type: "f32",
         offset: 0
@@ -197,93 +197,93 @@ export const modules = {
         type: "vec3f",
         offset: 64
       }],
-      tK = 80;
+      Yw = 80;
 
-    function RK() {
-      const KK = jK.map((KK => {
+    function tw() {
+      const ww = Dw.map((ww => {
           let {
-            name: wK,
-            type: iK
-          } = KK;
-          return `    ${wK}: ${iK},\n`
+            name: dw,
+            type: xw
+          } = ww;
+          return `    ${dw}: ${xw},\n`
         })).join(""),
-        wK = `@group(${pK})`,
-        iK = WK;
-      return `struct ${vK} {\n${KK}}\n${wK} @binding(${aK}) var<uniform> ${sK}: ${vK};\n${wK} @binding(${iK.texture}) var bloxdNoiseTexture: texture_2d<f32>;\n${wK} @binding(${iK.sampler}) var bloxdNoiseSampler: sampler;\n`
+        dw = `@group(${sw})`,
+        xw = Cw;
+      return `struct ${bw} {\n${ww}}\n${dw} @binding(${Kw}) var<uniform> ${mw}: ${bw};\n${dw} @binding(${xw.texture}) var bloxdNoiseTexture: texture_2d<f32>;\n${dw} @binding(${xw.sampler}) var bloxdNoiseSampler: sampler;\n`
     }
 
-    function cK() {
-      const KK = new Uint8Array(UK * UK * 4);
-      for (let wK = 0; wK < KK.length; wK++) {
-        let iK = wK ^ wK >>> 16;
-        iK = Math.imul(iK, 2146121005), iK ^= iK >>> 15, iK = Math.imul(iK, 2221713035), KK[wK] = (iK ^ iK >>> 16) >>> 24
+    function Mw() {
+      const ww = new Uint8Array(Hw * Hw * 4);
+      for (let dw = 0; dw < ww.length; dw++) {
+        let xw = dw ^ dw >>> 16;
+        xw = Math.imul(xw, 2146121005), xw ^= xw >>> 15, xw = Math.imul(xw, 2221713035), ww[dw] = (xw ^ xw >>> 16) >>> 24
       }
-      return KK
+      return ww
     }
 
-    function PK(KK, wK) {
-      const iK = new DataView(KK, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, tK),
-        [pK, aK, AK, XK, VK, rK] = jK;
-      iK.setFloat32(pK.offset, wK.seconds, !0), iK.setUint32(aK.offset, wK.lit ? 1 : 0, !0);
-      for (let QK = 0; QK < 3; QK++) iK.setInt32(AK.offset + 4 * QK, wK.renderOffset[QK], !0), iK.setFloat32(XK.offset + 4 * QK, wK.sunDirection[QK], !0), iK.setFloat32(VK.offset + 4 * QK, wK.eyePosition[QK], !0), iK.setFloat32(rK.offset + 4 * QK, wK.shadowDirection[QK], !0)
+    function nw(ww, dw) {
+      const xw = new DataView(ww, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0, Yw),
+        [sw, Kw, ow, vw, Ow, Ww] = Dw;
+      xw.setFloat32(sw.offset, dw.seconds, !0), xw.setUint32(Kw.offset, dw.lit ? 1 : 0, !0);
+      for (let Sw = 0; Sw < 3; Sw++) xw.setInt32(ow.offset + 4 * Sw, dw.renderOffset[Sw], !0), xw.setFloat32(vw.offset + 4 * Sw, dw.sunDirection[Sw], !0), xw.setFloat32(Ow.offset + 4 * Sw, dw.eyePosition[Sw], !0), xw.setFloat32(Ww.offset + 4 * Sw, dw.shadowDirection[Sw], !0)
     }
 
-    function uK(KK) {
-      const wK = new Uint32Array(Math.max(1, KK.length));
-      return KK.forEach(((KK, iK) => {
+    function Vw(ww) {
+      const dw = new Uint32Array(Math.max(1, ww.length));
+      return ww.forEach(((ww, xw) => {
         let {
-          id: pK,
-          rotation: aK
-        } = KK;
-        wK[iK] = 65535 & pK | (3 & aK) << 16
-      })), wK
+          id: sw,
+          rotation: Kw
+        } = ww;
+        dw[xw] = 65535 & sw | (3 & Kw) << 16
+      })), dw
     }
-    const YK = {
+    const Iw = {
       off: 0,
       strict: 1,
       allow: 2
     }
   },
-  55190: (KK, wK, iK) => {
-    iK.r(wK), iK.d(wK, {
-      SHADER_PACK_BUILT_IN_PRESETS: () => aK.d,
-      SHADER_PACK_INPUTS_BINDING: () => XK.e,
-      SHADER_PACK_INPUTS_GROUP: () => XK.g,
-      SHADER_PACK_INPUTS_SIZE: () => XK.i,
-      SHADER_PACK_INPUTS_VAR: () => XK.m,
-      SHADER_PACK_MODES: () => XK.o,
-      SHADER_PACK_NOISE_BINDINGS: () => XK.s,
-      SHADER_PACK_NOISE_SIZE: () => XK.t,
-      SHADER_PACK_PROGRAMS: () => pK.b,
-      SHADER_PACK_SCENE_DEPTH_BINDING: () => XK.u,
-      SHADER_PACK_SKY_BINDINGS: () => XK.v,
-      SHADER_PACK_SUN_SHADOW_BINDINGS: () => XK.w,
-      SHADER_PACK_SUN_SHADOW_MASK_BINDING: () => XK.A,
-      SHADER_PACK_TEXTURES_BINDING: () => XK.B,
-      SKY_ACCESSOR: () => pK.c,
-      SKY_DEFAULT_ACCESSOR: () => pK.e,
-      SKY_HOOK: () => pK.i,
-      builtInPresetId: () => aK.e,
-      builtInPresetLevers: () => aK.h,
-      builtInPresetRunsIn: () => aK.i,
-      encodeTextureLayers: () => XK.C,
-      flattenVariants: () => AK.c,
-      hasPlantlessTwin: () => aK.j,
-      isBuiltInPreset: () => aK.n,
-      isVariantOff: () => pK.j,
-      packRunsIn: () => pK.l,
-      pagePackRunsIn: () => aK.q,
-      shaderPackInputsWgsl: () => XK.D,
-      shaderPackNoiseTexels: () => XK.H,
-      shaderPackVariantKeys: () => pK.n,
-      variantKeyId: () => pK.o,
-      writeShaderPackInputs: () => XK.K
+  55041: (ww, dw, xw) => {
+    xw.r(dw), xw.d(dw, {
+      SHADER_PACK_BUILT_IN_PRESETS: () => Kw.d,
+      SHADER_PACK_INPUTS_BINDING: () => vw.d,
+      SHADER_PACK_INPUTS_GROUP: () => vw.f,
+      SHADER_PACK_INPUTS_SIZE: () => vw.g,
+      SHADER_PACK_INPUTS_VAR: () => vw.k,
+      SHADER_PACK_MODES: () => vw.m,
+      SHADER_PACK_NOISE_BINDINGS: () => vw.p,
+      SHADER_PACK_NOISE_SIZE: () => vw.q,
+      SHADER_PACK_PROGRAMS: () => sw.d,
+      SHADER_PACK_SCENE_DEPTH_BINDING: () => vw.s,
+      SHADER_PACK_SKY_BINDINGS: () => vw.v,
+      SHADER_PACK_SUN_SHADOW_BINDINGS: () => vw.x,
+      SHADER_PACK_SUN_SHADOW_MASK_BINDING: () => vw.B,
+      SHADER_PACK_TEXTURES_BINDING: () => vw.F,
+      SKY_ACCESSOR: () => sw.f,
+      SKY_DEFAULT_ACCESSOR: () => sw.i,
+      SKY_HOOK: () => sw.k,
+      builtInPresetId: () => Kw.e,
+      builtInPresetLevers: () => Kw.g,
+      builtInPresetRunsIn: () => Kw.i,
+      encodeTextureLayers: () => vw.H,
+      flattenVariants: () => ow.b,
+      hasPlantlessTwin: () => Kw.m,
+      isBuiltInPreset: () => Kw.q,
+      isVariantOff: () => sw.l,
+      packRunsIn: () => sw.m,
+      pagePackRunsIn: () => Kw.s,
+      shaderPackInputsWgsl: () => vw.J,
+      shaderPackNoiseTexels: () => vw.K,
+      shaderPackVariantKeys: () => sw.o,
+      variantKeyId: () => sw.q,
+      writeShaderPackInputs: () => vw.M
     });
-    var pK = iK(6489),
-      aK = iK(6484),
-      AK = iK(11221),
-      XK = iK(42426)
+    var sw = xw(6436),
+      Kw = xw(6430),
+      ow = xw(11002),
+      vw = xw(42504)
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

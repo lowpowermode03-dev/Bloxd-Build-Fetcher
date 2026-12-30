@@ -1,42 +1,42 @@
 export const id = 150;
 export const ids = [150];
 export const modules = {
-  8773: (KK, wK, iK) => {
-    iK.d(wK, {
-      A: () => jK,
-      E: () => tK,
-      I: () => AK,
-      L: () => VK,
-      P: () => QK,
-      d: () => XK,
-      g: () => aK,
-      i: () => UK,
-      m: () => vK,
-      q: () => RK,
-      s: () => rK,
-      t: () => pK,
-      x: () => sK
+  8669: (ww, dw, xw) => {
+    xw.d(dw, {
+      B: () => ow,
+      E: () => Ow,
+      H: () => Sw,
+      b: () => vw,
+      f: () => Kw,
+      j: () => Hw,
+      l: () => bw,
+      m: () => tw,
+      q: () => Ww,
+      r: () => sw,
+      t: () => mw,
+      x: () => Dw,
+      z: () => Yw
     });
-    const pK = ["public", "unlisted", "private"],
-      aK = {
+    const sw = ["public", "unlisted", "private"],
+      Kw = {
         public: "Public",
         unlisted: "Unlisted",
         private: "Private"
       },
-      AK = 20,
-      XK = {
+      ow = 20,
+      vw = {
         adminLocked: "Lobby was locked by a Bloxd admin.",
         banned: "Banned from lobby.",
         private: "Lobby was locked by owner.",
         notWhitelisted: "Only players on this world's whitelist can join."
       },
-      VK = ["survival", "peaceful", "creative", "survivaladventure", "peacefuladventure", "spectator"],
-      rK = ["default", "customSchematic"],
-      QK = ["default", "flat", "twoDimensions", "skyGrid", "customSchematic"],
-      WK = ["survival", "peaceful", "creative"],
-      UK = ["default", "flat", "twoDimensions", "skyGrid"],
-      vK = ["dayNight", "fallDamage", "survivalGuns"],
-      sK = {
+      Ow = ["survival", "peaceful", "creative", "survivaladventure", "peacefuladventure", "spectator"],
+      Ww = ["default", "customSchematic"],
+      Sw = ["default", "flat", "twoDimensions", "skyGrid", "customSchematic"],
+      Cw = ["survival", "peaceful", "creative"],
+      Hw = ["default", "flat", "twoDimensions", "skyGrid"],
+      bw = ["dayNight", "fallDamage", "survivalGuns"],
+      mw = {
         defaultGamemode: "survival",
         mapType: "default",
         plugins: {
@@ -46,15 +46,15 @@ export const modules = {
         }
       };
 
-    function jK(KK) {
-      return WK.includes(KK)
+    function Dw(ww) {
+      return Cw.includes(ww)
     }
 
-    function tK(KK) {
-      return UK.includes(KK)
+    function Yw(ww) {
+      return Hw.includes(ww)
     }
-    const RK = ["global", "perLobby", "none"]
+    const tw = ["global", "perLobby", "none"]
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

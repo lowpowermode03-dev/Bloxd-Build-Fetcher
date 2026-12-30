@@ -1,181 +1,181 @@
 export const id = 364;
 export const ids = [364];
 export const modules = {
-  55280: (KK, wK, iK) => {
-    iK.d(wK, {
-      b: () => uw,
-      e: () => JK,
-      ChangeSet: () => MK,
-      h: () => Dw,
-      i: () => xK,
-      m: () => dw,
-      p: () => SK,
-      t: () => DK,
-      w: () => aw,
-      B: () => yw,
-      x: () => zw,
-      C: () => ew,
-      E: () => gw,
-      H: () => nK,
-      J: () => tK,
-      K: () => Iw,
-      L: () => hK,
-      P: () => bK,
-      R: () => fw,
-      U: () => wi,
-      X: () => HK,
-      $: () => ii,
-      cb: () => NK
+  55133: (ww, dw, xw) => {
+    xw.d(dw, {
+      d: () => nd,
+      e: () => aw,
+      ChangeSet: () => Aw,
+      i: () => Ud,
+      k: () => Qw,
+      l: () => qd,
+      m: () => ew,
+      p: () => iw,
+      r: () => od,
+      x: () => zd,
+      u: () => ed,
+      z: () => rd,
+      B: () => Nd,
+      F: () => gw,
+      H: () => Yw,
+      J: () => Pd,
+      K: () => Jw,
+      O: () => Tw,
+      Q: () => ud,
+      T: () => sx,
+      V: () => fw,
+      Y: () => Kx,
+      Z: () => pw
     });
-    let pK = [],
-      aK = [];
+    let sw = [],
+      Kw = [];
 
-    function AK(KK) {
-      if (KK < 768) return !1;
-      for (let wK = 0, iK = pK.length;;) {
-        let AK = wK + iK >> 1;
-        if (KK < pK[AK]) iK = AK;
+    function ow(ww) {
+      if (ww < 768) return !1;
+      for (let dw = 0, xw = sw.length;;) {
+        let ow = dw + xw >> 1;
+        if (ww < sw[ow]) xw = ow;
         else {
-          if (!(KK >= aK[AK])) return !0;
-          wK = AK + 1
+          if (!(ww >= Kw[ow])) return !0;
+          dw = ow + 1
         }
-        if (wK == iK) return !1
+        if (dw == xw) return !1
       }
     }
 
-    function XK(KK) {
-      return KK >= 127462 && KK <= 127487
+    function vw(ww) {
+      return ww >= 127462 && ww <= 127487
     }(() => {
-      let KK = "lc,34,7n,7,7b,19,,,,2,,2,,,20,b,1c,l,g,,2t,7,2,6,2,2,,4,z,,u,r,2j,b,1m,9,9,,o,4,,9,,3,,5,17,3,3b,f,,w,1j,,,,4,8,4,,3,7,a,2,t,,1m,,,,2,4,8,,9,,a,2,q,,2,2,1l,,4,2,4,2,2,3,3,,u,2,3,,b,2,1l,,4,5,,2,4,,k,2,m,6,,,1m,,,2,,4,8,,7,3,a,2,u,,1n,,,,c,,9,,14,,3,,1l,3,5,3,,4,7,2,b,2,t,,1m,,2,,2,,3,,5,2,7,2,b,2,s,2,1l,2,,,2,4,8,,9,,a,2,t,,20,,4,,2,3,,,8,,29,,2,7,c,8,2q,,2,9,b,6,22,2,r,,,,,,1j,e,,5,,2,5,b,,10,9,,2u,4,,6,,2,2,2,p,2,4,3,g,4,d,,2,2,6,,f,,jj,3,qa,3,t,3,t,2,u,2,1s,2,,7,8,,2,b,9,,19,3,3b,2,y,,3a,3,4,2,9,,6,3,63,2,2,,1m,,,7,,,,,2,8,6,a,2,,1c,h,1r,4,1c,7,,,5,,14,9,c,2,w,4,2,2,,3,1k,,,2,3,,,3,1m,8,2,2,48,3,,d,,7,4,,6,,3,2,5i,1m,,5,ek,,5f,x,2da,3,3x,,2o,w,fe,6,2x,2,n9w,4,,a,w,2,28,2,7k,,3,,4,,p,2,5,,47,2,q,i,d,,12,8,p,b,1a,3,1c,,2,4,2,2,13,,1v,6,2,2,2,2,c,,8,,1b,,1f,,,3,2,2,5,2,,,16,2,8,,6m,,2,,4,,fn4,,kh,g,g,g,a6,2,gt,,6a,,45,5,1ae,3,,2,5,4,14,3,4,,4l,2,fx,4,ar,2,49,b,4w,,1i,f,1k,3,1d,4,2,2,1x,3,10,5,,8,1q,,c,2,1g,9,a,4,2,,2n,3,2,,,2,6,,4g,,3,8,l,2,1l,2,,,,,m,,e,7,3,5,5f,8,2,3,,,n,,29,,2,6,,,2,,,2,,2,6j,,2,4,6,2,,2,r,2,2d,8,2,,,2,2y,,,,2,6,,,2t,3,2,4,,5,77,9,,2,6t,,a,2,,,4,,40,4,2,2,4,,w,a,14,6,2,4,8,,9,6,2,3,1a,d,,2,ba,7,,6,,,2a,m,2,7,,2,,2,3e,6,3,,,2,,7,,,20,2,3,,,,9n,2,f0b,5,1n,7,t4,,1r,4,29,,f5k,2,43q,,,3,4,5,8,8,2,7,u,4,44,3,1iz,1j,4,1e,8,,e,,m,5,,f,11s,7,,h,2,7,,2,,5,79,7,c5,4,15s,7,31,7,240,5,gx7k,2o,3k,6o".split(",").map((KK => KK ? parseInt(KK, 36) : 1));
-      for (let wK = 0, iK = 0; wK < KK.length; wK++)(wK % 2 ? aK : pK).push(iK += KK[wK])
+      let ww = "lc,34,7n,7,7b,19,,,,2,,2,,,20,b,1c,l,g,,2t,7,2,6,2,2,,4,z,,u,r,2j,b,1m,9,9,,o,4,,9,,3,,5,17,3,3b,f,,w,1j,,,,4,8,4,,3,7,a,2,t,,1m,,,,2,4,8,,9,,a,2,q,,2,2,1l,,4,2,4,2,2,3,3,,u,2,3,,b,2,1l,,4,5,,2,4,,k,2,m,6,,,1m,,,2,,4,8,,7,3,a,2,u,,1n,,,,c,,9,,14,,3,,1l,3,5,3,,4,7,2,b,2,t,,1m,,2,,2,,3,,5,2,7,2,b,2,s,2,1l,2,,,2,4,8,,9,,a,2,t,,20,,4,,2,3,,,8,,29,,2,7,c,8,2q,,2,9,b,6,22,2,r,,,,,,1j,e,,5,,2,5,b,,10,9,,2u,4,,6,,2,2,2,p,2,4,3,g,4,d,,2,2,6,,f,,jj,3,qa,3,t,3,t,2,u,2,1s,2,,7,8,,2,b,9,,19,3,3b,2,y,,3a,3,4,2,9,,6,3,63,2,2,,1m,,,7,,,,,2,8,6,a,2,,1c,h,1r,4,1c,7,,,5,,14,9,c,2,w,4,2,2,,3,1k,,,2,3,,,3,1m,8,2,2,48,3,,d,,7,4,,6,,3,2,5i,1m,,5,ek,,5f,x,2da,3,3x,,2o,w,fe,6,2x,2,n9w,4,,a,w,2,28,2,7k,,3,,4,,p,2,5,,47,2,q,i,d,,12,8,p,b,1a,3,1c,,2,4,2,2,13,,1v,6,2,2,2,2,c,,8,,1b,,1f,,,3,2,2,5,2,,,16,2,8,,6m,,2,,4,,fn4,,kh,g,g,g,a6,2,gt,,6a,,45,5,1ae,3,,2,5,4,14,3,4,,4l,2,fx,4,ar,2,49,b,4w,,1i,f,1k,3,1d,4,2,2,1x,3,10,5,,8,1q,,c,2,1g,9,a,4,2,,2n,3,2,,,2,6,,4g,,3,8,l,2,1l,2,,,,,m,,e,7,3,5,5f,8,2,3,,,n,,29,,2,6,,,2,,,2,,2,6j,,2,4,6,2,,2,r,2,2d,8,2,,,2,2y,,,,2,6,,,2t,3,2,4,,5,77,9,,2,6t,,a,2,,,4,,40,4,2,2,4,,w,a,14,6,2,4,8,,9,6,2,3,1a,d,,2,ba,7,,6,,,2a,m,2,7,,2,,2,3e,6,3,,,2,,7,,,20,2,3,,,,9n,2,f0b,5,1n,7,t4,,1r,4,29,,f5k,2,43q,,,3,4,5,8,8,2,7,u,4,44,3,1iz,1j,4,1e,8,,e,,m,5,,f,11s,7,,h,2,7,,2,,5,79,7,c5,4,15s,7,31,7,240,5,gx7k,2o,3k,6o".split(",").map((ww => ww ? parseInt(ww, 36) : 1));
+      for (let dw = 0, xw = 0; dw < ww.length; dw++)(dw % 2 ? Kw : sw).push(xw += ww[dw])
     })();
-    const VK = 8205;
+    const Ow = 8205;
 
-    function rK(KK, wK) {
-      return (!(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2] ? QK : WK)(KK, wK, !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3])
+    function Ww(ww, dw) {
+      return (!(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2] ? Sw : Cw)(ww, dw, !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3])
     }
 
-    function QK(KK, wK, iK) {
-      if (wK == KK.length) return wK;
-      wK && vK(KK.charCodeAt(wK)) && sK(KK.charCodeAt(wK - 1)) && wK--;
-      let pK = UK(KK, wK);
-      for (wK += jK(pK); wK < KK.length;) {
-        let aK = UK(KK, wK);
-        if (pK == VK || aK == VK || iK && AK(aK)) wK += jK(aK), pK = aK;
+    function Sw(ww, dw, xw) {
+      if (dw == ww.length) return dw;
+      dw && bw(ww.charCodeAt(dw)) && mw(ww.charCodeAt(dw - 1)) && dw--;
+      let sw = Hw(ww, dw);
+      for (dw += Dw(sw); dw < ww.length;) {
+        let Kw = Hw(ww, dw);
+        if (sw == Ow || Kw == Ow || xw && ow(Kw)) dw += Dw(Kw), sw = Kw;
         else {
-          if (!XK(aK)) break;
+          if (!vw(Kw)) break;
           {
-            let iK = 0,
-              pK = wK - 2;
-            for (; pK >= 0 && XK(UK(KK, pK));) iK++, pK -= 2;
-            if (iK % 2 == 0) break;
-            wK += 2
+            let xw = 0,
+              sw = dw - 2;
+            for (; sw >= 0 && vw(Hw(ww, sw));) xw++, sw -= 2;
+            if (xw % 2 == 0) break;
+            dw += 2
           }
         }
       }
-      return wK
+      return dw
     }
 
-    function WK(KK, wK, iK) {
-      for (; wK > 0;) {
-        let pK = QK(KK, wK - 2, iK);
-        if (pK < wK) return pK;
-        wK--
+    function Cw(ww, dw, xw) {
+      for (; dw > 0;) {
+        let sw = Sw(ww, dw - 2, xw);
+        if (sw < dw) return sw;
+        dw--
       }
       return 0
     }
 
-    function UK(KK, wK) {
-      let iK = KK.charCodeAt(wK);
-      if (!sK(iK) || wK + 1 == KK.length) return iK;
-      let pK = KK.charCodeAt(wK + 1);
-      return vK(pK) ? pK - 56320 + (iK - 55296 << 10) + 65536 : iK
+    function Hw(ww, dw) {
+      let xw = ww.charCodeAt(dw);
+      if (!mw(xw) || dw + 1 == ww.length) return xw;
+      let sw = ww.charCodeAt(dw + 1);
+      return bw(sw) ? sw - 56320 + (xw - 55296 << 10) + 65536 : xw
     }
 
-    function vK(KK) {
-      return KK >= 56320 && KK < 57344
+    function bw(ww) {
+      return ww >= 56320 && ww < 57344
     }
 
-    function sK(KK) {
-      return KK >= 55296 && KK < 56320
+    function mw(ww) {
+      return ww >= 55296 && ww < 56320
     }
 
-    function jK(KK) {
-      return KK < 65536 ? 1 : 2
+    function Dw(ww) {
+      return ww < 65536 ? 1 : 2
     }
-    class tK {
-      lineAt(KK) {
-        if (KK < 0 || KK > this.length) throw new RangeError(`Invalid position ${KK} in document of length ${this.length}`);
-        return this.lineInner(KK, !1, 1, 0)
+    class Yw {
+      lineAt(ww) {
+        if (ww < 0 || ww > this.length) throw new RangeError(`Invalid position ${ww} in document of length ${this.length}`);
+        return this.lineInner(ww, !1, 1, 0)
       }
-      line(KK) {
-        if (KK < 1 || KK > this.lines) throw new RangeError(`Invalid line number ${KK} in ${this.lines}-line document`);
-        return this.lineInner(KK, !0, 1, 0)
+      line(ww) {
+        if (ww < 1 || ww > this.lines) throw new RangeError(`Invalid line number ${ww} in ${this.lines}-line document`);
+        return this.lineInner(ww, !0, 1, 0)
       }
-      replace(KK, wK, iK) {
-        [KK, wK] = LK(this, KK, wK);
-        let pK = [];
-        return this.decompose(0, KK, pK, 2), iK.length && iK.decompose(0, iK.length, pK, 3), this.decompose(wK, this.length, pK, 1), cK.from(pK, this.length - (wK - KK) + iK.length)
+      replace(ww, dw, xw) {
+        [ww, dw] = Ew(this, ww, dw);
+        let sw = [];
+        return this.decompose(0, ww, sw, 2), xw.length && xw.decompose(0, xw.length, sw, 3), this.decompose(dw, this.length, sw, 1), Mw.from(sw, this.length - (dw - ww) + xw.length)
       }
-      append(KK) {
-        return this.replace(this.length, this.length, KK)
+      append(ww) {
+        return this.replace(this.length, this.length, ww)
       }
-      slice(KK) {
-        let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length;
-        [KK, wK] = LK(this, KK, wK);
-        let iK = [];
-        return this.decompose(KK, wK, iK, 0), cK.from(iK, wK - KK)
+      slice(ww) {
+        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length;
+        [ww, dw] = Ew(this, ww, dw);
+        let xw = [];
+        return this.decompose(ww, dw, xw, 0), Mw.from(xw, dw - ww)
       }
-      eq(KK) {
-        if (KK == this) return !0;
-        if (KK.length != this.length || KK.lines != this.lines) return !1;
-        let wK = this.scanIdentical(KK, 1),
-          iK = this.length - this.scanIdentical(KK, -1),
-          pK = new YK(this),
-          aK = new YK(KK);
-        for (let AK = wK, XK = wK;;) {
-          if (pK.next(AK), aK.next(AK), AK = 0, pK.lineBreak != aK.lineBreak || pK.done != aK.done || pK.value != aK.value) return !1;
-          if (XK += pK.value.length, pK.done || XK >= iK) return !0
+      eq(ww) {
+        if (ww == this) return !0;
+        if (ww.length != this.length || ww.lines != this.lines) return !1;
+        let dw = this.scanIdentical(ww, 1),
+          xw = this.length - this.scanIdentical(ww, -1),
+          sw = new Iw(this),
+          Kw = new Iw(ww);
+        for (let ow = dw, vw = dw;;) {
+          if (sw.next(ow), Kw.next(ow), ow = 0, sw.lineBreak != Kw.lineBreak || sw.done != Kw.done || sw.value != Kw.value) return !1;
+          if (vw += sw.value.length, sw.done || vw >= xw) return !0
         }
       }
       iter() {
-        return new YK(this, arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1)
+        return new Iw(this, arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1)
       }
-      iterRange(KK) {
-        let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length;
-        return new qK(this, KK, wK)
+      iterRange(ww) {
+        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length;
+        return new Nw(this, ww, dw)
       }
-      iterLines(KK, wK) {
-        let iK;
-        if (null == KK) iK = this.iter();
+      iterLines(ww, dw) {
+        let xw;
+        if (null == ww) xw = this.iter();
         else {
-          null == wK && (wK = this.lines + 1);
-          let pK = this.line(KK).from;
-          iK = this.iterRange(pK, Math.max(pK, wK == this.lines + 1 ? this.length : wK <= 1 ? 0 : this.line(wK - 1).to))
+          null == dw && (dw = this.lines + 1);
+          let sw = this.line(ww).from;
+          xw = this.iterRange(sw, Math.max(sw, dw == this.lines + 1 ? this.length : dw <= 1 ? 0 : this.line(dw - 1).to))
         }
-        return new gK(iK)
+        return new Pw(xw)
       }
       toString() {
         return this.sliceString(0)
       }
       toJSON() {
-        let KK = [];
-        return this.flatten(KK), KK
+        let ww = [];
+        return this.flatten(ww), ww
       }
       constructor() {}
-      static of (KK) {
-        if (0 == KK.length) throw new RangeError("A document must have at least one line");
-        return 1 != KK.length || KK[0] ? KK.length <= 32 ? new RK(KK) : cK.from(RK.split(KK, [])) : tK.empty
+      static of (ww) {
+        if (0 == ww.length) throw new RangeError("A document must have at least one line");
+        return 1 != ww.length || ww[0] ? ww.length <= 32 ? new tw(ww) : Mw.from(tw.split(ww, [])) : Yw.empty
       }
     }
-    class RK extends tK {
-      constructor(KK) {
-        let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : function(KK) {
-          let wK = -1;
-          for (let iK of KK) wK += iK.length + 1;
-          return wK
-        }(KK);
-        super(), this.text = KK, this.length = wK
+    class tw extends Yw {
+      constructor(ww) {
+        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : function(ww) {
+          let dw = -1;
+          for (let xw of ww) dw += xw.length + 1;
+          return dw
+        }(ww);
+        super(), this.text = ww, this.length = dw
       }
       get lines() {
         return this.text.length
@@ -183,629 +183,629 @@ export const modules = {
       get children() {
         return null
       }
-      lineInner(KK, wK, iK, pK) {
-        for (let aK = 0;; aK++) {
-          let AK = this.text[aK],
-            XK = pK + AK.length;
-          if ((wK ? iK : XK) >= KK) return new IK(pK, XK, iK, AK);
-          pK = XK + 1, iK++
+      lineInner(ww, dw, xw, sw) {
+        for (let Kw = 0;; Kw++) {
+          let ow = this.text[Kw],
+            vw = sw + ow.length;
+          if ((dw ? xw : vw) >= ww) return new yw(sw, vw, xw, ow);
+          sw = vw + 1, xw++
         }
       }
-      decompose(KK, wK, iK, pK) {
-        let aK = KK <= 0 && wK >= this.length ? this : new RK(uK(this.text, KK, wK), Math.min(wK, this.length) - Math.max(0, KK));
-        if (1 & pK) {
-          let KK = iK.pop(),
-            wK = PK(aK.text, KK.text.slice(), 0, aK.length);
-          if (wK.length <= 32) iK.push(new RK(wK, KK.length + aK.length));
+      decompose(ww, dw, xw, sw) {
+        let Kw = ww <= 0 && dw >= this.length ? this : new tw(Vw(this.text, ww, dw), Math.min(dw, this.length) - Math.max(0, ww));
+        if (1 & sw) {
+          let ww = xw.pop(),
+            dw = nw(Kw.text, ww.text.slice(), 0, Kw.length);
+          if (dw.length <= 32) xw.push(new tw(dw, ww.length + Kw.length));
           else {
-            let KK = wK.length >> 1;
-            iK.push(new RK(wK.slice(0, KK)), new RK(wK.slice(KK)))
+            let ww = dw.length >> 1;
+            xw.push(new tw(dw.slice(0, ww)), new tw(dw.slice(ww)))
           }
-        } else iK.push(aK)
+        } else xw.push(Kw)
       }
-      replace(KK, wK, iK) {
-        if (!(iK instanceof RK)) return super.replace(KK, wK, iK);
-        [KK, wK] = LK(this, KK, wK);
-        let pK = PK(this.text, PK(iK.text, uK(this.text, 0, KK)), wK),
-          aK = this.length + iK.length - (wK - KK);
-        return pK.length <= 32 ? new RK(pK, aK) : cK.from(RK.split(pK, []), aK)
+      replace(ww, dw, xw) {
+        if (!(xw instanceof tw)) return super.replace(ww, dw, xw);
+        [ww, dw] = Ew(this, ww, dw);
+        let sw = nw(this.text, nw(xw.text, Vw(this.text, 0, ww)), dw),
+          Kw = this.length + xw.length - (dw - ww);
+        return sw.length <= 32 ? new tw(sw, Kw) : Mw.from(tw.split(sw, []), Kw)
       }
-      sliceString(KK) {
-        let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length,
-          iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "\n";
-        [KK, wK] = LK(this, KK, wK);
-        let pK = "";
-        for (let aK = 0, AK = 0; aK <= wK && AK < this.text.length; AK++) {
-          let XK = this.text[AK],
-            VK = aK + XK.length;
-          aK > KK && AK && (pK += iK), KK < VK && wK > aK && (pK += XK.slice(Math.max(0, KK - aK), wK - aK)), aK = VK + 1
+      sliceString(ww) {
+        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length,
+          xw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "\n";
+        [ww, dw] = Ew(this, ww, dw);
+        let sw = "";
+        for (let Kw = 0, ow = 0; Kw <= dw && ow < this.text.length; ow++) {
+          let vw = this.text[ow],
+            Ow = Kw + vw.length;
+          Kw > ww && ow && (sw += xw), ww < Ow && dw > Kw && (sw += vw.slice(Math.max(0, ww - Kw), dw - Kw)), Kw = Ow + 1
         }
-        return pK
+        return sw
       }
-      flatten(KK) {
-        for (let wK of this.text) KK.push(wK)
+      flatten(ww) {
+        for (let dw of this.text) ww.push(dw)
       }
       scanIdentical() {
         return 0
       }
-      static split(KK, wK) {
-        let iK = [],
-          pK = -1;
-        for (let aK of KK) iK.push(aK), pK += aK.length + 1, 32 == iK.length && (wK.push(new RK(iK, pK)), iK = [], pK = -1);
-        return pK > -1 && wK.push(new RK(iK, pK)), wK
+      static split(ww, dw) {
+        let xw = [],
+          sw = -1;
+        for (let Kw of ww) xw.push(Kw), sw += Kw.length + 1, 32 == xw.length && (dw.push(new tw(xw, sw)), xw = [], sw = -1);
+        return sw > -1 && dw.push(new tw(xw, sw)), dw
       }
     }
-    class cK extends tK {
-      constructor(KK, wK) {
-        super(), this.children = KK, this.length = wK, this.lines = 0;
-        for (let iK of KK) this.lines += iK.lines
+    class Mw extends Yw {
+      constructor(ww, dw) {
+        super(), this.children = ww, this.length = dw, this.lines = 0;
+        for (let xw of ww) this.lines += xw.lines
       }
-      lineInner(KK, wK, iK, pK) {
-        for (let aK = 0;; aK++) {
-          let AK = this.children[aK],
-            XK = pK + AK.length,
-            VK = iK + AK.lines - 1;
-          if ((wK ? VK : XK) >= KK) return AK.lineInner(KK, wK, iK, pK);
-          pK = XK + 1, iK = VK + 1
+      lineInner(ww, dw, xw, sw) {
+        for (let Kw = 0;; Kw++) {
+          let ow = this.children[Kw],
+            vw = sw + ow.length,
+            Ow = xw + ow.lines - 1;
+          if ((dw ? Ow : vw) >= ww) return ow.lineInner(ww, dw, xw, sw);
+          sw = vw + 1, xw = Ow + 1
         }
       }
-      decompose(KK, wK, iK, pK) {
-        for (let aK = 0, AK = 0; AK <= wK && aK < this.children.length; aK++) {
-          let XK = this.children[aK],
-            VK = AK + XK.length;
-          if (KK <= VK && wK >= AK) {
-            let aK = pK & ((AK <= KK ? 1 : 0) | (VK >= wK ? 2 : 0));
-            AK >= KK && VK <= wK && !aK ? iK.push(XK) : XK.decompose(KK - AK, wK - AK, iK, aK)
+      decompose(ww, dw, xw, sw) {
+        for (let Kw = 0, ow = 0; ow <= dw && Kw < this.children.length; Kw++) {
+          let vw = this.children[Kw],
+            Ow = ow + vw.length;
+          if (ww <= Ow && dw >= ow) {
+            let Kw = sw & ((ow <= ww ? 1 : 0) | (Ow >= dw ? 2 : 0));
+            ow >= ww && Ow <= dw && !Kw ? xw.push(vw) : vw.decompose(ww - ow, dw - ow, xw, Kw)
           }
-          AK = VK + 1
+          ow = Ow + 1
         }
       }
-      replace(KK, wK, iK) {
-        if ([KK, wK] = LK(this, KK, wK), iK.lines < this.lines)
-          for (let pK = 0, aK = 0; pK < this.children.length; pK++) {
-            let AK = this.children[pK],
-              XK = aK + AK.length;
-            if (KK >= aK && wK <= XK) {
-              let VK = AK.replace(KK - aK, wK - aK, iK),
-                rK = this.lines - AK.lines + VK.lines;
-              if (VK.lines < rK >> 4 && VK.lines > rK >> 6) {
-                let aK = this.children.slice();
-                return aK[pK] = VK, new cK(aK, this.length - (wK - KK) + iK.length)
+      replace(ww, dw, xw) {
+        if ([ww, dw] = Ew(this, ww, dw), xw.lines < this.lines)
+          for (let sw = 0, Kw = 0; sw < this.children.length; sw++) {
+            let ow = this.children[sw],
+              vw = Kw + ow.length;
+            if (ww >= Kw && dw <= vw) {
+              let Ow = ow.replace(ww - Kw, dw - Kw, xw),
+                Ww = this.lines - ow.lines + Ow.lines;
+              if (Ow.lines < Ww >> 4 && Ow.lines > Ww >> 6) {
+                let Kw = this.children.slice();
+                return Kw[sw] = Ow, new Mw(Kw, this.length - (dw - ww) + xw.length)
               }
-              return super.replace(aK, XK, VK)
+              return super.replace(Kw, vw, Ow)
             }
-            aK = XK + 1
+            Kw = vw + 1
           }
-        return super.replace(KK, wK, iK)
+        return super.replace(ww, dw, xw)
       }
-      sliceString(KK) {
-        let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length,
-          iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "\n";
-        [KK, wK] = LK(this, KK, wK);
-        let pK = "";
-        for (let aK = 0, AK = 0; aK < this.children.length && AK <= wK; aK++) {
-          let XK = this.children[aK],
-            VK = AK + XK.length;
-          AK > KK && aK && (pK += iK), KK < VK && wK > AK && (pK += XK.sliceString(KK - AK, wK - AK, iK)), AK = VK + 1
+      sliceString(ww) {
+        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.length,
+          xw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "\n";
+        [ww, dw] = Ew(this, ww, dw);
+        let sw = "";
+        for (let Kw = 0, ow = 0; Kw < this.children.length && ow <= dw; Kw++) {
+          let vw = this.children[Kw],
+            Ow = ow + vw.length;
+          ow > ww && Kw && (sw += xw), ww < Ow && dw > ow && (sw += vw.sliceString(ww - ow, dw - ow, xw)), ow = Ow + 1
         }
-        return pK
+        return sw
       }
-      flatten(KK) {
-        for (let wK of this.children) wK.flatten(KK)
+      flatten(ww) {
+        for (let dw of this.children) dw.flatten(ww)
       }
-      scanIdentical(KK, wK) {
-        if (!(KK instanceof cK)) return 0;
-        let iK = 0,
-          [pK, aK, AK, XK] = wK > 0 ? [0, 0, this.children.length, KK.children.length] : [this.children.length - 1, KK.children.length - 1, -1, -1];
-        for (;; pK += wK, aK += wK) {
-          if (pK == AK || aK == XK) return iK;
-          let VK = this.children[pK],
-            rK = KK.children[aK];
-          if (VK != rK) return iK + VK.scanIdentical(rK, wK);
-          iK += VK.length + 1
+      scanIdentical(ww, dw) {
+        if (!(ww instanceof Mw)) return 0;
+        let xw = 0,
+          [sw, Kw, ow, vw] = dw > 0 ? [0, 0, this.children.length, ww.children.length] : [this.children.length - 1, ww.children.length - 1, -1, -1];
+        for (;; sw += dw, Kw += dw) {
+          if (sw == ow || Kw == vw) return xw;
+          let Ow = this.children[sw],
+            Ww = ww.children[Kw];
+          if (Ow != Ww) return xw + Ow.scanIdentical(Ww, dw);
+          xw += Ow.length + 1
         }
       }
-      static from(KK) {
-        let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : KK.reduce(((KK, wK) => KK + wK.length + 1), -1),
-          iK = 0;
-        for (let vK of KK) iK += vK.lines;
-        if (iK < 32) {
-          let iK = [];
-          for (let wK of KK) wK.flatten(iK);
-          return new RK(iK, wK)
+      static from(ww) {
+        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ww.reduce(((ww, dw) => ww + dw.length + 1), -1),
+          xw = 0;
+        for (let bw of ww) xw += bw.lines;
+        if (xw < 32) {
+          let xw = [];
+          for (let dw of ww) dw.flatten(xw);
+          return new tw(xw, dw)
         }
-        let pK = Math.max(32, iK >> 5),
-          aK = pK << 1,
-          AK = pK >> 1,
-          XK = [],
-          VK = 0,
-          rK = -1,
-          QK = [];
+        let sw = Math.max(32, xw >> 5),
+          Kw = sw << 1,
+          ow = sw >> 1,
+          vw = [],
+          Ow = 0,
+          Ww = -1,
+          Sw = [];
 
-        function WK(KK) {
-          let wK;
-          if (KK.lines > aK && KK instanceof cK)
-            for (let iK of KK.children) WK(iK);
-          else KK.lines > AK && (VK > AK || !VK) ? (UK(), XK.push(KK)) : KK instanceof RK && VK && (wK = QK[QK.length - 1]) instanceof RK && KK.lines + wK.lines <= 32 ? (VK += KK.lines, rK += KK.length + 1, QK[QK.length - 1] = new RK(wK.text.concat(KK.text), wK.length + 1 + KK.length)) : (VK + KK.lines > pK && UK(), VK += KK.lines, rK += KK.length + 1, QK.push(KK))
+        function Cw(ww) {
+          let dw;
+          if (ww.lines > Kw && ww instanceof Mw)
+            for (let xw of ww.children) Cw(xw);
+          else ww.lines > ow && (Ow > ow || !Ow) ? (Hw(), vw.push(ww)) : ww instanceof tw && Ow && (dw = Sw[Sw.length - 1]) instanceof tw && ww.lines + dw.lines <= 32 ? (Ow += ww.lines, Ww += ww.length + 1, Sw[Sw.length - 1] = new tw(dw.text.concat(ww.text), dw.length + 1 + ww.length)) : (Ow + ww.lines > sw && Hw(), Ow += ww.lines, Ww += ww.length + 1, Sw.push(ww))
         }
 
-        function UK() {
-          0 != VK && (XK.push(1 == QK.length ? QK[0] : cK.from(QK, rK)), rK = -1, VK = QK.length = 0)
+        function Hw() {
+          0 != Ow && (vw.push(1 == Sw.length ? Sw[0] : Mw.from(Sw, Ww)), Ww = -1, Ow = Sw.length = 0)
         }
-        for (let vK of KK) WK(vK);
-        return UK(), 1 == XK.length ? XK[0] : new cK(XK, wK)
+        for (let bw of ww) Cw(bw);
+        return Hw(), 1 == vw.length ? vw[0] : new Mw(vw, dw)
       }
     }
 
-    function PK(KK, wK) {
-      let iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-        pK = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1e9;
-      for (let aK = 0, AK = 0, XK = !0; AK < KK.length && aK <= pK; AK++) {
-        let VK = KK[AK],
-          rK = aK + VK.length;
-        rK >= iK && (rK > pK && (VK = VK.slice(0, pK - aK)), aK < iK && (VK = VK.slice(iK - aK)), XK ? (wK[wK.length - 1] += VK, XK = !1) : wK.push(VK)), aK = rK + 1
+    function nw(ww, dw) {
+      let xw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+        sw = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1e9;
+      for (let Kw = 0, ow = 0, vw = !0; ow < ww.length && Kw <= sw; ow++) {
+        let Ow = ww[ow],
+          Ww = Kw + Ow.length;
+        Ww >= xw && (Ww > sw && (Ow = Ow.slice(0, sw - Kw)), Kw < xw && (Ow = Ow.slice(xw - Kw)), vw ? (dw[dw.length - 1] += Ow, vw = !1) : dw.push(Ow)), Kw = Ww + 1
       }
-      return wK
+      return dw
     }
 
-    function uK(KK, wK, iK) {
-      return PK(KK, [""], wK, iK)
+    function Vw(ww, dw, xw) {
+      return nw(ww, [""], dw, xw)
     }
-    tK.empty = new RK([""], 0);
-    class YK {
-      constructor(KK) {
-        let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
-        this.dir = wK, this.done = !1, this.lineBreak = !1, this.value = "", this.nodes = [KK], this.offsets = [wK > 0 ? 1 : (KK instanceof RK ? KK.text.length : KK.children.length) << 1]
+    Yw.empty = new tw([""], 0);
+    class Iw {
+      constructor(ww) {
+        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1;
+        this.dir = dw, this.done = !1, this.lineBreak = !1, this.value = "", this.nodes = [ww], this.offsets = [dw > 0 ? 1 : (ww instanceof tw ? ww.text.length : ww.children.length) << 1]
       }
-      nextInner(KK, wK) {
+      nextInner(ww, dw) {
         for (this.done = this.lineBreak = !1;;) {
-          let iK = this.nodes.length - 1,
-            pK = this.nodes[iK],
-            aK = this.offsets[iK],
-            AK = aK >> 1,
-            XK = pK instanceof RK ? pK.text.length : pK.children.length;
-          if (AK == (wK > 0 ? XK : 0)) {
-            if (0 == iK) return this.done = !0, this.value = "", this;
-            wK > 0 && this.offsets[iK - 1]++, this.nodes.pop(), this.offsets.pop()
-          } else if ((1 & aK) == (wK > 0 ? 0 : 1)) {
-            if (this.offsets[iK] += wK, 0 == KK) return this.lineBreak = !0, this.value = "\n", this;
-            KK--
-          } else if (pK instanceof RK) {
-            let aK = pK.text[AK + (wK < 0 ? -1 : 0)];
-            if (this.offsets[iK] += wK, aK.length > Math.max(0, KK)) return this.value = 0 == KK ? aK : wK > 0 ? aK.slice(KK) : aK.slice(0, aK.length - KK), this;
-            KK -= aK.length
+          let xw = this.nodes.length - 1,
+            sw = this.nodes[xw],
+            Kw = this.offsets[xw],
+            ow = Kw >> 1,
+            vw = sw instanceof tw ? sw.text.length : sw.children.length;
+          if (ow == (dw > 0 ? vw : 0)) {
+            if (0 == xw) return this.done = !0, this.value = "", this;
+            dw > 0 && this.offsets[xw - 1]++, this.nodes.pop(), this.offsets.pop()
+          } else if ((1 & Kw) == (dw > 0 ? 0 : 1)) {
+            if (this.offsets[xw] += dw, 0 == ww) return this.lineBreak = !0, this.value = "\n", this;
+            ww--
+          } else if (sw instanceof tw) {
+            let Kw = sw.text[ow + (dw < 0 ? -1 : 0)];
+            if (this.offsets[xw] += dw, Kw.length > Math.max(0, ww)) return this.value = 0 == ww ? Kw : dw > 0 ? Kw.slice(ww) : Kw.slice(0, Kw.length - ww), this;
+            ww -= Kw.length
           } else {
-            let aK = pK.children[AK + (wK < 0 ? -1 : 0)];
-            KK > aK.length ? (KK -= aK.length, this.offsets[iK] += wK) : (wK < 0 && this.offsets[iK]--, this.nodes.push(aK), this.offsets.push(wK > 0 ? 1 : (aK instanceof RK ? aK.text.length : aK.children.length) << 1))
+            let Kw = sw.children[ow + (dw < 0 ? -1 : 0)];
+            ww > Kw.length ? (ww -= Kw.length, this.offsets[xw] += dw) : (dw < 0 && this.offsets[xw]--, this.nodes.push(Kw), this.offsets.push(dw > 0 ? 1 : (Kw instanceof tw ? Kw.text.length : Kw.children.length) << 1))
           }
         }
       }
       next() {
-        let KK = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        return KK < 0 && (this.nextInner(-KK, -this.dir), KK = this.value.length), this.nextInner(KK, this.dir)
+        let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        return ww < 0 && (this.nextInner(-ww, -this.dir), ww = this.value.length), this.nextInner(ww, this.dir)
       }
     }
-    class qK {
-      constructor(KK, wK, iK) {
-        this.value = "", this.done = !1, this.cursor = new YK(KK, wK > iK ? -1 : 1), this.pos = wK > iK ? KK.length : 0, this.from = Math.min(wK, iK), this.to = Math.max(wK, iK)
+    class Nw {
+      constructor(ww, dw, xw) {
+        this.value = "", this.done = !1, this.cursor = new Iw(ww, dw > xw ? -1 : 1), this.pos = dw > xw ? ww.length : 0, this.from = Math.min(dw, xw), this.to = Math.max(dw, xw)
       }
-      nextInner(KK, wK) {
-        if (wK < 0 ? this.pos <= this.from : this.pos >= this.to) return this.value = "", this.done = !0, this;
-        KK += Math.max(0, wK < 0 ? this.pos - this.to : this.from - this.pos);
-        let iK = wK < 0 ? this.pos - this.from : this.to - this.pos;
-        KK > iK && (KK = iK), iK -= KK;
+      nextInner(ww, dw) {
+        if (dw < 0 ? this.pos <= this.from : this.pos >= this.to) return this.value = "", this.done = !0, this;
+        ww += Math.max(0, dw < 0 ? this.pos - this.to : this.from - this.pos);
+        let xw = dw < 0 ? this.pos - this.from : this.to - this.pos;
+        ww > xw && (ww = xw), xw -= ww;
         let {
-          value: pK
-        } = this.cursor.next(KK);
-        return this.pos += (pK.length + KK) * wK, this.value = pK.length <= iK ? pK : wK < 0 ? pK.slice(pK.length - iK) : pK.slice(0, iK), this.done = !this.value, this
+          value: sw
+        } = this.cursor.next(ww);
+        return this.pos += (sw.length + ww) * dw, this.value = sw.length <= xw ? sw : dw < 0 ? sw.slice(sw.length - xw) : sw.slice(0, xw), this.done = !this.value, this
       }
       next() {
-        let KK = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        return KK < 0 ? KK = Math.max(KK, this.from - this.pos) : KK > 0 && (KK = Math.min(KK, this.to - this.pos)), this.nextInner(KK, this.cursor.dir)
+        let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        return ww < 0 ? ww = Math.max(ww, this.from - this.pos) : ww > 0 && (ww = Math.min(ww, this.to - this.pos)), this.nextInner(ww, this.cursor.dir)
       }
       get lineBreak() {
         return this.cursor.lineBreak && "" != this.value
       }
     }
-    class gK {
-      constructor(KK) {
-        this.inner = KK, this.afterBreak = !0, this.value = "", this.done = !1
+    class Pw {
+      constructor(ww) {
+        this.inner = ww, this.afterBreak = !0, this.value = "", this.done = !1
       }
       next() {
-        let KK = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+        let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
           {
-            done: wK,
-            lineBreak: iK,
-            value: pK
-          } = this.inner.next(KK);
-        return wK && this.afterBreak ? (this.value = "", this.afterBreak = !1) : wK ? (this.done = !0, this.value = "") : iK ? this.afterBreak ? this.value = "" : (this.afterBreak = !0, this.next()) : (this.value = pK, this.afterBreak = !1), this
+            done: dw,
+            lineBreak: xw,
+            value: sw
+          } = this.inner.next(ww);
+        return dw && this.afterBreak ? (this.value = "", this.afterBreak = !1) : dw ? (this.done = !0, this.value = "") : xw ? this.afterBreak ? this.value = "" : (this.afterBreak = !0, this.next()) : (this.value = sw, this.afterBreak = !1), this
       }
       get lineBreak() {
         return !1
       }
     }
-    "undefined" != typeof Symbol && (tK.prototype[Symbol.iterator] = function() {
+    "undefined" != typeof Symbol && (Yw.prototype[Symbol.iterator] = function() {
       return this.iter()
-    }, YK.prototype[Symbol.iterator] = qK.prototype[Symbol.iterator] = gK.prototype[Symbol.iterator] = function() {
+    }, Iw.prototype[Symbol.iterator] = Nw.prototype[Symbol.iterator] = Pw.prototype[Symbol.iterator] = function() {
       return this
     });
-    class IK {
-      constructor(KK, wK, iK, pK) {
-        this.from = KK, this.to = wK, this.number = iK, this.text = pK
+    class yw {
+      constructor(ww, dw, xw, sw) {
+        this.from = ww, this.to = dw, this.number = xw, this.text = sw
       }
       get length() {
         return this.to - this.from
       }
     }
 
-    function LK(KK, wK, iK) {
-      return [wK = Math.max(0, Math.min(KK.length, wK)), Math.max(wK, Math.min(KK.length, iK))]
+    function Ew(ww, dw, xw) {
+      return [dw = Math.max(0, Math.min(ww.length, dw)), Math.max(dw, Math.min(ww.length, xw))]
     }
 
-    function HK(KK, wK) {
-      return rK(KK, wK, !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2], !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3])
+    function fw(ww, dw) {
+      return Ww(ww, dw, !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2], !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3])
     }
 
-    function hK(KK, wK) {
-      let iK = KK.charCodeAt(wK);
-      if (!((pK = iK) >= 55296 && pK < 56320) || wK + 1 == KK.length) return iK;
-      var pK;
-      let aK = KK.charCodeAt(wK + 1);
-      return function(KK) {
-        return KK >= 56320 && KK < 57344
-      }(aK) ? aK - 56320 + (iK - 55296 << 10) + 65536 : iK
+    function Jw(ww, dw) {
+      let xw = ww.charCodeAt(dw);
+      if (!((sw = xw) >= 55296 && sw < 56320) || dw + 1 == ww.length) return xw;
+      var sw;
+      let Kw = ww.charCodeAt(dw + 1);
+      return function(ww) {
+        return ww >= 56320 && ww < 57344
+      }(Kw) ? Kw - 56320 + (xw - 55296 << 10) + 65536 : xw
     }
 
-    function NK(KK) {
-      return KK <= 65535 ? String.fromCharCode(KK) : (KK -= 65536, String.fromCharCode(55296 + (KK >> 10), 56320 + (1023 & KK)))
+    function pw(ww) {
+      return ww <= 65535 ? String.fromCharCode(ww) : (ww -= 65536, String.fromCharCode(55296 + (ww >> 10), 56320 + (1023 & ww)))
     }
 
-    function bK(KK) {
-      return KK < 65536 ? 1 : 2
+    function Tw(ww) {
+      return ww < 65536 ? 1 : 2
     }
-    const CK = /\r\n?|\n/;
-    var DK = function(KK) {
-      return KK[KK.Simple = 0] = "Simple", KK[KK.TrackDel = 1] = "TrackDel", KK[KK.TrackBefore = 2] = "TrackBefore", KK[KK.TrackAfter = 3] = "TrackAfter", KK
-    }(DK || (DK = {}));
-    class JK {
-      constructor(KK) {
-        this.sections = KK
+    const Uw = /\r\n?|\n/;
+    var iw = function(ww) {
+      return ww[ww.Simple = 0] = "Simple", ww[ww.TrackDel = 1] = "TrackDel", ww[ww.TrackBefore = 2] = "TrackBefore", ww[ww.TrackAfter = 3] = "TrackAfter", ww
+    }(iw || (iw = {}));
+    class aw {
+      constructor(ww) {
+        this.sections = ww
       }
       get length() {
-        let KK = 0;
-        for (let wK = 0; wK < this.sections.length; wK += 2) KK += this.sections[wK];
-        return KK
+        let ww = 0;
+        for (let dw = 0; dw < this.sections.length; dw += 2) ww += this.sections[dw];
+        return ww
       }
       get newLength() {
-        let KK = 0;
-        for (let wK = 0; wK < this.sections.length; wK += 2) {
-          let iK = this.sections[wK + 1];
-          KK += iK < 0 ? this.sections[wK] : iK
+        let ww = 0;
+        for (let dw = 0; dw < this.sections.length; dw += 2) {
+          let xw = this.sections[dw + 1];
+          ww += xw < 0 ? this.sections[dw] : xw
         }
-        return KK
+        return ww
       }
       get empty() {
         return 0 == this.sections.length || 2 == this.sections.length && this.sections[1] < 0
       }
-      iterGaps(KK) {
-        for (let wK = 0, iK = 0, pK = 0; wK < this.sections.length;) {
-          let aK = this.sections[wK++],
-            AK = this.sections[wK++];
-          AK < 0 ? (KK(iK, pK, aK), pK += aK) : pK += AK, iK += aK
+      iterGaps(ww) {
+        for (let dw = 0, xw = 0, sw = 0; dw < this.sections.length;) {
+          let Kw = this.sections[dw++],
+            ow = this.sections[dw++];
+          ow < 0 ? (ww(xw, sw, Kw), sw += Kw) : sw += ow, xw += Kw
         }
       }
-      iterChangedRanges(KK) {
-        fK(this, KK, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])
+      iterChangedRanges(ww) {
+        qw(this, ww, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])
       }
       get invertedDesc() {
-        let KK = [];
-        for (let wK = 0; wK < this.sections.length;) {
-          let iK = this.sections[wK++],
-            pK = this.sections[wK++];
-          pK < 0 ? KK.push(iK, pK) : KK.push(pK, iK)
+        let ww = [];
+        for (let dw = 0; dw < this.sections.length;) {
+          let xw = this.sections[dw++],
+            sw = this.sections[dw++];
+          sw < 0 ? ww.push(xw, sw) : ww.push(sw, xw)
         }
-        return new JK(KK)
+        return new aw(ww)
       }
-      composeDesc(KK) {
-        return this.empty ? KK : KK.empty ? this : oK(this, KK)
+      composeDesc(ww) {
+        return this.empty ? ww : ww.empty ? this : rw(this, ww)
       }
-      mapDesc(KK) {
-        let wK = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return KK.empty ? this : eK(this, KK, wK)
+      mapDesc(ww) {
+        let dw = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return ww.empty ? this : uw(this, ww, dw)
       }
-      mapPos(KK) {
-        let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
-          iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : DK.Simple,
-          pK = 0,
-          aK = 0;
-        for (let AK = 0; AK < this.sections.length;) {
-          let XK = this.sections[AK++],
-            VK = this.sections[AK++],
-            rK = pK + XK;
-          if (VK < 0) {
-            if (rK > KK) return aK + (KK - pK);
-            aK += XK
+      mapPos(ww) {
+        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1,
+          xw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : iw.Simple,
+          sw = 0,
+          Kw = 0;
+        for (let ow = 0; ow < this.sections.length;) {
+          let vw = this.sections[ow++],
+            Ow = this.sections[ow++],
+            Ww = sw + vw;
+          if (Ow < 0) {
+            if (Ww > ww) return Kw + (ww - sw);
+            Kw += vw
           } else {
-            if (iK != DK.Simple && rK >= KK && (iK == DK.TrackDel && pK < KK && rK > KK || iK == DK.TrackBefore && pK < KK || iK == DK.TrackAfter && rK > KK)) return null;
-            if (rK > KK || rK == KK && wK < 0 && !XK) return KK == pK || wK < 0 ? aK : aK + VK;
-            aK += VK
+            if (xw != iw.Simple && Ww >= ww && (xw == iw.TrackDel && sw < ww && Ww > ww || xw == iw.TrackBefore && sw < ww || xw == iw.TrackAfter && Ww > ww)) return null;
+            if (Ww > ww || Ww == ww && dw < 0 && !vw) return ww == sw || dw < 0 ? Kw : Kw + Ow;
+            Kw += Ow
           }
-          pK = rK
+          sw = Ww
         }
-        if (KK > pK) throw new RangeError(`Position ${KK} is out of range for changeset of length ${pK}`);
-        return aK
+        if (ww > sw) throw new RangeError(`Position ${ww} is out of range for changeset of length ${sw}`);
+        return Kw
       }
-      touchesRange(KK) {
-        let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : KK;
-        for (let iK = 0, pK = 0; iK < this.sections.length && pK <= wK;) {
-          let aK = pK + this.sections[iK++];
-          if (this.sections[iK++] >= 0 && pK <= wK && aK >= KK) return !(pK < KK && aK > wK) || "cover";
-          pK = aK
+      touchesRange(ww) {
+        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ww;
+        for (let xw = 0, sw = 0; xw < this.sections.length && sw <= dw;) {
+          let Kw = sw + this.sections[xw++];
+          if (this.sections[xw++] >= 0 && sw <= dw && Kw >= ww) return !(sw < ww && Kw > dw) || "cover";
+          sw = Kw
         }
         return !1
       }
       toString() {
-        let KK = "";
-        for (let wK = 0; wK < this.sections.length;) {
-          let iK = this.sections[wK++],
-            pK = this.sections[wK++];
-          KK += (KK ? " " : "") + iK + (pK >= 0 ? ":" + pK : "")
+        let ww = "";
+        for (let dw = 0; dw < this.sections.length;) {
+          let xw = this.sections[dw++],
+            sw = this.sections[dw++];
+          ww += (ww ? " " : "") + xw + (sw >= 0 ? ":" + sw : "")
         }
-        return KK
+        return ww
       }
       toJSON() {
         return this.sections
       }
-      static fromJSON(KK) {
-        if (!Array.isArray(KK) || KK.length % 2 || KK.some((KK => "number" != typeof KK))) throw new RangeError("Invalid JSON representation of ChangeDesc");
-        return new JK(KK)
+      static fromJSON(ww) {
+        if (!Array.isArray(ww) || ww.length % 2 || ww.some((ww => "number" != typeof ww))) throw new RangeError("Invalid JSON representation of ChangeDesc");
+        return new aw(ww)
       }
-      static create(KK) {
-        return new JK(KK)
+      static create(ww) {
+        return new aw(ww)
       }
     }
-    class MK extends JK {
-      constructor(KK, wK) {
-        super(KK), this.inserted = wK
+    class Aw extends aw {
+      constructor(ww, dw) {
+        super(ww), this.inserted = dw
       }
-      apply(KK) {
-        if (this.length != KK.length) throw new RangeError("Applying change set to a document with the wrong length");
-        return fK(this, ((wK, iK, pK, aK, AK) => KK = KK.replace(pK, pK + (iK - wK), AK)), !1), KK
+      apply(ww) {
+        if (this.length != ww.length) throw new RangeError("Applying change set to a document with the wrong length");
+        return qw(this, ((dw, xw, sw, Kw, ow) => ww = ww.replace(sw, sw + (xw - dw), ow)), !1), ww
       }
-      mapDesc(KK) {
-        return eK(this, KK, arguments.length > 1 && void 0 !== arguments[1] && arguments[1], !0)
+      mapDesc(ww) {
+        return uw(this, ww, arguments.length > 1 && void 0 !== arguments[1] && arguments[1], !0)
       }
-      invert(KK) {
-        let wK = this.sections.slice(),
-          iK = [];
-        for (let pK = 0, aK = 0; pK < wK.length; pK += 2) {
-          let AK = wK[pK],
-            XK = wK[pK + 1];
-          if (XK >= 0) {
-            wK[pK] = XK, wK[pK + 1] = AK;
-            let VK = pK >> 1;
-            for (; iK.length < VK;) iK.push(tK.empty);
-            iK.push(AK ? KK.slice(aK, aK + AK) : tK.empty)
+      invert(ww) {
+        let dw = this.sections.slice(),
+          xw = [];
+        for (let sw = 0, Kw = 0; sw < dw.length; sw += 2) {
+          let ow = dw[sw],
+            vw = dw[sw + 1];
+          if (vw >= 0) {
+            dw[sw] = vw, dw[sw + 1] = ow;
+            let Ow = sw >> 1;
+            for (; xw.length < Ow;) xw.push(Yw.empty);
+            xw.push(ow ? ww.slice(Kw, Kw + ow) : Yw.empty)
           }
-          aK += AK
+          Kw += ow
         }
-        return new MK(wK, iK)
+        return new Aw(dw, xw)
       }
-      compose(KK) {
-        return this.empty ? KK : KK.empty ? this : oK(this, KK, !0)
+      compose(ww) {
+        return this.empty ? ww : ww.empty ? this : rw(this, ww, !0)
       }
-      map(KK) {
-        let wK = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return KK.empty ? this : eK(this, KK, wK, !0)
+      map(ww) {
+        let dw = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return ww.empty ? this : uw(this, ww, dw, !0)
       }
-      iterChanges(KK) {
-        fK(this, KK, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])
+      iterChanges(ww) {
+        qw(this, ww, arguments.length > 1 && void 0 !== arguments[1] && arguments[1])
       }
       get desc() {
-        return JK.create(this.sections)
+        return aw.create(this.sections)
       }
-      filter(KK) {
-        let wK = [],
-          iK = [],
-          pK = [],
-          aK = new FK(this);
-        KK: for (let AK = 0, XK = 0;;) {
-          let VK = AK == KK.length ? 1e9 : KK[AK++];
-          for (; XK < VK || XK == VK && 0 == aK.len;) {
-            if (aK.done) break KK;
-            let KK = Math.min(aK.len, VK - XK);
-            OK(pK, KK, -1);
-            let AK = -1 == aK.ins ? -1 : 0 == aK.off ? aK.ins : 0;
-            OK(wK, KK, AK), AK > 0 && dK(iK, wK, aK.text), aK.forward(KK), XK += KK
+      filter(ww) {
+        let dw = [],
+          xw = [],
+          sw = [],
+          Kw = new lw(this);
+        ww: for (let ow = 0, vw = 0;;) {
+          let Ow = ow == ww.length ? 1e9 : ww[ow++];
+          for (; vw < Ow || vw == Ow && 0 == Kw.len;) {
+            if (Kw.done) break ww;
+            let ww = Math.min(Kw.len, Ow - vw);
+            jw(sw, ww, -1);
+            let ow = -1 == Kw.ins ? -1 : 0 == Kw.off ? Kw.ins : 0;
+            jw(dw, ww, ow), ow > 0 && hw(xw, dw, Kw.text), Kw.forward(ww), vw += ww
           }
-          let rK = KK[AK++];
-          for (; XK < rK;) {
-            if (aK.done) break KK;
-            let KK = Math.min(aK.len, rK - XK);
-            OK(wK, KK, -1), OK(pK, KK, -1 == aK.ins ? -1 : 0 == aK.off ? aK.ins : 0), aK.forward(KK), XK += KK
+          let Ww = ww[ow++];
+          for (; vw < Ww;) {
+            if (Kw.done) break ww;
+            let ww = Math.min(Kw.len, Ww - vw);
+            jw(dw, ww, -1), jw(sw, ww, -1 == Kw.ins ? -1 : 0 == Kw.off ? Kw.ins : 0), Kw.forward(ww), vw += ww
           }
         }
         return {
-          changes: new MK(wK, iK),
-          filtered: JK.create(pK)
+          changes: new Aw(dw, xw),
+          filtered: aw.create(sw)
         }
       }
       toJSON() {
-        let KK = [];
-        for (let wK = 0; wK < this.sections.length; wK += 2) {
-          let iK = this.sections[wK],
-            pK = this.sections[wK + 1];
-          pK < 0 ? KK.push(iK) : 0 == pK ? KK.push([iK]) : KK.push([iK].concat(this.inserted[wK >> 1].toJSON()))
+        let ww = [];
+        for (let dw = 0; dw < this.sections.length; dw += 2) {
+          let xw = this.sections[dw],
+            sw = this.sections[dw + 1];
+          sw < 0 ? ww.push(xw) : 0 == sw ? ww.push([xw]) : ww.push([xw].concat(this.inserted[dw >> 1].toJSON()))
         }
-        return KK
+        return ww
       }
-      static of (KK, wK, iK) {
-        let pK = [],
-          aK = [],
-          AK = 0,
-          XK = null;
+      static of (ww, dw, xw) {
+        let sw = [],
+          Kw = [],
+          ow = 0,
+          vw = null;
 
-        function VK() {
-          if (!(arguments.length > 0 && void 0 !== arguments[0] && arguments[0]) && !pK.length) return;
-          AK < wK && OK(pK, wK - AK, -1);
-          let KK = new MK(pK, aK);
-          XK = XK ? XK.compose(KK.map(XK)) : KK, pK = [], aK = [], AK = 0
+        function Ow() {
+          if (!(arguments.length > 0 && void 0 !== arguments[0] && arguments[0]) && !sw.length) return;
+          ow < dw && jw(sw, dw - ow, -1);
+          let ww = new Aw(sw, Kw);
+          vw = vw ? vw.compose(ww.map(vw)) : ww, sw = [], Kw = [], ow = 0
         }
-        return function KK(rK) {
-          if (Array.isArray(rK))
-            for (let wK of rK) KK(wK);
-          else if (rK instanceof MK) {
-            if (rK.length != wK) throw new RangeError(`Mismatched change set length (got ${rK.length}, expected ${wK})`);
-            VK(), XK = XK ? XK.compose(rK.map(XK)) : rK
+        return function ww(Ww) {
+          if (Array.isArray(Ww))
+            for (let dw of Ww) ww(dw);
+          else if (Ww instanceof Aw) {
+            if (Ww.length != dw) throw new RangeError(`Mismatched change set length (got ${Ww.length}, expected ${dw})`);
+            Ow(), vw = vw ? vw.compose(Ww.map(vw)) : Ww
           } else {
             let {
-              from: KK,
-              to: XK = KK,
-              insert: QK
-            } = rK;
-            if (KK > XK || KK < 0 || XK > wK) throw new RangeError(`Invalid change range ${KK} to ${XK} (in doc of length ${wK})`);
-            let WK = QK ? "string" == typeof QK ? tK.of(QK.split(iK || CK)) : QK : tK.empty,
-              UK = WK.length;
-            if (KK == XK && 0 == UK) return;
-            KK < AK && VK(), KK > AK && OK(pK, KK - AK, -1), OK(pK, XK - KK, UK), dK(aK, pK, WK), AK = XK
+              from: ww,
+              to: vw = ww,
+              insert: Sw
+            } = Ww;
+            if (ww > vw || ww < 0 || vw > dw) throw new RangeError(`Invalid change range ${ww} to ${vw} (in doc of length ${dw})`);
+            let Cw = Sw ? "string" == typeof Sw ? Yw.of(Sw.split(xw || Uw)) : Sw : Yw.empty,
+              Hw = Cw.length;
+            if (ww == vw && 0 == Hw) return;
+            ww < ow && Ow(), ww > ow && jw(sw, ww - ow, -1), jw(sw, vw - ww, Hw), hw(Kw, sw, Cw), ow = vw
           }
-        }(KK), VK(!XK), XK
+        }(ww), Ow(!vw), vw
       }
-      static empty(KK) {
-        return new MK(KK ? [KK, -1] : [], [])
+      static empty(ww) {
+        return new Aw(ww ? [ww, -1] : [], [])
       }
-      static fromJSON(KK) {
-        if (!Array.isArray(KK)) throw new RangeError("Invalid JSON representation of ChangeSet");
-        let wK = [],
-          iK = [];
-        for (let pK = 0; pK < KK.length; pK++) {
-          let aK = KK[pK];
-          if ("number" == typeof aK) wK.push(aK, -1);
+      static fromJSON(ww) {
+        if (!Array.isArray(ww)) throw new RangeError("Invalid JSON representation of ChangeSet");
+        let dw = [],
+          xw = [];
+        for (let sw = 0; sw < ww.length; sw++) {
+          let Kw = ww[sw];
+          if ("number" == typeof Kw) dw.push(Kw, -1);
           else {
-            if (!Array.isArray(aK) || "number" != typeof aK[0] || aK.some(((KK, wK) => wK && "string" != typeof KK))) throw new RangeError("Invalid JSON representation of ChangeSet");
-            if (1 == aK.length) wK.push(aK[0], 0);
+            if (!Array.isArray(Kw) || "number" != typeof Kw[0] || Kw.some(((ww, dw) => dw && "string" != typeof ww))) throw new RangeError("Invalid JSON representation of ChangeSet");
+            if (1 == Kw.length) dw.push(Kw[0], 0);
             else {
-              for (; iK.length < pK;) iK.push(tK.empty);
-              iK[pK] = tK.of(aK.slice(1)), wK.push(aK[0], iK[pK].length)
+              for (; xw.length < sw;) xw.push(Yw.empty);
+              xw[sw] = Yw.of(Kw.slice(1)), dw.push(Kw[0], xw[sw].length)
             }
           }
         }
-        return new MK(wK, iK)
+        return new Aw(dw, xw)
       }
-      static createSet(KK, wK) {
-        return new MK(KK, wK)
+      static createSet(ww, dw) {
+        return new Aw(ww, dw)
       }
     }
 
-    function OK(KK, wK, iK) {
-      let pK = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      if (0 == wK && iK <= 0) return;
-      let aK = KK.length - 2;
-      aK >= 0 && iK <= 0 && iK == KK[aK + 1] ? KK[aK] += wK : aK >= 0 && 0 == wK && 0 == KK[aK] ? KK[aK + 1] += iK : pK ? (KK[aK] += wK, KK[aK + 1] += iK) : KK.push(wK, iK)
+    function jw(ww, dw, xw) {
+      let sw = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      if (0 == dw && xw <= 0) return;
+      let Kw = ww.length - 2;
+      Kw >= 0 && xw <= 0 && xw == ww[Kw + 1] ? ww[Kw] += dw : Kw >= 0 && 0 == dw && 0 == ww[Kw] ? ww[Kw + 1] += xw : sw ? (ww[Kw] += dw, ww[Kw + 1] += xw) : ww.push(dw, xw)
     }
 
-    function dK(KK, wK, iK) {
-      if (0 == iK.length) return;
-      let pK = wK.length - 2 >> 1;
-      if (pK < KK.length) KK[KK.length - 1] = KK[KK.length - 1].append(iK);
+    function hw(ww, dw, xw) {
+      if (0 == xw.length) return;
+      let sw = dw.length - 2 >> 1;
+      if (sw < ww.length) ww[ww.length - 1] = ww[ww.length - 1].append(xw);
       else {
-        for (; KK.length < pK;) KK.push(tK.empty);
-        KK.push(iK)
+        for (; ww.length < sw;) ww.push(Yw.empty);
+        ww.push(xw)
       }
     }
 
-    function fK(KK, wK, iK) {
-      let pK = KK.inserted;
-      for (let aK = 0, AK = 0, XK = 0; XK < KK.sections.length;) {
-        let VK = KK.sections[XK++],
-          rK = KK.sections[XK++];
-        if (rK < 0) aK += VK, AK += VK;
+    function qw(ww, dw, xw) {
+      let sw = ww.inserted;
+      for (let Kw = 0, ow = 0, vw = 0; vw < ww.sections.length;) {
+        let Ow = ww.sections[vw++],
+          Ww = ww.sections[vw++];
+        if (Ww < 0) Kw += Ow, ow += Ow;
         else {
-          let QK = aK,
-            WK = AK,
-            UK = tK.empty;
-          for (; QK += VK, WK += rK, rK && pK && (UK = UK.append(pK[XK - 2 >> 1])), !(iK || XK == KK.sections.length || KK.sections[XK + 1] < 0);) VK = KK.sections[XK++], rK = KK.sections[XK++];
-          wK(aK, QK, AK, WK, UK), aK = QK, AK = WK
+          let Sw = Kw,
+            Cw = ow,
+            Hw = Yw.empty;
+          for (; Sw += Ow, Cw += Ww, Ww && sw && (Hw = Hw.append(sw[vw - 2 >> 1])), !(xw || vw == ww.sections.length || ww.sections[vw + 1] < 0);) Ow = ww.sections[vw++], Ww = ww.sections[vw++];
+          dw(Kw, Sw, ow, Cw, Hw), Kw = Sw, ow = Cw
         }
       }
     }
 
-    function eK(KK, wK, iK) {
-      let pK = [],
-        aK = arguments.length > 3 && void 0 !== arguments[3] && arguments[3] ? [] : null,
-        AK = new FK(KK),
-        XK = new FK(wK),
-        VK = 0;
-      for (let rK = -1;;) {
-        if (++VK > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - likely malformed ChangeSet");
-        if (AK.done && XK.len || XK.done && AK.len) throw new Error("Mismatched change set lengths");
-        if (-1 == AK.ins && -1 == XK.ins) {
-          let KK = Math.min(AK.len, XK.len);
-          OK(pK, KK, -1), AK.forward(KK), XK.forward(KK)
-        } else if (XK.ins >= 0 && (AK.ins < 0 || rK == AK.i || 0 == AK.off && (XK.len < AK.len || XK.len == AK.len && !iK))) {
-          let KK = XK.len;
-          for (OK(pK, XK.ins, -1); KK;) {
-            if (++VK > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - inner while-b");
-            let wK = Math.min(AK.len, KK);
-            AK.ins >= 0 && rK < AK.i && AK.len <= wK && (OK(pK, 0, AK.ins), aK && dK(aK, pK, AK.text), rK = AK.i), AK.forward(wK), KK -= wK
+    function uw(ww, dw, xw) {
+      let sw = [],
+        Kw = arguments.length > 3 && void 0 !== arguments[3] && arguments[3] ? [] : null,
+        ow = new lw(ww),
+        vw = new lw(dw),
+        Ow = 0;
+      for (let Ww = -1;;) {
+        if (++Ow > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - likely malformed ChangeSet");
+        if (ow.done && vw.len || vw.done && ow.len) throw new Error("Mismatched change set lengths");
+        if (-1 == ow.ins && -1 == vw.ins) {
+          let ww = Math.min(ow.len, vw.len);
+          jw(sw, ww, -1), ow.forward(ww), vw.forward(ww)
+        } else if (vw.ins >= 0 && (ow.ins < 0 || Ww == ow.i || 0 == ow.off && (vw.len < ow.len || vw.len == ow.len && !xw))) {
+          let ww = vw.len;
+          for (jw(sw, vw.ins, -1); ww;) {
+            if (++Ow > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - inner while-b");
+            let dw = Math.min(ow.len, ww);
+            ow.ins >= 0 && Ww < ow.i && ow.len <= dw && (jw(sw, 0, ow.ins), Kw && hw(Kw, sw, ow.text), Ww = ow.i), ow.forward(dw), ww -= dw
           }
-          XK.next()
+          vw.next()
         } else {
-          if (!(AK.ins >= 0)) {
-            if (AK.done && XK.done) return aK ? MK.createSet(pK, aK) : JK.create(pK);
+          if (!(ow.ins >= 0)) {
+            if (ow.done && vw.done) return Kw ? Aw.createSet(sw, Kw) : aw.create(sw);
             throw new Error("Mismatched change set lengths")
           } {
-            let KK = 0,
-              wK = AK.len;
-            for (; wK;) {
-              if (++VK > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - inner while-a");
-              if (-1 == XK.ins) {
-                let iK = Math.min(wK, XK.len);
-                KK += iK, wK -= iK, XK.forward(iK)
+            let ww = 0,
+              dw = ow.len;
+            for (; dw;) {
+              if (++Ow > 2e6) throw new Error("BLOXD CODEMIRROR: mapSet exceeded max iterations - inner while-a");
+              if (-1 == vw.ins) {
+                let xw = Math.min(dw, vw.len);
+                ww += xw, dw -= xw, vw.forward(xw)
               } else {
-                if (!(0 == XK.ins && XK.len < wK)) break;
-                wK -= XK.len, XK.next()
+                if (!(0 == vw.ins && vw.len < dw)) break;
+                dw -= vw.len, vw.next()
               }
             }
-            OK(pK, KK, rK < AK.i ? AK.ins : 0), aK && rK < AK.i && dK(aK, pK, AK.text), rK = AK.i, AK.forward(AK.len - wK)
+            jw(sw, ww, Ww < ow.i ? ow.ins : 0), Kw && Ww < ow.i && hw(Kw, sw, ow.text), Ww = ow.i, ow.forward(ow.len - dw)
           }
         }
       }
     }
 
-    function oK(KK, wK) {
-      let iK = [],
-        pK = arguments.length > 2 && void 0 !== arguments[2] && arguments[2] ? [] : null,
-        aK = new FK(KK),
-        AK = new FK(wK),
-        XK = 0;
-      for (let VK = !1;;) {
-        if (++XK > 2e6) throw new Error("BLOXD CODEMIRROR: composeSets exceeded max iterations - likely malformed ChangeSet");
-        if (aK.done && AK.done) return pK ? MK.createSet(iK, pK) : JK.create(iK);
-        if (0 == aK.ins) OK(iK, aK.len, 0, VK), aK.next();
-        else if (0 != AK.len || AK.done) {
-          if (aK.done || AK.done) throw new Error("Mismatched change set lengths");
+    function rw(ww, dw) {
+      let xw = [],
+        sw = arguments.length > 2 && void 0 !== arguments[2] && arguments[2] ? [] : null,
+        Kw = new lw(ww),
+        ow = new lw(dw),
+        vw = 0;
+      for (let Ow = !1;;) {
+        if (++vw > 2e6) throw new Error("BLOXD CODEMIRROR: composeSets exceeded max iterations - likely malformed ChangeSet");
+        if (Kw.done && ow.done) return sw ? Aw.createSet(xw, sw) : aw.create(xw);
+        if (0 == Kw.ins) jw(xw, Kw.len, 0, Ow), Kw.next();
+        else if (0 != ow.len || ow.done) {
+          if (Kw.done || ow.done) throw new Error("Mismatched change set lengths");
           {
-            let KK = Math.min(aK.len2, AK.len),
-              wK = iK.length;
-            if (-1 == aK.ins) {
-              let wK = -1 == AK.ins ? -1 : AK.off ? 0 : AK.ins;
-              OK(iK, KK, wK, VK), pK && wK && dK(pK, iK, AK.text)
-            } else - 1 == AK.ins ? (OK(iK, aK.off ? 0 : aK.len, KK, VK), pK && dK(pK, iK, aK.textBit(KK))) : (OK(iK, aK.off ? 0 : aK.len, AK.off ? 0 : AK.ins, VK), pK && !AK.off && dK(pK, iK, AK.text));
-            VK = (aK.ins > KK || AK.ins >= 0 && AK.len > KK) && (VK || iK.length > wK), aK.forward2(KK), AK.forward(KK)
+            let ww = Math.min(Kw.len2, ow.len),
+              dw = xw.length;
+            if (-1 == Kw.ins) {
+              let dw = -1 == ow.ins ? -1 : ow.off ? 0 : ow.ins;
+              jw(xw, ww, dw, Ow), sw && dw && hw(sw, xw, ow.text)
+            } else - 1 == ow.ins ? (jw(xw, Kw.off ? 0 : Kw.len, ww, Ow), sw && hw(sw, xw, Kw.textBit(ww))) : (jw(xw, Kw.off ? 0 : Kw.len, ow.off ? 0 : ow.ins, Ow), sw && !ow.off && hw(sw, xw, ow.text));
+            Ow = (Kw.ins > ww || ow.ins >= 0 && ow.len > ww) && (Ow || xw.length > dw), Kw.forward2(ww), ow.forward(ww)
           }
-        } else OK(iK, 0, AK.ins, VK), pK && dK(pK, iK, AK.text), AK.next()
+        } else jw(xw, 0, ow.ins, Ow), sw && hw(sw, xw, ow.text), ow.next()
       }
     }
-    class FK {
-      constructor(KK) {
-        this.set = KK, this.i = 0, this.next()
+    class lw {
+      constructor(ww) {
+        this.set = ww, this.i = 0, this.next()
       }
       next() {
         let {
-          sections: KK
+          sections: ww
         } = this.set;
-        this.i < KK.length ? (this.len = KK[this.i++], this.ins = KK[this.i++]) : (this.len = 0, this.ins = -2), this.off = 0
+        this.i < ww.length ? (this.len = ww[this.i++], this.ins = ww[this.i++]) : (this.len = 0, this.ins = -2), this.off = 0
       }
       get done() {
         return -2 == this.ins
@@ -815,26 +815,26 @@ export const modules = {
       }
       get text() {
         let {
-          inserted: KK
-        } = this.set, wK = this.i - 2 >> 1;
-        return wK >= KK.length ? tK.empty : KK[wK]
+          inserted: ww
+        } = this.set, dw = this.i - 2 >> 1;
+        return dw >= ww.length ? Yw.empty : ww[dw]
       }
-      textBit(KK) {
+      textBit(ww) {
         let {
-          inserted: wK
-        } = this.set, iK = this.i - 2 >> 1;
-        return iK >= wK.length && !KK ? tK.empty : wK[iK].slice(this.off, null == KK ? void 0 : this.off + KK)
+          inserted: dw
+        } = this.set, xw = this.i - 2 >> 1;
+        return xw >= dw.length && !ww ? Yw.empty : dw[xw].slice(this.off, null == ww ? void 0 : this.off + ww)
       }
-      forward(KK) {
-        KK == this.len ? this.next() : (this.len -= KK, this.off += KK)
+      forward(ww) {
+        ww == this.len ? this.next() : (this.len -= ww, this.off += ww)
       }
-      forward2(KK) {
-        -1 == this.ins ? this.forward(KK) : KK == this.ins ? this.next() : (this.ins -= KK, this.off += KK)
+      forward2(ww) {
+        -1 == this.ins ? this.forward(ww) : ww == this.ins ? this.next() : (this.ins -= ww, this.off += ww)
       }
     }
-    class ZK {
-      constructor(KK, wK, iK) {
-        this.from = KK, this.to = wK, this.flags = iK
+    class kw {
+      constructor(ww, dw, xw) {
+        this.from = ww, this.to = dw, this.flags = xw
       }
       get anchor() {
         return 32 & this.flags ? this.to : this.from
@@ -849,27 +849,27 @@ export const modules = {
         return 8 & this.flags ? -1 : 16 & this.flags ? 1 : 0
       }
       get bidiLevel() {
-        let KK = 7 & this.flags;
-        return 7 == KK ? null : KK
+        let ww = 7 & this.flags;
+        return 7 == ww ? null : ww
       }
       get goalColumn() {
-        let KK = this.flags >> 6;
-        return 16777215 == KK ? void 0 : KK
+        let ww = this.flags >> 6;
+        return 16777215 == ww ? void 0 : ww
       }
-      map(KK) {
-        let wK, iK, pK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
-        return this.empty ? wK = iK = KK.mapPos(this.from, pK) : (wK = KK.mapPos(this.from, 1), iK = KK.mapPos(this.to, -1)), wK == this.from && iK == this.to ? this : new ZK(wK, iK, this.flags)
+      map(ww) {
+        let dw, xw, sw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
+        return this.empty ? dw = xw = ww.mapPos(this.from, sw) : (dw = ww.mapPos(this.from, 1), xw = ww.mapPos(this.to, -1)), dw == this.from && xw == this.to ? this : new kw(dw, xw, this.flags)
       }
-      extend(KK) {
-        let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : KK,
-          iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        if (KK <= this.anchor && wK >= this.anchor) return xK.range(KK, wK, void 0, void 0, iK);
-        let pK = Math.abs(KK - this.anchor) > Math.abs(wK - this.anchor) ? KK : wK;
-        return xK.range(this.anchor, pK, void 0, void 0, iK)
+      extend(ww) {
+        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ww,
+          xw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        if (ww <= this.anchor && dw >= this.anchor) return Qw.range(ww, dw, void 0, void 0, xw);
+        let sw = Math.abs(ww - this.anchor) > Math.abs(dw - this.anchor) ? ww : dw;
+        return Qw.range(this.anchor, sw, void 0, void 0, xw)
       }
-      eq(KK) {
-        let wK = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return this.anchor == KK.anchor && this.head == KK.head && this.goalColumn == KK.goalColumn && (!wK || !this.empty || this.assoc == KK.assoc)
+      eq(ww) {
+        let dw = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return this.anchor == ww.anchor && this.head == ww.head && this.goalColumn == ww.goalColumn && (!dw || !this.empty || this.assoc == ww.assoc)
       }
       toJSON() {
         return {
@@ -877,447 +877,447 @@ export const modules = {
           head: this.head
         }
       }
-      static fromJSON(KK) {
-        if (!KK || "number" != typeof KK.anchor || "number" != typeof KK.head) throw new RangeError("Invalid JSON representation for SelectionRange");
-        return xK.range(KK.anchor, KK.head)
+      static fromJSON(ww) {
+        if (!ww || "number" != typeof ww.anchor || "number" != typeof ww.head) throw new RangeError("Invalid JSON representation for SelectionRange");
+        return Qw.range(ww.anchor, ww.head)
       }
-      static create(KK, wK, iK) {
-        return new ZK(KK, wK, iK)
+      static create(ww, dw, xw) {
+        return new kw(ww, dw, xw)
       }
     }
-    class xK {
-      constructor(KK, wK) {
-        this.bv = KK, this.mainIndex = wK
+    class Qw {
+      constructor(ww, dw) {
+        this.Fb = ww, this.mainIndex = dw
       }
-      map(KK) {
-        let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
-        return KK.empty ? this : xK.create(this.bv.map((iK => iK.map(KK, wK))), this.mainIndex)
+      map(ww) {
+        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1;
+        return ww.empty ? this : Qw.create(this.Fb.map((xw => xw.map(ww, dw))), this.mainIndex)
       }
-      eq(KK) {
-        let wK = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        if (this.bv.length != KK.bv.length || this.mainIndex != KK.mainIndex) return !1;
-        for (let iK = 0; iK < this.bv.length; iK++)
-          if (!this.bv[iK].eq(KK.bv[iK], wK)) return !1;
+      eq(ww) {
+        let dw = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        if (this.Fb.length != ww.Fb.length || this.mainIndex != ww.mainIndex) return !1;
+        for (let xw = 0; xw < this.Fb.length; xw++)
+          if (!this.Fb[xw].eq(ww.Fb[xw], dw)) return !1;
         return !0
       }
       get main() {
-        return this.bv[this.mainIndex]
+        return this.Fb[this.mainIndex]
       }
       asSingle() {
-        return 1 == this.bv.length ? this : new xK([this.main], 0)
+        return 1 == this.Fb.length ? this : new Qw([this.main], 0)
       }
-      addRange(KK) {
-        let wK = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
-        return xK.create([KK].concat(this.bv), wK ? 0 : this.mainIndex + 1)
+      addRange(ww) {
+        let dw = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1];
+        return Qw.create([ww].concat(this.Fb), dw ? 0 : this.mainIndex + 1)
       }
-      replaceRange(KK) {
-        let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.mainIndex,
-          iK = this.bv.slice();
-        return iK[wK] = KK, xK.create(iK, this.mainIndex)
+      replaceRange(ww) {
+        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.mainIndex,
+          xw = this.Fb.slice();
+        return xw[dw] = ww, Qw.create(xw, this.mainIndex)
       }
       toJSON() {
         return {
-          bv: this.bv.map((KK => KK.toJSON())),
+          Fb: this.Fb.map((ww => ww.toJSON())),
           main: this.mainIndex
         }
       }
-      static fromJSON(KK) {
-        if (!KK || !Array.isArray(KK.bv) || "number" != typeof KK.main || KK.main >= KK.bv.length) throw new RangeError("Invalid JSON representation for EditorSelection");
-        return new xK(KK.bv.map((KK => ZK.fromJSON(KK))), KK.main)
+      static fromJSON(ww) {
+        if (!ww || !Array.isArray(ww.Fb) || "number" != typeof ww.main || ww.main >= ww.Fb.length) throw new RangeError("Invalid JSON representation for EditorSelection");
+        return new Qw(ww.Fb.map((ww => kw.fromJSON(ww))), ww.main)
       }
-      static single(KK) {
-        let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : KK;
-        return new xK([xK.range(KK, wK)], 0)
+      static single(ww) {
+        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ww;
+        return new Qw([Qw.range(ww, dw)], 0)
       }
-      static create(KK) {
-        let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        if (0 == KK.length) throw new RangeError("A selection needs at least one range");
-        for (let iK = 0, pK = 0; pK < KK.length; pK++) {
-          let aK = KK[pK];
-          if (aK.empty ? aK.from <= iK : aK.from < iK) return xK.normalized(KK.slice(), wK);
-          iK = aK.to
+      static create(ww) {
+        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        if (0 == ww.length) throw new RangeError("A selection needs at least one range");
+        for (let xw = 0, sw = 0; sw < ww.length; sw++) {
+          let Kw = ww[sw];
+          if (Kw.empty ? Kw.from <= xw : Kw.from < xw) return Qw.normalized(ww.slice(), dw);
+          xw = Kw.to
         }
-        return new xK(KK, wK)
+        return new Qw(ww, dw)
       }
-      static cursor(KK) {
-        let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          iK = arguments.length > 2 ? arguments[2] : void 0,
-          pK = arguments.length > 3 ? arguments[3] : void 0;
-        return ZK.create(KK, KK, (0 == wK ? 0 : wK < 0 ? 8 : 16) | (null == iK ? 7 : Math.min(6, iK)) | (null !== pK && void 0 !== pK ? pK : 16777215) << 6)
+      static cursor(ww) {
+        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          xw = arguments.length > 2 ? arguments[2] : void 0,
+          sw = arguments.length > 3 ? arguments[3] : void 0;
+        return kw.create(ww, ww, (0 == dw ? 0 : dw < 0 ? 8 : 16) | (null == xw ? 7 : Math.min(6, xw)) | (null !== sw && void 0 !== sw ? sw : 16777215) << 6)
       }
-      static range(KK, wK, iK, pK, aK) {
-        let AK = (null !== iK && void 0 !== iK ? iK : 16777215) << 6 | (null == pK ? 7 : Math.min(6, pK));
-        return aK || KK == wK || (aK = wK < KK ? 1 : -1), wK < KK ? ZK.create(wK, KK, 48 | AK) : ZK.create(KK, wK, (aK ? aK < 0 ? 8 : 16 : 0) | AK)
+      static range(ww, dw, xw, sw, Kw) {
+        let ow = (null !== xw && void 0 !== xw ? xw : 16777215) << 6 | (null == sw ? 7 : Math.min(6, sw));
+        return Kw || ww == dw || (Kw = dw < ww ? 1 : -1), dw < ww ? kw.create(dw, ww, 48 | ow) : kw.create(ww, dw, (Kw ? Kw < 0 ? 8 : 16 : 0) | ow)
       }
-      static normalized(KK) {
-        let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-          iK = KK[wK];
-        KK.sort(((KK, wK) => KK.from - wK.from)), wK = KK.indexOf(iK);
-        for (let pK = 1; pK < KK.length; pK++) {
-          let iK = KK[pK],
-            aK = KK[pK - 1];
-          if (iK.empty ? iK.from <= aK.to : iK.from < aK.to) {
-            let AK = aK.from,
-              XK = Math.max(iK.to, aK.to);
-            pK <= wK && wK--, KK.splice(--pK, 2, iK.anchor > iK.head ? xK.range(XK, AK) : xK.range(AK, XK))
+      static normalized(ww) {
+        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+          xw = ww[dw];
+        ww.sort(((ww, dw) => ww.from - dw.from)), dw = ww.indexOf(xw);
+        for (let sw = 1; sw < ww.length; sw++) {
+          let xw = ww[sw],
+            Kw = ww[sw - 1];
+          if (xw.empty ? xw.from <= Kw.to : xw.from < Kw.to) {
+            let ow = Kw.from,
+              vw = Math.max(xw.to, Kw.to);
+            sw <= dw && dw--, ww.splice(--sw, 2, xw.anchor > xw.head ? Qw.range(vw, ow) : Qw.range(ow, vw))
           }
         }
-        return new xK(KK, wK)
+        return new Qw(ww, dw)
       }
     }
 
-    function yK(KK, wK) {
-      for (let iK of KK.bv)
-        if (iK.to > wK) throw new RangeError("Selection points outside of document")
+    function Rw(ww, dw) {
+      for (let xw of ww.Fb)
+        if (xw.to > dw) throw new RangeError("Selection points outside of document")
     }
-    let zK = 0;
-    class SK {
-      constructor(KK, wK, iK, pK, aK) {
-        this.combine = KK, this.compareInput = wK, this.compare = iK, this.isStatic = pK, this.id = zK++, this.default = KK([]), this.extensions = "function" == typeof aK ? aK(this) : aK
+    let zw = 0;
+    class ew {
+      constructor(ww, dw, xw, sw, Kw) {
+        this.combine = ww, this.compareInput = dw, this.compare = xw, this.isStatic = sw, this.id = zw++, this.default = ww([]), this.extensions = "function" == typeof Kw ? Kw(this) : Kw
       }
       get reader() {
         return this
       }
       static define() {
-        let KK = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        return new SK(KK.combine || (KK => KK), KK.compareInput || ((KK, wK) => KK === wK), KK.compare || (KK.combine ? (KK, wK) => KK === wK : mK), !!KK.static, KK.enables)
+        let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        return new ew(ww.combine || (ww => ww), ww.compareInput || ((ww, dw) => ww === dw), ww.compare || (ww.combine ? (ww, dw) => ww === dw : Gw), !!ww.static, ww.enables)
       }
-      of(KK) {
-        return new TK([], this, 0, KK)
+      of(ww) {
+        return new Fw([], this, 0, ww)
       }
-      compute(KK, wK) {
+      compute(ww, dw) {
         if (this.isStatic) throw new Error("Can't compute a static facet");
-        return new TK(KK, this, 1, wK)
+        return new Fw(ww, this, 1, dw)
       }
-      computeN(KK, wK) {
+      computeN(ww, dw) {
         if (this.isStatic) throw new Error("Can't compute a static facet");
-        return new TK(KK, this, 2, wK)
+        return new Fw(ww, this, 2, dw)
       }
-      from(KK, wK) {
-        return wK || (wK = KK => KK), this.compute([KK], (iK => wK(iK.field(KK))))
+      from(ww, dw) {
+        return dw || (dw = ww => ww), this.compute([ww], (xw => dw(xw.field(ww))))
       }
     }
 
-    function mK(KK, wK) {
-      return KK == wK || KK.length == wK.length && KK.every(((KK, iK) => KK === wK[iK]))
+    function Gw(ww, dw) {
+      return ww == dw || ww.length == dw.length && ww.every(((ww, xw) => ww === dw[xw]))
     }
-    class TK {
-      constructor(KK, wK, iK, pK) {
-        this.dependencies = KK, this.facet = wK, this.type = iK, this.value = pK, this.id = zK++
+    class Fw {
+      constructor(ww, dw, xw, sw) {
+        this.dependencies = ww, this.facet = dw, this.type = xw, this.value = sw, this.id = zw++
       }
-      dynamicSlot(KK) {
-        var wK;
-        let iK = this.value,
-          pK = this.facet.compareInput,
-          aK = this.id,
-          AK = KK[aK] >> 1,
-          XK = 2 == this.type,
-          VK = !1,
-          rK = !1,
-          QK = [];
-        for (let WK of this.dependencies) "doc" == WK ? VK = !0 : "selection" == WK ? rK = !0 : 0 == (1 & (null !== (wK = KK[WK.id]) && void 0 !== wK ? wK : 1)) && QK.push(KK[WK.id]);
+      dynamicSlot(ww) {
+        var dw;
+        let xw = this.value,
+          sw = this.facet.compareInput,
+          Kw = this.id,
+          ow = ww[Kw] >> 1,
+          vw = 2 == this.type,
+          Ow = !1,
+          Ww = !1,
+          Sw = [];
+        for (let Cw of this.dependencies) "doc" == Cw ? Ow = !0 : "selection" == Cw ? Ww = !0 : 0 == (1 & (null !== (dw = ww[Cw.id]) && void 0 !== dw ? dw : 1)) && Sw.push(ww[Cw.id]);
         return {
-          create: KK => (KK.values[AK] = iK(KK), 1),
-          update(KK, wK) {
-            if (VK && wK.docChanged || rK && (wK.docChanged || wK.selection) || EK(KK, QK)) {
-              let wK = iK(KK);
-              if (XK ? !GK(wK, KK.values[AK], pK) : !pK(wK, KK.values[AK])) return KK.values[AK] = wK, 1
+          create: ww => (ww.values[ow] = xw(ww), 1),
+          update(ww, dw) {
+            if (Ow && dw.docChanged || Ww && (dw.docChanged || dw.selection) || Xw(ww, Sw)) {
+              let dw = xw(ww);
+              if (vw ? !Zw(dw, ww.values[ow], sw) : !sw(dw, ww.values[ow])) return ww.values[ow] = dw, 1
             }
             return 0
           },
-          reconfigure: (KK, wK) => {
-            let VK, rK = wK.config.address[aK];
-            if (null != rK) {
-              let aK = Ww(wK, rK);
-              if (this.dependencies.every((iK => iK instanceof SK ? wK.facet(iK) === KK.facet(iK) : !(iK instanceof nK) || wK.field(iK, !1) == KK.field(iK, !1))) || (XK ? GK(VK = iK(KK), aK, pK) : pK(VK = iK(KK), aK))) return KK.values[AK] = aK, 0
-            } else VK = iK(KK);
-            return KK.values[AK] = VK, 1
+          reconfigure: (ww, dw) => {
+            let Ow, Ww = dw.config.address[Kw];
+            if (null != Ww) {
+              let Kw = Hd(dw, Ww);
+              if (this.dependencies.every((xw => xw instanceof ew ? dw.facet(xw) === ww.facet(xw) : !(xw instanceof gw) || dw.field(xw, !1) == ww.field(xw, !1))) || (vw ? Zw(Ow = xw(ww), Kw, sw) : sw(Ow = xw(ww), Kw))) return ww.values[ow] = Kw, 0
+            } else Ow = xw(ww);
+            return ww.values[ow] = Ow, 1
           }
         }
       }
     }
 
-    function GK(KK, wK, iK) {
-      if (KK.length != wK.length) return !1;
-      for (let pK = 0; pK < KK.length; pK++)
-        if (!iK(KK[pK], wK[pK])) return !1;
+    function Zw(ww, dw, xw) {
+      if (ww.length != dw.length) return !1;
+      for (let sw = 0; sw < ww.length; sw++)
+        if (!xw(ww[sw], dw[sw])) return !1;
       return !0
     }
 
-    function EK(KK, wK) {
-      let iK = !1;
-      for (let pK of wK) 1 & Qw(KK, pK) && (iK = !0);
-      return iK
+    function Xw(ww, dw) {
+      let xw = !1;
+      for (let sw of dw) 1 & Cd(ww, sw) && (xw = !0);
+      return xw
     }
 
-    function kK(KK, wK, iK) {
-      let pK = iK.map((wK => KK[wK.id])),
-        aK = iK.map((KK => KK.type)),
-        AK = pK.filter((KK => !(1 & KK))),
-        XK = KK[wK.id] >> 1;
+    function Bw(ww, dw, xw) {
+      let sw = xw.map((dw => ww[dw.id])),
+        Kw = xw.map((ww => ww.type)),
+        ow = sw.filter((ww => !(1 & ww))),
+        vw = ww[dw.id] >> 1;
 
-      function VK(KK) {
-        let iK = [];
-        for (let wK = 0; wK < pK.length; wK++) {
-          let AK = Ww(KK, pK[wK]);
-          if (2 == aK[wK])
-            for (let KK of AK) iK.push(KK);
-          else iK.push(AK)
+      function Ow(ww) {
+        let xw = [];
+        for (let dw = 0; dw < sw.length; dw++) {
+          let ow = Hd(ww, sw[dw]);
+          if (2 == Kw[dw])
+            for (let ww of ow) xw.push(ww);
+          else xw.push(ow)
         }
-        return wK.combine(iK)
+        return dw.combine(xw)
       }
       return {
-        create(KK) {
-          for (let wK of pK) Qw(KK, wK);
-          return KK.values[XK] = VK(KK), 1
+        create(ww) {
+          for (let dw of sw) Cd(ww, dw);
+          return ww.values[vw] = Ow(ww), 1
         },
-        update(KK, iK) {
-          if (!EK(KK, AK)) return 0;
-          let pK = VK(KK);
-          return wK.compare(pK, KK.values[XK]) ? 0 : (KK.values[XK] = pK, 1)
+        update(ww, xw) {
+          if (!Xw(ww, ow)) return 0;
+          let sw = Ow(ww);
+          return dw.compare(sw, ww.values[vw]) ? 0 : (ww.values[vw] = sw, 1)
         },
-        reconfigure(KK, aK) {
-          let AK = EK(KK, pK),
-            rK = aK.config.facets[wK.id],
-            QK = aK.facet(wK);
-          if (rK && !AK && mK(iK, rK)) return KK.values[XK] = QK, 0;
-          let WK = VK(KK);
-          return wK.compare(WK, QK) ? (KK.values[XK] = QK, 0) : (KK.values[XK] = WK, 1)
+        reconfigure(ww, Kw) {
+          let ow = Xw(ww, sw),
+            Ww = Kw.config.facets[dw.id],
+            Sw = Kw.facet(dw);
+          if (Ww && !ow && Gw(xw, Ww)) return ww.values[vw] = Sw, 0;
+          let Cw = Ow(ww);
+          return dw.compare(Cw, Sw) ? (ww.values[vw] = Sw, 0) : (ww.values[vw] = Cw, 1)
         }
       }
     }
-    const lK = SK.define({
+    const Lw = ew.define({
       static: !0
     });
-    class nK {
-      constructor(KK, wK, iK, pK, aK) {
-        this.id = KK, this.createF = wK, this.updateF = iK, this.compareF = pK, this.spec = aK, this.provides = void 0
+    class gw {
+      constructor(ww, dw, xw, sw, Kw) {
+        this.id = ww, this.createF = dw, this.updateF = xw, this.compareF = sw, this.spec = Kw, this.provides = void 0
       }
-      static define(KK) {
-        let wK = new nK(zK++, KK.create, KK.update, KK.compare || ((KK, wK) => KK === wK), KK);
-        return KK.provide && (wK.provides = KK.provide(wK)), wK
+      static define(ww) {
+        let dw = new gw(zw++, ww.create, ww.update, ww.compare || ((ww, dw) => ww === dw), ww);
+        return ww.provide && (dw.provides = ww.provide(dw)), dw
       }
-      create(KK) {
-        let wK = KK.facet(lK).find((KK => KK.field == this));
-        return ((null === wK || void 0 === wK ? void 0 : wK.create) || this.createF)(KK)
+      create(ww) {
+        let dw = ww.facet(Lw).find((ww => ww.field == this));
+        return ((null === dw || void 0 === dw ? void 0 : dw.create) || this.createF)(ww)
       }
-      slot(KK) {
-        let wK = KK[this.id] >> 1;
+      slot(ww) {
+        let dw = ww[this.id] >> 1;
         return {
-          create: KK => (KK.values[wK] = this.create(KK), 1),
-          update: (KK, iK) => {
-            let pK = KK.values[wK],
-              aK = this.updateF(pK, iK);
-            return this.compareF(pK, aK) ? 0 : (KK.values[wK] = aK, 1)
+          create: ww => (ww.values[dw] = this.create(ww), 1),
+          update: (ww, xw) => {
+            let sw = ww.values[dw],
+              Kw = this.updateF(sw, xw);
+            return this.compareF(sw, Kw) ? 0 : (ww.values[dw] = Kw, 1)
           },
-          reconfigure: (KK, iK) => {
-            let pK, aK = KK.facet(lK),
-              AK = iK.facet(lK);
-            return (pK = aK.find((KK => KK.field == this))) && pK != AK.find((KK => KK.field == this)) ? (KK.values[wK] = pK.create(KK), 1) : null != iK.config.address[this.id] ? (KK.values[wK] = iK.field(this), 0) : (KK.values[wK] = this.create(KK), 1)
+          reconfigure: (ww, xw) => {
+            let sw, Kw = ww.facet(Lw),
+              ow = xw.facet(Lw);
+            return (sw = Kw.find((ww => ww.field == this))) && sw != ow.find((ww => ww.field == this)) ? (ww.values[dw] = sw.create(ww), 1) : null != xw.config.address[this.id] ? (ww.values[dw] = xw.field(this), 0) : (ww.values[dw] = this.create(ww), 1)
           }
         }
       }
-      init(KK) {
-        return [this, lK.of({
+      init(ww) {
+        return [this, Lw.of({
           field: this,
-          create: KK
+          create: ww
         })]
       }
       get extension() {
         return this
       }
     }
-    const BK = 4,
-      Kw = 3,
-      ww = 2,
-      iw = 1;
+    const wd = 4,
+      dd = 3,
+      xd = 2,
+      sd = 1;
 
-    function pw(KK) {
-      return wK => new Aw(wK, KK)
+    function Kd(ww) {
+      return dw => new vd(dw, ww)
     }
-    const aw = {
-      highest: pw(0),
-      high: pw(iw),
-      default: pw(ww),
-      low: pw(Kw),
-      lowest: pw(BK)
+    const od = {
+      highest: Kd(0),
+      high: Kd(sd),
+      default: Kd(xd),
+      low: Kd(dd),
+      lowest: Kd(wd)
     };
-    class Aw {
-      constructor(KK, wK) {
-        this.inner = KK, this.prec = wK
+    class vd {
+      constructor(ww, dw) {
+        this.inner = ww, this.prec = dw
       }
     }
-    class Xw {
-      of(KK) {
-        return new Vw(this, KK)
+    class Od {
+      of(ww) {
+        return new Wd(this, ww)
       }
-      reconfigure(KK) {
-        return Xw.reconfigure.of({
+      reconfigure(ww) {
+        return Od.reconfigure.of({
           compartment: this,
-          extension: KK
+          extension: ww
         })
       }
-      get(KK) {
-        return KK.config.compartments.get(this)
+      get(ww) {
+        return ww.config.compartments.get(this)
       }
     }
-    class Vw {
-      constructor(KK, wK) {
-        this.compartment = KK, this.inner = wK
+    class Wd {
+      constructor(ww, dw) {
+        this.compartment = ww, this.inner = dw
       }
     }
-    class rw {
-      constructor(KK, wK, iK, pK, aK, AK) {
-        for (this.base = KK, this.compartments = wK, this.dynamicSlots = iK, this.address = pK, this.staticValues = aK, this.facets = AK, this.statusTemplate = []; this.statusTemplate.length < iK.length;) this.statusTemplate.push(0)
+    class Sd {
+      constructor(ww, dw, xw, sw, Kw, ow) {
+        for (this.base = ww, this.compartments = dw, this.dynamicSlots = xw, this.address = sw, this.staticValues = Kw, this.facets = ow, this.statusTemplate = []; this.statusTemplate.length < xw.length;) this.statusTemplate.push(0)
       }
-      staticFacet(KK) {
-        let wK = this.address[KK.id];
-        return null == wK ? KK.default : this.staticValues[wK >> 1]
+      staticFacet(ww) {
+        let dw = this.address[ww.id];
+        return null == dw ? ww.default : this.staticValues[dw >> 1]
       }
-      static resolve(KK, wK, iK) {
-        let pK = [],
-          aK = Object.create(null),
-          AK = new Map;
-        for (let UK of function(KK, wK, iK) {
-            let pK = [
+      static resolve(ww, dw, xw) {
+        let sw = [],
+          Kw = Object.create(null),
+          ow = new Map;
+        for (let Hw of function(ww, dw, xw) {
+            let sw = [
                 [],
                 [],
                 [],
                 [],
                 []
               ],
-              aK = new Map;
+              Kw = new Map;
 
-            function AK(KK, XK) {
-              let VK = aK.get(KK);
-              if (null != VK) {
-                if (VK <= XK) return;
-                let wK = pK[VK].indexOf(KK);
-                wK > -1 && pK[VK].splice(wK, 1), KK instanceof Vw && iK.delete(KK.compartment)
+            function ow(ww, vw) {
+              let Ow = Kw.get(ww);
+              if (null != Ow) {
+                if (Ow <= vw) return;
+                let dw = sw[Ow].indexOf(ww);
+                dw > -1 && sw[Ow].splice(dw, 1), ww instanceof Wd && xw.delete(ww.compartment)
               }
-              if (aK.set(KK, XK), Array.isArray(KK))
-                for (let wK of KK) AK(wK, XK);
-              else if (KK instanceof Vw) {
-                if (iK.has(KK.compartment)) throw new RangeError("Duplicate use of compartment in extensions");
-                let pK = wK.get(KK.compartment) || KK.inner;
-                iK.set(KK.compartment, pK), AK(pK, XK)
-              } else if (KK instanceof Aw) AK(KK.inner, KK.prec);
-              else if (KK instanceof nK) pK[XK].push(KK), KK.provides && AK(KK.provides, XK);
-              else if (KK instanceof TK) pK[XK].push(KK), KK.facet.extensions && AK(KK.facet.extensions, ww);
+              if (Kw.set(ww, vw), Array.isArray(ww))
+                for (let dw of ww) ow(dw, vw);
+              else if (ww instanceof Wd) {
+                if (xw.has(ww.compartment)) throw new RangeError("Duplicate use of compartment in extensions");
+                let sw = dw.get(ww.compartment) || ww.inner;
+                xw.set(ww.compartment, sw), ow(sw, vw)
+              } else if (ww instanceof vd) ow(ww.inner, ww.prec);
+              else if (ww instanceof gw) sw[vw].push(ww), ww.provides && ow(ww.provides, vw);
+              else if (ww instanceof Fw) sw[vw].push(ww), ww.facet.extensions && ow(ww.facet.extensions, xd);
               else {
-                let wK = KK.extension;
-                if (!wK) throw new Error(`Unrecognized extension value in extension set (${KK}). This sometimes happens because multiple instances of @codemirror/state are loaded, breaking instanceof checks.`);
-                AK(wK, XK)
+                let dw = ww.extension;
+                if (!dw) throw new Error(`Unrecognized extension value in extension set (${ww}). This sometimes happens because multiple instances of @codemirror/state are loaded, breaking instanceof checks.`);
+                ow(dw, vw)
               }
             }
-            return AK(KK, ww), pK.reduce(((KK, wK) => KK.concat(wK)))
-          }(KK, wK, AK)) UK instanceof nK ? pK.push(UK) : (aK[UK.facet.id] || (aK[UK.facet.id] = [])).push(UK);
-        let XK = Object.create(null),
-          VK = [],
-          rK = [];
-        for (let UK of pK) XK[UK.id] = rK.length << 1, rK.push((KK => UK.slot(KK)));
-        let QK = null === iK || void 0 === iK ? void 0 : iK.config.facets;
-        for (let UK in aK) {
-          let KK = aK[UK],
-            wK = KK[0].facet,
-            pK = QK && QK[UK] || [];
-          if (KK.every((KK => 0 == KK.type)))
-            if (XK[wK.id] = VK.length << 1 | 1, mK(pK, KK)) VK.push(iK.facet(wK));
+            return ow(ww, xd), sw.reduce(((ww, dw) => ww.concat(dw)))
+          }(ww, dw, ow)) Hw instanceof gw ? sw.push(Hw) : (Kw[Hw.facet.id] || (Kw[Hw.facet.id] = [])).push(Hw);
+        let vw = Object.create(null),
+          Ow = [],
+          Ww = [];
+        for (let Hw of sw) vw[Hw.id] = Ww.length << 1, Ww.push((ww => Hw.slot(ww)));
+        let Sw = null === xw || void 0 === xw ? void 0 : xw.config.facets;
+        for (let Hw in Kw) {
+          let ww = Kw[Hw],
+            dw = ww[0].facet,
+            sw = Sw && Sw[Hw] || [];
+          if (ww.every((ww => 0 == ww.type)))
+            if (vw[dw.id] = Ow.length << 1 | 1, Gw(sw, ww)) Ow.push(xw.facet(dw));
             else {
-              let pK = wK.combine(KK.map((KK => KK.value)));
-              VK.push(iK && wK.compare(pK, iK.facet(wK)) ? iK.facet(wK) : pK)
+              let sw = dw.combine(ww.map((ww => ww.value)));
+              Ow.push(xw && dw.compare(sw, xw.facet(dw)) ? xw.facet(dw) : sw)
             }
           else {
-            for (let wK of KK) 0 == wK.type ? (XK[wK.id] = VK.length << 1 | 1, VK.push(wK.value)) : (XK[wK.id] = rK.length << 1, rK.push((KK => wK.dynamicSlot(KK))));
-            XK[wK.id] = rK.length << 1, rK.push((iK => kK(iK, wK, KK)))
+            for (let dw of ww) 0 == dw.type ? (vw[dw.id] = Ow.length << 1 | 1, Ow.push(dw.value)) : (vw[dw.id] = Ww.length << 1, Ww.push((ww => dw.dynamicSlot(ww))));
+            vw[dw.id] = Ww.length << 1, Ww.push((xw => Bw(xw, dw, ww)))
           }
         }
-        let WK = rK.map((KK => KK(XK)));
-        return new rw(KK, AK, WK, XK, VK, aK)
+        let Cw = Ww.map((ww => ww(vw)));
+        return new Sd(ww, ow, Cw, vw, Ow, Kw)
       }
     }
 
-    function Qw(KK, wK) {
-      if (1 & wK) return 2;
-      let iK = wK >> 1,
-        pK = KK.status[iK];
-      if (4 == pK) throw new Error("Cyclic dependency between fields and/or facets");
-      if (2 & pK) return pK;
-      KK.status[iK] = 4;
-      let aK = KK.computeSlot(KK, KK.config.dynamicSlots[iK]);
-      return KK.status[iK] = 2 | aK
+    function Cd(ww, dw) {
+      if (1 & dw) return 2;
+      let xw = dw >> 1,
+        sw = ww.status[xw];
+      if (4 == sw) throw new Error("Cyclic dependency between fields and/or facets");
+      if (2 & sw) return sw;
+      ww.status[xw] = 4;
+      let Kw = ww.computeSlot(ww, ww.config.dynamicSlots[xw]);
+      return ww.status[xw] = 2 | Kw
     }
 
-    function Ww(KK, wK) {
-      return 1 & wK ? KK.config.staticValues[wK >> 1] : KK.values[wK >> 1]
+    function Hd(ww, dw) {
+      return 1 & dw ? ww.config.staticValues[dw >> 1] : ww.values[dw >> 1]
     }
-    const Uw = SK.define(),
-      vw = SK.define({
-        combine: KK => KK.some((KK => KK)),
+    const bd = ew.define(),
+      md = ew.define({
+        combine: ww => ww.some((ww => ww)),
         static: !0
       }),
-      sw = SK.define({
-        combine: KK => KK.length ? KK[0] : void 0,
+      Dd = ew.define({
+        combine: ww => ww.length ? ww[0] : void 0,
         static: !0
       }),
-      jw = SK.define(),
-      tw = SK.define(),
-      Rw = SK.define(),
-      Pw = SK.define({
-        combine: KK => !!KK.length && KK[0]
+      Yd = ew.define(),
+      td = ew.define(),
+      cd = ew.define(),
+      Md = ew.define({
+        combine: ww => !!ww.length && ww[0]
       });
-    class uw {
-      constructor(KK, wK) {
-        this.type = KK, this.value = wK
+    class nd {
+      constructor(ww, dw) {
+        this.type = ww, this.value = dw
       }
       static define() {
-        return new Yw
+        return new Vd
       }
     }
-    class Yw {
-      of(KK) {
-        return new uw(this, KK)
+    class Vd {
+      of(ww) {
+        return new nd(this, ww)
       }
     }
-    class qw {
-      constructor(KK) {
-        this.map = KK
+    class Id {
+      constructor(ww) {
+        this.map = ww
       }
-      of(KK) {
-        return new gw(this, KK)
+      of(ww) {
+        return new Nd(this, ww)
       }
     }
-    class gw {
-      constructor(KK, wK) {
-        this.type = KK, this.value = wK
+    class Nd {
+      constructor(ww, dw) {
+        this.type = ww, this.value = dw
       }
-      map(KK) {
-        let wK = this.type.map(this.value, KK);
-        return void 0 === wK ? void 0 : wK == this.value ? this : new gw(this.type, wK)
+      map(ww) {
+        let dw = this.type.map(this.value, ww);
+        return void 0 === dw ? void 0 : dw == this.value ? this : new Nd(this.type, dw)
       }
-      is(KK) {
-        return this.type == KK
+      is(ww) {
+        return this.type == ww
       }
       static define() {
-        return new qw((arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {}).map || (KK => KK))
+        return new Id((arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {}).map || (ww => ww))
       }
-      static mapEffects(KK, wK) {
-        if (!KK.length) return KK;
-        let iK = [];
-        for (let pK of KK) {
-          let KK = pK.map(wK);
-          KK && iK.push(KK)
+      static mapEffects(ww, dw) {
+        if (!ww.length) return ww;
+        let xw = [];
+        for (let sw of ww) {
+          let ww = sw.map(dw);
+          ww && xw.push(ww)
         }
-        return iK
+        return xw
       }
     }
-    gw.reconfigure = gw.define(), gw.appendConfig = gw.define();
-    class Iw {
-      constructor(KK, wK, iK, pK, aK, AK) {
-        this.startState = KK, this.changes = wK, this.selection = iK, this.effects = pK, this.annotations = aK, this.scrollIntoView = AK, this._doc = null, this._state = null, iK && yK(iK, wK.newLength), aK.some((KK => KK.type == Iw.time)) || (this.annotations = aK.concat(Iw.time.of(Date.now())))
+    Nd.reconfigure = Nd.define(), Nd.appendConfig = Nd.define();
+    class Pd {
+      constructor(ww, dw, xw, sw, Kw, ow) {
+        this.startState = ww, this.changes = dw, this.selection = xw, this.effects = sw, this.annotations = Kw, this.scrollIntoView = ow, this._doc = null, this._state = null, xw && Rw(xw, dw.newLength), Kw.some((ww => ww.type == Pd.time)) || (this.annotations = Kw.concat(Pd.time.of(Date.now())))
       }
-      static create(KK, wK, iK, pK, aK, AK) {
-        return new Iw(KK, wK, iK, pK, aK, AK)
+      static create(ww, dw, xw, sw, Kw, ow) {
+        return new Pd(ww, dw, xw, sw, Kw, ow)
       }
       get newDoc() {
         return this._doc || (this._doc = this.changes.apply(this.startState.doc))
@@ -1328,9 +1328,9 @@ export const modules = {
       get state() {
         return this._state || this.startState.applyTransaction(this), this._state
       }
-      annotation(KK) {
-        for (let wK of this.annotations)
-          if (wK.type == KK) return wK.value
+      annotation(ww) {
+        for (let dw of this.annotations)
+          if (dw.type == ww) return dw.value
       }
       get docChanged() {
         return !this.changes.empty
@@ -1338,584 +1338,584 @@ export const modules = {
       get reconfigured() {
         return this.startState.config != this.state.config
       }
-      isUserEvent(KK) {
-        let wK = this.annotation(Iw.userEvent);
-        return !(!wK || !(wK == KK || wK.length > KK.length && wK.slice(0, KK.length) == KK && "." == wK[KK.length]))
+      isUserEvent(ww) {
+        let dw = this.annotation(Pd.userEvent);
+        return !(!dw || !(dw == ww || dw.length > ww.length && dw.slice(0, ww.length) == ww && "." == dw[ww.length]))
       }
     }
 
-    function Lw(KK, wK) {
-      let iK = [];
-      for (let pK = 0, aK = 0;;) {
-        let AK, XK;
-        if (pK < KK.length && (aK == wK.length || wK[aK] >= KK[pK])) AK = KK[pK++], XK = KK[pK++];
+    function yd(ww, dw) {
+      let xw = [];
+      for (let sw = 0, Kw = 0;;) {
+        let ow, vw;
+        if (sw < ww.length && (Kw == dw.length || dw[Kw] >= ww[sw])) ow = ww[sw++], vw = ww[sw++];
         else {
-          if (!(aK < wK.length)) return iK;
-          AK = wK[aK++], XK = wK[aK++]
-        }!iK.length || iK[iK.length - 1] < AK ? iK.push(AK, XK) : iK[iK.length - 1] < XK && (iK[iK.length - 1] = XK)
+          if (!(Kw < dw.length)) return xw;
+          ow = dw[Kw++], vw = dw[Kw++]
+        }!xw.length || xw[xw.length - 1] < ow ? xw.push(ow, vw) : xw[xw.length - 1] < vw && (xw[xw.length - 1] = vw)
       }
     }
 
-    function Hw(KK, wK, iK) {
-      var pK;
-      let aK, AK, XK;
-      return iK ? (aK = wK.changes, AK = MK.empty(wK.changes.length), XK = KK.changes.compose(wK.changes)) : (aK = wK.changes.map(KK.changes), AK = KK.changes.mapDesc(wK.changes, !0), XK = KK.changes.compose(aK)), {
-        changes: XK,
-        selection: wK.selection ? wK.selection.map(AK) : null === (pK = KK.selection) || void 0 === pK ? void 0 : pK.map(aK),
-        effects: gw.mapEffects(KK.effects, aK).concat(gw.mapEffects(wK.effects, AK)),
-        annotations: KK.annotations.length ? KK.annotations.concat(wK.annotations) : wK.annotations,
-        scrollIntoView: KK.scrollIntoView || wK.scrollIntoView
+    function Ed(ww, dw, xw) {
+      var sw;
+      let Kw, ow, vw;
+      return xw ? (Kw = dw.changes, ow = Aw.empty(dw.changes.length), vw = ww.changes.compose(dw.changes)) : (Kw = dw.changes.map(ww.changes), ow = ww.changes.mapDesc(dw.changes, !0), vw = ww.changes.compose(Kw)), {
+        changes: vw,
+        selection: dw.selection ? dw.selection.map(ow) : null === (sw = ww.selection) || void 0 === sw ? void 0 : sw.map(Kw),
+        effects: Nd.mapEffects(ww.effects, Kw).concat(Nd.mapEffects(dw.effects, ow)),
+        annotations: ww.annotations.length ? ww.annotations.concat(dw.annotations) : dw.annotations,
+        scrollIntoView: ww.scrollIntoView || dw.scrollIntoView
       }
     }
 
-    function hw(KK, wK, iK) {
-      let pK = wK.selection,
-        aK = Cw(wK.annotations);
-      return wK.userEvent && (aK = aK.concat(Iw.userEvent.of(wK.userEvent))), {
-        changes: wK.changes instanceof MK ? wK.changes : MK.of(wK.changes || [], iK, KK.facet(sw)),
-        selection: pK && (pK instanceof xK ? pK : xK.single(pK.anchor, pK.head)),
-        effects: Cw(wK.effects),
-        annotations: aK,
-        scrollIntoView: !!wK.scrollIntoView
+    function fd(ww, dw, xw) {
+      let sw = dw.selection,
+        Kw = Td(dw.annotations);
+      return dw.userEvent && (Kw = Kw.concat(Pd.userEvent.of(dw.userEvent))), {
+        changes: dw.changes instanceof Aw ? dw.changes : Aw.of(dw.changes || [], xw, ww.facet(Dd)),
+        selection: sw && (sw instanceof Qw ? sw : Qw.single(sw.anchor, sw.head)),
+        effects: Td(dw.effects),
+        annotations: Kw,
+        scrollIntoView: !!dw.scrollIntoView
       }
     }
 
-    function Nw(KK, wK, iK) {
-      let pK = hw(KK, wK.length ? wK[0] : {}, KK.doc.length);
-      wK.length && !1 === wK[0].filter && (iK = !1);
-      for (let AK = 1; AK < wK.length; AK++) {
-        !1 === wK[AK].filter && (iK = !1);
-        let aK = !!wK[AK].sequential;
-        pK = Hw(pK, hw(KK, wK[AK], aK ? pK.changes.newLength : KK.doc.length), aK)
+    function Jd(ww, dw, xw) {
+      let sw = fd(ww, dw.length ? dw[0] : {}, ww.doc.length);
+      dw.length && !1 === dw[0].filter && (xw = !1);
+      for (let ow = 1; ow < dw.length; ow++) {
+        !1 === dw[ow].filter && (xw = !1);
+        let Kw = !!dw[ow].sequential;
+        sw = Ed(sw, fd(ww, dw[ow], Kw ? sw.changes.newLength : ww.doc.length), Kw)
       }
-      let aK = Iw.create(KK, pK.changes, pK.selection, pK.effects, pK.annotations, pK.scrollIntoView);
-      return function(KK) {
-        let wK = KK.startState,
-          iK = wK.facet(Rw),
-          pK = KK;
-        for (let aK = iK.length - 1; aK >= 0; aK--) {
-          let AK = iK[aK](KK);
-          AK && Object.keys(AK).length && (pK = Hw(pK, hw(wK, AK, KK.changes.newLength), !0))
+      let Kw = Pd.create(ww, sw.changes, sw.selection, sw.effects, sw.annotations, sw.scrollIntoView);
+      return function(ww) {
+        let dw = ww.startState,
+          xw = dw.facet(cd),
+          sw = ww;
+        for (let Kw = xw.length - 1; Kw >= 0; Kw--) {
+          let ow = xw[Kw](ww);
+          ow && Object.keys(ow).length && (sw = Ed(sw, fd(dw, ow, ww.changes.newLength), !0))
         }
-        return pK == KK ? KK : Iw.create(wK, KK.changes, KK.selection, pK.effects, pK.annotations, pK.scrollIntoView)
-      }(iK ? function(KK) {
-        let wK = KK.startState,
-          iK = !0;
-        for (let aK of wK.facet(jw)) {
-          let wK = aK(KK);
-          if (!1 === wK) {
-            iK = !1;
+        return sw == ww ? ww : Pd.create(dw, ww.changes, ww.selection, sw.effects, sw.annotations, sw.scrollIntoView)
+      }(xw ? function(ww) {
+        let dw = ww.startState,
+          xw = !0;
+        for (let Kw of dw.facet(Yd)) {
+          let dw = Kw(ww);
+          if (!1 === dw) {
+            xw = !1;
             break
           }
-          Array.isArray(wK) && (iK = !0 === iK ? wK : Lw(iK, wK))
+          Array.isArray(dw) && (xw = !0 === xw ? dw : yd(xw, dw))
         }
-        if (!0 !== iK) {
-          let pK, aK;
-          if (!1 === iK) aK = KK.changes.invertedDesc, pK = MK.empty(wK.doc.length);
+        if (!0 !== xw) {
+          let sw, Kw;
+          if (!1 === xw) Kw = ww.changes.invertedDesc, sw = Aw.empty(dw.doc.length);
           else {
-            let wK = KK.changes.filter(iK);
-            pK = wK.changes, aK = wK.filtered.mapDesc(wK.changes).invertedDesc
+            let dw = ww.changes.filter(xw);
+            sw = dw.changes, Kw = dw.filtered.mapDesc(dw.changes).invertedDesc
           }
-          KK = Iw.create(wK, pK, KK.selection && KK.selection.map(aK), gw.mapEffects(KK.effects, aK), KK.annotations, KK.scrollIntoView)
+          ww = Pd.create(dw, sw, ww.selection && ww.selection.map(Kw), Nd.mapEffects(ww.effects, Kw), ww.annotations, ww.scrollIntoView)
         }
-        let pK = wK.facet(tw);
-        for (let aK = pK.length - 1; aK >= 0; aK--) {
-          let iK = pK[aK](KK);
-          KK = iK instanceof Iw ? iK : Array.isArray(iK) && 1 == iK.length && iK[0] instanceof Iw ? iK[0] : Nw(wK, Cw(iK), !1)
+        let sw = dw.facet(td);
+        for (let Kw = sw.length - 1; Kw >= 0; Kw--) {
+          let xw = sw[Kw](ww);
+          ww = xw instanceof Pd ? xw : Array.isArray(xw) && 1 == xw.length && xw[0] instanceof Pd ? xw[0] : Jd(dw, Td(xw), !1)
         }
-        return KK
-      }(aK) : aK)
+        return ww
+      }(Kw) : Kw)
     }
-    Iw.time = uw.define(), Iw.userEvent = uw.define(), Iw.addToHistory = uw.define(), Iw.remote = uw.define();
-    const bw = [];
+    Pd.time = nd.define(), Pd.userEvent = nd.define(), Pd.addToHistory = nd.define(), Pd.remote = nd.define();
+    const pd = [];
 
-    function Cw(KK) {
-      return null == KK ? bw : Array.isArray(KK) ? KK : [KK]
+    function Td(ww) {
+      return null == ww ? pd : Array.isArray(ww) ? ww : [ww]
     }
-    var Dw = function(KK) {
-      return KK[KK.Word = 0] = "Word", KK[KK.Space = 1] = "Space", KK[KK.Other = 2] = "Other", KK
-    }(Dw || (Dw = {}));
-    const Jw = /[\u00df\u0587\u0590-\u05f4\u0600-\u06ff\u3040-\u309f\u30a0-\u30ff\u3400-\u4db5\u4e00-\u9fcc\uac00-\ud7af]/;
-    let Mw;
+    var Ud = function(ww) {
+      return ww[ww.Word = 0] = "Word", ww[ww.Space = 1] = "Space", ww[ww.Other = 2] = "Other", ww
+    }(Ud || (Ud = {}));
+    const Ad = /[\u00df\u0587\u0590-\u05f4\u0600-\u06ff\u3040-\u309f\u30a0-\u30ff\u3400-\u4db5\u4e00-\u9fcc\uac00-\ud7af]/;
+    let jd;
     try {
-      Mw = new RegExp("[\\p{Alphabetic}\\p{Number}_]", "u")
-    } catch (ai) {}
+      jd = new RegExp("[\\p{Alphabetic}\\p{Number}_]", "u")
+    } catch (ox) {}
 
-    function Ow(KK) {
-      return wK => {
-        if (!/\S/.test(wK)) return Dw.Space;
-        if (function(KK) {
-            if (Mw) return Mw.test(KK);
-            for (let wK = 0; wK < KK.length; wK++) {
-              let iK = KK[wK];
-              if (/\w/.test(iK) || iK > "\x80" && (iK.toUpperCase() != iK.toLowerCase() || Jw.test(iK))) return !0
+    function hd(ww) {
+      return dw => {
+        if (!/\S/.test(dw)) return Ud.Space;
+        if (function(ww) {
+            if (jd) return jd.test(ww);
+            for (let dw = 0; dw < ww.length; dw++) {
+              let xw = ww[dw];
+              if (/\w/.test(xw) || xw > "\x80" && (xw.toUpperCase() != xw.toLowerCase() || Ad.test(xw))) return !0
             }
             return !1
-          }(wK)) return Dw.Word;
-        for (let iK = 0; iK < KK.length; iK++)
-          if (wK.indexOf(KK[iK]) > -1) return Dw.Word;
-        return Dw.Other
+          }(dw)) return Ud.Word;
+        for (let xw = 0; xw < ww.length; xw++)
+          if (dw.indexOf(ww[xw]) > -1) return Ud.Word;
+        return Ud.Other
       }
     }
-    class dw {
-      constructor(KK, wK, iK, pK, aK, AK) {
-        this.config = KK, this.doc = wK, this.selection = iK, this.values = pK, this.status = KK.statusTemplate.slice(), this.computeSlot = aK, AK && (AK._state = this);
-        for (let XK = 0; XK < this.config.dynamicSlots.length; XK++) Qw(this, XK << 1);
+    class qd {
+      constructor(ww, dw, xw, sw, Kw, ow) {
+        this.config = ww, this.doc = dw, this.selection = xw, this.values = sw, this.status = ww.statusTemplate.slice(), this.computeSlot = Kw, ow && (ow._state = this);
+        for (let vw = 0; vw < this.config.dynamicSlots.length; vw++) Cd(this, vw << 1);
         this.computeSlot = null
       }
-      field(KK) {
-        let wK = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
-          iK = this.config.address[KK.id];
-        if (null != iK) return Qw(this, iK), Ww(this, iK);
-        if (wK) throw new RangeError("Field is not present in this state")
+      field(ww) {
+        let dw = !(arguments.length > 1 && void 0 !== arguments[1]) || arguments[1],
+          xw = this.config.address[ww.id];
+        if (null != xw) return Cd(this, xw), Hd(this, xw);
+        if (dw) throw new RangeError("Field is not present in this state")
       }
       update() {
-        for (var KK = arguments.length, wK = new Array(KK), iK = 0; iK < KK; iK++) wK[iK] = arguments[iK];
-        return Nw(this, wK, !0)
+        for (var ww = arguments.length, dw = new Array(ww), xw = 0; xw < ww; xw++) dw[xw] = arguments[xw];
+        return Jd(this, dw, !0)
       }
-      applyTransaction(KK) {
-        let wK, iK = this.config,
+      applyTransaction(ww) {
+        let dw, xw = this.config,
           {
-            base: pK,
-            compartments: aK
-          } = iK;
-        for (let XK of KK.effects) XK.is(Xw.reconfigure) ? (iK && (aK = new Map, iK.compartments.forEach(((KK, wK) => aK.set(wK, KK))), iK = null), aK.set(XK.value.compartment, XK.value.extension)) : XK.is(gw.reconfigure) ? (iK = null, pK = XK.value) : XK.is(gw.appendConfig) && (iK = null, pK = Cw(pK).concat(XK.value));
-        if (iK) wK = KK.startState.values.slice();
+            base: sw,
+            compartments: Kw
+          } = xw;
+        for (let vw of ww.effects) vw.is(Od.reconfigure) ? (xw && (Kw = new Map, xw.compartments.forEach(((ww, dw) => Kw.set(dw, ww))), xw = null), Kw.set(vw.value.compartment, vw.value.extension)) : vw.is(Nd.reconfigure) ? (xw = null, sw = vw.value) : vw.is(Nd.appendConfig) && (xw = null, sw = Td(sw).concat(vw.value));
+        if (xw) dw = ww.startState.values.slice();
         else {
-          iK = rw.resolve(pK, aK, this), wK = new dw(iK, this.doc, this.selection, iK.dynamicSlots.map((() => null)), ((KK, wK) => wK.reconfigure(KK, this)), null).values
+          xw = Sd.resolve(sw, Kw, this), dw = new qd(xw, this.doc, this.selection, xw.dynamicSlots.map((() => null)), ((ww, dw) => dw.reconfigure(ww, this)), null).values
         }
-        let AK = KK.startState.facet(vw) ? KK.newSelection : KK.newSelection.asSingle();
-        new dw(iK, KK.newDoc, AK, wK, ((wK, iK) => iK.update(wK, KK)), KK)
+        let ow = ww.startState.facet(md) ? ww.newSelection : ww.newSelection.asSingle();
+        new qd(xw, ww.newDoc, ow, dw, ((dw, xw) => xw.update(dw, ww)), ww)
       }
-      replaceSelection(KK) {
-        return "string" == typeof KK && (KK = this.toText(KK)), this.changeByRange((wK => ({
+      replaceSelection(ww) {
+        return "string" == typeof ww && (ww = this.toText(ww)), this.changeByRange((dw => ({
           changes: {
-            from: wK.from,
-            to: wK.to,
-            insert: KK
+            from: dw.from,
+            to: dw.to,
+            insert: ww
           },
-          range: xK.cursor(wK.from + KK.length)
+          range: Qw.cursor(dw.from + ww.length)
         })))
       }
-      changeByRange(KK) {
-        let wK = this.selection,
-          iK = KK(wK.bv[0]),
-          pK = this.changes(iK.changes),
-          aK = [iK.range],
-          AK = Cw(iK.effects);
-        for (let XK = 1; XK < wK.bv.length; XK++) {
-          let iK = KK(wK.bv[XK]),
-            VK = this.changes(iK.changes),
-            rK = VK.map(pK);
-          for (let KK = 0; KK < XK; KK++) aK[KK] = aK[KK].map(rK);
-          let QK = pK.mapDesc(VK, !0);
-          aK.push(iK.range.map(QK)), pK = pK.compose(rK), AK = gw.mapEffects(AK, rK).concat(gw.mapEffects(Cw(iK.effects), QK))
+      changeByRange(ww) {
+        let dw = this.selection,
+          xw = ww(dw.Fb[0]),
+          sw = this.changes(xw.changes),
+          Kw = [xw.range],
+          ow = Td(xw.effects);
+        for (let vw = 1; vw < dw.Fb.length; vw++) {
+          let xw = ww(dw.Fb[vw]),
+            Ow = this.changes(xw.changes),
+            Ww = Ow.map(sw);
+          for (let ww = 0; ww < vw; ww++) Kw[ww] = Kw[ww].map(Ww);
+          let Sw = sw.mapDesc(Ow, !0);
+          Kw.push(xw.range.map(Sw)), sw = sw.compose(Ww), ow = Nd.mapEffects(ow, Ww).concat(Nd.mapEffects(Td(xw.effects), Sw))
         }
         return {
-          changes: pK,
-          selection: xK.create(aK, wK.mainIndex),
-          effects: AK
+          changes: sw,
+          selection: Qw.create(Kw, dw.mainIndex),
+          effects: ow
         }
       }
       changes() {
-        let KK = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
-        return KK instanceof MK ? KK : MK.of(KK, this.doc.length, this.facet(dw.lineSeparator))
+        let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : [];
+        return ww instanceof Aw ? ww : Aw.of(ww, this.doc.length, this.facet(qd.lineSeparator))
       }
-      toText(KK) {
-        return tK.of(KK.split(this.facet(dw.lineSeparator) || CK))
+      toText(ww) {
+        return Yw.of(ww.split(this.facet(qd.lineSeparator) || Uw))
       }
       sliceDoc() {
-        let KK = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.doc.length;
-        return this.doc.sliceString(KK, wK, this.lineBreak)
+        let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.doc.length;
+        return this.doc.sliceString(ww, dw, this.lineBreak)
       }
-      facet(KK) {
-        let wK = this.config.address[KK.id];
-        return null == wK ? KK.default : (Qw(this, wK), Ww(this, wK))
+      facet(ww) {
+        let dw = this.config.address[ww.id];
+        return null == dw ? ww.default : (Cd(this, dw), Hd(this, dw))
       }
-      toJSON(KK) {
-        let wK = {
+      toJSON(ww) {
+        let dw = {
           doc: this.sliceDoc(),
           selection: this.selection.toJSON()
         };
-        if (KK)
-          for (let iK in KK) {
-            let pK = KK[iK];
-            pK instanceof nK && null != this.config.address[pK.id] && (wK[iK] = pK.spec.toJSON(this.field(KK[iK]), this))
+        if (ww)
+          for (let xw in ww) {
+            let sw = ww[xw];
+            sw instanceof gw && null != this.config.address[sw.id] && (dw[xw] = sw.spec.toJSON(this.field(ww[xw]), this))
           }
-        return wK
+        return dw
       }
-      static fromJSON(KK) {
-        let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          iK = arguments.length > 2 ? arguments[2] : void 0;
-        if (!KK || "string" != typeof KK.doc) throw new RangeError("Invalid JSON representation for EditorState");
-        let pK = [];
-        if (iK)
-          for (let aK in iK)
-            if (Object.prototype.hasOwnProperty.call(KK, aK)) {
-              let wK = iK[aK],
-                AK = KK[aK];
-              pK.push(wK.init((KK => wK.spec.fromJSON(AK, KK))))
-            } return dw.create({
-          doc: KK.doc,
-          selection: xK.fromJSON(KK.selection),
-          extensions: wK.extensions ? pK.concat([wK.extensions]) : pK
+      static fromJSON(ww) {
+        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          xw = arguments.length > 2 ? arguments[2] : void 0;
+        if (!ww || "string" != typeof ww.doc) throw new RangeError("Invalid JSON representation for EditorState");
+        let sw = [];
+        if (xw)
+          for (let Kw in xw)
+            if (Object.prototype.hasOwnProperty.call(ww, Kw)) {
+              let dw = xw[Kw],
+                ow = ww[Kw];
+              sw.push(dw.init((ww => dw.spec.fromJSON(ow, ww))))
+            } return qd.create({
+          doc: ww.doc,
+          selection: Qw.fromJSON(ww.selection),
+          extensions: dw.extensions ? sw.concat([dw.extensions]) : sw
         })
       }
       static create() {
-        let KK = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
-          wK = rw.resolve(KK.extensions || [], new Map),
-          iK = KK.doc instanceof tK ? KK.doc : tK.of((KK.doc || "").split(wK.staticFacet(dw.lineSeparator) || CK)),
-          pK = KK.selection ? KK.selection instanceof xK ? KK.selection : xK.single(KK.selection.anchor, KK.selection.head) : xK.single(0);
-        return yK(pK, iK.length), wK.staticFacet(vw) || (pK = pK.asSingle()), new dw(wK, iK, pK, wK.dynamicSlots.map((() => null)), ((KK, wK) => wK.create(KK)), null)
+        let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {},
+          dw = Sd.resolve(ww.extensions || [], new Map),
+          xw = ww.doc instanceof Yw ? ww.doc : Yw.of((ww.doc || "").split(dw.staticFacet(qd.lineSeparator) || Uw)),
+          sw = ww.selection ? ww.selection instanceof Qw ? ww.selection : Qw.single(ww.selection.anchor, ww.selection.head) : Qw.single(0);
+        return Rw(sw, xw.length), dw.staticFacet(md) || (sw = sw.asSingle()), new qd(dw, xw, sw, dw.dynamicSlots.map((() => null)), ((ww, dw) => dw.create(ww)), null)
       }
       get tabSize() {
-        return this.facet(dw.tabSize)
+        return this.facet(qd.tabSize)
       }
       get lineBreak() {
-        return this.facet(dw.lineSeparator) || "\n"
+        return this.facet(qd.lineSeparator) || "\n"
       }
       get readOnly() {
-        return this.facet(Pw)
+        return this.facet(Md)
       }
-      phrase(KK) {
-        for (var wK = arguments.length, iK = new Array(wK > 1 ? wK - 1 : 0), pK = 1; pK < wK; pK++) iK[pK - 1] = arguments[pK];
-        for (let aK of this.facet(dw.phrases))
-          if (Object.prototype.hasOwnProperty.call(aK, KK)) {
-            KK = aK[KK];
+      phrase(ww) {
+        for (var dw = arguments.length, xw = new Array(dw > 1 ? dw - 1 : 0), sw = 1; sw < dw; sw++) xw[sw - 1] = arguments[sw];
+        for (let Kw of this.facet(qd.phrases))
+          if (Object.prototype.hasOwnProperty.call(Kw, ww)) {
+            ww = Kw[ww];
             break
-          } return iK.length && (KK = KK.replace(/\$(\$|\d*)/g, ((KK, wK) => {
-          if ("$" == wK) return "$";
-          let pK = +(wK || 1);
-          return !pK || pK > iK.length ? KK : iK[pK - 1]
-        }))), KK
+          } return xw.length && (ww = ww.replace(/\$(\$|\d*)/g, ((ww, dw) => {
+          if ("$" == dw) return "$";
+          let sw = +(dw || 1);
+          return !sw || sw > xw.length ? ww : xw[sw - 1]
+        }))), ww
       }
-      languageDataAt(KK, wK) {
-        let iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
-          pK = [];
-        for (let aK of this.facet(Uw))
-          for (let AK of aK(this, wK, iK)) Object.prototype.hasOwnProperty.call(AK, KK) && pK.push(AK[KK]);
-        return pK
+      languageDataAt(ww, dw) {
+        let xw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
+          sw = [];
+        for (let Kw of this.facet(bd))
+          for (let ow of Kw(this, dw, xw)) Object.prototype.hasOwnProperty.call(ow, ww) && sw.push(ow[ww]);
+        return sw
       }
-      charCategorizer(KK) {
-        let wK = this.languageDataAt("wordChars", KK);
-        return Ow(wK.length ? wK[0] : "")
+      charCategorizer(ww) {
+        let dw = this.languageDataAt("wordChars", ww);
+        return hd(dw.length ? dw[0] : "")
       }
-      wordAt(KK) {
+      wordAt(ww) {
         let {
-          text: wK,
-          from: iK,
-          length: pK
-        } = this.doc.lineAt(KK), aK = this.charCategorizer(KK), AK = KK - iK, XK = KK - iK;
-        for (; AK > 0;) {
-          let KK = HK(wK, AK, !1);
-          if (aK(wK.slice(KK, AK)) != Dw.Word) break;
-          AK = KK
+          text: dw,
+          from: xw,
+          length: sw
+        } = this.doc.lineAt(ww), Kw = this.charCategorizer(ww), ow = ww - xw, vw = ww - xw;
+        for (; ow > 0;) {
+          let ww = fw(dw, ow, !1);
+          if (Kw(dw.slice(ww, ow)) != Ud.Word) break;
+          ow = ww
         }
-        for (; XK < pK;) {
-          let KK = HK(wK, XK);
-          if (aK(wK.slice(XK, KK)) != Dw.Word) break;
-          XK = KK
+        for (; vw < sw;) {
+          let ww = fw(dw, vw);
+          if (Kw(dw.slice(vw, ww)) != Ud.Word) break;
+          vw = ww
         }
-        return AK == XK ? null : xK.range(AK + iK, XK + iK)
+        return ow == vw ? null : Qw.range(ow + xw, vw + xw)
       }
     }
 
-    function fw(KK, wK) {
-      let iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
-        pK = {};
-      for (let aK of KK)
-        for (let KK of Object.keys(aK)) {
-          let wK = aK[KK],
-            AK = pK[KK];
-          if (void 0 === AK) pK[KK] = wK;
-          else if (AK === wK || void 0 === wK);
+    function ud(ww, dw) {
+      let xw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {},
+        sw = {};
+      for (let Kw of ww)
+        for (let ww of Object.keys(Kw)) {
+          let dw = Kw[ww],
+            ow = sw[ww];
+          if (void 0 === ow) sw[ww] = dw;
+          else if (ow === dw || void 0 === dw);
           else {
-            if (!Object.hasOwnProperty.call(iK, KK)) throw new Error("Config merge conflict for field " + KK);
-            pK[KK] = iK[KK](AK, wK)
+            if (!Object.hasOwnProperty.call(xw, ww)) throw new Error("Config merge conflict for field " + ww);
+            sw[ww] = xw[ww](ow, dw)
           }
         }
-      for (let aK in wK) void 0 === pK[aK] && (pK[aK] = wK[aK]);
-      return pK
+      for (let Kw in dw) void 0 === sw[Kw] && (sw[Kw] = dw[Kw]);
+      return sw
     }
-    dw.allowMultipleSelections = vw, dw.tabSize = SK.define({
-      combine: KK => KK.length ? KK[0] : 4
-    }), dw.lineSeparator = sw, dw.readOnly = Pw, dw.phrases = SK.define({
-      compare(KK, wK) {
-        let iK = Object.keys(KK),
-          pK = Object.keys(wK);
-        return iK.length == pK.length && iK.every((iK => KK[iK] == wK[iK]))
+    qd.allowMultipleSelections = md, qd.tabSize = ew.define({
+      combine: ww => ww.length ? ww[0] : 4
+    }), qd.lineSeparator = Dd, qd.readOnly = Md, qd.phrases = ew.define({
+      compare(ww, dw) {
+        let xw = Object.keys(ww),
+          sw = Object.keys(dw);
+        return xw.length == sw.length && xw.every((xw => ww[xw] == dw[xw]))
       }
-    }), dw.languageData = Uw, dw.changeFilter = jw, dw.transactionFilter = tw, dw.transactionExtender = Rw, Xw.reconfigure = gw.define();
-    class ew {
-      eq(KK) {
-        return this == KK
+    }), qd.languageData = bd, qd.changeFilter = Yd, qd.transactionFilter = td, qd.transactionExtender = cd, Od.reconfigure = Nd.define();
+    class rd {
+      eq(ww) {
+        return this == ww
       }
-      range(KK) {
-        let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : KK;
-        return Fw.create(KK, wK, this)
-      }
-    }
-
-    function ow(KK, wK) {
-      return KK == wK || KK.constructor == wK.constructor && KK.eq(wK)
-    }
-    ew.prototype.startSide = ew.prototype.endSide = 0, ew.prototype.point = !1, ew.prototype.mapMode = DK.TrackDel;
-    class Fw {
-      constructor(KK, wK, iK) {
-        this.from = KK, this.to = wK, this.value = iK
-      }
-      static create(KK, wK, iK) {
-        return new Fw(KK, wK, iK)
+      range(ww) {
+        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ww;
+        return kd.create(ww, dw, this)
       }
     }
 
-    function Zw(KK, wK) {
-      return KK.from - wK.from || KK.value.startSide - wK.value.startSide
+    function ld(ww, dw) {
+      return ww == dw || ww.constructor == dw.constructor && ww.eq(dw)
     }
-    class xw {
-      constructor(KK, wK, iK, pK) {
-        this.from = KK, this.to = wK, this.value = iK, this.maxPoint = pK
+    rd.prototype.startSide = rd.prototype.endSide = 0, rd.prototype.point = !1, rd.prototype.mapMode = iw.TrackDel;
+    class kd {
+      constructor(ww, dw, xw) {
+        this.from = ww, this.to = dw, this.value = xw
+      }
+      static create(ww, dw, xw) {
+        return new kd(ww, dw, xw)
+      }
+    }
+
+    function Qd(ww, dw) {
+      return ww.from - dw.from || ww.value.startSide - dw.value.startSide
+    }
+    class Rd {
+      constructor(ww, dw, xw, sw) {
+        this.from = ww, this.to = dw, this.value = xw, this.maxPoint = sw
       }
       get length() {
         return this.to[this.to.length - 1]
       }
-      findIndex(KK, wK, iK) {
-        let pK = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
-          aK = iK ? this.to : this.from;
-        for (let AK = pK, XK = aK.length;;) {
-          if (AK == XK) return AK;
-          let pK = AK + XK >> 1,
-            VK = aK[pK] - KK || (iK ? this.value[pK].endSide : this.value[pK].startSide) - wK;
-          if (pK == AK) return VK >= 0 ? AK : XK;
-          VK >= 0 ? XK = pK : AK = pK + 1
+      findIndex(ww, dw, xw) {
+        let sw = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
+          Kw = xw ? this.to : this.from;
+        for (let ow = sw, vw = Kw.length;;) {
+          if (ow == vw) return ow;
+          let sw = ow + vw >> 1,
+            Ow = Kw[sw] - ww || (xw ? this.value[sw].endSide : this.value[sw].startSide) - dw;
+          if (sw == ow) return Ow >= 0 ? ow : vw;
+          Ow >= 0 ? vw = sw : ow = sw + 1
         }
       }
-      between(KK, wK, iK, pK) {
-        for (let aK = this.findIndex(wK, -1e9, !0), AK = this.findIndex(iK, 1e9, !1, aK); aK < AK; aK++)
-          if (!1 === pK(this.from[aK] + KK, this.to[aK] + KK, this.value[aK])) return !1
+      between(ww, dw, xw, sw) {
+        for (let Kw = this.findIndex(dw, -1e9, !0), ow = this.findIndex(xw, 1e9, !1, Kw); Kw < ow; Kw++)
+          if (!1 === sw(this.from[Kw] + ww, this.to[Kw] + ww, this.value[Kw])) return !1
       }
-      map(KK, wK) {
-        let iK = [],
-          pK = [],
-          aK = [],
-          AK = -1,
-          XK = -1;
-        for (let VK = 0; VK < this.value.length; VK++) {
-          let rK, QK, WK = this.value[VK],
-            UK = this.from[VK] + KK,
-            vK = this.to[VK] + KK;
-          if (UK == vK) {
-            let KK = wK.mapPos(UK, WK.startSide, WK.mapMode);
-            if (null == KK) continue;
-            if (rK = QK = KK, WK.startSide != WK.endSide && (QK = wK.mapPos(UK, WK.endSide), QK < rK)) continue
-          } else if (rK = wK.mapPos(UK, WK.startSide), QK = wK.mapPos(vK, WK.endSide), rK > QK || rK == QK && WK.startSide > 0 && WK.endSide <= 0) continue;
-          (QK - rK || WK.endSide - WK.startSide) < 0 || (AK < 0 && (AK = rK), WK.point && (XK = Math.max(XK, QK - rK)), iK.push(WK), pK.push(rK - AK), aK.push(QK - AK))
+      map(ww, dw) {
+        let xw = [],
+          sw = [],
+          Kw = [],
+          ow = -1,
+          vw = -1;
+        for (let Ow = 0; Ow < this.value.length; Ow++) {
+          let Ww, Sw, Cw = this.value[Ow],
+            Hw = this.from[Ow] + ww,
+            bw = this.to[Ow] + ww;
+          if (Hw == bw) {
+            let ww = dw.mapPos(Hw, Cw.startSide, Cw.mapMode);
+            if (null == ww) continue;
+            if (Ww = Sw = ww, Cw.startSide != Cw.endSide && (Sw = dw.mapPos(Hw, Cw.endSide), Sw < Ww)) continue
+          } else if (Ww = dw.mapPos(Hw, Cw.startSide), Sw = dw.mapPos(bw, Cw.endSide), Ww > Sw || Ww == Sw && Cw.startSide > 0 && Cw.endSide <= 0) continue;
+          (Sw - Ww || Cw.endSide - Cw.startSide) < 0 || (ow < 0 && (ow = Ww), Cw.point && (vw = Math.max(vw, Sw - Ww)), xw.push(Cw), sw.push(Ww - ow), Kw.push(Sw - ow))
         }
         return {
-          mapped: iK.length ? new xw(pK, aK, iK, XK) : null,
-          pos: AK
+          mapped: xw.length ? new Rd(sw, Kw, xw, vw) : null,
+          pos: ow
         }
       }
     }
-    class yw {
-      constructor(KK, wK, iK, pK) {
-        this.chunkPos = KK, this.chunk = wK, this.nextLayer = iK, this.maxPoint = pK
+    class zd {
+      constructor(ww, dw, xw, sw) {
+        this.chunkPos = ww, this.chunk = dw, this.nextLayer = xw, this.maxPoint = sw
       }
-      static create(KK, wK, iK, pK) {
-        return new yw(KK, wK, iK, pK)
+      static create(ww, dw, xw, sw) {
+        return new zd(ww, dw, xw, sw)
       }
       get length() {
-        let KK = this.chunk.length - 1;
-        return KK < 0 ? 0 : Math.max(this.chunkEnd(KK), this.nextLayer.length)
+        let ww = this.chunk.length - 1;
+        return ww < 0 ? 0 : Math.max(this.chunkEnd(ww), this.nextLayer.length)
       }
       get size() {
         if (this.isEmpty) return 0;
-        let KK = this.nextLayer.size;
-        for (let wK of this.chunk) KK += wK.value.length;
-        return KK
+        let ww = this.nextLayer.size;
+        for (let dw of this.chunk) ww += dw.value.length;
+        return ww
       }
-      chunkEnd(KK) {
-        return this.chunkPos[KK] + this.chunk[KK].length
+      chunkEnd(ww) {
+        return this.chunkPos[ww] + this.chunk[ww].length
       }
-      update(KK) {
+      update(ww) {
         let {
-          add: wK = [],
-          sort: iK = !1,
-          filterFrom: pK = 0,
-          filterTo: aK = this.length
-        } = KK, AK = KK.filter;
-        if (0 == wK.length && !AK) return this;
-        if (iK && (wK = wK.slice().sort(Zw)), this.isEmpty) return wK.length ? yw.of(wK) : this;
-        let XK = new mw(this, null, -1).goto(0),
-          VK = 0,
-          rK = [],
-          QK = new zw;
-        for (; XK.value || VK < wK.length;)
-          if (VK < wK.length && (XK.from - wK[VK].from || XK.startSide - wK[VK].value.startSide) >= 0) {
-            let KK = wK[VK++];
-            QK.addInner(KK.from, KK.to, KK.value) || rK.push(KK)
-          } else 1 == XK.rangeIndex && XK.chunkIndex < this.chunk.length && (VK == wK.length || this.chunkEnd(XK.chunkIndex) < wK[VK].from) && (!AK || pK > this.chunkEnd(XK.chunkIndex) || aK < this.chunkPos[XK.chunkIndex]) && QK.addChunk(this.chunkPos[XK.chunkIndex], this.chunk[XK.chunkIndex]) ? XK.nextChunk() : ((!AK || pK > XK.to || aK < XK.from || AK(XK.from, XK.to, XK.value)) && (QK.addInner(XK.from, XK.to, XK.value) || rK.push(Fw.create(XK.from, XK.to, XK.value))), XK.next());
-        return QK.finishInner(this.nextLayer.isEmpty && !rK.length ? yw.empty : this.nextLayer.update({
-          add: rK,
-          filter: AK,
-          filterFrom: pK,
-          filterTo: aK
+          add: dw = [],
+          sort: xw = !1,
+          filterFrom: sw = 0,
+          filterTo: Kw = this.length
+        } = ww, ow = ww.filter;
+        if (0 == dw.length && !ow) return this;
+        if (xw && (dw = dw.slice().sort(Qd)), this.isEmpty) return dw.length ? zd.of(dw) : this;
+        let vw = new Fd(this, null, -1).goto(0),
+          Ow = 0,
+          Ww = [],
+          Sw = new ed;
+        for (; vw.value || Ow < dw.length;)
+          if (Ow < dw.length && (vw.from - dw[Ow].from || vw.startSide - dw[Ow].value.startSide) >= 0) {
+            let ww = dw[Ow++];
+            Sw.addInner(ww.from, ww.to, ww.value) || Ww.push(ww)
+          } else 1 == vw.rangeIndex && vw.chunkIndex < this.chunk.length && (Ow == dw.length || this.chunkEnd(vw.chunkIndex) < dw[Ow].from) && (!ow || sw > this.chunkEnd(vw.chunkIndex) || Kw < this.chunkPos[vw.chunkIndex]) && Sw.addChunk(this.chunkPos[vw.chunkIndex], this.chunk[vw.chunkIndex]) ? vw.nextChunk() : ((!ow || sw > vw.to || Kw < vw.from || ow(vw.from, vw.to, vw.value)) && (Sw.addInner(vw.from, vw.to, vw.value) || Ww.push(kd.create(vw.from, vw.to, vw.value))), vw.next());
+        return Sw.finishInner(this.nextLayer.isEmpty && !Ww.length ? zd.empty : this.nextLayer.update({
+          add: Ww,
+          filter: ow,
+          filterFrom: sw,
+          filterTo: Kw
         }))
       }
-      map(KK) {
-        if (KK.empty || this.isEmpty) return this;
-        let wK = [],
-          iK = [],
-          pK = -1;
-        for (let AK = 0; AK < this.chunk.length; AK++) {
-          let aK = this.chunkPos[AK],
-            XK = this.chunk[AK],
-            VK = KK.touchesRange(aK, aK + XK.length);
-          if (!1 === VK) pK = Math.max(pK, XK.maxPoint), wK.push(XK), iK.push(KK.mapPos(aK));
-          else if (!0 === VK) {
+      map(ww) {
+        if (ww.empty || this.isEmpty) return this;
+        let dw = [],
+          xw = [],
+          sw = -1;
+        for (let ow = 0; ow < this.chunk.length; ow++) {
+          let Kw = this.chunkPos[ow],
+            vw = this.chunk[ow],
+            Ow = ww.touchesRange(Kw, Kw + vw.length);
+          if (!1 === Ow) sw = Math.max(sw, vw.maxPoint), dw.push(vw), xw.push(ww.mapPos(Kw));
+          else if (!0 === Ow) {
             let {
-              mapped: AK,
-              pos: VK
-            } = XK.map(aK, KK);
-            AK && (pK = Math.max(pK, AK.maxPoint), wK.push(AK), iK.push(VK))
+              mapped: ow,
+              pos: Ow
+            } = vw.map(Kw, ww);
+            ow && (sw = Math.max(sw, ow.maxPoint), dw.push(ow), xw.push(Ow))
           }
         }
-        let aK = this.nextLayer.map(KK);
-        return 0 == wK.length ? aK : new yw(iK, wK, aK || yw.empty, pK)
+        let Kw = this.nextLayer.map(ww);
+        return 0 == dw.length ? Kw : new zd(xw, dw, Kw || zd.empty, sw)
       }
-      between(KK, wK, iK) {
+      between(ww, dw, xw) {
         if (!this.isEmpty) {
-          for (let pK = 0; pK < this.chunk.length; pK++) {
-            let aK = this.chunkPos[pK],
-              AK = this.chunk[pK];
-            if (wK >= aK && KK <= aK + AK.length && !1 === AK.between(aK, KK - aK, wK - aK, iK)) return
+          for (let sw = 0; sw < this.chunk.length; sw++) {
+            let Kw = this.chunkPos[sw],
+              ow = this.chunk[sw];
+            if (dw >= Kw && ww <= Kw + ow.length && !1 === ow.between(Kw, ww - Kw, dw - Kw, xw)) return
           }
-          this.nextLayer.between(KK, wK, iK)
+          this.nextLayer.between(ww, dw, xw)
         }
       }
       iter() {
-        let KK = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
-        return Tw.from([this]).goto(KK)
+        let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0;
+        return Zd.from([this]).goto(ww)
       }
       get isEmpty() {
         return this.nextLayer == this
       }
-      static iter(KK) {
-        let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
-        return Tw.from(KK).goto(wK)
+      static iter(ww) {
+        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0;
+        return Zd.from(ww).goto(dw)
       }
-      static compare(KK, wK, iK, pK) {
-        let aK = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
-          AK = KK.filter((KK => KK.maxPoint > 0 || !KK.isEmpty && KK.maxPoint >= aK)),
-          XK = wK.filter((KK => KK.maxPoint > 0 || !KK.isEmpty && KK.maxPoint >= aK)),
-          VK = Sw(AK, XK, iK),
-          rK = new Ew(AK, VK, aK),
-          QK = new Ew(XK, VK, aK);
-        iK.iterGaps(((KK, wK, iK) => kw(rK, KK, QK, wK, iK, pK))), iK.empty && 0 == iK.length && kw(rK, 0, QK, 0, 0, pK)
+      static compare(ww, dw, xw, sw) {
+        let Kw = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
+          ow = ww.filter((ww => ww.maxPoint > 0 || !ww.isEmpty && ww.maxPoint >= Kw)),
+          vw = dw.filter((ww => ww.maxPoint > 0 || !ww.isEmpty && ww.maxPoint >= Kw)),
+          Ow = Gd(ow, vw, xw),
+          Ww = new Bd(ow, Ow, Kw),
+          Sw = new Bd(vw, Ow, Kw);
+        xw.iterGaps(((ww, dw, xw) => Ld(Ww, ww, Sw, dw, xw, sw))), xw.empty && 0 == xw.length && Ld(Ww, 0, Sw, 0, 0, sw)
       }
-      static eq(KK, wK) {
-        let iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-          pK = arguments.length > 3 ? arguments[3] : void 0;
-        null == pK && (pK = 999999999);
-        let aK = KK.filter((KK => !KK.isEmpty && wK.indexOf(KK) < 0)),
-          AK = wK.filter((wK => !wK.isEmpty && KK.indexOf(wK) < 0));
-        if (aK.length != AK.length) return !1;
-        if (!aK.length) return !0;
-        let XK = Sw(aK, AK),
-          VK = new Ew(aK, XK, 0).goto(iK),
-          rK = new Ew(AK, XK, 0).goto(iK);
+      static eq(ww, dw) {
+        let xw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+          sw = arguments.length > 3 ? arguments[3] : void 0;
+        null == sw && (sw = 999999999);
+        let Kw = ww.filter((ww => !ww.isEmpty && dw.indexOf(ww) < 0)),
+          ow = dw.filter((dw => !dw.isEmpty && ww.indexOf(dw) < 0));
+        if (Kw.length != ow.length) return !1;
+        if (!Kw.length) return !0;
+        let vw = Gd(Kw, ow),
+          Ow = new Bd(Kw, vw, 0).goto(xw),
+          Ww = new Bd(ow, vw, 0).goto(xw);
         for (;;) {
-          if (VK.to != rK.to || !lw(VK.active, rK.active) || VK.point && (!rK.point || !ow(VK.point, rK.point))) return !1;
-          if (VK.to > pK) return !0;
-          VK.next(), rK.next()
+          if (Ow.to != Ww.to || !gd(Ow.active, Ww.active) || Ow.point && (!Ww.point || !ld(Ow.point, Ww.point))) return !1;
+          if (Ow.to > sw) return !0;
+          Ow.next(), Ww.next()
         }
       }
-      static spans(KK, wK, iK, pK) {
-        let aK = new Ew(KK, null, arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1).goto(wK),
-          AK = wK,
-          XK = aK.openStart;
+      static spans(ww, dw, xw, sw) {
+        let Kw = new Bd(ww, null, arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1).goto(dw),
+          ow = dw,
+          vw = Kw.openStart;
         for (;;) {
-          let KK = Math.min(aK.to, iK);
-          if (aK.point) {
-            let iK = aK.activeForPoint(aK.to),
-              VK = aK.pointFrom < wK ? iK.length + 1 : aK.point.startSide < 0 ? iK.length : Math.min(iK.length, XK);
-            pK.point(AK, KK, aK.point, iK, VK, aK.pointRank), XK = Math.min(aK.openEnd(KK), iK.length)
-          } else KK > AK && (pK.span(AK, KK, aK.active, XK), XK = aK.openEnd(KK));
-          if (aK.to > iK) return XK + (aK.point && aK.to > iK ? 1 : 0);
-          AK = aK.to, aK.next()
+          let ww = Math.min(Kw.to, xw);
+          if (Kw.point) {
+            let xw = Kw.activeForPoint(Kw.to),
+              Ow = Kw.pointFrom < dw ? xw.length + 1 : Kw.point.startSide < 0 ? xw.length : Math.min(xw.length, vw);
+            sw.point(ow, ww, Kw.point, xw, Ow, Kw.pointRank), vw = Math.min(Kw.openEnd(ww), xw.length)
+          } else ww > ow && (sw.span(ow, ww, Kw.active, vw), vw = Kw.openEnd(ww));
+          if (Kw.to > xw) return vw + (Kw.point && Kw.to > xw ? 1 : 0);
+          ow = Kw.to, Kw.next()
         }
       }
-      static of (KK) {
-        let wK = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
-          iK = new zw;
-        for (let pK of KK instanceof Fw ? [KK] : wK ? function(KK) {
-            if (KK.length > 1)
-              for (let wK = KK[0], iK = 1; iK < KK.length; iK++) {
-                let pK = KK[iK];
-                if (Zw(wK, pK) > 0) return KK.slice().sort(Zw);
-                wK = pK
+      static of (ww) {
+        let dw = arguments.length > 1 && void 0 !== arguments[1] && arguments[1],
+          xw = new ed;
+        for (let sw of ww instanceof kd ? [ww] : dw ? function(ww) {
+            if (ww.length > 1)
+              for (let dw = ww[0], xw = 1; xw < ww.length; xw++) {
+                let sw = ww[xw];
+                if (Qd(dw, sw) > 0) return ww.slice().sort(Qd);
+                dw = sw
               }
-            return KK
-          }(KK) : KK) iK.add(pK.from, pK.to, pK.value);
-        return iK.finish()
+            return ww
+          }(ww) : ww) xw.add(sw.from, sw.to, sw.value);
+        return xw.finish()
       }
-      static join(KK) {
-        if (!KK.length) return yw.empty;
-        let wK = KK[KK.length - 1];
-        for (let iK = KK.length - 2; iK >= 0; iK--)
-          for (let pK = KK[iK]; pK != yw.empty; pK = pK.nextLayer) wK = new yw(pK.chunkPos, pK.chunk, wK, Math.max(pK.maxPoint, wK.maxPoint));
-        return wK
+      static join(ww) {
+        if (!ww.length) return zd.empty;
+        let dw = ww[ww.length - 1];
+        for (let xw = ww.length - 2; xw >= 0; xw--)
+          for (let sw = ww[xw]; sw != zd.empty; sw = sw.nextLayer) dw = new zd(sw.chunkPos, sw.chunk, dw, Math.max(sw.maxPoint, dw.maxPoint));
+        return dw
       }
     }
-    yw.empty = new yw([], [], null, -1), yw.empty.nextLayer = yw.empty;
-    class zw {
-      finishChunk(KK) {
-        this.chunks.push(new xw(this.from, this.to, this.value, this.maxPoint)), this.chunkPos.push(this.chunkStart), this.chunkStart = -1, this.setMaxPoint = Math.max(this.setMaxPoint, this.maxPoint), this.maxPoint = -1, KK && (this.from = [], this.to = [], this.value = [])
+    zd.empty = new zd([], [], null, -1), zd.empty.nextLayer = zd.empty;
+    class ed {
+      finishChunk(ww) {
+        this.chunks.push(new Rd(this.from, this.to, this.value, this.maxPoint)), this.chunkPos.push(this.chunkStart), this.chunkStart = -1, this.setMaxPoint = Math.max(this.setMaxPoint, this.maxPoint), this.maxPoint = -1, ww && (this.from = [], this.to = [], this.value = [])
       }
       constructor() {
         this.chunks = [], this.chunkPos = [], this.chunkStart = -1, this.last = null, this.lastFrom = -1e9, this.lastTo = -1e9, this.from = [], this.to = [], this.value = [], this.maxPoint = -1, this.setMaxPoint = -1, this.nextLayer = null
       }
-      add(KK, wK, iK) {
-        this.addInner(KK, wK, iK) || (this.nextLayer || (this.nextLayer = new zw)).add(KK, wK, iK)
+      add(ww, dw, xw) {
+        this.addInner(ww, dw, xw) || (this.nextLayer || (this.nextLayer = new ed)).add(ww, dw, xw)
       }
-      addInner(KK, wK, iK) {
-        let pK = KK - this.lastTo || iK.startSide - this.last.endSide;
-        if (pK <= 0 && (KK - this.lastFrom || iK.startSide - this.last.startSide) < 0) throw new Error("Ranges must be added sorted by `from` position and `startSide`");
-        return !(pK < 0) && (250 == this.from.length && this.finishChunk(!0), this.chunkStart < 0 && (this.chunkStart = KK), this.from.push(KK - this.chunkStart), this.to.push(wK - this.chunkStart), this.last = iK, this.lastFrom = KK, this.lastTo = wK, this.value.push(iK), iK.point && (this.maxPoint = Math.max(this.maxPoint, wK - KK)), !0)
+      addInner(ww, dw, xw) {
+        let sw = ww - this.lastTo || xw.startSide - this.last.endSide;
+        if (sw <= 0 && (ww - this.lastFrom || xw.startSide - this.last.startSide) < 0) throw new Error("Ranges must be added sorted by `from` position and `startSide`");
+        return !(sw < 0) && (250 == this.from.length && this.finishChunk(!0), this.chunkStart < 0 && (this.chunkStart = ww), this.from.push(ww - this.chunkStart), this.to.push(dw - this.chunkStart), this.last = xw, this.lastFrom = ww, this.lastTo = dw, this.value.push(xw), xw.point && (this.maxPoint = Math.max(this.maxPoint, dw - ww)), !0)
       }
-      addChunk(KK, wK) {
-        if ((KK - this.lastTo || wK.value[0].startSide - this.last.endSide) < 0) return !1;
-        this.from.length && this.finishChunk(!0), this.setMaxPoint = Math.max(this.setMaxPoint, wK.maxPoint), this.chunks.push(wK), this.chunkPos.push(KK);
-        let iK = wK.value.length - 1;
-        return this.last = wK.value[iK], this.lastFrom = wK.from[iK] + KK, this.lastTo = wK.to[iK] + KK, !0
+      addChunk(ww, dw) {
+        if ((ww - this.lastTo || dw.value[0].startSide - this.last.endSide) < 0) return !1;
+        this.from.length && this.finishChunk(!0), this.setMaxPoint = Math.max(this.setMaxPoint, dw.maxPoint), this.chunks.push(dw), this.chunkPos.push(ww);
+        let xw = dw.value.length - 1;
+        return this.last = dw.value[xw], this.lastFrom = dw.from[xw] + ww, this.lastTo = dw.to[xw] + ww, !0
       }
       finish() {
-        return this.finishInner(yw.empty)
+        return this.finishInner(zd.empty)
       }
-      finishInner(KK) {
-        if (this.from.length && this.finishChunk(!1), 0 == this.chunks.length) return KK;
-        let wK = yw.create(this.chunkPos, this.chunks, this.nextLayer ? this.nextLayer.finishInner(KK) : KK, this.setMaxPoint);
-        return this.from = null, wK
+      finishInner(ww) {
+        if (this.from.length && this.finishChunk(!1), 0 == this.chunks.length) return ww;
+        let dw = zd.create(this.chunkPos, this.chunks, this.nextLayer ? this.nextLayer.finishInner(ww) : ww, this.setMaxPoint);
+        return this.from = null, dw
       }
     }
 
-    function Sw(KK, wK, iK) {
-      let pK = new Map;
-      for (let AK of KK)
-        for (let KK = 0; KK < AK.chunk.length; KK++) AK.chunk[KK].maxPoint <= 0 && pK.set(AK.chunk[KK], AK.chunkPos[KK]);
-      let aK = new Set;
-      for (let AK of wK)
-        for (let KK = 0; KK < AK.chunk.length; KK++) {
-          let wK = pK.get(AK.chunk[KK]);
-          null == wK || (iK ? iK.mapPos(wK) : wK) != AK.chunkPos[KK] || (null === iK || void 0 === iK ? void 0 : iK.touchesRange(wK, wK + AK.chunk[KK].length)) || aK.add(AK.chunk[KK])
+    function Gd(ww, dw, xw) {
+      let sw = new Map;
+      for (let ow of ww)
+        for (let ww = 0; ww < ow.chunk.length; ww++) ow.chunk[ww].maxPoint <= 0 && sw.set(ow.chunk[ww], ow.chunkPos[ww]);
+      let Kw = new Set;
+      for (let ow of dw)
+        for (let ww = 0; ww < ow.chunk.length; ww++) {
+          let dw = sw.get(ow.chunk[ww]);
+          null == dw || (xw ? xw.mapPos(dw) : dw) != ow.chunkPos[ww] || (null === xw || void 0 === xw ? void 0 : xw.touchesRange(dw, dw + ow.chunk[ww].length)) || Kw.add(ow.chunk[ww])
         }
-      return aK
+      return Kw
     }
-    class mw {
-      constructor(KK, wK, iK) {
-        let pK = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        this.layer = KK, this.skip = wK, this.minPoint = iK, this.rank = pK
+    class Fd {
+      constructor(ww, dw, xw) {
+        let sw = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        this.layer = ww, this.skip = dw, this.minPoint = xw, this.rank = sw
       }
       get startSide() {
         return this.value ? this.value.startSide : 0
@@ -1923,24 +1923,24 @@ export const modules = {
       get endSide() {
         return this.value ? this.value.endSide : 0
       }
-      goto(KK) {
-        let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
-        return this.chunkIndex = this.rangeIndex = 0, this.gotoInner(KK, wK, !1), this
+      goto(ww) {
+        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
+        return this.chunkIndex = this.rangeIndex = 0, this.gotoInner(ww, dw, !1), this
       }
-      gotoInner(KK, wK, iK) {
+      gotoInner(ww, dw, xw) {
         for (; this.chunkIndex < this.layer.chunk.length;) {
-          let wK = this.layer.chunk[this.chunkIndex];
-          if (!(this.skip && this.skip.has(wK) || this.layer.chunkEnd(this.chunkIndex) < KK || wK.maxPoint < this.minPoint)) break;
-          this.chunkIndex++, iK = !1
+          let dw = this.layer.chunk[this.chunkIndex];
+          if (!(this.skip && this.skip.has(dw) || this.layer.chunkEnd(this.chunkIndex) < ww || dw.maxPoint < this.minPoint)) break;
+          this.chunkIndex++, xw = !1
         }
         if (this.chunkIndex < this.layer.chunk.length) {
-          let pK = this.layer.chunk[this.chunkIndex].findIndex(KK - this.layer.chunkPos[this.chunkIndex], wK, !0);
-          (!iK || this.rangeIndex < pK) && this.setRangeIndex(pK)
+          let sw = this.layer.chunk[this.chunkIndex].findIndex(ww - this.layer.chunkPos[this.chunkIndex], dw, !0);
+          (!xw || this.rangeIndex < sw) && this.setRangeIndex(sw)
         }
         this.next()
       }
-      forward(KK, wK) {
-        (this.to - KK || this.endSide - wK) < 0 && this.gotoInner(KK, wK, !0)
+      forward(ww, dw) {
+        (this.to - ww || this.endSide - dw) < 0 && this.gotoInner(ww, dw, !0)
       }
       next() {
         for (;;) {
@@ -1948,203 +1948,203 @@ export const modules = {
             this.from = this.to = 1e9, this.value = null;
             break
           } {
-            let KK = this.layer.chunkPos[this.chunkIndex],
-              wK = this.layer.chunk[this.chunkIndex],
-              iK = KK + wK.from[this.rangeIndex];
-            if (this.from = iK, this.to = KK + wK.to[this.rangeIndex], this.value = wK.value[this.rangeIndex], this.setRangeIndex(this.rangeIndex + 1), this.minPoint < 0 || this.value.point && this.to - this.from >= this.minPoint) break
+            let ww = this.layer.chunkPos[this.chunkIndex],
+              dw = this.layer.chunk[this.chunkIndex],
+              xw = ww + dw.from[this.rangeIndex];
+            if (this.from = xw, this.to = ww + dw.to[this.rangeIndex], this.value = dw.value[this.rangeIndex], this.setRangeIndex(this.rangeIndex + 1), this.minPoint < 0 || this.value.point && this.to - this.from >= this.minPoint) break
           }
         }
       }
-      setRangeIndex(KK) {
-        if (KK == this.layer.chunk[this.chunkIndex].value.length) {
+      setRangeIndex(ww) {
+        if (ww == this.layer.chunk[this.chunkIndex].value.length) {
           if (this.chunkIndex++, this.skip)
             for (; this.chunkIndex < this.layer.chunk.length && this.skip.has(this.layer.chunk[this.chunkIndex]);) this.chunkIndex++;
           this.rangeIndex = 0
-        } else this.rangeIndex = KK
+        } else this.rangeIndex = ww
       }
       nextChunk() {
         this.chunkIndex++, this.rangeIndex = 0, this.next()
       }
-      compare(KK) {
-        return this.from - KK.from || this.startSide - KK.startSide || this.rank - KK.rank || this.to - KK.to || this.endSide - KK.endSide
+      compare(ww) {
+        return this.from - ww.from || this.startSide - ww.startSide || this.rank - ww.rank || this.to - ww.to || this.endSide - ww.endSide
       }
     }
-    class Tw {
-      constructor(KK) {
-        this.heap = KK
+    class Zd {
+      constructor(ww) {
+        this.heap = ww
       }
-      static from(KK) {
-        let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-          iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
-          pK = [];
-        for (let aK = 0; aK < KK.length; aK++)
-          for (let AK = KK[aK]; !AK.isEmpty; AK = AK.nextLayer) AK.maxPoint >= iK && pK.push(new mw(AK, wK, iK, aK));
-        return 1 == pK.length ? pK[0] : new Tw(pK)
+      static from(ww) {
+        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+          xw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1,
+          sw = [];
+        for (let Kw = 0; Kw < ww.length; Kw++)
+          for (let ow = ww[Kw]; !ow.isEmpty; ow = ow.nextLayer) ow.maxPoint >= xw && sw.push(new Fd(ow, dw, xw, Kw));
+        return 1 == sw.length ? sw[0] : new Zd(sw)
       }
       get startSide() {
         return this.value ? this.value.startSide : 0
       }
-      goto(KK) {
-        let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
-        for (let iK of this.heap) iK.goto(KK, wK);
-        for (let iK = this.heap.length >> 1; iK >= 0; iK--) Gw(this.heap, iK);
+      goto(ww) {
+        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
+        for (let xw of this.heap) xw.goto(ww, dw);
+        for (let xw = this.heap.length >> 1; xw >= 0; xw--) Xd(this.heap, xw);
         return this.next(), this
       }
-      forward(KK, wK) {
-        for (let iK of this.heap) iK.forward(KK, wK);
-        for (let iK = this.heap.length >> 1; iK >= 0; iK--) Gw(this.heap, iK);
-        (this.to - KK || this.value.endSide - wK) < 0 && this.next()
+      forward(ww, dw) {
+        for (let xw of this.heap) xw.forward(ww, dw);
+        for (let xw = this.heap.length >> 1; xw >= 0; xw--) Xd(this.heap, xw);
+        (this.to - ww || this.value.endSide - dw) < 0 && this.next()
       }
       next() {
         if (0 == this.heap.length) this.from = this.to = 1e9, this.value = null, this.rank = -1;
         else {
-          let KK = this.heap[0];
-          this.from = KK.from, this.to = KK.to, this.value = KK.value, this.rank = KK.rank, KK.value && KK.next(), Gw(this.heap, 0)
+          let ww = this.heap[0];
+          this.from = ww.from, this.to = ww.to, this.value = ww.value, this.rank = ww.rank, ww.value && ww.next(), Xd(this.heap, 0)
         }
       }
     }
 
-    function Gw(KK, wK) {
-      for (let iK = KK[wK];;) {
-        let pK = 1 + (wK << 1);
-        if (pK >= KK.length) break;
-        let aK = KK[pK];
-        if (pK + 1 < KK.length && aK.compare(KK[pK + 1]) >= 0 && (aK = KK[pK + 1], pK++), iK.compare(aK) < 0) break;
-        KK[pK] = iK, KK[wK] = aK, wK = pK
+    function Xd(ww, dw) {
+      for (let xw = ww[dw];;) {
+        let sw = 1 + (dw << 1);
+        if (sw >= ww.length) break;
+        let Kw = ww[sw];
+        if (sw + 1 < ww.length && Kw.compare(ww[sw + 1]) >= 0 && (Kw = ww[sw + 1], sw++), xw.compare(Kw) < 0) break;
+        ww[sw] = xw, ww[dw] = Kw, dw = sw
       }
     }
-    class Ew {
-      constructor(KK, wK, iK) {
-        this.minPoint = iK, this.active = [], this.activeTo = [], this.activeRank = [], this.minActive = -1, this.point = null, this.pointFrom = 0, this.pointRank = 0, this.to = -1e9, this.endSide = 0, this.openStart = -1, this.cursor = Tw.from(KK, wK, iK)
+    class Bd {
+      constructor(ww, dw, xw) {
+        this.minPoint = xw, this.active = [], this.activeTo = [], this.activeRank = [], this.minActive = -1, this.point = null, this.pointFrom = 0, this.pointRank = 0, this.to = -1e9, this.endSide = 0, this.openStart = -1, this.cursor = Zd.from(ww, dw, xw)
       }
-      goto(KK) {
-        let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
-        return this.cursor.goto(KK, wK), this.active.length = this.activeTo.length = this.activeRank.length = 0, this.minActive = -1, this.to = KK, this.endSide = wK, this.openStart = -1, this.next(), this
+      goto(ww) {
+        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : -1e9;
+        return this.cursor.goto(ww, dw), this.active.length = this.activeTo.length = this.activeRank.length = 0, this.minActive = -1, this.to = ww, this.endSide = dw, this.openStart = -1, this.next(), this
       }
-      forward(KK, wK) {
-        for (; this.minActive > -1 && (this.activeTo[this.minActive] - KK || this.active[this.minActive].endSide - wK) < 0;) this.removeActive(this.minActive);
-        this.cursor.forward(KK, wK)
+      forward(ww, dw) {
+        for (; this.minActive > -1 && (this.activeTo[this.minActive] - ww || this.active[this.minActive].endSide - dw) < 0;) this.removeActive(this.minActive);
+        this.cursor.forward(ww, dw)
       }
-      removeActive(KK) {
-        nw(this.active, KK), nw(this.activeTo, KK), nw(this.activeRank, KK), this.minActive = Ki(this.active, this.activeTo)
+      removeActive(ww) {
+        wx(this.active, ww), wx(this.activeTo, ww), wx(this.activeRank, ww), this.minActive = xx(this.active, this.activeTo)
       }
-      addActive(KK) {
-        let wK = 0,
+      addActive(ww) {
+        let dw = 0,
           {
-            value: iK,
-            to: pK,
-            rank: aK
+            value: xw,
+            to: sw,
+            rank: Kw
           } = this.cursor;
-        for (; wK < this.activeRank.length && (aK - this.activeRank[wK] || pK - this.activeTo[wK]) > 0;) wK++;
-        Bw(this.active, wK, iK), Bw(this.activeTo, wK, pK), Bw(this.activeRank, wK, aK), KK && Bw(KK, wK, this.cursor.from), this.minActive = Ki(this.active, this.activeTo)
+        for (; dw < this.activeRank.length && (Kw - this.activeRank[dw] || sw - this.activeTo[dw]) > 0;) dw++;
+        dx(this.active, dw, xw), dx(this.activeTo, dw, sw), dx(this.activeRank, dw, Kw), ww && dx(ww, dw, this.cursor.from), this.minActive = xx(this.active, this.activeTo)
       }
       next() {
-        let KK = this.to,
-          wK = this.point;
+        let ww = this.to,
+          dw = this.point;
         this.point = null;
-        let iK = this.openStart < 0 ? [] : null;
+        let xw = this.openStart < 0 ? [] : null;
         for (;;) {
-          let pK = this.minActive;
-          if (pK > -1 && (this.activeTo[pK] - this.cursor.from || this.active[pK].endSide - this.cursor.startSide) < 0) {
-            if (this.activeTo[pK] > KK) {
-              this.to = this.activeTo[pK], this.endSide = this.active[pK].endSide;
+          let sw = this.minActive;
+          if (sw > -1 && (this.activeTo[sw] - this.cursor.from || this.active[sw].endSide - this.cursor.startSide) < 0) {
+            if (this.activeTo[sw] > ww) {
+              this.to = this.activeTo[sw], this.endSide = this.active[sw].endSide;
               break
             }
-            this.removeActive(pK), iK && nw(iK, pK)
+            this.removeActive(sw), xw && wx(xw, sw)
           } else {
             if (!this.cursor.value) {
               this.to = this.endSide = 1e9;
               break
             }
-            if (this.cursor.from > KK) {
+            if (this.cursor.from > ww) {
               this.to = this.cursor.from, this.endSide = this.cursor.startSide;
               break
             } {
-              let KK = this.cursor.value;
-              if (KK.point) {
-                if (!(wK && this.cursor.to == this.to && this.cursor.from < this.cursor.to)) {
-                  this.point = KK, this.pointFrom = this.cursor.from, this.pointRank = this.cursor.rank, this.to = this.cursor.to, this.endSide = KK.endSide, this.cursor.next(), this.forward(this.to, this.endSide);
+              let ww = this.cursor.value;
+              if (ww.point) {
+                if (!(dw && this.cursor.to == this.to && this.cursor.from < this.cursor.to)) {
+                  this.point = ww, this.pointFrom = this.cursor.from, this.pointRank = this.cursor.rank, this.to = this.cursor.to, this.endSide = ww.endSide, this.cursor.next(), this.forward(this.to, this.endSide);
                   break
                 }
                 this.cursor.next()
-              } else this.addActive(iK), this.cursor.next()
+              } else this.addActive(xw), this.cursor.next()
             }
           }
         }
-        if (iK) {
+        if (xw) {
           this.openStart = 0;
-          for (let wK = iK.length - 1; wK >= 0 && iK[wK] < KK; wK--) this.openStart++
+          for (let dw = xw.length - 1; dw >= 0 && xw[dw] < ww; dw--) this.openStart++
         }
       }
-      activeForPoint(KK) {
+      activeForPoint(ww) {
         if (!this.active.length) return this.active;
-        let wK = [];
-        for (let iK = this.active.length - 1; iK >= 0 && !(this.activeRank[iK] < this.pointRank); iK--)(this.activeTo[iK] > KK || this.activeTo[iK] == KK && this.active[iK].endSide >= this.point.endSide) && wK.push(this.active[iK]);
-        return wK.reverse()
+        let dw = [];
+        for (let xw = this.active.length - 1; xw >= 0 && !(this.activeRank[xw] < this.pointRank); xw--)(this.activeTo[xw] > ww || this.activeTo[xw] == ww && this.active[xw].endSide >= this.point.endSide) && dw.push(this.active[xw]);
+        return dw.reverse()
       }
-      openEnd(KK) {
-        let wK = 0;
-        for (let iK = this.activeTo.length - 1; iK >= 0 && this.activeTo[iK] > KK; iK--) wK++;
-        return wK
-      }
-    }
-
-    function kw(KK, wK, iK, pK, aK, AK) {
-      KK.goto(wK), iK.goto(pK);
-      let XK = pK + aK,
-        VK = pK,
-        rK = pK - wK,
-        QK = !!AK.boundChange;
-      for (let WK = !1;;) {
-        let wK = KK.to + rK - iK.to,
-          pK = wK || KK.endSide - iK.endSide,
-          aK = pK < 0 ? KK.to + rK : iK.to,
-          UK = Math.min(aK, XK);
-        if (KK.point || iK.point ? (KK.point && iK.point && ow(KK.point, iK.point) && lw(KK.activeForPoint(KK.to), iK.activeForPoint(iK.to)) || AK.comparePoint(VK, UK, KK.point, iK.point), WK = !1) : (WK && AK.boundChange(VK), UK > VK && !lw(KK.active, iK.active) && AK.compareRange(VK, UK, KK.active, iK.active), QK && UK < XK && (wK || KK.openEnd(aK) != iK.openEnd(aK)) && (WK = !0)), aK > XK) break;
-        VK = aK, pK <= 0 && KK.next(), pK >= 0 && iK.next()
+      openEnd(ww) {
+        let dw = 0;
+        for (let xw = this.activeTo.length - 1; xw >= 0 && this.activeTo[xw] > ww; xw--) dw++;
+        return dw
       }
     }
 
-    function lw(KK, wK) {
-      if (KK.length != wK.length) return !1;
-      for (let iK = 0; iK < KK.length; iK++)
-        if (KK[iK] != wK[iK] && !ow(KK[iK], wK[iK])) return !1;
+    function Ld(ww, dw, xw, sw, Kw, ow) {
+      ww.goto(dw), xw.goto(sw);
+      let vw = sw + Kw,
+        Ow = sw,
+        Ww = sw - dw,
+        Sw = !!ow.boundChange;
+      for (let Cw = !1;;) {
+        let dw = ww.to + Ww - xw.to,
+          sw = dw || ww.endSide - xw.endSide,
+          Kw = sw < 0 ? ww.to + Ww : xw.to,
+          Hw = Math.min(Kw, vw);
+        if (ww.point || xw.point ? (ww.point && xw.point && ld(ww.point, xw.point) && gd(ww.activeForPoint(ww.to), xw.activeForPoint(xw.to)) || ow.comparePoint(Ow, Hw, ww.point, xw.point), Cw = !1) : (Cw && ow.boundChange(Ow), Hw > Ow && !gd(ww.active, xw.active) && ow.compareRange(Ow, Hw, ww.active, xw.active), Sw && Hw < vw && (dw || ww.openEnd(Kw) != xw.openEnd(Kw)) && (Cw = !0)), Kw > vw) break;
+        Ow = Kw, sw <= 0 && ww.next(), sw >= 0 && xw.next()
+      }
+    }
+
+    function gd(ww, dw) {
+      if (ww.length != dw.length) return !1;
+      for (let xw = 0; xw < ww.length; xw++)
+        if (ww[xw] != dw[xw] && !ld(ww[xw], dw[xw])) return !1;
       return !0
     }
 
-    function nw(KK, wK) {
-      for (let iK = wK, pK = KK.length - 1; iK < pK; iK++) KK[iK] = KK[iK + 1];
-      KK.pop()
+    function wx(ww, dw) {
+      for (let xw = dw, sw = ww.length - 1; xw < sw; xw++) ww[xw] = ww[xw + 1];
+      ww.pop()
     }
 
-    function Bw(KK, wK, iK) {
-      for (let pK = KK.length - 1; pK >= wK; pK--) KK[pK + 1] = KK[pK];
-      KK[wK] = iK
+    function dx(ww, dw, xw) {
+      for (let sw = ww.length - 1; sw >= dw; sw--) ww[sw + 1] = ww[sw];
+      ww[dw] = xw
     }
 
-    function Ki(KK, wK) {
-      let iK = -1,
-        pK = 1e9;
-      for (let aK = 0; aK < wK.length; aK++)(wK[aK] - pK || KK[aK].endSide - KK[iK].endSide) < 0 && (iK = aK, pK = wK[aK]);
-      return iK
+    function xx(ww, dw) {
+      let xw = -1,
+        sw = 1e9;
+      for (let Kw = 0; Kw < dw.length; Kw++)(dw[Kw] - sw || ww[Kw].endSide - ww[xw].endSide) < 0 && (xw = Kw, sw = dw[Kw]);
+      return xw
     }
 
-    function wi(KK, wK) {
-      let iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : KK.length,
-        pK = 0;
-      for (let aK = 0; aK < iK && aK < KK.length;) 9 == KK.charCodeAt(aK) ? (pK += wK - pK % wK, aK++) : (pK++, aK = HK(KK, aK));
-      return pK
+    function sx(ww, dw) {
+      let xw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : ww.length,
+        sw = 0;
+      for (let Kw = 0; Kw < xw && Kw < ww.length;) 9 == ww.charCodeAt(Kw) ? (sw += dw - sw % dw, Kw++) : (sw++, Kw = fw(ww, Kw));
+      return sw
     }
 
-    function ii(KK, wK, iK, pK) {
-      for (let aK = 0, AK = 0;;) {
-        if (AK >= wK) return aK;
-        if (aK == KK.length) break;
-        AK += 9 == KK.charCodeAt(aK) ? iK - AK % iK : 1, aK = HK(KK, aK)
+    function Kx(ww, dw, xw, sw) {
+      for (let Kw = 0, ow = 0;;) {
+        if (ow >= dw) return Kw;
+        if (Kw == ww.length) break;
+        ow += 9 == ww.charCodeAt(Kw) ? xw - ow % xw : 1, Kw = fw(ww, Kw)
       }
-      return !0 === pK ? -1 : KK.length
+      return !0 === sw ? -1 : ww.length
     }
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

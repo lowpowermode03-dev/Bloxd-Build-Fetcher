@@ -1,673 +1,673 @@
 export const id = 169;
 export const ids = [169];
 export const modules = {
-    10367: (KK, wK, iK) => {
-      iK.d(wK, {
-        d: () => dK,
-        f: () => QK,
-        i: () => vK,
-        m: () => hK,
-        n: () => ZK,
-        o: () => cK,
-        r: () => UK,
-        t: () => rK,
-        v: () => tK,
-        x: () => DK
+    10197: (ww, dw, xw) => {
+      xw.d(dw, {
+        b: () => hw,
+        d: () => Sw,
+        f: () => bw,
+        g: () => Jw,
+        h: () => kw,
+        k: () => Mw,
+        m: () => Hw,
+        n: () => Ww,
+        r: () => Yw,
+        s: () => iw
       });
-      var pK = iK(10318),
-        aK = iK(10370);
-      const AK = {
+      var sw = xw(10151),
+        Kw = xw(10199);
+      const ow = {
           sendMessage: 1,
           broadcastMessage: 0,
           sendFlyingMiddleMessage: 1,
           sendTopRightHelper: 2
         },
-        XK = new Set(["giveItem", "applyEffect"]);
+        vw = new Set(["giveItem", "applyEffect"]);
 
-      function VK(KK) {
-        return KK.toLowerCase().replace(/\s+/g, " ").replace(/[\s.!]+$/, "").trim()
+      function Ow(ww) {
+        return ww.toLowerCase().replace(/\s+/g, " ").replace(/[\s.!]+$/, "").trim()
       }
 
-      function rK(KK, wK) {
-        const iK = [];
-        let pK = 0,
-          aK = null,
-          AK = wK;
-        for (let XK = wK; XK < KK.length; XK++) {
-          const wK = KK[XK];
-          if (null !== aK) "\\" === wK ? XK++ : wK === aK && (aK = null);
-          else if ('"' === wK || "'" === wK || "`" === wK) aK = wK;
-          else if ("([{".includes(wK)) pK++;
-          else if (")]}".includes(wK)) {
-            if (0 === pK) return iK.push(KK.slice(AK, XK).trim()), iK;
-            pK--
-          } else "," === wK && 0 === pK && (iK.push(KK.slice(AK, XK).trim()), AK = XK + 1)
+      function Ww(ww, dw) {
+        const xw = [];
+        let sw = 0,
+          Kw = null,
+          ow = dw;
+        for (let vw = dw; vw < ww.length; vw++) {
+          const dw = ww[vw];
+          if (null !== Kw) "\\" === dw ? vw++ : dw === Kw && (Kw = null);
+          else if ('"' === dw || "'" === dw || "`" === dw) Kw = dw;
+          else if ("([{".includes(dw)) sw++;
+          else if (")]}".includes(dw)) {
+            if (0 === sw) return xw.push(ww.slice(ow, vw).trim()), xw;
+            sw--
+          } else "," === dw && 0 === sw && (xw.push(ww.slice(ow, vw).trim()), ow = vw + 1)
         }
         return null
       }
 
-      function QK(KK, wK) {
-        var iK, pK, aK, AK;
-        const XK = null !== (iK = null !== (pK = null === (aK = /^\[\s*(.*?)\s*\]$/.exec(null !== KK && void 0 !== KK ? KK : "")) || void 0 === aK ? void 0 : aK[1]) && void 0 !== pK ? pK : KK) && void 0 !== iK ? iK : "",
-          VK = /^(["'`])((?:(?!\1)[^\\$]|\\.)*)\1$/.exec(XK);
-        return null !== VK ? VK[2] : null !== (AK = wK.get(XK)) && void 0 !== AK ? AK : null
+      function Sw(ww, dw) {
+        var xw, sw, Kw, ow;
+        const vw = null !== (xw = null !== (sw = null === (Kw = /^\[\s*(.*?)\s*\]$/.exec(null !== ww && void 0 !== ww ? ww : "")) || void 0 === Kw ? void 0 : Kw[1]) && void 0 !== sw ? sw : ww) && void 0 !== xw ? xw : "",
+          Ow = /^(["'`])((?:(?!\1)[^\\$]|\\.)*)\1$/.exec(vw);
+        return null !== Ow ? Ow[2] : null !== (ow = dw.get(vw)) && void 0 !== ow ? ow : null
       }
 
-      function WK(KK) {
-        const wK = /\bapi\.\w+\s*\(/.exec(KK);
-        return null === wK ? null : rK(KK, wK.index + wK[0].length)
+      function Cw(ww) {
+        const dw = /\bapi\.\w+\s*\(/.exec(ww);
+        return null === dw ? null : Ww(ww, dw.index + dw[0].length)
       }
 
-      function UK(KK, wK, iK, pK) {
-        var aK, AK;
-        const XK = null === (aK = WK(wK)) || void 0 === aK ? void 0 : aK[0];
-        if (void 0 === KK || void 0 === XK) return !1;
-        if (KK.replace(/\s+/g, "") === XK.replace(/\s+/g, "")) return !0;
-        const VK = null === (AK = pK.callbacks.find((KK => {
+      function Hw(ww, dw, xw, sw) {
+        var Kw, ow;
+        const vw = null === (Kw = Cw(dw)) || void 0 === Kw ? void 0 : Kw[0];
+        if (void 0 === ww || void 0 === vw) return !1;
+        if (ww.replace(/\s+/g, "") === vw.replace(/\s+/g, "")) return !0;
+        const Ow = null === (ow = sw.callbacks.find((ww => {
             let {
-              name: wK
-            } = KK;
-            return wK === iK
-          }))) || void 0 === AK ? void 0 : AK.params,
-          rK = (null !== VK && void 0 !== VK ? VK : []).filter((KK => null !== KK && /player|id$|^p$/i.test(KK)));
-        return void 0 !== VK && 1 === rK.length
+              name: dw
+            } = ww;
+            return dw === xw
+          }))) || void 0 === ow ? void 0 : ow.params,
+          Ww = (null !== Ow && void 0 !== Ow ? Ow : []).filter((ww => null !== ww && /player|id$|^p$/i.test(ww)));
+        return void 0 !== Ow && 1 === Ww.length
       }
 
-      function vK(KK, wK, iK) {
-        let WK = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        if (null === KK || null === wK || null === iK || void 0 === iK || KK.length > pK.t || /\breplace\b/i.test(wK)) return null;
-        const vK = new Set(iK.callbacks.map((KK => {
+      function bw(ww, dw, xw) {
+        let Cw = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        if (null === ww || null === dw || null === xw || void 0 === xw || ww.length > sw.t || /\breplace\b/i.test(dw)) return null;
+        const bw = new Set(xw.callbacks.map((ww => {
             let {
-              name: wK
-            } = KK;
-            return wK
+              name: dw
+            } = ww;
+            return dw
           }))),
-          sK = [...wK.matchAll(aK.g)].map((KK => {
-            let [wK] = KK;
-            return wK
-          })).filter((KK => vK.has(KK)));
-        if (1 !== new Set(sK).size) return null;
-        const jK = sK[0],
-          tK = xK(iK.constants);
-        for (const pK of KK.matchAll(/\bapi\.(\w+)\s*\(/g)) {
-          var RK;
-          const wK = pK[1],
-            vK = rK(KK, pK.index + pK[0].length);
-          if (null === vK) continue;
-          const sK = Object.hasOwn(AK, wK) ? AK[wK] : void 0;
-          if (void 0 !== sK) {
-            var cK;
-            const KK = QK(vK[sK], tK),
-              pK = null === KK ? void 0 : (null !== (cK = iK.messages) && void 0 !== cK ? cK : []).find((iK => {
-                var pK;
-                const AK = void 0 === iK.line || null === (pK = /\bapi\.(\w+)/.exec(iK.line)) || void 0 === pK ? void 0 : pK[1];
-                return (0, aK.i)(iK.where) === jK && !iK.text.includes("\u2026") && VK(iK.text) === VK(KK) && (void 0 === AK || AK === wK)
+          mw = [...dw.matchAll(Kw.f)].map((ww => {
+            let [dw] = ww;
+            return dw
+          })).filter((ww => bw.has(ww)));
+        if (1 !== new Set(mw).size) return null;
+        const Dw = mw[0],
+          Yw = Qw(xw.constants);
+        for (const sw of ww.matchAll(/\bapi\.(\w+)\s*\(/g)) {
+          var tw;
+          const dw = sw[1],
+            bw = Ww(ww, sw.index + sw[0].length);
+          if (null === bw) continue;
+          const mw = Object.hasOwn(ow, dw) ? ow[dw] : void 0;
+          if (void 0 !== mw) {
+            var Mw;
+            const ww = Sw(bw[mw], Yw),
+              sw = null === ww ? void 0 : (null !== (Mw = xw.messages) && void 0 !== Mw ? Mw : []).find((xw => {
+                var sw;
+                const ow = void 0 === xw.line || null === (sw = /\bapi\.(\w+)/.exec(xw.line)) || void 0 === sw ? void 0 : sw[1];
+                return (0, Kw.j)(xw.where) === Dw && !xw.text.includes("\u2026") && Ow(xw.text) === Ow(ww) && (void 0 === ow || ow === dw)
               }));
-            var PK;
-            if (void 0 !== pK) return {
-              where: pK.where,
-              line: null !== (PK = pK.line) && void 0 !== PK ? PK : null,
-              text: pK.text
+            var nw;
+            if (void 0 !== sw) return {
+              where: sw.where,
+              line: null !== (nw = sw.line) && void 0 !== nw ? nw : null,
+              text: sw.text
             };
             continue
           }
-          if (!XK.has(wK)) continue;
-          const qK = vK.flatMap((KK => {
-              const wK = QK(KK, tK);
-              return null === wK ? [] : [wK]
+          if (!vw.has(dw)) continue;
+          const Nw = bw.flatMap((ww => {
+              const dw = Sw(ww, Yw);
+              return null === dw ? [] : [dw]
             })),
-            gK = 0 === qK.length ? void 0 : (null !== (RK = iK.calls) && void 0 !== RK ? RK : []).find((KK => KK.name === wK && (0, aK.i)(KK.where) === jK && KK.strings.join("\n") === qK.join("\n") && (void 0 === KK.line || UK(vK[0], KK.line, jK, iK)) && (WK || void 0 === KK.line || YK(vK, KK.line, tK, !0))));
-          var uK;
-          if (void 0 !== gK) return {
-            where: gK.where,
-            line: null !== (uK = gK.line) && void 0 !== uK ? uK : null,
-            text: gK.strings.join(", ")
+            Pw = 0 === Nw.length ? void 0 : (null !== (tw = xw.calls) && void 0 !== tw ? tw : []).find((ww => ww.name === dw && (0, Kw.j)(ww.where) === Dw && ww.strings.join("\n") === Nw.join("\n") && (void 0 === ww.line || Hw(bw[0], ww.line, Dw, xw)) && (Cw || void 0 === ww.line || Iw(bw, ww.line, Yw, !0))));
+          var Vw;
+          if (void 0 !== Pw) return {
+            where: Pw.where,
+            line: null !== (Vw = Pw.line) && void 0 !== Vw ? Vw : null,
+            text: Pw.strings.join(", ")
           }
         }
         return null
       }
-      const sK = /^\s*api\.\w+\s*\(/,
-        jK = /^(?:\}\s*)?(?:if|else|for|while|do)\b/;
+      const mw = /^\s*api\.\w+\s*\(/,
+        Dw = /^(?:\}\s*)?(?:if|else|for|while|do)\b/;
 
-      function tK(KK, wK, iK) {
-        if (null === KK || KK.length > pK.t) return null;
-        const aK = KK.split("\n"),
-          AK = [],
-          XK = [];
-        let VK = "";
-        for (const pK of aK) {
-          const KK = RK(pK) && !PK(VK) ? vK(pK, wK, iK) : null;
-          null !== KK && uK(pK, KK, iK) ? AK.push({
-            line: pK.trim(),
-            done: KK
-          }) : XK.push(pK), "" === pK.trim() || /^\s*\/\//.test(pK) || (VK = pK)
+      function Yw(ww, dw, xw) {
+        if (null === ww || ww.length > sw.t) return null;
+        const Kw = ww.split("\n"),
+          ow = [],
+          vw = [];
+        let Ow = "";
+        for (const sw of Kw) {
+          const ww = tw(sw) && !nw(Ow) ? bw(sw, dw, xw) : null;
+          null !== ww && Vw(sw, ww, xw) ? ow.push({
+            line: sw.trim(),
+            done: ww
+          }) : vw.push(sw), "" === sw.trim() || /^\s*\/\//.test(sw) || (Ow = sw)
         }
-        const rK = XK.join("\n").trim(),
-          QK = rK.replace(/\/\/.*$/gm, "").replace(/(^|[\n;{}])\s*(?:(?:async\s+)?function\s*[\w$]*\s*\([^()]*\)|[\w$.]+\s*=\s*(?:async\s+)?(?:function\s*[\w$]*\s*\([^()]*\)|\([^()]*\)\s*=>|[\w$]+\s*=>))/g, "$1").replace(/\b(?:if|while|for)\s*\((?:[^()]|\([^()]*\))*\)/g, "").replace(/\belse\b/g, ""),
-          WK = /[\w$\]]\s*\(|[^=!<>]=(?!=)|\+\+|--/.test(QK);
-        return 0 !== AK.length && WK ? {
-          code: rK,
-          leftOut: AK
+        const Ww = vw.join("\n").trim(),
+          Sw = Ww.replace(/\/\/.*$/gm, "").replace(/(^|[\n;{}])\s*(?:(?:async\s+)?function\s*[\w$]*\s*\([^()]*\)|[\w$.]+\s*=\s*(?:async\s+)?(?:function\s*[\w$]*\s*\([^()]*\)|\([^()]*\)\s*=>|[\w$]+\s*=>))/g, "$1").replace(/\b(?:if|while|for)\s*\((?:[^()]|\([^()]*\))*\)/g, "").replace(/\belse\b/g, ""),
+          Cw = /[\w$\]]\s*\(|[^=!<>]=(?!=)|\+\+|--/.test(Sw);
+        return 0 !== ow.length && Cw ? {
+          code: Ww,
+          leftOut: ow
         } : null
       }
 
-      function RK(KK) {
-        const wK = sK.exec(KK);
-        if (null === wK) return !1;
-        const iK = cK(KK, wK[0].length);
-        return null !== iK && /^\s*;?\s*(?:\/\/.*)?$/.test(KK.slice(iK + 1))
+      function tw(ww) {
+        const dw = mw.exec(ww);
+        if (null === dw) return !1;
+        const xw = Mw(ww, dw[0].length);
+        return null !== xw && /^\s*;?\s*(?:\/\/.*)?$/.test(ww.slice(xw + 1))
       }
 
-      function cK(KK, wK) {
-        let iK = 0,
-          pK = null;
-        for (let aK = wK; aK < KK.length; aK++) {
-          const wK = KK[aK];
-          if (null !== pK) "\\" === wK ? aK++ : wK === pK && (pK = null);
-          else if ('"' === wK || "'" === wK || "`" === wK) pK = wK;
-          else if ("([{".includes(wK)) iK++;
-          else if (")]}".includes(wK)) {
-            if (0 === iK) return aK;
-            iK--
+      function Mw(ww, dw) {
+        let xw = 0,
+          sw = null;
+        for (let Kw = dw; Kw < ww.length; Kw++) {
+          const dw = ww[Kw];
+          if (null !== sw) "\\" === dw ? Kw++ : dw === sw && (sw = null);
+          else if ('"' === dw || "'" === dw || "`" === dw) sw = dw;
+          else if ("([{".includes(dw)) xw++;
+          else if (")]}".includes(dw)) {
+            if (0 === xw) return Kw;
+            xw--
           }
         }
         return null
       }
 
-      function PK(KK) {
-        const wK = KK.replace(/\/\/.*$/, "").trim();
-        return jK.test(wK) && !/[{;]$/.test(wK)
+      function nw(ww) {
+        const dw = ww.replace(/\/\/.*$/, "").trim();
+        return Dw.test(dw) && !/[{;]$/.test(dw)
       }
 
-      function uK(KK, wK, iK) {
-        var pK, aK;
-        if (!XK.has(null !== (pK = fK(KK)) && void 0 !== pK ? pK : "") || null === wK.line) return !0;
-        const AK = WK(KK),
-          VK = xK(null !== (aK = null === iK || void 0 === iK ? void 0 : iK.constants) && void 0 !== aK ? aK : []);
-        return null !== AK && YK(AK, wK.line, VK)
+      function Vw(ww, dw, xw) {
+        var sw, Kw;
+        if (!vw.has(null !== (sw = qw(ww)) && void 0 !== sw ? sw : "") || null === dw.line) return !0;
+        const ow = Cw(ww),
+          Ow = Qw(null !== (Kw = null === xw || void 0 === xw ? void 0 : xw.constants) && void 0 !== Kw ? Kw : []);
+        return null !== ow && Iw(ow, dw.line, Ow)
       }
 
-      function YK(KK, wK, iK) {
-        var pK, aK;
-        let AK = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        const XK = WK(wK);
-        if (null === XK) return !1;
-        const VK = null !== (pK = qK[null !== (aK = fK(wK)) && void 0 !== aK ? aK : ""]) && void 0 !== pK ? pK : [],
-          rK = KK => {
-            var wK;
-            return null !== (wK = QK(KK, iK)) && void 0 !== wK ? wK : KK.replace(/\s+/g, "").replace(/'/g, '"')
+      function Iw(ww, dw, xw) {
+        var sw, Kw;
+        let ow = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        const vw = Cw(dw);
+        if (null === vw) return !1;
+        const Ow = null !== (sw = Nw[null !== (Kw = qw(dw)) && void 0 !== Kw ? Kw : ""]) && void 0 !== sw ? sw : [],
+          Ww = ww => {
+            var dw;
+            return null !== (dw = Sw(ww, xw)) && void 0 !== dw ? dw : ww.replace(/\s+/g, "").replace(/'/g, '"')
           };
-        for (let WK = 1; WK < Math.max(KK.length, XK.length); WK++) {
-          var UK, vK;
-          const wK = null !== (UK = KK[WK]) && void 0 !== UK ? UK : VK[WK],
-            pK = null !== (vK = XK[WK]) && void 0 !== vK ? vK : VK[WK];
-          if (void 0 === wK || void 0 === pK) return !1;
-          if ((!AK || null === QK(wK, iK)) && rK(wK) !== rK(pK)) return !1
+        for (let Cw = 1; Cw < Math.max(ww.length, vw.length); Cw++) {
+          var Hw, bw;
+          const dw = null !== (Hw = ww[Cw]) && void 0 !== Hw ? Hw : Ow[Cw],
+            sw = null !== (bw = vw[Cw]) && void 0 !== bw ? bw : Ow[Cw];
+          if (void 0 === dw || void 0 === sw) return !1;
+          if ((!ow || null === Sw(dw, xw)) && Ww(dw) !== Ww(sw)) return !1
         }
         return !0
       }
-      const qK = {
+      const Nw = {
           giveItem: [void 0, void 0, "1"]
         },
-        gK = {
+        Pw = {
           giveItem: 1,
           applyEffect: 1
         },
-        IK = /\bjoin|\bnew players?\b|\bstarter\b|\bspawn|\bstart with\b|\bat the start\b(?!\s+of\b)/i,
-        LK = /`([^`\n]+)`/g,
-        HK = 1e3;
+        yw = /\bjoin|\bnew players?\b|\bstarter\b|\bspawn|\bstart with\b|\bat the start\b(?!\s+of\b)/i,
+        Ew = /`([^`\n]+)`/g,
+        fw = 1e3;
 
-      function hK(KK, wK) {
-        if (null === wK || void 0 === wK || KK.length > HK || !KK.includes("api.")) return null;
-        const iK = new Set([...KK.matchAll(aK.g)].map((KK => {
-          let [wK] = KK;
-          return wK
+      function Jw(ww, dw) {
+        if (null === dw || void 0 === dw || ww.length > fw || !ww.includes("api.")) return null;
+        const xw = new Set([...ww.matchAll(Kw.f)].map((ww => {
+          let [dw] = ww;
+          return dw
         })));
-        if (iK.size > 1 || 0 === iK.size && !IK.test(KK)) return null;
-        const pK = 1 === iK.size ? [...iK][0] : "onPlayerJoin",
-          AK = xK(wK.constants);
-        for (const [, WK] of KK.matchAll(LK))
-          for (const KK of WK.matchAll(/\bapi\.(\w+)\s*\(/g)) {
-            var XK;
-            const iK = KK[1],
-              UK = Object.hasOwn(gK, iK) ? gK[iK] : void 0,
-              vK = void 0 === UK ? null : rK(WK, KK.index + KK[0].length),
-              sK = null === vK || void 0 === UK ? null : QK(vK[UK], AK);
-            if (null === sK) continue;
-            const jK = (null !== (XK = wK.calls) && void 0 !== XK ? XK : []).find((KK => {
-              var wK;
-              return KK.name === iK && (0, aK.i)(KK.where) === pK && (null === (wK = KK.strings[0]) || void 0 === wK ? void 0 : wK.trim().toLowerCase()) === sK.trim().toLowerCase()
+        if (xw.size > 1 || 0 === xw.size && !yw.test(ww)) return null;
+        const sw = 1 === xw.size ? [...xw][0] : "onPlayerJoin",
+          ow = Qw(dw.constants);
+        for (const [, Cw] of ww.matchAll(Ew))
+          for (const ww of Cw.matchAll(/\bapi\.(\w+)\s*\(/g)) {
+            var vw;
+            const xw = ww[1],
+              Hw = Object.hasOwn(Pw, xw) ? Pw[xw] : void 0,
+              bw = void 0 === Hw ? null : Ww(Cw, ww.index + ww[0].length),
+              mw = null === bw || void 0 === Hw ? null : Sw(bw[Hw], ow);
+            if (null === mw) continue;
+            const Dw = (null !== (vw = dw.calls) && void 0 !== vw ? vw : []).find((ww => {
+              var dw;
+              return ww.name === xw && (0, Kw.j)(ww.where) === sw && (null === (dw = ww.strings[0]) || void 0 === dw ? void 0 : dw.trim().toLowerCase()) === mw.trim().toLowerCase()
             }));
-            var VK;
-            if (void 0 !== jK) return {
-              where: jK.where,
-              line: null !== (VK = jK.line) && void 0 !== VK ? VK : null,
-              text: jK.strings[0]
+            var Ow;
+            if (void 0 !== Dw) return {
+              where: Dw.where,
+              line: null !== (Ow = Dw.line) && void 0 !== Ow ? Ow : null,
+              text: Dw.strings[0]
             }
           }
         return null
       }
-      const NK = 4,
-        bK = 2,
-        CK = 50;
+      const pw = 4,
+        Tw = 2,
+        Uw = 50;
 
-      function DK(KK) {
-        var wK, iK;
-        if (null === KK || void 0 === KK) return null;
-        const pK = (null !== (wK = KK.calls) && void 0 !== wK ? wK : []).flatMap((KK => {
+      function iw(ww) {
+        var dw, xw;
+        if (null === ww || void 0 === ww) return null;
+        const sw = (null !== (dw = ww.calls) && void 0 !== dw ? dw : []).flatMap((ww => {
             let {
-              name: wK,
-              strings: iK,
-              where: pK
-            } = KK;
-            return "onPlayerJoin" !== (0, aK.i)(pK) || void 0 === iK[0] ? [] : "giveItem" === wK ? [iK[0]] : "applyEffect" === wK ? [`the ${iK[0]} effect`] : []
+              name: dw,
+              strings: xw,
+              where: sw
+            } = ww;
+            return "onPlayerJoin" !== (0, Kw.j)(sw) || void 0 === xw[0] ? [] : "giveItem" === dw ? [xw[0]] : "applyEffect" === dw ? [`the ${xw[0]} effect`] : []
           })),
-          AK = (null !== (iK = KK.messages) && void 0 !== iK ? iK : []).filter((KK => {
+          ow = (null !== (xw = ww.messages) && void 0 !== xw ? xw : []).filter((ww => {
             let {
-              where: wK
-            } = KK;
-            return "onPlayerJoin" === (0, aK.i)(wK)
-          })).slice(0, bK).map((KK => {
+              where: dw
+            } = ww;
+            return "onPlayerJoin" === (0, Kw.j)(dw)
+          })).slice(0, Tw).map((ww => {
             let {
-              text: wK
-            } = KK;
-            return JSON.stringify(wK.length > CK ? `${wK.slice(0,CK-1).trimEnd()}\u2026` : wK)
+              text: dw
+            } = ww;
+            return JSON.stringify(dw.length > Uw ? `${dw.slice(0,Uw-1).trimEnd()}\u2026` : dw)
           })),
-          XK = [...new Set(pK)].slice(0, NK),
-          VK = [...0 === XK.length ? [] : [`gives ${JK(XK)}`], ...0 === AK.length ? [] : [`says ${JK(AK)}`]];
-        return 0 === VK.length ? null : VK.join(", and ")
+          vw = [...new Set(sw)].slice(0, pw),
+          Ow = [...0 === vw.length ? [] : [`gives ${aw(vw)}`], ...0 === ow.length ? [] : [`says ${aw(ow)}`]];
+        return 0 === Ow.length ? null : Ow.join(", and ")
       }
 
-      function JK(KK) {
-        var wK;
-        return KK.length <= 1 ? null !== (wK = KK[0]) && void 0 !== wK ? wK : "" : `${KK.slice(0,-1).join(", ")} and ${KK[KK.length-1]}`
+      function aw(ww) {
+        var dw;
+        return ww.length <= 1 ? null !== (dw = ww[0]) && void 0 !== dw ? dw : "" : `${ww.slice(0,-1).join(", ")} and ${ww[ww.length-1]}`
       }
-      const MK = new Set("a an the to and or of in on at for is are be been you your youre u ur it its this that these with now just get gets got all so do does if then here there will can from by as i we our my me lol now let lets go up out into more very really".split(" "));
+      const Aw = new Set("a an the to and or of in on at for is are be been you your youre u ur it its this that these with now just get gets got all so do does if then here there will can from by as i we our my me lol now let lets go up out into more very really".split(" "));
 
-      function OK(KK) {
-        return new Set(KK.toLowerCase().replace(/'/g, "").replace(/([+-])(\d)/g, " $1$2").split(/(?:[^a-z\d+-]|[+-](?!\d))+/).flatMap((KK => "" === KK || MK.has(KK) ? [] : /^(?:minutes?|mins?)$/.test(KK) ? ["min"] : /^(?:seconds?|secs?)$/.test(KK) ? ["sec"] : [KK.length > 3 && KK.endsWith("s") && !KK.endsWith("ss") ? KK.slice(0, -1) : KK])))
-      }
-
-      function dK(KK, wK) {
-        let iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        const pK = OK(KK),
-          aK = OK(wK);
-        return pK.size >= 2 && pK.size >= iK * aK.size && [...pK].every((KK => aK.has(KK)))
+      function jw(ww) {
+        return new Set(ww.toLowerCase().replace(/'/g, "").replace(/([+-])(\d)/g, " $1$2").split(/(?:[^a-z\d+-]|[+-](?!\d))+/).flatMap((ww => "" === ww || Aw.has(ww) ? [] : /^(?:minutes?|mins?)$/.test(ww) ? ["min"] : /^(?:seconds?|secs?)$/.test(ww) ? ["sec"] : [ww.length > 3 && ww.endsWith("s") && !ww.endsWith("ss") ? ww.slice(0, -1) : ww])))
       }
 
-      function fK(KK) {
-        var wK, iK;
-        return void 0 === KK ? null : null !== (wK = null === (iK = /\bapi\.(\w+)/.exec(KK)) || void 0 === iK ? void 0 : iK[1]) && void 0 !== wK ? wK : null
+      function hw(ww, dw) {
+        let xw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        const sw = jw(ww),
+          Kw = jw(dw);
+        return sw.size >= 2 && sw.size >= xw * Kw.size && [...sw].every((ww => Kw.has(ww)))
       }
-      const eK = .7,
-        oK = /\b(?:change|changes|changing|replace|update|rewrite|edit|reword)\b[^.\n]{0,40}\b(?:message|text|welcome)\b/i,
-        FK = /\b(?:starter|starting|items?|kits?|loot|gear)\b/i;
 
-      function ZK(KK, wK, iK, XK, WK) {
-        var UK, sK;
-        if (null === KK || null === wK || null === WK || void 0 === WK || KK.length > pK.t) return null;
-        const jK = (null !== (UK = WK.messages) && void 0 !== UK ? UK : []).filter((KK => !KK.text.includes("\u2026"))),
-          tK = xK(WK.constants),
-          RK = [];
-        for (const pK of KK.matchAll(/\bapi\.(\w+)\s*\(/g)) {
-          const wK = pK[1],
-            iK = Object.hasOwn(AK, wK) ? AK[wK] : void 0,
-            aK = void 0 === iK ? null : rK(KK, pK.index + pK[0].length),
-            XK = null === aK || void 0 === iK ? null : QK(aK[iK], tK);
-          null !== XK && RK.push({
-            name: wK,
-            text: XK
+      function qw(ww) {
+        var dw, xw;
+        return void 0 === ww ? null : null !== (dw = null === (xw = /\bapi\.(\w+)/.exec(ww)) || void 0 === xw ? void 0 : xw[1]) && void 0 !== dw ? dw : null
+      }
+      const uw = .7,
+        rw = /\b(?:change|changes|changing|replace|update|rewrite|edit|reword)\b[^.\n]{0,40}\b(?:message|text|welcome)\b/i,
+        lw = /\b(?:starter|starting|items?|kits?|loot|gear)\b/i;
+
+      function kw(ww, dw, xw, vw, Cw) {
+        var Hw, mw;
+        if (null === ww || null === dw || null === Cw || void 0 === Cw || ww.length > sw.t) return null;
+        const Dw = (null !== (Hw = Cw.messages) && void 0 !== Hw ? Hw : []).filter((ww => !ww.text.includes("\u2026"))),
+          Yw = Qw(Cw.constants),
+          tw = [];
+        for (const sw of ww.matchAll(/\bapi\.(\w+)\s*\(/g)) {
+          const dw = sw[1],
+            xw = Object.hasOwn(ow, dw) ? ow[dw] : void 0,
+            Kw = void 0 === xw ? null : Ww(ww, sw.index + sw[0].length),
+            vw = null === Kw || void 0 === xw ? null : Sw(Kw[xw], Yw);
+          null !== vw && tw.push({
+            name: dw,
+            text: vw
           })
         }
-        if (/\breplace\b/i.test(wK)) {
-          var cK, PK, uK;
-          const KK = null === (cK = /`([^`\n]+)`/.exec(wK)) || void 0 === cK || null === (PK = cK[1]) || void 0 === PK ? void 0 : PK.replace(/\s+/g, " ").trim(),
-            iK = void 0 === KK ? void 0 : jK.find((wK => void 0 !== wK.line && wK.line.replace(/\s+/g, " ").trim() === KK));
-          return void 0 !== iK && 1 === RK.length && fK(iK.line) === RK[0].name && dK(RK[0].text, iK.text, eK) && VK(RK[0].text) !== VK(iK.text) ? {
+        if (/\breplace\b/i.test(dw)) {
+          var Mw, nw, Vw;
+          const ww = null === (Mw = /`([^`\n]+)`/.exec(dw)) || void 0 === Mw || null === (nw = Mw[1]) || void 0 === nw ? void 0 : nw.replace(/\s+/g, " ").trim(),
+            xw = void 0 === ww ? void 0 : Dw.find((dw => void 0 !== dw.line && dw.line.replace(/\s+/g, " ").trim() === ww));
+          return void 0 !== xw && 1 === tw.length && qw(xw.line) === tw[0].name && hw(tw[0].text, xw.text, uw) && Ow(tw[0].text) !== Ow(xw.text) ? {
             kind: "sameWords",
-            where: iK.where,
-            line: null !== (uK = iK.line) && void 0 !== uK ? uK : null,
-            text: iK.text
+            where: xw.where,
+            line: null !== (Vw = xw.line) && void 0 !== Vw ? Vw : null,
+            text: xw.text
           } : null
         }
-        const YK = new Set(WK.callbacks.map((KK => {
+        const Iw = new Set(Cw.callbacks.map((ww => {
             let {
-              name: wK
-            } = KK;
-            return wK
+              name: dw
+            } = ww;
+            return dw
           }))),
-          qK = new Set([...wK.matchAll(aK.g)].map((KK => {
-            let [wK] = KK;
-            return wK
-          })).filter((KK => YK.has(KK))));
-        if (1 !== qK.size) return null;
-        const gK = [...qK][0],
-          IK = jK.filter((KK => (0, aK.i)(KK.where) === gK));
+          Nw = new Set([...dw.matchAll(Kw.f)].map((ww => {
+            let [dw] = ww;
+            return dw
+          })).filter((ww => Iw.has(ww))));
+        if (1 !== Nw.size) return null;
+        const Pw = [...Nw][0],
+          yw = Dw.filter((ww => (0, Kw.j)(ww.where) === Pw));
         for (const {
-            name: pK,
-            text: aK
+            name: sw,
+            text: Kw
           }
-          of RK) {
-          const KK = IK.find((KK => fK(KK.line) === pK && dK(aK, KK.text) && VK(aK) !== VK(KK.text)));
-          var LK;
-          if (void 0 !== KK) return {
+          of tw) {
+          const ww = yw.find((ww => qw(ww.line) === sw && hw(Kw, ww.text) && Ow(Kw) !== Ow(ww.text)));
+          var Ew;
+          if (void 0 !== ww) return {
             kind: "sameWords",
-            where: KK.where,
-            line: null !== (LK = KK.line) && void 0 !== LK ? LK : null,
-            text: KK.text
+            where: ww.where,
+            line: null !== (Ew = ww.line) && void 0 !== Ew ? Ew : null,
+            text: ww.text
           }
         }
-        const HK = IK.find((KK => void 0 !== KK.line && /\bapi\.sendMessage\b/.test(KK.line))),
-          hK = oK.test(`${null!==iK&&void 0!==iK?iK:""}\n${XK}`);
-        var NK;
-        if ("onPlayerJoin" === gK && void 0 !== HK && hK && RK.some((KK => {
+        const fw = yw.find((ww => void 0 !== ww.line && /\bapi\.sendMessage\b/.test(ww.line))),
+          Jw = rw.test(`${null!==xw&&void 0!==xw?xw:""}\n${vw}`);
+        var pw;
+        if ("onPlayerJoin" === Pw && void 0 !== fw && Jw && tw.some((ww => {
             let {
-              name: wK
-            } = KK;
-            return "sendMessage" === wK
+              name: dw
+            } = ww;
+            return "sendMessage" === dw
           }))) return {
           kind: "secondMessage",
-          where: HK.where,
-          line: null !== (NK = HK.line) && void 0 !== NK ? NK : null,
-          text: HK.text
+          where: fw.where,
+          line: null !== (pw = fw.line) && void 0 !== pw ? pw : null,
+          text: fw.text
         };
-        const bK = (null !== (sK = WK.calls) && void 0 !== sK ? sK : []).filter((KK => "giveItem" === KK.name && (0, aK.i)(KK.where) === gK && void 0 !== KK.strings[0]));
-        return FK.test(null !== iK && void 0 !== iK ? iK : "") && KK.split("\n").some((KK => /\bapi\.giveItem\s*\(/.test(KK) && null !== vK(KK, wK, WK, !0))) && bK.length > 0 ? {
+        const Tw = (null !== (mw = Cw.calls) && void 0 !== mw ? mw : []).filter((ww => "giveItem" === ww.name && (0, Kw.j)(ww.where) === Pw && void 0 !== ww.strings[0]));
+        return lw.test(null !== xw && void 0 !== xw ? xw : "") && ww.split("\n").some((ww => /\bapi\.giveItem\s*\(/.test(ww) && null !== bw(ww, dw, Cw, !0))) && Tw.length > 0 ? {
           kind: "gives",
-          where: gK,
-          items: [...new Set(bK.map((KK => KK.strings[0])))]
+          where: Pw,
+          items: [...new Set(Tw.map((ww => ww.strings[0])))]
         } : null
       }
 
-      function xK(KK) {
-        return new Map(KK.flatMap((KK => {
-          var wK;
+      function Qw(ww) {
+        return new Map(ww.flatMap((ww => {
+          var dw;
           let {
-            name: iK,
-            value: pK
-          } = KK;
-          const aK = null === (wK = /^(["'`])(.*)\1$/.exec(pK)) || void 0 === wK ? void 0 : wK[2];
-          return void 0 === aK ? [] : [
-            [iK, aK]
+            name: xw,
+            value: sw
+          } = ww;
+          const Kw = null === (dw = /^(["'`])(.*)\1$/.exec(sw)) || void 0 === dw ? void 0 : dw[2];
+          return void 0 === Kw ? [] : [
+            [xw, Kw]
           ]
         })))
       }
     },
-    10370: (KK, wK, iK) => {
-      iK.d(wK, {
-        c: () => aK,
-        g: () => pK,
-        i: () => AK,
-        l: () => XK,
-        m: () => VK
+    10199: (ww, dw, xw) => {
+      xw.d(dw, {
+        d: () => Kw,
+        f: () => sw,
+        j: () => ow,
+        k: () => vw,
+        n: () => Ow
       });
-      const pK = /\b(?:on[A-Z]\w*|tick)\b/g,
-        aK = /tick|loop|update/i;
+      const sw = /\b(?:on[A-Z]\w*|tick)\b/g,
+        Kw = /tick|loop|update/i;
 
-      function AK(KK) {
-        return KK.split(" > ")[0].trim()
+      function ow(ww) {
+        return ww.split(" > ")[0].trim()
       }
 
-      function XK(KK) {
-        return KK.replace(/\s*\(\+\d+ more\)\s*$/, "").split(";").map((KK => KK.split(">").map((KK => KK.trim()))))
+      function vw(ww) {
+        return ww.replace(/\s*\(\+\d+ more\)\s*$/, "").split(";").map((ww => ww.split(">").map((ww => ww.trim()))))
       }
 
-      function VK(KK) {
-        var wK;
-        const iK = KK.trim(),
-          pK = null === (wK = /^\((.*)\)$/.exec(iK)) || void 0 === wK ? void 0 : wK[1];
-        if (void 0 === pK) return iK;
-        let aK = 0;
-        for (const AK of pK)
-          if (aK += "(" === AK ? 1 : ")" === AK ? -1 : 0, aK < 0) return iK;
-        return pK.trim()
+      function Ow(ww) {
+        var dw;
+        const xw = ww.trim(),
+          sw = null === (dw = /^\((.*)\)$/.exec(xw)) || void 0 === dw ? void 0 : dw[1];
+        if (void 0 === sw) return xw;
+        let Kw = 0;
+        for (const ow of sw)
+          if (Kw += "(" === ow ? 1 : ")" === ow ? -1 : 0, Kw < 0) return xw;
+        return sw.trim()
       }
     },
-    10359: (KK, wK, iK) => {
-      iK.d(wK, {
-        c: () => HK,
-        d: () => hK
+    10188: (ww, dw, xw) => {
+      xw.d(dw, {
+        e: () => fw,
+        f: () => Jw
       });
-      var pK = iK(10318),
-        aK = iK(8714);
-      const AK = /(?:_MS|_MILLIS|_SECS?|_SECONDS|_TIME|_DURATION|_TICKS|[a-z](?:Ms|Millis|Secs?|Seconds|Time|Duration|Ticks))$/,
-        XK = /(<=|>=|<|>)\s*$/,
-        VK = /^\s*(<=|>=|<|>)(?![<>=])/,
-        rK = /^\s*(?:$|[)\]};,?:]|&&|\|\||[=!]==?)/,
-        QK = /(?:^|[([{};,?:]|&&|\|\||(?:^|[^<>=!])=|[=!]==?|\breturn)\s*$/,
-        WK = 50,
-        UK = /^(?:now|Date\.now\(\)|\w*(?:[Tt]ime|[Tt]ick)\w*)\s*-\s*[\w$.[\]]+$/;
+      var sw = xw(10151),
+        Kw = xw(8600);
+      const ow = /(?:_MS|_MILLIS|_SECS?|_SECONDS|_TIME|_DURATION|_TICKS|[a-z](?:Ms|Millis|Secs?|Seconds|Time|Duration|Ticks))$/,
+        vw = /(<=|>=|<|>)\s*$/,
+        Ow = /^\s*(<=|>=|<|>)(?![<>=])/,
+        Ww = /^\s*(?:$|[)\]};,?:]|&&|\|\||[=!]==?)/,
+        Sw = /(?:^|[([{};,?:]|&&|\|\||(?:^|[^<>=!])=|[=!]==?|\breturn)\s*$/,
+        Cw = 50,
+        Hw = /^(?:now|Date\.now\(\)|\w*(?:[Tt]ime|[Tt]ick)\w*)\s*-\s*[\w$.[\]]+$/;
 
-      function vK(KK) {
-        return AK.test(KK.split(".").pop())
+      function bw(ww) {
+        return ow.test(ww.split(".").pop())
       }
 
-      function sK(KK, wK, iK) {
-        let pK = 0,
-          aK = wK;
-        for (; aK >= 0 && aK < KK.length; aK += iK) {
-          const wK = KK[aK],
-            AK = 1 === iK ? ")]}" : "([{";
-          if ((1 === iK ? "([{" : ")]}").includes(wK)) pK++;
-          else if (AK.includes(wK)) {
-            if (0 === pK) break;
-            pK--
-          } else if (0 === pK) {
-            const pK = 1 === iK ? KK.slice(aK, aK + 2) : KK.slice(aK - 1, aK + 1),
-              AK = ">" === wK && "=" === KK[aK - 1];
-            if ("&&" === pK || "||" === pK || "?:,;".includes(wK) || "=" === wK && "<=" !== pK && ">=" !== pK || AK) break;
-            if ("!" === wK && -1 === iK && "=" !== KK[aK + 1]) return null
+      function mw(ww, dw, xw) {
+        let sw = 0,
+          Kw = dw;
+        for (; Kw >= 0 && Kw < ww.length; Kw += xw) {
+          const dw = ww[Kw],
+            ow = 1 === xw ? ")]}" : "([{";
+          if ((1 === xw ? "([{" : ")]}").includes(dw)) sw++;
+          else if (ow.includes(dw)) {
+            if (0 === sw) break;
+            sw--
+          } else if (0 === sw) {
+            const sw = 1 === xw ? ww.slice(Kw, Kw + 2) : ww.slice(Kw - 1, Kw + 1),
+              ow = ">" === dw && "=" === ww[Kw - 1];
+            if ("&&" === sw || "||" === sw || "?:,;".includes(dw) || "=" === dw && "<=" !== sw && ">=" !== sw || ow) break;
+            if ("!" === dw && -1 === xw && "=" !== ww[Kw + 1]) return null
           }
         }
-        const AK = (1 === iK ? KK.slice(wK, aK) : KK.slice(aK + 1, wK + 1)).trim();
-        return "" === AK || AK.includes("\u2026") || 0 !== pK ? null : AK
+        const ow = (1 === xw ? ww.slice(dw, Kw) : ww.slice(Kw + 1, dw + 1)).trim();
+        return "" === ow || ow.includes("\u2026") || 0 !== sw ? null : ow
       }
-      const jK = {
+      const Dw = {
           bigger: "bigger = lasts longer",
           smaller: "smaller = ends sooner"
         },
-        tK = {
+        Yw = {
           bigger: "bigger = waits longer",
           smaller: "smaller = waits less"
         },
-        RK = {
+        tw = {
           bigger: "bigger = happens more often",
           smaller: "smaller = happens less often"
         },
-        cK = /^Math\.random\(\)(?:\s*\*\s*[\w$.]+)?$/;
+        Mw = /^Math\.random\(\)(?:\s*\*\s*[\w$.]+)?$/;
 
-      function PK(KK) {
-        return KK.split(".").pop().replace(/([a-z\d])([A-Z])/g, "$1 $2").toLowerCase().split(/[^a-z\d]+/)
+      function nw(ww) {
+        return ww.split(".").pop().replace(/([a-z\d])([A-Z])/g, "$1 $2").toLowerCase().split(/[^a-z\d]+/)
       }
 
-      function uK(KK) {
-        const wK = PK(KK);
-        return /^(?:cost|price)$/.test(wK.at(-1)) ? {
+      function Vw(ww) {
+        const dw = nw(ww);
+        return /^(?:cost|price)$/.test(dw.at(-1)) ? {
           bigger: "bigger = costs more",
           smaller: "smaller = costs less"
-        } : /^(?:need|needed|required)$/.test(wK[0]) || /^(?:needed|required)$/.test(wK.at(-1)) ? {
+        } : /^(?:need|needed|required)$/.test(dw[0]) || /^(?:needed|required)$/.test(dw.at(-1)) ? {
           bigger: "bigger = players need more",
           smaller: "smaller = players need less"
         } : null
       }
-      const YK = /^[^;{}()]*\)\s*\{?\s*(?:continue\b|return(?=[ \t]*(?:[;}\n]|$)))/;
-      const qK = /^(?:[\w$.]*\[1\]|(?:[\w$]+\.)*y)$/,
-        gK = /^(void|height|kill|death|dead|fall|floor|min|max|limit|lava|reset|respawn)$/;
+      const Iw = /^[^;{}()]*\)\s*\{?\s*(?:continue\b|return(?=[ \t]*(?:[;}\n]|$)))/;
+      const Nw = /^(?:[\w$.]*\[1\]|(?:[\w$]+\.)*y)$/,
+        Pw = /^(void|height|kill|death|dead|fall|floor|min|max|limit|lava|reset|respawn)$/;
 
-      function IK(KK, wK, iK) {
-        let pK = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-          aK = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
-          AK = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
-          XK = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
-        if (wK.length > WK) return null;
-        if (pK) return {
-          hint: `a bigger ${KK} makes \`${wK}\` true later, so it lasts longer`,
-          ...jK
+      function yw(ww, dw, xw) {
+        let sw = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+          Kw = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+          ow = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+          vw = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+        if (dw.length > Cw) return null;
+        if (sw) return {
+          hint: `a bigger ${ww} makes \`${dw}\` true later, so it lasts longer`,
+          ...Dw
         };
-        const VK = `a bigger ${KK} makes \`${wK}\` true ${iK?"more":"less"} often`,
-          rK = function(KK, wK, iK, pK) {
-            var aK, AK;
-            if (null === wK || ! function(KK) {
-                const wK = PK(KK);
-                return wK.includes("void") || wK.includes("height") || "y" === wK.at(-1) && wK.some((KK => gK.test(KK)))
-              }(KK) || !qK.test(wK)) return null;
-            const [XK, VK] = pK ? ["sooner", "later"] : ["later", "sooner"], rK = null !== iK && /^-?\d+(?:\.\d+)?$/.test(iK.trim()) ? Number(iK) : null, QK = null !== (aK = null === iK || void 0 === iK || null === (AK = iK.trim().split(".")[1]) || void 0 === AK ? void 0 : AK.length) && void 0 !== aK ? aK : 0, WK = KK => Number(((null !== rK && void 0 !== rK ? rK : 0) + KK).toFixed(QK)), UK = null === rK ? "" : ` (${WK(3)} ${XK} than ${rK}, ${WK(-3)} ${VK})`;
+        const Ow = `a bigger ${ww} makes \`${dw}\` true ${xw?"more":"less"} often`,
+          Ww = function(ww, dw, xw, sw) {
+            var Kw, ow;
+            if (null === dw || ! function(ww) {
+                const dw = nw(ww);
+                return dw.includes("void") || dw.includes("height") || "y" === dw.at(-1) && dw.some((ww => Pw.test(ww)))
+              }(ww) || !Nw.test(dw)) return null;
+            const [vw, Ow] = sw ? ["sooner", "later"] : ["later", "sooner"], Ww = null !== xw && /^-?\d+(?:\.\d+)?$/.test(xw.trim()) ? Number(xw) : null, Sw = null !== (Kw = null === xw || void 0 === xw || null === (ow = xw.trim().split(".")[1]) || void 0 === ow ? void 0 : ow.length) && void 0 !== Kw ? Kw : 0, Cw = ww => Number(((null !== Ww && void 0 !== Ww ? Ww : 0) + ww).toFixed(Sw)), Hw = null === Ww ? "" : ` (${Cw(3)} ${vw} than ${Ww}, ${Cw(-3)} ${Ow})`;
             return {
-              bigger: `higher = players are caught ${XK}`,
-              smaller: `lower = players are caught ${VK}`,
-              example: UK
+              bigger: `higher = players are caught ${vw}`,
+              smaller: `lower = players are caught ${Ow}`,
+              example: Hw
             }
-          }(KK, aK, AK, iK !== XK);
-        var QK;
-        return null === rK ? iK && null !== aK && cK.test(aK) ? {
-          hint: VK,
-          ...RK
+          }(ww, Kw, ow, xw !== vw);
+        var Sw;
+        return null === Ww ? xw && null !== Kw && Mw.test(Kw) ? {
+          hint: Ow,
+          ...tw
         } : {
-          hint: VK,
-          ...null !== (QK = uK(KK)) && void 0 !== QK ? QK : {
+          hint: Ow,
+          ...null !== (Sw = Vw(ww)) && void 0 !== Sw ? Sw : {
             bigger: null,
             smaller: null
           }
         } : {
-          hint: `${VK}: ${rK.bigger}${rK.example}`,
-          bigger: rK.bigger,
-          smaller: rK.smaller
+          hint: `${Ow}: ${Ww.bigger}${Ww.example}`,
+          bigger: Ww.bigger,
+          smaller: Ww.smaller
         }
       }
 
-      function LK(KK, wK) {
-        const iK = (0, pK.h)(KK);
-        if (function(KK, wK) {
-            const iK = new RegExp(`^\\s*${(0,pK.h)(KK)}\\s*(?:\\*\\s*\\d+\\s*)?$`);
-            return [...wK.matchAll(/\bsetTimeout\s*\(/g)].some((KK => {
-              const pK = function(KK, wK) {
-                let iK = 0,
-                  pK = null,
-                  aK = -1;
-                for (let AK = wK; AK < KK.length; AK++) {
-                  const wK = KK[AK];
-                  if (null !== pK) "\\" === wK ? AK++ : wK === pK && (pK = null);
-                  else if ('"' === wK || "'" === wK || "`" === wK) pK = wK;
-                  else if ("([{".includes(wK)) iK++;
-                  else if (")]}".includes(wK)) {
-                    if (0 === iK) return -1 === aK ? null : KK.slice(aK + 1, AK);
-                    iK--
-                  } else "," === wK && 0 === iK && (aK = AK)
+      function Ew(ww, dw) {
+        const xw = (0, sw.h)(ww);
+        if (function(ww, dw) {
+            const xw = new RegExp(`^\\s*${(0,sw.h)(ww)}\\s*(?:\\*\\s*\\d+\\s*)?$`);
+            return [...dw.matchAll(/\bsetTimeout\s*\(/g)].some((ww => {
+              const sw = function(ww, dw) {
+                let xw = 0,
+                  sw = null,
+                  Kw = -1;
+                for (let ow = dw; ow < ww.length; ow++) {
+                  const dw = ww[ow];
+                  if (null !== sw) "\\" === dw ? ow++ : dw === sw && (sw = null);
+                  else if ('"' === dw || "'" === dw || "`" === dw) sw = dw;
+                  else if ("([{".includes(dw)) xw++;
+                  else if (")]}".includes(dw)) {
+                    if (0 === xw) return -1 === Kw ? null : ww.slice(Kw + 1, ow);
+                    xw--
+                  } else "," === dw && 0 === xw && (Kw = ow)
                 }
                 return null
-              }(wK, KK.index + KK[0].length);
-              return null !== pK && iK.test(pK)
+              }(dw, ww.index + ww[0].length);
+              return null !== sw && xw.test(sw)
             }))
-          }(KK, wK)) return {
-          hint: `a bigger ${KK} makes the wait before it runs longer`,
-          ...tK
+          }(ww, dw)) return {
+          hint: `a bigger ${ww} makes the wait before it runs longer`,
+          ...Yw
         };
-        const aK = new RegExp(`\\b(?:now|Date\\.now\\(\\)|\\w*(?:[Tt]ime|[Tt]ick)\\w*)\\s*\\+\\s*\\(?(?:[^+-]*[^+\\-\\w$.])?${iK}(?![\\w$])(?!\\s*[/-])`);
-        return vK(KK) && aK.test(wK) ? {
-          hint: `a bigger ${KK} makes it last longer`,
-          ...jK
+        const Kw = new RegExp(`\\b(?:now|Date\\.now\\(\\)|\\w*(?:[Tt]ime|[Tt]ick)\\w*)\\s*\\+\\s*\\(?(?:[^+-]*[^+\\-\\w$.])?${xw}(?![\\w$])(?!\\s*[/-])`);
+        return bw(ww) && Kw.test(dw) ? {
+          hint: `a bigger ${ww} makes it last longer`,
+          ...Dw
         } : null
       }
 
-      function HK(KK, wK) {
-        var iK;
-        return null !== (iK = function(KK, wK, iK) {
-          const AK = `${(0,pK.h)(KK)}(?![\\w$])`,
-            WK = KK => (0, aK.e)(KK, new RegExp(AK), aK.m).length > 0;
-          for (const pK of (0, aK.e)(wK, new RegExp(AK, "g"), aK.m)) {
-            const AK = wK.slice(0, pK.index),
-              jK = wK.slice(pK.index + KK.length),
-              tK = (0, aK.e)(AK, XK, (0, aK.l)("<>=!"))[0];
-            if (void 0 !== tK && rK.test(jK)) {
-              const pK = tK[1],
-                aK = sK(wK, AK.length - tK[0].length - 1, -1);
-              if (null !== aK && !WK(aK)) {
-                const wK = pK.startsWith(">") && vK(KK) && UK.test(aK);
-                return IK(KK, `${aK} ${pK} ${KK}`, pK.startsWith("<"), wK, aK, iK, YK.test(jK))
+      function fw(ww, dw) {
+        var xw;
+        return null !== (xw = function(ww, dw, xw) {
+          const ow = `${(0,sw.h)(ww)}(?![\\w$])`,
+            Cw = ww => (0, Kw.h)(ww, new RegExp(ow), Kw.r).length > 0;
+          for (const sw of (0, Kw.h)(dw, new RegExp(ow, "g"), Kw.r)) {
+            const ow = dw.slice(0, sw.index),
+              Dw = dw.slice(sw.index + ww.length),
+              Yw = (0, Kw.h)(ow, vw, (0, Kw.n)("<>=!"))[0];
+            if (void 0 !== Yw && Ww.test(Dw)) {
+              const sw = Yw[1],
+                Kw = mw(dw, ow.length - Yw[0].length - 1, -1);
+              if (null !== Kw && !Cw(Kw)) {
+                const dw = sw.startsWith(">") && bw(ww) && Hw.test(Kw);
+                return yw(ww, `${Kw} ${sw} ${ww}`, sw.startsWith("<"), dw, Kw, xw, Iw.test(Dw))
               }
             }
-            const RK = VK.exec(jK);
-            if (null !== RK && QK.test(AK)) {
-              const aK = RK[1],
-                AK = sK(wK, pK.index + KK.length + RK[0].length, 1);
-              if (null !== AK && !WK(AK)) return IK(KK, `${KK} ${aK} ${AK}`, aK.startsWith(">"), !1, AK, iK, YK.test(jK))
+            const tw = Ow.exec(Dw);
+            if (null !== tw && Sw.test(ow)) {
+              const Kw = tw[1],
+                ow = mw(dw, sw.index + ww.length + tw[0].length, 1);
+              if (null !== ow && !Cw(ow)) return yw(ww, `${ww} ${Kw} ${ow}`, Kw.startsWith(">"), !1, ow, xw, Iw.test(Dw))
             }
           }
           return null
-        }(KK, wK, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)) && void 0 !== iK ? iK : LK(KK, wK)
+        }(ww, dw, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)) && void 0 !== xw ? xw : Ew(ww, dw)
       }
 
-      function hK(KK, wK) {
-        var iK, pK;
-        return null !== (iK = null === (pK = HK(KK, wK, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)) || void 0 === pK ? void 0 : pK.hint) && void 0 !== iK ? iK : null
+      function Jw(ww, dw) {
+        var xw, sw;
+        return null !== (xw = null === (sw = fw(ww, dw, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)) || void 0 === sw ? void 0 : sw.hint) && void 0 !== xw ? xw : null
       }
     },
-    10354: (KK, wK, iK) => {
-        iK.d(wK, {
-          B: () => lK,
-          E: () => dK,
-          F: () => tK,
-          I: () => RK,
-          K: () => zK,
-          L: () => PK,
-          d: () => jK,
-          e: () => WK,
-          i: () => xK,
-          j: () => eK,
-          n: () => rK,
-          p: () => CK,
-          t: () => JK,
-          x: () => gK
+    10181: (ww, dw, xw) => {
+        xw.d(dw, {
+          A: () => tw,
+          D: () => zw,
+          F: () => nw,
+          e: () => Dw,
+          g: () => Cw,
+          k: () => Qw,
+          l: () => uw,
+          n: () => Ww,
+          p: () => Uw,
+          q: () => aw,
+          s: () => Pw,
+          t: () => Lw,
+          x: () => hw,
+          y: () => Yw
         });
-        var pK = iK(10359),
-          aK = iK(10367),
-          AK = iK(10378);
-        const XK = /[\u00ad\u061c\u180e\u200b-\u200f\u202a-\u202e\u2060-\u2064\u2066-\u2069\ufeff]/g,
-          VK = /[\u0000-\u001f\u007f-\u009f]/g;
+        var sw = xw(10188),
+          Kw = xw(10197),
+          ow = xw(10206);
+        const vw = /[\u00ad\u061c\u180e\u200b-\u200f\u202a-\u202e\u2060-\u2064\u2066-\u2069\ufeff]/g,
+          Ow = /[\u0000-\u001f\u007f-\u009f]/g;
 
-        function rK(KK, wK) {
-          const iK = KK.replace(XK, "").replace(VK, " ").replace(/\s+/g, " ").trim();
-          return iK.length > wK ? `${QK(iK,wK-1).trimEnd()}\u2026` : iK
+        function Ww(ww, dw) {
+          const xw = ww.replace(vw, "").replace(Ow, " ").replace(/\s+/g, " ").trim();
+          return xw.length > dw ? `${Sw(xw,dw-1).trimEnd()}\u2026` : xw
         }
 
-        function QK(KK, wK) {
-          const iK = KK.charCodeAt(wK - 1);
-          return KK.slice(0, iK >= 55296 && iK <= 56319 ? wK - 1 : wK)
+        function Sw(ww, dw) {
+          const xw = ww.charCodeAt(dw - 1);
+          return ww.slice(0, xw >= 55296 && xw <= 56319 ? dw - 1 : dw)
         }
 
-        function WK(KK, wK) {
-          return KK.length <= wK ? KK : `${QK(KK,Math.max(0,wK-1))}\u2026`
+        function Cw(ww, dw) {
+          return ww.length <= dw ? ww : `${Sw(ww,Math.max(0,dw-1))}\u2026`
         }
-        const UK = /\b(updated?s?|upd|patch(es|ed)?|changelog|changes?|version|v\d+(\.\d+)*|\d+\.\d+(\.\d+)?|added|adds|new:|fixed|fix(es)?|bug ?fix(es)?|nerf(ed)?|buff(ed)?|removed|reworked|hotfix)\b/gi,
-          vK = /^\W*(new )?(update|upd|patch|changelog|v\d|\d+\.\d+|added|fixed|removed|hotfix)/i,
-          sK = /\b(play(ers?|ing)?|collect|survive|build|fight|win|escape|explore|parkour|obby|levels?|race|shoot|kill|teams?|rounds?|maps?|quests?|find|reach|beat|jump|defend|craft|mine|farm|trade|battle|pvp|tycoon|simulator|story|adventure|puzzle|horror|friends)\b/gi;
+        const Hw = /\b(updated?s?|upd|patch(es|ed)?|changelog|changes?|version|v\d+(\.\d+)*|\d+\.\d+(\.\d+)?|added|adds|new:|fixed|fix(es)?|bug ?fix(es)?|nerf(ed)?|buff(ed)?|removed|reworked|hotfix)\b/gi,
+          bw = /^\W*(new )?(update|upd|patch|changelog|v\d|\d+\.\d+|added|fixed|removed|hotfix)/i,
+          mw = /\b(play(ers?|ing)?|collect|survive|build|fight|win|escape|explore|parkour|obby|levels?|race|shoot|kill|teams?|rounds?|maps?|quests?|find|reach|beat|jump|defend|craft|mine|farm|trade|battle|pvp|tycoon|simulator|story|adventure|puzzle|horror|friends)\b/gi;
 
-        function jK(KK) {
-          var wK, iK, pK, aK;
-          const AK = rK(KK, 1 / 0);
-          if ("" === AK) return "empty";
-          const XK = null !== (wK = null === (iK = AK.match(UK)) || void 0 === iK ? void 0 : iK.length) && void 0 !== wK ? wK : 0,
-            VK = null !== (pK = null === (aK = AK.match(sK)) || void 0 === aK ? void 0 : aK.length) && void 0 !== pK ? pK : 0;
-          return XK > 0 && (vK.test(AK) ? XK >= VK : XK >= 2 && XK > VK) ? "updateNotes" : "description"
-        }
-
-        function tK(KK) {
-          return `game-text-${KK}`
+        function Dw(ww) {
+          var dw, xw, sw, Kw;
+          const ow = Ww(ww, 1 / 0);
+          if ("" === ow) return "empty";
+          const vw = null !== (dw = null === (xw = ow.match(Hw)) || void 0 === xw ? void 0 : xw.length) && void 0 !== dw ? dw : 0,
+            Ow = null !== (sw = null === (Kw = ow.match(mw)) || void 0 === Kw ? void 0 : Kw.length) && void 0 !== sw ? sw : 0;
+          return vw > 0 && (bw.test(ow) ? vw >= Ow : vw >= 2 && vw > Ow) ? "updateNotes" : "description"
         }
 
-        function RK() {
+        function Yw(ww) {
+          return `game-text-${ww}`
+        }
+
+        function tw() {
           return Array.from({
             length: 6
           }, (() => String.fromCharCode(97 + Math.floor(26 * Math.random())))).join("")
         }
-        const cK = /<\s*\/?\s*game-text[^>]*>|game-text-[a-z0-9]*/gi;
+        const Mw = /<\s*\/?\s*game-text[^>]*>|game-text-[a-z0-9]*/gi;
 
-        function PK(KK, wK) {
-          let iK = wK;
-          for (let pK = ""; iK !== pK;) pK = iK, iK = iK.replace(cK, "");
-          return `<${KK}>\n${iK}\n</${KK}>`
+        function nw(ww, dw) {
+          let xw = dw;
+          for (let sw = ""; xw !== sw;) sw = xw, xw = xw.replace(Mw, "");
+          return `<${ww}>\n${xw}\n</${ww}>`
         }
-        const uK = {
+        const Vw = {
             sources: .08,
             events: .38,
             codeOnlyEvents: .08,
@@ -676,249 +676,249 @@ export const modules = {
             constants: .1,
             notes: .04
           },
-          YK = .15,
-          qK = 100,
-          gK = "Messages my game sends";
+          Iw = .15,
+          Nw = 100,
+          Pw = "Messages my game sends";
 
-        function IK(KK) {
-          return KK.map((KK => {
+        function yw(ww) {
+          return ww.map((ww => {
                 let {
-                  text: wK,
-                  where: iK,
-                  line: pK
-                } = KK;
-                return void 0 === pK ? `- ${iK}: ${JSON.stringify(WK(wK,qK))}` : `- ${iK}, current line ${aK=pK,aK.includes("`")?`\`\` ${aK} \`\``: `\`${aK}\``
+                  text: dw,
+                  where: xw,
+                  line: sw
+                } = ww;
+                return void 0 === sw ? `- ${xw}: ${JSON.stringify(Cw(dw,Nw))}` : `- ${xw}, current line ${Kw=sw,Kw.includes("`")?`\`\` ${Kw} \`\``: `\`${Kw}\``
               }
-              `;var aK}))}const LK=/[<>*/%+]|-\s*[\w(]|[!=]==?/,HK=.2;function hK(KK){return KK>=1e3?Math.round(KK/100)/10+"k":String(KK)}function NK(KK,wK){return KK.length>wK?`
+              `;var Kw}))}const Ew=/[<>*/%+]|-\s*[\w(]|[!=]==?/,fw=.2;function Jw(ww){return ww>=1e3?Math.round(ww/100)/10+"k":String(ww)}function pw(ww,dw){return ww.length>dw?`
               $ {
-                QK(KK, wK - 2)
+                Sw(ww, dw - 2)
               }
               \u2026.
-              `:KK}function bK(KK,wK,iK){const pK=[];let aK=0;for(const[AK,XK]of KK.entries()){const VK=KK.length-AK-1,rK=VK>0?iK(VK).length+1:0;if(aK+XK.length+1+rK>wK){const aK=KK.length-AK;return 0===pK.length&&iK(aK).length>wK?[]:[...pK,iK(aK)]}pK.push(XK),aK+=XK.length+1}return pK}const CK=new Map([["tick","every game tick, many times a second"],["onPlayerJoin","when a player joins"],["onPlayerLeave","when a player leaves"],["onPlayerJump","when a player jumps"],["onRespawnRequest","when a player respawns"],["playerCommand","when a player types a /command"],["onPlayerChat","when a player chats"],["onPlayerAttemptChangeBlock","when a player tries to place or break a block"],["onPlayerChangeBlock","when a player places or breaks a block"],["onPlayerDropItem","when a player drops an item"],["onPlayerPickedUpItem","when a player picks up an item"],["onPlayerSelectInventorySlot","when a player picks a hotbar slot"],["onBlockStand","when a player stands on a block"],["onBlockStandStart","when a player steps onto a block"],["onBlockStandStop","when a player steps off a block"],["onPlayerCraft","when a player crafts"],["onPlayerOpenedChest","when a player opens a chest"],["onPlayerAttemptAltAction","when a player tries to right-click"],["onPlayerAltAction","when a player right-clicks"],["onPlayerClick","when a player clicks"],["onWorldChangeBlock","when a block changes"],["onPlayerAttack","when a player attacks"],["onPlayerDamagingOtherPlayer","when a player hits another player"],["onPlayerDamagingMob","when a player hits a mob"],["onMobDamagingPlayer","when a mob hits a player"],["onAttemptKillPlayer","when a player is about to die"],["onPlayerKilledOtherPlayer","when a player kills another player"],["onMobKilledPlayer","when a mob kills a player"],["onPlayerKilledMob","when a player kills a mob"],["onPlayerUsedThrowable","when a player throws something"],["onPlayerFinishChargingItem","when a player finishes eating or charging an item"],["onPlayerFinishQTE","when a player finishes a quick-time event"],["onPlayerToggledShopMenu","when a player opens or closes the shop"],["onPlayerBoughtShopItem","when a player buys from the shop"],["onPlayerPressedButton","when a player presses a custom button"],["onPlayerPlayedEmote","when a player emotes"],["onPlayerEnteredVehicle","when a player gets in a vehicle"],["onTouchscreenActionButton","when a player taps the touchscreen action button"],["onTaskClaimed","when a player claims a task"]]),DK=[{callback:"onPlayerJoin",action:"joining",params:["playerId"]},{callback:"tick",action:"timers",params:[]},{callback:"onRespawnRequest",action:"respawning",params:["playerId"],pattern:/death|die|dead|respawn|void|lava|fall/i},{callback:"onPlayerKilledMob",action:"mob kills",params:["attackingPlayer","killedMob"],pattern:/mob|zombie|monster|boss/i},{callback:"onPlayerKilledOtherPlayer",action:"player kills",params:["attackingPlayer","killedPlayer"],pattern:/pvp|duel|player_?kill|elimination/i},{callback:"onPlayerChat",action:"only chat",params:["playerId","chatMessage"],isOnlyDefined:!0},{callback:"playerCommand",action:"only /commands",params:["playerId","command"],isOnlyDefined:!0}],JK=Object.fromEntries(DK.map((KK=>{let{callback:wK,params:iK}=KK;return[wK,iK]}))),MK=2;function OK(KK,wK){const iK=[];for(const pK of(null!==wK&&void 0!==wK?wK:[]).slice(0,MK)){if(null===pK)break;iK.push(pK)}return 0===iK.length?KK:`
+              `:ww}function Tw(ww,dw,xw){const sw=[];let Kw=0;for(const[ow,vw]of ww.entries()){const Ow=ww.length-ow-1,Ww=Ow>0?xw(Ow).length+1:0;if(Kw+vw.length+1+Ww>dw){const Kw=ww.length-ow;return 0===sw.length&&xw(Kw).length>dw?[]:[...sw,xw(Kw)]}sw.push(vw),Kw+=vw.length+1}return sw}const Uw=new Map([["tick","every game tick, many times a second"],["onPlayerJoin","when a player joins"],["onPlayerLeave","when a player leaves"],["onPlayerJump","when a player jumps"],["onRespawnRequest","when a player respawns"],["playerCommand","when a player types a /command"],["onPlayerChat","when a player chats"],["onPlayerAttemptChangeBlock","when a player tries to place or break a block"],["onPlayerChangeBlock","when a player places or breaks a block"],["onPlayerDropItem","when a player drops an item"],["onPlayerPickedUpItem","when a player picks up an item"],["onPlayerSelectInventorySlot","when a player picks a hotbar slot"],["onBlockStand","when a player stands on a block"],["onBlockStandStart","when a player steps onto a block"],["onBlockStandStop","when a player steps off a block"],["onPlayerCraft","when a player crafts"],["onPlayerOpenedChest","when a player opens a chest"],["onPlayerAttemptAltAction","when a player tries to right-click"],["onPlayerAltAction","when a player right-clicks"],["onPlayerClick","when a player clicks"],["onWorldChangeBlock","when a block changes"],["onPlayerAttack","when a player attacks"],["onPlayerDamagingOtherPlayer","when a player hits another player"],["onPlayerDamagingMob","when a player hits a mob"],["onMobDamagingPlayer","when a mob hits a player"],["onAttemptKillPlayer","when a player is about to die"],["onPlayerKilledOtherPlayer","when a player kills another player"],["onMobKilledPlayer","when a mob kills a player"],["onPlayerKilledMob","when a player kills a mob"],["onPlayerUsedThrowable","when a player throws something"],["onPlayerFinishChargingItem","when a player finishes eating or charging an item"],["onPlayerFinishQTE","when a player finishes a quick-time event"],["onPlayerToggledShopMenu","when a player opens or closes the shop"],["onPlayerBoughtShopItem","when a player buys from the shop"],["onPlayerPressedButton","when a player presses a custom button"],["onPlayerPlayedEmote","when a player emotes"],["onPlayerEnteredVehicle","when a player gets in a vehicle"],["onTouchscreenActionButton","when a player taps the touchscreen action button"],["onTaskClaimed","when a player claims a task"]]),iw=[{callback:"onPlayerJoin",action:"joining",params:["playerId"]},{callback:"tick",action:"timers",params:[]},{callback:"onRespawnRequest",action:"respawning",params:["playerId"],pattern:/death|die|dead|respawn|void|lava|fall/i},{callback:"onPlayerKilledMob",action:"mob kills",params:["attackingPlayer","killedMob"],pattern:/mob|zombie|monster|boss/i},{callback:"onPlayerKilledOtherPlayer",action:"player kills",params:["attackingPlayer","killedPlayer"],pattern:/pvp|duel|player_?kill|elimination/i},{callback:"onPlayerChat",action:"only chat",params:["playerId","chatMessage"],isOnlyDefined:!0},{callback:"playerCommand",action:"only /commands",params:["playerId","command"],isOnlyDefined:!0}],aw=Object.fromEntries(iw.map((ww=>{let{callback:dw,params:xw}=ww;return[dw,xw]}))),Aw=2;function jw(ww,dw){const xw=[];for(const sw of(null!==dw&&void 0!==dw?dw:[]).slice(0,Aw)){if(null===sw)break;xw.push(sw)}return 0===xw.length?ww:`
               $ {
-                KK
+                ww
               }($ {
-                iK.join(", ")
-              })`}function dK(KK,wK){let iK=arguments.length>2&&void 0!==arguments[2]&&arguments[2];const pK=new Map(KK.callbacks.map((KK=>{let{name:wK,params:iK}=KK;return[wK,iK]}))),aK=[...wK,...pK.keys()].join(" "),AK=DK.filter((KK=>{let{callback:wK,pattern:AK,isOnlyDefined:XK}=KK;return(!iK||"tick"!==wK)&&(pK.has(wK)||!0!==XK&&(void 0===AK||AK.test(aK)))})),XK=eK(KK),VK=AK.map((KK=>{let{callback:wK,action:iK,params:aK}=KK;const AK=pK.has(wK),VK=pK.get(wK),rK=OK(wK,AK?VK:aK),QK=AK&&0===(null===VK||void 0===VK?void 0:VK.length)&&aK.length>0?`, add its parameter$ {
-                1 === aK.length ? "" : "s"
+                xw.join(", ")
+              })`}function hw(ww,dw){let xw=arguments.length>2&&void 0!==arguments[2]&&arguments[2];const sw=new Map(ww.callbacks.map((ww=>{let{name:dw,params:xw}=ww;return[dw,xw]}))),Kw=[...dw,...sw.keys()].join(" "),ow=iw.filter((ww=>{let{callback:dw,pattern:ow,isOnlyDefined:vw}=ww;return(!xw||"tick"!==dw)&&(sw.has(dw)||!0!==vw&&(void 0===ow||ow.test(Kw)))})),vw=uw(ww),Ow=ow.map((ww=>{let{callback:dw,action:xw,params:Kw}=ww;const ow=sw.has(dw),Ow=sw.get(dw),Ww=jw(dw,ow?Ow:Kw),Sw=ow&&0===(null===Ow||void 0===Ow?void 0:Ow.length)&&Kw.length>0?`, add its parameter$ {
+                1 === Kw.length ? "" : "s"
               }
               $ {
-                aK.join(", ")
+                Kw.join(", ")
               }
               `:"";return`
               $ {
-                rK
+                Ww
               }($ {
-                  iK
+                  xw
                 }
                 $ {
-                  AK || XK ? "" : ", not in my code yet"
+                  ow || vw ? "" : ", not in my code yet"
                 }
                 $ {
-                  QK
-                })`})),rK=iK?"Never put code in tick: it runs many times a second.":"Code in tick runs many times a second, with no player: prefer an event's callback, or loop over api.getPlayerIds() with a check.";return`
+                  Sw
+                })`})),Ww=xw?"Never put code in tick: it runs many times a second.":"Code in tick runs many times a second, with no player: prefer an event's callback, or loop over api.getPlayerIds() with a check.";return`
               Code goes in the callback
               for what it does, naming its parameters as here: $ {
-                VK.join(", ")
+                Ow.join(", ")
               }.$ {
-                rK
+                Ww
               }
-              Prefer changing what my game already has: a callback, a message, a constant.World Code has no setTimeout: for an idea after some minutes, write no timer code; use a sign, a message on an event my game has, or a constant.Keep each player 's state keyed by player id, never one flag.`}const fK=/past \d+k characters|don'
+              Prefer changing what my game already has: a callback, a message, a constant.World Code has no setTimeout: for an idea after some minutes, write no timer code; use a sign, a message on an event my game has, or a constant.Keep each player 's state keyed by player id, never one flag.`}const qw=/past \d+k characters|don'
               t parse / ;
 
-              function eK(KK) {
-                return KK.omitted.some((KK => fK.test(KK)))
+              function uw(ww) {
+                return ww.omitted.some((ww => qw.test(ww)))
               }
-              const oK = new Set(["onPlayerJoin", "onPlayerLeave", "doPeriodicSave", "onClose"]), FK = /%|interval|Date\.now|elapsed|timer|every|lastLog|lastSave/i, ZK = /snapshot|balance|heartbeat|periodic|autosave/i;
+              const rw = new Set(["onPlayerJoin", "onPlayerLeave", "doPeriodicSave", "onClose"]), lw = /%|interval|Date\.now|elapsed|timer|every|lastLog|lastSave/i, kw = /snapshot|balance|heartbeat|periodic|autosave/i;
 
-              function xK(KK, wK, iK) {
-                var pK;
-                const aK = (null !== (pK = null === iK || void 0 === iK ? void 0 : iK.events) && void 0 !== pK ? pK : []).filter((wK => wK.isLiteralType && wK.eventType.toLowerCase() === KK.toLowerCase()));
-                return aK.length > 0 && aK.every((KK => {
+              function Qw(ww, dw, xw) {
+                var sw;
+                const Kw = (null !== (sw = null === xw || void 0 === xw ? void 0 : xw.events) && void 0 !== sw ? sw : []).filter((dw => dw.isLiteralType && dw.eventType.toLowerCase() === ww.toLowerCase()));
+                return Kw.length > 0 && Kw.every((ww => {
                   let {
-                    where: wK,
-                    guard: iK
-                  } = KK;
-                  const pK = wK.split(" > ")[0];
-                  return oK.has(pK) || "tick" === wK && (null === iK || FK.test(iK))
-                })) ? "timed" : ZK.test(KK) || ZK.test(wK) ? "named" : null
+                    where: dw,
+                    guard: xw
+                  } = ww;
+                  const sw = dw.split(" > ")[0];
+                  return rw.has(sw) || "tick" === dw && (null === xw || lw.test(xw))
+                })) ? "timed" : kw.test(ww) || kw.test(dw) ? "named" : null
               }
 
-              function yK(KK) {
-                return `fires when: ${KK.where}${null===KK.guard?"":` if ${KK.guard}`}`
+              function Rw(ww) {
+                return `fires when: ${ww.where}${null===ww.guard?"":` if ${ww.guard}`}`
               }
 
-              function zK(KK, wK, iK) {
-                var aK;
-                let XK = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : wK.length;
-                const VK = KK => Math.floor(iK * uK[KK]),
-                  rK = [],
-                  QK = KK.sources.map((KK => `${KK.name} (${hK(KK.chars)} characters)`)),
-                  UK = `Code: ${hK(KK.totalChars)} characters, ${KK.codeBlockCount} code block${1===KK.codeBlockCount?"":"s"}, ${KK.style}. Largest: ${QK.join(", ")}.`;
-                rK.push(NK(UK, VK("sources")));
-                const vK = new Map;
-                for (const pK of KK.events) {
-                  var sK;
-                  const KK = pK.isLiteralType ? pK.eventType : `(${pK.eventType})`;
-                  vK.set(KK, [...null !== (sK = vK.get(KK)) && void 0 !== sK ? sK : [], pK])
+              function zw(ww, dw, xw) {
+                var Kw;
+                let vw = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : dw.length;
+                const Ow = ww => Math.floor(xw * Vw[ww]),
+                  Ww = [],
+                  Sw = ww.sources.map((ww => `${ww.name} (${Jw(ww.chars)} characters)`)),
+                  Hw = `Code: ${Jw(ww.totalChars)} characters, ${ww.codeBlockCount} code block${1===ww.codeBlockCount?"":"s"}, ${ww.style}. Largest: ${Sw.join(", ")}.`;
+                Ww.push(pw(Hw, Ow("sources")));
+                const bw = new Map;
+                for (const sw of ww.events) {
+                  var mw;
+                  const ww = sw.isLiteralType ? sw.eventType : `(${sw.eventType})`;
+                  bw.set(ww, [...null !== (mw = bw.get(ww)) && void 0 !== mw ? mw : [], sw])
                 }
-                const jK = new Map([...vK].map((KK => {
-                    let [wK, iK] = KK;
-                    return [wK.toLowerCase(), {
-                      eventType: wK,
-                      events: iK
+                const Dw = new Map([...bw].map((ww => {
+                    let [dw, xw] = ww;
+                    return [dw.toLowerCase(), {
+                      eventType: dw,
+                      events: xw
                     }]
                   }))),
-                  tK = new Set;
-                let RK = !1;
-                const cK = KK => {
-                    const wK = vK.has(KK) ? {
-                      eventType: KK,
-                      events: vK.get(KK)
-                    } : jK.get(KK.toLowerCase());
-                    return void 0 === wK ? RK = !0 : tK.add(wK.eventType), wK
+                  Yw = new Set;
+                let tw = !1;
+                const Mw = ww => {
+                    const dw = bw.has(ww) ? {
+                      eventType: ww,
+                      events: bw.get(ww)
+                    } : Dw.get(ww.toLowerCase());
+                    return void 0 === dw ? tw = !0 : Yw.add(dw.eventType), dw
                   },
-                  PK = wK.slice(0, XK).map((KK => {
+                  nw = dw.slice(0, vw).map((ww => {
                     let {
-                      eventType: wK
-                    } = KK;
-                    const iK = cK(wK);
-                    return void 0 === iK ? `- ${wK}: not in the current code` : `- ${wK}: ${function(KK){const wK=KK.map(yK),iK=[...new Set(KK.flatMap((KK=>null===KK.numberExpression?[]:[KK.numberExpression])))],pK=[...new Set(KK.flatMap((KK=>null===KK.valueExpression?[]:[KK.valueExpression])))];return[...wK,...pK.length>0?[`value = ${pK.join(" or ")}`]:[],...iK.length>0?[`number = ${iK.join(" or ")}`]:[],...KK.some((KK=>!KK.hasPosition))?[]:["with a position"]].join("; ")}(iK.events)}`
+                      eventType: dw
+                    } = ww;
+                    const xw = Mw(dw);
+                    return void 0 === xw ? `- ${dw}: not in the current code` : `- ${dw}: ${function(ww){const dw=ww.map(Rw),xw=[...new Set(ww.flatMap((ww=>null===ww.numberExpression?[]:[ww.numberExpression])))],sw=[...new Set(ww.flatMap((ww=>null===ww.valueExpression?[]:[ww.valueExpression])))];return[...dw,...sw.length>0?[`value = ${sw.join(" or ")}`]:[],...xw.length>0?[`number = ${xw.join(" or ")}`]:[],...ww.some((ww=>!ww.hasPosition))?[]:["with a position"]].join("; ")}(xw.events)}`
                   }));
                 for (const {
-                    eventType: pK
+                    eventType: sw
                   }
-                  of wK.slice(XK)) cK(pK);
-                PK.length > 0 && rK.push("Events in my data, and where my code sends them:", ...bK(PK, VK("events"), (KK => `- and ${KK} more`)));
-                const DK = [...vK.keys()].filter((KK => !tK.has(KK) && (!RK || vK.get(KK).some((KK => KK.isLiteralType)))));
-                if (DK.length > 0) {
-                  const KK = `Events my code already sends that my data doesn't show yet, so they are built already: ${DK.join(", ")}.`;
-                  rK.push(NK(KK, VK("codeOnlyEvents")))
+                  of dw.slice(vw)) Mw(sw);
+                nw.length > 0 && Ww.push("Events in my data, and where my code sends them:", ...Tw(nw, Ow("events"), (ww => `- and ${ww} more`)));
+                const iw = [...bw.keys()].filter((ww => !Yw.has(ww) && (!tw || bw.get(ww).some((ww => ww.isLiteralType)))));
+                if (iw.length > 0) {
+                  const ww = `Events my code already sends that my data doesn't show yet, so they are built already: ${iw.join(", ")}.`;
+                  Ww.push(pw(ww, Ow("codeOnlyEvents")))
                 }
-                if (KK.analyticsHelpers.length > 0 && rK.push(`My code sends events through its own function${1===KK.analyticsHelpers.length?"":"s"} ${KK.analyticsHelpers.join(", ")}.`), rK.push(KK.tracksPlayerPositions ? "My code records where players are, for the heatmaps." : "My code doesn't record where players are."), KK.callbacks.length > 0) {
-                  const wK = `Game callbacks my code defines, with their parameters and what runs them, the largest first: ${KK.callbacks.map((KK=>{const wK=[CK.get(KK.name),KK.chars>0?`${hK(KK.chars)} characters`:void 0].filter((KK=>void 0!==KK)),iK=OK(KK.name,KK.params);return wK.length>0?`${iK} (${wK.join(", ")})`:iK})).join(", ")}.`;
-                  rK.push(NK(wK, VK("callbacks")))
-                } else rK.push("My code defines no game callbacks.");
-                const JK = null !== (aK = KK.messages) && void 0 !== aK ? aK : [];
-                let MK = VK("playerText");
-                if (JK.length > 0) {
-                  const KK = [`${gK} players, with where and its current line if known:`, ...bK(IK(JK), Math.floor(iK * YK), (KK => `- and ${KK} more`))];
-                  rK.push(...KK), MK -= KK.join("\n").length + 1
+                if (ww.analyticsHelpers.length > 0 && Ww.push(`My code sends events through its own function${1===ww.analyticsHelpers.length?"":"s"} ${ww.analyticsHelpers.join(", ")}.`), Ww.push(ww.tracksPlayerPositions ? "My code records where players are, for the heatmaps." : "My code doesn't record where players are."), ww.callbacks.length > 0) {
+                  const dw = `Game callbacks my code defines, with their parameters and what runs them, the largest first: ${ww.callbacks.map((ww=>{const dw=[Uw.get(ww.name),ww.chars>0?`${Jw(ww.chars)} characters`:void 0].filter((ww=>void 0!==ww)),xw=jw(ww.name,ww.params);return dw.length>0?`${xw} (${dw.join(", ")})`:xw})).join(", ")}.`;
+                  Ww.push(pw(dw, Ow("callbacks")))
+                } else Ww.push("My code defines no game callbacks.");
+                const aw = null !== (Kw = ww.messages) && void 0 !== Kw ? Kw : [];
+                let Aw = Ow("playerText");
+                if (aw.length > 0) {
+                  const ww = [`${Pw} players, with where and its current line if known:`, ...Tw(yw(aw), Math.floor(xw * Iw), (ww => `- and ${ww} more`))];
+                  Ww.push(...ww), Aw -= ww.join("\n").length + 1
                 }
-                const dK = JK.map((KK => {
+                const hw = aw.map((ww => {
                     let {
-                      text: wK
-                    } = KK;
-                    return wK.toLowerCase()
+                      text: dw
+                    } = ww;
+                    return dw.toLowerCase()
                   })),
-                  fK = KK.playerText.filter((KK => {
-                    const wK = KK.toLowerCase().trim();
-                    return !dK.some((KK => KK.includes(wK)))
-                  })).map((KK => `- ${JSON.stringify(WK(KK,qK))}`)),
-                  eK = JK.length > 0 ? "Other text my game shows players:" : "Text my game shows players, the most useful first:";
-                fK.length > 0 && MK > eK.length && rK.push(eK, ...bK(fK, MK, (KK => `- and ${KK} more`)));
-                const oK = 0 === KK.omitted.length ? null : NK(`Left out of this summary of my code: ${KK.omitted.join("; ")}.`, VK("notes")),
-                  FK = iK - rK.join("\n").length - 1 - (null === oK ? 0 : oK.length + 1);
-                return rK.push(... function(KK, wK) {
-                  let iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : wK;
-                  const aK = KK.map((KK => {
+                  qw = ww.playerText.filter((ww => {
+                    const dw = ww.toLowerCase().trim();
+                    return !hw.some((ww => ww.includes(dw)))
+                  })).map((ww => `- ${JSON.stringify(Cw(ww,Nw))}`)),
+                  uw = aw.length > 0 ? "Other text my game shows players:" : "Text my game shows players, the most useful first:";
+                qw.length > 0 && Aw > uw.length && Ww.push(uw, ...Tw(qw, Aw, (ww => `- and ${ww} more`)));
+                const rw = 0 === ww.omitted.length ? null : pw(`Left out of this summary of my code: ${ww.omitted.join("; ")}.`, Ow("notes")),
+                  lw = xw - Ww.join("\n").length - 1 - (null === rw ? 0 : rw.length + 1);
+                return Ww.push(... function(ww, dw) {
+                  let xw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : dw;
+                  const Kw = ww.map((ww => {
                       let {
-                        name: wK,
-                        value: iK,
-                        declaredWith: pK
-                      } = KK;
-                      const aK = (0, AK.k)(wK);
-                      return null !== aK ? `${aK.object} { ${aK.key}: ${iK} }` : `${void 0===pK?"":`${pK} `}${wK} = ${iK}`
+                        name: dw,
+                        value: xw,
+                        declaredWith: sw
+                      } = ww;
+                      const Kw = (0, ow.l)(dw);
+                      return null !== Kw ? `${Kw.object} { ${Kw.key}: ${xw} }` : `${void 0===sw?"":`${sw} `}${dw} = ${xw}`
                     })),
-                    XK = KK.map((KK => void 0 === KK.usedIn ? null : (0, pK.d)(KK.name, KK.usedIn, KK.value))),
-                    VK = wK => null !== XK[wK] ? 2 : Number(LK.test(KK[wK].usedIn)),
-                    rK = KK.map(((KK, wK) => ({
-                      index: wK,
-                      usedIn: KK.usedIn
-                    }))).filter((KK => {
+                    vw = ww.map((ww => void 0 === ww.usedIn ? null : (0, sw.f)(ww.name, ww.usedIn, ww.value))),
+                    Ow = dw => null !== vw[dw] ? 2 : Number(Ew.test(ww[dw].usedIn)),
+                    Ww = ww.map(((ww, dw) => ({
+                      index: dw,
+                      usedIn: ww.usedIn
+                    }))).filter((ww => {
                       let {
-                        usedIn: wK
-                      } = KK;
-                      return void 0 !== wK
-                    })).sort(((KK, wK) => VK(KK.index) - VK(wK.index) || wK.index - KK.index)),
-                    QK = "Constants my code is tuned by, each with the first code that reads it, which shows what a bigger or smaller number does:";
-                  for (let pK = 0; pK < rK.length; pK++) {
-                    const iK = new Set(rK.slice(0, pK).map((KK => {
+                        usedIn: dw
+                      } = ww;
+                      return void 0 !== dw
+                    })).sort(((ww, dw) => Ow(ww.index) - Ow(dw.index) || dw.index - ww.index)),
+                    Sw = "Constants my code is tuned by, each with the first code that reads it, which shows what a bigger or smaller number does:";
+                  for (let sw = 0; sw < Ww.length; sw++) {
+                    const xw = new Set(Ww.slice(0, sw).map((ww => {
                         let {
-                          index: wK
-                        } = KK;
-                        return wK
+                          index: dw
+                        } = ww;
+                        return dw
                       }))),
-                      AK = KK.map(((KK, wK) => {
-                        if (void 0 === KK.usedIn || iK.has(wK)) return `- ${aK[wK]}`;
-                        const pK = XK[wK];
-                        return null === pK ? `- ${aK[wK]}, used in: ${KK.usedIn}` : `- ${aK[wK]}, used in: ${KK.usedIn.replace(/;$/,"")}. So ${pK}`
+                      ow = ww.map(((ww, dw) => {
+                        if (void 0 === ww.usedIn || xw.has(dw)) return `- ${Kw[dw]}`;
+                        const sw = vw[dw];
+                        return null === sw ? `- ${Kw[dw]}, used in: ${ww.usedIn}` : `- ${Kw[dw]}, used in: ${ww.usedIn.replace(/;$/,"")}. So ${sw}`
                       }));
-                    if ([QK, ...AK].join("\n").length <= wK) return [QK, ...AK]
+                    if ([Sw, ...ow].join("\n").length <= dw) return [Sw, ...ow]
                   }
-                  const WK = bK(aK, Math.min(wK, iK) - 40, (KK => `and ${KK} more`));
-                  return 0 === WK.length ? [] : [`Constants my code is tuned by: ${mK(WK).join("; ")}.`]
-                }(KK.constants, Math.max(VK("constants"), Math.min(FK, Math.floor(iK * HK))), VK("constants"))), null !== oK && rK.push(oK), rK
+                  const Cw = Tw(Kw, Math.min(dw, xw) - 40, (ww => `and ${ww} more`));
+                  return 0 === Cw.length ? [] : [`Constants my code is tuned by: ${Gw(Cw).join("; ")}.`]
+                }(ww.constants, Math.max(Ow("constants"), Math.min(lw, Math.floor(xw * fw))), Ow("constants"))), null !== rw && Ww.push(rw), Ww
               }
-              const SK = /^(.+?) \{ (.*) \}$/;
+              const ew = /^(.+?) \{ (.*) \}$/;
 
-              function mK(KK) {
-                const wK = [];
-                let iK = null;
-                for (const aK of KK) {
-                  var pK;
-                  const KK = SK.exec(aK);
-                  null === KK || (null === (pK = iK) || void 0 === pK ? void 0 : pK.object) !== KK[1] ? (iK = null === KK ? null : {
-                    object: KK[1],
-                    properties: [KK[2]]
-                  }, wK.push(aK)) : (iK.properties.push(KK[2]), wK[wK.length - 1] = `${iK.object} { ${iK.properties.join(", ")} }`)
+              function Gw(ww) {
+                const dw = [];
+                let xw = null;
+                for (const Kw of ww) {
+                  var sw;
+                  const ww = ew.exec(Kw);
+                  null === ww || (null === (sw = xw) || void 0 === sw ? void 0 : sw.object) !== ww[1] ? (xw = null === ww ? null : {
+                    object: ww[1],
+                    properties: [ww[2]]
+                  }, dw.push(Kw)) : (xw.properties.push(ww[2]), dw[dw.length - 1] = `${xw.object} { ${xw.properties.join(", ")} }`)
                 }
-                return wK
+                return dw
               }
-              const TK = 8, GK = 4, EK = 4, kK = 60;
+              const Fw = 8, Zw = 4, Xw = 4, Bw = 60;
 
-              function lK(KK, wK) {
-                var iK, pK, AK;
-                const XK = [],
-                  VK = wK.slice(0, TK).map((KK => {
+              function Lw(ww, dw) {
+                var xw, sw, ow;
+                const vw = [],
+                  Ow = dw.slice(0, Fw).map((ww => {
                     let {
-                      eventType: wK,
-                      values: iK
-                    } = KK;
-                    const pK = (null !== iK && void 0 !== iK ? iK : []).filter((KK => "" !== KK)),
-                      aK = pK.slice(0, GK).join(", ");
-                    return 0 === pK.length ? wK : `${wK} (${aK}${pK.length>GK?", \u2026":""})`
+                      eventType: dw,
+                      values: xw
+                    } = ww;
+                    const sw = (null !== xw && void 0 !== xw ? xw : []).filter((ww => "" !== ww)),
+                      Kw = sw.slice(0, Zw).join(", ");
+                    return 0 === sw.length ? dw : `${dw} (${Kw}${sw.length>Zw?", \u2026":""})`
                   })),
-                  rK = new Set(wK.map((KK => {
+                  Ww = new Set(dw.map((ww => {
                     let {
-                      eventType: wK
-                    } = KK;
-                    return wK.toLowerCase()
+                      eventType: dw
+                    } = ww;
+                    return dw.toLowerCase()
                   }))),
-                  QK = (null !== (iK = null === KK || void 0 === KK ? void 0 : KK.events) && void 0 !== iK ? iK : []).filter((KK => KK.isLiteralType && !rK.has(KK.eventType.toLowerCase()))).map((KK => KK.eventType)),
-                  UK = [...VK, ...new Set(QK)].slice(0, TK + 2);
-                UK.length > 0 && XK.push(`- Logs these custom events: ${UK.join(", ")}.`);
-                const vK = (0, aK.x)(KK);
-                if (null !== vK && XK.push(`- When a player joins (onPlayerJoin), my code already ${vK}.`), null !== KK && 0 === (null !== (pK = null === (AK = KK.messages) || void 0 === AK ? void 0 : AK.length) && void 0 !== pK ? pK : 0)) {
-                  const wK = KK.playerText.slice(0, EK).map((KK => JSON.stringify(WK(KK, kK))));
-                  wK.length > 0 && XK.push(`- Already shows players messages like ${wK.join(", ")}: an idea can change one, rather than add it again.`)
+                  Sw = (null !== (xw = null === ww || void 0 === ww ? void 0 : ww.events) && void 0 !== xw ? xw : []).filter((ww => ww.isLiteralType && !Ww.has(ww.eventType.toLowerCase()))).map((ww => ww.eventType)),
+                  Hw = [...Ow, ...new Set(Sw)].slice(0, Fw + 2);
+                Hw.length > 0 && vw.push(`- Logs these custom events: ${Hw.join(", ")}.`);
+                const bw = (0, Kw.s)(ww);
+                if (null !== bw && vw.push(`- When a player joins (onPlayerJoin), my code already ${bw}.`), null !== ww && 0 === (null !== (sw = null === (ow = ww.messages) || void 0 === ow ? void 0 : ow.length) && void 0 !== sw ? sw : 0)) {
+                  const dw = ww.playerText.slice(0, Xw).map((ww => JSON.stringify(Cw(ww, Bw))));
+                  dw.length > 0 && vw.push(`- Already shows players messages like ${dw.join(", ")}: an idea can change one, rather than add it again.`)
                 }
-                return XK
+                return vw
               }
-            }, 10378: (KK, wK, iK) => {
-              iK.d(wK, {
-                d: () => rK,
-                f: () => gK,
-                i: () => RK,
-                k: () => VK,
-                l: () => aK,
-                n: () => XK,
-                r: () => sK,
-                u: () => WK,
-                v: () => vK,
-                x: () => QK
+            }, 10206: (ww, dw, xw) => {
+              xw.d(dw, {
+                B: () => Sw,
+                d: () => Ww,
+                f: () => Pw,
+                i: () => tw,
+                l: () => Ow,
+                o: () => Kw,
+                r: () => vw,
+                u: () => mw,
+                v: () => Cw,
+                z: () => bw
               });
-              const pK = [{
+              const sw = [{
                   call: 'api.sendMessage(playerId, "Text", { color: "gold" })',
                   does: "chat to one player"
                 }, {
@@ -946,248 +946,248 @@ export const modules = {
                   call: "api.getPlayerIds()",
                   does: "all players, for tick"
                 }],
-                aK = new Set(pK.map((KK => {
+                Kw = new Set(sw.map((ww => {
                   let {
-                    call: wK
-                  } = KK;
-                  return /^api\.(\w+)/.exec(wK)[1]
+                    call: dw
+                  } = ww;
+                  return /^api\.(\w+)/.exec(dw)[1]
                 }))),
-                AK = "Game API calls";
+                ow = "Game API calls";
 
-              function XK() {
-                return [`${AK}, the only ones your code may use (playerId: the player, as my callback names it):`, ...pK.map((KK => {
+              function vw() {
+                return [`${ow}, the only ones your code may use (playerId: the player, as my callback names it):`, ...sw.map((ww => {
                   let {
-                    call: wK,
-                    does: iK
-                  } = KK;
-                  return `- \`${wK}\`: ${iK}`
+                    call: dw,
+                    does: xw
+                  } = ww;
+                  return `- \`${dw}\`: ${xw}`
                 }))]
               }
 
-              function VK(KK) {
-                const wK = KK.lastIndexOf(".");
-                return -1 === wK ? null : {
-                  object: KK.slice(0, wK),
-                  key: KK.slice(wK + 1)
+              function Ow(ww) {
+                const dw = ww.lastIndexOf(".");
+                return -1 === dw ? null : {
+                  object: ww.slice(0, dw),
+                  key: ww.slice(dw + 1)
                 }
               }
 
-              function rK(KK) {
-                const wK = new Map;
+              function Ww(ww) {
+                const dw = new Map;
                 for (const {
-                    name: AK
+                    name: ow
                   }
-                  of KK) {
-                  var iK, pK, aK;
-                  const KK = null !== (iK = null === (pK = VK(AK)) || void 0 === pK ? void 0 : pK.key) && void 0 !== iK ? iK : AK;
-                  wK.set(KK, (null !== (aK = wK.get(KK)) && void 0 !== aK ? aK : 0) + 1)
+                  of ww) {
+                  var xw, sw, Kw;
+                  const ww = null !== (xw = null === (sw = Ow(ow)) || void 0 === sw ? void 0 : sw.key) && void 0 !== xw ? xw : ow;
+                  dw.set(ww, (null !== (Kw = dw.get(ww)) && void 0 !== Kw ? Kw : 0) + 1)
                 }
-                return wK
+                return dw
               }
 
-              function QK(KK, wK) {
-                var iK;
-                const pK = null === (iK = VK(KK)) || void 0 === iK ? void 0 : iK.key;
-                return void 0 !== pK && 1 === wK.get(pK) ? pK : null
+              function Sw(ww, dw) {
+                var xw;
+                const sw = null === (xw = Ow(ww)) || void 0 === xw ? void 0 : xw.key;
+                return void 0 !== sw && 1 === dw.get(sw) ? sw : null
               }
 
-              function WK(KK) {
-                const wK = KK.trim();
-                return /^[-+]?\d[\d_]*(?:\.\d+)?$/.test(wK) ? Number(wK.replace(/_/g, "")) : null
+              function Cw(ww) {
+                const dw = ww.trim();
+                return /^[-+]?\d[\d_]*(?:\.\d+)?$/.test(dw) ? Number(dw.replace(/_/g, "")) : null
               }
 
-              function UK(KK) {
+              function Hw(ww) {
                 const {
-                  name: wK,
-                  value: iK,
-                  declaredWith: pK,
-                  isOwnLine: aK
-                } = KK;
-                if (void 0 === pK || !0 !== aK || iK.includes("\u2026") || /^["'`]/.test(iK)) return null;
-                const AK = VK(wK);
-                return null === AK ? `${pK} ${wK} = ${iK}` : `${AK.key}: ${iK},`
+                  name: dw,
+                  value: xw,
+                  declaredWith: sw,
+                  isOwnLine: Kw
+                } = ww;
+                if (void 0 === sw || !0 !== Kw || xw.includes("\u2026") || /^["'`]/.test(xw)) return null;
+                const ow = Ow(dw);
+                return null === ow ? `${sw} ${dw} = ${xw}` : `${ow.key}: ${xw},`
               }
 
-              function vK(KK) {
-                return null === KK || void 0 === KK ? null : new Map(KK.constants.flatMap((KK => {
-                  const wK = UK(KK);
-                  return null === wK ? [] : [
-                    [KK.name, wK]
+              function bw(ww) {
+                return null === ww || void 0 === ww ? null : new Map(ww.constants.flatMap((ww => {
+                  const dw = Hw(ww);
+                  return null === dw ? [] : [
+                    [ww.name, dw]
                   ]
                 })))
               }
 
-              function sK(KK) {
-                const wK = UK(KK);
-                if (null === wK) return null;
-                const iK = VK(KK.name);
-                return `current line \`${wK}\`${null===iK?"":` inside \`${iK.object}\``}`
+              function mw(ww) {
+                const dw = Hw(ww);
+                if (null === dw) return null;
+                const xw = Ow(ww.name);
+                return `current line \`${dw}\`${null===xw?"":` inside \`${xw.object}\``}`
               }
-              const jK = /^(?:(const|let|var)\s+)?([A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)*)\s*[:=]\s*([-+\d.\s*/()_]*\d[-+\d.\s*/()_]*?)\s*[;,]?\s*(?:\/\/.*)?$/,
-                tK = 200;
+              const Dw = /^(?:(const|let|var)\s+)?([A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)*)\s*[:=]\s*([-+\d.\s*/()_]*\d[-+\d.\s*/()_]*?)\s*[;,]?\s*(?:\/\/.*)?$/,
+                Yw = 200;
 
-              function RK(KK) {
-                const wK = KK.length > tK ? null : jK.exec(KK.trim());
-                return null === wK ? null : {
-                  path: wK[2],
-                  value: wK[3].trim()
+              function tw(ww) {
+                const dw = ww.length > Yw ? null : Dw.exec(ww.trim());
+                return null === dw ? null : {
+                  path: dw[2],
+                  value: dw[3].trim()
                 }
               }
-              const cK = /replace the line `([A-Za-z_$][\w$]*)\s*:[^`]*`/i,
-                PK = /replace the line `(const|let|var)\s+([A-Za-z_$][\w$]*)\s*=[^`]*`/i,
-                uK = /\binside `([A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)*)`/i,
-                YK = /replace the line `([A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)+)\s*=\s*([^`;]+?)\s*;?\s*`/i,
-                qK = /[A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)*/g;
+              const Mw = /replace the line `([A-Za-z_$][\w$]*)\s*:[^`]*`/i,
+                nw = /replace the line `(const|let|var)\s+([A-Za-z_$][\w$]*)\s*=[^`]*`/i,
+                Vw = /\binside `([A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)*)`/i,
+                Iw = /replace the line `([A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)+)\s*=\s*([^`;]+?)\s*;?\s*`/i,
+                Nw = /[A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)*/g;
 
-              function gK(KK, wK, iK, pK) {
-                var aK, AK, XK;
-                let rK = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
-                const QK = KK.split("\n").filter((KK => "" !== KK.trim())),
-                  WK = 1 === QK.length ? QK[0].trim() : "",
-                  UK = WK.length > tK ? null : jK.exec(WK);
-                if (null === UK) return {
-                  code: KK,
-                  where: wK
+              function Pw(ww, dw, xw, sw) {
+                var Kw, ow, vw;
+                let Ww = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
+                const Sw = ww.split("\n").filter((ww => "" !== ww.trim())),
+                  Cw = 1 === Sw.length ? Sw[0].trim() : "",
+                  Hw = Cw.length > Yw ? null : Dw.exec(Cw);
+                if (null === Hw) return {
+                  code: ww,
+                  where: dw
                 };
-                const [, vK, sK, RK] = UK, gK = VK(sK), LK = null !== (aK = null === gK || void 0 === gK ? void 0 : gK.key) && void 0 !== aK ? aK : sK, HK = `${LK}: ${RK.trim()},`, hK = null === wK || null === (AK = uK.exec(wK)) || void 0 === AK ? void 0 : AK[1];
-                if (null !== gK && void 0 !== hK && !IK(hK, gK.object)) return {
-                  code: KK,
-                  where: wK
+                const [, bw, mw, tw] = Hw, Pw = Ow(mw), Ew = null !== (Kw = null === Pw || void 0 === Pw ? void 0 : Pw.key) && void 0 !== Kw ? Kw : mw, fw = `${Ew}: ${tw.trim()},`, Jw = null === dw || null === (ow = Vw.exec(dw)) || void 0 === ow ? void 0 : ow[1];
+                if (null !== Pw && void 0 !== Jw && !yw(Jw, Pw.object)) return {
+                  code: ww,
+                  where: dw
                 };
-                if (null !== wK && (null === (XK = cK.exec(wK)) || void 0 === XK ? void 0 : XK[1]) === LK) return {
-                  code: HK,
-                  where: wK
+                if (null !== dw && (null === (vw = Mw.exec(dw)) || void 0 === vw ? void 0 : vw[1]) === Ew) return {
+                  code: fw,
+                  where: dw
                 };
-                const NK = null === wK ? null : PK.exec(wK);
-                if (null === gK && void 0 === vK && (null === NK || void 0 === NK ? void 0 : NK[2]) === sK) return {
-                  code: `${NK[1]} ${sK} = ${RK.trim()}`,
-                  where: wK
+                const pw = null === dw ? null : nw.exec(dw);
+                if (null === Pw && void 0 === bw && (null === pw || void 0 === pw ? void 0 : pw[2]) === mw) return {
+                  code: `${pw[1]} ${mw} = ${tw.trim()}`,
+                  where: dw
                 };
-                if (null === gK || !0 !== (null === iK || void 0 === iK ? void 0 : iK.has(sK))) return {
-                  code: KK,
-                  where: wK
+                if (null === Pw || !0 !== (null === xw || void 0 === xw ? void 0 : xw.has(mw))) return {
+                  code: ww,
+                  where: dw
                 };
-                if (!(null === wK || /\breplace the line\b/i.test(wK) || [...wK.matchAll(qK)].some((KK => {
-                    let [wK] = KK;
-                    return IK(wK, gK.object)
+                if (!(null === dw || /\breplace the line\b/i.test(dw) || [...dw.matchAll(Nw)].some((ww => {
+                    let [dw] = ww;
+                    return yw(dw, Pw.object)
                   })))) return {
-                  code: KK,
-                  where: wK
+                  code: ww,
+                  where: dw
                 };
-                const bK = null === rK || void 0 === rK ? void 0 : rK.get(sK),
-                  CK = null === wK ? null : YK.exec(wK),
-                  DK = void 0 !== bK && bK.startsWith(`${LK}:`) ? bK : null !== CK && CK[1] === sK ? `${LK}: ${CK[2].trim()},` : null;
-                return null !== DK ? {
-                  code: HK,
-                  where: `${pK("Replace the line")} \`${DK}\` ${pK("inside")} \`${gK.object}\``
+                const Tw = null === Ww || void 0 === Ww ? void 0 : Ww.get(mw),
+                  Uw = null === dw ? null : Iw.exec(dw),
+                  iw = void 0 !== Tw && Tw.startsWith(`${Ew}:`) ? Tw : null !== Uw && Uw[1] === mw ? `${Ew}: ${Uw[2].trim()},` : null;
+                return null !== iw ? {
+                  code: fw,
+                  where: `${sw("Replace the line")} \`${iw}\` ${sw("inside")} \`${Pw.object}\``
                 } : {
-                  code: HK,
-                  where: void 0 === hK ? `${pK("Replace the line starting")} \`${LK}:\` ${pK("inside")} \`${gK.object}\`` : wK
+                  code: fw,
+                  where: void 0 === Jw ? `${sw("Replace the line starting")} \`${Ew}:\` ${sw("inside")} \`${Pw.object}\`` : dw
                 }
               }
 
-              function IK(KK, wK) {
-                return KK === wK || wK.startsWith(`${KK}.`)
+              function yw(ww, dw) {
+                return ww === dw || dw.startsWith(`${ww}.`)
               }
-            }, 10318: (KK, wK, iK) => {
-              iK.d(wK, {
-                C: () => qK,
-                F: () => PK,
-                H: () => UK,
-                L: () => QK,
-                P: () => sK,
-                d: () => jK,
-                g: () => VK,
-                h: () => XK,
-                i: () => tK,
-                l: () => vK,
-                o: () => WK,
-                r: () => AK,
-                t: () => aK,
-                u: () => YK,
-                w: () => gK,
-                x: () => RK,
-                y: () => uK
+            }, 10151: (ww, dw, xw) => {
+              xw.d(dw, {
+                A: () => tw,
+                D: () => Vw,
+                E: () => Nw,
+                I: () => nw,
+                L: () => Hw,
+                P: () => Sw,
+                S: () => mw,
+                b: () => Dw,
+                e: () => Ow,
+                h: () => vw,
+                j: () => Yw,
+                l: () => bw,
+                n: () => Cw,
+                q: () => ow,
+                t: () => Kw,
+                u: () => Iw,
+                y: () => Pw
               });
-              var pK = iK(8714);
-              const aK = 2e3,
-                AK = 2e4;
+              var sw = xw(8600);
+              const Kw = 2e3,
+                ow = 2e4;
 
-              function XK(KK) {
-                return KK.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
+              function vw(ww) {
+                return ww.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
               }
 
-              function VK(KK) {
-                return KK.replace(/\$/g, "\\$")
+              function Ow(ww) {
+                return ww.replace(/\$/g, "\\$")
               }
-              const rK = /[.!?](?=\s|\*|_|$)|\n|$/g;
+              const Ww = /[.!?](?=\s|\*|_|$)|\n|$/g;
 
-              function QK(KK, wK) {
-                rK.lastIndex = wK;
-                const iK = rK.exec(KK);
-                return iK.index + iK[0].length
-              }
-
-              function WK(KK) {
-                return (0, pK.s)(KK, /\s+/g, (0, pK.p)(".!?")).flatMap((KK => KK.split("\n")))
+              function Sw(ww, dw) {
+                Ww.lastIndex = dw;
+                const xw = Ww.exec(ww);
+                return xw.index + xw[0].length
               }
 
-              function UK(KK, wK) {
-                let iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : wK;
-                const pK = [...KK.matchAll(/[.!?](?!\d)(?=\s|$)/g)].map((KK => KK.index)),
-                  aK = pK.filter((KK => KK < wK)),
-                  AK = pK.find((KK => KK >= iK));
-                return [0 === aK.length ? 0 : aK.at(-1) + 1, void 0 === AK ? KK.length : AK + 1]
+              function Cw(ww) {
+                return (0, sw.F)(ww, /\s+/g, (0, sw.z)(".!?")).flatMap((ww => ww.split("\n")))
               }
 
-              function vK(KK, wK) {
-                const iK = KK.charCodeAt(wK - 1);
-                return KK.slice(0, wK > 0 && wK < KK.length && iK >= 55296 && iK <= 56319 ? wK - 1 : wK)
+              function Hw(ww, dw) {
+                let xw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : dw;
+                const sw = [...ww.matchAll(/[.!?](?!\d)(?=\s|$)/g)].map((ww => ww.index)),
+                  Kw = sw.filter((ww => ww < dw)),
+                  ow = sw.find((ww => ww >= xw));
+                return [0 === Kw.length ? 0 : Kw.at(-1) + 1, void 0 === ow ? ww.length : ow + 1]
               }
 
-              function sK(KK, wK) {
-                return `${wK}${KK.replace(/\\/g,"\\\\").split(wK).join(`\\${wK}`)}${wK}`
+              function bw(ww, dw) {
+                const xw = ww.charCodeAt(dw - 1);
+                return ww.slice(0, dw > 0 && dw < ww.length && xw >= 55296 && xw <= 56319 ? dw - 1 : dw)
               }
 
-              function jK(KK) {
-                return KK.charAt(0).toUpperCase() + KK.slice(1)
+              function mw(ww, dw) {
+                return `${dw}${ww.replace(/\\/g,"\\\\").split(dw).join(`\\${dw}`)}${dw}`
               }
 
-              function tK(KK) {
-                return Math.round(KK).toLocaleString("en-US")
+              function Dw(ww) {
+                return ww.charAt(0).toUpperCase() + ww.slice(1)
               }
 
-              function RK(KK) {
-                return KK.replace(/([a-z\d])([A-Z])/g, "$1 $2").toLowerCase().split(/[^a-z\d]+/).filter((KK => "" !== KK))
-              }
-              const cK = 3;
-
-              function PK(KK, wK) {
-                return RK(KK).filter((KK => KK.length >= cK && !/\d/.test(KK))).map((KK => `${KK} ${wK}`))
+              function Yw(ww) {
+                return Math.round(ww).toLocaleString("en-US")
               }
 
-              function uK(KK) {
-                return KK.split(/[\s:_]+/).filter((KK => "" !== KK)).map(XK).join("[`:_\\s]+")
+              function tw(ww) {
+                return ww.replace(/([a-z\d])([A-Z])/g, "$1 $2").toLowerCase().split(/[^a-z\d]+/).filter((ww => "" !== ww))
+              }
+              const Mw = 3;
+
+              function nw(ww, dw) {
+                return tw(ww).filter((ww => ww.length >= Mw && !/\d/.test(ww))).map((ww => `${ww} ${dw}`))
               }
 
-              function YK(KK) {
-                return RK(KK.split(".").pop())
+              function Vw(ww) {
+                return ww.split(/[\s:_]+/).filter((ww => "" !== ww)).map(vw).join("[`:_\\s]+")
               }
 
-              function qK(KK) {
-                return KK.replace(/([a-z0-9])([A-Z])/g, "$1 $2").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim()
+              function Iw(ww) {
+                return tw(ww.split(".").pop())
               }
 
-              function gK(KK) {
-                let wK = null;
+              function Nw(ww) {
+                return ww.replace(/([a-z0-9])([A-Z])/g, "$1 $2").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim()
+              }
+
+              function Pw(ww) {
+                let dw = null;
                 return () => {
-                  const iK = wK ??= KK();
-                  return iK.catch((() => {
-                    wK === iK && (wK = null)
-                  })), iK
+                  const xw = dw ??= ww();
+                  return xw.catch((() => {
+                    dw === xw && (dw = null)
+                  })), xw
                 }
               }
             }
           };
           Object.freeze(modules);
-          for (const KK in modules) Object.freeze(modules[KK]);
+          for (const ww in modules) Object.freeze(modules[ww]);

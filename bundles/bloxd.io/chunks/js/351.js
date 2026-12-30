@@ -1,72 +1,72 @@
 export const id = 351;
 export const ids = [351];
 export const modules = {
-  44871: (KK, wK, iK) => {
-    iK.r(wK), iK.d(wK, {
-      iconPackKib: () => vK,
-      loadIconPack: () => rK,
-      packedBlockTexture: () => WK,
-      packedItemSprite: () => UK
+  44905: (ww, dw, xw) => {
+    xw.r(dw), xw.d(dw, {
+      iconPackKib: () => bw,
+      loadIconPack: () => Ww,
+      packedBlockTexture: () => Cw,
+      packedItemSprite: () => Hw
     });
-    let pK = null,
-      aK = null,
-      AK = null;
-    const XK = new Map,
-      VK = new Set;
+    let sw = null,
+      Kw = null,
+      ow = null;
+    const vw = new Map,
+      Ow = new Set;
 
-    function rK() {
-      const KK = "static/media/iconpack.edc28d1e9c454a49.bin";
-      return AK ??= (async () => {
-        const wK = await fetch(`${iK.p}${KK}`, {
+    function Ww() {
+      const ww = "static/media/iconpack.edc28d1e9c454a49.bin";
+      return ow ??= (async () => {
+        const dw = await fetch(`${xw.p}${ww}`, {
           priority: "low"
         });
-        if (!wK.ok) throw new Error(`HTTP ${wK.status}`);
-        const AK = await wK.blob(),
-          XK = new DataView(await AK.slice(0, 4).arrayBuffer()).getUint32(0, !0),
-          VK = JSON.parse(await AK.slice(4, 4 + XK).text());
-        let rK = 4 + XK;
-        const QK = KK => {
-            const wK = new Map;
-            for (const [iK, pK] of KK) wK.set(iK, {
-              start: rK,
-              end: rK + pK
-            }), rK += pK;
-            return wK
+        if (!dw.ok) throw new Error(`HTTP ${dw.status}`);
+        const ow = await dw.blob(),
+          vw = new DataView(await ow.slice(0, 4).arrayBuffer()).getUint32(0, !0),
+          Ow = JSON.parse(await ow.slice(4, 4 + vw).text());
+        let Ww = 4 + vw;
+        const Sw = ww => {
+            const dw = new Map;
+            for (const [xw, sw] of ww) dw.set(xw, {
+              start: Ww,
+              end: Ww + sw
+            }), Ww += sw;
+            return dw
           },
-          WK = QK(VK.blocks),
-          UK = QK(VK.items);
-        if (rK !== AK.size) throw new Error(`its header lists ${rK} bytes of its ${AK.size}`);
-        return pK = AK, aK = {
-          blocks: WK,
-          items: UK
+          Cw = Sw(Ow.blocks),
+          Hw = Sw(Ow.items);
+        if (Ww !== ow.size) throw new Error(`its header lists ${Ww} bytes of its ${ow.size}`);
+        return sw = ow, Kw = {
+          blocks: Cw,
+          items: Hw
         }, !0
-      })().catch((KK => (AK = null, console.warn("[bloxd-wasm-client] the packed icon files did not load (the next join fetches them again)", KK), !1))), AK
+      })().catch((ww => (ow = null, console.warn("[bloxd-wasm-client] the packed icon files did not load (the next join fetches them again)", ww), !1))), ow
     }
 
-    function QK(KK, wK, iK) {
-      if (null === iK) return null;
-      const AK = `${KK}/${wK}`;
-      if (null === pK || null === aK) return VK.add(AK), iK;
-      const rK = XK.get(AK);
-      if (void 0 !== rK) return rK;
-      const QK = aK[KK].get(wK);
-      if (void 0 === QK || VK.has(AK)) return iK;
-      const WK = URL.createObjectURL(pK.slice(QK.start, QK.end, "image/png"));
-      return XK.set(AK, WK), WK
+    function Sw(ww, dw, xw) {
+      if (null === xw) return null;
+      const ow = `${ww}/${dw}`;
+      if (null === sw || null === Kw) return Ow.add(ow), xw;
+      const Ww = vw.get(ow);
+      if (void 0 !== Ww) return Ww;
+      const Sw = Kw[ww].get(dw);
+      if (void 0 === Sw || Ow.has(ow)) return xw;
+      const Cw = URL.createObjectURL(sw.slice(Sw.start, Sw.end, "image/png"));
+      return vw.set(ow, Cw), Cw
     }
 
-    function WK(KK, wK) {
-      return QK("blocks", KK, wK)
+    function Cw(ww, dw) {
+      return Sw("blocks", ww, dw)
     }
 
-    function UK(KK, wK) {
-      return QK("items", KK, wK)
+    function Hw(ww, dw) {
+      return Sw("items", ww, dw)
     }
 
-    function vK() {
-      return null === pK ? 0 : Math.round(pK.size / 1024)
+    function bw() {
+      return null === sw ? 0 : Math.round(sw.size / 1024)
     }
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

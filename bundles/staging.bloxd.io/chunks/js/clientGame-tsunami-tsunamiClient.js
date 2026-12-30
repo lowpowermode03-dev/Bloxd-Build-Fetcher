@@ -1,116 +1,116 @@
 export const id = 35;
 export const ids = [35];
 export const modules = {
-  66804: (KK, wK, iK) => {
-    iK.r(wK), iK.d(wK, {
-      default: () => VK
+  66357: (ww, dw, xw) => {
+    xw.r(dw), xw.d(dw, {
+      default: () => Ow
     });
-    var pK = iK(10827);
-    const aK = 1e3 / 3;
+    var sw = xw(10608);
+    const Kw = 1e3 / 3;
 
-    function AK(KK, wK, iK) {
-      if ("parenthetical-seconds" === wK) return ` (${KK}s)`;
-      const pK = `${Math.floor(KK/60)}:${(KK%60).toString().padStart(2,"0")}`;
-      return iK ? `${iK}${pK}` : pK
+    function ow(ww, dw, xw) {
+      if ("parenthetical-seconds" === dw) return ` (${ww}s)`;
+      const sw = `${Math.floor(ww/60)}:${(ww%60).toString().padStart(2,"0")}`;
+      return xw ? `${xw}${sw}` : sw
     }
 
-    function XK(KK, wK, iK, aK, AK) {
-      var XK;
-      const VK = {
-        ...aK.baseNametag
+    function vw(ww, dw, xw, Kw, ow) {
+      var vw;
+      const Ow = {
+        ...Kw.baseNametag
       };
-      VK.content = [...null !== (XK = aK.baseNametag.content) && void 0 !== XK ? XK : [], {
+      Ow.content = [...null !== (vw = Kw.baseNametag.content) && void 0 !== vw ? vw : [], {
         str: " "
       }, {
         icon: "Gold Coin"
       }, {
-        str: `: ${(0,pK.c)(AK)}`
-      }], KK.setOtherEntitySetting(wK, iK, "nameTagInfo", VK)
+        str: `: ${(0,sw.b)(ow)}`
+      }], ww.setOtherEntitySetting(dw, xw, "nameTagInfo", Ow)
     }
-    const VK = function(KK, wK, iK, pK) {
-      let VK, {
-        localPlayerId: rK
-      } = pK;
-      const QK = new Map,
-        WK = new Map;
-      let UK = 0,
-        vK = 0;
+    const Ow = function(ww, dw, xw, sw) {
+      let Ow, {
+        localPlayerId: Ww
+      } = sw;
+      const Sw = new Map,
+        Cw = new Map;
+      let Hw = 0,
+        bw = 0;
       return {
-        onCreate: KK => {
-          VK = KK
+        onCreate: ww => {
+          Ow = ww
         },
-        wv: KK => {
-          const wK = Date.now();
-          for (const [pK, aK] of QK) {
-            const KK = Math.floor((wK - aK.startTime) / 1e3),
-              XK = Math.max(0, aK.remainingSeconds - KK);
-            if (XK === aK.lastRenderedSecond) continue;
-            aK.lastRenderedSecond = XK;
-            const WK = {
-                str: AK(XK, aK.format, aK.prefix),
-                style: aK.style
+        rb: ww => {
+          const dw = Date.now();
+          for (const [sw, Kw] of Sw) {
+            const ww = Math.floor((dw - Kw.startTime) / 1e3),
+              vw = Math.max(0, Kw.remainingSeconds - ww);
+            if (vw === Kw.lastRenderedSecond) continue;
+            Kw.lastRenderedSecond = vw;
+            const Cw = {
+                str: ow(vw, Kw.format, Kw.prefix),
+                style: Kw.style
               },
-              UK = {
-                ...aK.baseNametag
+              Hw = {
+                ...Kw.baseNametag
               };
-            var iK;
-            if ("content" === aK.location) UK.content = [...null !== (iK = aK.baseNametag.content) && void 0 !== iK ? iK : [], WK];
-            else UK.subtitle = [WK];
-            VK.setOtherEntitySetting(rK, pK, "nameTagInfo", UK), XK <= 0 && QK.delete(pK)
+            var xw;
+            if ("content" === Kw.location) Hw.content = [...null !== (xw = Kw.baseNametag.content) && void 0 !== xw ? xw : [], Cw];
+            else Hw.subtitle = [Cw];
+            Ow.setOtherEntitySetting(Ww, sw, "nameTagInfo", Hw), vw <= 0 && Sw.delete(sw)
           }
-          if (WK.size > 0 && wK - UK >= aK) {
-            UK = wK, vK = (vK + 1) % 3;
-            let KK = 0;
-            for (const [iK, pK] of WK) {
-              if (KK++ % 3 !== vK) continue;
-              const aK = Math.floor((wK - pK.startTime) / 1e3);
-              if (aK === pK.lastRenderedSecond) continue;
-              pK.lastRenderedSecond = aK;
-              const AK = pK.accumulatedIncome + pK.incomePerSecond * BigInt(aK);
-              XK(VK, rK, iK, pK, AK)
+          if (Cw.size > 0 && dw - Hw >= Kw) {
+            Hw = dw, bw = (bw + 1) % 3;
+            let ww = 0;
+            for (const [xw, sw] of Cw) {
+              if (ww++ % 3 !== bw) continue;
+              const Kw = Math.floor((dw - sw.startTime) / 1e3);
+              if (Kw === sw.lastRenderedSecond) continue;
+              sw.lastRenderedSecond = Kw;
+              const ow = sw.accumulatedIncome + sw.incomePerSecond * BigInt(Kw);
+              vw(Ow, Ww, xw, sw, ow)
             }
           }
         },
-        onReceivedMessageFromServer: (KK, wK) => {
-          if ("startCountdown" === KK) QK.set(wK.eId, {
-            baseNametag: wK.baseNametag,
-            remainingSeconds: wK.remainingSeconds,
+        onReceivedMessageFromServer: (ww, dw) => {
+          if ("startCountdown" === ww) Sw.set(dw.eId, {
+            baseNametag: dw.baseNametag,
+            remainingSeconds: dw.remainingSeconds,
             startTime: Date.now(),
-            format: wK.format,
-            location: wK.location,
-            prefix: wK.prefix,
-            style: wK.style,
+            format: dw.format,
+            location: dw.location,
+            prefix: dw.prefix,
+            style: dw.style,
             lastRenderedSecond: -1
           });
-          else if ("stopCountdown" === KK) QK.delete(wK.eId);
-          else if ("startIncomeTicking" === KK) {
-            const KK = {
-              baseNametag: wK.baseNametag,
-              accumulatedIncome: BigInt(wK.accumulatedIncome),
-              incomePerSecond: BigInt(wK.incomePerSecond),
+          else if ("stopCountdown" === ww) Sw.delete(dw.eId);
+          else if ("startIncomeTicking" === ww) {
+            const ww = {
+              baseNametag: dw.baseNametag,
+              accumulatedIncome: BigInt(dw.accumulatedIncome),
+              incomePerSecond: BigInt(dw.incomePerSecond),
               startTime: Date.now(),
               lastRenderedSecond: -1
             };
-            WK.set(wK.eId, KK), XK(VK, rK, wK.eId, KK, KK.accumulatedIncome)
-          } else "stopIncomeTicking" === KK && WK.delete(wK.eId) && VK.setOtherEntitySetting(rK, wK.eId, "nameTagInfo", {
+            Cw.set(dw.eId, ww), vw(Ow, Ww, dw.eId, ww, ww.accumulatedIncome)
+          } else "stopIncomeTicking" === ww && Cw.delete(dw.eId) && Ow.setOtherEntitySetting(Ww, dw.eId, "nameTagInfo", {
             content: []
           })
         },
-        onPlayerAltAction: (KK, wK, iK, pK, aK, AK) => {
-          if (AK && "Mesh" === VK.getEntityType(AK)) {
-            const wK = VK.getEntityName(AK);
-            "Upgrades" === wK ? VK.openShop(KK, !1, "Upgrades") : "Items" === wK ? VK.openShop(KK, !1, "Items") : "Prestige" === wK ? VK.openShop(KK, !1, "Prestige") : "Collections" === wK ? VK.openShop(KK, !1, "Collections") : "Base Skins" === wK ? VK.openShop(KK, !1, "Base Skins") : "Gauntlet" === wK ? VK.openShop(KK, !1, "Gauntlet") : "Diamond Shop" === wK && VK.openShop(KK, !1, "Diamond Shop")
+        onPlayerAltAction: (ww, dw, xw, sw, Kw, ow) => {
+          if (ow && "Mesh" === Ow.getEntityType(ow)) {
+            const dw = Ow.getEntityName(ow);
+            "Upgrades" === dw ? Ow.openShop(ww, !1, "Upgrades") : "Items" === dw ? Ow.openShop(ww, !1, "Items") : "Prestige" === dw ? Ow.openShop(ww, !1, "Prestige") : "Collections" === dw ? Ow.openShop(ww, !1, "Collections") : "Base Skins" === dw ? Ow.openShop(ww, !1, "Base Skins") : "Gauntlet" === dw ? Ow.openShop(ww, !1, "Gauntlet") : "Diamond Shop" === dw && Ow.openShop(ww, !1, "Diamond Shop")
           }
         }
       }
     }
   },
-  10827: (KK, wK, iK) => {
-    iK.d(wK, {
-      c: () => aK,
-      e: () => XK
+  10608: (ww, dw, xw) => {
+    xw.d(dw, {
+      b: () => Kw,
+      c: () => vw
     });
-    const pK = [{
+    const sw = [{
       threshold: 10n ** 180n,
       suffix: "NoQig"
     }, {
@@ -292,67 +292,67 @@ export const modules = {
       suffix: "K"
     }];
 
-    function aK(KK) {
-      let wK, iK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
-      if ("number" === typeof KK) {
-        if (!Number.isFinite(KK)) return "0";
-        if (Math.abs(KK) < 100) {
-          const wK = KK < 0 ? "-" : "",
-            iK = Math.abs(KK);
-          return iK >= 10 ? `${wK}${iK.toFixed(1).replace(/\.0$/,"")}` : `${wK}${iK.toFixed(2).replace(/\.?0+$/,"")}`
+    function Kw(ww) {
+      let dw, xw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
+      if ("number" === typeof ww) {
+        if (!Number.isFinite(ww)) return "0";
+        if (Math.abs(ww) < 100) {
+          const dw = ww < 0 ? "-" : "",
+            xw = Math.abs(ww);
+          return xw >= 10 ? `${dw}${xw.toFixed(1).replace(/\.0$/,"")}` : `${dw}${xw.toFixed(2).replace(/\.?0+$/,"")}`
         }
-        wK = BigInt(Math.floor(KK))
-      } else wK = KK;
-      const aK = wK < 0n ? -wK : wK,
-        AK = wK < 0n ? "-" : "",
-        XK = aK.toString();
-      if (XK.length <= iK) return `${AK}${XK}`;
-      const VK = 3 * Math.floor((XK.length - 1) / 3);
-      if (VK < 3) return `${AK}${XK}`;
-      if (VK > 3 * pK.length) {
-        const KK = XK[0],
-          wK = XK.slice(1, 3).replace(/0+$/, "");
-        return `${AK}${wK?`${KK}.${wK}`:KK}e${XK.length-1}`
+        dw = BigInt(Math.floor(ww))
+      } else dw = ww;
+      const Kw = dw < 0n ? -dw : dw,
+        ow = dw < 0n ? "-" : "",
+        vw = Kw.toString();
+      if (vw.length <= xw) return `${ow}${vw}`;
+      const Ow = 3 * Math.floor((vw.length - 1) / 3);
+      if (Ow < 3) return `${ow}${vw}`;
+      if (Ow > 3 * sw.length) {
+        const ww = vw[0],
+          dw = vw.slice(1, 3).replace(/0+$/, "");
+        return `${ow}${dw?`${ww}.${dw}`:ww}e${vw.length-1}`
       }
       const {
-        threshold: rK,
-        suffix: QK
-      } = pK[pK.length - VK / 3], WK = aK / rK, UK = Number(1000n * (aK % rK) / rK), vK = Number(WK) + UK / 1e3;
-      let sK;
-      return sK = vK >= 100 ? Math.floor(vK).toString() : vK >= 10 ? vK.toFixed(1).replace(/\.0$/, "") : vK.toFixed(2).replace(/\.?0+$/, ""), `${AK}${sK}${QK}`
+        threshold: Ww,
+        suffix: Sw
+      } = sw[sw.length - Ow / 3], Cw = Kw / Ww, Hw = Number(1000n * (Kw % Ww) / Ww), bw = Number(Cw) + Hw / 1e3;
+      let mw;
+      return mw = bw >= 100 ? Math.floor(bw).toString() : bw >= 10 ? bw.toFixed(1).replace(/\.0$/, "") : bw.toFixed(2).replace(/\.?0+$/, ""), `${ow}${mw}${Sw}`
     }
-    const AK = pK.map((KK => {
+    const ow = sw.map((ww => {
       let {
-        threshold: wK,
-        suffix: iK
-      } = KK;
+        threshold: dw,
+        suffix: xw
+      } = ww;
       return {
-        threshold: Number(wK),
-        suffix: iK
+        threshold: Number(dw),
+        suffix: xw
       }
-    })).filter((KK => {
+    })).filter((ww => {
       let {
-        threshold: wK
-      } = KK;
-      return Number.isFinite(wK)
+        threshold: dw
+      } = ww;
+      return Number.isFinite(dw)
     }));
 
-    function XK(KK) {
-      const wK = Math.abs(KK),
-        iK = KK < 0 ? "-" : "";
+    function vw(ww) {
+      const dw = Math.abs(ww),
+        xw = ww < 0 ? "-" : "";
       for (const {
-          threshold: pK,
-          suffix: aK
+          threshold: sw,
+          suffix: Kw
         }
-        of AK)
-        if (wK >= pK) {
-          const KK = wK / pK;
-          if (KK >= 1e3) return `${iK}${wK.toExponential(2).replace("e+","e")}`;
-          let AK;
-          return AK = KK >= 100 ? Math.floor(KK).toString() : KK >= 10 ? KK.toFixed(1).replace(/\.0$/, "") : KK.toFixed(2).replace(/\.?0+$/, ""), `${iK}${AK}${aK}`
-        } return `${iK}${wK}`
+        of ow)
+        if (dw >= sw) {
+          const ww = dw / sw;
+          if (ww >= 1e3) return `${xw}${dw.toExponential(2).replace("e+","e")}`;
+          let ow;
+          return ow = ww >= 100 ? Math.floor(ww).toString() : ww >= 10 ? ww.toFixed(1).replace(/\.0$/, "") : ww.toFixed(2).replace(/\.?0+$/, ""), `${xw}${ow}${Kw}`
+        } return `${xw}${dw}`
     }
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

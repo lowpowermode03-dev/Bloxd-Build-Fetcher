@@ -1,45 +1,45 @@
 export const id = 154;
 export const ids = [154];
 export const modules = {
-  10510: (KK, wK, iK) => {
-    iK.r(wK), iK.d(wK, {
-      default: () => si
+  10313: (ww, dw, xw) => {
+    xw.r(dw), xw.d(dw, {
+      default: () => Dx
     });
-    iK(8724);
-    var pK = iK(59),
-      aK = iK(2037),
-      AK = iK(1496),
-      XK = iK(1884),
-      VK = iK(1988),
-      rK = iK(1974),
-      QK = iK(1388),
-      WK = iK(1397),
-      UK = iK(1135),
-      vK = iK(10519),
-      sK = iK(10525),
-      jK = iK(8047),
-      tK = iK(10537),
-      RK = iK(10469),
-      cK = iK(10478),
-      PK = (iK(10476), iK(438)),
-      uK = iK(1561),
-      YK = iK(710),
-      qK = iK(2018),
-      gK = iK(7734),
-      IK = iK(2029),
-      LK = iK(8732),
-      HK = iK(1574),
-      hK = iK(2337),
-      NK = iK(6367),
-      bK = iK(3165),
-      CK = iK(1368);
-    const DK = 8,
-      JK = "q";
-    async function MK(KK, wK) {
-      const iK = await qK.e.getPublishedGamePreviews(KK, {
-        searchQuery: wK,
+    xw(8617);
+    var sw = xw(66),
+      Kw = xw(2138),
+      ow = xw(1567),
+      vw = xw(1943),
+      Ow = xw(2059),
+      Ww = xw(2053),
+      Sw = xw(1470),
+      Cw = xw(1473),
+      Hw = xw(1189),
+      bw = xw(10321),
+      mw = xw(10324),
+      Dw = xw(7955),
+      Yw = xw(10336),
+      tw = xw(10279),
+      Mw = xw(10288),
+      nw = (xw(10286), xw(486)),
+      Vw = xw(1635),
+      Iw = xw(801),
+      Nw = xw(2100),
+      Pw = xw(7659),
+      yw = xw(2125),
+      Ew = xw(8621),
+      fw = xw(1649),
+      Jw = xw(2456),
+      pw = xw(6313),
+      Tw = xw(3215),
+      Uw = xw(1446);
+    const iw = 8,
+      aw = "q";
+    async function Aw(ww, dw) {
+      const xw = await Nw.d.getPublishedGamePreviews(ww, {
+        searchQuery: dw,
         pageNumber: 1,
-        pageSize: DK,
+        pageSize: iw,
         onlyFavouriteGames: !1,
         onlyOwnedGames: !1,
         onlyApprovedGames: !1,
@@ -47,647 +47,647 @@ export const modules = {
         gameCategories: [],
         upAndComing: !1
       });
-      return (0, PK.Cb)(iK.results)
+      return (0, nw.Cb)(xw.results)
     }
 
-    function OK(KK) {
-      var wK, iK;
+    function jw(ww) {
+      var dw, xw;
       let {
-        game: pK,
-        opening: aK,
-        dimmed: rK,
-        failed: QK,
-        onOpen: WK
-      } = KK;
+        game: sw,
+        opening: Kw,
+        dimmed: Ww,
+        failed: Sw,
+        onOpen: Cw
+      } = ww;
       const {
-        t: UK
-      } = (0, AK.C)();
-      return (0, CK.jsxs)("li", {
-        children: [(0, CK.jsxs)("button", {
+        t: Hw
+      } = (0, ow.I)();
+      return (0, Uw.jsxs)("li", {
+        children: [(0, Uw.jsxs)("button", {
           type: "button",
           className: "StudioMonetiseGame",
-          "aria-disabled": aK || rK,
-          "aria-busy": aK,
-          onClick: WK,
-          children: [(0, CK.jsx)("span", {
+          "aria-disabled": Kw || Ww,
+          "aria-busy": Kw,
+          onClick: Cw,
+          children: [(0, Uw.jsx)("span", {
             className: "StudioMonetiseFoundThumbnail",
-            children: (0, CK.jsx)(LK.d, {
-              game: pK
+            children: (0, Uw.jsx)(Ew.c, {
+              game: sw
             })
-          }), (0, CK.jsxs)("span", {
+          }), (0, Uw.jsxs)("span", {
             className: "StudioMonetiseGameText",
-            children: [(0, CK.jsx)("span", {
+            children: [(0, Uw.jsx)("span", {
               className: "StudioMonetiseGameTitle",
-              children: pK.name
-            }), (0, CK.jsxs)("span", {
+              children: sw.name
+            }), (0, Uw.jsxs)("span", {
               className: "StudioMonetiseGameCounts",
-              children: [(0, CK.jsx)("span", {
-                children: UK("studio:liveCcu", {
-                  players: (0, YK.I)(null !== (wK = pK.ccu) && void 0 !== wK ? wK : 0)
+              children: [(0, Uw.jsx)("span", {
+                children: Hw("studio:liveCcu", {
+                  players: (0, Iw.J)(null !== (dw = sw.ccu) && void 0 !== dw ? dw : 0)
                 })
-              }), (0, CK.jsxs)("span", {
-                title: UK("general:favourites"),
-                children: [(0, CK.jsx)(XK.b, {
+              }), (0, Uw.jsxs)("span", {
+                title: Hw("general:favourites"),
+                children: [(0, Uw.jsx)(vw.b, {
                   name: "heart"
-                }), " ", (0, YK.I)(null !== (iK = pK.favourites) && void 0 !== iK ? iK : 0)]
+                }), " ", (0, Iw.J)(null !== (xw = sw.favourites) && void 0 !== xw ? xw : 0)]
               })]
             })]
-          }), aK ? (0, CK.jsx)(VK.e, {
+          }), Kw ? (0, Uw.jsx)(Ow.b, {
             loaderType: "Secondary"
-          }) : (0, CK.jsx)(XK.b, {
+          }) : (0, Uw.jsx)(vw.b, {
             name: "arrow-right"
           })]
-        }), (0, CK.jsx)("div", {
+        }), (0, Uw.jsx)("div", {
           className: "StudioMonetiseFoundFailed",
           role: "status",
-          children: QK && UK("creatorMonetise:findOpenFailed")
+          children: Sw && Hw("creatorMonetise:findOpenFailed")
         })]
       })
     }
 
-    function dK(KK) {
+    function hw(ww) {
       let {
-        games: wK
-      } = KK;
+        games: dw
+      } = ww;
       const {
-        userContext: iK
-      } = (0, WK.c)(), aK = (0, IK.useNavigatePreserveSearch)(), [AK, XK] = (0, pK.useState)(null), [VK, rK] = (0, pK.useState)(null), QK = (0, bK.e)();
-      return (0, CK.jsx)(CK.Fragment, {
-        children: wK.map((KK => (0, CK.jsx)(OK, {
-          game: KK,
-          opening: AK === KK.schematicId,
-          dimmed: null !== AK && AK !== KK.schematicId,
-          failed: VK === KK.schematicId,
+        userContext: xw
+      } = (0, Cw.b)(), Kw = (0, yw.useNavigatePreserveSearch)(), [ow, vw] = (0, sw.useState)(null), [Ow, Ww] = (0, sw.useState)(null), Sw = (0, Tw.e)();
+      return (0, Uw.jsx)(Uw.Fragment, {
+        children: dw.map((ww => (0, Uw.jsx)(jw, {
+          game: ww,
+          opening: ow === ww.schematicId,
+          dimmed: null !== ow && ow !== ww.schematicId,
+          failed: Ow === ww.schematicId,
           onOpen: () => {
-            (async KK => {
-              if (null === AK) {
-                XK(KK), rK(null);
+            (async ww => {
+              if (null === ow) {
+                vw(ww), Ww(null);
                 try {
                   const {
-                    ownerDbId: wK
-                  } = await (0, tK.e)(iK, KK);
-                  QK.current && aK((0, cK.e)(wK, !0))
-                } catch (wK) {
-                  console.error("Failed to open a game's creator", wK), QK.current && (XK(null), rK(KK))
+                    ownerDbId: dw
+                  } = await (0, Yw.g)(xw, ww);
+                  Sw.current && Kw((0, Mw.c)(dw, !0))
+                } catch (dw) {
+                  console.error("Failed to open a game's creator", dw), Sw.current && (vw(null), Ww(ww))
                 }
               }
-            })(KK.schematicId)
+            })(ww.schematicId)
           }
-        }, KK.schematicId)))
+        }, ww.schematicId)))
       })
     }
-    const fK = (0, pK.memo)((function(KK) {
-      var wK;
+    const qw = (0, sw.memo)((function(ww) {
+      var dw;
       let {
-        player: iK,
-        games: pK
-      } = KK;
+        player: xw,
+        games: sw
+      } = ww;
       const {
-        t: aK
-      } = (0, AK.C)(), VK = "fulfilled" === iK.status ? iK.value : null, rK = "fulfilled" === pK.status ? pK.value : [], QK = null === VK && 0 === rK.length, WK = "rejected" === iK.status && "rejected" === pK.status, UK = [QK && !WK ? (vK = "rejected" === iK.status, sK = "rejected" === pK.status, vK ? "creatorMonetise:findNoGames" : sK ? "creatorMonetise:findNoPlayer" : "creatorMonetise:findNothing") : null, "rejected" === iK.status ? "creatorMonetise:findPlayersFailed" : null, "rejected" === pK.status ? "creatorMonetise:findGamesFailed" : null];
-      var vK, sK;
-      return (0, CK.jsxs)(CK.Fragment, {
-        children: [!QK && (0, CK.jsxs)("ul", {
+        t: Kw
+      } = (0, ow.I)(), Ow = "fulfilled" === xw.status ? xw.value : null, Ww = "fulfilled" === sw.status ? sw.value : [], Sw = null === Ow && 0 === Ww.length, Cw = "rejected" === xw.status && "rejected" === sw.status, Hw = [Sw && !Cw ? (bw = "rejected" === xw.status, mw = "rejected" === sw.status, bw ? "creatorMonetise:findNoGames" : mw ? "creatorMonetise:findNoPlayer" : "creatorMonetise:findNothing") : null, "rejected" === xw.status ? "creatorMonetise:findPlayersFailed" : null, "rejected" === sw.status ? "creatorMonetise:findGamesFailed" : null];
+      var bw, mw;
+      return (0, Uw.jsxs)(Uw.Fragment, {
+        children: [!Sw && (0, Uw.jsxs)("ul", {
           className: "StudioMonetiseGames",
-          children: [null !== VK && (0, CK.jsx)("li", {
-            children: (0, CK.jsxs)(IK.LinkPreserveSearch, {
+          children: [null !== Ow && (0, Uw.jsx)("li", {
+            children: (0, Uw.jsxs)(yw.LinkPreserveSearch, {
               className: "StudioMonetiseGame",
-              to: (0, cK.e)(VK.dbId, !0),
-              children: [(0, CK.jsxs)("span", {
+              to: (0, Mw.c)(Ow.dbId, !0),
+              children: [(0, Uw.jsxs)("span", {
                 className: "StudioMonetiseGameText",
-                children: [(0, CK.jsx)("span", {
+                children: [(0, Uw.jsx)("span", {
                   className: "StudioMonetiseGameTitle",
-                  children: null !== (wK = VK.name) && void 0 !== wK ? wK : VK.dbId
-                }), (0, CK.jsx)("span", {
+                  children: null !== (dw = Ow.name) && void 0 !== dw ? dw : Ow.dbId
+                }), (0, Uw.jsx)("span", {
                   className: "StudioMonetiseGameCounts",
-                  children: aK("creatorMonetise:findPlayer")
+                  children: Kw("creatorMonetise:findPlayer")
                 })]
-              }), (0, CK.jsx)(XK.b, {
+              }), (0, Uw.jsx)(vw.b, {
                 name: "arrow-right"
               })]
             })
-          }), (0, CK.jsx)(dK, {
-            games: rK
+          }), (0, Uw.jsx)(hw, {
+            games: Ww
           })]
-        }), UK.map((KK => null !== KK && (0, CK.jsx)("div", {
+        }), Hw.map((ww => null !== ww && (0, Uw.jsx)("div", {
           className: "StudioMonetiseSectionNone",
-          children: aK(KK)
-        }, KK)))]
+          children: Kw(ww)
+        }, ww)))]
       })
     }));
 
-    function eK() {
-      var KK, wK;
+    function uw() {
+      var ww, dw;
       const {
-        t: iK
-      } = (0, AK.C)(), {
-        userContext: aK
-      } = (0, WK.c)(), [VK, QK] = (0, gK.o)(), UK = null !== (KK = null === (wK = VK.get(JK)) || void 0 === wK ? void 0 : wK.trim()) && void 0 !== KK ? KK : "", [vK, sK] = (0, pK.useState)(UK), [tK, RK] = (0, pK.useState)(!1), [cK, PK] = (0, pK.useState)(null), YK = (0, pK.useRef)(0), qK = (0, pK.useRef)(null), IK = (0, pK.useRef)(null), LK = KK => {
-        const wK = ++YK.current;
-        RK(!0), async function(KK, wK) {
-          const [iK, pK] = await Promise.allSettled([wK.length > uK.h ? null : (0, jK.l)(KK, wK), MK(KK, wK)]);
-          for (const aK of [iK, pK]) "rejected" === aK.status && console.error("Failed to search for a creator", aK.reason);
+        t: xw
+      } = (0, ow.I)(), {
+        userContext: Kw
+      } = (0, Cw.b)(), [Ow, Sw] = (0, Pw.o)(), Hw = null !== (ww = null === (dw = Ow.get(aw)) || void 0 === dw ? void 0 : dw.trim()) && void 0 !== ww ? ww : "", [bw, mw] = (0, sw.useState)(Hw), [Yw, tw] = (0, sw.useState)(!1), [Mw, nw] = (0, sw.useState)(null), Iw = (0, sw.useRef)(0), Nw = (0, sw.useRef)(null), yw = (0, sw.useRef)(null), Ew = ww => {
+        const dw = ++Iw.current;
+        tw(!0), async function(ww, dw) {
+          const [xw, sw] = await Promise.allSettled([dw.length > Vw.j ? null : (0, Dw.o)(ww, dw), Aw(ww, dw)]);
+          for (const Kw of [xw, sw]) "rejected" === Kw.status && console.error("Failed to search for a creator", Kw.reason);
           return {
-            player: iK,
-            games: pK
+            player: xw,
+            games: sw
           }
-        }(aK, KK).then((KK => {
-          wK === YK.current && (PK({
-            ...KK,
-            search: wK
-          }), RK(!1))
+        }(Kw, ww).then((ww => {
+          dw === Iw.current && (nw({
+            ...ww,
+            search: dw
+          }), tw(!1))
         }))
-      }, bK = () => {
-        const KK = vK.trim();
-        KK !== UK ? QK((wK => {
-          (0, gK.k)(wK, JK, "" === KK ? null : KK)
-        })) : "" === KK || tK || LK(KK)
+      }, Tw = () => {
+        const ww = bw.trim();
+        ww !== Hw ? Sw((dw => {
+          (0, Pw.k)(dw, aw, "" === ww ? null : ww)
+        })) : "" === ww || Yw || Ew(ww)
       };
-      return (0, pK.useEffect)((() => {
-        sK(UK), null !== qK.current && (qK.current.value = UK), "" === UK ? (YK.current++, PK(null), RK(!1)) : LK(UK)
-      }), [UK]), (0, NK.c)(IK, tK), (0, CK.jsxs)(HK.d, {
+      return (0, sw.useEffect)((() => {
+        mw(Hw), null !== Nw.current && (Nw.current.value = Hw), "" === Hw ? (Iw.current++, nw(null), tw(!1)) : Ew(Hw)
+      }), [Hw]), (0, pw.d)(yw, Yw), (0, Uw.jsxs)(fw.e, {
         level: 2,
         surface: "panel",
         as: "section",
         className: "StudioMonetiseSection StudioMonetiseCreatorFinder",
-        children: [(0, CK.jsxs)("h2", {
+        children: [(0, Uw.jsxs)("h2", {
           className: "StudioMonetiseSectionTitle",
-          children: [(0, CK.jsx)(XK.b, {
+          children: [(0, Uw.jsx)(vw.b, {
             name: "magnifying-glass"
-          }), iK("creatorMonetise:findTitle")]
-        }), (0, CK.jsxs)("div", {
+          }), xw("creatorMonetise:findTitle")]
+        }), (0, Uw.jsxs)("div", {
           className: "StudioMonetiseCreatorFinderSearch",
-          children: [(0, CK.jsx)(hK.d, {
-            domRef: qK,
-            defaultValue: UK,
-            placeholderText: iK("creatorMonetise:findPlaceholder"),
-            ariaLabel: iK("creatorMonetise:findPlaceholder"),
-            onValueChange: sK,
-            onEnter: bK,
+          children: [(0, Uw.jsx)(Jw.b, {
+            domRef: Nw,
+            defaultValue: Hw,
+            placeholderText: xw("creatorMonetise:findPlaceholder"),
+            ariaLabel: xw("creatorMonetise:findPlaceholder"),
+            onValueChange: mw,
+            onEnter: Tw,
             enterKeyHint: "search"
-          }), (0, CK.jsx)(rK.f, {
-            disabled: "" === vK.trim() && "" === UK,
-            loading: tK,
-            onClick: bK,
-            children: iK("general:search")
+          }), (0, Uw.jsx)(Ww.f, {
+            disabled: "" === bw.trim() && "" === Hw,
+            loading: Yw,
+            onClick: Tw,
+            children: xw("general:search")
           })]
-        }), null !== cK && (0, CK.jsx)("div", {
-          ref: IK,
+        }), null !== Mw && (0, Uw.jsx)("div", {
+          ref: yw,
           className: "StudioMonetiseFound",
-          children: (0, CK.jsx)(fK, {
-            player: cK.player,
-            games: cK.games
-          }, `${cK.search}|${tK}`)
+          children: (0, Uw.jsx)(qw, {
+            player: Mw.player,
+            games: Mw.games
+          }, `${Mw.search}|${Yw}`)
         })]
       })
     }
-    var oK = iK(10553),
-      FK = iK(2060),
-      ZK = iK(10557),
-      xK = iK(10546),
-      yK = iK(10763);
-    const zK = oK.q - 5;
+    var rw = xw(10352),
+      lw = xw(2164),
+      kw = xw(10361),
+      Qw = xw(10344),
+      Rw = xw(10544);
+    const zw = rw.o - 5;
 
-    function SK(KK) {
+    function ew(ww) {
       let {
-        canEdit: wK
-      } = KK;
+        canEdit: dw
+      } = ww;
       const {
-        t: iK
-      } = (0, AK.C)(), pK = (0, RK.p)(), aK = (0, CK.jsxs)(CK.Fragment, {
-        children: [iK("creatorMonetise:noGamesLink"), (0, CK.jsx)(XK.b, {
+        t: xw
+      } = (0, ow.I)(), sw = (0, tw.o)(), Kw = (0, Uw.jsxs)(Uw.Fragment, {
+        children: [xw("creatorMonetise:noGamesLink"), (0, Uw.jsx)(vw.b, {
           name: "arrow-right"
         })]
       });
-      return (0, CK.jsxs)(HK.d, {
+      return (0, Uw.jsxs)(fw.e, {
         level: 2,
         surface: "panel",
         className: "StudioMonetiseSection StudioMonetiseNoGames",
-        children: [(0, CK.jsx)(XK.b, {
+        children: [(0, Uw.jsx)(vw.b, {
           name: "gamepad"
-        }), (0, CK.jsx)("p", {
-          children: iK(wK ? "creatorMonetise:noGames" : "creatorMonetise:noGamesDev")
-        }), wK && pK && (0, CK.jsx)("span", {
+        }), (0, Uw.jsx)("p", {
+          children: xw(dw ? "creatorMonetise:noGames" : "creatorMonetise:noGamesDev")
+        }), dw && sw && (0, Uw.jsx)("span", {
           className: "StudioMonetiseLink StudioMonetiseLinkOff StudioMonetiseNoGamesLink",
-          children: aK
-        }), wK && !pK && (0, CK.jsx)(IK.LinkPreserveSearch, {
+          children: Kw
+        }), dw && !sw && (0, Uw.jsx)(yw.LinkPreserveSearch, {
           className: "StudioMonetiseLink StudioMonetiseNoGamesLink",
-          to: FK.B.myGames,
-          children: aK
+          to: lw.v.myGames,
+          children: Kw
         })]
       })
     }
 
-    function mK(KK) {
+    function Gw(ww) {
       let {
-        game: wK
-      } = KK;
+        game: dw
+      } = ww;
       const {
-        t: iK
-      } = (0, AK.C)(), pK = (0, RK.p)(), aK = wK.products.filter((KK => "membership" === KK.kind)).length, VK = wK.products.filter(oK.l).length, rK = wK.products.filter(yK.t).length;
-      return (0, CK.jsx)("li", {
-        children: (0, CK.jsxs)(IK.LinkPreserveSearch, {
+        t: xw
+      } = (0, ow.I)(), sw = (0, tw.o)(), Kw = dw.products.filter((ww => "membership" === ww.kind)).length, Ow = dw.products.filter(rw.j).length, Ww = dw.products.filter(Rw.x).length;
+      return (0, Uw.jsx)("li", {
+        children: (0, Uw.jsxs)(yw.LinkPreserveSearch, {
           className: "StudioMonetiseGame",
-          to: (0, cK.g)(wK.schematicId, pK),
-          children: [(0, CK.jsxs)("span", {
+          to: (0, Mw.f)(dw.schematicId, sw),
+          children: [(0, Uw.jsxs)("span", {
             className: "StudioMonetiseGameText",
-            children: [(0, CK.jsx)("span", {
+            children: [(0, Uw.jsx)("span", {
               className: "StudioMonetiseGameTitle",
-              children: wK.published ? wK.name : iK("creatorMonetise:gameDraft", {
-                name: wK.name
+              children: dw.published ? dw.name : xw("creatorMonetise:gameDraft", {
+                name: dw.name
               })
-            }), (0, CK.jsxs)("span", {
+            }), (0, Uw.jsxs)("span", {
               className: "StudioMonetiseGameCounts",
-              children: [iK("creatorMonetise:gameCounts", {
-                products: wK.products.length - aK,
-                memberships: aK
-              }), rK > 0 && (0, CK.jsx)("span", {
+              children: [xw("creatorMonetise:gameCounts", {
+                products: dw.products.length - Kw,
+                memberships: Kw
+              }), Ww > 0 && (0, Uw.jsx)("span", {
                 className: "StudioMonetiseGameRejected",
-                children: iK("creatorMonetise:gameRejected", {
-                  count: rK
+                children: xw("creatorMonetise:gameRejected", {
+                  count: Ww
                 })
-              }), VK > 0 && (0, CK.jsx)("span", {
+              }), Ow > 0 && (0, Uw.jsx)("span", {
                 className: "StudioMonetiseGameInReview",
-                children: iK("creatorMonetise:gameInReview", {
-                  count: VK
+                children: xw("creatorMonetise:gameInReview", {
+                  count: Ow
                 })
               })]
             })]
-          }), (0, CK.jsx)(XK.b, {
+          }), (0, Uw.jsx)(vw.b, {
             name: "arrow-right"
           })]
         })
       })
     }
 
-    function TK(KK) {
+    function Fw(ww) {
       let {
-        owner: wK,
-        justAccepted: iK,
-        state: pK
-      } = KK;
+        owner: dw,
+        justAccepted: xw,
+        state: sw
+      } = ww;
       const {
-        t: aK
-      } = (0, AK.C)(), rK = null === wK, QK = "loaded" === pK.status ? pK.data : null, WK = null === QK ? 0 : (0, xK.c)(QK);
-      return (0, CK.jsxs)(CK.Fragment, {
-        children: [iK && (0, CK.jsxs)("div", {
+        t: Kw
+      } = (0, ow.I)(), Ww = null === dw, Sw = "loaded" === sw.status ? sw.data : null, Cw = null === Sw ? 0 : (0, Qw.d)(Sw);
+      return (0, Uw.jsxs)(Uw.Fragment, {
+        children: [xw && (0, Uw.jsxs)("div", {
           className: "StudioMonetiseNotice StudioMonetiseNoticeSuccess",
-          children: [(0, CK.jsx)(XK.b, {
+          children: [(0, Uw.jsx)(vw.b, {
             name: "circle-check"
-          }), aK("creatorMonetise:accepted")]
-        }), "monetiseRevoked" === (null === wK || void 0 === wK ? void 0 : wK.tab) && (0, CK.jsxs)("div", {
+          }), Kw("creatorMonetise:accepted")]
+        }), "monetiseRevoked" === (null === dw || void 0 === dw ? void 0 : dw.tab) && (0, Uw.jsxs)("div", {
           className: "StudioMonetiseNotice",
-          children: [(0, CK.jsx)(XK.b, {
+          children: [(0, Uw.jsx)(vw.b, {
             name: "ban"
-          }), aK("creatorMonetise:offForCreator")]
-        }), "loading" === pK.status && (0, CK.jsx)("div", {
+          }), Kw("creatorMonetise:offForCreator")]
+        }), "loading" === sw.status && (0, Uw.jsx)("div", {
           className: "StudioPageLoader",
-          children: (0, CK.jsx)(VK.e, {})
-        }), "error" === pK.status && (0, CK.jsx)("div", {
+          children: (0, Uw.jsx)(Ow.b, {})
+        }), "error" === sw.status && (0, Uw.jsx)("div", {
           className: "StudioPageMessage",
-          children: aK("creatorMonetise:productsFailed")
-        }), null !== QK && 0 === QK.length && (0, CK.jsx)(SK, {
-          canEdit: rK
-        }), null !== QK && QK.length > 0 && (0, CK.jsxs)(HK.d, {
+          children: Kw("creatorMonetise:productsFailed")
+        }), null !== Sw && 0 === Sw.length && (0, Uw.jsx)(ew, {
+          canEdit: Ww
+        }), null !== Sw && Sw.length > 0 && (0, Uw.jsxs)(fw.e, {
           level: 2,
           surface: "panel",
           as: "section",
           className: "StudioMonetiseSection",
-          children: [(0, CK.jsxs)("h2", {
+          children: [(0, Uw.jsxs)("h2", {
             className: "StudioMonetiseSectionTitle",
-            children: [(0, CK.jsx)(XK.b, {
+            children: [(0, Uw.jsx)(vw.b, {
               name: "gamepad"
-            }), aK(rK ? "creatorMonetise:gamesTitle" : "creatorMonetise:gamesTitleDev")]
-          }), rK && WK >= zK && (0, CK.jsxs)("div", {
+            }), Kw(Ww ? "creatorMonetise:gamesTitle" : "creatorMonetise:gamesTitleDev")]
+          }), Ww && Cw >= zw && (0, Uw.jsxs)("div", {
             className: "StudioMonetiseNotice",
-            children: [(0, CK.jsx)(XK.b, {
+            children: [(0, Uw.jsx)(vw.b, {
               name: "hourglass"
-            }), aK("creatorMonetise:reviewCap", {
-              ...ZK.g,
-              count: WK
+            }), Kw("creatorMonetise:reviewCap", {
+              ...kw.c,
+              count: Cw
             })]
-          }), (0, CK.jsx)("ul", {
+          }), (0, Uw.jsx)("ul", {
             className: "StudioMonetiseGames",
-            children: QK.map((KK => (0, CK.jsx)(mK, {
-              game: KK
-            }, KK.schematicId)))
+            children: Sw.map((ww => (0, Uw.jsx)(Gw, {
+              game: ww
+            }, ww.schematicId)))
           })]
         })]
       })
     }
-    var GK = iK(8662),
-      EK = iK(10290),
-      kK = iK(10772);
+    var Zw = xw(8539),
+      Xw = xw(10121),
+      Bw = xw(10547);
 
-    function lK(KK, wK) {
-      const iK = new Set(KK);
-      for (const pK of wK) iK.add(pK.product.schematicId);
-      return [...iK]
+    function Lw(ww, dw) {
+      const xw = new Set(ww);
+      for (const sw of dw) xw.add(sw.product.schematicId);
+      return [...xw]
     }
 
-    function nK(KK) {
+    function gw(ww) {
       let {
-        items: wK,
-        games: iK
-      } = KK;
-      return iK.flatMap((KK => {
-        const iK = wK.filter((wK => wK.product.schematicId === KK));
-        return 0 === iK.length ? [] : [{
-          schematicId: KK,
-          items: iK
+        items: dw,
+        games: xw
+      } = ww;
+      return xw.flatMap((ww => {
+        const xw = dw.filter((dw => dw.product.schematicId === ww));
+        return 0 === xw.length ? [] : [{
+          schematicId: ww,
+          items: xw
         }]
       }))
     }
 
-    function BK(KK) {
-      var wK;
+    function wd(ww) {
+      var dw;
       let {
-        schematicId: iK,
-        items: pK
-      } = KK;
-      return null !== (wK = pK[0].gameName) && void 0 !== wK ? wK : iK
+        schematicId: xw,
+        items: sw
+      } = ww;
+      return null !== (dw = sw[0].gameName) && void 0 !== dw ? dw : xw
     }
 
-    function Kw(KK) {
+    function dd(ww) {
       let {
-        items: wK,
-        gamesWithMore: iK,
-        cursor: pK
-      } = KK;
+        items: dw,
+        gamesWithMore: xw,
+        cursor: sw
+      } = ww;
       return {
-        games: nK({
-          items: wK,
-          games: lK([], wK)
-        }).map((KK => ({
-          ...KK,
-          more: iK.includes(KK.schematicId) ? {
+        games: gw({
+          items: dw,
+          games: Lw([], dw)
+        }).map((ww => ({
+          ...ww,
+          more: xw.includes(ww.schematicId) ? {
             from: null
           } : null
         }))),
-        cursor: pK
+        cursor: sw
       }
     }
-    var ww = iK(10438),
-      iw = iK(10774),
-      pw = iK(10810);
+    var xd = xw(10251),
+      sd = xw(10552),
+      Kd = xw(10587);
 
-    function aw() {}
-    const Aw = (0, pK.memo)((function(KK) {
-      var wK, iK;
+    function od() {}
+    const vd = (0, sw.memo)((function(ww) {
+      var dw, xw;
       let {
-        game: pK,
-        counts: aK,
-        players: VK,
-        assets: rK,
-        review: QK,
-        footer: WK
-      } = KK;
+        game: sw,
+        counts: Kw,
+        players: Ow,
+        assets: Ww,
+        review: Sw,
+        footer: Cw
+      } = ww;
       const {
-        t: UK
-      } = (0, AK.C)(), {
-        schematicId: vK,
-        items: sK
-      } = pK, [{
-        product: jK,
-        ownerName: tK
-      }] = sK, RK = void 0 !== QK, PK = (null !== (wK = null === aK || void 0 === aK ? void 0 : aK.sold) && void 0 !== wK ? wK : 0) > 0 || sK.some((KK => "product" === KK.product.kind && null !== KK.product.live));
-      return (0, CK.jsxs)("li", {
+        t: Hw
+      } = (0, ow.I)(), {
+        schematicId: bw,
+        items: mw
+      } = sw, [{
+        product: Dw,
+        ownerName: Yw
+      }] = mw, tw = void 0 !== Sw, nw = (null !== (dw = null === Kw || void 0 === Kw ? void 0 : Kw.sold) && void 0 !== dw ? dw : 0) > 0 || mw.some((ww => "product" === ww.product.kind && null !== ww.product.live));
+      return (0, Uw.jsxs)("li", {
         className: "StudioMonetiseProductGame",
-        children: [(0, CK.jsxs)("div", {
+        children: [(0, Uw.jsxs)("div", {
           className: "StudioMonetiseProductGameHead",
-          children: [(0, CK.jsxs)(IK.LinkPreserveSearch, {
+          children: [(0, Uw.jsxs)(yw.LinkPreserveSearch, {
             className: "StudioMonetiseLink StudioMonetiseArrowLink",
-            to: (0, cK.g)(vK),
-            children: [UK("creatorMonetise:queueOpen", {
-              game: BK(pK),
-              creator: null !== tK && void 0 !== tK ? tK : jK.ownerDbId
-            }), (0, CK.jsx)(XK.b, {
+            to: (0, Mw.f)(bw),
+            children: [Hw("creatorMonetise:queueOpen", {
+              game: wd(sw),
+              creator: null !== Yw && void 0 !== Yw ? Yw : Dw.ownerDbId
+            }), (0, Uw.jsx)(vw.b, {
               name: "arrow-right"
             })]
-          }), (0, CK.jsxs)("div", {
+          }), (0, Uw.jsxs)("div", {
             className: "StudioMonetiseProductGameSide",
-            children: [null !== VK && (0, CK.jsx)(ww.c, {
-              ccu: VK
-            }), PK && (0, CK.jsx)(pw.c, {
-              schematicId: vK,
-              name: BK(pK),
-              count: null !== (iK = null === aK || void 0 === aK ? void 0 : aK.sold) && void 0 !== iK ? iK : null
+            children: [null !== Ow && (0, Uw.jsx)(xd.e, {
+              ccu: Ow
+            }), nw && (0, Uw.jsx)(Kd.e, {
+              schematicId: bw,
+              name: wd(sw),
+              count: null !== (xw = null === Kw || void 0 === Kw ? void 0 : Kw.sold) && void 0 !== xw ? xw : null
             })]
           })]
-        }), (0, CK.jsx)("ul", {
+        }), (0, Uw.jsx)("ul", {
           className: "CreatorProductRows",
-          children: sK.map((KK => {
-            var wK, iK, pK;
-            const AK = null === aK || void 0 === aK ? void 0 : aK.bySku.find((wK => {
+          children: mw.map((ww => {
+            var dw, xw, sw;
+            const ow = null === Kw || void 0 === Kw ? void 0 : Kw.bySku.find((dw => {
               let {
-                sku: iK
-              } = wK;
-              return iK === KK.product.sku
+                sku: xw
+              } = dw;
+              return xw === ww.product.sku
             }));
-            return (0, CK.jsx)(iw.b, {
-              product: KK.product,
-              count: null === aK ? null : null !== (wK = null === AK || void 0 === AK ? void 0 : AK.count) && void 0 !== wK ? wK : 0,
-              assets: rK,
-              isDeveloper: RK,
-              onProduct: null !== (iK = null === QK || void 0 === QK ? void 0 : QK.onProduct) && void 0 !== iK ? iK : aw,
-              onDeleted: null !== (pK = null === QK || void 0 === QK ? void 0 : QK.onDeleted) && void 0 !== pK ? pK : aw,
-              inReviewQueue: RK
-            }, KK.product.sku)
+            return (0, Uw.jsx)(sd.d, {
+              product: ww.product,
+              count: null === Kw ? null : null !== (dw = null === ow || void 0 === ow ? void 0 : ow.count) && void 0 !== dw ? dw : 0,
+              assets: Ww,
+              isDeveloper: tw,
+              onProduct: null !== (xw = null === Sw || void 0 === Sw ? void 0 : Sw.onProduct) && void 0 !== xw ? xw : od,
+              onDeleted: null !== (sw = null === Sw || void 0 === Sw ? void 0 : Sw.onDeleted) && void 0 !== sw ? sw : od,
+              inReviewQueue: tw
+            }, ww.product.sku)
           }))
-        }), WK]
+        }), Cw]
       })
     }));
 
-    function Xw(KK) {
+    function Od(ww) {
       let {
-        icon: wK,
-        title: iK,
-        failed: pK,
-        empty: aK,
-        more: AK,
-        status: QK,
-        hasGames: WK,
-        loadingMore: UK,
-        onMore: vK,
-        children: sK
-      } = KK;
-      return (0, CK.jsxs)(HK.d, {
+        icon: dw,
+        title: xw,
+        failed: sw,
+        empty: Kw,
+        more: ow,
+        status: Sw,
+        hasGames: Cw,
+        loadingMore: Hw,
+        onMore: bw,
+        children: mw
+      } = ww;
+      return (0, Uw.jsxs)(fw.e, {
         level: 2,
         surface: "panel",
         as: "section",
         className: "StudioMonetiseSection StudioMonetiseProductsByGame",
-        children: [(0, CK.jsxs)("h2", {
+        children: [(0, Uw.jsxs)("h2", {
           className: "StudioMonetiseSectionTitle",
-          children: [(0, CK.jsx)(XK.b, {
-            name: wK
-          }), iK]
-        }), "loading" === QK && (0, CK.jsx)("div", {
+          children: [(0, Uw.jsx)(vw.b, {
+            name: dw
+          }), xw]
+        }), "loading" === Sw && (0, Uw.jsx)("div", {
           className: "StudioPageLoader",
-          children: (0, CK.jsx)(VK.e, {})
-        }), "error" === QK && (0, CK.jsx)("div", {
+          children: (0, Uw.jsx)(Ow.b, {})
+        }), "error" === Sw && (0, Uw.jsx)("div", {
           className: "StudioMonetiseSectionNone",
-          children: pK
-        }), "loaded" === QK && !WK && null === vK && (0, CK.jsx)("div", {
+          children: sw
+        }), "loaded" === Sw && !Cw && null === bw && (0, Uw.jsx)("div", {
           className: "StudioMonetiseSectionNone",
-          children: aK
-        }), WK && (0, CK.jsx)("ul", {
+          children: Kw
+        }), Cw && (0, Uw.jsx)("ul", {
           className: "StudioMonetiseProductGames",
-          children: sK
-        }), null !== vK && (0, CK.jsx)(rK.f, {
+          children: mw
+        }), null !== bw && (0, Uw.jsx)(Ww.f, {
           className: "StudioMonetiseProductsMore",
-          loading: UK,
-          onClick: vK,
-          children: AK
+          loading: Hw,
+          onClick: bw,
+          children: ow
         })]
       })
     }
-    var Vw = iK(1854);
+    var Wd = xw(1897);
 
-    function rw(KK) {
-      const [wK, iK] = (0, pK.useState)(!1);
-      return [wK, (0, pK.useCallback)((wK => {
-        iK(!0), wK.catch((wK => {
-          console.error(`Failed to load more: ${KK}`, wK), Vw.NotificationProvider.showAlertPopup({
-            title: KK
+    function Sd(ww) {
+      const [dw, xw] = (0, sw.useState)(!1);
+      return [dw, (0, sw.useCallback)((dw => {
+        xw(!0), dw.catch((dw => {
+          console.error(`Failed to load more: ${ww}`, dw), Wd.NotificationProvider.showAlertPopup({
+            title: ww
           })
         })).finally((() => {
-          iK(!1)
+          xw(!1)
         }))
-      }), [KK])]
+      }), [ww])]
     }
-    const Qw = 1500;
+    const Cd = 1500;
 
-    function Ww(KK) {
+    function Hd(ww) {
       const {
-        userContext: wK,
-        isUserContextUpdating: iK
-      } = (0, WK.c)(), [aK, AK] = (0, pK.useState)(0), [XK, VK] = (0, pK.useState)(0);
-      (0, pK.useEffect)((() => {
-        const KK = setTimeout((() => {
-          VK(aK)
-        }), Qw);
+        userContext: dw,
+        isUserContextUpdating: xw
+      } = (0, Cw.b)(), [Kw, ow] = (0, sw.useState)(0), [vw, Ow] = (0, sw.useState)(0);
+      (0, sw.useEffect)((() => {
+        const ww = setTimeout((() => {
+          Ow(Kw)
+        }), Cd);
         return () => {
-          clearTimeout(KK)
+          clearTimeout(ww)
         }
-      }), [aK]);
-      const [rK, QK] = (0, EK.k)((async () => Kw(await (0, tK.v)(wK, null))), [wK, XK], KK && !iK, "Failed to load creator products on sale", {
+      }), [Kw]);
+      const [Ww, Sw] = (0, Xw.i)((async () => dd(await (0, Yw.z)(dw, null))), [dw, vw], ww && !xw, "Failed to load creator products on sale", {
         keepOnReload: () => !0,
         keepOnFailedReload: !0
-      }), UK = (0, pK.useCallback)((async KK => {
-        const iK = await (0, tK.v)(wK, KK);
-        QK((wK => function(KK, wK, iK) {
-          if (KK.cursor !== wK) return KK;
+      }), Hw = (0, sw.useCallback)((async ww => {
+        const xw = await (0, Yw.z)(dw, ww);
+        Sw((dw => function(ww, dw, xw) {
+          if (ww.cursor !== dw) return ww;
           const {
-            games: pK,
-            cursor: aK
-          } = Kw(iK);
+            games: sw,
+            cursor: Kw
+          } = dd(xw);
           return {
-            games: [...KK.games, ...pK],
-            cursor: aK
+            games: [...ww.games, ...sw],
+            cursor: Kw
           }
-        }(wK, KK, iK)))
-      }), [wK, QK]), vK = (0, pK.useCallback)((async (KK, iK) => {
-        const pK = await (0, tK.v)(wK, iK, KK);
-        QK((wK => function(KK, wK, iK, pK) {
-          const aK = KK.games.flatMap((KK => {
-            var aK;
-            if (KK.schematicId !== wK || (null === (aK = KK.more) || void 0 === aK ? void 0 : aK.from) !== iK) return [KK];
-            const AK = null === iK ? pK.items : [...KK.items, ...pK.items];
-            return 0 === AK.length ? [] : [{
-              schematicId: wK,
-              items: AK,
-              more: null === pK.cursor ? null : {
-                from: pK.cursor
+        }(dw, ww, xw)))
+      }), [dw, Sw]), bw = (0, sw.useCallback)((async (ww, xw) => {
+        const sw = await (0, Yw.z)(dw, xw, ww);
+        Sw((dw => function(ww, dw, xw, sw) {
+          const Kw = ww.games.flatMap((ww => {
+            var Kw;
+            if (ww.schematicId !== dw || (null === (Kw = ww.more) || void 0 === Kw ? void 0 : Kw.from) !== xw) return [ww];
+            const ow = null === xw ? sw.items : [...ww.items, ...sw.items];
+            return 0 === ow.length ? [] : [{
+              schematicId: dw,
+              items: ow,
+              more: null === sw.cursor ? null : {
+                from: sw.cursor
               }
             }]
           }));
           return {
-            ...KK,
-            games: aK
+            ...ww,
+            games: Kw
           }
-        }(wK, KK, iK, pK)))
-      }), [wK, QK]), sK = (0, pK.useCallback)((() => {
-        AK((KK => KK + 1))
+        }(dw, ww, xw, sw)))
+      }), [dw, Sw]), mw = (0, sw.useCallback)((() => {
+        ow((ww => ww + 1))
       }), []);
-      return (0, pK.useMemo)((() => ({
-        state: rK,
-        loadMoreGames: UK,
-        loadMoreOfGame: vK,
-        onReviewed: sK
-      })), [rK, UK, vK, sK])
+      return (0, sw.useMemo)((() => ({
+        state: Ww,
+        loadMoreGames: Hw,
+        loadMoreOfGame: bw,
+        onReviewed: mw
+      })), [Ww, Hw, bw, mw])
     }
-    const Uw = (0, pK.memo)((function(KK) {
+    const bd = (0, sw.memo)((function(ww) {
         let {
-          game: wK,
-          counts: iK,
-          players: pK,
-          assets: aK,
-          loadMoreOfGame: XK
-        } = KK;
+          game: dw,
+          counts: xw,
+          players: sw,
+          assets: Kw,
+          loadMoreOfGame: vw
+        } = ww;
         const {
-          t: VK
-        } = (0, AK.C)(), [QK, WK] = rw("creatorMonetise:onSaleFailed"), {
-          schematicId: UK,
-          more: vK
-        } = wK;
-        return (0, CK.jsx)(Aw, {
-          game: wK,
-          counts: iK,
-          players: pK,
-          assets: aK,
-          footer: null !== vK && (0, CK.jsx)(rK.f, {
+          t: Ow
+        } = (0, ow.I)(), [Sw, Cw] = Sd("creatorMonetise:onSaleFailed"), {
+          schematicId: Hw,
+          more: bw
+        } = dw;
+        return (0, Uw.jsx)(vd, {
+          game: dw,
+          counts: xw,
+          players: sw,
+          assets: Kw,
+          footer: null !== bw && (0, Uw.jsx)(Ww.f, {
             className: "StudioMonetiseProductsMore",
-            loading: QK,
+            loading: Sw,
             onClick: () => {
-              WK(XK(UK, vK.from))
+              Cw(vw(Hw, bw.from))
             },
-            children: VK("creatorMonetise:onSaleMoreOfGame", {
-              game: BK(wK)
+            children: Ow("creatorMonetise:onSaleMoreOfGame", {
+              game: wd(dw)
             })
           })
         })
       })),
-      vw = (0, pK.memo)((function(KK) {
+      md = (0, sw.memo)((function(ww) {
         let {
           load: {
-            state: wK,
-            loadMoreGames: iK,
-            loadMoreOfGame: pK
+            state: dw,
+            loadMoreGames: xw,
+            loadMoreOfGame: sw
           }
-        } = KK;
+        } = ww;
         const {
-          t: aK
-        } = (0, AK.C)(), XK = (0, GK.b)(), [VK, rK] = rw("creatorMonetise:onSaleFailed"), QK = "loaded" === wK.status ? wK.data.games : [], WK = "loaded" === wK.status ? wK.data.cursor : null, UK = (0, kK.f)(QK);
-        return (0, CK.jsx)(Xw, {
+          t: Kw
+        } = (0, ow.I)(), vw = (0, Zw.c)(), [Ow, Ww] = Sd("creatorMonetise:onSaleFailed"), Sw = "loaded" === dw.status ? dw.data.games : [], Cw = "loaded" === dw.status ? dw.data.cursor : null, Hw = (0, Bw.g)(Sw);
+        return (0, Uw.jsx)(Od, {
           icon: "store",
-          title: aK("creatorMonetise:onSaleTitle"),
-          failed: aK("creatorMonetise:onSaleFailed"),
-          empty: aK("creatorMonetise:onSaleEmpty"),
-          more: aK("creatorMonetise:onSaleMoreGames"),
-          status: wK.status,
-          hasGames: QK.length > 0,
-          loadingMore: VK,
-          onMore: null === WK ? null : () => {
-            rK(iK(WK))
+          title: Kw("creatorMonetise:onSaleTitle"),
+          failed: Kw("creatorMonetise:onSaleFailed"),
+          empty: Kw("creatorMonetise:onSaleEmpty"),
+          more: Kw("creatorMonetise:onSaleMoreGames"),
+          status: dw.status,
+          hasGames: Sw.length > 0,
+          loadingMore: Ow,
+          onMore: null === Cw ? null : () => {
+            Ww(xw(Cw))
           },
-          children: QK.map((KK => (0, CK.jsx)(Uw, {
-            game: KK,
-            ...UK(KK.schematicId),
-            assets: XK,
-            loadMoreOfGame: pK
-          }, KK.schematicId)))
+          children: Sw.map((ww => (0, Uw.jsx)(bd, {
+            game: ww,
+            ...Hw(ww.schematicId),
+            assets: vw,
+            loadMoreOfGame: sw
+          }, ww.schematicId)))
         })
       }));
-    var sw = iK(1340),
-      jw = iK.n(sw),
-      tw = iK(1342),
-      Rw = iK(3097),
-      Pw = iK(4942),
-      uw = iK(4031);
-    const Yw = [{
+    var Dd = xw(1412),
+      Yd = xw.n(Dd),
+      td = xw(1417),
+      cd = xw(3159),
+      Md = xw(4943),
+      nd = xw(4069);
+    const Vd = [{
       id: "Products",
-      icon: (0, CK.jsx)("img", {
-        src: uw.c[0],
+      icon: (0, Uw.jsx)("img", {
+        src: nd.b[0],
         alt: "",
         draggable: !1
       }),
@@ -695,173 +695,173 @@ export const modules = {
       bodyKey: "creatorMonetise:productsBody"
     }, {
       id: "Memberships",
-      icon: (0, CK.jsx)(Pw.g, {}),
+      icon: (0, Uw.jsx)(Md.g, {}),
       titleKey: "creatorMonetise:membershipsTitle",
       bodyKey: "creatorMonetise:membershipsBody"
     }];
 
-    function qw() {
+    function Id() {
       const {
-        t: KK
-      } = (0, AK.C)(), {
-        userContext: wK
-      } = (0, WK.c)(), iK = (0, RK.p)(), pK = wK.isLoggedIn();
-      return (0, CK.jsx)(rK._, {
+        t: ww
+      } = (0, ow.I)(), {
+        userContext: dw
+      } = (0, Cw.b)(), xw = (0, tw.o)(), sw = dw.isLoggedIn();
+      return (0, Uw.jsx)(Ww.Y, {
         className: "StudioMonetiseFix",
-        disabled: iK,
-        onClick: iK ? void 0 : () => {
-          pK ? tw.h.openAccountSettings() : (0, Rw.f)({
+        disabled: xw,
+        onClick: xw ? void 0 : () => {
+          sw ? td.f.openAccountSettings() : (0, cd.h)({
             titleKey: "creatorMonetise:logInTitle"
           })
         },
-        children: KK(pK ? "creatorMonetise:accountLoginLink" : "creatorMonetise:accountLoginLogIn")
+        children: ww(sw ? "creatorMonetise:accountLoginLink" : "creatorMonetise:accountLoginLogIn")
       })
     }
 
-    function gw() {
+    function Nd() {
       const {
-        t: KK
-      } = (0, AK.C)(), wK = (0, RK.p)();
-      return (0, CK.jsx)(rK._, {
+        t: ww
+      } = (0, ow.I)(), dw = (0, tw.o)();
+      return (0, Uw.jsx)(Ww.Y, {
         className: "StudioMonetiseFix",
-        disabled: wK,
-        href: FK.B.myGames,
+        disabled: dw,
+        href: lw.v.myGames,
         onClick: () => {
-          (0, IK.navigatePreserveSearch)(FK.B.myGames)
+          (0, yw.navigatePreserveSearch)(lw.v.myGames)
         },
-        children: KK("studio:myGames")
+        children: ww("studio:myGames")
       })
     }
 
-    function Iw(KK) {
+    function Pd(ww) {
       let {
-        status: wK,
-        isOwn: iK
-      } = KK;
+        status: dw,
+        isOwn: xw
+      } = ww;
       const {
-        t: pK
-      } = (0, AK.C)();
-      return (0, CK.jsx)("ul", {
+        t: sw
+      } = (0, ow.I)();
+      return (0, Uw.jsx)("ul", {
         className: "StudioMonetiseRequirementList",
-        children: jK.f.map((KK => {
-          const aK = wK.requirements[KK];
-          return (0, CK.jsxs)(HK.d, {
+        children: Dw.j.map((ww => {
+          const Kw = dw.requirements[ww];
+          return (0, Uw.jsxs)(fw.e, {
             level: 2,
             surface: "card",
             as: "li",
-            className: jw()("StudioMonetiseRequirement", {
-              StudioMonetiseRequirementMet: aK
+            className: Yd()("StudioMonetiseRequirement", {
+              StudioMonetiseRequirementMet: Kw
             }),
-            children: [(0, CK.jsx)("span", {
+            children: [(0, Uw.jsx)("span", {
               className: "StudioMonetiseRequirementIcon",
-              children: (0, CK.jsx)(XK.b, {
-                name: aK ? "check" : "xmark"
+              children: (0, Uw.jsx)(vw.b, {
+                name: Kw ? "check" : "xmark"
               })
-            }), (0, CK.jsxs)("div", {
+            }), (0, Uw.jsxs)("div", {
               className: "StudioMonetiseRequirementText",
-              children: [(0, CK.jsx)("div", {
+              children: [(0, Uw.jsx)("div", {
                 className: "StudioMonetiseRequirementTitle",
-                children: pK(`creatorMonetise:${KK}`)
-              }), !aK && (0, CK.jsx)("div", {
+                children: sw(`creatorMonetise:${ww}`)
+              }), !Kw && (0, Uw.jsx)("div", {
                 className: "StudioMonetiseRequirementHow",
-                children: pK(`creatorMonetise:${KK}How`)
+                children: sw(`creatorMonetise:${ww}How`)
               })]
-            }), !aK && iK && "accountLogin" === KK && (0, CK.jsx)(qw, {}), !aK && iK && "creatorRank" === KK && (0, CK.jsx)(gw, {})]
-          }, KK)
+            }), !Kw && xw && "accountLogin" === ww && (0, Uw.jsx)(Id, {}), !Kw && xw && "creatorRank" === ww && (0, Uw.jsx)(Nd, {})]
+          }, ww)
         }))
       })
     }
 
-    function Lw(KK) {
+    function yd(ww) {
       let {
-        status: wK,
-        isOwn: iK,
-        onAccepted: aK
-      } = KK;
+        status: dw,
+        isOwn: xw,
+        onAccepted: Kw
+      } = ww;
       const {
-        t: VK
-      } = (0, AK.C)(), [QK, WK] = (0, pK.useState)(!1), UK = null !== wK.agreement, sK = (0, RK.p)(), {
-        unmetCount: tK,
-        canAccept: cK
-      } = (0, jK.s)(wK, iK && !sK), PK = function(KK) {
-        return 0 === KK ? null : 1 === KK ? "creatorMonetise:acceptNeedsOne" : "creatorMonetise:acceptNeedsBoth"
-      }(tK);
-      return (0, CK.jsxs)(CK.Fragment, {
-        children: [(0, CK.jsxs)(HK.d, {
+        t: Ow
+      } = (0, ow.I)(), [Sw, Cw] = (0, sw.useState)(!1), Hw = null !== dw.agreement, mw = (0, tw.o)(), {
+        unmetCount: Yw,
+        canAccept: Mw
+      } = (0, Dw.x)(dw, xw && !mw), nw = function(ww) {
+        return 0 === ww ? null : 1 === ww ? "creatorMonetise:acceptNeedsOne" : "creatorMonetise:acceptNeedsBoth"
+      }(Yw);
+      return (0, Uw.jsxs)(Uw.Fragment, {
+        children: [(0, Uw.jsxs)(fw.e, {
           level: 2,
           surface: "panel",
           as: "section",
           className: "StudioMonetiseOnboarding",
-          children: [(0, CK.jsx)(rK.K, {}), (0, CK.jsxs)("header", {
+          children: [(0, Uw.jsx)(Ww.K, {}), (0, Uw.jsxs)("header", {
             className: "StudioMonetiseHero",
-            children: [(0, CK.jsx)("span", {
+            children: [(0, Uw.jsx)("span", {
               className: "StudioMonetiseHeroIcon",
-              children: (0, CK.jsx)(XK.b, {
+              children: (0, Uw.jsx)(vw.b, {
                 name: "sparkle"
               })
-            }), (0, CK.jsx)("h1", {
+            }), (0, Uw.jsx)("h1", {
               className: "StudioMonetiseHeroTitle",
-              children: iK ? VK("creatorMonetise:onboardingTitle") : (0, jK.n)(VK, wK)
+              children: xw ? Ow("creatorMonetise:onboardingTitle") : (0, Dw.s)(Ow, dw)
             })]
-          }), (0, CK.jsx)("ul", {
+          }), (0, Uw.jsx)("ul", {
             className: "StudioMonetisePerks",
-            children: Yw.map((KK => {
+            children: Vd.map((ww => {
               let {
-                id: wK,
-                icon: iK,
-                titleKey: pK,
-                bodyKey: aK
-              } = KK;
-              return (0, CK.jsxs)(HK.d, {
+                id: dw,
+                icon: xw,
+                titleKey: sw,
+                bodyKey: Kw
+              } = ww;
+              return (0, Uw.jsxs)(fw.e, {
                 level: 2,
                 surface: "card",
                 as: "li",
                 className: "StudioMonetisePerk",
-                children: [(0, CK.jsx)("span", {
+                children: [(0, Uw.jsx)("span", {
                   className: "StudioMonetisePerkIcon",
-                  children: iK
-                }), (0, CK.jsx)("h2", {
+                  children: xw
+                }), (0, Uw.jsx)("h2", {
                   className: "StudioMonetisePerkTitle",
-                  children: VK(pK)
-                }), (0, CK.jsx)("p", {
+                  children: Ow(sw)
+                }), (0, Uw.jsx)("p", {
                   className: "StudioMonetisePerkBody",
-                  children: VK(aK)
+                  children: Ow(Kw)
                 })]
-              }, wK)
+              }, dw)
             }))
-          }), iK && UK && (0, CK.jsx)("p", {
+          }), xw && Hw && (0, Uw.jsx)("p", {
             className: "StudioMonetiseReaccept",
-            children: VK("creatorMonetise:reacceptLine")
-          }), !UK && (tK > 0 || !iK) && (0, CK.jsx)(Iw, {
-            status: wK,
-            isOwn: iK
-          }), iK && (0, CK.jsx)("div", {
+            children: Ow("creatorMonetise:reacceptLine")
+          }), !Hw && (Yw > 0 || !xw) && (0, Uw.jsx)(Pd, {
+            status: dw,
+            isOwn: xw
+          }), xw && (0, Uw.jsx)("div", {
             className: "StudioMonetiseAcceptRow",
-            children: (0, CK.jsxs)(rK.k, {
+            children: (0, Uw.jsxs)(Ww.m, {
               className: "StudioMonetiseAccept",
-              disabled: !cK,
-              onClick: sK ? void 0 : () => {
-                WK(!0)
+              disabled: !Mw,
+              onClick: mw ? void 0 : () => {
+                Cw(!0)
               },
-              children: [(0, CK.jsx)(XK.b, {
-                name: 0 === tK ? jK.o.icon : "lock"
-              }), VK(null !== PK && void 0 !== PK ? PK : jK.o.labelKey)]
+              children: [(0, Uw.jsx)(vw.b, {
+                name: 0 === Yw ? Dw.u.icon : "lock"
+              }), Ow(null !== nw && void 0 !== nw ? nw : Dw.u.labelKey)]
             })
           })]
-        }), QK && (0, CK.jsx)(vK.e, {
+        }), Sw && (0, Uw.jsx)(bw.b, {
           close: () => {
-            WK(!1)
+            Cw(!1)
           },
           mode: {
             kind: "accept",
-            onAccepted: aK
+            onAccepted: Kw
           }
         })]
       })
     }
-    var Hw = iK(1856),
-      hw = iK(8796);
-    const Nw = [{
+    var Ed = xw(1904),
+      fd = xw(8686);
+    const Jd = [{
       icon: "store",
       key: "creatorPayout:helpStores"
     }, {
@@ -875,66 +875,66 @@ export const modules = {
       key: "creatorPayout:helpTeam"
     }];
 
-    function bw() {
+    function pd() {
       const {
-        t: KK
-      } = (0, AK.C)(), [wK, iK] = (0, pK.useState)(!1), aK = () => {
-        iK(!1)
+        t: ww
+      } = (0, ow.I)(), [dw, xw] = (0, sw.useState)(!1), Kw = () => {
+        xw(!1)
       };
-      return (0, CK.jsxs)(CK.Fragment, {
-        children: [(0, CK.jsx)("button", {
+      return (0, Uw.jsxs)(Uw.Fragment, {
+        children: [(0, Uw.jsx)("button", {
           type: "button",
           className: "CreatorPayoutHelpButton",
-          "aria-label": KK("creatorPayout:help"),
+          "aria-label": ww("creatorPayout:help"),
           onClick: () => {
-            iK(!0)
+            xw(!0)
           },
-          children: (0, CK.jsx)(XK.b, {
+          children: (0, Uw.jsx)(vw.b, {
             name: "circle-question"
           })
-        }), wK && (0, CK.jsx)(Hw.f, {
-          close: aK,
+        }), dw && (0, Uw.jsx)(Ed.f, {
+          close: Kw,
           exitButton: !0,
           tone: "neutral",
           title: "creatorPayout:helpTitle",
           className: "CreatorPayoutHelpPopup",
           confirm: {
             text: "creatorPayout:gotIt",
-            onClick: aK
+            onClick: Kw
           },
-          children: (0, CK.jsxs)(hw.e, {
+          children: (0, Uw.jsxs)(fd.d, {
             className: "CreatorPayoutHelpBody",
-            children: [(0, CK.jsx)("p", {
-              children: KK("creatorPayout:helpIntro")
-            }), (0, CK.jsx)("ul", {
-              children: Nw.map((wK => {
+            children: [(0, Uw.jsx)("p", {
+              children: ww("creatorPayout:helpIntro")
+            }), (0, Uw.jsx)("ul", {
+              children: Jd.map((dw => {
                 let {
-                  icon: iK,
-                  key: pK
-                } = wK;
-                return (0, CK.jsxs)("li", {
-                  children: [(0, CK.jsx)(XK.b, {
-                    name: iK
-                  }), KK(pK)]
-                }, pK)
+                  icon: xw,
+                  key: sw
+                } = dw;
+                return (0, Uw.jsxs)("li", {
+                  children: [(0, Uw.jsx)(vw.b, {
+                    name: xw
+                  }), ww(sw)]
+                }, sw)
               }))
-            }), (0, CK.jsx)("p", {
+            }), (0, Uw.jsx)("p", {
               className: "CreatorPayoutHelpYours",
-              children: KK("creatorPayout:helpYours")
-            }), (0, CK.jsx)("p", {
+              children: ww("creatorPayout:helpYours")
+            }), (0, Uw.jsx)("p", {
               className: "CreatorPayoutHelpSmall",
-              children: KK("creatorPayout:helpDiscounts")
+              children: ww("creatorPayout:helpDiscounts")
             })]
           })
         })]
       })
     }
-    var Cw = iK(7892);
-    const Dw = 110.01100110011001,
-      Jw = Dw / .23,
-      Mw = 5.99;
-    const Ow = [50, 100, 150, 250, 500, 750, 1e3],
-      dw = [{
+    var Td = xw(7812);
+    const Ud = 110.01100110011001,
+      Ad = Ud / .23,
+      jd = 5.99;
+    const hd = [50, 100, 150, 250, 500, 750, 1e3],
+      qd = [{
         fromUsd: 1e3,
         stepUsd: 250
       }, {
@@ -942,230 +942,230 @@ export const modules = {
         stepUsd: 1e3
       }];
 
-    function fw(KK) {
-      const wK = Ow.find((wK => wK > KK));
-      if (void 0 !== wK) return wK;
+    function ud(ww) {
+      const dw = hd.find((dw => dw > ww));
+      if (void 0 !== dw) return dw;
       const {
-        fromUsd: iK,
-        stepUsd: pK
-      } = dw.reduce(((wK, iK) => iK.fromUsd <= KK ? iK : wK));
-      return iK + (Math.floor((KK - iK) / pK) + 1) * pK
+        fromUsd: xw,
+        stepUsd: sw
+      } = qd.reduce(((dw, xw) => xw.fromUsd <= ww ? xw : dw));
+      return xw + (Math.floor((ww - xw) / sw) + 1) * sw
     }
 
-    function ew(KK) {
-      return Math.round(KK * Jw)
+    function rd(ww) {
+      return Math.round(ww * Ad)
     }
 
-    function ow(KK) {
-      const wK = [];
-      for (let iK = fw(0);; iK = fw(iK)) {
-        const pK = ew(iK),
-          aK = KK >= pK;
-        if (wK.push({
-            payoutUsd: iK,
-            barSuperGems: pK,
-            reached: aK
-          }), !aK) return wK
+    function ld(ww) {
+      const dw = [];
+      for (let xw = ud(0);; xw = ud(xw)) {
+        const sw = rd(xw),
+          Kw = ww >= sw;
+        if (dw.push({
+            payoutUsd: xw,
+            barSuperGems: sw,
+            reached: Kw
+          }), !Kw) return dw
       }
     }
-    var Fw = iK(2708),
-      Zw = iK(10827);
-    const xw = {
+    var kd = xw(2792),
+      Qd = xw(10608);
+    const Rd = {
       superGems: 0,
       memberCoreDays: 0,
       barPosition: 0,
       rolledOver: 0,
       periodStart: null,
-      milestones: ow(0),
+      milestones: ld(0),
       transactions: []
     };
 
-    function yw(KK, wK) {
+    function zd(ww, dw) {
       let {
-        visible: iK,
-        fading: pK
-      } = wK;
+        visible: xw,
+        fading: sw
+      } = dw;
       const {
-        milestones: aK,
-        rolledOver: AK,
-        barPosition: XK
-      } = KK, VK = aK.length - 1, rK = Math.max(0, VK - (iK - 1)), QK = 0 === rK ? 0 : aK[rK - 1].payoutUsd, WK = 0 === rK ? 0 : aK[rK - 1].barSuperGems, UK = iK + pK, vK = [];
-      for (let IK = rK, LK = QK; vK.length < UK; IK++) {
-        var sK, jK;
-        const KK = IK < aK.length ? aK[IK] : null;
-        LK = null !== (sK = null === KK || void 0 === KK ? void 0 : KK.payoutUsd) && void 0 !== sK ? sK : fw(LK);
-        const wK = IK < VK ? "reached" : IK === VK ? "next" : "ahead",
-          pK = Math.max(0, vK.length + 1 - iK);
-        vK.push({
-          usd: LK,
-          barSuperGems: null !== (jK = null === KK || void 0 === KK ? void 0 : KK.barSuperGems) && void 0 !== jK ? jK : ew(LK),
-          state: wK,
-          distance: pK
+        milestones: Kw,
+        rolledOver: ow,
+        barPosition: vw
+      } = ww, Ow = Kw.length - 1, Ww = Math.max(0, Ow - (xw - 1)), Sw = 0 === Ww ? 0 : Kw[Ww - 1].payoutUsd, Cw = 0 === Ww ? 0 : Kw[Ww - 1].barSuperGems, Hw = xw + sw, bw = [];
+      for (let yw = Ww, Ew = Sw; bw.length < Hw; yw++) {
+        var mw, Dw;
+        const ww = yw < Kw.length ? Kw[yw] : null;
+        Ew = null !== (mw = null === ww || void 0 === ww ? void 0 : ww.payoutUsd) && void 0 !== mw ? mw : ud(Ew);
+        const dw = yw < Ow ? "reached" : yw === Ow ? "next" : "ahead",
+          sw = Math.max(0, bw.length + 1 - xw);
+        bw.push({
+          usd: Ew,
+          barSuperGems: null !== (Dw = null === ww || void 0 === ww ? void 0 : ww.barSuperGems) && void 0 !== Dw ? Dw : rd(Ew),
+          state: dw,
+          distance: sw
         })
       }
-      const tK = KK => {
-          let wK = WK;
-          for (const [iK, pK] of vK.entries()) {
-            if (KK < pK.barSuperGems) return (0, Fw.d)((iK + (KK - wK) / (pK.barSuperGems - wK)) / UK, 0, 1);
-            wK = pK.barSuperGems
+      const Yw = ww => {
+          let dw = Cw;
+          for (const [xw, sw] of bw.entries()) {
+            if (ww < sw.barSuperGems) return (0, kd.e)((xw + (ww - dw) / (sw.barSuperGems - dw)) / Hw, 0, 1);
+            dw = sw.barSuperGems
           }
           return 1
         },
-        RK = tK(XK),
-        cK = Math.min(RK, tK(AK)),
-        PK = Math.max(0, KK.superGems),
-        uK = (YK = KK.memberCoreDays, Math.round(YK * Mw * Dw / 7));
-      var YK;
-      const qK = PK + uK === 0 ? 0 : uK / (PK + uK),
-        gK = RK - cK;
+        tw = Yw(vw),
+        Mw = Math.min(tw, Yw(ow)),
+        nw = Math.max(0, ww.superGems),
+        Vw = (Iw = ww.memberCoreDays, Math.round(Iw * jd * Ud / 7));
+      var Iw;
+      const Nw = nw + Vw === 0 ? 0 : Vw / (nw + Vw),
+        Pw = tw - Mw;
       return {
-        startUsd: QK,
-        milestones: vK,
-        fadeFrom: iK / UK,
-        filled: RK,
+        startUsd: Sw,
+        milestones: bw,
+        fadeFrom: xw / Hw,
+        filled: tw,
         fill: {
-          rolledOver: cK,
-          superGems: gK * (1 - qK),
-          memberCores: gK * qK
+          rolledOver: Mw,
+          superGems: Pw * (1 - Nw),
+          memberCores: Pw * Nw
         },
-        unlockedUsd: 0 === VK ? 0 : aK[VK - 1].payoutUsd,
-        nextUsd: aK[VK].payoutUsd
+        unlockedUsd: 0 === Ow ? 0 : Kw[Ow - 1].payoutUsd,
+        nextUsd: Kw[Ow].payoutUsd
       }
     }
 
-    function zw(KK) {
-      return KK < 1e4 ? KK.toLocaleString() : (0, Zw.c)(KK)
+    function ed(ww) {
+      return ww < 1e4 ? ww.toLocaleString() : (0, Qd.b)(ww)
     }
-    var Sw = iK(10816),
-      mw = iK(10779);
+    var Gd = xw(10594),
+      Fd = xw(10563);
 
-    function Tw(KK) {
+    function Zd(ww) {
       let {
-        line: wK
-      } = KK;
+        line: dw
+      } = ww;
       const {
-        t: iK
-      } = (0, AK.C)(), pK = function(KK) {
-        return null !== KK.priceSuperGems && KK.barSuperGems < KK.priceSuperGems ? KK.priceSuperGems : null
-      }(wK);
-      return (0, CK.jsxs)("span", {
-        className: jw()("CreatorPayoutLineCount", {
-          CreatorPayoutLineCountLost: null !== pK && wK.barSuperGems <= 0
+        t: xw
+      } = (0, ow.I)(), sw = function(ww) {
+        return null !== ww.priceSuperGems && ww.barSuperGems < ww.priceSuperGems ? ww.priceSuperGems : null
+      }(dw);
+      return (0, Uw.jsxs)("span", {
+        className: Yd()("CreatorPayoutLineCount", {
+          CreatorPayoutLineCountLost: null !== sw && dw.barSuperGems <= 0
         }),
-        children: [(0, CK.jsx)(Pw.n, {}), null !== pK && (0, CK.jsx)("s", {
+        children: [(0, Uw.jsx)(Md.m, {}), null !== sw && (0, Uw.jsx)("s", {
           className: "CreatorPayoutLineStruck",
-          children: pK.toLocaleString()
-        }), wK.barSuperGems.toLocaleString(), null !== wK.reason && (0, CK.jsx)("span", {
+          children: sw.toLocaleString()
+        }), dw.barSuperGems.toLocaleString(), null !== dw.reason && (0, Uw.jsx)("span", {
           className: "CreatorPayoutLineReason",
-          children: iK(`creatorPayout:reason_${wK.reason}`)
+          children: xw(`creatorPayout:reason_${dw.reason}`)
         })]
       })
     }
 
-    function Gw(KK, wK) {
-      var iK, pK;
-      switch (wK.kind) {
+    function Xd(ww, dw) {
+      var xw, sw;
+      switch (dw.kind) {
         case "adjustment":
-          return null !== (iK = wK.note) && void 0 !== iK ? iK : KK("creatorPayout:lineAdjustment");
+          return null !== (xw = dw.note) && void 0 !== xw ? xw : ww("creatorPayout:lineAdjustment");
         case "superGemSale":
-          return null !== (pK = wK.productName) && void 0 !== pK ? pK : wK.sku
+          return null !== (sw = dw.productName) && void 0 !== sw ? sw : dw.sku
       }
     }
-    const Ew = (0, pK.memo)((function(KK) {
-        var wK, iK;
+    const Bd = (0, sw.memo)((function(ww) {
+        var dw, xw;
         let {
-          line: pK,
-          isOwn: aK
-        } = KK;
+          line: sw,
+          isOwn: Kw
+        } = ww;
         const {
-          t: XK,
-          selectedLanguage: VK
-        } = (0, AK.C)(), rK = (0, Sw.d)(VK.code, null !== (wK = null === (iK = pK.purchase) || void 0 === iK ? void 0 : iK.at) && void 0 !== wK ? wK : pK.at);
-        return (0, CK.jsxs)(HK.d, {
+          t: vw,
+          selectedLanguage: Ow
+        } = (0, ow.I)(), Ww = (0, Gd.e)(Ow.code, null !== (dw = null === (xw = sw.purchase) || void 0 === xw ? void 0 : xw.at) && void 0 !== dw ? dw : sw.at);
+        return (0, Uw.jsxs)(fw.e, {
           level: 2,
           surface: "card",
           as: "li",
           className: "CreatorPayoutLine",
-          children: [(0, CK.jsxs)("span", {
+          children: [(0, Uw.jsxs)("span", {
             className: "CreatorPayoutLineText",
-            children: [(0, CK.jsx)("span", {
+            children: [(0, Uw.jsx)("span", {
               className: "CreatorPayoutLineTitle",
-              children: Gw(XK, pK)
-            }), (0, CK.jsxs)("span", {
+              children: Xd(vw, sw)
+            }), (0, Uw.jsxs)("span", {
               className: "CreatorPayoutLineWhere",
-              children: [(null !== pK.gameName || null !== pK.purchase) && (0, CK.jsxs)("span", {
+              children: [(null !== sw.gameName || null !== sw.purchase) && (0, Uw.jsxs)("span", {
                 className: "CreatorPayoutLineWho",
-                children: [null !== pK.gameName && (0, CK.jsx)("span", {
+                children: [null !== sw.gameName && (0, Uw.jsx)("span", {
                   className: "CreatorPayoutLineGame",
-                  children: pK.gameName
-                }), null !== pK.purchase && (0, CK.jsx)("span", {
+                  children: sw.gameName
+                }), null !== sw.purchase && (0, Uw.jsx)("span", {
                   className: "CreatorPayoutLineBuyer",
-                  children: (0, mw.b)(XK, pK.purchase.buyerName, pK.purchase.byCreator, aK)
+                  children: (0, Fd.e)(vw, sw.purchase.buyerName, sw.purchase.byCreator, Kw)
                 })]
-              }), (0, CK.jsx)("span", {
+              }), (0, Uw.jsx)("span", {
                 className: "CreatorPayoutLineWhen",
-                children: rK
+                children: Ww
               })]
             })]
-          }), (0, CK.jsx)(Tw, {
-            line: pK
+          }), (0, Uw.jsx)(Zd, {
+            line: sw
           })]
         })
       })),
-      kw = 5,
-      lw = 10;
+      Ld = 5,
+      gd = 10;
 
-    function nw(KK) {
+    function wx(ww) {
       let {
-        children: wK
-      } = KK;
-      return (0, CK.jsx)(CK.Fragment, {
-        children: (0, Cw.e)() && wK
+        children: dw
+      } = ww;
+      return (0, Uw.jsx)(Uw.Fragment, {
+        children: (0, Td.b)() && dw
       })
     }
 
-    function Bw(KK, wK, iK) {
-      return (0, CK.jsx)(Ew, {
-        line: KK,
-        isOwn: iK
-      }, wK)
+    function dx(ww, dw, xw) {
+      return (0, Uw.jsx)(Bd, {
+        line: ww,
+        isOwn: xw
+      }, dw)
     }
 
-    function Ki(KK) {
+    function xx(ww) {
       let {
-        progress: wK,
-        isOwn: iK
-      } = KK;
+        progress: dw,
+        isOwn: xw
+      } = ww;
       const {
-        t: aK
-      } = (0, AK.C)(), [VK, rK] = (0, pK.useState)(!1), {
-        transactions: QK
-      } = wK, WK = QK.slice(0, VK ? lw : kw);
-      return (0, CK.jsxs)("div", {
+        t: Kw
+      } = (0, ow.I)(), [Ow, Ww] = (0, sw.useState)(!1), {
+        transactions: Sw
+      } = dw, Cw = Sw.slice(0, Ow ? gd : Ld);
+      return (0, Uw.jsxs)("div", {
         className: "CreatorPayoutSales",
-        children: [(0, CK.jsx)("h3", {
+        children: [(0, Uw.jsx)("h3", {
           className: "CreatorPayoutSubTitle",
-          children: aK(null === wK.periodStart ? "creatorPayout:salesTitle" : "creatorPayout:salesTitleMonth")
-        }), 0 === QK.length && (0, CK.jsx)("p", {
+          children: Kw(null === dw.periodStart ? "creatorPayout:salesTitle" : "creatorPayout:salesTitleMonth")
+        }), 0 === Sw.length && (0, Uw.jsx)("p", {
           className: "CreatorPayoutSalesNone",
-          children: aK("creatorPayout:salesNone")
-        }), QK.length > 0 && (0, CK.jsxs)(CK.Fragment, {
-          children: [(0, CK.jsxs)("ul", {
+          children: Kw("creatorPayout:salesNone")
+        }), Sw.length > 0 && (0, Uw.jsxs)(Uw.Fragment, {
+          children: [(0, Uw.jsxs)("ul", {
             className: "CreatorPayoutLines",
-            children: [WK.map(((KK, wK) => Bw(KK, wK, iK))), VK && (0, CK.jsx)(nw, {
-              children: QK.slice(lw).map(((KK, wK) => Bw(KK, lw + wK, iK)))
+            children: [Cw.map(((ww, dw) => dx(ww, dw, xw))), Ow && (0, Uw.jsx)(wx, {
+              children: Sw.slice(gd).map(((ww, dw) => dx(ww, gd + dw, xw)))
             })]
-          }), !VK && WK.length < QK.length && (0, CK.jsx)("div", {
+          }), !Ow && Cw.length < Sw.length && (0, Uw.jsx)("div", {
             className: "CreatorPayoutSalesFoot",
-            children: (0, CK.jsxs)("button", {
+            children: (0, Uw.jsxs)("button", {
               type: "button",
               className: "StudioMonetiseLink StudioMonetiseArrowLink",
               onClick: () => {
-                rK(!0)
+                Ww(!0)
               },
-              children: [aK("creatorPayout:showMore", {
-                count: QK.length - WK.length
-              }), (0, CK.jsx)(XK.b, {
+              children: [Kw("creatorPayout:showMore", {
+                count: Sw.length - Cw.length
+              }), (0, Uw.jsx)(vw.b, {
                 name: "angle-down"
               })]
             })
@@ -1173,540 +1173,540 @@ export const modules = {
         })]
       })
     }
-    const wi = {
+    const sx = {
       rolledOver: "CreatorPayoutSwatch CreatorPayoutSwatchRolledOver",
       gems: "CreatorPayoutSwatch CreatorPayoutSwatchGems",
       cores: "CreatorPayoutSwatch CreatorPayoutSwatchCores"
     };
 
-    function ii(KK) {
+    function Kx(ww) {
       let {
-        part: wK
-      } = KK;
-      return (0, CK.jsx)("span", {
-        className: wi[wK]
+        part: dw
+      } = ww;
+      return (0, Uw.jsx)("span", {
+        className: sx[dw]
       })
     }
-    var ai = iK(1995);
-    const Ai = 4,
-      Xi = {
+    var ox = xw(2063);
+    const vx = 4,
+      Ox = {
         visible: 7,
         fading: 2
       },
-      Vi = {
+      Wx = {
         visible: 3,
         fading: 1
       };
-    const ri = (0, pK.memo)((function(KK) {
+    const Sx = (0, sw.memo)((function(ww) {
       let {
-        usd: wK,
-        barSuperGems: iK,
-        state: aK,
-        leftPercent: VK,
-        distance: rK
-      } = KK;
+        usd: dw,
+        barSuperGems: xw,
+        state: Kw,
+        leftPercent: Ow,
+        distance: Ww
+      } = ww;
       const {
-        t: QK
-      } = (0, AK.C)(), WK = (0, pK.useRef)(null), UK = "next" === aK;
-      return (0, ai.b)(WK, UK), (0, CK.jsxs)("li", {
-        ref: WK,
-        className: jw()("CreatorPayoutTrackMilestone", `CreatorPayoutTrackMilestone_${aK}`, rK > 0 && `CreatorPayoutTrackMilestone_far${rK}`),
+        t: Sw
+      } = (0, ow.I)(), Cw = (0, sw.useRef)(null), Hw = "next" === Kw;
+      return (0, ox.e)(Cw, Hw), (0, Uw.jsxs)("li", {
+        ref: Cw,
+        className: Yd()("CreatorPayoutTrackMilestone", `CreatorPayoutTrackMilestone_${Kw}`, Ww > 0 && `CreatorPayoutTrackMilestone_far${Ww}`),
         style: {
-          left: `${VK}%`
+          left: `${Ow}%`
         },
-        children: [UK && (0, CK.jsx)("span", {
+        children: [Hw && (0, Uw.jsx)("span", {
           className: "CreatorPayoutTrackRays"
-        }), (0, CK.jsx)("span", {
+        }), (0, Uw.jsx)("span", {
           className: "CreatorPayoutTrackUsd",
-          children: QK("creatorPayout:usd", {
-            amount: zw(wK)
+          children: Sw("creatorPayout:usd", {
+            amount: ed(dw)
           })
-        }), (0, CK.jsx)("span", {
+        }), (0, Uw.jsx)("span", {
           className: "CreatorPayoutTrackMarker",
-          children: "reached" === aK && (0, CK.jsx)(XK.b, {
+          children: "reached" === Kw && (0, Uw.jsx)(vw.b, {
             name: "check"
           })
-        }), (0, CK.jsxs)("span", {
+        }), (0, Uw.jsxs)("span", {
           className: "CreatorPayoutTrackGems",
-          children: [(0, CK.jsx)(Pw.n, {}), (0, Zw.c)(iK)]
+          children: [(0, Uw.jsx)(Md.m, {}), (0, Qd.b)(xw)]
         })]
       })
     }));
 
-    function Qi(KK) {
+    function Cx(ww) {
       let {
-        track: wK
-      } = KK;
+        track: dw
+      } = ww;
       const {
-        t: iK
-      } = (0, AK.C)(), {
-        milestones: pK,
-        fill: aK,
-        filled: VK,
-        startUsd: rK,
-        fadeFrom: QK,
-        nextUsd: WK
-      } = wK, UK = pK.length, vK = {
-        transform: `translateX(${0===VK?"-100%":`max(${100*(VK-1)}%, -100% + ${Ai}px)`})`
+        t: xw
+      } = (0, ow.I)(), {
+        milestones: sw,
+        fill: Kw,
+        filled: Ow,
+        startUsd: Ww,
+        fadeFrom: Sw,
+        nextUsd: Cw
+      } = dw, Hw = sw.length, bw = {
+        transform: `translateX(${0===Ow?"-100%":`max(${100*(Ow-1)}%, -100% + ${vx}px)`})`
       };
-      return (0, CK.jsx)("div", {
+      return (0, Uw.jsx)("div", {
         className: "CreatorPayoutTrack",
-        children: (0, CK.jsxs)("div", {
+        children: (0, Uw.jsxs)("div", {
           className: "CreatorPayoutTrackRoad",
-          children: [VK > 0 && (0, CK.jsx)("div", {
+          children: [Ow > 0 && (0, Uw.jsx)("div", {
             className: "CreatorPayoutTrackGlow",
             style: {
-              width: `max(${100*VK}%, ${Ai}px)`
+              width: `max(${100*Ow}%, ${vx}px)`
             }
-          }), (0, CK.jsx)("div", {
+          }), (0, Uw.jsx)("div", {
             className: "CreatorPayoutTrackBar",
             role: "progressbar",
-            "aria-label": iK("creatorPayout:title"),
+            "aria-label": xw("creatorPayout:title"),
             "aria-valuemin": 0,
             "aria-valuemax": 100,
-            "aria-valuenow": Math.round(100 * VK),
-            "aria-valuetext": iK("creatorPayout:progressNext", {
-              amount: WK.toLocaleString()
+            "aria-valuenow": Math.round(100 * Ow),
+            "aria-valuetext": xw("creatorPayout:progressNext", {
+              amount: Cw.toLocaleString()
             }),
-            children: (0, CK.jsxs)("div", {
+            children: (0, Uw.jsxs)("div", {
               className: "CreatorPayoutTrackFill",
-              style: vK,
-              children: [aK.rolledOver > 0 && (0, CK.jsx)("span", {
+              style: bw,
+              children: [Kw.rolledOver > 0 && (0, Uw.jsx)("span", {
                 className: "CreatorPayoutFillRolledOver",
                 style: {
-                  width: 100 * aK.rolledOver + "%"
+                  width: 100 * Kw.rolledOver + "%"
                 }
-              }), aK.memberCores > 0 && (0, CK.jsx)("span", {
+              }), Kw.memberCores > 0 && (0, Uw.jsx)("span", {
                 className: "CreatorPayoutFillCores",
                 style: {
-                  width: 100 * aK.memberCores + "%"
+                  width: 100 * Kw.memberCores + "%"
                 }
-              }), aK.superGems > 0 && (0, CK.jsx)("span", {
+              }), Kw.superGems > 0 && (0, Uw.jsx)("span", {
                 className: "CreatorPayoutFillGems",
                 style: {
-                  width: 100 * aK.superGems + "%"
+                  width: 100 * Kw.superGems + "%"
                 }
               })]
             })
-          }), (0, CK.jsx)("div", {
+          }), (0, Uw.jsx)("div", {
             className: "CreatorPayoutTrackRunner",
-            style: vK,
-            children: (0, CK.jsx)("span", {
+            style: bw,
+            children: (0, Uw.jsx)("span", {
               className: "CreatorPayoutTrackTraveller",
-              children: (0, CK.jsx)(XK.b, {
+              children: (0, Uw.jsx)(vw.b, {
                 name: "person-running"
               })
             })
-          }), (0, CK.jsxs)("ol", {
+          }), (0, Uw.jsxs)("ol", {
             className: "CreatorPayoutTrackMilestones",
-            children: [(0, CK.jsx)("li", {
-              className: jw()("CreatorPayoutTrackMilestone CreatorPayoutTrackMilestone_start", {
-                CreatorPayoutTrackMilestone_reached: rK > 0
+            children: [(0, Uw.jsx)("li", {
+              className: Yd()("CreatorPayoutTrackMilestone CreatorPayoutTrackMilestone_start", {
+                CreatorPayoutTrackMilestone_reached: Ww > 0
               }),
-              children: (0, CK.jsx)("span", {
+              children: (0, Uw.jsx)("span", {
                 className: "CreatorPayoutTrackUsd",
-                children: iK("creatorPayout:usd", {
-                  amount: zw(rK)
+                children: xw("creatorPayout:usd", {
+                  amount: ed(Ww)
                 })
               })
-            }), pK.map(((KK, wK) => {
+            }), sw.map(((ww, dw) => {
               let {
-                usd: iK,
-                barSuperGems: pK,
-                state: aK,
-                distance: AK
-              } = KK;
-              return (0, CK.jsx)(ri, {
-                usd: iK,
-                barSuperGems: pK,
-                state: aK,
-                distance: AK,
-                leftPercent: (wK + 1) / UK * 100
-              }, iK)
+                usd: xw,
+                barSuperGems: sw,
+                state: Kw,
+                distance: ow
+              } = ww;
+              return (0, Uw.jsx)(Sx, {
+                usd: xw,
+                barSuperGems: sw,
+                state: Kw,
+                distance: ow,
+                leftPercent: (dw + 1) / Hw * 100
+              }, xw)
             }))]
-          }), (0, CK.jsx)("div", {
+          }), (0, Uw.jsx)("div", {
             className: "CreatorPayoutTrackFade",
             style: {
-              left: 100 * QK + "%"
+              left: 100 * Sw + "%"
             }
           })]
         })
       })
     }
 
-    function Wi(KK) {
+    function Hx(ww) {
       let {
-        progress: wK,
-        joined: iK
-      } = KK;
+        progress: dw,
+        joined: xw
+      } = ww;
       const {
-        t: pK
-      } = (0, AK.C)(), aK = yw(wK, (0, UK.l)(QK.q) ? Vi : Xi), {
-        fill: VK,
-        unlockedUsd: WK
-      } = aK;
-      return (0, CK.jsxs)(CK.Fragment, {
-        children: [(0, CK.jsx)(Qi, {
-          track: aK
-        }), iK && (0, CK.jsxs)("div", {
+        t: sw
+      } = (0, ow.I)(), Kw = zd(dw, (0, Hw.j)(Sw.h) ? Wx : Ox), {
+        fill: Ow,
+        unlockedUsd: Cw
+      } = Kw;
+      return (0, Uw.jsxs)(Uw.Fragment, {
+        children: [(0, Uw.jsx)(Cx, {
+          track: Kw
+        }), xw && (0, Uw.jsxs)("div", {
           className: "CreatorPayoutFoot",
-          children: [(0, CK.jsxs)("span", {
+          children: [(0, Uw.jsxs)("span", {
             className: "CreatorPayoutLegend",
-            children: [VK.rolledOver > 0 && (0, CK.jsxs)("span", {
+            children: [Ow.rolledOver > 0 && (0, Uw.jsxs)("span", {
               className: "CreatorPayoutLegendItem",
-              children: [(0, CK.jsx)(ii, {
+              children: [(0, Uw.jsx)(Kx, {
                 part: "rolledOver"
-              }), pK("creatorPayout:legendRolledOver")]
-            }), (0, CK.jsxs)("span", {
+              }), sw("creatorPayout:legendRolledOver")]
+            }), (0, Uw.jsxs)("span", {
               className: "CreatorPayoutLegendItem",
-              children: [(0, CK.jsx)(ii, {
+              children: [(0, Uw.jsx)(Kx, {
                 part: "gems"
-              }), pK(1 === wK.superGems ? "creatorPayout:legendGems_one" : "creatorPayout:legendGems_other", {
-                amount: wK.superGems.toLocaleString()
+              }), sw(1 === dw.superGems ? "creatorPayout:legendGems_one" : "creatorPayout:legendGems_other", {
+                amount: dw.superGems.toLocaleString()
               })]
-            }), (0, CK.jsxs)("span", {
+            }), (0, Uw.jsxs)("span", {
               className: "CreatorPayoutLegendItem",
-              children: [(0, CK.jsx)(ii, {
+              children: [(0, Uw.jsx)(Kx, {
                 part: "cores"
-              }), pK(1 === wK.memberCoreDays ? "creatorPayout:legendCores_one" : "creatorPayout:legendCores_other", {
-                amount: wK.memberCoreDays.toLocaleString()
+              }), sw(1 === dw.memberCoreDays ? "creatorPayout:legendCores_one" : "creatorPayout:legendCores_other", {
+                amount: dw.memberCoreDays.toLocaleString()
               })]
             })]
-          }), (0, CK.jsxs)("div", {
+          }), (0, Uw.jsxs)("div", {
             className: "CreatorPayoutWithdraw",
-            children: [(0, CK.jsxs)(rK.k, {
+            children: [(0, Uw.jsxs)(Ww.m, {
               className: "CreatorPayoutWithdrawButton",
               disabled: !0,
-              children: [(0, CK.jsx)(XK.b, {
+              children: [(0, Uw.jsx)(vw.b, {
                 name: "lock"
-              }), WK > 0 ? pK("creatorPayout:withdrawAmount", {
-                amount: WK.toLocaleString()
-              }) : pK("creatorPayout:withdraw")]
-            }), (0, CK.jsxs)("span", {
+              }), Cw > 0 ? sw("creatorPayout:withdrawAmount", {
+                amount: Cw.toLocaleString()
+              }) : sw("creatorPayout:withdraw")]
+            }), (0, Uw.jsxs)("span", {
               className: "CreatorPayoutWithdrawNote",
-              children: [(0, CK.jsx)(XK.b, {
+              children: [(0, Uw.jsx)(vw.b, {
                 name: "calendar"
-              }), pK("creatorPayout:withdrawNote")]
+              }), sw("creatorPayout:withdrawNote")]
             })]
           })]
         })]
       })
     }
 
-    function Ui(KK) {
+    function bx(ww) {
       let {
-        isOwn: wK,
-        joined: iK,
-        state: pK
-      } = KK;
+        isOwn: dw,
+        joined: xw,
+        state: sw
+      } = ww;
       const {
-        t: aK
-      } = (0, AK.C)();
-      let rK = xw;
-      return iK && (rK = "loaded" === pK.status ? pK.data : null), (0, CK.jsxs)(HK.d, {
+        t: Kw
+      } = (0, ow.I)();
+      let Ww = Rd;
+      return xw && (Ww = "loaded" === sw.status ? sw.data : null), (0, Uw.jsxs)(fw.e, {
         level: 2,
         surface: "panel",
         as: "section",
         className: "StudioMonetiseSection StudioMonetisePayout",
-        children: [(0, CK.jsxs)("div", {
+        children: [(0, Uw.jsxs)("div", {
           className: "CreatorPayoutTitleRow",
-          children: [(0, CK.jsxs)("h2", {
+          children: [(0, Uw.jsxs)("h2", {
             className: "StudioMonetiseSectionTitle",
-            children: [(0, CK.jsx)(XK.b, {
+            children: [(0, Uw.jsx)(vw.b, {
               name: "coins"
-            }), aK(wK ? "creatorPayout:title" : "creatorPayout:titleDev")]
-          }), (0, CK.jsx)(bw, {})]
-        }), (0, CK.jsx)("p", {
+            }), Kw(dw ? "creatorPayout:title" : "creatorPayout:titleDev")]
+          }), (0, Uw.jsx)(pd, {})]
+        }), (0, Uw.jsx)("p", {
           className: "StudioMonetiseSectionIntro",
-          children: aK(iK ? "creatorPayout:intro" : "creatorPayout:introNotYet")
-        }), iK && "loading" === pK.status && (0, CK.jsx)("div", {
+          children: Kw(xw ? "creatorPayout:intro" : "creatorPayout:introNotYet")
+        }), xw && "loading" === sw.status && (0, Uw.jsx)("div", {
           className: "StudioPageLoader",
-          children: (0, CK.jsx)(VK.e, {})
-        }), iK && "error" === pK.status && (0, CK.jsx)("p", {
+          children: (0, Uw.jsx)(Ow.b, {})
+        }), xw && "error" === sw.status && (0, Uw.jsx)("p", {
           className: "StudioMonetiseSectionNone",
-          children: aK("creatorPayout:failedToLoad")
-        }), null !== rK && (0, CK.jsxs)(CK.Fragment, {
-          children: [(0, CK.jsx)(Wi, {
-            progress: rK,
-            joined: iK
-          }), iK && (0, CK.jsx)(Ki, {
-            progress: rK,
-            isOwn: wK
+          children: Kw("creatorPayout:failedToLoad")
+        }), null !== Ww && (0, Uw.jsxs)(Uw.Fragment, {
+          children: [(0, Uw.jsx)(Hx, {
+            progress: Ww,
+            joined: xw
+          }), xw && (0, Uw.jsx)(xx, {
+            progress: Ww,
+            isOwn: dw
           })]
         })]
       })
     }
 
-    function vi(KK) {
-      var wK;
+    function mx(ww) {
+      var dw;
       let {
         load: {
-          state: iK,
-          loadingMore: aK,
-          loadMore: XK,
-          onProduct: VK,
-          onDeleted: rK
+          state: xw,
+          loadingMore: Kw,
+          loadMore: vw,
+          onProduct: Ow,
+          onDeleted: Ww
         }
-      } = KK;
+      } = ww;
       const {
-        t: QK
-      } = (0, AK.C)(), WK = (0, GK.b)(), UK = "loaded" === iK.status ? iK.data : null, vK = (0, pK.useMemo)((() => null === UK ? [] : nK(UK)), [UK]), sK = (0, kK.f)(vK), jK = (0, pK.useMemo)((() => ({
-        onProduct: VK,
-        onDeleted: rK
-      })), [VK, rK]), tK = null !== (wK = null === UK || void 0 === UK ? void 0 : UK.cursor) && void 0 !== wK ? wK : null;
-      return (0, CK.jsx)(Xw, {
+        t: Sw
+      } = (0, ow.I)(), Cw = (0, Zw.c)(), Hw = "loaded" === xw.status ? xw.data : null, bw = (0, sw.useMemo)((() => null === Hw ? [] : gw(Hw)), [Hw]), mw = (0, Bw.g)(bw), Dw = (0, sw.useMemo)((() => ({
+        onProduct: Ow,
+        onDeleted: Ww
+      })), [Ow, Ww]), Yw = null !== (dw = null === Hw || void 0 === Hw ? void 0 : Hw.cursor) && void 0 !== dw ? dw : null;
+      return (0, Uw.jsx)(Od, {
         icon: "shield-halved",
-        title: QK("creatorMonetise:queueTitle"),
-        failed: QK("creatorMonetise:queueFailed"),
-        empty: QK("creatorMonetise:queueEmpty"),
-        more: QK("creatorMonetise:queueMore"),
-        status: iK.status,
-        hasGames: vK.length > 0,
-        loadingMore: aK,
-        onMore: null === tK ? null : () => {
-          XK(tK)
+        title: Sw("creatorMonetise:queueTitle"),
+        failed: Sw("creatorMonetise:queueFailed"),
+        empty: Sw("creatorMonetise:queueEmpty"),
+        more: Sw("creatorMonetise:queueMore"),
+        status: xw.status,
+        hasGames: bw.length > 0,
+        loadingMore: Kw,
+        onMore: null === Yw ? null : () => {
+          vw(Yw)
         },
-        children: vK.map((KK => (0, CK.jsx)(Aw, {
-          game: KK,
-          ...sK(KK.schematicId),
-          assets: WK,
-          review: jK
-        }, KK.schematicId)))
+        children: bw.map((ww => (0, Uw.jsx)(vd, {
+          game: ww,
+          ...mw(ww.schematicId),
+          assets: Cw,
+          review: Dw
+        }, ww.schematicId)))
       })
     }
 
-    function si() {
+    function Dx() {
       const {
-        dbId: KK
-      } = (0, aK.z)(), wK = (0, RK.m)() && void 0 !== KK;
-      return (0, CK.jsx)(RK.g.Provider, {
-        value: wK,
-        children: (0, CK.jsx)(ji, {
-          dbId: KK
-        }, `${wK}|${KK}`)
+        dbId: ww
+      } = (0, Kw.C)(), dw = (0, tw.k)() && void 0 !== ww;
+      return (0, Uw.jsx)(tw.g.Provider, {
+        value: dw,
+        children: (0, Uw.jsx)(Yx, {
+          dbId: ww
+        }, `${dw}|${ww}`)
       })
     }
 
-    function ji(KK) {
+    function Yx(ww) {
       let {
-        dbId: wK
-      } = KK;
+        dbId: dw
+      } = ww;
       const {
-        t: iK
-      } = (0, AK.C)(), aK = (0, RK.p)(), {
-        userContext: PK
-      } = (0, WK.c)(), uK = (0, jK.v)(wK, {
+        t: xw
+      } = (0, ow.I)(), Kw = (0, tw.o)(), {
+        userContext: nw
+      } = (0, Cw.b)(), Vw = (0, Dw.z)(dw, {
         refresh: !0
-      }), [YK, qK] = (0, pK.useState)(!1), [gK, IK] = (0, pK.useState)(!1), LK = (0, pK.useRef)(null), HK = () => {
-        LK.current ??= jK.c.prefetch(PK)
+      }), [Iw, Nw] = (0, sw.useState)(!1), [Pw, yw] = (0, sw.useState)(!1), Ew = (0, sw.useRef)(null), fw = () => {
+        Ew.current ??= Dw.f.prefetch(nw)
       };
-      (0, pK.useEffect)((() => () => {
-        var KK;
-        null === (KK = LK.current) || void 0 === KK || KK.call(LK)
+      (0, sw.useEffect)((() => () => {
+        var ww;
+        null === (ww = Ew.current) || void 0 === ww || ww.call(Ew)
       }), []);
-      const hK = void 0 === wK,
-        NK = hK || aK,
-        bK = "loaded" === uK.kind ? uK.status.tab : null,
-        DK = "loaded" === uK.kind && "monetiseOnboarding" === bK && null !== uK.status.agreement,
-        JK = "monetiseManage" === bK || "monetiseRevoked" === bK || DK,
-        MK = "monetiseManage" === bK || "monetiseRevoked" === bK && !NK,
-        OK = (0, tK.I)(wK, MK),
-        dK = (0, tK.M)(wK, JK),
-        [fK, FK] = (0, pK.useState)(null);
-      null === fK && "loading" !== dK.status && FK("loaded" === dK.status && dK.data.transactions.length > 0);
-      const ZK = (0, UK.l)(QK.q),
-        xK = ZK && !1 === fK,
-        yK = ZK && MK && null === fK,
-        zK = PK.playerHasRank("developer"),
-        SK = hK && zK,
-        mK = Ww(SK),
+      const Jw = void 0 === dw,
+        pw = Jw || Kw,
+        Tw = "loaded" === Vw.kind ? Vw.status.tab : null,
+        iw = "loaded" === Vw.kind && "monetiseOnboarding" === Tw && null !== Vw.status.agreement,
+        aw = "monetiseManage" === Tw || "monetiseRevoked" === Tw || iw,
+        Aw = "monetiseManage" === Tw || "monetiseRevoked" === Tw && !pw,
+        jw = (0, Yw.N)(dw, Aw),
+        hw = (0, Yw.P)(dw, aw),
+        [qw, lw] = (0, sw.useState)(null);
+      null === qw && "loading" !== hw.status && lw("loaded" === hw.status && hw.data.transactions.length > 0);
+      const kw = (0, Hw.j)(Sw.h),
+        Qw = kw && !1 === qw,
+        Rw = kw && Aw && null === qw,
+        zw = nw.playerHasRank("developer"),
+        ew = Jw && zw,
+        Gw = Hd(ew),
         {
-          onProduct: GK
-        } = OK,
+          onProduct: Zw
+        } = jw,
         {
-          onReviewed: kK
-        } = mK,
-        nK = function(KK, wK) {
+          onReviewed: Bw
+        } = Gw,
+        gw = function(ww, dw) {
           const {
-            userContext: iK,
-            isUserContextUpdating: aK
-          } = (0, WK.c)(), [AK, XK] = (0, EK.k)((async () => {
-            const KK = await (0, tK.u)(iK, null);
+            userContext: xw,
+            isUserContextUpdating: Kw
+          } = (0, Cw.b)(), [ow, vw] = (0, Xw.i)((async () => {
+            const ww = await (0, Yw.v)(xw, null);
             return {
-              ...KK,
-              games: lK([], KK.items)
+              ...ww,
+              games: Lw([], ww.items)
             }
-          }), [iK], KK && !aK, "Failed to load the creator product review queue", {
+          }), [xw], ww && !Kw, "Failed to load the creator product review queue", {
             keepOnReload: () => !0
-          }), [VK, rK] = rw("creatorMonetise:queueFailed");
+          }), [Ow, Ww] = Sd("creatorMonetise:queueFailed");
           return {
-            state: AK,
-            loadingMore: VK,
-            loadMore: KK => {
-              rK((0, tK.u)(iK, KK).then((KK => {
-                XK((wK => ({
-                  items: [...wK.items, ...KK.items],
-                  cursor: KK.cursor,
-                  games: lK(wK.games, KK.items)
+            state: ow,
+            loadingMore: Ow,
+            loadMore: ww => {
+              Ww((0, Yw.v)(xw, ww).then((ww => {
+                vw((dw => ({
+                  items: [...dw.items, ...ww.items],
+                  cursor: ww.cursor,
+                  games: Lw(dw.games, ww.items)
                 })))
               })))
             },
-            onProduct: (0, pK.useCallback)((KK => {
-              XK((wK => {
-                const iK = wK.items.flatMap((wK => wK.product.schematicId !== KK.schematicId || wK.product.sku !== KK.sku ? [wK] : (0, oK.l)(KK) ? [{
-                  ...wK,
-                  product: KK
+            onProduct: (0, sw.useCallback)((ww => {
+              vw((dw => {
+                const xw = dw.items.flatMap((dw => dw.product.schematicId !== ww.schematicId || dw.product.sku !== ww.sku ? [dw] : (0, rw.j)(ww) ? [{
+                  ...dw,
+                  product: ww
                 }] : []));
                 return {
-                  ...wK,
-                  items: iK
+                  ...dw,
+                  items: xw
                 }
-              })), wK(KK)
-            }), [XK, wK]),
-            onDeleted: (0, pK.useCallback)((KK => {
-              XK((wK => {
-                const iK = wK.items.filter((wK => wK.product.schematicId !== KK.schematicId || wK.product.sku !== KK.sku));
+              })), dw(ww)
+            }), [vw, dw]),
+            onDeleted: (0, sw.useCallback)((ww => {
+              vw((dw => {
+                const xw = dw.items.filter((dw => dw.product.schematicId !== ww.schematicId || dw.product.sku !== ww.sku));
                 return {
-                  ...wK,
-                  items: iK
+                  ...dw,
+                  items: xw
                 }
               }))
-            }), [XK])
+            }), [vw])
           }
-        }(SK, (0, pK.useCallback)((KK => {
-          GK(KK), kK()
-        }), [GK, kK])),
-        [BK, Kw] = (0, pK.useState)(!1);
-      !BK && "loaded" === nK.state.status && nK.state.data.games.length > 0 && Kw(!0);
-      const ww = (0, CK.jsxs)(CK.Fragment, {
-        children: [aK && void 0 !== wK && (0, CK.jsx)(RK.d, {
-          name: "loaded" === uK.kind ? uK.status.name : null,
-          exitTo: (0, cK.e)(wK)
-        }), !NK && zK && (0, CK.jsx)(RK.i, {
-          to: (0, cK.e)(wK, !0)
+        }(ew, (0, sw.useCallback)((ww => {
+          Zw(ww), Bw()
+        }), [Zw, Bw])),
+        [wd, dd] = (0, sw.useState)(!1);
+      !wd && "loaded" === gw.state.status && gw.state.data.games.length > 0 && dd(!0);
+      const xd = (0, Uw.jsxs)(Uw.Fragment, {
+        children: [Kw && void 0 !== dw && (0, Uw.jsx)(tw.d, {
+          name: "loaded" === Vw.kind ? Vw.status.name : null,
+          exitTo: (0, Mw.c)(dw)
+        }), !pw && zw && (0, Uw.jsx)(tw.j, {
+          to: (0, Mw.c)(dw, !0)
         })]
       });
-      if ("loading" === uK.kind || SK && "loading" === nK.state.status || yK) return (0, CK.jsxs)("div", {
+      if ("loading" === Vw.kind || ew && "loading" === gw.state.status || Rw) return (0, Uw.jsxs)("div", {
         className: "StudioPage",
-        children: [ww, (0, CK.jsx)("div", {
+        children: [xd, (0, Uw.jsx)("div", {
           className: "StudioPageLoader AnimFadeIn",
-          children: (0, CK.jsx)(VK.e, {})
+          children: (0, Uw.jsx)(Ow.b, {})
         })]
       });
-      if ("error" === uK.kind) return (0, CK.jsxs)("div", {
+      if ("error" === Vw.kind) return (0, Uw.jsxs)("div", {
         className: "StudioPage",
-        children: [ww, (0, CK.jsx)("div", {
+        children: [xd, (0, Uw.jsx)("div", {
           className: "StudioPageMessage AnimFadeIn",
-          children: iK("creatorMonetise:failedToLoad")
+          children: xw("creatorMonetise:failedToLoad")
         })]
       });
       const {
-        status: iw
-      } = uK, pw = NK && "monetiseManage" === iw.tab ? iw.agreement : null, aw = {
-        onPointerEnter: HK,
-        onPointerDown: HK,
+        status: sd
+      } = Vw, Kd = pw && "monetiseManage" === sd.tab ? sd.agreement : null, od = {
+        onPointerEnter: fw,
+        onPointerDown: fw,
         onClick: () => {
-          HK(), LK.current = null, IK(!0)
+          fw(), Ew.current = null, yw(!0)
         }
-      }, Aw = (0, CK.jsxs)(CK.Fragment, {
-        children: [(0, CK.jsx)(XK.b, {
+      }, vd = (0, Uw.jsxs)(Uw.Fragment, {
+        children: [(0, Uw.jsx)(vw.b, {
           name: "file-lines"
-        }), iK("creatorMonetise:agreementTitle")]
-      }), Xw = (0, CK.jsx)(vi, {
-        load: nK
-      }), Vw = MK && (0, CK.jsx)(TK, {
-        owner: NK ? null : iw,
-        justAccepted: hK && YK,
-        state: OK.state
+        }), xw("creatorMonetise:agreementTitle")]
+      }), Od = (0, Uw.jsx)(mx, {
+        load: gw
+      }), Wd = Aw && (0, Uw.jsx)(Fw, {
+        owner: pw ? null : sd,
+        justAccepted: Jw && Iw,
+        state: jw.state
       });
-      return (0, CK.jsxs)("div", {
+      return (0, Uw.jsxs)("div", {
         className: "StudioPage StudioMonetise AnimFadeIn",
-        children: [ww, MK && (0, CK.jsxs)("div", {
+        children: [xd, Aw && (0, Uw.jsxs)("div", {
           className: "StudioPageHeader",
-          children: [(0, CK.jsx)("h1", {
+          children: [(0, Uw.jsx)("h1", {
             className: "StudioPageTitle",
-            children: NK ? iK("creatorMonetise:tab") : (0, jK.n)(iK, iw)
-          }), pw && !aK && (0, CK.jsx)(rK.h, {
-            ...aw,
-            children: Aw
-          }), pw && aK && (0, CK.jsxs)("div", {
+            children: pw ? xw("creatorMonetise:tab") : (0, Dw.s)(xw, sd)
+          }), Kd && !Kw && (0, Uw.jsx)(Ww.h, {
+            ...od,
+            children: vd
+          }), Kd && Kw && (0, Uw.jsxs)("div", {
             className: "CreatorViewAgreement",
-            children: [(0, CK.jsx)(rK.h, {
+            children: [(0, Uw.jsx)(Ww.h, {
               disabled: !0,
-              children: Aw
-            }), (0, CK.jsx)("span", {
+              children: vd
+            }), (0, Uw.jsx)("span", {
               className: "CreatorViewNote",
-              children: iK("creatorMonetise:viewAgreementOff")
+              children: xw("creatorMonetise:viewAgreementOff")
             })]
           })]
-        }), SK && (0, CK.jsx)(eK, {}), SK && BK && Xw, "monetiseOnboarding" === iw.tab && (0, CK.jsx)(Lw, {
-          status: iw,
-          isOwn: NK,
+        }), ew && (0, Uw.jsx)(uw, {}), ew && wd && Od, "monetiseOnboarding" === sd.tab && (0, Uw.jsx)(yd, {
+          status: sd,
+          isOwn: pw,
           onAccepted: () => {
-            qK(!0)
+            Nw(!0)
           }
-        }), "monetiseRevoked" === iw.tab && NK && (0, CK.jsx)(sK.d, {
-          status: iw
-        }), xK && Vw, (JK || "monetiseOnboarding" === iw.tab && NK) && (0, CK.jsx)(Ui, {
-          isOwn: NK,
-          joined: JK,
-          state: dK
-        }), !xK && Vw, SK && !BK && Xw, SK && (0, CK.jsx)(vw, {
-          load: mK
-        }), gK && pw && (0, CK.jsx)(vK.e, {
+        }), "monetiseRevoked" === sd.tab && pw && (0, Uw.jsx)(mw.e, {
+          status: sd
+        }), Qw && Wd, (aw || "monetiseOnboarding" === sd.tab && pw) && (0, Uw.jsx)(bx, {
+          isOwn: pw,
+          joined: aw,
+          state: hw
+        }), !Qw && Wd, ew && !wd && Od, ew && (0, Uw.jsx)(md, {
+          load: Gw
+        }), Pw && Kd && (0, Uw.jsx)(bw.b, {
           close: () => {
-            IK(!1)
+            yw(!1)
           },
           mode: {
             kind: "read",
-            accepted: pw
+            accepted: Kd
           }
         })]
       })
     }
   },
-  8796: (KK, wK, iK) => {
-    iK.d(wK, {
-      e: () => rK
+  8686: (ww, dw, xw) => {
+    xw.d(dw, {
+      d: () => Ww
     });
-    var pK = iK(59),
-      aK = iK(1340),
-      AK = iK.n(aK),
-      XK = iK(2357),
-      VK = iK(1368);
+    var sw = xw(66),
+      Kw = xw(1412),
+      ow = xw.n(Kw),
+      vw = xw(2470),
+      Ow = xw(1446);
 
-    function rK(KK) {
+    function Ww(ww) {
       let {
-        children: wK,
-        className: iK,
-        padDefaultFocus: aK = !1,
-        onScrolledToEnd: rK
-      } = KK;
-      const QK = (0, pK.useRef)(null),
+        children: dw,
+        className: xw,
+        padDefaultFocus: Kw = !1,
+        onScrolledToEnd: Ww
+      } = ww;
+      const Sw = (0, sw.useRef)(null),
         {
-          after: WK
-        } = (0, XK.f)(QK, "y");
-      return (0, pK.useEffect)((() => {
-        WK || null === rK || void 0 === rK || rK()
-      }), [WK, rK]), (0, VK.jsx)("div", {
-        ref: QK,
-        className: AK()("ScrollToEndText", iK, {
-          ScrollToEndTextMoreBelow: WK
+          after: Cw
+        } = (0, vw.e)(Sw, "y");
+      return (0, sw.useEffect)((() => {
+        Cw || null === Ww || void 0 === Ww || Ww()
+      }), [Cw, Ww]), (0, Ow.jsx)("div", {
+        ref: Sw,
+        className: ow()("ScrollToEndText", xw, {
+          ScrollToEndTextMoreBelow: Cw
         }),
         tabIndex: 0,
         "data-pad-focusable": !0,
         "data-click-sound": "off",
-        "data-pad-default-focus": aK || void 0,
-        children: wK
+        "data-pad-default-focus": Kw || void 0,
+        children: dw
       })
     }
   },
-  10827: (KK, wK, iK) => {
-    iK.d(wK, {
-      c: () => aK,
-      e: () => XK
+  10608: (ww, dw, xw) => {
+    xw.d(dw, {
+      b: () => Kw,
+      c: () => vw
     });
-    const pK = [{
+    const sw = [{
       threshold: 10n ** 180n,
       suffix: "NoQig"
     }, {
@@ -1888,166 +1888,166 @@ export const modules = {
       suffix: "K"
     }];
 
-    function aK(KK) {
-      let wK, iK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
-      if ("number" === typeof KK) {
-        if (!Number.isFinite(KK)) return "0";
-        if (Math.abs(KK) < 100) {
-          const wK = KK < 0 ? "-" : "",
-            iK = Math.abs(KK);
-          return iK >= 10 ? `${wK}${iK.toFixed(1).replace(/\.0$/,"")}` : `${wK}${iK.toFixed(2).replace(/\.?0+$/,"")}`
+    function Kw(ww) {
+      let dw, xw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 3;
+      if ("number" === typeof ww) {
+        if (!Number.isFinite(ww)) return "0";
+        if (Math.abs(ww) < 100) {
+          const dw = ww < 0 ? "-" : "",
+            xw = Math.abs(ww);
+          return xw >= 10 ? `${dw}${xw.toFixed(1).replace(/\.0$/,"")}` : `${dw}${xw.toFixed(2).replace(/\.?0+$/,"")}`
         }
-        wK = BigInt(Math.floor(KK))
-      } else wK = KK;
-      const aK = wK < 0n ? -wK : wK,
-        AK = wK < 0n ? "-" : "",
-        XK = aK.toString();
-      if (XK.length <= iK) return `${AK}${XK}`;
-      const VK = 3 * Math.floor((XK.length - 1) / 3);
-      if (VK < 3) return `${AK}${XK}`;
-      if (VK > 3 * pK.length) {
-        const KK = XK[0],
-          wK = XK.slice(1, 3).replace(/0+$/, "");
-        return `${AK}${wK?`${KK}.${wK}`:KK}e${XK.length-1}`
+        dw = BigInt(Math.floor(ww))
+      } else dw = ww;
+      const Kw = dw < 0n ? -dw : dw,
+        ow = dw < 0n ? "-" : "",
+        vw = Kw.toString();
+      if (vw.length <= xw) return `${ow}${vw}`;
+      const Ow = 3 * Math.floor((vw.length - 1) / 3);
+      if (Ow < 3) return `${ow}${vw}`;
+      if (Ow > 3 * sw.length) {
+        const ww = vw[0],
+          dw = vw.slice(1, 3).replace(/0+$/, "");
+        return `${ow}${dw?`${ww}.${dw}`:ww}e${vw.length-1}`
       }
       const {
-        threshold: rK,
-        suffix: QK
-      } = pK[pK.length - VK / 3], WK = aK / rK, UK = Number(1000n * (aK % rK) / rK), vK = Number(WK) + UK / 1e3;
-      let sK;
-      return sK = vK >= 100 ? Math.floor(vK).toString() : vK >= 10 ? vK.toFixed(1).replace(/\.0$/, "") : vK.toFixed(2).replace(/\.?0+$/, ""), `${AK}${sK}${QK}`
+        threshold: Ww,
+        suffix: Sw
+      } = sw[sw.length - Ow / 3], Cw = Kw / Ww, Hw = Number(1000n * (Kw % Ww) / Ww), bw = Number(Cw) + Hw / 1e3;
+      let mw;
+      return mw = bw >= 100 ? Math.floor(bw).toString() : bw >= 10 ? bw.toFixed(1).replace(/\.0$/, "") : bw.toFixed(2).replace(/\.?0+$/, ""), `${ow}${mw}${Sw}`
     }
-    const AK = pK.map((KK => {
+    const ow = sw.map((ww => {
       let {
-        threshold: wK,
-        suffix: iK
-      } = KK;
+        threshold: dw,
+        suffix: xw
+      } = ww;
       return {
-        threshold: Number(wK),
-        suffix: iK
+        threshold: Number(dw),
+        suffix: xw
       }
-    })).filter((KK => {
+    })).filter((ww => {
       let {
-        threshold: wK
-      } = KK;
-      return Number.isFinite(wK)
+        threshold: dw
+      } = ww;
+      return Number.isFinite(dw)
     }));
 
-    function XK(KK) {
-      const wK = Math.abs(KK),
-        iK = KK < 0 ? "-" : "";
+    function vw(ww) {
+      const dw = Math.abs(ww),
+        xw = ww < 0 ? "-" : "";
       for (const {
-          threshold: pK,
-          suffix: aK
+          threshold: sw,
+          suffix: Kw
         }
-        of AK)
-        if (wK >= pK) {
-          const KK = wK / pK;
-          if (KK >= 1e3) return `${iK}${wK.toExponential(2).replace("e+","e")}`;
-          let AK;
-          return AK = KK >= 100 ? Math.floor(KK).toString() : KK >= 10 ? KK.toFixed(1).replace(/\.0$/, "") : KK.toFixed(2).replace(/\.?0+$/, ""), `${iK}${AK}${aK}`
-        } return `${iK}${wK}`
+        of ow)
+        if (dw >= sw) {
+          const ww = dw / sw;
+          if (ww >= 1e3) return `${xw}${dw.toExponential(2).replace("e+","e")}`;
+          let ow;
+          return ow = ww >= 100 ? Math.floor(ww).toString() : ww >= 10 ? ww.toFixed(1).replace(/\.0$/, "") : ww.toFixed(2).replace(/\.?0+$/, ""), `${xw}${ow}${Kw}`
+        } return `${xw}${dw}`
     }
   },
-  10318: (KK, wK, iK) => {
-    iK.d(wK, {
-      C: () => qK,
-      F: () => PK,
-      H: () => UK,
-      L: () => QK,
-      P: () => sK,
-      d: () => jK,
-      g: () => VK,
-      h: () => XK,
-      i: () => tK,
-      l: () => vK,
-      o: () => WK,
-      r: () => AK,
-      t: () => aK,
-      u: () => YK,
-      w: () => gK,
-      x: () => RK,
-      y: () => uK
+  10151: (ww, dw, xw) => {
+    xw.d(dw, {
+      A: () => tw,
+      D: () => Vw,
+      E: () => Nw,
+      I: () => nw,
+      L: () => Hw,
+      P: () => Sw,
+      S: () => mw,
+      b: () => Dw,
+      e: () => Ow,
+      h: () => vw,
+      j: () => Yw,
+      l: () => bw,
+      n: () => Cw,
+      q: () => ow,
+      t: () => Kw,
+      u: () => Iw,
+      y: () => Pw
     });
-    var pK = iK(8714);
-    const aK = 2e3,
-      AK = 2e4;
+    var sw = xw(8600);
+    const Kw = 2e3,
+      ow = 2e4;
 
-    function XK(KK) {
-      return KK.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
+    function vw(ww) {
+      return ww.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
     }
 
-    function VK(KK) {
-      return KK.replace(/\$/g, "\\$")
+    function Ow(ww) {
+      return ww.replace(/\$/g, "\\$")
     }
-    const rK = /[.!?](?=\s|\*|_|$)|\n|$/g;
+    const Ww = /[.!?](?=\s|\*|_|$)|\n|$/g;
 
-    function QK(KK, wK) {
-      rK.lastIndex = wK;
-      const iK = rK.exec(KK);
-      return iK.index + iK[0].length
-    }
-
-    function WK(KK) {
-      return (0, pK.s)(KK, /\s+/g, (0, pK.p)(".!?")).flatMap((KK => KK.split("\n")))
+    function Sw(ww, dw) {
+      Ww.lastIndex = dw;
+      const xw = Ww.exec(ww);
+      return xw.index + xw[0].length
     }
 
-    function UK(KK, wK) {
-      let iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : wK;
-      const pK = [...KK.matchAll(/[.!?](?!\d)(?=\s|$)/g)].map((KK => KK.index)),
-        aK = pK.filter((KK => KK < wK)),
-        AK = pK.find((KK => KK >= iK));
-      return [0 === aK.length ? 0 : aK.at(-1) + 1, void 0 === AK ? KK.length : AK + 1]
+    function Cw(ww) {
+      return (0, sw.F)(ww, /\s+/g, (0, sw.z)(".!?")).flatMap((ww => ww.split("\n")))
     }
 
-    function vK(KK, wK) {
-      const iK = KK.charCodeAt(wK - 1);
-      return KK.slice(0, wK > 0 && wK < KK.length && iK >= 55296 && iK <= 56319 ? wK - 1 : wK)
+    function Hw(ww, dw) {
+      let xw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : dw;
+      const sw = [...ww.matchAll(/[.!?](?!\d)(?=\s|$)/g)].map((ww => ww.index)),
+        Kw = sw.filter((ww => ww < dw)),
+        ow = sw.find((ww => ww >= xw));
+      return [0 === Kw.length ? 0 : Kw.at(-1) + 1, void 0 === ow ? ww.length : ow + 1]
     }
 
-    function sK(KK, wK) {
-      return `${wK}${KK.replace(/\\/g,"\\\\").split(wK).join(`\\${wK}`)}${wK}`
+    function bw(ww, dw) {
+      const xw = ww.charCodeAt(dw - 1);
+      return ww.slice(0, dw > 0 && dw < ww.length && xw >= 55296 && xw <= 56319 ? dw - 1 : dw)
     }
 
-    function jK(KK) {
-      return KK.charAt(0).toUpperCase() + KK.slice(1)
+    function mw(ww, dw) {
+      return `${dw}${ww.replace(/\\/g,"\\\\").split(dw).join(`\\${dw}`)}${dw}`
     }
 
-    function tK(KK) {
-      return Math.round(KK).toLocaleString("en-US")
+    function Dw(ww) {
+      return ww.charAt(0).toUpperCase() + ww.slice(1)
     }
 
-    function RK(KK) {
-      return KK.replace(/([a-z\d])([A-Z])/g, "$1 $2").toLowerCase().split(/[^a-z\d]+/).filter((KK => "" !== KK))
-    }
-    const cK = 3;
-
-    function PK(KK, wK) {
-      return RK(KK).filter((KK => KK.length >= cK && !/\d/.test(KK))).map((KK => `${KK} ${wK}`))
+    function Yw(ww) {
+      return Math.round(ww).toLocaleString("en-US")
     }
 
-    function uK(KK) {
-      return KK.split(/[\s:_]+/).filter((KK => "" !== KK)).map(XK).join("[`:_\\s]+")
+    function tw(ww) {
+      return ww.replace(/([a-z\d])([A-Z])/g, "$1 $2").toLowerCase().split(/[^a-z\d]+/).filter((ww => "" !== ww))
+    }
+    const Mw = 3;
+
+    function nw(ww, dw) {
+      return tw(ww).filter((ww => ww.length >= Mw && !/\d/.test(ww))).map((ww => `${ww} ${dw}`))
     }
 
-    function YK(KK) {
-      return RK(KK.split(".").pop())
+    function Vw(ww) {
+      return ww.split(/[\s:_]+/).filter((ww => "" !== ww)).map(vw).join("[`:_\\s]+")
     }
 
-    function qK(KK) {
-      return KK.replace(/([a-z0-9])([A-Z])/g, "$1 $2").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim()
+    function Iw(ww) {
+      return tw(ww.split(".").pop())
     }
 
-    function gK(KK) {
-      let wK = null;
+    function Nw(ww) {
+      return ww.replace(/([a-z0-9])([A-Z])/g, "$1 $2").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim()
+    }
+
+    function Pw(ww) {
+      let dw = null;
       return () => {
-        const iK = wK ??= KK();
-        return iK.catch((() => {
-          wK === iK && (wK = null)
-        })), iK
+        const xw = dw ??= ww();
+        return xw.catch((() => {
+          dw === xw && (dw = null)
+        })), xw
       }
     }
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

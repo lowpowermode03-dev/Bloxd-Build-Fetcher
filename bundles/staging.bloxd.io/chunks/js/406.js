@@ -1,19 +1,19 @@
 export const id = 406;
 export const ids = [406];
 export const modules = {
-  67075: (KK, wK, iK) => {
-    iK.r(wK), iK.d(wK, {
-      passPixelShaderWGSL: () => XK
+  66645: (ww, dw, xw) => {
+    xw.r(dw), xw.d(dw, {
+      passPixelShaderWGSL: () => vw
     });
-    var pK = iK(43774);
-    const aK = "passPixelShader",
-      AK = "varying vUV: vec2f;var textureSamplerSampler: sampler;var textureSampler: texture_2d<f32>;\n#define CUSTOM_FRAGMENT_DEFINITIONS\n@fragment\nfn main(input: FragmentInputs)->FragmentOutputs {fragmentOutputs.color=textureSample(textureSampler,textureSamplerSampler,input.vUV);}";
-    pK.b.ShadersStoreWGSL[aK] || (pK.b.ShadersStoreWGSL[aK] = AK);
-    const XK = {
-      name: aK,
-      shader: AK
+    var sw = xw(43801);
+    const Kw = "passPixelShader",
+      ow = "varying vUV: vec2f;var textureSamplerSampler: sampler;var textureSampler: texture_2d<f32>;\n#define CUSTOM_FRAGMENT_DEFINITIONS\n@fragment\nfn main(input: FragmentInputs)->FragmentOutputs {fragmentOutputs.color=textureSample(textureSampler,textureSamplerSampler,input.vUV);}";
+    sw.e.ShadersStoreWGSL[Kw] || (sw.e.ShadersStoreWGSL[Kw] = ow);
+    const vw = {
+      name: Kw,
+      shader: ow
     }
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

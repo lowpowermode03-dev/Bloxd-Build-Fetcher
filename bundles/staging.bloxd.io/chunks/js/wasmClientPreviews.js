@@ -1,206 +1,206 @@
 export const id = 85;
 export const ids = [85, 361];
 export const modules = {
-  55241: (KK, wK, iK) => {
-    iK.d(wK, {
-      c: () => AK,
-      e: () => XK
+  55106: (ww, dw, xw) => {
+    xw.d(dw, {
+      b: () => ow,
+      c: () => vw
     });
-    var pK = iK(4738);
+    var sw = xw(4770);
 
-    function aK(KK) {
-      return void 0 === KK ? void 0 : [KK[0], KK[1], KK[2]]
+    function Kw(ww) {
+      return void 0 === ww ? void 0 : [ww[0], ww[1], ww[2]]
     }
 
-    function AK(KK) {
-      const wK = KK.particles;
+    function ow(ww) {
+      const dw = ww.particles;
       return {
         opts: {
-          texture: wK.texture,
-          capacity: wK.capacity,
-          minLifeTime: wK.minLifeTime,
-          maxLifeTime: wK.maxLifeTime,
-          minSize: wK.minSize,
-          maxSize: wK.maxSize,
-          minEmitPower: wK.minEmitPower,
-          maxEmitPower: wK.maxEmitPower,
-          emitRate: wK.emitRate,
-          gravity: aK(wK.gravity),
-          dir1: aK(wK.dir1),
-          dir2: aK(wK.dir2),
-          colorGradients: wK.colorGradients,
-          blendMode: wK.blendMode
+          texture: dw.texture,
+          capacity: dw.capacity,
+          minLifeTime: dw.minLifeTime,
+          maxLifeTime: dw.maxLifeTime,
+          minSize: dw.minSize,
+          maxSize: dw.maxSize,
+          minEmitPower: dw.minEmitPower,
+          maxEmitPower: dw.maxEmitPower,
+          emitRate: dw.emitRate,
+          gravity: Kw(dw.gravity),
+          dir1: Kw(dw.dir1),
+          dir2: Kw(dw.dir2),
+          colorGradients: dw.colorGradients,
+          blendMode: dw.blendMode
         },
-        half: [wK.width / 2, wK.height / 2, wK.depth / 2]
+        half: [dw.width / 2, dw.height / 2, dw.depth / 2]
       }
     }
 
-    function XK(KK, wK) {
-      const iK = iK => {
-        switch (KK.blendMode) {
-          case pK.d.OneOne:
-            return [iK[0] * wK, iK[1] * wK, iK[2] * wK, iK[3]];
-          case pK.d.Multiply:
-            return [255 - (255 - iK[0]) * wK, 255 - (255 - iK[1]) * wK, 255 - (255 - iK[2]) * wK, iK[3]];
+    function vw(ww, dw) {
+      const xw = xw => {
+        switch (ww.blendMode) {
+          case sw.b.OneOne:
+            return [xw[0] * dw, xw[1] * dw, xw[2] * dw, xw[3]];
+          case sw.b.Multiply:
+            return [255 - (255 - xw[0]) * dw, 255 - (255 - xw[1]) * dw, 255 - (255 - xw[2]) * dw, xw[3]];
           default:
-            return [iK[0], iK[1], iK[2], iK[3] * wK]
+            return [xw[0], xw[1], xw[2], xw[3] * dw]
         }
       };
       return {
-        ...KK,
-        colorGradients: KK.colorGradients.map((KK => ({
-          ...KK,
-          minColor: iK(KK.minColor),
-          ...KK.maxColor && {
-            maxColor: iK(KK.maxColor)
+        ...ww,
+        colorGradients: ww.colorGradients.map((ww => ({
+          ...ww,
+          minColor: xw(ww.minColor),
+          ...ww.maxColor && {
+            maxColor: xw(ww.maxColor)
           }
         })))
       }
     }
   },
-  39863: (KK, wK, iK) => {
-    iK.d(wK, {
-      c: () => QK,
-      e: () => rK,
-      g: () => VK
+  39954: (ww, dw, xw) => {
+    xw.d(dw, {
+      d: () => Sw,
+      h: () => Ww,
+      i: () => Ow
     });
-    var pK = iK(137);
-    const aK = JSON.parse('{"aura_rising_embers":{"offset":[0,-0.51,0],"ownInFirstPerson":false,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[254,11,11,1],"timeFraction":0},{"minColor":[254,192,57,0],"timeFraction":1}],"depth":0.5,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,1,0.2],"emitRate":12,"gravity":[0,1.5,0],"height":0.5,"maxEmitPower":0.35,"maxLifeTime":2.5,"maxSize":0.08,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"square_particle","width":2}},"aura_snowfall":{"offset":[0,2.6,0],"ownInFirstPerson":true,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[255,255,255,0.9],"timeFraction":0},{"minColor":[255,255,255,0],"timeFraction":1}],"depth":3,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,-1,0.2],"emitRate":12,"gravity":[0,-1.5,0],"height":0.2,"maxEmitPower":0.6,"maxLifeTime":2.5,"maxSize":0.15,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"snowflake","width":3}}}');
-    let AK = JSON.parse('{"pet_brown_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_brown_reindeer_fly","land":"animation.cosmetic.pet_brown_reindeer_fly","perch":"animation.cosmetic.pet_brown_reindeer_sit","takeOff":"animation.cosmetic.pet_brown_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_brown_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly","trick":"animation.cosmetic.pet_reindeer_trick"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"trail":{"offset":[0,0.2,-0.2],"particles":{"blendMode":0,"capacity":48,"colorGradients":[{"maxColor":[235,205,255,1],"minColor":[190,245,255,1],"timeFraction":0},{"maxColor":[150,110,220,1],"minColor":[90,170,235,1],"timeFraction":0.5},{"minColor":[0,0,0,1],"timeFraction":1}],"depth":0.15,"dir1":[-0.3,0.2,-0.3],"dir2":[0.3,0.6,0.3],"emitRate":24,"gravity":[0,0.25,0],"height":0.15,"maxEmitPower":0.15,"maxLifeTime":0.9,"maxSize":0.14,"minEmitPower":0,"minLifeTime":0.5,"minSize":0.06,"texture":"glint","width":0.15}},"trick":{"lengthS":0.9,"maxGapS":12,"minGapS":6},"yawOffset":0},"pet_reindeer2":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0}}'),
-      XK = aK;
+    var sw = xw(149);
+    const Kw = JSON.parse('{"aura_rising_embers":{"offset":[0,-0.51,0],"ownInFirstPerson":false,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[254,11,11,1],"timeFraction":0},{"minColor":[254,192,57,0],"timeFraction":1}],"depth":0.5,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,1,0.2],"emitRate":12,"gravity":[0,1.5,0],"height":0.5,"maxEmitPower":0.35,"maxLifeTime":2.5,"maxSize":0.08,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"square_particle","width":2}},"aura_snowfall":{"offset":[0,2.6,0],"ownInFirstPerson":true,"particles":{"blendMode":1,"capacity":64,"colorGradients":[{"minColor":[255,255,255,0.9],"timeFraction":0},{"minColor":[255,255,255,0],"timeFraction":1}],"depth":3,"dir1":[-0.2,-1,-0.2],"dir2":[0.2,-1,0.2],"emitRate":12,"gravity":[0,-1.5,0],"height":0.2,"maxEmitPower":0.6,"maxLifeTime":2.5,"maxSize":0.15,"minEmitPower":0.3,"minLifeTime":1.5,"minSize":0.08,"texture":"snowflake","width":3}}}');
+    let ow = JSON.parse('{"pet_brown_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_brown_reindeer_fly","land":"animation.cosmetic.pet_brown_reindeer_fly","perch":"animation.cosmetic.pet_brown_reindeer_sit","takeOff":"animation.cosmetic.pet_brown_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_brown_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0},"pet_reindeer":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly","trick":"animation.cosmetic.pet_reindeer_trick"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"trail":{"offset":[0,0.2,-0.2],"particles":{"blendMode":0,"capacity":48,"colorGradients":[{"maxColor":[235,205,255,1],"minColor":[190,245,255,1],"timeFraction":0},{"maxColor":[150,110,220,1],"minColor":[90,170,235,1],"timeFraction":0.5},{"minColor":[0,0,0,1],"timeFraction":1}],"depth":0.15,"dir1":[-0.3,0.2,-0.3],"dir2":[0.3,0.6,0.3],"emitRate":24,"gravity":[0,0.25,0],"height":0.15,"maxEmitPower":0.15,"maxLifeTime":0.9,"maxSize":0.14,"minEmitPower":0,"minLifeTime":0.5,"minSize":0.06,"texture":"glint","width":0.15}},"trick":{"lengthS":0.9,"maxGapS":12,"minGapS":6},"yawOffset":0},"pet_reindeer2":{"bobAmplitude":0.08,"bobHz":0.8,"clips":{"fly":"animation.cosmetic.pet_reindeer_fly","land":"animation.cosmetic.pet_reindeer_fly","perch":"animation.cosmetic.pet_reindeer_sit","takeOff":"animation.cosmetic.pet_reindeer_fly"},"followOffset":[0.9,1.7,-0.2],"followStiffness":8,"model":"pet_reindeer","nametagRaise":0.6,"perchOffset":[0,0.02,0],"scale":0.45,"yawOffset":0}}'),
+      vw = Kw;
     new Map, new Map, new Map;
 
-    function VK(KK) {
-      var wK;
-      return null !== (wK = (0, pK.b)(AK, KK)) && void 0 !== wK ? wK : null
+    function Ow(ww) {
+      var dw;
+      return null !== (dw = (0, sw.e)(ow, ww)) && void 0 !== dw ? dw : null
     }
 
-    function rK(KK) {
-      var wK;
-      return null !== (wK = (0, pK.b)(XK, KK)) && void 0 !== wK ? wK : null
+    function Ww(ww) {
+      var dw;
+      return null !== (dw = (0, sw.e)(vw, ww)) && void 0 !== dw ? dw : null
     }
 
-    function QK(KK, wK) {
-      const iK = KK[wK];
-      return void 0 === iK || null === ("pet" === wK ? VK(iK) : rK(iK)) ? null : iK
-    }
-  },
-  42625: (KK, wK, iK) => {
-    iK.d(wK, {
-      d: () => aK,
-      e: () => AK
-    });
-    const pK = new WeakMap;
-
-    function aK(KK, wK) {
-      return pK.set(KK, wK), KK
-    }
-
-    function AK(KK) {
-      var wK;
-      return null !== (wK = pK.get(KK)) && void 0 !== wK ? wK : null
+    function Sw(ww, dw) {
+      const xw = ww[dw];
+      return void 0 === xw || null === ("pet" === dw ? Ow(xw) : Ww(xw)) ? null : xw
     }
   },
-  42055: (KK, wK, iK) => {
-    iK.d(wK, {
-      e: () => pK,
-      g: () => aK,
-      j: () => XK
+  42702: (ww, dw, xw) => {
+    xw.d(dw, {
+      c: () => Kw,
+      f: () => ow
     });
-    const pK = 4e5,
-      aK = 16e5,
-      AK = 2;
+    const sw = new WeakMap;
 
-    function XK(KK, wK, iK) {
-      let [aK, XK] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [KK, wK], VK = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : pK, rK = Math.min(Number.isFinite(iK) && iK > 0 ? iK : 1, AK);
-      const QK = Math.max(0, aK, KK) * Math.max(0, XK, wK) * rK * rK;
-      return QK > VK && (rK *= Math.sqrt(VK / QK)), [Math.max(1, Math.floor(Math.max(0, KK) * rK)), Math.max(1, Math.floor(Math.max(0, wK) * rK))]
+    function Kw(ww, dw) {
+      return sw.set(ww, dw), ww
+    }
+
+    function ow(ww) {
+      var dw;
+      return null !== (dw = sw.get(ww)) && void 0 !== dw ? dw : null
     }
   },
-  55226: (KK, wK, iK) => {
-    iK.r(wK), iK.d(wK, {
-      fetchAndDecode: () => VK,
-      gunzipped: () => XK,
-      moduleBuild: () => AK,
-      reportDataLoadFailureLater: () => rK
+  42123: (ww, dw, xw) => {
+    xw.d(dw, {
+      e: () => sw,
+      h: () => Kw,
+      j: () => vw
     });
-    var pK = iK(432);
-    const aK = "[bloxd-wasm-client]";
+    const sw = 4e5,
+      Kw = 16e5,
+      ow = 2;
 
-    function AK(KK) {
-      const wK = {
+    function vw(ww, dw, xw) {
+      let [Kw, vw] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [ww, dw], Ow = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : sw, Ww = Math.min(Number.isFinite(xw) && xw > 0 ? xw : 1, ow);
+      const Sw = Math.max(0, Kw, ww) * Math.max(0, vw, dw) * Ww * Ww;
+      return Sw > Ow && (Ww *= Math.sqrt(Ow / Sw)), [Math.max(1, Math.floor(Math.max(0, ww) * Ww)), Math.max(1, Math.floor(Math.max(0, dw) * Ww))]
+    }
+  },
+  55093: (ww, dw, xw) => {
+    xw.r(dw), xw.d(dw, {
+      fetchAndDecode: () => Ow,
+      gunzipped: () => vw,
+      moduleBuild: () => ow,
+      reportDataLoadFailureLater: () => Ww
+    });
+    var sw = xw(483);
+    const Kw = "[bloxd-wasm-client]";
+
+    function ow(ww) {
+      const dw = {
         wasm: "unknown",
-        client: String(pK.b)
+        client: String(sw.e)
       };
       try {
-        var iK;
-        wK.wasm = null !== (iK = null === KK || void 0 === KK ? void 0 : KK.Tv()) && void 0 !== iK ? iK : wK.wasm
+        var xw;
+        dw.wasm = null !== (xw = null === ww || void 0 === ww ? void 0 : ww.bm()) && void 0 !== xw ? xw : dw.wasm
       } catch {}
-      return wK
+      return dw
     }
-    async function XK(KK) {
-      if (KK.length < 2 || 31 !== KK[0] || 139 !== KK[1]) return KK;
+    async function vw(ww) {
+      if (ww.length < 2 || 31 !== ww[0] || 139 !== ww[1]) return ww;
       if ("undefined" === typeof DecompressionStream) {
         const {
-          ungzip: wK
-        } = await iK.e(332).then((() => iK(43104)));
-        return wK(KK)
+          ungzip: dw
+        } = await xw.e(332).then((() => xw(43151)));
+        return dw(ww)
       }
-      const wK = new Blob([KK]).stream().pipeThrough(new DecompressionStream("gzip"));
-      return new Uint8Array(await new Response(wK).arrayBuffer())
+      const dw = new Blob([ww]).stream().pipeThrough(new DecompressionStream("gzip"));
+      return new Uint8Array(await new Response(dw).arrayBuffer())
     }
-    async function VK(KK, wK) {
-      let iK;
+    async function Ow(ww, dw) {
+      let xw;
       try {
-        iK = await KK()
-      } catch (pK) {
+        xw = await ww()
+      } catch (sw) {
         return {
           stage: "fetch",
-          error: pK
+          error: sw
         }
       }
       try {
-        return wK(iK) ? null : {
+        return dw(xw) ? null : {
           stage: "decode",
           error: null
         }
-      } catch (pK) {
+      } catch (sw) {
         return {
           stage: "decode",
-          error: pK
+          error: sw
         }
       }
     }
 
-    function rK(KK, wK, pK, AK) {
-      Promise.all([iK.e(106), iK.e(308), iK.e(152), iK.e(172)]).then((() => iK(42292))).then((iK => {
+    function Ww(ww, dw, sw, ow) {
+      Promise.all([xw.e(106), xw.e(308), xw.e(152), xw.e(172)]).then((() => xw(42380))).then((xw => {
         let {
-          reportDataLoadFailure: aK
-        } = iK;
-        aK(KK, wK, pK, AK)
-      }), (wK => {
-        console.warn(`${aK} ${KK} didn't load, and the report couldn't be sent`, pK.error, wK)
+          reportDataLoadFailure: Kw
+        } = xw;
+        Kw(ww, dw, sw, ow)
+      }), (dw => {
+        console.warn(`${Kw} ${ww} didn't load, and the report couldn't be sent`, sw.error, dw)
       }))
     }
   },
-  55223: (KK, wK, iK) => {
-    iK.r(wK), iK.d(wK, {
-      WasmPreviewHost: () => ii,
-      pageBuiltInAnimationPack: () => rK,
-      pagePreviews: () => Yw,
-      previewModule: () => Qw
+  55089: (ww, dw, xw) => {
+    xw.r(dw), xw.d(dw, {
+      WasmPreviewHost: () => Kx,
+      pageBuiltInAnimationPack: () => Ww,
+      pagePreviews: () => Vd,
+      previewModule: () => Cd
     });
-    var pK = iK(4155),
-      aK = iK(55226);
-    const AK = [3e4, 12e4, 3e5];
-    class XK {
-      constructor(KK) {
-        this.deps = KK, this.loading = null, this.reported = !1, this.retries = 0, this.setBytes = null, this.instance = 0, this.resolveSet = () => {}, this.set = new Promise((KK => {
-          this.resolveSet = KK
+    var sw = xw(4181),
+      Kw = xw(55093);
+    const ow = [3e4, 12e4, 3e5];
+    class vw {
+      constructor(ww) {
+        this.deps = ww, this.loading = null, this.reported = !1, this.retries = 0, this.setBytes = null, this.instance = 0, this.resolveSet = () => {}, this.set = new Promise((ww => {
+          this.resolveSet = ww
         }))
       }
-      provide(KK) {
-        return this.loading ??= this.load(KK), this.loading
+      provide(ww) {
+        return this.loading ??= this.load(ww), this.loading
       }
       forgetInstance() {
         this.instance++, this.loading = null, this.retries = 0
@@ -208,291 +208,291 @@ export const modules = {
       whenSet() {
         return this.set
       }
-      async load(KK) {
+      async load(ww) {
         if (null !== this.setBytes) {
-          if (KK.kE(this.setBytes)) return void this.resolveSet(this.setBytes);
+          if (ww.CB(this.setBytes)) return void this.resolveSet(this.setBytes);
           console.warn("[bloxd-wasm-client] the recycled core refused the built-in animation pack it took before: fetching it again"), this.setBytes = null
         }
-        const wK = this.instance,
-          iK = (0, aK.moduleBuild)(KK),
-          pK = await (0, aK.fetchAndDecode)((() => this.deps.fetch()), (iK => {
-            if (wK !== this.instance) return this.setBytes = iK, !0;
-            const pK = KK.kE(iK);
-            return pK && (this.setBytes = iK, this.resolveSet(iK)), pK
+        const dw = this.instance,
+          xw = (0, Kw.moduleBuild)(ww),
+          sw = await (0, Kw.fetchAndDecode)((() => this.deps.fetch()), (xw => {
+            if (dw !== this.instance) return this.setBytes = xw, !0;
+            const sw = ww.CB(xw);
+            return sw && (this.setBytes = xw, this.resolveSet(xw)), sw
           }));
-        if (null !== pK && wK === this.instance) {
-          if ("fetch" === pK.stage) {
+        if (null !== sw && dw === this.instance) {
+          if ("fetch" === sw.stage) {
             this.loading = null;
-            const iK = AK[this.retries++];
-            void 0 !== iK && this.deps.later((() => {
-              wK === this.instance && this.provide(KK)
-            }), iK)
+            const xw = ow[this.retries++];
+            void 0 !== xw && this.deps.later((() => {
+              dw === this.instance && this.provide(ww)
+            }), xw)
           }
-          this.reported || (this.reported = !0, this.deps.onFailed(pK, iK))
+          this.reported || (this.reported = !0, this.deps.onFailed(sw, xw))
         }
       }
     }
-    let VK = null;
+    let Ow = null;
 
-    function rK() {
-      return VK ??= new XK({
-        fetch: async () => (0, aK.gunzipped)(await (0, pK.G)(QK(), {
+    function Ww() {
+      return Ow ??= new vw({
+        fetch: async () => (0, Kw.gunzipped)(await (0, sw.C)(Sw(), {
           priority: "low"
         })),
-        onFailed: (KK, wK) => {
-          (0, aK.reportDataLoadFailureLater)("builtInAnimations", QK(), KK, wK)
+        onFailed: (ww, dw) => {
+          (0, Kw.reportDataLoadFailureLater)("builtInAnimations", Sw(), ww, dw)
         },
-        later: (KK, wK) => {
-          setTimeout(KK, wK)
+        later: (ww, dw) => {
+          setTimeout(ww, dw)
         }
-      }), VK
+      }), Ow
     }
 
-    function QK() {
-      return iK(55231)
+    function Sw() {
+      return xw(55095)
     }
-    var WK = iK(4146),
-      UK = iK(1505),
-      vK = iK(2373),
-      sK = iK(7649);
-    const jK = "taken";
+    var Cw = xw(4179),
+      Hw = xw(1584),
+      bw = xw(2482),
+      mw = xw(7586);
+    const Dw = "taken";
 
-    function tK(KK) {
-      return `previewDraws${KK}`
+    function Yw(ww) {
+      return `previewDraws${ww}`
     }
-    const RK = ", frame not whole";
-    class cK {
-      constructor(KK, wK) {
-        this.id = KK, this.openedAt = wK, this.shownAt = null, this.heldAt = null, this.timer = null, this.done = !1
+    const tw = ", frame not whole";
+    class Mw {
+      constructor(ww, dw) {
+        this.id = ww, this.openedAt = dw, this.shownAt = null, this.heldAt = null, this.timer = null, this.done = !1
       }
-      shown(KK) {
-        this.look(KK, "shown")
+      shown(ww) {
+        this.look(ww, "shown")
       }
-      held(KK) {
-        this.look(KK, "held")
+      held(ww) {
+        this.look(ww, "held")
       }
       note() {
-        var KK;
-        const wK = null === (KK = window.bloxdRenderDebug) || void 0 === KK ? void 0 : KK[tK(this.id)];
-        return void 0 === wK || wK === jK ? null : wK
+        var ww;
+        const dw = null === (ww = window.bloxdRenderDebug) || void 0 === ww ? void 0 : ww[Yw(this.id)];
+        return void 0 === dw || dw === Dw ? null : dw
       }
-      look(KK, wK) {
+      look(ww, dw) {
         if (this.done) return;
-        "shown" === wK ? this.shownAt ??= KK : this.heldAt ??= KK;
-        const iK = this.note();
-        null === iK || iK.endsWith(RK) ? this.timer ??= setTimeout((() => {
+        "shown" === dw ? this.shownAt ??= ww : this.heldAt ??= ww;
+        const xw = this.note();
+        null === xw || xw.endsWith(tw) ? this.timer ??= setTimeout((() => {
           this.timedOut()
-        }), 5e3) : this.log("shown", KK, iK)
+        }), 5e3) : this.log("shown", ww, xw)
       }
       timedOut() {
-        var KK;
-        const wK = this.note(),
-          iK = !(null !== wK && !wK.endsWith(RK)) && null !== this.heldAt,
-          pK = iK ? this.heldAt : null !== (KK = this.shownAt) && void 0 !== KK ? KK : this.heldAt;
-        this.log(iK ? "held" : "shown", null !== pK && void 0 !== pK ? pK : this.openedAt, null !== wK && void 0 !== wK ? wK : "no renderer note in 5 s")
+        var ww;
+        const dw = this.note(),
+          xw = !(null !== dw && !dw.endsWith(tw)) && null !== this.heldAt,
+          sw = xw ? this.heldAt : null !== (ww = this.shownAt) && void 0 !== ww ? ww : this.heldAt;
+        this.log(xw ? "held" : "shown", null !== sw && void 0 !== sw ? sw : this.openedAt, null !== dw && void 0 !== dw ? dw : "no renderer note in 5 s")
       }
-      log(KK, wK, iK) {
+      log(ww, dw, xw) {
         this.stop();
-        const pK = window.bloxdRenderDebug;
-        void 0 !== pK && (pK[tK(this.id)] = jK), (0, vK.l)("preview", `${KK} ${this.id} after ${Math.round(wK-this.openedAt)} ms: ${iK}`)
+        const sw = window.bloxdRenderDebug;
+        void 0 !== sw && (sw[Yw(this.id)] = Dw), (0, bw.h)("preview", `${ww} ${this.id} after ${Math.round(dw-this.openedAt)} ms: ${xw}`)
       }
       stop() {
         this.done = !0, null !== this.timer && (clearTimeout(this.timer), this.timer = null)
       }
       close() {
-        var KK;
-        this.stop(), null === (KK = window.bloxdRenderDebug) || void 0 === KK || delete KK[tK(this.id)]
+        var ww;
+        this.stop(), null === (ww = window.bloxdRenderDebug) || void 0 === ww || delete ww[Yw(this.id)]
       }
     }
-    var PK = iK(977),
-      uK = iK(7389),
-      YK = iK(5564),
-      qK = iK(970),
-      gK = iK(2578),
-      IK = iK(8638),
-      LK = iK(42202),
-      HK = iK(42253),
-      hK = iK(44690),
-      NK = iK(44792),
-      bK = (iK(42343), iK(42053));
-    var CK = iK(42437),
-      DK = iK(42450),
-      JK = iK(42455),
-      MK = iK(42220),
-      OK = iK(44778),
-      dK = iK(44780),
-      fK = iK(42197),
-      eK = iK(44551),
-      oK = iK(44604),
-      FK = iK(42481),
-      ZK = iK(44629),
-      xK = iK(44638),
-      yK = iK(44623),
-      zK = iK(44704),
-      SK = iK(42084),
-      mK = iK(42030),
-      TK = iK(4141),
-      GK = iK(42055),
-      EK = iK(6901);
-    const kK = "[bloxd-previews]",
-      lK = "their module trapped elsewhere",
-      nK = "it has no renderer build",
-      BK = 0,
-      Kw = 1,
-      ww = 2,
-      iw = 3,
-      pw = 1,
-      aw = 2,
-      Aw = 3,
-      Xw = 0,
-      Vw = 1,
-      rw = 2;
+    var nw = xw(1065),
+      Vw = xw(7331),
+      Iw = xw(5502),
+      Nw = xw(1061),
+      Pw = xw(2675),
+      yw = xw(8524),
+      Ew = xw(42294),
+      fw = xw(42334),
+      Jw = xw(44711),
+      pw = xw(44812),
+      Tw = (xw(42423), xw(42121));
+    var Uw = xw(42515),
+      iw = xw(42528),
+      aw = xw(42537),
+      Aw = xw(42305),
+      jw = xw(44794),
+      hw = xw(44796),
+      qw = xw(42291),
+      uw = xw(44581),
+      rw = xw(44632),
+      lw = xw(42569),
+      kw = xw(44648),
+      Qw = xw(44651),
+      Rw = xw(44646),
+      zw = xw(44721),
+      ew = xw(42158),
+      Gw = xw(42097),
+      Fw = xw(4177),
+      Zw = xw(42123),
+      Xw = xw(6838);
+    const Bw = "[bloxd-previews]",
+      Lw = "their module trapped elsewhere",
+      gw = "it has no renderer build",
+      wd = 0,
+      dd = 1,
+      xd = 2,
+      sd = 3,
+      Kd = 1,
+      od = 2,
+      vd = 3,
+      Od = 0,
+      Wd = 1,
+      Sd = 2;
 
-    function Qw(KK) {
-      const wK = KK,
-        iK = (0, LK.ob)(KK),
-        pK = (0, LK.A)(KK);
-      return null !== iK && null !== pK && "function" === typeof wK.lG && "function" === typeof wK.qE && "function" === typeof wK.TE && "function" === typeof wK.lE ? wK : null
+    function Cd(ww) {
+      const dw = ww,
+        xw = (0, Ew.bb)(ww),
+        sw = (0, Ew.q)(ww);
+      return null !== xw && null !== sw && "function" === typeof dw.HZ && "function" === typeof dw.VZ && "function" === typeof dw.BX && "function" === typeof dw.nB ? dw : null
     }
 
-    function Ww() {
-      return iK(55233)
+    function Hd() {
+      return xw(55099)
     }
-    async function Uw(KK, wK, pK) {
-      var AK;
-      let XK = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-      "lost" === KK && (0, fK.w)();
-      const VK = dK.d.inGame(),
-        rK = await (0, fK.S)();
-      if (null === rK || (0, LK.E)(rK) || (0, fK.d)()) return;
-      const QK = "webgpu" === rK.backend;
-      if (!QK && "lost" !== KK) return;
-      const UK = QK && (0, qK.p)(rK.adapter, null !== pK && void 0 !== pK ? pK : null, "lost" === KK, XK),
-        vK = null !== (AK = "lost" === KK ? (0, HK.n)((0, WK.J)() ? (0, LK.ob)((0, WK.w)()) : null) : void 0) && void 0 !== AK ? AK : wK,
-        sK = QK ? (0, LK.Jb)(KK, void 0, (0, HK.c)(vK)) : (0, gK.m)() ? null : gK.g;
-      if (null === sK) {
-        (0, fK.s)(), VK && (0, uK.i)();
+    async function bd(ww, dw, sw) {
+      var ow;
+      let vw = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+      "lost" === ww && (0, qw.C)();
+      const Ow = hw.c.inGame(),
+        Ww = await (0, qw.db)();
+      if (null === Ww || (0, Ew.s)(Ww) || (0, qw.f)()) return;
+      const Sw = "webgpu" === Ww.backend;
+      if (!Sw && "lost" !== ww) return;
+      const Hw = Sw && (0, Nw.m)(Ww.adapter, null !== sw && void 0 !== sw ? sw : null, "lost" === ww, vw),
+        bw = null !== (ow = "lost" === ww ? (0, fw.h)((0, Cw.I)() ? (0, Ew.bb)((0, Cw.w)()) : null) : void 0) && void 0 !== ow ? ow : dw,
+        mw = Sw ? (0, Ew.wb)(ww, void 0, (0, fw.b)(bw)) : (0, Pw.h)() ? null : Pw.f;
+      if (null === mw) {
+        (0, qw.s)(), Ow && (0, Vw.h)();
         try {
-          await async function(KK, wK, pK, AK, XK) {
+          await async function(ww, dw, sw, ow, vw) {
             let {
-              from: VK,
-              restoreLost: rK,
-              adapterRemembered: QK
-            } = XK;
-            const UK = (0, WK.J)(),
+              from: Ow,
+              restoreLost: Ww,
+              adapterRemembered: Sw
+            } = vw;
+            const Hw = (0, Cw.I)(),
               {
-                flushCrashReports: vK,
-                reportRenderReload: sK
-              } = await Promise.resolve().then((() => iK(42292)));
-            sK(KK.backend, AK, (0, aK.moduleBuild)(UK ? (0, WK.w)() : null), {
-              from: VK,
-              cause: wK,
-              restoreLost: rK,
-              adapterRemembered: QK,
-              hiddenRestores: yK.e.restored,
-              ...vw(KK, wK, pK)
-            }), await vK(oK.d)
-          }(rK, KK, vK, null !== pK && void 0 !== pK ? pK : "start_failed" === KK ? 0 : 1, {
-            from: VK ? "game" : "home",
-            restoreLost: XK,
-            adapterRemembered: UK
+                flushCrashReports: bw,
+                reportRenderReload: mw
+              } = await Promise.resolve().then((() => xw(42380)));
+            mw(ww.backend, ow, (0, Kw.moduleBuild)(Hw ? (0, Cw.w)() : null), {
+              from: Ow,
+              cause: dw,
+              restoreLost: Ww,
+              adapterRemembered: Sw,
+              hiddenRestores: Rw.d.restored,
+              ...md(ww, dw, sw)
+            }), await bw(rw.b)
+          }(Ww, ww, bw, null !== sw && void 0 !== sw ? sw : "start_failed" === ww ? 0 : 1, {
+            from: Ow ? "game" : "home",
+            restoreLost: vw,
+            adapterRemembered: Hw
           })
-        } catch (tK) {
-          console.warn(`${kK} ${rK.backend} failed at home (${KK}), and its report couldn't be sent`, tK)
+        } catch (Yw) {
+          console.warn(`${Bw} ${Ww.backend} failed at home (${ww}), and its report couldn't be sent`, Yw)
         }
-        await (0, YK.f)(), (0, oK.j)()
+        await (0, Iw.f)(), (0, rw.j)()
       } else {
-        var jK;
-        const wK = vw(rK, KK, vK),
-          pK = `${QK?"WebGPU":"WebGL"} failed at home (${KK}${void 0===wK.error?"":`: ${wK.error instanceof Error?wK.error.message:(0,mK.k)(wK.error)}`}) and ${sK}`;
-        console.warn(`${kK} ${pK}: the previews stop`, null !== (jK = wK.error) && void 0 !== jK ? jK : ""), (0, fK.t)({
-          why: pK,
-          webgpu: QK
+        var Dw;
+        const dw = md(Ww, ww, bw),
+          sw = `${Sw?"WebGPU":"WebGL"} failed at home (${ww}${void 0===dw.error?"":`: ${dw.error instanceof Error?dw.error.message:(0,Gw.l)(dw.error)}`}) and ${mw}`;
+        console.warn(`${Bw} ${sw}: the previews stop`, null !== (Dw = dw.error) && void 0 !== Dw ? Dw : ""), (0, qw.u)({
+          why: sw,
+          webgpu: Sw
         });
         try {
           const {
-            countRenderLost: pK
-          } = await Promise.resolve().then((() => iK(42292)));
-          pK(KK, wK.error, wK.context)
-        } catch (RK) {
-          console.warn(`${kK} ${rK.backend} failed at home (${KK}), and its count couldn't be sent`, RK)
+            countRenderLost: sw
+          } = await Promise.resolve().then((() => xw(42380)));
+          sw(ww, dw.error, dw.context)
+        } catch (tw) {
+          console.warn(`${Bw} ${Ww.backend} failed at home (${ww}), and its count couldn't be sent`, tw)
         }
       }
     }
 
-    function vw(KK, wK, iK) {
+    function md(ww, dw, xw) {
       let {
-        adapter: pK
-      } = KK;
+        adapter: sw
+      } = ww;
       return {
-        error: iK,
+        error: xw,
         context: {
-          adapter: pK,
-          boundAtMs: "start_failed" === wK ? null : (0, fK.K)(),
-          indirectHangs: (0, fK.A)(),
-          restoresSkipped: (0, fK.Q)()
+          adapter: sw,
+          boundAtMs: "start_failed" === dw ? null : (0, qw.X)(),
+          indirectHangs: (0, qw.G)(),
+          restoresSkipped: (0, qw.bb)()
         }
       }
     }
-    let sw = nK;
-    async function jw(KK) {
-      if (!(0, WK.J)()) {
-        await (null === KK || void 0 === KK ? void 0 : KK("renderer pick", {
+    let Dd = gw;
+    async function Yd(ww) {
+      if (!(0, Cw.I)()) {
+        await (null === ww || void 0 === ww ? void 0 : ww("renderer pick", {
           longStep: !0
         }));
-        const wK = await (0, fK.S)();
-        if (null === wK) return sw = nK, null;
-        if ((0, LK.E)(wK)) return sw = function(KK) {
-          return (0, LK.G)(KK) ? "it has no WebGL context" : `it has no WebGPU or WebGL2, and WebGL1 lacks ${KK.missing.join(", ")}`
-        }(wK), null;
-        const iK = await wK.load();
-        if (await (null === KK || void 0 === KK ? void 0 : KK("renderer instantiation", {
+        const dw = await (0, qw.db)();
+        if (null === dw) return Dd = gw, null;
+        if ((0, Ew.s)(dw)) return Dd = function(ww) {
+          return (0, Ew.v)(ww) ? "it has no WebGL context" : `it has no WebGPU or WebGL2, and WebGL1 lacks ${ww.missing.join(", ")}`
+        }(dw), null;
+        const xw = await dw.load();
+        if (await (null === ww || void 0 === ww ? void 0 : ww("renderer instantiation", {
             longStep: !0
-          })), await (0, eK.e)(iK), !(0, WK.J)()) return sw = `its ${wK.backend} renderer build didn't load`, null
+          })), await (0, uw.c)(xw), !(0, Cw.I)()) return Dd = `its ${dw.backend} renderer build didn't load`, null
       }
-      const wK = Qw((0, WK.w)());
-      return null === wK && (sw = "its module has no previews"), wK
+      const dw = Cd((0, Cw.w)());
+      return null === dw && (Dd = "its module has no previews"), dw
     }
-    class tw {
-      constructor(KK, wK, iK, pK, aK, AK) {
-        this.page = KK, this.host = wK, this.id = iK, this.canvas = pK, this.size = aK, this.models = void 0, this.images = void 0, this.write = void 0, this.outcomes = [], this.closed = !1, this.quiet = 0, this.parked = !1, this.still = !1, this.shownWhole = !1, this.loadUnseen = !1, this.unshownMs = 0, this.collectedAt = null, this.restaging = !1, this.changedSinceFrame = !1, this.restageStart = 0, this.restageHold = null, this.settled = [], this.shownWaits = [], this.shownAt = null, this.drawScale = null, this.debugWatch = null;
-        const XK = {
-            ...AK.images,
-            glbUrl: KK => {
-              var wK;
-              return null !== (wK = this.models.drawnUrl(KK)) && void 0 !== wK ? wK : AK.images.glbUrl(KK)
+    class td {
+      constructor(ww, dw, xw, sw, Kw, ow) {
+        this.page = ww, this.host = dw, this.id = xw, this.canvas = sw, this.size = Kw, this.models = void 0, this.images = void 0, this.write = void 0, this.outcomes = [], this.closed = !1, this.quiet = 0, this.parked = !1, this.still = !1, this.shownWhole = !1, this.loadUnseen = !1, this.unshownMs = 0, this.collectedAt = null, this.restaging = !1, this.changedSinceFrame = !1, this.restageStart = 0, this.restageHold = null, this.settled = [], this.shownWaits = [], this.shownAt = null, this.drawScale = null, this.debugWatch = null;
+        const vw = {
+            ...ow.images,
+            glbUrl: ww => {
+              var dw;
+              return null !== (dw = this.models.drawnUrl(ww)) && void 0 !== dw ? dw : ow.images.glbUrl(ww)
             }
           },
-          VK = wK => KK.modelFile(wK);
-        this.images = new hK.g(XK, (KK => {
-          console.warn(`${kK} image ${KK.key.kind}:${KK.key.index}:${KK.key.word} failed`, KK.error)
+          Ow = dw => ww.modelFile(dw);
+        this.images = new Jw.c(vw, (ww => {
+          console.warn(`${Bw} image ${ww.key.kind}:${ww.key.index}:${ww.key.word} failed`, ww.error)
         }), {
-          fetchFile: VK,
-          fetchImage: wK => KK.imageFile(wK),
+          fetchFile: Ow,
+          fetchImage: dw => ww.imageFile(dw),
           onLateAnswer: () => {
             this.loadUnseen = !0, this.changed()
           }
-        }), KK.startModels(), this.models = new CK.f(AK.files, ((wK, iK) => KK.buildModel(wK, iK)), (KK => {
-          console.warn(`${kK} model file ${KK.file} (${KK.url}) failed`, KK.error)
+        }), ww.startModels(), this.models = new Uw.i(ow.files, ((dw, xw) => ww.buildModel(dw, xw)), (ww => {
+          console.warn(`${Bw} model file ${ww.file} (${ww.url}) failed`, ww.error)
         }), {
-          fetchFile: VK,
-          onWritten: (KK, wK) => {
-            this.images.glbWritten(KK, wK)
+          fetchFile: Ow,
+          onWritten: (ww, dw) => {
+            this.images.glbWritten(ww, dw)
           },
-          onTaken: (KK, wK) => {
-            this.images.glbTaken(KK, wK)
+          onTaken: (ww, dw) => {
+            this.images.glbTaken(ww, dw)
           }
-        }), this.write = (KK, wK, iK) => {
+        }), this.write = (ww, dw, xw) => {
           if (this.closed) return !0;
-          if (KK === CK.b) {
-            const KK = new DataView(iK.buffer, iK.byteOffset, JK.e),
-              pK = KK.getUint32(0, !0),
-              aK = KK.getUint32(JK.i, !0),
-              AK = this.page.hostCall(rw, (() => this.host.oKK(this.id, pK, wK, iK.subarray(JK.e))));
-            return this.outcomes.push([aK, AK]), !0
+          if (ww === Uw.d) {
+            const ww = new DataView(xw.buffer, xw.byteOffset, aw.d),
+              sw = ww.getUint32(0, !0),
+              Kw = ww.getUint32(aw.f, !0),
+              ow = this.page.hostCall(Sd, (() => this.host.eww(this.id, sw, dw, xw.subarray(aw.d))));
+            return this.outcomes.push([Kw, ow]), !0
           }
-          return KK === hK.c && (this.page.hostCall(void 0, (() => {
-            this.host.ZKK(this.id, iK)
+          return ww === Jw.b && (this.page.hostCall(void 0, (() => {
+            this.host.Fww(this.id, xw)
           })), !0)
         }
       }
@@ -508,83 +508,83 @@ export const modules = {
       get whyStopped() {
         return this.page.whyStopped
       }
-      resize(KK, wK, iK, pK) {
+      resize(ww, dw, xw, sw) {
         if (this.closed) return;
-        this.shownAt = [KK, wK, iK, pK];
-        const aK = this.drawScale,
-          [AK, XK] = null === aK ? (0, GK.j)(KK, wK, this.page.dpr(), iK, pK) : [Math.max(1, Math.floor(KK * aK)), Math.max(1, Math.floor(wK * aK))];
-        AK === this.size[0] && XK === this.size[1] || (this.size = [AK, XK], this.page.hostCall(void 0, (() => {
-          this.host.resize(this.id, AK, XK)
+        this.shownAt = [ww, dw, xw, sw];
+        const Kw = this.drawScale,
+          [ow, vw] = null === Kw ? (0, Zw.j)(ww, dw, this.page.dpr(), xw, sw) : [Math.max(1, Math.floor(ww * Kw)), Math.max(1, Math.floor(dw * Kw))];
+        ow === this.size[0] && vw === this.size[1] || (this.size = [ow, vw], this.page.hostCall(void 0, (() => {
+          this.host.resize(this.id, ow, vw)
         })), this.changed())
       }
-      drawAt(KK) {
-        this.drawScale = KK, null !== this.shownAt && this.resize(...this.shownAt)
+      drawAt(ww) {
+        this.drawScale = ww, null !== this.shownAt && this.resize(...this.shownAt)
       }
-      setMob(KK, wK, iK, pK) {
-        return this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.TKK(this.id, KK, wK, iK, pK))))
+      setMob(ww, dw, xw, sw) {
+        return this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.wdw(this.id, ww, dw, xw, sw))))
       }
-      setPet(KK, wK, iK, pK) {
-        return this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.kKK(this.id, KK, wK, iK, pK))))
+      setPet(ww, dw, xw, sw) {
+        return this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.Kdw(this.id, ww, dw, xw, sw))))
       }
-      setPlayer(KK, wK, iK) {
-        return this.changedSinceFrame = !0, this.changed(), this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.zKK(this.id, KK, wK, iK))))
+      setPlayer(ww, dw, xw) {
+        return this.changedSinceFrame = !0, this.changed(), this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.Bww(this.id, ww, dw, xw))))
       }
-      setCompanions(KK) {
-        var wK;
+      setCompanions(ww) {
+        var dw;
         let {
-          pet: iK,
-          aura: pK
-        } = KK;
+          pet: xw,
+          aura: sw
+        } = ww;
         if (this.closed) return;
-        const aK = null !== (wK = null === iK || void 0 === iK ? void 0 : iK.model) && void 0 !== wK ? wK : -1,
-          AK = new Float64Array(iK ? [iK.scale, ...iK.offset, iK.yawOffset, iK.bobAmplitude, iK.bobHz] : []),
-          XK = new Float64Array(pK ? [...pK.offset, ...pK.half] : []);
+        const Kw = null !== (dw = null === xw || void 0 === xw ? void 0 : xw.model) && void 0 !== dw ? dw : -1,
+          ow = new Float64Array(xw ? [xw.scale, ...xw.offset, xw.yawOffset, xw.bobAmplitude, xw.bobHz] : []),
+          vw = new Float64Array(sw ? [...sw.offset, ...sw.half] : []);
         this.changed(), this.page.hostCall(void 0, (() => {
-          var KK, wK;
-          this.host.yKK(this.id, aK, AK, null !== (KK = null === iK || void 0 === iK ? void 0 : iK.flyClip) && void 0 !== KK ? KK : "", null !== (wK = null === pK || void 0 === pK ? void 0 : pK.opts) && void 0 !== wK ? wK : "", XK)
+          var ww, dw;
+          this.host.Xww(this.id, Kw, ow, null !== (ww = null === xw || void 0 === xw ? void 0 : xw.flyClip) && void 0 !== ww ? ww : "", null !== (dw = null === sw || void 0 === sw ? void 0 : sw.opts) && void 0 !== dw ? dw : "", vw)
         }))
       }
-      setScene(KK) {
+      setScene(ww) {
         if (this.closed) return;
-        const wK = new Float64Array(KK ? [KK.scale, ...KK.offset, KK.yawOffset] : []);
+        const dw = new Float64Array(ww ? [ww.scale, ...ww.offset, ww.yawOffset] : []);
         this.changed(), this.page.hostCall(void 0, (() => {
-          var iK;
-          this.host.lKK(this.id, null !== (iK = null === KK || void 0 === KK ? void 0 : KK.model) && void 0 !== iK ? iK : -1, wK)
+          var xw;
+          this.host.odw(this.id, null !== (xw = null === ww || void 0 === ww ? void 0 : ww.model) && void 0 !== xw ? xw : -1, dw)
         }))
       }
-      turn(KK) {
+      turn(ww) {
         this.closed || (this.changed(), this.page.hostCall(void 0, (() => {
-          this.host.turn(this.id, KK)
+          this.host.turn(this.id, ww)
         })))
       }
-      setNametag(KK, wK, iK) {
+      setNametag(ww, dw, xw) {
         this.closed || (this.changed(), this.page.hostCall(void 0, (() => {
-          this.host.GKK(this.id, KK, wK, iK)
+          this.host.xdw(this.id, ww, dw, xw)
         })))
       }
-      setFigure(KK, wK, iK, pK) {
-        return this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.SKK(this.id, KK, wK, iK, pK))))
+      setFigure(ww, dw, xw, sw) {
+        return this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.Lww(this.id, ww, dw, xw, sw))))
       }
       replay() {
         return this.closed ? 0 : this.page.hostCall(0, (() => this.page.called(this.host.replay(this.id))))
       }
       get orbit() {
         if (this.closed) return null;
-        const KK = this.page.hostCall(null, (() => this.host.orbit(this.id)));
-        return null === KK || KK.length < 3 ? null : {
-          alpha: KK[0],
-          beta: KK[1],
-          radius: KK[2]
+        const ww = this.page.hostCall(null, (() => this.host.orbit(this.id)));
+        return null === ww || ww.length < 3 ? null : {
+          alpha: ww[0],
+          beta: ww[1],
+          radius: ww[2]
         }
       }
-      setOrbit(KK) {
+      setOrbit(ww) {
         let {
-          alpha: wK,
-          beta: iK,
-          radius: pK
-        } = KK;
+          alpha: dw,
+          beta: xw,
+          radius: sw
+        } = ww;
         this.closed || (this.changed(), this.page.hostCall(void 0, (() => {
-          this.host.EKK(this.id, wK, iK, pK)
+          this.host.sdw(this.id, dw, xw, sw)
         })))
       }
       get skipsFrames() {
@@ -602,29 +602,29 @@ export const modules = {
       get loading() {
         return (this.page.modelsUnavailable ? 0 : this.models.asking + this.models.unanswered) > 0 || this.images.waiting > 0 || this.images.inFlight > 0
       }
-      setParked(KK) {
-        this.closed || KK === this.parked || (this.parked = KK, KK ? (this.resolveShown(), this.isSettled || this.startRestage()) : (this.endRestage(), this.stirIfStill(), this.page.wake()))
+      setParked(ww) {
+        this.closed || ww === this.parked || (this.parked = ww, ww ? (this.resolveShown(), this.isSettled || this.startRestage()) : (this.endRestage(), this.stirIfStill(), this.page.wake()))
       }
-      setStill(KK) {
-        this.closed || KK === this.still || (this.still = KK, KK || this.page.wake())
+      setStill(ww) {
+        this.closed || ww === this.still || (this.still = ww, ww || this.page.wake())
       }
       stirIfStill() {
         this.still && !this.closed && (this.quiet = 0, this.shownWhole = !1, this.unshownMs = 0, this.page.wake())
       }
       untilSettled() {
-        return this.closed || this.page.isStopped ? Promise.resolve() : (this.stirIfStill(), this.quiet = 0, new Promise((KK => {
-          this.settled.push(KK)
+        return this.closed || this.page.isStopped ? Promise.resolve() : (this.stirIfStill(), this.quiet = 0, new Promise((ww => {
+          this.settled.push(ww)
         })))
       }
       untilShown() {
-        return this.closed || this.page.isStopped || this.parked || this.holdsPicture ? Promise.resolve() : new Promise((KK => {
-          this.shownWaits.push(KK), this.page.wake()
+        return this.closed || this.page.isStopped || this.parked || this.holdsPicture ? Promise.resolve() : new Promise((ww => {
+          this.shownWaits.push(ww), this.page.wake()
         }))
       }
       get lastShown() {
         if (!this.holdsPicture) return null;
-        const KK = this.models.lacksModel || this.page.modelsUnavailable && this.models.asking > 0;
-        return !this.shownWhole || this.images.lacksImage || KK ? "capped" : "whole"
+        const ww = this.models.lacksModel || this.page.modelsUnavailable && this.models.asking > 0;
+        return !this.shownWhole || this.images.lacksImage || ww ? "capped" : "whole"
       }
       drawWaitState() {
         return {
@@ -647,7 +647,7 @@ export const modules = {
         }
       }
       packChanged() {
-        this.changed(), this.quiet = 0, this.models.refresh(), (0, OK.i)(this.images)
+        this.changed(), this.quiet = 0, this.models.refresh(), (0, jw.g)(this.images)
       }
       changed() {
         this.shownWhole = !1, this.unshownMs = 0, this.restageIfParked(), this.stirIfStill()
@@ -656,42 +656,42 @@ export const modules = {
         this.parked && !this.closed && (this.quiet = 0, this.startRestage())
       }
       startRestage() {
-        this.restaging = !0, this.restageStart = performance.now(), this.restageHold ??= (0, bK.t)(), this.page.wake()
+        this.restaging = !0, this.restageStart = performance.now(), this.restageHold ??= (0, Tw.n)(), this.page.wake()
       }
       endRestage() {
-        var KK;
-        this.restaging = !1, null === (KK = this.restageHold) || void 0 === KK || KK.call(this), this.restageHold = null
+        var ww;
+        this.restaging = !1, null === (ww = this.restageHold) || void 0 === ww || ww.call(this), this.restageHold = null
       }
       feed() {
         this.models.drain(this.write);
-        for (const [KK, wK] of this.outcomes) {
-          const iK = wK === Xw ? [] : [wK === Vw ? KK : (KK | CK.d) >>> 0];
-          this.models.taken(KK, iK)
+        for (const [ww, dw] of this.outcomes) {
+          const xw = dw === Od ? [] : [dw === Wd ? ww : (ww | Uw.e) >>> 0];
+          this.models.taken(ww, xw)
         }
         this.outcomes.length = 0, this.images.drain(this.write)
       }
-      collect(KK) {
-        let wK = !1;
-        if (KK) {
-          const KK = this.host.KwK(this.id);
-          for (const wK of KK) this.models.request(wK);
-          const iK = this.host.BKK(this.id);
-          iK.length > 0 && this.images.onEvent(iK), wK = KK.length > 0 || iK.length > 0
+      collect(ww) {
+        let dw = !1;
+        if (ww) {
+          const ww = this.host.Sdw(this.id);
+          for (const dw of ww) this.models.request(dw);
+          const xw = this.host.Odw(this.id);
+          xw.length > 0 && this.images.onEvent(xw), dw = ww.length > 0 || xw.length > 0
         }
         this.changedSinceFrame = !1;
-        const iK = wK || this.loading;
-        this.quiet = iK ? 0 : this.quiet + 1;
-        const pK = performance.now(),
-          aK = null === this.collectedAt ? 0 : Math.min(Math.max(pK - this.collectedAt, 0), 100);
-        if (this.collectedAt = pK, iK) this.shownWhole = !1, this.unshownMs = 0, this.loadUnseen = !0;
+        const xw = dw || this.loading;
+        this.quiet = xw ? 0 : this.quiet + 1;
+        const sw = performance.now(),
+          Kw = null === this.collectedAt ? 0 : Math.min(Math.max(sw - this.collectedAt, 0), 100);
+        if (this.collectedAt = sw, xw) this.shownWhole = !1, this.unshownMs = 0, this.loadUnseen = !0;
         else if (this.page.lastFrameShown && this.loadUnseen) this.loadUnseen = !1;
         else if (this.page.lastFrameShown) {
-          var AK;
-          this.shownWhole = !0, this.unshownMs = 0, null === (AK = this.debugWatch) || void 0 === AK || AK.shown(pK)
+          var ow;
+          this.shownWhole = !0, this.unshownMs = 0, null === (ow = this.debugWatch) || void 0 === ow || ow.shown(sw)
         } else {
-          var XK;
+          var vw;
           if (this.shownWhole = !1, this.page.lastFrameDrew)
-            if (this.unshownMs += aK, this.unshownMs >= 1e4) null === (XK = this.debugWatch) || void 0 === XK || XK.held(pK)
+            if (this.unshownMs += Kw, this.unshownMs >= 1e4) null === (vw = this.debugWatch) || void 0 === vw || vw.held(sw)
         }
         this.quiet >= 3 ? (this.endRestage(), this.resolveSettled(), this.holdsPicture && this.resolveShown()) : this.restaging && performance.now() - this.restageStart > 1e4 && this.endRestage()
       }
@@ -701,560 +701,560 @@ export const modules = {
       abandon() {
         this.endRestage(), this.resolveSettled(), this.resolveShown()
       }
-      dispose(KK) {
-        var wK;
+      dispose(ww) {
+        var dw;
         this.page.hostCall(void 0, (() => {
-          const wK = this.host.close(this.id);
-          wK.length > 0 && this.images.onEvent(wK), this.page.isBroken || KK.TE(this.id)
-        })), this.images.dispose(), this.canvas.remove(), null === (wK = this.debugWatch) || void 0 === wK || wK.close()
+          const dw = this.host.close(this.id);
+          dw.length > 0 && this.images.onEvent(dw), this.page.isBroken || ww.BX(this.id)
+        })), this.images.dispose(), this.canvas.remove(), null === (dw = this.debugWatch) || void 0 === dw || dw.close()
       }
       resolveSettled() {
-        this.settled = Rw(this.settled)
+        this.settled = cd(this.settled)
       }
       resolveShown() {
-        this.shownWaits = Rw(this.shownWaits)
+        this.shownWaits = cd(this.shownWaits)
       }
     }
 
-    function Rw(KK) {
-      for (const wK of KK) wK();
+    function cd(ww) {
+      for (const dw of ww) dw();
       return []
     }
-    class Pw {
-      constructor(KK) {
-        this.deps = KK, this.module = null, this.host = null, this.opening = null, this.pageCanvas = null, this.samples = 1, this.binding = null, this.sessionEnds = 0, this.lastEndReturned = !0, this.previews = new Map, this.lastFrameDrew = !0, this.lastFrameShown = !0, this.nextId = 1, this.frameId = null, this.expireTimer = null, this.stopped = !1, this.refused = !1, this.stopCause = null, this.noHostWhy = nK, this.loggedErrors = new Set, this.modelsListener = {
-          onUnavailable: KK => {
-            this.modelsFailed(KK)
+    class Md {
+      constructor(ww) {
+        this.deps = ww, this.module = null, this.host = null, this.opening = null, this.pageCanvas = null, this.samples = 1, this.binding = null, this.sessionEnds = 0, this.lastEndReturned = !0, this.previews = new Map, this.lastFrameDrew = !0, this.lastFrameShown = !0, this.nextId = 1, this.frameId = null, this.expireTimer = null, this.stopped = !1, this.refused = !1, this.stopCause = null, this.noHostWhy = gw, this.loggedErrors = new Set, this.modelsListener = {
+          onUnavailable: ww => {
+            this.modelsFailed(ww)
           },
-          onWorkerLost: KK => {
-            this.loggedErrors.has("modelWorker") || (this.loggedErrors.add("modelWorker"), console.warn(`${kK} a model worker was lost: ${KK}`))
+          onWorkerLost: ww => {
+            this.loggedErrors.has("modelWorker") || (this.loggedErrors.add("modelWorker"), console.warn(`${Bw} a model worker was lost: ${ww}`))
           },
           onModuleRetry: () => {}
-        }, this.modelsRestarted = !1, this.costs = [], this.models = null, this.unavailable = !1, this.animations = null, this.animationTable = null, this.moduleLoad = null, this.prefetched = !1, this.prefetchedFiles = new Map, this.shaderPackCall = null, this.idleListeners = new Set, this.Ts = {
-          setShaderPack: (KK, wK, iK, pK, aK) => this.takeShaderPack((AK => AK.RKK(KK, wK, iK, pK, aK))),
-          setShaderPackPreset: (KK, wK) => this.takeShaderPack((iK => iK.bD(KK, wK)))
-        }, this.frame = KK => {
+        }, this.modelsRestarted = !1, this.costs = [], this.models = null, this.unavailable = !1, this.animations = null, this.animationTable = null, this.moduleLoad = null, this.prefetched = !1, this.prefetchedFiles = new Map, this.shaderPackCall = null, this.idleListeners = new Set, this.KD = {
+          setShaderPack: (ww, dw, xw, sw, Kw) => this.takeShaderPack((ow => ow.Pww(ww, dw, xw, sw, Kw))),
+          setShaderPackPreset: (ww, dw) => this.takeShaderPack((xw => xw.Dp(ww, dw)))
+        }, this.frame = ww => {
           this.frameId = null;
-          const wK = this.host;
-          if (!(null === wK || 0 === this.previews.size || this.settleIfBroken() || this.stopped || this.allSkipFrames))
-            if (this.deps.frameDue(KK)) try {
-              this.drawFrame(wK, KK)
-            } catch (iK) {
-              this.stopIfBroken(iK) || this.stop(`their frame threw: ${(0,mK.k)(iK)}`), console.warn(`${kK} the previews stopped: their frame threw`, iK)
+          const dw = this.host;
+          if (!(null === dw || 0 === this.previews.size || this.settleIfBroken() || this.stopped || this.allSkipFrames))
+            if (this.deps.frameDue(ww)) try {
+              this.drawFrame(dw, ww)
+            } catch (xw) {
+              this.stopIfBroken(xw) || this.stop(`their frame threw: ${(0,Gw.l)(xw)}`), console.warn(`${Bw} the previews stopped: their frame threw`, xw)
             } else this.startFrames()
-        }, KK.pack.onChange((() => {
+        }, ww.pack.onChange((() => {
           this.packChanged()
-        })), KK.game.onGameChange((() => {
+        })), ww.game.onGameChange((() => {
           this.tellInGame(), this.stirStill()
         })), "undefined" !== typeof document && document.addEventListener("visibilitychange", (() => {
           "visible" === document.visibilityState && this.stirStill()
         }))
       }
       stirStill() {
-        for (const KK of this.previews.values()) KK.stirIfStill()
+        for (const ww of this.previews.values()) ww.stirIfStill()
       }
       packChanged() {
         if (!this.stopped)
-          for (const KK of this.previews.values()) KK.packChanged()
+          for (const ww of this.previews.values()) ww.packChanged()
       }
       dpr() {
         return this.deps.dpr()
       }
       get sessionBound() {
-        var KK, wK;
-        return null !== (KK = null === (wK = this.host) || void 0 === wK ? void 0 : wK.attached()) && void 0 !== KK && KK
+        var ww, dw;
+        return null !== (ww = null === (dw = this.host) || void 0 === dw ? void 0 : dw.attached()) && void 0 !== ww && ww
       }
       get open() {
         return this.previews.size
       }
       get frameCostMs() {
-        return 0 === this.costs.length ? 0 : this.costs.reduce(((KK, wK) => KK + wK), 0) / this.costs.length
+        return 0 === this.costs.length ? 0 : this.costs.reduce(((ww, dw) => ww + dw), 0) / this.costs.length
       }
-      async bindSession(KK, wK, iK) {
-        const pK = this.binding,
-          aK = this.sessionEnds;
+      async bindSession(ww, dw, xw) {
+        const sw = this.binding,
+          Kw = this.sessionEnds;
         try {
-          const AK = this.hostOf(KK);
-          if (!AK.FKK()) {
-            const wK = (0, xK.f)().sampleCount,
-              XK = await iK(wK);
-            if (this.sessionEnds !== aK) return this.keepRendererOfEndedSession(KK, AK, XK, wK, pK), wK;
-            if (!AK.jKK(XK)) throw new Error("the page has a renderer already");
-            (0, fK.v)(performance.now()), this.samples = wK, (0, EK.e)(wK), (0, zK.g)((0, LK.A)(KK))
+          const ow = this.hostOf(ww);
+          if (!ow.Gww()) {
+            const dw = (0, Qw.f)().sampleCount,
+              vw = await xw(dw);
+            if (this.sessionEnds !== Kw) return this.keepRendererOfEndedSession(ww, ow, vw, dw, sw), dw;
+            if (!ow.Iww(vw)) throw new Error("the page has a renderer already");
+            (0, qw.y)(performance.now()), this.samples = dw, (0, Xw.e)(dw), (0, zw.j)((0, Ew.q)(ww))
           }
-          if (!AK.attach(wK)) throw new Error("the page's renderer is lent to another session");
+          if (!ow.attach(dw)) throw new Error("the page's renderer is lent to another session");
           return this.samples
         } finally {
-          this.binding === pK && this.endBinding()
+          this.binding === sw && this.endBinding()
         }
       }
-      keepRendererOfEndedSession(KK, wK, iK, pK, aK) {
-        if (!this.lastEndReturned || null !== this.binding && this.binding !== aK) try {
-          iK.free()
-        } catch (AK) {
-          console.warn(`${kK} an ended session's renderer didn't free`, AK)
-        } else wK.jKK(iK) && ((0, fK.v)(performance.now()), this.samples = pK, (0, EK.e)(pK), (0, zK.g)(this.registryOf(KK)))
+      keepRendererOfEndedSession(ww, dw, xw, sw, Kw) {
+        if (!this.lastEndReturned || null !== this.binding && this.binding !== Kw) try {
+          xw.free()
+        } catch (ow) {
+          console.warn(`${Bw} an ended session's renderer didn't free`, ow)
+        } else dw.Iww(xw) && ((0, qw.y)(performance.now()), this.samples = sw, (0, Xw.e)(sw), (0, zw.j)(this.registryOf(ww)))
       }
       async beginSession() {
-        var KK;
-        let wK = () => {};
-        const iK = new Promise((KK => {
-          wK = KK
+        var ww;
+        let dw = () => {};
+        const xw = new Promise((ww => {
+          dw = ww
         }));
         this.binding = {
-          done: iK,
-          release: wK
-        }, await (null === (KK = this.opening) || void 0 === KK ? void 0 : KK.catch((() => null)));
-        const pK = this.pageCanvas;
-        return this.pageCanvas = null, pK
+          done: xw,
+          release: dw
+        }, await (null === (ww = this.opening) || void 0 === ww ? void 0 : ww.catch((() => null)));
+        const sw = this.pageCanvas;
+        return this.pageCanvas = null, sw
       }
-      endSession(KK) {
-        var wK, iK;
-        if (this.stirStill(), this.sessionEnds++, this.lastEndReturned = KK, this.endBinding(), KK) {
+      endSession(ww) {
+        var dw, xw;
+        if (this.stirStill(), this.sessionEnds++, this.lastEndReturned = ww, this.endBinding(), ww) {
           try {
-            var pK;
-            null === (pK = this.host) || void 0 === pK || pK.detach()
-          } catch (aK) {
-            return void console.warn(`${kK} the session's core kept the page's renderer`, aK)
-          }!0 === (null === (wK = this.host) || void 0 === wK ? void 0 : wK.attached()) && console.warn(`${kK} the session's core kept the page's renderer: it ended inside its frame`), null !== this.module && !0 === (null === (iK = this.host) || void 0 === iK ? void 0 : iK.FKK()) && (0, zK.g)(this.registryOf(this.module))
+            var sw;
+            null === (sw = this.host) || void 0 === sw || sw.detach()
+          } catch (Kw) {
+            return void console.warn(`${Bw} the session's core kept the page's renderer`, Kw)
+          }!0 === (null === (dw = this.host) || void 0 === dw ? void 0 : dw.attached()) && console.warn(`${Bw} the session's core kept the page's renderer: it ended inside its frame`), null !== this.module && !0 === (null === (xw = this.host) || void 0 === xw ? void 0 : xw.Gww()) && (0, zw.j)(this.registryOf(this.module))
         }
       }
       canDropInstance() {
         return 0 === this.previews.size && null === this.binding && null === this.opening && !this.stopped
       }
-      onIdle(KK) {
-        return this.idleListeners.add(KK), this.noteIdle(), () => {
-          this.idleListeners.delete(KK)
+      onIdle(ww) {
+        return this.idleListeners.add(ww), this.noteIdle(), () => {
+          this.idleListeners.delete(ww)
         }
       }
       noteIdle() {
         if (0 === this.idleListeners.size || !this.canDropInstance() && !this.isStopped) return;
-        const KK = [...this.idleListeners];
+        const ww = [...this.idleListeners];
         this.idleListeners.clear();
-        for (const iK of KK) try {
-          iK()
-        } catch (wK) {
-          console.warn(`${kK} a wait for the previews to close threw`, wK)
+        for (const xw of ww) try {
+          xw()
+        } catch (dw) {
+          console.warn(`${Bw} a wait for the previews to close threw`, dw)
         }
       }
       dropInstance() {
         if (!this.canDropInstance() || this.sessionBound) return !1;
-        const KK = this.host;
-        this.host = null, this.module = null, this.moduleLoad = null, this.animations = null, this.pageCanvas = null, null !== this.frameId && (this.deps.cancelFrame(this.frameId), this.frameId = null), (0, zK.g)(null);
+        const ww = this.host;
+        this.host = null, this.module = null, this.moduleLoad = null, this.animations = null, this.pageCanvas = null, null !== this.frameId && (this.deps.cancelFrame(this.frameId), this.frameId = null), (0, zw.j)(null);
         try {
-          null === KK || void 0 === KK || KK.free()
-        } catch (wK) {
-          console.warn(`${kK} the previews' host didn't free as the core recycled`, wK)
+          null === ww || void 0 === ww || ww.free()
+        } catch (dw) {
+          console.warn(`${Bw} the previews' host didn't free as the core recycled`, dw)
         }
         return !0
       }
       endBinding() {
-        var KK;
-        null === (KK = this.binding) || void 0 === KK || KK.release(), this.binding = null, this.noteIdle()
+        var ww;
+        null === (ww = this.binding) || void 0 === ww || ww.release(), this.binding = null, this.noteIdle()
       }
-      async openPreview(KK, wK, iK, pK) {
-        const aK = await this.renderingHost(),
-          AK = this.module;
-        if (null === aK || null === AK) throw new Error(`this page can't draw previews: ${this.noHostWhy}`);
-        if (this.animations ??= this.loadAnimations(aK), this.deps.pack.wanted(), this.isStopped) throw new Error(`the previews stopped: ${this.whyStopped}`);
+      async openPreview(ww, dw, xw, sw) {
+        const Kw = await this.renderingHost(),
+          ow = this.module;
+        if (null === Kw || null === ow) throw new Error(`this page can't draw previews: ${this.noHostWhy}`);
+        if (this.animations ??= this.loadAnimations(Kw), this.deps.pack.wanted(), this.isStopped) throw new Error(`the previews stopped: ${this.whyStopped}`);
         this.guarded((() => {
-          this.deps.provideBuiltInAnimationPack(AK)
+          this.deps.provideBuiltInAnimationPack(ow)
         }));
-        const XK = this.nextId++,
-          VK = this.deps.createCanvas(),
-          [rK, QK] = (0, GK.j)(wK, iK, this.deps.dpr(), pK);
-        VK.width = rK, VK.height = QK;
-        const WK = !!(0, vK.p)("preview") && ((0, sK.f)().previewNotes = "1", !0);
-        if (!this.guarded((() => (AK.qE(XK, VK), aK.open(XK, rK, QK, KK))))) throw this.hostCall(void 0, (() => {
-          AK.TE(XK)
+        const vw = this.nextId++,
+          Ow = this.deps.createCanvas(),
+          [Ww, Sw] = (0, Zw.j)(dw, xw, this.deps.dpr(), sw);
+        Ow.width = Ww, Ow.height = Sw;
+        const Cw = !!(0, bw.m)("preview") && ((0, mw.f)().previewNotes = "1", !0);
+        if (!this.guarded((() => (ow.VZ(vw, Ow), Kw.open(vw, Ww, Sw, ww))))) throw this.hostCall(void 0, (() => {
+          ow.BX(vw)
         })), new Error("the page's renderer is lent to a session that is running");
         this.restartModelsIfFailed();
-        const UK = new tw(this, aK, XK, VK, [rK, QK], this.deps);
-        return WK && (UK.debugWatch = function(KK, wK, iK, pK, aK) {
-          return aK.catch((() => null)).then((aK => {
-            (0, vK.l)("preview", function(KK, wK, iK, pK, aK) {
-              const AK = null === aK ? "unknown" : function(KK) {
-                  return !0 === KK ? "on" : !1 === KK ? "off" : "default"
-                }(aK.lifeformFold),
-                XK = null === aK ? "unknown" : !0 === aK.iosWebKit15 ? "yes" : "no";
-              return `open ${KK} framing ${wK} ${iK[0]}x${iK[1]} backend ${null!==pK&&void 0!==pK?pK:"none"} lifeformFold ${AK} iosWebKit15 ${XK}`
-            }(KK, wK, iK, pK, aK))
-          })), new cK(KK, performance.now())
-        }(XK, KK, [rK, QK], (0, fK.E)(), this.deps.openExtras())), this.previews.set(XK, UK), this.startFrames(), UK
+        const Hw = new td(this, Kw, vw, Ow, [Ww, Sw], this.deps);
+        return Cw && (Hw.debugWatch = function(ww, dw, xw, sw, Kw) {
+          return Kw.catch((() => null)).then((Kw => {
+            (0, bw.h)("preview", function(ww, dw, xw, sw, Kw) {
+              const ow = null === Kw ? "unknown" : function(ww) {
+                  return !0 === ww ? "on" : !1 === ww ? "off" : "default"
+                }(Kw.lifeformFold),
+                vw = null === Kw ? "unknown" : !0 === Kw.iosWebKit15 ? "yes" : "no";
+              return `open ${ww} framing ${dw} ${xw[0]}x${xw[1]} backend ${null!==sw&&void 0!==sw?sw:"none"} lifeformFold ${ow} iosWebKit15 ${vw}`
+            }(ww, dw, xw, sw, Kw))
+          })), new Mw(ww, performance.now())
+        }(vw, ww, [Ww, Sw], (0, qw.P)(), this.deps.openExtras())), this.previews.set(vw, Hw), this.startFrames(), Hw
       }
-      prefetch(KK) {
+      prefetch(ww) {
         if (this.prefetched || !this.mayPrefetch) return;
         this.prefetched = !0;
-        (null === this.module ? this.loadModule(KK) : Promise.resolve(this.module)).then((async wK => {
-          null !== wK && (await (null === KK || void 0 === KK ? void 0 : KK("preview workers and files")), this.mayPrefetch && (this.startModels(), this.fetchAnimationTable().catch((() => {})), this.prefetchPlayerFiles()))
+        (null === this.module ? this.loadModule(ww) : Promise.resolve(this.module)).then((async dw => {
+          null !== dw && (await (null === ww || void 0 === ww ? void 0 : ww("preview workers and files")), this.mayPrefetch && (this.startModels(), this.fetchAnimationTable().catch((() => {})), this.prefetchPlayerFiles()))
         }), (() => {}))
       }
-      modelFile(KK) {
-        return this.prefetchedOr(KK, this.deps.fetchModel)
+      modelFile(ww) {
+        return this.prefetchedOr(ww, this.deps.fetchModel)
       }
-      imageFile(KK) {
-        return this.prefetchedOr(KK, pK.G)
+      imageFile(ww) {
+        return this.prefetchedOr(ww, sw.C)
       }
-      prefetchedOr(KK, wK) {
-        const iK = this.prefetchedFiles.get(KK);
-        return void 0 === iK ? wK(KK) : iK.catch((() => wK(KK)))
+      prefetchedOr(ww, dw) {
+        const xw = this.prefetchedFiles.get(ww);
+        return void 0 === xw ? dw(ww) : xw.catch((() => dw(ww)))
       }
       async prefetchPlayerFiles() {
-        const KK = this.deps.playerFile().then((KK => this.deps.files.url(KK))),
-          wK = await Promise.all([KK, this.deps.images.lifeformAtlasUrl(OK.d)]).catch((() => null));
-        if (null === wK) return;
-        const [iK, pK] = wK, aK = (KK, wK) => {
-          if (null === KK) return;
-          const iK = wK(KK);
-          this.prefetchedFiles.set(KK, iK), iK.catch((() => {
-            this.prefetchedFiles.delete(KK)
+        const ww = this.deps.playerFile().then((ww => this.deps.files.url(ww))),
+          dw = await Promise.all([ww, this.deps.images.lifeformAtlasUrl(jw.b)]).catch((() => null));
+        if (null === dw) return;
+        const [xw, sw] = dw, Kw = (ww, dw) => {
+          if (null === ww) return;
+          const xw = dw(ww);
+          this.prefetchedFiles.set(ww, xw), xw.catch((() => {
+            this.prefetchedFiles.delete(ww)
           }))
         };
-        aK(iK, (KK => this.modelFile(KK))), aK(pK, (KK => this.imageFile(KK)))
+        Kw(xw, (ww => this.modelFile(ww))), Kw(sw, (ww => this.imageFile(ww)))
       }
-      loadModule(KK) {
-        return this.moduleLoad ??= this.deps.loadModule(KK).then((KK => (null === KK && (this.moduleLoad = null), KK)), (KK => {
-          throw this.moduleLoad = null, KK
+      loadModule(ww) {
+        return this.moduleLoad ??= this.deps.loadModule(ww).then((ww => (null === ww && (this.moduleLoad = null), ww)), (ww => {
+          throw this.moduleLoad = null, ww
         })), this.moduleLoad
       }
       fetchAnimationTable() {
-        return this.animationTable ??= this.deps.fetchAnimations().catch((KK => {
-          throw this.animationTable = null, KK
+        return this.animationTable ??= this.deps.fetchAnimations().catch((ww => {
+          throw this.animationTable = null, ww
         })), this.animationTable
       }
       get modelsUnavailable() {
         return this.unavailable
       }
       startModels() {
-        this.models ??= this.deps.startModels(this.modelsListener).catch((KK => (this.modelsFailed(KK), () => new Promise((() => {})))))
+        this.models ??= this.deps.startModels(this.modelsListener).catch((ww => (this.modelsFailed(ww), () => new Promise((() => {})))))
       }
-      buildModel(KK, wK) {
-        return this.startModels(), this.models.then((iK => iK(KK, wK))).then((KK => this.unavailable ? new Promise((() => {})) : KK))
+      buildModel(ww, dw) {
+        return this.startModels(), this.models.then((xw => xw(ww, dw))).then((ww => this.unavailable ? new Promise((() => {})) : ww))
       }
       restartModelsIfFailed() {
-        const KK = [...this.previews.values()].some((KK => !KK.idleParked));
-        !this.unavailable || this.modelsRestarted || KK || (this.modelsRestarted = !0, this.models = null, this.unavailable = !1, this.startModels())
+        const ww = [...this.previews.values()].some((ww => !ww.idleParked));
+        !this.unavailable || this.modelsRestarted || ww || (this.modelsRestarted = !0, this.models = null, this.unavailable = !1, this.startModels())
       }
-      modelsFailed(KK) {
-        this.unavailable = !0, this.loggedErrors.has("models") || (this.loggedErrors.add("models"), console.warn(`${kK} the model workers didn't start: models won't draw in the previews`, KK))
+      modelsFailed(ww) {
+        this.unavailable = !0, this.loggedErrors.has("models") || (this.loggedErrors.add("models"), console.warn(`${Bw} the model workers didn't start: models won't draw in the previews`, ww))
       }
-      called(KK) {
-        return 0 !== KK && this.logError(KK, 0), KK
+      called(ww) {
+        return 0 !== ww && this.logError(ww, 0), ww
       }
-      closePreview(KK) {
-        this.previews.delete(KK.id), null !== this.module && KK.dispose(this.module), 0 === this.previews.size && null !== this.frameId && (this.deps.cancelFrame(this.frameId), this.frameId = null), this.expireClosedLater(), this.noteIdle()
+      closePreview(ww) {
+        this.previews.delete(ww.id), null !== this.module && ww.dispose(this.module), 0 === this.previews.size && null !== this.frameId && (this.deps.cancelFrame(this.frameId), this.frameId = null), this.expireClosedLater(), this.noteIdle()
       }
       expireClosedLater() {
         null !== this.expireTimer && (clearTimeout(this.expireTimer), this.expireTimer = null);
-        const KK = this.host;
-        if (null === KK || this.stopped) return;
-        let wK;
+        const ww = this.host;
+        if (null === ww || this.stopped) return;
+        let dw;
         try {
-          wK = this.guarded((() => KK.OKK(this.deps.now())))
+          dw = this.guarded((() => ww.lww(this.deps.now())))
         } catch {
           return
         }
-        wK >= 0 && (this.expireTimer = setTimeout((() => {
+        dw >= 0 && (this.expireTimer = setTimeout((() => {
           this.expireTimer = null, this.expireClosedLater()
-        }), Math.ceil(wK) + 1))
+        }), Math.ceil(dw) + 1))
       }
-      hostOf(KK) {
-        if (null !== this.module && this.module !== KK) throw new Error("a second renderer module on one page");
-        return this.module = KK, null === this.host && (this.host = this.guarded((() => new KK.lG)), this.tellInGame(), this.handOverShaderPack()), this.host
+      hostOf(ww) {
+        if (null !== this.module && this.module !== ww) throw new Error("a second renderer module on one page");
+        return this.module = ww, null === this.host && (this.host = this.guarded((() => new ww.HZ)), this.tellInGame(), this.handOverShaderPack()), this.host
       }
       tellInGame() {
         const {
-          host: KK
+          host: ww
         } = this;
-        null !== KK && this.outsideCall("the game's start or end", (() => {
-          KK.mKK(this.deps.game.inGame())
+        null !== ww && this.outsideCall("the game's start or end", (() => {
+          ww.gww(this.deps.game.inGame())
         }))
       }
-      takeShaderPack(KK) {
-        return this.shaderPackCall = KK, this.handOverShaderPack(), !0
+      takeShaderPack(ww) {
+        return this.shaderPackCall = ww, this.handOverShaderPack(), !0
       }
       handOverShaderPack() {
         const {
-          host: KK,
-          shaderPackCall: wK
+          host: ww,
+          shaderPackCall: dw
         } = this;
-        null !== KK && null !== wK && (this.outsideCall("the shader pack's hand-over", (() => {
-          wK(KK) || console.warn(`${kK} the host refused the shader pack: previews draw without it at home`)
+        null !== ww && null !== dw && (this.outsideCall("the shader pack's hand-over", (() => {
+          dw(ww) || console.warn(`${Bw} the host refused the shader pack: previews draw without it at home`)
         })), this.stirStill())
       }
-      outsideCall(KK, wK) {
+      outsideCall(ww, dw) {
         try {
-          this.hostCall(void 0, wK)
-        } catch (iK) {
-          this.stop(`${KK} threw: ${(0,mK.k)(iK)}`), console.warn(`${kK} the previews stopped: ${KK} threw`, iK)
+          this.hostCall(void 0, dw)
+        } catch (xw) {
+          this.stop(`${ww} threw: ${(0,Gw.l)(xw)}`), console.warn(`${Bw} the previews stopped: ${ww} threw`, xw)
         }
       }
-      async loadAnimations(KK) {
-        const wK = (0, aK.moduleBuild)(null),
-          iK = this.module;
+      async loadAnimations(ww) {
+        const dw = (0, Kw.moduleBuild)(null),
+          xw = this.module;
         try {
-          wK.wasm = null === iK ? wK.wasm : this.hostCall(wK.wasm, (() => iK.Tv()))
+          dw.wasm = null === xw ? dw.wasm : this.hostCall(dw.wasm, (() => xw.bm()))
         } catch {}
-        let pK, AK;
+        let sw, ow;
         try {
-          pK = await this.fetchAnimationTable()
-        } catch (XK) {
+          sw = await this.fetchAnimationTable()
+        } catch (vw) {
           return void this.deps.onAnimationsFailed({
             stage: "fetch",
-            error: XK
-          }, wK)
+            error: vw
+          }, dw)
         }
         if (!this.settleIfBroken()) {
           try {
-            AK = KK.xKK(pK)
-          } catch (XK) {
-            if (this.stopIfBroken(XK)) return;
+            ow = ww.Zww(sw)
+          } catch (vw) {
+            if (this.stopIfBroken(vw)) return;
             return void this.deps.onAnimationsFailed({
               stage: "decode",
-              error: XK
-            }, wK)
+              error: vw
+            }, dw)
           }
-          AK || this.deps.onAnimationsFailed({
+          ow || this.deps.onAnimationsFailed({
             stage: "decode",
             error: null
-          }, wK)
+          }, dw)
         }
       }
       async renderingHost() {
-        var KK;
-        if (null !== this.binding && await this.binding.done, this.settleIfBroken()) return this.noHostWhy = null !== (KK = this.whyStopped) && void 0 !== KK ? KK : lK, null;
-        const wK = this.host;
-        return null !== wK && this.guarded((() => wK.FKK())) ? wK : (this.opening ??= this.openAtHome().finally((() => {
+        var ww;
+        if (null !== this.binding && await this.binding.done, this.settleIfBroken()) return this.noHostWhy = null !== (ww = this.whyStopped) && void 0 !== ww ? ww : Lw, null;
+        const dw = this.host;
+        return null !== dw && this.guarded((() => dw.Gww())) ? dw : (this.opening ??= this.openAtHome().finally((() => {
           this.opening = null, this.noteIdle()
         })), this.opening)
       }
       async openAtHome() {
-        var KK;
-        const wK = null !== (KK = this.module) && void 0 !== KK ? KK : await this.loadModule();
-        if (null === wK) return this.noHostWhy = sw, null;
-        const iK = this.hostOf(wK),
-          pK = () => this.guarded((() => iK.FKK()));
-        if (pK()) return iK;
-        const aK = (0, fK.H)();
-        if (null !== aK || (0, fK.d)()) return this.noHostWhy = null !== aK ? `its renderer was lost at home: ${aK.why}` : "it is reloading", null;
-        const AK = this.deps.createCanvas();
-        AK.width = 1, AK.height = 1, this.deps.onPageCanvas(AK);
-        const XK = await this.deps.openExtras();
-        var VK;
-        if (this.settleIfBroken()) return this.noHostWhy = null !== (VK = this.whyStopped) && void 0 !== VK ? VK : lK, null;
-        const rK = (0, xK.f)().sampleCount;
-        let QK;
+        var ww;
+        const dw = null !== (ww = this.module) && void 0 !== ww ? ww : await this.loadModule();
+        if (null === dw) return this.noHostWhy = Dd, null;
+        const xw = this.hostOf(dw),
+          sw = () => this.guarded((() => xw.Gww()));
+        if (sw()) return xw;
+        const Kw = (0, qw.T)();
+        if (null !== Kw || (0, qw.f)()) return this.noHostWhy = null !== Kw ? `its renderer was lost at home: ${Kw.why}` : "it is reloading", null;
+        const ow = this.deps.createCanvas();
+        ow.width = 1, ow.height = 1, this.deps.onPageCanvas(ow);
+        const vw = await this.deps.openExtras();
+        var Ow;
+        if (this.settleIfBroken()) return this.noHostWhy = null !== (Ow = this.whyStopped) && void 0 !== Ow ? Ow : Lw, null;
+        const Ww = (0, Qw.f)().sampleCount;
+        let Sw;
         try {
-          QK = await (0, LK.Q)(wK, "previewRenderer", AK, rK, SK.d, XK)
-        } catch (WK) {
-          throw (0, LK.N)(WK) ? await this.deps.onRenderFailed("start_failed", WK) : WK instanceof MK.b && this.stopForTrap(WK), WK
+          Sw = await (0, Ew.A)(dw, "previewRenderer", ow, Ww, ew.b, vw)
+        } catch (Cw) {
+          throw (0, Ew.y)(Cw) ? await this.deps.onRenderFailed("start_failed", Cw) : Cw instanceof Aw.e && this.stopForTrap(Cw), Cw
         }
-        return this.guarded((() => iK.jKK(QK))) ? ((0, fK.v)(performance.now()), this.samples = rK, (0, EK.e)(rK), this.pageCanvas = AK, (0, zK.g)(this.registryOf(wK)), iK) : pK() ? iK : (this.noHostWhy = "its host refused the renderer it opened", null)
+        return this.guarded((() => xw.Iww(Sw))) ? ((0, qw.y)(performance.now()), this.samples = Ww, (0, Xw.e)(Ww), this.pageCanvas = ow, (0, zw.j)(this.registryOf(dw)), xw) : sw() ? xw : (this.noHostWhy = "its host refused the renderer it opened", null)
       }
       wake() {
         this.startFrames()
       }
       get allSkipFrames() {
-        for (const KK of this.previews.values())
-          if (!KK.skipsFrames) return !1;
+        for (const ww of this.previews.values())
+          if (!ww.skipsFrames) return !1;
         return !0
       }
       startFrames() {
         null !== this.frameId || this.isStopped || (this.frameId = this.deps.requestFrame(this.frame))
       }
-      drawFrame(KK, wK) {
-        for (const VK of this.previews.values()) VK.feed();
+      drawFrame(ww, dw) {
+        for (const Ow of this.previews.values()) Ow.feed();
         if (this.stopped) return;
-        this.module.lE(this.deps.heldLow()), yK.e.beforeFrame(this.module, wK, "home");
-        const iK = this.deps.now(),
-          pK = KK.frame(wK);
-        (0, NK.b)(this.module);
-        const aK = this.deps.now() - iK + KK.MKK();
-        this.costs.push(aK), this.costs.length > 120 && this.costs.shift();
-        const AK = 0 !== (256 & pK),
-          XK = 255 & pK;
-        this.lastFrameDrew = 0 !== (512 & pK), this.lastFrameShown = this.lastFrameDrew && 0 === (1024 & pK);
-        for (const VK of this.previews.values()) {
+        this.module.nB(this.deps.heldLow()), Rw.d.beforeFrame(this.module, dw, "home");
+        const xw = this.deps.now(),
+          sw = ww.frame(dw);
+        (0, pw.c)(this.module);
+        const Kw = this.deps.now() - xw + ww.rww();
+        this.costs.push(Kw), this.costs.length > 120 && this.costs.shift();
+        const ow = 0 !== (256 & sw),
+          vw = 255 & sw;
+        this.lastFrameDrew = 0 !== (512 & sw), this.lastFrameShown = this.lastFrameDrew && 0 === (1024 & sw);
+        for (const Ow of this.previews.values()) {
           if (this.stopped) return;
-          VK.collect(AK)
+          Ow.collect(ow)
         }
         if (!this.stopped) {
-          if (0 !== (512 & pK) && this.deps.onDrew(aK), AK) {
-            const wK = KK.nKK();
-            for (let KK = 0; KK + 1 < wK.length; KK += 2) wK[KK] === IK.S.RenderDeviceLost && (this.deps.onDeviceLost(), this.stirStill()), this.logError(wK[KK], wK[KK + 1])
+          if (0 !== (512 & sw) && this.deps.onDrew(Kw), ow) {
+            const dw = ww.vdw();
+            for (let ww = 0; ww + 1 < dw.length; ww += 2) dw[ww] === yw.Y.RenderDeviceLost && (this.deps.onDeviceLost(), this.stirStill()), this.logError(dw[ww], dw[ww + 1])
           }
-          if (XK === pw) {
-            const wK = KK.eKK(),
-              iK = wK[2] === IK.pd.PIPELINE_FAILED ? "pipeline_failed" : "lost";
-            return this.stop(`the renderer asked for a reload (${iK})`), void this.deps.onRenderFailed(iK, void 0, wK[1], wK[2] === IK.pd.RESTORE_LOST)
+          if (vw === Kd) {
+            const dw = ww.Rww(),
+              xw = dw[2] === yw.rd.PIPELINE_FAILED ? "pipeline_failed" : "lost";
+            return this.stop(`the renderer asked for a reload (${xw})`), void this.deps.onRenderFailed(xw, void 0, dw[1], dw[2] === yw.rd.RESTORE_LOST)
           }
-          if (XK === aw) return this.stop(`renderer error ${KK.dKK()} (detail ${KK.fKK()})`), void this.deps.onFatal(KK.dKK(), KK.fKK());
-          if (XK === Aw) return this.stop("the page's renderer went with its session"), void console.warn(`${kK} the previews stopped: the page's renderer went with its session`);
-          (0, PK.b)(wK), this.startFrames()
+          if (vw === od) return this.stop(`renderer error ${ww.kww()} (detail ${ww.Qww()})`), void this.deps.onFatal(ww.kww(), ww.Qww());
+          if (vw === vd) return this.stop("the page's renderer went with its session"), void console.warn(`${Bw} the previews stopped: the page's renderer went with its session`);
+          (0, nw.e)(dw), this.startFrames()
         }
       }
       get isStopped() {
         return this.stopped || this.isTrapped
       }
       get whyStopped() {
-        return null !== this.stopCause ? this.stopCause : this.isTrapped ? lK : null
+        return null !== this.stopCause ? this.stopCause : this.isTrapped ? Lw : null
       }
       get mayPrefetch() {
-        return !this.isStopped && !(0, fK.d)() && null === (0, fK.H)()
+        return !this.isStopped && !(0, qw.f)() && null === (0, qw.T)()
       }
       get isTrapped() {
-        return null !== this.module && ((0, MK.d)(this.module) || "failed" === (0, WK.v)())
+        return null !== this.module && ((0, Aw.k)(this.module) || "failed" === (0, Cw.v)())
       }
       get isBroken() {
         return this.refused || this.isTrapped
       }
-      hostCall(KK, wK) {
-        if (this.settleIfBroken()) return KK;
+      hostCall(ww, dw) {
+        if (this.settleIfBroken()) return ww;
         try {
-          return wK()
-        } catch (iK) {
-          if (this.stopIfBroken(iK)) return KK;
-          throw iK
+          return dw()
+        } catch (xw) {
+          if (this.stopIfBroken(xw)) return ww;
+          throw xw
         }
       }
-      guarded(KK) {
+      guarded(ww) {
         if (this.settleIfBroken()) throw new Error(`the previews stopped: ${this.whyStopped}`);
         try {
-          return KK()
-        } catch (wK) {
-          throw this.stopIfBroken(wK), wK
+          return ww()
+        } catch (dw) {
+          throw this.stopIfBroken(dw), dw
         }
       }
-      registryOf(KK) {
+      registryOf(ww) {
         return {
-          WE: (wK, iK) => {
+          nZ: (dw, xw) => {
             this.hostCall(void 0, (() => {
-              KK.WE(wK, iK)
+              ww.nZ(dw, xw)
             }))
           },
-          yE: wK => {
+          FX: dw => {
             this.hostCall(void 0, (() => {
-              KK.yE(wK)
+              ww.FX(dw)
             }))
           },
-          ...void 0 === KK.OE ? {} : {
-            OE: (wK, iK) => {
+          ...void 0 === ww.uZ ? {} : {
+            uZ: (dw, xw) => {
               this.hostCall(void 0, (() => {
-                var pK;
-                null === (pK = KK.OE) || void 0 === pK || pK.call(KK, wK, iK)
+                var sw;
+                null === (sw = ww.uZ) || void 0 === sw || sw.call(ww, dw, xw)
               }))
             }
           },
-          ...void 0 === KK.nG ? {} : {
-            nG: wK => {
+          ...void 0 === ww.bZ ? {} : {
+            bZ: dw => {
               this.hostCall(void 0, (() => {
-                var iK;
-                null === (iK = KK.nG) || void 0 === iK || iK.call(KK, wK)
+                var xw;
+                null === (xw = ww.bZ) || void 0 === xw || xw.call(ww, dw)
               }))
             }
           },
-          ...void 0 === KK.awK ? {} : {
-            awK: (wK, iK, pK, aK) => {
+          ...void 0 === ww.Ddw ? {} : {
+            Ddw: (dw, xw, sw, Kw) => {
               this.hostCall(void 0, (() => {
-                var AK;
-                null === (AK = KK.awK) || void 0 === AK || AK.call(KK, wK, iK, pK, aK)
+                var ow;
+                null === (ow = ww.Ddw) || void 0 === ow || ow.call(ww, dw, xw, sw, Kw)
               }))
             }
           },
-          ...void 0 === KK.pwK ? {} : {
-            pwK: (wK, iK, pK, aK) => {
+          ...void 0 === ww.mdw ? {} : {
+            mdw: (dw, xw, sw, Kw) => {
               this.hostCall(void 0, (() => {
-                var AK;
-                null === (AK = KK.pwK) || void 0 === AK || AK.call(KK, wK, iK, pK, aK)
+                var ow;
+                null === (ow = ww.mdw) || void 0 === ow || ow.call(ww, dw, xw, sw, Kw)
               }))
             }
           }
         }
       }
       settleIfBroken() {
-        return !!this.isBroken && (this.stopped || (this.stop(lK), (0, zK.g)(null)), !0)
+        return !!this.isBroken && (this.stopped || (this.stop(Lw), (0, zw.j)(null)), !0)
       }
-      stopIfBroken(KK) {
-        return (0, LK.K)(KK) ? (this.refused = !0, this.stop(`WebKit refused their WebGPU call: ${(0,mK.k)(KK)}`), (0, zK.g)(null), this.deps.onRenderFailed("frames_refused", KK), !0) : !(null === this.module || !(0, MK.h)(this.module, KK)) && (this.stopForTrap(KK), !0)
+      stopIfBroken(ww) {
+        return (0, Ew.x)(ww) ? (this.refused = !0, this.stop(`WebKit refused their WebGPU call: ${(0,Gw.l)(ww)}`), (0, zw.j)(null), this.deps.onRenderFailed("frames_refused", ww), !0) : !(null === this.module || !(0, Aw.n)(this.module, ww)) && (this.stopForTrap(ww), !0)
       }
-      stopForTrap(KK) {
-        this.stop(`their module trapped: ${(0,mK.k)(KK)}`), (0, zK.g)(null), (0, TK.c)("previews", KK)
+      stopForTrap(ww) {
+        this.stop(`their module trapped: ${(0,Gw.l)(ww)}`), (0, zw.j)(null), (0, Fw.b)("previews", ww)
       }
-      stop(KK) {
-        this.stopped = !0, this.stopCause ??= KK;
-        for (const wK of this.previews.values()) wK.abandon();
+      stop(ww) {
+        this.stopped = !0, this.stopCause ??= ww;
+        for (const dw of this.previews.values()) dw.abandon();
         this.noteIdle()
       }
-      logError(KK, wK) {
-        const iK = `${KK}:${wK}`;
-        this.loggedErrors.has(iK) || (this.loggedErrors.add(iK), console.warn(`${kK} error ${KK} (detail ${wK})`))
+      logError(ww, dw) {
+        const xw = `${ww}:${dw}`;
+        this.loggedErrors.has(xw) || (this.loggedErrors.add(xw), console.warn(`${Bw} error ${ww} (detail ${dw})`))
       }
     }
-    let uw = null;
+    let nd = null;
 
-    function Yw() {
-      return uw ??= new Pw(function() {
-        const KK = (0, DK.s)(UK.clientSideServerUrls.staticUrl, {
-          packUrl: KK => {
-            var wK, iK;
-            return null !== (wK = null === (iK = OK.g.current) || void 0 === iK ? void 0 : iK.modelUrl(KK)) && void 0 !== wK ? wK : null
+    function Vd() {
+      return nd ??= new Md(function() {
+        const ww = (0, iw.q)(Hw.clientSideServerUrls.staticUrl, {
+          packUrl: ww => {
+            var dw, xw;
+            return null !== (dw = null === (xw = jw.c.current) || void 0 === xw ? void 0 : xw.modelUrl(ww)) && void 0 !== dw ? dw : null
           }
         });
         return {
-          loadModule: jw,
-          startModels: async KK => {
+          loadModule: Yd,
+          startModels: async ww => {
             const {
-              pageModelPool: wK
-            } = await iK.e(61).then((() => iK(56178))), {
-              pool: pK
-            } = wK(KK);
-            return (KK, wK) => pK.build(KK, wK)
+              pageModelPool: dw
+            } = await xw.e(61).then((() => xw(55987))), {
+              pool: sw
+            } = dw(ww);
+            return (ww, dw) => sw.build(ww, dw)
           },
-          fetchAnimations: async () => (0, aK.gunzipped)(await (0, pK.G)(Ww())),
-          playerFile: async () => (await (0, DK.p)()).PLAYER_FILE,
-          onAnimationsFailed: (KK, wK) => {
-            (0, aK.reportDataLoadFailureLater)("previewAnimations", Ww(), KK, wK)
+          fetchAnimations: async () => (0, Kw.gunzipped)(await (0, sw.C)(Hd())),
+          playerFile: async () => (await (0, iw.o)()).PLAYER_FILE,
+          onAnimationsFailed: (ww, dw) => {
+            (0, Kw.reportDataLoadFailureLater)("previewAnimations", Hd(), ww, dw)
           },
-          provideBuiltInAnimationPack: KK => {
-            rK().provide(KK)
+          provideBuiltInAnimationPack: ww => {
+            Ww().provide(ww)
           },
-          openExtras: fK.D,
-          files: KK,
-          images: (0, OK.m)((0, hK.n)(KK.url), (() => OK.g.current)),
-          pack: OK.g,
-          game: dK.d,
-          fetchModel: KK => (0, DK.i)(KK),
+          openExtras: qw.M,
+          files: ww,
+          images: (0, jw.k)((0, Jw.j)(ww.url), (() => jw.c.current)),
+          pack: jw.c,
+          game: hw.c,
+          fetchModel: ww => (0, iw.j)(ww),
           createCanvas: () => document.createElement("canvas"),
           dpr: () => window.devicePixelRatio,
           now: () => performance.now(),
-          requestFrame: KK => requestAnimationFrame(KK),
-          cancelFrame: KK => {
-            cancelAnimationFrame(KK)
+          requestFrame: ww => requestAnimationFrame(ww),
+          cancelFrame: ww => {
+            cancelAnimationFrame(ww)
           },
-          onRenderFailed: Uw,
-          onFatal: (KK, wK) => {
-            console.error(`${kK} the previews stopped: renderer error ${KK} (detail ${wK})`)
+          onRenderFailed: bd,
+          onFatal: (ww, dw) => {
+            console.error(`${Bw} the previews stopped: renderer error ${ww} (detail ${dw})`)
           },
-          onPageCanvas: KK => {
-            ZK.b.watch(KK, fK.E)
+          onPageCanvas: ww => {
+            kw.b.watch(ww, qw.P)
           },
           onDeviceLost: () => {
-            if ((0, fK.E)() === FK.b.webgpu) {
-              const KK = (0, HK.f)((0, WK.J)() ? (0, LK.ob)((0, WK.w)()) : null);
-              ZK.b.lost(FK.b.webgpu, null === KK || void 0 === KK ? void 0 : KK.message, null === KK || void 0 === KK ? void 0 : KK.reason), qK.M.lost(), yK.e.lost((0, WK.J)() ? (0, WK.w)() : null)
+            if ((0, qw.P)() === lw.c.webgpu) {
+              const ww = (0, fw.e)((0, Cw.I)() ? (0, Ew.bb)((0, Cw.w)()) : null);
+              kw.b.lost(lw.c.webgpu, null === ww || void 0 === ww ? void 0 : ww.message, null === ww || void 0 === ww ? void 0 : ww.reason), Nw.E.lost(), Rw.d.lost((0, Cw.I)() ? (0, Cw.w)() : null)
             }
           },
-          onDrew: KK => {
-            qK.M.drew(), ZK.b.drew(), (0, bK.x)(KK)
+          onDrew: ww => {
+            Nw.E.drew(), kw.b.drew(), (0, Tw.q)(ww)
           },
-          frameDue: bK.E,
-          heldLow: bK.B
+          frameDue: Tw.x,
+          heldLow: Tw.t
         }
-      }()), uw
+      }()), nd
     }
-    var qw = iK(420),
-      gw = iK(42625);
-    const Iw = {
+    var Id = xw(460),
+      Nd = xw(42702);
+    const Pd = {
         wave: 0,
         clap: 1,
         point: 2,
@@ -1274,345 +1274,345 @@ export const modules = {
         gunReady: 16,
         gunAimed: 17
       },
-      Lw = "[bloxd-previews]";
+      yd = "[bloxd-previews]";
 
-    function Hw(KK, wK) {
+    function Ed(ww, dw) {
       const {
-        canvas: iK
-      } = wK;
-      iK.style.width = "100%", iK.style.height = "100%", iK.style.display = "block", KK.appendChild(iK)
+        canvas: xw
+      } = dw;
+      xw.style.width = "100%", xw.style.height = "100%", xw.style.display = "block", ww.appendChild(xw)
     }
 
-    function hw(KK) {
-      const wK = KK.getBoundingClientRect();
-      return [wK.width, wK.height]
+    function fd(ww) {
+      const dw = ww.getBoundingClientRect();
+      return [dw.width, dw.height]
     }
-    const Nw = new WeakSet;
+    const Jd = new WeakSet;
 
-    function bw(KK) {
-      const wK = (0, gw.e)(KK),
-        iK = null === wK ? -1 : Dw(wK);
-      return -1 !== iK ? iK : (Nw.has(KK) || (Nw.add(KK), console.warn(`${Lw} an animation the previews' table lacks: the mob idles instead`)), -1)
-    }
-
-    function Cw(KK) {
-      return null === KK ? -1 : Dw(KK)
+    function pd(ww) {
+      const dw = (0, Nd.f)(ww),
+        xw = null === dw ? -1 : Ud(dw);
+      return -1 !== xw ? xw : (Jd.has(ww) || (Jd.add(ww), console.warn(`${yd} an animation the previews' table lacks: the mob idles instead`)), -1)
     }
 
-    function Dw(KK) {
-      var wK;
-      return null !== (wK = Iw[KK]) && void 0 !== wK ? wK : -1
+    function Td(ww) {
+      return null === ww ? -1 : Ud(ww)
     }
-    var Jw = iK(55241),
-      Mw = iK(39863),
-      Ow = iK(45808);
-    const dw = function(KK, wK) {
-        const iK = Ow.COSMETIC_MODEL_KEYS.get(KK);
-        if (void 0 === iK) return console.warn(`[bloxd-previews] scene model ${KK} isn't a Player attachment model`), null;
+
+    function Ud(ww) {
+      var dw;
+      return null !== (dw = Pd[ww]) && void 0 !== dw ? dw : -1
+    }
+    var Ad = xw(55106),
+      jd = xw(39954),
+      hd = xw(45845);
+    const qd = function(ww, dw) {
+        const xw = hd.COSMETIC_MODEL_KEYS.get(ww);
+        if (void 0 === xw) return console.warn(`[bloxd-previews] scene model ${ww} isn't a Player attachment model`), null;
         return {
-          model: iK,
+          model: xw,
           scale: 1,
           offset: [0, 0, 0],
-          yawOffset: wK
+          yawOffset: dw
         }
       }("preview_scene", -.35),
-      fw = {
+      ud = {
         alpha: .61 * Math.PI - .4 - -.35,
         beta: 1.27,
         radius: 44
       },
-      ew = {
+      rd = {
         min: 32,
-        max: fw.radius
+        max: ud.radius
       };
-    class ow {
+    class ld {
       constructor() {
         this.pet = null, this.aura = null, this.companions = {
           pet: null,
           aura: null
         }
       }
-      of(KK, wK) {
-        const iK = void 0 === KK ? null : (0, Mw.g)(KK),
-          pK = void 0 === wK ? null : (0, Mw.e)(wK);
-        return iK === this.pet && pK === this.aura || (this.pet = iK, this.aura = pK, this.companions = {
-          pet: iK && Fw(iK),
-          aura: pK && Zw(pK)
+      of(ww, dw) {
+        const xw = void 0 === ww ? null : (0, jd.i)(ww),
+          sw = void 0 === dw ? null : (0, jd.h)(dw);
+        return xw === this.pet && sw === this.aura || (this.pet = xw, this.aura = sw, this.companions = {
+          pet: xw && kd(xw),
+          aura: sw && Qd(sw)
         }), this.companions
       }
     }
 
-    function Fw(KK) {
-      var wK;
-      const iK = Ow.COSMETIC_MODEL_KEYS.get(KK.model);
-      if (void 0 === iK) return console.warn(`[bloxd-previews] pet model ${KK.model} isn't a Player attachment model`), null;
+    function kd(ww) {
+      var dw;
+      const xw = hd.COSMETIC_MODEL_KEYS.get(ww.model);
+      if (void 0 === xw) return console.warn(`[bloxd-previews] pet model ${ww.model} isn't a Player attachment model`), null;
       const {
-        scale: pK,
-        followOffset: aK,
-        yawOffset: AK,
-        bobAmplitude: XK,
-        bobHz: VK,
-        clips: rK
-      } = KK;
+        scale: sw,
+        followOffset: Kw,
+        yawOffset: ow,
+        bobAmplitude: vw,
+        bobHz: Ow,
+        clips: Ww
+      } = ww;
       return {
-        model: iK,
-        scale: pK,
-        offset: aK,
-        yawOffset: AK,
-        bobAmplitude: XK,
-        bobHz: VK,
-        flyClip: null !== (wK = null === rK || void 0 === rK ? void 0 : rK.fly) && void 0 !== wK ? wK : null
+        model: xw,
+        scale: sw,
+        offset: Kw,
+        yawOffset: ow,
+        bobAmplitude: vw,
+        bobHz: Ow,
+        flyClip: null !== (dw = null === Ww || void 0 === Ww ? void 0 : Ww.fly) && void 0 !== dw ? dw : null
       }
     }
 
-    function Zw(KK) {
+    function Qd(ww) {
       const {
-        opts: wK,
-        half: iK
-      } = (0, Jw.c)(KK);
+        opts: dw,
+        half: xw
+      } = (0, Ad.b)(ww);
       return {
-        opts: JSON.stringify(wK),
-        offset: KK.offset,
-        half: iK
+        opts: JSON.stringify(dw),
+        offset: ww.offset,
+        half: xw
       }
     }
-    var xw = iK(6312),
-      yw = iK(42159);
+    var Rd = xw(6257),
+      zd = xw(42249);
 
-    function zw(KK, wK, iK) {
-      return new Promise((pK => {
-        const aK = setTimeout((() => {
-            AK(), pK(null)
-          }), iK),
-          AK = wK((() => {
-            clearTimeout(aK);
-            const wK = KK();
-            pK(null === wK ? null : function(KK) {
-              if (0 === KK.width || 0 === KK.height) return null;
-              const wK = document.createElement("canvas");
-              wK.width = KK.width, wK.height = KK.height;
-              const iK = wK.getContext("2d");
-              return iK ? (iK.drawImage(KK, 0, 0), wK) : null
-            }(wK))
+    function ed(ww, dw, xw) {
+      return new Promise((sw => {
+        const Kw = setTimeout((() => {
+            ow(), sw(null)
+          }), xw),
+          ow = dw((() => {
+            clearTimeout(Kw);
+            const dw = ww();
+            sw(null === dw ? null : function(ww) {
+              if (0 === ww.width || 0 === ww.height) return null;
+              const dw = document.createElement("canvas");
+              dw.width = ww.width, dw.height = ww.height;
+              const xw = dw.getContext("2d");
+              return xw ? (xw.drawImage(ww, 0, 0), dw) : null
+            }(dw))
           }))
       }))
     }
-    var Sw = iK(6918);
-    const mw = {
+    var Gd = xw(6864);
+    const Fd = {
       aimed: .533 / 1.15 * 1.1,
       ready: .16 / .85 * 1.1
     };
-    class Tw {
-      constructor(KK, wK, iK, pK, aK) {
-        this.onDrawn = aK, this.preview = null, this.closed = !1, this.figure = null, this.emote = null, this.shown = !1, this.order = "", this.span = {
+    class Zd {
+      constructor(ww, dw, xw, sw, Kw) {
+        this.onDrawn = Kw, this.preview = null, this.closed = !1, this.figure = null, this.emote = null, this.shown = !1, this.order = "", this.span = {
           left: 0,
           width: 0
-        }, this.lineup = [0, 0], this.given = null, this.givenEmote = null, this.loaded = !1, KK(iK.width, pK[1], pK).then((KK => {
-          if (this.closed) return void KK.close();
-          Hw(wK, KK);
+        }, this.lineup = [0, 0], this.given = null, this.givenEmote = null, this.loaded = !1, ww(xw.width, sw[1], sw).then((ww => {
+          if (this.closed) return void ww.close();
+          Ed(dw, ww);
           const {
-            style: iK
-          } = KK.canvas;
-          iK.position = "absolute", iK.top = "0", iK.visibility = "hidden", this.preview = KK, this.apply()
-        })).catch((KK => {
-          console.error(`${Lw} couldn't open a lineup figure`, KK)
+            style: xw
+          } = ww.canvas;
+          xw.position = "absolute", xw.top = "0", xw.visibility = "hidden", this.preview = ww, this.apply()
+        })).catch((ww => {
+          console.error(`${yd} couldn't open a lineup figure`, ww)
         }))
       }
-      isDrawn(KK) {
-        return this.loaded && this.given === KK
+      isDrawn(ww) {
+        return this.loaded && this.given === ww
       }
-      update(KK, wK, iK, pK, aK, AK) {
-        this.figure = KK, this.emote = wK, this.shown = iK, this.order = pK, this.span = aK, this.lineup = AK, this.apply()
+      update(ww, dw, xw, sw, Kw, ow) {
+        this.figure = ww, this.emote = dw, this.shown = xw, this.order = sw, this.span = Kw, this.lineup = ow, this.apply()
       }
       close() {
-        var KK;
-        this.closed = !0, null === (KK = this.preview) || void 0 === KK || KK.close(), this.preview = null
+        var ww;
+        this.closed = !0, null === (ww = this.preview) || void 0 === ww || ww.close(), this.preview = null
       }
       apply() {
-        var KK;
+        var ww;
         const {
-          preview: wK,
-          figure: iK,
-          lineup: pK
+          preview: dw,
+          figure: xw,
+          lineup: sw
         } = this;
-        if (null === wK || null === iK) return;
-        this.given !== iK ? (this.given = iK, this.loaded = !1, this.setFigure(wK, iK), wK.untilSettled().then((() => {
-          this.given !== iK || this.closed || wK.isStopped || (this.loaded = !0, this.apply(), this.onDrawn())
-        }))) : this.givenEmote !== this.emote && this.setFigure(wK, iK);
+        if (null === dw || null === xw) return;
+        this.given !== xw ? (this.given = xw, this.loaded = !1, this.setFigure(dw, xw), dw.untilSettled().then((() => {
+          this.given !== xw || this.closed || dw.isStopped || (this.loaded = !0, this.apply(), this.onDrawn())
+        }))) : this.givenEmote !== this.emote && this.setFigure(dw, xw);
         const {
-          left: aK,
-          width: AK
+          left: Kw,
+          width: ow
         } = this.span;
-        wK.resize(AK, pK[1], pK);
+        dw.resize(ow, sw[1], sw);
         const {
-          style: XK
-        } = wK.canvas;
-        XK.top = -(null !== (KK = iK.lift) && void 0 !== KK ? KK : 0) * pK[1] + "px", XK.left = `${aK}px`, XK.width = `${AK}px`, XK.zIndex = this.order, XK.visibility = this.shown && this.loaded ? "visible" : "hidden"
+          style: vw
+        } = dw.canvas;
+        vw.top = -(null !== (ww = xw.lift) && void 0 !== ww ? ww : 0) * sw[1] + "px", vw.left = `${Kw}px`, vw.width = `${ow}px`, vw.zIndex = this.order, vw.visibility = this.shown && this.loaded ? "visible" : "hidden"
       }
-      setFigure(KK, wK) {
-        var iK;
+      setFigure(ww, dw) {
+        var xw;
         this.givenEmote = this.emote;
-        const pK = null === wK.zC ? 0 : null !== (iK = (0, Sw.b)(wK.zC)) && void 0 !== iK ? iK : 0,
-          aK = null === this.emote ? bw(wK.animation) : Cw(this.emote);
-        KK.setFigure(function(KK) {
-          return JSON.stringify(Object.fromEntries(KK.cosmetics))
-        }(wK), pK, aK, wK.size)
+        const sw = null === dw.HJ ? 0 : null !== (xw = (0, Gd.d)(dw.HJ)) && void 0 !== xw ? xw : 0,
+          Kw = null === this.emote ? pd(dw.animation) : Td(this.emote);
+        ww.setFigure(function(ww) {
+          return JSON.stringify(Object.fromEntries(ww.cosmetics))
+        }(dw), sw, Kw, dw.size)
       }
     }
-    class Gw {
-      constructor(KK, wK) {
-        this.open = wK, this.layer = void 0, this.figures = [], this.view = {
+    class Xd {
+      constructor(ww, dw) {
+        this.open = dw, this.layer = void 0, this.figures = [], this.view = {
           figures: [],
           shown: []
-        }, this.drawnView = null, this.size = void 0, this.size = hw(KK), this.layer = document.createElement("div");
+        }, this.drawnView = null, this.size = void 0, this.size = fd(ww), this.layer = document.createElement("div");
         const {
-          style: iK
+          style: xw
         } = this.layer;
-        iK.position = "relative", iK.isolation = "isolate", iK.overflow = "hidden", iK.width = "100%", iK.height = "100%", iK.pointerEvents = "none", KK.appendChild(this.layer)
+        xw.position = "relative", xw.isolation = "isolate", xw.overflow = "hidden", xw.width = "100%", xw.height = "100%", xw.pointerEvents = "none", ww.appendChild(this.layer)
       }
-      show(KK) {
-        this.view = KK, this.place()
+      show(ww) {
+        this.view = ww, this.place()
       }
-      resize(KK, wK) {
-        this.size = [KK, wK], this.place()
+      resize(ww, dw) {
+        this.size = [ww, dw], this.place()
       }
       close() {
-        for (const KK of this.figures) KK.close();
+        for (const ww of this.figures) ww.close();
         this.figures = [], this.layer.remove()
       }
       place() {
         const {
-          figures: KK,
-          shown: wK,
-          emotes: iK
+          figures: ww,
+          shown: dw,
+          emotes: xw
         } = this.view;
-        for (const aK of this.figures.splice(KK.length)) aK.close();
+        for (const Kw of this.figures.splice(ww.length)) Kw.close();
         const {
-          size: pK
+          size: sw
         } = this;
-        KK.forEach(((aK, AK) => {
-          var XK, VK;
-          const rK = function(KK, wK, iK, pK) {
-            let [aK, AK] = pK;
-            const XK = (KK + .5) * aK / wK,
-              VK = Math.min(Math.max(aK / wK, 2 * iK * AK), 2 * Math.max(XK, aK - XK));
+        ww.forEach(((Kw, ow) => {
+          var vw, Ow;
+          const Ww = function(ww, dw, xw, sw) {
+            let [Kw, ow] = sw;
+            const vw = (ww + .5) * Kw / dw,
+              Ow = Math.min(Math.max(Kw / dw, 2 * xw * ow), 2 * Math.max(vw, Kw - vw));
             return {
-              left: XK - VK / 2,
-              width: VK
+              left: vw - Ow / 2,
+              width: Ow
             }
-          }(AK, KK.length, function(KK) {
+          }(ow, ww.length, function(ww) {
             let {
-              animation: wK,
-              size: iK
-            } = KK;
+              animation: dw,
+              size: xw
+            } = ww;
             const {
-              aimed: pK,
-              ready: aK
-            } = mw;
-            return (bw(wK) === Iw.gunAimed ? pK : aK) * iK
-          }(aK), pK);
-          this.figures[AK] ??= new Tw(this.open, this.layer, rK, pK, (() => {
+              aimed: sw,
+              ready: Kw
+            } = Fd;
+            return (pd(dw) === Pd.gunAimed ? sw : Kw) * xw
+          }(Kw), sw);
+          this.figures[ow] ??= new Zd(this.open, this.layer, Ww, sw, (() => {
             this.checkDrawn()
-          })), this.figures[AK].update(aK, null !== (XK = null === iK || void 0 === iK ? void 0 : iK[AK]) && void 0 !== XK ? XK : null, null !== (VK = wK[AK]) && void 0 !== VK && VK, function(KK, wK) {
-            return String(Math.round(1e3 * KK) + wK)
-          }(aK.size, AK), rK, pK)
+          })), this.figures[ow].update(Kw, null !== (vw = null === xw || void 0 === xw ? void 0 : xw[ow]) && void 0 !== vw ? vw : null, null !== (Ow = dw[ow]) && void 0 !== Ow && Ow, function(ww, dw) {
+            return String(Math.round(1e3 * ww) + dw)
+          }(Kw.size, ow), Ww, sw)
         })), this.checkDrawn()
       }
       checkDrawn() {
         const {
-          view: KK
+          view: ww
         } = this;
-        var wK;
-        KK.figures.every(((wK, iK) => !KK.shown[iK] || this.figures[iK].isDrawn(wK))) && this.drawnView !== KK && (this.drawnView = KK, null === (wK = KK.onDrawn) || void 0 === wK || wK.call(KK))
+        var dw;
+        ww.figures.every(((dw, xw) => !ww.shown[xw] || this.figures[xw].isDrawn(dw))) && this.drawnView !== ww && (this.drawnView = ww, null === (dw = ww.onDrawn) || void 0 === dw || dw.call(ww))
       }
     }
-    const Ew = new Uint32Array(5);
+    const Bd = new Uint32Array(5);
 
-    function kw(KK) {
-      return qw.j.indexOf(KK)
+    function Ld(ww) {
+      return Id.i.indexOf(ww)
     }
-    class lw {
-      constructor(KK, wK) {
-        this.preview = KK, this.showView = wK
+    class gd {
+      constructor(ww, dw) {
+        this.preview = ww, this.showView = dw
       }
-      show(KK) {
-        this.showView(this.preview, KK)
+      show(ww) {
+        this.showView(this.preview, ww)
       }
-      resize(KK, wK) {
-        this.preview.resize(KK, wK)
+      resize(ww, dw) {
+        this.preview.resize(ww, dw)
       }
       close() {
         this.preview.close()
       }
     }
-    class nw {
-      constructor(KK) {
-        this.preview = KK, this.ready = void 0, this.dev = void 0, this.built = !1, this.cosmetics = {}, this.emote = null, this.armour = Ew, this.tunings = new ow, this.companions = null, this.nametag = null, this.stopRasteringNametag = null, this.detachControls = void 0, this.zoom = null, this.sceneShown = !1, this.detachControls = (0, xw.i)(KK, (() => {
-          var KK;
-          return this.sceneShown ? ew : null !== (KK = this.zoom) && void 0 !== KK ? KK : xw.h
+    class wx {
+      constructor(ww) {
+        this.preview = ww, this.ready = void 0, this.dev = void 0, this.built = !1, this.cosmetics = {}, this.emote = null, this.armour = Bd, this.tunings = new ld, this.companions = null, this.nametag = null, this.stopRasteringNametag = null, this.detachControls = void 0, this.zoom = null, this.sceneShown = !1, this.detachControls = (0, Rd.f)(ww, (() => {
+          var ww;
+          return this.sceneShown ? rd : null !== (ww = this.zoom) && void 0 !== ww ? ww : Rd.c
         }), (() => this.sceneShown)), this.dev = {
-          canvas: () => KK.canvas,
-          captureFrame: wK => zw((() => KK.isClosed ? null : KK.canvas), bK.c, wK),
+          canvas: () => ww.canvas,
+          captureFrame: dw => ed((() => ww.isClosed ? null : ww.canvas), Tw.d, dw),
           isolateHead: () => {
-            console.warn(`${Lw} isolateHead: noa's character preview only`)
+            console.warn(`${yd} isolateHead: noa's character preview only`)
           },
           isolatePet: () => {
-            console.warn(`${Lw} isolatePet: noa's character preview only`)
+            console.warn(`${yd} isolatePet: noa's character preview only`)
           },
           fitOutfit: () => {
-            console.warn(`${Lw} fitOutfit: noa's character preview only`)
+            console.warn(`${yd} fitOutfit: noa's character preview only`)
           },
-          drawAt: wK => {
-            KK.drawAt(wK)
+          drawAt: dw => {
+            ww.drawAt(dw)
           }
-        }, this.apply(), this.ready = KK.untilSettled().then((() => {
-          if (KK.isStopped) throw new Error(`${Lw} the previews stopped before the character drew: ${KK.whyStopped}`);
+        }, this.apply(), this.ready = ww.untilSettled().then((() => {
+          if (ww.isStopped) throw new Error(`${yd} the previews stopped before the character drew: ${ww.whyStopped}`);
           this.built = !0
         }))
       }
       isReady() {
         return this.built && !this.preview.isClosed
       }
-      setCosmetic(KK, wK) {
-        this.cosmetics[KK] = wK, this.apply()
+      setCosmetic(ww, dw) {
+        this.cosmetics[ww] = dw, this.apply()
       }
-      setArmour(KK) {
-        KK.length === this.armour.length && KK.every(((KK, wK) => KK === this.armour[wK])) || (this.armour = KK, this.apply())
+      setArmour(ww) {
+        ww.length === this.armour.length && ww.every(((ww, dw) => ww === this.armour[dw])) || (this.armour = ww, this.apply())
       }
-      showScene(KK) {
-        if (KK !== this.sceneShown && (this.sceneShown = KK, this.preview.setScene(KK ? dw : null), KK)) {
+      showScene(ww) {
+        if (ww !== this.sceneShown && (this.sceneShown = ww, this.preview.setScene(ww ? qd : null), ww)) {
           const {
-            alpha: KK,
-            beta: wK,
-            radius: iK
-          } = fw;
+            alpha: ww,
+            beta: dw,
+            radius: xw
+          } = ud;
           this.preview.setOrbit({
-            alpha: KK,
-            beta: wK,
-            radius: iK
+            alpha: ww,
+            beta: dw,
+            radius: xw
           })
         }
       }
-      setParked(KK) {
-        this.preview.setParked(KK)
+      setParked(ww) {
+        this.preview.setParked(ww)
       }
-      setStill(KK) {
-        this.preview.setStill(KK)
+      setStill(ww) {
+        this.preview.setStill(ww)
       }
-      setNametag(KK) {
-        var wK;
-        if (this.nametag = KK, null === (wK = this.stopRasteringNametag) || void 0 === wK || wK.call(this), this.stopRasteringNametag = null, null === KK || void 0 === KK || !KK.name) return void this.preview.setNametag("", "null", "null");
-        const iK = () => {
-          this.preview.setNametag(KK.name, JSON.stringify(KK.nameColour), JSON.stringify(KK.ranks))
+      setNametag(ww) {
+        var dw;
+        if (this.nametag = ww, null === (dw = this.stopRasteringNametag) || void 0 === dw || dw.call(this), this.stopRasteringNametag = null, null === ww || void 0 === ww || !ww.name) return void this.preview.setNametag("", "null", "null");
+        const xw = () => {
+          this.preview.setNametag(ww.name, JSON.stringify(ww.nameColour), JSON.stringify(ww.ranks))
         };
-        yw.m.untilLoadedFor(KK.name).then((() => {
-          this.nametag !== KK || this.preview.isClosed || (iK(), this.stopRasteringNametag = (0, yw.j)(iK))
+        zd.j.untilLoadedFor(ww.name).then((() => {
+          this.nametag !== ww || this.preview.isClosed || (xw(), this.stopRasteringNametag = (0, zd.g)(xw))
         }))
       }
-      playEmote(KK) {
-        null === KK || KK !== this.emote ? (this.emote = KK, this.apply()) : this.preview.replay()
+      playEmote(ww) {
+        null === ww || ww !== this.emote ? (this.emote = ww, this.apply()) : this.preview.replay()
       }
-      untilDrawn(KK) {
+      untilDrawn(ww) {
         return this.preview.untilSettled()
       }
       untilShown() {
@@ -1627,95 +1627,95 @@ export const modules = {
       cantDraw() {
         return this.preview.cantDraw
       }
-      setOrbit(KK) {
+      setOrbit(ww) {
         let {
-          yaw: wK,
-          pitch: iK,
-          radius: pK
-        } = KK;
-        const aK = this.preview.orbit;
-        null !== aK && this.preview.setOrbit({
-          alpha: wK,
-          beta: iK,
-          radius: null !== pK && void 0 !== pK ? pK : aK.radius
+          yaw: dw,
+          pitch: xw,
+          radius: sw
+        } = ww;
+        const Kw = this.preview.orbit;
+        null !== Kw && this.preview.setOrbit({
+          alpha: dw,
+          beta: xw,
+          radius: null !== sw && void 0 !== sw ? sw : Kw.radius
         })
       }
       resetCamera() {
         this.zoom = null
       }
-      setZoom(KK) {
-        this.zoom = KK;
-        const wK = this.preview.orbit;
-        null !== KK && null !== wK && this.preview.setOrbit({
-          ...wK,
-          radius: KK.radius
+      setZoom(ww) {
+        this.zoom = ww;
+        const dw = this.preview.orbit;
+        null !== ww && null !== dw && this.preview.setOrbit({
+          ...dw,
+          radius: ww.radius
         })
       }
-      resize(KK, wK, iK) {
-        this.preview.resize(KK, wK, void 0, iK)
+      resize(ww, dw, xw) {
+        this.preview.resize(ww, dw, void 0, xw)
       }
       close() {
-        var KK;
-        null === (KK = this.stopRasteringNametag) || void 0 === KK || KK.call(this), this.detachControls(), this.preview.close()
+        var ww;
+        null === (ww = this.stopRasteringNametag) || void 0 === ww || ww.call(this), this.detachControls(), this.preview.close()
       }
       apply() {
-        this.preview.setPlayer(JSON.stringify(this.cosmetics), this.armour, Cw(this.emote));
-        const KK = this.tunings.of(this.cosmetics.pet, this.cosmetics.aura);
-        KK !== this.companions && (this.companions = KK, this.preview.setCompanions(KK))
+        this.preview.setPlayer(JSON.stringify(this.cosmetics), this.armour, Td(this.emote));
+        const ww = this.tunings.of(this.cosmetics.pet, this.cosmetics.aura);
+        ww !== this.companions && (this.companions = ww, this.preview.setCompanions(ww))
       }
     }
 
-    function Bw(KK, wK) {
+    function dx(ww, dw) {
       let {
-        mobType: iK,
-        variation: pK,
-        animation: aK
-      } = wK;
-      KK.setMob(kw(iK), null !== pK && void 0 !== pK ? pK : "", 1, bw(aK))
+        mobType: xw,
+        variation: sw,
+        animation: Kw
+      } = dw;
+      ww.setMob(Ld(xw), null !== sw && void 0 !== sw ? sw : "", 1, pd(Kw))
     }
 
-    function Ki(KK, wK) {
+    function xx(ww, dw) {
       let {
-        mobType: iK,
-        variation: pK,
-        metaInfo: aK,
-        tamed: AK
-      } = wK;
-      KK.setPet(kw(iK), pK, aK, AK)
+        mobType: xw,
+        variation: sw,
+        metaInfo: Kw,
+        tamed: ow
+      } = dw;
+      ww.setPet(Ld(xw), sw, Kw, ow)
     }
-    const wi = {
-      player: Kw,
-      store: ww,
-      showcase: iw
+    const sx = {
+      player: dd,
+      store: xd,
+      showcase: sd
     };
-    class ii {
-      constructor(KK) {
-        this.page = KK, this.client = "wasm"
+    class Kx {
+      constructor(ww) {
+        this.page = ww, this.client = "wasm"
       }
-      async openMob(KK) {
-        return new lw(await this.open(KK, BK), Bw)
+      async openMob(ww) {
+        return new gd(await this.open(ww, wd), dx)
       }
-      async openPet(KK) {
-        return new lw(await this.open(KK, BK), Ki)
+      async openPet(ww) {
+        return new gd(await this.open(ww, wd), xx)
       }
-      openMobLineup(KK) {
-        return new Gw(KK, ((KK, wK, iK) => this.page.openPreview(BK, KK, wK, iK)))
+      openMobLineup(ww) {
+        return new Xd(ww, ((ww, dw, xw) => this.page.openPreview(wd, ww, dw, xw)))
       }
-      async openCharacter(KK, wK) {
-        return new nw(await this.open(KK, wi[wK]))
+      async openCharacter(ww, dw) {
+        return new wx(await this.open(ww, sx[dw]))
       }
-      async open(KK, wK) {
-        const [iK, pK] = hw(KK), aK = await this.page.openPreview(wK, iK, pK);
-        return Hw(KK, aK), aK
+      async open(ww, dw) {
+        const [xw, sw] = fd(ww), Kw = await this.page.openPreview(dw, xw, sw);
+        return Ed(ww, Kw), Kw
       }
     }
   },
-  55231: (KK, wK, iK) => {
-    KK.exports = iK.p + "static/media/builtInAnimations.anim.0cd473c5d1ff60dcd3fd.gz"
+  55095: (ww, dw, xw) => {
+    ww.exports = xw.p + "static/media/builtInAnimations.anim.0cd473c5d1ff60dcd3fd.gz"
   },
-  55233: (KK, wK, iK) => {
-    KK.exports = iK.p + "static/media/previewAnimations.dat.15a718fb487b3f25a295.gz"
+  55099: (ww, dw, xw) => {
+    ww.exports = xw.p + "static/media/previewAnimations.dat.15a718fb487b3f25a295.gz"
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

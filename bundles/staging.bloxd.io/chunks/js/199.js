@@ -1,52 +1,52 @@
 export const id = 199;
 export const ids = [199, 206];
 export const modules = {
-  45053: (KK, wK, iK) => {
-    iK.r(wK), iK.d(wK, {
-      ShaderPackCategory: () => Uw
+  45111: (ww, dw, xw) => {
+    xw.r(dw), xw.d(dw, {
+      ShaderPackCategory: () => bd
     });
-    var pK = iK(59),
-      aK = iK(1974),
-      AK = iK(1496),
-      XK = iK(96),
-      VK = iK(11204),
-      rK = iK(970),
-      QK = iK(6465),
-      WK = iK(11236),
-      UK = iK(11225),
-      vK = iK(11239),
-      sK = iK(11228),
-      jK = iK(6438),
-      tK = iK(6471),
-      RK = iK(8014),
-      cK = iK(11245),
-      PK = iK(11264),
-      uK = iK(5819),
-      YK = iK(8867),
-      qK = iK(6456),
-      gK = iK(6479);
-    const IK = ["none", ...sK.SHADER_PACK_PRESETS, "custom"];
+    var sw = xw(66),
+      Kw = xw(2053),
+      ow = xw(1567),
+      vw = xw(106),
+      Ow = xw(10986),
+      Ww = xw(1061),
+      Sw = xw(6407),
+      Cw = xw(11021),
+      Hw = xw(11009),
+      bw = xw(11024),
+      mw = xw(11018),
+      Dw = xw(6384),
+      Yw = xw(6419),
+      tw = xw(7937),
+      Mw = xw(11026),
+      nw = xw(11044),
+      Vw = xw(5756),
+      Iw = xw(8739),
+      Nw = xw(6402),
+      Pw = xw(6421);
+    const yw = ["none", ...mw.SHADER_PACK_PRESETS, "custom"];
 
-    function LK(KK, wK) {
-      return null === KK && wK ? "low" : function(KK) {
-        return null === KK ? "none" : (0, sK.isShaderPackPreset)(KK.preset) ? KK.preset : "custom"
-      }(KK)
+    function Ew(ww, dw) {
+      return null === ww && dw ? "low" : function(ww) {
+        return null === ww ? "none" : (0, mw.isShaderPackPreset)(ww.preset) ? ww.preset : "custom"
+      }(ww)
     }
 
-    function HK(KK, wK, iK) {
-      return "low" === KK && gK.c && (iK || null !== wK && (0, gK.i)(wK))
+    function fw(ww, dw, xw) {
+      return "low" === ww && Pw.d && (xw || null !== dw && (0, Pw.k)(dw))
     }
 
-    function hK(KK, wK) {
-      return KK ? "checking" : !1 === wK ? "noWebGpu" : "unchecked"
+    function Jw(ww, dw) {
+      return ww ? "checking" : !1 === dw ? "noWebGpu" : "unchecked"
     }
 
-    function NK(KK, wK) {
-      const iK = (0, WK.storedPackOutcome)(KK, wK);
-      return "none" !== iK.kind || "noCompiler" === iK.reason || "presetOff" === iK.reason && null !== KK && null !== wK && (0, WK.shaderPackNeedsCheck)(KK, wK)
+    function pw(ww, dw) {
+      const xw = (0, Cw.storedPackOutcome)(ww, dw);
+      return "none" !== xw.kind || "noCompiler" === xw.reason || "presetOff" === xw.reason && null !== ww && null !== dw && (0, Cw.shaderPackNeedsCheck)(ww, dw)
     }
-    var bK = iK(1368);
-    const CK = {
+    var Tw = xw(1446);
+    const Uw = {
       none: {
         title: "shaderPack:choiceNone",
         subtitle: "shaderPack:noneSubtitle"
@@ -69,132 +69,132 @@ export const modules = {
       }
     };
 
-    function DK(KK) {
+    function iw(ww) {
       let {
-        value: wK,
-        onChange: iK,
-        busy: pK,
-        presetsDisabled: aK,
-        lowOffered: AK = !1,
-        onlyNone: XK,
-        ownPackName: VK,
-        t: rK
-      } = KK;
-      const QK = IK.map((KK => {
-        const wK = CK[KK];
+        value: dw,
+        onChange: xw,
+        busy: sw,
+        presetsDisabled: Kw,
+        lowOffered: ow = !1,
+        onlyNone: vw,
+        ownPackName: Ow,
+        t: Ww
+      } = ww;
+      const Sw = yw.map((ww => {
+        const dw = Uw[ww];
         return {
-          value: KK,
-          label: (0, bK.jsxs)(bK.Fragment, {
-            children: [(0, bK.jsx)("span", {
+          value: ww,
+          label: (0, Tw.jsxs)(Tw.Fragment, {
+            children: [(0, Tw.jsx)("span", {
               className: "ShaderPackChoiceTitle",
-              children: rK(wK.title)
-            }), (0, bK.jsx)("span", {
+              children: Ww(dw.title)
+            }), (0, Tw.jsx)("span", {
               className: "ShaderPackChoiceSubtitle",
-              children: "custom" === KK && null !== VK ? (0, YK.f)(rK, "shaderPack:customSubtitlePack", {
-                name: VK
-              }) : rK(wK.subtitle)
+              children: "custom" === ww && null !== Ow ? (0, Iw.i)(Ww, "shaderPack:customSubtitlePack", {
+                name: Ow
+              }) : Ww(dw.subtitle)
             })]
           }),
-          disabled: pK || XK && "none" !== KK || (0, sK.isShaderPackPreset)(KK) && aK && !("low" === KK && AK)
+          disabled: sw || vw && "none" !== ww || (0, mw.isShaderPackPreset)(ww) && Kw && !("low" === ww && ow)
         }
       }));
-      return (0, bK.jsx)(uK.e, {
+      return (0, Tw.jsx)(Vw.b, {
         className: "ShaderPackChoices",
-        options: QK,
-        value: wK,
-        onChange: iK,
-        ariaLabel: rK("settingsMenu:shaderPack")
+        options: Sw,
+        value: dw,
+        onChange: xw,
+        ariaLabel: Ww("settingsMenu:shaderPack")
       })
     }
-    var JK = iK(11197),
-      MK = iK(2037),
-      OK = iK(2029),
-      dK = iK(26),
-      fK = iK(2742),
-      eK = iK(2190),
-      oK = iK(1342),
-      FK = iK(1353),
-      ZK = iK(102),
-      xK = iK(11036);
+    var aw = xw(10972),
+      Aw = xw(2138),
+      jw = xw(2125),
+      hw = xw(14),
+      qw = xw(2826),
+      uw = xw(2303),
+      rw = xw(1417),
+      lw = xw(1428),
+      kw = xw(113),
+      Qw = xw(10837);
 
-    function yK() {
+    function Rw() {
       const {
-        gameState: KK
-      } = (0, dK.t)(["gameState"]);
-      return "landingPage" === KK || "studio" === KK ? "inPlace" : XK.featureFlags.isOwnTopLevelSite ? "newTab" : "leaveGame"
+        gameState: ww
+      } = (0, hw.o)(["gameState"]);
+      return "landingPage" === ww || "studio" === ww ? "inPlace" : vw.featureFlags.isOwnTopLevelSite ? "newTab" : "leaveGame"
     }
 
-    function zK() {
+    function zw() {
       const {
-        pathname: KK,
-        search: wK
-      } = (0, MK.r)();
+        pathname: ww,
+        search: dw
+      } = (0, Aw.s)();
       return function() {
         let {
-          returnPath: iK = `${KK}${wK}`,
-          leavesGame: pK = !1
+          returnPath: xw = `${ww}${dw}`,
+          leavesGame: sw = !1
         } = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        (0, RK.e)(iK, !pK && (0, FK.l)(oK.h.stack())), (0, eK.g)()
+        (0, tw.d)(xw, !sw && (0, lw.s)(rw.f.stack())), (0, uw.i)()
       }
     }
 
-    function SK(KK) {
-      const wK = zK(),
-        iK = (0, OK.useNavigatePreserveSearch)(),
-        aK = (0, pK.useRef)(!1);
-      return pK => {
-        if ("newTab" !== KK) return "inPlace" === KK ? (wK(), void iK(pK)) : void(aK.current || (aK.current = !0, async function() {
-          const KK = "shaderPackListing:leaveGameToBrowse";
-          return fK.gameBridge.latest("connectedGame").replay ? (0, xK.b)(KK) : (0, xK.e)(KK)
-        }().then((KK => {
-          KK && (wK({
+    function ew(ww) {
+      const dw = zw(),
+        xw = (0, jw.useNavigatePreserveSearch)(),
+        Kw = (0, sw.useRef)(!1);
+      return sw => {
+        if ("newTab" !== ww) return "inPlace" === ww ? (dw(), void xw(sw)) : void(Kw.current || (Kw.current = !0, async function() {
+          const ww = "shaderPackListing:leaveGameToBrowse";
+          return qw.gameBridge.latest("connectedGame").replay ? (0, Qw.d)(ww) : (0, Qw.e)(ww)
+        }().then((ww => {
+          ww && (dw({
             returnPath: "/",
             leavesGame: !0
-          }), iK(pK))
+          }), xw(sw))
         })).finally((() => {
-          aK.current = !1
+          Kw.current = !1
         }))));
-        window.open(ZK.currentUrl.mergeSearchParamsInto(pK), "_blank", "noopener")
+        window.open(kw.currentUrl.mergeSearchParamsInto(sw), "_blank", "noopener")
       }
     }
 
-    function mK(KK) {
+    function Gw(ww) {
       let {
-        to: wK,
-        className: iK,
-        children: pK
-      } = KK;
-      const aK = yK(),
-        AK = zK(),
-        XK = SK(aK);
-      return "leaveGame" === aK ? (0, bK.jsx)("a", {
-        className: iK,
+        to: dw,
+        className: xw,
+        children: sw
+      } = ww;
+      const Kw = Rw(),
+        ow = zw(),
+        vw = ew(Kw);
+      return "leaveGame" === Kw ? (0, Tw.jsx)("a", {
+        className: xw,
         role: "link",
         tabIndex: 0,
         "data-pad-focusable": !0,
         onClick: () => {
-          XK(wK)
+          vw(dw)
         },
-        onKeyDown: KK => {
-          "Enter" === KK.key && KK.target === KK.currentTarget && (KK.preventDefault(), XK(wK))
+        onKeyDown: ww => {
+          "Enter" === ww.key && ww.target === ww.currentTarget && (ww.preventDefault(), vw(dw))
         },
-        children: pK
-      }) : (0, bK.jsx)(OK.LinkPreserveSearch, {
-        to: wK,
-        className: iK,
-        target: "newTab" === aK ? "_blank" : void 0,
+        children: sw
+      }) : (0, Tw.jsx)(jw.LinkPreserveSearch, {
+        to: dw,
+        className: xw,
+        target: "newTab" === Kw ? "_blank" : void 0,
         onClick: () => {
-          "inPlace" === aK && AK()
+          "inPlace" === Kw && ow()
         },
-        children: pK
+        children: sw
       })
     }
-    var TK = iK(1340),
-      GK = iK.n(TK),
-      EK = iK(8871),
-      kK = iK(1884),
-      lK = iK(11192);
-    const nK = {
+    var Fw = xw(1412),
+      Zw = xw.n(Fw),
+      Xw = xw(8742),
+      Bw = xw(1943),
+      Lw = xw(10964);
+    const gw = {
         ready: "shaderPack:statusReady",
         readyAfterReload: "shaderPack:statusReadyAfterReload",
         noWebGpu: "shaderPack:statusNoWebGpu",
@@ -206,148 +206,148 @@ export const modules = {
         unchecked: "shaderPack:statusUnchecked",
         noCompiler: "shaderPack:statusNoCompiler"
       },
-      BK = {
+      wd = {
         failed: "shaderPack:statusFailedPreset",
         failedRecheck: "shaderPack:statusFailedRecheckPreset",
         unchecked: "shaderPack:statusUncheckedPreset",
         noWebGpu: "shaderPack:statusOffNoWebGpu"
       };
 
-    function Kw(KK, wK, iK) {
-      const pK = void 0 !== wK.preset ? BK[KK] : void 0;
-      return void 0 !== pK ? pK : "failed" === KK && iK ? "shaderPack:notThisBrowser" : "failedRecheck" === KK && wK.listing ? "shaderPack:statusFailedRecheckListed" : nK[KK]
+    function dd(ww, dw, xw) {
+      const sw = void 0 !== dw.preset ? wd[ww] : void 0;
+      return void 0 !== sw ? sw : "failed" === ww && xw ? "shaderPack:notThisBrowser" : "failedRecheck" === ww && dw.listing ? "shaderPack:statusFailedRecheckListed" : gw[ww]
     }
 
-    function ww(KK) {
-      var wK, iK;
+    function xd(ww) {
+      var dw, xw;
       let {
-        stored: pK,
-        checking: aK,
-        webGpuUsable: AK,
-        changePending: XK,
-        compiler: VK,
-        t: rK
-      } = KK;
-      const QK = function(KK, wK, iK, pK, aK) {
-          const AK = (0, WK.storedPackOutcome)(KK, aK);
-          return "none" === AK.kind ? "noCompiler" === AK.reason ? wK ? "checking" : "noCompiler" : "presetOff" === AK.reason ? (0, WK.shaderPackNeedsCheck)(KK, aK) ? hK(wK, iK) : "failedRecheck" : "otherApiVersion" === AK.reason ? "wrongApiVersion" : "failed" : (0, qK.v)() ? "harnessBuild" : "blocked" === AK.kind ? (0, WK.shaderPackNeedsCheck)(KK, aK) ? hK(wK, iK) : "failedRecheck" : !1 !== iK || gK.c && (0, gK.i)(KK) ? pK ? "readyAfterReload" : "ready" : "offNoWebGpu"
-        }(pK, aK, AK, XK, VK),
-        vK = "failed" === QK || "failedRecheck" === QK,
-        sK = vK || "wrongApiVersion" === QK || "noCompiler" === QK,
-        jK = "ready" === QK || "readyAfterReload" === QK,
-        tK = jK ? pK.validation.offInStrict : [],
-        RK = vK ? (0, UK.e)(pK.validation) : null,
-        cK = null !== (wK = null === RK || void 0 === RK ? void 0 : RK.warnings) && void 0 !== wK ? wK : jK && null !== (iK = pK.validation.warnings) && void 0 !== iK ? iK : [];
-      return (0, bK.jsxs)(bK.Fragment, {
-        children: [(0, bK.jsxs)("div", {
-          className: GK()("ShaderPackStatus", {
-            Ready: "ready" === QK,
-            Failed: sK
+        stored: sw,
+        checking: Kw,
+        webGpuUsable: ow,
+        changePending: vw,
+        compiler: Ow,
+        t: Ww
+      } = ww;
+      const Sw = function(ww, dw, xw, sw, Kw) {
+          const ow = (0, Cw.storedPackOutcome)(ww, Kw);
+          return "none" === ow.kind ? "noCompiler" === ow.reason ? dw ? "checking" : "noCompiler" : "presetOff" === ow.reason ? (0, Cw.shaderPackNeedsCheck)(ww, Kw) ? Jw(dw, xw) : "failedRecheck" : "otherApiVersion" === ow.reason ? "wrongApiVersion" : "failed" : (0, Nw.u)() ? "harnessBuild" : "blocked" === ow.kind ? (0, Cw.shaderPackNeedsCheck)(ww, Kw) ? Jw(dw, xw) : "failedRecheck" : !1 !== xw || Pw.d && (0, Pw.k)(ww) ? sw ? "readyAfterReload" : "ready" : "offNoWebGpu"
+        }(sw, Kw, ow, vw, Ow),
+        bw = "failed" === Sw || "failedRecheck" === Sw,
+        mw = bw || "wrongApiVersion" === Sw || "noCompiler" === Sw,
+        Dw = "ready" === Sw || "readyAfterReload" === Sw,
+        Yw = Dw ? sw.validation.offInStrict : [],
+        tw = bw ? (0, Hw.c)(sw.validation) : null,
+        Mw = null !== (dw = null === tw || void 0 === tw ? void 0 : tw.warnings) && void 0 !== dw ? dw : Dw && null !== (xw = sw.validation.warnings) && void 0 !== xw ? xw : [];
+      return (0, Tw.jsxs)(Tw.Fragment, {
+        children: [(0, Tw.jsxs)("div", {
+          className: Zw()("ShaderPackStatus", {
+            Ready: "ready" === Sw,
+            Failed: mw
           }),
-          children: ["ready" === QK && (0, bK.jsx)(kK.b, {
+          children: ["ready" === Sw && (0, Tw.jsx)(Bw.b, {
             name: "circle-check"
-          }), sK && (0, bK.jsx)(kK.b, {
+          }), mw && (0, Tw.jsx)(Bw.b, {
             name: "triangle-exclamation"
-          }), "harnessBuild" === QK ? (0, qK.e)() : rK(Kw(QK, pK, !0 === (null === RK || void 0 === RK ? void 0 : RK.forWarnings)), {
-            packVersion: String(pK.manifest.apiVersion),
-            version: String(EK.d)
+          }), "harnessBuild" === Sw ? (0, Nw.g)() : Ww(dd(Sw, sw, !0 === (null === tw || void 0 === tw ? void 0 : tw.forWarnings)), {
+            packVersion: String(sw.manifest.apiVersion),
+            version: String(Xw.e)
           })]
-        }), RK && (0, bK.jsx)(lK.c, {
-          diagnostics: RK.errors,
-          more: pK.validation.moreErrors,
-          t: rK
-        }), (0, bK.jsx)(lK.d, {
+        }), tw && (0, Tw.jsx)(Lw.c, {
+          diagnostics: tw.errors,
+          more: sw.validation.moreErrors,
+          t: Ww
+        }), (0, Tw.jsx)(Lw.g, {
           className: "ShaderPackStatus OffInStrict",
           label: "shaderPack:offInStrict",
-          diagnostics: tK,
-          t: rK
-        }), (0, bK.jsx)(lK.d, {
+          diagnostics: Yw,
+          t: Ww
+        }), (0, Tw.jsx)(Lw.g, {
           className: "ShaderPackStatus NotEveryBrowser",
           label: "shaderPack:notEveryBrowser",
-          diagnostics: cK,
-          t: rK
+          diagnostics: Mw,
+          t: Ww
         })]
       })
     }
 
-    function iw(KK) {
+    function sd(ww) {
       let {
-        webGpuUsable: wK,
-        changePending: iK,
-        t: pK
-      } = KK;
-      const aK = function(KK) {
-        let wK = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        return !1 !== KK || gK.c ? wK ? "readyAfterReload" : "ready" : "offNoWebGpu"
-      }(wK, iK);
-      return (0, bK.jsxs)("div", {
-        className: GK()("ShaderPackStatus", {
-          Ready: "ready" === aK
+        webGpuUsable: dw,
+        changePending: xw,
+        t: sw
+      } = ww;
+      const Kw = function(ww) {
+        let dw = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        return !1 !== ww || Pw.d ? dw ? "readyAfterReload" : "ready" : "offNoWebGpu"
+      }(dw, xw);
+      return (0, Tw.jsxs)("div", {
+        className: Zw()("ShaderPackStatus", {
+          Ready: "ready" === Kw
         }),
-        children: ["ready" === aK && (0, bK.jsx)(kK.b, {
+        children: ["ready" === Kw && (0, Tw.jsx)(Bw.b, {
           name: "circle-check"
-        }), pK(nK[aK])]
+        }), sw(gw[Kw])]
       })
     }
-    var pw = iK(2004),
-      aw = iK(1051),
-      Aw = iK(11154);
+    var Kd = xw(2073),
+      od = xw(1126),
+      vd = xw(10930);
 
-    function Xw(KK) {
+    function Od(ww) {
       let {
-        pack: wK,
-        keptAside: iK,
-        removeDisabled: pK,
-        QJ: AK,
-        paused: XK,
-        t: VK,
-        ...rK
-      } = KK;
+        pack: dw,
+        keptAside: xw,
+        removeDisabled: sw,
+        eT: ow,
+        paused: vw,
+        t: Ow,
+        ...Ww
+      } = ww;
       const {
-        name: QK,
-        author: WK,
-        description: UK
-      } = wK.manifest;
-      return (0, bK.jsxs)("div", {
-        className: GK()("SettingBox ShaderPackSummary", {
-          KeptAside: iK
+        name: Sw,
+        author: Cw,
+        description: Hw
+      } = dw.manifest;
+      return (0, Tw.jsxs)("div", {
+        className: Zw()("SettingBox ShaderPackSummary", {
+          KeptAside: xw
         }),
-        children: [(0, bK.jsxs)("div", {
+        children: [(0, Tw.jsxs)("div", {
           className: "ShaderPackSummaryHeader",
-          children: [(0, bK.jsxs)("div", {
-            children: [(0, bK.jsx)("div", {
+          children: [(0, Tw.jsxs)("div", {
+            children: [(0, Tw.jsx)("div", {
               className: "ShaderPackName",
-              children: QK
-            }), WK && (0, bK.jsx)("div", {
+              children: Sw
+            }), Cw && (0, Tw.jsx)("div", {
               className: "ShaderPackAuthor",
-              children: (0, YK.f)(VK, "shaderPack:byAuthor", {
-                author: WK
+              children: (0, Iw.i)(Ow, "shaderPack:byAuthor", {
+                author: Cw
               })
-            }), UK && (0, bK.jsx)("div", {
+            }), Hw && (0, Tw.jsx)("div", {
               className: "ShaderPackDescription",
-              children: UK
-            }), wK.listing && (0, bK.jsx)("div", {
+              children: Hw
+            }), dw.listing && (0, Tw.jsx)("div", {
               className: "ShaderPackAuthor",
-              children: (0, bK.jsx)(mK, {
-                to: (0, Aw.W)(wK.listing.packId),
+              children: (0, Tw.jsx)(Gw, {
+                to: (0, vd.S)(dw.listing.packId),
                 className: "ShaderPackListingLink",
-                children: VK("shaderPackListing:openPackPage")
+                children: Ow("shaderPackListing:openPackPage")
               })
             })]
-          }), (0, bK.jsx)(aK.V, {
-            disabled: pK,
-            onClick: AK,
-            children: VK("shaderPack:removePack")
+          }), (0, Tw.jsx)(Kw.S, {
+            disabled: sw,
+            onClick: ow,
+            children: Ow("shaderPack:removePack")
           })]
-        }), !iK && !XK && (0, bK.jsx)(ww, {
-          stored: wK,
-          t: VK,
-          ...rK
+        }), !xw && !vw && (0, Tw.jsx)(xd, {
+          stored: dw,
+          t: Ow,
+          ...Ww
         })]
       })
     }
-    var Vw = iK(39710);
-    const rw = {
+    var Wd = xw(39799);
+    const Sd = {
       none: "settings.shader_pack_preset.none",
       low: "settings.shader_pack_preset.low",
       high: "settings.shader_pack_preset.high",
@@ -355,213 +355,213 @@ export const modules = {
       custom: "settings.shader_pack_preset.custom"
     };
 
-    function Qw(KK) {
-      const [wK, iK] = (0, pK.useState)(KK);
-      return (0, pK.useEffect)((() => {
-        function wK() {
-          iK(KK())
+    function Cd(ww) {
+      const [dw, xw] = (0, sw.useState)(ww);
+      return (0, sw.useEffect)((() => {
+        function dw() {
+          xw(ww())
         }
-        return wK(), (0, tK.subscribeShaderPackPresetV2)(wK)
-      }), [KK]), wK
+        return dw(), (0, Yw.subscribeShaderPackPresetV2)(dw)
+      }), [ww]), dw
     }
 
-    function Ww(KK) {
-      return null !== KK && void 0 === KK.preset ? KK : null
+    function Hd(ww) {
+      return null !== ww && void 0 === ww.preset ? ww : null
     }
 
-    function Uw(KK) {
-      var wK;
+    function bd(ww) {
+      var dw;
       let {
-        setApplySettingsCallback: iK
-      } = KK;
+        setApplySettingsCallback: xw
+      } = ww;
       const {
-        t: uK
-      } = (0, AK.C)(), YK = SK(yK()), [qK, gK] = (0, pK.useState)(null), IK = Qw(tK.shaderPackPresetV2ShowsLow) && null === qK, hK = Qw(tK.shaderPackPresetV2OffersLow), CK = (0, pK.useRef)(!1);
-      (0, pK.useEffect)((() => {
-        IK && (CK.current = !0)
-      }), [IK]);
-      const [MK, OK] = (0, pK.useState)(null), [dK, fK] = (0, pK.useState)(null), [eK, oK] = (0, pK.useState)(null), [FK] = (0, pK.useState)(rK.h), [ZK, xK] = (0, pK.useState)(!1), [zK, TK] = (0, pK.useState)(!0), [GK, EK] = (0, pK.useState)(!1), kK = (0, aw.c)(), [lK, nK] = (0, pK.useState)(null), {
-        loading: BK,
-        error: Kw,
-        setError: Aw,
-        onFiles: Uw
-      } = (0, JK.g)((async KK => {
-        const wK = await (0, VK.loadPageShaderPackCompiler)();
-        if (!wK) return void Aw(uK("shaderPack:compilerUnavailable"));
-        fK(wK);
-        const iK = (0, WK.toStoredShaderPack)(KK, await (0, UK.h)(wK, KK.files));
-        await (0, WK.saveShaderPack)(iK, wK) ? (OK(null), gK(iK), vw(qK, iK, wK)) : Aw(uK("shaderPack:saveFailed"))
+        t: Vw
+      } = (0, ow.I)(), Iw = ew(Rw()), [Nw, Pw] = (0, sw.useState)(null), yw = Cd(Yw.shaderPackPresetV2ShowsLow) && null === Nw, Jw = Cd(Yw.shaderPackPresetV2OffersLow), Uw = (0, sw.useRef)(!1);
+      (0, sw.useEffect)((() => {
+        yw && (Uw.current = !0)
+      }), [yw]);
+      const [Aw, jw] = (0, sw.useState)(null), [hw, qw] = (0, sw.useState)(null), [uw, rw] = (0, sw.useState)(null), [lw] = (0, sw.useState)(Ww.i), [kw, Qw] = (0, sw.useState)(!1), [zw, Fw] = (0, sw.useState)(!0), [Zw, Xw] = (0, sw.useState)(!1), Bw = (0, od.d)(), [Lw, gw] = (0, sw.useState)(null), {
+        loading: wd,
+        error: dd,
+        setError: vd,
+        onFiles: bd
+      } = (0, aw.f)((async ww => {
+        const dw = await (0, Ow.loadPageShaderPackCompiler)();
+        if (!dw) return void vd(Vw("shaderPack:compilerUnavailable"));
+        qw(dw);
+        const xw = (0, Cw.toStoredShaderPack)(ww, await (0, Hw.j)(dw, ww.files));
+        await (0, Cw.saveShaderPack)(xw, dw) ? (jw(null), Pw(xw), md(Nw, xw, dw)) : vd(Vw("shaderPack:saveFailed"))
       }));
 
-      function vw(KK, wK, pK) {
-        (0, tK.noteShaderPackPresetV2Changed)(),
-        function(KK, wK, iK, pK) {
-          return iK || arguments.length > 4 && void 0 !== arguments[4] && arguments[4] || NK(KK, pK) || NK(wK, pK)
-        }(KK, wK, (0, QK.e)(), pK, CK.current) && ((0, QK.h)(), iK(PK.e))
+      function md(ww, dw, sw) {
+        (0, Yw.noteShaderPackPresetV2Changed)(),
+        function(ww, dw, xw, sw) {
+          return xw || arguments.length > 4 && void 0 !== arguments[4] && arguments[4] || pw(ww, sw) || pw(dw, sw)
+        }(ww, dw, (0, Sw.b)(), sw, Uw.current) && ((0, Sw.c)(), xw(nw.n))
       }
-      async function sw(KK, wK) {
-        TK(!0), nK(KK), Aw(null);
+      async function Dd(ww, dw) {
+        Fw(!0), gw(ww), vd(null);
         try {
-          await wK()
-        } catch (iK) {
-          console.error("Failed to change the shader pack", iK), Aw(uK("shaderPack:unexpectedError"))
+          await dw()
+        } catch (xw) {
+          console.error("Failed to change the shader pack", xw), vd(Vw("shaderPack:unexpectedError"))
         } finally {
-          TK(!1), nK(null)
+          Fw(!1), gw(null)
         }
-      }(0, pK.useEffect)((() => {
-        let KK = !1;
+      }(0, sw.useEffect)((() => {
+        let ww = !1;
         return async function() {
-          const wK = (0, XK.hasUsableWebGpuAdapter)(),
-            [iK, pK] = await Promise.all([(0, vK.g)(), (0, WK.loadOwnShaderPack)()]);
-          if (KK) return;
-          gK(iK), OK(pK), EK(!0), TK(!1);
-          const aK = null !== iK ? (0, VK.loadPageShaderPackCompiler)() : null,
-            AK = await wK;
-          if (KK) return;
-          oK(AK), AK || (0, Vw.g)().then((wK => {
-            KK || xK(wK)
+          const dw = (0, vw.hasUsableWebGpuAdapter)(),
+            [xw, sw] = await Promise.all([(0, bw.e)(), (0, Cw.loadOwnShaderPack)()]);
+          if (ww) return;
+          Pw(xw), jw(sw), Xw(!0), Fw(!1);
+          const Kw = null !== xw ? (0, Ow.loadPageShaderPackCompiler)() : null,
+            ow = await dw;
+          if (ww) return;
+          rw(ow), ow || (0, Wd.g)().then((dw => {
+            ww || Qw(dw)
           }));
-          const rK = await aK;
-          if (KK) return;
-          if (fK(rK), null === iK || null === rK) return;
-          const QK = await (0, sK.withCurrentPreset)(iK, rK),
-            jK = AK && !(0, aw.c)() && (0, WK.shaderPackNeedsCheck)(QK, rK) ? await (0, UK.f)(QK, rK) : QK;
-          KK || jK === iK || gK((KK => KK === iK ? jK : KK))
-        }().catch((wK => {
-          console.error("Failed to load the stored shader pack", wK), KK || Aw(uK("shaderPack:unexpectedError"))
+          const Ww = await Kw;
+          if (ww) return;
+          if (qw(Ww), null === xw || null === Ww) return;
+          const Sw = await (0, mw.withCurrentPreset)(xw, Ww),
+            Dw = ow && !(0, od.d)() && (0, Cw.shaderPackNeedsCheck)(Sw, Ww) ? await (0, Hw.f)(Sw, Ww) : Sw;
+          ww || Dw === xw || Pw((ww => ww === xw ? Dw : ww))
+        }().catch((dw => {
+          console.error("Failed to load the stored shader pack", dw), ww || vd(Vw("shaderPack:unexpectedError"))
         })).finally((() => {
-          KK || (TK(!1), EK(!1))
+          ww || (Fw(!1), Xw(!1))
         })), () => {
-          KK = !0
+          ww = !0
         }
       }), []);
-      const jw = null !== lK && void 0 !== lK ? lK : zK ? null : LK(qK, IK),
-        tw = Ww(qK),
-        Rw = null !== tw && void 0 !== tw ? tw : MK,
-        Pw = {
-          checking: GK,
-          webGpuUsable: eK,
-          changePending: (0, QK.e)(),
-          compiler: dK,
-          t: uK
+      const Yd = null !== Lw && void 0 !== Lw ? Lw : zw ? null : Ew(Nw, yw),
+        td = Hd(Nw),
+        cd = null !== td && void 0 !== td ? td : Aw,
+        Md = {
+          checking: Zw,
+          webGpuUsable: uw,
+          changePending: (0, Sw.b)(),
+          compiler: hw,
+          t: Vw
         };
-      return (0, bK.jsxs)("div", {
+      return (0, Tw.jsxs)("div", {
         className: "ShaderPackCategory SettingsMenuRightInner",
-        children: [(0, bK.jsx)("div", {
+        children: [(0, Tw.jsx)("div", {
           className: "ShaderPackIntro",
-          children: uK("shaderPack:intro")
-        }), (0, bK.jsx)(DK, {
-          value: jw,
-          onChange: function(KK) {
-            const wK = LK(qK, IK);
-            KK !== wK && ("custom" === KK && null === MK || (0, pw.reportAnalyticsClick)({
-              id: rw[KK],
-              value: wK
-            }), "custom" !== KK ? function(KK) {
-              if ("low" === KK && hK) return sw("low", (async () => {
-                if (!await (0, WK.switchShaderPack)(null, dK)) return void Aw(uK("shaderPack:saveFailed"));
-                (0, tK.noteShaderPackPresetV2BackToArm)();
-                const KK = Ww(qK);
-                null !== KK && OK(KK), gK(null), (0, QK.h)(), iK(PK.e)
+          children: Vw("shaderPack:intro")
+        }), (0, Tw.jsx)(iw, {
+          value: Yd,
+          onChange: function(ww) {
+            const dw = Ew(Nw, yw);
+            ww !== dw && ("custom" === ww && null === Aw || (0, Kd.reportAnalyticsClick)({
+              id: Sd[ww],
+              value: dw
+            }), "custom" !== ww ? function(ww) {
+              if ("low" === ww && Jw) return Dd("low", (async () => {
+                if (!await (0, Cw.switchShaderPack)(null, hw)) return void vd(Vw("shaderPack:saveFailed"));
+                (0, Yw.noteShaderPackPresetV2BackToArm)();
+                const ww = Hd(Nw);
+                null !== ww && jw(ww), Pw(null), (0, Sw.c)(), xw(nw.n)
               }));
-              sw(KK, (async () => {
-                let wK = dK,
-                  iK = null;
-                if ("none" !== KK) {
-                  if (wK = await (0, VK.loadPageShaderPackCompiler)(), !wK) return void Aw(uK("shaderPack:compilerUnavailable"));
-                  fK(wK);
-                  const pK = await (0, sK.loadShaderPackPreset)(KK);
-                  iK = (0, sK.toStoredPreset)(pK, await (0, UK.h)(wK, pK.files, KK), KK)
+              Dd(ww, (async () => {
+                let dw = hw,
+                  xw = null;
+                if ("none" !== ww) {
+                  if (dw = await (0, Ow.loadPageShaderPackCompiler)(), !dw) return void vd(Vw("shaderPack:compilerUnavailable"));
+                  qw(dw);
+                  const sw = await (0, mw.loadShaderPackPreset)(ww);
+                  xw = (0, mw.toStoredPreset)(sw, await (0, Hw.j)(dw, sw.files, ww), ww)
                 }
-                if (!await (0, WK.switchShaderPack)(iK, wK)) return void Aw(uK("shaderPack:saveFailed"));
-                "low" === KK && (0, jK.noteLowPresetChosen)();
-                const pK = Ww(qK);
-                null !== pK && OK(pK), gK(iK), vw(kK ? null : qK, iK, wK)
+                if (!await (0, Cw.switchShaderPack)(xw, dw)) return void vd(Vw("shaderPack:saveFailed"));
+                "low" === ww && (0, Dw.noteLowPresetChosen)();
+                const sw = Hd(Nw);
+                null !== sw && jw(sw), Pw(xw), md(Bw ? null : Nw, xw, dw)
               }))
-            }(KK) : null !== MK ? sw("custom", (async () => {
-              const KK = null !== dK && void 0 !== dK ? dK : await (0, VK.loadPageShaderPackCompiler)();
-              fK(KK);
-              const wK = await (0, WK.restoreOwnShaderPack)(KK);
-              if (null !== wK) {
-                if (OK(null), gK(wK), vw(qK, wK, KK), eK && null !== KK && (0, WK.shaderPackNeedsCheck)(wK, KK)) {
-                  EK(!0);
+            }(ww) : null !== Aw ? Dd("custom", (async () => {
+              const ww = null !== hw && void 0 !== hw ? hw : await (0, Ow.loadPageShaderPackCompiler)();
+              qw(ww);
+              const dw = await (0, Cw.restoreOwnShaderPack)(ww);
+              if (null !== dw) {
+                if (jw(null), Pw(dw), md(Nw, dw, ww), uw && null !== ww && (0, Cw.shaderPackNeedsCheck)(dw, ww)) {
+                  Xw(!0);
                   try {
-                    const iK = await (0, UK.f)(wK, KK);
-                    gK((KK => KK === wK ? iK : KK))
+                    const xw = await (0, Hw.f)(dw, ww);
+                    Pw((ww => ww === dw ? xw : ww))
                   } finally {
-                    EK(!1)
+                    Xw(!1)
                   }
                 }
-              } else Aw(uK("shaderPack:saveFailed"))
-            })) : YK(RK.f))
+              } else vd(Vw("shaderPack:saveFailed"))
+            })) : Iw(tw.h))
           },
-          busy: zK || BK,
-          presetsDisabled: GK || !0 !== eK,
-          lowOffered: hK,
-          onlyNone: kK,
-          ownPackName: null !== (wK = null === Rw || void 0 === Rw ? void 0 : Rw.manifest.name) && void 0 !== wK ? wK : null,
-          t: uK
-        }), kK ? (0, bK.jsx)("div", {
+          busy: zw || wd,
+          presetsDisabled: Zw || !0 !== uw,
+          lowOffered: Jw,
+          onlyNone: Bw,
+          ownPackName: null !== (dw = null === cd || void 0 === cd ? void 0 : cd.manifest.name) && void 0 !== dw ? dw : null,
+          t: Vw
+        }), Bw ? (0, Tw.jsx)("div", {
           className: "SettingsBoxWarning",
-          children: uK(null !== qK ? "shaderPack:pausedOnIosKept" : "shaderPack:pausedOnIos")
-        }) : !1 === eK && !HK(jw, qK, hK) && (0, bK.jsx)("div", {
+          children: Vw(null !== Nw ? "shaderPack:pausedOnIosKept" : "shaderPack:pausedOnIos")
+        }) : !1 === uw && !fw(Yd, Nw, Jw) && (0, Tw.jsx)("div", {
           className: "SettingsBoxWarning",
-          children: uK(FK ? "shaderPack:needsWebGpuDisabledUntilRestart" : ZK ? "shaderPack:needsFullWebGpu" : "shaderPack:needsWebGpu")
-        }), null !== Kw && (0, bK.jsxs)("div", {
+          children: Vw(lw ? "shaderPack:needsWebGpuDisabledUntilRestart" : kw ? "shaderPack:needsFullWebGpu" : "shaderPack:needsWebGpu")
+        }), null !== dd && (0, Tw.jsxs)("div", {
           className: "ShaderPackCategoryError",
-          children: [uK("general:error"), ": ", Kw]
-        }), (0, sK.isShaderPackPreset)(jw) && !kK && (0, bK.jsx)("div", {
+          children: [Vw("general:error"), ": ", dd]
+        }), (0, mw.isShaderPackPreset)(Yd) && !Bw && (0, Tw.jsx)("div", {
           className: "SettingBox ShaderPackSummary",
-          children: (null === qK || void 0 === qK ? void 0 : qK.preset) === jw && null === lK ? (0, bK.jsx)(ww, {
-            stored: qK,
-            ...Pw
-          }) : IK && null === lK ? (0, bK.jsx)(iw, {
-            webGpuUsable: eK,
-            changePending: (0, QK.e)(),
-            t: uK
-          }) : (0, bK.jsx)("div", {
+          children: (null === Nw || void 0 === Nw ? void 0 : Nw.preset) === Yd && null === Lw ? (0, Tw.jsx)(xd, {
+            stored: Nw,
+            ...Md
+          }) : yw && null === Lw ? (0, Tw.jsx)(sd, {
+            webGpuUsable: uw,
+            changePending: (0, Sw.b)(),
+            t: Vw
+          }) : (0, Tw.jsx)("div", {
             className: "ShaderPackStatus",
-            children: uK("shaderPack:statusChecking")
+            children: Vw("shaderPack:statusChecking")
           })
-        }), (0, bK.jsx)(mK, {
-          to: RK.f,
+        }), (0, Tw.jsx)(Gw, {
+          to: tw.h,
           className: "ShaderPackBrowseLink",
-          children: (0, bK.jsx)(aK.k, {
+          children: (0, Tw.jsx)(Kw.m, {
             className: "ShaderPackBrowseButton",
-            children: uK("shaderPackListing:browse")
+            children: Vw("shaderPackListing:browse")
           })
-        }), Rw && (0, bK.jsx)(Xw, {
-          pack: Rw,
-          keptAside: null === tw,
-          removeDisabled: zK || BK,
-          QJ: function() {
-            return sw(null, (async () => {
-              if (null === Ww(qK)) return await (0, WK.forgetOwnShaderPack)(), void OK(null);
-              await (0, WK.removeShaderPack)(), gK(null), vw(kK ? null : qK, null, dK)
+        }), cd && (0, Tw.jsx)(Od, {
+          pack: cd,
+          keptAside: null === td,
+          removeDisabled: zw || wd,
+          eT: function() {
+            return Dd(null, (async () => {
+              if (null === Hd(Nw)) return await (0, Cw.forgetOwnShaderPack)(), void jw(null);
+              await (0, Cw.removeShaderPack)(), Pw(null), md(Bw ? null : Nw, null, hw)
             }))
           },
-          paused: kK,
-          ...Pw
-        }), (0, bK.jsx)(JK.c, {
-          busy: zK || BK || GK,
-          disabled: zK || BK || GK || !0 !== eK || kK,
-          onFiles: Uw,
-          footer: XK.featureFlags.isOwnTopLevelSite && (0, bK.jsx)(cK.c, {
+          paused: Bw,
+          ...Md
+        }), (0, Tw.jsx)(aw.b, {
+          busy: zw || wd || Zw,
+          disabled: zw || wd || Zw || !0 !== uw || Bw,
+          onFiles: bd,
+          footer: vw.featureFlags.isOwnTopLevelSite && (0, Tw.jsx)(Mw.e, {
             className: "ShaderPackCategoryHelp"
           })
         })]
       })
     }
   },
-  11192: (KK, wK, iK) => {
-    iK.d(wK, {
-      c: () => VK,
-      d: () => rK
+  10964: (ww, dw, xw) => {
+    xw.d(dw, {
+      c: () => Ow,
+      g: () => Ww
     });
-    var pK = iK(1884),
-      aK = iK(8867),
-      AK = iK(1368);
-    const XK = {
+    var sw = xw(1943),
+      Kw = xw(8739),
+      ow = xw(1446);
+    const vw = {
       strict: "shaderPack:variantStrict",
       nonStrict: "shaderPack:variantNonStrict",
       terrain: "shaderPack:variantTerrain",
@@ -570,252 +570,252 @@ export const modules = {
       sky: "shaderPack:variantSky"
     };
 
-    function VK(KK) {
+    function Ow(ww) {
       let {
-        diagnostics: wK,
-        more: iK = 0,
-        t: pK
-      } = KK;
-      return (0, AK.jsxs)("ul", {
+        diagnostics: dw,
+        more: xw = 0,
+        t: sw
+      } = ww;
+      return (0, ow.jsxs)("ul", {
         className: "ShaderPackDiagnostics",
-        children: [wK.map(((KK, wK) => {
-          const iK = (0, aK.c)(KK),
-            VK = function(KK, wK) {
-              const iK = (0, aK.b)(null !== KK && void 0 !== KK ? KK : []);
-              if (0 === iK.length) return null;
-              return iK.map((KK => KK.map((KK => wK(XK[KK]))).join(", "))).join("; ")
-            }(KK.variants, pK);
-          return (0, AK.jsxs)("li", {
-            children: [iK && (0, AK.jsx)("span", {
+        children: [dw.map(((ww, dw) => {
+          const xw = (0, Kw.e)(ww),
+            Ow = function(ww, dw) {
+              const xw = (0, Kw.b)(null !== ww && void 0 !== ww ? ww : []);
+              if (0 === xw.length) return null;
+              return xw.map((ww => ww.map((ww => dw(vw[ww]))).join(", "))).join("; ")
+            }(ww.variants, sw);
+          return (0, ow.jsxs)("li", {
+            children: [xw && (0, ow.jsx)("span", {
               className: "ShaderPackDiagnosticLocation",
-              children: iK
-            }), KK.message, VK && (0, AK.jsx)("span", {
+              children: xw
+            }), ww.message, Ow && (0, ow.jsx)("span", {
               className: "ShaderPackDiagnosticVariants",
-              children: pK("shaderPack:onlyIn", {
-                variants: VK
+              children: sw("shaderPack:onlyIn", {
+                variants: Ow
               })
             })]
-          }, wK)
-        })), iK > 0 && (0, AK.jsx)("li", {
-          children: pK("shaderPack:moreErrors", {
-            count: String(iK)
+          }, dw)
+        })), xw > 0 && (0, ow.jsx)("li", {
+          children: sw("shaderPack:moreErrors", {
+            count: String(xw)
           })
         })]
       })
     }
 
-    function rK(KK) {
+    function Ww(ww) {
       let {
-        className: wK,
-        label: iK,
-        diagnostics: aK,
-        t: XK
-      } = KK;
-      return 0 === aK.length ? null : (0, AK.jsxs)(AK.Fragment, {
-        children: [(0, AK.jsxs)("div", {
-          className: wK,
-          children: [(0, AK.jsx)(pK.b, {
+        className: dw,
+        label: xw,
+        diagnostics: Kw,
+        t: vw
+      } = ww;
+      return 0 === Kw.length ? null : (0, ow.jsxs)(ow.Fragment, {
+        children: [(0, ow.jsxs)("div", {
+          className: dw,
+          children: [(0, ow.jsx)(sw.b, {
             name: "triangle-exclamation"
-          }), " ", XK(iK)]
-        }), (0, AK.jsx)(VK, {
-          diagnostics: aK,
-          t: XK
+          }), " ", vw(xw)]
+        }), (0, ow.jsx)(Ow, {
+          diagnostics: Kw,
+          t: vw
         })]
       })
     }
   },
-  11197: (KK, wK, iK) => {
-    iK.d(wK, {
-      c: () => tK,
-      g: () => RK
+  10972: (ww, dw, xw) => {
+    xw.d(dw, {
+      b: () => Yw,
+      f: () => tw
     });
-    var pK = iK(59),
-      aK = iK(1340),
-      AK = iK.n(aK),
-      XK = iK(8810),
-      VK = iK(1988),
-      rK = iK(1884),
-      QK = iK(1496),
-      WK = iK(11199),
-      UK = iK(6786),
-      vK = iK(8867),
-      sK = iK(8883),
-      jK = iK(1368);
+    var sw = xw(66),
+      Kw = xw(1412),
+      ow = xw.n(Kw),
+      vw = xw(8704),
+      Ow = xw(2059),
+      Ww = xw(1943),
+      Sw = xw(1567),
+      Cw = xw(10977),
+      Hw = xw(6713),
+      bw = xw(8739),
+      mw = xw(8755),
+      Dw = xw(1446);
 
-    function tK(KK) {
+    function Yw(ww) {
       let {
-        busy: wK,
-        disabled: iK,
-        onFiles: pK,
-        footer: aK
-      } = KK;
+        busy: dw,
+        disabled: xw,
+        onFiles: sw,
+        footer: Kw
+      } = ww;
       const {
-        t: WK
-      } = (0, QK.C)(), {
-        getRootProps: UK,
-        getInputProps: vK,
-        isDragActive: tK,
-        open: RK
-      } = (0, XK.d)({
-        onDrop: pK,
+        t: Cw
+      } = (0, Sw.I)(), {
+        getRootProps: Hw,
+        getInputProps: bw,
+        isDragActive: Yw,
+        open: tw
+      } = (0, vw.c)({
+        onDrop: sw,
         noClick: !0,
         noKeyboard: !0,
         useFsAccessApi: !1,
-        disabled: iK
+        disabled: xw
       });
-      return (0, jK.jsxs)("div", {
-        ...UK({
-          className: AK()("ShaderPackDropZone", {
-            ActiveDrag: tK,
-            Disabled: iK
+      return (0, Dw.jsxs)("div", {
+        ...Hw({
+          className: ow()("ShaderPackDropZone", {
+            ActiveDrag: Yw,
+            Disabled: xw
           })
         }),
-        children: [(0, jK.jsx)("input", {
-          ...vK({
+        children: [(0, Dw.jsx)("input", {
+          ...bw({
             webkitdirectory: "true"
           })
-        }), (0, jK.jsxs)("div", {
+        }), (0, Dw.jsxs)("div", {
           className: "ShaderPackDropZoneBody",
-          children: [wK && (0, jK.jsx)(VK.e, {}), !wK && (0, jK.jsxs)(jK.Fragment, {
-            children: [(0, jK.jsx)("div", {
+          children: [dw && (0, Dw.jsx)(Ow.b, {}), !dw && (0, Dw.jsxs)(Dw.Fragment, {
+            children: [(0, Dw.jsx)("div", {
               className: "ShaderPackDropZoneIcon",
-              children: (0, jK.jsx)(rK.b, {
+              children: (0, Dw.jsx)(Ww.b, {
                 name: "up-from-bracket"
               })
-            }), (0, jK.jsx)("div", {
+            }), (0, Dw.jsx)("div", {
               className: "ShaderPackDropZoneInstructions",
-              children: WK((0, sK.g)() ? "shaderPack:dropHere" : "shaderPack:chooseZipInstructions")
-            }), (0, jK.jsx)(sK.d, {
-              disabled: iK,
-              openFolderPicker: RK,
-              onFiles: pK
+              children: Cw((0, mw.g)() ? "shaderPack:dropHere" : "shaderPack:chooseZipInstructions")
+            }), (0, Dw.jsx)(mw.d, {
+              disabled: xw,
+              openFolderPicker: tw,
+              onFiles: sw
             })]
           })]
-        }), aK && (0, jK.jsx)("div", {
+        }), Kw && (0, Dw.jsx)("div", {
           className: "ShaderPackDropZoneFooter",
-          onDrop: KK => {
-            KK.preventDefault()
+          onDrop: ww => {
+            ww.preventDefault()
           },
-          children: aK
+          children: Kw
         })]
       })
     }
 
-    function RK(KK) {
+    function tw(ww) {
       const {
-        t: wK
-      } = (0, QK.C)(), [iK, aK] = (0, pK.useState)(!1), [AK, XK] = (0, pK.useState)(null), VK = (0, pK.useRef)(!1);
+        t: dw
+      } = (0, Sw.I)(), [xw, Kw] = (0, sw.useState)(!1), [ow, vw] = (0, sw.useState)(null), Ow = (0, sw.useRef)(!1);
       return {
-        loading: iK,
-        error: AK,
-        setError: XK,
-        onFiles: async function(iK) {
-          if (!VK.current) {
-            VK.current = !0, aK(!0), XK(null);
+        loading: xw,
+        error: ow,
+        setError: vw,
+        onFiles: async function(xw) {
+          if (!Ow.current) {
+            Ow.current = !0, Kw(!0), vw(null);
             try {
-              await KK(await (0, WK.c)(iK))
-            } catch (pK) {
-              pK instanceof UK.c ? XK((0, vK.f)(wK, pK.translationKey, pK.params)) : (console.error("Failed to load the shader pack", pK), XK(wK("shaderPack:unexpectedError")))
+              await ww(await (0, Cw.d)(xw))
+            } catch (sw) {
+              sw instanceof Hw.d ? vw((0, bw.i)(dw, sw.translationKey, sw.params)) : (console.error("Failed to load the shader pack", sw), vw(dw("shaderPack:unexpectedError")))
             } finally {
-              VK.current = !1, aK(!1)
+              Ow.current = !1, Kw(!1)
             }
           }
         }
       }
     }
   },
-  11245: (KK, wK, iK) => {
-    iK.d(wK, {
-      c: () => vK
+  11026: (ww, dw, xw) => {
+    xw.d(dw, {
+      e: () => bw
     });
-    var pK = iK(59),
-      aK = iK(11163),
-      AK = iK(1496),
-      XK = iK(11154),
-      VK = iK(1368);
-    const rK = "\ue000",
-      QK = "\ue001",
-      WK = new RegExp(`([${rK}${QK}])`);
+    var sw = xw(66),
+      Kw = xw(10936),
+      ow = xw(1567),
+      vw = xw(10930),
+      Ow = xw(1446);
+    const Ww = "\ue000",
+      Sw = "\ue001",
+      Cw = new RegExp(`([${Ww}${Sw}])`);
 
-    function UK(KK) {
+    function Hw(ww) {
       let {
-        href: wK,
-        text: iK
-      } = KK;
-      return (0, VK.jsx)("a", {
+        href: dw,
+        text: xw
+      } = ww;
+      return (0, Ow.jsx)("a", {
         className: "ShaderPackHelpLink",
-        href: wK,
+        href: dw,
         target: "_blank",
         rel: "noopener noreferrer",
-        children: iK
+        children: xw
       })
     }
 
-    function vK(KK) {
+    function bw(ww) {
       let {
-        className: wK
-      } = KK;
+        className: dw
+      } = ww;
       const {
-        t: iK
-      } = (0, AK.C)(), vK = iK("shaderPackListing:bloxdhubHelp", {
-        site: rK,
-        docs: QK
-      }).split(WK);
-      return (0, VK.jsx)("p", {
-        className: wK,
-        children: vK.map(((KK, wK) => KK === rK ? (0, VK.jsx)(UK, {
-          href: aK.j,
-          text: aK.c
-        }, wK) : KK === QK ? (0, VK.jsx)(UK, {
-          href: XK.d,
-          text: iK("shaderPackListing:docsLinkText")
-        }, wK) : (0, VK.jsx)(pK.Fragment, {
-          children: KK
-        }, wK)))
+        t: xw
+      } = (0, ow.I)(), bw = xw("shaderPackListing:bloxdhubHelp", {
+        site: Ww,
+        docs: Sw
+      }).split(Cw);
+      return (0, Ow.jsx)("p", {
+        className: dw,
+        children: bw.map(((ww, dw) => ww === Ww ? (0, Ow.jsx)(Hw, {
+          href: Kw.h,
+          text: Kw.d
+        }, dw) : ww === Sw ? (0, Ow.jsx)(Hw, {
+          href: vw.c,
+          text: xw("shaderPackListing:docsLinkText")
+        }, dw) : (0, Ow.jsx)(sw.Fragment, {
+          children: ww
+        }, dw)))
       })
     }
   },
-  11154: (KK, wK, iK) => {
-    iK.d(wK, {
-      B: () => jK,
-      F: () => LK,
-      J: () => hK,
-      M: () => vK,
-      P: () => dK,
-      Q: () => MK,
-      U: () => OK,
-      W: () => QK,
-      Z: () => VK,
-      _: () => DK,
-      cb: () => JK,
-      d: () => rK,
-      eb: () => RK,
-      f: () => tK,
-      hb: () => HK,
-      i: () => gK,
-      k: () => sK,
-      l: () => NK,
-      o: () => WK,
-      s: () => bK,
-      w: () => fK,
-      y: () => UK
+  10930: (ww, dw, xw) => {
+    xw.d(dw, {
+      $: () => aw,
+      A: () => Hw,
+      B: () => Dw,
+      D: () => Ew,
+      G: () => Jw,
+      J: () => bw,
+      L: () => hw,
+      O: () => Aw,
+      R: () => jw,
+      S: () => Sw,
+      W: () => Ow,
+      X: () => iw,
+      bb: () => tw,
+      c: () => Ww,
+      eb: () => fw,
+      g: () => Yw,
+      h: () => Pw,
+      k: () => mw,
+      n: () => pw,
+      q: () => Cw,
+      u: () => Tw,
+      x: () => qw
     });
-    var pK = iK(11163),
-      aK = iK(414),
-      AK = iK(7734),
-      XK = iK(8014);
-    const VK = `${XK.f}/publish`,
-      rK = "/docs/shaders";
+    var sw = xw(10936),
+      Kw = xw(456),
+      ow = xw(7659),
+      vw = xw(7937);
+    const Ow = `${vw.h}/publish`,
+      Ww = "/docs/shaders";
 
-    function QK(KK) {
-      return `${XK.f}/${encodeURIComponent(KK)}`
+    function Sw(ww) {
+      return `${vw.h}/${encodeURIComponent(ww)}`
     }
 
-    function WK(KK) {
-      return KK.playerHasRank("developer") || KK.playerHasRank("admin")
+    function Cw(ww) {
+      return ww.playerHasRank("developer") || ww.playerHasRank("admin")
     }
-    const UK = ["terrain", "water", "models", "sky", "sunShadows", "strict"],
-      vK = {
+    const Hw = ["terrain", "water", "models", "sky", "sunShadows", "strict"],
+      bw = {
         terrain: "shaderPackListing:filterTerrain",
         water: "shaderPackListing:filterWater",
         models: "shaderPackListing:filterModels",
@@ -824,89 +824,89 @@ export const modules = {
         strict: "shaderPackListing:filterAllGames"
       };
 
-    function sK(KK, wK) {
-      return KK.withFeatures.includes(wK) ? "with" : KK.withoutFeatures.includes(wK) ? "without" : null
+    function mw(ww, dw) {
+      return ww.withFeatures.includes(dw) ? "with" : ww.withoutFeatures.includes(dw) ? "without" : null
     }
 
-    function jK(KK) {
-      return null === KK ? "with" : "with" === KK ? "without" : null
+    function Dw(ww) {
+      return null === ww ? "with" : "with" === ww ? "without" : null
     }
 
-    function tK(KK) {
-      return "with" === KK ? "only" : null === KK ? "include" : void 0
+    function Yw(ww) {
+      return "with" === ww ? "only" : null === ww ? "include" : void 0
     }
 
-    function RK(KK, wK) {
-      const iK = sK(KK, wK),
-        pK = KK => KK.filter((KK => KK !== wK));
+    function tw(ww, dw) {
+      const xw = mw(ww, dw),
+        sw = ww => ww.filter((ww => ww !== dw));
       return {
-        withFeatures: null === iK ? [...KK.withFeatures, wK] : pK(KK.withFeatures),
-        withoutFeatures: "with" === iK ? [...KK.withoutFeatures, wK] : pK(KK.withoutFeatures)
+        withFeatures: null === xw ? [...ww.withFeatures, dw] : sw(ww.withFeatures),
+        withoutFeatures: "with" === xw ? [...ww.withoutFeatures, dw] : sw(ww.withoutFeatures)
       }
     }
-    const cK = "section",
-      PK = "sort",
-      uK = "filters",
-      YK = "q",
-      qK = "banned",
-      gK = "popular",
-      IK = "strict";
+    const Mw = "section",
+      nw = "sort",
+      Vw = "filters",
+      Iw = "q",
+      Nw = "banned",
+      Pw = "popular",
+      yw = "strict";
 
-    function LK(KK) {
-      var wK, iK, aK;
-      const XK = KK.get(cK),
-        VK = (null !== (wK = KK.get(uK)) && void 0 !== wK ? wK : IK).split(","),
-        rK = KK.get(qK);
+    function Ew(ww) {
+      var dw, xw, Kw;
+      const vw = ww.get(Mw),
+        Ow = (null !== (dw = ww.get(Vw)) && void 0 !== dw ? dw : yw).split(","),
+        Ww = ww.get(Nw);
       return {
-        section: "favourites" === XK || "mine" === XK ? XK : "explore",
-        sort: null !== (iK = pK.y.find((wK => wK === KK.get(PK)))) && void 0 !== iK ? iK : gK,
-        withFeatures: UK.filter((KK => VK.includes(KK) && !VK.includes(`-${KK}`))),
-        withoutFeatures: UK.filter((KK => VK.includes(`-${KK}`))),
-        searchQuery: (null === (aK = KK.get(YK)) || void 0 === aK ? void 0 : aK.slice(0, pK.M)) || null,
-        pageNumber: (0, AK.g)(KK.get(AK.c)),
-        banned: "only" === rK ? "with" : "include" === rK ? null : "without"
+        section: "favourites" === vw || "mine" === vw ? vw : "explore",
+        sort: null !== (xw = sw.z.find((dw => dw === ww.get(nw)))) && void 0 !== xw ? xw : Pw,
+        withFeatures: Hw.filter((ww => Ow.includes(ww) && !Ow.includes(`-${ww}`))),
+        withoutFeatures: Hw.filter((ww => Ow.includes(`-${ww}`))),
+        searchQuery: (null === (Kw = ww.get(Iw)) || void 0 === Kw ? void 0 : Kw.slice(0, sw.M)) || null,
+        pageNumber: (0, ow.g)(ww.get(ow.d)),
+        banned: "only" === Ww ? "with" : "include" === Ww ? null : "without"
       }
     }
 
-    function HK(KK, wK) {
-      var iK;
-      const pK = CK(wK);
-      (0, AK.k)(KK, cK, "explore" === wK.section ? null : wK.section), (0, AK.k)(KK, PK, wK.sort === gK ? null : wK.sort), (0, AK.k)(KK, uK, pK === IK ? null : pK), (0, AK.k)(KK, YK, wK.searchQuery), (0, AK.k)(KK, qK, null !== (iK = tK(wK.banned)) && void 0 !== iK ? iK : null), (0, AK.l)(KK, wK.pageNumber)
+    function fw(ww, dw) {
+      var xw;
+      const sw = Uw(dw);
+      (0, ow.k)(ww, Mw, "explore" === dw.section ? null : dw.section), (0, ow.k)(ww, nw, dw.sort === Pw ? null : dw.sort), (0, ow.k)(ww, Vw, sw === yw ? null : sw), (0, ow.k)(ww, Iw, dw.searchQuery), (0, ow.k)(ww, Nw, null !== (xw = Yw(dw.banned)) && void 0 !== xw ? xw : null), (0, ow.l)(ww, dw.pageNumber)
     }
 
-    function hK(KK) {
-      const wK = new URLSearchParams;
-      return HK(wK, {
+    function Jw(ww) {
+      const dw = new URLSearchParams;
+      return fw(dw, {
         section: "explore",
-        sort: gK,
-        withFeatures: "strict" === KK ? [KK] : [KK, "strict"],
+        sort: Pw,
+        withFeatures: "strict" === ww ? [ww] : [ww, "strict"],
         withoutFeatures: [],
         searchQuery: null,
         pageNumber: 1,
         banned: "without"
-      }), `${XK.f}?${wK.toString()}`
+      }), `${vw.h}?${dw.toString()}`
     }
 
-    function NK(KK) {
-      return CK(KK) === IK
+    function pw(ww) {
+      return Uw(ww) === yw
     }
 
-    function bK(KK) {
-      return null !== KK.searchQuery || "with" === KK.banned || CK(KK) !== IK
+    function Tw(ww) {
+      return null !== ww.searchQuery || "with" === ww.banned || Uw(ww) !== yw
     }
 
-    function CK(KK) {
-      return UK.flatMap((wK => {
-        const iK = sK(KK, wK);
-        return "with" === iK ? [wK] : "without" === iK ? [`-${wK}`] : []
+    function Uw(ww) {
+      return Hw.flatMap((dw => {
+        const xw = mw(ww, dw);
+        return "with" === xw ? [dw] : "without" === xw ? [`-${dw}`] : []
       })).join(",")
     }
-    const DK = {
+    const iw = {
         popular: "shaderPackListing:sortPopular",
         updated: "shaderPackListing:sortUpdated",
         newest: "shaderPackListing:sortNewest"
       },
-      JK = {
+      aw = {
         forest: "shaderPackListing:viewForest",
         desert: "shaderPackListing:viewDesert",
         water: "shaderPackListing:viewWater",
@@ -914,213 +914,213 @@ export const modules = {
         cave: "shaderPackListing:viewCave"
       };
 
-    function MK(KK) {
-      return Math.round(100 * Math.max(0, 1 - 1 / KK))
+    function Aw(ww) {
+      return Math.round(100 * Math.max(0, 1 - 1 / ww))
     }
 
-    function OK(KK, wK, iK, aK) {
-      const AK = [];
-      KK.isBanned && AK.push({
+    function jw(ww, dw, xw, Kw) {
+      const ow = [];
+      ww.isBanned && ow.push({
         tone: "warning",
-        text: aK("shaderPackListing:ownerBanned"),
+        text: Kw("shaderPackListing:ownerBanned"),
         detail: null
       });
       const {
-        pending: XK
-      } = KK;
-      if (null === KK.brokenError || XK && !XK.error || AK.push({
+        pending: vw
+      } = ww;
+      if (null === ww.brokenError || vw && !vw.error || ow.push({
           tone: "warning",
-          text: aK("shaderPackListing:ownerBroken"),
-          detail: KK.brokenError
-        }), null !== XK && void 0 !== XK && XK.error) AK.push({
+          text: Kw("shaderPackListing:ownerBroken"),
+          detail: ww.brokenError
+        }), null !== vw && void 0 !== vw && vw.error) ow.push({
         tone: "warning",
-        text: aK(wK ? "shaderPackListing:ownerUpdateFailed" : "shaderPackListing:ownerFirstFailed"),
-        detail: (0, pK.n)(XK.error) ? null : XK.error
+        text: Kw(dw ? "shaderPackListing:ownerUpdateFailed" : "shaderPackListing:ownerFirstFailed"),
+        detail: (0, sw.j)(vw.error) ? null : vw.error
       });
-      else if (XK) {
-        const KK = null === XK.renderNotBefore ? 0 : XK.renderNotBefore - iK,
-          pK = String(Math.ceil(KK / 6e4)),
-          VK = aK(wK ? KK > 0 ? "shaderPackListing:ownerUpdateWaiting" : "shaderPackListing:ownerUpdateSoon" : KK > 0 ? "shaderPackListing:ownerFirstWaiting" : "shaderPackListing:ownerFirstSoon", {
-            minutes: pK
+      else if (vw) {
+        const ww = null === vw.renderNotBefore ? 0 : vw.renderNotBefore - xw,
+          sw = String(Math.ceil(ww / 6e4)),
+          Ow = Kw(dw ? ww > 0 ? "shaderPackListing:ownerUpdateWaiting" : "shaderPackListing:ownerUpdateSoon" : ww > 0 ? "shaderPackListing:ownerFirstWaiting" : "shaderPackListing:ownerFirstSoon", {
+            minutes: sw
           });
-        AK.push({
+        ow.push({
           tone: "info",
-          text: VK,
+          text: Ow,
           detail: null
         })
       }
-      return KK.listed || AK.push({
+      return ww.listed || ow.push({
         tone: "info",
-        text: aK("shaderPackListing:ownerUnlisted"),
+        text: Kw("shaderPackListing:ownerUnlisted"),
         detail: null
-      }), AK
+      }), ow
     }
 
-    function dK(KK) {
-      return Math.max(1, Math.round(KK / 1024))
+    function hw(ww) {
+      return Math.max(1, Math.round(ww / 1024))
     }
 
-    function fK(KK, wK, iK) {
-      return KK instanceof aK.b && KK.errorMessageForUser ? KK.errorMessageForUser : wK(iK)
+    function qw(ww, dw, xw) {
+      return ww instanceof Kw.d && ww.errorMessageForUser ? ww.errorMessageForUser : dw(xw)
     }
   },
-  11216: (KK, wK, iK) => {
-    iK.d(wK, {
-      d: () => XK,
-      shaderPackTextures: () => VK
+  11e3: (ww, dw, xw) => {
+    xw.d(dw, {
+      d: () => vw,
+      shaderPackTextures: () => Ow
     });
-    var pK = iK(8877);
-    let aK = null,
-      AK = null;
+    var sw = xw(8748);
+    let Kw = null,
+      ow = null;
 
-    function XK() {
-      return AK ??= Promise.all([iK.e(102), iK.e(178)]).then((() => iK(44337))).then((KK => {
+    function vw() {
+      return ow ??= Promise.all([xw.e(102), xw.e(178)]).then((() => xw(44371))).then((ww => {
         let {
-          FORMER_BLOCK_IMAGE_NAMES: wK,
-          textureNameToIndex: iK,
-          textureAnimationData: AK
-        } = KK;
-        return aK ??= (0, pK.h)(iK, AK, wK), aK
-      })), AK
+          FORMER_BLOCK_IMAGE_NAMES: dw,
+          textureNameToIndex: xw,
+          textureAnimationData: ow
+        } = ww;
+        return Kw ??= (0, sw.l)(xw, ow, dw), Kw
+      })), ow
     }
 
-    function VK() {
-      if (null === aK) throw new Error("Shader pack textures read before loadShaderPackTextures");
-      return aK
+    function Ow() {
+      if (null === Kw) throw new Error("Shader pack textures read before loadShaderPackTextures");
+      return Kw
     }
   },
-  11225: (KK, wK, iK) => {
-    iK.d(wK, {
-      e: () => WK,
-      f: () => sK,
-      h: () => UK
+  11009: (ww, dw, xw) => {
+    xw.d(dw, {
+      c: () => Cw,
+      f: () => mw,
+      j: () => Hw
     });
-    var pK = iK(6479),
-      aK = iK(11228),
-      AK = iK(11236),
-      XK = iK(11216),
-      VK = iK(739);
-    const rK = 100,
-      QK = ["Not implemented as constant expression", "invalid `switch` case selector value"];
+    var sw = xw(6421),
+      Kw = xw(11018),
+      ow = xw(11021),
+      vw = xw(11e3),
+      Ow = xw(842);
+    const Ww = 100,
+      Sw = ["Not implemented as constant expression", "invalid `switch` case selector value"];
 
-    function WK(KK) {
-      var wK;
-      const iK = null !== (wK = KK.warnings) && void 0 !== wK ? wK : [],
-        pK = KK.errors.length > 0 && 0 === KK.moreErrors && KK.errors.every((KK => null !== KK.file && QK.some((wK => KK.message.includes(wK))) && iK.some((wK => wK.file === KK.file && wK.line === KK.line))));
-      return pK ? {
-        forWarnings: pK,
-        errors: iK,
+    function Cw(ww) {
+      var dw;
+      const xw = null !== (dw = ww.warnings) && void 0 !== dw ? dw : [],
+        sw = ww.errors.length > 0 && 0 === ww.moreErrors && ww.errors.every((ww => null !== ww.file && Sw.some((dw => ww.message.includes(dw))) && xw.some((dw => dw.file === ww.file && dw.line === ww.line))));
+      return sw ? {
+        forWarnings: sw,
+        errors: xw,
         warnings: []
       } : {
-        forWarnings: pK,
-        errors: KK.errors,
-        warnings: iK
+        forWarnings: sw,
+        errors: ww.errors,
+        warnings: xw
       }
     }
 
-    function UK(KK, wK, iK) {
-      let pK = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, VK.y)();
-      return vK(KK, KK.Tm(wK, (0, XK.shaderPackTextures)()), iK, pK)
+    function Hw(ww, dw, xw) {
+      let sw = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, Ow.t)();
+      return bw(ww, ww.mG(dw, (0, vw.shaderPackTextures)()), xw, sw)
     }
-    async function vK(KK, wK, iK, aK) {
-      if (wK.errors.length > 0) return jK(KK, wK.errors, wK);
-      const AK = await
-      function(KK) {
-        return (0, VK.b)(KK, "validate the shader pack")
-      }(aK);
-      if (!AK) return null;
-      if (void 0 !== iK && (0, pK.s)(iK)) return jK(KK, [], wK);
-      const XK = await async function(KK) {
+    async function bw(ww, dw, xw, Kw) {
+      if (dw.errors.length > 0) return Dw(ww, dw.errors, dw);
+      const ow = await
+      function(ww) {
+        return (0, Ow.b)(ww, "validate the shader pack")
+      }(Kw);
+      if (!ow) return null;
+      if (void 0 !== xw && (0, sw.v)(xw)) return Dw(ww, [], dw);
+      const vw = await async function(ww) {
         try {
-          return await KK.requestDevice()
-        } catch (wK) {
-          return console.error("Couldn't get a WebGPU device to validate the shader pack.", wK), null
+          return await ww.requestDevice()
+        } catch (dw) {
+          return console.error("Couldn't get a WebGPU device to validate the shader pack.", dw), null
         }
-      }(AK);
-      if (!XK) return null;
-      let rK = !1;
-      XK.lost.then((() => {
-        rK = !0
+      }(ow);
+      if (!vw) return null;
+      let Ww = !1;
+      vw.lost.then((() => {
+        Ww = !0
       }));
       try {
-        const iK = await Promise.all(wK.validationModules.map((wK => async function(KK, wK, iK) {
-          wK.pushErrorScope("validation");
-          const pK = wK.createShaderModule({
-              code: iK.code
+        const xw = await Promise.all(dw.validationModules.map((dw => async function(ww, dw, xw) {
+          dw.pushErrorScope("validation");
+          const sw = dw.createShaderModule({
+              code: xw.code
             }),
-            aK = wK.popErrorScope(),
+            Kw = dw.popErrorScope(),
             {
-              messages: AK
-            } = await pK.getCompilationInfo(),
-            XK = AK.filter((KK => "error" === KK.type)).map((wK => KK.mapValidationMessage(iK, wK))),
-            VK = await aK;
-          VK && 0 === XK.length && XK.push({
+              messages: ow
+            } = await sw.getCompilationInfo(),
+            vw = ow.filter((ww => "error" === ww.type)).map((dw => ww.mapValidationMessage(xw, dw))),
+            Ow = await Kw;
+          Ow && 0 === vw.length && vw.push({
             file: null,
             line: 0,
-            message: VK.message,
-            variants: [iK.key]
+            message: Ow.message,
+            variants: [xw.key]
           });
-          return XK
-        }(KK, XK, wK))));
-        return rK ? null : jK(KK, KK.XT(iK.flat()), wK)
-      } catch (QK) {
-        return console.error("Couldn't validate the shader pack on WebGPU.", QK), null
+          return vw
+        }(ww, vw, dw))));
+        return Ww ? null : Dw(ww, ww.YG(xw.flat()), dw)
+      } catch (Sw) {
+        return console.error("Couldn't validate the shader pack on WebGPU.", Sw), null
       } finally {
-        XK.destroy()
+        vw.destroy()
       }
     }
-    async function sK(KK, wK) {
-      var iK, pK;
-      let rK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => wK.Tm((0, AK.storedShaderPackFiles)(KK), (0, XK.shaderPackTextures)());
-      if (!(0, AK.shaderPackNeedsCheck)(KK, wK) || (0, AK.isOtherApiVersion)(KK) || null !== (iK = KK.validation) && void 0 !== iK && iK.failedInGame) return KK;
-      const QK = await vK(wK, rK(), (0, aK.shippedPresetOf)(KK), (0, VK.y)());
-      if (!QK) return KK;
-      const WK = !1 === (null === (pK = KK.validation) || void 0 === pK ? void 0 : pK.ok) && !KK.validation.fromRecheck,
-        UK = {
-          ...KK,
-          validation: WK ? QK : {
-            ...QK,
+    async function mw(ww, dw) {
+      var xw, sw;
+      let Ww = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => dw.mG((0, ow.storedShaderPackFiles)(ww), (0, vw.shaderPackTextures)());
+      if (!(0, ow.shaderPackNeedsCheck)(ww, dw) || (0, ow.isOtherApiVersion)(ww) || null !== (xw = ww.validation) && void 0 !== xw && xw.failedInGame) return ww;
+      const Sw = await bw(dw, Ww(), (0, Kw.shippedPresetOf)(ww), (0, Ow.t)());
+      if (!Sw) return ww;
+      const Cw = !1 === (null === (sw = ww.validation) || void 0 === sw ? void 0 : sw.ok) && !ww.validation.fromRecheck,
+        Hw = {
+          ...ww,
+          validation: Cw ? Sw : {
+            ...Sw,
             fromRecheck: !0
           }
         };
-      return await (0, AK.replaceShaderPack)(KK, UK, wK) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), UK
+      return await (0, ow.replaceShaderPack)(ww, Hw, dw) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), Hw
     }
 
-    function jK(KK, wK, iK) {
+    function Dw(ww, dw, xw) {
       return {
-        headerVersion: (0, AK.pageShaderPackValidationVersion)(KK),
-        ok: 0 === wK.length,
-        errors: wK.slice(0, rK),
-        moreErrors: Math.max(0, wK.length - rK),
-        offInStrict: iK.offInStrict,
-        warnings: iK.warnings
+        headerVersion: (0, ow.pageShaderPackValidationVersion)(ww),
+        ok: 0 === dw.length,
+        errors: dw.slice(0, Ww),
+        moreErrors: Math.max(0, dw.length - Ww),
+        offInStrict: xw.offInStrict,
+        warnings: xw.warnings
       }
     }
   },
-  11163: (KK, wK, iK) => {
-    iK.d(wK, {
-      C: () => VK,
-      D: () => XK,
-      G: () => pK,
-      I: () => vK,
-      M: () => WK,
-      N: () => qK,
-      Q: () => UK,
-      S: () => QK,
-      c: () => tK,
-      g: () => cK,
-      j: () => RK,
-      k: () => sK,
-      n: () => YK,
-      p: () => jK,
-      q: () => IK,
-      r: () => rK,
-      t: () => aK,
-      u: () => gK,
-      y: () => AK
+  10936: (ww, dw, xw) => {
+    xw.d(dw, {
+      D: () => Ow,
+      F: () => vw,
+      G: () => sw,
+      I: () => bw,
+      M: () => Cw,
+      P: () => Nw,
+      T: () => Hw,
+      W: () => Sw,
+      d: () => Yw,
+      e: () => Mw,
+      h: () => tw,
+      i: () => mw,
+      j: () => Iw,
+      l: () => Dw,
+      o: () => yw,
+      s: () => Ww,
+      v: () => Kw,
+      y: () => Pw,
+      z: () => ow
     });
-    const pK = ["forest", "desert", "water", "night", "cave"];
-    const aK = {
+    const sw = ["forest", "desert", "water", "night", "cave"];
+    const Kw = {
         full: {
           width: 3840,
           height: 2160
@@ -1134,59 +1134,59 @@ export const modules = {
           height: 360
         }
       },
-      AK = ["popular", "updated", "newest"],
-      XK = 3,
-      VK = 32,
-      rK = 300;
+      ow = ["popular", "updated", "newest"],
+      vw = 3,
+      Ow = 32,
+      Ww = 300;
 
-    function QK(KK, wK) {
-      return KK.slice(0, wK).replace(/[\uD800-\uDBFF]$/, "")
+    function Sw(ww, dw) {
+      return ww.slice(0, dw).replace(/[\uD800-\uDBFF]$/, "")
     }
-    const WK = 64,
-      UK = 512,
-      vK = 18e5;
+    const Cw = 64,
+      Hw = 512,
+      bw = 18e5;
 
-    function sK(KK) {
-      const wK = KK,
-        iK = null === wK || void 0 === wK ? void 0 : wK.files;
-      return "number" === typeof(null === wK || void 0 === wK ? void 0 : wK.apiVersion) && "string" === typeof wK.name && (null === wK.author || "string" === typeof wK.author) && (void 0 === wK.keepCircleShadows || "boolean" === typeof wK.keepCircleShadows) && "object" === typeof iK && null !== iK && Object.values(iK).every((KK => "string" === typeof KK))
+    function mw(ww) {
+      const dw = ww,
+        xw = null === dw || void 0 === dw ? void 0 : dw.files;
+      return "number" === typeof(null === dw || void 0 === dw ? void 0 : dw.apiVersion) && "string" === typeof dw.name && (null === dw.author || "string" === typeof dw.author) && (void 0 === dw.keepCircleShadows || "boolean" === typeof dw.keepCircleShadows) && "object" === typeof xw && null !== xw && Object.values(xw).every((ww => "string" === typeof ww))
     }
 
-    function jK(KK, wK) {
+    function Dw(ww, dw) {
       return {
-        apiVersion: wK.apiVersion,
-        name: KK.name,
-        author: KK.ownerName,
-        description: KK.description || null,
-        keepCircleShadows: !0 === wK.keepCircleShadows
+        apiVersion: dw.apiVersion,
+        name: ww.name,
+        author: ww.ownerName,
+        description: ww.description || null,
+        keepCircleShadows: !0 === dw.keepCircleShadows
       }
     }
-    const tK = "Bloxdhub",
-      RK = "https://bloxdhub.com/shaders";
+    const Yw = "Bloxdhub",
+      tw = "https://bloxdhub.com/shaders";
 
-    function cK(KK) {
-      return `https://bloxdhub.com/workshop/${encodeURIComponent(KK)}`
+    function Mw(ww) {
+      return `https://bloxdhub.com/workshop/${encodeURIComponent(ww)}`
     }
-    const PK = "Screenshot generation failed.",
-      uK = "Its screenshots couldn't be generated:";
+    const nw = "Screenshot generation failed.",
+      Vw = "Its screenshots couldn't be generated:";
 
-    function YK(KK) {
-      var wK;
-      return KK === PK || null !== (wK = null === KK || void 0 === KK ? void 0 : KK.startsWith(uK)) && void 0 !== wK && wK
-    }
-
-    function qK(KK, wK) {
-      return `shaderPacks/${KK}/${wK}.json`
+    function Iw(ww) {
+      var dw;
+      return ww === nw || null !== (dw = null === ww || void 0 === ww ? void 0 : ww.startsWith(Vw)) && void 0 !== dw && dw
     }
 
-    function gK(KK, wK, iK, pK) {
-      return null === wK.renderId ? IK(KK, wK.baselineVersion, iK, pK) : `${KK}/${function(KK,wK,iK,pK){return`shaderPacks/${KK}/${wK}/${iK}-${pK}.webp`}(wK.packId,wK.renderId,iK,pK)}`
+    function Nw(ww, dw) {
+      return `shaderPacks/${ww}/${dw}.json`
     }
 
-    function IK(KK, wK, iK, pK) {
-      return `${KK}/${function(KK,wK,iK){return`shaderPacks/baseline/${KK}/${wK}-${iK}.webp`}(wK,iK,pK)}`
+    function Pw(ww, dw, xw, sw) {
+      return null === dw.renderId ? yw(ww, dw.baselineVersion, xw, sw) : `${ww}/${function(ww,dw,xw,sw){return`shaderPacks/${ww}/${dw}/${xw}-${sw}.webp`}(dw.packId,dw.renderId,xw,sw)}`
+    }
+
+    function yw(ww, dw, xw, sw) {
+      return `${ww}/${function(ww,dw,xw){return`shaderPacks/baseline/${ww}/${dw}-${xw}.webp`}(dw,xw,sw)}`
     }
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

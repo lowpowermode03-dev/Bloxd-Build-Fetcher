@@ -1,650 +1,650 @@
 export const id = 189;
 export const ids = [189];
 export const modules = {
-  10951: (KK, wK, iK) => {
-    iK.d(wK, {
-      c: () => NK,
-      e: () => bK
+  10742: (ww, dw, xw) => {
+    xw.d(dw, {
+      d: () => pw,
+      g: () => Tw
     });
-    iK(10956);
-    var pK = iK(59),
-      aK = iK(1496),
-      AK = iK(1854),
-      XK = iK(1606),
-      VK = iK(1340),
-      rK = iK.n(VK),
-      QK = iK(1974),
-      WK = iK(1884),
-      UK = iK(1988),
-      vK = iK(10960),
-      sK = iK(10985),
-      jK = iK(11053),
-      tK = iK(11062),
-      RK = iK(1862),
-      cK = iK(1368);
+    xw(10751);
+    var sw = xw(66),
+      Kw = xw(1567),
+      ow = xw(1897),
+      vw = xw(1685),
+      Ow = xw(1412),
+      Ww = xw.n(Ow),
+      Sw = xw(2053),
+      Cw = xw(1943),
+      Hw = xw(2059),
+      bw = xw(10756),
+      mw = xw(10788),
+      Dw = xw(10845),
+      Yw = xw(10853),
+      tw = xw(1912),
+      Mw = xw(1446);
 
-    function PK(KK) {
+    function nw(ww) {
       let {
-        className: wK
-      } = KK;
+        className: dw
+      } = ww;
       const {
-        t: iK
-      } = (0, aK.C)();
-      return (0, cK.jsx)(RK.d, {
+        t: xw
+      } = (0, Kw.I)();
+      return (0, Mw.jsx)(tw.g, {
         delayShow: 0,
         tapToggles: !0,
-        tooltipInner: (0, cK.jsx)("div", {
+        tooltipInner: (0, Mw.jsx)("div", {
           className: "CircleInfoTooltip",
-          children: iK("matchHistory:potgMeaning")
+          children: xw("matchHistory:potgMeaning")
         }),
-        children: (0, cK.jsx)("button", {
+        children: (0, Mw.jsx)("button", {
           type: "button",
-          className: rK()("PotgTerm", wK),
-          "aria-label": iK("matchHistory:potgMeaning"),
-          children: iK("matchHistory:potg")
+          className: Ww()("PotgTerm", dw),
+          "aria-label": xw("matchHistory:potgMeaning"),
+          children: xw("matchHistory:potg")
         })
       })
     }
-    var uK = iK(11071);
+    var Vw = xw(10856);
 
-    function YK(KK) {
+    function Iw(ww) {
       let {
-        save: wK,
-        game: iK,
-        className: pK
-      } = KK;
+        save: dw,
+        game: xw,
+        className: sw
+      } = ww;
       const {
-        t: AK
-      } = (0, aK.C)(), {
-        view: XK
-      } = wK;
-      return (0, cK.jsxs)(QK.h, {
-        className: rK()("SaveMatchButton", pK, {
-          Saved: XK.saved
+        t: ow
+      } = (0, Kw.I)(), {
+        view: vw
+      } = dw;
+      return (0, Mw.jsxs)(Sw.h, {
+        className: Ww()("SaveMatchButton", sw, {
+          Saved: vw.saved
         }),
-        disabled: XK.disabled,
-        loading: XK.loading,
-        onClick: wK.save,
+        disabled: vw.disabled,
+        loading: vw.loading,
+        onClick: dw.save,
         analyticsClick: {
           id: "match_history.save",
-          value: iK
+          value: xw
         },
-        children: [(0, cK.jsx)(WK.b, {
+        children: [(0, Mw.jsx)(Cw.b, {
           name: "bookmark"
-        }), " ", AK(XK.saved ? "matchHistory:saved" : "matchHistory:save")]
+        }), " ", ow(vw.saved ? "matchHistory:saved" : "matchHistory:save")]
       })
     }
 
-    function qK(KK) {
+    function Nw(ww) {
       let {
-        source: wK,
-        matchKey: iK,
-        entry: AK,
-        now: XK,
-        goTo: VK
-      } = KK;
+        source: dw,
+        matchKey: xw,
+        entry: ow,
+        now: vw,
+        goTo: Ow
+      } = ww;
       const {
-        t: rK
-      } = (0, aK.C)(), [WK, vK] = (0, pK.useState)({
+        t: Ww
+      } = (0, Kw.I)(), [Cw, bw] = (0, sw.useState)({
         status: "loading"
-      }), [sK, tK] = (0, pK.useState)(0);
-      return (0, pK.useEffect)((() => {
-        let KK = !1;
-        return vK({
+      }), [mw, Yw] = (0, sw.useState)(0);
+      return (0, sw.useEffect)((() => {
+        let ww = !1;
+        return bw({
           status: "loading"
-        }), wK.getReport(iK).then((wK => {
-          KK || vK({
+        }), dw.getReport(xw).then((dw => {
+          ww || bw({
             status: "loaded",
-            view: wK
+            view: dw
           })
-        }), (wK => {
-          KK || vK({
-            status: (0, jK.p)(wK) ? "gone" : "failed"
+        }), (dw => {
+          ww || bw({
+            status: (0, Dw.o)(dw) ? "gone" : "failed"
           })
         })), () => {
-          KK = !0
+          ww = !0
         }
-      }), [wK, iK, sK]), (0, cK.jsxs)("div", {
+      }), [dw, xw, mw]), (0, Mw.jsxs)("div", {
         className: "MatchReportScreen",
-        children: ["loading" === WK.status && (0, cK.jsx)("div", {
+        children: ["loading" === Cw.status && (0, Mw.jsx)("div", {
           className: "MatchReportCentred",
-          children: (0, cK.jsx)(UK.e, {})
-        }), "gone" === WK.status && (0, cK.jsx)("div", {
+          children: (0, Mw.jsx)(Hw.b, {})
+        }), "gone" === Cw.status && (0, Mw.jsx)("div", {
           className: "MatchReportCentred SmallTextLight",
-          children: rK("matchHistory:matchGone")
-        }), "failed" === WK.status && (0, cK.jsxs)("div", {
+          children: Ww("matchHistory:matchGone")
+        }), "failed" === Cw.status && (0, Mw.jsxs)("div", {
           className: "MatchReportCentred SmallTextLight",
-          children: [rK("matchHistory:reportFailed"), (0, cK.jsx)(QK.h, {
+          children: [Ww("matchHistory:reportFailed"), (0, Mw.jsx)(Sw.h, {
             onClick: () => {
-              tK(sK + 1)
+              Yw(mw + 1)
             },
-            children: rK("matchHistory:tryAgain")
+            children: Ww("matchHistory:tryAgain")
           })]
-        }), "loaded" === WK.status && (0, cK.jsx)(gK, {
-          view: WK.view,
-          entry: AK,
-          now: XK,
-          goTo: VK,
-          saver: wK.saver
+        }), "loaded" === Cw.status && (0, Mw.jsx)(Pw, {
+          view: Cw.view,
+          entry: ow,
+          now: vw,
+          goTo: Ow,
+          saver: dw.saver
         })]
       })
     }
 
-    function gK(KK) {
-      var wK;
+    function Pw(ww) {
+      var dw;
       let {
-        view: iK,
-        entry: AK,
-        now: XK,
-        goTo: VK,
-        saver: UK
-      } = KK;
+        view: xw,
+        entry: ow,
+        now: vw,
+        goTo: Ow,
+        saver: Hw
+      } = ww;
       const {
-        t: RK,
-        selectedLanguage: uK
-      } = (0, aK.C)(), YK = (0, pK.useMemo)((() => (0, jK.h)(iK)), [iK]), [qK, gK] = (0, pK.useState)(!1), [LK, HK] = (0, pK.useState)(!1), [hK, NK] = (0, pK.useState)(null), bK = (0, jK.Q)(iK.key, null !== (wK = null === AK || void 0 === AK ? void 0 : AK.savedKey) && void 0 !== wK ? wK : null, (0, tK.l)()), CK = (0, jK.N)(iK.key, bK), DK = (0, jK.l)(iK.endedAt, null !== bK, XK) || (0, sK.g)(CK), JK = null !== UK ? "matchHistory:replayExpiredCanSave" : "matchHistory:replayExpired", MK = (0, jK.w)(iK.game), OK = [null === MK ? iK.game : RK(MK), (0, aK.g)(uK.code, "matchHistory:title", iK.endedAt, {
+        t: tw,
+        selectedLanguage: Vw
+      } = (0, Kw.I)(), Iw = (0, sw.useMemo)((() => (0, Dw.g)(xw)), [xw]), [Nw, Pw] = (0, sw.useState)(!1), [Ew, fw] = (0, sw.useState)(!1), [Jw, pw] = (0, sw.useState)(null), Tw = (0, Dw.T)(xw.key, null !== (dw = null === ow || void 0 === ow ? void 0 : ow.savedKey) && void 0 !== dw ? dw : null, (0, Yw.o)()), Uw = (0, Dw.P)(xw.key, Tw), iw = (0, Dw.l)(xw.endedAt, null !== Tw, vw) || (0, mw.f)(Uw), aw = null !== Hw ? "matchHistory:replayExpiredCanSave" : "matchHistory:replayExpired", Aw = (0, Dw.u)(xw.game), jw = [null === Aw ? xw.game : tw(Aw), (0, Kw.h)(Vw.code, "matchHistory:title", xw.endedAt, {
         dateStyle: "medium",
         timeStyle: "short"
-      }), (0, jK.c)(iK.lengthMs)].join(" \xb7 "), dK = YK.advanced.length > 0, fK = (0, jK.C)(iK), eK = (0, jK.s)(iK) ? QK.k : QK.h, oK = KK => {
-        DK ? HK(!0) : VK((0, jK.G)(CK, iK.game, null === KK ? {
+      }), (0, Dw.c)(xw.lengthMs)].join(" \xb7 "), hw = Iw.advanced.length > 0, qw = (0, Dw.D)(xw), uw = (0, Dw.t)(xw) ? Sw.m : Sw.h, rw = ww => {
+        iw ? fw(!0) : Ow((0, Dw.H)(Uw, xw.game, null === ww ? {
           from: "start",
-          followEntityId: (0, jK.y)(iK)
+          followEntityId: (0, Dw.w)(xw)
         } : {
           from: "playOfTheGame",
-          followEntityId: KK
+          followEntityId: ww
         }))
       };
-      return (0, cK.jsxs)(cK.Fragment, {
-        children: [(0, cK.jsxs)("div", {
-          className: rK()("MatchReportHeader", `Result-${YK.result}`),
-          children: [(0, cK.jsxs)("div", {
+      return (0, Mw.jsxs)(Mw.Fragment, {
+        children: [(0, Mw.jsxs)("div", {
+          className: Ww()("MatchReportHeader", `Result-${Iw.result}`),
+          children: [(0, Mw.jsxs)("div", {
             className: "MatchReportTitle",
-            children: [(0, cK.jsx)("div", {
+            children: [(0, Mw.jsx)("div", {
               className: "MatchReportResult FullyFancyText",
-              children: RK(vK.e[YK.result])
-            }), (0, cK.jsx)("div", {
+              children: tw(bw.d[Iw.result])
+            }), (0, Mw.jsx)("div", {
               className: "MatchReportInfo SmallTextLight",
-              children: OK
-            }), null !== fK && (0, cK.jsxs)("div", {
+              children: jw
+            }), null !== qw && (0, Mw.jsxs)("div", {
               className: "MatchReportPotg SmallTextLight",
-              children: [(0, cK.jsx)(WK.b, {
+              children: [(0, Mw.jsx)(Cw.b, {
                 name: "trophy",
                 className: "MatchReportPotgIcon"
-              }), (0, cK.jsx)(PK, {}), (0, cK.jsx)("span", {
+              }), (0, Mw.jsx)(nw, {}), (0, Mw.jsx)("span", {
                 className: "MatchReportPotgName",
-                children: fK
+                children: qw
               })]
             })]
-          }), (0, cK.jsxs)("div", {
+          }), (0, Mw.jsxs)("div", {
             className: "MatchReportActions",
-            children: [(0, cK.jsxs)(QK.h, {
-              className: rK()("MatchReportAction", {
-                Expired: DK
+            children: [(0, Mw.jsxs)(Sw.h, {
+              className: Ww()("MatchReportAction", {
+                Expired: iw
               }),
               onClick: () => {
-                oK(null)
+                rw(null)
               },
-              title: DK ? RK(JK) : void 0,
+              title: iw ? tw(aw) : void 0,
               analyticsClick: {
                 id: "match_history.watch",
-                value: DK ? "expired" : iK.game
+                value: iw ? "expired" : xw.game
               },
-              children: [(0, cK.jsx)(WK.b, {
+              children: [(0, Mw.jsx)(Cw.b, {
                 name: "play"
-              }), " ", RK("matchHistory:watch")]
-            }), null !== iK.potg && (0, cK.jsxs)(eK, {
-              className: rK()("MatchReportAction", {
-                Expired: DK
+              }), " ", tw("matchHistory:watch")]
+            }), null !== xw.potg && (0, Mw.jsxs)(uw, {
+              className: Ww()("MatchReportAction", {
+                Expired: iw
               }),
               onClick: () => {
-                oK((0, jK.A)(iK))
+                rw((0, Dw.A)(xw))
               },
-              title: RK(DK ? JK : "matchHistory:viewPotg"),
-              ariaLabel: RK("matchHistory:viewPotg"),
+              title: tw(iw ? aw : "matchHistory:viewPotg"),
+              ariaLabel: tw("matchHistory:viewPotg"),
               analyticsClick: {
                 id: "match_history.watch_potg",
-                value: DK ? "expired" : iK.game
+                value: iw ? "expired" : xw.game
               },
-              children: [(0, cK.jsx)(WK.b, {
+              children: [(0, Mw.jsx)(Cw.b, {
                 name: "trophy"
-              }), " ", RK("matchHistory:potg")]
-            }), null !== UK && (null !== bK || !DK) && (0, cK.jsx)(IK, {
-              saver: UK,
-              matchKey: iK.key,
-              game: iK.game,
-              saved: null !== bK,
-              onNote: NK
-            }), dK && (0, cK.jsxs)(QK.h, {
+              }), " ", tw("matchHistory:potg")]
+            }), null !== Hw && (null !== Tw || !iw) && (0, Mw.jsx)(yw, {
+              saver: Hw,
+              matchKey: xw.key,
+              game: xw.game,
+              saved: null !== Tw,
+              onNote: pw
+            }), hw && (0, Mw.jsxs)(Sw.h, {
               className: "MatchReportAction",
               onClick: () => {
-                gK(!qK)
+                Pw(!Nw)
               },
               analyticsClick: {
                 id: "match_history.advanced",
-                value: qK ? "close" : "open"
+                value: Nw ? "close" : "open"
               },
-              children: [(0, cK.jsx)(WK.b, {
-                name: qK ? "arrow-left" : "list"
-              }), " ", RK(qK ? "postMatch:backToResults" : "postMatch:advancedStats")]
+              children: [(0, Mw.jsx)(Cw.b, {
+                name: Nw ? "arrow-left" : "list"
+              }), " ", tw(Nw ? "postMatch:backToResults" : "postMatch:advancedStats")]
             })]
-          }), null !== hK && (0, cK.jsx)("div", {
+          }), null !== Jw && (0, Mw.jsx)("div", {
             className: "MatchReportExpiredNote SmallTextLight",
             role: "status",
-            children: hK
-          }), DK && LK && (0, cK.jsx)("div", {
+            children: Jw
+          }), iw && Ew && (0, Mw.jsx)("div", {
             className: "MatchReportExpiredNote SmallTextLight",
             role: "status",
-            children: RK(JK)
+            children: tw(aw)
           })]
-        }), (0, cK.jsx)(vK.h, {
-          report: iK.report,
-          view: YK,
-          advancedOpen: qK,
+        }), (0, Mw.jsx)(bw.e, {
+          report: xw.report,
+          view: Iw,
+          advancedOpen: Nw,
           lobbyOutfits: !1
         })]
       })
     }
 
-    function IK(KK) {
+    function yw(ww) {
       let {
-        saver: wK,
-        matchKey: iK,
-        game: AK,
-        saved: XK,
-        onNote: VK
-      } = KK;
-      const rK = function(KK, wK, iK) {
+        saver: dw,
+        matchKey: xw,
+        game: ow,
+        saved: vw,
+        onNote: Ow
+      } = ww;
+      const Ww = function(ww, dw, xw) {
         const {
-          t: AK
-        } = (0, aK.C)(), [XK, VK] = (0, pK.useState)(iK ? "saved" : "idle");
-        (0, pK.useEffect)((() => {
-          VK(iK ? "saved" : "idle")
-        }), [iK]);
-        const rK = (0, uK.f)(XK);
+          t: ow
+        } = (0, Kw.I)(), [vw, Ow] = (0, sw.useState)(xw ? "saved" : "idle");
+        (0, sw.useEffect)((() => {
+          Ow(xw ? "saved" : "idle")
+        }), [xw]);
+        const Ww = (0, Vw.c)(vw);
         return {
-          view: rK,
-          note: null === rK.note ? null : AK(rK.note.key),
+          view: Ww,
+          note: null === Ww.note ? null : ow(Ww.note.key),
           save: () => {
-            VK("saving"), KK.save(wK).then((KK => {
-              "ok" in KK ? (VK("saved"), (0, tK.b)(wK, KK.clip.key)) : "notPlayed" === KK.error ? VK("failed") : VK(KK.error)
+            Ow("saving"), ww.save(dw).then((ww => {
+              "ok" in ww ? (Ow("saved"), (0, Yw.d)(dw, ww.clip.key)) : "notPlayed" === ww.error ? Ow("failed") : Ow(ww.error)
             }))
           }
         }
-      }(wK, iK, XK);
-      return (0, pK.useEffect)((() => {
-        VK(rK.note)
-      }), [rK.note, VK]), (0, cK.jsx)(YK, {
-        save: rK,
-        game: AK,
+      }(dw, xw, vw);
+      return (0, sw.useEffect)((() => {
+        Ow(Ww.note)
+      }), [Ww.note, Ow]), (0, Mw.jsx)(Iw, {
+        save: Ww,
+        game: ow,
         className: "MatchReportAction"
       })
     }
-    var LK = iK(11075);
-    const HK = "MatchHistoryPopup";
+    var Ew = xw(10861);
+    const fw = "MatchHistoryPopup";
 
-    function hK(KK) {
+    function Jw(ww) {
       let {
-        name: wK,
-        isOwnProfile: iK,
-        source: AK,
-        start: VK,
-        goTo: rK,
-        close: QK,
-        back: WK
-      } = KK;
+        name: dw,
+        isOwnProfile: xw,
+        source: ow,
+        start: Ow,
+        goTo: Ww,
+        close: Sw,
+        back: Cw
+      } = ww;
       const {
-        t: UK
-      } = (0, aK.C)(), [vK, sK] = (0, pK.useState)("match" === VK.kind ? VK.entry : null), [jK] = (0, pK.useState)(Date.now), tK = "list" === VK.kind, RK = (0, pK.useRef)(null), PK = (0, pK.useRef)(0);
-      (0, pK.useLayoutEffect)((() => {
-        null !== RK.current && (RK.current.scrollTop = null === vK ? PK.current : 0)
-      }), [vK]), WK.current = () => !(!tK || null === vK) && (sK(null), !0);
-      return (0, cK.jsxs)(cK.Fragment, {
-        children: [tK && null === vK && (0, cK.jsx)(XK.d, {
-          children: UK("matchHistory:title")
-        }), (0, cK.jsxs)("div", {
-          ref: RK,
+        t: Hw
+      } = (0, Kw.I)(), [bw, mw] = (0, sw.useState)("match" === Ow.kind ? Ow.entry : null), [Dw] = (0, sw.useState)(Date.now), Yw = "list" === Ow.kind, tw = (0, sw.useRef)(null), nw = (0, sw.useRef)(0);
+      (0, sw.useLayoutEffect)((() => {
+        null !== tw.current && (tw.current.scrollTop = null === bw ? nw.current : 0)
+      }), [bw]), Cw.current = () => !(!Yw || null === bw) && (mw(null), !0);
+      return (0, Mw.jsxs)(Mw.Fragment, {
+        children: [Yw && null === bw && (0, Mw.jsx)(vw.d, {
+          children: Hw("matchHistory:title")
+        }), (0, Mw.jsxs)("div", {
+          ref: tw,
           className: "MatchHistoryOverlay",
-          children: [tK && (0, cK.jsx)("div", {
-            hidden: null !== vK,
-            children: (0, cK.jsx)(LK.d, {
-              texts: NK(UK, wK, iK),
-              source: AK,
-              now: jK,
-              onOpen: KK => {
-                var wK, iK;
-                PK.current = null !== (wK = null === (iK = RK.current) || void 0 === iK ? void 0 : iK.scrollTop) && void 0 !== wK ? wK : 0, sK(KK)
+          children: [Yw && (0, Mw.jsx)("div", {
+            hidden: null !== bw,
+            children: (0, Mw.jsx)(Ew.c, {
+              texts: pw(Hw, dw, xw),
+              source: ow,
+              now: Dw,
+              onOpen: ww => {
+                var dw, xw;
+                nw.current = null !== (dw = null === (xw = tw.current) || void 0 === xw ? void 0 : xw.scrollTop) && void 0 !== dw ? dw : 0, mw(ww)
               }
             })
-          }), null !== vK && (0, cK.jsx)(qK, {
-            source: AK,
-            matchKey: vK.key,
-            entry: vK,
-            now: jK,
-            goTo: KK => {
-              QK(), rK(KK)
+          }), null !== bw && (0, Mw.jsx)(Nw, {
+            source: ow,
+            matchKey: bw.key,
+            entry: bw,
+            now: Dw,
+            goTo: ww => {
+              Sw(), Ww(ww)
             }
-          }, vK.key)]
+          }, bw.key)]
         })]
       })
     }
 
-    function NK(KK, wK, iK) {
+    function pw(ww, dw, xw) {
       return {
-        hidden: KK("matchHistory:hidden", {
-          name: wK
+        hidden: ww("matchHistory:hidden", {
+          name: dw
         }),
-        empty: KK(iK ? "matchHistory:emptyOwn" : "matchHistory:emptyOther")
+        empty: ww(xw ? "matchHistory:emptyOwn" : "matchHistory:emptyOther")
       }
     }
 
-    function bK(KK) {
-      const wK = {
+    function Tw(ww) {
+      const dw = {
         current: () => !1
       };
-      let iK = () => {};
-      const pK = () => {
-        wK.current() || iK()
+      let xw = () => {};
+      const sw = () => {
+        dw.current() || xw()
       };
-      AK.NotificationProvider.showCustomPopup({
-        body: pK => (iK = pK, (0, cK.jsx)(hK, {
-          ...KK,
-          close: pK,
-          back: wK
+      ow.NotificationProvider.showCustomPopup({
+        body: sw => (xw = sw, (0, Mw.jsx)(Jw, {
+          ...ww,
+          close: sw,
+          back: dw
         })),
-        middleScreenPopupClassName: HK,
-        onExitButton: pK,
-        dismiss: pK
+        middleScreenPopupClassName: fw,
+        onExitButton: sw,
+        dismiss: sw
       })
     }
   },
-  11075: (KK, wK, iK) => {
-    iK.d(wK, {
-      d: () => RK,
-      g: () => tK
+  10861: (ww, dw, xw) => {
+    xw.d(dw, {
+      c: () => tw,
+      f: () => Yw
     });
-    iK(10956);
-    var pK = iK(59),
-      aK = iK(11079),
-      AK = iK(1496),
-      XK = iK(2004),
-      VK = iK(1974),
-      rK = iK(1340),
-      QK = iK.n(rK),
-      WK = iK(1884),
-      UK = iK(11053),
-      vK = iK(11062),
-      sK = iK(1368);
+    xw(10751);
+    var sw = xw(66),
+      Kw = xw(10865),
+      ow = xw(1567),
+      vw = xw(2073),
+      Ow = xw(2053),
+      Ww = xw(1412),
+      Sw = xw.n(Ww),
+      Cw = xw(1943),
+      Hw = xw(10845),
+      bw = xw(10853),
+      mw = xw(1446);
 
-    function jK(KK) {
-      var wK, iK, pK;
+    function Dw(ww) {
+      var dw, xw, sw;
       let {
-        entry: aK,
-        now: VK,
-        onOpen: rK
-      } = KK;
+        entry: Kw,
+        now: Ow,
+        onOpen: Ww
+      } = ww;
       const {
-        t: jK,
-        selectedLanguage: tK
-      } = (0, AK.C)(), RK = (0, UK.V)(aK, (0, vK.l)()), cK = (0, UK.e)(RK), PK = (0, AK.m)(tK.code, "homePage:profileTimeAgo"), uK = (0, UK.w)(RK.game), YK = [null === uK ? RK.game : jK(uK), jK("homePage:profileTimeAgo", {
-        time: (0, UK.K)(PK, RK.endedAt, VK)
-      }), (0, UK.c)(RK.lengthMs)].join(" \xb7 ");
-      return (0, sK.jsxs)("button", {
+        t: Dw,
+        selectedLanguage: Yw
+      } = (0, ow.I)(), tw = (0, Hw.Y)(Kw, (0, bw.o)()), Mw = (0, Hw.e)(tw), nw = (0, ow.t)(Yw.code, "homePage:profileTimeAgo"), Vw = (0, Hw.u)(tw.game), Iw = [null === Vw ? tw.game : Dw(Vw), Dw("homePage:profileTimeAgo", {
+        time: (0, Hw.L)(nw, tw.endedAt, Ow)
+      }), (0, Hw.c)(tw.lengthMs)].join(" \xb7 ");
+      return (0, mw.jsxs)("button", {
         type: "button",
-        className: QK()("MatchHistoryRow", `Result-${null!==(wK=cK.result)&&void 0!==wK?wK:"none"}`),
+        className: Sw()("MatchHistoryRow", `Result-${null!==(dw=Mw.result)&&void 0!==dw?dw:"none"}`),
         onClick: () => {
-          rK(RK)
+          Ww(tw)
         },
-        ...(0, XK.getAnalyticsClickAttributes)({
+        ...(0, vw.getAnalyticsClickAttributes)({
           id: "profile.match_history_open",
-          value: RK.game
+          value: tw.game
         }),
-        children: [(0, sK.jsxs)("span", {
+        children: [(0, mw.jsxs)("span", {
           className: "MatchHistoryRowMain",
-          children: [(0, sK.jsxs)("span", {
+          children: [(0, mw.jsxs)("span", {
             className: "MatchHistoryRowTop",
-            children: [null !== cK.resultKey && (0, sK.jsx)("span", {
+            children: [null !== Mw.resultKey && (0, mw.jsx)("span", {
               className: "MatchHistoryRowResult",
-              children: jK(cK.resultKey)
-            }), null !== cK.place && (0, sK.jsx)("span", {
+              children: Dw(Mw.resultKey)
+            }), null !== Mw.place && (0, mw.jsx)("span", {
               className: "MatchHistoryRowPlace",
-              children: jK("matchHistory:place", {
-                place: cK.place
+              children: Dw("matchHistory:place", {
+                place: Mw.place
               })
-            }), null !== cK.teamColour && (0, sK.jsx)("span", {
+            }), null !== Mw.teamColour && (0, mw.jsx)("span", {
               className: "MatchHistoryRowTeam",
               style: {
-                "--teamColour": cK.teamColour
+                "--teamColour": Mw.teamColour
               },
-              title: null !== (iK = cK.teamName) && void 0 !== iK ? iK : void 0,
-              children: (0, sK.jsx)("span", {
+              title: null !== (xw = Mw.teamName) && void 0 !== xw ? xw : void 0,
+              children: (0, mw.jsx)("span", {
                 className: "VisuallyHidden",
-                children: jK("matchHistory:teamName", {
-                  team: cK.teamName
+                children: Dw("matchHistory:teamName", {
+                  team: Mw.teamName
                 })
               })
-            }), null !== cK.award && (0, sK.jsx)("span", {
-              className: QK()("PostMatchTag", `Tag-${cK.award}`),
-              children: jK("mvp" === cK.award ? "postMatch:mvp" : "postMatch:svp")
-            }), cK.potg && (0, sK.jsxs)("span", {
+            }), null !== Mw.award && (0, mw.jsx)("span", {
+              className: Sw()("PostMatchTag", `Tag-${Mw.award}`),
+              children: Dw("mvp" === Mw.award ? "postMatch:mvp" : "postMatch:svp")
+            }), Mw.potg && (0, mw.jsxs)("span", {
               className: "MatchHistoryRowPotg",
-              title: jK("matchHistory:potgMeaning"),
-              children: [(0, sK.jsx)(WK.b, {
+              title: Dw("matchHistory:potgMeaning"),
+              children: [(0, mw.jsx)(Cw.b, {
                 name: "trophy"
-              }), " ", jK("matchHistory:potg")]
-            }), cK.left && (0, sK.jsx)("span", {
+              }), " ", Dw("matchHistory:potg")]
+            }), Mw.left && (0, mw.jsx)("span", {
               className: "PostMatchTag Tag-left",
-              children: jK("postMatch:left")
-            }), cK.saved && (0, sK.jsxs)("span", {
+              children: Dw("postMatch:left")
+            }), Mw.saved && (0, mw.jsxs)("span", {
               className: "MatchHistoryRowSaved",
-              title: jK("matchHistory:saved"),
-              children: [(0, sK.jsx)(WK.b, {
+              title: Dw("matchHistory:saved"),
+              children: [(0, mw.jsx)(Cw.b, {
                 name: "bookmark"
-              }), (0, sK.jsx)("span", {
+              }), (0, mw.jsx)("span", {
                 className: "VisuallyHidden",
-                children: jK("matchHistory:saved")
+                children: Dw("matchHistory:saved")
               })]
             })]
-          }), (0, sK.jsx)("span", {
+          }), (0, mw.jsx)("span", {
             className: "MatchHistoryRowInfo SmallTextLight",
-            children: YK
+            children: Iw
           })]
-        }), null !== cK.kd && (0, sK.jsxs)("span", {
+        }), null !== Mw.kd && (0, mw.jsxs)("span", {
           className: "MatchHistoryRowKd",
-          children: [(0, sK.jsxs)("span", {
+          children: [(0, mw.jsxs)("span", {
             className: "MatchHistoryRowKdValue",
-            children: [cK.kd.kills, " / ", cK.kd.deaths]
-          }), (0, sK.jsxs)("span", {
+            children: [Mw.kd.kills, " / ", Mw.kd.deaths]
+          }), (0, mw.jsxs)("span", {
             className: "MatchHistoryRowKdRatio SmallTextLight",
-            children: [null !== (pK = cK.kd.ratio) && void 0 !== pK ? pK : jK("matchHistory:perfectKd"), " ", jK("matchHistory:kd")]
+            children: [null !== (sw = Mw.kd.ratio) && void 0 !== sw ? sw : Dw("matchHistory:perfectKd"), " ", Dw("matchHistory:kd")]
           })]
-        }), cK.stats.length > 0 && (0, sK.jsx)("span", {
+        }), Mw.stats.length > 0 && (0, mw.jsx)("span", {
           className: "MatchHistoryRowStats",
-          children: cK.stats.map((KK => (0, sK.jsxs)("span", {
+          children: Mw.stats.map((ww => (0, mw.jsxs)("span", {
             className: "MatchHistoryRowStat",
-            title: jK(KK.labelKey),
-            children: [(0, sK.jsx)(WK.b, {
-              name: KK.icon,
+            title: Dw(ww.labelKey),
+            children: [(0, mw.jsx)(Cw.b, {
+              name: ww.icon,
               className: "MatchHistoryRowStatIcon"
-            }), (0, sK.jsx)("span", {
+            }), (0, mw.jsx)("span", {
               className: "MatchHistoryRowStatValue",
-              children: KK.value
-            }), (0, sK.jsx)("span", {
+              children: ww.value
+            }), (0, mw.jsx)("span", {
               className: "MatchHistoryRowStatName SmallTextLight",
-              children: jK(KK.labelKey)
-            }), (0, sK.jsx)("span", {
+              children: Dw(ww.labelKey)
+            }), (0, mw.jsx)("span", {
               className: "MatchHistoryRowStatShortName SmallTextLight",
               "aria-hidden": !0,
-              children: jK(KK.shortLabelKey)
+              children: Dw(ww.shortLabelKey)
             })]
-          }, KK.key)))
+          }, ww.key)))
         })]
       })
     }
 
-    function tK(KK) {
+    function Yw(ww) {
       let {
-        className: wK,
-        title: iK,
-        texts: rK,
-        source: QK,
-        onOpen: WK,
-        onSeeMore: UK,
-        seeMoreAnalytics: vK
-      } = KK;
+        className: dw,
+        title: xw,
+        texts: Ww,
+        source: Sw,
+        onOpen: Cw,
+        onSeeMore: Hw,
+        seeMoreAnalytics: bw
+      } = ww;
       const {
-        t: tK
-      } = (0, AK.C)(), [RK, PK] = (0, pK.useState)({
+        t: Yw
+      } = (0, ow.I)(), [tw, nw] = (0, sw.useState)({
         status: "loading"
-      }), [uK, YK] = (0, pK.useState)(0), [qK, gK] = (0, pK.useState)(Date.now);
-      (0, pK.useEffect)((() => {
-        let KK = !1;
-        return PK({
+      }), [Vw, Iw] = (0, sw.useState)(0), [Nw, Pw] = (0, sw.useState)(Date.now);
+      (0, sw.useEffect)((() => {
+        let ww = !1;
+        return nw({
           status: "loading"
-        }), QK.getPage(null, aK.e).then((wK => {
-          KK || (gK(Date.now()), PK({
+        }), Sw.getPage(null, Kw.h).then((dw => {
+          ww || (Pw(Date.now()), nw({
             status: "loaded",
-            page: wK
+            page: dw
           }))
-        }), (wK => {
-          console.warn(`Failed to load ${iK}`, wK), KK || PK({
+        }), (dw => {
+          console.warn(`Failed to load ${xw}`, dw), ww || nw({
             status: "failed"
           })
         })), () => {
-          KK = !0
+          ww = !0
         }
-      }), [QK, uK, iK]);
-      const IK = "loaded" === RK.status ? RK.page : null;
-      return (0, sK.jsxs)("div", {
-        className: `ProfileMatchList ${wK}`,
-        children: [(0, sK.jsx)("div", {
+      }), [Sw, Vw, xw]);
+      const yw = "loaded" === tw.status ? tw.page : null;
+      return (0, mw.jsxs)("div", {
+        className: `ProfileMatchList ${dw}`,
+        children: [(0, mw.jsx)("div", {
           className: "ProfileMatchListTitle SmallTextBold",
-          children: iK
-        }), !0 === (null === IK || void 0 === IK ? void 0 : IK.hidden) && (0, sK.jsx)("div", {
+          children: xw
+        }), !0 === (null === yw || void 0 === yw ? void 0 : yw.hidden) && (0, mw.jsx)("div", {
           className: "MatchHistoryNote SmallTextLight",
-          children: rK.hidden
-        }), null !== IK && !IK.hidden && 0 === IK.entries.length && (0, sK.jsx)("div", {
+          children: Ww.hidden
+        }), null !== yw && !yw.hidden && 0 === yw.entries.length && (0, mw.jsx)("div", {
           className: "MatchHistoryNote SmallTextLight",
-          children: rK.empty
-        }), "failed" === RK.status && (0, sK.jsxs)("div", {
+          children: Ww.empty
+        }), "failed" === tw.status && (0, mw.jsxs)("div", {
           className: "MatchHistoryNote SmallTextLight",
-          children: [tK("matchHistory:loadFailed"), (0, sK.jsx)(VK.h, {
+          children: [Yw("matchHistory:loadFailed"), (0, mw.jsx)(Ow.h, {
             onClick: () => {
-              YK(uK + 1)
+              Iw(Vw + 1)
             },
-            children: tK("matchHistory:tryAgain")
+            children: Yw("matchHistory:tryAgain")
           })]
-        }), ("loading" === RK.status || null !== IK && IK.entries.length > 0) && (0, sK.jsxs)("div", {
+        }), ("loading" === tw.status || null !== yw && yw.entries.length > 0) && (0, mw.jsxs)("div", {
           className: "MatchHistoryRows",
-          children: ["loading" === RK.status && (0, sK.jsx)(cK, {
-            count: aK.e
-          }), null === IK || void 0 === IK ? void 0 : IK.entries.slice(0, aK.e).map((KK => (0, sK.jsx)(jK, {
-            entry: KK,
-            now: qK,
-            onOpen: WK
-          }, KK.key)))]
-        }), null !== IK && null !== IK.cursor && IK.entries.length > 0 && (0, sK.jsx)("button", {
+          children: ["loading" === tw.status && (0, mw.jsx)(Mw, {
+            count: Kw.h
+          }), null === yw || void 0 === yw ? void 0 : yw.entries.slice(0, Kw.h).map((ww => (0, mw.jsx)(Dw, {
+            entry: ww,
+            now: Nw,
+            onOpen: Cw
+          }, ww.key)))]
+        }), null !== yw && null !== yw.cursor && yw.entries.length > 0 && (0, mw.jsx)("button", {
           type: "button",
           className: "ProfileMatchListSeeMore SmallTextBold",
-          onClick: UK,
-          ...(0, XK.getAnalyticsClickAttributes)(vK),
-          children: tK("matchHistory:seeMore")
+          onClick: Hw,
+          ...(0, vw.getAnalyticsClickAttributes)(bw),
+          children: Yw("matchHistory:seeMore")
         })]
       })
     }
 
-    function RK(KK) {
+    function tw(ww) {
       let {
-        texts: wK,
-        source: iK,
-        now: XK,
-        onOpen: rK
-      } = KK;
+        texts: dw,
+        source: xw,
+        now: vw,
+        onOpen: Ww
+      } = ww;
       const {
-        t: QK
-      } = (0, AK.C)(), [WK, UK] = (0, pK.useState)({
+        t: Sw
+      } = (0, ow.I)(), [Cw, Hw] = (0, sw.useState)({
         entries: [],
         cursor: null,
         status: "loading",
         hidden: !1
-      }), [vK, tK] = (0, pK.useState)({
+      }), [bw, Yw] = (0, sw.useState)({
         cursor: null,
         n: 0
       });
-      return (0, pK.useEffect)((() => {
-        let KK = !1;
-        return UK((KK => ({
-          ...KK,
+      return (0, sw.useEffect)((() => {
+        let ww = !1;
+        return Hw((ww => ({
+          ...ww,
           status: "loading"
-        }))), iK.getPage(vK.cursor, aK.b).then((wK => {
-          KK || UK((KK => ({
-            entries: null === vK.cursor ? wK.entries : [...KK.entries, ...wK.entries],
-            cursor: wK.cursor,
+        }))), xw.getPage(bw.cursor, Kw.e).then((dw => {
+          ww || Hw((ww => ({
+            entries: null === bw.cursor ? dw.entries : [...ww.entries, ...dw.entries],
+            cursor: dw.cursor,
             status: "loaded",
-            hidden: wK.hidden
+            hidden: dw.hidden
           })))
         }), (() => {
-          KK || UK((KK => ({
-            ...KK,
+          ww || Hw((ww => ({
+            ...ww,
             status: "failed"
           })))
         })), () => {
-          KK = !0
+          ww = !0
         }
-      }), [iK, vK]), (0, sK.jsxs)("div", {
+      }), [xw, bw]), (0, mw.jsxs)("div", {
         className: "MatchListPaged",
-        children: [WK.hidden && (0, sK.jsx)("div", {
+        children: [Cw.hidden && (0, mw.jsx)("div", {
           className: "MatchHistoryNote SmallTextLight",
-          children: wK.hidden
-        }), !WK.hidden && "loaded" === WK.status && 0 === WK.entries.length && (0, sK.jsx)("div", {
+          children: dw.hidden
+        }), !Cw.hidden && "loaded" === Cw.status && 0 === Cw.entries.length && (0, mw.jsx)("div", {
           className: "MatchHistoryNote SmallTextLight",
-          children: wK.empty
-        }), (0, sK.jsxs)("div", {
+          children: dw.empty
+        }), (0, mw.jsxs)("div", {
           className: "MatchHistoryRows",
-          children: [WK.entries.map((KK => (0, sK.jsx)(jK, {
-            entry: KK,
-            now: XK,
-            onOpen: rK
-          }, KK.key))), "loading" === WK.status && (0, sK.jsx)(cK, {
-            count: 0 === WK.entries.length ? 5 : 2
+          children: [Cw.entries.map((ww => (0, mw.jsx)(Dw, {
+            entry: ww,
+            now: vw,
+            onOpen: Ww
+          }, ww.key))), "loading" === Cw.status && (0, mw.jsx)(Mw, {
+            count: 0 === Cw.entries.length ? 5 : 2
           })]
-        }), "failed" === WK.status && (0, sK.jsxs)("div", {
+        }), "failed" === Cw.status && (0, mw.jsxs)("div", {
           className: "MatchHistoryNote SmallTextLight",
-          children: [QK("matchHistory:loadFailed"), (0, sK.jsx)(VK.h, {
+          children: [Sw("matchHistory:loadFailed"), (0, mw.jsx)(Ow.h, {
             onClick: () => {
-              tK({
-                cursor: vK.cursor,
-                n: vK.n + 1
+              Yw({
+                cursor: bw.cursor,
+                n: bw.n + 1
               })
             },
-            children: QK("matchHistory:tryAgain")
+            children: Sw("matchHistory:tryAgain")
           })]
-        }), "loaded" === WK.status && null !== WK.cursor && (0, sK.jsx)(VK.h, {
+        }), "loaded" === Cw.status && null !== Cw.cursor && (0, mw.jsx)(Ow.h, {
           className: "MatchHistoryShowMore",
           onClick: () => {
-            tK({
-              cursor: WK.cursor,
-              n: vK.n + 1
+            Yw({
+              cursor: Cw.cursor,
+              n: bw.n + 1
             })
           },
-          children: QK("matchHistory:loadMore")
+          children: Sw("matchHistory:loadMore")
         })]
       })
     }
 
-    function cK(KK) {
+    function Mw(ww) {
       let {
-        count: wK
-      } = KK;
-      return (0, sK.jsx)(sK.Fragment, {
+        count: dw
+      } = ww;
+      return (0, mw.jsx)(mw.Fragment, {
         children: Array.from({
-          length: wK
-        }, ((KK, wK) => (0, sK.jsx)("div", {
+          length: dw
+        }, ((ww, dw) => (0, mw.jsx)("div", {
           className: "MatchHistoryRow Placeholder",
           "aria-hidden": !0
-        }, wK)))
+        }, dw)))
       })
     }
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

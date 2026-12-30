@@ -1,29 +1,29 @@
 export const id = 141;
 export const ids = [141];
 export const modules = {
-  55387: KK => {
-    function wK(KK) {
-      var wK = new Error("Cannot find module '" + KK + "'");
-      throw wK.code = "MODULE_NOT_FOUND", wK
+  55221: ww => {
+    function dw(ww) {
+      var dw = new Error("Cannot find module '" + ww + "'");
+      throw dw.code = "MODULE_NOT_FOUND", dw
     }
-    wK.keys = () => [], wK.resolve = wK, wK.id = 55387, KK.exports = wK
+    dw.keys = () => [], dw.resolve = dw, dw.id = 55221, ww.exports = dw
   },
-  55450: (KK, wK, iK) => {
-    iK.d(wK, {
-      b: () => pK,
-      f: () => aK
+  55297: (ww, dw, xw) => {
+    xw.d(dw, {
+      c: () => sw,
+      g: () => Kw
     });
-    const pK = "Sends one question to the AI",
-      aK = {
-        title: pK,
+    const sw = "Sends one question to the AI",
+      Kw = {
+        title: sw,
         "data-asks-ai": !0
       }
   },
-  55354: (KK, wK, iK) => {
-    iK.d(wK, {
-      b: () => pK
+  55196: (ww, dw, xw) => {
+    xw.d(dw, {
+      e: () => sw
     });
-    const pK = String.raw`
+    const sw = String.raw`
 	/** The ID of the player running the code.
 	 *
 	 * Lobby code usually has nobody running it, so this is null.
@@ -4453,106 +4453,106 @@ type OtherEntitySettings = {
 		nameColour: "default" | "yellow" | "lime" | "green" | "aqua" | "cyan" | "blue" | "purple" | "pink" | "red" | "orange"
 	}`
   },
-  8714: (KK, wK, iK) => {
-    function pK(KK) {
+  8600: (ww, dw, xw) => {
+    function sw(ww) {
       return {
-        notAfter: KK
+        notAfter: ww
       }
     }
-    iK.d(wK, {
-      d: () => rK,
-      e: () => QK,
-      i: () => VK,
-      l: () => pK,
-      m: () => aK,
-      o: () => AK,
-      p: () => XK,
-      r: () => WK,
-      s: () => UK
+    xw.d(dw, {
+      B: () => Cw,
+      F: () => Hw,
+      d: () => Ww,
+      h: () => Sw,
+      j: () => Ow,
+      n: () => sw,
+      r: () => Kw,
+      v: () => ow,
+      z: () => vw
     });
-    const aK = pK("\\w$."),
-      AK = pK("\\w.,");
+    const Kw = sw("\\w$."),
+      ow = sw("\\w.,");
 
-    function XK(KK) {
-      return wK => rK(wK, KK)
+    function vw(ww) {
+      return dw => Ww(dw, ww)
     }
 
-    function VK(KK) {
-      return wK => !KK.test(wK.input.slice(0, wK.index))
+    function Ow(ww) {
+      return dw => !ww.test(dw.input.slice(0, dw.index))
     }
 
-    function rK(KK, wK) {
-      return KK.index > 0 && new RegExp(`[${wK}]`).test(KK.input[KK.index - 1])
+    function Ww(ww, dw) {
+      return ww.index > 0 && new RegExp(`[${dw}]`).test(ww.input[ww.index - 1])
     }
 
-    function QK(KK, wK, iK) {
-      return function(KK) {
-        return void 0 !== KK && "function" !== typeof KK
-      }(iK) ? function(KK, wK, iK) {
-        const pK = wK.flags.replace(/[gy]/g, ""),
-          aK = new RegExp(`[^${iK}](?:${wK.source})`, `${pK}g`),
-          AK = [],
-          XK = iK => {
-            const pK = iK.index + iK[0].length;
-            return ("" === iK[0] ? vK(KK, wK, pK) : pK) - 1
+    function Sw(ww, dw, xw) {
+      return function(ww) {
+        return void 0 !== ww && "function" !== typeof ww
+      }(xw) ? function(ww, dw, xw) {
+        const sw = dw.flags.replace(/[gy]/g, ""),
+          Kw = new RegExp(`[^${xw}](?:${dw.source})`, `${sw}g`),
+          ow = [],
+          vw = xw => {
+            const sw = xw.index + xw[0].length;
+            return ("" === xw[0] ? bw(ww, dw, sw) : sw) - 1
           },
-          VK = new RegExp(`(?:${wK.source})`, `${pK}y`).exec(KK);
-        if (VK) {
-          if (AK.push(VK), !wK.global) return AK;
-          aK.lastIndex = XK(VK)
+          Ow = new RegExp(`(?:${dw.source})`, `${sw}y`).exec(ww);
+        if (Ow) {
+          if (ow.push(Ow), !dw.global) return ow;
+          Kw.lastIndex = vw(Ow)
         }
-        for (let rK = aK.exec(KK); rK; rK = aK.exec(KK)) {
-          const iK = vK(KK, wK, rK.index) - rK.index;
-          if (rK[0] = rK[0].slice(iK), rK.index += iK, AK.push(rK), !wK.global) break;
-          aK.lastIndex = XK(rK)
+        for (let Ww = Kw.exec(ww); Ww; Ww = Kw.exec(ww)) {
+          const xw = bw(ww, dw, Ww.index) - Ww.index;
+          if (Ww[0] = Ww[0].slice(xw), Ww.index += xw, ow.push(Ww), !dw.global) break;
+          Kw.lastIndex = vw(Ww)
         }
-        return AK
-      }(KK, wK, iK.notAfter) : function(KK, wK, iK) {
-        const pK = new RegExp(wK.source, `${wK.flags.replace(/[gy]/g,"")}g`),
-          aK = [];
-        for (let AK = pK.exec(KK); AK; AK = pK.exec(KK))
-          if (!iK || iK(AK)) {
-            if (aK.push(AK), !wK.global) break;
-            "" === AK[0] && (pK.lastIndex = vK(KK, wK, pK.lastIndex))
-          } else pK.lastIndex = vK(KK, wK, AK.index);
-        return aK
-      }(KK, wK, iK)
+        return ow
+      }(ww, dw, xw.notAfter) : function(ww, dw, xw) {
+        const sw = new RegExp(dw.source, `${dw.flags.replace(/[gy]/g,"")}g`),
+          Kw = [];
+        for (let ow = sw.exec(ww); ow; ow = sw.exec(ww))
+          if (!xw || xw(ow)) {
+            if (Kw.push(ow), !dw.global) break;
+            "" === ow[0] && (sw.lastIndex = bw(ww, dw, sw.lastIndex))
+          } else sw.lastIndex = bw(ww, dw, ow.index);
+        return Kw
+      }(ww, dw, xw)
     }
 
-    function WK(KK, wK, iK, pK) {
-      let aK = "",
-        AK = 0;
-      for (const XK of QK(KK, wK, iK)) aK += KK.slice(AK, XK.index) + pK(XK), AK = XK.index + XK[0].length;
-      return aK + KK.slice(AK)
+    function Cw(ww, dw, xw, sw) {
+      let Kw = "",
+        ow = 0;
+      for (const vw of Sw(ww, dw, xw)) Kw += ww.slice(ow, vw.index) + sw(vw), ow = vw.index + vw[0].length;
+      return Kw + ww.slice(ow)
     }
 
-    function UK(KK, wK, iK) {
-      const pK = [];
-      let aK = 0;
-      for (const AK of QK(KK, wK, iK)) pK.push(KK.slice(aK, AK.index)), aK = AK.index + AK[0].length;
-      return [...pK, KK.slice(aK)]
+    function Hw(ww, dw, xw) {
+      const sw = [];
+      let Kw = 0;
+      for (const ow of Sw(ww, dw, xw)) sw.push(ww.slice(Kw, ow.index)), Kw = ow.index + ow[0].length;
+      return [...sw, ww.slice(Kw)]
     }
 
-    function vK(KK, wK, iK) {
-      var pK;
-      return iK + (wK.unicode && (null !== (pK = KK.codePointAt(iK)) && void 0 !== pK ? pK : 0) > 65535 ? 2 : 1)
+    function bw(ww, dw, xw) {
+      var sw;
+      return xw + (dw.unicode && (null !== (sw = ww.codePointAt(xw)) && void 0 !== sw ? sw : 0) > 65535 ? 2 : 1)
     }
   },
-  55431: KK => {
-    function wK(KK) {
-      var wK = new Error("Cannot find module '" + KK + "'");
-      throw wK.code = "MODULE_NOT_FOUND", wK
+  55277: ww => {
+    function dw(ww) {
+      var dw = new Error("Cannot find module '" + ww + "'");
+      throw dw.code = "MODULE_NOT_FOUND", dw
     }
-    wK.keys = () => [], wK.resolve = wK, wK.id = 55431, KK.exports = wK
+    dw.keys = () => [], dw.resolve = dw, dw.id = 55277, ww.exports = dw
   },
-  55383: () => {},
-  55416: () => {},
-  55400: () => {},
-  55439: () => {},
-  55412: () => {},
-  55404: () => {},
-  55395: () => {},
-  55424: () => {}
+  55219: () => {},
+  55261: () => {},
+  55244: () => {},
+  55284: () => {},
+  55257: () => {},
+  55252: () => {},
+  55235: () => {},
+  55268: () => {}
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

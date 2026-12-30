@@ -1,73 +1,73 @@
 export const id = 21;
 export const ids = [21];
 export const modules = {
-  66455: (KK, wK, iK) => {
-    iK.r(wK), iK.d(wK, {
-      default: () => aK
+  66043: (ww, dw, xw) => {
+    xw.r(dw), xw.d(dw, {
+      default: () => Kw
     });
-    const pK = .4,
-      aK = function(KK, wK, iK, aK) {
-        let AK, {
-            localPlayerId: XK
-          } = aK,
-          VK = !1,
-          rK = null,
-          QK = null,
-          WK = null,
-          UK = 1,
-          vK = null,
-          sK = 0,
-          jK = 0;
+    const sw = .4,
+      Kw = function(ww, dw, xw, Kw) {
+        let ow, {
+            localPlayerId: vw
+          } = Kw,
+          Ow = !1,
+          Ww = null,
+          Sw = null,
+          Cw = null,
+          Hw = 1,
+          bw = null,
+          mw = 0,
+          Dw = 0;
 
-        function tK() {
-          if (vK) {
-            const KK = vK;
-            KK.fade(KK.getVolume(), 0, 500), setTimeout((() => {
-              KK.stop()
-            }), 500), vK = null
+        function Yw() {
+          if (bw) {
+            const ww = bw;
+            ww.fade(ww.getVolume(), 0, 500), setTimeout((() => {
+              ww.stop()
+            }), 500), bw = null
           }
-          jK = 0
+          Dw = 0
         }
 
-        function RK(KK) {
-          var wK;
-          if (!rK || VK || null === QK) return void(vK && tK());
-          const iK = Date.now();
-          if (!vK || iK - sK > 54e3) {
-            if (vK) {
-              const KK = vK;
-              KK.fade(KK.getVolume(), 0, 2e3), setTimeout((() => {
-                KK.stop()
+        function tw(ww) {
+          var dw;
+          if (!Ww || Ow || null === Sw) return void(bw && Yw());
+          const xw = Date.now();
+          if (!bw || xw - mw > 54e3) {
+            if (bw) {
+              const ww = bw;
+              ww.fade(ww.getVolume(), 0, 2e3), setTimeout((() => {
+                ww.stop()
               }), 2e3)
             }
-            vK = AK.playSound(XK, "crowdAmbience", pK, 1), sK = iK, jK = pK
+            bw = ow.playSound(vw, "crowdAmbience", sw, 1), mw = xw, Dw = sw
           }
-          const aK = function() {
-              if (null === QK || null === WK || !rK) return 0;
-              const KK = AK.getPositionView(rK);
-              if (!KK) return 0;
-              const wK = Math.abs(KK[2] - QK),
-                iK = Math.abs(KK[2] - WK),
-                pK = Math.min(wK, iK);
-              return Math.max(0, 1 - pK / UK)
+          const Kw = function() {
+              if (null === Sw || null === Cw || !Ww) return 0;
+              const ww = ow.getPositionView(Ww);
+              if (!ww) return 0;
+              const dw = Math.abs(ww[2] - Sw),
+                xw = Math.abs(ww[2] - Cw),
+                sw = Math.min(dw, xw);
+              return Math.max(0, 1 - sw / Hw)
             }(),
-            RK = KK / 1e3;
-          jK += (pK + .6 * aK - jK) * Math.min(1, 2 * RK), null === (wK = vK) || void 0 === wK || wK.setRelativeVolume(jK)
+            tw = ww / 1e3;
+          Dw += (sw + .6 * Kw - Dw) * Math.min(1, 2 * tw), null === (dw = bw) || void 0 === dw || dw.setRelativeVolume(Dw)
         }
         return {
-          onCreate: KK => {
-            AK = KK
+          onCreate: ww => {
+            ow = ww
           },
-          onReceivedMessageFromServer: (KK, wK) => {
-            var iK;
-            "ballState" === KK ? (rK = null !== (iK = wK.eId) && void 0 !== iK ? iK : null, rK || tK()) : "frozen" === KK ? VK = wK.frozen : "pitchInfo" === KK && (QK = wK.goalZRed, WK = wK.goalZBlue, UK = Math.abs(WK - QK) / 2)
+          onReceivedMessageFromServer: (ww, dw) => {
+            var xw;
+            "ballState" === ww ? (Ww = null !== (xw = dw.eId) && void 0 !== xw ? xw : null, Ww || Yw()) : "frozen" === ww ? Ow = dw.frozen : "pitchInfo" === ww && (Sw = dw.goalZRed, Cw = dw.goalZBlue, Hw = Math.abs(Cw - Sw) / 2)
           },
-          wv: KK => {
-            RK(KK)
+          rb: ww => {
+            tw(ww)
           }
         }
       }
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

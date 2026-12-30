@@ -1,380 +1,380 @@
 export const id = 133;
 export const ids = [133];
 export const modules = {
-  8691: (KK, wK, iK) => {
-    iK.d(wK, {
-      d: () => OK,
-      f: () => MK
+  8580: (ww, dw, xw) => {
+    xw.d(dw, {
+      c: () => jw,
+      e: () => Aw
     });
-    var pK = iK(8694),
-      aK = iK(438);
-    const AK = 120,
-      XK = 260,
-      VK = 1.15,
-      rK = 1.2,
-      QK = 2,
-      WK = 1.08,
-      UK = .8,
-      vK = .95,
-      sK = 8,
-      jK = "[\"')\\]\u300d\u300f\uff09]*",
-      tK = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${jK}$`),
-      RK = new RegExp(`[?\uff1f]${jK}$`),
-      cK = new RegExp(`[!\uff01]${jK}$`),
-      PK = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
-      uK = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
-      YK = new RegExp(`[${uK}]`),
-      qK = new RegExp(`[${uK}]|[^${uK}]+`, "g"),
-      gK = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
+    var sw = xw(8585),
+      Kw = xw(486);
+    const ow = 120,
+      vw = 260,
+      Ow = 1.15,
+      Ww = 1.2,
+      Sw = 2,
+      Cw = 1.08,
+      Hw = .8,
+      bw = .95,
+      mw = 8,
+      Dw = "[\"')\\]\u300d\u300f\uff09]*",
+      Yw = new RegExp(`[.!?\u2026\u3002\uff01\uff1f]${Dw}$`),
+      tw = new RegExp(`[?\uff1f]${Dw}$`),
+      Mw = new RegExp(`[!\uff01]${Dw}$`),
+      nw = /[,;:\u3001\uff0c\uff1b\uff1a]$/,
+      Vw = "\\u3040-\\u30ff\\u3400-\\u4dbf\\u4e00-\\u9fff\\uac00-\\ud7af\\uf900-\\ufaff",
+      Iw = new RegExp(`[${Vw}]`),
+      Nw = new RegExp(`[${Vw}]|[^${Vw}]+`, "g"),
+      Pw = /[aeiouy\u0430\u0435\u0438\u043e\u0443\u044b\u044d\u044e\u044f\u03b1\u03b5\u03b7\u03b9\u03bf\u03c5\u03c9]+/g;
 
-    function IK(KK) {
-      let wK = 2166136261;
-      for (let iK = 0; iK < KK.length; iK++) wK ^= KK.charCodeAt(iK), wK = Math.imul(wK, 16777619);
-      return (wK >>> 0) / 4294967295 * 2 - 1
+    function yw(ww) {
+      let dw = 2166136261;
+      for (let xw = 0; xw < ww.length; xw++) dw ^= ww.charCodeAt(xw), dw = Math.imul(dw, 16777619);
+      return (dw >>> 0) / 4294967295 * 2 - 1
     }
 
-    function LK(KK) {
-      var wK;
-      if (YK.test(KK)) return 1;
-      const iK = KK.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
-        pK = iK.replace(/[^0-9]/g, "");
-      if (pK.length > 0 && !/\p{L}/u.test(iK)) return Math.min(pK.length, 4);
-      const aK = null !== (wK = iK.match(gK)) && void 0 !== wK ? wK : [];
-      if (0 === aK.length) {
-        var AK, XK;
-        const KK = null !== (AK = null === (XK = iK.match(/\p{L}/gu)) || void 0 === XK ? void 0 : XK.length) && void 0 !== AK ? AK : 0;
-        return 0 === KK ? 0 : Math.min(Math.max(1, Math.round(KK / 2.5)), sK)
+    function Ew(ww) {
+      var dw;
+      if (Iw.test(ww)) return 1;
+      const xw = ww.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase(),
+        sw = xw.replace(/[^0-9]/g, "");
+      if (sw.length > 0 && !/\p{L}/u.test(xw)) return Math.min(sw.length, 4);
+      const Kw = null !== (dw = xw.match(Pw)) && void 0 !== dw ? dw : [];
+      if (0 === Kw.length) {
+        var ow, vw;
+        const ww = null !== (ow = null === (vw = xw.match(/\p{L}/gu)) || void 0 === vw ? void 0 : vw.length) && void 0 !== ow ? ow : 0;
+        return 0 === ww ? 0 : Math.min(Math.max(1, Math.round(ww / 2.5)), mw)
       }
-      const VK = iK.replace(/[^\p{L}]/gu, ""),
-        rK = aK.length > 1 && "e" === aK.at(-1) && VK.endsWith("e") && !VK.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(KK.replace(/[^\p{L}]/gu, ""));
-      return Math.min(aK.length - (rK ? 1 : 0), sK)
+      const Ow = xw.replace(/[^\p{L}]/gu, ""),
+        Ww = Kw.length > 1 && "e" === Kw.at(-1) && Ow.endsWith("e") && !Ow.endsWith("le") && !/[\u00e9\u00e8\u00ea]$/i.test(ww.replace(/[^\p{L}]/gu, ""));
+      return Math.min(Kw.length - (Ww ? 1 : 0), mw)
     }
 
-    function HK(KK) {
-      return KK.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
+    function fw(ww) {
+      return ww.toLowerCase().replace(/[^\p{L}\p{N}]/gu, "")
     }
 
-    function hK(KK) {
-      const wK = KK.replace(/[^\p{L}]/gu, "");
-      return wK.length >= 2 && wK === wK.toUpperCase() && wK !== wK.toLowerCase()
+    function Jw(ww) {
+      const dw = ww.replace(/[^\p{L}]/gu, "");
+      return dw.length >= 2 && dw === dw.toUpperCase() && dw !== dw.toLowerCase()
     }
 
-    function NK(KK, wK) {
-      var iK;
-      const sK = wK && (0, pK.m)(wK),
-        jK = null !== (iK = null === sK || void 0 === sK ? void 0 : sK.syllableMs) && void 0 !== iK ? iK : pK.e,
-        uK = function(KK) {
-          const wK = [];
-          for (const pK of (0, aK.Nc)(KK))
-            if ("string" === typeof pK)
-              for (const KK of pK.split(/(\s+)/)) {
-                if ("" === KK) continue;
-                if (/^\s+$/.test(KK)) {
-                  wK.push({
+    function pw(ww, dw) {
+      var xw;
+      const mw = dw && (0, sw.k)(dw),
+        Dw = null !== (xw = null === mw || void 0 === mw ? void 0 : mw.syllableMs) && void 0 !== xw ? xw : sw.c,
+        Vw = function(ww) {
+          const dw = [];
+          for (const sw of (0, Kw._c)(ww))
+            if ("string" === typeof sw)
+              for (const ww of sw.split(/(\s+)/)) {
+                if ("" === ww) continue;
+                if (/^\s+$/.test(ww)) {
+                  dw.push({
                     kind: "space",
-                    text: KK
+                    text: ww
                   });
                   continue
                 }
-                if (!YK.test(KK)) {
-                  wK.push({
+                if (!Iw.test(ww)) {
+                  dw.push({
                     kind: "word",
-                    text: KK,
+                    text: ww,
                     delayMs: 0
                   });
                   continue
                 }
-                let pK = !0;
-                for (const aK of null !== (iK = KK.match(qK)) && void 0 !== iK ? iK : []) {
-                  var iK;
-                  const KK = wK.at(-1);
-                  pK || "word" !== (null === KK || void 0 === KK ? void 0 : KK.kind) || YK.test(aK) || /[\p{L}\p{N}]/u.test(aK) ? (pK || wK.push({
+                let sw = !0;
+                for (const Kw of null !== (xw = ww.match(Nw)) && void 0 !== xw ? xw : []) {
+                  var xw;
+                  const ww = dw.at(-1);
+                  sw || "word" !== (null === ww || void 0 === ww ? void 0 : ww.kind) || Iw.test(Kw) || /[\p{L}\p{N}]/u.test(Kw) ? (sw || dw.push({
                     kind: "space",
                     text: "\u200b"
-                  }), wK.push({
+                  }), dw.push({
                     kind: "word",
-                    text: aK,
+                    text: Kw,
                     delayMs: 0
-                  }), pK = !1) : KK.text += aK
+                  }), sw = !1) : ww.text += Kw
                 }
-              } else wK.push({
+              } else dw.push({
                 kind: "icon",
-                text: pK.icon,
+                text: sw.icon,
                 delayMs: 0
               });
-          return wK
-        }(KK),
-        gK = [];
-      let NK = [];
-      for (const pK of uK) "space" !== pK.kind && (NK.push(pK), tK.test(pK.text) && (gK.push(NK), NK = []));
-      gK.push(NK);
-      const bK = [];
-      let CK = 0;
-      for (const pK of gK) {
-        var DK, JK;
-        const KK = null !== (DK = null === (JK = pK.at(-1)) || void 0 === JK ? void 0 : JK.text) && void 0 !== DK ? DK : "",
-          wK = RK.test(KK),
-          iK = cK.test(KK),
-          aK = pK.map((KK => "word" === KK.kind ? LK(KK.text) : 1)),
-          uK = aK.findLastIndex((KK => KK > 0));
-        for (const [RK, cK] of pK.entries()) {
-          const KK = "word" === cK.kind,
-            pK = aK[RK];
-          cK.delayMs = CK;
-          for (let aK = 0; sK && aK < pK; aK++) {
+          return dw
+        }(ww),
+        Pw = [];
+      let pw = [];
+      for (const sw of Vw) "space" !== sw.kind && (pw.push(sw), Yw.test(sw.text) && (Pw.push(pw), pw = []));
+      Pw.push(pw);
+      const Tw = [];
+      let Uw = 0;
+      for (const sw of Pw) {
+        var iw, aw;
+        const ww = null !== (iw = null === (aw = sw.at(-1)) || void 0 === aw ? void 0 : aw.text) && void 0 !== iw ? iw : "",
+          dw = tw.test(ww),
+          xw = Mw.test(ww),
+          Kw = sw.map((ww => "word" === ww.kind ? Ew(ww.text) : 1)),
+          Vw = Kw.findLastIndex((ww => ww > 0));
+        for (const [tw, Mw] of sw.entries()) {
+          const ww = "word" === Mw.kind,
+            sw = Kw[tw];
+          Mw.delayMs = Uw;
+          for (let Kw = 0; mw && Kw < sw; Kw++) {
             const {
-              intonation: AK
-            } = sK;
-            let XK = uK > 0 ? -AK.declineSemitones * (RK / uK) : 0;
-            XK += IK(`${HK(cK.text)}|${aK}`) * AK.variationSemitones;
-            const tK = Math.min(1, AK.variationSemitones);
-            let PK = sK.glideSemitones,
-              YK = 1;
-            iK && (XK += AK.exclaimLiftSemitones, YK *= VK), wK && RK === uK && (XK += AK.questionRiseSemitones * (pK > 1 ? .5 + .5 * aK / (pK - 1) : 1), aK === pK - 1 && (PK = Math.abs(PK) + AK.questionRiseSemitones / 2)), KK && hK(cK.text) && (XK += QK * tK, YK *= rK), pK > 1 && 0 === aK && (XK += UK * tK, YK *= WK), bK.push({
-              atMs: CK + aK * jK,
-              semitones: XK,
-              glideSemitones: PK,
-              durationMs: aK < pK - 1 ? Math.min(sK.durationMs, jK * vK) : sK.durationMs,
-              level: YK
+              intonation: ow
+            } = mw;
+            let vw = Vw > 0 ? -ow.declineSemitones * (tw / Vw) : 0;
+            vw += yw(`${fw(Mw.text)}|${Kw}`) * ow.variationSemitones;
+            const Yw = Math.min(1, ow.variationSemitones);
+            let nw = mw.glideSemitones,
+              Iw = 1;
+            xw && (vw += ow.exclaimLiftSemitones, Iw *= Ow), dw && tw === Vw && (vw += ow.questionRiseSemitones * (sw > 1 ? .5 + .5 * Kw / (sw - 1) : 1), Kw === sw - 1 && (nw = Math.abs(nw) + ow.questionRiseSemitones / 2)), ww && Jw(Mw.text) && (vw += Sw * Yw, Iw *= Ww), sw > 1 && 0 === Kw && (vw += Hw * Yw, Iw *= Cw), Tw.push({
+              atMs: Uw + Kw * Dw,
+              semitones: vw,
+              glideSemitones: nw,
+              durationMs: Kw < sw - 1 ? Math.min(mw.durationMs, Dw * bw) : mw.durationMs,
+              level: Iw
             })
           }
-          CK += pK * jK + (tK.test(cK.text) ? XK : PK.test(cK.text) ? AK : 0)
+          Uw += sw * Dw + (Yw.test(Mw.text) ? vw : nw.test(Mw.text) ? ow : 0)
         }
       }
       return {
-        pieces: uK.map((KK => "space" === KK.kind ? KK : "icon" === KK.kind ? {
+        pieces: Vw.map((ww => "space" === ww.kind ? ww : "icon" === ww.kind ? {
           kind: "icon",
-          icon: KK.text,
-          delayMs: KK.delayMs
+          icon: ww.text,
+          delayMs: ww.delayMs
         } : {
           kind: "word",
-          text: KK.text,
-          delayMs: KK.delayMs
+          text: ww.text,
+          delayMs: ww.delayMs
         })),
-        blips: bK
+        blips: Tw
       }
     }
-    var bK = iK(1496),
-      CK = iK(1538),
-      DK = iK(2745);
+    var Tw = xw(1567),
+      Uw = xw(1619),
+      iw = xw(2831);
 
-    function JK(KK) {
-      if ("string" === typeof KK) return KK;
-      const wK = CK.g.get().getCurrentLanguageCode();
-      return (0, bK.t)(wK, KK.translationKey, (0, bK.p)(KK.params, DK.b.shown))
+    function aw(ww) {
+      if ("string" === typeof ww) return ww;
+      const dw = Uw.f.get().getCurrentLanguageCode();
+      return (0, Tw.B)(dw, ww.translationKey, (0, Tw.x)(ww.params, iw.d.shown))
     }
 
-    function MK(KK) {
-      const wK = void 0 === KK.voice ? null : (0, pK.q)(KK.voice),
-        iK = wK && (0, pK.m)(wK);
+    function Aw(ww) {
+      const dw = void 0 === ww.voice ? null : (0, sw.m)(ww.voice),
+        xw = dw && (0, sw.k)(dw);
       return {
-        plan: NK(JK(KK.line), iK),
-        synth: iK
+        plan: pw(aw(ww.line), xw),
+        synth: xw
       }
     }
 
-    function OK(KK) {
-      const wK = [];
-      let iK = [];
-      for (const [aK, AK] of KK.entries()) {
-        var pK;
-        "space" === AK.kind && (" " !== AK.text || "icon" !== (null === (pK = KK[aK + 1]) || void 0 === pK ? void 0 : pK.kind)) ? (iK.length > 0 && wK.push(iK), wK.push([AK]), iK = []) : iK.push(AK)
+    function jw(ww) {
+      const dw = [];
+      let xw = [];
+      for (const [Kw, ow] of ww.entries()) {
+        var sw;
+        "space" === ow.kind && (" " !== ow.text || "icon" !== (null === (sw = ww[Kw + 1]) || void 0 === sw ? void 0 : sw.kind)) ? (xw.length > 0 && dw.push(xw), dw.push([ow]), xw = []) : xw.push(ow)
       }
-      return iK.length > 0 && wK.push(iK), wK
+      return xw.length > 0 && dw.push(xw), dw
     }
   },
-  66020: (KK, wK, iK) => {
-    iK.d(wK, {
-      e: () => Jw
+  65595: (ww, dw, xw) => {
+    xw.d(dw, {
+      d: () => Ad
     });
-    var pK = iK(44671),
-      aK = iK(4738),
-      AK = iK(10697),
-      XK = iK(10591);
-    const VK = AK.q.map((KK => {
-        const wK = (0, AK.j)(KK.source, KK.reach).map((KK => XK.k[KK].id)),
-          iK = "water" === KK.family;
+    var sw = xw(44682),
+      Kw = xw(4770),
+      ow = xw(10477),
+      vw = xw(10389);
+    const Ow = ow.t.map((ww => {
+        const dw = (0, ow.m)(ww.source, ww.reach).map((ww => vw.m[ww].id)),
+          xw = "water" === ww.family;
         return Object.freeze({
-          name: KK.kind,
-          family: KK.family,
-          reach: KK.reach,
-          stepTicks: iK ? 5 : 10,
-          slopeDistance: iK ? 4 : 2,
-          sourceId: XK.k[KK.source].id,
-          fallingId: XK.k[(0, AK.g)(KK.source)].id,
-          flowingIds: Object.freeze(wK),
-          makesSources: "placedWater" === KK.kind,
-          stillId: XK.k[KK.still].id
+          name: ww.kind,
+          family: ww.family,
+          reach: ww.reach,
+          stepTicks: xw ? 5 : 10,
+          slopeDistance: xw ? 4 : 2,
+          sourceId: vw.m[ww.source].id,
+          fallingId: vw.m[(0, ow.k)(ww.source)].id,
+          flowingIds: Object.freeze(dw),
+          makesSources: "placedWater" === ww.kind,
+          stillId: vw.m[ww.still].id
         })
       })),
-      rK = new Map;
-    for (const Mw of VK) rK.set(Mw.sourceId, Object.freeze({
-      kind: Mw,
+      Ww = new Map;
+    for (const jd of Ow) Ww.set(jd.sourceId, Object.freeze({
+      kind: jd,
       state: "source",
       distance: 0
-    })), rK.set(Mw.fallingId, Object.freeze({
-      kind: Mw,
+    })), Ww.set(jd.fallingId, Object.freeze({
+      kind: jd,
       state: "falling",
       distance: 0
-    })), Mw.flowingIds.forEach(((KK, wK) => {
-      rK.set(KK, Object.freeze({
-        kind: Mw,
+    })), jd.flowingIds.forEach(((ww, dw) => {
+      Ww.set(ww, Object.freeze({
+        kind: jd,
         state: "flowing",
-        distance: wK + 1
+        distance: dw + 1
       }))
     }));
-    const QK = new Uint8Array(65536);
-    for (const [Mw, Ow] of rK) QK[Mw] = "source" === Ow.state ? 1 : 2;
-    const WK = new Map;
-    for (const Mw of VK) WK.set(Mw.stillId, Mw.family);
-    XK.k.Obsidian.id, XK.k["Messy Stone"].id;
+    const Sw = new Uint8Array(65536);
+    for (const [jd, hd] of Ww) Sw[jd] = "source" === hd.state ? 1 : 2;
+    const Cw = new Map;
+    for (const jd of Ow) Cw.set(jd.stillId, jd.family);
+    vw.m.Obsidian.id, vw.m["Messy Stone"].id;
 
-    function UK(KK, wK) {
-      return wK && "water" === KK ? 2 : 0
+    function Hw(ww, dw) {
+      return dw && "water" === ww ? 2 : 0
     }
 
-    function vK() {
-      let KK = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : sK() + 1,
-        wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : AK.e,
-        iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : AK.c;
-      const pK = new Uint8Array(KK);
-      for (const AK of VK) {
-        const XK = ("water" === AK.family ? 1 : 2) << 4,
-          VK = wK && "water" === AK.family ? 128 : 0,
-          QK = XK | VK | UK(AK.family, wK);
-        for (const wK of [AK.stillId, AK.sourceId]) wK < KK && (pK[wK] = QK);
-        for (const wK of [AK.fallingId, ...AK.flowingIds]) wK < KK && (pK[wK] = iK ? XK | VK | 64 | ("flowing" !== (aK = rK.get(wK)).state ? 0 : 2 + Math.round(12 * aK.distance / aK.kind.reach)) : QK)
+    function bw() {
+      let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : mw() + 1,
+        dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : ow.h,
+        xw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : ow.e;
+      const sw = new Uint8Array(ww);
+      for (const ow of Ow) {
+        const vw = ("water" === ow.family ? 1 : 2) << 4,
+          Ow = dw && "water" === ow.family ? 128 : 0,
+          Sw = vw | Ow | Hw(ow.family, dw);
+        for (const dw of [ow.stillId, ow.sourceId]) dw < ww && (sw[dw] = Sw);
+        for (const dw of [ow.fallingId, ...ow.flowingIds]) dw < ww && (sw[dw] = xw ? vw | Ow | 64 | ("flowing" !== (Kw = Ww.get(dw)).state ? 0 : 2 + Math.round(12 * Kw.distance / Kw.kind.reach)) : Sw)
       }
-      var aK;
-      return pK
+      var Kw;
+      return sw
     }
 
-    function sK() {
-      let KK = 0;
-      for (const wK of VK) KK = Math.max(KK, wK.stillId, wK.sourceId, wK.fallingId, ...wK.flowingIds);
-      return KK
+    function mw() {
+      let ww = 0;
+      for (const dw of Ow) ww = Math.max(ww, dw.stillId, dw.sourceId, dw.fallingId, ...dw.flowingIds);
+      return ww
     }
-    var jK = iK(66010),
-      tK = iK(45790);
-    class RK {
+    var Dw = xw(65590),
+      Yw = xw(45832);
+    class tw {
       constructor() {
-        this.bounds = new Int32Array(6 * tK.f), this.next = new Float64Array(4 * tK.f), this.sent = new Float64Array(4 * tK.f), this.jF = 0, this.midX = 0, this.midY = 0, this.midZ = 0
+        this.bounds = new Int32Array(6 * Yw.f), this.next = new Float64Array(4 * Yw.f), this.sent = new Float64Array(4 * Yw.f), this.Iq = 0, this.midX = 0, this.midY = 0, this.midZ = 0
       }
-      EU(KK, wK, iK, pK, aK) {
-        this.midX = KK + pK / 2, this.midY = wK + aK / 2, this.midZ = iK + pK / 2;
-        const AK = this.bounds;
-        for (let XK = 0; XK < AK.length; XK += 6) AK[XK] = AK[XK + 1] = AK[XK + 2] = 2147483647, AK[XK + 3] = AK[XK + 4] = AK[XK + 5] = -2147483648
+      ab(ww, dw, xw, sw, Kw) {
+        this.midX = ww + sw / 2, this.midY = dw + Kw / 2, this.midZ = xw + sw / 2;
+        const ow = this.bounds;
+        for (let vw = 0; vw < ow.length; vw += 6) ow[vw] = ow[vw + 1] = ow[vw + 2] = 2147483647, ow[vw + 3] = ow[vw + 4] = ow[vw + 5] = -2147483648
       }
-      add(KK, wK, iK, pK) {
-        const aK = (KK >= this.midX ? 1 : 0) | (iK >= this.midY ? 2 : 0) | (pK >= this.midZ ? 4 : 0),
-          AK = this.bounds,
-          XK = 6 * aK;
-        AK[XK] = Math.min(AK[XK], KK), AK[XK + 1] = Math.min(AK[XK + 1], wK), AK[XK + 2] = Math.min(AK[XK + 2], pK), AK[XK + 3] = Math.max(AK[XK + 3], KK), AK[XK + 4] = Math.max(AK[XK + 4], iK), AK[XK + 5] = Math.max(AK[XK + 5], pK)
+      add(ww, dw, xw, sw) {
+        const Kw = (ww >= this.midX ? 1 : 0) | (xw >= this.midY ? 2 : 0) | (sw >= this.midZ ? 4 : 0),
+          ow = this.bounds,
+          vw = 6 * Kw;
+        ow[vw] = Math.min(ow[vw], ww), ow[vw + 1] = Math.min(ow[vw + 1], dw), ow[vw + 2] = Math.min(ow[vw + 2], sw), ow[vw + 3] = Math.max(ow[vw + 3], ww), ow[vw + 4] = Math.max(ow[vw + 4], xw), ow[vw + 5] = Math.max(ow[vw + 5], sw)
       }
-      finish(KK) {
-        const wK = this.bounds,
-          iK = this.next;
-        iK.fill(0);
-        let pK = 0;
-        for (let aK = 0; aK < wK.length; aK += 6) {
-          if (wK[aK] > wK[aK + 3]) continue;
-          const KK = wK[aK + 3] + 1 - wK[aK],
-            AK = wK[aK + 4] + 1 - wK[aK + 1],
-            XK = wK[aK + 5] + 1 - wK[aK + 2],
-            VK = 4 * pK;
-          iK[VK] = wK[aK] + KK / 2, iK[VK + 1] = wK[aK + 1] + AK / 2, iK[VK + 2] = wK[aK + 2] + XK / 2, iK[VK + 3] = Math.sqrt(KK * KK + AK * AK + XK * XK) / 2 + 8, pK++
+      finish(ww) {
+        const dw = this.bounds,
+          xw = this.next;
+        xw.fill(0);
+        let sw = 0;
+        for (let Kw = 0; Kw < dw.length; Kw += 6) {
+          if (dw[Kw] > dw[Kw + 3]) continue;
+          const ww = dw[Kw + 3] + 1 - dw[Kw],
+            ow = dw[Kw + 4] + 1 - dw[Kw + 1],
+            vw = dw[Kw + 5] + 1 - dw[Kw + 2],
+            Ow = 4 * sw;
+          xw[Ow] = dw[Kw] + ww / 2, xw[Ow + 1] = dw[Kw + 1] + ow / 2, xw[Ow + 2] = dw[Kw + 2] + vw / 2, xw[Ow + 3] = Math.sqrt(ww * ww + ow * ow + vw * vw) / 2 + 8, sw++
         }
-        this.send(KK, pK)
+        this.send(ww, sw)
       }
-      clear(KK) {
-        this.next.fill(0), this.send(KK, 0)
+      clear(ww) {
+        this.next.fill(0), this.send(ww, 0)
       }
-      send(KK, wK) {
+      send(ww, dw) {
         const {
-          next: iK,
-          sent: pK
+          next: xw,
+          sent: sw
         } = this;
-        let aK = wK === this.jF;
-        for (let AK = 0; aK && AK < iK.length; AK++) aK = iK[AK] === pK[AK];
-        aK || (pK.set(iK), this.jF = wK, KK.setLavaLights(pK, wK))
+        let Kw = dw === this.Iq;
+        for (let ow = 0; Kw && ow < xw.length; ow++) Kw = xw[ow] === sw[ow];
+        Kw || (sw.set(xw), this.Iq = dw, ww.setLavaLights(sw, dw))
       }
     }
-    var cK = iK(66025);
-    const PK = 16,
-      uK = Math.sqrt(16 / 24),
-      YK = .05,
-      qK = [
+    var Mw = xw(65603);
+    const nw = 16,
+      Vw = Math.sqrt(16 / 24),
+      Iw = .05,
+      Nw = [
         [240, 110, 32],
         [232, 98, 26]
       ],
-      gK = {
+      Pw = {
         power: [0, 0],
         lift: 0,
         spread: 0,
         count: 1,
-        blendMode: aK.d.Standard,
+        blendMode: Kw.b.Standard,
         soft: !1
       },
-      IK = {
-        colours: qK,
+      yw = {
+        colours: Nw,
         alpha: 1,
         size: [.08, .09],
         life: [2, 2],
-        ...gK,
+        ...Pw,
         hold: .95
       },
-      LK = {
-        ...IK,
-        life: [uK, uK],
+      Ew = {
+        ...yw,
+        life: [Vw, Vw],
         lift: -24,
         hold: .7
       };
 
-    function HK(KK) {
-      return Math.sqrt(2 * (KK / 4 - YK) / 24)
+    function fw(ww) {
+      return Math.sqrt(2 * (ww / 4 - Iw) / 24)
     }
 
-    function hK(KK) {
-      const wK = XK.k[KK];
-      return 0 !== KK && !wK.model && !wK.hv && !wK.transTex
+    function Jw(ww) {
+      const dw = vw.m[ww];
+      return 0 !== ww && !dw.model && !dw.eb && !dw.transTex
     }
-    const NK = [(0, jK.j)(0, ...qK), (0, jK.j)(.35, [228, 92, 24], [220, 84, 22]), (0, jK.j)(.85, [206, 70, 18], [198, 64, 16]), (0, jK.j)(1, [196, 62, 16], [188, 56, 14])],
-      bK = {
-        ...gK,
-        ramp: NK,
+    const pw = [(0, Dw.l)(0, ...Nw), (0, Dw.l)(.35, [228, 92, 24], [220, 84, 22]), (0, Dw.l)(.85, [206, 70, 18], [198, 64, 16]), (0, Dw.l)(1, [196, 62, 16], [188, 56, 14])],
+      Tw = {
+        ...Pw,
+        ramp: pw,
         size: [.09, .12],
         life: [.8, 1.4],
         shrinkFrom: .82
       },
-      CK = [0, 0, 0];
-    var DK = function(KK) {
-      return KK[KK.Free = 0] = "Free", KK[KK.Hanging = 1] = "Hanging", KK[KK.Falling = 2] = "Falling", KK
-    }(DK || {});
+      Uw = [0, 0, 0];
+    var iw = function(ww) {
+      return ww[ww.Free = 0] = "Free", ww[ww.Hanging = 1] = "Hanging", ww[ww.Falling = 2] = "Falling", ww
+    }(iw || {});
 
-    function JK() {
+    function aw() {
       return {
-        xs: new Int32Array(PK),
-        ys: new Int32Array(PK),
-        zs: new Int32Array(PK),
-        ceilings: new Uint16Array(PK)
+        xs: new Int32Array(nw),
+        ys: new Int32Array(nw),
+        zs: new Int32Array(nw),
+        ceilings: new Uint16Array(nw)
       }
     }
-    class MK {
-      constructor(KK, wK) {
-        this.lava = KK, this.fluidColumn = wK, this.hang = new jK.f(IK, 4, CK), this.land = new jK.f(bK, 4, CK), this.falls = Array.from({
+    class Aw {
+      constructor(ww, dw) {
+        this.lava = ww, this.fluidColumn = dw, this.hang = new Dw.h(yw, 4, Uw), this.land = new Dw.h(Tw, 4, Uw), this.falls = Array.from({
           length: 33
-        }, ((KK, wK) => new jK.f(function(KK) {
-          if (0 === KK) return LK;
-          const wK = HK(KK) + .05;
+        }, ((ww, dw) => new Dw.h(function(ww) {
+          if (0 === ww) return Ew;
+          const dw = fw(ww) + .05;
           return {
-            ...LK,
-            life: [wK, wK],
+            ...Ew,
+            life: [dw, dw],
             hold: .9
           }
-        }(wK), 4, CK))), this.live = JK(), this.count = 0, this.next = JK(), this.seen = 0, this.budget = 0, this.drips = Array.from({
+        }(dw), 4, Uw))), this.live = aw(), this.count = 0, this.next = aw(), this.seen = 0, this.budget = 0, this.drips = Array.from({
           length: 4
         }, (() => ({
-          phase: DK.Free,
+          phase: iw.Free,
           timer: 0,
           at: [0, 0, 0],
           drop: 0,
@@ -387,103 +387,103 @@ export const modules = {
       beginSweep() {
         this.seen = 0
       }
-      consider(KK, wK, iK, pK) {
-        let aK = iK;
-        for (; aK > iK - 2 + 1 && this.lava[KK.getBlockId(wK, aK - 1, pK)];) aK--;
-        const AK = aK - 1,
-          XK = KK.getBlockId(wK, AK, pK);
-        if (!(0, cK.e)(XK) || !this.dripsUnder(KK, wK, AK, pK)) return;
+      consider(ww, dw, xw, sw) {
+        let Kw = xw;
+        for (; Kw > xw - 2 + 1 && this.lava[ww.getBlockId(dw, Kw - 1, sw)];) Kw--;
+        const ow = Kw - 1,
+          vw = ww.getBlockId(dw, ow, sw);
+        if (!(0, Mw.h)(vw) || !this.dripsUnder(ww, dw, ow, sw)) return;
         this.seen++;
-        const VK = this.seen <= PK ? this.seen - 1 : Math.floor(Math.random() * this.seen);
-        if (VK < PK) {
-          const KK = this.next;
-          KK.xs[VK] = wK, KK.ys[VK] = AK, KK.zs[VK] = pK, KK.ceilings[VK] = XK
+        const Ow = this.seen <= nw ? this.seen - 1 : Math.floor(Math.random() * this.seen);
+        if (Ow < nw) {
+          const ww = this.next;
+          ww.xs[Ow] = dw, ww.ys[Ow] = ow, ww.zs[Ow] = sw, ww.ceilings[Ow] = vw
         }
       }
       endSweep() {
-        this.count = Math.min(this.seen, PK);
-        const KK = this.next;
-        this.next = this.live, this.live = KK
+        this.count = Math.min(this.seen, nw);
+        const ww = this.next;
+        this.next = this.live, this.live = ww
       }
-      update(KK, wK, iK) {
-        this.active > 0 && this.step(KK, wK, iK), 0 !== this.count ? (this.budget = Math.min(this.budget + Math.min(this.count / 20, 1) * wK, 1), this.budget >= 1 && this.active < 4 && this.start(KK, iK) && this.budget--) : this.budget = 0
+      update(ww, dw, xw) {
+        this.active > 0 && this.step(ww, dw, xw), 0 !== this.count ? (this.budget = Math.min(this.budget + Math.min(this.count / 20, 1) * dw, 1), this.budget >= 1 && this.active < 4 && this.start(ww, xw) && this.budget--) : this.budget = 0
       }
       reset() {
         this.count = 0, this.budget = 0;
-        for (const KK of this.drips) KK.phase = DK.Free;
+        for (const ww of this.drips) ww.phase = iw.Free;
         this.active = 0, this.hang.dispose(), this.land.dispose();
-        for (const KK of this.falls) KK.dispose()
+        for (const ww of this.falls) ww.dispose()
       }
-      dripsUnder(KK, wK, iK, pK) {
-        return 0 === KK.getBlockId(wK, iK - 1, pK) && KK.isBlockInLoadedChunk(wK, iK - 1, pK)
+      dripsUnder(ww, dw, xw, sw) {
+        return 0 === ww.getBlockId(dw, xw - 1, sw) && ww.isBlockInLoadedChunk(dw, xw - 1, sw)
       }
-      start(KK, wK) {
-        const iK = Math.floor(Math.random() * this.count),
-          pK = this.live,
-          aK = pK.xs[iK],
-          AK = pK.ys[iK],
-          VK = pK.zs[iK];
-        if (KK.getBlockId(aK, AK, VK) !== pK.ceilings[iK] || !this.lava[KK.getBlockId(aK, AK + 1, VK)] || !this.dripsUnder(KK, aK, AK, VK)) return !1;
-        const rK = this.drips.find((KK => KK.phase === DK.Free)),
-          QK = rK.at;
-        if (QK[0] = aK + .5 + .35 * (2 * Math.random() - 1), QK[1] = AK - YK, QK[2] = VK + .5 + .35 * (2 * Math.random() - 1), !this.hang.emit(KK, QK, wK)) return !1;
-        rK.phase = DK.Hanging, rK.timer = 2, rK.drop = 0, rK.speck = !1;
-        let WK = 0;
-        for (let UK = AK - 2; UK > AK - 1 - 8; UK--) {
-          const wK = KK.getBlockId(aK, UK, VK);
-          if (0 !== wK) {
-            if (XK.k[wK].hv) {
-              const iK = !hK(WK) && wK < this.fluidColumn.length && KK.drawsLoweredFluidTops() ? 15 & this.fluidColumn[wK] : 0;
-              rK.drop = Math.ceil((16 * (AK - UK - 1) + iK) / 4);
+      start(ww, dw) {
+        const xw = Math.floor(Math.random() * this.count),
+          sw = this.live,
+          Kw = sw.xs[xw],
+          ow = sw.ys[xw],
+          Ow = sw.zs[xw];
+        if (ww.getBlockId(Kw, ow, Ow) !== sw.ceilings[xw] || !this.lava[ww.getBlockId(Kw, ow + 1, Ow)] || !this.dripsUnder(ww, Kw, ow, Ow)) return !1;
+        const Ww = this.drips.find((ww => ww.phase === iw.Free)),
+          Sw = Ww.at;
+        if (Sw[0] = Kw + .5 + .35 * (2 * Math.random() - 1), Sw[1] = ow - Iw, Sw[2] = Ow + .5 + .35 * (2 * Math.random() - 1), !this.hang.emit(ww, Sw, dw)) return !1;
+        Ww.phase = iw.Hanging, Ww.timer = 2, Ww.drop = 0, Ww.speck = !1;
+        let Cw = 0;
+        for (let Hw = ow - 2; Hw > ow - 1 - 8; Hw--) {
+          const dw = ww.getBlockId(Kw, Hw, Ow);
+          if (0 !== dw) {
+            if (vw.m[dw].eb) {
+              const xw = !Jw(Cw) && dw < this.fluidColumn.length && ww.drawsLoweredFluidTops() ? 15 & this.fluidColumn[dw] : 0;
+              Ww.drop = Math.ceil((16 * (ow - Hw - 1) + xw) / 4);
               break
             }
-            if (KK.isSolidToPlayerBlockId(wK)) {
-              rK.speck = (0, cK.e)(wK), rK.drop = 4 * (AK - UK - (rK.speck ? 1 : 0));
+            if (ww.isSolidToPlayerBlockId(dw)) {
+              Ww.speck = (0, Mw.h)(dw), Ww.drop = 4 * (ow - Hw - (Ww.speck ? 1 : 0));
               break
             }
-            WK = wK
-          } else WK = wK
+            Cw = dw
+          } else Cw = dw
         }
         return this.active++, !0
       }
-      step(KK, wK, iK) {
-        for (const pK of this.drips) {
-          if (pK.phase === DK.Free) continue;
-          if (pK.timer -= wK, pK.timer > 0) continue;
-          if (pK.phase === DK.Hanging) {
-            this.falls[pK.drop].emit(KK, pK.at, iK) && (pK.phase = DK.Falling, pK.timer = pK.drop ? HK(pK.drop) + .05 : uK);
+      step(ww, dw, xw) {
+        for (const sw of this.drips) {
+          if (sw.phase === iw.Free) continue;
+          if (sw.timer -= dw, sw.timer > 0) continue;
+          if (sw.phase === iw.Hanging) {
+            this.falls[sw.drop].emit(ww, sw.at, xw) && (sw.phase = iw.Falling, sw.timer = sw.drop ? fw(sw.drop) + .05 : Vw);
             continue
           }
-          const aK = this.at;
-          aK[0] = pK.at[0], aK[1] = pK.at[1] + YK - pK.drop / 4 + .03, aK[2] = pK.at[2], pK.speck && !this.land.emit(KK, aK, iK) || (pK.phase = DK.Free, this.active--)
+          const Kw = this.at;
+          Kw[0] = sw.at[0], Kw[1] = sw.at[1] + Iw - sw.drop / 4 + .03, Kw[2] = sw.at[2], sw.speck && !this.land.emit(ww, Kw, xw) || (sw.phase = iw.Free, this.active--)
         }
       }
     }
-    class OK {
+    class jw {
       constructor() {
-        let KK = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
-          wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1e3;
-        this.marginMs = KK, this.dryMs = wK, this.in = !1, this.inSinceMs = 1 / 0, this.outSinceMs = -1 / 0, this.fresh = !1
+        let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 0,
+          dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 1e3;
+        this.marginMs = ww, this.dryMs = dw, this.in = !1, this.inSinceMs = 1 / 0, this.outSinceMs = -1 / 0, this.fresh = !1
       }
       get isIn() {
         return this.in
       }
-      update(KK, wK, iK) {
-        if (KK === this.in) return !1;
-        if (this.in = KK, KK) {
-          const KK = iK - this.outSinceMs;
-          return this.fresh = Number.isNaN(KK) || KK >= this.dryMs - this.marginMs, this.inSinceMs = iK, !1
+      update(ww, dw, xw) {
+        if (ww === this.in) return !1;
+        if (this.in = ww, ww) {
+          const ww = xw - this.outSinceMs;
+          return this.fresh = Number.isNaN(ww) || ww >= this.dryMs - this.marginMs, this.inSinceMs = xw, !1
         }
-        const pK = iK - this.inSinceMs;
-        this.outSinceMs = iK;
-        const aK = this.marginMs;
-        return wK && pK >= 250 - aK && (this.fresh || pK >= 1500 - aK)
+        const sw = xw - this.inSinceMs;
+        this.outSinceMs = xw;
+        const Kw = this.marginMs;
+        return dw && sw >= 250 - Kw && (this.fresh || sw >= 1500 - Kw)
       }
       reset() {
         this.in = !1, this.inSinceMs = 1 / 0, this.outSinceMs = -1 / 0, this.fresh = !1
       }
     }
-    class dK {
+    class hw {
       constructor() {
         this.held = !1, this.inSinceMs = 1 / 0, this.outSinceMs = -1 / 0, this.redip = !1, this.dryFromMs = 1 / 0
       }
@@ -493,19 +493,19 @@ export const modules = {
       get busy() {
         return this.held || this.inSinceMs !== 1 / 0
       }
-      update(KK, wK, iK) {
-        return KK ? (this.outSinceMs = -1 / 0, this.redip && iK - this.dryFromMs >= 1e3 && (this.redip = !1), this.dryFromMs = 1 / 0, !this.held && (this.inSinceMs === 1 / 0 && (this.inSinceMs = iK), iK - this.inSinceMs >= (this.redip ? 1e3 : 200) && (this.held = !0, this.redip = !1, !0))) : (this.inSinceMs = 1 / 0, this.held ? (this.outSinceMs === -1 / 0 && (this.outSinceMs = iK), iK - this.outSinceMs >= (wK ? 1e3 : 150) && (this.held = !1, !0)) : (this.dryFromMs === 1 / 0 && (this.dryFromMs = iK), !1))
+      update(ww, dw, xw) {
+        return ww ? (this.outSinceMs = -1 / 0, this.redip && xw - this.dryFromMs >= 1e3 && (this.redip = !1), this.dryFromMs = 1 / 0, !this.held && (this.inSinceMs === 1 / 0 && (this.inSinceMs = xw), xw - this.inSinceMs >= (this.redip ? 1e3 : 200) && (this.held = !0, this.redip = !1, !0))) : (this.inSinceMs = 1 / 0, this.held ? (this.outSinceMs === -1 / 0 && (this.outSinceMs = xw), xw - this.outSinceMs >= (dw ? 1e3 : 150) && (this.held = !1, !0)) : (this.dryFromMs === 1 / 0 && (this.dryFromMs = xw), !1))
       }
-      lift(KK) {
-        this.reset(), this.redip = !0, this.dryFromMs = KK
+      lift(ww) {
+        this.reset(), this.redip = !0, this.dryFromMs = ww
       }
       reset() {
         this.held = !1, this.inSinceMs = 1 / 0, this.outSinceMs = -1 / 0, this.redip = !1, this.dryFromMs = 1 / 0
       }
     }
-    class fK {
-      constructor(KK, wK) {
-        this.localPlayerId = KK, this.lava = wK, this.hold = new dK, this.surface = new OK(100, 800)
+    class qw {
+      constructor(ww, dw) {
+        this.localPlayerId = ww, this.lava = dw, this.hold = new hw, this.surface = new jw(100, 800)
       }
       get isInside() {
         return this.hold.isIn
@@ -513,296 +513,296 @@ export const modules = {
       get busy() {
         return this.hold.busy
       }
-      update(KK, wK) {
-        const iK = this.inLava(KK);
-        if (this.surface.update(iK, !0, wK) && this.hold.isIn) return this.hold.lift(wK), KK.setLavaMuffle(!1), !0;
-        const pK = !iK && this.hold.isIn && KK.isAlive(this.localPlayerId) && this.bodyInLava(KK);
-        return !!this.hold.update(iK, pK, wK) && (KK.setLavaMuffle(this.hold.isIn), !0)
+      update(ww, dw) {
+        const xw = this.inLava(ww);
+        if (this.surface.update(xw, !0, dw) && this.hold.isIn) return this.hold.lift(dw), ww.setLavaMuffle(!1), !0;
+        const sw = !xw && this.hold.isIn && ww.isAlive(this.localPlayerId) && this.bodyInLava(ww);
+        return !!this.hold.update(xw, sw, dw) && (ww.setLavaMuffle(this.hold.isIn), !0)
       }
-      reset(KK) {
-        this.hold.isIn && KK.setLavaMuffle(!1), this.hold.reset(), this.surface.reset()
+      reset(ww) {
+        this.hold.isIn && ww.setLavaMuffle(!1), this.hold.reset(), this.surface.reset()
       }
-      inLava(KK) {
-        const wK = KK.getCameraPosition(),
-          iK = Math.floor(wK[0]),
-          pK = Math.floor(wK[1]),
-          aK = Math.floor(wK[2]);
-        return !!(Number.isFinite(iK) && Number.isFinite(pK) && Number.isFinite(aK)) && (0 !== this.lava[KK.getBlockId(iK, pK, aK)] && KK.isAlive(this.localPlayerId))
+      inLava(ww) {
+        const dw = ww.getCameraPosition(),
+          xw = Math.floor(dw[0]),
+          sw = Math.floor(dw[1]),
+          Kw = Math.floor(dw[2]);
+        return !!(Number.isFinite(xw) && Number.isFinite(sw) && Number.isFinite(Kw)) && (0 !== this.lava[ww.getBlockId(xw, sw, Kw)] && ww.isAlive(this.localPlayerId))
       }
-      bodyInLava(KK) {
-        const wK = KK.getPositionView(this.localPlayerId);
-        if (!wK) return !1;
-        const iK = Math.floor(wK[0]),
-          pK = Math.floor(wK[1]),
-          aK = Math.floor(wK[2]);
-        return 0 !== this.lava[KK.getBlockId(iK, pK, aK)] || 0 !== this.lava[KK.getBlockId(iK, pK + 1, aK)]
+      bodyInLava(ww) {
+        const dw = ww.getPositionView(this.localPlayerId);
+        if (!dw) return !1;
+        const xw = Math.floor(dw[0]),
+          sw = Math.floor(dw[1]),
+          Kw = Math.floor(dw[2]);
+        return 0 !== this.lava[ww.getBlockId(xw, sw, Kw)] || 0 !== this.lava[ww.getBlockId(xw, sw + 1, Kw)]
       }
     }
-    var eK = iK(146),
-      oK = iK(866);
-    const FK = 20,
-      ZK = 400,
-      xK = 17 / 7,
-      yK = 17 / 3,
-      zK = 64,
-      SK = Math.ceil(5) + 1,
-      mK = Math.ceil(2) + 1,
-      TK = SK * mK * SK;
+    var uw = xw(161),
+      rw = xw(952);
+    const lw = 20,
+      kw = 400,
+      Qw = 17 / 7,
+      Rw = 17 / 3,
+      zw = 64,
+      ew = Math.ceil(5) + 1,
+      Gw = Math.ceil(2) + 1,
+      Fw = ew * Gw * ew;
 
-    function GK(KK, wK, iK, pK) {
-      const aK = wK - KK[0],
-        AK = function(KK) {
-          const wK = Math.abs(KK);
-          return wK <= 3 ? wK : 3 + (wK - 3) * (KK > 0 ? yK : xK)
-        }(iK - KK[1]),
-        XK = pK - KK[2];
-      return aK * aK + AK * AK + XK * XK
+    function Zw(ww, dw, xw, sw) {
+      const Kw = dw - ww[0],
+        ow = function(ww) {
+          const dw = Math.abs(ww);
+          return dw <= 3 ? dw : 3 + (dw - 3) * (ww > 0 ? Rw : Qw)
+        }(xw - ww[1]),
+        vw = sw - ww[2];
+      return Kw * Kw + ow * ow + vw * vw
     }
-    const EK = new Uint8Array(65536);
-    for (const Mw of function(KK) {
-        return VK.filter((wK => wK.family === KK)).flatMap((KK => [KK.stillId, KK.sourceId, KK.fallingId, ...KK.flowingIds]))
-      }("lava")) EK[Mw] = 1;
-    class kK {
-      constructor(KK) {
-        this.ear = KK, this.cubes = new Int32Array(3 * TK).fill(2147483647), this.versions = new Float64Array(TK).fill(-1), this.readAt = new Float64Array(TK).fill(-1 / 0), this.counts = new Uint8Array(TK), this.tops = new Int8Array(TK * zK).fill(-1), this.ids = new Uint16Array(zK), this.heights = new Int32Array(zK), this.next = TK, this.roundMs = -1 / 0, this.hasReread = !1, this.bestSlot = -1, this.bestColumn = 0, this.bestSq = 0
+    const Xw = new Uint8Array(65536);
+    for (const jd of function(ww) {
+        return Ow.filter((dw => dw.family === ww)).flatMap((ww => [ww.stillId, ww.sourceId, ww.fallingId, ...ww.flowingIds]))
+      }("lava")) Xw[jd] = 1;
+    class Bw {
+      constructor(ww) {
+        this.ear = ww, this.cubes = new Int32Array(3 * Fw).fill(2147483647), this.versions = new Float64Array(Fw).fill(-1), this.readAt = new Float64Array(Fw).fill(-1 / 0), this.counts = new Uint8Array(Fw), this.tops = new Int8Array(Fw * zw).fill(-1), this.ids = new Uint16Array(zw), this.heights = new Int32Array(zw), this.next = Fw, this.roundMs = -1 / 0, this.hasReread = !1, this.bestSlot = -1, this.bestColumn = 0, this.bestSq = 0
       }
       beginSweep() {
         this.hasReread = !1
       }
-      step(KK, wK) {
-        if (this.next === TK) {
-          if (wK - this.roundMs < 500) return;
-          this.next = 0, this.roundMs = wK
+      step(ww, dw) {
+        if (this.next === Fw) {
+          if (dw - this.roundMs < 500) return;
+          this.next = 0, this.roundMs = dw
         }
         const {
-          ear: iK
-        } = this, pK = Math.floor((iK[0] - FK) / 8), aK = Math.floor((iK[1] - 10 - 1) / 8), AK = Math.floor((iK[2] - FK) / 8);
-        for (let XK = 0; XK < 12 && this.next < TK; XK++) {
-          const iK = this.next++,
-            XK = pK + iK % SK,
-            VK = AK + Math.floor(iK / SK) % SK,
-            rK = aK + Math.floor(iK / (SK * SK));
-          if (this.cubeSq(XK, rK, VK) < ZK && this.refresh(KK, XK, rK, VK, wK)) return
+          ear: xw
+        } = this, sw = Math.floor((xw[0] - lw) / 8), Kw = Math.floor((xw[1] - 10 - 1) / 8), ow = Math.floor((xw[2] - lw) / 8);
+        for (let vw = 0; vw < 12 && this.next < Fw; vw++) {
+          const xw = this.next++,
+            vw = sw + xw % ew,
+            Ow = ow + Math.floor(xw / ew) % ew,
+            Ww = Kw + Math.floor(xw / (ew * ew));
+          if (this.cubeSq(vw, Ww, Ow) < kw && this.refresh(ww, vw, Ww, Ow, dw)) return
         }
       }
-      nearest(KK, wK, iK, pK, aK) {
-        for (let AK = 0; AK < 6; AK++) {
-          this.bestSlot = -1, this.bestSq = wK;
-          let AK = -1,
-            XK = wK;
-          for (let KK = 0; KK < TK; KK++) {
-            const wK = 0 === this.counts[KK] ? 1 / 0 : this.slotSq(KK);
-            wK < XK && (XK = wK, AK = KK)
+      nearest(ww, dw, xw, sw, Kw) {
+        for (let ow = 0; ow < 6; ow++) {
+          this.bestSlot = -1, this.bestSq = dw;
+          let ow = -1,
+            vw = dw;
+          for (let ww = 0; ww < Fw; ww++) {
+            const dw = 0 === this.counts[ww] ? 1 / 0 : this.slotSq(ww);
+            dw < vw && (vw = dw, ow = ww)
           }
-          if (AK < 0) return wK;
-          this.searchCube(AK, iK, pK);
-          for (let KK = 0; KK < TK; KK++) KK !== AK && 0 !== this.counts[KK] && this.slotSq(KK) < this.bestSq && this.searchCube(KK, iK, pK);
-          const VK = this.bestSlot;
-          if (VK < 0) return wK;
-          const rK = VK * zK + this.bestColumn,
-            QK = 8 * this.cubes[3 * VK] + this.bestColumn % 8,
-            WK = 8 * this.cubes[3 * VK + 1] + this.tops[rK],
-            UK = 8 * this.cubes[3 * VK + 2] + Math.floor(this.bestColumn / 8);
-          if (aK.id = KK.getBlockId(QK, WK, UK), 0 !== EK[aK.id] && 0 === KK.getBlockId(QK, WK + 1, UK)) return aK.cell[0] = QK, aK.cell[1] = WK, aK.cell[2] = UK, this.bestSq;
-          this.markUnread(VK), this.hasReread ? (this.tops[rK] = -1, this.counts[VK]--) : (this.hasReread = !0, this.refresh(KK, this.cubes[3 * VK], this.cubes[3 * VK + 1], this.cubes[3 * VK + 2], performance.now()))
+          if (ow < 0) return dw;
+          this.searchCube(ow, xw, sw);
+          for (let ww = 0; ww < Fw; ww++) ww !== ow && 0 !== this.counts[ww] && this.slotSq(ww) < this.bestSq && this.searchCube(ww, xw, sw);
+          const Ow = this.bestSlot;
+          if (Ow < 0) return dw;
+          const Ww = Ow * zw + this.bestColumn,
+            Sw = 8 * this.cubes[3 * Ow] + this.bestColumn % 8,
+            Cw = 8 * this.cubes[3 * Ow + 1] + this.tops[Ww],
+            Hw = 8 * this.cubes[3 * Ow + 2] + Math.floor(this.bestColumn / 8);
+          if (Kw.id = ww.getBlockId(Sw, Cw, Hw), 0 !== Xw[Kw.id] && 0 === ww.getBlockId(Sw, Cw + 1, Hw)) return Kw.cell[0] = Sw, Kw.cell[1] = Cw, Kw.cell[2] = Hw, this.bestSq;
+          this.markUnread(Ow), this.hasReread ? (this.tops[Ww] = -1, this.counts[Ow]--) : (this.hasReread = !0, this.refresh(ww, this.cubes[3 * Ow], this.cubes[3 * Ow + 1], this.cubes[3 * Ow + 2], performance.now()))
         }
-        return wK
+        return dw
       }
       reset() {
-        this.roundMs !== -1 / 0 && (this.versions.fill(-1), this.readAt.fill(-1 / 0), this.counts.fill(0), this.next = TK, this.roundMs = -1 / 0)
+        this.roundMs !== -1 / 0 && (this.versions.fill(-1), this.readAt.fill(-1 / 0), this.counts.fill(0), this.next = Fw, this.roundMs = -1 / 0)
       }
-      searchCube(KK, wK, iK) {
-        const pK = 8 * this.cubes[3 * KK],
-          aK = 8 * this.cubes[3 * KK + 1],
-          AK = 8 * this.cubes[3 * KK + 2];
-        for (let XK = 0; XK < zK; XK++) {
-          const VK = this.tops[KK * zK + XK];
-          if (VK < 0) continue;
-          const rK = pK + XK % 8,
-            QK = aK + VK,
-            WK = AK + Math.floor(XK / 8),
-            UK = GK(this.ear, rK + .5, QK + 1, WK + .5);
-          UK < this.bestSq && (rK + .5 - wK[0]) ** 2 + (QK + 1 - wK[1]) ** 2 + (WK + .5 - wK[2]) ** 2 >= iK * iK && (this.bestSq = UK, this.bestSlot = KK, this.bestColumn = XK)
+      searchCube(ww, dw, xw) {
+        const sw = 8 * this.cubes[3 * ww],
+          Kw = 8 * this.cubes[3 * ww + 1],
+          ow = 8 * this.cubes[3 * ww + 2];
+        for (let vw = 0; vw < zw; vw++) {
+          const Ow = this.tops[ww * zw + vw];
+          if (Ow < 0) continue;
+          const Ww = sw + vw % 8,
+            Sw = Kw + Ow,
+            Cw = ow + Math.floor(vw / 8),
+            Hw = Zw(this.ear, Ww + .5, Sw + 1, Cw + .5);
+          Hw < this.bestSq && (Ww + .5 - dw[0]) ** 2 + (Sw + 1 - dw[1]) ** 2 + (Cw + .5 - dw[2]) ** 2 >= xw * xw && (this.bestSq = Hw, this.bestSlot = ww, this.bestColumn = vw)
         }
       }
-      refresh(KK, wK, iK, pK, aK) {
-        var AK;
-        const XK = eK.b.mod(wK, SK) + SK * (eK.b.mod(pK, SK) + SK * eK.b.mod(iK, mK)),
-          VK = this.cubes[3 * XK] === wK && this.cubes[3 * XK + 1] === iK && this.cubes[3 * XK + 2] === pK,
-          rK = oK.k.TU / 8,
-          QK = Math.floor(wK / rK),
-          WK = Math.floor(iK / rK),
-          UK = Math.floor(pK / rK),
-          vK = KK.getChunkVersion(QK, WK, UK);
-        if (null === vK) return this.counts[XK] = 0, this.markUnread(XK), !1;
-        const sK = eK.b.mod(iK, rK) === rK - 1 ? vK + (null !== (AK = KK.getChunkVersion(QK, WK + 1, UK)) && void 0 !== AK ? AK : 0) : vK;
-        if (VK && (this.versions[XK] === sK || aK - this.readAt[XK] < 5e3)) return !1;
-        this.cubes[3 * XK] = wK, this.cubes[3 * XK + 1] = iK, this.cubes[3 * XK + 2] = pK, this.versions[XK] = sK, this.readAt[XK] = aK;
-        const jK = 8 * wK,
-          tK = 8 * iK,
-          RK = 8 * pK,
+      refresh(ww, dw, xw, sw, Kw) {
+        var ow;
+        const vw = uw.d.mod(dw, ew) + ew * (uw.d.mod(sw, ew) + ew * uw.d.mod(xw, Gw)),
+          Ow = this.cubes[3 * vw] === dw && this.cubes[3 * vw + 1] === xw && this.cubes[3 * vw + 2] === sw,
+          Ww = rw.f.Ub / 8,
+          Sw = Math.floor(dw / Ww),
+          Cw = Math.floor(xw / Ww),
+          Hw = Math.floor(sw / Ww),
+          bw = ww.getChunkVersion(Sw, Cw, Hw);
+        if (null === bw) return this.counts[vw] = 0, this.markUnread(vw), !1;
+        const mw = uw.d.mod(xw, Ww) === Ww - 1 ? bw + (null !== (ow = ww.getChunkVersion(Sw, Cw + 1, Hw)) && void 0 !== ow ? ow : 0) : bw;
+        if (Ow && (this.versions[vw] === mw || Kw - this.readAt[vw] < 5e3)) return !1;
+        this.cubes[3 * vw] = dw, this.cubes[3 * vw + 1] = xw, this.cubes[3 * vw + 2] = sw, this.versions[vw] = mw, this.readAt[vw] = Kw;
+        const Dw = 8 * dw,
+          Yw = 8 * xw,
+          tw = 8 * sw,
           {
-            ids: cK,
-            heights: PK,
-            tops: uK
+            ids: Mw,
+            heights: nw,
+            tops: Vw
           } = this;
-        KK.readColumnTops(jK, RK, jK + 8, RK + 8, tK, tK + 8, EK, cK, PK);
-        let YK = 0;
-        for (let qK = 0; qK < zK; qK++) {
-          let wK = -1;
-          if (0 !== cK[qK]) {
-            const iK = jK + qK % 8,
-              pK = PK[qK],
-              aK = RK + Math.floor(qK / 8);
-            KK.isBlockInLoadedChunk(iK, pK + 1, aK) && 0 === KK.getBlockId(iK, pK + 1, aK) && (wK = pK - tK, YK++)
+        ww.readColumnTops(Dw, tw, Dw + 8, tw + 8, Yw, Yw + 8, Xw, Mw, nw);
+        let Iw = 0;
+        for (let Nw = 0; Nw < zw; Nw++) {
+          let dw = -1;
+          if (0 !== Mw[Nw]) {
+            const xw = Dw + Nw % 8,
+              sw = nw[Nw],
+              Kw = tw + Math.floor(Nw / 8);
+            ww.isBlockInLoadedChunk(xw, sw + 1, Kw) && 0 === ww.getBlockId(xw, sw + 1, Kw) && (dw = sw - Yw, Iw++)
           }
-          uK[XK * zK + qK] = wK
+          Vw[vw * zw + Nw] = dw
         }
-        return this.counts[XK] = YK, !0
+        return this.counts[vw] = Iw, !0
       }
-      markUnread(KK) {
-        this.versions[KK] = -1, this.readAt[KK] = -1 / 0
+      markUnread(ww) {
+        this.versions[ww] = -1, this.readAt[ww] = -1 / 0
       }
-      slotSq(KK) {
-        return this.cubeSq(this.cubes[3 * KK], this.cubes[3 * KK + 1], this.cubes[3 * KK + 2])
+      slotSq(ww) {
+        return this.cubeSq(this.cubes[3 * ww], this.cubes[3 * ww + 1], this.cubes[3 * ww + 2])
       }
-      cubeSq(KK, wK, iK) {
+      cubeSq(ww, dw, xw) {
         const {
-          ear: pK
+          ear: sw
         } = this;
-        return GK(pK, eK.b.clamp(pK[0], 8 * KK + .5, 8 * (KK + 1) - .5), eK.b.clamp(pK[1], 8 * wK + 1, 8 * (wK + 1)), eK.b.clamp(pK[2], 8 * iK + .5, 8 * (iK + 1) - .5))
+        return Zw(sw, uw.d.clamp(sw[0], 8 * ww + .5, 8 * (ww + 1) - .5), uw.d.clamp(sw[1], 8 * dw + 1, 8 * (dw + 1)), uw.d.clamp(sw[2], 8 * xw + .5, 8 * (xw + 1) - .5))
       }
     }
-    var lK = iK(14391);
-    const nK = [.5, .75],
-      BK = [.9, 1.1],
-      Kw = oK.k.Pj * oK.k.playerEyeToHeightRatio;
-    class ww {
-      constructor(KK) {
-        let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : pw;
-        this.localPlayerId = KK, this.ambientLoops = wK, this.loops = [null, null], this.levels = [0, 0], this.quietAt = [1 / 0, 1 / 0], this.placed = [
+    var Lw = xw(14125);
+    const gw = [.5, .75],
+      wd = [.9, 1.1],
+      dd = rw.f.hD * rw.f.playerEyeToHeightRatio;
+    class xd {
+      constructor(ww) {
+        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Kd;
+        this.localPlayerId = ww, this.ambientLoops = dw, this.loops = [null, null], this.levels = [0, 0], this.quietAt = [1 / 0, 1 / 0], this.placed = [
           [0, 0, 0],
           [0, 0, 0]
-        ], this.ear = [0, 0, 0], this.far = new kK(this.ear), this.nearest = [0, 0, 0], this.nearestSq = ZK, this.nearestCell = [0, 0, 0], this.nearestId = 0, this.firstCell = [0, 0, 0], this.firstId = 0, this.secondCell = [0, 0, 0], this.secondId = 0, this.second = [0, 0, 0], this.found = {
+        ], this.ear = [0, 0, 0], this.far = new Bw(this.ear), this.nearest = [0, 0, 0], this.nearestSq = kw, this.nearestCell = [0, 0, 0], this.nearestId = 0, this.firstCell = [0, 0, 0], this.firstId = 0, this.secondCell = [0, 0, 0], this.secondId = 0, this.second = [0, 0, 0], this.found = {
           cell: [0, 0, 0],
           id: 0
         }, this.popAt = [0, 0, 0], this.popSettings = {
-          ki: this.popAt,
+          vs: this.popAt,
           maxHearDist: 6,
           refDistance: 2
         }, this.loopsOn = !0
       }
-      readAhead(KK, wK) {
-        this.loopsOn && this.far.step(KK, wK)
+      readAhead(ww, dw) {
+        this.loopsOn && this.far.step(ww, dw)
       }
-      beginSweep(KK) {
-        Vw(this.ear, KK[0], KK[1] + Kw, KK[2]), this.far.beginSweep(), this.nearestSq = ZK, this.loopsOn = this.ambientLoops()
+      beginSweep(ww) {
+        Wd(this.ear, ww[0], ww[1] + dd, ww[2]), this.far.beginSweep(), this.nearestSq = kw, this.loopsOn = this.ambientLoops()
       }
-      offer(KK, wK, iK, pK) {
+      offer(ww, dw, xw, sw) {
         if (!this.loopsOn) return;
-        const aK = GK(this.ear, KK + .5, wK + 1, iK + .5);
-        aK < this.nearestSq && (this.nearestSq = aK, Vw(this.nearestCell, KK, wK, iK), Xw(this.nearest, this.nearestCell), this.nearestId = pK)
+        const Kw = Zw(this.ear, ww + .5, dw + 1, xw + .5);
+        Kw < this.nearestSq && (this.nearestSq = Kw, Wd(this.nearestCell, ww, dw, xw), Od(this.nearest, this.nearestCell), this.nearestId = sw)
       }
-      endSweep(KK, wK, iK, pK) {
-        const aK = this.loopsOn ? this.far.nearest(KK, this.nearestSq, this.ear, 0, this.found) : this.nearestSq;
-        aK < this.nearestSq && (this.nearestSq = aK, Aw(this.nearestCell, this.found.cell), Xw(this.nearest, this.nearestCell), this.nearestId = this.found.id);
-        const AK = this.nearestSq < ZK;
-        if (!this.loopsOn || !AK && !pK) return this.quieten(0), void this.quieten(1);
-        AK || (Vw(this.nearest, this.ear[0], this.ear[1] - Kw, this.ear[2]), this.nearestId = -1), this.loops[1] && aw(this.nearest[0], this.nearest[1], this.nearest[2], this.placed[1]) < aw(this.nearest[0], this.nearest[1], this.nearest[2], this.placed[0]) && (this.loops.reverse(), this.placed.reverse(), this.levels.reverse(), this.quietAt.reverse(), Aw(this.secondCell, this.firstCell), this.secondId = this.firstId, Aw(this.second, this.placed[1])), this.place(KK, 0, this.nearest, pK ? .5 : 0), Aw(this.firstCell, this.nearestCell), this.firstId = this.nearestId, this.pickSecond(KK, wK, iK) ? this.place(KK, 1, this.second) : this.quieten(1)
+      endSweep(ww, dw, xw, sw) {
+        const Kw = this.loopsOn ? this.far.nearest(ww, this.nearestSq, this.ear, 0, this.found) : this.nearestSq;
+        Kw < this.nearestSq && (this.nearestSq = Kw, vd(this.nearestCell, this.found.cell), Od(this.nearest, this.nearestCell), this.nearestId = this.found.id);
+        const ow = this.nearestSq < kw;
+        if (!this.loopsOn || !ow && !sw) return this.quieten(0), void this.quieten(1);
+        ow || (Wd(this.nearest, this.ear[0], this.ear[1] - dd, this.ear[2]), this.nearestId = -1), this.loops[1] && od(this.nearest[0], this.nearest[1], this.nearest[2], this.placed[1]) < od(this.nearest[0], this.nearest[1], this.nearest[2], this.placed[0]) && (this.loops.reverse(), this.placed.reverse(), this.levels.reverse(), this.quietAt.reverse(), vd(this.secondCell, this.firstCell), this.secondId = this.firstId, vd(this.second, this.placed[1])), this.place(ww, 0, this.nearest, sw ? .5 : 0), vd(this.firstCell, this.nearestCell), this.firstId = this.nearestId, this.pickSecond(ww, dw, xw) ? this.place(ww, 1, this.second) : this.quieten(1)
       }
-      pop(KK, wK) {
-        var iK;
-        if (aw(wK[0], wK[1], wK[2], this.ear) > 36) return;
-        const pK = (0, lK.f)("lavaPop");
-        pK && (Aw(this.popAt, wK), null === (iK = KK.playSound(this.localPlayerId, pK, rw(nK), rw(BK), this.popSettings)) || void 0 === iK || iK.setPannerAttr(iw))
+      pop(ww, dw) {
+        var xw;
+        if (od(dw[0], dw[1], dw[2], this.ear) > 36) return;
+        const sw = (0, Lw.g)("lavaPop");
+        sw && (vd(this.popAt, dw), null === (xw = ww.playSound(this.localPlayerId, sw, Sd(gw), Sd(wd), this.popSettings)) || void 0 === xw || xw.setPannerAttr(sd))
       }
-      loopAt(KK) {
-        return this.loops[KK] ? this.placed[KK] : null
+      loopAt(ww) {
+        return this.loops[ww] ? this.placed[ww] : null
       }
       stop() {
         this.stopLoop(0), this.stopLoop(1), this.far.reset()
       }
-      pickSecond(KK, wK, iK) {
+      pickSecond(ww, dw, xw) {
         let {
-          xs: pK,
-          ys: aK,
-          zs: AK,
-          blockIds: XK
-        } = wK, VK = -1, rK = ZK;
-        for (let cK = 0; cK < iK; cK++) {
-          const KK = pK[cK] + .5,
-            wK = aK[cK] + 1,
-            iK = AK[cK] + .5;
-          if (aw(KK, wK, iK, this.nearest) < 25) continue;
-          const XK = GK(this.ear, KK, wK, iK);
-          XK < rK && (rK = XK, VK = cK)
+          xs: sw,
+          ys: Kw,
+          zs: ow,
+          blockIds: vw
+        } = dw, Ow = -1, Ww = kw;
+        for (let Mw = 0; Mw < xw; Mw++) {
+          const ww = sw[Mw] + .5,
+            dw = Kw[Mw] + 1,
+            xw = ow[Mw] + .5;
+          if (od(ww, dw, xw, this.nearest) < 25) continue;
+          const vw = Zw(this.ear, ww, dw, xw);
+          vw < Ww && (Ww = vw, Ow = Mw)
         }
-        const QK = this.far.nearest(KK, rK, this.nearest, 5, this.found),
-          WK = QK < rK;
-        rK = QK;
-        const [UK, vK, sK] = this.secondCell, [jK, tK, RK] = this.second;
-        if (this.loops[1] && KK.getBlockId(UK, vK, sK) === this.secondId && 0 === KK.getBlockId(UK, vK + 1, sK) && aw(jK, tK, RK, this.nearest) >= 25 && Math.sqrt(GK(this.ear, jK, tK, RK)) < Math.min(FK, Math.sqrt(rK) + 2)) return !0;
-        if (WK) Aw(this.secondCell, this.found.cell), this.secondId = this.found.id;
+        const Sw = this.far.nearest(ww, Ww, this.nearest, 5, this.found),
+          Cw = Sw < Ww;
+        Ww = Sw;
+        const [Hw, bw, mw] = this.secondCell, [Dw, Yw, tw] = this.second;
+        if (this.loops[1] && ww.getBlockId(Hw, bw, mw) === this.secondId && 0 === ww.getBlockId(Hw, bw + 1, mw) && od(Dw, Yw, tw, this.nearest) >= 25 && Math.sqrt(Zw(this.ear, Dw, Yw, tw)) < Math.min(lw, Math.sqrt(Ww) + 2)) return !0;
+        if (Cw) vd(this.secondCell, this.found.cell), this.secondId = this.found.id;
         else {
-          if (!(VK >= 0)) return !1;
-          Vw(this.secondCell, pK[VK], aK[VK], AK[VK]), this.secondId = XK[VK]
+          if (!(Ow >= 0)) return !1;
+          Wd(this.secondCell, sw[Ow], Kw[Ow], ow[Ow]), this.secondId = vw[Ow]
         }
-        return Xw(this.second, this.secondCell), !0
+        return Od(this.second, this.secondCell), !0
       }
-      place(KK, wK, iK) {
-        let pK = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-        const aK = Math.sqrt(GK(this.ear, iK[0], iK[1], iK[2])),
-          AK = Math.max(pK, .5 * Math.max(0, 1 - aK / FK) ** 1.5);
-        Aw(this.placed[wK], iK), this.quietAt[wK] = 1 / 0;
-        let XK = this.loops[wK];
-        var VK;
-        (XK || (XK = this.loops[wK] = KK.playSound(this.localPlayerId, "lavaNear", 0, 1, void 0, !0), this.levels[wK] = 0), Math.abs(AK - this.levels[wK]) > .002) && (this.levels[wK] = AK, null === (VK = XK) || void 0 === VK || VK.fadeRelativeVolume(AK, 550))
+      place(ww, dw, xw) {
+        let sw = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+        const Kw = Math.sqrt(Zw(this.ear, xw[0], xw[1], xw[2])),
+          ow = Math.max(sw, .5 * Math.max(0, 1 - Kw / lw) ** 1.5);
+        vd(this.placed[dw], xw), this.quietAt[dw] = 1 / 0;
+        let vw = this.loops[dw];
+        var Ow;
+        (vw || (vw = this.loops[dw] = ww.playSound(this.localPlayerId, "lavaNear", 0, 1, void 0, !0), this.levels[dw] = 0), Math.abs(ow - this.levels[dw]) > .002) && (this.levels[dw] = ow, null === (Ow = vw) || void 0 === Ow || Ow.fadeRelativeVolume(ow, 550))
       }
-      quieten(KK) {
-        const wK = this.loops[KK];
-        if (!wK) return;
-        const iK = performance.now();
-        this.quietAt[KK] === 1 / 0 ? (this.quietAt[KK] = iK, this.levels[KK] = 0, wK.fadeRelativeVolume(0, 550)) : iK - this.quietAt[KK] >= 550 && this.stopLoop(KK)
+      quieten(ww) {
+        const dw = this.loops[ww];
+        if (!dw) return;
+        const xw = performance.now();
+        this.quietAt[ww] === 1 / 0 ? (this.quietAt[ww] = xw, this.levels[ww] = 0, dw.fadeRelativeVolume(0, 550)) : xw - this.quietAt[ww] >= 550 && this.stopLoop(ww)
       }
-      stopLoop(KK) {
-        var wK;
-        null === (wK = this.loops[KK]) || void 0 === wK || wK.stop(), this.loops[KK] = null, this.levels[KK] = 0, this.quietAt[KK] = 1 / 0
+      stopLoop(ww) {
+        var dw;
+        null === (dw = this.loops[ww]) || void 0 === dw || dw.stop(), this.loops[ww] = null, this.levels[ww] = 0, this.quietAt[ww] = 1 / 0
       }
     }
-    const iw = {
+    const sd = {
       panningModel: "equalpower",
       refDistance: 2
     };
 
-    function pw() {
+    function Kd() {
       return !0
     }
 
-    function aw(KK, wK, iK, pK) {
-      return (KK - pK[0]) ** 2 + (wK - pK[1]) ** 2 + (iK - pK[2]) ** 2
+    function od(ww, dw, xw, sw) {
+      return (ww - sw[0]) ** 2 + (dw - sw[1]) ** 2 + (xw - sw[2]) ** 2
     }
 
-    function Aw(KK, wK) {
-      KK[0] = wK[0], KK[1] = wK[1], KK[2] = wK[2]
+    function vd(ww, dw) {
+      ww[0] = dw[0], ww[1] = dw[1], ww[2] = dw[2]
     }
 
-    function Xw(KK, wK) {
-      Vw(KK, wK[0] + .5, wK[1] + 1, wK[2] + .5)
+    function Od(ww, dw) {
+      Wd(ww, dw[0] + .5, dw[1] + 1, dw[2] + .5)
     }
 
-    function Vw(KK, wK, iK, pK) {
-      KK[0] = wK, KK[1] = iK, KK[2] = pK
+    function Wd(ww, dw, xw, sw) {
+      ww[0] = dw, ww[1] = xw, ww[2] = sw
     }
 
-    function rw(KK) {
-      let [wK, iK] = KK;
-      return wK + Math.random() * (iK - wK)
+    function Sd(ww) {
+      let [dw, xw] = ww;
+      return dw + Math.random() * (xw - dw)
     }
-    const Qw = 17,
-      Ww = Math.ceil(4.25),
-      Uw = 64,
-      vw = 6 - .3 * Math.SQRT2,
-      sw = {
+    const Cd = 17,
+      Hd = Math.ceil(4.25),
+      bd = 64,
+      md = 6 - .3 * Math.SQRT2,
+      Dd = {
         colours: [
           [255, 205, 95],
           [255, 120, 35]
@@ -814,10 +814,10 @@ export const modules = {
         lift: -.1,
         spread: .3,
         count: 1,
-        blendMode: aK.d.Add,
+        blendMode: Kw.b.Add,
         soft: !1
       },
-      jw = {
+      Yd = {
         colours: [
           [255, 185, 60],
           [255, 85, 20]
@@ -829,10 +829,10 @@ export const modules = {
         lift: -9,
         spread: .55,
         count: 6,
-        blendMode: aK.d.Add,
+        blendMode: Kw.b.Add,
         soft: !1
       },
-      tw = {
+      td = {
         colours: [
           [72, 66, 64],
           [46, 43, 43]
@@ -844,48 +844,48 @@ export const modules = {
         lift: .1,
         spread: .15,
         count: 1,
-        blendMode: aK.d.Standard,
+        blendMode: Kw.b.Standard,
         soft: !1,
         texture: "pixel_puff_6"
       },
-      Rw = {
-        ...tw,
+      cd = {
+        ...td,
         size: [.165, .3],
         life: [2.2, 3.4],
         power: [.3, .5],
         lift: .08,
         spread: .12
       },
-      Pw = [.45, 0, .45],
-      uw = [.04, 0, .04],
-      Yw = [.08, 0, .08],
-      qw = [.35, 0, .35];
+      Md = [.45, 0, .45],
+      nd = [.04, 0, .04],
+      Vd = [.08, 0, .08],
+      Id = [.35, 0, .35];
 
-    function gw(KK, wK) {
-      return Math.ceil((wK * KK.life[1] + 1) * KK.count)
+    function Nd(ww, dw) {
+      return Math.ceil((dw * ww.life[1] + 1) * ww.count)
     }
-    const Iw = gw(sw, 4),
-      Lw = gw(jw, .5),
-      Hw = gw(tw, .5),
-      hw = gw(Rw, .6);
+    const Pd = Nd(Dd, 4),
+      yd = Nd(Yd, .5),
+      Ed = Nd(td, .5),
+      fd = Nd(cd, .6);
 
-    function Nw(KK, wK, iK, pK, aK, AK, XK) {
-      KK.xs[wK] = iK, KK.ys[wK] = pK, KK.zs[wK] = aK, KK.blockIds[wK] = AK, KK.surfaceYs[wK] = XK
+    function Jd(ww, dw, xw, sw, Kw, ow, vw) {
+      ww.xs[dw] = xw, ww.ys[dw] = sw, ww.zs[dw] = Kw, ww.blockIds[dw] = ow, ww.surfaceYs[dw] = vw
     }
 
-    function bw() {
+    function pd() {
       return {
-        xs: new Int32Array(Uw),
-        ys: new Int32Array(Uw),
-        zs: new Int32Array(Uw),
-        blockIds: new Uint16Array(Uw),
-        surfaceYs: new Float32Array(Uw)
+        xs: new Int32Array(bd),
+        ys: new Int32Array(bd),
+        zs: new Int32Array(bd),
+        blockIds: new Uint16Array(bd),
+        surfaceYs: new Float32Array(bd)
       }
     }
-    class Cw {
-      constructor(KK) {
-        let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-        this.localPlayerId = KK, this.sounds = wK, this.lava = EK, this.fluidColumn = vK(), this.embers = new jK.f(sw, Iw, Pw), this.pops = new jK.f(jw, Lw, uw), this.popSmoke = new jK.f(tw, Hw, Yw), this.smoke = new jK.f(Rw, hw, qw), this.drips = new MK(this.lava, this.fluidColumn), this.dripping = !1, this.drawsParticles = !0, this.live = bw(), this.count = 0, this.next = bw(), this.seen = 0, this.nearLive = bw(), this.nearCount = 0, this.nearNext = bw(), this.nearSeen = 0, this.lavaNear = !1, this.lavaSeen = !1, this.eye = void 0, this.ear = [0, 0, 0], this.feetY = 0, this.band = 4, this.x0 = 0, this.y0 = 0, this.z0 = 0, this.lastSweepMs = -1 / 0, this.ids = new Uint16Array(Ww * Qw), this.heights = new Int32Array(Ww * Qw), this.emberBudget = 0, this.popBudget = 0, this.smokeBudget = 0, this.frame = 0, this.centre = [0, 0, 0], this.lights = new RK, this.eye = wK ? new fK(KK, this.lava) : null
+    class Td {
+      constructor(ww) {
+        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+        this.localPlayerId = ww, this.sounds = dw, this.lava = Xw, this.fluidColumn = bw(), this.embers = new Dw.h(Dd, Pd, Md), this.pops = new Dw.h(Yd, yd, nd), this.popSmoke = new Dw.h(td, Ed, Vd), this.smoke = new Dw.h(cd, fd, Id), this.drips = new Aw(this.lava, this.fluidColumn), this.dripping = !1, this.drawsParticles = !0, this.live = pd(), this.count = 0, this.next = pd(), this.seen = 0, this.nearLive = pd(), this.nearCount = 0, this.nearNext = pd(), this.nearSeen = 0, this.lavaNear = !1, this.lavaSeen = !1, this.eye = void 0, this.ear = [0, 0, 0], this.feetY = 0, this.band = 4, this.x0 = 0, this.y0 = 0, this.z0 = 0, this.lastSweepMs = -1 / 0, this.ids = new Uint16Array(Hd * Cd), this.heights = new Int32Array(Hd * Cd), this.emberBudget = 0, this.popBudget = 0, this.smokeBudget = 0, this.frame = 0, this.centre = [0, 0, 0], this.lights = new tw, this.eye = dw ? new qw(ww, this.lava) : null
       }
       get sourceCount() {
         return this.count
@@ -893,288 +893,288 @@ export const modules = {
       drawNoParticles() {
         this.embers.hide(), this.pops.hide(), this.popSmoke.hide(), this.drawsParticles = !1, this.drips.reset(), this.smoke.hide()
       }
-      onAfterRender(KK, wK) {
+      onAfterRender(ww, dw) {
         this.frame++;
-        const iK = KK.particlesEnabled();
-        if (!iK && !this.sounds) return void this.reset(KK);
-        const pK = this.eye;
-        pK && (this.lavaNear || pK.busy) && pK.update(KK, performance.now()) && (this.lastSweepMs = -1 / 0);
-        const aK = iK && this.drawsParticles;
-        if (this.dripping && !aK && this.drips.reset(), this.dripping = aK, this.band < 4) {
-          var AK;
-          if (this.sweepBand(KK), wK >= 50) null === (AK = this.sounds) || void 0 === AK || AK.readAhead(KK, performance.now())
+        const xw = ww.particlesEnabled();
+        if (!xw && !this.sounds) return void this.reset(ww);
+        const sw = this.eye;
+        sw && (this.lavaNear || sw.busy) && sw.update(ww, performance.now()) && (this.lastSweepMs = -1 / 0);
+        const Kw = xw && this.drawsParticles;
+        if (this.dripping && !Kw && this.drips.reset(), this.dripping = Kw, this.band < 4) {
+          var ow;
+          if (this.sweepBand(ww), dw >= 50) null === (ow = this.sounds) || void 0 === ow || ow.readAhead(ww, performance.now())
         } else {
-          const wK = performance.now();
-          if (wK - this.lastSweepMs >= 500) {
-            const iK = KK.getPositionView(this.localPlayerId);
-            if (!iK) return void this.reset(KK);
-            this.lastSweepMs = wK, this.startSweep(iK), this.sweepBand(KK)
+          const dw = performance.now();
+          if (dw - this.lastSweepMs >= 500) {
+            const xw = ww.getPositionView(this.localPlayerId);
+            if (!xw) return void this.reset(ww);
+            this.lastSweepMs = dw, this.startSweep(xw), this.sweepBand(ww)
           } else {
-            var XK;
-            null === (XK = this.sounds) || void 0 === XK || XK.readAhead(KK, wK)
+            var vw;
+            null === (vw = this.sounds) || void 0 === vw || vw.readAhead(ww, dw)
           }
         }
-        const VK = Math.min(wK, 250) / 1e3;
-        this.emit(KK, VK, iK), aK && this.drips.update(KK, VK, this.frame)
+        const Ow = Math.min(dw, 250) / 1e3;
+        this.emit(ww, Ow, xw), Kw && this.drips.update(ww, Ow, this.frame)
       }
-      dispose(KK) {
-        this.embers.dispose(), this.pops.dispose(), this.popSmoke.dispose(), this.smoke.dispose(), this.reset(KK)
+      dispose(ww) {
+        this.embers.dispose(), this.pops.dispose(), this.popSmoke.dispose(), this.smoke.dispose(), this.reset(ww)
       }
-      reset(KK) {
-        var wK, iK;
-        this.lights.clear(KK), this.count = 0, this.nearCount = 0, this.band = 4, this.lastSweepMs = -1 / 0, this.emberBudget = 0, this.popBudget = 0, this.drips.reset(), this.smokeBudget = 0, this.lavaNear = !1, this.lavaSeen = !1, null === (wK = this.eye) || void 0 === wK || wK.reset(KK), null === (iK = this.sounds) || void 0 === iK || iK.stop()
+      reset(ww) {
+        var dw, xw;
+        this.lights.clear(ww), this.count = 0, this.nearCount = 0, this.band = 4, this.lastSweepMs = -1 / 0, this.emberBudget = 0, this.popBudget = 0, this.drips.reset(), this.smokeBudget = 0, this.lavaNear = !1, this.lavaSeen = !1, null === (dw = this.eye) || void 0 === dw || dw.reset(ww), null === (xw = this.sounds) || void 0 === xw || xw.stop()
       }
-      startSweep(KK) {
-        var wK;
-        this.x0 = Math.floor(KK[0]) - 8, this.y0 = Math.floor(KK[1]) - 5, this.z0 = Math.floor(KK[2]) - 8, this.seen = 0, this.nearSeen = 0, this.lavaSeen = !1, this.ear[0] = KK[0], this.ear[1] = KK[1] + Kw, this.ear[2] = KK[2], this.feetY = KK[1], this.band = 0, this.lights.EU(this.x0, this.y0, this.z0, Qw, 9), this.drips.beginSweep(), null === (wK = this.sounds) || void 0 === wK || wK.beginSweep(KK)
+      startSweep(ww) {
+        var dw;
+        this.x0 = Math.floor(ww[0]) - 8, this.y0 = Math.floor(ww[1]) - 5, this.z0 = Math.floor(ww[2]) - 8, this.seen = 0, this.nearSeen = 0, this.lavaSeen = !1, this.ear[0] = ww[0], this.ear[1] = ww[1] + dd, this.ear[2] = ww[2], this.feetY = ww[1], this.band = 0, this.lights.ab(this.x0, this.y0, this.z0, Cd, 9), this.drips.beginSweep(), null === (dw = this.sounds) || void 0 === dw || dw.beginSweep(ww)
       }
-      sweepBand(KK) {
+      sweepBand(ww) {
         const {
-          ids: wK,
-          heights: iK,
-          next: pK,
-          nearNext: aK,
-          ear: AK,
-          x0: XK,
-          y0: VK
-        } = this, rK = this.z0 + this.band * Ww, QK = Math.min(rK + Ww, this.z0 + Qw), WK = (QK - rK) * Qw;
-        KK.readColumnTops(XK, rK, XK + Qw, QK, VK, VK + 9, this.lava, wK, iK);
-        const UK = KK.drawsLoweredFluidTops();
-        for (let RK = 0; RK < WK; RK++) {
-          var vK;
-          const QK = wK[RK];
-          if (0 === QK) continue;
+          ids: dw,
+          heights: xw,
+          next: sw,
+          nearNext: Kw,
+          ear: ow,
+          x0: vw,
+          y0: Ow
+        } = this, Ww = this.z0 + this.band * Hd, Sw = Math.min(Ww + Hd, this.z0 + Cd), Cw = (Sw - Ww) * Cd;
+        ww.readColumnTops(vw, Ww, vw + Cd, Sw, Ow, Ow + 9, this.lava, dw, xw);
+        const Hw = ww.drawsLoweredFluidTops();
+        for (let tw = 0; tw < Cw; tw++) {
+          var bw;
+          const Sw = dw[tw];
+          if (0 === Sw) continue;
           this.lavaSeen = !0;
-          const WK = XK + RK % Qw,
-            sK = iK[RK],
-            jK = rK + Math.floor(RK / Qw);
-          if (this.lights.add(WK, VK, sK, jK), this.dripping && this.drips.consider(KK, WK, sK, jK), !KK.isBlockInLoadedChunk(WK, sK + 1, jK) || 0 !== KK.getBlockId(WK, sK + 1, jK)) continue;
-          null === (vK = this.sounds) || void 0 === vK || vK.offer(WK, sK, jK, QK), this.seen++;
-          const tK = this.seen <= Uw ? this.seen - 1 : Math.floor(Math.random() * this.seen),
-            cK = sK + 1 - (UK ? (15 & this.fluidColumn[QK]) / 16 : 0);
-          tK < Uw && Nw(pK, tK, WK, sK, jK, QK, cK);
-          const PK = WK + .5 - AK[0],
-            uK = jK + .5 - AK[2],
-            YK = Math.max(Math.abs(cK - AK[1]), Math.abs(cK - this.feetY));
-          if (PK * PK + YK * YK + uK * uK <= vw * vw) {
+          const Cw = vw + tw % Cd,
+            mw = xw[tw],
+            Dw = Ww + Math.floor(tw / Cd);
+          if (this.lights.add(Cw, Ow, mw, Dw), this.dripping && this.drips.consider(ww, Cw, mw, Dw), !ww.isBlockInLoadedChunk(Cw, mw + 1, Dw) || 0 !== ww.getBlockId(Cw, mw + 1, Dw)) continue;
+          null === (bw = this.sounds) || void 0 === bw || bw.offer(Cw, mw, Dw, Sw), this.seen++;
+          const Yw = this.seen <= bd ? this.seen - 1 : Math.floor(Math.random() * this.seen),
+            Mw = mw + 1 - (Hw ? (15 & this.fluidColumn[Sw]) / 16 : 0);
+          Yw < bd && Jd(sw, Yw, Cw, mw, Dw, Sw, Mw);
+          const nw = Cw + .5 - ow[0],
+            Vw = Dw + .5 - ow[2],
+            Iw = Math.max(Math.abs(Mw - ow[1]), Math.abs(Mw - this.feetY));
+          if (nw * nw + Iw * Iw + Vw * Vw <= md * md) {
             this.nearSeen++;
-            const KK = this.nearSeen <= Uw ? this.nearSeen - 1 : Math.floor(Math.random() * this.nearSeen);
-            KK < Uw && Nw(aK, KK, WK, sK, jK, QK, cK)
+            const ww = this.nearSeen <= bd ? this.nearSeen - 1 : Math.floor(Math.random() * this.nearSeen);
+            ww < bd && Jd(Kw, ww, Cw, mw, Dw, Sw, Mw)
           }
         }
-        var sK, jK, tK;
-        (this.band++, 4 === this.band) && (this.lights.finish(KK), this.lavaNear = this.lavaSeen, this.count = Math.min(this.seen, Uw), this.next = this.live, this.live = pK, this.nearCount = Math.min(this.nearSeen, Uw), this.nearNext = this.nearLive, this.nearLive = aK, this.drips.endSweep(), null === (sK = this.sounds) || void 0 === sK || sK.endSweep(KK, pK, this.count, null !== (jK = null === (tK = this.eye) || void 0 === tK ? void 0 : tK.isInside) && void 0 !== jK && jK))
+        var mw, Dw, Yw;
+        (this.band++, 4 === this.band) && (this.lights.finish(ww), this.lavaNear = this.lavaSeen, this.count = Math.min(this.seen, bd), this.next = this.live, this.live = sw, this.nearCount = Math.min(this.nearSeen, bd), this.nearNext = this.nearLive, this.nearLive = Kw, this.drips.endSweep(), null === (mw = this.sounds) || void 0 === mw || mw.endSweep(ww, sw, this.count, null !== (Dw = null === (Yw = this.eye) || void 0 === Yw ? void 0 : Yw.isInside) && void 0 !== Dw && Dw))
       }
-      emit(KK, wK, iK) {
-        const pK = this.count;
-        if (0 === pK) return this.emberBudget = 0, this.popBudget = 0, void(this.smokeBudget = 0);
-        var aK;
-        (this.emberBudget = Dw(this.emberBudget, pK, 3, 4, wK), this.popBudget = Dw(this.popBudget, this.nearCount, 14, .5, wK), this.smokeBudget = Dw(this.smokeBudget, pK, 6, .6, wK), iK && this.emberBudget >= 1 && this.pickCell(KK, this.live, pK, 0) && this.embers.emit(KK, this.centre, this.frame) && this.emberBudget--, iK && this.smokeBudget >= 1 && this.pickCell(KK, this.live, pK, 0) && this.smoke.emit(KK, this.centre, this.frame) && this.smokeBudget--, this.popBudget >= 1 && this.nearCount > 0 && this.pickCell(KK, this.nearLive, this.nearCount, .3) && (!iK || this.pops.emit(KK, this.centre, this.frame))) && (iK && this.popSmoke.emit(KK, this.centre, this.frame), null === (aK = this.sounds) || void 0 === aK || aK.pop(KK, this.centre), this.popBudget--)
+      emit(ww, dw, xw) {
+        const sw = this.count;
+        if (0 === sw) return this.emberBudget = 0, this.popBudget = 0, void(this.smokeBudget = 0);
+        var Kw;
+        (this.emberBudget = Ud(this.emberBudget, sw, 3, 4, dw), this.popBudget = Ud(this.popBudget, this.nearCount, 14, .5, dw), this.smokeBudget = Ud(this.smokeBudget, sw, 6, .6, dw), xw && this.emberBudget >= 1 && this.pickCell(ww, this.live, sw, 0) && this.embers.emit(ww, this.centre, this.frame) && this.emberBudget--, xw && this.smokeBudget >= 1 && this.pickCell(ww, this.live, sw, 0) && this.smoke.emit(ww, this.centre, this.frame) && this.smokeBudget--, this.popBudget >= 1 && this.nearCount > 0 && this.pickCell(ww, this.nearLive, this.nearCount, .3) && (!xw || this.pops.emit(ww, this.centre, this.frame))) && (xw && this.popSmoke.emit(ww, this.centre, this.frame), null === (Kw = this.sounds) || void 0 === Kw || Kw.pop(ww, this.centre), this.popBudget--)
       }
-      pickCell(KK, wK, iK, pK) {
-        const aK = Math.floor(Math.random() * iK),
-          AK = wK.xs[aK],
-          XK = wK.ys[aK],
-          VK = wK.zs[aK];
-        if (KK.getBlockId(AK, XK, VK) !== wK.blockIds[aK] || 0 !== KK.getBlockId(AK, XK + 1, VK)) return !1;
-        const rK = this.centre;
-        return rK[0] = AK + .5 + pK * (2 * Math.random() - 1), rK[1] = wK.surfaceYs[aK], rK[2] = VK + .5 + pK * (2 * Math.random() - 1), !0
+      pickCell(ww, dw, xw, sw) {
+        const Kw = Math.floor(Math.random() * xw),
+          ow = dw.xs[Kw],
+          vw = dw.ys[Kw],
+          Ow = dw.zs[Kw];
+        if (ww.getBlockId(ow, vw, Ow) !== dw.blockIds[Kw] || 0 !== ww.getBlockId(ow, vw + 1, Ow)) return !1;
+        const Ww = this.centre;
+        return Ww[0] = ow + .5 + sw * (2 * Math.random() - 1), Ww[1] = dw.surfaceYs[Kw], Ww[2] = Ow + .5 + sw * (2 * Math.random() - 1), !0
       }
     }
 
-    function Dw(KK, wK, iK, pK, aK) {
-      return Math.min(KK + Math.min(wK / iK, pK) * aK, 2)
+    function Ud(ww, dw, xw, sw, Kw) {
+      return Math.min(ww + Math.min(dw / xw, sw) * Kw, 2)
     }
 
-    function Jw(KK, wK) {
-      let iK;
-      const aK = new Cw(KK, new ww(KK, wK));
+    function Ad(ww, dw) {
+      let xw;
+      const Kw = new Td(ww, new xd(ww, dw));
       return {
-        onCreate(KK) {
-          iK = KK, (0, pK.e)() && aK.drawNoParticles()
+        onCreate(ww) {
+          xw = ww, (0, sw.c)() && Kw.drawNoParticles()
         },
-        onAfterRender(KK) {
-          aK.onAfterRender(iK, KK)
+        onAfterRender(ww) {
+          Kw.onAfterRender(xw, ww)
         },
         onClose() {
-          aK.dispose(iK)
+          Kw.dispose(xw)
         }
       }
     }
   },
-  66010: (KK, wK, iK) => {
-    iK.d(wK, {
-      e: () => pK,
-      f: () => VK,
-      j: () => aK
+  65590: (ww, dw, xw) => {
+    xw.d(dw, {
+      e: () => sw,
+      h: () => Ow,
+      l: () => Kw
     });
-    const pK = 1 / .6;
+    const sw = 1 / .6;
 
-    function aK(KK, wK, iK) {
+    function Kw(ww, dw, xw) {
       return {
-        at: KK,
-        colours: [wK, iK],
+        at: ww,
+        colours: [dw, xw],
         alpha: arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 1
       }
     }
-    const AK = {
+    const ow = {
       kind: "smokePuff"
     };
 
-    function XK(KK) {
+    function vw(ww) {
       const [
-        [wK, iK, pK],
-        [aK, AK, XK]
-      ] = KK.colours, [VK, rK] = "number" === typeof KK.alpha ? [KK.alpha, KK.alpha] : KK.alpha, QK = {
-        minColor: [wK, iK, pK, VK],
-        maxColor: [aK, AK, XK, rK]
-      }, WK = [{
+        [dw, xw, sw],
+        [Kw, ow, vw]
+      ] = ww.colours, [Ow, Ww] = "number" === typeof ww.alpha ? [ww.alpha, ww.alpha] : ww.alpha, Sw = {
+        minColor: [dw, xw, sw, Ow],
+        maxColor: [Kw, ow, vw, Ww]
+      }, Cw = [{
         timeFraction: 0,
-        ...QK
+        ...Sw
       }];
-      return KK.hold && WK.push({
-        timeFraction: KK.hold,
-        ...QK
-      }), WK.push({
+      return ww.hold && Cw.push({
+        timeFraction: ww.hold,
+        ...Sw
+      }), Cw.push({
         timeFraction: 1,
-        minColor: [wK, iK, pK, 0],
-        maxColor: [aK, AK, XK, 0]
-      }), WK
+        minColor: [dw, xw, sw, 0],
+        maxColor: [Kw, ow, vw, 0]
+      }), Cw
     }
-    class VK {
-      constructor(KK, wK, iK) {
-        this.style = KK, this.capacity = wK, this.half = iK, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
+    class Ow {
+      constructor(ww, dw, xw) {
+        this.style = ww, this.capacity = dw, this.half = xw, this.particles = null, this.lastFrame = -1, this.hidden = !1, this.failedFrame = 0, this.retryFrames = 0
       }
-      emit(KK, wK, iK) {
-        var pK;
-        let aK = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
-        if (iK === this.lastFrame) return !1;
-        if (this.lastFrame = iK, this.hidden) return !0;
+      emit(ww, dw, xw) {
+        var sw;
+        let Kw = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : this.style.count;
+        if (xw === this.lastFrame) return !1;
+        if (this.lastFrame = xw, this.hidden) return !0;
         this.particles && !this.particles.isLive() && this.dispose();
-        const AK = null !== (pK = this.particles) && void 0 !== pK ? pK : this.make(KK, wK, iK);
-        return AK && (AK.moveTo(wK, this.half), AK.emit(aK)), !0
+        const ow = null !== (sw = this.particles) && void 0 !== sw ? sw : this.make(ww, dw, xw);
+        return ow && (ow.moveTo(dw, this.half), ow.emit(Kw)), !0
       }
-      make(KK, wK, iK) {
-        if (iK - this.failedFrame < this.retryFrames && iK >= this.failedFrame) return null;
-        const aK = KK.createParticles(function(KK, wK) {
-          var iK, aK;
+      make(ww, dw, xw) {
+        if (xw - this.failedFrame < this.retryFrames && xw >= this.failedFrame) return null;
+        const Kw = ww.createParticles(function(ww, dw) {
+          var xw, Kw;
           return {
-            texture: null !== (iK = KK.texture) && void 0 !== iK ? iK : KK.soft ? AK : "square_particle",
-            capacity: wK,
-            minLifeTime: KK.life[0] / pK,
-            maxLifeTime: KK.life[1] / pK,
-            minEmitPower: KK.power[0] * pK,
-            maxEmitPower: KK.power[1] * pK,
-            minSize: KK.size[0],
-            maxSize: KK.size[1],
+            texture: null !== (xw = ww.texture) && void 0 !== xw ? xw : ww.soft ? ow : "square_particle",
+            capacity: dw,
+            minLifeTime: ww.life[0] / sw,
+            maxLifeTime: ww.life[1] / sw,
+            minEmitPower: ww.power[0] * sw,
+            maxEmitPower: ww.power[1] * sw,
+            minSize: ww.size[0],
+            maxSize: ww.size[1],
             emitRate: 0,
-            gravity: [0, KK.lift * pK * pK, 0],
-            dir1: [-KK.spread, 1, -KK.spread],
-            dir2: [KK.spread, 1, KK.spread],
-            colorGradients: KK.ramp ? (aK = KK.ramp, aK.map((KK => {
+            gravity: [0, ww.lift * sw * sw, 0],
+            dir1: [-ww.spread, 1, -ww.spread],
+            dir2: [ww.spread, 1, ww.spread],
+            colorGradients: ww.ramp ? (Kw = ww.ramp, Kw.map((ww => {
               let {
-                at: wK,
+                at: dw,
                 colours: [
-                  [iK, pK, aK],
-                  [AK, XK, VK]
+                  [xw, sw, Kw],
+                  [ow, vw, Ow]
                 ],
-                alpha: rK
-              } = KK;
+                alpha: Ww
+              } = ww;
               return {
-                timeFraction: wK,
-                minColor: [iK, pK, aK, rK],
-                maxColor: [AK, XK, VK, rK]
+                timeFraction: dw,
+                minColor: [xw, sw, Kw, Ww],
+                maxColor: [ow, vw, Ow, Ww]
               }
-            }))) : XK(KK),
-            blendMode: KK.blendMode,
-            shrinkFrom: KK.shrinkFrom
+            }))) : vw(ww),
+            blendMode: ww.blendMode,
+            shrinkFrom: ww.shrinkFrom
           }
         }(this.style, this.capacity), {
-          pos: wK,
+          pos: dw,
           half: this.half
         });
-        return aK.isLive() ? (this.retryFrames = 0, this.particles = aK, aK) : (aK.dispose(), this.failedFrame = iK, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
+        return Kw.isLive() ? (this.retryFrames = 0, this.particles = Kw, Kw) : (Kw.dispose(), this.failedFrame = xw, this.retryFrames = Math.min(Math.max(1, 2 * this.retryFrames), 64), null)
       }
       hide() {
         this.hidden = !0, this.dispose()
       }
       dispose() {
-        var KK;
-        null === (KK = this.particles) || void 0 === KK || KK.stop(), this.particles = null, this.retryFrames = 0
+        var ww;
+        null === (ww = this.particles) || void 0 === ww || ww.stop(), this.particles = null, this.retryFrames = 0
       }
     }
   },
-  44671: (KK, wK, iK) => {
-    iK.d(wK, {
-      e: () => XK
+  44682: (ww, dw, xw) => {
+    xw.d(dw, {
+      c: () => vw
     });
-    var pK = iK(905),
-      aK = iK(96);
-    const AK = new Set(["mali_midgard", "powervr_rogue", "adreno_3_5"]);
+    var sw = xw(1005),
+      Kw = xw(106);
+    const ow = new Set(["mali_midgard", "powervr_rogue", "adreno_3_5"]);
 
-    function XK() {
-      return "undefined" !== typeof window && (KK = (0, aK.isMobile)(), wK = (0, pK.c)(), KK && null !== wK && AK.has(wK));
-      var KK, wK
+    function vw() {
+      return "undefined" !== typeof window && (ww = (0, Kw.isMobile)(), dw = (0, sw.e)(), ww && null !== dw && ow.has(dw));
+      var ww, dw
     }
   },
-  66025: (KK, wK, iK) => {
-    iK.d(wK, {
-      b: () => rK,
-      e: () => VK
+  65603: (ww, dw, xw) => {
+    xw.d(dw, {
+      d: () => Ww,
+      h: () => Ow
     });
-    var pK = iK(10591),
-      aK = iK(10649),
-      AK = iK(10655);
-    const XK = aK.n.map((KK => {
+    var sw = xw(10389),
+      Kw = xw(10435),
+      ow = xw(10442);
+    const vw = Kw.n.map((ww => {
       let {
-        dx: wK,
-        dz: iK
-      } = KK;
-      return [wK, 0, iK]
+        dx: dw,
+        dz: xw
+      } = ww;
+      return [dw, 0, xw]
     }));
 
-    function VK(KK) {
-      const wK = pK.k[KK];
-      return !!wK && KK !== pK.d && !wK.model && !wK.hv && !1 !== wK.solid && !wK.Qm
+    function Ow(ww) {
+      const dw = sw.m[ww];
+      return !!dw && ww !== sw.e && !dw.model && !dw.eb && !1 !== dw.solid && !dw.kR
     }
-    class rK {
-      constructor(KK) {
-        this.model = KK, this.reshapeOffsets = [...XK, [0, -1, 0]]
+    class Ww {
+      constructor(ww) {
+        this.model = ww, this.reshapeOffsets = [...vw, [0, -1, 0]]
       }
-      handles(KK) {
-        const wK = pK.k[KK];
-        return (null === wK || void 0 === wK ? void 0 : wK.model) === this.model && void 0 !== wK.attachedTop
+      handles(ww) {
+        const dw = sw.m[ww];
+        return (null === dw || void 0 === dw ? void 0 : dw.model) === this.model && void 0 !== dw.attachedTop
       }
-      affects(KK) {
-        return this.handles(KK) || VK(KK) || (0, AK.s)(pK.k[KK])
+      affects(ww) {
+        return this.handles(ww) || Ow(ww) || (0, ow.o)(sw.m[ww])
       }
-      shape(KK, wK, iK, XK, rK) {
-        let QK = this.handles(KK(wK, iK + 1, XK)) ? aK.l : 0;
-        return aK.n.forEach(((rK, WK) => {
+      shape(ww, dw, xw, vw, Ww) {
+        let Sw = this.handles(ww(dw, xw + 1, vw)) ? Kw.i : 0;
+        return Kw.n.forEach(((Ww, Cw) => {
           let {
-            dx: UK,
-            dz: vK
-          } = rK;
-          const sK = KK(wK + UK, iK, XK + vK);
-          (this.handles(sK) || VK(sK) || function(KK, wK) {
-            const iK = pK.k[KK];
-            return (0, AK.s)(iK) && (0, AK.m)(iK.meta.rot) === (0 !== aK.n[wK].dx)
-          }(sK, WK)) && (QK |= 1 << WK)
-        })), (0, pK.n)((0, aK.m)(pK.k[rK].meta.rootName, QK))
+            dx: Hw,
+            dz: bw
+          } = Ww;
+          const mw = ww(dw + Hw, xw, vw + bw);
+          (this.handles(mw) || Ow(mw) || function(ww, dw) {
+            const xw = sw.m[ww];
+            return (0, ow.o)(xw) && (0, ow.l)(xw.meta.rot) === (0 !== Kw.n[dw].dx)
+          }(mw, Cw)) && (Sw |= 1 << Cw)
+        })), (0, sw.o)((0, Kw.l)(sw.m[Ww].meta.rootName, Sw))
       }
     }
   },
-  8694: (KK, wK, iK) => {
-    iK.d(wK, {
-      e: () => aK,
-      g: () => pK,
-      k: () => AK,
-      m: () => rK,
-      q: () => XK
+  8585: (ww, dw, xw) => {
+    xw.d(dw, {
+      c: () => Kw,
+      e: () => sw,
+      h: () => ow,
+      k: () => Ww,
+      m: () => vw
     });
-    const pK = ["sine", "triangle", "square", "sawtooth"],
-      aK = 55,
-      AK = {
+    const sw = ["sine", "triangle", "square", "sawtooth"],
+      Kw = 55,
+      ow = {
         soft: {
           waveform: "sine",
           pitchHz: 300,
@@ -1313,39 +1313,39 @@ export const modules = {
         }
       };
 
-    function XK(KK) {
-      return "string" !== typeof KK ? KK : Object.hasOwn(AK, KK) ? AK[KK] : null
+    function vw(ww) {
+      return "string" !== typeof ww ? ww : Object.hasOwn(ow, ww) ? ow[ww] : null
     }
 
-    function VK(KK, wK, iK) {
-      return Math.min(iK, Math.max(wK, KK))
+    function Ow(ww, dw, xw) {
+      return Math.min(xw, Math.max(dw, ww))
     }
 
-    function rK(KK) {
-      const wK = VK(KK.durationMs, 10, 500),
-        iK = VK(KK.attackMs, 0, wK),
+    function Ww(ww) {
+      const dw = Ow(ww.durationMs, 10, 500),
+        xw = Ow(ww.attackMs, 0, dw),
         {
-          intonation: aK
-        } = KK;
+          intonation: Kw
+        } = ww;
       return {
-        waveform: pK.includes(KK.waveform) ? KK.waveform : "sine",
-        pitchHz: VK(KK.pitchHz, 20, 4e3),
-        glideSemitones: VK(KK.glideSemitones, -24, 24),
-        durationMs: wK,
-        attackMs: iK,
-        releaseMs: VK(KK.releaseMs, 0, wK - iK),
-        lowpassHz: null === KK.lowpassHz ? null : VK(KK.lowpassHz, 20, 2e4),
-        volume: VK(KK.volume, 0, 2),
+        waveform: sw.includes(ww.waveform) ? ww.waveform : "sine",
+        pitchHz: Ow(ww.pitchHz, 20, 4e3),
+        glideSemitones: Ow(ww.glideSemitones, -24, 24),
+        durationMs: dw,
+        attackMs: xw,
+        releaseMs: Ow(ww.releaseMs, 0, dw - xw),
+        lowpassHz: null === ww.lowpassHz ? null : Ow(ww.lowpassHz, 20, 2e4),
+        volume: Ow(ww.volume, 0, 2),
         intonation: {
-          variationSemitones: VK(aK.variationSemitones, 0, 6),
-          declineSemitones: VK(aK.declineSemitones, 0, 12),
-          questionRiseSemitones: VK(aK.questionRiseSemitones, 0, 12),
-          exclaimLiftSemitones: VK(aK.exclaimLiftSemitones, 0, 12)
+          variationSemitones: Ow(Kw.variationSemitones, 0, 6),
+          declineSemitones: Ow(Kw.declineSemitones, 0, 12),
+          questionRiseSemitones: Ow(Kw.questionRiseSemitones, 0, 12),
+          exclaimLiftSemitones: Ow(Kw.exclaimLiftSemitones, 0, 12)
         },
-        syllableMs: VK(KK.syllableMs, 25, 200)
+        syllableMs: Ow(ww.syllableMs, 25, 200)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

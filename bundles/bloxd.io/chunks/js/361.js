@@ -1,72 +1,72 @@
 export const id = 361;
 export const ids = [361];
 export const modules = {
-  55226: (KK, wK, iK) => {
-    iK.r(wK), iK.d(wK, {
-      fetchAndDecode: () => VK,
-      gunzipped: () => XK,
-      moduleBuild: () => AK,
-      reportDataLoadFailureLater: () => rK
+  55093: (ww, dw, xw) => {
+    xw.r(dw), xw.d(dw, {
+      fetchAndDecode: () => Ow,
+      gunzipped: () => vw,
+      moduleBuild: () => ow,
+      reportDataLoadFailureLater: () => Ww
     });
-    var pK = iK(432);
-    const aK = "[bloxd-wasm-client]";
+    var sw = xw(483);
+    const Kw = "[bloxd-wasm-client]";
 
-    function AK(KK) {
-      const wK = {
+    function ow(ww) {
+      const dw = {
         wasm: "unknown",
-        client: String(pK.b)
+        client: String(sw.e)
       };
       try {
-        var iK;
-        wK.wasm = null !== (iK = null === KK || void 0 === KK ? void 0 : KK.Tv()) && void 0 !== iK ? iK : wK.wasm
+        var xw;
+        dw.wasm = null !== (xw = null === ww || void 0 === ww ? void 0 : ww.bm()) && void 0 !== xw ? xw : dw.wasm
       } catch {}
-      return wK
+      return dw
     }
-    async function XK(KK) {
-      if (KK.length < 2 || 31 !== KK[0] || 139 !== KK[1]) return KK;
+    async function vw(ww) {
+      if (ww.length < 2 || 31 !== ww[0] || 139 !== ww[1]) return ww;
       if ("undefined" === typeof DecompressionStream) {
         const {
-          ungzip: wK
-        } = await iK.e(332).then((() => iK(43104)));
-        return wK(KK)
+          ungzip: dw
+        } = await xw.e(332).then((() => xw(43151)));
+        return dw(ww)
       }
-      const wK = new Blob([KK]).stream().pipeThrough(new DecompressionStream("gzip"));
-      return new Uint8Array(await new Response(wK).arrayBuffer())
+      const dw = new Blob([ww]).stream().pipeThrough(new DecompressionStream("gzip"));
+      return new Uint8Array(await new Response(dw).arrayBuffer())
     }
-    async function VK(KK, wK) {
-      let iK;
+    async function Ow(ww, dw) {
+      let xw;
       try {
-        iK = await KK()
-      } catch (pK) {
+        xw = await ww()
+      } catch (sw) {
         return {
           stage: "fetch",
-          error: pK
+          error: sw
         }
       }
       try {
-        return wK(iK) ? null : {
+        return dw(xw) ? null : {
           stage: "decode",
           error: null
         }
-      } catch (pK) {
+      } catch (sw) {
         return {
           stage: "decode",
-          error: pK
+          error: sw
         }
       }
     }
 
-    function rK(KK, wK, pK, AK) {
-      Promise.all([iK.e(106), iK.e(308), iK.e(152), iK.e(172)]).then((() => iK(42292))).then((iK => {
+    function Ww(ww, dw, sw, ow) {
+      Promise.all([xw.e(106), xw.e(308), xw.e(152), xw.e(172)]).then((() => xw(42380))).then((xw => {
         let {
-          reportDataLoadFailure: aK
-        } = iK;
-        aK(KK, wK, pK, AK)
-      }), (wK => {
-        console.warn(`${aK} ${KK} didn't load, and the report couldn't be sent`, pK.error, wK)
+          reportDataLoadFailure: Kw
+        } = xw;
+        Kw(ww, dw, sw, ow)
+      }), (dw => {
+        console.warn(`${Kw} ${ww} didn't load, and the report couldn't be sent`, sw.error, dw)
       }))
     }
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

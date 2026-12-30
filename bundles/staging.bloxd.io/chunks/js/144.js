@@ -1,312 +1,312 @@
 export const id = 144;
 export const ids = [144];
 export const modules = {
-  8732: (KK, wK, iK) => {
-    iK.d(wK, {
-      d: () => vK
+  8621: (ww, dw, xw) => {
+    xw.d(dw, {
+      c: () => bw
     });
-    var pK = iK(1340),
-      aK = iK.n(pK),
-      AK = iK(1884),
-      XK = iK(1988),
-      VK = iK(5956),
-      rK = iK(775),
-      QK = iK(5933),
-      WK = iK(7173),
-      UK = iK(1368);
+    var sw = xw(1412),
+      Kw = xw.n(sw),
+      ow = xw(1943),
+      vw = xw(2059),
+      Ow = xw(5902),
+      Ww = xw(879),
+      Sw = xw(5874),
+      Cw = xw(7122),
+      Hw = xw(1446);
 
-    function vK(KK) {
+    function bw(ww) {
       let {
-        game: wK,
-        defer: iK = !1
-      } = KK;
-      const pK = (0, rK.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        vK = (0, QK.e)(wK, pK),
-        sK = (0, VK.g)(vK, {
-          defer: iK
+        game: dw,
+        defer: xw = !1
+      } = ww;
+      const sw = (0, Ww.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        bw = (0, Sw.f)(dw, sw),
+        mw = (0, Ow.g)(bw, {
+          defer: xw
         }),
-        jK = void 0 !== sK.blurhash;
-      return (0, UK.jsxs)("div", {
+        Dw = void 0 !== mw.blurhash;
+      return (0, Hw.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [sK.isLoading && !jK && (0, UK.jsx)(XK.e, {
+        children: [mw.isLoading && !Dw && (0, Hw.jsx)(vw.b, {
           loaderType: "Secondary"
-        }), !sK.failed && (null !== sK.src || jK) && (0, UK.jsx)("div", {
-          className: aK()("SchematicImage", WK.j, {
-            SchematicImageFadeIn: sK.fadeIn && !jK
+        }), !mw.failed && (null !== mw.src || Dw) && (0, Hw.jsx)("div", {
+          className: Kw()("SchematicImage", Cw.i, {
+            SchematicImageFadeIn: mw.fadeIn && !Dw
           }),
-          style: (0, WK.i)(sK),
-          children: (0, UK.jsx)(WK.e, {
-            image: sK
+          style: (0, Cw.e)(mw),
+          children: (0, Hw.jsx)(Cw.d, {
+            image: mw
           })
-        }), sK.failed && (0, UK.jsx)("div", {
+        }), mw.failed && (0, Hw.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, UK.jsx)(AK.b, {
+          children: (0, Hw.jsx)(ow.b, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  39814: (KK, wK, iK) => {
-    iK.d(wK, {
-      b: () => vK
+  39892: (ww, dw, xw) => {
+    xw.d(dw, {
+      d: () => bw
     });
-    var pK = iK(1574),
-      aK = iK(1340),
-      AK = iK.n(aK),
-      XK = iK(2004),
-      VK = iK(1998),
-      rK = iK(2938),
-      QK = iK(2713),
-      WK = iK(1368);
+    var sw = xw(1649),
+      Kw = xw(1412),
+      ow = xw.n(Kw),
+      vw = xw(2073),
+      Ow = xw(2071),
+      Ww = xw(3016),
+      Sw = xw(2797),
+      Cw = xw(1446);
 
-    function UK(KK) {
-      return Array.isArray(KK) ? KK.map((KK => "object" === typeof KK && "style" in KK && KK.style ? {
-        ...KK,
+    function Hw(ww) {
+      return Array.isArray(ww) ? ww.map((ww => "object" === typeof ww && "style" in ww && ww.style ? {
+        ...ww,
         style: {
-          ...KK.style,
+          ...ww.style,
           colour: void 0,
           color: void 0
         }
-      } : KK)) : KK
+      } : ww)) : ww
     }
 
-    function vK(KK) {
-      var wK, iK;
+    function bw(ww) {
+      var dw, xw;
       let {
-        title: aK,
-        buttonText: vK,
-        onClick: sK,
-        analyticsClick: jK,
-        touchPressOn: tK,
-        compact: RK = !1
-      } = KK;
-      return (0, WK.jsxs)(pK.d, {
+        title: Kw,
+        buttonText: bw,
+        onClick: mw,
+        analyticsClick: Dw,
+        touchPressOn: Yw,
+        compact: tw = !1
+      } = ww;
+      return (0, Cw.jsxs)(sw.e, {
         level: 2,
-        className: AK()("ShopHyperOffer", {
-          Compact: RK
+        className: ow()("ShopHyperOffer", {
+          Compact: tw
         }),
         "data-pad-focusable": !0,
-        ...(0, XK.getAnalyticsClickAttributes)(jK),
-        ...tK ? (0, VK.g)(sK, tK) : {
-          onClick: sK
+        ...(0, vw.getAnalyticsClickAttributes)(Dw),
+        ...Yw ? (0, Ow.f)(mw, Yw) : {
+          onClick: mw
         },
-        children: [(0, WK.jsx)(rK.c, {
+        children: [(0, Cw.jsx)(Ww.e, {
           className: "ShopHyperOfferLogo"
-        }), (0, WK.jsx)("div", {
+        }), (0, Cw.jsx)("div", {
           className: "ShopHyperOfferTitle",
-          children: (0, WK.jsx)(QK.b, {
-            text: null !== (wK = UK(aK)) && void 0 !== wK ? wK : ""
+          children: (0, Cw.jsx)(Sw.c, {
+            text: null !== (dw = Hw(Kw)) && void 0 !== dw ? dw : ""
           })
-        }), !RK && void 0 !== vK && (0, WK.jsx)("div", {
+        }), !tw && void 0 !== bw && (0, Cw.jsx)("div", {
           className: "ShopHyperOfferButton",
-          children: (0, WK.jsx)(QK.b, {
-            text: null !== (iK = UK(vK)) && void 0 !== iK ? iK : ""
+          children: (0, Cw.jsx)(Sw.c, {
+            text: null !== (xw = Hw(bw)) && void 0 !== xw ? xw : ""
           })
         })]
       })
     }
   },
-  8734: (KK, wK, iK) => {
-    iK.d(wK, {
-      c: () => VK
+  8630: (ww, dw, xw) => {
+    xw.d(dw, {
+      e: () => Ow
     });
-    var pK = iK(59),
-      aK = iK(1340),
-      AK = iK.n(aK),
-      XK = iK(1368);
+    var sw = xw(66),
+      Kw = xw(1412),
+      ow = xw.n(Kw),
+      vw = xw(1446);
 
-    function VK(KK) {
+    function Ow(ww) {
       let {
-        columns: wK,
-        rows: iK,
-        getRowKey: aK,
-        renderRow: VK,
-        className: rK,
-        style: QK
-      } = KK;
-      return (0, XK.jsxs)("table", {
-        className: AK()("Table", rK),
-        style: QK,
-        children: [(0, XK.jsx)("thead", {
-          children: (0, XK.jsx)("tr", {
-            children: wK.map((KK => (0, XK.jsx)("th", {
-              children: KK.header
-            }, KK.key)))
+        columns: dw,
+        rows: xw,
+        getRowKey: Kw,
+        renderRow: Ow,
+        className: Ww,
+        style: Sw
+      } = ww;
+      return (0, vw.jsxs)("table", {
+        className: ow()("Table", Ww),
+        style: Sw,
+        children: [(0, vw.jsx)("thead", {
+          children: (0, vw.jsx)("tr", {
+            children: dw.map((ww => (0, vw.jsx)("th", {
+              children: ww.header
+            }, ww.key)))
           })
-        }), (0, XK.jsx)("tbody", {
-          children: iK.map(((KK, wK) => (0, XK.jsx)(pK.Fragment, {
-            children: VK(KK, wK)
-          }, aK(KK))))
+        }), (0, vw.jsx)("tbody", {
+          children: xw.map(((ww, dw) => (0, vw.jsx)(sw.Fragment, {
+            children: Ow(ww, dw)
+          }, Kw(ww))))
         })]
       })
     }
   },
-  42746: (KK, wK, iK) => {
-    iK.d(wK, {
-      A: () => QK,
-      E: () => sK,
-      d: () => WK,
-      g: () => jK,
-      k: () => AK,
-      n: () => RK,
-      o: () => VK,
-      r: () => vK,
-      t: () => rK,
-      x: () => cK
+  42810: (ww, dw, xw) => {
+    xw.d(dw, {
+      D: () => mw,
+      e: () => Cw,
+      g: () => Dw,
+      i: () => ow,
+      l: () => tw,
+      n: () => Ow,
+      r: () => bw,
+      s: () => Ww,
+      w: () => Mw,
+      z: () => Sw
     });
-    var pK = iK(29),
-      aK = iK(1787);
-    const AK = "clientGameKillfeedChanged";
-    let XK = null;
+    var sw = xw(17),
+      Kw = xw(1847);
+    const ow = "clientGameKillfeedChanged";
+    let vw = null;
 
-    function VK() {
-      return (0, aK.f)() ? null : XK
+    function Ow() {
+      return (0, Kw.f)() ? null : vw
     }
 
-    function rK() {
-      pK.m.OU(AK)
+    function Ww() {
+      sw.m.Mb(ow)
     }
 
-    function QK(KK) {
-      return XK = KK, rK(), () => {
-        XK === KK && (XK = null, rK())
+    function Sw(ww) {
+      return vw = ww, Ww(), () => {
+        vw === ww && (vw = null, Ww())
       }
     }
-    const WK = "clientGameBesideCornerChanged";
-    let UK = !1;
+    const Cw = "clientGameBesideCornerChanged";
+    let Hw = !1;
 
-    function vK() {
-      return !(0, aK.f)() && UK
+    function bw() {
+      return !(0, Kw.f)() && Hw
     }
 
-    function sK() {
-      return UK = !0, pK.m.OU(WK), () => {
-        UK = !1, pK.m.OU(WK)
+    function mw() {
+      return Hw = !0, sw.m.Mb(Cw), () => {
+        Hw = !1, sw.m.Mb(Cw)
       }
     }
-    const jK = "clientGameHeldItemLabelChanged";
-    let tK = null;
+    const Dw = "clientGameHeldItemLabelChanged";
+    let Yw = null;
 
-    function RK() {
-      return (0, aK.f)() ? null : tK
+    function tw() {
+      return (0, Kw.f)() ? null : Yw
     }
 
-    function cK(KK) {
-      return tK = KK, pK.m.OU(jK), () => {
-        tK === KK && (tK = null, pK.m.OU(jK))
+    function Mw(ww) {
+      return Yw = ww, sw.m.Mb(Dw), () => {
+        Yw === ww && (Yw = null, sw.m.Mb(Dw))
       }
     }
   },
-  66105: (KK, wK, iK) => {
-    iK.d(wK, {
-      c: () => AK,
-      d: () => XK
+  65707: (ww, dw, xw) => {
+    xw.d(dw, {
+      e: () => ow,
+      i: () => vw
     });
-    var pK = iK(29),
-      aK = iK(1910);
-    class AK {
-      constructor(KK, wK) {
-        this.sliceEvent = KK, this.slices = wK, this.seq = 0
+    var sw = xw(17),
+      Kw = xw(1971);
+    class ow {
+      constructor(ww, dw) {
+        this.sliceEvent = ww, this.slices = dw, this.seq = 0
       }
-      get(KK) {
-        return this.slices[KK]
+      get(ww) {
+        return this.slices[ww]
       }
-      set(KK, wK) {
-        this.slices[KK] = wK, pK.m.OU(this.sliceEvent(KK), wK, !0)
+      set(ww, dw) {
+        this.slices[ww] = dw, sw.m.Mb(this.sliceEvent(ww), dw, !0)
       }
-      entry(KK) {
+      entry(ww) {
         return {
           seq: ++this.seq,
           at: performance.now(),
-          wire: KK
+          wire: ww
         }
       }
     }
 
-    function XK(KK, wK) {
-      return (0, aK.d)(KK.sliceEvent(wK), (() => KK.get(wK)))
+    function vw(ww, dw) {
+      return (0, Kw.e)(ww.sliceEvent(dw), (() => ww.get(dw)))
     }
   },
-  66165: (KK, wK, iK) => {
-    iK.d(wK, {
-      d: () => VK
+  65733: (ww, dw, xw) => {
+    xw.d(dw, {
+      c: () => Ow
     });
-    var pK = iK(1340),
-      aK = iK.n(pK),
-      AK = iK(42830),
-      XK = iK(1368);
+    var sw = xw(1412),
+      Kw = xw.n(sw),
+      ow = xw(42888),
+      vw = xw(1446);
 
-    function VK(KK) {
+    function Ow(ww) {
       let {
-        place: wK,
-        hidden: iK = !1,
-        children: pK
-      } = KK;
-      return "OverHotbar" !== wK ? (0, XK.jsx)("div", {
-        className: aK()("ClientGameCentreSlot", wK, {
-          Hidden: iK
+        place: dw,
+        hidden: xw = !1,
+        children: sw
+      } = ww;
+      return "OverHotbar" !== dw ? (0, vw.jsx)("div", {
+        className: Kw()("ClientGameCentreSlot", dw, {
+          Hidden: xw
         }),
-        children: pK
-      }) : (0, XK.jsx)(AK.g, {
-        children: (0, XK.jsx)("div", {
+        children: sw
+      }) : (0, vw.jsx)(ow.h, {
+        children: (0, vw.jsx)("div", {
           className: "ClientGameOverHotbar",
-          children: (0, XK.jsx)("div", {
+          children: (0, vw.jsx)("div", {
             className: "ClientGameCentreSlot OverHotbar",
-            children: pK
+            children: sw
           })
         })
       })
     }
   },
-  66082: (KK, wK, iK) => {
-    iK.d(wK, {
-      b: () => XK,
-      d: () => rK
+  65677: (ww, dw, xw) => {
+    xw.d(dw, {
+      d: () => vw,
+      g: () => Ww
     });
-    var pK = iK(66091),
-      aK = iK(45804),
-      AK = iK(29);
-    const XK = "clientGame:mapVote";
-    class VK {
-      constructor(KK, wK) {
-        this.OU = KK, this.api = wK, this.view = {
+    var sw = xw(65686),
+      Kw = xw(45842),
+      ow = xw(17);
+    const vw = "clientGame:mapVote";
+    class Ow {
+      constructor(ww, dw) {
+        this.Mb = ww, this.api = dw, this.view = {
           hidden: !1,
           pending: null
-        }, this.unsent = !1, this.spacingTimer = null, this.cardsKey = "", this.pendingTimer = null, this.vote = KK => {
+        }, this.unsent = !1, this.spacingTimer = null, this.cardsKey = "", this.pendingTimer = null, this.vote = ww => {
           this.unsent = !0, this.set({
             hidden: !0,
-            pending: KK
+            pending: ww
           }), this.flush()
-        }, this.addMap = (KK, wK) => {
-          this.api.sendMessageToServer(pK.g, {
-            lobbyMapKey: KK,
-            shownPrice: wK
+        }, this.addMap = (ww, dw) => {
+          this.api.sendMessageToServer(sw.i, {
+            lobbyMapKey: ww,
+            shownPrice: dw
           })
-        }, this.showAddMap = KK => {
-          this.api.sendMessageToServer(pK.j, {
-            shown: KK
+        }, this.showAddMap = ww => {
+          this.api.sendMessageToServer(sw.l, {
+            shown: ww
           })
-        }, this.setHidden = KK => {
+        }, this.setHidden = ww => {
           this.set({
             ...this.view,
-            hidden: KK
+            hidden: ww
           })
         }
       }
       getView() {
         return this.view
       }
-      onCards(KK) {
-        const wK = KK.map((KK => KK[0])).join("\n");
-        if (wK !== this.cardsKey) return this.cardsKey = wK, this.unsent = !1, void this.set({
+      onCards(ww) {
+        const dw = ww.map((ww => ww[0])).join("\n");
+        if (dw !== this.cardsKey) return this.cardsKey = dw, this.unsent = !1, void this.set({
           hidden: !1,
           pending: null
         });
-        const iK = this.view.pending;
-        if (null === iK) return;
-        const pK = KK.find((KK => KK[0] === iK));
-        (!pK || pK[6] && !this.unsent) && (this.unsent = !1, this.set({
+        const xw = this.view.pending;
+        if (null === xw) return;
+        const sw = ww.find((ww => ww[0] === xw));
+        (!sw || sw[6] && !this.unsent) && (this.unsent = !1, this.set({
           ...this.view,
           pending: null
         }))
@@ -315,436 +315,436 @@ export const modules = {
         this.clearPendingTimer(), null !== this.spacingTimer && (clearTimeout(this.spacingTimer), this.spacingTimer = null)
       }
       flush() {
-        const KK = this.view.pending;
-        this.unsent && null !== KK && null === this.spacingTimer && (this.unsent = !1, this.api.sendMessageToServer(pK.l, {
-          lobbyMapKey: KK
+        const ww = this.view.pending;
+        this.unsent && null !== ww && null === this.spacingTimer && (this.unsent = !1, this.api.sendMessageToServer(sw.n, {
+          lobbyMapKey: ww
         }), this.spacingTimer = setTimeout((() => {
           this.spacingTimer = null, this.flush()
         }), 1e3), this.clearPendingTimer(), this.pendingTimer = setTimeout((() => {
-          this.pendingTimer = null, this.unsent || this.view.pending !== KK || this.set({
+          this.pendingTimer = null, this.unsent || this.view.pending !== ww || this.set({
             ...this.view,
             pending: null
           })
-        }), aK.c))
+        }), Kw.b))
       }
       clearPendingTimer() {
         null !== this.pendingTimer && (clearTimeout(this.pendingTimer), this.pendingTimer = null)
       }
-      set(KK) {
-        this.view = KK, this.OU(KK)
+      set(ww) {
+        this.view = ww, this.Mb(ww)
       }
     }
 
-    function rK(KK) {
-      return new VK((KK => {
-        AK.m.OU(XK, KK, !0)
-      }), KK)
+    function Ww(ww) {
+      return new Ow((ww => {
+        ow.m.Mb(vw, ww, !0)
+      }), ww)
     }
   },
-  66153: (KK, wK, iK) => {
-    iK.d(wK, {
-      e: () => pw
+  65728: (ww, dw, xw) => {
+    xw.d(dw, {
+      b: () => Kd
     });
-    var pK = iK(59),
-      aK = iK(1340),
-      AK = iK.n(aK),
-      XK = iK(66091),
-      VK = iK(42830),
-      rK = iK(1884),
-      QK = iK(39814),
-      WK = iK(2833),
-      UK = iK(2820),
-      vK = iK(8732),
-      sK = iK(1574),
-      jK = iK(3745),
-      tK = iK(2720),
-      RK = iK(7692),
-      cK = iK(6118),
-      PK = iK(1966),
-      uK = iK(1610),
-      YK = iK(1616),
-      qK = iK(26),
-      gK = iK(1342),
-      IK = iK(2796),
-      LK = iK(1496),
-      HK = iK(1998),
-      hK = iK(66082),
-      NK = iK(1774),
-      bK = iK(137);
-    const CK = {
-      [XK.c]: {
+    var sw = xw(66),
+      Kw = xw(1412),
+      ow = xw.n(Kw),
+      vw = xw(65686),
+      Ow = xw(42888),
+      Ww = xw(1943),
+      Sw = xw(39892),
+      Cw = xw(2905),
+      Hw = xw(2895),
+      bw = xw(8621),
+      mw = xw(1649),
+      Dw = xw(3765),
+      Yw = xw(2802),
+      tw = xw(7617),
+      Mw = xw(6077),
+      nw = xw(2038),
+      Vw = xw(1688),
+      Iw = xw(1693),
+      Nw = xw(14),
+      Pw = xw(1417),
+      yw = xw(2877),
+      Ew = xw(1567),
+      fw = xw(2071),
+      Jw = xw(65677),
+      pw = xw(1829),
+      Tw = xw(149);
+    const Uw = {
+      [vw.e]: {
         price: 150,
         games: ["bedwars", "shooting"],
-        liveFlag: NK.S
+        liveFlag: pw.U
       }
     };
     new RegExp("^[A-Za-z0-9_-]{1,64}$");
 
-    function DK(KK) {
-      var wK;
-      let iK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : CK;
-      return null !== (wK = (0, bK.b)(iK, KK)) && void 0 !== wK ? wK : null
+    function iw(ww) {
+      var dw;
+      let xw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Uw;
+      return null !== (dw = (0, Tw.e)(xw, ww)) && void 0 !== dw ? dw : null
     }
-    var JK = iK(45804),
-      MK = iK(2305),
-      OK = iK(5535);
-    var dK = iK(4942),
-      fK = iK(2742),
-      eK = iK(1736),
-      oK = iK(1552),
-      FK = iK(5454),
-      ZK = iK(1368);
-    const xK = 1e4,
-      yK = 6e4;
-    let zK = null;
+    var aw = xw(45842),
+      Aw = xw(2424),
+      jw = xw(5468);
+    var hw = xw(4943),
+      qw = xw(2826),
+      uw = xw(1793),
+      rw = xw(1631),
+      lw = xw(5410),
+      kw = xw(1446);
+    const Qw = 1e4,
+      Rw = 6e4;
+    let zw = null;
 
-    function SK() {
-      var KK, wK;
-      return null !== (KK = null === (wK = DK(XK.c)) || void 0 === wK ? void 0 : wK.price) && void 0 !== KK ? KK : null
+    function ew() {
+      var ww, dw;
+      return null !== (ww = null === (dw = iw(vw.e)) || void 0 === dw ? void 0 : dw.price) && void 0 !== ww ? ww : null
     }
 
-    function mK(KK, wK, iK, aK) {
+    function Gw(ww, dw, xw, Kw) {
       const {
-        t: AK
-      } = (0, LK.C)(), [VK, rK] = (0, pK.useState)(!1), [QK, WK] = (0, pK.useState)(!1), UK = aK && "open" === (null === KK || void 0 === KK ? void 0 : KK[0]) ? KK[1] : null, vK = aK && "pending" === (null === KK || void 0 === KK ? void 0 : KK[0]);
-      (0, pK.useEffect)((() => {
-        if (!aK) return;
-        wK.showAddMap(!0);
-        const KK = setInterval((() => {
-          wK.showAddMap(!0)
-        }), xK);
+        t: ow
+      } = (0, Ew.I)(), [Ow, Ww] = (0, sw.useState)(!1), [Sw, Cw] = (0, sw.useState)(!1), Hw = Kw && "open" === (null === ww || void 0 === ww ? void 0 : ww[0]) ? ww[1] : null, bw = Kw && "pending" === (null === ww || void 0 === ww ? void 0 : ww[0]);
+      (0, sw.useEffect)((() => {
+        if (!Kw) return;
+        dw.showAddMap(!0);
+        const ww = setInterval((() => {
+          dw.showAddMap(!0)
+        }), Qw);
         return () => {
-          clearInterval(KK), wK.showAddMap(!1)
+          clearInterval(ww), dw.showAddMap(!1)
         }
-      }), [aK, wK]), (0, pK.useEffect)((() => {
-        if (!QK) return;
-        const KK = setTimeout((() => {
-          WK(!1)
-        }), JK.c);
+      }), [Kw, dw]), (0, sw.useEffect)((() => {
+        if (!Sw) return;
+        const ww = setTimeout((() => {
+          Cw(!1)
+        }), aw.b);
         return () => {
-          clearTimeout(KK)
+          clearTimeout(ww)
         }
-      }), [QK, KK]);
-      const sK = vK || void 0 !== KK && null !== KK && "open" !== KK[0];
-      (0, pK.useEffect)((() => {
-        sK && QK && WK(!1)
-      }), [sK, QK]), (0, pK.useEffect)((() => {
-        null === UK && rK(!1)
-      }), [UK]);
+      }), [Sw, ww]);
+      const mw = bw || void 0 !== ww && null !== ww && "open" !== ww[0];
+      (0, sw.useEffect)((() => {
+        mw && Sw && Cw(!1)
+      }), [mw, Sw]), (0, sw.useEffect)((() => {
+        null === Hw && Ww(!1)
+      }), [Hw]);
       return {
-        maps: UK,
-        adding: vK || QK,
-        pickerOpen: VK && null !== UK,
+        maps: Hw,
+        adding: bw || Sw,
+        pickerOpen: Ow && null !== Hw,
         pressAdd: () => {
-          (0, MK.d)({
+          (0, Aw.h)({
             id: "map_vote.add_map"
-          }), rK(!0)
+          }), Ww(!0)
         },
         pressBack: () => {
-          (0, MK.d)({
+          (0, Aw.h)({
             id: "map_vote.add_map_back"
-          }), rK(!1)
+          }), Ww(!1)
         },
-        buy: KK => {
-          const [pK, aK, VK] = KK;
-          (0, MK.d)({
+        buy: ww => {
+          const [sw, Kw, Ow] = ww;
+          (0, Aw.h)({
             id: "map_vote.add_map_pick",
-            value: pK
+            value: sw
           });
-          const QK = function() {
-            var KK, wK;
-            const iK = null !== (KK = null === (wK = FK.premiumCurrencyWalletStore.getState().data) || void 0 === wK ? void 0 : wK.balance) && void 0 !== KK ? KK : null,
-              pK = SK();
-            if (null === iK || null === pK) return null;
-            return iK < pK ? "short" : "decline"
+          const Sw = function() {
+            var ww, dw;
+            const xw = null !== (ww = null === (dw = lw.premiumCurrencyWalletStore.getState().data) || void 0 === dw ? void 0 : dw.balance) && void 0 !== ww ? ww : null,
+              sw = ew();
+            if (null === xw || null === sw) return null;
+            return xw < sw ? "short" : "decline"
           }();
-          (async function(KK, wK, iK) {
-            const pK = DK(KK);
-            return null === pK ? null : await (0, OK.j)(wK, iK, pK.price, `inGameItem:${KK}`) ? pK.price : null
-          })(XK.c, AK("mapPick:confirmTitle", {
-            map: aK
-          }), (0, ZK.jsx)(TK, {
-            name: aK,
-            src: `/textures/games/${iK}/${VK}`
-          })).then((KK => {
-            (0, MK.d)({
+          (async function(ww, dw, xw) {
+            const sw = iw(ww);
+            return null === sw ? null : await (0, jw.k)(dw, xw, sw.price, `inGameItem:${ww}`) ? sw.price : null
+          })(vw.e, ow("mapPick:confirmTitle", {
+            map: Kw
+          }), (0, kw.jsx)(Fw, {
+            name: Kw,
+            src: `/textures/games/${xw}/${Ow}`
+          })).then((ww => {
+            (0, Aw.h)({
               id: "map_vote.add_map_confirm",
-              value: null !== KK ? "buy" : null !== QK && void 0 !== QK ? QK : "unknown"
-            }), null !== KK && (rK(!1), WK(!0), wK.addMap(pK, KK))
+              value: null !== ww ? "buy" : null !== Sw && void 0 !== Sw ? Sw : "unknown"
+            }), null !== ww && (Ww(!1), Cw(!0), dw.addMap(sw, ww))
           }))
         }
       }
     }
 
-    function TK(KK) {
+    function Fw(ww) {
       let {
-        name: wK,
-        src: iK
-      } = KK;
+        name: dw,
+        src: xw
+      } = ww;
       const {
-        t: pK
-      } = (0, LK.C)();
-      return (0, ZK.jsxs)("div", {
+        t: sw
+      } = (0, Ew.I)();
+      return (0, kw.jsxs)("div", {
         className: "MapAddConfirmCard",
-        children: [(0, ZK.jsx)("img", {
+        children: [(0, kw.jsx)("img", {
           alt: "",
-          src: iK
-        }), (0, ZK.jsx)("div", {
+          src: xw
+        }), (0, kw.jsx)("div", {
           className: "MapAddConfirmName",
-          children: wK
-        }), (0, ZK.jsx)("div", {
+          children: dw
+        }), (0, kw.jsx)("div", {
           className: "MapAddConfirmText",
-          children: pK("mapPick:confirmText")
+          children: sw("mapPick:confirmText")
         })]
       })
     }
 
-    function GK(KK) {
+    function Zw(ww) {
       let {
-        price: wK
-      } = KK;
-      return (0, ZK.jsxs)("span", {
+        price: dw
+      } = ww;
+      return (0, kw.jsxs)("span", {
         className: "MapAddPrice",
-        children: [(0, ZK.jsx)(dK.n, {}), wK]
+        children: [(0, kw.jsx)(hw.m, {}), dw]
       })
     }
 
-    function EK(KK) {
+    function Xw(ww) {
       let {
-        adding: wK,
-        price: iK,
-        onOpen: pK
-      } = KK;
+        adding: dw,
+        price: xw,
+        onOpen: sw
+      } = ww;
       const {
-        t: aK
-      } = (0, LK.C)();
-      return (0, ZK.jsxs)("button", {
+        t: Kw
+      } = (0, Ew.I)();
+      return (0, kw.jsxs)("button", {
         type: "button",
         className: "MapAddHeaderButton",
-        disabled: wK,
-        ...(0, HK.g)(pK, "pointerup"),
-        children: [(0, ZK.jsx)(rK.b, {
+        disabled: dw,
+        ...(0, fw.f)(sw, "pointerup"),
+        children: [(0, kw.jsx)(Ww.b, {
           name: "plus"
-        }), aK(wK ? "mapPick:adding" : "mapPick:addMapShort"), !wK && (0, ZK.jsx)(GK, {
-          price: iK
+        }), Kw(dw ? "mapPick:adding" : "mapPick:addMapShort"), !dw && (0, kw.jsx)(Zw, {
+          price: xw
         })]
       })
     }
 
-    function kK(KK) {
+    function Bw(ww) {
       let {
-        maps: wK,
-        imageDir: iK,
-        onPick: pK,
-        onBack: aK
-      } = KK;
+        maps: dw,
+        imageDir: xw,
+        onPick: sw,
+        onBack: Kw
+      } = ww;
       const {
-        t: AK
-      } = (0, LK.C)();
-      return (0, ZK.jsxs)("div", {
+        t: ow
+      } = (0, Ew.I)();
+      return (0, kw.jsxs)("div", {
         className: "MapAddPicker",
-        children: [(0, ZK.jsxs)("div", {
+        children: [(0, kw.jsxs)("div", {
           className: "MapVoteHeader MapAddPickerHeader",
-          children: [(0, ZK.jsx)("span", {
+          children: [(0, kw.jsx)("span", {
             className: "MapVoteTitle",
-            children: AK("mapPick:pickTitle")
-          }), (0, ZK.jsxs)("button", {
+            children: ow("mapPick:pickTitle")
+          }), (0, kw.jsxs)("button", {
             type: "button",
             className: "MapVoteHide",
-            ...(0, HK.g)(aK, "pointerup"),
-            children: [(0, ZK.jsx)(rK.b, {
+            ...(0, fw.f)(Kw, "pointerup"),
+            children: [(0, kw.jsx)(Ww.b, {
               name: "arrow-left"
-            }), AK("mapPick:back")]
+            }), ow("mapPick:back")]
           })]
-        }), (0, ZK.jsx)("div", {
+        }), (0, kw.jsx)("div", {
           className: "MapAddPickerMaps",
-          children: wK.map((KK => {
-            const [wK, aK, AK] = KK;
-            return (0, ZK.jsx)(lK, {
-              name: aK,
-              src: `/textures/games/${iK}/${AK}`,
+          children: dw.map((ww => {
+            const [dw, Kw, ow] = ww;
+            return (0, kw.jsx)(Lw, {
+              name: Kw,
+              src: `/textures/games/${xw}/${ow}`,
               onPick: () => {
-                pK(KK)
+                sw(ww)
               }
-            }, wK)
+            }, dw)
           }))
         })]
       })
     }
 
-    function lK(KK) {
+    function Lw(ww) {
       let {
-        name: wK,
-        src: iK,
-        onPick: aK
-      } = KK;
-      const [AK, XK] = (0, pK.useState)(!1);
-      return (0, ZK.jsxs)(sK.d, {
+        name: dw,
+        src: xw,
+        onPick: Kw
+      } = ww;
+      const [ow, vw] = (0, sw.useState)(!1);
+      return (0, kw.jsxs)(mw.e, {
         as: "button",
         level: 2,
         surface: "tint",
         type: "button",
         className: "MapAddPickerMap",
-        ...(0, HK.g)(aK, "pointerup"),
-        children: [(0, ZK.jsx)("span", {
+        ...(0, fw.f)(Kw, "pointerup"),
+        children: [(0, kw.jsx)("span", {
           className: "MapAddPickerMapImage",
-          children: !AK && (0, ZK.jsx)("img", {
+          children: !ow && (0, kw.jsx)("img", {
             alt: "",
-            src: iK,
+            src: xw,
             onError: () => {
-              XK(!0)
+              vw(!0)
             }
           })
-        }), (0, ZK.jsx)("span", {
+        }), (0, kw.jsx)("span", {
           className: "MapAddPickerMapName",
-          children: wK
+          children: dw
         })]
       })
     }
 
-    function nK(KK) {
-      var wK;
+    function gw(ww) {
+      var dw;
       let {
-        addedBy: iK
-      } = KK;
+        addedBy: xw
+      } = ww;
       const {
-        t: pK
-      } = (0, LK.C)(), aK = null === (wK = (0, IK.k)("players").byId[iK]) || void 0 === wK ? void 0 : wK.name, AK = aK ? pK("mapPick:addedBy", {
-        player: (0, oK.g)(aK, fK.gameBridge.latest("hiddenPlayerNames"))
-      }) : pK("mapPick:addedTag");
-      return (0, ZK.jsxs)("span", {
+        t: sw
+      } = (0, Ew.I)(), Kw = null === (dw = (0, yw.k)("players").byId[xw]) || void 0 === dw ? void 0 : dw.name, ow = Kw ? sw("mapPick:addedBy", {
+        player: (0, rw.g)(Kw, qw.gameBridge.latest("hiddenPlayerNames"))
+      }) : sw("mapPick:addedTag");
+      return (0, kw.jsxs)("span", {
         className: "MapVoteCardAdded",
-        children: [(0, ZK.jsx)(rK.b, {
+        children: [(0, kw.jsx)(Ww.b, {
           name: "plus"
-        }), (0, ZK.jsx)("span", {
+        }), (0, kw.jsx)("span", {
           className: "MapVoteCardAddedText",
-          children: AK
+          children: ow
         })]
       })
     }
-    var BK = iK(66151);
-    const Kw = "mapVoteStrip",
-      ww = 8;
+    var wd = xw(65725);
+    const dd = "mapVoteStrip",
+      xd = 8;
 
-    function iw() {
-      const KK = (0, uK.q)();
-      return 1 === KK.length && KK[0] === Kw && ((0, uK.s)(Kw), !0)
+    function sd() {
+      const ww = (0, Vw.y)();
+      return 1 === ww.length && ww[0] === dd && ((0, Vw.z)(dd), !0)
     }
 
-    function pw(KK) {
-      var wK, iK, aK, vK, jK;
+    function Kd(ww) {
+      var dw, xw, Kw, bw, Dw;
       let {
-        maps: uK,
-        myVoteWeight: IK,
-        votes: bK,
-        imageDir: CK,
-        mutationLabel: DK,
-        className: JK,
-        mapAdd: OK
-      } = KK;
+        maps: Vw,
+        myVoteWeight: yw,
+        votes: Tw,
+        imageDir: Uw,
+        mutationLabel: iw,
+        className: aw,
+        mapAdd: jw
+      } = ww;
       const {
-        t: dK
-      } = (0, LK.C)(), fK = IK > 1, oK = (0, WK.f)(), FK = !fK && oK, [xK, TK] = (0, pK.useState)(null), GK = (0, PK.i)(hK.b, bK.getView()), {
-        isTouchScreen: lK,
-        loadingOverlayVisible: nK
-      } = (0, qK.t)(["isTouchScreen", "loadingOverlayVisible"]), ww = (0, gK.o)().length > 0, pw = (0, BK.g)(xK, lK), Aw = function() {
-        const KK = !1,
-          [wK, iK] = (0, pK.useState)(!0 === zK);
-        return (0, pK.useEffect)((() => {
-          let KK = !0;
-          return (0, eK.p)(NK.S, {
-            maxAgeMs: yK
-          }).catch((() => null)).then((wK => {
-            zK = null !== wK && void 0 !== wK ? wK : zK, KK && iK(!0 === zK)
+        t: hw
+      } = (0, Ew.I)(), qw = yw > 1, rw = (0, Cw.h)(), lw = !qw && rw, [Qw, Fw] = (0, sw.useState)(null), Zw = (0, nw.j)(Jw.d, Tw.getView()), {
+        isTouchScreen: Lw,
+        loadingOverlayVisible: gw
+      } = (0, Nw.o)(["isTouchScreen", "loadingOverlayVisible"]), xd = (0, Pw.o)().length > 0, Kd = (0, wd.f)(Qw, Lw), vd = function() {
+        const ww = !1,
+          [dw, xw] = (0, sw.useState)(!0 === zw);
+        return (0, sw.useEffect)((() => {
+          let ww = !0;
+          return (0, uw.s)(pw.U, {
+            maxAgeMs: Rw
+          }).catch((() => null)).then((dw => {
+            zw = null !== dw && void 0 !== dw ? dw : zw, ww && xw(!0 === zw)
           })), () => {
-            KK = !1
+            ww = !1
           }
-        }), [KK]), wK
-      }(), Xw = mK(OK, bK, CK, Aw), Vw = SK(), rw = Aw && null !== Vw && (null !== Xw.maps || Xw.adding);
-      ! function(KK) {
-        const wK = (0, pK.useRef)(!1);
-        (0, pK.useEffect)((() => {
-          KK && !wK.current && (wK.current = !0, (0, MK.d)({
+        }), [ww]), dw
+      }(), Od = Gw(jw, Tw, Uw, vd), Wd = ew(), Sd = vd && null !== Wd && (null !== Od.maps || Od.adding);
+      ! function(ww) {
+        const dw = (0, sw.useRef)(!1);
+        (0, sw.useEffect)((() => {
+          ww && !dw.current && (dw.current = !0, (0, Aw.h)({
             id: "map_vote.add_map_shown"
           }))
-        }), [KK])
-      }(rw && !Xw.adding && !GK.hidden && !nK && !ww);
-      const Qw = (0, cK.c)(),
-        Ww = !lK && !GK.hidden && !ww && !Qw;
-      (0, RK.b)(!0, Ww, Kw, !0);
-      const Uw = Ww && !nK;
-      (0, pK.useEffect)((() => {
-        if (!Uw) return;
-        const KK = KK => {
-          var wK;
-          KK.isTrusted && "mouse" === KK.pointerType && KK.target === (null === (wK = (0, YK.sb)().gameRender()) || void 0 === wK ? void 0 : wK.canvas) && iw() && bK.setHidden(!0)
+        }), [ww])
+      }(Sd && !Od.adding && !Zw.hidden && !gw && !xd);
+      const Cd = (0, Mw.b)(),
+        Hd = !Lw && !Zw.hidden && !xd && !Cd;
+      (0, tw.c)(!0, Hd, dd, !0);
+      const bd = Hd && !gw;
+      (0, sw.useEffect)((() => {
+        if (!bd) return;
+        const ww = ww => {
+          var dw;
+          ww.isTrusted && "mouse" === ww.pointerType && ww.target === (null === (dw = (0, Iw.Bb)().gameRender()) || void 0 === dw ? void 0 : dw.canvas) && sd() && Tw.setHidden(!0)
         };
-        return window.addEventListener("pointerdown", KK, {
+        return window.addEventListener("pointerdown", ww, {
           capture: !0
         }), () => {
-          window.removeEventListener("pointerdown", KK, {
+          window.removeEventListener("pointerdown", ww, {
             capture: !0
           })
         }
-      }), [Uw, bK]);
-      const vw = FK && !nK;
-      (0, pK.useEffect)((() => {
-        vw && (0, UK.i)()
-      }), [vw]);
-      const sw = null !== (wK = null !== (iK = GK.pending) && void 0 !== iK ? iK : null === (aK = uK.find((KK => KK[6]))) || void 0 === aK ? void 0 : aK[0]) && void 0 !== wK ? wK : null,
-        jw = null !== (vK = null === (jK = uK.find((KK => KK[0] === sw))) || void 0 === jK ? void 0 : jK[1]) && void 0 !== vK ? vK : null;
-      return nK ? null : GK.hidden ? (0, ZK.jsx)(VK.g, {
-        children: (0, ZK.jsxs)(sK.d, {
+      }), [bd, Tw]);
+      const md = lw && !gw;
+      (0, sw.useEffect)((() => {
+        md && (0, Hw.e)()
+      }), [md]);
+      const Dd = null !== (dw = null !== (xw = Zw.pending) && void 0 !== xw ? xw : null === (Kw = Vw.find((ww => ww[6]))) || void 0 === Kw ? void 0 : Kw[0]) && void 0 !== dw ? dw : null,
+        Yd = null !== (bw = null === (Dw = Vw.find((ww => ww[0] === Dd))) || void 0 === Dw ? void 0 : Dw[1]) && void 0 !== bw ? bw : null;
+      return gw ? null : Zw.hidden ? (0, kw.jsx)(Ow.h, {
+        children: (0, kw.jsxs)(mw.e, {
           as: "button",
           level: 3,
           surface: "hud",
           type: "button",
           className: "MapVoteChip",
           "data-over-keys": "",
-          ...(0, HK.g)((() => {
-            bK.setHidden(!1)
+          ...(0, fw.f)((() => {
+            Tw.setHidden(!1)
           }), "pointerup"),
-          children: [(0, ZK.jsx)("span", {
+          children: [(0, kw.jsx)("span", {
             className: "MapVoteChipLabel",
-            children: dK("clientGameLobby:mapVote")
-          }), (0, ZK.jsx)("span", {
+            children: hw("clientGameLobby:mapVote")
+          }), (0, kw.jsx)("span", {
             className: "MapVoteChipVote",
-            children: null !== jw && void 0 !== jw ? jw : dK("clientGameLobby:notVoted")
-          }), !lK && (0, ZK.jsxs)("span", {
+            children: null !== Yd && void 0 !== Yd ? Yd : hw("clientGameLobby:notVoted")
+          }), !Lw && (0, kw.jsxs)("span", {
             className: "MapVoteChipShop",
-            children: [dK("clientGameLobby:voteInShop"), (0, ZK.jsx)(tK.c, {
+            children: [hw("clientGameLobby:voteInShop"), (0, kw.jsx)(Yw.e, {
               noaAction: "OpenShop",
               padHidesKey: !0
             })]
-          }), (0, ZK.jsx)(rK.b, {
+          }), (0, kw.jsx)(Ww.b, {
             name: "angle-up"
           })]
         })
-      }) : (0, ZK.jsx)("div", {
-        className: AK()("MapVoteOverlay", {
-          Touch: lK
+      }) : (0, kw.jsx)("div", {
+        className: ow()("MapVoteOverlay", {
+          Touch: Lw
         }),
-        style: null === pw ? void 0 : {
-          top: pw.top,
-          height: pw.bottom - pw.top
+        style: null === Kd ? void 0 : {
+          top: Kd.top,
+          height: Kd.bottom - Kd.top
         },
-        children: (0, ZK.jsxs)(sK.d, {
+        children: (0, kw.jsxs)(mw.e, {
           level: 3,
           surface: "hud",
-          ref: TK,
-          className: AK()("MapVoteStrip", JK, {
-            Touch: lK
+          ref: Fw,
+          className: ow()("MapVoteStrip", aw, {
+            Touch: Lw
           }),
-          children: [(0, ZK.jsxs)("div", {
+          children: [(0, kw.jsxs)("div", {
             className: "MapVoteHeader",
-            children: [(0, ZK.jsx)("span", {
+            children: [(0, kw.jsx)("span", {
               className: "MapVoteTitle",
-              children: dK("clientGameLobby:voteTitle")
-            }), (0, ZK.jsx)("span", {
+              children: hw("clientGameLobby:voteTitle")
+            }), (0, kw.jsx)("span", {
               className: "MapVoteHint",
-              children: dK("clientGameLobby:voteHint")
-            }), FK && (0, ZK.jsx)(QK.b, {
-              title: dK("hyperMapVote:popupTitle"),
+              children: hw("clientGameLobby:voteHint")
+            }), lw && (0, kw.jsx)(Sw.d, {
+              title: hw("hyperMapVote:popupTitle"),
               compact: !0,
               analyticsClick: {
                 id: "map_vote.get_hyper",
@@ -752,481 +752,481 @@ export const modules = {
               },
               touchPressOn: "pointerup",
               onClick: () => {
-                (0, UK.e)("voteStrip")
+                (0, Hw.b)("voteStrip")
               }
-            }), rw && (0, ZK.jsx)(EK, {
-              adding: Xw.adding,
-              price: Vw,
+            }), Sd && (0, kw.jsx)(Xw, {
+              adding: Od.adding,
+              price: Wd,
               onOpen: () => {
-                Xw.adding || Xw.pressAdd()
+                Od.adding || Od.pressAdd()
               }
-            }), (0, ZK.jsxs)("button", {
+            }), (0, kw.jsxs)("button", {
               type: "button",
               className: "MapVoteHide",
-              ...(0, HK.g)((() => {
-                bK.setHidden(!0)
+              ...(0, fw.f)((() => {
+                Tw.setHidden(!0)
               }), "pointerup"),
-              children: [dK("clientGameLobby:hide"), (0, ZK.jsx)(rK.b, {
+              children: [hw("clientGameLobby:hide"), (0, kw.jsx)(Ww.b, {
                 name: "angle-down"
               })]
             })]
-          }), fK && (0, ZK.jsx)("div", {
+          }), qw && (0, kw.jsx)("div", {
             className: "MapVoteHyperLine",
-            children: dK("hyperMapVote:yourVoteCounts")
-          }), Xw.pickerOpen && null !== Xw.maps && (0, ZK.jsx)(kK, {
-            maps: Xw.maps,
-            imageDir: CK,
-            onPick: Xw.buy,
-            onBack: Xw.pressBack
-          }), (0, ZK.jsx)("div", {
+            children: hw("hyperMapVote:yourVoteCounts")
+          }), Od.pickerOpen && null !== Od.maps && (0, kw.jsx)(Bw, {
+            maps: Od.maps,
+            imageDir: Uw,
+            onPick: Od.buy,
+            onBack: Od.pressBack
+          }), (0, kw.jsx)("div", {
             className: "MapVoteCards",
-            hidden: Xw.pickerOpen,
+            hidden: Od.pickerOpen,
             style: {
-              "--map-cards": uK.length
+              "--map-cards": Vw.length
             },
-            children: uK.map(((KK, wK) => (0, ZK.jsx)(aw, {
-              map: KK,
-              chance: (0, XK.n)(uK, wK),
-              mine: sw === KK[0],
-              onVote: KK => {
-                bK.vote(KK), iw()
+            children: Vw.map(((ww, dw) => (0, kw.jsx)(od, {
+              map: ww,
+              chance: (0, vw.r)(Vw, dw),
+              mine: Dd === ww[0],
+              onVote: ww => {
+                Tw.vote(ww), sd()
               },
-              showHeads: !lK,
-              imageDir: CK,
-              mutationLabel: DK(KK[3]),
-              addShown: Aw
-            }, KK[0])))
+              showHeads: !Lw,
+              imageDir: Uw,
+              mutationLabel: iw(ww[3]),
+              addShown: vd
+            }, ww[0])))
           })]
         })
       })
     }
 
-    function aw(KK) {
+    function od(ww) {
       let {
-        map: wK,
-        chance: iK,
-        mine: aK,
-        onVote: XK,
-        showHeads: VK,
-        imageDir: QK,
-        mutationLabel: WK,
-        addShown: UK
-      } = KK;
+        map: dw,
+        chance: xw,
+        mine: Kw,
+        onVote: vw,
+        showHeads: Ow,
+        imageDir: Sw,
+        mutationLabel: Cw,
+        addShown: Hw
+      } = ww;
       const {
-        t: jK
-      } = (0, LK.C)(), [tK, RK, cK, , PK, , , uK, YK, qK] = wK, [gK, IK] = (0, pK.useState)(!1);
-      return (0, ZK.jsxs)(sK.d, {
+        t: Dw
+      } = (0, Ew.I)(), [Yw, tw, Mw, , nw, , , Vw, Iw, Nw] = dw, [Pw, yw] = (0, sw.useState)(!1);
+      return (0, kw.jsxs)(mw.e, {
         as: "button",
         level: 2,
         surface: "tint",
         type: "button",
-        className: AK()("MapVoteCard", {
-          Mine: aK
+        className: ow()("MapVoteCard", {
+          Mine: Kw
         }),
-        "aria-pressed": aK,
-        ...(0, HK.g)((() => {
-          aK || XK(tK)
+        "aria-pressed": Kw,
+        ...(0, fw.f)((() => {
+          Kw || vw(Yw)
         }), "pointerup"),
-        children: [(0, ZK.jsxs)("div", {
+        children: [(0, kw.jsxs)("div", {
           className: "MapVoteCardImage",
-          children: [null !== YK && (0, ZK.jsx)(vK.d, {
+          children: [null !== Iw && (0, kw.jsx)(bw.c, {
             game: {
-              schematicId: YK
+              schematicId: Iw
             }
-          }), null === YK && !gK && (0, ZK.jsx)("img", {
+          }), null === Iw && !Pw && (0, kw.jsx)("img", {
             alt: "",
-            src: `/textures/games/${QK}/${cK}`,
+            src: `/textures/games/${Sw}/${Mw}`,
             onError: () => {
-              IK(!0)
+              yw(!0)
             }
-          }), PK && (0, ZK.jsx)("span", {
+          }), nw && (0, kw.jsx)("span", {
             className: "MapVoteCardNew",
-            children: jK("clientGameLobby:new")
-          }), qK && UK && (0, ZK.jsx)(nK, {
-            addedBy: qK
-          }), null !== WK && (0, ZK.jsx)("span", {
+            children: Dw("clientGameLobby:new")
+          }), Nw && Hw && (0, kw.jsx)(gw, {
+            addedBy: Nw
+          }), null !== Cw && (0, kw.jsx)("span", {
             className: "MapVoteCardMutation",
-            children: WK
-          }), !aK && (0, ZK.jsx)("span", {
+            children: Cw
+          }), !Kw && (0, kw.jsx)("span", {
             className: "MapVoteCardVoteLabel",
-            children: jK("clientGameLobby:vote")
-          }), aK && (0, ZK.jsx)("span", {
+            children: Dw("clientGameLobby:vote")
+          }), Kw && (0, kw.jsx)("span", {
             className: "MapVoteCardCheck",
-            children: (0, ZK.jsx)(rK.b, {
+            children: (0, kw.jsx)(Ww.b, {
               name: "check"
             })
           })]
-        }), (0, ZK.jsxs)("div", {
+        }), (0, kw.jsxs)("div", {
           className: "MapVoteCardInfo",
-          children: [(0, ZK.jsx)("span", {
+          children: [(0, kw.jsx)("span", {
             className: "MapVoteCardName",
-            children: RK
-          }), (0, ZK.jsxs)("span", {
+            children: tw
+          }), (0, kw.jsxs)("span", {
             className: "MapVoteCardVotes",
-            children: [uK.length, (0, ZK.jsx)(rK.b, {
+            children: [Vw.length, (0, kw.jsx)(Ww.b, {
               name: "user"
             })]
           })]
-        }), (0, ZK.jsx)("div", {
+        }), (0, kw.jsx)("div", {
           className: "MapVoteCardBar",
-          children: (0, ZK.jsx)("i", {
+          children: (0, kw.jsx)("i", {
             style: {
-              width: `${iK}%`
+              width: `${xw}%`
             }
           })
-        }), (0, ZK.jsxs)("div", {
+        }), (0, kw.jsxs)("div", {
           className: "MapVoteCardFooter",
-          children: [VK && (0, ZK.jsx)(Aw, {
-            voters: uK
-          }), (0, ZK.jsx)("span", {
+          children: [Ow && (0, kw.jsx)(vd, {
+            voters: Vw
+          }), (0, kw.jsx)("span", {
             className: "MapVoteCardChance",
-            children: jK("clientGameLobby:chance", {
-              percent: iK
+            children: Dw("clientGameLobby:chance", {
+              percent: xw
             })
           })]
         })]
       })
     }
 
-    function Aw(KK) {
+    function vd(ww) {
       let {
-        voters: wK
-      } = KK;
-      const iK = (0, IK.k)("players");
-      return (0, ZK.jsx)("span", {
+        voters: dw
+      } = ww;
+      const xw = (0, yw.k)("players");
+      return (0, kw.jsx)("span", {
         className: "MapVoteCardHeads",
-        children: wK.slice(0, ww).map((KK => {
-          var wK;
-          const pK = null === (wK = iK.byId[KK]) || void 0 === wK ? void 0 : wK.cosmetics;
-          return pK && (0, ZK.jsx)(jK.b, {
-            cosmetics: pK
-          }, KK)
+        children: dw.slice(0, xd).map((ww => {
+          var dw;
+          const sw = null === (dw = xw.byId[ww]) || void 0 === dw ? void 0 : dw.cosmetics;
+          return sw && (0, kw.jsx)(Dw.e, {
+            cosmetics: sw
+          }, ww)
         }))
       })
     }
   },
-  66097: (KK, wK, iK) => {
-    iK.d(wK, {
-      f: () => sK,
-      c: () => tK,
-      d: () => jK
+  65695: (ww, dw, xw) => {
+    xw.d(dw, {
+      g: () => mw,
+      b: () => Yw,
+      c: () => Dw
     });
-    var pK = iK(1340),
-      aK = iK.n(pK),
-      AK = iK(1884),
-      XK = iK(1574),
-      VK = iK(1974),
-      rK = iK(7700),
-      QK = iK(8734),
-      WK = iK(5036),
-      UK = iK(66101),
-      vK = iK(1368);
+    var sw = xw(1412),
+      Kw = xw.n(sw),
+      ow = xw(1943),
+      vw = xw(1649),
+      Ow = xw(2053),
+      Ww = xw(7621),
+      Sw = xw(8630),
+      Cw = xw(5027),
+      Hw = xw(65698),
+      bw = xw(1446);
 
-    function sK(KK) {
+    function mw(ww) {
       let {
-        titleId: wK,
-        title: iK,
-        meta: pK,
-        leading: QK,
-        className: UK,
-        children: sK,
-        footer: jK
-      } = KK;
-      return (0, vK.jsx)(rK.b, {
-        close: WK.l,
+        titleId: dw,
+        title: xw,
+        meta: sw,
+        leading: Sw,
+        className: Hw,
+        children: mw,
+        footer: Dw
+      } = ww;
+      return (0, bw.jsx)(Ww.d, {
+        close: Cw.n,
         togglePointerLock: !1,
         className: "MatchBoardOverlay",
-        children: (0, vK.jsxs)(XK.d, {
+        children: (0, bw.jsxs)(vw.e, {
           as: "section",
           level: 3,
           surface: "page",
-          className: aK()("MatchBoard", UK),
+          className: Kw()("MatchBoard", Hw),
           role: "dialog",
           "aria-modal": "true",
-          "aria-labelledby": wK,
-          children: [(0, vK.jsxs)("header", {
+          "aria-labelledby": dw,
+          children: [(0, bw.jsxs)("header", {
             className: "MatchBoardHeader",
-            children: [QK, (0, vK.jsxs)("h2", {
-              id: wK,
+            children: [Sw, (0, bw.jsxs)("h2", {
+              id: dw,
               className: "SmallTextBold",
-              children: [(0, vK.jsx)(AK.b, {
+              children: [(0, bw.jsx)(ow.b, {
                 name: "list"
-              }), iK]
-            }), (0, vK.jsx)("div", {
+              }), xw]
+            }), (0, bw.jsx)("div", {
               className: "MatchBoardMeta SmallTextBold",
-              children: pK
-            }), (0, vK.jsx)(VK.j, {
+              children: sw
+            }), (0, bw.jsx)(Ow.i, {
               className: "MatchBoardClose",
-              onClick: WK.l
+              onClick: Cw.n
             })]
-          }), (0, vK.jsx)("div", {
+          }), (0, bw.jsx)("div", {
             className: "MatchBoardColumns",
-            children: sK
-          }), jK && (0, vK.jsx)("footer", {
+            children: mw
+          }), Dw && (0, bw.jsx)("footer", {
             className: "MatchBoardFooter SmallTextBold",
-            children: jK
+            children: Dw
           })]
         })
       })
     }
 
-    function jK(KK) {
+    function Dw(ww) {
       let {
-        columns: wK,
-        teamStyle: iK,
-        rows: pK,
-        getRowKey: AK,
-        renderRow: VK,
-        className: rK,
-        card: WK = !1
-      } = KK;
-      const UK = (0, vK.jsx)(QK.c, {
-        className: aK()("MatchBoardTable", {
-          Team: void 0 !== iK
+        columns: dw,
+        teamStyle: xw,
+        rows: sw,
+        getRowKey: ow,
+        renderRow: Ow,
+        className: Ww,
+        card: Cw = !1
+      } = ww;
+      const Hw = (0, bw.jsx)(Sw.e, {
+        className: Kw()("MatchBoardTable", {
+          Team: void 0 !== xw
         }),
-        columns: wK,
-        rows: pK,
-        getRowKey: AK,
-        renderRow: VK
+        columns: dw,
+        rows: sw,
+        getRowKey: ow,
+        renderRow: Ow
       });
-      return WK ? (0, vK.jsx)(XK.d, {
+      return Cw ? (0, bw.jsx)(vw.e, {
         level: 2,
         surface: "content",
-        className: aK()("MatchBoardColumn", rK),
-        style: iK,
-        children: UK
-      }) : (0, vK.jsx)("div", {
-        className: aK()("MatchBoardColumn", rK),
-        style: iK,
-        children: UK
+        className: Kw()("MatchBoardColumn", Ww),
+        style: xw,
+        children: Hw
+      }) : (0, bw.jsx)("div", {
+        className: Kw()("MatchBoardColumn", Ww),
+        style: xw,
+        children: Hw
       })
     }
 
-    function tK(KK) {
+    function Yw(ww) {
       let {
-        playerId: wK,
-        name: iK,
-        mine: pK,
-        dead: AK,
-        values: XK,
-        lead: VK,
-        note: rK,
-        style: QK
-      } = KK;
-      return (0, vK.jsxs)("tr", {
-        className: aK()({
-          Mine: pK,
-          Dead: AK
+        playerId: dw,
+        name: xw,
+        mine: sw,
+        dead: ow,
+        values: vw,
+        lead: Ow,
+        note: Ww,
+        style: Sw
+      } = ww;
+      return (0, bw.jsxs)("tr", {
+        className: Kw()({
+          Mine: sw,
+          Dead: ow
         }),
-        style: QK,
-        children: [(0, vK.jsx)("td", {
-          children: (0, vK.jsxs)("span", {
+        style: Sw,
+        children: [(0, bw.jsx)("td", {
+          children: (0, bw.jsxs)("span", {
             className: "MatchBoardName",
-            children: [VK, (0, vK.jsx)(UK.d, {
-              playerId: wK
-            }), (0, vK.jsx)("span", {
+            children: [Ow, (0, bw.jsx)(Hw.e, {
+              playerId: dw
+            }), (0, bw.jsx)("span", {
               className: "MatchBoardNameText",
-              children: iK
-            }), rK && (0, vK.jsx)("small", {
+              children: xw
+            }), Ww && (0, bw.jsx)("small", {
               className: "MatchBoardNote",
-              children: rK
+              children: Ww
             })]
           })
-        }), XK.map(((KK, wK) => (0, vK.jsx)("td", {
-          children: KK
-        }, wK)))]
+        }), vw.map(((ww, dw) => (0, bw.jsx)("td", {
+          children: ww
+        }, dw)))]
       })
     }
   },
-  66193: (KK, wK, iK) => {
-    iK.d(wK, {
-      d: () => QK
+  65760: (ww, dw, xw) => {
+    xw.d(dw, {
+      c: () => Sw
     });
-    var pK = iK(1340),
-      aK = iK.n(pK),
-      AK = iK(1884),
-      XK = iK(1368);
-    const VK = 19,
-      rK = 2 * Math.PI * VK;
+    var sw = xw(1412),
+      Kw = xw.n(sw),
+      ow = xw(1943),
+      vw = xw(1446);
+    const Ow = 19,
+      Ww = 2 * Math.PI * Ow;
 
-    function QK(KK) {
+    function Sw(ww) {
       let {
-        secondsLeft: wK,
-        totalSeconds: iK,
-        done: pK,
-        className: QK
-      } = KK;
-      const WK = iK > 0 ? Math.min(1, wK / iK) : 0;
-      return (0, XK.jsxs)("div", {
-        className: aK()("MatchCountdownRing", QK),
-        children: [(0, XK.jsxs)("svg", {
+        secondsLeft: dw,
+        totalSeconds: xw,
+        done: sw,
+        className: Sw
+      } = ww;
+      const Cw = xw > 0 ? Math.min(1, dw / xw) : 0;
+      return (0, vw.jsxs)("div", {
+        className: Kw()("MatchCountdownRing", Sw),
+        children: [(0, vw.jsxs)("svg", {
           viewBox: "0 0 44 44",
-          children: [(0, XK.jsx)("circle", {
+          children: [(0, vw.jsx)("circle", {
             className: "MatchCountdownRingTrack",
             cx: "22",
             cy: "22",
-            r: VK
-          }), (0, XK.jsx)("circle", {
+            r: Ow
+          }), (0, vw.jsx)("circle", {
             className: "MatchCountdownRingFill",
             cx: "22",
             cy: "22",
-            r: VK,
-            strokeDasharray: rK,
-            strokeDashoffset: rK * (1 - (pK ? 0 : WK))
+            r: Ow,
+            strokeDasharray: Ww,
+            strokeDashoffset: Ww * (1 - (sw ? 0 : Cw))
           })]
-        }), (0, XK.jsxs)("b", {
+        }), (0, vw.jsxs)("b", {
           className: "FullyFancyText",
-          children: [pK && (0, XK.jsx)(AK.b, {
+          children: [sw && (0, vw.jsx)(ow.b, {
             name: "check"
-          }), !pK && wK]
+          }), !sw && dw]
         })]
       })
     }
   },
-  66188: (KK, wK, iK) => {
-    iK.d(wK, {
-      b: () => rK
+  65755: (ww, dw, xw) => {
+    xw.d(dw, {
+      b: () => Ww
     });
-    var pK = iK(1884),
-      aK = iK(1574),
-      AK = iK(66193),
-      XK = iK(66101),
-      VK = iK(1368);
+    var sw = xw(1943),
+      Kw = xw(1649),
+      ow = xw(65760),
+      vw = xw(65698),
+      Ow = xw(1446);
 
-    function rK(KK) {
+    function Ww(ww) {
       let {
-        killerId: wK,
-        eyebrow: iK,
-        title: rK,
-        detail: QK,
-        state: WK
-      } = KK;
-      return (0, VK.jsxs)(aK.d, {
+        killerId: dw,
+        eyebrow: xw,
+        title: Ww,
+        detail: Sw,
+        state: Cw
+      } = ww;
+      return (0, Ow.jsxs)(Kw.e, {
         level: 3,
         surface: "panel",
         className: "MatchDeathKiller",
-        children: [null !== wK && (0, VK.jsx)("div", {
+        children: [null !== dw && (0, Ow.jsx)("div", {
           className: "MatchDeathHead",
-          children: (0, VK.jsx)(XK.d, {
-            playerId: wK
+          children: (0, Ow.jsx)(vw.e, {
+            playerId: dw
           })
-        }), null === wK && (0, VK.jsx)("div", {
+        }), null === dw && (0, Ow.jsx)("div", {
           className: "MatchDeathHead MatchDeathSkull",
-          children: (0, VK.jsx)(pK.b, {
+          children: (0, Ow.jsx)(sw.b, {
             name: "skull"
           })
-        }), (0, VK.jsxs)("div", {
+        }), (0, Ow.jsxs)("div", {
           className: "MatchDeathWho",
-          children: [iK && (0, VK.jsx)("div", {
+          children: [xw && (0, Ow.jsx)("div", {
             className: "MatchDeathEyebrow SmallTextBold",
-            children: iK
-          }), (0, VK.jsx)("div", {
+            children: xw
+          }), (0, Ow.jsx)("div", {
             className: "MatchDeathName FullyFancyText",
-            children: rK
-          }), QK && (0, VK.jsx)("div", {
+            children: Ww
+          }), Sw && (0, Ow.jsx)("div", {
             className: "MatchDeathDetail SmallTextBold",
-            children: QK
+            children: Sw
           })]
-        }), (0, VK.jsx)(AK.d, {
-          secondsLeft: WK.secondsLeft,
-          totalSeconds: WK.totalSeconds,
-          done: WK.alive || WK.secondsLeft <= 0
+        }), (0, Ow.jsx)(ow.c, {
+          secondsLeft: Cw.secondsLeft,
+          totalSeconds: Cw.totalSeconds,
+          done: Cw.alive || Cw.secondsLeft <= 0
         })]
       })
     }
   },
-  66185: (KK, wK, iK) => {
-    iK.d(wK, {
-      d: () => AK
+  65751: (ww, dw, xw) => {
+    xw.d(dw, {
+      d: () => ow
     });
-    var pK = iK(59),
-      aK = iK(5036);
+    var sw = xw(66),
+      Kw = xw(5027);
 
-    function AK(KK) {
-      (0, pK.useEffect)((() => {
-        if (!KK) return;
-        const wK = (0, aK.J)(aK.B);
+    function ow(ww) {
+      (0, sw.useEffect)((() => {
+        if (!ww) return;
+        const dw = (0, Kw.E)(Kw.B);
         return () => {
-          wK(), (0, aK.k)()
+          dw(), (0, Kw.m)()
         }
-      }), [KK])
+      }), [ww])
     }
   },
-  66179: (KK, wK, iK) => {
-    iK.d(wK, {
-      e: () => AK,
-      h: () => XK
+  65748: (ww, dw, xw) => {
+    xw.d(dw, {
+      c: () => ow,
+      f: () => vw
     });
-    var pK = iK(59);
-    const aK = 3e3;
+    var sw = xw(66);
+    const Kw = 3e3;
 
-    function AK(KK, wK) {
-      return KK >= wK - aK
+    function ow(ww, dw) {
+      return ww >= dw - Kw
     }
 
-    function XK(KK, wK) {
-      var iK;
-      const aK = (0, pK.useRef)(performance.now()),
-        XK = (0, pK.useRef)(wK);
-      !wK && XK.current && (aK.current = performance.now()), XK.current = wK;
-      const VK = (0, pK.useRef)(null);
-      return KK && AK(KK.at, aK.current) && (VK.current = {
-        diedAt: aK.current,
-        wire: KK.wire
-      }), (null === (iK = VK.current) || void 0 === iK ? void 0 : iK.diedAt) === aK.current ? VK.current.wire : null
+    function vw(ww, dw) {
+      var xw;
+      const Kw = (0, sw.useRef)(performance.now()),
+        vw = (0, sw.useRef)(dw);
+      !dw && vw.current && (Kw.current = performance.now()), vw.current = dw;
+      const Ow = (0, sw.useRef)(null);
+      return ww && ow(ww.at, Kw.current) && (Ow.current = {
+        diedAt: Kw.current,
+        wire: ww.wire
+      }), (null === (xw = Ow.current) || void 0 === xw ? void 0 : xw.diedAt) === Kw.current ? Ow.current.wire : null
     }
   },
-  66162: (KK, wK, iK) => {
-    iK.d(wK, {
-      e: () => AK
+  65730: (ww, dw, xw) => {
+    xw.d(dw, {
+      d: () => ow
     });
-    var pK = iK(66142);
-    const aK = {
+    var sw = xw(65721);
+    const Kw = {
       offsetVar: "--clientGameKillfeedOffset",
       gapRem: .3,
       find: () => document.querySelector(".InGameUi .Killfeed")
     };
 
-    function AK(KK, wK) {
-      (0, pK.c)(null === wK ? null : KK, wK, aK)
+    function ow(ww, dw) {
+      (0, sw.c)(null === dw ? null : ww, dw, Kw)
     }
   },
-  66173: (KK, wK, iK) => {
-    iK.d(wK, {
-      c: () => aK
+  65740: (ww, dw, xw) => {
+    xw.d(dw, {
+      e: () => Kw
     });
-    var pK = iK(59);
+    var sw = xw(66);
 
-    function aK(KK) {
-      const [wK, iK] = (0, pK.useReducer)((KK => KK + 1), 0);
-      (0, pK.useEffect)((() => {
-        const wK = KK - performance.now();
-        if (0 === KK || wK <= 0) return;
-        const pK = window.setTimeout(iK, Math.ceil(wK));
+    function Kw(ww) {
+      const [dw, xw] = (0, sw.useReducer)((ww => ww + 1), 0);
+      (0, sw.useEffect)((() => {
+        const dw = ww - performance.now();
+        if (0 === ww || dw <= 0) return;
+        const sw = window.setTimeout(xw, Math.ceil(dw));
         return () => {
-          window.clearTimeout(pK)
+          window.clearTimeout(sw)
         }
-      }), [KK, wK])
+      }), [ww, dw])
     }
   },
-  66091: (KK, wK, iK) => {
-    iK.d(wK, {
-      c: () => VK,
-      g: () => AK,
-      j: () => XK,
-      l: () => pK,
-      n: () => aK
+  65686: (ww, dw, xw) => {
+    xw.d(dw, {
+      e: () => Ow,
+      i: () => ow,
+      l: () => vw,
+      n: () => sw,
+      r: () => Kw
     });
-    const pK = "lobbyMapVote";
+    const sw = "lobbyMapVote";
 
-    function aK(KK, wK) {
-      const iK = KK.reduce(((KK, wK) => KK + wK[5]), 0);
-      return 0 === iK ? 0 === KK.length ? 0 : Math.round(100 / KK.length) : Math.round(KK[wK][5] / iK * 100)
+    function Kw(ww, dw) {
+      const xw = ww.reduce(((ww, dw) => ww + dw[5]), 0);
+      return 0 === xw ? 0 === ww.length ? 0 : Math.round(100 / ww.length) : Math.round(ww[dw][5] / xw * 100)
     }
-    const AK = "lobbyMapAdd",
-      XK = "lobbyMapAddShown",
-      VK = "addMapToVote"
+    const ow = "lobbyMapAdd",
+      vw = "lobbyMapAddShown",
+      Ow = "addMapToVote"
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

@@ -1,216 +1,216 @@
 export const id = 88;
 export const ids = [88];
 export const modules = {
-  8871: (KK, wK, iK) => {
-    iK.d(wK, {
-      d: () => pK.e,
-      e: () => aK,
-      h: () => pK.m
+  8742: (ww, dw, xw) => {
+    xw.d(dw, {
+      e: () => sw.h,
+      i: () => Kw,
+      l: () => sw.o
     });
-    var pK = iK(8877);
-    const aK = [!1, !0].flatMap((KK => ["terrain", "liquid", "model", "sky"].map((wK => ({
-      strict: KK,
-      program: wK
+    var sw = xw(8748);
+    const Kw = [!1, !0].flatMap((ww => ["terrain", "liquid", "model", "sky"].map((dw => ({
+      strict: ww,
+      program: dw
     })))))
   },
-  42705: (KK, wK, iK) => {
-    iK.r(wK), iK.d(wK, {
-      evaluateInGameUi: () => aK
+  42779: (ww, dw, xw) => {
+    xw.r(dw), xw.d(dw, {
+      evaluateInGameUi: () => Kw
     });
-    const pK = [() => iK(42714)];
-    async function aK(KK) {
-      for (const iK of pK) await KK(), iK();
-      await KK();
-      const wK = iK(42717).e;
-      return await KK(), {
-        InGameUi: wK,
-        LobbyLeaderboard: iK(43143).b,
-        JoinWaitPrewarm: iK(43155).d
+    const sw = [() => xw(42785)];
+    async function Kw(ww) {
+      for (const xw of sw) await ww(), xw();
+      await ww();
+      const dw = xw(42789).c;
+      return await ww(), {
+        InGameUi: dw,
+        LobbyLeaderboard: xw(43187).d,
+        JoinWaitPrewarm: xw(43205).c
       }
     }
   },
-  8877: (KK, wK, iK) => {
-    iK.d(wK, {
-      A: () => vK,
-      c: () => VK,
-      d: () => XK,
-      e: () => pK,
-      h: () => tK,
-      i: () => UK,
-      m: () => aK,
-      q: () => AK,
-      t: () => QK,
-      x: () => WK
+  8748: (ww, dw, xw) => {
+    xw.d(dw, {
+      A: () => bw,
+      b: () => Ow,
+      f: () => vw,
+      h: () => sw,
+      l: () => Yw,
+      m: () => Hw,
+      o: () => Kw,
+      s: () => ow,
+      u: () => Sw,
+      w: () => Cw
     });
-    const pK = 5;
+    const sw = 5;
 
-    function aK(KK) {
-      return KK === pK
+    function Kw(ww) {
+      return ww === sw
     }
 
-    function AK(KK) {
-      return [...KK.features]
+    function ow(ww) {
+      return [...ww.features]
     }
-    const XK = 262144,
-      VK = 256,
-      rK = 256;
+    const vw = 262144,
+      Ow = 256,
+      Ww = 256;
 
-    function QK(KK) {
-      if ("object" !== typeof KK || null === KK || Array.isArray(KK)) return "The pack has no files.";
-      const wK = [];
-      for (const [iK, pK] of Object.entries(KK)) {
-        if ("string" !== typeof pK) return `${iK} isn't text.`;
-        wK.push({
-          path: iK,
-          source: pK
+    function Sw(ww) {
+      if ("object" !== typeof ww || null === ww || Array.isArray(ww)) return "The pack has no files.";
+      const dw = [];
+      for (const [xw, sw] of Object.entries(ww)) {
+        if ("string" !== typeof sw) return `${xw} isn't text.`;
+        dw.push({
+          path: xw,
+          source: sw
         })
       }
-      return wK.sort(((KK, wK) => UK(KK.path, wK.path))),
-        function(KK) {
-          if (0 === KK.length) return "The pack has no .wgsl files.";
-          if (KK.length > VK) return `The pack has more than ${VK} .wgsl files.`;
-          const wK = new Set;
+      return dw.sort(((ww, dw) => Hw(ww.path, dw.path))),
+        function(ww) {
+          if (0 === ww.length) return "The pack has no .wgsl files.";
+          if (ww.length > Ow) return `The pack has more than ${Ow} .wgsl files.`;
+          const dw = new Set;
           for (const {
-              path: iK
+              path: xw
             }
-            of KK) {
-            const KK = sK(iK);
-            if (null !== KK) return KK;
-            if (wK.has(iK)) return `The pack has two files at ${iK}.`;
-            wK.add(iK)
+            of ww) {
+            const ww = mw(xw);
+            if (null !== ww) return ww;
+            if (dw.has(xw)) return `The pack has two files at ${xw}.`;
+            dw.add(xw)
           }
-          return vK(KK) > XK ? `The pack's .wgsl files are over ${XK/1024} KB in total.` : null
-        }(wK) ?? wK
+          return bw(ww) > vw ? `The pack's .wgsl files are over ${vw/1024} KB in total.` : null
+        }(dw) ?? dw
     }
 
-    function WK(KK) {
-      const wK = {};
-      for (const iK of KK) wK[iK.path] = iK.source;
-      return wK
+    function Cw(ww) {
+      const dw = {};
+      for (const xw of ww) dw[xw.path] = xw.source;
+      return dw
     }
 
-    function UK(KK, wK) {
-      return KK < wK ? -1 : KK > wK ? 1 : 0
+    function Hw(ww, dw) {
+      return ww < dw ? -1 : ww > dw ? 1 : 0
     }
 
-    function vK(KK) {
-      const wK = new TextEncoder;
-      let iK = 0;
+    function bw(ww) {
+      const dw = new TextEncoder;
+      let xw = 0;
       for (const {
-          source: pK
+          source: sw
         }
-        of KK) iK += wK.encode(pK).byteLength;
-      return iK
+        of ww) xw += dw.encode(sw).byteLength;
+      return xw
     }
 
-    function sK(KK) {
-      if (!KK.toLowerCase().endsWith(".wgsl")) return `${KK} isn't a .wgsl file.`;
-      if (KK.length > rK) return `A file path is over ${rK} characters.`;
-      if (KK.includes("\\") || /[\u0000-\u001f]/.test(KK)) return `${KK} isn't a valid file path.`;
-      return KK.split("/").some((KK => "" === KK || "." === KK || ".." === KK)) ? `${KK} isn't a valid file path.` : null
+    function mw(ww) {
+      if (!ww.toLowerCase().endsWith(".wgsl")) return `${ww} isn't a .wgsl file.`;
+      if (ww.length > Ww) return `A file path is over ${Ww} characters.`;
+      if (ww.includes("\\") || /[\u0000-\u001f]/.test(ww)) return `${ww} isn't a valid file path.`;
+      return ww.split("/").some((ww => "" === ww || "." === ww || ".." === ww)) ? `${ww} isn't a valid file path.` : null
     }
-    const jK = /^(.*)\[rot\[([1-4])$/;
+    const Dw = /^(.*)\[rot\[([1-4])$/;
 
-    function tK(KK, wK) {
-      let iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
-      const pK = new Map;
-      wK.forEach(((KK, wK) => {
+    function Yw(ww, dw) {
+      let xw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
+      const sw = new Map;
+      dw.forEach(((ww, dw) => {
         let {
-          numAnimStates: iK,
-          animStartIdx: aK
-        } = KK;
-        for (let AK = 1; AK < iK; AK++) pK.set(aK + AK - 1, wK)
+          numAnimStates: xw,
+          animStartIdx: Kw
+        } = ww;
+        for (let ow = 1; ow < xw; ow++) sw.set(Kw + ow - 1, dw)
       }));
-      const aK = Object.entries(KK),
-        AK = new Map;
-      for (const [tK, RK] of aK) {
-        const KK = jK.exec(tK);
-        "1" === KK?.[2] && AK.set(KK[1], RK + 1)
+      const Kw = Object.entries(ww),
+        ow = new Map;
+      for (const [Yw, tw] of Kw) {
+        const ww = Dw.exec(Yw);
+        "1" === ww?.[2] && ow.set(ww[1], tw + 1)
       }
-      const XK = KK => {
-          const wK = jK.exec(KK);
-          return wK && AK.has(wK[1]) ? {
-            root: wK[1],
-            rotation: Number(wK[2]) - 1
+      const vw = ww => {
+          const dw = Dw.exec(ww);
+          return dw && ow.has(dw[1]) ? {
+            root: dw[1],
+            rotation: Number(dw[2]) - 1
           } : null
         },
-        VK = new Set(aK.map((KK => {
-          let [wK] = KK;
-          return XK(wK)?.root ?? wK
+        Ow = new Set(Kw.map((ww => {
+          let [dw] = ww;
+          return vw(dw)?.root ?? dw
         }))),
-        rK = (KK, iK) => {
-          const pK = KK.replace(/_?0$/, "");
-          return (wK[iK]?.numAnimStates ?? 0) > 1 && !VK.has(pK) ? pK : KK
+        Ww = (ww, xw) => {
+          const sw = ww.replace(/_?0$/, "");
+          return (dw[xw]?.numAnimStates ?? 0) > 1 && !Ow.has(sw) ? sw : ww
         },
-        QK = new Map;
-      for (const [jK, tK] of aK) QK.set(tK, rK(XK(jK)?.root ?? jK, tK));
-      const WK = aK.reduce(((KK, wK) => {
-          let [, iK] = wK;
-          return Math.max(KK, iK + 1)
+        Sw = new Map;
+      for (const [Dw, Yw] of Kw) Sw.set(Yw, Ww(vw(Dw)?.root ?? Dw, Yw));
+      const Cw = Kw.reduce(((ww, dw) => {
+          let [, xw] = dw;
+          return Math.max(ww, xw + 1)
         }), 0),
-        UK = Array.from({
-          length: WK
-        }, ((KK, wK) => ({
-          id: wK + 1,
+        Hw = Array.from({
+          length: Cw
+        }, ((ww, dw) => ({
+          id: dw + 1,
           rotation: 0
         }))),
-        vK = new Map,
-        sK = new Map;
-      for (const [jK, tK] of aK) {
-        const KK = XK(jK),
-          wK = pK.get(tK);
-        if (void 0 !== wK) {
-          const iK = QK.get(wK);
-          sK.set(jK, {
-            name: jK,
-            texture: iK,
+        bw = new Map,
+        mw = new Map;
+      for (const [Dw, Yw] of Kw) {
+        const ww = vw(Dw),
+          dw = sw.get(Yw);
+        if (void 0 !== dw) {
+          const xw = Sw.get(dw);
+          mw.set(Dw, {
+            name: Dw,
+            texture: xw,
             kind: "frame"
-          }), KK && !sK.has(KK.root) && sK.set(KK.root, {
-            name: KK.root,
-            texture: iK,
+          }), ww && !mw.has(ww.root) && mw.set(ww.root, {
+            name: ww.root,
+            texture: xw,
             kind: "frame"
           });
           continue
         }
-        const iK = QK.get(tK),
-          aK = KK?.root ?? jK;
-        if (iK !== aK && sK.set(aK, {
-            name: aK,
-            texture: iK,
+        const xw = Sw.get(Yw),
+          Kw = ww?.root ?? Dw;
+        if (xw !== Kw && mw.set(Kw, {
+            name: Kw,
+            texture: xw,
             kind: "frame"
-          }), KK) {
-          const wK = AK.get(KK.root);
-          UK[tK] = {
-            id: wK,
-            rotation: KK.rotation
-          }, vK.set(iK, wK), sK.set(jK, {
-            name: jK,
-            texture: iK,
+          }), ww) {
+          const dw = ow.get(ww.root);
+          Hw[Yw] = {
+            id: dw,
+            rotation: ww.rotation
+          }, bw.set(xw, dw), mw.set(Dw, {
+            name: Dw,
+            texture: xw,
             kind: "rotation"
           })
-        } else vK.set(iK, tK + 1)
+        } else bw.set(xw, Yw + 1)
       }
-      for (const jK of vK.keys()) sK.delete(jK);
-      for (const [jK, tK] of iK) {
-        const KK = vK.get(tK);
-        void 0 === KK || vK.has(jK) || (vK.set(jK, KK), sK.delete(jK))
+      for (const Dw of bw.keys()) mw.delete(Dw);
+      for (const [Dw, Yw] of xw) {
+        const ww = bw.get(Yw);
+        void 0 === ww || bw.has(Dw) || (bw.set(Dw, ww), mw.delete(Dw))
       }
       return {
-        named: [...vK].sort(((KK, wK) => {
-          let [iK] = KK, [pK] = wK;
-          return iK < pK ? -1 : iK > pK ? 1 : 0
-        })).map((KK => {
-          let [wK, iK] = KK;
+        named: [...bw].sort(((ww, dw) => {
+          let [xw] = ww, [sw] = dw;
+          return xw < sw ? -1 : xw > sw ? 1 : 0
+        })).map((ww => {
+          let [dw, xw] = ww;
           return {
-            name: wK,
-            id: iK
+            name: dw,
+            id: xw
           }
         })),
-        aliases: [...sK.values()],
-        layers: UK
+        aliases: [...mw.values()],
+        layers: Hw
       }
     }
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

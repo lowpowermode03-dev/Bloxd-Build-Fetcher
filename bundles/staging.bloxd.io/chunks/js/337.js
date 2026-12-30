@@ -1,78 +1,78 @@
 export const id = 337;
 export const ids = [337];
 export const modules = {
-  43428: (KK, wK, iK) => {
-    iK.r(wK), iK.d(wK, {
-      playDocsSound: () => rK
+  43491: (ww, dw, xw) => {
+    xw.r(dw), xw.d(dw, {
+      playDocsSound: () => Ww
     });
-    var pK = iK(8708),
-      aK = iK(14391),
-      AK = iK(1505),
-      XK = iK(14377);
-    const VK = new Map;
+    var sw = xw(8592),
+      Kw = xw(14125),
+      ow = xw(1584),
+      vw = xw(14115);
+    const Ow = new Map;
 
-    function rK(KK, wK, iK, rK, QK) {
-      let WK, UK = 0;
-      if (wK) WK = new pK.Howl({
-        src: [`${AK.clientSideServerUrls.staticUrl}/sounds/music/${KK}.mp3`],
+    function Ww(ww, dw, xw, Ww, Sw) {
+      let Cw, Hw = 0;
+      if (dw) Cw = new sw.Howl({
+        src: [`${ow.clientSideServerUrls.staticUrl}/sounds/music/${ww}.mp3`],
         html5: !0,
-        volume: iK
+        volume: xw
       });
       else {
-        const wK = (0, aK.w)(KK);
-        UK = wK.ms / 1e3, WK = VK.get(KK), WK || (WK = new pK.Howl({
-          src: [...wK.src],
+        const dw = (0, Kw.q)(ww);
+        Hw = dw.ms / 1e3, Cw = Ow.get(ww), Cw || (Cw = new sw.Howl({
+          src: [...dw.src],
           volume: 1
-        }), VK.set(KK, WK))
+        }), Ow.set(ww, Cw))
       }
-      const vK = wK ? WK.play() : WK.play(XK.b);
-      (0, XK.d)(WK, iK, vK), rK > 0 && WK.seek(rK, vK);
-      const sK = () => {
-        const KK = WK.duration();
-        return wK || KK > 0 ? KK : UK
+      const bw = dw ? Cw.play() : Cw.play(vw.c);
+      (0, vw.d)(Cw, xw, bw), Ww > 0 && Cw.seek(Ww, bw);
+      const mw = () => {
+        const ww = Cw.duration();
+        return dw || ww > 0 ? ww : Hw
       };
-      let jK = !1;
-      const tK = KK => {
-          jK || (jK = !0, WK.off("play", RK, vK), WK.off("end", cK, vK), WK.off("loaderror", uK), WK.off("playerror", PK, vK), wK && WK.unload(), QK.onEnd(KK))
+      let Dw = !1;
+      const Yw = ww => {
+          Dw || (Dw = !0, Cw.off("play", tw, bw), Cw.off("end", Mw, bw), Cw.off("loaderror", Vw), Cw.off("playerror", nw, bw), dw && Cw.unload(), Sw.onEnd(ww))
         },
-        RK = () => {
-          QK.onPlay(sK())
+        tw = () => {
+          Sw.onPlay(mw())
         },
-        cK = () => {
-          tK(!1)
+        Mw = () => {
+          Yw(!1)
         },
-        PK = (wK, iK) => {
-          console.error(`Could not play docs sound ${KK}`, iK), tK(!0)
+        nw = (dw, xw) => {
+          console.error(`Could not play docs sound ${ww}`, xw), Yw(!0)
         },
-        uK = (iK, pK) => {
-          wK || VK.get(KK) !== WK || (VK.delete(KK), WK.unload()), PK(iK, pK)
+        Vw = (xw, sw) => {
+          dw || Ow.get(ww) !== Cw || (Ow.delete(ww), Cw.unload()), nw(xw, sw)
         };
-      return WK.on("play", RK, vK), WK.once("end", cK, vK), WK.once("loaderror", uK), WK.once("playerror", PK, vK), {
+      return Cw.on("play", tw, bw), Cw.once("end", Mw, bw), Cw.once("loaderror", Vw), Cw.once("playerror", nw, bw), {
         pause: () => {
-          WK.pause(vK)
+          Cw.pause(bw)
         },
         resume: () => {
-          WK.play(vK)
+          Cw.play(bw)
         },
-        seek: KK => {
-          const wK = sK(),
-            iK = Math.max(KK, 0);
-          WK.seek(wK > 0 ? Math.min(iK, wK) : iK, vK)
+        seek: ww => {
+          const dw = mw(),
+            xw = Math.max(ww, 0);
+          Cw.seek(dw > 0 ? Math.min(xw, dw) : xw, bw)
         },
         yI: () => {
-          const KK = WK.seek(vK);
-          return "number" === typeof KK ? Math.max(0, KK) : 0
+          const ww = Cw.seek(bw);
+          return "number" === typeof ww ? Math.max(0, ww) : 0
         },
-        getDuration: sK,
-        setVolume: KK => {
-          (0, XK.d)(WK, KK, vK)
+        getDuration: mw,
+        setVolume: ww => {
+          (0, vw.d)(Cw, ww, bw)
         },
         stop: () => {
-          jK || (WK.stop(vK), tK(!1))
+          Dw || (Cw.stop(bw), Yw(!1))
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

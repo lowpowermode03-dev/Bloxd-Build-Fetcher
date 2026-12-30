@@ -1,44 +1,44 @@
 export const id = 334;
 export const ids = [334];
 export const modules = {
-  43287: (KK, wK, iK) => {
-    iK.d(wK, {
-      d: () => QK
+  43345: (ww, dw, xw) => {
+    xw.d(dw, {
+      b: () => Sw
     });
-    var pK = iK(7981);
-    const aK = ["recordings", "videoHeaders", "videoChunks", "videoSequences", "videoProgress", "telemetry", "dom", "domTail", "timeline"];
+    var sw = xw(7910);
+    const Kw = ["recordings", "videoHeaders", "videoChunks", "videoSequences", "videoProgress", "telemetry", "dom", "domTail", "timeline"];
 
-    function AK(KK) {
-      return new Promise(((wK, iK) => {
-        KK.onsuccess = () => {
-          wK(KK.result)
-        }, KK.onerror = () => {
-          iK(KK.error)
+    function ow(ww) {
+      return new Promise(((dw, xw) => {
+        ww.onsuccess = () => {
+          dw(ww.result)
+        }, ww.onerror = () => {
+          xw(ww.error)
         }
       }))
     }
 
-    function XK(KK) {
-      return new Promise(((wK, iK) => {
-        KK.oncomplete = () => {
-          wK()
-        }, KK.onerror = () => {
-          iK(KK.error)
-        }, KK.onabort = () => {
-          var wK;
-          iK(null !== (wK = KK.error) && void 0 !== wK ? wK : new Error("IndexedDB transaction aborted"))
+    function vw(ww) {
+      return new Promise(((dw, xw) => {
+        ww.oncomplete = () => {
+          dw()
+        }, ww.onerror = () => {
+          xw(ww.error)
+        }, ww.onabort = () => {
+          var dw;
+          xw(null !== (dw = ww.error) && void 0 !== dw ? dw : new Error("IndexedDB transaction aborted"))
         }
       }))
     }
 
-    function VK(KK) {
-      return IDBKeyRange.bound([KK], [KK, []])
+    function Ow(ww) {
+      return IDBKeyRange.bound([ww], [ww, []])
     }
 
-    function rK(KK, wK) {
-      return IDBKeyRange.bound([KK, wK], [KK, wK, []])
+    function Ww(ww, dw) {
+      return IDBKeyRange.bound([ww, dw], [ww, dw, []])
     }
-    class QK {
+    class Sw {
       constructor() {
         this.db = null, this.opening = null, this.failed = !1, this.tailRecordings = new Set
       }
@@ -52,419 +52,419 @@ export const modules = {
           return !1
         }
       }
-      putRecording(KK) {
-        this.write(["recordings"], (wK => {
-          wK.objectStore("recordings").put(KK)
+      putRecording(ww) {
+        this.write(["recordings"], (dw => {
+          dw.objectStore("recordings").put(ww)
         }))
       }
-      putVideoSequence(KK, wK, iK) {
-        this.write(["recordings", "videoSequences"], (pK => {
-          pK.objectStore("recordings").put(KK), pK.objectStore("videoSequences").put({
-            recordingId: KK.recordingId,
-            segmentId: wK,
-            sequence: iK
+      putVideoSequence(ww, dw, xw) {
+        this.write(["recordings", "videoSequences"], (sw => {
+          sw.objectStore("recordings").put(ww), sw.objectStore("videoSequences").put({
+            recordingId: ww.recordingId,
+            segmentId: dw,
+            sequence: xw
           })
         }))
       }
-      appendVideo(KK, wK) {
-        this.write(["videoHeaders", "videoChunks"], (iK => {
-          iK.objectStore("videoHeaders").put(KK);
-          const pK = iK.objectStore("videoChunks");
-          for (const KK of wK) pK.put(KK)
+      appendVideo(ww, dw) {
+        this.write(["videoHeaders", "videoChunks"], (xw => {
+          xw.objectStore("videoHeaders").put(ww);
+          const sw = xw.objectStore("videoChunks");
+          for (const ww of dw) sw.put(ww)
         }))
       }
-      putVideoProgress(KK, wK) {
-        this.write(["videoProgress", "videoChunks"], (iK => {
-          if (iK.objectStore("videoProgress").put(KK), wK > 0) {
+      putVideoProgress(ww, dw) {
+        this.write(["videoProgress", "videoChunks"], (xw => {
+          if (xw.objectStore("videoProgress").put(ww), dw > 0) {
             const {
-              recordingId: pK,
-              segmentId: aK
-            } = KK;
-            iK.objectStore("videoChunks").delete(IDBKeyRange.bound([pK, aK, 0], [pK, aK, wK], !1, !0))
+              recordingId: sw,
+              segmentId: Kw
+            } = ww;
+            xw.objectStore("videoChunks").delete(IDBKeyRange.bound([sw, Kw, 0], [sw, Kw, dw], !1, !0))
           }
         }))
       }
-      removeVideoChunks(KK, wK) {
-        this.write(["videoChunks"], (iK => {
-          iK.objectStore("videoChunks").delete(rK(KK, wK))
+      removeVideoChunks(ww, dw) {
+        this.write(["videoChunks"], (xw => {
+          xw.objectStore("videoChunks").delete(Ww(ww, dw))
         }))
       }
-      removeVideo(KK, wK) {
-        this.write(["videoHeaders", "videoChunks", "videoSequences", "videoProgress"], (iK => {
-          iK.objectStore("videoHeaders").delete([KK, wK]), iK.objectStore("videoChunks").delete(rK(KK, wK)), iK.objectStore("videoSequences").delete([KK, wK]), iK.objectStore("videoProgress").delete([KK, wK])
+      removeVideo(ww, dw) {
+        this.write(["videoHeaders", "videoChunks", "videoSequences", "videoProgress"], (xw => {
+          xw.objectStore("videoHeaders").delete([ww, dw]), xw.objectStore("videoChunks").delete(Ww(ww, dw)), xw.objectStore("videoSequences").delete([ww, dw]), xw.objectStore("videoProgress").delete([ww, dw])
         }))
       }
-      putTelemetry(KK) {
-        this.write(["telemetry"], (wK => {
-          wK.objectStore("telemetry").put(KK)
+      putTelemetry(ww) {
+        this.write(["telemetry"], (dw => {
+          dw.objectStore("telemetry").put(ww)
         }))
       }
-      removeTelemetry(KK, wK) {
-        this.write(["telemetry"], (iK => {
-          iK.objectStore("telemetry").delete([KK, wK])
+      removeTelemetry(ww, dw) {
+        this.write(["telemetry"], (xw => {
+          xw.objectStore("telemetry").delete([ww, dw])
         }))
       }
-      putDom(KK) {
-        this.write(["dom"], (wK => {
-          wK.objectStore("dom").put(KK)
+      putDom(ww) {
+        this.write(["dom"], (dw => {
+          dw.objectStore("dom").put(ww)
         }))
       }
-      queueDom(KK, wK, iK) {
-        this.write(["recordings", "dom", "domTail"], (pK => {
-          pK.objectStore("recordings").put(KK), pK.objectStore("dom").put(wK), pK.objectStore("domTail").delete(rK(wK.recordingId, iK))
-        }), (pK => {
-          console.warn(`Session replay couldn't journal page recording chunk ${wK.sequence}; a closing tab may lose it.`, pK), this.write(["recordings", "domTail"], (pK => {
-            pK.objectStore("recordings").put(KK), pK.objectStore("domTail").delete(rK(wK.recordingId, iK))
+      queueDom(ww, dw, xw) {
+        this.write(["recordings", "dom", "domTail"], (sw => {
+          sw.objectStore("recordings").put(ww), sw.objectStore("dom").put(dw), sw.objectStore("domTail").delete(Ww(dw.recordingId, xw))
+        }), (sw => {
+          console.warn(`Session replay couldn't journal page recording chunk ${dw.sequence}; a closing tab may lose it.`, sw), this.write(["recordings", "domTail"], (sw => {
+            sw.objectStore("recordings").put(ww), sw.objectStore("domTail").delete(Ww(dw.recordingId, xw))
           }))
         }))
       }
-      putDomTail(KK) {
-        this.tailRecordings.add(KK.recordingId), this.write(["domTail"], (wK => {
-          wK.objectStore("domTail").put(KK)
+      putDomTail(ww) {
+        this.tailRecordings.add(ww.recordingId), this.write(["domTail"], (dw => {
+          dw.objectStore("domTail").put(ww)
         }))
       }
-      removeDomTail(KK, wK) {
-        this.write(["domTail"], (iK => {
-          iK.objectStore("domTail").delete(rK(KK, wK))
+      removeDomTail(ww, dw) {
+        this.write(["domTail"], (xw => {
+          xw.objectStore("domTail").delete(Ww(ww, dw))
         }))
       }
-      removeDom(KK, wK) {
-        this.write(["dom"], (iK => {
-          iK.objectStore("dom").delete([KK, wK])
+      removeDom(ww, dw) {
+        this.write(["dom"], (xw => {
+          xw.objectStore("dom").delete([ww, dw])
         }))
       }
-      putTimeline(KK) {
-        this.write(["timeline"], (wK => {
-          wK.objectStore("timeline").put(KK)
+      putTimeline(ww) {
+        this.write(["timeline"], (dw => {
+          dw.objectStore("timeline").put(ww)
         }))
       }
-      removeTimeline(KK, wK) {
-        0 !== wK.length && this.write(["timeline"], (iK => {
-          const pK = iK.objectStore("timeline");
-          for (const aK of wK) pK.delete([KK, aK])
+      removeTimeline(ww, dw) {
+        0 !== dw.length && this.write(["timeline"], (xw => {
+          const sw = xw.objectStore("timeline");
+          for (const Kw of dw) sw.delete([ww, Kw])
         }))
       }
       async listRecordings() {
-        const KK = await this.open();
-        return await AK(KK.transaction("recordings", "readonly").objectStore("recordings").getAll())
+        const ww = await this.open();
+        return await ow(ww.transaction("recordings", "readonly").objectStore("recordings").getAll())
       }
-      async read(KK) {
-        const wK = (await this.open()).transaction(["videoHeaders", "videoChunks", "videoSequences", "videoProgress", "telemetry", "dom", "domTail", "timeline"], "readonly"),
-          iK = VK(KK.recordingId),
-          pK = KK => AK(wK.objectStore(KK).getAll(iK)),
-          [aK, XK, rK, QK, WK, UK, vK, sK] = await Promise.all([pK("videoHeaders"), pK("videoChunks"), pK("videoSequences"), pK("videoProgress"), pK("telemetry"), pK("dom"), pK("domTail"), pK("timeline")]);
+      async read(ww) {
+        const dw = (await this.open()).transaction(["videoHeaders", "videoChunks", "videoSequences", "videoProgress", "telemetry", "dom", "domTail", "timeline"], "readonly"),
+          xw = Ow(ww.recordingId),
+          sw = ww => ow(dw.objectStore(ww).getAll(xw)),
+          [Kw, vw, Ww, Sw, Cw, Hw, bw, mw] = await Promise.all([sw("videoHeaders"), sw("videoChunks"), sw("videoSequences"), sw("videoProgress"), sw("telemetry"), sw("dom"), sw("domTail"), sw("timeline")]);
         return {
-          recording: KK,
-          telemetry: WK,
-          dom: UK,
-          domTails: vK,
-          timeline: sK,
-          video: aK.map((KK => {
-            var wK, iK, pK;
+          recording: ww,
+          telemetry: Cw,
+          dom: Hw,
+          domTails: bw,
+          timeline: mw,
+          video: Kw.map((ww => {
+            var dw, xw, sw;
             return {
-              header: KK,
-              sequence: null !== (wK = null === (iK = rK.find((wK => wK.segmentId === KK.segmentId))) || void 0 === iK ? void 0 : iK.sequence) && void 0 !== wK ? wK : null,
-              progress: null !== (pK = QK.find((wK => wK.segmentId === KK.segmentId))) && void 0 !== pK ? pK : null,
-              chunks: XK.filter((wK => wK.segmentId === KK.segmentId))
+              header: ww,
+              sequence: null !== (dw = null === (xw = Ww.find((dw => dw.segmentId === ww.segmentId))) || void 0 === xw ? void 0 : xw.sequence) && void 0 !== dw ? dw : null,
+              progress: null !== (sw = Sw.find((dw => dw.segmentId === ww.segmentId))) && void 0 !== sw ? sw : null,
+              chunks: vw.filter((dw => dw.segmentId === ww.segmentId))
             }
           }))
         }
       }
-      async deleteRecording(KK) {
-        const wK = (await this.open()).transaction([...aK], "readwrite");
-        wK.objectStore("recordings").delete(KK);
-        for (const iK of aK.slice(1)) wK.objectStore(iK).delete(VK(KK));
-        await XK(wK)
+      async deleteRecording(ww) {
+        const dw = (await this.open()).transaction([...Kw], "readwrite");
+        dw.objectStore("recordings").delete(ww);
+        for (const xw of Kw.slice(1)) dw.objectStore(xw).delete(Ow(ww));
+        await vw(dw)
       }
-      async forgetSent(KK, wK) {
-        const iK = (await this.open()).transaction([...aK], "readwrite"),
+      async forgetSent(ww, dw) {
+        const xw = (await this.open()).transaction([...Kw], "readwrite"),
           {
-            recordingId: pK
-          } = KK;
-        iK.objectStore("recordings").put(KK);
-        for (const aK of wK.videoSegmentIds) iK.objectStore("videoHeaders").delete([pK, aK]), iK.objectStore("videoChunks").delete(rK(pK, aK)), iK.objectStore("videoSequences").delete([pK, aK]), iK.objectStore("videoProgress").delete([pK, aK]);
-        for (const aK of wK.telemetrySequences) iK.objectStore("telemetry").delete([pK, aK]);
-        for (const aK of wK.domSequences) iK.objectStore("dom").delete([pK, aK]);
-        for (const aK of wK.domTailChunks) iK.objectStore("domTail").delete(rK(pK, aK));
-        for (const aK of wK.timelineUuids) iK.objectStore("timeline").delete([pK, aK]);
-        await XK(iK)
+            recordingId: sw
+          } = ww;
+        xw.objectStore("recordings").put(ww);
+        for (const Kw of dw.videoSegmentIds) xw.objectStore("videoHeaders").delete([sw, Kw]), xw.objectStore("videoChunks").delete(Ww(sw, Kw)), xw.objectStore("videoSequences").delete([sw, Kw]), xw.objectStore("videoProgress").delete([sw, Kw]);
+        for (const Kw of dw.telemetrySequences) xw.objectStore("telemetry").delete([sw, Kw]);
+        for (const Kw of dw.domSequences) xw.objectStore("dom").delete([sw, Kw]);
+        for (const Kw of dw.domTailChunks) xw.objectStore("domTail").delete(Ww(sw, Kw));
+        for (const Kw of dw.timelineUuids) xw.objectStore("timeline").delete([sw, Kw]);
+        await vw(xw)
       }
-      write(KK, wK) {
-        let iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : KK => {
-          this.fail(KK)
+      write(ww, dw) {
+        let xw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : ww => {
+          this.fail(ww)
         };
         if (this.failed) return;
-        const pK = pK => {
+        const sw = sw => {
           try {
-            var aK;
-            const AK = pK.transaction(KK, "readwrite");
-            wK(AK), null === (aK = AK.commit) || void 0 === aK || aK.call(AK), XK(AK).catch(iK)
-          } catch (AK) {
-            iK(AK)
+            var Kw;
+            const ow = sw.transaction(ww, "readwrite");
+            dw(ow), null === (Kw = ow.commit) || void 0 === Kw || Kw.call(ow), vw(ow).catch(xw)
+          } catch (ow) {
+            xw(ow)
           }
         };
-        null === this.db ? this.open().then(pK, (KK => {
-          this.fail(KK)
-        })) : pK(this.db)
+        null === this.db ? this.open().then(sw, (ww => {
+          this.fail(ww)
+        })) : sw(this.db)
       }
-      fail(KK) {
-        this.failed || (this.failed = !0, console.warn("Session replay can't keep its upload journal; what a closing tab leaves unsent will be lost.", KK), this.dropTails())
+      fail(ww) {
+        this.failed || (this.failed = !0, console.warn("Session replay can't keep its upload journal; what a closing tab leaves unsent will be lost.", ww), this.dropTails())
       }
       dropTails() {
         if (null === this.db || 0 === this.tailRecordings.size) return;
-        const KK = KK => {
-          console.warn("Session replay couldn't drop its page recording tails from its upload journal.", KK)
+        const ww = ww => {
+          console.warn("Session replay couldn't drop its page recording tails from its upload journal.", ww)
         };
         try {
-          const wK = this.db.transaction(["domTail"], "readwrite");
-          for (const KK of this.tailRecordings) wK.objectStore("domTail").delete(VK(KK));
-          XK(wK).catch(KK)
-        } catch (wK) {
-          KK(wK)
+          const dw = this.db.transaction(["domTail"], "readwrite");
+          for (const ww of this.tailRecordings) dw.objectStore("domTail").delete(Ow(ww));
+          vw(dw).catch(ww)
+        } catch (dw) {
+          ww(dw)
         }
       }
       open() {
-        return this.opening ??= new Promise(((KK, wK) => {
-          const iK = indexedDB.open(pK.g, 5);
-          iK.onupgradeneeded = KK => {
-            const wK = iK.result;
-            KK.oldVersion < 1 && (wK.createObjectStore("recordings", {
+        return this.opening ??= new Promise(((ww, dw) => {
+          const xw = indexedDB.open(sw.l, 5);
+          xw.onupgradeneeded = ww => {
+            const dw = xw.result;
+            ww.oldVersion < 1 && (dw.createObjectStore("recordings", {
               keyPath: "recordingId"
-            }), wK.createObjectStore("videoHeaders", {
+            }), dw.createObjectStore("videoHeaders", {
               keyPath: ["recordingId", "segmentId"]
-            }), wK.createObjectStore("videoChunks", {
+            }), dw.createObjectStore("videoChunks", {
               keyPath: ["recordingId", "segmentId", "index"]
-            }), wK.createObjectStore("videoSequences", {
+            }), dw.createObjectStore("videoSequences", {
               keyPath: ["recordingId", "segmentId"]
-            }), wK.createObjectStore("telemetry", {
+            }), dw.createObjectStore("telemetry", {
               keyPath: ["recordingId", "sequence"]
-            })), KK.oldVersion < 2 && wK.createObjectStore("videoProgress", {
+            })), ww.oldVersion < 2 && dw.createObjectStore("videoProgress", {
               keyPath: ["recordingId", "segmentId"]
-            }), KK.oldVersion < 3 && wK.createObjectStore("dom", {
+            }), ww.oldVersion < 3 && dw.createObjectStore("dom", {
               keyPath: ["recordingId", "sequence"]
-            }), KK.oldVersion < 4 && wK.createObjectStore("domTail", {
+            }), ww.oldVersion < 4 && dw.createObjectStore("domTail", {
               keyPath: ["recordingId", "chunkIndex", "fromChar"]
-            }), wK.createObjectStore("timeline", {
+            }), dw.createObjectStore("timeline", {
               keyPath: ["recordingId", "uuid"]
             })
           };
-          let aK = !1;
-          iK.onblocked = () => {
-            aK = !0, wK(new Error("An older tab holds the upload journal at an earlier version"))
-          }, iK.onsuccess = () => {
-            aK ? iK.result.close() : (this.db = iK.result, this.db.onversionchange = () => {
-              var KK;
-              this.dropTails(), null === (KK = this.db) || void 0 === KK || KK.close(), this.db = null, this.opening = null
-            }, KK(iK.result))
-          }, iK.onerror = () => {
-            wK(iK.error)
+          let Kw = !1;
+          xw.onblocked = () => {
+            Kw = !0, dw(new Error("An older tab holds the upload journal at an earlier version"))
+          }, xw.onsuccess = () => {
+            Kw ? xw.result.close() : (this.db = xw.result, this.db.onversionchange = () => {
+              var ww;
+              this.dropTails(), null === (ww = this.db) || void 0 === ww || ww.close(), this.db = null, this.opening = null
+            }, ww(xw.result))
+          }, xw.onerror = () => {
+            dw(xw.error)
           }
         })), this.opening
       }
     }
   },
-  43251: (KK, wK, iK) => {
-    iK.d(wK, {
-      d: () => rK,
-      e: () => AK,
-      g: () => VK
+  43300: (ww, dw, xw) => {
+    xw.d(dw, {
+      b: () => Ww,
+      e: () => ow,
+      h: () => Ow
     });
-    var pK = iK(43229);
-    const aK = new TextEncoder;
+    var sw = xw(43282);
+    const Kw = new TextEncoder;
 
-    function AK(KK, wK) {
-      return new Blob([aK.encode(`${JSON.stringify(KK)}\n`), wK], {
+    function ow(ww, dw) {
+      return new Blob([Kw.encode(`${JSON.stringify(ww)}\n`), dw], {
         type: "text/plain"
       })
     }
-    class XK {
-      constructor(KK, wK) {
-        let iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now;
-        this.token = KK, this.relay = wK, this.nowMs = iK, this.refused = !1, this.skipUntilMs = 0
+    class vw {
+      constructor(ww, dw) {
+        let xw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Date.now;
+        this.token = ww, this.relay = dw, this.nowMs = xw, this.refused = !1, this.skipUntilMs = 0
       }
-      async send(KK, wK, iK, aK, XK) {
-        if (this.goesDirect(wK, iK)) return null;
-        const VK = AK({
+      async send(ww, dw, xw, Kw, vw) {
+        if (this.goesDirect(dw, xw)) return null;
+        const Ow = ow({
             token: this.token,
-            contentType: iK,
-            target: KK
-          }, wK),
-          rK = {
+            contentType: xw,
+            target: ww
+          }, dw),
+          Ww = {
             method: "POST",
             headers: {
               "Content-Type": "text/plain"
             },
-            body: VK,
-            signal: aK
+            body: Ow,
+            signal: Kw
           };
-        let QK;
+        let Sw;
         try {
-          const KK = wK.byteLength <= pK.c ? await pK.e.fetch(this.relay.url, rK, VK.size, iK) : await fetch(this.relay.url, rK);
-          if (!KK.ok) throw new Error(`HTTP ${KK.status}`);
-          if (QK = await KK.json(), "refused" !== QK.outcome && ("forwarded" !== QK.outcome || !Number.isInteger(QK.status))) throw new Error(`Unexpected relay answer ${JSON.stringify(QK)}`)
-        } catch (WK) {
-          if (!0 === (null === XK || void 0 === XK ? void 0 : XK.aborted)) throw WK;
-          return console.warn("Session replay couldn't relay an upload through the part joiner; uploading straight to storage.", WK), this.skipUntilMs = this.nowMs() + 12e4, null
+          const ww = dw.byteLength <= sw.c ? await sw.e.fetch(this.relay.url, Ww, Ow.size, xw) : await fetch(this.relay.url, Ww);
+          if (!ww.ok) throw new Error(`HTTP ${ww.status}`);
+          if (Sw = await ww.json(), "refused" !== Sw.outcome && ("forwarded" !== Sw.outcome || !Number.isInteger(Sw.status))) throw new Error(`Unexpected relay answer ${JSON.stringify(Sw)}`)
+        } catch (Cw) {
+          if (!0 === (null === vw || void 0 === vw ? void 0 : vw.aborted)) throw Cw;
+          return console.warn("Session replay couldn't relay an upload through the part joiner; uploading straight to storage.", Cw), this.skipUntilMs = this.nowMs() + 12e4, null
         }
-        return "refused" === QK.outcome ? (console.info(`Session replay's part joiner refused to relay (${QK.reason}); uploading straight to storage.`), this.refused = !0, null) : QK.status
+        return "refused" === Sw.outcome ? (console.info(`Session replay's part joiner refused to relay (${Sw.reason}); uploading straight to storage.`), this.refused = !0, null) : Sw.status
       }
-      beacon(KK, wK, iK, pK) {
-        if (this.goesDirect(wK, iK)) return null;
-        const aK = AK({
+      beacon(ww, dw, xw, sw) {
+        if (this.goesDirect(dw, xw)) return null;
+        const Kw = ow({
           token: this.token,
-          contentType: iK,
-          target: KK
-        }, wK);
-        return pK.sendUploadBeacon(this.relay.url, aK, aK.size)
+          contentType: xw,
+          target: ww
+        }, dw);
+        return sw.sendUploadBeacon(this.relay.url, Kw, Kw.size)
       }
-      goesDirect(KK, wK) {
-        return this.refused || this.nowMs() < this.skipUntilMs || KK.byteLength > this.relay.maxBytes || "video/mp4" === wK
+      goesDirect(ww, dw) {
+        return this.refused || this.nowMs() < this.skipUntilMs || ww.byteLength > this.relay.maxBytes || "video/mp4" === dw
       }
     }
 
-    function VK(KK) {
-      return void 0 === (null === KK || void 0 === KK ? void 0 : KK.relay) ? null : new XK(KK.token, KK.relay)
+    function Ow(ww) {
+      return void 0 === (null === ww || void 0 === ww ? void 0 : ww.relay) ? null : new vw(ww.token, ww.relay)
     }
-    class rK {
+    class Ww {
       constructor() {
         this.relays = new Map
       }
-      for (KK) {
-        let wK = this.relays.get(KK.recordingId);
-        return void 0 === wK && (wK = VK(KK.partJoiner), this.relays.set(KK.recordingId, wK)), wK
+      for (ww) {
+        let dw = this.relays.get(ww.recordingId);
+        return void 0 === dw && (dw = Ow(ww.partJoiner), this.relays.set(ww.recordingId, dw)), dw
       }
     }
   },
-  43259: (KK, wK, iK) => {
-    iK.d(wK, {
-      c: () => jK,
-      e: () => sK,
-      g: () => rK
+  43315: (ww, dw, xw) => {
+    xw.d(dw, {
+      e: () => Dw,
+      h: () => mw,
+      i: () => Ww
     });
-    var pK = iK(43229),
-      aK = iK(1517),
-      AK = iK(43253);
-    const XK = 1024;
+    var sw = xw(43282),
+      Kw = xw(1600),
+      ow = xw(43306);
+    const vw = 1024;
 
-    function VK(KK) {
-      return 6e4 + Math.ceil(KK / 16384 * 1e3)
+    function Ow(ww) {
+      return 6e4 + Math.ceil(ww / 16384 * 1e3)
     }
 
-    function rK(KK, wK, iK) {
-      const aK = new FormData;
-      let AK = wK.byteLength + XK;
-      for (const [XK, VK] of Object.entries(KK.fields)) aK.append(XK, VK), AK += (0, pK.h)(XK) + (0, pK.h)(VK);
-      return aK.append("file", new Blob([wK], {
-        type: iK
+    function Ww(ww, dw, xw) {
+      const Kw = new FormData;
+      let ow = dw.byteLength + vw;
+      for (const [vw, Ow] of Object.entries(ww.fields)) Kw.append(vw, Ow), ow += (0, sw.h)(vw) + (0, sw.h)(Ow);
+      return Kw.append("file", new Blob([dw], {
+        type: xw
       })), {
-        form: aK,
-        byteLength: AK
+        form: Kw,
+        byteLength: ow
       }
     }
 
-    function QK(KK, wK, iK) {
-      return new AK.c(`Segment ${KK} failed with ${wK}${null===iK?"":` (${iK})`}`, wK, iK)
+    function Sw(ww, dw, xw) {
+      return new ow.d(`Segment ${ww} failed with ${dw}${null===xw?"":` (${xw})`}`, dw, xw)
     }
 
-    function WK(KK) {
-      if (KK < 200 || KK > 299) throw QK("POST", KK, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null)
+    function Cw(ww) {
+      if (ww < 200 || ww > 299) throw Sw("POST", ww, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null)
     }
 
-    function UK(KK, wK) {
-      if ((KK < 200 || KK > 299) && (!wK || 412 !== KK)) throw QK("PUT", KK, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
+    function Hw(ww, dw) {
+      if ((ww < 200 || ww > 299) && (!dw || 412 !== ww)) throw Sw("PUT", ww, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)
     }
-    async function vK(KK) {
-      var wK, iK;
-      if (KK.ok) return null;
-      let pK;
+    async function bw(ww) {
+      var dw, xw;
+      if (ww.ok) return null;
+      let sw;
       try {
-        pK = await KK.text()
-      } catch (aK) {
-        return console.warn("Session replay couldn't read storage's error answer", aK), null
+        sw = await ww.text()
+      } catch (Kw) {
+        return console.warn("Session replay couldn't read storage's error answer", Kw), null
       }
-      return null !== (wK = null === (iK = /<Code>([^<]+)<\/Code>/.exec(pK)) || void 0 === iK ? void 0 : iK[1]) && void 0 !== wK ? wK : null
+      return null !== (dw = null === (xw = /<Code>([^<]+)<\/Code>/.exec(sw)) || void 0 === xw ? void 0 : xw[1]) && void 0 !== dw ? dw : null
     }
-    class sK {
-      constructor(KK) {
-        var wK;
-        let iK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        this.segmentUploadUrl = KK, this.deadline = void 0, this.relay = void 0, this.deadline = iK.deadline, this.relay = null !== (wK = iK.relay) && void 0 !== wK ? wK : null
+    class mw {
+      constructor(ww) {
+        var dw;
+        let xw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        this.segmentUploadUrl = ww, this.deadline = void 0, this.relay = void 0, this.deadline = xw.deadline, this.relay = null !== (dw = xw.relay) && void 0 !== dw ? dw : null
       }
-      requestPutUrl(KK) {
-        return this.presign(KK)
+      requestPutUrl(ww) {
+        return this.presign(ww)
       }
-      requestPostTargets(KK) {
-        return this.presign(KK)
+      requestPostTargets(ww) {
+        return this.presign(ww)
       }
-      async presign(KK) {
-        const wK = await fetch(this.segmentUploadUrl, {
+      async presign(ww) {
+        const dw = await fetch(this.segmentUploadUrl, {
           method: "POST",
           headers: {
             "Content-Type": "application/json"
           },
-          body: JSON.stringify(KK),
+          body: JSON.stringify(ww),
           signal: this.signal(6e4)
         });
-        if (!wK.ok) throw new AK.c(`Segment presign failed with ${wK.status}`, wK.status);
-        return await wK.json()
+        if (!dw.ok) throw new ow.d(`Segment presign failed with ${dw.status}`, dw.status);
+        return await dw.json()
       }
-      async put(KK, wK, iK, aK) {
-        const AK = await this.sendThroughRelay({
+      async put(ww, dw, xw, Kw) {
+        const ow = await this.sendThroughRelay({
           method: "PUT",
-          url: KK,
-          ifNoneMatch: aK
-        }, wK, iK);
-        if (null !== AK) return void UK(AK, aK);
-        const XK = {
+          url: ww,
+          ifNoneMatch: Kw
+        }, dw, xw);
+        if (null !== ow) return void Hw(ow, Kw);
+        const vw = {
             method: "PUT",
             headers: {
-              "Content-Type": iK,
-              ...aK ? {
+              "Content-Type": xw,
+              ...Kw ? {
                 "If-None-Match": "*"
               } : {}
             },
-            body: wK,
-            signal: this.signal(VK(wK.byteLength))
+            body: dw,
+            signal: this.signal(Ow(dw.byteLength))
           },
-          rK = wK.byteLength <= pK.c ? await pK.e.fetch(KK, XK, wK.byteLength, iK) : await fetch(KK, XK);
-        UK(rK.status, aK, await vK(rK))
+          Ww = dw.byteLength <= sw.c ? await sw.e.fetch(ww, vw, dw.byteLength, xw) : await fetch(ww, vw);
+        Hw(Ww.status, Kw, await bw(Ww))
       }
-      async post(KK, wK, iK) {
-        const aK = await this.sendThroughRelay({
+      async post(ww, dw, xw) {
+        const Kw = await this.sendThroughRelay({
           method: "POST",
-          url: KK.url,
-          fields: KK.fields
-        }, wK, iK);
-        if (null !== aK) return void WK(aK);
+          url: ww.url,
+          fields: ww.fields
+        }, dw, xw);
+        if (null !== Kw) return void Cw(Kw);
         const {
-          form: AK,
-          byteLength: XK
-        } = rK(KK, wK, iK), QK = {
+          form: ow,
+          byteLength: vw
+        } = Ww(ww, dw, xw), Sw = {
           method: "POST",
-          body: AK,
-          signal: this.signal(VK(XK))
-        }, UK = XK <= pK.c ? await pK.e.fetch(KK.url, QK, XK, iK) : await fetch(KK.url, QK);
-        WK(UK.status, await vK(UK))
+          body: ow,
+          signal: this.signal(Ow(vw))
+        }, Hw = vw <= sw.c ? await sw.e.fetch(ww.url, Sw, vw, xw) : await fetch(ww.url, Sw);
+        Cw(Hw.status, await bw(Hw))
       }
-      async sendThroughRelay(KK, wK, iK) {
-        return null === this.relay ? null : await this.relay.send(KK, wK, iK, this.signal(VK(wK.byteLength)), this.deadline)
+      async sendThroughRelay(ww, dw, xw) {
+        return null === this.relay ? null : await this.relay.send(ww, dw, xw, this.signal(Ow(dw.byteLength)), this.deadline)
       }
-      signal(KK) {
-        const wK = (0, aK.v)(KK);
-        return void 0 === this.deadline ? wK : (0, aK.n)([this.deadline, wK])
+      signal(ww) {
+        const dw = (0, Kw.q)(ww);
+        return void 0 === this.deadline ? dw : (0, Kw.k)([this.deadline, dw])
       }
     }
-    class jK {
-      async requestPutUrl(KK) {
+    class Dw {
+      async requestPutUrl(ww) {
         return {
           uploadUrl: "",
           ifNoneMatch: !1
         }
       }
-      async requestPostTargets(KK) {
+      async requestPostTargets(ww) {
         return {
           targets: Array.from({
-            length: KK.parts.count
+            length: ww.parts.count
           }, (() => ({
             url: "",
             fields: {}
@@ -480,36 +480,36 @@ export const modules = {
       }
     }
   },
-  43201: (KK, wK, iK) => {
-    iK.d(wK, {
-      b: () => XK
+  43249: (ww, dw, xw) => {
+    xw.d(dw, {
+      e: () => vw
     });
-    var pK = iK(42011),
-      aK = iK.n(pK);
+    var sw = xw(42081),
+      Kw = xw.n(sw);
 
-    function AK() {
-      return aK()('(()=>{var KK={12:(KK,wK,iK)=>{function pK(){return"object"===typeof process&&"object"===typeof process.versions&&"undefined"!==typeof process.versions.node}function aK(KK){return KK instanceof Uint8Array&&(!pK()||!Buffer.isBuffer(KK))}function AK(KK){return KK instanceof ArrayBuffer}function XK(KK){return!!pK()&&Buffer.isBuffer(KK)}var VK=iK(17).e,rK=iK(19).d,QK="Argument compressed must be type of ArrayBuffer, Buffer, or Uint8Array";wK.c=function(KK){if(!aK(KK)&&!AK(KK)&&!XK(KK))throw new TypeError(QK);var wK=!1,iK=!1;aK(KK)?wK=!0:AK(KK)&&(iK=!0,KK=new Uint8Array(KK));var pK,VK,WK,UK=new rK(KK),vK=UK.maxCompressedLength();if(wK?(pK=new Uint8Array(vK),WK=UK.compressToBuffer(pK)):iK?(pK=new ArrayBuffer(vK),VK=new Uint8Array(pK),WK=UK.compressToBuffer(VK)):(pK=Buffer.alloc(vK),WK=UK.compressToBuffer(pK)),!pK.slice){var sK=new Uint8Array(Array.prototype.slice.call(pK,0,WK));if(wK)return sK;if(iK)return sK.buffer;throw new Error("Not implemented")}return pK.slice(0,WK)}},19:(KK,wK)=>{var iK=new Array(15);function pK(KK,wK){return 506832829*KK>>>wK}function aK(KK,wK){return KK[wK]+(KK[wK+1]<<8)+(KK[wK+2]<<16)+(KK[wK+3]<<24)}function AK(KK,wK,iK){return KK[wK]===KK[iK]&&KK[wK+1]===KK[iK+1]&&KK[wK+2]===KK[iK+2]&&KK[wK+3]===KK[iK+3]}function XK(KK,wK,iK,pK,aK){return iK<=60?(pK[aK]=iK-1<<2,aK+=1):iK<256?(pK[aK]=240,pK[aK+1]=iK-1,aK+=2):(pK[aK]=244,pK[aK+1]=iK-1&255,pK[aK+2]=iK-1>>>8,aK+=3),function(KK,wK,iK,pK,aK){var AK;for(AK=0;AK<aK;AK++)iK[pK+AK]=KK[wK+AK]}(KK,wK,pK,aK,iK),aK+iK}function VK(KK,wK,iK,pK){return pK<12&&iK<2048?(KK[wK]=1+(pK-4<<2)+(iK>>>8<<5),KK[wK+1]=255&iK,wK+2):(KK[wK]=2+(pK-1<<2),KK[wK+1]=255&iK,KK[wK+2]=iK>>>8,wK+3)}function rK(KK,wK,iK,pK){for(;pK>=68;)wK=VK(KK,wK,iK,64),pK-=64;return pK>64&&(wK=VK(KK,wK,iK,60),pK-=60),VK(KK,wK,iK,pK)}function QK(KK,wK,VK,QK,WK){for(var UK=1;1<<UK<=VK&&UK<=14;)UK+=1;var vK=32-(UK-=1);"undefined"===typeof iK[UK]&&(iK[UK]=new Uint16Array(1<<UK));var sK,jK=iK[UK];for(sK=0;sK<jK.length;sK++)jK[sK]=0;var tK,RK,cK,PK,uK,YK,qK,gK,IK,LK,HK=wK+VK,hK=wK,NK=wK,bK=!0;if(VK>=15)for(tK=HK-15,cK=pK(aK(KK,wK+=1),vK);bK;){YK=32,PK=wK;do{if(RK=cK,qK=YK>>>5,YK+=1,PK=(wK=PK)+qK,wK>tK){bK=!1;break}cK=pK(aK(KK,PK),vK),uK=hK+jK[RK],jK[RK]=wK-hK}while(!AK(KK,wK,uK));if(!bK)break;WK=XK(KK,NK,wK-NK,QK,WK);do{for(gK=wK,IK=4;wK+IK<HK&&KK[wK+IK]===KK[uK+IK];)IK+=1;if(wK+=IK,WK=rK(QK,WK,gK-uK,IK),NK=wK,wK>=tK){bK=!1;break}jK[pK(aK(KK,wK-1),vK)]=wK-1-hK,uK=hK+jK[LK=pK(aK(KK,wK),vK)],jK[LK]=wK-hK}while(AK(KK,wK,uK));if(!bK)break;cK=pK(aK(KK,wK+=1),vK)}return NK<HK&&(WK=XK(KK,NK,HK-NK,QK,WK)),WK}function WK(KK){this.array=KK}WK.prototype.maxCompressedLength=function(){var KK=this.array.length;return 32+KK+Math.floor(KK/6)},WK.prototype.compressToBuffer=function(KK){var wK,iK=this.array,pK=iK.length,aK=0,AK=0;for(AK=function(KK,wK,iK){do{wK[iK]=127&KK,(KK>>>=7)>0&&(wK[iK]+=128),iK+=1}while(KK>0);return iK}(pK,KK,AK);aK<pK;)AK=QK(iK,aK,wK=Math.min(pK-aK,65536),KK,AK),aK+=wK;return AK},wK.d=WK},17:(KK,wK)=>{var iK=[0,255,65535,16777215,4294967295];function pK(KK,wK,iK,pK,aK){var AK;for(AK=0;AK<aK;AK++)iK[pK+AK]=KK[wK+AK]}function aK(KK,wK,iK,pK){var aK;for(aK=0;aK<pK;aK++)KK[wK+aK]=KK[wK-iK+aK]}function AK(KK){this.array=KK,this.pos=0}AK.prototype.readUncompressedLength=function(){for(var KK,wK,iK=0,pK=0;pK<32&&this.pos<this.array.length;){if(KK=this.array[this.pos],this.pos+=1,(wK=127&KK)<<pK>>>pK!==wK)return-1;if(iK|=wK<<pK,KK<128)return iK;pK+=7}return-1},AK.prototype.uncompressToBuffer=function(KK){for(var wK,AK,XK,VK,rK=this.array,QK=rK.length,WK=this.pos,UK=0;WK<rK.length;)if(wK=rK[WK],WK+=1,0===(3&wK)){if((AK=1+(wK>>>2))>60){if(WK+3>=QK)return!1;XK=AK-60,AK=1+((AK=rK[WK]+(rK[WK+1]<<8)+(rK[WK+2]<<16)+(rK[WK+3]<<24))&iK[XK]),WK+=XK}if(WK+AK>QK)return!1;pK(rK,WK,KK,UK,AK),WK+=AK,UK+=AK}else{switch(3&wK){case 1:AK=4+(wK>>>2&7),VK=rK[WK]+(wK>>>5<<8),WK+=1;break;case 2:if(WK+1>=QK)return!1;AK=1+(wK>>>2),VK=rK[WK]+(rK[WK+1]<<8),WK+=2;break;case 3:if(WK+3>=QK)return!1;AK=1+(wK>>>2),VK=rK[WK]+(rK[WK+1]<<8)+(rK[WK+2]<<16)+(rK[WK+3]<<24),WK+=4}if(0===VK||VK>UK)return!1;aK(KK,UK,VK,AK),UK+=AK}return!0},wK.e=AK}},wK={};var iK=function iK(pK){var aK=wK[pK];if(void 0!==aK)return aK.exports;var AK=wK[pK]={exports:{}};return KK[pK](AK,AK.exports,iK),AK.exports}(12);function pK(KK){const wK=(new TextEncoder).encode(KK);return{bytes:(0,iK.c)(wK),inflatedBytes:wK.byteLength}}const aK=self;self.onmessage=KK=>{const{id:wK,text:iK}=KK.data,AK={id:wK,...pK(iK)};aK.postMessage(AK,[AK.bytes.buffer])}})();', "Worker", void 0, iK.p + "replayDomChunk.worker.c18ea3ad.worker.js")
+    function ow() {
+      return Kw()('(()=>{var ww={11:(ww,dw,xw)=>{function sw(){return"object"===typeof process&&"object"===typeof process.versions&&"undefined"!==typeof process.versions.node}function Kw(ww){return ww instanceof Uint8Array&&(!sw()||!Buffer.isBuffer(ww))}function ow(ww){return ww instanceof ArrayBuffer}function vw(ww){return!!sw()&&Buffer.isBuffer(ww)}var Ow=xw(19).e,Ww=xw(27).d,Sw="Argument compressed must be type of ArrayBuffer, Buffer, or Uint8Array";dw.e=function(ww){if(!Kw(ww)&&!ow(ww)&&!vw(ww))throw new TypeError(Sw);var dw=!1,xw=!1;Kw(ww)?dw=!0:ow(ww)&&(xw=!0,ww=new Uint8Array(ww));var sw,Ow,Cw,Hw=new Ww(ww),bw=Hw.maxCompressedLength();if(dw?(sw=new Uint8Array(bw),Cw=Hw.compressToBuffer(sw)):xw?(sw=new ArrayBuffer(bw),Ow=new Uint8Array(sw),Cw=Hw.compressToBuffer(Ow)):(sw=Buffer.alloc(bw),Cw=Hw.compressToBuffer(sw)),!sw.slice){var mw=new Uint8Array(Array.prototype.slice.call(sw,0,Cw));if(dw)return mw;if(xw)return mw.buffer;throw new Error("Not implemented")}return sw.slice(0,Cw)}},27:(ww,dw)=>{var xw=new Array(15);function sw(ww,dw){return 506832829*ww>>>dw}function Kw(ww,dw){return ww[dw]+(ww[dw+1]<<8)+(ww[dw+2]<<16)+(ww[dw+3]<<24)}function ow(ww,dw,xw){return ww[dw]===ww[xw]&&ww[dw+1]===ww[xw+1]&&ww[dw+2]===ww[xw+2]&&ww[dw+3]===ww[xw+3]}function vw(ww,dw,xw,sw,Kw){return xw<=60?(sw[Kw]=xw-1<<2,Kw+=1):xw<256?(sw[Kw]=240,sw[Kw+1]=xw-1,Kw+=2):(sw[Kw]=244,sw[Kw+1]=xw-1&255,sw[Kw+2]=xw-1>>>8,Kw+=3),function(ww,dw,xw,sw,Kw){var ow;for(ow=0;ow<Kw;ow++)xw[sw+ow]=ww[dw+ow]}(ww,dw,sw,Kw,xw),Kw+xw}function Ow(ww,dw,xw,sw){return sw<12&&xw<2048?(ww[dw]=1+(sw-4<<2)+(xw>>>8<<5),ww[dw+1]=255&xw,dw+2):(ww[dw]=2+(sw-1<<2),ww[dw+1]=255&xw,ww[dw+2]=xw>>>8,dw+3)}function Ww(ww,dw,xw,sw){for(;sw>=68;)dw=Ow(ww,dw,xw,64),sw-=64;return sw>64&&(dw=Ow(ww,dw,xw,60),sw-=60),Ow(ww,dw,xw,sw)}function Sw(ww,dw,Ow,Sw,Cw){for(var Hw=1;1<<Hw<=Ow&&Hw<=14;)Hw+=1;var bw=32-(Hw-=1);"undefined"===typeof xw[Hw]&&(xw[Hw]=new Uint16Array(1<<Hw));var mw,Dw=xw[Hw];for(mw=0;mw<Dw.length;mw++)Dw[mw]=0;var Yw,tw,Mw,nw,Vw,Iw,Nw,Pw,yw,Ew,fw=dw+Ow,Jw=dw,pw=dw,Tw=!0;if(Ow>=15)for(Yw=fw-15,Mw=sw(Kw(ww,dw+=1),bw);Tw;){Iw=32,nw=dw;do{if(tw=Mw,Nw=Iw>>>5,Iw+=1,nw=(dw=nw)+Nw,dw>Yw){Tw=!1;break}Mw=sw(Kw(ww,nw),bw),Vw=Jw+Dw[tw],Dw[tw]=dw-Jw}while(!ow(ww,dw,Vw));if(!Tw)break;Cw=vw(ww,pw,dw-pw,Sw,Cw);do{for(Pw=dw,yw=4;dw+yw<fw&&ww[dw+yw]===ww[Vw+yw];)yw+=1;if(dw+=yw,Cw=Ww(Sw,Cw,Pw-Vw,yw),pw=dw,dw>=Yw){Tw=!1;break}Dw[sw(Kw(ww,dw-1),bw)]=dw-1-Jw,Vw=Jw+Dw[Ew=sw(Kw(ww,dw),bw)],Dw[Ew]=dw-Jw}while(ow(ww,dw,Vw));if(!Tw)break;Mw=sw(Kw(ww,dw+=1),bw)}return pw<fw&&(Cw=vw(ww,pw,fw-pw,Sw,Cw)),Cw}function Cw(ww){this.array=ww}Cw.prototype.maxCompressedLength=function(){var ww=this.array.length;return 32+ww+Math.floor(ww/6)},Cw.prototype.compressToBuffer=function(ww){var dw,xw=this.array,sw=xw.length,Kw=0,ow=0;for(ow=function(ww,dw,xw){do{dw[xw]=127&ww,(ww>>>=7)>0&&(dw[xw]+=128),xw+=1}while(ww>0);return xw}(sw,ww,ow);Kw<sw;)ow=Sw(xw,Kw,dw=Math.min(sw-Kw,65536),ww,ow),Kw+=dw;return ow},dw.d=Cw},19:(ww,dw)=>{var xw=[0,255,65535,16777215,4294967295];function sw(ww,dw,xw,sw,Kw){var ow;for(ow=0;ow<Kw;ow++)xw[sw+ow]=ww[dw+ow]}function Kw(ww,dw,xw,sw){var Kw;for(Kw=0;Kw<sw;Kw++)ww[dw+Kw]=ww[dw-xw+Kw]}function ow(ww){this.array=ww,this.pos=0}ow.prototype.readUncompressedLength=function(){for(var ww,dw,xw=0,sw=0;sw<32&&this.pos<this.array.length;){if(ww=this.array[this.pos],this.pos+=1,(dw=127&ww)<<sw>>>sw!==dw)return-1;if(xw|=dw<<sw,ww<128)return xw;sw+=7}return-1},ow.prototype.uncompressToBuffer=function(ww){for(var dw,ow,vw,Ow,Ww=this.array,Sw=Ww.length,Cw=this.pos,Hw=0;Cw<Ww.length;)if(dw=Ww[Cw],Cw+=1,0===(3&dw)){if((ow=1+(dw>>>2))>60){if(Cw+3>=Sw)return!1;vw=ow-60,ow=1+((ow=Ww[Cw]+(Ww[Cw+1]<<8)+(Ww[Cw+2]<<16)+(Ww[Cw+3]<<24))&xw[vw]),Cw+=vw}if(Cw+ow>Sw)return!1;sw(Ww,Cw,ww,Hw,ow),Cw+=ow,Hw+=ow}else{switch(3&dw){case 1:ow=4+(dw>>>2&7),Ow=Ww[Cw]+(dw>>>5<<8),Cw+=1;break;case 2:if(Cw+1>=Sw)return!1;ow=1+(dw>>>2),Ow=Ww[Cw]+(Ww[Cw+1]<<8),Cw+=2;break;case 3:if(Cw+3>=Sw)return!1;ow=1+(dw>>>2),Ow=Ww[Cw]+(Ww[Cw+1]<<8)+(Ww[Cw+2]<<16)+(Ww[Cw+3]<<24),Cw+=4}if(0===Ow||Ow>Hw)return!1;Kw(ww,Hw,Ow,ow),Hw+=ow}return!0},dw.e=ow}},dw={};var xw=function xw(sw){var Kw=dw[sw];if(void 0!==Kw)return Kw.exports;var ow=dw[sw]={exports:{}};return ww[sw](ow,ow.exports,xw),ow.exports}(11);function sw(ww){const dw=(new TextEncoder).encode(ww);return{bytes:(0,xw.e)(dw),inflatedBytes:dw.byteLength}}const Kw=self;self.onmessage=ww=>{const{id:dw,text:xw}=ww.data,ow={id:dw,...sw(xw)};Kw.postMessage(ow,[ow.bytes.buffer])}})();', "Worker", void 0, xw.p + "replayDomChunk.worker.274eecf0.worker.js")
     }
-    class XK {
+    class vw {
       constructor() {
-        let KK = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1e4;
-        this.quietMs = KK, this.worker = null, this.failure = null, this.nextId = 0, this.waiting = new Map, this.watchdog = null, this.rearmed = !1
+        let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : 1e4;
+        this.quietMs = ww, this.worker = null, this.failure = null, this.nextId = 0, this.waiting = new Map, this.watchdog = null, this.rearmed = !1
       }
-      pack(KK) {
-        return new Promise(((wK, iK) => {
-          var pK;
-          const aK = null !== (pK = this.worker) && void 0 !== pK ? pK : this.start();
-          if (null === aK) return void iK(this.failure);
-          const AK = this.nextId++;
-          this.waiting.set(AK, {
-            resolve: wK,
-            reject: iK
+      pack(ww) {
+        return new Promise(((dw, xw) => {
+          var sw;
+          const Kw = null !== (sw = this.worker) && void 0 !== sw ? sw : this.start();
+          if (null === Kw) return void xw(this.failure);
+          const ow = this.nextId++;
+          this.waiting.set(ow, {
+            resolve: dw,
+            reject: xw
           });
-          const XK = {
-            id: AK,
-            text: KK
+          const vw = {
+            id: ow,
+            text: ww
           };
-          aK.postMessage(XK), this.watchdog ??= this.startWatchdog()
+          Kw.postMessage(vw), this.watchdog ??= this.startWatchdog()
         }))
       }
       forgetWaiting() {
@@ -521,305 +521,305 @@ export const modules = {
       start() {
         if (null !== this.failure) return null;
         try {
-          this.worker = new AK
-        } catch (KK) {
-          return this.broke(`didn't start: ${String(KK)}`), null
+          this.worker = new ow
+        } catch (ww) {
+          return this.broke(`didn't start: ${String(ww)}`), null
         }
-        return this.worker.onmessage = KK => {
+        return this.worker.onmessage = ww => {
           const {
-            id: wK,
-            bytes: iK,
-            inflatedBytes: pK
-          } = KK.data, aK = this.waiting.get(wK);
-          this.waiting.delete(wK), this.stopWatchdog(), this.waiting.size > 0 && (this.watchdog = this.startWatchdog()), null === aK || void 0 === aK || aK.resolve({
-            bytes: iK,
-            inflatedBytes: pK
+            id: dw,
+            bytes: xw,
+            inflatedBytes: sw
+          } = ww.data, Kw = this.waiting.get(dw);
+          this.waiting.delete(dw), this.stopWatchdog(), this.waiting.size > 0 && (this.watchdog = this.startWatchdog()), null === Kw || void 0 === Kw || Kw.resolve({
+            bytes: xw,
+            inflatedBytes: sw
           })
-        }, this.worker.onerror = KK => {
-          this.broke(KK.message || "it didn't load")
+        }, this.worker.onerror = ww => {
+          this.broke(ww.message || "it didn't load")
         }, this.worker.onmessageerror = () => {
           this.broke("a reply couldn't be read")
         }, this.worker
       }
       startWatchdog() {
-        const KK = performance.now();
+        const ww = performance.now();
         return setTimeout((() => {
-          if (!this.rearmed && performance.now() - KK > this.quietMs + 2e3) return this.rearmed = !0, void(this.watchdog = this.startWatchdog());
+          if (!this.rearmed && performance.now() - ww > this.quietMs + 2e3) return this.rearmed = !0, void(this.watchdog = this.startWatchdog());
           this.watchdog = null, this.broke(`no reply in ${this.quietMs} ms`)
         }), this.quietMs)
       }
       stopWatchdog() {
         this.rearmed = !1, null !== this.watchdog && (clearTimeout(this.watchdog), this.watchdog = null)
       }
-      broke(KK) {
-        console.warn(`Session replay: page recording worker failed, packing on the main thread: ${KK}`), this.fail(new Error(`page recording worker failed: ${KK}`))
+      broke(ww) {
+        console.warn(`Session replay: page recording worker failed, packing on the main thread: ${ww}`), this.fail(new Error(`page recording worker failed: ${ww}`))
       }
-      fail(KK) {
-        var wK;
-        this.failure ??= KK, this.stopWatchdog(), null === (wK = this.worker) || void 0 === wK || wK.terminate(), this.worker = null;
+      fail(ww) {
+        var dw;
+        this.failure ??= ww, this.stopWatchdog(), null === (dw = this.worker) || void 0 === dw || dw.terminate(), this.worker = null;
         for (const {
-            reject: iK
+            reject: xw
           }
-          of this.waiting.values()) iK(KK);
+          of this.waiting.values()) xw(ww);
         this.waiting.clear()
       }
     }
   },
-  43183: (KK, wK, iK) => {
-    iK.d(wK, {
-      b: () => aK
+  43230: (ww, dw, xw) => {
+    xw.d(dw, {
+      c: () => Kw
     });
-    var pK = iK(43191);
+    var sw = xw(43239);
 
-    function aK(KK) {
-      const wK = (new TextEncoder).encode(KK);
+    function Kw(ww) {
+      const dw = (new TextEncoder).encode(ww);
       return {
-        bytes: (0, pK.e)(wK),
-        inflatedBytes: wK.byteLength
+        bytes: (0, sw.d)(dw),
+        inflatedBytes: dw.byteLength
       }
     }
   },
-  43205: (KK, wK, iK) => {
-    iK.d(wK, {
-      e: () => AK
+  43257: (ww, dw, xw) => {
+    xw.d(dw, {
+      c: () => ow
     });
-    const pK = 20;
-    let aK = Date.now() - performance.now();
+    const sw = 20;
+    let Kw = Date.now() - performance.now();
 
-    function AK() {
-      const KK = performance.now(),
-        wK = Date.now();
-      return Math.abs(wK - (KK + aK)) > pK && (aK = wK - KK), KK + aK
+    function ow() {
+      const ww = performance.now(),
+        dw = Date.now();
+      return Math.abs(dw - (ww + Kw)) > sw && (Kw = dw - ww), ww + Kw
     }
   },
-  43212: (KK, wK, iK) => {
-    iK.d(wK, {
-      c: () => XK
+  43264: (ww, dw, xw) => {
+    xw.d(dw, {
+      c: () => vw
     });
-    var pK = iK(43219),
-      aK = iK(43224),
-      AK = iK(1505);
+    var sw = xw(43270),
+      Kw = xw(43279),
+      ow = xw(1584);
 
-    function XK() {
+    function vw() {
       return {
-        segmentUploadUrl: `${AK.clientSideServerUrls.indexUrl}${pK.p}`,
-        manifestUrl: `${AK.clientSideServerUrls.indexUrl}${pK.j}`,
+        segmentUploadUrl: `${ow.clientSideServerUrls.indexUrl}${sw.p}`,
+        manifestUrl: `${ow.clientSideServerUrls.indexUrl}${sw.j}`,
         timeline: {
-          url: `${AK.clientSideServerUrls.indexUrl}${aK.k}`,
-          maxEvents: aK.c,
-          maxBodyBytes: aK.b
+          url: `${ow.clientSideServerUrls.indexUrl}${Kw.n}`,
+          maxEvents: Kw.f,
+          maxBodyBytes: Kw.d
         }
       }
     }
   },
-  43229: (KK, wK, iK) => {
-    iK.d(wK, {
-      c: () => aK,
-      e: () => XK,
-      h: () => AK
+  43282: (ww, dw, xw) => {
+    xw.d(dw, {
+      c: () => Kw,
+      e: () => vw,
+      h: () => ow
     });
-    var pK = iK(2279);
-    const aK = 32768;
+    var sw = xw(2399);
+    const Kw = 32768;
 
-    function AK(KK) {
-      return (new TextEncoder).encode(KK).byteLength
+    function ow(ww) {
+      return (new TextEncoder).encode(ww).byteLength
     }
-    const XK = new class {
+    const vw = new class {
       constructor() {
         this.inFlightBytes = 0, this.inFlightLabels = new Map
       }
-      async fetch(KK, wK, iK, aK, AK) {
-        if (this.inFlightBytes + iK > 49152) return await fetch(KK, wK);
-        this.inFlightBytes += iK, this.countLabel(aK, 1), null === AK || void 0 === AK || AK(!0);
-        const XK = () => {
-          this.inFlightBytes -= iK, this.countLabel(aK, -1)
+      async fetch(ww, dw, xw, Kw, ow) {
+        if (this.inFlightBytes + xw > 49152) return await fetch(ww, dw);
+        this.inFlightBytes += xw, this.countLabel(Kw, 1), null === ow || void 0 === ow || ow(!0);
+        const vw = () => {
+          this.inFlightBytes -= xw, this.countLabel(Kw, -1)
         };
-        let VK;
+        let Ow;
         try {
-          VK = await fetch(KK, {
-            ...wK,
+          Ow = await fetch(ww, {
+            ...dw,
             keepalive: !0
           })
-        } catch (QK) {
-          var rK;
-          if (XK(), null !== (rK = wK.signal) && void 0 !== rK && rK.aborted || (0, pK.e)()) throw QK;
-          return console.info("Session replay keepalive request failed; retrying without keepalive.", QK), null === AK || void 0 === AK || AK(!1), await fetch(KK, wK)
+        } catch (Sw) {
+          var Ww;
+          if (vw(), null !== (Ww = dw.signal) && void 0 !== Ww && Ww.aborted || (0, sw.d)()) throw Sw;
+          return console.info("Session replay keepalive request failed; retrying without keepalive.", Sw), null === ow || void 0 === ow || ow(!1), await fetch(ww, dw)
         }
-        return XK(), VK
+        return vw(), Ow
       }
-      isInFlight(KK) {
-        var wK;
-        return (null !== (wK = this.inFlightLabels.get(KK)) && void 0 !== wK ? wK : 0) > 0
+      isInFlight(ww) {
+        var dw;
+        return (null !== (dw = this.inFlightLabels.get(ww)) && void 0 !== dw ? dw : 0) > 0
       }
-      sendBeacon(KK, wK) {
-        const iK = AK(wK);
-        return !(this.inFlightBytes + iK > 57344) && this.beaconSent(navigator.sendBeacon(KK, new Blob([wK], {
+      sendBeacon(ww, dw) {
+        const xw = ow(dw);
+        return !(this.inFlightBytes + xw > 57344) && this.beaconSent(navigator.sendBeacon(ww, new Blob([dw], {
           type: "text/plain"
-        })), iK)
+        })), xw)
       }
-      sendUploadBeacon(KK, wK, iK) {
-        return !(this.inFlightBytes + iK > 40960) && this.beaconSent(navigator.sendBeacon(KK, wK), iK)
+      sendUploadBeacon(ww, dw, xw) {
+        return !(this.inFlightBytes + xw > 40960) && this.beaconSent(navigator.sendBeacon(ww, dw), xw)
       }
-      countLabel(KK, wK) {
-        var iK;
-        void 0 !== KK && this.inFlightLabels.set(KK, (null !== (iK = this.inFlightLabels.get(KK)) && void 0 !== iK ? iK : 0) + wK)
+      countLabel(ww, dw) {
+        var xw;
+        void 0 !== ww && this.inFlightLabels.set(ww, (null !== (xw = this.inFlightLabels.get(ww)) && void 0 !== xw ? xw : 0) + dw)
       }
-      beaconSent(KK, wK) {
-        return KK && (this.inFlightBytes += wK, setTimeout((() => {
-          this.inFlightBytes -= wK
-        }), 1e4)), KK
+      beaconSent(ww, dw) {
+        return ww && (this.inFlightBytes += dw, setTimeout((() => {
+          this.inFlightBytes -= dw
+        }), 1e4)), ww
       }
     }
   },
-  43234: (KK, wK, iK) => {
-    iK.d(wK, {
-      b: () => XK
+  43291: (ww, dw, xw) => {
+    xw.d(dw, {
+      d: () => vw
     });
-    var pK = iK(43229),
-      aK = iK(1517);
-    const AK = 6e4;
-    async function XK(KK, wK) {
-      const iK = JSON.stringify(wK);
+    var sw = xw(43282),
+      Kw = xw(1600);
+    const ow = 6e4;
+    async function vw(ww, dw) {
+      const xw = JSON.stringify(dw);
       try {
-        const wK = await pK.e.fetch(KK, {
+        const dw = await sw.e.fetch(ww, {
           method: "POST",
           headers: {
             "Content-Type": "text/plain"
           },
-          body: iK,
-          signal: (0, aK.v)(AK)
-        }, (0, pK.h)(iK));
-        return await async function(KK) {
-          if (!KK.ok) return 413 === KK.status ? "refused" : "retryLater";
-          const wK = await KK.json();
-          return "rejected" in wK ? (console.warn(`Session replay manifest refused: ${wK.reason}`), wK.retryable ? "retryLater" : "refused") : "uploaded"
-        }(wK)
-      } catch (XK) {
-        return console.warn("Session replay manifest upload failed.", XK), "retryLater"
+          body: xw,
+          signal: (0, Kw.q)(ow)
+        }, (0, sw.h)(xw));
+        return await async function(ww) {
+          if (!ww.ok) return 413 === ww.status ? "refused" : "retryLater";
+          const dw = await ww.json();
+          return "rejected" in dw ? (console.warn(`Session replay manifest refused: ${dw.reason}`), dw.retryable ? "retryLater" : "refused") : "uploaded"
+        }(dw)
+      } catch (vw) {
+        return console.warn("Session replay manifest upload failed.", vw), "retryLater"
       }
     }
   },
-  43242: (KK, wK, iK) => {
-    iK.d(wK, {
-      c: () => VK,
-      e: () => rK
+  43298: (ww, dw, xw) => {
+    xw.d(dw, {
+      b: () => Ow,
+      f: () => Ww
     });
-    var pK = iK(43229);
-    const aK = 16384,
-      AK = 100,
-      XK = (0, pK.h)(',"domSegments":[]');
+    var sw = xw(43282);
+    const Kw = 16384,
+      ow = 100,
+      vw = (0, sw.h)(',"domSegments":[]');
 
-    function VK(KK, wK) {
-      let iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : aK;
+    function Ow(ww, dw) {
+      let xw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Kw;
       const {
-        domSegments: VK,
-        ...rK
-      } = KK.manifest, QK = () => ({
-        ...KK,
+        domSegments: Ow,
+        ...Ww
+      } = ww.manifest, Sw = () => ({
+        ...ww,
         manifest: {
-          ...rK,
+          ...Ww,
           videoSegments: [],
           telemetrySegments: [],
           games: []
         },
         creatorGrants: []
-      }), WK = (0, pK.h)(JSON.stringify(QK())), UK = [];
-      let vK = {
-          request: QK(),
+      }), Cw = (0, sw.h)(JSON.stringify(Sw())), Hw = [];
+      let bw = {
+          request: Sw(),
           items: []
         },
-        sK = WK;
-      const jK = (KK, wK) => {
-          var iK;
-          return "domSegments" === wK ? null !== (iK = KK.manifest.domSegments) && void 0 !== iK ? iK : [] : "creatorGrants" === wK ? KK.creatorGrants : KK.manifest[wK]
+        mw = Cw;
+      const Dw = (ww, dw) => {
+          var xw;
+          return "domSegments" === dw ? null !== (xw = ww.manifest.domSegments) && void 0 !== xw ? xw : [] : "creatorGrants" === dw ? ww.creatorGrants : ww.manifest[dw]
         },
-        tK = (KK, wK, iK) => iK + (KK.length > 0 ? 1 : "domSegments" === wK.list ? XK : 0);
-      for (const aK of wK) {
-        const KK = (0, pK.h)(JSON.stringify(aK.value));
-        let wK = jK(vK.request, aK.list);
-        vK.items.length > 0 && (sK + tK(wK, aK, KK) > iK || wK.length >= AK) && (UK.push(vK), vK = {
-          request: QK(),
+        Yw = (ww, dw, xw) => xw + (ww.length > 0 ? 1 : "domSegments" === dw.list ? vw : 0);
+      for (const Kw of dw) {
+        const ww = (0, sw.h)(JSON.stringify(Kw.value));
+        let dw = Dw(bw.request, Kw.list);
+        bw.items.length > 0 && (mw + Yw(dw, Kw, ww) > xw || dw.length >= ow) && (Hw.push(bw), bw = {
+          request: Sw(),
           items: []
-        }, sK = WK, wK = jK(vK.request, aK.list)), sK += tK(wK, aK, KK), "domSegments" === aK.list && (vK.request.manifest.domSegments = wK), wK.push(aK.value), vK.items.push(aK)
+        }, mw = Cw, dw = Dw(bw.request, Kw.list)), mw += Yw(dw, Kw, ww), "domSegments" === Kw.list && (bw.request.manifest.domSegments = dw), dw.push(Kw.value), bw.items.push(Kw)
       }
-      return UK.push(vK), UK
+      return Hw.push(bw), Hw
     }
 
-    function rK(KK) {
-      let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : aK;
-      return VK(KK, function(KK) {
-        var wK;
-        return [...KK.creatorGrants.map((KK => ({
+    function Ww(ww) {
+      let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Kw;
+      return Ow(ww, function(ww) {
+        var dw;
+        return [...ww.creatorGrants.map((ww => ({
           list: "creatorGrants",
-          value: KK
-        }))), ...KK.manifest.games.map((KK => ({
+          value: ww
+        }))), ...ww.manifest.games.map((ww => ({
           list: "games",
-          value: KK
-        }))), ...KK.manifest.videoSegments.map((KK => ({
+          value: ww
+        }))), ...ww.manifest.videoSegments.map((ww => ({
           list: "videoSegments",
-          value: KK
-        }))), ...KK.manifest.telemetrySegments.map((KK => ({
+          value: ww
+        }))), ...ww.manifest.telemetrySegments.map((ww => ({
           list: "telemetrySegments",
-          value: KK
-        }))), ...(null !== (wK = KK.manifest.domSegments) && void 0 !== wK ? wK : []).map((KK => ({
+          value: ww
+        }))), ...(null !== (dw = ww.manifest.domSegments) && void 0 !== dw ? dw : []).map((ww => ({
           list: "domSegments",
-          value: KK
+          value: ww
         })))]
-      }(KK), wK).map((KK => {
+      }(ww), dw).map((ww => {
         let {
-          request: wK
-        } = KK;
-        return wK
+          request: dw
+        } = ww;
+        return dw
       }))
     }
   },
-  43253: (KK, wK, iK) => {
-    iK.d(wK, {
-      c: () => pK
+  43306: (ww, dw, xw) => {
+    xw.d(dw, {
+      d: () => sw
     });
-    class pK extends Error {
-      constructor(KK, wK) {
-        let iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        super(KK), this.status = wK, this.storageCode = iK
+    class sw extends Error {
+      constructor(ww, dw) {
+        let xw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        super(ww), this.status = dw, this.storageCode = xw
       }
     }
   },
-  43224: (KK, wK, iK) => {
-    iK.d(wK, {
-      b: () => aK,
-      c: () => AK,
-      f: () => XK,
-      j: () => VK,
-      k: () => pK
+  43279: (ww, dw, xw) => {
+    xw.d(dw, {
+      d: () => Kw,
+      f: () => ow,
+      i: () => vw,
+      l: () => Ow,
+      n: () => sw
     });
-    const pK = "/index/replay/timeline",
-      aK = 102400,
-      AK = 100,
-      XK = 64,
-      VK = 32768
+    const sw = "/index/replay/timeline",
+      Kw = 102400,
+      ow = 100,
+      vw = 64,
+      Ow = 32768
   },
-  43219: (KK, wK, iK) => {
-    iK.d(wK, {
-      d: () => VK,
-      h: () => rK,
-      j: () => aK,
-      m: () => AK,
-      p: () => pK,
-      r: () => XK
+  43270: (ww, dw, xw) => {
+    xw.d(dw, {
+      c: () => Ow,
+      g: () => Ww,
+      j: () => Kw,
+      n: () => ow,
+      p: () => sw,
+      q: () => vw
     });
-    const pK = "/index/replay/segment-upload-url",
-      aK = "/index/replay/manifest";
-    const AK = 65536;
+    const sw = "/index/replay/segment-upload-url",
+      Kw = "/index/replay/manifest";
+    const ow = 65536;
 
-    function XK(KK) {
+    function vw(ww) {
       return {
-        count: Math.ceil(KK.segmentDurationMs / KK.partDurationMs) + 1,
-        maxBytes: Math.ceil(1.5 * KK.bitrate / 8 * (KK.partDurationMs / 1e3)) + 32768
+        count: Math.ceil(ww.segmentDurationMs / ww.partDurationMs) + 1,
+        maxBytes: Math.ceil(1.5 * ww.bitrate / 8 * (ww.partDurationMs / 1e3)) + 32768
       }
     }
-    const VK = 24576,
-      rK = (Math.ceil(VK / 3), 432e5)
+    const Ow = 24576,
+      Ww = (Math.ceil(Ow / 3), 432e5)
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

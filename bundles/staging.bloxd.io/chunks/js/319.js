@@ -1,93 +1,93 @@
 export const id = 319;
 export const ids = [319];
 export const modules = {
-  42525: (KK, wK, iK) => {
-    iK.d(wK, {
-      c: () => WK,
-      f: () => vK,
-      i: () => UK
+  42614: (ww, dw, xw) => {
+    xw.d(dw, {
+      c: () => Cw,
+      e: () => bw,
+      h: () => Hw
     });
-    var pK = iK(5213);
+    var sw = xw(5185);
 
-    function aK(KK) {
-      return Number.isInteger(KK) && KK > 0 && KK <= pK.l
+    function Kw(ww) {
+      return Number.isInteger(ww) && ww > 0 && ww <= sw.x
     }
 
-    function AK(KK, wK, iK, AK) {
-      const rK = (0, pK.eb)(wK);
-      return void 0 === wK.reward || AK && aK(wK.reward) || rK.push(`reward must be an integer 1-${pK.l}, in a set with a reward`), (0, pK.bb)(KK) || rK.push(`id must match ${pK.f} and not be a prototype key`), wK.progress && (Object.hasOwn(iK, wK.progress.counter) || rK.push(`progress counter "${wK.progress.counter}" is not declared`), (0, pK.cb)(wK.progress.target, pK.x) || rK.push(`progress target must be an integer ${pK.x}-${pK.k}`)), void 0 === wK.xp || Number.isInteger(wK.xp) && wK.xp > 0 && wK.xp <= pK.q || rK.push(`xp must be an integer 1-${pK.q}`), void 0 === wK.category || pK.b.includes(wK.category) || rK.push(`category must be one of ${pK.b.join(", ")}`), void 0 !== wK.addedAt && Number.isNaN(Date.parse(wK.addedAt)) && rK.push("addedAt must be an ISO date"), VK(wK.retiresAt) || rK.push(XK), rK.map((wK => `${KK}: ${wK}`))
+    function ow(ww, dw, xw, ow) {
+      const Ww = (0, sw.Jb)(dw);
+      return void 0 === dw.reward || ow && Kw(dw.reward) || Ww.push(`reward must be an integer 1-${sw.x}, in a set with a reward`), (0, sw.Cb)(ww) || Ww.push(`id must match ${sw.h} and not be a prototype key`), dw.progress && (Object.hasOwn(xw, dw.progress.counter) || Ww.push(`progress counter "${dw.progress.counter}" is not declared`), (0, sw.Gb)(dw.progress.target, sw.O) || Ww.push(`progress target must be an integer ${sw.O}-${sw.t}`)), void 0 === dw.xp || Number.isInteger(dw.xp) && dw.xp > 0 && dw.xp <= sw.F || Ww.push(`xp must be an integer 1-${sw.F}`), void 0 === dw.category || sw.c.includes(dw.category) || Ww.push(`category must be one of ${sw.c.join(", ")}`), void 0 !== dw.addedAt && Number.isNaN(Date.parse(dw.addedAt)) && Ww.push("addedAt must be an ISO date"), Ow(dw.retiresAt) || Ww.push(vw), Ww.map((dw => `${ww}: ${dw}`))
     }
-    const XK = "retiresAt must be an ISO time with a time zone, such as 2026-12-14T16:00:00Z";
+    const vw = "retiresAt must be an ISO time with a time zone, such as 2026-12-14T16:00:00Z";
 
-    function VK(KK) {
-      return void 0 === KK || /(Z|[+-]\d\d:\d\d)$/.test(KK) && !Number.isNaN(Date.parse(KK))
+    function Ow(ww) {
+      return void 0 === ww || /(Z|[+-]\d\d:\d\d)$/.test(ww) && !Number.isNaN(Date.parse(ww))
     }
 
-    function rK(KK, wK) {
-      return void 0 === wK || void 0 !== KK.retiresAt && Date.parse(KK.retiresAt) <= Date.parse(wK) ? KK : {
-        ...KK,
-        retiresAt: wK
+    function Ww(ww, dw) {
+      return void 0 === dw || void 0 !== ww.retiresAt && Date.parse(ww.retiresAt) <= Date.parse(dw) ? ww : {
+        ...ww,
+        retiresAt: dw
       }
     }
-    const QK = function(KK) {
-        var wK, iK, QK, WK, UK;
-        const vK = null !== (wK = KK.counters) && void 0 !== wK ? wK : {},
-          sK = function(KK) {
-            const wK = [],
-              iK = KK.scope === pK.V;
-            (0, pK.bb)(KK.scope) || wK.push(`scope must match ${pK.f} and not be a prototype key`), iK !== (KK.games === pK.s) ? wK.push(`games is "${pK.s}" exactly for the ${pK.V} set`) : 0 === KK.games.length && wK.push("games must list at least one analytics id"), Number.isNaN(Date.parse(KK.launchedAt)) && wK.push("launchedAt must be an ISO date"), VK(KK.retiresAt) || wK.push(XK), void 0 === KK.killsPerVictim || Number.isInteger(KK.killsPerVictim) && KK.killsPerVictim > 0 || wK.push("killsPerVictim must be a positive integer");
+    const Sw = function(ww) {
+        var dw, xw, Sw, Cw, Hw;
+        const bw = null !== (dw = ww.counters) && void 0 !== dw ? dw : {},
+          mw = function(ww) {
+            const dw = [],
+              xw = ww.scope === sw.vb;
+            (0, sw.Cb)(ww.scope) || dw.push(`scope must match ${sw.h} and not be a prototype key`), xw !== (ww.games === sw.H) ? dw.push(`games is "${sw.H}" exactly for the ${sw.vb} set`) : 0 === ww.games.length && dw.push("games must list at least one analytics id"), Number.isNaN(Date.parse(ww.launchedAt)) && dw.push("launchedAt must be an ISO date"), Ow(ww.retiresAt) || dw.push(vw), void 0 === ww.killsPerVictim || Number.isInteger(ww.killsPerVictim) && ww.killsPerVictim > 0 || dw.push("killsPerVictim must be a positive integer");
             const {
-              seedVersion: aK = null
-            } = KK;
-            null === aK || Number.isInteger(aK) && aK > 0 || wK.push("seedVersion must be a positive integer");
-            for (const AK in KK.counters) {
-              (0, pK.bb)(AK) || wK.push(`counter ${AK} must match ${pK.f} and not be a prototype key`);
+              seedVersion: Kw = null
+            } = ww;
+            null === Kw || Number.isInteger(Kw) && Kw > 0 || dw.push("seedVersion must be a positive integer");
+            for (const ow in ww.counters) {
+              (0, sw.Cb)(ow) || dw.push(`counter ${ow} must match ${sw.h} and not be a prototype key`);
               const {
-                kind: aK = "sum",
-                mirrorsStat: XK,
-                mirrorsMatch: VK,
-                maxPerMinute: rK,
-                burstMinutes: QK,
-                counts: WK,
-                skipsCreative: UK,
-                showsMaxPerMinute: vK
-              } = KK.counters[AK];
-              UK && !iK && wK.push(`counter ${AK}: only the ${pK.V} set's counters skip creative (achievementsPlugin)`), "derived" !== aK || iK && pK.w.includes(AK) || wK.push(`counter ${AK}: only the ${pK.V} set has derived counters, named ${pK.w.join(", ")}`), void 0 === XK || !iK && "derived" !== aK && 0 !== XK.length || wK.push(`counter ${AK}: only a game set's stored counters mirror a stat`), void 0 === VK || !iK && "sum" === aK && "won" === VK === ("matchResults" === WK) || wK.push(`counter ${AK}: only a game set's "sum" counters mirror matches, and "won" exactly with counts "matchResults"`), (void 0 === rK ? iK && "sum" === aK : "sum" !== aK || !(Number.isInteger(rK) && rK > 0)) && wK.push(`counter ${AK}: the ${pK.V} set's "sum" counters, and only "sum" ones, have a positive integer maxPerMinute`), void 0 === QK || void 0 !== rK && Number.isInteger(QK) && QK >= 1 || wK.push(`counter ${AK}: only a counter with a maxPerMinute has burstMinutes, a positive integer`), vK && void 0 === rK && wK.push(`counter ${AK}: only a counter with a maxPerMinute shows it`), void 0 !== WK && "sum" !== aK && wK.push(`counter ${AK}: only a "sum" counter counts events`)
+                kind: Kw = "sum",
+                mirrorsStat: vw,
+                mirrorsMatch: Ow,
+                maxPerMinute: Ww,
+                burstMinutes: Sw,
+                counts: Cw,
+                skipsCreative: Hw,
+                showsMaxPerMinute: bw
+              } = ww.counters[ow];
+              Hw && !xw && dw.push(`counter ${ow}: only the ${sw.vb} set's counters skip creative (achievementsPlugin)`), "derived" !== Kw || xw && sw.K.includes(ow) || dw.push(`counter ${ow}: only the ${sw.vb} set has derived counters, named ${sw.K.join(", ")}`), void 0 === vw || !xw && "derived" !== Kw && 0 !== vw.length || dw.push(`counter ${ow}: only a game set's stored counters mirror a stat`), void 0 === Ow || !xw && "sum" === Kw && "won" === Ow === ("matchResults" === Cw) || dw.push(`counter ${ow}: only a game set's "sum" counters mirror matches, and "won" exactly with counts "matchResults"`), (void 0 === Ww ? xw && "sum" === Kw : "sum" !== Kw || !(Number.isInteger(Ww) && Ww > 0)) && dw.push(`counter ${ow}: the ${sw.vb} set's "sum" counters, and only "sum" ones, have a positive integer maxPerMinute`), void 0 === Sw || void 0 !== Ww && Number.isInteger(Sw) && Sw >= 1 || dw.push(`counter ${ow}: only a counter with a maxPerMinute has burstMinutes, a positive integer`), bw && void 0 === Ww && dw.push(`counter ${ow}: only a counter with a maxPerMinute shows it`), void 0 !== Cw && "sum" !== Kw && dw.push(`counter ${ow}: only a "sum" counter counts events`)
             }
-            return wK
-          }(KK),
-          jK = null !== (iK = KK.reward) && void 0 !== iK ? iK : null,
-          tK = jK && function(KK, wK) {
-            return !wK && pK.n.includes(KK.currency) && pK.e.every((wK => {
-              var iK;
-              return aK(null === (iK = KK.byDifficulty) || void 0 === iK ? void 0 : iK[wK])
+            return dw
+          }(ww),
+          Dw = null !== (xw = ww.reward) && void 0 !== xw ? xw : null,
+          Yw = Dw && function(ww, dw) {
+            return !dw && sw.B.includes(ww.currency) && sw.d.every((dw => {
+              var xw;
+              return Kw(null === (xw = ww.byDifficulty) || void 0 === xw ? void 0 : xw[dw])
             }))
-          }(jK, KK.scope === pK.V) ? jK : null;
-        null !== jK && null === tK && sK.push(`reward: only a game set pays one, in a known currency, an integer 1-${pK.l} for each difficulty`);
-        const RK = VK(KK.retiresAt) ? KK.retiresAt : void 0,
-          cK = {};
-        for (const pK in KK.achievements) {
-          const wK = AK(pK, KK.achievements[pK], vK, null !== jK);
-          0 === wK.length && (cK[pK] = rK(KK.achievements[pK], RK)), sK.push(...wK)
+          }(Dw, ww.scope === sw.vb) ? Dw : null;
+        null !== Dw && null === Yw && mw.push(`reward: only a game set pays one, in a known currency, an integer 1-${sw.x} for each difficulty`);
+        const tw = Ow(ww.retiresAt) ? ww.retiresAt : void 0,
+          Mw = {};
+        for (const sw in ww.achievements) {
+          const dw = ow(sw, ww.achievements[sw], bw, null !== Dw);
+          0 === dw.length && (Mw[sw] = Ww(ww.achievements[sw], tw)), mw.push(...dw)
         }
-        if (sK.length > 0) {
-          const wK = `Invalid achievement set "${KK.scope}":\n${sK.join("\n")}`;
-          0, console.error(wK)
+        if (mw.length > 0) {
+          const dw = `Invalid achievement set "${ww.scope}":\n${mw.join("\n")}`;
+          0, console.error(dw)
         }
         return {
-          scope: KK.scope,
-          games: KK.games,
-          earnIn: null !== (QK = KK.earnIn) && void 0 !== QK ? QK : "publicLobbies",
-          seedVersion: null !== (WK = KK.seedVersion) && void 0 !== WK ? WK : null,
-          killsPerVictim: null !== (UK = KK.killsPerVictim) && void 0 !== UK ? UK : 3,
-          reward: tK,
-          launchedAt: KK.launchedAt,
-          counters: vK,
-          achievements: cK
+          scope: ww.scope,
+          games: ww.games,
+          earnIn: null !== (Sw = ww.earnIn) && void 0 !== Sw ? Sw : "publicLobbies",
+          seedVersion: null !== (Cw = ww.seedVersion) && void 0 !== Cw ? Cw : null,
+          killsPerVictim: null !== (Hw = ww.killsPerVictim) && void 0 !== Hw ? Hw : 3,
+          reward: Yw,
+          launchedAt: ww.launchedAt,
+          counters: bw,
+          achievements: Mw
         }
       }({
-        scope: pK.V,
-        games: pK.s,
+        scope: sw.vb,
+        games: sw.H,
         launchedAt: "2026-11-12",
         seedVersion: 3,
         counters: {
@@ -685,128 +685,128 @@ export const modules = {
           }
         }
       }),
-      WK = [{
-        set: QK
+      Cw = [{
+        set: Sw
       }],
-      UK = WK.map((KK => {
+      Hw = Cw.map((ww => {
         let {
-          set: wK
-        } = KK;
-        return wK.scope
+          set: dw
+        } = ww;
+        return dw.scope
       }));
 
-    function vK(KK, wK) {
-      var iK;
-      let pK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
-      const aK = null === (iK = WK.find((wK => wK.set.scope === KK))) || void 0 === iK ? void 0 : iK.set;
-      return void 0 !== aK && Object.hasOwn("achievement" === pK ? aK.achievements : aK.counters, wK)
+    function bw(ww, dw) {
+      var xw;
+      let sw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "achievement";
+      const Kw = null === (xw = Cw.find((dw => dw.set.scope === ww))) || void 0 === xw ? void 0 : xw.set;
+      return void 0 !== Kw && Object.hasOwn("achievement" === sw ? Kw.achievements : Kw.counters, dw)
     }
   },
-  42531: (KK, wK, iK) => {
-    iK.d(wK, {
-      e: () => VK,
-      i: () => XK,
-      j: () => rK,
-      k: () => AK
+  42619: (ww, dw, xw) => {
+    xw.d(dw, {
+      e: () => Ow,
+      h: () => vw,
+      i: () => Ww,
+      k: () => ow
     });
-    var pK = iK(2095),
-      aK = iK(5213);
+    var sw = xw(2202),
+      Kw = xw(5185);
 
-    function AK(KK) {
-      return null !== function(KK) {
-        return (0, pK.g)(KK)
-      }(KK)
+    function ow(ww) {
+      return null !== function(ww) {
+        return (0, sw.i)(ww)
+      }(ww)
     }
 
-    function XK(KK, wK) {
-      return AK(wK) ? (0, aK.Q)(KK) : 0
+    function vw(ww, dw) {
+      return ow(dw) ? (0, Kw.pb)(ww) : 0
     }
 
-    function VK(KK, wK, iK) {
-      return null !== wK || XK(KK, iK) > 0
+    function Ow(ww, dw, xw) {
+      return null !== dw || vw(ww, xw) > 0
     }
 
-    function rK(KK) {
-      let wK = null;
+    function Ww(ww) {
+      let dw = null;
       for (const {
-          startsAtMs: iK,
-          endsAtMs: aK
+          startsAtMs: xw,
+          endsAtMs: Kw
         }
-        of pK.n)
-        for (const pK of [iK, aK]) pK > KK && (null === wK || pK < wK) && (wK = pK);
-      return wK
+        of sw.r)
+        for (const sw of [xw, Kw]) sw > ww && (null === dw || sw < dw) && (dw = sw);
+      return dw
     }
   },
-  42516: (KK, wK, iK) => {
-    iK.d(wK, {
-      d: () => VK,
-      e: () => rK
+  42611: (ww, dw, xw) => {
+    xw.d(dw, {
+      e: () => Ow,
+      h: () => Ww
     });
-    var pK = iK(5207),
-      aK = iK(5213),
-      AK = iK(42525),
-      XK = iK(42531);
-    class VK {
-      constructor(KK) {
-        this.sets = KK, this.globalSet = void 0, this.setByScope = new Map, this.setsByGame = new Map;
-        const wK = KK.filter((KK => KK.games === aK.s));
-        if (1 !== wK.length) throw new Error(`Expected one global achievement set, got ${wK.length}`);
-        this.globalSet = wK[0];
-        for (const iK of KK) this.add(iK);
-        for (const iK of this.setsByGame.values()) iK.sort(((KK, wK) => KK.games.length - wK.games.length))
+    var sw = xw(5183),
+      Kw = xw(5185),
+      ow = xw(42614),
+      vw = xw(42619);
+    class Ow {
+      constructor(ww) {
+        this.sets = ww, this.globalSet = void 0, this.setByScope = new Map, this.setsByGame = new Map;
+        const dw = ww.filter((ww => ww.games === Kw.H));
+        if (1 !== dw.length) throw new Error(`Expected one global achievement set, got ${dw.length}`);
+        this.globalSet = dw[0];
+        for (const xw of ww) this.add(xw);
+        for (const xw of this.setsByGame.values()) xw.sort(((ww, dw) => ww.games.length - dw.games.length))
       }
-      add(KK) {
-        if (this.setByScope.has(KK.scope) || (0, pK.i)(KK.scope)) throw new Error(`Achievement set scope ${KK.scope} is taken by another set or reads as a custom game's`);
-        if (this.setByScope.set(KK.scope, KK), KK.games !== aK.s)
-          for (const iK of KK.games) {
-            var wK;
-            const pK = null !== (wK = this.setsByGame.get(iK)) && void 0 !== wK ? wK : [];
-            pK.push(KK), this.setsByGame.set(iK, pK)
+      add(ww) {
+        if (this.setByScope.has(ww.scope) || (0, sw.g)(ww.scope)) throw new Error(`Achievement set scope ${ww.scope} is taken by another set or reads as a custom game's`);
+        if (this.setByScope.set(ww.scope, ww), ww.games !== Kw.H)
+          for (const xw of ww.games) {
+            var dw;
+            const sw = null !== (dw = this.setsByGame.get(xw)) && void 0 !== dw ? dw : [];
+            sw.push(ww), this.setsByGame.set(xw, sw)
           }
       }
-      getAchievementSet(KK) {
-        var wK;
-        return null !== (wK = this.setByScope.get(KK)) && void 0 !== wK ? wK : null
+      getAchievementSet(ww) {
+        var dw;
+        return null !== (dw = this.setByScope.get(ww)) && void 0 !== dw ? dw : null
       }
-      getAchievementSetsForGame(KK) {
-        var wK;
-        return null !== (wK = this.setsByGame.get(KK)) && void 0 !== wK ? wK : []
+      getAchievementSetsForGame(ww) {
+        var dw;
+        return null !== (dw = this.setsByGame.get(ww)) && void 0 !== dw ? dw : []
       }
-      getModeKey(KK) {
-        var wK, iK;
-        return null !== (wK = null === (iK = this.getAchievementSetsForGame(KK)[0]) || void 0 === iK ? void 0 : iK.scope) && void 0 !== wK ? wK : KK
+      getModeKey(ww) {
+        var dw, xw;
+        return null !== (dw = null === (xw = this.getAchievementSetsForGame(ww)[0]) || void 0 === xw ? void 0 : xw.scope) && void 0 !== dw ? dw : ww
       }
-      getDefinition(KK) {
-        const wK = (0, pK.j)(KK),
-          iK = wK && this.getAchievementSet(wK.scope);
-        return iK && Object.hasOwn(iK.achievements, wK.name) ? iK.achievements[wK.name] : null
+      getDefinition(ww) {
+        const dw = (0, sw.k)(ww),
+          xw = dw && this.getAchievementSet(dw.scope);
+        return xw && Object.hasOwn(xw.achievements, dw.name) ? xw.achievements[dw.name] : null
       }
-      getReward(KK) {
-        const wK = (0, pK.j)(KK),
-          iK = wK && this.getAchievementSet(wK.scope);
-        return iK ? (0, aK.N)(iK, wK.name) : null
+      getReward(ww) {
+        const dw = (0, sw.k)(ww),
+          xw = dw && this.getAchievementSet(dw.scope);
+        return xw ? (0, Kw.ib)(xw, dw.name) : null
       }
-      givesClaimAt(KK, wK) {
-        const iK = this.getDefinition(KK);
-        return null !== iK && (0, XK.e)(iK, this.getReward(KK), wK)
+      givesClaimAt(ww, dw) {
+        const xw = this.getDefinition(ww);
+        return null !== xw && (0, vw.e)(xw, this.getReward(ww), dw)
       }
-      isClaimableIn(KK, wK) {
-        var iK;
-        if (null === this.getReward(KK)) return !0;
-        const aK = null === (iK = (0, pK.j)(KK)) || void 0 === iK ? void 0 : iK.scope;
-        return void 0 !== aK && wK.includes(aK)
+      isClaimableIn(ww, dw) {
+        var xw;
+        if (null === this.getReward(ww)) return !0;
+        const Kw = null === (xw = (0, sw.k)(ww)) || void 0 === xw ? void 0 : xw.scope;
+        return void 0 !== Kw && dw.includes(Kw)
       }
-      getKnownKeys(KK) {
-        return KK.filter((KK => null !== this.getDefinition(KK)))
+      getKnownKeys(ww) {
+        return ww.filter((ww => null !== this.getDefinition(ww)))
       }
     }
-    const rK = new VK(AK.c.map((KK => {
+    const Ww = new Ow(ow.c.map((ww => {
       let {
-        set: wK
-      } = KK;
-      return wK
-    })).sort(((KK, wK) => Number(wK.games === aK.s) - Number(KK.games === aK.s) || (KK.scope < wK.scope ? -1 : KK.scope > wK.scope ? 1 : 0))))
+        set: dw
+      } = ww;
+      return dw
+    })).sort(((ww, dw) => Number(dw.games === Kw.H) - Number(ww.games === Kw.H) || (ww.scope < dw.scope ? -1 : ww.scope > dw.scope ? 1 : 0))))
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

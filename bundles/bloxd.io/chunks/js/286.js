@@ -1,14 +1,14 @@
 export const id = 286;
 export const ids = [286];
 export const modules = {
-  39616: (KK, wK, iK) => {
-    iK.r(wK), iK.d(wK, {
-      coreDevTools: () => aK,
-      devTools: () => AK
+  39709: (ww, dw, xw) => {
+    xw.r(dw), xw.d(dw, {
+      coreDevTools: () => Kw,
+      devTools: () => ow
     });
-    var pK = iK(1616);
-    const aK = {
-      tools: iK(39623).e,
+    var sw = xw(1693);
+    const Kw = {
+      tools: xw(39716).e,
       downloadScene: async () => {
         throw new Error("This client can't download the scene")
       },
@@ -22,33 +22,33 @@ export const modules = {
         throw new Error("No game is drawing yet")
       }
     };
-    const AK = new class {
+    const ow = new class {
       constructor() {
-        this.host = aK
+        this.host = Kw
       }
-      setHost(KK) {
-        this.host = null !== KK && void 0 !== KK ? KK : aK
+      setHost(ww) {
+        this.host = null !== ww && void 0 !== ww ? ww : Kw
       }
-      supports(KK) {
-        return this.host.tools.has(KK)
+      supports(ww) {
+        return this.host.tools.has(ww)
       }
-      downloadScene(KK, wK) {
-        return this.host.downloadScene(KK, wK)
+      downloadScene(ww, dw) {
+        return this.host.downloadScene(ww, dw)
       }
-      setAmbientLightIntensity(KK) {
-        return this.host.setAmbientLightIntensity(KK)
+      setAmbientLightIntensity(ww) {
+        return this.host.setAmbientLightIntensity(ww)
       }
-      capturePhoto(KK, wK, iK) {
-        return this.host.capturePhoto(KK, wK, iK)
+      capturePhoto(ww, dw, xw) {
+        return this.host.capturePhoto(ww, dw, xw)
       }
       snapshotNextFrame() {
         return this.host.snapshotNextFrame()
       }
     };
-    (0, pK.ib)((() => {
-      AK.setHost(aK)
+    (0, sw.rb)((() => {
+      ow.setHost(Kw)
     }))
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

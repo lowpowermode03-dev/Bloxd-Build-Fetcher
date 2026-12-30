@@ -1,17 +1,17 @@
 # WASM module: `bloxd_wasm_anim_bg`
 
-> environment **staging.bloxd.io** · build `49qi7v.a32b8f7a` · analyzed 2026-12-30T13:01:59+09:00
-> source: https://staging.bloxd.io/static/media/bloxd_wasm_anim_bg.6a672f4d430f23527ffe.wasm
-> 429,398 bytes (419.3 KB) · sha256 `d9bed1555249882c…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
+> environment **staging.bloxd.io** · build `damc28.c01b215b` · analyzed 2026-12-30T17:35:36+09:00
+> source: https://staging.bloxd.io/static/media/bloxd_wasm_anim_bg.8d58166840ef1d5d6bd5.wasm
+> 429,190 bytes (419.1 KB) · sha256 `cc2e1832287c3b72…` · parser: `scripts/wasm_inspect.py` (clean-room W3C binary format)
 
 ## Changes since the previous archived build
 
-- size 429,190 → 429,398 bytes (+208)
-- data bytes 171,046 → 171,254
-- name-section module id `c9361ee3782d07ed.821` → `79a24f71c81683fe.821` (numeric version suffix unchanged — same module version, re-randomized prefix)
+- size 429,398 → 429,190 bytes (-208)
+- data bytes 171,254 → 171,046
+- name-section module id `79a24f71c81683fe.821` → `2179df6eb6ff76ba.821` (numeric version suffix unchanged — same module version, re-randomized prefix)
 - export identifiers rotated by the obfuscator: 1/10 names kept (identifier names are randomly assigned per build; compare signatures instead)
-- new embedded strings: `cannot modify the panic hook from a panicking threadMW`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`
-- removed embedded strings: `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/allo`; `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/allo`; `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core`; `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core`; `assertion failed: psize <= size + max_overhead`; `cannot modify the panic hook from a panicking thread`
+- new embedded strings: `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/allo`; `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/allo`; `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core`; `/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core`; `assertion failed: psize <= size + max_overhead`; `cannot modify the panic hook from a panicking thread`
+- removed embedded strings: `cannot modify the panic hook from a panicking threadMW`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`; `h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rus`
 
 ## Overview
 
@@ -22,10 +22,10 @@
 | Code bytes (function bodies) | 256,664 (250.6 KB) |
 | Total local variables | 1,816 |
 | Instructions (scanable bodies) | 122,044 |
-| Data segments / bytes | 23 / 171,254 |
+| Data segments / bytes | 23 / 171,046 |
 | Element segments / entries | 1 / 60 |
 | Memories / tables / globals | 1 / 1 / 3 |
-| name-section module id | `79a24f71c81683fe.821` |
+| name-section module id | `2179df6eb6ff76ba.821` |
 | Sections | 12 |
 
 ## Sections
@@ -42,7 +42,7 @@
 | 9 | element | 119 | 1 |
 | 12 | datacount | 1 | — |
 | 10 | code | 257,092 | 258 |
-| 11 | data | 171,451 | 23 |
+| 11 | data | 171,243 | 23 |
 | 0 | custom:name | 28 | — |
 
 ## Types
@@ -55,11 +55,11 @@
 
 | # | module.name | kind | type |
 |---:|---|---|---|
-| 0 | `cRHC.htOd` | func | `(i32 i32) -> ()` |
-| 1 | `cRHC.xEDW` | func | `(i32) -> ()` |
-| 2 | `cRHC.ZUlM` | func | `(i32 i32) -> ()` |
-| 3 | `cRHC.pnjM` | func | `(i32 i32) -> (i32)` |
-| 4 | `cRHC.PYcr` | func | `(i32 i32) -> ()` |
+| 0 | `UpE3.YOIG` | func | `(i32 i32) -> ()` |
+| 1 | `UpE3.X96I` | func | `(i32) -> ()` |
+| 2 | `UpE3.fh0H` | func | `(i32 i32) -> ()` |
+| 3 | `UpE3.jwXh` | func | `(i32 i32) -> (i32)` |
+| 4 | `UpE3.tyLo` | func | `(i32 i32) -> ()` |
 
 ## Exports
 
@@ -67,16 +67,16 @@
 
 | name | kind | index | type |
 |---|---|---:|---|
-| `RpEm` | func | 237 | `(i32 i32 i32) -> ()` |
-| `gXxq` | func | 261 | `() -> ()` |
-| `XKqw` | func | 261 | `() -> ()` |
-| `qOYz` | func | 213 | `(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32 i32 i32)` |
-| `nvok` | global | 2 | `` |
-| `rqtj` | global | 1 | `` |
-| `hgKY` | func | 222 | `(i32 i32) -> (i32)` |
-| `lMBi` | func | 223 | `(i32 i32 i32 i32) -> (i32)` |
+| `SskD` | func | 222 | `(i32 i32) -> (i32)` |
+| `qf0c` | func | 213 | `(i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32 i32) -> (i32 i32 i32 i32)` |
+| `AtZf` | global | 2 | `` |
+| `GKzp` | func | 237 | `(i32 i32 i32) -> ()` |
+| `qFA1` | func | 261 | `() -> ()` |
+| `ZXKS` | func | 223 | `(i32 i32 i32 i32) -> (i32)` |
 | `memory` | memory | 0 | `` |
-| `zNFp` | func | 228 | `(i32 i32 i32) -> (i32 i32)` |
+| `RNNf` | global | 1 | `` |
+| `rDEX` | func | 228 | `(i32 i32 i32) -> (i32 i32)` |
+| `GY6x` | func | 261 | `() -> ()` |
 
 > Note: export identifiers in Bloxd wasm builds are randomly re-assigned each build; use signatures and counts for comparisons.
 
@@ -84,7 +84,7 @@
 
 - memory 0: min 19 pages · max ∞ · shared=False
 - table 0: funcref · min 61 · max 61
-- globals: 3 (1 mutable); sample: `i32` = i32.const 1048576, `i32` = i32.const 1220296, `i32` = i32.const 1220780
+- globals: 3 (1 mutable); sample: `i32` = i32.const 1048576, `i32` = i32.const 1220088, `i32` = i32.const 1220572
 
 ## Functions
 
@@ -150,21 +150,21 @@ Largest functions:
 multiple statements are not supportedput a ?: inside the true branch of another ?: in parenthesesarrays are not supportedmaterial references are not supportedtexture references are not supportedgeomet
 target must be the name of a mob or vehicleBad Unicode escapeJSON nested too deeplyExpected ',' or ']' after array elementUnexpected end of JSON inputtruefalsenullUnexpected tokenNo number after minus
 called `Option::unwrap()` on a `None` value0001020304050607080910111213141516171819202122232425262728293031323334353637383940414243444546474849505152535455565758596061626364656667686970717273747576777
-not an animation file: name it <name>.animation.json or <name>.binding.jsonhas no target: set "target" to the mob or vehicle it animates
+not an animation file: name it <name>.animation.json or <name>.binding.jsonhas no target: set "target" to the mob or vehicle it animates=V
 "spin": { "from": "groundSpeed", "gate": "occupied", "scale": 0.2, "min": 0, "max": 2, "rise": 2.5, "fall": 1.2 },
 { "name": "bit", "clip": "drill_spin", "rate": "spin", "bones": ["Drill", "Drill2", "Drill3", "Drill4"] },
-h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/index.rs
-h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/str/pattern.rs
-h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/slice/mod.rs
-h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/alloc/src/string.rs
 groundSpeedforwardSpeedintentSpeedverticalSpeedturnRateoccupiedonGroundinFluidcrouchingaiminghitAngle
-h/.rustup/toolchains/1.99.0-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/alloc/src/str.rs
 Expected ',' or '}' after property valueExpected ':' after property nameExpected property name
 /rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/std/src/sys/sync/rwlock/no_threads.rs
 override_previous_animation must be true or false"bones" is not an objectis not an object
 W: the game plays this action, so its clip must end (not loop or hold on its last frame)
 a formatting trait implementation returned an error when the underlying stream did not
 "armsFree": { "from": "aiming", "scale": -1, "offset": 1, "rise": 15, "fall": 0 }
+/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core/src/slice/memchr.rs
+/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/alloc/src/raw_vec/mod.rs
+/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core/src/slice/index.rs
+/rustc/b940084d7eb6a299eb4bfeb8e34901bc051e7ac4/library/core/src/str/pattern.rs
+Unterminated stringBad escaped characterBad control character in string literal
 ```
 
 ## Opcode histogram (aggregated)

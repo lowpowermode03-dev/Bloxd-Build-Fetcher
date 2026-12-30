@@ -1,22 +1,22 @@
 export const id = 11;
 export const ids = [11];
 export const modules = {
-  66196: (KK, wK, iK) => {
-    iK.r(wK), iK.d(wK, {
-      default: () => pK
+  65766: (ww, dw, xw) => {
+    xw.r(dw), xw.d(dw, {
+      default: () => sw
     });
-    const pK = function(KK, wK, iK) {
-      let pK;
+    const sw = function(ww, dw, xw) {
+      let sw;
       return {
-        onCreate: KK => {
-          pK = KK
+        onCreate: ww => {
+          sw = ww
         },
-        onPlayerAltAction: (KK, wK, iK, aK, AK, XK) => {
-          XK && "Mesh" === pK.getEntityType(XK) && ("Permanent Upgrades" === pK.getEntityName(XK) ? pK.openShop(KK, !1, "Upgrades") : "Items" === pK.getEntityName(XK) ? pK.openShop(KK, !1, "Items") : "Prestige" === pK.getEntityName(XK) && pK.openShop(KK, !1, "Prestige"))
+        onPlayerAltAction: (ww, dw, xw, Kw, ow, vw) => {
+          vw && "Mesh" === sw.getEntityType(vw) && ("Permanent Upgrades" === sw.getEntityName(vw) ? sw.openShop(ww, !1, "Upgrades") : "Items" === sw.getEntityName(vw) ? sw.openShop(ww, !1, "Items") : "Prestige" === sw.getEntityName(vw) && sw.openShop(ww, !1, "Prestige"))
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

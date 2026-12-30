@@ -1,585 +1,585 @@
-/*! For license information please see 49qi7v.302.050ab0e0.chunk.js.LICENSE.txt */
+/*! For license information please see damc28.302.37d79fe6.chunk.js.LICENSE.txt */
 export const id = 302;
 export const ids = [302];
 export const modules = {
-  43191: (KK, wK, iK) => {
-    function pK() {
+  43239: (ww, dw, xw) => {
+    function sw() {
       return "object" === typeof process && "object" === typeof process.versions && "undefined" !== typeof process.versions.node
     }
 
-    function aK(KK) {
-      return KK instanceof Uint8Array && (!pK() || !Buffer.isBuffer(KK))
+    function Kw(ww) {
+      return ww instanceof Uint8Array && (!sw() || !Buffer.isBuffer(ww))
     }
 
-    function AK(KK) {
-      return KK instanceof ArrayBuffer
+    function ow(ww) {
+      return ww instanceof ArrayBuffer
     }
 
-    function XK(KK) {
-      return !!pK() && Buffer.isBuffer(KK)
+    function vw(ww) {
+      return !!sw() && Buffer.isBuffer(ww)
     }
-    var VK = iK(43195).d,
-      rK = iK(43199).b,
-      QK = "Argument compressed must be type of ArrayBuffer, Buffer, or Uint8Array";
-    wK.e = function(KK) {
-      if (!aK(KK) && !AK(KK) && !XK(KK)) throw new TypeError(QK);
-      var wK = !1,
-        iK = !1;
-      aK(KK) ? wK = !0 : AK(KK) && (iK = !0, KK = new Uint8Array(KK));
-      var pK, VK, WK, UK = new rK(KK),
-        vK = UK.maxCompressedLength();
-      if (wK ? (pK = new Uint8Array(vK), WK = UK.compressToBuffer(pK)) : iK ? (pK = new ArrayBuffer(vK), VK = new Uint8Array(pK), WK = UK.compressToBuffer(VK)) : (pK = Buffer.alloc(vK), WK = UK.compressToBuffer(pK)), !pK.slice) {
-        var sK = new Uint8Array(Array.prototype.slice.call(pK, 0, WK));
-        if (wK) return sK;
-        if (iK) return sK.buffer;
+    var Ow = xw(43241).c,
+      Ww = xw(43246).b,
+      Sw = "Argument compressed must be type of ArrayBuffer, Buffer, or Uint8Array";
+    dw.d = function(ww) {
+      if (!Kw(ww) && !ow(ww) && !vw(ww)) throw new TypeError(Sw);
+      var dw = !1,
+        xw = !1;
+      Kw(ww) ? dw = !0 : ow(ww) && (xw = !0, ww = new Uint8Array(ww));
+      var sw, Ow, Cw, Hw = new Ww(ww),
+        bw = Hw.maxCompressedLength();
+      if (dw ? (sw = new Uint8Array(bw), Cw = Hw.compressToBuffer(sw)) : xw ? (sw = new ArrayBuffer(bw), Ow = new Uint8Array(sw), Cw = Hw.compressToBuffer(Ow)) : (sw = Buffer.alloc(bw), Cw = Hw.compressToBuffer(sw)), !sw.slice) {
+        var mw = new Uint8Array(Array.prototype.slice.call(sw, 0, Cw));
+        if (dw) return mw;
+        if (xw) return mw.buffer;
         throw new Error("Not implemented")
       }
-      return pK.slice(0, WK)
+      return sw.slice(0, Cw)
     }
   },
-  43199: (KK, wK) => {
-    var iK = new Array(15);
+  43246: (ww, dw) => {
+    var xw = new Array(15);
 
-    function pK(KK, wK) {
-      return 506832829 * KK >>> wK
+    function sw(ww, dw) {
+      return 506832829 * ww >>> dw
     }
 
-    function aK(KK, wK) {
-      return KK[wK] + (KK[wK + 1] << 8) + (KK[wK + 2] << 16) + (KK[wK + 3] << 24)
+    function Kw(ww, dw) {
+      return ww[dw] + (ww[dw + 1] << 8) + (ww[dw + 2] << 16) + (ww[dw + 3] << 24)
     }
 
-    function AK(KK, wK, iK) {
-      return KK[wK] === KK[iK] && KK[wK + 1] === KK[iK + 1] && KK[wK + 2] === KK[iK + 2] && KK[wK + 3] === KK[iK + 3]
+    function ow(ww, dw, xw) {
+      return ww[dw] === ww[xw] && ww[dw + 1] === ww[xw + 1] && ww[dw + 2] === ww[xw + 2] && ww[dw + 3] === ww[xw + 3]
     }
 
-    function XK(KK, wK, iK, pK, aK) {
-      return iK <= 60 ? (pK[aK] = iK - 1 << 2, aK += 1) : iK < 256 ? (pK[aK] = 240, pK[aK + 1] = iK - 1, aK += 2) : (pK[aK] = 244, pK[aK + 1] = iK - 1 & 255, pK[aK + 2] = iK - 1 >>> 8, aK += 3),
-        function(KK, wK, iK, pK, aK) {
-          var AK;
-          for (AK = 0; AK < aK; AK++) iK[pK + AK] = KK[wK + AK]
-        }(KK, wK, pK, aK, iK), aK + iK
+    function vw(ww, dw, xw, sw, Kw) {
+      return xw <= 60 ? (sw[Kw] = xw - 1 << 2, Kw += 1) : xw < 256 ? (sw[Kw] = 240, sw[Kw + 1] = xw - 1, Kw += 2) : (sw[Kw] = 244, sw[Kw + 1] = xw - 1 & 255, sw[Kw + 2] = xw - 1 >>> 8, Kw += 3),
+        function(ww, dw, xw, sw, Kw) {
+          var ow;
+          for (ow = 0; ow < Kw; ow++) xw[sw + ow] = ww[dw + ow]
+        }(ww, dw, sw, Kw, xw), Kw + xw
     }
 
-    function VK(KK, wK, iK, pK) {
-      return pK < 12 && iK < 2048 ? (KK[wK] = 1 + (pK - 4 << 2) + (iK >>> 8 << 5), KK[wK + 1] = 255 & iK, wK + 2) : (KK[wK] = 2 + (pK - 1 << 2), KK[wK + 1] = 255 & iK, KK[wK + 2] = iK >>> 8, wK + 3)
+    function Ow(ww, dw, xw, sw) {
+      return sw < 12 && xw < 2048 ? (ww[dw] = 1 + (sw - 4 << 2) + (xw >>> 8 << 5), ww[dw + 1] = 255 & xw, dw + 2) : (ww[dw] = 2 + (sw - 1 << 2), ww[dw + 1] = 255 & xw, ww[dw + 2] = xw >>> 8, dw + 3)
     }
 
-    function rK(KK, wK, iK, pK) {
-      for (; pK >= 68;) wK = VK(KK, wK, iK, 64), pK -= 64;
-      return pK > 64 && (wK = VK(KK, wK, iK, 60), pK -= 60), VK(KK, wK, iK, pK)
+    function Ww(ww, dw, xw, sw) {
+      for (; sw >= 68;) dw = Ow(ww, dw, xw, 64), sw -= 64;
+      return sw > 64 && (dw = Ow(ww, dw, xw, 60), sw -= 60), Ow(ww, dw, xw, sw)
     }
 
-    function QK(KK, wK, VK, QK, WK) {
-      for (var UK = 1; 1 << UK <= VK && UK <= 14;) UK += 1;
-      var vK = 32 - (UK -= 1);
-      "undefined" === typeof iK[UK] && (iK[UK] = new Uint16Array(1 << UK));
-      var sK, jK = iK[UK];
-      for (sK = 0; sK < jK.length; sK++) jK[sK] = 0;
-      var tK, RK, cK, PK, uK, YK, qK, gK, IK, LK, HK = wK + VK,
-        hK = wK,
-        NK = wK,
-        bK = !0;
-      if (VK >= 15)
-        for (tK = HK - 15, cK = pK(aK(KK, wK += 1), vK); bK;) {
-          YK = 32, PK = wK;
+    function Sw(ww, dw, Ow, Sw, Cw) {
+      for (var Hw = 1; 1 << Hw <= Ow && Hw <= 14;) Hw += 1;
+      var bw = 32 - (Hw -= 1);
+      "undefined" === typeof xw[Hw] && (xw[Hw] = new Uint16Array(1 << Hw));
+      var mw, Dw = xw[Hw];
+      for (mw = 0; mw < Dw.length; mw++) Dw[mw] = 0;
+      var Yw, tw, Mw, nw, Vw, Iw, Nw, Pw, yw, Ew, fw = dw + Ow,
+        Jw = dw,
+        pw = dw,
+        Tw = !0;
+      if (Ow >= 15)
+        for (Yw = fw - 15, Mw = sw(Kw(ww, dw += 1), bw); Tw;) {
+          Iw = 32, nw = dw;
           do {
-            if (RK = cK, qK = YK >>> 5, YK += 1, PK = (wK = PK) + qK, wK > tK) {
-              bK = !1;
+            if (tw = Mw, Nw = Iw >>> 5, Iw += 1, nw = (dw = nw) + Nw, dw > Yw) {
+              Tw = !1;
               break
             }
-            cK = pK(aK(KK, PK), vK), uK = hK + jK[RK], jK[RK] = wK - hK
-          } while (!AK(KK, wK, uK));
-          if (!bK) break;
-          WK = XK(KK, NK, wK - NK, QK, WK);
+            Mw = sw(Kw(ww, nw), bw), Vw = Jw + Dw[tw], Dw[tw] = dw - Jw
+          } while (!ow(ww, dw, Vw));
+          if (!Tw) break;
+          Cw = vw(ww, pw, dw - pw, Sw, Cw);
           do {
-            for (gK = wK, IK = 4; wK + IK < HK && KK[wK + IK] === KK[uK + IK];) IK += 1;
-            if (wK += IK, WK = rK(QK, WK, gK - uK, IK), NK = wK, wK >= tK) {
-              bK = !1;
+            for (Pw = dw, yw = 4; dw + yw < fw && ww[dw + yw] === ww[Vw + yw];) yw += 1;
+            if (dw += yw, Cw = Ww(Sw, Cw, Pw - Vw, yw), pw = dw, dw >= Yw) {
+              Tw = !1;
               break
             }
-            jK[pK(aK(KK, wK - 1), vK)] = wK - 1 - hK, uK = hK + jK[LK = pK(aK(KK, wK), vK)], jK[LK] = wK - hK
-          } while (AK(KK, wK, uK));
-          if (!bK) break;
-          cK = pK(aK(KK, wK += 1), vK)
+            Dw[sw(Kw(ww, dw - 1), bw)] = dw - 1 - Jw, Vw = Jw + Dw[Ew = sw(Kw(ww, dw), bw)], Dw[Ew] = dw - Jw
+          } while (ow(ww, dw, Vw));
+          if (!Tw) break;
+          Mw = sw(Kw(ww, dw += 1), bw)
         }
-      return NK < HK && (WK = XK(KK, NK, HK - NK, QK, WK)), WK
+      return pw < fw && (Cw = vw(ww, pw, fw - pw, Sw, Cw)), Cw
     }
 
-    function WK(KK) {
-      this.array = KK
+    function Cw(ww) {
+      this.array = ww
     }
-    WK.prototype.maxCompressedLength = function() {
-      var KK = this.array.length;
-      return 32 + KK + Math.floor(KK / 6)
-    }, WK.prototype.compressToBuffer = function(KK) {
-      var wK, iK = this.array,
-        pK = iK.length,
-        aK = 0,
-        AK = 0;
-      for (AK = function(KK, wK, iK) {
+    Cw.prototype.maxCompressedLength = function() {
+      var ww = this.array.length;
+      return 32 + ww + Math.floor(ww / 6)
+    }, Cw.prototype.compressToBuffer = function(ww) {
+      var dw, xw = this.array,
+        sw = xw.length,
+        Kw = 0,
+        ow = 0;
+      for (ow = function(ww, dw, xw) {
           do {
-            wK[iK] = 127 & KK, (KK >>>= 7) > 0 && (wK[iK] += 128), iK += 1
-          } while (KK > 0);
-          return iK
-        }(pK, KK, AK); aK < pK;) AK = QK(iK, aK, wK = Math.min(pK - aK, 65536), KK, AK), aK += wK;
-      return AK
-    }, wK.b = WK
+            dw[xw] = 127 & ww, (ww >>>= 7) > 0 && (dw[xw] += 128), xw += 1
+          } while (ww > 0);
+          return xw
+        }(sw, ww, ow); Kw < sw;) ow = Sw(xw, Kw, dw = Math.min(sw - Kw, 65536), ww, ow), Kw += dw;
+      return ow
+    }, dw.b = Cw
   },
-  43195: (KK, wK) => {
-    var iK = [0, 255, 65535, 16777215, 4294967295];
+  43241: (ww, dw) => {
+    var xw = [0, 255, 65535, 16777215, 4294967295];
 
-    function pK(KK, wK, iK, pK, aK) {
-      var AK;
-      for (AK = 0; AK < aK; AK++) iK[pK + AK] = KK[wK + AK]
+    function sw(ww, dw, xw, sw, Kw) {
+      var ow;
+      for (ow = 0; ow < Kw; ow++) xw[sw + ow] = ww[dw + ow]
     }
 
-    function aK(KK, wK, iK, pK) {
-      var aK;
-      for (aK = 0; aK < pK; aK++) KK[wK + aK] = KK[wK - iK + aK]
+    function Kw(ww, dw, xw, sw) {
+      var Kw;
+      for (Kw = 0; Kw < sw; Kw++) ww[dw + Kw] = ww[dw - xw + Kw]
     }
 
-    function AK(KK) {
-      this.array = KK, this.pos = 0
+    function ow(ww) {
+      this.array = ww, this.pos = 0
     }
-    AK.prototype.readUncompressedLength = function() {
-      for (var KK, wK, iK = 0, pK = 0; pK < 32 && this.pos < this.array.length;) {
-        if (KK = this.array[this.pos], this.pos += 1, (wK = 127 & KK) << pK >>> pK !== wK) return -1;
-        if (iK |= wK << pK, KK < 128) return iK;
-        pK += 7
+    ow.prototype.readUncompressedLength = function() {
+      for (var ww, dw, xw = 0, sw = 0; sw < 32 && this.pos < this.array.length;) {
+        if (ww = this.array[this.pos], this.pos += 1, (dw = 127 & ww) << sw >>> sw !== dw) return -1;
+        if (xw |= dw << sw, ww < 128) return xw;
+        sw += 7
       }
       return -1
-    }, AK.prototype.uncompressToBuffer = function(KK) {
-      for (var wK, AK, XK, VK, rK = this.array, QK = rK.length, WK = this.pos, UK = 0; WK < rK.length;)
-        if (wK = rK[WK], WK += 1, 0 === (3 & wK)) {
-          if ((AK = 1 + (wK >>> 2)) > 60) {
-            if (WK + 3 >= QK) return !1;
-            XK = AK - 60, AK = 1 + ((AK = rK[WK] + (rK[WK + 1] << 8) + (rK[WK + 2] << 16) + (rK[WK + 3] << 24)) & iK[XK]), WK += XK
+    }, ow.prototype.uncompressToBuffer = function(ww) {
+      for (var dw, ow, vw, Ow, Ww = this.array, Sw = Ww.length, Cw = this.pos, Hw = 0; Cw < Ww.length;)
+        if (dw = Ww[Cw], Cw += 1, 0 === (3 & dw)) {
+          if ((ow = 1 + (dw >>> 2)) > 60) {
+            if (Cw + 3 >= Sw) return !1;
+            vw = ow - 60, ow = 1 + ((ow = Ww[Cw] + (Ww[Cw + 1] << 8) + (Ww[Cw + 2] << 16) + (Ww[Cw + 3] << 24)) & xw[vw]), Cw += vw
           }
-          if (WK + AK > QK) return !1;
-          pK(rK, WK, KK, UK, AK), WK += AK, UK += AK
+          if (Cw + ow > Sw) return !1;
+          sw(Ww, Cw, ww, Hw, ow), Cw += ow, Hw += ow
         } else {
-          switch (3 & wK) {
+          switch (3 & dw) {
             case 1:
-              AK = 4 + (wK >>> 2 & 7), VK = rK[WK] + (wK >>> 5 << 8), WK += 1;
+              ow = 4 + (dw >>> 2 & 7), Ow = Ww[Cw] + (dw >>> 5 << 8), Cw += 1;
               break;
             case 2:
-              if (WK + 1 >= QK) return !1;
-              AK = 1 + (wK >>> 2), VK = rK[WK] + (rK[WK + 1] << 8), WK += 2;
+              if (Cw + 1 >= Sw) return !1;
+              ow = 1 + (dw >>> 2), Ow = Ww[Cw] + (Ww[Cw + 1] << 8), Cw += 2;
               break;
             case 3:
-              if (WK + 3 >= QK) return !1;
-              AK = 1 + (wK >>> 2), VK = rK[WK] + (rK[WK + 1] << 8) + (rK[WK + 2] << 16) + (rK[WK + 3] << 24), WK += 4
+              if (Cw + 3 >= Sw) return !1;
+              ow = 1 + (dw >>> 2), Ow = Ww[Cw] + (Ww[Cw + 1] << 8) + (Ww[Cw + 2] << 16) + (Ww[Cw + 3] << 24), Cw += 4
           }
-          if (0 === VK || VK > UK) return !1;
-          aK(KK, UK, VK, AK), UK += AK
+          if (0 === Ow || Ow > Hw) return !1;
+          Kw(ww, Hw, Ow, ow), Hw += ow
         } return !0
-    }, wK.d = AK
+    }, dw.c = ow
   },
-  42011: KK => {
-    KK.exports = function(KK, wK, iK, pK) {
-      var aK = self || window;
+  42081: ww => {
+    ww.exports = function(ww, dw, xw, sw) {
+      var Kw = self || window;
       try {
         try {
-          var AK;
+          var ow;
           try {
-            AK = new aK.Blob([KK])
-          } catch (QK) {
-            (AK = new(aK.BlobBuilder || aK.WebKitBlobBuilder || aK.MozBlobBuilder || aK.MSBlobBuilder)).append(KK), AK = AK.getBlob()
+            ow = new Kw.Blob([ww])
+          } catch (Sw) {
+            (ow = new(Kw.BlobBuilder || Kw.WebKitBlobBuilder || Kw.MozBlobBuilder || Kw.MSBlobBuilder)).append(ww), ow = ow.getBlob()
           }
-          var XK = aK.URL || aK.webkitURL,
-            VK = XK.createObjectURL(AK),
-            rK = new aK[wK](VK, iK);
-          return XK.revokeObjectURL(VK), rK
-        } catch (QK) {
-          return new aK[wK]("data:application/javascript,".concat(encodeURIComponent(KK)), iK)
+          var vw = Kw.URL || Kw.webkitURL,
+            Ow = vw.createObjectURL(ow),
+            Ww = new Kw[dw](Ow, xw);
+          return vw.revokeObjectURL(Ow), Ww
+        } catch (Sw) {
+          return new Kw[dw]("data:application/javascript,".concat(encodeURIComponent(ww)), xw)
         }
-      } catch (QK) {
-        if (!pK) throw Error("Inline worker is not supported");
-        return new aK[wK](pK, iK)
+      } catch (Sw) {
+        if (!sw) throw Error("Inline worker is not supported");
+        return new Kw[dw](sw, xw)
       }
     }
   },
-  43344: (KK, wK, iK) => {
-    iK.d(wK, {
-      d: () => AK,
-      g: () => aK,
-      j: () => QK,
-      k: () => sK,
-      n: () => XK,
-      p: () => jK
+  43409: (ww, dw, xw) => {
+    xw.d(dw, {
+      e: () => ow,
+      g: () => Kw,
+      j: () => Sw,
+      m: () => mw,
+      n: () => vw,
+      p: () => Dw
     });
-    var pK = iK(43351);
-    const aK = [96e3, 88200, 64e3, 48e3, 44100, 32e3, 24e3, 22050, 16e3, 12e3, 11025, 8e3, 7350],
-      AK = [-1, 1, 2, 3, 4, 5, 6, 8],
-      XK = KK => {
-        if (!KK || KK.byteLength < 2) throw new TypeError("AAC description must be at least 2 bytes long.");
-        const wK = new pK.e(KK),
-          iK = VK(wK),
+    var sw = xw(43418);
+    const Kw = [96e3, 88200, 64e3, 48e3, 44100, 32e3, 24e3, 22050, 16e3, 12e3, 11025, 8e3, 7350],
+      ow = [-1, 1, 2, 3, 4, 5, 6, 8],
+      vw = ww => {
+        if (!ww || ww.byteLength < 2) throw new TypeError("AAC description must be at least 2 bytes long.");
+        const dw = new sw.b(ww),
+          xw = Ow(dw),
           {
-            frequencyIndex: aK,
-            sampleRate: XK
-          } = rK(wK),
-          QK = wK.readBits(4);
-        let WK = null;
-        QK >= 1 && QK <= 7 && (WK = AK[QK]);
-        let UK = iK,
-          vK = !1,
-          sK = XK;
-        if (5 === iK || 29 === iK) vK = 29 === iK, sK = rK(wK).sampleRate, UK = VK(wK), 22 === UK && wK.skipBits(4);
+            frequencyIndex: Kw,
+            sampleRate: vw
+          } = Ww(dw),
+          Sw = dw.readBits(4);
+        let Cw = null;
+        Sw >= 1 && Sw <= 7 && (Cw = ow[Sw]);
+        let Hw = xw,
+          bw = !1,
+          mw = vw;
+        if (5 === xw || 29 === xw) bw = 29 === xw, mw = Ww(dw).sampleRate, Hw = Ow(dw), 22 === Hw && dw.skipBits(4);
         else
-          for (; wK.getBitsLeft() > 15;) {
-            const KK = wK.pos;
-            if (695 === wK.readBits(11)) {
-              5 === VK(wK) && wK.readBits(1) && (sK = rK(wK).sampleRate, wK.getBitsLeft() > 11 && 1352 === wK.readBits(11) && (vK = !!wK.readBits(1)));
+          for (; dw.getBitsLeft() > 15;) {
+            const ww = dw.pos;
+            if (695 === dw.readBits(11)) {
+              5 === Ow(dw) && dw.readBits(1) && (mw = Ww(dw).sampleRate, dw.getBitsLeft() > 11 && 1352 === dw.readBits(11) && (bw = !!dw.readBits(1)));
               break
             }
-            wK.pos = KK + 1
+            dw.pos = ww + 1
           }
-        return null !== WK && WK > 1 && (vK = !1), {
-          objectType: iK,
-          coreObjectType: UK,
-          frequencyIndex: aK,
-          channelConfiguration: QK,
-          outputSampleRate: sK,
-          outputNumberOfChannels: vK && 1 === WK ? 2 : WK
+        return null !== Cw && Cw > 1 && (bw = !1), {
+          objectType: xw,
+          coreObjectType: Hw,
+          frequencyIndex: Kw,
+          channelConfiguration: Sw,
+          outputSampleRate: mw,
+          outputNumberOfChannels: bw && 1 === Cw ? 2 : Cw
         }
       },
-      VK = KK => {
-        const wK = KK.readBits(5);
-        return 31 === wK ? 32 + KK.readBits(6) : wK
+      Ow = ww => {
+        const dw = ww.readBits(5);
+        return 31 === dw ? 32 + ww.readBits(6) : dw
       },
-      rK = KK => {
-        const wK = KK.readBits(4);
-        return 15 === wK ? {
-          frequencyIndex: wK,
-          sampleRate: KK.readBits(24)
+      Ww = ww => {
+        const dw = ww.readBits(4);
+        return 15 === dw ? {
+          frequencyIndex: dw,
+          sampleRate: ww.readBits(24)
         } : {
-          frequencyIndex: wK,
-          sampleRate: wK < aK.length ? aK[wK] : null
+          frequencyIndex: dw,
+          sampleRate: dw < Kw.length ? Kw[dw] : null
         }
       },
-      QK = KK => {
-        const wK = 5 === KK.objectType || 29 === KK.objectType,
-          iK = 29 === KK.objectType,
-          aK = wK ? KK.outputSampleRate / 2 : KK.outputSampleRate,
-          XK = iK ? 1 : KK.outputNumberOfChannels,
-          VK = AK.indexOf(XK);
-        if (-1 === VK) throw new TypeError(`Unsupported number of channels: ${KK.outputNumberOfChannels}`);
-        let rK = 16;
-        KK.objectType >= 32 && (rK += 6), 15 === vK(aK) && (rK += 24), wK && (rK += 9, 15 === vK(KK.outputSampleRate) && (rK += 24));
-        const QK = Math.ceil(rK / 8),
-          sK = new Uint8Array(QK),
-          jK = new pK.e(sK);
-        return WK(jK, KK.objectType), UK(jK, aK), jK.writeBits(4, VK), wK && (UK(jK, KK.outputSampleRate), WK(jK, 2)), jK.writeBits(3, 0), sK
+      Sw = ww => {
+        const dw = 5 === ww.objectType || 29 === ww.objectType,
+          xw = 29 === ww.objectType,
+          Kw = dw ? ww.outputSampleRate / 2 : ww.outputSampleRate,
+          vw = xw ? 1 : ww.outputNumberOfChannels,
+          Ow = ow.indexOf(vw);
+        if (-1 === Ow) throw new TypeError(`Unsupported number of channels: ${ww.outputNumberOfChannels}`);
+        let Ww = 16;
+        ww.objectType >= 32 && (Ww += 6), 15 === bw(Kw) && (Ww += 24), dw && (Ww += 9, 15 === bw(ww.outputSampleRate) && (Ww += 24));
+        const Sw = Math.ceil(Ww / 8),
+          mw = new Uint8Array(Sw),
+          Dw = new sw.b(mw);
+        return Cw(Dw, ww.objectType), Hw(Dw, Kw), Dw.writeBits(4, Ow), dw && (Hw(Dw, ww.outputSampleRate), Cw(Dw, 2)), Dw.writeBits(3, 0), mw
       },
-      WK = (KK, wK) => {
-        wK < 32 ? KK.writeBits(5, wK) : (KK.writeBits(5, 31), KK.writeBits(6, wK - 32))
+      Cw = (ww, dw) => {
+        dw < 32 ? ww.writeBits(5, dw) : (ww.writeBits(5, 31), ww.writeBits(6, dw - 32))
       },
-      UK = (KK, wK) => {
-        const iK = vK(wK);
-        KK.writeBits(4, iK), 15 === iK && KK.writeBits(24, wK)
+      Hw = (ww, dw) => {
+        const xw = bw(dw);
+        ww.writeBits(4, xw), 15 === xw && ww.writeBits(24, dw)
       },
-      vK = KK => {
-        const wK = aK.indexOf(KK);
-        return -1 === wK ? 15 : wK
+      bw = ww => {
+        const dw = Kw.indexOf(ww);
+        return -1 === dw ? 15 : dw
       },
-      sK = KK => {
-        const wK = new Uint8Array(7),
-          iK = new pK.e(wK),
+      mw = ww => {
+        const dw = new Uint8Array(7),
+          xw = new sw.b(dw),
           {
-            coreObjectType: aK,
-            frequencyIndex: AK,
-            channelConfiguration: XK
-          } = KK,
-          VK = aK - 1;
-        return iK.writeBits(12, 4095), iK.writeBits(1, 0), iK.writeBits(2, 0), iK.writeBits(1, 1), iK.writeBits(2, VK), iK.writeBits(4, AK), iK.writeBits(1, 0), iK.writeBits(3, XK), iK.writeBits(1, 0), iK.writeBits(1, 0), iK.writeBits(1, 0), iK.writeBits(1, 0), iK.skipBits(13), iK.writeBits(11, 2047), iK.writeBits(2, 0), {
-          header: wK,
-          bitstream: iK
+            coreObjectType: Kw,
+            frequencyIndex: ow,
+            channelConfiguration: vw
+          } = ww,
+          Ow = Kw - 1;
+        return xw.writeBits(12, 4095), xw.writeBits(1, 0), xw.writeBits(2, 0), xw.writeBits(1, 1), xw.writeBits(2, Ow), xw.writeBits(4, ow), xw.writeBits(1, 0), xw.writeBits(3, vw), xw.writeBits(1, 0), xw.writeBits(1, 0), xw.writeBits(1, 0), xw.writeBits(1, 0), xw.skipBits(13), xw.writeBits(11, 2047), xw.writeBits(2, 0), {
+          header: dw,
+          bitstream: xw
         }
       },
-      jK = (KK, wK) => {
-        KK.pos = 30, KK.writeBits(13, wK)
+      Dw = (ww, dw) => {
+        ww.pos = 30, ww.writeBits(13, dw)
       }
   },
-  43351: (KK, wK, iK) => {
-    iK.d(wK, {
-      e: () => pK
+  43418: (ww, dw, xw) => {
+    xw.d(dw, {
+      b: () => sw
     });
-    class pK {
-      constructor(KK) {
-        this.bytes = KK, this.pos = 0
+    class sw {
+      constructor(ww) {
+        this.bytes = ww, this.pos = 0
       }
-      seekToByte(KK) {
-        this.pos = 8 * KK
+      seekToByte(ww) {
+        this.pos = 8 * ww
       }
       readBit() {
-        const KK = Math.floor(this.pos / 8),
-          wK = this.bytes[KK] ?? 0,
-          iK = 7 - (7 & this.pos),
-          pK = (wK & 1 << iK) >> iK;
-        return this.pos++, pK
+        const ww = Math.floor(this.pos / 8),
+          dw = this.bytes[ww] ?? 0,
+          xw = 7 - (7 & this.pos),
+          sw = (dw & 1 << xw) >> xw;
+        return this.pos++, sw
       }
-      readBits(KK) {
-        if (1 === KK) return this.readBit();
-        let wK = 0;
-        for (let iK = 0; iK < KK; iK++) wK <<= 1, wK |= this.readBit();
-        return wK
+      readBits(ww) {
+        if (1 === ww) return this.readBit();
+        let dw = 0;
+        for (let xw = 0; xw < ww; xw++) dw <<= 1, dw |= this.readBit();
+        return dw
       }
-      writeBits(KK, wK) {
-        const iK = this.pos + KK;
-        for (let pK = this.pos; pK < iK; pK++) {
-          const KK = Math.floor(pK / 8);
-          let aK = this.bytes[KK];
-          const AK = 7 - (7 & pK);
-          aK &= ~(1 << AK), aK |= (wK & 1 << iK - pK - 1) >> iK - pK - 1 << AK, this.bytes[KK] = aK
+      writeBits(ww, dw) {
+        const xw = this.pos + ww;
+        for (let sw = this.pos; sw < xw; sw++) {
+          const ww = Math.floor(sw / 8);
+          let Kw = this.bytes[ww];
+          const ow = 7 - (7 & sw);
+          Kw &= ~(1 << ow), Kw |= (dw & 1 << xw - sw - 1) >> xw - sw - 1 << ow, this.bytes[ww] = Kw
         }
-        this.pos = iK
+        this.pos = xw
       }
-      copyBits(KK, wK) {
-        let iK = 0;
-        for (; iK < KK - 7; iK += 8) this.writeBits(8, wK.readBits(8));
-        const pK = KK - iK;
-        pK > 0 && this.writeBits(pK, wK.readBits(pK))
+      copyBits(ww, dw) {
+        let xw = 0;
+        for (; xw < ww - 7; xw += 8) this.writeBits(8, dw.readBits(8));
+        const sw = ww - xw;
+        sw > 0 && this.writeBits(sw, dw.readBits(sw))
       }
       readAlignedByte() {
         if (this.pos % 8 !== 0) throw new Error("Bitstream is not byte-aligned.");
-        const KK = this.pos / 8,
-          wK = this.bytes[KK] ?? 0;
-        return this.pos += 8, wK
+        const ww = this.pos / 8,
+          dw = this.bytes[ww] ?? 0;
+        return this.pos += 8, dw
       }
-      skipBits(KK) {
-        this.pos += KK
+      skipBits(ww) {
+        this.pos += ww
       }
       getBitsLeft() {
         return 8 * this.bytes.length - this.pos
       }
       clone() {
-        const KK = new pK(this.bytes);
-        return KK.pos = this.pos, KK
+        const ww = new sw(this.bytes);
+        return ww.pos = this.pos, ww
       }
     }
   },
-  43366: (KK, wK, iK) => {
-    iK.d(wK, {
-      b: () => BK,
-      e: () => rK,
-      g: () => Kw,
-      i: () => kK,
-      l: () => QK,
-      o: () => zK,
-      q: () => jw,
-      r: () => cK,
-      v: () => PK,
-      w: () => lK,
-      y: () => qK,
-      z: () => eK,
-      D: () => EK,
-      F: () => yK,
-      E: () => uK,
-      H: () => NK,
-      L: () => jK,
-      O: () => hK,
-      S: () => ZK,
-      U: () => vK,
-      W: () => sK,
-      _: () => nK,
-      bb: () => Uw,
-      cb: () => iw,
-      fb: () => GK,
-      jb: () => SK,
-      lb: () => TK,
-      ob: () => YK,
-      sb: () => fK
+  43429: (ww, dw, xw) => {
+    xw.d(dw, {
+      c: () => wd,
+      e: () => Ww,
+      g: () => dd,
+      i: () => Bw,
+      m: () => Sw,
+      q: () => zw,
+      t: () => Yd,
+      w: () => Mw,
+      z: () => nw,
+      D: () => Lw,
+      G: () => Nw,
+      K: () => uw,
+      M: () => Xw,
+      Q: () => Rw,
+      O: () => Vw,
+      R: () => pw,
+      U: () => Dw,
+      Y: () => Jw,
+      _: () => kw,
+      cb: () => bw,
+      gb: () => mw,
+      ib: () => gw,
+      jb: () => bd,
+      nb: () => sd,
+      ob: () => Zw,
+      rb: () => ew,
+      sb: () => Fw,
+      tb: () => Iw,
+      ub: () => qw
     });
-    var pK = iK(43360),
-      aK = iK(43325),
-      AK = iK(43368);
-    const XK = [48e3, 44100, 32e3],
-      VK = [24e3, 22050, 16e3];
-    var rK, QK, WK = iK(43351),
-      UK = iK(43370);
-    ! function(KK) {
-      KK[KK.NON_IDR_SLICE = 1] = "NON_IDR_SLICE", KK[KK.SLICE_DPA = 2] = "SLICE_DPA", KK[KK.SLICE_DPB = 3] = "SLICE_DPB", KK[KK.SLICE_DPC = 4] = "SLICE_DPC", KK[KK.IDR = 5] = "IDR", KK[KK.SEI = 6] = "SEI", KK[KK.SPS = 7] = "SPS", KK[KK.PPS = 8] = "PPS", KK[KK.AUD = 9] = "AUD", KK[KK.SPS_EXT = 13] = "SPS_EXT"
-    }(rK || (rK = {})),
-    function(KK) {
-      KK[KK.RASL_N = 8] = "RASL_N", KK[KK.RASL_R = 9] = "RASL_R", KK[KK.BLA_W_LP = 16] = "BLA_W_LP", KK[KK.RSV_IRAP_VCL23 = 23] = "RSV_IRAP_VCL23", KK[KK.VPS_NUT = 32] = "VPS_NUT", KK[KK.SPS_NUT = 33] = "SPS_NUT", KK[KK.PPS_NUT = 34] = "PPS_NUT", KK[KK.AUD_NUT = 35] = "AUD_NUT", KK[KK.PREFIX_SEI_NUT = 39] = "PREFIX_SEI_NUT", KK[KK.SUFFIX_SEI_NUT = 40] = "SUFFIX_SEI_NUT"
-    }(QK || (QK = {}));
-    const vK = function*(KK) {
-        let wK = 0,
-          iK = -1;
-        for (; wK < KK.length - 2;) {
-          const pK = KK.indexOf(0, wK);
-          if (-1 === pK || pK >= KK.length - 2) break;
-          wK = pK;
-          let aK = 0;
-          wK + 3 < KK.length && 0 === KK[wK + 1] && 0 === KK[wK + 2] && 1 === KK[wK + 3] ? aK = 4 : 0 === KK[wK + 1] && 1 === KK[wK + 2] && (aK = 3), 0 !== aK ? (-1 !== iK && wK > iK && (yield {
-            offset: iK,
-            length: wK - iK
-          }), iK = wK + aK, wK = iK) : wK++
-        } - 1 !== iK && iK < KK.length && (yield {
-          offset: iK,
-          length: KK.length - iK
+    var sw = xw(43426),
+      Kw = xw(43392),
+      ow = xw(43432);
+    const vw = [48e3, 44100, 32e3],
+      Ow = [24e3, 22050, 16e3];
+    var Ww, Sw, Cw = xw(43418),
+      Hw = xw(43434);
+    ! function(ww) {
+      ww[ww.NON_IDR_SLICE = 1] = "NON_IDR_SLICE", ww[ww.SLICE_DPA = 2] = "SLICE_DPA", ww[ww.SLICE_DPB = 3] = "SLICE_DPB", ww[ww.SLICE_DPC = 4] = "SLICE_DPC", ww[ww.IDR = 5] = "IDR", ww[ww.SEI = 6] = "SEI", ww[ww.SPS = 7] = "SPS", ww[ww.PPS = 8] = "PPS", ww[ww.AUD = 9] = "AUD", ww[ww.SPS_EXT = 13] = "SPS_EXT"
+    }(Ww || (Ww = {})),
+    function(ww) {
+      ww[ww.RASL_N = 8] = "RASL_N", ww[ww.RASL_R = 9] = "RASL_R", ww[ww.BLA_W_LP = 16] = "BLA_W_LP", ww[ww.RSV_IRAP_VCL23 = 23] = "RSV_IRAP_VCL23", ww[ww.VPS_NUT = 32] = "VPS_NUT", ww[ww.SPS_NUT = 33] = "SPS_NUT", ww[ww.PPS_NUT = 34] = "PPS_NUT", ww[ww.AUD_NUT = 35] = "AUD_NUT", ww[ww.PREFIX_SEI_NUT = 39] = "PREFIX_SEI_NUT", ww[ww.SUFFIX_SEI_NUT = 40] = "SUFFIX_SEI_NUT"
+    }(Sw || (Sw = {}));
+    const bw = function*(ww) {
+        let dw = 0,
+          xw = -1;
+        for (; dw < ww.length - 2;) {
+          const sw = ww.indexOf(0, dw);
+          if (-1 === sw || sw >= ww.length - 2) break;
+          dw = sw;
+          let Kw = 0;
+          dw + 3 < ww.length && 0 === ww[dw + 1] && 0 === ww[dw + 2] && 1 === ww[dw + 3] ? Kw = 4 : 0 === ww[dw + 1] && 1 === ww[dw + 2] && (Kw = 3), 0 !== Kw ? (-1 !== xw && dw > xw && (yield {
+            offset: xw,
+            length: dw - xw
+          }), xw = dw + Kw, dw = xw) : dw++
+        } - 1 !== xw && xw < ww.length && (yield {
+          offset: xw,
+          length: ww.length - xw
         })
       },
-      sK = function*(KK, wK) {
-        let iK = 0;
-        const pK = new DataView(KK.buffer, KK.byteOffset, KK.byteLength);
-        for (; iK + wK <= KK.length;) {
-          let KK;
-          1 === wK ? KK = pK.getUint8(iK) : 2 === wK ? KK = pK.getUint16(iK, !1) : 3 === wK ? KK = (0, aK.xb)(pK, iK, !1) : ((0, aK.N)(4 === wK), KK = pK.getUint32(iK, !1)), iK += wK, yield {
-            offset: iK,
-            length: KK
-          }, iK += KK
+      mw = function*(ww, dw) {
+        let xw = 0;
+        const sw = new DataView(ww.buffer, ww.byteOffset, ww.byteLength);
+        for (; xw + dw <= ww.length;) {
+          let ww;
+          1 === dw ? ww = sw.getUint8(xw) : 2 === dw ? ww = sw.getUint16(xw, !1) : 3 === dw ? ww = (0, Kw.zb)(sw, xw, !1) : ((0, Kw.S)(4 === dw), ww = sw.getUint32(xw, !1)), xw += dw, yield {
+            offset: xw,
+            length: ww
+          }, xw += ww
         }
       },
-      jK = KK => 31 & KK,
-      tK = KK => {
-        const wK = [],
-          iK = KK.length;
-        for (let pK = 0; pK < iK; pK++) pK + 2 < iK && 0 === KK[pK] && 0 === KK[pK + 1] && 3 === KK[pK + 2] ? (wK.push(0, 0), pK += 2) : wK.push(KK[pK]);
-        return new Uint8Array(wK)
+      Dw = ww => 31 & ww,
+      Yw = ww => {
+        const dw = [],
+          xw = ww.length;
+        for (let sw = 0; sw < xw; sw++) sw + 2 < xw && 0 === ww[sw] && 0 === ww[sw + 1] && 3 === ww[sw + 2] ? (dw.push(0, 0), sw += 2) : dw.push(ww[sw]);
+        return new Uint8Array(dw)
       },
-      RK = new Uint8Array([0, 0, 0, 1]),
-      cK = KK => {
-        const wK = KK.reduce(((KK, wK) => KK + RK.byteLength + wK.byteLength), 0),
-          iK = new Uint8Array(wK);
-        let pK = 0;
-        for (const aK of KK) iK.set(RK, pK), pK += RK.byteLength, iK.set(aK, pK), pK += aK.byteLength;
-        return iK
+      tw = new Uint8Array([0, 0, 0, 1]),
+      Mw = ww => {
+        const dw = ww.reduce(((ww, dw) => ww + tw.byteLength + dw.byteLength), 0),
+          xw = new Uint8Array(dw);
+        let sw = 0;
+        for (const Kw of ww) xw.set(tw, sw), sw += tw.byteLength, xw.set(Kw, sw), sw += Kw.byteLength;
+        return xw
       },
-      PK = (KK, wK) => {
-        const iK = KK.reduce(((KK, iK) => KK + wK + iK.byteLength), 0),
-          pK = new Uint8Array(iK);
-        let AK = 0;
-        for (const XK of KK) {
-          const KK = new DataView(pK.buffer, pK.byteOffset, pK.byteLength);
-          switch (wK) {
+      nw = (ww, dw) => {
+        const xw = ww.reduce(((ww, xw) => ww + dw + xw.byteLength), 0),
+          sw = new Uint8Array(xw);
+        let ow = 0;
+        for (const vw of ww) {
+          const ww = new DataView(sw.buffer, sw.byteOffset, sw.byteLength);
+          switch (dw) {
             case 1:
-              KK.setUint8(AK, XK.byteLength);
+              ww.setUint8(ow, vw.byteLength);
               break;
             case 2:
-              KK.setUint16(AK, XK.byteLength, !1);
+              ww.setUint16(ow, vw.byteLength, !1);
               break;
             case 3:
-              (0, aK.ed)(KK, AK, XK.byteLength, !1);
+              (0, Kw.id)(ww, ow, vw.byteLength, !1);
               break;
             case 4:
-              KK.setUint32(AK, XK.byteLength, !1)
+              ww.setUint32(ow, vw.byteLength, !1)
           }
-          AK += wK, pK.set(XK, AK), AK += XK.byteLength
+          ow += dw, sw.set(vw, ow), ow += vw.byteLength
         }
-        return pK
+        return sw
       },
-      uK = KK => {
+      Vw = ww => {
         try {
-          const wK = [],
-            iK = [],
-            pK = [];
-          for (const aK of vK(KK)) {
-            const AK = KK.subarray(aK.offset, aK.offset + aK.length),
-              XK = jK(AK[0]);
-            XK === rK.SPS ? wK.push(AK) : XK === rK.PPS ? iK.push(AK) : XK === rK.SPS_EXT && pK.push(AK)
+          const dw = [],
+            xw = [],
+            sw = [];
+          for (const Kw of bw(ww)) {
+            const ow = ww.subarray(Kw.offset, Kw.offset + Kw.length),
+              vw = Dw(ow[0]);
+            vw === Ww.SPS ? dw.push(ow) : vw === Ww.PPS ? xw.push(ow) : vw === Ww.SPS_EXT && sw.push(ow)
           }
-          if (0 === wK.length) return null;
-          if (0 === iK.length) return null;
-          const AK = wK[0],
-            XK = IK(AK);
-          (0, aK.N)(null !== XK);
-          const VK = 100 === XK.profileIdc || 110 === XK.profileIdc || 122 === XK.profileIdc || 144 === XK.profileIdc;
+          if (0 === dw.length) return null;
+          if (0 === xw.length) return null;
+          const ow = dw[0],
+            vw = yw(ow);
+          (0, Kw.S)(null !== vw);
+          const Ow = 100 === vw.profileIdc || 110 === vw.profileIdc || 122 === vw.profileIdc || 144 === vw.profileIdc;
           return {
             configurationVersion: 1,
-            avcProfileIndication: XK.profileIdc,
-            profileCompatibility: XK.constraintFlags,
-            avcLevelIndication: XK.levelIdc,
+            avcProfileIndication: vw.profileIdc,
+            profileCompatibility: vw.constraintFlags,
+            avcLevelIndication: vw.levelIdc,
             lengthSizeMinusOne: 3,
-            sequenceParameterSets: wK,
-            pictureParameterSets: iK,
-            chromaFormat: VK ? XK.chromaFormatIdc : null,
-            bitDepthLumaMinus8: VK ? XK.bitDepthLumaMinus8 : null,
-            bitDepthChromaMinus8: VK ? XK.bitDepthChromaMinus8 : null,
-            sequenceParameterSetExt: VK ? pK : null
+            sequenceParameterSets: dw,
+            pictureParameterSets: xw,
+            chromaFormat: Ow ? vw.chromaFormatIdc : null,
+            bitDepthLumaMinus8: Ow ? vw.bitDepthLumaMinus8 : null,
+            bitDepthChromaMinus8: Ow ? vw.bitDepthChromaMinus8 : null,
+            sequenceParameterSetExt: Ow ? sw : null
           }
-        } catch (wK) {
-          return AK.c._error("Error building AVC Decoder Configuration Record:", wK), null
+        } catch (dw) {
+          return ow.d._error("Error building AVC Decoder Configuration Record:", dw), null
         }
       },
-      YK = KK => {
-        const wK = [];
-        wK.push(KK.configurationVersion), wK.push(KK.avcProfileIndication), wK.push(KK.profileCompatibility), wK.push(KK.avcLevelIndication), wK.push(252 | 3 & KK.lengthSizeMinusOne), wK.push(224 | 31 & KK.sequenceParameterSets.length);
-        for (const iK of KK.sequenceParameterSets) {
-          const KK = iK.byteLength;
-          wK.push(KK >> 8), wK.push(255 & KK);
-          for (let pK = 0; pK < KK; pK++) wK.push(iK[pK])
+      Iw = ww => {
+        const dw = [];
+        dw.push(ww.configurationVersion), dw.push(ww.avcProfileIndication), dw.push(ww.profileCompatibility), dw.push(ww.avcLevelIndication), dw.push(252 | 3 & ww.lengthSizeMinusOne), dw.push(224 | 31 & ww.sequenceParameterSets.length);
+        for (const xw of ww.sequenceParameterSets) {
+          const ww = xw.byteLength;
+          dw.push(ww >> 8), dw.push(255 & ww);
+          for (let sw = 0; sw < ww; sw++) dw.push(xw[sw])
         }
-        wK.push(KK.pictureParameterSets.length);
-        for (const iK of KK.pictureParameterSets) {
-          const KK = iK.byteLength;
-          wK.push(KK >> 8), wK.push(255 & KK);
-          for (let pK = 0; pK < KK; pK++) wK.push(iK[pK])
+        dw.push(ww.pictureParameterSets.length);
+        for (const xw of ww.pictureParameterSets) {
+          const ww = xw.byteLength;
+          dw.push(ww >> 8), dw.push(255 & ww);
+          for (let sw = 0; sw < ww; sw++) dw.push(xw[sw])
         }
-        if ((100 === KK.avcProfileIndication || 110 === KK.avcProfileIndication || 122 === KK.avcProfileIndication || 144 === KK.avcProfileIndication) && null !== KK.chromaFormat) {
-          (0, aK.N)(null !== KK.bitDepthLumaMinus8), (0, aK.N)(null !== KK.bitDepthChromaMinus8), (0, aK.N)(null !== KK.sequenceParameterSetExt), wK.push(252 | 3 & KK.chromaFormat), wK.push(248 | 7 & KK.bitDepthLumaMinus8), wK.push(248 | 7 & KK.bitDepthChromaMinus8), wK.push(KK.sequenceParameterSetExt.length);
-          for (const iK of KK.sequenceParameterSetExt) {
-            const KK = iK.byteLength;
-            wK.push(KK >> 8), wK.push(255 & KK);
-            for (let pK = 0; pK < KK; pK++) wK.push(iK[pK])
+        if ((100 === ww.avcProfileIndication || 110 === ww.avcProfileIndication || 122 === ww.avcProfileIndication || 144 === ww.avcProfileIndication) && null !== ww.chromaFormat) {
+          (0, Kw.S)(null !== ww.bitDepthLumaMinus8), (0, Kw.S)(null !== ww.bitDepthChromaMinus8), (0, Kw.S)(null !== ww.sequenceParameterSetExt), dw.push(252 | 3 & ww.chromaFormat), dw.push(248 | 7 & ww.bitDepthLumaMinus8), dw.push(248 | 7 & ww.bitDepthChromaMinus8), dw.push(ww.sequenceParameterSetExt.length);
+          for (const xw of ww.sequenceParameterSetExt) {
+            const ww = xw.byteLength;
+            dw.push(ww >> 8), dw.push(255 & ww);
+            for (let sw = 0; sw < ww; sw++) dw.push(xw[sw])
           }
         }
-        return new Uint8Array(wK)
+        return new Uint8Array(dw)
       },
-      qK = KK => {
+      Nw = ww => {
         try {
-          const wK = (0, aK.qd)(KK);
-          let iK = 0;
-          const pK = wK.getUint8(iK++),
-            AK = wK.getUint8(iK++),
-            XK = wK.getUint8(iK++),
-            VK = wK.getUint8(iK++),
-            rK = 3 & wK.getUint8(iK++),
-            QK = 31 & wK.getUint8(iK++),
-            WK = [];
-          for (let aK = 0; aK < QK; aK++) {
-            const pK = wK.getUint16(iK, !1);
-            iK += 2, WK.push(KK.subarray(iK, iK + pK)), iK += pK
+          const dw = (0, Kw.qd)(ww);
+          let xw = 0;
+          const sw = dw.getUint8(xw++),
+            ow = dw.getUint8(xw++),
+            vw = dw.getUint8(xw++),
+            Ow = dw.getUint8(xw++),
+            Ww = 3 & dw.getUint8(xw++),
+            Sw = 31 & dw.getUint8(xw++),
+            Cw = [];
+          for (let Kw = 0; Kw < Sw; Kw++) {
+            const sw = dw.getUint16(xw, !1);
+            xw += 2, Cw.push(ww.subarray(xw, xw + sw)), xw += sw
           }
-          const UK = wK.getUint8(iK++),
-            vK = [];
-          for (let aK = 0; aK < UK; aK++) {
-            const pK = wK.getUint16(iK, !1);
-            iK += 2, vK.push(KK.subarray(iK, iK + pK)), iK += pK
+          const Hw = dw.getUint8(xw++),
+            bw = [];
+          for (let Kw = 0; Kw < Hw; Kw++) {
+            const sw = dw.getUint16(xw, !1);
+            xw += 2, bw.push(ww.subarray(xw, xw + sw)), xw += sw
           }
-          const sK = {
-            configurationVersion: pK,
-            avcProfileIndication: AK,
-            profileCompatibility: XK,
-            avcLevelIndication: VK,
-            lengthSizeMinusOne: rK,
-            sequenceParameterSets: WK,
-            pictureParameterSets: vK,
+          const mw = {
+            configurationVersion: sw,
+            avcProfileIndication: ow,
+            profileCompatibility: vw,
+            avcLevelIndication: Ow,
+            lengthSizeMinusOne: Ww,
+            sequenceParameterSets: Cw,
+            pictureParameterSets: bw,
             chromaFormat: null,
             bitDepthLumaMinus8: null,
             bitDepthChromaMinus8: null,
             sequenceParameterSetExt: null
           };
-          if ((100 === AK || 110 === AK || 122 === AK || 144 === AK) && iK + 4 <= KK.length) {
-            const pK = 3 & wK.getUint8(iK++),
-              aK = 7 & wK.getUint8(iK++),
-              AK = 7 & wK.getUint8(iK++),
-              XK = wK.getUint8(iK++);
-            sK.chromaFormat = pK, sK.bitDepthLumaMinus8 = aK, sK.bitDepthChromaMinus8 = AK;
-            const VK = [];
-            for (let rK = 0; rK < XK; rK++) {
-              const pK = wK.getUint16(iK, !1);
-              iK += 2, VK.push(KK.subarray(iK, iK + pK)), iK += pK
+          if ((100 === ow || 110 === ow || 122 === ow || 144 === ow) && xw + 4 <= ww.length) {
+            const sw = 3 & dw.getUint8(xw++),
+              Kw = 7 & dw.getUint8(xw++),
+              ow = 7 & dw.getUint8(xw++),
+              vw = dw.getUint8(xw++);
+            mw.chromaFormat = sw, mw.bitDepthLumaMinus8 = Kw, mw.bitDepthChromaMinus8 = ow;
+            const Ow = [];
+            for (let Ww = 0; Ww < vw; Ww++) {
+              const sw = dw.getUint16(xw, !1);
+              xw += 2, Ow.push(ww.subarray(xw, xw + sw)), xw += sw
             }
-            sK.sequenceParameterSetExt = VK
+            mw.sequenceParameterSetExt = Ow
           }
-          return sK
-        } catch (wK) {
-          return AK.c._error("Error deserializing AVC Decoder Configuration Record:", wK), null
+          return mw
+        } catch (dw) {
+          return ow.d._error("Error deserializing AVC Decoder Configuration Record:", dw), null
         }
       },
-      gK = {
+      Pw = {
         1: {
           num: 1,
           den: 1
@@ -645,497 +645,497 @@ export const modules = {
           den: 1
         }
       },
-      IK = KK => {
+      yw = ww => {
         try {
-          const wK = tK(KK),
-            iK = new WK.e(wK);
-          iK.skipBits(1), iK.skipBits(2);
-          if (7 !== iK.readBits(5)) return null;
-          const AK = iK.readAlignedByte(),
-            XK = iK.readAlignedByte(),
-            VK = iK.readAlignedByte();
-          (0, aK.Lc)(iK);
-          let rK = 1,
-            QK = 0,
-            UK = 0,
-            vK = 0;
-          if (100 === AK || 110 === AK || 122 === AK || 244 === AK || 44 === AK || 83 === AK || 86 === AK || 118 === AK || 128 === AK) {
-            rK = (0, aK.Lc)(iK), 3 === rK && (vK = iK.readBits(1)), QK = (0, aK.Lc)(iK), UK = (0, aK.Lc)(iK), iK.skipBits(1);
-            if (iK.readBits(1))
-              for (let KK = 0; KK < (3 !== rK ? 8 : 12); KK++) {
-                if (iK.readBits(1)) {
-                  const wK = KK < 6 ? 16 : 64;
-                  let pK = 8,
-                    AK = 8;
-                  for (let KK = 0; KK < wK; KK++) {
-                    if (0 !== AK) {
-                      AK = (pK + (0, aK.Mc)(iK) + 256) % 256
+          const dw = Yw(ww),
+            xw = new Cw.b(dw);
+          xw.skipBits(1), xw.skipBits(2);
+          if (7 !== xw.readBits(5)) return null;
+          const ow = xw.readAlignedByte(),
+            vw = xw.readAlignedByte(),
+            Ow = xw.readAlignedByte();
+          (0, Kw.Gc)(xw);
+          let Ww = 1,
+            Sw = 0,
+            Hw = 0,
+            bw = 0;
+          if (100 === ow || 110 === ow || 122 === ow || 244 === ow || 44 === ow || 83 === ow || 86 === ow || 118 === ow || 128 === ow) {
+            Ww = (0, Kw.Gc)(xw), 3 === Ww && (bw = xw.readBits(1)), Sw = (0, Kw.Gc)(xw), Hw = (0, Kw.Gc)(xw), xw.skipBits(1);
+            if (xw.readBits(1))
+              for (let ww = 0; ww < (3 !== Ww ? 8 : 12); ww++) {
+                if (xw.readBits(1)) {
+                  const dw = ww < 6 ? 16 : 64;
+                  let sw = 8,
+                    ow = 8;
+                  for (let ww = 0; ww < dw; ww++) {
+                    if (0 !== ow) {
+                      ow = (sw + (0, Kw.Hc)(xw) + 256) % 256
                     }
-                    pK = 0 === AK ? pK : AK
+                    sw = 0 === ow ? sw : ow
                   }
                 }
               }
-          }(0, aK.Lc)(iK);
-          const sK = (0, aK.Lc)(iK);
-          if (0 === sK)(0, aK.Lc)(iK);
-          else if (1 === sK) {
-            iK.skipBits(1), (0, aK.Mc)(iK), (0, aK.Mc)(iK);
-            const KK = (0, aK.Lc)(iK);
-            for (let wK = 0; wK < KK; wK++)(0, aK.Mc)(iK)
-          }(0, aK.Lc)(iK), iK.skipBits(1);
-          const jK = (0, aK.Lc)(iK),
-            RK = (0, aK.Lc)(iK),
-            cK = 16 * (jK + 1),
-            PK = 16 * (RK + 1);
-          let uK = cK,
-            YK = PK;
-          const qK = iK.readBits(1);
-          qK || iK.skipBits(1), iK.skipBits(1);
-          if (iK.readBits(1)) {
-            const KK = (0, aK.Lc)(iK),
-              wK = (0, aK.Lc)(iK),
-              pK = (0, aK.Lc)(iK),
-              AK = (0, aK.Lc)(iK);
-            let XK, VK;
-            if (0 === (0 === vK ? rK : 0)) XK = 1, VK = 2 - qK;
+          }(0, Kw.Gc)(xw);
+          const mw = (0, Kw.Gc)(xw);
+          if (0 === mw)(0, Kw.Gc)(xw);
+          else if (1 === mw) {
+            xw.skipBits(1), (0, Kw.Hc)(xw), (0, Kw.Hc)(xw);
+            const ww = (0, Kw.Gc)(xw);
+            for (let dw = 0; dw < ww; dw++)(0, Kw.Hc)(xw)
+          }(0, Kw.Gc)(xw), xw.skipBits(1);
+          const Dw = (0, Kw.Gc)(xw),
+            tw = (0, Kw.Gc)(xw),
+            Mw = 16 * (Dw + 1),
+            nw = 16 * (tw + 1);
+          let Vw = Mw,
+            Iw = nw;
+          const Nw = xw.readBits(1);
+          Nw || xw.skipBits(1), xw.skipBits(1);
+          if (xw.readBits(1)) {
+            const ww = (0, Kw.Gc)(xw),
+              dw = (0, Kw.Gc)(xw),
+              sw = (0, Kw.Gc)(xw),
+              ow = (0, Kw.Gc)(xw);
+            let vw, Ow;
+            if (0 === (0 === bw ? Ww : 0)) vw = 1, Ow = 2 - Nw;
             else {
-              XK = 3 === rK ? 1 : 2, VK = (1 === rK ? 2 : 1) * (2 - qK)
+              vw = 3 === Ww ? 1 : 2, Ow = (1 === Ww ? 2 : 1) * (2 - Nw)
             }
-            uK -= XK * (KK + wK), YK -= VK * (pK + AK)
+            Vw -= vw * (ww + dw), Iw -= Ow * (sw + ow)
           }
-          let IK = 2,
-            HK = 2,
-            hK = 2,
-            NK = 0,
-            bK = {
+          let yw = 2,
+            fw = 2,
+            Jw = 2,
+            pw = 0,
+            Tw = {
               num: 1,
               den: 1
             },
-            CK = null,
-            DK = null,
-            JK = null,
-            MK = null;
-          const OK = iK.pos;
-          if (iK.readBits(1)) {
-            if (iK.readBits(1)) {
-              const KK = iK.readBits(8);
-              if (255 === KK) bK = {
-                num: iK.readBits(16),
-                den: iK.readBits(16)
+            Uw = null,
+            iw = null,
+            aw = null,
+            Aw = null;
+          const jw = xw.pos;
+          if (xw.readBits(1)) {
+            if (xw.readBits(1)) {
+              const ww = xw.readBits(8);
+              if (255 === ww) Tw = {
+                num: xw.readBits(16),
+                den: xw.readBits(16)
               };
               else {
-                const wK = gK[KK];
-                wK && (bK = wK)
+                const dw = Pw[ww];
+                dw && (Tw = dw)
               }
             }
-            iK.readBits(1) && iK.skipBits(1);
-            if (iK.readBits(1)) {
-              iK.skipBits(3), NK = iK.readBits(1);
-              iK.readBits(1) && (IK = iK.readBits(8), HK = iK.readBits(8), hK = iK.readBits(8))
+            xw.readBits(1) && xw.skipBits(1);
+            if (xw.readBits(1)) {
+              xw.skipBits(3), pw = xw.readBits(1);
+              xw.readBits(1) && (yw = xw.readBits(8), fw = xw.readBits(8), Jw = xw.readBits(8))
             }
-            iK.readBits(1) && ((0, aK.Lc)(iK), (0, aK.Lc)(iK));
-            iK.readBits(1) && (iK.skipBits(32), iK.skipBits(32), iK.skipBits(1));
-            const KK = iK.readBits(1);
-            KK && LK(iK);
-            const wK = iK.readBits(1);
-            wK && LK(iK), (KK || wK) && iK.skipBits(1), iK.skipBits(1), JK = iK.pos, MK = iK.readBits(1), MK && (iK.skipBits(1), (0, aK.Lc)(iK), (0, aK.Lc)(iK), (0, aK.Lc)(iK), (0, aK.Lc)(iK), CK = (0, aK.Lc)(iK), DK = (0, aK.Lc)(iK))
+            xw.readBits(1) && ((0, Kw.Gc)(xw), (0, Kw.Gc)(xw));
+            xw.readBits(1) && (xw.skipBits(32), xw.skipBits(32), xw.skipBits(1));
+            const ww = xw.readBits(1);
+            ww && Ew(xw);
+            const dw = xw.readBits(1);
+            dw && Ew(xw), (ww || dw) && xw.skipBits(1), xw.skipBits(1), aw = xw.pos, Aw = xw.readBits(1), Aw && (xw.skipBits(1), (0, Kw.Gc)(xw), (0, Kw.Gc)(xw), (0, Kw.Gc)(xw), (0, Kw.Gc)(xw), Uw = (0, Kw.Gc)(xw), iw = (0, Kw.Gc)(xw))
           }
-          if (null === CK) {
-            (0, aK.N)(null === DK);
-            if (44 !== AK && 86 !== AK && 100 !== AK && 110 !== AK && 122 !== AK && 244 !== AK || !(16 & XK)) {
-              const KK = jK + 1,
-                wK = (2 - qK) * (RK + 1),
-                iK = pK.c.find((KK => KK.level >= VK)) ?? (0, aK.oc)(pK.c),
-                AK = Math.min(Math.floor(iK.maxDpbMbs / (KK * wK)), 16);
-              CK = AK, DK = AK
-            } else CK = 0, DK = 0
+          if (null === Uw) {
+            (0, Kw.S)(null === iw);
+            if (44 !== ow && 86 !== ow && 100 !== ow && 110 !== ow && 122 !== ow && 244 !== ow || !(16 & vw)) {
+              const ww = Dw + 1,
+                dw = (2 - Nw) * (tw + 1),
+                xw = sw.g.find((ww => ww.level >= Ow)) ?? (0, Kw.pc)(sw.g),
+                ow = Math.min(Math.floor(xw.maxDpbMbs / (ww * dw)), 16);
+              Uw = ow, iw = ow
+            } else Uw = 0, iw = 0
           }
-          return (0, aK.N)(null !== DK), {
-            emulationUnpreventedBytes: wK,
-            profileIdc: AK,
-            constraintFlags: XK,
-            levelIdc: VK,
-            frameMbsOnlyFlag: qK,
-            chromaFormatIdc: rK,
-            bitDepthLumaMinus8: QK,
-            bitDepthChromaMinus8: UK,
-            codedWidth: cK,
-            codedHeight: PK,
-            displayWidth: uK,
-            displayHeight: YK,
-            pixelAspectRatio: bK,
-            colourPrimaries: IK,
-            matrixCoefficients: hK,
-            transferCharacteristics: HK,
-            fullRangeFlag: NK,
-            numReorderFrames: CK,
-            maxDecFrameBuffering: DK,
-            vuiParametersFlagBitOffset: OK,
-            bitstreamRestrictionFlagBitOffset: JK,
-            bitstreamRestrictionFlag: MK
+          return (0, Kw.S)(null !== iw), {
+            emulationUnpreventedBytes: dw,
+            profileIdc: ow,
+            constraintFlags: vw,
+            levelIdc: Ow,
+            frameMbsOnlyFlag: Nw,
+            chromaFormatIdc: Ww,
+            bitDepthLumaMinus8: Sw,
+            bitDepthChromaMinus8: Hw,
+            codedWidth: Mw,
+            codedHeight: nw,
+            displayWidth: Vw,
+            displayHeight: Iw,
+            pixelAspectRatio: Tw,
+            colourPrimaries: yw,
+            matrixCoefficients: Jw,
+            transferCharacteristics: fw,
+            fullRangeFlag: pw,
+            numReorderFrames: Uw,
+            maxDecFrameBuffering: iw,
+            vuiParametersFlagBitOffset: jw,
+            bitstreamRestrictionFlagBitOffset: aw,
+            bitstreamRestrictionFlag: Aw
           }
-        } catch (wK) {
-          return AK.c._error("Error parsing AVC SPS:", wK), null
+        } catch (dw) {
+          return ow.d._error("Error parsing AVC SPS:", dw), null
         }
       },
-      LK = KK => {
-        const wK = (0, aK.Lc)(KK);
-        KK.skipBits(4), KK.skipBits(4);
-        for (let iK = 0; iK <= wK; iK++)(0, aK.Lc)(KK), (0, aK.Lc)(KK), KK.skipBits(1);
-        KK.skipBits(5), KK.skipBits(5), KK.skipBits(5), KK.skipBits(5)
+      Ew = ww => {
+        const dw = (0, Kw.Gc)(ww);
+        ww.skipBits(4), ww.skipBits(4);
+        for (let xw = 0; xw <= dw; xw++)(0, Kw.Gc)(ww), (0, Kw.Gc)(ww), ww.skipBits(1);
+        ww.skipBits(5), ww.skipBits(5), ww.skipBits(5), ww.skipBits(5)
       },
-      HK = (KK, wK) => {
-        if (wK.description) {
-          const iK = 3 & (0, aK.sd)(wK.description)[21];
-          return sK(KK, iK + 1)
+      fw = (ww, dw) => {
+        if (dw.description) {
+          const xw = 3 & (0, Kw.rd)(dw.description)[21];
+          return mw(ww, xw + 1)
         }
-        return vK(KK)
+        return bw(ww)
       },
-      hK = KK => KK >> 1 & 63,
-      NK = KK => {
+      Jw = ww => ww >> 1 & 63,
+      pw = ww => {
         try {
-          const wK = [],
-            iK = [],
-            pK = [],
-            XK = [];
-          for (const aK of vK(KK)) {
-            const AK = KK.subarray(aK.offset, aK.offset + aK.length),
-              VK = hK(AK[0]);
-            VK === QK.VPS_NUT ? wK.push(AK) : VK === QK.SPS_NUT ? iK.push(AK) : VK === QK.PPS_NUT ? pK.push(AK) : VK !== QK.PREFIX_SEI_NUT && VK !== QK.SUFFIX_SEI_NUT || XK.push(AK)
+          const dw = [],
+            xw = [],
+            sw = [],
+            vw = [];
+          for (const Kw of bw(ww)) {
+            const ow = ww.subarray(Kw.offset, Kw.offset + Kw.length),
+              Ow = Jw(ow[0]);
+            Ow === Sw.VPS_NUT ? dw.push(ow) : Ow === Sw.SPS_NUT ? xw.push(ow) : Ow === Sw.PPS_NUT ? sw.push(ow) : Ow !== Sw.PREFIX_SEI_NUT && Ow !== Sw.SUFFIX_SEI_NUT || vw.push(ow)
           }
-          if (0 === iK.length || 0 === pK.length) return null;
-          const VK = (KK => {
+          if (0 === xw.length || 0 === sw.length) return null;
+          const Ow = (ww => {
             try {
-              const wK = new WK.e(tK(KK));
-              wK.skipBits(16), wK.readBits(4);
-              const iK = wK.readBits(3),
-                pK = wK.readBits(1),
+              const dw = new Cw.b(Yw(ww));
+              dw.skipBits(16), dw.readBits(4);
+              const xw = dw.readBits(3),
+                sw = dw.readBits(1),
                 {
-                  general_profile_space: AK,
-                  general_tier_flag: XK,
-                  general_profile_idc: VK,
-                  general_profile_compatibility_flags: rK,
-                  general_constraint_indicator_flags: QK,
-                  general_level_idc: UK
-                } = bK(wK, iK);
-              (0, aK.Lc)(wK);
-              const vK = (0, aK.Lc)(wK);
-              let sK = 0;
-              3 === vK && (sK = wK.readBits(1));
-              const jK = (0, aK.Lc)(wK),
-                RK = (0, aK.Lc)(wK);
-              let cK = jK,
-                PK = RK;
-              if (wK.readBits(1)) {
-                const KK = (0, aK.Lc)(wK),
-                  iK = (0, aK.Lc)(wK),
-                  pK = (0, aK.Lc)(wK),
-                  AK = (0, aK.Lc)(wK);
-                let XK = 1,
-                  VK = 1;
-                const rK = 0 === sK ? vK : 0;
-                1 === rK ? (XK = 2, VK = 2) : 2 === rK && (XK = 2, VK = 1), cK -= (KK + iK) * XK, PK -= (pK + AK) * VK
+                  general_profile_space: ow,
+                  general_tier_flag: vw,
+                  general_profile_idc: Ow,
+                  general_profile_compatibility_flags: Ww,
+                  general_constraint_indicator_flags: Sw,
+                  general_level_idc: Hw
+                } = Tw(dw, xw);
+              (0, Kw.Gc)(dw);
+              const bw = (0, Kw.Gc)(dw);
+              let mw = 0;
+              3 === bw && (mw = dw.readBits(1));
+              const Dw = (0, Kw.Gc)(dw),
+                tw = (0, Kw.Gc)(dw);
+              let Mw = Dw,
+                nw = tw;
+              if (dw.readBits(1)) {
+                const ww = (0, Kw.Gc)(dw),
+                  xw = (0, Kw.Gc)(dw),
+                  sw = (0, Kw.Gc)(dw),
+                  ow = (0, Kw.Gc)(dw);
+                let vw = 1,
+                  Ow = 1;
+                const Ww = 0 === mw ? bw : 0;
+                1 === Ww ? (vw = 2, Ow = 2) : 2 === Ww && (vw = 2, Ow = 1), Mw -= (ww + xw) * vw, nw -= (sw + ow) * Ow
               }
-              const uK = (0, aK.Lc)(wK),
-                YK = (0, aK.Lc)(wK);
-              (0, aK.Lc)(wK);
-              const qK = wK.readBits(1);
-              let gK = 0;
-              for (let KK = qK ? 0 : iK; KK <= iK; KK++)(0, aK.Lc)(wK), gK = (0, aK.Lc)(wK), (0, aK.Lc)(wK);
-              (0, aK.Lc)(wK), (0, aK.Lc)(wK), (0, aK.Lc)(wK), (0, aK.Lc)(wK), (0, aK.Lc)(wK), (0, aK.Lc)(wK), wK.readBits(1) && wK.readBits(1) && CK(wK), wK.skipBits(1), wK.skipBits(1), wK.readBits(1) && (wK.skipBits(4), wK.skipBits(4), (0, aK.Lc)(wK), (0, aK.Lc)(wK), wK.skipBits(1));
-              const IK = (0, aK.Lc)(wK);
-              if (DK(wK, IK), wK.readBits(1)) {
-                const KK = (0, aK.Lc)(wK);
-                for (let iK = 0; iK < KK; iK++)(0, aK.Lc)(wK), wK.skipBits(1)
+              const Vw = (0, Kw.Gc)(dw),
+                Iw = (0, Kw.Gc)(dw);
+              (0, Kw.Gc)(dw);
+              const Nw = dw.readBits(1);
+              let Pw = 0;
+              for (let ww = Nw ? 0 : xw; ww <= xw; ww++)(0, Kw.Gc)(dw), Pw = (0, Kw.Gc)(dw), (0, Kw.Gc)(dw);
+              (0, Kw.Gc)(dw), (0, Kw.Gc)(dw), (0, Kw.Gc)(dw), (0, Kw.Gc)(dw), (0, Kw.Gc)(dw), (0, Kw.Gc)(dw), dw.readBits(1) && dw.readBits(1) && Uw(dw), dw.skipBits(1), dw.skipBits(1), dw.readBits(1) && (dw.skipBits(4), dw.skipBits(4), (0, Kw.Gc)(dw), (0, Kw.Gc)(dw), dw.skipBits(1));
+              const yw = (0, Kw.Gc)(dw);
+              if (iw(dw, yw), dw.readBits(1)) {
+                const ww = (0, Kw.Gc)(dw);
+                for (let xw = 0; xw < ww; xw++)(0, Kw.Gc)(dw), dw.skipBits(1)
               }
-              wK.skipBits(1), wK.skipBits(1);
-              let LK = 2,
-                HK = 2,
-                hK = 2,
-                NK = 0,
-                JK = 0,
-                OK = {
+              dw.skipBits(1), dw.skipBits(1);
+              let Ew = 2,
+                fw = 2,
+                Jw = 2,
+                pw = 0,
+                aw = 0,
+                jw = {
                   num: 1,
                   den: 1
                 };
-              if (wK.readBits(1)) {
-                const KK = MK(wK, iK);
-                OK = KK.pixelAspectRatio, LK = KK.colourPrimaries, HK = KK.transferCharacteristics, hK = KK.matrixCoefficients, NK = KK.fullRangeFlag, JK = KK.minSpatialSegmentationIdc
+              if (dw.readBits(1)) {
+                const ww = Aw(dw, xw);
+                jw = ww.pixelAspectRatio, Ew = ww.colourPrimaries, fw = ww.transferCharacteristics, Jw = ww.matrixCoefficients, pw = ww.fullRangeFlag, aw = ww.minSpatialSegmentationIdc
               }
               return {
-                displayWidth: cK,
-                displayHeight: PK,
-                pixelAspectRatio: OK,
-                colourPrimaries: LK,
-                transferCharacteristics: HK,
-                matrixCoefficients: hK,
-                fullRangeFlag: NK,
-                maxDecFrameBuffering: gK + 1,
-                spsMaxSubLayersMinus1: iK,
-                spsTemporalIdNestingFlag: pK,
-                generalProfileSpace: AK,
-                generalTierFlag: XK,
-                generalProfileIdc: VK,
-                generalProfileCompatibilityFlags: rK,
-                generalConstraintIndicatorFlags: QK,
-                generalLevelIdc: UK,
-                chromaFormatIdc: vK,
-                bitDepthLumaMinus8: uK,
-                bitDepthChromaMinus8: YK,
-                minSpatialSegmentationIdc: JK
+                displayWidth: Mw,
+                displayHeight: nw,
+                pixelAspectRatio: jw,
+                colourPrimaries: Ew,
+                transferCharacteristics: fw,
+                matrixCoefficients: Jw,
+                fullRangeFlag: pw,
+                maxDecFrameBuffering: Pw + 1,
+                spsMaxSubLayersMinus1: xw,
+                spsTemporalIdNestingFlag: sw,
+                generalProfileSpace: ow,
+                generalTierFlag: vw,
+                generalProfileIdc: Ow,
+                generalProfileCompatibilityFlags: Ww,
+                generalConstraintIndicatorFlags: Sw,
+                generalLevelIdc: Hw,
+                chromaFormatIdc: bw,
+                bitDepthLumaMinus8: Vw,
+                bitDepthChromaMinus8: Iw,
+                minSpatialSegmentationIdc: aw
               }
-            } catch (wK) {
-              return AK.c._error("Error parsing HEVC SPS:", wK), null
+            } catch (dw) {
+              return ow.d._error("Error parsing HEVC SPS:", dw), null
             }
-          })(iK[0]);
-          if (!VK) return null;
-          let rK = 0;
-          if (pK.length > 0) {
-            const KK = pK[0],
-              wK = new WK.e(tK(KK));
-            wK.skipBits(16), (0, aK.Lc)(wK), (0, aK.Lc)(wK), wK.skipBits(1), wK.skipBits(1), wK.skipBits(3), wK.skipBits(1), wK.skipBits(1), (0, aK.Lc)(wK), (0, aK.Lc)(wK), (0, aK.Mc)(wK), wK.skipBits(1), wK.skipBits(1), wK.readBits(1) && (0, aK.Lc)(wK), (0, aK.Mc)(wK), (0, aK.Mc)(wK), wK.skipBits(1), wK.skipBits(1), wK.skipBits(1), wK.skipBits(1);
-            const iK = wK.readBits(1),
-              AK = wK.readBits(1);
-            rK = iK || AK ? iK && !AK ? 2 : !iK && AK ? 3 : 0 : 0
+          })(xw[0]);
+          if (!Ow) return null;
+          let Ww = 0;
+          if (sw.length > 0) {
+            const ww = sw[0],
+              dw = new Cw.b(Yw(ww));
+            dw.skipBits(16), (0, Kw.Gc)(dw), (0, Kw.Gc)(dw), dw.skipBits(1), dw.skipBits(1), dw.skipBits(3), dw.skipBits(1), dw.skipBits(1), (0, Kw.Gc)(dw), (0, Kw.Gc)(dw), (0, Kw.Hc)(dw), dw.skipBits(1), dw.skipBits(1), dw.readBits(1) && (0, Kw.Gc)(dw), (0, Kw.Hc)(dw), (0, Kw.Hc)(dw), dw.skipBits(1), dw.skipBits(1), dw.skipBits(1), dw.skipBits(1);
+            const xw = dw.readBits(1),
+              ow = dw.readBits(1);
+            Ww = xw || ow ? xw && !ow ? 2 : !xw && ow ? 3 : 0 : 0
           }
-          const UK = [...wK.length ? [{
+          const Hw = [...dw.length ? [{
             arrayCompleteness: 1,
-            nalUnitType: QK.VPS_NUT,
-            nalUnits: wK
-          }] : [], ...iK.length ? [{
+            nalUnitType: Sw.VPS_NUT,
+            nalUnits: dw
+          }] : [], ...xw.length ? [{
             arrayCompleteness: 1,
-            nalUnitType: QK.SPS_NUT,
-            nalUnits: iK
-          }] : [], ...pK.length ? [{
+            nalUnitType: Sw.SPS_NUT,
+            nalUnits: xw
+          }] : [], ...sw.length ? [{
             arrayCompleteness: 1,
-            nalUnitType: QK.PPS_NUT,
-            nalUnits: pK
-          }] : [], ...XK.length ? [{
+            nalUnitType: Sw.PPS_NUT,
+            nalUnits: sw
+          }] : [], ...vw.length ? [{
             arrayCompleteness: 1,
-            nalUnitType: hK(XK[0][0]),
-            nalUnits: XK
+            nalUnitType: Jw(vw[0][0]),
+            nalUnits: vw
           }] : []];
           return {
             configurationVersion: 1,
-            generalProfileSpace: VK.generalProfileSpace,
-            generalTierFlag: VK.generalTierFlag,
-            generalProfileIdc: VK.generalProfileIdc,
-            generalProfileCompatibilityFlags: VK.generalProfileCompatibilityFlags,
-            generalConstraintIndicatorFlags: VK.generalConstraintIndicatorFlags,
-            generalLevelIdc: VK.generalLevelIdc,
-            minSpatialSegmentationIdc: VK.minSpatialSegmentationIdc,
-            parallelismType: rK,
-            chromaFormatIdc: VK.chromaFormatIdc,
-            bitDepthLumaMinus8: VK.bitDepthLumaMinus8,
-            bitDepthChromaMinus8: VK.bitDepthChromaMinus8,
+            generalProfileSpace: Ow.generalProfileSpace,
+            generalTierFlag: Ow.generalTierFlag,
+            generalProfileIdc: Ow.generalProfileIdc,
+            generalProfileCompatibilityFlags: Ow.generalProfileCompatibilityFlags,
+            generalConstraintIndicatorFlags: Ow.generalConstraintIndicatorFlags,
+            generalLevelIdc: Ow.generalLevelIdc,
+            minSpatialSegmentationIdc: Ow.minSpatialSegmentationIdc,
+            parallelismType: Ww,
+            chromaFormatIdc: Ow.chromaFormatIdc,
+            bitDepthLumaMinus8: Ow.bitDepthLumaMinus8,
+            bitDepthChromaMinus8: Ow.bitDepthChromaMinus8,
             avgFrameRate: 0,
             constantFrameRate: 0,
-            numTemporalLayers: VK.spsMaxSubLayersMinus1 + 1,
-            temporalIdNested: VK.spsTemporalIdNestingFlag,
+            numTemporalLayers: Ow.spsMaxSubLayersMinus1 + 1,
+            temporalIdNested: Ow.spsTemporalIdNestingFlag,
             lengthSizeMinusOne: 3,
-            arrays: UK
+            arrays: Hw
           }
-        } catch (wK) {
-          return AK.c._error("Error building HEVC Decoder Configuration Record:", wK), null
+        } catch (dw) {
+          return ow.d._error("Error building HEVC Decoder Configuration Record:", dw), null
         }
       },
-      bK = (KK, wK) => {
-        const iK = KK.readBits(2),
-          pK = KK.readBits(1),
-          aK = KK.readBits(5);
-        let AK = 0;
-        for (let WK = 0; WK < 32; WK++) AK = AK << 1 | KK.readBits(1);
-        const XK = new Uint8Array(6);
-        for (let WK = 0; WK < 6; WK++) XK[WK] = KK.readBits(8);
-        const VK = KK.readBits(8),
-          rK = [],
-          QK = [];
-        for (let WK = 0; WK < wK; WK++) rK.push(KK.readBits(1)), QK.push(KK.readBits(1));
-        if (wK > 0)
-          for (let WK = wK; WK < 8; WK++) KK.skipBits(2);
-        for (let WK = 0; WK < wK; WK++) rK[WK] && KK.skipBits(88), QK[WK] && KK.skipBits(8);
+      Tw = (ww, dw) => {
+        const xw = ww.readBits(2),
+          sw = ww.readBits(1),
+          Kw = ww.readBits(5);
+        let ow = 0;
+        for (let Cw = 0; Cw < 32; Cw++) ow = ow << 1 | ww.readBits(1);
+        const vw = new Uint8Array(6);
+        for (let Cw = 0; Cw < 6; Cw++) vw[Cw] = ww.readBits(8);
+        const Ow = ww.readBits(8),
+          Ww = [],
+          Sw = [];
+        for (let Cw = 0; Cw < dw; Cw++) Ww.push(ww.readBits(1)), Sw.push(ww.readBits(1));
+        if (dw > 0)
+          for (let Cw = dw; Cw < 8; Cw++) ww.skipBits(2);
+        for (let Cw = 0; Cw < dw; Cw++) Ww[Cw] && ww.skipBits(88), Sw[Cw] && ww.skipBits(8);
         return {
-          general_profile_space: iK,
-          general_tier_flag: pK,
-          general_profile_idc: aK,
-          general_profile_compatibility_flags: AK,
-          general_constraint_indicator_flags: XK,
-          general_level_idc: VK
+          general_profile_space: xw,
+          general_tier_flag: sw,
+          general_profile_idc: Kw,
+          general_profile_compatibility_flags: ow,
+          general_constraint_indicator_flags: vw,
+          general_level_idc: Ow
         }
       },
-      CK = KK => {
-        for (let wK = 0; wK < 4; wK++)
-          for (let iK = 0; iK < (3 === wK ? 2 : 6); iK++) {
-            if (KK.readBits(1)) {
-              const iK = Math.min(64, 1 << 4 + (wK << 1));
-              wK > 1 && (0, aK.Mc)(KK);
-              for (let wK = 0; wK < iK; wK++)(0, aK.Mc)(KK)
-            } else(0, aK.Lc)(KK)
+      Uw = ww => {
+        for (let dw = 0; dw < 4; dw++)
+          for (let xw = 0; xw < (3 === dw ? 2 : 6); xw++) {
+            if (ww.readBits(1)) {
+              const xw = Math.min(64, 1 << 4 + (dw << 1));
+              dw > 1 && (0, Kw.Hc)(ww);
+              for (let dw = 0; dw < xw; dw++)(0, Kw.Hc)(ww)
+            } else(0, Kw.Gc)(ww)
           }
       },
-      DK = (KK, wK) => {
-        const iK = [];
-        for (let pK = 0; pK < wK; pK++) iK[pK] = JK(KK, pK, wK, iK)
+      iw = (ww, dw) => {
+        const xw = [];
+        for (let sw = 0; sw < dw; sw++) xw[sw] = aw(ww, sw, dw, xw)
       },
-      JK = (KK, wK, iK, pK) => {
-        let AK = 0,
-          XK = 0,
-          VK = 0;
-        if (0 !== wK && (XK = KK.readBits(1)), XK) {
-          if (wK === iK) {
-            VK = wK - ((0, aK.Lc)(KK) + 1)
-          } else VK = wK - 1;
-          KK.readBits(1), (0, aK.Lc)(KK);
-          const XK = pK[VK] ?? 0;
-          for (let wK = 0; wK <= XK; wK++) {
-            KK.readBits(1) || KK.readBits(1)
+      aw = (ww, dw, xw, sw) => {
+        let ow = 0,
+          vw = 0,
+          Ow = 0;
+        if (0 !== dw && (vw = ww.readBits(1)), vw) {
+          if (dw === xw) {
+            Ow = dw - ((0, Kw.Gc)(ww) + 1)
+          } else Ow = dw - 1;
+          ww.readBits(1), (0, Kw.Gc)(ww);
+          const vw = sw[Ow] ?? 0;
+          for (let dw = 0; dw <= vw; dw++) {
+            ww.readBits(1) || ww.readBits(1)
           }
-          AK = pK[VK]
+          ow = sw[Ow]
         } else {
-          const wK = (0, aK.Lc)(KK),
-            iK = (0, aK.Lc)(KK);
-          for (let pK = 0; pK < wK; pK++)(0, aK.Lc)(KK), KK.readBits(1);
-          for (let pK = 0; pK < iK; pK++)(0, aK.Lc)(KK), KK.readBits(1);
-          AK = wK + iK
+          const dw = (0, Kw.Gc)(ww),
+            xw = (0, Kw.Gc)(ww);
+          for (let sw = 0; sw < dw; sw++)(0, Kw.Gc)(ww), ww.readBits(1);
+          for (let sw = 0; sw < xw; sw++)(0, Kw.Gc)(ww), ww.readBits(1);
+          ow = dw + xw
         }
-        return AK
+        return ow
       },
-      MK = (KK, wK) => {
-        let iK = 2,
-          pK = 2,
-          AK = 2,
-          XK = 0,
-          VK = 0,
-          rK = {
+      Aw = (ww, dw) => {
+        let xw = 2,
+          sw = 2,
+          ow = 2,
+          vw = 0,
+          Ow = 0,
+          Ww = {
             num: 1,
             den: 1
           };
-        if (KK.readBits(1)) {
-          const wK = KK.readBits(8);
-          if (255 === wK) rK = {
-            num: KK.readBits(16),
-            den: KK.readBits(16)
+        if (ww.readBits(1)) {
+          const dw = ww.readBits(8);
+          if (255 === dw) Ww = {
+            num: ww.readBits(16),
+            den: ww.readBits(16)
           };
           else {
-            const KK = gK[wK];
-            KK && (rK = KK)
+            const ww = Pw[dw];
+            ww && (Ww = ww)
           }
         }
-        return KK.readBits(1) && KK.readBits(1), KK.readBits(1) && (KK.readBits(3), XK = KK.readBits(1), KK.readBits(1) && (iK = KK.readBits(8), pK = KK.readBits(8), AK = KK.readBits(8))), KK.readBits(1) && ((0, aK.Lc)(KK), (0, aK.Lc)(KK)), KK.readBits(1), KK.readBits(1), KK.readBits(1), KK.readBits(1) && ((0, aK.Lc)(KK), (0, aK.Lc)(KK), (0, aK.Lc)(KK), (0, aK.Lc)(KK)), KK.readBits(1) && (KK.readBits(32), KK.readBits(32), KK.readBits(1) && (0, aK.Lc)(KK), KK.readBits(1) && OK(KK, !0, wK)), KK.readBits(1) && (KK.readBits(1), KK.readBits(1), KK.readBits(1), VK = (0, aK.Lc)(KK), (0, aK.Lc)(KK), (0, aK.Lc)(KK), (0, aK.Lc)(KK), (0, aK.Lc)(KK)), {
-          pixelAspectRatio: rK,
-          colourPrimaries: iK,
-          transferCharacteristics: pK,
-          matrixCoefficients: AK,
-          fullRangeFlag: XK,
-          minSpatialSegmentationIdc: VK
+        return ww.readBits(1) && ww.readBits(1), ww.readBits(1) && (ww.readBits(3), vw = ww.readBits(1), ww.readBits(1) && (xw = ww.readBits(8), sw = ww.readBits(8), ow = ww.readBits(8))), ww.readBits(1) && ((0, Kw.Gc)(ww), (0, Kw.Gc)(ww)), ww.readBits(1), ww.readBits(1), ww.readBits(1), ww.readBits(1) && ((0, Kw.Gc)(ww), (0, Kw.Gc)(ww), (0, Kw.Gc)(ww), (0, Kw.Gc)(ww)), ww.readBits(1) && (ww.readBits(32), ww.readBits(32), ww.readBits(1) && (0, Kw.Gc)(ww), ww.readBits(1) && jw(ww, !0, dw)), ww.readBits(1) && (ww.readBits(1), ww.readBits(1), ww.readBits(1), Ow = (0, Kw.Gc)(ww), (0, Kw.Gc)(ww), (0, Kw.Gc)(ww), (0, Kw.Gc)(ww), (0, Kw.Gc)(ww)), {
+          pixelAspectRatio: Ww,
+          colourPrimaries: xw,
+          transferCharacteristics: sw,
+          matrixCoefficients: ow,
+          fullRangeFlag: vw,
+          minSpatialSegmentationIdc: Ow
         }
       },
-      OK = (KK, wK, iK) => {
-        let pK = !1,
-          AK = !1,
-          XK = !1;
-        wK && (pK = 1 === KK.readBits(1), AK = 1 === KK.readBits(1), (pK || AK) && (XK = 1 === KK.readBits(1), XK && (KK.readBits(8), KK.readBits(5), KK.readBits(1), KK.readBits(5)), KK.readBits(4), KK.readBits(4), XK && KK.readBits(4), KK.readBits(5), KK.readBits(5), KK.readBits(5)));
-        for (let VK = 0; VK <= iK; VK++) {
-          let wK = !0;
-          1 === KK.readBits(1) || (wK = 1 === KK.readBits(1));
-          let iK = !1;
-          wK ? (0, aK.Lc)(KK) : iK = 1 === KK.readBits(1);
-          let VK = 1;
-          if (!iK) {
-            VK = (0, aK.Lc)(KK) + 1
+      jw = (ww, dw, xw) => {
+        let sw = !1,
+          ow = !1,
+          vw = !1;
+        dw && (sw = 1 === ww.readBits(1), ow = 1 === ww.readBits(1), (sw || ow) && (vw = 1 === ww.readBits(1), vw && (ww.readBits(8), ww.readBits(5), ww.readBits(1), ww.readBits(5)), ww.readBits(4), ww.readBits(4), vw && ww.readBits(4), ww.readBits(5), ww.readBits(5), ww.readBits(5)));
+        for (let Ow = 0; Ow <= xw; Ow++) {
+          let dw = !0;
+          1 === ww.readBits(1) || (dw = 1 === ww.readBits(1));
+          let xw = !1;
+          dw ? (0, Kw.Gc)(ww) : xw = 1 === ww.readBits(1);
+          let Ow = 1;
+          if (!xw) {
+            Ow = (0, Kw.Gc)(ww) + 1
           }
-          pK && dK(KK, VK, XK), AK && dK(KK, VK, XK)
+          sw && hw(ww, Ow, vw), ow && hw(ww, Ow, vw)
         }
       },
-      dK = (KK, wK, iK) => {
-        for (let pK = 0; pK < wK; pK++)(0, aK.Lc)(KK), (0, aK.Lc)(KK), iK && ((0, aK.Lc)(KK), (0, aK.Lc)(KK)), KK.readBits(1)
+      hw = (ww, dw, xw) => {
+        for (let sw = 0; sw < dw; sw++)(0, Kw.Gc)(ww), (0, Kw.Gc)(ww), xw && ((0, Kw.Gc)(ww), (0, Kw.Gc)(ww)), ww.readBits(1)
       },
-      fK = KK => {
-        const wK = [];
-        wK.push(KK.configurationVersion), wK.push((3 & KK.generalProfileSpace) << 6 | (1 & KK.generalTierFlag) << 5 | 31 & KK.generalProfileIdc), wK.push(KK.generalProfileCompatibilityFlags >>> 24 & 255), wK.push(KK.generalProfileCompatibilityFlags >>> 16 & 255), wK.push(KK.generalProfileCompatibilityFlags >>> 8 & 255), wK.push(255 & KK.generalProfileCompatibilityFlags), wK.push(...KK.generalConstraintIndicatorFlags), wK.push(255 & KK.generalLevelIdc), wK.push(240 | KK.minSpatialSegmentationIdc >> 8 & 15), wK.push(255 & KK.minSpatialSegmentationIdc), wK.push(252 | 3 & KK.parallelismType), wK.push(252 | 3 & KK.chromaFormatIdc), wK.push(248 | 7 & KK.bitDepthLumaMinus8), wK.push(248 | 7 & KK.bitDepthChromaMinus8), wK.push(KK.avgFrameRate >> 8 & 255), wK.push(255 & KK.avgFrameRate), wK.push((3 & KK.constantFrameRate) << 6 | (7 & KK.numTemporalLayers) << 3 | (1 & KK.temporalIdNested) << 2 | 3 & KK.lengthSizeMinusOne), wK.push(255 & KK.arrays.length);
-        for (const iK of KK.arrays) {
-          wK.push((1 & iK.arrayCompleteness) << 7 | 63 & iK.nalUnitType), wK.push(iK.nalUnits.length >> 8 & 255), wK.push(255 & iK.nalUnits.length);
-          for (const KK of iK.nalUnits) {
-            wK.push(KK.length >> 8 & 255), wK.push(255 & KK.length);
-            for (let iK = 0; iK < KK.length; iK++) wK.push(KK[iK])
+      qw = ww => {
+        const dw = [];
+        dw.push(ww.configurationVersion), dw.push((3 & ww.generalProfileSpace) << 6 | (1 & ww.generalTierFlag) << 5 | 31 & ww.generalProfileIdc), dw.push(ww.generalProfileCompatibilityFlags >>> 24 & 255), dw.push(ww.generalProfileCompatibilityFlags >>> 16 & 255), dw.push(ww.generalProfileCompatibilityFlags >>> 8 & 255), dw.push(255 & ww.generalProfileCompatibilityFlags), dw.push(...ww.generalConstraintIndicatorFlags), dw.push(255 & ww.generalLevelIdc), dw.push(240 | ww.minSpatialSegmentationIdc >> 8 & 15), dw.push(255 & ww.minSpatialSegmentationIdc), dw.push(252 | 3 & ww.parallelismType), dw.push(252 | 3 & ww.chromaFormatIdc), dw.push(248 | 7 & ww.bitDepthLumaMinus8), dw.push(248 | 7 & ww.bitDepthChromaMinus8), dw.push(ww.avgFrameRate >> 8 & 255), dw.push(255 & ww.avgFrameRate), dw.push((3 & ww.constantFrameRate) << 6 | (7 & ww.numTemporalLayers) << 3 | (1 & ww.temporalIdNested) << 2 | 3 & ww.lengthSizeMinusOne), dw.push(255 & ww.arrays.length);
+        for (const xw of ww.arrays) {
+          dw.push((1 & xw.arrayCompleteness) << 7 | 63 & xw.nalUnitType), dw.push(xw.nalUnits.length >> 8 & 255), dw.push(255 & xw.nalUnits.length);
+          for (const ww of xw.nalUnits) {
+            dw.push(ww.length >> 8 & 255), dw.push(255 & ww.length);
+            for (let xw = 0; xw < ww.length; xw++) dw.push(ww[xw])
           }
         }
-        return new Uint8Array(wK)
+        return new Uint8Array(dw)
       },
-      eK = KK => {
+      uw = ww => {
         try {
-          const wK = (0, aK.qd)(KK);
-          let iK = 0;
-          const pK = wK.getUint8(iK++),
-            AK = wK.getUint8(iK++),
-            XK = AK >> 6 & 3,
-            VK = AK >> 5 & 1,
-            rK = 31 & AK,
-            QK = wK.getUint32(iK, !1);
-          iK += 4;
-          const WK = KK.subarray(iK, iK + 6);
-          iK += 6;
-          const UK = wK.getUint8(iK++),
-            vK = (15 & wK.getUint8(iK++)) << 8 | wK.getUint8(iK++),
-            sK = 3 & wK.getUint8(iK++),
-            jK = 3 & wK.getUint8(iK++),
-            tK = 7 & wK.getUint8(iK++),
-            RK = 7 & wK.getUint8(iK++),
-            cK = wK.getUint16(iK, !1);
-          iK += 2;
-          const PK = wK.getUint8(iK++),
-            uK = PK >> 6 & 3,
-            YK = PK >> 3 & 7,
-            qK = PK >> 2 & 1,
-            gK = 3 & PK,
-            IK = wK.getUint8(iK++),
-            LK = [];
-          for (let aK = 0; aK < IK; aK++) {
-            const pK = wK.getUint8(iK++),
-              aK = pK >> 7 & 1,
-              AK = 63 & pK,
-              XK = wK.getUint16(iK, !1);
-            iK += 2;
-            const VK = [];
-            for (let rK = 0; rK < XK; rK++) {
-              const pK = wK.getUint16(iK, !1);
-              iK += 2, VK.push(KK.subarray(iK, iK + pK)), iK += pK
+          const dw = (0, Kw.qd)(ww);
+          let xw = 0;
+          const sw = dw.getUint8(xw++),
+            ow = dw.getUint8(xw++),
+            vw = ow >> 6 & 3,
+            Ow = ow >> 5 & 1,
+            Ww = 31 & ow,
+            Sw = dw.getUint32(xw, !1);
+          xw += 4;
+          const Cw = ww.subarray(xw, xw + 6);
+          xw += 6;
+          const Hw = dw.getUint8(xw++),
+            bw = (15 & dw.getUint8(xw++)) << 8 | dw.getUint8(xw++),
+            mw = 3 & dw.getUint8(xw++),
+            Dw = 3 & dw.getUint8(xw++),
+            Yw = 7 & dw.getUint8(xw++),
+            tw = 7 & dw.getUint8(xw++),
+            Mw = dw.getUint16(xw, !1);
+          xw += 2;
+          const nw = dw.getUint8(xw++),
+            Vw = nw >> 6 & 3,
+            Iw = nw >> 3 & 7,
+            Nw = nw >> 2 & 1,
+            Pw = 3 & nw,
+            yw = dw.getUint8(xw++),
+            Ew = [];
+          for (let Kw = 0; Kw < yw; Kw++) {
+            const sw = dw.getUint8(xw++),
+              Kw = sw >> 7 & 1,
+              ow = 63 & sw,
+              vw = dw.getUint16(xw, !1);
+            xw += 2;
+            const Ow = [];
+            for (let Ww = 0; Ww < vw; Ww++) {
+              const sw = dw.getUint16(xw, !1);
+              xw += 2, Ow.push(ww.subarray(xw, xw + sw)), xw += sw
             }
-            LK.push({
-              arrayCompleteness: aK,
-              nalUnitType: AK,
-              nalUnits: VK
+            Ew.push({
+              arrayCompleteness: Kw,
+              nalUnitType: ow,
+              nalUnits: Ow
             })
           }
           return {
-            configurationVersion: pK,
-            generalProfileSpace: XK,
-            generalTierFlag: VK,
-            generalProfileIdc: rK,
-            generalProfileCompatibilityFlags: QK,
-            generalConstraintIndicatorFlags: WK,
-            generalLevelIdc: UK,
-            minSpatialSegmentationIdc: vK,
-            parallelismType: sK,
-            chromaFormatIdc: jK,
-            bitDepthLumaMinus8: tK,
-            bitDepthChromaMinus8: RK,
-            avgFrameRate: cK,
-            constantFrameRate: uK,
-            numTemporalLayers: YK,
-            temporalIdNested: qK,
-            lengthSizeMinusOne: gK,
-            arrays: LK
+            configurationVersion: sw,
+            generalProfileSpace: vw,
+            generalTierFlag: Ow,
+            generalProfileIdc: Ww,
+            generalProfileCompatibilityFlags: Sw,
+            generalConstraintIndicatorFlags: Cw,
+            generalLevelIdc: Hw,
+            minSpatialSegmentationIdc: bw,
+            parallelismType: mw,
+            chromaFormatIdc: Dw,
+            bitDepthLumaMinus8: Yw,
+            bitDepthChromaMinus8: tw,
+            avgFrameRate: Mw,
+            constantFrameRate: Vw,
+            numTemporalLayers: Iw,
+            temporalIdNested: Nw,
+            lengthSizeMinusOne: Pw,
+            arrays: Ew
           }
-        } catch (wK) {
-          return AK.c._error("Error deserializing HEVC Decoder Configuration Record:", wK), null
+        } catch (dw) {
+          return ow.d._error("Error deserializing HEVC Decoder Configuration Record:", dw), null
         }
       };
-    var oK;
-    ! function(KK) {
-      KK[KK.audAllowed = 0] = "audAllowed", KK[KK.beforeFirstVcl = 1] = "beforeFirstVcl", KK[KK.afterFirstVcl = 2] = "afterFirstVcl", KK[KK.eoBitstreamAllowed = 3] = "eoBitstreamAllowed", KK[KK.noMoreDataAllowed = 4] = "noMoreDataAllowed"
-    }(oK || (oK = {}));
-    const FK = {
+    var rw;
+    ! function(ww) {
+      ww[ww.audAllowed = 0] = "audAllowed", ww[ww.beforeFirstVcl = 1] = "beforeFirstVcl", ww[ww.afterFirstVcl = 2] = "afterFirstVcl", ww[ww.eoBitstreamAllowed = 3] = "eoBitstreamAllowed", ww[ww.noMoreDataAllowed = 4] = "noMoreDataAllowed"
+    }(rw || (rw = {}));
+    const lw = {
         1: {
           colourPrimaries: 5,
           transferCharacteristics: 6,
@@ -1167,648 +1167,648 @@ export const modules = {
           matrixCoefficients: 0
         }
       },
-      ZK = KK => {
-        const wK = new WK.e(KK);
-        if (2 !== wK.readBits(2)) return null;
-        const iK = wK.readBits(1),
-          AK = (wK.readBits(1) << 1) + iK;
-        3 === AK && wK.skipBits(1);
-        if (1 === wK.readBits(1)) return null;
-        if (0 !== wK.readBits(1)) return null;
-        wK.skipBits(2);
-        if (4817730 !== wK.readBits(24)) return null;
-        let XK = 8;
-        if (AK >= 2) {
-          XK = wK.readBits(1) ? 12 : 10
+      kw = ww => {
+        const dw = new Cw.b(ww);
+        if (2 !== dw.readBits(2)) return null;
+        const xw = dw.readBits(1),
+          ow = (dw.readBits(1) << 1) + xw;
+        3 === ow && dw.skipBits(1);
+        if (1 === dw.readBits(1)) return null;
+        if (0 !== dw.readBits(1)) return null;
+        dw.skipBits(2);
+        if (4817730 !== dw.readBits(24)) return null;
+        let vw = 8;
+        if (ow >= 2) {
+          vw = dw.readBits(1) ? 12 : 10
         }
-        const VK = wK.readBits(3);
-        let rK = 0,
-          QK = 0;
-        if (7 !== VK) {
-          if (QK = wK.readBits(1), 1 === AK || 3 === AK) {
-            const KK = wK.readBits(1),
-              iK = wK.readBits(1);
-            rK = KK || iK ? KK && !iK ? 2 : 1 : 3, wK.skipBits(1)
-          } else rK = 1
-        } else rK = 3, QK = 1;
-        const UK = (wK.readBits(16) + 1) * (wK.readBits(16) + 1);
-        let vK = (0, aK.oc)(pK.s).level;
-        for (const aK of pK.s)
-          if (UK <= aK.maxPictureSize) {
-            vK = aK.level;
+        const Ow = dw.readBits(3);
+        let Ww = 0,
+          Sw = 0;
+        if (7 !== Ow) {
+          if (Sw = dw.readBits(1), 1 === ow || 3 === ow) {
+            const ww = dw.readBits(1),
+              xw = dw.readBits(1);
+            Ww = ww || xw ? ww && !xw ? 2 : 1 : 3, dw.skipBits(1)
+          } else Ww = 1
+        } else Ww = 3, Sw = 1;
+        const Hw = (dw.readBits(16) + 1) * (dw.readBits(16) + 1);
+        let bw = (0, Kw.pc)(sw.v).level;
+        for (const Kw of sw.v)
+          if (Hw <= Kw.maxPictureSize) {
+            bw = Kw.level;
             break
-          } const sK = FK[VK];
+          } const mw = lw[Ow];
         return {
-          profile: AK,
-          level: vK,
-          bitDepth: XK,
-          chromaSubsampling: rK,
-          videoFullRangeFlag: QK,
-          colourPrimaries: sK?.colourPrimaries ?? 2,
-          transferCharacteristics: sK?.transferCharacteristics ?? 2,
-          matrixCoefficients: sK?.matrixCoefficients ?? 2
+          profile: ow,
+          level: bw,
+          bitDepth: vw,
+          chromaSubsampling: Ww,
+          videoFullRangeFlag: Sw,
+          colourPrimaries: mw?.colourPrimaries ?? 2,
+          transferCharacteristics: mw?.transferCharacteristics ?? 2,
+          matrixCoefficients: mw?.matrixCoefficients ?? 2
         }
       },
-      xK = function*(KK) {
-        const wK = new WK.e(KK),
-          iK = () => {
-            let KK = 0;
-            for (let iK = 0; iK < 8; iK++) {
-              const pK = wK.readAlignedByte();
-              if (KK += (127 & pK) * 2 ** (7 * iK), !(128 & pK)) break;
-              if (7 === iK && 128 & pK) return null
+      Qw = function*(ww) {
+        const dw = new Cw.b(ww),
+          xw = () => {
+            let ww = 0;
+            for (let xw = 0; xw < 8; xw++) {
+              const sw = dw.readAlignedByte();
+              if (ww += (127 & sw) * 2 ** (7 * xw), !(128 & sw)) break;
+              if (7 === xw && 128 & sw) return null
             }
-            return KK > 2 ** 32 - 1 ? null : KK
+            return ww > 2 ** 32 - 1 ? null : ww
           };
-        for (; wK.getBitsLeft() >= 8;) {
-          wK.skipBits(1);
-          const pK = wK.readBits(4),
-            AK = wK.readBits(1),
-            XK = wK.readBits(1);
-          let VK;
-          if (wK.skipBits(1), AK && wK.skipBits(8), XK) {
-            const KK = iK();
-            if (null === KK) return;
-            VK = KK
-          } else VK = Math.floor(wK.getBitsLeft() / 8);
-          (0, aK.N)(wK.pos % 8 === 0), yield {
-            type: pK,
-            data: KK.subarray(wK.pos / 8, wK.pos / 8 + VK)
-          }, wK.skipBits(8 * VK)
+        for (; dw.getBitsLeft() >= 8;) {
+          dw.skipBits(1);
+          const sw = dw.readBits(4),
+            ow = dw.readBits(1),
+            vw = dw.readBits(1);
+          let Ow;
+          if (dw.skipBits(1), ow && dw.skipBits(8), vw) {
+            const ww = xw();
+            if (null === ww) return;
+            Ow = ww
+          } else Ow = Math.floor(dw.getBitsLeft() / 8);
+          (0, Kw.S)(dw.pos % 8 === 0), yield {
+            type: sw,
+            data: ww.subarray(dw.pos / 8, dw.pos / 8 + Ow)
+          }, dw.skipBits(8 * Ow)
         }
       },
-      yK = KK => {
+      Rw = ww => {
         for (const {
-            type: wK,
-            data: iK
+            type: dw,
+            data: xw
           }
-          of xK(KK)) {
-          if (1 !== wK) continue;
-          const KK = new WK.e(iK),
-            pK = KK.readBits(3),
-            aK = (KK.readBits(1), KK.readBits(1));
-          let AK = 0,
-            XK = 0,
-            VK = 0;
-          if (aK) AK = KK.readBits(5);
+          of Qw(ww)) {
+          if (1 !== dw) continue;
+          const ww = new Cw.b(xw),
+            sw = ww.readBits(3),
+            Kw = (ww.readBits(1), ww.readBits(1));
+          let ow = 0,
+            vw = 0,
+            Ow = 0;
+          if (Kw) ow = ww.readBits(5);
           else {
-            let wK = 0;
-            if (KK.readBits(1)) {
-              KK.skipBits(32), KK.skipBits(32);
-              if (KK.readBits(1)) {
-                let wK = 0;
-                for (; wK < 32 && !KK.readBits(1);) wK++;
-                wK < 32 && KK.skipBits(wK)
+            let dw = 0;
+            if (ww.readBits(1)) {
+              ww.skipBits(32), ww.skipBits(32);
+              if (ww.readBits(1)) {
+                let dw = 0;
+                for (; dw < 32 && !ww.readBits(1);) dw++;
+                dw < 32 && ww.skipBits(dw)
               }
-              wK = KK.readBits(1), wK && (VK = KK.readBits(5), KK.skipBits(32), KK.skipBits(5), KK.skipBits(5))
+              dw = ww.readBits(1), dw && (Ow = ww.readBits(5), ww.skipBits(32), ww.skipBits(5), ww.skipBits(5))
             }
-            const iK = KK.readBits(1),
-              pK = KK.readBits(5);
-            for (let aK = 0; aK <= pK; aK++) {
-              KK.skipBits(12);
-              const pK = KK.readBits(5);
-              if (0 === aK && (AK = pK), pK > 7) {
-                const wK = KK.readBits(1);
-                0 === aK && (XK = wK)
+            const xw = ww.readBits(1),
+              sw = ww.readBits(5);
+            for (let Kw = 0; Kw <= sw; Kw++) {
+              ww.skipBits(12);
+              const sw = ww.readBits(5);
+              if (0 === Kw && (ow = sw), sw > 7) {
+                const dw = ww.readBits(1);
+                0 === Kw && (vw = dw)
               }
-              if (wK) {
-                if (KK.readBits(1)) {
-                  const wK = VK + 1;
-                  KK.skipBits(wK), KK.skipBits(wK), KK.skipBits(1)
+              if (dw) {
+                if (ww.readBits(1)) {
+                  const dw = Ow + 1;
+                  ww.skipBits(dw), ww.skipBits(dw), ww.skipBits(1)
                 }
               }
-              if (iK) {
-                KK.readBits(1) && KK.skipBits(4)
+              if (xw) {
+                ww.readBits(1) && ww.skipBits(4)
               }
             }
           }
-          const rK = KK.readBits(4),
-            QK = KK.readBits(4),
-            UK = rK + 1;
-          KK.skipBits(UK);
-          const vK = QK + 1;
-          KK.skipBits(vK);
-          let sK = 0;
-          if (sK = aK ? 0 : KK.readBits(1), sK && (KK.skipBits(4), KK.skipBits(3)), KK.skipBits(1), KK.skipBits(1), KK.skipBits(1), !aK) {
-            KK.skipBits(1), KK.skipBits(1), KK.skipBits(1), KK.skipBits(1);
-            const wK = KK.readBits(1);
-            wK && (KK.skipBits(1), KK.skipBits(1));
-            let iK = 0;
-            if (iK = KK.readBits(1) ? 2 : KK.readBits(1), iK > 0) {
-              KK.readBits(1) || KK.skipBits(1)
+          const Ww = ww.readBits(4),
+            Sw = ww.readBits(4),
+            Hw = Ww + 1;
+          ww.skipBits(Hw);
+          const bw = Sw + 1;
+          ww.skipBits(bw);
+          let mw = 0;
+          if (mw = Kw ? 0 : ww.readBits(1), mw && (ww.skipBits(4), ww.skipBits(3)), ww.skipBits(1), ww.skipBits(1), ww.skipBits(1), !Kw) {
+            ww.skipBits(1), ww.skipBits(1), ww.skipBits(1), ww.skipBits(1);
+            const dw = ww.readBits(1);
+            dw && (ww.skipBits(1), ww.skipBits(1));
+            let xw = 0;
+            if (xw = ww.readBits(1) ? 2 : ww.readBits(1), xw > 0) {
+              ww.readBits(1) || ww.skipBits(1)
             }
-            wK && KK.skipBits(3)
+            dw && ww.skipBits(3)
           }
-          KK.skipBits(1), KK.skipBits(1), KK.skipBits(1);
-          const jK = KK.readBits(1);
-          let tK = 8;
-          if (2 === pK && jK) {
-            tK = KK.readBits(1) ? 12 : 10
-          } else pK <= 2 && (tK = jK ? 10 : 8);
-          let RK = 0;
-          1 !== pK && (RK = KK.readBits(1));
-          let cK = 2,
-            PK = 2,
-            uK = 2;
-          KK.readBits(1) && (cK = KK.readBits(8), PK = KK.readBits(8), uK = KK.readBits(8));
-          let YK = 0,
-            qK = 1,
-            gK = 1,
-            IK = 0;
-          return RK ? YK = KK.readBits(1) : 1 === cK && 13 === PK && 0 === uK ? (YK = 1, qK = 0, gK = 0) : (YK = KK.readBits(1), 0 === pK ? (qK = 1, gK = 1) : 1 === pK ? (qK = 0, gK = 0) : 12 === tK ? (qK = KK.readBits(1), gK = qK ? KK.readBits(1) : 0) : (qK = 1, gK = 0), qK && gK && (IK = KK.readBits(2))), {
-            profile: pK,
-            level: AK,
-            tier: XK,
-            bitDepth: tK,
-            monochrome: RK,
-            chromaSubsamplingX: qK,
-            chromaSubsamplingY: gK,
-            chromaSamplePosition: IK,
-            videoFullRangeFlag: YK,
-            colourPrimaries: cK,
-            transferCharacteristics: PK,
-            matrixCoefficients: uK
+          ww.skipBits(1), ww.skipBits(1), ww.skipBits(1);
+          const Dw = ww.readBits(1);
+          let Yw = 8;
+          if (2 === sw && Dw) {
+            Yw = ww.readBits(1) ? 12 : 10
+          } else sw <= 2 && (Yw = Dw ? 10 : 8);
+          let tw = 0;
+          1 !== sw && (tw = ww.readBits(1));
+          let Mw = 2,
+            nw = 2,
+            Vw = 2;
+          ww.readBits(1) && (Mw = ww.readBits(8), nw = ww.readBits(8), Vw = ww.readBits(8));
+          let Iw = 0,
+            Nw = 1,
+            Pw = 1,
+            yw = 0;
+          return tw ? Iw = ww.readBits(1) : 1 === Mw && 13 === nw && 0 === Vw ? (Iw = 1, Nw = 0, Pw = 0) : (Iw = ww.readBits(1), 0 === sw ? (Nw = 1, Pw = 1) : 1 === sw ? (Nw = 0, Pw = 0) : 12 === Yw ? (Nw = ww.readBits(1), Pw = Nw ? ww.readBits(1) : 0) : (Nw = 1, Pw = 0), Nw && Pw && (yw = ww.readBits(2))), {
+            profile: sw,
+            level: ow,
+            tier: vw,
+            bitDepth: Yw,
+            monochrome: tw,
+            chromaSubsamplingX: Nw,
+            chromaSubsamplingY: Pw,
+            chromaSamplePosition: yw,
+            videoFullRangeFlag: Iw,
+            colourPrimaries: Mw,
+            transferCharacteristics: nw,
+            matrixCoefficients: Vw
           }
         }
         return null
       },
-      zK = KK => 2 !== KK.colourPrimaries || 2 !== KK.transferCharacteristics || 2 !== KK.matrixCoefficients,
-      SK = KK => {
-        const wK = (0, aK.qd)(KK),
-          iK = wK.getUint8(9),
-          pK = wK.getUint16(10, !0),
-          AK = wK.getUint32(12, !0),
-          XK = wK.getInt16(16, !0),
-          VK = wK.getUint8(18);
-        let rK = null;
-        return VK && (rK = KK.subarray(19, 21 + iK)), {
-          outputChannelCount: iK,
-          preSkip: pK,
-          inputSampleRate: AK,
-          outputGain: XK,
-          channelMappingFamily: VK,
-          channelMappingTable: rK
+      zw = ww => 2 !== ww.colourPrimaries || 2 !== ww.transferCharacteristics || 2 !== ww.matrixCoefficients,
+      ew = ww => {
+        const dw = (0, Kw.qd)(ww),
+          xw = dw.getUint8(9),
+          sw = dw.getUint16(10, !0),
+          ow = dw.getUint32(12, !0),
+          vw = dw.getInt16(16, !0),
+          Ow = dw.getUint8(18);
+        let Ww = null;
+        return Ow && (Ww = ww.subarray(19, 21 + xw)), {
+          outputChannelCount: xw,
+          preSkip: sw,
+          inputSampleRate: ow,
+          outputGain: vw,
+          channelMappingFamily: Ow,
+          channelMappingTable: Ww
         }
       },
-      mK = [480, 960, 1920, 2880, 480, 960, 1920, 2880, 480, 960, 1920, 2880, 480, 960, 480, 960, 120, 240, 480, 960, 120, 240, 480, 960, 120, 240, 480, 960, 120, 240, 480, 960],
-      TK = KK => {
-        const wK = KK[0] >> 3,
-          iK = 3 & KK[0];
-        let pK;
-        return pK = 0 === iK ? 1 : 1 === iK || 2 === iK ? 2 : 63 & KK[1], {
-          durationInSamples: mK[wK] * pK
+      Gw = [480, 960, 1920, 2880, 480, 960, 1920, 2880, 480, 960, 1920, 2880, 480, 960, 480, 960, 120, 240, 480, 960, 120, 240, 480, 960, 120, 240, 480, 960, 120, 240, 480, 960],
+      Fw = ww => {
+        const dw = ww[0] >> 3,
+          xw = 3 & ww[0];
+        let sw;
+        return sw = 0 === xw ? 1 : 1 === xw || 2 === xw ? 2 : 63 & ww[1], {
+          durationInSamples: Gw[dw] * sw
         }
       },
-      GK = KK => {
-        if (KK.length < 7) throw new Error("Setup header is too short.");
-        if (5 !== KK[0]) throw new Error("Wrong packet type in Setup header.");
-        if ("vorbis" !== String.fromCharCode(...KK.slice(1, 7))) throw new Error("Invalid packet signature in Setup header.");
-        const wK = KK.length,
-          iK = new Uint8Array(wK);
-        for (let WK = 0; WK < wK; WK++) iK[WK] = KK[wK - 1 - WK];
-        const pK = new WK.e(iK);
-        let aK = 0;
-        for (; pK.getBitsLeft() > 97;)
-          if (1 === pK.readBits(1)) {
-            aK = pK.pos;
+      Zw = ww => {
+        if (ww.length < 7) throw new Error("Setup header is too short.");
+        if (5 !== ww[0]) throw new Error("Wrong packet type in Setup header.");
+        if ("vorbis" !== String.fromCharCode(...ww.slice(1, 7))) throw new Error("Invalid packet signature in Setup header.");
+        const dw = ww.length,
+          xw = new Uint8Array(dw);
+        for (let Cw = 0; Cw < dw; Cw++) xw[Cw] = ww[dw - 1 - Cw];
+        const sw = new Cw.b(xw);
+        let Kw = 0;
+        for (; sw.getBitsLeft() > 97;)
+          if (1 === sw.readBits(1)) {
+            Kw = sw.pos;
             break
-          } if (0 === aK) throw new Error("Invalid Setup header: framing bit not found.");
-        let AK = 0,
-          XK = !1,
-          VK = 0;
-        for (; pK.getBitsLeft() >= 97;) {
-          const KK = pK.pos,
-            wK = pK.readBits(8),
-            iK = pK.readBits(16),
-            aK = pK.readBits(16);
-          if (wK > 63 || 0 !== iK || 0 !== aK) {
-            pK.pos = KK;
+          } if (0 === Kw) throw new Error("Invalid Setup header: framing bit not found.");
+        let ow = 0,
+          vw = !1,
+          Ow = 0;
+        for (; sw.getBitsLeft() >= 97;) {
+          const ww = sw.pos,
+            dw = sw.readBits(8),
+            xw = sw.readBits(16),
+            Kw = sw.readBits(16);
+          if (dw > 63 || 0 !== xw || 0 !== Kw) {
+            sw.pos = ww;
             break
           }
-          if (pK.skipBits(1), AK++, AK > 64) break;
-          pK.clone().readBits(6) + 1 === AK && (XK = !0, VK = AK)
+          if (sw.skipBits(1), ow++, ow > 64) break;
+          sw.clone().readBits(6) + 1 === ow && (vw = !0, Ow = ow)
         }
-        if (!XK) throw new Error("Invalid Setup header: mode header not found.");
-        if (VK > 63) throw new Error(`Unsupported mode count: ${VK}.`);
-        const rK = VK;
-        pK.pos = 0, pK.skipBits(aK);
-        const QK = Array(rK).fill(0);
-        for (let WK = rK - 1; WK >= 0; WK--) pK.skipBits(40), QK[WK] = pK.readBits(1);
+        if (!vw) throw new Error("Invalid Setup header: mode header not found.");
+        if (Ow > 63) throw new Error(`Unsupported mode count: ${Ow}.`);
+        const Ww = Ow;
+        sw.pos = 0, sw.skipBits(Kw);
+        const Sw = Array(Ww).fill(0);
+        for (let Cw = Ww - 1; Cw >= 0; Cw--) sw.skipBits(40), Sw[Cw] = sw.readBits(1);
         return {
-          modeBlockflags: QK
+          modeBlockflags: Sw
         }
       },
-      EK = (KK, wK, iK) => {
-        switch (KK) {
+      Xw = (ww, dw, xw) => {
+        switch (ww) {
           case "avc":
-            for (const KK of ((KK, wK) => {
-                if (wK.description) {
-                  const iK = 3 & (0, aK.sd)(wK.description)[4];
-                  return sK(KK, iK + 1)
+            for (const ww of ((ww, dw) => {
+                if (dw.description) {
+                  const xw = 3 & (0, Kw.rd)(dw.description)[4];
+                  return mw(ww, xw + 1)
                 }
-                return vK(KK)
-              })(iK, wK)) {
-              const wK = iK[KK.offset],
-                pK = jK(wK);
-              if (pK >= rK.NON_IDR_SLICE && pK <= rK.SLICE_DPC) return "delta";
-              if (pK === rK.IDR) return "key";
-              if (pK === rK.SEI && !(0, aK.Gb)()) {
-                const wK = iK.subarray(KK.offset, KK.offset + KK.length),
-                  pK = tK(wK);
-                let AK = 1;
+                return bw(ww)
+              })(xw, dw)) {
+              const dw = xw[ww.offset],
+                sw = Dw(dw);
+              if (sw >= Ww.NON_IDR_SLICE && sw <= Ww.SLICE_DPC) return "delta";
+              if (sw === Ww.IDR) return "key";
+              if (sw === Ww.SEI && !(0, Kw.Kb)()) {
+                const dw = xw.subarray(ww.offset, ww.offset + ww.length),
+                  sw = Yw(dw);
+                let ow = 1;
                 do {
-                  let KK = 0;
+                  let ww = 0;
                   for (;;) {
-                    const wK = pK[AK++];
-                    if (void 0 === wK) break;
-                    if (KK += wK, wK < 255) break
+                    const dw = sw[ow++];
+                    if (void 0 === dw) break;
+                    if (ww += dw, dw < 255) break
                   }
-                  let wK = 0;
+                  let dw = 0;
                   for (;;) {
-                    const KK = pK[AK++];
-                    if (void 0 === KK) break;
-                    if (wK += KK, KK < 255) break
+                    const ww = sw[ow++];
+                    if (void 0 === ww) break;
+                    if (dw += ww, ww < 255) break
                   }
-                  if (KK === 6) {
-                    const KK = new WK.e(pK);
-                    KK.pos = 8 * AK;
-                    const wK = (0, aK.Lc)(KK),
-                      iK = KK.readBits(1);
-                    if (0 === wK && 1 === iK) return "key"
+                  if (ww === 6) {
+                    const ww = new Cw.b(sw);
+                    ww.pos = 8 * ow;
+                    const dw = (0, Kw.Gc)(ww),
+                      xw = ww.readBits(1);
+                    if (0 === dw && 1 === xw) return "key"
                   }
-                  AK += wK
-                } while (AK < pK.length - 1)
+                  ow += dw
+                } while (ow < sw.length - 1)
               }
             }
             return "delta";
           case "hevc":
-            for (const KK of HK(iK, wK)) {
-              const wK = hK(iK[KK.offset]);
-              if (wK < QK.BLA_W_LP) return "delta";
-              if (wK <= QK.RSV_IRAP_VCL23) return "key"
+            for (const ww of fw(xw, dw)) {
+              const dw = Jw(xw[ww.offset]);
+              if (dw < Sw.BLA_W_LP) return "delta";
+              if (dw <= Sw.RSV_IRAP_VCL23) return "key"
             }
             return "delta";
           case "vp8":
-            return 0 === (1 & iK[0]) ? "key" : "delta";
+            return 0 === (1 & xw[0]) ? "key" : "delta";
           case "vp9": {
-            const KK = new WK.e(iK);
-            if (2 !== KK.readBits(2)) return null;
-            const wK = KK.readBits(1);
-            3 === (KK.readBits(1) << 1) + wK && KK.skipBits(1);
-            if (KK.readBits(1)) return null;
-            return 0 === KK.readBits(1) ? "key" : "delta"
+            const ww = new Cw.b(xw);
+            if (2 !== ww.readBits(2)) return null;
+            const dw = ww.readBits(1);
+            3 === (ww.readBits(1) << 1) + dw && ww.skipBits(1);
+            if (ww.readBits(1)) return null;
+            return 0 === ww.readBits(1) ? "key" : "delta"
           }
           case "av1": {
-            let KK = !1;
+            let ww = !1;
             for (const {
-                type: wK,
-                data: pK
+                type: dw,
+                data: sw
               }
-              of xK(iK))
-              if (1 === wK) {
-                const wK = new WK.e(pK);
-                wK.skipBits(4), KK = !!wK.readBits(1)
-              } else if (3 === wK || 6 === wK || 7 === wK) {
-              if (KK) return "key";
-              const wK = new WK.e(pK);
-              if (wK.readBits(1)) return null;
-              return 0 === wK.readBits(2) ? "key" : "delta"
+              of Qw(xw))
+              if (1 === dw) {
+                const dw = new Cw.b(sw);
+                dw.skipBits(4), ww = !!dw.readBits(1)
+              } else if (3 === dw || 6 === dw || 7 === dw) {
+              if (ww) return "key";
+              const dw = new Cw.b(sw);
+              if (dw.readBits(1)) return null;
+              return 0 === dw.readBits(2) ? "key" : "delta"
             }
             return null
           }
           case "prores":
             return "key";
           default:
-            (0, aK.K)(KK), (0, aK.N)(!1)
+            (0, Kw.O)(ww), (0, Kw.S)(!1)
         }
       };
-    var kK;
-    ! function(KK) {
-      KK[KK.STREAMINFO = 0] = "STREAMINFO", KK[KK.VORBIS_COMMENT = 4] = "VORBIS_COMMENT", KK[KK.PICTURE = 6] = "PICTURE"
-    }(kK || (kK = {}));
-    const lK = (KK, wK, iK) => {
-        const pK = [KK],
-          AK = aK.ld.encode(UK.c);
-        let XK = new Uint8Array(4 + AK.length),
-          VK = new DataView(XK.buffer);
-        VK.setUint32(0, AK.length, !0), XK.set(AK, 4), pK.push(XK);
-        const rK = [],
-          QK = (KK, wK) => {
-            const iK = `${KK}=${wK}`,
-              AK = aK.ld.encode(iK);
-            XK = new Uint8Array(4 + AK.length), VK = new DataView(XK.buffer), VK.setUint32(0, AK.length, !0), XK.set(AK, 4), pK.push(XK), rK.push(KK)
+    var Bw;
+    ! function(ww) {
+      ww[ww.STREAMINFO = 0] = "STREAMINFO", ww[ww.VORBIS_COMMENT = 4] = "VORBIS_COMMENT", ww[ww.PICTURE = 6] = "PICTURE"
+    }(Bw || (Bw = {}));
+    const Lw = (ww, dw, xw) => {
+        const sw = [ww],
+          ow = Kw.ld.encode(Hw.e);
+        let vw = new Uint8Array(4 + ow.length),
+          Ow = new DataView(vw.buffer);
+        Ow.setUint32(0, ow.length, !0), vw.set(ow, 4), sw.push(vw);
+        const Ww = [],
+          Sw = (ww, dw) => {
+            const xw = `${ww}=${dw}`,
+              ow = Kw.ld.encode(xw);
+            vw = new Uint8Array(4 + ow.length), Ow = new DataView(vw.buffer), Ow.setUint32(0, ow.length, !0), vw.set(ow, 4), sw.push(vw), Ww.push(ww)
           };
         for (const {
-            key: UK,
-            value: tK
+            key: Hw,
+            value: Yw
           }
-          of(0, aK.lc)(wK)) switch (UK) {
+          of(0, Kw.oc)(dw)) switch (Hw) {
           case "title":
-            QK("TITLE", tK);
+            Sw("TITLE", Yw);
             break;
           case "description":
-            QK("DESCRIPTION", tK);
+            Sw("DESCRIPTION", Yw);
             break;
           case "artist":
-            QK("ARTIST", tK);
+            Sw("ARTIST", Yw);
             break;
           case "album":
-            QK("ALBUM", tK);
+            Sw("ALBUM", Yw);
             break;
           case "albumArtist":
-            QK("ALBUMARTIST", tK);
+            Sw("ALBUMARTIST", Yw);
             break;
           case "genre":
-            QK("GENRE", tK);
+            Sw("GENRE", Yw);
             break;
           case "date":
-            QK("DATE", tK.toISOString().slice(0, 10));
+            Sw("DATE", Yw.toISOString().slice(0, 10));
             break;
           case "comment":
-            QK("COMMENT", tK);
+            Sw("COMMENT", Yw);
             break;
           case "lyrics":
-            QK("LYRICS", tK);
+            Sw("LYRICS", Yw);
             break;
           case "trackNumber":
-            QK("TRACKNUMBER", tK.toString());
+            Sw("TRACKNUMBER", Yw.toString());
             break;
           case "tracksTotal":
-            QK("TRACKTOTAL", tK.toString());
+            Sw("TRACKTOTAL", Yw.toString());
             break;
           case "discNumber":
-            QK("DISCNUMBER", tK.toString());
+            Sw("DISCNUMBER", Yw.toString());
             break;
           case "discsTotal":
-            QK("DISCTOTAL", tK.toString());
+            Sw("DISCTOTAL", Yw.toString());
             break;
           case "beatsPerMinute":
-            QK("BPM", tK.toString());
+            Sw("BPM", Yw.toString());
             break;
           case "images":
-            if (!iK) break;
-            for (const KK of tK) {
-              const wK = "coverFront" === KK.kind ? 3 : "coverBack" === KK.kind ? 4 : 0,
-                iK = new Uint8Array(KK.mimeType.length);
-              for (let aK = 0; aK < KK.mimeType.length; aK++) iK[aK] = KK.mimeType.charCodeAt(aK);
-              const pK = aK.ld.encode(KK.description ?? ""),
-                AK = new Uint8Array(8 + iK.length + 4 + pK.length + 16 + 4 + KK.data.length),
-                XK = (0, aK.qd)(AK);
-              XK.setUint32(0, wK, !1), XK.setUint32(4, iK.length, !1), AK.set(iK, 8), XK.setUint32(8 + iK.length, pK.length, !1), AK.set(pK, 12 + iK.length), XK.setUint32(28 + iK.length + pK.length, KK.data.length, !1), AK.set(KK.data, 32 + iK.length + pK.length);
-              QK("METADATA_BLOCK_PICTURE", (0, aK.T)(AK))
+            if (!xw) break;
+            for (const ww of Yw) {
+              const dw = "coverFront" === ww.kind ? 3 : "coverBack" === ww.kind ? 4 : 0,
+                xw = new Uint8Array(ww.mimeType.length);
+              for (let Kw = 0; Kw < ww.mimeType.length; Kw++) xw[Kw] = ww.mimeType.charCodeAt(Kw);
+              const sw = Kw.ld.encode(ww.description ?? ""),
+                ow = new Uint8Array(8 + xw.length + 4 + sw.length + 16 + 4 + ww.data.length),
+                vw = (0, Kw.qd)(ow);
+              vw.setUint32(0, dw, !1), vw.setUint32(4, xw.length, !1), ow.set(xw, 8), vw.setUint32(8 + xw.length, sw.length, !1), ow.set(sw, 12 + xw.length), vw.setUint32(28 + xw.length + sw.length, ww.data.length, !1), ow.set(ww.data, 32 + xw.length + sw.length);
+              Sw("METADATA_BLOCK_PICTURE", (0, Kw.Z)(ow))
             }
             break;
           case "raw":
             break;
           default:
-            (0, aK.K)(UK)
+            (0, Kw.O)(Hw)
         }
-        if (wK.raw)
-          for (const aK in wK.raw) {
-            const KK = wK.raw[aK] ?? wK.raw[aK.toLowerCase()];
-            if ("vendor" !== aK && null != KK && !rK.includes(aK))
-              if ("string" === typeof KK) QK(aK, KK);
-              else if (Array.isArray(KK)) {
-              if (KK.every((KK => "string" === typeof KK)))
-                for (const wK of KK) QK(aK, wK)
+        if (dw.raw)
+          for (const Kw in dw.raw) {
+            const ww = dw.raw[Kw] ?? dw.raw[Kw.toLowerCase()];
+            if ("vendor" !== Kw && null != ww && !Ww.includes(Kw))
+              if ("string" === typeof ww) Sw(Kw, ww);
+              else if (Array.isArray(ww)) {
+              if (ww.every((ww => "string" === typeof ww)))
+                for (const dw of ww) Sw(Kw, dw)
             }
           }
-        const WK = new Uint8Array(4);
-        (0, aK.qd)(WK).setUint32(0, rK.length, !0), pK.splice(2, 0, WK);
-        const vK = pK.reduce(((KK, wK) => KK + wK.length), 0),
-          sK = new Uint8Array(vK);
-        let jK = 0;
-        for (const aK of pK) sK.set(aK, jK), jK += aK.length;
-        return sK
+        const Cw = new Uint8Array(4);
+        (0, Kw.qd)(Cw).setUint32(0, Ww.length, !0), sw.splice(2, 0, Cw);
+        const bw = sw.reduce(((ww, dw) => ww + dw.length), 0),
+          mw = new Uint8Array(bw);
+        let Dw = 0;
+        for (const Kw of sw) mw.set(Kw, Dw), Dw += Kw.length;
+        return mw
       },
-      nK = KK => {
-        if (KK.length < 7) return null;
-        if (11 !== KK[0] || 119 !== KK[1]) return null;
-        const wK = new WK.e(KK);
-        wK.skipBits(16), wK.skipBits(16);
-        const iK = wK.readBits(2);
-        if (3 === iK) return null;
-        const pK = wK.readBits(6),
-          aK = wK.readBits(5);
-        if (aK > 8) return null;
-        const AK = wK.readBits(3),
-          XK = wK.readBits(3);
-        0 !== (1 & XK) && 1 !== XK && wK.skipBits(2), 0 !== (4 & XK) && wK.skipBits(2), 2 === XK && wK.skipBits(2);
+      gw = ww => {
+        if (ww.length < 7) return null;
+        if (11 !== ww[0] || 119 !== ww[1]) return null;
+        const dw = new Cw.b(ww);
+        dw.skipBits(16), dw.skipBits(16);
+        const xw = dw.readBits(2);
+        if (3 === xw) return null;
+        const sw = dw.readBits(6),
+          Kw = dw.readBits(5);
+        if (Kw > 8) return null;
+        const ow = dw.readBits(3),
+          vw = dw.readBits(3);
+        0 !== (1 & vw) && 1 !== vw && dw.skipBits(2), 0 !== (4 & vw) && dw.skipBits(2), 2 === vw && dw.skipBits(2);
         return {
-          fscod: iK,
-          bsid: aK,
-          bsmod: AK,
-          acmod: XK,
-          lfeon: wK.readBits(1),
-          bitRateCode: Math.floor(pK / 2)
+          fscod: xw,
+          bsid: Kw,
+          bsmod: ow,
+          acmod: vw,
+          lfeon: dw.readBits(1),
+          bitRateCode: Math.floor(sw / 2)
         }
       },
-      BK = new Uint8Array([5, 4, 65, 67, 45, 51]),
-      Kw = new Uint8Array([5, 4, 69, 65, 67, 51]),
-      ww = [1, 2, 3, 6],
-      iw = KK => {
-        if (KK.length < 6) return null;
-        if (11 !== KK[0] || 119 !== KK[1]) return null;
-        const wK = new WK.e(KK);
-        wK.skipBits(16);
-        const iK = wK.readBits(2);
-        if (wK.skipBits(3), 0 !== iK && 2 !== iK) return null;
-        const pK = wK.readBits(11),
-          aK = wK.readBits(2);
-        let AK, rK = 0;
-        3 === aK ? (rK = wK.readBits(2), AK = 3) : AK = wK.readBits(2);
-        const QK = wK.readBits(3),
-          UK = wK.readBits(1),
-          vK = wK.readBits(5);
-        if (vK < 11 || vK > 16) return null;
-        const sK = ww[AK];
-        let jK;
-        jK = aK < 3 ? XK[aK] / 1e3 : VK[rK] / 1e3;
+      wd = new Uint8Array([5, 4, 65, 67, 45, 51]),
+      dd = new Uint8Array([5, 4, 69, 65, 67, 51]),
+      xd = [1, 2, 3, 6],
+      sd = ww => {
+        if (ww.length < 6) return null;
+        if (11 !== ww[0] || 119 !== ww[1]) return null;
+        const dw = new Cw.b(ww);
+        dw.skipBits(16);
+        const xw = dw.readBits(2);
+        if (dw.skipBits(3), 0 !== xw && 2 !== xw) return null;
+        const sw = dw.readBits(11),
+          Kw = dw.readBits(2);
+        let ow, Ww = 0;
+        3 === Kw ? (Ww = dw.readBits(2), ow = 3) : ow = dw.readBits(2);
+        const Sw = dw.readBits(3),
+          Hw = dw.readBits(1),
+          bw = dw.readBits(5);
+        if (bw < 11 || bw > 16) return null;
+        const mw = xd[ow];
+        let Dw;
+        Dw = Kw < 3 ? vw[Kw] / 1e3 : Ow[Ww] / 1e3;
         return {
-          dataRate: Math.round((pK + 1) * jK / (16 * sK)),
+          dataRate: Math.round((sw + 1) * Dw / (16 * mw)),
           substreams: [{
-            fscod: aK,
-            fscod2: rK,
-            bsid: vK,
+            fscod: Kw,
+            fscod2: Ww,
+            bsid: bw,
             bsmod: 0,
-            acmod: QK,
-            lfeon: UK,
+            acmod: Sw,
+            lfeon: Hw,
             numDepSub: 0,
             chanLoc: 0
           }]
         }
       },
-      pw = [0, 8e3, 16e3, 32e3, 0, 0, 11025, 22050, 44100, 0, 0, 12e3, 24e3, 48e3, 96e3, 192e3],
-      aw = [32e3, 56e3, 64e3, 96e3, 112e3, 128e3, 192e3, 224e3, 256e3, 32e4, 384e3, 448e3, 512e3, 576e3, 64e4, 768e3, 96e4, 1024e3, 1152e3, 128e4, 1344e3, 1408e3, 1411200, 1472e3, 1536e3, 192e4, 2048e3, 3072e3, 384e4, 0, 0, 0],
-      Aw = [16, 16, 20, 20, 0, 24, 24, 0],
-      Xw = [1, 2, 2, 2, 2, 3, 3, 4, 4, 5, 6, 6, 6, 7, 8, 8],
-      Vw = [1, 2, 2, 2, 2, 3, 18, 19, 6, 7, 518, 323, 83, 519, 582, 535],
-      rw = [32e3, 44100, 48e3, 0],
-      Qw = [8e3, 16e3, 32e3, 64e3, 128e3, 22050, 44100, 88200, 176400, 352800, 12e3, 24e3, 48e3, 96e3, 192e3, 384e3],
-      Ww = [512, 1024, 2048, 4096],
-      Uw = KK => {
-        const wK = vw(KK),
-          iK = (0, aK.qd)(KK);
-        let pK = wK ? 4 * Math.ceil(wK.frameSize / 4) : 0,
-          AK = null;
-        for (; pK + 4 <= KK.length && 1683496997 === iK.getUint32(pK);) {
-          const wK = sw(KK.subarray(pK));
-          if (!wK) break;
-          AK ??= wK, pK += wK.frameSize
+      Kd = [0, 8e3, 16e3, 32e3, 0, 0, 11025, 22050, 44100, 0, 0, 12e3, 24e3, 48e3, 96e3, 192e3],
+      od = [32e3, 56e3, 64e3, 96e3, 112e3, 128e3, 192e3, 224e3, 256e3, 32e4, 384e3, 448e3, 512e3, 576e3, 64e4, 768e3, 96e4, 1024e3, 1152e3, 128e4, 1344e3, 1408e3, 1411200, 1472e3, 1536e3, 192e4, 2048e3, 3072e3, 384e4, 0, 0, 0],
+      vd = [16, 16, 20, 20, 0, 24, 24, 0],
+      Od = [1, 2, 2, 2, 2, 3, 3, 4, 4, 5, 6, 6, 6, 7, 8, 8],
+      Wd = [1, 2, 2, 2, 2, 3, 18, 19, 6, 7, 518, 323, 83, 519, 582, 535],
+      Sd = [32e3, 44100, 48e3, 0],
+      Cd = [8e3, 16e3, 32e3, 64e3, 128e3, 22050, 44100, 88200, 176400, 352800, 12e3, 24e3, 48e3, 96e3, 192e3, 384e3],
+      Hd = [512, 1024, 2048, 4096],
+      bd = ww => {
+        const dw = md(ww),
+          xw = (0, Kw.qd)(ww);
+        let sw = dw ? 4 * Math.ceil(dw.frameSize / 4) : 0,
+          ow = null;
+        for (; sw + 4 <= ww.length && 1683496997 === xw.getUint32(sw);) {
+          const dw = Dd(ww.subarray(sw));
+          if (!dw) break;
+          ow ??= dw, sw += dw.frameSize
         }
-        if (wK) return {
-          frameSize: AK ? pK : wK.frameSize,
-          sampleRate: wK.sampleRate,
-          numberOfChannels: wK.numberOfChannels,
-          sampleCount: wK.sampleCount,
-          channelLayout: wK.channelLayout,
-          pcmResolution: wK.pcmResolution,
-          bitRate: wK.bitRate,
-          core: wK,
-          hasExtensions: null !== AK
+        if (dw) return {
+          frameSize: ow ? sw : dw.frameSize,
+          sampleRate: dw.sampleRate,
+          numberOfChannels: dw.numberOfChannels,
+          sampleCount: dw.sampleCount,
+          channelLayout: dw.channelLayout,
+          pcmResolution: dw.pcmResolution,
+          bitRate: dw.bitRate,
+          core: dw,
+          hasExtensions: null !== ow
         };
-        if (!AK?.asset) return null;
+        if (!ow?.asset) return null;
         const {
-          asset: XK
-        } = AK;
+          asset: vw
+        } = ow;
         return {
-          frameSize: pK,
-          sampleRate: XK.sampleRate,
-          numberOfChannels: XK.numberOfChannels,
-          sampleCount: XK.sampleCount,
-          channelLayout: XK.channelLayout,
-          pcmResolution: XK.pcmResolution,
+          frameSize: sw,
+          sampleRate: vw.sampleRate,
+          numberOfChannels: vw.numberOfChannels,
+          sampleCount: vw.sampleCount,
+          channelLayout: vw.channelLayout,
+          pcmResolution: vw.pcmResolution,
           bitRate: 0,
           core: null,
           hasExtensions: !0
         }
       },
-      vw = KK => {
-        if (KK.length < 18) return null;
-        if (127 !== KK[0] || 254 !== KK[1] || 128 !== KK[2] || 1 !== KK[3]) return null;
-        const wK = new WK.e(KK);
-        if (wK.skipBits(32), wK.skipBits(1), 31 !== wK.readBits(5)) return null;
-        const iK = wK.readBits(1),
-          pK = wK.readBits(7) + 1;
-        if (pK % 8 !== 0) return null;
-        const aK = wK.readBits(14) + 1;
-        if (aK < 96) return null;
-        const AK = wK.readBits(6);
-        if (AK >= Xw.length) return null;
-        const XK = pw[wK.readBits(4)];
-        if (0 === XK) return null;
-        const VK = aw[wK.readBits(5)];
-        if (0 !== wK.readBits(1)) return null;
-        wK.skipBits(4), wK.skipBits(5);
-        const rK = wK.readBits(2);
-        if (3 === rK) return null;
-        wK.skipBits(1), iK && wK.skipBits(16), wK.skipBits(7);
-        const QK = Aw[wK.readBits(3)];
-        if (0 === QK) return null;
-        const UK = 0 !== rK;
+      md = ww => {
+        if (ww.length < 18) return null;
+        if (127 !== ww[0] || 254 !== ww[1] || 128 !== ww[2] || 1 !== ww[3]) return null;
+        const dw = new Cw.b(ww);
+        if (dw.skipBits(32), dw.skipBits(1), 31 !== dw.readBits(5)) return null;
+        const xw = dw.readBits(1),
+          sw = dw.readBits(7) + 1;
+        if (sw % 8 !== 0) return null;
+        const Kw = dw.readBits(14) + 1;
+        if (Kw < 96) return null;
+        const ow = dw.readBits(6);
+        if (ow >= Od.length) return null;
+        const vw = Kd[dw.readBits(4)];
+        if (0 === vw) return null;
+        const Ow = od[dw.readBits(5)];
+        if (0 !== dw.readBits(1)) return null;
+        dw.skipBits(4), dw.skipBits(5);
+        const Ww = dw.readBits(2);
+        if (3 === Ww) return null;
+        dw.skipBits(1), xw && dw.skipBits(16), dw.skipBits(7);
+        const Sw = vd[dw.readBits(3)];
+        if (0 === Sw) return null;
+        const Hw = 0 !== Ww;
         return {
-          frameSize: aK,
-          sampleRate: XK,
-          numberOfChannels: Xw[AK] + (UK ? 1 : 0),
-          sampleCount: 32 * pK,
-          channelLayout: Vw[AK] | (UK ? 8 : 0),
-          amode: AK,
-          lfePresent: UK,
-          bitRate: VK,
-          pcmResolution: QK
+          frameSize: Kw,
+          sampleRate: vw,
+          numberOfChannels: Od[ow] + (Hw ? 1 : 0),
+          sampleCount: 32 * sw,
+          channelLayout: Wd[ow] | (Hw ? 8 : 0),
+          amode: ow,
+          lfePresent: Hw,
+          bitRate: Ow,
+          pcmResolution: Sw
         }
       },
-      sw = KK => {
-        if (KK.length < 10) return null;
-        if (100 !== KK[0] || 88 !== KK[1] || 32 !== KK[2] || 37 !== KK[3]) return null;
-        const wK = new WK.e(KK);
-        wK.skipBits(32), wK.skipBits(8);
-        const iK = wK.readBits(2),
-          pK = wK.readBits(1),
-          AK = 8 + 4 * pK,
-          XK = 16 + 4 * pK;
-        wK.skipBits(AK);
-        const VK = wK.readBits(XK) + 1,
-          rK = {
-            frameSize: VK,
+      Dd = ww => {
+        if (ww.length < 10) return null;
+        if (100 !== ww[0] || 88 !== ww[1] || 32 !== ww[2] || 37 !== ww[3]) return null;
+        const dw = new Cw.b(ww);
+        dw.skipBits(32), dw.skipBits(8);
+        const xw = dw.readBits(2),
+          sw = dw.readBits(1),
+          ow = 8 + 4 * sw,
+          vw = 16 + 4 * sw;
+        dw.skipBits(ow);
+        const Ow = dw.readBits(vw) + 1,
+          Ww = {
+            frameSize: Ow,
             asset: null
           };
-        if (!wK.readBits(1)) return rK;
-        const QK = rw[wK.readBits(2)],
-          UK = 512 * (wK.readBits(3) + 1);
-        wK.readBits(1) && wK.skipBits(36);
-        const vK = wK.readBits(3) + 1,
-          sK = wK.readBits(3) + 1,
-          jK = [];
-        for (let aK = 0; aK < vK; aK++) jK.push(wK.readBits(iK + 1));
-        for (const WK of jK) wK.skipBits(8 * (0, aK.Jc)(WK));
-        if (wK.readBits(1)) {
-          wK.skipBits(2);
-          const KK = wK.readBits(2) + 1 << 2,
-            iK = wK.readBits(2) + 1;
-          wK.skipBits(iK * KK)
+        if (!dw.readBits(1)) return Ww;
+        const Sw = Sd[dw.readBits(2)],
+          Hw = 512 * (dw.readBits(3) + 1);
+        dw.readBits(1) && dw.skipBits(36);
+        const bw = dw.readBits(3) + 1,
+          mw = dw.readBits(3) + 1,
+          Dw = [];
+        for (let Kw = 0; Kw < bw; Kw++) Dw.push(dw.readBits(xw + 1));
+        for (const Cw of Dw) dw.skipBits(8 * (0, Kw.Cc)(Cw));
+        if (dw.readBits(1)) {
+          dw.skipBits(2);
+          const ww = dw.readBits(2) + 1 << 2,
+            xw = dw.readBits(2) + 1;
+          dw.skipBits(xw * ww)
         }
-        for (let aK = 0; aK < sK; aK++) wK.skipBits(XK);
-        wK.skipBits(9), wK.skipBits(3), wK.readBits(1) && wK.skipBits(4), wK.readBits(1) && wK.skipBits(24), wK.readBits(1) && wK.skipBits(8 * (wK.readBits(10) + 1));
-        const tK = wK.readBits(5) + 1,
-          RK = Qw[wK.readBits(4)],
-          cK = wK.readBits(8) + 1;
-        let PK = 0;
-        if (wK.readBits(1) && (cK > 2 && wK.skipBits(1), cK > 6 && wK.skipBits(1), wK.readBits(1))) {
-          const KK = wK.readBits(2) + 1 << 2;
-          PK = wK.readBits(KK)
+        for (let Kw = 0; Kw < mw; Kw++) dw.skipBits(vw);
+        dw.skipBits(9), dw.skipBits(3), dw.readBits(1) && dw.skipBits(4), dw.readBits(1) && dw.skipBits(24), dw.readBits(1) && dw.skipBits(8 * (dw.readBits(10) + 1));
+        const Yw = dw.readBits(5) + 1,
+          tw = Cd[dw.readBits(4)],
+          Mw = dw.readBits(8) + 1;
+        let nw = 0;
+        if (dw.readBits(1) && (Mw > 2 && dw.skipBits(1), Mw > 6 && dw.skipBits(1), dw.readBits(1))) {
+          const ww = dw.readBits(2) + 1 << 2;
+          nw = dw.readBits(ww)
         }
-        return 0 === QK || wK.getBitsLeft() < 0 ? rK : {
-          frameSize: VK,
+        return 0 === Sw || dw.getBitsLeft() < 0 ? Ww : {
+          frameSize: Ow,
           asset: {
-            sampleRate: RK,
-            numberOfChannels: cK,
-            sampleCount: Math.round(UK * RK / QK),
-            channelLayout: PK,
-            pcmResolution: tK
+            sampleRate: tw,
+            numberOfChannels: Mw,
+            sampleCount: Math.round(Hw * tw / Sw),
+            channelLayout: nw,
+            pcmResolution: Yw
           }
         }
       },
-      jw = KK => {
-        const wK = new Uint8Array(20),
-          iK = (0, aK.qd)(wK);
-        iK.setUint32(0, KK.sampleRate), iK.setUint32(4, KK.bitRate), iK.setUint32(8, KK.bitRate), wK[12] = KK.pcmResolution;
-        const pK = KK.core && !KK.hasExtensions ? 1 : 0,
-          AK = new WK.e(wK);
-        return AK.seekToByte(13), AK.writeBits(2, Math.max(Ww.indexOf(KK.sampleCount), 0)), AK.writeBits(5, pK), AK.writeBits(1, KK.core?.lfePresent ? 1 : 0), AK.writeBits(6, KK.core?.amode ?? 0), AK.writeBits(14, KK.core ? KK.core.frameSize - 1 : 0), AK.writeBits(1, 0), AK.writeBits(3, 0), AK.writeBits(16, KK.channelLayout), AK.writeBits(1, 0), AK.writeBits(1, 0), AK.writeBits(1, 0), AK.writeBits(5, 0), wK
+      Yd = ww => {
+        const dw = new Uint8Array(20),
+          xw = (0, Kw.qd)(dw);
+        xw.setUint32(0, ww.sampleRate), xw.setUint32(4, ww.bitRate), xw.setUint32(8, ww.bitRate), dw[12] = ww.pcmResolution;
+        const sw = ww.core && !ww.hasExtensions ? 1 : 0,
+          ow = new Cw.b(dw);
+        return ow.seekToByte(13), ow.writeBits(2, Math.max(Hd.indexOf(ww.sampleCount), 0)), ow.writeBits(5, sw), ow.writeBits(1, ww.core?.lfePresent ? 1 : 0), ow.writeBits(6, ww.core?.amode ?? 0), ow.writeBits(14, ww.core ? ww.core.frameSize - 1 : 0), ow.writeBits(1, 0), ow.writeBits(3, 0), ow.writeBits(16, ww.channelLayout), ow.writeBits(1, 0), ow.writeBits(1, 0), ow.writeBits(1, 0), ow.writeBits(5, 0), dw
       }
   },
-  43360: (KK, wK, iK) => {
-    iK.d(wK, {
-      A: () => qK,
-      C: () => YK,
-      G: () => CK,
-      J: () => bK,
-      L: () => NK,
-      P: () => hK,
-      T: () => oK,
-      U: () => FK,
-      X: () => fK,
-      b: () => rK,
-      c: () => WK,
-      f: () => VK,
-      g: () => LK,
-      k: () => XK,
-      l: () => QK,
-      o: () => AK,
-      s: () => vK,
-      v: () => IK,
-      x: () => uK,
-      y: () => gK
+  43426: (ww, dw, xw) => {
+    xw.d(dw, {
+      B: () => Vw,
+      E: () => Pw,
+      F: () => Nw,
+      J: () => Iw,
+      K: () => Uw,
+      N: () => Tw,
+      Q: () => pw,
+      S: () => Jw,
+      V: () => rw,
+      X: () => lw,
+      Y: () => qw,
+      c: () => Ww,
+      g: () => Cw,
+      k: () => Ow,
+      l: () => Ew,
+      n: () => vw,
+      p: () => Sw,
+      t: () => ow,
+      v: () => bw,
+      x: () => yw
     });
-    var pK = iK(43366),
-      aK = iK(43325);
-    const AK = ["avc", "hevc", "vp9", "av1", "vp8", "prores"],
-      XK = ["pcm-s16", "pcm-s16be", "pcm-s24", "pcm-s24be", "pcm-s32", "pcm-s32be", "pcm-f32", "pcm-f32be", "pcm-f64", "pcm-f64be", "pcm-u8", "pcm-s8", "ulaw", "alaw"],
-      VK = ["aac", "opus", "mp3", "vorbis", "flac", "ac3", "eac3", "dts"],
-      rK = [...VK, ...XK],
-      QK = ["webvtt"],
-      WK = [{
+    var sw = xw(43429),
+      Kw = xw(43392);
+    const ow = ["avc", "hevc", "vp9", "av1", "vp8", "prores"],
+      vw = ["pcm-s16", "pcm-s16be", "pcm-s24", "pcm-s24be", "pcm-s32", "pcm-s32be", "pcm-f32", "pcm-f32be", "pcm-f64", "pcm-f64be", "pcm-u8", "pcm-s8", "ulaw", "alaw"],
+      Ow = ["aac", "opus", "mp3", "vorbis", "flac", "ac3", "eac3", "dts"],
+      Ww = [...Ow, ...vw],
+      Sw = ["webvtt"],
+      Cw = [{
         maxMacroblocks: 99,
         maxBitrate: 64e3,
         maxDpbMbs: 396,
@@ -1904,7 +1904,7 @@ export const modules = {
         maxDpbMbs: 696320,
         level: 62
       }],
-      UK = [{
+      Hw = [{
         maxPictureSize: 36864,
         maxBitrate: 128e3,
         tier: "L",
@@ -2010,7 +2010,7 @@ export const modules = {
         tier: "H",
         level: 186
       }],
-      vK = [{
+      bw = [{
         maxPictureSize: 36864,
         maxBitrate: 2e5,
         level: 10
@@ -2067,7 +2067,7 @@ export const modules = {
         maxBitrate: 48e7,
         level: 62
       }],
-      sK = [{
+      mw = [{
         maxPictureSize: 147456,
         maxBitrate: 15e5,
         tier: "M",
@@ -2188,11 +2188,11 @@ export const modules = {
         tier: "H",
         level: 19
       }],
-      jK = ".01.01.01.01.00",
-      tK = ".0.110.01.01.01.0",
-      RK = ["ap4x", "ap4h", "apch", "apcn", "apcs", "apco"],
-      cK = ["dtsc", "dtsh", "dtsl", "dtse"],
-      PK = [{
+      Dw = ".01.01.01.01.00",
+      Yw = ".0.110.01.01.01.0",
+      tw = ["ap4x", "ap4h", "apch", "apcn", "apcs", "apco"],
+      Mw = ["dtsc", "dtsh", "dtsl", "dtse"],
+      nw = [{
         fourCc: "apco",
         bitrate: 45e6,
         alpha: !1
@@ -2217,451 +2217,451 @@ export const modules = {
         bitrate: 5e8,
         alpha: !0
       }],
-      uK = (KK, wK, iK, pK, AK) => {
-        if ("avc" === KK) {
-          const KK = 100,
-            AK = Math.ceil(wK / 16) * Math.ceil(iK / 16),
-            XK = WK.find((KK => AK <= KK.maxMacroblocks && pK <= KK.maxBitrate)) ?? (0, aK.oc)(WK),
-            VK = XK ? XK.level : 0;
-          return `avc1.${KK.toString(16).padStart(2,"0")}${"00"}${VK.toString(16).padStart(2,"0")}`
+      Vw = (ww, dw, xw, sw, ow) => {
+        if ("avc" === ww) {
+          const ww = 100,
+            ow = Math.ceil(dw / 16) * Math.ceil(xw / 16),
+            vw = Cw.find((ww => ow <= ww.maxMacroblocks && sw <= ww.maxBitrate)) ?? (0, Kw.pc)(Cw),
+            Ow = vw ? vw.level : 0;
+          return `avc1.${ww.toString(16).padStart(2,"0")}${"00"}${Ow.toString(16).padStart(2,"0")}`
         }
-        if ("hevc" === KK) {
-          const KK = "",
-            AK = 1,
-            XK = "6",
-            VK = wK * iK,
-            rK = UK.find((KK => VK <= KK.maxPictureSize && pK <= KK.maxBitrate)) ?? (0, aK.oc)(UK),
-            QK = "B0";
-          return `hev1.${KK}${AK}.${XK}.${rK.tier}${rK.level}.${QK}`
+        if ("hevc" === ww) {
+          const ww = "",
+            ow = 1,
+            vw = "6",
+            Ow = dw * xw,
+            Ww = Hw.find((ww => Ow <= ww.maxPictureSize && sw <= ww.maxBitrate)) ?? (0, Kw.pc)(Hw),
+            Sw = "B0";
+          return `hev1.${ww}${ow}.${vw}.${Ww.tier}${Ww.level}.${Sw}`
         }
-        if ("vp8" === KK) return "vp8";
-        if ("vp9" === KK) {
-          const KK = wK * iK,
-            AK = "08";
-          return `vp09.${"00"}.${(vK.find((wK=>KK<=wK.maxPictureSize&&pK<=wK.maxBitrate))??(0,aK.oc)(vK)).level.toString().padStart(2,"0")}.${AK}`
+        if ("vp8" === ww) return "vp8";
+        if ("vp9" === ww) {
+          const ww = dw * xw,
+            ow = "08";
+          return `vp09.${"00"}.${(bw.find((dw=>ww<=dw.maxPictureSize&&sw<=dw.maxBitrate))??(0,Kw.pc)(bw)).level.toString().padStart(2,"0")}.${ow}`
         }
-        if ("av1" === KK) {
-          const KK = 0,
-            AK = wK * iK,
-            XK = sK.find((KK => AK <= KK.maxPictureSize && pK <= KK.maxBitrate)) ?? (0, aK.oc)(sK),
-            VK = "08";
-          return `av01.${KK}.${XK.level.toString().padStart(2,"0")}${XK.tier}.${VK}`
+        if ("av1" === ww) {
+          const ww = 0,
+            ow = dw * xw,
+            vw = mw.find((ww => ow <= ww.maxPictureSize && sw <= ww.maxBitrate)) ?? (0, Kw.pc)(mw),
+            Ow = "08";
+          return `av01.${ww}.${vw.level.toString().padStart(2,"0")}${vw.tier}.${Ow}`
         }
-        if ("prores" === KK) {
-          const KK = 2073600,
-            aK = Math.pow(wK * iK / KK, .95),
-            XK = PK.filter((KK => KK.alpha === AK));
-          let VK = XK[0].fourCc,
-            rK = 1 / 0;
+        if ("prores" === ww) {
+          const ww = 2073600,
+            Kw = Math.pow(dw * xw / ww, .95),
+            vw = nw.filter((ww => ww.alpha === ow));
+          let Ow = vw[0].fourCc,
+            Ww = 1 / 0;
           for (const {
-              fourCc: wK,
-              bitrate: iK
+              fourCc: dw,
+              bitrate: xw
             }
-            of XK) {
-            const KK = Math.abs(iK * aK - pK);
-            KK < rK && (rK = KK, VK = wK)
+            of vw) {
+            const ww = Math.abs(xw * Kw - sw);
+            ww < Ww && (Ww = ww, Ow = dw)
           }
-          return VK
+          return Ow
         }
-        throw (0, aK.K)(KK), new TypeError(`Unhandled codec '${String(KK)}'.`)
+        throw (0, Kw.O)(ww), new TypeError(`Unhandled codec '${String(ww)}'.`)
       },
-      YK = KK => {
-        const wK = KK.split(".");
-        return [1, 1, Number(wK[1]), 2, 1, Number(wK[2]), 3, 1, Number(wK[3]), 4, 1, wK[4] ? Number(wK[4]) : 1]
+      Iw = ww => {
+        const dw = ww.split(".");
+        return [1, 1, Number(dw[1]), 2, 1, Number(dw[2]), 3, 1, Number(dw[3]), 4, 1, dw[4] ? Number(dw[4]) : 1]
       },
-      qK = KK => {
-        const wK = KK.split("."),
-          iK = Number(wK[1]),
-          pK = wK[2],
-          aK = (iK << 5) + Number(pK.slice(0, -1)),
-          AK = "H" === pK.slice(-1) ? 1 : 0,
-          XK = Number(wK[3]);
-        return [129, aK, (AK << 7) + ((8 === XK ? 0 : 1) << 6) + ((12 === XK ? 1 : 0) << 5) + ((wK[4] ? Number(wK[4]) : 0) << 4) + ((wK[5] ? Number(wK[5][0]) : 1) << 3) + ((wK[5] ? Number(wK[5][1]) : 1) << 2) + (wK[5] ? Number(wK[5][2]) : 0), 0]
+      Nw = ww => {
+        const dw = ww.split("."),
+          xw = Number(dw[1]),
+          sw = dw[2],
+          Kw = (xw << 5) + Number(sw.slice(0, -1)),
+          ow = "H" === sw.slice(-1) ? 1 : 0,
+          vw = Number(dw[3]);
+        return [129, Kw, (ow << 7) + ((8 === vw ? 0 : 1) << 6) + ((12 === vw ? 1 : 0) << 5) + ((dw[4] ? Number(dw[4]) : 0) << 4) + ((dw[5] ? Number(dw[5][0]) : 1) << 3) + ((dw[5] ? Number(dw[5][1]) : 1) << 2) + (dw[5] ? Number(dw[5][2]) : 0), 0]
       },
-      gK = KK => {
+      Pw = ww => {
         const {
-          codec: wK,
-          codecDescription: iK,
-          colorSpace: AK,
-          avcCodecInfo: XK,
-          hevcCodecInfo: VK,
-          vp9CodecInfo: rK,
-          av1CodecInfo: QK,
-          proresFormat: WK
-        } = KK;
-        if ("avc" === wK) {
-          if ((0, aK.N)(null !== KK.avcType), XK) {
-            const wK = new Uint8Array([XK.avcProfileIndication, XK.profileCompatibility, XK.avcLevelIndication]);
-            return `avc${KK.avcType}.${(0,aK.X)(wK)}`
+          codec: dw,
+          codecDescription: xw,
+          colorSpace: ow,
+          avcCodecInfo: vw,
+          hevcCodecInfo: Ow,
+          vp9CodecInfo: Ww,
+          av1CodecInfo: Sw,
+          proresFormat: Cw
+        } = ww;
+        if ("avc" === dw) {
+          if ((0, Kw.S)(null !== ww.avcType), vw) {
+            const dw = new Uint8Array([vw.avcProfileIndication, vw.profileCompatibility, vw.avcLevelIndication]);
+            return `avc${ww.avcType}.${(0,Kw.bb)(dw)}`
           }
-          if (!iK || iK.byteLength < 4) throw new TypeError("AVC decoder description is not provided or is not at least 4 bytes long.");
-          return `avc${KK.avcType}.${(0,aK.X)(iK.subarray(1,4))}`
+          if (!xw || xw.byteLength < 4) throw new TypeError("AVC decoder description is not provided or is not at least 4 bytes long.");
+          return `avc${ww.avcType}.${(0,Kw.bb)(xw.subarray(1,4))}`
         }
-        if ("hevc" === wK) {
-          let KK, wK, pK, AK, XK, rK;
-          if (VK) KK = VK.generalProfileSpace, wK = VK.generalProfileIdc, pK = (0, aK.Nc)(VK.generalProfileCompatibilityFlags), AK = VK.generalTierFlag, XK = VK.generalLevelIdc, rK = [...VK.generalConstraintIndicatorFlags];
+        if ("hevc" === dw) {
+          let ww, dw, sw, ow, vw, Ww;
+          if (Ow) ww = Ow.generalProfileSpace, dw = Ow.generalProfileIdc, sw = (0, Kw.Lc)(Ow.generalProfileCompatibilityFlags), ow = Ow.generalTierFlag, vw = Ow.generalLevelIdc, Ww = [...Ow.generalConstraintIndicatorFlags];
           else {
-            if (!iK || iK.byteLength < 23) throw new TypeError("HEVC decoder description is not provided or is not at least 23 bytes long.");
-            const VK = (0, aK.qd)(iK),
-              QK = VK.getUint8(1);
-            KK = QK >> 6 & 3, wK = 31 & QK, pK = (0, aK.Nc)(VK.getUint32(2)), AK = QK >> 5 & 1, XK = VK.getUint8(12), rK = [];
-            for (let KK = 0; KK < 6; KK++) rK.push(VK.getUint8(6 + KK))
+            if (!xw || xw.byteLength < 23) throw new TypeError("HEVC decoder description is not provided or is not at least 23 bytes long.");
+            const Ow = (0, Kw.qd)(xw),
+              Sw = Ow.getUint8(1);
+            ww = Sw >> 6 & 3, dw = 31 & Sw, sw = (0, Kw.Lc)(Ow.getUint32(2)), ow = Sw >> 5 & 1, vw = Ow.getUint8(12), Ww = [];
+            for (let ww = 0; ww < 6; ww++) Ww.push(Ow.getUint8(6 + ww))
           }
-          let QK = "hev1.";
-          for (QK += ["", "A", "B", "C"][KK] + wK, QK += ".", QK += pK.toString(16).toUpperCase(), QK += ".", QK += 0 === AK ? "L" : "H", QK += XK; rK.length > 0 && 0 === rK[rK.length - 1];) rK.pop();
-          return rK.length > 0 && (QK += ".", QK += rK.map((KK => KK.toString(16).toUpperCase())).join(".")), QK
+          let Sw = "hev1.";
+          for (Sw += ["", "A", "B", "C"][ww] + dw, Sw += ".", Sw += sw.toString(16).toUpperCase(), Sw += ".", Sw += 0 === ow ? "L" : "H", Sw += vw; Ww.length > 0 && 0 === Ww[Ww.length - 1];) Ww.pop();
+          return Ww.length > 0 && (Sw += ".", Sw += Ww.map((ww => ww.toString(16).toUpperCase())).join(".")), Sw
         }
-        if ("vp8" === wK) return "vp8";
-        if ("vp9" === wK) {
-          if (!rK) {
-            const wK = KK.width * KK.height;
-            let iK = (0, aK.oc)(vK).level;
-            for (const KK of vK)
-              if (wK <= KK.maxPictureSize) {
-                iK = KK.level;
+        if ("vp8" === dw) return "vp8";
+        if ("vp9" === dw) {
+          if (!Ww) {
+            const dw = ww.width * ww.height;
+            let xw = (0, Kw.pc)(bw).level;
+            for (const ww of bw)
+              if (dw <= ww.maxPictureSize) {
+                xw = ww.level;
                 break
-              } return `vp09.00.${iK.toString().padStart(2,"0")}.08`
+              } return `vp09.00.${xw.toString().padStart(2,"0")}.08`
           }
-          let wK = `vp09.${rK.profile.toString().padStart(2,"0")}.${rK.level.toString().padStart(2,"0")}.${rK.bitDepth.toString().padStart(2,"0")}.${rK.chromaSubsampling.toString().padStart(2,"0")}`;
-          return wK += `.${rK.colourPrimaries.toString().padStart(2,"0")}.${rK.transferCharacteristics.toString().padStart(2,"0")}.${rK.matrixCoefficients.toString().padStart(2,"0")}.${rK.videoFullRangeFlag.toString().padStart(2,"0")}`, wK.endsWith(jK) && (wK = wK.slice(0, -15)), wK
+          let dw = `vp09.${Ww.profile.toString().padStart(2,"0")}.${Ww.level.toString().padStart(2,"0")}.${Ww.bitDepth.toString().padStart(2,"0")}.${Ww.chromaSubsampling.toString().padStart(2,"0")}`;
+          return dw += `.${Ww.colourPrimaries.toString().padStart(2,"0")}.${Ww.transferCharacteristics.toString().padStart(2,"0")}.${Ww.matrixCoefficients.toString().padStart(2,"0")}.${Ww.videoFullRangeFlag.toString().padStart(2,"0")}`, dw.endsWith(Dw) && (dw = dw.slice(0, -15)), dw
         }
-        if ("av1" === wK) {
-          if (!QK) {
-            const wK = KK.width * KK.height;
-            let iK = (0, aK.oc)(vK).level;
-            for (const KK of vK)
-              if (wK <= KK.maxPictureSize) {
-                iK = KK.level;
+        if ("av1" === dw) {
+          if (!Sw) {
+            const dw = ww.width * ww.height;
+            let xw = (0, Kw.pc)(bw).level;
+            for (const ww of bw)
+              if (dw <= ww.maxPictureSize) {
+                xw = ww.level;
                 break
-              } return `av01.0.${iK.toString().padStart(2,"0")}M.08`
+              } return `av01.0.${xw.toString().padStart(2,"0")}M.08`
           }
-          const wK = QK.profile,
-            iK = QK.level.toString().padStart(2, "0"),
-            XK = QK.tier ? "H" : "M",
-            VK = QK.bitDepth.toString().padStart(2, "0"),
-            rK = QK.monochrome ? "1" : "0",
-            WK = 100 * QK.chromaSubsamplingX + 10 * QK.chromaSubsamplingY + 1 * (QK.chromaSubsamplingX && QK.chromaSubsamplingY ? QK.chromaSamplePosition : 0);
-          let UK, sK, jK, RK;
-          (0, pK.o)(QK) ? (UK = QK.colourPrimaries, sK = QK.transferCharacteristics, jK = QK.matrixCoefficients, RK = QK.videoFullRangeFlag) : (UK = AK?.primaries ? aK.f[AK.primaries] : 1, sK = AK?.transfer ? aK.u[AK.transfer] : 1, jK = AK?.matrix ? aK.n[AK.matrix] : 1, RK = AK?.fullRange ? 1 : 0);
-          let cK = `av01.${wK}.${iK}${XK}.${VK}`;
-          return cK += `.${rK}.${WK.toString().padStart(3,"0")}`, cK += `.${UK.toString().padStart(2,"0")}`, cK += `.${sK.toString().padStart(2,"0")}`, cK += `.${jK.toString().padStart(2,"0")}`, cK += `.${RK}`, cK.endsWith(tK) && (cK = cK.slice(0, -17)), cK
+          const dw = Sw.profile,
+            xw = Sw.level.toString().padStart(2, "0"),
+            vw = Sw.tier ? "H" : "M",
+            Ow = Sw.bitDepth.toString().padStart(2, "0"),
+            Ww = Sw.monochrome ? "1" : "0",
+            Cw = 100 * Sw.chromaSubsamplingX + 10 * Sw.chromaSubsamplingY + 1 * (Sw.chromaSubsamplingX && Sw.chromaSubsamplingY ? Sw.chromaSamplePosition : 0);
+          let Hw, mw, Dw, tw;
+          (0, sw.q)(Sw) ? (Hw = Sw.colourPrimaries, mw = Sw.transferCharacteristics, Dw = Sw.matrixCoefficients, tw = Sw.videoFullRangeFlag) : (Hw = ow?.primaries ? Kw.h[ow.primaries] : 1, mw = ow?.transfer ? Kw.A[ow.transfer] : 1, Dw = ow?.matrix ? Kw.s[ow.matrix] : 1, tw = ow?.fullRange ? 1 : 0);
+          let Mw = `av01.${dw}.${xw}${vw}.${Ow}`;
+          return Mw += `.${Ww}.${Cw.toString().padStart(3,"0")}`, Mw += `.${Hw.toString().padStart(2,"0")}`, Mw += `.${mw.toString().padStart(2,"0")}`, Mw += `.${Dw.toString().padStart(2,"0")}`, Mw += `.${tw}`, Mw.endsWith(Yw) && (Mw = Mw.slice(0, -17)), Mw
         }
-        if ("prores" === wK) return WK ?? "apch";
-        throw null !== wK && (0, aK.K)(wK), new TypeError(`Unhandled codec '${wK}'.`)
+        if ("prores" === dw) return Cw ?? "apch";
+        throw null !== dw && (0, Kw.O)(dw), new TypeError(`Unhandled codec '${dw}'.`)
       },
-      IK = (KK, wK, iK) => {
-        if ("aac" === KK) return wK >= 2 && iK <= 24e3 ? "mp4a.40.29" : iK <= 24e3 ? "mp4a.40.5" : "mp4a.40.2";
-        if ("mp3" === KK) return "mp3";
-        if ("opus" === KK) return "opus";
-        if ("vorbis" === KK) return "vorbis";
-        if ("flac" === KK) return "flac";
-        if ("ac3" === KK) return "ac-3";
-        if ("eac3" === KK) return "ec-3";
-        if ("dts" === KK) return "dtsc";
-        if (XK.includes(KK)) return KK;
-        throw new TypeError(`Unhandled codec '${KK}'.`)
+      yw = (ww, dw, xw) => {
+        if ("aac" === ww) return dw >= 2 && xw <= 24e3 ? "mp4a.40.29" : xw <= 24e3 ? "mp4a.40.5" : "mp4a.40.2";
+        if ("mp3" === ww) return "mp3";
+        if ("opus" === ww) return "opus";
+        if ("vorbis" === ww) return "vorbis";
+        if ("flac" === ww) return "flac";
+        if ("ac3" === ww) return "ac-3";
+        if ("eac3" === ww) return "ec-3";
+        if ("dts" === ww) return "dtsc";
+        if (vw.includes(ww)) return ww;
+        throw new TypeError(`Unhandled codec '${ww}'.`)
       },
-      LK = 48e3,
-      HK = /^pcm-([usf])(\d+)(be)?$/,
-      hK = KK => {
-        if ((0, aK.N)(XK.includes(KK)), "ulaw" === KK) return {
+      Ew = 48e3,
+      fw = /^pcm-([usf])(\d+)(be)?$/,
+      Jw = ww => {
+        if ((0, Kw.S)(vw.includes(ww)), "ulaw" === ww) return {
           dataType: "ulaw",
           sampleSize: 1,
           littleEndian: !0,
           silentValue: 255
         };
-        if ("alaw" === KK) return {
+        if ("alaw" === ww) return {
           dataType: "alaw",
           sampleSize: 1,
           littleEndian: !0,
           silentValue: 213
         };
-        const wK = HK.exec(KK);
-        let iK;
-        (0, aK.N)(wK), iK = "u" === wK[1] ? "unsigned" : "s" === wK[1] ? "signed" : "float";
+        const dw = fw.exec(ww);
+        let xw;
+        (0, Kw.S)(dw), xw = "u" === dw[1] ? "unsigned" : "s" === dw[1] ? "signed" : "float";
         return {
-          dataType: iK,
-          sampleSize: Number(wK[2]) / 8,
-          littleEndian: "be" !== wK[3],
-          silentValue: "pcm-u8" === KK ? 128 : 0
+          dataType: xw,
+          sampleSize: Number(dw[2]) / 8,
+          littleEndian: "be" !== dw[3],
+          silentValue: "pcm-u8" === ww ? 128 : 0
         }
       },
-      NK = KK => KK.startsWith("avc1") || KK.startsWith("avc3") ? "avc" : KK.startsWith("hev1") || KK.startsWith("hvc1") ? "hevc" : "vp8" === KK ? "vp8" : KK.startsWith("vp09") ? "vp9" : KK.startsWith("av01") ? "av1" : RK.includes(KK) ? "prores" : "mp3" === KK || "mp4a.69" === KK || "mp4a.6B" === KK || "mp4a.6b" === KK || "mp4a.40.34" === KK ? "mp3" : KK.startsWith("mp4a.40.") || "mp4a.67" === KK ? "aac" : "opus" === KK || "Opus" === KK ? "opus" : "vorbis" === KK ? "vorbis" : "flac" === KK ? "flac" : "ac-3" === KK || "ac3" === KK ? "ac3" : "ec-3" === KK || "eac3" === KK ? "eac3" : cK.includes(KK) ? "dts" : "ulaw" === KK ? "ulaw" : "alaw" === KK ? "alaw" : HK.test(KK) ? KK : "webvtt" === KK ? "webvtt" : null,
-      bK = KK => "avc" === KK ? {
+      pw = ww => ww.startsWith("avc1") || ww.startsWith("avc3") ? "avc" : ww.startsWith("hev1") || ww.startsWith("hvc1") ? "hevc" : "vp8" === ww ? "vp8" : ww.startsWith("vp09") ? "vp9" : ww.startsWith("av01") ? "av1" : tw.includes(ww) ? "prores" : "mp3" === ww || "mp4a.69" === ww || "mp4a.6B" === ww || "mp4a.6b" === ww || "mp4a.40.34" === ww ? "mp3" : ww.startsWith("mp4a.40.") || "mp4a.67" === ww ? "aac" : "opus" === ww || "Opus" === ww ? "opus" : "vorbis" === ww ? "vorbis" : "flac" === ww ? "flac" : "ac-3" === ww || "ac3" === ww ? "ac3" : "ec-3" === ww || "eac3" === ww ? "eac3" : Mw.includes(ww) ? "dts" : "ulaw" === ww ? "ulaw" : "alaw" === ww ? "alaw" : fw.test(ww) ? ww : "webvtt" === ww ? "webvtt" : null,
+      Tw = ww => "avc" === ww ? {
         avc: {
           format: "avc"
         }
-      } : "hevc" === KK ? {
+      } : "hevc" === ww ? {
         hevc: {
           format: "hevc"
         }
       } : {},
-      CK = KK => "aac" === KK ? {
+      Uw = ww => "aac" === ww ? {
         aac: {
           format: "aac"
         }
-      } : "opus" === KK ? {
+      } : "opus" === ww ? {
         opus: {
           format: "opus"
         }
       } : {},
-      DK = ["avc1", "avc3", "hev1", "hvc1", "vp8", "vp09", "av01", ...RK],
-      JK = /^(avc1|avc3)\.[0-9a-fA-F]{6}$/,
-      MK = /^(hev1|hvc1)\.(?:[ABC]?\d+)\.[0-9a-fA-F]{1,8}\.[LH]\d+(?:\.[0-9a-fA-F]{1,2}){0,6}$/,
-      OK = /^vp09(?:\.\d{2}){3}(?:(?:\.\d{2}){5})?$/,
-      dK = /^av01\.\d\.\d{2}[MH]\.\d{2}(?:\.\d\.\d{3}\.\d{2}\.\d{2}\.\d{2}\.\d)?$/,
-      fK = (KK, wK) => {
-        if (!KK) throw new TypeError("Video chunk metadata must be provided.");
-        if ("object" !== typeof KK) throw new TypeError("Video chunk metadata must be an object.");
-        if (!KK.decoderConfig) throw new TypeError("Video chunk metadata must include a decoder configuration.");
-        if ("object" !== typeof KK.decoderConfig) throw new TypeError("Video chunk metadata decoder configuration must be an object.");
-        if ("string" !== typeof KK.decoderConfig.codec) throw new TypeError("Video chunk metadata decoder configuration must specify a codec string.");
-        if (!DK.some((wK => KK.decoderConfig.codec.startsWith(wK)))) throw new TypeError("Video chunk metadata decoder configuration codec string must be a valid video codec string as specified in the Mediabunny Codec Registry.");
-        if (!Number.isInteger(KK.decoderConfig.codedWidth) || KK.decoderConfig.codedWidth <= 0) throw new TypeError("Video chunk metadata decoder configuration must specify a valid codedWidth (positive integer).");
-        if (!Number.isInteger(KK.decoderConfig.codedHeight) || KK.decoderConfig.codedHeight <= 0) throw new TypeError("Video chunk metadata decoder configuration must specify a valid codedHeight (positive integer).");
-        if (void 0 !== KK.decoderConfig.displayAspectWidth && (!Number.isInteger(KK.decoderConfig.displayAspectWidth) || KK.decoderConfig.displayAspectWidth <= 0)) throw new TypeError("Video chunk metadata decoder configuration displayAspectWidth, when defined, must be a positive integer.");
-        if (void 0 !== KK.decoderConfig.displayAspectHeight && (!Number.isInteger(KK.decoderConfig.displayAspectHeight) || KK.decoderConfig.displayAspectHeight <= 0)) throw new TypeError("Video chunk metadata decoder configuration displayAspectHeight, when defined, must be a positive integer.");
-        if (void 0 !== KK.decoderConfig.displayAspectWidth !== (void 0 !== KK.decoderConfig.displayAspectHeight)) throw new TypeError("Video chunk metadata decoder configuration must specify both displayAspectWidth and displayAspectHeight, or neither.");
-        if (void 0 !== KK.decoderConfig.description && !(0, aK.Eb)(KK.decoderConfig.description)) throw new TypeError("Video chunk metadata decoder configuration description, when defined, must be an ArrayBuffer or an ArrayBuffer view.");
-        if (void 0 !== KK.decoderConfig.colorSpace) {
+      iw = ["avc1", "avc3", "hev1", "hvc1", "vp8", "vp09", "av01", ...tw],
+      aw = /^(avc1|avc3)\.[0-9a-fA-F]{6}$/,
+      Aw = /^(hev1|hvc1)\.(?:[ABC]?\d+)\.[0-9a-fA-F]{1,8}\.[LH]\d+(?:\.[0-9a-fA-F]{1,2}){0,6}$/,
+      jw = /^vp09(?:\.\d{2}){3}(?:(?:\.\d{2}){5})?$/,
+      hw = /^av01\.\d\.\d{2}[MH]\.\d{2}(?:\.\d\.\d{3}\.\d{2}\.\d{2}\.\d{2}\.\d)?$/,
+      qw = (ww, dw) => {
+        if (!ww) throw new TypeError("Video chunk metadata must be provided.");
+        if ("object" !== typeof ww) throw new TypeError("Video chunk metadata must be an object.");
+        if (!ww.decoderConfig) throw new TypeError("Video chunk metadata must include a decoder configuration.");
+        if ("object" !== typeof ww.decoderConfig) throw new TypeError("Video chunk metadata decoder configuration must be an object.");
+        if ("string" !== typeof ww.decoderConfig.codec) throw new TypeError("Video chunk metadata decoder configuration must specify a codec string.");
+        if (!iw.some((dw => ww.decoderConfig.codec.startsWith(dw)))) throw new TypeError("Video chunk metadata decoder configuration codec string must be a valid video codec string as specified in the Mediabunny Codec Registry.");
+        if (!Number.isInteger(ww.decoderConfig.codedWidth) || ww.decoderConfig.codedWidth <= 0) throw new TypeError("Video chunk metadata decoder configuration must specify a valid codedWidth (positive integer).");
+        if (!Number.isInteger(ww.decoderConfig.codedHeight) || ww.decoderConfig.codedHeight <= 0) throw new TypeError("Video chunk metadata decoder configuration must specify a valid codedHeight (positive integer).");
+        if (void 0 !== ww.decoderConfig.displayAspectWidth && (!Number.isInteger(ww.decoderConfig.displayAspectWidth) || ww.decoderConfig.displayAspectWidth <= 0)) throw new TypeError("Video chunk metadata decoder configuration displayAspectWidth, when defined, must be a positive integer.");
+        if (void 0 !== ww.decoderConfig.displayAspectHeight && (!Number.isInteger(ww.decoderConfig.displayAspectHeight) || ww.decoderConfig.displayAspectHeight <= 0)) throw new TypeError("Video chunk metadata decoder configuration displayAspectHeight, when defined, must be a positive integer.");
+        if (void 0 !== ww.decoderConfig.displayAspectWidth !== (void 0 !== ww.decoderConfig.displayAspectHeight)) throw new TypeError("Video chunk metadata decoder configuration must specify both displayAspectWidth and displayAspectHeight, or neither.");
+        if (void 0 !== ww.decoderConfig.description && !(0, Kw.Gb)(ww.decoderConfig.description)) throw new TypeError("Video chunk metadata decoder configuration description, when defined, must be an ArrayBuffer or an ArrayBuffer view.");
+        if (void 0 !== ww.decoderConfig.colorSpace) {
           const {
-            colorSpace: wK
-          } = KK.decoderConfig;
-          if ("object" !== typeof wK) throw new TypeError("Video chunk metadata decoder configuration colorSpace, when provided, must be an object.");
-          const iK = Object.keys(aK.f);
-          if (null != wK.primaries && !iK.includes(wK.primaries)) throw new TypeError(`Video chunk metadata decoder configuration colorSpace primaries, when defined, must be one of ${iK.join(", ")}.`);
-          const pK = Object.keys(aK.u);
-          if (null != wK.transfer && !pK.includes(wK.transfer)) throw new TypeError(`Video chunk metadata decoder configuration colorSpace transfer, when defined, must be one of ${pK.join(", ")}.`);
-          const AK = Object.keys(aK.n);
-          if (null != wK.matrix && !AK.includes(wK.matrix)) throw new TypeError(`Video chunk metadata decoder configuration colorSpace matrix, when defined, must be one of ${AK.join(", ")}.`);
-          if (null != wK.fullRange && "boolean" !== typeof wK.fullRange) throw new TypeError("Video chunk metadata decoder configuration colorSpace fullRange, when defined, must be a boolean.")
+            colorSpace: dw
+          } = ww.decoderConfig;
+          if ("object" !== typeof dw) throw new TypeError("Video chunk metadata decoder configuration colorSpace, when provided, must be an object.");
+          const xw = Object.keys(Kw.h);
+          if (null != dw.primaries && !xw.includes(dw.primaries)) throw new TypeError(`Video chunk metadata decoder configuration colorSpace primaries, when defined, must be one of ${xw.join(", ")}.`);
+          const sw = Object.keys(Kw.A);
+          if (null != dw.transfer && !sw.includes(dw.transfer)) throw new TypeError(`Video chunk metadata decoder configuration colorSpace transfer, when defined, must be one of ${sw.join(", ")}.`);
+          const ow = Object.keys(Kw.s);
+          if (null != dw.matrix && !ow.includes(dw.matrix)) throw new TypeError(`Video chunk metadata decoder configuration colorSpace matrix, when defined, must be one of ${ow.join(", ")}.`);
+          if (null != dw.fullRange && "boolean" !== typeof dw.fullRange) throw new TypeError("Video chunk metadata decoder configuration colorSpace fullRange, when defined, must be a boolean.")
         }
-        if (KK.decoderConfig.codec.startsWith("avc1") || KK.decoderConfig.codec.startsWith("avc3")) {
-          if (!JK.test(KK.decoderConfig.codec)) throw new TypeError("Video chunk metadata decoder configuration codec string for AVC must be a valid AVC codec string as specified in Section 3.4 of RFC 6381.")
-        } else if (KK.decoderConfig.codec.startsWith("hev1") || KK.decoderConfig.codec.startsWith("hvc1")) {
-          if (!MK.test(KK.decoderConfig.codec)) throw new TypeError("Video chunk metadata decoder configuration codec string for HEVC must be a valid HEVC codec string as specified in Section E.3 of ISO 14496-15.")
-        } else if (KK.decoderConfig.codec.startsWith("vp8")) {
-          if ("vp8" !== KK.decoderConfig.codec) throw new TypeError('Video chunk metadata decoder configuration codec string for VP8 must be "vp8".')
-        } else if (KK.decoderConfig.codec.startsWith("vp09")) {
-          if (!OK.test(KK.decoderConfig.codec)) throw new TypeError('Video chunk metadata decoder configuration codec string for VP9 must be a valid VP9 codec string as specified in Section "Codecs Parameter String" of https://www.webmproject.org/vp9/mp4/.')
-        } else if (KK.decoderConfig.codec.startsWith("av01")) {
-          if (!dK.test(KK.decoderConfig.codec)) throw new TypeError('Video chunk metadata decoder configuration codec string for AV1 must be a valid AV1 codec string as specified in Section "Codecs Parameter String" of https://aomediacodec.github.io/av1-isobmff/.')
-        } else if (RK.some((wK => KK.decoderConfig.codec.startsWith(wK))) && !RK.some((wK => KK.decoderConfig.codec === wK))) throw new TypeError(`Video chunk metadata decoder configuration codec string for ProRes must be one of the valid ProRes four-character codes: ${RK.join(", ")}.`);
-        if (null !== wK && NK(KK.decoderConfig.codec) !== wK) throw new TypeError(`Video chunk metadata decoder configuration codec string '${KK.decoderConfig.codec}' does not fit to the track codec '${wK}'.`)
+        if (ww.decoderConfig.codec.startsWith("avc1") || ww.decoderConfig.codec.startsWith("avc3")) {
+          if (!aw.test(ww.decoderConfig.codec)) throw new TypeError("Video chunk metadata decoder configuration codec string for AVC must be a valid AVC codec string as specified in Section 3.4 of RFC 6381.")
+        } else if (ww.decoderConfig.codec.startsWith("hev1") || ww.decoderConfig.codec.startsWith("hvc1")) {
+          if (!Aw.test(ww.decoderConfig.codec)) throw new TypeError("Video chunk metadata decoder configuration codec string for HEVC must be a valid HEVC codec string as specified in Section E.3 of ISO 14496-15.")
+        } else if (ww.decoderConfig.codec.startsWith("vp8")) {
+          if ("vp8" !== ww.decoderConfig.codec) throw new TypeError('Video chunk metadata decoder configuration codec string for VP8 must be "vp8".')
+        } else if (ww.decoderConfig.codec.startsWith("vp09")) {
+          if (!jw.test(ww.decoderConfig.codec)) throw new TypeError('Video chunk metadata decoder configuration codec string for VP9 must be a valid VP9 codec string as specified in Section "Codecs Parameter String" of https://www.webmproject.org/vp9/mp4/.')
+        } else if (ww.decoderConfig.codec.startsWith("av01")) {
+          if (!hw.test(ww.decoderConfig.codec)) throw new TypeError('Video chunk metadata decoder configuration codec string for AV1 must be a valid AV1 codec string as specified in Section "Codecs Parameter String" of https://aomediacodec.github.io/av1-isobmff/.')
+        } else if (tw.some((dw => ww.decoderConfig.codec.startsWith(dw))) && !tw.some((dw => ww.decoderConfig.codec === dw))) throw new TypeError(`Video chunk metadata decoder configuration codec string for ProRes must be one of the valid ProRes four-character codes: ${tw.join(", ")}.`);
+        if (null !== dw && pw(ww.decoderConfig.codec) !== dw) throw new TypeError(`Video chunk metadata decoder configuration codec string '${ww.decoderConfig.codec}' does not fit to the track codec '${dw}'.`)
       },
-      eK = ["mp4a", "mp3", "opus", "vorbis", "flac", "ulaw", "alaw", "pcm", "ac-3", "ec-3", "dts"],
-      oK = (KK, wK) => {
-        if (!KK) throw new TypeError("Audio chunk metadata must be provided.");
-        if ("object" !== typeof KK) throw new TypeError("Audio chunk metadata must be an object.");
-        if (!KK.decoderConfig) throw new TypeError("Audio chunk metadata must include a decoder configuration.");
-        if ("object" !== typeof KK.decoderConfig) throw new TypeError("Audio chunk metadata decoder configuration must be an object.");
-        if ("string" !== typeof KK.decoderConfig.codec) throw new TypeError("Audio chunk metadata decoder configuration must specify a codec string.");
-        if (!eK.some((wK => KK.decoderConfig.codec.startsWith(wK)))) throw new TypeError("Audio chunk metadata decoder configuration codec string must be a valid audio codec string as specified in the Mediabunny Codec Registry.");
-        if (!Number.isInteger(KK.decoderConfig.sampleRate) || KK.decoderConfig.sampleRate <= 0) throw new TypeError("Audio chunk metadata decoder configuration must specify a valid sampleRate (positive integer).");
-        if (!Number.isInteger(KK.decoderConfig.numberOfChannels) || KK.decoderConfig.numberOfChannels <= 0) throw new TypeError("Audio chunk metadata decoder configuration must specify a valid numberOfChannels (positive integer).");
-        if (void 0 !== KK.decoderConfig.description && !(0, aK.Eb)(KK.decoderConfig.description)) throw new TypeError("Audio chunk metadata decoder configuration description, when defined, must be an ArrayBuffer or an ArrayBuffer view.");
-        if (KK.decoderConfig.codec.startsWith("mp4a") && "mp4a.69" !== KK.decoderConfig.codec && "mp4a.6B" !== KK.decoderConfig.codec && "mp4a.6b" !== KK.decoderConfig.codec) {
-          if (!["mp4a.40.2", "mp4a.40.02", "mp4a.40.5", "mp4a.40.05", "mp4a.40.29", "mp4a.67"].includes(KK.decoderConfig.codec)) throw new TypeError("Audio chunk metadata decoder configuration codec string for AAC must be a valid AAC codec string as specified in https://www.w3.org/TR/webcodecs-aac-codec-registration/.")
-        } else if (KK.decoderConfig.codec.startsWith("mp3") || KK.decoderConfig.codec.startsWith("mp4a")) {
-          if ("mp3" !== KK.decoderConfig.codec && "mp4a.69" !== KK.decoderConfig.codec && "mp4a.6B" !== KK.decoderConfig.codec && "mp4a.6b" !== KK.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for MP3 must be "mp3", "mp4a.69" or "mp4a.6B".')
-        } else if (KK.decoderConfig.codec.startsWith("opus")) {
-          if ("opus" !== KK.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for Opus must be "opus".');
-          if (KK.decoderConfig.description && KK.decoderConfig.description.byteLength < 18) throw new TypeError("Audio chunk metadata decoder configuration description, when specified, is expected to be an Identification Header as specified in Section 5.1 of RFC 7845.")
-        } else if (KK.decoderConfig.codec.startsWith("vorbis")) {
-          if ("vorbis" !== KK.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for Vorbis must be "vorbis".');
-          if (!KK.decoderConfig.description) throw new TypeError("Audio chunk metadata decoder configuration for Vorbis must include a description, which is expected to adhere to the format described in https://www.w3.org/TR/webcodecs-vorbis-codec-registration/.")
-        } else if (KK.decoderConfig.codec.startsWith("flac")) {
-          if ("flac" !== KK.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for FLAC must be "flac".');
-          const wK = 42;
-          if (!KK.decoderConfig.description || KK.decoderConfig.description.byteLength < wK) throw new TypeError("Audio chunk metadata decoder configuration for FLAC must include a description, which is expected to adhere to the format described in https://www.w3.org/TR/webcodecs-flac-codec-registration/.")
-        } else if (KK.decoderConfig.codec.startsWith("ac-3") || KK.decoderConfig.codec.startsWith("ac3")) {
-          if ("ac-3" !== KK.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for AC-3 must be "ac-3".')
-        } else if (KK.decoderConfig.codec.startsWith("ec-3") || KK.decoderConfig.codec.startsWith("eac3")) {
-          if ("ec-3" !== KK.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for EC-3 must be "ec-3".')
-        } else if (KK.decoderConfig.codec.startsWith("dts")) {
-          if (!cK.includes(KK.decoderConfig.codec)) throw new TypeError(`Audio chunk metadata decoder configuration codec string for DTS must be one of the following four-character codes: ${cK.join(", ")}.`)
-        } else if ((KK.decoderConfig.codec.startsWith("pcm") || KK.decoderConfig.codec.startsWith("ulaw") || KK.decoderConfig.codec.startsWith("alaw")) && !XK.includes(KK.decoderConfig.codec)) throw new TypeError(`Audio chunk metadata decoder configuration codec string for PCM must be one of the supported PCM codecs (${XK.join(", ")}).`);
-        if (null !== wK && NK(KK.decoderConfig.codec) !== wK) throw new TypeError(`Audio chunk metadata decoder configuration codec string '${KK.decoderConfig.codec}' does not fit to the track codec '${wK}'.`)
+      uw = ["mp4a", "mp3", "opus", "vorbis", "flac", "ulaw", "alaw", "pcm", "ac-3", "ec-3", "dts"],
+      rw = (ww, dw) => {
+        if (!ww) throw new TypeError("Audio chunk metadata must be provided.");
+        if ("object" !== typeof ww) throw new TypeError("Audio chunk metadata must be an object.");
+        if (!ww.decoderConfig) throw new TypeError("Audio chunk metadata must include a decoder configuration.");
+        if ("object" !== typeof ww.decoderConfig) throw new TypeError("Audio chunk metadata decoder configuration must be an object.");
+        if ("string" !== typeof ww.decoderConfig.codec) throw new TypeError("Audio chunk metadata decoder configuration must specify a codec string.");
+        if (!uw.some((dw => ww.decoderConfig.codec.startsWith(dw)))) throw new TypeError("Audio chunk metadata decoder configuration codec string must be a valid audio codec string as specified in the Mediabunny Codec Registry.");
+        if (!Number.isInteger(ww.decoderConfig.sampleRate) || ww.decoderConfig.sampleRate <= 0) throw new TypeError("Audio chunk metadata decoder configuration must specify a valid sampleRate (positive integer).");
+        if (!Number.isInteger(ww.decoderConfig.numberOfChannels) || ww.decoderConfig.numberOfChannels <= 0) throw new TypeError("Audio chunk metadata decoder configuration must specify a valid numberOfChannels (positive integer).");
+        if (void 0 !== ww.decoderConfig.description && !(0, Kw.Gb)(ww.decoderConfig.description)) throw new TypeError("Audio chunk metadata decoder configuration description, when defined, must be an ArrayBuffer or an ArrayBuffer view.");
+        if (ww.decoderConfig.codec.startsWith("mp4a") && "mp4a.69" !== ww.decoderConfig.codec && "mp4a.6B" !== ww.decoderConfig.codec && "mp4a.6b" !== ww.decoderConfig.codec) {
+          if (!["mp4a.40.2", "mp4a.40.02", "mp4a.40.5", "mp4a.40.05", "mp4a.40.29", "mp4a.67"].includes(ww.decoderConfig.codec)) throw new TypeError("Audio chunk metadata decoder configuration codec string for AAC must be a valid AAC codec string as specified in https://www.w3.org/TR/webcodecs-aac-codec-registration/.")
+        } else if (ww.decoderConfig.codec.startsWith("mp3") || ww.decoderConfig.codec.startsWith("mp4a")) {
+          if ("mp3" !== ww.decoderConfig.codec && "mp4a.69" !== ww.decoderConfig.codec && "mp4a.6B" !== ww.decoderConfig.codec && "mp4a.6b" !== ww.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for MP3 must be "mp3", "mp4a.69" or "mp4a.6B".')
+        } else if (ww.decoderConfig.codec.startsWith("opus")) {
+          if ("opus" !== ww.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for Opus must be "opus".');
+          if (ww.decoderConfig.description && ww.decoderConfig.description.byteLength < 18) throw new TypeError("Audio chunk metadata decoder configuration description, when specified, is expected to be an Identification Header as specified in Section 5.1 of RFC 7845.")
+        } else if (ww.decoderConfig.codec.startsWith("vorbis")) {
+          if ("vorbis" !== ww.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for Vorbis must be "vorbis".');
+          if (!ww.decoderConfig.description) throw new TypeError("Audio chunk metadata decoder configuration for Vorbis must include a description, which is expected to adhere to the format described in https://www.w3.org/TR/webcodecs-vorbis-codec-registration/.")
+        } else if (ww.decoderConfig.codec.startsWith("flac")) {
+          if ("flac" !== ww.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for FLAC must be "flac".');
+          const dw = 42;
+          if (!ww.decoderConfig.description || ww.decoderConfig.description.byteLength < dw) throw new TypeError("Audio chunk metadata decoder configuration for FLAC must include a description, which is expected to adhere to the format described in https://www.w3.org/TR/webcodecs-flac-codec-registration/.")
+        } else if (ww.decoderConfig.codec.startsWith("ac-3") || ww.decoderConfig.codec.startsWith("ac3")) {
+          if ("ac-3" !== ww.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for AC-3 must be "ac-3".')
+        } else if (ww.decoderConfig.codec.startsWith("ec-3") || ww.decoderConfig.codec.startsWith("eac3")) {
+          if ("ec-3" !== ww.decoderConfig.codec) throw new TypeError('Audio chunk metadata decoder configuration codec string for EC-3 must be "ec-3".')
+        } else if (ww.decoderConfig.codec.startsWith("dts")) {
+          if (!Mw.includes(ww.decoderConfig.codec)) throw new TypeError(`Audio chunk metadata decoder configuration codec string for DTS must be one of the following four-character codes: ${Mw.join(", ")}.`)
+        } else if ((ww.decoderConfig.codec.startsWith("pcm") || ww.decoderConfig.codec.startsWith("ulaw") || ww.decoderConfig.codec.startsWith("alaw")) && !vw.includes(ww.decoderConfig.codec)) throw new TypeError(`Audio chunk metadata decoder configuration codec string for PCM must be one of the supported PCM codecs (${vw.join(", ")}).`);
+        if (null !== dw && pw(ww.decoderConfig.codec) !== dw) throw new TypeError(`Audio chunk metadata decoder configuration codec string '${ww.decoderConfig.codec}' does not fit to the track codec '${dw}'.`)
       },
-      FK = KK => {
-        if (!KK) throw new TypeError("Subtitle metadata must be provided.");
-        if ("object" !== typeof KK) throw new TypeError("Subtitle metadata must be an object.");
-        if (!KK.config) throw new TypeError("Subtitle metadata must include a config object.");
-        if ("object" !== typeof KK.config) throw new TypeError("Subtitle metadata config must be an object.");
-        if ("string" !== typeof KK.config.description) throw new TypeError("Subtitle metadata config description must be a string.")
+      lw = ww => {
+        if (!ww) throw new TypeError("Subtitle metadata must be provided.");
+        if ("object" !== typeof ww) throw new TypeError("Subtitle metadata must be an object.");
+        if (!ww.config) throw new TypeError("Subtitle metadata must include a config object.");
+        if ("object" !== typeof ww.config) throw new TypeError("Subtitle metadata config must be an object.");
+        if ("string" !== typeof ww.config.description) throw new TypeError("Subtitle metadata config description must be a string.")
       }
   },
-  43409: (KK, wK, iK) => {
-    iK.d(wK, {
-      d: () => vK,
-      g: () => UK,
-      k: () => cK,
-      n: () => rK,
-      q: () => PK,
-      r: () => QK,
-      t: () => XK
+  43463: (ww, dw, xw) => {
+    xw.d(dw, {
+      d: () => bw,
+      h: () => Hw,
+      i: () => Mw,
+      m: () => Ww,
+      p: () => nw,
+      s: () => Sw,
+      v: () => vw
     });
-    var pK = iK(43360),
-      aK = iK(43325),
-      AK = iK(43413);
+    var sw = xw(43426),
+      Kw = xw(43392),
+      ow = xw(43469);
     new Map, new Map;
-    const XK = KK => {
-        if (!KK || "object" !== typeof KK) throw new TypeError("Encoding config must be an object.");
-        if (!pK.o.includes(KK.codec)) throw new TypeError(`Invalid video codec '${KK.codec}'. Must be one of: ${pK.o.join(", ")}.`);
-        const wK = KK.bitrate;
-        if (void 0 === KK.quality && void 0 === wK) throw new TypeError("config.quality must be provided.");
-        if (void 0 !== KK.quality && void 0 !== wK) throw new TypeError("config.quality and config.bitrate cannot both be provided.");
-        if (void 0 !== KK.quality && !(KK.quality instanceof vK)) throw new TypeError("config.quality, when provided, must be a Quality.");
-        if (void 0 !== wK && !(wK instanceof vK) && (!Number.isInteger(wK) || wK <= 0)) throw new TypeError("config.bitrate, when provided, must be a positive integer or a quality.");
-        if (void 0 !== KK.keyFrameInterval && (!Number.isFinite(KK.keyFrameInterval) || KK.keyFrameInterval < 0)) throw new TypeError("config.keyFrameInterval, when provided, must be a non-negative number.");
-        if (void 0 !== KK.sizeChangeBehavior && !["deny", "passThrough", "fill", "contain", "cover"].includes(KK.sizeChangeBehavior)) throw new TypeError("config.sizeChangeBehavior, when provided, must be 'deny', 'passThrough', 'fill', 'contain' or 'cover'.");
-        if (void 0 !== KK.transform) {
-          if ("object" !== typeof KK.transform || !KK.transform) throw new TypeError("config.transform, when provided, must be an object.");
-          if (void 0 !== KK.transform.width && (!Number.isInteger(KK.transform.width) || KK.transform.width <= 0)) throw new TypeError("config.transform.width, when provided, must be a positive integer.");
-          if (void 0 !== KK.transform.height && (!Number.isInteger(KK.transform.height) || KK.transform.height <= 0)) throw new TypeError("config.transform.height, when provided, must be a positive integer.");
-          if (void 0 !== KK.transform.fit && !["fill", "contain", "cover"].includes(KK.transform.fit)) throw new TypeError('config.transform.fit, when provided, must be one of "fill", "contain", or "cover".');
-          if (void 0 !== KK.transform.width && void 0 !== KK.transform.height && void 0 === KK.transform.fit && !["fill", "contain", "cover"].includes(KK.sizeChangeBehavior)) throw new TypeError("When both config.transform.width and config.transform.height are provided, config.transform.fit must also be provided.");
-          if (void 0 !== KK.transform.fit && ["fill", "contain", "cover"].includes(KK.sizeChangeBehavior) && KK.transform.fit !== KK.sizeChangeBehavior) throw new TypeError("config.transform.fit, when provided, cannot differ from config.sizeChangeBehavior when config.sizeChangeBehavior is 'fill', 'contain' or 'cover', as sizeChangeBehavior already determines the fitting algorithm.");
-          if (void 0 !== KK.transform.rotate && ![0, 90, 180, 270].includes(KK.transform.rotate)) throw new TypeError("config.transform.rotate, when provided, must be 0, 90, 180 or 270.");
-          if (void 0 !== KK.transform.flip && "boolean" !== typeof KK.transform.flip) throw new TypeError("config.transform.flip, when provided, must be a boolean.");
-          if (void 0 !== KK.transform.crop && (0, AK.o)(KK.transform.crop, "config.transform."), void 0 !== KK.transform.process && "function" !== typeof KK.transform.process) throw new TypeError("config.transform.process, when provided, must be a function.");
-          if (void 0 !== KK.transform.frameRate && (!Number.isFinite(KK.transform.frameRate) || KK.transform.frameRate <= 0)) throw new TypeError("config.transform.frameRate, when provided, must be a finite positive number.");
-          if (void 0 !== KK.transform.force && "boolean" !== typeof KK.transform.force) throw new TypeError("config.transform.force, when provided, must be a boolean.")
+    const vw = ww => {
+        if (!ww || "object" !== typeof ww) throw new TypeError("Encoding config must be an object.");
+        if (!sw.t.includes(ww.codec)) throw new TypeError(`Invalid video codec '${ww.codec}'. Must be one of: ${sw.t.join(", ")}.`);
+        const dw = ww.bitrate;
+        if (void 0 === ww.quality && void 0 === dw) throw new TypeError("config.quality must be provided.");
+        if (void 0 !== ww.quality && void 0 !== dw) throw new TypeError("config.quality and config.bitrate cannot both be provided.");
+        if (void 0 !== ww.quality && !(ww.quality instanceof bw)) throw new TypeError("config.quality, when provided, must be a Quality.");
+        if (void 0 !== dw && !(dw instanceof bw) && (!Number.isInteger(dw) || dw <= 0)) throw new TypeError("config.bitrate, when provided, must be a positive integer or a quality.");
+        if (void 0 !== ww.keyFrameInterval && (!Number.isFinite(ww.keyFrameInterval) || ww.keyFrameInterval < 0)) throw new TypeError("config.keyFrameInterval, when provided, must be a non-negative number.");
+        if (void 0 !== ww.sizeChangeBehavior && !["deny", "passThrough", "fill", "contain", "cover"].includes(ww.sizeChangeBehavior)) throw new TypeError("config.sizeChangeBehavior, when provided, must be 'deny', 'passThrough', 'fill', 'contain' or 'cover'.");
+        if (void 0 !== ww.transform) {
+          if ("object" !== typeof ww.transform || !ww.transform) throw new TypeError("config.transform, when provided, must be an object.");
+          if (void 0 !== ww.transform.width && (!Number.isInteger(ww.transform.width) || ww.transform.width <= 0)) throw new TypeError("config.transform.width, when provided, must be a positive integer.");
+          if (void 0 !== ww.transform.height && (!Number.isInteger(ww.transform.height) || ww.transform.height <= 0)) throw new TypeError("config.transform.height, when provided, must be a positive integer.");
+          if (void 0 !== ww.transform.fit && !["fill", "contain", "cover"].includes(ww.transform.fit)) throw new TypeError('config.transform.fit, when provided, must be one of "fill", "contain", or "cover".');
+          if (void 0 !== ww.transform.width && void 0 !== ww.transform.height && void 0 === ww.transform.fit && !["fill", "contain", "cover"].includes(ww.sizeChangeBehavior)) throw new TypeError("When both config.transform.width and config.transform.height are provided, config.transform.fit must also be provided.");
+          if (void 0 !== ww.transform.fit && ["fill", "contain", "cover"].includes(ww.sizeChangeBehavior) && ww.transform.fit !== ww.sizeChangeBehavior) throw new TypeError("config.transform.fit, when provided, cannot differ from config.sizeChangeBehavior when config.sizeChangeBehavior is 'fill', 'contain' or 'cover', as sizeChangeBehavior already determines the fitting algorithm.");
+          if (void 0 !== ww.transform.rotate && ![0, 90, 180, 270].includes(ww.transform.rotate)) throw new TypeError("config.transform.rotate, when provided, must be 0, 90, 180 or 270.");
+          if (void 0 !== ww.transform.flip && "boolean" !== typeof ww.transform.flip) throw new TypeError("config.transform.flip, when provided, must be a boolean.");
+          if (void 0 !== ww.transform.crop && (0, ow.o)(ww.transform.crop, "config.transform."), void 0 !== ww.transform.process && "function" !== typeof ww.transform.process) throw new TypeError("config.transform.process, when provided, must be a function.");
+          if (void 0 !== ww.transform.frameRate && (!Number.isFinite(ww.transform.frameRate) || ww.transform.frameRate <= 0)) throw new TypeError("config.transform.frameRate, when provided, must be a finite positive number.");
+          if (void 0 !== ww.transform.force && "boolean" !== typeof ww.transform.force) throw new TypeError("config.transform.force, when provided, must be a boolean.")
         }
-        if (void 0 !== KK.onEncodedPacket && "function" !== typeof KK.onEncodedPacket) throw new TypeError("config.onEncodedPacket, when provided, must be a function.");
-        if (void 0 !== KK.onEncoderConfig && "function" !== typeof KK.onEncoderConfig) throw new TypeError("config.onEncoderConfig, when provided, must be a function.");
-        if (void 0 !== KK.onEncodedSample && "function" !== typeof KK.onEncodedSample) throw new TypeError("config.onEncodedSample, when provided, must be a function.");
-        VK(KK.codec, KK)
+        if (void 0 !== ww.onEncodedPacket && "function" !== typeof ww.onEncodedPacket) throw new TypeError("config.onEncodedPacket, when provided, must be a function.");
+        if (void 0 !== ww.onEncoderConfig && "function" !== typeof ww.onEncoderConfig) throw new TypeError("config.onEncoderConfig, when provided, must be a function.");
+        if (void 0 !== ww.onEncodedSample && "function" !== typeof ww.onEncodedSample) throw new TypeError("config.onEncodedSample, when provided, must be a function.");
+        Ow(ww.codec, ww)
       },
-      VK = (KK, wK) => {
-        if (!wK || "object" !== typeof wK) throw new TypeError("Encoding options must be an object.");
-        if (void 0 !== wK.alpha && !["discard", "keep"].includes(wK.alpha)) throw new TypeError("options.alpha, when provided, must be 'discard' or 'keep'.");
-        const iK = wK.bitrateMode;
-        if (void 0 !== iK && !["constant", "variable"].includes(iK)) throw new TypeError("bitrateMode, when provided, must be 'constant' or 'variable'.");
-        if (void 0 !== wK.latencyMode && !["quality", "realtime"].includes(wK.latencyMode)) throw new TypeError("latencyMode, when provided, must be 'quality' or 'realtime'.");
-        if (void 0 !== wK.fullCodecString && "string" !== typeof wK.fullCodecString) throw new TypeError("fullCodecString, when provided, must be a string.");
-        if (void 0 !== wK.fullCodecString && (0, pK.L)(wK.fullCodecString) !== KK) throw new TypeError(`fullCodecString, when provided, must be a string that matches the specified codec (${KK}).`);
-        if (void 0 !== wK.hardwareAcceleration && !["no-preference", "prefer-hardware", "prefer-software"].includes(wK.hardwareAcceleration)) throw new TypeError("hardwareAcceleration, when provided, must be 'no-preference', 'prefer-hardware' or 'prefer-software'.");
-        if (void 0 !== wK.scalabilityMode && "string" !== typeof wK.scalabilityMode) throw new TypeError("scalabilityMode, when provided, must be a string.");
-        if (void 0 !== wK.contentHint && "string" !== typeof wK.contentHint) throw new TypeError("contentHint, when provided, must be a string.")
+      Ow = (ww, dw) => {
+        if (!dw || "object" !== typeof dw) throw new TypeError("Encoding options must be an object.");
+        if (void 0 !== dw.alpha && !["discard", "keep"].includes(dw.alpha)) throw new TypeError("options.alpha, when provided, must be 'discard' or 'keep'.");
+        const xw = dw.bitrateMode;
+        if (void 0 !== xw && !["constant", "variable"].includes(xw)) throw new TypeError("bitrateMode, when provided, must be 'constant' or 'variable'.");
+        if (void 0 !== dw.latencyMode && !["quality", "realtime"].includes(dw.latencyMode)) throw new TypeError("latencyMode, when provided, must be 'quality' or 'realtime'.");
+        if (void 0 !== dw.fullCodecString && "string" !== typeof dw.fullCodecString) throw new TypeError("fullCodecString, when provided, must be a string.");
+        if (void 0 !== dw.fullCodecString && (0, sw.Q)(dw.fullCodecString) !== ww) throw new TypeError(`fullCodecString, when provided, must be a string that matches the specified codec (${ww}).`);
+        if (void 0 !== dw.hardwareAcceleration && !["no-preference", "prefer-hardware", "prefer-software"].includes(dw.hardwareAcceleration)) throw new TypeError("hardwareAcceleration, when provided, must be 'no-preference', 'prefer-hardware' or 'prefer-software'.");
+        if (void 0 !== dw.scalabilityMode && "string" !== typeof dw.scalabilityMode) throw new TypeError("scalabilityMode, when provided, must be a string.");
+        if (void 0 !== dw.contentHint && "string" !== typeof dw.contentHint) throw new TypeError("contentHint, when provided, must be a string.")
       },
-      rK = KK => {
-        const wK = KK.bitrateMode,
-          iK = KK.quality._toVideoRateControl(KK.codec, KK.width, KK.height, wK),
-          AK = (wK, iK, aK) => ({
-            codec: KK.fullCodecString ?? (0, pK.x)(KK.codec, KK.width, KK.height, aK, "keep" === KK.alpha),
-            width: KK.width,
-            height: KK.height,
-            displayWidth: KK.squarePixelWidth,
-            displayHeight: KK.squarePixelHeight,
-            bitrate: wK,
-            bitrateMode: iK,
-            alpha: KK.alpha ?? "discard",
-            framerate: KK.framerate,
-            latencyMode: KK.latencyMode,
-            hardwareAcceleration: KK.hardwareAcceleration,
-            scalabilityMode: KK.scalabilityMode,
-            contentHint: KK.contentHint,
-            ...(0, pK.J)(KK.codec)
+      Ww = ww => {
+        const dw = ww.bitrateMode,
+          xw = ww.quality._toVideoRateControl(ww.codec, ww.width, ww.height, dw),
+          ow = (dw, xw, Kw) => ({
+            codec: ww.fullCodecString ?? (0, sw.B)(ww.codec, ww.width, ww.height, Kw, "keep" === ww.alpha),
+            width: ww.width,
+            height: ww.height,
+            displayWidth: ww.squarePixelWidth,
+            displayHeight: ww.squarePixelHeight,
+            bitrate: dw,
+            bitrateMode: xw,
+            alpha: ww.alpha ?? "discard",
+            framerate: ww.framerate,
+            latencyMode: ww.latencyMode,
+            hardwareAcceleration: ww.hardwareAcceleration,
+            scalabilityMode: ww.scalabilityMode,
+            contentHint: ww.contentHint,
+            ...(0, sw.N)(ww.codec)
           }),
-          XK = [];
-        return null !== iK.quantizer && XK.push({
-          config: AK(void 0, "quantizer", iK.bitrate),
-          quantizer: iK.quantizer
-        }), "quantizer" !== iK.bitrateMode && XK.push({
-          config: AK(iK.bitrate, iK.bitrateMode, iK.bitrate),
+          vw = [];
+        return null !== xw.quantizer && vw.push({
+          config: ow(void 0, "quantizer", xw.bitrate),
+          quantizer: xw.quantizer
+        }), "quantizer" !== xw.bitrateMode && vw.push({
+          config: ow(xw.bitrate, xw.bitrateMode, xw.bitrate),
           quantizer: null
-        }), (0, aK.N)(XK.length > 0), XK
+        }), (0, Kw.S)(vw.length > 0), vw
       },
-      QK = KK => {
-        if (!KK || "object" !== typeof KK) throw new TypeError("Encoding config must be an object.");
-        if (!pK.b.includes(KK.codec)) throw new TypeError(`Invalid audio codec '${KK.codec}'. Must be one of: ${pK.b.join(", ")}.`);
-        const wK = KK.bitrate;
-        if (void 0 === KK.quality && void 0 === wK && !pK.k.includes(KK.codec) && "flac" !== KK.codec) throw new TypeError("config.quality must be provided for compressed audio codecs.");
-        if (void 0 !== KK.quality && void 0 !== wK) throw new TypeError("config.quality and config.bitrate cannot both be provided.");
-        if (void 0 !== KK.quality && !(KK.quality instanceof vK)) throw new TypeError("config.quality, when provided, must be a Quality.");
-        if (void 0 !== wK && !(wK instanceof vK) && (!Number.isInteger(wK) || wK <= 0)) throw new TypeError("config.bitrate, when provided, must be a positive integer or a quality.");
-        if (void 0 !== KK.transform) {
-          if ("object" !== typeof KK.transform || !KK.transform) throw new TypeError("config.transform, when provided, must be an object.");
-          if (void 0 !== KK.transform.numberOfChannels && (!Number.isInteger(KK.transform.numberOfChannels) || KK.transform.numberOfChannels <= 0)) throw new TypeError("config.transform.numberOfChannels, when provided, must be a positive integer.");
-          if (void 0 !== KK.transform.sampleRate && (!Number.isInteger(KK.transform.sampleRate) || KK.transform.sampleRate <= 0)) throw new TypeError("config.transform.sampleRate, when provided, must be a positive integer.");
-          if (void 0 !== KK.transform.sampleFormat && !["u8", "s16", "s32", "f32"].includes(KK.transform.sampleFormat)) throw new TypeError("config.transform.sampleFormat, when provided, must be one of: u8, s16, s32, f32.");
-          if (void 0 !== KK.transform.process && "function" !== typeof KK.transform.process) throw new TypeError("config.transform.process, when provided, must be a function.")
+      Sw = ww => {
+        if (!ww || "object" !== typeof ww) throw new TypeError("Encoding config must be an object.");
+        if (!sw.c.includes(ww.codec)) throw new TypeError(`Invalid audio codec '${ww.codec}'. Must be one of: ${sw.c.join(", ")}.`);
+        const dw = ww.bitrate;
+        if (void 0 === ww.quality && void 0 === dw && !sw.n.includes(ww.codec) && "flac" !== ww.codec) throw new TypeError("config.quality must be provided for compressed audio codecs.");
+        if (void 0 !== ww.quality && void 0 !== dw) throw new TypeError("config.quality and config.bitrate cannot both be provided.");
+        if (void 0 !== ww.quality && !(ww.quality instanceof bw)) throw new TypeError("config.quality, when provided, must be a Quality.");
+        if (void 0 !== dw && !(dw instanceof bw) && (!Number.isInteger(dw) || dw <= 0)) throw new TypeError("config.bitrate, when provided, must be a positive integer or a quality.");
+        if (void 0 !== ww.transform) {
+          if ("object" !== typeof ww.transform || !ww.transform) throw new TypeError("config.transform, when provided, must be an object.");
+          if (void 0 !== ww.transform.numberOfChannels && (!Number.isInteger(ww.transform.numberOfChannels) || ww.transform.numberOfChannels <= 0)) throw new TypeError("config.transform.numberOfChannels, when provided, must be a positive integer.");
+          if (void 0 !== ww.transform.sampleRate && (!Number.isInteger(ww.transform.sampleRate) || ww.transform.sampleRate <= 0)) throw new TypeError("config.transform.sampleRate, when provided, must be a positive integer.");
+          if (void 0 !== ww.transform.sampleFormat && !["u8", "s16", "s32", "f32"].includes(ww.transform.sampleFormat)) throw new TypeError("config.transform.sampleFormat, when provided, must be one of: u8, s16, s32, f32.");
+          if (void 0 !== ww.transform.process && "function" !== typeof ww.transform.process) throw new TypeError("config.transform.process, when provided, must be a function.")
         }
-        if (void 0 !== KK.onEncodedPacket && "function" !== typeof KK.onEncodedPacket) throw new TypeError("config.onEncodedPacket, when provided, must be a function.");
-        if (void 0 !== KK.onEncoderConfig && "function" !== typeof KK.onEncoderConfig) throw new TypeError("config.onEncoderConfig, when provided, must be a function.");
-        if (void 0 !== KK.onEncodedSample && "function" !== typeof KK.onEncodedSample) throw new TypeError("config.onEncodedSample, when provided, must be a function.");
-        WK(KK.codec, KK)
+        if (void 0 !== ww.onEncodedPacket && "function" !== typeof ww.onEncodedPacket) throw new TypeError("config.onEncodedPacket, when provided, must be a function.");
+        if (void 0 !== ww.onEncoderConfig && "function" !== typeof ww.onEncoderConfig) throw new TypeError("config.onEncoderConfig, when provided, must be a function.");
+        if (void 0 !== ww.onEncodedSample && "function" !== typeof ww.onEncodedSample) throw new TypeError("config.onEncodedSample, when provided, must be a function.");
+        Cw(ww.codec, ww)
       },
-      WK = (KK, wK) => {
-        if (!wK || "object" !== typeof wK) throw new TypeError("Encoding options must be an object.");
-        const iK = wK.bitrateMode;
-        if (void 0 !== iK && !["constant", "variable"].includes(iK)) throw new TypeError("bitrateMode, when provided, must be 'constant' or 'variable'.");
-        if (void 0 !== wK.fullCodecString && "string" !== typeof wK.fullCodecString) throw new TypeError("fullCodecString, when provided, must be a string.");
-        if (void 0 !== wK.fullCodecString && (0, pK.L)(wK.fullCodecString) !== KK) throw new TypeError(`fullCodecString, when provided, must be a string that matches the specified codec (${KK}).`)
+      Cw = (ww, dw) => {
+        if (!dw || "object" !== typeof dw) throw new TypeError("Encoding options must be an object.");
+        const xw = dw.bitrateMode;
+        if (void 0 !== xw && !["constant", "variable"].includes(xw)) throw new TypeError("bitrateMode, when provided, must be 'constant' or 'variable'.");
+        if (void 0 !== dw.fullCodecString && "string" !== typeof dw.fullCodecString) throw new TypeError("fullCodecString, when provided, must be a string.");
+        if (void 0 !== dw.fullCodecString && (0, sw.Q)(dw.fullCodecString) !== ww) throw new TypeError(`fullCodecString, when provided, must be a string that matches the specified codec (${ww}).`)
       },
-      UK = KK => {
-        const wK = KK.bitrateMode;
+      Hw = ww => {
+        const dw = ww.bitrateMode;
         return {
-          codec: KK.fullCodecString ?? (0, pK.v)(KK.codec, KK.numberOfChannels, KK.sampleRate),
-          numberOfChannels: KK.numberOfChannels,
-          sampleRate: KK.sampleRate,
-          bitrate: KK.quality?._toAudioBitrate(KK.codec),
-          bitrateMode: KK.quality?._bitrateMode ?? wK,
-          ...(0, pK.G)(KK.codec)
+          codec: ww.fullCodecString ?? (0, sw.x)(ww.codec, ww.numberOfChannels, ww.sampleRate),
+          numberOfChannels: ww.numberOfChannels,
+          sampleRate: ww.sampleRate,
+          bitrate: ww.quality?._toAudioBitrate(ww.codec),
+          bitrateMode: ww.quality?._bitrateMode ?? dw,
+          ...(0, sw.K)(ww.codec)
         }
       };
-    class vK {
-      constructor(KK) {
-        if ("number" !== typeof KK && "string" !== typeof KK || (KK = {
-            quality: KK
-          }), !KK || "object" !== typeof KK) throw new TypeError("options must be an object.");
-        if (void 0 !== KK.bitrateMode && !["constant", "variable"].includes(KK.bitrateMode)) throw new TypeError("options.bitrateMode, when provided, must be 'constant' or 'variable'.");
-        if ("quality" in KK) {
-          if ("string" === typeof KK.quality ? !(KK.quality in sK) : "number" !== typeof KK.quality || Number.isNaN(KK.quality)) throw new TypeError("options.quality must be a number, or one of 'very-low', 'low', 'medium', 'high' or 'very-high'.");
-          if (void 0 !== KK.preferBitrate && "boolean" !== typeof KK.preferBitrate) throw new TypeError("options.preferBitrate, when provided, must be a boolean.");
-          if ("bitrate" in KK || "quantizer" in KK) throw new TypeError("options.quality cannot be combined with options.bitrate or options.quantizer.");
-          this._quality = "string" === typeof KK.quality ? sK[KK.quality] : KK.quality, this._preferBitrate = KK.preferBitrate ?? !1, this._bitrate = void 0, this._quantizer = void 0
+    class bw {
+      constructor(ww) {
+        if ("number" !== typeof ww && "string" !== typeof ww || (ww = {
+            quality: ww
+          }), !ww || "object" !== typeof ww) throw new TypeError("options must be an object.");
+        if (void 0 !== ww.bitrateMode && !["constant", "variable"].includes(ww.bitrateMode)) throw new TypeError("options.bitrateMode, when provided, must be 'constant' or 'variable'.");
+        if ("quality" in ww) {
+          if ("string" === typeof ww.quality ? !(ww.quality in mw) : "number" !== typeof ww.quality || Number.isNaN(ww.quality)) throw new TypeError("options.quality must be a number, or one of 'very-low', 'low', 'medium', 'high' or 'very-high'.");
+          if (void 0 !== ww.preferBitrate && "boolean" !== typeof ww.preferBitrate) throw new TypeError("options.preferBitrate, when provided, must be a boolean.");
+          if ("bitrate" in ww || "quantizer" in ww) throw new TypeError("options.quality cannot be combined with options.bitrate or options.quantizer.");
+          this._quality = "string" === typeof ww.quality ? mw[ww.quality] : ww.quality, this._preferBitrate = ww.preferBitrate ?? !1, this._bitrate = void 0, this._quantizer = void 0
         } else {
-          if (void 0 !== KK.bitrate && (!Number.isInteger(KK.bitrate) || KK.bitrate <= 0)) throw new TypeError("options.bitrate, when provided, must be a positive integer.");
-          if (void 0 !== KK.quantizer && (!Number.isInteger(KK.quantizer) || KK.quantizer < 0)) throw new TypeError("options.quantizer, when provided, must be a non-negative integer.");
-          if (void 0 === KK.bitrate && void 0 === KK.quantizer) throw new TypeError("At least one of options.bitrate or options.quantizer must be set.");
-          if ("preferBitrate" in KK) throw new TypeError("options.preferBitrate can only be combined with options.quality.");
-          this._quality = void 0, this._preferBitrate = !1, this._bitrate = KK.bitrate, this._quantizer = KK.quantizer
+          if (void 0 !== ww.bitrate && (!Number.isInteger(ww.bitrate) || ww.bitrate <= 0)) throw new TypeError("options.bitrate, when provided, must be a positive integer.");
+          if (void 0 !== ww.quantizer && (!Number.isInteger(ww.quantizer) || ww.quantizer < 0)) throw new TypeError("options.quantizer, when provided, must be a non-negative integer.");
+          if (void 0 === ww.bitrate && void 0 === ww.quantizer) throw new TypeError("At least one of options.bitrate or options.quantizer must be set.");
+          if ("preferBitrate" in ww) throw new TypeError("options.preferBitrate can only be combined with options.quality.");
+          this._quality = void 0, this._preferBitrate = !1, this._bitrate = ww.bitrate, this._quantizer = ww.quantizer
         }
-        this._bitrateMode = KK.bitrateMode
+        this._bitrateMode = ww.bitrateMode
       }
-      _toVideoRateControl(KK, wK, iK, pK) {
-        const AK = jK[KK];
-        let XK, VK = null,
-          rK = this._bitrateMode ?? pK ?? "variable";
+      _toVideoRateControl(ww, dw, xw, sw) {
+        const ow = Dw[ww];
+        let vw, Ow = null,
+          Ww = this._bitrateMode ?? sw ?? "variable";
         if (void 0 !== this._quantizer) {
-          if (AK)
-            if (this._quantizer < AK.min || this._quantizer > AK.max) {
-              if (void 0 === this._bitrate) throw new Error(`Quantizer ${this._quantizer} is out of range for codec '${KK}'; must be between ${AK.min} and ${AK.max}.`)
-            } else VK = this._quantizer, void 0 === this._bitrate && (rK = "quantizer");
-          else if (void 0 === this._bitrate) throw new Error(`Codec '${KK}' does not support quantizer-based encoding. Provide a bitrate in the Quality to define a fallback.`)
-        } else void 0 === this._bitrate && AK && !this._preferBitrate && ((0, aK.N)(void 0 !== this._quality), VK = (0, aK.bb)(Math.round((0, aK.sc)(AK.worst, AK.best, this._quality)), AK.min, AK.max));
-        if (void 0 !== this._bitrate) XK = this._bitrate;
+          if (ow)
+            if (this._quantizer < ow.min || this._quantizer > ow.max) {
+              if (void 0 === this._bitrate) throw new Error(`Quantizer ${this._quantizer} is out of range for codec '${ww}'; must be between ${ow.min} and ${ow.max}.`)
+            } else Ow = this._quantizer, void 0 === this._bitrate && (Ww = "quantizer");
+          else if (void 0 === this._bitrate) throw new Error(`Codec '${ww}' does not support quantizer-based encoding. Provide a bitrate in the Quality to define a fallback.`)
+        } else void 0 === this._bitrate && ow && !this._preferBitrate && ((0, Kw.S)(void 0 !== this._quality), Ow = (0, Kw.eb)(Math.round((0, Kw.rc)(ow.worst, ow.best, this._quality)), ow.min, ow.max));
+        if (void 0 !== this._bitrate) vw = this._bitrate;
         else {
-          let pK = this._quality;
-          void 0 === pK && ((0, aK.N)(null !== VK && AK), pK = (0, aK.bb)((VK - AK.worst) / (AK.best - AK.worst), 0, 1)), XK = RK(KK, wK, iK, tK(pK))
+          let sw = this._quality;
+          void 0 === sw && ((0, Kw.S)(null !== Ow && ow), sw = (0, Kw.eb)((Ow - ow.worst) / (ow.best - ow.worst), 0, 1)), vw = tw(ww, dw, xw, Yw(sw))
         }
         return {
-          quantizer: VK,
-          bitrate: XK,
-          bitrateMode: rK
+          quantizer: Ow,
+          bitrate: vw,
+          bitrateMode: Ww
         }
       }
-      _toVideoBitrate(KK, wK, iK) {
-        return void 0 !== this._bitrate ? this._bitrate : ((0, aK.N)(void 0 !== this._quality), RK(KK, wK, iK, tK(this._quality)))
+      _toVideoBitrate(ww, dw, xw) {
+        return void 0 !== this._bitrate ? this._bitrate : ((0, Kw.S)(void 0 !== this._quality), tw(ww, dw, xw, Yw(this._quality)))
       }
-      _toAudioBitrate(KK) {
-        if (pK.k.includes(KK) || "flac" === KK) return;
+      _toAudioBitrate(ww) {
+        if (sw.n.includes(ww) || "flac" === ww) return;
         if (void 0 !== this._bitrate) return this._bitrate;
         if (void 0 === this._quality) throw new Error("This Quality defines neither a quality level nor a bitrate and therefore cannot be used for audio encoding.");
-        const wK = tK(this._quality),
-          iK = {
+        const dw = Yw(this._quality),
+          xw = {
             aac: 128e3,
             opus: 64e3,
             mp3: 16e4,
@@ -2669,26 +2669,26 @@ export const modules = {
             ac3: 384e3,
             eac3: 192e3,
             dts: 768e3
-          } [KK];
-        if (!iK) throw new Error(`Unhandled codec: ${KK}`);
-        let aK = iK * wK;
-        if ("aac" === KK) {
-          aK = [96e3, 128e3, 16e4, 192e3].reduce(((KK, wK) => Math.abs(wK - aK) < Math.abs(KK - aK) ? wK : KK))
-        } else if ("opus" === KK || "vorbis" === KK) aK = Math.max(6e3, aK);
-        else if ("mp3" === KK) {
-          aK = [8e3, 16e3, 24e3, 32e3, 4e4, 48e3, 64e3, 8e4, 96e3, 112e3, 128e3, 16e4, 192e3, 224e3, 256e3, 32e4].reduce(((KK, wK) => Math.abs(wK - aK) < Math.abs(KK - aK) ? wK : KK))
+          } [ww];
+        if (!xw) throw new Error(`Unhandled codec: ${ww}`);
+        let Kw = xw * dw;
+        if ("aac" === ww) {
+          Kw = [96e3, 128e3, 16e4, 192e3].reduce(((ww, dw) => Math.abs(dw - Kw) < Math.abs(ww - Kw) ? dw : ww))
+        } else if ("opus" === ww || "vorbis" === ww) Kw = Math.max(6e3, Kw);
+        else if ("mp3" === ww) {
+          Kw = [8e3, 16e3, 24e3, 32e3, 4e4, 48e3, 64e3, 8e4, 96e3, 112e3, 128e3, 16e4, 192e3, 224e3, 256e3, 32e4].reduce(((ww, dw) => Math.abs(dw - Kw) < Math.abs(ww - Kw) ? dw : ww))
         }
-        return 1e3 * Math.round(aK / 1e3)
+        return 1e3 * Math.round(Kw / 1e3)
       }
     }
-    const sK = {
+    const mw = {
         "very-low": 0,
         low: .25,
         medium: .5,
         high: .75,
         "very-high": 1
       },
-      jK = {
+      Dw = {
         avc: {
           min: 0,
           max: 51,
@@ -2714,94 +2714,94 @@ export const modules = {
           best: 80
         }
       },
-      tK = KK => .3 * Math.exp(2.5538 * KK),
-      RK = (KK, wK, iK, pK) => {
-        const aK = wK * iK,
-          AK = 3e6,
-          XK = AK * Math.pow(aK / 2073600, .95) * {
+      Yw = ww => .3 * Math.exp(2.5538 * ww),
+      tw = (ww, dw, xw, sw) => {
+        const Kw = dw * xw,
+          ow = 3e6,
+          vw = ow * Math.pow(Kw / 2073600, .95) * {
             avc: 1,
             hevc: .6,
             vp9: .6,
             av1: .4,
             vp8: 1.2,
             prores: 73.33333333333333
-          } [KK] * pK;
-        return 1e3 * Math.ceil(XK / 1e3)
+          } [ww] * sw;
+        return 1e3 * Math.ceil(vw / 1e3)
       },
-      cK = (KK, wK) => "avc" === KK ? {
+      Mw = (ww, dw) => "avc" === ww ? {
         avc: {
-          quantizer: wK
+          quantizer: dw
         }
-      } : "hevc" === KK ? {
+      } : "hevc" === ww ? {
         hevc: {
-          quantizer: wK
+          quantizer: dw
         }
-      } : "vp9" === KK ? {
+      } : "vp9" === ww ? {
         vp9: {
-          quantizer: wK
+          quantizer: dw
         }
-      } : "av1" === KK ? {
+      } : "av1" === ww ? {
         av1: {
-          quantizer: wK
+          quantizer: dw
         }
-      } : void(0, aK.N)(!1),
-      PK = (KK, wK) => void 0 !== KK ? KK : void 0 !== wK ? wK instanceof vK ? wK : new vK({
-        bitrate: wK
+      } : void(0, Kw.S)(!1),
+      nw = (ww, dw) => void 0 !== ww ? ww : void 0 !== dw ? dw instanceof bw ? dw : new bw({
+        bitrate: dw
       }) : void 0
   },
-  43368: (KK, wK, iK) => {
-    iK.d(wK, {
-      c: () => AK
+  43432: (ww, dw, xw) => {
+    xw.d(dw, {
+      d: () => ow
     });
-    var pK, aK = iK(43325);
-    ! function(KK) {
-      KK[KK.Silent = 0] = "Silent", KK[KK.Errors = 1] = "Errors", KK[KK.Warnings = 2] = "Warnings", KK[KK.Info = 3] = "Info"
-    }(pK || (pK = {}));
-    class AK {
+    var sw, Kw = xw(43392);
+    ! function(ww) {
+      ww[ww.Silent = 0] = "Silent", ww[ww.Errors = 1] = "Errors", ww[ww.Warnings = 2] = "Warnings", ww[ww.Info = 3] = "Info"
+    }(sw || (sw = {}));
+    class ow {
       constructor() {}
       static get level() {
-        return AK._level
+        return ow._level
       }
-      static set level(KK) {
-        if (KK !== pK.Silent && KK !== pK.Errors && KK !== pK.Warnings && KK !== pK.Info) throw new TypeError("Invalid log level. Use one of the values of the LogLevel enum.");
-        AK._level = KK
+      static set level(ww) {
+        if (ww !== sw.Silent && ww !== sw.Errors && ww !== sw.Warnings && ww !== sw.Info) throw new TypeError("Invalid log level. Use one of the values of the LogLevel enum.");
+        ow._level = ww
       }
       static get _emitter() {
-        return AK._emitterInstance ??= new aK.h
+        return ow._emitterInstance ??= new Kw.n
       }
-      static on(KK, wK, iK) {
-        return AK._emitter.on(KK, wK, iK)
+      static on(ww, dw, xw) {
+        return ow._emitter.on(ww, dw, xw)
       }
       static _error() {
-        for (var KK = arguments.length, wK = new Array(KK), iK = 0; iK < KK; iK++) wK[iK] = arguments[iK];
-        AK._emitter._emit("error", wK), AK._level >= pK.Errors && console.error(...wK)
+        for (var ww = arguments.length, dw = new Array(ww), xw = 0; xw < ww; xw++) dw[xw] = arguments[xw];
+        ow._emitter._emit("error", dw), ow._level >= sw.Errors && console.error(...dw)
       }
       static _warn() {
-        for (var KK = arguments.length, wK = new Array(KK), iK = 0; iK < KK; iK++) wK[iK] = arguments[iK];
-        AK._emitter._emit("warn", wK), AK._level >= pK.Warnings && console.warn(...wK)
+        for (var ww = arguments.length, dw = new Array(ww), xw = 0; xw < ww; xw++) dw[xw] = arguments[xw];
+        ow._emitter._emit("warn", dw), ow._level >= sw.Warnings && console.warn(...dw)
       }
       static _info() {
-        for (var KK = arguments.length, wK = new Array(KK), iK = 0; iK < KK; iK++) wK[iK] = arguments[iK];
-        AK._emitter._emit("info", wK), AK._level >= pK.Info && console.info(...wK)
+        for (var ww = arguments.length, dw = new Array(ww), xw = 0; xw < ww; xw++) dw[xw] = arguments[xw];
+        ow._emitter._emit("info", dw), ow._level >= sw.Info && console.info(...dw)
       }
     }
-    AK._level = pK.Info, AK._emitterInstance = null
+    ow._level = sw.Info, ow._emitterInstance = null
   },
-  43417: (KK, wK, iK) => {
-    iK.d(wK, {
-      e: () => QK,
-      i: () => WK,
-      k: () => rK,
-      m: () => UK,
-      q: () => XK
+  43475: (ww, dw, xw) => {
+    xw.d(dw, {
+      c: () => Sw,
+      g: () => Cw,
+      j: () => Ww,
+      l: () => Hw,
+      o: () => vw
     });
-    iK(43344);
-    var pK = iK(43360);
-    iK(43325), iK(43378);
-    var aK = iK(43402);
-    iK(43413), iK(43409);
-    iK(43366), iK(43368), "function" === typeof SuppressedError && SuppressedError;
-    class AK {
+    xw(43409);
+    var sw = xw(43426);
+    xw(43392), xw(43436);
+    var Kw = xw(43458);
+    xw(43469), xw(43463);
+    xw(43429), xw(43432), "function" === typeof SuppressedError && SuppressedError;
+    class ow {
       constructor() {
         this._connectedTrack = null, this._closingPromise = null, this._closed = !1, this._nominalBitrate = null
       }
@@ -2813,123 +2813,123 @@ export const modules = {
         if (this._closed) throw new Error("Source is closed.")
       }
       async _start() {}
-      async _flushAndClose(KK) {}
+      async _flushAndClose(ww) {}
       close() {
         if (this._closingPromise) return;
-        const KK = this._connectedTrack;
-        if (!KK) throw new Error("Cannot call close without connecting the source to an output track.");
-        if ("pending" === KK.output.state) throw new Error("Cannot call close before output has been started.");
+        const ww = this._connectedTrack;
+        if (!ww) throw new Error("Cannot call close without connecting the source to an output track.");
+        if ("pending" === ww.output.state) throw new Error("Cannot call close before output has been started.");
         this._closingPromise = (async () => {
-          await this._flushAndClose(!1), this._closed = !0, "finalizing" !== KK.output.state && "finalized" !== KK.output.state && KK.output._muxer.onTrackClose(KK)
+          await this._flushAndClose(!1), this._closed = !0, "finalizing" !== ww.output.state && "finalized" !== ww.output.state && ww.output._muxer.onTrackClose(ww)
         })()
       }
-      async _flushOrWaitForOngoingClose(KK) {
+      async _flushOrWaitForOngoingClose(ww) {
         return this._closingPromise ??= (async () => {
-          await this._flushAndClose(KK), this._closed = !0
+          await this._flushAndClose(ww), this._closed = !0
         })()
       }
     }
-    class XK extends AK {
-      constructor(KK) {
-        if (super(), !pK.o.includes(KK)) throw new TypeError(`Invalid video codec '${KK}'. Must be one of: ${pK.o.join(", ")}.`);
-        this._codec = KK
+    class vw extends ow {
+      constructor(ww) {
+        if (super(), !sw.t.includes(ww)) throw new TypeError(`Invalid video codec '${ww}'. Must be one of: ${sw.t.join(", ")}.`);
+        this._codec = ww
       }
     }
-    const VK = (KK, wK) => {
-      if (KK.metadata.hasOnlyKeyPackets && "key" !== wK.type) throw new Error("Cannot add non-key packets to a hasOnlyKeyPackets video track.")
+    const Ow = (ww, dw) => {
+      if (ww.metadata.hasOnlyKeyPackets && "key" !== dw.type) throw new Error("Cannot add non-key packets to a hasOnlyKeyPackets video track.")
     };
-    class rK extends XK {
-      constructor(KK) {
-        super(KK)
+    class Ww extends vw {
+      constructor(ww) {
+        super(ww)
       }
-      add(KK, wK) {
-        if (!(KK instanceof aK.d)) throw new TypeError("packet must be an EncodedPacket.");
-        if (KK.isMetadataOnly) throw new TypeError("Metadata-only packets cannot be added.");
-        if (void 0 !== wK && (!wK || "object" !== typeof wK)) throw new TypeError("meta, when provided, must be an object.");
-        return this._ensureValidAdd(), VK(this._connectedTrack, KK), this._connectedTrack.output._muxer.addEncodedVideoPacket(this._connectedTrack, KK, wK)
-      }
-    }
-    class QK extends AK {
-      constructor(KK) {
-        if (super(), !pK.b.includes(KK)) throw new TypeError(`Invalid audio codec '${KK}'. Must be one of: ${pK.b.join(", ")}.`);
-        this._codec = KK
+      add(ww, dw) {
+        if (!(ww instanceof Kw.b)) throw new TypeError("packet must be an EncodedPacket.");
+        if (ww.isMetadataOnly) throw new TypeError("Metadata-only packets cannot be added.");
+        if (void 0 !== dw && (!dw || "object" !== typeof dw)) throw new TypeError("meta, when provided, must be an object.");
+        return this._ensureValidAdd(), Ow(this._connectedTrack, ww), this._connectedTrack.output._muxer.addEncodedVideoPacket(this._connectedTrack, ww, dw)
       }
     }
-    class WK extends QK {
-      constructor(KK) {
-        super(KK)
-      }
-      add(KK, wK) {
-        if (!(KK instanceof aK.d)) throw new TypeError("packet must be an EncodedPacket.");
-        if (KK.isMetadataOnly) throw new TypeError("Metadata-only packets cannot be added.");
-        if (void 0 !== wK && (!wK || "object" !== typeof wK)) throw new TypeError("meta, when provided, must be an object.");
-        return this._ensureValidAdd(), this._connectedTrack.output._muxer.addEncodedAudioPacket(this._connectedTrack, KK, wK)
+    class Sw extends ow {
+      constructor(ww) {
+        if (super(), !sw.c.includes(ww)) throw new TypeError(`Invalid audio codec '${ww}'. Must be one of: ${sw.c.join(", ")}.`);
+        this._codec = ww
       }
     }
-    class UK extends AK {
-      constructor(KK) {
-        if (super(), !pK.l.includes(KK)) throw new TypeError(`Invalid subtitle codec '${KK}'. Must be one of: ${pK.l.join(", ")}.`);
-        this._codec = KK
+    class Cw extends Sw {
+      constructor(ww) {
+        super(ww)
+      }
+      add(ww, dw) {
+        if (!(ww instanceof Kw.b)) throw new TypeError("packet must be an EncodedPacket.");
+        if (ww.isMetadataOnly) throw new TypeError("Metadata-only packets cannot be added.");
+        if (void 0 !== dw && (!dw || "object" !== typeof dw)) throw new TypeError("meta, when provided, must be an object.");
+        return this._ensureValidAdd(), this._connectedTrack.output._muxer.addEncodedAudioPacket(this._connectedTrack, ww, dw)
+      }
+    }
+    class Hw extends ow {
+      constructor(ww) {
+        if (super(), !sw.p.includes(ww)) throw new TypeError(`Invalid subtitle codec '${ww}'. Must be one of: ${sw.p.join(", ")}.`);
+        this._codec = ww
       }
     }
   },
-  43332: (KK, wK, iK) => {
-    iK.d(wK, {
-      b: () => AK,
-      c: () => rK,
-      e: () => aK,
-      i: () => VK,
-      m: () => XK,
-      n: () => QK
+  43399: (ww, dw, xw) => {
+    xw.d(dw, {
+      e: () => ow,
+      f: () => Ww,
+      i: () => Kw,
+      m: () => Ow,
+      o: () => vw,
+      r: () => Sw
     });
-    var pK = iK(43325);
-    class aK {
-      constructor(KK, wK) {
-        if (this.data = KK, this.mimeType = wK, !(KK instanceof Uint8Array)) throw new TypeError("data must be a Uint8Array.");
-        if ("string" !== typeof wK) throw new TypeError("mimeType must be a string.")
+    var sw = xw(43392);
+    class Kw {
+      constructor(ww, dw) {
+        if (this.data = ww, this.mimeType = dw, !(ww instanceof Uint8Array)) throw new TypeError("data must be a Uint8Array.");
+        if ("string" !== typeof dw) throw new TypeError("mimeType must be a string.")
       }
     }
-    class AK {
-      constructor(KK, wK, iK, pK) {
-        if (this.data = KK, this.mimeType = wK, this.name = iK, this.description = pK, !(KK instanceof Uint8Array)) throw new TypeError("data must be a Uint8Array.");
-        if (void 0 !== wK && "string" !== typeof wK) throw new TypeError("mimeType, when provided, must be a string.");
-        if (void 0 !== iK && "string" !== typeof iK) throw new TypeError("name, when provided, must be a string.");
-        if (void 0 !== pK && "string" !== typeof pK) throw new TypeError("description, when provided, must be a string.")
+    class ow {
+      constructor(ww, dw, xw, sw) {
+        if (this.data = ww, this.mimeType = dw, this.name = xw, this.description = sw, !(ww instanceof Uint8Array)) throw new TypeError("data must be a Uint8Array.");
+        if (void 0 !== dw && "string" !== typeof dw) throw new TypeError("mimeType, when provided, must be a string.");
+        if (void 0 !== xw && "string" !== typeof xw) throw new TypeError("name, when provided, must be a string.");
+        if (void 0 !== sw && "string" !== typeof sw) throw new TypeError("description, when provided, must be a string.")
       }
     }
-    const XK = KK => {
-        if (!KK || "object" !== typeof KK) throw new TypeError("tags must be an object.");
-        if (void 0 !== KK.title && "string" !== typeof KK.title) throw new TypeError("tags.title, when provided, must be a string.");
-        if (void 0 !== KK.description && "string" !== typeof KK.description) throw new TypeError("tags.description, when provided, must be a string.");
-        if (void 0 !== KK.artist && "string" !== typeof KK.artist) throw new TypeError("tags.artist, when provided, must be a string.");
-        if (void 0 !== KK.album && "string" !== typeof KK.album) throw new TypeError("tags.album, when provided, must be a string.");
-        if (void 0 !== KK.albumArtist && "string" !== typeof KK.albumArtist) throw new TypeError("tags.albumArtist, when provided, must be a string.");
-        if (void 0 !== KK.trackNumber && (!Number.isInteger(KK.trackNumber) || KK.trackNumber <= 0)) throw new TypeError("tags.trackNumber, when provided, must be a positive integer.");
-        if (void 0 !== KK.tracksTotal && (!Number.isInteger(KK.tracksTotal) || KK.tracksTotal <= 0)) throw new TypeError("tags.tracksTotal, when provided, must be a positive integer.");
-        if (void 0 !== KK.discNumber && (!Number.isInteger(KK.discNumber) || KK.discNumber <= 0)) throw new TypeError("tags.discNumber, when provided, must be a positive integer.");
-        if (void 0 !== KK.discsTotal && (!Number.isInteger(KK.discsTotal) || KK.discsTotal <= 0)) throw new TypeError("tags.discsTotal, when provided, must be a positive integer.");
-        if (void 0 !== KK.genre && "string" !== typeof KK.genre) throw new TypeError("tags.genre, when provided, must be a string.");
-        if (void 0 !== KK.date && (!(KK.date instanceof Date) || Number.isNaN(KK.date.getTime()))) throw new TypeError("tags.date, when provided, must be a valid Date.");
-        if (void 0 !== KK.beatsPerMinute && (!Number.isInteger(KK.beatsPerMinute) || KK.beatsPerMinute <= 0)) throw new TypeError("tags.beatsPerMinute, when provided, must be a positive integer.");
-        if (void 0 !== KK.lyrics && "string" !== typeof KK.lyrics) throw new TypeError("tags.lyrics, when provided, must be a string.");
-        if (void 0 !== KK.images) {
-          if (!Array.isArray(KK.images)) throw new TypeError("tags.images, when provided, must be an array.");
-          for (const wK of KK.images) {
-            if (!wK || "object" !== typeof wK) throw new TypeError("Each image in tags.images must be an object.");
-            if (!(wK.data instanceof Uint8Array)) throw new TypeError("Each image.data must be a Uint8Array.");
-            if ("string" !== typeof wK.mimeType) throw new TypeError("Each image.mimeType must be a string.");
-            if (!["coverFront", "coverBack", "unknown"].includes(wK.kind)) throw new TypeError("Each image.kind must be 'coverFront', 'coverBack', or 'unknown'.")
+    const vw = ww => {
+        if (!ww || "object" !== typeof ww) throw new TypeError("tags must be an object.");
+        if (void 0 !== ww.title && "string" !== typeof ww.title) throw new TypeError("tags.title, when provided, must be a string.");
+        if (void 0 !== ww.description && "string" !== typeof ww.description) throw new TypeError("tags.description, when provided, must be a string.");
+        if (void 0 !== ww.artist && "string" !== typeof ww.artist) throw new TypeError("tags.artist, when provided, must be a string.");
+        if (void 0 !== ww.album && "string" !== typeof ww.album) throw new TypeError("tags.album, when provided, must be a string.");
+        if (void 0 !== ww.albumArtist && "string" !== typeof ww.albumArtist) throw new TypeError("tags.albumArtist, when provided, must be a string.");
+        if (void 0 !== ww.trackNumber && (!Number.isInteger(ww.trackNumber) || ww.trackNumber <= 0)) throw new TypeError("tags.trackNumber, when provided, must be a positive integer.");
+        if (void 0 !== ww.tracksTotal && (!Number.isInteger(ww.tracksTotal) || ww.tracksTotal <= 0)) throw new TypeError("tags.tracksTotal, when provided, must be a positive integer.");
+        if (void 0 !== ww.discNumber && (!Number.isInteger(ww.discNumber) || ww.discNumber <= 0)) throw new TypeError("tags.discNumber, when provided, must be a positive integer.");
+        if (void 0 !== ww.discsTotal && (!Number.isInteger(ww.discsTotal) || ww.discsTotal <= 0)) throw new TypeError("tags.discsTotal, when provided, must be a positive integer.");
+        if (void 0 !== ww.genre && "string" !== typeof ww.genre) throw new TypeError("tags.genre, when provided, must be a string.");
+        if (void 0 !== ww.date && (!(ww.date instanceof Date) || Number.isNaN(ww.date.getTime()))) throw new TypeError("tags.date, when provided, must be a valid Date.");
+        if (void 0 !== ww.beatsPerMinute && (!Number.isInteger(ww.beatsPerMinute) || ww.beatsPerMinute <= 0)) throw new TypeError("tags.beatsPerMinute, when provided, must be a positive integer.");
+        if (void 0 !== ww.lyrics && "string" !== typeof ww.lyrics) throw new TypeError("tags.lyrics, when provided, must be a string.");
+        if (void 0 !== ww.images) {
+          if (!Array.isArray(ww.images)) throw new TypeError("tags.images, when provided, must be an array.");
+          for (const dw of ww.images) {
+            if (!dw || "object" !== typeof dw) throw new TypeError("Each image in tags.images must be an object.");
+            if (!(dw.data instanceof Uint8Array)) throw new TypeError("Each image.data must be a Uint8Array.");
+            if ("string" !== typeof dw.mimeType) throw new TypeError("Each image.mimeType must be a string.");
+            if (!["coverFront", "coverBack", "unknown"].includes(dw.kind)) throw new TypeError("Each image.kind must be 'coverFront', 'coverBack', or 'unknown'.")
           }
         }
-        if (void 0 !== KK.comment && "string" !== typeof KK.comment) throw new TypeError("tags.comment, when provided, must be a string.");
-        if (void 0 !== KK.raw) {
-          if (!KK.raw || "object" !== typeof KK.raw) throw new TypeError("tags.raw, when provided, must be an object.");
-          for (const wK of Object.values(KK.raw))
-            if (null !== wK && "string" !== typeof wK && (!Array.isArray(wK) || !wK.every((KK => "string" === typeof KK))) && !(wK instanceof Uint8Array) && !(wK instanceof aK) && !(wK instanceof AK) && !(0, pK._b)(wK)) throw new TypeError("Each value in tags.raw must be a string, string array, Uint8Array, RichImageData, AttachedFile, Record<string, string>, or null.")
+        if (void 0 !== ww.comment && "string" !== typeof ww.comment) throw new TypeError("tags.comment, when provided, must be a string.");
+        if (void 0 !== ww.raw) {
+          if (!ww.raw || "object" !== typeof ww.raw) throw new TypeError("tags.raw, when provided, must be an object.");
+          for (const dw of Object.values(ww.raw))
+            if (null !== dw && "string" !== typeof dw && (!Array.isArray(dw) || !dw.every((ww => "string" === typeof ww))) && !(dw instanceof Uint8Array) && !(dw instanceof Kw) && !(dw instanceof ow) && !(0, sw.cc)(dw)) throw new TypeError("Each value in tags.raw must be a string, string array, Uint8Array, RichImageData, AttachedFile, Record<string, string>, or null.")
         }
       },
-      VK = KK => void 0 === KK.title && void 0 === KK.description && void 0 === KK.artist && void 0 === KK.album && void 0 === KK.albumArtist && void 0 === KK.trackNumber && void 0 === KK.tracksTotal && void 0 === KK.discNumber && void 0 === KK.discsTotal && void 0 === KK.genre && void 0 === KK.beatsPerMinute && void 0 === KK.date && void 0 === KK.lyrics && (!KK.images || 0 === KK.images.length) && void 0 === KK.comment && (void 0 === KK.raw || 0 === Object.keys(KK.raw).length),
-      rK = {
+      Ow = ww => void 0 === ww.title && void 0 === ww.description && void 0 === ww.artist && void 0 === ww.album && void 0 === ww.albumArtist && void 0 === ww.trackNumber && void 0 === ww.tracksTotal && void 0 === ww.discNumber && void 0 === ww.discsTotal && void 0 === ww.genre && void 0 === ww.beatsPerMinute && void 0 === ww.date && void 0 === ww.lyrics && (!ww.images || 0 === ww.images.length) && void 0 === ww.comment && (void 0 === ww.raw || 0 === Object.keys(ww.raw).length),
+      Ww = {
         default: !0,
         primary: !0,
         forced: !1,
@@ -2938,257 +2938,257 @@ export const modules = {
         hearingImpaired: !1,
         visuallyImpaired: !1
       },
-      QK = KK => {
-        if (!KK || "object" !== typeof KK) throw new TypeError("disposition must be an object.");
-        if (void 0 !== KK.default && "boolean" !== typeof KK.default) throw new TypeError("disposition.default must be a boolean.");
-        if (void 0 !== KK.primary && "boolean" !== typeof KK.primary) throw new TypeError("disposition.primary must be a boolean.");
-        if (void 0 !== KK.forced && "boolean" !== typeof KK.forced) throw new TypeError("disposition.forced must be a boolean.");
-        if (void 0 !== KK.original && "boolean" !== typeof KK.original) throw new TypeError("disposition.original must be a boolean.");
-        if (void 0 !== KK.commentary && "boolean" !== typeof KK.commentary) throw new TypeError("disposition.commentary must be a boolean.");
-        if (void 0 !== KK.hearingImpaired && "boolean" !== typeof KK.hearingImpaired) throw new TypeError("disposition.hearingImpaired must be a boolean.");
-        if (void 0 !== KK.visuallyImpaired && "boolean" !== typeof KK.visuallyImpaired) throw new TypeError("disposition.visuallyImpaired must be a boolean.")
+      Sw = ww => {
+        if (!ww || "object" !== typeof ww) throw new TypeError("disposition must be an object.");
+        if (void 0 !== ww.default && "boolean" !== typeof ww.default) throw new TypeError("disposition.default must be a boolean.");
+        if (void 0 !== ww.primary && "boolean" !== typeof ww.primary) throw new TypeError("disposition.primary must be a boolean.");
+        if (void 0 !== ww.forced && "boolean" !== typeof ww.forced) throw new TypeError("disposition.forced must be a boolean.");
+        if (void 0 !== ww.original && "boolean" !== typeof ww.original) throw new TypeError("disposition.original must be a boolean.");
+        if (void 0 !== ww.commentary && "boolean" !== typeof ww.commentary) throw new TypeError("disposition.commentary must be a boolean.");
+        if (void 0 !== ww.hearingImpaired && "boolean" !== typeof ww.hearingImpaired) throw new TypeError("disposition.hearingImpaired must be a boolean.");
+        if (void 0 !== ww.visuallyImpaired && "boolean" !== typeof ww.visuallyImpaired) throw new TypeError("disposition.visuallyImpaired must be a boolean.")
       }
   },
-  43325: (KK, wK, iK) => {
-    function pK(KK) {
-      if (!KK) throw new Error("Assertion failed.")
+  43392: (ww, dw, xw) => {
+    function sw(ww) {
+      if (!ww) throw new Error("Assertion failed.")
     }
-    iK.d(wK, {
-      Bb: () => Yw,
-      C: () => kK,
-      Cc: () => jK,
-      Dc: () => XK,
-      Dd: () => qK,
-      E: () => Nw,
-      Eb: () => OK,
-      Fc: () => Iw,
-      Gb: () => vw,
-      I: () => hw,
-      Jc: () => ww,
-      K: () => xK,
-      Kb: () => jw,
-      Kc: () => FK,
-      Lc: () => uK,
-      Mb: () => Ww,
-      Mc: () => YK,
-      N: () => pK,
-      Nc: () => eK,
-      Ob: () => pw,
-      Qc: () => UK,
-      R: () => oK,
-      Rb: () => bK,
-      T: () => qw,
-      Uc: () => nK,
-      Vb: () => PK,
-      Vc: () => lK,
-      Wc: () => sK,
-      X: () => fK,
-      Yc: () => ow,
-      Zb: () => Lw,
-      _: () => rK,
-      _b: () => zw,
-      ad: () => SK,
-      bb: () => TK,
-      bc: () => Rw,
-      c: () => dK,
-      cc: () => cK,
-      cd: () => mK,
-      ec: () => rw,
-      ed: () => zK,
-      f: () => CK,
-      fb: () => Fw,
-      g: () => Xw,
-      gb: () => Pw,
-      gd: () => bw,
-      h: () => yw,
-      ic: () => Hw,
-      jd: () => hK,
-      kb: () => MK,
-      l: () => VK,
-      lc: () => uw,
-      ld: () => NK,
-      n: () => JK,
-      nb: () => tK,
-      ob: () => Aw,
-      oc: () => RK,
-      pb: () => QK,
-      pd: () => xw,
-      qd: () => IK,
-      r: () => AK,
+    xw.d(dw, {
+      A: () => iw,
+      Ac: () => Pd,
+      Ad: () => Nw,
+      Bb: () => dd,
+      Cb: () => Vd,
+      Cc: () => xd,
+      D: () => fw,
+      E: () => Bw,
+      Fc: () => lw,
+      Gb: () => jw,
+      Gc: () => Vw,
+      Hc: () => Iw,
+      I: () => Jd,
+      Kb: () => md,
+      L: () => fd,
+      Lc: () => uw,
+      O: () => Qw,
+      Ob: () => Yd,
+      Oc: () => Hw,
+      Rb: () => Hd,
+      Rc: () => gw,
+      S: () => sw,
+      Tb: () => Kd,
+      Uc: () => Lw,
+      Vb: () => Tw,
+      W: () => rw,
+      Wb: () => nw,
+      Xc: () => mw,
+      Z: () => Id,
+      _b: () => yd,
+      _c: () => ld,
+      bb: () => qw,
+      cc: () => ed,
+      cd: () => ew,
+      db: () => Ww,
+      e: () => hw,
+      eb: () => Fw,
+      ed: () => Gw,
+      gc: () => cd,
+      h: () => Uw,
+      ib: () => kd,
+      ic: () => Mw,
+      id: () => zw,
+      jc: () => Sd,
+      jd: () => pd,
+      k: () => Od,
+      kd: () => Jw,
+      lb: () => Md,
+      lc: () => Ed,
+      ld: () => pw,
+      mb: () => Aw,
+      n: () => zd,
+      nb: () => Yw,
+      nd: () => Rd,
+      ob: () => vd,
+      oc: () => nd,
+      p: () => Ow,
+      pc: () => tw,
+      qd: () => yw,
+      rc: () => Zw,
+      rd: () => Pw,
       s: () => aw,
-      sc: () => GK,
-      sd: () => gK,
-      tb: () => ZK,
-      u: () => DK,
-      ud: () => gw,
-      wb: () => BK,
-      wc: () => sw,
-      xb: () => yK,
-      xd: () => Cw,
-      y: () => HK,
-      yb: () => Kw,
-      zc: () => EK,
-      zd: () => Zw
+      sb: () => Sw,
+      t: () => ow,
+      tb: () => kw,
+      td: () => Nd,
+      vc: () => Dd,
+      w: () => od,
+      wb: () => wd,
+      wc: () => Xw,
+      wd: () => Td,
+      yc: () => Dw,
+      yd: () => Qd,
+      zb: () => Rw,
+      zc: () => vw
     });
-    const aK = Math.PI / 180,
-      AK = 180 / Math.PI,
-      XK = KK => {
-        const wK = (KK % 360 + 360) % 360;
-        if (0 === wK || 90 === wK || 180 === wK || 270 === wK) return wK;
-        throw new Error(`Invalid rotation ${KK}.`)
+    const Kw = Math.PI / 180,
+      ow = 180 / Math.PI,
+      vw = ww => {
+        const dw = (ww % 360 + 360) % 360;
+        if (0 === dw || 90 === dw || 180 === dw || 270 === dw) return dw;
+        throw new Error(`Invalid rotation ${ww}.`)
       },
-      VK = [1, 0, 0, 0, 1, 0, 0, 0, 1],
-      rK = (KK, wK, iK) => {
-        const [pK, aK, , AK, XK] = KK, VK = Math.abs(pK) * wK + Math.abs(AK) * iK, rK = Math.abs(aK) * wK + Math.abs(XK) * iK;
-        return jK(jK(vK(-wK / 2, -iK / 2), KK), vK(VK / 2, rK / 2))
+      Ow = [1, 0, 0, 0, 1, 0, 0, 0, 1],
+      Ww = (ww, dw, xw) => {
+        const [sw, Kw, , ow, vw] = ww, Ow = Math.abs(sw) * dw + Math.abs(ow) * xw, Ww = Math.abs(Kw) * dw + Math.abs(vw) * xw;
+        return Dw(Dw(bw(-dw / 2, -xw / 2), ww), bw(Ow / 2, Ww / 2))
       },
-      QK = KK => {
-        const [wK, iK] = KK, pK = Math.atan2(iK, WK(KK) ? -wK : wK);
-        return XK(lK(pK * AK, 90))
+      Sw = ww => {
+        const [dw, xw] = ww, sw = Math.atan2(xw, Cw(ww) ? -dw : dw);
+        return vw(Lw(sw * ow, 90))
       },
-      WK = KK => {
-        const [wK, iK, , pK, aK] = KK;
-        return wK * aK - iK * pK < 0
+      Cw = ww => {
+        const [dw, xw, , sw, Kw] = ww;
+        return dw * Kw - xw * sw < 0
       },
-      UK = KK => {
-        const wK = KK * aK,
-          iK = Math.round(Math.cos(wK)),
-          pK = Math.round(Math.sin(wK));
-        return [iK, pK, 0, -pK, iK, 0, 0, 0, 1]
+      Hw = ww => {
+        const dw = ww * Kw,
+          xw = Math.round(Math.cos(dw)),
+          sw = Math.round(Math.sin(dw));
+        return [xw, sw, 0, -sw, xw, 0, 0, 0, 1]
       },
-      vK = (KK, wK) => [1, 0, 0, 0, 1, 0, KK, wK, 1],
-      sK = (KK, wK) => [KK, 0, 0, 0, wK, 0, 0, 0, 1],
-      jK = (KK, wK) => {
-        const iK = new Array(9);
-        for (let pK = 0; pK < 3; pK++)
-          for (let aK = 0; aK < 3; aK++) iK[3 * pK + aK] = KK[3 * pK] * wK[aK] + KK[3 * pK + 1] * wK[3 + aK] + KK[3 * pK + 2] * wK[6 + aK];
-        return iK
+      bw = (ww, dw) => [1, 0, 0, 0, 1, 0, ww, dw, 1],
+      mw = (ww, dw) => [ww, 0, 0, 0, dw, 0, 0, 0, 1],
+      Dw = (ww, dw) => {
+        const xw = new Array(9);
+        for (let sw = 0; sw < 3; sw++)
+          for (let Kw = 0; Kw < 3; Kw++) xw[3 * sw + Kw] = ww[3 * sw] * dw[Kw] + ww[3 * sw + 1] * dw[3 + Kw] + ww[3 * sw + 2] * dw[6 + Kw];
+        return xw
       },
-      tK = (KK, wK, iK, pK) => ({
-        rotation: XK(KK + (wK ? -iK : iK)),
-        flip: wK !== pK
+      Yw = (ww, dw, xw, sw) => ({
+        rotation: vw(ww + (dw ? -xw : xw)),
+        flip: dw !== sw
       }),
-      RK = KK => KK && KK[KK.length - 1],
-      cK = KK => KK >= 0 && KK < 2 ** 32,
-      PK = KK => KK >= -(2 ** 31) && KK < 2 ** 31,
-      uK = KK => {
-        let wK = 0;
-        for (; 0 === KK.readBits(1) && wK < 32;) wK++;
-        if (wK >= 32) throw new Error("Invalid exponential-Golomb code.");
-        return (1 << wK) - 1 + KK.readBits(wK)
+      tw = ww => ww && ww[ww.length - 1],
+      Mw = ww => ww >= 0 && ww < 2 ** 32,
+      nw = ww => ww >= -(2 ** 31) && ww < 2 ** 31,
+      Vw = ww => {
+        let dw = 0;
+        for (; 0 === ww.readBits(1) && dw < 32;) dw++;
+        if (dw >= 32) throw new Error("Invalid exponential-Golomb code.");
+        return (1 << dw) - 1 + ww.readBits(dw)
       },
-      YK = KK => {
-        const wK = uK(KK);
-        return 0 === (1 & wK) ? -(wK >> 1) : wK + 1 >> 1
+      Iw = ww => {
+        const dw = Vw(ww);
+        return 0 === (1 & dw) ? -(dw >> 1) : dw + 1 >> 1
       },
-      qK = (KK, wK, iK, pK) => {
-        for (let aK = wK; aK < iK; aK++) {
-          const wK = Math.floor(aK / 8);
-          let AK = KK[wK];
-          const XK = 7 - (7 & aK);
-          AK &= ~(1 << XK), AK |= (pK & 1 << iK - aK - 1) >> iK - aK - 1 << XK, KK[wK] = AK
+      Nw = (ww, dw, xw, sw) => {
+        for (let Kw = dw; Kw < xw; Kw++) {
+          const dw = Math.floor(Kw / 8);
+          let ow = ww[dw];
+          const vw = 7 - (7 & Kw);
+          ow &= ~(1 << vw), ow |= (sw & 1 << xw - Kw - 1) >> xw - Kw - 1 << vw, ww[dw] = ow
         }
       },
-      gK = KK => KK.constructor === Uint8Array ? KK : ArrayBuffer.isView(KK) ? new Uint8Array(KK.buffer, KK.byteOffset, KK.byteLength) : new Uint8Array(KK),
-      IK = KK => KK.constructor === DataView ? KK : ArrayBuffer.isView(KK) ? new DataView(KK.buffer, KK.byteOffset, KK.byteLength) : new DataView(KK),
-      LK = "undefined" !== typeof globalThis.TextEncoder ? globalThis.TextEncoder : class {
+      Pw = ww => ww.constructor === Uint8Array ? ww : ArrayBuffer.isView(ww) ? new Uint8Array(ww.buffer, ww.byteOffset, ww.byteLength) : new Uint8Array(ww),
+      yw = ww => ww.constructor === DataView ? ww : ArrayBuffer.isView(ww) ? new DataView(ww.buffer, ww.byteOffset, ww.byteLength) : new DataView(ww),
+      Ew = "undefined" !== typeof globalThis.TextEncoder ? globalThis.TextEncoder : class {
         constructor() {
           this.encoding = "utf-8"
         }
         encode() {
-          let KK = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "";
-          const wK = new Uint8Array(3 * KK.length);
-          let iK = 0;
-          for (let pK = 0; pK < KK.length; pK++) {
-            let aK = KK.charCodeAt(pK);
-            if (aK < 128) wK[iK++] = aK;
-            else if (aK < 2048) wK[iK++] = 192 | aK >> 6, wK[iK++] = 128 | 63 & aK;
-            else if (aK < 55296 || aK > 57343) wK[iK++] = 224 | aK >> 12, wK[iK++] = 128 | aK >> 6 & 63, wK[iK++] = 128 | 63 & aK;
+          let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "";
+          const dw = new Uint8Array(3 * ww.length);
+          let xw = 0;
+          for (let sw = 0; sw < ww.length; sw++) {
+            let Kw = ww.charCodeAt(sw);
+            if (Kw < 128) dw[xw++] = Kw;
+            else if (Kw < 2048) dw[xw++] = 192 | Kw >> 6, dw[xw++] = 128 | 63 & Kw;
+            else if (Kw < 55296 || Kw > 57343) dw[xw++] = 224 | Kw >> 12, dw[xw++] = 128 | Kw >> 6 & 63, dw[xw++] = 128 | 63 & Kw;
             else {
-              const AK = pK + 1 < KK.length ? KK.charCodeAt(pK + 1) : 0;
-              aK < 56320 && AK >= 56320 && AK <= 57343 ? (aK = 65536 + (aK - 55296 << 10) + (AK - 56320), pK++, wK[iK++] = 240 | aK >> 18, wK[iK++] = 128 | aK >> 12 & 63, wK[iK++] = 128 | aK >> 6 & 63, wK[iK++] = 128 | 63 & aK) : (wK[iK++] = 239, wK[iK++] = 191, wK[iK++] = 189)
+              const ow = sw + 1 < ww.length ? ww.charCodeAt(sw + 1) : 0;
+              Kw < 56320 && ow >= 56320 && ow <= 57343 ? (Kw = 65536 + (Kw - 55296 << 10) + (ow - 56320), sw++, dw[xw++] = 240 | Kw >> 18, dw[xw++] = 128 | Kw >> 12 & 63, dw[xw++] = 128 | Kw >> 6 & 63, dw[xw++] = 128 | 63 & Kw) : (dw[xw++] = 239, dw[xw++] = 191, dw[xw++] = 189)
             }
           }
-          return wK.slice(0, iK)
+          return dw.slice(0, xw)
         }
       },
-      HK = "undefined" !== typeof globalThis.TextDecoder ? globalThis.TextDecoder : class {
+      fw = "undefined" !== typeof globalThis.TextDecoder ? globalThis.TextDecoder : class {
         constructor() {
-          let KK = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "utf-8";
-          const wK = KK.trim().toLowerCase();
-          if ("utf-8" === wK || "utf8" === wK || "unicode-1-1-utf-8" === wK) this.encoding = "utf-8";
-          else if ("utf-16le" === wK || "utf-16" === wK) this.encoding = "utf-16le";
+          let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "utf-8";
+          const dw = ww.trim().toLowerCase();
+          if ("utf-8" === dw || "utf8" === dw || "unicode-1-1-utf-8" === dw) this.encoding = "utf-8";
+          else if ("utf-16le" === dw || "utf-16" === dw) this.encoding = "utf-16le";
           else {
-            if ("utf-16be" !== wK) throw new RangeError(`The encoding label provided ('${KK}') is invalid.`);
+            if ("utf-16be" !== dw) throw new RangeError(`The encoding label provided ('${ww}') is invalid.`);
             this.encoding = "utf-16be"
           }
         }
-        decode(KK) {
-          const wK = KK ? gK(KK) : new Uint8Array(0),
-            iK = [];
+        decode(ww) {
+          const dw = ww ? Pw(ww) : new Uint8Array(0),
+            xw = [];
           if ("utf-8" === this.encoding) {
-            let KK = wK.length >= 3 && 239 === wK[0] && 187 === wK[1] && 191 === wK[2] ? 3 : 0;
-            for (; KK < wK.length;) {
-              const pK = wK[KK];
-              if (pK < 128) {
-                iK.push(pK), KK++;
+            let ww = dw.length >= 3 && 239 === dw[0] && 187 === dw[1] && 191 === dw[2] ? 3 : 0;
+            for (; ww < dw.length;) {
+              const sw = dw[ww];
+              if (sw < 128) {
+                xw.push(sw), ww++;
                 continue
               }
-              let aK, AK;
-              if (pK >= 194 && pK < 224) aK = 1, AK = 31 & pK;
-              else if (pK >= 224 && pK < 240) aK = 2, AK = 15 & pK;
+              let Kw, ow;
+              if (sw >= 194 && sw < 224) Kw = 1, ow = 31 & sw;
+              else if (sw >= 224 && sw < 240) Kw = 2, ow = 15 & sw;
               else {
-                if (!(pK >= 240 && pK < 245)) {
-                  iK.push(65533), KK++;
+                if (!(sw >= 240 && sw < 245)) {
+                  xw.push(65533), ww++;
                   continue
                 }
-                aK = 3, AK = 7 & pK
+                Kw = 3, ow = 7 & sw
               }
-              let XK = 224 === pK ? 160 : 240 === pK ? 144 : 128,
-                VK = 237 === pK ? 159 : 244 === pK ? 143 : 191,
-                rK = 1;
-              for (; rK <= aK; rK++) {
-                const iK = KK + rK < wK.length ? wK[KK + rK] : 0;
-                if (iK < XK || iK > VK) break;
-                AK = AK << 6 | 63 & iK, XK = 128, VK = 191
+              let vw = 224 === sw ? 160 : 240 === sw ? 144 : 128,
+                Ow = 237 === sw ? 159 : 244 === sw ? 143 : 191,
+                Ww = 1;
+              for (; Ww <= Kw; Ww++) {
+                const xw = ww + Ww < dw.length ? dw[ww + Ww] : 0;
+                if (xw < vw || xw > Ow) break;
+                ow = ow << 6 | 63 & xw, vw = 128, Ow = 191
               }
-              KK += rK, rK <= aK ? iK.push(65533) : AK >= 65536 ? (AK -= 65536, iK.push(55296 | AK >> 10, 56320 | 1023 & AK)) : iK.push(AK)
+              ww += Ww, Ww <= Kw ? xw.push(65533) : ow >= 65536 ? (ow -= 65536, xw.push(55296 | ow >> 10, 56320 | 1023 & ow)) : xw.push(ow)
             }
           } else {
-            const KK = "utf-16le" === this.encoding,
-              pK = KK ? 255 : 254,
-              aK = KK ? 254 : 255;
-            let AK = wK.length >= 2 && wK[0] === pK && wK[1] === aK ? 2 : 0;
-            for (; AK + 1 < wK.length;) {
-              const pK = KK ? wK[AK] | wK[AK + 1] << 8 : wK[AK] << 8 | wK[AK + 1];
-              if (AK += 2, pK >= 55296 && pK <= 56319) {
-                const aK = AK + 1 < wK.length ? KK ? wK[AK] | wK[AK + 1] << 8 : wK[AK] << 8 | wK[AK + 1] : -1;
-                aK >= 56320 && aK <= 57343 ? (iK.push(pK, aK), AK += 2) : iK.push(65533)
-              } else pK >= 56320 && pK <= 57343 ? iK.push(65533) : iK.push(pK)
+            const ww = "utf-16le" === this.encoding,
+              sw = ww ? 255 : 254,
+              Kw = ww ? 254 : 255;
+            let ow = dw.length >= 2 && dw[0] === sw && dw[1] === Kw ? 2 : 0;
+            for (; ow + 1 < dw.length;) {
+              const sw = ww ? dw[ow] | dw[ow + 1] << 8 : dw[ow] << 8 | dw[ow + 1];
+              if (ow += 2, sw >= 55296 && sw <= 56319) {
+                const Kw = ow + 1 < dw.length ? ww ? dw[ow] | dw[ow + 1] << 8 : dw[ow] << 8 | dw[ow + 1] : -1;
+                Kw >= 56320 && Kw <= 57343 ? (xw.push(sw, Kw), ow += 2) : xw.push(65533)
+              } else sw >= 56320 && sw <= 57343 ? xw.push(65533) : xw.push(sw)
             }
-            AK < wK.length && iK.push(65533)
+            ow < dw.length && xw.push(65533)
           }
-          let pK = "";
-          for (let aK = 0; aK < iK.length; aK += 8192) pK += String.fromCharCode(...iK.slice(aK, aK + 8192));
-          return pK
+          let sw = "";
+          for (let Kw = 0; Kw < xw.length; Kw += 8192) sw += String.fromCharCode(...xw.slice(Kw, Kw + 8192));
+          return sw
         }
       },
-      hK = new HK,
-      NK = new LK,
-      bK = KK => {
-        for (let wK = 0; wK < KK.length; wK++) {
-          if (KK.charCodeAt(wK) > 255) return !1
+      Jw = new fw,
+      pw = new Ew,
+      Tw = ww => {
+        for (let dw = 0; dw < ww.length; dw++) {
+          if (ww.charCodeAt(dw) > 255) return !1
         }
         return !0
       },
-      CK = {
+      Uw = {
         bt709: 1,
         bt470bg: 5,
         smpte170m: 6,
         bt2020: 9,
         smpte432: 12
       },
-      DK = {
+      iw = {
         bt709: 1,
         smpte170m: 6,
         linear: 8,
@@ -3196,148 +3196,148 @@ export const modules = {
         pq: 16,
         hlg: 18
       },
-      JK = {
+      aw = {
         rgb: 0,
         bt709: 1,
         bt470bg: 5,
         smpte170m: 6,
         "bt2020-ncl": 9
       },
-      MK = KK => !KK || null == KK.primaries && null == KK.transfer && null == KK.matrix && null == KK.fullRange,
-      OK = KK => KK instanceof ArrayBuffer || "undefined" !== typeof SharedArrayBuffer && KK instanceof SharedArrayBuffer || ArrayBuffer.isView(KK);
-    class dK {
+      Aw = ww => !ww || null == ww.primaries && null == ww.transfer && null == ww.matrix && null == ww.fullRange,
+      jw = ww => ww instanceof ArrayBuffer || "undefined" !== typeof SharedArrayBuffer && ww instanceof SharedArrayBuffer || ArrayBuffer.isView(ww);
+    class hw {
       constructor() {
         this.currentPromise = Promise.resolve(), this.pending = 0
       }
       async acquire() {
-        let KK;
-        const wK = new Promise((wK => {
-            let iK = !1;
-            KK = () => {
-              iK || (wK(), this.pending--, iK = !0)
+        let ww;
+        const dw = new Promise((dw => {
+            let xw = !1;
+            ww = () => {
+              xw || (dw(), this.pending--, xw = !0)
             }
           })),
-          iK = this.currentPromise;
-        return this.currentPromise = wK, this.pending++, await iK, KK
+          xw = this.currentPromise;
+        return this.currentPromise = dw, this.pending++, await xw, ww
       }
     }
-    const fK = KK => [...KK].map((KK => KK.toString(16).padStart(2, "0"))).join(""),
-      eK = KK => (KK = (KK = (KK = (KK = (KK = KK >> 1 & 1431655765 | (1431655765 & KK) << 1) >> 2 & 858993459 | (858993459 & KK) << 2) >> 4 & 252645135 | (252645135 & KK) << 4) >> 8 & 16711935 | (16711935 & KK) << 8) >> 16 & 65535 | (65535 & KK) << 16) >>> 0,
-      oK = (KK, wK, iK) => {
-        let pK = 0,
-          aK = KK.length - 1,
-          AK = -1;
-        for (; pK <= aK;) {
-          const XK = pK + (aK - pK + 1) / 2 | 0;
-          iK(KK[XK]) <= wK ? (AK = XK, pK = XK + 1) : aK = XK - 1
+    const qw = ww => [...ww].map((ww => ww.toString(16).padStart(2, "0"))).join(""),
+      uw = ww => (ww = (ww = (ww = (ww = (ww = ww >> 1 & 1431655765 | (1431655765 & ww) << 1) >> 2 & 858993459 | (858993459 & ww) << 2) >> 4 & 252645135 | (252645135 & ww) << 4) >> 8 & 16711935 | (16711935 & ww) << 8) >> 16 & 65535 | (65535 & ww) << 16) >>> 0,
+      rw = (ww, dw, xw) => {
+        let sw = 0,
+          Kw = ww.length - 1,
+          ow = -1;
+        for (; sw <= Kw;) {
+          const vw = sw + (Kw - sw + 1) / 2 | 0;
+          xw(ww[vw]) <= dw ? (ow = vw, sw = vw + 1) : Kw = vw - 1
         }
-        return AK
+        return ow
       },
-      FK = () => {
-        let KK, wK;
+      lw = () => {
+        let ww, dw;
         return {
-          promise: new Promise(((iK, pK) => {
-            KK = iK, wK = pK
+          promise: new Promise(((xw, sw) => {
+            ww = xw, dw = sw
           })),
-          resolve: KK,
-          reject: wK
+          resolve: ww,
+          reject: dw
         }
       },
-      ZK = (KK, wK) => {
-        for (let iK = KK.length - 1; iK >= 0; iK--)
-          if (wK(KK[iK])) return iK;
+      kw = (ww, dw) => {
+        for (let xw = ww.length - 1; xw >= 0; xw--)
+          if (dw(ww[xw])) return xw;
         return -1
       },
-      xK = KK => {
-        throw new Error(`Unexpected value: ${KK}`)
+      Qw = ww => {
+        throw new Error(`Unexpected value: ${ww}`)
       },
-      yK = (KK, wK, iK) => {
-        const pK = KK.getUint8(wK),
-          aK = KK.getUint8(wK + 1),
-          AK = KK.getUint8(wK + 2);
-        return iK ? pK | aK << 8 | AK << 16 : pK << 16 | aK << 8 | AK
+      Rw = (ww, dw, xw) => {
+        const sw = ww.getUint8(dw),
+          Kw = ww.getUint8(dw + 1),
+          ow = ww.getUint8(dw + 2);
+        return xw ? sw | Kw << 8 | ow << 16 : sw << 16 | Kw << 8 | ow
       },
-      zK = (KK, wK, iK, pK) => {
-        iK >>>= 0, iK &= 16777215, pK ? (KK.setUint8(wK, 255 & iK), KK.setUint8(wK + 1, iK >>> 8 & 255), KK.setUint8(wK + 2, iK >>> 16 & 255)) : (KK.setUint8(wK, iK >>> 16 & 255), KK.setUint8(wK + 1, iK >>> 8 & 255), KK.setUint8(wK + 2, 255 & iK))
+      zw = (ww, dw, xw, sw) => {
+        xw >>>= 0, xw &= 16777215, sw ? (ww.setUint8(dw, 255 & xw), ww.setUint8(dw + 1, xw >>> 8 & 255), ww.setUint8(dw + 2, xw >>> 16 & 255)) : (ww.setUint8(dw, xw >>> 16 & 255), ww.setUint8(dw + 1, xw >>> 8 & 255), ww.setUint8(dw + 2, 255 & xw))
       },
-      SK = (KK, wK, iK, pK) => {
-        (iK = TK(iK, -8388608, 8388607)) < 0 && (iK = iK + 16777216 & 16777215), zK(KK, wK, iK, pK)
+      ew = (ww, dw, xw, sw) => {
+        (xw = Fw(xw, -8388608, 8388607)) < 0 && (xw = xw + 16777216 & 16777215), zw(ww, dw, xw, sw)
       },
-      mK = (KK, wK, iK, pK) => {
-        pK ? (KK.setUint32(wK + 0, iK, !0), KK.setInt32(wK + 4, Math.floor(iK / 2 ** 32), !0)) : (KK.setInt32(wK + 0, Math.floor(iK / 2 ** 32), !0), KK.setUint32(wK + 4, iK, !0))
+      Gw = (ww, dw, xw, sw) => {
+        sw ? (ww.setUint32(dw + 0, xw, !0), ww.setInt32(dw + 4, Math.floor(xw / 2 ** 32), !0)) : (ww.setInt32(dw + 0, Math.floor(xw / 2 ** 32), !0), ww.setUint32(dw + 4, xw, !0))
       },
-      TK = (KK, wK, iK) => Math.max(wK, Math.min(iK, KK)),
-      GK = (KK, wK, iK) => KK + (wK - KK) * iK,
-      EK = (KK, wK) => KK - Math.floor(KK / wK) * wK,
-      kK = "und",
-      lK = (KK, wK) => Math.round(KK / wK) * wK,
-      nK = (KK, wK) => Math.round(KK * wK) / wK,
-      BK = (KK, wK) => Math.floor(KK * wK) / wK,
-      Kw = KK => {
-        let wK = 0;
-        for (; KK;) wK++, KK >>= 1;
-        return wK
+      Fw = (ww, dw, xw) => Math.max(dw, Math.min(xw, ww)),
+      Zw = (ww, dw, xw) => ww + (dw - ww) * xw,
+      Xw = (ww, dw) => ww - Math.floor(ww / dw) * dw,
+      Bw = "und",
+      Lw = (ww, dw) => Math.round(ww / dw) * dw,
+      gw = (ww, dw) => Math.round(ww * dw) / dw,
+      wd = (ww, dw) => Math.floor(ww * dw) / dw,
+      dd = ww => {
+        let dw = 0;
+        for (; ww;) dw++, ww >>= 1;
+        return dw
       },
-      ww = KK => {
-        let wK = 0;
-        for (; 0 !== KK;) KK &= KK - 1, wK++;
-        return wK
+      xd = ww => {
+        let dw = 0;
+        for (; 0 !== ww;) ww &= ww - 1, dw++;
+        return dw
       },
-      iw = /^[a-z]{3}$/,
-      pw = KK => iw.test(KK),
-      aw = 1e6 * (1 + Number.EPSILON),
-      Aw = (KK, wK) => {
-        const iK = KK < 0 ? -1 : 1;
-        let pK = 0,
-          aK = 1,
-          AK = 1,
-          XK = 0,
-          VK = KK = Math.abs(KK);
+      sd = /^[a-z]{3}$/,
+      Kd = ww => sd.test(ww),
+      od = 1e6 * (1 + Number.EPSILON),
+      vd = (ww, dw) => {
+        const xw = ww < 0 ? -1 : 1;
+        let sw = 0,
+          Kw = 1,
+          ow = 1,
+          vw = 0,
+          Ow = ww = Math.abs(ww);
         for (;;) {
-          const KK = Math.floor(VK),
-            rK = KK * AK + pK,
-            QK = KK * XK + aK;
-          if (QK > wK) return {
-            num: iK * AK,
-            den: XK
+          const ww = Math.floor(Ow),
+            Ww = ww * ow + sw,
+            Sw = ww * vw + Kw;
+          if (Sw > dw) return {
+            num: xw * ow,
+            den: vw
           };
-          if (pK = AK, aK = XK, AK = rK, XK = QK, VK = 1 / (VK - KK), !isFinite(VK)) break
+          if (sw = ow, Kw = vw, ow = Ww, vw = Sw, Ow = 1 / (Ow - ww), !isFinite(Ow)) break
         }
         return {
-          num: iK * AK,
-          den: XK
+          num: xw * ow,
+          den: vw
         }
       };
-    class Xw {
+    class Od {
       constructor() {
         this.currentPromise = Promise.resolve()
       }
-      call(KK) {
-        return this.currentPromise = this.currentPromise.then(KK)
+      call(ww) {
+        return this.currentPromise = this.currentPromise.then(ww)
       }
     }
-    let Vw = null;
-    const rw = () => null !== Vw ? Vw : Vw = !("undefined" === typeof navigator || !(navigator.vendor?.match(/apple/i) || /AppleWebKit/.test(navigator.userAgent) && !/Chrome/.test(navigator.userAgent) || /\b(iPad|iPhone|iPod)\b/.test(navigator.userAgent)));
-    let Qw = null;
-    const Ww = () => null !== Qw ? Qw : Qw = "undefined" !== typeof navigator && navigator.userAgent?.includes("Firefox");
-    let Uw = null;
-    const vw = () => null !== Uw ? Uw : Uw = !("undefined" === typeof navigator || !navigator.vendor?.includes("Google Inc") && !/Chrome/.test(navigator.userAgent));
-    const sw = KK => "undefined" === typeof globalThis.isSecureContext || globalThis.isSecureContext ? `${KK} is not available in this environment.` : `${KK} is not available in this environment; this may be because this page is running in an insecure context. Try serving your page over HTTPS or use localhost.`,
-      jw = KK => KK instanceof DOMException && "QuotaExceededError" === KK.name && /reclaimed/i.test(KK.message),
-      tw = (async () => {})().constructor,
-      Rw = KK => KK instanceof tw || KK instanceof Promise || "function" === typeof KK?.then,
-      Pw = (KK, wK) => -1 !== KK ? KK : wK,
-      uw = function*(KK) {
-        for (const wK in KK) {
-          const iK = KK[wK];
-          void 0 !== iK && (yield {
-            key: wK,
-            value: iK
+    let Wd = null;
+    const Sd = () => null !== Wd ? Wd : Wd = !("undefined" === typeof navigator || !(navigator.vendor?.match(/apple/i) || /AppleWebKit/.test(navigator.userAgent) && !/Chrome/.test(navigator.userAgent) || /\b(iPad|iPhone|iPod)\b/.test(navigator.userAgent)));
+    let Cd = null;
+    const Hd = () => null !== Cd ? Cd : Cd = "undefined" !== typeof navigator && navigator.userAgent?.includes("Firefox");
+    let bd = null;
+    const md = () => null !== bd ? bd : bd = !("undefined" === typeof navigator || !navigator.vendor?.includes("Google Inc") && !/Chrome/.test(navigator.userAgent));
+    const Dd = ww => "undefined" === typeof globalThis.isSecureContext || globalThis.isSecureContext ? `${ww} is not available in this environment.` : `${ww} is not available in this environment; this may be because this page is running in an insecure context. Try serving your page over HTTPS or use localhost.`,
+      Yd = ww => ww instanceof DOMException && "QuotaExceededError" === ww.name && /reclaimed/i.test(ww.message),
+      td = (async () => {})().constructor,
+      cd = ww => ww instanceof td || ww instanceof Promise || "function" === typeof ww?.then,
+      Md = (ww, dw) => -1 !== ww ? ww : dw,
+      nd = function*(ww) {
+        for (const dw in ww) {
+          const xw = ww[dw];
+          void 0 !== xw && (yield {
+            key: dw,
+            value: xw
           })
         }
       },
-      Yw = KK => {
-        switch (KK.toLowerCase()) {
+      Vd = ww => {
+        switch (ww.toLowerCase()) {
           case "image/jpeg":
           case "image/jpg":
             return ".jpg";
@@ -3362,218 +3362,218 @@ export const modules = {
             return null
         }
       },
-      qw = KK => {
-        let wK = "";
-        for (let iK = 0; iK < KK.length; iK++) wK += String.fromCharCode(KK[iK]);
-        return btoa(wK)
+      Id = ww => {
+        let dw = "";
+        for (let xw = 0; xw < ww.length; xw++) dw += String.fromCharCode(ww[xw]);
+        return btoa(dw)
       },
-      gw = (KK, wK) => {
-        if (KK.length !== wK.length) return !1;
-        for (let iK = 0; iK < KK.length; iK++)
-          if (KK[iK] !== wK[iK]) return !1;
+      Nd = (ww, dw) => {
+        if (ww.length !== dw.length) return !1;
+        for (let xw = 0; xw < ww.length; xw++)
+          if (ww[xw] !== dw[xw]) return !1;
         return !0
       },
-      Iw = () => {
+      Pd = () => {
         Symbol.dispose ??= Symbol("Symbol.dispose")
       },
-      Lw = KK => "number" === typeof KK && !Number.isNaN(KK),
-      Hw = (KK, wK) => {
-        if (wK.includes("://")) return wK;
-        if (KK.includes("://")) {
-          const wK = KK.indexOf("?"); - 1 !== wK && (KK = KK.slice(0, wK))
+      yd = ww => "number" === typeof ww && !Number.isNaN(ww),
+      Ed = (ww, dw) => {
+        if (dw.includes("://")) return dw;
+        if (ww.includes("://")) {
+          const dw = ww.indexOf("?"); - 1 !== dw && (ww = ww.slice(0, dw))
         }
-        let iK;
-        if (wK.startsWith("/")) {
-          const pK = KK.indexOf("://");
-          if (-1 === pK) iK = wK;
+        let xw;
+        if (dw.startsWith("/")) {
+          const sw = ww.indexOf("://");
+          if (-1 === sw) xw = dw;
           else {
-            const aK = KK.indexOf("/", pK + 3);
-            iK = -1 === aK ? KK + wK : KK.slice(0, aK) + wK
+            const Kw = ww.indexOf("/", sw + 3);
+            xw = -1 === Kw ? ww + dw : ww.slice(0, Kw) + dw
           }
         } else {
-          const pK = KK.lastIndexOf("/");
-          iK = -1 === pK ? wK : KK.slice(0, pK + 1) + wK
+          const sw = ww.lastIndexOf("/");
+          xw = -1 === sw ? dw : ww.slice(0, sw + 1) + dw
         }
-        let pK = "";
-        const aK = iK.indexOf("://");
-        if (-1 !== aK) {
-          const KK = iK.indexOf("/", aK + 3); - 1 !== KK && (pK = iK.slice(0, KK), iK = iK.slice(KK))
+        let sw = "";
+        const Kw = xw.indexOf("://");
+        if (-1 !== Kw) {
+          const ww = xw.indexOf("/", Kw + 3); - 1 !== ww && (sw = xw.slice(0, ww), xw = xw.slice(ww))
         }
-        const AK = iK.split("/"),
-          XK = [];
-        for (const VK of AK) ".." === VK ? XK.pop() : "." !== VK && XK.push(VK);
-        return pK + XK.join("/")
+        const ow = xw.split("/"),
+          vw = [];
+        for (const Ow of ow) ".." === Ow ? vw.pop() : "." !== Ow && vw.push(Ow);
+        return sw + vw.join("/")
       },
-      hw = (KK, wK) => {
-        let iK = -1,
-          pK = 1 / 0;
-        for (let aK = 0; aK < KK.length; aK++) {
-          const AK = wK(KK[aK]);
-          AK < pK && (pK = AK, iK = aK)
+      fd = (ww, dw) => {
+        let xw = -1,
+          sw = 1 / 0;
+        for (let Kw = 0; Kw < ww.length; Kw++) {
+          const ow = dw(ww[Kw]);
+          ow < sw && (sw = ow, xw = Kw)
         }
-        return iK
+        return xw
       },
-      Nw = (KK, wK) => {
-        let iK = -1,
-          pK = -1 / 0;
-        for (let aK = 0; aK < KK.length; aK++) {
-          const AK = wK(KK[aK]);
-          AK > pK && (pK = AK, iK = aK)
+      Jd = (ww, dw) => {
+        let xw = -1,
+          sw = -1 / 0;
+        for (let Kw = 0; Kw < ww.length; Kw++) {
+          const ow = dw(ww[Kw]);
+          ow > sw && (sw = ow, xw = Kw)
         }
-        return iK
+        return xw
       },
-      bw = KK => {
-        pK(Number.isInteger(KK.num)), pK(Number.isInteger(KK.den)), pK(0 !== KK.den);
-        let wK = Math.abs(KK.num),
-          iK = Math.abs(KK.den);
-        for (; 0 !== iK;) {
-          const KK = wK % iK;
-          wK = iK, iK = KK
+      pd = ww => {
+        sw(Number.isInteger(ww.num)), sw(Number.isInteger(ww.den)), sw(0 !== ww.den);
+        let dw = Math.abs(ww.num),
+          xw = Math.abs(ww.den);
+        for (; 0 !== xw;) {
+          const ww = dw % xw;
+          dw = xw, xw = ww
         }
-        const aK = wK || 1;
+        const Kw = dw || 1;
         return {
-          num: KK.num / aK,
-          den: KK.den / aK
+          num: ww.num / Kw,
+          den: ww.den / Kw
         }
       },
-      Cw = (KK, wK) => {
-        if ("object" !== typeof KK || !KK) throw new TypeError(`${wK} must be an object.`);
-        if (!Number.isInteger(KK.left) || KK.left < 0) throw new TypeError(`${wK}.left must be a non-negative integer.`);
-        if (!Number.isInteger(KK.top) || KK.top < 0) throw new TypeError(`${wK}.top must be a non-negative integer.`);
-        if (!Number.isInteger(KK.width) || KK.width < 0) throw new TypeError(`${wK}.width must be a non-negative integer.`);
-        if (!Number.isInteger(KK.height) || KK.height < 0) throw new TypeError(`${wK}.height must be a non-negative integer.`)
+      Td = (ww, dw) => {
+        if ("object" !== typeof ww || !ww) throw new TypeError(`${dw} must be an object.`);
+        if (!Number.isInteger(ww.left) || ww.left < 0) throw new TypeError(`${dw}.left must be a non-negative integer.`);
+        if (!Number.isInteger(ww.top) || ww.top < 0) throw new TypeError(`${dw}.top must be a non-negative integer.`);
+        if (!Number.isInteger(ww.width) || ww.width < 0) throw new TypeError(`${dw}.width must be a non-negative integer.`);
+        if (!Number.isInteger(ww.height) || ww.height < 0) throw new TypeError(`${dw}.height must be a non-negative integer.`)
       };
-    let Dw, Jw = 1;
-    const Mw = new Map,
-      Ow = new Map,
-      dw = () => "undefined" === typeof window,
-      fw = () => {
-        const KK = new Map,
-          wK = new Map;
-        self.onmessage = iK => {
-          const pK = iK.data;
-          switch (pK.type) {
+    let Ud, Ad = 1;
+    const jd = new Map,
+      hd = new Map,
+      qd = () => "undefined" === typeof window,
+      ud = () => {
+        const ww = new Map,
+          dw = new Map;
+        self.onmessage = xw => {
+          const sw = xw.data;
+          switch (sw.type) {
             case "set-timeout": {
-              const wK = setTimeout((() => {
-                KK.delete(pK.timerId), self.postMessage({
+              const dw = setTimeout((() => {
+                ww.delete(sw.timerId), self.postMessage({
                   type: "fire",
-                  timerId: pK.timerId
+                  timerId: sw.timerId
                 })
-              }), pK.delay);
-              KK.set(pK.timerId, wK)
+              }), sw.delay);
+              ww.set(sw.timerId, dw)
             }
             break;
             case "set-interval": {
-              const KK = setInterval((() => {
+              const ww = setInterval((() => {
                 self.postMessage({
                   type: "fire",
-                  timerId: pK.timerId
+                  timerId: sw.timerId
                 })
-              }), pK.delay);
-              wK.set(pK.timerId, KK)
+              }), sw.delay);
+              dw.set(sw.timerId, ww)
             }
             break;
             case "clear-timeout": {
-              const wK = KK.get(pK.timerId);
-              void 0 !== wK && (clearTimeout(wK), KK.delete(pK.timerId))
+              const dw = ww.get(sw.timerId);
+              void 0 !== dw && (clearTimeout(dw), ww.delete(sw.timerId))
             }
             break;
             case "clear-interval": {
-              const KK = wK.get(pK.timerId);
-              void 0 !== KK && (clearInterval(KK), wK.delete(pK.timerId))
+              const ww = dw.get(sw.timerId);
+              void 0 !== ww && (clearInterval(ww), dw.delete(sw.timerId))
             }
           }
         }
       },
-      ew = () => {
-        if (Dw) return Dw;
-        const KK = `(${fw.toString()})();`,
-          wK = URL.createObjectURL(new Blob([KK], {
+      rd = () => {
+        if (Ud) return Ud;
+        const ww = `(${ud.toString()})();`,
+          dw = URL.createObjectURL(new Blob([ww], {
             type: "text/javascript"
           }));
-        return Dw = new Worker(wK), URL.revokeObjectURL(wK), Dw.onmessage = KK => {
-          const wK = KK.data,
-            iK = Mw.get(wK.timerId);
-          if (iK) return Mw.delete(wK.timerId), void iK();
-          const pK = Ow.get(wK.timerId);
-          pK && pK()
-        }, Dw
+        return Ud = new Worker(dw), URL.revokeObjectURL(dw), Ud.onmessage = ww => {
+          const dw = ww.data,
+            xw = jd.get(dw.timerId);
+          if (xw) return jd.delete(dw.timerId), void xw();
+          const sw = hd.get(dw.timerId);
+          sw && sw()
+        }, Ud
       },
-      ow = (KK, wK) => {
-        if (dw()) return {
-          id: setInterval(KK, wK)
+      ld = (ww, dw) => {
+        if (qd()) return {
+          id: setInterval(ww, dw)
         };
-        const iK = Jw++;
-        return Ow.set(iK, (() => {
-          KK()
-        })), ew().postMessage({
+        const xw = Ad++;
+        return hd.set(xw, (() => {
+          ww()
+        })), rd().postMessage({
           type: "set-interval",
-          timerId: iK,
-          delay: wK
+          timerId: xw,
+          delay: dw
         }), {
-          id: iK
+          id: xw
         }
       },
-      Fw = KK => {
-        dw() ? clearInterval(KK.id) : (pK("number" === typeof KK.id), Ow.delete(KK.id), ew().postMessage({
+      kd = ww => {
+        qd() ? clearInterval(ww.id) : (sw("number" === typeof ww.id), hd.delete(ww.id), rd().postMessage({
           type: "clear-interval",
-          timerId: KK.id
+          timerId: ww.id
         }))
       },
-      Zw = KK => new Promise((wK => setTimeout(wK, KK))),
-      xw = KK => Array.isArray(KK) ? KK : [KK];
-    class yw {
+      Qd = ww => new Promise((dw => setTimeout(dw, ww))),
+      Rd = ww => Array.isArray(ww) ? ww : [ww];
+    class zd {
       constructor() {
         this._listeners = new Map
       }
-      on(KK, wK, iK) {
-        this._listeners.has(KK) || this._listeners.set(KK, new Set);
-        const pK = {
-          fn: wK,
-          once: iK?.once ?? !1
+      on(ww, dw, xw) {
+        this._listeners.has(ww) || this._listeners.set(ww, new Set);
+        const sw = {
+          fn: dw,
+          once: xw?.once ?? !1
         };
-        return this._listeners.get(KK).add(pK), () => {
-          this._listeners.get(KK)?.delete(pK)
+        return this._listeners.get(ww).add(sw), () => {
+          this._listeners.get(ww)?.delete(sw)
         }
       }
       _emit() {
-        for (var KK = arguments.length, wK = new Array(KK), iK = 0; iK < KK; iK++) wK[iK] = arguments[iK];
-        const [pK, aK] = wK, AK = this._listeners.get(pK);
-        if (AK)
-          for (const VK of AK) {
+        for (var ww = arguments.length, dw = new Array(ww), xw = 0; xw < ww; xw++) dw[xw] = arguments[xw];
+        const [sw, Kw] = dw, ow = this._listeners.get(sw);
+        if (ow)
+          for (const Ow of ow) {
             try {
-              VK.fn(aK)
-            } catch (XK) {
-              console.error(XK)
+              Ow.fn(Kw)
+            } catch (vw) {
+              console.error(vw)
             }
-            VK.once && AK.delete(VK)
+            Ow.once && ow.delete(Ow)
           }
       }
     }
-    const zw = KK => null !== KK && "object" === typeof KK && Object.getPrototypeOf(KK) === Object.prototype && Object.values(KK).every((KK => "string" === typeof KK))
+    const ed = ww => null !== ww && "object" === typeof ww && Object.getPrototypeOf(ww) === Object.prototype && Object.values(ww).every((ww => "string" === typeof ww))
   },
-  43335: (KK, wK, iK) => {
-    iK.d(wK, {
-      b: () => Fi,
-      e: () => Zi,
-      i: () => oi,
-      j: () => fi,
-      l: () => yi
+  43402: (ww, dw, xw) => {
+    xw.d(dw, {
+      b: () => rx,
+      e: () => lx,
+      h: () => ux,
+      k: () => hx,
+      n: () => Qx
     });
-    var pK = iK(43344),
-      aK = iK(43360);
-    var AK;
-    ! function(KK) {
-      KK[KK.FrameCount = 1] = "FrameCount", KK[KK.FileSize = 2] = "FileSize", KK[KK.Toc = 4] = "Toc"
-    }(AK || (AK = {}));
-    var XK = iK(43368),
-      VK = iK(43325);
-    class rK {
-      constructor(KK, wK, iK, pK, aK) {
-        this.bytes = KK, this.view = wK, this.offset = iK, this.start = pK, this.end = aK, this.bufferPos = pK - iK
+    var sw = xw(43409),
+      Kw = xw(43426);
+    var ow;
+    ! function(ww) {
+      ww[ww.FrameCount = 1] = "FrameCount", ww[ww.FileSize = 2] = "FileSize", ww[ww.Toc = 4] = "Toc"
+    }(ow || (ow = {}));
+    var vw = xw(43432),
+      Ow = xw(43392);
+    class Ww {
+      constructor(ww, dw, xw, sw, Kw) {
+        this.bytes = ww, this.view = dw, this.offset = xw, this.start = sw, this.end = Kw, this.bufferPos = sw - xw
       }
-      static tempFromBytes(KK) {
-        return new rK(KK, (0, VK.qd)(KK), 0, 0, KK.length)
+      static tempFromBytes(ww) {
+        return new Ww(ww, (0, Ow.qd)(ww), 0, 0, ww.length)
       }
       get length() {
         return this.end - this.start
@@ -3581,501 +3581,501 @@ export const modules = {
       get filePos() {
         return this.offset + this.bufferPos
       }
-      set filePos(KK) {
-        this.bufferPos = KK - this.offset
+      set filePos(ww) {
+        this.bufferPos = ww - this.offset
       }
       get remainingLength() {
         return Math.max(this.end - this.filePos, 0)
       }
-      skip(KK) {
-        this.bufferPos += KK
+      skip(ww) {
+        this.bufferPos += ww
       }
-      slice(KK) {
-        let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.end - KK;
-        if (KK < this.start || KK + wK > this.end) throw new RangeError("Slicing outside of original slice.");
-        return new rK(this.bytes, this.view, this.offset, KK, KK + wK)
+      slice(ww) {
+        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.end - ww;
+        if (ww < this.start || ww + dw > this.end) throw new RangeError("Slicing outside of original slice.");
+        return new Ww(this.bytes, this.view, this.offset, ww, ww + dw)
       }
     }
-    const QK = (KK, wK) => {
-        if (KK.filePos < KK.start || KK.filePos + wK > KK.end) throw new RangeError(`Tried reading [${KK.filePos}, ${KK.filePos+wK}), but slice is [${KK.start}, ${KK.end}). This is likely an internal error, please report it alongside the file that caused it.`)
+    const Sw = (ww, dw) => {
+        if (ww.filePos < ww.start || ww.filePos + dw > ww.end) throw new RangeError(`Tried reading [${ww.filePos}, ${ww.filePos+dw}), but slice is [${ww.start}, ${ww.end}). This is likely an internal error, please report it alongside the file that caused it.`)
       },
-      WK = (KK, wK) => {
-        QK(KK, wK);
-        const iK = KK.bytes.subarray(KK.bufferPos, KK.bufferPos + wK);
-        return KK.bufferPos += wK, iK
+      Cw = (ww, dw) => {
+        Sw(ww, dw);
+        const xw = ww.bytes.subarray(ww.bufferPos, ww.bufferPos + dw);
+        return ww.bufferPos += dw, xw
       };
-    var UK, vK;
-    ! function(KK) {
-      KK[KK.Unsynchronisation = 128] = "Unsynchronisation", KK[KK.ExtendedHeader = 64] = "ExtendedHeader", KK[KK.ExperimentalIndicator = 32] = "ExperimentalIndicator", KK[KK.Footer = 16] = "Footer"
-    }(UK || (UK = {})),
-    function(KK) {
-      KK[KK.ISO_8859_1 = 0] = "ISO_8859_1", KK[KK.UTF_16_WITH_BOM = 1] = "UTF_16_WITH_BOM", KK[KK.UTF_16_BE_NO_BOM = 2] = "UTF_16_BE_NO_BOM", KK[KK.UTF_8 = 3] = "UTF_8"
-    }(vK || (vK = {}));
-    var sK = iK(43332);
-    class jK {
-      constructor(KK) {
-        this.mutex = new VK.c, this.trackTimestampInfo = new WeakMap, this.output = KK
+    var Hw, bw;
+    ! function(ww) {
+      ww[ww.Unsynchronisation = 128] = "Unsynchronisation", ww[ww.ExtendedHeader = 64] = "ExtendedHeader", ww[ww.ExperimentalIndicator = 32] = "ExperimentalIndicator", ww[ww.Footer = 16] = "Footer"
+    }(Hw || (Hw = {})),
+    function(ww) {
+      ww[ww.ISO_8859_1 = 0] = "ISO_8859_1", ww[ww.UTF_16_WITH_BOM = 1] = "UTF_16_WITH_BOM", ww[ww.UTF_16_BE_NO_BOM = 2] = "UTF_16_BE_NO_BOM", ww[ww.UTF_8 = 3] = "UTF_8"
+    }(bw || (bw = {}));
+    var mw = xw(43399);
+    class Dw {
+      constructor(ww) {
+        this.mutex = new Ow.e, this.trackTimestampInfo = new WeakMap, this.output = ww
       }
-      onTrackClose(KK) {}
-      validateTimestamp(KK, wK, iK) {
-        let pK = this.trackTimestampInfo.get(KK);
-        if (pK) {
-          if (iK && (pK.maxTimestampBeforeLastKeyPacket = pK.maxTimestamp), null !== pK.maxTimestampBeforeLastKeyPacket && wK < pK.maxTimestampBeforeLastKeyPacket) throw new Error(`Timestamps cannot be smaller than the largest timestamp of the previous GOP (a GOP begins with a key packet and ends right before the next key packet). Got ${wK}s, but largest timestamp is ${pK.maxTimestampBeforeLastKeyPacket}s.`);
-          pK.maxTimestamp = Math.max(pK.maxTimestamp, wK)
+      onTrackClose(ww) {}
+      validateTimestamp(ww, dw, xw) {
+        let sw = this.trackTimestampInfo.get(ww);
+        if (sw) {
+          if (xw && (sw.maxTimestampBeforeLastKeyPacket = sw.maxTimestamp), null !== sw.maxTimestampBeforeLastKeyPacket && dw < sw.maxTimestampBeforeLastKeyPacket) throw new Error(`Timestamps cannot be smaller than the largest timestamp of the previous GOP (a GOP begins with a key packet and ends right before the next key packet). Got ${dw}s, but largest timestamp is ${sw.maxTimestampBeforeLastKeyPacket}s.`);
+          sw.maxTimestamp = Math.max(sw.maxTimestamp, dw)
         } else {
-          if (!iK) throw new Error("First packet must be a key packet.");
-          pK = {
-            maxTimestamp: wK,
+          if (!xw) throw new Error("First packet must be a key packet.");
+          sw = {
+            maxTimestamp: dw,
             maxTimestampBeforeLastKeyPacket: null
-          }, this.trackTimestampInfo.set(KK, pK)
+          }, this.trackTimestampInfo.set(ww, sw)
         }
       }
     }
-    var tK = iK(43366),
-      RK = iK(43351);
-    var cK = iK(43378),
-      PK = iK(43370);
-    class uK {
-      constructor(KK) {
-        this.writer = KK, this.helper = new Uint8Array(8), this.helperView = new DataView(this.helper.buffer), this.offsets = new WeakMap
+    var Yw = xw(43429),
+      tw = xw(43418);
+    var Mw = xw(43436),
+      nw = xw(43434);
+    class Vw {
+      constructor(ww) {
+        this.writer = ww, this.helper = new Uint8Array(8), this.helperView = new DataView(this.helper.buffer), this.offsets = new WeakMap
       }
-      writeU32(KK) {
-        this.helperView.setUint32(0, KK, !1), this.writer.write(this.helper.subarray(0, 4))
+      writeU32(ww) {
+        this.helperView.setUint32(0, ww, !1), this.writer.write(this.helper.subarray(0, 4))
       }
-      writeU64(KK) {
-        this.helperView.setUint32(0, Math.floor(KK / 2 ** 32), !1), this.helperView.setUint32(4, KK, !1), this.writer.write(this.helper.subarray(0, 8))
+      writeU64(ww) {
+        this.helperView.setUint32(0, Math.floor(ww / 2 ** 32), !1), this.helperView.setUint32(4, ww, !1), this.writer.write(this.helper.subarray(0, 8))
       }
-      writeAscii(KK) {
-        for (let wK = 0; wK < KK.length; wK++) this.helperView.setUint8(wK % 8, KK.charCodeAt(wK)), wK % 8 === 7 && this.writer.write(this.helper);
-        KK.length % 8 !== 0 && this.writer.write(this.helper.subarray(0, KK.length % 8))
+      writeAscii(ww) {
+        for (let dw = 0; dw < ww.length; dw++) this.helperView.setUint8(dw % 8, ww.charCodeAt(dw)), dw % 8 === 7 && this.writer.write(this.helper);
+        ww.length % 8 !== 0 && this.writer.write(this.helper.subarray(0, ww.length % 8))
       }
-      writeBox(KK) {
-        if (this.offsets.set(KK, this.writer.getPos()), KK.contents && !KK.children) this.writeBoxHeader(KK, KK.size ?? KK.contents.byteLength + 8), this.writer.write(KK.contents);
+      writeBox(ww) {
+        if (this.offsets.set(ww, this.writer.getPos()), ww.contents && !ww.children) this.writeBoxHeader(ww, ww.size ?? ww.contents.byteLength + 8), this.writer.write(ww.contents);
         else {
-          const wK = this.writer.getPos();
-          if (this.writeBoxHeader(KK, 0), KK.contents && this.writer.write(KK.contents), KK.children)
-            for (const aK of KK.children) aK && this.writeBox(aK);
-          const iK = this.writer.getPos(),
-            pK = KK.size ?? iK - wK;
-          this.writer.seek(wK), this.writeBoxHeader(KK, pK), this.writer.seek(iK)
+          const dw = this.writer.getPos();
+          if (this.writeBoxHeader(ww, 0), ww.contents && this.writer.write(ww.contents), ww.children)
+            for (const Kw of ww.children) Kw && this.writeBox(Kw);
+          const xw = this.writer.getPos(),
+            sw = ww.size ?? xw - dw;
+          this.writer.seek(dw), this.writeBoxHeader(ww, sw), this.writer.seek(xw)
         }
       }
-      writeBoxHeader(KK, wK) {
-        this.writeU32(KK.largeSize ? 1 : wK), this.writeAscii(KK.type), KK.largeSize && this.writeU64(wK)
+      writeBoxHeader(ww, dw) {
+        this.writeU32(ww.largeSize ? 1 : dw), this.writeAscii(ww.type), ww.largeSize && this.writeU64(dw)
       }
-      measureBoxHeader(KK) {
-        return 8 + (KK.largeSize ? 8 : 0)
+      measureBoxHeader(ww) {
+        return 8 + (ww.largeSize ? 8 : 0)
       }
-      patchBox(KK) {
-        const wK = this.offsets.get(KK);
-        (0, VK.N)(void 0 !== wK);
-        const iK = this.writer.getPos();
-        this.writer.seek(wK), this.writeBox(KK), this.writer.seek(iK)
+      patchBox(ww) {
+        const dw = this.offsets.get(ww);
+        (0, Ow.S)(void 0 !== dw);
+        const xw = this.writer.getPos();
+        this.writer.seek(dw), this.writeBox(ww), this.writer.seek(xw)
       }
-      measureBox(KK) {
-        if (KK.contents && !KK.children) {
-          return this.measureBoxHeader(KK) + KK.contents.byteLength
+      measureBox(ww) {
+        if (ww.contents && !ww.children) {
+          return this.measureBoxHeader(ww) + ww.contents.byteLength
         } {
-          let wK = this.measureBoxHeader(KK);
-          if (KK.contents && (wK += KK.contents.byteLength), KK.children)
-            for (const iK of KK.children) iK && (wK += this.measureBox(iK));
-          return wK
+          let dw = this.measureBoxHeader(ww);
+          if (ww.contents && (dw += ww.contents.byteLength), ww.children)
+            for (const xw of ww.children) xw && (dw += this.measureBox(xw));
+          return dw
         }
       }
     }
-    const YK = new Uint8Array(8),
-      qK = new DataView(YK.buffer),
-      gK = KK => [(KK % 256 + 256) % 256],
-      IK = KK => (qK.setUint16(0, KK, !1), [YK[0], YK[1]]),
-      LK = KK => (qK.setInt16(0, KK, !1), [YK[0], YK[1]]),
-      HK = KK => (qK.setUint32(0, KK, !1), [YK[1], YK[2], YK[3]]),
-      hK = KK => (qK.setUint32(0, KK, !1), [YK[0], YK[1], YK[2], YK[3]]),
-      NK = KK => (qK.setInt32(0, KK, !1), [YK[0], YK[1], YK[2], YK[3]]),
-      bK = KK => (qK.setUint32(0, Math.floor(KK / 2 ** 32), !1), qK.setUint32(4, KK, !1), [YK[0], YK[1], YK[2], YK[3], YK[4], YK[5], YK[6], YK[7]]),
-      CK = KK => (qK.setInt32(0, Math.floor(KK / 2 ** 32), !1), qK.setUint32(4, KK, !1), [YK[0], YK[1], YK[2], YK[3], YK[4], YK[5], YK[6], YK[7]]),
-      DK = KK => (qK.setInt16(0, 256 * KK, !1), [YK[0], YK[1]]),
-      JK = KK => (qK.setInt32(0, 65536 * KK, !1), [YK[0], YK[1], YK[2], YK[3]]),
-      MK = KK => (qK.setInt32(0, 2 ** 30 * KK, !1), [YK[0], YK[1], YK[2], YK[3]]),
-      OK = (KK, wK) => {
-        const iK = [];
-        let pK = KK;
+    const Iw = new Uint8Array(8),
+      Nw = new DataView(Iw.buffer),
+      Pw = ww => [(ww % 256 + 256) % 256],
+      yw = ww => (Nw.setUint16(0, ww, !1), [Iw[0], Iw[1]]),
+      Ew = ww => (Nw.setInt16(0, ww, !1), [Iw[0], Iw[1]]),
+      fw = ww => (Nw.setUint32(0, ww, !1), [Iw[1], Iw[2], Iw[3]]),
+      Jw = ww => (Nw.setUint32(0, ww, !1), [Iw[0], Iw[1], Iw[2], Iw[3]]),
+      pw = ww => (Nw.setInt32(0, ww, !1), [Iw[0], Iw[1], Iw[2], Iw[3]]),
+      Tw = ww => (Nw.setUint32(0, Math.floor(ww / 2 ** 32), !1), Nw.setUint32(4, ww, !1), [Iw[0], Iw[1], Iw[2], Iw[3], Iw[4], Iw[5], Iw[6], Iw[7]]),
+      Uw = ww => (Nw.setInt32(0, Math.floor(ww / 2 ** 32), !1), Nw.setUint32(4, ww, !1), [Iw[0], Iw[1], Iw[2], Iw[3], Iw[4], Iw[5], Iw[6], Iw[7]]),
+      iw = ww => (Nw.setInt16(0, 256 * ww, !1), [Iw[0], Iw[1]]),
+      aw = ww => (Nw.setInt32(0, 65536 * ww, !1), [Iw[0], Iw[1], Iw[2], Iw[3]]),
+      Aw = ww => (Nw.setInt32(0, 2 ** 30 * ww, !1), [Iw[0], Iw[1], Iw[2], Iw[3]]),
+      jw = (ww, dw) => {
+        const xw = [];
+        let sw = ww;
         do {
-          let KK = 127 & pK;
-          pK >>= 7, iK.length > 0 && (KK |= 128), iK.push(KK), void 0 !== wK && wK--
-        } while (pK > 0 || wK);
-        return iK.reverse()
+          let ww = 127 & sw;
+          sw >>= 7, xw.length > 0 && (ww |= 128), xw.push(ww), void 0 !== dw && dw--
+        } while (sw > 0 || dw);
+        return xw.reverse()
       },
-      dK = function(KK) {
-        let wK = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-        const iK = Array(KK.length).fill(null).map(((wK, iK) => KK.charCodeAt(iK)));
-        return wK && iK.push(0), iK
+      hw = function(ww) {
+        let dw = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+        const xw = Array(ww.length).fill(null).map(((dw, xw) => ww.charCodeAt(xw)));
+        return dw && xw.push(0), xw
       },
-      fK = KK => [JK(KK[0]), JK(KK[1]), MK(KK[2]), JK(KK[3]), JK(KK[4]), MK(KK[5]), JK(KK[6]), JK(KK[7]), MK(KK[8])],
-      eK = (KK, wK, iK) => ({
-        type: KK,
-        contents: wK && new Uint8Array(wK.flat(10)),
-        children: iK
+      qw = ww => [aw(ww[0]), aw(ww[1]), Aw(ww[2]), aw(ww[3]), aw(ww[4]), Aw(ww[5]), aw(ww[6]), aw(ww[7]), Aw(ww[8])],
+      uw = (ww, dw, xw) => ({
+        type: ww,
+        contents: dw && new Uint8Array(dw.flat(10)),
+        children: xw
       }),
-      oK = (KK, wK, iK, pK, aK) => eK(KK, [gK(wK), HK(iK), pK ?? []], aK),
-      FK = () => eK("styp", [dK("iso5"), hK(0), dK("iso5"), dK("iso6"), dK("mp41"), dK("cmfc"), dK("dash")]),
-      ZK = (KK, wK) => {
-        const iK = Math.max(0, KK.minWrittenTimestamp);
-        let pK = Math.max(0, KK.maxWrittenEndTimestamp - iK);
-        return Number.isFinite(pK) || (pK = 0), oK("sidx", 1, 0, [hK(1), hK(vi), bK(ji(iK, vi)), bK(0), IK(0), IK(1), hK(2147483647 & wK), hK(ji(pK, vi)), hK(0)])
+      rw = (ww, dw, xw, sw, Kw) => uw(ww, [Pw(dw), fw(xw), sw ?? []], Kw),
+      lw = () => uw("styp", [hw("iso5"), Jw(0), hw("iso5"), hw("iso6"), hw("mp41"), hw("cmfc"), hw("dash")]),
+      kw = (ww, dw) => {
+        const xw = Math.max(0, ww.minWrittenTimestamp);
+        let sw = Math.max(0, ww.maxWrittenEndTimestamp - xw);
+        return Number.isFinite(sw) || (sw = 0), rw("sidx", 1, 0, [Jw(1), Jw(mx), Tw(Yx(xw, mx)), Tw(0), yw(0), yw(1), Jw(2147483647 & dw), Jw(Yx(sw, mx)), Jw(0)])
       },
-      xK = KK => ({
+      Qw = ww => ({
         type: "mdat",
-        largeSize: KK
+        largeSize: ww
       }),
-      yK = KK => eK("moov", void 0, [zK(KK.creationTime, KK.trackDatas), ...KK.trackDatas.map((wK => SK(wK, KK.creationTime))), KK.isFragmented ? Jw(KK.trackDatas) : null, Tw(KK)]),
-      zK = (KK, wK) => {
-        const iK = Math.max(0, ...wK.map((KK => Math.max(0, ji(ti(KK), vi) + ji(KK.startTimestampOffset ?? 0, vi))))),
-          pK = Math.max(0, ...wK.map((KK => KK.track.id))) + 1,
-          aK = !(0, VK.cc)(KK) || !(0, VK.cc)(iK),
-          AK = aK ? bK : hK;
-        return oK("mvhd", +aK, 0, [AK(KK), AK(KK), hK(vi), AK(iK), JK(1), DK(1), Array(10).fill(0), fK(VK.l), Array(24).fill(0), hK(pK)])
+      Rw = ww => uw("moov", void 0, [zw(ww.creationTime, ww.trackDatas), ...ww.trackDatas.map((dw => ew(dw, ww.creationTime))), ww.isFragmented ? Ad(ww.trackDatas) : null, Zd(ww)]),
+      zw = (ww, dw) => {
+        const xw = Math.max(0, ...dw.map((ww => Math.max(0, Yx(tx(ww), mx) + Yx(ww.startTimestampOffset ?? 0, mx))))),
+          sw = Math.max(0, ...dw.map((ww => ww.track.id))) + 1,
+          Kw = !(0, Ow.ic)(ww) || !(0, Ow.ic)(xw),
+          ow = Kw ? Tw : Jw;
+        return rw("mvhd", +Kw, 0, [ow(ww), ow(ww), Jw(mx), ow(xw), aw(1), iw(1), Array(10).fill(0), qw(Ow.p), Array(24).fill(0), Jw(sw)])
       },
-      SK = (KK, wK) => {
-        const iK = si(KK),
-          pK = null !== KK.startTimestampOffset && 0 !== KK.startTimestampOffset;
-        return eK("trak", void 0, [mK(KK, wK), pK ? TK(KK) : null, GK(KK, wK), void 0 !== iK.name ? eK("udta", void 0, [eK("name", [...VK.ld.encode(iK.name)])]) : null])
+      ew = (ww, dw) => {
+        const xw = Dx(ww),
+          sw = null !== ww.startTimestampOffset && 0 !== ww.startTimestampOffset;
+        return uw("trak", void 0, [Gw(ww, dw), sw ? Fw(ww) : null, Zw(ww, dw), void 0 !== xw.name ? uw("udta", void 0, [uw("name", [...Ow.ld.encode(xw.name)])]) : null])
       },
-      mK = (KK, wK) => {
-        const iK = Math.max(0, ji(ti(KK), vi) + ji(KK.startTimestampOffset ?? 0, vi)),
-          pK = !(0, VK.cc)(wK) || !(0, VK.cc)(iK),
-          aK = pK ? bK : hK;
-        let AK;
-        if ("video" === KK.type && KK.track.metadata.transformationMatrix) AK = KK.track.metadata.transformationMatrix;
-        else if ("video" === KK.type) {
+      Gw = (ww, dw) => {
+        const xw = Math.max(0, Yx(tx(ww), mx) + Yx(ww.startTimestampOffset ?? 0, mx)),
+          sw = !(0, Ow.ic)(dw) || !(0, Ow.ic)(xw),
+          Kw = sw ? Tw : Jw;
+        let ow;
+        if ("video" === ww.type && ww.track.metadata.transformationMatrix) ow = ww.track.metadata.transformationMatrix;
+        else if ("video" === ww.type) {
           const {
-            rotation: wK,
-            flip: iK
-          } = KK.track.metadata, pK = (0, VK.Cc)((0, VK.Qc)(wK ?? 0), (0, VK.Wc)(iK ? -1 : 1, 1));
-          AK = (0, VK._)(pK, KK.info.width, KK.info.height)
-        } else AK = VK.l;
-        let XK = 2;
-        !1 !== KK.track.metadata.disposition?.default && (XK |= 1);
-        const rK = "video" === KK.type ? 0 : "audio" === KK.type ? 1 : "subtitle" === KK.type ? 2 : (0, VK.K)(KK);
-        return oK("tkhd", +pK, XK, [aK(wK), aK(wK), hK(KK.track.id), hK(0), aK(iK), Array(8).fill(0), IK(0), IK(rK), DK("audio" === KK.type ? 1 : 0), IK(0), fK(AK), JK("video" === KK.type ? KK.info.width : 0), JK("video" === KK.type ? KK.info.height : 0)])
+            rotation: dw,
+            flip: xw
+          } = ww.track.metadata, sw = (0, Ow.yc)((0, Ow.Oc)(dw ?? 0), (0, Ow.Xc)(xw ? -1 : 1, 1));
+          ow = (0, Ow.db)(sw, ww.info.width, ww.info.height)
+        } else ow = Ow.p;
+        let vw = 2;
+        !1 !== ww.track.metadata.disposition?.default && (vw |= 1);
+        const Ww = "video" === ww.type ? 0 : "audio" === ww.type ? 1 : "subtitle" === ww.type ? 2 : (0, Ow.O)(ww);
+        return rw("tkhd", +sw, vw, [Kw(dw), Kw(dw), Jw(ww.track.id), Jw(0), Kw(xw), Array(8).fill(0), yw(0), yw(Ww), iw("audio" === ww.type ? 1 : 0), yw(0), qw(ow), aw("video" === ww.type ? ww.info.width : 0), aw("video" === ww.type ? ww.info.height : 0)])
       },
-      TK = KK => {
-        const wK = KK.startTimestampOffset;
-        if ((0, VK.N)(null !== wK), wK > 0) {
-          const iK = ji(wK, vi),
-            pK = ji(ti(KK), vi),
-            aK = !(0, VK.cc)(iK) || !(0, VK.cc)(pK),
-            AK = aK ? bK : hK,
-            XK = aK ? CK : NK;
-          return eK("edts", void 0, [oK("elst", aK ? 1 : 0, 0, [hK(2), AK(iK), XK(-1), JK(1), AK(pK), XK(0), JK(1)])])
+      Fw = ww => {
+        const dw = ww.startTimestampOffset;
+        if ((0, Ow.S)(null !== dw), dw > 0) {
+          const xw = Yx(dw, mx),
+            sw = Yx(tx(ww), mx),
+            Kw = !(0, Ow.ic)(xw) || !(0, Ow.ic)(sw),
+            ow = Kw ? Tw : Jw,
+            vw = Kw ? Uw : pw;
+          return uw("edts", void 0, [rw("elst", Kw ? 1 : 0, 0, [Jw(2), ow(xw), vw(-1), aw(1), ow(sw), vw(0), aw(1)])])
         } {
-          const iK = ji(-wK, KK.timescale),
-            pK = Math.max(0, ji(ti(KK), vi) + ji(wK, vi)),
-            aK = !(0, VK.Vb)(iK) || !(0, VK.cc)(pK),
-            AK = aK ? bK : hK,
-            XK = aK ? CK : NK;
-          return eK("edts", void 0, [oK("elst", aK ? 1 : 0, 0, [hK(1), AK(pK), XK(iK), JK(1)])])
+          const xw = Yx(-dw, ww.timescale),
+            sw = Math.max(0, Yx(tx(ww), mx) + Yx(dw, mx)),
+            Kw = !(0, Ow.Wb)(xw) || !(0, Ow.ic)(sw),
+            ow = Kw ? Tw : Jw,
+            vw = Kw ? Uw : pw;
+          return uw("edts", void 0, [rw("elst", Kw ? 1 : 0, 0, [Jw(1), ow(sw), vw(xw), aw(1)])])
         }
       },
-      GK = (KK, wK) => eK("mdia", void 0, [EK(KK, wK), nK(!0, kK[KK.type], lK[KK.type]), BK(KK)]),
-      EK = (KK, wK) => {
-        const iK = ji(ti(KK), KK.timescale),
-          pK = !(0, VK.cc)(wK) || !(0, VK.cc)(iK),
-          aK = pK ? bK : hK;
-        return oK("mdhd", +pK, 0, [aK(wK), aK(wK), hK(KK.timescale), aK(iK), IK(ri(KK.track.metadata.languageCode ?? VK.C)), IK(0)])
+      Zw = (ww, dw) => uw("mdia", void 0, [Xw(ww, dw), gw(!0, Bw[ww.type], Lw[ww.type]), wd(ww)]),
+      Xw = (ww, dw) => {
+        const xw = Yx(tx(ww), ww.timescale),
+          sw = !(0, Ow.ic)(dw) || !(0, Ow.ic)(xw),
+          Kw = sw ? Tw : Jw;
+        return rw("mdhd", +sw, 0, [Kw(dw), Kw(dw), Jw(ww.timescale), Kw(xw), yw(Sx(ww.track.metadata.languageCode ?? Ow.E)), yw(0)])
       },
-      kK = {
+      Bw = {
         video: "vide",
         audio: "soun",
         subtitle: "text"
       },
-      lK = {
+      Lw = {
         video: "MediabunnyVideoHandler",
         audio: "MediabunnySoundHandler",
         subtitle: "MediabunnyTextHandler"
       },
-      nK = function(KK, wK, iK) {
-        let pK = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "\0\0\0\0";
-        return oK("hdlr", 0, 0, [KK ? dK("mhlr") : hK(0), dK(wK), dK(pK), hK(0), hK(0), dK(iK, !0)])
+      gw = function(ww, dw, xw) {
+        let sw = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : "\0\0\0\0";
+        return rw("hdlr", 0, 0, [ww ? hw("mhlr") : Jw(0), hw(dw), hw(sw), Jw(0), Jw(0), hw(xw, !0)])
       },
-      BK = KK => eK("minf", void 0, [Kw[KK.type](), ww(), aw(KK)]),
-      Kw = {
-        video: () => oK("vmhd", 0, 1, [IK(0), IK(0), IK(0), IK(0)]),
-        audio: () => oK("smhd", 0, 0, [IK(0), IK(0)]),
-        subtitle: () => oK("nmhd", 0, 0)
+      wd = ww => uw("minf", void 0, [dd[ww.type](), xd(), od(ww)]),
+      dd = {
+        video: () => rw("vmhd", 0, 1, [yw(0), yw(0), yw(0), yw(0)]),
+        audio: () => rw("smhd", 0, 0, [yw(0), yw(0)]),
+        subtitle: () => rw("nmhd", 0, 0)
       },
-      ww = () => eK("dinf", void 0, [iw()]),
-      iw = () => oK("dref", 0, 0, [hK(1)], [pw()]),
-      pw = () => oK("url ", 0, 1),
-      aw = KK => {
-        const wK = KK.compositionTimeOffsetTable.length > 1 || KK.compositionTimeOffsetTable.some((KK => 0 !== KK.sampleCompositionTimeOffset));
-        return eK("stbl", void 0, [Aw(KK), Lw(KK), wK ? Cw(KK) : null, wK ? Dw(KK) : null, hw(KK), Nw(KK), bw(KK), Hw(KK)])
+      xd = () => uw("dinf", void 0, [sd()]),
+      sd = () => rw("dref", 0, 0, [Jw(1)], [Kd()]),
+      Kd = () => rw("url ", 0, 1),
+      od = ww => {
+        const dw = ww.compositionTimeOffsetTable.length > 1 || ww.compositionTimeOffsetTable.some((ww => 0 !== ww.sampleCompositionTimeOffset));
+        return uw("stbl", void 0, [vd(ww), yd(ww), dw ? Td(ww) : null, dw ? Ud(ww) : null, fd(ww), Jd(ww), pd(ww), Ed(ww)])
       },
-      Aw = KK => {
-        let wK;
-        if ("video" === KK.type) wK = Xw(wi(KK.track.source._codec, KK.info.decoderConfig.codec), KK);
-        else if ("audio" === KK.type) {
-          const iK = ai(KK.track.source._codec, KK.info.decoderConfig.codec, KK.muxer.isQuickTime);
-          (0, VK.N)(iK), wK = Uw(iK, KK)
-        } else "subtitle" === KK.type && (wK = Iw(Xi[KK.track.source._codec], KK));
-        return (0, VK.N)(wK), oK("stsd", 0, 0, [hK(1)], [wK])
+      vd = ww => {
+        let dw;
+        if ("video" === ww.type) dw = Od(sx(ww.track.source._codec, ww.info.decoderConfig.codec), ww);
+        else if ("audio" === ww.type) {
+          const xw = ox(ww.track.source._codec, ww.info.decoderConfig.codec, ww.muxer.isQuickTime);
+          (0, Ow.S)(xw), dw = bd(xw, ww)
+        } else "subtitle" === ww.type && (dw = Pd(Ox[ww.track.source._codec], ww));
+        return (0, Ow.S)(dw), rw("stsd", 0, 0, [Jw(1)], [dw])
       },
-      Xw = (KK, wK) => eK(KK, [Array(6).fill(0), IK(1), IK(0), IK(0), Array(12).fill(0), IK(wK.info.width), IK(wK.info.height), hK(4718592), hK(4718592), hK(0), IK(1), gK(PK.c.length), dK(PK.c), Array(31 - PK.c.length).fill(0), IK(wK.info.hasAlphaChannel ? 32 : 24), LK(65535)], [ii[wK.track.source._codec]?.(wK) ?? null, rw(wK), (0, VK.kb)(wK.info.decoderConfig.colorSpace) ? null : Qw(wK), Vw(wK)]),
-      Vw = KK => 0 === KK.avgBitrate && 0 === KK.maxBitrate ? null : eK("btrt", [hK(0), hK(KK.maxBitrate), hK(KK.avgBitrate)]),
-      rw = KK => KK.info.pixelAspectRatio.num === KK.info.pixelAspectRatio.den ? null : eK("pasp", [hK(KK.info.pixelAspectRatio.num), hK(KK.info.pixelAspectRatio.den)]),
-      Qw = KK => {
-        const wK = KK.info.decoderConfig.colorSpace;
-        return eK("colr", [dK(KK.muxer.isQuickTime ? "nclc" : "nclx"), IK(null != wK?.primaries ? VK.f[wK.primaries] : 2), IK(null != wK?.transfer ? VK.u[wK.transfer] : 2), IK(null != wK?.matrix ? VK.n[wK.matrix] : 2), KK.muxer.isQuickTime ? [] : gK((wK?.fullRange ? 1 : 0) << 7)])
+      Od = (ww, dw) => uw(ww, [Array(6).fill(0), yw(1), yw(0), yw(0), Array(12).fill(0), yw(dw.info.width), yw(dw.info.height), Jw(4718592), Jw(4718592), Jw(0), yw(1), Pw(nw.e.length), hw(nw.e), Array(31 - nw.e.length).fill(0), yw(dw.info.hasAlphaChannel ? 32 : 24), Ew(65535)], [Kx[dw.track.source._codec]?.(dw) ?? null, Sd(dw), (0, Ow.mb)(dw.info.decoderConfig.colorSpace) ? null : Cd(dw), Wd(dw)]),
+      Wd = ww => 0 === ww.avgBitrate && 0 === ww.maxBitrate ? null : uw("btrt", [Jw(0), Jw(ww.maxBitrate), Jw(ww.avgBitrate)]),
+      Sd = ww => ww.info.pixelAspectRatio.num === ww.info.pixelAspectRatio.den ? null : uw("pasp", [Jw(ww.info.pixelAspectRatio.num), Jw(ww.info.pixelAspectRatio.den)]),
+      Cd = ww => {
+        const dw = ww.info.decoderConfig.colorSpace;
+        return uw("colr", [hw(ww.muxer.isQuickTime ? "nclc" : "nclx"), yw(null != dw?.primaries ? Ow.h[dw.primaries] : 2), yw(null != dw?.transfer ? Ow.A[dw.transfer] : 2), yw(null != dw?.matrix ? Ow.s[dw.matrix] : 2), ww.muxer.isQuickTime ? [] : Pw((dw?.fullRange ? 1 : 0) << 7)])
       },
-      Ww = KK => {
-        if (!KK.info.decoderConfig) return null;
-        const wK = KK.info.decoderConfig,
-          iK = wK.codec.split("."),
-          pK = Number(iK[1]),
-          aK = Number(iK[2]),
-          AK = (Number(iK[3]) << 4) + ((iK[4] ? Number(iK[4]) : 1) << 1) + (iK[8] ? Number(iK[8]) : Number(wK.colorSpace?.fullRange ?? 0)),
-          XK = iK[5] ? Number(iK[5]) : wK.colorSpace?.primaries ? VK.f[wK.colorSpace.primaries] : 1,
-          rK = iK[6] ? Number(iK[6]) : wK.colorSpace?.transfer ? VK.u[wK.colorSpace.transfer] : 1,
-          QK = iK[7] ? Number(iK[7]) : wK.colorSpace?.matrix ? VK.n[wK.colorSpace.matrix] : 1;
-        return oK("vpcC", 1, 0, [gK(pK), gK(aK), gK(AK), gK(XK), gK(rK), gK(QK), IK(0)])
+      Hd = ww => {
+        if (!ww.info.decoderConfig) return null;
+        const dw = ww.info.decoderConfig,
+          xw = dw.codec.split("."),
+          sw = Number(xw[1]),
+          Kw = Number(xw[2]),
+          ow = (Number(xw[3]) << 4) + ((xw[4] ? Number(xw[4]) : 1) << 1) + (xw[8] ? Number(xw[8]) : Number(dw.colorSpace?.fullRange ?? 0)),
+          vw = xw[5] ? Number(xw[5]) : dw.colorSpace?.primaries ? Ow.h[dw.colorSpace.primaries] : 1,
+          Ww = xw[6] ? Number(xw[6]) : dw.colorSpace?.transfer ? Ow.A[dw.colorSpace.transfer] : 1,
+          Sw = xw[7] ? Number(xw[7]) : dw.colorSpace?.matrix ? Ow.s[dw.colorSpace.matrix] : 1;
+        return rw("vpcC", 1, 0, [Pw(sw), Pw(Kw), Pw(ow), Pw(vw), Pw(Ww), Pw(Sw), yw(0)])
       },
-      Uw = (KK, wK) => {
-        let iK, pK = 0,
-          AK = 16;
-        const XK = aK.k.includes(wK.track.source._codec);
-        if (XK) {
-          const KK = wK.track.source._codec,
+      bd = (ww, dw) => {
+        let xw, sw = 0,
+          ow = 16;
+        const vw = Kw.n.includes(dw.track.source._codec);
+        if (vw) {
+          const ww = dw.track.source._codec,
             {
-              sampleSize: iK
-            } = (0, aK.P)(KK);
-          AK = 8 * iK, AK > 16 && (pK = 1)
+              sampleSize: xw
+            } = (0, Kw.S)(ww);
+          ow = 8 * xw, ow > 16 && (sw = 1)
         }
-        if (wK.muxer.isQuickTime && (pK = 1), 0 === pK) iK = [Array(6).fill(0), IK(1), IK(pK), IK(0), hK(0), IK(wK.info.numberOfChannels), IK(AK), IK(0), IK(0), IK(wK.info.sampleRate < 65536 ? wK.info.sampleRate : 0), IK(0)];
+        if (dw.muxer.isQuickTime && (sw = 1), 0 === sw) xw = [Array(6).fill(0), yw(1), yw(sw), yw(0), Jw(0), yw(dw.info.numberOfChannels), yw(ow), yw(0), yw(0), yw(dw.info.sampleRate < 65536 ? dw.info.sampleRate : 0), yw(0)];
         else {
-          const KK = XK ? 0 : -2;
-          iK = [Array(6).fill(0), IK(1), IK(pK), IK(0), hK(0), IK(wK.info.numberOfChannels), IK(Math.min(AK, 16)), LK(KK), IK(0), IK(wK.info.sampleRate < 65536 ? wK.info.sampleRate : 0), IK(0), XK ? [hK(1), hK(AK / 8), hK(wK.info.numberOfChannels * AK / 8)] : [hK(0), hK(0), hK(0)], hK(2)]
+          const ww = vw ? 0 : -2;
+          xw = [Array(6).fill(0), yw(1), yw(sw), yw(0), Jw(0), yw(dw.info.numberOfChannels), yw(Math.min(ow, 16)), Ew(ww), yw(0), yw(dw.info.sampleRate < 65536 ? dw.info.sampleRate : 0), yw(0), vw ? [Jw(1), Jw(ow / 8), Jw(dw.info.numberOfChannels * ow / 8)] : [Jw(0), Jw(0), Jw(0)], Jw(2)]
         }
-        return eK(KK, iK, [Ai(wK.track.source._codec, wK.muxer.isQuickTime)?.(wK) ?? null, Vw(wK)])
+        return uw(ww, xw, [vx(dw.track.source._codec, dw.muxer.isQuickTime)?.(dw) ?? null, Wd(dw)])
       },
-      vw = KK => {
-        let wK;
-        switch (KK.track.source._codec) {
+      md = ww => {
+        let dw;
+        switch (ww.track.source._codec) {
           case "aac":
-            wK = 64;
+            dw = 64;
             break;
           case "mp3":
-            wK = 107;
+            dw = 107;
             break;
           case "vorbis":
-            wK = 221;
+            dw = 221;
             break;
           default:
-            throw new Error(`Unhandled audio codec: ${KK.track.source._codec}`)
+            throw new Error(`Unhandled audio codec: ${ww.track.source._codec}`)
         }
-        let iK = [...gK(wK), ...gK(21), ...HK(0), ...hK(KK.maxBitrate), ...hK(KK.avgBitrate)];
-        if (KK.info.decoderConfig.description) {
-          const wK = (0, VK.sd)(KK.info.decoderConfig.description);
-          iK = [...iK, ...gK(5), ...OK(wK.byteLength), ...wK]
+        let xw = [...Pw(dw), ...Pw(21), ...fw(0), ...Jw(ww.maxBitrate), ...Jw(ww.avgBitrate)];
+        if (ww.info.decoderConfig.description) {
+          const dw = (0, Ow.rd)(ww.info.decoderConfig.description);
+          xw = [...xw, ...Pw(5), ...jw(dw.byteLength), ...dw]
         }
-        return iK = [...IK(1), ...gK(0), ...gK(4), ...OK(iK.length), ...iK, ...gK(6), ...gK(1), ...gK(2)], iK = [...gK(3), ...OK(iK.length), ...iK], oK("esds", 0, 0, iK)
+        return xw = [...yw(1), ...Pw(0), ...Pw(4), ...jw(xw.length), ...xw, ...Pw(6), ...Pw(1), ...Pw(2)], xw = [...Pw(3), ...jw(xw.length), ...xw], rw("esds", 0, 0, xw)
       },
-      sw = KK => eK("wave", void 0, [jw(KK), tw(KK), eK("\0\0\0\0")]),
-      jw = KK => eK("frma", [dK(ai(KK.track.source._codec, KK.info.decoderConfig.codec, KK.muxer.isQuickTime))]),
-      tw = KK => {
+      Dd = ww => uw("wave", void 0, [Yd(ww), td(ww), uw("\0\0\0\0")]),
+      Yd = ww => uw("frma", [hw(ox(ww.track.source._codec, ww.info.decoderConfig.codec, ww.muxer.isQuickTime))]),
+      td = ww => {
         const {
-          littleEndian: wK
-        } = (0, aK.P)(KK.track.source._codec);
-        return eK("enda", [IK(+wK)])
+          littleEndian: dw
+        } = (0, Kw.S)(ww.track.source._codec);
+        return uw("enda", [yw(+dw)])
       },
-      Rw = KK => {
-        let wK = KK.info.numberOfChannels,
-          iK = 3840,
-          pK = KK.info.sampleRate,
-          aK = 0,
-          AK = 0,
-          XK = new Uint8Array(0);
-        const rK = KK.info.decoderConfig?.description;
-        if (rK) {
-          (0, VK.N)(rK.byteLength >= 18);
-          const KK = (0, VK.sd)(rK),
-            QK = (0, tK.jb)(KK);
-          wK = QK.outputChannelCount, iK = QK.preSkip, pK = QK.inputSampleRate, aK = QK.outputGain, AK = QK.channelMappingFamily, QK.channelMappingTable && (XK = QK.channelMappingTable)
+      cd = ww => {
+        let dw = ww.info.numberOfChannels,
+          xw = 3840,
+          sw = ww.info.sampleRate,
+          Kw = 0,
+          ow = 0,
+          vw = new Uint8Array(0);
+        const Ww = ww.info.decoderConfig?.description;
+        if (Ww) {
+          (0, Ow.S)(Ww.byteLength >= 18);
+          const ww = (0, Ow.rd)(Ww),
+            Sw = (0, Yw.rb)(ww);
+          dw = Sw.outputChannelCount, xw = Sw.preSkip, sw = Sw.inputSampleRate, Kw = Sw.outputGain, ow = Sw.channelMappingFamily, Sw.channelMappingTable && (vw = Sw.channelMappingTable)
         }
-        return eK("dOps", [gK(0), gK(wK), IK(iK), hK(pK), LK(aK), gK(AK), ...XK])
+        return uw("dOps", [Pw(0), Pw(dw), yw(xw), Jw(sw), Ew(Kw), Pw(ow), ...vw])
       },
-      Pw = KK => {
-        const wK = KK.info.decoderConfig?.description;
-        (0, VK.N)(wK);
-        const iK = (0, VK.sd)(wK);
-        return oK("dfLa", 0, 0, [...iK.subarray(4)])
+      Md = ww => {
+        const dw = ww.info.decoderConfig?.description;
+        (0, Ow.S)(dw);
+        const xw = (0, Ow.rd)(dw);
+        return rw("dfLa", 0, 0, [...xw.subarray(4)])
       },
-      uw = KK => {
+      nd = ww => {
         const {
-          littleEndian: wK,
-          sampleSize: iK
-        } = (0, aK.P)(KK.track.source._codec);
-        return oK("pcmC", 0, 0, [gK(+wK), gK(8 * iK)])
+          littleEndian: dw,
+          sampleSize: xw
+        } = (0, Kw.S)(ww.track.source._codec);
+        return rw("pcmC", 0, 0, [Pw(+dw), Pw(8 * xw)])
       },
-      Yw = KK => {
-        (0, VK.N)(KK.info.primingPacket);
-        const wK = (0, tK._)(KK.info.primingPacket.data);
-        if (!wK) throw new Error("Couldn't extract AC-3 frame info from the audio packet. Ensure the packets contain valid AC-3 sync frames (as specified in ETSI TS 102 366).");
-        const iK = new Uint8Array(3),
-          pK = new RK.e(iK);
-        return pK.writeBits(2, wK.fscod), pK.writeBits(5, wK.bsid), pK.writeBits(3, wK.bsmod), pK.writeBits(3, wK.acmod), pK.writeBits(1, wK.lfeon), pK.writeBits(5, wK.bitRateCode), pK.writeBits(5, 0), eK("dac3", [...iK])
+      Vd = ww => {
+        (0, Ow.S)(ww.info.primingPacket);
+        const dw = (0, Yw.ib)(ww.info.primingPacket.data);
+        if (!dw) throw new Error("Couldn't extract AC-3 frame info from the audio packet. Ensure the packets contain valid AC-3 sync frames (as specified in ETSI TS 102 366).");
+        const xw = new Uint8Array(3),
+          sw = new tw.b(xw);
+        return sw.writeBits(2, dw.fscod), sw.writeBits(5, dw.bsid), sw.writeBits(3, dw.bsmod), sw.writeBits(3, dw.acmod), sw.writeBits(1, dw.lfeon), sw.writeBits(5, dw.bitRateCode), sw.writeBits(5, 0), uw("dac3", [...xw])
       },
-      qw = KK => {
-        (0, VK.N)(KK.info.primingPacket);
-        const wK = (0, tK.cb)(KK.info.primingPacket.data);
-        if (!wK) throw new Error("Couldn't extract E-AC-3 frame info from the audio packet. Ensure the packets contain valid E-AC-3 sync frames (as specified in ETSI TS 102 366).");
-        let iK = 16;
-        for (const XK of wK.substreams) iK += 23, XK.numDepSub > 0 ? iK += 9 : iK += 1;
-        const pK = Math.ceil(iK / 8),
-          aK = new Uint8Array(pK),
-          AK = new RK.e(aK);
-        AK.writeBits(13, wK.dataRate), AK.writeBits(3, wK.substreams.length - 1);
-        for (const XK of wK.substreams) AK.writeBits(2, XK.fscod), AK.writeBits(5, XK.bsid), AK.writeBits(1, 0), AK.writeBits(1, 0), AK.writeBits(3, XK.bsmod), AK.writeBits(3, XK.acmod), AK.writeBits(1, XK.lfeon), AK.writeBits(3, 0), AK.writeBits(4, XK.numDepSub), XK.numDepSub > 0 ? AK.writeBits(9, XK.chanLoc) : AK.writeBits(1, 0);
-        return eK("dec3", [...aK])
+      Id = ww => {
+        (0, Ow.S)(ww.info.primingPacket);
+        const dw = (0, Yw.nb)(ww.info.primingPacket.data);
+        if (!dw) throw new Error("Couldn't extract E-AC-3 frame info from the audio packet. Ensure the packets contain valid E-AC-3 sync frames (as specified in ETSI TS 102 366).");
+        let xw = 16;
+        for (const vw of dw.substreams) xw += 23, vw.numDepSub > 0 ? xw += 9 : xw += 1;
+        const sw = Math.ceil(xw / 8),
+          Kw = new Uint8Array(sw),
+          ow = new tw.b(Kw);
+        ow.writeBits(13, dw.dataRate), ow.writeBits(3, dw.substreams.length - 1);
+        for (const vw of dw.substreams) ow.writeBits(2, vw.fscod), ow.writeBits(5, vw.bsid), ow.writeBits(1, 0), ow.writeBits(1, 0), ow.writeBits(3, vw.bsmod), ow.writeBits(3, vw.acmod), ow.writeBits(1, vw.lfeon), ow.writeBits(3, 0), ow.writeBits(4, vw.numDepSub), vw.numDepSub > 0 ? ow.writeBits(9, vw.chanLoc) : ow.writeBits(1, 0);
+        return uw("dec3", [...Kw])
       },
-      gw = KK => {
-        (0, VK.N)(KK.info.primingPacket);
-        const wK = (0, tK.bb)(KK.info.primingPacket.data);
-        if (!wK) throw new Error("Couldn't extract DTS frame info from the audio packet. Ensure the packets contain valid DTS frames as specified in ETSI TS 102 114.");
-        return eK("ddts", [...(0, tK.q)(wK)])
+      Nd = ww => {
+        (0, Ow.S)(ww.info.primingPacket);
+        const dw = (0, Yw.jb)(ww.info.primingPacket.data);
+        if (!dw) throw new Error("Couldn't extract DTS frame info from the audio packet. Ensure the packets contain valid DTS frames as specified in ETSI TS 102 114.");
+        return uw("ddts", [...(0, Yw.t)(dw)])
       },
-      Iw = (KK, wK) => eK(KK, [Array(6).fill(0), IK(1)], [Vi[wK.track.source._codec](wK), Vw(wK)]),
-      Lw = KK => oK("stts", 0, 0, [hK(KK.timeToSampleTable.length), KK.timeToSampleTable.map((KK => [hK(KK.sampleCount), hK(KK.sampleDelta)]))]),
-      Hw = KK => {
-        if (KK.samples.every((KK => "key" === KK.type))) return null;
-        const wK = [...KK.samples.entries()].filter((KK => {
-          let [, wK] = KK;
-          return "key" === wK.type
+      Pd = (ww, dw) => uw(ww, [Array(6).fill(0), yw(1)], [Wx[dw.track.source._codec](dw), Wd(dw)]),
+      yd = ww => rw("stts", 0, 0, [Jw(ww.timeToSampleTable.length), ww.timeToSampleTable.map((ww => [Jw(ww.sampleCount), Jw(ww.sampleDelta)]))]),
+      Ed = ww => {
+        if (ww.samples.every((ww => "key" === ww.type))) return null;
+        const dw = [...ww.samples.entries()].filter((ww => {
+          let [, dw] = ww;
+          return "key" === dw.type
         }));
-        return oK("stss", 0, 0, [hK(wK.length), wK.map((KK => {
-          let [wK] = KK;
-          return hK(wK + 1)
+        return rw("stss", 0, 0, [Jw(dw.length), dw.map((ww => {
+          let [dw] = ww;
+          return Jw(dw + 1)
         }))])
       },
-      hw = KK => oK("stsc", 0, 0, [hK(KK.compactlyCodedChunkTable.length), KK.compactlyCodedChunkTable.map((KK => [hK(KK.firstChunk), hK(KK.samplesPerChunk), hK(1)]))]),
-      Nw = KK => {
-        if ("audio" === KK.type && KK.info.requiresPcmTransformation) {
+      fd = ww => rw("stsc", 0, 0, [Jw(ww.compactlyCodedChunkTable.length), ww.compactlyCodedChunkTable.map((ww => [Jw(ww.firstChunk), Jw(ww.samplesPerChunk), Jw(1)]))]),
+      Jd = ww => {
+        if ("audio" === ww.type && ww.info.requiresPcmTransformation) {
           const {
-            sampleSize: wK
-          } = (0, aK.P)(KK.track.source._codec);
-          return oK("stsz", 0, 0, [hK(wK * KK.info.numberOfChannels), hK(KK.samples.reduce(((wK, iK) => wK + ji(iK.duration, KK.timescale)), 0))])
+            sampleSize: dw
+          } = (0, Kw.S)(ww.track.source._codec);
+          return rw("stsz", 0, 0, [Jw(dw * ww.info.numberOfChannels), Jw(ww.samples.reduce(((dw, xw) => dw + Yx(xw.duration, ww.timescale)), 0))])
         }
-        return oK("stsz", 0, 0, [hK(0), hK(KK.samples.length), KK.samples.map((KK => hK(KK.size)))])
+        return rw("stsz", 0, 0, [Jw(0), Jw(ww.samples.length), ww.samples.map((ww => Jw(ww.size)))])
       },
-      bw = KK => KK.finalizedChunks.length > 0 && (0, VK.oc)(KK.finalizedChunks).offset >= 2 ** 32 ? oK("co64", 0, 0, [hK(KK.finalizedChunks.length), KK.finalizedChunks.map((KK => bK(KK.offset)))]) : oK("stco", 0, 0, [hK(KK.finalizedChunks.length), KK.finalizedChunks.map((KK => hK(KK.offset)))]),
-      Cw = KK => oK("ctts", 1, 0, [hK(KK.compositionTimeOffsetTable.length), KK.compositionTimeOffsetTable.map((KK => [hK(KK.sampleCount), NK(KK.sampleCompositionTimeOffset)]))]),
-      Dw = KK => {
-        let wK = 1 / 0,
-          iK = -1 / 0,
-          pK = 1 / 0,
-          aK = -1 / 0;
-        (0, VK.N)(KK.compositionTimeOffsetTable.length > 0), (0, VK.N)(KK.samples.length > 0);
-        for (let XK = 0; XK < KK.compositionTimeOffsetTable.length; XK++) {
-          const pK = KK.compositionTimeOffsetTable[XK];
-          wK = Math.min(wK, pK.sampleCompositionTimeOffset), iK = Math.max(iK, pK.sampleCompositionTimeOffset)
+      pd = ww => ww.finalizedChunks.length > 0 && (0, Ow.pc)(ww.finalizedChunks).offset >= 2 ** 32 ? rw("co64", 0, 0, [Jw(ww.finalizedChunks.length), ww.finalizedChunks.map((ww => Tw(ww.offset)))]) : rw("stco", 0, 0, [Jw(ww.finalizedChunks.length), ww.finalizedChunks.map((ww => Jw(ww.offset)))]),
+      Td = ww => rw("ctts", 1, 0, [Jw(ww.compositionTimeOffsetTable.length), ww.compositionTimeOffsetTable.map((ww => [Jw(ww.sampleCount), pw(ww.sampleCompositionTimeOffset)]))]),
+      Ud = ww => {
+        let dw = 1 / 0,
+          xw = -1 / 0,
+          sw = 1 / 0,
+          Kw = -1 / 0;
+        (0, Ow.S)(ww.compositionTimeOffsetTable.length > 0), (0, Ow.S)(ww.samples.length > 0);
+        for (let vw = 0; vw < ww.compositionTimeOffsetTable.length; vw++) {
+          const sw = ww.compositionTimeOffsetTable[vw];
+          dw = Math.min(dw, sw.sampleCompositionTimeOffset), xw = Math.max(xw, sw.sampleCompositionTimeOffset)
         }
-        for (let XK = 0; XK < KK.samples.length; XK++) {
-          const wK = KK.samples[XK];
-          pK = Math.min(pK, ji(wK.timestamp, KK.timescale)), aK = Math.max(aK, ji(wK.timestamp + wK.duration, KK.timescale))
+        for (let vw = 0; vw < ww.samples.length; vw++) {
+          const dw = ww.samples[vw];
+          sw = Math.min(sw, Yx(dw.timestamp, ww.timescale)), Kw = Math.max(Kw, Yx(dw.timestamp + dw.duration, ww.timescale))
         }
-        const AK = Math.max(-wK, 0);
-        return aK >= 2 ** 31 ? null : oK("cslg", 0, 0, [NK(AK), NK(wK), NK(iK), NK(pK), NK(aK)])
+        const ow = Math.max(-dw, 0);
+        return Kw >= 2 ** 31 ? null : rw("cslg", 0, 0, [pw(ow), pw(dw), pw(xw), pw(sw), pw(Kw)])
       },
-      Jw = KK => eK("mvex", void 0, KK.map(Mw)),
-      Mw = KK => oK("trex", 0, 0, [hK(KK.track.id), hK(1), hK(0), hK(0), hK(0)]),
-      Ow = (KK, wK) => eK("moof", void 0, [dw(KK), ...wK.map(ew)]),
-      dw = KK => oK("mfhd", 0, 0, [hK(KK)]),
-      fw = KK => {
-        let wK = 0,
-          iK = 0;
-        const pK = "delta" === KK.type;
-        return iK |= +pK, wK |= pK ? 1 : 2, wK << 24 | iK << 16
+      Ad = ww => uw("mvex", void 0, ww.map(jd)),
+      jd = ww => rw("trex", 0, 0, [Jw(ww.track.id), Jw(1), Jw(0), Jw(0), Jw(0)]),
+      hd = (ww, dw) => uw("moof", void 0, [qd(ww), ...dw.map(rd)]),
+      qd = ww => rw("mfhd", 0, 0, [Jw(ww)]),
+      ud = ww => {
+        let dw = 0,
+          xw = 0;
+        const sw = "delta" === ww.type;
+        return xw |= +sw, dw |= sw ? 1 : 2, dw << 24 | xw << 16
       },
-      ew = KK => eK("traf", void 0, [ow(KK), Fw(KK), Zw(KK)]),
-      ow = KK => {
-        (0, VK.N)(KK.currentChunk);
-        let wK = 0;
-        wK |= 8, wK |= 16, wK |= 32, wK |= 131072;
-        const iK = KK.currentChunk.samples[1] ?? KK.currentChunk.samples[0],
-          pK = {
-            duration: iK.timescaleUnitsToNextSample,
-            size: iK.size,
-            flags: fw(iK)
+      rd = ww => uw("traf", void 0, [ld(ww), kd(ww), Qd(ww)]),
+      ld = ww => {
+        (0, Ow.S)(ww.currentChunk);
+        let dw = 0;
+        dw |= 8, dw |= 16, dw |= 32, dw |= 131072;
+        const xw = ww.currentChunk.samples[1] ?? ww.currentChunk.samples[0],
+          sw = {
+            duration: xw.timescaleUnitsToNextSample,
+            size: xw.size,
+            flags: ud(xw)
           };
-        return oK("tfhd", 0, 131128, [hK(KK.track.id), hK(pK.duration), hK(pK.size), hK(pK.flags)])
+        return rw("tfhd", 0, 131128, [Jw(ww.track.id), Jw(sw.duration), Jw(sw.size), Jw(sw.flags)])
       },
-      Fw = KK => ((0, VK.N)(KK.currentChunk), oK("tfdt", 1, 0, [bK(ji(KK.currentChunk.startTimestamp, KK.timescale))])),
-      Zw = KK => {
-        (0, VK.N)(KK.currentChunk);
-        const wK = KK.currentChunk.samples.map((KK => KK.timescaleUnitsToNextSample)),
-          iK = KK.currentChunk.samples.map((KK => KK.size)),
-          pK = KK.currentChunk.samples.map(fw),
-          aK = KK.currentChunk.samples.map((wK => ji(wK.timestamp - wK.decodeTimestamp, KK.timescale))),
-          AK = new Set(wK),
-          XK = new Set(iK),
-          rK = new Set(pK),
-          QK = new Set(aK),
-          WK = 2 === rK.size && pK[0] !== pK[1],
-          UK = AK.size > 1,
-          vK = XK.size > 1,
-          sK = !WK && rK.size > 1,
-          jK = QK.size > 1 || [...QK].some((KK => 0 !== KK));
-        let tK = 0;
-        return tK |= 1, tK |= 4 * +WK, tK |= 256 * +UK, tK |= 512 * +vK, tK |= 1024 * +sK, tK |= 2048 * +jK, oK("trun", 1, tK, [hK(KK.currentChunk.samples.length), hK(KK.currentChunk.offset - KK.currentChunk.moofOffset || 0), WK ? hK(pK[0]) : [], KK.currentChunk.samples.map(((KK, AK) => [UK ? hK(wK[AK]) : [], vK ? hK(iK[AK]) : [], sK ? hK(pK[AK]) : [], jK ? NK(aK[AK]) : []]))])
+      kd = ww => ((0, Ow.S)(ww.currentChunk), rw("tfdt", 1, 0, [Tw(Yx(ww.currentChunk.startTimestamp, ww.timescale))])),
+      Qd = ww => {
+        (0, Ow.S)(ww.currentChunk);
+        const dw = ww.currentChunk.samples.map((ww => ww.timescaleUnitsToNextSample)),
+          xw = ww.currentChunk.samples.map((ww => ww.size)),
+          sw = ww.currentChunk.samples.map(ud),
+          Kw = ww.currentChunk.samples.map((dw => Yx(dw.timestamp - dw.decodeTimestamp, ww.timescale))),
+          ow = new Set(dw),
+          vw = new Set(xw),
+          Ww = new Set(sw),
+          Sw = new Set(Kw),
+          Cw = 2 === Ww.size && sw[0] !== sw[1],
+          Hw = ow.size > 1,
+          bw = vw.size > 1,
+          mw = !Cw && Ww.size > 1,
+          Dw = Sw.size > 1 || [...Sw].some((ww => 0 !== ww));
+        let Yw = 0;
+        return Yw |= 1, Yw |= 4 * +Cw, Yw |= 256 * +Hw, Yw |= 512 * +bw, Yw |= 1024 * +mw, Yw |= 2048 * +Dw, rw("trun", 1, Yw, [Jw(ww.currentChunk.samples.length), Jw(ww.currentChunk.offset - ww.currentChunk.moofOffset || 0), Cw ? Jw(sw[0]) : [], ww.currentChunk.samples.map(((ww, ow) => [Hw ? Jw(dw[ow]) : [], bw ? Jw(xw[ow]) : [], mw ? Jw(sw[ow]) : [], Dw ? pw(Kw[ow]) : []]))])
       },
-      xw = KK => oK("tfra", 1, 0, [hK(KK.track.id), hK(63), hK(KK.finalizedChunks.length), KK.finalizedChunks.map((wK => [bK(ji(wK.samples[0].timestamp, KK.timescale)), bK(wK.moofOffset), hK(wK.trafIndex + 1), hK(1), hK(1)]))]),
-      yw = () => oK("mfro", 0, 0, [hK(0)]),
-      zw = () => eK("vtte"),
-      Sw = (KK, wK, iK, pK, aK) => eK("vttc", void 0, [null !== aK ? eK("vsid", [NK(aK)]) : null, null !== iK ? eK("iden", [...VK.ld.encode(iK)]) : null, null !== wK ? eK("ctim", [...VK.ld.encode((0, cK.h)(wK))]) : null, null !== pK ? eK("sttg", [...VK.ld.encode(pK)]) : null, eK("payl", [...VK.ld.encode(KK)])]),
-      mw = KK => eK("vtta", [...VK.ld.encode(KK)]),
-      Tw = KK => {
-        const wK = [],
-          iK = KK.format._options.metadataFormat ?? "auto",
-          pK = KK.output._metadataTags;
-        if ("mdir" === iK || "auto" === iK && !KK.isQuickTime) {
-          const KK = nw(pK);
-          KK && wK.push(KK)
-        } else if ("mdta" === iK) {
-          const KK = Bw(pK);
-          KK && wK.push(KK)
-        } else("udta" === iK || "auto" === iK && KK.isQuickTime) && Gw(wK, KK.output._metadataTags);
-        return 0 === wK.length ? null : eK("udta", void 0, wK)
+      Rd = ww => rw("tfra", 1, 0, [Jw(ww.track.id), Jw(63), Jw(ww.finalizedChunks.length), ww.finalizedChunks.map((dw => [Tw(Yx(dw.samples[0].timestamp, ww.timescale)), Tw(dw.moofOffset), Jw(dw.trafIndex + 1), Jw(1), Jw(1)]))]),
+      zd = () => rw("mfro", 0, 0, [Jw(0)]),
+      ed = () => uw("vtte"),
+      Gd = (ww, dw, xw, sw, Kw) => uw("vttc", void 0, [null !== Kw ? uw("vsid", [pw(Kw)]) : null, null !== xw ? uw("iden", [...Ow.ld.encode(xw)]) : null, null !== dw ? uw("ctim", [...Ow.ld.encode((0, Mw.c)(dw))]) : null, null !== sw ? uw("sttg", [...Ow.ld.encode(sw)]) : null, uw("payl", [...Ow.ld.encode(ww)])]),
+      Fd = ww => uw("vtta", [...Ow.ld.encode(ww)]),
+      Zd = ww => {
+        const dw = [],
+          xw = ww.format._options.metadataFormat ?? "auto",
+          sw = ww.output._metadataTags;
+        if ("mdir" === xw || "auto" === xw && !ww.isQuickTime) {
+          const ww = wx(sw);
+          ww && dw.push(ww)
+        } else if ("mdta" === xw) {
+          const ww = dx(sw);
+          ww && dw.push(ww)
+        } else("udta" === xw || "auto" === xw && ww.isQuickTime) && Xd(dw, ww.output._metadataTags);
+        return 0 === dw.length ? null : uw("udta", void 0, dw)
       },
-      Gw = (KK, wK) => {
+      Xd = (ww, dw) => {
         for (const {
-            key: iK,
-            value: pK
+            key: xw,
+            value: sw
           }
-          of(0, VK.lc)(wK)) switch (iK) {
+          of(0, Ow.oc)(dw)) switch (xw) {
           case "title":
-            KK.push(Ew("\xa9nam", pK));
+            ww.push(Bd("\xa9nam", sw));
             break;
           case "description":
-            KK.push(Ew("\xa9des", pK));
+            ww.push(Bd("\xa9des", sw));
             break;
           case "artist":
-            KK.push(Ew("\xa9ART", pK));
+            ww.push(Bd("\xa9ART", sw));
             break;
           case "album":
-            KK.push(Ew("\xa9alb", pK));
+            ww.push(Bd("\xa9alb", sw));
             break;
           case "albumArtist":
-            KK.push(Ew("albr", pK));
+            ww.push(Bd("albr", sw));
             break;
           case "genre":
-            KK.push(Ew("\xa9gen", pK));
+            ww.push(Bd("\xa9gen", sw));
             break;
           case "date":
-            KK.push(Ew("\xa9day", pK.toISOString().slice(0, 10)));
+            ww.push(Bd("\xa9day", sw.toISOString().slice(0, 10)));
             break;
           case "comment":
-            KK.push(Ew("\xa9cmt", pK));
+            ww.push(Bd("\xa9cmt", sw));
             break;
           case "lyrics":
-            KK.push(Ew("\xa9lyr", pK));
+            ww.push(Bd("\xa9lyr", sw));
             break;
           case "raw":
           case "discNumber":
@@ -4086,112 +4086,112 @@ export const modules = {
           case "images":
             break;
           default:
-            (0, VK.K)(iK)
+            (0, Ow.O)(xw)
         }
-        if (wK.raw)
-          for (const iK in wK.raw) {
-            const pK = wK.raw[iK];
-            null == pK || 4 !== iK.length || KK.some((KK => KK.type === iK)) || ("string" === typeof pK ? KK.push(Ew(iK, pK)) : pK instanceof Uint8Array && KK.push(eK(iK, Array.from(pK))))
+        if (dw.raw)
+          for (const xw in dw.raw) {
+            const sw = dw.raw[xw];
+            null == sw || 4 !== xw.length || ww.some((ww => ww.type === xw)) || ("string" === typeof sw ? ww.push(Bd(xw, sw)) : sw instanceof Uint8Array && ww.push(uw(xw, Array.from(sw))))
           }
       },
-      Ew = (KK, wK) => {
-        const iK = VK.ld.encode(wK);
-        return eK(KK, [IK(iK.length), IK(ri("und")), Array.from(iK)])
+      Bd = (ww, dw) => {
+        const xw = Ow.ld.encode(dw);
+        return uw(ww, [yw(xw.length), yw(Sx("und")), Array.from(xw)])
       },
-      kw = {
+      Ld = {
         "image/jpeg": 13,
         "image/png": 14,
         "image/bmp": 27
       },
-      lw = (KK, wK) => {
-        const iK = [];
+      gd = (ww, dw) => {
+        const xw = [];
         for (const {
-            key: pK,
-            value: aK
+            key: sw,
+            value: Kw
           }
-          of(0, VK.lc)(KK)) switch (pK) {
+          of(0, Ow.oc)(ww)) switch (sw) {
           case "title":
-            iK.push({
-              key: wK ? "title" : "\xa9nam",
-              value: Ki(aK)
+            xw.push({
+              key: dw ? "title" : "\xa9nam",
+              value: xx(Kw)
             });
             break;
           case "description":
-            iK.push({
-              key: wK ? "description" : "\xa9des",
-              value: Ki(aK)
+            xw.push({
+              key: dw ? "description" : "\xa9des",
+              value: xx(Kw)
             });
             break;
           case "artist":
-            iK.push({
-              key: wK ? "artist" : "\xa9ART",
-              value: Ki(aK)
+            xw.push({
+              key: dw ? "artist" : "\xa9ART",
+              value: xx(Kw)
             });
             break;
           case "album":
-            iK.push({
-              key: wK ? "album" : "\xa9alb",
-              value: Ki(aK)
+            xw.push({
+              key: dw ? "album" : "\xa9alb",
+              value: xx(Kw)
             });
             break;
           case "albumArtist":
-            iK.push({
-              key: wK ? "album_artist" : "aART",
-              value: Ki(aK)
+            xw.push({
+              key: dw ? "album_artist" : "aART",
+              value: xx(Kw)
             });
             break;
           case "comment":
-            iK.push({
-              key: wK ? "comment" : "\xa9cmt",
-              value: Ki(aK)
+            xw.push({
+              key: dw ? "comment" : "\xa9cmt",
+              value: xx(Kw)
             });
             break;
           case "genre":
-            iK.push({
-              key: wK ? "genre" : "\xa9gen",
-              value: Ki(aK)
+            xw.push({
+              key: dw ? "genre" : "\xa9gen",
+              value: xx(Kw)
             });
             break;
           case "beatsPerMinute":
-            wK || iK.push({
+            dw || xw.push({
               key: "tmpo",
-              value: eK("data", [hK(21), hK(0), IK(aK)])
+              value: uw("data", [Jw(21), Jw(0), yw(Kw)])
             });
             break;
           case "lyrics":
-            iK.push({
-              key: wK ? "lyrics" : "\xa9lyr",
-              value: Ki(aK)
+            xw.push({
+              key: dw ? "lyrics" : "\xa9lyr",
+              value: xx(Kw)
             });
             break;
           case "date":
-            iK.push({
-              key: wK ? "date" : "\xa9day",
-              value: Ki(aK.toISOString().slice(0, 10))
+            xw.push({
+              key: dw ? "date" : "\xa9day",
+              value: xx(Kw.toISOString().slice(0, 10))
             });
             break;
           case "images":
-            for (const KK of aK) "coverFront" === KK.kind && iK.push({
+            for (const ww of Kw) "coverFront" === ww.kind && xw.push({
               key: "covr",
-              value: eK("data", [hK(kw[KK.mimeType] ?? 0), hK(0), Array.from(KK.data)])
+              value: uw("data", [Jw(Ld[ww.mimeType] ?? 0), Jw(0), Array.from(ww.data)])
             });
             break;
           case "trackNumber":
-            if (wK) {
-              const wK = void 0 !== KK.tracksTotal ? `${aK}/${KK.tracksTotal}` : aK.toString();
-              iK.push({
+            if (dw) {
+              const dw = void 0 !== ww.tracksTotal ? `${Kw}/${ww.tracksTotal}` : Kw.toString();
+              xw.push({
                 key: "track",
-                value: Ki(wK)
+                value: xx(dw)
               })
-            } else iK.push({
+            } else xw.push({
               key: "trkn",
-              value: eK("data", [hK(0), hK(0), IK(0), IK(aK), IK(KK.tracksTotal ?? 0), IK(0)])
+              value: uw("data", [Jw(0), Jw(0), yw(0), yw(Kw), yw(ww.tracksTotal ?? 0), yw(0)])
             });
             break;
           case "discNumber":
-            wK || iK.push({
+            dw || xw.push({
               key: "disc",
-              value: eK("data", [hK(0), hK(0), IK(0), IK(aK), IK(KK.discsTotal ?? 0), IK(0)])
+              value: uw("data", [Jw(0), Jw(0), yw(0), yw(Kw), yw(ww.discsTotal ?? 0), yw(0)])
             });
             break;
           case "tracksTotal":
@@ -4199,40 +4199,40 @@ export const modules = {
           case "raw":
             break;
           default:
-            (0, VK.K)(pK)
+            (0, Ow.O)(sw)
         }
-        if (KK.raw)
-          for (const pK in KK.raw) {
-            const aK = KK.raw[pK];
-            null == aK || !wK && 4 !== pK.length || iK.some((KK => KK.key === pK)) || ("string" === typeof aK ? iK.push({
-              key: pK,
-              value: Ki(aK)
-            }) : aK instanceof Uint8Array ? iK.push({
-              key: pK,
-              value: eK("data", [hK(0), hK(0), Array.from(aK)])
-            }) : aK instanceof sK.e && iK.push({
-              key: pK,
-              value: eK("data", [hK(kw[aK.mimeType] ?? 0), hK(0), Array.from(aK.data)])
+        if (ww.raw)
+          for (const sw in ww.raw) {
+            const Kw = ww.raw[sw];
+            null == Kw || !dw && 4 !== sw.length || xw.some((ww => ww.key === sw)) || ("string" === typeof Kw ? xw.push({
+              key: sw,
+              value: xx(Kw)
+            }) : Kw instanceof Uint8Array ? xw.push({
+              key: sw,
+              value: uw("data", [Jw(0), Jw(0), Array.from(Kw)])
+            }) : Kw instanceof mw.i && xw.push({
+              key: sw,
+              value: uw("data", [Jw(Ld[Kw.mimeType] ?? 0), Jw(0), Array.from(Kw.data)])
             }))
           }
-        return iK
+        return xw
       },
-      nw = KK => {
-        const wK = lw(KK, !1);
-        return 0 === wK.length ? null : oK("meta", 0, 0, void 0, [nK(!1, "mdir", "", "appl"), eK("ilst", void 0, wK.map((KK => eK(KK.key, void 0, [KK.value]))))])
+      wx = ww => {
+        const dw = gd(ww, !1);
+        return 0 === dw.length ? null : rw("meta", 0, 0, void 0, [gw(!1, "mdir", "", "appl"), uw("ilst", void 0, dw.map((ww => uw(ww.key, void 0, [ww.value]))))])
       },
-      Bw = KK => {
-        const wK = lw(KK, !0);
-        return 0 === wK.length ? null : eK("meta", void 0, [nK(!1, "mdta", ""), oK("keys", 0, 0, [hK(wK.length)], wK.map((KK => eK("mdta", [...VK.ld.encode(KK.key)])))), eK("ilst", void 0, wK.map(((KK, wK) => {
-          const iK = String.fromCharCode(...hK(wK + 1));
-          return eK(iK, void 0, [KK.value])
+      dx = ww => {
+        const dw = gd(ww, !0);
+        return 0 === dw.length ? null : uw("meta", void 0, [gw(!1, "mdta", ""), rw("keys", 0, 0, [Jw(dw.length)], dw.map((ww => uw("mdta", [...Ow.ld.encode(ww.key)])))), uw("ilst", void 0, dw.map(((ww, dw) => {
+          const xw = String.fromCharCode(...Jw(dw + 1));
+          return uw(xw, void 0, [ww.value])
         })))])
       },
-      Ki = KK => eK("data", [hK(1), hK(0), ...VK.ld.encode(KK)]),
-      wi = (KK, wK) => {
-        switch (KK) {
+      xx = ww => uw("data", [Jw(1), Jw(0), ...Ow.ld.encode(ww)]),
+      sx = (ww, dw) => {
+        switch (ww) {
           case "avc":
-            return wK.startsWith("avc3") ? "avc3" : "avc1";
+            return dw.startsWith("avc3") ? "avc3" : "avc1";
           case "hevc":
             return "hvc1";
           case "vp8":
@@ -4242,19 +4242,19 @@ export const modules = {
           case "av1":
             return "av01";
           case "prores":
-            return wK
+            return dw
         }
       },
-      ii = {
-        avc: KK => KK.info.decoderConfig && eK("avcC", [...(0, VK.sd)(KK.info.decoderConfig.description)]),
-        hevc: KK => KK.info.decoderConfig && eK("hvcC", [...(0, VK.sd)(KK.info.decoderConfig.description)]),
-        vp8: Ww,
-        vp9: Ww,
-        av1: KK => eK("av1C", (0, aK.A)(KK.info.decoderConfig.codec)),
+      Kx = {
+        avc: ww => ww.info.decoderConfig && uw("avcC", [...(0, Ow.rd)(ww.info.decoderConfig.description)]),
+        hevc: ww => ww.info.decoderConfig && uw("hvcC", [...(0, Ow.rd)(ww.info.decoderConfig.description)]),
+        vp8: Hd,
+        vp9: Hd,
+        av1: ww => uw("av1C", (0, Kw.F)(ww.info.decoderConfig.codec)),
         prores: null
       },
-      ai = (KK, wK, iK) => {
-        switch (KK) {
+      ox = (ww, dw, xw) => {
+        switch (ww) {
           case "aac":
           case "mp3":
           case "vorbis":
@@ -4276,9 +4276,9 @@ export const modules = {
           case "eac3":
             return "ec-3";
           case "dts":
-            return wK
+            return dw
         }
-        if (iK) switch (KK) {
+        if (xw) switch (ww) {
           case "pcm-s16":
             return "sowt";
           case "pcm-s16be":
@@ -4295,7 +4295,7 @@ export const modules = {
           case "pcm-f64":
           case "pcm-f64be":
             return "fl64"
-        } else switch (KK) {
+        } else switch (ww) {
           case "pcm-s16":
           case "pcm-s16be":
           case "pcm-s24":
@@ -4310,24 +4310,24 @@ export const modules = {
             return "fpcm"
         }
       },
-      Ai = (KK, wK) => {
-        switch (KK) {
+      vx = (ww, dw) => {
+        switch (ww) {
           case "aac":
           case "mp3":
           case "vorbis":
-            return vw;
+            return md;
           case "opus":
-            return Rw;
+            return cd;
           case "flac":
-            return Pw;
+            return Md;
           case "ac3":
-            return Yw;
+            return Vd;
           case "eac3":
-            return qw;
+            return Id;
           case "dts":
-            return gw
+            return Nd
         }
-        if (wK) switch (KK) {
+        if (dw) switch (ww) {
           case "pcm-s24":
           case "pcm-s24be":
           case "pcm-s32":
@@ -4336,8 +4336,8 @@ export const modules = {
           case "pcm-f32be":
           case "pcm-f64":
           case "pcm-f64be":
-            return sw
-        } else switch (KK) {
+            return Dd
+        } else switch (ww) {
           case "pcm-s16":
           case "pcm-s16be":
           case "pcm-s24":
@@ -4348,192 +4348,192 @@ export const modules = {
           case "pcm-f32be":
           case "pcm-f64":
           case "pcm-f64be":
-            return uw
+            return nd
         }
         return null
       },
-      Xi = {
+      Ox = {
         webvtt: "wvtt"
       },
-      Vi = {
-        webvtt: KK => eK("vttC", [...VK.ld.encode(KK.info.config.description)])
+      Wx = {
+        webvtt: ww => uw("vttC", [...Ow.ld.encode(ww.info.config.description)])
       },
-      ri = KK => {
-        (0, VK.N)(3 === KK.length);
-        let wK = 0;
-        for (let iK = 0; iK < 3; iK++) wK <<= 5, wK += KK.charCodeAt(iK) - 96;
-        return wK
+      Sx = ww => {
+        (0, Ow.S)(3 === ww.length);
+        let dw = 0;
+        for (let xw = 0; xw < 3; xw++) dw <<= 5, dw += ww.charCodeAt(xw) - 96;
+        return dw
       };
-    var Qi = iK(43383),
-      Wi = iK(43392);
-    const Ui = KK => {
-        const wK = KK.filePos,
-          iK = WK(KK, 9),
-          pK = new RK.e(iK);
-        if (4095 !== pK.readBits(12)) return null;
-        pK.skipBits(1);
-        if (0 !== pK.readBits(2)) return null;
-        const aK = pK.readBits(1),
-          AK = pK.readBits(2) + 1,
-          XK = pK.readBits(4);
-        if (15 === XK) return null;
-        pK.skipBits(1);
-        const VK = pK.readBits(3);
-        if (0 === VK) throw new Error("ADTS frames with channel configuration 0 are not supported.");
-        pK.skipBits(1), pK.skipBits(1), pK.skipBits(1), pK.skipBits(1);
-        const rK = pK.readBits(13);
-        pK.skipBits(11);
-        const QK = pK.readBits(2) + 1;
-        if (1 !== QK) throw new Error("ADTS frames with more than one AAC frame are not supported.");
-        let UK = null;
-        return 1 === aK ? KK.filePos -= 2 : UK = pK.readBits(16), {
-          objectType: AK,
-          samplingFrequencyIndex: XK,
-          channelConfiguration: VK,
-          frameLength: rK,
-          numberOfAacFrames: QK,
-          crcCheck: UK,
-          startPos: wK
+    var Cx = xw(43441),
+      Hx = xw(43449);
+    const bx = ww => {
+        const dw = ww.filePos,
+          xw = Cw(ww, 9),
+          sw = new tw.b(xw);
+        if (4095 !== sw.readBits(12)) return null;
+        sw.skipBits(1);
+        if (0 !== sw.readBits(2)) return null;
+        const Kw = sw.readBits(1),
+          ow = sw.readBits(2) + 1,
+          vw = sw.readBits(4);
+        if (15 === vw) return null;
+        sw.skipBits(1);
+        const Ow = sw.readBits(3);
+        if (0 === Ow) throw new Error("ADTS frames with channel configuration 0 are not supported.");
+        sw.skipBits(1), sw.skipBits(1), sw.skipBits(1), sw.skipBits(1);
+        const Ww = sw.readBits(13);
+        sw.skipBits(11);
+        const Sw = sw.readBits(2) + 1;
+        if (1 !== Sw) throw new Error("ADTS frames with more than one AAC frame are not supported.");
+        let Hw = null;
+        return 1 === Kw ? ww.filePos -= 2 : Hw = sw.readBits(16), {
+          objectType: ow,
+          samplingFrequencyIndex: vw,
+          channelConfiguration: Ow,
+          frameLength: Ww,
+          numberOfAacFrames: Sw,
+          crcCheck: Hw,
+          startPos: dw
         }
       },
-      vi = 57600,
-      si = KK => {
-        const wK = {},
-          iK = KK.track;
-        return void 0 !== iK.metadata.name && (wK.name = iK.metadata.name), wK
+      mx = 57600,
+      Dx = ww => {
+        const dw = {},
+          xw = ww.track;
+        return void 0 !== xw.metadata.name && (dw.name = xw.metadata.name), dw
       },
-      ji = function(KK, wK) {
-        const iK = KK * wK;
-        return !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2] ? Math.round(iK) : iK
+      Yx = function(ww, dw) {
+        const xw = ww * dw;
+        return !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2] ? Math.round(xw) : xw
       },
-      ti = KK => {
-        if (0 === KK.samples.length) return 0;
-        let wK = 1 / 0,
-          iK = -1 / 0;
-        for (let pK = 0; pK < KK.samples.length; pK++) {
-          const aK = KK.samples[pK];
-          aK.timestamp < wK && (wK = aK.timestamp), aK.timestamp + aK.duration > iK && (iK = aK.timestamp + aK.duration)
+      tx = ww => {
+        if (0 === ww.samples.length) return 0;
+        let dw = 1 / 0,
+          xw = -1 / 0;
+        for (let sw = 0; sw < ww.samples.length; sw++) {
+          const Kw = ww.samples[sw];
+          Kw.timestamp < dw && (dw = Kw.timestamp), Kw.timestamp + Kw.duration > xw && (xw = Kw.timestamp + Kw.duration)
         }
-        return wK === 1 / 0 ? 0 : iK - wK
+        return dw === 1 / 0 ? 0 : xw - dw
       };
-    class Ri extends jK {
-      constructor(KK, wK) {
-        super(KK), this.writer = null, this.boxWriter = null, this.initWriter = null, this.initBoxWriter = null, this.auxTarget = new Wi.d, this.auxWriter = new Qi.d(this.auxTarget, !1), this.auxBoxWriter = new uK(this.auxWriter), this.mdat = null, this.ftypSize = null, this.trackDatas = [], this.allTracksKnown = (0, VK.Kc)(), this.creationTime = Math.floor(Date.now() / 1e3) + 2082844800, this.finalizedChunks = [], this.wroteFragmentedHeader = !1, this.nextFragmentNumber = 1, this.maxWrittenTimestamp = -1 / 0, this.minWrittenTimestamp = 1 / 0, this.maxWrittenEndTimestamp = -1 / 0, this.segmentHeaderSize = null, this.format = wK, this.formatOptions = {
-          ...wK._options
-        }, this.isQuickTime = wK instanceof Zi, this.isCmaf = wK instanceof Fi, this.minimumFragmentDuration = this.formatOptions.minimumFragmentDuration ?? (wK instanceof Fi ? 1 / 0 : 1), this.auxWriter.start()
+    class cx extends Dw {
+      constructor(ww, dw) {
+        super(ww), this.writer = null, this.boxWriter = null, this.initWriter = null, this.initBoxWriter = null, this.auxTarget = new Hx.c, this.auxWriter = new Cx.c(this.auxTarget, !1), this.auxBoxWriter = new Vw(this.auxWriter), this.mdat = null, this.ftypSize = null, this.trackDatas = [], this.allTracksKnown = (0, Ow.Fc)(), this.creationTime = Math.floor(Date.now() / 1e3) + 2082844800, this.finalizedChunks = [], this.wroteFragmentedHeader = !1, this.nextFragmentNumber = 1, this.maxWrittenTimestamp = -1 / 0, this.minWrittenTimestamp = 1 / 0, this.maxWrittenEndTimestamp = -1 / 0, this.segmentHeaderSize = null, this.format = dw, this.formatOptions = {
+          ...dw._options
+        }, this.isQuickTime = dw instanceof lx, this.isCmaf = dw instanceof rx, this.minimumFragmentDuration = this.formatOptions.minimumFragmentDuration ?? (dw instanceof rx ? 1 / 0 : 1), this.auxWriter.start()
       }
       async start() {
-        const KK = await this.mutex.acquire();
-        if (this.isCmaf ? (this.fastStart = "fragmented", this.isFragmented = !0) : (this.writer = await this.output._getRootWriter((KK => void 0 !== this.formatOptions.fastStart ? "fragmented" === this.formatOptions.fastStart : KK instanceof Wi.d)), this.boxWriter = new uK(this.writer), this.fastStart = this.formatOptions.fastStart ?? (this.writer.target instanceof Wi.d && "in-memory"), this.isFragmented = "fragmented" === this.fastStart), this.isCmaf) {
+        const ww = await this.mutex.acquire();
+        if (this.isCmaf ? (this.fastStart = "fragmented", this.isFragmented = !0) : (this.writer = await this.output._getRootWriter((ww => void 0 !== this.formatOptions.fastStart ? "fragmented" === this.formatOptions.fastStart : ww instanceof Hx.c)), this.boxWriter = new Vw(this.writer), this.fastStart = this.formatOptions.fastStart ?? (this.writer.target instanceof Hx.c && "in-memory"), this.isFragmented = "fragmented" === this.fastStart), this.isCmaf) {
           if (!this.output._hasInitTarget()) throw new Error("CMAF outputs require the initTarget field in OutputOptions to be set; the init segment will be written to it.");
-          const KK = await this.output._getInitTarget(),
-            wK = new Qi.d(KK, !0);
-          wK.start(), this.initWriter = wK, this.initBoxWriter = new uK(wK)
+          const ww = await this.output._getInitTarget(),
+            dw = new Cx.c(ww, !0);
+          dw.start(), this.initWriter = dw, this.initBoxWriter = new Vw(dw)
         }
-        const wK = this.output.tracks.some((KK => KK.isVideoTrack() && "avc" === KK.source._codec));
+        const dw = this.output.tracks.some((ww => ww.isVideoTrack() && "avc" === ww.source._codec));
         {
-          const KK = this.initBoxWriter ?? this.boxWriter;
-          if ((0, VK.N)(KK), this.formatOptions.onFtyp && KK.writer.startTrackingWrites(), KK.writeBox((KK => {
-              const wK = 512;
-              return KK.isQuickTime ? eK("ftyp", [dK("qt  "), hK(wK), dK("qt  ")]) : KK.fragmented ? KK.cmaf ? eK("ftyp", [dK("iso5"), hK(wK), dK("iso5"), dK("iso6"), dK("mp41"), dK("cmfc"), dK("dash")]) : eK("ftyp", [dK("iso5"), hK(wK), dK("iso5"), dK("iso6"), dK("mp41")]) : eK("ftyp", [dK("isom"), hK(wK), dK("isom"), KK.holdsAvc ? dK("avc1") : [], dK("mp41")])
+          const ww = this.initBoxWriter ?? this.boxWriter;
+          if ((0, Ow.S)(ww), this.formatOptions.onFtyp && ww.writer.startTrackingWrites(), ww.writeBox((ww => {
+              const dw = 512;
+              return ww.isQuickTime ? uw("ftyp", [hw("qt  "), Jw(dw), hw("qt  ")]) : ww.fragmented ? ww.cmaf ? uw("ftyp", [hw("iso5"), Jw(dw), hw("iso5"), hw("iso6"), hw("mp41"), hw("cmfc"), hw("dash")]) : uw("ftyp", [hw("iso5"), Jw(dw), hw("iso5"), hw("iso6"), hw("mp41")]) : uw("ftyp", [hw("isom"), Jw(dw), hw("isom"), ww.holdsAvc ? hw("avc1") : [], hw("mp41")])
             })({
               isQuickTime: this.isQuickTime,
-              holdsAvc: wK,
+              holdsAvc: dw,
               fragmented: this.isFragmented,
               cmaf: this.isCmaf
             })), this.formatOptions.onFtyp) {
             const {
-              data: wK,
-              start: iK
-            } = KK.writer.stopTrackingWrites();
-            this.formatOptions.onFtyp(wK, iK)
+              data: dw,
+              start: xw
+            } = ww.writer.stopTrackingWrites();
+            this.formatOptions.onFtyp(dw, xw)
           }
-          this.ftypSize = KK.writer.getPos(), this.isCmaf && await this.initWriter.flush()
+          this.ftypSize = ww.writer.getPos(), this.isCmaf && await this.initWriter.flush()
         }
         if ("in-memory" === this.fastStart);
         else if ("reserve" === this.fastStart) {
-          for (const iK of this.output.tracks)
-            if (void 0 === iK.metadata.maximumPacketCount) throw new Error("All tracks must specify maximumPacketCount in their metadata when using fastStart: 'reserve'.")
-        } else this.isFragmented || ((0, VK.N)(this.writer), (0, VK.N)(this.boxWriter), this.formatOptions.onMdat && this.writer.startTrackingWrites(), this.mdat = xK(!0), this.boxWriter.writeBox(this.mdat));
+          for (const xw of this.output.tracks)
+            if (void 0 === xw.metadata.maximumPacketCount) throw new Error("All tracks must specify maximumPacketCount in their metadata when using fastStart: 'reserve'.")
+        } else this.isFragmented || ((0, Ow.S)(this.writer), (0, Ow.S)(this.boxWriter), this.formatOptions.onMdat && this.writer.startTrackingWrites(), this.mdat = Qw(!0), this.boxWriter.writeBox(this.mdat));
         await (this.writer?.flush());
-        for (const iK of this.output.tracks) iK.isVideoTrack() && iK.metadata.decoderConfig ? this.getVideoTrackData(iK, iK.metadata.primingPacket ?? null, {
-          decoderConfig: iK.metadata.decoderConfig
-        }) : iK.isAudioTrack() && iK.metadata.decoderConfig && this.getAudioTrackData(iK, iK.metadata.primingPacket ?? null, {
-          decoderConfig: iK.metadata.decoderConfig
+        for (const xw of this.output.tracks) xw.isVideoTrack() && xw.metadata.decoderConfig ? this.getVideoTrackData(xw, xw.metadata.primingPacket ?? null, {
+          decoderConfig: xw.metadata.decoderConfig
+        }) : xw.isAudioTrack() && xw.metadata.decoderConfig && this.getAudioTrackData(xw, xw.metadata.primingPacket ?? null, {
+          decoderConfig: xw.metadata.decoderConfig
         });
-        KK()
+        ww()
       }
       allTracksAreKnown() {
-        for (const KK of this.output.tracks)
-          if (!KK.source._closed && !this.trackDatas.some((wK => wK.track === KK))) return !1;
+        for (const ww of this.output.tracks)
+          if (!ww.source._closed && !this.trackDatas.some((dw => dw.track === ww))) return !1;
         return !0
       }
       async getMimeType() {
         await this.allTracksKnown.promise;
-        const KK = this.trackDatas.map((KK => {
-          if ("video" === KK.type) return KK.info.decoderConfig.codec;
-          if ("audio" === KK.type) return KK.info.decoderConfig.codec;
+        const ww = this.trackDatas.map((ww => {
+          if ("video" === ww.type) return ww.info.decoderConfig.codec;
+          if ("audio" === ww.type) return ww.info.decoderConfig.codec;
           return {
             webvtt: "wvtt"
-          } [KK.track.source._codec]
+          } [ww.track.source._codec]
         }));
-        return (KK => {
-          let wK = (KK.hasVideo ? "video/" : KK.hasAudio ? "audio/" : "application/") + (KK.isQuickTime ? "quicktime" : "mp4");
-          KK.codecStrings.length > 0 && (wK += `; codecs="${[...new Set(KK.codecStrings)].join(", ")}"`);
-          return wK
+        return (ww => {
+          let dw = (ww.hasVideo ? "video/" : ww.hasAudio ? "audio/" : "application/") + (ww.isQuickTime ? "quicktime" : "mp4");
+          ww.codecStrings.length > 0 && (dw += `; codecs="${[...new Set(ww.codecStrings)].join(", ")}"`);
+          return dw
         })({
           isQuickTime: this.isQuickTime,
-          hasVideo: this.trackDatas.some((KK => "video" === KK.type)),
-          hasAudio: this.trackDatas.some((KK => "audio" === KK.type)),
-          codecStrings: KK
+          hasVideo: this.trackDatas.some((ww => "video" === ww.type)),
+          hasAudio: this.trackDatas.some((ww => "audio" === ww.type)),
+          codecStrings: ww
         })
       }
-      getVideoTrackData(KK, wK, iK) {
-        const pK = this.trackDatas.find((wK => wK.track === KK));
-        if (pK) return pK;
-        (0, aK.X)(iK, KK.source._codec), (0, VK.N)(iK), (0, VK.N)(iK.decoderConfig);
-        const AK = {
-          ...iK.decoderConfig
+      getVideoTrackData(ww, dw, xw) {
+        const sw = this.trackDatas.find((dw => dw.track === ww));
+        if (sw) return sw;
+        (0, Kw.Y)(xw, ww.source._codec), (0, Ow.S)(xw), (0, Ow.S)(xw.decoderConfig);
+        const ow = {
+          ...xw.decoderConfig
         };
-        (0, VK.N)(void 0 !== AK.codedWidth), (0, VK.N)(void 0 !== AK.codedHeight);
-        let XK = !1;
-        if ("avc" !== KK.source._codec || AK.description) {
-          if ("hevc" === KK.source._codec && !AK.description) {
-            if (!wK) throw new Error("No HEVC description provided; you must therefore provide a priming packet.");
-            const KK = (0, tK.H)(wK.data);
-            if (!KK) throw new Error("Couldn't extract an HEVCDecoderConfigurationRecord from the HEVC packet. Make sure the packets are in Annex B format (as specified in ITU-T-REC-H.265) when not providing a description, or provide a description (must be an HEVCDecoderConfigurationRecord as specified in ISO 14496-15) and ensure the packets are in HEVC format.");
-            AK.description = (0, tK.sb)(KK), XK = !0
+        (0, Ow.S)(void 0 !== ow.codedWidth), (0, Ow.S)(void 0 !== ow.codedHeight);
+        let vw = !1;
+        if ("avc" !== ww.source._codec || ow.description) {
+          if ("hevc" === ww.source._codec && !ow.description) {
+            if (!dw) throw new Error("No HEVC description provided; you must therefore provide a priming packet.");
+            const ww = (0, Yw.R)(dw.data);
+            if (!ww) throw new Error("Couldn't extract an HEVCDecoderConfigurationRecord from the HEVC packet. Make sure the packets are in Annex B format (as specified in ITU-T-REC-H.265) when not providing a description, or provide a description (must be an HEVCDecoderConfigurationRecord as specified in ISO 14496-15) and ensure the packets are in HEVC format.");
+            ow.description = (0, Yw.ub)(ww), vw = !0
           }
         } else {
-          if (!wK) throw new Error("No AVC description provided; you must therefore provide a priming packet.");
-          const KK = (0, tK.E)(wK.data);
-          if (!KK) throw new Error("Couldn't extract an AVCDecoderConfigurationRecord from the AVC packet. Make sure the packets are in Annex B format (as specified in ITU-T-REC-H.264) when not providing a description, or provide a description (must be an AVCDecoderConfigurationRecord as specified in ISO 14496-15) and ensure the packets are in AVCC format.");
-          AK.description = (0, tK.ob)(KK), XK = !0
+          if (!dw) throw new Error("No AVC description provided; you must therefore provide a priming packet.");
+          const ww = (0, Yw.O)(dw.data);
+          if (!ww) throw new Error("Couldn't extract an AVCDecoderConfigurationRecord from the AVC packet. Make sure the packets are in Annex B format (as specified in ITU-T-REC-H.264) when not providing a description, or provide a description (must be an AVCDecoderConfigurationRecord as specified in ISO 14496-15) and ensure the packets are in AVCC format.");
+          ow.description = (0, Yw.tb)(ww), vw = !0
         }
-        const rK = (0, VK.ob)(1 / (KK.metadata.frameRate ?? vi), 1e6).den,
-          QK = AK.displayAspectWidth,
-          WK = AK.displayAspectHeight,
-          UK = void 0 === QK || void 0 === WK ? {
+        const Ww = (0, Ow.ob)(1 / (ww.metadata.frameRate ?? mx), 1e6).den,
+          Sw = ow.displayAspectWidth,
+          Cw = ow.displayAspectHeight,
+          Hw = void 0 === Sw || void 0 === Cw ? {
             num: 1,
             den: 1
-          } : (0, VK.gd)({
-            num: QK * AK.codedHeight,
-            den: WK * AK.codedWidth
+          } : (0, Ow.jd)({
+            num: Sw * ow.codedHeight,
+            den: Cw * ow.codedWidth
           }),
-          vK = "ap4h" === AK.codec || "ap4x" === AK.codec,
-          sK = {
+          bw = "ap4h" === ow.codec || "ap4x" === ow.codec,
+          mw = {
             muxer: this,
-            track: KK,
+            track: ww,
             type: "video",
             info: {
-              width: AK.codedWidth,
-              height: AK.codedHeight,
-              pixelAspectRatio: UK,
-              decoderConfig: AK,
-              requiresAnnexBTransformation: XK,
-              hasAlphaChannel: vK
+              width: ow.codedWidth,
+              height: ow.codedHeight,
+              pixelAspectRatio: Hw,
+              decoderConfig: ow,
+              requiresAnnexBTransformation: vw,
+              hasAlphaChannel: bw
             },
-            timescale: rK,
+            timescale: Ww,
             samples: [],
             sampleQueue: [],
             timestampProcessingQueue: [],
@@ -4546,50 +4546,50 @@ export const modules = {
             currentChunk: null,
             compactlyCodedChunkTable: [],
             closed: !1,
-            avgBitrate: KK.source._nominalBitrate ?? KK.metadata.averageBitrate ?? 0,
-            maxBitrate: KK.source._nominalBitrate ?? KK.metadata.bitrate ?? 0
+            avgBitrate: ww.source._nominalBitrate ?? ww.metadata.averageBitrate ?? 0,
+            maxBitrate: ww.source._nominalBitrate ?? ww.metadata.bitrate ?? 0
           };
-        return this.trackDatas.push(sK), this.trackDatas.sort(((KK, wK) => KK.track.id - wK.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), sK
+        return this.trackDatas.push(mw), this.trackDatas.sort(((ww, dw) => ww.track.id - dw.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), mw
       }
-      getAudioTrackData(KK, wK, iK) {
-        const AK = this.trackDatas.find((wK => wK.track === KK));
-        if (AK) return AK;
-        (0, aK.T)(iK, KK.source._codec), (0, VK.N)(iK), (0, VK.N)(iK.decoderConfig);
-        const XK = {
-          ...iK.decoderConfig
+      getAudioTrackData(ww, dw, xw) {
+        const ow = this.trackDatas.find((dw => dw.track === ww));
+        if (ow) return ow;
+        (0, Kw.V)(xw, ww.source._codec), (0, Ow.S)(xw), (0, Ow.S)(xw.decoderConfig);
+        const vw = {
+          ...xw.decoderConfig
         };
-        let QK = !1;
-        if ("aac" === KK.source._codec && !XK.description) {
-          if (!wK) throw new Error("No AAC description provided; you must therefore provide a priming packet.");
-          const KK = Ui(rK.tempFromBytes(wK.data));
-          if (!KK) throw new Error("Couldn't parse ADTS header from the AAC packet. Make sure the packets are in ADTS format (as specified in ISO 13818-7) when not providing a description, or provide a description (must be an AudioSpecificConfig as specified in ISO 14496-3) and ensure the packets are raw AAC data.");
-          const iK = pK.g[KK.samplingFrequencyIndex],
-            aK = pK.d[KK.channelConfiguration];
-          if (void 0 === iK || void 0 === aK) throw new Error("Invalid ADTS frame header.");
-          XK.description = (0, pK.j)({
-            objectType: KK.objectType,
-            outputSampleRate: iK,
-            outputNumberOfChannels: aK
-          }), QK = !0
+        let Sw = !1;
+        if ("aac" === ww.source._codec && !vw.description) {
+          if (!dw) throw new Error("No AAC description provided; you must therefore provide a priming packet.");
+          const ww = bx(Ww.tempFromBytes(dw.data));
+          if (!ww) throw new Error("Couldn't parse ADTS header from the AAC packet. Make sure the packets are in ADTS format (as specified in ISO 13818-7) when not providing a description, or provide a description (must be an AudioSpecificConfig as specified in ISO 14496-3) and ensure the packets are raw AAC data.");
+          const xw = sw.g[ww.samplingFrequencyIndex],
+            Kw = sw.e[ww.channelConfiguration];
+          if (void 0 === xw || void 0 === Kw) throw new Error("Invalid ADTS frame header.");
+          vw.description = (0, sw.j)({
+            objectType: ww.objectType,
+            outputSampleRate: xw,
+            outputNumberOfChannels: Kw
+          }), Sw = !0
         }
-        if (!wK) {
-          if ("ac3" === KK.source._codec || "eac3" === KK.source._codec) throw new Error("AC-3/E-AC-3 require a priming packet.");
-          if ("dts" === KK.source._codec) throw new Error("DTS requires a priming packet.")
+        if (!dw) {
+          if ("ac3" === ww.source._codec || "eac3" === ww.source._codec) throw new Error("AC-3/E-AC-3 require a priming packet.");
+          if ("dts" === ww.source._codec) throw new Error("DTS requires a priming packet.")
         }
-        const WK = {
+        const Cw = {
           muxer: this,
-          track: KK,
+          track: ww,
           type: "audio",
           info: {
-            numberOfChannels: iK.decoderConfig.numberOfChannels,
-            sampleRate: iK.decoderConfig.sampleRate,
-            decoderConfig: XK,
-            requiresPcmTransformation: !this.isFragmented && aK.k.includes(KK.source._codec),
+            numberOfChannels: xw.decoderConfig.numberOfChannels,
+            sampleRate: xw.decoderConfig.sampleRate,
+            decoderConfig: vw,
+            requiresPcmTransformation: !this.isFragmented && Kw.n.includes(ww.source._codec),
             expectedNextPcmPacketTimestamp: null,
-            requiresAdtsStripping: QK,
-            primingPacket: wK
+            requiresAdtsStripping: Sw,
+            primingPacket: dw
           },
-          timescale: XK.sampleRate,
+          timescale: vw.sampleRate,
           samples: [],
           sampleQueue: [],
           timestampProcessingQueue: [],
@@ -4602,21 +4602,21 @@ export const modules = {
           currentChunk: null,
           compactlyCodedChunkTable: [],
           closed: !1,
-          avgBitrate: KK.source._nominalBitrate ?? KK.metadata.averageBitrate ?? 0,
-          maxBitrate: KK.source._nominalBitrate ?? KK.metadata.bitrate ?? 0
+          avgBitrate: ww.source._nominalBitrate ?? ww.metadata.averageBitrate ?? 0,
+          maxBitrate: ww.source._nominalBitrate ?? ww.metadata.bitrate ?? 0
         };
-        return this.trackDatas.push(WK), this.trackDatas.sort(((KK, wK) => KK.track.id - wK.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), WK
+        return this.trackDatas.push(Cw), this.trackDatas.sort(((ww, dw) => ww.track.id - dw.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), Cw
       }
-      getSubtitleTrackData(KK, wK) {
-        const iK = this.trackDatas.find((wK => wK.track === KK));
-        if (iK) return iK;
-        (0, aK.U)(wK), (0, VK.N)(wK), (0, VK.N)(wK.config);
-        const pK = {
+      getSubtitleTrackData(ww, dw) {
+        const xw = this.trackDatas.find((dw => dw.track === ww));
+        if (xw) return xw;
+        (0, Kw.X)(dw), (0, Ow.S)(dw), (0, Ow.S)(dw.config);
+        const sw = {
           muxer: this,
-          track: KK,
+          track: ww,
           type: "subtitle",
           info: {
-            config: wK.config
+            config: dw.config
           },
           timescale: 1e3,
           samples: [],
@@ -4631,618 +4631,618 @@ export const modules = {
           currentChunk: null,
           compactlyCodedChunkTable: [],
           closed: !1,
-          avgBitrate: KK.source._nominalBitrate ?? KK.metadata.averageBitrate ?? 0,
-          maxBitrate: KK.source._nominalBitrate ?? KK.metadata.bitrate ?? 0,
+          avgBitrate: ww.source._nominalBitrate ?? ww.metadata.averageBitrate ?? 0,
+          maxBitrate: ww.source._nominalBitrate ?? ww.metadata.bitrate ?? 0,
           lastCueEndTimestamp: null,
           cueQueue: [],
           nextSourceId: 0,
           cueToSourceId: new WeakMap
         };
-        return this.trackDatas.push(pK), this.trackDatas.sort(((KK, wK) => KK.track.id - wK.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), pK
+        return this.trackDatas.push(sw), this.trackDatas.sort(((ww, dw) => ww.track.id - dw.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), sw
       }
-      async addEncodedVideoPacket(KK, wK, iK) {
-        const pK = await this.mutex.acquire();
+      async addEncodedVideoPacket(ww, dw, xw) {
+        const sw = await this.mutex.acquire();
         try {
-          const pK = this.getVideoTrackData(KK, wK, iK);
-          let aK = wK.data;
-          if (pK.info.requiresAnnexBTransformation) {
-            const KK = [...(0, tK.U)(aK)].map((KK => aK.subarray(KK.offset, KK.offset + KK.length)));
-            if (0 === KK.length) throw new Error("Failed to transform packet data. Make sure all packets are provided in Annex B format, as specified in ITU-T-REC-H.264 and ITU-T-REC-H.265.");
-            aK = (0, tK.v)(KK, 4)
+          const sw = this.getVideoTrackData(ww, dw, xw);
+          let Kw = dw.data;
+          if (sw.info.requiresAnnexBTransformation) {
+            const ww = [...(0, Yw.cb)(Kw)].map((ww => Kw.subarray(ww.offset, ww.offset + ww.length)));
+            if (0 === ww.length) throw new Error("Failed to transform packet data. Make sure all packets are provided in Annex B format, as specified in ITU-T-REC-H.264 and ITU-T-REC-H.265.");
+            Kw = (0, Yw.z)(ww, 4)
           }
-          this.validateTimestamp(pK.track, wK.timestamp, "key" === wK.type);
-          const AK = this.createSampleForTrack(pK, aK, wK.timestamp, wK.duration, wK.type);
-          await this.registerSample(pK, AK)
+          this.validateTimestamp(sw.track, dw.timestamp, "key" === dw.type);
+          const ow = this.createSampleForTrack(sw, Kw, dw.timestamp, dw.duration, dw.type);
+          await this.registerSample(sw, ow)
         } finally {
-          pK()
+          sw()
         }
       }
-      async addEncodedAudioPacket(KK, wK, iK) {
-        const pK = await this.mutex.acquire();
+      async addEncodedAudioPacket(ww, dw, xw) {
+        const sw = await this.mutex.acquire();
         try {
-          const pK = this.getAudioTrackData(KK, wK, iK);
-          let AK = wK.data;
-          if (pK.info.requiresAdtsStripping) {
-            const KK = Ui(rK.tempFromBytes(AK));
-            if (!KK) throw new Error("Expected ADTS frame, didn't get one.");
-            const wK = null === KK.crcCheck ? 7 : 9;
-            AK = AK.subarray(wK)
+          const sw = this.getAudioTrackData(ww, dw, xw);
+          let ow = dw.data;
+          if (sw.info.requiresAdtsStripping) {
+            const ww = bx(Ww.tempFromBytes(ow));
+            if (!ww) throw new Error("Expected ADTS frame, didn't get one.");
+            const dw = null === ww.crcCheck ? 7 : 9;
+            ow = ow.subarray(dw)
           }
-          this.validateTimestamp(pK.track, wK.timestamp, "key" === wK.type);
-          let XK = wK.timestamp,
-            VK = wK.duration;
-          if (pK.info.requiresPcmTransformation) {
-            const KK = (0, aK.P)(pK.info.decoderConfig.codec).sampleSize * pK.info.numberOfChannels;
-            if (VK = AK.byteLength / KK / pK.info.sampleRate, null !== pK.info.expectedNextPcmPacketTimestamp) {
-              const KK = XK - pK.info.expectedNextPcmPacketTimestamp;
-              if (KK < .01) XK = pK.info.expectedNextPcmPacketTimestamp;
+          this.validateTimestamp(sw.track, dw.timestamp, "key" === dw.type);
+          let vw = dw.timestamp,
+            Ow = dw.duration;
+          if (sw.info.requiresPcmTransformation) {
+            const ww = (0, Kw.S)(sw.info.decoderConfig.codec).sampleSize * sw.info.numberOfChannels;
+            if (Ow = ow.byteLength / ww / sw.info.sampleRate, null !== sw.info.expectedNextPcmPacketTimestamp) {
+              const ww = vw - sw.info.expectedNextPcmPacketTimestamp;
+              if (ww < .01) vw = sw.info.expectedNextPcmPacketTimestamp;
               else {
-                const wK = await this.padWithSilence(pK, pK.info.expectedNextPcmPacketTimestamp, KK);
-                XK = pK.info.expectedNextPcmPacketTimestamp + wK
+                const dw = await this.padWithSilence(sw, sw.info.expectedNextPcmPacketTimestamp, ww);
+                vw = sw.info.expectedNextPcmPacketTimestamp + dw
               }
             }
-            pK.info.expectedNextPcmPacketTimestamp = XK + VK
+            sw.info.expectedNextPcmPacketTimestamp = vw + Ow
           }
-          const QK = this.createSampleForTrack(pK, AK, XK, VK, wK.type);
-          await this.registerSample(pK, QK)
+          const Sw = this.createSampleForTrack(sw, ow, vw, Ow, dw.type);
+          await this.registerSample(sw, Sw)
         } finally {
-          pK()
+          sw()
         }
       }
-      async padWithSilence(KK, wK, iK) {
-        const pK = ji(iK, KK.timescale);
-        if (iK = pK / KK.timescale, pK > 0) {
+      async padWithSilence(ww, dw, xw) {
+        const sw = Yx(xw, ww.timescale);
+        if (xw = sw / ww.timescale, sw > 0) {
           const {
-            sampleSize: AK,
-            silentValue: XK
-          } = (0, aK.P)(KK.info.decoderConfig.codec), VK = pK * KK.info.numberOfChannels, rK = new Uint8Array(AK * VK).fill(XK), QK = this.createSampleForTrack(KK, new Uint8Array(rK.buffer), wK, iK, "key");
-          await this.registerSample(KK, QK)
+            sampleSize: ow,
+            silentValue: vw
+          } = (0, Kw.S)(ww.info.decoderConfig.codec), Ow = sw * ww.info.numberOfChannels, Ww = new Uint8Array(ow * Ow).fill(vw), Sw = this.createSampleForTrack(ww, new Uint8Array(Ww.buffer), dw, xw, "key");
+          await this.registerSample(ww, Sw)
         }
-        return iK
+        return xw
       }
-      async addSubtitleCue(KK, wK, iK) {
-        const pK = await this.mutex.acquire();
+      async addSubtitleCue(ww, dw, xw) {
+        const sw = await this.mutex.acquire();
         try {
-          const pK = this.getSubtitleTrackData(KK, iK);
-          this.validateTimestamp(pK.track, wK.timestamp, !0), "webvtt" === KK.source._codec && (pK.cueQueue.push(wK), await this.processWebVTTCues(pK, wK.timestamp))
+          const sw = this.getSubtitleTrackData(ww, xw);
+          this.validateTimestamp(sw.track, dw.timestamp, !0), "webvtt" === ww.source._codec && (sw.cueQueue.push(dw), await this.processWebVTTCues(sw, dw.timestamp))
         } finally {
-          pK()
+          sw()
         }
       }
-      async processWebVTTCues(KK, wK) {
-        for (; KK.cueQueue.length > 0;) {
-          KK.lastCueEndTimestamp ??= Math.min(0, KK.cueQueue[0].timestamp);
-          const iK = new Set([]);
-          for (const QK of KK.cueQueue)(0, VK.N)(QK.timestamp <= wK), (0, VK.N)(KK.lastCueEndTimestamp <= QK.timestamp + QK.duration), iK.add(Math.max(QK.timestamp, KK.lastCueEndTimestamp)), iK.add(QK.timestamp + QK.duration);
-          const pK = [...iK].sort(((KK, wK) => KK - wK)),
-            aK = pK[0],
-            AK = pK[1] ?? aK;
-          if (wK < AK) break;
-          if (KK.lastCueEndTimestamp < aK) {
+      async processWebVTTCues(ww, dw) {
+        for (; ww.cueQueue.length > 0;) {
+          ww.lastCueEndTimestamp ??= Math.min(0, ww.cueQueue[0].timestamp);
+          const xw = new Set([]);
+          for (const Sw of ww.cueQueue)(0, Ow.S)(Sw.timestamp <= dw), (0, Ow.S)(ww.lastCueEndTimestamp <= Sw.timestamp + Sw.duration), xw.add(Math.max(Sw.timestamp, ww.lastCueEndTimestamp)), xw.add(Sw.timestamp + Sw.duration);
+          const sw = [...xw].sort(((ww, dw) => ww - dw)),
+            Kw = sw[0],
+            ow = sw[1] ?? Kw;
+          if (dw < ow) break;
+          if (ww.lastCueEndTimestamp < Kw) {
             this.auxWriter.seek(0);
-            const wK = zw();
-            this.auxBoxWriter.writeBox(wK);
-            const iK = this.auxTarget._getSlice(0, this.auxWriter.getPos()),
-              pK = this.createSampleForTrack(KK, iK, KK.lastCueEndTimestamp, aK - KK.lastCueEndTimestamp, "key");
-            await this.registerSample(KK, pK), KK.lastCueEndTimestamp = aK
+            const dw = ed();
+            this.auxBoxWriter.writeBox(dw);
+            const xw = this.auxTarget._getSlice(0, this.auxWriter.getPos()),
+              sw = this.createSampleForTrack(ww, xw, ww.lastCueEndTimestamp, Kw - ww.lastCueEndTimestamp, "key");
+            await this.registerSample(ww, sw), ww.lastCueEndTimestamp = Kw
           }
           this.auxWriter.seek(0);
-          for (let wK = 0; wK < KK.cueQueue.length; wK++) {
-            const iK = KK.cueQueue[wK];
-            if (iK.timestamp >= AK) break;
-            cK.j.lastIndex = 0;
-            const pK = cK.j.test(iK.text),
-              XK = iK.timestamp + iK.duration;
-            let VK = KK.cueToSourceId.get(iK);
-            if (void 0 === VK && AK < XK && (VK = KK.nextSourceId++, KK.cueToSourceId.set(iK, VK)), iK.notes) {
-              const KK = mw(iK.notes);
-              this.auxBoxWriter.writeBox(KK)
+          for (let dw = 0; dw < ww.cueQueue.length; dw++) {
+            const xw = ww.cueQueue[dw];
+            if (xw.timestamp >= ow) break;
+            Mw.f.lastIndex = 0;
+            const sw = Mw.f.test(xw.text),
+              vw = xw.timestamp + xw.duration;
+            let Ow = ww.cueToSourceId.get(xw);
+            if (void 0 === Ow && ow < vw && (Ow = ww.nextSourceId++, ww.cueToSourceId.set(xw, Ow)), xw.notes) {
+              const ww = Fd(xw.notes);
+              this.auxBoxWriter.writeBox(ww)
             }
-            const rK = Sw(iK.text, pK ? aK : null, iK.identifier ?? null, iK.settings ?? null, VK ?? null);
-            this.auxBoxWriter.writeBox(rK), XK === AK && KK.cueQueue.splice(wK--, 1)
+            const Ww = Gd(xw.text, sw ? Kw : null, xw.identifier ?? null, xw.settings ?? null, Ow ?? null);
+            this.auxBoxWriter.writeBox(Ww), vw === ow && ww.cueQueue.splice(dw--, 1)
           }
-          const XK = this.auxTarget._getSlice(0, this.auxWriter.getPos()),
-            rK = this.createSampleForTrack(KK, XK, aK, AK - aK, "key");
-          await this.registerSample(KK, rK), KK.lastCueEndTimestamp = AK
+          const vw = this.auxTarget._getSlice(0, this.auxWriter.getPos()),
+            Ww = this.createSampleForTrack(ww, vw, Kw, ow - Kw, "key");
+          await this.registerSample(ww, Ww), ww.lastCueEndTimestamp = ow
         }
       }
-      createSampleForTrack(KK, wK, iK, pK, aK) {
+      createSampleForTrack(ww, dw, xw, sw, Kw) {
         return {
-          timestamp: iK,
-          decodeTimestamp: iK,
-          duration: pK,
-          data: wK,
-          size: wK.byteLength,
-          type: aK,
-          timescaleUnitsToNextSample: ji(pK, KK.timescale)
+          timestamp: xw,
+          decodeTimestamp: xw,
+          duration: sw,
+          data: dw,
+          size: dw.byteLength,
+          type: Kw,
+          timescaleUnitsToNextSample: Yx(sw, ww.timescale)
         }
       }
-      processTimestamps(KK, wK) {
-        if (0 === KK.timestampProcessingQueue.length) return;
-        if ("audio" === KK.type && KK.info.requiresPcmTransformation) {
-          (0, VK.N)(!this.isFragmented), KK.startTimestampOffset ??= KK.timestampProcessingQueue[0].timestamp;
-          let wK = 0;
-          for (let iK = 0; iK < KK.timestampProcessingQueue.length; iK++) {
-            const pK = KK.timestampProcessingQueue[iK];
-            wK += ji(pK.duration, KK.timescale)
+      processTimestamps(ww, dw) {
+        if (0 === ww.timestampProcessingQueue.length) return;
+        if ("audio" === ww.type && ww.info.requiresPcmTransformation) {
+          (0, Ow.S)(!this.isFragmented), ww.startTimestampOffset ??= ww.timestampProcessingQueue[0].timestamp;
+          let dw = 0;
+          for (let xw = 0; xw < ww.timestampProcessingQueue.length; xw++) {
+            const sw = ww.timestampProcessingQueue[xw];
+            dw += Yx(sw.duration, ww.timescale)
           }
-          if (0 === KK.timeToSampleTable.length) KK.timeToSampleTable.push({
-            sampleCount: wK,
+          if (0 === ww.timeToSampleTable.length) ww.timeToSampleTable.push({
+            sampleCount: dw,
             sampleDelta: 1
           });
           else {
-            (0, VK.oc)(KK.timeToSampleTable).sampleCount += wK
+            (0, Ow.pc)(ww.timeToSampleTable).sampleCount += dw
           }
-          return void(KK.timestampProcessingQueue.length = 0)
+          return void(ww.timestampProcessingQueue.length = 0)
         }
-        const iK = KK.timestampProcessingQueue.map((KK => KK.timestamp)).sort(((KK, wK) => KK - wK));
-        this.isFragmented ? KK.startTimestampOffset ??= Math.min(iK[0], 0) : KK.startTimestampOffset ??= iK[0];
-        for (let pK = 0; pK < KK.timestampProcessingQueue.length; pK++) {
-          const wK = KK.timestampProcessingQueue[pK];
-          wK.decodeTimestamp = iK[pK];
-          const aK = ji(wK.timestamp - wK.decodeTimestamp, KK.timescale),
-            AK = ji(wK.duration, KK.timescale);
-          if (null !== KK.lastTimescaleUnits) {
-            (0, VK.N)(KK.lastSample);
-            const iK = ji(wK.decodeTimestamp, KK.timescale, !1),
-              pK = Math.round(iK - KK.lastTimescaleUnits);
-            if ((0, VK.N)(pK >= 0), KK.lastTimescaleUnits += pK, KK.lastSample.timescaleUnitsToNextSample = pK, !this.isFragmented) {
-              let wK = (0, VK.oc)(KK.timeToSampleTable);
-              if ((0, VK.N)(wK), 1 === wK.sampleCount) {
-                wK.sampleDelta = pK;
-                const iK = KK.timeToSampleTable[KK.timeToSampleTable.length - 2];
-                iK && iK.sampleDelta === pK && (iK.sampleCount++, KK.timeToSampleTable.pop(), wK = iK)
-              } else wK.sampleDelta !== pK && (wK.sampleCount--, KK.timeToSampleTable.push(wK = {
+        const xw = ww.timestampProcessingQueue.map((ww => ww.timestamp)).sort(((ww, dw) => ww - dw));
+        this.isFragmented ? ww.startTimestampOffset ??= Math.min(xw[0], 0) : ww.startTimestampOffset ??= xw[0];
+        for (let sw = 0; sw < ww.timestampProcessingQueue.length; sw++) {
+          const dw = ww.timestampProcessingQueue[sw];
+          dw.decodeTimestamp = xw[sw];
+          const Kw = Yx(dw.timestamp - dw.decodeTimestamp, ww.timescale),
+            ow = Yx(dw.duration, ww.timescale);
+          if (null !== ww.lastTimescaleUnits) {
+            (0, Ow.S)(ww.lastSample);
+            const xw = Yx(dw.decodeTimestamp, ww.timescale, !1),
+              sw = Math.round(xw - ww.lastTimescaleUnits);
+            if ((0, Ow.S)(sw >= 0), ww.lastTimescaleUnits += sw, ww.lastSample.timescaleUnitsToNextSample = sw, !this.isFragmented) {
+              let dw = (0, Ow.pc)(ww.timeToSampleTable);
+              if ((0, Ow.S)(dw), 1 === dw.sampleCount) {
+                dw.sampleDelta = sw;
+                const xw = ww.timeToSampleTable[ww.timeToSampleTable.length - 2];
+                xw && xw.sampleDelta === sw && (xw.sampleCount++, ww.timeToSampleTable.pop(), dw = xw)
+              } else dw.sampleDelta !== sw && (dw.sampleCount--, ww.timeToSampleTable.push(dw = {
                 sampleCount: 1,
-                sampleDelta: pK
+                sampleDelta: sw
               }));
-              wK.sampleDelta === AK ? wK.sampleCount++ : KK.timeToSampleTable.push({
+              dw.sampleDelta === ow ? dw.sampleCount++ : ww.timeToSampleTable.push({
                 sampleCount: 1,
-                sampleDelta: AK
+                sampleDelta: ow
               });
-              const iK = (0, VK.oc)(KK.compositionTimeOffsetTable);
-              (0, VK.N)(iK), iK.sampleCompositionTimeOffset === aK ? iK.sampleCount++ : KK.compositionTimeOffsetTable.push({
+              const xw = (0, Ow.pc)(ww.compositionTimeOffsetTable);
+              (0, Ow.S)(xw), xw.sampleCompositionTimeOffset === Kw ? xw.sampleCount++ : ww.compositionTimeOffsetTable.push({
                 sampleCount: 1,
-                sampleCompositionTimeOffset: aK
+                sampleCompositionTimeOffset: Kw
               })
             }
-          } else KK.lastTimescaleUnits = ji(wK.decodeTimestamp, KK.timescale, !1), this.isFragmented || (KK.timeToSampleTable.push({
+          } else ww.lastTimescaleUnits = Yx(dw.decodeTimestamp, ww.timescale, !1), this.isFragmented || (ww.timeToSampleTable.push({
             sampleCount: 1,
-            sampleDelta: AK
-          }), KK.compositionTimeOffsetTable.push({
+            sampleDelta: ow
+          }), ww.compositionTimeOffsetTable.push({
             sampleCount: 1,
-            sampleCompositionTimeOffset: aK
+            sampleCompositionTimeOffset: Kw
           }));
-          KK.lastSample = wK
+          ww.lastSample = dw
         }
-        if (KK.timestampProcessingQueue.length = 0, (0, VK.N)(KK.lastSample), (0, VK.N)(null !== KK.lastTimescaleUnits), void 0 !== wK && 0 === KK.lastSample.timescaleUnitsToNextSample) {
-          (0, VK.N)("key" === wK.type);
-          const iK = ji(wK.timestamp, KK.timescale, !1),
-            pK = Math.round(iK - KK.lastTimescaleUnits);
-          KK.lastSample.timescaleUnitsToNextSample = pK
+        if (ww.timestampProcessingQueue.length = 0, (0, Ow.S)(ww.lastSample), (0, Ow.S)(null !== ww.lastTimescaleUnits), void 0 !== dw && 0 === ww.lastSample.timescaleUnitsToNextSample) {
+          (0, Ow.S)("key" === dw.type);
+          const xw = Yx(dw.timestamp, ww.timescale, !1),
+            sw = Math.round(xw - ww.lastTimescaleUnits);
+          ww.lastSample.timescaleUnitsToNextSample = sw
         }
       }
-      async registerSample(KK, wK) {
-        "key" === wK.type && this.processTimestamps(KK, wK), KK.timestampProcessingQueue.push(wK), this.isFragmented ? (KK.sampleQueue.push(wK), await this.interleaveSamples()) : "reserve" === this.fastStart ? await this.registerSampleFastStartReserve(KK, wK) : await this.addSampleToTrack(KK, wK)
+      async registerSample(ww, dw) {
+        "key" === dw.type && this.processTimestamps(ww, dw), ww.timestampProcessingQueue.push(dw), this.isFragmented ? (ww.sampleQueue.push(dw), await this.interleaveSamples()) : "reserve" === this.fastStart ? await this.registerSampleFastStartReserve(ww, dw) : await this.addSampleToTrack(ww, dw)
       }
-      async addSampleToTrack(KK, wK) {
-        if (!this.isFragmented && (KK.samples.push(wK), "reserve" === this.fastStart)) {
-          const wK = KK.track.metadata.maximumPacketCount;
-          if ((0, VK.N)(void 0 !== wK), KK.samples.length > wK) throw new Error(`Track #${KK.track.id} has already reached the maximum packet count (${wK}). Either add less packets or increase the maximum packet count.`)
+      async addSampleToTrack(ww, dw) {
+        if (!this.isFragmented && (ww.samples.push(dw), "reserve" === this.fastStart)) {
+          const dw = ww.track.metadata.maximumPacketCount;
+          if ((0, Ow.S)(void 0 !== dw), ww.samples.length > dw) throw new Error(`Track #${ww.track.id} has already reached the maximum packet count (${dw}). Either add less packets or increase the maximum packet count.`)
         }
-        let iK = !1;
-        if (KK.currentChunk) {
-          KK.currentChunk.startTimestamp = Math.min(KK.currentChunk.startTimestamp, wK.timestamp);
-          const pK = wK.timestamp - KK.currentChunk.startTimestamp;
+        let xw = !1;
+        if (ww.currentChunk) {
+          ww.currentChunk.startTimestamp = Math.min(ww.currentChunk.startTimestamp, dw.timestamp);
+          const sw = dw.timestamp - ww.currentChunk.startTimestamp;
           if (this.isFragmented) {
-            const aK = this.trackDatas.every((iK => {
-              if (KK === iK) return "key" === wK.type;
-              const pK = iK.sampleQueue[0];
-              return pK ? "key" === pK.type : iK.closed
+            const Kw = this.trackDatas.every((xw => {
+              if (ww === xw) return "key" === dw.type;
+              const sw = xw.sampleQueue[0];
+              return sw ? "key" === sw.type : xw.closed
             }));
-            pK >= this.minimumFragmentDuration && aK && wK.timestamp > this.maxWrittenTimestamp && (iK = !0, await this.finalizeFragment())
-          } else iK = pK >= .5
-        } else iK = !0;
-        iK && (KK.currentChunk && await this.finalizeCurrentChunk(KK), KK.currentChunk = {
-          startTimestamp: wK.timestamp,
+            sw >= this.minimumFragmentDuration && Kw && dw.timestamp > this.maxWrittenTimestamp && (xw = !0, await this.finalizeFragment())
+          } else xw = sw >= .5
+        } else xw = !0;
+        xw && (ww.currentChunk && await this.finalizeCurrentChunk(ww), ww.currentChunk = {
+          startTimestamp: dw.timestamp,
           samples: [],
           offset: null,
           moofOffset: null,
           trafIndex: null
-        }), (0, VK.N)(KK.currentChunk), KK.currentChunk.samples.push(wK), this.isFragmented && (this.maxWrittenTimestamp = Math.max(this.maxWrittenTimestamp, wK.timestamp), this.maxWrittenEndTimestamp = Math.max(this.maxWrittenEndTimestamp, wK.timestamp + wK.duration), this.minWrittenTimestamp = Math.min(this.minWrittenTimestamp, wK.timestamp))
+        }), (0, Ow.S)(ww.currentChunk), ww.currentChunk.samples.push(dw), this.isFragmented && (this.maxWrittenTimestamp = Math.max(this.maxWrittenTimestamp, dw.timestamp), this.maxWrittenEndTimestamp = Math.max(this.maxWrittenEndTimestamp, dw.timestamp + dw.duration), this.minWrittenTimestamp = Math.min(this.minWrittenTimestamp, dw.timestamp))
       }
-      async finalizeCurrentChunk(KK) {
-        if ((0, VK.N)(!this.isFragmented), (0, VK.N)(this.writer), !KK.currentChunk) return;
-        KK.finalizedChunks.push(KK.currentChunk), this.finalizedChunks.push(KK.currentChunk);
-        let wK = KK.currentChunk.samples.length;
-        if ("audio" === KK.type && KK.info.requiresPcmTransformation && (wK = KK.currentChunk.samples.reduce(((wK, iK) => wK + ji(iK.duration, KK.timescale)), 0)), 0 !== KK.compactlyCodedChunkTable.length && (0, VK.oc)(KK.compactlyCodedChunkTable).samplesPerChunk === wK || KK.compactlyCodedChunkTable.push({
-            firstChunk: KK.finalizedChunks.length,
-            samplesPerChunk: wK
+      async finalizeCurrentChunk(ww) {
+        if ((0, Ow.S)(!this.isFragmented), (0, Ow.S)(this.writer), !ww.currentChunk) return;
+        ww.finalizedChunks.push(ww.currentChunk), this.finalizedChunks.push(ww.currentChunk);
+        let dw = ww.currentChunk.samples.length;
+        if ("audio" === ww.type && ww.info.requiresPcmTransformation && (dw = ww.currentChunk.samples.reduce(((dw, xw) => dw + Yx(xw.duration, ww.timescale)), 0)), 0 !== ww.compactlyCodedChunkTable.length && (0, Ow.pc)(ww.compactlyCodedChunkTable).samplesPerChunk === dw || ww.compactlyCodedChunkTable.push({
+            firstChunk: ww.finalizedChunks.length,
+            samplesPerChunk: dw
           }), "in-memory" !== this.fastStart) {
-          KK.currentChunk.offset = this.writer.getPos();
-          for (const wK of KK.currentChunk.samples)(0, VK.N)(wK.data), this.writer.write(wK.data), wK.data = null;
+          ww.currentChunk.offset = this.writer.getPos();
+          for (const dw of ww.currentChunk.samples)(0, Ow.S)(dw.data), this.writer.write(dw.data), dw.data = null;
           await this.writer.flush()
-        } else KK.currentChunk.offset = 0
+        } else ww.currentChunk.offset = 0
       }
       async interleaveSamples() {
-        let KK = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        if ((0, VK.N)(this.isFragmented), KK || this.allTracksAreKnown()) KK: for (;;) {
-          let wK = null,
-            iK = 1 / 0;
-          for (const aK of this.trackDatas) {
-            if (!KK && 0 === aK.sampleQueue.length && !aK.closed) break KK;
-            aK.sampleQueue.length > 0 && aK.sampleQueue[0].timestamp < iK && (wK = aK, iK = aK.sampleQueue[0].timestamp)
+        let ww = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        if ((0, Ow.S)(this.isFragmented), ww || this.allTracksAreKnown()) ww: for (;;) {
+          let dw = null,
+            xw = 1 / 0;
+          for (const Kw of this.trackDatas) {
+            if (!ww && 0 === Kw.sampleQueue.length && !Kw.closed) break ww;
+            Kw.sampleQueue.length > 0 && Kw.sampleQueue[0].timestamp < xw && (dw = Kw, xw = Kw.sampleQueue[0].timestamp)
           }
-          if (!wK) break;
-          const pK = wK.sampleQueue.shift();
-          await this.addSampleToTrack(wK, pK)
+          if (!dw) break;
+          const sw = dw.sampleQueue.shift();
+          await this.addSampleToTrack(dw, sw)
         }
       }
       async finalizeFragment() {
-        let KK = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : !this.isCmaf;
-        if ((0, VK.N)(this.isFragmented), !this.wroteFragmentedHeader) {
+        let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : !this.isCmaf;
+        if ((0, Ow.S)(this.isFragmented), !this.wroteFragmentedHeader) {
           this.wroteFragmentedHeader = !0;
-          const KK = this.initBoxWriter ?? this.boxWriter;
-          (0, VK.N)(KK), this.formatOptions.onMoov && KK.writer.startTrackingWrites(), this.ensureOneEnabledTrack();
-          const wK = yK(this);
-          if (KK.writeBox(wK), this.formatOptions.onMoov) {
+          const ww = this.initBoxWriter ?? this.boxWriter;
+          (0, Ow.S)(ww), this.formatOptions.onMoov && ww.writer.startTrackingWrites(), this.ensureOneEnabledTrack();
+          const dw = Rw(this);
+          if (ww.writeBox(dw), this.formatOptions.onMoov) {
             const {
-              data: wK,
-              start: iK
-            } = KK.writer.stopTrackingWrites();
-            this.formatOptions.onMoov(wK, iK)
+              data: dw,
+              start: xw
+            } = ww.writer.stopTrackingWrites();
+            this.formatOptions.onMoov(dw, xw)
           }
           if (this.isCmaf) {
-            (0, VK.N)(this.initWriter), await this.initWriter.flush(), await this.initWriter.finalize(), this.writer = await this.output._getRootWriter(!0), this.boxWriter = new uK(this.writer);
-            const KK = this.boxWriter.measureBox(FK()),
-              wK = this.boxWriter.measureBox(ZK(this, 0));
-            this.segmentHeaderSize = KK + wK, this.writer.seek(this.segmentHeaderSize)
+            (0, Ow.S)(this.initWriter), await this.initWriter.flush(), await this.initWriter.finalize(), this.writer = await this.output._getRootWriter(!0), this.boxWriter = new Vw(this.writer);
+            const ww = this.boxWriter.measureBox(lw()),
+              dw = this.boxWriter.measureBox(kw(this, 0));
+            this.segmentHeaderSize = ww + dw, this.writer.seek(this.segmentHeaderSize)
           }
-        }(0, VK.N)(this.writer), (0, VK.N)(this.boxWriter);
-        const wK = this.trackDatas.filter((KK => KK.currentChunk));
-        if (0 === wK.length) return void(KK && await this.writer.flush());
-        const iK = this.nextFragmentNumber++,
-          pK = Ow(iK, wK),
-          aK = this.writer.getPos(),
-          AK = aK + this.boxWriter.measureBox(pK);
-        let XK = AK + 8,
-          rK = 1 / 0;
-        for (let sK = 0; sK < wK.length; sK++) {
-          const KK = wK[sK];
-          (0, VK.N)(KK.currentChunk), (0, VK.N)(null !== KK.startTimestampOffset), KK.currentChunk.offset = XK, KK.currentChunk.moofOffset = aK, KK.currentChunk.trafIndex = sK, KK.currentChunk.startTimestamp -= KK.startTimestampOffset;
-          for (const wK of KK.currentChunk.samples) XK += wK.size, wK.timestamp -= KK.startTimestampOffset, wK.decodeTimestamp -= KK.startTimestampOffset;
-          rK = Math.min(rK, KK.currentChunk.startTimestamp)
+        }(0, Ow.S)(this.writer), (0, Ow.S)(this.boxWriter);
+        const dw = this.trackDatas.filter((ww => ww.currentChunk));
+        if (0 === dw.length) return void(ww && await this.writer.flush());
+        const xw = this.nextFragmentNumber++,
+          sw = hd(xw, dw),
+          Kw = this.writer.getPos(),
+          ow = Kw + this.boxWriter.measureBox(sw);
+        let vw = ow + 8,
+          Ww = 1 / 0;
+        for (let mw = 0; mw < dw.length; mw++) {
+          const ww = dw[mw];
+          (0, Ow.S)(ww.currentChunk), (0, Ow.S)(null !== ww.startTimestampOffset), ww.currentChunk.offset = vw, ww.currentChunk.moofOffset = Kw, ww.currentChunk.trafIndex = mw, ww.currentChunk.startTimestamp -= ww.startTimestampOffset;
+          for (const dw of ww.currentChunk.samples) vw += dw.size, dw.timestamp -= ww.startTimestampOffset, dw.decodeTimestamp -= ww.startTimestampOffset;
+          Ww = Math.min(Ww, ww.currentChunk.startTimestamp)
         }
-        const QK = XK - AK,
-          WK = QK >= 2 ** 32;
-        if (WK)
-          for (const VK of wK) VK.currentChunk.offset += 8;
+        const Sw = vw - ow,
+          Cw = Sw >= 2 ** 32;
+        if (Cw)
+          for (const Ow of dw) Ow.currentChunk.offset += 8;
         this.formatOptions.onMoof && this.writer.startTrackingWrites();
-        const UK = Ow(iK, wK);
-        if (this.boxWriter.writeBox(UK), this.formatOptions.onMoof) {
+        const Hw = hd(xw, dw);
+        if (this.boxWriter.writeBox(Hw), this.formatOptions.onMoof) {
           const {
-            data: KK,
-            start: wK
+            data: ww,
+            start: dw
           } = this.writer.stopTrackingWrites();
-          this.formatOptions.onMoof(KK, wK, rK)
-        }(0, VK.N)(this.writer.getPos() === AK), this.formatOptions.onMdat && this.writer.startTrackingWrites();
-        const vK = xK(WK);
-        vK.size = QK, this.boxWriter.writeBox(vK), this.writer.seek(AK + (WK ? 16 : 8));
-        for (const VK of wK)
-          for (const KK of VK.currentChunk.samples) this.writer.write(KK.data), KK.data = null;
+          this.formatOptions.onMoof(ww, dw, Ww)
+        }(0, Ow.S)(this.writer.getPos() === ow), this.formatOptions.onMdat && this.writer.startTrackingWrites();
+        const bw = Qw(Cw);
+        bw.size = Sw, this.boxWriter.writeBox(bw), this.writer.seek(ow + (Cw ? 16 : 8));
+        for (const Ow of dw)
+          for (const ww of Ow.currentChunk.samples) this.writer.write(ww.data), ww.data = null;
         if (this.formatOptions.onMdat) {
           const {
-            data: KK,
-            start: wK
+            data: ww,
+            start: dw
           } = this.writer.stopTrackingWrites();
-          this.formatOptions.onMdat(KK, wK)
+          this.formatOptions.onMdat(ww, dw)
         }
-        for (const VK of wK) VK.finalizedChunks.push(VK.currentChunk), this.finalizedChunks.push(VK.currentChunk), VK.currentChunk = null;
-        KK && await this.writer.flush()
+        for (const Ow of dw) Ow.finalizedChunks.push(Ow.currentChunk), this.finalizedChunks.push(Ow.currentChunk), Ow.currentChunk = null;
+        ww && await this.writer.flush()
       }
-      async registerSampleFastStartReserve(KK, wK) {
-        this.allTracksAreKnown() ? (this.mdat || await this.createFastStartReserveMdat(), await this.addSampleToTrack(KK, wK)) : KK.sampleQueue.push(wK)
+      async registerSampleFastStartReserve(ww, dw) {
+        this.allTracksAreKnown() ? (this.mdat || await this.createFastStartReserveMdat(), await this.addSampleToTrack(ww, dw)) : ww.sampleQueue.push(dw)
       }
       async createFastStartReserveMdat() {
-        (0, VK.N)(this.writer), (0, VK.N)(this.boxWriter), this.ensureOneEnabledTrack();
-        const KK = yK(this),
-          wK = this.boxWriter.measureBox(KK) + this.computeSampleTableSizeUpperBound() + 4096;
-        (0, VK.N)(null !== this.ftypSize), this.writer.seek(this.ftypSize + wK), this.formatOptions.onMdat && this.writer.startTrackingWrites(), this.mdat = xK(!0), this.boxWriter.writeBox(this.mdat);
-        for (const iK of this.trackDatas) {
-          for (const KK of iK.sampleQueue) await this.addSampleToTrack(iK, KK);
-          iK.sampleQueue.length = 0
+        (0, Ow.S)(this.writer), (0, Ow.S)(this.boxWriter), this.ensureOneEnabledTrack();
+        const ww = Rw(this),
+          dw = this.boxWriter.measureBox(ww) + this.computeSampleTableSizeUpperBound() + 4096;
+        (0, Ow.S)(null !== this.ftypSize), this.writer.seek(this.ftypSize + dw), this.formatOptions.onMdat && this.writer.startTrackingWrites(), this.mdat = Qw(!0), this.boxWriter.writeBox(this.mdat);
+        for (const xw of this.trackDatas) {
+          for (const ww of xw.sampleQueue) await this.addSampleToTrack(xw, ww);
+          xw.sampleQueue.length = 0
         }
       }
       computeSampleTableSizeUpperBound() {
-        (0, VK.N)("reserve" === this.fastStart);
-        let KK = 0;
-        for (const wK of this.trackDatas) {
-          const iK = wK.track.metadata.maximumPacketCount;
-          (0, VK.N)(void 0 !== iK), KK += 8 * Math.ceil(2 / 3 * iK), KK += 4 * iK, KK += 8 * Math.ceil(2 / 3 * iK), KK += 12 * Math.ceil(2 / 3 * iK), KK += 4 * iK, KK += 8 * iK
+        (0, Ow.S)("reserve" === this.fastStart);
+        let ww = 0;
+        for (const dw of this.trackDatas) {
+          const xw = dw.track.metadata.maximumPacketCount;
+          (0, Ow.S)(void 0 !== xw), ww += 8 * Math.ceil(2 / 3 * xw), ww += 4 * xw, ww += 8 * Math.ceil(2 / 3 * xw), ww += 12 * Math.ceil(2 / 3 * xw), ww += 4 * xw, ww += 8 * xw
         }
-        return KK
+        return ww
       }
-      async onTrackClose(KK) {
-        const wK = await this.mutex.acquire(),
-          iK = this.trackDatas.find((wK => wK.track === KK));
-        iK && (iK.closed = !0, "subtitle" === iK.type && "webvtt" === KK.source._codec && await this.processWebVTTCues(iK, 1 / 0), this.processTimestamps(iK)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), this.isFragmented && await this.interleaveSamples(), wK()
+      async onTrackClose(ww) {
+        const dw = await this.mutex.acquire(),
+          xw = this.trackDatas.find((dw => dw.track === ww));
+        xw && (xw.closed = !0, "subtitle" === xw.type && "webvtt" === ww.source._codec && await this.processWebVTTCues(xw, 1 / 0), this.processTimestamps(xw)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), this.isFragmented && await this.interleaveSamples(), dw()
       }
       ensureOneEnabledTrack() {
-        for (const KK of ["video", "audio", "subtitle"]) {
-          const wK = this.trackDatas.filter((wK => wK.type === KK));
-          if (0 === wK.length) continue;
-          if (!wK.some((KK => !1 !== KK.track.metadata.disposition?.default))) {
-            const KK = wK[0];
-            KK.track.metadata.disposition = {
-              ...KK.track.metadata.disposition,
+        for (const ww of ["video", "audio", "subtitle"]) {
+          const dw = this.trackDatas.filter((dw => dw.type === ww));
+          if (0 === dw.length) continue;
+          if (!dw.some((ww => !1 !== ww.track.metadata.disposition?.default))) {
+            const ww = dw[0];
+            ww.track.metadata.disposition = {
+              ...ww.track.metadata.disposition,
               default: !0
             }
           }
         }
       }
       async forceFragmentFinalization() {
-        (0, VK.N)(this.isFragmented);
-        const KK = await this.mutex.acquire();
+        (0, Ow.S)(this.isFragmented);
+        const ww = await this.mutex.acquire();
         try {
-          for (const KK of this.trackDatas) "subtitle" === KK.type && "webvtt" === KK.track.source._codec && await this.processWebVTTCues(KK, 1 / 0), this.processTimestamps(KK);
+          for (const ww of this.trackDatas) "subtitle" === ww.type && "webvtt" === ww.track.source._codec && await this.processWebVTTCues(ww, 1 / 0), this.processTimestamps(ww);
           await this.interleaveSamples(!0), await this.finalizeFragment()
         } finally {
-          KK()
+          ww()
         }
       }
       async finalize() {
-        const KK = await this.mutex.acquire();
+        const ww = await this.mutex.acquire();
         this.allTracksKnown.resolve(), this.ensureOneEnabledTrack(), this.mdat || "reserve" !== this.fastStart || await this.createFastStartReserveMdat();
-        for (const iK of this.trackDatas) iK.closed = !0, "subtitle" === iK.type && "webvtt" === iK.track.source._codec && await this.processWebVTTCues(iK, 1 / 0), this.processTimestamps(iK);
+        for (const xw of this.trackDatas) xw.closed = !0, "subtitle" === xw.type && "webvtt" === xw.track.source._codec && await this.processWebVTTCues(xw, 1 / 0), this.processTimestamps(xw);
         if (this.isFragmented) await this.interleaveSamples(!0), await this.finalizeFragment(!1);
         else
-          for (const iK of this.trackDatas) {
-            await this.finalizeCurrentChunk(iK);
-            const KK = ti(iK);
-            if (KK > 0) {
-              let wK = 0;
-              for (const KK of iK.samples) wK += KK.size;
-              iK.avgBitrate = Math.round(8 * wK / KK)
-            } else iK.avgBitrate = 0;
-            let wK = 0,
-              pK = 0,
-              aK = 0;
-            for (let AK = 0; AK < iK.samples.length; AK++) {
-              const KK = iK.samples[AK];
-              for (pK += KK.size; KK.decodeTimestamp - iK.samples[wK].decodeTimestamp >= 1;) pK -= iK.samples[wK].size, wK++;
-              aK = Math.max(aK, pK)
+          for (const xw of this.trackDatas) {
+            await this.finalizeCurrentChunk(xw);
+            const ww = tx(xw);
+            if (ww > 0) {
+              let dw = 0;
+              for (const ww of xw.samples) dw += ww.size;
+              xw.avgBitrate = Math.round(8 * dw / ww)
+            } else xw.avgBitrate = 0;
+            let dw = 0,
+              sw = 0,
+              Kw = 0;
+            for (let ow = 0; ow < xw.samples.length; ow++) {
+              const ww = xw.samples[ow];
+              for (sw += ww.size; ww.decodeTimestamp - xw.samples[dw].decodeTimestamp >= 1;) sw -= xw.samples[dw].size, dw++;
+              Kw = Math.max(Kw, sw)
             }
-            if (iK.maxBitrate = 8 * aK, null !== iK.startTimestampOffset)
-              for (let AK = 0; AK < iK.samples.length; AK++) {
-                const KK = iK.samples[AK];
-                KK.timestamp -= iK.startTimestampOffset, KK.decodeTimestamp -= iK.startTimestampOffset
+            if (xw.maxBitrate = 8 * Kw, null !== xw.startTimestampOffset)
+              for (let ow = 0; ow < xw.samples.length; ow++) {
+                const ww = xw.samples[ow];
+                ww.timestamp -= xw.startTimestampOffset, ww.decodeTimestamp -= xw.startTimestampOffset
               }
           }
-        if ((0, VK.N)(this.writer), (0, VK.N)(this.boxWriter), "in-memory" === this.fastStart) {
-          let KK;
-          this.mdat = xK(!1);
-          for (let iK = 0; iK < 2; iK++) {
-            const wK = yK(this),
-              iK = this.boxWriter.measureBox(wK);
-            KK = this.boxWriter.measureBox(this.mdat);
-            let pK = this.writer.getPos() + iK + KK;
-            for (const aK of this.finalizedChunks) {
-              aK.offset = pK;
+        if ((0, Ow.S)(this.writer), (0, Ow.S)(this.boxWriter), "in-memory" === this.fastStart) {
+          let ww;
+          this.mdat = Qw(!1);
+          for (let xw = 0; xw < 2; xw++) {
+            const dw = Rw(this),
+              xw = this.boxWriter.measureBox(dw);
+            ww = this.boxWriter.measureBox(this.mdat);
+            let sw = this.writer.getPos() + xw + ww;
+            for (const Kw of this.finalizedChunks) {
+              Kw.offset = sw;
               for (const {
-                  data: wK
+                  data: dw
                 }
-                of aK.samples)(0, VK.N)(wK), pK += wK.byteLength, KK += wK.byteLength
+                of Kw.samples)(0, Ow.S)(dw), sw += dw.byteLength, ww += dw.byteLength
             }
-            if (pK < 2 ** 32) break;
-            KK >= 2 ** 32 && (this.mdat.largeSize = !0)
+            if (sw < 2 ** 32) break;
+            ww >= 2 ** 32 && (this.mdat.largeSize = !0)
           }
           this.formatOptions.onMoov && this.writer.startTrackingWrites();
-          const wK = yK(this);
-          if (this.boxWriter.writeBox(wK), this.formatOptions.onMoov) {
+          const dw = Rw(this);
+          if (this.boxWriter.writeBox(dw), this.formatOptions.onMoov) {
             const {
-              data: KK,
-              start: wK
+              data: ww,
+              start: dw
             } = this.writer.stopTrackingWrites();
-            this.formatOptions.onMoov(KK, wK)
+            this.formatOptions.onMoov(ww, dw)
           }
-          this.formatOptions.onMdat && this.writer.startTrackingWrites(), this.mdat.size = KK, this.boxWriter.writeBox(this.mdat);
-          for (const iK of this.finalizedChunks)
-            for (const KK of iK.samples)(0, VK.N)(KK.data), this.writer.write(KK.data), KK.data = null;
+          this.formatOptions.onMdat && this.writer.startTrackingWrites(), this.mdat.size = ww, this.boxWriter.writeBox(this.mdat);
+          for (const xw of this.finalizedChunks)
+            for (const ww of xw.samples)(0, Ow.S)(ww.data), this.writer.write(ww.data), ww.data = null;
           if (this.formatOptions.onMdat) {
             const {
-              data: KK,
-              start: wK
+              data: ww,
+              start: dw
             } = this.writer.stopTrackingWrites();
-            this.formatOptions.onMdat(KK, wK)
+            this.formatOptions.onMdat(ww, dw)
           }
         } else if (this.isFragmented)
           if (this.isCmaf) {
-            const KK = null !== this.segmentHeaderSize ? this.writer.getPos() - this.segmentHeaderSize : 0;
-            this.writer.seek(0), this.boxWriter.writeBox(FK()), this.boxWriter.writeBox(ZK(this, KK))
+            const ww = null !== this.segmentHeaderSize ? this.writer.getPos() - this.segmentHeaderSize : 0;
+            this.writer.seek(0), this.boxWriter.writeBox(lw()), this.boxWriter.writeBox(kw(this, ww))
           } else {
-            const KK = this.writer.getPos(),
-              iK = (wK = this.trackDatas, eK("mfra", void 0, [...wK.map(xw), yw()]));
-            this.boxWriter.writeBox(iK);
-            const pK = this.writer.getPos() - KK;
-            this.writer.seek(this.writer.getPos() - 4), this.boxWriter.writeU32(pK)
+            const ww = this.writer.getPos(),
+              xw = (dw = this.trackDatas, uw("mfra", void 0, [...dw.map(Rd), zd()]));
+            this.boxWriter.writeBox(xw);
+            const sw = this.writer.getPos() - ww;
+            this.writer.seek(this.writer.getPos() - 4), this.boxWriter.writeU32(sw)
           }
         else {
-          (0, VK.N)(this.mdat);
-          const KK = this.boxWriter.offsets.get(this.mdat);
-          (0, VK.N)(void 0 !== KK);
-          const wK = this.writer.getPos() - KK;
-          if (this.mdat.size = wK, this.mdat.largeSize = wK >= 2 ** 32, this.boxWriter.patchBox(this.mdat), this.formatOptions.onMdat) {
+          (0, Ow.S)(this.mdat);
+          const ww = this.boxWriter.offsets.get(this.mdat);
+          (0, Ow.S)(void 0 !== ww);
+          const dw = this.writer.getPos() - ww;
+          if (this.mdat.size = dw, this.mdat.largeSize = dw >= 2 ** 32, this.boxWriter.patchBox(this.mdat), this.formatOptions.onMdat) {
             const {
-              data: KK,
-              start: wK
+              data: ww,
+              start: dw
             } = this.writer.stopTrackingWrites();
-            this.formatOptions.onMdat(KK, wK)
+            this.formatOptions.onMdat(ww, dw)
           }
-          const iK = yK(this);
+          const xw = Rw(this);
           if ("reserve" === this.fastStart) {
-            (0, VK.N)(null !== this.ftypSize), this.writer.seek(this.ftypSize), this.formatOptions.onMoov && this.writer.startTrackingWrites(), this.boxWriter.writeBox(iK);
-            const KK = this.boxWriter.offsets.get(this.mdat) - this.writer.getPos();
+            (0, Ow.S)(null !== this.ftypSize), this.writer.seek(this.ftypSize), this.formatOptions.onMoov && this.writer.startTrackingWrites(), this.boxWriter.writeBox(xw);
+            const ww = this.boxWriter.offsets.get(this.mdat) - this.writer.getPos();
             this.boxWriter.writeBox({
               type: "free",
-              size: KK
+              size: ww
             })
-          } else this.formatOptions.onMoov && this.writer.startTrackingWrites(), this.boxWriter.writeBox(iK);
+          } else this.formatOptions.onMoov && this.writer.startTrackingWrites(), this.boxWriter.writeBox(xw);
           if (this.formatOptions.onMoov) {
             const {
-              data: KK,
-              start: wK
+              data: ww,
+              start: dw
             } = this.writer.stopTrackingWrites();
-            this.formatOptions.onMoov(KK, wK)
+            this.formatOptions.onMoov(ww, dw)
           }
         }
-        var wK;
-        KK()
+        var dw;
+        ww()
       }
     }
-    class ci {
-      constructor(KK) {
-        this.value = KK
+    class Mx {
+      constructor(ww) {
+        this.value = ww
       }
     }
-    class Pi {
-      constructor(KK) {
-        this.value = KK
+    class nx {
+      constructor(ww) {
+        this.value = ww
       }
     }
-    class ui {
-      constructor(KK) {
-        this.value = KK
+    class Vx {
+      constructor(ww) {
+        this.value = ww
       }
     }
-    class Yi {
-      constructor(KK) {
-        this.value = KK
+    class Ix {
+      constructor(ww) {
+        this.value = ww
       }
     }
-    var qi;
-    ! function(KK) {
-      KK[KK.EBML = 440786851] = "EBML", KK[KK.EBMLVersion = 17030] = "EBMLVersion", KK[KK.EBMLReadVersion = 17143] = "EBMLReadVersion", KK[KK.EBMLMaxIDLength = 17138] = "EBMLMaxIDLength", KK[KK.EBMLMaxSizeLength = 17139] = "EBMLMaxSizeLength", KK[KK.DocType = 17026] = "DocType", KK[KK.DocTypeVersion = 17031] = "DocTypeVersion", KK[KK.DocTypeReadVersion = 17029] = "DocTypeReadVersion", KK[KK.Void = 236] = "Void", KK[KK.Segment = 408125543] = "Segment", KK[KK.SeekHead = 290298740] = "SeekHead", KK[KK.Seek = 19899] = "Seek", KK[KK.SeekID = 21419] = "SeekID", KK[KK.SeekPosition = 21420] = "SeekPosition", KK[KK.Duration = 17545] = "Duration", KK[KK.Info = 357149030] = "Info", KK[KK.TimestampScale = 2807729] = "TimestampScale", KK[KK.MuxingApp = 19840] = "MuxingApp", KK[KK.WritingApp = 22337] = "WritingApp", KK[KK.Tracks = 374648427] = "Tracks", KK[KK.TrackEntry = 174] = "TrackEntry", KK[KK.TrackNumber = 215] = "TrackNumber", KK[KK.TrackUID = 29637] = "TrackUID", KK[KK.TrackType = 131] = "TrackType", KK[KK.FlagEnabled = 185] = "FlagEnabled", KK[KK.FlagDefault = 136] = "FlagDefault", KK[KK.FlagForced = 21930] = "FlagForced", KK[KK.FlagOriginal = 21934] = "FlagOriginal", KK[KK.FlagHearingImpaired = 21931] = "FlagHearingImpaired", KK[KK.FlagVisualImpaired = 21932] = "FlagVisualImpaired", KK[KK.FlagCommentary = 21935] = "FlagCommentary", KK[KK.FlagLacing = 156] = "FlagLacing", KK[KK.Name = 21358] = "Name", KK[KK.Language = 2274716] = "Language", KK[KK.LanguageBCP47 = 2274717] = "LanguageBCP47", KK[KK.CodecID = 134] = "CodecID", KK[KK.CodecPrivate = 25506] = "CodecPrivate", KK[KK.CodecDelay = 22186] = "CodecDelay", KK[KK.SeekPreRoll = 22203] = "SeekPreRoll", KK[KK.DefaultDuration = 2352003] = "DefaultDuration", KK[KK.Video = 224] = "Video", KK[KK.PixelWidth = 176] = "PixelWidth", KK[KK.PixelHeight = 186] = "PixelHeight", KK[KK.DisplayWidth = 21680] = "DisplayWidth", KK[KK.DisplayHeight = 21690] = "DisplayHeight", KK[KK.DisplayUnit = 21682] = "DisplayUnit", KK[KK.AlphaMode = 21440] = "AlphaMode", KK[KK.Audio = 225] = "Audio", KK[KK.SamplingFrequency = 181] = "SamplingFrequency", KK[KK.Channels = 159] = "Channels", KK[KK.BitDepth = 25188] = "BitDepth", KK[KK.SimpleBlock = 163] = "SimpleBlock", KK[KK.BlockGroup = 160] = "BlockGroup", KK[KK.Block = 161] = "Block", KK[KK.BlockAdditions = 30113] = "BlockAdditions", KK[KK.BlockMore = 166] = "BlockMore", KK[KK.BlockAdditional = 165] = "BlockAdditional", KK[KK.BlockAddID = 238] = "BlockAddID", KK[KK.BlockDuration = 155] = "BlockDuration", KK[KK.ReferenceBlock = 251] = "ReferenceBlock", KK[KK.Cluster = 524531317] = "Cluster", KK[KK.Timestamp = 231] = "Timestamp", KK[KK.Cues = 475249515] = "Cues", KK[KK.CuePoint = 187] = "CuePoint", KK[KK.CueTime = 179] = "CueTime", KK[KK.CueTrackPositions = 183] = "CueTrackPositions", KK[KK.CueTrack = 247] = "CueTrack", KK[KK.CueClusterPosition = 241] = "CueClusterPosition", KK[KK.Colour = 21936] = "Colour", KK[KK.MatrixCoefficients = 21937] = "MatrixCoefficients", KK[KK.TransferCharacteristics = 21946] = "TransferCharacteristics", KK[KK.Primaries = 21947] = "Primaries", KK[KK.Range = 21945] = "Range", KK[KK.Projection = 30320] = "Projection", KK[KK.ProjectionType = 30321] = "ProjectionType", KK[KK.ProjectionPoseYaw = 30323] = "ProjectionPoseYaw", KK[KK.ProjectionPosePitch = 30324] = "ProjectionPosePitch", KK[KK.ProjectionPoseRoll = 30325] = "ProjectionPoseRoll", KK[KK.Attachments = 423732329] = "Attachments", KK[KK.AttachedFile = 24999] = "AttachedFile", KK[KK.FileDescription = 18046] = "FileDescription", KK[KK.FileName = 18030] = "FileName", KK[KK.FileMediaType = 18016] = "FileMediaType", KK[KK.FileData = 18012] = "FileData", KK[KK.FileUID = 18094] = "FileUID", KK[KK.Chapters = 272869232] = "Chapters", KK[KK.Tags = 307544935] = "Tags", KK[KK.Tag = 29555] = "Tag", KK[KK.Targets = 25536] = "Targets", KK[KK.TargetTypeValue = 26826] = "TargetTypeValue", KK[KK.TargetType = 25546] = "TargetType", KK[KK.TagTrackUID = 25541] = "TagTrackUID", KK[KK.TagEditionUID = 25545] = "TagEditionUID", KK[KK.TagChapterUID = 25540] = "TagChapterUID", KK[KK.TagAttachmentUID = 25542] = "TagAttachmentUID", KK[KK.SimpleTag = 26568] = "SimpleTag", KK[KK.TagName = 17827] = "TagName", KK[KK.TagLanguage = 17530] = "TagLanguage", KK[KK.TagString = 17543] = "TagString", KK[KK.TagBinary = 17541] = "TagBinary", KK[KK.ContentEncodings = 28032] = "ContentEncodings", KK[KK.ContentEncoding = 25152] = "ContentEncoding", KK[KK.ContentEncodingOrder = 20529] = "ContentEncodingOrder", KK[KK.ContentEncodingScope = 20530] = "ContentEncodingScope", KK[KK.ContentCompression = 20532] = "ContentCompression", KK[KK.ContentCompAlgo = 16980] = "ContentCompAlgo", KK[KK.ContentCompSettings = 16981] = "ContentCompSettings", KK[KK.ContentEncryption = 20533] = "ContentEncryption"
-    }(qi || (qi = {}));
-    qi.EBML, qi.Segment, qi.SeekHead, qi.Info, qi.Cluster, qi.Tracks, qi.Cues, qi.Attachments, qi.Chapters, qi.Tags;
-    const gi = KK => KK < 256 ? 1 : KK < 65536 ? 2 : KK < 1 << 24 ? 3 : KK < 2 ** 32 ? 4 : KK < 2 ** 40 ? 5 : 6,
-      Ii = KK => KK < 256n ? 1 : KK < 65536n ? 2 : KK < 1n << 24n ? 3 : KK < 1n << 32n ? 4 : KK < 1n << 40n ? 5 : KK < 1n << 48n ? 6 : KK < 1n << 56n ? 7 : 8,
-      Li = KK => KK >= -64 && KK < 64 ? 1 : KK >= -8192 && KK < 8192 ? 2 : KK >= -1048576 && KK < 1 << 20 ? 3 : KK >= -(1 << 27) && KK < 1 << 27 ? 4 : KK >= -(2 ** 34) && KK < 2 ** 34 ? 5 : 6;
-    class Hi {
-      constructor(KK) {
-        this.writer = KK, this.helper = new Uint8Array(8), this.helperView = new DataView(this.helper.buffer), this.offsets = new WeakMap, this.dataOffsets = new WeakMap
+    var Nx;
+    ! function(ww) {
+      ww[ww.EBML = 440786851] = "EBML", ww[ww.EBMLVersion = 17030] = "EBMLVersion", ww[ww.EBMLReadVersion = 17143] = "EBMLReadVersion", ww[ww.EBMLMaxIDLength = 17138] = "EBMLMaxIDLength", ww[ww.EBMLMaxSizeLength = 17139] = "EBMLMaxSizeLength", ww[ww.DocType = 17026] = "DocType", ww[ww.DocTypeVersion = 17031] = "DocTypeVersion", ww[ww.DocTypeReadVersion = 17029] = "DocTypeReadVersion", ww[ww.Void = 236] = "Void", ww[ww.Segment = 408125543] = "Segment", ww[ww.SeekHead = 290298740] = "SeekHead", ww[ww.Seek = 19899] = "Seek", ww[ww.SeekID = 21419] = "SeekID", ww[ww.SeekPosition = 21420] = "SeekPosition", ww[ww.Duration = 17545] = "Duration", ww[ww.Info = 357149030] = "Info", ww[ww.TimestampScale = 2807729] = "TimestampScale", ww[ww.MuxingApp = 19840] = "MuxingApp", ww[ww.WritingApp = 22337] = "WritingApp", ww[ww.Tracks = 374648427] = "Tracks", ww[ww.TrackEntry = 174] = "TrackEntry", ww[ww.TrackNumber = 215] = "TrackNumber", ww[ww.TrackUID = 29637] = "TrackUID", ww[ww.TrackType = 131] = "TrackType", ww[ww.FlagEnabled = 185] = "FlagEnabled", ww[ww.FlagDefault = 136] = "FlagDefault", ww[ww.FlagForced = 21930] = "FlagForced", ww[ww.FlagOriginal = 21934] = "FlagOriginal", ww[ww.FlagHearingImpaired = 21931] = "FlagHearingImpaired", ww[ww.FlagVisualImpaired = 21932] = "FlagVisualImpaired", ww[ww.FlagCommentary = 21935] = "FlagCommentary", ww[ww.FlagLacing = 156] = "FlagLacing", ww[ww.Name = 21358] = "Name", ww[ww.Language = 2274716] = "Language", ww[ww.LanguageBCP47 = 2274717] = "LanguageBCP47", ww[ww.CodecID = 134] = "CodecID", ww[ww.CodecPrivate = 25506] = "CodecPrivate", ww[ww.CodecDelay = 22186] = "CodecDelay", ww[ww.SeekPreRoll = 22203] = "SeekPreRoll", ww[ww.DefaultDuration = 2352003] = "DefaultDuration", ww[ww.Video = 224] = "Video", ww[ww.PixelWidth = 176] = "PixelWidth", ww[ww.PixelHeight = 186] = "PixelHeight", ww[ww.DisplayWidth = 21680] = "DisplayWidth", ww[ww.DisplayHeight = 21690] = "DisplayHeight", ww[ww.DisplayUnit = 21682] = "DisplayUnit", ww[ww.AlphaMode = 21440] = "AlphaMode", ww[ww.Audio = 225] = "Audio", ww[ww.SamplingFrequency = 181] = "SamplingFrequency", ww[ww.Channels = 159] = "Channels", ww[ww.BitDepth = 25188] = "BitDepth", ww[ww.SimpleBlock = 163] = "SimpleBlock", ww[ww.BlockGroup = 160] = "BlockGroup", ww[ww.Block = 161] = "Block", ww[ww.BlockAdditions = 30113] = "BlockAdditions", ww[ww.BlockMore = 166] = "BlockMore", ww[ww.BlockAdditional = 165] = "BlockAdditional", ww[ww.BlockAddID = 238] = "BlockAddID", ww[ww.BlockDuration = 155] = "BlockDuration", ww[ww.ReferenceBlock = 251] = "ReferenceBlock", ww[ww.Cluster = 524531317] = "Cluster", ww[ww.Timestamp = 231] = "Timestamp", ww[ww.Cues = 475249515] = "Cues", ww[ww.CuePoint = 187] = "CuePoint", ww[ww.CueTime = 179] = "CueTime", ww[ww.CueTrackPositions = 183] = "CueTrackPositions", ww[ww.CueTrack = 247] = "CueTrack", ww[ww.CueClusterPosition = 241] = "CueClusterPosition", ww[ww.Colour = 21936] = "Colour", ww[ww.MatrixCoefficients = 21937] = "MatrixCoefficients", ww[ww.TransferCharacteristics = 21946] = "TransferCharacteristics", ww[ww.Primaries = 21947] = "Primaries", ww[ww.Range = 21945] = "Range", ww[ww.Projection = 30320] = "Projection", ww[ww.ProjectionType = 30321] = "ProjectionType", ww[ww.ProjectionPoseYaw = 30323] = "ProjectionPoseYaw", ww[ww.ProjectionPosePitch = 30324] = "ProjectionPosePitch", ww[ww.ProjectionPoseRoll = 30325] = "ProjectionPoseRoll", ww[ww.Attachments = 423732329] = "Attachments", ww[ww.AttachedFile = 24999] = "AttachedFile", ww[ww.FileDescription = 18046] = "FileDescription", ww[ww.FileName = 18030] = "FileName", ww[ww.FileMediaType = 18016] = "FileMediaType", ww[ww.FileData = 18012] = "FileData", ww[ww.FileUID = 18094] = "FileUID", ww[ww.Chapters = 272869232] = "Chapters", ww[ww.Tags = 307544935] = "Tags", ww[ww.Tag = 29555] = "Tag", ww[ww.Targets = 25536] = "Targets", ww[ww.TargetTypeValue = 26826] = "TargetTypeValue", ww[ww.TargetType = 25546] = "TargetType", ww[ww.TagTrackUID = 25541] = "TagTrackUID", ww[ww.TagEditionUID = 25545] = "TagEditionUID", ww[ww.TagChapterUID = 25540] = "TagChapterUID", ww[ww.TagAttachmentUID = 25542] = "TagAttachmentUID", ww[ww.SimpleTag = 26568] = "SimpleTag", ww[ww.TagName = 17827] = "TagName", ww[ww.TagLanguage = 17530] = "TagLanguage", ww[ww.TagString = 17543] = "TagString", ww[ww.TagBinary = 17541] = "TagBinary", ww[ww.ContentEncodings = 28032] = "ContentEncodings", ww[ww.ContentEncoding = 25152] = "ContentEncoding", ww[ww.ContentEncodingOrder = 20529] = "ContentEncodingOrder", ww[ww.ContentEncodingScope = 20530] = "ContentEncodingScope", ww[ww.ContentCompression = 20532] = "ContentCompression", ww[ww.ContentCompAlgo = 16980] = "ContentCompAlgo", ww[ww.ContentCompSettings = 16981] = "ContentCompSettings", ww[ww.ContentEncryption = 20533] = "ContentEncryption"
+    }(Nx || (Nx = {}));
+    Nx.EBML, Nx.Segment, Nx.SeekHead, Nx.Info, Nx.Cluster, Nx.Tracks, Nx.Cues, Nx.Attachments, Nx.Chapters, Nx.Tags;
+    const Px = ww => ww < 256 ? 1 : ww < 65536 ? 2 : ww < 1 << 24 ? 3 : ww < 2 ** 32 ? 4 : ww < 2 ** 40 ? 5 : 6,
+      yx = ww => ww < 256n ? 1 : ww < 65536n ? 2 : ww < 1n << 24n ? 3 : ww < 1n << 32n ? 4 : ww < 1n << 40n ? 5 : ww < 1n << 48n ? 6 : ww < 1n << 56n ? 7 : 8,
+      Ex = ww => ww >= -64 && ww < 64 ? 1 : ww >= -8192 && ww < 8192 ? 2 : ww >= -1048576 && ww < 1 << 20 ? 3 : ww >= -(1 << 27) && ww < 1 << 27 ? 4 : ww >= -(2 ** 34) && ww < 2 ** 34 ? 5 : 6;
+    class fx {
+      constructor(ww) {
+        this.writer = ww, this.helper = new Uint8Array(8), this.helperView = new DataView(this.helper.buffer), this.offsets = new WeakMap, this.dataOffsets = new WeakMap
       }
-      writeByte(KK) {
-        this.helperView.setUint8(0, KK), this.writer.write(this.helper.subarray(0, 1))
+      writeByte(ww) {
+        this.helperView.setUint8(0, ww), this.writer.write(this.helper.subarray(0, 1))
       }
-      writeFloat32(KK) {
-        this.helperView.setFloat32(0, KK, !1), this.writer.write(this.helper.subarray(0, 4))
+      writeFloat32(ww) {
+        this.helperView.setFloat32(0, ww, !1), this.writer.write(this.helper.subarray(0, 4))
       }
-      writeFloat64(KK) {
-        this.helperView.setFloat64(0, KK, !1), this.writer.write(this.helper)
+      writeFloat64(ww) {
+        this.helperView.setFloat64(0, ww, !1), this.writer.write(this.helper)
       }
-      writeUnsignedInt(KK) {
-        let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : gi(KK),
-          iK = 0;
-        switch (wK) {
+      writeUnsignedInt(ww) {
+        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Px(ww),
+          xw = 0;
+        switch (dw) {
           case 6:
-            this.helperView.setUint8(iK++, KK / 2 ** 40 | 0);
+            this.helperView.setUint8(xw++, ww / 2 ** 40 | 0);
           case 5:
-            this.helperView.setUint8(iK++, KK / 2 ** 32 | 0);
+            this.helperView.setUint8(xw++, ww / 2 ** 32 | 0);
           case 4:
-            this.helperView.setUint8(iK++, KK >> 24);
+            this.helperView.setUint8(xw++, ww >> 24);
           case 3:
-            this.helperView.setUint8(iK++, KK >> 16);
+            this.helperView.setUint8(xw++, ww >> 16);
           case 2:
-            this.helperView.setUint8(iK++, KK >> 8);
+            this.helperView.setUint8(xw++, ww >> 8);
           case 1:
-            this.helperView.setUint8(iK++, KK);
+            this.helperView.setUint8(xw++, ww);
             break;
           default:
-            throw new Error("Bad unsigned int size " + wK)
+            throw new Error("Bad unsigned int size " + dw)
         }
-        this.writer.write(this.helper.subarray(0, iK))
+        this.writer.write(this.helper.subarray(0, xw))
       }
-      writeUnsignedBigInt(KK) {
-        let wK = 0;
-        for (let iK = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ii(KK)) - 1; iK >= 0; iK--) this.helperView.setUint8(wK++, Number(KK >> BigInt(8 * iK) & 0xffn));
-        this.writer.write(this.helper.subarray(0, wK))
+      writeUnsignedBigInt(ww) {
+        let dw = 0;
+        for (let xw = (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : yx(ww)) - 1; xw >= 0; xw--) this.helperView.setUint8(dw++, Number(ww >> BigInt(8 * xw) & 0xffn));
+        this.writer.write(this.helper.subarray(0, dw))
       }
-      writeSignedInt(KK) {
-        let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Li(KK);
-        KK < 0 && (KK += 2 ** (8 * wK)), this.writeUnsignedInt(KK, wK)
+      writeSignedInt(ww) {
+        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ex(ww);
+        ww < 0 && (ww += 2 ** (8 * dw)), this.writeUnsignedInt(ww, dw)
       }
-      writeVarInt(KK) {
-        let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : (KK => {
-            if (KK < 127) return 1;
-            if (KK < 16383) return 2;
-            if (KK < 2097151) return 3;
-            if (KK < 268435455) return 4;
-            if (KK < 2 ** 35 - 1) return 5;
-            if (KK < 2 ** 42 - 1) return 6;
-            throw new Error("EBML varint size not supported " + KK)
-          })(KK),
-          iK = 0;
-        switch (wK) {
+      writeVarInt(ww) {
+        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : (ww => {
+            if (ww < 127) return 1;
+            if (ww < 16383) return 2;
+            if (ww < 2097151) return 3;
+            if (ww < 268435455) return 4;
+            if (ww < 2 ** 35 - 1) return 5;
+            if (ww < 2 ** 42 - 1) return 6;
+            throw new Error("EBML varint size not supported " + ww)
+          })(ww),
+          xw = 0;
+        switch (dw) {
           case 1:
-            this.helperView.setUint8(iK++, 128 | KK);
+            this.helperView.setUint8(xw++, 128 | ww);
             break;
           case 2:
-            this.helperView.setUint8(iK++, 64 | KK >> 8), this.helperView.setUint8(iK++, KK);
+            this.helperView.setUint8(xw++, 64 | ww >> 8), this.helperView.setUint8(xw++, ww);
             break;
           case 3:
-            this.helperView.setUint8(iK++, 32 | KK >> 16), this.helperView.setUint8(iK++, KK >> 8), this.helperView.setUint8(iK++, KK);
+            this.helperView.setUint8(xw++, 32 | ww >> 16), this.helperView.setUint8(xw++, ww >> 8), this.helperView.setUint8(xw++, ww);
             break;
           case 4:
-            this.helperView.setUint8(iK++, 16 | KK >> 24), this.helperView.setUint8(iK++, KK >> 16), this.helperView.setUint8(iK++, KK >> 8), this.helperView.setUint8(iK++, KK);
+            this.helperView.setUint8(xw++, 16 | ww >> 24), this.helperView.setUint8(xw++, ww >> 16), this.helperView.setUint8(xw++, ww >> 8), this.helperView.setUint8(xw++, ww);
             break;
           case 5:
-            this.helperView.setUint8(iK++, 8 | KK / 2 ** 32 & 7), this.helperView.setUint8(iK++, KK >> 24), this.helperView.setUint8(iK++, KK >> 16), this.helperView.setUint8(iK++, KK >> 8), this.helperView.setUint8(iK++, KK);
+            this.helperView.setUint8(xw++, 8 | ww / 2 ** 32 & 7), this.helperView.setUint8(xw++, ww >> 24), this.helperView.setUint8(xw++, ww >> 16), this.helperView.setUint8(xw++, ww >> 8), this.helperView.setUint8(xw++, ww);
             break;
           case 6:
-            this.helperView.setUint8(iK++, 4 | KK / 2 ** 40 & 3), this.helperView.setUint8(iK++, KK / 2 ** 32 | 0), this.helperView.setUint8(iK++, KK >> 24), this.helperView.setUint8(iK++, KK >> 16), this.helperView.setUint8(iK++, KK >> 8), this.helperView.setUint8(iK++, KK);
+            this.helperView.setUint8(xw++, 4 | ww / 2 ** 40 & 3), this.helperView.setUint8(xw++, ww / 2 ** 32 | 0), this.helperView.setUint8(xw++, ww >> 24), this.helperView.setUint8(xw++, ww >> 16), this.helperView.setUint8(xw++, ww >> 8), this.helperView.setUint8(xw++, ww);
             break;
           default:
-            throw new Error("Bad EBML varint size " + wK)
+            throw new Error("Bad EBML varint size " + dw)
         }
-        this.writer.write(this.helper.subarray(0, iK))
+        this.writer.write(this.helper.subarray(0, xw))
       }
-      writeAsciiString(KK) {
-        this.writer.write(new Uint8Array(KK.split("").map((KK => KK.charCodeAt(0)))))
+      writeAsciiString(ww) {
+        this.writer.write(new Uint8Array(ww.split("").map((ww => ww.charCodeAt(0)))))
       }
-      writeEBML(KK) {
-        if (null !== KK)
-          if (KK instanceof Uint8Array) this.writer.write(KK);
-          else if (Array.isArray(KK))
-          for (const wK of KK) this.writeEBML(wK);
-        else if (this.offsets.set(KK, this.writer.getPos()), this.writeUnsignedInt(KK.id), Array.isArray(KK.data)) {
-          const wK = this.writer.getPos(),
-            iK = -1 === KK.size ? 1 : KK.size ?? 4; - 1 === KK.size ? this.writeByte(255) : this.writer.seek(this.writer.getPos() + iK);
-          const pK = this.writer.getPos();
-          if (this.dataOffsets.set(KK, pK), this.writeEBML(KK.data), -1 !== KK.size) {
-            const KK = this.writer.getPos() - pK,
-              aK = this.writer.getPos();
-            this.writer.seek(wK), this.writeVarInt(KK, iK), this.writer.seek(aK)
+      writeEBML(ww) {
+        if (null !== ww)
+          if (ww instanceof Uint8Array) this.writer.write(ww);
+          else if (Array.isArray(ww))
+          for (const dw of ww) this.writeEBML(dw);
+        else if (this.offsets.set(ww, this.writer.getPos()), this.writeUnsignedInt(ww.id), Array.isArray(ww.data)) {
+          const dw = this.writer.getPos(),
+            xw = -1 === ww.size ? 1 : ww.size ?? 4; - 1 === ww.size ? this.writeByte(255) : this.writer.seek(this.writer.getPos() + xw);
+          const sw = this.writer.getPos();
+          if (this.dataOffsets.set(ww, sw), this.writeEBML(ww.data), -1 !== ww.size) {
+            const ww = this.writer.getPos() - sw,
+              Kw = this.writer.getPos();
+            this.writer.seek(dw), this.writeVarInt(ww, xw), this.writer.seek(Kw)
           }
-        } else if ("number" === typeof KK.data) {
-          const wK = KK.size ?? gi(KK.data);
-          this.writeVarInt(wK), this.writeUnsignedInt(KK.data, wK)
-        } else if ("bigint" === typeof KK.data) {
-          const wK = KK.size ?? Ii(KK.data);
-          this.writeVarInt(wK), this.writeUnsignedBigInt(KK.data, wK)
-        } else if ("string" === typeof KK.data) this.writeVarInt(KK.data.length), this.writeAsciiString(KK.data);
-        else if (KK.data instanceof Uint8Array) this.writeVarInt(KK.data.byteLength, KK.size), this.writer.write(KK.data);
-        else if (KK.data instanceof ci) this.writeVarInt(4), this.writeFloat32(KK.data.value);
-        else if (KK.data instanceof Pi) this.writeVarInt(8), this.writeFloat64(KK.data.value);
-        else if (KK.data instanceof ui) {
-          const wK = KK.size ?? Li(KK.data.value);
-          this.writeVarInt(wK), this.writeSignedInt(KK.data.value, wK)
-        } else if (KK.data instanceof Yi) {
-          const wK = VK.ld.encode(KK.data.value);
-          this.writeVarInt(wK.length), this.writer.write(wK)
-        } else(0, VK.K)(KK.data)
+        } else if ("number" === typeof ww.data) {
+          const dw = ww.size ?? Px(ww.data);
+          this.writeVarInt(dw), this.writeUnsignedInt(ww.data, dw)
+        } else if ("bigint" === typeof ww.data) {
+          const dw = ww.size ?? yx(ww.data);
+          this.writeVarInt(dw), this.writeUnsignedBigInt(ww.data, dw)
+        } else if ("string" === typeof ww.data) this.writeVarInt(ww.data.length), this.writeAsciiString(ww.data);
+        else if (ww.data instanceof Uint8Array) this.writeVarInt(ww.data.byteLength, ww.size), this.writer.write(ww.data);
+        else if (ww.data instanceof Mx) this.writeVarInt(4), this.writeFloat32(ww.data.value);
+        else if (ww.data instanceof nx) this.writeVarInt(8), this.writeFloat64(ww.data.value);
+        else if (ww.data instanceof Vx) {
+          const dw = ww.size ?? Ex(ww.data.value);
+          this.writeVarInt(dw), this.writeSignedInt(ww.data.value, dw)
+        } else if (ww.data instanceof Ix) {
+          const dw = Ow.ld.encode(ww.data.value);
+          this.writeVarInt(dw.length), this.writer.write(dw)
+        } else(0, Ow.O)(ww.data)
       }
     }
-    const Ni = {
+    const Jx = {
       avc: "V_MPEG4/ISO/AVC",
       hevc: "V_MPEGH/ISO/HEVC",
       vp8: "V_VP8",
@@ -5268,365 +5268,365 @@ export const modules = {
       "pcm-f64": "A_PCM/FLOAT/IEEE",
       webvtt: "S_TEXT/WEBVTT"
     };
-    const bi = {
+    const px = {
       video: 1,
       audio: 2,
       subtitle: 17
     };
-    class Ci extends jK {
-      constructor(KK, wK) {
-        super(KK), this.trackDatas = [], this.allTracksKnown = (0, VK.Kc)(), this.segment = null, this.segmentInfo = null, this.seekHead = null, this.tracksElement = null, this.tagsElement = null, this.attachmentsElement = null, this.segmentDuration = null, this.cues = null, this.currentCluster = null, this.currentClusterStartMsTimestamp = null, this.currentClusterMaxMsTimestamp = null, this.trackDatasInCurrentCluster = new Map, this.startTimestamp = 1 / 0, this.endTimestamp = -1 / 0, this.warnedAboutTooNegativeTimestamp = !1, this.format = wK
+    class Tx extends Dw {
+      constructor(ww, dw) {
+        super(ww), this.trackDatas = [], this.allTracksKnown = (0, Ow.Fc)(), this.segment = null, this.segmentInfo = null, this.seekHead = null, this.tracksElement = null, this.tagsElement = null, this.attachmentsElement = null, this.segmentDuration = null, this.cues = null, this.currentCluster = null, this.currentClusterStartMsTimestamp = null, this.currentClusterMaxMsTimestamp = null, this.trackDatasInCurrentCluster = new Map, this.startTimestamp = 1 / 0, this.endTimestamp = -1 / 0, this.warnedAboutTooNegativeTimestamp = !1, this.format = dw
       }
       async start() {
-        const KK = await this.mutex.acquire();
-        this.writer = await this.output._getRootWriter(!!this.format._options.appendOnly), this.ebmlWriter = new Hi(this.writer), this.writeEBMLHeader(), this.createSegmentInfo(), this.createCues(), await this.writer.flush();
-        for (const wK of this.output.tracks) wK.isVideoTrack() && wK.metadata.decoderConfig ? this.getVideoTrackData(wK, wK.metadata.primingPacket ?? null, {
-          decoderConfig: wK.metadata.decoderConfig
-        }) : wK.isAudioTrack() && wK.metadata.decoderConfig && this.getAudioTrackData(wK, wK.metadata.primingPacket ?? null, {
-          decoderConfig: wK.metadata.decoderConfig
+        const ww = await this.mutex.acquire();
+        this.writer = await this.output._getRootWriter(!!this.format._options.appendOnly), this.ebmlWriter = new fx(this.writer), this.writeEBMLHeader(), this.createSegmentInfo(), this.createCues(), await this.writer.flush();
+        for (const dw of this.output.tracks) dw.isVideoTrack() && dw.metadata.decoderConfig ? this.getVideoTrackData(dw, dw.metadata.primingPacket ?? null, {
+          decoderConfig: dw.metadata.decoderConfig
+        }) : dw.isAudioTrack() && dw.metadata.decoderConfig && this.getAudioTrackData(dw, dw.metadata.primingPacket ?? null, {
+          decoderConfig: dw.metadata.decoderConfig
         });
-        KK()
+        ww()
       }
       writeEBMLHeader() {
         this.format._options.onEbmlHeader && this.writer.startTrackingWrites();
-        const KK = {
-          id: qi.EBML,
+        const ww = {
+          id: Nx.EBML,
           data: [{
-            id: qi.EBMLVersion,
+            id: Nx.EBMLVersion,
             data: 1
           }, {
-            id: qi.EBMLReadVersion,
+            id: Nx.EBMLReadVersion,
             data: 1
           }, {
-            id: qi.EBMLMaxIDLength,
+            id: Nx.EBMLMaxIDLength,
             data: 4
           }, {
-            id: qi.EBMLMaxSizeLength,
+            id: Nx.EBMLMaxSizeLength,
             data: 8
           }, {
-            id: qi.DocType,
-            data: this.format instanceof yi ? "webm" : "matroska"
+            id: Nx.DocType,
+            data: this.format instanceof Qx ? "webm" : "matroska"
           }, {
-            id: qi.DocTypeVersion,
+            id: Nx.DocTypeVersion,
             data: 4
           }, {
-            id: qi.DocTypeReadVersion,
+            id: Nx.DocTypeReadVersion,
             data: 2
           }]
         };
-        if (this.ebmlWriter.writeEBML(KK), this.format._options.onEbmlHeader) {
+        if (this.ebmlWriter.writeEBML(ww), this.format._options.onEbmlHeader) {
           const {
-            data: KK,
-            start: wK
+            data: ww,
+            start: dw
           } = this.writer.stopTrackingWrites();
-          this.format._options.onEbmlHeader(KK, wK)
+          this.format._options.onEbmlHeader(ww, dw)
         }
       }
-      maybeCreateSeekHead(KK) {
+      maybeCreateSeekHead(ww) {
         if (this.format._options.appendOnly) return;
-        const wK = new Uint8Array([28, 83, 187, 107]),
-          iK = new Uint8Array([21, 73, 169, 102]),
-          pK = new Uint8Array([22, 84, 174, 107]),
-          aK = new Uint8Array([25, 65, 164, 105]),
-          AK = new Uint8Array([18, 84, 195, 103]),
-          XK = {
-            id: qi.SeekHead,
+        const dw = new Uint8Array([28, 83, 187, 107]),
+          xw = new Uint8Array([21, 73, 169, 102]),
+          sw = new Uint8Array([22, 84, 174, 107]),
+          Kw = new Uint8Array([25, 65, 164, 105]),
+          ow = new Uint8Array([18, 84, 195, 103]),
+          vw = {
+            id: Nx.SeekHead,
             data: [{
-              id: qi.Seek,
+              id: Nx.Seek,
               data: [{
-                id: qi.SeekID,
-                data: iK
+                id: Nx.SeekID,
+                data: xw
               }, {
-                id: qi.SeekPosition,
+                id: Nx.SeekPosition,
                 size: 5,
-                data: KK ? this.ebmlWriter.offsets.get(this.segmentInfo) - this.segmentDataOffset : 0
+                data: ww ? this.ebmlWriter.offsets.get(this.segmentInfo) - this.segmentDataOffset : 0
               }]
             }, {
-              id: qi.Seek,
+              id: Nx.Seek,
               data: [{
-                id: qi.SeekID,
-                data: pK
+                id: Nx.SeekID,
+                data: sw
               }, {
-                id: qi.SeekPosition,
+                id: Nx.SeekPosition,
                 size: 5,
-                data: KK ? this.ebmlWriter.offsets.get(this.tracksElement) - this.segmentDataOffset : 0
+                data: ww ? this.ebmlWriter.offsets.get(this.tracksElement) - this.segmentDataOffset : 0
               }]
             }, this.attachmentsElement ? {
-              id: qi.Seek,
+              id: Nx.Seek,
               data: [{
-                id: qi.SeekID,
-                data: aK
+                id: Nx.SeekID,
+                data: Kw
               }, {
-                id: qi.SeekPosition,
+                id: Nx.SeekPosition,
                 size: 5,
-                data: KK ? this.ebmlWriter.offsets.get(this.attachmentsElement) - this.segmentDataOffset : 0
+                data: ww ? this.ebmlWriter.offsets.get(this.attachmentsElement) - this.segmentDataOffset : 0
               }]
             } : null, this.tagsElement ? {
-              id: qi.Seek,
+              id: Nx.Seek,
               data: [{
-                id: qi.SeekID,
-                data: AK
+                id: Nx.SeekID,
+                data: ow
               }, {
-                id: qi.SeekPosition,
+                id: Nx.SeekPosition,
                 size: 5,
-                data: KK ? this.ebmlWriter.offsets.get(this.tagsElement) - this.segmentDataOffset : 0
+                data: ww ? this.ebmlWriter.offsets.get(this.tagsElement) - this.segmentDataOffset : 0
               }]
             } : null, {
-              id: qi.Seek,
+              id: Nx.Seek,
               data: [{
-                id: qi.SeekID,
-                data: wK
+                id: Nx.SeekID,
+                data: dw
               }, {
-                id: qi.SeekPosition,
+                id: Nx.SeekPosition,
                 size: 5,
-                data: KK ? this.ebmlWriter.offsets.get(this.cues) - this.segmentDataOffset : 0
+                data: ww ? this.ebmlWriter.offsets.get(this.cues) - this.segmentDataOffset : 0
               }]
             }]
           };
-        this.seekHead = XK
+        this.seekHead = vw
       }
       createSegmentInfo() {
-        const KK = {
-          id: qi.Duration,
-          data: new Pi(0)
+        const ww = {
+          id: Nx.Duration,
+          data: new nx(0)
         };
-        this.segmentDuration = KK;
-        const wK = {
-          id: qi.Info,
+        this.segmentDuration = ww;
+        const dw = {
+          id: Nx.Info,
           data: [{
-            id: qi.TimestampScale,
+            id: Nx.TimestampScale,
             data: 1e6
           }, {
-            id: qi.MuxingApp,
-            data: PK.c
+            id: Nx.MuxingApp,
+            data: nw.e
           }, {
-            id: qi.WritingApp,
-            data: PK.c
-          }, this.format._options.appendOnly ? null : KK]
+            id: Nx.WritingApp,
+            data: nw.e
+          }, this.format._options.appendOnly ? null : ww]
         };
-        this.segmentInfo = wK
+        this.segmentInfo = dw
       }
       createTracks() {
-        const KK = {
-          id: qi.Tracks,
+        const ww = {
+          id: Nx.Tracks,
           data: []
         };
-        this.tracksElement = KK;
-        for (const wK of this.trackDatas) {
-          let iK = Ni[wK.track.source._codec];
-          (0, VK.N)(iK), "audio" === wK.type && "dts" === wK.track.source._codec && ("dtse" === wK.info.decoderConfig.codec ? iK = "A_DTS/EXPRESS" : "dtsl" === wK.info.decoderConfig.codec && (iK = "A_DTS/LOSSLESS"));
-          let pK = 0;
-          if ("audio" === wK.type && "opus" === wK.track.source._codec) {
-            pK = 8e7;
-            const KK = wK.info.decoderConfig.description;
-            if (KK) {
-              const wK = (0, VK.sd)(KK),
-                iK = (0, tK.jb)(wK);
-              pK = Math.round(iK.preSkip / aK.g * 1e9)
+        this.tracksElement = ww;
+        for (const dw of this.trackDatas) {
+          let xw = Jx[dw.track.source._codec];
+          (0, Ow.S)(xw), "audio" === dw.type && "dts" === dw.track.source._codec && ("dtse" === dw.info.decoderConfig.codec ? xw = "A_DTS/EXPRESS" : "dtsl" === dw.info.decoderConfig.codec && (xw = "A_DTS/LOSSLESS"));
+          let sw = 0;
+          if ("audio" === dw.type && "opus" === dw.track.source._codec) {
+            sw = 8e7;
+            const ww = dw.info.decoderConfig.description;
+            if (ww) {
+              const dw = (0, Ow.rd)(ww),
+                xw = (0, Yw.rb)(dw);
+              sw = Math.round(xw.preSkip / Kw.l * 1e9)
             }
           }
-          KK.data.push({
-            id: qi.TrackEntry,
+          ww.data.push({
+            id: Nx.TrackEntry,
             data: [{
-              id: qi.TrackNumber,
-              data: wK.track.id
+              id: Nx.TrackNumber,
+              data: dw.track.id
             }, {
-              id: qi.TrackUID,
-              data: wK.track.id
+              id: Nx.TrackUID,
+              data: dw.track.id
             }, {
-              id: qi.TrackType,
-              data: bi[wK.type]
-            }, !1 === wK.track.metadata.disposition?.default ? {
-              id: qi.FlagDefault,
+              id: Nx.TrackType,
+              data: px[dw.type]
+            }, !1 === dw.track.metadata.disposition?.default ? {
+              id: Nx.FlagDefault,
               data: 0
-            } : null, wK.track.metadata.disposition?.forced ? {
-              id: qi.FlagForced,
+            } : null, dw.track.metadata.disposition?.forced ? {
+              id: Nx.FlagForced,
               data: 1
-            } : null, wK.track.metadata.disposition?.hearingImpaired ? {
-              id: qi.FlagHearingImpaired,
+            } : null, dw.track.metadata.disposition?.hearingImpaired ? {
+              id: Nx.FlagHearingImpaired,
               data: 1
-            } : null, wK.track.metadata.disposition?.visuallyImpaired ? {
-              id: qi.FlagVisualImpaired,
+            } : null, dw.track.metadata.disposition?.visuallyImpaired ? {
+              id: Nx.FlagVisualImpaired,
               data: 1
-            } : null, wK.track.metadata.disposition?.original ? {
-              id: qi.FlagOriginal,
+            } : null, dw.track.metadata.disposition?.original ? {
+              id: Nx.FlagOriginal,
               data: 1
-            } : null, wK.track.metadata.disposition?.commentary ? {
-              id: qi.FlagCommentary,
+            } : null, dw.track.metadata.disposition?.commentary ? {
+              id: Nx.FlagCommentary,
               data: 1
             } : null, {
-              id: qi.FlagLacing,
+              id: Nx.FlagLacing,
               data: 0
             }, {
-              id: qi.Language,
-              data: wK.track.metadata.languageCode ?? VK.C
+              id: Nx.Language,
+              data: dw.track.metadata.languageCode ?? Ow.E
             }, {
-              id: qi.CodecID,
-              data: iK
-            }, wK.codecPrivate ? {
-              id: qi.CodecPrivate,
-              data: (0, VK.sd)(wK.codecPrivate)
-            } : null, pK > 0 ? {
-              id: qi.SeekPreRoll,
-              data: pK
-            } : null, void 0 !== wK.track.metadata.name ? {
-              id: qi.Name,
-              data: new Yi(wK.track.metadata.name)
-            } : null, "video" === wK.type ? this.videoSpecificTrackInfo(wK) : null, "audio" === wK.type ? this.audioSpecificTrackInfo(wK) : null, "subtitle" === wK.type ? this.subtitleSpecificTrackInfo(wK) : null]
+              id: Nx.CodecID,
+              data: xw
+            }, dw.codecPrivate ? {
+              id: Nx.CodecPrivate,
+              data: (0, Ow.rd)(dw.codecPrivate)
+            } : null, sw > 0 ? {
+              id: Nx.SeekPreRoll,
+              data: sw
+            } : null, void 0 !== dw.track.metadata.name ? {
+              id: Nx.Name,
+              data: new Ix(dw.track.metadata.name)
+            } : null, "video" === dw.type ? this.videoSpecificTrackInfo(dw) : null, "audio" === dw.type ? this.audioSpecificTrackInfo(dw) : null, "subtitle" === dw.type ? this.subtitleSpecificTrackInfo(dw) : null]
           })
         }
       }
-      videoSpecificTrackInfo(KK) {
+      videoSpecificTrackInfo(ww) {
         const {
-          frameRate: wK,
-          transformationMatrix: iK
-        } = KK.track.metadata, pK = [wK ? {
-          id: qi.DefaultDuration,
-          data: 1e9 / wK
+          frameRate: dw,
+          transformationMatrix: xw
+        } = ww.track.metadata, sw = [dw ? {
+          id: Nx.DefaultDuration,
+          data: 1e9 / dw
         } : null];
-        let aK, AK, XK;
-        if (iK) {
-          aK = (0, VK.pb)(iK);
-          const KK = (0, VK.Cc)((0, VK.Qc)(-aK), iK);
-          AK = Math.sign(KK[0]), XK = Math.sign(KK[4]), -1 === XK && (XK = 1, AK = -AK, aK = (0, VK.Dc)(aK + 180))
-        } else aK = KK.track.metadata.rotation ?? 0, AK = KK.track.metadata.flip ? -1 : 1, XK = 1;
-        const rK = aK ? (0, VK.Dc)(-1 === AK ? aK : -aK) : 0,
-          QK = Math.round(Math.acos(AK) * VK.r),
-          WK = Math.round(Math.acos(XK) * VK.r),
-          UK = !!KK.info.aspectRatio && KK.info.aspectRatio.num * KK.info.height !== KK.info.aspectRatio.den * KK.info.width,
-          vK = KK.info.decoderConfig.colorSpace,
-          sK = {
-            id: qi.Video,
+        let Kw, ow, vw;
+        if (xw) {
+          Kw = (0, Ow.sb)(xw);
+          const ww = (0, Ow.yc)((0, Ow.Oc)(-Kw), xw);
+          ow = Math.sign(ww[0]), vw = Math.sign(ww[4]), -1 === vw && (vw = 1, ow = -ow, Kw = (0, Ow.zc)(Kw + 180))
+        } else Kw = ww.track.metadata.rotation ?? 0, ow = ww.track.metadata.flip ? -1 : 1, vw = 1;
+        const Ww = Kw ? (0, Ow.zc)(-1 === ow ? Kw : -Kw) : 0,
+          Sw = Math.round(Math.acos(ow) * Ow.t),
+          Cw = Math.round(Math.acos(vw) * Ow.t),
+          Hw = !!ww.info.aspectRatio && ww.info.aspectRatio.num * ww.info.height !== ww.info.aspectRatio.den * ww.info.width,
+          bw = ww.info.decoderConfig.colorSpace,
+          mw = {
+            id: Nx.Video,
             data: [{
-              id: qi.PixelWidth,
-              data: KK.info.width
+              id: Nx.PixelWidth,
+              data: ww.info.width
             }, {
-              id: qi.PixelHeight,
-              data: KK.info.height
-            }, UK ? {
-              id: qi.DisplayWidth,
-              data: KK.info.aspectRatio.num
-            } : null, UK ? {
-              id: qi.DisplayHeight,
-              data: KK.info.aspectRatio.den
-            } : null, UK ? {
-              id: qi.DisplayUnit,
+              id: Nx.PixelHeight,
+              data: ww.info.height
+            }, Hw ? {
+              id: Nx.DisplayWidth,
+              data: ww.info.aspectRatio.num
+            } : null, Hw ? {
+              id: Nx.DisplayHeight,
+              data: ww.info.aspectRatio.den
+            } : null, Hw ? {
+              id: Nx.DisplayUnit,
               data: 3
-            } : null, KK.info.alphaMode ? {
-              id: qi.AlphaMode,
+            } : null, ww.info.alphaMode ? {
+              id: Nx.AlphaMode,
               data: 1
-            } : null, (0, VK.kb)(vK) ? null : {
-              id: qi.Colour,
+            } : null, (0, Ow.mb)(bw) ? null : {
+              id: Nx.Colour,
               data: [{
-                id: qi.MatrixCoefficients,
-                data: null != vK?.matrix ? VK.n[vK.matrix] : 2
+                id: Nx.MatrixCoefficients,
+                data: null != bw?.matrix ? Ow.s[bw.matrix] : 2
               }, {
-                id: qi.TransferCharacteristics,
-                data: null != vK?.transfer ? VK.u[vK.transfer] : 2
+                id: Nx.TransferCharacteristics,
+                data: null != bw?.transfer ? Ow.A[bw.transfer] : 2
               }, {
-                id: qi.Primaries,
-                data: null != vK?.primaries ? VK.f[vK.primaries] : 2
+                id: Nx.Primaries,
+                data: null != bw?.primaries ? Ow.h[bw.primaries] : 2
               }, {
-                id: qi.Range,
-                data: null != vK?.fullRange ? vK.fullRange ? 2 : 1 : 0
+                id: Nx.Range,
+                data: null != bw?.fullRange ? bw.fullRange ? 2 : 1 : 0
               }]
-            }, rK || QK || WK ? {
-              id: qi.Projection,
+            }, Ww || Sw || Cw ? {
+              id: Nx.Projection,
               data: [{
-                id: qi.ProjectionType,
+                id: Nx.ProjectionType,
                 data: 0
-              }, QK ? {
-                id: qi.ProjectionPoseYaw,
-                data: new ci(QK)
-              } : null, WK ? {
-                id: qi.ProjectionPosePitch,
-                data: new ci(WK)
-              } : null, rK ? {
-                id: qi.ProjectionPoseRoll,
-                data: new ci((rK + 180) % 360 - 180)
+              }, Sw ? {
+                id: Nx.ProjectionPoseYaw,
+                data: new Mx(Sw)
+              } : null, Cw ? {
+                id: Nx.ProjectionPosePitch,
+                data: new Mx(Cw)
+              } : null, Ww ? {
+                id: Nx.ProjectionPoseRoll,
+                data: new Mx((Ww + 180) % 360 - 180)
               } : null]
             } : null]
           };
-        return pK.push(sK), pK
+        return sw.push(mw), sw
       }
-      audioSpecificTrackInfo(KK) {
-        const wK = aK.k.includes(KK.track.source._codec) ? (0, aK.P)(KK.track.source._codec) : null;
+      audioSpecificTrackInfo(ww) {
+        const dw = Kw.n.includes(ww.track.source._codec) ? (0, Kw.S)(ww.track.source._codec) : null;
         return [{
-          id: qi.Audio,
+          id: Nx.Audio,
           data: [{
-            id: qi.SamplingFrequency,
-            data: new ci(KK.info.sampleRate)
+            id: Nx.SamplingFrequency,
+            data: new Mx(ww.info.sampleRate)
           }, {
-            id: qi.Channels,
-            data: KK.info.numberOfChannels
-          }, wK ? {
-            id: qi.BitDepth,
-            data: 8 * wK.sampleSize
+            id: Nx.Channels,
+            data: ww.info.numberOfChannels
+          }, dw ? {
+            id: Nx.BitDepth,
+            data: 8 * dw.sampleSize
           } : null]
         }]
       }
-      subtitleSpecificTrackInfo(KK) {
+      subtitleSpecificTrackInfo(ww) {
         return []
       }
       maybeCreateTags() {
-        const KK = [],
-          wK = (wK, iK) => {
-            KK.push({
-              id: qi.SimpleTag,
+        const ww = [],
+          dw = (dw, xw) => {
+            ww.push({
+              id: Nx.SimpleTag,
               data: [{
-                id: qi.TagName,
-                data: new Yi(wK)
-              }, "string" === typeof iK ? {
-                id: qi.TagString,
-                data: new Yi(iK)
+                id: Nx.TagName,
+                data: new Ix(dw)
+              }, "string" === typeof xw ? {
+                id: Nx.TagString,
+                data: new Ix(xw)
               } : {
-                id: qi.TagBinary,
-                data: iK
+                id: Nx.TagBinary,
+                data: xw
               }]
             })
           },
-          iK = this.output._metadataTags,
-          pK = new Set;
+          xw = this.output._metadataTags,
+          sw = new Set;
         for (const {
-            key: aK,
-            value: AK
+            key: Kw,
+            value: ow
           }
-          of(0, VK.lc)(iK)) switch (aK) {
+          of(0, Ow.oc)(xw)) switch (Kw) {
           case "title":
-            wK("TITLE", AK), pK.add("TITLE");
+            dw("TITLE", ow), sw.add("TITLE");
             break;
           case "description":
-            wK("DESCRIPTION", AK), pK.add("DESCRIPTION");
+            dw("DESCRIPTION", ow), sw.add("DESCRIPTION");
             break;
           case "artist":
-            wK("ARTIST", AK), pK.add("ARTIST");
+            dw("ARTIST", ow), sw.add("ARTIST");
             break;
           case "album":
-            wK("ALBUM", AK), pK.add("ALBUM");
+            dw("ALBUM", ow), sw.add("ALBUM");
             break;
           case "albumArtist":
-            wK("ALBUM_ARTIST", AK), pK.add("ALBUM_ARTIST");
+            dw("ALBUM_ARTIST", ow), sw.add("ALBUM_ARTIST");
             break;
           case "genre":
-            wK("GENRE", AK), pK.add("GENRE");
+            dw("GENRE", ow), sw.add("GENRE");
             break;
           case "beatsPerMinute":
-            wK("BPM", AK.toString()), pK.add("BPM");
+            dw("BPM", ow.toString()), sw.add("BPM");
             break;
           case "comment":
-            wK("COMMENT", AK), pK.add("COMMENT");
+            dw("COMMENT", ow), sw.add("COMMENT");
             break;
           case "lyrics":
-            wK("LYRICS", AK), pK.add("LYRICS");
+            dw("LYRICS", ow), sw.add("LYRICS");
             break;
           case "date":
-            wK("DATE", AK.toISOString().slice(0, 10)), pK.add("DATE");
+            dw("DATE", ow.toISOString().slice(0, 10)), sw.add("DATE");
             break;
           case "trackNumber":
-            wK("PART_NUMBER", void 0 !== iK.tracksTotal ? `${AK}/${iK.tracksTotal}` : AK.toString()), pK.add("PART_NUMBER");
+            dw("PART_NUMBER", void 0 !== xw.tracksTotal ? `${ow}/${xw.tracksTotal}` : ow.toString()), sw.add("PART_NUMBER");
             break;
           case "discNumber":
-            wK("DISC", void 0 !== iK.discsTotal ? `${AK}/${iK.discsTotal}` : AK.toString()), pK.add("DISC");
+            dw("DISC", void 0 !== xw.discsTotal ? `${ow}/${xw.discsTotal}` : ow.toString()), sw.add("DISC");
             break;
           case "tracksTotal":
           case "discsTotal":
@@ -5634,543 +5634,543 @@ export const modules = {
           case "raw":
             break;
           default:
-            (0, VK.K)(aK)
+            (0, Ow.O)(Kw)
         }
-        if (iK.raw)
-          for (const aK in iK.raw) {
-            const KK = iK.raw[aK];
-            null == KK || pK.has(aK) || ("string" === typeof KK || KK instanceof Uint8Array) && wK(aK, KK)
+        if (xw.raw)
+          for (const Kw in xw.raw) {
+            const ww = xw.raw[Kw];
+            null == ww || sw.has(Kw) || ("string" === typeof ww || ww instanceof Uint8Array) && dw(Kw, ww)
           }
-        0 !== KK.length && (this.tagsElement = {
-          id: qi.Tags,
+        0 !== ww.length && (this.tagsElement = {
+          id: Nx.Tags,
           data: [{
-            id: qi.Tag,
+            id: Nx.Tag,
             data: [{
-              id: qi.Targets,
+              id: Nx.Targets,
               data: [{
-                id: qi.TargetTypeValue,
+                id: Nx.TargetTypeValue,
                 data: 50
               }, {
-                id: qi.TargetType,
+                id: Nx.TargetType,
                 data: "MOVIE"
               }]
-            }, ...KK]
+            }, ...ww]
           }]
         })
       }
       maybeCreateAttachments() {
-        const KK = this.output._metadataTags,
-          wK = [],
-          iK = new Set,
-          pK = KK.images ?? [];
-        for (const aK of pK) {
-          let KK, pK = aK.name;
-          if (void 0 === pK) {
-            pK = ("coverFront" === aK.kind ? "cover" : "coverBack" === aK.kind ? "back" : "image") + ((0, VK.Bb)(aK.mimeType) ?? "")
+        const ww = this.output._metadataTags,
+          dw = [],
+          xw = new Set,
+          sw = ww.images ?? [];
+        for (const Kw of sw) {
+          let ww, sw = Kw.name;
+          if (void 0 === sw) {
+            sw = ("coverFront" === Kw.kind ? "cover" : "coverBack" === Kw.kind ? "back" : "image") + ((0, Ow.Cb)(Kw.mimeType) ?? "")
           }
           for (;;) {
-            KK = 0n;
-            for (let wK = 0; wK < 8; wK++) KK <<= 8n, KK |= BigInt(Math.floor(256 * Math.random()));
-            if (0n !== KK && !iK.has(KK)) break
+            ww = 0n;
+            for (let dw = 0; dw < 8; dw++) ww <<= 8n, ww |= BigInt(Math.floor(256 * Math.random()));
+            if (0n !== ww && !xw.has(ww)) break
           }
-          iK.add(KK), wK.push({
-            id: qi.AttachedFile,
-            data: [void 0 !== aK.description ? {
-              id: qi.FileDescription,
-              data: new Yi(aK.description)
+          xw.add(ww), dw.push({
+            id: Nx.AttachedFile,
+            data: [void 0 !== Kw.description ? {
+              id: Nx.FileDescription,
+              data: new Ix(Kw.description)
             } : null, {
-              id: qi.FileName,
-              data: new Yi(pK)
+              id: Nx.FileName,
+              data: new Ix(sw)
             }, {
-              id: qi.FileMediaType,
-              data: aK.mimeType
+              id: Nx.FileMediaType,
+              data: Kw.mimeType
             }, {
-              id: qi.FileData,
-              data: aK.data
+              id: Nx.FileData,
+              data: Kw.data
             }, {
-              id: qi.FileUID,
-              data: KK
+              id: Nx.FileUID,
+              data: ww
             }]
           })
         }
-        for (const [aK, AK] of Object.entries(KK.raw ?? {})) {
-          if (!(AK instanceof sK.b)) continue;
-          /^\d+$/.test(aK) && (pK.find((KK => KK.mimeType === AK.mimeType && (0, VK.ud)(KK.data, AK.data))) || wK.push({
-            id: qi.AttachedFile,
-            data: [void 0 !== AK.description ? {
-              id: qi.FileDescription,
-              data: new Yi(AK.description)
+        for (const [Kw, ow] of Object.entries(ww.raw ?? {})) {
+          if (!(ow instanceof mw.e)) continue;
+          /^\d+$/.test(Kw) && (sw.find((ww => ww.mimeType === ow.mimeType && (0, Ow.td)(ww.data, ow.data))) || dw.push({
+            id: Nx.AttachedFile,
+            data: [void 0 !== ow.description ? {
+              id: Nx.FileDescription,
+              data: new Ix(ow.description)
             } : null, {
-              id: qi.FileName,
-              data: new Yi(AK.name ?? "")
+              id: Nx.FileName,
+              data: new Ix(ow.name ?? "")
             }, {
-              id: qi.FileMediaType,
-              data: AK.mimeType ?? ""
+              id: Nx.FileMediaType,
+              data: ow.mimeType ?? ""
             }, {
-              id: qi.FileData,
-              data: AK.data
+              id: Nx.FileData,
+              data: ow.data
             }, {
-              id: qi.FileUID,
-              data: BigInt(aK)
+              id: Nx.FileUID,
+              data: BigInt(Kw)
             }]
           }))
         }
-        0 !== wK.length && (this.attachmentsElement = {
-          id: qi.Attachments,
-          data: wK
+        0 !== dw.length && (this.attachmentsElement = {
+          id: Nx.Attachments,
+          data: dw
         })
       }
       createSegment() {
         this.createTracks(), this.maybeCreateTags(), this.maybeCreateAttachments(), this.maybeCreateSeekHead(!1);
-        const KK = {
-          id: qi.Segment,
+        const ww = {
+          id: Nx.Segment,
           size: this.format._options.appendOnly ? -1 : 6,
           data: [this.seekHead, this.segmentInfo, this.tracksElement, this.attachmentsElement, this.tagsElement]
         };
-        if (this.segment = KK, this.format._options.onSegmentHeader && this.writer.startTrackingWrites(), this.ebmlWriter.writeEBML(KK), this.format._options.onSegmentHeader) {
+        if (this.segment = ww, this.format._options.onSegmentHeader && this.writer.startTrackingWrites(), this.ebmlWriter.writeEBML(ww), this.format._options.onSegmentHeader) {
           const {
-            data: KK,
-            start: wK
+            data: ww,
+            start: dw
           } = this.writer.stopTrackingWrites();
-          this.format._options.onSegmentHeader(KK, wK)
+          this.format._options.onSegmentHeader(ww, dw)
         }
       }
       createCues() {
         this.cues = {
-          id: qi.Cues,
+          id: Nx.Cues,
           data: []
         }
       }
       get segmentDataOffset() {
-        return (0, VK.N)(this.segment), this.ebmlWriter.dataOffsets.get(this.segment)
+        return (0, Ow.S)(this.segment), this.ebmlWriter.dataOffsets.get(this.segment)
       }
       allTracksAreKnown() {
-        for (const KK of this.output.tracks)
-          if (!KK.source._closed && !this.trackDatas.some((wK => wK.track === KK))) return !1;
+        for (const ww of this.output.tracks)
+          if (!ww.source._closed && !this.trackDatas.some((dw => dw.track === ww))) return !1;
         return !0
       }
       async getMimeType() {
         await this.allTracksKnown.promise;
-        const KK = this.trackDatas.map((KK => {
-          if ("video" === KK.type) return KK.info.decoderConfig.codec;
-          if ("audio" === KK.type) return KK.info.decoderConfig.codec;
+        const ww = this.trackDatas.map((ww => {
+          if ("video" === ww.type) return ww.info.decoderConfig.codec;
+          if ("audio" === ww.type) return ww.info.decoderConfig.codec;
           return {
             webvtt: "wvtt"
-          } [KK.track.source._codec]
+          } [ww.track.source._codec]
         }));
-        return (KK => {
-          let wK = (KK.hasVideo ? "video/" : KK.hasAudio ? "audio/" : "application/") + (KK.isWebM ? "webm" : "x-matroska");
-          KK.codecStrings.length > 0 && (wK += `; codecs="${[...new Set(KK.codecStrings.filter(Boolean))].join(", ")}"`);
-          return wK
+        return (ww => {
+          let dw = (ww.hasVideo ? "video/" : ww.hasAudio ? "audio/" : "application/") + (ww.isWebM ? "webm" : "x-matroska");
+          ww.codecStrings.length > 0 && (dw += `; codecs="${[...new Set(ww.codecStrings.filter(Boolean))].join(", ")}"`);
+          return dw
         })({
-          isWebM: this.format instanceof yi,
-          hasVideo: this.trackDatas.some((KK => "video" === KK.type)),
-          hasAudio: this.trackDatas.some((KK => "audio" === KK.type)),
-          codecStrings: KK
+          isWebM: this.format instanceof Qx,
+          hasVideo: this.trackDatas.some((ww => "video" === ww.type)),
+          hasAudio: this.trackDatas.some((ww => "audio" === ww.type)),
+          codecStrings: ww
         })
       }
-      getVideoTrackData(KK, wK, iK) {
-        const pK = this.trackDatas.find((wK => wK.track === KK));
-        if (pK) return pK;
-        (0, aK.X)(iK, KK.source._codec), (0, VK.N)(iK), (0, VK.N)(iK.decoderConfig), (0, VK.N)(void 0 !== iK.decoderConfig.codedWidth), (0, VK.N)(void 0 !== iK.decoderConfig.codedHeight);
-        const AK = iK.decoderConfig.displayAspectWidth,
-          XK = iK.decoderConfig.displayAspectHeight,
-          rK = void 0 === AK || void 0 === XK ? null : (0, VK.gd)({
-            num: AK,
-            den: XK
+      getVideoTrackData(ww, dw, xw) {
+        const sw = this.trackDatas.find((dw => dw.track === ww));
+        if (sw) return sw;
+        (0, Kw.Y)(xw, ww.source._codec), (0, Ow.S)(xw), (0, Ow.S)(xw.decoderConfig), (0, Ow.S)(void 0 !== xw.decoderConfig.codedWidth), (0, Ow.S)(void 0 !== xw.decoderConfig.codedHeight);
+        const ow = xw.decoderConfig.displayAspectWidth,
+          vw = xw.decoderConfig.displayAspectHeight,
+          Ww = void 0 === ow || void 0 === vw ? null : (0, Ow.jd)({
+            num: ow,
+            den: vw
           }),
-          QK = {
-            track: KK,
+          Sw = {
+            track: ww,
             type: "video",
             info: {
-              width: iK.decoderConfig.codedWidth,
-              height: iK.decoderConfig.codedHeight,
-              aspectRatio: rK,
-              decoderConfig: iK.decoderConfig,
-              alphaMode: KK.metadata.canBeTransparent || (wK ? !!wK.sideData.alpha : null)
+              width: xw.decoderConfig.codedWidth,
+              height: xw.decoderConfig.codedHeight,
+              aspectRatio: Ww,
+              decoderConfig: xw.decoderConfig,
+              alphaMode: ww.metadata.canBeTransparent || (dw ? !!dw.sideData.alpha : null)
             },
             chunkQueue: [],
             lastWrittenMsTimestamp: null,
-            codecPrivate: iK.decoderConfig.description ?? null,
+            codecPrivate: xw.decoderConfig.description ?? null,
             closed: !1
           };
-        return "vp9" === KK.source._codec ? QK.codecPrivate = new Uint8Array((0, aK.C)(QK.info.decoderConfig.codec)) : "av1" === KK.source._codec ? QK.codecPrivate = new Uint8Array((0, aK.A)(QK.info.decoderConfig.codec)) : "prores" === KK.source._codec && (QK.codecPrivate = VK.ld.encode(iK.decoderConfig.codec)), this.trackDatas.push(QK), this.trackDatas.sort(((KK, wK) => KK.track.id - wK.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), QK
+        return "vp9" === ww.source._codec ? Sw.codecPrivate = new Uint8Array((0, Kw.J)(Sw.info.decoderConfig.codec)) : "av1" === ww.source._codec ? Sw.codecPrivate = new Uint8Array((0, Kw.F)(Sw.info.decoderConfig.codec)) : "prores" === ww.source._codec && (Sw.codecPrivate = Ow.ld.encode(xw.decoderConfig.codec)), this.trackDatas.push(Sw), this.trackDatas.sort(((ww, dw) => ww.track.id - dw.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), Sw
       }
-      getAudioTrackData(KK, wK, iK) {
-        const AK = this.trackDatas.find((wK => wK.track === KK));
-        if (AK) return AK;
-        (0, aK.T)(iK, KK.source._codec), (0, VK.N)(iK), (0, VK.N)(iK.decoderConfig);
-        const XK = {
-          ...iK.decoderConfig
+      getAudioTrackData(ww, dw, xw) {
+        const ow = this.trackDatas.find((dw => dw.track === ww));
+        if (ow) return ow;
+        (0, Kw.V)(xw, ww.source._codec), (0, Ow.S)(xw), (0, Ow.S)(xw.decoderConfig);
+        const vw = {
+          ...xw.decoderConfig
         };
-        let QK = !1;
-        if ("aac" === KK.source._codec && !XK.description) {
-          if (!wK) throw new Error("No AAC description provided; you must therefore provide a priming packet.");
-          const KK = Ui(rK.tempFromBytes(wK.data));
-          if (!KK) throw new Error("Couldn't parse ADTS header from the AAC packet. Make sure the packets are in ADTS format (as specified in ISO 13818-7) when not providing a description, or provide a description (must be an AudioSpecificConfig as specified in ISO 14496-3) and ensure the packets are raw AAC data.");
-          const iK = pK.g[KK.samplingFrequencyIndex],
-            aK = pK.d[KK.channelConfiguration];
-          if (void 0 === iK || void 0 === aK) throw new Error("Invalid ADTS frame header.");
-          XK.description = (0, pK.j)({
-            objectType: KK.objectType,
-            outputSampleRate: iK,
-            outputNumberOfChannels: aK
-          }), QK = !0
+        let Sw = !1;
+        if ("aac" === ww.source._codec && !vw.description) {
+          if (!dw) throw new Error("No AAC description provided; you must therefore provide a priming packet.");
+          const ww = bx(Ww.tempFromBytes(dw.data));
+          if (!ww) throw new Error("Couldn't parse ADTS header from the AAC packet. Make sure the packets are in ADTS format (as specified in ISO 13818-7) when not providing a description, or provide a description (must be an AudioSpecificConfig as specified in ISO 14496-3) and ensure the packets are raw AAC data.");
+          const xw = sw.g[ww.samplingFrequencyIndex],
+            Kw = sw.e[ww.channelConfiguration];
+          if (void 0 === xw || void 0 === Kw) throw new Error("Invalid ADTS frame header.");
+          vw.description = (0, sw.j)({
+            objectType: ww.objectType,
+            outputSampleRate: xw,
+            outputNumberOfChannels: Kw
+          }), Sw = !0
         }
-        const WK = {
-          track: KK,
+        const Cw = {
+          track: ww,
           type: "audio",
           info: {
-            numberOfChannels: iK.decoderConfig.numberOfChannels,
-            sampleRate: iK.decoderConfig.sampleRate,
-            decoderConfig: XK,
-            requiresAdtsStripping: QK
+            numberOfChannels: xw.decoderConfig.numberOfChannels,
+            sampleRate: xw.decoderConfig.sampleRate,
+            decoderConfig: vw,
+            requiresAdtsStripping: Sw
           },
           chunkQueue: [],
           lastWrittenMsTimestamp: null,
-          codecPrivate: XK.description ?? null,
+          codecPrivate: vw.description ?? null,
           closed: !1
         };
-        return this.trackDatas.push(WK), this.trackDatas.sort(((KK, wK) => KK.track.id - wK.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), WK
+        return this.trackDatas.push(Cw), this.trackDatas.sort(((ww, dw) => ww.track.id - dw.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), Cw
       }
-      getSubtitleTrackData(KK, wK) {
-        const iK = this.trackDatas.find((wK => wK.track === KK));
-        if (iK) return iK;
-        (0, aK.U)(wK), (0, VK.N)(wK), (0, VK.N)(wK.config);
-        const pK = {
-          track: KK,
+      getSubtitleTrackData(ww, dw) {
+        const xw = this.trackDatas.find((dw => dw.track === ww));
+        if (xw) return xw;
+        (0, Kw.X)(dw), (0, Ow.S)(dw), (0, Ow.S)(dw.config);
+        const sw = {
+          track: ww,
           type: "subtitle",
           info: {
-            config: wK.config
+            config: dw.config
           },
           chunkQueue: [],
           lastWrittenMsTimestamp: null,
-          codecPrivate: VK.ld.encode(wK.config.description),
+          codecPrivate: Ow.ld.encode(dw.config.description),
           closed: !1
         };
-        return this.trackDatas.push(pK), this.trackDatas.sort(((KK, wK) => KK.track.id - wK.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), pK
+        return this.trackDatas.push(sw), this.trackDatas.sort(((ww, dw) => ww.track.id - dw.track.id)), this.allTracksAreKnown() && this.allTracksKnown.resolve(), sw
       }
-      async addEncodedVideoPacket(KK, wK, iK) {
-        const pK = await this.mutex.acquire();
+      async addEncodedVideoPacket(ww, dw, xw) {
+        const sw = await this.mutex.acquire();
         try {
-          const pK = this.getVideoTrackData(KK, wK, iK);
-          pK.info.alphaMode ??= !!wK.sideData.alpha;
-          let aK = wK.data;
-          if ("prores" === KK.source._codec) {
-            if (aK.byteLength < 8) throw new Error("ProRes packet too small, expected at least 8 bytes.");
-            aK = aK.subarray(8)
+          const sw = this.getVideoTrackData(ww, dw, xw);
+          sw.info.alphaMode ??= !!dw.sideData.alpha;
+          let Kw = dw.data;
+          if ("prores" === ww.source._codec) {
+            if (Kw.byteLength < 8) throw new Error("ProRes packet too small, expected at least 8 bytes.");
+            Kw = Kw.subarray(8)
           }
-          const AK = "key" === wK.type;
-          this.validateTimestamp(pK.track, wK.timestamp, AK);
-          let XK = wK.timestamp,
-            rK = wK.duration;
-          void 0 !== KK.metadata.frameRate && (XK = (0, VK.Uc)(XK, KK.metadata.frameRate), rK = (0, VK.Uc)(rK, KK.metadata.frameRate));
-          const QK = pK.info.alphaMode ? wK.sideData.alpha ?? null : null,
-            WK = this.createInternalChunk(aK, XK, rK, wK.type, QK);
-          "vp9" === KK.source._codec && this.fixVP9ColorSpace(pK, WK), pK.chunkQueue.push(WK), await this.interleaveChunks()
+          const ow = "key" === dw.type;
+          this.validateTimestamp(sw.track, dw.timestamp, ow);
+          let vw = dw.timestamp,
+            Ww = dw.duration;
+          void 0 !== ww.metadata.frameRate && (vw = (0, Ow.Rc)(vw, ww.metadata.frameRate), Ww = (0, Ow.Rc)(Ww, ww.metadata.frameRate));
+          const Sw = sw.info.alphaMode ? dw.sideData.alpha ?? null : null,
+            Cw = this.createInternalChunk(Kw, vw, Ww, dw.type, Sw);
+          "vp9" === ww.source._codec && this.fixVP9ColorSpace(sw, Cw), sw.chunkQueue.push(Cw), await this.interleaveChunks()
         } finally {
-          pK()
+          sw()
         }
       }
-      async addEncodedAudioPacket(KK, wK, iK) {
-        const pK = await this.mutex.acquire();
+      async addEncodedAudioPacket(ww, dw, xw) {
+        const sw = await this.mutex.acquire();
         try {
-          const pK = this.getAudioTrackData(KK, wK, iK);
-          let aK = wK.data;
-          if (pK.info.requiresAdtsStripping) {
-            const KK = Ui(rK.tempFromBytes(aK));
-            if (!KK) throw new Error("Expected ADTS frame, didn't get one.");
-            const wK = null === KK.crcCheck ? 7 : 9;
-            aK = aK.subarray(wK)
+          const sw = this.getAudioTrackData(ww, dw, xw);
+          let Kw = dw.data;
+          if (sw.info.requiresAdtsStripping) {
+            const ww = bx(Ww.tempFromBytes(Kw));
+            if (!ww) throw new Error("Expected ADTS frame, didn't get one.");
+            const dw = null === ww.crcCheck ? 7 : 9;
+            Kw = Kw.subarray(dw)
           }
-          const AK = "key" === wK.type;
-          this.validateTimestamp(pK.track, wK.timestamp, AK);
-          const XK = this.createInternalChunk(aK, wK.timestamp, wK.duration, wK.type);
-          pK.chunkQueue.push(XK), await this.interleaveChunks()
+          const ow = "key" === dw.type;
+          this.validateTimestamp(sw.track, dw.timestamp, ow);
+          const vw = this.createInternalChunk(Kw, dw.timestamp, dw.duration, dw.type);
+          sw.chunkQueue.push(vw), await this.interleaveChunks()
         } finally {
-          pK()
+          sw()
         }
       }
-      async addSubtitleCue(KK, wK, iK) {
-        const pK = await this.mutex.acquire();
+      async addSubtitleCue(ww, dw, xw) {
+        const sw = await this.mutex.acquire();
         try {
-          const pK = this.getSubtitleTrackData(KK, iK);
-          this.validateTimestamp(pK.track, wK.timestamp, !0);
-          let aK = wK.text;
-          const AK = Math.round(1e3 * wK.timestamp);
-          cK.j.lastIndex = 0, aK = aK.replace(cK.j, (KK => {
-            const wK = (0, cK.n)(KK.slice(1, -1)) - AK;
-            return `<${(0,cK.h)(wK)}>`
+          const sw = this.getSubtitleTrackData(ww, xw);
+          this.validateTimestamp(sw.track, dw.timestamp, !0);
+          let Kw = dw.text;
+          const ow = Math.round(1e3 * dw.timestamp);
+          Mw.f.lastIndex = 0, Kw = Kw.replace(Mw.f, (ww => {
+            const dw = (0, Mw.h)(ww.slice(1, -1)) - ow;
+            return `<${(0,Mw.c)(dw)}>`
           }));
-          const XK = VK.ld.encode(aK),
-            rK = `${wK.settings??""}\n${wK.identifier??""}\n${wK.notes??""}`,
-            QK = this.createInternalChunk(XK, wK.timestamp, wK.duration, "key", rK.trim() ? VK.ld.encode(rK) : null);
-          pK.chunkQueue.push(QK), await this.interleaveChunks()
+          const vw = Ow.ld.encode(Kw),
+            Ww = `${dw.settings??""}\n${dw.identifier??""}\n${dw.notes??""}`,
+            Sw = this.createInternalChunk(vw, dw.timestamp, dw.duration, "key", Ww.trim() ? Ow.ld.encode(Ww) : null);
+          sw.chunkQueue.push(Sw), await this.interleaveChunks()
         } finally {
-          pK()
+          sw()
         }
       }
       async interleaveChunks() {
-        let KK = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-        if (KK || this.allTracksAreKnown()) {
-          KK: for (;;) {
-            let wK = null,
-              iK = 1 / 0;
-            for (const aK of this.trackDatas) {
-              if (!KK && 0 === aK.chunkQueue.length && !aK.closed) break KK;
-              aK.chunkQueue.length > 0 && aK.chunkQueue[0].timestamp < iK && (wK = aK, iK = aK.chunkQueue[0].timestamp)
+        let ww = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+        if (ww || this.allTracksAreKnown()) {
+          ww: for (;;) {
+            let dw = null,
+              xw = 1 / 0;
+            for (const Kw of this.trackDatas) {
+              if (!ww && 0 === Kw.chunkQueue.length && !Kw.closed) break ww;
+              Kw.chunkQueue.length > 0 && Kw.chunkQueue[0].timestamp < xw && (dw = Kw, xw = Kw.chunkQueue[0].timestamp)
             }
-            if (!wK) break;
-            const pK = wK.chunkQueue.shift();
-            this.writeBlock(wK, pK)
+            if (!dw) break;
+            const sw = dw.chunkQueue.shift();
+            this.writeBlock(dw, sw)
           }
-          KK || await this.writer.flush()
+          ww || await this.writer.flush()
         }
       }
-      fixVP9ColorSpace(KK, wK) {
-        if ("key" !== wK.type) return;
-        if (!KK.info.decoderConfig.colorSpace || !KK.info.decoderConfig.colorSpace.matrix) return;
-        const iK = new RK.e(wK.data);
-        iK.skipBits(2);
-        const pK = iK.readBits(1),
-          aK = (iK.readBits(1) << 1) + pK;
-        3 === aK && iK.skipBits(1);
-        if (iK.readBits(1)) return;
-        if (0 !== iK.readBits(1)) return;
-        iK.skipBits(2);
-        if (4817730 !== iK.readBits(24)) return;
-        aK >= 2 && iK.skipBits(1);
-        const AK = {
+      fixVP9ColorSpace(ww, dw) {
+        if ("key" !== dw.type) return;
+        if (!ww.info.decoderConfig.colorSpace || !ww.info.decoderConfig.colorSpace.matrix) return;
+        const xw = new tw.b(dw.data);
+        xw.skipBits(2);
+        const sw = xw.readBits(1),
+          Kw = (xw.readBits(1) << 1) + sw;
+        3 === Kw && xw.skipBits(1);
+        if (xw.readBits(1)) return;
+        if (0 !== xw.readBits(1)) return;
+        xw.skipBits(2);
+        if (4817730 !== xw.readBits(24)) return;
+        Kw >= 2 && xw.skipBits(1);
+        const ow = {
           rgb: 7,
           bt709: 2,
           bt470bg: 1,
           smpte170m: 3
-        } [KK.info.decoderConfig.colorSpace.matrix];
-        (0, VK.Dd)(wK.data, iK.pos, iK.pos + 3, AK)
+        } [ww.info.decoderConfig.colorSpace.matrix];
+        (0, Ow.Ad)(dw.data, xw.pos, xw.pos + 3, ow)
       }
-      createInternalChunk(KK, wK, iK, pK) {
+      createInternalChunk(ww, dw, xw, sw) {
         return {
-          data: KK,
-          type: pK,
-          timestamp: wK,
-          duration: iK,
+          data: ww,
+          type: sw,
+          timestamp: dw,
+          duration: xw,
           additions: arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null
         }
       }
-      writeBlock(KK, wK) {
+      writeBlock(ww, dw) {
         this.segment || this.createSegment();
-        const iK = Math.round(1e3 * wK.timestamp),
-          pK = this.trackDatas.every((iK => {
-            if (KK === iK) return "key" === wK.type;
-            const pK = iK.chunkQueue[0];
-            return pK ? "key" === pK.type : iK.closed
+        const xw = Math.round(1e3 * dw.timestamp),
+          sw = this.trackDatas.every((xw => {
+            if (ww === xw) return "key" === dw.type;
+            const sw = xw.chunkQueue[0];
+            return sw ? "key" === sw.type : xw.closed
           }));
-        let aK = !1;
+        let Kw = !1;
         if (this.currentCluster) {
-          (0, VK.N)(null !== this.currentClusterStartMsTimestamp), (0, VK.N)(null !== this.currentClusterMaxMsTimestamp);
-          const KK = iK - this.currentClusterStartMsTimestamp;
-          aK = pK && iK > this.currentClusterMaxMsTimestamp && KK >= 1e3 * (this.format._options.minimumClusterDuration ?? 1) || KK > 32767
-        } else aK = !0;
-        aK && this.createNewCluster(iK);
-        const AK = iK - this.currentClusterStartMsTimestamp;
-        if (AK < -32768) {
+          (0, Ow.S)(null !== this.currentClusterStartMsTimestamp), (0, Ow.S)(null !== this.currentClusterMaxMsTimestamp);
+          const ww = xw - this.currentClusterStartMsTimestamp;
+          Kw = sw && xw > this.currentClusterMaxMsTimestamp && ww >= 1e3 * (this.format._options.minimumClusterDuration ?? 1) || ww > 32767
+        } else Kw = !0;
+        Kw && this.createNewCluster(xw);
+        const ow = xw - this.currentClusterStartMsTimestamp;
+        if (ow < -32768) {
           if (!this.warnedAboutTooNegativeTimestamp) {
-            const KK = this.format instanceof yi ? "WebM" : "Matroska";
-            XK.c._warn(`Packets had to be discarded because their timestamp is too negative to represent in ${KK}.`), this.warnedAboutTooNegativeTimestamp = !0
+            const ww = this.format instanceof Qx ? "WebM" : "Matroska";
+            vw.d._warn(`Packets had to be discarded because their timestamp is too negative to represent in ${ww}.`), this.warnedAboutTooNegativeTimestamp = !0
           }
           return
         }
-        const rK = new Uint8Array(4),
-          QK = new DataView(rK.buffer);
-        QK.setUint8(0, 128 | KK.track.id), QK.setInt16(1, AK, !1);
-        const WK = Math.round(1e3 * wK.duration);
-        if (!!wK.additions || "subtitle" === KK.type) {
-          const pK = {
-            id: qi.BlockGroup,
+        const Ww = new Uint8Array(4),
+          Sw = new DataView(Ww.buffer);
+        Sw.setUint8(0, 128 | ww.track.id), Sw.setInt16(1, ow, !1);
+        const Cw = Math.round(1e3 * dw.duration);
+        if (!!dw.additions || "subtitle" === ww.type) {
+          const sw = {
+            id: Nx.BlockGroup,
             data: [{
-              id: qi.Block,
-              data: [rK, wK.data]
-            }, "delta" === wK.type ? {
-              id: qi.ReferenceBlock,
-              data: new ui(KK.lastWrittenMsTimestamp - iK)
-            } : null, wK.additions ? {
-              id: qi.BlockAdditions,
+              id: Nx.Block,
+              data: [Ww, dw.data]
+            }, "delta" === dw.type ? {
+              id: Nx.ReferenceBlock,
+              data: new Vx(ww.lastWrittenMsTimestamp - xw)
+            } : null, dw.additions ? {
+              id: Nx.BlockAdditions,
               data: [{
-                id: qi.BlockMore,
+                id: Nx.BlockMore,
                 data: [{
-                  id: qi.BlockAddID,
+                  id: Nx.BlockAddID,
                   data: 1
                 }, {
-                  id: qi.BlockAdditional,
-                  data: wK.additions
+                  id: Nx.BlockAdditional,
+                  data: dw.additions
                 }]
               }]
-            } : null, WK > 0 ? {
-              id: qi.BlockDuration,
-              data: WK
+            } : null, Cw > 0 ? {
+              id: Nx.BlockDuration,
+              data: Cw
             } : null]
           };
-          this.ebmlWriter.writeEBML(pK)
+          this.ebmlWriter.writeEBML(sw)
         } else {
-          QK.setUint8(3, Number("key" === wK.type) << 7);
-          const KK = {
-            id: qi.SimpleBlock,
-            data: [rK, wK.data]
+          Sw.setUint8(3, Number("key" === dw.type) << 7);
+          const ww = {
+            id: Nx.SimpleBlock,
+            data: [Ww, dw.data]
           };
-          this.ebmlWriter.writeEBML(KK)
+          this.ebmlWriter.writeEBML(ww)
         }
-        this.startTimestamp = Math.min(this.startTimestamp, iK), this.endTimestamp = Math.max(this.endTimestamp, iK + WK), KK.lastWrittenMsTimestamp = iK, this.trackDatasInCurrentCluster.has(KK) || this.trackDatasInCurrentCluster.set(KK, {
-          firstMsTimestamp: iK
-        }), this.currentClusterMaxMsTimestamp = Math.max(this.currentClusterMaxMsTimestamp, iK)
+        this.startTimestamp = Math.min(this.startTimestamp, xw), this.endTimestamp = Math.max(this.endTimestamp, xw + Cw), ww.lastWrittenMsTimestamp = xw, this.trackDatasInCurrentCluster.has(ww) || this.trackDatasInCurrentCluster.set(ww, {
+          firstMsTimestamp: xw
+        }), this.currentClusterMaxMsTimestamp = Math.max(this.currentClusterMaxMsTimestamp, xw)
       }
-      createNewCluster(KK) {
-        KK = Math.max(0, KK), this.currentCluster && this.finalizeCurrentCluster(), this.format._options.onCluster && this.writer.startTrackingWrites(), this.currentCluster = {
-          id: qi.Cluster,
+      createNewCluster(ww) {
+        ww = Math.max(0, ww), this.currentCluster && this.finalizeCurrentCluster(), this.format._options.onCluster && this.writer.startTrackingWrites(), this.currentCluster = {
+          id: Nx.Cluster,
           size: this.format._options.appendOnly ? -1 : 5,
           data: [{
-            id: qi.Timestamp,
-            data: KK
+            id: Nx.Timestamp,
+            data: ww
           }]
-        }, this.ebmlWriter.writeEBML(this.currentCluster), this.currentClusterStartMsTimestamp = KK, this.currentClusterMaxMsTimestamp = KK, this.trackDatasInCurrentCluster.clear()
+        }, this.ebmlWriter.writeEBML(this.currentCluster), this.currentClusterStartMsTimestamp = ww, this.currentClusterMaxMsTimestamp = ww, this.trackDatasInCurrentCluster.clear()
       }
       finalizeCurrentCluster() {
-        if ((0, VK.N)(this.currentCluster), !this.format._options.appendOnly) {
-          const KK = this.writer.getPos() - this.ebmlWriter.dataOffsets.get(this.currentCluster),
-            wK = this.writer.getPos();
-          this.writer.seek(this.ebmlWriter.offsets.get(this.currentCluster) + 4), this.ebmlWriter.writeVarInt(KK, 5), this.writer.seek(wK)
+        if ((0, Ow.S)(this.currentCluster), !this.format._options.appendOnly) {
+          const ww = this.writer.getPos() - this.ebmlWriter.dataOffsets.get(this.currentCluster),
+            dw = this.writer.getPos();
+          this.writer.seek(this.ebmlWriter.offsets.get(this.currentCluster) + 4), this.ebmlWriter.writeVarInt(ww, 5), this.writer.seek(dw)
         }
         if (this.format._options.onCluster) {
-          (0, VK.N)(null !== this.currentClusterStartMsTimestamp);
+          (0, Ow.S)(null !== this.currentClusterStartMsTimestamp);
           const {
-            data: KK,
-            start: wK
+            data: ww,
+            start: dw
           } = this.writer.stopTrackingWrites();
-          this.format._options.onCluster(KK, wK, this.currentClusterStartMsTimestamp / 1e3)
+          this.format._options.onCluster(ww, dw, this.currentClusterStartMsTimestamp / 1e3)
         }
-        const KK = this.ebmlWriter.offsets.get(this.currentCluster) - this.segmentDataOffset,
-          wK = new Map;
-        for (const [pK, {
-            firstMsTimestamp: aK
-          }] of this.trackDatasInCurrentCluster) wK.has(aK) || wK.set(aK, []), wK.get(aK).push(pK);
-        const iK = [...wK.entries()].sort(((KK, wK) => KK[0] - wK[0]));
-        for (const [pK, aK] of iK)(0, VK.N)(this.cues), this.cues.data.push({
-          id: qi.CuePoint,
+        const ww = this.ebmlWriter.offsets.get(this.currentCluster) - this.segmentDataOffset,
+          dw = new Map;
+        for (const [sw, {
+            firstMsTimestamp: Kw
+          }] of this.trackDatasInCurrentCluster) dw.has(Kw) || dw.set(Kw, []), dw.get(Kw).push(sw);
+        const xw = [...dw.entries()].sort(((ww, dw) => ww[0] - dw[0]));
+        for (const [sw, Kw] of xw)(0, Ow.S)(this.cues), this.cues.data.push({
+          id: Nx.CuePoint,
           data: [{
-            id: qi.CueTime,
-            data: Math.max(0, pK)
-          }, ...aK.map((wK => ({
-            id: qi.CueTrackPositions,
+            id: Nx.CueTime,
+            data: Math.max(0, sw)
+          }, ...Kw.map((dw => ({
+            id: Nx.CueTrackPositions,
             data: [{
-              id: qi.CueTrack,
-              data: wK.track.id
+              id: Nx.CueTrack,
+              data: dw.track.id
             }, {
-              id: qi.CueClusterPosition,
-              data: KK
+              id: Nx.CueClusterPosition,
+              data: ww
             }]
           })))]
         })
       }
-      async onTrackClose(KK) {
-        const wK = await this.mutex.acquire(),
-          iK = this.trackDatas.find((wK => wK.track === KK));
-        iK && (iK.closed = !0), this.allTracksAreKnown() && this.allTracksKnown.resolve(), await this.interleaveChunks(), wK()
+      async onTrackClose(ww) {
+        const dw = await this.mutex.acquire(),
+          xw = this.trackDatas.find((dw => dw.track === ww));
+        xw && (xw.closed = !0), this.allTracksAreKnown() && this.allTracksKnown.resolve(), await this.interleaveChunks(), dw()
       }
       async finalize() {
-        const KK = await this.mutex.acquire();
+        const ww = await this.mutex.acquire();
         this.allTracksKnown.resolve();
-        for (const wK of this.trackDatas) wK.closed = !0;
-        if (this.segment || this.createSegment(), await this.interleaveChunks(!0), this.currentCluster && this.finalizeCurrentCluster(), (0, VK.N)(this.cues), this.ebmlWriter.writeEBML(this.cues), !this.format._options.appendOnly) {
-          const KK = this.writer.getPos() - this.segmentDataOffset;
-          this.writer.seek(this.ebmlWriter.offsets.get(this.segment) + 4), this.ebmlWriter.writeVarInt(KK, 6);
-          const wK = this.startTimestamp === 1 / 0 ? 0 : this.endTimestamp;
-          this.segmentDuration.data = new Pi(wK), this.writer.seek(this.ebmlWriter.offsets.get(this.segmentDuration)), this.ebmlWriter.writeEBML(this.segmentDuration), (0, VK.N)(this.seekHead), this.writer.seek(this.ebmlWriter.offsets.get(this.seekHead)), this.maybeCreateSeekHead(!0), this.ebmlWriter.writeEBML(this.seekHead)
+        for (const dw of this.trackDatas) dw.closed = !0;
+        if (this.segment || this.createSegment(), await this.interleaveChunks(!0), this.currentCluster && this.finalizeCurrentCluster(), (0, Ow.S)(this.cues), this.ebmlWriter.writeEBML(this.cues), !this.format._options.appendOnly) {
+          const ww = this.writer.getPos() - this.segmentDataOffset;
+          this.writer.seek(this.ebmlWriter.offsets.get(this.segment) + 4), this.ebmlWriter.writeVarInt(ww, 6);
+          const dw = this.startTimestamp === 1 / 0 ? 0 : this.endTimestamp;
+          this.segmentDuration.data = new nx(dw), this.writer.seek(this.ebmlWriter.offsets.get(this.segmentDuration)), this.ebmlWriter.writeEBML(this.segmentDuration), (0, Ow.S)(this.seekHead), this.writer.seek(this.ebmlWriter.offsets.get(this.seekHead)), this.maybeCreateSeekHead(!0), this.ebmlWriter.writeEBML(this.seekHead)
         }
-        KK()
+        ww()
       }
     }
-    const Di = new Uint32Array(256);
-    for (let zi = 0; zi < 256; zi++) {
-      let KK = zi << 24;
-      for (let wK = 0; wK < 8; wK++) KK = 2147483648 & KK ? KK << 1 ^ 79764919 : KK << 1;
-      Di[zi] = KK >>> 0 & 4294967295
+    const Ux = new Uint32Array(256);
+    for (let Rx = 0; Rx < 256; Rx++) {
+      let ww = Rx << 24;
+      for (let dw = 0; dw < 8; dw++) ww = 2147483648 & ww ? ww << 1 ^ 79764919 : ww << 1;
+      Ux[Rx] = ww >>> 0 & 4294967295
     }
     new Uint8Array([9, 240]), new Uint8Array([70, 1]);
-    const Ji = new Uint32Array(256);
-    for (let zi = 0; zi < 256; zi++) {
-      let KK = zi << 24;
-      for (let wK = 0; wK < 8; wK++) KK = 2147483648 & KK ? KK << 1 ^ 79764919 : KK << 1;
-      Ji[zi] = KK >>> 0 & 4294967295
+    const ix = new Uint32Array(256);
+    for (let Rx = 0; Rx < 256; Rx++) {
+      let ww = Rx << 24;
+      for (let dw = 0; dw < 8; dw++) ww = 2147483648 & ww ? ww << 1 ^ 79764919 : ww << 1;
+      ix[Rx] = ww >>> 0 & 4294967295
     }
-    const Mi = KK => {
-        let wK = 4294967295;
-        for (let iK = 0; iK < KK.length; iK++) {
-          const pK = KK[iK];
-          wK = (wK << 8 ^ Ji[wK >>> 24 ^ pK]) >>> 0
+    const ax = ww => {
+        let dw = 4294967295;
+        for (let xw = 0; xw < ww.length; xw++) {
+          const sw = ww[xw];
+          dw = (dw << 8 ^ ix[dw >>> 24 ^ sw]) >>> 0
         }
-        return wK
+        return dw
       },
-      Oi = new Uint8Array(16);
+      Ax = new Uint8Array(16);
     {
-      const KK = (0, VK.qd)(Oi);
-      Oi[0] = 0, KK.setUint16(1, 45069, !1), KK.setUint16(3, 1, !1), Oi[5] = 193, Oi[6] = 0, Oi[7] = 0, KK.setUint16(8, 1, !1), KK.setUint16(10, 61440, !1), KK.setUint32(12, Mi(Oi.subarray(0, 12)), !1)
+      const ww = (0, Ow.qd)(Ax);
+      Ax[0] = 0, ww.setUint16(1, 45069, !1), ww.setUint16(3, 1, !1), Ax[5] = 193, Ax[6] = 0, Ax[7] = 0, ww.setUint16(8, 1, !1), ww.setUint16(10, 61440, !1), ww.setUint32(12, ax(Ax.subarray(0, 12)), !1)
     }
-    var di;
-    iK(43402);
-    ! function(KK) {
-      KK[KK.PCM = 1] = "PCM", KK[KK.IEEE_FLOAT = 3] = "IEEE_FLOAT", KK[KK.ALAW = 6] = "ALAW", KK[KK.MULAW = 7] = "MULAW", KK[KK.EXTENSIBLE = 65534] = "EXTENSIBLE"
-    }(di || (di = {}));
-    iK(43409), iK(43417), iK(43320);
-    class fi {
+    var jx;
+    xw(43458);
+    ! function(ww) {
+      ww[ww.PCM = 1] = "PCM", ww[ww.IEEE_FLOAT = 3] = "IEEE_FLOAT", ww[ww.ALAW = 6] = "ALAW", ww[ww.MULAW = 7] = "MULAW", ww[ww.EXTENSIBLE = 65534] = "EXTENSIBLE"
+    }(jx || (jx = {}));
+    xw(43463), xw(43475), xw(43385);
+    class hx {
       get supportsVideoRotationMetadata() {
         return this.supportsVideoTransformationMetadata
       }
       getSupportedVideoCodecs() {
-        return this.getSupportedCodecs().filter((KK => aK.o.includes(KK)))
+        return this.getSupportedCodecs().filter((ww => Kw.t.includes(ww)))
       }
       getSupportedAudioCodecs() {
-        return this.getSupportedCodecs().filter((KK => aK.b.includes(KK)))
+        return this.getSupportedCodecs().filter((ww => Kw.c.includes(ww)))
       }
       getSupportedSubtitleCodecs() {
-        return this.getSupportedCodecs().filter((KK => aK.l.includes(KK)))
+        return this.getSupportedCodecs().filter((ww => Kw.p.includes(ww)))
       }
-      _codecUnsupportedHint(KK) {
+      _codecUnsupportedHint(ww) {
         return ""
       }
       _isFragmentedIsobmff() {
         return !1
       }
     }
-    class ei extends fi {
+    class qx extends hx {
       constructor() {
-        let KK = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        if (!KK || "object" !== typeof KK) throw new TypeError("options must be an object.");
-        if (void 0 !== KK.fastStart && ![!1, "in-memory", "reserve", "fragmented"].includes(KK.fastStart)) throw new TypeError("options.fastStart, when provided, must be false, 'in-memory', 'reserve', or 'fragmented'.");
-        if (void 0 !== KK.minimumFragmentDuration && (!(0, VK.Zb)(KK.minimumFragmentDuration) || KK.minimumFragmentDuration < 0)) throw new TypeError("options.minimumFragmentDuration, when provided, must be a non-negative number.");
-        if (void 0 !== KK.onFtyp && "function" !== typeof KK.onFtyp) throw new TypeError("options.onFtyp, when provided, must be a function.");
-        if (void 0 !== KK.onMoov && "function" !== typeof KK.onMoov) throw new TypeError("options.onMoov, when provided, must be a function.");
-        if (void 0 !== KK.onMdat && "function" !== typeof KK.onMdat) throw new TypeError("options.onMdat, when provided, must be a function.");
-        if (void 0 !== KK.onMoof && "function" !== typeof KK.onMoof) throw new TypeError("options.onMoof, when provided, must be a function.");
-        if (void 0 !== KK.metadataFormat && !["mdir", "mdta", "udta", "auto"].includes(KK.metadataFormat)) throw new TypeError("options.metadataFormat, when provided, must be either 'auto', 'mdir', 'mdta', or 'udta'.");
-        super(), this._options = KK
+        let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        if (!ww || "object" !== typeof ww) throw new TypeError("options must be an object.");
+        if (void 0 !== ww.fastStart && ![!1, "in-memory", "reserve", "fragmented"].includes(ww.fastStart)) throw new TypeError("options.fastStart, when provided, must be false, 'in-memory', 'reserve', or 'fragmented'.");
+        if (void 0 !== ww.minimumFragmentDuration && (!(0, Ow._b)(ww.minimumFragmentDuration) || ww.minimumFragmentDuration < 0)) throw new TypeError("options.minimumFragmentDuration, when provided, must be a non-negative number.");
+        if (void 0 !== ww.onFtyp && "function" !== typeof ww.onFtyp) throw new TypeError("options.onFtyp, when provided, must be a function.");
+        if (void 0 !== ww.onMoov && "function" !== typeof ww.onMoov) throw new TypeError("options.onMoov, when provided, must be a function.");
+        if (void 0 !== ww.onMdat && "function" !== typeof ww.onMdat) throw new TypeError("options.onMdat, when provided, must be a function.");
+        if (void 0 !== ww.onMoof && "function" !== typeof ww.onMoof) throw new TypeError("options.onMoof, when provided, must be a function.");
+        if (void 0 !== ww.metadataFormat && !["mdir", "mdta", "udta", "auto"].includes(ww.metadataFormat)) throw new TypeError("options.metadataFormat, when provided, must be either 'auto', 'mdir', 'mdta', or 'udta'.");
+        super(), this._options = ww
       }
       getSupportedTrackCounts() {
-        const KK = 2 ** 32 - 1;
+        const ww = 2 ** 32 - 1;
         return {
           video: {
             min: 0,
-            max: KK
+            max: ww
           },
           audio: {
             min: 0,
-            max: KK
+            max: ww
           },
           subtitle: {
             min: 0,
-            max: KK
+            max: ww
           },
           total: {
             min: 0,
-            max: KK
+            max: ww
           }
         }
       }
@@ -6183,16 +6183,16 @@ export const modules = {
       get negativeTimestampSupport() {
         return "full"
       }
-      _createMuxer(KK) {
-        return new Ri(KK, this)
+      _createMuxer(ww) {
+        return new cx(ww, this)
       }
       _isFragmentedIsobmff() {
         return "fragmented" === this._options.fastStart
       }
     }
-    class oi extends ei {
-      constructor(KK) {
-        super(KK)
+    class ux extends qx {
+      constructor(ww) {
+        super(ww)
       }
       get _name() {
         return "MP4"
@@ -6204,15 +6204,15 @@ export const modules = {
         return "video/mp4"
       }
       getSupportedCodecs() {
-        return [...aK.o, ...aK.f, "pcm-s16", "pcm-s16be", "pcm-s24", "pcm-s24be", "pcm-s32", "pcm-s32be", "pcm-f32", "pcm-f32be", "pcm-f64", "pcm-f64be", ...aK.l]
+        return [...Kw.t, ...Kw.k, "pcm-s16", "pcm-s16be", "pcm-s24", "pcm-s24be", "pcm-s32", "pcm-s32be", "pcm-f32", "pcm-f32be", "pcm-f64", "pcm-f64be", ...Kw.p]
       }
-      _codecUnsupportedHint(KK) {
-        return (new Zi).getSupportedCodecs().includes(KK) ? " Switching to MOV will grant support for this codec." : ""
+      _codecUnsupportedHint(ww) {
+        return (new lx).getSupportedCodecs().includes(ww) ? " Switching to MOV will grant support for this codec." : ""
       }
     }
-    class Fi extends ei {
-      constructor(KK) {
-        super(KK)
+    class rx extends qx {
+      constructor(ww) {
+        super(ww)
       }
       get _name() {
         return "CMAF"
@@ -6224,12 +6224,12 @@ export const modules = {
         return "video/mp4"
       }
       getSupportedCodecs() {
-        return [...aK.o, ...aK.f, "pcm-s16", "pcm-s16be", "pcm-s24", "pcm-s24be", "pcm-s32", "pcm-s32be", "pcm-f32", "pcm-f32be", "pcm-f64", "pcm-f64be", ...aK.l]
+        return [...Kw.t, ...Kw.k, "pcm-s16", "pcm-s16be", "pcm-s24", "pcm-s24be", "pcm-s32", "pcm-s32be", "pcm-f32", "pcm-f32be", "pcm-f64", "pcm-f64be", ...Kw.p]
       }
     }
-    class Zi extends ei {
-      constructor(KK) {
-        super(KK)
+    class lx extends qx {
+      constructor(ww) {
+        super(ww)
       }
       get _name() {
         return "MOV"
@@ -6241,47 +6241,47 @@ export const modules = {
         return "video/quicktime"
       }
       getSupportedCodecs() {
-        return [...aK.o, ...aK.b]
+        return [...Kw.t, ...Kw.c]
       }
-      _codecUnsupportedHint(KK) {
-        return (new oi).getSupportedCodecs().includes(KK) ? " Switching to MP4 will grant support for this codec." : ""
+      _codecUnsupportedHint(ww) {
+        return (new ux).getSupportedCodecs().includes(ww) ? " Switching to MP4 will grant support for this codec." : ""
       }
     }
-    class xi extends fi {
+    class kx extends hx {
       constructor() {
-        let KK = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        if (!KK || "object" !== typeof KK) throw new TypeError("options must be an object.");
-        if (void 0 !== KK.appendOnly && "boolean" !== typeof KK.appendOnly) throw new TypeError("options.appendOnly, when provided, must be a boolean.");
-        if (void 0 !== KK.minimumClusterDuration && (!(0, VK.Zb)(KK.minimumClusterDuration) || KK.minimumClusterDuration < 0)) throw new TypeError("options.minimumClusterDuration, when provided, must be a non-negative number.");
-        if (void 0 !== KK.onEbmlHeader && "function" !== typeof KK.onEbmlHeader) throw new TypeError("options.onEbmlHeader, when provided, must be a function.");
-        if (void 0 !== KK.onSegmentHeader && "function" !== typeof KK.onSegmentHeader) throw new TypeError("options.onHeader, when provided, must be a function.");
-        if (void 0 !== KK.onCluster && "function" !== typeof KK.onCluster) throw new TypeError("options.onCluster, when provided, must be a function.");
-        super(), this._options = KK
+        let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        if (!ww || "object" !== typeof ww) throw new TypeError("options must be an object.");
+        if (void 0 !== ww.appendOnly && "boolean" !== typeof ww.appendOnly) throw new TypeError("options.appendOnly, when provided, must be a boolean.");
+        if (void 0 !== ww.minimumClusterDuration && (!(0, Ow._b)(ww.minimumClusterDuration) || ww.minimumClusterDuration < 0)) throw new TypeError("options.minimumClusterDuration, when provided, must be a non-negative number.");
+        if (void 0 !== ww.onEbmlHeader && "function" !== typeof ww.onEbmlHeader) throw new TypeError("options.onEbmlHeader, when provided, must be a function.");
+        if (void 0 !== ww.onSegmentHeader && "function" !== typeof ww.onSegmentHeader) throw new TypeError("options.onHeader, when provided, must be a function.");
+        if (void 0 !== ww.onCluster && "function" !== typeof ww.onCluster) throw new TypeError("options.onCluster, when provided, must be a function.");
+        super(), this._options = ww
       }
-      _createMuxer(KK) {
-        return new Ci(KK, this)
+      _createMuxer(ww) {
+        return new Tx(ww, this)
       }
       get _name() {
         return "Matroska"
       }
       getSupportedTrackCounts() {
-        const KK = 127;
+        const ww = 127;
         return {
           video: {
             min: 0,
-            max: KK
+            max: ww
           },
           audio: {
             min: 0,
-            max: KK
+            max: ww
           },
           subtitle: {
             min: 0,
-            max: KK
+            max: ww
           },
           total: {
             min: 0,
-            max: KK
+            max: ww
           }
         }
       }
@@ -6292,7 +6292,7 @@ export const modules = {
         return "video/x-matroska"
       }
       getSupportedCodecs() {
-        return [...aK.o, ...aK.f, ...aK.k.filter((KK => !["pcm-s8", "pcm-f32be", "pcm-f64be", "ulaw", "alaw"].includes(KK))), ...aK.l]
+        return [...Kw.t, ...Kw.k, ...Kw.n.filter((ww => !["pcm-s8", "pcm-f32be", "pcm-f64be", "ulaw", "alaw"].includes(ww))), ...Kw.p]
       }
       get supportsVideoTransformationMetadata() {
         return !1
@@ -6304,12 +6304,12 @@ export const modules = {
         return "prefer-non-negative"
       }
     }
-    class yi extends xi {
-      constructor(KK) {
-        super(KK)
+    class Qx extends kx {
+      constructor(ww) {
+        super(ww)
       }
       getSupportedCodecs() {
-        return [...aK.o.filter((KK => ["vp8", "vp9", "av1"].includes(KK))), ...aK.b.filter((KK => ["opus", "vorbis"].includes(KK))), ...aK.l]
+        return [...Kw.t.filter((ww => ["vp8", "vp9", "av1"].includes(ww))), ...Kw.c.filter((ww => ["opus", "vorbis"].includes(ww))), ...Kw.p]
       }
       get _name() {
         return "WebM"
@@ -6320,28 +6320,28 @@ export const modules = {
       get mimeType() {
         return "video/webm"
       }
-      _codecUnsupportedHint(KK) {
-        return (new xi).getSupportedCodecs().includes(KK) ? " Switching to MKV will grant support for this codec." : ""
+      _codecUnsupportedHint(ww) {
+        return (new kx).getSupportedCodecs().includes(ww) ? " Switching to MKV will grant support for this codec." : ""
       }
     }
   },
-  43320: (KK, wK, iK) => {
-    iK.d(wK, {
-      b: () => uK
+  43385: (ww, dw, xw) => {
+    xw.d(dw, {
+      b: () => Vw
     });
-    var pK = iK(43325),
-      aK = iK(43332),
-      AK = iK(43335),
-      XK = iK(43417),
-      VK = iK(43392),
-      rK = iK(43383),
-      QK = iK(43368),
-      WK = iK(43402),
-      UK = iK(43360);
-    const vK = ["video", "audio", "subtitle"];
-    class sK {
-      constructor(KK, wK, iK, pK, aK) {
-        this.id = KK, this.output = wK, this.type = iK, this.source = pK, this.metadata = aK
+    var sw = xw(43392),
+      Kw = xw(43399),
+      ow = xw(43402),
+      vw = xw(43475),
+      Ow = xw(43449),
+      Ww = xw(43441),
+      Sw = xw(43432),
+      Cw = xw(43458),
+      Hw = xw(43426);
+    const bw = ["video", "audio", "subtitle"];
+    class mw {
+      constructor(ww, dw, xw, sw, Kw) {
+        this.id = ww, this.output = dw, this.type = xw, this.source = sw, this.metadata = Kw
       }
       isVideoTrack() {
         return "video" === this.type
@@ -6352,95 +6352,95 @@ export const modules = {
       isSubtitleTrack() {
         return "subtitle" === this.type
       }
-      canBePairedWith(KK) {
-        if (!(KK instanceof sK)) throw new TypeError("other must be an OutputTrack.");
-        if (this === KK) return !1;
-        const wK = (0, pK.pd)(this.metadata.group),
-          iK = (0, pK.pd)(KK.metadata.group);
-        for (const pK of wK) {
-          if (this.type !== KK.type && iK.some((KK => pK === KK))) return !0;
-          if (iK.some((KK => pK._pairedGroups.has(KK)))) return !0
+      canBePairedWith(ww) {
+        if (!(ww instanceof mw)) throw new TypeError("other must be an OutputTrack.");
+        if (this === ww) return !1;
+        const dw = (0, sw.nd)(this.metadata.group),
+          xw = (0, sw.nd)(ww.metadata.group);
+        for (const sw of dw) {
+          if (this.type !== ww.type && xw.some((ww => sw === ww))) return !0;
+          if (xw.some((ww => sw._pairedGroups.has(ww)))) return !0
         }
         return !1
       }
     }
-    class jK extends sK {
-      constructor(KK, wK, iK, pK) {
-        super(KK, wK, "video", iK, pK)
+    class Dw extends mw {
+      constructor(ww, dw, xw, sw) {
+        super(ww, dw, "video", xw, sw)
       }
     }
-    class tK extends sK {
-      constructor(KK, wK, iK, pK) {
-        super(KK, wK, "audio", iK, pK)
+    class Yw extends mw {
+      constructor(ww, dw, xw, sw) {
+        super(ww, dw, "audio", xw, sw)
       }
     }
-    class RK extends sK {
-      constructor(KK, wK, iK, pK) {
-        super(KK, wK, "subtitle", iK, pK)
+    class tw extends mw {
+      constructor(ww, dw, xw, sw) {
+        super(ww, dw, "subtitle", xw, sw)
       }
     }
-    class cK {
+    class Mw {
       constructor() {
         this._pairedGroups = new Set
       }
-      pairWith(KK) {
-        if (!(KK instanceof cK)) throw new TypeError("other must be an OutputTrackGroup.");
-        if (this === KK) throw new TypeError("Cannot pair a group with itself.");
-        this._pairedGroups.add(KK), KK._pairedGroups.add(this)
+      pairWith(ww) {
+        if (!(ww instanceof Mw)) throw new TypeError("other must be an OutputTrackGroup.");
+        if (this === ww) throw new TypeError("Cannot pair a group with itself.");
+        this._pairedGroups.add(ww), ww._pairedGroups.add(this)
       }
     }
-    const PK = KK => {
-      if (!KK || "object" !== typeof KK) throw new TypeError("metadata must be an object.");
-      if (void 0 !== KK.languageCode && !(0, pK.Ob)(KK.languageCode)) throw new TypeError("metadata.languageCode, when provided, must be a three-letter, ISO 639-2/T language code.");
-      if (void 0 !== KK.name && "string" !== typeof KK.name) throw new TypeError("metadata.name, when provided, must be a string.");
-      if (void 0 !== KK.disposition && (0, aK.n)(KK.disposition), void 0 !== KK.maximumPacketCount && (!Number.isInteger(KK.maximumPacketCount) || KK.maximumPacketCount < 0)) throw new TypeError("metadata.maximumPacketCount, when provided, must be a non-negative integer.");
-      if (void 0 !== KK.bitrate && (!Number.isFinite(KK.bitrate) || KK.bitrate < 0)) throw new TypeError("metadata.bitrate, when provided, must be a non-negative number.");
-      if (void 0 !== KK.averageBitrate && (!Number.isFinite(KK.averageBitrate) || KK.averageBitrate < 0)) throw new TypeError("metadata.averageBitrate, when provided, must be a non-negative number.");
-      if (void 0 !== KK.group && !(KK.group instanceof cK) && (!Array.isArray(KK.group) || KK.group.some((KK => !(KK instanceof cK))))) throw new TypeError("metadata.group, when provided, must be an OutputTrackGroup instance or an array of OutputTrackGroup instances.")
+    const nw = ww => {
+      if (!ww || "object" !== typeof ww) throw new TypeError("metadata must be an object.");
+      if (void 0 !== ww.languageCode && !(0, sw.Tb)(ww.languageCode)) throw new TypeError("metadata.languageCode, when provided, must be a three-letter, ISO 639-2/T language code.");
+      if (void 0 !== ww.name && "string" !== typeof ww.name) throw new TypeError("metadata.name, when provided, must be a string.");
+      if (void 0 !== ww.disposition && (0, Kw.r)(ww.disposition), void 0 !== ww.maximumPacketCount && (!Number.isInteger(ww.maximumPacketCount) || ww.maximumPacketCount < 0)) throw new TypeError("metadata.maximumPacketCount, when provided, must be a non-negative integer.");
+      if (void 0 !== ww.bitrate && (!Number.isFinite(ww.bitrate) || ww.bitrate < 0)) throw new TypeError("metadata.bitrate, when provided, must be a non-negative number.");
+      if (void 0 !== ww.averageBitrate && (!Number.isFinite(ww.averageBitrate) || ww.averageBitrate < 0)) throw new TypeError("metadata.averageBitrate, when provided, must be a non-negative number.");
+      if (void 0 !== ww.group && !(ww.group instanceof Mw) && (!Array.isArray(ww.group) || ww.group.some((ww => !(ww instanceof Mw))))) throw new TypeError("metadata.group, when provided, must be an OutputTrackGroup instance or an array of OutputTrackGroup instances.")
     };
-    class uK extends pK.h {
+    class Vw extends sw.n {
       get target() {
-        const KK = "Output.target cannot be used when using PathedTarget with an async callback. Use the 'target' event instead.";
-        if (this._rootTargetPromise) throw new TypeError(KK);
-        const wK = this._getRootTarget();
-        if ((0, pK.bc)(wK)) throw new TypeError(KK);
-        return wK
+        const ww = "Output.target cannot be used when using PathedTarget with an async callback. Use the 'target' event instead.";
+        if (this._rootTargetPromise) throw new TypeError(ww);
+        const dw = this._getRootTarget();
+        if ((0, sw.gc)(dw)) throw new TypeError(ww);
+        return dw
       }
-      constructor(KK) {
-        if (super(), this.state = "pending", this.defaultTrackGroup = new cK, this.tracks = [], this._onFinalize = null, this._unfinalizedTargets = new Set, this._rootWriterPromise = null, this._startPromise = null, this._cancelPromise = null, this._finalizePromise = null, this._mutex = new pK.c, this._metadataTags = {}, this._rootTarget = null, this._rootTargetPromise = null, this._firstMediaStreamTimestamp = null, !KK || "object" !== typeof KK) throw new TypeError("options must be an object.");
-        if (!(KK.format instanceof AK.j)) throw new TypeError("options.format must be an OutputFormat.");
-        if (!(KK.target instanceof VK.i || KK.target instanceof VK.g)) throw new TypeError("options.target must be a Target or a PathedTarget.");
-        if (KK.target instanceof VK.i && this._rememberTarget(KK.target), void 0 !== KK.initTarget && !(KK.initTarget instanceof VK.i) && "function" !== typeof KK.initTarget) throw new Error("options.initTarget, when provided, must be a Target or a function that returns or resolves to a Target.");
-        if (void 0 !== KK.onFinalize && "function" !== typeof KK.onFinalize) throw new TypeError("options.onFinalize, when provided, must be a function.");
-        this.format = KK.format, this._target = KK.target, this._onFinalize = KK.onFinalize ?? null, this._initTarget = KK.initTarget ?? null, this._initTarget instanceof VK.i && this._rememberTarget(this._initTarget), this._muxer = KK.format._createMuxer(this)
+      constructor(ww) {
+        if (super(), this.state = "pending", this.defaultTrackGroup = new Mw, this.tracks = [], this._onFinalize = null, this._unfinalizedTargets = new Set, this._rootWriterPromise = null, this._startPromise = null, this._cancelPromise = null, this._finalizePromise = null, this._mutex = new sw.e, this._metadataTags = {}, this._rootTarget = null, this._rootTargetPromise = null, this._firstMediaStreamTimestamp = null, !ww || "object" !== typeof ww) throw new TypeError("options must be an object.");
+        if (!(ww.format instanceof ow.k)) throw new TypeError("options.format must be an OutputFormat.");
+        if (!(ww.target instanceof Ow.g || ww.target instanceof Ow.f)) throw new TypeError("options.target must be a Target or a PathedTarget.");
+        if (ww.target instanceof Ow.g && this._rememberTarget(ww.target), void 0 !== ww.initTarget && !(ww.initTarget instanceof Ow.g) && "function" !== typeof ww.initTarget) throw new Error("options.initTarget, when provided, must be a Target or a function that returns or resolves to a Target.");
+        if (void 0 !== ww.onFinalize && "function" !== typeof ww.onFinalize) throw new TypeError("options.onFinalize, when provided, must be a function.");
+        this.format = ww.format, this._target = ww.target, this._onFinalize = ww.onFinalize ?? null, this._initTarget = ww.initTarget ?? null, this._initTarget instanceof Ow.g && this._rememberTarget(this._initTarget), this._muxer = ww.format._createMuxer(this)
       }
-      _getTargetValidated(KK) {
-        (0, pK.N)(this._target instanceof VK.g);
-        const wK = this._target.getTarget(KK),
-          iK = KK => {
-            if (!(KK instanceof VK.i)) throw new TypeError("getTarget must return a Target.");
-            return KK
+      _getTargetValidated(ww) {
+        (0, sw.S)(this._target instanceof Ow.f);
+        const dw = this._target.getTarget(ww),
+          xw = ww => {
+            if (!(ww instanceof Ow.g)) throw new TypeError("getTarget must return a Target.");
+            return ww
           };
-        return (0, pK.bc)(wK) ? wK.then(iK) : iK(wK)
+        return (0, sw.gc)(dw) ? dw.then(xw) : xw(dw)
       }
-      async _getTarget(KK) {
-        (0, pK.N)(this._target instanceof VK.g);
-        const wK = await this._getTargetValidated(KK);
+      async _getTarget(ww) {
+        (0, sw.S)(this._target instanceof Ow.f);
+        const dw = await this._getTargetValidated(ww);
         return this._emit("target", {
-          target: wK,
-          request: KK,
-          isRoot: KK.isRoot
-        }), "canceled" === this.state ? await wK._close() : this._rememberTarget(wK), wK
+          target: dw,
+          request: ww,
+          isRoot: ww.isRoot
+        }), "canceled" === this.state ? await dw._close() : this._rememberTarget(dw), dw
       }
-      _rememberTarget(KK) {
-        this._unfinalizedTargets.add(KK), KK.on("finalized", (() => this._unfinalizedTargets.delete(KK)), {
+      _rememberTarget(ww) {
+        this._unfinalizedTargets.add(ww), ww.on("finalized", (() => this._unfinalizedTargets.delete(ww)), {
           once: !0
         })
       }
       async _getInitTarget() {
-        if ((0, pK.N)(null !== this._initTarget), this._initTarget instanceof VK.i) return this._initTarget;
-        const KK = await this._initTarget();
-        return "canceled" === this.state ? await KK._close() : this._rememberTarget(KK), KK
+        if ((0, sw.S)(null !== this._initTarget), this._initTarget instanceof Ow.g) return this._initTarget;
+        const ww = await this._initTarget();
+        return "canceled" === this.state ? await ww._close() : this._rememberTarget(ww), ww
       }
       _hasInitTarget() {
         return null !== this._initTarget
@@ -6448,129 +6448,129 @@ export const modules = {
       _getRootTarget() {
         if (this._rootTarget) return this._rootTarget;
         if (this._rootTargetPromise) return this._rootTargetPromise;
-        if (this._target instanceof VK.i) return this._emit("target", {
+        if (this._target instanceof Ow.g) return this._emit("target", {
           target: this._target,
           request: null,
           isRoot: !0
         }), this._rootTarget = this._target, this._target;
-        const KK = {
+        const ww = {
             path: this._target.rootPath,
             isRoot: !0,
             mimeType: this.format.mimeType
           },
-          wK = this._getTargetValidated(KK),
-          iK = wK => ("canceled" === this.state ? wK._close() : this._rememberTarget(wK), this._emit("target", {
-            target: wK,
-            request: KK,
+          dw = this._getTargetValidated(ww),
+          xw = dw => ("canceled" === this.state ? dw._close() : this._rememberTarget(dw), this._emit("target", {
+            target: dw,
+            request: ww,
             isRoot: !0
-          }), this._rootTarget = wK, wK);
-        return (0, pK.bc)(wK) ? this._rootTargetPromise = wK.then(iK) : iK(wK)
+          }), this._rootTarget = dw, dw);
+        return (0, sw.gc)(dw) ? this._rootTargetPromise = dw.then(xw) : xw(dw)
       }
-      _getRootWriter(KK) {
+      _getRootWriter(ww) {
         return this._rootWriterPromise ??= (async () => {
-          const wK = await this._getRootTarget(),
-            iK = new rK.d(wK, "boolean" === typeof KK ? KK : KK(wK));
-          return iK.start(), iK
+          const dw = await this._getRootTarget(),
+            xw = new Ww.c(dw, "boolean" === typeof ww ? ww : ww(dw));
+          return xw.start(), xw
         })()
       }
-      addVideoTrack(KK) {
-        let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        if (!(KK instanceof XK.q)) throw new TypeError("source must be a VideoSource.");
-        if (PK(wK), void 0 !== wK.rotation && ![0, 90, 180, 270].includes(wK.rotation)) throw new TypeError(`Invalid video rotation: ${wK.rotation}. Has to be 0, 90, 180 or 270.`);
-        if (void 0 !== wK.flip && "boolean" !== typeof wK.flip) throw new TypeError("metadata.flip, when provided, must be a boolean.");
-        if (void 0 !== wK.transformationMatrix && (!Array.isArray(wK.transformationMatrix) || 9 !== wK.transformationMatrix.length || !wK.transformationMatrix.every((KK => Number.isFinite(KK))))) throw new TypeError("metadata.transformationMatrix, when provided, must be an array of 9 finite numbers.");
-        if (void 0 !== wK.frameRate && (!Number.isFinite(wK.frameRate) || wK.frameRate <= 0)) throw new TypeError(`Invalid video frame rate: ${wK.frameRate}. Must be a positive number.`);
-        if (void 0 !== wK.hasOnlyKeyPackets && "boolean" !== typeof wK.hasOnlyKeyPackets) throw new TypeError("metadata.hasOnlyKeyPackets, when provided, must be a boolean.");
-        if (void 0 !== wK.canBeTransparent && "boolean" !== typeof wK.canBeTransparent) throw new TypeError("metadata.canBeTransparent, when provided, must be a boolean.");
-        if (void 0 !== wK.decoderConfig && (0, UK.X)({
-            decoderConfig: wK.decoderConfig
-          }, KK._codec), void 0 !== wK.primingPacket) {
-          if (!(wK.primingPacket instanceof WK.d)) throw new TypeError("metadata.primingPacket, when provided, must be an EncodedPacket.");
-          if (void 0 === wK.decoderConfig) throw new TypeError("metadata.primingPacket can only be provided alongside metadata.decoderConfig.")
+      addVideoTrack(ww) {
+        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        if (!(ww instanceof vw.o)) throw new TypeError("source must be a VideoSource.");
+        if (nw(dw), void 0 !== dw.rotation && ![0, 90, 180, 270].includes(dw.rotation)) throw new TypeError(`Invalid video rotation: ${dw.rotation}. Has to be 0, 90, 180 or 270.`);
+        if (void 0 !== dw.flip && "boolean" !== typeof dw.flip) throw new TypeError("metadata.flip, when provided, must be a boolean.");
+        if (void 0 !== dw.transformationMatrix && (!Array.isArray(dw.transformationMatrix) || 9 !== dw.transformationMatrix.length || !dw.transformationMatrix.every((ww => Number.isFinite(ww))))) throw new TypeError("metadata.transformationMatrix, when provided, must be an array of 9 finite numbers.");
+        if (void 0 !== dw.frameRate && (!Number.isFinite(dw.frameRate) || dw.frameRate <= 0)) throw new TypeError(`Invalid video frame rate: ${dw.frameRate}. Must be a positive number.`);
+        if (void 0 !== dw.hasOnlyKeyPackets && "boolean" !== typeof dw.hasOnlyKeyPackets) throw new TypeError("metadata.hasOnlyKeyPackets, when provided, must be a boolean.");
+        if (void 0 !== dw.canBeTransparent && "boolean" !== typeof dw.canBeTransparent) throw new TypeError("metadata.canBeTransparent, when provided, must be a boolean.");
+        if (void 0 !== dw.decoderConfig && (0, Hw.Y)({
+            decoderConfig: dw.decoderConfig
+          }, ww._codec), void 0 !== dw.primingPacket) {
+          if (!(dw.primingPacket instanceof Cw.b)) throw new TypeError("metadata.primingPacket, when provided, must be an EncodedPacket.");
+          if (void 0 === dw.decoderConfig) throw new TypeError("metadata.primingPacket can only be provided alongside metadata.decoderConfig.")
         }
-        const iK = {
-          ...wK
+        const xw = {
+          ...dw
         };
-        return iK.group ??= this.defaultTrackGroup, this._addTrack(new jK(this.tracks.length + 1, this, KK, iK))
+        return xw.group ??= this.defaultTrackGroup, this._addTrack(new Dw(this.tracks.length + 1, this, ww, xw))
       }
-      addAudioTrack(KK) {
-        let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        if (!(KK instanceof XK.e)) throw new TypeError("source must be an AudioSource.");
-        if (PK(wK), void 0 !== wK.decoderConfig && (0, UK.T)({
-            decoderConfig: wK.decoderConfig
-          }, KK._codec), void 0 !== wK.primingPacket) {
-          if (!(wK.primingPacket instanceof WK.d)) throw new TypeError("metadata.primingPacket, when provided, must be an EncodedPacket.");
-          if (void 0 === wK.decoderConfig) throw new TypeError("metadata.primingPacket can only be provided alongside metadata.decoderConfig.")
+      addAudioTrack(ww) {
+        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        if (!(ww instanceof vw.c)) throw new TypeError("source must be an AudioSource.");
+        if (nw(dw), void 0 !== dw.decoderConfig && (0, Hw.V)({
+            decoderConfig: dw.decoderConfig
+          }, ww._codec), void 0 !== dw.primingPacket) {
+          if (!(dw.primingPacket instanceof Cw.b)) throw new TypeError("metadata.primingPacket, when provided, must be an EncodedPacket.");
+          if (void 0 === dw.decoderConfig) throw new TypeError("metadata.primingPacket can only be provided alongside metadata.decoderConfig.")
         }
-        const iK = {
-          ...wK
+        const xw = {
+          ...dw
         };
-        return iK.group ??= this.defaultTrackGroup, this._addTrack(new tK(this.tracks.length + 1, this, KK, iK))
+        return xw.group ??= this.defaultTrackGroup, this._addTrack(new Yw(this.tracks.length + 1, this, ww, xw))
       }
-      addSubtitleTrack(KK) {
-        let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        if (!(KK instanceof XK.m)) throw new TypeError("source must be a SubtitleSource.");
-        PK(wK);
-        const iK = {
-          ...wK
+      addSubtitleTrack(ww) {
+        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        if (!(ww instanceof vw.l)) throw new TypeError("source must be a SubtitleSource.");
+        nw(dw);
+        const xw = {
+          ...dw
         };
-        return iK.group ??= this.defaultTrackGroup, this._addTrack(new RK(this.tracks.length + 1, this, KK, iK))
+        return xw.group ??= this.defaultTrackGroup, this._addTrack(new tw(this.tracks.length + 1, this, ww, xw))
       }
-      setMetadataTags(KK) {
-        if ((0, aK.m)(KK), "pending" !== this.state) throw new Error("Cannot set metadata tags after output has been started or canceled.");
-        this._metadataTags = KK
+      setMetadataTags(ww) {
+        if ((0, Kw.o)(ww), "pending" !== this.state) throw new Error("Cannot set metadata tags after output has been started or canceled.");
+        this._metadataTags = ww
       }
-      _addTrack(KK) {
+      _addTrack(ww) {
         if ("pending" !== this.state) throw new Error("Cannot add track after output has been started or canceled.");
-        if (KK.source._connectedTrack) throw new Error("Source is already used for a track.");
-        const wK = this.format.getSupportedTrackCounts(),
-          iK = this.tracks.reduce(((wK, iK) => wK + (iK.type === KK.type ? 1 : 0)), 0),
-          pK = wK[KK.type].max;
-        if (iK === pK) throw new Error(0 === pK ? `${this.format._name} does not support ${KK.type} tracks.` : `${this.format._name} does not support more than ${pK} ${KK.type} track` + (1 === pK ? "" : "s") + ".");
-        const aK = wK.total.max;
-        if (this.tracks.length === aK) throw new Error(`${this.format._name} does not support more than ${aK} tracks` + (1 === aK ? "" : "s") + " in total.");
-        if (KK.isVideoTrack()) {
-          const wK = this.format.getSupportedVideoCodecs();
-          if (0 === wK.length) throw new Error(`${this.format._name} does not support video tracks.` + this.format._codecUnsupportedHint(KK.source._codec));
-          if (!wK.includes(KK.source._codec)) throw new Error(`Codec '${KK.source._codec}' cannot be contained within ${this.format._name}. Supported video codecs are: ${wK.map((KK=>`'${KK}'`)).join(", ")}.` + this.format._codecUnsupportedHint(KK.source._codec))
-        } else if (KK.isAudioTrack()) {
-          const wK = this.format.getSupportedAudioCodecs();
-          if (0 === wK.length) throw new Error(`${this.format._name} does not support audio tracks.` + this.format._codecUnsupportedHint(KK.source._codec));
-          if (!wK.includes(KK.source._codec)) throw new Error(`Codec '${KK.source._codec}' cannot be contained within ${this.format._name}. Supported audio codecs are: ${wK.map((KK=>`'${KK}'`)).join(", ")}.` + this.format._codecUnsupportedHint(KK.source._codec))
-        } else if (KK.isSubtitleTrack()) {
-          const wK = this.format.getSupportedSubtitleCodecs();
-          if (0 === wK.length) throw new Error(`${this.format._name} does not support subtitle tracks.` + this.format._codecUnsupportedHint(KK.source._codec));
-          if (!wK.includes(KK.source._codec)) throw new Error(`Codec '${KK.source._codec}' cannot be contained within ${this.format._name}. Supported subtitle codecs are: ${wK.map((KK=>`'${KK}'`)).join(", ")}.` + this.format._codecUnsupportedHint(KK.source._codec))
+        if (ww.source._connectedTrack) throw new Error("Source is already used for a track.");
+        const dw = this.format.getSupportedTrackCounts(),
+          xw = this.tracks.reduce(((dw, xw) => dw + (xw.type === ww.type ? 1 : 0)), 0),
+          sw = dw[ww.type].max;
+        if (xw === sw) throw new Error(0 === sw ? `${this.format._name} does not support ${ww.type} tracks.` : `${this.format._name} does not support more than ${sw} ${ww.type} track` + (1 === sw ? "" : "s") + ".");
+        const Kw = dw.total.max;
+        if (this.tracks.length === Kw) throw new Error(`${this.format._name} does not support more than ${Kw} tracks` + (1 === Kw ? "" : "s") + " in total.");
+        if (ww.isVideoTrack()) {
+          const dw = this.format.getSupportedVideoCodecs();
+          if (0 === dw.length) throw new Error(`${this.format._name} does not support video tracks.` + this.format._codecUnsupportedHint(ww.source._codec));
+          if (!dw.includes(ww.source._codec)) throw new Error(`Codec '${ww.source._codec}' cannot be contained within ${this.format._name}. Supported video codecs are: ${dw.map((ww=>`'${ww}'`)).join(", ")}.` + this.format._codecUnsupportedHint(ww.source._codec))
+        } else if (ww.isAudioTrack()) {
+          const dw = this.format.getSupportedAudioCodecs();
+          if (0 === dw.length) throw new Error(`${this.format._name} does not support audio tracks.` + this.format._codecUnsupportedHint(ww.source._codec));
+          if (!dw.includes(ww.source._codec)) throw new Error(`Codec '${ww.source._codec}' cannot be contained within ${this.format._name}. Supported audio codecs are: ${dw.map((ww=>`'${ww}'`)).join(", ")}.` + this.format._codecUnsupportedHint(ww.source._codec))
+        } else if (ww.isSubtitleTrack()) {
+          const dw = this.format.getSupportedSubtitleCodecs();
+          if (0 === dw.length) throw new Error(`${this.format._name} does not support subtitle tracks.` + this.format._codecUnsupportedHint(ww.source._codec));
+          if (!dw.includes(ww.source._codec)) throw new Error(`Codec '${ww.source._codec}' cannot be contained within ${this.format._name}. Supported subtitle codecs are: ${dw.map((ww=>`'${ww}'`)).join(", ")}.` + this.format._codecUnsupportedHint(ww.source._codec))
         }
-        return this.tracks.push(KK), KK.source._connectedTrack = KK, KK
+        return this.tracks.push(ww), ww.source._connectedTrack = ww, ww
       }
       hasEnoughTracks() {
-        const KK = this.format.getSupportedTrackCounts();
-        for (const iK of vK) {
-          if (this.tracks.reduce(((KK, wK) => KK + (wK.type === iK ? 1 : 0)), 0) < KK[iK].min) return !1
+        const ww = this.format.getSupportedTrackCounts();
+        for (const xw of bw) {
+          if (this.tracks.reduce(((ww, dw) => ww + (dw.type === xw ? 1 : 0)), 0) < ww[xw].min) return !1
         }
-        const wK = KK.total.min;
-        return !(this.tracks.length < wK)
+        const dw = ww.total.min;
+        return !(this.tracks.length < dw)
       }
       async start() {
-        const KK = this.format.getSupportedTrackCounts();
-        for (const iK of vK) {
-          const wK = this.tracks.reduce(((KK, wK) => KK + (wK.type === iK ? 1 : 0)), 0),
-            pK = KK[iK].min;
-          if (wK < pK) throw new Error(pK === KK[iK].max ? `${this.format._name} requires exactly ${pK} ${iK} track${1===pK?"":"s"}.` : `${this.format._name} requires at least ${pK} ${iK} track${1===pK?"":"s"}.`)
+        const ww = this.format.getSupportedTrackCounts();
+        for (const xw of bw) {
+          const dw = this.tracks.reduce(((ww, dw) => ww + (dw.type === xw ? 1 : 0)), 0),
+            sw = ww[xw].min;
+          if (dw < sw) throw new Error(sw === ww[xw].max ? `${this.format._name} requires exactly ${sw} ${xw} track${1===sw?"":"s"}.` : `${this.format._name} requires at least ${sw} ${xw} track${1===sw?"":"s"}.`)
         }
-        const wK = KK.total.min;
-        if (this.tracks.length < wK) throw new Error(wK === KK.total.max ? `${this.format._name} requires exactly ${wK} track` + (1 === wK ? "" : "s") + "." : `${this.format._name} requires at least ${wK} track` + (1 === wK ? "" : "s") + ".");
+        const dw = ww.total.min;
+        if (this.tracks.length < dw) throw new Error(dw === ww.total.max ? `${this.format._name} requires exactly ${dw} track` + (1 === dw ? "" : "s") + "." : `${this.format._name} requires at least ${dw} track` + (1 === dw ? "" : "s") + ".");
         if ("canceled" === this.state) throw new Error("Output has been canceled.");
-        return this._startPromise ? (QK.c._warn("Output has already been started."), this._startPromise) : this._startPromise = (async () => {
+        return this._startPromise ? (Sw.d._warn("Output has already been started."), this._startPromise) : this._startPromise = (async () => {
           this.state = "started";
-          const KK = this._mutex.acquire();
+          const ww = this._mutex.acquire();
           try {
             await this._muxer.start();
-            const KK = this.tracks.map((KK => KK.source._start()));
-            await Promise.all(KK)
+            const ww = this.tracks.map((ww => ww.source._start()));
+            await Promise.all(ww)
           } finally {
-            (await KK)()
+            (await ww)()
           }
         })()
       }
@@ -6580,69 +6580,69 @@ export const modules = {
       async cancel() {
         return "canceled" === this.state ? this._cancelPromise ?? void 0 : "finalizing" !== this.state && "finalized" !== this.state ? this._cancelPromise = (async () => {
           this.state = "canceled";
-          const KK = await this._mutex.acquire();
+          const ww = await this._mutex.acquire();
           try {
-            const KK = this.tracks.map((KK => KK.source._flushOrWaitForOngoingClose(!0)));
-            await Promise.all(KK), await Promise.all([...this._unfinalizedTargets].map((KK => KK._close()))), this._unfinalizedTargets.clear()
+            const ww = this.tracks.map((ww => ww.source._flushOrWaitForOngoingClose(!0)));
+            await Promise.all(ww), await Promise.all([...this._unfinalizedTargets].map((ww => ww._close()))), this._unfinalizedTargets.clear()
           } finally {
-            KK()
+            ww()
           }
-        })() : void("finalized" === this.state && QK.c._warn("Output has already been finalized."))
+        })() : void("finalized" === this.state && Sw.d._warn("Output has already been finalized."))
       }
       async finalize() {
         if ("pending" === this.state) throw new Error("Cannot finalize before starting.");
         if ("canceled" === this.state) throw new Error("Cannot finalize after canceling.");
-        return this._finalizePromise ? (QK.c._warn("Output has already been finalized."), this._finalizePromise) : this._finalizePromise = (async () => {
+        return this._finalizePromise ? (Sw.d._warn("Output has already been finalized."), this._finalizePromise) : this._finalizePromise = (async () => {
           this.state = "finalizing";
-          const KK = await this._mutex.acquire();
+          const ww = await this._mutex.acquire();
           try {
-            const KK = this.tracks.map((KK => KK.source._flushOrWaitForOngoingClose(!1)));
-            if (await Promise.all(KK), await this._muxer.finalize(), this._rootWriterPromise) {
-              const KK = await this._rootWriterPromise;
-              KK.finalized || (await KK.flush(), await KK.finalize())
+            const ww = this.tracks.map((ww => ww.source._flushOrWaitForOngoingClose(!1)));
+            if (await Promise.all(ww), await this._muxer.finalize(), this._rootWriterPromise) {
+              const ww = await this._rootWriterPromise;
+              ww.finalized || (await ww.flush(), await ww.finalize())
             }
             this._onFinalize && await this._onFinalize(), this.state = "finalized"
-          } catch (wK) {
-            throw this.state = "canceled", wK
+          } catch (dw) {
+            throw this.state = "canceled", dw
           } finally {
-            await Promise.all([...this._unfinalizedTargets].map((KK => KK._close().catch((() => {}))))), this._unfinalizedTargets.clear(), KK()
+            await Promise.all([...this._unfinalizedTargets].map((ww => ww._close().catch((() => {}))))), this._unfinalizedTargets.clear(), ww()
           }
         })()
       }
     }
   },
-  43402: (KK, wK, iK) => {
-    iK.d(wK, {
-      d: () => AK,
-      e: () => aK
+  43458: (ww, dw, xw) => {
+    xw.d(dw, {
+      b: () => ow,
+      d: () => Kw
     });
-    var pK = iK(43325);
-    const aK = new Uint8Array(0);
-    class AK {
-      constructor(KK, wK, iK, pK) {
-        let AK = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
-          XK = arguments.length > 5 ? arguments[5] : void 0,
-          VK = arguments.length > 6 ? arguments[6] : void 0;
-        if (this.data = KK, this.type = wK, this.timestamp = iK, this.duration = pK, this.sequenceNumber = AK, KK === aK && void 0 === XK) throw new Error("Internal error: byteLength must be explicitly provided when constructing metadata-only packets.");
-        if (void 0 === XK && (XK = KK.byteLength), !(KK instanceof Uint8Array)) throw new TypeError("data must be a Uint8Array.");
-        if ("key" !== wK && "delta" !== wK) throw new TypeError('type must be either "key" or "delta".');
-        if (!Number.isFinite(iK)) throw new TypeError("timestamp must be a number.");
-        if (!Number.isFinite(pK) || pK < 0) throw new TypeError("duration must be a non-negative number.");
-        if (!Number.isFinite(AK)) throw new TypeError("sequenceNumber must be a number.");
-        if (!Number.isInteger(XK) || XK < 0) throw new TypeError("byteLength must be a non-negative integer.");
-        if (void 0 !== VK && ("object" !== typeof VK || !VK)) throw new TypeError("sideData, when provided, must be an object.");
-        if (void 0 !== VK?.alpha && !(VK.alpha instanceof Uint8Array)) throw new TypeError("sideData.alpha, when provided, must be a Uint8Array.");
-        if (void 0 !== VK?.alphaByteLength && (!Number.isInteger(VK.alphaByteLength) || VK.alphaByteLength < 0)) throw new TypeError("sideData.alphaByteLength, when provided, must be a non-negative integer.");
-        this.byteLength = XK, this.sideData = VK ?? {}, this.sideData.alpha && void 0 === this.sideData.alphaByteLength && (this.sideData.alphaByteLength = this.sideData.alpha.byteLength)
+    var sw = xw(43392);
+    const Kw = new Uint8Array(0);
+    class ow {
+      constructor(ww, dw, xw, sw) {
+        let ow = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : -1,
+          vw = arguments.length > 5 ? arguments[5] : void 0,
+          Ow = arguments.length > 6 ? arguments[6] : void 0;
+        if (this.data = ww, this.type = dw, this.timestamp = xw, this.duration = sw, this.sequenceNumber = ow, ww === Kw && void 0 === vw) throw new Error("Internal error: byteLength must be explicitly provided when constructing metadata-only packets.");
+        if (void 0 === vw && (vw = ww.byteLength), !(ww instanceof Uint8Array)) throw new TypeError("data must be a Uint8Array.");
+        if ("key" !== dw && "delta" !== dw) throw new TypeError('type must be either "key" or "delta".');
+        if (!Number.isFinite(xw)) throw new TypeError("timestamp must be a number.");
+        if (!Number.isFinite(sw) || sw < 0) throw new TypeError("duration must be a non-negative number.");
+        if (!Number.isFinite(ow)) throw new TypeError("sequenceNumber must be a number.");
+        if (!Number.isInteger(vw) || vw < 0) throw new TypeError("byteLength must be a non-negative integer.");
+        if (void 0 !== Ow && ("object" !== typeof Ow || !Ow)) throw new TypeError("sideData, when provided, must be an object.");
+        if (void 0 !== Ow?.alpha && !(Ow.alpha instanceof Uint8Array)) throw new TypeError("sideData.alpha, when provided, must be a Uint8Array.");
+        if (void 0 !== Ow?.alphaByteLength && (!Number.isInteger(Ow.alphaByteLength) || Ow.alphaByteLength < 0)) throw new TypeError("sideData.alphaByteLength, when provided, must be a non-negative integer.");
+        this.byteLength = vw, this.sideData = Ow ?? {}, this.sideData.alpha && void 0 === this.sideData.alphaByteLength && (this.sideData.alphaByteLength = this.sideData.alpha.byteLength)
       }
       get isMetadataOnly() {
-        return this.data === aK
+        return this.data === Kw
       }
       get microsecondTimestamp() {
-        return Math.trunc(pK.s * this.timestamp)
+        return Math.trunc(sw.w * this.timestamp)
       }
       get microsecondDuration() {
-        return Math.trunc(pK.s * this.duration)
+        return Math.trunc(sw.w * this.duration)
       }
       toEncodedVideoChunk() {
         if (this.isMetadataOnly) throw new TypeError("Metadata-only packets cannot be converted to a video chunk.");
@@ -6655,13 +6655,13 @@ export const modules = {
         })
       }
       alphaToEncodedVideoChunk() {
-        let KK = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.type;
+        let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : this.type;
         if (!this.sideData.alpha) throw new TypeError("This packet does not contain alpha side data.");
         if (this.isMetadataOnly) throw new TypeError("Metadata-only packets cannot be converted to a video chunk.");
         if ("undefined" === typeof EncodedVideoChunk) throw new Error("EncodedVideoChunk is not available in this environment.");
         return new EncodedVideoChunk({
           data: this.sideData.alpha,
-          type: KK,
+          type: ww,
           timestamp: this.microsecondTimestamp,
           duration: this.microsecondDuration
         })
@@ -6676,104 +6676,104 @@ export const modules = {
           duration: this.microsecondDuration
         })
       }
-      static fromEncodedChunk(KK, wK) {
-        if (!(KK instanceof EncodedVideoChunk || KK instanceof EncodedAudioChunk)) throw new TypeError("chunk must be an EncodedVideoChunk or EncodedAudioChunk.");
-        const iK = new Uint8Array(KK.byteLength);
-        return KK.copyTo(iK), new AK(iK, KK.type, KK.timestamp / 1e6, (KK.duration ?? 0) / 1e6, void 0, void 0, wK)
+      static fromEncodedChunk(ww, dw) {
+        if (!(ww instanceof EncodedVideoChunk || ww instanceof EncodedAudioChunk)) throw new TypeError("chunk must be an EncodedVideoChunk or EncodedAudioChunk.");
+        const xw = new Uint8Array(ww.byteLength);
+        return ww.copyTo(xw), new ow(xw, ww.type, ww.timestamp / 1e6, (ww.duration ?? 0) / 1e6, void 0, void 0, dw)
       }
-      clone(KK) {
-        if (void 0 !== KK && ("object" !== typeof KK || null === KK)) throw new TypeError("options, when provided, must be an object.");
-        if (void 0 !== KK?.data && !(KK.data instanceof Uint8Array)) throw new TypeError("options.data, when provided, must be a Uint8Array.");
-        if (void 0 !== KK?.type && "key" !== KK.type && "delta" !== KK.type) throw new TypeError('options.type, when provided, must be either "key" or "delta".');
-        if (void 0 !== KK?.timestamp && !Number.isFinite(KK.timestamp)) throw new TypeError("options.timestamp, when provided, must be a number.");
-        if (void 0 !== KK?.duration && !Number.isFinite(KK.duration)) throw new TypeError("options.duration, when provided, must be a number.");
-        if (void 0 !== KK?.sequenceNumber && !Number.isFinite(KK.sequenceNumber)) throw new TypeError("options.sequenceNumber, when provided, must be a number.");
-        if (void 0 !== KK?.sideData && ("object" !== typeof KK.sideData || null === KK.sideData)) throw new TypeError("options.sideData, when provided, must be an object.");
-        return new AK(KK?.data ?? this.data, KK?.type ?? this.type, KK?.timestamp ?? this.timestamp, KK?.duration ?? this.duration, KK?.sequenceNumber ?? this.sequenceNumber, this.byteLength, KK?.sideData ?? this.sideData)
+      clone(ww) {
+        if (void 0 !== ww && ("object" !== typeof ww || null === ww)) throw new TypeError("options, when provided, must be an object.");
+        if (void 0 !== ww?.data && !(ww.data instanceof Uint8Array)) throw new TypeError("options.data, when provided, must be a Uint8Array.");
+        if (void 0 !== ww?.type && "key" !== ww.type && "delta" !== ww.type) throw new TypeError('options.type, when provided, must be either "key" or "delta".');
+        if (void 0 !== ww?.timestamp && !Number.isFinite(ww.timestamp)) throw new TypeError("options.timestamp, when provided, must be a number.");
+        if (void 0 !== ww?.duration && !Number.isFinite(ww.duration)) throw new TypeError("options.duration, when provided, must be a number.");
+        if (void 0 !== ww?.sequenceNumber && !Number.isFinite(ww.sequenceNumber)) throw new TypeError("options.sequenceNumber, when provided, must be a number.");
+        if (void 0 !== ww?.sideData && ("object" !== typeof ww.sideData || null === ww.sideData)) throw new TypeError("options.sideData, when provided, must be an object.");
+        return new ow(ww?.data ?? this.data, ww?.type ?? this.type, ww?.timestamp ?? this.timestamp, ww?.duration ?? this.duration, ww?.sequenceNumber ?? this.sequenceNumber, this.byteLength, ww?.sideData ?? this.sideData)
       }
     }
   },
-  43413: (KK, wK, iK) => {
-    iK.d(wK, {
-      d: () => JK,
-      g: () => sK,
-      i: () => ZK,
-      m: () => oK,
-      o: () => qK
+  43469: (ww, dw, xw) => {
+    xw.d(dw, {
+      e: () => aw,
+      h: () => mw,
+      i: () => kw,
+      l: () => rw,
+      o: () => Nw
     });
-    var pK = iK(43325),
-      aK = iK(43368),
-      AK = function(KK, wK, iK) {
-        if (null !== wK && void 0 !== wK) {
-          if ("object" !== typeof wK && "function" !== typeof wK) throw new TypeError("Object expected.");
-          var pK, aK;
-          if (iK) {
+    var sw = xw(43392),
+      Kw = xw(43432),
+      ow = function(ww, dw, xw) {
+        if (null !== dw && void 0 !== dw) {
+          if ("object" !== typeof dw && "function" !== typeof dw) throw new TypeError("Object expected.");
+          var sw, Kw;
+          if (xw) {
             if (!Symbol.asyncDispose) throw new TypeError("Symbol.asyncDispose is not defined.");
-            pK = wK[Symbol.asyncDispose]
+            sw = dw[Symbol.asyncDispose]
           }
-          if (void 0 === pK) {
+          if (void 0 === sw) {
             if (!Symbol.dispose) throw new TypeError("Symbol.dispose is not defined.");
-            pK = wK[Symbol.dispose], iK && (aK = pK)
+            sw = dw[Symbol.dispose], xw && (Kw = sw)
           }
-          if ("function" !== typeof pK) throw new TypeError("Object not disposable.");
-          aK && (pK = function() {
+          if ("function" !== typeof sw) throw new TypeError("Object not disposable.");
+          Kw && (sw = function() {
             try {
-              aK.call(this)
-            } catch (KK) {
-              return Promise.reject(KK)
+              Kw.call(this)
+            } catch (ww) {
+              return Promise.reject(ww)
             }
-          }), KK.stack.push({
-            value: wK,
-            dispose: pK,
-            async: iK
+          }), ww.stack.push({
+            value: dw,
+            dispose: sw,
+            async: xw
           })
-        } else iK && KK.stack.push({
+        } else xw && ww.stack.push({
           async: !0
         });
-        return wK
+        return dw
       },
-      XK = function(KK) {
-        return function(wK) {
-          function iK(iK) {
-            wK.error = wK.hasError ? new KK(iK, wK.error, "An error was suppressed during disposal.") : iK, wK.hasError = !0
+      vw = function(ww) {
+        return function(dw) {
+          function xw(xw) {
+            dw.error = dw.hasError ? new ww(xw, dw.error, "An error was suppressed during disposal.") : xw, dw.hasError = !0
           }
-          var pK, aK = 0;
-          return function KK() {
-            for (; pK = wK.stack.pop();) try {
-              if (!pK.async && 1 === aK) return aK = 0, wK.stack.push(pK), Promise.resolve().then(KK);
-              if (pK.dispose) {
-                var AK = pK.dispose.call(pK.value);
-                if (pK.async) return aK |= 2, Promise.resolve(AK).then(KK, (function(wK) {
-                  return iK(wK), KK()
+          var sw, Kw = 0;
+          return function ww() {
+            for (; sw = dw.stack.pop();) try {
+              if (!sw.async && 1 === Kw) return Kw = 0, dw.stack.push(sw), Promise.resolve().then(ww);
+              if (sw.dispose) {
+                var ow = sw.dispose.call(sw.value);
+                if (sw.async) return Kw |= 2, Promise.resolve(ow).then(ww, (function(dw) {
+                  return xw(dw), ww()
                 }))
-              } else aK |= 1
-            } catch (XK) {
-              iK(XK)
+              } else Kw |= 1
+            } catch (vw) {
+              xw(vw)
             }
-            if (1 === aK) return wK.hasError ? Promise.reject(wK.error) : Promise.resolve();
-            if (wK.hasError) throw wK.error
+            if (1 === Kw) return dw.hasError ? Promise.reject(dw.error) : Promise.resolve();
+            if (dw.hasError) throw dw.error
           }()
         }
-      }("function" === typeof SuppressedError ? SuppressedError : function(KK, wK, iK) {
-        var pK = new Error(iK);
-        return pK.name = "SuppressedError", pK.error = KK, pK.suppressed = wK, pK
+      }("function" === typeof SuppressedError ? SuppressedError : function(ww, dw, xw) {
+        var sw = new Error(xw);
+        return sw.name = "SuppressedError", sw.error = ww, sw.suppressed = dw, sw
       });
-    (0, pK.Fc)();
-    let VK = -1 / 0,
-      rK = -1 / 0,
-      QK = null;
-    "undefined" !== typeof FinalizationRegistry && (QK = new FinalizationRegistry((KK => {
-      const wK = performance.now();
-      "video" === KK.type ? (wK - VK >= 1e3 && (aK.c._error("A VideoSample was garbage collected without first being closed. For proper resource management, make sure to call close() on all your VideoSamples as soon as you're done using them."), VK = wK), "undefined" !== typeof VideoFrame && KK.data instanceof VideoFrame && KK.data.close()) : (wK - rK >= 1e3 && (aK.c._error("An AudioSample was garbage collected without first being closed. For proper resource management, make sure to call close() on all your AudioSamples as soon as you're done using them."), rK = wK), "undefined" !== typeof AudioData && KK.data instanceof AudioData && KK.data.close())
+    (0, sw.Ac)();
+    let Ow = -1 / 0,
+      Ww = -1 / 0,
+      Sw = null;
+    "undefined" !== typeof FinalizationRegistry && (Sw = new FinalizationRegistry((ww => {
+      const dw = performance.now();
+      "video" === ww.type ? (dw - Ow >= 1e3 && (Kw.d._error("A VideoSample was garbage collected without first being closed. For proper resource management, make sure to call close() on all your VideoSamples as soon as you're done using them."), Ow = dw), "undefined" !== typeof VideoFrame && ww.data instanceof VideoFrame && ww.data.close()) : (dw - Ww >= 1e3 && (Kw.d._error("An AudioSample was garbage collected without first being closed. For proper resource management, make sure to call close() on all your AudioSamples as soon as you're done using them."), Ww = dw), "undefined" !== typeof AudioData && ww.data instanceof AudioData && ww.data.close())
     })));
-    class WK {
+    class Cw {
       constructor() {
         this._referenceCount = 0, this._lastAllocationBuffer = null
       }
     }
-    const UK = ["I420", "I420P10", "I420P12", "I420A", "I420AP10", "I420AP12", "I422", "I422P10", "I422P12", "I422A", "I422AP10", "I422AP12", "I444", "I444P10", "I444P12", "I444A", "I444AP10", "I444AP12", "NV12", "RGBA", "RGBX", "BGRA", "BGRX"],
-      vK = new Set(UK);
-    class sK {
+    const Hw = ["I420", "I420P10", "I420P12", "I420A", "I420AP10", "I420AP12", "I422", "I422P10", "I422P12", "I422A", "I422AP10", "I422AP12", "I444", "I444P10", "I444P12", "I444A", "I444AP10", "I444AP12", "NV12", "RGBA", "RGBX", "BGRA", "BGRX"],
+      bw = new Set(Hw);
+    class mw {
       get codedWidth() {
         return this.visibleRect.width
       }
@@ -6787,39 +6787,39 @@ export const modules = {
         return this.rotation % 180 === 0 ? this.squarePixelHeight : this.squarePixelWidth
       }
       get microsecondTimestamp() {
-        return Math.trunc(pK.s * this.timestamp)
+        return Math.trunc(sw.w * this.timestamp)
       }
       get microsecondDuration() {
-        return Math.trunc(pK.s * this.duration)
+        return Math.trunc(sw.w * this.duration)
       }
       get hasAlpha() {
         return this.format && this.format.includes("A")
       }
-      constructor(KK, wK) {
-        if (this._closed = !1, KK instanceof ArrayBuffer || "undefined" !== typeof SharedArrayBuffer && KK instanceof SharedArrayBuffer || ArrayBuffer.isView(KK)) {
-          if (!wK || "object" !== typeof wK) throw new TypeError("init must be an object.");
-          if (void 0 === wK.format || !vK.has(wK.format)) throw new TypeError("init.format must be one of: " + UK.join(", "));
-          if (!Number.isInteger(wK.codedWidth) || wK.codedWidth <= 0) throw new TypeError("init.codedWidth must be a positive integer.");
-          if (!Number.isInteger(wK.codedHeight) || wK.codedHeight <= 0) throw new TypeError("init.codedHeight must be a positive integer.");
-          if (void 0 !== wK.rotation && ![0, 90, 180, 270].includes(wK.rotation)) throw new TypeError("init.rotation, when provided, must be 0, 90, 180, or 270.");
-          if (void 0 !== wK.flip && "boolean" !== typeof wK.flip) throw new TypeError("init.flip, when provided, must be a boolean.");
-          if (!Number.isFinite(wK.timestamp)) throw new TypeError("init.timestamp must be a number.");
-          if (void 0 !== wK.duration && (!Number.isFinite(wK.duration) || wK.duration < 0)) throw new TypeError("init.duration, when provided, must be a non-negative number.");
-          if (void 0 !== wK.layout) {
-            if (!Array.isArray(wK.layout)) throw new TypeError("init.layout, when provided, must be an array.");
-            for (const KK of wK.layout) {
-              if (!KK || "object" !== typeof KK || Array.isArray(KK)) throw new TypeError("Each entry in init.layout must be an object.");
-              if (!Number.isInteger(KK.offset) || KK.offset < 0) throw new TypeError("plane.offset must be a non-negative integer.");
-              if (!Number.isInteger(KK.stride) || KK.stride < 0) throw new TypeError("plane.stride must be a non-negative integer.")
+      constructor(ww, dw) {
+        if (this._closed = !1, ww instanceof ArrayBuffer || "undefined" !== typeof SharedArrayBuffer && ww instanceof SharedArrayBuffer || ArrayBuffer.isView(ww)) {
+          if (!dw || "object" !== typeof dw) throw new TypeError("init must be an object.");
+          if (void 0 === dw.format || !bw.has(dw.format)) throw new TypeError("init.format must be one of: " + Hw.join(", "));
+          if (!Number.isInteger(dw.codedWidth) || dw.codedWidth <= 0) throw new TypeError("init.codedWidth must be a positive integer.");
+          if (!Number.isInteger(dw.codedHeight) || dw.codedHeight <= 0) throw new TypeError("init.codedHeight must be a positive integer.");
+          if (void 0 !== dw.rotation && ![0, 90, 180, 270].includes(dw.rotation)) throw new TypeError("init.rotation, when provided, must be 0, 90, 180, or 270.");
+          if (void 0 !== dw.flip && "boolean" !== typeof dw.flip) throw new TypeError("init.flip, when provided, must be a boolean.");
+          if (!Number.isFinite(dw.timestamp)) throw new TypeError("init.timestamp must be a number.");
+          if (void 0 !== dw.duration && (!Number.isFinite(dw.duration) || dw.duration < 0)) throw new TypeError("init.duration, when provided, must be a non-negative number.");
+          if (void 0 !== dw.layout) {
+            if (!Array.isArray(dw.layout)) throw new TypeError("init.layout, when provided, must be an array.");
+            for (const ww of dw.layout) {
+              if (!ww || "object" !== typeof ww || Array.isArray(ww)) throw new TypeError("Each entry in init.layout must be an object.");
+              if (!Number.isInteger(ww.offset) || ww.offset < 0) throw new TypeError("plane.offset must be a non-negative integer.");
+              if (!Number.isInteger(ww.stride) || ww.stride < 0) throw new TypeError("plane.stride must be a non-negative integer.")
             }
           }
-          if (void 0 !== wK.visibleRect && (0, pK.xd)(wK.visibleRect, "init.visibleRect"), void 0 !== wK.displayWidth && (!Number.isInteger(wK.displayWidth) || wK.displayWidth <= 0)) throw new TypeError("init.displayWidth, when provided, must be a positive integer.");
-          if (void 0 !== wK.displayHeight && (!Number.isInteger(wK.displayHeight) || wK.displayHeight <= 0)) throw new TypeError("init.displayHeight, when provided, must be a positive integer.");
-          if (void 0 !== wK.displayWidth !== (void 0 !== wK.displayHeight)) throw new TypeError("init.displayWidth and init.displayHeight must be either both provided or both omitted.");
-          this.format = wK.format, this.rotation = wK.rotation ?? 0, this.flip = wK.flip ?? !1, this.timestamp = wK.timestamp, this.duration = wK.duration ?? 0;
-          const iK = wK.layout ?? IK(wK.format, wK.codedWidth, wK.codedHeight);
-          let aK = wK.colorSpace ?? null;
-          null === aK && (aK = "RGBA" === this.format || "RGBX" === this.format || "BGRA" === this.format || "BGRX" === this.format ? {
+          if (void 0 !== dw.visibleRect && (0, sw.wd)(dw.visibleRect, "init.visibleRect"), void 0 !== dw.displayWidth && (!Number.isInteger(dw.displayWidth) || dw.displayWidth <= 0)) throw new TypeError("init.displayWidth, when provided, must be a positive integer.");
+          if (void 0 !== dw.displayHeight && (!Number.isInteger(dw.displayHeight) || dw.displayHeight <= 0)) throw new TypeError("init.displayHeight, when provided, must be a positive integer.");
+          if (void 0 !== dw.displayWidth !== (void 0 !== dw.displayHeight)) throw new TypeError("init.displayWidth and init.displayHeight must be either both provided or both omitted.");
+          this.format = dw.format, this.rotation = dw.rotation ?? 0, this.flip = dw.flip ?? !1, this.timestamp = dw.timestamp, this.duration = dw.duration ?? 0;
+          const xw = dw.layout ?? yw(dw.format, dw.codedWidth, dw.codedHeight);
+          let Kw = dw.colorSpace ?? null;
+          null === Kw && (Kw = "RGBA" === this.format || "RGBX" === this.format || "BGRA" === this.format || "BGRX" === this.format ? {
             primaries: "bt709",
             transfer: "iec61966-2-1",
             matrix: "rgb",
@@ -6830,106 +6830,106 @@ export const modules = {
             matrix: "bt709",
             fullRange: !1
           }), this.visibleRect = {
-            left: wK.visibleRect?.left ?? 0,
-            top: wK.visibleRect?.top ?? 0,
-            width: wK.visibleRect?.width ?? wK.codedWidth,
-            height: wK.visibleRect?.height ?? wK.codedHeight
-          }, void 0 !== wK.displayWidth ? (this.squarePixelWidth = this.rotation % 180 === 0 ? wK.displayWidth : wK.displayHeight, this.squarePixelHeight = this.rotation % 180 === 0 ? wK.displayHeight : wK.displayWidth) : (this.squarePixelWidth = this.visibleRect.width, this.squarePixelHeight = this.visibleRect.height), this._data = wK._doNotCopy ? (0, pK.sd)(KK) : (0, pK.sd)(KK).slice(), this._layout = iK, this.colorSpace = new PK(aK)
-        } else if ("undefined" !== typeof VideoFrame && KK instanceof VideoFrame) {
-          if (void 0 !== wK?.rotation && ![0, 90, 180, 270].includes(wK.rotation)) throw new TypeError("init.rotation, when provided, must be 0, 90, 180, or 270.");
-          if (void 0 !== wK?.flip && "boolean" !== typeof wK.flip) throw new TypeError("init.flip, when provided, must be a boolean.");
-          if (void 0 !== wK?.timestamp && !Number.isFinite(wK?.timestamp)) throw new TypeError("init.timestamp, when provided, must be a number.");
-          if (void 0 !== wK?.duration && (!Number.isFinite(wK.duration) || wK.duration < 0)) throw new TypeError("init.duration, when provided, must be a non-negative number.");
-          void 0 !== wK?.visibleRect && (0, pK.xd)(wK.visibleRect, "init.visibleRect"), this._data = KK, this._layout = null, this.format = KK.format, this.visibleRect = {
-            left: KK.visibleRect?.x ?? 0,
-            top: KK.visibleRect?.y ?? 0,
-            width: KK.visibleRect?.width ?? KK.codedWidth,
-            height: KK.visibleRect?.height ?? KK.codedHeight
-          }, this.rotation = wK?.rotation ?? 0, this.flip = wK?.flip ?? !1, this.squarePixelWidth = KK.displayWidth, this.squarePixelHeight = KK.displayHeight, this.timestamp = wK?.timestamp ?? KK.timestamp / 1e6, this.duration = wK?.duration ?? (KK.duration ?? 0) / 1e6, this.colorSpace = new PK(KK.colorSpace)
-        } else if ("undefined" !== typeof HTMLImageElement && KK instanceof HTMLImageElement || "undefined" !== typeof SVGImageElement && KK instanceof SVGImageElement || "undefined" !== typeof ImageBitmap && KK instanceof ImageBitmap || "undefined" !== typeof HTMLVideoElement && KK instanceof HTMLVideoElement || "undefined" !== typeof HTMLCanvasElement && KK instanceof HTMLCanvasElement || "undefined" !== typeof OffscreenCanvas && KK instanceof OffscreenCanvas) {
-          if (!wK || "object" !== typeof wK) throw new TypeError("init must be an object.");
-          if (void 0 !== wK.rotation && ![0, 90, 180, 270].includes(wK.rotation)) throw new TypeError("init.rotation, when provided, must be 0, 90, 180, or 270.");
-          if (void 0 !== wK.flip && "boolean" !== typeof wK.flip) throw new TypeError("init.flip, when provided, must be a boolean.");
-          if (!Number.isFinite(wK.timestamp)) throw new TypeError("init.timestamp must be a number.");
-          if (void 0 !== wK.duration && (!Number.isFinite(wK.duration) || wK.duration < 0)) throw new TypeError("init.duration, when provided, must be a non-negative number.");
-          if (void 0 !== wK.visibleRect && (0, pK.xd)(wK.visibleRect, "init.visibleRect"), "undefined" !== typeof VideoFrame) return new sK(new VideoFrame(KK, {
-            timestamp: Math.trunc(wK.timestamp * pK.s),
-            duration: Math.trunc((wK.duration ?? 0) * pK.s) || void 0,
-            visibleRect: wK.visibleRect && {
-              x: wK.visibleRect.left,
-              y: wK.visibleRect.top,
-              width: wK.visibleRect.width,
-              height: wK.visibleRect.height
+            left: dw.visibleRect?.left ?? 0,
+            top: dw.visibleRect?.top ?? 0,
+            width: dw.visibleRect?.width ?? dw.codedWidth,
+            height: dw.visibleRect?.height ?? dw.codedHeight
+          }, void 0 !== dw.displayWidth ? (this.squarePixelWidth = this.rotation % 180 === 0 ? dw.displayWidth : dw.displayHeight, this.squarePixelHeight = this.rotation % 180 === 0 ? dw.displayHeight : dw.displayWidth) : (this.squarePixelWidth = this.visibleRect.width, this.squarePixelHeight = this.visibleRect.height), this._data = dw._doNotCopy ? (0, sw.rd)(ww) : (0, sw.rd)(ww).slice(), this._layout = xw, this.colorSpace = new nw(Kw)
+        } else if ("undefined" !== typeof VideoFrame && ww instanceof VideoFrame) {
+          if (void 0 !== dw?.rotation && ![0, 90, 180, 270].includes(dw.rotation)) throw new TypeError("init.rotation, when provided, must be 0, 90, 180, or 270.");
+          if (void 0 !== dw?.flip && "boolean" !== typeof dw.flip) throw new TypeError("init.flip, when provided, must be a boolean.");
+          if (void 0 !== dw?.timestamp && !Number.isFinite(dw?.timestamp)) throw new TypeError("init.timestamp, when provided, must be a number.");
+          if (void 0 !== dw?.duration && (!Number.isFinite(dw.duration) || dw.duration < 0)) throw new TypeError("init.duration, when provided, must be a non-negative number.");
+          void 0 !== dw?.visibleRect && (0, sw.wd)(dw.visibleRect, "init.visibleRect"), this._data = ww, this._layout = null, this.format = ww.format, this.visibleRect = {
+            left: ww.visibleRect?.x ?? 0,
+            top: ww.visibleRect?.y ?? 0,
+            width: ww.visibleRect?.width ?? ww.codedWidth,
+            height: ww.visibleRect?.height ?? ww.codedHeight
+          }, this.rotation = dw?.rotation ?? 0, this.flip = dw?.flip ?? !1, this.squarePixelWidth = ww.displayWidth, this.squarePixelHeight = ww.displayHeight, this.timestamp = dw?.timestamp ?? ww.timestamp / 1e6, this.duration = dw?.duration ?? (ww.duration ?? 0) / 1e6, this.colorSpace = new nw(ww.colorSpace)
+        } else if ("undefined" !== typeof HTMLImageElement && ww instanceof HTMLImageElement || "undefined" !== typeof SVGImageElement && ww instanceof SVGImageElement || "undefined" !== typeof ImageBitmap && ww instanceof ImageBitmap || "undefined" !== typeof HTMLVideoElement && ww instanceof HTMLVideoElement || "undefined" !== typeof HTMLCanvasElement && ww instanceof HTMLCanvasElement || "undefined" !== typeof OffscreenCanvas && ww instanceof OffscreenCanvas) {
+          if (!dw || "object" !== typeof dw) throw new TypeError("init must be an object.");
+          if (void 0 !== dw.rotation && ![0, 90, 180, 270].includes(dw.rotation)) throw new TypeError("init.rotation, when provided, must be 0, 90, 180, or 270.");
+          if (void 0 !== dw.flip && "boolean" !== typeof dw.flip) throw new TypeError("init.flip, when provided, must be a boolean.");
+          if (!Number.isFinite(dw.timestamp)) throw new TypeError("init.timestamp must be a number.");
+          if (void 0 !== dw.duration && (!Number.isFinite(dw.duration) || dw.duration < 0)) throw new TypeError("init.duration, when provided, must be a non-negative number.");
+          if (void 0 !== dw.visibleRect && (0, sw.wd)(dw.visibleRect, "init.visibleRect"), "undefined" !== typeof VideoFrame) return new mw(new VideoFrame(ww, {
+            timestamp: Math.trunc(dw.timestamp * sw.w),
+            duration: Math.trunc((dw.duration ?? 0) * sw.w) || void 0,
+            visibleRect: dw.visibleRect && {
+              x: dw.visibleRect.left,
+              y: dw.visibleRect.top,
+              width: dw.visibleRect.width,
+              height: dw.visibleRect.height
             }
-          }), wK);
-          let iK = 0,
-            aK = 0;
-          if ("naturalWidth" in KK ? (iK = KK.naturalWidth, aK = KK.naturalHeight) : "videoWidth" in KK ? (iK = KK.videoWidth, aK = KK.videoHeight) : "width" in KK && (iK = Number(KK.width), aK = Number(KK.height)), !iK || !aK) throw new TypeError("Could not determine dimensions.");
-          const AK = wK.visibleRect ?? {
+          }), dw);
+          let xw = 0,
+            Kw = 0;
+          if ("naturalWidth" in ww ? (xw = ww.naturalWidth, Kw = ww.naturalHeight) : "videoWidth" in ww ? (xw = ww.videoWidth, Kw = ww.videoHeight) : "width" in ww && (xw = Number(ww.width), Kw = Number(ww.height)), !xw || !Kw) throw new TypeError("Could not determine dimensions.");
+          const ow = dw.visibleRect ?? {
               left: 0,
               top: 0,
-              width: iK,
-              height: aK
+              width: xw,
+              height: Kw
             },
-            XK = new OffscreenCanvas(AK.width, AK.height),
-            VK = XK.getContext("2d", {
-              alpha: (0, pK.Mb)(),
+            vw = new OffscreenCanvas(ow.width, ow.height),
+            Ow = vw.getContext("2d", {
+              alpha: (0, sw.Rb)(),
               willReadFrequently: !0
             });
-          if (!VK) throw new Error("OffscreenCanvas must have support for the '2d' context in order to create a VideoSample from this data.");
-          VK.drawImage(KK, -AK.left, -AK.top), this._data = XK, this._layout = null, this.format = "RGBX", this.visibleRect = {
+          if (!Ow) throw new Error("OffscreenCanvas must have support for the '2d' context in order to create a VideoSample from this data.");
+          Ow.drawImage(ww, -ow.left, -ow.top), this._data = vw, this._layout = null, this.format = "RGBX", this.visibleRect = {
             left: 0,
             top: 0,
-            width: AK.width,
-            height: AK.height
-          }, this.squarePixelWidth = AK.width, this.squarePixelHeight = AK.height, this.rotation = wK.rotation ?? 0, this.flip = wK.flip ?? !1, this.timestamp = wK.timestamp, this.duration = wK.duration ?? 0, this.colorSpace = new PK({
+            width: ow.width,
+            height: ow.height
+          }, this.squarePixelWidth = ow.width, this.squarePixelHeight = ow.height, this.rotation = dw.rotation ?? 0, this.flip = dw.flip ?? !1, this.timestamp = dw.timestamp, this.duration = dw.duration ?? 0, this.colorSpace = new nw({
             matrix: "rgb",
             primaries: "bt709",
             transfer: "iec61966-2-1",
             fullRange: !0
           })
         } else {
-          if (!(KK instanceof WK)) throw new TypeError("Invalid data type: Must be a BufferSource, CanvasImageSource, or VideoSampleResource.");
-          if (!wK || "object" !== typeof wK) throw new TypeError("init must be an object.");
-          if (void 0 !== wK.rotation && ![0, 90, 180, 270].includes(wK.rotation)) throw new TypeError("init.rotation, when provided, must be 0, 90, 180, or 270.");
-          if (void 0 !== wK.flip && "boolean" !== typeof wK.flip) throw new TypeError("init.flip, when provided, must be a boolean.");
-          if (!Number.isFinite(wK.timestamp)) throw new TypeError("init.timestamp must be a number.");
-          if (void 0 !== wK.duration && (!Number.isFinite(wK.duration) || wK.duration < 0)) throw new TypeError("init.duration, when provided, must be a non-negative number.");
-          if (this._data = KK, KK._referenceCount++, this.format = KK.getFormat(), null !== this.format && !UK.includes(this.format)) throw new TypeError("getFormat() must return a VideoSamplePixelFormat or null.");
+          if (!(ww instanceof Cw)) throw new TypeError("Invalid data type: Must be a BufferSource, CanvasImageSource, or VideoSampleResource.");
+          if (!dw || "object" !== typeof dw) throw new TypeError("init must be an object.");
+          if (void 0 !== dw.rotation && ![0, 90, 180, 270].includes(dw.rotation)) throw new TypeError("init.rotation, when provided, must be 0, 90, 180, or 270.");
+          if (void 0 !== dw.flip && "boolean" !== typeof dw.flip) throw new TypeError("init.flip, when provided, must be a boolean.");
+          if (!Number.isFinite(dw.timestamp)) throw new TypeError("init.timestamp must be a number.");
+          if (void 0 !== dw.duration && (!Number.isFinite(dw.duration) || dw.duration < 0)) throw new TypeError("init.duration, when provided, must be a non-negative number.");
+          if (this._data = ww, ww._referenceCount++, this.format = ww.getFormat(), null !== this.format && !Hw.includes(this.format)) throw new TypeError("getFormat() must return a VideoSamplePixelFormat or null.");
           if (this.visibleRect = {
               left: 0,
               top: 0,
-              width: KK.getCodedWidth(),
-              height: KK.getCodedHeight()
+              width: ww.getCodedWidth(),
+              height: ww.getCodedHeight()
             }, !Number.isInteger(this.visibleRect.width) || this.visibleRect.width <= 0) throw new TypeError("getCodedWidth() must return a positive integer.");
           if (!Number.isInteger(this.visibleRect.height) || this.visibleRect.height <= 0) throw new TypeError("getCodedHeight() must return a positive integer.");
-          if (this.squarePixelWidth = KK.getSquarePixelWidth(), !Number.isInteger(this.squarePixelWidth) || this.squarePixelWidth <= 0) throw new TypeError("getSquarePixelWidth() must return a positive integer.");
-          if (this.squarePixelHeight = KK.getSquarePixelHeight(), !Number.isInteger(this.squarePixelHeight) || this.squarePixelHeight <= 0) throw new TypeError("getSquarePixelHeight() must return a positive integer.");
-          this.rotation = wK.rotation ?? 0, this.flip = wK.flip ?? !1, this.timestamp = wK.timestamp, this.duration = wK.duration ?? 0, this.colorSpace = KK.getColorSpace()
+          if (this.squarePixelWidth = ww.getSquarePixelWidth(), !Number.isInteger(this.squarePixelWidth) || this.squarePixelWidth <= 0) throw new TypeError("getSquarePixelWidth() must return a positive integer.");
+          if (this.squarePixelHeight = ww.getSquarePixelHeight(), !Number.isInteger(this.squarePixelHeight) || this.squarePixelHeight <= 0) throw new TypeError("getSquarePixelHeight() must return a positive integer.");
+          this.rotation = dw.rotation ?? 0, this.flip = dw.flip ?? !1, this.timestamp = dw.timestamp, this.duration = dw.duration ?? 0, this.colorSpace = ww.getColorSpace()
         }
-        this.encodeOptions = wK?.encodeOptions ?? {}, this.pixelAspectRatio = (0, pK.gd)({
+        this.encodeOptions = dw?.encodeOptions ?? {}, this.pixelAspectRatio = (0, sw.jd)({
           num: this.squarePixelWidth * this.codedHeight,
           den: this.squarePixelHeight * this.codedWidth
-        }), QK?.register(this, {
+        }), Sw?.register(this, {
           type: "video",
           data: this._data
         }, this)
       }
       clone() {
         if (this._closed) throw new Error("VideoSample is closed.");
-        return (0, pK.N)(null !== this._data), this._data instanceof WK ? new sK(this._data, {
+        return (0, sw.S)(null !== this._data), this._data instanceof Cw ? new mw(this._data, {
           timestamp: this.timestamp,
           duration: this.duration,
           rotation: this.rotation,
           flip: this.flip,
           encodeOptions: this.encodeOptions
-        }) : uK(this._data) ? new sK(this._data.clone(), {
+        }) : Vw(this._data) ? new mw(this._data.clone(), {
           timestamp: this.timestamp,
           duration: this.duration,
           rotation: this.rotation,
           flip: this.flip,
           encodeOptions: this.encodeOptions
-        }) : this._data instanceof Uint8Array ? ((0, pK.N)(this._layout), new sK(this._data, {
+        }) : this._data instanceof Uint8Array ? ((0, sw.S)(this._layout), new mw(this._data, {
           format: this.format,
           layout: this._layout,
           codedWidth: this.codedWidth,
@@ -6944,7 +6944,7 @@ export const modules = {
           displayHeight: this.displayHeight,
           encodeOptions: this.encodeOptions,
           _doNotCopy: !0
-        })) : new sK(this._data, {
+        })) : new mw(this._data, {
           format: this.format,
           codedWidth: this.codedWidth,
           codedHeight: this.codedHeight,
@@ -6960,129 +6960,129 @@ export const modules = {
         })
       }
       close() {
-        this._closed || (QK?.unregister(this), this._data instanceof WK ? (this._data._referenceCount--, 0 === this._data._referenceCount && this._data.close()) : uK(this._data) ? this._data.close() : this._data = null, this._closed = !0)
+        this._closed || (Sw?.unregister(this), this._data instanceof Cw ? (this._data._referenceCount--, 0 === this._data._referenceCount && this._data.close()) : Vw(this._data) ? this._data.close() : this._data = null, this._closed = !0)
       }
       allocationSize() {
-        let KK = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        if (gK(KK), this._closed) throw new Error("VideoSample is closed.");
-        if (null == (KK.format ?? this.format)) throw new Error("Cannot get allocation size when format is null.");
-        if (uK(this._data)) return this._data.allocationSize(KK);
-        return HK(this, KK).allocationSize
+        let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        if (Pw(ww), this._closed) throw new Error("VideoSample is closed.");
+        if (null == (ww.format ?? this.format)) throw new Error("Cannot get allocation size when format is null.");
+        if (Vw(this._data)) return this._data.allocationSize(ww);
+        return fw(this, ww).allocationSize
       }
-      async copyTo(KK) {
-        let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-        if (!(0, pK.Eb)(KK)) throw new TypeError("destination must be an ArrayBuffer or an ArrayBuffer view.");
-        if (gK(wK), this._closed) throw new Error("VideoSample is closed.");
-        if (null == (wK.format ?? this.format)) throw new Error("Cannot copy video sample data when format is null.");
-        if ((0, pK.N)(null !== this._data), uK(this._data)) return this._data.copyTo(KK, wK);
-        if (wK.format && !["RGBA", "RGBX", "BGRA", "BGRX"].includes(this.format) && ["RGBA", "RGBX", "BGRA", "BGRX"].includes(wK.format)) {
-          if (!(this._data instanceof WK)) {
+      async copyTo(ww) {
+        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+        if (!(0, sw.Gb)(ww)) throw new TypeError("destination must be an ArrayBuffer or an ArrayBuffer view.");
+        if (Pw(dw), this._closed) throw new Error("VideoSample is closed.");
+        if (null == (dw.format ?? this.format)) throw new Error("Cannot copy video sample data when format is null.");
+        if ((0, sw.S)(null !== this._data), Vw(this._data)) return this._data.copyTo(ww, dw);
+        if (dw.format && !["RGBA", "RGBX", "BGRA", "BGRX"].includes(this.format) && ["RGBA", "RGBX", "BGRA", "BGRX"].includes(dw.format)) {
+          if (!(this._data instanceof Cw)) {
             if ("undefined" === typeof VideoFrame) throw new Error("For this sample, converting from a non-RGB to an RGB format requires VideoFrame to be defined.");
-            const iK = this.toVideoFrame(),
-              pK = await iK.copyTo(KK, wK);
-            return iK.close(), pK
+            const xw = this.toVideoFrame(),
+              sw = await xw.copyTo(ww, dw);
+            return xw.close(), sw
           } {
-            const iK = {
+            const xw = {
               stack: [],
               error: void 0,
               hasError: !1
             };
             try {
-              const pK = AK(iK, await this._data.toRgbSample({
+              const sw = ow(xw, await this._data.toRgbSample({
                 timestamp: this.timestamp,
                 duration: this.duration,
                 rotation: this.rotation,
                 flip: this.flip
-              }, wK.colorSpace ?? "srgb"), !1);
-              if (!(pK instanceof sK)) throw new TypeError("toRgbSample() must return a VideoSample.");
-              if (!["RGBA", "RGBX", "BGRA", "BGRX"].includes(pK.format)) throw new Error(`Sample returned by toRgbSample was expected to have an RGB format, got '${pK.format}' instead.`);
-              return await pK.copyTo(KK, wK)
-            } catch (vK) {
-              iK.error = vK, iK.hasError = !0
+              }, dw.colorSpace ?? "srgb"), !1);
+              if (!(sw instanceof mw)) throw new TypeError("toRgbSample() must return a VideoSample.");
+              if (!["RGBA", "RGBX", "BGRA", "BGRX"].includes(sw.format)) throw new Error(`Sample returned by toRgbSample was expected to have an RGB format, got '${sw.format}' instead.`);
+              return await sw.copyTo(ww, dw)
+            } catch (bw) {
+              xw.error = bw, xw.hasError = !0
             } finally {
-              XK(iK)
+              vw(xw)
             }
           }
         }
-        const iK = HK(this, wK);
-        (0, pK.N)(this.format);
-        const aK = (0, pK.sd)(KK);
-        if (aK.byteLength < iK.allocationSize) throw new TypeError(`Destination buffer too small. Required: ${iK.allocationSize}, Available: ${aK.byteLength}`);
-        const VK = LK(this.format);
-        let rK;
-        if (this._data instanceof WK) {
-          let KK = this._data.getDataPlanes();
-          if ((0, pK.bc)(KK) && (KK = await KK), !Array.isArray(KK) || KK.some((KK => !(KK.data instanceof Uint8Array) || !Number.isInteger(KK.stride) || KK.stride < 0))) throw new TypeError('getDataPlanes() must return an array of objects with a Uint8Array "data" property and a non-negative integer "stride" property.');
-          rK = KK
-        } else if (this._data instanceof Uint8Array)(0, pK.N)(this._layout), (0, pK.N)(this._layout.length === VK.length), rK = this._layout.map(((KK, wK) => {
-          const iK = Math.ceil(this.codedHeight / VK[wK].heightDivisor);
+        const xw = fw(this, dw);
+        (0, sw.S)(this.format);
+        const Kw = (0, sw.rd)(ww);
+        if (Kw.byteLength < xw.allocationSize) throw new TypeError(`Destination buffer too small. Required: ${xw.allocationSize}, Available: ${Kw.byteLength}`);
+        const Ow = Ew(this.format);
+        let Ww;
+        if (this._data instanceof Cw) {
+          let ww = this._data.getDataPlanes();
+          if ((0, sw.gc)(ww) && (ww = await ww), !Array.isArray(ww) || ww.some((ww => !(ww.data instanceof Uint8Array) || !Number.isInteger(ww.stride) || ww.stride < 0))) throw new TypeError('getDataPlanes() must return an array of objects with a Uint8Array "data" property and a non-negative integer "stride" property.');
+          Ww = ww
+        } else if (this._data instanceof Uint8Array)(0, sw.S)(this._layout), (0, sw.S)(this._layout.length === Ow.length), Ww = this._layout.map(((ww, dw) => {
+          const xw = Math.ceil(this.codedHeight / Ow[dw].heightDivisor);
           return {
-            data: this._data.subarray(KK.offset, KK.offset + KK.stride * iK),
-            stride: KK.stride
+            data: this._data.subarray(ww.offset, ww.offset + ww.stride * xw),
+            stride: ww.stride
           }
         }));
         else {
-          const KK = this._data.getContext("2d");
-          (0, pK.N)(KK);
-          const wK = KK.getImageData(0, 0, this.codedWidth, this.codedHeight);
-          rK = [{
-            data: (0, pK.sd)(wK.data),
+          const ww = this._data.getContext("2d");
+          (0, sw.S)(ww);
+          const dw = ww.getImageData(0, 0, this.codedWidth, this.codedHeight);
+          Ww = [{
+            data: (0, sw.rd)(dw.data),
             stride: 4 * this.codedWidth
           }]
         }
-        const QK = [],
-          UK = VK.length;
-        for (let pK = 0; pK < UK; pK++) {
-          const KK = iK.computedLayouts[pK],
-            wK = rK[pK].stride,
-            AK = rK[pK].data;
-          let XK = KK.sourceTop * wK;
-          XK += KK.sourceLeftBytes;
-          let VK = KK.destinationOffset;
-          const WK = KK.sourceWidthBytes,
-            UK = {
-              offset: VK,
-              stride: KK.destinationStride
+        const Sw = [],
+          Hw = Ow.length;
+        for (let sw = 0; sw < Hw; sw++) {
+          const ww = xw.computedLayouts[sw],
+            dw = Ww[sw].stride,
+            ow = Ww[sw].data;
+          let vw = ww.sourceTop * dw;
+          vw += ww.sourceLeftBytes;
+          let Ow = ww.destinationOffset;
+          const Cw = ww.sourceWidthBytes,
+            Hw = {
+              offset: Ow,
+              stride: ww.destinationStride
             };
-          for (let iK = 0; iK < KK.sourceHeight; iK++) {
-            if (XK + WK > AK.byteLength) throw new Error("Source buffer OOB read.");
-            if (VK + WK > aK.byteLength) throw new Error("Destination buffer OOB write.");
-            const iK = AK.subarray(XK, XK + WK);
-            aK.set(iK, VK), XK += wK, VK += KK.destinationStride
+          for (let xw = 0; xw < ww.sourceHeight; xw++) {
+            if (vw + Cw > ow.byteLength) throw new Error("Source buffer OOB read.");
+            if (Ow + Cw > Kw.byteLength) throw new Error("Destination buffer OOB write.");
+            const xw = ow.subarray(vw, vw + Cw);
+            Kw.set(xw, Ow), vw += dw, Ow += ww.destinationStride
           }
-          QK.push(UK)
+          Sw.push(Hw)
         }
-        if (void 0 !== wK.format) {
-          const KK = this.format.startsWith("RGB") !== wK.format.startsWith("RGB"),
-            pK = this.format.includes("X") && wK.format.includes("A");
-          if (KK || pK)
-            for (let wK = 0; wK < iK.allocationSize; wK += 4) {
-              if (KK) {
-                const KK = aK[wK],
-                  iK = aK[wK + 2];
-                aK[wK] = iK, aK[wK + 2] = KK
+        if (void 0 !== dw.format) {
+          const ww = this.format.startsWith("RGB") !== dw.format.startsWith("RGB"),
+            sw = this.format.includes("X") && dw.format.includes("A");
+          if (ww || sw)
+            for (let dw = 0; dw < xw.allocationSize; dw += 4) {
+              if (ww) {
+                const ww = Kw[dw],
+                  xw = Kw[dw + 2];
+                Kw[dw] = xw, Kw[dw + 2] = ww
               }
-              pK && (aK[wK + 3] = 255)
+              sw && (Kw[dw + 3] = 255)
             }
         }
-        return QK
+        return Sw
       }
       toVideoFrame() {
         if (this._closed) throw new Error("VideoSample is closed.");
-        if ((0, pK.N)(null !== this._data), this._data instanceof WK) {
+        if ((0, sw.S)(null !== this._data), this._data instanceof Cw) {
           if (null === this.format) throw new Error("Cannot convert a VideoSampleResource-backed VideoSample to VideoFrame if format is null.");
-          const KK = this._data.getDataPlanes();
-          if ((0, pK.bc)(KK)) throw new Error("Cannot convert a VideoSampleResource-backed VideoSample to VideoFrame if getDataPlanes() returns a promise.");
-          const wK = KK.reduce(((KK, wK) => KK + wK.data.byteLength), 0),
-            iK = new Uint8Array(wK);
-          let aK = 0;
-          const AK = [];
-          for (const pK of KK) iK.set(pK.data, aK), AK.push(aK), aK += pK.data.byteLength;
-          return new VideoFrame(iK, {
+          const ww = this._data.getDataPlanes();
+          if ((0, sw.gc)(ww)) throw new Error("Cannot convert a VideoSampleResource-backed VideoSample to VideoFrame if getDataPlanes() returns a promise.");
+          const dw = ww.reduce(((ww, dw) => ww + dw.data.byteLength), 0),
+            xw = new Uint8Array(dw);
+          let Kw = 0;
+          const ow = [];
+          for (const sw of ww) xw.set(sw.data, Kw), ow.push(Kw), Kw += sw.data.byteLength;
+          return new VideoFrame(xw, {
             format: this.format,
-            layout: KK.map(((KK, wK) => ({
-              offset: AK[wK],
-              stride: KK.stride
+            layout: ww.map(((ww, dw) => ({
+              offset: ow[dw],
+              stride: ww.stride
             }))),
             codedWidth: this.codedWidth,
             codedHeight: this.codedHeight,
@@ -7094,10 +7094,10 @@ export const modules = {
             displayHeight: this.squarePixelHeight
           })
         }
-        return uK(this._data) ? new VideoFrame(this._data, {
+        return Vw(this._data) ? new VideoFrame(this._data, {
           timestamp: this.microsecondTimestamp,
           duration: this.microsecondDuration || void 0
-        }) : this._data instanceof Uint8Array ? ((0, pK.N)(this._layout), new VideoFrame(this._data, {
+        }) : this._data instanceof Uint8Array ? ((0, sw.S)(this._layout), new VideoFrame(this._data, {
           format: this.format,
           codedWidth: this.codedWidth,
           codedHeight: this.codedHeight,
@@ -7113,244 +7113,244 @@ export const modules = {
           duration: this.microsecondDuration || void 0
         })
       }
-      draw(KK, wK, iK, pK, aK, AK, XK, VK, rK) {
-        let QK = 0,
-          WK = 0,
-          UK = this.displayWidth,
-          vK = this.displayHeight,
-          sK = 0,
-          jK = 0,
-          tK = this.displayWidth,
-          RK = this.displayHeight;
-        if (void 0 !== AK ? (QK = wK, WK = iK, UK = pK, vK = aK, sK = AK, jK = XK, void 0 !== VK ? (tK = VK, RK = rK) : (tK = UK, RK = vK)) : (sK = wK, jK = iK, void 0 !== pK && (tK = pK, RK = aK)), !("undefined" !== typeof CanvasRenderingContext2D && KK instanceof CanvasRenderingContext2D || "undefined" !== typeof OffscreenCanvasRenderingContext2D && KK instanceof OffscreenCanvasRenderingContext2D)) throw new TypeError("context must be a CanvasRenderingContext2D or OffscreenCanvasRenderingContext2D.");
-        if (!Number.isFinite(QK)) throw new TypeError("sx must be a number.");
-        if (!Number.isFinite(WK)) throw new TypeError("sy must be a number.");
-        if (!Number.isFinite(UK) || UK < 0) throw new TypeError("sWidth must be a non-negative number.");
-        if (!Number.isFinite(vK) || vK < 0) throw new TypeError("sHeight must be a non-negative number.");
-        if (!Number.isFinite(sK)) throw new TypeError("dx must be a number.");
-        if (!Number.isFinite(jK)) throw new TypeError("dy must be a number.");
-        if (!Number.isFinite(tK) || tK < 0) throw new TypeError("dWidth must be a non-negative number.");
-        if (!Number.isFinite(RK) || RK < 0) throw new TypeError("dHeight must be a non-negative number.");
+      draw(ww, dw, xw, sw, Kw, ow, vw, Ow, Ww) {
+        let Sw = 0,
+          Cw = 0,
+          Hw = this.displayWidth,
+          bw = this.displayHeight,
+          mw = 0,
+          Dw = 0,
+          Yw = this.displayWidth,
+          tw = this.displayHeight;
+        if (void 0 !== ow ? (Sw = dw, Cw = xw, Hw = sw, bw = Kw, mw = ow, Dw = vw, void 0 !== Ow ? (Yw = Ow, tw = Ww) : (Yw = Hw, tw = bw)) : (mw = dw, Dw = xw, void 0 !== sw && (Yw = sw, tw = Kw)), !("undefined" !== typeof CanvasRenderingContext2D && ww instanceof CanvasRenderingContext2D || "undefined" !== typeof OffscreenCanvasRenderingContext2D && ww instanceof OffscreenCanvasRenderingContext2D)) throw new TypeError("context must be a CanvasRenderingContext2D or OffscreenCanvasRenderingContext2D.");
+        if (!Number.isFinite(Sw)) throw new TypeError("sx must be a number.");
+        if (!Number.isFinite(Cw)) throw new TypeError("sy must be a number.");
+        if (!Number.isFinite(Hw) || Hw < 0) throw new TypeError("sWidth must be a non-negative number.");
+        if (!Number.isFinite(bw) || bw < 0) throw new TypeError("sHeight must be a non-negative number.");
+        if (!Number.isFinite(mw)) throw new TypeError("dx must be a number.");
+        if (!Number.isFinite(Dw)) throw new TypeError("dy must be a number.");
+        if (!Number.isFinite(Yw) || Yw < 0) throw new TypeError("dWidth must be a non-negative number.");
+        if (!Number.isFinite(tw) || tw < 0) throw new TypeError("dHeight must be a non-negative number.");
         if (this._closed) throw new Error("VideoSample is closed.");
         ({
-          sx: QK,
-          sy: WK,
-          sWidth: UK,
-          sHeight: vK
-        } = this._unmapSourceRegion(QK, WK, UK, vK, this.rotation, this.flip));
-        const cK = this.toCanvasImageSource();
-        KK.save();
-        const PK = sK + tK / 2,
-          uK = jK + RK / 2;
-        KK.translate(PK, uK), this.flip && KK.scale(-1, 1), KK.rotate(this.rotation * Math.PI / 180);
-        const YK = this.rotation % 180 === 0 ? 1 : tK / RK;
-        KK.scale(1 / YK, YK), KK.drawImage(cK, QK, WK, UK, vK, -tK / 2, -RK / 2, tK, RK), KK.restore()
+          sx: Sw,
+          sy: Cw,
+          sWidth: Hw,
+          sHeight: bw
+        } = this._unmapSourceRegion(Sw, Cw, Hw, bw, this.rotation, this.flip));
+        const Mw = this.toCanvasImageSource();
+        ww.save();
+        const nw = mw + Yw / 2,
+          Vw = Dw + tw / 2;
+        ww.translate(nw, Vw), this.flip && ww.scale(-1, 1), ww.rotate(this.rotation * Math.PI / 180);
+        const Iw = this.rotation % 180 === 0 ? 1 : Yw / tw;
+        ww.scale(1 / Iw, Iw), ww.drawImage(Mw, Sw, Cw, Hw, bw, -Yw / 2, -tw / 2, Yw, tw), ww.restore()
       }
-      drawWithFit(KK, wK) {
-        if (!("undefined" !== typeof CanvasRenderingContext2D && KK instanceof CanvasRenderingContext2D || "undefined" !== typeof OffscreenCanvasRenderingContext2D && KK instanceof OffscreenCanvasRenderingContext2D)) throw new TypeError("context must be a CanvasRenderingContext2D or OffscreenCanvasRenderingContext2D.");
-        if (!wK || "object" !== typeof wK) throw new TypeError("options must be an object.");
-        if (!["fill", "contain", "cover"].includes(wK.fit)) throw new TypeError("options.fit must be 'fill', 'contain', or 'cover'.");
-        if (void 0 !== wK.rotation && ![0, 90, 180, 270].includes(wK.rotation)) throw new TypeError("options.rotation, when provided, must be 0, 90, 180, or 270.");
-        if (void 0 !== wK.flip && "boolean" !== typeof wK.flip) throw new TypeError("options.flip, when provided, must be a boolean.");
-        void 0 !== wK.crop && qK(wK.crop, "options.");
-        const iK = KK.canvas.width,
-          pK = KK.canvas.height,
-          aK = wK.rotation ?? this.rotation,
-          AK = wK.flip ?? this.flip,
-          [XK, VK] = aK % 180 === 0 ? [this.squarePixelWidth, this.squarePixelHeight] : [this.squarePixelHeight, this.squarePixelWidth];
-        let rK, QK, WK, UK, vK = wK.crop;
-        vK && (vK = YK(vK, XK, VK));
+      drawWithFit(ww, dw) {
+        if (!("undefined" !== typeof CanvasRenderingContext2D && ww instanceof CanvasRenderingContext2D || "undefined" !== typeof OffscreenCanvasRenderingContext2D && ww instanceof OffscreenCanvasRenderingContext2D)) throw new TypeError("context must be a CanvasRenderingContext2D or OffscreenCanvasRenderingContext2D.");
+        if (!dw || "object" !== typeof dw) throw new TypeError("options must be an object.");
+        if (!["fill", "contain", "cover"].includes(dw.fit)) throw new TypeError("options.fit must be 'fill', 'contain', or 'cover'.");
+        if (void 0 !== dw.rotation && ![0, 90, 180, 270].includes(dw.rotation)) throw new TypeError("options.rotation, when provided, must be 0, 90, 180, or 270.");
+        if (void 0 !== dw.flip && "boolean" !== typeof dw.flip) throw new TypeError("options.flip, when provided, must be a boolean.");
+        void 0 !== dw.crop && Nw(dw.crop, "options.");
+        const xw = ww.canvas.width,
+          sw = ww.canvas.height,
+          Kw = dw.rotation ?? this.rotation,
+          ow = dw.flip ?? this.flip,
+          [vw, Ow] = Kw % 180 === 0 ? [this.squarePixelWidth, this.squarePixelHeight] : [this.squarePixelHeight, this.squarePixelWidth];
+        let Ww, Sw, Cw, Hw, bw = dw.crop;
+        bw && (bw = Iw(bw, vw, Ow));
         const {
-          sx: sK,
-          sy: jK,
-          sWidth: tK,
-          sHeight: RK
-        } = this._unmapSourceRegion(wK.crop?.left ?? 0, wK.crop?.top ?? 0, wK.crop?.width ?? XK, wK.crop?.height ?? VK, aK, AK);
-        if ("fill" === wK.fit) rK = 0, QK = 0, WK = iK, UK = pK;
+          sx: mw,
+          sy: Dw,
+          sWidth: Yw,
+          sHeight: tw
+        } = this._unmapSourceRegion(dw.crop?.left ?? 0, dw.crop?.top ?? 0, dw.crop?.width ?? vw, dw.crop?.height ?? Ow, Kw, ow);
+        if ("fill" === dw.fit) Ww = 0, Sw = 0, Cw = xw, Hw = sw;
         else {
-          const [KK, aK] = wK.crop ? [wK.crop.width, wK.crop.height] : [XK, VK], AK = "contain" === wK.fit ? Math.min(iK / KK, pK / aK) : Math.max(iK / KK, pK / aK);
-          WK = KK * AK, UK = aK * AK, rK = (iK - WK) / 2, QK = (pK - UK) / 2
+          const [ww, Kw] = dw.crop ? [dw.crop.width, dw.crop.height] : [vw, Ow], ow = "contain" === dw.fit ? Math.min(xw / ww, sw / Kw) : Math.max(xw / ww, sw / Kw);
+          Cw = ww * ow, Hw = Kw * ow, Ww = (xw - Cw) / 2, Sw = (sw - Hw) / 2
         }
-        KK.save();
-        const cK = aK % 180 === 0 ? 1 : WK / UK;
-        KK.translate(iK / 2, pK / 2), AK && KK.scale(-1, 1), KK.rotate(aK * Math.PI / 180), KK.scale(1 / cK, cK), KK.translate(-iK / 2, -pK / 2), KK.drawImage(this.toCanvasImageSource(), sK, jK, tK, RK, rK, QK, WK, UK), KK.restore()
+        ww.save();
+        const Mw = Kw % 180 === 0 ? 1 : Cw / Hw;
+        ww.translate(xw / 2, sw / 2), ow && ww.scale(-1, 1), ww.rotate(Kw * Math.PI / 180), ww.scale(1 / Mw, Mw), ww.translate(-xw / 2, -sw / 2), ww.drawImage(this.toCanvasImageSource(), mw, Dw, Yw, tw, Ww, Sw, Cw, Hw), ww.restore()
       }
-      _unmapSourceRegion(KK, wK, iK, pK, aK, AK) {
-        if (AK) {
-          KK = (aK % 180 === 0 ? this.squarePixelWidth : this.squarePixelHeight) - KK - iK
+      _unmapSourceRegion(ww, dw, xw, sw, Kw, ow) {
+        if (ow) {
+          ww = (Kw % 180 === 0 ? this.squarePixelWidth : this.squarePixelHeight) - ww - xw
         }
-        return 90 === aK ? [KK, wK, iK, pK] = [wK, this.squarePixelHeight - KK - iK, pK, iK] : 180 === aK ? [KK, wK] = [this.squarePixelWidth - KK - iK, this.squarePixelHeight - wK - pK] : 270 === aK && ([KK, wK, iK, pK] = [this.squarePixelWidth - wK - pK, KK, pK, iK]), {
-          sx: KK,
-          sy: wK,
-          sWidth: iK,
-          sHeight: pK
+        return 90 === Kw ? [ww, dw, xw, sw] = [dw, this.squarePixelHeight - ww - xw, sw, xw] : 180 === Kw ? [ww, dw] = [this.squarePixelWidth - ww - xw, this.squarePixelHeight - dw - sw] : 270 === Kw && ([ww, dw, xw, sw] = [this.squarePixelWidth - dw - sw, ww, sw, xw]), {
+          sx: ww,
+          sy: dw,
+          sWidth: xw,
+          sHeight: sw
         }
       }
-      _drawWithFitAndMipmapping(KK, wK, iK) {
-        const pK = KK.width,
-          aK = KK.height,
-          [AK, XK] = iK.rotation % 180 === 0 ? [this.squarePixelWidth, this.squarePixelHeight] : [this.squarePixelHeight, this.squarePixelWidth],
-          VK = iK.crop ? iK.crop.width : AK,
-          rK = iK.crop ? iK.crop.height : XK;
-        let QK = 0;
-        2 * pK < VK && 2 * aK < rK && (QK = Math.floor(Math.log2(Math.min(VK / pK, rK / aK))));
-        const WK = pK * 2 ** QK,
-          UK = aK * 2 ** QK,
+      _drawWithFitAndMipmapping(ww, dw, xw) {
+        const sw = ww.width,
+          Kw = ww.height,
+          [ow, vw] = xw.rotation % 180 === 0 ? [this.squarePixelWidth, this.squarePixelHeight] : [this.squarePixelHeight, this.squarePixelWidth],
+          Ow = xw.crop ? xw.crop.width : ow,
+          Ww = xw.crop ? xw.crop.height : vw;
+        let Sw = 0;
+        2 * sw < Ow && 2 * Kw < Ww && (Sw = Math.floor(Math.log2(Math.min(Ow / sw, Ww / Kw))));
+        const Cw = sw * 2 ** Sw,
+          Hw = Kw * 2 ** Sw,
           {
-            canvas: vK,
-            context: sK,
-            isNew: jK
-          } = QK > 0 ? cK(WK, UK) : {
-            canvas: KK,
-            context: wK,
-            isNew: iK.targetIsFresh
+            canvas: bw,
+            context: mw,
+            isNew: Dw
+          } = Sw > 0 ? Mw(Cw, Hw) : {
+            canvas: ww,
+            context: dw,
+            isNew: xw.targetIsFresh
           };
-        sK.imageSmoothingQuality = "high", iK.fillBlack ? (sK.fillStyle = "black", sK.fillRect(0, 0, WK, UK)) : jK || sK.clearRect(0, 0, WK, UK), this.drawWithFit(sK, {
-          fit: iK.fit,
-          rotation: iK.rotation,
-          flip: iK.flip,
-          crop: iK.crop
-        }), sK.globalCompositeOperation = "copy";
-        for (let tK = QK; tK > 1; tK--) {
-          const KK = pK * 2 ** tK,
-            wK = aK * 2 ** tK;
-          sK.drawImage(vK, 0, 0, KK, wK, 0, 0, KK / 2, wK / 2)
+        mw.imageSmoothingQuality = "high", xw.fillBlack ? (mw.fillStyle = "black", mw.fillRect(0, 0, Cw, Hw)) : Dw || mw.clearRect(0, 0, Cw, Hw), this.drawWithFit(mw, {
+          fit: xw.fit,
+          rotation: xw.rotation,
+          flip: xw.flip,
+          crop: xw.crop
+        }), mw.globalCompositeOperation = "copy";
+        for (let Yw = Sw; Yw > 1; Yw--) {
+          const ww = sw * 2 ** Yw,
+            dw = Kw * 2 ** Yw;
+          mw.drawImage(bw, 0, 0, ww, dw, 0, 0, ww / 2, dw / 2)
         }
-        sK.globalCompositeOperation = "source-over", QK > 0 && (wK.imageSmoothingQuality = "high", wK.globalCompositeOperation = "copy", wK.drawImage(vK, 0, 0, 2 * pK, 2 * aK, 0, 0, pK, aK), wK.globalCompositeOperation = "source-over")
+        mw.globalCompositeOperation = "source-over", Sw > 0 && (dw.imageSmoothingQuality = "high", dw.globalCompositeOperation = "copy", dw.drawImage(bw, 0, 0, 2 * sw, 2 * Kw, 0, 0, sw, Kw), dw.globalCompositeOperation = "source-over")
       }
       toCanvasImageSource() {
         if (this._closed) throw new Error("VideoSample is closed.");
-        if ((0, pK.N)(null !== this._data), this._data instanceof WK || this._data instanceof Uint8Array) {
-          const KK = this.toVideoFrame();
-          return queueMicrotask((() => KK.close())), KK
+        if ((0, sw.S)(null !== this._data), this._data instanceof Cw || this._data instanceof Uint8Array) {
+          const ww = this.toVideoFrame();
+          return queueMicrotask((() => ww.close())), ww
         }
         return this._data
       }
-      async transform(KK) {
-        if (!KK || "object" !== typeof KK) throw new TypeError("options must be an object.");
-        if (void 0 !== KK.width && (!Number.isInteger(KK.width) || KK.width <= 0)) throw new TypeError("options.width, when provided, must be a positive integer.");
-        if (void 0 !== KK.height && (!Number.isInteger(KK.height) || KK.height <= 0)) throw new TypeError("options.height, when provided, must be a positive integer.");
-        if (void 0 !== KK.roundDimensionsTo && (!Number.isInteger(KK.roundDimensionsTo) || KK.roundDimensionsTo <= 0)) throw new TypeError("options.roundDimensionsTo, when provided, must be a positive integer.");
-        if (void 0 !== KK.fit && !["fill", "contain", "cover"].includes(KK.fit)) throw new TypeError('options.fit, when provided, must be one of "fill", "contain", or "cover".');
-        if (void 0 !== KK.width && void 0 !== KK.height && void 0 === KK.fit) throw new TypeError("When both options.width and options.height are provided, options.fit must also be provided.");
-        if (void 0 !== KK.rotate && ![0, 90, 180, 270].includes(KK.rotate)) throw new TypeError("options.rotate, when provided, must be 0, 90, 180 or 270.");
-        if (void 0 !== KK.flip && "boolean" !== typeof KK.flip) throw new TypeError("options.flip, when provided, must be a boolean.");
-        if (void 0 !== KK.crop && qK(KK.crop, "options."), void 0 !== KK.alpha && !["keep", "discard"].includes(KK.alpha)) throw new TypeError("options.alpha, when provided, must be 'keep' or 'discard'.");
+      async transform(ww) {
+        if (!ww || "object" !== typeof ww) throw new TypeError("options must be an object.");
+        if (void 0 !== ww.width && (!Number.isInteger(ww.width) || ww.width <= 0)) throw new TypeError("options.width, when provided, must be a positive integer.");
+        if (void 0 !== ww.height && (!Number.isInteger(ww.height) || ww.height <= 0)) throw new TypeError("options.height, when provided, must be a positive integer.");
+        if (void 0 !== ww.roundDimensionsTo && (!Number.isInteger(ww.roundDimensionsTo) || ww.roundDimensionsTo <= 0)) throw new TypeError("options.roundDimensionsTo, when provided, must be a positive integer.");
+        if (void 0 !== ww.fit && !["fill", "contain", "cover"].includes(ww.fit)) throw new TypeError('options.fit, when provided, must be one of "fill", "contain", or "cover".');
+        if (void 0 !== ww.width && void 0 !== ww.height && void 0 === ww.fit) throw new TypeError("When both options.width and options.height are provided, options.fit must also be provided.");
+        if (void 0 !== ww.rotate && ![0, 90, 180, 270].includes(ww.rotate)) throw new TypeError("options.rotate, when provided, must be 0, 90, 180 or 270.");
+        if (void 0 !== ww.flip && "boolean" !== typeof ww.flip) throw new TypeError("options.flip, when provided, must be a boolean.");
+        if (void 0 !== ww.crop && Nw(ww.crop, "options."), void 0 !== ww.alpha && !["keep", "discard"].includes(ww.alpha)) throw new TypeError("options.alpha, when provided, must be 'keep' or 'discard'.");
         const {
-          rotation: wK,
-          flip: iK
-        } = (0, pK.nb)(this.rotation, this.flip, KK.rotate ?? 0, KK.flip ?? !1), [aK, AK] = wK % 180 === 0 ? [this.squarePixelWidth, this.squarePixelHeight] : [this.squarePixelHeight, this.squarePixelWidth];
-        let XK = KK.crop;
-        XK && (XK = YK(XK, aK, AK));
-        const VK = XK ? XK.width : aK,
-          rK = XK ? XK.height : AK,
-          QK = VK / rK;
-        let WK, UK;
-        void 0 !== KK.width && void 0 === KK.height ? (WK = KK.width, UK = WK / QK) : void 0 === KK.width && void 0 !== KK.height ? (UK = KK.height, WK = UK * QK) : void 0 !== KK.width && void 0 !== KK.height ? (WK = KK.width, UK = KK.height) : (WK = VK, UK = rK), WK = (0, pK.Vc)(WK, KK.roundDimensionsTo ?? 1), UK = (0, pK.Vc)(UK, KK.roundDimensionsTo ?? 1);
-        const vK = {
-          width: WK,
-          height: UK,
-          fit: KK.fit ?? "fill",
-          rotation: wK,
-          flip: iK,
-          crop: XK ?? {
+          rotation: dw,
+          flip: xw
+        } = (0, sw.nb)(this.rotation, this.flip, ww.rotate ?? 0, ww.flip ?? !1), [Kw, ow] = dw % 180 === 0 ? [this.squarePixelWidth, this.squarePixelHeight] : [this.squarePixelHeight, this.squarePixelWidth];
+        let vw = ww.crop;
+        vw && (vw = Iw(vw, Kw, ow));
+        const Ow = vw ? vw.width : Kw,
+          Ww = vw ? vw.height : ow,
+          Sw = Ow / Ww;
+        let Cw, Hw;
+        void 0 !== ww.width && void 0 === ww.height ? (Cw = ww.width, Hw = Cw / Sw) : void 0 === ww.width && void 0 !== ww.height ? (Hw = ww.height, Cw = Hw * Sw) : void 0 !== ww.width && void 0 !== ww.height ? (Cw = ww.width, Hw = ww.height) : (Cw = Ow, Hw = Ww), Cw = (0, sw.Uc)(Cw, ww.roundDimensionsTo ?? 1), Hw = (0, sw.Uc)(Hw, ww.roundDimensionsTo ?? 1);
+        const bw = {
+          width: Cw,
+          height: Hw,
+          fit: ww.fit ?? "fill",
+          rotation: dw,
+          flip: xw,
+          crop: vw ?? {
             left: 0,
             top: 0,
-            width: aK,
-            height: AK
+            width: Kw,
+            height: ow
           },
-          alpha: KK.alpha ?? "keep"
+          alpha: ww.alpha ?? "keep"
         };
-        for (const sK of jK) {
-          let KK = sK(this, vK);
-          if ((0, pK.bc)(KK) && (KK = await KK), null !== KK) return KK
+        for (const mw of Dw) {
+          let ww = mw(this, bw);
+          if ((0, sw.gc)(ww) && (ww = await ww), null !== ww) return ww
         }
         const {
-          canvas: tK,
-          context: RK,
-          isNew: PK
-        } = cK(vK.width, vK.height);
-        return this._drawWithFitAndMipmapping(tK, RK, {
-          fit: vK.fit,
-          rotation: vK.rotation,
-          flip: vK.flip,
-          crop: vK.crop,
-          targetIsFresh: PK,
-          fillBlack: "discard" === vK.alpha
-        }), new sK(tK, {
+          canvas: Yw,
+          context: tw,
+          isNew: nw
+        } = Mw(bw.width, bw.height);
+        return this._drawWithFitAndMipmapping(Yw, tw, {
+          fit: bw.fit,
+          rotation: bw.rotation,
+          flip: bw.flip,
+          crop: bw.crop,
+          targetIsFresh: nw,
+          fillBlack: "discard" === bw.alpha
+        }), new mw(Yw, {
           timestamp: this.timestamp,
           duration: this.duration,
           rotation: 0,
           flip: !1
         })
       }
-      setRotation(KK) {
-        if (![0, 90, 180, 270].includes(KK)) throw new TypeError("newRotation must be 0, 90, 180, or 270.");
-        this.rotation = KK
+      setRotation(ww) {
+        if (![0, 90, 180, 270].includes(ww)) throw new TypeError("newRotation must be 0, 90, 180, or 270.");
+        this.rotation = ww
       }
-      setFlip(KK) {
-        if ("boolean" !== typeof KK) throw new TypeError("newFlip must be a boolean.");
-        this.flip = KK
+      setFlip(ww) {
+        if ("boolean" !== typeof ww) throw new TypeError("newFlip must be a boolean.");
+        this.flip = ww
       }
-      setTimestamp(KK) {
-        if (!Number.isFinite(KK)) throw new TypeError("newTimestamp must be a number.");
-        this.timestamp = KK
+      setTimestamp(ww) {
+        if (!Number.isFinite(ww)) throw new TypeError("newTimestamp must be a number.");
+        this.timestamp = ww
       }
-      setDuration(KK) {
-        if (!Number.isFinite(KK) || KK < 0) throw new TypeError("newDuration must be a non-negative number.");
-        this.duration = KK
+      setDuration(ww) {
+        if (!Number.isFinite(ww) || ww < 0) throw new TypeError("newDuration must be a non-negative number.");
+        this.duration = ww
       }
-      setEncodeOptions(KK) {
-        if (!KK || "object" !== typeof KK) throw new TypeError("newEncodeOptions must be an object.");
-        this.encodeOptions = KK
+      setEncodeOptions(ww) {
+        if (!ww || "object" !== typeof ww) throw new TypeError("newEncodeOptions must be an object.");
+        this.encodeOptions = ww
       } [Symbol.dispose]() {
         this.close()
       }
     }
-    const jK = [],
-      tK = [];
-    let RK = 0;
-    const cK = (KK, wK) => {
-      for (const pK of tK)
-        if (pK.canvas.width === KK && pK.canvas.height === wK) return pK.age = RK++, {
-          canvas: pK.canvas,
-          context: pK.context,
+    const Dw = [],
+      Yw = [];
+    let tw = 0;
+    const Mw = (ww, dw) => {
+      for (const sw of Yw)
+        if (sw.canvas.width === ww && sw.canvas.height === dw) return sw.age = tw++, {
+          canvas: sw.canvas,
+          context: sw.context,
           isNew: !1
         };
-      let iK;
-      if ("undefined" !== typeof OffscreenCanvas) iK = new OffscreenCanvas(KK, wK);
+      let xw;
+      if ("undefined" !== typeof OffscreenCanvas) xw = new OffscreenCanvas(ww, dw);
       else {
         if ("undefined" === typeof window || "undefined" === typeof document) throw new Error("Cannot transform VideoSamples in this environment. Either run in an environment with OffscreenCanvas or HTMLCanvasElement, or supply a custom VideoSample transformer using registerVideoSampleTransformer().");
-        iK = document.createElement("canvas"), iK.width = KK, iK.height = wK
+        xw = document.createElement("canvas"), xw.width = ww, xw.height = dw
       }
-      const aK = iK.getContext("2d", {
+      const Kw = xw.getContext("2d", {
         alpha: !0,
         willReadFrequently: !1
       });
-      if (!aK) throw new Error("The '2d' canvas context is required to transform VideoSamples. Register a custom transformer using registerVideoSampleTransformer to work around this limitation.");
-      return tK.length >= 3 && tK.splice((0, pK.I)(tK, (KK => KK.age)), 1), tK.push({
-        canvas: iK,
-        context: aK,
-        age: RK++
+      if (!Kw) throw new Error("The '2d' canvas context is required to transform VideoSamples. Register a custom transformer using registerVideoSampleTransformer to work around this limitation.");
+      return Yw.length >= 3 && Yw.splice((0, sw.L)(Yw, (ww => ww.age)), 1), Yw.push({
+        canvas: xw,
+        context: Kw,
+        age: tw++
       }), {
-        canvas: iK,
-        context: aK,
+        canvas: xw,
+        context: Kw,
         isNew: !0
       }
     };
-    class PK {
-      constructor(KK) {
-        if (void 0 !== KK) {
-          if (!KK || "object" !== typeof KK) throw new TypeError("init.colorSpace, when provided, must be an object.");
-          const wK = Object.keys(pK.f);
-          if (null != KK.primaries && !wK.includes(KK.primaries)) throw new TypeError(`init.colorSpace.primaries, when provided, must be one of ${wK.join(", ")}.`);
-          const iK = Object.keys(pK.u);
-          if (null != KK.transfer && !iK.includes(KK.transfer)) throw new TypeError(`init.colorSpace.transfer, when provided, must be one of ${iK.join(", ")}.`);
-          const aK = Object.keys(pK.n);
-          if (null != KK.matrix && !aK.includes(KK.matrix)) throw new TypeError(`init.colorSpace.matrix, when provided, must be one of ${aK.join(", ")}.`);
-          if (null != KK.fullRange && "boolean" !== typeof KK.fullRange) throw new TypeError("init.colorSpace.fullRange, when provided, must be a boolean.")
+    class nw {
+      constructor(ww) {
+        if (void 0 !== ww) {
+          if (!ww || "object" !== typeof ww) throw new TypeError("init.colorSpace, when provided, must be an object.");
+          const dw = Object.keys(sw.h);
+          if (null != ww.primaries && !dw.includes(ww.primaries)) throw new TypeError(`init.colorSpace.primaries, when provided, must be one of ${dw.join(", ")}.`);
+          const xw = Object.keys(sw.A);
+          if (null != ww.transfer && !xw.includes(ww.transfer)) throw new TypeError(`init.colorSpace.transfer, when provided, must be one of ${xw.join(", ")}.`);
+          const Kw = Object.keys(sw.s);
+          if (null != ww.matrix && !Kw.includes(ww.matrix)) throw new TypeError(`init.colorSpace.matrix, when provided, must be one of ${Kw.join(", ")}.`);
+          if (null != ww.fullRange && "boolean" !== typeof ww.fullRange) throw new TypeError("init.colorSpace.fullRange, when provided, must be a boolean.")
         }
-        this.primaries = KK?.primaries ?? null, this.transfer = KK?.transfer ?? null, this.matrix = KK?.matrix ?? null, this.fullRange = KK?.fullRange ?? null
+        this.primaries = ww?.primaries ?? null, this.transfer = ww?.transfer ?? null, this.matrix = ww?.matrix ?? null, this.fullRange = ww?.fullRange ?? null
       }
       toJSON() {
         return {
@@ -7361,114 +7361,114 @@ export const modules = {
         }
       }
     }
-    const uK = KK => "undefined" !== typeof VideoFrame && KK instanceof VideoFrame,
-      YK = (KK, wK, iK) => {
-        const aK = Math.min(KK.left, wK),
-          AK = Math.min(KK.top, iK),
-          XK = Math.min(KK.width, wK - aK),
-          VK = Math.min(KK.height, iK - AK);
-        return (0, pK.N)(XK >= 0), (0, pK.N)(VK >= 0), {
-          left: aK,
-          top: AK,
-          width: XK,
-          height: VK
+    const Vw = ww => "undefined" !== typeof VideoFrame && ww instanceof VideoFrame,
+      Iw = (ww, dw, xw) => {
+        const Kw = Math.min(ww.left, dw),
+          ow = Math.min(ww.top, xw),
+          vw = Math.min(ww.width, dw - Kw),
+          Ow = Math.min(ww.height, xw - ow);
+        return (0, sw.S)(vw >= 0), (0, sw.S)(Ow >= 0), {
+          left: Kw,
+          top: ow,
+          width: vw,
+          height: Ow
         }
       },
-      qK = (KK, wK) => {
-        if (!KK || "object" !== typeof KK) throw new TypeError(wK + "crop, when provided, must be an object.");
-        if (!Number.isInteger(KK.left) || KK.left < 0) throw new TypeError(wK + "crop.left must be a non-negative integer.");
-        if (!Number.isInteger(KK.top) || KK.top < 0) throw new TypeError(wK + "crop.top must be a non-negative integer.");
-        if (!Number.isInteger(KK.width) || KK.width < 0) throw new TypeError(wK + "crop.width must be a non-negative integer.");
-        if (!Number.isInteger(KK.height) || KK.height < 0) throw new TypeError(wK + "crop.height must be a non-negative integer.")
+      Nw = (ww, dw) => {
+        if (!ww || "object" !== typeof ww) throw new TypeError(dw + "crop, when provided, must be an object.");
+        if (!Number.isInteger(ww.left) || ww.left < 0) throw new TypeError(dw + "crop.left must be a non-negative integer.");
+        if (!Number.isInteger(ww.top) || ww.top < 0) throw new TypeError(dw + "crop.top must be a non-negative integer.");
+        if (!Number.isInteger(ww.width) || ww.width < 0) throw new TypeError(dw + "crop.width must be a non-negative integer.");
+        if (!Number.isInteger(ww.height) || ww.height < 0) throw new TypeError(dw + "crop.height must be a non-negative integer.")
       },
-      gK = KK => {
-        if (!KK || "object" !== typeof KK) throw new TypeError("options must be an object.");
-        if (void 0 !== KK.colorSpace && !["display-p3", "srgb"].includes(KK.colorSpace)) throw new TypeError("options.colorSpace, when provided, must be 'display-p3' or 'srgb'.");
-        if (void 0 !== KK.format && "string" !== typeof KK.format) throw new TypeError("options.format, when provided, must be a string.");
-        if (void 0 !== KK.layout) {
-          if (!Array.isArray(KK.layout)) throw new TypeError("options.layout, when provided, must be an array.");
-          for (const wK of KK.layout) {
-            if (!wK || "object" !== typeof wK) throw new TypeError("Each entry in options.layout must be an object.");
-            if (!Number.isInteger(wK.offset) || wK.offset < 0) throw new TypeError("plane.offset must be a non-negative integer.");
-            if (!Number.isInteger(wK.stride) || wK.stride < 0) throw new TypeError("plane.stride must be a non-negative integer.")
+      Pw = ww => {
+        if (!ww || "object" !== typeof ww) throw new TypeError("options must be an object.");
+        if (void 0 !== ww.colorSpace && !["display-p3", "srgb"].includes(ww.colorSpace)) throw new TypeError("options.colorSpace, when provided, must be 'display-p3' or 'srgb'.");
+        if (void 0 !== ww.format && "string" !== typeof ww.format) throw new TypeError("options.format, when provided, must be a string.");
+        if (void 0 !== ww.layout) {
+          if (!Array.isArray(ww.layout)) throw new TypeError("options.layout, when provided, must be an array.");
+          for (const dw of ww.layout) {
+            if (!dw || "object" !== typeof dw) throw new TypeError("Each entry in options.layout must be an object.");
+            if (!Number.isInteger(dw.offset) || dw.offset < 0) throw new TypeError("plane.offset must be a non-negative integer.");
+            if (!Number.isInteger(dw.stride) || dw.stride < 0) throw new TypeError("plane.stride must be a non-negative integer.")
           }
         }
-        if (void 0 !== KK.rect) {
-          if (!KK.rect || "object" !== typeof KK.rect) throw new TypeError("options.rect, when provided, must be an object.");
-          if (void 0 !== KK.rect.x && (!Number.isInteger(KK.rect.x) || KK.rect.x < 0)) throw new TypeError("options.rect.x, when provided, must be a non-negative integer.");
-          if (void 0 !== KK.rect.y && (!Number.isInteger(KK.rect.y) || KK.rect.y < 0)) throw new TypeError("options.rect.y, when provided, must be a non-negative integer.");
-          if (void 0 !== KK.rect.width && (!Number.isInteger(KK.rect.width) || KK.rect.width < 0)) throw new TypeError("options.rect.width, when provided, must be a non-negative integer.");
-          if (void 0 !== KK.rect.height && (!Number.isInteger(KK.rect.height) || KK.rect.height < 0)) throw new TypeError("options.rect.height, when provided, must be a non-negative integer.")
+        if (void 0 !== ww.rect) {
+          if (!ww.rect || "object" !== typeof ww.rect) throw new TypeError("options.rect, when provided, must be an object.");
+          if (void 0 !== ww.rect.x && (!Number.isInteger(ww.rect.x) || ww.rect.x < 0)) throw new TypeError("options.rect.x, when provided, must be a non-negative integer.");
+          if (void 0 !== ww.rect.y && (!Number.isInteger(ww.rect.y) || ww.rect.y < 0)) throw new TypeError("options.rect.y, when provided, must be a non-negative integer.");
+          if (void 0 !== ww.rect.width && (!Number.isInteger(ww.rect.width) || ww.rect.width < 0)) throw new TypeError("options.rect.width, when provided, must be a non-negative integer.");
+          if (void 0 !== ww.rect.height && (!Number.isInteger(ww.rect.height) || ww.rect.height < 0)) throw new TypeError("options.rect.height, when provided, must be a non-negative integer.")
         }
       },
-      IK = (KK, wK, iK) => {
-        const pK = LK(KK),
-          aK = [];
-        let AK = 0;
-        for (const XK of pK) {
-          const KK = Math.ceil(wK / XK.widthDivisor),
-            pK = Math.ceil(iK / XK.heightDivisor),
-            VK = KK * XK.sampleBytes,
-            rK = VK * pK;
-          aK.push({
-            offset: AK,
-            stride: VK
-          }), AK += rK
+      yw = (ww, dw, xw) => {
+        const sw = Ew(ww),
+          Kw = [];
+        let ow = 0;
+        for (const vw of sw) {
+          const ww = Math.ceil(dw / vw.widthDivisor),
+            sw = Math.ceil(xw / vw.heightDivisor),
+            Ow = ww * vw.sampleBytes,
+            Ww = Ow * sw;
+          Kw.push({
+            offset: ow,
+            stride: Ow
+          }), ow += Ww
         }
-        return aK
+        return Kw
       },
-      LK = KK => {
-        const wK = (KK, wK, iK, pK, aK) => {
-          const AK = [{
-            sampleBytes: KK,
+      Ew = ww => {
+        const dw = (ww, dw, xw, sw, Kw) => {
+          const ow = [{
+            sampleBytes: ww,
             widthDivisor: 1,
             heightDivisor: 1
           }, {
-            sampleBytes: wK,
-            widthDivisor: iK,
-            heightDivisor: pK
+            sampleBytes: dw,
+            widthDivisor: xw,
+            heightDivisor: sw
           }, {
-            sampleBytes: wK,
-            widthDivisor: iK,
-            heightDivisor: pK
+            sampleBytes: dw,
+            widthDivisor: xw,
+            heightDivisor: sw
           }];
-          return aK && AK.push({
-            sampleBytes: KK,
+          return Kw && ow.push({
+            sampleBytes: ww,
             widthDivisor: 1,
             heightDivisor: 1
-          }), AK
+          }), ow
         };
-        switch (KK) {
+        switch (ww) {
           case "I420":
-            return wK(1, 1, 2, 2, !1);
+            return dw(1, 1, 2, 2, !1);
           case "I420P10":
           case "I420P12":
-            return wK(2, 2, 2, 2, !1);
+            return dw(2, 2, 2, 2, !1);
           case "I420A":
-            return wK(1, 1, 2, 2, !0);
+            return dw(1, 1, 2, 2, !0);
           case "I420AP10":
           case "I420AP12":
-            return wK(2, 2, 2, 2, !0);
+            return dw(2, 2, 2, 2, !0);
           case "I422":
-            return wK(1, 1, 2, 1, !1);
+            return dw(1, 1, 2, 1, !1);
           case "I422P10":
           case "I422P12":
-            return wK(2, 2, 2, 1, !1);
+            return dw(2, 2, 2, 1, !1);
           case "I422A":
-            return wK(1, 1, 2, 1, !0);
+            return dw(1, 1, 2, 1, !0);
           case "I422AP10":
           case "I422AP12":
-            return wK(2, 2, 2, 1, !0);
+            return dw(2, 2, 2, 1, !0);
           case "I444":
-            return wK(1, 1, 1, 1, !1);
+            return dw(1, 1, 1, 1, !1);
           case "I444P10":
           case "I444P12":
-            return wK(2, 2, 1, 1, !1);
+            return dw(2, 2, 1, 1, !1);
           case "I444A":
-            return wK(1, 1, 1, 1, !0);
+            return dw(1, 1, 1, 1, !0);
           case "I444AP10":
           case "I444AP12":
-            return wK(2, 2, 1, 1, !0);
+            return dw(2, 2, 1, 1, !0);
           case "NV12":
             return [{
               sampleBytes: 1,
@@ -7489,64 +7489,64 @@ export const modules = {
               heightDivisor: 1
             }];
           default:
-            (0, pK.K)(KK), (0, pK.N)(!1)
+            (0, sw.O)(ww), (0, sw.S)(!1)
         }
       },
-      HK = (KK, wK) => {
-        const iK = {
+      fw = (ww, dw) => {
+        const xw = {
             left: 0,
             top: 0,
-            width: KK.codedWidth,
-            height: KK.codedHeight
+            width: ww.codedWidth,
+            height: ww.codedHeight
           },
-          pK = wK.rect,
-          aK = hK(iK, pK, KK.codedWidth, KK.codedHeight, KK.format),
-          AK = wK.layout;
-        let XK;
-        if (wK.format && wK.format !== KK.format) {
-          if (!["RGBA", "RGBX", "BGRA", "BGRX"].includes(wK.format)) throw new Error("NotSupportedError: Invalid destination format.");
-          XK = wK.format
-        } else XK = KK.format;
-        return bK(aK, XK, AK)
+          sw = dw.rect,
+          Kw = Jw(xw, sw, ww.codedWidth, ww.codedHeight, ww.format),
+          ow = dw.layout;
+        let vw;
+        if (dw.format && dw.format !== ww.format) {
+          if (!["RGBA", "RGBX", "BGRA", "BGRX"].includes(dw.format)) throw new Error("NotSupportedError: Invalid destination format.");
+          vw = dw.format
+        } else vw = ww.format;
+        return Tw(Kw, vw, ow)
       },
-      hK = (KK, wK, iK, pK, aK) => {
-        const AK = {
-          ...KK
+      Jw = (ww, dw, xw, sw, Kw) => {
+        const ow = {
+          ...ww
         };
-        if (void 0 !== wK) {
-          if (0 === wK.width || 0 === wK.height) throw new TypeError("visibleRect dimensions cannot be zero.");
-          if ((wK.x || 0) + (wK.width || 0) > iK) throw new TypeError("visibleRect exceeds codedWidth.");
-          if ((wK.y || 0) + (wK.height || 0) > pK) throw new TypeError("visibleRect exceeds codedHeight.");
-          AK.x = wK.x || 0, AK.y = wK.y || 0, AK.width = wK.width || 0, AK.height = wK.height || 0
+        if (void 0 !== dw) {
+          if (0 === dw.width || 0 === dw.height) throw new TypeError("visibleRect dimensions cannot be zero.");
+          if ((dw.x || 0) + (dw.width || 0) > xw) throw new TypeError("visibleRect exceeds codedWidth.");
+          if ((dw.y || 0) + (dw.height || 0) > sw) throw new TypeError("visibleRect exceeds codedHeight.");
+          ow.x = dw.x || 0, ow.y = dw.y || 0, ow.width = dw.width || 0, ow.height = dw.height || 0
         }
-        if (!NK(aK, AK)) throw new TypeError("visibleRect alignment is invalid for the format.");
-        return AK
+        if (!pw(Kw, ow)) throw new TypeError("visibleRect alignment is invalid for the format.");
+        return ow
       },
-      NK = (KK, wK) => {
-        if (null === KK) return !0;
-        const iK = LK(KK);
-        for (let pK = 0; pK < iK.length; pK++) {
-          const KK = iK[pK],
-            aK = KK.widthDivisor,
-            AK = KK.heightDivisor;
-          if ((wK.x || 0) % aK !== 0) return !1;
-          if ((wK.y || 0) % AK !== 0) return !1
+      pw = (ww, dw) => {
+        if (null === ww) return !0;
+        const xw = Ew(ww);
+        for (let sw = 0; sw < xw.length; sw++) {
+          const ww = xw[sw],
+            Kw = ww.widthDivisor,
+            ow = ww.heightDivisor;
+          if ((dw.x || 0) % Kw !== 0) return !1;
+          if ((dw.y || 0) % ow !== 0) return !1
         }
         return !0
       },
-      bK = (KK, wK, iK) => {
-        const pK = LK(wK),
-          aK = pK.length;
-        if (void 0 !== iK && iK.length !== aK) throw new TypeError(`Layout must have ${aK} planes.`);
-        let AK = 0;
-        const XK = [],
-          VK = [];
-        for (let rK = 0; rK < aK; rK++) {
-          const wK = pK[rK],
-            aK = wK.sampleBytes,
-            QK = wK.widthDivisor,
-            WK = wK.heightDivisor,
-            UK = {
+      Tw = (ww, dw, xw) => {
+        const sw = Ew(dw),
+          Kw = sw.length;
+        if (void 0 !== xw && xw.length !== Kw) throw new TypeError(`Layout must have ${Kw} planes.`);
+        let ow = 0;
+        const vw = [],
+          Ow = [];
+        for (let Ww = 0; Ww < Kw; Ww++) {
+          const dw = sw[Ww],
+            Kw = dw.sampleBytes,
+            Sw = dw.widthDivisor,
+            Cw = dw.heightDivisor,
+            Hw = {
               destinationOffset: 0,
               destinationStride: 0,
               sourceTop: 0,
@@ -7554,200 +7554,200 @@ export const modules = {
               sourceLeftBytes: 0,
               sourceWidthBytes: 0
             };
-          if (UK.sourceTop = Math.ceil(Math.trunc(KK.y || 0) / WK), UK.sourceHeight = Math.ceil(Math.trunc(KK.height || 0) / WK), UK.sourceLeftBytes = Math.floor(Math.trunc(KK.x || 0) / QK) * aK, UK.sourceWidthBytes = Math.floor(Math.trunc(KK.width || 0) / QK) * aK, void 0 !== iK) {
-            const KK = iK[rK];
-            if (KK.stride < UK.sourceWidthBytes) throw new TypeError(`Stride for plane ${rK} is too small.`);
-            UK.destinationOffset = KK.offset, UK.destinationStride = KK.stride
-          } else UK.destinationOffset = AK, UK.destinationStride = UK.sourceWidthBytes;
-          const vK = UK.destinationStride * UK.sourceHeight + UK.destinationOffset;
-          if (vK > 4294967295) throw new TypeError("Allocation size exceeds limit.");
-          VK.push(vK), AK = Math.max(AK, vK);
-          for (let KK = 0; KK < rK; KK++) {
-            const wK = XK[KK];
-            if (!(VK[rK] <= wK.destinationOffset || VK[KK] <= UK.destinationOffset)) throw new TypeError("Planes overlap.")
+          if (Hw.sourceTop = Math.ceil(Math.trunc(ww.y || 0) / Cw), Hw.sourceHeight = Math.ceil(Math.trunc(ww.height || 0) / Cw), Hw.sourceLeftBytes = Math.floor(Math.trunc(ww.x || 0) / Sw) * Kw, Hw.sourceWidthBytes = Math.floor(Math.trunc(ww.width || 0) / Sw) * Kw, void 0 !== xw) {
+            const ww = xw[Ww];
+            if (ww.stride < Hw.sourceWidthBytes) throw new TypeError(`Stride for plane ${Ww} is too small.`);
+            Hw.destinationOffset = ww.offset, Hw.destinationStride = ww.stride
+          } else Hw.destinationOffset = ow, Hw.destinationStride = Hw.sourceWidthBytes;
+          const bw = Hw.destinationStride * Hw.sourceHeight + Hw.destinationOffset;
+          if (bw > 4294967295) throw new TypeError("Allocation size exceeds limit.");
+          Ow.push(bw), ow = Math.max(ow, bw);
+          for (let ww = 0; ww < Ww; ww++) {
+            const dw = vw[ww];
+            if (!(Ow[Ww] <= dw.destinationOffset || Ow[ww] <= Hw.destinationOffset)) throw new TypeError("Planes overlap.")
           }
-          XK.push(UK)
+          vw.push(Hw)
         }
         return {
-          allocationSize: AK,
-          computedLayouts: XK
+          allocationSize: ow,
+          computedLayouts: vw
         }
       },
-      CK = new Set(["f32", "f32-planar", "s16", "s16-planar", "s32", "s32-planar", "u8", "u8-planar"]);
-    class DK {
+      Uw = new Set(["f32", "f32-planar", "s16", "s16-planar", "s32", "s32-planar", "u8", "u8-planar"]);
+    class iw {
       constructor() {
         this._referenceCount = 0
       }
     }
-    class JK {
+    class aw {
       get microsecondTimestamp() {
-        return Math.trunc(pK.s * this.timestamp)
+        return Math.trunc(sw.w * this.timestamp)
       }
       get microsecondDuration() {
-        return Math.trunc(pK.s * this.duration)
+        return Math.trunc(sw.w * this.duration)
       }
-      constructor(KK) {
-        if (this._closed = !1, eK(KK)) {
-          if (null === KK.format) throw new TypeError("AudioData with null format is not supported.");
-          this._data = KK, this.format = KK.format, this.sampleRate = KK.sampleRate, this.numberOfFrames = KK.numberOfFrames, this.numberOfChannels = KK.numberOfChannels, this.timestamp = KK.timestamp / 1e6, this.duration = KK.numberOfFrames / KK.sampleRate
-        } else if (KK instanceof DK) {
-          if (this._data = KK, KK._referenceCount++, this.format = KK.getFormat(), !CK.has(this.format)) throw new TypeError("getFormat() must return an AudioSampleFormat.");
-          if (this.sampleRate = KK.getSampleRate(), !Number.isInteger(this.sampleRate) || this.sampleRate <= 0) throw new TypeError("getSampleRate() must return a positive integer.");
-          if (this.numberOfFrames = KK.getNumberOfFrames(), !Number.isInteger(this.numberOfFrames) || this.numberOfFrames < 0) throw new TypeError("getNumberOfFrames() must return a non-negative integer.");
-          if (this.numberOfChannels = KK.getNumberOfChannels(), !Number.isInteger(this.numberOfChannels) || this.numberOfChannels <= 0) throw new TypeError("getNumberOfChannels() must return a positive integer.");
-          if (this.timestamp = KK.getTimestamp(), !Number.isFinite(this.timestamp)) throw new TypeError("getTimestamp() must return a finite number.");
+      constructor(ww) {
+        if (this._closed = !1, uw(ww)) {
+          if (null === ww.format) throw new TypeError("AudioData with null format is not supported.");
+          this._data = ww, this.format = ww.format, this.sampleRate = ww.sampleRate, this.numberOfFrames = ww.numberOfFrames, this.numberOfChannels = ww.numberOfChannels, this.timestamp = ww.timestamp / 1e6, this.duration = ww.numberOfFrames / ww.sampleRate
+        } else if (ww instanceof iw) {
+          if (this._data = ww, ww._referenceCount++, this.format = ww.getFormat(), !Uw.has(this.format)) throw new TypeError("getFormat() must return an AudioSampleFormat.");
+          if (this.sampleRate = ww.getSampleRate(), !Number.isInteger(this.sampleRate) || this.sampleRate <= 0) throw new TypeError("getSampleRate() must return a positive integer.");
+          if (this.numberOfFrames = ww.getNumberOfFrames(), !Number.isInteger(this.numberOfFrames) || this.numberOfFrames < 0) throw new TypeError("getNumberOfFrames() must return a non-negative integer.");
+          if (this.numberOfChannels = ww.getNumberOfChannels(), !Number.isInteger(this.numberOfChannels) || this.numberOfChannels <= 0) throw new TypeError("getNumberOfChannels() must return a positive integer.");
+          if (this.timestamp = ww.getTimestamp(), !Number.isFinite(this.timestamp)) throw new TypeError("getTimestamp() must return a finite number.");
           this.duration = this.numberOfFrames / this.sampleRate
         } else {
-          if (!KK || "object" !== typeof KK) throw new TypeError("Invalid AudioDataInit: must be an object.");
-          if (!CK.has(KK.format)) throw new TypeError("Invalid AudioDataInit: invalid format.");
-          if (!Number.isFinite(KK.sampleRate) || KK.sampleRate <= 0) throw new TypeError("Invalid AudioDataInit: sampleRate must be > 0.");
-          if (!Number.isInteger(KK.numberOfChannels) || 0 === KK.numberOfChannels) throw new TypeError("Invalid AudioDataInit: numberOfChannels must be an integer > 0.");
-          if (!Number.isFinite(KK?.timestamp)) throw new TypeError("init.timestamp must be a number.");
-          const wK = KK.data.byteLength / (MK(KK.format) * KK.numberOfChannels);
-          if (!Number.isInteger(wK)) throw new TypeError("Invalid AudioDataInit: data size is not a multiple of frame size.");
-          let iK;
-          if (this.format = KK.format, this.sampleRate = KK.sampleRate, this.numberOfFrames = wK, this.numberOfChannels = KK.numberOfChannels, this.timestamp = KK.timestamp, this.duration = wK / KK.sampleRate, KK.data instanceof ArrayBuffer) iK = new Uint8Array(KK.data);
+          if (!ww || "object" !== typeof ww) throw new TypeError("Invalid AudioDataInit: must be an object.");
+          if (!Uw.has(ww.format)) throw new TypeError("Invalid AudioDataInit: invalid format.");
+          if (!Number.isFinite(ww.sampleRate) || ww.sampleRate <= 0) throw new TypeError("Invalid AudioDataInit: sampleRate must be > 0.");
+          if (!Number.isInteger(ww.numberOfChannels) || 0 === ww.numberOfChannels) throw new TypeError("Invalid AudioDataInit: numberOfChannels must be an integer > 0.");
+          if (!Number.isFinite(ww?.timestamp)) throw new TypeError("init.timestamp must be a number.");
+          const dw = ww.data.byteLength / (Aw(ww.format) * ww.numberOfChannels);
+          if (!Number.isInteger(dw)) throw new TypeError("Invalid AudioDataInit: data size is not a multiple of frame size.");
+          let xw;
+          if (this.format = ww.format, this.sampleRate = ww.sampleRate, this.numberOfFrames = dw, this.numberOfChannels = ww.numberOfChannels, this.timestamp = ww.timestamp, this.duration = dw / ww.sampleRate, ww.data instanceof ArrayBuffer) xw = new Uint8Array(ww.data);
           else {
-            if (!ArrayBuffer.isView(KK.data)) throw new TypeError("Invalid AudioDataInit: data is not a BufferSource.");
-            iK = new Uint8Array(KK.data.buffer, KK.data.byteOffset, KK.data.byteLength)
+            if (!ArrayBuffer.isView(ww.data)) throw new TypeError("Invalid AudioDataInit: data is not a BufferSource.");
+            xw = new Uint8Array(ww.data.buffer, ww.data.byteOffset, ww.data.byteLength)
           }
-          const pK = this.numberOfFrames * this.numberOfChannels * MK(this.format);
-          if (iK.byteLength < pK) throw new TypeError("Invalid AudioDataInit: insufficient data size.");
-          this._data = iK
+          const sw = this.numberOfFrames * this.numberOfChannels * Aw(this.format);
+          if (xw.byteLength < sw) throw new TypeError("Invalid AudioDataInit: insufficient data size.");
+          this._data = xw
         }
-        QK?.register(this, {
+        Sw?.register(this, {
           type: "audio",
           data: this._data
         }, this)
       }
-      allocationSize(KK) {
-        if (!KK || "object" !== typeof KK) throw new TypeError("options must be an object.");
-        if (!Number.isInteger(KK.planeIndex) || KK.planeIndex < 0) throw new TypeError("planeIndex must be a non-negative integer.");
-        if (void 0 !== KK.format && !CK.has(KK.format)) throw new TypeError("Invalid format.");
-        if (void 0 !== KK.frameOffset && (!Number.isInteger(KK.frameOffset) || KK.frameOffset < 0)) throw new TypeError("frameOffset must be a non-negative integer.");
-        if (void 0 !== KK.frameCount && (!Number.isInteger(KK.frameCount) || KK.frameCount < 0)) throw new TypeError("frameCount must be a non-negative integer.");
+      allocationSize(ww) {
+        if (!ww || "object" !== typeof ww) throw new TypeError("options must be an object.");
+        if (!Number.isInteger(ww.planeIndex) || ww.planeIndex < 0) throw new TypeError("planeIndex must be a non-negative integer.");
+        if (void 0 !== ww.format && !Uw.has(ww.format)) throw new TypeError("Invalid format.");
+        if (void 0 !== ww.frameOffset && (!Number.isInteger(ww.frameOffset) || ww.frameOffset < 0)) throw new TypeError("frameOffset must be a non-negative integer.");
+        if (void 0 !== ww.frameCount && (!Number.isInteger(ww.frameCount) || ww.frameCount < 0)) throw new TypeError("frameCount must be a non-negative integer.");
         if (this._closed) throw new Error("AudioSample is closed.");
-        const wK = KK.format ?? this.format,
-          iK = KK.frameOffset ?? 0;
-        if (iK >= this.numberOfFrames) throw new RangeError("frameOffset out of range");
-        const pK = void 0 !== KK.frameCount ? KK.frameCount : this.numberOfFrames - iK;
-        if (pK > this.numberOfFrames - iK) throw new RangeError("frameCount out of range");
-        const aK = MK(wK),
-          AK = OK(wK);
-        if (AK && KK.planeIndex >= this.numberOfChannels) throw new RangeError("planeIndex out of range");
-        if (!AK && 0 !== KK.planeIndex) throw new RangeError("planeIndex out of range");
-        return (AK ? pK : pK * this.numberOfChannels) * aK
+        const dw = ww.format ?? this.format,
+          xw = ww.frameOffset ?? 0;
+        if (xw >= this.numberOfFrames) throw new RangeError("frameOffset out of range");
+        const sw = void 0 !== ww.frameCount ? ww.frameCount : this.numberOfFrames - xw;
+        if (sw > this.numberOfFrames - xw) throw new RangeError("frameCount out of range");
+        const Kw = Aw(dw),
+          ow = jw(dw);
+        if (ow && ww.planeIndex >= this.numberOfChannels) throw new RangeError("planeIndex out of range");
+        if (!ow && 0 !== ww.planeIndex) throw new RangeError("planeIndex out of range");
+        return (ow ? sw : sw * this.numberOfChannels) * Kw
       }
-      copyTo(KK, wK) {
-        if (!(0, pK.Eb)(KK)) throw new TypeError("destination must be an ArrayBuffer or an ArrayBuffer view.");
-        if (!wK || "object" !== typeof wK) throw new TypeError("options must be an object.");
-        if (!Number.isInteger(wK.planeIndex) || wK.planeIndex < 0) throw new TypeError("planeIndex must be a non-negative integer.");
-        if (void 0 !== wK.format && !CK.has(wK.format)) throw new TypeError("Invalid format.");
-        if (void 0 !== wK.frameOffset && (!Number.isInteger(wK.frameOffset) || wK.frameOffset < 0)) throw new TypeError("frameOffset must be a non-negative integer.");
-        if (void 0 !== wK.frameCount && (!Number.isInteger(wK.frameCount) || wK.frameCount < 0)) throw new TypeError("frameCount must be a non-negative integer.");
+      copyTo(ww, dw) {
+        if (!(0, sw.Gb)(ww)) throw new TypeError("destination must be an ArrayBuffer or an ArrayBuffer view.");
+        if (!dw || "object" !== typeof dw) throw new TypeError("options must be an object.");
+        if (!Number.isInteger(dw.planeIndex) || dw.planeIndex < 0) throw new TypeError("planeIndex must be a non-negative integer.");
+        if (void 0 !== dw.format && !Uw.has(dw.format)) throw new TypeError("Invalid format.");
+        if (void 0 !== dw.frameOffset && (!Number.isInteger(dw.frameOffset) || dw.frameOffset < 0)) throw new TypeError("frameOffset must be a non-negative integer.");
+        if (void 0 !== dw.frameCount && (!Number.isInteger(dw.frameCount) || dw.frameCount < 0)) throw new TypeError("frameCount must be a non-negative integer.");
         if (this._closed) throw new Error("AudioSample is closed.");
         const {
-          format: iK,
-          frameCount: aK,
-          frameOffset: AK
-        } = wK;
+          format: xw,
+          frameCount: Kw,
+          frameOffset: ow
+        } = dw;
         let {
-          planeIndex: XK
-        } = wK, VK = this.format;
-        const rK = iK ?? this.format;
-        if (!rK) throw new Error("Destination format not determined");
-        const QK = this.numberOfFrames,
-          WK = this.numberOfChannels,
-          UK = AK ?? 0;
-        if (UK >= QK) throw new RangeError("frameOffset out of range");
-        const vK = void 0 !== aK ? aK : QK - UK;
-        if (vK > QK - UK) throw new RangeError("frameCount out of range");
-        const sK = MK(rK),
-          jK = OK(rK);
-        if (jK && XK >= WK) throw new RangeError("planeIndex out of range");
-        if (!jK && 0 !== XK) throw new RangeError("planeIndex out of range");
-        const tK = (jK ? vK : vK * WK) * sK;
-        if (KK.byteLength < tK) throw new RangeError("Destination buffer is too small");
-        const RK = (0, pK.qd)(KK),
-          cK = fK(rK);
-        if (eK(this._data)) {
-          if ((0, pK.ec)() && WK > 2 && rK !== VK) return void FK(this._data, RK, VK, rK, WK, XK, UK, vK);
+          planeIndex: vw
+        } = dw, Ow = this.format;
+        const Ww = xw ?? this.format;
+        if (!Ww) throw new Error("Destination format not determined");
+        const Sw = this.numberOfFrames,
+          Cw = this.numberOfChannels,
+          Hw = ow ?? 0;
+        if (Hw >= Sw) throw new RangeError("frameOffset out of range");
+        const bw = void 0 !== Kw ? Kw : Sw - Hw;
+        if (bw > Sw - Hw) throw new RangeError("frameCount out of range");
+        const mw = Aw(Ww),
+          Dw = jw(Ww);
+        if (Dw && vw >= Cw) throw new RangeError("planeIndex out of range");
+        if (!Dw && 0 !== vw) throw new RangeError("planeIndex out of range");
+        const Yw = (Dw ? bw : bw * Cw) * mw;
+        if (ww.byteLength < Yw) throw new RangeError("Destination buffer is too small");
+        const tw = (0, sw.qd)(ww),
+          Mw = qw(Ww);
+        if (uw(this._data)) {
+          if ((0, sw.jc)() && Cw > 2 && Ww !== Ow) return void lw(this._data, tw, Ow, Ww, Cw, vw, Hw, bw);
           try {
-            return void this._data.copyTo(KK, {
-              planeIndex: XK,
-              frameOffset: UK,
-              frameCount: vK,
-              format: rK
+            return void this._data.copyTo(ww, {
+              planeIndex: vw,
+              frameOffset: Hw,
+              frameCount: bw,
+              format: Ww
             })
-          } catch (IK) {
-            if ("f32-planar" === rK) throw IK;
-            VK = "f32-planar"
+          } catch (yw) {
+            if ("f32-planar" === Ww) throw yw;
+            Ow = "f32-planar"
           }
         }
-        const PK = dK(VK),
-          uK = MK(VK),
-          YK = OK(VK);
-        let qK;
-        if (this._data instanceof DK) {
-          const KK = KK => {
-            const wK = this._data.getDataPlane(KK);
-            if (!(wK instanceof Uint8Array)) throw new TypeError("getDataPlane() must return a Uint8Array.");
-            const iK = QK * uK * (YK ? 1 : WK);
-            if (wK.byteLength !== iK) throw new TypeError(`Data plane ${KK} has invalid size. Expected exactly ${iK} bytes, got ${wK.byteLength} bytes.`);
-            return wK
+        const nw = hw(Ow),
+          Vw = Aw(Ow),
+          Iw = jw(Ow);
+        let Nw;
+        if (this._data instanceof iw) {
+          const ww = ww => {
+            const dw = this._data.getDataPlane(ww);
+            if (!(dw instanceof Uint8Array)) throw new TypeError("getDataPlane() must return a Uint8Array.");
+            const xw = Sw * Vw * (Iw ? 1 : Cw);
+            if (dw.byteLength !== xw) throw new TypeError(`Data plane ${ww} has invalid size. Expected exactly ${xw} bytes, got ${dw.byteLength} bytes.`);
+            return dw
           };
-          if (YK)
-            if (jK) qK = KK(XK), XK = 0;
+          if (Iw)
+            if (Dw) Nw = ww(vw), vw = 0;
             else {
-              qK = new Uint8Array(QK * uK * WK);
-              for (let wK = 0; wK < WK; wK++) {
-                const iK = KK(wK);
-                qK.set(iK, wK * QK * uK)
+              Nw = new Uint8Array(Sw * Vw * Cw);
+              for (let dw = 0; dw < Cw; dw++) {
+                const xw = ww(dw);
+                Nw.set(xw, dw * Sw * Vw)
               }
             }
-          else qK = KK(0)
-        } else if (this._data instanceof Uint8Array) qK = this._data;
-        else if ((0, pK.N)("f32-planar" === VK), jK) qK = new Uint8Array(this._data.allocationSize({
+          else Nw = ww(0)
+        } else if (this._data instanceof Uint8Array) Nw = this._data;
+        else if ((0, sw.S)("f32-planar" === Ow), Dw) Nw = new Uint8Array(this._data.allocationSize({
           format: "f32-planar",
-          planeIndex: XK
-        })), this._data.copyTo(qK, {
+          planeIndex: vw
+        })), this._data.copyTo(Nw, {
           format: "f32-planar",
-          planeIndex: XK
-        }), XK = 0;
+          planeIndex: vw
+        }), vw = 0;
         else {
-          qK = new Uint8Array(this._data.allocationSize({
+          Nw = new Uint8Array(this._data.allocationSize({
             format: "f32-planar",
             planeIndex: 0
-          }) * WK);
-          for (let KK = 0; KK < WK; KK++) this._data.copyTo(qK.subarray(KK * QK * uK, (KK + 1) * QK * uK), {
+          }) * Cw);
+          for (let ww = 0; ww < Cw; ww++) this._data.copyTo(Nw.subarray(ww * Sw * Vw, (ww + 1) * Sw * Vw), {
             format: "f32-planar",
-            planeIndex: KK
+            planeIndex: ww
           })
         }
-        const gK = (0, pK.qd)(qK);
-        for (let pK = 0; pK < vK; pK++)
-          if (jK) {
-            let KK;
-            KK = YK ? (XK * QK + (pK + UK)) * uK : ((pK + UK) * WK + XK) * uK;
-            cK(RK, pK * sK, PK(gK, KK))
+        const Pw = (0, sw.qd)(Nw);
+        for (let sw = 0; sw < bw; sw++)
+          if (Dw) {
+            let ww;
+            ww = Iw ? (vw * Sw + (sw + Hw)) * Vw : ((sw + Hw) * Cw + vw) * Vw;
+            Mw(tw, sw * mw, nw(Pw, ww))
           } else
-            for (let KK = 0; KK < WK; KK++) {
-              let wK;
-              wK = YK ? (KK * QK + (pK + UK)) * uK : ((pK + UK) * WK + KK) * uK;
-              cK(RK, (pK * WK + KK) * sK, PK(gK, wK))
+            for (let ww = 0; ww < Cw; ww++) {
+              let dw;
+              dw = Iw ? (ww * Sw + (sw + Hw)) * Vw : ((sw + Hw) * Cw + ww) * Vw;
+              Mw(tw, (sw * Cw + ww) * mw, nw(Pw, dw))
             }
       }
       clone() {
         if (this._closed) throw new Error("AudioSample is closed.");
-        if (this._data instanceof DK) {
-          const KK = new JK(this._data);
-          return KK.setTimestamp(this.timestamp), KK
+        if (this._data instanceof iw) {
+          const ww = new aw(this._data);
+          return ww.setTimestamp(this.timestamp), ww
         }
-        if (eK(this._data)) {
-          const KK = new JK(this._data.clone());
-          return KK.setTimestamp(this.timestamp), KK
+        if (uw(this._data)) {
+          const ww = new aw(this._data.clone());
+          return ww.setTimestamp(this.timestamp), ww
         }
-        return new JK({
+        return new aw({
           format: this.format,
           sampleRate: this.sampleRate,
           numberOfFrames: this.numberOfFrames,
@@ -7756,46 +7756,46 @@ export const modules = {
           data: this._data
         })
       }
-      trim(KK) {
-        let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.numberOfFrames;
-        if (!Number.isInteger(KK) || KK < 0) throw new TypeError("startFrame must be a non-negative integer.");
-        if (!Number.isInteger(wK) || wK < 0) throw new TypeError("endFrame must be a non-negative integer.");
-        if (KK > this.numberOfFrames) throw new RangeError("startFrame out of range.");
-        if (wK > this.numberOfFrames) throw new RangeError("endFrame out of range.");
-        if (wK < KK) throw new RangeError("endFrame must not be less than startFrame.");
+      trim(ww) {
+        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.numberOfFrames;
+        if (!Number.isInteger(ww) || ww < 0) throw new TypeError("startFrame must be a non-negative integer.");
+        if (!Number.isInteger(dw) || dw < 0) throw new TypeError("endFrame must be a non-negative integer.");
+        if (ww > this.numberOfFrames) throw new RangeError("startFrame out of range.");
+        if (dw > this.numberOfFrames) throw new RangeError("endFrame out of range.");
+        if (dw < ww) throw new RangeError("endFrame must not be less than startFrame.");
         if (this._closed) throw new Error("AudioSample is closed.");
-        const iK = wK - KK,
-          pK = MK(this.format);
-        let aK;
-        if (OK(this.format)) {
-          const wK = iK * pK;
-          if (aK = new Uint8Array(wK * this.numberOfChannels), iK > 0)
-            for (let pK = 0; pK < this.numberOfChannels; pK++) this.copyTo(aK.subarray(pK * wK, (pK + 1) * wK), {
-              planeIndex: pK,
+        const xw = dw - ww,
+          sw = Aw(this.format);
+        let Kw;
+        if (jw(this.format)) {
+          const dw = xw * sw;
+          if (Kw = new Uint8Array(dw * this.numberOfChannels), xw > 0)
+            for (let sw = 0; sw < this.numberOfChannels; sw++) this.copyTo(Kw.subarray(sw * dw, (sw + 1) * dw), {
+              planeIndex: sw,
               format: this.format,
-              frameOffset: KK,
-              frameCount: iK
+              frameOffset: ww,
+              frameCount: xw
             })
-        } else aK = new Uint8Array(iK * this.numberOfChannels * pK), iK > 0 && this.copyTo(aK, {
+        } else Kw = new Uint8Array(xw * this.numberOfChannels * sw), xw > 0 && this.copyTo(Kw, {
           planeIndex: 0,
           format: this.format,
-          frameOffset: KK,
-          frameCount: iK
+          frameOffset: ww,
+          frameCount: xw
         });
-        return new JK({
-          data: aK,
+        return new aw({
+          data: Kw,
           format: this.format,
           sampleRate: this.sampleRate,
           numberOfChannels: this.numberOfChannels,
-          timestamp: this.timestamp + KK / this.sampleRate
+          timestamp: this.timestamp + ww / this.sampleRate
         })
       }
       close() {
-        this._closed || (QK?.unregister(this), this._data instanceof DK ? (this._data._referenceCount--, 0 === this._data._referenceCount && this._data.close()) : eK(this._data) ? this._data.close() : this._data = new Uint8Array(0), this._closed = !0)
+        this._closed || (Sw?.unregister(this), this._data instanceof iw ? (this._data._referenceCount--, 0 === this._data._referenceCount && this._data.close()) : uw(this._data) ? this._data.close() : this._data = new Uint8Array(0), this._closed = !0)
       }
       toAudioData() {
         if (this._closed) throw new Error("AudioSample is closed.");
-        return this._data instanceof DK ? this._createAudioDataFromData() : eK(this._data) ? this._data.timestamp === this.microsecondTimestamp ? this._data.clone() : this._createAudioDataFromData() : new AudioData({
+        return this._data instanceof iw ? this._createAudioDataFromData() : uw(this._data) ? this._data.timestamp === this.microsecondTimestamp ? this._data.clone() : this._createAudioDataFromData() : new AudioData({
           format: this.format,
           sampleRate: this.sampleRate,
           numberOfFrames: this.numberOfFrames,
@@ -7805,14 +7805,14 @@ export const modules = {
         })
       }
       _createAudioDataFromData() {
-        if (OK(this.format)) {
-          const KK = this.allocationSize({
+        if (jw(this.format)) {
+          const ww = this.allocationSize({
               planeIndex: 0,
               format: this.format
             }),
-            wK = new ArrayBuffer(KK * this.numberOfChannels);
-          for (let iK = 0; iK < this.numberOfChannels; iK++) this.copyTo(new Uint8Array(wK, iK * KK, KK), {
-            planeIndex: iK,
+            dw = new ArrayBuffer(ww * this.numberOfChannels);
+          for (let xw = 0; xw < this.numberOfChannels; xw++) this.copyTo(new Uint8Array(dw, xw * ww, ww), {
+            planeIndex: xw,
             format: this.format
           });
           return new AudioData({
@@ -7821,14 +7821,14 @@ export const modules = {
             numberOfFrames: this.numberOfFrames,
             numberOfChannels: this.numberOfChannels,
             timestamp: this.microsecondTimestamp,
-            data: wK
+            data: dw
           })
         } {
-          const KK = new ArrayBuffer(this.allocationSize({
+          const ww = new ArrayBuffer(this.allocationSize({
             planeIndex: 0,
             format: this.format
           }));
-          return this.copyTo(KK, {
+          return this.copyTo(ww, {
             planeIndex: 0,
             format: this.format
           }), new AudioData({
@@ -7837,83 +7837,83 @@ export const modules = {
             numberOfFrames: this.numberOfFrames,
             numberOfChannels: this.numberOfChannels,
             timestamp: this.microsecondTimestamp,
-            data: KK
+            data: ww
           })
         }
       }
       toAudioBuffer() {
         if (this._closed) throw new Error("AudioSample is closed.");
-        const KK = new AudioBuffer({
+        const ww = new AudioBuffer({
             numberOfChannels: this.numberOfChannels,
             length: this.numberOfFrames,
             sampleRate: this.sampleRate
           }),
-          wK = new Float32Array(this.allocationSize({
+          dw = new Float32Array(this.allocationSize({
             planeIndex: 0,
             format: "f32-planar"
           }) / 4);
-        for (let iK = 0; iK < this.numberOfChannels; iK++) this.copyTo(wK, {
-          planeIndex: iK,
+        for (let xw = 0; xw < this.numberOfChannels; xw++) this.copyTo(dw, {
+          planeIndex: xw,
           format: "f32-planar"
-        }), KK.copyToChannel(wK, iK);
-        return KK
+        }), ww.copyToChannel(dw, xw);
+        return ww
       }
-      setTimestamp(KK) {
-        if (!Number.isFinite(KK)) throw new TypeError("newTimestamp must be a number.");
-        this.timestamp = KK
+      setTimestamp(ww) {
+        if (!Number.isFinite(ww)) throw new TypeError("newTimestamp must be a number.");
+        this.timestamp = ww
       } [Symbol.dispose]() {
         this.close()
       }
-      static * _fromAudioBuffer(KK, wK) {
-        if (!(KK instanceof AudioBuffer)) throw new TypeError("audioBuffer must be an AudioBuffer.");
-        const iK = KK.numberOfChannels,
-          pK = KK.sampleRate,
-          aK = KK.length,
-          AK = Math.floor(24e4 / iK);
-        let XK = 0,
-          VK = aK;
-        for (; VK > 0;) {
-          const aK = Math.min(AK, VK),
-            rK = new Float32Array(iK * aK);
-          for (let wK = 0; wK < iK; wK++) KK.copyFromChannel(rK.subarray(wK * aK, (wK + 1) * aK), wK, XK);
-          yield new JK({
+      static * _fromAudioBuffer(ww, dw) {
+        if (!(ww instanceof AudioBuffer)) throw new TypeError("audioBuffer must be an AudioBuffer.");
+        const xw = ww.numberOfChannels,
+          sw = ww.sampleRate,
+          Kw = ww.length,
+          ow = Math.floor(24e4 / xw);
+        let vw = 0,
+          Ow = Kw;
+        for (; Ow > 0;) {
+          const Kw = Math.min(ow, Ow),
+            Ww = new Float32Array(xw * Kw);
+          for (let dw = 0; dw < xw; dw++) ww.copyFromChannel(Ww.subarray(dw * Kw, (dw + 1) * Kw), dw, vw);
+          yield new aw({
             format: "f32-planar",
-            sampleRate: pK,
-            numberOfFrames: aK,
-            numberOfChannels: iK,
-            timestamp: wK + XK / pK,
-            data: rK
-          }), XK += aK, VK -= aK
+            sampleRate: sw,
+            numberOfFrames: Kw,
+            numberOfChannels: xw,
+            timestamp: dw + vw / sw,
+            data: Ww
+          }), vw += Kw, Ow -= Kw
         }
       }
-      static fromAudioBuffer(KK, wK) {
-        if (!(KK instanceof AudioBuffer)) throw new TypeError("audioBuffer must be an AudioBuffer.");
-        const iK = KK.numberOfChannels,
-          pK = KK.sampleRate,
-          aK = KK.length,
-          AK = Math.floor(24e4 / iK);
-        let XK = 0,
-          VK = aK;
-        const rK = [];
-        for (; VK > 0;) {
-          const aK = Math.min(AK, VK),
-            QK = new Float32Array(iK * aK);
-          for (let wK = 0; wK < iK; wK++) KK.copyFromChannel(QK.subarray(wK * aK, (wK + 1) * aK), wK, XK);
-          const WK = new JK({
+      static fromAudioBuffer(ww, dw) {
+        if (!(ww instanceof AudioBuffer)) throw new TypeError("audioBuffer must be an AudioBuffer.");
+        const xw = ww.numberOfChannels,
+          sw = ww.sampleRate,
+          Kw = ww.length,
+          ow = Math.floor(24e4 / xw);
+        let vw = 0,
+          Ow = Kw;
+        const Ww = [];
+        for (; Ow > 0;) {
+          const Kw = Math.min(ow, Ow),
+            Sw = new Float32Array(xw * Kw);
+          for (let dw = 0; dw < xw; dw++) ww.copyFromChannel(Sw.subarray(dw * Kw, (dw + 1) * Kw), dw, vw);
+          const Cw = new aw({
             format: "f32-planar",
-            sampleRate: pK,
-            numberOfFrames: aK,
-            numberOfChannels: iK,
-            timestamp: wK + XK / pK,
-            data: QK
+            sampleRate: sw,
+            numberOfFrames: Kw,
+            numberOfChannels: xw,
+            timestamp: dw + vw / sw,
+            data: Sw
           });
-          rK.push(WK), XK += aK, VK -= aK
+          Ww.push(Cw), vw += Kw, Ow -= Kw
         }
-        return rK
+        return Ww
       }
     }
-    const MK = KK => {
-        switch (KK) {
+    const Aw = ww => {
+        switch (ww) {
           case "u8":
           case "u8-planar":
             return 1;
@@ -7929,8 +7929,8 @@ export const modules = {
             throw new Error("Unknown AudioSampleFormat")
         }
       },
-      OK = KK => {
-        switch (KK) {
+      jw = ww => {
+        switch (ww) {
           case "u8-planar":
           case "s16-planar":
           case "s32-planar":
@@ -7940,41 +7940,41 @@ export const modules = {
             return !1
         }
       },
-      dK = KK => {
-        switch (KK) {
+      hw = ww => {
+        switch (ww) {
           case "u8":
           case "u8-planar":
-            return (KK, wK) => (KK.getUint8(wK) - 128) / 128;
+            return (ww, dw) => (ww.getUint8(dw) - 128) / 128;
           case "s16":
           case "s16-planar":
-            return (KK, wK) => KK.getInt16(wK, !0) / 32768;
+            return (ww, dw) => ww.getInt16(dw, !0) / 32768;
           case "s32":
           case "s32-planar":
-            return (KK, wK) => KK.getInt32(wK, !0) / 2147483648;
+            return (ww, dw) => ww.getInt32(dw, !0) / 2147483648;
           case "f32":
           case "f32-planar":
-            return (KK, wK) => KK.getFloat32(wK, !0)
+            return (ww, dw) => ww.getFloat32(dw, !0)
         }
       },
-      fK = KK => {
-        switch (KK) {
+      qw = ww => {
+        switch (ww) {
           case "u8":
           case "u8-planar":
-            return (KK, wK, iK) => KK.setUint8(wK, (0, pK.bb)(Math.round(128 * iK) + 128, 0, 255));
+            return (ww, dw, xw) => ww.setUint8(dw, (0, sw.eb)(Math.round(128 * xw) + 128, 0, 255));
           case "s16":
           case "s16-planar":
-            return (KK, wK, iK) => KK.setInt16(wK, (0, pK.bb)(Math.round(32768 * iK), -32768, 32767), !0);
+            return (ww, dw, xw) => ww.setInt16(dw, (0, sw.eb)(Math.round(32768 * xw), -32768, 32767), !0);
           case "s32":
           case "s32-planar":
-            return (KK, wK, iK) => KK.setInt32(wK, (0, pK.bb)(Math.round(2147483648 * iK), -2147483648, 2147483647), !0);
+            return (ww, dw, xw) => ww.setInt32(dw, (0, sw.eb)(Math.round(2147483648 * xw), -2147483648, 2147483647), !0);
           case "f32":
           case "f32-planar":
-            return (KK, wK, iK) => KK.setFloat32(wK, iK, !0)
+            return (ww, dw, xw) => ww.setFloat32(dw, xw, !0)
         }
       },
-      eK = KK => "undefined" !== typeof AudioData && KK instanceof AudioData,
-      oK = KK => {
-        switch (KK) {
+      uw = ww => "undefined" !== typeof AudioData && ww instanceof AudioData,
+      rw = ww => {
+        switch (ww) {
           case "u8-planar":
             return "u8";
           case "s16-planar":
@@ -7984,228 +7984,228 @@ export const modules = {
           case "f32-planar":
             return "f32";
           default:
-            return KK
+            return ww
         }
       },
-      FK = (KK, wK, iK, aK, AK, XK, VK, rK) => {
-        const QK = dK(iK),
-          WK = fK(aK),
-          UK = MK(iK),
-          vK = MK(aK),
-          sK = OK(iK);
-        if (OK(aK))
-          if (sK) {
-            const aK = new ArrayBuffer(rK * UK),
-              AK = (0, pK.qd)(aK);
-            KK.copyTo(aK, {
-              planeIndex: XK,
-              frameOffset: VK,
-              frameCount: rK,
-              format: iK
+      lw = (ww, dw, xw, Kw, ow, vw, Ow, Ww) => {
+        const Sw = hw(xw),
+          Cw = qw(Kw),
+          Hw = Aw(xw),
+          bw = Aw(Kw),
+          mw = jw(xw);
+        if (jw(Kw))
+          if (mw) {
+            const Kw = new ArrayBuffer(Ww * Hw),
+              ow = (0, sw.qd)(Kw);
+            ww.copyTo(Kw, {
+              planeIndex: vw,
+              frameOffset: Ow,
+              frameCount: Ww,
+              format: xw
             });
-            for (let KK = 0; KK < rK; KK++) {
-              WK(wK, KK * vK, QK(AK, KK * UK))
+            for (let ww = 0; ww < Ww; ww++) {
+              Cw(dw, ww * bw, Sw(ow, ww * Hw))
             }
           } else {
-            const aK = new ArrayBuffer(rK * AK * UK),
-              sK = (0, pK.qd)(aK);
-            KK.copyTo(aK, {
+            const Kw = new ArrayBuffer(Ww * ow * Hw),
+              mw = (0, sw.qd)(Kw);
+            ww.copyTo(Kw, {
               planeIndex: 0,
-              frameOffset: VK,
-              frameCount: rK,
-              format: iK
+              frameOffset: Ow,
+              frameCount: Ww,
+              format: xw
             });
-            for (let KK = 0; KK < rK; KK++) {
-              WK(wK, KK * vK, QK(sK, (KK * AK + XK) * UK))
+            for (let ww = 0; ww < Ww; ww++) {
+              Cw(dw, ww * bw, Sw(mw, (ww * ow + vw) * Hw))
             }
           }
-        else if (sK) {
-          const aK = new ArrayBuffer(rK * UK),
-            XK = (0, pK.qd)(aK);
-          for (let pK = 0; pK < AK; pK++) {
-            KK.copyTo(aK, {
-              planeIndex: pK,
-              frameOffset: VK,
-              frameCount: rK,
-              format: iK
+        else if (mw) {
+          const Kw = new ArrayBuffer(Ww * Hw),
+            vw = (0, sw.qd)(Kw);
+          for (let sw = 0; sw < ow; sw++) {
+            ww.copyTo(Kw, {
+              planeIndex: sw,
+              frameOffset: Ow,
+              frameCount: Ww,
+              format: xw
             });
-            for (let KK = 0; KK < rK; KK++) {
-              WK(wK, (KK * AK + pK) * vK, QK(XK, KK * UK))
+            for (let ww = 0; ww < Ww; ww++) {
+              Cw(dw, (ww * ow + sw) * bw, Sw(vw, ww * Hw))
             }
           }
         } else {
-          const aK = new ArrayBuffer(rK * AK * UK),
-            XK = (0, pK.qd)(aK);
-          KK.copyTo(aK, {
+          const Kw = new ArrayBuffer(Ww * ow * Hw),
+            vw = (0, sw.qd)(Kw);
+          ww.copyTo(Kw, {
             planeIndex: 0,
-            frameOffset: VK,
-            frameCount: rK,
-            format: iK
+            frameOffset: Ow,
+            frameCount: Ww,
+            format: xw
           });
-          for (let KK = 0; KK < rK; KK++)
-            for (let iK = 0; iK < AK; iK++) {
-              const pK = KK * AK + iK;
-              WK(wK, pK * vK, QK(XK, pK * UK))
+          for (let ww = 0; ww < Ww; ww++)
+            for (let xw = 0; xw < ow; xw++) {
+              const sw = ww * ow + xw;
+              Cw(dw, sw * bw, Sw(vw, sw * Hw))
             }
         }
       },
-      ZK = (KK, wK) => {
-        const iK = KK.allocationSize({
-            format: wK,
+      kw = (ww, dw) => {
+        const xw = ww.allocationSize({
+            format: dw,
             planeIndex: 0
           }),
-          pK = new ArrayBuffer(iK);
-        return KK.copyTo(pK, {
-          format: wK,
+          sw = new ArrayBuffer(xw);
+        return ww.copyTo(sw, {
+          format: dw,
           planeIndex: 0
-        }), new JK({
-          data: pK,
-          format: wK,
-          numberOfChannels: KK.numberOfChannels,
-          sampleRate: KK.sampleRate,
-          timestamp: KK.timestamp,
-          duration: KK.duration
+        }), new aw({
+          data: sw,
+          format: dw,
+          numberOfChannels: ww.numberOfChannels,
+          sampleRate: ww.sampleRate,
+          timestamp: ww.timestamp,
+          duration: ww.duration
         })
       }
   },
-  43378: (KK, wK, iK) => {
-    iK.d(wK, {
-      d: () => XK,
-      h: () => QK,
-      j: () => AK,
-      n: () => rK
+  43436: (ww, dw, xw) => {
+    xw.d(dw, {
+      b: () => vw,
+      c: () => Sw,
+      f: () => ow,
+      h: () => Ww
     });
-    const pK = /(?:(.+?)\n)?((?:\d{2}:)?\d{2}:\d{2}.\d{3})\s+-->\s+((?:\d{2}:)?\d{2}:\d{2}.\d{3})/g,
-      aK = /^WEBVTT(.|\n)*?\n{2}/,
-      AK = /<(?:(\d{2}):)?(\d{2}):(\d{2}).(\d{3})>/g;
-    class XK {
-      constructor(KK) {
-        this.preambleText = null, this.preambleEmitted = !1, this.options = KK
+    const sw = /(?:(.+?)\n)?((?:\d{2}:)?\d{2}:\d{2}.\d{3})\s+-->\s+((?:\d{2}:)?\d{2}:\d{2}.\d{3})/g,
+      Kw = /^WEBVTT(.|\n)*?\n{2}/,
+      ow = /<(?:(\d{2}):)?(\d{2}):(\d{2}).(\d{3})>/g;
+    class vw {
+      constructor(ww) {
+        this.preambleText = null, this.preambleEmitted = !1, this.options = ww
       }
-      parse(KK) {
-        let wK;
-        if (KK = KK.replaceAll("\r\n", "\n").replaceAll("\r", "\n"), pK.lastIndex = 0, !this.preambleText) {
-          if (!aK.test(KK)) throw new Error("WebVTT preamble incorrect.");
-          wK = pK.exec(KK);
-          const iK = KK.slice(0, wK?.index ?? KK.length).trimEnd();
-          if (!iK) throw new Error("No WebVTT preamble provided.");
-          this.preambleText = iK, wK && (KK = KK.slice(wK.index), pK.lastIndex = 0)
+      parse(ww) {
+        let dw;
+        if (ww = ww.replaceAll("\r\n", "\n").replaceAll("\r", "\n"), sw.lastIndex = 0, !this.preambleText) {
+          if (!Kw.test(ww)) throw new Error("WebVTT preamble incorrect.");
+          dw = sw.exec(ww);
+          const xw = ww.slice(0, dw?.index ?? ww.length).trimEnd();
+          if (!xw) throw new Error("No WebVTT preamble provided.");
+          this.preambleText = xw, dw && (ww = ww.slice(dw.index), sw.lastIndex = 0)
         }
-        for (; wK = pK.exec(KK);) {
-          const iK = KK.slice(0, wK.index),
-            aK = wK[1],
-            AK = wK.index + wK[0].length,
-            XK = KK.indexOf("\n", AK) + 1,
-            VK = KK.slice(AK, XK).trim();
-          let QK = KK.indexOf("\n\n", AK); - 1 === QK && (QK = KK.length);
-          const WK = rK(wK[2]),
-            UK = rK(wK[3]) - WK,
-            vK = KK.slice(XK, QK).trim();
-          KK = KK.slice(QK).trimStart(), pK.lastIndex = 0;
-          const sK = {
-              timestamp: WK / 1e3,
-              duration: UK / 1e3,
-              text: vK,
-              identifier: aK,
-              settings: VK,
-              notes: iK
+        for (; dw = sw.exec(ww);) {
+          const xw = ww.slice(0, dw.index),
+            Kw = dw[1],
+            ow = dw.index + dw[0].length,
+            vw = ww.indexOf("\n", ow) + 1,
+            Ow = ww.slice(ow, vw).trim();
+          let Sw = ww.indexOf("\n\n", ow); - 1 === Sw && (Sw = ww.length);
+          const Cw = Ww(dw[2]),
+            Hw = Ww(dw[3]) - Cw,
+            bw = ww.slice(vw, Sw).trim();
+          ww = ww.slice(Sw).trimStart(), sw.lastIndex = 0;
+          const mw = {
+              timestamp: Cw / 1e3,
+              duration: Hw / 1e3,
+              text: bw,
+              identifier: Kw,
+              settings: Ow,
+              notes: xw
             },
-            jK = {};
-          this.preambleEmitted || (jK.config = {
+            Dw = {};
+          this.preambleEmitted || (Dw.config = {
             description: this.preambleText
-          }, this.preambleEmitted = !0), this.options.output(sK, jK)
+          }, this.preambleEmitted = !0), this.options.output(mw, Dw)
         }
       }
     }
-    const VK = /(?:(\d{2}):)?(\d{2}):(\d{2}).(\d{3})/,
-      rK = KK => {
-        const wK = VK.exec(KK);
-        if (!wK) throw new Error("Expected match.");
-        return 36e5 * Number(wK[1] || "0") + 6e4 * Number(wK[2]) + 1e3 * Number(wK[3]) + Number(wK[4])
+    const Ow = /(?:(\d{2}):)?(\d{2}):(\d{2}).(\d{3})/,
+      Ww = ww => {
+        const dw = Ow.exec(ww);
+        if (!dw) throw new Error("Expected match.");
+        return 36e5 * Number(dw[1] || "0") + 6e4 * Number(dw[2]) + 1e3 * Number(dw[3]) + Number(dw[4])
       },
-      QK = KK => {
-        const wK = Math.floor(KK / 36e5),
-          iK = Math.floor(KK % 36e5 / 6e4),
-          pK = Math.floor(KK % 6e4 / 1e3),
-          aK = KK % 1e3;
-        return wK.toString().padStart(2, "0") + ":" + iK.toString().padStart(2, "0") + ":" + pK.toString().padStart(2, "0") + "." + aK.toString().padStart(3, "0")
+      Sw = ww => {
+        const dw = Math.floor(ww / 36e5),
+          xw = Math.floor(ww % 36e5 / 6e4),
+          sw = Math.floor(ww % 6e4 / 1e3),
+          Kw = ww % 1e3;
+        return dw.toString().padStart(2, "0") + ":" + xw.toString().padStart(2, "0") + ":" + sw.toString().padStart(2, "0") + "." + Kw.toString().padStart(3, "0")
       }
   },
-  43392: (KK, wK, iK) => {
-    var pK;
-    iK.d(wK, {
-      d: () => QK,
-      e: () => WK,
-      g: () => vK,
-      i: () => XK
+  43449: (ww, dw, xw) => {
+    var sw;
+    xw.d(dw, {
+      c: () => Sw,
+      d: () => Cw,
+      f: () => bw,
+      g: () => vw
     });
-    var aK = iK(43394),
-      AK = iK(43325);
-    "undefined" !== typeof(pK || (pK = iK.t(aK, 2))) && (pK || (pK = iK.t(aK, 2)));
-    class XK extends AK.h {
+    var Kw = xw(43454),
+      ow = xw(43392);
+    "undefined" !== typeof(sw || (sw = xw.t(Kw, 2))) && (sw || (sw = xw.t(Kw, 2)));
+    class vw extends ow.n {
       constructor() {
         super(...arguments), this._writerAcquired = !1, this._monotonicity = null, this.onwrite = null
       }
-      _setMonotonicity(KK) {
-        !1 !== this._monotonicity && (this._monotonicity = KK)
+      _setMonotonicity(ww) {
+        !1 !== this._monotonicity && (this._monotonicity = ww)
       }
-      _dispatchWrite(KK, wK) {
-        this.onwrite?.(KK, wK), this._emit("write", {
-          start: KK,
-          end: wK
+      _dispatchWrite(ww, dw) {
+        this.onwrite?.(ww, dw), this._emit("write", {
+          start: ww,
+          end: dw
         })
       }
-      slice(KK) {
-        if (!Number.isInteger(KK) || KK < 0) throw new TypeError("offset must be a non-negative integer.");
-        return new UK(this, KK)
+      slice(ww) {
+        if (!Number.isInteger(ww) || ww < 0) throw new TypeError("offset must be a non-negative integer.");
+        return new Hw(this, ww)
       }
     }
-    const VK = 65536,
-      rK = 2 ** 32;
-    class QK extends XK {
+    const Ow = 65536,
+      Ww = 2 ** 32;
+    class Sw extends vw {
       constructor() {
-        let KK = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
-        if (super(), this.buffer = null, this._maxPos = 0, !KK || "object" !== typeof KK) throw new TypeError("BufferTarget options, when provided, must be an object.");
-        if (void 0 !== KK.onFinalize && "function" !== typeof KK.onFinalize) throw new TypeError("options.onFinalize, when provided, must be a function.");
-        if (this._options = KK, this._supportsResize = "resize" in new ArrayBuffer(0), this._supportsResize) try {
-          this._buffer = new ArrayBuffer(VK, {
-            maxByteLength: rK
+        let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : {};
+        if (super(), this.buffer = null, this._maxPos = 0, !ww || "object" !== typeof ww) throw new TypeError("BufferTarget options, when provided, must be an object.");
+        if (void 0 !== ww.onFinalize && "function" !== typeof ww.onFinalize) throw new TypeError("options.onFinalize, when provided, must be a function.");
+        if (this._options = ww, this._supportsResize = "resize" in new ArrayBuffer(0), this._supportsResize) try {
+          this._buffer = new ArrayBuffer(Ow, {
+            maxByteLength: Ww
           })
         } catch {
-          this._buffer = new ArrayBuffer(VK), this._supportsResize = !1
-        } else this._buffer = new ArrayBuffer(VK);
+          this._buffer = new ArrayBuffer(Ow), this._supportsResize = !1
+        } else this._buffer = new ArrayBuffer(Ow);
         this._bytes = new Uint8Array(this._buffer)
       }
-      _ensureSize(KK) {
-        let wK = this._buffer.byteLength;
-        for (; wK < KK;) wK *= 2;
-        if (wK !== this._buffer.byteLength) {
-          if (wK > rK) throw new Error("ArrayBuffer exceeded maximum size of 4294967296 bytes. Please consider using another target.");
-          if (this._supportsResize) this._buffer.resize(wK);
+      _ensureSize(ww) {
+        let dw = this._buffer.byteLength;
+        for (; dw < ww;) dw *= 2;
+        if (dw !== this._buffer.byteLength) {
+          if (dw > Ww) throw new Error("ArrayBuffer exceeded maximum size of 4294967296 bytes. Please consider using another target.");
+          if (this._supportsResize) this._buffer.resize(dw);
           else {
-            const KK = new ArrayBuffer(wK),
-              iK = new Uint8Array(KK);
-            iK.set(this._bytes, 0), this._buffer = KK, this._bytes = iK
+            const ww = new ArrayBuffer(dw),
+              xw = new Uint8Array(ww);
+            xw.set(this._bytes, 0), this._buffer = ww, this._bytes = xw
           }
         }
       }
       _start() {}
-      _write(KK, wK) {
-        this._ensureSize(wK + KK.byteLength), this._bytes.set(KK, wK), this._maxPos = Math.max(this._maxPos, wK + KK.byteLength), this._dispatchWrite(wK, wK + KK.byteLength)
+      _write(ww, dw) {
+        this._ensureSize(dw + ww.byteLength), this._bytes.set(ww, dw), this._maxPos = Math.max(this._maxPos, dw + ww.byteLength), this._dispatchWrite(dw, dw + ww.byteLength)
       }
       async _flush() {}
       async _finalize() {
         this.buffer = this._buffer.slice(0, this._maxPos), this._options.onFinalize && await this._options.onFinalize(this.buffer), this._emit("finalized")
       }
       async _close() {}
-      _getSlice(KK, wK) {
-        return this._bytes.slice(KK, wK)
+      _getSlice(ww, dw) {
+        return this._bytes.slice(ww, dw)
       }
     }
-    class WK extends XK {
+    class Cw extends vw {
       _start() {}
-      _write(KK, wK) {
-        this._dispatchWrite(wK, wK + KK.byteLength)
+      _write(ww, dw) {
+        this._dispatchWrite(dw, dw + ww.byteLength)
       }
       async _flush() {}
       async _finalize() {
@@ -8213,13 +8213,13 @@ export const modules = {
       }
       async _close() {}
     }
-    class UK extends XK {
-      constructor(KK, wK) {
-        super(), this._baseTarget = KK, this._offset = wK
+    class Hw extends vw {
+      constructor(ww, dw) {
+        super(), this._baseTarget = ww, this._offset = dw
       }
       _start() {}
-      _write(KK, wK) {
-        this._baseTarget._write(KK, this._offset + wK), this._dispatchWrite(wK, wK + KK.byteLength)
+      _write(ww, dw) {
+        this._baseTarget._write(ww, this._offset + dw), this._dispatchWrite(dw, dw + ww.byteLength)
       }
       _flush() {
         return this._baseTarget._flush()
@@ -8228,81 +8228,81 @@ export const modules = {
         this._emit("finalized")
       }
       async _close() {}
-      _setMonotonicity(KK) {
-        super._setMonotonicity(KK), this._baseTarget._setMonotonicity(KK)
+      _setMonotonicity(ww) {
+        super._setMonotonicity(ww), this._baseTarget._setMonotonicity(ww)
       }
     }
-    class vK {
-      constructor(KK, wK) {
-        if (this.rootPath = KK, this.getTarget = wK, "string" !== typeof KK) throw new TypeError("rootPath must be a string.");
-        if ("function" !== typeof wK) throw new TypeError("getTarget must be a function.")
+    class bw {
+      constructor(ww, dw) {
+        if (this.rootPath = ww, this.getTarget = dw, "string" !== typeof ww) throw new TypeError("rootPath must be a string.");
+        if ("function" !== typeof dw) throw new TypeError("getTarget must be a function.")
       }
     }
   },
-  43370: (KK, wK, iK) => {
-    iK.d(wK, {
-      c: () => pK
+  43434: (ww, dw, xw) => {
+    xw.d(dw, {
+      e: () => sw
     });
-    const pK = "Mediabunny v1.61.3"
+    const sw = "Mediabunny v1.61.3"
   },
-  43383: (KK, wK, iK) => {
-    iK.d(wK, {
-      d: () => aK
+  43441: (ww, dw, xw) => {
+    xw.d(dw, {
+      c: () => Kw
     });
-    var pK = iK(43325);
-    class aK {
-      constructor(KK, wK) {
-        if (this.finalized = !1, this.started = !1, this.pos = 0, this.trackedWrites = null, this.trackedStart = -1, this.trackedEnd = -1, KK._writerAcquired) throw new Error("Can't have multiple Writers for the same Target.");
-        this.target = KK, KK._setMonotonicity(wK), KK._writerAcquired = !0
+    var sw = xw(43392);
+    class Kw {
+      constructor(ww, dw) {
+        if (this.finalized = !1, this.started = !1, this.pos = 0, this.trackedWrites = null, this.trackedStart = -1, this.trackedEnd = -1, ww._writerAcquired) throw new Error("Can't have multiple Writers for the same Target.");
+        this.target = ww, ww._setMonotonicity(dw), ww._writerAcquired = !0
       }
       start() {
-        (0, pK.N)(!this.started), this.target._start(), this.started = !0
+        (0, sw.S)(!this.started), this.target._start(), this.started = !0
       }
-      write(KK) {
-        (0, pK.N)(this.started && !this.finalized), this.maybeTrackWrites(KK), this.target._write(KK, this.pos), this.pos += KK.byteLength
+      write(ww) {
+        (0, sw.S)(this.started && !this.finalized), this.maybeTrackWrites(ww), this.target._write(ww, this.pos), this.pos += ww.byteLength
       }
-      seek(KK) {
-        this.pos = KK
+      seek(ww) {
+        this.pos = ww
       }
       getPos() {
         return this.pos
       }
       async flush() {
-        return (0, pK.N)(this.started && !this.finalized), this.target._flush()
+        return (0, sw.S)(this.started && !this.finalized), this.target._flush()
       }
       async finalize() {
-        (0, pK.N)(this.started && !this.finalized), await this.target._finalize(), this.finalized = !0
+        (0, sw.S)(this.started && !this.finalized), await this.target._finalize(), this.finalized = !0
       }
-      maybeTrackWrites(KK) {
+      maybeTrackWrites(ww) {
         if (!this.trackedWrites) return;
-        let wK = this.getPos();
-        if (wK < this.trackedStart) {
-          if (wK + KK.byteLength <= this.trackedStart) return;
-          KK = KK.subarray(this.trackedStart - wK), wK = 0
+        let dw = this.getPos();
+        if (dw < this.trackedStart) {
+          if (dw + ww.byteLength <= this.trackedStart) return;
+          ww = ww.subarray(this.trackedStart - dw), dw = 0
         }
-        const iK = wK + KK.byteLength - this.trackedStart;
-        let pK = this.trackedWrites.byteLength;
-        for (; pK < iK;) pK *= 2;
-        if (pK !== this.trackedWrites.byteLength) {
-          const KK = new Uint8Array(pK);
-          KK.set(this.trackedWrites, 0), this.trackedWrites = KK
+        const xw = dw + ww.byteLength - this.trackedStart;
+        let sw = this.trackedWrites.byteLength;
+        for (; sw < xw;) sw *= 2;
+        if (sw !== this.trackedWrites.byteLength) {
+          const ww = new Uint8Array(sw);
+          ww.set(this.trackedWrites, 0), this.trackedWrites = ww
         }
-        this.trackedWrites.set(KK, wK - this.trackedStart), this.trackedEnd = Math.max(this.trackedEnd, wK + KK.byteLength)
+        this.trackedWrites.set(ww, dw - this.trackedStart), this.trackedEnd = Math.max(this.trackedEnd, dw + ww.byteLength)
       }
       startTrackingWrites() {
         this.trackedWrites = new Uint8Array(1024), this.trackedStart = this.getPos(), this.trackedEnd = this.trackedStart
       }
       stopTrackingWrites() {
         if (!this.trackedWrites) throw new Error("Internal error: Can't get tracked writes since nothing was tracked.");
-        const KK = {
+        const ww = {
           data: this.trackedWrites.subarray(0, this.trackedEnd - this.trackedStart),
           start: this.trackedStart,
           end: this.trackedEnd
         };
-        return this.trackedWrites = null, KK
+        return this.trackedWrites = null, ww
       }
     }
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

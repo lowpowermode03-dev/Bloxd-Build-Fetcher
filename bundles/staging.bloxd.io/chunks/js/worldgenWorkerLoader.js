@@ -1,41 +1,41 @@
 export const id = 99;
 export const ids = [99];
 export const modules = {
-  56163: (KK, wK, iK) => {
-    iK.r(wK), iK.d(wK, {
-      createWorldgenWorker: () => WK,
-      prefetchWorldgenWorker: () => VK,
-      stopWorldgenWorkerPrefetch: () => rK,
-      worldgenWorkerReady: () => XK,
-      worldgenWorkerScriptUrl: () => QK
+  55979: (ww, dw, xw) => {
+    xw.r(dw), xw.d(dw, {
+      createWorldgenWorker: () => Cw,
+      prefetchWorldgenWorker: () => Ow,
+      stopWorldgenWorkerPrefetch: () => Ww,
+      worldgenWorkerReady: () => vw,
+      worldgenWorkerScriptUrl: () => Sw
     });
-    const pK = new(iK(42069).d)(new URL(iK.p + iK.u(98), iK.b), {
+    const sw = new(xw(42138).d)(new URL(xw.p + xw.u(98), xw.b), {
       name: "worldgenWorker",
       type: "module"
     });
-    let aK = !1,
-      AK = !1;
+    let Kw = !1,
+      ow = !1;
 
-    function XK() {
-      return aK = !0, pK.ready()
+    function vw() {
+      return Kw = !0, sw.ready()
     }
 
-    function VK() {
-      pK.ready()
+    function Ow() {
+      sw.ready()
     }
 
-    function rK() {
-      aK || AK || (AK = !0, pK.cancel())
+    function Ww() {
+      Kw || ow || (ow = !0, sw.cancel())
     }
 
-    function QK() {
-      return pK.href
+    function Sw() {
+      return sw.href
     }
 
-    function WK() {
-      return pK.start()
+    function Cw() {
+      return sw.start()
     }
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

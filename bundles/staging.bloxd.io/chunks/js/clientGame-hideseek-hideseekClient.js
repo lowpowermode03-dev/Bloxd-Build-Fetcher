@@ -1,11 +1,11 @@
 export const id = 23;
 export const ids = [23];
 export const modules = {
-  66547: (KK, wK, iK) => {
-    iK.r(wK), iK.d(wK, {
-      default: () => pK
+  66125: (ww, dw, xw) => {
+    xw.r(dw), xw.d(dw, {
+      default: () => sw
     });
-    const pK = () => ({
+    const sw = () => ({
       plugins: {
         cosmeticCompanions: null
       }
@@ -13,4 +13,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

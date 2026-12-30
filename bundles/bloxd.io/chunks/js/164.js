@@ -1,416 +1,416 @@
 export const id = 164;
 export const ids = [164, 167, 206];
 export const modules = {
-  8871: (KK, wK, iK) => {
-    iK.d(wK, {
-      d: () => pK.e,
-      e: () => aK,
-      h: () => pK.m
+  8742: (ww, dw, xw) => {
+    xw.d(dw, {
+      e: () => sw.h,
+      i: () => Kw,
+      l: () => sw.o
     });
-    var pK = iK(8877);
-    const aK = [!1, !0].flatMap((KK => ["terrain", "liquid", "model", "sky"].map((wK => ({
-      strict: KK,
-      program: wK
+    var sw = xw(8748);
+    const Kw = [!1, !0].flatMap((ww => ["terrain", "liquid", "model", "sky"].map((dw => ({
+      strict: ww,
+      program: dw
     })))))
   },
-  44351: (KK, wK, iK) => {
-    iK.d(wK, {
-      e: () => sK,
-      installListedShaderPack: () => vK
+  44380: (ww, dw, xw) => {
+    xw.d(dw, {
+      c: () => mw,
+      installListedShaderPack: () => bw
     });
-    var pK = iK(11163),
-      aK = iK(8877),
-      AK = iK(1505),
-      XK = iK(11204),
-      VK = iK(8871),
-      rK = iK(6465),
-      QK = iK(6471),
-      WK = iK(11236),
-      UK = iK(11225);
-    async function vK(KK) {
-      const wK = await (0, XK.loadPageShaderPackCompiler)();
-      if (null === wK) return {
+    var sw = xw(10936),
+      Kw = xw(8748),
+      ow = xw(1584),
+      vw = xw(10986),
+      Ow = xw(8742),
+      Ww = xw(6407),
+      Sw = xw(6419),
+      Cw = xw(11021),
+      Hw = xw(11009);
+    async function bw(ww) {
+      const dw = await (0, vw.loadPageShaderPackCompiler)();
+      if (null === dw) return {
         kind: "failed",
         reason: "compiler"
       };
-      const iK = await sK(KK, wK);
-      return "failed" === iK.kind ? iK : await (0, WK.saveShaderPack)(iK.stored, wK) ? ((0, rK.h)(), (0, QK.noteShaderPackPresetV2Changed)(), iK) : {
+      const xw = await mw(ww, dw);
+      return "failed" === xw.kind ? xw : await (0, Cw.saveShaderPack)(xw.stored, dw) ? ((0, Ww.c)(), (0, Sw.noteShaderPackPresetV2Changed)(), xw) : {
         kind: "failed",
         reason: "save"
       }
     }
-    async function sK(KK, wK) {
-      const iK = await async function(KK) {
+    async function mw(ww, dw) {
+      const xw = await async function(ww) {
         let {
-          packId: wK,
-          sourceHash: iK
-        } = KK;
+          packId: dw,
+          sourceHash: xw
+        } = ww;
         try {
-          const KK = await fetch(`${AK.clientSideServerUrls.s3Url}/${(0,pK.N)(wK,iK)}`, {
+          const ww = await fetch(`${ow.clientSideServerUrls.s3Url}/${(0,sw.P)(dw,xw)}`, {
             headers: {
               Accept: "application/json"
             }
           });
-          if (!KK.ok) return console.error(`Failed to download shader pack ${wK} (${KK.status})`), null;
-          const aK = await KK.json();
-          return "object" !== typeof aK || null === aK ? (console.error(`Shader pack ${wK}'s source isn't an object`), null) : aK
-        } catch (aK) {
-          return console.error(`Failed to download shader pack ${wK}`, aK), null
+          if (!ww.ok) return console.error(`Failed to download shader pack ${dw} (${ww.status})`), null;
+          const Kw = await ww.json();
+          return "object" !== typeof Kw || null === Kw ? (console.error(`Shader pack ${dw}'s source isn't an object`), null) : Kw
+        } catch (Kw) {
+          return console.error(`Failed to download shader pack ${dw}`, Kw), null
         }
-      }(KK);
-      if (null === iK) return {
+      }(ww);
+      if (null === xw) return {
         kind: "failed",
         reason: "download"
       };
       const {
-        apiVersion: XK,
-        keepCircleShadows: rK
-      } = iK;
-      if (!(0, VK.h)(XK)) return {
+        apiVersion: vw,
+        keepCircleShadows: Ww
+      } = xw;
+      if (!(0, Ow.l)(vw)) return {
         kind: "failed",
         reason: "apiVersion"
       };
-      const QK = (0, aK.t)(iK.files);
-      if ("string" === typeof QK) return console.error(`A listed shader pack breaks the pack rules: ${QK}`), {
+      const Sw = (0, Kw.u)(xw.files);
+      if ("string" === typeof Sw) return console.error(`A listed shader pack breaks the pack rules: ${Sw}`), {
         kind: "failed",
         reason: "invalid"
       };
-      const vK = await (0, UK.h)(wK, QK);
-      if (!1 === (null === vK || void 0 === vK ? void 0 : vK.ok)) return {
+      const bw = await (0, Hw.j)(dw, Sw);
+      if (!1 === (null === bw || void 0 === bw ? void 0 : bw.ok)) return {
         kind: "failed",
         reason: "errors"
       };
-      const sK = {
-        manifest: (0, pK.p)(KK, {
-          apiVersion: XK,
-          keepCircleShadows: rK
+      const mw = {
+        manifest: (0, sw.l)(ww, {
+          apiVersion: vw,
+          keepCircleShadows: Ww
         }),
-        files: QK
+        files: Sw
       };
       return {
         kind: "loaded",
-        stored: (0, WK.toStoredShaderPack)(sK, vK, {
-          packId: KK.packId,
-          sourceHash: KK.sourceHash
+        stored: (0, Cw.toStoredShaderPack)(mw, bw, {
+          packId: ww.packId,
+          sourceHash: ww.sourceHash
         })
       }
     }
   },
-  11216: (KK, wK, iK) => {
-    iK.d(wK, {
-      d: () => XK,
-      shaderPackTextures: () => VK
+  11e3: (ww, dw, xw) => {
+    xw.d(dw, {
+      d: () => vw,
+      shaderPackTextures: () => Ow
     });
-    var pK = iK(8877);
-    let aK = null,
-      AK = null;
+    var sw = xw(8748);
+    let Kw = null,
+      ow = null;
 
-    function XK() {
-      return AK ??= Promise.all([iK.e(102), iK.e(178)]).then((() => iK(44337))).then((KK => {
+    function vw() {
+      return ow ??= Promise.all([xw.e(102), xw.e(178)]).then((() => xw(44371))).then((ww => {
         let {
-          FORMER_BLOCK_IMAGE_NAMES: wK,
-          textureNameToIndex: iK,
-          textureAnimationData: AK
-        } = KK;
-        return aK ??= (0, pK.h)(iK, AK, wK), aK
-      })), AK
+          FORMER_BLOCK_IMAGE_NAMES: dw,
+          textureNameToIndex: xw,
+          textureAnimationData: ow
+        } = ww;
+        return Kw ??= (0, sw.l)(xw, ow, dw), Kw
+      })), ow
     }
 
-    function VK() {
-      if (null === aK) throw new Error("Shader pack textures read before loadShaderPackTextures");
-      return aK
+    function Ow() {
+      if (null === Kw) throw new Error("Shader pack textures read before loadShaderPackTextures");
+      return Kw
     }
   },
-  11225: (KK, wK, iK) => {
-    iK.d(wK, {
-      e: () => WK,
-      f: () => sK,
-      h: () => UK
+  11009: (ww, dw, xw) => {
+    xw.d(dw, {
+      c: () => Cw,
+      f: () => mw,
+      j: () => Hw
     });
-    var pK = iK(6479),
-      aK = iK(11228),
-      AK = iK(11236),
-      XK = iK(11216),
-      VK = iK(739);
-    const rK = 100,
-      QK = ["Not implemented as constant expression", "invalid `switch` case selector value"];
+    var sw = xw(6421),
+      Kw = xw(11018),
+      ow = xw(11021),
+      vw = xw(11e3),
+      Ow = xw(842);
+    const Ww = 100,
+      Sw = ["Not implemented as constant expression", "invalid `switch` case selector value"];
 
-    function WK(KK) {
-      var wK;
-      const iK = null !== (wK = KK.warnings) && void 0 !== wK ? wK : [],
-        pK = KK.errors.length > 0 && 0 === KK.moreErrors && KK.errors.every((KK => null !== KK.file && QK.some((wK => KK.message.includes(wK))) && iK.some((wK => wK.file === KK.file && wK.line === KK.line))));
-      return pK ? {
-        forWarnings: pK,
-        errors: iK,
+    function Cw(ww) {
+      var dw;
+      const xw = null !== (dw = ww.warnings) && void 0 !== dw ? dw : [],
+        sw = ww.errors.length > 0 && 0 === ww.moreErrors && ww.errors.every((ww => null !== ww.file && Sw.some((dw => ww.message.includes(dw))) && xw.some((dw => dw.file === ww.file && dw.line === ww.line))));
+      return sw ? {
+        forWarnings: sw,
+        errors: xw,
         warnings: []
       } : {
-        forWarnings: pK,
-        errors: KK.errors,
-        warnings: iK
+        forWarnings: sw,
+        errors: ww.errors,
+        warnings: xw
       }
     }
 
-    function UK(KK, wK, iK) {
-      let pK = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, VK.y)();
-      return vK(KK, KK.Tm(wK, (0, XK.shaderPackTextures)()), iK, pK)
+    function Hw(ww, dw, xw) {
+      let sw = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : (0, Ow.t)();
+      return bw(ww, ww.mG(dw, (0, vw.shaderPackTextures)()), xw, sw)
     }
-    async function vK(KK, wK, iK, aK) {
-      if (wK.errors.length > 0) return jK(KK, wK.errors, wK);
-      const AK = await
-      function(KK) {
-        return (0, VK.b)(KK, "validate the shader pack")
-      }(aK);
-      if (!AK) return null;
-      if (void 0 !== iK && (0, pK.s)(iK)) return jK(KK, [], wK);
-      const XK = await async function(KK) {
+    async function bw(ww, dw, xw, Kw) {
+      if (dw.errors.length > 0) return Dw(ww, dw.errors, dw);
+      const ow = await
+      function(ww) {
+        return (0, Ow.b)(ww, "validate the shader pack")
+      }(Kw);
+      if (!ow) return null;
+      if (void 0 !== xw && (0, sw.v)(xw)) return Dw(ww, [], dw);
+      const vw = await async function(ww) {
         try {
-          return await KK.requestDevice()
-        } catch (wK) {
-          return console.error("Couldn't get a WebGPU device to validate the shader pack.", wK), null
+          return await ww.requestDevice()
+        } catch (dw) {
+          return console.error("Couldn't get a WebGPU device to validate the shader pack.", dw), null
         }
-      }(AK);
-      if (!XK) return null;
-      let rK = !1;
-      XK.lost.then((() => {
-        rK = !0
+      }(ow);
+      if (!vw) return null;
+      let Ww = !1;
+      vw.lost.then((() => {
+        Ww = !0
       }));
       try {
-        const iK = await Promise.all(wK.validationModules.map((wK => async function(KK, wK, iK) {
-          wK.pushErrorScope("validation");
-          const pK = wK.createShaderModule({
-              code: iK.code
+        const xw = await Promise.all(dw.validationModules.map((dw => async function(ww, dw, xw) {
+          dw.pushErrorScope("validation");
+          const sw = dw.createShaderModule({
+              code: xw.code
             }),
-            aK = wK.popErrorScope(),
+            Kw = dw.popErrorScope(),
             {
-              messages: AK
-            } = await pK.getCompilationInfo(),
-            XK = AK.filter((KK => "error" === KK.type)).map((wK => KK.mapValidationMessage(iK, wK))),
-            VK = await aK;
-          VK && 0 === XK.length && XK.push({
+              messages: ow
+            } = await sw.getCompilationInfo(),
+            vw = ow.filter((ww => "error" === ww.type)).map((dw => ww.mapValidationMessage(xw, dw))),
+            Ow = await Kw;
+          Ow && 0 === vw.length && vw.push({
             file: null,
             line: 0,
-            message: VK.message,
-            variants: [iK.key]
+            message: Ow.message,
+            variants: [xw.key]
           });
-          return XK
-        }(KK, XK, wK))));
-        return rK ? null : jK(KK, KK.XT(iK.flat()), wK)
-      } catch (QK) {
-        return console.error("Couldn't validate the shader pack on WebGPU.", QK), null
+          return vw
+        }(ww, vw, dw))));
+        return Ww ? null : Dw(ww, ww.YG(xw.flat()), dw)
+      } catch (Sw) {
+        return console.error("Couldn't validate the shader pack on WebGPU.", Sw), null
       } finally {
-        XK.destroy()
+        vw.destroy()
       }
     }
-    async function sK(KK, wK) {
-      var iK, pK;
-      let rK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => wK.Tm((0, AK.storedShaderPackFiles)(KK), (0, XK.shaderPackTextures)());
-      if (!(0, AK.shaderPackNeedsCheck)(KK, wK) || (0, AK.isOtherApiVersion)(KK) || null !== (iK = KK.validation) && void 0 !== iK && iK.failedInGame) return KK;
-      const QK = await vK(wK, rK(), (0, aK.shippedPresetOf)(KK), (0, VK.y)());
-      if (!QK) return KK;
-      const WK = !1 === (null === (pK = KK.validation) || void 0 === pK ? void 0 : pK.ok) && !KK.validation.fromRecheck,
-        UK = {
-          ...KK,
-          validation: WK ? QK : {
-            ...QK,
+    async function mw(ww, dw) {
+      var xw, sw;
+      let Ww = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : () => dw.mG((0, ow.storedShaderPackFiles)(ww), (0, vw.shaderPackTextures)());
+      if (!(0, ow.shaderPackNeedsCheck)(ww, dw) || (0, ow.isOtherApiVersion)(ww) || null !== (xw = ww.validation) && void 0 !== xw && xw.failedInGame) return ww;
+      const Sw = await bw(dw, Ww(), (0, Kw.shippedPresetOf)(ww), (0, Ow.t)());
+      if (!Sw) return ww;
+      const Cw = !1 === (null === (sw = ww.validation) || void 0 === sw ? void 0 : sw.ok) && !ww.validation.fromRecheck,
+        Hw = {
+          ...ww,
+          validation: Cw ? Sw : {
+            ...Sw,
             fromRecheck: !0
           }
         };
-      return await (0, AK.replaceShaderPack)(KK, UK, wK) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), UK
+      return await (0, ow.replaceShaderPack)(ww, Hw, dw) || console.warn("Didn't save the shader pack's validation result: the stored pack changed or couldn't be written"), Hw
     }
 
-    function jK(KK, wK, iK) {
+    function Dw(ww, dw, xw) {
       return {
-        headerVersion: (0, AK.pageShaderPackValidationVersion)(KK),
-        ok: 0 === wK.length,
-        errors: wK.slice(0, rK),
-        moreErrors: Math.max(0, wK.length - rK),
-        offInStrict: iK.offInStrict,
-        warnings: iK.warnings
+        headerVersion: (0, ow.pageShaderPackValidationVersion)(ww),
+        ok: 0 === dw.length,
+        errors: dw.slice(0, Ww),
+        moreErrors: Math.max(0, dw.length - Ww),
+        offInStrict: xw.offInStrict,
+        warnings: xw.warnings
       }
     }
   },
-  8877: (KK, wK, iK) => {
-    iK.d(wK, {
-      A: () => vK,
-      c: () => VK,
-      d: () => XK,
-      e: () => pK,
-      h: () => tK,
-      i: () => UK,
-      m: () => aK,
-      q: () => AK,
-      t: () => QK,
-      x: () => WK
+  8748: (ww, dw, xw) => {
+    xw.d(dw, {
+      A: () => bw,
+      b: () => Ow,
+      f: () => vw,
+      h: () => sw,
+      l: () => Yw,
+      m: () => Hw,
+      o: () => Kw,
+      s: () => ow,
+      u: () => Sw,
+      w: () => Cw
     });
-    const pK = 5;
+    const sw = 5;
 
-    function aK(KK) {
-      return KK === pK
+    function Kw(ww) {
+      return ww === sw
     }
 
-    function AK(KK) {
-      return [...KK.features]
+    function ow(ww) {
+      return [...ww.features]
     }
-    const XK = 262144,
-      VK = 256,
-      rK = 256;
+    const vw = 262144,
+      Ow = 256,
+      Ww = 256;
 
-    function QK(KK) {
-      if ("object" !== typeof KK || null === KK || Array.isArray(KK)) return "The pack has no files.";
-      const wK = [];
-      for (const [iK, pK] of Object.entries(KK)) {
-        if ("string" !== typeof pK) return `${iK} isn't text.`;
-        wK.push({
-          path: iK,
-          source: pK
+    function Sw(ww) {
+      if ("object" !== typeof ww || null === ww || Array.isArray(ww)) return "The pack has no files.";
+      const dw = [];
+      for (const [xw, sw] of Object.entries(ww)) {
+        if ("string" !== typeof sw) return `${xw} isn't text.`;
+        dw.push({
+          path: xw,
+          source: sw
         })
       }
-      return wK.sort(((KK, wK) => UK(KK.path, wK.path))),
-        function(KK) {
-          if (0 === KK.length) return "The pack has no .wgsl files.";
-          if (KK.length > VK) return `The pack has more than ${VK} .wgsl files.`;
-          const wK = new Set;
+      return dw.sort(((ww, dw) => Hw(ww.path, dw.path))),
+        function(ww) {
+          if (0 === ww.length) return "The pack has no .wgsl files.";
+          if (ww.length > Ow) return `The pack has more than ${Ow} .wgsl files.`;
+          const dw = new Set;
           for (const {
-              path: iK
+              path: xw
             }
-            of KK) {
-            const KK = sK(iK);
-            if (null !== KK) return KK;
-            if (wK.has(iK)) return `The pack has two files at ${iK}.`;
-            wK.add(iK)
+            of ww) {
+            const ww = mw(xw);
+            if (null !== ww) return ww;
+            if (dw.has(xw)) return `The pack has two files at ${xw}.`;
+            dw.add(xw)
           }
-          return vK(KK) > XK ? `The pack's .wgsl files are over ${XK/1024} KB in total.` : null
-        }(wK) ?? wK
+          return bw(ww) > vw ? `The pack's .wgsl files are over ${vw/1024} KB in total.` : null
+        }(dw) ?? dw
     }
 
-    function WK(KK) {
-      const wK = {};
-      for (const iK of KK) wK[iK.path] = iK.source;
-      return wK
+    function Cw(ww) {
+      const dw = {};
+      for (const xw of ww) dw[xw.path] = xw.source;
+      return dw
     }
 
-    function UK(KK, wK) {
-      return KK < wK ? -1 : KK > wK ? 1 : 0
+    function Hw(ww, dw) {
+      return ww < dw ? -1 : ww > dw ? 1 : 0
     }
 
-    function vK(KK) {
-      const wK = new TextEncoder;
-      let iK = 0;
+    function bw(ww) {
+      const dw = new TextEncoder;
+      let xw = 0;
       for (const {
-          source: pK
+          source: sw
         }
-        of KK) iK += wK.encode(pK).byteLength;
-      return iK
+        of ww) xw += dw.encode(sw).byteLength;
+      return xw
     }
 
-    function sK(KK) {
-      if (!KK.toLowerCase().endsWith(".wgsl")) return `${KK} isn't a .wgsl file.`;
-      if (KK.length > rK) return `A file path is over ${rK} characters.`;
-      if (KK.includes("\\") || /[\u0000-\u001f]/.test(KK)) return `${KK} isn't a valid file path.`;
-      return KK.split("/").some((KK => "" === KK || "." === KK || ".." === KK)) ? `${KK} isn't a valid file path.` : null
+    function mw(ww) {
+      if (!ww.toLowerCase().endsWith(".wgsl")) return `${ww} isn't a .wgsl file.`;
+      if (ww.length > Ww) return `A file path is over ${Ww} characters.`;
+      if (ww.includes("\\") || /[\u0000-\u001f]/.test(ww)) return `${ww} isn't a valid file path.`;
+      return ww.split("/").some((ww => "" === ww || "." === ww || ".." === ww)) ? `${ww} isn't a valid file path.` : null
     }
-    const jK = /^(.*)\[rot\[([1-4])$/;
+    const Dw = /^(.*)\[rot\[([1-4])$/;
 
-    function tK(KK, wK) {
-      let iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
-      const pK = new Map;
-      wK.forEach(((KK, wK) => {
+    function Yw(ww, dw) {
+      let xw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : new Map;
+      const sw = new Map;
+      dw.forEach(((ww, dw) => {
         let {
-          numAnimStates: iK,
-          animStartIdx: aK
-        } = KK;
-        for (let AK = 1; AK < iK; AK++) pK.set(aK + AK - 1, wK)
+          numAnimStates: xw,
+          animStartIdx: Kw
+        } = ww;
+        for (let ow = 1; ow < xw; ow++) sw.set(Kw + ow - 1, dw)
       }));
-      const aK = Object.entries(KK),
-        AK = new Map;
-      for (const [tK, RK] of aK) {
-        const KK = jK.exec(tK);
-        "1" === KK?.[2] && AK.set(KK[1], RK + 1)
+      const Kw = Object.entries(ww),
+        ow = new Map;
+      for (const [Yw, tw] of Kw) {
+        const ww = Dw.exec(Yw);
+        "1" === ww?.[2] && ow.set(ww[1], tw + 1)
       }
-      const XK = KK => {
-          const wK = jK.exec(KK);
-          return wK && AK.has(wK[1]) ? {
-            root: wK[1],
-            rotation: Number(wK[2]) - 1
+      const vw = ww => {
+          const dw = Dw.exec(ww);
+          return dw && ow.has(dw[1]) ? {
+            root: dw[1],
+            rotation: Number(dw[2]) - 1
           } : null
         },
-        VK = new Set(aK.map((KK => {
-          let [wK] = KK;
-          return XK(wK)?.root ?? wK
+        Ow = new Set(Kw.map((ww => {
+          let [dw] = ww;
+          return vw(dw)?.root ?? dw
         }))),
-        rK = (KK, iK) => {
-          const pK = KK.replace(/_?0$/, "");
-          return (wK[iK]?.numAnimStates ?? 0) > 1 && !VK.has(pK) ? pK : KK
+        Ww = (ww, xw) => {
+          const sw = ww.replace(/_?0$/, "");
+          return (dw[xw]?.numAnimStates ?? 0) > 1 && !Ow.has(sw) ? sw : ww
         },
-        QK = new Map;
-      for (const [jK, tK] of aK) QK.set(tK, rK(XK(jK)?.root ?? jK, tK));
-      const WK = aK.reduce(((KK, wK) => {
-          let [, iK] = wK;
-          return Math.max(KK, iK + 1)
+        Sw = new Map;
+      for (const [Dw, Yw] of Kw) Sw.set(Yw, Ww(vw(Dw)?.root ?? Dw, Yw));
+      const Cw = Kw.reduce(((ww, dw) => {
+          let [, xw] = dw;
+          return Math.max(ww, xw + 1)
         }), 0),
-        UK = Array.from({
-          length: WK
-        }, ((KK, wK) => ({
-          id: wK + 1,
+        Hw = Array.from({
+          length: Cw
+        }, ((ww, dw) => ({
+          id: dw + 1,
           rotation: 0
         }))),
-        vK = new Map,
-        sK = new Map;
-      for (const [jK, tK] of aK) {
-        const KK = XK(jK),
-          wK = pK.get(tK);
-        if (void 0 !== wK) {
-          const iK = QK.get(wK);
-          sK.set(jK, {
-            name: jK,
-            texture: iK,
+        bw = new Map,
+        mw = new Map;
+      for (const [Dw, Yw] of Kw) {
+        const ww = vw(Dw),
+          dw = sw.get(Yw);
+        if (void 0 !== dw) {
+          const xw = Sw.get(dw);
+          mw.set(Dw, {
+            name: Dw,
+            texture: xw,
             kind: "frame"
-          }), KK && !sK.has(KK.root) && sK.set(KK.root, {
-            name: KK.root,
-            texture: iK,
+          }), ww && !mw.has(ww.root) && mw.set(ww.root, {
+            name: ww.root,
+            texture: xw,
             kind: "frame"
           });
           continue
         }
-        const iK = QK.get(tK),
-          aK = KK?.root ?? jK;
-        if (iK !== aK && sK.set(aK, {
-            name: aK,
-            texture: iK,
+        const xw = Sw.get(Yw),
+          Kw = ww?.root ?? Dw;
+        if (xw !== Kw && mw.set(Kw, {
+            name: Kw,
+            texture: xw,
             kind: "frame"
-          }), KK) {
-          const wK = AK.get(KK.root);
-          UK[tK] = {
-            id: wK,
-            rotation: KK.rotation
-          }, vK.set(iK, wK), sK.set(jK, {
-            name: jK,
-            texture: iK,
+          }), ww) {
+          const dw = ow.get(ww.root);
+          Hw[Yw] = {
+            id: dw,
+            rotation: ww.rotation
+          }, bw.set(xw, dw), mw.set(Dw, {
+            name: Dw,
+            texture: xw,
             kind: "rotation"
           })
-        } else vK.set(iK, tK + 1)
+        } else bw.set(xw, Yw + 1)
       }
-      for (const jK of vK.keys()) sK.delete(jK);
-      for (const [jK, tK] of iK) {
-        const KK = vK.get(tK);
-        void 0 === KK || vK.has(jK) || (vK.set(jK, KK), sK.delete(jK))
+      for (const Dw of bw.keys()) mw.delete(Dw);
+      for (const [Dw, Yw] of xw) {
+        const ww = bw.get(Yw);
+        void 0 === ww || bw.has(Dw) || (bw.set(Dw, ww), mw.delete(Dw))
       }
       return {
-        named: [...vK].sort(((KK, wK) => {
-          let [iK] = KK, [pK] = wK;
-          return iK < pK ? -1 : iK > pK ? 1 : 0
-        })).map((KK => {
-          let [wK, iK] = KK;
+        named: [...bw].sort(((ww, dw) => {
+          let [xw] = ww, [sw] = dw;
+          return xw < sw ? -1 : xw > sw ? 1 : 0
+        })).map((ww => {
+          let [dw, xw] = ww;
           return {
-            name: wK,
-            id: iK
+            name: dw,
+            id: xw
           }
         })),
-        aliases: [...sK.values()],
-        layers: UK
+        aliases: [...mw.values()],
+        layers: Hw
       }
     }
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

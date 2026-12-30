@@ -1,68 +1,68 @@
 export const id = 324;
 export const ids = [324];
 export const modules = {
-  42614: (KK, wK, iK) => {
-    iK.r(wK), iK.d(wK, {
-      PartyStripFigures: () => YK
+  42692: (ww, dw, xw) => {
+    xw.r(dw), xw.d(dw, {
+      PartyStripFigures: () => Iw
     });
-    var pK = iK(59),
-      aK = iK(7886),
-      AK = iK(39887),
-      XK = iK(42616),
-      VK = iK(42630),
-      rK = iK(7877),
-      QK = iK(42053),
-      WK = iK(42060),
-      UK = iK(7879);
+    var sw = xw(66),
+      Kw = xw(7809),
+      ow = xw(39971),
+      vw = xw(42700),
+      Ow = xw(42713),
+      Ww = xw(7800),
+      Sw = xw(42121),
+      Cw = xw(42130),
+      Hw = xw(7807);
 
-    function vK(KK) {
-      return (0, QK.c)(KK)
+    function bw(ww) {
+      return (0, Sw.d)(ww)
     }
-    class sK {
-      constructor(KK, wK, iK) {
-        this.container = KK, this.onDone = iK, this.keys = void 0, this.shownSince = new Map, this.frame = 0, this.cancelFrame = void 0, this.timeoutIds = [], this.drawnSeen = !1, this.stopped = !1, this.wv = () => {
+    class mw {
+      constructor(ww, dw, xw) {
+        this.container = ww, this.onDone = xw, this.keys = void 0, this.shownSince = new Map, this.frame = 0, this.cancelFrame = void 0, this.timeoutIds = [], this.drawnSeen = !1, this.stopped = !1, this.rb = () => {
           this.frame++;
-          let KK = !1,
-            wK = 0;
-          if (this.keys.forEach(((iK, pK) => {
-              var aK;
-              if (void 0 !== UK.g.current().still(iK)) return;
-              wK++;
-              const AK = function(KK, wK, iK) {
-                const pK = KK.getBoundingClientRect(),
-                  aK = pK.left + wK * pK.width / iK,
-                  AK = pK.left + (wK + 1) * pK.width / iK,
-                  XK = (aK + AK) / 2;
-                let VK = null;
-                for (const tK of KK.querySelectorAll("canvas")) {
-                  const KK = tK.getBoundingClientRect();
-                  "hidden" === tK.style.visibility || 0 === KK.width || XK < KK.left || XK >= KK.right || (null === VK || Math.abs(KK.left + KK.width / 2 - XK) < Math.abs(VK.rect.left + VK.rect.width / 2 - XK)) && (VK = {
-                    canvas: tK,
-                    rect: KK
+          let ww = !1,
+            dw = 0;
+          if (this.keys.forEach(((xw, sw) => {
+              var Kw;
+              if (void 0 !== Hw.f.current().still(xw)) return;
+              dw++;
+              const ow = function(ww, dw, xw) {
+                const sw = ww.getBoundingClientRect(),
+                  Kw = sw.left + dw * sw.width / xw,
+                  ow = sw.left + (dw + 1) * sw.width / xw,
+                  vw = (Kw + ow) / 2;
+                let Ow = null;
+                for (const Yw of ww.querySelectorAll("canvas")) {
+                  const ww = Yw.getBoundingClientRect();
+                  "hidden" === Yw.style.visibility || 0 === ww.width || vw < ww.left || vw >= ww.right || (null === Ow || Math.abs(ww.left + ww.width / 2 - vw) < Math.abs(Ow.rect.left + Ow.rect.width / 2 - vw)) && (Ow = {
+                    canvas: Yw,
+                    rect: ww
                   })
                 }
-                if (null === VK) return null;
+                if (null === Ow) return null;
                 const {
-                  canvas: rK,
-                  rect: QK
-                } = VK, WK = rK.width / QK.width, UK = Math.max(QK.top, pK.top), vK = Math.min(QK.bottom, pK.bottom), sK = Math.round((Math.max(QK.left, aK) - QK.left) * WK), jK = Math.round((UK - QK.top) * WK);
+                  canvas: Ww,
+                  rect: Sw
+                } = Ow, Cw = Ww.width / Sw.width, Hw = Math.max(Sw.top, sw.top), bw = Math.min(Sw.bottom, sw.bottom), mw = Math.round((Math.max(Sw.left, Kw) - Sw.left) * Cw), Dw = Math.round((Hw - Sw.top) * Cw);
                 return {
-                  canvas: rK,
-                  x: sK,
-                  y: jK,
-                  width: Math.round((Math.min(QK.right, AK) - QK.left) * WK) - sK,
-                  height: Math.round((vK - QK.top) * WK) - jK
+                  canvas: Ww,
+                  x: mw,
+                  y: Dw,
+                  width: Math.round((Math.min(Sw.right, ow) - Sw.left) * Cw) - mw,
+                  height: Math.round((bw - Sw.top) * Cw) - Dw
                 }
-              }(this.container, pK, this.keys.length);
-              if (null === AK) return void this.shownSince.delete(pK);
-              const XK = null !== (aK = this.shownSince.get(pK)) && void 0 !== aK ? aK : this.frame;
-              if (this.shownSince.set(pK, XK), KK || this.frame - XK < 20) return;
-              KK = !0;
-              const VK = (0, WK.h)(AK);
-              null !== VK ? (UK.g.keep(iK, VK), wK--) : this.shownSince.set(pK, this.frame)
-            })), 0 === wK) return this.stop(), void this.onDone();
-          this.cancelFrame = vK(this.wv)
-        }, this.keys = (0, UK.e)(wK), this.endAfter(6e4), this.cancelFrame = vK(this.wv)
+              }(this.container, sw, this.keys.length);
+              if (null === ow) return void this.shownSince.delete(sw);
+              const vw = null !== (Kw = this.shownSince.get(sw)) && void 0 !== Kw ? Kw : this.frame;
+              if (this.shownSince.set(sw, vw), ww || this.frame - vw < 20) return;
+              ww = !0;
+              const Ow = (0, Cw.g)(ow);
+              null !== Ow ? (Hw.f.keep(xw, Ow), dw--) : this.shownSince.set(sw, this.frame)
+            })), 0 === dw) return this.stop(), void this.onDone();
+          this.cancelFrame = bw(this.rb)
+        }, this.keys = (0, Hw.c)(dw), this.endAfter(6e4), this.cancelFrame = bw(this.rb)
       }
       drawn() {
         this.drawnSeen || this.stopped || (this.drawnSeen = !0, this.endAfter(1e4))
@@ -70,196 +70,196 @@ export const modules = {
       stop() {
         this.stopped = !0, this.timeoutIds.forEach(clearTimeout), this.cancelFrame()
       }
-      endAfter(KK) {
+      endAfter(ww) {
         this.timeoutIds.push(setTimeout((() => {
           this.stop(), this.onDone()
-        }), KK))
+        }), ww))
       }
     }
-    var jK = iK(5405),
-      tK = iK(3757),
-      RK = iK(146),
-      cK = iK(5744);
+    var Dw = xw(5363),
+      Yw = xw(3777),
+      tw = xw(161),
+      Mw = xw(5668);
 
-    function PK(KK, wK) {
-      const [iK, aK] = (0, pK.useState)(new Map), AK = (0, pK.useRef)(KK);
-      AK.current = KK;
-      const XK = JSON.stringify(KK.map((KK => KK.name)));
-      return (0, pK.useEffect)((() => {
-        const KK = AK.current.map((KK => KK.name)).filter((KK => "" !== KK));
-        if (!wK || 0 === KK.length) return;
-        const iK = new Set,
-          pK = (KK, wK) => {
-            const pK = setTimeout((() => {
-              iK.delete(pK), wK()
-            }), KK);
-            iK.add(pK)
+    function nw(ww, dw) {
+      const [xw, Kw] = (0, sw.useState)(new Map), ow = (0, sw.useRef)(ww);
+      ow.current = ww;
+      const vw = JSON.stringify(ww.map((ww => ww.name)));
+      return (0, sw.useEffect)((() => {
+        const ww = ow.current.map((ww => ww.name)).filter((ww => "" !== ww));
+        if (!dw || 0 === ww.length) return;
+        const xw = new Set,
+          sw = (ww, dw) => {
+            const sw = setTimeout((() => {
+              xw.delete(sw), dw()
+            }), ww);
+            xw.add(sw)
           },
-          XK = KK => {
-            pK(2e4 + 2e4 * Math.random(), (() => {
-              const wK = AK.current.find((wK => wK.name === KK));
-              if (void 0 === wK) return;
-              if (document.hidden) return void XK(KK);
-              const iK = (0, RK.Kb)(function(KK) {
-                const wK = (0, jK.e)(KK.cosmetics.emote);
-                return wK.length > 0 ? wK : tK.e
-              }(wK));
-              aK((wK => new Map(wK).set(KK, iK))), pK((0, cK.e)(iK) + 250, (() => {
-                aK((wK => {
-                  const iK = new Map(wK);
-                  return iK.delete(KK), iK
-                })), XK(KK)
+          vw = ww => {
+            sw(2e4 + 2e4 * Math.random(), (() => {
+              const dw = ow.current.find((dw => dw.name === ww));
+              if (void 0 === dw) return;
+              if (document.hidden) return void vw(ww);
+              const xw = (0, tw.Rb)(function(ww) {
+                const dw = (0, Dw.i)(ww.cosmetics.emote);
+                return dw.length > 0 ? dw : Yw.c
+              }(dw));
+              Kw((dw => new Map(dw).set(ww, xw))), sw((0, Mw.e)(xw) + 250, (() => {
+                Kw((dw => {
+                  const xw = new Map(dw);
+                  return xw.delete(ww), xw
+                })), vw(ww)
               }))
             }))
           };
-        for (const wK of KK) XK(wK);
+        for (const dw of ww) vw(dw);
         return () => {
-          for (const KK of iK) clearTimeout(KK);
-          aK(new Map)
+          for (const ww of xw) clearTimeout(ww);
+          Kw(new Map)
         }
-      }), [wK, XK]), (0, pK.useMemo)((() => {
-        if (0 !== iK.size) return KK.map((KK => {
-          var wK;
-          return null !== (wK = iK.get(KK.name)) && void 0 !== wK ? wK : null
+      }), [dw, vw]), (0, sw.useMemo)((() => {
+        if (0 !== xw.size) return ww.map((ww => {
+          var dw;
+          return null !== (dw = xw.get(ww.name)) && void 0 !== dw ? dw : null
         }))
-      }), [KK, iK])
+      }), [ww, xw])
     }
-    var uK = iK(1368);
-    const YK = (0, pK.memo)((function(KK) {
+    var Vw = xw(1446);
+    const Iw = (0, sw.memo)((function(ww) {
       let {
-        people: wK,
-        onShown: iK,
-        onStills: QK
-      } = KK;
-      const WK = (0, pK.useRef)(null),
-        UK = (0, pK.useRef)(iK);
-      UK.current = iK;
-      const vK = (0, pK.useRef)(!1),
-        jK = (0, pK.useRef)(null),
-        tK = wK.map((KK => Object.entries((0, aK.n)(KK.cosmetics)))),
-        RK = JSON.stringify(tK),
-        cK = (0, pK.useMemo)((() => {
-          const KK = tK.map(((KK, wK) => ({
-            cosmetics: KK,
-            size: 0 === wK ? rK.d : rK.h,
-            zC: null,
-            animation: XK.g,
-            lift: rK.b
+        people: dw,
+        onShown: xw,
+        onStills: Sw
+      } = ww;
+      const Cw = (0, sw.useRef)(null),
+        Hw = (0, sw.useRef)(xw);
+      Hw.current = xw;
+      const bw = (0, sw.useRef)(!1),
+        Dw = (0, sw.useRef)(null),
+        Yw = dw.map((ww => Object.entries((0, Kw.q)(ww.cosmetics)))),
+        tw = JSON.stringify(Yw),
+        Mw = (0, sw.useMemo)((() => {
+          const ww = Yw.map(((ww, dw) => ({
+            cosmetics: ww,
+            size: 0 === dw ? Ww.f : Ww.g,
+            HJ: null,
+            animation: vw.j,
+            lift: Ww.c
           })));
           return {
-            figures: KK,
-            shown: KK.map((() => !0)),
+            figures: ww,
+            shown: ww.map((() => !0)),
             onDrawn: () => {
-              var KK, wK;
-              vK.current = !0, null === (KK = jK.current) || void 0 === KK || KK.drawn(), null === (wK = UK.current) || void 0 === wK || wK.call(UK, !0)
+              var ww, dw;
+              bw.current = !0, null === (ww = Dw.current) || void 0 === ww || ww.drawn(), null === (dw = Hw.current) || void 0 === dw || dw.call(Hw, !0)
             }
           }
-        }), [RK]),
-        YK = void 0 !== QK,
-        qK = PK(wK, !YK),
-        gK = (0, pK.useMemo)((() => void 0 === qK ? cK : {
-          ...cK,
-          emotes: qK
-        }), [cK, qK]);
-      return (0, VK.e)(WK, AK.d, gK), (0, pK.useEffect)((() => {
-        var KK;
-        vK.current = !1, null === (KK = UK.current) || void 0 === KK || KK.call(UK, !1)
-      }), [cK]), (0, pK.useEffect)((() => {
-        if (!YK) return;
-        const KK = new sK(WK.current, wK, QK);
-        return vK.current && KK.drawn(), jK.current = KK, () => {
-          KK.stop(), jK.current = null
+        }), [tw]),
+        Iw = void 0 !== Sw,
+        Nw = nw(dw, !Iw),
+        Pw = (0, sw.useMemo)((() => void 0 === Nw ? Mw : {
+          ...Mw,
+          emotes: Nw
+        }), [Mw, Nw]);
+      return (0, Ow.e)(Cw, ow.h, Pw), (0, sw.useEffect)((() => {
+        var ww;
+        bw.current = !1, null === (ww = Hw.current) || void 0 === ww || ww.call(Hw, !1)
+      }), [Mw]), (0, sw.useEffect)((() => {
+        if (!Iw) return;
+        const ww = new mw(Cw.current, dw, Sw);
+        return bw.current && ww.drawn(), Dw.current = ww, () => {
+          ww.stop(), Dw.current = null
         }
-      }), [YK, RK]), (0, uK.jsx)("div", {
+      }), [Iw, tw]), (0, Vw.jsx)("div", {
         className: "PartyStripFigures",
-        ref: WK
+        ref: Cw
       })
     }))
   },
-  42630: (KK, wK, iK) => {
-    iK.d(wK, {
-      e: () => AK
+  42713: (ww, dw, xw) => {
+    xw.d(dw, {
+      e: () => ow
     });
-    var pK = iK(59),
-      aK = iK(6358);
+    var sw = xw(66),
+      Kw = xw(6307);
 
-    function AK(KK, wK, iK) {
-      const AK = (0, pK.useRef)(null),
+    function ow(ww, dw, xw) {
+      const ow = (0, sw.useRef)(null),
         {
-          width: XK,
-          height: VK
-        } = (0, aK.d)(KK);
-      (0, pK.useEffect)((() => {
-        const iK = wK(KK.current);
-        return AK.current = iK, () => {
-          iK.close(), AK.current = null
+          width: vw,
+          height: Ow
+        } = (0, Kw.c)(ww);
+      (0, sw.useEffect)((() => {
+        const xw = dw(ww.current);
+        return ow.current = xw, () => {
+          xw.close(), ow.current = null
         }
-      }), [KK, wK]), (0, pK.useEffect)((() => {
-        XK <= 0 || VK <= 0 || AK.current.resize(XK, VK)
-      }), [XK, VK]), (0, pK.useEffect)((() => {
-        AK.current.show(iK)
-      }), [iK])
+      }), [ww, dw]), (0, sw.useEffect)((() => {
+        vw <= 0 || Ow <= 0 || ow.current.resize(vw, Ow)
+      }), [vw, Ow]), (0, sw.useEffect)((() => {
+        ow.current.show(xw)
+      }), [xw])
     }
   },
-  42616: (KK, wK, iK) => {
-    iK.d(wK, {
-      e: () => vK,
-      f: () => UK,
-      g: () => rK
+  42700: (ww, dw, xw) => {
+    xw.d(dw, {
+      b: () => bw,
+      f: () => Hw,
+      j: () => Ww
     });
-    var pK = iK(42627),
-      aK = iK(42625);
+    var sw = xw(42707),
+      Kw = xw(42702);
 
-    function AK(KK, wK) {
-      let [iK, pK, aK] = KK;
-      return [0, .5, 1].map((KK => ({
-        timeFraction: KK,
+    function ow(ww, dw) {
+      let [xw, sw, Kw] = ww;
+      return [0, .5, 1].map((ww => ({
+        timeFraction: ww,
         rotation: {
-          ep: "catmull-rom-spline",
-          point: [iK, pK, aK + (.5 === KK ? wK : 0)]
+          xK: "catmull-rom-spline",
+          point: [xw, sw, Kw + (.5 === ww ? dw : 0)]
         }
       })))
     }
 
-    function XK(KK, wK, iK) {
+    function vw(ww, dw, xw) {
       return {
-        Jp: 3200,
+        Bs: 3200,
         loop: !0,
-        Op: {
+        gs: {
           Root: {
-            timeline: [0, .5, 1].map((KK => ({
-              timeFraction: KK,
+            timeline: [0, .5, 1].map((ww => ({
+              timeFraction: ww,
               position: {
-                ep: "catmull-rom-spline",
-                point: [0, .5 === KK ? .18 : 0, 0]
+                xK: "catmull-rom-spline",
+                point: [0, .5 === ww ? .18 : 0, 0]
               }
             })))
           },
           HeadMesh: {
-            timeline: [0, .25, .75, 1].map((KK => ({
-              timeFraction: KK,
+            timeline: [0, .25, .75, 1].map((ww => ({
+              timeFraction: ww,
               rotation: {
-                ep: "catmull-rom-spline",
-                point: [0, .25 === KK ? .12 : .75 === KK ? -.12 : 0, 0]
+                xK: "catmull-rom-spline",
+                point: [0, .25 === ww ? .12 : .75 === ww ? -.12 : 0, 0]
               }
             })))
           },
           ArmLeftMesh: {
-            timeline: AK(KK, iK)
+            timeline: ow(ww, xw)
           },
           ArmRightMesh: {
-            timeline: AK(wK, -iK)
+            timeline: ow(dw, -xw)
           }
         }
       }
     }
-    const VK = XK([0, 0, 0], [0, 0, 0], .07),
-      rK = (0, aK.d)((0, pK.b)(VK), "mobIdle"),
-      QK = XK([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
-      WK = XK([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
-      UK = (0, aK.d)((0, pK.b)(QK), "gunReady"),
-      vK = (0, aK.d)((0, pK.b)(WK), "gunAimed")
+    const Ow = vw([0, 0, 0], [0, 0, 0], .07),
+      Ww = (0, Kw.c)((0, sw.b)(Ow), "mobIdle"),
+      Sw = vw([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      Cw = vw([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      Hw = (0, Kw.c)((0, sw.b)(Sw), "gunReady"),
+      bw = (0, Kw.c)((0, sw.b)(Cw), "gunAimed")
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

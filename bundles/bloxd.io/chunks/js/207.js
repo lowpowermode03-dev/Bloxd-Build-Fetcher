@@ -1,207 +1,207 @@
 export const id = 207;
 export const ids = [206, 207, 210];
 export const modules = {
-  11236: (KK, wK, iK) => {
-    iK.r(wK), iK.d(wK, {
-      forgetOwnShaderPack: () => qK,
-      forgetShaderPackActiveHint: () => OK,
-      isOtherApiVersion: () => CK,
-      isShaderPackActive: () => NK,
-      loadOwnShaderPack: () => YK,
-      pageShaderPackValidationVersion: () => DK,
-      reconcileStoredShaderPackHint: () => MK,
-      removeShaderPack: () => HK,
-      removeShaderPackIf: () => hK,
-      replaceShaderPack: () => gK,
-      restoreOwnShaderPack: () => uK,
-      saveShaderPack: () => cK,
-      shaderPackNeedsCheck: () => JK,
-      storedPackOutcome: () => bK,
-      storedShaderPackFiles: () => jK,
-      switchShaderPack: () => PK,
-      toStoredShaderPack: () => sK
+  11021: (ww, dw, xw) => {
+    xw.r(dw), xw.d(dw, {
+      forgetOwnShaderPack: () => Nw,
+      forgetShaderPackActiveHint: () => jw,
+      isOtherApiVersion: () => Uw,
+      isShaderPackActive: () => pw,
+      loadOwnShaderPack: () => Iw,
+      pageShaderPackValidationVersion: () => iw,
+      reconcileStoredShaderPackHint: () => Aw,
+      removeShaderPack: () => fw,
+      removeShaderPackIf: () => Jw,
+      replaceShaderPack: () => Pw,
+      restoreOwnShaderPack: () => Vw,
+      saveShaderPack: () => Mw,
+      shaderPackNeedsCheck: () => aw,
+      storedPackOutcome: () => Tw,
+      storedShaderPackFiles: () => Dw,
+      switchShaderPack: () => nw,
+      toStoredShaderPack: () => mw
     });
-    var pK = iK(8877),
-      aK = iK(8871),
-      AK = iK(36),
-      XK = iK(6479),
-      VK = iK(1055),
-      rK = iK(6438),
-      QK = iK(11239),
-      WK = iK(11216);
-    const UK = "shaderPackOwn";
-    let vK = null;
+    var sw = xw(8748),
+      Kw = xw(8742),
+      ow = xw(30),
+      vw = xw(6421),
+      Ow = xw(1133),
+      Ww = xw(6384),
+      Sw = xw(11024),
+      Cw = xw(11e3);
+    const Hw = "shaderPackOwn";
+    let bw = null;
 
-    function sK(KK, wK, iK) {
+    function mw(ww, dw, xw) {
       return {
-        manifest: KK.manifest,
-        files: (0, pK.x)(KK.files),
-        validation: wK,
-        ...iK && {
-          listing: iK
+        manifest: ww.manifest,
+        files: (0, sw.w)(ww.files),
+        validation: dw,
+        ...xw && {
+          listing: xw
         }
       }
     }
 
-    function jK(KK) {
-      return Object.keys(KK.files).map((wK => ({
-        path: wK,
-        source: KK.files[wK]
+    function Dw(ww) {
+      return Object.keys(ww.files).map((dw => ({
+        path: dw,
+        source: ww.files[dw]
       })))
     }
-    let tK = Promise.resolve();
+    let Yw = Promise.resolve();
 
-    function RK(KK) {
-      const wK = tK.then(KK);
-      return tK = wK.catch((() => {})), wK
+    function tw(ww) {
+      const dw = Yw.then(ww);
+      return Yw = dw.catch((() => {})), dw
     }
 
-    function cK(KK, wK) {
-      return RK((async () => {
-        const iK = await IK(KK, wK);
-        return iK && void 0 === KK.preset && await AK.c.removeItem(UK), iK
+    function Mw(ww, dw) {
+      return tw((async () => {
+        const xw = await yw(ww, dw);
+        return xw && void 0 === ww.preset && await ow.h.removeItem(Hw), xw
       }))
     }
 
-    function PK(KK, wK) {
-      return RK((async () => {
-        const iK = await (0, QK.g)(!0);
-        return !(null !== iK && void 0 === iK.preset && !await AK.c.setItem(UK, iK)) && (null === KK ? (await LK(), !0) : IK(KK, wK))
+    function nw(ww, dw) {
+      return tw((async () => {
+        const xw = await (0, Sw.e)(!0);
+        return !(null !== xw && void 0 === xw.preset && !await ow.h.setItem(Hw, xw)) && (null === ww ? (await Ew(), !0) : yw(ww, dw))
       }))
     }
 
-    function uK(KK) {
-      return RK((async () => {
-        var wK;
-        const iK = null !== (wK = await AK.c.getItem(UK)) && void 0 !== wK ? wK : null;
-        return null !== iK && await IK(iK, KK) ? (await AK.c.removeItem(UK), iK) : null
+    function Vw(ww) {
+      return tw((async () => {
+        var dw;
+        const xw = null !== (dw = await ow.h.getItem(Hw)) && void 0 !== dw ? dw : null;
+        return null !== xw && await yw(xw, ww) ? (await ow.h.removeItem(Hw), xw) : null
       }))
     }
-    async function YK() {
-      var KK;
-      return null !== (KK = await AK.c.getItem(UK)) && void 0 !== KK ? KK : null
+    async function Iw() {
+      var ww;
+      return null !== (ww = await ow.h.getItem(Hw)) && void 0 !== ww ? ww : null
     }
 
-    function qK() {
-      return RK((async () => {
-        await AK.c.removeItem(UK)
-      }))
-    }
-
-    function gK(KK, wK, iK) {
-      return RK((async () => JSON.stringify(await (0, QK.g)()) === JSON.stringify(KK) && (null === wK ? (await LK(), !0) : IK(wK, iK))))
-    }
-    async function IK(KK, wK) {
-      const iK = await AK.c.setItem(QK.e, KK);
-      return iK && dK(KK, wK), iK
-    }
-    async function LK() {
-      await AK.c.removeItem(QK.e), (0, VK.i)(null)
-    }
-
-    function HK() {
-      return RK(LK)
-    }
-
-    function hK(KK) {
-      return RK((async () => {
-        const wK = await (0, QK.g)(!0);
-        return !(null === wK || !KK(wK)) && (await LK(), !0)
+    function Nw() {
+      return tw((async () => {
+        await ow.h.removeItem(Hw)
       }))
     }
 
-    function NK(KK, wK) {
-      return "active" === bK(KK, wK).kind
+    function Pw(ww, dw, xw) {
+      return tw((async () => JSON.stringify(await (0, Sw.e)()) === JSON.stringify(ww) && (null === dw ? (await Ew(), !0) : yw(dw, xw))))
+    }
+    async function yw(ww, dw) {
+      const xw = await ow.h.setItem(Sw.c, ww);
+      return xw && hw(ww, dw), xw
+    }
+    async function Ew() {
+      await ow.h.removeItem(Sw.c), (0, Ow.i)(null)
     }
 
-    function bK(KK, wK) {
-      var iK;
-      if (null === KK) return {
+    function fw() {
+      return tw(Ew)
+    }
+
+    function Jw(ww) {
+      return tw((async () => {
+        const dw = await (0, Sw.e)(!0);
+        return !(null === dw || !ww(dw)) && (await Ew(), !0)
+      }))
+    }
+
+    function pw(ww, dw) {
+      return "active" === Tw(ww, dw).kind
+    }
+
+    function Tw(ww, dw) {
+      var xw;
+      if (null === ww) return {
         kind: "none",
         reason: "nothingStored"
       };
-      if ((0, XK.i)(KK)) return {
+      if ((0, vw.k)(ww)) return {
         kind: "active"
       };
-      if (CK(KK)) return {
+      if (Uw(ww)) return {
         kind: "none",
         reason: "otherApiVersion"
       };
-      if (!1 === (null === (iK = KK.validation) || void 0 === iK ? void 0 : iK.ok) && (KK.validation.failedInGame || !KK.validation.fromRecheck)) return {
+      if (!1 === (null === (xw = ww.validation) || void 0 === xw ? void 0 : xw.ok) && (ww.validation.failedInGame || !ww.validation.fromRecheck)) return {
         kind: "none",
         reason: "failedWhenLoaded"
       };
-      if (null === wK) return {
+      if (null === dw) return {
         kind: "none",
         reason: "noCompiler"
       };
-      const pK = JK(KK, wK);
-      return !pK && KK.validation.ok ? {
+      const sw = aw(ww, dw);
+      return !sw && ww.validation.ok ? {
         kind: "active"
-      } : void 0 !== KK.preset ? {
+      } : void 0 !== ww.preset ? {
         kind: "none",
         reason: "presetOff"
       } : {
         kind: "blocked",
-        messageKey: pK ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
+        messageKey: sw ? "shaderPack:failedUnchecked" : "shaderPack:failedValidation"
       }
     }
 
-    function CK(KK) {
-      return !(0, aK.h)(KK.manifest.apiVersion)
+    function Uw(ww) {
+      return !(0, Kw.l)(ww.manifest.apiVersion)
     }
 
-    function DK(KK) {
-      return vK ??= KK.rM((0, WK.shaderPackTextures)()), vK
+    function iw(ww) {
+      return bw ??= ww.Mq((0, Cw.shaderPackTextures)()), bw
     }
 
-    function JK(KK, wK) {
-      var iK;
-      return (null === (iK = KK.validation) || void 0 === iK ? void 0 : iK.headerVersion) !== DK(wK)
+    function aw(ww, dw) {
+      var xw;
+      return (null === (xw = ww.validation) || void 0 === xw ? void 0 : xw.headerVersion) !== iw(dw)
     }
 
-    function MK(KK) {
-      return RK((async () => {
-        const wK = await (0, QK.g)(!0);
-        (null !== KK || null !== wK && null !== (0, XK.k)(wK)) && dK(wK, KK)
+    function Aw(ww) {
+      return tw((async () => {
+        const dw = await (0, Sw.e)(!0);
+        (null !== ww || null !== dw && null !== (0, vw.l)(dw)) && hw(dw, ww)
       }))
     }
 
-    function OK() {
-      return RK((async () => {
-        (0, VK.i)(null)
+    function jw() {
+      return tw((async () => {
+        (0, Ow.i)(null)
       }))
     }
 
-    function dK(KK, wK) {
-      null !== KK && NK(KK, wK) && !(0, rK.shaderPackPresetTestStopsForcing)(KK) ? (0, VK.i)(null !== (0, XK.k)(KK) ? "builtIn" : "active") : (0, VK.i)(null)
+    function hw(ww, dw) {
+      null !== ww && pw(ww, dw) && !(0, Ww.shaderPackPresetTestStopsForcing)(ww) ? (0, Ow.i)(null !== (0, vw.l)(ww) ? "builtIn" : "active") : (0, Ow.i)(null)
     }
   },
-  11216: (KK, wK, iK) => {
-    iK.d(wK, {
-      d: () => XK,
-      shaderPackTextures: () => VK
+  11e3: (ww, dw, xw) => {
+    xw.d(dw, {
+      d: () => vw,
+      shaderPackTextures: () => Ow
     });
-    var pK = iK(8877);
-    let aK = null,
-      AK = null;
+    var sw = xw(8748);
+    let Kw = null,
+      ow = null;
 
-    function XK() {
-      return AK ??= Promise.all([iK.e(102), iK.e(178)]).then((() => iK(44337))).then((KK => {
+    function vw() {
+      return ow ??= Promise.all([xw.e(102), xw.e(178)]).then((() => xw(44371))).then((ww => {
         let {
-          FORMER_BLOCK_IMAGE_NAMES: wK,
-          textureNameToIndex: iK,
-          textureAnimationData: AK
-        } = KK;
-        return aK ??= (0, pK.h)(iK, AK, wK), aK
-      })), AK
+          FORMER_BLOCK_IMAGE_NAMES: dw,
+          textureNameToIndex: xw,
+          textureAnimationData: ow
+        } = ww;
+        return Kw ??= (0, sw.l)(xw, ow, dw), Kw
+      })), ow
     }
 
-    function VK() {
-      if (null === aK) throw new Error("Shader pack textures read before loadShaderPackTextures");
-      return aK
+    function Ow() {
+      if (null === Kw) throw new Error("Shader pack textures read before loadShaderPackTextures");
+      return Kw
     }
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

@@ -1,53 +1,53 @@
 export const id = 264;
 export const ids = [264];
 export const modules = {
-  14371: (KK, wK, iK) => {
-    async function pK(KK) {
-      const wK = await fetch(KK, {
+  14108: (ww, dw, xw) => {
+    async function sw(ww) {
+      const dw = await fetch(ww, {
         priority: "low"
       });
-      if (!wK.ok) throw new Error(`Fetching ${KK} failed: HTTP ${wK.status}`);
-      const iK = wK.body.getReader();
-      for (; !(await iK.read()).done;);
+      if (!dw.ok) throw new Error(`Fetching ${ww} failed: HTTP ${dw.status}`);
+      const xw = dw.body.getReader();
+      for (; !(await xw.read()).done;);
     }
-    iK.d(wK, {
-      d: () => pK
+    xw.d(dw, {
+      c: () => sw
     })
   },
-  14398: (KK, wK, iK) => {
-    function pK(KK, wK) {
+  14128: (ww, dw, xw) => {
+    function sw(ww, dw) {
       let {
-        afterJoin: iK,
-        joining: pK,
-        idle: aK,
-        fetchFile: AK,
-        VK: XK = () => !1
-      } = wK;
-      const VK = wK => {
-        wK >= KK.length || XK() || iK((() => {
-          aK((() => {
-            XK() || (pK() ? VK(wK) : AK(KK[wK]).catch((() => {})).finally((() => {
-              VK(wK + 1)
+        afterJoin: xw,
+        joining: sw,
+        idle: Kw,
+        fetchFile: ow,
+        Sw: vw = () => !1
+      } = dw;
+      const Ow = dw => {
+        dw >= ww.length || vw() || xw((() => {
+          Kw((() => {
+            vw() || (sw() ? Ow(dw) : ow(ww[dw]).catch((() => {})).finally((() => {
+              Ow(dw + 1)
             })))
           }))
         }))
       };
-      VK(0)
+      Ow(0)
     }
-    iK.d(wK, {
-      c: () => pK
+    xw.d(dw, {
+      d: () => sw
     })
   },
-  14408: (KK, wK, iK) => {
-    iK.d(wK, {
-      e: () => VK,
-      h: () => XK,
-      i: () => AK,
-      j: () => aK
+  14143: (ww, dw, xw) => {
+    xw.d(dw, {
+      b: () => Ow,
+      e: () => vw,
+      f: () => ow,
+      j: () => Kw
     });
-    class pK {
-      constructor(KK) {
-        this.maxMs = KK, this.phase = "out", this.enteredAt = 0, this.lastChunkAt = 0, this.timer = void 0, this.waiters = []
+    class sw {
+      constructor(ww) {
+        this.maxMs = ww, this.phase = "out", this.enteredAt = 0, this.lastChunkAt = 0, this.timer = void 0, this.waiters = []
       }
       get settled() {
         return "settled" === this.phase
@@ -64,181 +64,181 @@ export const modules = {
       left() {
         return this.phase = "out", clearTimeout(this.timer), this.timer = void 0, this.waiters.splice(0)
       }
-      whenSettled(KK) {
-        this.entered(), "settled" === this.phase ? KK() : this.waiters.push(KK)
+      whenSettled(ww) {
+        this.entered(), "settled" === this.phase ? ww() : this.waiters.push(ww)
       }
       start() {
         clearTimeout(this.timer), this.phase = "settling", this.enteredAt = performance.now(), this.lastChunkAt = this.enteredAt, this.arm()
       }
       arm() {
-        const KK = Math.min(this.lastChunkAt + 4e3, this.enteredAt + this.maxMs) - performance.now();
-        if (KK > 0) this.timer = setTimeout((() => {
+        const ww = Math.min(this.lastChunkAt + 4e3, this.enteredAt + this.maxMs) - performance.now();
+        if (ww > 0) this.timer = setTimeout((() => {
           this.timer = void 0, this.arm()
-        }), KK);
+        }), ww);
         else {
           this.phase = "settled";
-          for (const KK of this.waiters.splice(0)) try {
-            KK()
-          } catch (wK) {
-            console.error("A wait for the join's chunks failed", wK)
+          for (const ww of this.waiters.splice(0)) try {
+            ww()
+          } catch (dw) {
+            console.error("A wait for the join's chunks failed", dw)
           }
         }
       }
     }
-    const aK = new pK(8e3),
-      AK = new pK(6e4);
+    const Kw = new sw(8e3),
+      ow = new sw(6e4);
 
-    function XK() {
-      aK.chunkArrived(), AK.chunkArrived()
+    function vw() {
+      Kw.chunkArrived(), ow.chunkArrived()
     }
 
-    function VK() {
-      aK.worldReset(), AK.worldReset()
+    function Ow() {
+      Kw.worldReset(), ow.worldReset()
     }
   },
-  14400: (KK, wK, iK) => {
-    iK.d(wK, {
-      d: () => vK,
-      g: () => sK,
-      k: () => jK
+  14136: (ww, dw, xw) => {
+    xw.d(dw, {
+      e: () => bw,
+      f: () => mw,
+      i: () => Dw
     });
-    var pK = iK(26),
-      aK = iK(1234),
-      AK = iK(14408),
-      XK = iK(29),
-      VK = iK(896);
+    var sw = xw(14),
+      Kw = xw(1307),
+      ow = xw(14143),
+      vw = xw(17),
+      Ow = xw(986);
 
-    function rK(KK, wK, iK) {
-      const pK = iK => {
-          (0, aK.d)(wK(), (() => {
-            "inGame" === wK() ? KK.whenSettled(iK) : iK()
+    function Ww(ww, dw, xw) {
+      const sw = xw => {
+          (0, Kw.c)(dw(), (() => {
+            "inGame" === dw() ? ww.whenSettled(xw) : xw()
           }))
         },
-        AK = XK.m.subscribe("appManagerUpdated|gameState", (wK => {
-          if ("inGame" !== wK)
-            for (const iK of KK.left()) pK(iK);
-          else KK.entered()
+        ow = vw.m.subscribe("appManagerUpdated|gameState", (dw => {
+          if ("inGame" !== dw)
+            for (const xw of ww.left()) sw(xw);
+          else ww.entered()
         }));
       return {
         wait: {
-          afterJoin: pK,
+          afterJoin: sw,
           joining: () => {
-            const iK = wK();
-            return (0, aK.g)(iK) || "inGame" === iK && !KK.settled
+            const xw = dw();
+            return (0, Kw.g)(xw) || "inGame" === xw && !ww.settled
           },
-          idle: iK
+          idle: xw
         },
-        settledIdle: (KK, wK) => {
-          let aK = null,
-            AK = !1;
-          return pK((() => {
-            AK || (aK = iK(KK, wK))
+        settledIdle: (ww, dw) => {
+          let Kw = null,
+            ow = !1;
+          return sw((() => {
+            ow || (Kw = xw(ww, dw))
           })), () => {
-            var KK;
-            AK = !0, null === (KK = aK) || void 0 === KK || KK()
+            var ww;
+            ow = !0, null === (ww = Kw) || void 0 === ww || ww()
           }
         },
         stop: () => {
-          XK.m.unsubscribe(AK)
+          vw.m.unsubscribe(ow)
         }
       }
     }
-    const QK = () => pK.e.get("gameState"),
-      WK = rK(AK.i, QK, VK.f),
-      UK = rK(AK.j, QK, VK.f),
-      vK = WK.wait,
-      sK = UK.wait,
-      jK = UK.settledIdle
+    const Sw = () => sw.c.get("gameState"),
+      Cw = Ww(ow.f, Sw, Ow.e),
+      Hw = Ww(ow.j, Sw, Ow.e),
+      bw = Cw.wait,
+      mw = Hw.wait,
+      Dw = Hw.settledIdle
   },
-  14385: (KK, wK, iK) => {
-    iK.d(wK, {
-      c: () => VK,
-      f: () => rK
+  14120: (ww, dw, xw) => {
+    xw.d(dw, {
+      d: () => Ow,
+      g: () => Ww
     });
-    var pK = iK(14391),
-      aK = iK(14371),
-      AK = iK(8708),
-      XK = iK(14398);
+    var sw = xw(14125),
+      Kw = xw(14108),
+      ow = xw(8592),
+      vw = xw(14128);
 
-    function VK(KK, wK) {
-      return KK.find((KK => {
-        var iK;
-        const pK = null === (iK = /\.([^.]+)$/.exec(KK.split("?", 1)[0])) || void 0 === iK ? void 0 : iK[1];
-        return void 0 !== pK && wK(pK.toLowerCase())
+    function Ow(ww, dw) {
+      return ww.find((ww => {
+        var xw;
+        const sw = null === (xw = /\.([^.]+)$/.exec(ww.split("?", 1)[0])) || void 0 === xw ? void 0 : xw[1];
+        return void 0 !== sw && dw(sw.toLowerCase())
       }))
     }
-    const rK = function(KK) {
-      const wK = new Set,
-        iK = new Set,
-        aK = wK => wK.flatMap((wK => {
-          const iK = VK((0, pK.w)(wK).src, KK.canPlay);
-          return void 0 === iK ? [] : [iK]
+    const Ww = function(ww) {
+      const dw = new Set,
+        xw = new Set,
+        Kw = dw => dw.flatMap((dw => {
+          const xw = Ow((0, sw.q)(dw).src, ww.canPlay);
+          return void 0 === xw ? [] : [xw]
         }));
-      return AK => {
-        var VK;
-        const rK = (0, pK.j)(AK),
-          QK = [];
-        wK.has(rK) || (wK.add(rK), QK.push(...aK((0, pK.l)(rK).filter((KK => KK !== AK)))));
-        const [WK, UK] = null !== (VK = [...pK.e].find((KK => {
-          let [, wK] = KK;
-          return wK.includes(rK)
-        }))) && void 0 !== VK ? VK : [void 0, []];
-        if (void 0 !== WK && !iK.has(WK)) {
-          iK.add(WK);
-          for (const KK of UK) wK.has(KK) || (wK.add(KK), QK.push(...aK((0, pK.l)(KK))))
+      return ow => {
+        var Ow;
+        const Ww = (0, sw.k)(ow),
+          Sw = [];
+        dw.has(Ww) || (dw.add(Ww), Sw.push(...Kw((0, sw.m)(Ww).filter((ww => ww !== ow)))));
+        const [Cw, Hw] = null !== (Ow = [...sw.e].find((ww => {
+          let [, dw] = ww;
+          return dw.includes(Ww)
+        }))) && void 0 !== Ow ? Ow : [void 0, []];
+        if (void 0 !== Cw && !xw.has(Cw)) {
+          xw.add(Cw);
+          for (const ww of Hw) dw.has(ww) || (dw.add(ww), Sw.push(...Kw((0, sw.m)(ww))))
         }
-        QK.length > 0 && (0, XK.c)(QK, KK)
+        Sw.length > 0 && (0, vw.d)(Sw, ww)
       }
     }({
-      ...iK(14400).d,
-      fetchFile: aK.d,
-      canPlay: KK => !!AK.Howler.codecs(KK)
+      ...xw(14136).e,
+      fetchFile: Kw.c,
+      canPlay: ww => !!ow.Howler.codecs(ww)
     })
   },
-  14362: (KK, wK, iK) => {
-    iK.r(wK);
-    var pK = iK(1143),
-      aK = iK(14371),
-      AK = iK(8708),
-      XK = iK(14377),
-      VK = iK(896),
-      rK = iK(14385),
-      QK = iK(7906),
-      WK = iK(14391),
-      UK = iK(2319);
-    let vK = null,
-      sK = null,
-      jK = null,
-      tK = 0;
+  14099: (ww, dw, xw) => {
+    xw.r(dw);
+    var sw = xw(1195),
+      Kw = xw(14108),
+      ow = xw(8592),
+      vw = xw(14115),
+      Ow = xw(986),
+      Ww = xw(14120),
+      Sw = xw(7824),
+      Cw = xw(14125),
+      Hw = xw(2443);
+    let bw = null,
+      mw = null,
+      Dw = null,
+      Yw = 0;
 
-    function RK(KK, wK, iK) {
-      if ("loaded" !== KK.state()) return void(sK = {
-        volume: wK,
-        inputAt: iK
+    function tw(ww, dw, xw) {
+      if ("loaded" !== ww.state()) return void(mw = {
+        volume: dw,
+        inputAt: xw
       });
-      if (sK = null, (0, UK.e)(iK)) return;
-      const pK = null !== jK && KK._playLock ? jK : KK.play(XK.b);
-      (0, XK.d)(KK, .5 * wK, pK), tK = iK, KK._playLock && pK !== jK && KK.once("resume", (() => {
-        (0, UK.e)(tK) && (0, XK.d)(KK, 0, pK)
-      })), jK = KK._playLock ? pK : null
-    }(0, UK.q)(((KK, wK) => {
-      var iK;
-      const aK = vK ??= function() {
-        const KK = new AK.Howl({
-          src: [...(0, WK.w)("uiClick").src]
+      if (mw = null, (0, Hw.d)(xw)) return;
+      const sw = null !== Dw && ww._playLock ? Dw : ww.play(vw.c);
+      (0, vw.d)(ww, .5 * dw, sw), Yw = xw, ww._playLock && sw !== Dw && ww.once("resume", (() => {
+        (0, Hw.d)(Yw) && (0, vw.d)(ww, 0, sw)
+      })), Dw = ww._playLock ? sw : null
+    }(0, Hw.v)(((ww, dw) => {
+      var xw;
+      const Kw = bw ??= function() {
+        const ww = new ow.Howl({
+          src: [...(0, Cw.q)("uiClick").src]
         });
-        return KK.once("load", (() => {
-          sK && RK(KK, sK.volume, sK.inputAt)
-        })), KK
+        return ww.once("load", (() => {
+          mw && tw(ww, mw.volume, mw.inputAt)
+        })), ww
       }();
-      (0, QK.j)() && "running" !== (null === (iK = AK.howlerOutput.ctx) || void 0 === iK ? void 0 : iK.state) ? (0, pK.e)(performance.now(), (() => {
-        RK(aK, KK, wK)
-      })) : RK(aK, KK, wK)
-    })), (0, VK.f)((() => {
-      const KK = (0, rK.c)((0, WK.w)("uiClick").src, (KK => !!AK.Howler.codecs(KK)));
-      void 0 === KK || vK || (0, aK.d)(KK).catch((() => {}))
+      (0, Sw.m)() && "running" !== (null === (xw = ow.howlerOutput.ctx) || void 0 === xw ? void 0 : xw.state) ? (0, sw.d)(performance.now(), (() => {
+        tw(Kw, ww, dw)
+      })) : tw(Kw, ww, dw)
+    })), (0, Ow.e)((() => {
+      const ww = (0, Ww.d)((0, Cw.q)("uiClick").src, (ww => !!ow.Howler.codecs(ww)));
+      void 0 === ww || bw || (0, Kw.c)(ww).catch((() => {}))
     }))
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

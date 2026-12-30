@@ -1,768 +1,768 @@
 export const id = 203;
 export const ids = [203];
 export const modules = {
-  11204: (KK, wK, iK) => {
-    iK.r(wK), iK.d(wK, {
-      loadPageShaderPackCompiler: () => jw
+  10986: (ww, dw, xw) => {
+    xw.r(dw), xw.d(dw, {
+      loadPageShaderPackCompiler: () => Yd
     });
-    var pK = {};
-    iK.r(pK), iK.d(pK, {
-      tKK: () => aK,
-      Tm: () => AK,
-      default: () => mK,
-      xwK: () => XK,
-      ywK: () => VK,
-      initSync: () => SK,
-      op: () => rK,
-      XT: () => QK,
-      zwK: () => WK,
-      SwK: () => UK,
-      LJ: () => vK,
-      mwK: () => sK,
-      rM: () => jK,
-      TwK: () => tK
+    var sw = {};
+    xw.r(sw), xw.d(sw, {
+      Nww: () => Kw,
+      mG: () => ow,
+      default: () => Gw,
+      gdw: () => vw,
+      wxw: () => Ow,
+      initSync: () => ew,
+      td: () => Ww,
+      YG: () => Sw,
+      dxw: () => Cw,
+      xxw: () => Hw,
+      aU: () => bw,
+      sxw: () => mw,
+      Mq: () => Dw,
+      Kxw: () => Yw
     });
-    class aK {
-      static __wrap(KK) {
-        const wK = Object.create(aK.prototype);
-        return wK.__wbg_ptr = KK, cK.register(wK, wK.__wbg_ptr, wK), wK
+    class Kw {
+      static __wrap(ww) {
+        const dw = Object.create(Kw.prototype);
+        return dw.__wbg_ptr = ww, Mw.register(dw, dw.__wbg_ptr, dw), dw
       }
       __destroy_into_raw() {
-        const KK = this.__wbg_ptr;
-        return this.__wbg_ptr = 0, cK.unregister(this), KK
+        const ww = this.__wbg_ptr;
+        return this.__wbg_ptr = 0, Mw.unregister(this), ww
       }
       free() {
-        const KK = this.__destroy_into_raw();
-        xK.F5L5(KK, 0)
+        const ww = this.__destroy_into_raw();
+        Qw.OB6M(ww, 0)
       }
-      get GwK() {
-        let KK, wK;
+      get oxw() {
+        let ww, dw;
         try {
-          const iK = xK.HOvm(this.__wbg_ptr);
-          return KK = iK[0], wK = iK[1], IK(iK[0], iK[1])
+          const xw = Qw.nHOA(this.__wbg_ptr);
+          return ww = xw[0], dw = xw[1], yw(xw[0], xw[1])
         } finally {
-          xK.ZcnI(KK, wK, 1)
+          Qw.g7mi(ww, dw, 1)
         }
       }
       get features() {
-        const KK = xK.y47G(this.__wbg_ptr);
-        var wK = uK(KK[0], KK[1]);
-        return xK.ZcnI(KK[0], 4 * KK[1], 4), wK
+        const ww = Qw.Cy1p(this.__wbg_ptr);
+        var dw = Vw(ww[0], ww[1]);
+        return Qw.g7mi(ww[0], 4 * ww[1], 4), dw
       }
       get hooks() {
-        const KK = xK.mGLu(this.__wbg_ptr);
-        var wK = YK(KK[0], KK[1]).slice();
-        return xK.ZcnI(KK[0], 1 * KK[1], 1), wK
+        const ww = Qw.gZM9(this.__wbg_ptr);
+        var dw = Iw(ww[0], ww[1]).slice();
+        return Qw.g7mi(ww[0], 1 * ww[1], 1), dw
       }
-      mapValidationMessage(KK, wK, iK, pK, aK) {
-        let AK, XK;
+      mapValidationMessage(ww, dw, xw, sw, Kw) {
+        let ow, vw;
         try {
-          const QK = xK.dcpJ(this.__wbg_ptr, KK, wK, iK, PK(pK), PK(aK));
-          var VK = QK[0],
-            rK = QK[1];
-          if (QK[3]) throw VK = 0, rK = 0, OK(QK[2]);
-          return AK = VK, XK = rK, IK(VK, rK)
+          const Sw = Qw.hun7(this.__wbg_ptr, ww, dw, xw, nw(sw), nw(Kw));
+          var Ow = Sw[0],
+            Ww = Sw[1];
+          if (Sw[3]) throw Ow = 0, Ww = 0, jw(Sw[2]);
+          return ow = Ow, vw = Ww, yw(Ow, Ww)
         } finally {
-          xK.ZcnI(AK, XK, 1)
+          Qw.g7mi(ow, vw, 1)
         }
       }
       get moduleCodes() {
-        const KK = xK.sL0r(this.__wbg_ptr);
-        var wK = uK(KK[0], KK[1]);
-        return xK.ZcnI(KK[0], 4 * KK[1], 4), wK
+        const ww = Qw.r0HQ(this.__wbg_ptr);
+        var dw = Vw(ww[0], ww[1]);
+        return Qw.g7mi(ww[0], 4 * ww[1], 4), dw
       }
-      get EwK() {
-        let KK, wK;
+      get Oxw() {
+        let ww, dw;
         try {
-          const iK = xK.aIf6(this.__wbg_ptr);
-          return KK = iK[0], wK = iK[1], IK(iK[0], iK[1])
+          const xw = Qw.I6x8(this.__wbg_ptr);
+          return ww = xw[0], dw = xw[1], yw(xw[0], xw[1])
         } finally {
-          xK.ZcnI(KK, wK, 1)
+          Qw.g7mi(ww, dw, 1)
         }
       }
       get reads() {
-        const KK = xK.AEPV(this.__wbg_ptr);
-        var wK = uK(KK[0], KK[1]);
-        return xK.ZcnI(KK[0], 4 * KK[1], 4), wK
+        const ww = Qw.UkVj(this.__wbg_ptr);
+        var dw = Vw(ww[0], ww[1]);
+        return Qw.g7mi(ww[0], 4 * ww[1], 4), dw
       }
       get validationModuleCodes() {
-        const KK = xK.PfEP(this.__wbg_ptr);
-        var wK = uK(KK[0], KK[1]);
-        return xK.ZcnI(KK[0], 4 * KK[1], 4), wK
+        const ww = Qw.TC9d(this.__wbg_ptr);
+        var dw = Vw(ww[0], ww[1]);
+        return Qw.g7mi(ww[0], 4 * ww[1], 4), dw
       }
       get validationModuleKeys() {
-        const KK = xK.EdHA(this.__wbg_ptr);
-        var wK = YK(KK[0], KK[1]).slice();
-        return xK.ZcnI(KK[0], 1 * KK[1], 1), wK
+        const ww = Qw.fdjl(this.__wbg_ptr);
+        var dw = Iw(ww[0], ww[1]).slice();
+        return Qw.g7mi(ww[0], 1 * ww[1], 1), dw
       }
       get variantFlags() {
-        const KK = xK.h5Fb(this.__wbg_ptr);
-        var wK, iK, pK = (wK = KK[0], iK = KK[1], wK >>>= 0, (null !== LK && 0 !== LK.byteLength || (LK = new Uint16Array(xK.memory.buffer)), LK).subarray(wK / 2, wK / 2 + iK)).slice();
-        return xK.ZcnI(KK[0], 2 * KK[1], 2), pK
+        const ww = Qw.HBN5(this.__wbg_ptr);
+        var dw, xw, sw = (dw = ww[0], xw = ww[1], dw >>>= 0, (null !== Ew && 0 !== Ew.byteLength || (Ew = new Uint16Array(Qw.memory.buffer)), Ew).subarray(dw / 2, dw / 2 + xw)).slice();
+        return Qw.g7mi(ww[0], 2 * ww[1], 2), sw
       }
-      get kwK() {
-        let KK, wK;
+      get Wxw() {
+        let ww, dw;
         try {
-          const iK = xK.GYiR(this.__wbg_ptr);
-          return KK = iK[0], wK = iK[1], IK(iK[0], iK[1])
+          const xw = Qw.gnG8(this.__wbg_ptr);
+          return ww = xw[0], dw = xw[1], yw(xw[0], xw[1])
         } finally {
-          xK.ZcnI(KK, wK, 1)
+          Qw.g7mi(ww, dw, 1)
         }
       }
     }
 
-    function AK(KK, wK, iK, pK, AK, XK, VK) {
-      const rK = MK(KK, xK.eDRe),
-        QK = yK,
-        WK = MK(wK, xK.eDRe),
-        UK = yK,
-        vK = MK(iK, xK.eDRe),
-        sK = yK,
-        jK = JK(pK, xK.eDRe),
-        tK = yK,
-        RK = MK(AK, xK.eDRe),
-        cK = yK,
-        PK = MK(XK, xK.eDRe),
-        uK = yK,
-        YK = MK(VK, xK.eDRe),
-        qK = yK,
-        gK = xK.lD4n(rK, QK, WK, UK, vK, sK, jK, tK, RK, cK, PK, uK, YK, qK);
-      if (gK[2]) throw OK(gK[1]);
-      return aK.__wrap(gK[0])
+    function ow(ww, dw, xw, sw, ow, vw, Ow) {
+      const Ww = Aw(ww, Qw.bzfe),
+        Sw = Rw,
+        Cw = Aw(dw, Qw.bzfe),
+        Hw = Rw,
+        bw = Aw(xw, Qw.bzfe),
+        mw = Rw,
+        Dw = aw(sw, Qw.bzfe),
+        Yw = Rw,
+        tw = Aw(ow, Qw.bzfe),
+        Mw = Rw,
+        nw = Aw(vw, Qw.bzfe),
+        Vw = Rw,
+        Iw = Aw(Ow, Qw.bzfe),
+        Nw = Rw,
+        Pw = Qw.MZO0(Ww, Sw, Cw, Hw, bw, mw, Dw, Yw, tw, Mw, nw, Vw, Iw, Nw);
+      if (Pw[2]) throw jw(Pw[1]);
+      return Kw.__wrap(Pw[0])
     }
 
-    function XK() {
-      const KK = xK.Glpt();
-      var wK = uK(KK[0], KK[1]);
-      return xK.ZcnI(KK[0], 4 * KK[1], 4), wK
+    function vw() {
+      const ww = Qw.zQFz();
+      var dw = Vw(ww[0], ww[1]);
+      return Qw.g7mi(ww[0], 4 * ww[1], 4), dw
     }
 
-    function VK() {
-      const KK = xK.APj3();
-      var wK = uK(KK[0], KK[1]);
-      return xK.ZcnI(KK[0], 4 * KK[1], 4), wK
+    function Ow() {
+      const ww = Qw.WlyQ();
+      var dw = Vw(ww[0], ww[1]);
+      return Qw.g7mi(ww[0], 4 * ww[1], 4), dw
     }
 
-    function rK() {
-      xK.VaFe()
+    function Ww() {
+      Qw.xHnL()
     }
 
-    function QK(KK, wK, iK, pK, aK) {
-      let AK, XK;
+    function Sw(ww, dw, xw, sw, Kw) {
+      let ow, vw;
       try {
-        const QK = MK(KK, xK.eDRe),
-          WK = yK,
-          UK = JK(wK, xK.eDRe),
-          vK = yK,
-          sK = MK(iK, xK.eDRe),
-          jK = yK,
-          tK = JK(pK, xK.eDRe),
-          RK = yK,
-          cK = function(KK, wK) {
-            const iK = wK(1 * KK.length, 1) >>> 0;
-            return NK().set(KK, iK / 1), yK = KK.length, iK
-          }(aK, xK.eDRe),
-          PK = yK,
-          uK = xK.t3RP(QK, WK, UK, vK, sK, jK, tK, RK, cK, PK);
-        var VK = uK[0],
-          rK = uK[1];
-        if (uK[3]) throw VK = 0, rK = 0, OK(uK[2]);
-        return AK = VK, XK = rK, IK(VK, rK)
+        const Sw = Aw(ww, Qw.bzfe),
+          Cw = Rw,
+          Hw = aw(dw, Qw.bzfe),
+          bw = Rw,
+          mw = Aw(xw, Qw.bzfe),
+          Dw = Rw,
+          Yw = aw(sw, Qw.bzfe),
+          tw = Rw,
+          Mw = function(ww, dw) {
+            const xw = dw(1 * ww.length, 1) >>> 0;
+            return pw().set(ww, xw / 1), Rw = ww.length, xw
+          }(Kw, Qw.bzfe),
+          nw = Rw,
+          Vw = Qw.pGfp(Sw, Cw, Hw, bw, mw, Dw, Yw, tw, Mw, nw);
+        var Ow = Vw[0],
+          Ww = Vw[1];
+        if (Vw[3]) throw Ow = 0, Ww = 0, jw(Vw[2]);
+        return ow = Ow, vw = Ww, yw(Ow, Ww)
       } finally {
-        xK.ZcnI(AK, XK, 1)
+        Qw.g7mi(ow, vw, 1)
       }
     }
 
-    function WK() {
-      let KK, wK;
+    function Cw() {
+      let ww, dw;
       try {
-        const iK = xK.MFYV();
-        return KK = iK[0], wK = iK[1], IK(iK[0], iK[1])
+        const xw = Qw.BzTz();
+        return ww = xw[0], dw = xw[1], yw(xw[0], xw[1])
       } finally {
-        xK.ZcnI(KK, wK, 1)
+        Qw.g7mi(ww, dw, 1)
       }
     }
 
-    function UK(KK) {
-      let wK, iK;
+    function Hw(ww) {
+      let dw, xw;
       try {
-        const AK = xK.AKTo(KK);
-        var pK = AK[0],
-          aK = AK[1];
-        if (AK[3]) throw pK = 0, aK = 0, OK(AK[2]);
-        return wK = pK, iK = aK, IK(pK, aK)
+        const ow = Qw.avbl(ww);
+        var sw = ow[0],
+          Kw = ow[1];
+        if (ow[3]) throw sw = 0, Kw = 0, jw(ow[2]);
+        return dw = sw, xw = Kw, yw(sw, Kw)
       } finally {
-        xK.ZcnI(wK, iK, 1)
+        Qw.g7mi(dw, xw, 1)
       }
     }
 
-    function vK() {
-      return xK.GHGl() >>> 0
+    function bw() {
+      return Qw.eYDy() >>> 0
     }
 
-    function sK() {
-      let KK, wK;
+    function mw() {
+      let ww, dw;
       try {
-        const iK = xK.B4jN();
-        return KK = iK[0], wK = iK[1], IK(iK[0], iK[1])
+        const xw = Qw.mecP();
+        return ww = xw[0], dw = xw[1], yw(xw[0], xw[1])
       } finally {
-        xK.ZcnI(KK, wK, 1)
+        Qw.g7mi(ww, dw, 1)
       }
     }
 
-    function jK(KK, wK) {
-      let iK, pK;
+    function Dw(ww, dw) {
+      let xw, sw;
       try {
-        const XK = MK(KK, xK.eDRe),
-          VK = yK,
-          rK = JK(wK, xK.eDRe),
-          QK = yK,
-          WK = xK.nqQ9(XK, VK, rK, QK);
-        var aK = WK[0],
-          AK = WK[1];
-        if (WK[3]) throw aK = 0, AK = 0, OK(WK[2]);
-        return iK = aK, pK = AK, IK(aK, AK)
+        const vw = Aw(ww, Qw.bzfe),
+          Ow = Rw,
+          Ww = aw(dw, Qw.bzfe),
+          Sw = Rw,
+          Cw = Qw.i8T7(vw, Ow, Ww, Sw);
+        var Kw = Cw[0],
+          ow = Cw[1];
+        if (Cw[3]) throw Kw = 0, ow = 0, jw(Cw[2]);
+        return xw = Kw, sw = ow, yw(Kw, ow)
       } finally {
-        xK.ZcnI(iK, pK, 1)
+        Qw.g7mi(xw, sw, 1)
       }
     }
 
-    function tK(KK) {
-      let wK, iK;
+    function Yw(ww) {
+      let dw, xw;
       try {
-        const AK = xK.n6rQ(PK(KK));
-        var pK = AK[0],
-          aK = AK[1];
-        if (AK[3]) throw pK = 0, aK = 0, OK(AK[2]);
-        return wK = pK, iK = aK, IK(pK, aK)
+        const ow = Qw.Faxx(nw(ww));
+        var sw = ow[0],
+          Kw = ow[1];
+        if (ow[3]) throw sw = 0, Kw = 0, jw(ow[2]);
+        return dw = sw, xw = Kw, yw(sw, Kw)
       } finally {
-        xK.ZcnI(wK, iK, 1)
+        Qw.g7mi(dw, xw, 1)
       }
     }
 
-    function RK() {
+    function tw() {
       return {
         __proto__: null,
-        m6yR: {
+        eq6Q: {
           __proto__: null,
-          Ul7a: function(KK, wK) {
-            return PK(Error(IK(KK, wK)))
+          WsoR: function(ww, dw) {
+            return nw(Error(yw(ww, dw)))
           },
-          v7xZ: function(KK) {
-            return null === bK(KK)
+          laqL: function(ww) {
+            return null === Tw(ww)
           },
-          FjKH: function(KK) {
-            return "string" === typeof bK(KK)
+          UHwK: function(ww) {
+            return "string" === typeof Tw(ww)
           },
-          Gte2: function(KK, wK) {
-            const iK = bK(wK),
-              pK = "string" === typeof iK ? iK : void 0;
-            var aK, AK = void 0 === (aK = pK) || null === aK ? 0 : function(KK, wK, iK) {
-                if (void 0 === iK) {
-                  const iK = oK.encode(KK),
-                    pK = wK(iK.length, 1) >>> 0;
-                  return NK().subarray(pK, pK + iK.length).set(iK), yK = iK.length, pK
+          irVA: function(ww, dw) {
+            const xw = Tw(dw),
+              sw = "string" === typeof xw ? xw : void 0;
+            var Kw, ow = void 0 === (Kw = sw) || null === Kw ? 0 : function(ww, dw, xw) {
+                if (void 0 === xw) {
+                  const xw = rw.encode(ww),
+                    sw = dw(xw.length, 1) >>> 0;
+                  return pw().subarray(sw, sw + xw.length).set(xw), Rw = xw.length, sw
                 }
-                let pK = KK.length,
-                  aK = wK(pK, 1) >>> 0;
-                const AK = NK();
-                let XK = 0;
-                for (; XK < pK; XK++) {
-                  const wK = KK.charCodeAt(XK);
-                  if (wK > 127) break;
-                  AK[aK + XK] = wK
+                let sw = ww.length,
+                  Kw = dw(sw, 1) >>> 0;
+                const ow = pw();
+                let vw = 0;
+                for (; vw < sw; vw++) {
+                  const dw = ww.charCodeAt(vw);
+                  if (dw > 127) break;
+                  ow[Kw + vw] = dw
                 }
-                if (XK !== pK) {
-                  0 !== XK && (KK = KK.slice(XK)), aK = iK(aK, pK, pK = XK + 3 * KK.length, 1) >>> 0;
-                  const wK = NK().subarray(aK + XK, aK + pK);
-                  XK += oK.encodeInto(KK, wK).written, aK = iK(aK, pK, XK, 1) >>> 0
+                if (vw !== sw) {
+                  0 !== vw && (ww = ww.slice(vw)), Kw = xw(Kw, sw, sw = vw + 3 * ww.length, 1) >>> 0;
+                  const dw = pw().subarray(Kw + vw, Kw + sw);
+                  vw += rw.encodeInto(ww, dw).written, Kw = xw(Kw, sw, vw, 1) >>> 0
                 }
-                return yK = XK, aK
-              }(pK, xK.eDRe, xK.i1nZ),
-              XK = yK;
-            gK().setInt32(KK + 4, XK, !0), gK().setInt32(KK + 0, AK, !0)
+                return Rw = vw, Kw
+              }(sw, Qw.bzfe, Qw.fLAD),
+              vw = Rw;
+            Pw().setInt32(ww + 4, vw, !0), Pw().setInt32(ww + 0, ow, !0)
           },
-          FfiT: function(KK, wK) {
-            throw new Error(IK(KK, wK))
+          Sip8: function(ww, dw) {
+            throw new Error(yw(ww, dw))
           },
-          lW4v: function(KK, wK) {
-            return bK(KK).charCodeAt(wK >>> 0)
+          f47d: function(ww, dw) {
+            return Tw(ww).charCodeAt(dw >>> 0)
           },
-          GV5I: function(KK, wK) {
-            console.error(IK(KK, wK))
+          b7fS: function(ww, dw) {
+            console.error(yw(ww, dw))
           },
-          eVcj: function(KK) {
-            return bK(KK).length
+          SUg7: function(ww) {
+            return Tw(ww).length
           },
-          Jysh: function(KK, wK) {
-            return PK(IK(KK, wK))
+          hnuM: function(ww, dw) {
+            return nw(yw(ww, dw))
           },
-          VnuG: function(KK) {
-            OK(KK)
+          vI0h: function(ww) {
+            jw(ww)
           }
         }
       }
     }
-    Symbol.dispose && (aK.prototype[Symbol.dispose] = aK.prototype.free);
-    const cK = "undefined" === typeof FinalizationRegistry ? {
+    Symbol.dispose && (Kw.prototype[Symbol.dispose] = Kw.prototype.free);
+    const Mw = "undefined" === typeof FinalizationRegistry ? {
       register: () => {},
       unregister: () => {}
-    } : new FinalizationRegistry((KK => xK.F5L5(KK, 1)));
+    } : new FinalizationRegistry((ww => Qw.OB6M(ww, 1)));
 
-    function PK(KK) {
-      DK === CK.length && CK.push(CK.length + 1);
-      const wK = DK;
-      return DK = CK[wK], CK[wK] = KK, wK
+    function nw(ww) {
+      iw === Uw.length && Uw.push(Uw.length + 1);
+      const dw = iw;
+      return iw = Uw[dw], Uw[dw] = ww, dw
     }
 
-    function uK(KK, wK) {
-      KK >>>= 0;
-      const iK = gK(),
-        pK = [];
-      for (let aK = KK; aK < KK + 4 * wK; aK += 4) pK.push(OK(iK.getUint32(aK, !0)));
-      return pK
+    function Vw(ww, dw) {
+      ww >>>= 0;
+      const xw = Pw(),
+        sw = [];
+      for (let Kw = ww; Kw < ww + 4 * dw; Kw += 4) sw.push(jw(xw.getUint32(Kw, !0)));
+      return sw
     }
 
-    function YK(KK, wK) {
-      return KK >>>= 0, NK().subarray(KK / 1, KK / 1 + wK)
+    function Iw(ww, dw) {
+      return ww >>>= 0, pw().subarray(ww / 1, ww / 1 + dw)
     }
-    let qK = null;
+    let Nw = null;
 
-    function gK() {
-      return null !== qK && qK.buffer === xK.memory.buffer || (qK = new DataView(xK.memory.buffer)), qK
+    function Pw() {
+      return null !== Nw && Nw.buffer === Qw.memory.buffer || (Nw = new DataView(Qw.memory.buffer)), Nw
     }
 
-    function IK(KK, wK) {
-      return function(KK, wK) {
-        eK += wK, eK >= fK && (dK = new TextDecoder("utf-8", {
+    function yw(ww, dw) {
+      return function(ww, dw) {
+        uw += dw, uw >= qw && (hw = new TextDecoder("utf-8", {
           ignoreBOM: !0,
           fatal: !0
-        }), dK.decode(), eK = wK);
-        return dK.decode(NK().subarray(KK, KK + wK))
-      }(KK >>> 0, wK)
+        }), hw.decode(), uw = dw);
+        return hw.decode(pw().subarray(ww, ww + dw))
+      }(ww >>> 0, dw)
     }
-    let LK = null;
-    let HK = null;
-    let hK = null;
+    let Ew = null;
+    let fw = null;
+    let Jw = null;
 
-    function NK() {
-      return null !== hK && 0 !== hK.byteLength || (hK = new Uint8Array(xK.memory.buffer)), hK
-    }
-
-    function bK(KK) {
-      return CK[KK]
-    }
-    let CK = new Array(1024).fill(void 0);
-    CK.push(void 0, null, !0, !1);
-    let DK = CK.length;
-
-    function JK(KK, wK) {
-      const iK = wK(4 * KK.length, 4) >>> 0;
-      return (null !== HK && 0 !== HK.byteLength || (HK = new Uint32Array(xK.memory.buffer)), HK).set(KK, iK / 4), yK = KK.length, iK
+    function pw() {
+      return null !== Jw && 0 !== Jw.byteLength || (Jw = new Uint8Array(Qw.memory.buffer)), Jw
     }
 
-    function MK(KK, wK) {
-      const iK = wK(4 * KK.length, 4) >>> 0,
-        pK = gK();
-      for (let aK = 0; aK < KK.length; aK++) pK.setUint32(iK + 4 * aK, PK(KK[aK]), !0);
-      return yK = KK.length, iK
+    function Tw(ww) {
+      return Uw[ww]
+    }
+    let Uw = new Array(1024).fill(void 0);
+    Uw.push(void 0, null, !0, !1);
+    let iw = Uw.length;
+
+    function aw(ww, dw) {
+      const xw = dw(4 * ww.length, 4) >>> 0;
+      return (null !== fw && 0 !== fw.byteLength || (fw = new Uint32Array(Qw.memory.buffer)), fw).set(ww, xw / 4), Rw = ww.length, xw
     }
 
-    function OK(KK) {
-      const wK = bK(KK);
-      return function(KK) {
-        KK < 1028 || (CK[KK] = DK, DK = KK)
-      }(KK), wK
+    function Aw(ww, dw) {
+      const xw = dw(4 * ww.length, 4) >>> 0,
+        sw = Pw();
+      for (let Kw = 0; Kw < ww.length; Kw++) sw.setUint32(xw + 4 * Kw, nw(ww[Kw]), !0);
+      return Rw = ww.length, xw
     }
-    let dK = new TextDecoder("utf-8", {
+
+    function jw(ww) {
+      const dw = Tw(ww);
+      return function(ww) {
+        ww < 1028 || (Uw[ww] = iw, iw = ww)
+      }(ww), dw
+    }
+    let hw = new TextDecoder("utf-8", {
       ignoreBOM: !0,
       fatal: !0
     });
-    dK.decode();
-    const fK = 2146435072;
-    let eK = 0;
-    const oK = new TextEncoder;
-    "encodeInto" in oK || (oK.encodeInto = function(KK, wK) {
-      const iK = oK.encode(KK);
-      return wK.set(iK), {
-        read: KK.length,
-        written: iK.length
+    hw.decode();
+    const qw = 2146435072;
+    let uw = 0;
+    const rw = new TextEncoder;
+    "encodeInto" in rw || (rw.encodeInto = function(ww, dw) {
+      const xw = rw.encode(ww);
+      return dw.set(xw), {
+        read: ww.length,
+        written: xw.length
       }
     });
-    let FK, ZK, xK, yK = 0;
+    let lw, kw, Qw, Rw = 0;
 
-    function zK(KK, wK) {
-      return ZK = KK, xK = KK.exports, FK = wK, qK = null, LK = null, HK = null, hK = null, xK.IRD6(), xK
+    function zw(ww, dw) {
+      return kw = ww, Qw = ww.exports, lw = dw, Nw = null, Ew = null, fw = null, Jw = null, Qw.OPBl(), Qw
     }
 
-    function SK(KK) {
-      if (void 0 !== xK) return xK;
-      void 0 !== KK && (Object.getPrototypeOf(KK) === Object.prototype ? ({
-        module: KK
-      } = KK) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
-      const wK = RK();
-      KK instanceof WebAssembly.Module || (KK = new WebAssembly.Module(KK));
-      return zK(new WebAssembly.Instance(KK, wK), KK)
+    function ew(ww) {
+      if (void 0 !== Qw) return Qw;
+      void 0 !== ww && (Object.getPrototypeOf(ww) === Object.prototype ? ({
+        module: ww
+      } = ww) : console.warn("using deprecated parameters for `initSync()`; pass a single object instead"));
+      const dw = tw();
+      ww instanceof WebAssembly.Module || (ww = new WebAssembly.Module(ww));
+      return zw(new WebAssembly.Instance(ww, dw), ww)
     }
-    async function mK(KK) {
-      if (void 0 !== xK) return xK;
-      void 0 !== KK && (Object.getPrototypeOf(KK) === Object.prototype ? ({
-        module_or_path: KK
-      } = KK) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
-      const wK = RK();
-      ("string" === typeof KK || "function" === typeof Request && KK instanceof Request || "function" === typeof URL && KK instanceof URL) && (KK = fetch(KK));
+    async function Gw(ww) {
+      if (void 0 !== Qw) return Qw;
+      void 0 !== ww && (Object.getPrototypeOf(ww) === Object.prototype ? ({
+        module_or_path: ww
+      } = ww) : console.warn("using deprecated parameters for the initialization function; pass a single object instead"));
+      const dw = tw();
+      ("string" === typeof ww || "function" === typeof Request && ww instanceof Request || "function" === typeof URL && ww instanceof URL) && (ww = fetch(ww));
       const {
-        instance: iK,
-        module: pK
-      } = await async function(KK, wK) {
-        if ("function" === typeof Response && KK instanceof Response) {
-          if (!KK.ok) throw new Error(`failed to fetch Wasm: ${KK.status} ${KK.statusText} fetching '${KK.url}'`);
+        instance: xw,
+        module: sw
+      } = await async function(ww, dw) {
+        if ("function" === typeof Response && ww instanceof Response) {
+          if (!ww.ok) throw new Error(`failed to fetch Wasm: ${ww.status} ${ww.statusText} fetching '${ww.url}'`);
           if ("function" === typeof WebAssembly.instantiateStreaming) try {
-            return await WebAssembly.instantiateStreaming(KK, wK)
-          } catch (iK) {
-            if (! function(KK) {
-                switch (KK) {
+            return await WebAssembly.instantiateStreaming(ww, dw)
+          } catch (xw) {
+            if (! function(ww) {
+                switch (ww) {
                   case "basic":
                   case "cors":
                   case "default":
                     return !0
                 }
                 return !1
-              }(KK.type) || "application/wasm" === KK.headers.get("Content-Type")) throw iK;
-            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", iK)
+              }(ww.type) || "application/wasm" === ww.headers.get("Content-Type")) throw xw;
+            console.warn("`WebAssembly.instantiateStreaming` failed because your server does not serve Wasm with `application/wasm` MIME type. Falling back to `WebAssembly.instantiate` which is slower. Original error:\n", xw)
           }
-          const pK = await KK.arrayBuffer();
-          return await WebAssembly.instantiate(pK, wK)
+          const sw = await ww.arrayBuffer();
+          return await WebAssembly.instantiate(sw, dw)
         } {
-          const iK = await WebAssembly.instantiate(KK, wK);
-          return iK instanceof WebAssembly.Instance ? {
-            instance: iK,
-            module: KK
-          } : iK
+          const xw = await WebAssembly.instantiate(ww, dw);
+          return xw instanceof WebAssembly.Instance ? {
+            instance: xw,
+            module: ww
+          } : xw
         }
-      }(await KK, wK);
-      return zK(iK, pK)
+      }(await ww, dw);
+      return zw(xw, sw)
     }
-    var TK = iK(4155),
-      GK = iK(11210);
-    class EK extends Error {
+    var Fw = xw(4181),
+      Zw = xw(10990);
+    class Xw extends Error {
       stage;
-      constructor(KK, wK) {
-        super((0, TK.B)(KK, wK), {
-          cause: wK
-        }), this.name = "BloxdShaderPackWasmLoadError", this.stage = KK
+      constructor(ww, dw) {
+        super((0, Fw.x)(ww, dw), {
+          cause: dw
+        }), this.name = "BloxdShaderPackWasmLoadError", this.stage = ww
       }
     }
-    let kK = null,
-      lK = null;
+    let Bw = null,
+      Lw = null;
 
-    function nK() {
-      return kK ? Promise.resolve(kK) : (lK || (lK = async function() {
-        let KK;
+    function gw() {
+      return Bw ? Promise.resolve(Bw) : (Lw || (Lw = async function() {
+        let ww;
         try {
-          KK = await (0, TK.C)(new iK.U(iK(11214)), (0, GK.c)("bloxd_wasm_shader_pack", "optional"))
-        } catch (wK) {
-          throw new EK((0, TK.J)(wK), wK)
+          ww = await (0, Fw.B)(new xw.U(xw(10995)), (0, Zw.b)("bloxd_wasm_shader_pack", "optional"))
+        } catch (dw) {
+          throw new Xw((0, Fw.F)(dw), dw)
         }
         try {
-          await mK({
-            module_or_path: KK
+          await Gw({
+            module_or_path: ww
           })
-        } catch (wK) {
-          throw new EK("instantiate", wK)
+        } catch (dw) {
+          throw new Xw("instantiate", dw)
         }
-        return kK = pK, kK
-      }(), lK.then(void 0, (() => {
-        lK = null
-      }))), lK)
+        return Bw = sw, Bw
+      }(), Lw.then(void 0, (() => {
+        Lw = null
+      }))), Lw)
     }
-    var BK = iK(11221);
+    var wd = xw(11002);
 
-    function Kw(KK) {
-      let [wK, iK, pK, aK] = KK;
-      const AK = {
-        file: wK,
-        line: iK,
-        message: pK
+    function dd(ww) {
+      let [dw, xw, sw, Kw] = ww;
+      const ow = {
+        file: dw,
+        line: xw,
+        message: sw
       };
-      return aK && (AK.variants = aK.map(BK.l)), AK
+      return Kw && (ow.variants = Kw.map(wd.l)), ow
     }
 
-    function ww(KK) {
-      return JSON.parse(KK).map(Kw)
+    function xd(ww) {
+      return JSON.parse(ww).map(dd)
     }
 
-    function iw(KK, wK) {
-      if (!Number.isInteger(KK) || KK < 0 || KK > 4294967295) throw new Error(`${wK} ${KK} is not a whole number from 0 to 4294967295`);
-      return KK
+    function sd(ww, dw) {
+      if (!Number.isInteger(ww) || ww < 0 || ww > 4294967295) throw new Error(`${dw} ${ww} is not a whole number from 0 to 4294967295`);
+      return ww
     }
 
-    function pw(KK) {
-      return [KK.named.map((KK => KK.name)), Uint32Array.from(KK.named, (KK => iw(KK.id, "Texture ID")))]
+    function Kd(ww) {
+      return [ww.named.map((ww => ww.name)), Uint32Array.from(ww.named, (ww => sd(ww.id, "Texture ID")))]
     }
-    const aw = new WeakMap;
-    const Aw = new WeakMap,
-      Xw = new WeakSet;
+    const od = new WeakMap;
+    const vd = new WeakMap,
+      Od = new WeakSet;
 
-    function Vw(KK, wK) {
-      if (Xw.has(KK)) throw new Error("The shader pack compiler crashed earlier on this page, so it can't run again until a reload");
+    function Wd(ww, dw) {
+      if (Od.has(ww)) throw new Error("The shader pack compiler crashed earlier on this page, so it can't run again until a reload");
       try {
-        return wK()
-      } catch (iK) {
-        throw iK instanceof WebAssembly.RuntimeError && Xw.add(KK), iK
+        return dw()
+      } catch (xw) {
+        throw xw instanceof WebAssembly.RuntimeError && Od.add(ww), xw
       }
     }
 
-    function rw(KK) {
-      let wK = Aw.get(KK);
-      if (!wK) {
-        let iK, pK;
-        wK = {
-          Tm: (wK, iK) => Vw(KK, (() => function(KK, wK, iK) {
-            const pK = KK.Tm(wK.map((KK => KK.path)), wK.map((KK => KK.source)), ...pw(iK), iK.aliases.map((KK => KK.name)), iK.aliases.map((KK => KK.texture)), iK.aliases.map((KK => KK.kind)));
-            let aK = !1;
+    function Sd(ww) {
+      let dw = vd.get(ww);
+      if (!dw) {
+        let xw, sw;
+        dw = {
+          mG: (dw, xw) => Wd(ww, (() => function(ww, dw, xw) {
+            const sw = ww.mG(dw.map((ww => ww.path)), dw.map((ww => ww.source)), ...Kd(xw), xw.aliases.map((ww => ww.name)), xw.aliases.map((ww => ww.texture)), xw.aliases.map((ww => ww.kind)));
+            let Kw = !1;
             try {
-              const KK = pK.validationModuleCodes,
-                wK = Array.from(pK.validationModuleKeys, ((wK, iK) => ({
-                  key: (0, BK.l)(wK),
-                  code: KK[iK]
+              const ww = sw.validationModuleCodes,
+                dw = Array.from(sw.validationModuleKeys, ((dw, xw) => ({
+                  key: (0, wd.l)(dw),
+                  code: ww[xw]
                 }))),
-                iK = {
-                  errors: ww(pK.GwK),
-                  offInStrict: ww(pK.EwK),
-                  warnings: ww(pK.kwK),
-                  variants: (0, BK.e)(pK),
-                  validationModules: wK,
-                  features: pK.features
+                xw = {
+                  errors: xd(sw.oxw),
+                  offInStrict: xd(sw.Oxw),
+                  warnings: xd(sw.Wxw),
+                  variants: (0, wd.f)(sw),
+                  validationModules: dw,
+                  features: sw.features
                 };
-              return wK.forEach(((KK, wK) => {
-                aw.set(KK, {
-                  pack: pK,
-                  index: wK
+              return dw.forEach(((ww, dw) => {
+                od.set(ww, {
+                  pack: sw,
+                  index: dw
                 })
-              })), aK = wK.length > 0, iK
+              })), Kw = dw.length > 0, xw
             } finally {
-              aK || pK.free()
+              Kw || sw.free()
             }
-          }(KK, wK, iK))),
-          mapValidationMessage: (wK, iK) => {
-            const pK = aw.get(wK);
-            if (!pK) throw new Error("mapValidationMessage takes a validation module this compiler made");
-            return Kw(JSON.parse(Vw(KK, (() => pK.pack.mapValidationMessage(pK.index, iK.lineNum, iK.linePos, iK.message, iK.type)))))
+          }(ww, dw, xw))),
+          mapValidationMessage: (dw, xw) => {
+            const sw = od.get(dw);
+            if (!sw) throw new Error("mapValidationMessage takes a validation module this compiler made");
+            return dd(JSON.parse(Wd(ww, (() => sw.pack.mapValidationMessage(sw.index, xw.lineNum, xw.linePos, xw.message, xw.type)))))
           },
-          XT: wK => Vw(KK, (() => function(KK, wK) {
-            const iK = new Int32Array(wK.length),
-              pK = [];
-            return wK.forEach(((KK, wK) => {
-              iK[wK] = KK.variants ? KK.variants.length : -1;
-              for (const iK of KK.variants ?? []) pK.push((0, BK.h)(iK))
-            })), ww(KK.XT(wK.map((KK => KK.file)), Uint32Array.from(wK, (KK => iw(KK.line, "Diagnostic line"))), wK.map((KK => KK.message)), iK, Uint8Array.from(pK)))
-          }(KK, wK))),
-          rM: wK => Vw(KK, (() => KK.rM(...pw(wK)))),
+          YG: dw => Wd(ww, (() => function(ww, dw) {
+            const xw = new Int32Array(dw.length),
+              sw = [];
+            return dw.forEach(((ww, dw) => {
+              xw[dw] = ww.variants ? ww.variants.length : -1;
+              for (const xw of ww.variants ?? []) sw.push((0, wd.j)(xw))
+            })), xd(ww.YG(dw.map((ww => ww.file)), Uint32Array.from(dw, (ww => sd(ww.line, "Diagnostic line"))), dw.map((ww => ww.message)), xw, Uint8Array.from(sw)))
+          }(ww, dw))),
+          Mq: dw => Wd(ww, (() => ww.Mq(...Kd(dw)))),
           get SHADER_PACK_HEADER_VERSION() {
-            return iK ??= Vw(KK, (() => KK.mwK())), iK
+            return xw ??= Wd(ww, (() => ww.sxw())), xw
           },
           get DEFAULT_SHADER_PACK_FILES() {
-            return pK ??= Vw(KK, (() => {
-              const wK = KK.ywK();
-              return KK.xwK().map(((KK, iK) => ({
-                path: KK,
-                source: wK[iK]
+            return sw ??= Wd(ww, (() => {
+              const dw = ww.wxw();
+              return ww.gdw().map(((ww, xw) => ({
+                path: ww,
+                source: dw[xw]
               })))
-            })), pK
+            })), sw
           },
-          TwK: wK => Vw(KK, (() => KK.TwK(wK))),
-          resolveHeader: wK => Vw(KK, (() => KK.SwK((0, BK.h)(wK)))),
-          zwK: () => Vw(KK, (() => KK.zwK()))
-        }, Aw.set(KK, wK)
+          Kxw: dw => Wd(ww, (() => ww.Kxw(dw))),
+          resolveHeader: dw => Wd(ww, (() => ww.xxw((0, wd.j)(dw)))),
+          dxw: () => Wd(ww, (() => ww.dxw()))
+        }, vd.set(ww, dw)
       }
-      return wK
+      return dw
     }
-    var Qw = iK(6865),
-      Ww = iK(956),
-      Uw = iK(11216);
-    const vw = "bloxdShaderPackWasmFailureReported";
-    let sw = null;
+    var Cd = xw(6805),
+      Hd = xw(1049),
+      bd = xw(11e3);
+    const md = "bloxdShaderPackWasmFailureReported";
+    let Dd = null;
 
-    function jw() {
-      return sw ??= async function() {
-        if ("undefined" === typeof WebAssembly) return tw("unsupported", "This browser has no WebAssembly"), null;
-        const KK = (0, Uw.d)().then((() => !0), (KK => (console.error("Could not load the shader pack textures, so shader packs can't run", KK), !1)));
+    function Yd() {
+      return Dd ??= async function() {
+        if ("undefined" === typeof WebAssembly) return td("unsupported", "This browser has no WebAssembly"), null;
+        const ww = (0, bd.d)().then((() => !0), (ww => (console.error("Could not load the shader pack textures, so shader packs can't run", ww), !1)));
         try {
-          await (0, Ww.l)();
-          const wK = await async function() {
-            let KK = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : nK;
-            return rw(await KK())
+          await (0, Hd.j)();
+          const dw = await async function() {
+            let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : gw;
+            return Sd(await ww())
           }();
-          return await KK ? wK : null
-        } catch (wK) {
-          const KK = wK instanceof Error ? wK.message : String(wK);
-          return tw(Qw.c[wK instanceof EK ? wK.stage : "instantiate"], KK), null
+          return await ww ? dw : null
+        } catch (dw) {
+          const ww = dw instanceof Error ? dw.message : String(dw);
+          return td(Cd.c[dw instanceof Xw ? dw.stage : "instantiate"], ww), null
         }
-      }(), sw
+      }(), Dd
     }
 
-    function tw(KK, wK) {
-      (0, Qw.j)(vw, `Shader pack wasm ${KK}, so shader packs can't run: ${wK}`, wK, `shader_pack_${KK}`)
+    function td(ww, dw) {
+      (0, Cd.i)(md, `Shader pack wasm ${ww}, so shader packs can't run: ${dw}`, dw, `shader_pack_${ww}`)
     }
   },
-  11214: (KK, wK, iK) => {
-    KK.exports = iK.p + "static/media/bloxd_wasm_shader_pack_bg.82c79e6e91addb67fd4c.wasm"
+  10995: (ww, dw, xw) => {
+    ww.exports = xw.p + "static/media/bloxd_wasm_shader_pack_bg.5c376d341dd7db9ee37a.wasm"
   },
-  11210: (KK, wK, iK) => {
-    iK.d(wK, {
-      c: () => XK
+  10990: (ww, dw, xw) => {
+    xw.d(dw, {
+      b: () => vw
     });
-    var pK = iK(4155);
-    const aK = {
-      bloxd_wasm: () => "48547b4c7ed06c2a1af730c90052c6ad8f9fe12ae9c4b0c857ea7f4ae5cb0b71",
-      bloxd_wasm_client: () => "990ce23fc3e3fa49e3c67b8f8c83fd5e64f89986f8b29c18527ba8489375776d",
-      bloxd_wasm_workers: () => "463ae99ac4fb34d8420c69f4ee289cd562e50ebca3aee3ba72ecc03f0be6902f",
-      bloxd_wasm_models: () => "ca92dd2172ff81c1a146cd20fc9ade59f8da38dd4796f569fa077620dceceaf4",
-      bloxd_wasm_webgpu: () => "48dcee633dd5c94871aabd6dd56c327668a84a999859fd7b3126f4079dd1366f",
-      bloxd_wasm_webgl: () => "b165b4d2f2d03c287bcdb29417d61f7cca901be8657ba7f2f2c995fb0f27dc66",
-      bloxd_wasm_webgl1: () => "a2cabf975acedfd1edc4df72908465bf73f17a9e77314e1c77f549ae508f3366",
-      bloxd_wasm_replay: () => "511e9367cdc2b77bf3ce9f606aeddba10f23718ed4df7984b257c4a56bc7dc7f",
-      bloxd_wasm_recorder: () => "1791edd68c77e8e502b5a6df12f3b3950bde66fbc5f5f3437786602b95f3f35d",
-      bloxd_wasm_anim: () => "d9bed1555249882ca9d0880af9def9f2987f3779a9f56af2301c4c3df0958eff",
-      bloxd_wasm_textures: () => "23986a3f318f15eac302306fdd03241361d4d6cb6f1adf5b5683817dd1dca461",
-      bloxd_wasm_shader_pack: () => "9e28d41a9b1544d637a9a5fc5a911acb5db1875c89a29aaff6ce0bda6348c5be"
+    var sw = xw(4181);
+    const Kw = {
+      bloxd_wasm: () => "e3a89bc6e16df388499889a90069dc484d1c28722ef4f50e5654496322ecb535",
+      bloxd_wasm_client: () => "ef91c4d3fbc573ef43a286a1653f6f6788250e2cc87dc24b9c42eefa91cad880",
+      bloxd_wasm_workers: () => "0eddc6b1b4bcded0372b5756a5e704d5c22ed322e121ae7a9b1fab2536d8cfaf",
+      bloxd_wasm_models: () => "429855f630664589f47966d19bef63f9a3bae0c50d22494cc50a270a3e5074d1",
+      bloxd_wasm_webgpu: () => "e8bb6a8efe7a4a5a6d15f73e4012fe2d2965c3956440a18c6cc4bfced0303a9d",
+      bloxd_wasm_webgl: () => "fc9d8b4c39337b6f3d66fa7cdab40e1362bfb48fbcd9d6ca6486d25f6a475f6a",
+      bloxd_wasm_webgl1: () => "c9f418f4a2a04ea1109140dc389120d812144bcb3d757065c978d4a28006bedf",
+      bloxd_wasm_replay: () => "153c6f3bb0455507701dab703abdc57d2b6f319fc0b5d19aa6c142c424fc2a90",
+      bloxd_wasm_recorder: () => "c598d255aae0e6a438d3017ef7dab0ea25340249628c24d4cfd53096af4eacf3",
+      bloxd_wasm_anim: () => "cc2e1832287c3b7256daf03442f99a8c73d5006ccd7f12449240474047b1b178",
+      bloxd_wasm_textures: () => "424a8dce4eea5c72ce561490df585d0f094eb45a8011d18d3519586a3e05fe9e",
+      bloxd_wasm_shader_pack: () => "2f976eae6b7185ecd186b7c3ad9cf8072a1a39c97cdab625007a2cbb29282d4f"
     };
-    var AK = iK(8333);
+    var ow = xw(8244);
 
-    function XK(KK, wK) {
-      const iK = Object.prototype.hasOwnProperty.call(aK, KK) ? aK[KK]() : void 0;
-      if (void 0 !== iK) return {
-        sha256: iK,
+    function vw(ww, dw) {
+      const xw = Object.prototype.hasOwnProperty.call(Kw, ww) ? Kw[ww]() : void 0;
+      if (void 0 !== xw) return {
+        sha256: xw,
         onMismatch: () => {
-          (0, AK.l)(KK, wK)
+          (0, ow.g)(ww, dw)
         },
         onReloaded: () => {
-          (0, AK.l)(KK, "reload")
+          (0, ow.g)(ww, "reload")
         }
       };
-      throw new pK.g(`${KK} has no release digest, so this build refuses it`)
+      throw new sw.j(`${ww} has no release digest, so this build refuses it`)
     }
   },
-  11221: (KK, wK, iK) => {
-    iK.d(wK, {
-      c: () => bK,
-      e: () => CK,
-      h: () => HK,
-      l: () => LK
+  11002: (ww, dw, xw) => {
+    xw.d(dw, {
+      b: () => Tw,
+      f: () => Uw,
+      j: () => fw,
+      l: () => Ew
     });
-    var pK = iK(6489);
-    const aK = 8,
-      AK = 3,
-      XK = 1,
-      VK = 2,
-      rK = 4,
-      QK = 8,
-      WK = 16,
-      UK = 32,
-      vK = 64,
-      sK = 128,
-      jK = 256,
-      tK = 512,
-      RK = 1024,
-      cK = 2048,
-      PK = 4096,
-      uK = 16384,
-      YK = 32768,
-      qK = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", pK.i, pK.e];
+    var sw = xw(6436);
+    const Kw = 8,
+      ow = 3,
+      vw = 1,
+      Ow = 2,
+      Ww = 4,
+      Sw = 8,
+      Cw = 16,
+      Hw = 32,
+      bw = 64,
+      mw = 128,
+      Dw = 256,
+      Yw = 512,
+      tw = 1024,
+      Mw = 2048,
+      nw = 4096,
+      Vw = 16384,
+      Iw = 32768,
+      Nw = ["", "bloxdTerrainVertex", "bloxdTerrainSurface", "bloxdTerrainLight", "bloxdLiquidVertex", "bloxdLiquidSurface", "bloxdLiquidLight", "bloxdModelVertex", "bloxdModelSurface", "bloxdModelLight", "bloxdDefaultSurface", "bloxdDefaultLight", sw.k, sw.i];
 
-    function gK(KK) {
-      if (!KK) return 0;
-      const wK = qK.indexOf(KK);
-      if (wK <= 0) throw new Error(`"${KK}" is not a shader pack hook function`);
-      return wK
+    function Pw(ww) {
+      if (!ww) return 0;
+      const dw = Nw.indexOf(ww);
+      if (dw <= 0) throw new Error(`"${ww}" is not a shader pack hook function`);
+      return dw
     }
 
-    function IK(KK) {
-      if (0 === KK) return null;
-      const wK = qK[KK];
-      if (void 0 === wK) throw new Error(`${KK} is not a shader pack hook function id`);
-      return wK
+    function yw(ww) {
+      if (0 === ww) return null;
+      const dw = Nw[ww];
+      if (void 0 === dw) throw new Error(`${ww} is not a shader pack hook function id`);
+      return dw
     }
 
-    function LK(KK) {
-      const wK = pK.b.length;
+    function Ew(ww) {
+      const dw = sw.d.length;
       return {
-        strict: KK >= wK,
-        program: pK.b[KK % wK]
+        strict: ww >= dw,
+        program: sw.d[ww % dw]
       }
     }
 
-    function HK(KK) {
-      return Number(KK.strict) * pK.b.length + pK.b.indexOf(KK.program)
+    function fw(ww) {
+      return Number(ww.strict) * sw.d.length + sw.d.indexOf(ww.program)
     }
 
-    function hK(KK) {
-      return "" === KK ? [] : KK.split(" ")
+    function Jw(ww) {
+      return "" === ww ? [] : ww.split(" ")
     }
 
-    function NK(KK) {
-      if (null === KK) return 0;
-      if (KK === pK.i) return jK;
-      if (KK === pK.e) return tK;
-      throw new Error(`"${KK}" is not what bloxdSky calls`)
+    function pw(ww) {
+      if (null === ww) return 0;
+      if (ww === sw.k) return Dw;
+      if (ww === sw.i) return Yw;
+      throw new Error(`"${ww}" is not what bloxdSky calls`)
     }
 
-    function bK(KK) {
-      const wK = {
-        variantFlags: new Uint16Array(aK),
-        hooks: new Uint8Array(aK * AK),
-        moduleCodes: Array(aK).fill(""),
-        reads: Array(2 * aK).fill("")
+    function Tw(ww) {
+      const dw = {
+        variantFlags: new Uint16Array(Kw),
+        hooks: new Uint8Array(Kw * ow),
+        moduleCodes: Array(Kw).fill(""),
+        reads: Array(2 * Kw).fill("")
       };
-      for (const iK of KK) {
-        const KK = HK(iK.key),
-          pK = (KK, wK) => null === iK.hooks.surface || iK.reads.fragment.includes(KK) ? 0 : wK;
-        wK.variantFlags[KK] = (iK.sceneDepth ? XK : 0) | (iK.movesVertices ? VK : 0) | (iK.sunShadow ? rK : 0) | (iK.airShadow ? QK : 0) | (iK.discards ? WK : 0) | pK("localPosition", UK) | pK("enchantSpeed", vK) | pK("enchantTier", sK) | NK(iK.sky) | (iK.noise ? RK : 0) | (iK.stars ? cK : 0) | (iK.fogsLast ? PK : 0) | (iK.texel ? uK : 0) | (iK.skyCells ? YK : 0), wK.hooks[KK * AK] = gK(iK.hooks.vertex), wK.hooks[KK * AK + 1] = gK(iK.hooks.surface), wK.hooks[KK * AK + 2] = gK(iK.hooks.light), wK.moduleCodes[KK] = iK.moduleCode, wK.reads[2 * KK] = iK.reads.vertex.join(" "), wK.reads[2 * KK + 1] = iK.reads.fragment.join(" ")
+      for (const xw of ww) {
+        const ww = fw(xw.key),
+          sw = (ww, dw) => null === xw.hooks.surface || xw.reads.fragment.includes(ww) ? 0 : dw;
+        dw.variantFlags[ww] = (xw.sceneDepth ? vw : 0) | (xw.movesVertices ? Ow : 0) | (xw.sunShadow ? Ww : 0) | (xw.airShadow ? Sw : 0) | (xw.discards ? Cw : 0) | sw("localPosition", Hw) | sw("enchantSpeed", bw) | sw("enchantTier", mw) | pw(xw.sky) | (xw.noise ? tw : 0) | (xw.stars ? Mw : 0) | (xw.fogsLast ? nw : 0) | (xw.texel ? Vw : 0) | (xw.skyCells ? Iw : 0), dw.hooks[ww * ow] = Pw(xw.hooks.vertex), dw.hooks[ww * ow + 1] = Pw(xw.hooks.surface), dw.hooks[ww * ow + 2] = Pw(xw.hooks.light), dw.moduleCodes[ww] = xw.moduleCode, dw.reads[2 * ww] = xw.reads.vertex.join(" "), dw.reads[2 * ww + 1] = xw.reads.fragment.join(" ")
       }
-      if (KK.some((KK => void 0 !== KK.retryModuleCode))) {
-        const iK = Array(aK).fill("");
-        for (const wK of KK) iK[HK(wK.key)] = wK.retryModuleCode ?? "";
-        wK.moduleCodes.push(...iK)
+      if (ww.some((ww => void 0 !== ww.retryModuleCode))) {
+        const xw = Array(Kw).fill("");
+        for (const dw of ww) xw[fw(dw.key)] = dw.retryModuleCode ?? "";
+        dw.moduleCodes.push(...xw)
       }
-      return wK
+      return dw
     }
 
-    function CK(KK) {
+    function Uw(ww) {
       const {
-        hooks: wK,
-        moduleCodes: iK,
-        reads: UK
-      } = KK;
-      return Array.from(KK.variantFlags, ((KK, vK) => {
-        const sK = vK * AK,
-          qK = iK[aK + vK];
+        hooks: dw,
+        moduleCodes: xw,
+        reads: Hw
+      } = ww;
+      return Array.from(ww.variantFlags, ((ww, bw) => {
+        const mw = bw * ow,
+          Nw = xw[Kw + bw];
         return {
-          key: LK(vK),
+          key: Ew(bw),
           hooks: {
-            vertex: IK(wK[sK]),
-            surface: IK(wK[sK + 1]),
-            light: IK(wK[sK + 2])
+            vertex: yw(dw[mw]),
+            surface: yw(dw[mw + 1]),
+            light: yw(dw[mw + 2])
           },
-          moduleCode: iK[vK],
-          sceneDepth: 0 !== (KK & XK),
-          sunShadow: 0 !== (KK & rK),
-          airShadow: 0 !== (KK & QK),
-          movesVertices: 0 !== (KK & VK),
-          discards: 0 !== (KK & WK),
-          sky: 0 !== (KK & jK) ? pK.i : 0 !== (KK & tK) ? pK.e : null,
-          noise: 0 !== (KK & RK),
-          stars: 0 !== (KK & cK),
-          fogsLast: 0 !== (KK & PK),
-          texel: 0 !== (KK & uK),
-          skyCells: 0 !== (KK & YK),
-          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(iK[vK]),
+          moduleCode: xw[bw],
+          sceneDepth: 0 !== (ww & vw),
+          sunShadow: 0 !== (ww & Ww),
+          airShadow: 0 !== (ww & Sw),
+          movesVertices: 0 !== (ww & Ow),
+          discards: 0 !== (ww & Cw),
+          sky: 0 !== (ww & Dw) ? sw.k : 0 !== (ww & Yw) ? sw.i : null,
+          noise: 0 !== (ww & tw),
+          stars: 0 !== (ww & Mw),
+          fogsLast: 0 !== (ww & nw),
+          texel: 0 !== (ww & Vw),
+          skyCells: 0 !== (ww & Iw),
+          skyCellReach: /fn bloxdCloudSignedDistance(Ahead)?\(/.test(xw[bw]),
           reads: {
-            vertex: hK(UK[2 * vK]),
-            fragment: hK(UK[2 * vK + 1])
+            vertex: Jw(Hw[2 * bw]),
+            fragment: Jw(Hw[2 * bw + 1])
           },
-          ...qK ? {
-            retryModuleCode: qK
+          ...Nw ? {
+            retryModuleCode: Nw
           } : {}
         }
       }))
@@ -770,4 +770,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

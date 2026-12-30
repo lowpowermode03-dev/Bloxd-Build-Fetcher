@@ -1,747 +1,747 @@
 export const id = 191;
 export const ids = [191];
 export const modules = {
-  11029: (KK, wK, iK) => {
-    iK.d(wK, {
-      c: () => aK
+  10829: (ww, dw, xw) => {
+    xw.d(dw, {
+      e: () => Kw
     });
-    var pK = iK(11036);
+    var sw = xw(10837);
 
-    function aK() {
-      return (0, pK.e)("Leave current game and play recording?")
+    function Kw() {
+      return (0, sw.e)("Leave current game and play recording?")
     }
   },
-  11020: (KK, wK, iK) => {
-    iK.d(wK, {
-      C: () => tK,
-      G: () => sK,
-      I: () => rK,
-      J: () => RK,
-      K: () => UK,
-      M: () => VK,
-      e: () => aK,
-      h: () => pK,
-      l: () => AK,
-      m: () => XK,
-      p: () => QK,
-      t: () => WK,
-      v: () => vK,
-      z: () => jK
+  10827: (ww, dw, xw) => {
+    xw.d(dw, {
+      C: () => mw,
+      E: () => Ww,
+      I: () => tw,
+      L: () => Hw,
+      N: () => Ow,
+      c: () => Kw,
+      f: () => sw,
+      i: () => ow,
+      k: () => vw,
+      l: () => Sw,
+      p: () => Cw,
+      t: () => bw,
+      x: () => Dw,
+      z: () => Yw
     });
-    const pK = [1, 2, 4, 8, 16, 32, 64],
-      aK = 5;
+    const sw = [1, 2, 4, 8, 16, 32, 64],
+      Kw = 5;
 
-    function AK(KK, wK) {
-      return Math.max(0, Math.min(KK, wK))
+    function ow(ww, dw) {
+      return Math.max(0, Math.min(ww, dw))
     }
 
-    function XK(KK) {
-      const wK = KK.maxTick + 1,
-        iK = Math.max(1, Math.ceil(wK / KK.zoomLevel)),
-        pK = Math.floor(iK / 2);
-      let aK = KK.centerTick - pK;
-      aK = Math.max(0, Math.min(aK, KK.maxTick - iK + 1));
+    function vw(ww) {
+      const dw = ww.maxTick + 1,
+        xw = Math.max(1, Math.ceil(dw / ww.zoomLevel)),
+        sw = Math.floor(xw / 2);
+      let Kw = ww.centerTick - sw;
+      Kw = Math.max(0, Math.min(Kw, ww.maxTick - xw + 1));
       return {
-        viewStart: aK,
-        viewEnd: Math.min(KK.maxTick, aK + iK - 1)
+        viewStart: Kw,
+        viewEnd: Math.min(ww.maxTick, Kw + xw - 1)
       }
     }
 
-    function VK(KK, wK, iK) {
-      return iK <= wK ? 0 : (KK - wK) / (iK - wK) * 100
+    function Ow(ww, dw, xw) {
+      return xw <= dw ? 0 : (ww - dw) / (xw - dw) * 100
     }
 
-    function rK(KK, wK, iK) {
-      const pK = iK - wK;
-      return Math.round(wK + KK / 100 * pK)
+    function Ww(ww, dw, xw) {
+      const sw = xw - dw;
+      return Math.round(dw + ww / 100 * sw)
     }
 
-    function QK(KK, wK) {
-      const iK = Math.floor(KK / wK / 60),
-        pK = Math.floor(KK / wK % 60),
-        aK = KK % wK;
-      return `${iK.toString().padStart(2,"0")}:${pK.toString().padStart(2,"0")}:${aK.toString().padStart(2,"0")}`
+    function Sw(ww, dw) {
+      const xw = Math.floor(ww / dw / 60),
+        sw = Math.floor(ww / dw % 60),
+        Kw = ww % dw;
+      return `${xw.toString().padStart(2,"0")}:${sw.toString().padStart(2,"0")}:${Kw.toString().padStart(2,"0")}`
     }
 
-    function WK(KK) {
-      return Number.isInteger(KK) || pK.includes(KK) ? `${Math.round(KK)}\xd7` : `${KK.toFixed(1)}\xd7`
+    function Cw(ww) {
+      return Number.isInteger(ww) || sw.includes(ww) ? `${Math.round(ww)}\xd7` : `${ww.toFixed(1)}\xd7`
     }
 
-    function UK(KK, wK) {
-      const iK = pK.indexOf(KK);
-      if (-1 !== iK) return "in" === wK ? pK[Math.min(iK + 1, pK.length - 1)] : pK[Math.max(iK - 1, 0)];
-      if ("in" === wK) {
-        for (const wK of pK)
-          if (wK >= KK) return wK;
-        return KK
+    function Hw(ww, dw) {
+      const xw = sw.indexOf(ww);
+      if (-1 !== xw) return "in" === dw ? sw[Math.min(xw + 1, sw.length - 1)] : sw[Math.max(xw - 1, 0)];
+      if ("in" === dw) {
+        for (const dw of sw)
+          if (dw >= ww) return dw;
+        return ww
       }
-      for (let aK = pK.length - 1; aK >= 0; aK--)
-        if (pK[aK] <= KK) return pK[aK];
-      return pK[0]
+      for (let Kw = sw.length - 1; Kw >= 0; Kw--)
+        if (sw[Kw] <= ww) return sw[Kw];
+      return sw[0]
     }
 
-    function vK(KK, wK) {
-      const iK = wK.getBoundingClientRect();
-      if (iK.width <= 0) return 0;
-      const pK = (KK - iK.left) / iK.width * 100;
-      return Math.max(0, Math.min(100, pK))
+    function bw(ww, dw) {
+      const xw = dw.getBoundingClientRect();
+      if (xw.width <= 0) return 0;
+      const sw = (ww - xw.left) / xw.width * 100;
+      return Math.max(0, Math.min(100, sw))
     }
 
-    function sK(KK, wK) {
-      return wK <= 0 ? 0 : KK / wK * 100
+    function mw(ww, dw) {
+      return dw <= 0 ? 0 : ww / dw * 100
     }
 
-    function jK(KK, wK, iK) {
-      const pK = [];
-      let aK = Math.ceil(KK / iK) * iK;
-      for (; aK <= wK;) pK.push(aK), aK += iK;
-      return pK
+    function Dw(ww, dw, xw) {
+      const sw = [];
+      let Kw = Math.ceil(ww / xw) * xw;
+      for (; Kw <= dw;) sw.push(Kw), Kw += xw;
+      return sw
     }
 
-    function tK(KK, wK) {
-      return null !== KK && null !== wK && KK.inTick === wK.inTick && KK.outTick === wK.outTick
+    function Yw(ww, dw) {
+      return null !== ww && null !== dw && ww.inTick === dw.inTick && ww.outTick === dw.outTick
     }
 
-    function RK(KK, wK, iK, pK) {
-      const aK = null !== iK && (KK < iK.inTick || KK > iK.outTick),
-        AK = tK(iK, pK);
+    function tw(ww, dw, xw, sw) {
+      const Kw = null !== xw && (ww < xw.inTick || ww > xw.outTick),
+        ow = Yw(xw, sw);
       return {
-        wv: Math.max(0, KK - 3 * wK),
-        clearMark: aK && AK,
-        pastMark: aK && !AK
+        rb: Math.max(0, ww - 3 * dw),
+        clearMark: Kw && ow,
+        pastMark: Kw && !ow
       }
     }
   },
-  11007: (KK, wK, iK) => {
-    iK.d(wK, {
-      b: () => jK,
-      c: () => RK,
-      f: () => tK,
-      h: () => cK
+  10806: (ww, dw, xw) => {
+    xw.d(dw, {
+      d: () => Dw,
+      h: () => tw,
+      i: () => Yw,
+      m: () => Mw
     });
-    var pK = iK(59),
-      aK = iK(2742),
-      AK = iK(11011),
-      XK = iK(11017),
-      VK = iK(146);
-    const rK = "Someone";
-    class QK {
-      constructor(KK, wK) {
-        this.found = KK, this.scope = wK, this.me = void 0, this.myTeam = void 0, this.subject = void 0, this.me = KK.me, this.myTeam = null === KK.me ? void 0 : KK.teams.get(KK.me), this.subject = KK.ownRecording || "me" === wK ? KK.me : null
+    var sw = xw(66),
+      Kw = xw(2826),
+      ow = xw(10813),
+      vw = xw(10818),
+      Ow = xw(161);
+    const Ww = "Someone";
+    class Sw {
+      constructor(ww, dw) {
+        this.found = ww, this.scope = dw, this.me = void 0, this.myTeam = void 0, this.subject = void 0, this.me = ww.me, this.myTeam = null === ww.me ? void 0 : ww.teams.get(ww.me), this.subject = ww.ownRecording || "me" === dw ? ww.me : null
       }
-      shows(KK) {
+      shows(ww) {
         const {
-          me: wK,
-          myTeam: iK
-        } = this, pK = "me" === this.scope;
-        switch (KK.kind) {
+          me: dw,
+          myTeam: xw
+        } = this, sw = "me" === this.scope;
+        switch (ww.kind) {
           case "kill":
-            return !pK || KK.killer === wK || KK.victim === wK;
+            return !sw || ww.killer === dw || ww.victim === dw;
           case "death":
-            return !pK || KK.victim === wK;
+            return !sw || ww.victim === dw;
           case "bed":
-            return !pK || KK.breaker === wK || KK.team === iK;
+            return !sw || ww.breaker === dw || ww.team === xw;
           case "feed":
-            return !pK || KK.actor === wK || KK.targetId === wK;
+            return !sw || ww.actor === dw || ww.targetId === dw;
           case "armour":
-            return !pK && !this.found.ownRecording || KK.player === wK;
+            return !sw && !this.found.ownRecording || ww.player === dw;
           case "upgrade":
-            return !pK && !this.found.ownRecording || KK.team === iK
+            return !sw && !this.found.ownRecording || ww.team === xw
         }
       }
-      marker(KK) {
+      marker(ww) {
         const {
-          subject: wK
-        } = this, iK = null === wK ? void 0 : this.myTeam;
-        switch (KK.kind) {
+          subject: dw
+        } = this, xw = null === dw ? void 0 : this.myTeam;
+        switch (ww.kind) {
           case "kill": {
-            const iK = KK.streak > 0 ? ` \xb7 ${KK.streak} kill streak` : "",
-              pK = `${KK.finalKill?"Final kill: ":""}${this.name(KK.killer)} eliminated ${this.name(KK.victim,"you")}${iK}`;
-            if (KK.victim === wK) return {
-              wv: KK.wv,
+            const xw = ww.streak > 0 ? ` \xb7 ${ww.streak} kill streak` : "",
+              sw = `${ww.finalKill?"Final kill: ":""}${this.name(ww.killer)} eliminated ${this.name(ww.victim,"you")}${xw}`;
+            if (ww.victim === dw) return {
+              rb: ww.rb,
               icon: "skull",
               tone: "bad",
-              label: pK
+              label: sw
             };
-            const aK = KK.finalKill ? "star" : KK.streak > 0 ? "fire" : "swords";
+            const Kw = ww.finalKill ? "star" : ww.streak > 0 ? "fire" : "swords";
             return {
-              wv: KK.wv,
-              icon: aK,
-              tone: KK.killer === wK ? "good" : "neutral",
-              label: pK
+              rb: ww.rb,
+              icon: Kw,
+              tone: ww.killer === dw ? "good" : "neutral",
+              label: sw
             }
           }
           case "death":
             return {
-              wv: KK.wv, icon: "skull", tone: KK.victim === wK ? "bad" : "neutral", label: `${this.name(KK.victim)} died`
+              rb: ww.rb, icon: "skull", tone: ww.victim === dw ? "bad" : "neutral", label: `${this.name(ww.victim)} died`
             };
           case "bed": {
-            var pK;
-            const aK = null === KK.breaker ? null !== (pK = KK.breakerName) && void 0 !== pK ? pK : "Something" : this.name(KK.breaker),
-              AK = KK.team === this.myTeam && this.found.ownRecording ? "your bed" : `the ${(0,VK.y)(KK.team)} bed`,
-              XK = KK.team === iK ? "bad" : KK.breaker === wK && null !== wK ? "good" : "neutral";
+            var sw;
+            const Kw = null === ww.breaker ? null !== (sw = ww.breakerName) && void 0 !== sw ? sw : "Something" : this.name(ww.breaker),
+              ow = ww.team === this.myTeam && this.found.ownRecording ? "your bed" : `the ${(0,Ow.B)(ww.team)} bed`,
+              vw = ww.team === xw ? "bad" : ww.breaker === dw && null !== dw ? "good" : "neutral";
             return {
-              wv: KK.wv,
+              rb: ww.rb,
               icon: "hammer",
-              tone: XK,
-              label: `${aK} broke ${AK}`
+              tone: vw,
+              label: `${Kw} broke ${ow}`
             }
           }
           case "feed": {
-            const wK = null === KK.targetId ? KK.targetName : this.name(KK.targetId, "you"),
-              iK = null === wK ? "" : ` \u2192 ${wK}`,
-              pK = "" === KK.withItem ? "" : ` (${KK.withItem})`;
+            const dw = null === ww.targetId ? ww.targetName : this.name(ww.targetId, "you"),
+              xw = null === dw ? "" : ` \u2192 ${dw}`,
+              sw = "" === ww.withItem ? "" : ` (${ww.withItem})`;
             return {
-              wv: KK.wv,
+              rb: ww.rb,
               icon: "flag",
               tone: "neutral",
-              label: `${this.name(KK.actor)}${iK}${pK}`
+              label: `${this.name(ww.actor)}${xw}${sw}`
             }
           }
           case "armour":
             return {
-              wv: KK.wv, icon: "shield", tone: KK.player === wK ? "good" : "neutral", label: `${this.name(KK.player)} got ${KK.material} armour`
+              rb: ww.rb, icon: "shield", tone: ww.player === dw ? "good" : "neutral", label: `${this.name(ww.player)} got ${ww.material} armour`
             };
           case "upgrade": {
-            const wK = KK.team === this.myTeam && this.found.ownRecording ? "Your team" : `${(0,VK.y)(KK.team)} team`;
+            const dw = ww.team === this.myTeam && this.found.ownRecording ? "Your team" : `${(0,Ow.B)(ww.team)} team`;
             return {
-              wv: KK.wv,
+              rb: ww.rb,
               icon: "angles-up",
-              tone: KK.team === iK ? "good" : "neutral",
-              label: `${wK} upgraded armour to ${KK.tier}`
+              tone: ww.team === xw ? "good" : "neutral",
+              label: `${dw} upgraded armour to ${ww.tier}`
             }
           }
         }
       }
-      name(KK) {
-        let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "You";
-        return KK === this.me && this.found.ownRecording ? wK : this.found.names.get(KK) || rK
+      name(ww) {
+        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "You";
+        return ww === this.me && this.found.ownRecording ? dw : this.found.names.get(ww) || Ww
       }
     }
-    var WK = iK(1612);
-    var UK = iK(11020);
-    const vK = new class {
-      constructor(KK, wK, iK) {
-        this.scan = KK, this.replayId = wK, this.playbackMark = iK, this.listeners = new WK.b, this.shown = null, this.opens = 0, this.opening = new Set, this.shownOpen = 0, this.settled = null, this.scanning = new Map, this.crop = null
+    var Cw = xw(1691);
+    var Hw = xw(10827);
+    const bw = new class {
+      constructor(ww, dw, xw) {
+        this.scan = ww, this.replayId = dw, this.playbackMark = xw, this.listeners = new Cw.e, this.shown = null, this.opens = 0, this.opening = new Set, this.shownOpen = 0, this.settled = null, this.scanning = new Map, this.crop = null
       }
-      async open(KK, wK) {
-        var iK, pK;
-        let aK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-        const AK = ++this.opens;
-        this.opening.add(AK), this.crop = null;
-        const XK = this.startScan(KK, AK, aK);
+      async open(ww, dw) {
+        var xw, sw;
+        let Kw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+        const ow = ++this.opens;
+        this.opening.add(ow), this.crop = null;
+        const vw = this.startScan(ww, ow, Kw);
         try {
-          await wK()
-        } catch (WK) {
-          var VK;
-          throw this.opening.delete(AK), null === (VK = this.scanning.get(AK)) || void 0 === VK || VK.abort(), this.showSettled(), WK
+          await dw()
+        } catch (Cw) {
+          var Ow;
+          throw this.opening.delete(ow), null === (Ow = this.scanning.get(ow)) || void 0 === Ow || Ow.abort(), this.showSettled(), Cw
         }
-        this.opening.delete(AK);
-        const rK = this.replayId(),
-          QK = this.playbackMark();
-        null !== rK && AK > (null !== (iK = null === (pK = this.settled) || void 0 === pK ? void 0 : pK.open) && void 0 !== iK ? iK : this.shownOpen) && (this.settled = {
-          open: AK,
-          replayId: rK,
-          scan: XK,
-          openedMark: QK
+        this.opening.delete(ow);
+        const Ww = this.replayId(),
+          Sw = this.playbackMark();
+        null !== Ww && ow > (null !== (xw = null === (sw = this.settled) || void 0 === sw ? void 0 : sw.open) && void 0 !== xw ? xw : this.shownOpen) && (this.settled = {
+          open: ow,
+          replayId: Ww,
+          scan: vw,
+          openedMark: Sw
         }), this.showSettled()
       }
-      noteCrop(KK, wK, iK) {
-        var pK;
-        const aK = (null === (pK = this.shown) || void 0 === pK ? void 0 : pK.replayId) === KK ? this.shown : null;
-        this.crop = aK && {
-          fromId: KK,
-          scan: aK.scan,
-          crops: [...aK.crops, {
-            start: wK,
-            end: iK
+      noteCrop(ww, dw, xw) {
+        var sw;
+        const Kw = (null === (sw = this.shown) || void 0 === sw ? void 0 : sw.replayId) === ww ? this.shown : null;
+        this.crop = Kw && {
+          fromId: ww,
+          scan: Kw.scan,
+          crops: [...Kw.crops, {
+            start: dw,
+            end: xw
           }]
         }, this.noteReplayId(this.replayId())
       }
-      noteReplayId(KK) {
+      noteReplayId(ww) {
         const {
-          crop: wK
+          crop: dw
         } = this;
-        null !== wK && null !== KK && KK !== wK.fromId && (this.crop = null, this.show(KK, wK.scan, wK.crops, null))
+        null !== dw && null !== ww && ww !== dw.fromId && (this.crop = null, this.show(ww, dw.scan, dw.crops, null))
       }
-      momentsFor(KK) {
-        return null !== this.shown && this.shown.replayId === KK ? this.shown.moments : null
+      momentsFor(ww) {
+        return null !== this.shown && this.shown.replayId === ww ? this.shown.moments : null
       }
-      scopeFor(KK) {
-        return null !== this.shown && this.shown.replayId === KK ? this.shown.scan.scope : null
+      scopeFor(ww) {
+        return null !== this.shown && this.shown.replayId === ww ? this.shown.scan.scope : null
       }
-      openedMarkFor(KK) {
-        return null !== this.shown && this.shown.replayId === KK ? this.shown.openedMark : null
+      openedMarkFor(ww) {
+        return null !== this.shown && this.shown.replayId === ww ? this.shown.openedMark : null
       }
-      followedFor(KK) {
-        var wK;
-        if (null === this.shown || this.shown.replayId !== KK) return null;
+      followedFor(ww) {
+        var dw;
+        if (null === this.shown || this.shown.replayId !== ww) return null;
         const {
-          crops: iK,
-          scan: pK
+          crops: xw,
+          scan: sw
         } = this.shown;
-        return 0 === iK.length || !0 === (null === (wK = pK.followed) || void 0 === wK ? void 0 : wK.whole) ? pK.followed : null
+        return 0 === xw.length || !0 === (null === (dw = sw.followed) || void 0 === dw ? void 0 : dw.whole) ? sw.followed : null
       }
-      chooseScope(KK, wK) {
-        var iK;
-        (null === (iK = this.shown) || void 0 === iK ? void 0 : iK.replayId) === KK && (this.shown.scan.scope = wK, this.changed())
+      chooseScope(ww, dw) {
+        var xw;
+        (null === (xw = this.shown) || void 0 === xw ? void 0 : xw.replayId) === ww && (this.shown.scan.scope = dw, this.changed())
       }
-      subscribe(KK) {
-        return this.listeners.add(KK)
+      subscribe(ww) {
+        return this.listeners.add(ww)
       }
-      startScan(KK, wK, iK) {
-        const pK = {
+      startScan(ww, dw, xw) {
+        const sw = {
             found: null,
             scope: null,
-            followed: iK
+            followed: xw
           },
-          aK = new AbortController;
-        return this.scanning.set(wK, aK), this.scan(KK, aK.signal).then((KK => {
-          var wK;
-          pK.found = KK, (null === (wK = this.shown) || void 0 === wK ? void 0 : wK.scan) === pK && this.show(this.shown.replayId, pK, this.shown.crops, this.shown.openedMark)
-        }), (KK => {
-          console.error(KK)
+          Kw = new AbortController;
+        return this.scanning.set(dw, Kw), this.scan(ww, Kw.signal).then((ww => {
+          var dw;
+          sw.found = ww, (null === (dw = this.shown) || void 0 === dw ? void 0 : dw.scan) === sw && this.show(this.shown.replayId, sw, this.shown.crops, this.shown.openedMark)
+        }), (ww => {
+          console.error(ww)
         })).finally((() => {
-          this.scanning.delete(wK)
-        })), pK
+          this.scanning.delete(dw)
+        })), sw
       }
       showSettled() {
         const {
-          settled: KK
+          settled: ww
         } = this;
-        if (null !== KK && ![...this.opening].some((wK => wK > KK.open)) && (this.settled = null, this.replayId() === KK.replayId)) {
-          for (const [wK, iK] of this.scanning) wK < KK.open && iK.abort();
-          this.shownOpen = KK.open, this.show(KK.replayId, KK.scan, [], KK.openedMark)
+        if (null !== ww && ![...this.opening].some((dw => dw > ww.open)) && (this.settled = null, this.replayId() === ww.replayId)) {
+          for (const [dw, xw] of this.scanning) dw < ww.open && xw.abort();
+          this.shownOpen = ww.open, this.show(ww.replayId, ww.scan, [], ww.openedMark)
         }
       }
-      show(KK, wK, iK, pK) {
-        const aK = wK.found && iK.reduce(((KK, wK) => function(KK, wK, iK) {
-          const pK = KK.moments.filter((KK => KK.wv >= wK && KK.wv <= iK)).map((KK => ({
-            ...KK,
-            wv: KK.wv - wK
+      show(ww, dw, xw, sw) {
+        const Kw = dw.found && xw.reduce(((ww, dw) => function(ww, dw, xw) {
+          const sw = ww.moments.filter((ww => ww.rb >= dw && ww.rb <= xw)).map((ww => ({
+            ...ww,
+            rb: ww.rb - dw
           })));
           return {
-            ...KK,
-            moments: pK
+            ...ww,
+            moments: sw
           }
-        }(KK, wK.start, wK.end)), wK.found);
+        }(ww, dw.start, dw.end)), dw.found);
         this.shown = {
-          replayId: KK,
-          scan: wK,
-          crops: iK,
-          moments: aK,
-          openedMark: pK
+          replayId: ww,
+          scan: dw,
+          crops: xw,
+          moments: Kw,
+          openedMark: sw
         }, this.changed()
       }
       changed() {
-        this.listeners.forEach((KK => {
-          KK()
+        this.listeners.forEach((ww => {
+          ww()
         }))
       }
-    }((async function(KK, wK) {
-      var pK;
-      if (KK.byteLength > (null !== (pK = (0, AK.b)().maxBytes) && void 0 !== pK ? pK : 1 / 0)) return null;
-      const aK = KK.slice(),
-        XK = await iK.e(303).then((() => iK(44334)));
-      if (wK.aborted) return null;
-      const VK = new XK.default;
-      return new Promise(((KK, iK) => {
-        wK.addEventListener("abort", (() => {
-          VK.terminate(), KK(null)
-        })), VK.onmessage = wK => {
-          VK.terminate(), KK(wK.data)
-        }, VK.onerror = KK => {
-          VK.terminate(), iK(new Error(`Reading the replay's moments failed: ${KK.message}`))
-        }, VK.postMessage(aK, [aK.buffer])
+    }((async function(ww, dw) {
+      var sw;
+      if (ww.byteLength > (null !== (sw = (0, ow.d)().maxBytes) && void 0 !== sw ? sw : 1 / 0)) return null;
+      const Kw = ww.slice(),
+        vw = await xw.e(303).then((() => xw(44366)));
+      if (dw.aborted) return null;
+      const Ow = new vw.default;
+      return new Promise(((ww, xw) => {
+        dw.addEventListener("abort", (() => {
+          Ow.terminate(), ww(null)
+        })), Ow.onmessage = dw => {
+          Ow.terminate(), ww(dw.data)
+        }, Ow.onerror = ww => {
+          Ow.terminate(), xw(new Error(`Reading the replay's moments failed: ${ww.message}`))
+        }, Ow.postMessage(Kw, [Kw.buffer])
       }))
     }), (() => {
-      var KK, wK;
-      return null !== (KK = null === (wK = aK.gameBridge.latest("replay")) || void 0 === wK ? void 0 : wK.id) && void 0 !== KK ? KK : null
+      var ww, dw;
+      return null !== (ww = null === (dw = Kw.gameBridge.latest("replay")) || void 0 === dw ? void 0 : dw.id) && void 0 !== ww ? ww : null
     }), (() => {
-      var KK, wK;
-      return null !== (KK = null === (wK = aK.gameBridge.latest("replayEdits")) || void 0 === wK ? void 0 : wK.playbackMark) && void 0 !== KK ? KK : null
+      var ww, dw;
+      return null !== (ww = null === (dw = Kw.gameBridge.latest("replayEdits")) || void 0 === dw ? void 0 : dw.playbackMark) && void 0 !== ww ? ww : null
     }));
-    let sK = !1;
+    let mw = !1;
 
-    function jK() {
-      return sK
+    function Dw() {
+      return mw
     }
-    async function tK(KK, wK) {
-      const iK = sK;
-      sK = void 0 !== wK.matchKey;
+    async function Yw(ww, dw) {
+      const xw = mw;
+      mw = void 0 !== dw.matchKey;
       try {
-        await vK.open(KK, (() => (0, AK.b)().open(KK, wK)), (0, XK.b)(KK, wK))
-      } catch (pK) {
-        throw sK = iK, pK
+        await bw.open(ww, (() => (0, ow.d)().open(ww, dw)), (0, vw.c)(ww, dw))
+      } catch (sw) {
+        throw mw = xw, sw
       }
     }
 
-    function RK(KK, wK, iK) {
-      vK.noteCrop(KK, wK, iK)
+    function tw(ww, dw, xw) {
+      bw.noteCrop(ww, dw, xw)
     }
 
-    function cK(KK, wK) {
-      const [, iK] = (0, pK.useReducer)((KK => KK + 1), 0);
-      (0, pK.useEffect)((() => (iK(), vK.subscribe(iK))), []), (0, pK.useEffect)((() => {
-        vK.noteReplayId(KK)
-      }), [KK]);
-      const aK = vK.momentsFor(KK),
-        AK = vK.openedMarkFor(KK),
-        XK = vK.followedFor(KK),
-        VK = (0, pK.useMemo)((() => null === aK ? null : function(KK, wK, iK, pK) {
-          return null !== wK && KK.names.has(wK.Lp) && (wK.whole || null === pK || (0, UK.C)(iK, pK)) ? {
-            ...KK,
-            me: wK.Lp
-          } : KK
-        }(aK, XK, wK, AK)), [aK, XK, wK, AK]),
-        WK = vK.scopeFor(KK),
-        sK = null === VK || null === VK.me ? "all" : null !== WK && void 0 !== WK ? WK : VK.ownRecording ? "me" : "all",
-        jK = (0, pK.useMemo)((() => null === VK ? [] : function(KK, wK) {
-          const iK = new QK(KK, null === KK.me ? "all" : wK);
-          return KK.moments.filter((KK => iK.shows(KK))).map((KK => iK.marker(KK)))
-        }(VK, sK)), [VK, sK]),
-        tK = (0, pK.useCallback)((wK => {
-          null !== KK && vK.chooseScope(KK, wK)
-        }), [KK]);
-      return (0, pK.useMemo)((() => {
-        if (null === VK || 0 === VK.moments.length) return null;
-        const KK = null === VK.me ? null : VK.ownRecording ? "Me" : VK.names.get(VK.me) || rK,
-          wK = VK.ownRecording ? null : AK;
+    function Mw(ww, dw) {
+      const [, xw] = (0, sw.useReducer)((ww => ww + 1), 0);
+      (0, sw.useEffect)((() => (xw(), bw.subscribe(xw))), []), (0, sw.useEffect)((() => {
+        bw.noteReplayId(ww)
+      }), [ww]);
+      const Kw = bw.momentsFor(ww),
+        ow = bw.openedMarkFor(ww),
+        vw = bw.followedFor(ww),
+        Ow = (0, sw.useMemo)((() => null === Kw ? null : function(ww, dw, xw, sw) {
+          return null !== dw && ww.names.has(dw.Rs) && (dw.whole || null === sw || (0, Hw.z)(xw, sw)) ? {
+            ...ww,
+            me: dw.Rs
+          } : ww
+        }(Kw, vw, dw, ow)), [Kw, vw, dw, ow]),
+        Cw = bw.scopeFor(ww),
+        mw = null === Ow || null === Ow.me ? "all" : null !== Cw && void 0 !== Cw ? Cw : Ow.ownRecording ? "me" : "all",
+        Dw = (0, sw.useMemo)((() => null === Ow ? [] : function(ww, dw) {
+          const xw = new Sw(ww, null === ww.me ? "all" : dw);
+          return ww.moments.filter((ww => xw.shows(ww))).map((ww => xw.marker(ww)))
+        }(Ow, mw)), [Ow, mw]),
+        Yw = (0, sw.useCallback)((dw => {
+          null !== ww && bw.chooseScope(ww, dw)
+        }), [ww]);
+      return (0, sw.useMemo)((() => {
+        if (null === Ow || 0 === Ow.moments.length) return null;
+        const ww = null === Ow.me ? null : Ow.ownRecording ? "Me" : Ow.names.get(Ow.me) || Ww,
+          dw = Ow.ownRecording ? null : ow;
         return {
-          markers: jK,
-          followed: KK,
-          scope: sK,
-          onScopeChange: tK,
-          gameMark: wK
+          markers: Dw,
+          followed: ww,
+          scope: mw,
+          onScopeChange: Yw,
+          gameMark: dw
         }
-      }), [VK, jK, tK, AK, sK])
+      }), [Ow, Dw, Yw, ow, mw])
     }
   },
-  10985: (KK, wK, iK) => {
-    iK.d(wK, {
-      d: () => YK,
-      g: () => jK,
-      k: () => tK,
-      l: () => RK
+  10788: (ww, dw, xw) => {
+    xw.d(dw, {
+      e: () => Iw,
+      f: () => Dw,
+      i: () => Yw,
+      m: () => tw
     });
-    var pK = iK(2742),
-      aK = iK(2765),
-      AK = iK(10993),
-      XK = iK(11001),
-      VK = iK(7251),
-      rK = iK(11007),
-      QK = iK(11029),
-      WK = iK(11045),
-      UK = iK(2190);
-    let vK = !1;
-    const sK = new Set;
+    var sw = xw(2826),
+      Kw = xw(2849),
+      ow = xw(10790),
+      vw = xw(10795),
+      Ow = xw(7196),
+      Ww = xw(10806),
+      Sw = xw(10829),
+      Cw = xw(10839),
+      Hw = xw(2303);
+    let bw = !1;
+    const mw = new Set;
 
-    function jK(KK) {
-      return sK.has(KK)
+    function Dw(ww) {
+      return mw.has(ww)
     }
-    async function tK(KK, wK) {
-      const iK = await (0, AK.b)(KK).catch((wK => {
-          throw wK instanceof Error && wK.message === XK.d.matchNotKept.text && sK.add(KK), wK
+    async function Yw(ww, dw) {
+      const xw = await (0, ow.b)(ww).catch((dw => {
+          throw dw instanceof Error && dw.message === vw.c.matchNotKept.text && mw.add(ww), dw
         })),
         {
-          followEntityId: pK
-        } = wK;
-      await uK(null === pK ? iK : {
-        bytes: iK.bytes,
+          followEntityId: sw
+        } = dw;
+      await Vw(null === sw ? xw : {
+        bytes: xw.bytes,
         source: {
-          ...iK.source,
-          followEntityId: pK
+          ...xw.source,
+          followEntityId: sw
         }
       }, {
-        fromStart: "start" === wK.from
+        fromStart: "start" === dw.from
       })
     }
-    async function RK(KK, wK) {
-      if (!vK && cK(KK)) {
-        vK = !0;
+    async function tw(ww, dw) {
+      if (!bw && Mw(ww)) {
+        bw = !0;
         try {
-          if (!await (0, QK.c)() || !cK(KK)) return;
-          const pK = await (0, AK.b)(KK).catch((wK => {
-            var iK;
-            wK instanceof Error && wK.message === XK.d.matchNotKept.text && (sK.add(KK), (null === (iK = aK.e.values.matchReplay) || void 0 === iK ? void 0 : iK.key) === KK && aK.e.apply({
+          if (!await (0, Sw.e)() || !Mw(ww)) return;
+          const sw = await (0, ow.b)(ww).catch((dw => {
+            var xw;
+            dw instanceof Error && dw.message === vw.c.matchNotKept.text && (mw.add(ww), (null === (xw = Kw.c.values.matchReplay) || void 0 === xw ? void 0 : xw.key) === ww && Kw.c.apply({
               matchReplay: null
             }));
-            throw wK
+            throw dw
           }));
-          if (!cK(KK)) return;
-          (0, UK.g)();
+          if (!Mw(ww)) return;
+          (0, Hw.i)();
           const {
-            pathname: VK,
-            search: rK
+            pathname: Ow,
+            search: Ww
           } = window.location;
-          VK.startsWith("/play/") && (0, WK.g)(VK + rK);
+          Ow.startsWith("/play/") && (0, Cw.g)(Ow + Ww);
           try {
-            await uK({
-              bytes: pK.bytes,
+            await Vw({
+              bytes: sw.bytes,
               source: {
-                ...pK.source,
-                followEntityId: wK
+                ...sw.source,
+                followEntityId: dw
               }
             }, {
               fromStart: !1
             })
-          } catch (iK) {
-            throw PK() && (0, WK.g)("/"), iK
+          } catch (xw) {
+            throw nw() && (0, Cw.g)("/"), xw
           }
         } finally {
-          vK = !1
+          bw = !1
         }
       }
     }
 
-    function cK(KK) {
-      var wK;
-      return (null === (wK = aK.e.values.matchReplay) || void 0 === wK ? void 0 : wK.key) === KK && PK() && !(0, VK.e)()
+    function Mw(ww) {
+      var dw;
+      return (null === (dw = Kw.c.values.matchReplay) || void 0 === dw ? void 0 : dw.key) === ww && nw() && !(0, Ow.g)()
     }
 
-    function PK() {
+    function nw() {
       const {
-        websocketUrl: KK,
-        replay: wK
-      } = pK.gameBridge.latest("connectedGame");
-      return null !== KK && !wK
+        websocketUrl: ww,
+        replay: dw
+      } = sw.gameBridge.latest("connectedGame");
+      return null !== ww && !dw
     }
-    async function uK(KK, wK) {
+    async function Vw(ww, dw) {
       let {
-        fromStart: iK
-      } = wK;
-      await qK({
-        bytes: KK.bytes,
-        source: iK ? {
-          ...KK.source,
-          fromStart: iK
-        } : KK.source
-      }), pK.gameBridge.send("setReplayPlaying", !0)
+        fromStart: xw
+      } = dw;
+      await Nw({
+        bytes: ww.bytes,
+        source: xw ? {
+          ...ww.source,
+          fromStart: xw
+        } : ww.source
+      }), sw.gameBridge.send("setReplayPlaying", !0)
     }
-    async function YK(KK) {
-      await qK(KK);
+    async function Iw(ww) {
+      await Nw(ww);
       const {
-        fromStart: wK,
-        followEntityId: iK,
-        matchKey: aK
-      } = KK.source;
-      !0 !== wK && null === (null !== iK && void 0 !== iK ? iK : null) && void 0 === aK || pK.gameBridge.send("setReplayPlaying", !0)
+        fromStart: dw,
+        followEntityId: xw,
+        matchKey: Kw
+      } = ww.source;
+      !0 !== dw && null === (null !== xw && void 0 !== xw ? xw : null) && void 0 === Kw || sw.gameBridge.send("setReplayPlaying", !0)
     }
-    async function qK(KK) {
+    async function Nw(ww) {
       let {
-        bytes: wK,
-        source: iK
-      } = KK;
-      (0, VK.h)(!0), await (0, rK.f)(wK, iK), !0 === iK.fromStart && pK.gameBridge.send("playReplayFromStart", null)
+        bytes: dw,
+        source: xw
+      } = ww;
+      (0, Ow.i)(!0), await (0, Ww.i)(dw, xw), !0 === xw.fromStart && sw.gameBridge.send("playReplayFromStart", null)
     }
   },
-  10993: (KK, wK, iK) => {
-    iK.d(wK, {
-      b: () => tK,
-      d: () => jK,
-      f: () => sK,
-      h: () => UK,
-      i: () => vK
+  10790: (ww, dw, xw) => {
+    xw.d(dw, {
+      b: () => Yw,
+      c: () => Dw,
+      g: () => mw,
+      i: () => Hw,
+      m: () => bw
     });
-    var pK = iK(11004),
-      aK = iK(414),
-      AK = iK(2018),
-      XK = iK(102),
-      VK = iK(1403),
-      rK = iK(11001);
-    const QK = "~potg",
-      WK = "~start";
+    var sw = xw(10802),
+      Kw = xw(456),
+      ow = xw(2100),
+      vw = xw(113),
+      Ow = xw(1481),
+      Ww = xw(10795);
+    const Sw = "~potg",
+      Cw = "~start";
 
-    function UK(KK, wK) {
+    function Hw(ww, dw) {
       const {
-        from: iK,
-        followEntityId: aK
-      } = wK, AK = null !== aK && pK.d.test(aK) ? `~${aK}` : "";
-      return "start" === iK ? "" === AK ? KK : `${KK}${WK}${AK}` : `${KK}${QK}${AK}`
+        from: xw,
+        followEntityId: Kw
+      } = dw, ow = null !== Kw && sw.b.test(Kw) ? `~${Kw}` : "";
+      return "start" === xw ? "" === ow ? ww : `${ww}${Cw}${ow}` : `${ww}${Sw}${ow}`
     }
 
-    function vK() {
-      const KK = XK.currentUrl.getSearchParam(XK.MATCH_REPLAY_PARAM);
-      return null === KK ? null : (XK.currentUrl.removeSearchParam(XK.MATCH_REPLAY_PARAM), function(KK) {
-        const wK = KK.includes(WK),
-          iK = wK ? WK : QK,
-          aK = KK.indexOf(iK),
-          AK = aK < 0 ? KK : KK.slice(0, aK);
-        if (!(0, pK.i)(AK)) return null;
-        if (aK < 0) return {
-          key: AK,
+    function bw() {
+      const ww = vw.currentUrl.getSearchParam(vw.MATCH_REPLAY_PARAM);
+      return null === ww ? null : (vw.currentUrl.removeSearchParam(vw.MATCH_REPLAY_PARAM), function(ww) {
+        const dw = ww.includes(Cw),
+          xw = dw ? Cw : Sw,
+          Kw = ww.indexOf(xw),
+          ow = Kw < 0 ? ww : ww.slice(0, Kw);
+        if (!(0, sw.m)(ow)) return null;
+        if (Kw < 0) return {
+          key: ow,
           start: {
             from: "start",
             followEntityId: null
           }
         };
-        const XK = KK.slice(aK + iK.length);
-        return "" === XK || XK.startsWith("~") ? {
-          key: AK,
+        const vw = ww.slice(Kw + xw.length);
+        return "" === vw || vw.startsWith("~") ? {
+          key: ow,
           start: {
-            from: wK ? "start" : "playOfTheGame",
-            followEntityId: pK.d.test(XK.slice(1)) ? XK.slice(1) : null
+            from: dw ? "start" : "playOfTheGame",
+            followEntityId: sw.b.test(vw.slice(1)) ? vw.slice(1) : null
           }
         } : null
-      }(KK))
+      }(ww))
     }
 
-    function sK() {
-      return XK.currentUrl.getSearchParam(XK.MATCH_REPLAY_PARAM)
+    function mw() {
+      return vw.currentUrl.getSearchParam(vw.MATCH_REPLAY_PARAM)
     }
 
-    function jK(KK) {
-      let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : sK();
-      if (null === wK) return KK;
-      const iK = new URL(KK, window.location.origin);
-      return iK.searchParams.set(XK.MATCH_REPLAY_PARAM, wK), iK.pathname + iK.search + iK.hash
+    function Dw(ww) {
+      let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : mw();
+      if (null === dw) return ww;
+      const xw = new URL(ww, window.location.origin);
+      return xw.searchParams.set(vw.MATCH_REPLAY_PARAM, dw), xw.pathname + xw.search + xw.hash
     }
-    async function tK(KK) {
-      (0, rK.f)(rK.d.matchDownloading);
+    async function Yw(ww) {
+      (0, Ww.e)(Ww.c.matchDownloading);
       try {
         return {
-          bytes: await AK.e.getMatchReplay(await VK.userContextManager.getCurrentUserContext(), KK),
+          bytes: await ow.d.getMatchReplay(await Ow.userContextManager.getCurrentUserContext(), ww),
           source: {
-            fileName: KK.slice(KK.lastIndexOf("/") + 1),
-            matchKey: KK
+            fileName: ww.slice(ww.lastIndexOf("/") + 1),
+            matchKey: ww
           }
         }
-      } catch (wK) {
-        const KK = wK instanceof aK.b && 435 === wK.httpCode && (0, pK.g)(wK.responseBody) ? rK.d.matchNotKept : rK.d.matchDownloadFailed;
-        throw new Error(KK.text, {
-          cause: wK
+      } catch (dw) {
+        const ww = dw instanceof Kw.d && 435 === dw.httpCode && (0, sw.i)(dw.responseBody) ? Ww.c.matchNotKept : Ww.c.matchDownloadFailed;
+        throw new Error(ww.text, {
+          cause: dw
         })
       } finally {
-        (0, rK.e)(rK.d.matchDownloading)
+        (0, Ww.d)(Ww.c.matchDownloading)
       }
     }
   },
-  11017: (KK, wK, iK) => {
-    iK.d(wK, {
-      b: () => rK,
-      f: () => VK
+  10818: (ww, dw, xw) => {
+    xw.d(dw, {
+      c: () => Ww,
+      d: () => Ow
     });
-    var pK = iK(11004);
-    const aK = (new TextEncoder).encode("BLXFOLLO"),
-      AK = "w",
-      XK = "m";
+    var sw = xw(10802);
+    const Kw = (new TextEncoder).encode("BLXFOLLO"),
+      ow = "w",
+      vw = "m";
 
-    function VK(KK, wK) {
-      if (null === wK || !pK.d.test(wK.Lp)) return KK;
-      const iK = (new TextEncoder).encode(`${wK.whole?AK:XK}${wK.Lp}`),
-        VK = new Uint8Array(KK.length + iK.length + 1 + aK.length);
-      return VK.set(KK), VK.set(iK, KK.length), VK[KK.length + iK.length] = iK.length, VK.set(aK, KK.length + iK.length + 1), VK
+    function Ow(ww, dw) {
+      if (null === dw || !sw.b.test(dw.Rs)) return ww;
+      const xw = (new TextEncoder).encode(`${dw.whole?ow:vw}${dw.Rs}`),
+        Ow = new Uint8Array(ww.length + xw.length + 1 + Kw.length);
+      return Ow.set(ww), Ow.set(xw, ww.length), Ow[ww.length + xw.length] = xw.length, Ow.set(Kw, ww.length + xw.length + 1), Ow
     }
 
-    function rK(KK, wK) {
-      var iK;
-      const VK = null !== (iK = wK.followEntityId) && void 0 !== iK ? iK : null;
-      return null !== VK ? {
-        Lp: VK,
-        whole: !0 === wK.fromStart
-      } : void 0 === wK.matchKey ? function(KK) {
-        const wK = KK.length - aK.length - 1,
-          iK = aK.every(((iK, pK) => KK[wK + 1 + pK] === iK));
-        if (wK < 0 || !iK || KK[wK] > wK) return null;
-        const VK = (new TextDecoder).decode(KK.subarray(wK - KK[wK], wK)),
-          rK = VK.slice(1);
-        return VK[0] !== AK && VK[0] !== XK || !pK.d.test(rK) ? null : {
-          Lp: rK,
-          whole: VK[0] === AK
+    function Ww(ww, dw) {
+      var xw;
+      const Ow = null !== (xw = dw.followEntityId) && void 0 !== xw ? xw : null;
+      return null !== Ow ? {
+        Rs: Ow,
+        whole: !0 === dw.fromStart
+      } : void 0 === dw.matchKey ? function(ww) {
+        const dw = ww.length - Kw.length - 1,
+          xw = Kw.every(((xw, sw) => ww[dw + 1 + sw] === xw));
+        if (dw < 0 || !xw || ww[dw] > dw) return null;
+        const Ow = (new TextDecoder).decode(ww.subarray(dw - ww[dw], dw)),
+          Ww = Ow.slice(1);
+        return Ow[0] !== ow && Ow[0] !== vw || !sw.b.test(Ww) ? null : {
+          Rs: Ww,
+          whole: Ow[0] === ow
         }
-      }(KK) : null
+      }(ww) : null
     }
   },
-  11045: (KK, wK, iK) => {
-    iK.d(wK, {
-      c: () => VK,
-      e: () => AK,
-      g: () => aK
+  10839: (ww, dw, xw) => {
+    xw.d(dw, {
+      b: () => Ow,
+      f: () => ow,
+      g: () => Kw
     });
-    let pK = "/";
+    let sw = "/";
 
-    function aK(KK) {
-      pK = KK
+    function Kw(ww) {
+      sw = ww
     }
 
-    function AK() {
-      return pK
+    function ow() {
+      return sw
     }
-    let XK = !1;
-    async function VK(KK, wK) {
-      if (!XK) {
-        XK = !0;
+    let vw = !1;
+    async function Ow(ww, dw) {
+      if (!vw) {
+        vw = !0;
         try {
           const [{
-            reloadBloxd: pK
+            reloadBloxd: sw
           }, {
-            NotificationProvider: aK
-          }] = await Promise.all([Promise.resolve().then((() => iK(2477))), Promise.resolve().then((() => iK(1854)))]);
-          if (!KK || !0 === await aK.showPromptPopup({
+            NotificationProvider: Kw
+          }] = await Promise.all([Promise.resolve().then((() => xw(2579))), Promise.resolve().then((() => xw(1897)))]);
+          if (!ww || !0 === await Kw.showPromptPopup({
               title: "Unsaved changes",
               subtitle: "Exit and lose your unsaved changes?",
               confirmText: "Exit",
               tone: "destructive",
               cancelText: "Cancel",
               unlockPointerKey: "replayExitUnsavedChanges"
-            }).getResult()) return void pK(wK)
-        } catch (pK) {
-          console.error("Leaving the replay failed", pK)
+            }).getResult()) return void sw(dw)
+        } catch (sw) {
+          console.error("Leaving the replay failed", sw)
         }
-        XK = !1
+        vw = !1
       }
     }
   },
-  11036: (KK, wK, iK) => {
-    iK.d(wK, {
-      b: () => AK,
-      e: () => XK
+  10837: (ww, dw, xw) => {
+    xw.d(dw, {
+      d: () => ow,
+      e: () => vw
     });
-    var pK = iK(2742),
-      aK = iK(1854);
-    async function AK(KK) {
-      return !0 === await aK.NotificationProvider.showPromptPopup({
-        title: KK,
+    var sw = xw(2826),
+      Kw = xw(1897);
+    async function ow(ww) {
+      return !0 === await Kw.NotificationProvider.showPromptPopup({
+        title: ww,
         confirmText: "general:yes",
         cancelText: "general:no"
       }).getResult()
     }
-    async function XK(KK) {
-      return null === pK.gameBridge.latest("connectedGame").websocketUrl || AK(KK)
+    async function vw(ww) {
+      return null === sw.gameBridge.latest("connectedGame").websocketUrl || ow(ww)
     }
   },
-  11004: (KK, wK, iK) => {
-    iK.d(wK, {
-      d: () => WK,
-      f: () => XK,
-      g: () => aK,
-      i: () => vK
+  10802: (ww, dw, xw) => {
+    xw.d(dw, {
+      b: () => Cw,
+      f: () => vw,
+      i: () => Kw,
+      m: () => bw
     });
-    const pK = {
+    const sw = {
       reason: "matchNotKept"
     };
 
-    function aK(KK) {
-      return "object" === typeof KK && null !== KK && KK.reason === pK.reason
+    function Kw(ww) {
+      return "object" === typeof ww && null !== ww && ww.reason === sw.reason
     }
-    const AK = "replays/m/",
-      XK = 7776e6,
-      VK = "A-Za-z0-9_",
-      rK = new RegExp(`^${AK.replace(/\//g,"\\/")}\\d{8}\\/[${VK}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
+    const ow = "replays/m/",
+      vw = 7776e6,
+      Ow = "A-Za-z0-9_",
+      Ww = new RegExp(`^${ow.replace(/\//g,"\\/")}\\d{8}\\/[${Ow}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
 
-    function QK(KK) {
-      return "string" === typeof KK && rK.test(KK)
+    function Sw(ww) {
+      return "string" === typeof ww && Ww.test(ww)
     }
-    const WK = /^[0-9A-Za-z_-]{1,24}$/;
-    const UK = new RegExp("^replays\\/s\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$");
-    new RegExp(`(${rK.source})|(${UK.source})`), new RegExp("^[A-Za-z0-9_-]{22}$");
+    const Cw = /^[0-9A-Za-z_-]{1,24}$/;
+    const Hw = new RegExp("^replays\\/s\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$");
+    new RegExp(`(${Ww.source})|(${Hw.source})`), new RegExp("^[A-Za-z0-9_-]{22}$");
 
-    function vK(KK) {
-      return QK(KK) || function(KK) {
-        return "string" === typeof KK && UK.test(KK)
-      }(KK)
+    function bw(ww) {
+      return Sw(ww) || function(ww) {
+        return "string" === typeof ww && Hw.test(ww)
+      }(ww)
     }
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

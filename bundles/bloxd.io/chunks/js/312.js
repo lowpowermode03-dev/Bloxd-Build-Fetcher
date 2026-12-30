@@ -1,80 +1,80 @@
 export const id = 312;
 export const ids = [312];
 export const modules = {
-  44721: (KK, wK, iK) => {
-    function pK(KK) {
-      return `hidden ${KK.changes} changes, ${Math.round(KK.hiddenMs)} ms`
+  44746: (ww, dw, xw) => {
+    function sw(ww) {
+      return `hidden ${ww.changes} changes, ${Math.round(ww.hiddenMs)} ms`
     }
-    iK.d(wK, {
-      e: () => aK,
-      f: () => pK
+    xw.d(dw, {
+      d: () => Kw,
+      e: () => sw
     });
-    class aK {
+    class Kw {
       constructor() {
         this.changes = 0, this.hiddenMs = 0, this.hiddenSinceMs = document.hidden ? performance.now() : -1
       }
-      changed(KK) {
-        this.changes++, document.hidden ? this.hiddenSinceMs = KK : this.hiddenSinceMs >= 0 && (this.hiddenMs += KK - this.hiddenSinceMs, this.hiddenSinceMs = -1)
+      changed(ww) {
+        this.changes++, document.hidden ? this.hiddenSinceMs = ww : this.hiddenSinceMs >= 0 && (this.hiddenMs += ww - this.hiddenSinceMs, this.hiddenSinceMs = -1)
       }
-      totals(KK) {
+      totals(ww) {
         return {
           changes: this.changes,
-          hiddenMs: this.hiddenMs + (this.hiddenSinceMs >= 0 ? KK - this.hiddenSinceMs : 0)
+          hiddenMs: this.hiddenMs + (this.hiddenSinceMs >= 0 ? ww - this.hiddenSinceMs : 0)
         }
       }
     }
   },
-  44729: (KK, wK, iK) => {
-    function pK(KK) {
-      return "string" === typeof KK ? KK : KK.key
+  44749: (ww, dw, xw) => {
+    function sw(ww) {
+      return "string" === typeof ww ? ww : ww.key
     }
-    iK.d(wK, {
-      b: () => aK,
-      f: () => pK
+    xw.d(dw, {
+      e: () => Kw,
+      g: () => sw
     });
-    class aK {
-      constructor(KK, wK) {
-        this.layout = wK, this.layers = new Map;
-        const iK = KK.split("\n"),
-          pK = wK.imagesPerAtlas.reduce(((KK, wK) => KK + wK), 0);
-        iK.length === pK && wK.blockAtlasUrls.length === wK.imagesPerAtlas.length ? iK.forEach(((KK, wK) => {
-          this.layers.set(KK, wK)
-        })) : console.warn(`[blockIcon] icons draw from texture files: ${iK.length} texture names for the built atlas's ${pK} layers`)
+    class Kw {
+      constructor(ww, dw) {
+        this.layout = dw, this.layers = new Map;
+        const xw = ww.split("\n"),
+          sw = dw.imagesPerAtlas.reduce(((ww, dw) => ww + dw), 0);
+        xw.length === sw && dw.blockAtlasUrls.length === dw.imagesPerAtlas.length ? xw.forEach(((ww, dw) => {
+          this.layers.set(ww, dw)
+        })) : console.warn(`[blockIcon] icons draw from texture files: ${xw.length} texture names for the built atlas's ${sw} layers`)
       }
-      cell(KK, wK) {
-        const iK = this.layers.get(KK);
-        if (void 0 === iK) return null;
+      cell(ww, dw) {
+        const xw = this.layers.get(ww);
+        if (void 0 === xw) return null;
         const {
-          blockAtlasUrls: pK,
-          imagesPerAtlas: aK,
-          blockAtlasWidth: AK
+          blockAtlasUrls: sw,
+          imagesPerAtlas: Kw,
+          blockAtlasWidth: ow
         } = this.layout;
-        let XK = 0,
-          VK = iK;
-        for (; VK >= aK[XK];) VK -= aK[XK], XK++;
+        let vw = 0,
+          Ow = xw;
+        for (; Ow >= Kw[vw];) Ow -= Kw[vw], vw++;
         return {
-          key: `atlas:${iK}`,
-          sheetUrl: pK[XK],
-          top: VK * AK,
-          size: AK,
-          fileUrl: wK
+          key: `atlas:${xw}`,
+          sheetUrl: sw[vw],
+          top: Ow * ow,
+          size: ow,
+          fileUrl: dw
         }
       }
     }
   },
-  44734: (KK, wK, iK) => {
-    iK.d(wK, {
-      e: () => jK,
-      h: () => sK,
-      j: () => WK,
-      k: () => UK,
-      l: () => rK,
-      p: () => QK,
-      q: () => VK
+  44752: (ww, dw, xw) => {
+    xw.d(dw, {
+      c: () => Dw,
+      g: () => mw,
+      k: () => Cw,
+      m: () => Hw,
+      q: () => Ww,
+      s: () => Sw,
+      t: () => Ow
     });
-    var pK = iK(2373),
-      aK = iK(29);
-    const AK = {
+    var sw = xw(2482),
+      Kw = xw(17);
+    const ow = {
       pageDraws: 0,
       modelPageDraws: 0,
       textureMs: 0,
@@ -87,418 +87,418 @@ export const modules = {
       workerStartedMs: -1
     };
 
-    function XK() {
-      return (0, pK.p)("frame")
+    function vw() {
+      return (0, sw.m)("frame")
     }
 
-    function VK(KK, wK) {
-      if (!XK()) return wK();
-      const iK = performance.now();
+    function Ow(ww, dw) {
+      if (!vw()) return dw();
+      const xw = performance.now();
       try {
-        return wK()
+        return dw()
       } finally {
-        const wK = performance.now() - iK;
-        AK[KK] += wK, AK.maxMs = Math.max(AK.maxMs, wK)
+        const dw = performance.now() - xw;
+        ow[ww] += dw, ow.maxMs = Math.max(ow.maxMs, dw)
       }
     }
 
-    function rK(KK) {
-      XK() && (KK ? AK.modelPageDraws++ : AK.pageDraws++)
+    function Ww(ww) {
+      vw() && (ww ? ow.modelPageDraws++ : ow.pageDraws++)
     }
 
-    function QK() {
-      XK() && AK.workerDraws++
+    function Sw() {
+      vw() && ow.workerDraws++
     }
 
-    function WK() {
-      XK() && AK.workerAskedMs < 0 && (AK.workerAskedMs = performance.now())
+    function Cw() {
+      vw() && ow.workerAskedMs < 0 && (ow.workerAskedMs = performance.now())
     }
 
-    function UK() {
-      XK() && AK.workerStartedMs < 0 && (AK.workerStartedMs = performance.now())
+    function Hw() {
+      vw() && ow.workerStartedMs < 0 && (ow.workerStartedMs = performance.now())
     }
-    let vK = null;
+    let bw = null;
 
-    function sK() {
-      return vK
+    function mw() {
+      return bw
     }
 
-    function jK() {
+    function Dw() {
       return {
-        ...AK
+        ...ow
       }
     }
-    aK.m.subscribe("gameJoined", (() => {
-      XK() && (AK.maxMs = 0, vK = {
-        atJoin: jK(),
+    Kw.m.subscribe("gameJoined", (() => {
+      vw() && (ow.maxMs = 0, bw = {
+        atJoin: Dw(),
         joinedMs: performance.now()
       })
     }))
   },
-  44706: (KK, wK, iK) => {
-    iK.d(wK, {
-      b: () => mK,
-      e: () => TK,
-      h: () => dK,
-      l: () => MK,
-      m: () => SK,
-      p: () => CK,
-      q: () => DK,
-      t: () => OK
+  44728: (ww, dw, xw) => {
+    xw.d(dw, {
+      b: () => Gw,
+      d: () => Fw,
+      e: () => hw,
+      f: () => Aw,
+      g: () => ew,
+      j: () => Uw,
+      l: () => iw,
+      n: () => jw
     });
-    var pK = iK(755),
-      aK = iK(96);
-    const AK = new(iK(42069).d)(new URL(iK.p + iK.u(2), iK.b), {
+    var sw = xw(858),
+      Kw = xw(106);
+    const ow = new(xw(42138).d)(new URL(xw.p + xw.u(2), xw.b), {
       name: "blockIconWorker",
       type: "module"
     });
-    var XK = iK(44713),
-      VK = iK(1116),
-      rK = iK(3185),
-      QK = iK(44729),
-      WK = iK(44734);
-    const UK = 1e4,
-      vK = 3e4,
-      sK = 2e3,
-      jK = 1e4;
-    let tK = null,
-      RK = null,
-      cK = null,
-      PK = 0,
-      uK = !1,
-      YK = 0,
-      qK = null,
-      gK = -1;
-    const IK = new Map;
-    let LK = null;
-    const HK = new Map,
-      hK = new Map,
-      NK = new Map,
-      bK = new Map;
+    var vw = xw(44737),
+      Ow = xw(1173),
+      Ww = xw(3240),
+      Sw = xw(44749),
+      Cw = xw(44752);
+    const Hw = 1e4,
+      bw = 3e4,
+      mw = 2e3,
+      Dw = 1e4;
+    let Yw = null,
+      tw = null,
+      Mw = null,
+      nw = 0,
+      Vw = !1,
+      Iw = 0,
+      Nw = null,
+      Pw = -1;
+    const yw = new Map;
+    let Ew = null;
+    const fw = new Map,
+      Jw = new Map,
+      pw = new Map,
+      Tw = new Map;
 
-    function CK(KK) {
-      const wK = new Promise(((wK, iK) => {
-        const pK = new Image;
-        pK.crossOrigin = "anonymous", pK.fetchPriority = "high", pK.onload = () => {
-          wK(pK)
-        }, pK.onerror = () => {
-          iK(new Error(`A block icon's texture did not load: ${KK.slice(0,100)}`))
-        }, pK.src = KK
+    function Uw(ww) {
+      const dw = new Promise(((dw, xw) => {
+        const sw = new Image;
+        sw.crossOrigin = "anonymous", sw.fetchPriority = "high", sw.onload = () => {
+          dw(sw)
+        }, sw.onerror = () => {
+          xw(new Error(`A block icon's texture did not load: ${ww.slice(0,100)}`))
+        }, sw.src = ww
       }));
-      return (0, rK.e)(wK)
+      return (0, Ww.g)(dw)
     }
 
-    function DK(KK) {
-      let wK = bK.get(KK);
-      if (void 0 === wK) {
-        wK = (0, VK.l)(CK(KK), jK, "the block atlas sheet timed out"), bK.set(KK, wK);
-        const iK = () => {
-          bK.delete(KK)
+    function iw(ww) {
+      let dw = Tw.get(ww);
+      if (void 0 === dw) {
+        dw = (0, Ow.m)(Uw(ww), Dw, "the block atlas sheet timed out"), Tw.set(ww, dw);
+        const xw = () => {
+          Tw.delete(ww)
         };
-        wK.then(iK, iK)
+        dw.then(xw, xw)
       }
-      return wK
+      return dw
     }
 
-    function JK(KK) {
-      var wK, iK;
-      uK || console.warn(`[blockIconWorker] block icons draw on the page, as the worker ${KK}`), uK = !0, null === (wK = tK) || void 0 === wK || wK.terminate(), tK = null, RK = null, HK.clear(), NK.clear(), hK.clear();
+    function aw(ww) {
+      var dw, xw;
+      Vw || console.warn(`[blockIconWorker] block icons draw on the page, as the worker ${ww}`), Vw = !0, null === (dw = Yw) || void 0 === dw || dw.terminate(), Yw = null, tw = null, fw.clear(), pw.clear(), Jw.clear();
       for (const {
-          answer: pK
+          answer: sw
         }
-        of IK.values()) pK(null);
-      IK.clear(), null === (iK = LK) || void 0 === iK || iK()
+        of yw.values()) sw(null);
+      yw.clear(), null === (xw = Ew) || void 0 === xw || xw()
     }
 
-    function MK() {
-      return null !== RK
+    function Aw() {
+      return null !== tw
     }
 
-    function OK() {
-      return (0, WK.j)(), cK ??= async function() {
+    function jw() {
+      return (0, Cw.k)(), Mw ??= async function() {
         if ("undefined" === typeof Worker || "undefined" === typeof OffscreenCanvas || "undefined" === typeof createImageBitmap) return;
-        if ("page" === pK.c.ios_icon_worker_v1 && (0, aK.isWebKit)()) return;
-        const KK = performance.now();
-        qK = KK;
+        if ("page" === sw.c.ios_icon_worker_v1 && (0, Kw.isWebKit)()) return;
+        const ww = performance.now();
+        Nw = ww;
         try {
-          tK = await async function() {
-            return await AK.ready(), AK.start()
+          Yw = await async function() {
+            return await ow.ready(), ow.start()
           }()
-        } catch (QK) {
-          return void JK(`did not start (${String(QK)})`)
+        } catch (Sw) {
+          return void aw(`did not start (${String(Sw)})`)
         }
-        let wK = () => {};
-        const iK = new Promise((KK => {
-          wK = KK
+        let dw = () => {};
+        const xw = new Promise((ww => {
+          dw = ww
         }));
-        tK.onmessage = iK => {
+        Yw.onmessage = xw => {
           let {
-            data: pK
-          } = iK;
-          if ("started" === pK.type) RK = tK, gK = performance.now() - KK, (0, WK.k)(), wK();
-          else if ("failed" === pK.type) JK(`failed a draw (${pK.message})`);
+            data: sw
+          } = xw;
+          if ("started" === sw.type) tw = Yw, Pw = performance.now() - ww, (0, Cw.m)(), dw();
+          else if ("failed" === sw.type) aw(`failed a draw (${sw.message})`);
           else {
-            var aK;
-            const KK = IK.get(pK.id);
-            KK && (KK.icon && ((0, XK.h)(pK.id), (0, WK.p)()), KK.answer(pK), IK.delete(pK.id)), null === (aK = LK) || void 0 === aK || aK()
+            var Kw;
+            const ww = yw.get(sw.id);
+            ww && (ww.icon && ((0, vw.e)(sw.id), (0, Cw.s)()), ww.answer(sw), yw.delete(sw.id)), null === (Kw = Ew) || void 0 === Kw || Kw()
           }
-        }, tK.onerror = KK => {
-          KK.preventDefault(), JK(`stopped (${KK.message||"its script did not load or run"})`), wK()
+        }, Yw.onerror = ww => {
+          ww.preventDefault(), aw(`stopped (${ww.message||"its script did not load or run"})`), dw()
         };
-        const rK = `did not start in ${vK/1e3} s`;
-        await (0, VK.l)(iK, vK, rK).catch((() => {
-          JK(rK)
+        const Ww = `did not start in ${bw/1e3} s`;
+        await (0, Ow.m)(xw, bw, Ww).catch((() => {
+          aw(Ww)
         }))
-      }(), cK
+      }(), Mw
     }
 
-    function dK() {
-      return uK ? {
+    function hw() {
+      return Vw ? {
         worker: "stopped",
-        workerStartMs: gK
-      } : null !== RK ? {
+        workerStartMs: Pw
+      } : null !== tw ? {
         worker: "started",
-        workerStartMs: gK
-      } : null !== qK ? {
+        workerStartMs: Pw
+      } : null !== Nw ? {
         worker: "starting",
-        workerStartMs: performance.now() - qK
+        workerStartMs: performance.now() - Nw
       } : {
         worker: "none",
-        workerStartMs: gK
+        workerStartMs: Pw
       }
     }
 
-    function fK() {
-      if (null !== LK || 0 === IK.size) return;
-      const KK = new Promise((KK => {
-          LK = KK
+    function qw() {
+      if (null !== Ew || 0 === yw.size) return;
+      const ww = new Promise((ww => {
+          Ew = ww
         })),
-        wK = `did not answer in ${UK/1e3} s`;
-      (0, VK.l)(KK, UK, wK).then((() => {
-        LK = null, fK()
+        dw = `did not answer in ${Hw/1e3} s`;
+      (0, Ow.m)(ww, Hw, dw).then((() => {
+        Ew = null, qw()
       }), (() => {
-        LK = null, JK(wK)
+        Ew = null, aw(dw)
       }))
     }
 
-    function eK(KK, wK) {
-      let iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
-      KK.postMessage(wK, iK)
+    function uw(ww, dw) {
+      let xw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : [];
+      ww.postMessage(dw, xw)
     }
 
-    function oK(KK, wK, iK) {
-      let pK = KK.get(wK);
-      return void 0 === pK && (pK = iK(), pK.catch((() => {
-        KK.get(wK) === pK && KK.delete(wK)
-      })), KK.set(wK, pK)), pK
+    function rw(ww, dw, xw) {
+      let sw = ww.get(dw);
+      return void 0 === sw && (sw = xw(), sw.catch((() => {
+        ww.get(dw) === sw && ww.delete(dw)
+      })), ww.set(dw, sw)), sw
     }
-    async function FK(KK, wK, iK) {
+    async function lw(ww, dw, xw) {
       try {
-        const pK = await createImageBitmap(wK);
-        eK(KK, iK(pK), [pK])
-      } catch (pK) {
-        JK(`could not take an image (${String(pK)})`)
+        const sw = await createImageBitmap(dw);
+        uw(ww, xw(sw), [sw])
+      } catch (sw) {
+        aw(`could not take an image (${String(sw)})`)
       }
     }
 
-    function ZK(KK, wK) {
-      const iK = (0, QK.f)(wK);
-      return oK(HK, iK, (async () => {
-        if ("string" !== typeof wK) try {
+    function kw(ww, dw) {
+      const xw = (0, Sw.g)(dw);
+      return rw(fw, xw, (async () => {
+        if ("string" !== typeof dw) try {
           return void await
-          function(KK, wK) {
+          function(ww, dw) {
             let {
-              sheetUrl: iK,
-              key: pK,
-              top: aK,
-              size: AK
-            } = wK, XK = NK.get(iK);
-            if (void 0 === XK) {
-              const wK = [];
-              XK = {
-                cells: wK,
-                sent: xK(KK, iK, wK)
-              }, NK.set(iK, XK)
+              sheetUrl: xw,
+              key: sw,
+              top: Kw,
+              size: ow
+            } = dw, vw = pw.get(xw);
+            if (void 0 === vw) {
+              const dw = [];
+              vw = {
+                cells: dw,
+                sent: Qw(ww, xw, dw)
+              }, pw.set(xw, vw)
             }
-            return XK.cells.push({
-              key: pK,
-              top: aK,
-              size: AK
-            }), XK.sent
-          }(KK, wK)
+            return vw.cells.push({
+              key: sw,
+              top: Kw,
+              size: ow
+            }), vw.sent
+          }(ww, dw)
         } catch {}
-        const pK = await CK("string" === typeof wK ? wK : wK.fileUrl);
-        await FK(KK, pK, (KK => ({
+        const sw = await Uw("string" === typeof dw ? dw : dw.fileUrl);
+        await lw(ww, sw, (ww => ({
           type: "texture",
-          key: iK,
-          bitmap: KK
+          key: xw,
+          bitmap: ww
         })))
       }))
     }
-    async function xK(KK, wK, iK) {
+    async function Qw(ww, dw, xw) {
       try {
-        const pK = await createImageBitmap(await DK(wK));
-        eK(KK, {
+        const sw = await createImageBitmap(await iw(dw));
+        uw(ww, {
           type: "sheet",
-          bitmap: pK,
-          cells: iK
-        }, [pK])
+          bitmap: sw,
+          cells: xw
+        }, [sw])
       } finally {
-        NK.delete(wK)
+        pw.delete(dw)
       }
     }
-    async function yK(KK, wK) {
-      OK();
-      const iK = RK;
-      if (null === iK) return null;
-      if (await KK(iK), RK !== iK) return null;
-      const pK = await zK(iK, wK);
-      return "drawn" === (null === pK || void 0 === pK ? void 0 : pK.type) ? pK.url : null
+    async function Rw(ww, dw) {
+      jw();
+      const xw = tw;
+      if (null === xw) return null;
+      if (await ww(xw), tw !== xw) return null;
+      const sw = await zw(xw, dw);
+      return "drawn" === (null === sw || void 0 === sw ? void 0 : sw.type) ? sw.url : null
     }
 
-    function zK(KK, wK, iK) {
-      const pK = ++YK;
-      return new Promise((aK => {
-        const AK = wK(pK);
-        IK.set(pK, {
-          icon: "draw" === AK.type || "drawModel" === AK.type,
-          answer: aK
-        }), eK(KK, AK, iK), fK()
+    function zw(ww, dw, xw) {
+      const sw = ++Iw;
+      return new Promise((Kw => {
+        const ow = dw(sw);
+        yw.set(sw, {
+          icon: "draw" === ow.type || "drawModel" === ow.type,
+          answer: Kw
+        }), uw(ww, ow, xw), qw()
       }))
     }
-    async function SK(KK, wK, iK) {
-      let pK = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-      const aK = OK();
-      if (uK) return "no_worker";
-      if (PK > 0) return "late";
-      let AK = !1;
-      const rK = (async () => {
-        var VK;
-        if (null === RK && await aK, null === RK || AK) return "no_worker";
-        const rK = KK.slice();
-        if ((0, XK.l)(), null !== pK) {
-          const KK = [...IK.values()].filter((KK => {
+    async function ew(ww, dw, xw) {
+      let sw = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+      const Kw = jw();
+      if (Vw) return "no_worker";
+      if (nw > 0) return "late";
+      let ow = !1;
+      const Ww = (async () => {
+        var Ow;
+        if (null === tw && await Kw, null === tw || ow) return "no_worker";
+        const Ww = ww.slice();
+        if ((0, vw.i)(), null !== sw) {
+          const ww = [...yw.values()].filter((ww => {
             let {
-              icon: wK
-            } = KK;
-            return wK
+              icon: dw
+            } = ww;
+            return dw
           })).length;
-          pK.markSent(YK, KK, IK.size - KK)
+          sw.markSent(Iw, ww, yw.size - ww)
         }
-        const QK = await zK(RK, (KK => ({
+        const Sw = await zw(tw, (ww => ({
           type: "levels",
-          id: KK,
-          png: rK,
-          flipY: wK,
-          bleed: iK
-        })), [rK.buffer]);
-        return "levels" !== (null === QK || void 0 === QK ? void 0 : QK.type) ? "no_worker" : null !== (VK = QK.image) && void 0 !== VK ? VK : "unread"
+          id: ww,
+          png: Ww,
+          flipY: dw,
+          bleed: xw
+        })), [Ww.buffer]);
+        return "levels" !== (null === Sw || void 0 === Sw ? void 0 : Sw.type) ? "no_worker" : null !== (Ow = Sw.image) && void 0 !== Ow ? Ow : "unread"
       })();
       try {
-        return await (0, VK.l)(rK, sK, `no levels in ${sK/1e3} s`)
-      } catch (QK) {
-        if (!(QK instanceof VK.g)) throw null === pK || void 0 === pK || pK.markUnsent(), QK;
-        AK = !0, PK++;
-        const KK = () => {
-          PK--
+        return await (0, Ow.m)(Ww, mw, `no levels in ${mw/1e3} s`)
+      } catch (Sw) {
+        if (!(Sw instanceof Ow.h)) throw null === sw || void 0 === sw || sw.markUnsent(), Sw;
+        ow = !0, nw++;
+        const ww = () => {
+          nw--
         };
-        return rK.then(KK, KK), "late"
+        return Ww.then(ww, ww), "late"
       }
     }
 
-    function mK(KK, wK, iK) {
-      return yK((wK => Promise.all([KK.top, KK.left, KK.right].map((KK => ZK(wK, KK))))), (pK => {
+    function Gw(ww, dw, xw) {
+      return Rw((dw => Promise.all([ww.top, ww.left, ww.right].map((ww => kw(dw, ww))))), (sw => {
         const {
-          top: aK,
-          left: AK,
-          right: XK,
-          itemType: VK
-        } = KK;
+          top: Kw,
+          left: ow,
+          right: vw,
+          itemType: Ow
+        } = ww;
         return {
           type: "draw",
-          id: pK,
-          top: (0, QK.f)(aK),
-          left: (0, QK.f)(AK),
-          right: (0, QK.f)(XK),
-          itemType: VK,
-          size: wK,
-          outlineWidth: iK
+          id: sw,
+          top: (0, Sw.g)(Kw),
+          left: (0, Sw.g)(ow),
+          right: (0, Sw.g)(vw),
+          itemType: Ow,
+          size: dw,
+          outlineWidth: xw
         }
       }))
     }
 
-    function TK(KK, wK, iK, pK) {
-      return yK((iK => function(KK, wK, iK) {
-        return oK(hK, wK, (async () => {
+    function Fw(ww, dw, xw, sw) {
+      return Rw((xw => function(ww, dw, xw) {
+        return rw(Jw, dw, (async () => {
           const {
-            texture: pK,
-            ...aK
-          } = await iK();
-          await FK(KK, await CK(pK), (KK => ({
+            texture: sw,
+            ...Kw
+          } = await xw();
+          await lw(ww, await Uw(sw), (ww => ({
             type: "model",
-            name: wK,
-            bitmap: KK,
-            geometry: aK
+            name: dw,
+            bitmap: ww,
+            geometry: Kw
           })))
         }))
-      }(iK, KK, wK)), (wK => ({
+      }(xw, ww, dw)), (dw => ({
         type: "drawModel",
-        id: wK,
-        name: KK,
-        size: iK,
-        outlineWidth: pK
+        id: dw,
+        name: ww,
+        size: xw,
+        outlineWidth: sw
       })))
     }
   },
-  44713: (KK, wK, iK) => {
-    iK.d(wK, {
-      d: () => sK,
-      h: () => WK,
-      l: () => UK
+  44737: (ww, dw, xw) => {
+    xw.d(dw, {
+      b: () => mw,
+      e: () => Cw,
+      i: () => Hw
     });
-    var pK = iK(1711),
-      aK = iK(44721);
-    const AK = -1,
-      XK = new Set;
-    let VK = null;
+    var sw = xw(1767),
+      Kw = xw(44746);
+    const ow = -1,
+      vw = new Set;
+    let Ow = null;
 
-    function rK(KK) {
+    function Ww(ww) {
       let {
-        startTime: wK,
-        duration: iK
-      } = KK;
-      for (const pK of XK) pK.addLongTask(wK, wK + iK)
+        startTime: dw,
+        duration: xw
+      } = ww;
+      for (const sw of vw) sw.addLongTask(dw, dw + xw)
     }
 
-    function QK() {
-      for (const KK of XK) KK.noteVisibility()
+    function Sw() {
+      for (const ww of vw) ww.noteVisibility()
     }
 
-    function WK(KK) {
-      for (const wK of XK) wK.addIconAnswered(KK)
+    function Cw(ww) {
+      for (const dw of vw) dw.addIconAnswered(ww)
     }
 
-    function UK() {
-      for (const KK of XK) KK.addPictureSent()
+    function Hw() {
+      for (const ww of vw) ww.addPictureSent()
     }
 
-    function vK() {
-      var KK;
-      XK.clear(), document.removeEventListener("visibilitychange", QK), null === (KK = VK) || void 0 === KK || KK.disconnect(), VK = null
+    function bw() {
+      var ww;
+      vw.clear(), document.removeEventListener("visibilitychange", Sw), null === (ww = Ow) || void 0 === ww || ww.disconnect(), Ow = null
     }
-    class sK {
+    class mw {
       constructor() {
-        this.hidden = new aK.e, this.askedMs = performance.now(), this.stallMs = 0, this.sent = null, 0 === XK.size && (document.addEventListener("visibilitychange", QK), VK = (0, pK.h)("longtask", rK)), XK.add(this)
+        this.hidden = new Kw.d, this.askedMs = performance.now(), this.stallMs = 0, this.sent = null, 0 === vw.size && (document.addEventListener("visibilitychange", Sw), Ow = (0, sw.f)("longtask", Ww)), vw.add(this)
       }
-      markSent(KK, wK, iK) {
+      markSent(ww, dw, xw) {
         this.sent = {
           atMs: performance.now(),
-          lastId: KK,
-          iconsAhead: wK,
-          iconsAheadLeft: wK,
-          iconsAheadMs: AK,
+          lastId: ww,
+          iconsAhead: dw,
+          iconsAheadLeft: dw,
+          iconsAheadMs: ow,
           iconsDrawn: 0,
-          otherPictures: iK
+          otherPictures: xw
         }
       }
       markUnsent() {
@@ -510,85 +510,85 @@ export const modules = {
       addPictureSent() {
         null !== this.sent && this.sent.otherPictures++
       }
-      addIconAnswered(KK) {
-        null !== this.sent && (this.sent.iconsDrawn++, KK <= this.sent.lastId && (this.sent.iconsAheadLeft--, this.sent.iconsAheadMs = performance.now() - this.sent.atMs))
+      addIconAnswered(ww) {
+        null !== this.sent && (this.sent.iconsDrawn++, ww <= this.sent.lastId && (this.sent.iconsAheadLeft--, this.sent.iconsAheadMs = performance.now() - this.sent.atMs))
       }
-      addLongTask(KK, wK) {
-        this.stallMs += Math.max(wK - Math.max(KK, this.askedMs), 0)
+      addLongTask(ww, dw) {
+        this.stallMs += Math.max(dw - Math.max(ww, this.askedMs), 0)
       }
-      report(KK) {
-        var wK;
+      report(ww) {
+        var dw;
         let {
-          worker: iK,
-          workerStartMs: pK
-        } = KK;
-        null === (wK = VK) || void 0 === wK || wK.takeRecords().forEach(rK);
-        const aK = performance.now(),
-          XK = {
-            waitedMs: aK - this.askedMs,
-            hiddenMs: this.hidden.totals(aK).hiddenMs,
-            workerStartMs: pK,
-            ...this.sentNumbers(aK),
-            stallMs: null === VK ? AK : this.stallMs
+          worker: xw,
+          workerStartMs: sw
+        } = ww;
+        null === (dw = Ow) || void 0 === dw || dw.takeRecords().forEach(Ww);
+        const Kw = performance.now(),
+          vw = {
+            waitedMs: Kw - this.askedMs,
+            hiddenMs: this.hidden.totals(Kw).hiddenMs,
+            workerStartMs: sw,
+            ...this.sentNumbers(Kw),
+            stallMs: null === Ow ? ow : this.stallMs
           };
-        vK();
-        const QK = {
-          worker: iK
+        bw();
+        const Sw = {
+          worker: xw
         };
-        for (const [AK, VK] of Object.entries(XK)) QK[AK] = String(Math.round(VK));
-        return QK
+        for (const [ow, Ow] of Object.entries(vw)) Sw[ow] = String(Math.round(Ow));
+        return Sw
       }
-      sentNumbers(KK) {
+      sentNumbers(ww) {
         if (null === this.sent) return {
-          sentAfterMs: AK,
-          iconsAhead: AK,
-          iconsAheadMs: AK,
-          iconsDrawn: AK,
-          otherPictures: AK
+          sentAfterMs: ow,
+          iconsAhead: ow,
+          iconsAheadMs: ow,
+          iconsDrawn: ow,
+          otherPictures: ow
         };
         const {
-          atMs: wK,
-          iconsAhead: iK,
-          iconsAheadLeft: pK,
-          iconsAheadMs: aK,
-          iconsDrawn: XK,
-          otherPictures: VK
+          atMs: dw,
+          iconsAhead: xw,
+          iconsAheadLeft: sw,
+          iconsAheadMs: Kw,
+          iconsDrawn: vw,
+          otherPictures: Ow
         } = this.sent;
         return {
-          sentAfterMs: wK - this.askedMs,
-          iconsAhead: iK,
-          iconsAheadMs: pK > 0 ? KK - wK : aK,
-          iconsDrawn: XK,
-          otherPictures: VK
+          sentAfterMs: dw - this.askedMs,
+          iconsAhead: xw,
+          iconsAheadMs: sw > 0 ? ww - dw : Kw,
+          iconsDrawn: vw,
+          otherPictures: Ow
         }
       }
       end() {
-        XK.delete(this), 0 === XK.size && vK()
+        vw.delete(this), 0 === vw.size && bw()
       }
     }
   },
-  42069: (KK, wK, iK) => {
-    iK.d(wK, {
-      d: () => aK
+  42138: (ww, dw, xw) => {
+    xw.d(dw, {
+      d: () => Kw
     });
-    const pK = {
-      wait: function(KK) {
-        return new Promise((wK => {
-          setTimeout(wK, KK)
+    const sw = {
+      wait: function(ww) {
+        return new Promise((dw => {
+          setTimeout(dw, ww)
         }))
       },
       stallMs: 2e4
     };
-    class aK {
-      constructor(KK) {
-        let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-          iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : pK;
-        this.url = KK, this.options = wK, this.timing = iK, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = KK
+    class Kw {
+      constructor(ww) {
+        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+          xw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : sw;
+        this.url = ww, this.options = dw, this.timing = xw, this.fetched = null, this.fetchAbort = null, this.scriptUrl = void 0, this.scriptUrl = ww
       }
       ready() {
         if (null === this.fetched) {
-          const KK = new AbortController;
-          this.fetchAbort = KK, this.fetched = this.fetchWithRetries(KK.signal).then((wK => (this.fetchAbort === KK && (this.fetchAbort = null), wK)))
+          const ww = new AbortController;
+          this.fetchAbort = ww, this.fetched = this.fetchWithRetries(ww.signal).then((dw => (this.fetchAbort === ww && (this.fetchAbort = null), dw)))
         }
         return this.fetched
       }
@@ -604,51 +604,51 @@ export const modules = {
       start() {
         return new Worker(this.scriptUrl, this.options)
       }
-      async fetchWithRetries(KK) {
-        for (let wK = 0;; wK++) {
-          const iK = new URL(this.url);
-          if (wK > 0 && iK.searchParams.set("cache-bust", `${Date.now()}-${wK}`), await this.fetchWhole(iK, KK)) return this.scriptUrl = iK, !0;
-          if (wK >= 3 || KK.aborted) return !1;
-          if (await this.timing.wait(500 * 2 ** wK), KK.aborted) return !1
+      async fetchWithRetries(ww) {
+        for (let dw = 0;; dw++) {
+          const xw = new URL(this.url);
+          if (dw > 0 && xw.searchParams.set("cache-bust", `${Date.now()}-${dw}`), await this.fetchWhole(xw, ww)) return this.scriptUrl = xw, !0;
+          if (dw >= 3 || ww.aborted) return !1;
+          if (await this.timing.wait(500 * 2 ** dw), ww.aborted) return !1
         }
       }
-      async fetchWhole(KK, wK) {
-        const iK = new AbortController;
-        let pK;
-        const aK = () => {
-            clearTimeout(pK), pK = setTimeout((() => {
-              iK.abort()
+      async fetchWhole(ww, dw) {
+        const xw = new AbortController;
+        let sw;
+        const Kw = () => {
+            clearTimeout(sw), sw = setTimeout((() => {
+              xw.abort()
             }), this.timing.stallMs)
           },
-          AK = () => {
-            iK.abort()
+          ow = () => {
+            xw.abort()
           };
-        wK.addEventListener("abort", AK, {
+        dw.addEventListener("abort", ow, {
           once: !0
-        }), aK();
+        }), Kw();
         try {
-          var XK;
-          const wK = await fetch(KK, {
-            signal: iK.signal
+          var vw;
+          const dw = await fetch(ww, {
+            signal: xw.signal
           });
-          if (!wK.ok) return !1;
-          const pK = null === (XK = wK.body) || void 0 === XK ? void 0 : XK.getReader();
-          if (!pK) return !1;
+          if (!dw.ok) return !1;
+          const sw = null === (vw = dw.body) || void 0 === vw ? void 0 : vw.getReader();
+          if (!sw) return !1;
           for (;;) {
             const {
-              done: KK
-            } = await pK.read();
-            if (KK) return !0;
-            aK()
+              done: ww
+            } = await sw.read();
+            if (ww) return !0;
+            Kw()
           }
         } catch {
           return !1
         } finally {
-          clearTimeout(pK), wK.removeEventListener("abort", AK)
+          clearTimeout(sw), dw.removeEventListener("abort", ow)
         }
       }
     }
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

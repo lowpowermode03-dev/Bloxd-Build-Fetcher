@@ -1,303 +1,303 @@
 export const id = 235;
 export const ids = [234, 235];
 export const modules = {
-  13967: (KK, wK, iK) => {
-    iK.d(wK, {
-      d: () => AK,
-      h: () => VK
+  13726: (ww, dw, xw) => {
+    xw.d(dw, {
+      d: () => ow,
+      e: () => Ow
     });
-    var pK = iK(857),
-      aK = iK(2288);
-    class AK {
+    var sw = xw(946),
+      Kw = xw(2402);
+    class ow {
       constructor() {
         this.marks = new Map, this.asks = new Map, this.fromTap = !1
       }
-      mark(KK) {
-        let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
-        this.marks.has(KK) || this.marks.set(KK, wK)
+      mark(ww) {
+        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : performance.now();
+        this.marks.has(ww) || this.marks.set(ww, dw)
       }
-      markAnswer(KK, wK) {
-        this.mark("ahead" === KK ? "phase_ahead_answered" : "phase_own_answered", wK.at);
-        const iK = "ahead" === KK ? "phase_ahead_arrived" : "phase_own_arrived";
-        void 0 === wK.askedAt || this.asks.has(iK) || this.asks.set(iK, {
-          sentAtMs: wK.askedAt,
-          readAtMs: wK.at
+      markAnswer(ww, dw) {
+        this.mark("ahead" === ww ? "phase_ahead_answered" : "phase_own_answered", dw.at);
+        const xw = "ahead" === ww ? "phase_ahead_arrived" : "phase_own_arrived";
+        void 0 === dw.askedAt || this.asks.has(xw) || this.asks.set(xw, {
+          sentAtMs: dw.askedAt,
+          readAtMs: dw.at
         })
       }
       arrivals() {
-        return pK.pb.flatMap((KK => {
-          const wK = this.asks.get(KK),
-            iK = void 0 === wK ? void 0 : (0, aK.f)(wK.sentAtMs, wK.readAtMs);
-          return void 0 === iK ? [] : [
-            [KK, iK]
+        return sw.sb.flatMap((ww => {
+          const dw = this.asks.get(ww),
+            xw = void 0 === dw ? void 0 : (0, Kw.f)(dw.sentAtMs, dw.readAtMs);
+          return void 0 === xw ? [] : [
+            [ww, xw]
           ]
         }))
       }
       marked() {
-        return pK.pb.flatMap((KK => {
-          var wK;
-          const iK = null !== (wK = this.marks.get(KK)) && void 0 !== wK ? wK : XK.marks.get(KK);
-          return void 0 === iK ? [] : [
-            [KK, iK]
+        return sw.sb.flatMap((ww => {
+          var dw;
+          const xw = null !== (dw = this.marks.get(ww)) && void 0 !== dw ? dw : vw.marks.get(ww);
+          return void 0 === xw ? [] : [
+            [ww, xw]
           ]
         }))
       }
     }
-    const XK = new AK;
+    const vw = new ow;
 
-    function VK(KK) {
-      XK.mark(KK)
+    function Ow(ww) {
+      vw.mark(ww)
     }
   },
-  13985: (KK, wK, iK) => {
-    iK.d(wK, {
-      b: () => QK,
-      d: () => AK,
-      g: () => VK,
-      k: () => XK,
-      l: () => rK
+  13743: (ww, dw, xw) => {
+    xw.d(dw, {
+      e: () => Sw,
+      i: () => ow,
+      l: () => Ow,
+      p: () => vw,
+      s: () => Ww
     });
-    let pK = null,
-      aK = 0;
+    let sw = null,
+      Kw = 0;
 
-    function AK(KK, wK) {
-      return `${wK}\n${null!==KK&&void 0!==KK?KK:""}`
+    function ow(ww, dw) {
+      return `${dw}\n${null!==ww&&void 0!==ww?ww:""}`
     }
 
-    function XK(KK) {
-      null === KK && aK++, pK = KK
+    function vw(ww) {
+      null === ww && Kw++, sw = ww
     }
 
-    function VK() {
-      return aK
+    function Ow() {
+      return Kw
     }
 
-    function rK(KK) {
-      const wK = pK;
-      return pK = null, null !== wK && wK.key === KK ? wK.settled : null
+    function Ww(ww) {
+      const dw = sw;
+      return sw = null, null !== dw && dw.key === ww ? dw.settled : null
     }
 
-    function QK(KK, wK, iK, pK) {
-      let aK = !1;
-      const AK = () => {
-        null !== wK && !aK && pK() && (aK = !0, wK())
+    function Sw(ww, dw, xw, sw) {
+      let Kw = !1;
+      const ow = () => {
+        null !== dw && !Kw && sw() && (Kw = !0, dw())
       };
-      null !== wK && setTimeout(AK, 0), KK.then((KK => {
-        AK(), iK(KK)
+      null !== dw && setTimeout(ow, 0), ww.then((ww => {
+        ow(), xw(ww)
       }))
     }
   },
-  13959: (KK, wK, iK) => {
-    iK.r(wK), iK.d(wK, {
-      importClientLoad: () => sK,
-      loadWasmPlay: () => uK,
-      loadWasmPlayAhead: () => YK,
-      loadWasmPreviews: () => qK
+  13719: (ww, dw, xw) => {
+    xw.r(dw), xw.d(dw, {
+      importClientLoad: () => mw,
+      loadWasmPlay: () => Vw,
+      loadWasmPlayAhead: () => Iw,
+      loadWasmPreviews: () => Nw
     });
-    var pK = iK(6776),
-      aK = iK(3705),
-      AK = iK(3178),
-      XK = iK(7898),
-      VK = iK(5956),
-      rK = iK(7927),
-      QK = iK(13967),
-      WK = iK(6566),
-      UK = iK(29);
-    let vK = null;
+    var sw = xw(6703),
+      Kw = xw(3735),
+      ow = xw(3236),
+      vw = xw(7820),
+      Ow = xw(5902),
+      Ww = xw(7855),
+      Sw = xw(13726),
+      Cw = xw(6508),
+      Hw = xw(17);
+    let bw = null;
 
-    function sK() {
-      return Promise.all([iK.e(106), iK.e(122), iK.e(308), iK.e(152), iK.e(172), iK.e(123), iK.e(316), iK.e(305), iK.e(205), iK.e(315), iK.e(84)]).then((() => iK(44496)))
+    function mw() {
+      return Promise.all([xw.e(106), xw.e(122), xw.e(308), xw.e(152), xw.e(172), xw.e(123), xw.e(316), xw.e(305), xw.e(205), xw.e(315), xw.e(84)]).then((() => xw(44536)))
     }
 
-    function jK() {
-      return Promise.all([iK.e(103), iK.e(106), iK.e(122), iK.e(308), iK.e(166), iK.e(152), iK.e(172), iK.e(123), iK.e(316), iK.e(305), iK.e(312), iK.e(290), iK.e(205), iK.e(349), iK.e(335), iK.e(311), iK.e(322), iK.e(315), iK.e(126), iK.e(91)]).then((() => iK(44565)))
+    function Dw() {
+      return Promise.all([xw.e(103), xw.e(106), xw.e(122), xw.e(308), xw.e(166), xw.e(152), xw.e(172), xw.e(123), xw.e(316), xw.e(305), xw.e(312), xw.e(290), xw.e(205), xw.e(349), xw.e(335), xw.e(311), xw.e(322), xw.e(315), xw.e(126), xw.e(91)]).then((() => xw(44596)))
     }
 
-    function tK() {
-      Promise.all([iK.e(102), iK.e(104), iK.e(103), iK.e(105), iK.e(101), iK.e(122), iK.e(347), iK.e(348), iK.e(312), iK.e(111), iK.e(335), iK.e(124), iK.e(307), iK.e(126), iK.e(65)]).then((() => iK(44820))).catch((() => {}))
+    function Yw() {
+      Promise.all([xw.e(102), xw.e(104), xw.e(103), xw.e(105), xw.e(101), xw.e(122), xw.e(347), xw.e(348), xw.e(312), xw.e(111), xw.e(335), xw.e(124), xw.e(307), xw.e(126), xw.e(65)]).then((() => xw(44845))).catch((() => {}))
     }
-    let RK = null,
-      cK = !1;
+    let tw = null,
+      Mw = !1;
 
-    function PK() {
-      iK.e(351).then((() => iK(44871))).then((KK => {
-        KK.loadIconPack()
-      }), (KK => {
-        console.warn("[bloxd-wasm-client] the packed icon files did not load", KK)
+    function nw() {
+      xw.e(351).then((() => xw(44905))).then((ww => {
+        ww.loadIconPack()
+      }), (ww => {
+        console.warn("[bloxd-wasm-client] the packed icon files did not load", ww)
       }))
     }
 
-    function uK() {
-      return XK.c.cancelDownloadForJoin(), (0, VK.e)(), (0, aK.f)(), (0, rK.e)(), (0, AK.i)(), RK = null, (0, WK.i)() && (0, AK.v)(PK), (0, WK.g)() && (cK || (cK = !0, UK.m.subscribe("gameJoined", (() => {
-        RK = null
-      })), UK.m.subscribe("gamePlayable", (() => {
-        RK = performance.now()
-      }))), iK.e(54).then((() => iK(44876))).then((KK => {
+    function Vw() {
+      return vw.e.cancelDownloadForJoin(), (0, Ow.c)(), (0, Kw.f)(), (0, Ww.g)(), (0, ow.h)(), tw = null, (0, Cw.o)() && (0, ow.q)(nw), (0, Cw.k)() && (Mw || (Mw = !0, Hw.m.subscribe("gameJoined", (() => {
+        tw = null
+      })), Hw.m.subscribe("gamePlayable", (() => {
+        tw = performance.now()
+      }))), xw.e(54).then((() => xw(44912))).then((ww => {
         let {
-          startJsHeapCutReport: wK
-        } = KK;
-        wK(RK)
-      })).catch((KK => {
-        console.warn("[bloxd-wasm-client] ios_jsheap_cut_v1's MiB did not start", KK)
-      }))), tK(), sK().then((KK => {
+          startJsHeapCutReport: dw
+        } = ww;
+        dw(tw)
+      })).catch((ww => {
+        console.warn("[bloxd-wasm-client] ios_jsheap_cut_v1's MiB did not start", ww)
+      }))), Yw(), mw().then((ww => {
         let {
-          startJoinLoad: wK
-        } = KK;
-        wK()
-      }), (() => {})), vK ??= jK().then((KK => ((0, QK.h)("phase_chunk"), KK.startWasmPlay(), (0, QK.h)("phase_start"), KK.followPageUiPack((KK => {
-        pK.c.showGamePack(KK)
-      })), KK)), (KK => {
-        throw vK = null, KK
-      })), vK
+          startJoinLoad: dw
+        } = ww;
+        dw()
+      }), (() => {})), bw ??= Dw().then((ww => ((0, Sw.e)("phase_chunk"), ww.startWasmPlay(), (0, Sw.e)("phase_start"), ww.followPageUiPack((ww => {
+        sw.b.showGamePack(ww)
+      })), ww)), (ww => {
+        throw bw = null, ww
+      })), bw
     }
 
-    function YK() {
-      return tK(), iK.e(161).then((() => iK(44878))).catch((() => {})), jK().then((() => {
-        (0, QK.h)("phase_chunk")
+    function Iw() {
+      return Yw(), xw.e(161).then((() => xw(44920))).catch((() => {})), Dw().then((() => {
+        (0, Sw.e)("phase_chunk")
       }))
     }
 
-    function qK() {
-      return jK().then((KK => {
-        KK.startWasmPreviews(), KK.prefetchWasmPreviews()
+    function Nw() {
+      return Dw().then((ww => {
+        ww.startWasmPreviews(), ww.prefetchWasmPreviews()
       }))
     }
   },
-  13976: (KK, wK, iK) => {
-    iK.d(wK, {
-      d: () => QK,
-      h: () => WK
+  13734: (ww, dw, xw) => {
+    xw.d(dw, {
+      d: () => Sw,
+      h: () => Cw
     });
-    var pK = iK(414),
-      aK = iK(2512),
-      AK = iK(6880),
-      XK = iK(7375),
-      VK = iK(2471);
-    const rK = new WeakSet;
+    var sw = xw(456),
+      Kw = xw(2606),
+      ow = xw(6820),
+      vw = xw(7323),
+      Ow = xw(2572);
+    const Ww = new WeakSet;
 
-    function QK(KK) {
-      return !0 !== KK.VK && !(0, VK.e)(KK.error)
+    function Sw(ww) {
+      return !0 !== ww.Sw && !(0, Ow.b)(ww.error)
     }
 
-    function WK(KK) {
-      const wK = KK.asError(),
+    function Cw(ww) {
+      const dw = ww.asError(),
         {
-          debugResult: iK
-        } = wK;
-      if (rK.has(iK) || !QK(iK)) return;
-      rK.add(iK), console.log("Failed to join lobby:", wK.message);
-      const VK = "timedOut" === iK.gameServerUnreachable;
-      (0, aK.reportClientError)("matchmake_failed", wK.message, VK ? "CONNECT_TO_GAME_SERVER_TIMEOUT" : pK.m[wK.code]);
+          debugResult: xw
+        } = dw;
+      if (Ww.has(xw) || !Sw(xw)) return;
+      Ww.add(xw), console.log("Failed to join lobby:", dw.message);
+      const Ow = "timedOut" === xw.gameServerUnreachable;
+      (0, Kw.reportClientError)("matchmake_failed", dw.message, Ow ? "CONNECT_TO_GAME_SERVER_TIMEOUT" : sw.n[dw.code]);
       const {
-        error: WK
-      } = iK;
-      if (WK instanceof AK.j && "default" !== WK.packSource) {
-        const KK = (0, XK.g)("js", "game" === WK.packSource ? "game" : "page", (0, XK.i)(WK));
-        (0, aK.reportClientError)("texture_pack", WK, KK)
+        error: Cw
+      } = xw;
+      if (Cw instanceof ow.m && "default" !== Cw.packSource) {
+        const ww = (0, vw.f)("js", "game" === Cw.packSource ? "game" : "page", (0, vw.h)(Cw));
+        (0, Kw.reportClientError)("texture_pack", Cw, ww)
       }
     }
   },
-  13988: (KK, wK, iK) => {
-    iK.d(wK, {
-      b: () => vK,
-      d: () => rK,
-      f: () => QK,
-      g: () => UK,
-      i: () => sK
+  13747: (ww, dw, xw) => {
+    xw.d(dw, {
+      d: () => bw,
+      e: () => Ww,
+      f: () => Sw,
+      i: () => Hw,
+      k: () => mw
     });
-    var pK = iK(414),
-      aK = iK(1536),
-      AK = iK(2509);
-    const XK = 5e3;
+    var sw = xw(456),
+      Kw = xw(1612),
+      ow = xw(2602);
+    const vw = 5e3;
 
-    function VK(KK) {
-      return KK.code !== pK.m.REQUEST_TO_MATCHMAKING || !0 === KK.debugResult.VK ? null : void 0 !== KK.debugResult.error ? (0, AK.d)(KK.debugResult.error) ? "unreachable" : null : KK.message === pK.q || KK.message === pK.j ? "noServer" : null
+    function Ow(ww) {
+      return ww.code !== sw.n.REQUEST_TO_MATCHMAKING || !0 === ww.debugResult.Sw ? null : void 0 !== ww.debugResult.error ? (0, ow.b)(ww.debugResult.error) ? "unreachable" : null : ww.message === sw.p || ww.message === sw.m ? "noServer" : null
     }
 
-    function rK(KK, wK) {
-      return aK.c.errorWithCode(KK, pK.m.REQUEST_TO_MATCHMAKING, {
+    function Ww(ww, dw) {
+      return Kw.b.errorWithCode(ww, sw.n.REQUEST_TO_MATCHMAKING, {
         severity: "low",
-        ...void 0 !== wK && Number.isFinite(wK) ? {
-          retryAfterMs: wK
+        ...void 0 !== dw && Number.isFinite(dw) ? {
+          retryAfterMs: dw
         } : {}
       })
     }
 
-    function QK(KK) {
-      return aK.c.errorWithCode(String(KK), pK.m.REQUEST_TO_MATCHMAKING, {
-        error: KK,
+    function Sw(ww) {
+      return Kw.b.errorWithCode(String(ww), sw.n.REQUEST_TO_MATCHMAKING, {
+        error: ww,
         severity: "medium"
       })
     }
-    const WK = new WeakSet;
+    const Cw = new WeakSet;
 
-    function UK(KK) {
-      WK.add(KK)
+    function Hw(ww) {
+      Cw.add(ww)
     }
-    class vK {
-      constructor(KK, wK) {
-        this.joinSignal = KK, this.onWaiting = wK, this.deadline = null, this.transientDeadline = null, this.restartWaits = 0, this.transientWaits = 0, this.shownWaiting = !1, WK.has(KK) && (this.deadline = performance.now(), this.transientDeadline = this.deadline)
+    class bw {
+      constructor(ww, dw) {
+        this.joinSignal = ww, this.onWaiting = dw, this.deadline = null, this.transientDeadline = null, this.restartWaits = 0, this.transientWaits = 0, this.shownWaiting = !1, Cw.has(ww) && (this.deadline = performance.now(), this.transientDeadline = this.deadline)
       }
-      async waitToAskAgain(KK) {
-        let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      async waitToAskAgain(ww) {
+        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
         if (this.joinSignal.aborted) return "left";
-        const iK = function(KK, wK) {
-            let iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
-            const pK = Math.min(Math.max(KK * 2 ** wK, 2e3), 15e3);
-            return Math.round(pK * (.75 + .5 * iK()))
-          }(KK, null === wK ? this.restartWaits : this.transientWaits),
-          pK = performance.now();
-        let aK;
-        return null === wK ? (this.deadline ??= pK + 18e4, aK = this.deadline) : (this.transientDeadline ??= wK + 6e4, aK = this.transientDeadline), pK + iK > aK ? "over" : (null === wK ? (this.restartWaits++, this.shownWaiting = !0, this.onWaiting(!0)) : this.transientWaits++, await
-          function(KK, wK) {
-            if (wK.aborted) return Promise.resolve(!1);
-            return new Promise((iK => {
-              const pK = () => {
-                  clearTimeout(aK), iK(!1)
+        const xw = function(ww, dw) {
+            let xw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
+            const sw = Math.min(Math.max(ww * 2 ** dw, 2e3), 15e3);
+            return Math.round(sw * (.75 + .5 * xw()))
+          }(ww, null === dw ? this.restartWaits : this.transientWaits),
+          sw = performance.now();
+        let Kw;
+        return null === dw ? (this.deadline ??= sw + 18e4, Kw = this.deadline) : (this.transientDeadline ??= dw + 6e4, Kw = this.transientDeadline), sw + xw > Kw ? "over" : (null === dw ? (this.restartWaits++, this.shownWaiting = !0, this.onWaiting(!0)) : this.transientWaits++, await
+          function(ww, dw) {
+            if (dw.aborted) return Promise.resolve(!1);
+            return new Promise((xw => {
+              const sw = () => {
+                  clearTimeout(Kw), xw(!1)
                 },
-                aK = setTimeout((() => {
-                  wK.removeEventListener("abort", pK), iK(!0)
-                }), KK);
-              wK.addEventListener("abort", pK, {
+                Kw = setTimeout((() => {
+                  dw.removeEventListener("abort", sw), xw(!0)
+                }), ww);
+              dw.addEventListener("abort", sw, {
                 once: !0
               })
             }))
-          }(iK, this.joinSignal) ? "again" : "left")
+          }(xw, this.joinSignal) ? "again" : "left")
       }
       placed() {
         this.shownWaiting && this.onWaiting(!1)
       }
     }
-    async function sK(KK, wK, iK) {
-      let pK = KK,
-        AK = !1;
+    async function mw(ww, dw, xw) {
+      let sw = ww,
+        ow = !1;
       for (;;) {
-        var rK;
-        if (!pK.result.isError()) return iK.placed(), pK;
-        const KK = pK.result.asError(),
+        var Ww;
+        if (!sw.result.isError()) return xw.placed(), sw;
+        const ww = sw.result.asError(),
           {
-            retryAfterMs: QK,
-            ...WK
-          } = KK.debugResult,
-          UK = void 0 === QK ? VK(KK) : null;
-        if (void 0 === QK && null === UK) return pK;
-        const vK = await iK.waitToAskAgain(null !== QK && void 0 !== QK ? QK : XK, null === UK ? null : null !== (rK = pK.askedAt) && void 0 !== rK ? rK : pK.at);
-        if ("left" === vK) return null;
-        if ("over" === vK) {
-          if (null !== UK && !AK) return pK;
+            retryAfterMs: Sw,
+            ...Cw
+          } = ww.debugResult,
+          Hw = void 0 === Sw ? Ow(ww) : null;
+        if (void 0 === Sw && null === Hw) return sw;
+        const bw = await xw.waitToAskAgain(null !== Sw && void 0 !== Sw ? Sw : vw, null === Hw ? null : null !== (Ww = sw.askedAt) && void 0 !== Ww ? Ww : sw.at);
+        if ("left" === bw) return null;
+        if ("over" === bw) {
+          if (null !== Hw && !ow) return sw;
           return {
-            result: aK.c.errorWithCode(KK.message, KK.code, {
-              ...WK,
+            result: Kw.b.errorWithCode(ww.message, ww.code, {
+              ...Cw,
               serverWaitEnded: !0
             }),
-            at: pK.at,
-            askedAt: pK.askedAt
+            at: sw.at,
+            askedAt: sw.askedAt
           }
         }
-        AK ||= null !== UK, pK = await wK("unreachable" === UK)
+        ow ||= null !== Hw, sw = await dw("unreachable" === Hw)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

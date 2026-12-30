@@ -1,72 +1,72 @@
 export const id = 123;
 export const ids = [123];
 export const modules = {
-  8645: (KK, wK, iK) => {
-    iK.d(wK, {
-      $: () => dK,
-      $b: () => BK,
-      A: () => PK,
-      Bb: () => OK,
-      Cc: () => Kw,
-      D: () => cK,
-      Db: () => QK,
-      Ec: () => ww,
-      F: () => JK,
-      Hb: () => hK,
-      Hc: () => oK,
-      Ib: () => HK,
-      J: () => Vw,
-      Jb: () => yK,
-      Kc: () => FK,
-      L: () => jK,
-      Lc: () => Aw,
-      Mb: () => SK,
-      N: () => eK,
-      Nc: () => aK,
-      Ob: () => mK,
-      Qc: () => Qw,
-      R: () => Xw,
-      Sb: () => zK,
-      Tb: () => TK,
-      Ub: () => aw,
-      V: () => RK,
-      X: () => fK,
-      Yb: () => iw,
-      ac: () => GK,
-      cb: () => XK,
-      dc: () => lK,
-      e: () => LK,
-      g: () => IK,
-      gb: () => VK,
-      hc: () => EK,
-      i: () => qK,
-      jb: () => pK,
-      k: () => gK,
-      lc: () => NK,
-      mb: () => AK,
-      nb: () => MK,
-      o: () => uK,
-      ob: () => Ww,
-      oc: () => bK,
-      p: () => YK,
-      pc: () => xK,
-      q: () => tK,
-      qb: () => vK,
-      s: () => DK,
-      sc: () => ZK,
-      tb: () => sK,
-      u: () => CK,
-      vb: () => UK,
-      w: () => rw,
-      wc: () => kK,
-      xb: () => WK,
-      xc: () => pw,
-      yb: () => rK,
-      zc: () => nK
+  8527: (ww, dw, xw) => {
+    xw.d(dw, {
+      $: () => hw,
+      A: () => Sd,
+      Ac: () => Kd,
+      Bb: () => Ww,
+      C: () => nw,
+      Db: () => jw,
+      E: () => Mw,
+      Ec: () => gw,
+      F: () => aw,
+      Fb: () => Sw,
+      Gc: () => dd,
+      I: () => Wd,
+      Ib: () => Jw,
+      Ic: () => xd,
+      Jb: () => fw,
+      Kc: () => rw,
+      Lb: () => Rw,
+      M: () => Dw,
+      Nc: () => lw,
+      P: () => uw,
+      Pb: () => ew,
+      Qc: () => vd,
+      Rb: () => Gw,
+      Sb: () => zw,
+      T: () => Od,
+      Tb: () => Fw,
+      Uc: () => Kw,
+      Wc: () => Cd,
+      X: () => tw,
+      Xb: () => od,
+      Y: () => qw,
+      Zb: () => sd,
+      b: () => Ew,
+      bb: () => vw,
+      bc: () => wd,
+      dc: () => Zw,
+      eb: () => Ow,
+      f: () => yw,
+      fc: () => Lw,
+      h: () => Nw,
+      hc: () => Xw,
+      ib: () => sw,
+      jb: () => ow,
+      k: () => Pw,
+      lc: () => pw,
+      mb: () => Aw,
+      n: () => Vw,
+      nb: () => Hd,
+      ob: () => bw,
+      oc: () => Tw,
+      p: () => Iw,
+      qc: () => Qw,
+      r: () => Yw,
+      sb: () => mw,
+      uc: () => kw,
+      v: () => iw,
+      w: () => Uw,
+      wb: () => Hw,
+      xb: () => Cw,
+      xc: () => Bw
     });
-    const pK = 42,
-      aK = 33.333333333333336,
-      AK = {
+    const sw = 42,
+      Kw = 33.333333333333336,
+      ow = {
         AbiVersion: 0,
         Status: 1,
         LastError: 2,
@@ -110,30 +110,30 @@ export const modules = {
         UploadLargestImage: 40,
         GrowthCopyBytes: 41
       },
-      XK = {
+      vw = {
         NotYet: 0,
         Drawn: 1,
         Backstop: 2,
         HeldBackstop: 3
       },
-      VK = {
+      Ow = {
         NotDrawn: 0,
         Drawn: 1,
         Paced: 2
       },
-      rK = {
+      Ww = {
         Refused: 0,
         Drawn: 1,
         Paced: 2,
         NotDrawn: 3
       },
-      QK = {
+      Sw = {
         AheadMask: 15,
         Defaulted: 128,
         LagsShift: 8,
         CountMask: 4095
       },
-      WK = {
+      Cw = {
         TerrainDrawn: 1,
         ChunkRequested: 2,
         ChunkStored: 4,
@@ -145,13 +145,13 @@ export const modules = {
         PlacedLateNear: 1024,
         PlacedLateFar: 2048
       },
-      UK = {
+      Hw = {
         PlayerBound: 32,
         JoinPreload: 64,
         ProgramsAlone: 4096
       },
-      vK = 22,
-      sK = {
+      bw = 22,
+      mw = {
         ChunksReceived: 0,
         ChunksStored: 1,
         JobsSent: 2,
@@ -175,13 +175,13 @@ export const modules = {
         ChunksWanted: 20,
         JobsQueued: 21
       },
-      jK = {
+      Dw = {
         Look: 0,
         Remesh: 1,
         CameraSet: 2,
         Break: 3
       },
-      tK = {
+      Yw = {
         Block: 0,
         CanChange: 1,
         Rule: 2,
@@ -194,27 +194,27 @@ export const modules = {
         BreakHeld: 16,
         Words: 17
       },
-      RK = {
+      tw = {
         Default: 0,
         Cell: 1,
         Area: 2,
         Type: 3
       },
-      cK = {
+      Mw = {
         Length: 1,
         NotFinite: 2,
         ZeroDirection: 3,
         OutOfRange: 4,
         UnknownKind: 5
       },
-      PK = {
+      nw = {
         SetCamDir: 1,
         SetCameraZoom: 2,
         PlayerZoom: 3,
         ForcedDirection: 4,
         ScriptedPose: 449
       },
-      uK = {
+      Vw = {
         Leaves: 1,
         SnowDrop: 2,
         SnowFlurry: 4,
@@ -225,7 +225,7 @@ export const modules = {
         CrystalGlint: 128,
         OreGlint: 256
       },
-      YK = {
+      Iw = {
         LabLow: 0,
         Default: 1,
         High: 2,
@@ -233,17 +233,17 @@ export const modules = {
         Phone: 4,
         PhoneLowPack: 5
       },
-      qK = {
+      Nw = {
         LowPack: 0,
         Phone: 0,
         PhoneLowPack: 0
       },
-      gK = 16,
-      IK = 524288,
-      LK = 1048576,
-      HK = 8,
-      hK = 1,
-      NK = {
+      Pw = 16,
+      yw = 524288,
+      Ew = 1048576,
+      fw = 8,
+      Jw = 1,
+      pw = {
         Edit: 0,
         Sent: 1,
         Done: 2,
@@ -254,22 +254,22 @@ export const modules = {
         Stale: 7,
         Audit: 8
       },
-      bK = {
+      Tw = {
         Empty: 1,
         OldGeneration: 2,
         Waiting: 4,
         KeptLast: 8
       },
-      CK = 6,
-      DK = 1,
-      JK = {
+      Uw = 6,
+      iw = 1,
+      aw = {
         SetCamDir: 0,
         Forced: 1,
         ScriptedTake: 2,
         ScriptedPose: 3,
         ScriptedRelease: 4
       },
-      MK = {
+      Aw = {
         KeyDown: 1,
         KeyUp: 2,
         MouseMove: 3,
@@ -297,12 +297,12 @@ export const modules = {
         PadLook: 25,
         EnvPrefs: 32
       },
-      OK = {
+      jw = {
         Frame: 1,
         Open: 2,
         Close: 3
       },
-      dK = {
+      hw = {
         RawMessage: 1,
         CoreErrors: 2,
         LocalHurt: 16,
@@ -356,7 +356,7 @@ export const modules = {
         RenderReload: 3,
         TerrainTexturesWanted: 4
       },
-      fK = {
+      qw = {
         EntityInfo: 1,
         EntityTable: 2,
         CoreErrors: 4,
@@ -366,10 +366,10 @@ export const modules = {
         PlayerHud: 64,
         GameCalls: 128
       },
-      eK = 4,
-      oK = 4,
-      FK = 65535,
-      ZK = {
+      uw = 4,
+      rw = 4,
+      lw = 65535,
+      kw = {
         Open: 1,
         TooLarge: 2,
         NothingStaged: 3,
@@ -382,7 +382,7 @@ export const modules = {
         ModuleTrap: 10,
         Port: 11
       },
-      xK = {
+      Qw = {
         Busy: 0,
         Range: 1,
         OtherBody: 2,
@@ -390,12 +390,12 @@ export const modules = {
         Corrupt: 4,
         Ended: 5
       },
-      yK = 88,
-      zK = 0,
-      SK = 24,
-      mK = 48,
-      TK = 80,
-      GK = {
+      Rw = 88,
+      zw = 0,
+      ew = 24,
+      Gw = 48,
+      Fw = 80,
+      Zw = {
         FilePartDone: 526,
         FileDone: 527,
         Control: 528,
@@ -406,18 +406,18 @@ export const modules = {
         Killfeed: 533,
         Session: 534
       },
-      EK = {
+      Xw = {
         ToggleRecording: 0,
         SaveClip: 1,
         ViewerOpened: 2,
         ViewerClosed: 3
       },
-      kK = {
+      Bw = {
         Clip: 0,
         Recording: 1,
         Edited: 2
       },
-      lK = {
+      Lw = {
         RecordingStarted: 0,
         RecordingStopped: 1,
         RecordingDiscarded: 2,
@@ -435,34 +435,34 @@ export const modules = {
         SaveFailed: 14,
         RecordingTurnedOff: 15
       },
-      nK = {
+      gw = {
         Cleared: 0,
         Text: 1,
         Int: 2,
         Double: 3
       },
-      BK = 65535,
-      Kw = {
+      wd = 65535,
+      dd = {
         FlyingText: 1,
         PlayerKilled: 2,
         Killfeed: 3
       },
-      ww = {
+      xd = {
         None: 0,
         Paused: 1,
         Playing: 2,
         Cropping: 3,
         Loading: 4
       },
-      iw = 2,
-      pw = {
+      sd = 2,
+      Kd = {
         UiText: 0,
         Environment: 6,
         Hud: 12,
         Count: 19
       },
-      aw = ["RightInfoText", "middleTextTop", "middleTextUpper", "middleTextLower", "crosshairText", "headerChips", "skyBox", "fogColourOverride", "fogChunkDistanceOverride", "cameraTint", "fogOnSkybox", "fogBlockDistanceOverride", "_health", "_totalMaxHealth", "_shield", "maxShield", "_aura", "auraPerLevel", "maxAuraLevel"],
-      Aw = {
+      od = ["RightInfoText", "middleTextTop", "middleTextUpper", "middleTextLower", "crosshairText", "headerChips", "skyBox", "fogColourOverride", "fogChunkDistanceOverride", "cameraTint", "fogOnSkybox", "fogBlockDistanceOverride", "_health", "_totalMaxHealth", "_shield", "maxShield", "_aura", "auraPerLevel", "maxAuraLevel"],
+      vd = {
         SkyTable: 600,
         SkyImagesReady: 601,
         SkyTableHeaderBytes: 8,
@@ -476,7 +476,7 @@ export const modules = {
         CubeFaces: 6,
         Failed: 0
       },
-      Xw = {
+      Od = {
         Bytes: 88,
         Inclination: 0,
         Turbidity: 1,
@@ -503,7 +503,7 @@ export const modules = {
         PresentAt: 80,
         FlagsAt: 84
       },
-      Vw = {
+      Wd = {
         None: 0,
         InputOverCapacity: 1,
         InputTruncated: 2,
@@ -661,8 +661,8 @@ export const modules = {
         ReplayDrops: 87,
         ReplayRecorderDrops: 304
       },
-      rw = 8,
-      Qw = {
+      Sd = 8,
+      Cd = {
         GameCodeMessage: 4,
         NewOtherEntitySettings: 23,
         NewClientOptions: 37,
@@ -688,120 +688,120 @@ export const modules = {
         WorldVariation: 5,
         EditItemCraftingRecipes: 78
       },
-      Ww = ["interactionPrompt", "showDamageAmounts", "killfeedColour", "colorInLobbyLeaderboard", "lobbyLeaderboardValues", "lobbyLeaderboardTags", "alwaysInInterest"]
+      Hd = ["interactionPrompt", "showDamageAmounts", "killfeedColour", "colorInLobbyLeaderboard", "lobbyLeaderboardValues", "lobbyLeaderboardTags", "alwaysInInterest"]
   },
-  39700: (KK, wK, iK) => {
-    iK.d(wK, {
-      b: () => QK,
-      f: () => WK,
-      i: () => XK
+  39785: (ww, dw, xw) => {
+    xw.d(dw, {
+      d: () => Sw,
+      h: () => Cw,
+      j: () => vw
     });
-    var pK = iK(96),
-      aK = iK(746),
-      AK = iK(6655);
+    var sw = xw(106),
+      Kw = xw(850),
+      ow = xw(6582);
 
-    function XK(KK, wK, iK) {
-      if ("webgpu" === KK) return iK ? ((0, pK.seedGpuVendor)(iK), {
-        vendor: iK,
+    function vw(ww, dw, xw) {
+      if ("webgpu" === ww) return xw ? ((0, sw.seedGpuVendor)(xw), {
+        vendor: xw,
         renderer: ""
       }) : null;
       try {
-        const iK = UK(KK, wK);
-        "webgl" === KK && iK && (0, aK.v)(iK);
-        const XK = null === iK || void 0 === iK ? void 0 : iK.getExtension("WEBGL_debug_renderer_info");
-        if (iK && XK) {
-          const KK = String(iK.getParameter(XK.UNMASKED_VENDOR_WEBGL)),
-            wK = String(iK.getParameter(XK.UNMASKED_RENDERER_WEBGL));
-          return (0, pK.seedGpuVendor)(KK), (0, aK.C)(KK, wK), (0, AK.k)(wK), {
-            vendor: KK,
-            renderer: wK
+        const xw = Hw(ww, dw);
+        "webgl" === ww && xw && (0, Kw.y)(xw);
+        const vw = null === xw || void 0 === xw ? void 0 : xw.getExtension("WEBGL_debug_renderer_info");
+        if (xw && vw) {
+          const ww = String(xw.getParameter(vw.UNMASKED_VENDOR_WEBGL)),
+            dw = String(xw.getParameter(vw.UNMASKED_RENDERER_WEBGL));
+          return (0, sw.seedGpuVendor)(ww), (0, Kw.E)(ww, dw), (0, ow.m)(dw), {
+            vendor: ww,
+            renderer: dw
           }
         }
-        iK && (0, aK.C)(String(iK.getParameter(iK.VENDOR)), String(iK.getParameter(iK.RENDERER)))
+        xw && (0, Kw.E)(String(xw.getParameter(xw.VENDOR)), String(xw.getParameter(xw.RENDERER)))
       } catch {}
-      return (0, AK.t)(), null
+      return (0, ow.u)(), null
     }
-    const VK = !0;
-    let rK = !1;
+    const Ow = !0;
+    let Ww = !1;
 
-    function QK(KK) {
-      const wK = [];
+    function Sw(ww) {
+      const dw = [];
       try {
-        const iK = UK("webgl", KK);
-        if (iK) {
-          const KK = iK.getExtension("WEBGL_debug_renderer_info"),
-            pK = [iK.VENDOR, iK.RENDERER, ...KK ? [KK.UNMASKED_VENDOR_WEBGL, KK.UNMASKED_RENDERER_WEBGL] : []];
-          wK.push(...pK.map((KK => String(iK.getParameter(KK)))))
+        const xw = Hw("webgl", ww);
+        if (xw) {
+          const ww = xw.getExtension("WEBGL_debug_renderer_info"),
+            sw = [xw.VENDOR, xw.RENDERER, ...ww ? [ww.UNMASKED_VENDOR_WEBGL, ww.UNMASKED_RENDERER_WEBGL] : []];
+          dw.push(...sw.map((ww => String(xw.getParameter(ww)))))
         }
       } catch {}
-      const iK = wK.join(" ");
-      rK = VK && /PowerVR|Imagination/.test(iK) && iK.includes("ANGLE"), rK && console.info("[rendererGpu] a PowerVR GPU through ANGLE: images come with their mip levels")
+      const xw = dw.join(" ");
+      Ww = Ow && /PowerVR|Imagination/.test(xw) && xw.includes("ANGLE"), Ww && console.info("[rendererGpu] a PowerVR GPU through ANGLE: images come with their mip levels")
     }
 
-    function WK() {
-      return rK
+    function Cw() {
+      return Ww
     }
 
-    function UK(KK, wK) {
-      return "transferControlToOffscreen" in wK ? "webgl" === KK ? wK.getContext("webgl2") : wK.getContext("webgl") : wK.getContext("webgl2")
+    function Hw(ww, dw) {
+      return "transferControlToOffscreen" in dw ? "webgl" === ww ? dw.getContext("webgl2") : dw.getContext("webgl") : dw.getContext("webgl2")
     }
   },
-  39710: (KK, wK, iK) => {
-    iK.d(wK, {
-      e: () => QK,
-      g: () => vK,
-      k: () => UK
+  39799: (ww, dw, xw) => {
+    xw.d(dw, {
+      e: () => Sw,
+      g: () => bw,
+      j: () => Hw
     });
-    var pK = iK(905),
-      aK = iK(6533),
-      AK = iK(96),
-      XK = iK(743),
-      VK = iK(1018);
-    const rK = new Set;
+    var sw = xw(1005),
+      Kw = xw(6474),
+      ow = xw(106),
+      vw = xw(847),
+      Ow = xw(1107);
+    const Ww = new Set;
 
-    function QK() {
-      let KK = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : rK;
-      if (VK.e) return;
-      const wK = (0, AK.pageOperatingSystem)();
-      if ("android" !== wK && "windows" !== wK) return;
-      if ("windows" === wK) {
-        if ((0, VK.d)("webgl_default")) return;
-        return KK => "qualcomm" === (0, AK.normaliseGpuVendor)((0, XK.d)(KK).vendor)
+    function Sw() {
+      let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ww;
+      if (Ow.h) return;
+      const dw = (0, ow.pageOperatingSystem)();
+      if ("android" !== dw && "windows" !== dw) return;
+      if ("windows" === dw) {
+        if ((0, Ow.d)("webgl_default")) return;
+        return ww => "qualcomm" === (0, ow.normaliseGpuVendor)((0, vw.d)(ww).vendor)
       }
-      const iK = (0, pK.q)();
-      return null !== iK && KK.has(iK) ? KK => (0, pK.p)((0, XK.d)(KK).vendor, iK) : "compat" === (0, aK.c)() ? function(KK) {
-        if (null !== KK && aK.b.has(KK)) return;
-        return wK => {
+      const xw = (0, sw.v)();
+      return null !== xw && ww.has(xw) ? ww => (0, sw.s)((0, vw.d)(ww).vendor, xw) : "compat" === (0, Kw.e)() ? function(ww) {
+        if (null !== ww && Kw.b.has(ww)) return;
+        return dw => {
           const {
-            vendor: iK,
-            architecture: VK
-          } = (0, XK.d)(wK);
-          return null !== KK ? function(KK, wK) {
-            return (0, pK.p)(KK, wK) || (0, pK.g)(KK, "") === wK
-          }(iK, KK) : !WK.has((0, AK.normaliseGpuVendor)(iK)) && !aK.b.has((0, pK.g)(iK, VK))
+            vendor: xw,
+            architecture: Ow
+          } = (0, vw.d)(dw);
+          return null !== ww ? function(ww, dw) {
+            return (0, sw.s)(ww, dw) || (0, sw.l)(ww, "") === dw
+          }(xw, ww) : !Cw.has((0, ow.normaliseGpuVendor)(xw)) && !Kw.b.has((0, sw.l)(xw, Ow))
         }
-      }(iK) : void 0
+      }(xw) : void 0
     }
-    const WK = new Set(["arm", "powervr"]);
+    const Cw = new Set(["arm", "powervr"]);
 
-    function UK(KK, wK) {
-      return "override" === KK ? () => !0 : wK()
+    function Hw(ww, dw) {
+      return "override" === ww ? () => !0 : dw()
     }
-    async function vK() {
+    async function bw() {
       try {
-        const KK = QK(),
-          wK = navigator.gpu;
-        if (void 0 === KK || void 0 === wK) return !1;
-        const iK = await (0, XK.l)(wK, {
+        const ww = Sw(),
+          dw = navigator.gpu;
+        if (void 0 === ww || void 0 === dw) return !1;
+        const xw = await (0, vw.m)(dw, {
           seed: !1,
-          compatibility: KK
+          compatibility: ww
         });
-        return "string" !== typeof iK && iK.compatibility && !(0, XK.f)(iK.adapter)
-      } catch (KK) {
-        return console.error("WebGPU compatibility-mode adapter request failed.", KK), !1
+        return "string" !== typeof xw && xw.compatibility && !(0, vw.j)(xw.adapter)
+      } catch (ww) {
+        return console.error("WebGPU compatibility-mode adapter request failed.", ww), !1
       }
     }
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

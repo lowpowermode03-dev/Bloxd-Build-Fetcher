@@ -1,105 +1,105 @@
 export const id = 376;
 export const ids = [376];
 export const modules = {
-  55713: (KK, wK, iK) => {
-    iK.r(wK), iK.d(wK, {
-      _IESTextureLoader: () => VK
+  55568: (ww, dw, xw) => {
+    xw.r(dw), xw.d(dw, {
+      _IESTextureLoader: () => Ow
     });
-    var pK = iK(43912);
+    var sw = xw(43944);
 
-    function aK(KK) {
-      return KK.split(" ").filter((KK => "" !== KK)).map((KK => parseFloat(KK)))
+    function Kw(ww) {
+      return ww.split(" ").filter((ww => "" !== ww)).map((ww => parseFloat(ww)))
     }
 
-    function AK(KK, wK, iK) {
-      for (; iK.length !== wK;) {
-        const wK = aK(KK.lines[KK.index++]);
-        iK.push(...wK)
+    function ow(ww, dw, xw) {
+      for (; xw.length !== dw;) {
+        const dw = Kw(ww.lines[ww.index++]);
+        xw.push(...dw)
       }
     }
 
-    function XK(KK, wK, iK) {
-      let aK = 0,
-        AK = 0,
-        XK = 0,
-        VK = 0,
-        rK = 0,
-        QK = 0;
-      for (let pK = 0; pK < KK.numberOfHorizontalAngles - 1; pK++)
-        if (iK < KK.horizontalAngles[pK + 1] || pK === KK.numberOfHorizontalAngles - 2) {
-          AK = pK, XK = KK.horizontalAngles[pK], VK = KK.horizontalAngles[pK + 1];
+    function vw(ww, dw, xw) {
+      let Kw = 0,
+        ow = 0,
+        vw = 0,
+        Ow = 0,
+        Ww = 0,
+        Sw = 0;
+      for (let sw = 0; sw < ww.numberOfHorizontalAngles - 1; sw++)
+        if (xw < ww.horizontalAngles[sw + 1] || sw === ww.numberOfHorizontalAngles - 2) {
+          ow = sw, vw = ww.horizontalAngles[sw], Ow = ww.horizontalAngles[sw + 1];
           break
-        } for (let pK = 0; pK < KK.numberOfVerticalAngles - 1; pK++)
-        if (wK < KK.verticalAngles[pK + 1] || pK === KK.numberOfVerticalAngles - 2) {
-          aK = pK, rK = KK.verticalAngles[pK], QK = KK.verticalAngles[pK + 1];
+        } for (let sw = 0; sw < ww.numberOfVerticalAngles - 1; sw++)
+        if (dw < ww.verticalAngles[sw + 1] || sw === ww.numberOfVerticalAngles - 2) {
+          Kw = sw, Ww = ww.verticalAngles[sw], Sw = ww.verticalAngles[sw + 1];
           break
-        } const WK = VK - XK,
-        UK = QK - rK;
-      if (0 === UK) return 0;
-      const vK = 0 === WK ? 0 : (iK - XK) / WK,
-        sK = (wK - rK) / UK,
-        jK = 0 === WK ? AK : AK + 1,
-        tK = (0, pK.j)(KK.candelaValues[AK][aK], KK.candelaValues[jK][aK], vK),
-        RK = (0, pK.j)(KK.candelaValues[AK][aK + 1], KK.candelaValues[jK][aK + 1], vK);
-      return (0, pK.j)(tK, RK, sK)
+        } const Cw = Ow - vw,
+        Hw = Sw - Ww;
+      if (0 === Hw) return 0;
+      const bw = 0 === Cw ? 0 : (xw - vw) / Cw,
+        mw = (dw - Ww) / Hw,
+        Dw = 0 === Cw ? ow : ow + 1,
+        Yw = (0, sw.k)(ww.candelaValues[ow][Kw], ww.candelaValues[Dw][Kw], bw),
+        tw = (0, sw.k)(ww.candelaValues[ow][Kw + 1], ww.candelaValues[Dw][Kw + 1], bw);
+      return (0, sw.k)(Yw, tw, mw)
     }
-    class VK {
+    class Ow {
       constructor() {
         this.supportCascades = !1
       }
       loadCubeData() {
         throw ".ies not supported in Cube."
       }
-      loadData(KK, wK, iK) {
-        const pK = function(KK) {
-          const wK = {
-              lines: new TextDecoder("utf-8").decode(KK).split("\n"),
+      loadData(ww, dw, xw) {
+        const sw = function(ww) {
+          const dw = {
+              lines: new TextDecoder("utf-8").decode(ww).split("\n"),
               index: 0
             },
-            iK = {
-              version: wK.lines[0],
+            xw = {
+              version: dw.lines[0],
               candelaValues: [],
               horizontalAngles: [],
               verticalAngles: [],
               numberOfHorizontalAngles: 0,
               numberOfVerticalAngles: 0
             };
-          for (wK.index = 1; wK.lines.length > 0 && !wK.lines[wK.index].includes("TILT=");) wK.index++;
-          wK.lines[wK.index].includes("INCLUDE"), wK.index++;
-          const pK = aK(wK.lines[wK.index++]);
-          iK.numberOfLights = pK[0], iK.lumensPerLamp = pK[1], iK.numberOfVerticalAngles = pK[3], iK.numberOfHorizontalAngles = pK[4], iK.photometricType = pK[5], iK.unitsType = pK[6], iK.width = pK[7], iK.length = pK[8], iK.height = pK[9], wK.index++;
-          for (let aK = 0; aK < iK.numberOfHorizontalAngles; aK++) iK.candelaValues[aK] = [];
-          AK(wK, iK.numberOfVerticalAngles, iK.verticalAngles), AK(wK, iK.numberOfHorizontalAngles, iK.horizontalAngles);
-          for (let aK = 0; aK < iK.numberOfHorizontalAngles; aK++) AK(wK, iK.numberOfVerticalAngles, iK.candelaValues[aK]);
-          let VK = -1;
-          for (let aK = 0; aK < iK.numberOfHorizontalAngles; aK++)
-            for (let KK = 0; KK < iK.numberOfVerticalAngles; KK++) VK = Math.max(VK, iK.candelaValues[aK][KK]);
-          if (VK > 0)
-            for (let aK = 0; aK < iK.numberOfHorizontalAngles; aK++)
-              for (let KK = 0; KK < iK.numberOfVerticalAngles; KK++) iK.candelaValues[aK][KK] /= VK;
-          const rK = 180,
-            QK = 360,
-            WK = new Float32Array(64800),
-            UK = iK.horizontalAngles[0],
-            vK = iK.horizontalAngles[iK.numberOfHorizontalAngles - 1];
-          for (let aK = 0; aK < 64800; aK++) {
-            let KK = aK % QK;
-            const wK = Math.floor(aK / QK);
-            vK - UK !== 0 && (KK < UK || KK >= vK) && (KK %= 2 * vK, KK > vK && (KK = 2 * vK - KK)), WK[wK + KK * rK] = XK(iK, wK, KK)
+          for (dw.index = 1; dw.lines.length > 0 && !dw.lines[dw.index].includes("TILT=");) dw.index++;
+          dw.lines[dw.index].includes("INCLUDE"), dw.index++;
+          const sw = Kw(dw.lines[dw.index++]);
+          xw.numberOfLights = sw[0], xw.lumensPerLamp = sw[1], xw.numberOfVerticalAngles = sw[3], xw.numberOfHorizontalAngles = sw[4], xw.photometricType = sw[5], xw.unitsType = sw[6], xw.width = sw[7], xw.length = sw[8], xw.height = sw[9], dw.index++;
+          for (let Kw = 0; Kw < xw.numberOfHorizontalAngles; Kw++) xw.candelaValues[Kw] = [];
+          ow(dw, xw.numberOfVerticalAngles, xw.verticalAngles), ow(dw, xw.numberOfHorizontalAngles, xw.horizontalAngles);
+          for (let Kw = 0; Kw < xw.numberOfHorizontalAngles; Kw++) ow(dw, xw.numberOfVerticalAngles, xw.candelaValues[Kw]);
+          let Ow = -1;
+          for (let Kw = 0; Kw < xw.numberOfHorizontalAngles; Kw++)
+            for (let ww = 0; ww < xw.numberOfVerticalAngles; ww++) Ow = Math.max(Ow, xw.candelaValues[Kw][ww]);
+          if (Ow > 0)
+            for (let Kw = 0; Kw < xw.numberOfHorizontalAngles; Kw++)
+              for (let ww = 0; ww < xw.numberOfVerticalAngles; ww++) xw.candelaValues[Kw][ww] /= Ow;
+          const Ww = 180,
+            Sw = 360,
+            Cw = new Float32Array(64800),
+            Hw = xw.horizontalAngles[0],
+            bw = xw.horizontalAngles[xw.numberOfHorizontalAngles - 1];
+          for (let Kw = 0; Kw < 64800; Kw++) {
+            let ww = Kw % Sw;
+            const dw = Math.floor(Kw / Sw);
+            bw - Hw !== 0 && (ww < Hw || ww >= bw) && (ww %= 2 * bw, ww > bw && (ww = 2 * bw - ww)), Cw[dw + ww * Ww] = vw(xw, dw, ww)
           }
           return {
             width: 180,
             height: 1,
-            data: WK
+            data: Cw
           }
-        }(new Uint8Array(KK.buffer, KK.byteOffset, KK.byteLength));
-        iK(pK.width, pK.height, !!wK.useMipMaps, !1, (() => {
-          const KK = wK.RY();
-          wK.type = 1, wK.format = 6, wK._gammaSpace = !1, KK._uploadDataToTextureDirectly(wK, pK.data)
+        }(new Uint8Array(ww.buffer, ww.byteOffset, ww.byteLength));
+        xw(sw.width, sw.height, !!dw.useMipMaps, !1, (() => {
+          const ww = dw.RY();
+          dw.type = 1, dw.format = 6, dw._gammaSpace = !1, ww._uploadDataToTextureDirectly(dw, sw.data)
         }))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

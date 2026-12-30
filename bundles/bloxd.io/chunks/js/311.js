@@ -1,282 +1,282 @@
 export const id = 311;
 export const ids = [311];
 export const modules = {
-  44792: (KK, wK, iK) => {
-    iK.d(wK, {
-      b: () => UK
+  44812: (ww, dw, xw) => {
+    xw.d(dw, {
+      c: () => Hw
     });
-    var pK = iK(1625),
-      aK = iK(1208);
-    const AK = "canvas gave no texture",
-      XK = 8,
-      VK = 5,
-      rK = "canvasTextureLines",
-      QK = /^(game|preview) (missing|back|long) (none|threw|stuck) (\d+) (\d+)$/;
+    var sw = xw(1696),
+      Kw = xw(1279);
+    const ow = "canvas gave no texture",
+      vw = 8,
+      Ow = 5,
+      Ww = "canvasTextureLines",
+      Sw = /^(game|preview) (missing|back|long) (none|threw|stuck) (\d+) (\d+)$/;
 
-    function WK(KK) {
+    function Cw(ww) {
       try {
-        var wK;
-        const iK = Number(null !== (wK = sessionStorage.getItem(rK)) && void 0 !== wK ? wK : 0);
-        return iK < ("preview" === KK ? VK : XK) && (sessionStorage.setItem(rK, String(iK + 1)), !0)
+        var dw;
+        const xw = Number(null !== (dw = sessionStorage.getItem(Ww)) && void 0 !== dw ? dw : 0);
+        return xw < ("preview" === ww ? Ow : vw) && (sessionStorage.setItem(Ww, String(xw + 1)), !0)
       } catch {
         return !1
       }
     }
 
-    function UK(KK) {
-      var wK;
-      let iK = null === KK || void 0 === KK || null === (wK = KK.Qk) || void 0 === wK ? void 0 : wK.call(KK);
-      for (; void 0 !== iK;) {
-        var XK, VK;
-        const [, wK, rK, UK, vK, sK] = null !== (XK = QK.exec(iK)) && void 0 !== XK ? XK : [];
-        void 0 !== wK && WK(wK) && (0, pK.logClientLineFromEveryPage)(AK, {
-          ...(0, aK.e)(),
-          canvas: wK,
-          what: rK,
-          why: UK,
-          frames: vK,
-          ms: sK
-        }), iK = null === KK || void 0 === KK || null === (VK = KK.Qk) || void 0 === VK ? void 0 : VK.call(KK)
+    function Hw(ww) {
+      var dw;
+      let xw = null === ww || void 0 === ww || null === (dw = ww.uB) || void 0 === dw ? void 0 : dw.call(ww);
+      for (; void 0 !== xw;) {
+        var vw, Ow;
+        const [, dw, Ww, Hw, bw, mw] = null !== (vw = Sw.exec(xw)) && void 0 !== vw ? vw : [];
+        void 0 !== dw && Cw(dw) && (0, sw.logClientLineFromEveryPage)(ow, {
+          ...(0, Kw.d)(),
+          canvas: dw,
+          what: Ww,
+          why: Hw,
+          frames: bw,
+          ms: mw
+        }), xw = null === ww || void 0 === ww || null === (Ow = ww.uB) || void 0 === Ow ? void 0 : Ow.call(ww)
       }
     }
   },
-  44782: (KK, wK, iK) => {
-    iK.d(wK, {
-      d: () => XK,
-      f: () => AK
+  44799: (ww, dw, xw) => {
+    xw.d(dw, {
+      b: () => vw,
+      d: () => ow
     });
-    var pK = iK(3196),
-      aK = iK(140);
+    var sw = xw(3246),
+      Kw = xw(156);
 
-    function AK(KK, wK) {
-      return null !== KK.gameSource && (0, pK.j)(wK, KK.gameSource)
+    function ow(ww, dw) {
+      return null !== ww.gameSource && (0, sw.q)(dw, ww.gameSource)
     }
 
-    function XK(KK, wK) {
-      if (null === KK.gameSource || "" === KK.gameSource || null === wK) return !0;
-      const iK = (0, aK.l)(wK) ? (0, aK.w)(wK) : null;
-      return null !== iK && AK(KK, iK)
+    function vw(ww, dw) {
+      if (null === ww.gameSource || "" === ww.gameSource || null === dw) return !0;
+      const xw = (0, Kw.m)(dw) ? (0, Kw.v)(dw) : null;
+      return null !== xw && ow(ww, xw)
     }
   },
-  44696: (KK, wK, iK) => {
-    iK.d(wK, {
-      e: () => QK
+  44715: (ww, dw, xw) => {
+    xw.d(dw, {
+      e: () => Sw
     });
-    var pK = iK(420);
+    var sw = xw(460);
 
-    function aK(KK, wK) {
+    function Kw(ww, dw) {
       const {
-        width: iK,
-        height: pK
-      } = KK, aK = 32 - Math.clz32(Math.max(iK, pK)), XK = Array.from({
-        length: aK
-      }, ((KK, wK) => [Math.max(iK >> wK, 1), Math.max(pK >> wK, 1)])), VK = new Uint8Array(XK.reduce(((KK, wK) => {
-        let [iK, pK] = wK;
-        return KK + iK * pK * 4
+        width: xw,
+        height: sw
+      } = ww, Kw = 32 - Math.clz32(Math.max(xw, sw)), vw = Array.from({
+        length: Kw
+      }, ((ww, dw) => [Math.max(xw >> dw, 1), Math.max(sw >> dw, 1)])), Ow = new Uint8Array(vw.reduce(((ww, dw) => {
+        let [xw, sw] = dw;
+        return ww + xw * sw * 4
       }), 0));
-      let rK = KK.pixels,
-        QK = XK[0],
-        WK = 0;
-      for (const [UK, vK] of XK.entries()) {
-        const KK = VK.subarray(WK, WK + vK[0] * vK[1] * 4);
-        0 !== UK || wK ? AK(rK, QK, KK, vK, wK) : KK.set(rK), rK = KK, QK = vK, WK += KK.length
+      let Ww = ww.pixels,
+        Sw = vw[0],
+        Cw = 0;
+      for (const [Hw, bw] of vw.entries()) {
+        const ww = Ow.subarray(Cw, Cw + bw[0] * bw[1] * 4);
+        0 !== Hw || dw ? ow(Ww, Sw, ww, bw, dw) : ww.set(Ww), Ww = ww, Sw = bw, Cw += ww.length
       }
       return {
-        width: iK,
-        height: pK,
-        texels: VK
+        width: xw,
+        height: sw,
+        texels: Ow
       }
     }
 
-    function AK(KK, wK, iK, pK, aK) {
-      let [AK, XK] = wK, [VK, rK] = pK;
-      const QK = new Float64Array(7),
-        WK = (wK, iK, pK, aK) => {
-          QK.fill(0);
-          for (let XK = iK; XK < aK; XK++)
-            for (let iK = wK; iK < pK; iK++) {
-              const wK = 4 * (XK * AK + iK),
-                pK = KK[wK + 3];
-              QK[3] += pK;
-              for (let iK = 0; iK < 3; iK++) QK[iK] += KK[wK + iK] * pK, QK[4 + iK] += KK[wK + iK]
+    function ow(ww, dw, xw, sw, Kw) {
+      let [ow, vw] = dw, [Ow, Ww] = sw;
+      const Sw = new Float64Array(7),
+        Cw = (dw, xw, sw, Kw) => {
+          Sw.fill(0);
+          for (let vw = xw; vw < Kw; vw++)
+            for (let xw = dw; xw < sw; xw++) {
+              const dw = 4 * (vw * ow + xw),
+                sw = ww[dw + 3];
+              Sw[3] += sw;
+              for (let xw = 0; xw < 3; xw++) Sw[xw] += ww[dw + xw] * sw, Sw[4 + xw] += ww[dw + xw]
             }
         },
-        UK = (KK, wK, iK) => Math.floor(Math.max(KK, 0) * iK / wK),
-        vK = (KK, wK, iK) => Math.min(Math.ceil((Math.min(KK, wK - 1) + 1) * iK / wK), iK);
-      for (let sK = 0, jK = 0; sK < rK; sK++) {
-        const [KK, wK] = [UK(sK, rK, XK), vK(sK, rK, XK)];
-        for (let pK = 0; pK < VK; pK++, jK += 4) {
-          const [tK, RK] = [UK(pK, VK, AK), vK(pK, VK, AK)], cK = (RK - tK) * (wK - KK);
-          WK(tK, KK, RK, wK);
-          let [PK, uK] = [QK[3], 0];
-          if (iK[jK + 3] = Math.round(PK / cK), 0 === PK) {
-            const [KK, wK, iK] = QK.subarray(4);
-            aK && (WK(UK(pK - 2, VK, AK), UK(sK - 2, rK, XK), vK(pK + 2, VK, AK), vK(sK + 2, rK, XK)), PK = QK[3]), 0 === PK && (QK.set([KK, wK, iK], 4), [PK, uK] = [cK, 4])
+        Hw = (ww, dw, xw) => Math.floor(Math.max(ww, 0) * xw / dw),
+        bw = (ww, dw, xw) => Math.min(Math.ceil((Math.min(ww, dw - 1) + 1) * xw / dw), xw);
+      for (let mw = 0, Dw = 0; mw < Ww; mw++) {
+        const [ww, dw] = [Hw(mw, Ww, vw), bw(mw, Ww, vw)];
+        for (let sw = 0; sw < Ow; sw++, Dw += 4) {
+          const [Yw, tw] = [Hw(sw, Ow, ow), bw(sw, Ow, ow)], Mw = (tw - Yw) * (dw - ww);
+          Cw(Yw, ww, tw, dw);
+          let [nw, Vw] = [Sw[3], 0];
+          if (xw[Dw + 3] = Math.round(nw / Mw), 0 === nw) {
+            const [ww, dw, xw] = Sw.subarray(4);
+            Kw && (Cw(Hw(sw - 2, Ow, ow), Hw(mw - 2, Ww, vw), bw(sw + 2, Ow, ow), bw(mw + 2, Ww, vw)), nw = Sw[3]), 0 === nw && (Sw.set([ww, dw, xw], 4), [nw, Vw] = [Mw, 4])
           }
-          for (let KK = 0; KK < 3; KK++) iK[jK + KK] = Math.round(QK[uK + KK] / PK)
+          for (let ww = 0; ww < 3; ww++) xw[Dw + ww] = Math.round(Sw[Vw + ww] / nw)
         }
       }
     }
-    var XK = iK(44704),
-      VK = iK(42459);
-    async function rK(KK) {
-      const wK = await (0, XK.j)({
-        Helmet: iK(44746),
-        Chestplate: iK(44752),
-        Gauntlets: iK(44756),
-        Leggings: iK(44765),
-        Boots: iK(44772)
-      } [pK.e[KK]]);
+    var vw = xw(44721),
+      Ow = xw(42541);
+    async function Ww(ww) {
+      const dw = await (0, vw.m)({
+        Helmet: xw(44763),
+        Chestplate: xw(44772),
+        Gauntlets: xw(44778),
+        Leggings: xw(44783),
+        Boots: xw(44787)
+      } [sw.d[ww]]);
       try {
-        return (0, VK.o)(wK)
+        return (0, Ow.q)(dw)
       } finally {
-        wK.close()
+        dw.close()
       }
     }
-    const QK = new class {
+    const Sw = new class {
       constructor() {
-        let KK = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : rK,
-          wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : XK.r,
-          iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : XK.o;
-        this.decode = KK, this.register = wK, this.registerWithLevels = iK, this.decoded = new Map
+        let ww = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Ww,
+          dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : vw.v,
+          xw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : vw.r;
+        this.decode = ww, this.register = dw, this.registerWithLevels = xw, this.decoded = new Map
       }
       warm() {
-        for (let KK = 0; KK < pK.e.length; KK++) this.part(KK).catch((wK => {
-          console.warn(`The grayscale armour ${pK.e[KK]} image didn't decode ahead of use`, wK)
+        for (let ww = 0; ww < sw.d.length; ww++) this.part(ww).catch((dw => {
+          console.warn(`The grayscale armour ${sw.d[ww]} image didn't decode ahead of use`, dw)
         }))
       }
-      async load(KK, wK) {
-        let iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      async load(ww, dw) {
+        let xw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
         const {
-          width: AK,
-          height: VK,
-          pixels: rK
-        } = await this.part(KK), QK = function(KK, wK) {
-          const iK = new Uint8ClampedArray(KK.length);
-          for (let pK = 0; pK < KK.length; pK += 4) iK[pK] = Math.round(KK[pK] * wK[0] / 255), iK[pK + 1] = Math.round(KK[pK + 1] * wK[1] / 255), iK[pK + 2] = Math.round(KK[pK + 2] * wK[2] / 255), iK[pK + 3] = KK[pK + 3];
-          return iK
-        }(rK, function(KK) {
-          return [KK >>> 16 & 255, KK >>> 8 & 255, 255 & KK]
-        }(wK)), WK = null === iK ? null : this.registerWithLevels((() => aK({
-          width: AK,
-          height: VK,
-          pixels: new Uint8Array(QK.buffer)
-        }, iK.bleed)));
-        if (null !== WK) return WK;
-        const UK = `grayscale armour ${pK.e[KK]}`,
-          vK = () => createImageBitmap(new ImageData(QK, AK, VK), {
+          width: ow,
+          height: Ow,
+          pixels: Ww
+        } = await this.part(ww), Sw = function(ww, dw) {
+          const xw = new Uint8ClampedArray(ww.length);
+          for (let sw = 0; sw < ww.length; sw += 4) xw[sw] = Math.round(ww[sw] * dw[0] / 255), xw[sw + 1] = Math.round(ww[sw + 1] * dw[1] / 255), xw[sw + 2] = Math.round(ww[sw + 2] * dw[2] / 255), xw[sw + 3] = ww[sw + 3];
+          return xw
+        }(Ww, function(ww) {
+          return [ww >>> 16 & 255, ww >>> 8 & 255, 255 & ww]
+        }(dw)), Cw = null === xw ? null : this.registerWithLevels((() => Kw({
+          width: ow,
+          height: Ow,
+          pixels: new Uint8Array(Sw.buffer)
+        }, xw.bleed)));
+        if (null !== Cw) return Cw;
+        const Hw = `grayscale armour ${sw.d[ww]}`,
+          bw = () => createImageBitmap(new ImageData(Sw, ow, Ow), {
             premultiplyAlpha: "none",
             colorSpaceConversion: "none"
           });
-        let sK;
+        let mw;
         try {
-          sK = await vK()
-        } catch (jK) {
-          throw new XK.f("decode", UK, {
-            cause: jK
+          mw = await bw()
+        } catch (Dw) {
+          throw new vw.g("decode", Hw, {
+            cause: Dw
           })
         }
         return {
-          id: this.register(sK, new Uint8Array(QK.buffer), vK, UK),
-          width: AK,
-          height: VK
+          id: this.register(mw, new Uint8Array(Sw.buffer), bw, Hw),
+          width: ow,
+          height: Ow
         }
       }
-      part(KK) {
-        const wK = this.decoded.get(KK);
-        if (void 0 !== wK) return wK;
-        const iK = this.decode(KK).catch((wK => {
-          throw this.decoded.delete(KK), wK instanceof XK.f ? wK : new XK.f("decode", `grayscale armour ${pK.e[KK]}`, {
-            cause: wK
+      part(ww) {
+        const dw = this.decoded.get(ww);
+        if (void 0 !== dw) return dw;
+        const xw = this.decode(ww).catch((dw => {
+          throw this.decoded.delete(ww), dw instanceof vw.g ? dw : new vw.g("decode", `grayscale armour ${sw.d[ww]}`, {
+            cause: dw
           })
         }));
-        return this.decoded.set(KK, iK), iK
+        return this.decoded.set(ww, xw), xw
       }
     }
   },
-  44623: (KK, wK, iK) => {
-    iK.d(wK, {
-      e: () => UK
+  44646: (ww, dw, xw) => {
+    xw.d(dw, {
+      d: () => Hw
     });
-    var pK = iK(7557),
-      aK = iK(977),
-      AK = iK(36),
-      XK = iK(970),
-      VK = iK(6540),
-      rK = iK(42197);
-    const QK = "webGpuHiddenKills";
+    var sw = xw(7494),
+      Kw = xw(1065),
+      ow = xw(30),
+      vw = xw(1061),
+      Ow = xw(6482),
+      Ww = xw(42291);
+    const Sw = "webGpuHiddenKills";
 
-    function WK(KK, wK) {
-      const iK = KK;
+    function Cw(ww, dw) {
+      const xw = ww;
       return {
-        lastKillAt: "number" === typeof(null === iK || void 0 === iK ? void 0 : iK.lastKillAt) && Number.isFinite(iK.lastKillAt) && iK.lastKillAt <= wK ? iK.lastKillAt : null,
-        restoresAt: Array.isArray(null === iK || void 0 === iK ? void 0 : iK.restoresAt) ? iK.restoresAt.filter((KK => "number" === typeof KK && KK > wK - 864e5 && KK <= wK)) : []
+        lastKillAt: "number" === typeof(null === xw || void 0 === xw ? void 0 : xw.lastKillAt) && Number.isFinite(xw.lastKillAt) && xw.lastKillAt <= dw ? xw.lastKillAt : null,
+        restoresAt: Array.isArray(null === xw || void 0 === xw ? void 0 : xw.restoresAt) ? xw.restoresAt.filter((ww => "number" === typeof ww && ww > dw - 864e5 && ww <= dw)) : []
       }
     }
-    const UK = new class {
-      constructor(KK) {
-        this.deps = KK, this.enabled = void 0, this.restoredCount = 0, this.lossCount = 0, this.frameAt = null, this.gameFrameAt = null, this.frameHidden = !1, this.log = null, this.unshown = null, this.restoredInShow = void 0, this.heldBack = null, this.due = null, this.fellBack = null
+    const Hw = new class {
+      constructor(ww) {
+        this.deps = ww, this.enabled = void 0, this.restoredCount = 0, this.lossCount = 0, this.frameAt = null, this.gameFrameAt = null, this.frameHidden = !1, this.log = null, this.unshown = null, this.restoredInShow = void 0, this.heldBack = null, this.due = null, this.fellBack = null
       }
-      beforeFrame(KK, wK) {
-        let iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "game",
-          pK = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+      beforeFrame(ww, dw) {
+        let xw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : "game",
+          sw = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
         this.enabled ??= this.deps.on();
-        let aK = null;
-        "game" === iK && (aK = this.watch(wK, pK), this.gameFrameAt = wK), this.frameAt = wK;
-        const AK = this.mark(wK, iK),
+        let Kw = null;
+        "game" === xw && (Kw = this.watch(dw, sw), this.gameFrameAt = dw), this.frameAt = dw;
+        const ow = this.mark(dw, xw),
           {
-            Vk: XK
-          } = KK;
-        return null === XK || void 0 === XK || XK(AK), aK
+            qB: vw
+          } = ww;
+        return null === vw || void 0 === vw || vw(ow), Kw
       }
-      mark(KK, wK) {
+      mark(ww, dw) {
         if (this.heldBack = null, this.frameHidden = !1, !this.enabled || !0 !== this.deps.restoresSkipped()) return !1;
-        if (this.frameHidden = this.deps.hidden(KK) && (void 0 === this.restoredInShow || this.deps.visibilityChangedAt() !== this.restoredInShow), !this.frameHidden || "game" !== wK || null !== this.fellBack || !1 !== this.deps.adapterRestoreLost()) return !1;
-        const iK = this.deps.wallNow(),
-          pK = this.readLog(iK);
-        return this.restoredCount >= 3 ? this.heldBack = "max" : pK.restoresAt.length >= 3 ? this.heldBack = "day" : null !== pK.lastKillAt && iK - pK.lastKillAt < 18e4 && (this.heldBack = "gap"), null === this.heldBack
+        if (this.frameHidden = this.deps.hidden(ww) && (void 0 === this.restoredInShow || this.deps.visibilityChangedAt() !== this.restoredInShow), !this.frameHidden || "game" !== dw || null !== this.fellBack || !1 !== this.deps.adapterRestoreLost()) return !1;
+        const xw = this.deps.wallNow(),
+          sw = this.readLog(xw);
+        return this.restoredCount >= 3 ? this.heldBack = "max" : sw.restoresAt.length >= 3 ? this.heldBack = "day" : null !== sw.lastKillAt && xw - sw.lastKillAt < 18e4 && (this.heldBack = "gap"), null === this.heldBack
       }
-      readLog(KK) {
-        return (null === this.log || Math.abs(KK - this.log.readAt) >= 1e3) && (this.log = {
-          log: WK(this.deps.readLog(), KK),
-          readAt: KK
+      readLog(ww) {
+        return (null === this.log || Math.abs(ww - this.log.readAt) >= 1e3) && (this.log = {
+          log: Cw(this.deps.readLog(), ww),
+          readAt: ww
         }), this.log.log
       }
-      noteKill(KK) {
-        const wK = this.deps.wallNow(),
+      noteKill(ww) {
+        const dw = this.deps.wallNow(),
           {
-            restoresAt: iK
-          } = WK(this.deps.readLog(), wK),
-          pK = {
-            lastKillAt: wK,
-            restoresAt: KK ? [...iK, wK] : iK
+            restoresAt: xw
+          } = Cw(this.deps.readLog(), dw),
+          sw = {
+            lastKillAt: dw,
+            restoresAt: ww ? [...xw, dw] : xw
           };
         this.log = {
-          log: pK,
-          readAt: wK
-        }, this.deps.writeLog(pK)
+          log: sw,
+          readAt: dw
+        }, this.deps.writeLog(sw)
       }
-      watch(KK, wK) {
+      watch(ww, dw) {
         const {
-          unshown: iK
+          unshown: xw
         } = this;
-        if (null !== iK && null === this.due) {
-          const pK = this.deps.drewAt();
-          null !== pK && pK > iK.since ? this.unshown = null : wK && !this.deps.pageHidden() && null !== this.gameFrameAt && (iK.shownMs += Math.min(Math.max(0, KK - this.gameFrameAt), 1e3), iK.shownMs >= 2e4 && (this.due = "unshown"))
+        if (null !== xw && null === this.due) {
+          const sw = this.deps.drewAt();
+          null !== sw && sw > xw.since ? this.unshown = null : dw && !this.deps.pageHidden() && null !== this.gameFrameAt && (xw.shownMs += Math.min(Math.max(0, ww - this.gameFrameAt), 1e3), xw.shownMs >= 2e4 && (this.due = "unshown"))
         }
-        const pK = this.due;
-        return null === pK || null !== this.fellBack ? null : (this.fellBack = pK, this.unshown = null, pK)
+        const sw = this.due;
+        return null === sw || null !== this.fellBack ? null : (this.fellBack = sw, this.unshown = null, sw)
       }
-      lost(KK, wK) {
-        var iK, aK;
+      lost(ww, dw) {
+        var xw, Kw;
         this.lossCount++;
-        const AK = !0 === this.enabled && !0 === (null === KK || void 0 === KK || null === (iK = (aK = KK).Yk) || void 0 === iK ? void 0 : iK.call(aK));
-        var XK;
-        (this.frameHidden && this.noteKill(AK), AK) ? (this.restoredCount++, this.unshown = {
-          since: null !== (XK = this.frameAt) && void 0 !== XK ? XK : 0,
+        const ow = !0 === this.enabled && !0 === (null === ww || void 0 === ww || null === (xw = (Kw = ww).cL) || void 0 === xw ? void 0 : xw.call(Kw));
+        var vw;
+        (this.frameHidden && this.noteKill(ow), ow) ? (this.restoredCount++, this.unshown = {
+          since: null !== (vw = this.frameAt) && void 0 !== vw ? vw : 0,
           shownMs: 0
-        }, this.restoredInShow = this.deps.visibilityChangedAt(), void 0 !== wK && (0, pK.p)(wK) || (this.due ??= "not_process")) : null !== this.heldBack && null === this.fellBack && (this.fellBack = this.heldBack);
-        return AK
+        }, this.restoredInShow = this.deps.visibilityChangedAt(), void 0 !== dw && (0, sw.r)(dw) || (this.due ??= "not_process")) : null !== this.heldBack && null === this.fellBack && (this.fellBack = this.heldBack);
+        return ow
       }
       get restored() {
         return this.restoredCount
@@ -285,46 +285,46 @@ export const modules = {
         return this.lossCount
       }
       get fallback() {
-        var KK;
-        return null !== (KK = this.fellBack) && void 0 !== KK ? KK : this.heldBack
+        var ww;
+        return null !== (ww = this.fellBack) && void 0 !== ww ? ww : this.heldBack
       }
     }({
-      on: VK.g,
-      hidden: KK => "hidden" === (0, XK.l)((0, aK.g)(), KK),
-      restoresSkipped: () => (0, rK.Q)(),
-      adapterRestoreLost: () => (0, rK.O)(),
-      drewAt: () => (0, aK.g)(),
+      on: Ow.h,
+      hidden: ww => "hidden" === (0, vw.j)((0, Kw.h)(), ww),
+      restoresSkipped: () => (0, Ww.bb)(),
+      adapterRestoreLost: () => (0, Ww._)(),
+      drewAt: () => (0, Kw.h)(),
       pageHidden: () => document.hidden,
-      visibilityChangedAt: () => (0, aK.f)(),
+      visibilityChangedAt: () => (0, Kw.f)(),
       wallNow: () => Date.now(),
-      readLog: () => AK.f.getItem(QK),
-      writeLog: KK => {
-        AK.f.setItem(QK, KK)
+      readLog: () => ow.k.getItem(Sw),
+      writeLog: ww => {
+        ow.k.setItem(Sw, ww)
       }
     })
   },
-  44690: (KK, wK, iK) => {
-    iK.d(wK, {
-      c: () => WK,
-      g: () => YK,
-      i: () => RK,
-      k: () => cK,
-      n: () => uK
+  44711: (ww, dw, xw) => {
+    xw.d(dw, {
+      b: () => Cw,
+      c: () => Iw,
+      d: () => tw,
+      g: () => Mw,
+      j: () => Vw
     });
-    var pK = iK(4155),
-      aK = iK(1838),
-      AK = iK(42392),
-      XK = iK(42450),
-      VK = iK(42444),
-      rK = iK(44696),
-      QK = iK(44704);
-    const WK = 396,
-      UK = 1,
-      vK = 2,
-      sK = 3,
-      jK = 1,
-      tK = 2,
-      RK = {
+    var sw = xw(4181),
+      Kw = xw(1878),
+      ow = xw(42476),
+      vw = xw(42528),
+      Ow = xw(42522),
+      Ww = xw(44715),
+      Sw = xw(44721);
+    const Cw = 396,
+      Hw = 1,
+      bw = 2,
+      mw = 3,
+      Dw = 1,
+      Yw = 2,
+      tw = {
         Glb: 1,
         LifeformAtlas: 2,
         ArmourAtlas: 3,
@@ -335,39 +335,39 @@ export const modules = {
         BlockImage: 8,
         GreyscaleArmour: 9
       },
-      cK = {
+      Mw = {
         File: 0,
         Item: 1
       },
-      PK = [15e3, 6e4];
+      nw = [15e3, 6e4];
 
-    function uK(KK) {
-      (0, XK.p)().catch((() => {}));
-      let wK = null;
+    function Vw(ww) {
+      (0, vw.o)().catch((() => {}));
+      let dw = null;
       return {
-        glbUrl: KK,
-        lifeformAtlasUrl: async KK => (await (0, XK.p)()).lifeformAtlasUrl(KK),
-        armourAtlasUrl: async () => (await iK.e(9).then((() => iK(40069)))).armourAtlasUrl,
-        capeUrl: async KK => (await (0, XK.p)()).capeUrl(KK),
-        attachmentImageUrl: async KK => (await (0, XK.p)()).attachmentImageUrl(KK),
-        blockImageUrl: async KK => (await (0, XK.p)()).blockImageUrl(KK),
-        groupAtlasUrl: async KK => (await (0, XK.p)()).groupAtlasUrl(KK),
-        particleTextureUrl: async KK => (await (0, XK.p)()).particleTextureUrl(KK),
-        particleItemUrl: async KK => (wK ??= iK.e(53).then((() => iK(56190))).catch((KK => {
-          throw wK = null, KK
-        })), (await wK).particleItemUrl(KK))
+        glbUrl: ww,
+        lifeformAtlasUrl: async ww => (await (0, vw.o)()).lifeformAtlasUrl(ww),
+        armourAtlasUrl: async () => (await xw.e(9).then((() => xw(40154)))).armourAtlasUrl,
+        capeUrl: async ww => (await (0, vw.o)()).capeUrl(ww),
+        attachmentImageUrl: async ww => (await (0, vw.o)()).attachmentImageUrl(ww),
+        blockImageUrl: async ww => (await (0, vw.o)()).blockImageUrl(ww),
+        groupAtlasUrl: async ww => (await (0, vw.o)()).groupAtlasUrl(ww),
+        particleTextureUrl: async ww => (await (0, vw.o)()).particleTextureUrl(ww),
+        particleItemUrl: async ww => (dw ??= xw.e(53).then((() => xw(55997))).catch((ww => {
+          throw dw = null, ww
+        })), (await dw).particleItemUrl(ww))
       }
     }
-    class YK {
-      constructor(KK, wK) {
-        var iK, pK, aK, AK, WK;
-        let UK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-        this.sources = KK, this.onFailure = wK, this.loading = new Map, this.late = new Map, this.failed = new Set, this.glbImages = new Map, this.glbWrittenImages = new Map, this.glbTakenCount = new Map, this.answered = new Map, this.ready = [], this.load = void 0, this.release = void 0, this.fetchFile = void 0, this.greyscaleArmour = void 0, this.onLateAnswer = void 0, this.Ij = !1;
-        const vK = null !== (iK = UK.pace) && void 0 !== iK ? iK : VK.h,
-          sK = null !== (pK = UK.load) && void 0 !== pK ? pK : (KK, wK, iK, pK) => (0, QK.k)(this, KK, UK.fetchImage, wK, iK, pK);
-        this.load = (KK, wK, iK, pK) => vK((() => sK(KK, wK, iK, pK))), this.release = null !== (aK = UK.release) && void 0 !== aK ? aK : KK => {
-          (0, QK.u)(this, KK)
-        }, this.fetchFile = null !== (AK = UK.fetchFile) && void 0 !== AK ? AK : KK => (0, XK.i)(KK), this.greyscaleArmour = null !== (WK = UK.greyscaleArmour) && void 0 !== WK ? WK : rK.e, this.onLateAnswer = UK.onLateAnswer
+    class Iw {
+      constructor(ww, dw) {
+        var xw, sw, Kw, ow, Cw;
+        let Hw = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+        this.sources = ww, this.onFailure = dw, this.loading = new Map, this.late = new Map, this.failed = new Set, this.glbImages = new Map, this.glbWrittenImages = new Map, this.glbTakenCount = new Map, this.answered = new Map, this.ready = [], this.load = void 0, this.release = void 0, this.fetchFile = void 0, this.greyscaleArmour = void 0, this.onLateAnswer = void 0, this.kD = !1;
+        const bw = null !== (xw = Hw.pace) && void 0 !== xw ? xw : Ow.e,
+          mw = null !== (sw = Hw.load) && void 0 !== sw ? sw : (ww, dw, xw, sw) => (0, Sw.p)(this, ww, Hw.fetchImage, dw, xw, sw);
+        this.load = (ww, dw, xw, sw) => bw((() => mw(ww, dw, xw, sw))), this.release = null !== (Kw = Hw.release) && void 0 !== Kw ? Kw : ww => {
+          (0, Sw.z)(this, ww)
+        }, this.fetchFile = null !== (ow = Hw.fetchFile) && void 0 !== ow ? ow : ww => (0, vw.j)(ww), this.greyscaleArmour = null !== (Cw = Hw.greyscaleArmour) && void 0 !== Cw ? Cw : Ww.e, this.onLateAnswer = Hw.onLateAnswer
       }
       get waiting() {
         return this.ready.length
@@ -378,691 +378,691 @@ export const modules = {
       get lacksImage() {
         return this.failed.size > 0
       }
-      glbWritten(KK, wK) {
-        this.glbWrittenImages.set(KK, JK(wK))
+      glbWritten(ww, dw) {
+        this.glbWrittenImages.set(ww, aw(dw))
       }
-      glbTaken(KK, wK) {
-        const iK = this.glbWrittenImages.get(KK);
-        this.glbWrittenImages.delete(KK), wK && this.setGlbImages(KK, void 0 !== iK && iK.length > 0 ? iK : void 0)
+      glbTaken(ww, dw) {
+        const xw = this.glbWrittenImages.get(ww);
+        this.glbWrittenImages.delete(ww), dw && this.setGlbImages(ww, void 0 !== xw && xw.length > 0 ? xw : void 0)
       }
-      setGlbImages(KK, wK) {
-        var iK;
-        this.glbTakenCount.set(KK, (null !== (iK = this.glbTakenCount.get(KK)) && void 0 !== iK ? iK : 0) + 1), void 0 === wK ? this.glbImages.delete(KK) : this.glbImages.set(KK, wK);
-        const pK = new Map;
-        for (const aK of [this.loading, this.late])
-          for (const [wK, {
-              key: iK
-            }] of aK) iK.kind === RK.Glb && iK.word === KK && pK.set(wK, iK);
-        for (let aK = this.ready.length - 1; aK >= 0; aK--) {
+      setGlbImages(ww, dw) {
+        var xw;
+        this.glbTakenCount.set(ww, (null !== (xw = this.glbTakenCount.get(ww)) && void 0 !== xw ? xw : 0) + 1), void 0 === dw ? this.glbImages.delete(ww) : this.glbImages.set(ww, dw);
+        const sw = new Map;
+        for (const Kw of [this.loading, this.late])
+          for (const [dw, {
+              key: xw
+            }] of Kw) xw.kind === tw.Glb && xw.word === ww && sw.set(dw, xw);
+        for (let Kw = this.ready.length - 1; Kw >= 0; Kw--) {
           const {
-            key: wK,
-            id: iK
-          } = this.ready[aK];
-          wK.kind === RK.Glb && wK.word === KK && (this.ready.splice(aK, 1), null !== iK && (this.answered.delete(iK), this.release(iK)), pK.set(qK(wK), wK))
+            key: dw,
+            id: xw
+          } = this.ready[Kw];
+          dw.kind === tw.Glb && dw.word === ww && (this.ready.splice(Kw, 1), null !== xw && (this.answered.delete(xw), this.release(xw)), sw.set(Nw(dw), dw))
         }
-        this.loadAgain(pK.values())
+        this.loadAgain(sw.values())
       }
-      onEvent(KK) {
-        if (this.Ij) return;
-        const wK = new DataView(KK.buffer, KK.byteOffset, KK.byteLength);
-        for (let iK = 0; iK + 8 <= KK.byteLength; iK += 8) {
-          const KK = wK.getUint8(iK),
-            pK = wK.getUint32(iK + 4, !0);
-          if (KK === sK) {
-            this.onReleased(pK);
+      onEvent(ww) {
+        if (this.kD) return;
+        const dw = new DataView(ww.buffer, ww.byteOffset, ww.byteLength);
+        for (let xw = 0; xw + 8 <= ww.byteLength; xw += 8) {
+          const ww = dw.getUint8(xw),
+            sw = dw.getUint32(xw + 4, !0);
+          if (ww === mw) {
+            this.onReleased(sw);
             continue
           }
-          const aK = wK.getUint8(iK + 3),
-            AK = 0 === (aK & jK) ? void 0 : {
-              bleed: 0 !== (aK & tK)
+          const Kw = dw.getUint8(xw + 3),
+            ow = 0 === (Kw & Dw) ? void 0 : {
+              bleed: 0 !== (Kw & Yw)
             },
-            XK = {
-              kind: wK.getUint8(iK + 1),
-              index: wK.getUint8(iK + 2),
-              word: pK,
-              mips: AK
+            vw = {
+              kind: dw.getUint8(xw + 1),
+              index: dw.getUint8(xw + 2),
+              word: sw,
+              mips: ow
             };
-          KK === UK ? this.want(XK) : KK === vK && (this.loading.delete(qK(XK)), this.forgetFailure(qK(XK)))
+          ww === Hw ? this.want(vw) : ww === bw && (this.loading.delete(Nw(vw)), this.forgetFailure(Nw(vw)))
         }
       }
-      onReleased(KK) {
-        const wK = this.answered.get(KK);
-        if (this.answered.delete(KK), this.release(KK), void 0 !== wK) {
-          for (const KK of this.answered.values())
-            if (qK(KK) === qK(wK)) return;
-          this.forgetFailure(qK(wK))
+      onReleased(ww) {
+        const dw = this.answered.get(ww);
+        if (this.answered.delete(ww), this.release(ww), void 0 !== dw) {
+          for (const ww of this.answered.values())
+            if (Nw(ww) === Nw(dw)) return;
+          this.forgetFailure(Nw(dw))
         }
       }
-      reload(KK, wK) {
-        const iK = iK => KK.includes(iK.kind) && (void 0 === wK || wK(iK)),
-          pK = new Map;
-        for (const aK of this.answered.values()) iK(aK) && pK.set(qK(aK), aK);
-        for (const aK of [this.loading, this.late])
-          for (const [KK, {
-              key: wK
-            }] of aK) iK(wK) && pK.set(KK, wK);
-        this.loadAgain(pK.values())
+      reload(ww, dw) {
+        const xw = xw => ww.includes(xw.kind) && (void 0 === dw || dw(xw)),
+          sw = new Map;
+        for (const Kw of this.answered.values()) xw(Kw) && sw.set(Nw(Kw), Kw);
+        for (const Kw of [this.loading, this.late])
+          for (const [ww, {
+              key: dw
+            }] of Kw) xw(dw) && sw.set(ww, dw);
+        this.loadAgain(sw.values())
       }
-      loadAgain(KK) {
-        for (const wK of KK) this.loading.delete(qK(wK)), this.want(wK)
+      loadAgain(ww) {
+        for (const dw of ww) this.loading.delete(Nw(dw)), this.want(dw)
       }
-      drain(KK) {
-        if (null !== KK)
+      drain(ww) {
+        if (null !== ww)
           for (; this.ready.length > 0;) {
-            if (!KK(WK, 0, this.ready[0].record)) return;
+            if (!ww(Cw, 0, this.ready[0].record)) return;
             this.ready.shift()
           }
       }
       dispose() {
-        this.Ij = !0, this.loading.clear();
-        for (const KK of this.late.keys()) this.forgetFailure(KK);
+        this.kD = !0, this.loading.clear();
+        for (const ww of this.late.keys()) this.forgetFailure(ww);
         this.failed.clear(), this.ready.length = 0;
-        for (const KK of this.answered.keys()) this.release(KK);
+        for (const ww of this.answered.keys()) this.release(ww);
         this.answered.clear()
       }
-      want(KK) {
-        const wK = qK(KK);
-        if (this.loading.has(wK)) return;
-        this.forgetFailure(wK);
-        const iK = {
-          key: KK
+      want(ww) {
+        const dw = Nw(ww);
+        if (this.loading.has(dw)) return;
+        this.forgetFailure(dw);
+        const xw = {
+          key: ww
         };
-        this.loading.set(wK, iK), this.loadKey(KK).then((pK => {
-          this.Ij || this.loading.get(wK) !== iK ? this.release(pK.id) : (this.loading.delete(wK), this.answerLoaded(KK, pK))
-        }), (pK => {
-          if (this.Ij || this.loading.get(wK) !== iK) return;
-          this.loading.delete(wK), this.onFailure({
-            key: KK,
-            error: pK
+        this.loading.set(dw, xw), this.loadKey(ww).then((sw => {
+          this.kD || this.loading.get(dw) !== xw ? this.release(sw.id) : (this.loading.delete(dw), this.answerLoaded(ww, sw))
+        }), (sw => {
+          if (this.kD || this.loading.get(dw) !== xw) return;
+          this.loading.delete(dw), this.onFailure({
+            key: ww,
+            error: sw
           });
-          const aK = LK(pK);
+          const Kw = Ew(sw);
           this.ready.push({
-            record: NK(KK, aK, null),
-            key: KK,
+            record: pw(ww, Kw, null),
+            key: ww,
             id: null
-          }), KK.kind !== RK.Particle && this.failed.add(wK), this.tryLater(KK, aK, 0)
+          }), ww.kind !== tw.Particle && this.failed.add(dw), this.tryLater(ww, Kw, 0)
         }))
       }
-      answerLoaded(KK, wK) {
-        this.failed.delete(qK(KK)), this.answered.set(wK.id, KK), this.ready.push({
-          record: NK(KK, AK.c.Loaded, wK),
-          key: KK,
-          id: wK.id
+      answerLoaded(ww, dw) {
+        this.failed.delete(Nw(ww)), this.answered.set(dw.id, ww), this.ready.push({
+          record: pw(ww, ow.b.Loaded, dw),
+          key: ww,
+          id: dw.id
         })
       }
-      tryLater(KK, wK, iK) {
-        const pK = qK(KK);
-        if (hK.includes(wK) && this.failed.delete(pK), iK >= PK.length || HK.includes(wK) || KK.kind === RK.Particle) return;
-        const aK = setTimeout((() => {
-            this.loadKey(KK).then((wK => {
-              var iK;
-              this.late.get(pK) === AK ? (this.late.delete(pK), this.answerLoaded(KK, wK), null === (iK = this.onLateAnswer) || void 0 === iK || iK.call(this)) : this.release(wK.id)
-            }), (wK => {
-              this.late.get(pK) === AK && (this.late.delete(pK), this.tryLater(KK, LK(wK), iK + 1))
+      tryLater(ww, dw, xw) {
+        const sw = Nw(ww);
+        if (Jw.includes(dw) && this.failed.delete(sw), xw >= nw.length || fw.includes(dw) || ww.kind === tw.Particle) return;
+        const Kw = setTimeout((() => {
+            this.loadKey(ww).then((dw => {
+              var xw;
+              this.late.get(sw) === ow ? (this.late.delete(sw), this.answerLoaded(ww, dw), null === (xw = this.onLateAnswer) || void 0 === xw || xw.call(this)) : this.release(dw.id)
+            }), (dw => {
+              this.late.get(sw) === ow && (this.late.delete(sw), this.tryLater(ww, Ew(dw), xw + 1))
             }))
-          }), PK[iK]),
-          AK = {
-            key: KK,
-            timer: aK
+          }), nw[xw]),
+          ow = {
+            key: ww,
+            timer: Kw
           };
-        this.late.set(pK, AK)
+        this.late.set(sw, ow)
       }
-      forgetFailure(KK) {
-        var wK;
-        this.failed.delete(KK), clearTimeout(null === (wK = this.late.get(KK)) || void 0 === wK ? void 0 : wK.timer), this.late.delete(KK)
+      forgetFailure(ww) {
+        var dw;
+        this.failed.delete(ww), clearTimeout(null === (dw = this.late.get(ww)) || void 0 === dw ? void 0 : dw.timer), this.late.delete(ww)
       }
-      async loadKey(KK) {
-        var wK, iK = this;
-        const pK = function(wK, pK) {
-          var aK;
-          let AK = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-          return iK.load(wK, pK, AK, null !== (aK = KK.mips) && void 0 !== aK ? aK : null)
+      async loadKey(ww) {
+        var dw, xw = this;
+        const sw = function(dw, sw) {
+          var Kw;
+          let ow = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+          return xw.load(dw, sw, ow, null !== (Kw = ww.mips) && void 0 !== Kw ? Kw : null)
         };
-        switch (KK.kind) {
-          case RK.Glb:
-            return pK(await this.glbImage(KK), "none");
-          case RK.LifeformAtlas:
-            return pK(gK(await this.sources.lifeformAtlasUrl(KK.word), KK), "none", !0);
-          case RK.ArmourAtlas:
-            return pK(gK(await this.sources.armourAtlasUrl(), KK), "none");
-          case RK.Cape:
-            return pK(gK(await this.sources.capeUrl(KK.word), KK), "none");
-          case RK.AttachmentImage:
-            return pK(gK(await this.sources.attachmentImageUrl(KK.word), KK), "none");
-          case RK.GroupAtlas:
-            return pK(gK(await this.sources.groupAtlasUrl(KK.word), KK), "none");
-          case RK.BlockImage:
-            return pK(gK(await this.sources.blockImageUrl(KK.word), KK), "none");
-          case RK.Particle:
-            return pK(gK(await (KK.index === cK.Item ? this.sources.particleItemUrl(KK.word) : this.sources.particleTextureUrl(KK.word)), KK), "flipY");
-          case RK.GreyscaleArmour:
-            return this.greyscaleArmour.load(KK.index, KK.word, null !== (wK = KK.mips) && void 0 !== wK ? wK : null);
+        switch (ww.kind) {
+          case tw.Glb:
+            return sw(await this.glbImage(ww), "none");
+          case tw.LifeformAtlas:
+            return sw(Pw(await this.sources.lifeformAtlasUrl(ww.word), ww), "none", !0);
+          case tw.ArmourAtlas:
+            return sw(Pw(await this.sources.armourAtlasUrl(), ww), "none");
+          case tw.Cape:
+            return sw(Pw(await this.sources.capeUrl(ww.word), ww), "none");
+          case tw.AttachmentImage:
+            return sw(Pw(await this.sources.attachmentImageUrl(ww.word), ww), "none");
+          case tw.GroupAtlas:
+            return sw(Pw(await this.sources.groupAtlasUrl(ww.word), ww), "none");
+          case tw.BlockImage:
+            return sw(Pw(await this.sources.blockImageUrl(ww.word), ww), "none");
+          case tw.Particle:
+            return sw(Pw(await (ww.index === Mw.Item ? this.sources.particleItemUrl(ww.word) : this.sources.particleTextureUrl(ww.word)), ww), "flipY");
+          case tw.GreyscaleArmour:
+            return this.greyscaleArmour.load(ww.index, ww.word, null !== (dw = ww.mips) && void 0 !== dw ? dw : null);
           default:
-            throw new IK(AK.c.NoUrl, `image kind ${KK.kind}`)
+            throw new yw(ow.b.NoUrl, `image kind ${ww.kind}`)
         }
       }
-      async glbImage(KK) {
-        var wK;
-        let iK = this.glbImages.get(KK.word);
-        if (void 0 === iK) {
-          const wK = this.glbTakenCount.get(KK.word),
-            pK = gK(await this.sources.glbUrl(KK.word), KK);
+      async glbImage(ww) {
+        var dw;
+        let xw = this.glbImages.get(ww.word);
+        if (void 0 === xw) {
+          const dw = this.glbTakenCount.get(ww.word),
+            sw = Pw(await this.sources.glbUrl(ww.word), ww);
           try {
-            iK = JK(await this.fetchFile(pK))
-          } catch (aK) {
-            throw new QK.f("fetch", pK, {
-              cause: aK
+            xw = aw(await this.fetchFile(sw))
+          } catch (Kw) {
+            throw new Sw.g("fetch", sw, {
+              cause: Kw
             })
           }
-          this.glbTakenCount.get(KK.word) === wK && this.glbImages.set(KK.word, iK)
+          this.glbTakenCount.get(ww.word) === dw && this.glbImages.set(ww.word, xw)
         }
-        const pK = null === (wK = iK) || void 0 === wK ? void 0 : wK[KK.index];
-        if (!pK) throw new IK(AK.c.NoImage, `image ${KK.index} of file ${2147483647&KK.word}`);
-        return pK
+        const sw = null === (dw = xw) || void 0 === dw ? void 0 : dw[ww.index];
+        if (!sw) throw new yw(ow.b.NoImage, `image ${ww.index} of file ${2147483647&ww.word}`);
+        return sw
       }
     }
 
-    function qK(KK) {
+    function Nw(ww) {
       let {
-        kind: wK,
-        index: iK,
-        word: pK
-      } = KK;
-      return `${wK}:${iK}:${pK}`
+        kind: dw,
+        index: xw,
+        word: sw
+      } = ww;
+      return `${dw}:${xw}:${sw}`
     }
 
-    function gK(KK, wK) {
-      if (null === KK) throw new IK(AK.c.NoUrl, `no URL for image ${qK(wK)}`);
-      return KK
+    function Pw(ww, dw) {
+      if (null === ww) throw new yw(ow.b.NoUrl, `no URL for image ${Nw(dw)}`);
+      return ww
     }
-    class IK extends Error {
-      constructor(KK, wK) {
-        super(`${wK} is missing`), this.status = KK, this.name = "MissingImageError"
+    class yw extends Error {
+      constructor(ww, dw) {
+        super(`${dw} is missing`), this.status = ww, this.name = "MissingImageError"
       }
     }
 
-    function LK(KK) {
-      if (KK instanceof IK) return KK.status;
-      const wK = !(KK instanceof QK.f);
-      if (wK && !(0, aK.f)(KK)) return AK.c.Other;
-      if (!wK && "decode" === KK.stage) return AK.c.Decode;
-      const iK = wK ? null : KK.cause;
-      return iK instanceof pK.d ? iK.retryable ? AK.c.HttpServer : AK.c.HttpRefused : "onLine" in navigator && !navigator.onLine ? AK.c.Offline : wK ? AK.c.mU : iK instanceof pK.i ? AK.c.Stalled : AK.c.Fetch
+    function Ew(ww) {
+      if (ww instanceof yw) return ww.status;
+      const dw = !(ww instanceof Sw.g);
+      if (dw && !(0, Kw.f)(ww)) return ow.b.Other;
+      if (!dw && "decode" === ww.stage) return ow.b.Decode;
+      const xw = dw ? null : ww.cause;
+      return xw instanceof sw.h ? xw.retryable ? ow.b.HttpServer : ow.b.HttpRefused : "onLine" in navigator && !navigator.onLine ? ow.b.Offline : dw ? ow.b.Tb : xw instanceof sw.n ? ow.b.Stalled : ow.b.Fetch
     }
-    const HK = [AK.c.HttpRefused, AK.c.NoUrl, AK.c.NoImage, AK.c.Other],
-      hK = [AK.c.NoUrl, AK.c.NoImage];
+    const fw = [ow.b.HttpRefused, ow.b.NoUrl, ow.b.NoImage, ow.b.Other],
+      Jw = [ow.b.NoUrl, ow.b.NoImage];
 
-    function NK(KK, wK, iK) {
-      var pK, aK, AK;
-      const XK = new Uint8Array(16),
-        VK = new DataView(XK.buffer);
-      return VK.setUint8(0, KK.kind), VK.setUint8(1, KK.index), VK.setUint8(2, wK), VK.setUint32(4, KK.word, !0), VK.setUint32(8, null !== (pK = null === iK || void 0 === iK ? void 0 : iK.id) && void 0 !== pK ? pK : 0, !0), VK.setUint16(12, Math.min(null !== (aK = null === iK || void 0 === iK ? void 0 : iK.width) && void 0 !== aK ? aK : 0, 65535), !0), VK.setUint16(14, Math.min(null !== (AK = null === iK || void 0 === iK ? void 0 : iK.height) && void 0 !== AK ? AK : 0, 65535), !0), XK
+    function pw(ww, dw, xw) {
+      var sw, Kw, ow;
+      const vw = new Uint8Array(16),
+        Ow = new DataView(vw.buffer);
+      return Ow.setUint8(0, ww.kind), Ow.setUint8(1, ww.index), Ow.setUint8(2, dw), Ow.setUint32(4, ww.word, !0), Ow.setUint32(8, null !== (sw = null === xw || void 0 === xw ? void 0 : xw.id) && void 0 !== sw ? sw : 0, !0), Ow.setUint16(12, Math.min(null !== (Kw = null === xw || void 0 === xw ? void 0 : xw.width) && void 0 !== Kw ? Kw : 0, 65535), !0), Ow.setUint16(14, Math.min(null !== (ow = null === xw || void 0 === xw ? void 0 : xw.height) && void 0 !== ow ? ow : 0, 65535), !0), vw
     }
-    const bK = 1179937895,
-      CK = 1313821514,
-      DK = 5130562;
+    const Tw = 1179937895,
+      Uw = 1313821514,
+      iw = 5130562;
 
-    function JK(KK) {
-      var wK;
-      const iK = new DataView(KK.buffer, KK.byteOffset, KK.byteLength);
-      if (KK.byteLength < 20 || iK.getUint32(0, !0) !== bK || iK.getUint32(16, !0) !== CK) return [];
-      let pK, aK = 20 + iK.getUint32(12, !0);
+    function aw(ww) {
+      var dw;
+      const xw = new DataView(ww.buffer, ww.byteOffset, ww.byteLength);
+      if (ww.byteLength < 20 || xw.getUint32(0, !0) !== Tw || xw.getUint32(16, !0) !== Uw) return [];
+      let sw, Kw = 20 + xw.getUint32(12, !0);
       try {
-        pK = JSON.parse((new TextDecoder).decode(KK.subarray(20, aK)))
+        sw = JSON.parse((new TextDecoder).decode(ww.subarray(20, Kw)))
       } catch {
         return []
       }
-      for (; aK + 8 <= KK.byteLength && iK.getUint32(aK + 4, !0) !== DK;) aK += 8 + iK.getUint32(aK, !0);
-      const AK = null !== (wK = pK.images) && void 0 !== wK ? wK : [];
-      if (0 === AK.length || aK + 8 > KK.byteLength) return AK.map((() => null));
-      const XK = KK.subarray(aK + 8, Math.min(KK.byteLength, aK + 8 + iK.getUint32(aK, !0)));
-      return AK.map((KK => {
-        var wK, iK, aK;
-        const AK = void 0 === KK.bufferView || null === (wK = pK.bufferViews) || void 0 === wK ? void 0 : wK[KK.bufferView];
-        if (!AK || 0 !== (null !== (iK = AK.buffer) && void 0 !== iK ? iK : 0) || void 0 === AK.byteLength) return null;
-        const VK = null !== (aK = AK.byteOffset) && void 0 !== aK ? aK : 0,
-          rK = VK + AK.byteLength;
-        return rK <= XK.byteLength ? XK.slice(VK, rK) : null
+      for (; Kw + 8 <= ww.byteLength && xw.getUint32(Kw + 4, !0) !== iw;) Kw += 8 + xw.getUint32(Kw, !0);
+      const ow = null !== (dw = sw.images) && void 0 !== dw ? dw : [];
+      if (0 === ow.length || Kw + 8 > ww.byteLength) return ow.map((() => null));
+      const vw = ww.subarray(Kw + 8, Math.min(ww.byteLength, Kw + 8 + xw.getUint32(Kw, !0)));
+      return ow.map((ww => {
+        var dw, xw, Kw;
+        const ow = void 0 === ww.bufferView || null === (dw = sw.bufferViews) || void 0 === dw ? void 0 : dw[ww.bufferView];
+        if (!ow || 0 !== (null !== (xw = ow.buffer) && void 0 !== xw ? xw : 0) || void 0 === ow.byteLength) return null;
+        const Ow = null !== (Kw = ow.byteOffset) && void 0 !== Kw ? Kw : 0,
+          Ww = Ow + ow.byteLength;
+        return Ww <= vw.byteLength ? vw.slice(Ow, Ww) : null
       }))
     }
   },
-  44629: (KK, wK, iK) => {
-    iK.d(wK, {
-      b: () => VK
+  44648: (ww, dw, xw) => {
+    xw.d(dw, {
+      b: () => Ow
     });
-    var pK = iK(1238),
-      aK = iK(977),
-      AK = iK(970),
-      XK = iK(42481);
-    const VK = new class {
-      constructor(KK) {
-        let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => performance.now();
-        this.report = KK, this.now = wK, this.pending = null, this.watched = new WeakSet, this.gameInView = () => !1
+    var sw = xw(1315),
+      Kw = xw(1065),
+      ow = xw(1061),
+      vw = xw(42569);
+    const Ow = new class {
+      constructor(ww) {
+        let dw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => performance.now();
+        this.report = ww, this.now = dw, this.pending = null, this.watched = new WeakSet, this.gameInView = () => !1
       }
-      setGameInView(KK) {
-        this.gameInView = KK
+      setGameInView(ww) {
+        this.gameInView = ww
       }
-      watch(KK, wK) {
-        this.watched.has(KK) || (this.watched.add(KK), KK.addEventListener("webglcontextlost", (() => {
-          this.watched.has(KK) && this.lost(wK())
-        })), KK.addEventListener("webglcontextrestored", (() => {
-          this.watched.has(KK) && this.restored()
+      watch(ww, dw) {
+        this.watched.has(ww) || (this.watched.add(ww), ww.addEventListener("webglcontextlost", (() => {
+          this.watched.has(ww) && this.lost(dw())
+        })), ww.addEventListener("webglcontextrestored", (() => {
+          this.watched.has(ww) && this.restored()
         })))
       }
-      drop(KK) {
-        this.watched.delete(KK)
+      drop(ww) {
+        this.watched.delete(ww)
       }
-      lost(KK, wK, iK) {
-        var VK;
+      lost(ww, dw, xw) {
+        var Ow;
         if (this.gameInView()) return void(this.pending = null);
-        const rK = KK === XK.b.webgpu;
-        if (rK && (null === (VK = this.pending) || void 0 === VK ? void 0 : VK.backend) === KK && void 0 === wK) return;
-        const QK = (0, pK.r)() ? "loading" : "home";
+        const Ww = ww === vw.c.webgpu;
+        if (Ww && (null === (Ow = this.pending) || void 0 === Ow ? void 0 : Ow.backend) === ww && void 0 === dw) return;
+        const Sw = (0, sw.t)() ? "loading" : "home";
         this.pending = {
           atMs: this.now(),
-          place: QK,
-          backend: KK
+          place: Sw,
+          backend: ww
         }, this.report({
           what: "lost",
-          place: QK,
-          backend: KK,
-          page: (0, AK.l)(rK ? (0, aK.g)() : null),
-          browserMessage: wK,
-          reason: iK
+          place: Sw,
+          backend: ww,
+          page: (0, ow.j)(Ww ? (0, Kw.h)() : null),
+          browserMessage: dw,
+          reason: xw
         })
       }
       drew() {
-        null !== this.pending && this.pending.backend === XK.b.webgpu && this.restored()
+        null !== this.pending && this.pending.backend === vw.c.webgpu && this.restored()
       }
       restored() {
         const {
-          pending: KK
+          pending: ww
         } = this;
-        null !== KK && (this.pending = null, this.report({
+        null !== ww && (this.pending = null, this.report({
           what: "restored",
-          place: KK.place,
-          backend: KK.backend,
-          afterMs: this.now() - KK.atMs
+          place: ww.place,
+          backend: ww.backend,
+          afterMs: this.now() - ww.atMs
         }))
       }
-    }((KK => {
-      Promise.resolve().then((() => iK(42292))).then((wK => {
+    }((ww => {
+      Promise.resolve().then((() => xw(42380))).then((dw => {
         let {
-          sendOffGameLoss: iK
-        } = wK;
-        iK(KK)
-      }), (KK => {
-        console.warn("A graphics loss outside a game couldn't be counted", KK)
+          sendOffGameLoss: xw
+        } = dw;
+        xw(ww)
+      }), (ww => {
+        console.warn("A graphics loss outside a game couldn't be counted", ww)
       }))
     }))
   },
-  44778: (KK, wK, iK) => {
-    iK.d(wK, {
-      d: () => WK,
-      g: () => AK,
-      i: () => UK,
-      m: () => XK
+  44794: (ww, dw, xw) => {
+    xw.d(dw, {
+      b: () => Cw,
+      c: () => ow,
+      g: () => Hw,
+      k: () => vw
     });
-    var pK = iK(44690),
-      aK = iK(42450);
-    const AK = new class {
+    var sw = xw(44711),
+      Kw = xw(42528);
+    const ow = new class {
       constructor() {
         this.page = null, this.session = void 0, this.follower = null, this.isWanted = !1, this.listeners = new Set, this.pageListeners = new Set, this.wantedListeners = new Set
       }
       get current() {
         return void 0 === this.session ? this.page : this.session
       }
-      setPageFiles(KK) {
+      setPageFiles(ww) {
         this.change((() => {
-          this.page = KK
+          this.page = ww
         }))
       }
-      setSessionFiles(KK) {
-        const wK = void 0 !== this.session && void 0 === KK;
+      setSessionFiles(ww) {
+        const dw = void 0 !== this.session && void 0 === ww;
         if (this.change((() => {
-            this.session = KK
-          })), wK)
-          for (const iK of [...this.pageListeners]) iK()
+            this.session = ww
+          })), dw)
+          for (const xw of [...this.pageListeners]) xw()
       }
       showsPage() {
         return void 0 === this.session
       }
-      onPageShown(KK) {
-        return this.pageListeners.add(KK), () => {
-          this.pageListeners.delete(KK)
+      onPageShown(ww) {
+        return this.pageListeners.add(ww), () => {
+          this.pageListeners.delete(ww)
         }
       }
-      setFollower(KK) {
-        this.follower = KK, this.startFollower()
+      setFollower(ww) {
+        this.follower = ww, this.startFollower()
       }
       wanted() {
         this.isWanted = !0;
-        for (const KK of [...this.wantedListeners]) KK();
+        for (const ww of [...this.wantedListeners]) ww();
         this.startFollower()
       }
-      onWanted(KK) {
-        return this.wantedListeners.add(KK), () => {
-          this.wantedListeners.delete(KK)
+      onWanted(ww) {
+        return this.wantedListeners.add(ww), () => {
+          this.wantedListeners.delete(ww)
         }
       }
-      onChange(KK) {
-        return this.listeners.add(KK), () => {
-          this.listeners.delete(KK)
+      onChange(ww) {
+        return this.listeners.add(ww), () => {
+          this.listeners.delete(ww)
         }
       }
       startFollower() {
-        const KK = this.follower;
-        this.isWanted && null !== KK && (this.follower = null, KK((() => {
-          this.follower = KK
+        const ww = this.follower;
+        this.isWanted && null !== ww && (this.follower = null, ww((() => {
+          this.follower = ww
         })))
       }
-      change(KK) {
-        const wK = this.current;
-        if (KK(), this.current !== wK)
-          for (const iK of this.listeners) iK()
+      change(ww) {
+        const dw = this.current;
+        if (ww(), this.current !== dw)
+          for (const xw of this.listeners) xw()
       }
     };
 
-    function XK(KK, wK) {
+    function vw(ww, dw) {
       return {
-        ...KK,
+        ...ww,
         armourAtlasUrl: () => {
-          var iK, pK;
-          return null !== (iK = null === (pK = wK()) || void 0 === pK ? void 0 : pK.armourAtlasUrl()) && void 0 !== iK ? iK : KK.armourAtlasUrl()
+          var xw, sw;
+          return null !== (xw = null === (sw = dw()) || void 0 === sw ? void 0 : sw.armourAtlasUrl()) && void 0 !== xw ? xw : ww.armourAtlasUrl()
         },
-        lifeformAtlasUrl: iK => rK(wK(), (KK => KK.LIFEFORM_ATLAS_PATHS[iK]), (() => KK.lifeformAtlasUrl(iK))),
-        groupAtlasUrl: iK => rK(wK(), (KK => KK.GROUP_ATLAS_PATHS[iK]), (() => KK.groupAtlasUrl(iK))),
-        particleItemUrl: pK => QK(wK(), (async () => {
-          const KK = await iK.e(53).then((() => iK(56190))).catch((() => null));
-          return (null === KK || void 0 === KK ? void 0 : KK.particleItemSprite(pK)) || null
-        }), (() => KK.particleItemUrl(pK))),
-        blockImageUrl: iK => QK(wK(), (async () => {
-          var KK, wK;
-          return null !== (KK = null === (wK = await VK()) || void 0 === wK ? void 0 : wK.blockImageName(iK)) && void 0 !== KK ? KK : null
-        }), (() => KK.blockImageUrl(iK)))
+        lifeformAtlasUrl: xw => Ww(dw(), (ww => ww.LIFEFORM_ATLAS_PATHS[xw]), (() => ww.lifeformAtlasUrl(xw))),
+        groupAtlasUrl: xw => Ww(dw(), (ww => ww.GROUP_ATLAS_PATHS[xw]), (() => ww.groupAtlasUrl(xw))),
+        particleItemUrl: sw => Sw(dw(), (async () => {
+          const ww = await xw.e(53).then((() => xw(55997))).catch((() => null));
+          return (null === ww || void 0 === ww ? void 0 : ww.particleItemSprite(sw)) || null
+        }), (() => ww.particleItemUrl(sw))),
+        blockImageUrl: xw => Sw(dw(), (async () => {
+          var ww, dw;
+          return null !== (ww = null === (dw = await Ow()) || void 0 === dw ? void 0 : dw.blockImageName(xw)) && void 0 !== ww ? ww : null
+        }), (() => ww.blockImageUrl(xw)))
       }
     }
 
-    function VK() {
-      return (0, aK.p)().catch((() => null))
+    function Ow() {
+      return (0, Kw.o)().catch((() => null))
     }
 
-    function rK(KK, wK, iK) {
-      return QK(KK, (async () => {
-        var KK;
-        const iK = await VK(),
-          pK = null === iK ? null : wK(iK),
-          aK = null !== (KK = null === pK || void 0 === pK ? void 0 : pK.slice(pK.lastIndexOf("/") + 1)) && void 0 !== KK ? KK : null;
-        return "Player_Atlas" === aK ? null : aK
-      }), iK)
+    function Ww(ww, dw, xw) {
+      return Sw(ww, (async () => {
+        var ww;
+        const xw = await Ow(),
+          sw = null === xw ? null : dw(xw),
+          Kw = null !== (ww = null === sw || void 0 === sw ? void 0 : sw.slice(sw.lastIndexOf("/") + 1)) && void 0 !== ww ? ww : null;
+        return "Player_Atlas" === Kw ? null : Kw
+      }), xw)
     }
-    async function QK(KK, wK, iK) {
-      if (null !== KK) {
-        const iK = await wK(),
-          pK = null === iK ? null : KK.textureUrl(iK);
-        if (null !== pK) return pK
+    async function Sw(ww, dw, xw) {
+      if (null !== ww) {
+        const xw = await dw(),
+          sw = null === xw ? null : ww.textureUrl(xw);
+        if (null !== sw) return sw
       }
-      return iK()
+      return xw()
     }
-    const WK = 0;
+    const Cw = 0;
 
-    function UK(KK) {
-      const wK = [pK.i.ArmourAtlas, pK.i.LifeformAtlas, pK.i.GroupAtlas, pK.i.BlockImage, pK.i.Particle];
-      KK.reload(wK, (KK => {
-        switch (KK.kind) {
-          case pK.i.Particle:
-            return KK.index === pK.k.Item;
-          case pK.i.LifeformAtlas:
-            return KK.word !== WK;
+    function Hw(ww) {
+      const dw = [sw.d.ArmourAtlas, sw.d.LifeformAtlas, sw.d.GroupAtlas, sw.d.BlockImage, sw.d.Particle];
+      ww.reload(dw, (ww => {
+        switch (ww.kind) {
+          case sw.d.Particle:
+            return ww.index === sw.g.Item;
+          case sw.d.LifeformAtlas:
+            return ww.word !== Cw;
           default:
             return !0
         }
       }))
     }
   },
-  44604: (KK, wK, iK) => {
-    iK.d(wK, {
-      d: () => pK,
-      f: () => VK,
-      j: () => aK,
-      n: () => AK
+  44632: (ww, dw, xw) => {
+    xw.d(dw, {
+      b: () => sw,
+      f: () => Ow,
+      j: () => Kw,
+      k: () => ow
     });
-    const pK = 1e3;
+    const sw = 1e3;
 
-    function aK() {
-      rK((() => {
+    function Kw() {
+      Ww((() => {
         window.location.reload()
       }))
     }
 
-    function AK() {
+    function ow() {
       return new Promise((() => {}))
     }
 
-    function XK(KK) {
-      rK((() => {
-        window.location.replace(KK(window.location.href))
+    function vw(ww) {
+      Ww((() => {
+        window.location.replace(ww(window.location.href))
       }))
     }
 
-    function VK(KK) {
-      Promise.resolve().then((() => iK(102))).then((wK => {
+    function Ow(ww) {
+      Promise.resolve().then((() => xw(113))).then((dw => {
         let {
-          currentUrl: iK
-        } = wK;
-        XK((() => iK.mergeSearchParamsInto(KK)))
+          currentUrl: xw
+        } = dw;
+        vw((() => xw.mergeSearchParamsInto(ww)))
       }), (() => {
-        XK((() => KK))
+        vw((() => ww))
       }))
     }
 
-    function rK(KK) {
-      null !== window.onbeforeunload ? Promise.resolve().then((() => iK(2477))).then((wK => {
+    function Ww(ww) {
+      null !== window.onbeforeunload ? Promise.resolve().then((() => xw(2579))).then((dw => {
         let {
-          prepareForUnloadWithoutConfirmation: iK
-        } = wK;
+          prepareForUnloadWithoutConfirmation: xw
+        } = dw;
         try {
-          iK()
-        } catch (pK) {
-          console.warn("[bloxd-wasm-client] prepareForUnloadWithoutConfirmation threw: leaving plainly", pK), window.onbeforeunload = null
+          xw()
+        } catch (sw) {
+          console.warn("[bloxd-wasm-client] prepareForUnloadWithoutConfirmation threw: leaving plainly", sw), window.onbeforeunload = null
         }
-        KK()
+        ww()
       }), (() => {
-        window.onbeforeunload = null, KK()
-      })) : KK()
+        window.onbeforeunload = null, ww()
+      })) : ww()
     }
   },
-  42053: (KK, wK, iK) => {
-    iK.d(wK, {
-      B: () => hK,
-      E: () => NK,
-      I: () => gK,
-      J: () => LK,
-      c: () => JK,
-      e: () => uK,
-      i: () => DK,
-      m: () => HK,
-      q: () => qK,
-      s: () => IK,
-      t: () => YK,
-      x: () => MK
+  42121: (ww, dw, xw) => {
+    xw.d(dw, {
+      B: () => Pw,
+      E: () => Ew,
+      d: () => aw,
+      f: () => Vw,
+      h: () => iw,
+      i: () => fw,
+      j: () => Nw,
+      l: () => yw,
+      n: () => Iw,
+      q: () => Aw,
+      t: () => Jw,
+      x: () => pw
     });
-    var pK = iK(7867);
-    const aK = 30,
-      AK = 4,
-      XK = 10,
-      VK = 5,
-      rK = 3;
-    let QK = 0,
-      WK = [],
-      UK = !1,
-      vK = !1,
-      sK = null,
-      jK = !1,
-      tK = Number.NEGATIVE_INFINITY,
-      RK = [],
-      cK = [],
-      PK = [];
+    var sw = xw(7783);
+    const Kw = 30,
+      ow = 4,
+      vw = 10,
+      Ow = 5,
+      Ww = 3;
+    let Sw = 0,
+      Cw = [],
+      Hw = !1,
+      bw = !1,
+      mw = null,
+      Dw = !1,
+      Yw = Number.NEGATIVE_INFINITY,
+      tw = [],
+      Mw = [],
+      nw = [];
 
-    function uK() {
-      0 === QK && (UK = !1, vK = !1, sK = null, jK = !1), QK++;
-      let KK = !1;
+    function Vw() {
+      0 === Sw && (Hw = !1, bw = !1, mw = null, Dw = !1), Sw++;
+      let ww = !1;
       return () => {
-        KK || (KK = !0, QK--)
+        ww || (ww = !0, Sw--)
       }
     }
 
-    function YK() {
-      var KK;
-      let wK = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : aK,
-        iK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-      QK + WK.length === 0 && (UK = !1);
-      const pK = {
-        fps: wK,
-        costAware: null !== (KK = iK.costAware) && void 0 !== KK && KK
+    function Iw() {
+      var ww;
+      let dw = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Kw,
+        xw = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
+      Sw + Cw.length === 0 && (Hw = !1);
+      const sw = {
+        fps: dw,
+        costAware: null !== (ww = xw.costAware) && void 0 !== ww && ww
       };
-      return pK.costAware && !WK.some(bK) && (cK = []), WK.push(pK), () => {
-        const KK = WK.indexOf(pK);
-        KK >= 0 && WK.splice(KK, 1)
+      return sw.costAware && !Cw.some(Tw) && (Mw = []), Cw.push(sw), () => {
+        const ww = Cw.indexOf(sw);
+        ww >= 0 && Cw.splice(ww, 1)
       }
     }
 
-    function qK(KK) {
-      KK && !vK && (vK = !0, sK = performance.now())
+    function Nw(ww) {
+      ww && !bw && (bw = !0, mw = performance.now())
     }
 
-    function gK() {
-      return sK
+    function Pw() {
+      return mw
     }
 
-    function IK(KK) {
-      jK = KK
+    function yw(ww) {
+      Dw = ww
     }
 
-    function LK() {
-      return jK
+    function Ew() {
+      return Dw
     }
 
-    function HK(KK) {
-      UK = KK
+    function fw(ww) {
+      Hw = ww
     }
 
-    function hK() {
-      return QK > 0
+    function Jw() {
+      return Sw > 0
     }
 
-    function NK(KK) {
-      if ((0, pK.d)(KK), QK + WK.length > 0) {
-        const wK = CK() ? cK.length < rK ? 0 : Math.min(...cK) : 0;
-        if (UK || KK - tK < function(KK, wK) {
-            return Math.max(1e3 / KK, XK * wK)
-          }(Math.min(QK > 0 ? aK : 1 / 0, ...WK.map((KK => KK.fps))), wK) - AK) return !1
+    function pw(ww) {
+      if ((0, sw.d)(ww), Sw + Cw.length > 0) {
+        const dw = Uw() ? Mw.length < Ww ? 0 : Math.min(...Mw) : 0;
+        if (Hw || ww - Yw < function(ww, dw) {
+            return Math.max(1e3 / ww, vw * dw)
+          }(Math.min(Sw > 0 ? Kw : 1 / 0, ...Cw.map((ww => ww.fps))), dw) - ow) return !1
       }
-      return tK = KK, !0
+      return Yw = ww, !0
     }
 
-    function bK(KK) {
-      return KK.costAware
+    function Tw(ww) {
+      return ww.costAware
     }
 
-    function CK() {
-      return 0 === QK && WK.length > 0 && WK.every(bK)
+    function Uw() {
+      return 0 === Sw && Cw.length > 0 && Cw.every(Tw)
     }
 
-    function DK() {
-      const KK = {
+    function iw() {
+      const ww = {
         draws: 0,
         costMs: 0,
         maxMs: 0
       };
-      return PK.push(KK), () => (PK = PK.filter((wK => wK !== KK)), KK)
+      return nw.push(ww), () => (nw = nw.filter((dw => dw !== ww)), ww)
     }
 
-    function JK(KK) {
-      return RK.push(KK), () => {
-        RK = RK.filter((wK => wK !== KK))
+    function aw(ww) {
+      return tw.push(ww), () => {
+        tw = tw.filter((dw => dw !== ww))
       }
     }
 
-    function MK(KK) {
-      CK() && (cK.push(KK), cK.length > VK && cK.shift());
-      for (const pK of PK) pK.draws++, pK.costMs += KK, pK.maxMs = Math.max(pK.maxMs, KK);
-      if (0 === RK.length) return;
-      const wK = RK;
-      RK = [];
-      for (const pK of wK) try {
-        pK()
-      } catch (iK) {
-        console.warn("[bloxd-previews] an after-draw callback threw", iK)
+    function Aw(ww) {
+      Uw() && (Mw.push(ww), Mw.length > Ow && Mw.shift());
+      for (const sw of nw) sw.draws++, sw.costMs += ww, sw.maxMs = Math.max(sw.maxMs, ww);
+      if (0 === tw.length) return;
+      const dw = tw;
+      tw = [];
+      for (const sw of dw) try {
+        sw()
+      } catch (xw) {
+        console.warn("[bloxd-previews] an after-draw callback threw", xw)
       }
     }
   },
-  44780: (KK, wK, iK) => {
-    iK.d(wK, {
-      d: () => AK
+  44796: (ww, dw, xw) => {
+    xw.d(dw, {
+      c: () => ow
     });
-    var pK = iK(44782),
-      aK = iK(44778);
-    const AK = new class {
-      constructor(KK) {
-        this.pack = KK, this.game = void 0, this.settle = null, this.hold = null, this.endedWhileHeld = !1, this.gameListeners = new Set, KK.onWanted((() => {
+    var sw = xw(44799),
+      Kw = xw(44794);
+    const ow = new class {
+      constructor(ww) {
+        this.pack = ww, this.game = void 0, this.settle = null, this.hold = null, this.endedWhileHeld = !1, this.gameListeners = new Set, ww.onWanted((() => {
           this.release()
         }))
       }
-      setGame(KK) {
-        if (void 0 === KK && null !== this.hold) return void(this.endedWhileHeld = !0);
+      setGame(ww) {
+        if (void 0 === ww && null !== this.hold) return void(this.endedWhileHeld = !0);
         this.hold = null, this.endedWhileHeld = !1;
-        const wK = this.inGame();
-        if (this.game = KK, this.update(), this.inGame() !== wK)
-          for (const iK of this.gameListeners) iK()
+        const dw = this.inGame();
+        if (this.game = ww, this.update(), this.inGame() !== dw)
+          for (const xw of this.gameListeners) xw()
       }
       inGame() {
         return void 0 !== this.game
       }
-      onGameChange(KK) {
-        return this.gameListeners.add(KK), () => {
-          this.gameListeners.delete(KK)
+      onGameChange(ww) {
+        return this.gameListeners.add(ww), () => {
+          this.gameListeners.delete(ww)
         }
       }
-      unwantedLeave(KK) {
-        KK && void 0 !== this.game ? this.hold = {
+      unwantedLeave(ww) {
+        ww && void 0 !== this.game ? this.hold = {
           game: this.game
         } : this.release()
       }
       rejoinHold() {
         return this.hold
       }
-      releaseHold(KK) {
-        null !== KK && KK === this.hold && this.release()
+      releaseHold(ww) {
+        null !== ww && ww === this.hold && this.release()
       }
       release() {
         if (null === this.hold) return;
-        const KK = this.endedWhileHeld;
-        this.hold = null, this.endedWhileHeld = !1, KK && this.setGame(void 0)
+        const ww = this.endedWhileHeld;
+        this.hold = null, this.endedWhileHeld = !1, ww && this.setGame(void 0)
       }
-      setSettled(KK) {
-        this.settle = KK, this.update()
+      setSettled(ww) {
+        this.settle = ww, this.update()
       }
       update() {
-        void 0 === this.game ? this.pack.setSessionFiles(void 0) : null !== this.settle && (0, pK.d)(this.settle.state, this.game) && this.pack.setSessionFiles(this.settle.files)
+        void 0 === this.game ? this.pack.setSessionFiles(void 0) : null !== this.settle && (0, sw.b)(this.settle.state, this.game) && this.pack.setSessionFiles(this.settle.files)
       }
-    }(aK.g)
+    }(Kw.c)
   },
-  44772: KK => {
-    KK.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v+LFy8yvH//noGXl/ccuq8A/vQKd00yOdIAAAAASUVORK5CYII="
+  44787: ww => {
+    ww.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v+LFy8yvH//noGXl/ccuq8A/vQKd00yOdIAAAAASUVORK5CYII="
   },
-  44752: KK => {
-    KK.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAALUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMnBzczN8/PjxHLLPAORwCnfkvOdNAAAAAElFTkSuQmCC"
+  44772: ww => {
+    ww.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAALUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMnBzczN8/PjxHLLPAORwCnfkvOdNAAAAAElFTkSuQmCC"
   },
-  44756: KK => {
-    KK.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
+  44778: ww => {
+    ww.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
   },
-  44746: KK => {
-    KK.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAANUlEQVQYGWM8CwQMeAATHjmw1JBQAHLp/wMHDvy/ePHi/4CAgP937tz5Ly6u+5/P3uw/KAgAgjwWhHm22JoAAAAASUVORK5CYII="
+  44763: ww => {
+    ww.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAANUlEQVQYGWM8CwQMeAATHjmw1JBQAHLp/wMHDvy/ePHi/4CAgP937tz5Ly6u+5/P3uw/KAgAgjwWhHm22JoAAAAASUVORK5CYII="
   },
-  44765: KK => {
-    KK.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
+  44783: ww => {
+    ww.exports = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAAKUlEQVQYGWM8CwQMeAATHjmw1JBQwAh06v8DBw4wCAoKMvz58+ccuq8A8vQKd2AxC9MAAAAASUVORK5CYII="
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);

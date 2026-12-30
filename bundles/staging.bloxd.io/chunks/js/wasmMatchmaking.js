@@ -1,23 +1,23 @@
 export const id = 89;
 export const ids = [89];
 export const modules = {
-  43164: (KK, wK, iK) => {
-    iK.r(wK), iK.d(wK, {
-      InGameUi: () => aK.e,
-      JoinWaitPrewarm: () => AK.d,
-      LobbyLeaderboard: () => XK.b,
-      loadCharacterCustomisationUI: () => pK.loadCharacterCustomisationUI,
-      loadCharacterPreview: () => pK.loadCharacterPreview,
-      loadGameAheadOfCode: () => pK.loadGameAheadOfCode,
-      matchmakeAndPlay: () => pK.matchmakeAndPlay,
-      matchmakeForAhead: () => pK.matchmakeForAhead,
-      setUpGame: () => pK.setUpGame
+  43208: (ww, dw, xw) => {
+    xw.r(dw), xw.d(dw, {
+      InGameUi: () => Kw.c,
+      JoinWaitPrewarm: () => ow.c,
+      LobbyLeaderboard: () => vw.d,
+      loadCharacterCustomisationUI: () => sw.loadCharacterCustomisationUI,
+      loadCharacterPreview: () => sw.loadCharacterPreview,
+      loadGameAheadOfCode: () => sw.loadGameAheadOfCode,
+      matchmakeAndPlay: () => sw.matchmakeAndPlay,
+      matchmakeForAhead: () => sw.matchmakeForAhead,
+      setUpGame: () => sw.setUpGame
     });
-    var pK = iK(42644),
-      aK = iK(42717),
-      AK = iK(43155),
-      XK = iK(43143)
+    var sw = xw(42727),
+      Kw = xw(42789),
+      ow = xw(43205),
+      vw = xw(43187)
   }
 };
 Object.freeze(modules);
-for (const KK in modules) Object.freeze(modules[KK]);
+for (const ww in modules) Object.freeze(modules[ww]);
