@@ -1,68 +1,68 @@
 export const id = 324;
 export const ids = [324];
 export const modules = {
-  42638: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      PartyStripFigures: () => wh
+  42614: (KK, wK, iK) => {
+    iK.r(wK), iK.d(wK, {
+      PartyStripFigures: () => YK
     });
-    var xh = Bh(52),
-      Vh = Bh(7659),
-      kh = Bh(39863),
-      Oh = Bh(42646),
-      vh = Bh(42665),
-      Zh = Bh(7650),
-      Rh = Bh(42027),
-      nh = Bh(42041),
-      oh = Bh(7655);
+    var pK = iK(59),
+      aK = iK(7886),
+      AK = iK(39887),
+      XK = iK(42616),
+      VK = iK(42630),
+      rK = iK(7877),
+      QK = iK(42053),
+      WK = iK(42060),
+      UK = iK(7879);
 
-    function Wh(hh) {
-      return (0, Rh.c)(hh)
+    function vK(KK) {
+      return (0, QK.c)(KK)
     }
-    class Th {
-      constructor(hh, bh, Bh) {
-        this.container = hh, this.onDone = Bh, this.keys = void 0, this.shownSince = new Map, this.frame = 0, this.cancelFrame = void 0, this.timeoutIds = [], this.drawnSeen = !1, this.stopped = !1, this.pW = () => {
+    class sK {
+      constructor(KK, wK, iK) {
+        this.container = KK, this.onDone = iK, this.keys = void 0, this.shownSince = new Map, this.frame = 0, this.cancelFrame = void 0, this.timeoutIds = [], this.drawnSeen = !1, this.stopped = !1, this.wv = () => {
           this.frame++;
-          let hh = !1,
-            bh = 0;
-          if (this.keys.forEach(((Bh, xh) => {
-              var Vh;
-              if (void 0 !== oh.e.current().still(Bh)) return;
-              bh++;
-              const kh = function(hh, bh, Bh) {
-                const xh = hh.getBoundingClientRect(),
-                  Vh = xh.left + bh * xh.width / Bh,
-                  kh = xh.left + (bh + 1) * xh.width / Bh,
-                  Oh = (Vh + kh) / 2;
-                let vh = null;
-                for (const th of hh.querySelectorAll("canvas")) {
-                  const hh = th.getBoundingClientRect();
-                  "hidden" === th.style.visibility || 0 === hh.width || Oh < hh.left || Oh >= hh.right || (null === vh || Math.abs(hh.left + hh.width / 2 - Oh) < Math.abs(vh.rect.left + vh.rect.width / 2 - Oh)) && (vh = {
-                    canvas: th,
-                    rect: hh
+          let KK = !1,
+            wK = 0;
+          if (this.keys.forEach(((iK, pK) => {
+              var aK;
+              if (void 0 !== UK.g.current().still(iK)) return;
+              wK++;
+              const AK = function(KK, wK, iK) {
+                const pK = KK.getBoundingClientRect(),
+                  aK = pK.left + wK * pK.width / iK,
+                  AK = pK.left + (wK + 1) * pK.width / iK,
+                  XK = (aK + AK) / 2;
+                let VK = null;
+                for (const tK of KK.querySelectorAll("canvas")) {
+                  const KK = tK.getBoundingClientRect();
+                  "hidden" === tK.style.visibility || 0 === KK.width || XK < KK.left || XK >= KK.right || (null === VK || Math.abs(KK.left + KK.width / 2 - XK) < Math.abs(VK.rect.left + VK.rect.width / 2 - XK)) && (VK = {
+                    canvas: tK,
+                    rect: KK
                   })
                 }
-                if (null === vh) return null;
+                if (null === VK) return null;
                 const {
-                  canvas: Zh,
-                  rect: Rh
-                } = vh, nh = Zh.width / Rh.width, oh = Math.max(Rh.top, xh.top), Wh = Math.min(Rh.bottom, xh.bottom), Th = Math.round((Math.max(Rh.left, Vh) - Rh.left) * nh), Hh = Math.round((oh - Rh.top) * nh);
+                  canvas: rK,
+                  rect: QK
+                } = VK, WK = rK.width / QK.width, UK = Math.max(QK.top, pK.top), vK = Math.min(QK.bottom, pK.bottom), sK = Math.round((Math.max(QK.left, aK) - QK.left) * WK), jK = Math.round((UK - QK.top) * WK);
                 return {
-                  canvas: Zh,
-                  x: Th,
-                  y: Hh,
-                  width: Math.round((Math.min(Rh.right, kh) - Rh.left) * nh) - Th,
-                  height: Math.round((Wh - Rh.top) * nh) - Hh
+                  canvas: rK,
+                  x: sK,
+                  y: jK,
+                  width: Math.round((Math.min(QK.right, AK) - QK.left) * WK) - sK,
+                  height: Math.round((vK - QK.top) * WK) - jK
                 }
-              }(this.container, xh, this.keys.length);
-              if (null === kh) return void this.shownSince.delete(xh);
-              const Oh = null !== (Vh = this.shownSince.get(xh)) && void 0 !== Vh ? Vh : this.frame;
-              if (this.shownSince.set(xh, Oh), hh || this.frame - Oh < 20) return;
-              hh = !0;
-              const vh = (0, nh.g)(kh);
-              null !== vh ? (oh.e.keep(Bh, vh), bh--) : this.shownSince.set(xh, this.frame)
-            })), 0 === bh) return this.stop(), void this.onDone();
-          this.cancelFrame = Wh(this.pW)
-        }, this.keys = (0, oh.b)(bh), this.endAfter(6e4), this.cancelFrame = Wh(this.pW)
+              }(this.container, pK, this.keys.length);
+              if (null === AK) return void this.shownSince.delete(pK);
+              const XK = null !== (aK = this.shownSince.get(pK)) && void 0 !== aK ? aK : this.frame;
+              if (this.shownSince.set(pK, XK), KK || this.frame - XK < 20) return;
+              KK = !0;
+              const VK = (0, WK.h)(AK);
+              null !== VK ? (UK.g.keep(iK, VK), wK--) : this.shownSince.set(pK, this.frame)
+            })), 0 === wK) return this.stop(), void this.onDone();
+          this.cancelFrame = vK(this.wv)
+        }, this.keys = (0, UK.e)(wK), this.endAfter(6e4), this.cancelFrame = vK(this.wv)
       }
       drawn() {
         this.drawnSeen || this.stopped || (this.drawnSeen = !0, this.endAfter(1e4))
@@ -70,196 +70,196 @@ export const modules = {
       stop() {
         this.stopped = !0, this.timeoutIds.forEach(clearTimeout), this.cancelFrame()
       }
-      endAfter(hh) {
+      endAfter(KK) {
         this.timeoutIds.push(setTimeout((() => {
           this.stop(), this.onDone()
-        }), hh))
+        }), KK))
       }
     }
-    var Hh = Bh(5248),
-      th = Bh(3645),
-      fh = Bh(133),
-      Xh = Bh(5559);
+    var jK = iK(5405),
+      tK = iK(3757),
+      RK = iK(146),
+      cK = iK(5744);
 
-    function Kh(hh, bh) {
-      const [Bh, Vh] = (0, xh.useState)(new Map), kh = (0, xh.useRef)(hh);
-      kh.current = hh;
-      const Oh = JSON.stringify(hh.map((hh => hh.name)));
-      return (0, xh.useEffect)((() => {
-        const hh = kh.current.map((hh => hh.name)).filter((hh => "" !== hh));
-        if (!bh || 0 === hh.length) return;
-        const Bh = new Set,
-          xh = (hh, bh) => {
-            const xh = setTimeout((() => {
-              Bh.delete(xh), bh()
-            }), hh);
-            Bh.add(xh)
+    function PK(KK, wK) {
+      const [iK, aK] = (0, pK.useState)(new Map), AK = (0, pK.useRef)(KK);
+      AK.current = KK;
+      const XK = JSON.stringify(KK.map((KK => KK.name)));
+      return (0, pK.useEffect)((() => {
+        const KK = AK.current.map((KK => KK.name)).filter((KK => "" !== KK));
+        if (!wK || 0 === KK.length) return;
+        const iK = new Set,
+          pK = (KK, wK) => {
+            const pK = setTimeout((() => {
+              iK.delete(pK), wK()
+            }), KK);
+            iK.add(pK)
           },
-          Oh = hh => {
-            xh(2e4 + 2e4 * Math.random(), (() => {
-              const bh = kh.current.find((bh => bh.name === hh));
-              if (void 0 === bh) return;
-              if (document.hidden) return void Oh(hh);
-              const Bh = (0, fh.Hb)(function(hh) {
-                const bh = (0, Hh.f)(hh.cosmetics.emote);
-                return bh.length > 0 ? bh : th.f
-              }(bh));
-              Vh((bh => new Map(bh).set(hh, Bh))), xh((0, Xh.e)(Bh) + 250, (() => {
-                Vh((bh => {
-                  const Bh = new Map(bh);
-                  return Bh.delete(hh), Bh
-                })), Oh(hh)
+          XK = KK => {
+            pK(2e4 + 2e4 * Math.random(), (() => {
+              const wK = AK.current.find((wK => wK.name === KK));
+              if (void 0 === wK) return;
+              if (document.hidden) return void XK(KK);
+              const iK = (0, RK.Kb)(function(KK) {
+                const wK = (0, jK.e)(KK.cosmetics.emote);
+                return wK.length > 0 ? wK : tK.e
+              }(wK));
+              aK((wK => new Map(wK).set(KK, iK))), pK((0, cK.e)(iK) + 250, (() => {
+                aK((wK => {
+                  const iK = new Map(wK);
+                  return iK.delete(KK), iK
+                })), XK(KK)
               }))
             }))
           };
-        for (const bh of hh) Oh(bh);
+        for (const wK of KK) XK(wK);
         return () => {
-          for (const hh of Bh) clearTimeout(hh);
-          Vh(new Map)
+          for (const KK of iK) clearTimeout(KK);
+          aK(new Map)
         }
-      }), [bh, Oh]), (0, xh.useMemo)((() => {
-        if (0 !== Bh.size) return hh.map((hh => {
-          var bh;
-          return null !== (bh = Bh.get(hh.name)) && void 0 !== bh ? bh : null
+      }), [wK, XK]), (0, pK.useMemo)((() => {
+        if (0 !== iK.size) return KK.map((KK => {
+          var wK;
+          return null !== (wK = iK.get(KK.name)) && void 0 !== wK ? wK : null
         }))
-      }), [hh, Bh])
+      }), [KK, iK])
     }
-    var mh = Bh(1364);
-    const wh = (0, xh.memo)((function(hh) {
+    var uK = iK(1368);
+    const YK = (0, pK.memo)((function(KK) {
       let {
-        people: bh,
-        onShown: Bh,
-        onStills: Rh
-      } = hh;
-      const nh = (0, xh.useRef)(null),
-        oh = (0, xh.useRef)(Bh);
-      oh.current = Bh;
-      const Wh = (0, xh.useRef)(!1),
-        Hh = (0, xh.useRef)(null),
-        th = bh.map((hh => Object.entries((0, Vh.m)(hh.cosmetics)))),
-        fh = JSON.stringify(th),
-        Xh = (0, xh.useMemo)((() => {
-          const hh = th.map(((hh, bh) => ({
-            cosmetics: hh,
-            size: 0 === bh ? Zh.f : Zh.j,
-            QJ: null,
-            animation: Oh.g,
-            lift: Zh.c
+        people: wK,
+        onShown: iK,
+        onStills: QK
+      } = KK;
+      const WK = (0, pK.useRef)(null),
+        UK = (0, pK.useRef)(iK);
+      UK.current = iK;
+      const vK = (0, pK.useRef)(!1),
+        jK = (0, pK.useRef)(null),
+        tK = wK.map((KK => Object.entries((0, aK.n)(KK.cosmetics)))),
+        RK = JSON.stringify(tK),
+        cK = (0, pK.useMemo)((() => {
+          const KK = tK.map(((KK, wK) => ({
+            cosmetics: KK,
+            size: 0 === wK ? rK.d : rK.h,
+            zC: null,
+            animation: XK.g,
+            lift: rK.b
           })));
           return {
-            figures: hh,
-            shown: hh.map((() => !0)),
+            figures: KK,
+            shown: KK.map((() => !0)),
             onDrawn: () => {
-              var hh, bh;
-              Wh.current = !0, null === (hh = Hh.current) || void 0 === hh || hh.drawn(), null === (bh = oh.current) || void 0 === bh || bh.call(oh, !0)
+              var KK, wK;
+              vK.current = !0, null === (KK = jK.current) || void 0 === KK || KK.drawn(), null === (wK = UK.current) || void 0 === wK || wK.call(UK, !0)
             }
           }
-        }), [fh]),
-        wh = void 0 !== Rh,
-        lh = Kh(bh, !wh),
-        Ch = (0, xh.useMemo)((() => void 0 === lh ? Xh : {
-          ...Xh,
-          emotes: lh
-        }), [Xh, lh]);
-      return (0, vh.d)(nh, kh.f, Ch), (0, xh.useEffect)((() => {
-        var hh;
-        Wh.current = !1, null === (hh = oh.current) || void 0 === hh || hh.call(oh, !1)
-      }), [Xh]), (0, xh.useEffect)((() => {
-        if (!wh) return;
-        const hh = new Th(nh.current, bh, Rh);
-        return Wh.current && hh.drawn(), Hh.current = hh, () => {
-          hh.stop(), Hh.current = null
+        }), [RK]),
+        YK = void 0 !== QK,
+        qK = PK(wK, !YK),
+        gK = (0, pK.useMemo)((() => void 0 === qK ? cK : {
+          ...cK,
+          emotes: qK
+        }), [cK, qK]);
+      return (0, VK.e)(WK, AK.d, gK), (0, pK.useEffect)((() => {
+        var KK;
+        vK.current = !1, null === (KK = UK.current) || void 0 === KK || KK.call(UK, !1)
+      }), [cK]), (0, pK.useEffect)((() => {
+        if (!YK) return;
+        const KK = new sK(WK.current, wK, QK);
+        return vK.current && KK.drawn(), jK.current = KK, () => {
+          KK.stop(), jK.current = null
         }
-      }), [wh, fh]), (0, mh.jsx)("div", {
+      }), [YK, RK]), (0, uK.jsx)("div", {
         className: "PartyStripFigures",
-        ref: nh
+        ref: WK
       })
     }))
   },
-  42665: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => kh
+  42630: (KK, wK, iK) => {
+    iK.d(wK, {
+      e: () => AK
     });
-    var xh = Bh(52),
-      Vh = Bh(6195);
+    var pK = iK(59),
+      aK = iK(6358);
 
-    function kh(hh, bh, Bh) {
-      const kh = (0, xh.useRef)(null),
+    function AK(KK, wK, iK) {
+      const AK = (0, pK.useRef)(null),
         {
-          width: Oh,
-          height: vh
-        } = (0, Vh.d)(hh);
-      (0, xh.useEffect)((() => {
-        const Bh = bh(hh.current);
-        return kh.current = Bh, () => {
-          Bh.close(), kh.current = null
+          width: XK,
+          height: VK
+        } = (0, aK.d)(KK);
+      (0, pK.useEffect)((() => {
+        const iK = wK(KK.current);
+        return AK.current = iK, () => {
+          iK.close(), AK.current = null
         }
-      }), [hh, bh]), (0, xh.useEffect)((() => {
-        Oh <= 0 || vh <= 0 || kh.current.resize(Oh, vh)
-      }), [Oh, vh]), (0, xh.useEffect)((() => {
-        kh.current.show(Bh)
-      }), [Bh])
+      }), [KK, wK]), (0, pK.useEffect)((() => {
+        XK <= 0 || VK <= 0 || AK.current.resize(XK, VK)
+      }), [XK, VK]), (0, pK.useEffect)((() => {
+        AK.current.show(iK)
+      }), [iK])
     }
   },
-  42646: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => Wh,
-      f: () => oh,
-      g: () => Zh
+  42616: (KK, wK, iK) => {
+    iK.d(wK, {
+      e: () => vK,
+      f: () => UK,
+      g: () => rK
     });
-    var xh = Bh(42657),
-      Vh = Bh(42648);
+    var pK = iK(42627),
+      aK = iK(42625);
 
-    function kh(hh, bh) {
-      let [Bh, xh, Vh] = hh;
-      return [0, .5, 1].map((hh => ({
-        timeFraction: hh,
+    function AK(KK, wK) {
+      let [iK, pK, aK] = KK;
+      return [0, .5, 1].map((KK => ({
+        timeFraction: KK,
         rotation: {
-          yx: "catmull-rom-spline",
-          point: [Bh, xh, Vh + (.5 === hh ? bh : 0)]
+          ep: "catmull-rom-spline",
+          point: [iK, pK, aK + (.5 === KK ? wK : 0)]
         }
       })))
     }
 
-    function Oh(hh, bh, Bh) {
+    function XK(KK, wK, iK) {
       return {
-        qx: 3200,
+        Jp: 3200,
         loop: !0,
-        Dx: {
+        Op: {
           Root: {
-            timeline: [0, .5, 1].map((hh => ({
-              timeFraction: hh,
+            timeline: [0, .5, 1].map((KK => ({
+              timeFraction: KK,
               position: {
-                yx: "catmull-rom-spline",
-                point: [0, .5 === hh ? .18 : 0, 0]
+                ep: "catmull-rom-spline",
+                point: [0, .5 === KK ? .18 : 0, 0]
               }
             })))
           },
           HeadMesh: {
-            timeline: [0, .25, .75, 1].map((hh => ({
-              timeFraction: hh,
+            timeline: [0, .25, .75, 1].map((KK => ({
+              timeFraction: KK,
               rotation: {
-                yx: "catmull-rom-spline",
-                point: [0, .25 === hh ? .12 : .75 === hh ? -.12 : 0, 0]
+                ep: "catmull-rom-spline",
+                point: [0, .25 === KK ? .12 : .75 === KK ? -.12 : 0, 0]
               }
             })))
           },
           ArmLeftMesh: {
-            timeline: kh(hh, Bh)
+            timeline: AK(KK, iK)
           },
           ArmRightMesh: {
-            timeline: kh(bh, -Bh)
+            timeline: AK(wK, -iK)
           }
         }
       }
     }
-    const vh = Oh([0, 0, 0], [0, 0, 0], .07),
-      Zh = (0, Vh.c)((0, xh.c)(vh), "mobIdle"),
-      Rh = Oh([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
-      nh = Oh([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
-      oh = (0, Vh.c)((0, xh.c)(Rh), "gunReady"),
-      Wh = (0, Vh.c)((0, xh.c)(nh), "gunAimed")
+    const VK = XK([0, 0, 0], [0, 0, 0], .07),
+      rK = (0, aK.d)((0, pK.b)(VK), "mobIdle"),
+      QK = XK([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      WK = XK([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      UK = (0, aK.d)((0, pK.b)(QK), "gunReady"),
+      vK = (0, aK.d)((0, pK.b)(WK), "gunAimed")
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const KK in modules) Object.freeze(modules[KK]);

@@ -1,252 +1,252 @@
 export const id = 160;
 export const ids = [160, 161];
 export const modules = {
-  8588: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      b: () => Oh,
-      e: () => kh
+  8845: (KK, wK, iK) => {
+    iK.d(wK, {
+      b: () => XK,
+      f: () => AK
     });
-    var xh = Bh(1473),
-      Vh = Bh(1965);
-    async function kh(hh, bh) {
+    var pK = iK(1505),
+      aK = iK(2018);
+    async function AK(KK, wK) {
       try {
-        return await Vh.c.getGame(hh, bh, !0)
-      } catch (Bh) {
-        if ((0, Vh.f)(Bh)) throw Bh;
-        return console.error("Failed to get game, asking again", Bh), await Vh.c.getGame(hh, bh, !0)
+        return await aK.e.getGame(KK, wK, !0)
+      } catch (iK) {
+        if ((0, aK.f)(iK)) throw iK;
+        return console.error("Failed to get game, asking again", iK), await aK.e.getGame(KK, wK, !0)
       }
     }
-    async function Oh(hh) {
-      const bh = await fetch(`${xh.clientSideServerUrls.s3Url}/${hh}`, {
+    async function XK(KK) {
+      const wK = await fetch(`${pK.clientSideServerUrls.s3Url}/${KK}`, {
         headers: {
           Accept: "application/json"
         }
       });
-      if (404 === bh.status || 403 === bh.status) return null;
-      if (!bh.ok) throw new Error(`Failed to download the texture pack (${bh.status})`);
-      return await bh.json()
+      if (404 === wK.status || 403 === wK.status) return null;
+      if (!wK.ok) throw new Error(`Failed to download the texture pack (${wK.status})`);
+      return await wK.json()
     }
   },
-  13743: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => Wh,
-      g: () => Zh,
-      j: () => Rh,
-      k: () => oh,
-      l: () => Th
+  13988: (KK, wK, iK) => {
+    iK.d(wK, {
+      b: () => vK,
+      d: () => rK,
+      f: () => QK,
+      g: () => UK,
+      i: () => sK
     });
-    var xh = Bh(395),
-      Vh = Bh(1508),
-      kh = Bh(2410);
-    const Oh = 5e3;
+    var pK = iK(414),
+      aK = iK(1536),
+      AK = iK(2509);
+    const XK = 5e3;
 
-    function vh(hh) {
-      return hh.code !== xh.j.REQUEST_TO_MATCHMAKING || !0 === hh.debugResult.Zh ? null : void 0 !== hh.debugResult.error ? (0, kh.e)(hh.debugResult.error) ? "unreachable" : null : hh.message === xh.l || hh.message === xh.i ? "noServer" : null
+    function VK(KK) {
+      return KK.code !== pK.m.REQUEST_TO_MATCHMAKING || !0 === KK.debugResult.VK ? null : void 0 !== KK.debugResult.error ? (0, AK.d)(KK.debugResult.error) ? "unreachable" : null : KK.message === pK.q || KK.message === pK.j ? "noServer" : null
     }
 
-    function Zh(hh, bh) {
-      return Vh.c.errorWithCode(hh, xh.j.REQUEST_TO_MATCHMAKING, {
+    function rK(KK, wK) {
+      return aK.c.errorWithCode(KK, pK.m.REQUEST_TO_MATCHMAKING, {
         severity: "low",
-        ...void 0 !== bh && Number.isFinite(bh) ? {
-          retryAfterMs: bh
+        ...void 0 !== wK && Number.isFinite(wK) ? {
+          retryAfterMs: wK
         } : {}
       })
     }
 
-    function Rh(hh) {
-      return Vh.c.errorWithCode(String(hh), xh.j.REQUEST_TO_MATCHMAKING, {
-        error: hh,
+    function QK(KK) {
+      return aK.c.errorWithCode(String(KK), pK.m.REQUEST_TO_MATCHMAKING, {
+        error: KK,
         severity: "medium"
       })
     }
-    const nh = new WeakSet;
+    const WK = new WeakSet;
 
-    function oh(hh) {
-      nh.add(hh)
+    function UK(KK) {
+      WK.add(KK)
     }
-    class Wh {
-      constructor(hh, bh) {
-        this.joinSignal = hh, this.onWaiting = bh, this.deadline = null, this.transientDeadline = null, this.restartWaits = 0, this.transientWaits = 0, this.shownWaiting = !1, nh.has(hh) && (this.deadline = performance.now(), this.transientDeadline = this.deadline)
+    class vK {
+      constructor(KK, wK) {
+        this.joinSignal = KK, this.onWaiting = wK, this.deadline = null, this.transientDeadline = null, this.restartWaits = 0, this.transientWaits = 0, this.shownWaiting = !1, WK.has(KK) && (this.deadline = performance.now(), this.transientDeadline = this.deadline)
       }
-      async waitToAskAgain(hh) {
-        let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+      async waitToAskAgain(KK) {
+        let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
         if (this.joinSignal.aborted) return "left";
-        const Bh = function(hh, bh) {
-            let Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
-            const xh = Math.min(Math.max(hh * 2 ** bh, 2e3), 15e3);
-            return Math.round(xh * (.75 + .5 * Bh()))
-          }(hh, null === bh ? this.restartWaits : this.transientWaits),
-          xh = performance.now();
-        let Vh;
-        return null === bh ? (this.deadline ??= xh + 18e4, Vh = this.deadline) : (this.transientDeadline ??= bh + 6e4, Vh = this.transientDeadline), xh + Bh > Vh ? "over" : (null === bh ? (this.restartWaits++, this.shownWaiting = !0, this.onWaiting(!0)) : this.transientWaits++, await
-          function(hh, bh) {
-            if (bh.aborted) return Promise.resolve(!1);
-            return new Promise((Bh => {
-              const xh = () => {
-                  clearTimeout(Vh), Bh(!1)
+        const iK = function(KK, wK) {
+            let iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
+            const pK = Math.min(Math.max(KK * 2 ** wK, 2e3), 15e3);
+            return Math.round(pK * (.75 + .5 * iK()))
+          }(KK, null === wK ? this.restartWaits : this.transientWaits),
+          pK = performance.now();
+        let aK;
+        return null === wK ? (this.deadline ??= pK + 18e4, aK = this.deadline) : (this.transientDeadline ??= wK + 6e4, aK = this.transientDeadline), pK + iK > aK ? "over" : (null === wK ? (this.restartWaits++, this.shownWaiting = !0, this.onWaiting(!0)) : this.transientWaits++, await
+          function(KK, wK) {
+            if (wK.aborted) return Promise.resolve(!1);
+            return new Promise((iK => {
+              const pK = () => {
+                  clearTimeout(aK), iK(!1)
                 },
-                Vh = setTimeout((() => {
-                  bh.removeEventListener("abort", xh), Bh(!0)
-                }), hh);
-              bh.addEventListener("abort", xh, {
+                aK = setTimeout((() => {
+                  wK.removeEventListener("abort", pK), iK(!0)
+                }), KK);
+              wK.addEventListener("abort", pK, {
                 once: !0
               })
             }))
-          }(Bh, this.joinSignal) ? "again" : "left")
+          }(iK, this.joinSignal) ? "again" : "left")
       }
       placed() {
         this.shownWaiting && this.onWaiting(!1)
       }
     }
-    async function Th(hh, bh, Bh) {
-      let xh = hh,
-        kh = !1;
+    async function sK(KK, wK, iK) {
+      let pK = KK,
+        AK = !1;
       for (;;) {
-        var Zh;
-        if (!xh.result.isError()) return Bh.placed(), xh;
-        const hh = xh.result.asError(),
+        var rK;
+        if (!pK.result.isError()) return iK.placed(), pK;
+        const KK = pK.result.asError(),
           {
-            retryAfterMs: Rh,
-            ...nh
-          } = hh.debugResult,
-          oh = void 0 === Rh ? vh(hh) : null;
-        if (void 0 === Rh && null === oh) return xh;
-        const Wh = await Bh.waitToAskAgain(null !== Rh && void 0 !== Rh ? Rh : Oh, null === oh ? null : null !== (Zh = xh.askedAt) && void 0 !== Zh ? Zh : xh.at);
-        if ("left" === Wh) return null;
-        if ("over" === Wh) {
-          if (null !== oh && !kh) return xh;
+            retryAfterMs: QK,
+            ...WK
+          } = KK.debugResult,
+          UK = void 0 === QK ? VK(KK) : null;
+        if (void 0 === QK && null === UK) return pK;
+        const vK = await iK.waitToAskAgain(null !== QK && void 0 !== QK ? QK : XK, null === UK ? null : null !== (rK = pK.askedAt) && void 0 !== rK ? rK : pK.at);
+        if ("left" === vK) return null;
+        if ("over" === vK) {
+          if (null !== UK && !AK) return pK;
           return {
-            result: Vh.c.errorWithCode(hh.message, hh.code, {
-              ...nh,
+            result: aK.c.errorWithCode(KK.message, KK.code, {
+              ...WK,
               serverWaitEnded: !0
             }),
-            at: xh.at,
-            askedAt: xh.askedAt
+            at: pK.at,
+            askedAt: pK.askedAt
           }
         }
-        kh ||= null !== oh, xh = await bh("unreachable" === oh)
+        AK ||= null !== UK, pK = await wK("unreachable" === UK)
       }
     }
   },
-  44861: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      gamePackSource: () => Vh
+  44878: (KK, wK, iK) => {
+    iK.r(wK), iK.d(wK, {
+      gamePackSource: () => aK
     });
-    var xh = Bh(8588);
+    var pK = iK(8845);
 
-    function Vh(hh) {
+    function aK(KK) {
       return {
-        packKey: async bh => (await (0, xh.e)(hh, bh)).customTexturePackKey,
-        fetchPack: xh.b
+        packKey: async wK => (await (0, pK.f)(KK, wK)).customTexturePackKey,
+        fetchPack: pK.b
       }
     }
   },
-  56029: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      fetchGuestContext: () => Hh,
-      guestJoinTarget: () => lh,
-      guestJoinWithPack: () => fh,
-      guestPackForGame: () => th,
-      invalidateGuestTrafficCode: () => wh
+  56085: (KK, wK, iK) => {
+    iK.r(wK), iK.d(wK, {
+      fetchGuestContext: () => jK,
+      guestJoinTarget: () => qK,
+      guestJoinWithPack: () => RK,
+      guestPackForGame: () => tK,
+      invalidateGuestTrafficCode: () => YK
     });
-    var xh = Bh(1508),
-      Vh = Bh(1473),
-      kh = Bh(1965),
-      Oh = Bh(87),
-      vh = Bh(42701),
-      Zh = Bh(13743),
-      Rh = Bh(1391),
-      nh = Bh(42302),
-      oh = Bh(44861),
-      Wh = Bh(44565);
+    var pK = iK(1536),
+      aK = iK(1505),
+      AK = iK(2018),
+      XK = iK(96),
+      VK = iK(42662),
+      rK = iK(13988),
+      QK = iK(1403),
+      WK = iK(42292),
+      UK = iK(44878),
+      vK = iK(44595);
 
-    function Th() {
-      if (Oh.featureFlags.useTurnstile) throw new nh.TurnstilePageError
+    function sK() {
+      if (XK.featureFlags.useTurnstile) throw new WK.TurnstilePageError
     }
 
-    function Hh() {
-      return (0, Rh.fetchAnonymousUserContext)(!0, {
+    function jK() {
+      return (0, QK.fetchAnonymousUserContext)(!0, {
         canPrompt: !1
-      }).catch((hh => (console.warn("the guest context didn't load", hh), null)))
+      }).catch((KK => (console.warn("the guest context didn't load", KK), null)))
     }
-    async function th(hh, bh, Bh, xh) {
+    async function tK(KK, wK, iK, pK) {
       try {
-        const Vh = await Bh;
-        if (null === Vh) return void console.warn(`the texture pack step for ${hh} has no guest context: the pack in play stays`);
-        await bh.packForGame(hh, (0, oh.gamePackSource)(Vh), xh)
-      } catch (Vh) {
-        console.warn(`the texture pack step for ${hh} failed: the pack in play stays`, Vh)
+        const aK = await iK;
+        if (null === aK) return void console.warn(`the texture pack step for ${KK} has no guest context: the pack in play stays`);
+        await wK.packForGame(KK, (0, UK.gamePackSource)(aK), pK)
+      } catch (aK) {
+        console.warn(`the texture pack step for ${KK} failed: the pack in play stays`, aK)
       }
     }
-    async function fh(hh, bh, Bh, xh) {
-      Th();
-      const Vh = Hh();
-      return await Bh(((bh, Bh) => th(hh, bh, Vh, Bh))), lh(hh, bh, xh(), await Vh)
+    async function RK(KK, wK, iK, pK) {
+      sK();
+      const aK = jK();
+      return await iK(((wK, iK) => tK(KK, wK, aK, iK))), qK(KK, wK, pK(), await aK)
     }
-    let Xh = null,
-      Kh = null;
-    async function mh() {
-      if ((null === Xh || Xh.hasExpired()) && (Kh ??= (0, Rh.fetchAnonymousUserContext)(!0, {
+    let cK = null,
+      PK = null;
+    async function uK() {
+      if ((null === cK || cK.hasExpired()) && (PK ??= (0, QK.fetchAnonymousUserContext)(!0, {
           canPrompt: !1
-        }).then((hh => {
-          Xh = hh
+        }).then((KK => {
+          cK = KK
         })).finally((() => {
-          Kh = null
-        })), await Kh), null === Xh) throw new Error("no guest context to post as");
-      return Xh.getMetricsCookies()
+          PK = null
+        })), await PK), null === cK) throw new Error("no guest context to post as");
+      return cK.getMetricsCookies()
     }
-    async function wh() {
-      var hh;
-      await (null === (hh = Xh) || void 0 === hh ? void 0 : hh.invalidateTrafficCode())
+    async function YK() {
+      var KK;
+      await (null === (KK = cK) || void 0 === KK ? void 0 : KK.invalidateTrafficCode())
     }
-    async function lh(hh, bh, Bh) {
-      let Oh = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-      Th();
-      const nh = null !== Oh && void 0 !== Oh ? Oh : await (0, Rh.fetchAnonymousUserContext)(!0, {
+    async function qK(KK, wK, iK) {
+      let XK = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+      sK();
+      const WK = null !== XK && void 0 !== XK ? XK : await (0, QK.fetchAnonymousUserContext)(!0, {
         canPrompt: !1
       });
-      if (Xh = nh, nh.isLoggedIn()) throw new Error("the shell's page joins as a guest only");
-      const oh = await async function(hh, bh, Bh) {
-        const Vh = async Vh => {
-          const Oh = performance.now();
-          let Rh;
+      if (cK = WK, WK.isLoggedIn()) throw new Error("the shell's page joins as a guest only");
+      const UK = await async function(KK, wK, iK) {
+        const aK = async aK => {
+          const XK = performance.now();
+          let QK;
           try {
-            const Oh = await kh.c.matchmakePlayer(hh, bh, Bh, (0, vh.e)(), Vh);
-            Rh = "gameServerHost" in Oh ? xh.c.value(Oh) : (0, Zh.g)(Oh.failReason)
-          } catch (oh) {
-            Rh = (0, Zh.j)(oh)
+            const XK = await AK.e.matchmakePlayer(KK, wK, iK, (0, VK.c)(), aK);
+            QK = "gameServerHost" in XK ? pK.c.value(XK) : (0, rK.d)(XK.failReason)
+          } catch (UK) {
+            QK = (0, rK.f)(UK)
           }
           return {
-            result: Rh,
+            result: QK,
             at: performance.now(),
-            askedAt: Oh
+            askedAt: XK
           }
-        }, Oh = new Zh.c((new AbortController).signal, (() => {})), Rh = await (0, Zh.l)(await Vh(!1), Vh, Oh);
-        if (!Rh.result.isError()) return Rh.result.getValue();
-        const nh = Rh.result.asError(),
+        }, XK = new rK.b((new AbortController).signal, (() => {})), QK = await (0, rK.i)(await aK(!1), aK, XK);
+        if (!QK.result.isError()) return QK.result.getValue();
+        const WK = QK.result.asError(),
           {
-            error: oh
-          } = nh.debugResult;
-        if (oh instanceof Error) throw oh;
-        if (void 0 !== oh) throw new Error(nh.message);
-        throw new Error(`matchmaking refused: ${nh.message}`)
-      }(nh, bh, hh), Hh = performance.now(), th = Vh.clientSideServerUrls.getServerWebSocketUrlFromServerUrl(oh.gameServerHost);
-      if (th.isError()) throw new Error(`no socket URL for ${oh.gameServerHost}: ${th.asError().message}`);
-      const fh = {
-        endpoint: th.getValue(),
-        gameNameWithVariation: oh.gameNameWithVariation,
-        lobbyName: oh.lobbyName
+            error: UK
+          } = WK.debugResult;
+        if (UK instanceof Error) throw UK;
+        if (void 0 !== UK) throw new Error(WK.message);
+        throw new Error(`matchmaking refused: ${WK.message}`)
+      }(WK, wK, KK), jK = performance.now(), tK = aK.clientSideServerUrls.getServerWebSocketUrlFromServerUrl(UK.gameServerHost);
+      if (tK.isError()) throw new Error(`no socket URL for ${UK.gameServerHost}: ${tK.asError().message}`);
+      const RK = {
+        endpoint: tK.getValue(),
+        gameNameWithVariation: UK.gameNameWithVariation,
+        lobbyName: UK.lobbyName
       };
       return {
         target: {
-          ...await (0, Wh.e)(nh, fh, Bh, !1),
-          postCookies: mh
+          ...await (0, vK.f)(WK, RK, iK, !1),
+          postCookies: uK
         },
-        matchedAt: Hh,
-        freshMs: Wh.b
+        matchedAt: jK,
+        freshMs: vK.b
       }
     }
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const KK in modules) Object.freeze(modules[KK]);

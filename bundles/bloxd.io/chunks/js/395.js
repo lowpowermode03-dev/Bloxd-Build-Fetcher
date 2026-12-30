@@ -1,68 +1,68 @@
 export const id = 395;
 export const ids = [395];
 export const modules = {
-  55986: (hh, bh, Bh) => {
-    function xh(hh) {
-      return Math.floor(hh / 8)
+  56058: (KK, wK, iK) => {
+    function pK(KK) {
+      return Math.floor(KK / 8)
     }
 
-    function Vh(hh) {
-      return 1 << hh % 8
+    function aK(KK) {
+      return 1 << KK % 8
     }
-    Bh.d(bh, {
-      OptimizeIndices: () => Oh
+    iK.d(wK, {
+      OptimizeIndices: () => XK
     });
-    class kh {
-      constructor(hh) {
-        this.size = hh, this._byteArray = new Uint8Array(Math.ceil(this.size / 8))
+    class AK {
+      constructor(KK) {
+        this.size = KK, this._byteArray = new Uint8Array(Math.ceil(this.size / 8))
       }
-      get(hh) {
-        if (hh >= this.size) throw new RangeError("Bit index out of range");
-        const bh = xh(hh),
-          Bh = Vh(hh);
-        return 0 !== (this._byteArray[bh] & Bh)
+      get(KK) {
+        if (KK >= this.size) throw new RangeError("Bit index out of range");
+        const wK = pK(KK),
+          iK = aK(KK);
+        return 0 !== (this._byteArray[wK] & iK)
       }
-      set(hh, bh) {
-        if (hh >= this.size) throw new RangeError("Bit index out of range");
-        const Bh = xh(hh),
-          kh = Vh(hh);
-        bh ? this._byteArray[Bh] |= kh : this._byteArray[Bh] &= ~kh
+      set(KK, wK) {
+        if (KK >= this.size) throw new RangeError("Bit index out of range");
+        const iK = pK(KK),
+          AK = aK(KK);
+        wK ? this._byteArray[iK] |= AK : this._byteArray[iK] &= ~AK
       }
     }
 
-    function Oh(hh) {
-      const bh = [],
-        Bh = hh.length / 3;
-      for (let kh = 0; kh < Bh; kh++) bh.push([hh[3 * kh], hh[3 * kh + 1], hh[3 * kh + 2]]);
-      const xh = new Map;
-      for (let kh = 0; kh < bh.length; kh++) {
-        const hh = bh[kh];
-        for (const bh of hh) {
-          let hh = xh.get(bh);
-          hh || xh.set(bh, hh = []), hh.push(kh)
+    function XK(KK) {
+      const wK = [],
+        iK = KK.length / 3;
+      for (let AK = 0; AK < iK; AK++) wK.push([KK[3 * AK], KK[3 * AK + 1], KK[3 * AK + 2]]);
+      const pK = new Map;
+      for (let AK = 0; AK < wK.length; AK++) {
+        const KK = wK[AK];
+        for (const wK of KK) {
+          let KK = pK.get(wK);
+          KK || pK.set(wK, KK = []), KK.push(AK)
         }
       }
-      const Vh = new kh(Bh),
-        Oh = [],
-        vh = hh => {
-          const Bh = [hh];
-          for (; Bh.length > 0;) {
-            const hh = Bh.pop();
-            if (!Vh.get(hh)) {
-              Vh.set(hh, !0), Oh.push(bh[hh]);
-              for (const kh of bh[hh]) {
-                const hh = xh.get(kh);
-                if (!hh) return;
-                for (const bh of hh) Vh.get(bh) || Bh.push(bh)
+      const aK = new AK(iK),
+        XK = [],
+        VK = KK => {
+          const iK = [KK];
+          for (; iK.length > 0;) {
+            const KK = iK.pop();
+            if (!aK.get(KK)) {
+              aK.set(KK, !0), XK.push(wK[KK]);
+              for (const AK of wK[KK]) {
+                const KK = pK.get(AK);
+                if (!KK) return;
+                for (const wK of KK) aK.get(wK) || iK.push(wK)
               }
             }
           }
         };
-      for (let kh = 0; kh < Bh; kh++) Vh.get(kh) || vh(kh);
-      let Zh = 0;
-      for (const kh of Oh) hh[Zh++] = kh[0], hh[Zh++] = kh[1], hh[Zh++] = kh[2]
+      for (let AK = 0; AK < iK; AK++) aK.get(AK) || VK(AK);
+      let rK = 0;
+      for (const AK of XK) KK[rK++] = AK[0], KK[rK++] = AK[1], KK[rK++] = AK[2]
     }
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const KK in modules) Object.freeze(modules[KK]);

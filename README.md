@@ -17,24 +17,24 @@ Each report is updated in place on every build and links directly to immutable G
 
 | Environment | Checked at (JST) | Build | Main bundle |
 |---|---|---|---|
-| bloxd.io | 2026-12-30T02:01:09+09:00 | vzkonn.8dead62b | `bundles/bloxd.io/main.js` · 4.30 MB · `42d258854880…` |
-| preprod.bloxd.io | 2026-12-30T02:01:10+09:00 | vzkonn.8dead62b | `bundles/preprod.bloxd.io/main.js` · 4.30 MB · `42d258854880…` |
-| staging.bloxd.io | 2026-12-30T02:01:10+09:00 | vzkonn.8dead62b | `bundles/staging.bloxd.io/main.js` · 4.30 MB · `42d258854880…` |
+| bloxd.io | 2026-12-30T13:01:20+09:00 | 49qi7v.a32b8f7a | `bundles/bloxd.io/main.js` · 4.36 MB · `d985c679822a…` |
+| preprod.bloxd.io | 2026-12-30T13:01:55+09:00 | vzkonn.8dead62b | `bundles/preprod.bloxd.io/main.js` · 4.30 MB · `42d258854880…` |
+| staging.bloxd.io | 2026-12-30T13:01:55+09:00 | 49qi7v.a32b8f7a | `bundles/staging.bloxd.io/main.js` · 4.36 MB · `d985c679822a…` |
 
 ## Main bundle details
 
-- **bloxd.io** — source: https://bloxd.io/static/js/vzkonn.main.8dead62b.js
-  - file: `bundles/bloxd.io/main.js` · 4,513,890 bytes (4.30 MB)
-  - sha256: `42d2588548809f3007779bfc67d0752d034c510aa141671d858fb9a56d0ffc05`
-  - archived build files: 797 (60.98 MB total, full manifest in `.monitor-state.json`)
+- **bloxd.io** — source: https://bloxd.io/static/js/49qi7v.main.a32b8f7a.js
+  - file: `bundles/bloxd.io/main.js` · 4,574,223 bytes (4.36 MB)
+  - sha256: `d985c679822a9a086354a9e4a3318535a1720ac51a02c04f20e55ef204d242f2`
+  - archived build files: 797 (61.02 MB total, full manifest in `.monitor-state.json`)
   - wasm modules: 10 (20.66 MB total) — [wasm/bloxd.io/](wasm/bloxd.io/index.md)
 - **preprod.bloxd.io** — source: https://preprod.bloxd.io/static/js/vzkonn.main.8dead62b.js
   - file: `bundles/preprod.bloxd.io/main.js` · 4,513,890 bytes (4.30 MB)
   - sha256: `42d2588548809f3007779bfc67d0752d034c510aa141671d858fb9a56d0ffc05`
   - archived build files: 797 (60.98 MB total, full manifest in `.monitor-state.json`)
   - wasm modules: 10 (20.66 MB total) — [wasm/preprod.bloxd.io/](wasm/preprod.bloxd.io/index.md)
-- **staging.bloxd.io** — source: https://staging.bloxd.io/static/js/vzkonn.main.8dead62b.js
-  - file: `bundles/staging.bloxd.io/main.js` · 4,513,890 bytes (4.30 MB)
-  - sha256: `42d2588548809f3007779bfc67d0752d034c510aa141671d858fb9a56d0ffc05`
-  - archived build files: 797 (60.98 MB total, full manifest in `.monitor-state.json`)
+- **staging.bloxd.io** — source: https://staging.bloxd.io/static/js/49qi7v.main.a32b8f7a.js
+  - file: `bundles/staging.bloxd.io/main.js` · 4,574,223 bytes (4.36 MB)
+  - sha256: `d985c679822a9a086354a9e4a3318535a1720ac51a02c04f20e55ef204d242f2`
+  - archived build files: 797 (61.02 MB total, full manifest in `.monitor-state.json`)
   - wasm modules: 10 (20.66 MB total) — [wasm/staging.bloxd.io/](wasm/staging.bloxd.io/index.md)

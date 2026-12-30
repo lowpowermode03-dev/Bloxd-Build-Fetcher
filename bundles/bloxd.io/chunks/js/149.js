@@ -1,240 +1,240 @@
 export const id = 149;
 export const ids = [149, 150];
 export const modules = {
-  39416: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => Zh
+  39444: (KK, wK, iK) => {
+    iK.d(wK, {
+      d: () => rK
     });
-    var xh = Bh(1326),
-      Vh = Bh.n(xh),
-      kh = Bh(52),
-      Oh = Bh(2260),
-      vh = Bh(1364);
+    var pK = iK(1340),
+      aK = iK.n(pK),
+      AK = iK(59),
+      XK = iK(2357),
+      VK = iK(1368);
 
-    function Zh(hh) {
+    function rK(KK) {
       let {
-        locked: bh,
-        children: Bh
-      } = hh;
-      const xh = (0, kh.useRef)(null),
-        Zh = (0, Oh.k)(xh, "y");
-      return (0, vh.jsx)("div", {
-        ref: xh,
-        className: Vh()("CreateCustomLobbyBody", {
-          CreateCustomLobbyBodyMoreAbove: Zh.before,
-          CreateCustomLobbyBodyMoreBelow: Zh.after
+        locked: wK,
+        children: iK
+      } = KK;
+      const pK = (0, AK.useRef)(null),
+        rK = (0, XK.f)(pK, "y");
+      return (0, VK.jsx)("div", {
+        ref: pK,
+        className: aK()("CreateCustomLobbyBody", {
+          CreateCustomLobbyBodyMoreAbove: rK.before,
+          CreateCustomLobbyBodyMoreBelow: rK.after
         }),
-        "data-pad-ignore": bh || void 0,
-        children: Bh
+        "data-pad-ignore": wK || void 0,
+        children: iK
       })
     }
   },
-  42627: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      showFirstWorldSetupPopup: () => th
+  42599: (KK, wK, iK) => {
+    iK.r(wK), iK.d(wK, {
+      showFirstWorldSetupPopup: () => tK
     });
-    Bh(8527), Bh(39396);
-    var xh = Bh(8533),
-      Vh = Bh(52),
-      kh = Bh(3127),
-      Oh = Bh(1467),
-      vh = Bh(1804),
-      Zh = Bh(39416),
-      Rh = Bh(8530),
-      nh = Bh(1924),
-      oh = Bh(1569),
-      Wh = Bh(3026),
-      Th = Bh(39413),
-      Hh = Bh(1364);
+    iK(8767), iK(39422);
+    var pK = iK(8773),
+      aK = iK(59),
+      AK = iK(3254),
+      XK = iK(1496),
+      VK = iK(1854),
+      rK = iK(39444),
+      QK = iK(8770),
+      WK = iK(1974),
+      UK = iK(1606),
+      vK = iK(3165),
+      sK = iK(39435),
+      jK = iK(1368);
 
-    function th(hh) {
-      const bh = {
+    function tK(KK) {
+      const wK = {
         closed: !1
       };
-      vh.NotificationProvider.showCustomPopup({
-        body: Bh => (0, Hh.jsx)(fh, {
-          flow: bh,
-          close: Bh,
-          ...hh
+      VK.NotificationProvider.showCustomPopup({
+        body: iK => (0, jK.jsx)(RK, {
+          flow: wK,
+          close: iK,
+          ...KK
         }),
         middleScreenPopupClassName: "CreateCustomLobbyPopup",
         onClose: () => {
-          bh.closed = !0
+          wK.closed = !0
         }
       })
     }
 
-    function fh(hh) {
+    function RK(KK) {
       let {
-        flow: bh,
-        close: Bh,
-        onCreating: vh,
-        onCreated: th,
-        onFailedClosed: fh,
-        join: Xh
-      } = hh;
+        flow: wK,
+        close: iK,
+        onCreating: VK,
+        onCreated: tK,
+        onFailedClosed: RK,
+        join: cK
+      } = KK;
       const {
-        t: Kh
-      } = (0, Oh.D)(), [mh, wh] = (0, Vh.useState)(xh.y), [lh, Ch] = (0, Vh.useState)(!1), [ih, Yh] = (0, Vh.useState)(""), Qh = (0, Wh.b)(), Lh = hh => ({
-        isEnabled: () => mh.plugins[hh],
-        vI: bh => {
-          wh({
-            ...mh,
+        t: PK
+      } = (0, XK.C)(), [uK, YK] = (0, aK.useState)(pK.x), [qK, gK] = (0, aK.useState)(!1), [IK, LK] = (0, aK.useState)(""), HK = (0, vK.e)(), hK = KK => ({
+        isEnabled: () => uK.plugins[KK],
+        kN: wK => {
+          YK({
+            ...uK,
             plugins: {
-              ...mh.plugins,
-              [hh]: bh
+              ...uK.plugins,
+              [KK]: wK
             }
           })
         }
       });
-      return (0, Hh.jsxs)("div", {
+      return (0, jK.jsxs)("div", {
         className: "CreateCustomLobby",
-        children: [(0, Hh.jsx)(oh.e, {
-          children: Kh("homePage:myWorld")
-        }), (0, Hh.jsx)(Zh.d, {
-          locked: lh,
-          children: (0, Hh.jsxs)("div", {
+        children: [(0, jK.jsx)(UK.d, {
+          children: PK("homePage:myWorld")
+        }), (0, jK.jsx)(rK.d, {
+          locked: qK,
+          children: (0, jK.jsxs)("div", {
             className: "CreateCustomLobbyFields",
-            children: [(0, Hh.jsx)(Th.b, {
-              value: mh.defaultGamemode,
-              onChange: hh => {
-                (0, xh.B)(hh) && hh !== mh.defaultGamemode && wh({
-                  ...mh,
-                  defaultGamemode: hh
+            children: [(0, jK.jsx)(sK.b, {
+              value: uK.defaultGamemode,
+              onChange: KK => {
+                (0, pK.A)(KK) && KK !== uK.defaultGamemode && YK({
+                  ...uK,
+                  defaultGamemode: KK
                 })
               },
               showAll: !1,
-              disabled: lh
-            }), (0, Hh.jsx)(Th.f, {
-              mapTypes: xh.j,
-              value: mh.mapType,
-              onChange: hh => {
-                (0, xh.C)(hh) && hh !== mh.mapType && wh({
-                  ...mh,
-                  mapType: hh
+              disabled: qK
+            }), (0, jK.jsx)(sK.d, {
+              mapTypes: pK.i,
+              value: uK.mapType,
+              onChange: KK => {
+                (0, pK.E)(KK) && KK !== uK.mapType && YK({
+                  ...uK,
+                  mapType: KK
                 })
               },
               showAll: !1,
-              disabled: lh
-            }), (0, Hh.jsx)(Rh.b, {
+              disabled: qK
+            }), (0, jK.jsx)(QK.b, {
               callbacks: {
-                dayNight: Lh("dayNight"),
-                fallDamage: Lh("fallDamage"),
-                survivalGuns: Lh("survivalGuns")
+                dayNight: hK("dayNight"),
+                fallDamage: hK("fallDamage"),
+                survivalGuns: hK("survivalGuns")
               },
-              disabled: lh,
+              disabled: qK,
               advancedMode: !1
             })]
           })
-        }), (0, Hh.jsxs)("div", {
+        }), (0, jK.jsxs)("div", {
           className: "CreateCustomLobbyFooter",
-          children: [(0, Hh.jsx)(nh.l, {
+          children: [(0, jK.jsx)(WK.k, {
             className: "CreateCustomLobbyButton",
             padDefaultFocus: !0,
-            loading: lh,
+            loading: qK,
             onClick: () => {
-              Ch(!0), vh(!0), Yh(""), kh.e.createPersonalWorld(mh).then((hh => {
-                vh(!1), th(hh), !bh.closed && Qh.current && (Bh(), Xh(hh))
-              }), (hh => {
-                console.error("Failed to create personal world:", hh), vh(!1), !bh.closed && Qh.current ? (Yh(hh.message), Ch(!1)) : fh(hh)
+              gK(!0), VK(!0), LK(""), AK.d.createPersonalWorld(uK).then((KK => {
+                VK(!1), tK(KK), !wK.closed && HK.current && (iK(), cK(KK))
+              }), (KK => {
+                console.error("Failed to create personal world:", KK), VK(!1), !wK.closed && HK.current ? (LK(KK.message), gK(!1)) : RK(KK)
               }))
             },
-            children: Kh("general:play")
-          }), ih && (0, Hh.jsx)("div", {
+            children: PK("general:play")
+          }), IK && (0, jK.jsx)("div", {
             className: "CreateCustomLobbyError AnimFadeInScaleUp",
-            children: ih
+            children: IK
           })]
         })]
       })
     }
   },
-  8530: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      b: () => nh
+  8770: (KK, wK, iK) => {
+    iK.d(wK, {
+      b: () => WK
     });
-    var xh = Bh(1326),
-      Vh = Bh.n(xh),
-      kh = Bh(8533),
-      Oh = Bh(1467),
-      vh = Bh(1546),
-      Zh = Bh(1364);
-    const Rh = [...kh.l, "tpRequests", "spawnProtection", "spawnReset", "smpMarketplace"];
+    var pK = iK(1340),
+      aK = iK.n(pK),
+      AK = iK(8773),
+      XK = iK(1496),
+      VK = iK(1574),
+      rK = iK(1368);
+    const QK = [...AK.m, "tpRequests", "spawnProtection", "spawnReset", "smpMarketplace"];
 
-    function nh(hh) {
+    function WK(KK) {
       const {
-        disabled: bh,
-        hideWrapper: Bh
-      } = hh, {
-        t: xh
-      } = (0, Oh.D)(), Vh = (hh.advancedMode ? Rh.map((bh => [bh, hh.callbacks[bh]])) : kh.l.map((bh => [bh, hh.callbacks[bh]]))).map((hh => {
-        let [Bh, xh] = hh;
-        return (0, Zh.jsx)(oh, {
-          plugin: Bh,
-          callbacks: xh,
-          disabled: bh
-        }, Bh)
+        disabled: wK,
+        hideWrapper: iK
+      } = KK, {
+        t: pK
+      } = (0, XK.C)(), aK = (KK.advancedMode ? QK.map((wK => [wK, KK.callbacks[wK]])) : AK.m.map((wK => [wK, KK.callbacks[wK]]))).map((KK => {
+        let [iK, pK] = KK;
+        return (0, rK.jsx)(UK, {
+          plugin: iK,
+          callbacks: pK,
+          disabled: wK
+        }, iK)
       }));
-      return Bh ? (0, Zh.jsx)("div", {
+      return iK ? (0, rK.jsx)("div", {
         className: "PluginsGrid",
-        children: Vh
-      }) : (0, Zh.jsxs)("div", {
+        children: aK
+      }) : (0, rK.jsxs)("div", {
         className: "BloxdForm",
-        children: [(0, Zh.jsx)("div", {
+        children: [(0, rK.jsx)("div", {
           className: "SectionTitle",
-          children: xh("worldBuilder:pluginsSection")
-        }), (0, Zh.jsx)(vh.c, {
+          children: pK("worldBuilder:pluginsSection")
+        }), (0, rK.jsx)(VK.d, {
           level: 2,
           className: "PluginsGrid SectionBody",
-          children: Vh
+          children: aK
         })]
       })
     }
 
-    function oh(hh) {
+    function UK(KK) {
       let {
-        plugin: bh,
+        plugin: wK,
         callbacks: {
-          isEnabled: Bh,
-          vI: xh
+          isEnabled: iK,
+          kN: pK
         },
-        disabled: kh
-      } = hh;
+        disabled: AK
+      } = KK;
       const {
-        t: Rh
-      } = (0, Oh.D)(), nh = Bh();
-      return (0, Zh.jsxs)(vh.c, {
+        t: QK
+      } = (0, XK.C)(), WK = iK();
+      return (0, rK.jsxs)(VK.d, {
         level: 2,
-        className: Vh()("PluginCard", {
-          PluginCardEnabled: nh,
-          PluginCardDisabledForm: kh
+        className: aK()("PluginCard", {
+          PluginCardEnabled: WK,
+          PluginCardDisabledForm: AK
         }),
         "data-pad-focusable": !0,
-        "aria-disabled": kh || void 0,
+        "aria-disabled": AK || void 0,
         onClick: () => {
-          kh || xh(!nh)
+          AK || pK(!WK)
         },
-        children: [(0, Zh.jsx)("div", {
+        children: [(0, rK.jsx)("div", {
           className: "PluginCardIcon",
-          children: (0, Zh.jsx)("img", {
-            src: `/textures/games/classic/customGames/${bh}.png`,
-            alt: bh
+          children: (0, rK.jsx)("img", {
+            src: `/textures/games/classic/customGames/${wK}.png`,
+            alt: wK
           })
-        }), (0, Zh.jsxs)("div", {
+        }), (0, rK.jsxs)("div", {
           className: "PluginCardBody",
-          children: [(0, Zh.jsx)("div", {
+          children: [(0, rK.jsx)("div", {
             className: "PluginCardTitle",
-            children: Rh(Wh[bh])
-          }), (0, Zh.jsx)("div", {
+            children: QK(vK[wK])
+          }), (0, rK.jsx)("div", {
             className: "PluginCardDescription",
-            children: Rh(Th[bh])
+            children: QK(sK[wK])
           })]
-        }), (0, Zh.jsx)("span", {
+        }), (0, rK.jsx)("span", {
           className: "PluginCardToggleLabel",
-          children: Rh(nh ? "general:on" : "general:off")
+          children: QK(WK ? "general:on" : "general:off")
         })]
       })
     }
-    const Wh = {
+    const vK = {
         fallDamage: "classic:enableFallDamage",
         tpRequests: "classic:enableTpRequests",
         spawnProtection: "classic:enableSpawnProtection",
@@ -243,7 +243,7 @@ export const modules = {
         survivalGuns: "classic:enableSurvivalGuns",
         dayNight: "classic:enableDayNight"
       },
-      Th = {
+      sK = {
         fallDamage: "classic:enableFallDamageDescription",
         tpRequests: "classic:enableTpRequestsDescription",
         spawnProtection: "classic:enableSpawnProtectionDescription",
@@ -253,133 +253,133 @@ export const modules = {
         dayNight: "classic:enableDayNightDescription"
       }
   },
-  39413: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      b: () => nh,
-      f: () => oh
+  39435: (KK, wK, iK) => {
+    iK.d(wK, {
+      b: () => WK,
+      d: () => UK
     });
-    var xh = Bh(1546),
-      Vh = (Bh(52), Bh(1326)),
-      kh = Bh.n(Vh),
-      Oh = Bh(8533),
-      vh = Bh(429),
-      Zh = Bh(1467),
-      Rh = Bh(1364);
+    var pK = iK(1574),
+      aK = (iK(59), iK(1340)),
+      AK = iK.n(aK),
+      XK = iK(8773),
+      VK = iK(438),
+      rK = iK(1496),
+      QK = iK(1368);
 
-    function nh(hh) {
+    function WK(KK) {
       let {
-        value: bh,
-        onChange: Bh,
-        showAll: Vh,
-        disabled: nh = !1
-      } = hh;
+        value: wK,
+        onChange: iK,
+        showAll: aK,
+        disabled: WK = !1
+      } = KK;
       const {
-        t: oh
-      } = (0, Zh.D)();
-      return (0, Rh.jsxs)("div", {
-        className: kh()("BloxdForm GamemodeForm", {
-          BasicOptions: !Vh
+        t: UK
+      } = (0, rK.C)();
+      return (0, QK.jsxs)("div", {
+        className: AK()("BloxdForm GamemodeForm", {
+          BasicOptions: !aK
         }),
-        children: [(0, Rh.jsx)("div", {
+        children: [(0, QK.jsx)("div", {
           className: "SectionTitle",
-          children: oh("classic:defaultGamemode")
-        }), (0, Rh.jsx)(xh.c, {
+          children: UK("classic:defaultGamemode")
+        }), (0, QK.jsx)(pK.d, {
           level: 2,
           className: "SectionBody",
-          children: Oh.E.map((hh => Vh || (0, Oh.B)(hh) ? (0, Rh.jsx)("button", {
+          children: XK.L.map((KK => aK || (0, XK.A)(KK) ? (0, QK.jsx)("button", {
             type: "button",
-            className: kh()("WorldGamemode", {
-              Selected: bh === hh
+            className: AK()("WorldGamemode", {
+              Selected: wK === KK
             }),
-            disabled: nh,
+            disabled: WK,
             onClick: () => {
-              Bh(hh)
+              iK(KK)
             },
             style: {
-              "--background-image": `url(${vh.E[hh]})`
+              "--background-image": `url(${VK.H[KK]})`
             },
-            children: vh.A[hh]
-          }, hh) : null))
+            children: VK.D[KK]
+          }, KK) : null))
         })]
       })
     }
 
-    function oh(hh) {
+    function UK(KK) {
       let {
-        mapTypes: bh,
-        value: Bh,
-        onChange: Vh,
-        showAll: nh,
-        disabled: oh = !1,
-        children: Wh
-      } = hh;
+        mapTypes: wK,
+        value: iK,
+        onChange: aK,
+        showAll: WK,
+        disabled: UK = !1,
+        children: vK
+      } = KK;
       const {
-        t: Th
-      } = (0, Zh.D)();
-      return (0, Rh.jsxs)("div", {
-        className: kh()("BloxdForm MapTypeForm", {
-          BasicOptions: !nh
+        t: sK
+      } = (0, rK.C)();
+      return (0, QK.jsxs)("div", {
+        className: AK()("BloxdForm MapTypeForm", {
+          BasicOptions: !WK
         }),
-        children: [(0, Rh.jsx)("div", {
+        children: [(0, QK.jsx)("div", {
           className: "SectionTitle",
-          children: Th("customLobby:mapType")
-        }), (0, Rh.jsx)(xh.c, {
+          children: sK("customLobby:mapType")
+        }), (0, QK.jsx)(pK.d, {
           level: 2,
           className: "SectionBody",
-          children: bh.map((hh => nh || (0, Oh.C)(hh) ? (0, Rh.jsx)("button", {
+          children: wK.map((KK => WK || (0, XK.E)(KK) ? (0, QK.jsx)("button", {
             type: "button",
-            className: kh()("MapType", {
-              Selected: Bh === hh
+            className: AK()("MapType", {
+              Selected: iK === KK
             }),
-            disabled: oh,
+            disabled: UK,
             onClick: () => {
-              Vh(hh)
+              aK(KK)
             },
             style: {
-              "--background-image": `url(${vh.m[hh]})`
+              "--background-image": `url(${VK.m[KK]})`
             },
-            children: vh.l[hh]
-          }, hh) : null))
-        }), Wh]
+            children: VK.l[KK]
+          }, KK) : null))
+        }), vK]
       })
     }
   },
-  8533: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      B: () => Hh,
-      C: () => th,
-      D: () => kh,
-      E: () => vh,
-      H: () => Rh,
-      b: () => Oh,
-      f: () => Vh,
-      j: () => oh,
-      l: () => Wh,
-      p: () => fh,
-      q: () => Zh,
-      u: () => xh,
-      y: () => Th
+  8773: (KK, wK, iK) => {
+    iK.d(wK, {
+      A: () => jK,
+      E: () => tK,
+      I: () => AK,
+      L: () => VK,
+      P: () => QK,
+      d: () => XK,
+      g: () => aK,
+      i: () => UK,
+      m: () => vK,
+      q: () => RK,
+      s: () => rK,
+      t: () => pK,
+      x: () => sK
     });
-    const xh = ["public", "unlisted", "private"],
-      Vh = {
+    const pK = ["public", "unlisted", "private"],
+      aK = {
         public: "Public",
         unlisted: "Unlisted",
         private: "Private"
       },
-      kh = 20,
-      Oh = {
+      AK = 20,
+      XK = {
         adminLocked: "Lobby was locked by a Bloxd admin.",
         banned: "Banned from lobby.",
         private: "Lobby was locked by owner.",
         notWhitelisted: "Only players on this world's whitelist can join."
       },
-      vh = ["survival", "peaceful", "creative", "survivaladventure", "peacefuladventure", "spectator"],
-      Zh = ["default", "customSchematic"],
-      Rh = ["default", "flat", "twoDimensions", "skyGrid", "customSchematic"],
-      nh = ["survival", "peaceful", "creative"],
-      oh = ["default", "flat", "twoDimensions", "skyGrid"],
-      Wh = ["dayNight", "fallDamage", "survivalGuns"],
-      Th = {
+      VK = ["survival", "peaceful", "creative", "survivaladventure", "peacefuladventure", "spectator"],
+      rK = ["default", "customSchematic"],
+      QK = ["default", "flat", "twoDimensions", "skyGrid", "customSchematic"],
+      WK = ["survival", "peaceful", "creative"],
+      UK = ["default", "flat", "twoDimensions", "skyGrid"],
+      vK = ["dayNight", "fallDamage", "survivalGuns"],
+      sK = {
         defaultGamemode: "survival",
         mapType: "default",
         plugins: {
@@ -389,17 +389,17 @@ export const modules = {
         }
       };
 
-    function Hh(hh) {
-      return nh.includes(hh)
+    function jK(KK) {
+      return WK.includes(KK)
     }
 
-    function th(hh) {
-      return oh.includes(hh)
+    function tK(KK) {
+      return UK.includes(KK)
     }
-    const fh = ["global", "perLobby", "none"]
+    const RK = ["global", "perLobby", "none"]
   },
-  8527: () => {},
-  39396: () => {}
+  8767: () => {},
+  39422: () => {}
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const KK in modules) Object.freeze(modules[KK]);

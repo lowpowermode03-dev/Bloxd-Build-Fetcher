@@ -1,44 +1,44 @@
-/*! For license information please see vzkonn.168.0b70d24a.chunk.js.LICENSE.txt */
+/*! For license information please see 49qi7v.168.8a7f9cbb.chunk.js.LICENSE.txt */
 export const id = 168;
 export const ids = [168];
 export const modules = {
-  10054: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      Graph: () => ch,
-      debug: () => IB,
-      default: () => SB,
-      graphlib: () => kh,
-      layout: () => TB,
-      util: () => JB,
-      version: () => kb
+  10299: (KK, wK, iK) => {
+    iK.r(wK), iK.d(wK, {
+      Graph: () => ZK,
+      debug: () => Mi,
+      default: () => di,
+      graphlib: () => AK,
+      layout: () => ti,
+      util: () => Oi,
+      version: () => Aw
     });
-    var xh = Object.defineProperty,
-      Vh = (hh, bh, Bh) => ((hh, bh, Bh) => bh in hh ? xh(hh, bh, {
+    var pK = Object.defineProperty,
+      aK = (KK, wK, iK) => ((KK, wK, iK) => wK in KK ? pK(KK, wK, {
         enumerable: !0,
         configurable: !0,
         writable: !0,
-        value: Bh
-      }) : hh[bh] = Bh)(hh, "symbol" != typeof bh ? bh + "" : bh, Bh),
-      kh = {};
-    ((hh, bh) => {
-      for (var Bh in bh) xh(hh, Bh, {
-        get: bh[Bh],
+        value: iK
+      }) : KK[wK] = iK)(KK, "symbol" != typeof wK ? wK + "" : wK, iK),
+      AK = {};
+    ((KK, wK) => {
+      for (var iK in wK) pK(KK, iK, {
+        get: wK[iK],
         enumerable: !0
       })
-    })(kh, {
-      Graph: () => ch,
-      alg: () => Xh
+    })(AK, {
+      Graph: () => ZK,
+      alg: () => cK
     });
-    var Oh = Object.defineProperty,
-      vh = (hh, bh) => {
-        for (var Bh in bh) Oh(hh, Bh, {
-          get: bh[Bh],
+    var XK = Object.defineProperty,
+      VK = (KK, wK) => {
+        for (var iK in wK) XK(KK, iK, {
+          get: wK[iK],
           enumerable: !0
         })
       },
-      Zh = class {
-        constructor(hh) {
-          this._isDirected = !0, this._isMultigraph = !1, this._isCompound = !1, this._nodes = {}, this._in = {}, this._preds = {}, this._out = {}, this._sucs = {}, this._edgeObjs = {}, this._edgeLabels = {}, this._nodeCount = 0, this._edgeCount = 0, this._defaultNodeLabelFn = () => {}, this._defaultEdgeLabelFn = () => {}, hh && (this._isDirected = !("directed" in hh) || hh.directed, this._isMultigraph = "multigraph" in hh && hh.multigraph, this._isCompound = "compound" in hh && hh.compound), this._isCompound && (this._parent = {}, this._children = {}, this._children["\0"] = {})
+      rK = class {
+        constructor(KK) {
+          this._isDirected = !0, this._isMultigraph = !1, this._isCompound = !1, this._nodes = {}, this._in = {}, this._preds = {}, this._out = {}, this._sucs = {}, this._edgeObjs = {}, this._edgeLabels = {}, this._nodeCount = 0, this._edgeCount = 0, this._defaultNodeLabelFn = () => {}, this._defaultEdgeLabelFn = () => {}, KK && (this._isDirected = !("directed" in KK) || KK.directed, this._isMultigraph = "multigraph" in KK && KK.multigraph, this._isCompound = "compound" in KK && KK.compound), this._isCompound && (this._parent = {}, this._children = {}, this._children["\0"] = {})
         }
         isDirected() {
           return this._isDirected
@@ -49,14 +49,14 @@ export const modules = {
         isCompound() {
           return this._isCompound
         }
-        setGraph(hh) {
-          return this._label = hh, this
+        setGraph(KK) {
+          return this._label = KK, this
         }
         graph() {
           return this._label
         }
-        setDefaultNodeLabel(hh) {
-          return this._defaultNodeLabelFn = "function" != typeof hh ? () => hh : hh, this
+        setDefaultNodeLabel(KK) {
+          return this._defaultNodeLabelFn = "function" != typeof KK ? () => KK : KK, this
         }
         nodeCount() {
           return this._nodeCount
@@ -65,105 +65,105 @@ export const modules = {
           return Object.keys(this._nodes)
         }
         sources() {
-          return this.nodes().filter((hh => 0 === Object.keys(this._in[hh]).length))
+          return this.nodes().filter((KK => 0 === Object.keys(this._in[KK]).length))
         }
         sinks() {
-          return this.nodes().filter((hh => 0 === Object.keys(this._out[hh]).length))
+          return this.nodes().filter((KK => 0 === Object.keys(this._out[KK]).length))
         }
-        setNodes(hh, bh) {
-          return hh.forEach((hh => {
-            void 0 !== bh ? this.setNode(hh, bh) : this.setNode(hh)
+        setNodes(KK, wK) {
+          return KK.forEach((KK => {
+            void 0 !== wK ? this.setNode(KK, wK) : this.setNode(KK)
           })), this
         }
-        setNode(hh, bh) {
-          return hh in this._nodes ? (arguments.length > 1 && (this._nodes[hh] = bh), this) : (this._nodes[hh] = arguments.length > 1 ? bh : this._defaultNodeLabelFn(hh), this._isCompound && (this._parent[hh] = "\0", this._children[hh] = {}, this._children["\0"][hh] = !0), this._in[hh] = {}, this._preds[hh] = {}, this._out[hh] = {}, this._sucs[hh] = {}, ++this._nodeCount, this)
+        setNode(KK, wK) {
+          return KK in this._nodes ? (arguments.length > 1 && (this._nodes[KK] = wK), this) : (this._nodes[KK] = arguments.length > 1 ? wK : this._defaultNodeLabelFn(KK), this._isCompound && (this._parent[KK] = "\0", this._children[KK] = {}, this._children["\0"][KK] = !0), this._in[KK] = {}, this._preds[KK] = {}, this._out[KK] = {}, this._sucs[KK] = {}, ++this._nodeCount, this)
         }
-        node(hh) {
-          return this._nodes[hh]
+        node(KK) {
+          return this._nodes[KK]
         }
-        hasNode(hh) {
-          return hh in this._nodes
+        hasNode(KK) {
+          return KK in this._nodes
         }
-        removeNode(hh) {
-          if (hh in this._nodes) {
-            let bh = hh => this.removeEdge(this._edgeObjs[hh]);
-            delete this._nodes[hh], this._isCompound && (this._removeFromParentsChildList(hh), delete this._parent[hh], this.children(hh).forEach((hh => {
-              this.setParent(hh)
-            })), delete this._children[hh]), Object.keys(this._in[hh]).forEach(bh), delete this._in[hh], delete this._preds[hh], Object.keys(this._out[hh]).forEach(bh), delete this._out[hh], delete this._sucs[hh], --this._nodeCount
+        removeNode(KK) {
+          if (KK in this._nodes) {
+            let wK = KK => this.removeEdge(this._edgeObjs[KK]);
+            delete this._nodes[KK], this._isCompound && (this._removeFromParentsChildList(KK), delete this._parent[KK], this.children(KK).forEach((KK => {
+              this.setParent(KK)
+            })), delete this._children[KK]), Object.keys(this._in[KK]).forEach(wK), delete this._in[KK], delete this._preds[KK], Object.keys(this._out[KK]).forEach(wK), delete this._out[KK], delete this._sucs[KK], --this._nodeCount
           }
           return this
         }
-        setParent(hh, bh) {
+        setParent(KK, wK) {
           if (!this._isCompound) throw new Error("Cannot set parent in a non-compound graph");
-          if (void 0 === bh) bh = "\0";
+          if (void 0 === wK) wK = "\0";
           else {
-            for (let Bh = bh += ""; void 0 !== Bh; Bh = this.parent(Bh))
-              if (Bh === hh) throw new Error("Setting " + bh + " as parent of " + hh + " would create a cycle");
-            this.setNode(bh)
+            for (let iK = wK += ""; void 0 !== iK; iK = this.parent(iK))
+              if (iK === KK) throw new Error("Setting " + wK + " as parent of " + KK + " would create a cycle");
+            this.setNode(wK)
           }
-          return this.setNode(hh), this._removeFromParentsChildList(hh), this._parent[hh] = bh, this._children[bh][hh] = !0, this
+          return this.setNode(KK), this._removeFromParentsChildList(KK), this._parent[KK] = wK, this._children[wK][KK] = !0, this
         }
-        parent(hh) {
+        parent(KK) {
           if (this._isCompound) {
-            let bh = this._parent[hh];
-            if ("\0" !== bh) return bh
+            let wK = this._parent[KK];
+            if ("\0" !== wK) return wK
           }
         }
         children() {
-          let hh = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "\0";
+          let KK = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : "\0";
           if (this._isCompound) {
-            let bh = this._children[hh];
-            if (bh) return Object.keys(bh)
+            let wK = this._children[KK];
+            if (wK) return Object.keys(wK)
           } else {
-            if ("\0" === hh) return this.nodes();
-            if (this.hasNode(hh)) return []
+            if ("\0" === KK) return this.nodes();
+            if (this.hasNode(KK)) return []
           }
           return []
         }
-        predecessors(hh) {
-          let bh = this._preds[hh];
-          if (bh) return Object.keys(bh)
+        predecessors(KK) {
+          let wK = this._preds[KK];
+          if (wK) return Object.keys(wK)
         }
-        successors(hh) {
-          let bh = this._sucs[hh];
-          if (bh) return Object.keys(bh)
+        successors(KK) {
+          let wK = this._sucs[KK];
+          if (wK) return Object.keys(wK)
         }
-        neighbors(hh) {
-          let bh = this.predecessors(hh);
-          if (bh) {
-            let Bh = new Set(bh),
-              xh = this.successors(hh);
-            if (xh)
-              for (let hh of xh) Bh.add(hh);
-            return Array.from(Bh.values())
+        neighbors(KK) {
+          let wK = this.predecessors(KK);
+          if (wK) {
+            let iK = new Set(wK),
+              pK = this.successors(KK);
+            if (pK)
+              for (let KK of pK) iK.add(KK);
+            return Array.from(iK.values())
           }
         }
-        isLeaf(hh) {
-          var bh;
-          let Bh;
-          return Bh = this.isDirected() ? this.successors(hh) : this.neighbors(hh), 0 === (null != (bh = null == Bh ? void 0 : Bh.length) ? bh : 0)
+        isLeaf(KK) {
+          var wK;
+          let iK;
+          return iK = this.isDirected() ? this.successors(KK) : this.neighbors(KK), 0 === (null != (wK = null == iK ? void 0 : iK.length) ? wK : 0)
         }
-        filterNodes(hh) {
-          let bh = new this.constructor({
+        filterNodes(KK) {
+          let wK = new this.constructor({
             directed: this._isDirected,
             multigraph: this._isMultigraph,
             compound: this._isCompound
           });
-          bh.setGraph(this.graph()), Object.entries(this._nodes).forEach((Bh => {
-            let [xh, Vh] = Bh;
-            hh(xh) && bh.setNode(xh, Vh)
-          })), Object.values(this._edgeObjs).forEach((hh => {
-            bh.hasNode(hh.v) && bh.hasNode(hh.w) && bh.setEdge(hh, this.edge(hh))
+          wK.setGraph(this.graph()), Object.entries(this._nodes).forEach((iK => {
+            let [pK, aK] = iK;
+            KK(pK) && wK.setNode(pK, aK)
+          })), Object.values(this._edgeObjs).forEach((KK => {
+            wK.hasNode(KK.v) && wK.hasNode(KK.w) && wK.setEdge(KK, this.edge(KK))
           }));
-          let Bh = {},
-            xh = hh => {
-              let Vh = this.parent(hh);
-              return !Vh || bh.hasNode(Vh) ? (Bh[hh] = Vh, Vh) : Vh in Bh ? Bh[Vh] : xh(Vh)
+          let iK = {},
+            pK = KK => {
+              let aK = this.parent(KK);
+              return !aK || wK.hasNode(aK) ? (iK[KK] = aK, aK) : aK in iK ? iK[aK] : pK(aK)
             };
-          return this._isCompound && bh.nodes().forEach((hh => bh.setParent(hh, xh(hh)))), bh
+          return this._isCompound && wK.nodes().forEach((KK => wK.setParent(KK, pK(KK)))), wK
         }
-        setDefaultEdgeLabel(hh) {
-          return this._defaultEdgeLabelFn = "function" != typeof hh ? () => hh : hh, this
+        setDefaultEdgeLabel(KK) {
+          return this._defaultEdgeLabelFn = "function" != typeof KK ? () => KK : KK, this
         }
         edgeCount() {
           return this._edgeCount
@@ -171,226 +171,226 @@ export const modules = {
         edges() {
           return Object.values(this._edgeObjs)
         }
-        setPath(hh, bh) {
-          return hh.reduce(((hh, Bh) => (void 0 !== bh ? this.setEdge(hh, Bh, bh) : this.setEdge(hh, Bh), Bh))), this
+        setPath(KK, wK) {
+          return KK.reduce(((KK, iK) => (void 0 !== wK ? this.setEdge(KK, iK, wK) : this.setEdge(KK, iK), iK))), this
         }
-        setEdge(hh, bh, Bh, xh) {
-          let Vh, kh, Oh, vh, Zh = !1;
-          "object" == typeof hh && null !== hh && "v" in hh ? (Vh = hh.v, kh = hh.w, Oh = hh.name, 2 === arguments.length && (vh = bh, Zh = !0)) : (Vh = hh, kh = bh, Oh = xh, arguments.length > 2 && (vh = Bh, Zh = !0)), Vh = "" + Vh, kh = "" + kh, void 0 !== Oh && (Oh = "" + Oh);
-          let nh = oh(this._isDirected, Vh, kh, Oh);
-          if (nh in this._edgeLabels) return Zh && (this._edgeLabels[nh] = vh), this;
-          if (void 0 !== Oh && !this._isMultigraph) throw new Error("Cannot set a named edge when isMultigraph = false");
-          this.setNode(Vh), this.setNode(kh), this._edgeLabels[nh] = Zh ? vh : this._defaultEdgeLabelFn(Vh, kh, Oh);
-          let Wh = function(hh, bh, Bh, xh) {
-            let Vh = "" + bh,
-              kh = "" + Bh;
-            if (!hh && Vh > kh) {
-              let hh = Vh;
-              Vh = kh, kh = hh
+        setEdge(KK, wK, iK, pK) {
+          let aK, AK, XK, VK, rK = !1;
+          "object" == typeof KK && null !== KK && "v" in KK ? (aK = KK.v, AK = KK.w, XK = KK.name, 2 === arguments.length && (VK = wK, rK = !0)) : (aK = KK, AK = wK, XK = pK, arguments.length > 2 && (VK = iK, rK = !0)), aK = "" + aK, AK = "" + AK, void 0 !== XK && (XK = "" + XK);
+          let WK = UK(this._isDirected, aK, AK, XK);
+          if (WK in this._edgeLabels) return rK && (this._edgeLabels[WK] = VK), this;
+          if (void 0 !== XK && !this._isMultigraph) throw new Error("Cannot set a named edge when isMultigraph = false");
+          this.setNode(aK), this.setNode(AK), this._edgeLabels[WK] = rK ? VK : this._defaultEdgeLabelFn(aK, AK, XK);
+          let vK = function(KK, wK, iK, pK) {
+            let aK = "" + wK,
+              AK = "" + iK;
+            if (!KK && aK > AK) {
+              let KK = aK;
+              aK = AK, AK = KK
             }
-            let Oh = {
-              v: Vh,
-              w: kh
+            let XK = {
+              v: aK,
+              w: AK
             };
-            return xh && (Oh.name = xh), Oh
-          }(this._isDirected, Vh, kh, Oh);
-          return Vh = Wh.v, kh = Wh.w, Object.freeze(Wh), this._edgeObjs[nh] = Wh, Rh(this._preds[kh], Vh), Rh(this._sucs[Vh], kh), this._in[kh][nh] = Wh, this._out[Vh][nh] = Wh, this._edgeCount++, this
+            return pK && (XK.name = pK), XK
+          }(this._isDirected, aK, AK, XK);
+          return aK = vK.v, AK = vK.w, Object.freeze(vK), this._edgeObjs[WK] = vK, QK(this._preds[AK], aK), QK(this._sucs[aK], AK), this._in[AK][WK] = vK, this._out[aK][WK] = vK, this._edgeCount++, this
         }
-        edge(hh, bh, Bh) {
-          let xh = 1 === arguments.length ? Wh(this._isDirected, hh) : oh(this._isDirected, hh, bh, Bh);
-          return this._edgeLabels[xh]
+        edge(KK, wK, iK) {
+          let pK = 1 === arguments.length ? vK(this._isDirected, KK) : UK(this._isDirected, KK, wK, iK);
+          return this._edgeLabels[pK]
         }
-        edgeAsObj(hh, bh, Bh) {
-          let xh = 1 === arguments.length ? this.edge(hh) : this.edge(hh, bh, Bh);
-          return "object" != typeof xh || null === xh ? {
-            label: xh
-          } : xh
+        edgeAsObj(KK, wK, iK) {
+          let pK = 1 === arguments.length ? this.edge(KK) : this.edge(KK, wK, iK);
+          return "object" != typeof pK || null === pK ? {
+            label: pK
+          } : pK
         }
-        hasEdge(hh, bh, Bh) {
-          return (1 === arguments.length ? Wh(this._isDirected, hh) : oh(this._isDirected, hh, bh, Bh)) in this._edgeLabels
+        hasEdge(KK, wK, iK) {
+          return (1 === arguments.length ? vK(this._isDirected, KK) : UK(this._isDirected, KK, wK, iK)) in this._edgeLabels
         }
-        removeEdge(hh, bh, Bh) {
-          let xh = 1 === arguments.length ? Wh(this._isDirected, hh) : oh(this._isDirected, hh, bh, Bh),
-            Vh = this._edgeObjs[xh];
-          if (Vh) {
-            let hh = Vh.v,
-              bh = Vh.w;
-            delete this._edgeLabels[xh], delete this._edgeObjs[xh], nh(this._preds[bh], hh), nh(this._sucs[hh], bh), delete this._in[bh][xh], delete this._out[hh][xh], this._edgeCount--
+        removeEdge(KK, wK, iK) {
+          let pK = 1 === arguments.length ? vK(this._isDirected, KK) : UK(this._isDirected, KK, wK, iK),
+            aK = this._edgeObjs[pK];
+          if (aK) {
+            let KK = aK.v,
+              wK = aK.w;
+            delete this._edgeLabels[pK], delete this._edgeObjs[pK], WK(this._preds[wK], KK), WK(this._sucs[KK], wK), delete this._in[wK][pK], delete this._out[KK][pK], this._edgeCount--
           }
           return this
         }
-        inEdges(hh, bh) {
-          return this.isDirected() ? this.filterEdges(this._in[hh], hh, bh) : this.nodeEdges(hh, bh)
+        inEdges(KK, wK) {
+          return this.isDirected() ? this.filterEdges(this._in[KK], KK, wK) : this.nodeEdges(KK, wK)
         }
-        outEdges(hh, bh) {
-          return this.isDirected() ? this.filterEdges(this._out[hh], hh, bh) : this.nodeEdges(hh, bh)
+        outEdges(KK, wK) {
+          return this.isDirected() ? this.filterEdges(this._out[KK], KK, wK) : this.nodeEdges(KK, wK)
         }
-        nodeEdges(hh, bh) {
-          if (hh in this._nodes) return this.filterEdges({
-            ...this._in[hh],
-            ...this._out[hh]
-          }, hh, bh)
+        nodeEdges(KK, wK) {
+          if (KK in this._nodes) return this.filterEdges({
+            ...this._in[KK],
+            ...this._out[KK]
+          }, KK, wK)
         }
-        _removeFromParentsChildList(hh) {
-          delete this._children[this._parent[hh]][hh]
+        _removeFromParentsChildList(KK) {
+          delete this._children[this._parent[KK]][KK]
         }
-        filterEdges(hh, bh, Bh) {
-          if (!hh) return;
-          let xh = Object.values(hh);
-          return Bh ? xh.filter((hh => hh.v === bh && hh.w === Bh || hh.v === Bh && hh.w === bh)) : xh
+        filterEdges(KK, wK, iK) {
+          if (!KK) return;
+          let pK = Object.values(KK);
+          return iK ? pK.filter((KK => KK.v === wK && KK.w === iK || KK.v === iK && KK.w === wK)) : pK
         }
       };
 
-    function Rh(hh, bh) {
-      hh[bh] ? hh[bh]++ : hh[bh] = 1
+    function QK(KK, wK) {
+      KK[wK] ? KK[wK]++ : KK[wK] = 1
     }
 
-    function nh(hh, bh) {
-      void 0 !== hh[bh] && !--hh[bh] && delete hh[bh]
+    function WK(KK, wK) {
+      void 0 !== KK[wK] && !--KK[wK] && delete KK[wK]
     }
 
-    function oh(hh, bh, Bh, xh) {
-      let Vh = "" + bh,
-        kh = "" + Bh;
-      if (!hh && Vh > kh) {
-        let hh = Vh;
-        Vh = kh, kh = hh
+    function UK(KK, wK, iK, pK) {
+      let aK = "" + wK,
+        AK = "" + iK;
+      if (!KK && aK > AK) {
+        let KK = aK;
+        aK = AK, AK = KK
       }
-      return Vh + "\x01" + kh + "\x01" + (void 0 === xh ? "\0" : xh)
+      return aK + "\x01" + AK + "\x01" + (void 0 === pK ? "\0" : pK)
     }
 
-    function Wh(hh, bh) {
-      return oh(hh, bh.v, bh.w, bh.name)
+    function vK(KK, wK) {
+      return UK(KK, wK.v, wK.w, wK.name)
     }
 
-    function Th(hh) {
-      let bh = {
+    function sK(KK) {
+      let wK = {
           options: {
-            directed: hh.isDirected(),
-            multigraph: hh.isMultigraph(),
-            compound: hh.isCompound()
+            directed: KK.isDirected(),
+            multigraph: KK.isMultigraph(),
+            compound: KK.isCompound()
           },
-          nodes: Hh(hh),
-          edges: th(hh)
+          nodes: jK(KK),
+          edges: tK(KK)
         },
-        Bh = hh.graph();
-      return void 0 !== Bh && (bh.value = structuredClone(Bh)), bh
+        iK = KK.graph();
+      return void 0 !== iK && (wK.value = structuredClone(iK)), wK
     }
 
-    function Hh(hh) {
-      return hh.nodes().map((bh => {
-        let Bh = hh.node(bh),
-          xh = hh.parent(bh),
-          Vh = {
-            v: bh
+    function jK(KK) {
+      return KK.nodes().map((wK => {
+        let iK = KK.node(wK),
+          pK = KK.parent(wK),
+          aK = {
+            v: wK
           };
-        return void 0 !== Bh && (Vh.value = Bh), void 0 !== xh && (Vh.parent = xh), Vh
+        return void 0 !== iK && (aK.value = iK), void 0 !== pK && (aK.parent = pK), aK
       }))
     }
 
-    function th(hh) {
-      return hh.edges().map((bh => {
-        let Bh = hh.edge(bh),
-          xh = {
-            v: bh.v,
-            w: bh.w
+    function tK(KK) {
+      return KK.edges().map((wK => {
+        let iK = KK.edge(wK),
+          pK = {
+            v: wK.v,
+            w: wK.w
           };
-        return void 0 !== bh.name && (xh.name = bh.name), void 0 !== Bh && (xh.value = Bh), xh
+        return void 0 !== wK.name && (pK.name = wK.name), void 0 !== iK && (pK.value = iK), pK
       }))
     }
 
-    function fh(hh) {
-      let bh = new Zh(hh.options);
-      return void 0 !== hh.value && bh.setGraph(hh.value), hh.nodes.forEach((hh => {
-        bh.setNode(hh.v, hh.value), hh.parent && bh.setParent(hh.v, hh.parent)
-      })), hh.edges.forEach((hh => {
-        bh.setEdge({
-          v: hh.v,
-          w: hh.w,
-          name: hh.name
-        }, hh.value)
-      })), bh
+    function RK(KK) {
+      let wK = new rK(KK.options);
+      return void 0 !== KK.value && wK.setGraph(KK.value), KK.nodes.forEach((KK => {
+        wK.setNode(KK.v, KK.value), KK.parent && wK.setParent(KK.v, KK.parent)
+      })), KK.edges.forEach((KK => {
+        wK.setEdge({
+          v: KK.v,
+          w: KK.w,
+          name: KK.name
+        }, KK.value)
+      })), wK
     }
-    vh({}, {
-      read: () => fh,
-      write: () => Th
+    VK({}, {
+      read: () => RK,
+      write: () => sK
     });
-    var Xh = {};
-    vh(Xh, {
-      CycleException: () => Ih,
-      bellmanFord: () => mh,
-      components: () => wh,
-      dijkstra: () => ih,
-      dijkstraAll: () => Yh,
-      findCycles: () => Lh,
-      floydWarshall: () => dh,
-      isAcyclic: () => Sh,
-      postorder: () => Fh,
-      preorder: () => sh,
-      prim: () => qh,
-      shortestPaths: () => zh,
-      tarjan: () => Qh,
-      topsort: () => Jh
+    var cK = {};
+    VK(cK, {
+      CycleException: () => CK,
+      bellmanFord: () => uK,
+      components: () => YK,
+      dijkstra: () => IK,
+      dijkstraAll: () => LK,
+      findCycles: () => hK,
+      floydWarshall: () => bK,
+      isAcyclic: () => JK,
+      postorder: () => fK,
+      preorder: () => eK,
+      prim: () => oK,
+      shortestPaths: () => FK,
+      tarjan: () => HK,
+      topsort: () => DK
     });
-    var Kh = () => 1;
+    var PK = () => 1;
 
-    function mh(hh, bh, Bh, xh) {
-      return function(hh, bh, Bh, xh) {
-        let Vh, kh = {},
-          Oh = 0,
-          vh = hh.nodes(),
-          Zh = function(hh) {
-            let bh = kh[hh.v],
-              xh = kh[hh.w];
-            if (!bh || !xh) return;
-            let Oh = Bh(hh);
-            bh.distance + Oh < xh.distance && (kh[hh.w] = {
-              distance: bh.distance + Oh,
-              predecessor: hh.v
-            }, Vh = !0)
+    function uK(KK, wK, iK, pK) {
+      return function(KK, wK, iK, pK) {
+        let aK, AK = {},
+          XK = 0,
+          VK = KK.nodes(),
+          rK = function(KK) {
+            let wK = AK[KK.v],
+              pK = AK[KK.w];
+            if (!wK || !pK) return;
+            let XK = iK(KK);
+            wK.distance + XK < pK.distance && (AK[KK.w] = {
+              distance: wK.distance + XK,
+              predecessor: KK.v
+            }, aK = !0)
           },
-          Rh = function() {
-            vh.forEach((function(hh) {
-              xh(hh).forEach((function(bh) {
-                let Bh = bh.v === hh ? bh.v : bh.w,
-                  xh = Bh === bh.v ? bh.w : bh.v;
-                Zh({
-                  v: Bh,
-                  w: xh
+          QK = function() {
+            VK.forEach((function(KK) {
+              pK(KK).forEach((function(wK) {
+                let iK = wK.v === KK ? wK.v : wK.w,
+                  pK = iK === wK.v ? wK.w : wK.v;
+                rK({
+                  v: iK,
+                  w: pK
                 })
               }))
             }))
           };
-        vh.forEach((function(hh) {
-          let Bh = hh === bh ? 0 : Number.POSITIVE_INFINITY;
-          kh[hh] = {
-            distance: Bh,
+        VK.forEach((function(KK) {
+          let iK = KK === wK ? 0 : Number.POSITIVE_INFINITY;
+          AK[KK] = {
+            distance: iK,
             predecessor: ""
           }
         }));
-        let nh = vh.length;
-        for (let oh = 1; oh < nh && (Vh = !1, Oh++, Rh(), Vh); oh++);
-        if (Oh === nh - 1 && (Vh = !1, Rh(), Vh)) throw new Error("The graph contains a negative weight cycle");
-        return kh
-      }(hh, String(bh), Bh || Kh, xh || function(bh) {
-        var Bh;
-        return null != (Bh = hh.outEdges(bh)) ? Bh : []
+        let WK = VK.length;
+        for (let UK = 1; UK < WK && (aK = !1, XK++, QK(), aK); UK++);
+        if (XK === WK - 1 && (aK = !1, QK(), aK)) throw new Error("The graph contains a negative weight cycle");
+        return AK
+      }(KK, String(wK), iK || PK, pK || function(wK) {
+        var iK;
+        return null != (iK = KK.outEdges(wK)) ? iK : []
       })
     }
 
-    function wh(hh) {
-      let bh, Bh = {},
-        xh = [];
+    function YK(KK) {
+      let wK, iK = {},
+        pK = [];
 
-      function Vh(xh) {
-        var kh, Oh;
-        xh in Bh || (Bh[xh] = !0, bh.push(xh), null == (kh = hh.successors(xh)) || kh.forEach(Vh), null == (Oh = hh.predecessors(xh)) || Oh.forEach(Vh))
+      function aK(pK) {
+        var AK, XK;
+        pK in iK || (iK[pK] = !0, wK.push(pK), null == (AK = KK.successors(pK)) || AK.forEach(aK), null == (XK = KK.predecessors(pK)) || XK.forEach(aK))
       }
-      return hh.nodes().forEach((function(hh) {
-        bh = [], Vh(hh), bh.length && xh.push(bh)
-      })), xh
+      return KK.nodes().forEach((function(KK) {
+        wK = [], aK(KK), wK.length && pK.push(wK)
+      })), pK
     }
-    var lh = class {
+    var qK = class {
         constructor() {
           this._arr = [], this._keyIndices = {}
         }
@@ -398,1915 +398,1915 @@ export const modules = {
           return this._arr.length
         }
         keys() {
-          return this._arr.map((hh => hh.key))
+          return this._arr.map((KK => KK.key))
         }
-        has(hh) {
-          return hh in this._keyIndices
+        has(KK) {
+          return KK in this._keyIndices
         }
-        priority(hh) {
-          let bh = this._keyIndices[hh];
-          if (void 0 !== bh) return this._arr[bh].priority
+        priority(KK) {
+          let wK = this._keyIndices[KK];
+          if (void 0 !== wK) return this._arr[wK].priority
         }
         min() {
           if (0 === this.size()) throw new Error("Queue underflow");
           return this._arr[0].key
         }
-        add(hh, bh) {
-          let Bh = this._keyIndices,
-            xh = String(hh);
-          if (!(xh in Bh)) {
-            let hh = this._arr,
-              Vh = hh.length;
-            return Bh[xh] = Vh, hh.push({
-              key: xh,
-              priority: bh
-            }), this._decrease(Vh), !0
+        add(KK, wK) {
+          let iK = this._keyIndices,
+            pK = String(KK);
+          if (!(pK in iK)) {
+            let KK = this._arr,
+              aK = KK.length;
+            return iK[pK] = aK, KK.push({
+              key: pK,
+              priority: wK
+            }), this._decrease(aK), !0
           }
           return !1
         }
         removeMin() {
           if (0 === this.size()) throw new Error("Queue underflow");
           this._swap(0, this._arr.length - 1);
-          let hh = this._arr.pop();
-          return delete this._keyIndices[hh.key], this._heapify(0), hh.key
+          let KK = this._arr.pop();
+          return delete this._keyIndices[KK.key], this._heapify(0), KK.key
         }
-        decrease(hh, bh) {
-          let Bh = this._keyIndices[hh];
-          if (void 0 === Bh) throw new Error(`Key not found: ${hh}`);
-          let xh = this._arr[Bh].priority;
-          if (bh > xh) throw new Error(`New priority is greater than current priority. Key: ${hh} Old: ${xh} New: ${bh}`);
-          this._arr[Bh].priority = bh, this._decrease(Bh)
+        decrease(KK, wK) {
+          let iK = this._keyIndices[KK];
+          if (void 0 === iK) throw new Error(`Key not found: ${KK}`);
+          let pK = this._arr[iK].priority;
+          if (wK > pK) throw new Error(`New priority is greater than current priority. Key: ${KK} Old: ${pK} New: ${wK}`);
+          this._arr[iK].priority = wK, this._decrease(iK)
         }
-        _heapify(hh) {
-          let bh = this._arr,
-            Bh = 2 * hh,
-            xh = Bh + 1,
-            Vh = hh;
-          Bh < bh.length && (Vh = bh[Bh].priority < bh[Vh].priority ? Bh : Vh, xh < bh.length && (Vh = bh[xh].priority < bh[Vh].priority ? xh : Vh), Vh !== hh && (this._swap(hh, Vh), this._heapify(Vh)))
+        _heapify(KK) {
+          let wK = this._arr,
+            iK = 2 * KK,
+            pK = iK + 1,
+            aK = KK;
+          iK < wK.length && (aK = wK[iK].priority < wK[aK].priority ? iK : aK, pK < wK.length && (aK = wK[pK].priority < wK[aK].priority ? pK : aK), aK !== KK && (this._swap(KK, aK), this._heapify(aK)))
         }
-        _decrease(hh) {
-          let bh, Bh = this._arr,
-            xh = Bh[hh].priority;
-          for (; 0 !== hh && (bh = hh >> 1, !(Bh[bh].priority < xh));) this._swap(hh, bh), hh = bh
+        _decrease(KK) {
+          let wK, iK = this._arr,
+            pK = iK[KK].priority;
+          for (; 0 !== KK && (wK = KK >> 1, !(iK[wK].priority < pK));) this._swap(KK, wK), KK = wK
         }
-        _swap(hh, bh) {
-          let Bh = this._arr,
-            xh = this._keyIndices,
-            Vh = Bh[hh],
-            kh = Bh[bh];
-          Bh[hh] = kh, Bh[bh] = Vh, xh[kh.key] = hh, xh[Vh.key] = bh
+        _swap(KK, wK) {
+          let iK = this._arr,
+            pK = this._keyIndices,
+            aK = iK[KK],
+            AK = iK[wK];
+          iK[KK] = AK, iK[wK] = aK, pK[AK.key] = KK, pK[aK.key] = wK
         }
       },
-      Ch = () => 1;
+      gK = () => 1;
 
-    function ih(hh, bh, Bh, xh) {
-      return function(hh, bh, Bh, xh) {
-        let Vh, kh, Oh = {},
-          vh = new lh,
-          Zh = function(hh) {
-            let bh = hh.v !== Vh ? hh.v : hh.w,
-              xh = Oh[bh];
-            if (!xh) return;
-            let Zh = Bh(hh),
-              Rh = kh.distance + Zh;
-            if (Zh < 0) throw new Error("dijkstra does not allow negative edge weights. Bad edge: " + hh + " Weight: " + Zh);
-            Rh < xh.distance && (xh.distance = Rh, xh.predecessor = Vh, vh.decrease(bh, Rh))
+    function IK(KK, wK, iK, pK) {
+      return function(KK, wK, iK, pK) {
+        let aK, AK, XK = {},
+          VK = new qK,
+          rK = function(KK) {
+            let wK = KK.v !== aK ? KK.v : KK.w,
+              pK = XK[wK];
+            if (!pK) return;
+            let rK = iK(KK),
+              QK = AK.distance + rK;
+            if (rK < 0) throw new Error("dijkstra does not allow negative edge weights. Bad edge: " + KK + " Weight: " + rK);
+            QK < pK.distance && (pK.distance = QK, pK.predecessor = aK, VK.decrease(wK, QK))
           };
-        for (hh.nodes().forEach((function(hh) {
-            let Bh = hh === bh ? 0 : Number.POSITIVE_INFINITY;
-            Oh[hh] = {
-              distance: Bh,
+        for (KK.nodes().forEach((function(KK) {
+            let iK = KK === wK ? 0 : Number.POSITIVE_INFINITY;
+            XK[KK] = {
+              distance: iK,
               predecessor: ""
-            }, vh.add(hh, Bh)
-          })); vh.size() > 0;) {
-          Vh = vh.removeMin();
-          let hh = Oh[Vh];
-          if (!hh || hh.distance === Number.POSITIVE_INFINITY) break;
-          kh = hh, xh(Vh).forEach(Zh)
+            }, VK.add(KK, iK)
+          })); VK.size() > 0;) {
+          aK = VK.removeMin();
+          let KK = XK[aK];
+          if (!KK || KK.distance === Number.POSITIVE_INFINITY) break;
+          AK = KK, pK(aK).forEach(rK)
         }
-        return Oh
-      }(hh, String(bh), Bh || Ch, xh || function(bh) {
-        var Bh;
-        return null != (Bh = hh.outEdges(bh)) ? Bh : []
+        return XK
+      }(KK, String(wK), iK || gK, pK || function(wK) {
+        var iK;
+        return null != (iK = KK.outEdges(wK)) ? iK : []
       })
     }
 
-    function Yh(hh, bh, Bh) {
-      return hh.nodes().reduce((function(xh, Vh) {
-        return xh[Vh] = ih(hh, Vh, bh, Bh), xh
+    function LK(KK, wK, iK) {
+      return KK.nodes().reduce((function(pK, aK) {
+        return pK[aK] = IK(KK, aK, wK, iK), pK
       }), {})
     }
 
-    function Qh(hh) {
-      let bh = 0,
-        Bh = [],
-        xh = {},
-        Vh = [];
+    function HK(KK) {
+      let wK = 0,
+        iK = [],
+        pK = {},
+        aK = [];
 
-      function kh(Oh) {
-        var vh;
-        let Zh = xh[Oh] = {
+      function AK(XK) {
+        var VK;
+        let rK = pK[XK] = {
           onStack: !0,
-          lowlink: bh,
-          index: bh++
+          lowlink: wK,
+          index: wK++
         };
-        if (Bh.push(Oh), null == (vh = hh.successors(Oh)) || vh.forEach((function(hh) {
-            if (hh in xh) {
-              let bh = xh[hh];
-              null != bh && bh.onStack && (Zh.lowlink = Math.min(Zh.lowlink, bh.index))
+        if (iK.push(XK), null == (VK = KK.successors(XK)) || VK.forEach((function(KK) {
+            if (KK in pK) {
+              let wK = pK[KK];
+              null != wK && wK.onStack && (rK.lowlink = Math.min(rK.lowlink, wK.index))
             } else {
-              kh(hh);
-              let bh = xh[hh];
-              bh && (Zh.lowlink = Math.min(Zh.lowlink, bh.lowlink))
+              AK(KK);
+              let wK = pK[KK];
+              wK && (rK.lowlink = Math.min(rK.lowlink, wK.lowlink))
             }
-          })), Zh.lowlink === Zh.index) {
-          let hh, bh = [];
+          })), rK.lowlink === rK.index) {
+          let KK, wK = [];
           do {
-            hh = Bh.pop();
-            let Vh = xh[hh];
-            Vh && (Vh.onStack = !1), bh.push(hh)
-          } while (Oh !== hh);
-          Vh.push(bh)
+            KK = iK.pop();
+            let aK = pK[KK];
+            aK && (aK.onStack = !1), wK.push(KK)
+          } while (XK !== KK);
+          aK.push(wK)
         }
       }
-      return hh.nodes().forEach((function(hh) {
-        hh in xh || kh(hh)
-      })), Vh
+      return KK.nodes().forEach((function(KK) {
+        KK in pK || AK(KK)
+      })), aK
     }
 
-    function Lh(hh) {
-      return Qh(hh).filter((function(bh) {
-        var Bh;
-        let xh = bh[0];
-        return !!xh && (bh.length > 1 || 1 === bh.length && (null != (Bh = hh.outEdges(xh, xh)) ? Bh : []).length > 0)
+    function hK(KK) {
+      return HK(KK).filter((function(wK) {
+        var iK;
+        let pK = wK[0];
+        return !!pK && (wK.length > 1 || 1 === wK.length && (null != (iK = KK.outEdges(pK, pK)) ? iK : []).length > 0)
       }))
     }
-    var ph = () => 1;
+    var NK = () => 1;
 
-    function dh(hh, bh, Bh) {
-      return function(hh, bh, Bh) {
-        let xh = {},
-          Vh = hh.nodes();
-        return Vh.forEach((function(hh) {
-          let kh = {};
-          xh[hh] = kh, kh[hh] = {
+    function bK(KK, wK, iK) {
+      return function(KK, wK, iK) {
+        let pK = {},
+          aK = KK.nodes();
+        return aK.forEach((function(KK) {
+          let AK = {};
+          pK[KK] = AK, AK[KK] = {
             distance: 0,
             predecessor: ""
-          }, Vh.forEach((function(bh) {
-            hh !== bh && (kh[bh] = {
+          }, aK.forEach((function(wK) {
+            KK !== wK && (AK[wK] = {
               distance: Number.POSITIVE_INFINITY,
               predecessor: ""
             })
-          })), Bh(hh).forEach((function(Bh) {
-            let xh = Bh.v === hh ? Bh.w : Bh.v,
-              Vh = bh(Bh);
-            kh[xh] = {
-              distance: Vh,
-              predecessor: hh
+          })), iK(KK).forEach((function(iK) {
+            let pK = iK.v === KK ? iK.w : iK.v,
+              aK = wK(iK);
+            AK[pK] = {
+              distance: aK,
+              predecessor: KK
             }
           }))
-        })), Vh.forEach((function(hh) {
-          let bh = xh[hh];
-          bh && Vh.forEach((function(Bh) {
-            let kh = xh[Bh];
-            kh && Vh.forEach((function(Bh) {
-              let xh = kh[hh],
-                Vh = bh[Bh],
-                Oh = kh[Bh];
-              if (xh && Vh && Oh) {
-                let hh = xh.distance + Vh.distance;
-                hh < Oh.distance && (Oh.distance = hh, Oh.predecessor = Vh.predecessor)
+        })), aK.forEach((function(KK) {
+          let wK = pK[KK];
+          wK && aK.forEach((function(iK) {
+            let AK = pK[iK];
+            AK && aK.forEach((function(iK) {
+              let pK = AK[KK],
+                aK = wK[iK],
+                XK = AK[iK];
+              if (pK && aK && XK) {
+                let KK = pK.distance + aK.distance;
+                KK < XK.distance && (XK.distance = KK, XK.predecessor = aK.predecessor)
               }
             }))
           }))
-        })), xh
-      }(hh, bh || ph, Bh || function(bh) {
-        var Bh;
-        return null != (Bh = hh.outEdges(bh)) ? Bh : []
+        })), pK
+      }(KK, wK || NK, iK || function(wK) {
+        var iK;
+        return null != (iK = KK.outEdges(wK)) ? iK : []
       })
     }
-    var Ih = class extends Error {
-      constructor(hh) {
-        super(hh), this.name = "CycleException"
+    var CK = class extends Error {
+      constructor(KK) {
+        super(KK), this.name = "CycleException"
       }
     };
 
-    function Jh(hh) {
-      let bh = {},
-        Bh = {},
-        xh = [];
-      if (hh.sinks().forEach((function Vh(kh) {
-          var Oh;
-          if (kh in Bh) throw new Ih;
-          kh in bh || (Bh[kh] = !0, bh[kh] = !0, null == (Oh = hh.predecessors(kh)) || Oh.forEach(Vh), delete Bh[kh], xh.push(kh))
-        })), Object.keys(bh).length !== hh.nodeCount()) throw new Ih;
-      return xh
+    function DK(KK) {
+      let wK = {},
+        iK = {},
+        pK = [];
+      if (KK.sinks().forEach((function aK(AK) {
+          var XK;
+          if (AK in iK) throw new CK;
+          AK in wK || (iK[AK] = !0, wK[AK] = !0, null == (XK = KK.predecessors(AK)) || XK.forEach(aK), delete iK[AK], pK.push(AK))
+        })), Object.keys(wK).length !== KK.nodeCount()) throw new CK;
+      return pK
     }
 
-    function Sh(hh) {
+    function JK(KK) {
       try {
-        Jh(hh)
-      } catch (bh) {
-        if (bh instanceof Ih) return !1;
-        throw bh
+        DK(KK)
+      } catch (wK) {
+        if (wK instanceof CK) return !1;
+        throw wK
       }
       return !0
     }
 
-    function ah(hh, bh, Bh, xh, Vh) {
-      Array.isArray(bh) || (bh = [bh]);
-      let kh = bh => {
-          var Bh;
-          return null != (Bh = hh.isDirected() ? hh.successors(bh) : hh.neighbors(bh)) ? Bh : []
+    function MK(KK, wK, iK, pK, aK) {
+      Array.isArray(wK) || (wK = [wK]);
+      let AK = wK => {
+          var iK;
+          return null != (iK = KK.isDirected() ? KK.successors(wK) : KK.neighbors(wK)) ? iK : []
         },
-        Oh = {};
-      return bh.forEach((function(bh) {
-        if (!hh.hasNode(bh)) throw new Error("Graph does not have node: " + bh);
-        Vh = Nh(hh, bh, "post" === Bh, Oh, kh, xh, Vh)
-      })), Vh
+        XK = {};
+      return wK.forEach((function(wK) {
+        if (!KK.hasNode(wK)) throw new Error("Graph does not have node: " + wK);
+        aK = OK(KK, wK, "post" === iK, XK, AK, pK, aK)
+      })), aK
     }
 
-    function Nh(hh, bh, Bh, xh, Vh, kh, Oh) {
-      return bh in xh || (xh[bh] = !0, Bh || (Oh = kh(Oh, bh)), Vh(bh).forEach((function(bh) {
-        Oh = Nh(hh, bh, Bh, xh, Vh, kh, Oh)
-      })), Bh && (Oh = kh(Oh, bh))), Oh
+    function OK(KK, wK, iK, pK, aK, AK, XK) {
+      return wK in pK || (pK[wK] = !0, iK || (XK = AK(XK, wK)), aK(wK).forEach((function(wK) {
+        XK = OK(KK, wK, iK, pK, aK, AK, XK)
+      })), iK && (XK = AK(XK, wK))), XK
     }
 
-    function gh(hh, bh, Bh) {
-      return ah(hh, bh, Bh, (function(hh, bh) {
-        return hh.push(bh), hh
+    function dK(KK, wK, iK) {
+      return MK(KK, wK, iK, (function(KK, wK) {
+        return KK.push(wK), KK
       }), [])
     }
 
-    function Fh(hh, bh) {
-      return gh(hh, bh, "post")
+    function fK(KK, wK) {
+      return dK(KK, wK, "post")
     }
 
-    function sh(hh, bh) {
-      return gh(hh, bh, "pre")
+    function eK(KK, wK) {
+      return dK(KK, wK, "pre")
     }
 
-    function qh(hh, bh) {
-      var Bh;
-      let xh, Vh = new Zh,
-        kh = {},
-        Oh = new lh;
+    function oK(KK, wK) {
+      var iK;
+      let pK, aK = new rK,
+        AK = {},
+        XK = new qK;
 
-      function vh(hh) {
-        let Bh = hh.v === xh ? hh.w : hh.v,
-          Vh = Oh.priority(Bh);
-        if (void 0 !== Vh) {
-          let vh = bh(hh);
-          vh < Vh && (kh[Bh] = xh, Oh.decrease(Bh, vh))
+      function VK(KK) {
+        let iK = KK.v === pK ? KK.w : KK.v,
+          aK = XK.priority(iK);
+        if (void 0 !== aK) {
+          let VK = wK(KK);
+          VK < aK && (AK[iK] = pK, XK.decrease(iK, VK))
         }
       }
-      if (0 === hh.nodeCount()) return Vh;
-      hh.nodes().forEach((function(hh) {
-        Oh.add(hh, Number.POSITIVE_INFINITY), Vh.setNode(hh)
+      if (0 === KK.nodeCount()) return aK;
+      KK.nodes().forEach((function(KK) {
+        XK.add(KK, Number.POSITIVE_INFINITY), aK.setNode(KK)
       }));
-      let Rh = hh.nodes()[0];
-      void 0 !== Rh && Oh.decrease(Rh, 0);
-      let nh = !1;
-      for (; Oh.size() > 0;) {
-        if (xh = Oh.removeMin(), xh in kh) Vh.setEdge(xh, kh[xh]);
+      let QK = KK.nodes()[0];
+      void 0 !== QK && XK.decrease(QK, 0);
+      let WK = !1;
+      for (; XK.size() > 0;) {
+        if (pK = XK.removeMin(), pK in AK) aK.setEdge(pK, AK[pK]);
         else {
-          if (nh) throw new Error("Input graph is not connected: " + hh);
-          nh = !0
+          if (WK) throw new Error("Input graph is not connected: " + KK);
+          WK = !0
         }
-        null == (Bh = hh.nodeEdges(xh)) || Bh.forEach(vh)
+        null == (iK = KK.nodeEdges(pK)) || iK.forEach(VK)
       }
-      return Vh
+      return aK
     }
 
-    function zh(hh, bh, Bh, xh) {
-      return function(hh, bh, Bh, xh) {
-        if (void 0 === Bh) return ih(hh, bh, Bh, xh);
-        let Vh = !1,
-          kh = hh.nodes();
-        for (let Oh = 0; Oh < kh.length; Oh++) {
-          let vh = kh[Oh];
-          if (void 0 === vh) continue;
-          let Zh = xh(vh);
-          for (let hh = 0; hh < Zh.length; hh++) {
-            let bh = Zh[hh];
-            if (!bh) continue;
-            let xh = bh.v === vh ? bh.v : bh.w;
-            Bh({
-              v: xh,
-              w: xh === bh.v ? bh.w : bh.v
-            }) < 0 && (Vh = !0)
+    function FK(KK, wK, iK, pK) {
+      return function(KK, wK, iK, pK) {
+        if (void 0 === iK) return IK(KK, wK, iK, pK);
+        let aK = !1,
+          AK = KK.nodes();
+        for (let XK = 0; XK < AK.length; XK++) {
+          let VK = AK[XK];
+          if (void 0 === VK) continue;
+          let rK = pK(VK);
+          for (let KK = 0; KK < rK.length; KK++) {
+            let wK = rK[KK];
+            if (!wK) continue;
+            let pK = wK.v === VK ? wK.v : wK.w;
+            iK({
+              v: pK,
+              w: pK === wK.v ? wK.w : wK.v
+            }) < 0 && (aK = !0)
           }
-          if (Vh) return mh(hh, bh, Bh, xh)
+          if (aK) return uK(KK, wK, iK, pK)
         }
-        return ih(hh, bh, Bh, xh)
-      }(hh, bh, Bh, null != xh ? xh : bh => {
-        var Bh;
-        return null != (Bh = hh.outEdges(bh)) ? Bh : []
+        return IK(KK, wK, iK, pK)
+      }(KK, wK, iK, null != pK ? pK : wK => {
+        var iK;
+        return null != (iK = KK.outEdges(wK)) ? iK : []
       })
     }
-    var ch = Zh;
+    var ZK = rK;
 
-    function Dh(hh, bh, Bh, xh) {
-      let Vh = xh;
-      for (; hh.hasNode(Vh);) Vh = uh(xh);
-      return Bh.dummy = bh, hh.setNode(Vh, Bh), Vh
+    function xK(KK, wK, iK, pK) {
+      let aK = pK;
+      for (; KK.hasNode(aK);) aK = BK(pK);
+      return iK.dummy = wK, KK.setNode(aK, iK), aK
     }
 
-    function jh(hh) {
-      let bh = new ch({
-        multigraph: hh.isMultigraph()
-      }).setGraph(hh.graph());
-      return hh.nodes().forEach((Bh => {
-        hh.children(Bh).length || bh.setNode(Bh, hh.node(Bh))
-      })), hh.edges().forEach((Bh => {
-        bh.setEdge(Bh, hh.edge(Bh))
-      })), bh
+    function yK(KK) {
+      let wK = new ZK({
+        multigraph: KK.isMultigraph()
+      }).setGraph(KK.graph());
+      return KK.nodes().forEach((iK => {
+        KK.children(iK).length || wK.setNode(iK, KK.node(iK))
+      })), KK.edges().forEach((iK => {
+        wK.setEdge(iK, KK.edge(iK))
+      })), wK
     }
 
-    function eh(hh, bh) {
-      let Bh, xh, Vh = hh.x,
-        kh = hh.y,
-        Oh = bh.x - Vh,
-        vh = bh.y - kh,
-        Zh = hh.width / 2,
-        Rh = hh.height / 2;
-      if (!Oh && !vh) throw new Error("Not possible to find intersection inside of the rectangle");
-      return Math.abs(vh) * Zh > Math.abs(Oh) * Rh ? (vh < 0 && (Rh = -Rh), Bh = Rh * Oh / vh, xh = Rh) : (Oh < 0 && (Zh = -Zh), Bh = Zh, xh = Zh * vh / Oh), {
-        x: Vh + Bh,
-        y: kh + xh
+    function zK(KK, wK) {
+      let iK, pK, aK = KK.x,
+        AK = KK.y,
+        XK = wK.x - aK,
+        VK = wK.y - AK,
+        rK = KK.width / 2,
+        QK = KK.height / 2;
+      if (!XK && !VK) throw new Error("Not possible to find intersection inside of the rectangle");
+      return Math.abs(VK) * rK > Math.abs(XK) * QK ? (VK < 0 && (QK = -QK), iK = QK * XK / VK, pK = QK) : (XK < 0 && (rK = -rK), iK = rK, pK = rK * VK / XK), {
+        x: aK + iK,
+        y: AK + pK
       }
     }
 
-    function Gh(hh) {
-      let bh = hb(Uh(hh) + 1).map((() => []));
-      return hh.nodes().forEach((Bh => {
-        let xh = hh.node(Bh),
-          Vh = xh.rank;
-        void 0 !== Vh && (bh[Vh] || (bh[Vh] = []), bh[Vh][xh.order] = Bh)
-      })), bh
+    function SK(KK) {
+      let wK = Kw(EK(KK) + 1).map((() => []));
+      return KK.nodes().forEach((iK => {
+        let pK = KK.node(iK),
+          aK = pK.rank;
+        void 0 !== aK && (wK[aK] || (wK[aK] = []), wK[aK][pK.order] = iK)
+      })), wK
     }
 
-    function yh(hh, bh, Bh, xh) {
-      let Vh = {
+    function mK(KK, wK, iK, pK) {
+      let aK = {
         width: 0,
         height: 0
       };
-      return arguments.length >= 4 && (Vh.rank = Bh, Vh.order = xh), Dh(hh, "border", Vh, bh)
+      return arguments.length >= 4 && (aK.rank = iK, aK.order = pK), xK(KK, "border", aK, wK)
     }
-    var Ph = 65535;
+    var TK = 65535;
 
-    function rh(hh, bh) {
-      if (bh.length > Ph) {
-        let Bh = function(hh) {
-          let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Ph,
-            Bh = [];
-          for (let xh = 0; xh < hh.length; xh += bh) {
-            let Vh = hh.slice(xh, xh + bh);
-            Bh.push(Vh)
+    function GK(KK, wK) {
+      if (wK.length > TK) {
+        let iK = function(KK) {
+          let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : TK,
+            iK = [];
+          for (let pK = 0; pK < KK.length; pK += wK) {
+            let aK = KK.slice(pK, pK + wK);
+            iK.push(aK)
           }
-          return Bh
-        }(bh);
-        return hh(...Bh.map((bh => hh(...bh))))
+          return iK
+        }(wK);
+        return KK(...iK.map((wK => KK(...wK))))
       }
-      return hh(...bh)
+      return KK(...wK)
     }
 
-    function Uh(hh) {
-      let bh = hh.nodes().map((bh => {
-        let Bh = hh.node(bh).rank;
-        return void 0 === Bh ? Number.MIN_VALUE : Bh
+    function EK(KK) {
+      let wK = KK.nodes().map((wK => {
+        let iK = KK.node(wK).rank;
+        return void 0 === iK ? Number.MIN_VALUE : iK
       }));
-      return rh(Math.max, bh)
+      return GK(Math.max, wK)
     }
 
-    function Ah(hh, bh) {
-      let Bh = Date.now();
+    function kK(KK, wK) {
+      let iK = Date.now();
       try {
-        return bh()
+        return wK()
       } finally {
-        console.log(hh + " time: " + (Date.now() - Bh) + "ms")
+        console.log(KK + " time: " + (Date.now() - iK) + "ms")
       }
     }
 
-    function Mh(hh, bh) {
-      return bh()
+    function lK(KK, wK) {
+      return wK()
     }
-    var Eh = 0;
+    var nK = 0;
 
-    function uh(hh) {
-      return hh + "" + ++Eh
-    }
-
-    function hb(hh, bh) {
-      let Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
-      null == bh && (bh = hh, hh = 0);
-      let xh = hh => hh < bh;
-      Bh < 0 && (xh = hh => bh < hh);
-      let Vh = [];
-      for (let kh = hh; xh(kh); kh += Bh) Vh.push(kh);
-      return Vh
+    function BK(KK) {
+      return KK + "" + ++nK
     }
 
-    function bb(hh, bh) {
-      let Bh = {};
-      for (let xh of bh) void 0 !== hh[xh] && (Bh[xh] = hh[xh]);
-      return Bh
+    function Kw(KK, wK) {
+      let iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1;
+      null == wK && (wK = KK, KK = 0);
+      let pK = KK => KK < wK;
+      iK < 0 && (pK = KK => wK < KK);
+      let aK = [];
+      for (let AK = KK; pK(AK); AK += iK) aK.push(AK);
+      return aK
     }
 
-    function Bb(hh, bh) {
-      let Bh;
-      return Bh = "string" == typeof bh ? hh => hh[bh] : bh, Object.entries(hh).reduce(((hh, bh) => {
-        let [xh, Vh] = bh;
-        return hh[xh] = Bh(Vh, xh), hh
+    function ww(KK, wK) {
+      let iK = {};
+      for (let pK of wK) void 0 !== KK[pK] && (iK[pK] = KK[pK]);
+      return iK
+    }
+
+    function iw(KK, wK) {
+      let iK;
+      return iK = "string" == typeof wK ? KK => KK[wK] : wK, Object.entries(KK).reduce(((KK, wK) => {
+        let [pK, aK] = wK;
+        return KK[pK] = iK(aK, pK), KK
       }), {})
     }
-    var xb = "\0";
+    var pw = "\0";
 
-    function Vb(hh, bh, Bh) {
-      var xh, Vh, kh, Oh, vh, Zh;
-      if (!(hh && bh && Bh && "edge" === bh.dummy && "edge" === Bh.dummy && bh.edgeObj && Bh.edgeObj && hh[bh.edgeObj.v] && hh[Bh.edgeObj.v] && hh[bh.edgeObj.w] && hh[Bh.edgeObj.w])) return 0;
-      let Rh = !0;
-      bh.edgeObj.w === Bh.edgeObj.w && (Rh = !1);
-      let nh = Rh ? null != (Vh = null == (xh = hh[bh.edgeObj.v]) ? void 0 : xh.rank) ? Vh : NaN : null != (Oh = null == (kh = hh[bh.edgeObj.w]) ? void 0 : kh.rank) ? Oh : NaN,
-        oh = Object.entries(hh).find((hh => {
-          var Bh, xh;
-          return (null == (Bh = hh[1].edgeObj) ? void 0 : Bh.v) === bh.edgeObj.v && (null == (xh = hh[1].edgeObj) ? void 0 : xh.w) === bh.edgeObj.w && hh[1].rank === nh
+    function aw(KK, wK, iK) {
+      var pK, aK, AK, XK, VK, rK;
+      if (!(KK && wK && iK && "edge" === wK.dummy && "edge" === iK.dummy && wK.edgeObj && iK.edgeObj && KK[wK.edgeObj.v] && KK[iK.edgeObj.v] && KK[wK.edgeObj.w] && KK[iK.edgeObj.w])) return 0;
+      let QK = !0;
+      wK.edgeObj.w === iK.edgeObj.w && (QK = !1);
+      let WK = QK ? null != (aK = null == (pK = KK[wK.edgeObj.v]) ? void 0 : pK.rank) ? aK : NaN : null != (XK = null == (AK = KK[wK.edgeObj.w]) ? void 0 : AK.rank) ? XK : NaN,
+        UK = Object.entries(KK).find((KK => {
+          var iK, pK;
+          return (null == (iK = KK[1].edgeObj) ? void 0 : iK.v) === wK.edgeObj.v && (null == (pK = KK[1].edgeObj) ? void 0 : pK.w) === wK.edgeObj.w && KK[1].rank === WK
         })),
-        Wh = Object.entries(hh).find((hh => {
-          var bh, xh;
-          return (null == (bh = hh[1].edgeObj) ? void 0 : bh.v) === Bh.edgeObj.v && (null == (xh = hh[1].edgeObj) ? void 0 : xh.w) === Bh.edgeObj.w && hh[1].rank === nh
+        vK = Object.entries(KK).find((KK => {
+          var wK, pK;
+          return (null == (wK = KK[1].edgeObj) ? void 0 : wK.v) === iK.edgeObj.v && (null == (pK = KK[1].edgeObj) ? void 0 : pK.w) === iK.edgeObj.w && KK[1].rank === WK
         }));
-      if (!oh || !Wh) return 0;
-      let Th = null != (vh = oh[1].order) ? vh : NaN,
-        Hh = null != (Zh = Wh[1].order) ? Zh : NaN;
-      return isNaN(Th - Hh) ? 0 : Th - Hh
+      if (!UK || !vK) return 0;
+      let sK = null != (VK = UK[1].order) ? VK : NaN,
+        jK = null != (rK = vK[1].order) ? rK : NaN;
+      return isNaN(sK - jK) ? 0 : sK - jK
     }
-    var kb = "3.1.1";
+    var Aw = "3.1.1";
 
-    function Ob(hh) {
-      hh._prev._next = hh._next, hh._next._prev = hh._prev, delete hh._next, delete hh._prev
+    function Xw(KK) {
+      KK._prev._next = KK._next, KK._next._prev = KK._prev, delete KK._next, delete KK._prev
     }
 
-    function vb(hh, bh) {
-      if ("_next" !== hh && "_prev" !== hh) return bh
+    function Vw(KK, wK) {
+      if ("_next" !== KK && "_prev" !== KK) return wK
     }
-    var Zb = class {
+    var rw = class {
         constructor() {
-          Vh(this, "_sentinel");
-          let hh = {};
-          hh._next = hh._prev = hh, this._sentinel = hh
+          aK(this, "_sentinel");
+          let KK = {};
+          KK._next = KK._prev = KK, this._sentinel = KK
         }
         dequeue() {
-          let hh = this._sentinel,
-            bh = hh._prev;
-          if (bh !== hh) return Ob(bh), bh
+          let KK = this._sentinel,
+            wK = KK._prev;
+          if (wK !== KK) return Xw(wK), wK
         }
-        enqueue(hh) {
-          let bh = this._sentinel;
-          hh._prev && hh._next && Ob(hh), hh._next = bh._next, bh._next._prev = hh, bh._next = hh, hh._prev = bh
+        enqueue(KK) {
+          let wK = this._sentinel;
+          KK._prev && KK._next && Xw(KK), KK._next = wK._next, wK._next._prev = KK, wK._next = KK, KK._prev = wK
         }
         toString() {
-          let hh = [],
-            bh = this._sentinel,
-            Bh = bh._prev;
-          for (; Bh !== bh;) hh.push(JSON.stringify(Bh, vb)), Bh = Bh._prev;
-          return "[" + hh.join(", ") + "]"
+          let KK = [],
+            wK = this._sentinel,
+            iK = wK._prev;
+          for (; iK !== wK;) KK.push(JSON.stringify(iK, Vw)), iK = iK._prev;
+          return "[" + KK.join(", ") + "]"
         }
       },
-      Rb = () => 1;
+      Qw = () => 1;
 
-    function nb(hh, bh) {
-      if (hh.nodeCount() <= 1) return [];
-      let Bh = function(hh, bh) {
-        let Bh = new ch,
-          xh = 0,
-          Vh = 0;
-        hh.nodes().forEach((hh => {
-          Bh.setNode(hh, {
-            v: hh,
+    function Ww(KK, wK) {
+      if (KK.nodeCount() <= 1) return [];
+      let iK = function(KK, wK) {
+        let iK = new ZK,
+          pK = 0,
+          aK = 0;
+        KK.nodes().forEach((KK => {
+          iK.setNode(KK, {
+            v: KK,
             in: 0,
             out: 0
           })
-        })), hh.edges().forEach((hh => {
-          let kh = Bh.edge(hh.v, hh.w) || 0,
-            Oh = bh(hh),
-            vh = kh + Oh;
-          Bh.setEdge(hh.v, hh.w, vh);
-          let Zh = Bh.node(hh.v),
-            Rh = Bh.node(hh.w);
-          Vh = Math.max(Vh, Zh.out += Oh), xh = Math.max(xh, Rh.in += Oh)
+        })), KK.edges().forEach((KK => {
+          let AK = iK.edge(KK.v, KK.w) || 0,
+            XK = wK(KK),
+            VK = AK + XK;
+          iK.setEdge(KK.v, KK.w, VK);
+          let rK = iK.node(KK.v),
+            QK = iK.node(KK.w);
+          aK = Math.max(aK, rK.out += XK), pK = Math.max(pK, QK.in += XK)
         }));
-        let kh = function(hh) {
-            let bh = [];
-            for (let Bh = 0; Bh < hh; Bh++) bh.push(Bh);
-            return bh
-          }(Vh + xh + 3).map((() => new Zb)),
-          Oh = xh + 1;
-        return Bh.nodes().forEach((hh => {
-          Wb(kh, Oh, Bh.node(hh))
+        let AK = function(KK) {
+            let wK = [];
+            for (let iK = 0; iK < KK; iK++) wK.push(iK);
+            return wK
+          }(aK + pK + 3).map((() => new rw)),
+          XK = pK + 1;
+        return iK.nodes().forEach((KK => {
+          vw(AK, XK, iK.node(KK))
         })), {
-          graph: Bh,
-          buckets: kh,
-          zeroIdx: Oh
+          graph: iK,
+          buckets: AK,
+          zeroIdx: XK
         }
-      }(hh, bh || Rb);
-      return function(hh, bh, Bh) {
-        var xh;
-        let Vh, kh = [],
-          Oh = bh[bh.length - 1],
-          vh = bh[0];
-        for (; hh.nodeCount();) {
-          for (; Vh = vh.dequeue();) ob(hh, bh, Bh, Vh);
-          for (; Vh = Oh.dequeue();) ob(hh, bh, Bh, Vh);
-          if (hh.nodeCount())
-            for (let Oh = bh.length - 2; Oh > 0; --Oh)
-              if (Vh = null == (xh = bh[Oh]) ? void 0 : xh.dequeue(), Vh) {
-                kh = kh.concat(ob(hh, bh, Bh, Vh, !0) || []);
+      }(KK, wK || Qw);
+      return function(KK, wK, iK) {
+        var pK;
+        let aK, AK = [],
+          XK = wK[wK.length - 1],
+          VK = wK[0];
+        for (; KK.nodeCount();) {
+          for (; aK = VK.dequeue();) Uw(KK, wK, iK, aK);
+          for (; aK = XK.dequeue();) Uw(KK, wK, iK, aK);
+          if (KK.nodeCount())
+            for (let XK = wK.length - 2; XK > 0; --XK)
+              if (aK = null == (pK = wK[XK]) ? void 0 : pK.dequeue(), aK) {
+                AK = AK.concat(Uw(KK, wK, iK, aK, !0) || []);
                 break
               }
         }
-        return kh
-      }(Bh.graph, Bh.buckets, Bh.zeroIdx).flatMap((bh => hh.outEdges(bh.v, bh.w) || []))
+        return AK
+      }(iK.graph, iK.buckets, iK.zeroIdx).flatMap((wK => KK.outEdges(wK.v, wK.w) || []))
     }
 
-    function ob(hh, bh, Bh, xh, Vh) {
-      let kh = [],
-        Oh = Vh ? kh : void 0;
-      return (hh.inEdges(xh.v) || []).forEach((xh => {
-        let Oh = hh.edge(xh),
-          vh = hh.node(xh.v);
-        Vh && kh.push({
-          v: xh.v,
-          w: xh.w
-        }), vh.out -= Oh, Wb(bh, Bh, vh)
-      })), (hh.outEdges(xh.v) || []).forEach((xh => {
-        let Vh = hh.edge(xh),
-          kh = xh.w,
-          Oh = hh.node(kh);
-        Oh.in -= Vh, Wb(bh, Bh, Oh)
-      })), hh.removeNode(xh.v), Oh
+    function Uw(KK, wK, iK, pK, aK) {
+      let AK = [],
+        XK = aK ? AK : void 0;
+      return (KK.inEdges(pK.v) || []).forEach((pK => {
+        let XK = KK.edge(pK),
+          VK = KK.node(pK.v);
+        aK && AK.push({
+          v: pK.v,
+          w: pK.w
+        }), VK.out -= XK, vw(wK, iK, VK)
+      })), (KK.outEdges(pK.v) || []).forEach((pK => {
+        let aK = KK.edge(pK),
+          AK = pK.w,
+          XK = KK.node(AK);
+        XK.in -= aK, vw(wK, iK, XK)
+      })), KK.removeNode(pK.v), XK
     }
 
-    function Wb(hh, bh, Bh) {
-      var xh, Vh, kh;
-      Bh.out ? Bh.in ? null == (kh = hh[Bh.out - Bh.in + bh]) || kh.enqueue(Bh) : null == (Vh = hh[hh.length - 1]) || Vh.enqueue(Bh) : null == (xh = hh[0]) || xh.enqueue(Bh)
+    function vw(KK, wK, iK) {
+      var pK, aK, AK;
+      iK.out ? iK.in ? null == (AK = KK[iK.out - iK.in + wK]) || AK.enqueue(iK) : null == (aK = KK[KK.length - 1]) || aK.enqueue(iK) : null == (pK = KK[0]) || pK.enqueue(iK)
     }
 
-    function Tb(hh, bh) {
-      var Bh;
-      ("greedy" === hh.graph().acyclicer ? nb(hh, (Bh = hh, hh => Bh.edge(hh).weight)) : function(hh, bh) {
-        let Bh = [],
-          xh = {},
-          Vh = {};
+    function sw(KK, wK) {
+      var iK;
+      ("greedy" === KK.graph().acyclicer ? Ww(KK, (iK = KK, KK => iK.edge(KK).weight)) : function(KK, wK) {
+        let iK = [],
+          pK = {},
+          aK = {};
 
-        function kh(bh) {
-          Object.hasOwn(Vh, bh) || (Vh[bh] = !0, xh[bh] = !0, hh.outEdges(bh).forEach((hh => {
-            Object.hasOwn(xh, hh.w) ? Bh.push(hh) : kh(hh.w)
-          })), delete xh[bh])
+        function AK(wK) {
+          Object.hasOwn(aK, wK) || (aK[wK] = !0, pK[wK] = !0, KK.outEdges(wK).forEach((KK => {
+            Object.hasOwn(pK, KK.w) ? iK.push(KK) : AK(KK.w)
+          })), delete pK[wK])
         }
 
-        function Oh(kh) {
-          var vh;
-          Object.hasOwn(Vh, kh) || (Vh[kh] = !0, xh[kh] = !0, null == (vh = hh.outEdges(kh)) || vh.forEach((Vh => {
-            var vh, Zh;
-            Object.hasOwn(xh, Vh.w) || (null == (vh = bh.node(kh)) ? void 0 : vh.rank) > (null == (Zh = bh.node(Vh.w)) ? void 0 : Zh.rank) && function(hh, bh, Bh) {
-              let xh = new Set;
+        function XK(AK) {
+          var VK;
+          Object.hasOwn(aK, AK) || (aK[AK] = !0, pK[AK] = !0, null == (VK = KK.outEdges(AK)) || VK.forEach((aK => {
+            var VK, rK;
+            Object.hasOwn(pK, aK.w) || (null == (VK = wK.node(AK)) ? void 0 : VK.rank) > (null == (rK = wK.node(aK.w)) ? void 0 : rK.rank) && function(KK, wK, iK) {
+              let pK = new Set;
 
-              function Vh(bh) {
-                var kh;
-                if (hh.sources().includes(bh)) return !0;
-                xh.add(bh);
-                for (let Oh of null != (kh = hh.inEdges(bh)) ? kh : [])
-                  if ((Oh.v !== Bh.v || Oh.w !== Bh.w) && !xh.has(Oh.v) && Vh(Oh.v)) return !0;
+              function aK(wK) {
+                var AK;
+                if (KK.sources().includes(wK)) return !0;
+                pK.add(wK);
+                for (let XK of null != (AK = KK.inEdges(wK)) ? AK : [])
+                  if ((XK.v !== iK.v || XK.w !== iK.w) && !pK.has(XK.v) && aK(XK.v)) return !0;
                 return !1
               }
-              return Vh(bh)
-            }(hh, Vh.w, Vh) ? Bh.push(Vh) : Oh(Vh.w)
-          })), delete xh[kh])
+              return aK(wK)
+            }(KK, aK.w, aK) ? iK.push(aK) : XK(aK.w)
+          })), delete pK[AK])
         }
-        let vh = kh;
-        return bh && "function" == typeof bh.node && (vh = Oh), hh.sources().forEach(vh), hh.nodes().forEach(vh), Bh
-      }(hh, null != bh ? bh : null)).forEach((bh => {
-        let Bh = hh.edge(bh);
-        hh.removeEdge(bh), Bh.forwardName = bh.name, Bh.reversed = !0, hh.setEdge(bh.w, bh.v, Bh, uh("rev"))
+        let VK = AK;
+        return wK && "function" == typeof wK.node && (VK = XK), KK.sources().forEach(VK), KK.nodes().forEach(VK), iK
+      }(KK, null != wK ? wK : null)).forEach((wK => {
+        let iK = KK.edge(wK);
+        KK.removeEdge(wK), iK.forwardName = wK.name, iK.reversed = !0, KK.setEdge(wK.w, wK.v, iK, BK("rev"))
       }))
     }
 
-    function Hb(hh) {
-      hh.graph().dummyChains = [], hh.edges().forEach((bh => function(hh, bh) {
-        let Bh, xh, Vh, kh = bh.v,
-          Oh = hh.node(kh).rank,
-          vh = bh.w,
-          Zh = hh.node(vh).rank,
-          Rh = bh.name,
-          nh = hh.edge(bh),
-          oh = nh.labelRank;
-        if (Zh === Oh + 1) return;
-        for (hh.removeEdge(bh), Vh = 0, ++Oh; Oh < Zh; ++Vh, ++Oh) nh.points = [], xh = {
+    function jw(KK) {
+      KK.graph().dummyChains = [], KK.edges().forEach((wK => function(KK, wK) {
+        let iK, pK, aK, AK = wK.v,
+          XK = KK.node(AK).rank,
+          VK = wK.w,
+          rK = KK.node(VK).rank,
+          QK = wK.name,
+          WK = KK.edge(wK),
+          UK = WK.labelRank;
+        if (rK === XK + 1) return;
+        for (KK.removeEdge(wK), aK = 0, ++XK; XK < rK; ++aK, ++XK) WK.points = [], pK = {
           width: 0,
           height: 0,
-          edgeLabel: nh,
-          edgeObj: bh,
-          rank: Oh
-        }, Bh = Dh(hh, "edge", xh, "_d"), Oh === oh && (xh.width = nh.width, xh.height = nh.height, xh.dummy = "edge-label", xh.labelpos = nh.labelpos), hh.setEdge(kh, Bh, {
-          weight: nh.weight
-        }, Rh), 0 === Vh && hh.graph().dummyChains.push(Bh), kh = Bh;
-        hh.setEdge(kh, vh, {
-          weight: nh.weight
-        }, Rh)
-      }(hh, bh)))
+          edgeLabel: WK,
+          edgeObj: wK,
+          rank: XK
+        }, iK = xK(KK, "edge", pK, "_d"), XK === UK && (pK.width = WK.width, pK.height = WK.height, pK.dummy = "edge-label", pK.labelpos = WK.labelpos), KK.setEdge(AK, iK, {
+          weight: WK.weight
+        }, QK), 0 === aK && KK.graph().dummyChains.push(iK), AK = iK;
+        KK.setEdge(AK, VK, {
+          weight: WK.weight
+        }, QK)
+      }(KK, wK)))
     }
 
-    function tb(hh) {
-      let bh = {};
-      hh.sources().forEach((function Bh(xh) {
-        let Vh = hh.node(xh);
-        if (Object.hasOwn(bh, xh)) return Vh.rank;
-        bh[xh] = !0;
-        let kh = hh.outEdges(xh),
-          Oh = kh ? kh.map((bh => null == bh ? Number.POSITIVE_INFINITY : Bh(bh.w) - hh.edge(bh).minlen)) : [],
-          vh = rh(Math.min, Oh);
-        return vh === Number.POSITIVE_INFINITY && (vh = 0), Vh.rank = vh
+    function tw(KK) {
+      let wK = {};
+      KK.sources().forEach((function iK(pK) {
+        let aK = KK.node(pK);
+        if (Object.hasOwn(wK, pK)) return aK.rank;
+        wK[pK] = !0;
+        let AK = KK.outEdges(pK),
+          XK = AK ? AK.map((wK => null == wK ? Number.POSITIVE_INFINITY : iK(wK.w) - KK.edge(wK).minlen)) : [],
+          VK = GK(Math.min, XK);
+        return VK === Number.POSITIVE_INFINITY && (VK = 0), aK.rank = VK
       }))
     }
 
-    function fb(hh, bh) {
-      return hh.node(bh.w).rank - hh.node(bh.v).rank - hh.edge(bh).minlen
+    function Rw(KK, wK) {
+      return KK.node(wK.w).rank - KK.node(wK.v).rank - KK.edge(wK).minlen
     }
-    var Xb = function(hh) {
-      let bh = new ch({
+    var Pw = function(KK) {
+      let wK = new ZK({
           directed: !1
         }),
-        Bh = hh.nodes();
-      if (0 === Bh.length) throw new Error("Graph must have at least one node");
-      let xh, Vh, kh = Bh[0],
-        Oh = hh.nodeCount();
-      for (bh.setNode(kh, {}); Kb(bh, hh) < Oh && (xh = mb(bh, hh), xh);) Vh = bh.hasNode(xh.v) ? fb(hh, xh) : -fb(hh, xh), wb(bh, hh, Vh);
-      return bh
+        iK = KK.nodes();
+      if (0 === iK.length) throw new Error("Graph must have at least one node");
+      let pK, aK, AK = iK[0],
+        XK = KK.nodeCount();
+      for (wK.setNode(AK, {}); uw(wK, KK) < XK && (pK = Yw(wK, KK), pK);) aK = wK.hasNode(pK.v) ? Rw(KK, pK) : -Rw(KK, pK), qw(wK, KK, aK);
+      return wK
     };
 
-    function Kb(hh, bh) {
-      return hh.nodes().forEach((function Bh(xh) {
-        let Vh = bh.nodeEdges(xh);
-        Vh && Vh.forEach((Vh => {
-          let kh = Vh.v,
-            Oh = xh === kh ? Vh.w : kh;
-          !hh.hasNode(Oh) && !fb(bh, Vh) && (hh.setNode(Oh, {}), hh.setEdge(xh, Oh, {}), Bh(Oh))
+    function uw(KK, wK) {
+      return KK.nodes().forEach((function iK(pK) {
+        let aK = wK.nodeEdges(pK);
+        aK && aK.forEach((aK => {
+          let AK = aK.v,
+            XK = pK === AK ? aK.w : AK;
+          !KK.hasNode(XK) && !Rw(wK, aK) && (KK.setNode(XK, {}), KK.setEdge(pK, XK, {}), iK(XK))
         }))
-      })), hh.nodeCount()
+      })), KK.nodeCount()
     }
 
-    function mb(hh, bh) {
-      return bh.edges().reduce(((Bh, xh) => {
-        let Vh = Number.POSITIVE_INFINITY;
-        return hh.hasNode(xh.v) !== hh.hasNode(xh.w) && (Vh = fb(bh, xh)), Vh < Bh[0] ? [Vh, xh] : Bh
+    function Yw(KK, wK) {
+      return wK.edges().reduce(((iK, pK) => {
+        let aK = Number.POSITIVE_INFINITY;
+        return KK.hasNode(pK.v) !== KK.hasNode(pK.w) && (aK = Rw(wK, pK)), aK < iK[0] ? [aK, pK] : iK
       }), [Number.POSITIVE_INFINITY, null])[1]
     }
 
-    function wb(hh, bh, Bh) {
-      hh.nodes().forEach((hh => bh.node(hh).rank += Bh))
+    function qw(KK, wK, iK) {
+      KK.nodes().forEach((KK => wK.node(KK).rank += iK))
     }
     var {
-      preorder: lb,
-      postorder: Cb
-    } = Xh, ib = Yb;
+      preorder: gw,
+      postorder: Iw
+    } = cK, Lw = Hw;
 
-    function Yb(hh) {
-      hh = function(hh) {
-        let bh = (new ch).setGraph(hh.graph());
-        return hh.nodes().forEach((Bh => bh.setNode(Bh, hh.node(Bh)))), hh.edges().forEach((Bh => {
-          let xh = bh.edge(Bh.v, Bh.w) || {
+    function Hw(KK) {
+      KK = function(KK) {
+        let wK = (new ZK).setGraph(KK.graph());
+        return KK.nodes().forEach((iK => wK.setNode(iK, KK.node(iK)))), KK.edges().forEach((iK => {
+          let pK = wK.edge(iK.v, iK.w) || {
               weight: 0,
               minlen: 1
             },
-            Vh = hh.edge(Bh);
-          bh.setEdge(Bh.v, Bh.w, {
-            weight: xh.weight + Vh.weight,
-            minlen: Math.max(xh.minlen, Vh.minlen)
+            aK = KK.edge(iK);
+          wK.setEdge(iK.v, iK.w, {
+            weight: pK.weight + aK.weight,
+            minlen: Math.max(pK.minlen, aK.minlen)
           })
-        })), bh
-      }(hh), tb(hh);
-      let bh, Bh, xh = Xb(hh);
-      for (pb(xh), Qb(xh, hh); bh = Ib(xh);) Bh = Jb(xh, hh, bh), Sb(xh, hh, bh, Bh)
+        })), wK
+      }(KK), tw(KK);
+      let wK, iK, pK = Pw(KK);
+      for (bw(pK), hw(pK, KK); wK = Dw(pK);) iK = Jw(pK, KK, wK), Mw(pK, KK, wK, iK)
     }
 
-    function Qb(hh, bh) {
-      let Bh = Cb(hh, hh.nodes());
-      Bh = Bh.slice(0, Bh.length - 1), Bh.forEach((Bh => function(hh, bh, Bh) {
-        let xh = hh.node(Bh).parent,
-          Vh = hh.edge(Bh, xh);
-        Vh.cutvalue = Lb(hh, bh, Bh)
-      }(hh, bh, Bh)))
+    function hw(KK, wK) {
+      let iK = Iw(KK, KK.nodes());
+      iK = iK.slice(0, iK.length - 1), iK.forEach((iK => function(KK, wK, iK) {
+        let pK = KK.node(iK).parent,
+          aK = KK.edge(iK, pK);
+        aK.cutvalue = Nw(KK, wK, iK)
+      }(KK, wK, iK)))
     }
 
-    function Lb(hh, bh, Bh) {
-      let xh = hh.node(Bh).parent,
-        Vh = !0,
-        kh = bh.edge(Bh, xh),
-        Oh = 0;
-      kh || (Vh = !1, kh = bh.edge(xh, Bh)), Oh = kh.weight;
-      let vh = bh.nodeEdges(Bh);
-      return vh && vh.forEach((kh => {
-        let vh = kh.v === Bh,
-          Zh = vh ? kh.w : kh.v;
-        if (Zh !== xh) {
-          let xh = vh === Vh,
-            Rh = bh.edge(kh).weight;
-          if (Oh += xh ? Rh : -Rh, function(hh, bh, Bh) {
-              return hh.hasEdge(bh, Bh)
-            }(hh, Bh, Zh)) {
-            let bh = hh.edge(Bh, Zh).cutvalue;
-            Oh += xh ? -bh : bh
+    function Nw(KK, wK, iK) {
+      let pK = KK.node(iK).parent,
+        aK = !0,
+        AK = wK.edge(iK, pK),
+        XK = 0;
+      AK || (aK = !1, AK = wK.edge(pK, iK)), XK = AK.weight;
+      let VK = wK.nodeEdges(iK);
+      return VK && VK.forEach((AK => {
+        let VK = AK.v === iK,
+          rK = VK ? AK.w : AK.v;
+        if (rK !== pK) {
+          let pK = VK === aK,
+            QK = wK.edge(AK).weight;
+          if (XK += pK ? QK : -QK, function(KK, wK, iK) {
+              return KK.hasEdge(wK, iK)
+            }(KK, iK, rK)) {
+            let wK = KK.edge(iK, rK).cutvalue;
+            XK += pK ? -wK : wK
           }
         }
-      })), Oh
+      })), XK
     }
 
-    function pb(hh, bh) {
-      arguments.length < 2 && (bh = hh.nodes()[0]), db(hh, {}, 1, bh)
+    function bw(KK, wK) {
+      arguments.length < 2 && (wK = KK.nodes()[0]), Cw(KK, {}, 1, wK)
     }
 
-    function db(hh, bh, Bh, xh, Vh) {
-      let kh = Bh,
-        Oh = hh.node(xh);
-      bh[xh] = !0;
-      let vh = hh.neighbors(xh);
-      return vh && vh.forEach((Vh => {
-        Object.hasOwn(bh, Vh) || (Bh = db(hh, bh, Bh, Vh, xh))
-      })), Oh.low = kh, Oh.lim = Bh++, Vh ? Oh.parent = Vh : delete Oh.parent, Bh
+    function Cw(KK, wK, iK, pK, aK) {
+      let AK = iK,
+        XK = KK.node(pK);
+      wK[pK] = !0;
+      let VK = KK.neighbors(pK);
+      return VK && VK.forEach((aK => {
+        Object.hasOwn(wK, aK) || (iK = Cw(KK, wK, iK, aK, pK))
+      })), XK.low = AK, XK.lim = iK++, aK ? XK.parent = aK : delete XK.parent, iK
     }
 
-    function Ib(hh) {
-      return hh.edges().find((bh => hh.edge(bh).cutvalue < 0))
+    function Dw(KK) {
+      return KK.edges().find((wK => KK.edge(wK).cutvalue < 0))
     }
 
-    function Jb(hh, bh, Bh) {
-      let xh = Bh.v,
-        Vh = Bh.w;
-      bh.hasEdge(xh, Vh) || (xh = Bh.w, Vh = Bh.v);
-      let kh = hh.node(xh),
-        Oh = hh.node(Vh),
-        vh = kh,
-        Zh = !1;
-      return kh.lim > Oh.lim && (vh = Oh, Zh = !0), bh.edges().filter((bh => Zh === ab(hh, hh.node(bh.v), vh) && Zh !== ab(hh, hh.node(bh.w), vh))).reduce(((hh, Bh) => fb(bh, Bh) < fb(bh, hh) ? Bh : hh))
+    function Jw(KK, wK, iK) {
+      let pK = iK.v,
+        aK = iK.w;
+      wK.hasEdge(pK, aK) || (pK = iK.w, aK = iK.v);
+      let AK = KK.node(pK),
+        XK = KK.node(aK),
+        VK = AK,
+        rK = !1;
+      return AK.lim > XK.lim && (VK = XK, rK = !0), wK.edges().filter((wK => rK === Ow(KK, KK.node(wK.v), VK) && rK !== Ow(KK, KK.node(wK.w), VK))).reduce(((KK, iK) => Rw(wK, iK) < Rw(wK, KK) ? iK : KK))
     }
 
-    function Sb(hh, bh, Bh, xh) {
-      let Vh = Bh.v,
-        kh = Bh.w;
-      hh.removeEdge(Vh, kh), hh.setEdge(xh.v, xh.w, {}), pb(hh), Qb(hh, bh),
-        function(hh, bh) {
-          let Bh = hh.nodes().find((bh => !hh.node(bh).parent));
-          if (!Bh) return;
-          let xh = lb(hh, [Bh]);
-          xh = xh.slice(1), xh.forEach((Bh => {
-            let xh = hh.node(Bh).parent,
-              Vh = bh.edge(Bh, xh),
-              kh = !1;
-            Vh || (Vh = bh.edge(xh, Bh), kh = !0), bh.node(Bh).rank = bh.node(xh).rank + (kh ? Vh.minlen : -Vh.minlen)
+    function Mw(KK, wK, iK, pK) {
+      let aK = iK.v,
+        AK = iK.w;
+      KK.removeEdge(aK, AK), KK.setEdge(pK.v, pK.w, {}), bw(KK), hw(KK, wK),
+        function(KK, wK) {
+          let iK = KK.nodes().find((wK => !KK.node(wK).parent));
+          if (!iK) return;
+          let pK = gw(KK, [iK]);
+          pK = pK.slice(1), pK.forEach((iK => {
+            let pK = KK.node(iK).parent,
+              aK = wK.edge(iK, pK),
+              AK = !1;
+            aK || (aK = wK.edge(pK, iK), AK = !0), wK.node(iK).rank = wK.node(pK).rank + (AK ? aK.minlen : -aK.minlen)
           }))
-        }(hh, bh)
+        }(KK, wK)
     }
 
-    function ab(hh, bh, Bh) {
-      return Bh.low <= bh.lim && bh.lim <= Bh.lim
+    function Ow(KK, wK, iK) {
+      return iK.low <= wK.lim && wK.lim <= iK.lim
     }
-    Yb.initLowLimValues = pb, Yb.initCutValues = Qb, Yb.calcCutValue = Lb, Yb.leaveEdge = Ib, Yb.enterEdge = Jb, Yb.exchangeEdges = Sb;
-    var Nb = function(hh) {
-      let bh = hh.graph().ranker;
-      if ("function" == typeof bh) return bh(hh);
-      switch (bh) {
+    Hw.initLowLimValues = bw, Hw.initCutValues = hw, Hw.calcCutValue = Nw, Hw.leaveEdge = Dw, Hw.enterEdge = Jw, Hw.exchangeEdges = Mw;
+    var dw = function(KK) {
+      let wK = KK.graph().ranker;
+      if ("function" == typeof wK) return wK(KK);
+      switch (wK) {
         case "network-simplex":
         default:
-          Fb(hh);
+          ew(KK);
           break;
         case "tight-tree":
-          ! function(hh) {
-            tb(hh), Xb(hh)
-          }(hh);
+          ! function(KK) {
+            tw(KK), Pw(KK)
+          }(KK);
           break;
         case "longest-path":
-          gb(hh);
+          fw(KK);
         case "none":
       }
     };
-    var gb = tb;
+    var fw = tw;
 
-    function Fb(hh) {
-      ib(hh)
+    function ew(KK) {
+      Lw(KK)
     }
-    var sb = function(hh) {
-      let bh = function(hh) {
-          let bh = {},
-            Bh = 0;
+    var ow = function(KK) {
+      let wK = function(KK) {
+          let wK = {},
+            iK = 0;
 
-          function xh(Vh) {
-            let kh = Bh;
-            hh.children(Vh).forEach(xh), bh[Vh] = {
-              low: kh,
-              lim: Bh++
+          function pK(aK) {
+            let AK = iK;
+            KK.children(aK).forEach(pK), wK[aK] = {
+              low: AK,
+              lim: iK++
             }
           }
-          return hh.children(xb).forEach(xh), bh
-        }(hh),
-        Bh = hh.graph();
-      if (!Array.isArray(Bh.dummyChains)) return;
-      Bh.dummyChains.forEach((Bh => {
-        let xh = hh.node(Bh),
-          Vh = xh.edgeObj,
-          kh = function(hh, bh, Bh, xh) {
-            let Vh, kh = [],
-              Oh = [],
-              vh = Math.min(bh[Bh].low, bh[xh].low),
-              Zh = Math.max(bh[Bh].lim, bh[xh].lim);
-            Vh = Bh;
+          return KK.children(pw).forEach(pK), wK
+        }(KK),
+        iK = KK.graph();
+      if (!Array.isArray(iK.dummyChains)) return;
+      iK.dummyChains.forEach((iK => {
+        let pK = KK.node(iK),
+          aK = pK.edgeObj,
+          AK = function(KK, wK, iK, pK) {
+            let aK, AK = [],
+              XK = [],
+              VK = Math.min(wK[iK].low, wK[pK].low),
+              rK = Math.max(wK[iK].lim, wK[pK].lim);
+            aK = iK;
             do {
-              Vh = hh.parent(Vh), kh.push(Vh)
-            } while (Vh && (bh[Vh].low > vh || Zh > bh[Vh].lim));
-            let Rh = Vh,
-              nh = xh;
+              aK = KK.parent(aK), AK.push(aK)
+            } while (aK && (wK[aK].low > VK || rK > wK[aK].lim));
+            let QK = aK,
+              WK = pK;
             for (;
-              (nh = hh.parent(nh)) !== Rh;) Oh.push(nh);
+              (WK = KK.parent(WK)) !== QK;) XK.push(WK);
             return {
-              path: kh.concat(Oh.reverse()),
-              lca: Rh
+              path: AK.concat(XK.reverse()),
+              lca: QK
             }
-          }(hh, bh, Vh.v, Vh.w),
-          Oh = kh.path,
-          vh = kh.lca,
-          Zh = 0,
-          Rh = Oh[Zh],
-          nh = !0;
-        for (; Bh !== Vh.w;) {
-          if (xh = hh.node(Bh), nh) {
+          }(KK, wK, aK.v, aK.w),
+          XK = AK.path,
+          VK = AK.lca,
+          rK = 0,
+          QK = XK[rK],
+          WK = !0;
+        for (; iK !== aK.w;) {
+          if (pK = KK.node(iK), WK) {
             for (;
-              (Rh = Oh[Zh]) !== vh && hh.node(Rh).maxRank < xh.rank;) Zh++;
-            Rh === vh && (nh = !1)
+              (QK = XK[rK]) !== VK && KK.node(QK).maxRank < pK.rank;) rK++;
+            QK === VK && (WK = !1)
           }
-          if (!nh) {
-            for (; Zh < Oh.length - 1 && hh.node(Oh[Zh + 1]).minRank <= xh.rank;) Zh++;
-            Rh = Oh[Zh]
+          if (!WK) {
+            for (; rK < XK.length - 1 && KK.node(XK[rK + 1]).minRank <= pK.rank;) rK++;
+            QK = XK[rK]
           }
-          void 0 !== Rh && hh.setParent(Bh, Rh), Bh = hh.successors(Bh)[0]
+          void 0 !== QK && KK.setParent(iK, QK), iK = KK.successors(iK)[0]
         }
       }))
     };
 
-    function qb(hh) {
-      let bh = Dh(hh, "root", {}, "_root"),
-        Bh = function(hh) {
-          let bh = {};
+    function Fw(KK) {
+      let wK = xK(KK, "root", {}, "_root"),
+        iK = function(KK) {
+          let wK = {};
 
-          function Bh(xh, Vh) {
-            let kh = hh.children(xh);
-            kh && kh.length && kh.forEach((hh => Bh(hh, Vh + 1))), bh[xh] = Vh
+          function iK(pK, aK) {
+            let AK = KK.children(pK);
+            AK && AK.length && AK.forEach((KK => iK(KK, aK + 1))), wK[pK] = aK
           }
-          return hh.children(xb).forEach((hh => Bh(hh, 1))), bh
-        }(hh),
-        xh = Object.values(Bh),
-        Vh = rh(Math.max, xh) - 1,
-        kh = 2 * Vh + 1;
-      hh.graph().nestingRoot = bh, hh.edges().forEach((bh => hh.edge(bh).minlen *= kh));
-      let Oh = function(hh) {
-        return hh.edges().reduce(((bh, Bh) => bh + hh.edge(Bh).weight), 0)
-      }(hh) + 1;
-      hh.children(xb).forEach((xh => {
-        zb(hh, bh, kh, Oh, Vh, Bh, xh)
-      })), hh.graph().nodeRankFactor = kh
+          return KK.children(pw).forEach((KK => iK(KK, 1))), wK
+        }(KK),
+        pK = Object.values(iK),
+        aK = GK(Math.max, pK) - 1,
+        AK = 2 * aK + 1;
+      KK.graph().nestingRoot = wK, KK.edges().forEach((wK => KK.edge(wK).minlen *= AK));
+      let XK = function(KK) {
+        return KK.edges().reduce(((wK, iK) => wK + KK.edge(iK).weight), 0)
+      }(KK) + 1;
+      KK.children(pw).forEach((pK => {
+        Zw(KK, wK, AK, XK, aK, iK, pK)
+      })), KK.graph().nodeRankFactor = AK
     }
 
-    function zb(hh, bh, Bh, xh, Vh, kh, Oh) {
-      var vh;
-      let Zh = hh.children(Oh);
-      if (!Zh.length) return void(Oh !== bh && hh.setEdge(bh, Oh, {
+    function Zw(KK, wK, iK, pK, aK, AK, XK) {
+      var VK;
+      let rK = KK.children(XK);
+      if (!rK.length) return void(XK !== wK && KK.setEdge(wK, XK, {
         weight: 0,
-        minlen: Bh
+        minlen: iK
       }));
-      let Rh = yh(hh, "_bt"),
-        nh = yh(hh, "_bb"),
-        oh = hh.node(Oh);
-      hh.setParent(Rh, Oh), oh.borderTop = Rh, hh.setParent(nh, Oh), oh.borderBottom = nh, Zh.forEach((vh => {
-        var Zh;
-        zb(hh, bh, Bh, xh, Vh, kh, vh);
-        let oh = hh.node(vh),
-          Wh = oh.borderTop ? oh.borderTop : vh,
-          Th = oh.borderBottom ? oh.borderBottom : vh,
-          Hh = oh.borderTop ? xh : 2 * xh,
-          th = Wh !== Th ? 1 : Vh - (null != (Zh = kh[Oh]) ? Zh : 0) + 1;
-        hh.setEdge(Rh, Wh, {
-          weight: Hh,
-          minlen: th,
+      let QK = mK(KK, "_bt"),
+        WK = mK(KK, "_bb"),
+        UK = KK.node(XK);
+      KK.setParent(QK, XK), UK.borderTop = QK, KK.setParent(WK, XK), UK.borderBottom = WK, rK.forEach((VK => {
+        var rK;
+        Zw(KK, wK, iK, pK, aK, AK, VK);
+        let UK = KK.node(VK),
+          vK = UK.borderTop ? UK.borderTop : VK,
+          sK = UK.borderBottom ? UK.borderBottom : VK,
+          jK = UK.borderTop ? pK : 2 * pK,
+          tK = vK !== sK ? 1 : aK - (null != (rK = AK[XK]) ? rK : 0) + 1;
+        KK.setEdge(QK, vK, {
+          weight: jK,
+          minlen: tK,
           nestingEdge: !0
-        }), hh.setEdge(Th, nh, {
-          weight: Hh,
-          minlen: th,
+        }), KK.setEdge(sK, WK, {
+          weight: jK,
+          minlen: tK,
           nestingEdge: !0
         })
-      })), hh.parent(Oh) || hh.setEdge(bh, Rh, {
+      })), KK.parent(XK) || KK.setEdge(wK, QK, {
         weight: 0,
-        minlen: Vh + (null != (vh = kh[Oh]) ? vh : 0)
+        minlen: aK + (null != (VK = AK[XK]) ? VK : 0)
       })
     }
-    var cb = function(hh) {
-      hh.children(xb).forEach((function bh(Bh) {
-        let xh = hh.children(Bh),
-          Vh = hh.node(Bh);
-        if (xh.length && xh.forEach(bh), Vh && Object.hasOwn(Vh, "minRank")) {
-          Vh.borderLeft = [], Vh.borderRight = [];
-          for (let bh = Vh.minRank, xh = Vh.maxRank + 1; bh < xh; ++bh) Db(hh, "borderLeft", "_bl", Bh, Vh, bh), Db(hh, "borderRight", "_br", Bh, Vh, bh)
+    var xw = function(KK) {
+      KK.children(pw).forEach((function wK(iK) {
+        let pK = KK.children(iK),
+          aK = KK.node(iK);
+        if (pK.length && pK.forEach(wK), aK && Object.hasOwn(aK, "minRank")) {
+          aK.borderLeft = [], aK.borderRight = [];
+          for (let wK = aK.minRank, pK = aK.maxRank + 1; wK < pK; ++wK) yw(KK, "borderLeft", "_bl", iK, aK, wK), yw(KK, "borderRight", "_br", iK, aK, wK)
         }
       }))
     };
 
-    function Db(hh, bh, Bh, xh, Vh, kh) {
-      let Oh = {
+    function yw(KK, wK, iK, pK, aK, AK) {
+      let XK = {
           width: 0,
           height: 0,
-          rank: kh,
-          borderType: bh
+          rank: AK,
+          borderType: wK
         },
-        vh = Vh[bh][kh - 1],
-        Zh = Dh(hh, "border", Oh, Bh);
-      Vh[bh][kh] = Zh, hh.setParent(Zh, xh), vh && hh.setEdge(vh, Zh, {
+        VK = aK[wK][AK - 1],
+        rK = xK(KK, "border", XK, iK);
+      aK[wK][AK] = rK, KK.setParent(rK, pK), VK && KK.setEdge(VK, rK, {
         weight: 1
       })
     }
 
-    function jb(hh) {
-      var bh;
-      let Bh = null == (bh = hh.graph().rankdir) ? void 0 : bh.toLowerCase();
-      ("bt" === Bh || "rl" === Bh) && function(hh) {
-        hh.nodes().forEach((bh => yb(hh.node(bh)))), hh.edges().forEach((bh => {
-          var Bh;
-          let xh = hh.edge(bh);
-          null == (Bh = xh.points) || Bh.forEach(yb), Object.hasOwn(xh, "y") && yb(xh)
+    function zw(KK) {
+      var wK;
+      let iK = null == (wK = KK.graph().rankdir) ? void 0 : wK.toLowerCase();
+      ("bt" === iK || "rl" === iK) && function(KK) {
+        KK.nodes().forEach((wK => Tw(KK.node(wK)))), KK.edges().forEach((wK => {
+          var iK;
+          let pK = KK.edge(wK);
+          null == (iK = pK.points) || iK.forEach(Tw), Object.hasOwn(pK, "y") && Tw(pK)
         }))
-      }(hh), ("lr" === Bh || "rl" === Bh) && (function(hh) {
-        hh.nodes().forEach((bh => Pb(hh.node(bh)))), hh.edges().forEach((bh => {
-          var Bh;
-          let xh = hh.edge(bh);
-          null == (Bh = xh.points) || Bh.forEach(Pb), Object.hasOwn(xh, "x") && Pb(xh)
+      }(KK), ("lr" === iK || "rl" === iK) && (function(KK) {
+        KK.nodes().forEach((wK => Gw(KK.node(wK)))), KK.edges().forEach((wK => {
+          var iK;
+          let pK = KK.edge(wK);
+          null == (iK = pK.points) || iK.forEach(Gw), Object.hasOwn(pK, "x") && Gw(pK)
         }))
-      }(hh), eb(hh))
+      }(KK), Sw(KK))
     }
 
-    function eb(hh) {
-      hh.nodes().forEach((bh => Gb(hh.node(bh)))), hh.edges().forEach((bh => Gb(hh.edge(bh))))
+    function Sw(KK) {
+      KK.nodes().forEach((wK => mw(KK.node(wK)))), KK.edges().forEach((wK => mw(KK.edge(wK))))
     }
 
-    function Gb(hh) {
-      let bh = hh.width;
-      hh.width = hh.height, hh.height = bh
+    function mw(KK) {
+      let wK = KK.width;
+      KK.width = KK.height, KK.height = wK
     }
 
-    function yb(hh) {
-      hh.y = -hh.y
+    function Tw(KK) {
+      KK.y = -KK.y
     }
 
-    function Pb(hh) {
-      let bh = hh.x;
-      hh.x = hh.y, hh.y = bh
+    function Gw(KK) {
+      let wK = KK.x;
+      KK.x = KK.y, KK.y = wK
     }
 
-    function rb(hh) {
-      let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
-        Bh = {},
-        xh = hh.nodes().filter((bh => !hh.children(bh).length)),
-        Vh = xh.map((bh => hh.node(bh).rank)),
-        kh = hb(rh(Math.max, Vh) + 1).map((() => []));
-      return xh.sort(((bh, Bh) => hh.node(bh).rank - hh.node(Bh).rank)).forEach((function xh(Vh) {
-        if (Bh[Vh]) return;
-        Bh[Vh] = !0;
-        let Oh = hh.node(Vh);
-        kh[Oh.rank].push(Vh);
-        let vh = hh.successors(Vh);
-        vh && [...vh].sort(((Bh, xh) => function(Bh, xh) {
-          let Vh = hh.node(Bh),
-            kh = hh.node(xh);
-          return Vb(bh, Vh, kh)
-        }(Bh, xh))).forEach(xh)
-      })), kh
+    function Ew(KK) {
+      let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null,
+        iK = {},
+        pK = KK.nodes().filter((wK => !KK.children(wK).length)),
+        aK = pK.map((wK => KK.node(wK).rank)),
+        AK = Kw(GK(Math.max, aK) + 1).map((() => []));
+      return pK.sort(((wK, iK) => KK.node(wK).rank - KK.node(iK).rank)).forEach((function pK(aK) {
+        if (iK[aK]) return;
+        iK[aK] = !0;
+        let XK = KK.node(aK);
+        AK[XK.rank].push(aK);
+        let VK = KK.successors(aK);
+        VK && [...VK].sort(((iK, pK) => function(iK, pK) {
+          let aK = KK.node(iK),
+            AK = KK.node(pK);
+          return aw(wK, aK, AK)
+        }(iK, pK))).forEach(pK)
+      })), AK
     }
 
-    function Ub(hh, bh) {
-      let Bh = 0;
-      for (let xh = 1; xh < bh.length; ++xh) Bh += Ab(hh, bh[xh - 1], bh[xh]);
-      return Bh
+    function kw(KK, wK) {
+      let iK = 0;
+      for (let pK = 1; pK < wK.length; ++pK) iK += lw(KK, wK[pK - 1], wK[pK]);
+      return iK
     }
 
-    function Ab(hh, bh, Bh) {
-      let xh = function(hh, bh) {
-          return hh.reduce(((hh, Bh, xh) => (hh[Bh] = bh[xh], hh)), {})
-        }(Bh, Bh.map(((hh, bh) => bh))),
-        Vh = bh.flatMap((bh => {
-          let Bh = hh.outEdges(bh);
-          return Bh ? Bh.map((bh => ({
-            pos: xh[bh.w],
-            weight: hh.edge(bh).weight
-          }))).sort(((hh, bh) => hh.pos - bh.pos)) : []
+    function lw(KK, wK, iK) {
+      let pK = function(KK, wK) {
+          return KK.reduce(((KK, iK, pK) => (KK[iK] = wK[pK], KK)), {})
+        }(iK, iK.map(((KK, wK) => wK))),
+        aK = wK.flatMap((wK => {
+          let iK = KK.outEdges(wK);
+          return iK ? iK.map((wK => ({
+            pos: pK[wK.w],
+            weight: KK.edge(wK).weight
+          }))).sort(((KK, wK) => KK.pos - wK.pos)) : []
         })),
-        kh = 1;
-      for (; kh < Bh.length;) kh <<= 1;
-      let Oh = 2 * kh - 1;
-      kh -= 1;
-      let vh = new Array(Oh).fill(0),
-        Zh = 0;
-      return Vh.forEach((hh => {
-        let bh = hh.pos + kh;
-        vh[bh] += hh.weight;
-        let Bh = 0;
-        for (; bh > 0;) bh % 2 && (Bh += vh[bh + 1]), bh = bh - 1 >> 1, vh[bh] += hh.weight;
-        Zh += hh.weight * Bh
-      })), Zh
+        AK = 1;
+      for (; AK < iK.length;) AK <<= 1;
+      let XK = 2 * AK - 1;
+      AK -= 1;
+      let VK = new Array(XK).fill(0),
+        rK = 0;
+      return aK.forEach((KK => {
+        let wK = KK.pos + AK;
+        VK[wK] += KK.weight;
+        let iK = 0;
+        for (; wK > 0;) wK % 2 && (iK += VK[wK + 1]), wK = wK - 1 >> 1, VK[wK] += KK.weight;
+        rK += KK.weight * iK
+      })), rK
     }
 
-    function Mb(hh, bh) {
-      let Bh = {};
-      return hh.forEach(((hh, bh) => {
-          let xh = {
+    function nw(KK, wK) {
+      let iK = {};
+      return KK.forEach(((KK, wK) => {
+          let pK = {
             indegree: 0,
             in: [],
             out: [],
-            vs: [hh.v],
-            i: bh
+            vs: [KK.v],
+            i: wK
           };
-          void 0 !== hh.barycenter && (xh.barycenter = hh.barycenter, xh.weight = hh.weight), Bh[hh.v] = xh
-        })), bh.edges().forEach((hh => {
-          let bh = Bh[hh.v],
-            xh = Bh[hh.w];
-          void 0 !== bh && void 0 !== xh && (xh.indegree++, bh.out.push(xh))
+          void 0 !== KK.barycenter && (pK.barycenter = KK.barycenter, pK.weight = KK.weight), iK[KK.v] = pK
+        })), wK.edges().forEach((KK => {
+          let wK = iK[KK.v],
+            pK = iK[KK.w];
+          void 0 !== wK && void 0 !== pK && (pK.indegree++, wK.out.push(pK))
         })),
-        function(hh) {
-          let bh = [];
+        function(KK) {
+          let wK = [];
 
-          function Bh(hh) {
-            return bh => {
-              bh.merged || (void 0 === bh.barycenter || void 0 === hh.barycenter || bh.barycenter >= hh.barycenter) && function(hh, bh) {
-                let Bh = 0,
-                  xh = 0;
-                hh.weight && (Bh += hh.barycenter * hh.weight, xh += hh.weight), bh.weight && (Bh += bh.barycenter * bh.weight, xh += bh.weight), hh.vs = bh.vs.concat(hh.vs), hh.barycenter = Bh / xh, hh.weight = xh, hh.i = Math.min(bh.i, hh.i), bh.merged = !0
-              }(hh, bh)
+          function iK(KK) {
+            return wK => {
+              wK.merged || (void 0 === wK.barycenter || void 0 === KK.barycenter || wK.barycenter >= KK.barycenter) && function(KK, wK) {
+                let iK = 0,
+                  pK = 0;
+                KK.weight && (iK += KK.barycenter * KK.weight, pK += KK.weight), wK.weight && (iK += wK.barycenter * wK.weight, pK += wK.weight), KK.vs = wK.vs.concat(KK.vs), KK.barycenter = iK / pK, KK.weight = pK, KK.i = Math.min(wK.i, KK.i), wK.merged = !0
+              }(KK, wK)
             }
           }
 
-          function xh(bh) {
-            return Bh => {
-              Bh.in.push(bh), 0 === --Bh.indegree && hh.push(Bh)
+          function pK(wK) {
+            return iK => {
+              iK.in.push(wK), 0 === --iK.indegree && KK.push(iK)
             }
           }
-          for (; hh.length;) {
-            let Vh = hh.pop();
-            bh.push(Vh), Vh.in.reverse().forEach(Bh(Vh)), Vh.out.forEach(xh(Vh))
+          for (; KK.length;) {
+            let aK = KK.pop();
+            wK.push(aK), aK.in.reverse().forEach(iK(aK)), aK.out.forEach(pK(aK))
           }
-          return bh.filter((hh => !hh.merged)).map((hh => bb(hh, ["vs", "i", "barycenter", "weight"])))
-        }(Object.values(Bh).filter((hh => !hh.indegree)))
+          return wK.filter((KK => !KK.merged)).map((KK => ww(KK, ["vs", "i", "barycenter", "weight"])))
+        }(Object.values(iK).filter((KK => !KK.indegree)))
     }
 
-    function Eb(hh, bh, Bh, xh, Vh) {
-      let kh = {},
-        Oh = null,
-        vh = null,
-        Zh = Vh;
-      "boolean" == typeof bh ? (Zh = bh, kh = {}) : bh && (kh = bh, Oh = null != Bh ? Bh : null, vh = null != xh ? xh : null);
-      let Rh = function(hh, bh) {
-          let Bh = {
+    function Bw(KK, wK, iK, pK, aK) {
+      let AK = {},
+        XK = null,
+        VK = null,
+        rK = aK;
+      "boolean" == typeof wK ? (rK = wK, AK = {}) : wK && (AK = wK, XK = null != iK ? iK : null, VK = null != pK ? pK : null);
+      let QK = function(KK, wK) {
+          let iK = {
             lhs: [],
             rhs: []
           };
-          return hh.forEach((hh => {
-            bh(hh) ? Bh.lhs.push(hh) : Bh.rhs.push(hh)
-          })), Bh
-        }(hh, (hh => Object.hasOwn(hh, "barycenter"))),
-        nh = Rh.lhs,
-        oh = Rh.rhs.sort(((hh, bh) => bh.i - hh.i)),
-        Wh = [],
-        Th = 0,
-        Hh = 0,
-        th = 0;
-      nh.sort(function(hh, bh, Bh) {
-        return (xh, Vh) => {
-          if (xh.barycenter < Vh.barycenter) return -1;
-          if (xh.barycenter > Vh.barycenter) return 1;
-          if (hh && ("string" == typeof xh.vs[0] || "string" == typeof Vh.vs[0])) {
-            let Bh = hh.node(xh.vs[0]),
-              kh = hh.node(Vh.vs[0]),
-              Oh = Vb(bh, Bh, kh);
-            if (0 !== Oh) return Oh
+          return KK.forEach((KK => {
+            wK(KK) ? iK.lhs.push(KK) : iK.rhs.push(KK)
+          })), iK
+        }(KK, (KK => Object.hasOwn(KK, "barycenter"))),
+        WK = QK.lhs,
+        UK = QK.rhs.sort(((KK, wK) => wK.i - KK.i)),
+        vK = [],
+        sK = 0,
+        jK = 0,
+        tK = 0;
+      WK.sort(function(KK, wK, iK) {
+        return (pK, aK) => {
+          if (pK.barycenter < aK.barycenter) return -1;
+          if (pK.barycenter > aK.barycenter) return 1;
+          if (KK && ("string" == typeof pK.vs[0] || "string" == typeof aK.vs[0])) {
+            let iK = KK.node(pK.vs[0]),
+              AK = KK.node(aK.vs[0]),
+              XK = aw(wK, iK, AK);
+            if (0 !== XK) return XK
           }
-          return Bh ? Vh.i - xh.i : xh.i - Vh.i
+          return iK ? aK.i - pK.i : pK.i - aK.i
         }
-      }(vh, Oh, !!Zh));
-      for (let [Xh, Kh] of Object.entries(kh)) {
-        let hh = nh.findIndex((hh => hh.vs[0] === Xh));
-        nh.splice(hh + 1, 0, Kh)
+      }(VK, XK, !!rK));
+      for (let [cK, PK] of Object.entries(AK)) {
+        let KK = WK.findIndex((KK => KK.vs[0] === cK));
+        WK.splice(KK + 1, 0, PK)
       }
-      th = ub(Wh, oh, th), nh.forEach((hh => {
-        th += hh.vs.length, Wh.push(hh.vs), Th += hh.barycenter * hh.weight, Hh += hh.weight, th = ub(Wh, oh, th)
+      tK = Ki(vK, UK, tK), WK.forEach((KK => {
+        tK += KK.vs.length, vK.push(KK.vs), sK += KK.barycenter * KK.weight, jK += KK.weight, tK = Ki(vK, UK, tK)
       }));
-      let fh = {
-        vs: Wh.flat(1)
+      let RK = {
+        vs: vK.flat(1)
       };
-      return Hh && (fh.barycenter = Th / Hh, fh.weight = Hh), fh
+      return jK && (RK.barycenter = sK / jK, RK.weight = jK), RK
     }
 
-    function ub(hh, bh, Bh) {
-      let xh;
-      for (; bh.length && (xh = bh[bh.length - 1]).i <= Bh;) bh.pop(), hh.push(xh.vs), Bh++;
-      return Bh
+    function Ki(KK, wK, iK) {
+      let pK;
+      for (; wK.length && (pK = wK[wK.length - 1]).i <= iK;) wK.pop(), KK.push(pK.vs), iK++;
+      return iK
     }
 
-    function hB(hh, bh, Bh, xh, Vh) {
-      var kh, Oh, vh, Zh, Rh, nh, oh, Wh, Th, Hh, th;
-      let fh = null,
-        Xh = Vh;
-      "boolean" == typeof xh ? (Xh = xh, fh = null) : void 0 !== xh && (fh = xh);
-      let Kh = hh.children(bh),
-        mh = hh.node(bh),
-        wh = mh ? mh.borderLeft : void 0,
-        lh = mh ? mh.borderRight : void 0,
-        Ch = {};
-      wh && (Kh = Kh.filter((hh => hh !== wh && hh !== lh)));
-      let ih = function(hh) {
-        return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : []).map((bh => {
-          let Bh = hh.inEdges(bh);
-          if (!Bh || !Bh.length) return {
-            v: bh
+    function wi(KK, wK, iK, pK, aK) {
+      var AK, XK, VK, rK, QK, WK, UK, vK, sK, jK, tK;
+      let RK = null,
+        cK = aK;
+      "boolean" == typeof pK ? (cK = pK, RK = null) : void 0 !== pK && (RK = pK);
+      let PK = KK.children(wK),
+        uK = KK.node(wK),
+        YK = uK ? uK.borderLeft : void 0,
+        qK = uK ? uK.borderRight : void 0,
+        gK = {};
+      YK && (PK = PK.filter((KK => KK !== YK && KK !== qK)));
+      let IK = function(KK) {
+        return (arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : []).map((wK => {
+          let iK = KK.inEdges(wK);
+          if (!iK || !iK.length) return {
+            v: wK
           };
           {
-            let xh = Bh.reduce(((bh, Bh) => {
-              let xh = hh.edge(Bh),
-                Vh = hh.node(Bh.v);
+            let pK = iK.reduce(((wK, iK) => {
+              let pK = KK.edge(iK),
+                aK = KK.node(iK.v);
               return {
-                sum: bh.sum + xh.weight * Vh.order,
-                weight: bh.weight + xh.weight
+                sum: wK.sum + pK.weight * aK.order,
+                weight: wK.weight + pK.weight
               }
             }), {
               sum: 0,
               weight: 0
             });
             return {
-              v: bh,
-              barycenter: xh.sum / xh.weight,
-              weight: xh.weight
+              v: wK,
+              barycenter: pK.sum / pK.weight,
+              weight: pK.weight
             }
           }
         }))
-      }(hh, Kh);
-      ih.forEach((bh => {
-        if (hh.children(bh.v).length) {
+      }(KK, PK);
+      IK.forEach((wK => {
+        if (KK.children(wK.v).length) {
           let {
-            result: xh
-          } = hB(hh, bh.v, Bh, fh, Xh);
-          Ch[bh.v] = xh, Object.hasOwn(xh, "barycenter") && function(hh, bh) {
-            void 0 !== hh.barycenter ? (hh.barycenter = (hh.barycenter * hh.weight + bh.barycenter * bh.weight) / (hh.weight + bh.weight), hh.weight += bh.weight) : (hh.barycenter = bh.barycenter, hh.weight = bh.weight)
-          }(bh, xh)
+            result: pK
+          } = wi(KK, wK.v, iK, RK, cK);
+          gK[wK.v] = pK, Object.hasOwn(pK, "barycenter") && function(KK, wK) {
+            void 0 !== KK.barycenter ? (KK.barycenter = (KK.barycenter * KK.weight + wK.barycenter * wK.weight) / (KK.weight + wK.weight), KK.weight += wK.weight) : (KK.barycenter = wK.barycenter, KK.weight = wK.weight)
+          }(wK, pK)
         }
       }));
-      let Yh = Mb(ih, Bh);
-      ! function(hh, bh) {
-        hh.forEach((hh => {
-          hh.vs = hh.vs.flatMap((hh => bh[hh] ? bh[hh].vs : hh))
+      let LK = nw(IK, iK);
+      ! function(KK, wK) {
+        KK.forEach((KK => {
+          KK.vs = KK.vs.flatMap((KK => wK[KK] ? wK[KK].vs : KK))
         }))
-      }(Yh, Ch);
-      let Qh = {},
-        Lh = !1;
-      for (let dh = 0; dh < Yh.length; dh++)
-        for (let bh = dh + 1; bh < Yh.length; bh++)
-          if (Yh[dh] && Yh[bh] && null != (kh = Yh[dh]) && kh.barycenter && null != (Oh = Yh[bh]) && Oh.barycenter && (null == (vh = Yh[dh]) ? void 0 : vh.barycenter) === Yh[bh].barycenter) {
-            let Bh = null != (Rh = null == (Zh = Yh[dh]) ? void 0 : Zh.vs[0]) ? Rh : "",
-              xh = null != (oh = null == (nh = Yh[bh]) ? void 0 : nh.vs[0]) ? oh : "",
-              Vh = hh.node(Bh),
-              kh = hh.node(xh);
-            if ("edge" === Vh.dummy && "edge" === kh.dummy && (null == (Wh = Vh.edgeObj) ? void 0 : Wh.v) === (null == (Th = kh.edgeObj) ? void 0 : Th.v) && (null == (Hh = Vh.edgeObj) ? void 0 : Hh.w) === (null == (th = kh.edgeObj) ? void 0 : th.w)) {
-              if (Vh.edgeLabel.reversed) {
-                Qh[xh] = Yh[dh], Yh.splice(dh, 1), dh--;
+      }(LK, gK);
+      let HK = {},
+        hK = !1;
+      for (let bK = 0; bK < LK.length; bK++)
+        for (let wK = bK + 1; wK < LK.length; wK++)
+          if (LK[bK] && LK[wK] && null != (AK = LK[bK]) && AK.barycenter && null != (XK = LK[wK]) && XK.barycenter && (null == (VK = LK[bK]) ? void 0 : VK.barycenter) === LK[wK].barycenter) {
+            let iK = null != (QK = null == (rK = LK[bK]) ? void 0 : rK.vs[0]) ? QK : "",
+              pK = null != (UK = null == (WK = LK[wK]) ? void 0 : WK.vs[0]) ? UK : "",
+              aK = KK.node(iK),
+              AK = KK.node(pK);
+            if ("edge" === aK.dummy && "edge" === AK.dummy && (null == (vK = aK.edgeObj) ? void 0 : vK.v) === (null == (sK = AK.edgeObj) ? void 0 : sK.v) && (null == (jK = aK.edgeObj) ? void 0 : jK.w) === (null == (tK = AK.edgeObj) ? void 0 : tK.w)) {
+              if (aK.edgeLabel.reversed) {
+                HK[pK] = LK[bK], LK.splice(bK, 1), bK--;
                 break
               }
-              Qh[Bh] = Yh[bh], Yh.splice(bh, 1), bh--
-            } else Lh = !0
-          } let ph = Eb(Yh, Qh, fh, hh, Xh);
-      if (wh && lh) {
-        ph.vs = [wh, ph.vs, lh].flat(1);
-        let bh = hh.predecessors(wh);
-        if (bh && bh.length) {
-          let Bh = hh.node(bh[0]),
-            xh = hh.predecessors(lh),
-            Vh = hh.node(xh[0]);
-          Object.hasOwn(ph, "barycenter") || (ph.barycenter = 0, ph.weight = 0), ph.barycenter = (ph.barycenter * ph.weight + Bh.order + Vh.order) / (ph.weight + 2), ph.weight += 2
+              HK[iK] = LK[wK], LK.splice(wK, 1), wK--
+            } else hK = !0
+          } let NK = Bw(LK, HK, RK, KK, cK);
+      if (YK && qK) {
+        NK.vs = [YK, NK.vs, qK].flat(1);
+        let wK = KK.predecessors(YK);
+        if (wK && wK.length) {
+          let iK = KK.node(wK[0]),
+            pK = KK.predecessors(qK),
+            aK = KK.node(pK[0]);
+          Object.hasOwn(NK, "barycenter") || (NK.barycenter = 0, NK.weight = 0), NK.barycenter = (NK.barycenter * NK.weight + iK.order + aK.order) / (NK.weight + 2), NK.weight += 2
         }
       }
-      return Object.defineProperty(ph, "result", {
-        value: ph,
+      return Object.defineProperty(NK, "result", {
+        value: NK,
         enumerable: !1,
         configurable: !0,
         writable: !0
-      }), Object.defineProperty(ph, "usedBias", {
-        value: Lh,
+      }), Object.defineProperty(NK, "usedBias", {
+        value: hK,
         enumerable: !1,
         configurable: !0,
         writable: !0
-      }), ph
+      }), NK
     }
 
-    function bB(hh, bh, Bh, xh) {
-      xh || (xh = hh.nodes());
-      let Vh = function(hh) {
-          let bh;
-          for (; hh.hasNode(bh = uh("_root")););
-          return bh
-        }(hh),
-        kh = new ch({
+    function ii(KK, wK, iK, pK) {
+      pK || (pK = KK.nodes());
+      let aK = function(KK) {
+          let wK;
+          for (; KK.hasNode(wK = BK("_root")););
+          return wK
+        }(KK),
+        AK = new ZK({
           compound: !0
         }).setGraph({
-          root: Vh
-        }).setDefaultNodeLabel((bh => hh.node(bh)));
-      return xh.forEach((xh => {
-        let Oh = hh.node(xh),
-          vh = hh.parent(xh);
-        if (Oh.rank === bh || Oh.minRank <= bh && bh <= Oh.maxRank) {
-          kh.setNode(xh), kh.setParent(xh, vh || Vh);
-          let Zh = hh[Bh](xh);
-          Zh && Zh.forEach((bh => {
-            let Bh = bh.v === xh ? bh.w : bh.v,
-              Vh = kh.edge(Bh, xh),
-              Oh = void 0 !== Vh ? Vh.weight : 0;
-            kh.setEdge(Bh, xh, {
-              weight: hh.edge(bh).weight + Oh
+          root: aK
+        }).setDefaultNodeLabel((wK => KK.node(wK)));
+      return pK.forEach((pK => {
+        let XK = KK.node(pK),
+          VK = KK.parent(pK);
+        if (XK.rank === wK || XK.minRank <= wK && wK <= XK.maxRank) {
+          AK.setNode(pK), AK.setParent(pK, VK || aK);
+          let rK = KK[iK](pK);
+          rK && rK.forEach((wK => {
+            let iK = wK.v === pK ? wK.w : wK.v,
+              aK = AK.edge(iK, pK),
+              XK = void 0 !== aK ? aK.weight : 0;
+            AK.setEdge(iK, pK, {
+              weight: KK.edge(wK).weight + XK
             })
-          })), Object.hasOwn(Oh, "minRank") && kh.setNode(xh, {
-            borderLeft: Oh.borderLeft[bh],
-            borderRight: Oh.borderRight[bh]
+          })), Object.hasOwn(XK, "minRank") && AK.setNode(pK, {
+            borderLeft: XK.borderLeft[wK],
+            borderRight: XK.borderRight[wK]
           })
         }
-      })), kh
+      })), AK
     }
 
-    function BB(hh) {
-      let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
-        Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      if ("function" == typeof bh.customOrder) return void bh.customOrder(hh, BB);
-      let xh = Uh(hh),
-        Vh = xB(hh, hb(1, xh + 1), "inEdges"),
-        kh = xB(hh, hb(xh - 1, -1, -1), "outEdges"),
-        Oh = rb(hh, Bh);
-      if (kB(hh, Oh), bh.disableOptimalOrderHeuristic) return;
-      let vh, Zh = Number.POSITIVE_INFINITY,
-        Rh = bh.constraints || [];
-      for (let nh = 0, oh = 0; oh < 4; ++nh, ++oh) {
-        VB(nh % 2 ? Vh : kh, nh % 4 >= 2, Rh, Bh), Oh = Gh(hh);
-        let bh = Ub(hh, Oh);
-        bh < Zh ? (oh = 0, vh = Object.assign({}, Oh), Zh = bh) : bh === Zh && (vh = structuredClone(Oh))
+    function ai(KK) {
+      let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {},
+        iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      if ("function" == typeof wK.customOrder) return void wK.customOrder(KK, ai);
+      let pK = EK(KK),
+        aK = Ai(KK, Kw(1, pK + 1), "inEdges"),
+        AK = Ai(KK, Kw(pK - 1, -1, -1), "outEdges"),
+        XK = Ew(KK, iK);
+      if (Vi(KK, XK), wK.disableOptimalOrderHeuristic) return;
+      let VK, rK = Number.POSITIVE_INFINITY,
+        QK = wK.constraints || [];
+      for (let WK = 0, UK = 0; UK < 4; ++WK, ++UK) {
+        Xi(WK % 2 ? aK : AK, WK % 4 >= 2, QK, iK), XK = SK(KK);
+        let wK = kw(KK, XK);
+        wK < rK ? (UK = 0, VK = Object.assign({}, XK), rK = wK) : wK === rK && (VK = structuredClone(XK))
       }
-      kB(hh, vh)
+      Vi(KK, VK)
     }
 
-    function xB(hh, bh, Bh) {
-      let xh = new Map,
-        Vh = (hh, bh) => {
-          xh.has(hh) || xh.set(hh, []), xh.get(hh).push(bh)
+    function Ai(KK, wK, iK) {
+      let pK = new Map,
+        aK = (KK, wK) => {
+          pK.has(KK) || pK.set(KK, []), pK.get(KK).push(wK)
         };
-      for (let kh of hh.nodes()) {
-        let bh = hh.node(kh);
-        if ("number" == typeof bh.rank && Vh(bh.rank, kh), "number" == typeof bh.minRank && "number" == typeof bh.maxRank)
-          for (let hh = bh.minRank; hh <= bh.maxRank; hh++) hh !== bh.rank && Vh(hh, kh)
+      for (let AK of KK.nodes()) {
+        let wK = KK.node(AK);
+        if ("number" == typeof wK.rank && aK(wK.rank, AK), "number" == typeof wK.minRank && "number" == typeof wK.maxRank)
+          for (let KK = wK.minRank; KK <= wK.maxRank; KK++) KK !== wK.rank && aK(KK, AK)
       }
-      return bh.map((function(bh) {
-        return bB(hh, bh, Bh, xh.get(bh) || [])
+      return wK.map((function(wK) {
+        return ii(KK, wK, iK, pK.get(wK) || [])
       }))
     }
 
-    function VB(hh, bh, Bh, xh) {
-      let Vh = !0,
-        kh = new ch;
-      hh.forEach((function(hh) {
-        Bh.forEach((hh => kh.setEdge(hh.left, hh.right)));
-        let Oh = hh.graph().root,
+    function Xi(KK, wK, iK, pK) {
+      let aK = !0,
+        AK = new ZK;
+      KK.forEach((function(KK) {
+        iK.forEach((KK => AK.setEdge(KK.left, KK.right)));
+        let XK = KK.graph().root,
           {
-            result: vh,
-            usedBias: Zh
-          } = hB(hh, Oh, kh, xh, Vh);
-        bh && Zh && (Vh = !Vh), vh.vs.forEach(((bh, Bh) => hh.node(bh).order = Bh)),
-          function(hh, bh, Bh) {
-            let xh, Vh = {};
-            Bh.forEach((Bh => {
-              let kh, Oh, vh = hh.parent(Bh);
-              for (; vh;) {
-                if (kh = hh.parent(vh), kh ? (Oh = Vh[kh], Vh[kh] = vh) : (Oh = xh, xh = vh), Oh && Oh !== vh) return void bh.setEdge(Oh, vh);
-                vh = kh
+            result: VK,
+            usedBias: rK
+          } = wi(KK, XK, AK, pK, aK);
+        wK && rK && (aK = !aK), VK.vs.forEach(((wK, iK) => KK.node(wK).order = iK)),
+          function(KK, wK, iK) {
+            let pK, aK = {};
+            iK.forEach((iK => {
+              let AK, XK, VK = KK.parent(iK);
+              for (; VK;) {
+                if (AK = KK.parent(VK), AK ? (XK = aK[AK], aK[AK] = VK) : (XK = pK, pK = VK), XK && XK !== VK) return void wK.setEdge(XK, VK);
+                VK = AK
               }
             }))
-          }(hh, kh, vh.vs)
+          }(KK, AK, VK.vs)
       }))
     }
 
-    function kB(hh, bh) {
-      Object.values(bh).forEach((bh => bh.forEach(((bh, Bh) => hh.node(bh).order = Bh))))
+    function Vi(KK, wK) {
+      Object.values(wK).forEach((wK => wK.forEach(((wK, iK) => KK.node(wK).order = iK))))
     }
 
-    function OB(hh, bh, Bh) {
-      if (bh > Bh) {
-        let hh = bh;
-        bh = Bh, Bh = hh
+    function ri(KK, wK, iK) {
+      if (wK > iK) {
+        let KK = wK;
+        wK = iK, iK = KK
       }
-      let xh = hh[bh];
-      xh || (hh[bh] = xh = {}), xh[Bh] = !0
+      let pK = KK[wK];
+      pK || (KK[wK] = pK = {}), pK[iK] = !0
     }
 
-    function vB(hh, bh, Bh) {
-      if (bh > Bh) {
-        let hh = bh;
-        bh = Bh, Bh = hh
+    function Qi(KK, wK, iK) {
+      if (wK > iK) {
+        let KK = wK;
+        wK = iK, iK = KK
       }
-      let xh = hh[bh];
-      return void 0 !== xh && Object.hasOwn(xh, Bh)
+      let pK = KK[wK];
+      return void 0 !== pK && Object.hasOwn(pK, iK)
     }
 
-    function ZB(hh, bh, Bh, xh) {
-      let Vh = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-        kh = {},
-        Oh = function(hh, bh, Bh, xh) {
-          let Vh = new ch,
-            kh = hh.graph(),
-            Oh = function(hh, bh, Bh) {
-              return (xh, Vh, kh) => {
-                let Oh, vh = xh.node(Vh),
-                  Zh = xh.node(kh),
-                  Rh = 0;
-                if (Rh += vh.width / 2, Object.hasOwn(vh, "labelpos")) switch (vh.labelpos.toLowerCase()) {
+    function Wi(KK, wK, iK, pK) {
+      let aK = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+        AK = {},
+        XK = function(KK, wK, iK, pK) {
+          let aK = new ZK,
+            AK = KK.graph(),
+            XK = function(KK, wK, iK) {
+              return (pK, aK, AK) => {
+                let XK, VK = pK.node(aK),
+                  rK = pK.node(AK),
+                  QK = 0;
+                if (QK += VK.width / 2, Object.hasOwn(VK, "labelpos")) switch (VK.labelpos.toLowerCase()) {
                   case "l":
-                    Oh = -vh.width / 2;
+                    XK = -VK.width / 2;
                     break;
                   case "r":
-                    Oh = vh.width / 2
+                    XK = VK.width / 2
                 }
-                if (Oh && (Rh += Bh ? Oh : -Oh), Oh = void 0, Rh += (vh.dummy ? bh : hh) / 2, Rh += (Zh.dummy ? bh : hh) / 2, Rh += Zh.width / 2, Object.hasOwn(Zh, "labelpos")) switch (Zh.labelpos.toLowerCase()) {
+                if (XK && (QK += iK ? XK : -XK), XK = void 0, QK += (VK.dummy ? wK : KK) / 2, QK += (rK.dummy ? wK : KK) / 2, QK += rK.width / 2, Object.hasOwn(rK, "labelpos")) switch (rK.labelpos.toLowerCase()) {
                   case "l":
-                    Oh = Zh.width / 2;
+                    XK = rK.width / 2;
                     break;
                   case "r":
-                    Oh = -Zh.width / 2
+                    XK = -rK.width / 2
                 }
-                return Oh && (Rh += Bh ? Oh : -Oh), Rh
+                return XK && (QK += iK ? XK : -XK), QK
               }
-            }(kh.nodesep, kh.edgesep, xh);
-          return bh.forEach((bh => {
-            let xh;
-            bh.forEach((bh => {
-              let kh = Bh[bh];
-              if (void 0 !== kh) {
-                if (Vh.setNode(kh), void 0 !== xh) {
-                  let vh = Bh[xh];
-                  if (void 0 !== vh) {
-                    let Bh = Vh.edge(vh, kh);
-                    Vh.setEdge(vh, kh, Math.max(Oh(hh, bh, xh), Bh || 0))
+            }(AK.nodesep, AK.edgesep, pK);
+          return wK.forEach((wK => {
+            let pK;
+            wK.forEach((wK => {
+              let AK = iK[wK];
+              if (void 0 !== AK) {
+                if (aK.setNode(AK), void 0 !== pK) {
+                  let VK = iK[pK];
+                  if (void 0 !== VK) {
+                    let iK = aK.edge(VK, AK);
+                    aK.setEdge(VK, AK, Math.max(XK(KK, wK, pK), iK || 0))
                   }
                 }
-                xh = bh
+                pK = wK
               }
             }))
-          })), Vh
-        }(hh, bh, Bh, Vh),
-        vh = Vh ? "borderLeft" : "borderRight";
+          })), aK
+        }(KK, wK, iK, aK),
+        VK = aK ? "borderLeft" : "borderRight";
 
-      function Zh(hh, bh) {
-        let Bh = Oh.nodes().slice(),
-          xh = {},
-          Vh = Bh.pop();
-        for (; Vh;) {
-          if (xh[Vh]) hh(Vh);
+      function rK(KK, wK) {
+        let iK = XK.nodes().slice(),
+          pK = {},
+          aK = iK.pop();
+        for (; aK;) {
+          if (pK[aK]) KK(aK);
           else {
-            xh[Vh] = !0, Bh.push(Vh);
-            for (let hh of bh(Vh)) Bh.push(hh)
+            pK[aK] = !0, iK.push(aK);
+            for (let KK of wK(aK)) iK.push(KK)
           }
-          Vh = Bh.pop()
+          aK = iK.pop()
         }
       }
-      return Zh((function(hh) {
-        let bh = Oh.inEdges(hh);
-        kh[hh] = bh ? bh.reduce(((hh, bh) => {
-          var Bh;
-          let xh = null != (Bh = kh[bh.v]) ? Bh : 0,
-            Vh = Oh.edge(bh);
-          return Math.max(hh, xh + (void 0 !== Vh ? Vh : 0))
+      return rK((function(KK) {
+        let wK = XK.inEdges(KK);
+        AK[KK] = wK ? wK.reduce(((KK, wK) => {
+          var iK;
+          let pK = null != (iK = AK[wK.v]) ? iK : 0,
+            aK = XK.edge(wK);
+          return Math.max(KK, pK + (void 0 !== aK ? aK : 0))
         }), 0) : 0
-      }), (function(hh) {
-        return Oh.predecessors(hh) || []
-      })), Zh((function(bh) {
-        let Bh = Oh.outEdges(bh),
-          xh = Number.POSITIVE_INFINITY;
-        Bh && (xh = Bh.reduce(((hh, bh) => {
-          let Bh = kh[bh.w],
-            xh = Oh.edge(bh);
-          return Math.min(hh, (void 0 !== Bh ? Bh : 0) - (void 0 !== xh ? xh : 0))
+      }), (function(KK) {
+        return XK.predecessors(KK) || []
+      })), rK((function(wK) {
+        let iK = XK.outEdges(wK),
+          pK = Number.POSITIVE_INFINITY;
+        iK && (pK = iK.reduce(((KK, wK) => {
+          let iK = AK[wK.w],
+            pK = XK.edge(wK);
+          return Math.min(KK, (void 0 !== iK ? iK : 0) - (void 0 !== pK ? pK : 0))
         }), Number.POSITIVE_INFINITY));
-        let Vh = hh.node(bh);
-        xh !== Number.POSITIVE_INFINITY && Vh.borderType !== vh && (kh[bh] = Math.max(void 0 !== kh[bh] ? kh[bh] : 0, xh))
-      }), (function(hh) {
-        return Oh.successors(hh) || []
-      })), Object.keys(xh).forEach((hh => {
-        var bh;
-        let xh = Bh[hh];
-        void 0 !== xh && (kh[hh] = null != (bh = kh[xh]) ? bh : 0)
-      })), kh
+        let aK = KK.node(wK);
+        pK !== Number.POSITIVE_INFINITY && aK.borderType !== VK && (AK[wK] = Math.max(void 0 !== AK[wK] ? AK[wK] : 0, pK))
+      }), (function(KK) {
+        return XK.successors(KK) || []
+      })), Object.keys(pK).forEach((KK => {
+        var wK;
+        let pK = iK[KK];
+        void 0 !== pK && (AK[KK] = null != (wK = AK[pK]) ? wK : 0)
+      })), AK
     }
 
-    function RB(hh, bh) {
-      let Bh, xh = Gh(hh),
-        Vh = Object.assign(function(hh, bh) {
-          let Bh = {};
-          return bh.length && bh.reduce((function(bh, xh) {
-            let Vh = 0,
-              kh = 0,
-              Oh = bh.length,
-              vh = xh[xh.length - 1];
-            return xh.forEach(((bh, Zh) => {
-              let Rh = function(hh, bh) {
-                  if (hh.node(bh).dummy) {
-                    let Bh = hh.predecessors(bh);
-                    if (Bh) return Bh.find((bh => hh.node(bh).dummy))
+    function Ui(KK, wK) {
+      let iK, pK = SK(KK),
+        aK = Object.assign(function(KK, wK) {
+          let iK = {};
+          return wK.length && wK.reduce((function(wK, pK) {
+            let aK = 0,
+              AK = 0,
+              XK = wK.length,
+              VK = pK[pK.length - 1];
+            return pK.forEach(((wK, rK) => {
+              let QK = function(KK, wK) {
+                  if (KK.node(wK).dummy) {
+                    let iK = KK.predecessors(wK);
+                    if (iK) return iK.find((wK => KK.node(wK).dummy))
                   }
-                }(hh, bh),
-                nh = Rh ? hh.node(Rh).order : Oh;
-              (Rh || bh === vh) && (xh.slice(kh, Zh + 1).forEach((bh => {
-                let xh = hh.predecessors(bh);
-                xh && xh.forEach((xh => {
-                  let kh = hh.node(xh),
-                    Oh = kh.order;
-                  (Oh < Vh || nh < Oh) && (!kh.dummy || !hh.node(bh).dummy) && OB(Bh, xh, bh)
+                }(KK, wK),
+                WK = QK ? KK.node(QK).order : XK;
+              (QK || wK === VK) && (pK.slice(AK, rK + 1).forEach((wK => {
+                let pK = KK.predecessors(wK);
+                pK && pK.forEach((pK => {
+                  let AK = KK.node(pK),
+                    XK = AK.order;
+                  (XK < aK || WK < XK) && (!AK.dummy || !KK.node(wK).dummy) && ri(iK, pK, wK)
                 }))
-              })), kh = Zh + 1, Vh = nh)
-            })), xh
-          })), Bh
-        }(hh, xh), function(hh, bh) {
-          let Bh = {};
+              })), AK = rK + 1, aK = WK)
+            })), pK
+          })), iK
+        }(KK, pK), function(KK, wK) {
+          let iK = {};
 
-          function xh(bh, xh, Vh, kh, Oh) {
-            hb(xh, Vh).forEach((xh => {
-              let Vh = bh[xh];
-              if (void 0 !== Vh && hh.node(Vh).dummy) {
-                let bh = hh.predecessors(Vh);
-                bh && bh.forEach((bh => {
-                  if (void 0 === bh) return;
-                  let xh = hh.node(bh);
-                  xh.dummy && (xh.order < kh || xh.order > Oh) && OB(Bh, bh, Vh)
+          function pK(wK, pK, aK, AK, XK) {
+            Kw(pK, aK).forEach((pK => {
+              let aK = wK[pK];
+              if (void 0 !== aK && KK.node(aK).dummy) {
+                let wK = KK.predecessors(aK);
+                wK && wK.forEach((wK => {
+                  if (void 0 === wK) return;
+                  let pK = KK.node(wK);
+                  pK.dummy && (pK.order < AK || pK.order > XK) && ri(iK, wK, aK)
                 }))
               }
             }))
           }
-          return bh.length && bh.reduce((function(bh, Bh) {
-            let Vh = -1,
-              kh = -1,
-              Oh = 0;
-            return Bh.forEach(((vh, Zh) => {
-              if ("border" === hh.node(vh).dummy) {
-                let bh = hh.predecessors(vh);
-                if (bh && bh.length) {
-                  let vh = bh[0];
-                  if (void 0 === vh) return;
-                  kh = hh.node(vh).order, xh(Bh, Oh, Zh, Vh, kh), Oh = Zh, Vh = kh
+          return wK.length && wK.reduce((function(wK, iK) {
+            let aK = -1,
+              AK = -1,
+              XK = 0;
+            return iK.forEach(((VK, rK) => {
+              if ("border" === KK.node(VK).dummy) {
+                let wK = KK.predecessors(VK);
+                if (wK && wK.length) {
+                  let VK = wK[0];
+                  if (void 0 === VK) return;
+                  AK = KK.node(VK).order, pK(iK, XK, rK, aK, AK), XK = rK, aK = AK
                 }
               }
-              xh(Bh, Oh, Bh.length, kh, bh.length)
-            })), Bh
-          })), Bh
-        }(hh, xh)),
-        kh = {};
-      ["u", "d"].forEach((Oh => {
-        Bh = "u" === Oh ? xh : Object.values(xh).reverse(), ["l", "r"].forEach((xh => {
-          "r" === xh && (Bh = Bh.map((hh => Object.values(hh).reverse())));
-          let vh = function(hh, bh, Bh, xh, Vh) {
-              let kh = {},
-                Oh = {},
-                vh = {};
-              return bh.forEach((hh => {
-                hh.forEach(((hh, bh) => {
-                  kh[hh] = hh, Oh[hh] = hh, vh[hh] = bh
+              pK(iK, XK, iK.length, AK, wK.length)
+            })), iK
+          })), iK
+        }(KK, pK)),
+        AK = {};
+      ["u", "d"].forEach((XK => {
+        iK = "u" === XK ? pK : Object.values(pK).reverse(), ["l", "r"].forEach((pK => {
+          "r" === pK && (iK = iK.map((KK => Object.values(KK).reverse())));
+          let VK = function(KK, wK, iK, pK, aK) {
+              let AK = {},
+                XK = {},
+                VK = {};
+              return wK.forEach((KK => {
+                KK.forEach(((KK, wK) => {
+                  AK[KK] = KK, XK[KK] = KK, VK[KK] = wK
                 }))
-              })), bh.forEach((bh => {
-                let Zh = -1,
-                  Rh = -1,
-                  nh = !1,
-                  oh = bh,
-                  Wh = bh.findIndex((bh => (null == Vh ? void 0 : Vh.includes(bh)) || nB(bh, hh, Vh)));
-                Wh > 0 && (oh = [bh[Wh], ...bh.slice(0, Wh), ...bh.slice(Wh + 1)], nh = !0), oh.forEach((bh => {
-                  var oh;
-                  let Wh = xh(bh);
-                  if (Wh && Wh.length) {
-                    null != Vh && Vh.includes(bh) && (Wh = Wh.filter((bh => nB(bh, hh, Vh))));
-                    let xh = Wh.sort(((hh, bh) => {
-                        let Bh = vh[hh],
-                          xh = vh[bh];
-                        return (void 0 !== Bh ? Bh : 0) - (void 0 !== xh ? xh : 0)
+              })), wK.forEach((wK => {
+                let rK = -1,
+                  QK = -1,
+                  WK = !1,
+                  UK = wK,
+                  vK = wK.findIndex((wK => (null == aK ? void 0 : aK.includes(wK)) || vi(wK, KK, aK)));
+                vK > 0 && (UK = [wK[vK], ...wK.slice(0, vK), ...wK.slice(vK + 1)], WK = !0), UK.forEach((wK => {
+                  var UK;
+                  let vK = pK(wK);
+                  if (vK && vK.length) {
+                    null != aK && aK.includes(wK) && (vK = vK.filter((wK => vi(wK, KK, aK))));
+                    let pK = vK.sort(((KK, wK) => {
+                        let iK = VK[KK],
+                          pK = VK[wK];
+                        return (void 0 !== iK ? iK : 0) - (void 0 !== pK ? pK : 0)
                       })),
-                      Th = (xh.length - 1) / 2;
-                    for (let hh = Math.floor(Th), Vh = Math.ceil(Th); hh <= Vh; ++hh) {
-                      let Vh = xh[hh];
-                      if (void 0 === Vh) continue;
-                      let Wh = vh[Vh];
-                      if (void 0 !== Wh && Oh[bh] === bh && Zh < Wh && vh[Vh] !== Rh && !vB(Bh, bh, Vh)) {
-                        let hh = kh[Vh];
-                        void 0 !== hh && (Oh[Vh] = bh, Oh[bh] = kh[bh] = hh, Zh = Wh, nh && (Zh = -1, Rh = null != (oh = vh[Vh]) ? oh : -1, nh = !1))
+                      sK = (pK.length - 1) / 2;
+                    for (let KK = Math.floor(sK), aK = Math.ceil(sK); KK <= aK; ++KK) {
+                      let aK = pK[KK];
+                      if (void 0 === aK) continue;
+                      let vK = VK[aK];
+                      if (void 0 !== vK && XK[wK] === wK && rK < vK && VK[aK] !== QK && !Qi(iK, wK, aK)) {
+                        let KK = AK[aK];
+                        void 0 !== KK && (XK[aK] = wK, XK[wK] = AK[wK] = KK, rK = vK, WK && (rK = -1, QK = null != (UK = VK[aK]) ? UK : -1, WK = !1))
                       }
                     }
                   }
                 }))
               })), {
-                root: kh,
-                align: Oh
+                root: AK,
+                align: XK
               }
-            }(hh, Bh, Vh, (bh => ("u" === Oh ? hh.predecessors(bh) : hh.successors(bh)) || []), bh),
-            Zh = ZB(hh, Bh, vh.root, vh.align, "r" === xh);
-          "r" === xh && (Zh = Bb(Zh, (hh => -hh))), kh[Oh + xh] = Zh
+            }(KK, iK, aK, (wK => ("u" === XK ? KK.predecessors(wK) : KK.successors(wK)) || []), wK),
+            rK = Wi(KK, iK, VK.root, VK.align, "r" === pK);
+          "r" === pK && (rK = iw(rK, (KK => -KK))), AK[XK + pK] = rK
         }))
       }));
-      let Oh = function(hh, bh) {
-        return Object.values(bh).reduce(((bh, Bh) => {
-          let xh = Number.NEGATIVE_INFINITY,
-            Vh = Number.POSITIVE_INFINITY;
-          Object.entries(Bh).forEach((bh => {
-            let [Bh, kh] = bh, Oh = function(hh, bh) {
-              return hh.node(bh).width
-            }(hh, Bh) / 2;
-            xh = Math.max(kh + Oh, xh), Vh = Math.min(kh - Oh, Vh)
+      let XK = function(KK, wK) {
+        return Object.values(wK).reduce(((wK, iK) => {
+          let pK = Number.NEGATIVE_INFINITY,
+            aK = Number.POSITIVE_INFINITY;
+          Object.entries(iK).forEach((wK => {
+            let [iK, AK] = wK, XK = function(KK, wK) {
+              return KK.node(wK).width
+            }(KK, iK) / 2;
+            pK = Math.max(AK + XK, pK), aK = Math.min(AK - XK, aK)
           }));
-          let kh = xh - Vh;
-          return kh < bh[0] && (bh = [kh, Bh]), bh
+          let AK = pK - aK;
+          return AK < wK[0] && (wK = [AK, iK]), wK
         }), [Number.POSITIVE_INFINITY, null])[1]
-      }(hh, kh);
-      return function(hh, bh) {
-          let Bh = Object.values(bh),
-            xh = rh(Math.min, Bh),
-            Vh = rh(Math.max, Bh);
-          ["u", "d"].forEach((Bh => {
-            ["l", "r"].forEach((kh => {
-              let Oh = Bh + kh,
-                vh = hh[Oh];
-              if (!vh || vh === bh) return;
-              let Zh = Object.values(vh),
-                Rh = xh - rh(Math.min, Zh);
-              "l" !== kh && (Rh = Vh - rh(Math.max, Zh)), Rh && (hh[Oh] = Bb(vh, (hh => hh + Rh)))
+      }(KK, AK);
+      return function(KK, wK) {
+          let iK = Object.values(wK),
+            pK = GK(Math.min, iK),
+            aK = GK(Math.max, iK);
+          ["u", "d"].forEach((iK => {
+            ["l", "r"].forEach((AK => {
+              let XK = iK + AK,
+                VK = KK[XK];
+              if (!VK || VK === wK) return;
+              let rK = Object.values(VK),
+                QK = pK - GK(Math.min, rK);
+              "l" !== AK && (QK = aK - GK(Math.max, rK)), QK && (KK[XK] = iw(VK, (KK => KK + QK)))
             }))
           }))
-        }(kh, Oh),
-        function(hh) {
-          let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : void 0,
-            Bh = hh.ul;
-          return Bh ? Bb(Bh, ((Bh, xh) => {
-            var Vh, kh;
-            if (bh) {
-              let Bh = bh.toLowerCase(),
-                Vh = hh[Bh];
-              if (Vh && void 0 !== Vh[xh]) return Vh[xh]
+        }(AK, XK),
+        function(KK) {
+          let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : void 0,
+            iK = KK.ul;
+          return iK ? iw(iK, ((iK, pK) => {
+            var aK, AK;
+            if (wK) {
+              let iK = wK.toLowerCase(),
+                aK = KK[iK];
+              if (aK && void 0 !== aK[pK]) return aK[pK]
             }
-            let Oh = Object.values(hh).map((hh => {
-              let bh = hh[xh];
-              return void 0 !== bh ? bh : 0
-            })).sort(((hh, bh) => hh - bh));
-            return ((null != (Vh = Oh[1]) ? Vh : 0) + (null != (kh = Oh[2]) ? kh : 0)) / 2
+            let XK = Object.values(KK).map((KK => {
+              let wK = KK[pK];
+              return void 0 !== wK ? wK : 0
+            })).sort(((KK, wK) => KK - wK));
+            return ((null != (aK = XK[1]) ? aK : 0) + (null != (AK = XK[2]) ? AK : 0)) / 2
           })) : {}
-        }(kh, hh.graph().align)
+        }(AK, KK.graph().align)
     }
 
-    function nB(hh, bh, Bh) {
-      var xh;
-      if (!Bh) return !1;
-      let Vh = null == (xh = bh.node(hh)) ? void 0 : xh.edgeObj;
-      if (!Vh || bh.node(hh).edgeLabel.reversed) return !1;
-      let kh = Bh.indexOf(null == Vh ? void 0 : Vh.v),
-        Oh = Bh.indexOf(null == Vh ? void 0 : Vh.w);
-      return -1 !== kh && -1 !== Oh && kh === (Oh + 1) % Bh.length || kh === (Oh - 1) % Bh.length
+    function vi(KK, wK, iK) {
+      var pK;
+      if (!iK) return !1;
+      let aK = null == (pK = wK.node(KK)) ? void 0 : pK.edgeObj;
+      if (!aK || wK.node(KK).edgeLabel.reversed) return !1;
+      let AK = iK.indexOf(null == aK ? void 0 : aK.v),
+        XK = iK.indexOf(null == aK ? void 0 : aK.w);
+      return -1 !== AK && -1 !== XK && AK === (XK + 1) % iK.length || AK === (XK - 1) % iK.length
     }
 
-    function oB(hh, bh) {
-      (function(hh) {
-        let bh = Gh(hh),
-          Bh = hh.graph(),
-          xh = Bh.ranksep,
-          Vh = Bh.rankalign,
-          kh = 0;
-        bh.forEach((bh => {
-          let Bh = bh.reduce(((bh, Bh) => {
-            var xh;
-            let Vh = null != (xh = hh.node(Bh).height) ? xh : 0;
-            return bh > Vh ? bh : Vh
+    function si(KK, wK) {
+      (function(KK) {
+        let wK = SK(KK),
+          iK = KK.graph(),
+          pK = iK.ranksep,
+          aK = iK.rankalign,
+          AK = 0;
+        wK.forEach((wK => {
+          let iK = wK.reduce(((wK, iK) => {
+            var pK;
+            let aK = null != (pK = KK.node(iK).height) ? pK : 0;
+            return wK > aK ? wK : aK
           }), 0);
-          bh.forEach((bh => {
-            let xh = hh.node(bh);
-            xh.y = "top" === Vh ? kh + xh.height / 2 : "bottom" === Vh ? kh + Bh - xh.height / 2 : kh + Bh / 2
-          })), kh += Bh + xh
+          wK.forEach((wK => {
+            let pK = KK.node(wK);
+            pK.y = "top" === aK ? AK + pK.height / 2 : "bottom" === aK ? AK + iK - pK.height / 2 : AK + iK / 2
+          })), AK += iK + pK
         }))
-      })(hh = jh(hh)), Object.entries(RB(hh, bh)).forEach((bh => {
-        let [Bh, xh] = bh;
-        return hh.node(Bh).x = xh
+      })(KK = yK(KK)), Object.entries(Ui(KK, wK)).forEach((wK => {
+        let [iK, pK] = wK;
+        return KK.node(iK).x = pK
       }))
     }
-    var WB = new WeakMap;
+    var ji = new WeakMap;
 
-    function TB(hh) {
-      return tB(hh, Mh, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {}), hh
+    function ti(KK) {
+      return ci(KK, lK, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {}), KK
     }
 
-    function HB(hh, bh, Bh) {
-      let xh = bh;
-      for (; void 0 !== xh;) {
-        let bh = hh.parent(xh);
-        if (bh === Bh) return xh;
-        xh = bh
+    function Ri(KK, wK, iK) {
+      let pK = wK;
+      for (; void 0 !== pK;) {
+        let wK = KK.parent(pK);
+        if (wK === iK) return pK;
+        pK = wK
       }
     }
 
-    function tB(hh, bh, Bh) {
-      var xh;
-      let Vh = hh.nodes().filter((bh => hh.children(bh).length)),
-        kh = {};
-      Vh.forEach((xh => {
-        let Vh = hh.node(xh);
-        if (Vh && Vh.rankdir) {
-          let Oh = new ch({
+    function ci(KK, wK, iK) {
+      var pK;
+      let aK = KK.nodes().filter((wK => KK.children(wK).length)),
+        AK = {};
+      aK.forEach((pK => {
+        let aK = KK.node(pK);
+        if (aK && aK.rankdir) {
+          let XK = new ZK({
             multigraph: !0,
             compound: !0
           });
-          Oh.setGraph({
-            rankdir: Vh.rankdir
+          XK.setGraph({
+            rankdir: aK.rankdir
           });
-          let vh = hh.children(xh);
-          vh.forEach((bh => {
-            let Bh = {
-              ...hh.node(bh)
+          let VK = KK.children(pK);
+          VK.forEach((wK => {
+            let iK = {
+              ...KK.node(wK)
             };
-            Oh.setNode(bh, Bh);
-            let Vh = hh.parent(bh);
-            Vh && Vh !== xh && vh.includes(Vh) && Oh.setParent(bh, Vh)
+            XK.setNode(wK, iK);
+            let aK = KK.parent(wK);
+            aK && aK !== pK && VK.includes(aK) && XK.setParent(wK, aK)
           }));
-          let Zh = new Set;
-          hh.edges().forEach((bh => {
-            let Bh = HB(hh, bh.v, xh),
-              Vh = HB(hh, bh.w, xh);
-            if (Bh && Vh && Bh !== Vh) {
-              let xh = `${Bh}\0${Vh}`;
-              Zh.has(xh) || (Zh.add(xh), Oh.setEdge(Bh, Vh, {
-                ...hh.edge(bh)
+          let rK = new Set;
+          KK.edges().forEach((wK => {
+            let iK = Ri(KK, wK.v, pK),
+              aK = Ri(KK, wK.w, pK);
+            if (iK && aK && iK !== aK) {
+              let pK = `${iK}\0${aK}`;
+              rK.has(pK) || (rK.add(pK), XK.setEdge(iK, aK, {
+                ...KK.edge(wK)
               }))
             }
-          })), tB(Oh, bh, Bh);
-          let Rh = LB(Oh);
-          fB(Rh, bh, Bh, null), XB(Oh, Rh);
-          let nh = 1 / 0,
-            oh = 1 / 0,
-            Wh = -1 / 0,
-            Th = -1 / 0;
-          Oh.nodes().forEach((hh => {
-            if (hh === xh) return;
-            let bh = Oh.node(hh);
-            bh && "number" == typeof bh.x && "number" == typeof bh.y && "number" == typeof bh.width && "number" == typeof bh.height && (nh = Math.min(nh, bh.x - bh.width / 2), Wh = Math.max(Wh, bh.x + bh.width / 2), oh = Math.min(oh, bh.y - bh.height / 2), Th = Math.max(Th, bh.y + bh.height / 2))
-          })), (!isFinite(nh) || !isFinite(oh) || !isFinite(Wh) || !isFinite(Th)) && (nh = oh = 0, Wh = Th = 0);
-          let Hh = Wh - nh,
-            th = Th - oh;
-          kh[xh] = {
-            minX: nh,
-            tb: oh,
-            maxX: Wh,
-            fb: Th,
-            width: Hh,
-            height: th,
-            offsetX: nh,
-            offsetY: oh
-          }, Vh._dagreClusterSubgraph = Oh
+          })), ci(XK, wK, iK);
+          let QK = Ci(XK);
+          Pi(QK, wK, iK, null), ui(XK, QK);
+          let WK = 1 / 0,
+            UK = 1 / 0,
+            vK = -1 / 0,
+            sK = -1 / 0;
+          XK.nodes().forEach((KK => {
+            if (KK === pK) return;
+            let wK = XK.node(KK);
+            wK && "number" == typeof wK.x && "number" == typeof wK.y && "number" == typeof wK.width && "number" == typeof wK.height && (WK = Math.min(WK, wK.x - wK.width / 2), vK = Math.max(vK, wK.x + wK.width / 2), UK = Math.min(UK, wK.y - wK.height / 2), sK = Math.max(sK, wK.y + wK.height / 2))
+          })), (!isFinite(WK) || !isFinite(UK) || !isFinite(vK) || !isFinite(sK)) && (WK = UK = 0, vK = sK = 0);
+          let jK = vK - WK,
+            tK = sK - UK;
+          AK[pK] = {
+            minX: WK,
+            Ww: UK,
+            maxX: vK,
+            Uw: sK,
+            width: jK,
+            height: tK,
+            offsetX: WK,
+            offsetY: UK
+          }, aK._dagreClusterSubgraph = XK
         }
       }));
-      let Oh = [],
-        vh = new Map;
-      Vh.forEach((bh => {
-        let Bh = hh.node(bh);
-        Bh && Bh.rankdir && kh[bh] && vh.set(bh, (hh.children(bh) || []).filter((hh => hh !== bh)))
+      let XK = [],
+        VK = new Map;
+      aK.forEach((wK => {
+        let iK = KK.node(wK);
+        iK && iK.rankdir && AK[wK] && VK.set(wK, (KK.children(wK) || []).filter((KK => KK !== wK)))
       }));
-      let Zh = new Set([...vh.values()].flat()),
-        Rh = new Map;
-      vh.forEach(((bh, Bh) => {
-        Zh.has(Bh) || Rh.set(Bh, (bh => {
-          let Bh = [],
-            xh = (hh.children(bh) || []).filter((hh => hh !== bh));
-          for (; xh.length > 0;) {
-            let bh = xh.shift();
-            Bh.push(bh), (hh.children(bh) || []).filter((hh => hh !== bh)).forEach((hh => xh.push(hh)))
+      let rK = new Set([...VK.values()].flat()),
+        QK = new Map;
+      VK.forEach(((wK, iK) => {
+        rK.has(iK) || QK.set(iK, (wK => {
+          let iK = [],
+            pK = (KK.children(wK) || []).filter((KK => KK !== wK));
+          for (; pK.length > 0;) {
+            let wK = pK.shift();
+            iK.push(wK), (KK.children(wK) || []).filter((KK => KK !== wK)).forEach((KK => pK.push(KK)))
           }
-          return Bh
-        })(Bh))
+          return iK
+        })(iK))
       }));
-      let nh = new Set([...Rh.values()].flat()),
-        oh = hh => {
-          for (let [bh, Bh] of Rh)
-            if (Bh.includes(hh)) return bh;
-          return hh
+      let WK = new Set([...QK.values()].flat()),
+        UK = KK => {
+          for (let [wK, iK] of QK)
+            if (iK.includes(KK)) return wK;
+          return KK
         },
-        Wh = [];
-      hh.edges().forEach((bh => {
-        (nh.has(bh.v) || nh.has(bh.w)) && Wh.push({
-          edge: bh,
-          label: hh.edge(bh)
+        vK = [];
+      KK.edges().forEach((wK => {
+        (WK.has(wK.v) || WK.has(wK.w)) && vK.push({
+          edge: wK,
+          label: KK.edge(wK)
         })
       }));
-      let Th = new Map;
-      nh.forEach((bh => {
-        let Bh = hh.parent(bh);
-        Th.set(bh, "string" == typeof Bh ? Bh : void 0)
-      })), Rh.forEach(((bh, Bh) => {
-        let xh = hh.node(Bh),
-          Vh = [];
-        bh.forEach((bh => {
-          let Bh = hh.node(bh);
-          Bh && (Vh.push({
-            id: bh,
-            node: Bh,
-            parent: Th.get(bh)
-          }), hh.removeNode(bh))
+      let sK = new Map;
+      WK.forEach((wK => {
+        let iK = KK.parent(wK);
+        sK.set(wK, "string" == typeof iK ? iK : void 0)
+      })), QK.forEach(((wK, iK) => {
+        let pK = KK.node(iK),
+          aK = [];
+        wK.forEach((wK => {
+          let iK = KK.node(wK);
+          iK && (aK.push({
+            id: wK,
+            node: iK,
+            parent: sK.get(wK)
+          }), KK.removeNode(wK))
         }));
-        let vh = Wh.filter((hh => {
+        let VK = vK.filter((KK => {
             let {
-              edge: Bh
-            } = hh;
-            return bh.includes(Bh.v) || bh.includes(Bh.w)
+              edge: iK
+            } = KK;
+            return wK.includes(iK.v) || wK.includes(iK.w)
           })),
-          Zh = kh[Bh];
-        xh && (Oh.push({
-          clusterId: Bh,
-          subgraph: xh._dagreClusterSubgraph,
-          bounds: Zh,
-          children: bh,
-          removedNodes: Vh,
-          removedEdges: vh
-        }), xh.width = Zh.width, xh.height = Zh.height)
+          rK = AK[iK];
+        pK && (XK.push({
+          clusterId: iK,
+          subgraph: pK._dagreClusterSubgraph,
+          bounds: rK,
+          children: wK,
+          removedNodes: aK,
+          removedEdges: VK
+        }), pK.width = rK.width, pK.height = rK.height)
       }));
-      let Hh = new Set;
-      Wh.forEach((bh => {
+      let jK = new Set;
+      vK.forEach((wK => {
         let {
-          edge: Bh,
-          label: xh
-        } = bh, Vh = oh(Bh.v), kh = oh(Bh.w);
-        if (Vh !== kh && hh.hasNode(Vh) && hh.hasNode(kh)) {
-          let bh = `${Vh}\0${kh}`;
-          Hh.has(bh) || (Hh.add(bh), hh.setEdge(Vh, kh, {
-            ...xh,
+          edge: iK,
+          label: pK
+        } = wK, aK = UK(iK.v), AK = UK(iK.w);
+        if (aK !== AK && KK.hasNode(aK) && KK.hasNode(AK)) {
+          let wK = `${aK}\0${AK}`;
+          jK.has(wK) || (jK.add(wK), KK.setEdge(aK, AK, {
+            ...pK,
             width: 0,
             height: 0
           }))
         }
       }));
-      let th = LB(hh),
-        fh = fB(th, bh, Bh, null != (xh = WB.get(hh)) ? xh : null);
-      WB.set(hh, fh), XB(hh, th), Hh.forEach((bh => {
-        let Bh = bh.indexOf("\0"),
-          xh = bh.slice(0, Bh),
-          Vh = bh.slice(Bh + 1);
-        hh.hasEdge(xh, Vh) && hh.removeEdge(xh, Vh)
-      })), Oh.forEach((bh => {
+      let tK = Ci(KK),
+        RK = Pi(tK, wK, iK, null != (pK = ji.get(KK)) ? pK : null);
+      ji.set(KK, RK), ui(KK, tK), jK.forEach((wK => {
+        let iK = wK.indexOf("\0"),
+          pK = wK.slice(0, iK),
+          aK = wK.slice(iK + 1);
+        KK.hasEdge(pK, aK) && KK.removeEdge(pK, aK)
+      })), XK.forEach((wK => {
         let {
-          clusterId: Bh,
-          subgraph: xh,
-          bounds: Vh,
-          removedNodes: kh,
-          removedEdges: Oh
-        } = bh;
-        var vh, Zh;
-        let Rh = hh.node(Bh),
-          nh = null != (vh = null == Rh ? void 0 : Rh.x) ? vh : 0,
-          oh = null != (Zh = null == Rh ? void 0 : Rh.y) ? Zh : 0,
-          Wh = (Vh.minX + Vh.maxX) / 2,
-          Th = (Vh.tb + Vh.fb) / 2;
-        kh.forEach((bh => {
+          clusterId: iK,
+          subgraph: pK,
+          bounds: aK,
+          removedNodes: AK,
+          removedEdges: XK
+        } = wK;
+        var VK, rK;
+        let QK = KK.node(iK),
+          WK = null != (VK = null == QK ? void 0 : QK.x) ? VK : 0,
+          UK = null != (rK = null == QK ? void 0 : QK.y) ? rK : 0,
+          vK = (aK.minX + aK.maxX) / 2,
+          sK = (aK.Ww + aK.Uw) / 2;
+        AK.forEach((wK => {
           let {
-            id: Bh,
-            node: xh,
-            parent: Vh
-          } = bh;
-          hh.setNode(Bh, xh), void 0 !== Vh && hh.setParent(Bh, Vh)
-        })), Oh.forEach((bh => {
+            id: iK,
+            node: pK,
+            parent: aK
+          } = wK;
+          KK.setNode(iK, pK), void 0 !== aK && KK.setParent(iK, aK)
+        })), XK.forEach((wK => {
           let {
-            edge: Bh,
-            label: xh
-          } = bh;
-          hh.setEdge(Bh, xh)
-        })), xh.nodes().forEach((bh => {
-          if (bh === Bh) return;
-          let Vh = xh.node(bh),
-            kh = hh.node(bh);
-          kh && Vh && "number" == typeof Vh.x && "number" == typeof Vh.y && (kh.x = nh + (Vh.x - Wh), kh.y = oh + (Vh.y - Th))
-        })), delete Rh._dagreClusterSubgraph
-      })), Vh.forEach((bh => {
-        var Bh, xh;
-        let Vh = hh.node(bh),
-          Oh = kh[bh];
-        if (Vh && Vh.rankdir && Vh._dagreClusterSubgraph && Oh) {
-          let kh = Vh._dagreClusterSubgraph,
-            vh = null != (Bh = Vh.x) ? Bh : 0,
-            Zh = null != (xh = Vh.y) ? xh : 0,
-            Rh = (Oh.minX + Oh.maxX) / 2,
-            nh = (Oh.tb + Oh.fb) / 2;
-          kh.nodes().forEach((Bh => {
-            if (Bh === bh) return;
-            let xh = kh.node(Bh),
-              Vh = hh.node(Bh);
-            if (Vh && xh && "number" == typeof xh.x && "number" == typeof xh.y) {
-              let hh = xh.x - Rh,
-                bh = xh.y - nh;
-              Vh.x = vh + hh, Vh.y = Zh + bh
+            edge: iK,
+            label: pK
+          } = wK;
+          KK.setEdge(iK, pK)
+        })), pK.nodes().forEach((wK => {
+          if (wK === iK) return;
+          let aK = pK.node(wK),
+            AK = KK.node(wK);
+          AK && aK && "number" == typeof aK.x && "number" == typeof aK.y && (AK.x = WK + (aK.x - vK), AK.y = UK + (aK.y - sK))
+        })), delete QK._dagreClusterSubgraph
+      })), aK.forEach((wK => {
+        var iK, pK;
+        let aK = KK.node(wK),
+          XK = AK[wK];
+        if (aK && aK.rankdir && aK._dagreClusterSubgraph && XK) {
+          let AK = aK._dagreClusterSubgraph,
+            VK = null != (iK = aK.x) ? iK : 0,
+            rK = null != (pK = aK.y) ? pK : 0,
+            QK = (XK.minX + XK.maxX) / 2,
+            WK = (XK.Ww + XK.Uw) / 2;
+          AK.nodes().forEach((iK => {
+            if (iK === wK) return;
+            let pK = AK.node(iK),
+              aK = KK.node(iK);
+            if (aK && pK && "number" == typeof pK.x && "number" == typeof pK.y) {
+              let KK = pK.x - QK,
+                wK = pK.y - WK;
+              aK.x = VK + KK, aK.y = rK + wK
             }
-          })), delete Vh._dagreClusterSubgraph
+          })), delete aK._dagreClusterSubgraph
         }
       }))
     }
 
-    function fB(hh, bh, Bh) {
-      let xh = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
-      var Vh, kh;
-      let Oh = !1 !== (null == Bh ? void 0 : Bh.useDynamic),
-        vh = Oh && null != (Vh = null == xh ? void 0 : xh.graph) ? Vh : null,
-        Zh = Oh && null != (kh = null == xh ? void 0 : xh.rawNodes) ? kh : null;
-      bh("    makeSpaceForEdgeLabels", (() => function(hh) {
-        let bh = hh.graph();
-        bh.ranksep /= 2, hh.edges().forEach((Bh => {
-          var xh;
-          let Vh = hh.edge(Bh);
-          Vh.minlen *= 2, "c" !== (null != (xh = Vh.labelpos) ? xh : "r").toLowerCase() && ("TB" === bh.rankdir || "BT" === bh.rankdir ? Vh.width += Vh.labeloffset : Vh.height += Vh.labeloffset)
+    function Pi(KK, wK, iK) {
+      let pK = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : null;
+      var aK, AK;
+      let XK = !1 !== (null == iK ? void 0 : iK.useDynamic),
+        VK = XK && null != (aK = null == pK ? void 0 : pK.graph) ? aK : null,
+        rK = XK && null != (AK = null == pK ? void 0 : pK.rawNodes) ? AK : null;
+      wK("    makeSpaceForEdgeLabels", (() => function(KK) {
+        let wK = KK.graph();
+        wK.ranksep /= 2, KK.edges().forEach((iK => {
+          var pK;
+          let aK = KK.edge(iK);
+          aK.minlen *= 2, "c" !== (null != (pK = aK.labelpos) ? pK : "r").toLowerCase() && ("TB" === wK.rankdir || "BT" === wK.rankdir ? aK.width += aK.labeloffset : aK.height += aK.labeloffset)
         }))
-      }(hh))), bh("    removeSelfEdges", (() => function(hh) {
-        hh.edges().forEach((bh => {
-          if (bh.v === bh.w) {
-            let Bh = hh.node(bh.v);
-            Bh.selfEdges || (Bh.selfEdges = []), Bh.selfEdges.push({
-              e: bh,
-              label: hh.edge(bh)
-            }), hh.removeEdge(bh)
+      }(KK))), wK("    removeSelfEdges", (() => function(KK) {
+        KK.edges().forEach((wK => {
+          if (wK.v === wK.w) {
+            let iK = KK.node(wK.v);
+            iK.selfEdges || (iK.selfEdges = []), iK.selfEdges.push({
+              e: wK,
+              label: KK.edge(wK)
+            }), KK.removeEdge(wK)
           }
         }))
-      }(hh))), bh("    acyclic", (() => Tb(hh, vh))), bh("    nestingGraph.run", (() => qb(hh))), bh("    rank", (() => Nb(jh(hh)))), bh("    injectEdgeLabelProxies", (() => function(hh) {
-        hh.edges().forEach((bh => {
-          let Bh = hh.edge(bh);
-          if (Bh.width && Bh.height) {
-            let Bh = hh.node(bh.v),
-              xh = {
-                rank: (hh.node(bh.w).rank - Bh.rank) / 2 + Bh.rank,
-                e: bh
+      }(KK))), wK("    acyclic", (() => sw(KK, VK))), wK("    nestingGraph.run", (() => Fw(KK))), wK("    rank", (() => dw(yK(KK)))), wK("    injectEdgeLabelProxies", (() => function(KK) {
+        KK.edges().forEach((wK => {
+          let iK = KK.edge(wK);
+          if (iK.width && iK.height) {
+            let iK = KK.node(wK.v),
+              pK = {
+                rank: (KK.node(wK.w).rank - iK.rank) / 2 + iK.rank,
+                e: wK
               };
-            Dh(hh, "edge-proxy", xh, "_ep")
+            xK(KK, "edge-proxy", pK, "_ep")
           }
         }))
-      }(hh))), bh("    removeEmptyRanks", (() => function(hh) {
-        let bh = hh.nodes().map((bh => hh.node(bh).rank)).filter((hh => void 0 !== hh)),
-          Bh = rh(Math.min, bh),
-          xh = [];
-        hh.nodes().forEach((bh => {
-          let Vh = hh.node(bh).rank - Bh;
-          xh[Vh] || (xh[Vh] = []), xh[Vh].push(bh)
+      }(KK))), wK("    removeEmptyRanks", (() => function(KK) {
+        let wK = KK.nodes().map((wK => KK.node(wK).rank)).filter((KK => void 0 !== KK)),
+          iK = GK(Math.min, wK),
+          pK = [];
+        KK.nodes().forEach((wK => {
+          let aK = KK.node(wK).rank - iK;
+          pK[aK] || (pK[aK] = []), pK[aK].push(wK)
         }));
-        let Vh = 0,
-          kh = hh.graph().nodeRankFactor;
-        Array.from(xh).forEach(((bh, Bh) => {
-          void 0 === bh && Bh % kh !== 0 ? --Vh : void 0 !== bh && Vh && bh.forEach((bh => hh.node(bh).rank += Vh))
+        let aK = 0,
+          AK = KK.graph().nodeRankFactor;
+        Array.from(pK).forEach(((wK, iK) => {
+          void 0 === wK && iK % AK !== 0 ? --aK : void 0 !== wK && aK && wK.forEach((wK => KK.node(wK).rank += aK))
         }))
-      }(hh))), bh("    nestingGraph.cleanup", (() => function(hh) {
-        let bh = hh.graph();
-        hh.removeNode(bh.nestingRoot), delete bh.nestingRoot, hh.edges().forEach((bh => {
-          hh.edge(bh).nestingEdge && hh.removeEdge(bh)
+      }(KK))), wK("    nestingGraph.cleanup", (() => function(KK) {
+        let wK = KK.graph();
+        KK.removeNode(wK.nestingRoot), delete wK.nestingRoot, KK.edges().forEach((wK => {
+          KK.edge(wK).nestingEdge && KK.removeEdge(wK)
         }))
-      }(hh))), bh("    normalizeRanks", (() => function(hh) {
-        let bh = hh.nodes().map((bh => {
-            let Bh = hh.node(bh).rank;
-            return void 0 === Bh ? Number.MAX_VALUE : Bh
+      }(KK))), wK("    normalizeRanks", (() => function(KK) {
+        let wK = KK.nodes().map((wK => {
+            let iK = KK.node(wK).rank;
+            return void 0 === iK ? Number.MAX_VALUE : iK
           })),
-          Bh = rh(Math.min, bh);
-        hh.nodes().forEach((bh => {
-          let xh = hh.node(bh);
-          Object.hasOwn(xh, "rank") && (xh.rank -= Bh)
+          iK = GK(Math.min, wK);
+        KK.nodes().forEach((wK => {
+          let pK = KK.node(wK);
+          Object.hasOwn(pK, "rank") && (pK.rank -= iK)
         }))
-      }(hh))), bh("    assignRankMinMax", (() => function(hh) {
-        let bh = 0;
-        hh.nodes().forEach((Bh => {
-          let xh = hh.node(Bh);
-          xh.borderTop && (xh.minRank = hh.node(xh.borderTop).rank, xh.maxRank = hh.node(xh.borderBottom).rank, bh = Math.max(bh, xh.maxRank))
-        })), hh.graph().maxRank = bh
-      }(hh))), bh("    removeEdgeLabelProxies", (() => function(hh) {
-        hh.nodes().forEach((bh => {
-          let Bh = hh.node(bh);
-          if ("edge-proxy" === Bh.dummy) {
-            let xh = Bh;
-            hh.edge(xh.e).labelRank = Bh.rank, hh.removeNode(bh)
+      }(KK))), wK("    assignRankMinMax", (() => function(KK) {
+        let wK = 0;
+        KK.nodes().forEach((iK => {
+          let pK = KK.node(iK);
+          pK.borderTop && (pK.minRank = KK.node(pK.borderTop).rank, pK.maxRank = KK.node(pK.borderBottom).rank, wK = Math.max(wK, pK.maxRank))
+        })), KK.graph().maxRank = wK
+      }(KK))), wK("    removeEdgeLabelProxies", (() => function(KK) {
+        KK.nodes().forEach((wK => {
+          let iK = KK.node(wK);
+          if ("edge-proxy" === iK.dummy) {
+            let pK = iK;
+            KK.edge(pK.e).labelRank = iK.rank, KK.removeNode(wK)
           }
         }))
-      }(hh))), bh("    normalize.run", (() => Hb(hh))), bh("    parentDummyChains", (() => sb(hh))), bh("    addBorderSegments", (() => cb(hh))), bh("    order", (() => BB(hh, Bh, Zh))), bh("    insertSelfEdges", (() => function(hh) {
-        Gh(hh).forEach((bh => {
-          let Bh = 0;
-          bh.forEach(((bh, xh) => {
-            let Vh = hh.node(bh);
-            "number" != typeof Vh.rank && (Vh.rank = 0), Vh.order = xh + Bh, (Vh.selfEdges || []).forEach((bh => {
-              Dh(hh, "selfedge", {
-                width: bh.label.width,
-                height: bh.label.height,
-                rank: Vh.rank,
-                order: xh + ++Bh,
-                e: bh.e,
-                edgeLabel: bh.label
-              }, "_se"), (!Array.isArray(bh.label.points) || 7 !== bh.label.points.length) && (bh.label.points = [{
+      }(KK))), wK("    normalize.run", (() => jw(KK))), wK("    parentDummyChains", (() => ow(KK))), wK("    addBorderSegments", (() => xw(KK))), wK("    order", (() => ai(KK, iK, rK))), wK("    insertSelfEdges", (() => function(KK) {
+        SK(KK).forEach((wK => {
+          let iK = 0;
+          wK.forEach(((wK, pK) => {
+            let aK = KK.node(wK);
+            "number" != typeof aK.rank && (aK.rank = 0), aK.order = pK + iK, (aK.selfEdges || []).forEach((wK => {
+              xK(KK, "selfedge", {
+                width: wK.label.width,
+                height: wK.label.height,
+                rank: aK.rank,
+                order: pK + ++iK,
+                e: wK.e,
+                edgeLabel: wK.label
+              }, "_se"), (!Array.isArray(wK.label.points) || 7 !== wK.label.points.length) && (wK.label.points = [{
                 x: 0,
                 y: -10
               }, {
@@ -2328,199 +2328,199 @@ export const modules = {
                 x: 0,
                 y: 0
               }])
-            })), delete Vh.selfEdges
+            })), delete aK.selfEdges
           }))
         }))
-      }(hh))), bh("    adjustCoordinateSystem", (() => function(hh) {
-        var bh;
-        let Bh = null == (bh = hh.graph().rankdir) ? void 0 : bh.toLowerCase();
-        ("lr" === Bh || "rl" === Bh) && eb(hh)
-      }(hh))), bh("    position", (() => oB(hh, Bh.corePath))), bh("    positionSelfEdges", (() => function(hh) {
-        hh.nodes().forEach((bh => {
-          let Bh = hh.node(bh),
-            xh = hh => "number" == typeof hh && isFinite(hh);
-          if ("selfedge" === Bh.dummy) {
-            let Vh = Bh,
-              kh = hh.node(Vh.e.v),
-              Oh = xh(null == kh ? void 0 : kh.x) ? kh.x : 0,
-              vh = xh(null == kh ? void 0 : kh.y) ? kh.y : 0,
-              Zh = xh(null == kh ? void 0 : kh.width) ? kh.width : 0,
-              Rh = xh(null == kh ? void 0 : kh.height) ? kh.height : 0,
-              nh = xh(Bh.x) ? Bh.x : Oh,
-              oh = xh(Bh.y) ? Bh.y : vh,
-              Wh = Zh / 2,
-              Th = Rh / 2;
-            Vh.edgeLabel.points = [{
-              x: nh + Wh,
-              y: oh - Th
+      }(KK))), wK("    adjustCoordinateSystem", (() => function(KK) {
+        var wK;
+        let iK = null == (wK = KK.graph().rankdir) ? void 0 : wK.toLowerCase();
+        ("lr" === iK || "rl" === iK) && Sw(KK)
+      }(KK))), wK("    position", (() => si(KK, iK.corePath))), wK("    positionSelfEdges", (() => function(KK) {
+        KK.nodes().forEach((wK => {
+          let iK = KK.node(wK),
+            pK = KK => "number" == typeof KK && isFinite(KK);
+          if ("selfedge" === iK.dummy) {
+            let aK = iK,
+              AK = KK.node(aK.e.v),
+              XK = pK(null == AK ? void 0 : AK.x) ? AK.x : 0,
+              VK = pK(null == AK ? void 0 : AK.y) ? AK.y : 0,
+              rK = pK(null == AK ? void 0 : AK.width) ? AK.width : 0,
+              QK = pK(null == AK ? void 0 : AK.height) ? AK.height : 0,
+              WK = pK(iK.x) ? iK.x : XK,
+              UK = pK(iK.y) ? iK.y : VK,
+              vK = rK / 2,
+              sK = QK / 2;
+            aK.edgeLabel.points = [{
+              x: WK + vK,
+              y: UK - sK
             }, {
-              x: nh + Wh,
-              y: oh - Th
+              x: WK + vK,
+              y: UK - sK
             }, {
-              x: nh,
-              y: oh
+              x: WK,
+              y: UK
             }, {
-              x: nh - Wh,
-              y: oh + Th
+              x: WK - vK,
+              y: UK + sK
             }, {
-              x: nh - Wh,
-              y: oh + Th
+              x: WK - vK,
+              y: UK + sK
             }, {
-              x: nh,
-              y: oh
+              x: WK,
+              y: UK
             }, {
-              x: nh,
-              y: oh
-            }], Vh.edgeLabel.x = nh, Vh.edgeLabel.y = oh, hh.setEdge(Vh.e, Vh.edgeLabel), hh.removeNode(bh)
-          } else Bh && Array.isArray(Bh.selfEdges) && Bh.selfEdges.forEach((hh => {
-            if (!Array.isArray(hh.label.points) || 7 !== hh.label.points.length) {
-              let bh = xh(Bh.x) ? Bh.x : 0,
-                Vh = xh(Bh.y) ? Bh.y : 0,
-                kh = (xh(Bh.width) ? Bh.width : 0) / 2,
-                Oh = (xh(Bh.height) ? Bh.height : 0) / 2;
-              hh.label.points = [{
-                x: bh + kh,
-                y: Vh - Oh
+              x: WK,
+              y: UK
+            }], aK.edgeLabel.x = WK, aK.edgeLabel.y = UK, KK.setEdge(aK.e, aK.edgeLabel), KK.removeNode(wK)
+          } else iK && Array.isArray(iK.selfEdges) && iK.selfEdges.forEach((KK => {
+            if (!Array.isArray(KK.label.points) || 7 !== KK.label.points.length) {
+              let wK = pK(iK.x) ? iK.x : 0,
+                aK = pK(iK.y) ? iK.y : 0,
+                AK = (pK(iK.width) ? iK.width : 0) / 2,
+                XK = (pK(iK.height) ? iK.height : 0) / 2;
+              KK.label.points = [{
+                x: wK + AK,
+                y: aK - XK
               }, {
-                x: bh + kh,
-                y: Vh - Oh
+                x: wK + AK,
+                y: aK - XK
               }, {
-                x: bh,
-                y: Vh
+                x: wK,
+                y: aK
               }, {
-                x: bh - kh,
-                y: Vh + Oh
+                x: wK - AK,
+                y: aK + XK
               }, {
-                x: bh - kh,
-                y: Vh + Oh
+                x: wK - AK,
+                y: aK + XK
               }, {
-                x: bh,
-                y: Vh
+                x: wK,
+                y: aK
               }, {
-                x: bh,
-                y: Vh
+                x: wK,
+                y: aK
               }]
             }
           }))
         }))
-      }(hh)));
-      let Rh = JSON.parse(JSON.stringify(hh._nodes));
-      return bh("    removeBorderNodes", (() => function(hh) {
-        hh.nodes().forEach((bh => {
-          if (hh.children(bh).length) {
-            let Bh = hh.node(bh),
-              xh = hh.node(Bh.borderTop),
-              Vh = hh.node(Bh.borderBottom),
-              kh = hh.node(Bh.borderLeft[Bh.borderLeft.length - 1]),
-              Oh = hh.node(Bh.borderRight[Bh.borderRight.length - 1]);
-            Bh.width = Math.abs(Oh.x - kh.x), Bh.height = Math.abs(Vh.y - xh.y), Bh.x = kh.x + Bh.width / 2, Bh.y = xh.y + Bh.height / 2
+      }(KK)));
+      let QK = JSON.parse(JSON.stringify(KK._nodes));
+      return wK("    removeBorderNodes", (() => function(KK) {
+        KK.nodes().forEach((wK => {
+          if (KK.children(wK).length) {
+            let iK = KK.node(wK),
+              pK = KK.node(iK.borderTop),
+              aK = KK.node(iK.borderBottom),
+              AK = KK.node(iK.borderLeft[iK.borderLeft.length - 1]),
+              XK = KK.node(iK.borderRight[iK.borderRight.length - 1]);
+            iK.width = Math.abs(XK.x - AK.x), iK.height = Math.abs(aK.y - pK.y), iK.x = AK.x + iK.width / 2, iK.y = pK.y + iK.height / 2
           }
-        })), hh.nodes().forEach((bh => {
-          "border" === hh.node(bh).dummy && hh.removeNode(bh)
+        })), KK.nodes().forEach((wK => {
+          "border" === KK.node(wK).dummy && KK.removeNode(wK)
         }))
-      }(hh))), bh("    normalize.undo", (() => function(hh) {
-        hh.graph().dummyChains.forEach((bh => {
-          let Bh, xh = hh.node(bh),
-            Vh = xh.edgeLabel;
-          for (hh.setEdge(xh.edgeObj, Vh); xh.dummy;) Bh = hh.successors(bh)[0], hh.removeNode(bh), Vh.points.push({
-            x: xh.x,
-            y: xh.y
-          }), "edge-label" === xh.dummy && (Vh.x = xh.x, Vh.y = xh.y, Vh.width = xh.width, Vh.height = xh.height), bh = Bh, xh = hh.node(bh)
+      }(KK))), wK("    normalize.undo", (() => function(KK) {
+        KK.graph().dummyChains.forEach((wK => {
+          let iK, pK = KK.node(wK),
+            aK = pK.edgeLabel;
+          for (KK.setEdge(pK.edgeObj, aK); pK.dummy;) iK = KK.successors(wK)[0], KK.removeNode(wK), aK.points.push({
+            x: pK.x,
+            y: pK.y
+          }), "edge-label" === pK.dummy && (aK.x = pK.x, aK.y = pK.y, aK.width = pK.width, aK.height = pK.height), wK = iK, pK = KK.node(wK)
         }))
-      }(hh))), bh("    fixupEdgeLabelCoords", (() => function(hh) {
-        hh.edges().forEach((bh => {
-          let Bh = hh.edge(bh);
-          if (Object.hasOwn(Bh, "x")) switch (("l" === Bh.labelpos || "r" === Bh.labelpos) && (Bh.width -= Bh.labeloffset), Bh.labelpos) {
+      }(KK))), wK("    fixupEdgeLabelCoords", (() => function(KK) {
+        KK.edges().forEach((wK => {
+          let iK = KK.edge(wK);
+          if (Object.hasOwn(iK, "x")) switch (("l" === iK.labelpos || "r" === iK.labelpos) && (iK.width -= iK.labeloffset), iK.labelpos) {
             case "l":
-              Bh.x -= Bh.width / 2 + Bh.labeloffset;
+              iK.x -= iK.width / 2 + iK.labeloffset;
               break;
             case "r":
-              Bh.x += Bh.width / 2 + Bh.labeloffset
+              iK.x += iK.width / 2 + iK.labeloffset
           }
         }))
-      }(hh))), bh("    undoCoordinateSystem", (() => jb(hh))), bh("    translateGraph", (() => function(hh) {
-        let bh = Number.POSITIVE_INFINITY,
-          Bh = 0,
-          xh = Number.POSITIVE_INFINITY,
-          Vh = 0,
-          kh = hh.graph(),
-          Oh = kh.marginx || 0,
-          vh = kh.marginy || 0;
+      }(KK))), wK("    undoCoordinateSystem", (() => zw(KK))), wK("    translateGraph", (() => function(KK) {
+        let wK = Number.POSITIVE_INFINITY,
+          iK = 0,
+          pK = Number.POSITIVE_INFINITY,
+          aK = 0,
+          AK = KK.graph(),
+          XK = AK.marginx || 0,
+          VK = AK.marginy || 0;
 
-        function Zh(hh) {
-          let kh = hh.x,
-            Oh = hh.y,
-            vh = hh.width,
-            Zh = hh.height;
-          bh = Math.min(bh, kh - vh / 2), Bh = Math.max(Bh, kh + vh / 2), xh = Math.min(xh, Oh - Zh / 2), Vh = Math.max(Vh, Oh + Zh / 2)
+        function rK(KK) {
+          let AK = KK.x,
+            XK = KK.y,
+            VK = KK.width,
+            rK = KK.height;
+          wK = Math.min(wK, AK - VK / 2), iK = Math.max(iK, AK + VK / 2), pK = Math.min(pK, XK - rK / 2), aK = Math.max(aK, XK + rK / 2)
         }
-        hh.nodes().forEach((bh => Zh(hh.node(bh)))), hh.edges().forEach((bh => {
-          let Bh = hh.edge(bh);
-          Object.hasOwn(Bh, "x") && Zh(Bh)
-        })), bh -= Oh, xh -= vh, hh.nodes().forEach((Bh => {
-          let Vh = hh.node(Bh);
-          Vh.x -= bh, Vh.y -= xh
-        })), hh.edges().forEach((Bh => {
-          let Vh = hh.edge(Bh);
-          Vh.points.forEach((hh => {
-            hh.x -= bh, hh.y -= xh
-          })), Object.hasOwn(Vh, "x") && (Vh.x -= bh), Object.hasOwn(Vh, "y") && (Vh.y -= xh)
-        })), kh.width = Bh - bh + Oh, kh.height = Vh - xh + vh
-      }(hh))), bh("    assignNodeIntersects", (() => function(hh) {
-        hh.edges().forEach((bh => {
-          if (bh.v === bh.w) return;
-          let Bh, xh, Vh = hh.edge(bh),
-            kh = hh.node(bh.v),
-            Oh = hh.node(bh.w);
-          Vh.points ? (Bh = Vh.points[0], xh = Vh.points[Vh.points.length - 1]) : (Vh.points = [], Bh = Oh, xh = kh), Vh.points.unshift(eh(kh, Bh)), Vh.points.push(eh(Oh, xh))
+        KK.nodes().forEach((wK => rK(KK.node(wK)))), KK.edges().forEach((wK => {
+          let iK = KK.edge(wK);
+          Object.hasOwn(iK, "x") && rK(iK)
+        })), wK -= XK, pK -= VK, KK.nodes().forEach((iK => {
+          let aK = KK.node(iK);
+          aK.x -= wK, aK.y -= pK
+        })), KK.edges().forEach((iK => {
+          let aK = KK.edge(iK);
+          aK.points.forEach((KK => {
+            KK.x -= wK, KK.y -= pK
+          })), Object.hasOwn(aK, "x") && (aK.x -= wK), Object.hasOwn(aK, "y") && (aK.y -= pK)
+        })), AK.width = iK - wK + XK, AK.height = aK - pK + VK
+      }(KK))), wK("    assignNodeIntersects", (() => function(KK) {
+        KK.edges().forEach((wK => {
+          if (wK.v === wK.w) return;
+          let iK, pK, aK = KK.edge(wK),
+            AK = KK.node(wK.v),
+            XK = KK.node(wK.w);
+          aK.points ? (iK = aK.points[0], pK = aK.points[aK.points.length - 1]) : (aK.points = [], iK = XK, pK = AK), aK.points.unshift(zK(AK, iK)), aK.points.push(zK(XK, pK))
         }))
-      }(hh))), bh("    reversePoints", (() => function(hh) {
-        hh.edges().forEach((bh => {
-          let Bh = hh.edge(bh);
-          Bh.reversed && Bh.points.reverse()
+      }(KK))), wK("    reversePoints", (() => function(KK) {
+        KK.edges().forEach((wK => {
+          let iK = KK.edge(wK);
+          iK.reversed && iK.points.reverse()
         }))
-      }(hh))), bh("    acyclic.undo", (() => function(hh) {
-        hh.edges().forEach((bh => {
-          let Bh = hh.edge(bh);
-          if (Bh.reversed) {
-            hh.removeEdge(bh);
-            let xh = Bh.forwardName;
-            delete Bh.reversed, delete Bh.forwardName, hh.setEdge(bh.w, bh.v, Bh, xh)
+      }(KK))), wK("    acyclic.undo", (() => function(KK) {
+        KK.edges().forEach((wK => {
+          let iK = KK.edge(wK);
+          if (iK.reversed) {
+            KK.removeEdge(wK);
+            let pK = iK.forwardName;
+            delete iK.reversed, delete iK.forwardName, KK.setEdge(wK.w, wK.v, iK, pK)
           }
         }))
-      }(hh))), {
-        graph: hh,
-        rawNodes: Rh
+      }(KK))), {
+        graph: KK,
+        rawNodes: QK
       }
     }
 
-    function XB(hh, bh) {
-      hh.nodes().forEach((Bh => {
-        let xh = hh.node(Bh),
-          Vh = bh.node(Bh);
-        xh && (xh.x = Vh.x, xh.y = Vh.y, xh.order = Vh.order, xh.rank = Vh.rank, bh.children(Bh).length && (xh.width = Vh.width, xh.height = Vh.height))
-      })), hh.edges().forEach((Bh => {
-        let xh = hh.edge(Bh),
-          Vh = bh.edge(Bh);
-        xh.points = Vh.points, Object.hasOwn(Vh, "x") && (xh.x = Vh.x, xh.y = Vh.y)
-      })), hh.graph().width = bh.graph().width, hh.graph().height = bh.graph().height
+    function ui(KK, wK) {
+      KK.nodes().forEach((iK => {
+        let pK = KK.node(iK),
+          aK = wK.node(iK);
+        pK && (pK.x = aK.x, pK.y = aK.y, pK.order = aK.order, pK.rank = aK.rank, wK.children(iK).length && (pK.width = aK.width, pK.height = aK.height))
+      })), KK.edges().forEach((iK => {
+        let pK = KK.edge(iK),
+          aK = wK.edge(iK);
+        pK.points = aK.points, Object.hasOwn(aK, "x") && (pK.x = aK.x, pK.y = aK.y)
+      })), KK.graph().width = wK.graph().width, KK.graph().height = wK.graph().height
     }
-    var KB = ["nodesep", "edgesep", "ranksep", "marginx", "marginy"],
-      mB = {
+    var Yi = ["nodesep", "edgesep", "ranksep", "marginx", "marginy"],
+      qi = {
         ranksep: 50,
         edgesep: 20,
         nodesep: 50,
         rankdir: "TB",
         rankalign: "center"
       },
-      wB = ["acyclicer", "ranker", "rankdir", "align", "rankalign"],
-      lB = ["width", "height", "rank"],
-      CB = {
+      gi = ["acyclicer", "ranker", "rankdir", "align", "rankalign"],
+      Ii = ["width", "height", "rank"],
+      Li = {
         width: 0,
         height: 0
       },
-      iB = ["minlen", "weight", "width", "height", "labeloffset"],
-      YB = {
+      Hi = ["minlen", "weight", "width", "height", "labeloffset"],
+      Ni = {
         minlen: 1,
         weight: 1,
         width: 0,
@@ -2528,73 +2528,73 @@ export const modules = {
         labeloffset: 10,
         labelpos: "r"
       },
-      QB = ["labelpos"];
+      bi = ["labelpos"];
 
-    function LB(hh) {
-      let bh = new ch({
+    function Ci(KK) {
+      let wK = new ZK({
           multigraph: !0,
           compound: !0
         }),
-        Bh = dB(hh.graph());
-      return bh.setGraph(Object.assign({}, mB, pB(Bh, KB), bb(Bh, wB))), hh.nodes().forEach((Bh => {
-        let xh = pB(dB(hh.node(Bh)), lB);
-        Object.keys(CB).forEach((hh => {
-          void 0 === xh[hh] && (xh[hh] = CB[hh])
-        })), bh.setNode(Bh, xh);
-        let Vh = hh.parent(Bh);
-        void 0 !== Vh && bh.setParent(Bh, Vh)
-      })), hh.edges().forEach((Bh => {
-        let xh = dB(hh.edge(Bh));
-        bh.setEdge(Bh, Object.assign({}, YB, pB(xh, iB), bb(xh, QB)))
-      })), bh
+        iK = Ji(KK.graph());
+      return wK.setGraph(Object.assign({}, qi, Di(iK, Yi), ww(iK, gi))), KK.nodes().forEach((iK => {
+        let pK = Di(Ji(KK.node(iK)), Ii);
+        Object.keys(Li).forEach((KK => {
+          void 0 === pK[KK] && (pK[KK] = Li[KK])
+        })), wK.setNode(iK, pK);
+        let aK = KK.parent(iK);
+        void 0 !== aK && wK.setParent(iK, aK)
+      })), KK.edges().forEach((iK => {
+        let pK = Ji(KK.edge(iK));
+        wK.setEdge(iK, Object.assign({}, Ni, Di(pK, Hi), ww(pK, bi)))
+      })), wK
     }
 
-    function pB(hh, bh) {
-      return Bb(bb(hh, bh), Number)
+    function Di(KK, wK) {
+      return iw(ww(KK, wK), Number)
     }
 
-    function dB(hh) {
-      let bh = {};
-      return hh && Object.entries(hh).forEach((hh => {
-        let [Bh, xh] = hh;
-        "string" == typeof Bh && (Bh = Bh.toLowerCase()), bh[Bh] = xh
-      })), bh
+    function Ji(KK) {
+      let wK = {};
+      return KK && Object.entries(KK).forEach((KK => {
+        let [iK, pK] = KK;
+        "string" == typeof iK && (iK = iK.toLowerCase()), wK[iK] = pK
+      })), wK
     }
 
-    function IB(hh) {
-      let bh = Gh(hh),
-        Bh = new ch({
+    function Mi(KK) {
+      let wK = SK(KK),
+        iK = new ZK({
           compound: !0,
           multigraph: !0
         }).setGraph({});
-      return hh.nodes().forEach((bh => {
-        Bh.setNode(bh, {
-          label: bh
-        }), Bh.setParent(bh, "layer" + hh.node(bh).rank)
-      })), hh.edges().forEach((hh => Bh.setEdge(hh.v, hh.w, {}, hh.name))), bh.forEach(((hh, bh) => {
-        let xh = "layer" + bh;
-        Bh.setNode(xh, {
+      return KK.nodes().forEach((wK => {
+        iK.setNode(wK, {
+          label: wK
+        }), iK.setParent(wK, "layer" + KK.node(wK).rank)
+      })), KK.edges().forEach((KK => iK.setEdge(KK.v, KK.w, {}, KK.name))), wK.forEach(((KK, wK) => {
+        let pK = "layer" + wK;
+        iK.setNode(pK, {
           rank: "same"
-        }), hh.reduce(((hh, bh) => (Bh.setEdge(hh, bh, {
+        }), KK.reduce(((KK, wK) => (iK.setEdge(KK, wK, {
           style: "invis"
-        }), bh)))
-      })), Bh
+        }), wK)))
+      })), iK
     }
-    var JB = {
-        time: Ah,
-        notime: Mh
+    var Oi = {
+        time: kK,
+        notime: lK
       },
-      SB = {
-        graphlib: kh,
-        version: kb,
-        layout: TB,
-        debug: IB,
+      di = {
+        graphlib: AK,
+        version: Aw,
+        layout: ti,
+        debug: Mi,
         util: {
-          time: Ah,
-          notime: Mh
+          time: kK,
+          notime: lK
         }
       }
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const KK in modules) Object.freeze(modules[KK]);

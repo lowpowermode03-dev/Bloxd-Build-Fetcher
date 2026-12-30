@@ -1,72 +1,72 @@
 export const id = 124;
 export const ids = [124];
 export const modules = {
-  8393: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      $: () => nb,
-      B: () => Kh,
-      Cb: () => jh,
-      Cc: () => qh,
-      D: () => Xh,
-      Eb: () => Gh,
-      Ec: () => zh,
-      F: () => Sh,
-      G: () => vb,
-      Hc: () => kb,
-      Ib: () => yh,
-      Ic: () => Vh,
-      J: () => Hh,
-      K: () => sh,
-      Kb: () => eh,
-      Lb: () => Ph,
-      M: () => Ob,
-      Mc: () => Rb,
-      N: () => fh,
-      Ob: () => Vb,
-      Q: () => Fh,
-      R: () => gh,
-      Rb: () => Bb,
-      Ub: () => uh,
-      V: () => Oh,
-      W: () => vh,
-      Wb: () => rh,
-      Y: () => xh,
-      Z: () => kh,
-      Zb: () => Mh,
-      _: () => ah,
-      bc: () => Uh,
-      cb: () => Wh,
-      d: () => Yh,
-      eb: () => Th,
-      ec: () => ph,
-      fb: () => oh,
-      g: () => ih,
-      ic: () => dh,
-      jb: () => nh,
-      k: () => lh,
-      l: () => Ch,
-      lb: () => Zh,
-      mc: () => Dh,
-      n: () => mh,
-      nc: () => ch,
-      o: () => wh,
-      pb: () => Nh,
-      pc: () => Ah,
-      q: () => th,
-      t: () => Jh,
-      tb: () => Rh,
-      tc: () => xb,
-      v: () => Ih,
-      vb: () => Lh,
-      wc: () => Eh,
-      xc: () => hb,
-      y: () => Zb,
-      yb: () => Qh,
-      yc: () => bb
+  8645: (KK, wK, iK) => {
+    iK.d(wK, {
+      $: () => dK,
+      $b: () => BK,
+      A: () => PK,
+      Bb: () => OK,
+      Cc: () => Kw,
+      D: () => cK,
+      Db: () => QK,
+      Ec: () => ww,
+      F: () => JK,
+      Hb: () => hK,
+      Hc: () => oK,
+      Ib: () => HK,
+      J: () => Vw,
+      Jb: () => yK,
+      Kc: () => FK,
+      L: () => jK,
+      Lc: () => Aw,
+      Mb: () => SK,
+      N: () => eK,
+      Nc: () => aK,
+      Ob: () => mK,
+      Qc: () => Qw,
+      R: () => Xw,
+      Sb: () => zK,
+      Tb: () => TK,
+      Ub: () => aw,
+      V: () => RK,
+      X: () => fK,
+      Yb: () => iw,
+      ac: () => GK,
+      cb: () => XK,
+      dc: () => lK,
+      e: () => LK,
+      g: () => IK,
+      gb: () => VK,
+      hc: () => EK,
+      i: () => qK,
+      jb: () => pK,
+      k: () => gK,
+      lc: () => NK,
+      mb: () => AK,
+      nb: () => MK,
+      o: () => uK,
+      ob: () => Ww,
+      oc: () => bK,
+      p: () => YK,
+      pc: () => xK,
+      q: () => tK,
+      qb: () => vK,
+      s: () => DK,
+      sc: () => ZK,
+      tb: () => sK,
+      u: () => CK,
+      vb: () => UK,
+      w: () => rw,
+      wc: () => kK,
+      xb: () => WK,
+      xc: () => pw,
+      yb: () => rK,
+      zc: () => nK
     });
-    const xh = 42,
-      Vh = 33.333333333333336,
-      kh = {
+    const pK = 42,
+      aK = 33.333333333333336,
+      AK = {
         AbiVersion: 0,
         Status: 1,
         LastError: 2,
@@ -110,30 +110,30 @@ export const modules = {
         UploadLargestImage: 40,
         GrowthCopyBytes: 41
       },
-      Oh = {
+      XK = {
         NotYet: 0,
         Drawn: 1,
         Backstop: 2,
         HeldBackstop: 3
       },
-      vh = {
+      VK = {
         NotDrawn: 0,
         Drawn: 1,
         Paced: 2
       },
-      Zh = {
+      rK = {
         Refused: 0,
         Drawn: 1,
         Paced: 2,
         NotDrawn: 3
       },
-      Rh = {
+      QK = {
         AheadMask: 15,
         Defaulted: 128,
         LagsShift: 8,
         CountMask: 4095
       },
-      nh = {
+      WK = {
         TerrainDrawn: 1,
         ChunkRequested: 2,
         ChunkStored: 4,
@@ -145,13 +145,13 @@ export const modules = {
         PlacedLateNear: 1024,
         PlacedLateFar: 2048
       },
-      oh = {
+      UK = {
         PlayerBound: 32,
         JoinPreload: 64,
         ProgramsAlone: 4096
       },
-      Wh = 22,
-      Th = {
+      vK = 22,
+      sK = {
         ChunksReceived: 0,
         ChunksStored: 1,
         JobsSent: 2,
@@ -175,13 +175,13 @@ export const modules = {
         ChunksWanted: 20,
         JobsQueued: 21
       },
-      Hh = {
+      jK = {
         Look: 0,
         Remesh: 1,
         CameraSet: 2,
         Break: 3
       },
-      th = {
+      tK = {
         Block: 0,
         CanChange: 1,
         Rule: 2,
@@ -194,27 +194,27 @@ export const modules = {
         BreakHeld: 16,
         Words: 17
       },
-      fh = {
+      RK = {
         Default: 0,
         Cell: 1,
         Area: 2,
         Type: 3
       },
-      Xh = {
+      cK = {
         Length: 1,
         NotFinite: 2,
         ZeroDirection: 3,
         OutOfRange: 4,
         UnknownKind: 5
       },
-      Kh = {
+      PK = {
         SetCamDir: 1,
         SetCameraZoom: 2,
         PlayerZoom: 3,
         ForcedDirection: 4,
         ScriptedPose: 449
       },
-      mh = {
+      uK = {
         Leaves: 1,
         SnowDrop: 2,
         SnowFlurry: 4,
@@ -225,7 +225,7 @@ export const modules = {
         CrystalGlint: 128,
         OreGlint: 256
       },
-      wh = {
+      YK = {
         LabLow: 0,
         Default: 1,
         High: 2,
@@ -233,17 +233,17 @@ export const modules = {
         Phone: 4,
         PhoneLowPack: 5
       },
-      lh = {
+      qK = {
         LowPack: 0,
         Phone: 0,
         PhoneLowPack: 0
       },
-      Ch = 16,
-      ih = 524288,
-      Yh = 1048576,
-      Qh = 8,
-      Lh = 1,
-      ph = {
+      gK = 16,
+      IK = 524288,
+      LK = 1048576,
+      HK = 8,
+      hK = 1,
+      NK = {
         Edit: 0,
         Sent: 1,
         Done: 2,
@@ -254,22 +254,22 @@ export const modules = {
         Stale: 7,
         Audit: 8
       },
-      dh = {
+      bK = {
         Empty: 1,
         OldGeneration: 2,
         Waiting: 4,
         KeptLast: 8
       },
-      Ih = 6,
-      Jh = 1,
-      Sh = {
+      CK = 6,
+      DK = 1,
+      JK = {
         SetCamDir: 0,
         Forced: 1,
         ScriptedTake: 2,
         ScriptedPose: 3,
         ScriptedRelease: 4
       },
-      ah = {
+      MK = {
         KeyDown: 1,
         KeyUp: 2,
         MouseMove: 3,
@@ -297,12 +297,12 @@ export const modules = {
         PadLook: 25,
         EnvPrefs: 32
       },
-      Nh = {
+      OK = {
         Frame: 1,
         Open: 2,
         Close: 3
       },
-      gh = {
+      dK = {
         RawMessage: 1,
         CoreErrors: 2,
         LocalHurt: 16,
@@ -356,7 +356,7 @@ export const modules = {
         RenderReload: 3,
         TerrainTexturesWanted: 4
       },
-      Fh = {
+      fK = {
         EntityInfo: 1,
         EntityTable: 2,
         CoreErrors: 4,
@@ -366,10 +366,10 @@ export const modules = {
         PlayerHud: 64,
         GameCalls: 128
       },
-      sh = 4,
-      qh = 4,
-      zh = 65535,
-      ch = {
+      eK = 4,
+      oK = 4,
+      FK = 65535,
+      ZK = {
         Open: 1,
         TooLarge: 2,
         NothingStaged: 3,
@@ -382,7 +382,7 @@ export const modules = {
         ModuleTrap: 10,
         Port: 11
       },
-      Dh = {
+      xK = {
         Busy: 0,
         Range: 1,
         OtherBody: 2,
@@ -390,12 +390,12 @@ export const modules = {
         Corrupt: 4,
         Ended: 5
       },
-      jh = 88,
-      eh = 0,
-      Gh = 24,
-      yh = 48,
-      Ph = 80,
-      rh = {
+      yK = 88,
+      zK = 0,
+      SK = 24,
+      mK = 48,
+      TK = 80,
+      GK = {
         FilePartDone: 526,
         FileDone: 527,
         Control: 528,
@@ -406,18 +406,18 @@ export const modules = {
         Killfeed: 533,
         Session: 534
       },
-      Uh = {
+      EK = {
         ToggleRecording: 0,
         SaveClip: 1,
         ViewerOpened: 2,
         ViewerClosed: 3
       },
-      Ah = {
+      kK = {
         Clip: 0,
         Recording: 1,
         Edited: 2
       },
-      Mh = {
+      lK = {
         RecordingStarted: 0,
         RecordingStopped: 1,
         RecordingDiscarded: 2,
@@ -435,34 +435,34 @@ export const modules = {
         SaveFailed: 14,
         RecordingTurnedOff: 15
       },
-      Eh = {
+      nK = {
         Cleared: 0,
         Text: 1,
         Int: 2,
         Double: 3
       },
-      uh = 65535,
-      hb = {
+      BK = 65535,
+      Kw = {
         FlyingText: 1,
         PlayerKilled: 2,
         Killfeed: 3
       },
-      bb = {
+      ww = {
         None: 0,
         Paused: 1,
         Playing: 2,
         Cropping: 3,
         Loading: 4
       },
-      Bb = 2,
-      xb = {
+      iw = 2,
+      pw = {
         UiText: 0,
         Environment: 6,
         Hud: 12,
         Count: 19
       },
-      Vb = ["RightInfoText", "middleTextTop", "middleTextUpper", "middleTextLower", "crosshairText", "headerChips", "skyBox", "fogColourOverride", "fogChunkDistanceOverride", "cameraTint", "fogOnSkybox", "fogBlockDistanceOverride", "_health", "_totalMaxHealth", "_shield", "maxShield", "_aura", "auraPerLevel", "maxAuraLevel"],
-      kb = {
+      aw = ["RightInfoText", "middleTextTop", "middleTextUpper", "middleTextLower", "crosshairText", "headerChips", "skyBox", "fogColourOverride", "fogChunkDistanceOverride", "cameraTint", "fogOnSkybox", "fogBlockDistanceOverride", "_health", "_totalMaxHealth", "_shield", "maxShield", "_aura", "auraPerLevel", "maxAuraLevel"],
+      Aw = {
         SkyTable: 600,
         SkyImagesReady: 601,
         SkyTableHeaderBytes: 8,
@@ -476,7 +476,7 @@ export const modules = {
         CubeFaces: 6,
         Failed: 0
       },
-      Ob = {
+      Xw = {
         Bytes: 88,
         Inclination: 0,
         Turbidity: 1,
@@ -503,7 +503,7 @@ export const modules = {
         PresentAt: 80,
         FlagsAt: 84
       },
-      vb = {
+      Vw = {
         None: 0,
         InputOverCapacity: 1,
         InputTruncated: 2,
@@ -661,8 +661,8 @@ export const modules = {
         ReplayDrops: 87,
         ReplayRecorderDrops: 304
       },
-      Zb = 8,
-      Rb = {
+      rw = 8,
+      Qw = {
         GameCodeMessage: 4,
         NewOtherEntitySettings: 23,
         NewClientOptions: 37,
@@ -688,669 +688,669 @@ export const modules = {
         WorldVariation: 5,
         EditItemCraftingRecipes: 78
       },
-      nb = ["interactionPrompt", "showDamageAmounts", "killfeedColour", "colorInLobbyLeaderboard", "lobbyLeaderboardValues", "lobbyLeaderboardTags", "alwaysInInterest"]
+      Ww = ["interactionPrompt", "showDamageAmounts", "killfeedColour", "colorInLobbyLeaderboard", "lobbyLeaderboardValues", "lobbyLeaderboardTags", "alwaysInInterest"]
   },
-  44396: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => th,
-      f: () => mh,
-      g: () => Kh,
-      k: () => fh
+  44422: (KK, wK, iK) => {
+    iK.d(wK, {
+      d: () => tK,
+      e: () => uK,
+      h: () => PK,
+      l: () => RK
     });
-    var xh = Bh(23),
-      Vh = Bh(44404),
-      kh = Bh(42390),
-      Oh = Bh(44411),
-      vh = Bh(44393),
-      Zh = Bh(44414),
-      Rh = Bh(44431);
+    var pK = iK(29),
+      aK = iK(44427),
+      AK = iK(42387),
+      XK = iK(44434),
+      VK = iK(44417),
+      rK = iK(44436),
+      QK = iK(44453);
 
-    function nh(hh) {
-      var bh, Bh;
-      const xh = (0, kh.h)();
-      return xh ? null === (bh = (0, Vh.c)(xh.api, hh[0], hh[1], hh[2])) || void 0 === bh || null === (Bh = bh.persisted) || void 0 === Bh ? void 0 : Bh.shared : void 0
+    function WK(KK) {
+      var wK, iK;
+      const pK = (0, AK.j)();
+      return pK ? null === (wK = (0, aK.d)(pK.api, KK[0], KK[1], KK[2])) || void 0 === wK || null === (iK = wK.persisted) || void 0 === iK ? void 0 : iK.shared : void 0
     }
 
-    function oh(hh) {
-      return `${hh[0]},${hh[1]},${hh[2]}`
+    function UK(KK) {
+      return `${KK[0]},${KK[1]},${KK[2]}`
     }
-    const Wh = new Map;
-    let Th = null,
-      Hh = 0;
+    const vK = new Map;
+    let sK = null,
+      jK = 0;
 
-    function th() {
-      return Hh
+    function tK() {
+      return jK
     }
 
-    function fh(hh) {
-      const bh = null !== Th && Th.key === oh(hh.pos) ? Th.type : null;
-      if (null === bh) return hh;
-      let Bh = null;
-      if ("Iron" === bh) {
+    function RK(KK) {
+      const wK = null !== sK && sK.key === UK(KK.pos) ? sK.type : null;
+      if (null === wK) return KK;
+      let iK = null;
+      if ("Iron" === wK) {
         const {
-          cachedPasskey: bh,
-          ...xh
-        } = Xh(hh.pos);
-        Bh = {
-          fZ: null !== bh && void 0 !== bh ? bh : [0, 0, 0, 0],
-          ...xh
+          cachedPasskey: wK,
+          ...pK
+        } = cK(KK.pos);
+        iK = {
+          Vr: null !== wK && void 0 !== wK ? wK : [0, 0, 0, 0],
+          ...pK
         }
       }
       return {
-        ...hh,
-        type: bh,
-        ironChest: Bh
+        ...KK,
+        type: wK,
+        ironChest: iK
       }
     }
 
-    function Xh(hh) {
-      const bh = nh(hh),
-        Bh = null === bh || void 0 === bh ? void 0 : bh.ownerDbId,
-        xh = function(hh) {
-          var bh;
-          let Bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : nh(hh);
-          const xh = oh(hh),
-            Vh = Wh.get(xh);
-          return Vh ? Vh.lastOpened < (null !== (bh = null === Bh || void 0 === Bh ? void 0 : Bh.passkeyLastUpdated) && void 0 !== bh ? bh : 0) ? (Wh.delete(xh), null) : [...Vh.fZ] : null
-        }(hh, bh);
-      return void 0 === Bh ? {
-        cachedPasskey: xh
+    function cK(KK) {
+      const wK = WK(KK),
+        iK = null === wK || void 0 === wK ? void 0 : wK.ownerDbId,
+        pK = function(KK) {
+          var wK;
+          let iK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : WK(KK);
+          const pK = UK(KK),
+            aK = vK.get(pK);
+          return aK ? aK.lastOpened < (null !== (wK = null === iK || void 0 === iK ? void 0 : iK.passkeyLastUpdated) && void 0 !== wK ? wK : 0) ? (vK.delete(pK), null) : [...aK.Vr] : null
+        }(KK, wK);
+      return void 0 === iK ? {
+        cachedPasskey: pK
       } : {
-        ownerDbId: Bh,
-        cachedPasskey: xh
+        ownerDbId: iK,
+        cachedPasskey: pK
       }
-    }(0, Rh.f)(Oh.e, (hh => {
-      const bh = (0, Zh.c)(Oh.e, hh);
-      if (!(0, Zh.b)(bh) || bh.rk) return;
-      if (Hh++, !bh.jk || null === bh.yk) return void(Th = null);
-      const Bh = oh(bh.yk);
-      Th = {
-        key: Bh,
-        type: bh.Gk
-      }, null !== bh.Pk && Wh.set(Bh, {
-        fZ: [...bh.Pk],
+    }(0, QK.g)(XK.d, (KK => {
+      const wK = (0, rK.g)(XK.d, KK);
+      if (!(0, rK.e)(wK) || wK.FA) return;
+      if (jK++, !wK.MA || null === wK.eA) return void(sK = null);
+      const iK = UK(wK.eA);
+      sK = {
+        key: iK,
+        type: wK.dA
+      }, null !== wK.oA && vK.set(iK, {
+        Vr: [...wK.oA],
         lastOpened: Date.now()
       })
-    })), (0, Rh.d)((() => {
-      Wh.clear(), Th = null, Hh++
-    })), (0, Rh.e)((() => {
-      xh.i.OW("gameConnectionResumed"), null !== Th && (Th = null, Hh++, xh.i.OW("chestToggleFromServer", !1, !0))
+    })), (0, QK.c)((() => {
+      vK.clear(), sK = null, jK++
+    })), (0, QK.f)((() => {
+      pK.m.OU("gameConnectionResumed"), null !== sK && (sK = null, jK++, pK.m.OU("chestToggleFromServer", !1, !0))
     }));
-    const Kh = {
+    const PK = {
         boardEditRequested: {
-          watch: hh => (0, xh.m)("EditBoard", (bh => {
+          watch: KK => (0, pK.o)("EditBoard", (wK => {
             let {
-              pos: Bh
-            } = bh;
-            if (null === Bh) return void hh(null);
-            const xh = (0, kh.h)(),
-              Vh = (0, kh.q)();
-            xh && Vh && hh(Vh.readBoardToEdit(xh.api, xh.chunks, Bh))
+              pos: iK
+            } = wK;
+            if (null === iK) return void KK(null);
+            const pK = (0, AK.j)(),
+              aK = (0, AK.r)();
+            pK && aK && KK(aK.readBoardToEdit(pK.api, pK.chunks, iK))
           }))
         },
         ironChestOpenRequested: {
-          watch: hh => (0, xh.m)("OpenIronChest", (bh => {
+          watch: KK => (0, pK.o)("OpenIronChest", (wK => {
             let {
-              pos: Bh
-            } = bh;
-            hh(function(hh) {
+              pos: iK
+            } = wK;
+            KK(function(KK) {
               return {
-                pos: hh,
-                ...Xh(hh)
+                pos: KK,
+                ...cK(KK)
               }
-            }(Bh))
+            }(iK))
           }))
         }
       },
-      mh = {
-        writeOnBoard(hh) {
-          var bh;
+      uK = {
+        writeOnBoard(KK) {
+          var wK;
           let {
-            pos: Bh,
-            text: xh,
-            GZ: Vh,
-            textSize: Oh
-          } = hh;
-          null === (bh = (0, kh.h)()) || void 0 === bh || bh.send(vh.c.UpdateBoard, (0, vh.cb)({
-            jZ: Bh,
-            eZ: xh,
-            GZ: Vh,
-            yZ: Oh
+            pos: iK,
+            text: pK,
+            er: aK,
+            textSize: XK
+          } = KK;
+          null === (wK = (0, AK.j)()) || void 0 === wK || wK.send(VK.c.UpdateBoard, (0, VK._)({
+            Mr: iK,
+            dr: pK,
+            er: aK,
+            Fr: XK
           }))
         },
-        writeBook(hh) {
-          var bh;
+        writeBook(KK) {
+          var wK;
           let {
-            pages: Bh,
-            title: xh,
-            published: Vh
-          } = hh;
-          null === (bh = (0, kh.h)()) || void 0 === bh || bh.send(vh.c.UpdateBook, (0, vh.gb)({
-            Zv: Bh,
-            Rv: xh,
-            nv: Vh
+            pages: iK,
+            title: pK,
+            published: aK
+          } = KK;
+          null === (wK = (0, AK.j)()) || void 0 === wK || wK.send(VK.c.UpdateBook, (0, VK.cb)({
+            nX: iK,
+            BX: pK,
+            KV: aK
           }))
         },
-        writeNameTag(hh) {
-          var bh;
-          null === (bh = (0, kh.h)()) || void 0 === bh || bh.send(vh.c.UpdateNameTag, hh)
+        writeNameTag(KK) {
+          var wK;
+          null === (wK = (0, AK.j)()) || void 0 === wK || wK.send(VK.c.UpdateNameTag, KK)
         },
-        setCustomLobbyBlock(hh) {
+        setCustomLobbyBlock(KK) {
           let {
-            pos: bh,
-            blockName: Bh
-          } = hh;
-          const xh = (0, kh.q)(),
-            Vh = (0, kh.h)();
-          xh && Vh && Vh.send(vh.c.SetCustomLobbyBlock, (0, vh.Q)({
-            iZ: xh.blockIdOf(Bh),
-            CZ: bh
+            pos: wK,
+            blockName: iK
+          } = KK;
+          const pK = (0, AK.r)(),
+            aK = (0, AK.j)();
+          pK && aK && aK.send(VK.c.SetCustomLobbyBlock, (0, VK.O)({
+            jr: pK.blockIdOf(iK),
+            sr: wK
           }))
         }
       }
   },
-  44438: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => oh,
-      e: () => Oh,
-      f: () => nh
+  44458: (KK, wK, iK) => {
+    iK.d(wK, {
+      b: () => UK,
+      d: () => XK,
+      g: () => WK
     });
-    var xh = Bh(44382),
-      Vh = Bh(8378),
-      kh = Bh(42390);
+    var pK = iK(44404),
+      aK = iK(8627),
+      AK = iK(42387);
 
-    function Oh() {
-      var hh;
-      const bh = null === (hh = (0, kh.h)()) || void 0 === hh ? void 0 : hh.api.localId;
-      return void 0 === bh || bh === xh.dd ? null : String(bh)
+    function XK() {
+      var KK;
+      const wK = null === (KK = (0, AK.j)()) || void 0 === KK ? void 0 : KK.api.localId;
+      return void 0 === wK || wK === pK.Nc ? null : String(wK)
     }
-    const vh = new Set;
-    let Zh = null;
+    const VK = new Set;
+    let rK = null;
 
-    function Rh() {
-      const hh = (0, kh.h)();
-      if (null === hh) return;
-      let bh = null;
-      for (const xh of vh) try {
-        xh.follow(hh)
-      } catch (Bh) {
-        bh ??= {
-          error: Bh
+    function QK() {
+      const KK = (0, AK.j)();
+      if (null === KK) return;
+      let wK = null;
+      for (const pK of VK) try {
+        pK.follow(KK)
+      } catch (iK) {
+        wK ??= {
+          error: iK
         }
       }
-      if (null !== bh) throw bh.error
+      if (null !== wK) throw wK.error
     }
 
-    function nh(hh) {
-      let bh = null,
-        Bh = null,
-        xh = !1;
-      const Oh = {
-        follow(Vh) {
-          if (xh || Vh === bh) return;
-          const kh = Bh;
-          if (bh = Vh, Bh = null, null === kh || void 0 === kh || kh(), xh) return;
-          const Oh = hh(Vh);
-          xh ? Oh() : Bh = Oh
+    function WK(KK) {
+      let wK = null,
+        iK = null,
+        pK = !1;
+      const XK = {
+        follow(aK) {
+          if (pK || aK === wK) return;
+          const AK = iK;
+          if (wK = aK, iK = null, null === AK || void 0 === AK || AK(), pK) return;
+          const XK = KK(aK);
+          pK ? XK() : iK = XK
         }
       };
-      vh.add(Oh), Zh ??= (0, Vh.p)(Rh);
-      const nh = () => {
-          var hh;
-          (xh = !0, vh.delete(Oh), 0 === vh.size) && (null === (hh = Zh) || void 0 === hh || hh(), Zh = null);
-          const Vh = Bh;
-          bh = null, Bh = null, null === Vh || void 0 === Vh || Vh()
+      VK.add(XK), rK ??= (0, aK.p)(QK);
+      const WK = () => {
+          var KK;
+          (pK = !0, VK.delete(XK), 0 === VK.size) && (null === (KK = rK) || void 0 === KK || KK(), rK = null);
+          const aK = iK;
+          wK = null, iK = null, null === aK || void 0 === aK || aK()
         },
-        oh = (0, kh.h)();
-      if (null !== oh) try {
-        Oh.follow(oh)
-      } catch (Wh) {
-        throw nh(), Wh
+        UK = (0, AK.j)();
+      if (null !== UK) try {
+        XK.follow(UK)
+      } catch (vK) {
+        throw WK(), vK
       }
-      return nh
+      return WK
     }
 
-    function oh(hh, bh, Bh) {
+    function UK(KK, wK, iK) {
       return {
         current: () => {
-          const Bh = (0, kh.h)();
-          return null === Bh ? bh : hh(Bh)()
+          const iK = (0, AK.j)();
+          return null === iK ? wK : KK(iK)()
         },
-        watch: bh => nh((xh => {
-          const Vh = hh(xh);
-          let kh = Vh();
-          return bh(kh), Bh((() => {
-            const hh = Vh();
-            hh !== kh && (kh = hh, bh(hh))
+        watch: wK => WK((pK => {
+          const aK = KK(pK);
+          let AK = aK();
+          return wK(AK), iK((() => {
+            const KK = aK();
+            KK !== AK && (AK = KK, wK(KK))
           }))
         }))
       }
     }
   },
-  44435: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      b: () => Rh
+  44455: (KK, wK, iK) => {
+    iK.d(wK, {
+      b: () => QK
     });
-    var xh = Bh(42390),
-      Vh = Bh(44438),
-      kh = Bh(44440);
+    var pK = iK(42387),
+      aK = iK(44458),
+      AK = iK(44467);
 
-    function Oh() {
-      var hh, bh;
-      return null !== (hh = null === (bh = (0, xh.h)()) || void 0 === bh ? void 0 : bh.itemBridgeSources) && void 0 !== hh ? hh : kh.e
+    function XK() {
+      var KK, wK;
+      return null !== (KK = null === (wK = (0, pK.j)()) || void 0 === wK ? void 0 : wK.itemBridgeSources) && void 0 !== KK ? KK : AK.e
     }
 
-    function vh(hh) {
+    function VK(KK) {
       return {
-        current: () => Oh().states[hh].current(),
-        watch: bh => (0, Vh.f)((Bh => {
-          const xh = Bh.itemBridgeSources.states[hh];
-          return bh(xh.current()), xh.watch(bh)
+        current: () => XK().states[KK].current(),
+        watch: wK => (0, aK.g)((iK => {
+          const pK = iK.itemBridgeSources.states[KK];
+          return wK(pK.current()), pK.watch(wK)
         }))
       }
     }
 
-    function Zh(hh) {
+    function rK(KK) {
       return {
-        watch: bh => (0, Vh.f)((Bh => Bh.itemBridgeSources.events[hh].watch(bh)))
+        watch: wK => (0, aK.g)((iK => iK.itemBridgeSources.events[KK].watch(wK)))
       }
     }
-    const Rh = {
+    const QK = {
       states: {
-        inventory: vh("inventory"),
-        hotbar: vh("hotbar"),
-        crafting: vh("crafting"),
-        heldItemAim: vh("heldItemAim")
+        inventory: VK("inventory"),
+        hotbar: VK("hotbar"),
+        crafting: VK("crafting"),
+        heldItemAim: VK("heldItemAim")
       },
       events: {
-        hotbarSlotRequested: Zh("hotbarSlotRequested"),
-        hotbarScrolled: Zh("hotbarScrolled"),
-        numberKeyPressed: Zh("numberKeyPressed"),
-        inventoryDropRequested: Zh("inventoryDropRequested"),
-        chestToggled: Zh("chestToggled"),
-        chestRefreshed: Zh("chestRefreshed"),
-        inventorySynced: Zh("inventorySynced"),
-        enchantingTableOpened: Zh("enchantingTableOpened")
+        hotbarSlotRequested: rK("hotbarSlotRequested"),
+        hotbarScrolled: rK("hotbarScrolled"),
+        numberKeyPressed: rK("numberKeyPressed"),
+        inventoryDropRequested: rK("inventoryDropRequested"),
+        chestToggled: rK("chestToggled"),
+        chestRefreshed: rK("chestRefreshed"),
+        inventorySynced: rK("inventorySynced"),
+        enchantingTableOpened: rK("enchantingTableOpened")
       },
       commands: {
-        selectHotbarSlot: hh => Oh().commands.selectHotbarSlot(hh),
-        removeInventoryItem: hh => Oh().commands.removeInventoryItem(hh),
-        swapInventorySlots: hh => Oh().commands.swapInventorySlots(hh),
-        moveInventoryItem: hh => Oh().commands.moveInventoryItem(hh),
-        quickMoveInventoryItem: hh => Oh().commands.quickMoveInventoryItem(hh),
-        closeChest: hh => Oh().commands.closeChest(hh),
-        focusCrafting: hh => Oh().commands.focusCrafting(hh),
-        craftRecipe: hh => Oh().commands.craftRecipe(hh),
-        salvageItem: hh => Oh().commands.salvageItem(hh),
-        enchantItem: hh => Oh().commands.enchantItem(hh)
+        selectHotbarSlot: KK => XK().commands.selectHotbarSlot(KK),
+        removeInventoryItem: KK => XK().commands.removeInventoryItem(KK),
+        swapInventorySlots: KK => XK().commands.swapInventorySlots(KK),
+        moveInventoryItem: KK => XK().commands.moveInventoryItem(KK),
+        quickMoveInventoryItem: KK => XK().commands.quickMoveInventoryItem(KK),
+        closeChest: KK => XK().commands.closeChest(KK),
+        focusCrafting: KK => XK().commands.focusCrafting(KK),
+        craftRecipe: KK => XK().commands.craftRecipe(KK),
+        salvageItem: KK => XK().commands.salvageItem(KK),
+        enchantItem: KK => XK().commands.enchantItem(KK)
       },
       queries: {
-        enchantingOffer: hh => Oh().queries.enchantingOffer(hh)
+        enchantingOffer: KK => XK().queries.enchantingOffer(KK)
       }
     }
   },
-  44385: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => Qh,
-      g: () => Yh,
-      j: () => Lh,
-      k: () => ih,
-      l: () => lh
+  44410: (KK, wK, iK) => {
+    iK.d(wK, {
+      b: () => HK,
+      d: () => LK,
+      g: () => hK,
+      k: () => IK,
+      l: () => qK
     });
-    var xh = Bh(44450),
-      Vh = Bh(734),
-      kh = Bh(2678),
-      Oh = Bh(2692),
-      vh = Bh(6797),
-      Zh = Bh(42925),
-      Rh = Bh(1748),
-      nh = Bh(42390),
-      oh = Bh(8185),
-      Wh = Bh(4835),
-      Th = Bh(44393),
-      Hh = Bh(44396),
-      th = Bh(44435);
-    let fh = null;
+    var pK = iK(44482),
+      aK = iK(710),
+      AK = iK(2765),
+      XK = iK(2778),
+      VK = iK(6918),
+      rK = iK(42912),
+      QK = iK(1787),
+      WK = iK(42387),
+      UK = iK(8414),
+      vK = iK(4964),
+      sK = iK(44417),
+      jK = iK(44422),
+      tK = iK(44455);
+    let RK = null;
 
-    function Xh(hh) {
-      const bh = new Map,
-        Bh = Bh => {
-          if ("string" !== typeof Bh) return;
-          let xh = bh.get(Bh);
-          return void 0 === xh && (xh = hh(Bh), void 0 !== xh && bh.set(Bh, xh)), xh
+    function cK(KK) {
+      const wK = new Map,
+        iK = iK => {
+          if ("string" !== typeof iK) return;
+          let pK = wK.get(iK);
+          return void 0 === pK && (pK = KK(iK), void 0 !== pK && wK.set(iK, pK)), pK
         };
       return new Proxy({}, {
-        get: (hh, bh) => Bh(bh),
-        has: (hh, bh) => void 0 !== Bh(bh)
+        get: (KK, wK) => iK(wK),
+        has: (KK, wK) => void 0 !== iK(wK)
       })
     }
 
-    function Kh(hh) {
-      const bh = (0, vh.b)(hh);
-      return void 0 !== bh && (0, vh.d)(bh) === hh
+    function PK(KK) {
+      const wK = (0, VK.b)(KK);
+      return void 0 !== wK && (0, VK.f)(wK) === KK
     }
 
-    function mh(hh) {
-      var bh;
-      const Bh = null === (bh = (0, nh.h)()) || void 0 === bh ? void 0 : bh.tables;
-      if (void 0 === Bh || !Kh(hh)) return;
-      const xh = {
-          displayName: Bh.getDisplayName(hh)
+    function uK(KK) {
+      var wK;
+      const iK = null === (wK = (0, WK.j)()) || void 0 === wK ? void 0 : wK.tables;
+      if (void 0 === iK || !PK(KK)) return;
+      const pK = {
+          displayName: iK.getDisplayName(KK)
         },
-        Vh = Bh.getItemStat(hh, "description");
-      void 0 !== Vh && null !== Vh && (xh.description = Vh);
+        aK = iK.getItemStat(KK, "description");
+      void 0 !== aK && null !== aK && (pK.description = aK);
       const {
-        rootName: kh
-      } = Bh.getMetaInfo(hh);
-      kh !== hh && (xh.rootName = kh);
-      const Oh = Bh.getItemStat(hh, "armourReduction");
-      return void 0 !== Oh && null !== Oh && (xh.armourReduction = Oh), xh
-    }(0, nh.u)((hh => {
-      fh = hh
+        rootName: AK
+      } = iK.getMetaInfo(KK);
+      AK !== KK && (pK.rootName = AK);
+      const XK = iK.getItemStat(KK, "armourReduction");
+      return void 0 !== XK && null !== XK && (pK.armourReduction = XK), pK
+    }(0, WK.t)((KK => {
+      RK = KK
     }));
-    const wh = (0, Oh.d)("DisplayName", "Description");
+    const YK = (0, XK.f)("DisplayName", "Description");
 
-    function lh() {
-      return Boolean(kh.c.get("useInventory") && kh.c.get("useFullInventory"))
+    function qK() {
+      return Boolean(AK.e.get("useInventory") && AK.e.get("useFullInventory"))
     }
-    let Ch = null;
-    const ih = {
+    let gK = null;
+    const IK = {
         inventory: function() {
-          const hh = th.b.states.inventory;
-          let bh = null;
-          const Bh = hh => {
-            var Bh;
-            return null === hh.chest ? hh : ((null === (Bh = bh) || void 0 === Bh ? void 0 : Bh.from) === hh && bh.chestVersion === (0, Hh.e)() || (bh = {
-              from: hh,
-              chestVersion: (0, Hh.e)(),
+          const KK = tK.b.states.inventory;
+          let wK = null;
+          const iK = KK => {
+            var iK;
+            return null === KK.chest ? KK : ((null === (iK = wK) || void 0 === iK ? void 0 : iK.from) === KK && wK.chestVersion === (0, jK.d)() || (wK = {
+              from: KK,
+              chestVersion: (0, jK.d)(),
               view: {
-                ...hh,
-                chest: (0, Hh.k)(hh.chest)
+                ...KK,
+                chest: (0, jK.l)(KK.chest)
               }
-            }), bh.view)
+            }), wK.view)
           };
           return {
-            current: () => Bh(hh.current()),
-            watch: bh => hh.watch((hh => {
-              bh(Bh(hh))
+            current: () => iK(KK.current()),
+            watch: wK => KK.watch((KK => {
+              wK(iK(KK))
             }))
           }
         }(),
-        crafting: th.b.states.crafting,
+        crafting: tK.b.states.crafting,
         stationItems: {
           current() {
-            var hh;
-            return (null === (hh = Ch) || void 0 === hh ? void 0 : hh.namesVersion) !== (0, vh.e)() && (Ch = {
-              namesVersion: (0, vh.e)(),
+            var KK;
+            return (null === (KK = gK) || void 0 === KK ? void 0 : KK.namesVersion) !== (0, VK.i)() && (gK = {
+              namesVersion: (0, VK.i)(),
               items: {
-                enchantable: Xh((hh => {
-                  const bh = (0, vh.b)(hh);
-                  return void 0 !== bh && null !== fh && fh.enchantmentPerksOf(bh).length > 0 || void 0
+                enchantable: cK((KK => {
+                  const wK = (0, VK.b)(KK);
+                  return void 0 !== wK && null !== RK && RK.enchantmentPerksOf(wK).length > 0 || void 0
                 })),
-                salvageable: Xh((hh => !(!Kh(hh) || null === (0, Zh.c)(hh)) || void 0))
+                salvageable: cK((KK => !(!PK(KK) || null === (0, rK.b)(KK)) || void 0))
               }
-            }), Ch.items
+            }), gK.items
           },
           watch: () => () => {}
         },
         itemInfo: function() {
-          let hh = null;
-          const bh = () => {
-            var bh;
-            return (null === (bh = hh) || void 0 === bh ? void 0 : bh.namesVersion) !== (0, vh.e)() && (hh = {
-              namesVersion: (0, vh.e)(),
-              infos: Xh(mh)
-            }), hh.infos
+          let KK = null;
+          const wK = () => {
+            var wK;
+            return (null === (wK = KK) || void 0 === wK ? void 0 : wK.namesVersion) !== (0, VK.i)() && (KK = {
+              namesVersion: (0, VK.i)(),
+              infos: cK(uK)
+            }), KK.infos
           };
           return {
-            current: bh,
-            watch: Bh => (0, Oh.o)((xh => {
-              xh.some(wh) && (hh = null, Bh(bh()))
+            current: wK,
+            watch: iK => (0, XK.q)((pK => {
+              pK.some(YK) && (KK = null, iK(wK()))
             }))
           }
         }(),
-        creativeVisibility: (0, Oh.h)((function() {
-          const hh = {};
-          for (const Vh of null !== (bh = null === (Bh = fh) || void 0 === Bh ? void 0 : Bh.creativeItemIds()) && void 0 !== bh ? bh : []) {
-            var bh, Bh, Oh, Zh;
-            const Rh = (0, vh.d)(Vh);
-            if (void 0 === Rh) continue;
-            const nh = null !== (Oh = kh.c.get((0, xh.e)(Rh, "showInCreativeInven"))) && void 0 !== Oh ? Oh : null === (Zh = fh) || void 0 === Zh ? void 0 : Zh.showInCreativeInvenOf(Vh);
-            "boolean" === typeof nh && (hh[Rh] = nh)
+        creativeVisibility: (0, XK.m)((function() {
+          const KK = {};
+          for (const aK of null !== (wK = null === (iK = RK) || void 0 === iK ? void 0 : iK.creativeItemIds()) && void 0 !== wK ? wK : []) {
+            var wK, iK, XK, rK;
+            const QK = (0, VK.f)(aK);
+            if (void 0 === QK) continue;
+            const WK = null !== (XK = AK.e.get((0, pK.e)(QK, "showInCreativeInven"))) && void 0 !== XK ? XK : null === (rK = RK) || void 0 === rK ? void 0 : rK.showInCreativeInvenOf(aK);
+            "boolean" === typeof WK && (KK[QK] = WK)
           }
           return {
-            publicLobby: (0, Vh.t)((0, Rh.c)().lobbyName),
-            shownInGame: hh
+            publicLobby: (0, aK.B)((0, QK.b)().lobbyName),
+            shownInGame: KK
           }
-        }), ["connectedGameChanged"], (0, Oh.d)("ShowInCreativeInven")),
-        fullInventory: (0, Oh.h)(lh, [], (0, Oh.f)("useInventory", "useFullInventory"))
+        }), ["connectedGameChanged"], (0, XK.f)("ShowInCreativeInven")),
+        fullInventory: (0, XK.m)(qK, [], (0, XK.i)("useInventory", "useFullInventory"))
       },
-      Yh = {
-        inventoryDropRequested: th.b.events.inventoryDropRequested,
-        chestToggled: th.b.events.chestToggled,
-        chestRefreshed: th.b.events.chestRefreshed,
-        inventorySynced: th.b.events.inventorySynced,
-        enchantingTableOpened: th.b.events.enchantingTableOpened
+      LK = {
+        inventoryDropRequested: tK.b.events.inventoryDropRequested,
+        chestToggled: tK.b.events.chestToggled,
+        chestRefreshed: tK.b.events.chestRefreshed,
+        inventorySynced: tK.b.events.inventorySynced,
+        enchantingTableOpened: tK.b.events.enchantingTableOpened
       },
-      Qh = {
-        removeInventoryItem: th.b.commands.removeInventoryItem,
-        swapInventorySlots: th.b.commands.swapInventorySlots,
-        moveInventoryItem: th.b.commands.moveInventoryItem,
-        quickMoveInventoryItem: th.b.commands.quickMoveInventoryItem,
-        closeChest: th.b.commands.closeChest,
-        setInventoryOpen(hh) {
-          (0, oh.e)(Wh.z.InventoryOpen, hh ? Wh.z.InventoryOpen : 0)
+      HK = {
+        removeInventoryItem: tK.b.commands.removeInventoryItem,
+        swapInventorySlots: tK.b.commands.swapInventorySlots,
+        moveInventoryItem: tK.b.commands.moveInventoryItem,
+        quickMoveInventoryItem: tK.b.commands.quickMoveInventoryItem,
+        closeChest: tK.b.commands.closeChest,
+        setInventoryOpen(KK) {
+          (0, UK.g)(vK.u.InventoryOpen, KK ? vK.u.InventoryOpen : 0)
         },
-        focusCrafting: th.b.commands.focusCrafting,
-        craftRecipe: th.b.commands.craftRecipe,
-        salvageItem: th.b.commands.salvageItem,
-        enchantItem: th.b.commands.enchantItem,
-        changeIronChestPasskey(hh) {
-          var bh;
+        focusCrafting: tK.b.commands.focusCrafting,
+        craftRecipe: tK.b.commands.craftRecipe,
+        salvageItem: tK.b.commands.salvageItem,
+        enchantItem: tK.b.commands.enchantItem,
+        changeIronChestPasskey(KK) {
+          var wK;
           let {
-            pos: Bh,
-            fZ: xh
-          } = hh;
-          null === (bh = (0, nh.h)()) || void 0 === bh || bh.send(Th.c.ChangeIronChestPasskey, (0, Th.j)({
-            yk: Bh,
-            fZ: xh
+            pos: iK,
+            Vr: pK
+          } = KK;
+          null === (wK = (0, WK.j)()) || void 0 === wK || wK.send(sK.c.ChangeIronChestPasskey, (0, sK.m)({
+            eA: iK,
+            Vr: pK
           }))
         },
-        openIronChest(hh) {
-          var bh;
+        openIronChest(KK) {
+          var wK;
           let {
-            pos: Bh,
-            fZ: xh
-          } = hh;
-          null === (bh = (0, nh.h)()) || void 0 === bh || bh.send(Th.c.OpenIronChest, (0, Th.I)({
-            yk: Bh,
-            fZ: xh
+            pos: iK,
+            Vr: pK
+          } = KK;
+          null === (wK = (0, WK.j)()) || void 0 === wK || wK.send(sK.c.OpenIronChest, (0, sK.J)({
+            eA: iK,
+            Vr: pK
           }))
         }
       },
-      Lh = {
-        enchantingOffer: th.b.queries.enchantingOffer
+      hK = {
+        enchantingOffer: tK.b.queries.enchantingOffer
       }
   },
-  44404: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => Rh,
-      f: () => Zh,
-      h: () => vh
+  44427: (KK, wK, iK) => {
+    iK.d(wK, {
+      d: () => QK,
+      f: () => rK,
+      h: () => VK
     });
-    var xh = Bh(1535),
-      Vh = Bh(44382);
-    const kh = new TextDecoder,
-      Oh = new TextEncoder;
+    var pK = iK(1561),
+      aK = iK(44404);
+    const AK = new TextDecoder,
+      XK = new TextEncoder;
 
-    function vh(hh, bh) {
-      const Bh = hh.queries.entityName(bh);
-      if (Bh === Vh.Hc) return;
-      const Oh = hh.memoryData(hh.scratch(), 4 + Bh, 4, "entity_name's answer");
-      if (!Oh) return;
-      const vh = Oh.getUint32(0, !0),
-        Zh = kh.decode(new Uint8Array(Oh.buffer, Oh.byteOffset + 4, Bh));
-      return (0, xh.c)(Zh, !1, vh === Vh.Vd ? null : vh)
+    function VK(KK, wK) {
+      const iK = KK.queries.entityName(wK);
+      if (iK === aK.zc) return;
+      const XK = KK.memoryData(KK.scratch(), 4 + iK, 4, "entity_name's answer");
+      if (!XK) return;
+      const VK = XK.getUint32(0, !0),
+        rK = AK.decode(new Uint8Array(XK.buffer, XK.byteOffset + 4, iK));
+      return (0, pK.c)(rK, !1, VK === aK.Ed ? null : VK)
     }
 
-    function Zh(hh, bh, Bh) {
-      const xh = Oh.encode(Bh);
-      if (xh.length > Vh.ub) return !1;
-      const kh = hh.memoryView(Uint8Array, hh.scratch(), xh.length, "has_effect's name");
-      return !!kh && (kh.set(xh), 1 === hh.queries.hasEffect(bh, xh.length))
+    function rK(KK, wK, iK) {
+      const pK = XK.encode(iK);
+      if (pK.length > aK.zb) return !1;
+      const AK = KK.memoryView(Uint8Array, KK.scratch(), pK.length, "has_effect's name");
+      return !!AK && (AK.set(pK), 1 === KK.queries.hasEffect(wK, pK.length))
     }
 
-    function Rh(hh, bh, Bh, xh) {
-      const Oh = hh.queries.blockData(bh, Bh, xh);
-      if (Oh === Vh.Hc) return;
-      const vh = hh.memoryView(Uint8Array, hh.scratch(), Oh, "block_data's answer");
-      return vh ? JSON.parse(kh.decode(vh)) : void 0
+    function QK(KK, wK, iK, pK) {
+      const XK = KK.queries.blockData(wK, iK, pK);
+      if (XK === aK.zc) return;
+      const VK = KK.memoryView(Uint8Array, KK.scratch(), XK, "block_data's answer");
+      return VK ? JSON.parse(AK.decode(VK)) : void 0
     }
   },
-  42340: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => xh,
-      f: () => nh,
-      g: () => Oh,
-      k: () => Vh,
-      m: () => vh,
-      q: () => Rh
+  42339: (KK, wK, iK) => {
+    iK.d(wK, {
+      c: () => pK,
+      d: () => WK,
+      h: () => XK,
+      l: () => aK,
+      p: () => VK,
+      q: () => QK
     });
-    class xh extends Error {
+    class pK extends Error {
       constructor() {
         super(...arguments), this.name = "CoreCorruption"
       }
     }
 
-    function Vh(hh) {
-      return hh instanceof RangeError && /call stack/i.test(hh.message) || hh instanceof Error && "InternalError" === hh.name && /recursion/i.test(hh.message)
+    function aK(KK) {
+      return KK instanceof RangeError && /call stack/i.test(KK.message) || KK instanceof Error && "InternalError" === KK.name && /recursion/i.test(KK.message)
     }
-    const kh = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
+    const AK = /wasm:\/\/|wasm-function\[|\[wasm code\]/;
 
-    function Oh(hh) {
-      var bh;
-      return hh instanceof WebAssembly.RuntimeError || hh instanceof xh || Vh(hh) && kh.test(null !== (bh = hh.stack) && void 0 !== bh ? bh : "")
-    }
-
-    function vh(hh, bh) {
-      if (Oh(hh)) throw hh;
-      console.error(bh, hh)
+    function XK(KK) {
+      var wK;
+      return KK instanceof WebAssembly.RuntimeError || KK instanceof pK || aK(KK) && AK.test(null !== (wK = KK.stack) && void 0 !== wK ? wK : "")
     }
 
-    function Zh(hh, bh, Bh, Vh, kh) {
-      if (bh % Vh !== 0 || bh + Bh > hh.byteLength) throw new xh(`${kh}: ${Bh} bytes at ${bh}, ${Vh}-aligned, outside ${hh.byteLength} bytes of memory`)
+    function VK(KK, wK) {
+      if (XK(KK)) throw KK;
+      console.error(wK, KK)
     }
 
-    function Rh(hh, bh, Bh, xh, Vh) {
-      return 0 === Bh ? null : (Zh(bh, Bh, xh * hh.BYTES_PER_ELEMENT, hh.BYTES_PER_ELEMENT, Vh), new hh(bh, Bh, xh))
+    function rK(KK, wK, iK, aK, AK) {
+      if (wK % aK !== 0 || wK + iK > KK.byteLength) throw new pK(`${AK}: ${iK} bytes at ${wK}, ${aK}-aligned, outside ${KK.byteLength} bytes of memory`)
     }
 
-    function nh(hh, bh, Bh, xh, Vh) {
-      return 0 === bh ? null : (Zh(hh, bh, Bh, xh, Vh), new DataView(hh, bh, Bh))
+    function QK(KK, wK, iK, pK, aK) {
+      return 0 === iK ? null : (rK(wK, iK, pK * KK.BYTES_PER_ELEMENT, KK.BYTES_PER_ELEMENT, aK), new KK(wK, iK, pK))
+    }
+
+    function WK(KK, wK, iK, pK, aK) {
+      return 0 === wK ? null : (rK(KK, wK, iK, pK, aK), new DataView(KK, wK, iK))
     }
   },
-  42390: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => xh,
-      f: () => Xh,
-      h: () => th,
-      j: () => fh,
-      m: () => Wh,
-      n: () => Th,
-      q: () => nh,
-      u: () => oh,
-      w: () => Hh
+  42387: (KK, wK, iK) => {
+    iK.d(wK, {
+      d: () => pK,
+      g: () => cK,
+      j: () => tK,
+      m: () => RK,
+      o: () => vK,
+      q: () => sK,
+      r: () => WK,
+      t: () => UK,
+      u: () => jK
     });
-    class xh extends Error {
-      constructor(hh) {
-        super(`the join's code did not load: ${hh instanceof Error?hh.message:String(hh)}`, {
-          cause: hh
-        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === hh || void 0 === hh ? void 0 : hh.request
+    class pK extends Error {
+      constructor(KK) {
+        super(`the join's code did not load: ${KK instanceof Error?KK.message:String(KK)}`, {
+          cause: KK
+        }), this.request = void 0, this.name = "GameCodeLoadError", this.request = null === KK || void 0 === KK ? void 0 : KK.request
       }
     }
-    let Vh = null,
-      kh = null,
-      Oh = null;
-    const vh = [];
-    let Zh = null;
+    let aK = null,
+      AK = null,
+      XK = null;
+    const VK = [];
+    let rK = null;
 
-    function Rh(hh, bh) {
+    function QK(KK, wK) {
       try {
-        hh(bh)
-      } catch (Bh) {
-        console.error("[bloxd-wasm-client] the game chunk's listener failed", Bh)
+        KK(wK)
+      } catch (iK) {
+        console.error("[bloxd-wasm-client] the game chunk's listener failed", iK)
       }
     }
 
-    function nh() {
-      return Zh
+    function WK() {
+      return rK
     }
 
-    function oh(hh) {
-      null === Zh ? vh.push(hh) : Rh(hh, Zh)
+    function UK(KK) {
+      null === rK ? VK.push(KK) : QK(KK, rK)
     }
 
-    function Wh(hh) {
-      return Vh ??= Promise.all([Bh.e(102), Bh.e(139), Bh.e(227), Bh.e(106), Bh.e(265), Bh.e(308), Bh.e(166), Bh.e(291), Bh.e(136), Bh.e(347), Bh.e(348), Bh.e(312), Bh.e(111), Bh.e(113), Bh.e(290), Bh.e(170), Bh.e(269), Bh.e(60), Bh.e(127), Bh.e(349), Bh.e(335), Bh.e(322), Bh.e(307), Bh.e(82)]).then((() => Bh(45768))).then((bh => {
-        bh.loadAudio(hh), Zh = bh;
-        for (const hh of vh.splice(0)) Rh(hh, bh);
-        return bh
-      })).catch((hh => {
-        throw Vh = null, hh
-      })), Vh
+    function vK(KK) {
+      return aK ??= Promise.all([iK.e(102), iK.e(139), iK.e(227), iK.e(106), iK.e(265), iK.e(308), iK.e(166), iK.e(291), iK.e(136), iK.e(347), iK.e(348), iK.e(312), iK.e(111), iK.e(113), iK.e(290), iK.e(170), iK.e(269), iK.e(60), iK.e(127), iK.e(349), iK.e(335), iK.e(322), iK.e(307), iK.e(82)]).then((() => iK(45786))).then((wK => {
+        wK.loadAudio(KK), rK = wK;
+        for (const KK of VK.splice(0)) QK(KK, wK);
+        return wK
+      })).catch((KK => {
+        throw aK = null, KK
+      })), aK
     }
-    async function Th(hh, bh) {
+    async function sK(KK, wK) {
       try {
-        const Bh = await Wh(hh);
-        await Bh.loadClientGame(bh)
-      } catch (Bh) {
-        throw new xh(Bh)
+        const iK = await vK(KK);
+        await iK.loadClientGame(wK)
+      } catch (iK) {
+        throw new pK(iK)
       }
     }
 
-    function Hh(hh, bh) {
-      kh = {
-        running: hh,
-        shell: bh
+    function jK(KK, wK) {
+      AK = {
+        running: KK,
+        shell: wK
       }
     }
 
-    function th() {
-      return Oh
+    function tK() {
+      return XK
     }
-    async function fh(hh) {
-      const bh = kh;
-      if ((null === bh || void 0 === bh ? void 0 : bh.running) !== hh) throw new Error("the core's session has ended");
-      const Bh = await Wh(bh.shell.audio).catch((hh => {
-        throw new xh(hh)
+    async function RK(KK) {
+      const wK = AK;
+      if ((null === wK || void 0 === wK ? void 0 : wK.running) !== KK) throw new Error("the core's session has ended");
+      const iK = await vK(wK.shell.audio).catch((KK => {
+        throw new pK(KK)
       }));
-      if (null !== Oh) return Oh;
-      if (kh !== bh || hh.isStopped) throw new Error("the core stopped while the game code loaded");
-      if (Oh = Bh.startGameHost(hh, bh.shell), null === Oh) throw new Error("the core's shared tables didn't read, so the game can't start");
-      return Oh
+      if (null !== XK) return XK;
+      if (AK !== wK || KK.isStopped) throw new Error("the core stopped while the game code loaded");
+      if (XK = iK.startGameHost(KK, wK.shell), null === XK) throw new Error("the core's shared tables didn't read, so the game can't start");
+      return XK
     }
 
-    function Xh() {
-      null !== Oh && (null !== Zh ? Zh.endGameHost(Oh) : Oh.closeGame()), Oh = null, kh = null
+    function cK() {
+      null !== XK && (null !== rK ? rK.endGameHost(XK) : XK.closeGame()), XK = null, AK = null
     }
   },
-  44450: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      b: () => kh,
-      e: () => vh
+  44482: (KK, wK, iK) => {
+    iK.d(wK, {
+      c: () => AK,
+      e: () => VK
     });
-    var xh = Bh(133),
-      Vh = Bh(10368);
-    const kh = new Set(Vh.h),
-      Oh = new Map;
+    var pK = iK(146),
+      aK = iK(10680);
+    const AK = new Set(aK.k),
+      XK = new Map;
 
-    function vh(hh, bh) {
-      let Bh = Oh.get(bh);
-      void 0 === Bh && (Bh = new Map, Oh.set(bh, Bh));
-      let Vh = Bh.get(hh);
-      return void 0 === Vh && (Vh = `${hh}${(0,xh.m)(bh)}`, Bh.set(hh, Vh)), Vh
+    function VK(KK, wK) {
+      let iK = XK.get(wK);
+      void 0 === iK && (iK = new Map, XK.set(wK, iK));
+      let aK = iK.get(KK);
+      return void 0 === aK && (aK = `${KK}${(0,pK.m)(wK)}`, iK.set(KK, aK)), aK
     }
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const KK in modules) Object.freeze(modules[KK]);

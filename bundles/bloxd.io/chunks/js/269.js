@@ -1,331 +1,331 @@
 export const id = 269;
 export const ids = [269];
 export const modules = {
-  42804: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => Zh,
-      f: () => th,
-      g: () => nh,
-      j: () => vh,
-      n: () => oh,
-      p: () => Hh,
-      t: () => Oh,
-      u: () => Th
+  42792: (KK, wK, iK) => {
+    iK.d(wK, {
+      d: () => rK,
+      h: () => tK,
+      i: () => WK,
+      j: () => VK,
+      k: () => UK,
+      m: () => jK,
+      n: () => XK,
+      r: () => sK
     });
-    var xh = Bh(7411);
-    let Vh = !1;
-    const kh = new Set;
+    var pK = iK(7609);
+    let aK = !1;
+    const AK = new Set;
 
-    function Oh(hh) {
-      if (hh !== Vh) {
-        Vh = hh;
-        for (const hh of kh) hh()
+    function XK(KK) {
+      if (KK !== aK) {
+        aK = KK;
+        for (const KK of AK) KK()
       }
     }
 
-    function vh(hh) {
-      return kh.add(hh), () => {
-        kh.delete(hh)
+    function VK(KK) {
+      return AK.add(KK), () => {
+        AK.delete(KK)
       }
     }
 
-    function Zh() {
-      return Vh
+    function rK() {
+      return aK
     }
-    const Rh = new Set;
+    const QK = new Set;
 
-    function nh() {
-      for (const hh of Rh) hh()
+    function WK() {
+      for (const KK of QK) KK()
     }
 
-    function oh(hh) {
-      return Rh.add(hh), () => {
-        Rh.delete(hh)
+    function UK(KK) {
+      return QK.add(KK), () => {
+        QK.delete(KK)
       }
     }
-    let Wh = null;
+    let vK = null;
 
-    function Th(hh) {
-      Wh = hh
+    function sK(KK) {
+      vK = KK
     }
 
-    function Hh() {
-      null !== Wh ? Wh() : console.warn("Chat button tapped with no chat box mounted")
+    function jK() {
+      null !== vK ? vK() : console.warn("Chat button tapped with no chat box mounted")
     }
 
-    function th() {
-      let hh = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : document.activeElement;
-      return Vh || (0, xh.j)(hh)
+    function tK() {
+      let KK = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : document.activeElement;
+      return aK || (0, pK.f)(KK)
     }
   },
-  42746: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      b: () => Vh,
-      d: () => kh
+  42725: (KK, wK, iK) => {
+    iK.d(wK, {
+      b: () => aK,
+      f: () => AK
     });
-    let xh = [];
+    let pK = [];
 
-    function Vh(hh) {
-      xh.push(hh)
+    function aK(KK) {
+      pK.push(KK)
     }
 
-    function kh() {
-      for (let bh = 0; bh < xh.length; bh++) try {
-        xh[bh]()
-      } catch (hh) {
-        console.error("Error in a game reset callback:", hh)
+    function AK() {
+      for (let wK = 0; wK < pK.length; wK++) try {
+        pK[wK]()
+      } catch (KK) {
+        console.error("Error in a game reset callback:", KK)
       }
-      xh = []
+      pK = []
     }
   },
-  42950: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => mh,
-      e: () => Kh,
-      i: () => fh,
-      j: () => Xh
+  42936: (KK, wK, iK) => {
+    iK.d(wK, {
+      e: () => uK,
+      h: () => PK,
+      j: () => RK,
+      k: () => cK
     });
-    var xh = Bh(42957),
-      Vh = Bh(42960);
-    const kh = "Plugin|SeasonPass|RewardsCredited",
-      Oh = 40;
-    const vh = "Plugin|CreatorPurchases";
-    var Zh = Bh(14198),
-      Rh = Bh(42963),
-      nh = Bh(5060),
-      oh = Bh(2639),
-      Wh = Bh(1748),
-      Th = Bh(42746),
-      Hh = Bh(23);
-    let th = null;
+    var pK = iK(42943),
+      aK = iK(42947);
+    const AK = "Plugin|SeasonPass|RewardsCredited",
+      XK = 40;
+    const VK = "Plugin|CreatorPurchases";
+    var rK = iK(14438),
+      QK = iK(42949),
+      WK = iK(5217),
+      UK = iK(2742),
+      vK = iK(1787),
+      sK = iK(42725),
+      jK = iK(29);
+    let tK = null;
 
-    function fh(hh) {
-      th = hh
+    function RK(KK) {
+      tK = KK
     }
 
-    function Xh() {
-      const hh = th;
-      return th = null, hh
+    function cK() {
+      const KK = tK;
+      return tK = null, KK
     }
 
-    function Kh(hh) {
-      return "refetchCode" === hh || hh === xh.f || hh === xh.e || "devDownloadJson" === hh || hh.startsWith("Plugin")
+    function PK(KK) {
+      return "refetchCode" === KK || KK === pK.e || KK === pK.b || "devDownloadJson" === KK || KK.startsWith("Plugin")
     }
 
-    function mh(hh, bh) {
-      if ("refetchCode" !== hh)
-        if (hh !== xh.f)
-          if (hh !== xh.e)
-            if ("Plugin|WorldBuilder|WorldLinked" !== hh)
-              if ("Plugin|MobAiPlugin|ShowPetUi" !== hh)
-                if (hh !== Vh.d && hh !== Vh.e && hh !== Vh.b)
-                  if (hh !== Rh.f)
-                    if (hh !== kh) {
-                      if (hh === vh) {
-                        if (null === (0, Wh.c)().websocketUrl) return;
-                        let xh = !1;
-                        return (0, Th.b)((() => {
-                          xh = !0
-                        })), void Promise.all([Bh.e(104), Bh.e(103), Bh.e(105), Bh.e(101), Bh.e(176)]).then((() => Bh(55619))).then((hh => {
+    function uK(KK, wK) {
+      if ("refetchCode" !== KK)
+        if (KK !== pK.e)
+          if (KK !== pK.b)
+            if ("Plugin|WorldBuilder|WorldLinked" !== KK)
+              if ("Plugin|MobAiPlugin|ShowPetUi" !== KK)
+                if (KK !== aK.c && KK !== aK.f && KK !== aK.b)
+                  if (KK !== QK.f)
+                    if (KK !== AK) {
+                      if (KK === VK) {
+                        if (null === (0, vK.b)().websocketUrl) return;
+                        let pK = !1;
+                        return (0, sK.b)((() => {
+                          pK = !0
+                        })), void Promise.all([iK.e(104), iK.e(103), iK.e(105), iK.e(101), iK.e(176)]).then((() => iK(55669))).then((KK => {
                           let {
-                            onCreatorPurchaseGameMessage: Bh
-                          } = hh;
-                          xh || Bh(bh)
-                        })).catch((Bh => {
-                          console.error(`Game message ${hh} failed`, Bh);
-                          const Vh = bh;
-                          xh || "prompt" !== Vh.cpMsg || oh.gameBridge.send("answerCreatorPurchase", {
-                            Sv: Vh.cpPromptId,
+                            onCreatorPurchaseGameMessage: iK
+                          } = KK;
+                          pK || iK(wK)
+                        })).catch((iK => {
+                          console.error(`Game message ${KK} failed`, iK);
+                          const aK = wK;
+                          pK || "prompt" !== aK.cpMsg || UK.gameBridge.send("answerCreatorPurchase", {
+                            gV: aK.cpPromptId,
                             accepted: !1,
-                            av: 0
+                            IV: 0
                           })
                         }))
                       }
-                      if (hh !== Zh.i) Promise.all([Bh.e(155), Bh.e(148), Bh.e(146)]).then((() => Bh(55627))).then((Bh => {
+                      if (KK !== rK.j) Promise.all([iK.e(155), iK.e(148), iK.e(146)]).then((() => iK(55673))).then((iK => {
                         let {
-                          runClientGameMessage: xh
-                        } = Bh;
-                        xh(hh, bh)
-                      })).catch((bh => {
-                        console.error(`Game message ${hh} failed`, bh)
+                          runClientGameMessage: pK
+                        } = iK;
+                        pK(KK, wK)
+                      })).catch((wK => {
+                        console.error(`Game message ${KK} failed`, wK)
                       }));
                       else {
-                        const xh = (0, Zh.e)(bh);
-                        if (null === xh) return;
-                        Bh.e(267).then((() => Bh(14192))).then((hh => {
+                        const pK = (0, rK.e)(wK);
+                        if (null === pK) return;
+                        iK.e(267).then((() => iK(14434))).then((KK => {
                           let {
-                            openRankBenefitPopup: bh
-                          } = hh;
-                          bh(xh)
-                        })).catch((bh => {
-                          console.error(`Game message ${hh} failed`, bh)
+                            openRankBenefitPopup: wK
+                          } = KK;
+                          wK(pK)
+                        })).catch((wK => {
+                          console.error(`Game message ${KK} failed`, wK)
                         }))
                       }
                     } else {
-                      const xh = function(hh) {
-                        if (!Array.isArray(hh)) return null;
-                        const bh = hh.filter((hh => "string" === typeof(null === hh || void 0 === hh ? void 0 : hh.name) && "number" === typeof(null === hh || void 0 === hh ? void 0 : hh.amount))).slice(0, Oh).map((hh => {
+                      const pK = function(KK) {
+                        if (!Array.isArray(KK)) return null;
+                        const wK = KK.filter((KK => "string" === typeof(null === KK || void 0 === KK ? void 0 : KK.name) && "number" === typeof(null === KK || void 0 === KK ? void 0 : KK.amount))).slice(0, XK).map((KK => {
                           let {
-                            name: bh,
-                            amount: Bh
-                          } = hh;
+                            name: wK,
+                            amount: iK
+                          } = KK;
                           return {
-                            name: bh,
-                            amount: Bh
+                            name: wK,
+                            amount: iK
                           }
                         }));
-                        return bh.length > 0 ? bh : null
-                      }(bh);
-                      if (null === xh) return;
-                      Bh.e(371).then((() => Bh(55612))).then((hh => {
+                        return wK.length > 0 ? wK : null
+                      }(wK);
+                      if (null === pK) return;
+                      iK.e(371).then((() => iK(55662))).then((KK => {
                         let {
-                          openSeasonPassRewardsCreditedPopup: bh
-                        } = hh;
-                        bh(xh)
-                      })).catch((bh => {
-                        console.error(`Game message ${hh} failed`, bh)
+                          openSeasonPassRewardsCreditedPopup: wK
+                        } = KK;
+                        wK(pK)
+                      })).catch((wK => {
+                        console.error(`Game message ${KK} failed`, wK)
                       }))
                     }
-      else(0, nh.c)() && Promise.all([Bh.e(319), Bh.e(314), Bh.e(296)]).then((() => Bh(44890))).then((hh => {
+      else(0, WK.c)() && Promise.all([iK.e(319), iK.e(314), iK.e(296)]).then((() => iK(44918))).then((KK => {
         let {
-          achievementClientState: Bh
-        } = hh;
-        Bh.applyServerMessage(bh)
-      })).catch((hh => {
-        console.error("Achievements message failed", hh)
+          achievementClientState: iK
+        } = KK;
+        iK.applyServerMessage(wK)
+      })).catch((KK => {
+        console.error("Achievements message failed", KK)
       }));
-      else Bh.e(370).then((() => Bh(55607))).then((Bh => {
+      else iK.e(370).then((() => iK(55654))).then((iK => {
         let {
-          handleLobbyPromoMessage: xh
-        } = Bh;
-        xh(hh, bh)
-      })).catch((bh => {
-        console.error(`Game message ${hh} failed`, bh)
+          handleLobbyPromoMessage: pK
+        } = iK;
+        pK(KK, wK)
+      })).catch((wK => {
+        console.error(`Game message ${KK} failed`, wK)
       }));
-      else Hh.i.OW("showPetUi", bh);
-      else Hh.i.OW("WorldLinkedSchematic", bh);
-      else Hh.i.OW("codeBlockRun", bh);
-      else Hh.i.OW("worldCodeCallbackActivity", bh);
-      else Hh.i.OW("refetchCode")
+      else jK.m.OU("showPetUi", wK);
+      else jK.m.OU("WorldLinkedSchematic", wK);
+      else jK.m.OU("codeBlockRun", wK);
+      else jK.m.OU("worldCodeCallbackActivity", wK);
+      else jK.m.OU("refetchCode")
     }
   },
-  42960: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      b: () => Oh,
-      d: () => Vh,
-      e: () => kh,
-      g: () => vh,
-      i: () => Zh
+  42947: (KK, wK, iK) => {
+    iK.d(wK, {
+      b: () => XK,
+      c: () => aK,
+      f: () => AK,
+      i: () => VK,
+      k: () => rK
     });
-    var xh = Bh(747);
-    const Vh = "Plugin|LobbyPromo|Offer",
-      kh = "Plugin|LobbyPromo|Open",
-      Oh = "Plugin|LobbyPromo|Close",
-      vh = "lobbyPromoShown";
+    var pK = iK(722);
+    const aK = "Plugin|LobbyPromo|Offer",
+      AK = "Plugin|LobbyPromo|Open",
+      XK = "Plugin|LobbyPromo|Close",
+      VK = "lobbyPromoShown";
 
-    function Zh(hh) {
-      if (null === hh || "object" !== typeof hh) return null;
-      const bh = hh.pack;
-      return (0, xh.I)(bh) ? {
-        pack: bh
+    function rK(KK) {
+      if (null === KK || "object" !== typeof KK) return null;
+      const wK = KK.pack;
+      return (0, pK.J)(wK) ? {
+        pack: wK
       } : null
     }
   },
-  42963: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => Vh,
-      f: () => xh,
-      g: () => vh
+  42949: (KK, wK, iK) => {
+    iK.d(wK, {
+      e: () => aK,
+      f: () => pK,
+      i: () => VK
     });
-    const xh = "Plugin|Achievements",
-      Vh = 8,
-      kh = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
+    const pK = "Plugin|Achievements",
+      aK = 8,
+      AK = ["snapshot", "unlock", "claimed", "progress", "seeded", "levelUp", "ui"];
 
-    function Oh(hh) {
-      return "object" === typeof hh && null !== hh && !Array.isArray(hh)
+    function XK(KK) {
+      return "object" === typeof KK && null !== KK && !Array.isArray(KK)
     }
 
-    function vh(hh) {
-      return Oh(hh) && kh.includes(hh.achKind) ? hh : (console.warn("Ignored a malformed achievements message"), null)
+    function VK(KK) {
+      return XK(KK) && AK.includes(KK.achKind) ? KK : (console.warn("Ignored a malformed achievements message"), null)
     }
   },
-  14198: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => Zh,
-      h: () => Oh,
-      i: () => xh
+  14438: (KK, wK, iK) => {
+    iK.d(wK, {
+      e: () => rK,
+      h: () => XK,
+      j: () => pK
     });
-    const xh = "Plugin|RankBenefits|Popup",
-      Vh = ["homes", "protectors", "plots", "smpListings", "smpBuyOrders", "mapVotes"],
-      kh = 32,
-      Oh = 4e3,
-      vh = 200;
+    const pK = "Plugin|RankBenefits|Popup",
+      aK = ["homes", "protectors", "plots", "smpListings", "smpBuyOrders", "mapVotes"],
+      AK = 32,
+      XK = 4e3,
+      VK = 200;
 
-    function Zh(hh) {
-      if ("object" !== typeof hh || null === hh) return null;
+    function rK(KK) {
+      if ("object" !== typeof KK || null === KK) return null;
       const {
-        benefit: bh,
-        titleKey: Bh,
-        textKey: xh,
-        params: Oh,
-        lapsed: Zh,
-        textKeyNoPurchase: Rh,
-        details: nh,
-        noteKey: oh,
-        onlyWhereSold: Wh,
-        limitLine: Th
-      } = hh;
-      if (Hh = bh, !Vh.includes(Hh) || "string" !== typeof Bh || "string" !== typeof xh || "boolean" !== typeof Zh) return null;
-      var Hh;
-      const th = {};
-      if ("object" === typeof Oh && null !== Oh)
-        for (const [Vh, kh] of Object.entries(Oh)) "string" !== typeof kh && "number" !== typeof kh || (th[Vh] = kh);
-      const fh = Array.isArray(nh) ? nh.filter((hh => "string" === typeof hh)).slice(0, kh) : [];
+        benefit: wK,
+        titleKey: iK,
+        textKey: pK,
+        params: XK,
+        lapsed: rK,
+        textKeyNoPurchase: QK,
+        details: WK,
+        noteKey: UK,
+        onlyWhereSold: vK,
+        limitLine: sK
+      } = KK;
+      if (jK = wK, !aK.includes(jK) || "string" !== typeof iK || "string" !== typeof pK || "boolean" !== typeof rK) return null;
+      var jK;
+      const tK = {};
+      if ("object" === typeof XK && null !== XK)
+        for (const [aK, AK] of Object.entries(XK)) "string" !== typeof AK && "number" !== typeof AK || (tK[aK] = AK);
+      const RK = Array.isArray(WK) ? WK.filter((KK => "string" === typeof KK)).slice(0, AK) : [];
       return {
-        benefit: bh,
-        titleKey: Bh,
-        textKey: xh,
-        params: th,
-        lapsed: Zh,
-        ..."string" === typeof Rh ? {
-          textKeyNoPurchase: Rh
+        benefit: wK,
+        titleKey: iK,
+        textKey: pK,
+        params: tK,
+        lapsed: rK,
+        ..."string" === typeof QK ? {
+          textKeyNoPurchase: QK
         } : {},
-        ...fh.length > 0 ? {
-          details: fh
+        ...RK.length > 0 ? {
+          details: RK
         } : {},
-        ..."string" === typeof oh ? {
-          noteKey: oh
+        ..."string" === typeof UK ? {
+          noteKey: UK
         } : {},
-        ...!0 === Wh ? {
-          onlyWhereSold: Wh
+        ...!0 === vK ? {
+          onlyWhereSold: vK
         } : {},
-        ..."string" === typeof Th && "" !== Th ? {
-          limitLine: Th.slice(0, vh)
+        ..."string" === typeof sK && "" !== sK ? {
+          limitLine: sK.slice(0, VK)
         } : {}
       }
     }
   },
-  42957: (hh, bh, Bh) => {
-    function xh(hh) {
-      return "error" === hh || "notStarted" === hh
+  42943: (KK, wK, iK) => {
+    function pK(KK) {
+      return "error" === KK || "notStarted" === KK
     }
-    Bh.d(bh, {
-      e: () => Zh,
-      f: () => vh,
-      h: () => kh,
-      j: () => Oh,
-      k: () => xh,
-      m: () => Vh
+    iK.d(wK, {
+      b: () => rK,
+      e: () => VK,
+      g: () => AK,
+      k: () => XK,
+      o: () => pK,
+      s: () => aK
     });
-    const Vh = {
+    const aK = {
         logs: "worldCodeLogsInChat",
         errors: "worldCodeErrorsInChat"
       },
-      kh = "init";
-    const Oh = /^(?:Logging too many errors\n)?(?:First|Last) error of \d+ errors:\n/,
-      vh = "worldCodeCallbackActivity",
-      Zh = "codeBlockRun"
+      AK = "init";
+    const XK = /^(?:Logging too many errors\n)?(?:First|Last) error of \d+ errors:\n/,
+      VK = "worldCodeCallbackActivity",
+      rK = "codeBlockRun"
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const KK in modules) Object.freeze(modules[KK]);

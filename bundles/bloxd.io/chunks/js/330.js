@@ -1,52 +1,52 @@
 export const id = 330;
 export const ids = [330];
 export const modules = {
-  43722: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      default: () => rh
+  43737: (KK, wK, iK) => {
+    iK.r(wK), iK.d(wK, {
+      default: () => GK
     });
-    Bh(10084);
-    var xh = Bh(52),
-      Vh = Bh(43730),
-      kh = Bh(43989),
-      Oh = Bh(44097),
-      vh = Bh(44126),
-      Zh = Bh(44133),
-      Rh = Bh(44217),
-      nh = Bh(44225),
-      oh = Bh(44234),
-      Wh = Bh(44272),
-      Th = (Bh(44279), Bh(734)),
-      Hh = Bh(889),
-      th = Bh(1467),
-      fh = Bh(19),
-      Xh = Bh(6195),
-      Kh = Bh(1924),
-      mh = Bh(1835),
-      wh = Bh(10080),
-      lh = Bh(10088),
-      Ch = Bh(44282),
-      ih = Bh(42866),
-      Yh = Bh(1364);
-    const Qh = 1.2,
-      Lh = .2,
-      ph = new Set(["Escape", "KeyG"]),
-      dh = {
+    iK(10335);
+    var pK = iK(59),
+      aK = iK(43740),
+      AK = iK(44010),
+      XK = iK(44142),
+      VK = iK(44172),
+      rK = iK(44174),
+      QK = iK(44241),
+      WK = iK(44248),
+      UK = iK(44256),
+      vK = iK(44294),
+      sK = (iK(44296), iK(710)),
+      jK = iK(866),
+      tK = iK(1496),
+      RK = iK(26),
+      cK = iK(6358),
+      PK = iK(1974),
+      uK = iK(1884),
+      YK = iK(10327),
+      qK = iK(10342),
+      gK = iK(44305),
+      IK = iK(42848),
+      LK = iK(1368);
+    const HK = 1.2,
+      hK = .2,
+      NK = new Set(["Escape", "KeyG"]),
+      bK = {
         ArrowLeft: -1,
         ArrowRight: 1
       },
-      Ih = "ArrowUp",
-      Jh = new Set([...Object.keys(dh), Ih, "ArrowDown"]),
-      Sh = 32,
-      ah = 1,
-      Nh = 10,
-      gh = "F4",
-      Fh = "Period",
-      sh = Math.PI / 2 - .001,
-      qh = Math.PI / 6,
-      zh = Math.PI / 6,
-      ch = 1.08,
-      Dh = [{
+      CK = "ArrowUp",
+      DK = new Set([...Object.keys(bK), CK, "ArrowDown"]),
+      JK = 32,
+      MK = 1,
+      OK = 10,
+      dK = "F4",
+      fK = "Period",
+      eK = Math.PI / 2 - .001,
+      oK = Math.PI / 6,
+      FK = Math.PI / 6,
+      ZK = 1.08,
+      xK = [{
         name: "X",
         direction: [1, 0, 0],
         colour: "#e5534b"
@@ -59,388 +59,388 @@ export const modules = {
         direction: [0, 0, 1],
         colour: "#539bf5"
       }],
-      jh = 24,
-      eh = 7,
-      Gh = 4,
-      yh = .01,
-      Ph = 4;
+      yK = 24,
+      zK = 7,
+      SK = 4,
+      mK = .01,
+      TK = 4;
 
-    function rh(hh) {
+    function GK(KK) {
       let {
-        heatmap: bh,
-        scale: Bh,
-        fullyOpaqueFrom: ah,
-        bounds: qh,
-        fitBounds: zh,
-        schematic: ch,
-        controls: Dh,
-        onStepTime: jh,
-        onShowAllTime: eh,
-        onTogglePlaying: Gh,
-        getReadout: Ph = null
-      } = hh;
+        heatmap: wK,
+        scale: iK,
+        fullyOpaqueFrom: MK,
+        bounds: oK,
+        fitBounds: FK,
+        schematic: ZK,
+        controls: xK,
+        onStepTime: yK,
+        onShowAllTime: zK,
+        onTogglePlaying: SK,
+        getReadout: TK = null
+      } = KK;
       const {
-        t: rh
-      } = (0, th.D)(), {
-        clientEscMenuOptions: kb
-      } = (0, fh.m)(["clientEscMenuOptions"]), Zb = (0, xh.useRef)(null), Rb = (0, xh.useRef)(null), nb = (0, xh.useRef)(null), ob = (0, Xh.d)(Zb), [Wb, Tb] = (0, xh.useState)(!1), [Hb, tb] = (0, xh.useState)(!1), [fb, Xb] = (0, xh.useState)(!0), Kb = (0, xh.useRef)(!1), [mb, wb] = (0, xh.useState)(!1), lb = Hb || !fb && mb, [Cb, ib] = (0, xh.useState)(!1), [Yb, Qb] = (0, xh.useState)(!0), [Lb, pb] = (0, xh.useState)(null), db = qh.min, [Ib, Jb] = (0, xh.useState)(db);
-      Ib[0] === db[0] && Ib[1] === db[1] && Ib[2] === db[2] || (Jb(db), null !== Lb && pb({
-        ...Lb,
-        position: Ob(Lb.position, Ob(Ib, vb(db, -1)))
+        t: GK
+      } = (0, tK.C)(), {
+        clientEscMenuOptions: Aw
+      } = (0, RK.t)(["clientEscMenuOptions"]), rw = (0, pK.useRef)(null), Qw = (0, pK.useRef)(null), Ww = (0, pK.useRef)(null), Uw = (0, cK.d)(rw), [vw, sw] = (0, pK.useState)(!1), [jw, tw] = (0, pK.useState)(!1), [Rw, Pw] = (0, pK.useState)(!0), uw = (0, pK.useRef)(!1), [Yw, qw] = (0, pK.useState)(!1), gw = jw || !Rw && Yw, [Iw, Lw] = (0, pK.useState)(!1), [Hw, hw] = (0, pK.useState)(!0), [Nw, bw] = (0, pK.useState)(null), Cw = oK.min, [Dw, Jw] = (0, pK.useState)(Cw);
+      Dw[0] === Cw[0] && Dw[1] === Cw[1] && Dw[2] === Cw[2] || (Jw(Cw), null !== Nw && bw({
+        ...Nw,
+        position: Xw(Nw.position, Xw(Dw, Vw(Cw, -1)))
       }));
-      const Sb = (0, xh.useMemo)((() => function(hh) {
-          return [hh.max[0] - hh.min[0] + 1, hh.max[1] - hh.min[1] + 1, hh.max[2] - hh.min[2] + 1]
-        }(qh)), [qh]),
-        ab = (0, xh.useMemo)((() => function(hh, bh) {
-          const Bh = [],
-            xh = [];
-          for (const [Vh, kh] of Object.entries(hh.frequencies)) {
-            const hh = Number(Vh);
-            for (const [Vh, Oh] of Object.entries(kh)) {
-              const kh = Number(Vh);
-              for (const [Vh, vh] of Object.entries(Oh)) vh <= 0 || (Bh.push(hh - bh[0], kh - bh[1], Number(Vh) - bh[2]), xh.push(vh))
+      const Mw = (0, pK.useMemo)((() => function(KK) {
+          return [KK.max[0] - KK.min[0] + 1, KK.max[1] - KK.min[1] + 1, KK.max[2] - KK.min[2] + 1]
+        }(oK)), [oK]),
+        Ow = (0, pK.useMemo)((() => function(KK, wK) {
+          const iK = [],
+            pK = [];
+          for (const [aK, AK] of Object.entries(KK.frequencies)) {
+            const KK = Number(aK);
+            for (const [aK, XK] of Object.entries(AK)) {
+              const AK = Number(aK);
+              for (const [aK, VK] of Object.entries(XK)) VK <= 0 || (iK.push(KK - wK[0], AK - wK[1], Number(aK) - wK[2]), pK.push(VK))
             }
           }
           return {
-            positions: Int32Array.from(Bh),
-            values: Float64Array.from(xh),
-            count: xh.length
+            positions: Int32Array.from(iK),
+            values: Float64Array.from(pK),
+            count: pK.length
           }
-        }(bh, db)), [bh, db]),
-        Nb = Qh * kb.cameraFOV / 100,
-        gb = ob.height > 0 ? ob.width / ob.height : 1,
-        Fb = (0, xh.useMemo)((() => function(hh, bh) {
+        }(wK, Cw)), [wK, Cw]),
+        dw = HK * Aw.cameraFOV / 100,
+        fw = Uw.height > 0 ? Uw.width / Uw.height : 1,
+        ew = (0, pK.useMemo)((() => function(KK, wK) {
           return {
-            min: [hh.min[0] - bh[0], hh.min[1] - bh[1], hh.min[2] - bh[2]],
-            max: [hh.max[0] - bh[0] + 1, hh.max[1] - bh[1] + 1, hh.max[2] - bh[2] + 1]
+            min: [KK.min[0] - wK[0], KK.min[1] - wK[1], KK.min[2] - wK[2]],
+            max: [KK.max[0] - wK[0] + 1, KK.max[1] - wK[1] + 1, KK.max[2] - wK[2] + 1]
           }
-        }(zh, db)), [zh, db]),
-        sb = Bb(Fb, gb, Nb),
-        qb = null !== Lb && void 0 !== Lb ? Lb : sb,
-        zb = (0, xh.useRef)({
-          fittedView: sb,
-          fieldOfView: Nb,
-          mouseSensitivity: kb.mouseSensitivity,
-          canLock: fb
+        }(FK, Cw)), [FK, Cw]),
+        ow = iw(ew, fw, dw),
+        Fw = null !== Nw && void 0 !== Nw ? Nw : ow,
+        Zw = (0, pK.useRef)({
+          fittedView: ow,
+          fieldOfView: dw,
+          mouseSensitivity: Aw.mouseSensitivity,
+          canLock: Rw
         });
-      zb.current = {
-        fittedView: sb,
-        fieldOfView: Nb,
-        mouseSensitivity: kb.mouseSensitivity,
-        canLock: fb
+      Zw.current = {
+        fittedView: ow,
+        fieldOfView: dw,
+        mouseSensitivity: Aw.mouseSensitivity,
+        canLock: Rw
       };
-      const cb = (0, xh.useMemo)((() => {
-          if (!lb) return null;
-          const hh = (hh, Bh, xh) => {
-              var Vh, kh, Oh;
-              return null !== (Vh = null === (kh = bh.frequencies[hh + db[0]]) || void 0 === kh || null === (Oh = kh[Bh + db[1]]) || void 0 === Oh ? void 0 : Oh[xh + db[2]]) && void 0 !== Vh ? Vh : 0
+      const xw = (0, pK.useMemo)((() => {
+          if (!gw) return null;
+          const KK = (KK, iK, pK) => {
+              var aK, AK, XK;
+              return null !== (aK = null === (AK = wK.frequencies[KK + Cw[0]]) || void 0 === AK || null === (XK = AK[iK + Cw[1]]) || void 0 === XK ? void 0 : XK[pK + Cw[2]]) && void 0 !== aK ? aK : 0
             },
-            xh = function(hh, bh, Bh, xh) {
-              let Vh = 0,
-                kh = 1 / 0;
-              for (const oh of [0, 1, 2]) {
-                if (0 === bh[oh]) {
-                  if (hh[oh] < 0 || hh[oh] > Bh[oh]) return null;
+            pK = function(KK, wK, iK, pK) {
+              let aK = 0,
+                AK = 1 / 0;
+              for (const UK of [0, 1, 2]) {
+                if (0 === wK[UK]) {
+                  if (KK[UK] < 0 || KK[UK] > iK[UK]) return null;
                   continue
                 }
-                const xh = (0 - hh[oh]) / bh[oh],
-                  Oh = (Bh[oh] - hh[oh]) / bh[oh];
-                Vh = Math.max(Vh, Math.min(xh, Oh)), kh = Math.min(kh, Math.max(xh, Oh))
+                const pK = (0 - KK[UK]) / wK[UK],
+                  XK = (iK[UK] - KK[UK]) / wK[UK];
+                aK = Math.max(aK, Math.min(pK, XK)), AK = Math.min(AK, Math.max(pK, XK))
               }
-              if (Vh > kh) return null;
-              const Oh = [0, 1, 2].map((xh => Math.min(Bh[xh] - 1, Math.max(0, Math.floor(hh[xh] + bh[xh] * Vh))))),
-                vh = [0, 1, 2].map((hh => Math.sign(bh[hh]))),
-                Zh = [0, 1, 2].map((Bh => {
-                  if (0 === vh[Bh]) return 1 / 0;
-                  return ((vh[Bh] > 0 ? Oh[Bh] + 1 : Oh[Bh]) - hh[Bh]) / bh[Bh]
+              if (aK > AK) return null;
+              const XK = [0, 1, 2].map((pK => Math.min(iK[pK] - 1, Math.max(0, Math.floor(KK[pK] + wK[pK] * aK))))),
+                VK = [0, 1, 2].map((KK => Math.sign(wK[KK]))),
+                rK = [0, 1, 2].map((iK => {
+                  if (0 === VK[iK]) return 1 / 0;
+                  return ((VK[iK] > 0 ? XK[iK] + 1 : XK[iK]) - KK[iK]) / wK[iK]
                 })),
-                Rh = [0, 1, 2].map((hh => 0 === vh[hh] ? 1 / 0 : Math.abs(1 / bh[hh])));
-              let nh = null;
+                QK = [0, 1, 2].map((KK => 0 === VK[KK] ? 1 / 0 : Math.abs(1 / wK[KK])));
+              let WK = null;
               for (;;) {
-                const hh = xh(Oh[0], Oh[1], Oh[2]);
-                if (hh >= 1) return Oh;
-                hh > 0 && (nh = [Oh[0], Oh[1], Oh[2]]);
-                const bh = Zh[0] < Zh[1] ? Zh[0] < Zh[2] ? 0 : 2 : Zh[1] < Zh[2] ? 1 : 2;
-                if (Zh[bh] > kh) return nh;
-                if (Oh[bh] += vh[bh], Zh[bh] += Rh[bh], Oh[bh] < 0 || Oh[bh] >= Bh[bh]) return nh
+                const KK = pK(XK[0], XK[1], XK[2]);
+                if (KK >= 1) return XK;
+                KK > 0 && (WK = [XK[0], XK[1], XK[2]]);
+                const wK = rK[0] < rK[1] ? rK[0] < rK[2] ? 0 : 2 : rK[1] < rK[2] ? 1 : 2;
+                if (rK[wK] > AK) return WK;
+                if (XK[wK] += VK[wK], rK[wK] += QK[wK], XK[wK] < 0 || XK[wK] >= iK[wK]) return WK
               }
-            }(qb.position, hb(qb), Sb, ((bh, xh, Vh) => (0, wh.y)(hh(bh, xh, Vh), Bh, ah)));
-          return null === xh ? null : {
-            x: xh[0] + db[0],
-            y: xh[1] + db[1],
-            z: xh[2] + db[2],
-            value: hh(xh[0], xh[1], xh[2])
+            }(Fw.position, Kw(Fw), Mw, ((wK, pK, aK) => (0, YK.B)(KK(wK, pK, aK), iK, MK)));
+          return null === pK ? null : {
+            x: pK[0] + Cw[0],
+            y: pK[1] + Cw[1],
+            z: pK[2] + Cw[2],
+            value: KK(pK[0], pK[1], pK[2])
           }
-        }), [lb, bh, db, qb, Sb, Bh, ah]),
+        }), [gw, wK, Cw, Fw, Mw, iK, MK]),
         {
-          keyHandlers: Db
-        } = (0, lh.c)({
-          isEnabled: lb,
-          claimedKeyCodes: Jh,
-          zN: hh => {
-            pb((bh => function(hh, bh) {
-              const Bh = [Math.sin(hh.heading), 0, Math.cos(hh.heading)],
-                xh = Ob(Ob(vb(Bh, bh.forward), vb(bb(hh.heading), bh.right)), [0, bh.up, 0]);
+          keyHandlers: yw
+        } = (0, qK.h)({
+          isEnabled: gw,
+          claimedKeyCodes: DK,
+          gJ: KK => {
+            bw((wK => function(KK, wK) {
+              const iK = [Math.sin(KK.heading), 0, Math.cos(KK.heading)],
+                pK = Xw(Xw(Vw(iK, wK.forward), Vw(ww(KK.heading), wK.right)), [0, wK.up, 0]);
               return {
-                ...hh,
-                position: Ob(hh.position, xh)
+                ...KK,
+                position: Xw(KK.position, pK)
               }
-            }(null !== bh && void 0 !== bh ? bh : zb.current.fittedView, hh)))
+            }(null !== wK && void 0 !== wK ? wK : Zw.current.fittedView, KK)))
           },
-          onZoomChange: ib
+          onZoomChange: Lw
         });
-      (0, xh.useEffect)((() => {
-        const hh = Rb.current;
-        if (!hh) return;
-        let bh;
+      (0, pK.useEffect)((() => {
+        const KK = Qw.current;
+        if (!KK) return;
+        let wK;
         try {
-          bh = function(hh, bh) {
-            const Bh = new Vh.e(hh, !0, {
+          wK = function(KK, wK) {
+            const iK = new aK.e(KK, !0, {
                 stencil: !1
               }, !0),
-              xh = new kh.e(Bh),
-              [Th, Hh, th] = wh.R;
-            xh.clearColor = new Rh.e(Th / 255, Hh / 255, th / 255, 1);
-            const fh = new Oh.e("Heatmap3DCamera", nh.b.Zero(), xh);
-            fh.fov = bh, fh.minZ = .05;
-            const Xh = new vh.d("Heatmap3DLight", new nh.b(.4, 1, -.6), xh);
-            Xh.diffuse = Rh.c.White(), Xh.groundColor = Rh.c.Black(), Xh.specular = Rh.c.Black();
-            const Kh = new Zh.d("Heatmap3DCellMaterial", xh);
-            Kh.diffuseColor = new Rh.c(.4, .4, .4), Kh.emissiveColor = new Rh.c(.62, .62, .62), Kh.specularColor = Rh.c.Black();
-            const mh = (0, oh.b)("Heatmap3DCells", {
+              pK = new AK.d(iK),
+              [sK, jK, tK] = YK.W;
+            pK.clearColor = new QK.g(sK / 255, jK / 255, tK / 255, 1);
+            const RK = new XK.d("Heatmap3DCamera", WK.c.Zero(), pK);
+            RK.fov = wK, RK.minZ = .05;
+            const cK = new VK.b("Heatmap3DLight", new WK.c(.4, 1, -.6), pK);
+            cK.diffuse = QK.e.White(), cK.groundColor = QK.e.Black(), cK.specular = QK.e.Black();
+            const PK = new rK.c("Heatmap3DCellMaterial", pK);
+            PK.diffuseColor = new QK.e(.4, .4, .4), PK.emissiveColor = new QK.e(.62, .62, .62), PK.specularColor = QK.e.Black();
+            const uK = (0, UK.c)("Heatmap3DCells", {
               size: 1
-            }, xh);
-            mh.material = Kh, mh.iD = !1, mh.pD = !0, mh.isVisible = !1;
-            const lh = (0, oh.b)("Heatmap3DTranslucentCells", {
+            }, pK);
+            uK.material = PK, uK.HZ = !1, uK.bZ = !0, uK.isVisible = !1;
+            const qK = (0, UK.c)("Heatmap3DTranslucentCells", {
               size: 1
-            }, xh);
-            lh.material = Kh, lh.hasVertexAlpha = !0, lh.iD = !1, lh.pD = !0, lh.isVisible = !1;
-            const Ch = new Zh.d("Heatmap3DSchematicMaterial", xh);
-            Ch.diffuseColor = new Rh.c(.6, .6, .6), Ch.emissiveColor = new Rh.c(.4, .4, .4), Ch.specularColor = Rh.c.Black();
-            const ih = (0, oh.b)("Heatmap3DSchematicBlocks", {
+            }, pK);
+            qK.material = PK, qK.hasVertexAlpha = !0, qK.HZ = !1, qK.bZ = !0, qK.isVisible = !1;
+            const gK = new rK.c("Heatmap3DSchematicMaterial", pK);
+            gK.diffuseColor = new QK.e(.6, .6, .6), gK.emissiveColor = new QK.e(.4, .4, .4), gK.specularColor = QK.e.Black();
+            const IK = (0, UK.c)("Heatmap3DSchematicBlocks", {
               size: 1
-            }, xh);
-            ih.material = Ch, ih.iD = !1, ih.pD = !0, ih.isVisible = !1;
-            const Yh = (0, Wh.d)("Heatmap3DTarget", {
-              lines: uh([-.52, -.52, -.52], [.52, .52, .52])
-            }, xh);
-            return Yh.color = new Rh.c(.06, .14, .23), Yh.renderingGroupId = 1, Yh.iD = !1, Yh.isVisible = !1, {
-              engine: Bh,
-              KB: xh,
-              camera: fh,
-              cells: mh,
-              translucentCells: lh,
+            }, pK);
+            IK.material = gK, IK.HZ = !1, IK.bZ = !0, IK.isVisible = !1;
+            const LK = (0, vK.d)("Heatmap3DTarget", {
+              lines: BK([-.52, -.52, -.52], [.52, .52, .52])
+            }, pK);
+            return LK.color = new QK.e(.06, .14, .23), LK.renderingGroupId = 1, LK.HZ = !1, LK.isVisible = !1, {
+              engine: iK,
+              ip: pK,
+              camera: RK,
+              cells: uK,
+              translucentCells: qK,
               translucent: {
-                hN: new Float32Array(0),
+                PD: new Float32Array(0),
                 colours: new Float32Array(0),
                 count: 0
               },
               translucentSortedFrom: null,
-              schematicBlocks: ih,
-              targetOutline: Yh,
+              schematicBlocks: IK,
+              targetOutline: LK,
               chunkGrid: null,
               chunkGridCentre: null,
               chunkGridOrigin: null,
-              targetFieldOfView: bh,
+              targetFieldOfView: wK,
               needsRender: !0
             }
-          }(hh, zb.current.fieldOfView)
-        } catch (Bh) {
-          return console.error("Failed to start the 3D heatmap", Bh), void Tb(!0)
+          }(KK, Zw.current.fieldOfView)
+        } catch (iK) {
+          return console.error("Failed to start the 3D heatmap", iK), void sw(!0)
         }
-        return nb.current = bh, bh.engine.runRenderLoop((() => {
-          const hh = bh.camera;
-          hh.fov !== bh.targetFieldOfView && (hh.fov += (bh.targetFieldOfView - hh.fov) * (hh.fov > bh.targetFieldOfView ? .3 : .2), Math.abs(bh.targetFieldOfView - hh.fov) < 5e-4 && (hh.fov = bh.targetFieldOfView), bh.needsRender = !0), bh.needsRender && (bh.KB.render(), bh.needsRender = !bh.KB.isReady() || !bh.engine.areAllEffectsReady())
+        return Ww.current = wK, wK.engine.runRenderLoop((() => {
+          const KK = wK.camera;
+          KK.fov !== wK.targetFieldOfView && (KK.fov += (wK.targetFieldOfView - KK.fov) * (KK.fov > wK.targetFieldOfView ? .3 : .2), Math.abs(wK.targetFieldOfView - KK.fov) < 5e-4 && (KK.fov = wK.targetFieldOfView), wK.needsRender = !0), wK.needsRender && (wK.ip.render(), wK.needsRender = !wK.ip.isReady() || !wK.engine.areAllEffectsReady())
         })), () => {
-          nb.current = null, bh.engine.dispose()
+          Ww.current = null, wK.engine.dispose()
         }
-      }), []), (0, xh.useEffect)((() => {
-        const hh = Rb.current;
-        if (!hh) return;
-        const bh = () => {
-            Kb.current = !1, tb(document.pointerLockElement === hh)
+      }), []), (0, pK.useEffect)((() => {
+        const KK = Qw.current;
+        if (!KK) return;
+        const wK = () => {
+            uw.current = !1, tw(document.pointerLockElement === KK)
           },
-          Bh = () => {
-            Kb.current && (Kb.current = !1, Xb(!1))
+          iK = () => {
+            uw.current && (uw.current = !1, Pw(!1))
           },
-          xh = bh => {
-            const Bh = !zb.current.canLock && document.activeElement === hh && 0 !== (1 & bh.buttons);
-            if (document.pointerLockElement !== hh && !Bh) return;
-            const xh = zb.current.mouseSensitivity * ih.e;
-            pb((hh => function(hh, bh, Bh) {
-              const xh = 2 * Math.PI;
+          pK = wK => {
+            const iK = !Zw.current.canLock && document.activeElement === KK && 0 !== (1 & wK.buttons);
+            if (document.pointerLockElement !== KK && !iK) return;
+            const pK = Zw.current.mouseSensitivity * IK.f;
+            bw((KK => function(KK, wK, iK) {
+              const pK = 2 * Math.PI;
               return {
-                ...hh,
-                heading: ((hh.heading + bh) % xh + xh) % xh,
-                pitch: Math.max(-sh, Math.min(sh, hh.pitch + Bh))
+                ...KK,
+                heading: ((KK.heading + wK) % pK + pK) % pK,
+                pitch: Math.max(-eK, Math.min(eK, KK.pitch + iK))
               }
-            }(null !== hh && void 0 !== hh ? hh : zb.current.fittedView, bh.movementX * xh, bh.movementY * xh)))
+            }(null !== KK && void 0 !== KK ? KK : Zw.current.fittedView, wK.movementX * pK, wK.movementY * pK)))
           };
-        return document.addEventListener("pointerlockchange", bh), document.addEventListener("pointerlockerror", Bh), document.addEventListener("pointermove", xh), () => {
-          document.removeEventListener("pointerlockchange", bh), document.removeEventListener("pointerlockerror", Bh), document.removeEventListener("pointermove", xh), document.pointerLockElement === hh && (0, Ch.d)()
+        return document.addEventListener("pointerlockchange", wK), document.addEventListener("pointerlockerror", iK), document.addEventListener("pointermove", pK), () => {
+          document.removeEventListener("pointerlockchange", wK), document.removeEventListener("pointerlockerror", iK), document.removeEventListener("pointermove", pK), document.pointerLockElement === KK && (0, gK.c)()
         }
-      }), []), (0, xh.useEffect)((() => {
-        const hh = nb.current;
-        null !== hh && 0 !== ob.width && 0 !== ob.height && (hh.engine.resize(), hh.needsRender = !0)
-      }), [ob.width, ob.height]), (0, xh.useEffect)((() => {
-        const hh = nb.current;
-        null !== hh && (hh.targetFieldOfView = Nb * (Cb ? Lh : 1))
-      }), [Nb, Cb]), (0, xh.useEffect)((() => {
-        const hh = nb.current;
-        null !== hh && function(hh, bh, Bh, xh) {
-          const Vh = [],
-            kh = [],
-            Oh = [],
-            vh = [];
-          for (let Zh = 0; Zh < bh.count; Zh++) {
-            const hh = bh.values[Zh],
-              Rh = (0, wh.y)(hh, Bh, xh);
-            if (Rh <= 0) continue;
-            const [nh, oh, Wh] = (0, wh.t)((0, wh.K)(hh, Bh)), Th = Rh >= 1;
-            (Th ? Vh : Oh).push(bh.positions[3 * Zh] + .5, bh.positions[3 * Zh + 1] + .5, bh.positions[3 * Zh + 2] + .5), (Th ? kh : vh).push(nh / 255, oh / 255, Wh / 255, Rh)
+      }), []), (0, pK.useEffect)((() => {
+        const KK = Ww.current;
+        null !== KK && 0 !== Uw.width && 0 !== Uw.height && (KK.engine.resize(), KK.needsRender = !0)
+      }), [Uw.width, Uw.height]), (0, pK.useEffect)((() => {
+        const KK = Ww.current;
+        null !== KK && (KK.targetFieldOfView = dw * (Iw ? hK : 1))
+      }), [dw, Iw]), (0, pK.useEffect)((() => {
+        const KK = Ww.current;
+        null !== KK && function(KK, wK, iK, pK) {
+          const aK = [],
+            AK = [],
+            XK = [],
+            VK = [];
+          for (let rK = 0; rK < wK.count; rK++) {
+            const KK = wK.values[rK],
+              QK = (0, YK.B)(KK, iK, pK);
+            if (QK <= 0) continue;
+            const [WK, UK, vK] = (0, YK.s)((0, YK.O)(KK, iK)), sK = QK >= 1;
+            (sK ? aK : XK).push(wK.positions[3 * rK] + .5, wK.positions[3 * rK + 1] + .5, wK.positions[3 * rK + 2] + .5), (sK ? AK : VK).push(WK / 255, UK / 255, vK / 255, QK)
           }
-          Mh(hh.cells, Float32Array.from(Vh), Float32Array.from(kh), kh.length / 4), hh.translucent = {
-            hN: Float32Array.from(Oh),
-            colours: Float32Array.from(vh),
-            count: vh.length / 4
-          }, hh.translucentSortedFrom = null, Eh(hh), hh.needsRender = !0
-        }(hh, ab, Bh, ah)
-      }), [ab, Bh, ah]), (0, xh.useEffect)((() => {
-        const hh = nb.current;
-        null !== hh && function(hh, bh) {
-          hh.chunkGridOrigin = bh, hh.chunkGridCentre = null, Ah(hh)
-        }(hh, qh.min)
-      }), [qh]), (0, xh.useEffect)((() => {
-        const hh = nb.current;
-        null !== hh && function(hh, bh, Bh) {
-          const xh = [],
-            Vh = [];
-          if (null !== bh) {
+          lK(KK.cells, Float32Array.from(aK), Float32Array.from(AK), AK.length / 4), KK.translucent = {
+            PD: Float32Array.from(XK),
+            colours: Float32Array.from(VK),
+            count: VK.length / 4
+          }, KK.translucentSortedFrom = null, nK(KK), KK.needsRender = !0
+        }(KK, Ow, iK, MK)
+      }), [Ow, iK, MK]), (0, pK.useEffect)((() => {
+        const KK = Ww.current;
+        null !== KK && function(KK, wK) {
+          KK.chunkGridOrigin = wK, KK.chunkGridCentre = null, kK(KK)
+        }(KK, oK.min)
+      }), [oK]), (0, pK.useEffect)((() => {
+        const KK = Ww.current;
+        null !== KK && function(KK, wK, iK) {
+          const pK = [],
+            aK = [];
+          if (null !== wK) {
             const {
-              positions: hh,
-              colours: kh,
-              count: Oh
-            } = bh.surface;
-            for (let bh = 0; bh < Oh; bh++) {
-              const Oh = [hh[3 * bh], hh[3 * bh + 1], hh[3 * bh + 2]];
-              [0, 1, 2].every((hh => Oh[hh] >= Bh.min[hh] - Sh && Oh[hh] <= Bh.max[hh] + Sh)) && (xh.push(Oh[0] - Bh.min[0] + .5, Oh[1] - Bh.min[1] + .5, Oh[2] - Bh.min[2] + .5), Vh.push(kh[3 * bh] / 255, kh[3 * bh + 1] / 255, kh[3 * bh + 2] / 255, 1))
+              positions: KK,
+              colours: AK,
+              count: XK
+            } = wK.surface;
+            for (let wK = 0; wK < XK; wK++) {
+              const XK = [KK[3 * wK], KK[3 * wK + 1], KK[3 * wK + 2]];
+              [0, 1, 2].every((KK => XK[KK] >= iK.min[KK] - JK && XK[KK] <= iK.max[KK] + JK)) && (pK.push(XK[0] - iK.min[0] + .5, XK[1] - iK.min[1] + .5, XK[2] - iK.min[2] + .5), aK.push(AK[3 * wK] / 255, AK[3 * wK + 1] / 255, AK[3 * wK + 2] / 255, 1))
             }
           }
-          Mh(hh.schematicBlocks, Float32Array.from(xh), Float32Array.from(Vh), Vh.length / 4), hh.needsRender = !0
-        }(hh, ch, qh)
-      }), [ch, qh]), (0, xh.useEffect)((() => {
-        const hh = nb.current;
-        null !== hh && null !== hh.chunkGrid && (hh.chunkGrid.isVisible = Yb, hh.needsRender = !0)
-      }), [Yb, qh]), (0, xh.useEffect)((() => {
-        const hh = nb.current;
-        null !== hh && function(hh, bh, Bh) {
+          lK(KK.schematicBlocks, Float32Array.from(pK), Float32Array.from(aK), aK.length / 4), KK.needsRender = !0
+        }(KK, ZK, oK)
+      }), [ZK, oK]), (0, pK.useEffect)((() => {
+        const KK = Ww.current;
+        null !== KK && null !== KK.chunkGrid && (KK.chunkGrid.isVisible = Hw, KK.needsRender = !0)
+      }), [Hw, oK]), (0, pK.useEffect)((() => {
+        const KK = Ww.current;
+        null !== KK && function(KK, wK, iK) {
           const {
-            camera: xh
-          } = hh;
-          xh.position.set(bh.position[0], bh.position[1], bh.position[2]), xh.rotation.set(bh.pitch, bh.heading, 0);
-          const Vh = (Nh + 1) * Hh.l.KW * Math.sqrt(3);
-          xh.maxZ = Math.max(Vh, Math.hypot(...Ob(bh.position, vb(Vb({
+            camera: pK
+          } = KK;
+          pK.position.set(wK.position[0], wK.position[1], wK.position[2]), pK.rotation.set(wK.pitch, wK.heading, 0);
+          const aK = (OK + 1) * jK.k.TU * Math.sqrt(3);
+          pK.maxZ = Math.max(aK, Math.hypot(...Xw(wK.position, Vw(aw({
             min: [0, 0, 0],
-            max: Bh
-          }), -1))) + 2 * Math.hypot(...Bh)), Ah(hh), Eh(hh), hh.needsRender = !0
-        }(hh, qb, Sb)
-      }), [qb, Sb]), (0, xh.useEffect)((() => {
-        const hh = nb.current;
-        null !== hh && (hh.targetOutline.isVisible = null !== cb, null !== cb && hh.targetOutline.position.set(cb.x - db[0] + .5, cb.y - db[1] + .5, cb.z - db[2] + .5), hh.needsRender = !0)
-      }), [cb, db]);
-      return (0, Yh.jsxs)("div", {
+            max: iK
+          }), -1))) + 2 * Math.hypot(...iK)), kK(KK), nK(KK), KK.needsRender = !0
+        }(KK, Fw, Mw)
+      }), [Fw, Mw]), (0, pK.useEffect)((() => {
+        const KK = Ww.current;
+        null !== KK && (KK.targetOutline.isVisible = null !== xw, null !== xw && KK.targetOutline.position.set(xw.x - Cw[0] + .5, xw.y - Cw[1] + .5, xw.z - Cw[2] + .5), KK.needsRender = !0)
+      }), [xw, Cw]);
+      return (0, LK.jsxs)("div", {
         className: "StudioHeatmapMap StudioHeatmap3D",
-        ref: Zb,
-        children: [(0, Yh.jsx)("canvas", {
+        ref: rw,
+        children: [(0, LK.jsx)("canvas", {
           className: "StudioHeatmapMapCanvas",
           "data-click-sound": "off",
-          ref: Rb,
+          ref: Qw,
           style: {
-            width: `${ob.width}px`,
-            height: `${ob.height}px`
+            width: `${Uw.width}px`,
+            height: `${Uw.height}px`
           },
           tabIndex: 0,
-          "aria-label": rh("3D heatmap"),
+          "aria-label": GK("3D heatmap"),
           onClick: () => {
-            const hh = Rb.current;
-            if (null === hh) return;
-            if (hh.focus({
+            const KK = Qw.current;
+            if (null === KK) return;
+            if (KK.focus({
                 preventScroll: !0
-              }), Hb || !fb) return;
-            const bh = hh.requestPointerLock();
-            bh instanceof Promise ? bh.catch((hh => {
-              hh instanceof DOMException && ("WrongDocumentError" === hh.name || "NotSupportedError" === hh.name) && Xb(!1)
-            })) : Kb.current = !0
+              }), jw || !Rw) return;
+            const wK = KK.requestPointerLock();
+            wK instanceof Promise ? wK.catch((KK => {
+              KK instanceof DOMException && ("WrongDocumentError" === KK.name || "NotSupportedError" === KK.name) && Pw(!1)
+            })) : uw.current = !0
           },
-          ...Db,
-          onKeyDown: hh => {
-            if (lb && ph.has(hh.code)) return hh.preventDefault(), void(() => {
-              const hh = Rb.current;
-              null !== hh && document.pointerLockElement === hh ? (0, Ch.d)() : null === hh || void 0 === hh || hh.blur()
+          ...yw,
+          onKeyDown: KK => {
+            if (gw && NK.has(KK.code)) return KK.preventDefault(), void(() => {
+              const KK = Qw.current;
+              null !== KK && document.pointerLockElement === KK ? (0, gK.c)() : null === KK || void 0 === KK || KK.blur()
             })();
-            const bh = dh[hh.code];
-            return lb && void 0 !== bh ? (hh.preventDefault(), void jh(bh)) : lb && (0, lh.b)("replayPlayPause", hh.code) && !(0, lh.b)("Zoom", hh.code) ? (hh.preventDefault(), void(hh.repeat || Gh())) : lb && hh.code === Ih ? (hh.preventDefault(), void eh()) : lb && hh.code === Fh ? (hh.preventDefault(), void pb(null)) : lb && hh.code === gh ? (hh.preventDefault(), void Qb((hh => !hh))) : void Db.onKeyDown(hh)
+            const wK = bK[KK.code];
+            return gw && void 0 !== wK ? (KK.preventDefault(), void yK(wK)) : gw && (0, qK.e)("replayPlayPause", KK.code) && !(0, qK.e)("Zoom", KK.code) ? (KK.preventDefault(), void(KK.repeat || SK())) : gw && KK.code === CK ? (KK.preventDefault(), void zK()) : gw && KK.code === fK ? (KK.preventDefault(), void bw(null)) : gw && KK.code === dK ? (KK.preventDefault(), void hw((KK => !KK))) : void yw.onKeyDown(KK)
           },
           onFocus: () => {
-            wb(!0)
+            qw(!0)
           },
           onBlur: () => {
-            wb(!1), Db.onBlur()
+            qw(!1), yw.onBlur()
           }
-        }), Wb && (0, Yh.jsx)("div", {
+        }), vw && (0, LK.jsx)("div", {
           className: "StudioHeatmap3DUnavailable SmallTextLight",
-          children: rh("3D view isn't available in this browser.")
-        }), lb && (0, Yh.jsx)("div", {
+          children: GK("3D view isn't available in this browser.")
+        }), gw && (0, LK.jsx)("div", {
           className: "StudioHeatmap3DCrosshair"
-        }), (0, Yh.jsx)("div", {
+        }), (0, LK.jsx)("div", {
           className: "StudioHeatmap3DCoordinates SmallTextLight",
-          children: qb.position.map(((hh, bh) => (hh + db[bh]).toFixed(2))).join(" ")
-        }), Yb && (0, Yh.jsx)(Uh, {
-          heading: qb.heading,
-          pitch: qb.pitch,
-          onViewFrom: hh => {
-            const bh = vb(hh, -1),
-              Bh = 0 === bh[1] ? {
-                heading: Math.atan2(bh[0], bh[2]),
+          children: Fw.position.map(((KK, wK) => (KK + Cw[wK]).toFixed(2))).join(" ")
+        }), Hw && (0, LK.jsx)(EK, {
+          heading: Fw.heading,
+          pitch: Fw.pitch,
+          onViewFrom: KK => {
+            const wK = Vw(KK, -1),
+              iK = 0 === wK[1] ? {
+                heading: Math.atan2(wK[0], wK[2]),
                 pitch: 0
               } : {
-                heading: qb.heading,
-                pitch: bh[1] < 0 ? sh : -sh
+                heading: Fw.heading,
+                pitch: wK[1] < 0 ? eK : -eK
               };
-            pb(Bb(Fb, gb, Nb, Bh))
+            bw(iw(ew, fw, dw, iK))
           },
-          onTurn: (hh, bh) => {
-            pb((Bh => function(hh, bh, Bh, xh) {
-              return xb(hh, bh, {
-                heading: hh.heading + Bh * yh,
-                pitch: Math.max(-sh, Math.min(sh, hh.pitch + xh * yh))
+          onTurn: (KK, wK) => {
+            bw((iK => function(KK, wK, iK, pK) {
+              return pw(KK, wK, {
+                heading: KK.heading + iK * mK,
+                pitch: Math.max(-eK, Math.min(eK, KK.pitch + pK * mK))
               })
-            }(null !== Bh && void 0 !== Bh ? Bh : zb.current.fittedView, Vb(Fb), hh, bh)))
+            }(null !== iK && void 0 !== iK ? iK : Zw.current.fittedView, aw(ew), KK, wK)))
           },
           onFlip: () => {
-            pb((hh => function(hh, bh) {
-              return xb(hh, bh, {
-                heading: hh.heading + Math.PI,
-                pitch: -hh.pitch
+            bw((KK => function(KK, wK) {
+              return pw(KK, wK, {
+                heading: KK.heading + Math.PI,
+                pitch: -KK.pitch
               })
-            }(null !== hh && void 0 !== hh ? hh : zb.current.fittedView, Vb(Fb))))
+            }(null !== KK && void 0 !== KK ? KK : Zw.current.fittedView, aw(ew))))
           }
-        }), null !== cb && (0, Yh.jsx)("div", {
+        }), null !== xw && (0, LK.jsx)("div", {
           className: "StudioHeatmapMapReadout SmallTextLight",
-          children: null === Ph ? rh("studio:heatmapBlockReadout", {
-            x: cb.x,
-            y: cb.y,
-            z: cb.z,
-            count: (0, Th.B)(cb.value)
-          }) : Ph(cb.x, cb.y, cb.z, cb.value)
-        }), (0, Yh.jsxs)("div", {
+          children: null === TK ? GK("studio:heatmapBlockReadout", {
+            x: xw.x,
+            y: xw.y,
+            z: xw.z,
+            count: (0, sK.I)(xw.value)
+          }) : TK(xw.x, xw.y, xw.z, xw.value)
+        }), (0, LK.jsxs)("div", {
           className: "StudioHeatmapMapControls",
-          children: [Dh, (0, Yh.jsx)(Kh._, {
-            active: null === Lb,
+          children: [xK, (0, LK.jsx)(PK._, {
+            active: null === Nw,
             onClick: () => {
-              pb(null)
+              bw(null)
             },
-            children: (0, Yh.jsx)(mh.b, {
+            children: (0, LK.jsx)(uK.b, {
               name: "eye"
             })
           })]
@@ -448,330 +448,330 @@ export const modules = {
       })
     }
 
-    function Uh(hh) {
+    function EK(KK) {
       let {
-        heading: bh,
-        pitch: Bh,
-        onViewFrom: Vh,
-        onTurn: kh,
-        onFlip: Oh
-      } = hh;
+        heading: wK,
+        pitch: iK,
+        onViewFrom: aK,
+        onTurn: AK,
+        onFlip: XK
+      } = KK;
       const {
-        t: vh
-      } = (0, th.D)(), Zh = (0, xh.useRef)(null), Rh = hb({
-        heading: bh,
-        pitch: Bh
-      }), nh = bb(bh), oh = Rb(Rh, nh), Wh = jh + eh + 2, Th = Dh.flatMap((hh => [1, -1].map((bh => {
-        const Bh = vb(hh.direction, bh);
+        t: VK
+      } = (0, tK.C)(), rK = (0, pK.useRef)(null), QK = Kw({
+        heading: wK,
+        pitch: iK
+      }), WK = ww(wK), UK = Qw(QK, WK), vK = yK + zK + 2, sK = xK.flatMap((KK => [1, -1].map((wK => {
+        const iK = Vw(KK.direction, wK);
         return {
-          ...hh,
-          sign: bh,
-          direction: Bh,
-          endX: Wh + Zb(Bh, nh) * jh,
-          endY: Wh - Zb(Bh, oh) * jh,
-          depth: Zb(Bh, Rh)
+          ...KK,
+          sign: wK,
+          direction: iK,
+          endX: vK + rw(iK, WK) * yK,
+          endY: vK - rw(iK, UK) * yK,
+          depth: rw(iK, QK)
         }
-      })))).sort(((hh, bh) => bh.depth - hh.depth));
-      return (0, Yh.jsxs)("svg", {
+      })))).sort(((KK, wK) => wK.depth - KK.depth));
+      return (0, LK.jsxs)("svg", {
         className: "StudioHeatmap3DGizmo",
-        width: 2 * Wh,
-        height: 2 * Wh,
+        width: 2 * vK,
+        height: 2 * vK,
         "aria-hidden": !0,
-        onPointerDown: hh => {
-          var bh, Bh;
-          hh.currentTarget.setPointerCapture(hh.pointerId);
-          const xh = hh.target,
-            Vh = xh.getAttribute("data-end");
-          Zh.current = {
-            pointerId: hh.pointerId,
-            x: hh.clientX,
-            y: hh.clientY,
+        onPointerDown: KK => {
+          var wK, iK;
+          KK.currentTarget.setPointerCapture(KK.pointerId);
+          const pK = KK.target,
+            aK = pK.getAttribute("data-end");
+          rK.current = {
+            pointerId: KK.pointerId,
+            x: KK.clientX,
+            y: KK.clientY,
             travel: 0,
-            side: null === Vh ? null : null !== (bh = null === (Bh = Th[Number(Vh)]) || void 0 === Bh ? void 0 : Bh.direction) && void 0 !== bh ? bh : null,
-            isOnMiddle: xh.hasAttribute("data-middle")
+            side: null === aK ? null : null !== (wK = null === (iK = sK[Number(aK)]) || void 0 === iK ? void 0 : iK.direction) && void 0 !== wK ? wK : null,
+            isOnMiddle: pK.hasAttribute("data-middle")
           }
         },
-        onPointerMove: hh => {
-          const bh = Zh.current;
-          if (null === bh || bh.pointerId !== hh.pointerId) return;
-          const Bh = hh.clientX - bh.x,
-            xh = hh.clientY - bh.y;
-          bh.x = hh.clientX, bh.y = hh.clientY, bh.travel += Math.abs(Bh) + Math.abs(xh), bh.travel >= Ph && kh(Bh, xh)
+        onPointerMove: KK => {
+          const wK = rK.current;
+          if (null === wK || wK.pointerId !== KK.pointerId) return;
+          const iK = KK.clientX - wK.x,
+            pK = KK.clientY - wK.y;
+          wK.x = KK.clientX, wK.y = KK.clientY, wK.travel += Math.abs(iK) + Math.abs(pK), wK.travel >= TK && AK(iK, pK)
         },
-        onPointerUp: hh => {
-          const bh = Zh.current;
-          Zh.current = null, null === bh || bh.pointerId !== hh.pointerId || bh.travel >= Ph || (null !== bh.side ? Vh(bh.side) : bh.isOnMiddle && Oh())
+        onPointerUp: KK => {
+          const wK = rK.current;
+          rK.current = null, null === wK || wK.pointerId !== KK.pointerId || wK.travel >= TK || (null !== wK.side ? aK(wK.side) : wK.isOnMiddle && XK())
         },
         onPointerCancel: () => {
-          Zh.current = null
+          rK.current = null
         },
-        children: [Th.map(((hh, bh) => {
-          const Bh = hh.sign > 0;
-          return (0, Yh.jsxs)("g", {
-            children: [(0, Yh.jsx)("line", {
-              x1: Wh,
-              y1: Wh,
-              x2: hh.endX,
-              y2: hh.endY,
-              stroke: hh.colour,
-              strokeOpacity: Bh ? 1 : .5,
+        children: [sK.map(((KK, wK) => {
+          const iK = KK.sign > 0;
+          return (0, LK.jsxs)("g", {
+            children: [(0, LK.jsx)("line", {
+              x1: vK,
+              y1: vK,
+              x2: KK.endX,
+              y2: KK.endY,
+              stroke: KK.colour,
+              strokeOpacity: iK ? 1 : .5,
               strokeWidth: 2,
               strokeLinecap: "round"
-            }), (0, Yh.jsx)("circle", {
+            }), (0, LK.jsx)("circle", {
               className: "StudioHeatmap3DGizmoEnd",
-              "data-end": bh,
-              cx: hh.endX,
-              cy: hh.endY,
-              r: Bh ? eh : eh - 1,
-              fill: hh.colour,
-              fillOpacity: Bh ? 1 : .3,
-              stroke: hh.colour,
-              strokeWidth: Bh ? 0 : 1.5,
-              children: (0, Yh.jsx)("title", {
-                children: `${vh("View from")} ${Bh?"+":"\u2212"}${hh.name}`
+              "data-end": wK,
+              cx: KK.endX,
+              cy: KK.endY,
+              r: iK ? zK : zK - 1,
+              fill: KK.colour,
+              fillOpacity: iK ? 1 : .3,
+              stroke: KK.colour,
+              strokeWidth: iK ? 0 : 1.5,
+              children: (0, LK.jsx)("title", {
+                children: `${VK("View from")} ${iK?"+":"\u2212"}${KK.name}`
               })
-            }), Bh && (0, Yh.jsx)("text", {
+            }), iK && (0, LK.jsx)("text", {
               pointerEvents: "none",
-              x: hh.endX,
-              y: hh.endY,
+              x: KK.endX,
+              y: KK.endY,
               fill: "#151515",
               fontSize: 9,
               fontWeight: "bold",
               textAnchor: "middle",
               dominantBaseline: "central",
-              children: hh.name
+              children: KK.name
             })]
-          }, `${Bh?"+":"-"}${hh.name}`)
-        })), (0, Yh.jsx)("circle", {
+          }, `${iK?"+":"-"}${KK.name}`)
+        })), (0, LK.jsx)("circle", {
           className: "StudioHeatmap3DGizmoEnd",
           "data-middle": !0,
-          cx: Wh,
-          cy: Wh,
-          r: Gh,
+          cx: vK,
+          cy: vK,
+          r: SK,
           fill: "#d0d0d0",
           fillOpacity: .85,
-          children: (0, Yh.jsx)("title", {
-            children: vh("View from the opposite side")
+          children: (0, LK.jsx)("title", {
+            children: VK("View from the opposite side")
           })
         })]
       })
     }
 
-    function Ah(hh) {
-      var bh, Bh, xh;
+    function kK(KK) {
+      var wK, iK, pK;
       const {
-        chunkGridOrigin: Vh,
-        camera: kh
-      } = hh;
-      if (null === Vh) return;
-      const Oh = [kh.position.x, kh.position.y, kh.position.z],
-        vh = [0, 2].map((hh => Math.floor((Oh[hh] + Vh[hh]) / Hh.l.KW))),
-        Zh = hh.chunkGridCentre;
-      if (null !== Zh && Zh.every(((hh, bh) => hh === vh[bh]))) return;
-      const oh = null === (bh = null === (Bh = hh.chunkGrid) || void 0 === Bh ? void 0 : Bh.isVisible) || void 0 === bh || bh;
-      null === (xh = hh.chunkGrid) || void 0 === xh || xh.dispose();
-      const [Th, th] = [0, 2].map(((hh, bh) => {
-        const Bh = [];
-        for (let xh = vh[bh] - Nh; xh <= vh[bh] + Nh + 1; xh++) Bh.push(xh * Hh.l.KW - Vh[hh]);
-        return Bh
-      })), fh = -Vh[1], Xh = [];
-      for (const Rh of th) Xh.push([new nh.b(Th[0], fh, Rh), new nh.b(Th[Th.length - 1], fh, Rh)]);
-      for (const Rh of Th) Xh.push([new nh.b(Rh, fh, th[0]), new nh.b(Rh, fh, th[th.length - 1])]);
-      const Kh = (0, Wh.d)("Heatmap3DChunkGrid", {
-        lines: Xh
-      }, hh.KB);
-      Kh.color = new Rh.c(.45, .6, .78), Kh.iD = !1, Kh.isVisible = oh, hh.chunkGrid = Kh, hh.chunkGridCentre = vh, hh.needsRender = !0
+        chunkGridOrigin: aK,
+        camera: AK
+      } = KK;
+      if (null === aK) return;
+      const XK = [AK.position.x, AK.position.y, AK.position.z],
+        VK = [0, 2].map((KK => Math.floor((XK[KK] + aK[KK]) / jK.k.TU))),
+        rK = KK.chunkGridCentre;
+      if (null !== rK && rK.every(((KK, wK) => KK === VK[wK]))) return;
+      const UK = null === (wK = null === (iK = KK.chunkGrid) || void 0 === iK ? void 0 : iK.isVisible) || void 0 === wK || wK;
+      null === (pK = KK.chunkGrid) || void 0 === pK || pK.dispose();
+      const [sK, tK] = [0, 2].map(((KK, wK) => {
+        const iK = [];
+        for (let pK = VK[wK] - OK; pK <= VK[wK] + OK + 1; pK++) iK.push(pK * jK.k.TU - aK[KK]);
+        return iK
+      })), RK = -aK[1], cK = [];
+      for (const QK of tK) cK.push([new WK.c(sK[0], RK, QK), new WK.c(sK[sK.length - 1], RK, QK)]);
+      for (const QK of sK) cK.push([new WK.c(QK, RK, tK[0]), new WK.c(QK, RK, tK[tK.length - 1])]);
+      const PK = (0, vK.d)("Heatmap3DChunkGrid", {
+        lines: cK
+      }, KK.ip);
+      PK.color = new QK.e(.45, .6, .78), PK.HZ = !1, PK.isVisible = UK, KK.chunkGrid = PK, KK.chunkGridCentre = VK, KK.needsRender = !0
     }
 
-    function Mh(hh, bh, Bh, xh) {
-      hh.dD("matrix", function(hh, bh) {
-        const Bh = new Float32Array(16 * bh);
-        for (let xh = 0; xh < bh; xh++) {
-          const bh = 16 * xh;
-          Bh[bh] = 1, Bh[bh + 5] = 1, Bh[bh + 10] = 1, Bh[bh + 12] = hh[3 * xh], Bh[bh + 13] = hh[3 * xh + 1], Bh[bh + 14] = hh[3 * xh + 2], Bh[bh + 15] = 1
+    function lK(KK, wK, iK, pK) {
+      KK.vx("matrix", function(KK, wK) {
+        const iK = new Float32Array(16 * wK);
+        for (let pK = 0; pK < wK; pK++) {
+          const wK = 16 * pK;
+          iK[wK] = 1, iK[wK + 5] = 1, iK[wK + 10] = 1, iK[wK + 12] = KK[3 * pK], iK[wK + 13] = KK[3 * pK + 1], iK[wK + 14] = KK[3 * pK + 2], iK[wK + 15] = 1
         }
-        return Bh
-      }(bh, xh), 16, !0), hh.dD("color", Bh, 4, !0), hh.isVisible = xh > 0
+        return iK
+      }(wK, pK), 16, !0), KK.vx("color", iK, 4, !0), KK.isVisible = pK > 0
     }
 
-    function Eh(hh) {
+    function nK(KK) {
       const {
-        camera: bh,
-        translucent: Bh
-      } = hh, xh = [bh.position.x, bh.position.y, bh.position.z], Vh = hh.translucentSortedFrom;
-      if (null !== Vh && Math.hypot(xh[0] - Vh[0], xh[1] - Vh[1], xh[2] - Vh[2]) < ah) return;
-      hh.translucentSortedFrom = xh;
-      const kh = new Float64Array(Bh.count),
-        Oh = new Uint32Array(Bh.count);
-      for (let Rh = 0; Rh < Bh.count; Rh++) {
-        const hh = Bh.hN[3 * Rh] - xh[0],
-          bh = Bh.hN[3 * Rh + 1] - xh[1],
-          Vh = Bh.hN[3 * Rh + 2] - xh[2];
-        kh[Rh] = hh * hh + bh * bh + Vh * Vh, Oh[Rh] = Rh
+        camera: wK,
+        translucent: iK
+      } = KK, pK = [wK.position.x, wK.position.y, wK.position.z], aK = KK.translucentSortedFrom;
+      if (null !== aK && Math.hypot(pK[0] - aK[0], pK[1] - aK[1], pK[2] - aK[2]) < MK) return;
+      KK.translucentSortedFrom = pK;
+      const AK = new Float64Array(iK.count),
+        XK = new Uint32Array(iK.count);
+      for (let QK = 0; QK < iK.count; QK++) {
+        const KK = iK.PD[3 * QK] - pK[0],
+          wK = iK.PD[3 * QK + 1] - pK[1],
+          aK = iK.PD[3 * QK + 2] - pK[2];
+        AK[QK] = KK * KK + wK * wK + aK * aK, XK[QK] = QK
       }
-      Oh.sort(((hh, bh) => kh[bh] - kh[hh]));
-      const vh = new Float32Array(3 * Bh.count),
-        Zh = new Float32Array(4 * Bh.count);
-      Oh.forEach(((hh, bh) => {
-        vh.set(Bh.hN.subarray(3 * hh, 3 * hh + 3), 3 * bh), Zh.set(Bh.colours.subarray(4 * hh, 4 * hh + 4), 4 * bh)
-      })), Mh(hh.translucentCells, vh, Zh, Bh.count), hh.needsRender = !0
+      XK.sort(((KK, wK) => AK[wK] - AK[KK]));
+      const VK = new Float32Array(3 * iK.count),
+        rK = new Float32Array(4 * iK.count);
+      XK.forEach(((KK, wK) => {
+        VK.set(iK.PD.subarray(3 * KK, 3 * KK + 3), 3 * wK), rK.set(iK.colours.subarray(4 * KK, 4 * KK + 4), 4 * wK)
+      })), lK(KK.translucentCells, VK, rK, iK.count), KK.needsRender = !0
     }
 
-    function uh(hh, bh) {
-      const Bh = (Bh, xh, Vh) => new nh.b(0 === Bh ? hh[0] : bh[0], 0 === xh ? hh[1] : bh[1], 0 === Vh ? hh[2] : bh[2]),
-        xh = [];
-      for (const Vh of [0, 1])
-        for (const hh of [0, 1]) xh.push([Bh(0, Vh, hh), Bh(1, Vh, hh)], [Bh(Vh, 0, hh), Bh(Vh, 1, hh)], [Bh(Vh, hh, 0), Bh(Vh, hh, 1)]);
-      return xh
+    function BK(KK, wK) {
+      const iK = (iK, pK, aK) => new WK.c(0 === iK ? KK[0] : wK[0], 0 === pK ? KK[1] : wK[1], 0 === aK ? KK[2] : wK[2]),
+        pK = [];
+      for (const aK of [0, 1])
+        for (const KK of [0, 1]) pK.push([iK(0, aK, KK), iK(1, aK, KK)], [iK(aK, 0, KK), iK(aK, 1, KK)], [iK(aK, KK, 0), iK(aK, KK, 1)]);
+      return pK
     }
 
-    function hb(hh) {
-      return [Math.sin(hh.heading) * Math.cos(hh.pitch), -Math.sin(hh.pitch), Math.cos(hh.heading) * Math.cos(hh.pitch)]
+    function Kw(KK) {
+      return [Math.sin(KK.heading) * Math.cos(KK.pitch), -Math.sin(KK.pitch), Math.cos(KK.heading) * Math.cos(KK.pitch)]
     }
 
-    function bb(hh) {
-      return [Math.cos(hh), 0, -Math.sin(hh)]
+    function ww(KK) {
+      return [Math.cos(KK), 0, -Math.sin(KK)]
     }
 
-    function Bb(hh, bh, Bh) {
-      let xh = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {
-        heading: qh,
-        pitch: zh
+    function iw(KK, wK, iK) {
+      let pK = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {
+        heading: oK,
+        pitch: FK
       };
-      const Vh = [hh.max[0] - hh.min[0], hh.max[1] - hh.min[1], hh.max[2] - hh.min[2]],
-        kh = hb(xh),
-        Oh = bb(xh.heading),
-        vh = Rb(kh, Oh),
-        Zh = Math.tan(Bh / 2),
-        Rh = Zh * bh;
-      let nh = 1;
-      for (const oh of [-Vh[0] / 2, Vh[0] / 2])
-        for (const hh of [-Vh[1] / 2, Vh[1] / 2])
-          for (const bh of [-Vh[2] / 2, Vh[2] / 2]) {
-            const Bh = [oh, hh, bh],
-              xh = Zb(Bh, kh);
-            nh = Math.max(nh, Math.abs(Zb(Bh, Oh)) / Rh - xh, Math.abs(Zb(Bh, vh)) / Zh - xh)
+      const aK = [KK.max[0] - KK.min[0], KK.max[1] - KK.min[1], KK.max[2] - KK.min[2]],
+        AK = Kw(pK),
+        XK = ww(pK.heading),
+        VK = Qw(AK, XK),
+        rK = Math.tan(iK / 2),
+        QK = rK * wK;
+      let WK = 1;
+      for (const UK of [-aK[0] / 2, aK[0] / 2])
+        for (const KK of [-aK[1] / 2, aK[1] / 2])
+          for (const wK of [-aK[2] / 2, aK[2] / 2]) {
+            const iK = [UK, KK, wK],
+              pK = rw(iK, AK);
+            WK = Math.max(WK, Math.abs(rw(iK, XK)) / QK - pK, Math.abs(rw(iK, VK)) / rK - pK)
           }
       return {
-        position: Ob([hh.min[0] + Vh[0] / 2, hh.min[1] + Vh[1] / 2, hh.min[2] + Vh[2] / 2], vb(kh, -nh * ch)),
-        heading: xh.heading,
-        pitch: xh.pitch
+        position: Xw([KK.min[0] + aK[0] / 2, KK.min[1] + aK[1] / 2, KK.min[2] + aK[2] / 2], Vw(AK, -WK * ZK)),
+        heading: pK.heading,
+        pitch: pK.pitch
       }
     }
 
-    function xb(hh, bh, Bh) {
-      const xh = kb(hh),
-        Vh = kb(Bh),
-        kh = Ob(hh.position, vb(bh, -1)),
-        Oh = [0, 1, 2].reduce(((hh, bh) => Ob(hh, vb(Vh[bh], Zb(kh, xh[bh])))), [0, 0, 0]);
+    function pw(KK, wK, iK) {
+      const pK = Aw(KK),
+        aK = Aw(iK),
+        AK = Xw(KK.position, Vw(wK, -1)),
+        XK = [0, 1, 2].reduce(((KK, wK) => Xw(KK, Vw(aK[wK], rw(AK, pK[wK])))), [0, 0, 0]);
       return {
-        position: Ob(bh, Oh),
-        heading: Bh.heading,
-        pitch: Bh.pitch
+        position: Xw(wK, XK),
+        heading: iK.heading,
+        pitch: iK.pitch
       }
     }
 
-    function Vb(hh) {
-      return vb(Ob(hh.min, hh.max), .5)
+    function aw(KK) {
+      return Vw(Xw(KK.min, KK.max), .5)
     }
 
-    function kb(hh) {
-      const bh = hb(hh),
-        Bh = bb(hh.heading);
-      return [bh, Bh, Rb(bh, Bh)]
+    function Aw(KK) {
+      const wK = Kw(KK),
+        iK = ww(KK.heading);
+      return [wK, iK, Qw(wK, iK)]
     }
 
-    function Ob(hh, bh) {
-      return [hh[0] + bh[0], hh[1] + bh[1], hh[2] + bh[2]]
+    function Xw(KK, wK) {
+      return [KK[0] + wK[0], KK[1] + wK[1], KK[2] + wK[2]]
     }
 
-    function vb(hh, bh) {
-      return [hh[0] * bh, hh[1] * bh, hh[2] * bh]
+    function Vw(KK, wK) {
+      return [KK[0] * wK, KK[1] * wK, KK[2] * wK]
     }
 
-    function Zb(hh, bh) {
-      return hh[0] * bh[0] + hh[1] * bh[1] + hh[2] * bh[2]
+    function rw(KK, wK) {
+      return KK[0] * wK[0] + KK[1] * wK[1] + KK[2] * wK[2]
     }
 
-    function Rb(hh, bh) {
-      return [hh[1] * bh[2] - hh[2] * bh[1], hh[2] * bh[0] - hh[0] * bh[2], hh[0] * bh[1] - hh[1] * bh[0]]
-    }
-  },
-  42866: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => xh,
-      e: () => Vh,
-      f: () => Wh,
-      i: () => oh,
-      j: () => vh,
-      n: () => Hh,
-      o: () => th,
-      r: () => Rh,
-      u: () => Zh,
-      v: () => nh
-    });
-    const xh = Math.PI / 2 - .001,
-      Vh = .0066 * Math.PI / 180,
-      kh = 2 * Math.PI,
-      Oh = 1e-9;
-
-    function vh(hh, bh) {
-      bh.heading = hh.heading, bh.pitch = hh.pitch
-    }
-
-    function Zh(hh, bh) {
-      const Bh = bh - hh;
-      return Bh - kh * Math.floor((Bh + Math.PI) / kh)
-    }
-
-    function Rh(hh) {
-      if (!Number.isFinite(hh)) return hh;
-      const bh = hh - kh * Math.floor(hh / kh);
-      return bh < kh ? bh : 0
-    }
-
-    function nh(hh, bh) {
-      return hh + Zh(hh, bh)
-    }
-
-    function oh(hh) {
-      return Math.max(-xh, Math.min(xh, hh))
-    }
-
-    function Wh(hh, bh, Bh) {
-      const xh = Math.cos(bh);
-      return Bh[0] = xh * Math.sin(hh), Bh[1] = -Math.sin(bh), Bh[2] = xh * Math.cos(hh), Bh
-    }
-
-    function Th(hh, bh, Bh, xh) {
-      const Vh = Math.sqrt(hh * hh + Bh * Bh);
-      return Vh < Oh && Math.abs(bh) < Oh || (Vh >= Oh && (xh.heading = Math.atan2(hh, Bh)), xh.pitch = oh(Math.atan2(-bh, Vh) + 0)), xh
-    }
-
-    function Hh(hh, bh) {
-      return Th(hh[0], hh[1], hh[2], bh)
-    }
-
-    function th(hh, bh, Bh) {
-      return Th(bh[0] - hh[0], bh[1] - hh[1], bh[2] - hh[2], Bh)
+    function Qw(KK, wK) {
+      return [KK[1] * wK[2] - KK[2] * wK[1], KK[2] * wK[0] - KK[0] * wK[2], KK[0] * wK[1] - KK[1] * wK[0]]
     }
   },
-  44282: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => Oh
+  42848: (KK, wK, iK) => {
+    iK.d(wK, {
+      B: () => rK,
+      C: () => WK,
+      b: () => pK,
+      f: () => aK,
+      i: () => vK,
+      m: () => UK,
+      n: () => VK,
+      r: () => jK,
+      v: () => tK,
+      z: () => QK
     });
-    var xh = Bh(4835),
-      Vh = Bh(4843);
+    const pK = Math.PI / 2 - .001,
+      aK = .0066 * Math.PI / 180,
+      AK = 2 * Math.PI,
+      XK = 1e-9;
 
-    function kh() {
+    function VK(KK, wK) {
+      wK.heading = KK.heading, wK.pitch = KK.pitch
+    }
+
+    function rK(KK, wK) {
+      const iK = wK - KK;
+      return iK - AK * Math.floor((iK + Math.PI) / AK)
+    }
+
+    function QK(KK) {
+      if (!Number.isFinite(KK)) return KK;
+      const wK = KK - AK * Math.floor(KK / AK);
+      return wK < AK ? wK : 0
+    }
+
+    function WK(KK, wK) {
+      return KK + rK(KK, wK)
+    }
+
+    function UK(KK) {
+      return Math.max(-pK, Math.min(pK, KK))
+    }
+
+    function vK(KK, wK, iK) {
+      const pK = Math.cos(wK);
+      return iK[0] = pK * Math.sin(KK), iK[1] = -Math.sin(wK), iK[2] = pK * Math.cos(KK), iK
+    }
+
+    function sK(KK, wK, iK, pK) {
+      const aK = Math.sqrt(KK * KK + iK * iK);
+      return aK < XK && Math.abs(wK) < XK || (aK >= XK && (pK.heading = Math.atan2(KK, iK)), pK.pitch = UK(Math.atan2(-wK, aK) + 0)), pK
+    }
+
+    function jK(KK, wK) {
+      return sK(KK[0], KK[1], KK[2], wK)
+    }
+
+    function tK(KK, wK, iK) {
+      return sK(wK[0] - KK[0], wK[1] - KK[1], wK[2] - KK[2], iK)
+    }
+  },
+  44305: (KK, wK, iK) => {
+    iK.d(wK, {
+      c: () => XK
+    });
+    var pK = iK(4964),
+      aK = iK(4969);
+
+    function AK() {
       document.pointerLockElement && document.exitPointerLock()
     }
 
-    function Oh() {
-      let hh = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : kh;
-      (0, Vh.w)(xh.j.PointerLock, xh.n.Releasing, 0, 0, 0), hh()
+    function XK() {
+      let KK = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : AK;
+      (0, aK.u)(pK.i.PointerLock, pK.m.Releasing, 0, 0, 0), KK()
     }
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const KK in modules) Object.freeze(modules[KK]);

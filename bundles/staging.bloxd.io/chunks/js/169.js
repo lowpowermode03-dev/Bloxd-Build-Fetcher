@@ -1,673 +1,673 @@
 export const id = 169;
 export const ids = [169];
 export const modules = {
-    10110: (hh, bh, Bh) => {
-      Bh.d(bh, {
-        A: () => th,
-        C: () => Jh,
-        e: () => gh,
-        h: () => Rh,
-        k: () => Wh,
-        n: () => Lh,
-        r: () => ch,
-        t: () => Xh,
-        u: () => oh,
-        x: () => Zh
+    10367: (KK, wK, iK) => {
+      iK.d(wK, {
+        d: () => dK,
+        f: () => QK,
+        i: () => vK,
+        m: () => hK,
+        n: () => ZK,
+        o: () => cK,
+        r: () => UK,
+        t: () => rK,
+        v: () => tK,
+        x: () => DK
       });
-      var xh = Bh(10073),
-        Vh = Bh(10112);
-      const kh = {
+      var pK = iK(10318),
+        aK = iK(10370);
+      const AK = {
           sendMessage: 1,
           broadcastMessage: 0,
           sendFlyingMiddleMessage: 1,
           sendTopRightHelper: 2
         },
-        Oh = new Set(["giveItem", "applyEffect"]);
+        XK = new Set(["giveItem", "applyEffect"]);
 
-      function vh(hh) {
-        return hh.toLowerCase().replace(/\s+/g, " ").replace(/[\s.!]+$/, "").trim()
+      function VK(KK) {
+        return KK.toLowerCase().replace(/\s+/g, " ").replace(/[\s.!]+$/, "").trim()
       }
 
-      function Zh(hh, bh) {
-        const Bh = [];
-        let xh = 0,
-          Vh = null,
-          kh = bh;
-        for (let Oh = bh; Oh < hh.length; Oh++) {
-          const bh = hh[Oh];
-          if (null !== Vh) "\\" === bh ? Oh++ : bh === Vh && (Vh = null);
-          else if ('"' === bh || "'" === bh || "`" === bh) Vh = bh;
-          else if ("([{".includes(bh)) xh++;
-          else if (")]}".includes(bh)) {
-            if (0 === xh) return Bh.push(hh.slice(kh, Oh).trim()), Bh;
-            xh--
-          } else "," === bh && 0 === xh && (Bh.push(hh.slice(kh, Oh).trim()), kh = Oh + 1)
+      function rK(KK, wK) {
+        const iK = [];
+        let pK = 0,
+          aK = null,
+          AK = wK;
+        for (let XK = wK; XK < KK.length; XK++) {
+          const wK = KK[XK];
+          if (null !== aK) "\\" === wK ? XK++ : wK === aK && (aK = null);
+          else if ('"' === wK || "'" === wK || "`" === wK) aK = wK;
+          else if ("([{".includes(wK)) pK++;
+          else if (")]}".includes(wK)) {
+            if (0 === pK) return iK.push(KK.slice(AK, XK).trim()), iK;
+            pK--
+          } else "," === wK && 0 === pK && (iK.push(KK.slice(AK, XK).trim()), AK = XK + 1)
         }
         return null
       }
 
-      function Rh(hh, bh) {
-        var Bh, xh, Vh, kh;
-        const Oh = null !== (Bh = null !== (xh = null === (Vh = /^\[\s*(.*?)\s*\]$/.exec(null !== hh && void 0 !== hh ? hh : "")) || void 0 === Vh ? void 0 : Vh[1]) && void 0 !== xh ? xh : hh) && void 0 !== Bh ? Bh : "",
-          vh = /^(["'`])((?:(?!\1)[^\\$]|\\.)*)\1$/.exec(Oh);
-        return null !== vh ? vh[2] : null !== (kh = bh.get(Oh)) && void 0 !== kh ? kh : null
+      function QK(KK, wK) {
+        var iK, pK, aK, AK;
+        const XK = null !== (iK = null !== (pK = null === (aK = /^\[\s*(.*?)\s*\]$/.exec(null !== KK && void 0 !== KK ? KK : "")) || void 0 === aK ? void 0 : aK[1]) && void 0 !== pK ? pK : KK) && void 0 !== iK ? iK : "",
+          VK = /^(["'`])((?:(?!\1)[^\\$]|\\.)*)\1$/.exec(XK);
+        return null !== VK ? VK[2] : null !== (AK = wK.get(XK)) && void 0 !== AK ? AK : null
       }
 
-      function nh(hh) {
-        const bh = /\bapi\.\w+\s*\(/.exec(hh);
-        return null === bh ? null : Zh(hh, bh.index + bh[0].length)
+      function WK(KK) {
+        const wK = /\bapi\.\w+\s*\(/.exec(KK);
+        return null === wK ? null : rK(KK, wK.index + wK[0].length)
       }
 
-      function oh(hh, bh, Bh, xh) {
-        var Vh, kh;
-        const Oh = null === (Vh = nh(bh)) || void 0 === Vh ? void 0 : Vh[0];
-        if (void 0 === hh || void 0 === Oh) return !1;
-        if (hh.replace(/\s+/g, "") === Oh.replace(/\s+/g, "")) return !0;
-        const vh = null === (kh = xh.callbacks.find((hh => {
+      function UK(KK, wK, iK, pK) {
+        var aK, AK;
+        const XK = null === (aK = WK(wK)) || void 0 === aK ? void 0 : aK[0];
+        if (void 0 === KK || void 0 === XK) return !1;
+        if (KK.replace(/\s+/g, "") === XK.replace(/\s+/g, "")) return !0;
+        const VK = null === (AK = pK.callbacks.find((KK => {
             let {
-              name: bh
-            } = hh;
-            return bh === Bh
-          }))) || void 0 === kh ? void 0 : kh.params,
-          Zh = (null !== vh && void 0 !== vh ? vh : []).filter((hh => null !== hh && /player|id$|^p$/i.test(hh)));
-        return void 0 !== vh && 1 === Zh.length
+              name: wK
+            } = KK;
+            return wK === iK
+          }))) || void 0 === AK ? void 0 : AK.params,
+          rK = (null !== VK && void 0 !== VK ? VK : []).filter((KK => null !== KK && /player|id$|^p$/i.test(KK)));
+        return void 0 !== VK && 1 === rK.length
       }
 
-      function Wh(hh, bh, Bh) {
-        let nh = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        if (null === hh || null === bh || null === Bh || void 0 === Bh || hh.length > xh.r || /\breplace\b/i.test(bh)) return null;
-        const Wh = new Set(Bh.callbacks.map((hh => {
+      function vK(KK, wK, iK) {
+        let WK = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        if (null === KK || null === wK || null === iK || void 0 === iK || KK.length > pK.t || /\breplace\b/i.test(wK)) return null;
+        const vK = new Set(iK.callbacks.map((KK => {
             let {
-              name: bh
-            } = hh;
-            return bh
+              name: wK
+            } = KK;
+            return wK
           }))),
-          Th = [...bh.matchAll(Vh.d)].map((hh => {
-            let [bh] = hh;
-            return bh
-          })).filter((hh => Wh.has(hh)));
-        if (1 !== new Set(Th).size) return null;
-        const Hh = Th[0],
-          th = Dh(Bh.constants);
-        for (const xh of hh.matchAll(/\bapi\.(\w+)\s*\(/g)) {
-          var fh;
-          const bh = xh[1],
-            Wh = Zh(hh, xh.index + xh[0].length);
-          if (null === Wh) continue;
-          const Th = Object.hasOwn(kh, bh) ? kh[bh] : void 0;
-          if (void 0 !== Th) {
-            var Xh;
-            const hh = Rh(Wh[Th], th),
-              xh = null === hh ? void 0 : (null !== (Xh = Bh.messages) && void 0 !== Xh ? Xh : []).find((Bh => {
-                var xh;
-                const kh = void 0 === Bh.line || null === (xh = /\bapi\.(\w+)/.exec(Bh.line)) || void 0 === xh ? void 0 : xh[1];
-                return (0, Vh.h)(Bh.where) === Hh && !Bh.text.includes("\u2026") && vh(Bh.text) === vh(hh) && (void 0 === kh || kh === bh)
+          sK = [...wK.matchAll(aK.g)].map((KK => {
+            let [wK] = KK;
+            return wK
+          })).filter((KK => vK.has(KK)));
+        if (1 !== new Set(sK).size) return null;
+        const jK = sK[0],
+          tK = xK(iK.constants);
+        for (const pK of KK.matchAll(/\bapi\.(\w+)\s*\(/g)) {
+          var RK;
+          const wK = pK[1],
+            vK = rK(KK, pK.index + pK[0].length);
+          if (null === vK) continue;
+          const sK = Object.hasOwn(AK, wK) ? AK[wK] : void 0;
+          if (void 0 !== sK) {
+            var cK;
+            const KK = QK(vK[sK], tK),
+              pK = null === KK ? void 0 : (null !== (cK = iK.messages) && void 0 !== cK ? cK : []).find((iK => {
+                var pK;
+                const AK = void 0 === iK.line || null === (pK = /\bapi\.(\w+)/.exec(iK.line)) || void 0 === pK ? void 0 : pK[1];
+                return (0, aK.i)(iK.where) === jK && !iK.text.includes("\u2026") && VK(iK.text) === VK(KK) && (void 0 === AK || AK === wK)
               }));
-            var Kh;
-            if (void 0 !== xh) return {
-              where: xh.where,
-              line: null !== (Kh = xh.line) && void 0 !== Kh ? Kh : null,
-              text: xh.text
+            var PK;
+            if (void 0 !== pK) return {
+              where: pK.where,
+              line: null !== (PK = pK.line) && void 0 !== PK ? PK : null,
+              text: pK.text
             };
             continue
           }
-          if (!Oh.has(bh)) continue;
-          const lh = Wh.flatMap((hh => {
-              const bh = Rh(hh, th);
-              return null === bh ? [] : [bh]
+          if (!XK.has(wK)) continue;
+          const qK = vK.flatMap((KK => {
+              const wK = QK(KK, tK);
+              return null === wK ? [] : [wK]
             })),
-            Ch = 0 === lh.length ? void 0 : (null !== (fh = Bh.calls) && void 0 !== fh ? fh : []).find((hh => hh.name === bh && (0, Vh.h)(hh.where) === Hh && hh.strings.join("\n") === lh.join("\n") && (void 0 === hh.line || oh(Wh[0], hh.line, Hh, Bh)) && (nh || void 0 === hh.line || wh(Wh, hh.line, th, !0))));
-          var mh;
-          if (void 0 !== Ch) return {
-            where: Ch.where,
-            line: null !== (mh = Ch.line) && void 0 !== mh ? mh : null,
-            text: Ch.strings.join(", ")
+            gK = 0 === qK.length ? void 0 : (null !== (RK = iK.calls) && void 0 !== RK ? RK : []).find((KK => KK.name === wK && (0, aK.i)(KK.where) === jK && KK.strings.join("\n") === qK.join("\n") && (void 0 === KK.line || UK(vK[0], KK.line, jK, iK)) && (WK || void 0 === KK.line || YK(vK, KK.line, tK, !0))));
+          var uK;
+          if (void 0 !== gK) return {
+            where: gK.where,
+            line: null !== (uK = gK.line) && void 0 !== uK ? uK : null,
+            text: gK.strings.join(", ")
           }
         }
         return null
       }
-      const Th = /^\s*api\.\w+\s*\(/,
-        Hh = /^(?:\}\s*)?(?:if|else|for|while|do)\b/;
+      const sK = /^\s*api\.\w+\s*\(/,
+        jK = /^(?:\}\s*)?(?:if|else|for|while|do)\b/;
 
-      function th(hh, bh, Bh) {
-        if (null === hh || hh.length > xh.r) return null;
-        const Vh = hh.split("\n"),
-          kh = [],
-          Oh = [];
-        let vh = "";
-        for (const xh of Vh) {
-          const hh = fh(xh) && !Kh(vh) ? Wh(xh, bh, Bh) : null;
-          null !== hh && mh(xh, hh, Bh) ? kh.push({
-            line: xh.trim(),
-            done: hh
-          }) : Oh.push(xh), "" === xh.trim() || /^\s*\/\//.test(xh) || (vh = xh)
+      function tK(KK, wK, iK) {
+        if (null === KK || KK.length > pK.t) return null;
+        const aK = KK.split("\n"),
+          AK = [],
+          XK = [];
+        let VK = "";
+        for (const pK of aK) {
+          const KK = RK(pK) && !PK(VK) ? vK(pK, wK, iK) : null;
+          null !== KK && uK(pK, KK, iK) ? AK.push({
+            line: pK.trim(),
+            done: KK
+          }) : XK.push(pK), "" === pK.trim() || /^\s*\/\//.test(pK) || (VK = pK)
         }
-        const Zh = Oh.join("\n").trim(),
-          Rh = Zh.replace(/\/\/.*$/gm, "").replace(/(^|[\n;{}])\s*(?:(?:async\s+)?function\s*[\w$]*\s*\([^()]*\)|[\w$.]+\s*=\s*(?:async\s+)?(?:function\s*[\w$]*\s*\([^()]*\)|\([^()]*\)\s*=>|[\w$]+\s*=>))/g, "$1").replace(/\b(?:if|while|for)\s*\((?:[^()]|\([^()]*\))*\)/g, "").replace(/\belse\b/g, ""),
-          nh = /[\w$\]]\s*\(|[^=!<>]=(?!=)|\+\+|--/.test(Rh);
-        return 0 !== kh.length && nh ? {
-          code: Zh,
-          leftOut: kh
+        const rK = XK.join("\n").trim(),
+          QK = rK.replace(/\/\/.*$/gm, "").replace(/(^|[\n;{}])\s*(?:(?:async\s+)?function\s*[\w$]*\s*\([^()]*\)|[\w$.]+\s*=\s*(?:async\s+)?(?:function\s*[\w$]*\s*\([^()]*\)|\([^()]*\)\s*=>|[\w$]+\s*=>))/g, "$1").replace(/\b(?:if|while|for)\s*\((?:[^()]|\([^()]*\))*\)/g, "").replace(/\belse\b/g, ""),
+          WK = /[\w$\]]\s*\(|[^=!<>]=(?!=)|\+\+|--/.test(QK);
+        return 0 !== AK.length && WK ? {
+          code: rK,
+          leftOut: AK
         } : null
       }
 
-      function fh(hh) {
-        const bh = Th.exec(hh);
-        if (null === bh) return !1;
-        const Bh = Xh(hh, bh[0].length);
-        return null !== Bh && /^\s*;?\s*(?:\/\/.*)?$/.test(hh.slice(Bh + 1))
+      function RK(KK) {
+        const wK = sK.exec(KK);
+        if (null === wK) return !1;
+        const iK = cK(KK, wK[0].length);
+        return null !== iK && /^\s*;?\s*(?:\/\/.*)?$/.test(KK.slice(iK + 1))
       }
 
-      function Xh(hh, bh) {
-        let Bh = 0,
-          xh = null;
-        for (let Vh = bh; Vh < hh.length; Vh++) {
-          const bh = hh[Vh];
-          if (null !== xh) "\\" === bh ? Vh++ : bh === xh && (xh = null);
-          else if ('"' === bh || "'" === bh || "`" === bh) xh = bh;
-          else if ("([{".includes(bh)) Bh++;
-          else if (")]}".includes(bh)) {
-            if (0 === Bh) return Vh;
-            Bh--
+      function cK(KK, wK) {
+        let iK = 0,
+          pK = null;
+        for (let aK = wK; aK < KK.length; aK++) {
+          const wK = KK[aK];
+          if (null !== pK) "\\" === wK ? aK++ : wK === pK && (pK = null);
+          else if ('"' === wK || "'" === wK || "`" === wK) pK = wK;
+          else if ("([{".includes(wK)) iK++;
+          else if (")]}".includes(wK)) {
+            if (0 === iK) return aK;
+            iK--
           }
         }
         return null
       }
 
-      function Kh(hh) {
-        const bh = hh.replace(/\/\/.*$/, "").trim();
-        return Hh.test(bh) && !/[{;]$/.test(bh)
+      function PK(KK) {
+        const wK = KK.replace(/\/\/.*$/, "").trim();
+        return jK.test(wK) && !/[{;]$/.test(wK)
       }
 
-      function mh(hh, bh, Bh) {
-        var xh, Vh;
-        if (!Oh.has(null !== (xh = Fh(hh)) && void 0 !== xh ? xh : "") || null === bh.line) return !0;
-        const kh = nh(hh),
-          vh = Dh(null !== (Vh = null === Bh || void 0 === Bh ? void 0 : Bh.constants) && void 0 !== Vh ? Vh : []);
-        return null !== kh && wh(kh, bh.line, vh)
+      function uK(KK, wK, iK) {
+        var pK, aK;
+        if (!XK.has(null !== (pK = fK(KK)) && void 0 !== pK ? pK : "") || null === wK.line) return !0;
+        const AK = WK(KK),
+          VK = xK(null !== (aK = null === iK || void 0 === iK ? void 0 : iK.constants) && void 0 !== aK ? aK : []);
+        return null !== AK && YK(AK, wK.line, VK)
       }
 
-      function wh(hh, bh, Bh) {
-        var xh, Vh;
-        let kh = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-        const Oh = nh(bh);
-        if (null === Oh) return !1;
-        const vh = null !== (xh = lh[null !== (Vh = Fh(bh)) && void 0 !== Vh ? Vh : ""]) && void 0 !== xh ? xh : [],
-          Zh = hh => {
-            var bh;
-            return null !== (bh = Rh(hh, Bh)) && void 0 !== bh ? bh : hh.replace(/\s+/g, "").replace(/'/g, '"')
+      function YK(KK, wK, iK) {
+        var pK, aK;
+        let AK = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+        const XK = WK(wK);
+        if (null === XK) return !1;
+        const VK = null !== (pK = qK[null !== (aK = fK(wK)) && void 0 !== aK ? aK : ""]) && void 0 !== pK ? pK : [],
+          rK = KK => {
+            var wK;
+            return null !== (wK = QK(KK, iK)) && void 0 !== wK ? wK : KK.replace(/\s+/g, "").replace(/'/g, '"')
           };
-        for (let nh = 1; nh < Math.max(hh.length, Oh.length); nh++) {
-          var oh, Wh;
-          const bh = null !== (oh = hh[nh]) && void 0 !== oh ? oh : vh[nh],
-            xh = null !== (Wh = Oh[nh]) && void 0 !== Wh ? Wh : vh[nh];
-          if (void 0 === bh || void 0 === xh) return !1;
-          if ((!kh || null === Rh(bh, Bh)) && Zh(bh) !== Zh(xh)) return !1
+        for (let WK = 1; WK < Math.max(KK.length, XK.length); WK++) {
+          var UK, vK;
+          const wK = null !== (UK = KK[WK]) && void 0 !== UK ? UK : VK[WK],
+            pK = null !== (vK = XK[WK]) && void 0 !== vK ? vK : VK[WK];
+          if (void 0 === wK || void 0 === pK) return !1;
+          if ((!AK || null === QK(wK, iK)) && rK(wK) !== rK(pK)) return !1
         }
         return !0
       }
-      const lh = {
+      const qK = {
           giveItem: [void 0, void 0, "1"]
         },
-        Ch = {
+        gK = {
           giveItem: 1,
           applyEffect: 1
         },
-        ih = /\bjoin|\bnew players?\b|\bstarter\b|\bspawn|\bstart with\b|\bat the start\b(?!\s+of\b)/i,
-        Yh = /`([^`\n]+)`/g,
-        Qh = 1e3;
+        IK = /\bjoin|\bnew players?\b|\bstarter\b|\bspawn|\bstart with\b|\bat the start\b(?!\s+of\b)/i,
+        LK = /`([^`\n]+)`/g,
+        HK = 1e3;
 
-      function Lh(hh, bh) {
-        if (null === bh || void 0 === bh || hh.length > Qh || !hh.includes("api.")) return null;
-        const Bh = new Set([...hh.matchAll(Vh.d)].map((hh => {
-          let [bh] = hh;
-          return bh
+      function hK(KK, wK) {
+        if (null === wK || void 0 === wK || KK.length > HK || !KK.includes("api.")) return null;
+        const iK = new Set([...KK.matchAll(aK.g)].map((KK => {
+          let [wK] = KK;
+          return wK
         })));
-        if (Bh.size > 1 || 0 === Bh.size && !ih.test(hh)) return null;
-        const xh = 1 === Bh.size ? [...Bh][0] : "onPlayerJoin",
-          kh = Dh(bh.constants);
-        for (const [, nh] of hh.matchAll(Yh))
-          for (const hh of nh.matchAll(/\bapi\.(\w+)\s*\(/g)) {
-            var Oh;
-            const Bh = hh[1],
-              oh = Object.hasOwn(Ch, Bh) ? Ch[Bh] : void 0,
-              Wh = void 0 === oh ? null : Zh(nh, hh.index + hh[0].length),
-              Th = null === Wh || void 0 === oh ? null : Rh(Wh[oh], kh);
-            if (null === Th) continue;
-            const Hh = (null !== (Oh = bh.calls) && void 0 !== Oh ? Oh : []).find((hh => {
-              var bh;
-              return hh.name === Bh && (0, Vh.h)(hh.where) === xh && (null === (bh = hh.strings[0]) || void 0 === bh ? void 0 : bh.trim().toLowerCase()) === Th.trim().toLowerCase()
+        if (iK.size > 1 || 0 === iK.size && !IK.test(KK)) return null;
+        const pK = 1 === iK.size ? [...iK][0] : "onPlayerJoin",
+          AK = xK(wK.constants);
+        for (const [, WK] of KK.matchAll(LK))
+          for (const KK of WK.matchAll(/\bapi\.(\w+)\s*\(/g)) {
+            var XK;
+            const iK = KK[1],
+              UK = Object.hasOwn(gK, iK) ? gK[iK] : void 0,
+              vK = void 0 === UK ? null : rK(WK, KK.index + KK[0].length),
+              sK = null === vK || void 0 === UK ? null : QK(vK[UK], AK);
+            if (null === sK) continue;
+            const jK = (null !== (XK = wK.calls) && void 0 !== XK ? XK : []).find((KK => {
+              var wK;
+              return KK.name === iK && (0, aK.i)(KK.where) === pK && (null === (wK = KK.strings[0]) || void 0 === wK ? void 0 : wK.trim().toLowerCase()) === sK.trim().toLowerCase()
             }));
-            var vh;
-            if (void 0 !== Hh) return {
-              where: Hh.where,
-              line: null !== (vh = Hh.line) && void 0 !== vh ? vh : null,
-              text: Hh.strings[0]
+            var VK;
+            if (void 0 !== jK) return {
+              where: jK.where,
+              line: null !== (VK = jK.line) && void 0 !== VK ? VK : null,
+              text: jK.strings[0]
             }
           }
         return null
       }
-      const ph = 4,
-        dh = 2,
-        Ih = 50;
+      const NK = 4,
+        bK = 2,
+        CK = 50;
 
-      function Jh(hh) {
-        var bh, Bh;
-        if (null === hh || void 0 === hh) return null;
-        const xh = (null !== (bh = hh.calls) && void 0 !== bh ? bh : []).flatMap((hh => {
+      function DK(KK) {
+        var wK, iK;
+        if (null === KK || void 0 === KK) return null;
+        const pK = (null !== (wK = KK.calls) && void 0 !== wK ? wK : []).flatMap((KK => {
             let {
-              name: bh,
-              strings: Bh,
-              where: xh
-            } = hh;
-            return "onPlayerJoin" !== (0, Vh.h)(xh) || void 0 === Bh[0] ? [] : "giveItem" === bh ? [Bh[0]] : "applyEffect" === bh ? [`the ${Bh[0]} effect`] : []
+              name: wK,
+              strings: iK,
+              where: pK
+            } = KK;
+            return "onPlayerJoin" !== (0, aK.i)(pK) || void 0 === iK[0] ? [] : "giveItem" === wK ? [iK[0]] : "applyEffect" === wK ? [`the ${iK[0]} effect`] : []
           })),
-          kh = (null !== (Bh = hh.messages) && void 0 !== Bh ? Bh : []).filter((hh => {
+          AK = (null !== (iK = KK.messages) && void 0 !== iK ? iK : []).filter((KK => {
             let {
-              where: bh
-            } = hh;
-            return "onPlayerJoin" === (0, Vh.h)(bh)
-          })).slice(0, dh).map((hh => {
+              where: wK
+            } = KK;
+            return "onPlayerJoin" === (0, aK.i)(wK)
+          })).slice(0, bK).map((KK => {
             let {
-              text: bh
-            } = hh;
-            return JSON.stringify(bh.length > Ih ? `${bh.slice(0,Ih-1).trimEnd()}\u2026` : bh)
+              text: wK
+            } = KK;
+            return JSON.stringify(wK.length > CK ? `${wK.slice(0,CK-1).trimEnd()}\u2026` : wK)
           })),
-          Oh = [...new Set(xh)].slice(0, ph),
-          vh = [...0 === Oh.length ? [] : [`gives ${Sh(Oh)}`], ...0 === kh.length ? [] : [`says ${Sh(kh)}`]];
-        return 0 === vh.length ? null : vh.join(", and ")
+          XK = [...new Set(pK)].slice(0, NK),
+          VK = [...0 === XK.length ? [] : [`gives ${JK(XK)}`], ...0 === AK.length ? [] : [`says ${JK(AK)}`]];
+        return 0 === VK.length ? null : VK.join(", and ")
       }
 
-      function Sh(hh) {
-        var bh;
-        return hh.length <= 1 ? null !== (bh = hh[0]) && void 0 !== bh ? bh : "" : `${hh.slice(0,-1).join(", ")} and ${hh[hh.length-1]}`
+      function JK(KK) {
+        var wK;
+        return KK.length <= 1 ? null !== (wK = KK[0]) && void 0 !== wK ? wK : "" : `${KK.slice(0,-1).join(", ")} and ${KK[KK.length-1]}`
       }
-      const ah = new Set("a an the to and or of in on at for is are be been you your youre u ur it its this that these with now just get gets got all so do does if then here there will can from by as i we our my me lol now let lets go up out into more very really".split(" "));
+      const MK = new Set("a an the to and or of in on at for is are be been you your youre u ur it its this that these with now just get gets got all so do does if then here there will can from by as i we our my me lol now let lets go up out into more very really".split(" "));
 
-      function Nh(hh) {
-        return new Set(hh.toLowerCase().replace(/'/g, "").replace(/([+-])(\d)/g, " $1$2").split(/(?:[^a-z\d+-]|[+-](?!\d))+/).flatMap((hh => "" === hh || ah.has(hh) ? [] : /^(?:minutes?|mins?)$/.test(hh) ? ["min"] : /^(?:seconds?|secs?)$/.test(hh) ? ["sec"] : [hh.length > 3 && hh.endsWith("s") && !hh.endsWith("ss") ? hh.slice(0, -1) : hh])))
-      }
-
-      function gh(hh, bh) {
-        let Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        const xh = Nh(hh),
-          Vh = Nh(bh);
-        return xh.size >= 2 && xh.size >= Bh * Vh.size && [...xh].every((hh => Vh.has(hh)))
+      function OK(KK) {
+        return new Set(KK.toLowerCase().replace(/'/g, "").replace(/([+-])(\d)/g, " $1$2").split(/(?:[^a-z\d+-]|[+-](?!\d))+/).flatMap((KK => "" === KK || MK.has(KK) ? [] : /^(?:minutes?|mins?)$/.test(KK) ? ["min"] : /^(?:seconds?|secs?)$/.test(KK) ? ["sec"] : [KK.length > 3 && KK.endsWith("s") && !KK.endsWith("ss") ? KK.slice(0, -1) : KK])))
       }
 
-      function Fh(hh) {
-        var bh, Bh;
-        return void 0 === hh ? null : null !== (bh = null === (Bh = /\bapi\.(\w+)/.exec(hh)) || void 0 === Bh ? void 0 : Bh[1]) && void 0 !== bh ? bh : null
+      function dK(KK, wK) {
+        let iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        const pK = OK(KK),
+          aK = OK(wK);
+        return pK.size >= 2 && pK.size >= iK * aK.size && [...pK].every((KK => aK.has(KK)))
       }
-      const sh = .7,
-        qh = /\b(?:change|changes|changing|replace|update|rewrite|edit|reword)\b[^.\n]{0,40}\b(?:message|text|welcome)\b/i,
-        zh = /\b(?:starter|starting|items?|kits?|loot|gear)\b/i;
 
-      function ch(hh, bh, Bh, Oh, nh) {
-        var oh, Th;
-        if (null === hh || null === bh || null === nh || void 0 === nh || hh.length > xh.r) return null;
-        const Hh = (null !== (oh = nh.messages) && void 0 !== oh ? oh : []).filter((hh => !hh.text.includes("\u2026"))),
-          th = Dh(nh.constants),
-          fh = [];
-        for (const xh of hh.matchAll(/\bapi\.(\w+)\s*\(/g)) {
-          const bh = xh[1],
-            Bh = Object.hasOwn(kh, bh) ? kh[bh] : void 0,
-            Vh = void 0 === Bh ? null : Zh(hh, xh.index + xh[0].length),
-            Oh = null === Vh || void 0 === Bh ? null : Rh(Vh[Bh], th);
-          null !== Oh && fh.push({
-            name: bh,
-            text: Oh
+      function fK(KK) {
+        var wK, iK;
+        return void 0 === KK ? null : null !== (wK = null === (iK = /\bapi\.(\w+)/.exec(KK)) || void 0 === iK ? void 0 : iK[1]) && void 0 !== wK ? wK : null
+      }
+      const eK = .7,
+        oK = /\b(?:change|changes|changing|replace|update|rewrite|edit|reword)\b[^.\n]{0,40}\b(?:message|text|welcome)\b/i,
+        FK = /\b(?:starter|starting|items?|kits?|loot|gear)\b/i;
+
+      function ZK(KK, wK, iK, XK, WK) {
+        var UK, sK;
+        if (null === KK || null === wK || null === WK || void 0 === WK || KK.length > pK.t) return null;
+        const jK = (null !== (UK = WK.messages) && void 0 !== UK ? UK : []).filter((KK => !KK.text.includes("\u2026"))),
+          tK = xK(WK.constants),
+          RK = [];
+        for (const pK of KK.matchAll(/\bapi\.(\w+)\s*\(/g)) {
+          const wK = pK[1],
+            iK = Object.hasOwn(AK, wK) ? AK[wK] : void 0,
+            aK = void 0 === iK ? null : rK(KK, pK.index + pK[0].length),
+            XK = null === aK || void 0 === iK ? null : QK(aK[iK], tK);
+          null !== XK && RK.push({
+            name: wK,
+            text: XK
           })
         }
-        if (/\breplace\b/i.test(bh)) {
-          var Xh, Kh, mh;
-          const hh = null === (Xh = /`([^`\n]+)`/.exec(bh)) || void 0 === Xh || null === (Kh = Xh[1]) || void 0 === Kh ? void 0 : Kh.replace(/\s+/g, " ").trim(),
-            Bh = void 0 === hh ? void 0 : Hh.find((bh => void 0 !== bh.line && bh.line.replace(/\s+/g, " ").trim() === hh));
-          return void 0 !== Bh && 1 === fh.length && Fh(Bh.line) === fh[0].name && gh(fh[0].text, Bh.text, sh) && vh(fh[0].text) !== vh(Bh.text) ? {
+        if (/\breplace\b/i.test(wK)) {
+          var cK, PK, uK;
+          const KK = null === (cK = /`([^`\n]+)`/.exec(wK)) || void 0 === cK || null === (PK = cK[1]) || void 0 === PK ? void 0 : PK.replace(/\s+/g, " ").trim(),
+            iK = void 0 === KK ? void 0 : jK.find((wK => void 0 !== wK.line && wK.line.replace(/\s+/g, " ").trim() === KK));
+          return void 0 !== iK && 1 === RK.length && fK(iK.line) === RK[0].name && dK(RK[0].text, iK.text, eK) && VK(RK[0].text) !== VK(iK.text) ? {
             kind: "sameWords",
-            where: Bh.where,
-            line: null !== (mh = Bh.line) && void 0 !== mh ? mh : null,
-            text: Bh.text
+            where: iK.where,
+            line: null !== (uK = iK.line) && void 0 !== uK ? uK : null,
+            text: iK.text
           } : null
         }
-        const wh = new Set(nh.callbacks.map((hh => {
+        const YK = new Set(WK.callbacks.map((KK => {
             let {
-              name: bh
-            } = hh;
-            return bh
+              name: wK
+            } = KK;
+            return wK
           }))),
-          lh = new Set([...bh.matchAll(Vh.d)].map((hh => {
-            let [bh] = hh;
-            return bh
-          })).filter((hh => wh.has(hh))));
-        if (1 !== lh.size) return null;
-        const Ch = [...lh][0],
-          ih = Hh.filter((hh => (0, Vh.h)(hh.where) === Ch));
+          qK = new Set([...wK.matchAll(aK.g)].map((KK => {
+            let [wK] = KK;
+            return wK
+          })).filter((KK => YK.has(KK))));
+        if (1 !== qK.size) return null;
+        const gK = [...qK][0],
+          IK = jK.filter((KK => (0, aK.i)(KK.where) === gK));
         for (const {
-            name: xh,
-            text: Vh
+            name: pK,
+            text: aK
           }
-          of fh) {
-          const hh = ih.find((hh => Fh(hh.line) === xh && gh(Vh, hh.text) && vh(Vh) !== vh(hh.text)));
-          var Yh;
-          if (void 0 !== hh) return {
+          of RK) {
+          const KK = IK.find((KK => fK(KK.line) === pK && dK(aK, KK.text) && VK(aK) !== VK(KK.text)));
+          var LK;
+          if (void 0 !== KK) return {
             kind: "sameWords",
-            where: hh.where,
-            line: null !== (Yh = hh.line) && void 0 !== Yh ? Yh : null,
-            text: hh.text
+            where: KK.where,
+            line: null !== (LK = KK.line) && void 0 !== LK ? LK : null,
+            text: KK.text
           }
         }
-        const Qh = ih.find((hh => void 0 !== hh.line && /\bapi\.sendMessage\b/.test(hh.line))),
-          Lh = qh.test(`${null!==Bh&&void 0!==Bh?Bh:""}\n${Oh}`);
-        var ph;
-        if ("onPlayerJoin" === Ch && void 0 !== Qh && Lh && fh.some((hh => {
+        const HK = IK.find((KK => void 0 !== KK.line && /\bapi\.sendMessage\b/.test(KK.line))),
+          hK = oK.test(`${null!==iK&&void 0!==iK?iK:""}\n${XK}`);
+        var NK;
+        if ("onPlayerJoin" === gK && void 0 !== HK && hK && RK.some((KK => {
             let {
-              name: bh
-            } = hh;
-            return "sendMessage" === bh
+              name: wK
+            } = KK;
+            return "sendMessage" === wK
           }))) return {
           kind: "secondMessage",
-          where: Qh.where,
-          line: null !== (ph = Qh.line) && void 0 !== ph ? ph : null,
-          text: Qh.text
+          where: HK.where,
+          line: null !== (NK = HK.line) && void 0 !== NK ? NK : null,
+          text: HK.text
         };
-        const dh = (null !== (Th = nh.calls) && void 0 !== Th ? Th : []).filter((hh => "giveItem" === hh.name && (0, Vh.h)(hh.where) === Ch && void 0 !== hh.strings[0]));
-        return zh.test(null !== Bh && void 0 !== Bh ? Bh : "") && hh.split("\n").some((hh => /\bapi\.giveItem\s*\(/.test(hh) && null !== Wh(hh, bh, nh, !0))) && dh.length > 0 ? {
+        const bK = (null !== (sK = WK.calls) && void 0 !== sK ? sK : []).filter((KK => "giveItem" === KK.name && (0, aK.i)(KK.where) === gK && void 0 !== KK.strings[0]));
+        return FK.test(null !== iK && void 0 !== iK ? iK : "") && KK.split("\n").some((KK => /\bapi\.giveItem\s*\(/.test(KK) && null !== vK(KK, wK, WK, !0))) && bK.length > 0 ? {
           kind: "gives",
-          where: Ch,
-          items: [...new Set(dh.map((hh => hh.strings[0])))]
+          where: gK,
+          items: [...new Set(bK.map((KK => KK.strings[0])))]
         } : null
       }
 
-      function Dh(hh) {
-        return new Map(hh.flatMap((hh => {
-          var bh;
+      function xK(KK) {
+        return new Map(KK.flatMap((KK => {
+          var wK;
           let {
-            name: Bh,
-            value: xh
-          } = hh;
-          const Vh = null === (bh = /^(["'`])(.*)\1$/.exec(xh)) || void 0 === bh ? void 0 : bh[2];
-          return void 0 === Vh ? [] : [
-            [Bh, Vh]
+            name: iK,
+            value: pK
+          } = KK;
+          const aK = null === (wK = /^(["'`])(.*)\1$/.exec(pK)) || void 0 === wK ? void 0 : wK[2];
+          return void 0 === aK ? [] : [
+            [iK, aK]
           ]
         })))
       }
     },
-    10112: (hh, bh, Bh) => {
-      Bh.d(bh, {
-        b: () => Vh,
-        d: () => xh,
-        h: () => kh,
-        l: () => Oh,
-        n: () => vh
+    10370: (KK, wK, iK) => {
+      iK.d(wK, {
+        c: () => aK,
+        g: () => pK,
+        i: () => AK,
+        l: () => XK,
+        m: () => VK
       });
-      const xh = /\b(?:on[A-Z]\w*|tick)\b/g,
-        Vh = /tick|loop|update/i;
+      const pK = /\b(?:on[A-Z]\w*|tick)\b/g,
+        aK = /tick|loop|update/i;
 
-      function kh(hh) {
-        return hh.split(" > ")[0].trim()
+      function AK(KK) {
+        return KK.split(" > ")[0].trim()
       }
 
-      function Oh(hh) {
-        return hh.replace(/\s*\(\+\d+ more\)\s*$/, "").split(";").map((hh => hh.split(">").map((hh => hh.trim()))))
+      function XK(KK) {
+        return KK.replace(/\s*\(\+\d+ more\)\s*$/, "").split(";").map((KK => KK.split(">").map((KK => KK.trim()))))
       }
 
-      function vh(hh) {
-        var bh;
-        const Bh = hh.trim(),
-          xh = null === (bh = /^\((.*)\)$/.exec(Bh)) || void 0 === bh ? void 0 : bh[1];
-        if (void 0 === xh) return Bh;
-        let Vh = 0;
-        for (const kh of xh)
-          if (Vh += "(" === kh ? 1 : ")" === kh ? -1 : 0, Vh < 0) return Bh;
-        return xh.trim()
+      function VK(KK) {
+        var wK;
+        const iK = KK.trim(),
+          pK = null === (wK = /^\((.*)\)$/.exec(iK)) || void 0 === wK ? void 0 : wK[1];
+        if (void 0 === pK) return iK;
+        let aK = 0;
+        for (const AK of pK)
+          if (aK += "(" === AK ? 1 : ")" === AK ? -1 : 0, aK < 0) return iK;
+        return pK.trim()
       }
     },
-    10104: (hh, bh, Bh) => {
-      Bh.d(bh, {
-        e: () => Qh,
-        h: () => Lh
+    10359: (KK, wK, iK) => {
+      iK.d(wK, {
+        c: () => HK,
+        d: () => hK
       });
-      var xh = Bh(10073),
-        Vh = Bh(8471);
-      const kh = /(?:_MS|_MILLIS|_SECS?|_SECONDS|_TIME|_DURATION|_TICKS|[a-z](?:Ms|Millis|Secs?|Seconds|Time|Duration|Ticks))$/,
-        Oh = /(<=|>=|<|>)\s*$/,
-        vh = /^\s*(<=|>=|<|>)(?![<>=])/,
-        Zh = /^\s*(?:$|[)\]};,?:]|&&|\|\||[=!]==?)/,
-        Rh = /(?:^|[([{};,?:]|&&|\|\||(?:^|[^<>=!])=|[=!]==?|\breturn)\s*$/,
-        nh = 50,
-        oh = /^(?:now|Date\.now\(\)|\w*(?:[Tt]ime|[Tt]ick)\w*)\s*-\s*[\w$.[\]]+$/;
+      var pK = iK(10318),
+        aK = iK(8714);
+      const AK = /(?:_MS|_MILLIS|_SECS?|_SECONDS|_TIME|_DURATION|_TICKS|[a-z](?:Ms|Millis|Secs?|Seconds|Time|Duration|Ticks))$/,
+        XK = /(<=|>=|<|>)\s*$/,
+        VK = /^\s*(<=|>=|<|>)(?![<>=])/,
+        rK = /^\s*(?:$|[)\]};,?:]|&&|\|\||[=!]==?)/,
+        QK = /(?:^|[([{};,?:]|&&|\|\||(?:^|[^<>=!])=|[=!]==?|\breturn)\s*$/,
+        WK = 50,
+        UK = /^(?:now|Date\.now\(\)|\w*(?:[Tt]ime|[Tt]ick)\w*)\s*-\s*[\w$.[\]]+$/;
 
-      function Wh(hh) {
-        return kh.test(hh.split(".").pop())
+      function vK(KK) {
+        return AK.test(KK.split(".").pop())
       }
 
-      function Th(hh, bh, Bh) {
-        let xh = 0,
-          Vh = bh;
-        for (; Vh >= 0 && Vh < hh.length; Vh += Bh) {
-          const bh = hh[Vh],
-            kh = 1 === Bh ? ")]}" : "([{";
-          if ((1 === Bh ? "([{" : ")]}").includes(bh)) xh++;
-          else if (kh.includes(bh)) {
-            if (0 === xh) break;
-            xh--
-          } else if (0 === xh) {
-            const xh = 1 === Bh ? hh.slice(Vh, Vh + 2) : hh.slice(Vh - 1, Vh + 1),
-              kh = ">" === bh && "=" === hh[Vh - 1];
-            if ("&&" === xh || "||" === xh || "?:,;".includes(bh) || "=" === bh && "<=" !== xh && ">=" !== xh || kh) break;
-            if ("!" === bh && -1 === Bh && "=" !== hh[Vh + 1]) return null
+      function sK(KK, wK, iK) {
+        let pK = 0,
+          aK = wK;
+        for (; aK >= 0 && aK < KK.length; aK += iK) {
+          const wK = KK[aK],
+            AK = 1 === iK ? ")]}" : "([{";
+          if ((1 === iK ? "([{" : ")]}").includes(wK)) pK++;
+          else if (AK.includes(wK)) {
+            if (0 === pK) break;
+            pK--
+          } else if (0 === pK) {
+            const pK = 1 === iK ? KK.slice(aK, aK + 2) : KK.slice(aK - 1, aK + 1),
+              AK = ">" === wK && "=" === KK[aK - 1];
+            if ("&&" === pK || "||" === pK || "?:,;".includes(wK) || "=" === wK && "<=" !== pK && ">=" !== pK || AK) break;
+            if ("!" === wK && -1 === iK && "=" !== KK[aK + 1]) return null
           }
         }
-        const kh = (1 === Bh ? hh.slice(bh, Vh) : hh.slice(Vh + 1, bh + 1)).trim();
-        return "" === kh || kh.includes("\u2026") || 0 !== xh ? null : kh
+        const AK = (1 === iK ? KK.slice(wK, aK) : KK.slice(aK + 1, wK + 1)).trim();
+        return "" === AK || AK.includes("\u2026") || 0 !== pK ? null : AK
       }
-      const Hh = {
+      const jK = {
           bigger: "bigger = lasts longer",
           smaller: "smaller = ends sooner"
         },
-        th = {
+        tK = {
           bigger: "bigger = waits longer",
           smaller: "smaller = waits less"
         },
-        fh = {
+        RK = {
           bigger: "bigger = happens more often",
           smaller: "smaller = happens less often"
         },
-        Xh = /^Math\.random\(\)(?:\s*\*\s*[\w$.]+)?$/;
+        cK = /^Math\.random\(\)(?:\s*\*\s*[\w$.]+)?$/;
 
-      function Kh(hh) {
-        return hh.split(".").pop().replace(/([a-z\d])([A-Z])/g, "$1 $2").toLowerCase().split(/[^a-z\d]+/)
+      function PK(KK) {
+        return KK.split(".").pop().replace(/([a-z\d])([A-Z])/g, "$1 $2").toLowerCase().split(/[^a-z\d]+/)
       }
 
-      function mh(hh) {
-        const bh = Kh(hh);
-        return /^(?:cost|price)$/.test(bh.at(-1)) ? {
+      function uK(KK) {
+        const wK = PK(KK);
+        return /^(?:cost|price)$/.test(wK.at(-1)) ? {
           bigger: "bigger = costs more",
           smaller: "smaller = costs less"
-        } : /^(?:need|needed|required)$/.test(bh[0]) || /^(?:needed|required)$/.test(bh.at(-1)) ? {
+        } : /^(?:need|needed|required)$/.test(wK[0]) || /^(?:needed|required)$/.test(wK.at(-1)) ? {
           bigger: "bigger = players need more",
           smaller: "smaller = players need less"
         } : null
       }
-      const wh = /^[^;{}()]*\)\s*\{?\s*(?:continue\b|return(?=[ \t]*(?:[;}\n]|$)))/;
-      const lh = /^(?:[\w$.]*\[1\]|(?:[\w$]+\.)*y)$/,
-        Ch = /^(void|height|kill|death|dead|fall|floor|min|max|limit|lava|reset|respawn)$/;
+      const YK = /^[^;{}()]*\)\s*\{?\s*(?:continue\b|return(?=[ \t]*(?:[;}\n]|$)))/;
+      const qK = /^(?:[\w$.]*\[1\]|(?:[\w$]+\.)*y)$/,
+        gK = /^(void|height|kill|death|dead|fall|floor|min|max|limit|lava|reset|respawn)$/;
 
-      function ih(hh, bh, Bh) {
-        let xh = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
-          Vh = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
-          kh = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
-          Oh = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
-        if (bh.length > nh) return null;
-        if (xh) return {
-          hint: `a bigger ${hh} makes \`${bh}\` true later, so it lasts longer`,
-          ...Hh
+      function IK(KK, wK, iK) {
+        let pK = arguments.length > 3 && void 0 !== arguments[3] && arguments[3],
+          aK = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null,
+          AK = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : null,
+          XK = arguments.length > 6 && void 0 !== arguments[6] && arguments[6];
+        if (wK.length > WK) return null;
+        if (pK) return {
+          hint: `a bigger ${KK} makes \`${wK}\` true later, so it lasts longer`,
+          ...jK
         };
-        const vh = `a bigger ${hh} makes \`${bh}\` true ${Bh?"more":"less"} often`,
-          Zh = function(hh, bh, Bh, xh) {
-            var Vh, kh;
-            if (null === bh || ! function(hh) {
-                const bh = Kh(hh);
-                return bh.includes("void") || bh.includes("height") || "y" === bh.at(-1) && bh.some((hh => Ch.test(hh)))
-              }(hh) || !lh.test(bh)) return null;
-            const [Oh, vh] = xh ? ["sooner", "later"] : ["later", "sooner"], Zh = null !== Bh && /^-?\d+(?:\.\d+)?$/.test(Bh.trim()) ? Number(Bh) : null, Rh = null !== (Vh = null === Bh || void 0 === Bh || null === (kh = Bh.trim().split(".")[1]) || void 0 === kh ? void 0 : kh.length) && void 0 !== Vh ? Vh : 0, nh = hh => Number(((null !== Zh && void 0 !== Zh ? Zh : 0) + hh).toFixed(Rh)), oh = null === Zh ? "" : ` (${nh(3)} ${Oh} than ${Zh}, ${nh(-3)} ${vh})`;
+        const VK = `a bigger ${KK} makes \`${wK}\` true ${iK?"more":"less"} often`,
+          rK = function(KK, wK, iK, pK) {
+            var aK, AK;
+            if (null === wK || ! function(KK) {
+                const wK = PK(KK);
+                return wK.includes("void") || wK.includes("height") || "y" === wK.at(-1) && wK.some((KK => gK.test(KK)))
+              }(KK) || !qK.test(wK)) return null;
+            const [XK, VK] = pK ? ["sooner", "later"] : ["later", "sooner"], rK = null !== iK && /^-?\d+(?:\.\d+)?$/.test(iK.trim()) ? Number(iK) : null, QK = null !== (aK = null === iK || void 0 === iK || null === (AK = iK.trim().split(".")[1]) || void 0 === AK ? void 0 : AK.length) && void 0 !== aK ? aK : 0, WK = KK => Number(((null !== rK && void 0 !== rK ? rK : 0) + KK).toFixed(QK)), UK = null === rK ? "" : ` (${WK(3)} ${XK} than ${rK}, ${WK(-3)} ${VK})`;
             return {
-              bigger: `higher = players are caught ${Oh}`,
-              smaller: `lower = players are caught ${vh}`,
-              example: oh
+              bigger: `higher = players are caught ${XK}`,
+              smaller: `lower = players are caught ${VK}`,
+              example: UK
             }
-          }(hh, Vh, kh, Bh !== Oh);
-        var Rh;
-        return null === Zh ? Bh && null !== Vh && Xh.test(Vh) ? {
-          hint: vh,
-          ...fh
+          }(KK, aK, AK, iK !== XK);
+        var QK;
+        return null === rK ? iK && null !== aK && cK.test(aK) ? {
+          hint: VK,
+          ...RK
         } : {
-          hint: vh,
-          ...null !== (Rh = mh(hh)) && void 0 !== Rh ? Rh : {
+          hint: VK,
+          ...null !== (QK = uK(KK)) && void 0 !== QK ? QK : {
             bigger: null,
             smaller: null
           }
         } : {
-          hint: `${vh}: ${Zh.bigger}${Zh.example}`,
-          bigger: Zh.bigger,
-          smaller: Zh.smaller
+          hint: `${VK}: ${rK.bigger}${rK.example}`,
+          bigger: rK.bigger,
+          smaller: rK.smaller
         }
       }
 
-      function Yh(hh, bh) {
-        const Bh = (0, xh.h)(hh);
-        if (function(hh, bh) {
-            const Bh = new RegExp(`^\\s*${(0,xh.h)(hh)}\\s*(?:\\*\\s*\\d+\\s*)?$`);
-            return [...bh.matchAll(/\bsetTimeout\s*\(/g)].some((hh => {
-              const xh = function(hh, bh) {
-                let Bh = 0,
-                  xh = null,
-                  Vh = -1;
-                for (let kh = bh; kh < hh.length; kh++) {
-                  const bh = hh[kh];
-                  if (null !== xh) "\\" === bh ? kh++ : bh === xh && (xh = null);
-                  else if ('"' === bh || "'" === bh || "`" === bh) xh = bh;
-                  else if ("([{".includes(bh)) Bh++;
-                  else if (")]}".includes(bh)) {
-                    if (0 === Bh) return -1 === Vh ? null : hh.slice(Vh + 1, kh);
-                    Bh--
-                  } else "," === bh && 0 === Bh && (Vh = kh)
+      function LK(KK, wK) {
+        const iK = (0, pK.h)(KK);
+        if (function(KK, wK) {
+            const iK = new RegExp(`^\\s*${(0,pK.h)(KK)}\\s*(?:\\*\\s*\\d+\\s*)?$`);
+            return [...wK.matchAll(/\bsetTimeout\s*\(/g)].some((KK => {
+              const pK = function(KK, wK) {
+                let iK = 0,
+                  pK = null,
+                  aK = -1;
+                for (let AK = wK; AK < KK.length; AK++) {
+                  const wK = KK[AK];
+                  if (null !== pK) "\\" === wK ? AK++ : wK === pK && (pK = null);
+                  else if ('"' === wK || "'" === wK || "`" === wK) pK = wK;
+                  else if ("([{".includes(wK)) iK++;
+                  else if (")]}".includes(wK)) {
+                    if (0 === iK) return -1 === aK ? null : KK.slice(aK + 1, AK);
+                    iK--
+                  } else "," === wK && 0 === iK && (aK = AK)
                 }
                 return null
-              }(bh, hh.index + hh[0].length);
-              return null !== xh && Bh.test(xh)
+              }(wK, KK.index + KK[0].length);
+              return null !== pK && iK.test(pK)
             }))
-          }(hh, bh)) return {
-          hint: `a bigger ${hh} makes the wait before it runs longer`,
-          ...th
+          }(KK, wK)) return {
+          hint: `a bigger ${KK} makes the wait before it runs longer`,
+          ...tK
         };
-        const Vh = new RegExp(`\\b(?:now|Date\\.now\\(\\)|\\w*(?:[Tt]ime|[Tt]ick)\\w*)\\s*\\+\\s*\\(?(?:[^+-]*[^+\\-\\w$.])?${Bh}(?![\\w$])(?!\\s*[/-])`);
-        return Wh(hh) && Vh.test(bh) ? {
-          hint: `a bigger ${hh} makes it last longer`,
-          ...Hh
+        const aK = new RegExp(`\\b(?:now|Date\\.now\\(\\)|\\w*(?:[Tt]ime|[Tt]ick)\\w*)\\s*\\+\\s*\\(?(?:[^+-]*[^+\\-\\w$.])?${iK}(?![\\w$])(?!\\s*[/-])`);
+        return vK(KK) && aK.test(wK) ? {
+          hint: `a bigger ${KK} makes it last longer`,
+          ...jK
         } : null
       }
 
-      function Qh(hh, bh) {
-        var Bh;
-        return null !== (Bh = function(hh, bh, Bh) {
-          const kh = `${(0,xh.h)(hh)}(?![\\w$])`,
-            nh = hh => (0, Vh.i)(hh, new RegExp(kh), Vh.o).length > 0;
-          for (const xh of (0, Vh.i)(bh, new RegExp(kh, "g"), Vh.o)) {
-            const kh = bh.slice(0, xh.index),
-              Hh = bh.slice(xh.index + hh.length),
-              th = (0, Vh.i)(kh, Oh, (0, Vh.n)("<>=!"))[0];
-            if (void 0 !== th && Zh.test(Hh)) {
-              const xh = th[1],
-                Vh = Th(bh, kh.length - th[0].length - 1, -1);
-              if (null !== Vh && !nh(Vh)) {
-                const bh = xh.startsWith(">") && Wh(hh) && oh.test(Vh);
-                return ih(hh, `${Vh} ${xh} ${hh}`, xh.startsWith("<"), bh, Vh, Bh, wh.test(Hh))
+      function HK(KK, wK) {
+        var iK;
+        return null !== (iK = function(KK, wK, iK) {
+          const AK = `${(0,pK.h)(KK)}(?![\\w$])`,
+            WK = KK => (0, aK.e)(KK, new RegExp(AK), aK.m).length > 0;
+          for (const pK of (0, aK.e)(wK, new RegExp(AK, "g"), aK.m)) {
+            const AK = wK.slice(0, pK.index),
+              jK = wK.slice(pK.index + KK.length),
+              tK = (0, aK.e)(AK, XK, (0, aK.l)("<>=!"))[0];
+            if (void 0 !== tK && rK.test(jK)) {
+              const pK = tK[1],
+                aK = sK(wK, AK.length - tK[0].length - 1, -1);
+              if (null !== aK && !WK(aK)) {
+                const wK = pK.startsWith(">") && vK(KK) && UK.test(aK);
+                return IK(KK, `${aK} ${pK} ${KK}`, pK.startsWith("<"), wK, aK, iK, YK.test(jK))
               }
             }
-            const fh = vh.exec(Hh);
-            if (null !== fh && Rh.test(kh)) {
-              const Vh = fh[1],
-                kh = Th(bh, xh.index + hh.length + fh[0].length, 1);
-              if (null !== kh && !nh(kh)) return ih(hh, `${hh} ${Vh} ${kh}`, Vh.startsWith(">"), !1, kh, Bh, wh.test(Hh))
+            const RK = VK.exec(jK);
+            if (null !== RK && QK.test(AK)) {
+              const aK = RK[1],
+                AK = sK(wK, pK.index + KK.length + RK[0].length, 1);
+              if (null !== AK && !WK(AK)) return IK(KK, `${KK} ${aK} ${AK}`, aK.startsWith(">"), !1, AK, iK, YK.test(jK))
             }
           }
           return null
-        }(hh, bh, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)) && void 0 !== Bh ? Bh : Yh(hh, bh)
+        }(KK, wK, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)) && void 0 !== iK ? iK : LK(KK, wK)
       }
 
-      function Lh(hh, bh) {
-        var Bh, xh;
-        return null !== (Bh = null === (xh = Qh(hh, bh, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)) || void 0 === xh ? void 0 : xh.hint) && void 0 !== Bh ? Bh : null
+      function hK(KK, wK) {
+        var iK, pK;
+        return null !== (iK = null === (pK = HK(KK, wK, arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null)) || void 0 === pK ? void 0 : pK.hint) && void 0 !== iK ? iK : null
       }
     },
-    10099: (hh, bh, Bh) => {
-        Bh.d(bh, {
-          A: () => Mh,
-          C: () => gh,
-          G: () => th,
-          J: () => fh,
-          K: () => eh,
-          N: () => Kh,
-          e: () => Hh,
-          g: () => nh,
-          k: () => Dh,
-          l: () => sh,
-          p: () => Zh,
-          s: () => Ih,
-          v: () => Sh,
-          z: () => Ch
+    10354: (KK, wK, iK) => {
+        iK.d(wK, {
+          B: () => lK,
+          E: () => dK,
+          F: () => tK,
+          I: () => RK,
+          K: () => zK,
+          L: () => PK,
+          d: () => jK,
+          e: () => WK,
+          i: () => xK,
+          j: () => eK,
+          n: () => rK,
+          p: () => CK,
+          t: () => JK,
+          x: () => gK
         });
-        var xh = Bh(10104),
-          Vh = Bh(10110),
-          kh = Bh(10115);
-        const Oh = /[\u00ad\u061c\u180e\u200b-\u200f\u202a-\u202e\u2060-\u2064\u2066-\u2069\ufeff]/g,
-          vh = /[\u0000-\u001f\u007f-\u009f]/g;
+        var pK = iK(10359),
+          aK = iK(10367),
+          AK = iK(10378);
+        const XK = /[\u00ad\u061c\u180e\u200b-\u200f\u202a-\u202e\u2060-\u2064\u2066-\u2069\ufeff]/g,
+          VK = /[\u0000-\u001f\u007f-\u009f]/g;
 
-        function Zh(hh, bh) {
-          const Bh = hh.replace(Oh, "").replace(vh, " ").replace(/\s+/g, " ").trim();
-          return Bh.length > bh ? `${Rh(Bh,bh-1).trimEnd()}\u2026` : Bh
+        function rK(KK, wK) {
+          const iK = KK.replace(XK, "").replace(VK, " ").replace(/\s+/g, " ").trim();
+          return iK.length > wK ? `${QK(iK,wK-1).trimEnd()}\u2026` : iK
         }
 
-        function Rh(hh, bh) {
-          const Bh = hh.charCodeAt(bh - 1);
-          return hh.slice(0, Bh >= 55296 && Bh <= 56319 ? bh - 1 : bh)
+        function QK(KK, wK) {
+          const iK = KK.charCodeAt(wK - 1);
+          return KK.slice(0, iK >= 55296 && iK <= 56319 ? wK - 1 : wK)
         }
 
-        function nh(hh, bh) {
-          return hh.length <= bh ? hh : `${Rh(hh,Math.max(0,bh-1))}\u2026`
+        function WK(KK, wK) {
+          return KK.length <= wK ? KK : `${QK(KK,Math.max(0,wK-1))}\u2026`
         }
-        const oh = /\b(updated?s?|upd|patch(es|ed)?|changelog|changes?|version|v\d+(\.\d+)*|\d+\.\d+(\.\d+)?|added|adds|new:|fixed|fix(es)?|bug ?fix(es)?|nerf(ed)?|buff(ed)?|removed|reworked|hotfix)\b/gi,
-          Wh = /^\W*(new )?(update|upd|patch|changelog|v\d|\d+\.\d+|added|fixed|removed|hotfix)/i,
-          Th = /\b(play(ers?|ing)?|collect|survive|build|fight|win|escape|explore|parkour|obby|levels?|race|shoot|kill|teams?|rounds?|maps?|quests?|find|reach|beat|jump|defend|craft|mine|farm|trade|battle|pvp|tycoon|simulator|story|adventure|puzzle|horror|friends)\b/gi;
+        const UK = /\b(updated?s?|upd|patch(es|ed)?|changelog|changes?|version|v\d+(\.\d+)*|\d+\.\d+(\.\d+)?|added|adds|new:|fixed|fix(es)?|bug ?fix(es)?|nerf(ed)?|buff(ed)?|removed|reworked|hotfix)\b/gi,
+          vK = /^\W*(new )?(update|upd|patch|changelog|v\d|\d+\.\d+|added|fixed|removed|hotfix)/i,
+          sK = /\b(play(ers?|ing)?|collect|survive|build|fight|win|escape|explore|parkour|obby|levels?|race|shoot|kill|teams?|rounds?|maps?|quests?|find|reach|beat|jump|defend|craft|mine|farm|trade|battle|pvp|tycoon|simulator|story|adventure|puzzle|horror|friends)\b/gi;
 
-        function Hh(hh) {
-          var bh, Bh, xh, Vh;
-          const kh = Zh(hh, 1 / 0);
-          if ("" === kh) return "empty";
-          const Oh = null !== (bh = null === (Bh = kh.match(oh)) || void 0 === Bh ? void 0 : Bh.length) && void 0 !== bh ? bh : 0,
-            vh = null !== (xh = null === (Vh = kh.match(Th)) || void 0 === Vh ? void 0 : Vh.length) && void 0 !== xh ? xh : 0;
-          return Oh > 0 && (Wh.test(kh) ? Oh >= vh : Oh >= 2 && Oh > vh) ? "updateNotes" : "description"
-        }
-
-        function th(hh) {
-          return `game-text-${hh}`
+        function jK(KK) {
+          var wK, iK, pK, aK;
+          const AK = rK(KK, 1 / 0);
+          if ("" === AK) return "empty";
+          const XK = null !== (wK = null === (iK = AK.match(UK)) || void 0 === iK ? void 0 : iK.length) && void 0 !== wK ? wK : 0,
+            VK = null !== (pK = null === (aK = AK.match(sK)) || void 0 === aK ? void 0 : aK.length) && void 0 !== pK ? pK : 0;
+          return XK > 0 && (vK.test(AK) ? XK >= VK : XK >= 2 && XK > VK) ? "updateNotes" : "description"
         }
 
-        function fh() {
+        function tK(KK) {
+          return `game-text-${KK}`
+        }
+
+        function RK() {
           return Array.from({
             length: 6
           }, (() => String.fromCharCode(97 + Math.floor(26 * Math.random())))).join("")
         }
-        const Xh = /<\s*\/?\s*game-text[^>]*>|game-text-[a-z0-9]*/gi;
+        const cK = /<\s*\/?\s*game-text[^>]*>|game-text-[a-z0-9]*/gi;
 
-        function Kh(hh, bh) {
-          let Bh = bh;
-          for (let xh = ""; Bh !== xh;) xh = Bh, Bh = Bh.replace(Xh, "");
-          return `<${hh}>\n${Bh}\n</${hh}>`
+        function PK(KK, wK) {
+          let iK = wK;
+          for (let pK = ""; iK !== pK;) pK = iK, iK = iK.replace(cK, "");
+          return `<${KK}>\n${iK}\n</${KK}>`
         }
-        const mh = {
+        const uK = {
             sources: .08,
             events: .38,
             codeOnlyEvents: .08,
@@ -676,249 +676,249 @@ export const modules = {
             constants: .1,
             notes: .04
           },
-          wh = .15,
-          lh = 100,
-          Ch = "Messages my game sends";
+          YK = .15,
+          qK = 100,
+          gK = "Messages my game sends";
 
-        function ih(hh) {
-          return hh.map((hh => {
+        function IK(KK) {
+          return KK.map((KK => {
                 let {
-                  text: bh,
-                  where: Bh,
-                  line: xh
-                } = hh;
-                return void 0 === xh ? `- ${Bh}: ${JSON.stringify(nh(bh,lh))}` : `- ${Bh}, current line ${Vh=xh,Vh.includes("`")?`\`\` ${Vh} \`\``: `\`${Vh}\``
+                  text: wK,
+                  where: iK,
+                  line: pK
+                } = KK;
+                return void 0 === pK ? `- ${iK}: ${JSON.stringify(WK(wK,qK))}` : `- ${iK}, current line ${aK=pK,aK.includes("`")?`\`\` ${aK} \`\``: `\`${aK}\``
               }
-              `;var Vh}))}const Yh=/[<>*/%+]|-\s*[\w(]|[!=]==?/,Qh=.2;function Lh(hh){return hh>=1e3?Math.round(hh/100)/10+"k":String(hh)}function ph(hh,bh){return hh.length>bh?`
+              `;var aK}))}const LK=/[<>*/%+]|-\s*[\w(]|[!=]==?/,HK=.2;function hK(KK){return KK>=1e3?Math.round(KK/100)/10+"k":String(KK)}function NK(KK,wK){return KK.length>wK?`
               $ {
-                Rh(hh, bh - 2)
+                QK(KK, wK - 2)
               }
               \u2026.
-              `:hh}function dh(hh,bh,Bh){const xh=[];let Vh=0;for(const[kh,Oh]of hh.entries()){const vh=hh.length-kh-1,Zh=vh>0?Bh(vh).length+1:0;if(Vh+Oh.length+1+Zh>bh){const Vh=hh.length-kh;return 0===xh.length&&Bh(Vh).length>bh?[]:[...xh,Bh(Vh)]}xh.push(Oh),Vh+=Oh.length+1}return xh}const Ih=new Map([["tick","every game tick, many times a second"],["onPlayerJoin","when a player joins"],["onPlayerLeave","when a player leaves"],["onPlayerJump","when a player jumps"],["onRespawnRequest","when a player respawns"],["playerCommand","when a player types a /command"],["onPlayerChat","when a player chats"],["onPlayerAttemptChangeBlock","when a player tries to place or break a block"],["onPlayerChangeBlock","when a player places or breaks a block"],["onPlayerDropItem","when a player drops an item"],["onPlayerPickedUpItem","when a player picks up an item"],["onPlayerSelectInventorySlot","when a player picks a hotbar slot"],["onBlockStand","when a player stands on a block"],["onBlockStandStart","when a player steps onto a block"],["onBlockStandStop","when a player steps off a block"],["onPlayerCraft","when a player crafts"],["onPlayerOpenedChest","when a player opens a chest"],["onPlayerAttemptAltAction","when a player tries to right-click"],["onPlayerAltAction","when a player right-clicks"],["onPlayerClick","when a player clicks"],["onWorldChangeBlock","when a block changes"],["onPlayerAttack","when a player attacks"],["onPlayerDamagingOtherPlayer","when a player hits another player"],["onPlayerDamagingMob","when a player hits a mob"],["onMobDamagingPlayer","when a mob hits a player"],["onAttemptKillPlayer","when a player is about to die"],["onPlayerKilledOtherPlayer","when a player kills another player"],["onMobKilledPlayer","when a mob kills a player"],["onPlayerKilledMob","when a player kills a mob"],["onPlayerUsedThrowable","when a player throws something"],["onPlayerFinishChargingItem","when a player finishes eating or charging an item"],["onPlayerFinishQTE","when a player finishes a quick-time event"],["onPlayerToggledShopMenu","when a player opens or closes the shop"],["onPlayerBoughtShopItem","when a player buys from the shop"],["onPlayerPressedButton","when a player presses a custom button"],["onPlayerPlayedEmote","when a player emotes"],["onPlayerEnteredVehicle","when a player gets in a vehicle"],["onTouchscreenActionButton","when a player taps the touchscreen action button"],["onTaskClaimed","when a player claims a task"]]),Jh=[{callback:"onPlayerJoin",action:"joining",params:["playerId"]},{callback:"tick",action:"timers",params:[]},{callback:"onRespawnRequest",action:"respawning",params:["playerId"],pattern:/death|die|dead|respawn|void|lava|fall/i},{callback:"onPlayerKilledMob",action:"mob kills",params:["attackingPlayer","killedMob"],pattern:/mob|zombie|monster|boss/i},{callback:"onPlayerKilledOtherPlayer",action:"player kills",params:["attackingPlayer","killedPlayer"],pattern:/pvp|duel|player_?kill|elimination/i},{callback:"onPlayerChat",action:"only chat",params:["playerId","chatMessage"],isOnlyDefined:!0},{callback:"playerCommand",action:"only /commands",params:["playerId","command"],isOnlyDefined:!0}],Sh=Object.fromEntries(Jh.map((hh=>{let{callback:bh,params:Bh}=hh;return[bh,Bh]}))),ah=2;function Nh(hh,bh){const Bh=[];for(const xh of(null!==bh&&void 0!==bh?bh:[]).slice(0,ah)){if(null===xh)break;Bh.push(xh)}return 0===Bh.length?hh:`
+              `:KK}function bK(KK,wK,iK){const pK=[];let aK=0;for(const[AK,XK]of KK.entries()){const VK=KK.length-AK-1,rK=VK>0?iK(VK).length+1:0;if(aK+XK.length+1+rK>wK){const aK=KK.length-AK;return 0===pK.length&&iK(aK).length>wK?[]:[...pK,iK(aK)]}pK.push(XK),aK+=XK.length+1}return pK}const CK=new Map([["tick","every game tick, many times a second"],["onPlayerJoin","when a player joins"],["onPlayerLeave","when a player leaves"],["onPlayerJump","when a player jumps"],["onRespawnRequest","when a player respawns"],["playerCommand","when a player types a /command"],["onPlayerChat","when a player chats"],["onPlayerAttemptChangeBlock","when a player tries to place or break a block"],["onPlayerChangeBlock","when a player places or breaks a block"],["onPlayerDropItem","when a player drops an item"],["onPlayerPickedUpItem","when a player picks up an item"],["onPlayerSelectInventorySlot","when a player picks a hotbar slot"],["onBlockStand","when a player stands on a block"],["onBlockStandStart","when a player steps onto a block"],["onBlockStandStop","when a player steps off a block"],["onPlayerCraft","when a player crafts"],["onPlayerOpenedChest","when a player opens a chest"],["onPlayerAttemptAltAction","when a player tries to right-click"],["onPlayerAltAction","when a player right-clicks"],["onPlayerClick","when a player clicks"],["onWorldChangeBlock","when a block changes"],["onPlayerAttack","when a player attacks"],["onPlayerDamagingOtherPlayer","when a player hits another player"],["onPlayerDamagingMob","when a player hits a mob"],["onMobDamagingPlayer","when a mob hits a player"],["onAttemptKillPlayer","when a player is about to die"],["onPlayerKilledOtherPlayer","when a player kills another player"],["onMobKilledPlayer","when a mob kills a player"],["onPlayerKilledMob","when a player kills a mob"],["onPlayerUsedThrowable","when a player throws something"],["onPlayerFinishChargingItem","when a player finishes eating or charging an item"],["onPlayerFinishQTE","when a player finishes a quick-time event"],["onPlayerToggledShopMenu","when a player opens or closes the shop"],["onPlayerBoughtShopItem","when a player buys from the shop"],["onPlayerPressedButton","when a player presses a custom button"],["onPlayerPlayedEmote","when a player emotes"],["onPlayerEnteredVehicle","when a player gets in a vehicle"],["onTouchscreenActionButton","when a player taps the touchscreen action button"],["onTaskClaimed","when a player claims a task"]]),DK=[{callback:"onPlayerJoin",action:"joining",params:["playerId"]},{callback:"tick",action:"timers",params:[]},{callback:"onRespawnRequest",action:"respawning",params:["playerId"],pattern:/death|die|dead|respawn|void|lava|fall/i},{callback:"onPlayerKilledMob",action:"mob kills",params:["attackingPlayer","killedMob"],pattern:/mob|zombie|monster|boss/i},{callback:"onPlayerKilledOtherPlayer",action:"player kills",params:["attackingPlayer","killedPlayer"],pattern:/pvp|duel|player_?kill|elimination/i},{callback:"onPlayerChat",action:"only chat",params:["playerId","chatMessage"],isOnlyDefined:!0},{callback:"playerCommand",action:"only /commands",params:["playerId","command"],isOnlyDefined:!0}],JK=Object.fromEntries(DK.map((KK=>{let{callback:wK,params:iK}=KK;return[wK,iK]}))),MK=2;function OK(KK,wK){const iK=[];for(const pK of(null!==wK&&void 0!==wK?wK:[]).slice(0,MK)){if(null===pK)break;iK.push(pK)}return 0===iK.length?KK:`
               $ {
-                hh
+                KK
               }($ {
-                Bh.join(", ")
-              })`}function gh(hh,bh){let Bh=arguments.length>2&&void 0!==arguments[2]&&arguments[2];const xh=new Map(hh.callbacks.map((hh=>{let{name:bh,params:Bh}=hh;return[bh,Bh]}))),Vh=[...bh,...xh.keys()].join(" "),kh=Jh.filter((hh=>{let{callback:bh,pattern:kh,isOnlyDefined:Oh}=hh;return(!Bh||"tick"!==bh)&&(xh.has(bh)||!0!==Oh&&(void 0===kh||kh.test(Vh)))})),Oh=sh(hh),vh=kh.map((hh=>{let{callback:bh,action:Bh,params:Vh}=hh;const kh=xh.has(bh),vh=xh.get(bh),Zh=Nh(bh,kh?vh:Vh),Rh=kh&&0===(null===vh||void 0===vh?void 0:vh.length)&&Vh.length>0?`, add its parameter$ {
-                1 === Vh.length ? "" : "s"
+                iK.join(", ")
+              })`}function dK(KK,wK){let iK=arguments.length>2&&void 0!==arguments[2]&&arguments[2];const pK=new Map(KK.callbacks.map((KK=>{let{name:wK,params:iK}=KK;return[wK,iK]}))),aK=[...wK,...pK.keys()].join(" "),AK=DK.filter((KK=>{let{callback:wK,pattern:AK,isOnlyDefined:XK}=KK;return(!iK||"tick"!==wK)&&(pK.has(wK)||!0!==XK&&(void 0===AK||AK.test(aK)))})),XK=eK(KK),VK=AK.map((KK=>{let{callback:wK,action:iK,params:aK}=KK;const AK=pK.has(wK),VK=pK.get(wK),rK=OK(wK,AK?VK:aK),QK=AK&&0===(null===VK||void 0===VK?void 0:VK.length)&&aK.length>0?`, add its parameter$ {
+                1 === aK.length ? "" : "s"
               }
               $ {
-                Vh.join(", ")
+                aK.join(", ")
               }
               `:"";return`
               $ {
-                Zh
+                rK
               }($ {
-                  Bh
+                  iK
                 }
                 $ {
-                  kh || Oh ? "" : ", not in my code yet"
+                  AK || XK ? "" : ", not in my code yet"
                 }
                 $ {
-                  Rh
-                })`})),Zh=Bh?"Never put code in tick: it runs many times a second.":"Code in tick runs many times a second, with no player: prefer an event's callback, or loop over api.getPlayerIds() with a check.";return`
+                  QK
+                })`})),rK=iK?"Never put code in tick: it runs many times a second.":"Code in tick runs many times a second, with no player: prefer an event's callback, or loop over api.getPlayerIds() with a check.";return`
               Code goes in the callback
               for what it does, naming its parameters as here: $ {
-                vh.join(", ")
+                VK.join(", ")
               }.$ {
-                Zh
+                rK
               }
-              Prefer changing what my game already has: a callback, a message, a constant.World Code has no setTimeout: for an idea after some minutes, write no timer code; use a sign, a message on an event my game has, or a constant.Keep each player 's state keyed by player id, never one flag.`}const Fh=/past \d+k characters|don'
+              Prefer changing what my game already has: a callback, a message, a constant.World Code has no setTimeout: for an idea after some minutes, write no timer code; use a sign, a message on an event my game has, or a constant.Keep each player 's state keyed by player id, never one flag.`}const fK=/past \d+k characters|don'
               t parse / ;
 
-              function sh(hh) {
-                return hh.omitted.some((hh => Fh.test(hh)))
+              function eK(KK) {
+                return KK.omitted.some((KK => fK.test(KK)))
               }
-              const qh = new Set(["onPlayerJoin", "onPlayerLeave", "doPeriodicSave", "onClose"]), zh = /%|interval|Date\.now|elapsed|timer|every|lastLog|lastSave/i, ch = /snapshot|balance|heartbeat|periodic|autosave/i;
+              const oK = new Set(["onPlayerJoin", "onPlayerLeave", "doPeriodicSave", "onClose"]), FK = /%|interval|Date\.now|elapsed|timer|every|lastLog|lastSave/i, ZK = /snapshot|balance|heartbeat|periodic|autosave/i;
 
-              function Dh(hh, bh, Bh) {
-                var xh;
-                const Vh = (null !== (xh = null === Bh || void 0 === Bh ? void 0 : Bh.events) && void 0 !== xh ? xh : []).filter((bh => bh.isLiteralType && bh.eventType.toLowerCase() === hh.toLowerCase()));
-                return Vh.length > 0 && Vh.every((hh => {
+              function xK(KK, wK, iK) {
+                var pK;
+                const aK = (null !== (pK = null === iK || void 0 === iK ? void 0 : iK.events) && void 0 !== pK ? pK : []).filter((wK => wK.isLiteralType && wK.eventType.toLowerCase() === KK.toLowerCase()));
+                return aK.length > 0 && aK.every((KK => {
                   let {
-                    where: bh,
-                    guard: Bh
-                  } = hh;
-                  const xh = bh.split(" > ")[0];
-                  return qh.has(xh) || "tick" === bh && (null === Bh || zh.test(Bh))
-                })) ? "timed" : ch.test(hh) || ch.test(bh) ? "named" : null
+                    where: wK,
+                    guard: iK
+                  } = KK;
+                  const pK = wK.split(" > ")[0];
+                  return oK.has(pK) || "tick" === wK && (null === iK || FK.test(iK))
+                })) ? "timed" : ZK.test(KK) || ZK.test(wK) ? "named" : null
               }
 
-              function jh(hh) {
-                return `fires when: ${hh.where}${null===hh.guard?"":` if ${hh.guard}`}`
+              function yK(KK) {
+                return `fires when: ${KK.where}${null===KK.guard?"":` if ${KK.guard}`}`
               }
 
-              function eh(hh, bh, Bh) {
-                var Vh;
-                let Oh = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : bh.length;
-                const vh = hh => Math.floor(Bh * mh[hh]),
-                  Zh = [],
-                  Rh = hh.sources.map((hh => `${hh.name} (${Lh(hh.chars)} characters)`)),
-                  oh = `Code: ${Lh(hh.totalChars)} characters, ${hh.codeBlockCount} code block${1===hh.codeBlockCount?"":"s"}, ${hh.style}. Largest: ${Rh.join(", ")}.`;
-                Zh.push(ph(oh, vh("sources")));
-                const Wh = new Map;
-                for (const xh of hh.events) {
-                  var Th;
-                  const hh = xh.isLiteralType ? xh.eventType : `(${xh.eventType})`;
-                  Wh.set(hh, [...null !== (Th = Wh.get(hh)) && void 0 !== Th ? Th : [], xh])
+              function zK(KK, wK, iK) {
+                var aK;
+                let XK = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : wK.length;
+                const VK = KK => Math.floor(iK * uK[KK]),
+                  rK = [],
+                  QK = KK.sources.map((KK => `${KK.name} (${hK(KK.chars)} characters)`)),
+                  UK = `Code: ${hK(KK.totalChars)} characters, ${KK.codeBlockCount} code block${1===KK.codeBlockCount?"":"s"}, ${KK.style}. Largest: ${QK.join(", ")}.`;
+                rK.push(NK(UK, VK("sources")));
+                const vK = new Map;
+                for (const pK of KK.events) {
+                  var sK;
+                  const KK = pK.isLiteralType ? pK.eventType : `(${pK.eventType})`;
+                  vK.set(KK, [...null !== (sK = vK.get(KK)) && void 0 !== sK ? sK : [], pK])
                 }
-                const Hh = new Map([...Wh].map((hh => {
-                    let [bh, Bh] = hh;
-                    return [bh.toLowerCase(), {
-                      eventType: bh,
-                      events: Bh
+                const jK = new Map([...vK].map((KK => {
+                    let [wK, iK] = KK;
+                    return [wK.toLowerCase(), {
+                      eventType: wK,
+                      events: iK
                     }]
                   }))),
-                  th = new Set;
-                let fh = !1;
-                const Xh = hh => {
-                    const bh = Wh.has(hh) ? {
-                      eventType: hh,
-                      events: Wh.get(hh)
-                    } : Hh.get(hh.toLowerCase());
-                    return void 0 === bh ? fh = !0 : th.add(bh.eventType), bh
+                  tK = new Set;
+                let RK = !1;
+                const cK = KK => {
+                    const wK = vK.has(KK) ? {
+                      eventType: KK,
+                      events: vK.get(KK)
+                    } : jK.get(KK.toLowerCase());
+                    return void 0 === wK ? RK = !0 : tK.add(wK.eventType), wK
                   },
-                  Kh = bh.slice(0, Oh).map((hh => {
+                  PK = wK.slice(0, XK).map((KK => {
                     let {
-                      eventType: bh
-                    } = hh;
-                    const Bh = Xh(bh);
-                    return void 0 === Bh ? `- ${bh}: not in the current code` : `- ${bh}: ${function(hh){const bh=hh.map(jh),Bh=[...new Set(hh.flatMap((hh=>null===hh.numberExpression?[]:[hh.numberExpression])))],xh=[...new Set(hh.flatMap((hh=>null===hh.valueExpression?[]:[hh.valueExpression])))];return[...bh,...xh.length>0?[`value = ${xh.join(" or ")}`]:[],...Bh.length>0?[`number = ${Bh.join(" or ")}`]:[],...hh.some((hh=>!hh.hasPosition))?[]:["with a position"]].join("; ")}(Bh.events)}`
+                      eventType: wK
+                    } = KK;
+                    const iK = cK(wK);
+                    return void 0 === iK ? `- ${wK}: not in the current code` : `- ${wK}: ${function(KK){const wK=KK.map(yK),iK=[...new Set(KK.flatMap((KK=>null===KK.numberExpression?[]:[KK.numberExpression])))],pK=[...new Set(KK.flatMap((KK=>null===KK.valueExpression?[]:[KK.valueExpression])))];return[...wK,...pK.length>0?[`value = ${pK.join(" or ")}`]:[],...iK.length>0?[`number = ${iK.join(" or ")}`]:[],...KK.some((KK=>!KK.hasPosition))?[]:["with a position"]].join("; ")}(iK.events)}`
                   }));
                 for (const {
-                    eventType: xh
+                    eventType: pK
                   }
-                  of bh.slice(Oh)) Xh(xh);
-                Kh.length > 0 && Zh.push("Events in my data, and where my code sends them:", ...dh(Kh, vh("events"), (hh => `- and ${hh} more`)));
-                const Jh = [...Wh.keys()].filter((hh => !th.has(hh) && (!fh || Wh.get(hh).some((hh => hh.isLiteralType)))));
-                if (Jh.length > 0) {
-                  const hh = `Events my code already sends that my data doesn't show yet, so they are built already: ${Jh.join(", ")}.`;
-                  Zh.push(ph(hh, vh("codeOnlyEvents")))
+                  of wK.slice(XK)) cK(pK);
+                PK.length > 0 && rK.push("Events in my data, and where my code sends them:", ...bK(PK, VK("events"), (KK => `- and ${KK} more`)));
+                const DK = [...vK.keys()].filter((KK => !tK.has(KK) && (!RK || vK.get(KK).some((KK => KK.isLiteralType)))));
+                if (DK.length > 0) {
+                  const KK = `Events my code already sends that my data doesn't show yet, so they are built already: ${DK.join(", ")}.`;
+                  rK.push(NK(KK, VK("codeOnlyEvents")))
                 }
-                if (hh.analyticsHelpers.length > 0 && Zh.push(`My code sends events through its own function${1===hh.analyticsHelpers.length?"":"s"} ${hh.analyticsHelpers.join(", ")}.`), Zh.push(hh.tracksPlayerPositions ? "My code records where players are, for the heatmaps." : "My code doesn't record where players are."), hh.callbacks.length > 0) {
-                  const bh = `Game callbacks my code defines, with their parameters and what runs them, the largest first: ${hh.callbacks.map((hh=>{const bh=[Ih.get(hh.name),hh.chars>0?`${Lh(hh.chars)} characters`:void 0].filter((hh=>void 0!==hh)),Bh=Nh(hh.name,hh.params);return bh.length>0?`${Bh} (${bh.join(", ")})`:Bh})).join(", ")}.`;
-                  Zh.push(ph(bh, vh("callbacks")))
-                } else Zh.push("My code defines no game callbacks.");
-                const Sh = null !== (Vh = hh.messages) && void 0 !== Vh ? Vh : [];
-                let ah = vh("playerText");
-                if (Sh.length > 0) {
-                  const hh = [`${Ch} players, with where and its current line if known:`, ...dh(ih(Sh), Math.floor(Bh * wh), (hh => `- and ${hh} more`))];
-                  Zh.push(...hh), ah -= hh.join("\n").length + 1
+                if (KK.analyticsHelpers.length > 0 && rK.push(`My code sends events through its own function${1===KK.analyticsHelpers.length?"":"s"} ${KK.analyticsHelpers.join(", ")}.`), rK.push(KK.tracksPlayerPositions ? "My code records where players are, for the heatmaps." : "My code doesn't record where players are."), KK.callbacks.length > 0) {
+                  const wK = `Game callbacks my code defines, with their parameters and what runs them, the largest first: ${KK.callbacks.map((KK=>{const wK=[CK.get(KK.name),KK.chars>0?`${hK(KK.chars)} characters`:void 0].filter((KK=>void 0!==KK)),iK=OK(KK.name,KK.params);return wK.length>0?`${iK} (${wK.join(", ")})`:iK})).join(", ")}.`;
+                  rK.push(NK(wK, VK("callbacks")))
+                } else rK.push("My code defines no game callbacks.");
+                const JK = null !== (aK = KK.messages) && void 0 !== aK ? aK : [];
+                let MK = VK("playerText");
+                if (JK.length > 0) {
+                  const KK = [`${gK} players, with where and its current line if known:`, ...bK(IK(JK), Math.floor(iK * YK), (KK => `- and ${KK} more`))];
+                  rK.push(...KK), MK -= KK.join("\n").length + 1
                 }
-                const gh = Sh.map((hh => {
+                const dK = JK.map((KK => {
                     let {
-                      text: bh
-                    } = hh;
-                    return bh.toLowerCase()
+                      text: wK
+                    } = KK;
+                    return wK.toLowerCase()
                   })),
-                  Fh = hh.playerText.filter((hh => {
-                    const bh = hh.toLowerCase().trim();
-                    return !gh.some((hh => hh.includes(bh)))
-                  })).map((hh => `- ${JSON.stringify(nh(hh,lh))}`)),
-                  sh = Sh.length > 0 ? "Other text my game shows players:" : "Text my game shows players, the most useful first:";
-                Fh.length > 0 && ah > sh.length && Zh.push(sh, ...dh(Fh, ah, (hh => `- and ${hh} more`)));
-                const qh = 0 === hh.omitted.length ? null : ph(`Left out of this summary of my code: ${hh.omitted.join("; ")}.`, vh("notes")),
-                  zh = Bh - Zh.join("\n").length - 1 - (null === qh ? 0 : qh.length + 1);
-                return Zh.push(... function(hh, bh) {
-                  let Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : bh;
-                  const Vh = hh.map((hh => {
+                  fK = KK.playerText.filter((KK => {
+                    const wK = KK.toLowerCase().trim();
+                    return !dK.some((KK => KK.includes(wK)))
+                  })).map((KK => `- ${JSON.stringify(WK(KK,qK))}`)),
+                  eK = JK.length > 0 ? "Other text my game shows players:" : "Text my game shows players, the most useful first:";
+                fK.length > 0 && MK > eK.length && rK.push(eK, ...bK(fK, MK, (KK => `- and ${KK} more`)));
+                const oK = 0 === KK.omitted.length ? null : NK(`Left out of this summary of my code: ${KK.omitted.join("; ")}.`, VK("notes")),
+                  FK = iK - rK.join("\n").length - 1 - (null === oK ? 0 : oK.length + 1);
+                return rK.push(... function(KK, wK) {
+                  let iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : wK;
+                  const aK = KK.map((KK => {
                       let {
-                        name: bh,
-                        value: Bh,
-                        declaredWith: xh
-                      } = hh;
-                      const Vh = (0, kh.k)(bh);
-                      return null !== Vh ? `${Vh.object} { ${Vh.key}: ${Bh} }` : `${void 0===xh?"":`${xh} `}${bh} = ${Bh}`
+                        name: wK,
+                        value: iK,
+                        declaredWith: pK
+                      } = KK;
+                      const aK = (0, AK.k)(wK);
+                      return null !== aK ? `${aK.object} { ${aK.key}: ${iK} }` : `${void 0===pK?"":`${pK} `}${wK} = ${iK}`
                     })),
-                    Oh = hh.map((hh => void 0 === hh.usedIn ? null : (0, xh.h)(hh.name, hh.usedIn, hh.value))),
-                    vh = bh => null !== Oh[bh] ? 2 : Number(Yh.test(hh[bh].usedIn)),
-                    Zh = hh.map(((hh, bh) => ({
-                      index: bh,
-                      usedIn: hh.usedIn
-                    }))).filter((hh => {
+                    XK = KK.map((KK => void 0 === KK.usedIn ? null : (0, pK.d)(KK.name, KK.usedIn, KK.value))),
+                    VK = wK => null !== XK[wK] ? 2 : Number(LK.test(KK[wK].usedIn)),
+                    rK = KK.map(((KK, wK) => ({
+                      index: wK,
+                      usedIn: KK.usedIn
+                    }))).filter((KK => {
                       let {
-                        usedIn: bh
-                      } = hh;
-                      return void 0 !== bh
-                    })).sort(((hh, bh) => vh(hh.index) - vh(bh.index) || bh.index - hh.index)),
-                    Rh = "Constants my code is tuned by, each with the first code that reads it, which shows what a bigger or smaller number does:";
-                  for (let xh = 0; xh < Zh.length; xh++) {
-                    const Bh = new Set(Zh.slice(0, xh).map((hh => {
+                        usedIn: wK
+                      } = KK;
+                      return void 0 !== wK
+                    })).sort(((KK, wK) => VK(KK.index) - VK(wK.index) || wK.index - KK.index)),
+                    QK = "Constants my code is tuned by, each with the first code that reads it, which shows what a bigger or smaller number does:";
+                  for (let pK = 0; pK < rK.length; pK++) {
+                    const iK = new Set(rK.slice(0, pK).map((KK => {
                         let {
-                          index: bh
-                        } = hh;
-                        return bh
+                          index: wK
+                        } = KK;
+                        return wK
                       }))),
-                      kh = hh.map(((hh, bh) => {
-                        if (void 0 === hh.usedIn || Bh.has(bh)) return `- ${Vh[bh]}`;
-                        const xh = Oh[bh];
-                        return null === xh ? `- ${Vh[bh]}, used in: ${hh.usedIn}` : `- ${Vh[bh]}, used in: ${hh.usedIn.replace(/;$/,"")}. So ${xh}`
+                      AK = KK.map(((KK, wK) => {
+                        if (void 0 === KK.usedIn || iK.has(wK)) return `- ${aK[wK]}`;
+                        const pK = XK[wK];
+                        return null === pK ? `- ${aK[wK]}, used in: ${KK.usedIn}` : `- ${aK[wK]}, used in: ${KK.usedIn.replace(/;$/,"")}. So ${pK}`
                       }));
-                    if ([Rh, ...kh].join("\n").length <= bh) return [Rh, ...kh]
+                    if ([QK, ...AK].join("\n").length <= wK) return [QK, ...AK]
                   }
-                  const nh = dh(Vh, Math.min(bh, Bh) - 40, (hh => `and ${hh} more`));
-                  return 0 === nh.length ? [] : [`Constants my code is tuned by: ${yh(nh).join("; ")}.`]
-                }(hh.constants, Math.max(vh("constants"), Math.min(zh, Math.floor(Bh * Qh))), vh("constants"))), null !== qh && Zh.push(qh), Zh
+                  const WK = bK(aK, Math.min(wK, iK) - 40, (KK => `and ${KK} more`));
+                  return 0 === WK.length ? [] : [`Constants my code is tuned by: ${mK(WK).join("; ")}.`]
+                }(KK.constants, Math.max(VK("constants"), Math.min(FK, Math.floor(iK * HK))), VK("constants"))), null !== oK && rK.push(oK), rK
               }
-              const Gh = /^(.+?) \{ (.*) \}$/;
+              const SK = /^(.+?) \{ (.*) \}$/;
 
-              function yh(hh) {
-                const bh = [];
-                let Bh = null;
-                for (const Vh of hh) {
-                  var xh;
-                  const hh = Gh.exec(Vh);
-                  null === hh || (null === (xh = Bh) || void 0 === xh ? void 0 : xh.object) !== hh[1] ? (Bh = null === hh ? null : {
-                    object: hh[1],
-                    properties: [hh[2]]
-                  }, bh.push(Vh)) : (Bh.properties.push(hh[2]), bh[bh.length - 1] = `${Bh.object} { ${Bh.properties.join(", ")} }`)
+              function mK(KK) {
+                const wK = [];
+                let iK = null;
+                for (const aK of KK) {
+                  var pK;
+                  const KK = SK.exec(aK);
+                  null === KK || (null === (pK = iK) || void 0 === pK ? void 0 : pK.object) !== KK[1] ? (iK = null === KK ? null : {
+                    object: KK[1],
+                    properties: [KK[2]]
+                  }, wK.push(aK)) : (iK.properties.push(KK[2]), wK[wK.length - 1] = `${iK.object} { ${iK.properties.join(", ")} }`)
                 }
-                return bh
+                return wK
               }
-              const Ph = 8, rh = 4, Uh = 4, Ah = 60;
+              const TK = 8, GK = 4, EK = 4, kK = 60;
 
-              function Mh(hh, bh) {
-                var Bh, xh, kh;
-                const Oh = [],
-                  vh = bh.slice(0, Ph).map((hh => {
+              function lK(KK, wK) {
+                var iK, pK, AK;
+                const XK = [],
+                  VK = wK.slice(0, TK).map((KK => {
                     let {
-                      eventType: bh,
-                      values: Bh
-                    } = hh;
-                    const xh = (null !== Bh && void 0 !== Bh ? Bh : []).filter((hh => "" !== hh)),
-                      Vh = xh.slice(0, rh).join(", ");
-                    return 0 === xh.length ? bh : `${bh} (${Vh}${xh.length>rh?", \u2026":""})`
+                      eventType: wK,
+                      values: iK
+                    } = KK;
+                    const pK = (null !== iK && void 0 !== iK ? iK : []).filter((KK => "" !== KK)),
+                      aK = pK.slice(0, GK).join(", ");
+                    return 0 === pK.length ? wK : `${wK} (${aK}${pK.length>GK?", \u2026":""})`
                   })),
-                  Zh = new Set(bh.map((hh => {
+                  rK = new Set(wK.map((KK => {
                     let {
-                      eventType: bh
-                    } = hh;
-                    return bh.toLowerCase()
+                      eventType: wK
+                    } = KK;
+                    return wK.toLowerCase()
                   }))),
-                  Rh = (null !== (Bh = null === hh || void 0 === hh ? void 0 : hh.events) && void 0 !== Bh ? Bh : []).filter((hh => hh.isLiteralType && !Zh.has(hh.eventType.toLowerCase()))).map((hh => hh.eventType)),
-                  oh = [...vh, ...new Set(Rh)].slice(0, Ph + 2);
-                oh.length > 0 && Oh.push(`- Logs these custom events: ${oh.join(", ")}.`);
-                const Wh = (0, Vh.C)(hh);
-                if (null !== Wh && Oh.push(`- When a player joins (onPlayerJoin), my code already ${Wh}.`), null !== hh && 0 === (null !== (xh = null === (kh = hh.messages) || void 0 === kh ? void 0 : kh.length) && void 0 !== xh ? xh : 0)) {
-                  const bh = hh.playerText.slice(0, Uh).map((hh => JSON.stringify(nh(hh, Ah))));
-                  bh.length > 0 && Oh.push(`- Already shows players messages like ${bh.join(", ")}: an idea can change one, rather than add it again.`)
+                  QK = (null !== (iK = null === KK || void 0 === KK ? void 0 : KK.events) && void 0 !== iK ? iK : []).filter((KK => KK.isLiteralType && !rK.has(KK.eventType.toLowerCase()))).map((KK => KK.eventType)),
+                  UK = [...VK, ...new Set(QK)].slice(0, TK + 2);
+                UK.length > 0 && XK.push(`- Logs these custom events: ${UK.join(", ")}.`);
+                const vK = (0, aK.x)(KK);
+                if (null !== vK && XK.push(`- When a player joins (onPlayerJoin), my code already ${vK}.`), null !== KK && 0 === (null !== (pK = null === (AK = KK.messages) || void 0 === AK ? void 0 : AK.length) && void 0 !== pK ? pK : 0)) {
+                  const wK = KK.playerText.slice(0, EK).map((KK => JSON.stringify(WK(KK, kK))));
+                  wK.length > 0 && XK.push(`- Already shows players messages like ${wK.join(", ")}: an idea can change one, rather than add it again.`)
                 }
-                return Oh
+                return XK
               }
-            }, 10115: (hh, bh, Bh) => {
-              Bh.d(bh, {
-                b: () => Zh,
-                f: () => Ch,
-                j: () => fh,
-                k: () => vh,
-                o: () => Vh,
-                p: () => Oh,
-                s: () => Th,
-                t: () => nh,
-                v: () => Wh,
-                x: () => Rh
+            }, 10378: (KK, wK, iK) => {
+              iK.d(wK, {
+                d: () => rK,
+                f: () => gK,
+                i: () => RK,
+                k: () => VK,
+                l: () => aK,
+                n: () => XK,
+                r: () => sK,
+                u: () => WK,
+                v: () => vK,
+                x: () => QK
               });
-              const xh = [{
+              const pK = [{
                   call: 'api.sendMessage(playerId, "Text", { color: "gold" })',
                   does: "chat to one player"
                 }, {
@@ -946,248 +946,248 @@ export const modules = {
                   call: "api.getPlayerIds()",
                   does: "all players, for tick"
                 }],
-                Vh = new Set(xh.map((hh => {
+                aK = new Set(pK.map((KK => {
                   let {
-                    call: bh
-                  } = hh;
-                  return /^api\.(\w+)/.exec(bh)[1]
+                    call: wK
+                  } = KK;
+                  return /^api\.(\w+)/.exec(wK)[1]
                 }))),
-                kh = "Game API calls";
+                AK = "Game API calls";
 
-              function Oh() {
-                return [`${kh}, the only ones your code may use (playerId: the player, as my callback names it):`, ...xh.map((hh => {
+              function XK() {
+                return [`${AK}, the only ones your code may use (playerId: the player, as my callback names it):`, ...pK.map((KK => {
                   let {
-                    call: bh,
-                    does: Bh
-                  } = hh;
-                  return `- \`${bh}\`: ${Bh}`
+                    call: wK,
+                    does: iK
+                  } = KK;
+                  return `- \`${wK}\`: ${iK}`
                 }))]
               }
 
-              function vh(hh) {
-                const bh = hh.lastIndexOf(".");
-                return -1 === bh ? null : {
-                  object: hh.slice(0, bh),
-                  key: hh.slice(bh + 1)
+              function VK(KK) {
+                const wK = KK.lastIndexOf(".");
+                return -1 === wK ? null : {
+                  object: KK.slice(0, wK),
+                  key: KK.slice(wK + 1)
                 }
               }
 
-              function Zh(hh) {
-                const bh = new Map;
+              function rK(KK) {
+                const wK = new Map;
                 for (const {
-                    name: kh
+                    name: AK
                   }
-                  of hh) {
-                  var Bh, xh, Vh;
-                  const hh = null !== (Bh = null === (xh = vh(kh)) || void 0 === xh ? void 0 : xh.key) && void 0 !== Bh ? Bh : kh;
-                  bh.set(hh, (null !== (Vh = bh.get(hh)) && void 0 !== Vh ? Vh : 0) + 1)
+                  of KK) {
+                  var iK, pK, aK;
+                  const KK = null !== (iK = null === (pK = VK(AK)) || void 0 === pK ? void 0 : pK.key) && void 0 !== iK ? iK : AK;
+                  wK.set(KK, (null !== (aK = wK.get(KK)) && void 0 !== aK ? aK : 0) + 1)
                 }
-                return bh
+                return wK
               }
 
-              function Rh(hh, bh) {
-                var Bh;
-                const xh = null === (Bh = vh(hh)) || void 0 === Bh ? void 0 : Bh.key;
-                return void 0 !== xh && 1 === bh.get(xh) ? xh : null
+              function QK(KK, wK) {
+                var iK;
+                const pK = null === (iK = VK(KK)) || void 0 === iK ? void 0 : iK.key;
+                return void 0 !== pK && 1 === wK.get(pK) ? pK : null
               }
 
-              function nh(hh) {
-                const bh = hh.trim();
-                return /^[-+]?\d[\d_]*(?:\.\d+)?$/.test(bh) ? Number(bh.replace(/_/g, "")) : null
+              function WK(KK) {
+                const wK = KK.trim();
+                return /^[-+]?\d[\d_]*(?:\.\d+)?$/.test(wK) ? Number(wK.replace(/_/g, "")) : null
               }
 
-              function oh(hh) {
+              function UK(KK) {
                 const {
-                  name: bh,
-                  value: Bh,
-                  declaredWith: xh,
-                  isOwnLine: Vh
-                } = hh;
-                if (void 0 === xh || !0 !== Vh || Bh.includes("\u2026") || /^["'`]/.test(Bh)) return null;
-                const kh = vh(bh);
-                return null === kh ? `${xh} ${bh} = ${Bh}` : `${kh.key}: ${Bh},`
+                  name: wK,
+                  value: iK,
+                  declaredWith: pK,
+                  isOwnLine: aK
+                } = KK;
+                if (void 0 === pK || !0 !== aK || iK.includes("\u2026") || /^["'`]/.test(iK)) return null;
+                const AK = VK(wK);
+                return null === AK ? `${pK} ${wK} = ${iK}` : `${AK.key}: ${iK},`
               }
 
-              function Wh(hh) {
-                return null === hh || void 0 === hh ? null : new Map(hh.constants.flatMap((hh => {
-                  const bh = oh(hh);
-                  return null === bh ? [] : [
-                    [hh.name, bh]
+              function vK(KK) {
+                return null === KK || void 0 === KK ? null : new Map(KK.constants.flatMap((KK => {
+                  const wK = UK(KK);
+                  return null === wK ? [] : [
+                    [KK.name, wK]
                   ]
                 })))
               }
 
-              function Th(hh) {
-                const bh = oh(hh);
-                if (null === bh) return null;
-                const Bh = vh(hh.name);
-                return `current line \`${bh}\`${null===Bh?"":` inside \`${Bh.object}\``}`
+              function sK(KK) {
+                const wK = UK(KK);
+                if (null === wK) return null;
+                const iK = VK(KK.name);
+                return `current line \`${wK}\`${null===iK?"":` inside \`${iK.object}\``}`
               }
-              const Hh = /^(?:(const|let|var)\s+)?([A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)*)\s*[:=]\s*([-+\d.\s*/()_]*\d[-+\d.\s*/()_]*?)\s*[;,]?\s*(?:\/\/.*)?$/,
-                th = 200;
+              const jK = /^(?:(const|let|var)\s+)?([A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)*)\s*[:=]\s*([-+\d.\s*/()_]*\d[-+\d.\s*/()_]*?)\s*[;,]?\s*(?:\/\/.*)?$/,
+                tK = 200;
 
-              function fh(hh) {
-                const bh = hh.length > th ? null : Hh.exec(hh.trim());
-                return null === bh ? null : {
-                  path: bh[2],
-                  value: bh[3].trim()
+              function RK(KK) {
+                const wK = KK.length > tK ? null : jK.exec(KK.trim());
+                return null === wK ? null : {
+                  path: wK[2],
+                  value: wK[3].trim()
                 }
               }
-              const Xh = /replace the line `([A-Za-z_$][\w$]*)\s*:[^`]*`/i,
-                Kh = /replace the line `(const|let|var)\s+([A-Za-z_$][\w$]*)\s*=[^`]*`/i,
-                mh = /\binside `([A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)*)`/i,
-                wh = /replace the line `([A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)+)\s*=\s*([^`;]+?)\s*;?\s*`/i,
-                lh = /[A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)*/g;
+              const cK = /replace the line `([A-Za-z_$][\w$]*)\s*:[^`]*`/i,
+                PK = /replace the line `(const|let|var)\s+([A-Za-z_$][\w$]*)\s*=[^`]*`/i,
+                uK = /\binside `([A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)*)`/i,
+                YK = /replace the line `([A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)+)\s*=\s*([^`;]+?)\s*;?\s*`/i,
+                qK = /[A-Za-z_$][\w$]*(?:\.[A-Za-z_$][\w$]*)*/g;
 
-              function Ch(hh, bh, Bh, xh) {
-                var Vh, kh, Oh;
-                let Zh = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
-                const Rh = hh.split("\n").filter((hh => "" !== hh.trim())),
-                  nh = 1 === Rh.length ? Rh[0].trim() : "",
-                  oh = nh.length > th ? null : Hh.exec(nh);
-                if (null === oh) return {
-                  code: hh,
-                  where: bh
+              function gK(KK, wK, iK, pK) {
+                var aK, AK, XK;
+                let rK = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : null;
+                const QK = KK.split("\n").filter((KK => "" !== KK.trim())),
+                  WK = 1 === QK.length ? QK[0].trim() : "",
+                  UK = WK.length > tK ? null : jK.exec(WK);
+                if (null === UK) return {
+                  code: KK,
+                  where: wK
                 };
-                const [, Wh, Th, fh] = oh, Ch = vh(Th), Yh = null !== (Vh = null === Ch || void 0 === Ch ? void 0 : Ch.key) && void 0 !== Vh ? Vh : Th, Qh = `${Yh}: ${fh.trim()},`, Lh = null === bh || null === (kh = mh.exec(bh)) || void 0 === kh ? void 0 : kh[1];
-                if (null !== Ch && void 0 !== Lh && !ih(Lh, Ch.object)) return {
-                  code: hh,
-                  where: bh
+                const [, vK, sK, RK] = UK, gK = VK(sK), LK = null !== (aK = null === gK || void 0 === gK ? void 0 : gK.key) && void 0 !== aK ? aK : sK, HK = `${LK}: ${RK.trim()},`, hK = null === wK || null === (AK = uK.exec(wK)) || void 0 === AK ? void 0 : AK[1];
+                if (null !== gK && void 0 !== hK && !IK(hK, gK.object)) return {
+                  code: KK,
+                  where: wK
                 };
-                if (null !== bh && (null === (Oh = Xh.exec(bh)) || void 0 === Oh ? void 0 : Oh[1]) === Yh) return {
-                  code: Qh,
-                  where: bh
+                if (null !== wK && (null === (XK = cK.exec(wK)) || void 0 === XK ? void 0 : XK[1]) === LK) return {
+                  code: HK,
+                  where: wK
                 };
-                const ph = null === bh ? null : Kh.exec(bh);
-                if (null === Ch && void 0 === Wh && (null === ph || void 0 === ph ? void 0 : ph[2]) === Th) return {
-                  code: `${ph[1]} ${Th} = ${fh.trim()}`,
-                  where: bh
+                const NK = null === wK ? null : PK.exec(wK);
+                if (null === gK && void 0 === vK && (null === NK || void 0 === NK ? void 0 : NK[2]) === sK) return {
+                  code: `${NK[1]} ${sK} = ${RK.trim()}`,
+                  where: wK
                 };
-                if (null === Ch || !0 !== (null === Bh || void 0 === Bh ? void 0 : Bh.has(Th))) return {
-                  code: hh,
-                  where: bh
+                if (null === gK || !0 !== (null === iK || void 0 === iK ? void 0 : iK.has(sK))) return {
+                  code: KK,
+                  where: wK
                 };
-                if (!(null === bh || /\breplace the line\b/i.test(bh) || [...bh.matchAll(lh)].some((hh => {
-                    let [bh] = hh;
-                    return ih(bh, Ch.object)
+                if (!(null === wK || /\breplace the line\b/i.test(wK) || [...wK.matchAll(qK)].some((KK => {
+                    let [wK] = KK;
+                    return IK(wK, gK.object)
                   })))) return {
-                  code: hh,
-                  where: bh
+                  code: KK,
+                  where: wK
                 };
-                const dh = null === Zh || void 0 === Zh ? void 0 : Zh.get(Th),
-                  Ih = null === bh ? null : wh.exec(bh),
-                  Jh = void 0 !== dh && dh.startsWith(`${Yh}:`) ? dh : null !== Ih && Ih[1] === Th ? `${Yh}: ${Ih[2].trim()},` : null;
-                return null !== Jh ? {
-                  code: Qh,
-                  where: `${xh("Replace the line")} \`${Jh}\` ${xh("inside")} \`${Ch.object}\``
+                const bK = null === rK || void 0 === rK ? void 0 : rK.get(sK),
+                  CK = null === wK ? null : YK.exec(wK),
+                  DK = void 0 !== bK && bK.startsWith(`${LK}:`) ? bK : null !== CK && CK[1] === sK ? `${LK}: ${CK[2].trim()},` : null;
+                return null !== DK ? {
+                  code: HK,
+                  where: `${pK("Replace the line")} \`${DK}\` ${pK("inside")} \`${gK.object}\``
                 } : {
-                  code: Qh,
-                  where: void 0 === Lh ? `${xh("Replace the line starting")} \`${Yh}:\` ${xh("inside")} \`${Ch.object}\`` : bh
+                  code: HK,
+                  where: void 0 === hK ? `${pK("Replace the line starting")} \`${LK}:\` ${pK("inside")} \`${gK.object}\`` : wK
                 }
               }
 
-              function ih(hh, bh) {
-                return hh === bh || bh.startsWith(`${hh}.`)
+              function IK(KK, wK) {
+                return KK === wK || wK.startsWith(`${KK}.`)
               }
-            }, 10073: (hh, bh, Bh) => {
-              Bh.d(bh, {
-                A: () => mh,
-                D: () => lh,
-                H: () => Kh,
-                L: () => oh,
-                P: () => Rh,
-                Q: () => Th,
-                d: () => Hh,
-                e: () => vh,
-                h: () => Oh,
-                i: () => th,
-                k: () => Wh,
-                m: () => nh,
-                q: () => kh,
-                r: () => Vh,
-                t: () => wh,
-                v: () => Ch,
-                w: () => fh
+            }, 10318: (KK, wK, iK) => {
+              iK.d(wK, {
+                C: () => qK,
+                F: () => PK,
+                H: () => UK,
+                L: () => QK,
+                P: () => sK,
+                d: () => jK,
+                g: () => VK,
+                h: () => XK,
+                i: () => tK,
+                l: () => vK,
+                o: () => WK,
+                r: () => AK,
+                t: () => aK,
+                u: () => YK,
+                w: () => gK,
+                x: () => RK,
+                y: () => uK
               });
-              var xh = Bh(8471);
-              const Vh = 2e3,
-                kh = 2e4;
+              var pK = iK(8714);
+              const aK = 2e3,
+                AK = 2e4;
 
-              function Oh(hh) {
-                return hh.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
+              function XK(KK) {
+                return KK.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")
               }
 
-              function vh(hh) {
-                return hh.replace(/\$/g, "\\$")
+              function VK(KK) {
+                return KK.replace(/\$/g, "\\$")
               }
-              const Zh = /[.!?](?=\s|\*|_|$)|\n|$/g;
+              const rK = /[.!?](?=\s|\*|_|$)|\n|$/g;
 
-              function Rh(hh, bh) {
-                Zh.lastIndex = bh;
-                const Bh = Zh.exec(hh);
-                return Bh.index + Bh[0].length
-              }
-
-              function nh(hh) {
-                return (0, xh.z)(hh, /\s+/g, (0, xh.s)(".!?")).flatMap((hh => hh.split("\n")))
+              function QK(KK, wK) {
+                rK.lastIndex = wK;
+                const iK = rK.exec(KK);
+                return iK.index + iK[0].length
               }
 
-              function oh(hh, bh) {
-                let Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : bh;
-                const xh = [...hh.matchAll(/[.!?](?!\d)(?=\s|$)/g)].map((hh => hh.index)),
-                  Vh = xh.filter((hh => hh < bh)),
-                  kh = xh.find((hh => hh >= Bh));
-                return [0 === Vh.length ? 0 : Vh.at(-1) + 1, void 0 === kh ? hh.length : kh + 1]
+              function WK(KK) {
+                return (0, pK.s)(KK, /\s+/g, (0, pK.p)(".!?")).flatMap((KK => KK.split("\n")))
               }
 
-              function Wh(hh, bh) {
-                const Bh = hh.charCodeAt(bh - 1);
-                return hh.slice(0, bh > 0 && bh < hh.length && Bh >= 55296 && Bh <= 56319 ? bh - 1 : bh)
+              function UK(KK, wK) {
+                let iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : wK;
+                const pK = [...KK.matchAll(/[.!?](?!\d)(?=\s|$)/g)].map((KK => KK.index)),
+                  aK = pK.filter((KK => KK < wK)),
+                  AK = pK.find((KK => KK >= iK));
+                return [0 === aK.length ? 0 : aK.at(-1) + 1, void 0 === AK ? KK.length : AK + 1]
               }
 
-              function Th(hh, bh) {
-                return `${bh}${hh.replace(/\\/g,"\\\\").split(bh).join(`\\${bh}`)}${bh}`
+              function vK(KK, wK) {
+                const iK = KK.charCodeAt(wK - 1);
+                return KK.slice(0, wK > 0 && wK < KK.length && iK >= 55296 && iK <= 56319 ? wK - 1 : wK)
               }
 
-              function Hh(hh) {
-                return hh.charAt(0).toUpperCase() + hh.slice(1)
+              function sK(KK, wK) {
+                return `${wK}${KK.replace(/\\/g,"\\\\").split(wK).join(`\\${wK}`)}${wK}`
               }
 
-              function th(hh) {
-                return Math.round(hh).toLocaleString("en-US")
+              function jK(KK) {
+                return KK.charAt(0).toUpperCase() + KK.slice(1)
               }
 
-              function fh(hh) {
-                return hh.replace(/([a-z\d])([A-Z])/g, "$1 $2").toLowerCase().split(/[^a-z\d]+/).filter((hh => "" !== hh))
-              }
-              const Xh = 3;
-
-              function Kh(hh, bh) {
-                return fh(hh).filter((hh => hh.length >= Xh && !/\d/.test(hh))).map((hh => `${hh} ${bh}`))
+              function tK(KK) {
+                return Math.round(KK).toLocaleString("en-US")
               }
 
-              function mh(hh) {
-                return hh.split(/[\s:_]+/).filter((hh => "" !== hh)).map(Oh).join("[`:_\\s]+")
+              function RK(KK) {
+                return KK.replace(/([a-z\d])([A-Z])/g, "$1 $2").toLowerCase().split(/[^a-z\d]+/).filter((KK => "" !== KK))
+              }
+              const cK = 3;
+
+              function PK(KK, wK) {
+                return RK(KK).filter((KK => KK.length >= cK && !/\d/.test(KK))).map((KK => `${KK} ${wK}`))
               }
 
-              function wh(hh) {
-                return fh(hh.split(".").pop())
+              function uK(KK) {
+                return KK.split(/[\s:_]+/).filter((KK => "" !== KK)).map(XK).join("[`:_\\s]+")
               }
 
-              function lh(hh) {
-                return hh.replace(/([a-z0-9])([A-Z])/g, "$1 $2").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim()
+              function YK(KK) {
+                return RK(KK.split(".").pop())
               }
 
-              function Ch(hh) {
-                let bh = null;
+              function qK(KK) {
+                return KK.replace(/([a-z0-9])([A-Z])/g, "$1 $2").toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ").trim()
+              }
+
+              function gK(KK) {
+                let wK = null;
                 return () => {
-                  const Bh = bh ??= hh();
-                  return Bh.catch((() => {
-                    bh === Bh && (bh = null)
-                  })), Bh
+                  const iK = wK ??= KK();
+                  return iK.catch((() => {
+                    wK === iK && (wK = null)
+                  })), iK
                 }
               }
             }
           };
           Object.freeze(modules);
-          for (const hh in modules) Object.freeze(modules[hh]);
+          for (const KK in modules) Object.freeze(modules[KK]);

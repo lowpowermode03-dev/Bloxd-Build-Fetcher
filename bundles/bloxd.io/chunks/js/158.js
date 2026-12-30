@@ -1,173 +1,173 @@
 export const id = 158;
 export const ids = [158];
 export const modules = {
-  10957: (hh, bh, Bh) => {
-    function xh(hh) {
-      return xh = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(hh) {
-        return typeof hh
-      } : function(hh) {
-        return hh && "function" == typeof Symbol && hh.constructor === Symbol && hh !== Symbol.prototype ? "symbol" : typeof hh
-      }, xh(hh)
+  11270: (KK, wK, iK) => {
+    function pK(KK) {
+      return pK = "function" == typeof Symbol && "symbol" == typeof Symbol.iterator ? function(KK) {
+        return typeof KK
+      } : function(KK) {
+        return KK && "function" == typeof Symbol && KK.constructor === Symbol && KK !== Symbol.prototype ? "symbol" : typeof KK
+      }, pK(KK)
     }
-    Object.defineProperty(bh, "__esModule", {
+    Object.defineProperty(wK, "__esModule", {
       value: !0
-    }), bh.default = void 0;
-    var Vh = oh(Bh(1326)),
-      kh = function(hh, bh) {
-        if (!bh && hh && hh.__esModule) return hh;
-        if (null === hh || "object" !== xh(hh) && "function" !== typeof hh) return {
-          default: hh
+    }), wK.default = void 0;
+    var aK = UK(iK(1340)),
+      AK = function(KK, wK) {
+        if (!wK && KK && KK.__esModule) return KK;
+        if (null === KK || "object" !== pK(KK) && "function" !== typeof KK) return {
+          default: KK
         };
-        var Bh = nh(bh);
-        if (Bh && Bh.has(hh)) return Bh.get(hh);
-        var Vh = {},
-          kh = Object.defineProperty && Object.getOwnPropertyDescriptor;
-        for (var Oh in hh)
-          if ("default" !== Oh && Object.prototype.hasOwnProperty.call(hh, Oh)) {
-            var vh = kh ? Object.getOwnPropertyDescriptor(hh, Oh) : null;
-            vh && (vh.get || vh.set) ? Object.defineProperty(Vh, Oh, vh) : Vh[Oh] = hh[Oh]
-          } Vh.default = hh, Bh && Bh.set(hh, Vh);
-        return Vh
-      }(Bh(52)),
-      Oh = oh(Bh(8568)),
-      vh = oh(Bh(10963)),
-      Zh = Bh(10972),
-      Rh = Bh(1364);
+        var iK = WK(wK);
+        if (iK && iK.has(KK)) return iK.get(KK);
+        var aK = {},
+          AK = Object.defineProperty && Object.getOwnPropertyDescriptor;
+        for (var XK in KK)
+          if ("default" !== XK && Object.prototype.hasOwnProperty.call(KK, XK)) {
+            var VK = AK ? Object.getOwnPropertyDescriptor(KK, XK) : null;
+            VK && (VK.get || VK.set) ? Object.defineProperty(aK, XK, VK) : aK[XK] = KK[XK]
+          } aK.default = KK, iK && iK.set(KK, aK);
+        return aK
+      }(iK(59)),
+      XK = UK(iK(8815)),
+      VK = UK(iK(11273)),
+      rK = iK(11278),
+      QK = iK(1368);
 
-    function nh(hh) {
+    function WK(KK) {
       if ("function" !== typeof WeakMap) return null;
-      var bh = new WeakMap,
-        Bh = new WeakMap;
-      return (nh = function(hh) {
-        return hh ? Bh : bh
-      })(hh)
+      var wK = new WeakMap,
+        iK = new WeakMap;
+      return (WK = function(KK) {
+        return KK ? iK : wK
+      })(KK)
     }
 
-    function oh(hh) {
-      return hh && hh.__esModule ? hh : {
-        default: hh
+    function UK(KK) {
+      return KK && KK.__esModule ? KK : {
+        default: KK
       }
     }
 
-    function Wh(hh, bh) {
-      var Bh = "undefined" !== typeof Symbol && hh[Symbol.iterator] || hh["@@iterator"];
-      if (!Bh) {
-        if (Array.isArray(hh) || (Bh = function(hh, bh) {
-            if (!hh) return;
-            if ("string" === typeof hh) return Th(hh, bh);
-            var Bh = Object.prototype.toString.call(hh).slice(8, -1);
-            "Object" === Bh && hh.constructor && (Bh = hh.constructor.name);
-            if ("Map" === Bh || "Set" === Bh) return Array.from(hh);
-            if ("Arguments" === Bh || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(Bh)) return Th(hh, bh)
-          }(hh)) || bh && hh && "number" === typeof hh.length) {
-          Bh && (hh = Bh);
-          var xh = 0,
-            Vh = function() {};
+    function vK(KK, wK) {
+      var iK = "undefined" !== typeof Symbol && KK[Symbol.iterator] || KK["@@iterator"];
+      if (!iK) {
+        if (Array.isArray(KK) || (iK = function(KK, wK) {
+            if (!KK) return;
+            if ("string" === typeof KK) return sK(KK, wK);
+            var iK = Object.prototype.toString.call(KK).slice(8, -1);
+            "Object" === iK && KK.constructor && (iK = KK.constructor.name);
+            if ("Map" === iK || "Set" === iK) return Array.from(KK);
+            if ("Arguments" === iK || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(iK)) return sK(KK, wK)
+          }(KK)) || wK && KK && "number" === typeof KK.length) {
+          iK && (KK = iK);
+          var pK = 0,
+            aK = function() {};
           return {
-            s: Vh,
+            s: aK,
             n: function() {
-              return xh >= hh.length ? {
+              return pK >= KK.length ? {
                 done: !0
               } : {
                 done: !1,
-                value: hh[xh++]
+                value: KK[pK++]
               }
             },
-            e: function(hh) {
-              throw hh
+            e: function(KK) {
+              throw KK
             },
-            f: Vh
+            f: aK
           }
         }
         throw new TypeError("Invalid attempt to iterate non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.")
       }
-      var kh, Oh = !0,
-        vh = !1;
+      var AK, XK = !0,
+        VK = !1;
       return {
         s: function() {
-          Bh = Bh.call(hh)
+          iK = iK.call(KK)
         },
         n: function() {
-          var hh = Bh.next();
-          return Oh = hh.done, hh
+          var KK = iK.next();
+          return XK = KK.done, KK
         },
-        e: function(hh) {
-          vh = !0, kh = hh
+        e: function(KK) {
+          VK = !0, AK = KK
         },
         f: function() {
           try {
-            Oh || null == Bh.return || Bh.return()
+            XK || null == iK.return || iK.return()
           } finally {
-            if (vh) throw kh
+            if (VK) throw AK
           }
         }
       }
     }
 
-    function Th(hh, bh) {
-      (null == bh || bh > hh.length) && (bh = hh.length);
-      for (var Bh = 0, xh = new Array(bh); Bh < bh; Bh++) xh[Bh] = hh[Bh];
-      return xh
+    function sK(KK, wK) {
+      (null == wK || wK > KK.length) && (wK = KK.length);
+      for (var iK = 0, pK = new Array(wK); iK < wK; iK++) pK[iK] = KK[iK];
+      return pK
     }
 
-    function Hh(hh, bh) {
-      for (var Bh = 0; Bh < bh.length; Bh++) {
-        var xh = bh[Bh];
-        xh.enumerable = xh.enumerable || !1, xh.configurable = !0, "value" in xh && (xh.writable = !0), Object.defineProperty(hh, xh.key, xh)
+    function jK(KK, wK) {
+      for (var iK = 0; iK < wK.length; iK++) {
+        var pK = wK[iK];
+        pK.enumerable = pK.enumerable || !1, pK.configurable = !0, "value" in pK && (pK.writable = !0), Object.defineProperty(KK, pK.key, pK)
       }
     }
 
-    function th(hh, bh) {
-      return th = Object.setPrototypeOf || function(hh, bh) {
-        return hh.__proto__ = bh, hh
-      }, th(hh, bh)
+    function tK(KK, wK) {
+      return tK = Object.setPrototypeOf || function(KK, wK) {
+        return KK.__proto__ = wK, KK
+      }, tK(KK, wK)
     }
 
-    function fh(hh) {
-      var bh = function() {
+    function RK(KK) {
+      var wK = function() {
         if ("undefined" === typeof Reflect || !Reflect.construct) return !1;
         if (Reflect.construct.sham) return !1;
         if ("function" === typeof Proxy) return !0;
         try {
           return Boolean.prototype.valueOf.call(Reflect.construct(Boolean, [], (function() {}))), !0
-        } catch (hh) {
+        } catch (KK) {
           return !1
         }
       }();
       return function() {
-        var Bh, Vh = Kh(hh);
-        if (bh) {
-          var kh = Kh(this).constructor;
-          Bh = Reflect.construct(Vh, arguments, kh)
-        } else Bh = Vh.apply(this, arguments);
-        return function(hh, bh) {
-          if (bh && ("object" === xh(bh) || "function" === typeof bh)) return bh;
-          if (void 0 !== bh) throw new TypeError("Derived constructors may only return object or undefined");
-          return Xh(hh)
-        }(this, Bh)
+        var iK, aK = PK(KK);
+        if (wK) {
+          var AK = PK(this).constructor;
+          iK = Reflect.construct(aK, arguments, AK)
+        } else iK = aK.apply(this, arguments);
+        return function(KK, wK) {
+          if (wK && ("object" === pK(wK) || "function" === typeof wK)) return wK;
+          if (void 0 !== wK) throw new TypeError("Derived constructors may only return object or undefined");
+          return cK(KK)
+        }(this, iK)
       }
     }
 
-    function Xh(hh) {
-      if (void 0 === hh) throw new ReferenceError("this hasn't been initialised - super() hasn't been called");
-      return hh
+    function cK(KK) {
+      if (void 0 === KK) throw new ReferenceError("this hasn't been initialised - super() hasn't been called");
+      return KK
     }
 
-    function Kh(hh) {
-      return Kh = Object.setPrototypeOf ? Object.getPrototypeOf : function(hh) {
-        return hh.__proto__ || Object.getPrototypeOf(hh)
-      }, Kh(hh)
+    function PK(KK) {
+      return PK = Object.setPrototypeOf ? Object.getPrototypeOf : function(KK) {
+        return KK.__proto__ || Object.getPrototypeOf(KK)
+      }, PK(KK)
     }
 
-    function mh(hh, bh, Bh) {
-      return bh in hh ? Object.defineProperty(hh, bh, {
-        value: Bh,
+    function uK(KK, wK, iK) {
+      return wK in KK ? Object.defineProperty(KK, wK, {
+        value: iK,
         enumerable: !0,
         configurable: !0,
         writable: !0
-      }) : hh[bh] = Bh, hh
+      }) : KK[wK] = iK, KK
     }
-    var wh = {
+    var YK = {
         orientation: {
           horizontal: {
             dimension: "width",
@@ -183,258 +183,258 @@ export const modules = {
           }
         }
       },
-      lh = function(hh) {
-        ! function(hh, bh) {
-          if ("function" !== typeof bh && null !== bh) throw new TypeError("Super expression must either be null or a function");
-          Object.defineProperty(hh, "prototype", {
-            value: Object.create(bh && bh.prototype, {
+      qK = function(KK) {
+        ! function(KK, wK) {
+          if ("function" !== typeof wK && null !== wK) throw new TypeError("Super expression must either be null or a function");
+          Object.defineProperty(KK, "prototype", {
+            value: Object.create(wK && wK.prototype, {
               constructor: {
-                value: hh,
+                value: KK,
                 writable: !0,
                 configurable: !0
               }
             }),
             writable: !1
-          }), bh && th(hh, bh)
-        }(Oh, hh);
-        var bh, Bh, xh, kh = fh(Oh);
+          }), wK && tK(KK, wK)
+        }(XK, KK);
+        var wK, iK, pK, AK = RK(XK);
 
-        function Oh(hh, bh) {
-          var Bh;
-          return function(hh, bh) {
-            if (!(hh instanceof bh)) throw new TypeError("Cannot call a class as a function")
-          }(this, Oh), mh(Xh(Bh = kh.call(this, hh, bh)), "handleFormat", (function(hh) {
-            var bh = Bh.props.format;
-            return bh ? bh(hh) : hh
-          })), mh(Xh(Bh), "handleUpdate", (function() {
-            if (Bh.slider) {
-              var hh = Bh.props.orientation,
-                bh = (0, Zh.capitalize)(wh.orientation[hh].dimension),
-                xh = Bh.slider["offset".concat(bh)],
-                Vh = Bh.handle["offset".concat(bh)];
-              Bh.setState({
-                limit: xh - Vh,
-                grab: Vh / 2
+        function XK(KK, wK) {
+          var iK;
+          return function(KK, wK) {
+            if (!(KK instanceof wK)) throw new TypeError("Cannot call a class as a function")
+          }(this, XK), uK(cK(iK = AK.call(this, KK, wK)), "handleFormat", (function(KK) {
+            var wK = iK.props.format;
+            return wK ? wK(KK) : KK
+          })), uK(cK(iK), "handleUpdate", (function() {
+            if (iK.slider) {
+              var KK = iK.props.orientation,
+                wK = (0, rK.capitalize)(YK.orientation[KK].dimension),
+                pK = iK.slider["offset".concat(wK)],
+                aK = iK.handle["offset".concat(wK)];
+              iK.setState({
+                limit: pK - aK,
+                grab: aK / 2
               })
             }
-          })), mh(Xh(Bh), "handleStart", (function(hh) {
-            var bh = Bh.props.onChangeStart;
-            document.addEventListener("mousemove", Bh.handleDrag), document.addEventListener("mouseup", Bh.handleEnd), Bh.setState({
+          })), uK(cK(iK), "handleStart", (function(KK) {
+            var wK = iK.props.onChangeStart;
+            document.addEventListener("mousemove", iK.handleDrag), document.addEventListener("mouseup", iK.handleEnd), iK.setState({
               active: !0
             }, (function() {
-              bh && bh(hh)
+              wK && wK(KK)
             }))
-          })), mh(Xh(Bh), "handleDrag", (function(hh) {
-            hh.stopPropagation();
-            var bh = Bh.props.onChange,
-              xh = hh.target,
-              Vh = xh.className,
-              kh = xh.classList,
-              Oh = xh.dataset;
-            if (bh && "rangeslider__labels" !== Vh) {
-              var vh = Bh.position(hh);
-              kh && kh.contains("rangeslider__label-item") && Oh.value && (vh = parseFloat(Oh.value)), bh && bh(vh, hh)
+          })), uK(cK(iK), "handleDrag", (function(KK) {
+            KK.stopPropagation();
+            var wK = iK.props.onChange,
+              pK = KK.target,
+              aK = pK.className,
+              AK = pK.classList,
+              XK = pK.dataset;
+            if (wK && "rangeslider__labels" !== aK) {
+              var VK = iK.position(KK);
+              AK && AK.contains("rangeslider__label-item") && XK.value && (VK = parseFloat(XK.value)), wK && wK(VK, KK)
             }
-          })), mh(Xh(Bh), "handleEnd", (function(hh) {
-            var bh = Bh.props.onChangeComplete;
-            Bh.setState({
+          })), uK(cK(iK), "handleEnd", (function(KK) {
+            var wK = iK.props.onChangeComplete;
+            iK.setState({
               active: !1
             }, (function() {
-              bh && bh(hh)
-            })), document.removeEventListener("mousemove", Bh.handleDrag), document.removeEventListener("mouseup", Bh.handleEnd)
-          })), mh(Xh(Bh), "handleKeyDown", (function(hh) {
-            hh.preventDefault();
-            var bh, xh = hh.keyCode,
-              Vh = Bh.props,
-              kh = Vh.value,
-              Oh = Vh.min,
-              vh = Vh.max,
-              Zh = Vh.step,
-              Rh = Vh.onChange;
-            switch (xh) {
+              wK && wK(KK)
+            })), document.removeEventListener("mousemove", iK.handleDrag), document.removeEventListener("mouseup", iK.handleEnd)
+          })), uK(cK(iK), "handleKeyDown", (function(KK) {
+            KK.preventDefault();
+            var wK, pK = KK.keyCode,
+              aK = iK.props,
+              AK = aK.value,
+              XK = aK.min,
+              VK = aK.max,
+              rK = aK.step,
+              QK = aK.onChange;
+            switch (pK) {
               case 38:
               case 39:
-                bh = kh + Zh > vh ? vh : kh + Zh, Rh && Rh(bh, hh);
+                wK = AK + rK > VK ? VK : AK + rK, QK && QK(wK, KK);
                 break;
               case 37:
               case 40:
-                bh = kh - Zh < Oh ? Oh : kh - Zh, Rh && Rh(bh, hh)
+                wK = AK - rK < XK ? XK : AK - rK, QK && QK(wK, KK)
             }
-          })), mh(Xh(Bh), "getPositionFromValue", (function(hh) {
-            var bh = Bh.state.limit,
-              xh = Bh.props,
-              Vh = xh.min,
-              kh = (hh - Vh) / (xh.max - Vh);
-            return Math.round(kh * bh)
-          })), mh(Xh(Bh), "getValueFromPosition", (function(hh) {
-            var bh = Bh.state.limit,
-              xh = Bh.props,
-              Vh = xh.orientation,
-              kh = xh.min,
-              Oh = xh.max,
-              vh = xh.step,
-              Rh = (0, Zh.clamp)(hh, 0, bh) / (bh || 1),
-              nh = vh * Math.round(Rh * (Oh - kh) / vh),
-              oh = "horizontal" === Vh ? nh + kh : Oh - nh;
-            return (0, Zh.clamp)(oh, kh, Oh)
-          })), mh(Xh(Bh), "position", (function(hh) {
-            var bh = Bh.state.grab,
-              xh = Bh.props,
-              Vh = xh.orientation,
-              kh = xh.reverse,
-              Oh = Bh.slider,
-              vh = wh.orientation[Vh].coordinate,
-              Rh = kh ? wh.orientation[Vh].reverseDirection : wh.orientation[Vh].direction,
-              nh = "client".concat((0, Zh.capitalize)(vh)),
-              oh = hh.touches ? hh.touches[0][nh] : hh[nh],
-              Wh = Oh.getBoundingClientRect()[Rh],
-              Th = kh ? Wh - oh - bh : oh - Wh - bh;
-            return Bh.getValueFromPosition(Th)
-          })), mh(Xh(Bh), "coordinates", (function(hh) {
-            var bh = Bh.state,
-              xh = bh.limit,
-              Vh = bh.grab,
-              kh = Bh.props.orientation,
-              Oh = Bh.getValueFromPosition(hh),
-              vh = Bh.getPositionFromValue(Oh),
-              Zh = "horizontal" === kh ? vh + Vh : vh;
+          })), uK(cK(iK), "getPositionFromValue", (function(KK) {
+            var wK = iK.state.limit,
+              pK = iK.props,
+              aK = pK.min,
+              AK = (KK - aK) / (pK.max - aK);
+            return Math.round(AK * wK)
+          })), uK(cK(iK), "getValueFromPosition", (function(KK) {
+            var wK = iK.state.limit,
+              pK = iK.props,
+              aK = pK.orientation,
+              AK = pK.min,
+              XK = pK.max,
+              VK = pK.step,
+              QK = (0, rK.clamp)(KK, 0, wK) / (wK || 1),
+              WK = VK * Math.round(QK * (XK - AK) / VK),
+              UK = "horizontal" === aK ? WK + AK : XK - WK;
+            return (0, rK.clamp)(UK, AK, XK)
+          })), uK(cK(iK), "position", (function(KK) {
+            var wK = iK.state.grab,
+              pK = iK.props,
+              aK = pK.orientation,
+              AK = pK.reverse,
+              XK = iK.slider,
+              VK = YK.orientation[aK].coordinate,
+              QK = AK ? YK.orientation[aK].reverseDirection : YK.orientation[aK].direction,
+              WK = "client".concat((0, rK.capitalize)(VK)),
+              UK = KK.touches ? KK.touches[0][WK] : KK[WK],
+              vK = XK.getBoundingClientRect()[QK],
+              sK = AK ? vK - UK - wK : UK - vK - wK;
+            return iK.getValueFromPosition(sK)
+          })), uK(cK(iK), "coordinates", (function(KK) {
+            var wK = iK.state,
+              pK = wK.limit,
+              aK = wK.grab,
+              AK = iK.props.orientation,
+              XK = iK.getValueFromPosition(KK),
+              VK = iK.getPositionFromValue(XK),
+              rK = "horizontal" === AK ? VK + aK : VK;
             return {
-              fill: "horizontal" === kh ? Zh : xh - Zh,
-              handle: Zh,
-              label: Zh
+              fill: "horizontal" === AK ? rK : pK - rK,
+              handle: rK,
+              label: rK
             }
-          })), mh(Xh(Bh), "renderLabels", (function(hh) {
-            return (0, Rh.jsx)("ul", {
-              ref: function(hh) {
-                Bh.labels = hh
+          })), uK(cK(iK), "renderLabels", (function(KK) {
+            return (0, QK.jsx)("ul", {
+              ref: function(KK) {
+                iK.labels = KK
               },
-              className: (0, Vh.default)("rangeslider__labels"),
-              children: hh
+              className: (0, aK.default)("rangeslider__labels"),
+              children: KK
             })
-          })), Bh.state = {
+          })), iK.state = {
             active: !1,
             limit: 0,
             grab: 0
-          }, Bh
+          }, iK
         }
-        return bh = Oh, (Bh = [{
+        return wK = XK, (iK = [{
           key: "componentDidMount",
           value: function() {
-            this.handleUpdate(), new vh.default(this.handleUpdate).observe(this.slider)
+            this.handleUpdate(), new VK.default(this.handleUpdate).observe(this.slider)
           }
         }, {
           key: "render",
           value: function() {
-            var hh = this,
-              bh = this.props,
-              Bh = bh.value,
-              xh = bh.orientation,
-              kh = bh.className,
-              Oh = bh.tooltip,
-              vh = bh.reverse,
-              Zh = bh.labels,
-              nh = bh.min,
-              oh = bh.max,
-              Th = bh.handleLabel,
-              Hh = this.state.active,
-              th = wh.orientation[xh].dimension,
-              fh = vh ? wh.orientation[xh].reverseDirection : wh.orientation[xh].direction,
-              Xh = this.getPositionFromValue(Bh),
-              Kh = this.coordinates(Xh),
-              lh = mh({}, th, "".concat(Kh.fill, "px")),
-              Ch = mh({}, fh, "".concat(Kh.handle, "px")),
-              ih = Oh && Hh,
-              Yh = [],
-              Qh = Object.keys(Zh);
-            if (Qh.length > 0) {
-              var Lh, ph = Wh(Qh = Qh.sort((function(hh, bh) {
-                return vh ? hh - bh : bh - hh
+            var KK = this,
+              wK = this.props,
+              iK = wK.value,
+              pK = wK.orientation,
+              AK = wK.className,
+              XK = wK.tooltip,
+              VK = wK.reverse,
+              rK = wK.labels,
+              WK = wK.min,
+              UK = wK.max,
+              sK = wK.handleLabel,
+              jK = this.state.active,
+              tK = YK.orientation[pK].dimension,
+              RK = VK ? YK.orientation[pK].reverseDirection : YK.orientation[pK].direction,
+              cK = this.getPositionFromValue(iK),
+              PK = this.coordinates(cK),
+              qK = uK({}, tK, "".concat(PK.fill, "px")),
+              gK = uK({}, RK, "".concat(PK.handle, "px")),
+              IK = XK && jK,
+              LK = [],
+              HK = Object.keys(rK);
+            if (HK.length > 0) {
+              var hK, NK = vK(HK = HK.sort((function(KK, wK) {
+                return VK ? KK - wK : wK - KK
               })));
               try {
-                for (ph.s(); !(Lh = ph.n()).done;) {
-                  var dh = Lh.value,
-                    Ih = this.getPositionFromValue(dh),
-                    Jh = this.coordinates(Ih),
-                    Sh = mh({}, fh, "".concat(Jh.label, "px"));
-                  Yh.push((0, Rh.jsx)("li", {
-                    className: (0, Vh.default)("rangeslider__label-item"),
-                    "data-value": dh,
+                for (NK.s(); !(hK = NK.n()).done;) {
+                  var bK = hK.value,
+                    CK = this.getPositionFromValue(bK),
+                    DK = this.coordinates(CK),
+                    JK = uK({}, RK, "".concat(DK.label, "px"));
+                  LK.push((0, QK.jsx)("li", {
+                    className: (0, aK.default)("rangeslider__label-item"),
+                    "data-value": bK,
                     onMouseDown: this.handleDrag,
                     onTouchStart: this.handleStart,
                     onTouchEnd: this.handleEnd,
-                    style: Sh,
-                    children: this.props.labels[dh]
-                  }, dh))
+                    style: JK,
+                    children: this.props.labels[bK]
+                  }, bK))
                 }
-              } catch (ah) {
-                ph.e(ah)
+              } catch (MK) {
+                NK.e(MK)
               } finally {
-                ph.f()
+                NK.f()
               }
             }
-            return (0, Rh.jsxs)("div", {
-              ref: function(bh) {
-                hh.slider = bh
+            return (0, QK.jsxs)("div", {
+              ref: function(wK) {
+                KK.slider = wK
               },
-              className: (0, Vh.default)("rangeslider", "rangeslider-".concat(xh), {
-                "rangeslider-reverse": vh
-              }, kh),
+              className: (0, aK.default)("rangeslider", "rangeslider-".concat(pK), {
+                "rangeslider-reverse": VK
+              }, AK),
               onMouseDown: this.handleDrag,
               onMouseUp: this.handleEnd,
               onTouchStart: this.handleStart,
               onTouchEnd: this.handleEnd,
-              "aria-valuemin": nh,
-              "aria-valuemax": oh,
-              "aria-valuenow": Bh,
-              "aria-orientation": xh,
-              children: [(0, Rh.jsx)("div", {
+              "aria-valuemin": WK,
+              "aria-valuemax": UK,
+              "aria-valuenow": iK,
+              "aria-orientation": pK,
+              children: [(0, QK.jsx)("div", {
                 className: "rangeslider__fill",
-                style: lh
-              }), (0, Rh.jsxs)("div", {
-                ref: function(bh) {
-                  hh.handle = bh
+                style: qK
+              }), (0, QK.jsxs)("div", {
+                ref: function(wK) {
+                  KK.handle = wK
                 },
                 className: "rangeslider__handle",
                 onMouseDown: this.handleStart,
                 onTouchMove: this.handleDrag,
                 onTouchEnd: this.handleEnd,
                 onKeyDown: this.handleKeyDown,
-                style: Ch,
+                style: gK,
                 tabIndex: 0,
-                children: [ih && (0, Rh.jsx)("div", {
-                  ref: function(bh) {
-                    hh.tooltip = bh
+                children: [IK && (0, QK.jsx)("div", {
+                  ref: function(wK) {
+                    KK.tooltip = wK
                   },
                   className: "rangeslider__handle-tooltip",
-                  children: (0, Rh.jsx)("span", {
-                    children: this.handleFormat(Bh)
+                  children: (0, QK.jsx)("span", {
+                    children: this.handleFormat(iK)
                   })
-                }), (0, Rh.jsx)("div", {
+                }), (0, QK.jsx)("div", {
                   className: "rangeslider__handle-label",
-                  children: Th
+                  children: sK
                 })]
-              }), Zh && this.renderLabels(Yh)]
+              }), rK && this.renderLabels(LK)]
             })
           }
-        }]) && Hh(bh.prototype, Bh), xh && Hh(bh, xh), Object.defineProperty(bh, "prototype", {
+        }]) && jK(wK.prototype, iK), pK && jK(wK, pK), Object.defineProperty(wK, "prototype", {
           writable: !1
-        }), Oh
-      }(kh.Component);
-    mh(lh, "propTypes", {
-      min: Oh.default.number,
-      max: Oh.default.number,
-      step: Oh.default.number,
-      value: Oh.default.number,
-      orientation: Oh.default.string,
-      tooltip: Oh.default.bool,
-      reverse: Oh.default.bool,
-      labels: Oh.default.object,
-      handleLabel: Oh.default.string,
-      format: Oh.default.func,
-      onChangeStart: Oh.default.func,
-      onChange: Oh.default.func,
-      onChangeComplete: Oh.default.func
-    }), mh(lh, "defaultProps", {
+        }), XK
+      }(AK.Component);
+    uK(qK, "propTypes", {
+      min: XK.default.number,
+      max: XK.default.number,
+      step: XK.default.number,
+      value: XK.default.number,
+      orientation: XK.default.string,
+      tooltip: XK.default.bool,
+      reverse: XK.default.bool,
+      labels: XK.default.object,
+      handleLabel: XK.default.string,
+      format: XK.default.func,
+      onChangeStart: XK.default.func,
+      onChange: XK.default.func,
+      onChangeComplete: XK.default.func
+    }), uK(qK, "defaultProps", {
       min: 0,
       max: 100,
       step: 1,
@@ -445,359 +445,359 @@ export const modules = {
       labels: {},
       handleLabel: ""
     });
-    var Ch = lh;
-    bh.default = Ch
+    var gK = qK;
+    wK.default = gK
   },
-  10954: (hh, bh, Bh) => {
-    var xh;
-    bh.e = void 0;
-    var Vh = ((xh = Bh(10957)) && xh.__esModule ? xh : {
-      default: xh
+  11268: (KK, wK, iK) => {
+    var pK;
+    wK.c = void 0;
+    var aK = ((pK = iK(11270)) && pK.__esModule ? pK : {
+      default: pK
     }).default;
-    bh.e = Vh
+    wK.c = aK
   },
-  10972: (hh, bh) => {
-    Object.defineProperty(bh, "__esModule", {
+  11278: (KK, wK) => {
+    Object.defineProperty(wK, "__esModule", {
       value: !0
-    }), bh.capitalize = function(hh) {
-      return hh.charAt(0).toUpperCase() + hh.substr(1)
-    }, bh.clamp = function(hh, bh, Bh) {
-      return Math.min(Math.max(hh, bh), Bh)
+    }), wK.capitalize = function(KK) {
+      return KK.charAt(0).toUpperCase() + KK.substr(1)
+    }, wK.clamp = function(KK, wK, iK) {
+      return Math.min(Math.max(KK, wK), iK)
     }
   },
-  8573: (hh, bh, Bh) => {
-    var xh = Bh(8578);
+  8823: (KK, wK, iK) => {
+    var pK = iK(8829);
 
-    function Vh() {}
+    function aK() {}
 
-    function kh() {}
-    kh.resetWarningCache = Vh, hh.exports = function() {
-      function hh(hh, bh, Bh, Vh, kh, Oh) {
-        if (Oh !== xh) {
-          var vh = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
-          throw vh.name = "Invariant Violation", vh
+    function AK() {}
+    AK.resetWarningCache = aK, KK.exports = function() {
+      function KK(KK, wK, iK, aK, AK, XK) {
+        if (XK !== pK) {
+          var VK = new Error("Calling PropTypes validators directly is not supported by the `prop-types` package. Use PropTypes.checkPropTypes() to call them. Read more at http://fb.me/use-check-prop-types");
+          throw VK.name = "Invariant Violation", VK
         }
       }
 
-      function bh() {
-        return hh
+      function wK() {
+        return KK
       }
-      hh.isRequired = hh;
-      var Bh = {
-        array: hh,
-        bigint: hh,
-        bool: hh,
-        func: hh,
-        number: hh,
-        object: hh,
-        string: hh,
-        symbol: hh,
-        any: hh,
-        arrayOf: bh,
-        element: hh,
-        elementType: hh,
-        instanceOf: bh,
-        node: hh,
-        objectOf: bh,
-        oneOf: bh,
-        oneOfType: bh,
-        shape: bh,
-        exact: bh,
-        checkPropTypes: kh,
-        resetWarningCache: Vh
+      KK.isRequired = KK;
+      var iK = {
+        array: KK,
+        bigint: KK,
+        bool: KK,
+        func: KK,
+        number: KK,
+        object: KK,
+        string: KK,
+        symbol: KK,
+        any: KK,
+        arrayOf: wK,
+        element: KK,
+        elementType: KK,
+        instanceOf: wK,
+        node: KK,
+        objectOf: wK,
+        oneOf: wK,
+        oneOfType: wK,
+        shape: wK,
+        exact: wK,
+        checkPropTypes: AK,
+        resetWarningCache: aK
       };
-      return Bh.PropTypes = Bh, Bh
+      return iK.PropTypes = iK, iK
     }
   },
-  8568: (hh, bh, Bh) => {
-    hh.exports = Bh(8573)()
+  8815: (KK, wK, iK) => {
+    KK.exports = iK(8823)()
   },
-  8578: hh => {
-    hh.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
+  8829: KK => {
+    KK.exports = "SECRET_DO_NOT_PASS_THIS_OR_YOU_WILL_BE_FIRED"
   },
-  10963: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      default: () => Yh
+  11273: (KK, wK, iK) => {
+    iK.r(wK), iK.d(wK, {
+      default: () => LK
     });
-    var xh = function() {
+    var pK = function() {
         if ("undefined" !== typeof Map) return Map;
 
-        function hh(hh, bh) {
-          var Bh = -1;
-          return hh.some((function(hh, xh) {
-            return hh[0] === bh && (Bh = xh, !0)
-          })), Bh
+        function KK(KK, wK) {
+          var iK = -1;
+          return KK.some((function(KK, pK) {
+            return KK[0] === wK && (iK = pK, !0)
+          })), iK
         }
         return function() {
-          function bh() {
+          function wK() {
             this.__entries__ = []
           }
-          return Object.defineProperty(bh.prototype, "size", {
+          return Object.defineProperty(wK.prototype, "size", {
             get: function() {
               return this.__entries__.length
             },
             enumerable: !0,
             configurable: !0
-          }), bh.prototype.get = function(bh) {
-            var Bh = hh(this.__entries__, bh),
-              xh = this.__entries__[Bh];
-            return xh && xh[1]
-          }, bh.prototype.set = function(bh, Bh) {
-            var xh = hh(this.__entries__, bh);
-            ~xh ? this.__entries__[xh][1] = Bh : this.__entries__.push([bh, Bh])
-          }, bh.prototype.delete = function(bh) {
-            var Bh = this.__entries__,
-              xh = hh(Bh, bh);
-            ~xh && Bh.splice(xh, 1)
-          }, bh.prototype.has = function(bh) {
-            return !!~hh(this.__entries__, bh)
-          }, bh.prototype.clear = function() {
+          }), wK.prototype.get = function(wK) {
+            var iK = KK(this.__entries__, wK),
+              pK = this.__entries__[iK];
+            return pK && pK[1]
+          }, wK.prototype.set = function(wK, iK) {
+            var pK = KK(this.__entries__, wK);
+            ~pK ? this.__entries__[pK][1] = iK : this.__entries__.push([wK, iK])
+          }, wK.prototype.delete = function(wK) {
+            var iK = this.__entries__,
+              pK = KK(iK, wK);
+            ~pK && iK.splice(pK, 1)
+          }, wK.prototype.has = function(wK) {
+            return !!~KK(this.__entries__, wK)
+          }, wK.prototype.clear = function() {
             this.__entries__.splice(0)
-          }, bh.prototype.forEach = function(hh, bh) {
-            void 0 === bh && (bh = null);
-            for (var Bh = 0, xh = this.__entries__; Bh < xh.length; Bh++) {
-              var Vh = xh[Bh];
-              hh.call(bh, Vh[1], Vh[0])
+          }, wK.prototype.forEach = function(KK, wK) {
+            void 0 === wK && (wK = null);
+            for (var iK = 0, pK = this.__entries__; iK < pK.length; iK++) {
+              var aK = pK[iK];
+              KK.call(wK, aK[1], aK[0])
             }
-          }, bh
+          }, wK
         }()
       }(),
-      Vh = "undefined" !== typeof window && "undefined" !== typeof document && window.document === document,
-      kh = "undefined" !== typeof Bh.g && Bh.g.Math === Math ? Bh.g : "undefined" !== typeof self && self.Math === Math ? self : "undefined" !== typeof window && window.Math === Math ? window : Function("return this")(),
-      Oh = "function" === typeof requestAnimationFrame ? requestAnimationFrame.bind(kh) : function(hh) {
+      aK = "undefined" !== typeof window && "undefined" !== typeof document && window.document === document,
+      AK = "undefined" !== typeof iK.g && iK.g.Math === Math ? iK.g : "undefined" !== typeof self && self.Math === Math ? self : "undefined" !== typeof window && window.Math === Math ? window : Function("return this")(),
+      XK = "function" === typeof requestAnimationFrame ? requestAnimationFrame.bind(AK) : function(KK) {
         return setTimeout((function() {
-          return hh(Date.now())
+          return KK(Date.now())
         }), 1e3 / 60)
       };
-    var vh = ["top", "right", "bottom", "left", "width", "height", "size", "weight"],
-      Zh = "undefined" !== typeof MutationObserver,
-      Rh = function() {
-        function hh() {
-          this.connected_ = !1, this.mutationEventsAdded_ = !1, this.mutationsObserver_ = null, this.observers_ = [], this.onTransitionEnd_ = this.onTransitionEnd_.bind(this), this.refresh = function(hh, bh) {
-            var Bh = !1,
-              xh = !1,
-              Vh = 0;
+    var VK = ["top", "right", "bottom", "left", "width", "height", "size", "weight"],
+      rK = "undefined" !== typeof MutationObserver,
+      QK = function() {
+        function KK() {
+          this.connected_ = !1, this.mutationEventsAdded_ = !1, this.mutationsObserver_ = null, this.observers_ = [], this.onTransitionEnd_ = this.onTransitionEnd_.bind(this), this.refresh = function(KK, wK) {
+            var iK = !1,
+              pK = !1,
+              aK = 0;
 
-            function kh() {
-              Bh && (Bh = !1, hh()), xh && Zh()
+            function AK() {
+              iK && (iK = !1, KK()), pK && rK()
             }
 
-            function vh() {
-              Oh(kh)
+            function VK() {
+              XK(AK)
             }
 
-            function Zh() {
-              var hh = Date.now();
-              if (Bh) {
-                if (hh - Vh < 2) return;
-                xh = !0
-              } else Bh = !0, xh = !1, setTimeout(vh, bh);
-              Vh = hh
+            function rK() {
+              var KK = Date.now();
+              if (iK) {
+                if (KK - aK < 2) return;
+                pK = !0
+              } else iK = !0, pK = !1, setTimeout(VK, wK);
+              aK = KK
             }
-            return Zh
+            return rK
           }(this.refresh.bind(this), 20)
         }
-        return hh.prototype.addObserver = function(hh) {
-          ~this.observers_.indexOf(hh) || this.observers_.push(hh), this.connected_ || this.connect_()
-        }, hh.prototype.removeObserver = function(hh) {
-          var bh = this.observers_,
-            Bh = bh.indexOf(hh);
-          ~Bh && bh.splice(Bh, 1), !bh.length && this.connected_ && this.disconnect_()
-        }, hh.prototype.refresh = function() {
+        return KK.prototype.addObserver = function(KK) {
+          ~this.observers_.indexOf(KK) || this.observers_.push(KK), this.connected_ || this.connect_()
+        }, KK.prototype.removeObserver = function(KK) {
+          var wK = this.observers_,
+            iK = wK.indexOf(KK);
+          ~iK && wK.splice(iK, 1), !wK.length && this.connected_ && this.disconnect_()
+        }, KK.prototype.refresh = function() {
           this.updateObservers_() && this.refresh()
-        }, hh.prototype.updateObservers_ = function() {
-          var hh = this.observers_.filter((function(hh) {
-            return hh.gatherActive(), hh.hasActive()
+        }, KK.prototype.updateObservers_ = function() {
+          var KK = this.observers_.filter((function(KK) {
+            return KK.gatherActive(), KK.hasActive()
           }));
-          return hh.forEach((function(hh) {
-            return hh.broadcastActive()
-          })), hh.length > 0
-        }, hh.prototype.connect_ = function() {
-          Vh && !this.connected_ && (document.addEventListener("transitionend", this.onTransitionEnd_), window.addEventListener("resize", this.refresh), Zh ? (this.mutationsObserver_ = new MutationObserver(this.refresh), this.mutationsObserver_.observe(document, {
+          return KK.forEach((function(KK) {
+            return KK.broadcastActive()
+          })), KK.length > 0
+        }, KK.prototype.connect_ = function() {
+          aK && !this.connected_ && (document.addEventListener("transitionend", this.onTransitionEnd_), window.addEventListener("resize", this.refresh), rK ? (this.mutationsObserver_ = new MutationObserver(this.refresh), this.mutationsObserver_.observe(document, {
             attributes: !0,
             childList: !0,
             characterData: !0,
             subtree: !0
           })) : (document.addEventListener("DOMSubtreeModified", this.refresh), this.mutationEventsAdded_ = !0), this.connected_ = !0)
-        }, hh.prototype.disconnect_ = function() {
-          Vh && this.connected_ && (document.removeEventListener("transitionend", this.onTransitionEnd_), window.removeEventListener("resize", this.refresh), this.mutationsObserver_ && this.mutationsObserver_.disconnect(), this.mutationEventsAdded_ && document.removeEventListener("DOMSubtreeModified", this.refresh), this.mutationsObserver_ = null, this.mutationEventsAdded_ = !1, this.connected_ = !1)
-        }, hh.prototype.onTransitionEnd_ = function(hh) {
-          var bh = hh.propertyName,
-            Bh = void 0 === bh ? "" : bh;
-          vh.some((function(hh) {
-            return !!~Bh.indexOf(hh)
+        }, KK.prototype.disconnect_ = function() {
+          aK && this.connected_ && (document.removeEventListener("transitionend", this.onTransitionEnd_), window.removeEventListener("resize", this.refresh), this.mutationsObserver_ && this.mutationsObserver_.disconnect(), this.mutationEventsAdded_ && document.removeEventListener("DOMSubtreeModified", this.refresh), this.mutationsObserver_ = null, this.mutationEventsAdded_ = !1, this.connected_ = !1)
+        }, KK.prototype.onTransitionEnd_ = function(KK) {
+          var wK = KK.propertyName,
+            iK = void 0 === wK ? "" : wK;
+          VK.some((function(KK) {
+            return !!~iK.indexOf(KK)
           })) && this.refresh()
-        }, hh.getInstance = function() {
-          return this.instance_ || (this.instance_ = new hh), this.instance_
-        }, hh.instance_ = null, hh
+        }, KK.getInstance = function() {
+          return this.instance_ || (this.instance_ = new KK), this.instance_
+        }, KK.instance_ = null, KK
       }(),
-      nh = function(hh, bh) {
-        for (var Bh = 0, xh = Object.keys(bh); Bh < xh.length; Bh++) {
-          var Vh = xh[Bh];
-          Object.defineProperty(hh, Vh, {
-            value: bh[Vh],
+      WK = function(KK, wK) {
+        for (var iK = 0, pK = Object.keys(wK); iK < pK.length; iK++) {
+          var aK = pK[iK];
+          Object.defineProperty(KK, aK, {
+            value: wK[aK],
             enumerable: !1,
             writable: !1,
             configurable: !0
           })
         }
-        return hh
+        return KK
       },
-      oh = function(hh) {
-        return hh && hh.ownerDocument && hh.ownerDocument.defaultView || kh
+      UK = function(KK) {
+        return KK && KK.ownerDocument && KK.ownerDocument.defaultView || AK
       },
-      Wh = Kh(0, 0, 0, 0);
+      vK = PK(0, 0, 0, 0);
 
-    function Th(hh) {
-      return parseFloat(hh) || 0
+    function sK(KK) {
+      return parseFloat(KK) || 0
     }
 
-    function Hh(hh) {
-      for (var bh = [], Bh = 1; Bh < arguments.length; Bh++) bh[Bh - 1] = arguments[Bh];
-      return bh.reduce((function(bh, Bh) {
-        return bh + Th(hh["border-" + Bh + "-width"])
+    function jK(KK) {
+      for (var wK = [], iK = 1; iK < arguments.length; iK++) wK[iK - 1] = arguments[iK];
+      return wK.reduce((function(wK, iK) {
+        return wK + sK(KK["border-" + iK + "-width"])
       }), 0)
     }
 
-    function th(hh) {
-      var bh = hh.clientWidth,
-        Bh = hh.clientHeight;
-      if (!bh && !Bh) return Wh;
-      var xh = oh(hh).getComputedStyle(hh),
-        Vh = function(hh) {
-          for (var bh = {}, Bh = 0, xh = ["top", "right", "bottom", "left"]; Bh < xh.length; Bh++) {
-            var Vh = xh[Bh],
-              kh = hh["padding-" + Vh];
-            bh[Vh] = Th(kh)
+    function tK(KK) {
+      var wK = KK.clientWidth,
+        iK = KK.clientHeight;
+      if (!wK && !iK) return vK;
+      var pK = UK(KK).getComputedStyle(KK),
+        aK = function(KK) {
+          for (var wK = {}, iK = 0, pK = ["top", "right", "bottom", "left"]; iK < pK.length; iK++) {
+            var aK = pK[iK],
+              AK = KK["padding-" + aK];
+            wK[aK] = sK(AK)
           }
-          return bh
-        }(xh),
-        kh = Vh.left + Vh.right,
-        Oh = Vh.top + Vh.bottom,
-        vh = Th(xh.width),
-        Zh = Th(xh.height);
-      if ("border-box" === xh.boxSizing && (Math.round(vh + kh) !== bh && (vh -= Hh(xh, "left", "right") + kh), Math.round(Zh + Oh) !== Bh && (Zh -= Hh(xh, "top", "bottom") + Oh)), ! function(hh) {
-          return hh === oh(hh).document.documentElement
-        }(hh)) {
-        var Rh = Math.round(vh + kh) - bh,
-          nh = Math.round(Zh + Oh) - Bh;
-        1 !== Math.abs(Rh) && (vh -= Rh), 1 !== Math.abs(nh) && (Zh -= nh)
+          return wK
+        }(pK),
+        AK = aK.left + aK.right,
+        XK = aK.top + aK.bottom,
+        VK = sK(pK.width),
+        rK = sK(pK.height);
+      if ("border-box" === pK.boxSizing && (Math.round(VK + AK) !== wK && (VK -= jK(pK, "left", "right") + AK), Math.round(rK + XK) !== iK && (rK -= jK(pK, "top", "bottom") + XK)), ! function(KK) {
+          return KK === UK(KK).document.documentElement
+        }(KK)) {
+        var QK = Math.round(VK + AK) - wK,
+          WK = Math.round(rK + XK) - iK;
+        1 !== Math.abs(QK) && (VK -= QK), 1 !== Math.abs(WK) && (rK -= WK)
       }
-      return Kh(Vh.left, Vh.top, vh, Zh)
+      return PK(aK.left, aK.top, VK, rK)
     }
-    var fh = "undefined" !== typeof SVGGraphicsElement ? function(hh) {
-      return hh instanceof oh(hh).SVGGraphicsElement
-    } : function(hh) {
-      return hh instanceof oh(hh).SVGElement && "function" === typeof hh.getBBox
+    var RK = "undefined" !== typeof SVGGraphicsElement ? function(KK) {
+      return KK instanceof UK(KK).SVGGraphicsElement
+    } : function(KK) {
+      return KK instanceof UK(KK).SVGElement && "function" === typeof KK.getBBox
     };
 
-    function Xh(hh) {
-      return Vh ? fh(hh) ? function(hh) {
-        var bh = hh.getBBox();
-        return Kh(0, 0, bh.width, bh.height)
-      }(hh) : th(hh) : Wh
+    function cK(KK) {
+      return aK ? RK(KK) ? function(KK) {
+        var wK = KK.getBBox();
+        return PK(0, 0, wK.width, wK.height)
+      }(KK) : tK(KK) : vK
     }
 
-    function Kh(hh, bh, Bh, xh) {
+    function PK(KK, wK, iK, pK) {
       return {
-        x: hh,
-        y: bh,
-        width: Bh,
-        height: xh
+        x: KK,
+        y: wK,
+        width: iK,
+        height: pK
       }
     }
-    var mh = function() {
-        function hh(hh) {
-          this.broadcastWidth = 0, this.broadcastHeight = 0, this.contentRect_ = Kh(0, 0, 0, 0), this.target = hh
+    var uK = function() {
+        function KK(KK) {
+          this.broadcastWidth = 0, this.broadcastHeight = 0, this.contentRect_ = PK(0, 0, 0, 0), this.target = KK
         }
-        return hh.prototype.isActive = function() {
-          var hh = Xh(this.target);
-          return this.contentRect_ = hh, hh.width !== this.broadcastWidth || hh.height !== this.broadcastHeight
-        }, hh.prototype.broadcastRect = function() {
-          var hh = this.contentRect_;
-          return this.broadcastWidth = hh.width, this.broadcastHeight = hh.height, hh
-        }, hh
+        return KK.prototype.isActive = function() {
+          var KK = cK(this.target);
+          return this.contentRect_ = KK, KK.width !== this.broadcastWidth || KK.height !== this.broadcastHeight
+        }, KK.prototype.broadcastRect = function() {
+          var KK = this.contentRect_;
+          return this.broadcastWidth = KK.width, this.broadcastHeight = KK.height, KK
+        }, KK
       }(),
-      wh = function(hh, bh) {
-        var Bh = function(hh) {
-          var bh = hh.x,
-            Bh = hh.y,
-            xh = hh.width,
-            Vh = hh.height,
-            kh = "undefined" !== typeof DOMRectReadOnly ? DOMRectReadOnly : Object,
-            Oh = Object.create(kh.prototype);
-          return nh(Oh, {
-            x: bh,
-            y: Bh,
-            width: xh,
-            height: Vh,
-            top: Bh,
-            right: bh + xh,
-            bottom: Vh + Bh,
-            left: bh
-          }), Oh
-        }(bh);
-        nh(this, {
-          target: hh,
-          contentRect: Bh
+      YK = function(KK, wK) {
+        var iK = function(KK) {
+          var wK = KK.x,
+            iK = KK.y,
+            pK = KK.width,
+            aK = KK.height,
+            AK = "undefined" !== typeof DOMRectReadOnly ? DOMRectReadOnly : Object,
+            XK = Object.create(AK.prototype);
+          return WK(XK, {
+            x: wK,
+            y: iK,
+            width: pK,
+            height: aK,
+            top: iK,
+            right: wK + pK,
+            bottom: aK + iK,
+            left: wK
+          }), XK
+        }(wK);
+        WK(this, {
+          target: KK,
+          contentRect: iK
         })
       },
-      lh = function() {
-        function hh(hh, bh, Bh) {
-          if (this.activeObservations_ = [], this.observations_ = new xh, "function" !== typeof hh) throw new TypeError("The callback provided as parameter 1 is not a function.");
-          this.callback_ = hh, this.controller_ = bh, this.callbackCtx_ = Bh
+      qK = function() {
+        function KK(KK, wK, iK) {
+          if (this.activeObservations_ = [], this.observations_ = new pK, "function" !== typeof KK) throw new TypeError("The callback provided as parameter 1 is not a function.");
+          this.callback_ = KK, this.controller_ = wK, this.callbackCtx_ = iK
         }
-        return hh.prototype.observe = function(hh) {
+        return KK.prototype.observe = function(KK) {
           if (!arguments.length) throw new TypeError("1 argument required, but only 0 present.");
           if ("undefined" !== typeof Element && Element instanceof Object) {
-            if (!(hh instanceof oh(hh).Element)) throw new TypeError('parameter 1 is not of type "Element".');
-            var bh = this.observations_;
-            bh.has(hh) || (bh.set(hh, new mh(hh)), this.controller_.addObserver(this), this.controller_.refresh())
+            if (!(KK instanceof UK(KK).Element)) throw new TypeError('parameter 1 is not of type "Element".');
+            var wK = this.observations_;
+            wK.has(KK) || (wK.set(KK, new uK(KK)), this.controller_.addObserver(this), this.controller_.refresh())
           }
-        }, hh.prototype.unobserve = function(hh) {
+        }, KK.prototype.unobserve = function(KK) {
           if (!arguments.length) throw new TypeError("1 argument required, but only 0 present.");
           if ("undefined" !== typeof Element && Element instanceof Object) {
-            if (!(hh instanceof oh(hh).Element)) throw new TypeError('parameter 1 is not of type "Element".');
-            var bh = this.observations_;
-            bh.has(hh) && (bh.delete(hh), bh.size || this.controller_.removeObserver(this))
+            if (!(KK instanceof UK(KK).Element)) throw new TypeError('parameter 1 is not of type "Element".');
+            var wK = this.observations_;
+            wK.has(KK) && (wK.delete(KK), wK.size || this.controller_.removeObserver(this))
           }
-        }, hh.prototype.disconnect = function() {
+        }, KK.prototype.disconnect = function() {
           this.clearActive(), this.observations_.clear(), this.controller_.removeObserver(this)
-        }, hh.prototype.gatherActive = function() {
-          var hh = this;
-          this.clearActive(), this.observations_.forEach((function(bh) {
-            bh.isActive() && hh.activeObservations_.push(bh)
+        }, KK.prototype.gatherActive = function() {
+          var KK = this;
+          this.clearActive(), this.observations_.forEach((function(wK) {
+            wK.isActive() && KK.activeObservations_.push(wK)
           }))
-        }, hh.prototype.broadcastActive = function() {
+        }, KK.prototype.broadcastActive = function() {
           if (this.hasActive()) {
-            var hh = this.callbackCtx_,
-              bh = this.activeObservations_.map((function(hh) {
-                return new wh(hh.target, hh.broadcastRect())
+            var KK = this.callbackCtx_,
+              wK = this.activeObservations_.map((function(KK) {
+                return new YK(KK.target, KK.broadcastRect())
               }));
-            this.callback_.call(hh, bh, hh), this.clearActive()
+            this.callback_.call(KK, wK, KK), this.clearActive()
           }
-        }, hh.prototype.clearActive = function() {
+        }, KK.prototype.clearActive = function() {
           this.activeObservations_.splice(0)
-        }, hh.prototype.hasActive = function() {
+        }, KK.prototype.hasActive = function() {
           return this.activeObservations_.length > 0
-        }, hh
+        }, KK
       }(),
-      Ch = "undefined" !== typeof WeakMap ? new WeakMap : new xh,
-      ih = function hh(bh) {
-        if (!(this instanceof hh)) throw new TypeError("Cannot call a class as a function.");
+      gK = "undefined" !== typeof WeakMap ? new WeakMap : new pK,
+      IK = function KK(wK) {
+        if (!(this instanceof KK)) throw new TypeError("Cannot call a class as a function.");
         if (!arguments.length) throw new TypeError("1 argument required, but only 0 present.");
-        var Bh = Rh.getInstance(),
-          xh = new lh(bh, Bh, this);
-        Ch.set(this, xh)
+        var iK = QK.getInstance(),
+          pK = new qK(wK, iK, this);
+        gK.set(this, pK)
       };
-    ["observe", "unobserve", "disconnect"].forEach((function(hh) {
-      ih.prototype[hh] = function() {
-        var bh;
-        return (bh = Ch.get(this))[hh].apply(bh, arguments)
+    ["observe", "unobserve", "disconnect"].forEach((function(KK) {
+      IK.prototype[KK] = function() {
+        var wK;
+        return (wK = gK.get(this))[KK].apply(wK, arguments)
       }
     }));
-    const Yh = "undefined" !== typeof kh.ResizeObserver ? kh.ResizeObserver : ih
+    const LK = "undefined" !== typeof AK.ResizeObserver ? AK.ResizeObserver : IK
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const KK in modules) Object.freeze(modules[KK]);

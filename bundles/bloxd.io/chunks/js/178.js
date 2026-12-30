@@ -1,24 +1,24 @@
 export const id = 178;
 export const ids = [178];
 export const modules = {
-  44317: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      FORMER_BLOCK_IMAGE_NAMES: () => xh,
-      textureAnimationData: () => Vh.s,
-      textureNameToIndex: () => Vh.t
+  44337: (KK, wK, iK) => {
+    iK.r(wK), iK.d(wK, {
+      FORMER_BLOCK_IMAGE_NAMES: () => pK,
+      textureAnimationData: () => aK.p,
+      textureNameToIndex: () => aK.s
     });
-    const xh = new Map(["graphite", "football", "torch", "torch_blue", "torch_cyan", "torch_green", "torch_orange", "torch_purple", "torch_red"].map((hh => [hh, `${hh}_block`])));
-    var Vh = Bh(10287)
+    const pK = new Map(["graphite", "football", "torch", "torch_blue", "torch_cyan", "torch_green", "torch_orange", "torch_purple", "torch_red"].map((KK => [KK, `${KK}_block`])));
+    var aK = iK(10591)
   },
-  10422: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => Vh,
-      g: () => kh
+  10730: (KK, wK, iK) => {
+    iK.d(wK, {
+      b: () => aK,
+      f: () => AK
     });
-    var xh = Bh(10324);
-    const Vh = "Air",
-      kh = new xh.d(Vh, 0, "", (0, xh.m)(""))
+    var pK = iK(10646);
+    const aK = "Air",
+      AK = new pK.f(aK, 0, "", (0, pK.l)(""))
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const KK in modules) Object.freeze(modules[KK]);

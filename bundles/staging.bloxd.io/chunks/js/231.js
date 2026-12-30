@@ -1,256 +1,256 @@
 export const id = 231;
 export const ids = [231];
 export const modules = {
-  42840: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => fh,
-      g: () => Kh,
-      i: () => Th,
-      l: () => wh,
-      m: () => Wh,
-      o: () => mh,
-      p: () => Xh
+  42830: (KK, wK, iK) => {
+    iK.d(wK, {
+      c: () => RK,
+      g: () => PK,
+      j: () => sK,
+      k: () => YK,
+      o: () => vK,
+      q: () => uK,
+      r: () => cK
     });
-    var xh = Bh(39752),
-      Vh = Bh(4905),
-      kh = Bh(4907),
-      Oh = Bh(13446),
-      vh = Bh(1910),
-      Zh = Bh(7166),
-      Rh = Bh(52),
-      nh = Bh(66),
-      oh = Bh(1364);
+    var pK = iK(39786),
+      aK = iK(5036),
+      AK = iK(5038),
+      XK = iK(13716),
+      VK = iK(1966),
+      rK = iK(7344),
+      QK = iK(59),
+      WK = iK(78),
+      UK = iK(1368);
 
-    function Wh() {
-      var hh;
-      return (0, vh.i)(Vh.g, (0, Vh.F)()), (0, oh.jsx)(oh.Fragment, {
-        children: null === (hh = (0, Vh.F)()) || void 0 === hh ? void 0 : hh.content
+    function vK() {
+      var KK;
+      return (0, VK.i)(aK.f, (0, aK.z)()), (0, UK.jsx)(UK.Fragment, {
+        children: null === (KK = (0, aK.z)()) || void 0 === KK ? void 0 : KK.content
       })
     }
 
-    function Th(hh) {
-      var bh;
+    function sK(KK) {
+      var wK;
       let {
-        show: Bh
-      } = hh;
-      (0, vh.i)(Vh.g, (0, Vh.F)());
-      const Zh = null === (bh = (0, Vh.F)()) || void 0 === bh ? void 0 : bh.menu;
-      return (0, Rh.useEffect)((() => {
-        var hh;
-        Bh || (null === Zh || void 0 === Zh || null === (hh = Zh.onClose) || void 0 === hh || hh.call(Zh), (0, kh.k)())
-      }), [Bh, Zh]), (0, Rh.useEffect)((() => Bh ? (0, Oh.h)(kh.r, kh.c) : void 0), [Bh]), (0, oh.jsx)(xh.b, {
-        showing: Bh,
+        show: iK
+      } = KK;
+      (0, VK.i)(aK.f, (0, aK.z)());
+      const rK = null === (wK = (0, aK.z)()) || void 0 === wK ? void 0 : wK.menu;
+      return (0, QK.useEffect)((() => {
+        var KK;
+        iK || (null === rK || void 0 === rK || null === (KK = rK.onClose) || void 0 === KK || KK.call(rK), (0, AK.h)())
+      }), [iK, rK]), (0, QK.useEffect)((() => iK ? (0, XK.e)(AK.o, AK.c) : void 0), [iK]), (0, UK.jsx)(pK.c, {
+        showing: iK,
         globallyUniqueKey: "clientGameMenu",
-        children: null === Zh || void 0 === Zh ? void 0 : Zh.content
+        children: null === rK || void 0 === rK ? void 0 : rK.content
       })
     }
-    const Hh = new Map;
+    const jK = new Map;
 
-    function th(hh) {
-      let bh = Hh.get(hh);
-      return bh || (bh = new Zh.c, Hh.set(hh, bh)), bh
+    function tK(KK) {
+      let wK = jK.get(KK);
+      return wK || (wK = new rK.b, jK.set(KK, wK)), wK
     }
 
-    function fh(hh) {
+    function RK(KK) {
       let {
-        placement: bh = "bottom"
-      } = hh;
-      const Bh = (0, Rh.useRef)(null);
-      return (0, Rh.useLayoutEffect)((() => th(bh).claim(Bh.current)), [bh]), (0, oh.jsx)("div", {
-        ref: Bh,
-        id: `clientGameHud-${bh}`,
+        placement: wK = "bottom"
+      } = KK;
+      const iK = (0, QK.useRef)(null);
+      return (0, QK.useLayoutEffect)((() => tK(wK).claim(iK.current)), [wK]), (0, UK.jsx)("div", {
+        ref: iK,
+        id: `clientGameHud-${wK}`,
         style: {
           display: "contents"
         }
       })
     }
 
-    function Xh(hh) {
-      return (0, Zh.g)(th(hh))
+    function cK(KK) {
+      return (0, rK.e)(tK(KK))
     }
 
-    function Kh(hh) {
+    function PK(KK) {
       let {
-        children: bh,
-        placement: Bh = "bottom"
-      } = hh;
-      const xh = Xh(Bh);
-      return xh ? (0, nh.createPortal)(bh, xh) : null
+        children: wK,
+        placement: iK = "bottom"
+      } = KK;
+      const pK = cK(iK);
+      return pK ? (0, WK.createPortal)(wK, pK) : null
     }
-    const mh = new Zh.c;
+    const uK = new rK.b;
 
-    function wh() {
-      const hh = (0, Zh.g)(mh);
-      return (0, oh.jsx)("div", {
+    function YK() {
+      const KK = (0, rK.e)(uK);
+      return (0, UK.jsx)("div", {
         className: "ClientGameTopCentre",
-        style: null === hh ? void 0 : {
-          "--top-hud-floor": `${hh}px`
+        style: null === KK ? void 0 : {
+          "--top-hud-floor": `${KK}px`
         },
-        children: (0, oh.jsx)(fh, {
+        children: (0, UK.jsx)(RK, {
           placement: "topCentre"
         })
       })
     }
   },
-  39752: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      b: () => kh
+  39786: (KK, wK, iK) => {
+    iK.d(wK, {
+      c: () => AK
     });
-    var xh = Bh(7502),
-      Vh = Bh(7492);
+    var pK = iK(7706),
+      aK = iK(7692);
 
-    function kh(hh) {
+    function AK(KK) {
       let {
-        children: bh,
-        showing: Bh,
-        globallyUniqueKey: kh,
-        alwaysMountChildren: Oh = !1,
-        doGameplayStartStopOnShow: vh = !0,
-        keepsMovement: Zh = !1
-      } = hh;
-      return (0, Vh.b)(!0, Bh, kh, Zh), (0, xh.c)(vh, Bh), Bh || Oh ? bh : null
+        children: wK,
+        showing: iK,
+        globallyUniqueKey: AK,
+        alwaysMountChildren: XK = !1,
+        doGameplayStartStopOnShow: VK = !0,
+        keepsMovement: rK = !1
+      } = KK;
+      return (0, aK.b)(!0, iK, AK, rK), (0, pK.d)(VK, iK), iK || XK ? wK : null
     }
   },
-  13446: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => kh,
-      h: () => Vh
+  13716: (KK, wK, iK) => {
+    iK.d(wK, {
+      d: () => AK,
+      e: () => aK
     });
-    let xh = null;
-    const Vh = function(hh) {
-        const bh = {
-          cycle: hh,
+    let pK = null;
+    const aK = function(KK) {
+        const wK = {
+          cycle: KK,
           canCycle: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : () => !0
         };
-        return xh = bh, () => {
-          xh === bh && (xh = null)
+        return pK = wK, () => {
+          pK === wK && (pK = null)
         }
       },
-      kh = () => {
-        var hh;
-        return null !== (hh = xh) && void 0 !== hh && hh.canCycle() ? xh.cycle : null
+      AK = () => {
+        var KK;
+        return null !== (KK = pK) && void 0 !== KK && KK.canCycle() ? pK.cycle : null
       }
   },
-  68760: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      Smp2OnboardingUi: () => fh
+  68698: (KK, wK, iK) => {
+    iK.r(wK), iK.d(wK, {
+      Smp2OnboardingUi: () => RK
     });
-    var xh = Bh(52),
-      Vh = Bh(1326),
-      kh = Bh.n(Vh),
-      Oh = Bh(66247),
-      vh = Bh(23),
-      Zh = Bh(42840),
-      Rh = Bh(4689),
-      nh = Bh(2802),
-      oh = Bh(1546),
-      Wh = Bh(5972),
-      Th = Bh(1334),
-      Hh = Bh(66238),
-      th = Bh(1364);
+    var pK = iK(59),
+      aK = iK(1340),
+      AK = iK.n(aK),
+      XK = iK(66259),
+      VK = iK(29),
+      rK = iK(42830),
+      QK = iK(4829),
+      WK = iK(2908),
+      UK = iK(1574),
+      vK = iK(6118),
+      sK = iK(1342),
+      jK = iK(66252),
+      tK = iK(1368);
 
-    function fh(hh) {
+    function RK(KK) {
       let {
-        store: bh
-      } = hh;
-      const Bh = function(hh) {
-          const [bh, Bh] = (0, xh.useState)((() => hh.get()));
-          return (0, xh.useEffect)((() => {
-            const bh = vh.i.subscribe(Hh.d, (hh => {
-              Bh(hh)
+        store: wK
+      } = KK;
+      const iK = function(KK) {
+          const [wK, iK] = (0, pK.useState)((() => KK.get()));
+          return (0, pK.useEffect)((() => {
+            const wK = VK.m.subscribe(jK.b, (KK => {
+              iK(KK)
             }));
-            return Bh(hh.get()), () => {
-              vh.i.unsubscribe(bh)
+            return iK(KK.get()), () => {
+              VK.m.unsubscribe(wK)
             }
-          }), [hh]), bh
-        }(bh),
-        Vh = (0, Wh.c)(),
-        kh = (0, Th.n)().length > 0,
-        Oh = !Vh && !kh;
-      (0, xh.useEffect)((() => {
-        bh.setShowing(Oh)
-      }), [bh, Oh]);
-      const fh = Boolean(Bh.path);
-      return (0, xh.useEffect)((() => {
-        if (fh) return (0, Rh.e)()
-      }), [fh]), Oh ? (0, th.jsxs)(th.Fragment, {
-        children: [Bh.path && (0, th.jsx)(Zh.g, {
+          }), [KK]), wK
+        }(wK),
+        aK = (0, vK.c)(),
+        AK = (0, sK.o)().length > 0,
+        XK = !aK && !AK;
+      (0, pK.useEffect)((() => {
+        wK.setShowing(XK)
+      }), [wK, XK]);
+      const RK = Boolean(iK.path);
+      return (0, pK.useEffect)((() => {
+        if (RK) return (0, QK.h)()
+      }), [RK]), XK ? (0, tK.jsxs)(tK.Fragment, {
+        children: [iK.path && (0, tK.jsx)(rK.g, {
           placement: "topRight",
-          children: (0, th.jsx)(Xh, {
-            path: Bh.path
+          children: (0, tK.jsx)(cK, {
+            path: iK.path
           })
-        }), Bh.reward && (0, th.jsxs)(oh.c, {
+        }), iK.reward && (0, tK.jsxs)(UK.d, {
           level: 3,
           surface: "hud",
           className: "Smp2RewardCard",
           role: "status",
           style: {
-            "--smp2-reward-show-ms": `${Hh.h}ms`
+            "--smp2-reward-show-ms": `${jK.d}ms`
           },
-          children: [(0, th.jsx)("span", {
+          children: [(0, tK.jsx)("span", {
             className: "Smp2RewardBurst",
             "aria-hidden": "true"
-          }), (0, th.jsx)("div", {
+          }), (0, tK.jsx)("div", {
             className: "Smp2RewardIcon",
-            children: (0, th.jsx)(nh.e, {
-              itemName: Bh.reward.icon,
+            children: (0, tK.jsx)(WK.e, {
+              itemName: iK.reward.icon,
               amount: 1
             })
-          }), (0, th.jsxs)("div", {
+          }), (0, tK.jsxs)("div", {
             className: "Smp2RewardText",
-            children: [(0, th.jsx)("strong", {
-              children: Bh.reward.title
-            }), (0, th.jsx)("span", {
-              children: Bh.reward.text
+            children: [(0, tK.jsx)("strong", {
+              children: iK.reward.title
+            }), (0, tK.jsx)("span", {
+              children: iK.reward.text
             })]
           })]
-        }, Bh.reward.id)]
+        }, iK.reward.id)]
       }) : null
     }
 
-    function Xh(hh) {
+    function cK(KK) {
       let {
-        path: bh
-      } = hh;
-      const Bh = bh.steps[bh.step],
-        xh = (0, Oh.k)(Bh);
-      return (0, th.jsxs)(oh.c, {
+        path: wK
+      } = KK;
+      const iK = wK.steps[wK.step],
+        pK = (0, XK.f)(iK);
+      return (0, tK.jsxs)(UK.d, {
         level: 2,
         surface: "hud",
         className: "Smp2PathCard",
-        children: [(0, th.jsx)("span", {
+        children: [(0, tK.jsx)("span", {
           className: "Smp2PathTitle",
-          children: bh.title
-        }), (0, th.jsx)("div", {
+          children: wK.title
+        }), (0, tK.jsx)("div", {
           className: "Smp2PathSegments",
           "aria-hidden": "true",
-          children: bh.steps.map(((hh, Bh) => (0, th.jsx)("span", {
-            className: kh()("Smp2PathSegment", {
-              Filled: Bh < bh.step,
-              Current: Bh === bh.step
+          children: wK.steps.map(((KK, iK) => (0, tK.jsx)("span", {
+            className: AK()("Smp2PathSegment", {
+              Filled: iK < wK.step,
+              Current: iK === wK.step
             })
-          }, hh.key)))
-        }), (0, th.jsxs)("div", {
+          }, KK.key)))
+        }), (0, tK.jsxs)("div", {
           className: "Smp2PathStep",
-          children: [(0, th.jsx)(oh.c, {
+          children: [(0, tK.jsx)(UK.d, {
             level: 2,
             surface: "tint",
             className: "Smp2PathStepIcon",
-            children: (0, th.jsx)(nh.e, {
-              itemName: Bh.icon,
+            children: (0, tK.jsx)(WK.e, {
+              itemName: iK.icon,
               amount: 1
             })
-          }), (0, th.jsx)("span", {
+          }), (0, tK.jsx)("span", {
             className: "Smp2PathStepText",
-            children: Bh.text
-          }), xh > 1 && (0, th.jsxs)("span", {
+            children: iK.text
+          }), pK > 1 && (0, tK.jsxs)("span", {
             className: "Smp2PathStepProgress",
-            children: [bh.progress, "/", xh]
+            children: [wK.progress, "/", pK]
           })]
-        }, `${bh.step}`)]
+        }, `${wK.step}`)]
       })
     }
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const KK in modules) Object.freeze(modules[KK]);

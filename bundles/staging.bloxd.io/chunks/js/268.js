@@ -1,105 +1,105 @@
 export const id = 268;
 export const ids = [268];
 export const modules = {
-  66791: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      closeLobbyPromoPopup: () => Qh,
-      openLobbyPromoPopup: () => Yh
+  66827: (KK, wK, iK) => {
+    iK.r(wK), iK.d(wK, {
+      closeLobbyPromoPopup: () => HK,
+      openLobbyPromoPopup: () => LK
     });
-    var xh = Bh(1326),
-      Vh = Bh.n(xh),
-      kh = Bh(2017),
-      Oh = Bh(4767),
-      vh = Bh(3977),
-      Zh = Bh(1950),
-      Rh = Bh(5548),
-      nh = Bh(1467),
-      oh = Bh(1804),
-      Wh = Bh(1835),
-      Th = Bh(4803),
-      Hh = Bh(1924),
-      th = Bh(1388),
-      fh = Bh(5582),
-      Xh = Bh(3928),
-      Kh = Bh(14196),
-      mh = Bh(3920),
-      wh = Bh(5575),
-      lh = Bh(1364);
-    let Ch = null;
+    var pK = iK(1340),
+      aK = iK.n(pK),
+      AK = iK(2076),
+      XK = iK(4894),
+      VK = iK(4074),
+      rK = iK(2004),
+      QK = iK(5733),
+      WK = iK(1496),
+      UK = iK(1854),
+      vK = iK(1884),
+      sK = iK(4942),
+      jK = iK(1974),
+      tK = iK(1397),
+      RK = iK(5758),
+      cK = iK(4031),
+      PK = iK(14436),
+      uK = iK(4029),
+      YK = iK(5755),
+      qK = iK(1368);
+    let gK = null;
 
-    function ih(hh) {
-      var bh, Bh;
+    function IK(KK) {
+      var wK, iK;
       let {
-        pack: xh,
-        close: oh
-      } = hh;
+        pack: pK,
+        close: UK
+      } = KK;
       const {
-        t: Ch
-      } = (0, nh.D)(), {
-        userContext: ih
-      } = (0, th.e)(), Yh = kh.c[xh], Qh = null !== (bh = null === (Bh = (0, Oh.h)((0, Oh.b)(xh))) || void 0 === Bh ? void 0 : Bh.price) && void 0 !== bh ? bh : null, Lh = (0, vh.x)(xh, ih.getOwnedCosmeticPacks()), ph = (0, Xh.k)(xh);
-      return (0, lh.jsxs)("div", {
-        className: Vh()("LobbyPromo", `LobbyPromo-${Yh.tier}`),
-        children: [(0, lh.jsx)(Hh.j, {
+        t: gK
+      } = (0, WK.C)(), {
+        userContext: IK
+      } = (0, tK.c)(), LK = AK.c[pK], HK = null !== (wK = null === (iK = (0, XK.h)((0, XK.c)(pK))) || void 0 === iK ? void 0 : iK.price) && void 0 !== wK ? wK : null, hK = (0, VK.z)(pK, IK.getOwnedCosmeticPacks()), NK = (0, cK.o)(pK);
+      return (0, qK.jsxs)("div", {
+        className: aK()("LobbyPromo", `LobbyPromo-${LK.tier}`),
+        children: [(0, qK.jsx)(jK.j, {
           className: "LobbyPromoExit",
-          onClick: oh
-        }), (0, lh.jsxs)("div", {
+          onClick: UK
+        }), (0, qK.jsxs)("div", {
           className: "LobbyPromoArt",
-          children: [(0, lh.jsx)("div", {
+          children: [(0, qK.jsx)("div", {
             className: "LobbyPromoGlow"
-          }), ph && (0, lh.jsx)("img", {
+          }), NK && (0, qK.jsx)("img", {
             className: "LobbyPromoFigure",
-            src: ph,
-            alt: Yh.displayName,
+            src: NK,
+            alt: LK.displayName,
             draggable: !1
           })]
-        }), (0, lh.jsxs)("div", {
+        }), (0, qK.jsxs)("div", {
           className: "LobbyPromoInfo",
-          children: [(0, lh.jsx)(wh.b, {
-            tier: Yh.tier,
+          children: [(0, qK.jsx)(YK.e, {
+            tier: LK.tier,
             className: "LobbyPromoTier"
-          }), (0, lh.jsx)("h2", {
+          }), (0, qK.jsx)("h2", {
             className: "LobbyPromoName",
-            children: Yh.displayName
-          }), (0, lh.jsx)(fh.f, {
-            pack: xh,
+            children: LK.displayName
+          }), (0, qK.jsx)(RK.f, {
+            pack: pK,
             className: "LobbyPromoPerks",
             withAura: !0
-          }), Lh ? (0, lh.jsxs)("div", {
+          }), hK ? (0, qK.jsxs)("div", {
             className: "LobbyPromoOwned",
-            children: [(0, lh.jsx)(Wh.b, {
+            children: [(0, qK.jsx)(vK.b, {
               name: "check"
-            }), " ", Ch("general:owned")]
-          }) : null !== Qh && (0, lh.jsx)("div", {
+            }), " ", gK("general:owned")]
+          }) : null !== HK && (0, qK.jsx)("div", {
             className: "LobbyPromoBuy",
-            children: (0, lh.jsxs)(Hh.l, {
+            children: (0, qK.jsxs)(jK.k, {
               padDefaultFocus: !0,
               touchPressOn: "pointerup",
               onClick: function() {
-                (0, Zh.reportAnalyticsClick)({
+                (0, rK.reportAnalyticsClick)({
                   id: "lobby_promo.buy",
-                  value: xh
-                }), (0, Kh.b)(oh, {
-                  productId: (0, Oh.b)(xh),
-                  logIn: (hh, bh) => {
-                    (0, mh.s)({
+                  value: pK
+                }), (0, PK.b)(UK, {
+                  productId: (0, XK.c)(pK),
+                  logIn: (KK, wK) => {
+                    (0, uK.r)({
                       mode: "self",
                       source: "lobbyPromo",
-                      openItem: xh,
-                      highlight: xh
-                    }), (0, Rh.d)(hh, bh)
+                      openItem: pK,
+                      highlight: pK
+                    }), (0, QK.c)(KK, wK)
                   },
                   source: "lobbyPromo",
-                  doneValue: `self:${xh}`,
+                  doneValue: `self:${pK}`,
                   pointerKey: "lobbyPromoBuy",
                   failedPointerKey: "lobbyPromoBuyFailed"
                 })
               },
-              children: [(0, lh.jsxs)("span", {
+              children: [(0, qK.jsxs)("span", {
                 className: "LobbyPromoBuyLabel",
-                children: [Ch("general:buy"), " \xb7"]
-              }), (0, lh.jsx)(Th.j, {
-                amount: Qh
+                children: [gK("general:buy"), " \xb7"]
+              }), (0, qK.jsx)(sK.k, {
+                amount: HK
               })]
             })
           })]
@@ -107,74 +107,74 @@ export const modules = {
       })
     }
 
-    function Yh(hh) {
-      if (null !== Ch) return;
-      (0, Zh.reportAnalyticsClick)({
+    function LK(KK) {
+      if (null !== gK) return;
+      (0, rK.reportAnalyticsClick)({
         id: "lobby_promo.shown",
-        value: hh
+        value: KK
       });
-      const bh = oh.NotificationProvider.showCustomPopup({
-        body: bh => (0, lh.jsx)(ih, {
-          pack: hh,
-          close: bh
+      const wK = UK.NotificationProvider.showCustomPopup({
+        body: wK => (0, qK.jsx)(IK, {
+          pack: KK,
+          close: wK
         }),
         middleScreenPopupClassName: "LobbyPromoPanel",
         disableExitButton: !0,
         unlockPointerKey: "lobbyPromo"
       });
-      Ch = bh, bh.getResult().finally((() => {
-        Ch === bh && (Ch = null)
+      gK = wK, wK.getResult().finally((() => {
+        gK === wK && (gK = null)
       }))
     }
 
-    function Qh() {
-      var hh;
-      null === (hh = Ch) || void 0 === hh || hh.tearDownNotification()
+    function HK() {
+      var KK;
+      null === (KK = gK) || void 0 === KK || KK.tearDownNotification()
     }
   },
-  14196: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      b: () => nh
+  14436: (KK, wK, iK) => {
+    iK.d(wK, {
+      b: () => WK
     });
-    var xh = Bh(1950),
-      Vh = Bh(1578),
-      kh = Bh(1804),
-      Oh = Bh(5300),
-      vh = Bh(5366),
-      Zh = Bh(5541);
-    let Rh = !1;
+    var pK = iK(2004),
+      aK = iK(1610),
+      AK = iK(1854),
+      XK = iK(5454),
+      VK = iK(5535),
+      rK = iK(5730);
+    let QK = !1;
 
-    function nh(hh, bh) {
-      Rh ? hh() : ((0, Vh.C)(bh.pointerKey), hh(), async function(hh) {
+    function WK(KK, wK) {
+      QK ? KK() : ((0, aK.w)(wK.pointerKey), KK(), async function(KK) {
         let {
-          productId: bh,
-          logIn: Bh,
-          source: nh,
-          doneValue: oh,
-          pointerKey: Wh,
-          failedPointerKey: Th,
-          onRefused: Hh
-        } = hh;
-        Rh = !0;
+          productId: wK,
+          logIn: iK,
+          source: WK,
+          doneValue: UK,
+          pointerKey: vK,
+          failedPointerKey: sK,
+          onRefused: jK
+        } = KK;
+        QK = !0;
         try {
-          const hh = await (0, vh.i)(bh, null, Bh, nh);
-          if (!hh) return;
-          const Vh = await Oh.premiumCurrencyWalletStore.purchase(bh, null, hh, nh);
-          if (null !== Vh) return null === Hh || void 0 === Hh || Hh(Vh), void kh.NotificationProvider.showAlertPopup({
-            title: Vh,
+          const KK = await (0, VK.f)(wK, null, iK, WK);
+          if (!KK) return;
+          const aK = await XK.premiumCurrencyWalletStore.purchase(wK, null, KK, WK);
+          if (null !== aK) return null === jK || void 0 === jK || jK(aK), void AK.NotificationProvider.showAlertPopup({
+            title: aK,
             confirmText: "general:ok",
-            unlockPointerKey: Th
+            unlockPointerKey: sK
           });
-          (0, xh.reportAnalyticsClick)({
+          (0, pK.reportAnalyticsClick)({
             id: "store.purchase_done",
-            value: oh
-          }), (0, Zh.c)(bh)
+            value: UK
+          }), (0, rK.e)(wK)
         } finally {
-          Rh = !1, (0, Vh.y)(Wh)
+          QK = !1, (0, aK.s)(vK)
         }
-      }(bh))
+      }(wK))
     }
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const KK in modules) Object.freeze(modules[KK]);

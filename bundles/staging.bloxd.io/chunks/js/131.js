@@ -1,368 +1,368 @@
 export const id = 131;
 export const ids = [131];
 export const modules = {
-  10654: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => th,
-      e: () => fh,
-      g: () => mh,
-      h: () => Hh,
-      k: () => Xh
+  10967: (KK, wK, iK) => {
+    iK.d(wK, {
+      e: () => tK,
+      f: () => RK,
+      h: () => uK,
+      j: () => jK,
+      l: () => cK
     });
-    var xh = Bh(1326),
-      Vh = Bh.n(xh),
-      kh = Bh(1467),
-      Oh = Bh(2706),
-      vh = Bh(1835),
-      Zh = Bh(3636),
-      Rh = Bh(2601),
-      nh = Bh(10657),
-      oh = Bh(10666),
-      Wh = Bh(10673),
-      Th = Bh(1364);
+    var pK = iK(1340),
+      aK = iK.n(pK),
+      AK = iK(1496),
+      XK = iK(2796),
+      VK = iK(1884),
+      rK = iK(3745),
+      QK = iK(2713),
+      WK = iK(10973),
+      UK = iK(10976),
+      vK = iK(10979),
+      sK = iK(1368);
 
-    function Hh(hh) {
-      var bh;
+    function jK(KK) {
+      var wK;
       let {
-        report: Bh,
-        group: xh
-      } = hh;
-      const Vh = null === (bh = Bh.teamLabels) || void 0 === bh ? void 0 : bh[xh.team];
-      return (0, Th.jsxs)("span", {
+        report: iK,
+        group: pK
+      } = KK;
+      const aK = null === (wK = iK.teamLabels) || void 0 === wK ? void 0 : wK[pK.team];
+      return (0, sK.jsxs)("span", {
         className: "PostMatchTeamName SmallTextBold",
         style: {
-          "--teamColour": null === xh.colour ? void 0 : (0, Wh.e)(xh.colour)
+          "--teamColour": null === pK.colour ? void 0 : (0, vK.d)(pK.colour)
         },
-        children: [void 0 !== Vh && (0, Th.jsx)(Rh.c, {
-          text: Vh
-        }), void 0 === Vh && xh.team]
+        children: [void 0 !== aK && (0, sK.jsx)(QK.b, {
+          text: aK
+        }), void 0 === aK && pK.team]
       })
     }
 
-    function th(hh) {
+    function tK(KK) {
       let {
-        row: bh
-      } = hh;
+        row: wK
+      } = KK;
       const {
-        t: Bh
-      } = (0, kh.D)();
-      return bh.isMvp || bh.isSvp ? (0, Th.jsx)("span", {
-        className: Vh()("PostMatchTag", bh.isMvp ? "Tag-mvp" : "Tag-svp"),
-        children: Bh(bh.isMvp ? "postMatch:mvp" : "postMatch:svp")
+        t: iK
+      } = (0, AK.C)();
+      return wK.isMvp || wK.isSvp ? (0, sK.jsx)("span", {
+        className: aK()("PostMatchTag", wK.isMvp ? "Tag-mvp" : "Tag-svp"),
+        children: iK(wK.isMvp ? "postMatch:mvp" : "postMatch:svp")
       }) : null
     }
 
-    function fh(hh) {
+    function RK(KK) {
       let {
-        row: bh
-      } = hh;
+        row: wK
+      } = KK;
       const {
-        t: Bh
-      } = (0, kh.D)();
-      return !0 !== bh.left ? null : (0, Th.jsx)("span", {
+        t: iK
+      } = (0, AK.C)();
+      return !0 !== wK.left ? null : (0, sK.jsx)("span", {
         className: "PostMatchTag Tag-left",
-        children: Bh("postMatch:left")
+        children: iK("postMatch:left")
       })
     }
 
-    function Xh(hh) {
+    function cK(KK) {
       let {
-        row: bh
-      } = hh;
+        row: wK
+      } = KK;
       const {
-        t: Bh
-      } = (0, kh.D)();
-      return bh.isViewer ? (0, Th.jsx)("span", {
+        t: iK
+      } = (0, AK.C)();
+      return wK.isViewer ? (0, sK.jsx)("span", {
         className: "PostMatchTag Tag-you",
-        children: Bh("postMatch:you")
+        children: iK("postMatch:you")
       }) : null
     }
-    const Kh = 6;
+    const PK = 6;
 
-    function mh(hh) {
+    function uK(KK) {
       let {
-        view: bh,
-        lobbyOutfits: Bh
-      } = hh;
-      const xh = bh.groups.flatMap((hh => {
-        if (bh.report.teams || hh.rows.length <= Kh) return [{
-          key: hh.team,
-          group: hh
+        view: wK,
+        lobbyOutfits: iK
+      } = KK;
+      const pK = wK.groups.flatMap((KK => {
+        if (wK.report.teams || KK.rows.length <= PK) return [{
+          key: KK.team,
+          group: KK
         }];
-        const Bh = Math.ceil(hh.rows.length / 2);
+        const iK = Math.ceil(KK.rows.length / 2);
         return [{
-          key: `${hh.team}-1`,
+          key: `${KK.team}-1`,
           group: {
-            ...hh,
-            rows: hh.rows.slice(0, Bh)
+            ...KK,
+            rows: KK.rows.slice(0, iK)
           }
         }, {
-          key: `${hh.team}-2`,
+          key: `${KK.team}-2`,
           group: {
-            ...hh,
-            rows: hh.rows.slice(Bh)
+            ...KK,
+            rows: KK.rows.slice(iK)
           }
         }]
       }));
-      return (0, Th.jsx)("div", {
-        className: Vh()("PostMatchScoreboard", {
-          SingleTable: 1 === xh.length
+      return (0, sK.jsx)("div", {
+        className: aK()("PostMatchScoreboard", {
+          SingleTable: 1 === pK.length
         }),
-        children: xh.map((hh => (0, Th.jsx)(wh, {
-          view: bh,
-          group: hh.group,
-          lobbyOutfits: Bh
-        }, hh.key)))
+        children: pK.map((KK => (0, sK.jsx)(YK, {
+          view: wK,
+          group: KK.group,
+          lobbyOutfits: iK
+        }, KK.key)))
       })
     }
 
-    function wh(hh) {
-      var bh;
+    function YK(KK) {
+      var wK;
       let {
-        view: Bh,
-        group: xh,
-        lobbyOutfits: Rh
-      } = hh;
+        view: iK,
+        group: pK,
+        lobbyOutfits: QK
+      } = KK;
       const {
-        t: Wh
-      } = (0, kh.D)(), Kh = (0, Oh.f)("players", nh.d), mh = Rh ? Kh : nh.d, {
-        columns: wh
-      } = Bh.report, lh = !Bh.report.teams;
-      return (0, Th.jsxs)("table", {
-        className: Vh()("PostMatchTable", {
-          Won: xh.won
+        t: vK
+      } = (0, AK.C)(), PK = (0, XK.e)("players", WK.d), uK = QK ? PK : WK.d, {
+        columns: YK
+      } = iK.report, qK = !iK.report.teams;
+      return (0, sK.jsxs)("table", {
+        className: aK()("PostMatchTable", {
+          Won: pK.won
         }),
         style: {
-          "--teamColour": null !== (bh = xh.colour) && void 0 !== bh ? bh : void 0
+          "--teamColour": null !== (wK = pK.colour) && void 0 !== wK ? wK : void 0
         },
-        children: [(0, Th.jsx)("thead", {
-          children: (0, Th.jsxs)("tr", {
-            children: [(0, Th.jsxs)("th", {
+        children: [(0, sK.jsx)("thead", {
+          children: (0, sK.jsxs)("tr", {
+            children: [(0, sK.jsxs)("th", {
               className: "PostMatchTableName",
-              children: [lh && Wh("postMatch:player"), !lh && (0, Th.jsxs)("span", {
+              children: [qK && vK("postMatch:player"), !qK && (0, sK.jsxs)("span", {
                 className: "PostMatchTableTeam",
-                children: [(0, Th.jsx)(Hh, {
-                  report: Bh.report,
-                  group: xh
-                }), xh.won && (0, Th.jsx)(vh.b, {
+                children: [(0, sK.jsx)(jK, {
+                  report: iK.report,
+                  group: pK
+                }), pK.won && (0, sK.jsx)(VK.b, {
                   name: "trophy"
                 })]
               })]
-            }), wh.map((hh => (0, Th.jsx)("th", {
-              children: (0, Th.jsx)(oh.c, {
-                column: hh
+            }), YK.map((KK => (0, sK.jsx)("th", {
+              children: (0, sK.jsx)(UK.c, {
+                column: KK
               })
-            }, hh.key)))]
+            }, KK.key)))]
           })
-        }), (0, Th.jsx)("tbody", {
-          children: xh.rows.map((hh => {
-            const bh = (0, nh.q)(hh, mh.byId);
-            return (0, Th.jsxs)("tr", {
-              className: Vh()({
-                IsLocal: hh.isLocal,
-                Won: hh.won,
-                Left: !0 === hh.left
+        }), (0, sK.jsx)("tbody", {
+          children: pK.rows.map((KK => {
+            const wK = (0, WK.r)(KK, uK.byId);
+            return (0, sK.jsxs)("tr", {
+              className: aK()({
+                IsLocal: KK.isLocal,
+                Won: KK.won,
+                Left: !0 === KK.left
               }),
-              children: [(0, Th.jsx)("td", {
+              children: [(0, sK.jsx)("td", {
                 className: "PostMatchTableName",
-                children: (0, Th.jsxs)("div", {
+                children: (0, sK.jsxs)("div", {
                   className: "PostMatchTablePlayer",
-                  children: [lh && (0, Th.jsx)("span", {
+                  children: [qK && (0, sK.jsx)("span", {
                     className: "PostMatchTablePlace",
-                    children: (0, nh.n)(hh)
-                  }), (0, Th.jsx)("span", {
+                    children: (0, WK.q)(KK)
+                  }), (0, sK.jsx)("span", {
                     className: "PostMatchTableAvatar",
-                    children: bh && (0, Th.jsx)(Zh.e, {
-                      cosmetics: bh
+                    children: wK && (0, sK.jsx)(rK.b, {
+                      cosmetics: wK
                     })
-                  }), (0, Th.jsx)("span", {
+                  }), (0, sK.jsx)("span", {
                     className: "PostMatchTablePlayerName",
-                    children: hh.name
-                  }), (0, Th.jsx)(Xh, {
-                    row: hh
-                  }), (0, Th.jsx)(th, {
-                    row: hh
-                  }), (0, Th.jsx)(fh, {
-                    row: hh
+                    children: KK.name
+                  }), (0, sK.jsx)(cK, {
+                    row: KK
+                  }), (0, sK.jsx)(tK, {
+                    row: KK
+                  }), (0, sK.jsx)(RK, {
+                    row: KK
                   })]
                 })
-              }), wh.map((bh => {
-                var Bh;
-                return (0, Th.jsx)("td", {
-                  children: null !== (Bh = hh.stats[bh.key]) && void 0 !== Bh ? Bh : 0
-                }, bh.key)
+              }), YK.map((wK => {
+                var iK;
+                return (0, sK.jsx)("td", {
+                  children: null !== (iK = KK.stats[wK.key]) && void 0 !== iK ? iK : 0
+                }, wK.key)
               }))]
-            }, hh.index)
+            }, KK.index)
           }))
         })]
       })
     }
   },
-  10666: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => Zh
+  10976: (KK, wK, iK) => {
+    iK.d(wK, {
+      c: () => rK
     });
-    var xh = Bh(1835),
-      Vh = Bh(2802),
-      kh = Bh(2601),
-      Oh = Bh(1364);
+    var pK = iK(1884),
+      aK = iK(2908),
+      AK = iK(2713),
+      XK = iK(1368);
 
-    function vh(hh) {
+    function VK(KK) {
       let {
-        column: bh
-      } = hh;
-      const Bh = bh.icon;
-      return void 0 === Bh ? null : "item" in Bh ? (0, Oh.jsx)("span", {
+        column: wK
+      } = KK;
+      const iK = wK.icon;
+      return void 0 === iK ? null : "item" in iK ? (0, XK.jsx)("span", {
         className: "PostMatchStatIcon PostMatchItemIcon",
-        children: (0, Oh.jsx)(Vh.e, {
-          itemName: Bh.item,
+        children: (0, XK.jsx)(aK.e, {
+          itemName: iK.item,
           amount: 0
         })
-      }) : (0, Oh.jsx)(xh.b, {
+      }) : (0, XK.jsx)(pK.b, {
         className: "PostMatchStatIcon",
-        name: Bh.icon
+        name: iK.icon
       })
     }
 
-    function Zh(hh) {
+    function rK(KK) {
       let {
-        column: bh
-      } = hh;
-      return (0, Oh.jsxs)("span", {
+        column: wK
+      } = KK;
+      return (0, XK.jsxs)("span", {
         className: "PostMatchStatLabel",
-        children: [(0, Oh.jsx)(vh, {
-          column: bh
-        }), (0, Oh.jsx)("span", {
+        children: [(0, XK.jsx)(VK, {
+          column: wK
+        }), (0, XK.jsx)("span", {
           className: "PostMatchStatName",
-          children: (0, Oh.jsx)(kh.c, {
-            text: bh.label
+          children: (0, XK.jsx)(AK.b, {
+            text: wK.label
           })
         })]
       })
     }
   },
-  10651: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => fh,
-      g: () => Xh
+  10960: (KK, wK, iK) => {
+    iK.d(wK, {
+      e: () => RK,
+      h: () => cK
     });
-    var xh = Bh(10654),
-      Vh = Bh(52),
-      kh = Bh(1326),
-      Oh = Bh.n(kh),
-      vh = Bh(2706),
-      Zh = Bh(1835),
-      Rh = Bh(3636),
-      nh = Bh(2601),
-      oh = Bh(10657),
-      Wh = Bh(10666),
-      Th = Bh(2260),
-      Hh = Bh(1364);
+    var pK = iK(10967),
+      aK = iK(59),
+      AK = iK(1340),
+      XK = iK.n(AK),
+      VK = iK(2796),
+      rK = iK(1884),
+      QK = iK(3745),
+      WK = iK(2713),
+      UK = iK(10973),
+      vK = iK(10976),
+      sK = iK(2357),
+      jK = iK(1368);
 
-    function th(hh) {
+    function tK(KK) {
       let {
-        view: bh,
-        lobbyOutfits: Bh
-      } = hh;
-      const kh = (0, vh.f)("players", oh.d),
-        th = Bh ? kh : oh.d,
-        fh = bh.advanced,
-        [Xh, Kh] = (0, Vh.useState)((() => new Set)),
-        mh = bh.groups.flatMap((hh => hh.rows)),
-        wh = (0, Vh.useRef)(null),
+        view: wK,
+        lobbyOutfits: iK
+      } = KK;
+      const AK = (0, VK.e)("players", UK.d),
+        tK = iK ? AK : UK.d,
+        RK = wK.advanced,
+        [cK, PK] = (0, aK.useState)((() => new Set)),
+        uK = wK.groups.flatMap((KK => KK.rows)),
+        YK = (0, aK.useRef)(null),
         {
-          after: lh
-        } = (0, Th.k)(wh, "x");
-      return (0, Hh.jsx)("div", {
-        ref: wh,
-        className: Oh()("PostMatchAdvanced", {
-          MoreRight: lh
+          after: qK
+        } = (0, sK.f)(YK, "x");
+      return (0, jK.jsx)("div", {
+        ref: YK,
+        className: XK()("PostMatchAdvanced", {
+          MoreRight: qK
         }),
-        children: (0, Hh.jsxs)("table", {
+        children: (0, jK.jsxs)("table", {
           className: "PostMatchAdvancedTable",
-          children: [(0, Hh.jsx)("thead", {
-            children: (0, Hh.jsxs)("tr", {
-              children: [(0, Hh.jsx)("th", {
+          children: [(0, jK.jsx)("thead", {
+            children: (0, jK.jsxs)("tr", {
+              children: [(0, jK.jsx)("th", {
                 className: "PostMatchAdvancedCorner"
-              }), mh.map((hh => {
-                var bh;
-                const Bh = (0, oh.q)(hh, th.byId);
-                return (0, Hh.jsxs)("th", {
-                  className: Oh()("PostMatchAdvancedPlayer", {
-                    IsLocal: hh.isLocal,
-                    Left: !0 === hh.left
+              }), uK.map((KK => {
+                var wK;
+                const iK = (0, UK.r)(KK, tK.byId);
+                return (0, jK.jsxs)("th", {
+                  className: XK()("PostMatchAdvancedPlayer", {
+                    IsLocal: KK.isLocal,
+                    Left: !0 === KK.left
                   }),
                   style: {
-                    "--teamColour": null !== (bh = hh.colour) && void 0 !== bh ? bh : void 0
+                    "--teamColour": null !== (wK = KK.colour) && void 0 !== wK ? wK : void 0
                   },
-                  children: [(0, Hh.jsx)("span", {
+                  children: [(0, jK.jsx)("span", {
                     className: "PostMatchAdvancedAvatar",
-                    children: Bh && (0, Hh.jsx)(Rh.e, {
-                      cosmetics: Bh
+                    children: iK && (0, jK.jsx)(QK.b, {
+                      cosmetics: iK
                     })
-                  }), (0, Hh.jsx)("span", {
+                  }), (0, jK.jsx)("span", {
                     className: "PostMatchAdvancedName",
-                    children: hh.name
-                  }), (0, Hh.jsx)(xh.k, {
-                    row: hh
-                  }), (0, Hh.jsx)(xh.d, {
-                    row: hh
-                  }), (0, Hh.jsx)(xh.e, {
-                    row: hh
+                    children: KK.name
+                  }), (0, jK.jsx)(pK.l, {
+                    row: KK
+                  }), (0, jK.jsx)(pK.e, {
+                    row: KK
+                  }), (0, jK.jsx)(pK.f, {
+                    row: KK
                   })]
-                }, hh.index)
+                }, KK.index)
               }))]
             })
-          }), (0, Hh.jsx)("tbody", {
-            children: fh.map((hh => {
-              const bh = Xh.has(hh.key);
-              return (0, Hh.jsxs)(Vh.Fragment, {
-                children: [(0, Hh.jsx)("tr", {
+          }), (0, jK.jsx)("tbody", {
+            children: RK.map((KK => {
+              const wK = cK.has(KK.key);
+              return (0, jK.jsxs)(aK.Fragment, {
+                children: [(0, jK.jsx)("tr", {
                   className: "PostMatchAdvancedSection",
-                  children: (0, Hh.jsx)("th", {
-                    colSpan: mh.length + 1,
-                    children: (0, Hh.jsxs)("button", {
+                  children: (0, jK.jsx)("th", {
+                    colSpan: uK.length + 1,
+                    children: (0, jK.jsxs)("button", {
                       type: "button",
                       className: "PostMatchAdvancedSectionToggle SmallTextBold",
-                      "aria-expanded": !bh,
+                      "aria-expanded": !wK,
                       onClick: () => {
-                        const Bh = new Set(Xh);
-                        bh ? Bh.delete(hh.key) : Bh.add(hh.key), Kh(Bh)
+                        const iK = new Set(cK);
+                        wK ? iK.delete(KK.key) : iK.add(KK.key), PK(iK)
                       },
-                      children: [(0, Hh.jsx)(Zh.b, {
+                      children: [(0, jK.jsx)(rK.b, {
                         name: "angle-down",
-                        className: Oh()("PostMatchAdvancedChevron", {
-                          Folded: bh
+                        className: XK()("PostMatchAdvancedChevron", {
+                          Folded: wK
                         })
-                      }), (0, Hh.jsx)(nh.c, {
-                        text: hh.label
+                      }), (0, jK.jsx)(WK.b, {
+                        text: KK.label
                       })]
                     })
                   })
-                }), !bh && hh.columns.map((hh => (0, Hh.jsxs)("tr", {
-                  children: [(0, Hh.jsx)("th", {
+                }), !wK && KK.columns.map((KK => (0, jK.jsxs)("tr", {
+                  children: [(0, jK.jsx)("th", {
                     className: "PostMatchAdvancedStat",
-                    children: (0, Hh.jsx)(Wh.c, {
-                      column: hh
+                    children: (0, jK.jsx)(vK.c, {
+                      column: KK
                     })
-                  }), mh.map((bh => {
-                    var Bh;
-                    return (0, Hh.jsx)("td", {
-                      className: Oh()({
-                        IsLocal: bh.isLocal,
-                        Left: !0 === bh.left
+                  }), uK.map((wK => {
+                    var iK;
+                    return (0, jK.jsx)("td", {
+                      className: XK()({
+                        IsLocal: wK.isLocal,
+                        Left: !0 === wK.left
                       }),
-                      children: (null !== (Bh = bh.stats[hh.key]) && void 0 !== Bh ? Bh : 0).toLocaleString()
-                    }, bh.index)
+                      children: (null !== (iK = wK.stats[KK.key]) && void 0 !== iK ? iK : 0).toLocaleString()
+                    }, wK.index)
                   }))]
-                }, hh.key)))]
-              }, hh.key)
+                }, KK.key)))]
+              }, KK.key)
             }))
           })]
         })
       })
     }
-    const fh = {
+    const RK = {
       victory: "postMatch:victory",
       defeat: "postMatch:defeat",
       draw: "postMatch:draw",
@@ -370,99 +370,99 @@ export const modules = {
       over: "postMatch:matchOver"
     };
 
-    function Xh(hh) {
+    function cK(KK) {
       let {
-        report: bh,
-        view: Bh,
-        advancedOpen: Vh,
-        lobbyOutfits: kh = !0
-      } = hh;
-      return (0, Hh.jsxs)("div", {
+        report: wK,
+        view: iK,
+        advancedOpen: aK,
+        lobbyOutfits: AK = !0
+      } = KK;
+      return (0, jK.jsxs)("div", {
         className: "PostMatchBody",
-        children: [Vh && (0, Hh.jsx)(th, {
-          view: Bh,
-          lobbyOutfits: kh
-        }), !Vh && bh.columns.length > 0 && (0, Hh.jsx)(xh.g, {
-          view: Bh,
-          lobbyOutfits: kh
+        children: [aK && (0, jK.jsx)(tK, {
+          view: iK,
+          lobbyOutfits: AK
+        }), !aK && wK.columns.length > 0 && (0, jK.jsx)(pK.h, {
+          view: iK,
+          lobbyOutfits: AK
         })]
       })
     }
   },
-  10657: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      A: () => Oh,
-      d: () => oh,
-      e: () => fh,
-      f: () => Wh,
-      i: () => vh,
-      l: () => Rh,
-      n: () => nh,
-      q: () => Th,
-      u: () => Xh,
-      y: () => th
+  10973: (KK, wK, iK) => {
+    iK.d(wK, {
+      d: () => UK,
+      g: () => RK,
+      h: () => vK,
+      i: () => VK,
+      m: () => QK,
+      q: () => WK,
+      r: () => sK,
+      u: () => cK,
+      x: () => tK,
+      y: () => XK
     });
-    var xh = Bh(133),
-      Vh = Bh(7659);
-    const kh = 4;
+    var pK = iK(146),
+      aK = iK(7886);
+    const AK = 4;
 
-    function Oh(hh) {
-      return Math.min(hh.winners.length, kh)
+    function XK(KK) {
+      return Math.min(KK.winners.length, AK)
     }
 
-    function vh(hh, bh) {
-      var Bh;
-      let Vh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const kh = new Set(hh.winnerIndices),
-        Oh = new Set(hh.svpIndices),
-        vh = hh.players.map(((Bh, vh) => {
-          var Zh;
+    function VK(KK, wK) {
+      var iK;
+      let aK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const AK = new Set(KK.winnerIndices),
+        XK = new Set(KK.svpIndices),
+        VK = KK.players.map(((iK, VK) => {
+          var rK;
           return {
-            ...Bh,
-            index: vh,
-            isLocal: null !== bh && Bh.id === bh,
-            isViewer: null !== Vh && Vh !== bh && Bh.id === Vh,
-            won: kh.has(vh),
-            isMvp: hh.mvpIndex === vh,
-            isSvp: Oh.has(vh),
-            colour: hh.teams && null !== Bh.team && null !== (Zh = (0, xh.db)(Bh.team)) && void 0 !== Zh ? Zh : null
+            ...iK,
+            index: VK,
+            isLocal: null !== wK && iK.id === wK,
+            isViewer: null !== aK && aK !== wK && iK.id === aK,
+            won: AK.has(VK),
+            isMvp: KK.mvpIndex === VK,
+            isSvp: XK.has(VK),
+            colour: KK.teams && null !== iK.team && null !== (rK = (0, pK.db)(iK.team)) && void 0 !== rK ? rK : null
           }
         })),
-        Rh = null !== (Bh = vh.find((hh => hh.isLocal))) && void 0 !== Bh ? Bh : null,
-        nh = hh.teams ? function(hh) {
-          const bh = new Map;
-          for (const xh of hh) {
-            var Bh;
-            const hh = null !== (Bh = xh.team) && void 0 !== Bh ? Bh : "";
-            let Vh = bh.get(hh);
-            void 0 === Vh && (Vh = {
-              team: hh,
-              colour: xh.colour,
+        QK = null !== (iK = VK.find((KK => KK.isLocal))) && void 0 !== iK ? iK : null,
+        WK = KK.teams ? function(KK) {
+          const wK = new Map;
+          for (const pK of KK) {
+            var iK;
+            const KK = null !== (iK = pK.team) && void 0 !== iK ? iK : "";
+            let aK = wK.get(KK);
+            void 0 === aK && (aK = {
+              team: KK,
+              colour: pK.colour,
               won: !1,
               rows: []
-            }, bh.set(hh, Vh)), Vh.won ||= xh.won, Vh.rows.push(xh)
+            }, wK.set(KK, aK)), aK.won ||= pK.won, aK.rows.push(pK)
           }
-          return [...bh.values()]
-        }(vh) : [{
+          return [...wK.values()]
+        }(VK) : [{
           team: "",
           colour: null,
           won: !1,
-          rows: vh
+          rows: VK
         }];
       return {
-        report: hh,
-        result: Zh(hh, Rh),
-        rows: vh,
-        local: Rh,
-        groups: nh,
-        winners: vh.filter((hh => hh.won && !0 !== hh.left)),
-        winningGroup: hh.teams ? nh.find((hh => hh.won)) : void 0,
-        advanced: Hh(hh, vh)
+        report: KK,
+        result: rK(KK, QK),
+        rows: VK,
+        local: QK,
+        groups: WK,
+        winners: VK.filter((KK => KK.won && !0 !== KK.left)),
+        winningGroup: KK.teams ? WK.find((KK => KK.won)) : void 0,
+        advanced: jK(KK, VK)
       }
     }
 
-    function Zh(hh, bh) {
-      switch (hh.outcome) {
+    function rK(KK, wK) {
+      switch (KK.outcome) {
         case "coop":
           return "coop";
         case "draw":
@@ -470,108 +470,108 @@ export const modules = {
         case "noWinner":
           return "over";
         case "teamWin":
-          return null === bh ? "over" : bh.won ? "victory" : "defeat"
+          return null === wK ? "over" : wK.won ? "victory" : "defeat"
       }
     }
 
-    function Rh(hh) {
-      return hh.players.some((hh => null !== hh.place))
+    function QK(KK) {
+      return KK.players.some((KK => null !== KK.place))
     }
 
-    function nh(hh) {
-      var bh;
-      return !0 === hh.left ? hh.index + 1 : null !== (bh = hh.place) && void 0 !== bh ? bh : hh.index + 1
+    function WK(KK) {
+      var wK;
+      return !0 === KK.left ? KK.index + 1 : null !== (wK = KK.place) && void 0 !== wK ? wK : KK.index + 1
     }
-    const oh = {
+    const UK = {
       ids: [],
       byId: {},
       localId: null
     };
 
-    function Wh(hh, bh) {
-      var Bh, xh;
-      const kh = null === (Bh = bh[hh.id]) || void 0 === Bh ? void 0 : Bh.cosmetics;
-      return kh ? Object.entries((0, Vh.m)(kh)) : null !== (xh = hh.cosmetics) && void 0 !== xh ? xh : []
+    function vK(KK, wK) {
+      var iK, pK;
+      const AK = null === (iK = wK[KK.id]) || void 0 === iK ? void 0 : iK.cosmetics;
+      return AK ? Object.entries((0, aK.n)(AK)) : null !== (pK = KK.cosmetics) && void 0 !== pK ? pK : []
     }
 
-    function Th(hh, bh) {
-      var Bh;
-      const xh = null === (Bh = bh[hh.id]) || void 0 === Bh ? void 0 : Bh.cosmetics;
-      return xh || (void 0 !== hh.cosmetics ? Object.fromEntries(hh.cosmetics) : void 0)
+    function sK(KK, wK) {
+      var iK;
+      const pK = null === (iK = wK[KK.id]) || void 0 === iK ? void 0 : iK.cosmetics;
+      return pK || (void 0 !== KK.cosmetics ? Object.fromEntries(KK.cosmetics) : void 0)
     }
 
-    function Hh(hh, bh) {
-      return hh.advanced.map((hh => ({
-        ...hh,
-        columns: hh.columns.filter((hh => bh.some((bh => {
-          var Bh;
-          return 0 !== (null !== (Bh = bh.stats[hh.key]) && void 0 !== Bh ? Bh : 0)
+    function jK(KK, wK) {
+      return KK.advanced.map((KK => ({
+        ...KK,
+        columns: KK.columns.filter((KK => wK.some((wK => {
+          var iK;
+          return 0 !== (null !== (iK = wK.stats[KK.key]) && void 0 !== iK ? iK : 0)
         }))))
-      }))).filter((hh => hh.columns.length > 0))
+      }))).filter((KK => KK.columns.length > 0))
     }
 
-    function th(hh) {
-      var bh;
-      const Bh = null === (bh = hh.winningGroup) || void 0 === bh ? void 0 : bh.rows;
-      return hh.groups.every((hh => 1 === hh.rows.length)) && 1 === (null === Bh || void 0 === Bh ? void 0 : Bh.length) && !0 !== Bh[0].left ? Bh[0] : void 0
+    function tK(KK) {
+      var wK;
+      const iK = null === (wK = KK.winningGroup) || void 0 === wK ? void 0 : wK.rows;
+      return KK.groups.every((KK => 1 === KK.rows.length)) && 1 === (null === iK || void 0 === iK ? void 0 : iK.length) && !0 !== iK[0].left ? iK[0] : void 0
     }
-    const fh = 3e3;
+    const RK = 3e3;
 
-    function Xh(hh) {
-      return "coop" !== hh.outcome
+    function cK(KK) {
+      return "coop" !== KK.outcome
     }
   },
-  10673: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => Zh,
-      f: () => Rh
+  10979: (KK, wK, iK) => {
+    iK.d(wK, {
+      d: () => rK,
+      h: () => QK
     });
-    var xh = Bh(8428);
-    const Vh = "#35436e",
-      kh = 3,
-      Oh = "#35436e",
-      vh = 4.5;
+    var pK = iK(8677);
+    const aK = "#35436e",
+      AK = 3,
+      XK = "#35436e",
+      VK = 4.5;
 
-    function Zh(hh) {
-      return nh(hh, Vh, kh)
+    function rK(KK) {
+      return WK(KK, aK, AK)
     }
 
-    function Rh(hh) {
-      return nh(hh, Oh, vh)
+    function QK(KK) {
+      return WK(KK, XK, VK)
     }
 
-    function nh(hh, bh, Bh) {
-      const Vh = oh((0, xh.e)(bh)),
-        kh = hh => {
-          return bh = oh(hh), xh = Vh, (Math.max(bh, xh) + .05) / (Math.min(bh, xh) + .05) >= Bh;
-          var bh, xh
+    function WK(KK, wK, iK) {
+      const aK = UK((0, pK.c)(wK)),
+        AK = KK => {
+          return wK = UK(KK), pK = aK, (Math.max(wK, pK) + .05) / (Math.min(wK, pK) + .05) >= iK;
+          var wK, pK
         },
-        Oh = (0, xh.e)(hh);
-      if (kh(Oh)) return hh;
-      for (let vh = 5; vh < 100; vh += 5) {
-        const hh = (0, xh.e)((0, xh.f)(Oh.map((hh => hh + (255 - hh) * vh / 100))));
-        if (kh(hh)) return (0, xh.f)(hh)
+        XK = (0, pK.c)(KK);
+      if (AK(XK)) return KK;
+      for (let VK = 5; VK < 100; VK += 5) {
+        const KK = (0, pK.c)((0, pK.f)(XK.map((KK => KK + (255 - KK) * VK / 100))));
+        if (AK(KK)) return (0, pK.f)(KK)
       }
       return "#ffffff"
     }
 
-    function oh(hh) {
-      const [bh, Bh, xh] = hh.map((hh => {
-        const bh = hh / 255;
-        return bh <= .03928 ? bh / 12.92 : ((bh + .055) / 1.055) ** 2.4
+    function UK(KK) {
+      const [wK, iK, pK] = KK.map((KK => {
+        const wK = KK / 255;
+        return wK <= .03928 ? wK / 12.92 : ((wK + .055) / 1.055) ** 2.4
       }));
-      return .2126 * bh + .7152 * Bh + .0722 * xh
+      return .2126 * wK + .7152 * iK + .0722 * pK
     }
   },
-  10701: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => Oh,
-      h: () => kh
+  11011: (KK, wK, iK) => {
+    iK.d(wK, {
+      b: () => XK,
+      d: () => AK
     });
-    var xh = Bh(10688);
-    let Vh = {
+    var pK = iK(11001);
+    let aK = {
       open: async () => {
-        throw new Error(xh.d.viewerLoadFailed.text)
+        throw new Error(pK.d.viewerLoadFailed.text)
       },
       replayKey: () => (console.warn("No game client has loaded to save a replay from"), null),
       encode: async () => null,
@@ -579,25 +579,25 @@ export const modules = {
       markSaved: () => {}
     };
 
-    function kh(hh) {
-      Vh = hh
+    function AK(KK) {
+      aK = KK
     }
 
-    function Oh() {
-      return Vh
+    function XK() {
+      return aK
     }
   },
-  10688: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => Oh,
-      h: () => Rh,
-      j: () => nh,
-      l: () => Zh
+  11001: (KK, wK, iK) => {
+    iK.d(wK, {
+      d: () => XK,
+      e: () => QK,
+      f: () => WK,
+      j: () => rK
     });
-    var xh = Bh(23);
-    const Vh = 1500,
-      kh = 1e3,
-      Oh = {
+    var pK = iK(29);
+    const aK = 1500,
+      AK = 1e3,
+      XK = {
         recordingStarted: {
           text: "Started recording",
           type: "Success"
@@ -706,39 +706,39 @@ export const modules = {
           type: "Error"
         }
       },
-      vh = new Set(Object.values(Oh).filter((hh => "Error" === hh.type)).map((hh => hh.text)));
+      VK = new Set(Object.values(XK).filter((KK => "Error" === KK.type)).map((KK => KK.text)));
 
-    function Zh(hh) {
-      return hh instanceof Error && vh.has(hh.message) ? hh.message : void 0
+    function rK(KK) {
+      return KK instanceof Error && VK.has(KK.message) ? KK.message : void 0
     }
 
-    function Rh(hh) {
-      xh.i.OW("hideBottomMessage", hh.text)
+    function QK(KK) {
+      pK.m.OU("hideBottomMessage", KK.text)
     }
 
-    function nh(hh) {
-      var bh;
-      const Bh = null !== (bh = hh.timeoutMs) && void 0 !== bh ? bh : "Error" === hh.type ? Vh : kh;
-      xh.i.OW("showBottomMessage", {
-        message: hh.text,
-        timeoutLength: Bh,
-        type: hh.type
+    function WK(KK) {
+      var wK;
+      const iK = null !== (wK = KK.timeoutMs) && void 0 !== wK ? wK : "Error" === KK.type ? aK : AK;
+      pK.m.OU("showBottomMessage", {
+        message: KK.text,
+        timeoutLength: iK,
+        type: KK.type
       })
     }
   },
-  8428: (hh, bh, Bh) => {
-    function xh(hh) {
-      return `#${[0,1,2].map((bh=>Math.round(Math.min(255,Math.max(0,hh[bh]))).toString(16).padStart(2,"0"))).join("")}`
+  8677: (KK, wK, iK) => {
+    function pK(KK) {
+      return `#${[0,1,2].map((wK=>Math.round(Math.min(255,Math.max(0,KK[wK]))).toString(16).padStart(2,"0"))).join("")}`
     }
 
-    function Vh(hh) {
-      return [parseInt(hh.slice(1, 3), 16), parseInt(hh.slice(3, 5), 16), parseInt(hh.slice(5, 7), 16)]
+    function aK(KK) {
+      return [parseInt(KK.slice(1, 3), 16), parseInt(KK.slice(3, 5), 16), parseInt(KK.slice(5, 7), 16)]
     }
-    Bh.d(bh, {
-      e: () => Vh,
-      f: () => xh
+    iK.d(wK, {
+      c: () => aK,
+      f: () => pK
     })
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const KK in modules) Object.freeze(modules[KK]);

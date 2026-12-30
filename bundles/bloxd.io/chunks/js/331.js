@@ -1,148 +1,148 @@
 export const id = 331;
 export const ids = [331];
 export const modules = {
-  44446: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => xh,
-      i: () => Vh
+  44474: (KK, wK, iK) => {
+    iK.d(wK, {
+      d: () => pK,
+      h: () => aK
     });
-    const xh = "The world isn't loaded, so no blocks can be seen.",
-      Vh = "The world isn't loaded, so nothing in it can be seen."
+    const pK = "The world isn't loaded, so no blocks can be seen.",
+      aK = "The world isn't loaded, so nothing in it can be seen."
   },
-  43084: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => Ch,
-      h: () => lh
+  43076: (KK, wK, iK) => {
+    iK.d(wK, {
+      c: () => gK,
+      d: () => qK
     });
-    var xh = Bh(4668),
-      Vh = Bh(1910),
-      kh = Bh(52),
-      Oh = Bh(43086),
-      vh = Bh(4615),
-      Zh = Bh(1578),
-      Rh = Bh(2639),
-      nh = Bh(2601),
-      oh = Bh(1924),
-      Wh = Bh(1467),
-      Th = Bh(43091),
-      Hh = Bh(1326),
-      th = Bh.n(Hh),
-      fh = Bh(1738),
-      Xh = Bh(19),
-      Kh = Bh(1835),
-      mh = Bh(1559),
-      wh = Bh(1364);
-    const lh = "SleepingOverlay";
+    var pK = iK(4806),
+      aK = iK(1966),
+      AK = iK(59),
+      XK = iK(43084),
+      VK = iK(4745),
+      rK = iK(1610),
+      QK = iK(2742),
+      WK = iK(2713),
+      UK = iK(1974),
+      vK = iK(1496),
+      sK = iK(43087),
+      jK = iK(1340),
+      tK = iK.n(jK),
+      RK = iK(1777),
+      cK = iK(26),
+      PK = iK(1884),
+      uK = iK(1591),
+      YK = iK(1368);
+    const qK = "SleepingOverlay";
 
-    function Ch() {
+    function gK() {
       const {
-        t: hh
-      } = (0, Wh.D)(), {
-        hideAds: bh
-      } = (0, Xh.m)(["hideAds"]), [Bh, Hh] = (0, kh.useState)(!1), [Ch, Yh] = (0, kh.useState)(null), [Qh, Lh] = (0, kh.useState)(1), [ph, dh] = (0, kh.useState)(!1), [Ih, Jh] = (0, kh.useState)(!1), Sh = Ih || bh, ah = (0, kh.useRef)(0), Nh = (0, kh.useRef)(!1), gh = (0, kh.useRef)(!1), Fh = (0, kh.useRef)(), sh = (0, kh.useRef)(null);
+        t: KK
+      } = (0, vK.C)(), {
+        hideAds: wK
+      } = (0, cK.t)(["hideAds"]), [iK, jK] = (0, AK.useState)(!1), [gK, LK] = (0, AK.useState)(null), [HK, hK] = (0, AK.useState)(1), [NK, bK] = (0, AK.useState)(!1), [CK, DK] = (0, AK.useState)(!1), JK = CK || wK, MK = (0, AK.useRef)(0), OK = (0, AK.useRef)(!1), dK = (0, AK.useRef)(!1), fK = (0, AK.useRef)(), eK = (0, AK.useRef)(null);
 
-      function qh() {
-        const hh = Ih ? "Rested Speed" : null;
-        Rh.gameBridge.send("wakeUp", Sh ? null !== Ch && void 0 !== Ch ? Ch : hh : null), sh.current = null, Hh(!1), Yh(null), Lh(1), dh(!1), Jh(!1)
+      function oK() {
+        const KK = CK ? "Rested Speed" : null;
+        QK.gameBridge.send("wakeUp", JK ? null !== gK && void 0 !== gK ? gK : KK : null), eK.current = null, jK(!1), LK(null), hK(1), bK(!1), DK(!1)
       }
 
-      function zh() {
-        return !ph && (qh(), !0)
+      function FK() {
+        return !NK && (oK(), !0)
       }
-      return (0, Vh.h)("PlayerPhysicsTypeUpdate", (hh => {
-        hh !== sh.current && (sh.current = hh, hh === Oh.r.SLEEPING ? (gh.current || (ah.current = Rh.gameBridge.lookup("cameraZoom", null), gh.current = !0), Nh.current = !0, Rh.gameBridge.send("setCameraZoom", 3), Hh(!0), Lh(function() {
-          for (const hh of Rh.gameBridge.lookup("blocksStandingOn", null)) {
-            if (Th.d.leafBeds.includes(hh)) return console.log(`Found leaf bed: ${hh}`), 1;
-            if (Th.d.woolBeds.includes(hh)) return console.log(`Found woold bed: ${hh}`), 2;
-            if (Th.d.strongBeds.includes(hh)) return console.log(`Found strong bed ${hh}`), 3
+      return (0, aK.f)("PlayerPhysicsTypeUpdate", (KK => {
+        KK !== eK.current && (eK.current = KK, KK === XK.n.SLEEPING ? (dK.current || (MK.current = QK.gameBridge.lookup("cameraZoom", null), dK.current = !0), OK.current = !0, QK.gameBridge.send("setCameraZoom", 3), jK(!0), hK(function() {
+          for (const KK of QK.gameBridge.lookup("blocksStandingOn", null)) {
+            if (sK.d.leafBeds.includes(KK)) return console.log(`Found leaf bed: ${KK}`), 1;
+            if (sK.d.woolBeds.includes(KK)) return console.log(`Found woold bed: ${KK}`), 2;
+            if (sK.d.strongBeds.includes(KK)) return console.log(`Found strong bed ${KK}`), 3
           }
           return 1
-        }())) : (gh.current = !1, Hh(!1), Yh(null), Lh(1)))
-      })), (0, kh.useEffect)((() => () => {
-        (0, Zh.y)(lh)
-      }), []), (0, kh.useEffect)((() => {
-        Bh ? (0, Zh.C)(lh) : ((0, Zh.y)(lh), Nh.current && (Rh.gameBridge.send("setCameraZoom", ah.current), Nh.current = !1))
-      }), [Bh]), (0, mh.t)("overlay", Fh, zh, Bh), (0, wh.jsx)(xh.c, {
+        }())) : (dK.current = !1, jK(!1), LK(null), hK(1)))
+      })), (0, AK.useEffect)((() => () => {
+        (0, rK.s)(qK)
+      }), []), (0, AK.useEffect)((() => {
+        iK ? (0, rK.w)(qK) : ((0, rK.s)(qK), OK.current && (QK.gameBridge.send("setCameraZoom", MK.current), OK.current = !1))
+      }), [iK]), (0, uK.m)("overlay", fK, FK, iK), (0, YK.jsx)(pK.c, {
         className: "SleepingOverlay",
         "data-camera-keeper": "",
-        in: Bh,
+        in: iK,
         timeout: 300,
-        nodeRef: Fh,
+        nodeRef: fK,
         unmountOnExit: !0,
-        children: (0, wh.jsx)("div", {
-          ref: Fh,
+        children: (0, YK.jsx)("div", {
+          ref: fK,
           "data-click-sound": "off",
-          onClick: hh => {
-            zh() && hh.stopPropagation()
+          onClick: KK => {
+            FK() && KK.stopPropagation()
           },
-          children: (0, wh.jsxs)("div", {
+          children: (0, YK.jsxs)("div", {
             className: "SleepingOverlayBody",
-            children: [bh && (0, wh.jsx)("div", {
+            children: [wK && (0, YK.jsx)("div", {
               className: "SleepingOverlayChoosePerk",
-              children: hh("classicGame:chooseARestedPerk")
-            }), (0, wh.jsx)("div", {
+              children: KK("classicGame:chooseARestedPerk")
+            }), (0, YK.jsx)("div", {
               className: "SleepingOverlayPerkList",
-              children: vh.f.map((Bh => (0, wh.jsxs)(ih, {
-                restedEffect: Bh,
-                bW: Ch,
-                setChosenRestedEffect: Yh,
-                canClear: bh,
-                children: [(0, wh.jsxs)("div", {
+              children: VK.i.map((iK => (0, YK.jsxs)(IK, {
+                restedEffect: iK,
+                bU: gK,
+                setChosenRestedEffect: LK,
+                canClear: wK,
+                children: [(0, YK.jsxs)("div", {
                   className: "SleepingOverlayPerkTitle",
-                  children: [(0, wh.jsx)(nh.c, {
+                  children: [(0, YK.jsx)(WK.b, {
                     text: [{
-                      icon: Bh
+                      icon: iK
                     }]
-                  }), vh.e[Bh].shortName]
-                }), (0, wh.jsx)("div", {
+                  }), VK.f[iK].shortName]
+                }), (0, YK.jsx)("div", {
                   className: "SleepingOverlayPerkDescription",
-                  children: hh(vh.e[Bh].description, {
-                    time: vh.e[Bh].effectLevelDurations[Qh] / 6e4
+                  children: KK(VK.f[iK].description, {
+                    time: VK.f[iK].effectLevelDurations[HK] / 6e4
                   })
                 })]
-              }, Bh)))
-            }), (0, wh.jsxs)("div", {
+              }, iK)))
+            }), (0, YK.jsxs)("div", {
               className: "SleepingOverlayPerkBottom",
-              children: [(0, wh.jsx)("div", {
+              children: [(0, YK.jsx)("div", {
                 className: "SleepingOverlayPerkBottomSide"
-              }), (0, wh.jsxs)(oh.c, {
+              }), (0, YK.jsxs)(UK.f, {
                 className: "SleepingOverlayWakeUpButton",
-                onClick: hh => {
-                  Sh ? qh() : (dh(!0), (0, fh.$)((() => {
-                    dh(!1), Jh(!0)
-                  }), !0)), hh.stopPropagation()
+                onClick: KK => {
+                  JK ? oK() : (bK(!0), (0, RK.hb)((() => {
+                    bK(!1), DK(!0)
+                  }), !0)), KK.stopPropagation()
                 },
-                loading: ph,
-                children: [!Sh && (0, wh.jsxs)(wh.Fragment, {
-                  children: [(0, wh.jsx)(Kh.b, {
+                loading: NK,
+                children: [!JK && (0, YK.jsxs)(YK.Fragment, {
+                  children: [(0, YK.jsx)(PK.b, {
                     name: "film"
-                  }), " ", hh("classicGame:watchAdToGetRestedPerk")]
-                }), Sh && hh("classicGame:wakeUp")]
-              }), (0, wh.jsxs)("div", {
+                  }), " ", KK("classicGame:watchAdToGetRestedPerk")]
+                }), JK && KK("classicGame:wakeUp")]
+              }), (0, YK.jsxs)("div", {
                 className: "SleepingOverlayPerkBottomSide",
-                children: [(0, wh.jsx)("div", {
-                  className: th()("SleepingOverlayBedIcon", {
-                    SleepingOverlayBedIconActive: 1 === Qh
+                children: [(0, YK.jsx)("div", {
+                  className: tK()("SleepingOverlayBedIcon", {
+                    SleepingOverlayBedIconActive: 1 === HK
                   }),
-                  children: (0, wh.jsx)(nh.c, {
+                  children: (0, YK.jsx)(WK.b, {
                     text: [{
                       icon: "Leaf Bed"
                     }]
                   })
-                }), (0, wh.jsx)("div", {
-                  className: th()("SleepingOverlayBedIcon", {
-                    SleepingOverlayBedIconActive: 2 === Qh
+                }), (0, YK.jsx)("div", {
+                  className: tK()("SleepingOverlayBedIcon", {
+                    SleepingOverlayBedIconActive: 2 === HK
                   }),
-                  children: (0, wh.jsx)(nh.c, {
+                  children: (0, YK.jsx)(WK.b, {
                     text: [{
                       icon: "Red Bed"
                     }]
                   })
-                }), (0, wh.jsx)("div", {
-                  className: th()("SleepingOverlayBedIcon", {
-                    SleepingOverlayBedIconActive: 3 === Qh
+                }), (0, YK.jsx)("div", {
+                  className: tK()("SleepingOverlayBedIcon", {
+                    SleepingOverlayBedIconActive: 3 === HK
                   }),
-                  children: (0, wh.jsx)(nh.c, {
+                  children: (0, YK.jsx)(WK.b, {
                     text: [{
                       icon: "Red Strongbed"
                     }]
@@ -154,175 +154,175 @@ export const modules = {
         })
       })
     }
-    const ih = (0, kh.memo)((function(hh) {
+    const IK = (0, AK.memo)((function(KK) {
       let {
-        children: bh,
-        restedEffect: Bh,
-        bW: xh,
-        setChosenRestedEffect: Vh,
-        canClear: kh
-      } = hh;
-      return Bh === xh ? (0, wh.jsx)(oh.l, {
-        onClick: hh => {
-          kh && Vh(null), hh.stopPropagation()
+        children: wK,
+        restedEffect: iK,
+        bU: pK,
+        setChosenRestedEffect: aK,
+        canClear: AK
+      } = KK;
+      return iK === pK ? (0, YK.jsx)(UK.k, {
+        onClick: KK => {
+          AK && aK(null), KK.stopPropagation()
         },
-        children: bh
-      }) : (0, wh.jsx)(oh.f, {
-        onClick: hh => {
-          Vh(Bh), hh.stopPropagation()
+        children: wK
+      }) : (0, YK.jsx)(UK.h, {
+        onClick: KK => {
+          aK(iK), KK.stopPropagation()
         },
-        children: bh
+        children: wK
       })
     }))
   },
-  44379: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      startWasmPadGameplay: () => Pb
+  44397: (KK, wK, iK) => {
+    iK.r(wK), iK.d(wK, {
+      startWasmPadGameplay: () => Gw
     });
-    var xh = Bh(13629);
-    var Vh = Bh(23),
-      kh = Bh(13525),
-      Oh = Bh(13536),
-      vh = Bh(12890),
-      Zh = Bh(12915),
-      Rh = Bh(12900),
-      nh = Bh(12860);
-    class oh {
+    var pK = iK(13892);
+    var aK = iK(29),
+      AK = iK(13799),
+      XK = iK(13810),
+      VK = iK(13205),
+      rK = iK(13235),
+      QK = iK(13217),
+      WK = iK(13175);
+    class UK {
       constructor() {
         this.fullTiltSinceMs = null
       }
-      update(hh, bh, Bh) {
-        const xh = (0, nh.h)(hh, bh.lookDeadzone);
-        if (Math.hypot(xh.x, xh.y) < .9 || Math.abs(xh.x) < Math.abs(xh.y)) return this.fullTiltSinceMs = null, 1;
-        null === this.fullTiltSinceMs && (this.fullTiltSinceMs = Bh);
-        const Vh = (kh = bh.lookSensitivityX, Math.min(1, 100 / kh));
-        var kh;
-        return 1 + (1.6 - 1) * Math.max(0, Math.min(1, (Bh - this.fullTiltSinceMs - 250 * Vh) / (200 * Vh)))
+      update(KK, wK, iK) {
+        const pK = (0, WK.m)(KK, wK.lookDeadzone);
+        if (Math.hypot(pK.x, pK.y) < .9 || Math.abs(pK.x) < Math.abs(pK.y)) return this.fullTiltSinceMs = null, 1;
+        null === this.fullTiltSinceMs && (this.fullTiltSinceMs = iK);
+        const aK = (AK = wK.lookSensitivityX, Math.min(1, 100 / AK));
+        var AK;
+        return 1 + (1.6 - 1) * Math.max(0, Math.min(1, (iK - this.fullTiltSinceMs - 250 * aK) / (200 * aK)))
       }
       reset() {
         this.fullTiltSinceMs = null
       }
     }
-    const Wh = (hh, bh, Bh, xh, Vh) => {
-        let kh = 1;
-        return "boost" === Bh.lookCurve ? kh = hh.update(bh, Bh, Vh) : hh.reset(),
-          function(hh, bh) {
+    const vK = (KK, wK, iK, pK, aK) => {
+        let AK = 1;
+        return "boost" === iK.lookCurve ? AK = KK.update(wK, iK, aK) : KK.reset(),
+          function(KK, wK) {
             let {
-              yawBoost: Bh = 1,
-              aiming: xh = !1
+              yawBoost: iK = 1,
+              aiming: pK = !1
             } = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-            const Vh = (0, nh.f)((0, nh.h)(hh, bh.lookDeadzone), bh.lookCurve),
-              kh = 220 * Math.PI / 180,
-              Oh = xh ? bh.aimLookSensitivity / 100 : 1,
-              vh = bh.lookSensitivityX / 100 * Oh,
-              Zh = bh.lookSensitivityY / 100 * Oh;
+            const aK = (0, WK.i)((0, WK.m)(KK, wK.lookDeadzone), wK.lookCurve),
+              AK = 220 * Math.PI / 180,
+              XK = pK ? wK.aimLookSensitivity / 100 : 1,
+              VK = wK.lookSensitivityX / 100 * XK,
+              rK = wK.lookSensitivityY / 100 * XK;
             return {
-              yawRadPerSec: Vh.x * kh * vh * Bh * (bh.invertLookX ? -1 : 1),
-              pitchRadPerSec: Vh.y * kh * .7 * Zh * (bh.invertLookY ? -1 : 1)
+              yawRadPerSec: aK.x * AK * VK * iK * (wK.invertLookX ? -1 : 1),
+              pitchRadPerSec: aK.y * AK * .7 * rK * (wK.invertLookY ? -1 : 1)
             }
-          }(bh, Bh, {
-            yawBoost: kh,
-            aiming: xh
+          }(wK, iK, {
+            yawBoost: AK,
+            aiming: pK
           })
       },
-      Th = (hh, bh) => bh ? {
-        move: hh.rightStick,
-        look: hh.leftStick
+      sK = (KK, wK) => wK ? {
+        move: KK.rightStick,
+        look: KK.leftStick
       } : {
-        move: hh.leftStick,
-        look: hh.rightStick
+        move: KK.leftStick,
+        look: KK.rightStick
       };
-    var Hh = Bh(1578),
-      th = Bh(7089),
-      fh = Bh(43084),
-      Xh = Bh(2333),
-      Kh = Bh(1461),
-      mh = Bh(12927),
-      wh = Bh(13438),
-      lh = Bh(13553);
-    const Ch = {
-        emoteWheel: kh.g,
-        quickChatWheel: wh.b,
-        actionWheel: lh.p
+    var jK = iK(1610),
+      tK = iK(7251),
+      RK = iK(43076),
+      cK = iK(2440),
+      PK = iK(1488),
+      uK = iK(13243),
+      YK = iK(13707),
+      qK = iK(13822);
+    const gK = {
+        emoteWheel: AK.g,
+        quickChatWheel: YK.d,
+        actionWheel: qK.r
       },
-      ih = Object.keys(Ch),
-      Yh = "dead",
-      Qh = hh => (0, Hh.u)().includes(hh),
-      Lh = [{
-        isOpen: kh.k,
-        openButton: () => (0, vh.j)("emoteWheel"),
-        aim: hh => {
-          Vh.i.OW("emoteWheelPadAim", hh)
+      IK = Object.keys(gK),
+      LK = "dead",
+      HK = KK => (0, jK.q)().includes(KK),
+      hK = [{
+        isOpen: AK.j,
+        openButton: () => (0, VK.e)("emoteWheel"),
+        aim: KK => {
+          aK.m.OU("emoteWheelPadAim", KK)
         },
-        commit: hh => {
-          Vh.i.OW("requestEmoteWheelPadCommit", hh)
+        commit: KK => {
+          aK.m.OU("requestEmoteWheelPadCommit", KK)
         },
         close: () => {
-          Vh.i.OW("requestEmoteWheelClose")
+          aK.m.OU("requestEmoteWheelClose")
         }
       }, {
-        isOpen: wh.b,
-        openButton: () => (0, vh.j)("chat"),
-        aim: hh => {
-          Vh.i.OW(wh.c, hh)
+        isOpen: YK.d,
+        openButton: () => (0, VK.e)("chat"),
+        aim: KK => {
+          aK.m.OU(YK.f, KK)
         },
-        commit: hh => {
-          Vh.i.OW(wh.e, hh)
+        commit: KK => {
+          aK.m.OU(YK.l, KK)
         },
         close: () => {
-          Vh.i.OW(wh.d)
+          aK.m.OU(YK.h)
         },
-        keptOpenBy: [Yh]
+        keptOpenBy: [LK]
       }, {
-        isOpen: lh.p,
-        openButton: () => (0, vh.j)("actionButton"),
-        aim: hh => {
-          Vh.i.OW(lh.e, hh)
+        isOpen: qK.r,
+        openButton: () => (0, VK.e)("actionButton"),
+        aim: KK => {
+          aK.m.OU(qK.d, KK)
         },
-        commit: hh => {
-          Vh.i.OW(lh.i, hh)
+        commit: KK => {
+          aK.m.OU(qK.i, KK)
         },
         close: () => {
-          Vh.i.OW(lh.h)
+          aK.m.OU(qK.e)
         }
       }],
-      ph = () => {
-        var hh;
-        return null !== (hh = Lh.find((hh => hh.isOpen()))) && void 0 !== hh ? hh : null
+      NK = () => {
+        var KK;
+        return null !== (KK = hK.find((KK => KK.isOpen()))) && void 0 !== KK ? KK : null
       },
-      dh = hh => (0, vh.P)(hh.openButton()),
-      Ih = (hh, bh) => !(0, nh.C)(hh.frame.values, bh);
-    var Jh = Bh(19),
-      Sh = Bh(2129),
-      ah = Bh(7139),
-      Nh = Bh(13429),
-      gh = Bh(12918),
-      Fh = Bh(1851),
-      sh = Bh(2249),
-      qh = Bh(13389),
-      zh = Bh(13544),
-      ch = Bh(2639),
-      Dh = Bh(13480),
-      jh = Bh(13476),
-      eh = Bh(13432);
-    class Gh {
+      bK = KK => (0, VK.G)(KK.openButton()),
+      CK = (KK, wK) => !(0, WK.M)(KK.frame.values, wK);
+    var DK = iK(26),
+      JK = iK(2190),
+      MK = iK(7330),
+      OK = iK(13697),
+      dK = iK(13241),
+      fK = iK(1904),
+      eK = iK(2344),
+      oK = iK(13661),
+      FK = iK(13819),
+      ZK = iK(2742),
+      xK = iK(13743),
+      yK = iK(13739),
+      zK = iK(13704);
+    class SK {
       constructor() {
         this.lostAtMs = null
       }
-      update(hh, bh) {
-        return hh ? (this.lostAtMs = null, !1) : (this.lostAtMs ??= bh, bh - this.lostAtMs >= 250)
+      update(KK, wK) {
+        return KK ? (this.lostAtMs = null, !1) : (this.lostAtMs ??= wK, wK - this.lostAtMs >= 250)
       }
       reset() {
         this.lostAtMs = null
       }
     }
-    class yh {
-      constructor(hh, bh) {
-        this.press = hh, this.release = bh, this.downAtMs = null, this.token = null, this.latched = !1
+    class mK {
+      constructor(KK, wK) {
+        this.press = KK, this.release = wK, this.downAtMs = null, this.token = null, this.latched = !1
       }
-      update(hh, bh, Bh, xh) {
-        if (hh && null === this.downAtMs) return this.downAtMs = Bh, this.latched = xh, void(this.token = this.press(xh));
-        null !== this.downAtMs && (this.latched ? hh && this.end() : !bh && Bh - this.downAtMs >= 40 && this.end())
+      update(KK, wK, iK, pK) {
+        if (KK && null === this.downAtMs) return this.downAtMs = iK, this.latched = pK, void(this.token = this.press(pK));
+        null !== this.downAtMs && (this.latched ? KK && this.end() : !wK && iK - this.downAtMs >= 40 && this.end())
       }
       isLatched() {
         return null !== this.downAtMs && this.latched
@@ -334,147 +334,147 @@ export const modules = {
         null !== this.downAtMs && this.end()
       }
       end() {
-        const hh = this.token;
-        this.downAtMs = null, this.token = null, this.latched = !1, this.release(hh)
+        const KK = this.token;
+        this.downAtMs = null, this.token = null, this.latched = !1, this.release(KK)
       }
     }
-    const Ph = {
+    const TK = {
         kind: "specialAction",
         action: "SpecialAction2"
       },
-      rh = hh => {
-        let bh = null;
-        const Bh = new eh.e,
-          xh = () => {
-            bh && (((hh, bh, Bh) => {
-              switch (Bh.kind) {
+      GK = KK => {
+        let wK = null;
+        const iK = new zK.d,
+          pK = () => {
+            wK && (((KK, wK, iK) => {
+              switch (iK.kind) {
                 case "reload":
-                  return void bh.specialActionUp("SpecialAction1");
+                  return void wK.specialActionUp("SpecialAction1");
                 case "specialAction":
-                  return void bh.specialActionUp(Bh.action);
+                  return void wK.specialActionUp(iK.action);
                 case "customButton":
-                  return void ch.gameBridge.send("pressCustomButton", {
-                    id: Bh.id,
+                  return void ZK.gameBridge.send("pressCustomButton", {
+                    id: iK.id,
                     down: !1
                   });
                 case "touchButton":
-                  hh.pressTouchButton(!1)
+                  KK.pressTouchButton(!1)
               }
-            })(hh, bh.bodies, bh.action), bh = null)
+            })(KK, wK.bodies, wK.action), wK = null)
           },
-          kh = (Bh, Vh, kh, Oh) => {
-            xh(), bh = {
-              action: Vh,
-              bodies: Bh,
-              heldBy: kh,
-              atMs: Oh
-            }, ((hh, bh, Bh) => {
-              switch (Bh.kind) {
+          AK = (iK, aK, AK, XK) => {
+            pK(), wK = {
+              action: aK,
+              bodies: iK,
+              heldBy: AK,
+              atMs: XK
+            }, ((KK, wK, iK) => {
+              switch (iK.kind) {
                 case "reload":
-                  return bh.reloadGun(), void bh.specialActionDown("SpecialAction1");
+                  return wK.reloadGun(), void wK.specialActionDown("SpecialAction1");
                 case "specialAction":
-                  return void bh.specialActionDown(Bh.action);
+                  return void wK.specialActionDown(iK.action);
                 case "customButton":
-                  return void ch.gameBridge.send("pressCustomButton", {
-                    id: Bh.id,
+                  return void ZK.gameBridge.send("pressCustomButton", {
+                    id: iK.id,
                     down: !0
                   });
                 case "touchButton":
-                  hh.pressTouchButton(!0)
+                  KK.pressTouchButton(!0)
               }
-            })(hh, Bh, Vh)
+            })(KK, iK, aK)
           };
         return {
-          update: (Oh, Rh, oh, Wh) => {
-            var Th;
-            const Hh = (0, Dh.j)(hh.contextActionInputs()),
-              th = null !== (Th = Hh[0]) && void 0 !== Th ? Th : Ph;
-            (0, jh.e)((0, Dh.d)(th) ? th : null);
-            const fh = (0, Dh.b)(Hh);
-            (0, jh.g)(fh);
-            const Xh = (0, vh.j)("actionButton");
-            if (fh) {
-              const hh = Bh.update(Rh.wasPressed(Xh), Rh.isHeld(Xh), oh, Wh);
-              "tap" === hh ? kh(Oh, th, [Xh], oh) : "hold" === hh && (Zh.b.consumeButton(Xh), Vh.i.OW(lh.l, Hh))
-            } else Bh.release(), Rh.wasPressed(Xh) && kh(Oh, th, [Xh], oh);
-            bh && oh - bh.atMs >= 40 && !bh.heldBy.some((hh => (0, nh.C)(Rh.frame.values, hh))) && xh()
+          update: (XK, QK, UK, vK) => {
+            var sK;
+            const jK = (0, xK.n)(KK.contextActionInputs()),
+              tK = null !== (sK = jK[0]) && void 0 !== sK ? sK : TK;
+            (0, yK.e)((0, xK.f)(tK) ? tK : null);
+            const RK = (0, xK.b)(jK);
+            (0, yK.f)(RK);
+            const cK = (0, VK.e)("actionButton");
+            if (RK) {
+              const KK = iK.update(QK.wasPressed(cK), QK.isHeld(cK), UK, vK);
+              "tap" === KK ? AK(XK, tK, [cK], UK) : "hold" === KK && (rK.b.consumeButton(cK), aK.m.OU(qK.m, jK))
+            } else iK.release(), QK.wasPressed(cK) && AK(XK, tK, [cK], UK);
+            wK && UK - wK.atMs >= 40 && !wK.heldBy.some((KK => (0, WK.M)(QK.frame.values, KK))) && pK()
           },
-          pressPicked: (hh, bh) => {
-            kh(hh, bh, [(0, vh.j)("menuConfirm"), (0, vh.j)("actionButton")], performance.now())
+          pressPicked: (KK, wK) => {
+            AK(KK, wK, [(0, VK.e)("menuConfirm"), (0, VK.e)("actionButton")], performance.now())
           },
           release: () => {
-            Bh.release(), xh(), (0, jh.e)(null), (0, jh.g)(!1)
+            iK.release(), pK(), (0, yK.e)(null), (0, yK.f)(!1)
           }
         }
       };
-    var Uh = Bh(12855);
-    var Ah = Bh(13487),
-      Mh = Bh(429),
-      Eh = Bh(4905),
-      uh = Bh(12909),
-      hb = Bh(13621);
-    class bb {
+    var EK = iK(13168);
+    var kK = iK(13753),
+      lK = iK(438),
+      nK = iK(5036),
+      BK = iK(13232),
+      Kw = iK(13890);
+    class ww {
       constructor() {
         this.regainPending = !1, this.regainedAtMs = -1 / 0, this.graceEndsMs = -1 / 0, this.ignoringHeld = !1
       }
       lostToPadScreen() {
         this.regainPending = !0
       }
-      filter(hh, bh) {
-        this.regainPending && (this.regainPending = !1, this.regainedAtMs = bh, this.graceEndsMs = bh + 500);
-        const Bh = bh < this.graceEndsMs;
-        return Bh && (hh.sneakPressed || hh.sneakTogglePressed) && (this.graceEndsMs = Math.min(this.regainedAtMs + 1e3, Math.max(this.graceEndsMs, bh + 300))), hh.sneakHeld ? Bh && hh.sneakPressed && (this.ignoringHeld = !0) : this.ignoringHeld = !1, {
-          sneakHeld: hh.sneakHeld && !this.ignoringHeld,
-          sneakPressed: hh.sneakPressed && !this.ignoringHeld,
-          sneakTogglePressed: hh.sneakTogglePressed && !Bh
+      filter(KK, wK) {
+        this.regainPending && (this.regainPending = !1, this.regainedAtMs = wK, this.graceEndsMs = wK + 500);
+        const iK = wK < this.graceEndsMs;
+        return iK && (KK.sneakPressed || KK.sneakTogglePressed) && (this.graceEndsMs = Math.min(this.regainedAtMs + 1e3, Math.max(this.graceEndsMs, wK + 300))), KK.sneakHeld ? iK && KK.sneakPressed && (this.ignoringHeld = !0) : this.ignoringHeld = !1, {
+          sneakHeld: KK.sneakHeld && !this.ignoringHeld,
+          sneakPressed: KK.sneakPressed && !this.ignoringHeld,
+          sneakTogglePressed: KK.sneakTogglePressed && !iK
         }
       }
     }
-    var Bb = Bh(13602),
-      xb = Bh(13490),
-      Vb = Bh(13492),
-      kb = Bh(13496);
-    class Ob {
-      constructor(hh) {
-        this.bodies = hh, this.gesture = new eh.e, this.zoomBodies = null
+    var iw = iK(13870),
+      pw = iK(13757),
+      aw = iK(13759),
+      Aw = iK(13768);
+    class Xw {
+      constructor(KK) {
+        this.bodies = KK, this.gesture = new zK.d, this.zoomBodies = null
       }
-      update(hh, bh, Bh, xh, Vh) {
-        if (!Vh) return this.release(), hh.wasPressed(bh);
-        if (null !== this.zoomBodies) return hh.isHeld(bh) || this.endZoom(), !1;
-        const kh = this.gesture.update(hh.wasPressed(bh), hh.isHeld(bh), Bh, xh);
-        return "hold" === kh && hh.isHeld(bh) && (this.zoomBodies = this.bodies(), this.zoomBodies.zoom(!0)), "tap" === kh
+      update(KK, wK, iK, pK, aK) {
+        if (!aK) return this.release(), KK.wasPressed(wK);
+        if (null !== this.zoomBodies) return KK.isHeld(wK) || this.endZoom(), !1;
+        const AK = this.gesture.update(KK.wasPressed(wK), KK.isHeld(wK), iK, pK);
+        return "hold" === AK && KK.isHeld(wK) && (this.zoomBodies = this.bodies(), this.zoomBodies.zoom(!0)), "tap" === AK
       }
       release() {
         this.gesture.release(), this.endZoom()
       }
       endZoom() {
-        var hh;
-        null === (hh = this.zoomBodies) || void 0 === hh || hh.zoom(!1), this.zoomBodies = null
+        var KK;
+        null === (KK = this.zoomBodies) || void 0 === KK || KK.zoom(!1), this.zoomBodies = null
       }
     }
-    var vb = Bh(13393),
-      Zb = Bh(13452);
-    const Rb = () => vb.e[(0, Rh.g)().tapHoldTime].wheelMs,
-      nb = () => ((0, Nh.c)(), (0, Zb.c)("controllerMenuKey")),
-      ob = (hh, bh, Bh) => new yh((Bh => {
-        const xh = hh.bodies();
+    var Vw = iK(13668),
+      rw = iK(13721);
+    const Qw = () => Vw.b[(0, QK.g)().tapHoldTime].wheelMs,
+      Ww = () => ((0, OK.d)(), (0, rw.c)("controllerMenuKey")),
+      Uw = (KK, wK, iK) => new mK((iK => {
+        const pK = KK.bodies();
         return {
-          bodies: xh,
-          press: bh(xh, Bh)
+          bodies: pK,
+          press: wK(pK, iK)
         }
-      }), (hh => {
+      }), (KK => {
         let {
-          bodies: bh,
-          press: xh
-        } = hh;
-        Bh(bh, xh)
+          bodies: wK,
+          press: pK
+        } = KK;
+        iK(wK, pK)
       })),
-      Wb = {
+      vw = {
         running: !1,
         latchedAtMs: -1 / 0
       },
-      Tb = hh => {
-        const bh = {
+      sw = KK => {
+        const wK = {
           x: 0,
           y: 0,
           magnitude: 0,
@@ -484,46 +484,46 @@ export const modules = {
           running: !1,
           sprintHeld: !1
         };
-        let Bh = Wb;
-        const kh = new bb,
-          Oh = Vh.i.subscribe("appManagerUpdated|activeInputDevice", (bh => {
-            hh.deviceChanged(bh)
+        let iK = vw;
+        const AK = new ww,
+          XK = aK.m.subscribe("appManagerUpdated|activeInputDevice", (wK => {
+            KK.deviceChanged(wK)
           }));
-        let oh = null,
-          Wh = 0;
-        const Hh = () => {
-          oh = null, (0, xb.c)(null)
+        let UK = null,
+          vK = 0;
+        const jK = () => {
+          UK = null, (0, pw.e)(null)
         };
-        let Lh = !1;
-        const ph = new Gh,
-          dh = hh.look,
-          Ih = new eh.e,
-          Nh = new eh.e,
-          ch = rh(hh),
-          Dh = Vh.i.subscribe(lh.n, (bh => {
-            ch.pressPicked(hh.bodies(), bh)
+        let hK = !1;
+        const NK = new SK,
+          bK = KK.look,
+          CK = new zK.d,
+          OK = new zK.d,
+          ZK = GK(KK),
+          xK = aK.m.subscribe(qK.o, (wK => {
+            ZK.pressPicked(KK.bodies(), wK)
           })),
-          jh = ob(hh, ((hh, bh) => hh.primaryFireDown(!bh)), ((hh, bh) => {
-            hh.primaryFireUp(bh)
+          yK = Uw(KK, ((KK, wK) => KK.primaryFireDown(!wK)), ((KK, wK) => {
+            KK.primaryFireUp(wK)
           })),
-          yh = ob(hh, (hh => hh.altFireDown()), ((hh, bh) => {
-            hh.altFireUp(bh)
+          mK = Uw(KK, (KK => KK.altFireDown()), ((KK, wK) => {
+            KK.altFireUp(wK)
           }));
-        let Ph = !1,
-          Zb = -1 / 0,
-          Tb = !1,
-          Hb = !1;
-        const tb = (0, qh.e)(nh.Y),
-          fb = (0, qh.e)(nh.Y),
-          Xb = new eh.e;
-        let Kb = !1;
-        const mb = new Ob((() => hh.bodies())),
-          wb = () => {
-            tb.reset(), fb.reset(), Xb.release(), mb.release(), (0, kb.i)(!1), dh.release(), jh.cancel(), (0, Vb.h)(!1), yh.cancel(), ch.release(), Ih.release(), Nh.release(), Hh()
+        let TK = !1,
+          rw = -1 / 0,
+          sw = !1,
+          jw = !1;
+        const tw = (0, oK.b)(WK.db),
+          Rw = (0, oK.b)(WK.db),
+          Pw = new zK.d;
+        let uw = !1;
+        const Yw = new Xw((() => KK.bodies())),
+          qw = () => {
+            tw.reset(), Rw.reset(), Pw.release(), Yw.release(), (0, Aw.f)(!1), bK.release(), yK.cancel(), (0, aw.c)(!1), mK.cancel(), ZK.release(), CK.release(), OK.release(), jK()
           },
-          lb = function() {
-            let xh = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-            wb(), Tb = !1, xh || (Ph = !1, Bh = Wb, Object.assign(bh, {
+          gw = function() {
+            let pK = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+            qw(), sw = !1, pK || (TK = !1, iK = vw, Object.assign(wK, {
               x: 0,
               y: 0,
               magnitude: 0,
@@ -532,155 +532,155 @@ export const modules = {
               jumpPressed: !1,
               running: !1,
               sprintHeld: !1
-            }), hh.stopMoving())
+            }), KK.stopMoving())
           };
-        let Cb = !1;
-        const ib = function(xh, Oh, Zh) {
-            let oh = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
-            if (!(0, Fh.f)()) return void(Cb || (Cb = !0, Ph = !1, hh.stopMoving()));
-            Cb = !1;
-            const Wh = (0, Rh.g)(),
-              Th = ((hh, bh) => {
-                const Bh = (0, nh.h)(hh, bh),
-                  xh = Math.min(1, Math.hypot(Bh.x, Bh.y));
+        let Iw = !1;
+        const Lw = function(pK, XK, rK) {
+            let UK = arguments.length > 3 && void 0 !== arguments[3] && arguments[3];
+            if (!(0, fK.l)()) return void(Iw || (Iw = !0, TK = !1, KK.stopMoving()));
+            Iw = !1;
+            const vK = (0, QK.g)(),
+              sK = ((KK, wK) => {
+                const iK = (0, WK.m)(KK, wK),
+                  pK = Math.min(1, Math.hypot(iK.x, iK.y));
                 return {
-                  magnitude: xh,
-                  speed: Math.min(1, xh / .8),
-                  headingOffset: 0 === xh ? 0 : Math.atan2(Bh.x, -Bh.y),
-                  x: Bh.x,
-                  y: Bh.y
+                  magnitude: pK,
+                  speed: Math.min(1, pK / .8),
+                  headingOffset: 0 === pK ? 0 : Math.atan2(iK.x, -iK.y),
+                  x: iK.x,
+                  y: iK.y
                 }
-              })(Oh, Wh.moveDeadzone),
-              Hh = (0, vh.j)("sprint");
-            Bh = ((hh, bh) => {
+              })(XK, vK.moveDeadzone),
+              jK = (0, VK.e)("sprint");
+            iK = ((KK, wK) => {
               let {
-                sprintPressed: Bh,
-                magnitude: xh,
-                autoSprint: Vh,
-                nowMs: kh
-              } = bh;
-              const Oh = Bh ? kh : hh.latchedAtMs,
-                vh = (hh => {
+                sprintPressed: iK,
+                magnitude: pK,
+                autoSprint: aK,
+                nowMs: AK
+              } = wK;
+              const XK = iK ? AK : KK.latchedAtMs,
+                VK = (KK => {
                   let {
-                    running: bh,
-                    magnitude: Bh,
-                    sprintPressed: xh,
-                    autoSprint: Vh
-                  } = hh;
-                  return !(Bh < .5) && (!!xh || !!(Vh && Bh >= .9) || bh)
+                    running: wK,
+                    magnitude: iK,
+                    sprintPressed: pK,
+                    autoSprint: aK
+                  } = KK;
+                  return !(iK < .5) && (!!pK || !!(aK && iK >= .9) || wK)
                 })({
-                  running: hh.running,
-                  magnitude: xh,
-                  sprintPressed: kh - Oh <= 1e3,
-                  autoSprint: Vh
+                  running: KK.running,
+                  magnitude: pK,
+                  sprintPressed: AK - XK <= 1e3,
+                  autoSprint: aK
                 });
               return {
-                running: vh,
-                latchedAtMs: vh ? -1 / 0 : Oh
+                running: VK,
+                latchedAtMs: VK ? -1 / 0 : XK
               }
-            })(Bh, {
-              sprintPressed: xh.wasPressed(Hh),
-              magnitude: Th.magnitude,
-              autoSprint: Wh.autoSprint,
-              nowMs: Zh
-            }), bh.running = Bh.running, bh.sprintHeld = xh.isHeld(Hh), bh.x = Th.x, bh.y = Th.y, bh.magnitude = Th.speed, bh.headingOffset = Th.headingOffset, Th.magnitude > 0 && (!Ph || Zh - Zb >= 1e3) && (Zb = Zh, Vh.i.OW("stickMoved")), Ph = Th.magnitude > 0;
-            const th = (0, vh.j)("jump");
-            if (bh.jumpHeld = xh.isHeld(th), bh.jumpPressed = xh.wasPressed(th), bh.jumpPressed && hh.bodies().jumpDown(), oh) return void hh.move(bh, null);
-            const fh = (0, vh.j)("sneak"),
-              Xh = kh.filter({
-                sneakHeld: xh.isHeld(fh),
-                sneakPressed: xh.wasPressed(fh),
-                sneakTogglePressed: mb.update(xh, (0, vh.j)("sneakToggle"), Zh, Rb(), hh.zoomAllowed())
-              }, Zh);
-            hh.move(bh, {
-              ...Xh,
-              mode: Wh.sneakMode
+            })(iK, {
+              sprintPressed: pK.wasPressed(jK),
+              magnitude: sK.magnitude,
+              autoSprint: vK.autoSprint,
+              nowMs: rK
+            }), wK.running = iK.running, wK.sprintHeld = pK.isHeld(jK), wK.x = sK.x, wK.y = sK.y, wK.magnitude = sK.speed, wK.headingOffset = sK.headingOffset, sK.magnitude > 0 && (!TK || rK - rw >= 1e3) && (rw = rK, aK.m.OU("stickMoved")), TK = sK.magnitude > 0;
+            const tK = (0, VK.e)("jump");
+            if (wK.jumpHeld = pK.isHeld(tK), wK.jumpPressed = pK.wasPressed(tK), wK.jumpPressed && KK.bodies().jumpDown(), UK) return void KK.move(wK, null);
+            const RK = (0, VK.e)("sneak"),
+              cK = AK.filter({
+                sneakHeld: pK.isHeld(RK),
+                sneakPressed: pK.wasPressed(RK),
+                sneakTogglePressed: Yw.update(pK, (0, VK.e)("sneakToggle"), rK, Qw(), KK.zoomAllowed())
+              }, rK);
+            KK.move(wK, {
+              ...cK,
+              mode: vK.sneakMode
             })
           },
-          Yb = (hh, bh) => {
-            const Bh = (0, vh.j)("chat");
-            if ("off" === (0, Rh.g)().quickChat) return void(hh.wasPressed(Bh) && (Zh.b.consumeButton(Bh), Vh.i.OW(Ah.e)));
-            const xh = Ih.update(hh.wasPressed(Bh), hh.isHeld(Bh), bh, Rb());
-            "tap" === xh || "hold" === xh && null === (0, sh.e)() ? Vh.i.OW(Ah.e) : "hold" === xh && (Zh.b.consumeButton(Bh), Vh.i.OW(wh.g))
+          Hw = (KK, wK) => {
+            const iK = (0, VK.e)("chat");
+            if ("off" === (0, QK.g)().quickChat) return void(KK.wasPressed(iK) && (rK.b.consumeButton(iK), aK.m.OU(kK.c)));
+            const pK = CK.update(KK.wasPressed(iK), KK.isHeld(iK), wK, Qw());
+            "tap" === pK || "hold" === pK && null === (0, eK.d)() ? aK.m.OU(kK.c) : "hold" === pK && (rK.b.consumeButton(iK), aK.m.OU(YK.m))
           },
-          Qb = (bh, Bh) => {
-            ((hh, bh) => {
-              const Bh = (0, zh.d)(),
-                xh = (0, vh.j)("emoteWheel");
-              if ("wheel" === (0, Rh.g)().emoteButton) return hh.wasPressed(xh) && (Zh.b.consumeButton(xh), Vh.i.OW("requestEmoteWheelPadOpen", !0)), (0, zh.d)() !== Bh;
-              const kh = Nh.update(hh.wasPressed(xh), hh.isHeld(xh), bh, Rb());
-              return "tap" === kh ? Vh.i.OW("requestEmoteRepeatLast") : "hold" === kh && (Zh.b.consumeButton(xh), Vh.i.OW("requestEmoteWheelPadOpen", !1)), (0, zh.d)() !== Bh
-            })(bh, Bh) || Yb(bh, Bh), bh.wasPressed((0, vh.j)("inventory")) && (Zh.b.consumeButton((0, vh.j)("inventory")), (0, Sh.M)(nb(), "inventory", hh.hasFullInventory())), bh.wasPressed((0, vh.j)("pause")) && (Zh.b.consumeButton((0, vh.j)("pause")), (0, ah.c)(nb())), bh.wasPressed((0, vh.j)("leaderboard")) && !(0, th.d)() && (Zh.b.consumeButton((0, vh.j)("leaderboard")), ((hh, bh) => {
-              if ("shop" === (0, uh.b)()) return Vh.i.OW(hb.l), void(0, Sh.R)(hh, Mh.o.SHOP, !0);
-              (0, Sh.S)(hh, bh, (0, Eh.x)())
-            })(nb(), hh.hasLobbyTab()))
+          hw = (wK, iK) => {
+            ((KK, wK) => {
+              const iK = (0, FK.e)(),
+                pK = (0, VK.e)("emoteWheel");
+              if ("wheel" === (0, QK.g)().emoteButton) return KK.wasPressed(pK) && (rK.b.consumeButton(pK), aK.m.OU("requestEmoteWheelPadOpen", !0)), (0, FK.e)() !== iK;
+              const AK = OK.update(KK.wasPressed(pK), KK.isHeld(pK), wK, Qw());
+              return "tap" === AK ? aK.m.OU("requestEmoteRepeatLast") : "hold" === AK && (rK.b.consumeButton(pK), aK.m.OU("requestEmoteWheelPadOpen", !1)), (0, FK.e)() !== iK
+            })(wK, iK) || Hw(wK, iK), wK.wasPressed((0, VK.e)("inventory")) && (rK.b.consumeButton((0, VK.e)("inventory")), (0, JK.O)(Ww(), "inventory", KK.hasFullInventory())), wK.wasPressed((0, VK.e)("pause")) && (rK.b.consumeButton((0, VK.e)("pause")), (0, MK.i)(Ww())), wK.wasPressed((0, VK.e)("leaderboard")) && !(0, tK.e)() && (rK.b.consumeButton((0, VK.e)("leaderboard")), ((KK, wK) => {
+              if ("shop" === (0, BK.e)()) return aK.m.OU(Kw.n), void(0, JK.T)(KK, lK.q.SHOP, !0);
+              (0, JK.U)(KK, wK, (0, nK.q)())
+            })(Ww(), KK.hasLobbyTab()))
           },
-          Lb = (bh, Bh) => {
-            const xh = hh.bodies();
-            ((bh, Bh) => {
-              const xh = (0, vh.j)("attack"),
-                Vh = bh.wasPressed(xh);
-              Vh && !jh.isLatched() && (Lh = hh.targetsBlock()), jh.update(Vh, bh.isHeld(xh), Bh, "toggle" === (0, Rh.g)().attackMode), jh.isLatched() && Lh ? ph.update(hh.targetsBlock(), Bh) && jh.unlatch() : ph.reset(), (0, Vb.h)(jh.isLatched())
-            })(bh, Bh), yh.update(bh.wasPressed((0, vh.j)("use")), bh.isHeld((0, vh.j)("use")), Bh, !1), tb.update(bh.isHeld((0, vh.j)("hotbarPrevious")), Bh) && hh.scrollHotbar(-1), fb.update(bh.isHeld((0, vh.j)("hotbarNext")), Bh) && hh.scrollHotbar(1), ((bh, Bh, xh) => {
-              const Vh = (0, vh.j)("perspective"),
-                kh = (0, vh.j)("pickBlock"),
-                Oh = hh.pickBlockAllowed();
-              (0, kb.i)(Oh && !Kb && hh.targetsBlock());
-              const Zh = () => {
-                Bh.pickBlock() && (Kb = !0, (0, kb.i)(!1))
+          Nw = (wK, iK) => {
+            const pK = KK.bodies();
+            ((wK, iK) => {
+              const pK = (0, VK.e)("attack"),
+                aK = wK.wasPressed(pK);
+              aK && !yK.isLatched() && (hK = KK.targetsBlock()), yK.update(aK, wK.isHeld(pK), iK, "toggle" === (0, QK.g)().attackMode), yK.isLatched() && hK ? NK.update(KK.targetsBlock(), iK) && yK.unlatch() : NK.reset(), (0, aw.c)(yK.isLatched())
+            })(wK, iK), mK.update(wK.wasPressed((0, VK.e)("use")), wK.isHeld((0, VK.e)("use")), iK, !1), tw.update(wK.isHeld((0, VK.e)("hotbarPrevious")), iK) && KK.scrollHotbar(-1), Rw.update(wK.isHeld((0, VK.e)("hotbarNext")), iK) && KK.scrollHotbar(1), ((wK, iK, pK) => {
+              const aK = (0, VK.e)("perspective"),
+                AK = (0, VK.e)("pickBlock"),
+                XK = KK.pickBlockAllowed();
+              (0, Aw.f)(XK && !uw && KK.targetsBlock());
+              const rK = () => {
+                iK.pickBlock() && (uw = !0, (0, Aw.f)(!1))
               };
-              if (!Oh || kh !== Vh) return Xb.release(), bh.wasPressed(Vh) && Bh.swapCameraZoom(), void(Oh && bh.wasPressed(kh) && Zh());
-              const Rh = Xb.update(bh.wasPressed(kh), bh.isHeld(kh), xh, Rb());
-              "tap" === Rh ? Zh() : "hold" === Rh && Bh.swapCameraZoom()
-            })(bh, xh, Bh), ((bh, Bh, xh) => {
-              const Vh = (0, vh.j)("drop");
-              if (bh.wasPressed(Vh)) {
-                Bh.dropItem(!1);
-                const hh = (0, Rh.g)();
-                "off" !== hh.buttonRepeat && (oh = xh, Wh = vb.e[hh.tapHoldTime].dropStackMs, (0, xb.c)(Wh))
+              if (!XK || AK !== aK) return Pw.release(), wK.wasPressed(aK) && iK.swapCameraZoom(), void(XK && wK.wasPressed(AK) && rK());
+              const QK = Pw.update(wK.wasPressed(AK), wK.isHeld(AK), pK, Qw());
+              "tap" === QK ? rK() : "hold" === QK && iK.swapCameraZoom()
+            })(wK, pK, iK), ((wK, iK, pK) => {
+              const aK = (0, VK.e)("drop");
+              if (wK.wasPressed(aK)) {
+                iK.dropItem(!1);
+                const KK = (0, QK.g)();
+                "off" !== KK.buttonRepeat && (UK = pK, vK = Vw.b[KK.tapHoldTime].dropStackMs, (0, pw.e)(vK))
               }
-              null !== oh && (!bh.isHeld(Vh) || hh.selectedSlotEmpty() ? Hh() : xh - oh >= Wh && (Hh(), Bh.dropItem(!0)))
-            })(bh, xh, Bh), ch.update(xh, bh, Bh, Rb()), Qb(bh, Bh)
+              null !== UK && (!wK.isHeld(aK) || KK.selectedSlotEmpty() ? jK() : pK - UK >= vK && (jK(), iK.dropItem(!0)))
+            })(wK, pK, iK), ZK.update(pK, wK, iK, Qw()), hw(wK, iK)
           },
-          pb = Zh.b.register({
+          bw = rK.b.register({
             name: "gameplay",
             isActive: () => {
-              const bh = Ph && "keyboardMouse" === Jh.d.get("activeInputDevice") && !(0, gh.D)(),
-                Bh = (0, gh.h)() ? [Yh] : [];
-              return ((0, gh.h)() || bh) && (0, mh.d)(Bh) && hh.hasPlayer()
+              const wK = TK && "keyboardMouse" === DK.e.get("activeInputDevice") && !(0, dK.D)(),
+                iK = (0, dK.l)() ? [LK] : [];
+              return ((0, dK.l)() || wK) && (0, uK.f)(iK) && KK.hasPlayer()
             },
-            onFrame: hh => {
-              const bh = performance.now(),
-                Bh = (0, Rh.g)(),
-                Vh = ((hh, bh) => bh ? {
-                  ...hh,
-                  isHeld: Bh => Bh !== bh && hh.isHeld(Bh),
-                  wasPressed: Bh => Bh !== bh && hh.wasPressed(Bh),
-                  wasReleased: Bh => Bh !== bh && hh.wasReleased(Bh),
-                  value: Bh => Bh === bh ? 0 : hh.value(Bh)
-                } : hh)(hh, ((hh, bh, Bh) => Bh && hh.gyroAiming && "button" === hh.gyroActivation && hh.gyroButton !== bh ? hh.gyroButton : null)(Bh, (0, vh.j)("pause"), (0, xh.c)().isSupported())),
-                Oh = Th(Vh, Bh.swapSticks);
-              return (0, gh.h)() ? (Tb = !1, (0, mh.d)() ? (Hb = !1, dh.update(Oh.look, Bh, Vh.isHeld((0, vh.j)("use"))), ib(Vh, Oh.move, bh), void Lb(Vh, bh)) : (Hb || (Hb = !0, kh.lostToPadScreen(), lb()), void Yb(Vh, bh))) : (Tb || (wb(), Tb = !0), void ib(Vh, Oh.move, bh))
+            onFrame: KK => {
+              const wK = performance.now(),
+                iK = (0, QK.g)(),
+                aK = ((KK, wK) => wK ? {
+                  ...KK,
+                  isHeld: iK => iK !== wK && KK.isHeld(iK),
+                  wasPressed: iK => iK !== wK && KK.wasPressed(iK),
+                  wasReleased: iK => iK !== wK && KK.wasReleased(iK),
+                  value: iK => iK === wK ? 0 : KK.value(iK)
+                } : KK)(KK, ((KK, wK, iK) => iK && KK.gyroAiming && "button" === KK.gyroActivation && KK.gyroButton !== wK ? KK.gyroButton : null)(iK, (0, VK.e)("pause"), (0, pK.c)().isSupported())),
+                XK = sK(aK, iK.swapSticks);
+              return (0, dK.l)() ? (sw = !1, (0, uK.f)() ? (jw = !1, bK.update(XK.look, iK, aK.isHeld((0, VK.e)("use"))), Lw(aK, XK.move, wK), void Nw(aK, wK)) : (jw || (jw = !0, AK.lostToPadScreen(), gw()), void Hw(aK, wK))) : (sw || (qw(), sw = !0), void Lw(aK, XK.move, wK))
             },
-            onDeactivate: hh => {
-              (0, gh.h)() && kh.lostToPadScreen(), lb(hh)
+            onDeactivate: KK => {
+              (0, dK.l)() && AK.lostToPadScreen(), gw(KK)
             },
-            onPeekFrame: bh => {
-              (0, gh.h)() && (0, mh.d)(ih) && hh.hasPlayer() ? ib(bh, Th(bh, (0, Rh.g)().swapSticks).move, performance.now(), !0) : lb()
+            onPeekFrame: wK => {
+              (0, dK.l)() && (0, uK.f)(IK) && KK.hasPlayer() ? Lw(wK, sK(wK, (0, QK.g)().swapSticks).move, performance.now(), !0) : gw()
             }
           }),
-          db = (hh => {
-            const bh = [(0, mh.i)(Yh, (() => hh.hasPlayer() && hh.isPlayerDead())), (0, mh.i)("sleeping", (() => Qh(fh.h))), (0, mh.i)("turnstile", (() => Qh(Kh.k))), (0, mh.i)("videoAd", Xh.f), (0, mh.i)("replay", (() => (0, th.d)() || hh.isReplayMode())), (0, mh.i)("freeCamera", (() => hh.isFreeCameraOn())), ...Object.entries(Ch).map((hh => {
-              let [bh, Bh] = hh;
-              return (0, mh.i)(bh, Bh)
+          Cw = (KK => {
+            const wK = [(0, uK.k)(LK, (() => KK.hasPlayer() && KK.isPlayerDead())), (0, uK.k)("sleeping", (() => HK(RK.d))), (0, uK.k)("turnstile", (() => HK(PK.i))), (0, uK.k)("videoAd", cK.f), (0, uK.k)("replay", (() => (0, tK.e)() || KK.isReplayMode())), (0, uK.k)("freeCamera", (() => KK.isFreeCameraOn())), ...Object.entries(gK).map((KK => {
+              let [wK, iK] = KK;
+              return (0, uK.k)(wK, iK)
             }))];
             return () => {
-              for (const hh of bh) hh()
+              for (const KK of wK) KK()
             }
-          })(hh),
-          Ib = (() => {
-            const hh = Vh.i.subscribe(Uh.c, (hh => {
-              !hh && (0, gh.h)() && "inGame" === Jh.d.get("gameState") && Vh.i.OW("showBottomMessage", {
+          })(KK),
+          Dw = (() => {
+            const KK = aK.m.subscribe(EK.c, (KK => {
+              !KK && (0, dK.l)() && "inGame" === DK.e.get("gameState") && aK.m.OU("showBottomMessage", {
                 message: [{
                   translationKey: "controller:disconnected"
                 }],
@@ -689,272 +689,272 @@ export const modules = {
               })
             }));
             return () => {
-              Vh.i.unsubscribe(hh)
+              aK.m.unsubscribe(KK)
             }
           })();
         return () => {
-          lb(), hh.uninstall(), (0, Bb.f)(!1), (0, kb.i)(!1), Vh.i.unsubscribe(Oh), Vh.i.unsubscribe(Dh), pb(), db(), Ib(), dh.uninstall()
+          gw(), KK.uninstall(), (0, iw.h)(!1), (0, Aw.f)(!1), aK.m.unsubscribe(XK), aK.m.unsubscribe(xK), bw(), Cw(), Dw(), bK.uninstall()
         }
       };
-    var Hb = Bh(44466),
-      tb = Bh(2678),
-      fb = Bh(44382),
-      Xb = Bh(8393),
-      Kb = Bh(8378),
-      mb = Bh(44385),
-      wb = Bh(42390),
-      lb = Bh(8408),
-      Cb = Bh(44458),
-      ib = Bh(4843),
-      Yb = Bh(4922);
-    const Qb = hh => {
-        const bh = lb.b.indexOf(hh);
-        if (bh < 0) throw new Error(`No core action "${hh}"`);
-        return bh
+    var jw = iK(44490),
+      tw = iK(2765),
+      Rw = iK(44404),
+      Pw = iK(8645),
+      uw = iK(8627),
+      Yw = iK(44410),
+      qw = iK(42387),
+      gw = iK(8660),
+      Iw = iK(44488),
+      Lw = iK(4969),
+      Hw = iK(5063);
+    const hw = KK => {
+        const wK = gw.e.indexOf(KK);
+        if (wK < 0) throw new Error(`No core action "${KK}"`);
+        return wK
       },
-      Lb = Qb("primary-fire"),
-      pb = Qb("alt-fire"),
-      db = Qb("mid-fire"),
-      Ib = Qb("jump"),
-      Jb = Qb("ReloadGun"),
-      Sb = Qb("SwapCameraZoom"),
-      ab = Qb("Zoom"),
-      Nb = Qb("TouchAction1"),
-      gb = {
-        SpecialAction1: Qb("SpecialAction1"),
-        SpecialAction2: Qb("SpecialAction2")
+      Nw = hw("primary-fire"),
+      bw = hw("alt-fire"),
+      Cw = hw("mid-fire"),
+      Dw = hw("jump"),
+      Jw = hw("ReloadGun"),
+      Mw = hw("SwapCameraZoom"),
+      Ow = hw("Zoom"),
+      dw = hw("TouchAction1"),
+      fw = {
+        SpecialAction1: hw("SpecialAction1"),
+        SpecialAction2: hw("SpecialAction2")
       },
-      Fb = (hh, bh) => {
-        (0, ib.s)(Xb._.PadAction, hh, 0, 0, (0, ib.o)(bh, performance.now()))
+      ew = (KK, wK) => {
+        (0, Lw.r)(Pw.nb.PadAction, KK, 0, 0, (0, Lw.p)(wK, performance.now()))
       },
-      sb = hh => {
-        Fb(hh, fb.ud.Down)
+      ow = KK => {
+        ew(KK, Rw.hd.Down)
       },
-      qb = hh => {
-        Fb(hh, 0)
+      Fw = KK => {
+        ew(KK, 0)
       },
-      zb = hh => {
-        sb(hh), qb(hh)
+      Zw = KK => {
+        ow(KK), Fw(KK)
       },
-      cb = () => {
-        const hh = (0, wb.h)();
-        return null !== hh && void 0 !== hh && hh.isCoreRunning ? hh : null
+      xw = () => {
+        const KK = (0, qw.j)();
+        return null !== KK && void 0 !== KK && KK.isCoreRunning ? KK : null
       },
-      Db = hh => fb.r.playerFlags(hh.api.apiView, 0),
-      jb = hh => null !== hh && fb.r.targetBlockId(hh.api.apiView, 0) !== fb.ed,
-      eb = () => {
-        const hh = (0, xh.c)(),
-          bh = new oh;
-        let Bh = !1;
-        const Vh = (hh, bh) => {
-            (0, ib.s)(Xb._.PadLook, fb.Ed.Rate, hh, bh, 0)
+      yw = KK => Rw.r.playerFlags(KK.api.apiView, 0),
+      zw = KK => null !== KK && Rw.r.targetBlockId(KK.api.apiView, 0) !== Rw.Qc,
+      Sw = () => {
+        const KK = (0, pK.c)(),
+          wK = new UK;
+        let iK = !1;
+        const aK = (KK, wK) => {
+            (0, Lw.r)(Pw.nb.PadLook, Rw.md.Rate, KK, wK, 0)
           },
-          kh = () => {
-            Bh = !1, bh.reset(), Vh(0, 0)
+          AK = () => {
+            iK = !1, wK.reset(), aK(0, 0)
           };
         return {
-          update: (xh, kh, Oh) => {
-            Bh || (hh.discardPending(), Bh = !0);
-            const vh = Wh(bh, xh, kh, Oh, performance.now());
-            Vh(vh.yawRadPerSec, vh.pitchRadPerSec);
-            const Zh = hh.drainLookDelta();
-            0 === Zh.YF && 0 === Zh.SF || (0, ib.s)(Xb._.PadLook, fb.Ed.Gyro, Zh.YF, Zh.SF, 0)
+          update: (pK, AK, XK) => {
+            iK || (KK.discardPending(), iK = !0);
+            const VK = vK(wK, pK, AK, XK, performance.now());
+            aK(VK.yawRadPerSec, VK.pitchRadPerSec);
+            const rK = KK.drainLookDelta();
+            0 === rK.HJ && 0 === rK.bJ || (0, Lw.r)(Pw.nb.PadLook, Rw.md.Gyro, rK.HJ, rK.bJ, 0)
           },
-          release: kh,
-          uninstall: kh
+          release: AK,
+          uninstall: AK
         }
       },
-      Gb = () => {
-        const hh = cb();
-        return null !== hh && 0 !== (Db(hh) & fb.Ld.PadSneakToggled)
+      mw = () => {
+        const KK = xw();
+        return null !== KK && 0 !== (yw(KK) & Rw.rd.PadSneakToggled)
       },
-      yb = () => {
-        const hh = (hh => {
-          const bh = hh => function() {
-            return (0, Cb.c)(), hh(...arguments)
+      Tw = () => {
+        const KK = (KK => {
+          const wK = KK => function() {
+            return (0, Iw.d)(), KK(...arguments)
           };
           return {
-            primaryFireDown: bh((hh => (Fb(Lb, fb.ud.Down | (hh ? fb.ud.Repeat : 0)), 0))),
-            primaryFireUp: bh((() => {
-              qb(Lb)
+            primaryFireDown: wK((KK => (ew(Nw, Rw.hd.Down | (KK ? Rw.hd.Repeat : 0)), 0))),
+            primaryFireUp: wK((() => {
+              Fw(Nw)
             })),
-            altFireDown: bh((() => (sb(pb), 0))),
-            altFireUp: bh((() => {
-              qb(pb)
+            altFireDown: wK((() => (ow(bw), 0))),
+            altFireUp: wK((() => {
+              Fw(bw)
             })),
-            jumpDown: bh((() => {
-              zb(Ib)
+            jumpDown: wK((() => {
+              Zw(Dw)
             })),
-            specialActionDown: bh((hh => {
-              sb(gb[hh])
+            specialActionDown: wK((KK => {
+              ow(fw[KK])
             })),
-            specialActionUp: bh((hh => {
-              qb(gb[hh])
+            specialActionUp: wK((KK => {
+              Fw(fw[KK])
             })),
-            reloadGun: bh((() => {
-              zb(Jb)
+            reloadGun: wK((() => {
+              Zw(Jw)
             })),
-            dropItem: bh((hh => {
-              Fb(fb.yd.Drop, fb.ud.Down | (hh ? fb.ud.Stack : 0))
+            dropItem: wK((KK => {
+              ew(Rw.id.Drop, Rw.hd.Down | (KK ? Rw.hd.Stack : 0))
             })),
-            swapCameraZoom: bh((() => {
-              zb(Sb)
+            swapCameraZoom: wK((() => {
+              Zw(Mw)
             })),
-            zoom: bh((hh => {
-              hh ? sb(ab) : qb(ab)
+            zoom: wK((KK => {
+              KK ? ow(Ow) : Fw(Ow)
             })),
-            pickBlock: bh((() => (zb(db), jb(hh()))))
+            pickBlock: wK((() => (Zw(Cw), zw(KK()))))
           }
-        })(cb);
-        let bh = !1,
-          Bh = null;
-        const xh = () => {
-          var hh;
-          null === (hh = Bh) || void 0 === hh || hh(), Bh = null
+        })(xw);
+        let wK = !1,
+          iK = null;
+        const pK = () => {
+          var KK;
+          null === (KK = iK) || void 0 === KK || KK(), iK = null
         };
         return {
-          bodies: () => hh,
-          look: eb(),
-          move: (hh, Bh) => {
-            var Vh;
-            xh();
+          bodies: () => KK,
+          look: Sw(),
+          move: (KK, iK) => {
+            var aK;
+            pK();
             const {
-              bits: kh,
-              flips: Oh
-            } = (hh => {
-              if (null === hh) return {
-                bits: fb.Ad.Peek,
+              bits: AK,
+              flips: XK
+            } = (KK => {
+              if (null === KK) return {
+                bits: Rw.ld.Peek,
                 flips: 0
               };
-              const bh = hh.sneakHeld ? fb.Ad.SneakHeld : 0;
-              return "hold" === hh.mode ? {
-                bits: bh | fb.Ad.SneakHoldMode,
-                flips: hh.sneakTogglePressed ? 1 : 0
+              const wK = KK.sneakHeld ? Rw.ld.SneakHeld : 0;
+              return "hold" === KK.mode ? {
+                bits: wK | Rw.ld.SneakHoldMode,
+                flips: KK.sneakTogglePressed ? 1 : 0
               } : {
-                bits: bh,
-                flips: hh.sneakPressed || hh.sneakTogglePressed ? 1 : 0
+                bits: wK,
+                flips: KK.sneakPressed || KK.sneakTogglePressed ? 1 : 0
               }
-            })(Bh);
-            null !== (Vh = cb()) && void 0 !== Vh && Vh.padMove(hh.x, hh.y, hh.magnitude, hh.headingOffset, (hh => fb.Ad.Active | (hh.jumpHeld ? fb.Ad.JumpHeld : 0) | (hh.jumpPressed ? fb.Ad.JumpPressed : 0) | (hh.running ? fb.Ad.Running : 0) | (hh.sprintHeld ? fb.Ad.SprintHeld : 0))(hh) | kh, Oh) && (bh = !0), (0, Bb.f)(Gb())
+            })(iK);
+            null !== (aK = xw()) && void 0 !== aK && aK.padMove(KK.x, KK.y, KK.magnitude, KK.headingOffset, (KK => Rw.ld.Active | (KK.jumpHeld ? Rw.ld.JumpHeld : 0) | (KK.jumpPressed ? Rw.ld.JumpPressed : 0) | (KK.running ? Rw.ld.Running : 0) | (KK.sprintHeld ? Rw.ld.SprintHeld : 0))(KK) | AK, XK) && (wK = !0), (0, iw.h)(mw())
           },
           stopMoving: () => {
-            var hh;
-            bh && (bh = !(null !== (hh = cb()) && void 0 !== hh && hh.padMove(0, 0, 0, 0, 0, 0)), xh(), Bh = (0, Kb.r)((() => {
-              xh(), (0, Bb.f)(Gb())
+            var KK;
+            wK && (wK = !(null !== (KK = xw()) && void 0 !== KK && KK.padMove(0, 0, 0, 0, 0, 0)), pK(), iK = (0, uw.r)((() => {
+              pK(), (0, iw.h)(mw())
             })))
           },
-          uninstall: xh,
-          deviceChanged: hh => {
-            var Bh;
-            "touch" === hh ? ((0, Bb.f)(!1), null !== (Bh = cb()) && void 0 !== Bh && Bh.padMove(0, 0, 0, 0, fb.Ad.EndToggle, 0) && (bh = !1)) : "gamepad" === hh && (0, Bb.f)(Gb())
+          uninstall: pK,
+          deviceChanged: KK => {
+            var iK;
+            "touch" === KK ? ((0, iw.h)(!1), null !== (iK = xw()) && void 0 !== iK && iK.padMove(0, 0, 0, 0, Rw.ld.EndToggle, 0) && (wK = !1)) : "gamepad" === KK && (0, iw.h)(mw())
           },
-          hasPlayer: () => null !== cb(),
+          hasPlayer: () => null !== xw(),
           isPlayerDead: () => {
-            var hh;
-            return !1 === (null === (hh = cb()) || void 0 === hh ? void 0 : hh.localPlayerAlive())
+            var KK;
+            return !1 === (null === (KK = xw()) || void 0 === KK ? void 0 : KK.localPlayerAlive())
           },
           isReplayMode: () => {
-            const hh = cb();
-            return null !== hh && 0 !== (Db(hh) & fb.Ld.Replay)
+            const KK = xw();
+            return null !== KK && 0 !== (yw(KK) & Rw.rd.Replay)
           },
           isFreeCameraOn: () => {
-            const hh = cb();
-            return null !== hh && 0 !== (Db(hh) & fb.Ld.FreeCam)
+            const KK = xw();
+            return null !== KK && 0 !== (yw(KK) & Rw.rd.FreeCam)
           },
-          targetsBlock: () => jb(cb()),
+          targetsBlock: () => zw(xw()),
           selectedSlotEmpty: () => {
-            var hh;
-            return !(null !== (hh = cb()) && void 0 !== hh && hh.items.held())
+            var KK;
+            return !(null !== (KK = xw()) && void 0 !== KK && KK.items.held())
           },
-          pickBlockAllowed: () => (0, Hb.d)((hh => tb.c.get(hh))) && !!tb.c.get("canPickBlocks"),
-          zoomAllowed: () => !!tb.c.get("canUseZoomKey"),
-          scrollHotbar: hh => {
-            Fb(fb.yd.Hotbar, fb.ud.Down | (hh > 0 ? fb.ud.Next : 0))
+          pickBlockAllowed: () => (0, jw.h)((KK => tw.e.get(KK))) && !!tw.e.get("canPickBlocks"),
+          zoomAllowed: () => !!tw.e.get("canUseZoomKey"),
+          scrollHotbar: KK => {
+            ew(Rw.id.Hotbar, Rw.hd.Down | (KK > 0 ? Rw.hd.Next : 0))
           },
-          hasFullInventory: mb.l,
-          hasLobbyTab: () => (0, Yb.c)({
-            lobbyLeaderboardInfo: tb.c.get("lobbyLeaderboardInfo"),
-            lobbyManage: tb.c.get("lobbyManage")
+          hasFullInventory: Yw.l,
+          hasLobbyTab: () => (0, Hw.d)({
+            lobbyLeaderboardInfo: tw.e.get("lobbyLeaderboardInfo"),
+            lobbyManage: tw.e.get("lobbyManage")
           }),
           contextActionInputs: () => {
-            var hh, bh, Bh, xh;
-            const Vh = cb();
+            var KK, wK, iK, pK;
+            const aK = xw();
             return {
-              holdingGun: !1 !== (null === Vh || void 0 === Vh ? void 0 : Vh.localPlayerAlive()) && "Gun" === (null === Vh || void 0 === Vh || null === (hh = Vh.items.held()) || void 0 === hh || null === (bh = hh.typeObj) || void 0 === bh ? void 0 : bh.type),
-              customButtons: null !== (Bh = tb.c.get("customButtons")) && void 0 !== Bh ? Bh : null,
-              touchscreenActionButton: null !== (xh = tb.c.get("touchscreenActionButton")) && void 0 !== xh ? xh : null
+              holdingGun: !1 !== (null === aK || void 0 === aK ? void 0 : aK.localPlayerAlive()) && "Gun" === (null === aK || void 0 === aK || null === (KK = aK.items.held()) || void 0 === KK || null === (wK = KK.typeObj) || void 0 === wK ? void 0 : wK.type),
+              customButtons: null !== (iK = tw.e.get("customButtons")) && void 0 !== iK ? iK : null,
+              touchscreenActionButton: null !== (pK = tw.e.get("touchscreenActionButton")) && void 0 !== pK ? pK : null
             }
           },
-          pressTouchButton: hh => {
-            hh ? sb(Nb) : qb(Nb)
+          pressTouchButton: KK => {
+            KK ? ow(dw) : Fw(dw)
           }
         }
       },
-      Pb = () => {
-        const hh = Tb(yb()),
-          bh = (() => {
-            let hh = null,
-              bh = !1,
-              Bh = !1;
-            return Zh.b.register({
+      Gw = () => {
+        const KK = sw(Tw()),
+          wK = (() => {
+            let KK = null,
+              wK = !1,
+              iK = !1;
+            return rK.b.register({
               name: "wheel",
-              isActive: () => null !== ph(),
+              isActive: () => null !== NK(),
               peek: () => {
-                const hh = ph();
-                return hh && dh(hh) ? null : {
+                const KK = NK();
+                return KK && bK(KK) ? null : {
                   over: "gameplay",
-                  stick: (0, Rh.g)().swapSticks ? "right" : "left"
+                  stick: (0, QK.g)().swapSticks ? "right" : "left"
                 }
               },
-              onFrame: xh => {
-                var Vh;
-                const kh = ph();
-                if (!kh) return;
-                if (null !== (0, mh.b)([...ih, ...null !== (Vh = kh.keptOpenBy) && void 0 !== Vh ? Vh : []])) return void kh.close();
-                const nh = kh.openButton(),
-                  oh = Th(xh.frame, (0, Rh.g)().swapSticks),
-                  Wh = dh(kh) ? oh.move : oh.look;
-                hh !== kh ? (hh = kh, bh = !Ih(xh, nh) || Math.hypot(Wh.x, Wh.y) >= Oh.J, Bh = !1) : Bh && (Bh = !1, Ih(xh, nh) && (bh = !1)), kh.aim(Wh);
-                const Hh = (0, vh.j)("menuConfirm"),
-                  th = (0, vh.j)("menuBack");
-                return xh.wasPressed(th) ? (Zh.b.consumeButton(th), void kh.close()) : xh.wasPressed(Hh) || xh.wasPressed(nh) ? (Zh.b.consumeButton(Hh), Zh.b.consumeButton(nh), void kh.commit(!1)) : void(bh && Ih(xh, nh) && (bh = !1, kh.commit(!0)))
+              onFrame: pK => {
+                var aK;
+                const AK = NK();
+                if (!AK) return;
+                if (null !== (0, uK.e)([...IK, ...null !== (aK = AK.keptOpenBy) && void 0 !== aK ? aK : []])) return void AK.close();
+                const WK = AK.openButton(),
+                  UK = sK(pK.frame, (0, QK.g)().swapSticks),
+                  vK = bK(AK) ? UK.move : UK.look;
+                KK !== AK ? (KK = AK, wK = !CK(pK, WK) || Math.hypot(vK.x, vK.y) >= XK.G, iK = !1) : iK && (iK = !1, CK(pK, WK) && (wK = !1)), AK.aim(vK);
+                const jK = (0, VK.e)("menuConfirm"),
+                  tK = (0, VK.e)("menuBack");
+                return pK.wasPressed(tK) ? (rK.b.consumeButton(tK), void AK.close()) : pK.wasPressed(jK) || pK.wasPressed(WK) ? (rK.b.consumeButton(jK), rK.b.consumeButton(WK), void AK.commit(!1)) : void(wK && CK(pK, WK) && (wK = !1, AK.commit(!0)))
               },
               onDeactivate: () => {
-                Bh = null !== hh && ph() === hh, Bh || (hh = null, bh = !1)
+                iK = null !== KK && NK() === KK, iK || (KK = null, wK = !1)
               }
             })
           })(),
-          Bh = null;
+          iK = null;
         return () => {
-          hh(), bh(), null === Bh || void 0 === Bh || Bh()
+          KK(), wK(), null === iK || void 0 === iK || iK()
         }
       }
   },
-  44440: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => Zh
+  44467: (KK, wK, iK) => {
+    iK.d(wK, {
+      e: () => rK
     });
-    var xh = Bh(44446),
-      Vh = Bh(42923);
+    var pK = iK(44474),
+      aK = iK(42909);
 
-    function kh(hh) {
+    function AK(KK) {
       return {
-        current: () => hh,
+        current: () => KK,
         watch: () => () => {}
       }
     }
 
-    function Oh() {}
-    const vh = Object.freeze([0, 0, 0]),
-      Zh = {
+    function XK() {}
+    const VK = Object.freeze([0, 0, 0]),
+      rK = {
         states: {
-          health: kh({
+          health: AK({
             health: null,
             maxHealth: null,
             shield: null,
             maxShield: null
           }),
-          inventory: kh({
+          inventory: AK({
             player: [],
             chestOrCreative: [],
             chest: null,
@@ -962,59 +962,59 @@ export const modules = {
             selectedSlot: 0,
             freeSlots: 0
           }),
-          hotbar: kh({
+          hotbar: AK({
             items: [],
             ammo: 0,
             selectedSlot: null
           }),
-          stationItems: kh({
+          stationItems: AK({
             enchantable: {},
             salvageable: {}
           }),
-          itemInfo: kh({}),
-          creativeVisibility: kh({
+          itemInfo: AK({}),
+          creativeVisibility: AK({
             publicLobby: !1,
             shownInGame: {}
           }),
-          aura: kh(null),
-          heldItemAim: kh({
+          aura: AK(null),
+          heldItemAim: AK({
             gun: !1,
             aimable: !1,
             chargeName: null,
             dashName: null
           }),
-          crouching: kh(!1),
-          gliderBoostFuel: kh(0),
-          flight: kh({
+          crouching: AK(!1),
+          gliderBoostFuel: AK(0),
+          flight: AK({
             canFly: !1,
             flying: !1
           }),
-          crafting: kh({
+          crafting: AK({
             focus: null,
             recipes: [],
             detail: null
           }),
-          players: kh({
+          players: AK({
             ids: [],
             byId: {},
             localId: null
           }),
-          lobbyLeaderboardRows: kh({}),
-          fullInventory: kh(!1),
-          crosshairTarget: kh({
+          lobbyLeaderboardRows: AK({}),
+          fullInventory: AK(!1),
+          crosshairTarget: AK({
             interactPrompt: null,
             blockText: null,
             neededTool: null
           }),
-          localPlayerAlive: kh(!0),
-          freeCamera: kh({
+          localPlayerAlive: AK(!0),
+          freeCamera: AK({
             allowed: !1,
             movesFly: !1
           }),
-          replay: kh(null),
-          replayEdits: kh(null),
-          replayRecorder: kh(Vh.e),
-          replayVideoExporting: kh(!1)
+          replay: AK(null),
+          replayEdits: AK(null),
+          replayRecorder: AK(aK.b),
+          replayVideoExporting: AK(!1)
         },
         events: {
           hotbarSlotRequested: {
@@ -1079,92 +1079,92 @@ export const modules = {
           }
         },
         commands: {
-          selectHotbarSlot: Oh,
+          selectHotbarSlot: XK,
           removeInventoryItem: () => !1,
           swapInventorySlots: () => !1,
           moveInventoryItem: () => !1,
           quickMoveInventoryItem: () => null,
-          closeChest: Oh,
-          setInventoryOpen: Oh,
-          changeIronChestPasskey: Oh,
-          dragReplayCamera: Oh,
-          applyTemporaryThirdPerson: Oh,
-          holdEmoteWheel: Oh,
-          recordFlyingMiddleText: Oh,
-          focusCrafting: Oh,
+          closeChest: XK,
+          setInventoryOpen: XK,
+          changeIronChestPasskey: XK,
+          dragReplayCamera: XK,
+          applyTemporaryThirdPerson: XK,
+          holdEmoteWheel: XK,
+          recordFlyingMiddleText: XK,
+          focusCrafting: XK,
           craftRecipe: () => ({
-            qZ: 0,
-            LZ: null,
+            br: 0,
+            cr: null,
             amountAddedToSlot: 0
           }),
           salvageItem: () => !1,
-          enchantItem: Oh,
-          setShopOpen: Oh,
-          buyShopItem: Oh,
-          saveBedwarsQuickBuy: Oh,
-          setLobbyPromoShown: Oh,
-          lobbyManage: Oh,
+          enchantItem: XK,
+          setShopOpen: XK,
+          buyShopItem: XK,
+          saveBedwarsQuickBuy: XK,
+          setLobbyPromoShown: XK,
+          lobbyManage: XK,
           sendChatMessage: () => !1,
-          ignorePlayer: Oh,
-          reportPlayer: Oh,
-          reportWorldCodeChat: Oh,
-          requestDiscordReportKey: Oh,
-          reportLobbyOrGame: Oh,
-          playEmote: Oh,
-          updateMyCosmetic: Oh,
-          writeOnBoard: Oh,
-          writeBook: Oh,
-          writeNameTag: Oh,
-          setCustomLobbyBlock: Oh,
-          openIronChest: Oh,
-          sendCodeCollab: Oh,
-          clickCodeBlock: Oh,
-          bindCustomButtonKeys: Oh,
-          pressCustomButton: Oh,
-          moveReplayFreecam: Oh,
-          holdReplayFreecamVertical: Oh,
-          respawn: Oh,
-          wakeUp: Oh,
-          requestLeaderboard: Oh,
-          completeTask: Oh,
-          setServerCookie: Oh,
-          achievementRequest: Oh,
-          answerUiRequest: Oh,
-          chooseRewardedAd: Oh,
-          answerCreatorPurchase: Oh,
-          setCameraZoom: Oh,
-          setFreeCameraMovesFly: Oh,
-          setBlockHighlight: Oh,
-          setCrosshairInteractPrompt: Oh,
-          setLookSensitivity: Oh,
-          replayAction: Oh,
-          setReplayPlaying: Oh,
-          seekReplay: Oh,
-          setReplayCameraMode: Oh,
-          syncReplayCameraMode: Oh,
-          setReplayCameraKeyframe: Oh,
-          moveReplayCameraKeyframe: Oh,
-          deleteReplayCameraKeyframes: Oh,
-          setReplayPlaybackMark: Oh,
-          playReplayFromStart: Oh,
+          ignorePlayer: XK,
+          reportPlayer: XK,
+          reportWorldCodeChat: XK,
+          requestDiscordReportKey: XK,
+          reportLobbyOrGame: XK,
+          playEmote: XK,
+          updateMyCosmetic: XK,
+          writeOnBoard: XK,
+          writeBook: XK,
+          writeNameTag: XK,
+          setCustomLobbyBlock: XK,
+          openIronChest: XK,
+          sendCodeCollab: XK,
+          clickCodeBlock: XK,
+          bindCustomButtonKeys: XK,
+          pressCustomButton: XK,
+          moveReplayFreecam: XK,
+          holdReplayFreecamVertical: XK,
+          respawn: XK,
+          wakeUp: XK,
+          requestLeaderboard: XK,
+          completeTask: XK,
+          setServerCookie: XK,
+          achievementRequest: XK,
+          answerUiRequest: XK,
+          chooseRewardedAd: XK,
+          answerCreatorPurchase: XK,
+          setCameraZoom: XK,
+          setFreeCameraMovesFly: XK,
+          setBlockHighlight: XK,
+          setCrosshairInteractPrompt: XK,
+          setLookSensitivity: XK,
+          replayAction: XK,
+          setReplayPlaying: XK,
+          seekReplay: XK,
+          setReplayCameraMode: XK,
+          syncReplayCameraMode: XK,
+          setReplayCameraKeyframe: XK,
+          moveReplayCameraKeyframe: XK,
+          deleteReplayCameraKeyframes: XK,
+          setReplayPlaybackMark: XK,
+          playReplayFromStart: XK,
           cropReplay: () => !1,
-          holdReplayForShaderPackFailure: Oh,
-          exportReplayVideo: Oh,
-          toggleRecording: Oh,
-          saveClip: Oh,
-          setRecorderPrefs: Oh,
-          setReplayViewerOpen: Oh
+          holdReplayForShaderPackFailure: XK,
+          exportReplayVideo: XK,
+          toggleRecording: XK,
+          saveClip: XK,
+          setRecorderPrefs: XK,
+          setReplayViewerOpen: XK
         },
         queries: {
           enchantingOffer: () => ({
             perks: [],
             options: []
           }),
-          worldCodeAiChunk: () => xh.e,
-          worldCodeAiGameState: () => xh.i
+          worldCodeAiChunk: () => pK.d,
+          worldCodeAiGameState: () => pK.h
         },
         lookups: {
-          localPos: () => vh,
+          localPos: () => VK,
           targetedBlockPos: () => null,
           blockAtViewPoint: () => null,
           momentumFrac: () => 0,
@@ -1182,57 +1182,57 @@ export const modules = {
         }
       }
   },
-  44458: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => Oh,
-      d: () => kh,
-      f: () => Vh
+  44488: (KK, wK, iK) => {
+    iK.d(wK, {
+      d: () => XK,
+      e: () => AK,
+      g: () => aK
     });
-    let xh = null;
+    let pK = null;
 
-    function Vh(hh) {
-      xh = hh
+    function aK(KK) {
+      pK = KK
     }
 
-    function kh(hh) {
-      xh === hh && (xh = null)
+    function AK(KK) {
+      pK === KK && (pK = null)
     }
 
-    function Oh() {
-      var hh;
-      null === (hh = xh) || void 0 === hh || hh()
+    function XK() {
+      var KK;
+      null === (KK = pK) || void 0 === KK || KK()
     }
   },
-  44393: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      B: () => Qh,
-      E: () => ih,
-      I: () => Ih,
-      J: () => wh,
-      N: () => lh,
-      Q: () => fh,
-      R: () => Lh,
-      T: () => Sh,
-      W: () => Hh,
-      _: () => sh,
-      c: () => Vh,
-      cb: () => Kh,
-      d: () => Nh,
-      g: () => ah,
-      gb: () => Xh,
-      j: () => Jh,
-      jb: () => mh,
-      k: () => Th,
-      nb: () => Ch,
-      o: () => th,
-      q: () => dh,
-      s: () => Fh,
-      v: () => Yh,
-      x: () => gh,
-      z: () => ph
+  44417: (KK, wK, iK) => {
+    iK.d(wK, {
+      A: () => LK,
+      D: () => dK,
+      E: () => NK,
+      F: () => HK,
+      G: () => IK,
+      J: () => CK,
+      L: () => YK,
+      N: () => qK,
+      O: () => RK,
+      Q: () => hK,
+      R: () => JK,
+      T: () => jK,
+      X: () => eK,
+      _: () => PK,
+      c: () => aK,
+      cb: () => cK,
+      fb: () => uK,
+      g: () => OK,
+      gb: () => gK,
+      j: () => MK,
+      m: () => DK,
+      o: () => sK,
+      q: () => tK,
+      u: () => bK,
+      y: () => fK
     });
-    var xh = Bh(4579);
-    const Vh = {
+    var pK = iK(4701);
+    const aK = {
       Chat: 49,
       UiRequestResponded: 91,
       CodeCollab: 89,
@@ -1264,257 +1264,257 @@ export const modules = {
       LobbyManage: 96
     };
 
-    function kh(hh, bh) {
-      return !ArrayBuffer.isView(hh) || hh instanceof DataView ? Array.isArray(hh) ? hh.map((hh => bh(hh))) : hh : Array.from(hh, (hh => bh(hh)))
+    function AK(KK, wK) {
+      return !ArrayBuffer.isView(KK) || KK instanceof DataView ? Array.isArray(KK) ? KK.map((KK => wK(KK))) : KK : Array.from(KK, (KK => wK(KK)))
     }
 
-    function Oh(hh) {
-      if ("string" !== typeof hh) return hh;
-      for (let bh = 0; bh < hh.length; bh++) {
-        const Bh = hh.charCodeAt(bh);
-        if (Bh >= 55296 && Bh <= 57343) return Zh.decode(vh.encode(hh))
+    function XK(KK) {
+      if ("string" !== typeof KK) return KK;
+      for (let wK = 0; wK < KK.length; wK++) {
+        const iK = KK.charCodeAt(wK);
+        if (iK >= 55296 && iK <= 57343) return rK.decode(VK.encode(KK))
       }
-      return hh
+      return KK
     }
-    const vh = new TextEncoder,
-      Zh = new TextDecoder;
+    const VK = new TextEncoder,
+      rK = new TextDecoder;
 
-    function Rh(hh) {
-      return hh
+    function QK(KK) {
+      return KK
     }
-    let nh;
+    let WK;
 
-    function oh(hh) {
-      return null === hh || "object" !== typeof hh ? hh : [Oh(hh.policy), Oh(hh.lZ)]
-    }
-
-    function Wh(hh) {
-      return null === hh || "object" !== typeof hh ? hh : [kh(hh.yk, Rh), kh(hh.fZ, Rh)]
+    function UK(KK) {
+      return null === KK || "object" !== typeof KK ? KK : [XK(KK.policy), XK(KK.vr)]
     }
 
-    function Th(hh) {
-      return null === (bh = hh) || "object" !== typeof bh ? bh : [Oh(bh.kv), Oh(bh.Ov)];
-      var bh
+    function vK(KK) {
+      return null === KK || "object" !== typeof KK ? KK : [AK(KK.eA, QK), AK(KK.Vr, QK)]
     }
 
-    function Hh(hh) {
-      return null === (bh = hh) || "object" !== typeof bh ? bh : [bh.id, bh.accepted];
-      var bh
+    function sK(KK) {
+      return null === (wK = KK) || "object" !== typeof wK ? wK : [XK(wK.EX), XK(wK.kX)];
+      var wK
     }
 
-    function th(hh) {
-      return null === (bh = hh) || "object" !== typeof bh ? bh : [bh.Zx, Oh(bh.Rx), bh.nx, Oh(bh.Tx), bh.mx, bh.wx, bh.iR, Oh(bh.YR), Oh(bh.QR)];
-      var bh
+    function jK(KK) {
+      return null === (wK = KK) || "object" !== typeof wK ? wK : [wK.id, wK.accepted];
+      var wK
     }
 
-    function fh(hh) {
-      return null === (bh = hh) || "object" !== typeof bh ? bh : [kh(bh.CZ, Rh), bh.iZ];
-      var bh
+    function tK(KK) {
+      return null === (wK = KK) || "object" !== typeof wK ? wK : [wK.Vp, XK(wK.rp), wK.Qp, XK(wK.vp), wK.Rp, wK.cp, wK.cQ, XK(wK.uQ), XK(wK.YQ)];
+      var wK
     }
 
-    function Xh(hh) {
-      return null === (bh = hh) || "object" !== typeof bh ? bh : [kh(bh.Zv, (hh => Oh(hh))), Oh(bh.Rv), bh.nv];
-      var bh
+    function RK(KK) {
+      return null === (wK = KK) || "object" !== typeof wK ? wK : [AK(wK.sr, QK), wK.jr];
+      var wK
     }
 
-    function Kh(hh) {
-      return null === (bh = hh) || "object" !== typeof bh ? bh : [kh(bh.jZ, Rh), Oh(bh.eZ), Oh(bh.GZ), bh.yZ];
-      var bh
+    function cK(KK) {
+      return null === (wK = KK) || "object" !== typeof wK ? wK : [AK(wK.nX, (KK => XK(KK))), XK(wK.BX), wK.KV];
+      var wK
     }
 
-    function mh(hh) {
-      return null === (bh = hh) || "object" !== typeof bh ? bh : [Oh(bh.RV), Oh(bh.nV)];
-      var bh
+    function PK(KK) {
+      return null === (wK = KK) || "object" !== typeof wK ? wK : [AK(wK.Mr, QK), XK(wK.dr), XK(wK.er), wK.Fr];
+      var wK
     }
 
-    function wh(hh) {
-      return null === (bh = hh) || "object" !== typeof bh ? bh : [Oh(bh.EZ)];
-      var bh
+    function uK(KK) {
+      return null === (wK = KK) || "object" !== typeof wK ? wK : [XK(wK.wa), XK(wK.ia)];
+      var wK
     }
 
-    function lh(hh) {
-      return Oh(hh)
+    function YK(KK) {
+      return null === (wK = KK) || "object" !== typeof wK ? wK : [XK(wK.Tr)];
+      var wK
     }
 
-    function Ch(hh) {
-      return null === (bh = hh) || "object" !== typeof bh ? bh : [Oh(bh.pZ), Oh(bh.dZ), Oh(bh.policy), Oh(bh.lZ), kh(bh.IZ, (hh => Oh(hh)))];
-      var bh
+    function qK(KK) {
+      return XK(KK)
     }
 
-    function ih(hh) {
-      return oh(hh)
+    function gK(KK) {
+      return null === (wK = KK) || "object" !== typeof wK ? wK : [XK(wK.Pr), XK(wK.ur), XK(wK.policy), XK(wK.vr), AK(wK.Yr, (KK => XK(KK)))];
+      var wK
     }
 
-    function Yh(hh) {
-      return oh(hh)
+    function IK(KK) {
+      return UK(KK)
     }
 
-    function Qh(hh) {
-      return null === (bh = hh) || "object" !== typeof bh ? bh : [Oh(bh.vv)];
-      var bh
+    function LK(KK) {
+      return UK(KK)
     }
 
-    function Lh(hh) {
-      return hh
+    function HK(KK) {
+      return null === (wK = KK) || "object" !== typeof wK ? wK : [XK(wK.lX)];
+      var wK
     }
 
-    function ph(hh) {
-      return null === (bh = hh) || "object" !== typeof bh ? bh : [Oh(bh.JZ), Oh(bh.SZ)];
-      var bh
+    function hK(KK) {
+      return KK
     }
 
-    function dh(hh) {
-      return Oh(hh)
+    function NK(KK) {
+      return null === (wK = KK) || "object" !== typeof wK ? wK : [XK(wK.qr), XK(wK.gr)];
+      var wK
     }
 
-    function Ih(hh) {
-      return Wh(hh)
+    function bK(KK) {
+      return XK(KK)
     }
 
-    function Jh(hh) {
-      return Wh(hh)
+    function CK(KK) {
+      return vK(KK)
     }
 
-    function Sh(hh) {
-      return null === (bh = hh) || "object" !== typeof bh ? bh : [Oh(bh.bW)];
-      var bh
+    function DK(KK) {
+      return vK(KK)
     }
 
-    function ah(hh) {
-      return (nh ??= (0, xh.e)().map((hh => hh.name)), nh).map((bh => {
-        return "string" === typeof(Bh = hh[bh]) ? Oh(Bh) : kh(Bh, Rh);
-        var Bh
+    function JK(KK) {
+      return null === (wK = KK) || "object" !== typeof wK ? wK : [XK(wK.bU)];
+      var wK
+    }
+
+    function MK(KK) {
+      return (WK ??= (0, pK.g)().map((KK => KK.name)), WK).map((wK => {
+        return "string" === typeof(iK = KK[wK]) ? XK(iK) : AK(iK, QK);
+        var iK
       }))
     }
 
-    function Nh(hh) {
-      return Oh(hh)
+    function OK(KK) {
+      return XK(KK)
     }
 
-    function gh(hh) {
-      return null === (bh = hh) || "object" !== typeof bh ? bh : [Oh(bh.ov), Oh(bh.Wv)];
-      var bh
+    function dK(KK) {
+      return null === (wK = KK) || "object" !== typeof wK ? wK : [XK(wK.wV), XK(wK.iV)];
+      var wK
     }
 
-    function Fh(hh) {
-      return null === (bh = hh) || "object" !== typeof bh ? bh : [Oh(bh.Sv), bh.accepted, bh.av];
-      var bh
+    function fK(KK) {
+      return null === (wK = KK) || "object" !== typeof wK ? wK : [XK(wK.gV), wK.accepted, wK.IV];
+      var wK
     }
 
-    function sh(hh) {
-      return null === (bh = hh) || "object" !== typeof bh ? bh : [bh.Tv, bh.Hv, bh.tv];
-      var bh
+    function eK(KK) {
+      return null === (wK = KK) || "object" !== typeof wK ? wK : [wK.pV, wK.aV, wK.AV];
+      var wK
     }
   },
-  44466: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => xh,
-      d: () => Vh
+  44490: (KK, wK, iK) => {
+    iK.d(wK, {
+      d: () => pK,
+      h: () => aK
     });
-    const xh = ["creative", "useCreativeInventory"];
+    const pK = ["creative", "useCreativeInventory"];
 
-    function Vh(hh) {
-      return Boolean(hh("creative")) || Boolean(hh("useCreativeInventory"))
+    function aK(KK) {
+      return Boolean(KK("creative")) || Boolean(KK("useCreativeInventory"))
     }
   },
-  43093: (hh, bh, Bh) => {
-    function xh(hh) {
-      return hh.includes("Leaf Bed")
+  43092: (KK, wK, iK) => {
+    function pK(KK) {
+      return KK.includes("Leaf Bed")
     }
 
-    function Vh(hh) {
-      return / Bed(?: Head)?(?:\||$)/.test(hh) && !xh(hh)
+    function aK(KK) {
+      return / Bed(?: Head)?(?:\||$)/.test(KK) && !pK(KK)
     }
 
-    function kh(hh) {
-      return hh.includes(" Strongbed")
+    function AK(KK) {
+      return KK.includes(" Strongbed")
     }
 
-    function Oh(hh) {
-      return xh(hh) || Vh(hh) || kh(hh)
+    function XK(KK) {
+      return pK(KK) || aK(KK) || AK(KK)
     }
-    Bh.d(bh, {
-      c: () => Oh,
-      g: () => xh,
-      k: () => kh,
-      n: () => Vh
+    iK.d(wK, {
+      d: () => XK,
+      f: () => pK,
+      h: () => AK,
+      i: () => aK
     })
   },
-  43091: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => vh
+  43087: (KK, wK, iK) => {
+    iK.d(wK, {
+      d: () => VK
     });
-    var xh = Bh(43093),
-      Vh = Bh(10287);
-    let kh = null;
+    var pK = iK(43092),
+      aK = iK(10591);
+    let AK = null;
 
-    function Oh() {
-      if (null !== kh) return kh;
-      const hh = [],
-        bh = [],
-        Bh = [],
-        Oh = [];
-      for (const kh of Object.keys(Vh.p))(0, xh.g)(kh) ? hh.push(kh) : (0, xh.n)(kh) && bh.push(kh), (0, xh.k)(kh) && Bh.push(kh), (kh.includes(" Bed Head") || kh.includes(" Strongbed Head")) && Oh.push(kh);
-      return kh = {
-        leafBeds: hh,
-        woolBeds: bh,
-        strongBeds: Bh,
-        beds: [...hh, ...bh, ...Bh],
-        bedHeads: Oh
-      }, kh
+    function XK() {
+      if (null !== AK) return AK;
+      const KK = [],
+        wK = [],
+        iK = [],
+        XK = [];
+      for (const AK of Object.keys(aK.o))(0, pK.f)(AK) ? KK.push(AK) : (0, pK.i)(AK) && wK.push(AK), (0, pK.h)(AK) && iK.push(AK), (AK.includes(" Bed Head") || AK.includes(" Strongbed Head")) && XK.push(AK);
+      return AK = {
+        leafBeds: KK,
+        woolBeds: wK,
+        strongBeds: iK,
+        beds: [...KK, ...wK, ...iK],
+        bedHeads: XK
+      }, AK
     }
-    const vh = {
+    const VK = {
       get leafBeds() {
-        return Oh().leafBeds
+        return XK().leafBeds
       },
       get woolBeds() {
-        return Oh().woolBeds
+        return XK().woolBeds
       },
       get strongBeds() {
-        return Oh().strongBeds
+        return XK().strongBeds
       },
       get beds() {
-        return Oh().beds
+        return XK().beds
       },
       get bedHeads() {
-        return Oh().bedHeads
+        return XK().bedHeads
       },
       blockRemoveActionRoots: ["Chest", "Loot Chest", "Iron Chest", "Mailbox", "Bookshelf", "Empty Bookshelf"]
     }
   },
-  43086: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => Oh,
-      e: () => Vh,
-      g: () => Zh,
-      k: () => kh,
-      o: () => Rh,
-      r: () => xh,
-      t: () => vh
+  43084: (KK, wK, iK) => {
+    iK.d(wK, {
+      d: () => XK,
+      f: () => aK,
+      j: () => rK,
+      k: () => AK,
+      m: () => QK,
+      n: () => pK,
+      r: () => VK
     });
-    let xh = function(hh) {
-        return hh[hh.DEFAULT = 0] = "DEFAULT", hh[hh.BOAT = 1] = "BOAT", hh[hh.GLIDER = 2] = "GLIDER", hh[hh.BALLOON = 3] = "BALLOON", hh[hh.SLEEPING = 4] = "SLEEPING", hh[hh.RIDING_MOB = 5] = "RIDING_MOB", hh[hh.CAR = 6] = "CAR", hh[hh.HOVERCRAFT = 7] = "HOVERCRAFT", hh
+    let pK = function(KK) {
+        return KK[KK.DEFAULT = 0] = "DEFAULT", KK[KK.BOAT = 1] = "BOAT", KK[KK.GLIDER = 2] = "GLIDER", KK[KK.BALLOON = 3] = "BALLOON", KK[KK.SLEEPING = 4] = "SLEEPING", KK[KK.RIDING_MOB = 5] = "RIDING_MOB", KK[KK.CAR = 6] = "CAR", KK[KK.HOVERCRAFT = 7] = "HOVERCRAFT", KK
       }({}),
-      Vh = function(hh) {
-        return hh[hh.WOOD = 0] = "WOOD", hh[hh.OBSIDIAN = 1] = "OBSIDIAN", hh[hh.SPEED = 2] = "SPEED", hh
+      aK = function(KK) {
+        return KK[KK.WOOD = 0] = "WOOD", KK[KK.OBSIDIAN = 1] = "OBSIDIAN", KK[KK.SPEED = 2] = "SPEED", KK
       }({}),
-      kh = function(hh) {
-        return hh[hh.WOOD = 0] = "WOOD", hh[hh.IRON = 1] = "IRON", hh[hh.GOLD = 2] = "GOLD", hh[hh.DIAMOND = 3] = "DIAMOND", hh
+      AK = function(KK) {
+        return KK[KK.WOOD = 0] = "WOOD", KK[KK.IRON = 1] = "IRON", KK[KK.GOLD = 2] = "GOLD", KK[KK.DIAMOND = 3] = "DIAMOND", KK
       }({}),
-      Oh = function(hh) {
-        return hh[hh.YELLOW = 0] = "YELLOW", hh[hh.WHITE = 1] = "WHITE", hh[hh.RED = 2] = "RED", hh[hh.PURPLE = 3] = "PURPLE", hh[hh.PINK = 4] = "PINK", hh[hh.ORANGE = 5] = "ORANGE", hh[hh.MAGENTA = 6] = "MAGENTA", hh[hh.LIME = 7] = "LIME", hh[hh.LIGHT_GRAY = 8] = "LIGHT_GRAY", hh[hh.LIGHT_BLUE = 9] = "LIGHT_BLUE", hh[hh.GREEN = 10] = "GREEN", hh[hh.GRAY = 11] = "GRAY", hh[hh.CYAN = 12] = "CYAN", hh[hh.BROWN = 13] = "BROWN", hh[hh.BLUE = 14] = "BLUE", hh[hh.BLACK = 15] = "BLACK", hh
+      XK = function(KK) {
+        return KK[KK.YELLOW = 0] = "YELLOW", KK[KK.WHITE = 1] = "WHITE", KK[KK.RED = 2] = "RED", KK[KK.PURPLE = 3] = "PURPLE", KK[KK.PINK = 4] = "PINK", KK[KK.ORANGE = 5] = "ORANGE", KK[KK.MAGENTA = 6] = "MAGENTA", KK[KK.LIME = 7] = "LIME", KK[KK.LIGHT_GRAY = 8] = "LIGHT_GRAY", KK[KK.LIGHT_BLUE = 9] = "LIGHT_BLUE", KK[KK.GREEN = 10] = "GREEN", KK[KK.GRAY = 11] = "GRAY", KK[KK.CYAN = 12] = "CYAN", KK[KK.BROWN = 13] = "BROWN", KK[KK.BLUE = 14] = "BLUE", KK[KK.BLACK = 15] = "BLACK", KK
       }({}),
-      vh = function(hh) {
-        return hh[hh.ROTATION_1 = 0] = "ROTATION_1", hh[hh.ROTATION_2 = 1] = "ROTATION_2", hh[hh.ROTATION_3 = 2] = "ROTATION_3", hh[hh.ROTATION_4 = 3] = "ROTATION_4", hh
+      VK = function(KK) {
+        return KK[KK.ROTATION_1 = 0] = "ROTATION_1", KK[KK.ROTATION_2 = 1] = "ROTATION_2", KK[KK.ROTATION_3 = 2] = "ROTATION_3", KK[KK.ROTATION_4 = 3] = "ROTATION_4", KK
       }({}),
-      Zh = function(hh) {
-        return hh[hh.KART = 0] = "KART", hh[hh.OFF_ROADER = 1] = "OFF_ROADER", hh[hh.CAR = 2] = "CAR", hh[hh.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", hh[hh.ARMORED_CAR = 4] = "ARMORED_CAR", hh[hh.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", hh[hh.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", hh[hh.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", hh
+      rK = function(KK) {
+        return KK[KK.KART = 0] = "KART", KK[KK.OFF_ROADER = 1] = "OFF_ROADER", KK[KK.CAR = 2] = "CAR", KK[KK.GOLD_MINING_DRILL = 3] = "GOLD_MINING_DRILL", KK[KK.ARMORED_CAR = 4] = "ARMORED_CAR", KK[KK.IRON_MINING_DRILL = 5] = "IRON_MINING_DRILL", KK[KK.DIAMOND_MINING_DRILL = 6] = "DIAMOND_MINING_DRILL", KK[KK.MOONSTONE_MINING_DRILL = 7] = "MOONSTONE_MINING_DRILL", KK
       }({});
-    xh.DEFAULT, xh.BOAT, Vh.SPEED, xh.GLIDER, kh.DIAMOND, xh.BALLOON, Oh.BLACK, xh.SLEEPING, vh.ROTATION_4, xh.RIDING_MOB, xh.CAR, Zh.MOONSTONE_MINING_DRILL, xh.HOVERCRAFT;
-    let Rh = function(hh) {
-      return hh[hh.NORMAL = 0] = "NORMAL", hh[hh.GLIDING = 1] = "GLIDING", hh[hh.FLOATING = 2] = "FLOATING", hh
+    pK.DEFAULT, pK.BOAT, aK.SPEED, pK.GLIDER, AK.DIAMOND, pK.BALLOON, XK.BLACK, pK.SLEEPING, VK.ROTATION_4, pK.RIDING_MOB, pK.CAR, rK.MOONSTONE_MINING_DRILL, pK.HOVERCRAFT;
+    let QK = function(KK) {
+      return KK[KK.NORMAL = 0] = "NORMAL", KK[KK.GLIDING = 1] = "GLIDING", KK[KK.FLOATING = 2] = "FLOATING", KK
     }({})
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const KK in modules) Object.freeze(modules[KK]);

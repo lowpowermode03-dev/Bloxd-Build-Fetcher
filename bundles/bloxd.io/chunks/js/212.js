@@ -1,432 +1,432 @@
 export const id = 212;
 export const ids = [212];
 export const modules = {
-  13656: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => vh
+  13909: (KK, wK, iK) => {
+    iK.d(wK, {
+      e: () => VK
     });
-    var xh = Bh(19),
-      Vh = Bh(1467),
-      kh = Bh(10949),
-      Oh = Bh(1364);
+    var pK = iK(26),
+      aK = iK(1496),
+      AK = iK(11264),
+      XK = iK(1368);
 
-    function vh(hh) {
+    function VK(KK) {
       let {
-        note: bh
-      } = hh;
+        note: wK
+      } = KK;
       const {
-        t: Bh
-      } = (0, Vh.D)(), {
-        clientEscMenuOptions: vh
-      } = (0, xh.m)(["clientEscMenuOptions"]);
-      return (0, Oh.jsx)(kh.b, {
-        label: Bh("touchSettings:actionButtons"),
-        checked: vh.touchActionButtons,
-        onClick: hh => {
-          xh.d.setClientEscMenuOptions({
-            touchActionButtons: hh
+        t: iK
+      } = (0, aK.C)(), {
+        clientEscMenuOptions: VK
+      } = (0, pK.t)(["clientEscMenuOptions"]);
+      return (0, XK.jsx)(AK.b, {
+        label: iK("touchSettings:actionButtons"),
+        checked: VK.touchActionButtons,
+        onClick: KK => {
+          pK.e.setClientEscMenuOptions({
+            touchActionButtons: KK
           })
         },
-        circleInfoText: Bh("touchSettings:actionButtonsInfo"),
-        note: bh
+        circleInfoText: iK("touchSettings:actionButtonsInfo"),
+        note: wK
       })
     }
   },
-  13644: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => Rx,
-      e: () => Zx
+  13899: (KK, wK, iK) => {
+    iK.d(wK, {
+      d: () => vp,
+      g: () => Up
     });
-    var xh = Bh(1467),
-      Vh = Bh(52),
-      kh = Bh(2610),
-      Oh = Bh(2613),
-      vh = Bh(1326),
-      Zh = Bh.n(vh),
-      Rh = Bh(1546),
-      nh = Bh(1924),
-      oh = Bh(19),
-      Wh = Bh(87),
-      Th = Bh(757),
-      Hh = Bh(10949),
-      th = Bh(4869),
-      fh = Bh(2619),
-      Xh = Bh(2625),
-      Kh = Bh(13648),
-      mh = Bh(13656),
-      wh = Bh(429),
-      lh = Bh(1364);
-    const Ch = {
+    var pK = iK(1496),
+      aK = iK(59),
+      AK = iK(2722),
+      XK = iK(2727),
+      VK = iK(1340),
+      rK = iK.n(VK),
+      QK = iK(1574),
+      WK = iK(1974),
+      UK = iK(26),
+      vK = iK(96),
+      sK = iK(732),
+      jK = iK(11264),
+      tK = iK(4996),
+      RK = iK(2733),
+      cK = iK(2735),
+      PK = iK(13907),
+      uK = iK(13909),
+      YK = iK(438),
+      qK = iK(1368);
+    const gK = {
       floating: "settingsMenu:joystickFloating",
       fixed_shown: "settingsMenu:joystickFixed",
       fixed_hidden: "settingsMenu:joystickHidden"
     };
 
-    function ih() {
+    function IK() {
       const {
-        t: hh
-      } = (0, xh.D)(), {
-        joystickMode: bh,
-        touchSpeedCurve: Bh,
-        autorun: Vh,
-        jumpLock: kh,
-        touchEdgeGuard: Oh
-      } = (0, oh.m)(["clientEscMenuOptions"]).clientEscMenuOptions;
-      return (0, lh.jsxs)(lh.Fragment, {
-        children: [(0, lh.jsx)(Hh.f, {
-          label: hh("settingsMenu:joystick"),
-          options: wh.dc.map((bh => ({
-            value: bh,
-            label: hh(Ch[bh])
+        t: KK
+      } = (0, pK.C)(), {
+        joystickMode: wK,
+        touchSpeedCurve: iK,
+        autorun: aK,
+        jumpLock: AK,
+        touchEdgeGuard: XK
+      } = (0, UK.t)(["clientEscMenuOptions"]).clientEscMenuOptions;
+      return (0, qK.jsxs)(qK.Fragment, {
+        children: [(0, qK.jsx)(jK.c, {
+          label: KK("settingsMenu:joystick"),
+          options: YK.ic.map((wK => ({
+            value: wK,
+            label: KK(gK[wK])
           }))),
-          value: bh,
-          onChange: hh => {
-            oh.d.setClientEscMenuOptions({
-              joystickMode: hh
+          value: wK,
+          onChange: KK => {
+            UK.e.setClientEscMenuOptions({
+              joystickMode: KK
             })
           },
-          circleInfoText: hh("settingsMenu:joystickInfo")
-        }), (0, lh.jsx)(Hh.b, {
-          label: hh("settingsMenu:preciseWalking"),
-          checked: Bh,
-          onClick: hh => {
-            oh.d.setClientEscMenuOptions({
-              touchSpeedCurve: hh
+          circleInfoText: KK("settingsMenu:joystickInfo")
+        }), (0, qK.jsx)(jK.b, {
+          label: KK("settingsMenu:preciseWalking"),
+          checked: iK,
+          onClick: KK => {
+            UK.e.setClientEscMenuOptions({
+              touchSpeedCurve: KK
             })
           },
-          circleInfoText: hh("settingsMenu:preciseWalkingInfo")
-        }), (0, lh.jsx)(Hh.b, {
-          label: hh("settingsMenu:autoRun"),
-          checked: Vh,
-          onClick: hh => {
-            oh.d.setClientEscMenuOptions({
-              autorun: hh
+          circleInfoText: KK("settingsMenu:preciseWalkingInfo")
+        }), (0, qK.jsx)(jK.b, {
+          label: KK("settingsMenu:autoRun"),
+          checked: aK,
+          onClick: KK => {
+            UK.e.setClientEscMenuOptions({
+              autorun: KK
             })
           },
-          circleInfoText: hh("settingsMenu:autoRunInfo")
-        }), (0, lh.jsx)(Hh.b, {
-          label: hh("settingsMenu:jumpLock"),
-          checked: kh,
-          onClick: hh => {
-            oh.d.setClientEscMenuOptions({
-              jumpLock: hh
+          circleInfoText: KK("settingsMenu:autoRunInfo")
+        }), (0, qK.jsx)(jK.b, {
+          label: KK("settingsMenu:jumpLock"),
+          checked: AK,
+          onClick: KK => {
+            UK.e.setClientEscMenuOptions({
+              jumpLock: KK
             })
           },
-          circleInfoText: hh("settingsMenu:jumpLockInfo")
-        }), (0, lh.jsx)(Hh.b, {
-          label: hh("touchSettings:stopAtEdges"),
-          checked: Oh,
-          onClick: hh => {
-            oh.d.setClientEscMenuOptions({
-              touchEdgeGuard: hh
+          circleInfoText: KK("settingsMenu:jumpLockInfo")
+        }), (0, qK.jsx)(jK.b, {
+          label: KK("touchSettings:stopAtEdges"),
+          checked: XK,
+          onClick: KK => {
+            UK.e.setClientEscMenuOptions({
+              touchEdgeGuard: KK
             })
           },
-          circleInfoText: hh("touchSettings:stopAtEdgesInfo")
+          circleInfoText: KK("touchSettings:stopAtEdgesInfo")
         })]
       })
     }
-    var Yh = Bh(1950),
-      Qh = Bh(13664),
-      Lh = Bh(4924),
-      ph = Bh(4997);
+    var LK = iK(2004),
+      HK = iK(13912),
+      hK = iK(5068),
+      NK = iK(5151);
 
-    function dh() {
+    function bK() {
       const {
-        t: hh
-      } = (0, xh.D)(), {
-        gameState: bh
-      } = (0, oh.m)(["gameState"]), Bh = (0, Qh.k)((0, th.h)("runningSpeed"), (0, th.h)("walkingSpeed")), Vh = !(0, Lh.w)((0, ph.f)().hudElements, "sprint");
-      return "inGame" !== bh || Bh ? (0, lh.jsx)(Hh.b, {
-        label: hh("touchSettings:sprintKey"),
-        checked: Vh,
-        onClick: hh => {
-          (0, Lh.Z)("sprint", !hh), (0, Yh.reportAnalyticsClick)({
+        t: KK
+      } = (0, pK.C)(), {
+        gameState: wK
+      } = (0, UK.t)(["gameState"]), iK = (0, HK.m)((0, tK.h)("runningSpeed"), (0, tK.h)("walkingSpeed")), aK = !(0, hK.z)((0, NK.c)().hudElements, "sprint");
+      return "inGame" !== wK || iK ? (0, qK.jsx)(jK.b, {
+        label: KK("touchSettings:sprintKey"),
+        checked: aK,
+        onClick: KK => {
+          (0, hK.ab)("sprint", !KK), (0, LK.reportAnalyticsClick)({
             id: "touch_settings.sprint_key",
-            value: hh ? "show" : "hide"
+            value: KK ? "show" : "hide"
           })
         },
-        circleInfoText: hh("touchSettings:sprintKeyInfo")
+        circleInfoText: KK("touchSettings:sprintKeyInfo")
       }) : null
     }
-    var Ih = Bh(13667);
+    var CK = iK(13919);
 
-    function Jh() {
+    function DK() {
       const {
-        t: hh
-      } = (0, xh.D)(), {
-        clientEscMenuOptions: bh
-      } = (0, oh.m)(["clientEscMenuOptions"]);
-      return (0, Ih.b)() ? (0, lh.jsx)(Hh.b, {
-        label: hh("settingsMenu:vibration"),
-        checked: bh.vibration,
-        onClick: hh => {
-          oh.d.setClientEscMenuOptions({
-            vibration: hh
+        t: KK
+      } = (0, pK.C)(), {
+        clientEscMenuOptions: wK
+      } = (0, UK.t)(["clientEscMenuOptions"]);
+      return (0, CK.e)() ? (0, qK.jsx)(jK.b, {
+        label: KK("settingsMenu:vibration"),
+        checked: wK.vibration,
+        onClick: KK => {
+          UK.e.setClientEscMenuOptions({
+            vibration: KK
           })
         },
-        circleInfoText: hh("settingsMenu:vibrationInfo")
+        circleInfoText: KK("settingsMenu:vibrationInfo")
       }) : null
     }
-    var Sh = Bh(66),
-      ah = Bh(13669),
-      Nh = Bh(1835),
-      gh = Bh(1806),
-      Fh = Bh(1867),
-      sh = Bh(8226);
+    var JK = iK(78),
+      MK = iK(13921),
+      OK = iK(1884),
+      dK = iK(1856),
+      fK = iK(1921),
+      eK = iK(8460);
 
-    function qh(hh) {
+    function oK(KK) {
       let {
-        className: bh,
-        keepPlace: Bh
-      } = hh;
-      return Bh ? (0, lh.jsx)("div", {
-        className: Zh()(bh, "Placeholder")
+        className: wK,
+        keepPlace: iK
+      } = KK;
+      return iK ? (0, qK.jsx)("div", {
+        className: rK()(wK, "Placeholder")
       }) : null
     }
 
-    function zh(hh) {
+    function FK(KK) {
       let {
-        id: bh,
-        elements: Bh,
-        actionButtons: Vh,
-        keyNames: kh,
-        className: Oh,
-        keepPlace: vh,
-        onHidden: Zh
-      } = hh;
+        id: wK,
+        elements: iK,
+        actionButtons: aK,
+        keyNames: AK,
+        className: XK,
+        keepPlace: VK,
+        onHidden: rK
+      } = KK;
       const {
-        t: Rh
-      } = (0, xh.D)();
-      if (!sh.h[bh].hide) return (0, lh.jsx)(qh, {
-        className: Oh,
-        keepPlace: vh
+        t: QK
+      } = (0, pK.C)();
+      if (!eK.j[wK].hide) return (0, qK.jsx)(oK, {
+        className: XK,
+        keepPlace: VK
       });
-      const oh = (0, Lh.w)(Bh, bh);
-      return (0, lh.jsx)(nh._, {
-        className: Oh,
-        ariaLabel: Rh(oh ? "hudLayout:showElement" : "hudLayout:hideElement", {
-          name: (0, sh.w)(bh, Vh, Rh, kh)
+      const UK = (0, hK.z)(iK, wK);
+      return (0, qK.jsx)(WK._, {
+        className: XK,
+        ariaLabel: QK(UK ? "hudLayout:showElement" : "hudLayout:hideElement", {
+          name: (0, eK.v)(wK, aK, QK, AK)
         }),
-        pressed: !oh,
+        pressed: !UK,
         onClick: () => {
-          Zh(bh, !oh)
+          rK(wK, !UK)
         },
-        children: (0, lh.jsx)(Nh.b, {
-          name: oh ? "eye-slash" : "eye"
+        children: (0, qK.jsx)(OK.b, {
+          name: UK ? "eye-slash" : "eye"
         })
       })
     }
 
-    function ch(hh) {
-      var bh, Bh;
+    function ZK(KK) {
+      var wK, iK;
       let {
-        id: Vh,
-        elements: kh,
-        actionButtons: Oh,
-        keyNames: vh,
-        className: Zh,
-        keepPlace: Rh,
-        onlyWhenMoved: oh,
-        locked: Wh,
-        sizeOnly: Th = !1,
-        onReset: Hh
-      } = hh;
+        id: aK,
+        elements: AK,
+        actionButtons: XK,
+        keyNames: VK,
+        className: rK,
+        keepPlace: QK,
+        onlyWhenMoved: UK,
+        locked: vK,
+        sizeOnly: sK = !1,
+        onReset: jK
+      } = KK;
       const {
-        t: th
-      } = (0, xh.D)(), fh = Th ? 1 === (null !== (bh = null === (Bh = kh[Vh]) || void 0 === Bh ? void 0 : Bh[2]) && void 0 !== bh ? bh : 1) : (0, Lh.I)(kh[Vh]);
-      return oh && fh ? (0, lh.jsx)(qh, {
-        className: Zh,
-        keepPlace: Rh
-      }) : (0, lh.jsx)(nh._, {
-        className: Zh,
-        disabled: fh || Wh,
-        ariaLabel: th("hudLayout:resetElement", {
-          name: (0, sh.w)(Vh, Oh, th, vh)
+        t: tK
+      } = (0, pK.C)(), RK = sK ? 1 === (null !== (wK = null === (iK = AK[aK]) || void 0 === iK ? void 0 : iK[2]) && void 0 !== wK ? wK : 1) : (0, hK.K)(AK[aK]);
+      return UK && RK ? (0, qK.jsx)(oK, {
+        className: rK,
+        keepPlace: QK
+      }) : (0, qK.jsx)(WK._, {
+        className: rK,
+        disabled: RK || vK,
+        ariaLabel: tK("hudLayout:resetElement", {
+          name: (0, eK.v)(aK, XK, tK, VK)
         }),
         analyticsClick: {
           id: "hud_layout.reset_element",
-          value: Vh
+          value: aK
         },
-        onClick: hh => {
-          oh && eh(hh.currentTarget), Hh(Vh)
+        onClick: KK => {
+          UK && zK(KK.currentTarget), jK(aK)
         },
-        children: (0, lh.jsx)(Nh.b, {
+        children: (0, qK.jsx)(OK.b, {
           name: "rotate-left"
         })
       })
     }
 
-    function Dh(hh) {
+    function xK(KK) {
       let {
-        id: bh,
-        actionButtons: Bh,
-        keyNames: Vh,
-        className: kh,
-        keepPlace: Oh,
-        locked: vh,
-        lockable: Zh,
-        onLocked: Rh
-      } = hh;
+        id: wK,
+        actionButtons: iK,
+        keyNames: aK,
+        className: AK,
+        keepPlace: XK,
+        locked: VK,
+        lockable: rK,
+        onLocked: QK
+      } = KK;
       const {
-        t: oh
-      } = (0, xh.D)();
-      return Zh || vh ? (0, lh.jsx)(nh._, {
-        className: kh,
-        ariaLabel: oh(vh ? "hudLayout:unlockElement" : "hudLayout:lockElement", {
-          name: (0, sh.w)(bh, Bh, oh, Vh)
+        t: UK
+      } = (0, pK.C)();
+      return rK || VK ? (0, qK.jsx)(WK._, {
+        className: AK,
+        ariaLabel: UK(VK ? "hudLayout:unlockElement" : "hudLayout:lockElement", {
+          name: (0, eK.v)(wK, iK, UK, aK)
         }),
-        pressed: vh,
-        active: vh,
+        pressed: VK,
+        active: VK,
         analyticsClick: {
           id: "hud_layout.edit",
-          value: `${vh?"unlock":"lock"}:${bh}`
+          value: `${VK?"unlock":"lock"}:${wK}`
         },
         onClick: () => {
-          Rh(bh, !vh)
+          QK(wK, !VK)
         },
-        children: (0, lh.jsx)(Nh.b, {
-          name: vh ? "lock" : "lock-open"
+        children: (0, qK.jsx)(OK.b, {
+          name: VK ? "lock" : "lock-open"
         })
-      }) : (0, lh.jsx)(qh, {
-        className: kh,
-        keepPlace: Oh
+      }) : (0, qK.jsx)(oK, {
+        className: AK,
+        keepPlace: XK
       })
     }
 
-    function jh(hh) {
+    function yK(KK) {
       let {
-        className: bh,
-        open: Bh,
-        name: Vh,
-        onToggle: kh
-      } = hh;
+        className: wK,
+        open: iK,
+        name: aK,
+        onToggle: AK
+      } = KK;
       const {
-        t: Oh
-      } = (0, xh.D)();
-      return (0, lh.jsx)(nh._, {
-        className: bh,
-        ariaLabel: Oh(Bh ? "hudLayout:hideChildren" : "hudLayout:showChildren", {
-          name: Vh
+        t: XK
+      } = (0, pK.C)();
+      return (0, qK.jsx)(WK._, {
+        className: wK,
+        ariaLabel: XK(iK ? "hudLayout:hideChildren" : "hudLayout:showChildren", {
+          name: aK
         }),
-        pressed: Bh,
+        pressed: iK,
         analyticsClick: {
           id: "hud_layout.children",
-          value: Bh ? "close" : "open"
+          value: iK ? "close" : "open"
         },
         onClick: () => {
-          kh(!Bh)
+          AK(!iK)
         },
-        children: (0, lh.jsx)(Nh.b, {
-          name: Bh ? "angle-up" : "angle-down"
+        children: (0, qK.jsx)(OK.b, {
+          name: iK ? "angle-up" : "angle-down"
         })
       })
     }
 
-    function eh(hh) {
-      const bh = hh.closest("[data-hud-row]"),
-        Bh = null === bh || void 0 === bh ? void 0 : bh.querySelector(".HudElementRowName");
-      bh && Bh && function(hh, bh) {
-        var Bh;
-        hh.contains(document.activeElement) && bh.focus({
+    function zK(KK) {
+      const wK = KK.closest("[data-hud-row]"),
+        iK = null === wK || void 0 === wK ? void 0 : wK.querySelector(".HudElementRowName");
+      wK && iK && function(KK, wK) {
+        var iK;
+        KK.contains(document.activeElement) && wK.focus({
           preventScroll: !0
-        }), null === (Bh = (0, Fh.g)()) || void 0 === Bh || Bh.handOverPadFocus(hh, bh)
-      }(bh, Bh)
+        }), null === (iK = (0, fK.f)()) || void 0 === iK || iK.handOverPadFocus(KK, wK)
+      }(wK, iK)
     }
 
-    function Gh() {
+    function SK() {
       const {
-        t: hh
-      } = (0, xh.D)();
-      return (0, lh.jsx)(nh._, {
+        t: KK
+      } = (0, pK.C)();
+      return (0, qK.jsx)(WK._, {
         className: "HudFixJoystickButton",
         analyticsClick: {
           id: "hud_layout.fix_joystick"
         },
-        onClick: hh => {
-          eh(hh.currentTarget), oh.d.setClientEscMenuOptions({
+        onClick: KK => {
+          zK(KK.currentTarget), UK.e.setClientEscMenuOptions({
             joystickMode: "fixed_shown"
           })
         },
-        children: hh("hudLayout:fixJoystick")
+        children: KK("hudLayout:fixJoystick")
       })
     }
-    var yh = Bh(1559),
-      Ph = Bh(5606),
-      rh = Bh(6195),
-      Uh = Bh(8204),
-      Ah = Bh(8222);
-    const Mh = 1.65,
-      Eh = .68,
-      uh = 1,
-      hb = 14,
-      bb = /[\u2e80-\ua4cf\uac00-\ud7af\uf900-\ufaff\uff00-\uffef\u{20000}-\u{3fffd}\p{Extended_Pictographic}]/u,
-      Bb = 5,
-      xb = ["Above", "Below", "Left", "Right"],
-      Vb = (hh, bh) => hh.left <= bh.left && hh.top <= bh.top && hh.right >= bh.right && hh.bottom >= bh.bottom;
-    var kb = Bh(4992),
-      Ob = Bh(5002),
-      vb = Bh(6654),
-      Zb = Bh(133),
-      Rb = Bh(1937),
-      nb = Bh(8214),
-      ob = Bh(4914);
-    const Wb = hh => ({
-      [sh.g]: hh
+    var mK = iK(1591),
+      TK = iK(5781),
+      GK = iK(6358),
+      EK = iK(8429),
+      kK = iK(8453);
+    const lK = 1.65,
+      nK = .68,
+      BK = 1,
+      Kw = 14,
+      ww = /[\u2e80-\ua4cf\uac00-\ud7af\uf900-\ufaff\uff00-\uffef\u{20000}-\u{3fffd}\p{Extended_Pictographic}]/u,
+      iw = 5,
+      pw = ["Above", "Below", "Left", "Right"],
+      aw = (KK, wK) => KK.left <= wK.left && KK.top <= wK.top && KK.right >= wK.right && KK.bottom >= wK.bottom;
+    var Aw = iK(5142),
+      Xw = iK(5157),
+      Vw = iK(6776),
+      rw = iK(146),
+      Qw = iK(1988),
+      Ww = iK(8444),
+      Uw = iK(5054);
+    const vw = KK => ({
+      [eK.g]: KK
     });
 
-    function Tb(hh) {
+    function sw(KK) {
       let {
-        id: bh,
-        slot: Bh,
-        icon: xh,
-        label: kh,
-        hidden: Oh,
-        className: vh,
-        face: Rh
-      } = hh;
-      const nh = (0, Vh.useRef)(null);
-      return (0, Vh.useLayoutEffect)((() => {
-        Rh && nh.current && (0, nb.o)(nh.current, Rh)
-      }), [Rh]), (0, lh.jsxs)("div", {
-        className: Zh()("TouchKeyHit", `TouchSlot${Bh}`, vh, {
-          HudPreviewGhost: Oh.has(bh)
+        id: wK,
+        slot: iK,
+        icon: pK,
+        label: AK,
+        hidden: XK,
+        className: VK,
+        face: QK
+      } = KK;
+      const WK = (0, aK.useRef)(null);
+      return (0, aK.useLayoutEffect)((() => {
+        QK && WK.current && (0, Ww.n)(WK.current, QK)
+      }), [QK]), (0, qK.jsxs)("div", {
+        className: rK()("TouchKeyHit", `TouchSlot${iK}`, VK, {
+          HudPreviewGhost: XK.has(wK)
         }),
-        ...Wb(bh),
-        children: [Rh && (0, lh.jsx)("div", {
-          ref: nh,
-          className: Zh()("TouchKey", {
-            Labelled: Rh.classList.contains("Labelled")
+        ...vw(wK),
+        children: [QK && (0, qK.jsx)("div", {
+          ref: WK,
+          className: rK()("TouchKey", {
+            Labelled: QK.classList.contains("Labelled")
           })
-        }), !Rh && (0, lh.jsxs)("div", {
-          className: Zh()("TouchKey", {
-            Labelled: void 0 !== kh
+        }), !QK && (0, qK.jsxs)("div", {
+          className: rK()("TouchKey", {
+            Labelled: void 0 !== AK
           }),
-          children: [xh && (0, lh.jsx)(Nh.b, {
-            name: xh
-          }), void 0 !== kh && (0, lh.jsx)("span", {
+          children: [pK && (0, qK.jsx)(OK.b, {
+            name: pK
+          }), void 0 !== AK && (0, qK.jsx)("span", {
             className: "TouchKeyLabel",
-            children: kh
+            children: AK
           })]
         })]
       })
     }
 
-    function Hb(hh) {
+    function jw(KK) {
       let {
-        item: bh,
-        selected: Bh
-      } = hh;
-      const xh = (0, Vh.useRef)(null);
-      return (0, Vh.useLayoutEffect)((() => {
-        xh.current && (0, nb.o)(xh.current, bh)
-      }), [bh]), (0, lh.jsx)("div", {
-        ref: xh,
-        className: Zh()("InvenItem", {
-          Selected: Bh
+        item: wK,
+        selected: iK
+      } = KK;
+      const pK = (0, aK.useRef)(null);
+      return (0, aK.useLayoutEffect)((() => {
+        pK.current && (0, Ww.n)(pK.current, wK)
+      }), [wK]), (0, qK.jsx)("div", {
+        ref: pK,
+        className: rK()("InvenItem", {
+          Selected: iK
         })
       })
     }
-    const tb = {
+    const tw = {
       emotes: "face-smile",
       perspective: "video",
       settings: "gear",
@@ -434,62 +434,62 @@ export const modules = {
       social: "user-group"
     };
 
-    function fb(hh) {
+    function Rw(KK) {
       let {
-        id: bh,
-        hidden: Bh,
-        parked: xh,
-        unslotted: Vh
-      } = hh;
-      return (0, lh.jsx)("div", {
-        className: Zh()("TopRightIcon", Ob.r[bh], {
-          HudPreviewGhost: Bh.has(bh),
-          [kb.e]: void 0 !== xh,
-          [kb.h]: Vh
+        id: wK,
+        hidden: iK,
+        parked: pK,
+        unslotted: aK
+      } = KK;
+      return (0, qK.jsx)("div", {
+        className: rK()("TopRightIcon", Xw.s[wK], {
+          HudPreviewGhost: iK.has(wK),
+          [Aw.b]: void 0 !== pK,
+          [Aw.d]: aK
         }),
-        style: void 0 === xh ? void 0 : {
-          "--parked": xh
+        style: void 0 === pK ? void 0 : {
+          "--parked": pK
         },
-        children: (0, lh.jsx)("div", {
+        children: (0, qK.jsx)("div", {
           className: "UiItemIcon SmallTextBold",
-          ...Wb(bh),
-          children: (0, lh.jsx)("div", {
+          ...vw(wK),
+          children: (0, qK.jsx)("div", {
             className: "ScaleOnHover",
-            children: (0, lh.jsx)(Nh.b, {
-              name: tb[bh]
+            children: (0, qK.jsx)(OK.b, {
+              name: tw[wK]
             })
           })
         })
       })
     }
 
-    function Xb(hh) {
+    function Pw(KK) {
       let {
-        portraitPhone: bh,
-        hidden: Bh,
-        moved: xh
-      } = hh;
-      const Vh = [...Lh.G].reverse(),
-        kh = Vh.filter((hh => Bh.has(hh) && !xh.has(hh))),
-        Oh = (0, ob.b)();
-      return (0, lh.jsx)("div", {
-        className: Zh()("TopRightIcons TouchInGame", {
-          Column: bh
+        portraitPhone: wK,
+        hidden: iK,
+        moved: pK
+      } = KK;
+      const aK = [...hK.H].reverse(),
+        AK = aK.filter((KK => iK.has(KK) && !pK.has(KK))),
+        XK = (0, Uw.c)();
+      return (0, qK.jsx)("div", {
+        className: rK()("TopRightIcons TouchInGame", {
+          Column: wK
         }),
-        children: Vh.map((hh => {
-          const bh = kh.indexOf(hh);
-          return [(0, lh.jsx)(fb, {
-            id: hh,
-            hidden: Bh,
-            parked: bh < 0 ? void 0 : bh,
-            unslotted: Bh.has(hh) && xh.has(hh)
-          }, hh), "settings" === hh && Oh && (0, lh.jsx)("div", {
+        children: aK.map((KK => {
+          const wK = AK.indexOf(KK);
+          return [(0, qK.jsx)(Rw, {
+            id: KK,
+            hidden: iK,
+            parked: wK < 0 ? void 0 : wK,
+            unslotted: iK.has(KK) && pK.has(KK)
+          }, KK), "settings" === KK && XK && (0, qK.jsx)("div", {
             className: "TopRightIcon TopRightPlayerList",
-            children: (0, lh.jsx)("div", {
+            children: (0, qK.jsx)("div", {
               className: "UiItemIcon SmallTextBold",
-              children: (0, lh.jsx)("div", {
+              children: (0, qK.jsx)("div", {
                 className: "ScaleOnHover",
-                children: (0, lh.jsx)(Nh.b, {
+                children: (0, qK.jsx)(OK.b, {
                   name: "list"
                 })
               })
@@ -499,77 +499,77 @@ export const modules = {
       })
     }
 
-    function Kb(hh) {
+    function uw(KK) {
       let {
-        social: bh,
-        hidden: Bh,
-        moved: xh
-      } = hh;
-      const Vh = Lh.R.filter((hh => bh || "social" !== hh)),
-        kh = Vh.filter((hh => Bh.has(hh) && !xh.has(hh)));
-      return (0, lh.jsx)("div", {
+        social: wK,
+        hidden: iK,
+        moved: pK
+      } = KK;
+      const aK = hK.U.filter((KK => wK || "social" !== KK)),
+        AK = aK.filter((KK => iK.has(KK) && !pK.has(KK)));
+      return (0, qK.jsx)("div", {
         className: "LeftMenuButtons",
-        ...Wb("menuRow"),
-        children: Vh.map((hh => {
-          const bh = kh.indexOf(hh);
-          return (0, lh.jsxs)("div", {
-            className: Zh()("SecondaryButton LeftMenuButton", Ob.r[hh], {
-              HudPreviewGhost: Bh.has(hh),
-              [kb.e]: bh >= 0
+        ...vw("menuRow"),
+        children: aK.map((KK => {
+          const wK = AK.indexOf(KK);
+          return (0, qK.jsxs)("div", {
+            className: rK()("SecondaryButton LeftMenuButton", Xw.s[KK], {
+              HudPreviewGhost: iK.has(KK),
+              [Aw.b]: wK >= 0
             }),
-            style: bh < 0 ? void 0 : {
-              "--parked": bh
+            style: wK < 0 ? void 0 : {
+              "--parked": wK
             },
-            ...Wb(hh),
-            children: ["settings" === hh && (0, lh.jsx)(Rb.c, {
+            ...vw(KK),
+            children: ["settings" === KK && (0, qK.jsx)(Qw.e, {
               showFace: !0,
               faceHat: !1,
               loading: !1
-            }), "settings" !== hh && (0, lh.jsx)(Nh.b, {
-              name: tb[hh]
+            }), "settings" !== KK && (0, qK.jsx)(OK.b, {
+              name: tw[KK]
             })]
-          }, hh)
+          }, KK)
         }))
       })
     }
 
-    function mb() {
-      return (0, lh.jsx)("div", {
+    function Yw() {
+      return (0, qK.jsx)("div", {
         className: "SocialBarContainer",
-        children: (0, lh.jsx)("div", {
+        children: (0, qK.jsx)("div", {
           className: "SocialBarOuter",
-          children: (0, lh.jsx)("div", {
+          children: (0, qK.jsx)("div", {
             className: "SocialBar",
-            children: (0, lh.jsx)("div", {
+            children: (0, qK.jsx)("div", {
               className: "CondensedSocialBarInner",
-              children: (0, lh.jsx)("div", {
+              children: (0, qK.jsx)("div", {
                 className: "CondensedSectionsContainer",
-                children: (0, lh.jsxs)("div", {
+                children: (0, qK.jsxs)("div", {
                   className: "CondensedSections",
-                  children: [(0, lh.jsxs)("div", {
+                  children: [(0, qK.jsxs)("div", {
                     className: "CondensedSection CondensedSectionFriendRequests",
-                    children: [(0, lh.jsx)("div", {
+                    children: [(0, qK.jsx)("div", {
                       className: "CondensedSectionValue",
                       children: "0"
-                    }), (0, lh.jsx)("div", {
+                    }), (0, qK.jsx)("div", {
                       className: "CondensedSectionIcon",
-                      children: (0, lh.jsx)(Nh.b, {
+                      children: (0, qK.jsx)(OK.b, {
                         name: "user-clock"
                       })
                     })]
-                  }), (0, lh.jsx)("div", {
+                  }), (0, qK.jsx)("div", {
                     className: "SocialBarDividerContainer",
-                    children: (0, lh.jsx)("div", {
+                    children: (0, qK.jsx)("div", {
                       className: "SocialBarDivider"
                     })
-                  }), (0, lh.jsxs)("div", {
+                  }), (0, qK.jsxs)("div", {
                     className: "CondensedSection CondensedSectionOnlineFriends",
-                    children: [(0, lh.jsx)("div", {
+                    children: [(0, qK.jsx)("div", {
                       className: "CondensedSectionValue",
                       children: "0"
-                    }), (0, lh.jsx)("div", {
+                    }), (0, qK.jsx)("div", {
                       className: "CondensedSectionIcon",
-                      children: (0, lh.jsx)(Nh.b, {
+                      children: (0, qK.jsx)(OK.b, {
                         name: "user"
                       })
                     })]
@@ -581,7 +581,7 @@ export const modules = {
         })
       })
     }
-    const wb = [{
+    const qw = [{
       icon: "person-running",
       labelKey: "hudLayout:previewEffectSpeed",
       level: 2,
@@ -598,61 +598,61 @@ export const modules = {
       leftMs: null
     }];
 
-    function lb(hh) {
+    function gw(KK) {
       let {
-        ghost: bh
-      } = hh;
+        ghost: wK
+      } = KK;
       const {
-        t: Bh
-      } = (0, xh.D)();
-      return (0, lh.jsx)("div", {
-        className: Zh()("EffectInfosWrapper", {
-          HudPreviewGhost: bh
+        t: iK
+      } = (0, pK.C)();
+      return (0, qK.jsx)("div", {
+        className: rK()("EffectInfosWrapper", {
+          HudPreviewGhost: wK
         }),
-        ...Wb("effects"),
-        children: wb.map((hh => {
+        ...vw("effects"),
+        children: qw.map((KK => {
           let {
-            icon: bh,
-            labelKey: xh,
-            level: Vh,
-            leftMs: kh
-          } = hh;
-          return (0, lh.jsxs)("div", {
+            icon: wK,
+            labelKey: pK,
+            level: aK,
+            leftMs: AK
+          } = KK;
+          return (0, qK.jsxs)("div", {
             className: "EffectInfo",
-            children: [(0, lh.jsx)("span", {
+            children: [(0, qK.jsx)("span", {
               className: "EffectInfoIcon HudPreviewEffectIcon",
-              children: (0, lh.jsx)(Nh.b, {
-                name: bh
+              children: (0, qK.jsx)(OK.b, {
+                name: wK
               })
-            }), (0, lh.jsxs)("div", {
-              className: Zh()("EffectInfoRightSide", {
-                Untimed: null === kh
+            }), (0, qK.jsxs)("div", {
+              className: rK()("EffectInfoRightSide", {
+                Untimed: null === AK
               }),
-              children: [(0, lh.jsxs)("div", {
+              children: [(0, qK.jsxs)("div", {
                 className: "EffectInfoNameWrapper",
-                children: [(0, lh.jsx)("div", {
+                children: [(0, qK.jsx)("div", {
                   className: "EffectInfoName SmallTextBold",
-                  children: Bh(xh)
-                }), Vh > 1 && (0, lh.jsx)("div", {
+                  children: iK(pK)
+                }), aK > 1 && (0, qK.jsx)("div", {
                   className: "EffectInfoName SmallTextBold",
-                  children: (0, Zb.A)(Vh)
+                  children: (0, rw.A)(aK)
                 })]
-              }), null !== kh && (0, lh.jsx)("div", {
+              }), null !== AK && (0, qK.jsx)("div", {
                 className: "EffectInfoDuration SmallTextLight",
-                children: (0, Zb.V)(kh)
+                children: (0, rw.V)(AK)
               })]
             })]
-          }, xh)
+          }, pK)
         }))
       })
     }
-    var Cb = Bh(7401),
-      ib = Bh(7145);
-    const Yb = {
+    var Iw = iK(7595),
+      Lw = iK(7335);
+    const Hw = {
         J: "JumpKey",
         C: "CrouchKey"
       },
-      Qb = {
+      hw = {
         P: {
           icon: "crosshairs",
           labelKey: "touchKeys:scope"
@@ -662,8 +662,8 @@ export const modules = {
           labelKey: "touchKeys:fly"
         }
       },
-      Lb = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
-      pb = {
+      Nw = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+      bw = {
         0: "swords",
         1: "hammer",
         2: "cube",
@@ -671,94 +671,94 @@ export const modules = {
         5: "cookie"
       };
 
-    function db(hh) {
+    function Cw(KK) {
       let {
-        presence: bh,
-        portraitPhone: Bh,
-        hidden: Vh,
-        actionButtons: kh,
-        joystickFixed: Oh,
-        keysAbove: vh,
-        auraBar: nh,
-        moved: oh,
-        newHud: Th = !1
-      } = hh;
+        presence: wK,
+        portraitPhone: iK,
+        hidden: aK,
+        actionButtons: AK,
+        joystickFixed: XK,
+        keysAbove: VK,
+        auraBar: WK,
+        moved: UK,
+        newHud: sK = !1
+      } = KK;
       const {
-        t: Hh
-      } = (0, xh.D)(), {
-        faces: th,
-        items: fh
-      } = bh, Xh = hh => ({
-        HudPreviewGhost: (0, sh.I)(hh, Th).some((hh => Vh.has(hh)))
-      }), Kh = (0, lh.jsxs)("div", {
+        t: jK
+      } = (0, pK.C)(), {
+        faces: tK,
+        items: RK
+      } = wK, cK = KK => ({
+        HudPreviewGhost: (0, eK.I)(KK, sK).some((KK => aK.has(KK)))
+      }), PK = (0, qK.jsxs)("div", {
         className: "InGameHeader",
-        children: [(0, lh.jsx)("div", {
+        children: [(0, qK.jsx)("div", {
           className: "InGameHeaderLogo",
           children: "bloxd.io"
-        }), (0, lh.jsx)("div", {
+        }), (0, qK.jsx)("div", {
           className: "InGameHeaderSpacer"
-        }), (0, lh.jsx)("div", {
+        }), (0, qK.jsx)("div", {
           className: "InGameHeaderGameName",
-          children: Hh("hudLayout:previewGameName")
+          children: jK("hudLayout:previewGameName")
         })]
       });
-      return (0, lh.jsxs)("div", {
-        className: Zh()("InGameUi HudPreviewInGameUi", {
-          [Cb.c]: Th
+      return (0, qK.jsxs)("div", {
+        className: rK()("InGameUi HudPreviewInGameUi", {
+          [Iw.b]: sK
         }),
-        children: [Th && (0, lh.jsxs)("div", {
-          className: ib.s,
-          children: [Kh, (0, lh.jsx)(Kb, {
-            social: Wh.featureFlags.useSocialFeatures,
-            hidden: Vh,
-            moved: oh
+        children: [sK && (0, qK.jsxs)("div", {
+          className: Lw.s,
+          children: [PK, (0, qK.jsx)(uw, {
+            social: vK.featureFlags.useSocialFeatures,
+            hidden: aK,
+            moved: UK
           })]
-        }), !Th && (0, lh.jsx)("div", {
+        }), !sK && (0, qK.jsx)("div", {
           className: "InGameHeaderContainer Touchscreen",
-          children: Kh
-        }), (0, lh.jsx)("div", {
+          children: PK
+        }), (0, qK.jsx)("div", {
           className: "TopLeftElements",
-          children: (0, lh.jsx)("div", {
+          children: (0, qK.jsx)("div", {
             className: "InGameHeaderAndChat",
-            children: (0, lh.jsxs)("div", {
-              className: Zh()("Chat", {
-                MinTouchText: Th
+            children: (0, qK.jsxs)("div", {
+              className: rK()("Chat", {
+                MinTouchText: sK
               }),
-              children: [(0, lh.jsx)("div", {
+              children: [(0, qK.jsx)("div", {
                 className: "ChatMessages HideScrollbar",
-                children: [Hh("hudLayout:previewChatLine"), Hh("hudLayout:previewChatJoined", {
+                children: [jK("hudLayout:previewChatLine"), jK("hudLayout:previewChatJoined", {
                   name: "Arthur"
-                }), Hh("hudLayout:previewChatJoined", {
+                }), jK("hudLayout:previewChatJoined", {
                   name: "Alex"
-                })].map((hh => (0, lh.jsx)("div", {
+                })].map((KK => (0, qK.jsx)("div", {
                   className: "MessageWrapper",
-                  children: (0, lh.jsx)("div", {
+                  children: (0, qK.jsx)("div", {
                     className: "TextFromServer",
-                    children: (0, lh.jsx)("div", {
+                    children: (0, qK.jsx)("div", {
                       className: "IndividualText",
-                      children: hh
+                      children: KK
                     })
                   })
-                }, hh)))
-              }), !Th && (0, lh.jsxs)("div", {
+                }, KK)))
+              }), !sK && (0, qK.jsxs)("div", {
                 className: "ChatIcons",
-                children: [(0, lh.jsx)("button", {
+                children: [(0, qK.jsx)("button", {
                   type: "button",
                   tabIndex: -1,
-                  className: Zh()("ChatIconWrapper SmallTextLight", Xh("chat")),
-                  ...Wb("chat"),
-                  children: (0, lh.jsx)(Nh.b, {
+                  className: rK()("ChatIconWrapper SmallTextLight", cK("chat")),
+                  ...vw("chat"),
+                  children: (0, qK.jsx)(OK.b, {
                     name: "comment-dots",
                     className: "ChatIcon"
                   })
-                }), (0, lh.jsx)("div", {
+                }), (0, qK.jsx)("div", {
                   className: "QuickChat",
-                  children: (0, lh.jsx)("button", {
+                  children: (0, qK.jsx)("button", {
                     type: "button",
                     tabIndex: -1,
-                    className: Zh()("QuickChatIconWrapper SmallTextLight", Xh("quickChat")),
-                    ...Wb("quickChat"),
-                    children: (0, lh.jsx)(Nh.b, {
+                    className: rK()("QuickChatIconWrapper SmallTextLight", cK("quickChat")),
+                    ...vw("quickChat"),
+                    children: (0, qK.jsx)(OK.b, {
                       name: "message-lines",
                       className: "QuickChatIcon"
                     })
@@ -767,262 +767,262 @@ export const modules = {
               })]
             })
           })
-        }), !Th && (0, lh.jsx)("div", {
+        }), !sK && (0, qK.jsx)("div", {
           className: "RightElements RightElementsTouchscreen",
-          children: (0, lh.jsxs)("div", {
+          children: (0, qK.jsxs)("div", {
             className: "TopRightElements",
-            children: [(0, lh.jsx)("div", {
+            children: [(0, qK.jsx)("div", {
               className: "TopRightElementsLeft",
-              children: (0, lh.jsx)("div", {
+              children: (0, qK.jsx)("div", {
                 className: "TopRightIconsContainer",
-                ...Wb("menu"),
-                children: (0, lh.jsx)(Xb, {
-                  portraitPhone: Bh,
-                  hidden: Vh,
-                  moved: oh
+                ...vw("menu"),
+                children: (0, qK.jsx)(Pw, {
+                  portraitPhone: iK,
+                  hidden: aK,
+                  moved: UK
                 })
               })
-            }), Wh.featureFlags.useSocialFeatures && (0, lh.jsx)("div", {
+            }), vK.featureFlags.useSocialFeatures && (0, qK.jsx)("div", {
               className: "TopRightElementsRight",
-              children: (0, lh.jsx)(mb, {})
+              children: (0, qK.jsx)(Yw, {})
             })]
           })
-        }), (0, lh.jsx)("div", {
+        }), (0, qK.jsx)("div", {
           className: "HudPreviewCrosshair"
-        }), (0, lh.jsx)("div", {
+        }), (0, qK.jsx)("div", {
           className: "TouchInteractHit HudPreviewInteract",
-          children: (0, lh.jsxs)("div", {
+          children: (0, qK.jsxs)("div", {
             className: "TouchInteractKey",
-            ...Wb("interact"),
-            children: [(0, lh.jsx)("div", {
+            ...vw("interact"),
+            children: [(0, qK.jsx)("div", {
               className: "TouchInteractIcon",
-              children: (0, lh.jsx)(Nh.b, {
+              children: (0, qK.jsx)(OK.b, {
                 name: "hand-back-point-up"
               })
-            }), (0, lh.jsx)("div", {
-              children: Hh("hudLayout:previewInteract")
+            }), (0, qK.jsx)("div", {
+              children: jK("hudLayout:previewInteract")
             })]
           })
-        }), (0, lh.jsx)("div", {
+        }), (0, qK.jsx)("div", {
           className: "BottomCentre",
-          children: (0, lh.jsxs)("div", {
+          children: (0, qK.jsxs)("div", {
             className: "BottomElements",
-            children: [(0, lh.jsx)("div", {
+            children: [(0, qK.jsx)("div", {
               className: "BottomLeftElements Touch",
-              children: (0, lh.jsx)(lb, {
-                ghost: Vh.has("effects")
+              children: (0, qK.jsx)(gw, {
+                ghost: aK.has("effects")
               })
-            }), (0, lh.jsxs)("div", {
+            }), (0, qK.jsxs)("div", {
               className: "BottomMiddleElements",
-              children: [(0, lh.jsx)("div", {
+              children: [(0, qK.jsx)("div", {
                 className: "BottomScreenStatBarList",
-                ...Wb("hotbar"),
-                children: (0, lh.jsx)("div", {
+                ...vw("hotbar"),
+                children: (0, qK.jsx)("div", {
                   className: "BottomScreenStatBarWrapper",
-                  children: (0, lh.jsxs)("div", {
+                  children: (0, qK.jsxs)("div", {
                     className: "BottomScreenStatBarBackground",
-                    children: [(0, lh.jsx)("div", {
+                    children: [(0, qK.jsx)("div", {
                       className: "BottomScreenStatBar HealthBar",
                       style: {
                         transform: "scaleX(0.8)",
                         transformOrigin: "left center"
                       }
-                    }), (0, lh.jsxs)("div", {
+                    }), (0, qK.jsxs)("div", {
                       className: "BottomScreenStatBarText SmallTextBold",
-                      children: [(0, lh.jsx)(Nh.b, {
+                      children: [(0, qK.jsx)(OK.b, {
                         name: "heart"
                       }), " 80/100"]
                     })]
                   })
                 })
-              }), nh && (0, lh.jsxs)("div", {
+              }), WK && (0, qK.jsxs)("div", {
                 className: "AuraBarWrapper",
-                children: [(0, lh.jsxs)("div", {
+                children: [(0, qK.jsxs)("div", {
                   className: "AuraBarLabel SmallTextBold",
-                  children: [(0, lh.jsx)("img", {
+                  children: [(0, qK.jsx)("img", {
                     className: "AuraBarLabelImage",
-                    src: (0, vb.e)("glint"),
+                    src: (0, Vw.f)("glint"),
                     alt: ""
-                  }), (0, lh.jsx)("div", {
+                  }), (0, qK.jsx)("div", {
                     className: "AuraBarLabelText",
                     children: "0"
                   })]
-                }), (0, lh.jsx)(Rh.c, {
+                }), (0, qK.jsx)(QK.d, {
                   level: 2,
                   surface: "page",
                   className: "AuraBar",
-                  children: (0, lh.jsx)("div", {
+                  children: (0, qK.jsx)("div", {
                     className: "AuraBarBackground",
                     style: {
                       width: "40%"
                     }
                   })
                 })]
-              }), (0, lh.jsx)("div", {
+              }), (0, qK.jsx)("div", {
                 className: "HotBarRow",
-                children: (0, lh.jsx)("div", {
-                  className: Zh()("HotBarContainer Touch", {
-                    KeysAbove: vh
+                children: (0, qK.jsx)("div", {
+                  className: rK()("HotBarContainer Touch", {
+                    KeysAbove: VK
                   }),
-                  children: (0, lh.jsxs)("div", {
+                  children: (0, qK.jsxs)("div", {
                     className: "HotBar",
-                    ...Wb("hotbar"),
-                    children: [(0, lh.jsxs)("div", {
-                      className: Zh()("TouchInventoryKeys", {
-                        NoAuraBar: !nh
+                    ...vw("hotbar"),
+                    children: [(0, qK.jsxs)("div", {
+                      className: rK()("TouchInventoryKeys", {
+                        NoAuraBar: !WK
                       }),
-                      children: [(0, lh.jsx)("div", {
-                        className: Zh()("TouchInventoryKey ShopKey", Xh("shop"), {
-                          Hidden: !bh.shop
+                      children: [(0, qK.jsx)("div", {
+                        className: rK()("TouchInventoryKey ShopKey", cK("shop"), {
+                          Hidden: !wK.shop
                         }),
-                        ...Wb("shop"),
-                        children: (0, lh.jsx)("div", {
+                        ...vw("shop"),
+                        children: (0, qK.jsx)("div", {
                           className: "UiItemIcon SmallTextBold",
-                          children: (0, lh.jsx)("div", {
+                          children: (0, qK.jsx)("div", {
                             className: "ScaleOnHover",
-                            children: (0, lh.jsx)(Nh.b, {
+                            children: (0, qK.jsx)(OK.b, {
                               name: "cart-shopping"
                             })
                           })
                         })
-                      }), (0, lh.jsx)("div", {
-                        className: Zh()("TouchInventoryKey BagKey", Xh("bag"), {
-                          Hidden: !bh.bag
+                      }), (0, qK.jsx)("div", {
+                        className: rK()("TouchInventoryKey BagKey", cK("bag"), {
+                          Hidden: !wK.bag
                         }),
-                        ...Wb("bag"),
-                        children: (0, lh.jsx)("div", {
+                        ...vw("bag"),
+                        children: (0, qK.jsx)("div", {
                           className: "UiItemIcon SmallTextBold",
-                          children: (0, lh.jsx)("div", {
+                          children: (0, qK.jsx)("div", {
                             className: "ScaleOnHover",
-                            children: (0, lh.jsx)(Nh.b, {
+                            children: (0, qK.jsx)(OK.b, {
                               name: "backpack"
                             })
                           })
                         })
                       })]
-                    }), (0, lh.jsxs)("div", {
+                    }), (0, qK.jsxs)("div", {
                       className: "HotBarGameItemsContainer",
-                      children: [null !== fh && fh.map(((hh, bh) => (0, lh.jsx)(Hb, {
-                        item: hh,
-                        selected: hh.classList.contains("Selected")
-                      }, bh))), null === fh && Lb.map((hh => {
-                        const bh = pb[hh];
-                        return (0, lh.jsx)("div", {
-                          className: Zh()("InvenItem", {
-                            Selected: 0 === hh
+                      children: [null !== RK && RK.map(((KK, wK) => (0, qK.jsx)(jw, {
+                        item: KK,
+                        selected: KK.classList.contains("Selected")
+                      }, wK))), null === RK && Nw.map((KK => {
+                        const wK = bw[KK];
+                        return (0, qK.jsx)("div", {
+                          className: rK()("InvenItem", {
+                            Selected: 0 === KK
                           }),
-                          children: bh && (0, lh.jsx)("div", {
+                          children: wK && (0, qK.jsx)("div", {
                             className: "HudPreviewItem",
-                            children: (0, lh.jsx)(Nh.b, {
-                              name: bh
+                            children: (0, qK.jsx)(OK.b, {
+                              name: wK
                             })
                           })
-                        }, hh)
+                        }, KK)
                       }))]
                     })]
                   })
                 })
               })]
-            }), (0, lh.jsx)("div", {
+            }), (0, qK.jsx)("div", {
               className: "BottomRightElements",
-              children: (0, lh.jsxs)("div", {
+              children: (0, qK.jsxs)("div", {
                 className: "TouchComponentsButtons",
-                children: [null !== th && nb.i.map((hh => {
-                  const bh = th[hh];
-                  return !bh && "U" === hh && kh && th.A ? (0, lh.jsx)(Tb, {
+                children: [null !== tK && Ww.h.map((KK => {
+                  const wK = tK[KK];
+                  return !wK && "U" === KK && AK && tK.A ? (0, qK.jsx)(sw, {
                     id: "use",
-                    slot: hh,
+                    slot: KK,
                     icon: "hand-back-point-up",
                     className: "HudPreviewContextSlot",
-                    hidden: Vh
-                  }, hh) : bh && (0, lh.jsx)(Tb, {
-                    id: nb.g[hh],
-                    slot: hh,
-                    face: bh,
-                    className: Yb[hh],
-                    hidden: Vh
-                  }, hh)
-                })), (0, nb.t)(bh, kh).map((hh => (0, lh.jsx)(Tb, {
-                  id: nb.g[hh],
-                  slot: hh,
-                  icon: Qb[hh].icon,
-                  label: Hh(Qb[hh].labelKey),
+                    hidden: aK
+                  }, KK) : wK && (0, qK.jsx)(sw, {
+                    id: Ww.g[KK],
+                    slot: KK,
+                    face: wK,
+                    className: Hw[KK],
+                    hidden: aK
+                  }, KK)
+                })), (0, Ww.q)(wK, AK).map((KK => (0, qK.jsx)(sw, {
+                  id: Ww.g[KK],
+                  slot: KK,
+                  icon: hw[KK].icon,
+                  label: jK(hw[KK].labelKey),
                   className: "HudPreviewContextSlot",
-                  hidden: Vh
-                }, hh))), null === th && (0, lh.jsxs)(lh.Fragment, {
-                  children: [(0, lh.jsx)(Tb, {
+                  hidden: aK
+                }, KK))), null === tK && (0, qK.jsxs)(qK.Fragment, {
+                  children: [(0, qK.jsx)(sw, {
                     id: "jump",
                     slot: "J",
                     icon: "arrow-up-from-line",
                     className: "JumpKey",
-                    hidden: Vh
-                  }), (0, lh.jsx)(Tb, {
+                    hidden: aK
+                  }), (0, qK.jsx)(sw, {
                     id: "crouch",
                     slot: "C",
                     icon: "arrow-down-to-line",
                     className: "CrouchKey",
-                    hidden: Vh
-                  }), kh && (0, lh.jsxs)(lh.Fragment, {
-                    children: [(0, lh.jsx)(Tb, {
+                    hidden: aK
+                  }), AK && (0, qK.jsxs)(qK.Fragment, {
+                    children: [(0, qK.jsx)(sw, {
                       id: "attack",
                       slot: "A",
                       icon: "swords",
-                      hidden: Vh
-                    }), (0, lh.jsx)(Tb, {
+                      hidden: aK
+                    }), (0, qK.jsx)(sw, {
                       id: "use",
                       slot: "U",
                       icon: "hand-back-point-up",
-                      hidden: Vh
+                      hidden: aK
                     })]
-                  }), (0, nb.k)(kh).map((hh => (0, lh.jsx)(Tb, {
-                    id: nb.g[hh],
-                    slot: hh,
-                    icon: Qb[hh].icon,
-                    label: Hh(Qb[hh].labelKey),
-                    hidden: Vh
-                  }, hh))), (0, lh.jsx)(Tb, {
+                  }), (0, Ww.j)(AK).map((KK => (0, qK.jsx)(sw, {
+                    id: Ww.g[KK],
+                    slot: KK,
+                    icon: hw[KK].icon,
+                    label: jK(hw[KK].labelKey),
+                    hidden: aK
+                  }, KK))), (0, qK.jsx)(sw, {
                     id: "game",
                     slot: "G",
                     icon: "bolt",
-                    hidden: Vh
-                  }), (0, lh.jsx)(Tb, {
+                    hidden: aK
+                  }), (0, qK.jsx)(sw, {
                     id: "zoom",
                     slot: "Z",
                     icon: "magnifying-glass-plus",
-                    hidden: Vh
-                  }), (0, lh.jsx)(Tb, {
+                    hidden: aK
+                  }), (0, qK.jsx)(sw, {
                     id: "drop",
                     slot: "D",
                     icon: "hand-holding-box",
-                    hidden: Vh
+                    hidden: aK
                   })]
                 })]
               })
             })]
           })
-        }), (0, lh.jsxs)("div", {
+        }), (0, qK.jsxs)("div", {
           className: "TouchMovementWrapper",
-          children: [(0, lh.jsx)("div", {
+          children: [(0, qK.jsx)("div", {
             className: "JoystickZone HudPreviewJoystickZone",
-            children: (0, lh.jsxs)("div", {
-              className: Zh()("Joystick Resting HudPreviewJoystick", {
-                Floating: !Oh
+            children: (0, qK.jsxs)("div", {
+              className: rK()("Joystick Resting HudPreviewJoystick", {
+                Floating: !XK
               }),
-              ...Wb("joystick"),
-              children: [(0, lh.jsx)("div", {
+              ...vw("joystick"),
+              children: [(0, qK.jsx)("div", {
                 className: "JoystickBase"
-              }), (0, lh.jsx)("div", {
+              }), (0, qK.jsx)("div", {
                 className: "JoystickKnob"
               })]
             })
-          }), bh.sprint && (0, lh.jsx)("div", {
-            className: Zh()("TouchSprintHit", Xh("sprint"), {
-              AtHome: !Oh
+          }), wK.sprint && (0, qK.jsx)("div", {
+            className: rK()("TouchSprintHit", cK("sprint"), {
+              AtHome: !XK
             }),
-            ...Wb("sprint"),
-            children: (0, lh.jsx)("div", {
+            ...vw("sprint"),
+            children: (0, qK.jsx)("div", {
               className: "TouchKey TouchSprintKey Lit",
-              children: (0, lh.jsx)(Nh.b, {
+              children: (0, qK.jsx)(OK.b, {
                 name: "person-running"
               })
             })
@@ -1030,1092 +1030,1092 @@ export const modules = {
         })]
       })
     }
-    var Ib = Bh(1384),
-      Jb = Bh(7399),
-      Sb = Bh(7406);
-    const ab = "HudPreviewDoc",
-      Nb = {
+    var Dw = iK(1388),
+      Jw = iK(7589),
+      Mw = iK(7601);
+    const Ow = "HudPreviewDoc",
+      dw = {
         hotbar: "TouchHotbar",
         keysAbove: "TouchHotbarKeysAbove",
         bagOnly: "TouchHotbarBagOnly",
         hasShop: "TouchHotbarHasShop",
         hasBag: "TouchHotbarHasBag"
       },
-      gb = new Set([ab, ...Object.values(Nb), ...Object.values(Sb.d)]),
-      Fb = new Set(Lh.y.map(Ob.H)),
-      sb = new Set(Ob.k),
-      qb = 'style, link[rel="stylesheet"]';
+      fw = new Set([Ow, ...Object.values(dw), ...Object.values(Mw.c)]),
+      ew = new Set(hK.B.map(Xw.H)),
+      ow = new Set(Xw.k),
+      Fw = 'style, link[rel="stylesheet"]';
 
-    function zb(hh, bh, Bh, xh) {
-      const Vh = new Map,
-        kh = new Set,
-        Oh = new URL(hh.baseURI).origin,
-        vh = bh => {
-          var Bh;
-          if ("LINK" !== bh.nodeName) return !0;
-          const xh = null === (Bh = bh.getAttribute("href")) || void 0 === Bh ? void 0 : Bh.trim();
-          if (!xh) return !1;
+    function Zw(KK, wK, iK, pK) {
+      const aK = new Map,
+        AK = new Set,
+        XK = new URL(KK.baseURI).origin,
+        VK = wK => {
+          var iK;
+          if ("LINK" !== wK.nodeName) return !0;
+          const pK = null === (iK = wK.getAttribute("href")) || void 0 === iK ? void 0 : iK.trim();
+          if (!pK) return !1;
           try {
-            return new URL(xh, hh.baseURI).origin === Oh
+            return new URL(pK, KK.baseURI).origin === XK
           } catch {
             return !1
           }
         };
-      let Zh = null;
-      const Rh = () => {
-          Zh !== (0 === kh.size) && (Zh = 0 === kh.size, null === xh || void 0 === xh || xh(Zh))
+      let rK = null;
+      const QK = () => {
+          rK !== (0 === AK.size) && (rK = 0 === AK.size, null === pK || void 0 === pK || pK(rK))
         },
-        nh = hh => {
-          const bh = hh.cloneNode(!0);
-          if ("LINK" === bh.tagName) {
-            kh.add(bh);
-            const hh = () => {
-              kh.delete(bh), Rh()
+        WK = KK => {
+          const wK = KK.cloneNode(!0);
+          if ("LINK" === wK.tagName) {
+            AK.add(wK);
+            const KK = () => {
+              AK.delete(wK), QK()
             };
-            bh.addEventListener("load", hh), bh.addEventListener("error", hh), Bh && bh.addEventListener("load", Bh)
+            wK.addEventListener("load", KK), wK.addEventListener("error", KK), iK && wK.addEventListener("load", iK)
           }
-          return bh
+          return wK
         },
-        oh = () => {
-          const xh = function(hh) {
-              const bh = [...hh.body.children].filter((hh => hh.matches(qb)));
-              return [...hh.head.querySelectorAll(qb), ...bh]
-            }(hh).filter(vh),
-            Oh = new Set(xh);
-          for (const [hh, bh] of Vh) Oh.has(hh) || (bh.remove(), Vh.delete(hh), kh.delete(bh));
-          let Zh = null;
-          for (let hh = xh.length - 1; hh >= 0; hh--) {
-            const kh = xh[hh];
-            let Oh = Vh.get(kh);
-            Oh ? "STYLE" === kh.tagName && Oh.textContent !== kh.textContent && (Oh.textContent = kh.textContent, null === Bh || void 0 === Bh || Bh()) : (Oh = nh(kh), Vh.set(kh, Oh), bh.head.insertBefore(Oh, Zh)), Zh = Oh
+        UK = () => {
+          const pK = function(KK) {
+              const wK = [...KK.body.children].filter((KK => KK.matches(Fw)));
+              return [...KK.head.querySelectorAll(Fw), ...wK]
+            }(KK).filter(VK),
+            XK = new Set(pK);
+          for (const [KK, wK] of aK) XK.has(KK) || (wK.remove(), aK.delete(KK), AK.delete(wK));
+          let rK = null;
+          for (let KK = pK.length - 1; KK >= 0; KK--) {
+            const AK = pK[KK];
+            let XK = aK.get(AK);
+            XK ? "STYLE" === AK.tagName && XK.textContent !== AK.textContent && (XK.textContent = AK.textContent, null === iK || void 0 === iK || iK()) : (XK = WK(AK), aK.set(AK, XK), wK.head.insertBefore(XK, rK)), rK = XK
           }
-          Rh()
+          QK()
         };
-      oh();
-      const Wh = new MutationObserver(oh);
-      return Wh.observe(hh.head, {
+      UK();
+      const vK = new MutationObserver(UK);
+      return vK.observe(KK.head, {
         childList: !0,
         subtree: !0,
         characterData: !0
-      }), Wh.observe(hh.body, {
+      }), vK.observe(KK.body, {
         childList: !0
       }), () => {
-        Wh.disconnect()
+        vK.disconnect()
       }
     }
 
-    function cb(hh, bh, Bh) {
-      const xh = [...hh.documentElement.classList].filter((hh => !gb.has(hh) && !sb.has(hh))),
-        Vh = [...bh.documentElement.classList].filter((hh => sb.has(hh))),
-        kh = [ab, Nb.hotbar, Nb.hasShop, Nb.hasBag, ...Object.values(Sb.d)];
-      "above" === Bh ? kh.push(Nb.keysAbove) : "bagOnly" === Bh && kh.push(Nb.bagOnly), bh.documentElement.className = [...xh, ...kh, ...Vh].join(" ")
+    function xw(KK, wK, iK) {
+      const pK = [...KK.documentElement.classList].filter((KK => !fw.has(KK) && !ow.has(KK))),
+        aK = [...wK.documentElement.classList].filter((KK => ow.has(KK))),
+        AK = [Ow, dw.hotbar, dw.hasShop, dw.hasBag, ...Object.values(Mw.c)];
+      "above" === iK ? AK.push(dw.keysAbove) : "bagOnly" === iK && AK.push(dw.bagOnly), wK.documentElement.className = [...pK, ...AK, ...aK].join(" ")
     }
-    const Db = ["--notchTop", "--notchRight", "--notchBottom", "--notchLeft"],
-      jb = Object.values(Sb.g);
+    const yw = ["--notchTop", "--notchRight", "--notchBottom", "--notchLeft"],
+      zw = Object.values(Mw.e);
 
-    function eb(hh, bh, Bh, xh, Vh) {
-      let kh = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
-      const Oh = (0, Lh.C)(Bh, xh, "joystick"),
-        vh = (0, Ob.L)((0, Ob._)(Bh, xh, Vh), xh),
-        Zh = vh.classes.filter((hh => !Fb.has(hh))),
-        Rh = bh.documentElement,
-        nh = Bh.hudLayouts[xh].hudSafe,
-        oh = (0, Ob.O)(nh, window.innerWidth, window.innerHeight, Gb(), nh ? (0, Ob.$)(bh) : 0);
-      (0, Ob.db)({
-        ...vh,
-        classes: Zh
+    function Sw(KK, wK, iK, pK, aK) {
+      let AK = arguments.length > 5 && void 0 !== arguments[5] && arguments[5];
+      const XK = (0, hK.D)(iK, pK, "joystick"),
+        VK = (0, Xw.I)((0, Xw.W)(iK, pK, aK), pK),
+        rK = VK.classes.filter((KK => !ew.has(KK))),
+        QK = wK.documentElement,
+        WK = iK.hudLayouts[pK].hudSafe,
+        UK = (0, Xw.M)(WK, window.innerWidth, window.innerHeight, mw(), WK ? (0, Xw._)(wK) : 0);
+      (0, Xw.ab)({
+        ...VK,
+        classes: rK
       }, {
-        vars: Rh,
-        safe: Rh,
-        classes: Rh
-      }), Rh.style.setProperty("--preview-joystick-shift-left", `${oh[3]}px`), Rh.style.setProperty("--preview-joystick-shift-bottom", `${oh[2]}px`), Rh.style.setProperty("--preview-joystick-scale", String(Oh[2])), (0, Jb.h)(Rh, bh, Bh, xh, kh);
-      for (const Wh of Db) Rh.style.setProperty(Wh, hh.documentElement.style.getPropertyValue(Wh) || "0px");
-      for (const Wh of jb) Rh.style.setProperty(Wh, hh.documentElement.style.getPropertyValue(Wh))
+        vars: QK,
+        safe: QK,
+        classes: QK
+      }), QK.style.setProperty("--preview-joystick-shift-left", `${UK[3]}px`), QK.style.setProperty("--preview-joystick-shift-bottom", `${UK[2]}px`), QK.style.setProperty("--preview-joystick-scale", String(XK[2])), (0, Jw.f)(QK, wK, iK, pK, AK);
+      for (const vK of yw) QK.style.setProperty(vK, KK.documentElement.style.getPropertyValue(vK) || "0px");
+      for (const vK of zw) QK.style.setProperty(vK, KK.documentElement.style.getPropertyValue(vK))
     }
 
-    function Gb() {
-      return (0, Ob.X)(oh.d.get("notchSize"), window.innerWidth, window.innerHeight)
+    function mw() {
+      return (0, Xw.S)(UK.e.get("notchSize"), window.innerWidth, window.innerHeight)
     }
 
-    function yb(hh) {
-      return (0, Ob.z)(Gb(), (0, Ob.$)(hh))
+    function Tw(KK) {
+      return (0, Xw.A)(mw(), (0, Xw._)(KK))
     }
 
-    function Pb(hh, bh, Bh) {
-      const xh = hh.documentElement.style,
-        Vh = (0, Ob.V)(bh),
-        kh = xh.getPropertyValue(Vh);
+    function Gw(KK, wK, iK) {
+      const pK = KK.documentElement.style,
+        aK = (0, Xw.Q)(wK),
+        AK = pK.getPropertyValue(aK);
       try {
-        return Bh((hh => {
-          xh.setProperty(Vh, String(hh))
+        return iK((KK => {
+          pK.setProperty(aK, String(KK))
         }))
       } finally {
-        "" === kh ? xh.removeProperty(Vh) : xh.setProperty(Vh, kh)
+        "" === AK ? pK.removeProperty(aK) : pK.setProperty(aK, AK)
       }
     }
 
-    function rb(hh, bh) {
-      const [Bh, xh] = Pb(hh, "hotbar", (bh => {
-        const Bh = Bh => {
-          var xh, Vh;
-          return bh(Bh), null !== (xh = null === (Vh = hh.querySelector(".HotBarGameItemsContainer")) || void 0 === Vh ? void 0 : Vh.getBoundingClientRect().width) && void 0 !== xh ? xh : 0
+    function Ew(KK, wK) {
+      const [iK, pK] = Gw(KK, "hotbar", (wK => {
+        const iK = iK => {
+          var pK, aK;
+          return wK(iK), null !== (pK = null === (aK = KK.querySelector(".HotBarGameItemsContainer")) || void 0 === aK ? void 0 : aK.getBoundingClientRect().width) && void 0 !== pK ? pK : 0
         };
-        return [Bh(1), Bh(Lh.h)]
+        return [iK(1), iK(hK.j)]
       }));
-      return Bh <= 0 ? Lh.h : Math.min(Lh.h, Math.max(1, Math.floor(xh / Bh / bh + 1e-6) * bh))
+      return iK <= 0 ? hK.j : Math.min(hK.j, Math.max(1, Math.floor(pK / iK / wK + 1e-6) * wK))
     }
-    const Ub = 3,
-      Ab = .5,
-      Mb = hh => hh.right - hh.left;
-    const Eb = (hh, bh) => Math.abs((0, Uh.b)(hh).x - (0, Uh.b)(bh).x) + Math.abs((0, Uh.b)(hh).y - (0, Uh.b)(bh).y) + Math.abs(Mb(hh) - Mb(bh));
+    const kw = 3,
+      lw = .5,
+      nw = KK => KK.right - KK.left;
+    const Bw = (KK, wK) => Math.abs((0, EK.b)(KK).x - (0, EK.b)(wK).x) + Math.abs((0, EK.b)(KK).y - (0, EK.b)(wK).y) + Math.abs(nw(KK) - nw(wK));
 
-    function ub(hh, bh, Bh, xh, Vh) {
+    function Ki(KK, wK, iK, pK, aK) {
       let {
-        canKeep: kh = () => !0,
-        passes: Oh = Ub,
-        before: vh
+        canKeep: AK = () => !0,
+        passes: XK = kw,
+        before: VK
       } = arguments.length > 5 && void 0 !== arguments[5] ? arguments[5] : {};
-      const Zh = bh.hudLayouts[Bh].hudLocked.filter(kh);
-      if (0 === Zh.length) return bh;
-      const Rh = [...sh.e].filter((xh => !Zh.includes(xh) && (0, Lh.C)(hh, Bh, xh).join() === (0, Lh.C)(bh, Bh, xh).join())),
-        nh = hh => {
-          const bh = (0, Uh.I)(Rh.flatMap((bh => hh[bh] ? [hh[bh]] : [])));
+      const rK = wK.hudLayouts[iK].hudLocked.filter(AK);
+      if (0 === rK.length) return wK;
+      const QK = [...eK.c].filter((pK => !rK.includes(pK) && (0, hK.D)(KK, iK, pK).join() === (0, hK.D)(wK, iK, pK).join())),
+        WK = KK => {
+          const wK = (0, EK.I)(QK.flatMap((wK => KK[wK] ? [KK[wK]] : [])));
           return {
-            ...hh,
-            cluster: null !== bh && void 0 !== bh ? bh : void 0
+            ...KK,
+            cluster: null !== wK && void 0 !== wK ? wK : void 0
           }
         };
-      let oh = null;
-      const Wh = hh => {
-          oh = hh;
-          const bh = Vh(hh);
-          return bh && {
-            ...bh,
-            boxes: nh(bh.boxes)
+      let UK = null;
+      const vK = KK => {
+          UK = KK;
+          const wK = aK(KK);
+          return wK && {
+            ...wK,
+            boxes: WK(wK.boxes)
           }
         },
-        Th = vh ? {
-          ...vh,
-          boxes: nh(vh.boxes)
-        } : Wh(hh),
-        Hh = Th && Wh(bh);
-      if (!Th || !Hh) return bh;
-      const th = Th.boxes;
-      let fh = Hh.boxes;
-      const Xh = Th.keysAbove !== Hh.keysAbove,
-        Kh = Xh || Boolean(Th.shopAlone) !== Boolean(Hh.shopAlone),
-        mh = new Set(Zh.filter((hh => !(0, sh.y)(hh) || !("bag" === hh ? Xh : Kh))));
-      let wh = bh;
-      for (let ih = 0; ih < Oh && mh.size > 0; ih++) {
-        var lh, Ch;
-        const hh = new Map;
-        for (const bh of mh) {
-          const Vh = th[bh],
-            kh = fh[bh],
-            Oh = Vh && kh ? hB((0, Lh.C)(wh, Bh, bh), Vh, kh, xh) : null;
-          Oh ? hh.set(bh, Oh) : mh.delete(bh)
+        sK = VK ? {
+          ...VK,
+          boxes: WK(VK.boxes)
+        } : vK(KK),
+        jK = sK && vK(wK);
+      if (!sK || !jK) return wK;
+      const tK = sK.boxes;
+      let RK = jK.boxes;
+      const cK = sK.keysAbove !== jK.keysAbove,
+        PK = cK || Boolean(sK.shopAlone) !== Boolean(jK.shopAlone),
+        uK = new Set(rK.filter((KK => !(0, eK.z)(KK) || !("bag" === KK ? cK : PK))));
+      let YK = wK;
+      for (let IK = 0; IK < XK && uK.size > 0; IK++) {
+        var qK, gK;
+        const KK = new Map;
+        for (const wK of uK) {
+          const aK = tK[wK],
+            AK = RK[wK],
+            XK = aK && AK ? wi((0, hK.D)(YK, iK, wK), aK, AK, pK) : null;
+          XK ? KK.set(wK, XK) : uK.delete(wK)
         }
-        if (0 === hh.size) break;
-        let Vh = wh;
-        for (const [bh, xh] of hh) Vh = (0, Lh.hb)(Vh, Bh, bh, xh);
-        const kh = null === (lh = Wh(Vh)) || void 0 === lh ? void 0 : lh.boxes;
-        if (!kh) return bh;
-        let Oh = wh;
-        for (const [bh, xh] of hh) {
-          const hh = kh[bh];
-          hh && Eb(th[bh], hh) < Eb(th[bh], fh[bh]) - Ab ? Oh = (0, Lh.hb)(Oh, Bh, bh, xh) : mh.delete(bh)
+        if (0 === KK.size) break;
+        let aK = YK;
+        for (const [wK, pK] of KK) aK = (0, hK.sb)(aK, iK, wK, pK);
+        const AK = null === (qK = vK(aK)) || void 0 === qK ? void 0 : qK.boxes;
+        if (!AK) return wK;
+        let XK = YK;
+        for (const [wK, pK] of KK) {
+          const KK = AK[wK];
+          KK && Bw(tK[wK], KK) < Bw(tK[wK], RK[wK]) - lw ? XK = (0, hK.sb)(XK, iK, wK, pK) : uK.delete(wK)
         }
-        if (Oh === wh) break;
-        const vh = [...hh.keys()].every((hh => mh.has(hh)));
-        wh = vh ? Vh : Oh;
-        const Zh = vh ? kh : null === (Ch = Wh(wh)) || void 0 === Ch ? void 0 : Ch.boxes;
-        if (!Zh) return bh;
-        fh = Zh
+        if (XK === YK) break;
+        const VK = [...KK.keys()].every((KK => uK.has(KK)));
+        YK = VK ? aK : XK;
+        const rK = VK ? AK : null === (gK = vK(YK)) || void 0 === gK ? void 0 : gK.boxes;
+        if (!rK) return wK;
+        RK = rK
       }
-      return oh !== wh && Vh(wh), wh
+      return UK !== YK && aK(YK), YK
     }
 
-    function hB(hh, bh, Bh, xh) {
-      let [Vh, kh, Oh] = hh;
-      const vh = {};
-      Mb(Bh) > 0 && Math.abs(Mb(bh) - Mb(Bh)) > Ab && (vh.scale = Math.max(Lh.j, Math.min(Lh.h, Oh * Mb(bh) / Mb(Bh))));
-      const Zh = (0, Uh.b)(bh).x - (0, Uh.b)(Bh).x,
-        Rh = (0, Uh.b)(bh).y - (0, Uh.b)(Bh).y;
-      return (Math.abs(Zh) > Ab || Math.abs(Rh) > Ab) && (vh.dx = Vh + Zh / xh.width, vh.dy = kh + Rh / xh.height), void 0 === vh.scale && void 0 === vh.dx ? null : vh
+    function wi(KK, wK, iK, pK) {
+      let [aK, AK, XK] = KK;
+      const VK = {};
+      nw(iK) > 0 && Math.abs(nw(wK) - nw(iK)) > lw && (VK.scale = Math.max(hK.k, Math.min(hK.j, XK * nw(wK) / nw(iK))));
+      const rK = (0, EK.b)(wK).x - (0, EK.b)(iK).x,
+        QK = (0, EK.b)(wK).y - (0, EK.b)(iK).y;
+      return (Math.abs(rK) > lw || Math.abs(QK) > lw) && (VK.dx = aK + rK / pK.width, VK.dy = AK + QK / pK.height), void 0 === VK.scale && void 0 === VK.dx ? null : VK
     }
-    const bB = 40,
-      BB = 5,
-      xB = 6,
-      VB = bB / 2,
-      kB = 8;
-    let OB = 0;
+    const ii = 40,
+      ai = 5,
+      Ai = 6,
+      Xi = ii / 2,
+      Vi = 8;
+    let ri = 0;
 
-    function vB() {
-      return OB > 0
+    function Qi() {
+      return ri > 0
     }
-    const ZB = hh => 0 === hh.dx && 0 === hh.dy,
-      RB = .001,
-      nB = hh => Math.abs(hh.dx) >= 5e-4 || Math.abs(hh.dy) >= 5e-4 ? hh : {
-        dx: hh.dx,
-        dy: hh.dy < 0 ? -.001 : RB
+    const Wi = KK => 0 === KK.dx && 0 === KK.dy,
+      Ui = .001,
+      vi = KK => Math.abs(KK.dx) >= 5e-4 || Math.abs(KK.dy) >= 5e-4 ? KK : {
+        dx: KK.dx,
+        dy: KK.dy < 0 ? -.001 : Ui
       };
 
-    function oB(hh) {
+    function si(KK) {
       let {
-        preview: bh,
-        stageRef: Bh,
-        ringRef: xh,
-        centreLineRef: kh,
-        snapCentre: Oh,
-        ready: vh,
-        measure: Zh,
-        k: Rh,
-        viewport: nh,
-        boxes: oh,
-        pieces: Wh,
-        selected: Th,
-        insets: Hh,
-        layout: th,
-        canMove: fh,
-        onSelect: Xh,
-        onMove: Kh,
-        newHud: mh = !1
-      } = hh;
-      const wh = (0, Vh.useRef)(null),
-        lh = (0, Vh.useCallback)((() => null !== wh.current), []),
-        Ch = (hh, bh) => {
-          if (!bh) return null;
-          const Bh = (0, Uh.b)(hh.origin),
-            xh = (0, Uh.b)(bh),
-            Vh = (hh.to.dx - hh.from.dx) * nh.width,
-            kh = (hh.to.dy - hh.from.dy) * nh.height,
-            Oh = bh.right - bh.left,
-            vh = bh.bottom - bh.top;
+        preview: wK,
+        stageRef: iK,
+        ringRef: pK,
+        centreLineRef: AK,
+        snapCentre: XK,
+        ready: VK,
+        measure: rK,
+        k: QK,
+        viewport: WK,
+        boxes: UK,
+        pieces: vK,
+        selected: sK,
+        insets: jK,
+        layout: tK,
+        canMove: RK,
+        onSelect: cK,
+        onMove: PK,
+        newHud: uK = !1
+      } = KK;
+      const YK = (0, aK.useRef)(null),
+        qK = (0, aK.useCallback)((() => null !== YK.current), []),
+        gK = (KK, wK) => {
+          if (!wK) return null;
+          const iK = (0, EK.b)(KK.origin),
+            pK = (0, EK.b)(wK),
+            aK = (KK.to.dx - KK.from.dx) * WK.width,
+            AK = (KK.to.dy - KK.from.dy) * WK.height,
+            XK = wK.right - wK.left,
+            VK = wK.bottom - wK.top;
           return {
             skew: {
-              x: xh.x - Bh.x - Vh,
-              y: xh.y - Bh.y - kh
+              x: pK.x - iK.x - aK,
+              y: pK.y - iK.y - AK
             },
             box: {
-              left: Bh.x - Oh / 2,
-              top: Bh.y - vh / 2,
-              right: Bh.x + Oh / 2,
-              bottom: Bh.y + vh / 2
+              left: iK.x - XK / 2,
+              top: iK.y - VK / 2,
+              right: iK.x + XK / 2,
+              bottom: iK.y + VK / 2
             }
           }
         },
-        ih = (hh, Bh) => {
-          var Vh;
-          const Oh = wh.current;
-          if (!Oh || Oh.pointerId !== hh.pointerId) return;
-          wh.current = null, null === (Vh = kh.current) || void 0 === Vh || Vh.classList.remove("Shown", "Snapped");
-          const vh = xh.current;
-          if (vh && null !== Oh.ringStyle && vh.setAttribute("style", Oh.ringStyle), Bh && Oh.moved) {
-            const hh = ZB(Oh.to) ? null : Zh(Oh.id),
-              bh = hh ? (0, Uh.G)(hh, (0, Uh.D)(nh.width, nh.height, Hh)) : {
+        IK = (KK, iK) => {
+          var aK;
+          const XK = YK.current;
+          if (!XK || XK.pointerId !== KK.pointerId) return;
+          YK.current = null, null === (aK = AK.current) || void 0 === aK || aK.classList.remove("Shown", "Snapped");
+          const VK = pK.current;
+          if (VK && null !== XK.ringStyle && VK.setAttribute("style", XK.ringStyle), iK && XK.moved) {
+            const KK = Wi(XK.to) ? null : rK(XK.id),
+              wK = KK ? (0, EK.H)(KK, (0, EK.E)(WK.width, WK.height, jK)) : {
                 x: 0,
                 y: 0
               },
-              Bh = {
-                dx: Oh.to.dx + bh.x / nh.width,
-                dy: Oh.to.dy + bh.y / nh.height
+              iK = {
+                dx: XK.to.dx + wK.x / WK.width,
+                dy: XK.to.dy + wK.y / WK.height
               },
-              xh = ZB(Oh.to) ? Bh : nB(Bh);
-            Kh(Oh.id, xh.dx, xh.dy)
-          } else bh(Oh.id, null), Bh && Oh.tapPick && Xh(Oh.tapPick)
+              pK = Wi(XK.to) ? iK : vi(iK);
+            PK(XK.id, pK.dx, pK.dy)
+          } else wK(XK.id, null), iK && XK.tapPick && cK(XK.tapPick)
         };
       return {
-        busy: lh,
+        busy: qK,
         handlers: {
-          onPointerDown: hh => {
-            var bh;
-            if (!vh || wh.current || !hh.target.closest(".HudPreviewHandle")) return;
-            const xh = Bh.current.getBoundingClientRect(),
-              Vh = {
-                x: (hh.clientX - xh.left) / Rh,
-                y: (hh.clientY - xh.top) / Rh
+          onPointerDown: KK => {
+            var wK;
+            if (!VK || YK.current || !KK.target.closest(".HudPreviewHandle")) return;
+            const pK = iK.current.getBoundingClientRect(),
+              aK = {
+                x: (KK.clientX - pK.left) / QK,
+                y: (KK.clientY - pK.top) / QK
               },
-              kh = (0, Uh.x)(Vh, Wh, bB / Rh),
-              Oh = null !== Th ? sh.m.get(Th) : void 0,
-              Zh = void 0 !== Oh && null !== (0, Uh.x)(Vh, Wh.filter((hh => {
+              AK = (0, EK.B)(aK, vK, ii / QK),
+              XK = null !== sK ? eK.n.get(sK) : void 0,
+              rK = void 0 !== XK && null !== (0, EK.B)(aK, vK.filter((KK => {
                 let {
-                  id: bh
-                } = hh;
-                return Oh.has(bh)
-              })), bB / Rh),
-              nh = null !== Th && (0, Lh.O)(Th) ? oh[Th] : void 0,
-              Hh = void 0 !== nh && (0, Uh.e)(nh, Vh) && (kh === Th || null !== kh && (0, kb.z)(kh, th.hudElements[kh], mh)),
-              Kh = Zh || Hh ? Th : null,
-              lh = null !== Kh,
-              Ch = null !== Kh && void 0 !== Kh ? Kh : kh;
-            if (!Ch) return;
-            if (function(hh) {
-                OB++;
-                const bh = Bh => {
-                  Bh.pointerId === hh && (OB = Math.max(0, OB - 1), window.removeEventListener("pointerup", bh, !0), window.removeEventListener("pointercancel", bh, !0))
+                  id: wK
+                } = KK;
+                return XK.has(wK)
+              })), ii / QK),
+              WK = null !== sK && (0, hK.S)(sK) ? UK[sK] : void 0,
+              jK = void 0 !== WK && (0, EK.f)(WK, aK) && (AK === sK || null !== AK && (0, Aw.q)(AK, tK.hudElements[AK], uK)),
+              PK = rK || jK ? sK : null,
+              qK = null !== PK,
+              gK = null !== PK && void 0 !== PK ? PK : AK;
+            if (!gK) return;
+            if (function(KK) {
+                ri++;
+                const wK = iK => {
+                  iK.pointerId === KK && (ri = Math.max(0, ri - 1), window.removeEventListener("pointerup", wK, !0), window.removeEventListener("pointercancel", wK, !0))
                 };
-                window.addEventListener("pointerup", bh, !0), window.addEventListener("pointercancel", bh, !0)
-              }(hh.pointerId), !fh(Ch)) return void Xh(lh && kh ? kh : Ch);
-            Xh(Ch);
-            const [ih, Yh] = null !== (bh = th.hudElements[Ch]) && void 0 !== bh ? bh : [0, 0], Qh = {
-              dx: ih,
-              dy: Yh
-            }, ph = {
+                window.addEventListener("pointerup", wK, !0), window.addEventListener("pointercancel", wK, !0)
+              }(KK.pointerId), !RK(gK)) return void cK(qK && AK ? AK : gK);
+            cK(gK);
+            const [IK, LK] = null !== (wK = tK.hudElements[gK]) && void 0 !== wK ? wK : [0, 0], HK = {
+              dx: IK,
+              dy: LK
+            }, NK = {
               skew: {
                 x: 0,
                 y: 0
               },
-              box: oh[Ch]
+              box: UK[gK]
             };
-            wh.current = {
-              id: Ch,
-              pointerId: hh.pointerId,
-              startX: hh.clientX,
-              startY: hh.clientY,
-              origin: oh[Ch],
-              from: Qh,
-              to: Qh,
+            YK.current = {
+              id: gK,
+              pointerId: KK.pointerId,
+              startX: KK.clientX,
+              startY: KK.clientY,
+              origin: UK[gK],
+              from: HK,
+              to: HK,
               moved: !1,
-              home: ZB(Qh) ? {
-                centre: (0, Uh.b)(oh[Ch]),
-                anchor: ph
+              home: Wi(HK) ? {
+                centre: (0, EK.b)(UK[gK]),
+                anchor: NK
               } : null,
-              away: ZB(Qh) ? null : ph,
-              anchor: ph,
+              away: Wi(HK) ? null : NK,
+              anchor: NK,
               ringStyle: null,
-              tapPick: lh ? kh : null
-            }, hh.currentTarget.setPointerCapture(hh.pointerId)
+              tapPick: qK ? AK : null
+            }, KK.currentTarget.setPointerCapture(KK.pointerId)
           },
-          onPointerMove: hh => {
-            const Bh = wh.current;
-            if (!Bh || Bh.pointerId !== hh.pointerId) return;
-            const Vh = hh.clientX - Bh.startX,
-              vh = hh.clientY - Bh.startY;
-            if (!Bh.moved && Math.hypot(Vh, vh) < BB) return;
-            const oh = !Bh.moved;
-            var Wh, Th;
-            (Bh.moved = !0, oh) && (Bh.ringStyle = null !== (Wh = null === (Th = xh.current) || void 0 === Th ? void 0 : Th.getAttribute("style")) && void 0 !== Wh ? Wh : null);
-            const th = (0, Uh.D)(nh.width, nh.height, Hh);
-            if (!Bh.home) {
-              var fh;
-              Bh.to = {
+          onPointerMove: KK => {
+            const iK = YK.current;
+            if (!iK || iK.pointerId !== KK.pointerId) return;
+            const aK = KK.clientX - iK.startX,
+              VK = KK.clientY - iK.startY;
+            if (!iK.moved && Math.hypot(aK, VK) < ai) return;
+            const UK = !iK.moved;
+            var vK, sK;
+            (iK.moved = !0, UK) && (iK.ringStyle = null !== (vK = null === (sK = pK.current) || void 0 === sK ? void 0 : sK.getAttribute("style")) && void 0 !== vK ? vK : null);
+            const tK = (0, EK.E)(WK.width, WK.height, jK);
+            if (!iK.home) {
+              var RK;
+              iK.to = {
                 dx: 0,
                 dy: 0
-              }, bh(Bh.id, Bh.to);
-              const hh = Zh(Bh.id),
-                xh = null !== (fh = Ch(Bh, hh)) && void 0 !== fh ? fh : {
+              }, wK(iK.id, iK.to);
+              const KK = rK(iK.id),
+                pK = null !== (RK = gK(iK, KK)) && void 0 !== RK ? RK : {
                   skew: {
                     x: 0,
                     y: 0
                   },
-                  box: Bh.origin
+                  box: iK.origin
                 },
-                Vh = (0, Uh.b)(Bh.origin);
-              Bh.home = {
-                centre: hh ? (0, Uh.b)(hh) : {
-                  x: Vh.x - Bh.from.dx * nh.width,
-                  y: Vh.y - Bh.from.dy * nh.height
+                aK = (0, EK.b)(iK.origin);
+              iK.home = {
+                centre: KK ? (0, EK.b)(KK) : {
+                  x: aK.x - iK.from.dx * WK.width,
+                  y: aK.y - iK.from.dy * WK.height
                 },
-                anchor: xh
+                anchor: pK
               }
             }
-            const Xh = Bh.home;
-            let Kh = !1;
-            const lh = hh => {
-                Kh = !1;
-                let xh = (0, Uh.j)(hh.box, Vh / Rh, vh / Rh, th);
-                const kh = nh.width / 2;
-                if (Oh && Math.abs((0, Uh.b)(Bh.origin).x + xh.x - kh) <= kB / Rh) {
-                  const bh = kh - (0, Uh.b)(Bh.origin).x,
-                    Vh = (0, Uh.j)(hh.box, bh, xh.y, th);
-                  Kh = Math.abs(Vh.x - bh) < .01, Kh && (xh = Vh)
+            const cK = iK.home;
+            let PK = !1;
+            const qK = KK => {
+                PK = !1;
+                let pK = (0, EK.p)(KK.box, aK / QK, VK / QK, tK);
+                const AK = WK.width / 2;
+                if (XK && Math.abs((0, EK.b)(iK.origin).x + pK.x - AK) <= Vi / QK) {
+                  const wK = AK - (0, EK.b)(iK.origin).x,
+                    aK = (0, EK.p)(KK.box, wK, pK.y, tK);
+                  PK = Math.abs(aK.x - wK) < .01, PK && (pK = aK)
                 }
-                const Zh = (0, Uh.r)(Bh.from, xh.x - hh.skew.x, xh.y - hh.skew.y, nh.width, nh.height);
-                Bh.to = nB(Zh), Bh.anchor = hh, bh(Bh.id, Bh.to)
+                const rK = (0, EK.w)(iK.from, pK.x - KK.skew.x, pK.y - KK.skew.y, WK.width, WK.height);
+                iK.to = vi(rK), iK.anchor = KK, wK(iK.id, iK.to)
               },
-              ih = (0, Uh.j)(Xh.anchor.box, Vh / Rh, vh / Rh, th),
-              Yh = kh.current,
-              Qh = (0, Uh.b)(Bh.origin),
-              ph = ((0, Lh.N)(Bh.id, mh) ? VB : xB) / Rh;
-            if (Math.abs(Qh.x + ih.x - Xh.centre.x) <= ph && Math.abs(Qh.y + ih.y - Xh.centre.y) <= ph) Bh.to = {
+              IK = (0, EK.p)(cK.anchor.box, aK / QK, VK / QK, tK),
+              LK = AK.current,
+              HK = (0, EK.b)(iK.origin),
+              NK = ((0, hK.P)(iK.id, uK) ? Xi : Ai) / QK;
+            if (Math.abs(HK.x + IK.x - cK.centre.x) <= NK && Math.abs(HK.y + IK.y - cK.centre.y) <= NK) iK.to = {
               dx: 0,
               dy: 0
-            }, Bh.anchor = Xh.anchor, Kh = Oh && Math.abs(Xh.centre.x - nh.width / 2) < 1, bh(Bh.id, Bh.to);
-            else if (Bh.away) lh(Bh.away);
+            }, iK.anchor = cK.anchor, PK = XK && Math.abs(cK.centre.x - WK.width / 2) < 1, wK(iK.id, iK.to);
+            else if (iK.away) qK(iK.away);
             else {
-              var dh;
-              lh(Xh.anchor), Bh.away = null !== (dh = Ch(Bh, Zh(Bh.id))) && void 0 !== dh ? dh : Xh.anchor, lh(Bh.away)
+              var bK;
+              qK(cK.anchor), iK.away = null !== (bK = gK(iK, rK(iK.id))) && void 0 !== bK ? bK : cK.anchor, qK(iK.away)
             }
-            null === Yh || void 0 === Yh || Yh.classList.add("Shown"), null === Yh || void 0 === Yh || Yh.classList.toggle("Snapped", Kh), (hh => {
-              const bh = xh.current;
-              if (bh) {
+            null === LK || void 0 === LK || LK.classList.add("Shown"), null === LK || void 0 === LK || LK.classList.toggle("Snapped", PK), (KK => {
+              const wK = pK.current;
+              if (wK) {
                 const {
-                  skew: Bh,
-                  box: xh
-                } = hh.anchor;
-                bh.style.left = xh.left * Rh + "px", bh.style.top = xh.top * Rh + "px", bh.style.width = (xh.right - xh.left) * Rh + "px", bh.style.height = (xh.bottom - xh.top) * Rh + "px", bh.style.translate = `${((hh.to.dx-hh.from.dx)*nh.width+Bh.x)*Rh}px ${((hh.to.dy-hh.from.dy)*nh.height+Bh.y)*Rh}px`
+                  skew: iK,
+                  box: pK
+                } = KK.anchor;
+                wK.style.left = pK.left * QK + "px", wK.style.top = pK.top * QK + "px", wK.style.width = (pK.right - pK.left) * QK + "px", wK.style.height = (pK.bottom - pK.top) * QK + "px", wK.style.translate = `${((KK.to.dx-KK.from.dx)*WK.width+iK.x)*QK}px ${((KK.to.dy-KK.from.dy)*WK.height+iK.y)*QK}px`
               }
-            })(Bh)
+            })(iK)
           },
-          onPointerUp: hh => {
-            ih(hh, !0)
+          onPointerUp: KK => {
+            IK(KK, !0)
           },
-          onPointerCancel: hh => {
-            ih(hh, !1)
+          onPointerCancel: KK => {
+            IK(KK, !1)
           }
         }
       }
     }
-    var WB = Bh(10981),
-      TB = Bh(8244),
-      HB = Bh(8199),
-      tB = Bh(8246),
-      fB = Bh(8254);
-    const XB = "<!DOCTYPE html><html><head></head><body></body></html>";
+    var ji = iK(11284),
+      ti = iK(8474),
+      Ri = iK(8427),
+      ci = iK(8476),
+      Pi = iK(8478);
+    const ui = "<!DOCTYPE html><html><head></head><body></body></html>";
 
-    function KB(hh) {
-      return hh.map((hh => {
+    function Yi(KK) {
+      return KK.map((KK => {
         let {
-          id: bh,
-          box: Bh
-        } = hh;
-        return `${bh}:${Bh.left},${Bh.top},${Bh.right},${Bh.bottom}`
+          id: wK,
+          box: iK
+        } = KK;
+        return `${wK}:${iK.left},${iK.top},${iK.right},${iK.bottom}`
       })).join(";")
     }
 
-    function mB(hh) {
-      const bh = [],
-        Bh = bh => (0, Lh.N)(bh) && !hh.documentElement.classList.contains((0, Ob.N)(bh));
-      for (const vh of hh.querySelectorAll(`[${sh.g}]`)) {
-        if (vh.matches(".TouchInventoryKey.Hidden")) continue;
-        const hh = Bh(vh.getAttribute(sh.g)) ? vh.querySelector(".ScaleOnHover") : null,
-          xh = (null !== hh && void 0 !== hh ? hh : vh).getBoundingClientRect();
-        (xh.width > 0 || xh.height > 0) && bh.push({
-          id: vh.getAttribute(sh.g),
-          box: (0, Uh.f)(xh)
+    function qi(KK) {
+      const wK = [],
+        iK = wK => (0, hK.P)(wK) && !KK.documentElement.classList.contains((0, Xw.K)(wK));
+      for (const VK of KK.querySelectorAll(`[${eK.g}]`)) {
+        if (VK.matches(".TouchInventoryKey.Hidden")) continue;
+        const KK = iK(VK.getAttribute(eK.g)) ? VK.querySelector(".ScaleOnHover") : null,
+          pK = (null !== KK && void 0 !== KK ? KK : VK).getBoundingClientRect();
+        (pK.width > 0 || pK.height > 0) && wK.push({
+          id: VK.getAttribute(eK.g),
+          box: (0, EK.i)(pK)
         })
       }
-      const xh = hh => (0, Uh.I)(bh.filter((bh => {
+      const pK = KK => (0, EK.I)(wK.filter((wK => {
           let {
-            id: Bh
-          } = bh;
-          return hh(Bh)
-        })).map((hh => {
+            id: iK
+          } = wK;
+          return KK(iK)
+        })).map((KK => {
           let {
-            box: bh
-          } = hh;
-          return bh
+            box: wK
+          } = KK;
+          return wK
         }))),
-        Vh = {};
-      for (const vh of new Set(bh.map((hh => hh.id)))) Vh[vh] = xh((hh => hh === vh));
-      for (const [vh, Zh] of sh.m) {
-        const hh = xh((hh => Zh.has(hh)));
-        hh && (Vh[vh] = hh)
+        aK = {};
+      for (const VK of new Set(wK.map((KK => KK.id)))) aK[VK] = pK((KK => KK === VK));
+      for (const [VK, rK] of eK.n) {
+        const KK = pK((KK => rK.has(KK)));
+        KK && (aK[VK] = KK)
       }
-      const kh = hh.querySelector(".TouchInventoryKeys"),
-        Oh = kh ? (0, Uh.f)(kh.getBoundingClientRect()) : null;
+      const AK = KK.querySelector(".TouchInventoryKeys"),
+        XK = AK ? (0, EK.i)(AK.getBoundingClientRect()) : null;
       return {
-        boxes: Vh,
-        pieces: bh,
-        pairHome: Oh
+        boxes: aK,
+        pieces: wK,
+        pairHome: XK
       }
     }
 
-    function wB(hh, bh, Bh) {
-      const xh = bh.right - bh.left,
-        Vh = bh.bottom - bh.top;
-      return Pb(hh, "cluster", (bh => {
-        const kh = Bh => {
-            bh(Bh);
-            const xh = [...hh.querySelectorAll(`[${sh.g}]:not(.HudPreviewGhost)`)].filter((hh => sh.e.has(hh.getAttribute(sh.g)))).map((hh => (0, Uh.f)(hh.getBoundingClientRect()))),
-              Vh = (0, Uh.I)(xh);
-            return Vh ? {
-              w: Vh.right - Vh.left,
-              h: Vh.bottom - Vh.top
+    function gi(KK, wK, iK) {
+      const pK = wK.right - wK.left,
+        aK = wK.bottom - wK.top;
+      return Gw(KK, "cluster", (wK => {
+        const AK = iK => {
+            wK(iK);
+            const pK = [...KK.querySelectorAll(`[${eK.g}]:not(.HudPreviewGhost)`)].filter((KK => eK.c.has(KK.getAttribute(eK.g)))).map((KK => (0, EK.i)(KK.getBoundingClientRect()))),
+              aK = (0, EK.I)(pK);
+            return aK ? {
+              w: aK.right - aK.left,
+              h: aK.bottom - aK.top
             } : null
           },
-          Oh = hh => !hh || hh.w <= xh && hh.h <= Vh,
-          vh = kh(1),
-          Zh = kh(Lh.h);
-        if (!vh || Oh(Zh)) return Lh.h;
-        const Rh = (hh, bh, Bh) => bh > hh ? 1 + (Bh - hh) * (Lh.h - 1) / (bh - hh) : Lh.h;
-        let nh = Math.floor(Math.min(Lh.h, Rh(vh.w, Zh.w, xh), Rh(vh.h, Zh.h, Vh)) / Bh + 1e-6) * Bh;
-        for (; nh > 1 && !Oh(kh(nh));) nh = Math.round(100 * (nh - Bh)) / 100;
-        return Math.max(1, nh)
+          XK = KK => !KK || KK.w <= pK && KK.h <= aK,
+          VK = AK(1),
+          rK = AK(hK.j);
+        if (!VK || XK(rK)) return hK.j;
+        const QK = (KK, wK, iK) => wK > KK ? 1 + (iK - KK) * (hK.j - 1) / (wK - KK) : hK.j;
+        let WK = Math.floor(Math.min(hK.j, QK(VK.w, rK.w, pK), QK(VK.h, rK.h, aK)) / iK + 1e-6) * iK;
+        for (; WK > 1 && !XK(AK(WK));) WK = Math.round(100 * (WK - iK)) / 100;
+        return Math.max(1, WK)
       }))
     }
 
-    function lB(hh) {
-      cb(document, hh, "ends");
-      const bh = (0, fB.i)(hh);
-      return cb(document, hh, bh), (0, HB.c)(hh, {
+    function Ii(KK) {
+      xw(document, KK, "ends");
+      const wK = (0, Pi.j)(KK);
+      return xw(document, KK, wK), (0, Ri.i)(KK, {
         inGame: !1
-      }), bh
+      }), wK
     }
 
-    function CB(hh) {
-      return "above" === lB(hh)
+    function Li(KK) {
+      return "above" === Ii(KK)
     }
 
-    function iB(hh) {
-      const bh = hh.querySelector(".TouchInventoryKey.ShopKey");
-      return null !== bh && "1" === getComputedStyle(bh).getPropertyValue("--touch-shop-above").trim()
+    function Hi(KK) {
+      const wK = KK.querySelector(".TouchInventoryKey.ShopKey");
+      return null !== wK && "1" === getComputedStyle(wK).getPropertyValue("--touch-shop-above").trim()
     }
 
-    function YB(hh, bh) {
+    function Ni(KK, wK) {
       let {
-        layout: Bh,
-        orientation: xh,
-        viewport: kh,
-        replicaKey: Oh,
-        joystickFixed: vh,
-        newHud: Zh = !1,
-        busy: Rh
-      } = bh;
-      const [nh, oh] = (0, Vh.useState)(null), [Wh, Th] = (0, Vh.useState)({
+        layout: iK,
+        orientation: pK,
+        viewport: AK,
+        replicaKey: XK,
+        joystickFixed: VK,
+        newHud: rK = !1,
+        busy: QK
+      } = wK;
+      const [WK, UK] = (0, aK.useState)(null), [vK, sK] = (0, aK.useState)({
         boxes: {},
         pieces: []
-      }), [Hh, th] = (0, Vh.useState)({
+      }), [jK, tK] = (0, aK.useState)({
         top: 0,
         right: 0,
         bottom: 0,
         left: 0
-      }), [fh, Xh] = (0, Vh.useState)("ends"), [Kh, mh] = (0, Vh.useState)(!1), [wh, lh] = (0, Vh.useState)(!1), Ch = (0, Vh.useCallback)((hh => {
-        mh(hh), hh && lh(!0)
-      }), []), ih = Bh.hudLayouts[xh].hudSafe;
-      (0, Vh.useLayoutEffect)((() => function(hh, bh) {
-        const Bh = hh.contentDocument;
+      }), [RK, cK] = (0, aK.useState)("ends"), [PK, uK] = (0, aK.useState)(!1), [YK, qK] = (0, aK.useState)(!1), gK = (0, aK.useCallback)((KK => {
+        uK(KK), KK && qK(!0)
+      }), []), IK = iK.hudLayouts[pK].hudSafe;
+      (0, aK.useLayoutEffect)((() => function(KK, wK) {
+        const iK = KK.contentDocument;
         try {
-          Bh.open(), Bh.write(XB), Bh.close()
+          iK.open(), iK.write(ui), iK.close()
         } catch {
-          const Bh = () => {
-            const xh = hh.contentDocument;
-            "about:srcdoc" === (null === xh || void 0 === xh ? void 0 : xh.URL) && "complete" === xh.readyState && (hh.removeEventListener("load", Bh), bh(xh))
+          const iK = () => {
+            const pK = KK.contentDocument;
+            "about:srcdoc" === (null === pK || void 0 === pK ? void 0 : pK.URL) && "complete" === pK.readyState && (KK.removeEventListener("load", iK), wK(pK))
           };
-          return hh.addEventListener("load", Bh), hh.srcdoc = XB, () => {
-            hh.removeEventListener("load", Bh)
+          return KK.addEventListener("load", iK), KK.srcdoc = ui, () => {
+            KK.removeEventListener("load", iK)
           }
         }
-        return bh(Bh), () => {}
-      }(hh.current, oh)), [hh]);
-      const Yh = (0, Vh.useCallback)((() => {
-          nh && ((0, kb.C)(nh), function(hh) {
-            const bh = hh.querySelector(`.${ib.s}`),
-              Bh = bh ? `${bh.offsetHeight}px` : "",
-              xh = hh.documentElement.style;
-            xh.getPropertyValue(ib.h) !== Bh && xh.setProperty(ib.h, Bh)
-          }(nh), Th(mB(nh)), th(function(hh, bh) {
-            const Bh = yb(hh),
-              [xh, Vh, kh, Oh] = bh ? (0, Ob.D)(bh, window.innerWidth, window.innerHeight, Bh) : Bh;
+        return wK(iK), () => {}
+      }(KK.current, UK)), [KK]);
+      const LK = (0, aK.useCallback)((() => {
+          WK && ((0, Aw.t)(WK), function(KK) {
+            const wK = KK.querySelector(`.${Lw.s}`),
+              iK = wK ? `${wK.offsetHeight}px` : "",
+              pK = KK.documentElement.style;
+            pK.getPropertyValue(Lw.i) !== iK && pK.setProperty(Lw.i, iK)
+          }(WK), sK(qi(WK)), tK(function(KK, wK) {
+            const iK = Tw(KK),
+              [pK, aK, AK, XK] = wK ? (0, Xw.E)(wK, window.innerWidth, window.innerHeight, iK) : iK;
             return {
-              top: xh,
-              right: Vh,
-              bottom: kh,
-              left: Oh
+              top: pK,
+              right: aK,
+              bottom: AK,
+              left: XK
             }
-          }(nh, ih)))
-        }), [nh, ih]),
-        Qh = (0, Vh.useCallback)((() => {
-          nh && Xh(lB(nh))
-        }), [nh]),
-        Lh = (0, Vh.useRef)((() => {}));
-      return Lh.current = () => {
-        Qh(), Rh() || Yh()
-      }, (0, Vh.useLayoutEffect)((() => {
-        if (nh) return zb(document, nh, (() => {
-          Lh.current()
-        }), Ch)
-      }), [nh, Ch]), (0, Vh.useLayoutEffect)(Qh, [Qh, kh]), (0, Vh.useLayoutEffect)((() => {
-        nh && (cb(document, nh, fh), eb(document, nh, Bh, xh, vh, Zh), Qh(), Yh())
-      }), [nh, Bh, xh, fh, Oh, vh, Zh, kh, Yh, Qh]), (0, Vh.useEffect)((() => {
-        var hh;
-        if (!nh) return;
-        const bh = new ResizeObserver((() => {
-          Rh() || Yh()
+          }(WK, IK)))
+        }), [WK, IK]),
+        HK = (0, aK.useCallback)((() => {
+          WK && cK(Ii(WK))
+        }), [WK]),
+        hK = (0, aK.useRef)((() => {}));
+      return hK.current = () => {
+        HK(), QK() || LK()
+      }, (0, aK.useLayoutEffect)((() => {
+        if (WK) return Zw(document, WK, (() => {
+          hK.current()
+        }), gK)
+      }), [WK, gK]), (0, aK.useLayoutEffect)(HK, [HK, AK]), (0, aK.useLayoutEffect)((() => {
+        WK && (xw(document, WK, RK), Sw(document, WK, iK, pK, VK, rK), HK(), LK())
+      }), [WK, iK, pK, RK, XK, VK, rK, AK, LK, HK]), (0, aK.useEffect)((() => {
+        var KK;
+        if (!WK) return;
+        const wK = new ResizeObserver((() => {
+          QK() || LK()
         }));
-        for (const Bh of nh.querySelectorAll(`[${sh.g}]`)) bh.observe(Bh);
-        return null === (hh = nh.fonts) || void 0 === hh || hh.ready.then(Yh), () => {
-          bh.disconnect()
+        for (const iK of WK.querySelectorAll(`[${eK.g}]`)) wK.observe(iK);
+        return null === (KK = WK.fonts) || void 0 === KK || KK.ready.then(LK), () => {
+          wK.disconnect()
         }
-      }), [nh, Yh, Rh, Oh]), {
-        doc: nh,
-        boxes: Wh.boxes,
-        pieces: Wh.pieces,
-        insets: Hh,
-        keysAbove: "above" === fh,
-        ready: Kh,
-        settled: wh
+      }), [WK, LK, QK, XK]), {
+        doc: WK,
+        boxes: vK.boxes,
+        pieces: vK.pieces,
+        insets: jK,
+        keysAbove: "above" === RK,
+        ready: PK,
+        settled: YK
       }
     }
-    const QB = 250;
+    const bi = 250;
 
-    function LB(hh) {
-      var bh;
+    function Ci(KK) {
+      var wK;
       const {
-        layout: Bh,
-        orientation: kh,
-        selected: Oh,
-        onSelect: vh,
-        onMove: Rh,
-        canMove: nh,
-        actionButtons: oh,
-        joystickFixed: Wh,
-        presence: Th,
-        keyNames: Hh,
-        maxHeight: fh,
-        apiRef: Xh,
-        newHud: Kh
-      } = hh, {
-        t: mh
-      } = (0, xh.D)(), wh = function() {
-        const [hh, bh] = (0, Ph.b)();
-        return (0, Vh.useMemo)((() => ({
-          width: hh,
-          height: bh
-        })), [hh, bh])
-      }(), Ch = (null !== (bh = (0, th.e)("maxAuraLevel")) && void 0 !== bh ? bh : 0) > 0, ih = Bh.hudLayouts[kh], Yh = (0, Vh.useRef)(null), Qh = (0, Vh.useRef)(null), ph = (0, Vh.useRef)(null), dh = (0, Vh.useRef)(null), Ih = (0, Vh.useRef)(null), Jh = (0, Vh.useRef)(null), ah = (0, rh.d)(Yh).width, gh = ah > 0 ? (0, Uh.z)(ah, wh.width, wh.height, fh) : 0, Fh = (0, Vh.useRef)((() => !1)), qh = (0, Vh.useCallback)((() => Fh.current()), []), zh = `${oh}:${Wh}:${Ch}:${Kh}`, {
-        doc: ch,
-        boxes: Dh,
-        pieces: jh,
-        insets: eh,
-        keysAbove: Gh,
-        ready: yh,
-        settled: vb
-      } = YB(ph, {
-        layout: Bh,
-        orientation: kh,
-        viewport: wh,
-        replicaKey: zh,
-        joystickFixed: Wh,
-        newHud: Kh,
-        busy: qh
-      }), Zb = (0, Vh.useCallback)((function(hh) {
-        ch && function(hh, bh, Bh, xh, Vh) {
-          eb(document, hh, bh, Bh, xh, arguments.length > 5 && void 0 !== arguments[5] && arguments[5]), "shop" === Vh ? CB(hh) : ("bag" !== Vh && "inventory" !== Vh && "hotbar" !== Vh || (0, TB.e)(hh), (0, tB.q)(hh))
-        }(ch, hh, kh, Wh, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, Kh)
-      }), [ch, kh, Wh, Kh]), Rb = (0, Vh.useCallback)((hh => {
-        if (!ch || !vb) return null;
-        Zb(hh);
-        const bh = CB(ch),
-          Bh = function(hh, bh) {
+        layout: iK,
+        orientation: AK,
+        selected: XK,
+        onSelect: VK,
+        onMove: QK,
+        canMove: WK,
+        actionButtons: UK,
+        joystickFixed: vK,
+        presence: sK,
+        keyNames: jK,
+        maxHeight: RK,
+        apiRef: cK,
+        newHud: PK
+      } = KK, {
+        t: uK
+      } = (0, pK.C)(), YK = function() {
+        const [KK, wK] = (0, TK.b)();
+        return (0, aK.useMemo)((() => ({
+          width: KK,
+          height: wK
+        })), [KK, wK])
+      }(), gK = (null !== (wK = (0, tK.d)("maxAuraLevel")) && void 0 !== wK ? wK : 0) > 0, IK = iK.hudLayouts[AK], LK = (0, aK.useRef)(null), HK = (0, aK.useRef)(null), NK = (0, aK.useRef)(null), bK = (0, aK.useRef)(null), CK = (0, aK.useRef)(null), DK = (0, aK.useRef)(null), MK = (0, GK.d)(LK).width, dK = MK > 0 ? (0, EK.C)(MK, YK.width, YK.height, RK) : 0, fK = (0, aK.useRef)((() => !1)), oK = (0, aK.useCallback)((() => fK.current()), []), FK = `${UK}:${vK}:${gK}:${PK}`, {
+        doc: ZK,
+        boxes: xK,
+        pieces: yK,
+        insets: zK,
+        keysAbove: SK,
+        ready: mK,
+        settled: Vw
+      } = Ni(NK, {
+        layout: iK,
+        orientation: AK,
+        viewport: YK,
+        replicaKey: FK,
+        joystickFixed: vK,
+        newHud: PK,
+        busy: oK
+      }), rw = (0, aK.useCallback)((function(KK) {
+        ZK && function(KK, wK, iK, pK, aK) {
+          Sw(document, KK, wK, iK, pK, arguments.length > 5 && void 0 !== arguments[5] && arguments[5]), "shop" === aK ? Li(KK) : ("bag" !== aK && "inventory" !== aK && "hotbar" !== aK || (0, ti.c)(KK), (0, ci.k)(KK))
+        }(ZK, KK, AK, vK, arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null, PK)
+      }), [ZK, AK, vK, PK]), Qw = (0, aK.useCallback)((KK => {
+        if (!ZK || !Vw) return null;
+        rw(KK);
+        const wK = Li(ZK),
+          iK = function(KK, wK) {
             let {
-              boxes: Bh,
-              pieces: xh,
-              pairHome: Vh
-            } = hh;
-            const kh = xh.find((hh => sh.k.has(hh.id)));
-            if (!kh || !Vh) return Bh;
-            const Oh = (0, Uh.b)(Vh),
-              vh = bh(kh.id),
-              Zh = Mb(kh.box) / vh / 2,
-              Rh = (kh.box.bottom - kh.box.top) / vh / 2;
+              boxes: iK,
+              pieces: pK,
+              pairHome: aK
+            } = KK;
+            const AK = pK.find((KK => eK.l.has(KK.id)));
+            if (!AK || !aK) return iK;
+            const XK = (0, EK.b)(aK),
+              VK = wK(AK.id),
+              rK = nw(AK.box) / VK / 2,
+              QK = (AK.box.bottom - AK.box.top) / VK / 2;
             return {
-              ...Bh,
+              ...iK,
               inventory: {
-                left: Oh.x - Zh,
-                top: Oh.y - Rh,
-                right: Oh.x + Zh,
-                bottom: Oh.y + Rh
+                left: XK.x - rK,
+                top: XK.y - QK,
+                right: XK.x + rK,
+                bottom: XK.y + QK
               }
             }
-          }(mB(ch), (bh => (0, Lh.C)(hh, kh, bh)[2]));
+          }(qi(ZK), (wK => (0, hK.D)(KK, AK, wK)[2]));
         return {
-          boxes: Bh,
-          keysAbove: bh,
-          shopAlone: iB(ch)
+          boxes: iK,
+          keysAbove: wK,
+          shopAlone: Hi(ZK)
         }
-      }), [ch, vb, Zb, kh]), nb = (0, Vh.useRef)(null), ob = (0, Vh.useRef)(null), Wb = (0, Vh.useRef)(Bh);
-      Wb.current = Bh;
-      const Tb = (0, Vh.useCallback)((() => {
-        null !== nb.current && (cancelAnimationFrame(nb.current), nb.current = null)
+      }), [ZK, Vw, rw, AK]), Ww = (0, aK.useRef)(null), Uw = (0, aK.useRef)(null), vw = (0, aK.useRef)(iK);
+      vw.current = iK;
+      const sw = (0, aK.useCallback)((() => {
+        null !== Ww.current && (cancelAnimationFrame(Ww.current), Ww.current = null)
       }), []);
-      (0, Vh.useEffect)((() => Tb), [Bh, Tb]);
-      const Hb = (0, Vh.useRef)(-1 / 0),
+      (0, aK.useEffect)((() => sw), [iK, sw]);
+      const jw = (0, aK.useRef)(-1 / 0),
         {
-          lockable: tb
-        } = hh,
-        fb = (0, Vh.useCallback)((function(hh) {
-          let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
-          if (Zb(hh, bh), Hb.current = performance.now(), !vb || 0 === Bh.hudLayouts[kh].hudLocked.length) return;
-          const xh = Bh;
-          Tb(), nb.current = requestAnimationFrame((() => {
-            var Bh;
-            if (nb.current = null, Wb.current !== xh) return;
-            const Vh = (null === (Bh = ob.current) || void 0 === Bh ? void 0 : Bh.from) === xh ? ob.current.measured : Rb(xh);
-            Vh && (ob.current = {
-              from: xh,
-              measured: Vh
-            }), Zb(Vh ? ub(xh, hh, kh, wh, Rb, {
-              canKeep: tb,
+          lockable: tw
+        } = KK,
+        Rw = (0, aK.useCallback)((function(KK) {
+          let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+          if (rw(KK, wK), jw.current = performance.now(), !Vw || 0 === iK.hudLayouts[AK].hudLocked.length) return;
+          const pK = iK;
+          sw(), Ww.current = requestAnimationFrame((() => {
+            var iK;
+            if (Ww.current = null, vw.current !== pK) return;
+            const aK = (null === (iK = Uw.current) || void 0 === iK ? void 0 : iK.from) === pK ? Uw.current.measured : Qw(pK);
+            aK && (Uw.current = {
+              from: pK,
+              measured: aK
+            }), rw(aK ? Ki(pK, KK, AK, YK, Qw, {
+              canKeep: tw,
               passes: 1,
-              before: Vh
-            }) : hh, bh)
+              before: aK
+            }) : KK, wK)
           }))
-        }), [Zb, vb, Bh, kh, wh, Rb, tb, Tb]),
-        Xb = oB({
-          preview: (hh, bh) => {
-            bh ? fb((0, Lh.hb)(Bh, kh, hh, bh), hh) : (Tb(), Zb(Bh, hh))
+        }), [rw, Vw, iK, AK, YK, Qw, tw, sw]),
+        Pw = si({
+          preview: (KK, wK) => {
+            wK ? Rw((0, hK.sb)(iK, AK, KK, wK), KK) : (sw(), rw(iK, KK))
           },
-          stageRef: Qh,
-          ringRef: dh,
-          centreLineRef: Ih,
-          snapCentre: Bh.hudSnapCentre,
-          ready: vb,
-          measure: hh => {
-            const bh = ch && yh ? mB(ch).boxes[hh] : void 0;
-            return bh && (0, Uh.g)(bh, wh.width, wh.height) ? bh : null
+          stageRef: HK,
+          ringRef: bK,
+          centreLineRef: CK,
+          snapCentre: iK.hudSnapCentre,
+          ready: Vw,
+          measure: KK => {
+            const wK = ZK && mK ? qi(ZK).boxes[KK] : void 0;
+            return wK && (0, EK.j)(wK, YK.width, YK.height) ? wK : null
           },
-          k: gh,
-          viewport: wh,
-          boxes: Dh,
-          pieces: jh,
-          selected: Oh,
-          insets: eh,
-          layout: ih,
-          canMove: nh,
-          onSelect: vh,
-          onMove: (hh, bh, Bh) => {
-            Tb(), Rh(hh, bh, Bh)
+          k: dK,
+          viewport: YK,
+          boxes: xK,
+          pieces: yK,
+          selected: XK,
+          insets: zK,
+          layout: IK,
+          canMove: WK,
+          onSelect: VK,
+          onMove: (KK, wK, iK) => {
+            sw(), QK(KK, wK, iK)
           },
-          newHud: Kh
+          newHud: PK
         });
-      (0, Vh.useLayoutEffect)((() => {
-        Fh.current = Xb.busy
-      }), [Xb.busy]);
-      const Kb = (0, Vh.useRef)([]),
-        mb = (0, Vh.useRef)(ih.hudElements);
-      (0, Vh.useEffect)((() => {
-        for (const Vh of Object.keys(ih.hudElements)) {
-          var hh, bh, Bh, xh;
-          (null !== (hh = null === (bh = ih.hudElements[Vh]) || void 0 === bh ? void 0 : bh[2]) && void 0 !== hh ? hh : 1) > (null !== (Bh = null === (xh = mb.current[Vh]) || void 0 === xh ? void 0 : xh[2]) && void 0 !== Bh ? Bh : 1) && nh(Vh) && !(0, kb.z)(Vh, ih.hudElements[Vh], Kh) && Kb.current.push(...(0, sh.E)(Vh, Gh, nh))
+      (0, aK.useLayoutEffect)((() => {
+        fK.current = Pw.busy
+      }), [Pw.busy]);
+      const uw = (0, aK.useRef)([]),
+        Yw = (0, aK.useRef)(IK.hudElements);
+      (0, aK.useEffect)((() => {
+        for (const aK of Object.keys(IK.hudElements)) {
+          var KK, wK, iK, pK;
+          (null !== (KK = null === (wK = IK.hudElements[aK]) || void 0 === wK ? void 0 : wK[2]) && void 0 !== KK ? KK : 1) > (null !== (iK = null === (pK = Yw.current[aK]) || void 0 === pK ? void 0 : pK[2]) && void 0 !== iK ? iK : 1) && WK(aK) && !(0, Aw.q)(aK, IK.hudElements[aK], PK) && uw.current.push(...(0, eK.F)(aK, SK, WK))
         }
-        mb.current = ih.hudElements
-      }), [ih.hudElements, nh, Gh, Kh]), (0, Vh.useEffect)((() => {
-        if (!yh) return;
-        const hh = (0, Uh.D)(wh.width, wh.height, eh);
-        for (const Bh of (0, sh.B)(Kb.current.splice(0), Dh, hh, nh)) {
-          const xh = Dh[Bh];
-          if (!xh || Xb.busy() || !(0, Uh.g)(xh, wh.width, wh.height)) continue;
-          const Vh = (0, Uh.G)(xh, hh);
-          if (0 !== Vh.x || 0 !== Vh.y) {
-            var bh;
-            const [hh, xh] = null !== (bh = ih.hudElements[Bh]) && void 0 !== bh ? bh : [0, 0];
-            Rh(Bh, hh + Vh.x / wh.width, xh + Vh.y / wh.height, !0)
+        Yw.current = IK.hudElements
+      }), [IK.hudElements, WK, SK, PK]), (0, aK.useEffect)((() => {
+        if (!mK) return;
+        const KK = (0, EK.E)(YK.width, YK.height, zK);
+        for (const iK of (0, eK.D)(uw.current.splice(0), xK, KK, WK)) {
+          const pK = xK[iK];
+          if (!pK || Pw.busy() || !(0, EK.j)(pK, YK.width, YK.height)) continue;
+          const aK = (0, EK.H)(pK, KK);
+          if (0 !== aK.x || 0 !== aK.y) {
+            var wK;
+            const [KK, pK] = null !== (wK = IK.hudElements[iK]) && void 0 !== wK ? wK : [0, 0];
+            QK(iK, KK + aK.x / YK.width, pK + aK.y / YK.height, !0)
           }
         }
-      }), [Dh, yh]), (0, Vh.useImperativeHandle)(Xh, (() => ({
-        setScale: (hh, bh) => {
-          fb((0, Lh.hb)(Bh, kh, hh, {
-            scale: bh
+      }), [xK, mK]), (0, aK.useImperativeHandle)(cK, (() => ({
+        setScale: (KK, wK) => {
+          Rw((0, hK.sb)(iK, AK, KK, {
+            scale: wK
           }))
         },
-        setKeyStyle: hh => {
-          Zb({
-            ...Bh,
-            ...hh
+        setKeyStyle: KK => {
+          rw({
+            ...iK,
+            ...KK
           })
         },
-        keepLocks: (hh, bh) => (Tb(), ub(hh, bh, kh, wh, Rb, {
-          canKeep: tb
+        keepLocks: (KK, wK) => (sw(), Ki(KK, wK, AK, YK, Qw, {
+          canKeep: tw
         })),
-        setSafe: hh => {
-          const bh = (0, Ob.D)(hh, wh.width, wh.height, yb(null !== ch && void 0 !== ch ? ch : document));
-          fb((0, Lh.mb)(Bh, kh, hh)), Jh.current && (Jh.current.style.inset = bh.map((hh => hh * gh + "px")).join(" "))
+        setSafe: KK => {
+          const wK = (0, Xw.E)(KK, YK.width, YK.height, Tw(null !== ZK && void 0 !== ZK ? ZK : document));
+          Rw((0, hK.zb)(iK, AK, KK)), DK.current && (DK.current.style.inset = wK.map((KK => KK * dK + "px")).join(" "))
         }
-      })), [Zb, fb, Rb, Tb, tb, ch, Bh, kh, wh, gh]);
-      const wb = (0, Lh.s)(ih.hudElements),
-        lb = Oh ? Dh[Oh] : void 0,
-        Cb = Oh ? (0, sh.w)(Oh, oh, mh, Hh) : "",
-        ib = Math.max(11, .8 * parseFloat(getComputedStyle(document.documentElement).fontSize)),
-        Yb = Oh && lb ? function(hh, bh, Bh, xh, Vh, kh, Oh) {
-          var vh;
-          let Zh = arguments.length > 7 && void 0 !== arguments[7] && arguments[7];
-          const Rh = (bh.left + bh.right) / 2,
-            nh = (bh.top + bh.bottom) / 2,
-            oh = ([...Bh].reduce(((hh, bh) => hh + (bb.test(bh) ? uh : Eh)), 0) * Oh + hb) / Vh,
-            Wh = Mh * Oh / Vh,
-            Th = Bb / Vh,
-            Hh = {
+      })), [rw, Rw, Qw, sw, tw, ZK, iK, AK, YK, dK]);
+      const qw = (0, hK.x)(IK.hudElements),
+        gw = XK ? xK[XK] : void 0,
+        Iw = XK ? (0, eK.v)(XK, UK, uK, jK) : "",
+        Lw = Math.max(11, .8 * parseFloat(getComputedStyle(document.documentElement).fontSize)),
+        Hw = XK && gw ? function(KK, wK, iK, pK, aK, AK, XK) {
+          var VK;
+          let rK = arguments.length > 7 && void 0 !== arguments[7] && arguments[7];
+          const QK = (wK.left + wK.right) / 2,
+            WK = (wK.top + wK.bottom) / 2,
+            UK = ([...iK].reduce(((KK, wK) => KK + (ww.test(wK) ? BK : nK)), 0) * XK + Kw) / aK,
+            vK = lK * XK / aK,
+            sK = iw / aK,
+            jK = {
               Above: {
-                left: Rh - oh / 2,
-                top: bh.top - Th - Wh,
-                right: Rh + oh / 2,
-                bottom: bh.top - Th
+                left: QK - UK / 2,
+                top: wK.top - sK - vK,
+                right: QK + UK / 2,
+                bottom: wK.top - sK
               },
               Below: {
-                left: Rh - oh / 2,
-                top: bh.bottom + Th,
-                right: Rh + oh / 2,
-                bottom: bh.bottom + Th + Wh
+                left: QK - UK / 2,
+                top: wK.bottom + sK,
+                right: QK + UK / 2,
+                bottom: wK.bottom + sK + vK
               },
               Left: {
-                left: bh.left - Th - oh,
-                top: nh - Wh / 2,
-                right: bh.left - Th,
-                bottom: nh + Wh / 2
+                left: wK.left - sK - UK,
+                top: WK - vK / 2,
+                right: wK.left - sK,
+                bottom: WK + vK / 2
               },
               Right: {
-                left: bh.right + Th,
-                top: nh - Wh / 2,
-                right: bh.right + Th + oh,
-                bottom: nh + Wh / 2
+                left: wK.right + sK,
+                top: WK - vK / 2,
+                right: wK.right + sK + UK,
+                bottom: WK + vK / 2
               }
             },
-            th = (0, sh.n)(hh, Zh),
-            fh = xh.filter((Bh => {
+            tK = (0, eK.o)(KK, rK),
+            RK = pK.filter((iK => {
               let {
-                id: xh,
-                box: Vh
-              } = Bh;
-              return xh !== hh && !(th.includes(xh) && Vb(Vh, bh))
+                id: pK,
+                box: aK
+              } = iK;
+              return pK !== KK && !(tK.includes(pK) && aw(aK, wK))
             }));
-          return null !== (vh = xb.find((hh => {
-            const bh = Hh[hh];
-            return bh.left >= 0 && bh.top >= 0 && bh.right <= kh.width && bh.bottom <= kh.height && !fh.some((hh => {
+          return null !== (VK = pw.find((KK => {
+            const wK = jK[KK];
+            return wK.left >= 0 && wK.top >= 0 && wK.right <= AK.width && wK.bottom <= AK.height && !RK.some((KK => {
               let {
-                box: Bh
-              } = hh;
-              return (0, Uh.i)(bh, Bh, 0)
+                box: iK
+              } = KK;
+              return (0, EK.l)(wK, iK, 0)
             }))
-          }))) && void 0 !== vh ? vh : null
-        }(Oh, lb, Cb, jh, gh, wh, ib, Kh) : null,
-        Qb = Oh ? (0, Ah.g)(Oh, jh, ih, Kh) : [],
-        Lb = new Set((0, kb.x)(ih.hudElements, Kh)),
-        pb = Qb.join(),
-        Jb = (0, Vh.useRef)(hh.onReady);
-      Jb.current = hh.onReady, (0, Vh.useEffect)((() => {
-        var hh;
-        null === (hh = Jb.current) || void 0 === hh || hh.call(Jb, vb)
-      }), [vb]);
-      const Sb = (0, Vh.useRef)(hh.onMeasured);
-      (0, Vh.useLayoutEffect)((() => {
-        Sb.current = hh.onMeasured
+          }))) && void 0 !== VK ? VK : null
+        }(XK, gw, Iw, yK, dK, YK, Lw, PK) : null,
+        hw = XK ? (0, kK.d)(XK, yK, IK, PK) : [],
+        Nw = new Set((0, Aw.o)(IK.hudElements, PK)),
+        bw = hw.join(),
+        Jw = (0, aK.useRef)(KK.onReady);
+      Jw.current = KK.onReady, (0, aK.useEffect)((() => {
+        var KK;
+        null === (KK = Jw.current) || void 0 === KK || KK.call(Jw, Vw)
+      }), [Vw]);
+      const Mw = (0, aK.useRef)(KK.onMeasured);
+      (0, aK.useLayoutEffect)((() => {
+        Mw.current = KK.onMeasured
       }));
-      const ab = (0, Vh.useRef)({
+      const Ow = (0, aK.useRef)({
           layout: null,
           input: "",
           caps: {}
         }),
-        Nb = [KB(jh), wh.width, wh.height, eh.top, eh.right, eh.bottom, eh.left, yh, zh].join("|");
-      (0, Vh.useEffect)((() => {
-        const hh = pb ? pb.split(",") : [],
-          bh = () => {
-            var bh;
-            null === (bh = Sb.current) || void 0 === bh || bh.call(Sb, Dh, hh, ab.current.caps)
+        dw = [Yi(yK), YK.width, YK.height, zK.top, zK.right, zK.bottom, zK.left, mK, FK].join("|");
+      (0, aK.useEffect)((() => {
+        const KK = bw ? bw.split(",") : [],
+          wK = () => {
+            var wK;
+            null === (wK = Mw.current) || void 0 === wK || wK.call(Mw, xK, KK, Ow.current.caps)
           };
-        let Bh;
-        const xh = () => {
-          const hh = Wb.current;
-          if (!ch || hh === ab.current.layout && Nb === ab.current.input) return !1;
-          const Vh = Hb.current + QB - performance.now();
-          return hh === ab.current.layout && (Vh > 0 || qh()) ? (Bh = setTimeout((() => {
-            xh() && bh()
-          }), Math.max(Vh, QB / 4)), !1) : (ab.current = {
-            layout: hh,
-            input: Nb,
+        let iK;
+        const pK = () => {
+          const KK = vw.current;
+          if (!ZK || KK === Ow.current.layout && dw === Ow.current.input) return !1;
+          const aK = jw.current + bi - performance.now();
+          return KK === Ow.current.layout && (aK > 0 || oK()) ? (iK = setTimeout((() => {
+            pK() && wK()
+          }), Math.max(aK, bi / 4)), !1) : (Ow.current = {
+            layout: KK,
+            input: dw,
             caps: {
-              hotbar: rb(ch, Lh.k),
-              cluster: wB(ch, (0, Uh.D)(wh.width, wh.height, eh), Lh.k)
+              hotbar: Ew(ZK, hK.n),
+              cluster: gi(ZK, (0, EK.E)(YK.width, YK.height, zK), hK.n)
             }
           }, !0)
         };
-        return xh(), bh(), () => {
-          clearTimeout(Bh)
+        return pK(), wK(), () => {
+          clearTimeout(iK)
         }
-      }), [Dh, pb, ch, wh, eh, Nb, qh]);
-      const gb = hh => ({
-        left: hh.left * gh,
-        top: hh.top * gh,
-        width: (hh.right - hh.left) * gh,
-        height: (hh.bottom - hh.top) * gh
+      }), [xK, bw, ZK, YK, zK, dw, oK]);
+      const fw = KK => ({
+        left: KK.left * dK,
+        top: KK.top * dK,
+        width: (KK.right - KK.left) * dK,
+        height: (KK.bottom - KK.top) * dK
       });
-      return (0, lh.jsx)("div", {
-        ref: Yh,
+      return (0, qK.jsx)("div", {
+        ref: LK,
         className: "HudPreviewBox",
         style: {
-          height: wh.height * gh
+          height: YK.height * dK
         },
-        children: (0, lh.jsxs)("div", {
-          ref: Qh,
+        children: (0, qK.jsxs)("div", {
+          ref: HK,
           className: "HudPreviewStage",
           style: {
-            width: wh.width * gh,
-            height: wh.height * gh
+            width: YK.width * dK,
+            height: YK.height * dK
           },
-          children: [(0, lh.jsx)("iframe", {
-            ref: ph,
+          children: [(0, qK.jsx)("iframe", {
+            ref: NK,
             className: "HudPreviewFrame",
-            title: mh("hudLayout:preview"),
+            title: uK("hudLayout:preview"),
             "aria-hidden": !0,
             tabIndex: -1,
             style: {
-              width: wh.width,
-              height: wh.height,
-              transform: `scale(${gh})`
+              width: YK.width,
+              height: YK.height,
+              transform: `scale(${dK})`
             }
-          }), ch && (0, Sh.createPortal)((0, lh.jsx)(db, {
-            presence: Th,
-            portraitPhone: (0, Ib.s)(wh.width, wh.height),
-            hidden: wb,
-            actionButtons: oh,
-            joystickFixed: Wh,
-            keysAbove: Gh,
-            auraBar: Ch,
-            moved: Lb,
-            newHud: Kh
-          }), ch.body), (0, lh.jsxs)("div", {
+          }), ZK && (0, JK.createPortal)((0, qK.jsx)(Cw, {
+            presence: sK,
+            portraitPhone: (0, Dw.s)(YK.width, YK.height),
+            hidden: qw,
+            actionButtons: UK,
+            joystickFixed: vK,
+            keysAbove: SK,
+            auraBar: gK,
+            moved: Nw,
+            newHud: PK
+          }), ZK.body), (0, qK.jsxs)("div", {
             className: "HudPreviewOverlay",
-            ...Xb.handlers,
-            ...WB.c,
-            children: [(0, lh.jsx)("div", {
-              ref: Jh,
+            ...Pw.handlers,
+            ...ji.c,
+            children: [(0, qK.jsx)("div", {
+              ref: DK,
               className: "HudPreviewSafeZone",
               style: {
-                top: eh.top * gh,
-                right: eh.right * gh,
-                bottom: eh.bottom * gh,
-                left: eh.left * gh
+                top: zK.top * dK,
+                right: zK.right * dK,
+                bottom: zK.bottom * dK,
+                left: zK.left * dK
               }
-            }), jh.map(((hh, bh) => {
+            }), yK.map(((KK, wK) => {
               let {
-                id: Bh,
-                box: xh
-              } = hh;
-              return (0, lh.jsx)("div", {
+                id: iK,
+                box: pK
+              } = KK;
+              return (0, qK.jsx)("div", {
                 className: "HudPreviewHandle",
-                style: gb((0, Uh.m)(xh, bB / gh))
-              }, `${Bh}:${bh}`)
-            })), ih.hudLocked.filter((hh => !(0, kb.r)(hh, Kh))).map((hh => {
-              const bh = Dh[hh];
-              return bh && (0, lh.jsx)("span", {
+                style: fw((0, EK.s)(pK, ii / dK))
+              }, `${iK}:${wK}`)
+            })), IK.hudLocked.filter((KK => !(0, Aw.j)(KK, PK))).map((KK => {
+              const wK = xK[KK];
+              return wK && (0, qK.jsx)("span", {
                 className: "HudPreviewLockBadge",
                 style: {
-                  left: bh.right * gh,
-                  top: bh.top * gh
+                  left: wK.right * dK,
+                  top: wK.top * dK
                 },
-                children: (0, lh.jsx)(Nh.b, {
+                children: (0, qK.jsx)(OK.b, {
                   name: "lock"
                 })
-              }, hh)
-            })), (0, lh.jsx)("div", {
-              ref: Ih,
+              }, KK)
+            })), (0, qK.jsx)("div", {
+              ref: CK,
               className: "HudPreviewCentreLine",
               style: {
-                left: wh.width / 2 * gh
+                left: YK.width / 2 * dK
               }
-            }), Oh && lb && (0, lh.jsx)("div", {
-              ref: dh,
-              className: Zh()("HudPreviewRing", {
-                Fixed: !nh(Oh),
-                Overlap: Qb.length > 0
+            }), XK && gw && (0, qK.jsx)("div", {
+              ref: bK,
+              className: rK()("HudPreviewRing", {
+                Fixed: !WK(XK),
+                Overlap: hw.length > 0
               }),
-              style: gb(lb),
-              children: Yb && (0, lh.jsx)("span", {
-                className: Zh()("HudPreviewRingLabel", Yb),
-                children: Cb
+              style: fw(gw),
+              children: Hw && (0, qK.jsx)("span", {
+                className: rK()("HudPreviewRingLabel", Hw),
+                children: Iw
               })
             })]
           })]
         })
       })
     }
-    var pB = Bh(6202),
-      dB = Bh(1916);
-    const IB = "hudFullScreen";
+    var Di = iK(6367),
+      Ji = iK(1969);
+    const Mi = "hudFullScreen";
 
-    function JB(hh) {
+    function Oi(KK) {
       let {
-        onClose: bh,
-        onUndo: Bh,
-        undoSteps: kh,
-        closePopup: Oh,
-        children: vh,
-        ...Rh
-      } = hh;
+        onClose: wK,
+        onUndo: iK,
+        undoSteps: AK,
+        closePopup: XK,
+        children: VK,
+        ...QK
+      } = KK;
       const {
-        t: oh
-      } = (0, xh.D)(), Wh = (0, Vh.useRef)(null);
-      (0, yh.t)("popup", Wh, bh),
-      function(hh) {
-        const bh = (0, Vh.useRef)(hh);
-        bh.current = hh, (0, Vh.useEffect)((() => {
+        t: UK
+      } = (0, pK.C)(), vK = (0, aK.useRef)(null);
+      (0, mK.m)("popup", vK, wK),
+      function(KK) {
+        const wK = (0, aK.useRef)(KK);
+        wK.current = KK, (0, aK.useEffect)((() => {
           window.history.pushState({
             ...window.history.state,
-            [IB]: !0
+            [Mi]: !0
           }, "");
-          let hh = !1;
-          const Bh = () => {
-            hh = !0, bh.current()
+          let KK = !1;
+          const iK = () => {
+            KK = !0, wK.current()
           };
-          return window.addEventListener("popstate", Bh), () => {
-            var bh;
-            window.removeEventListener("popstate", Bh), !hh && null !== (bh = window.history.state) && void 0 !== bh && bh[IB] && window.history.back()
+          return window.addEventListener("popstate", iK), () => {
+            var wK;
+            window.removeEventListener("popstate", iK), !KK && null !== (wK = window.history.state) && void 0 !== wK && wK[Mi] && window.history.back()
           }
         }), [])
-      }(bh), (0, Vh.useEffect)((() => {
-        function hh(hh) {
-          if ("Escape" === hh.key) {
-            if (hh.stopPropagation(), hh.repeat) return;
-            (null !== Oh && void 0 !== Oh ? Oh : bh)()
+      }(wK), (0, aK.useEffect)((() => {
+        function KK(KK) {
+          if ("Escape" === KK.key) {
+            if (KK.stopPropagation(), KK.repeat) return;
+            (null !== XK && void 0 !== XK ? XK : wK)()
           }
         }
-        return window.addEventListener("keydown", hh, !0), () => {
-          window.removeEventListener("keydown", hh, !0)
+        return window.addEventListener("keydown", KK, !0), () => {
+          window.removeEventListener("keydown", KK, !0)
         }
-      }), [bh, Oh]);
-      const [Th, Hh] = (0, Vh.useState)(!1), {
-        onReady: th
-      } = Rh, fh = (0, Vh.useCallback)((hh => {
-        Hh(hh), null === th || void 0 === th || th(hh)
-      }), [th]), Xh = (0, Vh.useRef)(null), Kh = (0, Vh.useRef)(null);
-      (0, pB.b)(Xh, !Th), (0, pB.b)(Kh, !Th);
-      const mh = (0, Vh.useRef)(null),
-        wh = (0, rh.d)(mh).height;
-      return (0, Sh.createPortal)((0, lh.jsxs)("div", {
-        ref: Wh,
-        className: Zh()("HudFullScreenEditor TooltipLayer", {
-          Upright: "portrait" === Rh.orientation
+      }), [wK, XK]);
+      const [sK, jK] = (0, aK.useState)(!1), {
+        onReady: tK
+      } = QK, RK = (0, aK.useCallback)((KK => {
+        jK(KK), null === tK || void 0 === tK || tK(KK)
+      }), [tK]), cK = (0, aK.useRef)(null), PK = (0, aK.useRef)(null);
+      (0, Di.c)(cK, !sK), (0, Di.c)(PK, !sK);
+      const uK = (0, aK.useRef)(null),
+        YK = (0, GK.d)(uK).height;
+      return (0, JK.createPortal)((0, qK.jsxs)("div", {
+        ref: vK,
+        className: rK()("HudFullScreenEditor TooltipLayer", {
+          Upright: "portrait" === QK.orientation
         }),
-        children: [(0, lh.jsxs)("div", {
+        children: [(0, qK.jsxs)("div", {
           className: "HudEditorSide",
-          children: [(0, lh.jsxs)("div", {
+          children: [(0, qK.jsxs)("div", {
             className: "HudEditorHead",
-            children: [(0, lh.jsx)("div", {
-              ref: Xh,
-              children: (0, lh.jsx)(nh._, {
+            children: [(0, qK.jsx)("div", {
+              ref: cK,
+              children: (0, qK.jsx)(WK._, {
                 className: "HudEditorUndo",
-                disabled: 0 === kh,
+                disabled: 0 === AK,
                 analyticsClick: {
                   id: "hud_layout.undo"
                 },
-                onClick: Bh,
-                children: oh("hudLayout:undo")
+                onClick: iK,
+                children: UK("hudLayout:undo")
               })
-            }), (0, lh.jsx)(nh.c, {
+            }), (0, qK.jsx)(WK.f, {
               className: "HudEditorDone",
-              onClick: bh,
+              onClick: wK,
               padDefaultFocus: !0,
-              children: oh("hudLayout:done")
+              children: UK("hudLayout:done")
             })]
-          }), (0, lh.jsx)("div", {
-            ref: Kh,
+          }), (0, qK.jsx)("div", {
+            ref: PK,
             className: "HudEditorScroll",
-            children: vh
+            children: VK
           })]
-        }), (0, lh.jsx)("div", {
-          ref: mh,
+        }), (0, qK.jsx)("div", {
+          ref: uK,
           className: "HudEditorStage",
-          children: wh > 0 && (0, lh.jsx)(LB, {
-            ...Rh,
-            maxHeight: wh,
-            onReady: fh
+          children: YK > 0 && (0, qK.jsx)(Ci, {
+            ...QK,
+            maxHeight: YK,
+            onReady: RK
           })
         })]
-      }), (0, dB.e)())
+      }), (0, Ji.f)())
     }
-    var SB = Bh(13675);
-    const aB = [{
-        colour: Bh(4927).d,
+    var di = iK(13924);
+    const fi = [{
+        colour: iK(5075).d,
         name: "default"
       }, {
         colour: "#e34f4f",
@@ -2139,278 +2139,278 @@ export const modules = {
         colour: "#0f0f0f",
         name: "black"
       }],
-      NB = 250;
+      ei = 250;
 
-    function gB(hh) {
+    function oi(KK) {
       let {
-        colour: bh,
-        previewApi: Bh,
-        flushRef: kh
-      } = hh;
+        colour: wK,
+        previewApi: iK,
+        flushRef: AK
+      } = KK;
       const {
-        t: Oh
-      } = (0, xh.D)(), [vh, Zh] = (0, Vh.useState)(null), Rh = (0, Vh.useRef)(null), nh = (0, Vh.useRef)(), oh = (0, Vh.useRef)(!1), Wh = (0, Vh.useCallback)((() => {
-        clearTimeout(nh.current), null !== Rh.current && ((0, Lh._)(Rh.current), Rh.current = null)
+        t: XK
+      } = (0, pK.C)(), [VK, rK] = (0, aK.useState)(null), QK = (0, aK.useRef)(null), WK = (0, aK.useRef)(), UK = (0, aK.useRef)(!1), vK = (0, aK.useCallback)((() => {
+        clearTimeout(WK.current), null !== QK.current && ((0, hK.db)(QK.current), QK.current = null)
       }), []);
-      (0, Vh.useEffect)((() => Wh), [Wh]);
-      const Th = (0, Vh.useCallback)((() => {
-        Wh(), Zh(null)
-      }), [Wh]);
-      return (0, Vh.useImperativeHandle)(kh, (() => Th), [Th]), (0, lh.jsx)(SB.e, {
-        label: Oh("hudLayout:keyColour"),
-        value: null !== vh && void 0 !== vh ? vh : bh,
-        swatches: aB.map((hh => ({
-          colour: hh.colour,
-          label: Oh(`hudLayout:keyColour_${hh.name}`)
+      (0, aK.useEffect)((() => vK), [vK]);
+      const sK = (0, aK.useCallback)((() => {
+        vK(), rK(null)
+      }), [vK]);
+      return (0, aK.useImperativeHandle)(AK, (() => sK), [sK]), (0, qK.jsx)(di.b, {
+        label: XK("hudLayout:keyColour"),
+        value: null !== VK && void 0 !== VK ? VK : wK,
+        swatches: fi.map((KK => ({
+          colour: KK.colour,
+          label: XK(`hudLayout:keyColour_${KK.name}`)
         }))),
-        customLabel: Oh("hudLayout:keyColourCustom"),
-        onChange: hh => {
-          var bh;
-          Rh.current = hh, Zh(hh), null === (bh = Bh.current) || void 0 === bh || bh.setKeyStyle({
-            hudKeyColour: hh
-          }), clearTimeout(nh.current), nh.current = setTimeout(Th, NB), oh.current || (oh.current = !0, (0, Yh.reportAnalyticsClick)({
+        customLabel: XK("hudLayout:keyColourCustom"),
+        onChange: KK => {
+          var wK;
+          QK.current = KK, rK(KK), null === (wK = iK.current) || void 0 === wK || wK.setKeyStyle({
+            hudKeyColour: KK
+          }), clearTimeout(WK.current), WK.current = setTimeout(sK, ei), UK.current || (UK.current = !0, (0, LK.reportAnalyticsClick)({
             id: "hud_layout.edit",
             value: "colour"
           }))
         }
       })
     }
-    const FB = ".HudEditorScroll",
-      sB = 150,
-      qB = 1500;
-    const zB = hh => `${Math.round(100*hh)}%`;
+    const Fi = ".HudEditorScroll",
+      Zi = 150,
+      xi = 1500;
+    const yi = KK => `${Math.round(100*KK)}%`;
 
-    function cB(hh) {
+    function zi(KK) {
       let {
-        info: bh,
-        tuple: Bh,
-        props: Vh
-      } = hh;
+        info: wK,
+        tuple: iK,
+        props: aK
+      } = KK;
       const {
-        t: kh
-      } = (0, xh.D)();
-      return (0, lh.jsx)(Hh.i, {
-        name: kh("hudLayout:size"),
-        min: Lh.j,
-        max: Lh.h,
-        step: Lh.k,
-        initValue: Bh[2],
-        disabled: Vh.locked.has(bh.id),
-        selectableMax: Vh.scaleCaps[bh.id],
-        cappedNote: kh("hudLayout:sizeCapped"),
-        format: zB,
-        onChange: hh => {
-          Vh.onScalePreview(bh.id, hh)
+        t: AK
+      } = (0, pK.C)();
+      return (0, qK.jsx)(jK.d, {
+        name: AK("hudLayout:size"),
+        min: hK.k,
+        max: hK.j,
+        step: hK.n,
+        initValue: iK[2],
+        disabled: aK.locked.has(wK.id),
+        selectableMax: aK.scaleCaps[wK.id],
+        cappedNote: AK("hudLayout:sizeCapped"),
+        format: yi,
+        onChange: KK => {
+          aK.onScalePreview(wK.id, KK)
         },
-        onChangeComplete: hh => {
-          Vh.onScale(bh.id, hh)
+        onChangeComplete: KK => {
+          aK.onScale(wK.id, KK)
         }
       })
     }
 
-    function DB(hh) {
+    function Si(KK) {
       const {
-        t: bh
-      } = (0, xh.D)(), {
-        present: Bh,
-        elements: kh,
-        selected: Oh,
-        onSelect: vh,
-        onHidden: Rh,
-        onReset: nh,
-        note: oh,
-        actionButtons: Wh,
-        keyNames: Th,
-        locked: Hh,
-        lockable: th,
-        onLocked: fh
-      } = hh, {
-        rowIconsOpen: Xh,
-        onRowIconsOpen: Kh,
-        newHud: mh = !1
-      } = hh, wh = (0, Vh.useRef)(null), Ch = null !== Oh && (Xh || !(0, Lh.N)(Oh, mh));
-      return (0, Vh.useEffect)((() => {
-        var hh;
-        const bh = Oh ? null === (hh = wh.current) || void 0 === hh ? void 0 : hh.querySelector(`[data-hud-row="${Oh}"]`) : null;
-        if (!bh) return;
-        const Bh = bh.closest(FB),
-          xh = performance.now();
-        let Vh = null;
-        const kh = () => {
-            clearInterval(Zh), null === Bh || void 0 === Bh || Bh.removeEventListener("scroll", vh)
+        t: wK
+      } = (0, pK.C)(), {
+        present: iK,
+        elements: AK,
+        selected: XK,
+        onSelect: VK,
+        onHidden: QK,
+        onReset: WK,
+        note: UK,
+        actionButtons: vK,
+        keyNames: sK,
+        locked: jK,
+        lockable: tK,
+        onLocked: RK
+      } = KK, {
+        rowIconsOpen: cK,
+        onRowIconsOpen: PK,
+        newHud: uK = !1
+      } = KK, YK = (0, aK.useRef)(null), gK = null !== XK && (cK || !(0, hK.P)(XK, uK));
+      return (0, aK.useEffect)((() => {
+        var KK;
+        const wK = XK ? null === (KK = YK.current) || void 0 === KK ? void 0 : KK.querySelector(`[data-hud-row="${XK}"]`) : null;
+        if (!wK) return;
+        const iK = wK.closest(Fi),
+          pK = performance.now();
+        let aK = null;
+        const AK = () => {
+            clearInterval(rK), null === iK || void 0 === iK || iK.removeEventListener("scroll", VK)
           },
-          vh = () => {
-            vB() || kh()
+          VK = () => {
+            Qi() || AK()
           },
-          Zh = setInterval((() => {
-            const hh = performance.now();
-            hh - xh > qB ? kh() : vB() ? Vh = null : null === Vh ? Vh = hh : hh - Vh >= sB && (kh(), function(hh) {
-              const bh = hh.closest(FB);
-              if (!bh) return;
+          rK = setInterval((() => {
+            const KK = performance.now();
+            KK - pK > xi ? AK() : Qi() ? aK = null : null === aK ? aK = KK : KK - aK >= Zi && (AK(), function(KK) {
+              const wK = KK.closest(Fi);
+              if (!wK) return;
               const {
-                top: Bh,
-                bottom: xh
-              } = bh.getBoundingClientRect(), Vh = Bh + 8, kh = xh - 8, Oh = hh.getBoundingClientRect();
-              Oh.top < Vh ? bh.scrollBy({
-                top: Oh.top - Vh,
+                top: iK,
+                bottom: pK
+              } = wK.getBoundingClientRect(), aK = iK + 8, AK = pK - 8, XK = KK.getBoundingClientRect();
+              XK.top < aK ? wK.scrollBy({
+                top: XK.top - aK,
                 behavior: "smooth"
-              }) : Oh.bottom > kh && bh.scrollBy({
-                top: Math.min(Oh.bottom - kh, Oh.top - Vh),
+              }) : XK.bottom > AK && wK.scrollBy({
+                top: Math.min(XK.bottom - AK, XK.top - aK),
                 behavior: "smooth"
               })
-            }(bh))
+            }(wK))
           }), 50);
-        return null === Bh || void 0 === Bh || Bh.addEventListener("scroll", vh, {
+        return null === iK || void 0 === iK || iK.addEventListener("scroll", VK, {
           passive: !0
-        }), kh
-      }), [Oh, Ch]), (0, lh.jsx)("div", {
-        ref: wh,
+        }), AK
+      }), [XK, gK]), (0, qK.jsx)("div", {
+        ref: YK,
         className: "SettingBoxGroup HudElementList",
-        children: (0, sh.o)(mh).filter((hh => Bh.has(hh.id) && (Xh || !(0, Lh.N)(hh.id, mh)))).map((Bh => {
-          const xh = (0, Lh.D)(kh, Bh.id),
-            Vh = (0, Lh.w)(kh, Bh.id),
-            wh = Bh.id === Oh,
-            Ch = oh(Bh.id, wh);
-          return (0, lh.jsxs)("div", {
-            "data-hud-row": Bh.id,
-            className: Zh()("SettingBox HudElementRow", {
-              Open: wh,
-              Hidden: Vh,
-              Child: void 0 !== Bh.parent,
-              Grandchild: (0, sh.n)(Bh.id, mh).length > 1
+        children: (0, eK.p)(uK).filter((KK => iK.has(KK.id) && (cK || !(0, hK.P)(KK.id, uK)))).map((iK => {
+          const pK = (0, hK.E)(AK, iK.id),
+            aK = (0, hK.z)(AK, iK.id),
+            YK = iK.id === XK,
+            gK = UK(iK.id, YK);
+          return (0, qK.jsxs)("div", {
+            "data-hud-row": iK.id,
+            className: rK()("SettingBox HudElementRow", {
+              Open: YK,
+              Hidden: aK,
+              Child: void 0 !== iK.parent,
+              Grandchild: (0, eK.o)(iK.id, uK).length > 1
             }),
-            children: [(0, lh.jsxs)("div", {
+            children: [(0, qK.jsxs)("div", {
               className: "HudElementRowHead",
-              children: [(0, lh.jsx)("button", {
+              children: [(0, qK.jsx)("button", {
                 type: "button",
                 className: "HudElementRowName",
-                "aria-expanded": wh,
+                "aria-expanded": YK,
                 onClick: () => {
-                  vh(Bh.id)
+                  VK(iK.id)
                 },
-                children: (0, lh.jsxs)("span", {
+                children: (0, qK.jsxs)("span", {
                   className: "HudElementRowLabel",
-                  children: [(0, sh.w)(Bh.id, Wh, bh, Th), 1 !== xh[2] && !wh && (0, lh.jsxs)(lh.Fragment, {
-                    children: [" ", (0, lh.jsx)("span", {
+                  children: [(0, eK.v)(iK.id, vK, wK, sK), 1 !== pK[2] && !YK && (0, qK.jsxs)(qK.Fragment, {
+                    children: [" ", (0, qK.jsx)("span", {
                       className: "HudElementRowSize",
-                      children: zB(xh[2])
+                      children: yi(pK[2])
                     })]
-                  }), " ", (0, lh.jsx)("span", {
+                  }), " ", (0, qK.jsx)("span", {
                     className: "HudElementRowChevron",
                     children: "\u25be"
                   })]
                 })
-              }), (0, lh.jsx)(Dh, {
+              }), (0, qK.jsx)(xK, {
                 className: "HudElementRowIcon",
                 keepPlace: !0,
-                id: Bh.id,
-                actionButtons: Wh,
-                keyNames: Th,
-                locked: Hh.has(Bh.id),
-                lockable: th(Bh.id),
-                onLocked: fh
-              }), (0, Lh.O)(Bh.id) && (0, lh.jsx)(jh, {
+                id: iK.id,
+                actionButtons: vK,
+                keyNames: sK,
+                locked: jK.has(iK.id),
+                lockable: tK(iK.id),
+                onLocked: RK
+              }), (0, hK.S)(iK.id) && (0, qK.jsx)(yK, {
                 className: "HudElementRowIcon",
-                open: Xh,
-                name: (0, sh.w)(Bh.id, Wh, bh, Th),
-                onToggle: Kh
-              }), !(0, Lh.O)(Bh.id) && (0, lh.jsx)(zh, {
+                open: cK,
+                name: (0, eK.v)(iK.id, vK, wK, sK),
+                onToggle: PK
+              }), !(0, hK.S)(iK.id) && (0, qK.jsx)(FK, {
                 className: "HudElementRowIcon",
                 keepPlace: !0,
-                id: Bh.id,
-                elements: kh,
-                actionButtons: Wh,
-                keyNames: Th,
-                onHidden: Rh
-              }), (0, lh.jsx)(ch, {
+                id: iK.id,
+                elements: AK,
+                actionButtons: vK,
+                keyNames: sK,
+                onHidden: QK
+              }), (0, qK.jsx)(ZK, {
                 className: "HudElementRowIcon",
                 keepPlace: !0,
                 onlyWhenMoved: !0,
-                locked: Hh.has(Bh.id),
-                sizeOnly: (0, kb.r)(Bh.id, mh),
-                id: Bh.id,
-                elements: kh,
-                actionButtons: Wh,
-                keyNames: Th,
-                onReset: nh
+                locked: jK.has(iK.id),
+                sizeOnly: (0, Aw.j)(iK.id, uK),
+                id: iK.id,
+                elements: AK,
+                actionButtons: vK,
+                keyNames: sK,
+                onReset: WK
               })]
-            }), wh && (0, lh.jsx)(cB, {
-              info: Bh,
-              tuple: xh,
-              props: hh
-            }), Ch && (0, lh.jsx)("div", {
+            }), YK && (0, qK.jsx)(zi, {
+              info: iK,
+              tuple: pK,
+              props: KK
+            }), gK && (0, qK.jsx)("div", {
               className: "HudElementNote",
-              children: Ch
+              children: gK
             })]
-          }, Bh.id)
+          }, iK.id)
         }))
       })
     }
-    var jB = Bh(7390);
-    const eB = 2,
-      GB = hh => {
-        const bh = Ob.s * ("sides" === hh ? window.innerWidth : window.innerHeight);
-        return Math.min(64, Math.floor(bh / eB) * eB)
+    var mi = iK(7581);
+    const Ti = 2,
+      Gi = KK => {
+        const wK = Xw.w * ("sides" === KK ? window.innerWidth : window.innerHeight);
+        return Math.min(64, Math.floor(wK / Ti) * Ti)
       };
 
-    function yB(hh, bh, Bh) {
-      const [xh, Vh, kh, Oh] = hh;
-      return "sides" === bh ? [xh, Bh, kh, Bh] : [Bh, Vh, Bh, Oh]
+    function Ei(KK, wK, iK) {
+      const [pK, aK, AK, XK] = KK;
+      return "sides" === wK ? [pK, iK, AK, iK] : [iK, aK, iK, XK]
     }
-    const PB = [null, null, null, null],
-      rB = hh => `${hh}px`;
+    const ki = [null, null, null, null],
+      li = KK => `${KK}px`;
 
-    function UB(hh) {
+    function ni(KK) {
       let {
-        safe: bh,
-        onPreview: Bh,
-        onCommit: kh
-      } = hh;
+        safe: wK,
+        onPreview: iK,
+        onCommit: AK
+      } = KK;
       const {
-        t: Oh
-      } = (0, xh.D)(), vh = (0, Ob.D)(null !== bh && void 0 !== bh ? bh : PB, window.innerWidth, window.innerHeight, yb(document).map(Math.round)), Zh = (0, Vh.useRef)(null !== bh && void 0 !== bh ? bh : PB);
-      Zh.current = null !== bh && void 0 !== bh ? bh : PB;
-      const Rh = hh => {
-        const bh = Math.min(GB(hh), "sides" === hh ? Math.max(vh[1], vh[3]) : Math.max(vh[0], vh[2]));
-        return (0, lh.jsx)(Hh.i, {
-          name: Oh("sides" === hh ? "hudLayout:safeSides" : "hudLayout:safeEnds"),
+        t: XK
+      } = (0, pK.C)(), VK = (0, Xw.E)(null !== wK && void 0 !== wK ? wK : ki, window.innerWidth, window.innerHeight, Tw(document).map(Math.round)), rK = (0, aK.useRef)(null !== wK && void 0 !== wK ? wK : ki);
+      rK.current = null !== wK && void 0 !== wK ? wK : ki;
+      const QK = KK => {
+        const wK = Math.min(Gi(KK), "sides" === KK ? Math.max(VK[1], VK[3]) : Math.max(VK[0], VK[2]));
+        return (0, qK.jsx)(jK.d, {
+          name: XK("sides" === KK ? "hudLayout:safeSides" : "hudLayout:safeEnds"),
           min: 0,
-          max: GB(hh),
-          step: eB,
-          initValue: bh,
-          format: rB,
-          onChange: bh => {
-            Bh(yB(Zh.current, hh, bh))
+          max: Gi(KK),
+          step: Ti,
+          initValue: wK,
+          format: li,
+          onChange: wK => {
+            iK(Ei(rK.current, KK, wK))
           },
-          onChangeComplete: xh => {
-            if (xh === bh) return void Bh(Zh.current);
-            const Vh = yB(Zh.current, hh, xh);
-            Zh.current = Vh, kh(Vh), (0, Yh.reportAnalyticsClick)({
+          onChangeComplete: pK => {
+            if (pK === wK) return void iK(rK.current);
+            const aK = Ei(rK.current, KK, pK);
+            rK.current = aK, AK(aK), (0, LK.reportAnalyticsClick)({
               id: "hud_layout.safe_zone",
-              value: hh
+              value: KK
             })
           }
         })
       };
-      return (0, lh.jsxs)("div", {
+      return (0, qK.jsxs)("div", {
         className: "SettingBoxGroup HudSafeZone",
-        children: [(0, lh.jsxs)("div", {
+        children: [(0, qK.jsxs)("div", {
           className: "SettingBox HudSafeZoneHeader",
-          children: [(0, lh.jsx)("div", {
-            children: Oh("hudLayout:safeZone")
-          }), (0, lh.jsx)(nh._, {
-            active: null === bh,
-            pressed: null === bh,
+          children: [(0, qK.jsx)("div", {
+            children: XK("hudLayout:safeZone")
+          }), (0, qK.jsx)(WK._, {
+            active: null === wK,
+            pressed: null === wK,
             onClick: () => {
-              kh(null)
+              AK(null)
             },
-            children: Oh("hudLayout:safeZoneAuto")
+            children: XK("hudLayout:safeZoneAuto")
           })]
-        }), Rh("sides"), Rh("ends")]
+        }), QK("sides"), QK("ends")]
       })
     }
-    const AB = 50;
-    const MB = {
+    const Bi = 50;
+    const Kp = {
       cluster: "hudLayout:clusterNote",
       inventory: "hudLayout:inventoryNote",
       menu: "hudLayout:menuNote",
@@ -2421,796 +2421,796 @@ export const modules = {
       drop: "hudLayout:dropNote"
     };
 
-    function EB(hh) {
+    function wp(KK) {
       let {
-        onClose: bh
-      } = hh;
+        onClose: wK
+      } = KK;
       const {
-        t: Bh
-      } = (0, xh.D)(), kh = (0, Lh.gb)(), {
-        clientEscMenuOptions: Oh
-      } = (0, oh.m)(["clientEscMenuOptions"]), vh = (0, ph.h)(), Zh = Oh.experimentalNewHud, Rh = kh.hudLayouts[vh], [Wh, Th] = (0, Vh.useState)(null), {
-        rowIconsOpen: th,
-        onRowIconsOpen: fh,
-        select: Xh
-      } = function(hh, bh) {
-        let Bh = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const [xh, kh] = (0, Vh.useState)((() => (0, Lh.X)(Bh).some((bh => void 0 !== hh.hudElements[bh] || hh.hudLocked.includes(bh))))), Oh = (0, Vh.useCallback)((hh => {
-          bh(hh), (0, Lh.N)(hh, Bh) && kh(!0)
-        }), [bh, Bh]);
+        t: iK
+      } = (0, pK.C)(), AK = (0, hK.pb)(), {
+        clientEscMenuOptions: XK
+      } = (0, UK.t)(["clientEscMenuOptions"]), VK = (0, NK.g)(), rK = XK.experimentalNewHud, QK = AK.hudLayouts[VK], [vK, sK] = (0, aK.useState)(null), {
+        rowIconsOpen: tK,
+        onRowIconsOpen: RK,
+        select: cK
+      } = function(KK, wK) {
+        let iK = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const [pK, AK] = (0, aK.useState)((() => (0, hK.Z)(iK).some((wK => void 0 !== KK.hudElements[wK] || KK.hudLocked.includes(wK))))), XK = (0, aK.useCallback)((KK => {
+          wK(KK), (0, hK.P)(KK, iK) && AK(!0)
+        }), [wK, iK]);
         return {
-          rowIconsOpen: xh,
-          onRowIconsOpen: kh,
-          select: Oh
+          rowIconsOpen: pK,
+          onRowIconsOpen: AK,
+          select: XK
         }
-      }(Rh, Th, Zh), [Kh, mh] = (0, Vh.useState)([]), [wh, Ch] = (0, Vh.useState)(null), [ih, Qh] = function() {
-        const [hh, bh] = (0, Vh.useState)({}), Bh = (0, Vh.useCallback)((hh => {
-          bh((bh => [...new Set([...Object.keys(bh), ...Object.keys(hh)])].every((Bh => bh[Bh] === hh[Bh])) ? bh : hh))
+      }(QK, sK, rK), [PK, uK] = (0, aK.useState)([]), [YK, gK] = (0, aK.useState)(null), [IK, HK] = function() {
+        const [KK, wK] = (0, aK.useState)({}), iK = (0, aK.useCallback)((KK => {
+          wK((wK => [...new Set([...Object.keys(wK), ...Object.keys(KK)])].every((iK => wK[iK] === KK[iK])) ? wK : KK))
         }), []);
-        return [hh, Bh]
-      }(), dh = (0, Vh.useCallback)(((hh, bh, Bh) => {
-        mh(bh), Qh(Bh);
-        const xh = Object.keys(hh);
-        Ch((hh => (null === hh || void 0 === hh ? void 0 : hh.size) === xh.length && xh.every((bh => hh.has(bh))) ? hh : new Set(xh)))
-      }), [Qh]), {
-        gameState: Ih
-      } = (0, oh.m)(["gameState"]), [Jh] = (0, Vh.useState)((() => "inGame" === Ih ? (0, nb.z)(document) : nb.e)), Sh = (0, Vh.useRef)(null), ah = (0, jB.t)(Oh.joystickMode), gh = Oh.touchActionButtons, Fh = (0, Vh.useMemo)((() => (0, nb.v)(Jh, gh)), [Jh, gh]), qh = (0, Vh.useMemo)((() => new Set((0, nb.t)(Jh, gh).map((hh => nb.g[hh])))), [Jh, gh]);
-      (0, Vh.useEffect)((() => {
-        (0, Yh.reportAnalyticsClick)({
+        return [KK, iK]
+      }(), bK = (0, aK.useCallback)(((KK, wK, iK) => {
+        uK(wK), HK(iK);
+        const pK = Object.keys(KK);
+        gK((KK => (null === KK || void 0 === KK ? void 0 : KK.size) === pK.length && pK.every((wK => KK.has(wK))) ? KK : new Set(pK)))
+      }), [HK]), {
+        gameState: CK
+      } = (0, UK.t)(["gameState"]), [DK] = (0, aK.useState)((() => "inGame" === CK ? (0, Ww.w)(document) : Ww.e)), JK = (0, aK.useRef)(null), MK = (0, mi.u)(XK.joystickMode), dK = XK.touchActionButtons, fK = (0, aK.useMemo)((() => (0, Ww.s)(DK, dK)), [DK, dK]), oK = (0, aK.useMemo)((() => new Set((0, Ww.q)(DK, dK).map((KK => Ww.g[KK])))), [DK, dK]);
+      (0, aK.useEffect)((() => {
+        (0, LK.reportAnalyticsClick)({
           id: "hud_layout.open"
         })
       }), []);
-      const zh = function(hh, bh) {
-          const Bh = (0, Vh.useRef)([]),
-            xh = (0, Vh.useRef)(hh),
-            [kh, Oh] = (0, Vh.useState)(0),
-            vh = (0, Vh.useCallback)((hh => {
-              hh !== xh.current && (Bh.current.push(xh.current), Bh.current.length > AB && Bh.current.shift(), xh.current = hh, Oh(Bh.current.length))
+      const FK = function(KK, wK) {
+          const iK = (0, aK.useRef)([]),
+            pK = (0, aK.useRef)(KK),
+            [AK, XK] = (0, aK.useState)(0),
+            VK = (0, aK.useCallback)((KK => {
+              KK !== pK.current && (iK.current.push(pK.current), iK.current.length > Bi && iK.current.shift(), pK.current = KK, XK(iK.current.length))
             }), []);
-          (0, Vh.useEffect)((() => {
-            vh((0, Lh.p)())
-          }), [hh, vh]), (0, Vh.useEffect)((() => {
-            Bh.current = [], Oh(0)
-          }), [bh]);
-          const Zh = (0, Vh.useCallback)((hh => {
-            vh((0, Lh.p)()), hh() && (xh.current = (0, Lh.p)())
-          }), [vh]);
+          (0, aK.useEffect)((() => {
+            VK((0, hK.t)())
+          }), [KK, VK]), (0, aK.useEffect)((() => {
+            iK.current = [], XK(0)
+          }), [wK]);
+          const rK = (0, aK.useCallback)((KK => {
+            VK((0, hK.t)()), KK() && (pK.current = (0, hK.t)())
+          }), [VK]);
           return {
-            steps: kh,
-            onUndo: (0, Vh.useCallback)((() => {
-              vh((0, Lh.p)());
-              const hh = Bh.current.pop();
-              Oh(Bh.current.length), hh && Zh((() => (0, Lh.eb)(hh)))
-            }), [vh, Zh]),
-            amend: Zh
+            steps: AK,
+            onUndo: (0, aK.useCallback)((() => {
+              VK((0, hK.t)());
+              const KK = iK.current.pop();
+              XK(iK.current.length), KK && rK((() => (0, hK.mb)(KK)))
+            }), [VK, rK]),
+            amend: rK
           }
-        }(kh, vh),
-        ch = (0, Vh.useRef)(null),
-        [Dh, jh] = (0, Vh.useState)(!1),
-        eh = (0, Vh.useCallback)((() => {
-          jh(!1)
+        }(AK, VK),
+        ZK = (0, aK.useRef)(null),
+        [xK, yK] = (0, aK.useState)(!1),
+        zK = (0, aK.useCallback)((() => {
+          yK(!1)
         }), []),
-        yh = (0, Vh.useMemo)((() => new Set(Rh.hudLocked.filter((hh => !(0, kb.r)(hh, Zh))))), [Rh.hudLocked, Zh]),
-        Ph = hh => {
-          var bh, Bh;
-          const xh = (0, Lh.p)(),
-            Vh = hh(xh);
-          return (0, Lh.eb)(null !== (bh = null === (Bh = Sh.current) || void 0 === Bh ? void 0 : Bh.keepLocks(xh, Vh)) && void 0 !== bh ? bh : Vh)
+        mK = (0, aK.useMemo)((() => new Set(QK.hudLocked.filter((KK => !(0, Aw.j)(KK, rK))))), [QK.hudLocked, rK]),
+        TK = KK => {
+          var wK, iK;
+          const pK = (0, hK.t)(),
+            aK = KK(pK);
+          return (0, hK.mb)(null !== (wK = null === (iK = JK.current) || void 0 === iK ? void 0 : iK.keepLocks(pK, aK)) && void 0 !== wK ? wK : aK)
         },
-        rh = (hh, bh) => Ph((Bh => (0, Lh.hb)(Bh, vh, hh, bh))),
-        Uh = hh => ("joystick" !== hh || ah) && !(0, kb.z)(hh, Rh.hudElements[hh], Zh),
-        Ah = hh => ("joystick" !== hh || ah) && !yh.has(hh) && !(0, kb.r)(hh, Zh),
-        Mh = new Set((0, sh.o)(Zh).map((hh => hh.id)).filter((hh => {
-          const bh = Lh.x[hh].hiddenByDefault && !(0, nb.r)(Jh, hh);
-          return null === wh || wh.has(hh) || (0, Lh.w)(Rh.hudElements, hh) && !bh
+        GK = (KK, wK) => TK((iK => (0, hK.sb)(iK, VK, KK, wK))),
+        EK = KK => ("joystick" !== KK || MK) && !(0, Aw.q)(KK, QK.hudElements[KK], rK),
+        kK = KK => ("joystick" !== KK || MK) && !mK.has(KK) && !(0, Aw.j)(KK, rK),
+        lK = new Set((0, eK.p)(rK).map((KK => KK.id)).filter((KK => {
+          const wK = hK.A[KK].hiddenByDefault && !(0, Ww.o)(DK, KK);
+          return null === YK || YK.has(KK) || (0, hK.z)(QK.hudElements, KK) && !wK
         }))),
-        Eh = {
-          present: Mh,
-          actionButtons: gh,
-          keyNames: Fh,
-          scaleCaps: ih,
-          elements: Rh.hudElements,
-          selected: Wh,
-          onSelect: Xh,
-          rowIconsOpen: th,
-          onRowIconsOpen: fh,
-          newHud: Zh,
-          onScalePreview: (hh, bh) => {
-            var Bh;
-            null === (Bh = Sh.current) || void 0 === Bh || Bh.setScale(hh, bh)
+        nK = {
+          present: lK,
+          actionButtons: dK,
+          keyNames: fK,
+          scaleCaps: IK,
+          elements: QK.hudElements,
+          selected: vK,
+          onSelect: cK,
+          rowIconsOpen: tK,
+          onRowIconsOpen: RK,
+          newHud: rK,
+          onScalePreview: (KK, wK) => {
+            var iK;
+            null === (iK = JK.current) || void 0 === iK || iK.setScale(KK, wK)
           },
-          onScale: (hh, bh) => {
-            rh(hh, {
-              scale: bh
-            }), (0, Yh.reportAnalyticsClick)({
+          onScale: (KK, wK) => {
+            GK(KK, {
+              scale: wK
+            }), (0, LK.reportAnalyticsClick)({
               id: "hud_layout.edit",
-              value: `size:${hh}`
+              value: `size:${KK}`
             })
           },
-          onHidden: (hh, bh) => {
-            rh(hh, {
-              hidden: bh
-            }), (0, Yh.reportAnalyticsClick)({
+          onHidden: (KK, wK) => {
+            GK(KK, {
+              hidden: wK
+            }), (0, LK.reportAnalyticsClick)({
               id: "hud_layout.edit",
-              value: `${bh?"hide":"show"}:${hh}`
+              value: `${wK?"hide":"show"}:${KK}`
             })
           },
-          onReset: hh => {
-            rh(hh, (0, kb.r)(hh, Zh) ? {
+          onReset: KK => {
+            GK(KK, (0, Aw.j)(KK, rK) ? {
               scale: 1
-            } : Lh.d)
+            } : hK.b)
           },
-          locked: yh,
-          lockable: Uh,
-          onLocked: (hh, bh) => {
-            Ph((Bh => (0, Lh.kb)(Bh, vh, hh, bh)))
+          locked: mK,
+          lockable: EK,
+          onLocked: (KK, wK) => {
+            TK((iK => (0, hK.vb)(iK, VK, KK, wK)))
           },
-          note: (hh, bh) => {
-            const xh = bh && Kh.length > 0 ? (0, lh.jsxs)("span", {
+          note: (KK, wK) => {
+            const pK = wK && PK.length > 0 ? (0, qK.jsxs)("span", {
               className: "HudElementOverlap",
-              children: [(0, lh.jsx)(Nh.b, {
+              children: [(0, qK.jsx)(OK.b, {
                 name: "triangle-exclamation"
-              }), Bh("hudLayout:overlapsNote", {
-                names: (0, sh.s)(Kh, gh, Bh, Fh)
+              }), iK("hudLayout:overlapsNote", {
+                names: (0, eK.t)(PK, dK, iK, fK)
               })]
             }) : null;
-            if (bh && function(hh, bh) {
-                return "joystick" === hh && !bh
-              }(hh, ah)) return (0, lh.jsxs)(lh.Fragment, {
-              children: [xh, (0, lh.jsx)("span", {
-                children: Bh("hudLayout:floatingJoystickNote")
-              }), (0, lh.jsx)(Gh, {})]
+            if (wK && function(KK, wK) {
+                return "joystick" === KK && !wK
+              }(KK, MK)) return (0, qK.jsxs)(qK.Fragment, {
+              children: [pK, (0, qK.jsx)("span", {
+                children: iK("hudLayout:floatingJoystickNote")
+              }), (0, qK.jsx)(SK, {})]
             });
-            if (xh) return xh;
-            const Vh = bh && yh.has(hh) ? Bh("hudLayout:lockedNote") : null,
-              kh = bh && qh.has(hh) ? Bh("hudLayout:contextSlotNote") : null;
-            if (Vh || kh) return (0, lh.jsxs)(lh.Fragment, {
-              children: [Vh && (0, lh.jsx)("span", {
-                children: Vh
-              }), kh && (0, lh.jsx)("span", {
-                children: kh
+            if (pK) return pK;
+            const aK = wK && mK.has(KK) ? iK("hudLayout:lockedNote") : null,
+              AK = wK && oK.has(KK) ? iK("hudLayout:contextSlotNote") : null;
+            if (aK || AK) return (0, qK.jsxs)(qK.Fragment, {
+              children: [aK && (0, qK.jsx)("span", {
+                children: aK
+              }), AK && (0, qK.jsx)("span", {
+                children: AK
               })]
             });
-            if (bh && (0, kb.z)(hh, Rh.hudElements[hh], Zh) && Ah(hh)) return Bh("hudLayout:rowIconNote");
-            const Oh = (0, kb.r)(hh, Zh) ? "hudLayout:menuKeyNote" : MB[hh];
-            return bh && Oh ? Bh(Oh) : (0, sh.y)(hh) && (0, Lh.w)(Rh.hudElements, hh) ? Bh("hudLayout:inventoryHiddenNote", {
-              name: (0, sh.w)(hh, gh, Bh, Fh)
+            if (wK && (0, Aw.q)(KK, QK.hudElements[KK], rK) && kK(KK)) return iK("hudLayout:rowIconNote");
+            const XK = (0, Aw.j)(KK, rK) ? "hudLayout:menuKeyNote" : Kp[KK];
+            return wK && XK ? iK(XK) : (0, eK.z)(KK) && (0, hK.z)(QK.hudElements, KK) ? iK("hudLayout:inventoryHiddenNote", {
+              name: (0, eK.v)(KK, dK, iK, fK)
             }) : null
           }
         };
-      return (0, lh.jsxs)(JB, {
-        layout: kh,
-        orientation: vh,
-        selected: Wh,
-        onSelect: Xh,
-        onMove: function(hh, bh, Bh) {
-          arguments.length > 3 && void 0 !== arguments[3] && arguments[3] ? zh.amend((() => rh(hh, {
-            dx: bh,
-            dy: Bh
-          }))) : (rh(hh, {
-            dx: bh,
-            dy: Bh
-          }), (0, Yh.reportAnalyticsClick)({
+      return (0, qK.jsxs)(Oi, {
+        layout: AK,
+        orientation: VK,
+        selected: vK,
+        onSelect: cK,
+        onMove: function(KK, wK, iK) {
+          arguments.length > 3 && void 0 !== arguments[3] && arguments[3] ? FK.amend((() => GK(KK, {
+            dx: wK,
+            dy: iK
+          }))) : (GK(KK, {
+            dx: wK,
+            dy: iK
+          }), (0, LK.reportAnalyticsClick)({
             id: "hud_layout.edit",
-            value: `move:${hh}`
+            value: `move:${KK}`
           }))
         },
-        canMove: Ah,
-        actionButtons: gh,
-        joystickFixed: ah,
-        presence: Jh,
-        keyNames: Fh,
-        apiRef: Sh,
-        onMeasured: dh,
-        lockable: Uh,
-        newHud: Zh,
-        onClose: bh,
+        canMove: kK,
+        actionButtons: dK,
+        joystickFixed: MK,
+        presence: DK,
+        keyNames: fK,
+        apiRef: JK,
+        onMeasured: bK,
+        lockable: EK,
+        newHud: rK,
+        onClose: wK,
         onUndo: () => {
-          var hh;
-          null === (hh = ch.current) || void 0 === hh || hh.call(ch), zh.onUndo()
+          var KK;
+          null === (KK = ZK.current) || void 0 === KK || KK.call(ZK), FK.onUndo()
         },
-        undoSteps: zh.steps,
-        closePopup: Dh ? eh : null,
-        children: [(0, lh.jsxs)("div", {
+        undoSteps: FK.steps,
+        closePopup: xK ? zK : null,
+        children: [(0, qK.jsxs)("div", {
           className: "HudLayoutSettings",
-          children: [(0, lh.jsx)("div", {
+          children: [(0, qK.jsx)("div", {
             className: "HudLayoutHint",
-            children: Bh("hudLayout:editorHint")
-          }), (0, lh.jsx)("div", {
+            children: iK("hudLayout:editorHint")
+          }), (0, qK.jsx)("div", {
             className: "HudLayoutOrientation",
-            children: Bh("landscape" === vh ? "hudLayout:editingLandscape" : "hudLayout:editingPortrait")
-          }), (0, lh.jsx)(DB, {
-            ...Eh
-          }), (0, lh.jsx)("div", {
+            children: iK("landscape" === VK ? "hudLayout:editingLandscape" : "hudLayout:editingPortrait")
+          }), (0, qK.jsx)(Si, {
+            ...nK
+          }), (0, qK.jsx)("div", {
             className: "HudLayoutHeading",
-            children: Bh("hudLayout:lookHeading")
-          }), (0, lh.jsx)(gB, {
-            colour: kh.hudKeyColour,
-            flushRef: ch,
-            previewApi: Sh
-          }), (0, lh.jsx)(Hh.i, {
-            name: Bh("hudLayout:opacity"),
-            min: Lh.f,
+            children: iK("hudLayout:lookHeading")
+          }), (0, qK.jsx)(oi, {
+            colour: AK.hudKeyColour,
+            flushRef: ZK,
+            previewApi: JK
+          }), (0, qK.jsx)(jK.d, {
+            name: iK("hudLayout:opacity"),
+            min: hK.f,
             max: 1,
             step: .05,
-            initValue: kh.hudKeyOpacity,
-            format: hh => `${Math.round(100*hh)}%`,
-            circleInfoText: Bh("hudLayout:opacityInfo"),
-            onChange: hh => {
-              var bh;
-              null === (bh = Sh.current) || void 0 === bh || bh.setKeyStyle({
-                hudKeyOpacity: hh
+            initValue: AK.hudKeyOpacity,
+            format: KK => `${Math.round(100*KK)}%`,
+            circleInfoText: iK("hudLayout:opacityInfo"),
+            onChange: KK => {
+              var wK;
+              null === (wK = JK.current) || void 0 === wK || wK.setKeyStyle({
+                hudKeyOpacity: KK
               })
             },
-            onChangeComplete: hh => {
-              (0, Lh.ab)(hh), (0, Yh.reportAnalyticsClick)({
+            onChangeComplete: KK => {
+              (0, hK.hb)(KK), (0, LK.reportAnalyticsClick)({
                 id: "hud_layout.edit",
                 value: "opacity"
               })
             }
-          }), (0, lh.jsx)(Hh.f, {
-            label: Bh("hudLayout:shape"),
-            options: Lh.H.map((hh => ({
-              value: hh,
-              label: Bh(`hudLayout:shape_${hh}`)
+          }), (0, qK.jsx)(jK.c, {
+            label: iK("hudLayout:shape"),
+            options: hK.J.map((KK => ({
+              value: KK,
+              label: iK(`hudLayout:shape_${KK}`)
             }))),
-            value: kh.hudShape,
-            onChange: hh => {
-              Ph((bh => ({
-                ...bh,
-                hudShape: hh
-              }))), (0, Yh.reportAnalyticsClick)({
+            value: AK.hudShape,
+            onChange: KK => {
+              TK((wK => ({
+                ...wK,
+                hudShape: KK
+              }))), (0, LK.reportAnalyticsClick)({
                 id: "hud_layout.shape",
-                value: hh
+                value: KK
               })
             }
-          }), (0, lh.jsx)("div", {
+          }), (0, qK.jsx)("div", {
             className: "HudLayoutHeading",
-            children: Bh("hudLayout:layoutHeading")
-          }), (0, lh.jsx)(UB, {
-            safe: Rh.hudSafe,
-            onCommit: hh => {
-              Ph((bh => (0, Lh.mb)(bh, vh, hh)))
+            children: iK("hudLayout:layoutHeading")
+          }), (0, qK.jsx)(ni, {
+            safe: QK.hudSafe,
+            onCommit: KK => {
+              TK((wK => (0, hK.zb)(wK, VK, KK)))
             },
-            onPreview: hh => {
-              var bh;
-              null === (bh = Sh.current) || void 0 === bh || bh.setSafe(hh)
+            onPreview: KK => {
+              var wK;
+              null === (wK = JK.current) || void 0 === wK || wK.setSafe(KK)
             }
-          }), (0, lh.jsx)(Hh.b, {
-            label: Bh("hudLayout:snapCentre"),
-            checked: kh.hudSnapCentre,
-            onClick: hh => {
-              (0, Lh.bb)(hh)
+          }), (0, qK.jsx)(jK.b, {
+            label: iK("hudLayout:snapCentre"),
+            checked: AK.hudSnapCentre,
+            onClick: KK => {
+              (0, hK.kb)(KK)
             },
-            circleInfoText: Bh("hudLayout:snapCentreInfo")
-          }), (0, lh.jsx)(nh.R, {
+            circleInfoText: iK("hudLayout:snapCentreInfo")
+          }), (0, qK.jsx)(WK.R, {
             className: "HudLayoutResetAll",
             analyticsClick: {
               id: "hud_layout.reset_all"
             },
             onClick: () => {
-              jh(!0)
+              yK(!0)
             },
-            children: Bh("hudLayout:resetAll")
+            children: iK("hudLayout:resetAll")
           })]
-        }), Dh && (0, lh.jsx)(uB, {
-          close: eh
+        }), xK && (0, qK.jsx)(ip, {
+          close: zK
         })]
       })
     }
 
-    function uB(hh) {
+    function ip(KK) {
       let {
-        close: bh
-      } = hh;
-      return (0, Sh.createPortal)((0, lh.jsx)(gh.d, {
-        close: bh,
+        close: wK
+      } = KK;
+      return (0, JK.createPortal)((0, qK.jsx)(dK.c, {
+        close: wK,
         disableExitButton: !0,
-        body: (0, lh.jsx)(gh.l, {
+        body: (0, qK.jsx)(dK.j, {
           title: "hudLayout:resetAllTitle",
           subtitle: "hudLayout:resetAllSubtitle",
           tone: "destructive",
           confirm: {
             text: "hudLayout:resetAllConfirm",
             onClick: () => {
-              bh(), (0, Lh.T)()
+              wK(), (0, hK.Y)()
             }
           },
           cancel: {
             text: "general:cancel",
-            onClick: bh
+            onClick: wK
           }
         })
-      }), (0, dB.e)())
+      }), (0, Ji.f)())
     }
 
-    function hx() {
+    function pp() {
       const {
-        t: hh
-      } = (0, xh.D)(), [bh, Bh] = (0, Vh.useState)(!1), kh = (0, Vh.useCallback)((() => {
-        Bh(!1)
+        t: KK
+      } = (0, pK.C)(), [wK, iK] = (0, aK.useState)(!1), AK = (0, aK.useCallback)((() => {
+        iK(!1)
       }), []);
-      return (0, lh.jsxs)(lh.Fragment, {
-        children: [(0, lh.jsx)(ah.b, {
+      return (0, qK.jsxs)(qK.Fragment, {
+        children: [(0, qK.jsx)(MK.b, {
           icon: "arrows-up-down-left-right",
-          title: hh("hudLayout:title"),
-          sub: hh("hudLayout:entrySub"),
+          title: KK("hudLayout:title"),
+          sub: KK("hudLayout:entrySub"),
           onClick: () => {
-            Bh(!0)
+            iK(!0)
           }
-        }), bh && (0, lh.jsx)(EB, {
-          onClose: kh
+        }), wK && (0, qK.jsx)(wp, {
+          onClose: AK
         })]
       })
     }
 
-    function bx() {
-      return (0, lh.jsxs)(lh.Fragment, {
-        children: [(0, lh.jsx)(hx, {}), (0, lh.jsxs)("div", {
+    function ap() {
+      return (0, qK.jsxs)(qK.Fragment, {
+        children: [(0, qK.jsx)(pp, {}), (0, qK.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [(0, lh.jsx)(dh, {}), (0, lh.jsx)(ih, {}), (0, lh.jsx)(mh.e, {}), (0, lh.jsx)(Jh, {})]
+          children: [(0, qK.jsx)(bK, {}), (0, qK.jsx)(IK, {}), (0, qK.jsx)(uK.e, {}), (0, qK.jsx)(DK, {})]
         })]
       })
     }
-    var Bx = Bh(13517),
-      xx = Bh(13511),
-      Vx = Bh(2240);
+    var Ap = iK(13793),
+      Xp = iK(13785),
+      Vp = iK(2337);
 
-    function kx() {
+    function rp() {
       const {
-        t: hh
-      } = (0, xh.D)(), bh = (0, Bx.p)(), Bh = xx.i.filter((hh => void 0 !== bh[hh])).length;
-      return (0, lh.jsx)("div", {
+        t: KK
+      } = (0, pK.C)(), wK = (0, Ap.p)(), iK = Xp.i.filter((KK => void 0 !== wK[KK])).length;
+      return (0, qK.jsx)("div", {
         className: "ControlsContainer QuickChatPhrasesSection",
-        children: (0, lh.jsxs)(Rx, {
-          title: hh("quickChat:settingsTitle"),
+        children: (0, qK.jsxs)(vp, {
+          title: KK("quickChat:settingsTitle"),
           defaultOpen: !1,
-          children: [xx.i.map(((hh, Bh) => (0, lh.jsx)(Ox, {
-            phraseKey: hh,
-            number: Bh + 1,
-            custom: bh[hh]
-          }, hh))), Bh > 1 && (0, lh.jsx)(nh.R, {
+          children: [Xp.i.map(((KK, iK) => (0, qK.jsx)(Qp, {
+            phraseKey: KK,
+            number: iK + 1,
+            custom: wK[KK]
+          }, KK))), iK > 1 && (0, qK.jsx)(WK.R, {
             className: "QuickChatPhrasesResetAll",
-            onClick: Bx.h,
-            children: hh("quickChat:resetAll")
+            onClick: Ap.f,
+            children: KK("quickChat:resetAll")
           })]
         })
       })
     }
 
-    function Ox(hh) {
+    function Qp(KK) {
       let {
-        phraseKey: bh,
-        number: Bh,
-        custom: kh
-      } = hh;
+        phraseKey: wK,
+        number: iK,
+        custom: AK
+      } = KK;
       const {
-        t: Oh
-      } = (0, xh.D)(), vh = Oh(bh), Zh = null !== kh && void 0 !== kh ? kh : vh, oh = (0, Vh.useRef)(null);
-      return (0, Vh.useEffect)((() => {
-        const hh = oh.current;
+        t: XK
+      } = (0, pK.C)(), VK = XK(wK), rK = null !== AK && void 0 !== AK ? AK : VK, UK = (0, aK.useRef)(null);
+      return (0, aK.useEffect)((() => {
+        const KK = UK.current;
         return () => {
-          var Bh;
-          hh && (null !== (Bh = (0, Bx.d)()[bh]) && void 0 !== Bh ? Bh : vh) === Zh && (0, Bx.n)(bh, hh.value, vh)
+          var iK;
+          KK && (null !== (iK = (0, Ap.c)()[wK]) && void 0 !== iK ? iK : VK) === rK && (0, Ap.n)(wK, KK.value, VK)
         }
-      }), [bh, vh, Zh]), (0, lh.jsxs)(Rh.c, {
+      }), [wK, VK, rK]), (0, qK.jsxs)(QK.d, {
         level: 3,
         surface: "panel",
         className: "ControlRow QuickChatPhraseRow",
         "data-replay-mask-input": !0,
-        children: [(0, lh.jsx)(Vx.b, {
-          domRef: oh,
+        children: [(0, qK.jsx)(Vp.d, {
+          domRef: UK,
           className: "QuickChatPhraseInput",
-          defaultValue: Zh,
-          maxLength: Zb.pc,
-          ariaLabel: Oh("quickChat:phraseNumber", {
-            number: Bh
+          defaultValue: rK,
+          maxLength: rw.tc,
+          ariaLabel: XK("quickChat:phraseNumber", {
+            number: iK
           }),
           onEnter: () => {
-            var hh;
-            null === (hh = oh.current) || void 0 === hh || hh.blur()
+            var KK;
+            null === (KK = UK.current) || void 0 === KK || KK.blur()
           },
           onBlur: () => {
-            var hh;
-            const Bh = oh.current;
-            Bh && ((0, Bx.n)(bh, Bh.value, vh), Bh.value = null !== (hh = (0, Bx.d)()[bh]) && void 0 !== hh ? hh : vh)
+            var KK;
+            const iK = UK.current;
+            iK && ((0, Ap.n)(wK, iK.value, VK), iK.value = null !== (KK = (0, Ap.c)()[wK]) && void 0 !== KK ? KK : VK)
           }
-        }, Zh), (0, lh.jsx)(nh._, {
+        }, rK), (0, qK.jsx)(WK._, {
           className: "QuickChatPhraseReset",
-          disabled: void 0 === kh,
-          ariaLabel: Oh("quickChat:resetPhrase", {
-            number: Bh
+          disabled: void 0 === AK,
+          ariaLabel: XK("quickChat:resetPhrase", {
+            number: iK
           }),
           onClick: () => {
-            (0, Bx.j)(bh)
+            (0, Ap.j)(wK)
           },
-          children: (0, lh.jsx)(Nh.b, {
+          children: (0, qK.jsx)(OK.b, {
             name: "rotate-left"
           })
         })]
       })
     }
-    var vx = Bh(7293);
+    var Wp = iK(7489);
 
-    function Zx() {
+    function Up() {
       const {
-        t: hh
-      } = (0, xh.D)(), {
-        isTouchScreen: bh,
-        clientEscMenuOptions: Bh,
-        gameState: Oh
-      } = (0, oh.m)(["isTouchScreen", "clientEscMenuOptions", "gameState"]), vh = (0, th.h)("ezBridging"), Zh = (0, th.h)("ezTowering"), Rh = "inGame" !== Oh || !0 === vh, fh = "inGame" !== Oh || !0 === Zh, [, Xh] = (0, Vh.useReducer)((hh => hh + 1), 0), mh = (0, Kh.g)(), [wh, Ch] = (0, Vh.useState)(vx.c);
-      return (0, lh.jsxs)("div", {
+        t: KK
+      } = (0, pK.C)(), {
+        isTouchScreen: wK,
+        clientEscMenuOptions: iK,
+        gameState: XK
+      } = (0, UK.t)(["isTouchScreen", "clientEscMenuOptions", "gameState"]), VK = (0, tK.h)("ezBridging"), rK = (0, tK.h)("ezTowering"), QK = "inGame" !== XK || !0 === VK, RK = "inGame" !== XK || !0 === rK, [, cK] = (0, aK.useReducer)((KK => KK + 1), 0), uK = (0, PK.e)(), [YK, gK] = (0, aK.useState)(Wp.h);
+      return (0, qK.jsxs)("div", {
         className: "SettingsMenuRightInner",
-        children: [mh && (0, lh.jsxs)("div", {
+        children: [uK && (0, qK.jsxs)("div", {
           className: "SettingBox SettingBoxWithButton",
-          children: [(0, lh.jsx)("div", {
-            children: hh("controller:settingsControlsNote")
-          }), (0, lh.jsx)(nh._, {
+          children: [(0, qK.jsx)("div", {
+            children: KK("controller:settingsControlsNote")
+          }), (0, qK.jsx)(WK._, {
             onClick: () => {
-              oh.d.set({
+              UK.e.set({
                 openSettingsCategory: "controller"
               })
             },
-            children: hh("controller:settingsOpenController")
+            children: KK("controller:settingsOpenController")
           })]
-        }), (0, Wh.isTouchscreen)() && !(0, Wh.isMobile)() && (0, lh.jsx)(Hh.b, {
-          label: hh("settingsMenu:useTouchControls"),
-          checked: wh,
-          onClick: hh => {
-            (0, vx.b)(hh), Ch(hh)
+        }), (0, vK.isTouchscreen)() && !(0, vK.isMobile)() && (0, qK.jsx)(jK.b, {
+          label: KK("settingsMenu:useTouchControls"),
+          checked: YK,
+          onClick: KK => {
+            (0, Wp.e)(KK), gK(KK)
           }
-        }), bh && (0, lh.jsx)(bx, {}), "mouseOnly" !== (0, Th.b)() && (0, lh.jsx)(Hh.i, {
-          name: hh("settingsMenu:touchscreenSensitivity"),
+        }), wK && (0, qK.jsx)(ap, {}), "mouseOnly" !== (0, sK.b)() && (0, qK.jsx)(jK.d, {
+          name: KK("settingsMenu:touchscreenSensitivity"),
           min: 1,
           max: 900,
           step: 1,
-          initValue: Bh.touchscreenSensitivity,
-          onChange: hh => {
-            oh.d.setClientEscMenuOptions({
-              touchscreenSensitivity: hh
+          initValue: iK.touchscreenSensitivity,
+          onChange: KK => {
+            UK.e.setClientEscMenuOptions({
+              touchscreenSensitivity: KK
             })
           }
-        }), !(0, Wh.isMobile)() && (0, lh.jsx)(Hh.i, {
-          name: hh("settingsMenu:mouseSensitivity"),
+        }), !(0, vK.isMobile)() && (0, qK.jsx)(jK.d, {
+          name: KK("settingsMenu:mouseSensitivity"),
           min: 1,
           max: 200,
           step: 1,
-          initValue: Bh.mouseSensitivity,
-          onChange: hh => {
-            oh.d.setClientEscMenuOptions({
-              mouseSensitivity: hh
+          initValue: iK.mouseSensitivity,
+          onChange: KK => {
+            UK.e.setClientEscMenuOptions({
+              mouseSensitivity: KK
             })
           }
-        }), (0, lh.jsxs)("div", {
+        }), (0, qK.jsxs)("div", {
           className: "SettingBoxGroup",
-          children: [Rh && (0, lh.jsx)(Hh.b, {
-            label: hh("settingsMenu:ezBridging"),
-            checked: Bh.ezBridging,
-            onClick: hh => {
-              oh.d.setClientEscMenuOptions({
-                ezBridging: hh
+          children: [QK && (0, qK.jsx)(jK.b, {
+            label: KK("settingsMenu:ezBridging"),
+            checked: iK.ezBridging,
+            onClick: KK => {
+              UK.e.setClientEscMenuOptions({
+                ezBridging: KK
               })
             },
-            circleInfoText: hh("settingsMenu:ezBridgingInfo")
-          }), fh && (0, lh.jsx)(Hh.b, {
-            label: hh("settingsMenu:ezTowering"),
-            checked: Bh.ezTowering,
-            onClick: hh => {
-              oh.d.setClientEscMenuOptions({
-                ezTowering: hh
+            circleInfoText: KK("settingsMenu:ezBridgingInfo")
+          }), RK && (0, qK.jsx)(jK.b, {
+            label: KK("settingsMenu:ezTowering"),
+            checked: iK.ezTowering,
+            onClick: KK => {
+              UK.e.setClientEscMenuOptions({
+                ezTowering: KK
               })
             },
-            circleInfoText: hh("settingsMenu:ezToweringInfo")
-          }), (0, lh.jsx)(Hh.b, {
-            label: hh("settingsMenu:disableBunnyHopping"),
-            checked: Bh.disableBunnyHopping,
-            onClick: hh => {
-              oh.d.setClientEscMenuOptions({
-                disableBunnyHopping: hh
+            circleInfoText: KK("settingsMenu:ezToweringInfo")
+          }), (0, qK.jsx)(jK.b, {
+            label: KK("settingsMenu:disableBunnyHopping"),
+            checked: iK.disableBunnyHopping,
+            onClick: KK => {
+              UK.e.setClientEscMenuOptions({
+                disableBunnyHopping: KK
               })
             }
-          }), (0, lh.jsx)(Hh.b, {
-            label: hh("settingsMenu:crouchToggle"),
-            checked: Bh.crouchIsToggle,
-            onClick: hh => {
-              oh.d.setClientEscMenuOptions({
-                crouchIsToggle: hh
+          }), (0, qK.jsx)(jK.b, {
+            label: KK("settingsMenu:crouchToggle"),
+            checked: iK.crouchIsToggle,
+            onClick: KK => {
+              UK.e.setClientEscMenuOptions({
+                crouchIsToggle: KK
               })
             },
-            circleInfoText: hh("settingsMenu:crouchToggleInfo")
-          }), (0, lh.jsx)(Hh.b, {
-            label: hh("settingsMenu:hideUiToggle"),
-            checked: Bh.hideUiIsToggle,
-            onClick: hh => {
-              oh.d.setClientEscMenuOptions({
-                hideUiIsToggle: hh
+            circleInfoText: KK("settingsMenu:crouchToggleInfo")
+          }), (0, qK.jsx)(jK.b, {
+            label: KK("settingsMenu:hideUiToggle"),
+            checked: iK.hideUiIsToggle,
+            onClick: KK => {
+              UK.e.setClientEscMenuOptions({
+                hideUiIsToggle: KK
               })
             },
-            circleInfoText: hh("settingsMenu:hideUiToggleInfo")
+            circleInfoText: KK("settingsMenu:hideUiToggleInfo")
           })]
-        }), (bh || mh) && (0, lh.jsx)(kx, {}), !(0, Wh.isMobile)() && (0, lh.jsxs)("div", {
+        }), (wK || uK) && (0, qK.jsx)(rp, {}), !(0, vK.isMobile)() && (0, qK.jsxs)("div", {
           className: "ControlsContainer",
-          children: [(0, lh.jsx)("div", {
+          children: [(0, qK.jsx)("div", {
             className: "SliderText",
-            children: hh("settingsMenu:keyBindings")
-          }), kh.g.map((bh => (0, lh.jsx)(Rx, {
-            title: hh(bh.name.translationKey, bh.name.params),
-            defaultOpen: kh.k.has(bh.id),
-            children: bh.actions.map((hh => (0, lh.jsx)(nx, {
-              noaAction: hh,
-              forceUpdate: Xh,
-              clashesWith: bh.clashesWith,
-              showPadGlyph: mh
-            }, hh)))
-          }, bh.name.translationKey))), (0, lh.jsx)(nh.R, {
+            children: KK("settingsMenu:keyBindings")
+          }), AK.g.map((wK => (0, qK.jsx)(vp, {
+            title: KK(wK.name.translationKey, wK.name.params),
+            defaultOpen: AK.i.has(wK.id),
+            children: wK.actions.map((KK => (0, qK.jsx)(sp, {
+              noaAction: KK,
+              forceUpdate: cK,
+              clashesWith: wK.clashesWith,
+              showPadGlyph: uK
+            }, KK)))
+          }, wK.name.translationKey))), (0, qK.jsx)(WK.R, {
             className: "ResetBindingsButton",
             onClick: () => {
-              (0, kh.I)(), Xh()
+              (0, AK.H)(), cK()
             },
-            children: hh("controls:resetBindings")
+            children: KK("controls:resetBindings")
           })]
         })]
       })
     }
 
-    function Rx(hh) {
+    function vp(KK) {
       let {
-        title: bh,
-        defaultOpen: Bh,
-        children: xh
-      } = hh;
-      const [kh, Oh] = (0, Vh.useState)(Bh);
-      return (0, lh.jsxs)("div", {
-        className: Zh()("ControlsSection", {
-          Collapsed: !kh
+        title: wK,
+        defaultOpen: iK,
+        children: pK
+      } = KK;
+      const [AK, XK] = (0, aK.useState)(iK);
+      return (0, qK.jsxs)("div", {
+        className: rK()("ControlsSection", {
+          Collapsed: !AK
         }),
-        children: [(0, lh.jsxs)("div", {
+        children: [(0, qK.jsxs)("div", {
           className: "ControlsSectionHeader",
           "data-pad-focusable": !0,
           onClick: () => {
-            Oh(!kh)
+            XK(!AK)
           },
-          children: [(0, lh.jsx)("div", {
+          children: [(0, qK.jsx)("div", {
             className: "ControlsSectionTitle",
-            children: bh
-          }), (0, lh.jsx)("div", {
+            children: wK
+          }), (0, qK.jsx)("div", {
             className: "ControlsSectionChevron",
             children: "\u25be"
           })]
-        }), kh && (0, lh.jsx)("div", {
+        }), AK && (0, qK.jsx)("div", {
           className: "ControlsSectionRows",
-          children: xh
+          children: pK
         })]
       })
     }
 
-    function nx(hh) {
+    function sp(KK) {
       let {
-        noaAction: bh,
-        forceUpdate: Bh,
-        clashesWith: vh,
-        showPadGlyph: oh
-      } = hh;
+        noaAction: wK,
+        forceUpdate: iK,
+        clashesWith: VK,
+        showPadGlyph: UK
+      } = KK;
       const {
-        t: Wh
-      } = (0, xh.D)(), Th = (0, Xh.e)(bh), [Hh, th] = (0, Vh.useState)(!1), [Kh, mh] = (0, Vh.useState)("controls:clickToEnterNewBinding"), [wh, Ch] = (0, Vh.useState)(null), [ih, Yh] = (0, Vh.useState)(null), Qh = (0, Vh.useRef)(null);
-      (0, Vh.useEffect)((() => {
-        Hh && Qh.current && Qh.current.focus()
-      }), [Hh]);
-      const Lh = kh.A[bh].filter((hh => Oh.h[hh]));
-      let ph = null;
-      const dh = [],
-        Ih = vh.flatMap((hh => {
-          var bh, Bh;
-          return null !== (bh = null === (Bh = kh.g.find((bh => bh.id === hh))) || void 0 === Bh ? void 0 : Bh.actions) && void 0 !== bh ? bh : []
+        t: vK
+      } = (0, pK.C)(), sK = (0, cK.e)(wK), [jK, tK] = (0, aK.useState)(!1), [PK, uK] = (0, aK.useState)("controls:clickToEnterNewBinding"), [YK, gK] = (0, aK.useState)(null), [IK, LK] = (0, aK.useState)(null), HK = (0, aK.useRef)(null);
+      (0, aK.useEffect)((() => {
+        jK && HK.current && HK.current.focus()
+      }), [jK]);
+      const hK = AK.A[wK].filter((KK => XK.k[KK]));
+      let NK = null;
+      const bK = [],
+        CK = VK.flatMap((KK => {
+          var wK, iK;
+          return null !== (wK = null === (iK = AK.g.find((wK => wK.id === KK))) || void 0 === iK ? void 0 : iK.actions) && void 0 !== wK ? wK : []
         }));
-      for (const xh of Ih) {
-        if (xh === bh) continue;
-        const hh = kh.A[xh];
-        for (const bh of hh) Lh.includes(bh) && dh.push(Wh(kh.C[xh].translationKey, kh.C[xh].params))
+      for (const pK of CK) {
+        if (pK === wK) continue;
+        const KK = AK.A[pK];
+        for (const wK of KK) hK.includes(wK) && bK.push(vK(AK.B[pK].translationKey, AK.B[pK].params))
       }
-      dh.length > 0 && (ph = Wh("controls:sharedBindingsWarning") + " ", ph += dh.join(", "));
-      const Jh = () => {
-          th(!1), Ch(null), mh("controls:clickToEnterNewBinding"), Yh(null)
+      bK.length > 0 && (NK = vK("controls:sharedBindingsWarning") + " ", NK += bK.join(", "));
+      const DK = () => {
+          tK(!1), gK(null), uK("controls:clickToEnterNewBinding"), LK(null)
         },
-        Sh = () => "BindingInput_" + bh;
-      return (0, lh.jsxs)(Rh.c, {
+        JK = () => "BindingInput_" + wK;
+      return (0, qK.jsxs)(QK.d, {
         level: 3,
         surface: "panel",
-        className: Zh()("ControlRow", {
-          WarningBorder: null !== ph
+        className: rK()("ControlRow", {
+          WarningBorder: null !== NK
         }),
-        children: [(0, lh.jsxs)("div", {
+        children: [(0, qK.jsxs)("div", {
           className: "ControlRowInner",
-          children: [(0, lh.jsxs)("div", {
+          children: [(0, qK.jsxs)("div", {
             className: "ControlName",
-            children: [Wh(kh.C[bh].translationKey, kh.C[bh].params), oh && Th && (0, lh.jsx)(fh.b, {
-              glyph: Th,
+            children: [vK(AK.B[wK].translationKey, AK.B[wK].params), UK && sK && (0, qK.jsx)(RK.c, {
+              glyph: sK,
               className: "ControlPadGlyph"
             })]
-          }), (0, lh.jsxs)("div", {
+          }), (0, qK.jsxs)("div", {
             className: "ControlBindingsContainer",
-            children: [(0, lh.jsxs)("div", {
+            children: [(0, qK.jsxs)("div", {
               className: "ControlBindingsList",
-              children: [Lh.map((hh => (0, lh.jsxs)("div", {
+              children: [hK.map((KK => (0, qK.jsxs)("div", {
                 className: "ControlBinding",
-                children: [(0, lh.jsx)("div", {
-                  children: (0, kh.n)(hh)
-                }), (0, lh.jsx)("div", {
+                children: [(0, qK.jsx)("div", {
+                  children: (0, AK.n)(KK)
+                }), (0, qK.jsx)("div", {
                   className: "ControlBindingRemoveIcon",
                   "data-pad-focusable": !0,
                   onClick: () => {
-                    const xh = (0, kh.G)(bh, hh);
-                    xh.isError() ? Yh(xh.asError().message) : Yh(null), Bh()
+                    const pK = (0, AK.D)(wK, KK);
+                    pK.isError() ? LK(pK.asError().message) : LK(null), iK()
                   },
                   children: "\xd7"
                 })]
-              }, hh))), !Hh && (0, lh.jsx)("div", {
+              }, KK))), !jK && (0, qK.jsx)("div", {
                 className: "ControlBinding ControlBindingAdd",
                 "data-click-sound": "on",
                 onClick: () => {
-                  th(!0), Yh(null)
+                  tK(!0), LK(null)
                 },
-                children: (0, lh.jsx)("div", {
+                children: (0, qK.jsx)("div", {
                   className: "ControlBindingAddIcon",
                   children: "+"
                 })
               })]
-            }), Hh && (0, lh.jsxs)("div", {
+            }), jK && (0, qK.jsxs)("div", {
               className: "ControlBindingAddInput",
-              children: [(0, lh.jsxs)("div", {
+              children: [(0, qK.jsxs)("div", {
                 className: "InputContainer",
-                children: [(0, lh.jsx)("div", {
+                children: [(0, qK.jsx)("div", {
                   className: "InputOverlay",
-                  children: wh ? (0, kh.n)(wh) : (0, lh.jsx)("div", {
+                  children: YK ? (0, AK.n)(YK) : (0, qK.jsx)("div", {
                     className: "InputOverlayPlaceholder",
-                    children: Wh(Kh)
+                    children: vK(PK)
                   })
-                }), (0, lh.jsx)("input", {
-                  ref: Qh,
-                  id: Sh(),
+                }), (0, qK.jsx)("input", {
+                  ref: HK,
+                  id: JK(),
                   "data-pad-no-osk": !0,
                   defaultValue: "",
-                  onKeyDown: hh => {
-                    if ("Escape" === hh.code) return Jh(), hh.preventDefault(), void hh.stopPropagation();
-                    const bh = hh.code;
-                    Oh.c.includes(bh) ? (Yh(null), Ch(bh)) : (Yh("controls:keyIsReserved"), Ch(null)), hh.preventDefault(), hh.stopPropagation()
+                  onKeyDown: KK => {
+                    if ("Escape" === KK.code) return DK(), KK.preventDefault(), void KK.stopPropagation();
+                    const wK = KK.code;
+                    XK.e.includes(wK) ? (LK(null), gK(wK)) : (LK("controls:keyIsReserved"), gK(null)), KK.preventDefault(), KK.stopPropagation()
                   },
-                  onMouseDown: hh => {
-                    const bh = "Mouse" + (hh.button + 1);
-                    document.activeElement && document.activeElement.id === Sh() ? Oh.c.includes(bh) ? (Yh(null), Ch(bh)) : (Yh("controls:keyIsReserved"), Ch(null)) : mh("controls:enterNewBinding"), hh.stopPropagation()
+                  onMouseDown: KK => {
+                    const wK = "Mouse" + (KK.button + 1);
+                    document.activeElement && document.activeElement.id === JK() ? XK.e.includes(wK) ? (LK(null), gK(wK)) : (LK("controls:keyIsReserved"), gK(null)) : uK("controls:enterNewBinding"), KK.stopPropagation()
                   },
                   onBlur: () => {
-                    mh("controls:clickToEnterNewBinding")
+                    uK("controls:clickToEnterNewBinding")
                   }
                 })]
-              }), (0, lh.jsx)(nh.c, {
-                onPointerDown: hh => {
-                  hh.preventDefault()
+              }), (0, qK.jsx)(WK.f, {
+                onPointerDown: KK => {
+                  KK.preventDefault()
                 },
                 onClick: () => {
-                  (0, kh.c)(bh, wh), Bh(), Jh()
+                  (0, AK.e)(wK, YK), iK(), DK()
                 },
                 className: "ControlBindingAddButton",
-                disabled: null === wh,
-                children: Wh("general:add")
-              }), (0, lh.jsx)("div", {
+                disabled: null === YK,
+                children: vK("general:add")
+              }), (0, qK.jsx)("div", {
                 className: "ControlBindingAddCancel",
                 "data-click-sound": "on",
                 onClick: () => {
-                  Jh()
+                  DK()
                 },
                 children: "\xd7"
               })]
-            }), ih && (0, lh.jsx)("div", {
+            }), IK && (0, qK.jsx)("div", {
               className: "ControlBindingError",
-              children: Wh(ih)
+              children: vK(IK)
             })]
           })]
-        }), ph && (0, lh.jsx)("div", {
+        }), NK && (0, qK.jsx)("div", {
           className: "ControlRowWarning",
-          children: ph
+          children: NK
         })]
       })
     }
   },
-  13669: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      b: () => Oh
+  13921: (KK, wK, iK) => {
+    iK.d(wK, {
+      b: () => XK
     });
-    var xh = Bh(52),
-      Vh = Bh(1835),
-      kh = Bh(1364);
-    const Oh = (0, xh.forwardRef)((function(hh, bh) {
+    var pK = iK(59),
+      aK = iK(1884),
+      AK = iK(1368);
+    const XK = (0, pK.forwardRef)((function(KK, wK) {
       let {
-        icon: Bh,
-        title: xh,
-        sub: Oh,
-        expanded: vh,
-        onClick: Zh
-      } = hh;
-      return (0, kh.jsxs)("button", {
-        ref: bh,
+        icon: iK,
+        title: pK,
+        sub: XK,
+        expanded: VK,
+        onClick: rK
+      } = KK;
+      return (0, AK.jsxs)("button", {
+        ref: wK,
         type: "button",
         className: "SettingBox SettingBoxFeatured FeaturedSettingsEntry",
-        "aria-expanded": vh,
-        onClick: Zh,
-        children: [(0, kh.jsx)(Vh.b, {
-          name: Bh,
+        "aria-expanded": VK,
+        onClick: rK,
+        children: [(0, AK.jsx)(aK.b, {
+          name: iK,
           className: "FeaturedSettingsEntryIcon"
-        }), (0, kh.jsxs)("span", {
+        }), (0, AK.jsxs)("span", {
           className: "FeaturedSettingsEntryText",
-          children: [(0, kh.jsx)("span", {
+          children: [(0, AK.jsx)("span", {
             className: "FeaturedSettingsEntryTitle",
-            children: xh
-          }), (0, kh.jsx)("span", {
+            children: pK
+          }), (0, AK.jsx)("span", {
             className: "FeaturedSettingsEntrySub",
-            children: Oh
+            children: XK
           })]
-        }), (0, kh.jsx)("span", {
+        }), (0, AK.jsx)("span", {
           className: "FeaturedSettingsEntryChevron",
           children: "\u25be"
         })]
       })
     }))
   },
-  13675: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => Oh
+  13924: (KK, wK, iK) => {
+    iK.d(wK, {
+      b: () => XK
     });
-    var xh = Bh(1326),
-      Vh = Bh.n(xh),
-      kh = Bh(1364);
+    var pK = iK(1340),
+      aK = iK.n(pK),
+      AK = iK(1368);
 
-    function Oh(hh) {
+    function XK(KK) {
       let {
-        label: bh,
-        value: Bh,
-        swatches: xh,
-        customLabel: Oh,
-        onChange: vh
-      } = hh;
-      const Zh = !xh.some((hh => hh.colour === Bh));
-      return (0, kh.jsxs)("div", {
+        label: wK,
+        value: iK,
+        swatches: pK,
+        customLabel: XK,
+        onChange: VK
+      } = KK;
+      const rK = !pK.some((KK => KK.colour === iK));
+      return (0, AK.jsxs)("div", {
         className: "SettingBox SettingsColourRow",
-        children: [(0, kh.jsx)("div", {
+        children: [(0, AK.jsx)("div", {
           className: "SliderText",
-          children: bh
-        }), (0, kh.jsxs)("div", {
+          children: wK
+        }), (0, AK.jsxs)("div", {
           className: "SettingsSwatches",
           role: "radiogroup",
-          "aria-label": bh,
-          children: [xh.map((hh => (0, kh.jsx)("button", {
+          "aria-label": wK,
+          children: [pK.map((KK => (0, AK.jsx)("button", {
             type: "button",
             role: "radio",
-            "aria-checked": hh.colour === Bh,
-            "aria-label": hh.label,
+            "aria-checked": KK.colour === iK,
+            "aria-label": KK.label,
             "data-pad-focusable": !0,
-            className: Vh()("SettingsSwatch", {
-              Selected: hh.colour === Bh
+            className: aK()("SettingsSwatch", {
+              Selected: KK.colour === iK
             }),
             style: {
-              background: hh.colour
+              background: KK.colour
             },
             onClick: () => {
-              vh(hh.colour)
+              VK(KK.colour)
             }
-          }, hh.colour))), (0, kh.jsx)("label", {
-            className: Vh()("SettingsSwatch SettingsSwatchCustom", {
-              Selected: Zh
+          }, KK.colour))), (0, AK.jsx)("label", {
+            className: aK()("SettingsSwatch SettingsSwatchCustom", {
+              Selected: rK
             }),
-            style: Zh ? {
-              background: Bh
+            style: rK ? {
+              background: iK
             } : void 0,
-            title: Oh,
+            title: XK,
             "data-pad-focusable": !0,
-            children: (0, kh.jsx)("input", {
+            children: (0, AK.jsx)("input", {
               type: "color",
-              "aria-label": Oh,
-              value: Bh,
-              onChange: hh => {
-                vh(hh.target.value)
+              "aria-label": XK,
+              value: iK,
+              onChange: KK => {
+                VK(KK.target.value)
               }
             })
           })]
@@ -3218,280 +3218,280 @@ export const modules = {
       })
     }
   },
-  10949: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      b: () => Xh,
-      f: () => ih,
-      i: () => Kh,
-      m: () => Ch
+  11264: (KK, wK, iK) => {
+    iK.d(wK, {
+      b: () => cK,
+      c: () => IK,
+      d: () => PK,
+      e: () => gK
     });
-    var xh = Bh(52),
-      Vh = Bh(10954),
-      kh = Bh(7290),
-      Oh = Bh(1815),
-      vh = Bh(5662),
-      Zh = Bh(1326),
-      Rh = Bh.n(Zh),
-      nh = Bh(19),
-      oh = Bh(2129),
-      Wh = Bh(1804),
-      Th = Bh(2374),
-      Hh = Bh(10945),
-      th = Bh(10981),
-      fh = Bh(1364);
+    var pK = iK(59),
+      aK = iK(11268),
+      AK = iK(7487),
+      XK = iK(1862),
+      VK = iK(5819),
+      rK = iK(1340),
+      QK = iK.n(rK),
+      WK = iK(26),
+      UK = iK(2190),
+      vK = iK(1854),
+      sK = iK(2477),
+      jK = iK(11262),
+      tK = iK(11284),
+      RK = iK(1368);
 
-    function Xh(hh) {
+    function cK(KK) {
       let {
-        label: bh,
-        onClick: Bh,
-        checked: xh,
-        circleInfoText: Vh,
-        className: vh,
-        disabled: Zh,
-        note: nh
-      } = hh;
-      return (0, fh.jsxs)("div", {
-        "aria-disabled": Zh || void 0,
+        label: wK,
+        onClick: iK,
+        checked: pK,
+        circleInfoText: aK,
+        className: VK,
+        disabled: rK,
+        note: WK
+      } = KK;
+      return (0, RK.jsxs)("div", {
+        "aria-disabled": rK || void 0,
         "data-pad-focusable": !0,
-        className: Rh()("SettingBox CheckboxContainer", {
-          [vh]: vh,
-          SettingBoxDisabled: Zh
+        className: QK()("SettingBox CheckboxContainer", {
+          [VK]: VK,
+          SettingBoxDisabled: rK
         }),
         onClick: () => {
-          Zh || Bh(!xh)
+          rK || iK(!pK)
         },
-        children: [(0, fh.jsxs)("div", {
+        children: [(0, RK.jsxs)("div", {
           className: "CheckboxInputAndText",
-          children: [(0, fh.jsx)("label", {
+          children: [(0, RK.jsx)("label", {
             className: "CheckboxClickableLabel",
-            children: (0, fh.jsx)(kh.c, {
+            children: (0, RK.jsx)(AK.d, {
               className: "SettingsCheckbox",
-              checked: xh,
-              disabled: Zh,
+              checked: pK,
+              disabled: rK,
               onChange: () => {}
             })
-          }), (0, fh.jsxs)("div", {
+          }), (0, RK.jsxs)("div", {
             className: "CheckboxText",
-            children: [bh, Vh && (0, fh.jsx)("span", {
-              onClick: hh => hh.stopPropagation(),
-              children: (0, fh.jsx)(Oh.b, {
+            children: [wK, aK && (0, RK.jsx)("span", {
+              onClick: KK => KK.stopPropagation(),
+              children: (0, RK.jsx)(XK.b, {
                 className: "SettingsTextInputCircleInfo",
-                hoverInfo: Vh
+                hoverInfo: aK
               })
             })]
           })]
-        }), nh && (0, fh.jsx)("div", {
+        }), WK && (0, RK.jsx)("div", {
           className: "SettingNote",
-          children: nh
+          children: WK
         })]
       })
     }
 
-    function Kh(hh) {
+    function PK(KK) {
       let {
-        name: bh,
-        onChange: Bh,
-        min: Vh,
-        max: kh,
-        step: vh,
-        initValue: Zh,
-        circleInfoText: nh,
-        format: oh,
-        formatLabel: Wh = oh,
-        className: Th,
-        padStep: Hh,
-        disabled: th = !1,
-        selectableMax: Xh,
-        cappedNote: Kh,
-        cappedNoteOnPush: mh = !1,
-        note: wh,
-        onChangeComplete: Ch,
-        labelAction: ih
-      } = hh;
-      const [Yh, Qh] = (0, xh.useState)(Zh), Lh = (0, xh.useRef)(Zh), [ph, dh] = (0, xh.useState)(!1);
-      (0, xh.useEffect)((() => {
-        Zh !== Lh.current && dh(!1), Lh.current = Zh, Qh(Zh)
-      }), [Zh]), (0, xh.useEffect)((() => {
-        dh(!1)
-      }), [Xh]);
-      const Ih = void 0 !== Xh && Xh < kh,
-        Jh = Ih ? {
-          "--slider-selectable": (Xh - Vh) / (kh - Vh)
+        name: wK,
+        onChange: iK,
+        min: aK,
+        max: AK,
+        step: VK,
+        initValue: rK,
+        circleInfoText: WK,
+        format: UK,
+        formatLabel: vK = UK,
+        className: sK,
+        padStep: jK,
+        disabled: tK = !1,
+        selectableMax: cK,
+        cappedNote: PK,
+        cappedNoteOnPush: uK = !1,
+        note: YK,
+        onChangeComplete: gK,
+        labelAction: IK
+      } = KK;
+      const [LK, HK] = (0, pK.useState)(rK), hK = (0, pK.useRef)(rK), [NK, bK] = (0, pK.useState)(!1);
+      (0, pK.useEffect)((() => {
+        rK !== hK.current && bK(!1), hK.current = rK, HK(rK)
+      }), [rK]), (0, pK.useEffect)((() => {
+        bK(!1)
+      }), [cK]);
+      const CK = void 0 !== cK && cK < AK,
+        DK = CK ? {
+          "--slider-selectable": (cK - aK) / (AK - aK)
         } : void 0,
-        Sh = Ih && Kh && (!mh || ph) ? Kh : wh,
-        ah = (0, fh.jsxs)("div", {
+        JK = CK && PK && (!uK || NK) ? PK : YK,
+        MK = (0, RK.jsxs)("div", {
           className: "SliderText",
-          children: [`${bh}: ${Wh?Wh(Yh):Yh}`, nh && (0, fh.jsx)(Oh.b, {
+          children: [`${wK}: ${vK?vK(LK):LK}`, WK && (0, RK.jsx)(XK.b, {
             className: "SettingsTextInputCircleInfo",
-            hoverInfo: nh
+            hoverInfo: WK
           })]
         });
-      return (0, fh.jsxs)("div", {
-        className: Rh()("SettingBox SettingsSliderDiv", {
-          [Th]: Th,
-          SettingBoxDisabled: th,
-          SliderCapped: Ih
+      return (0, RK.jsxs)("div", {
+        className: QK()("SettingBox SettingsSliderDiv", {
+          [sK]: sK,
+          SettingBoxDisabled: tK,
+          SliderCapped: CK
         }),
-        style: Jh,
-        children: [void 0 === ih && ah, void 0 !== ih && (0, fh.jsxs)("div", {
+        style: DK,
+        children: [void 0 === IK && MK, void 0 !== IK && (0, RK.jsxs)("div", {
           className: "SliderHeader",
-          children: [ah, ih]
-        }), (0, fh.jsx)("div", {
+          children: [MK, IK]
+        }), (0, RK.jsx)("div", {
           className: "SliderDiv",
-          children: (0, fh.jsx)(lh, {
-            value: Yh,
-            min: Vh,
-            max: kh,
-            step: vh,
-            onChange: hh => {
-              if (Ih && hh > Xh && dh(!0), Ih && hh >= Xh && Yh === Xh) return;
-              const bh = Ih ? Math.min(hh, Xh) : hh;
-              Ih && bh < Xh && dh(!1), Lh.current = bh, Qh(bh), Bh(bh)
+          children: (0, RK.jsx)(qK, {
+            value: LK,
+            min: aK,
+            max: AK,
+            step: VK,
+            onChange: KK => {
+              if (CK && KK > cK && bK(!0), CK && KK >= cK && LK === cK) return;
+              const wK = CK ? Math.min(KK, cK) : KK;
+              CK && wK < cK && bK(!1), hK.current = wK, HK(wK), iK(wK)
             },
-            onChangeComplete: Ch && (() => {
-              Ch(Lh.current)
+            onChangeComplete: gK && (() => {
+              gK(hK.current)
             }),
-            format: oh,
-            padStep: Hh,
-            disabled: th
+            format: UK,
+            padStep: jK,
+            disabled: tK
           })
-        }), Sh && (0, fh.jsx)("div", {
+        }), JK && (0, RK.jsx)("div", {
           className: "SettingNote",
-          children: Sh
+          children: JK
         })]
       })
     }
-    const mh = new Set(["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"]);
+    const uK = new Set(["ArrowLeft", "ArrowRight", "ArrowUp", "ArrowDown"]);
 
-    function wh(hh) {
-      var bh;
-      return (null !== (bh = String(hh).split(".")[1]) && void 0 !== bh ? bh : "").length
+    function YK(KK) {
+      var wK;
+      return (null !== (wK = String(KK).split(".")[1]) && void 0 !== wK ? wK : "").length
     }
 
-    function lh(hh) {
+    function qK(KK) {
       let {
-        value: bh,
-        min: Bh,
-        max: kh,
-        step: Oh,
-        onChange: vh,
-        orientation: Zh,
-        reverse: Rh,
-        setIsChanging: nh,
-        tooltip: oh,
-        labels: Wh,
-        handleLabel: Th,
-        format: Xh,
-        onChangeStart: Kh,
-        onChangeComplete: lh,
-        padStep: Ch,
-        disabled: ih = !1
-      } = hh;
-      const Yh = (0, xh.useRef)(null),
-        Qh = (0, xh.useRef)(null);
-      (0, xh.useLayoutEffect)((() => {
-        var hh, bh, Bh;
-        const xh = null !== (hh = null === (bh = Yh.current) || void 0 === bh ? void 0 : bh.querySelector(".rangeslider")) && void 0 !== hh ? hh : null;
-        null === xh || void 0 === xh || xh.setAttribute("data-pad-slider", ""), null === xh || void 0 === xh || xh.setAttribute("data-pad-focusable", ""), null === xh || void 0 === xh || null === (Bh = xh.querySelector(".rangeslider__handle")) || void 0 === Bh || Bh.setAttribute("data-pad-slider-handle", ""), Qh.current = xh
-      }), []), (0, xh.useLayoutEffect)((() => {
-        var hh, bh;
-        ih ? null === (hh = Qh.current) || void 0 === hh || hh.setAttribute("aria-disabled", "true") : null === (bh = Qh.current) || void 0 === bh || bh.removeAttribute("aria-disabled")
-      }), [ih]);
-      const Lh = Math.max(wh(Oh), wh(Bh)),
-        ph = hh => {
-          if (hh >= kh) return kh;
-          if (hh <= Bh) return Bh;
-          const bh = Number((Math.round((hh - Bh) / Oh) * Oh + Bh).toFixed(Lh));
-          return Math.min(kh, Math.max(Bh, bh))
+        value: wK,
+        min: iK,
+        max: AK,
+        step: XK,
+        onChange: VK,
+        orientation: rK,
+        reverse: QK,
+        setIsChanging: WK,
+        tooltip: UK,
+        labels: vK,
+        handleLabel: sK,
+        format: cK,
+        onChangeStart: PK,
+        onChangeComplete: qK,
+        padStep: gK,
+        disabled: IK = !1
+      } = KK;
+      const LK = (0, pK.useRef)(null),
+        HK = (0, pK.useRef)(null);
+      (0, pK.useLayoutEffect)((() => {
+        var KK, wK, iK;
+        const pK = null !== (KK = null === (wK = LK.current) || void 0 === wK ? void 0 : wK.querySelector(".rangeslider")) && void 0 !== KK ? KK : null;
+        null === pK || void 0 === pK || pK.setAttribute("data-pad-slider", ""), null === pK || void 0 === pK || pK.setAttribute("data-pad-focusable", ""), null === pK || void 0 === pK || null === (iK = pK.querySelector(".rangeslider__handle")) || void 0 === iK || iK.setAttribute("data-pad-slider-handle", ""), HK.current = pK
+      }), []), (0, pK.useLayoutEffect)((() => {
+        var KK, wK;
+        IK ? null === (KK = HK.current) || void 0 === KK || KK.setAttribute("aria-disabled", "true") : null === (wK = HK.current) || void 0 === wK || wK.removeAttribute("aria-disabled")
+      }), [IK]);
+      const hK = Math.max(YK(XK), YK(iK)),
+        NK = KK => {
+          if (KK >= AK) return AK;
+          if (KK <= iK) return iK;
+          const wK = Number((Math.round((KK - iK) / XK) * XK + iK).toFixed(hK));
+          return Math.min(AK, Math.max(iK, wK))
         },
-        dh = (0, xh.useRef)(lh);
-      dh.current = lh, (0, xh.useEffect)((() => {
-        const hh = Yh.current;
-        if (!hh) return;
-        const bh = hh => {
-          var bh;
-          mh.has(hh.key) && (null === (bh = dh.current) || void 0 === bh || bh.call(dh))
+        bK = (0, pK.useRef)(qK);
+      bK.current = qK, (0, pK.useEffect)((() => {
+        const KK = LK.current;
+        if (!KK) return;
+        const wK = KK => {
+          var wK;
+          uK.has(KK.key) && (null === (wK = bK.current) || void 0 === wK || wK.call(bK))
         };
-        return hh.addEventListener("keyup", bh), () => {
-          hh.removeEventListener("keyup", bh)
+        return KK.addEventListener("keyup", wK), () => {
+          KK.removeEventListener("keyup", wK)
         }
       }), []);
-      const Ih = (0, xh.useRef)(null),
-        Jh = (0, xh.useRef)((() => {}));
-      Jh.current = () => {
-        null === nh || void 0 === nh || nh(!1), null === lh || void 0 === lh || lh()
-      }, (0, xh.useLayoutEffect)((() => {
-        const hh = Ih.current,
-          bh = Yh.current;
-        let Bh = !1;
-        const xh = () => {
-            hh.state.active && hh.handleEnd()
+      const CK = (0, pK.useRef)(null),
+        DK = (0, pK.useRef)((() => {}));
+      DK.current = () => {
+        null === WK || void 0 === WK || WK(!1), null === qK || void 0 === qK || qK()
+      }, (0, pK.useLayoutEffect)((() => {
+        const KK = CK.current,
+          wK = LK.current;
+        let iK = !1;
+        const pK = () => {
+            KK.state.active && KK.handleEnd()
           },
-          Vh = hh => {
-            Bh = Array.from(hh.touches).some((hh => hh.target instanceof Node && bh.contains(hh.target))), "touchcancel" !== hh.type || Bh || xh()
+          aK = KK => {
+            iK = Array.from(KK.touches).some((KK => KK.target instanceof Node && wK.contains(KK.target))), "touchcancel" !== KK.type || iK || pK()
           },
-          kh = () => {
-            Bh || document.hasFocus() || xh()
+          AK = () => {
+            iK || document.hasFocus() || pK()
           },
-          Oh = hh => {
-            Bh || hh.buttons !== 1 << [0, 2, 1][hh.button] || xh()
+          XK = KK => {
+            iK || KK.buttons !== 1 << [0, 2, 1][KK.button] || pK()
           };
-        return bh.addEventListener("touchstart", Vh, !0), bh.addEventListener("touchend", Vh, !0), bh.addEventListener("touchcancel", Vh, !0), window.addEventListener("blur", kh), document.addEventListener("mousedown", Oh, !0), () => {
-          bh.removeEventListener("touchstart", Vh, !0), bh.removeEventListener("touchend", Vh, !0), bh.removeEventListener("touchcancel", Vh, !0), window.removeEventListener("blur", kh), document.removeEventListener("mousedown", Oh, !0), document.removeEventListener("mousemove", hh.handleDrag), document.removeEventListener("mouseup", hh.handleEnd), hh.state.active && Jh.current()
+        return wK.addEventListener("touchstart", aK, !0), wK.addEventListener("touchend", aK, !0), wK.addEventListener("touchcancel", aK, !0), window.addEventListener("blur", AK), document.addEventListener("mousedown", XK, !0), () => {
+          wK.removeEventListener("touchstart", aK, !0), wK.removeEventListener("touchend", aK, !0), wK.removeEventListener("touchcancel", aK, !0), window.removeEventListener("blur", AK), document.removeEventListener("mousedown", XK, !0), document.removeEventListener("mousemove", KK.handleDrag), document.removeEventListener("mouseup", KK.handleEnd), KK.state.active && DK.current()
         }
       }), []);
-      const Sh = (0, xh.useRef)(!1);
-      return (0, Hh.c)(Qh, {
-        adjust: hh => {
-          if (ih) return;
-          const xh = null !== Ch && void 0 !== Ch ? Ch : Math.max(Oh, Math.round((kh - Bh) / 20 / Oh) * Oh),
-            Vh = ph(bh + hh * xh * (Rh ? -1 : 1));
-          Vh !== bh && (null === Kh || void 0 === Kh || Kh(), vh(Vh), null === lh || void 0 === lh || lh())
+      const JK = (0, pK.useRef)(!1);
+      return (0, jK.g)(HK, {
+        adjust: KK => {
+          if (IK) return;
+          const pK = null !== gK && void 0 !== gK ? gK : Math.max(XK, Math.round((AK - iK) / 20 / XK) * XK),
+            aK = NK(wK + KK * pK * (QK ? -1 : 1));
+          aK !== wK && (null === PK || void 0 === PK || PK(), VK(aK), null === qK || void 0 === qK || qK())
         },
-        setFraction: hh => {
-          if (ih) return;
-          const xh = ph(Bh + (Rh ? 1 - hh : hh) * (kh - Bh));
-          xh !== bh && (Sh.current || (Sh.current = !0, null === Kh || void 0 === Kh || Kh()), vh(xh))
+        setFraction: KK => {
+          if (IK) return;
+          const pK = NK(iK + (QK ? 1 - KK : KK) * (AK - iK));
+          pK !== wK && (JK.current || (JK.current = !0, null === PK || void 0 === PK || PK()), VK(pK))
         },
         endDrag: () => {
-          Sh.current && (Sh.current = !1, null === lh || void 0 === lh || lh())
+          JK.current && (JK.current = !1, null === qK || void 0 === qK || qK())
         }
-      }), (0, fh.jsx)("div", {
-        ref: Yh,
+      }), (0, RK.jsx)("div", {
+        ref: LK,
         style: {
           display: "contents"
         },
-        ...th.c,
-        children: (0, fh.jsx)(Vh.e, {
-          ref: Ih,
-          value: bh,
-          min: Bh,
-          max: kh,
-          step: Oh,
-          onChange: (hh, bh) => {
-            if ("keydown" !== bh.type) {
-              if ("mousemove" === bh.type && 0 === bh.buttons) return void Ih.current.handleEnd();
-              if (Ih.current.state.limit <= 0) return
+        ...tK.c,
+        children: (0, RK.jsx)(aK.c, {
+          ref: CK,
+          value: wK,
+          min: iK,
+          max: AK,
+          step: XK,
+          onChange: (KK, wK) => {
+            if ("keydown" !== wK.type) {
+              if ("mousemove" === wK.type && 0 === wK.buttons) return void CK.current.handleEnd();
+              if (CK.current.state.limit <= 0) return
             }
-            vh(ph(hh))
+            VK(NK(KK))
           },
-          orientation: Zh,
-          reverse: Rh,
-          tooltip: oh,
-          labels: Wh,
-          handleLabel: Th,
-          format: Xh,
+          orientation: rK,
+          reverse: QK,
+          tooltip: UK,
+          labels: vK,
+          handleLabel: sK,
+          format: cK,
           onChangeStart: () => {
-            null === Kh || void 0 === Kh || Kh(), null === nh || void 0 === nh || nh(!0)
+            null === PK || void 0 === PK || PK(), null === WK || void 0 === WK || WK(!0)
           },
           onChangeComplete: () => {
-            Jh.current()
+            DK.current()
           }
         })
       })
     }
-    async function Ch() {
-      const hh = Wh.NotificationProvider.showPromptPopup({
+    async function gK() {
+      const KK = vK.NotificationProvider.showPromptPopup({
         title: "settingsMenu:reloadPagePopupTitle",
         subtitle: "settingsMenu:reloadPagePopupSubtitle",
         confirmText: "settingsMenu:reloadPagePopupConfirm",
@@ -3499,388 +3499,388 @@ export const modules = {
         cancelText: "general:cancel",
         cancelTooltip: "",
         unlockPointerKey: "reloadToApplyPopup",
-        padStartsOn: "inGame" !== nh.d.get("gameState") || (0, oh.t)() ? "confirm" : "cancel"
+        padStartsOn: "inGame" !== WK.e.get("gameState") || (0, UK.s)() ? "confirm" : "cancel"
       });
-      !0 === await hh.getResult() && (0, Th.reloadBloxd)()
+      !0 === await KK.getResult() && (0, sK.reloadBloxd)()
     }
 
-    function ih(hh) {
+    function IK(KK) {
       let {
-        label: bh,
-        options: Bh,
-        value: xh,
-        onChange: Vh,
-        circleInfoText: kh,
-        note: Zh
-      } = hh;
-      return (0, fh.jsxs)("div", {
+        label: wK,
+        options: iK,
+        value: pK,
+        onChange: aK,
+        circleInfoText: AK,
+        note: rK
+      } = KK;
+      return (0, RK.jsxs)("div", {
         className: "SettingBox SegmentedSettingRow",
-        children: [(0, fh.jsxs)("div", {
+        children: [(0, RK.jsxs)("div", {
           className: "SliderText",
-          children: [bh, kh && (0, fh.jsx)(Oh.b, {
+          children: [wK, AK && (0, RK.jsx)(XK.b, {
             className: "SettingsTextInputCircleInfo",
-            hoverInfo: kh
+            hoverInfo: AK
           })]
-        }), (0, fh.jsx)(vh.d, {
-          ariaLabel: bh,
-          options: Bh,
-          value: xh,
-          onChange: Vh
-        }), Zh && (0, fh.jsx)("div", {
+        }), (0, RK.jsx)(VK.e, {
+          ariaLabel: wK,
+          options: iK,
+          value: pK,
+          onChange: aK
+        }), rK && (0, RK.jsx)("div", {
           className: "SettingNote",
-          children: Zh
+          children: rK
         })]
       })
     }
   },
-  13409: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => Xh,
-      g: () => fh,
-      h: () => nh,
-      j: () => Kh,
-      m: () => mh,
-      q: () => Wh
+  13679: (KK, wK, iK) => {
+    iK.d(wK, {
+      c: () => cK,
+      f: () => RK,
+      i: () => WK,
+      l: () => PK,
+      n: () => uK,
+      p: () => vK
     });
-    var xh = Bh(2226),
-      Vh = Bh(7411);
-    const kh = hh => hh >= 56320 && hh <= 57343,
-      Oh = hh => hh >= 55296 && hh <= 56319,
-      vh = (hh, bh) => bh >= 2 && kh(hh.charCodeAt(bh - 1)) && Oh(hh.charCodeAt(bh - 2)) ? bh - 2 : Math.max(0, bh - 1),
-      Zh = (hh, bh) => {
-        let Bh;
-        var xh, Vh;
-        return Bh = hh.start !== hh.end ? bh < 0 ? hh.start : hh.end : bh < 0 ? vh(hh.value, hh.start) : (xh = hh.value, (Vh = hh.start) + 1 < xh.length && Oh(xh.charCodeAt(Vh)) && kh(xh.charCodeAt(Vh + 1)) ? Vh + 2 : Math.min(xh.length, Vh + 1)), {
-          value: hh.value,
-          start: Bh,
-          end: Bh
+    var pK = iK(2309),
+      aK = iK(7609);
+    const AK = KK => KK >= 56320 && KK <= 57343,
+      XK = KK => KK >= 55296 && KK <= 56319,
+      VK = (KK, wK) => wK >= 2 && AK(KK.charCodeAt(wK - 1)) && XK(KK.charCodeAt(wK - 2)) ? wK - 2 : Math.max(0, wK - 1),
+      rK = (KK, wK) => {
+        let iK;
+        var pK, aK;
+        return iK = KK.start !== KK.end ? wK < 0 ? KK.start : KK.end : wK < 0 ? VK(KK.value, KK.start) : (pK = KK.value, (aK = KK.start) + 1 < pK.length && XK(pK.charCodeAt(aK)) && AK(pK.charCodeAt(aK + 1)) ? aK + 2 : Math.min(pK.length, aK + 1)), {
+          value: KK.value,
+          start: iK,
+          end: iK
         }
       },
-      Rh = ["text", "search", "url", "email", "tel", "password", "number"],
-      nh = hh => !(!(0, Vh.i)(hh) || hh.isContentEditable || hh.hasAttribute("data-pad-no-osk")) && (hh instanceof HTMLTextAreaElement || hh instanceof HTMLInputElement && Rh.includes(hh.type)),
-      oh = hh => null !== hh.selectionStart,
-      Wh = hh => {
-        var bh, Bh;
+      QK = ["text", "search", "url", "email", "tel", "password", "number"],
+      WK = KK => !(!(0, aK.c)(KK) || KK.isContentEditable || KK.hasAttribute("data-pad-no-osk")) && (KK instanceof HTMLTextAreaElement || KK instanceof HTMLInputElement && QK.includes(KK.type)),
+      UK = KK => null !== KK.selectionStart,
+      vK = KK => {
+        var wK, iK;
         const {
-          value: xh
-        } = hh;
+          value: pK
+        } = KK;
         return {
-          value: xh,
-          start: null !== (bh = hh.selectionStart) && void 0 !== bh ? bh : xh.length,
-          end: null !== (Bh = hh.selectionEnd) && void 0 !== Bh ? Bh : xh.length
+          value: pK,
+          start: null !== (wK = KK.selectionStart) && void 0 !== wK ? wK : pK.length,
+          end: null !== (iK = KK.selectionEnd) && void 0 !== iK ? iK : pK.length
         }
       },
-      Th = (hh, bh, Bh) => {
-        if (hh.readOnly) return;
-        const Vh = hh instanceof HTMLTextAreaElement ? HTMLTextAreaElement.prototype : HTMLInputElement.prototype;
-        Object.getOwnPropertyDescriptor(Vh, "value").set.call(hh, bh.value), oh(hh) && hh.setSelectionRange(bh.start, bh.end), (0, xh.f)(hh, new InputEvent("input", {
+      sK = (KK, wK, iK) => {
+        if (KK.readOnly) return;
+        const aK = KK instanceof HTMLTextAreaElement ? HTMLTextAreaElement.prototype : HTMLInputElement.prototype;
+        Object.getOwnPropertyDescriptor(aK, "value").set.call(KK, wK.value), UK(KK) && KK.setSelectionRange(wK.start, wK.end), (0, pK.h)(KK, new InputEvent("input", {
           bubbles: !0,
-          inputType: Bh
+          inputType: iK
         }))
       };
-    let Hh = !1;
-    const th = (hh, bh) => !!document.execCommand(hh, !1, bh) || (Hh || (Hh = !0, console.warn(`execCommand("${hh}") failed; the on-screen keyboard is setting the value directly`)), !1),
-      fh = (hh, bh) => {
-        th("insertText", bh) || Th(hh, function(hh, bh) {
-          let Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1;
-          const xh = hh.value.slice(0, hh.start),
-            Vh = hh.value.slice(hh.end);
-          let kh = Bh < 0 ? bh.length : Math.max(0, Bh - xh.length - Vh.length);
-          kh > 0 && kh < bh.length && Oh(bh.charCodeAt(kh - 1)) && kh--;
-          const vh = bh.slice(0, kh),
-            Zh = xh.length + vh.length;
+    let jK = !1;
+    const tK = (KK, wK) => !!document.execCommand(KK, !1, wK) || (jK || (jK = !0, console.warn(`execCommand("${KK}") failed; the on-screen keyboard is setting the value directly`)), !1),
+      RK = (KK, wK) => {
+        tK("insertText", wK) || sK(KK, function(KK, wK) {
+          let iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : -1;
+          const pK = KK.value.slice(0, KK.start),
+            aK = KK.value.slice(KK.end);
+          let AK = iK < 0 ? wK.length : Math.max(0, iK - pK.length - aK.length);
+          AK > 0 && AK < wK.length && XK(wK.charCodeAt(AK - 1)) && AK--;
+          const VK = wK.slice(0, AK),
+            rK = pK.length + VK.length;
           return {
-            value: xh + vh + Vh,
-            start: Zh,
-            end: Zh
+            value: pK + VK + aK,
+            start: rK,
+            end: rK
           }
-        }(Wh(hh), bh, hh.maxLength), "insertText")
+        }(vK(KK), wK, KK.maxLength), "insertText")
       },
-      Xh = hh => {
-        th("delete") || Th(hh, (hh => {
-          const bh = hh.start === hh.end ? vh(hh.value, hh.start) : hh.start;
+      cK = KK => {
+        tK("delete") || sK(KK, (KK => {
+          const wK = KK.start === KK.end ? VK(KK.value, KK.start) : KK.start;
           return {
-            value: hh.value.slice(0, bh) + hh.value.slice(hh.end),
-            start: bh,
-            end: bh
+            value: KK.value.slice(0, wK) + KK.value.slice(KK.end),
+            start: wK,
+            end: wK
           }
-        })(Wh(hh)), "deleteContentBackward")
+        })(vK(KK)), "deleteContentBackward")
       },
-      Kh = (hh, bh) => {
-        if (!oh(hh)) return;
-        const Bh = Zh(Wh(hh), bh);
-        hh.setSelectionRange(Bh.start, Bh.end)
+      PK = (KK, wK) => {
+        if (!UK(KK)) return;
+        const iK = rK(vK(KK), wK);
+        KK.setSelectionRange(iK.start, iK.end)
       },
-      mh = hh => {
-        oh(hh) && 0 === hh.selectionStart && 0 === hh.selectionEnd && hh.setSelectionRange(hh.value.length, hh.value.length)
+      uK = KK => {
+        UK(KK) && 0 === KK.selectionStart && 0 === KK.selectionEnd && KK.setSelectionRange(KK.value.length, KK.value.length)
       }
   },
-  13621: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => Zh,
-      h: () => kh,
-      i: () => Oh,
-      l: () => Vh,
-      p: () => vh
+  13890: (KK, wK, iK) => {
+    iK.d(wK, {
+      e: () => rK,
+      i: () => AK,
+      j: () => XK,
+      n: () => aK,
+      r: () => VK
     });
-    var xh = Bh(2687);
-    const Vh = "controllerPadShopOpen",
-      kh = hh => xh.t.includes(hh),
-      Oh = hh => Object.values(hh).some((hh => !1 !== hh.canBuy && !hh.isRewardedAd)),
-      vh = (hh, bh, Bh) => {
-        var xh, Vh, Oh, vh;
-        const Zh = hh.filter((hh => !kh(hh))),
-          Rh = null !== bh && hh.includes(bh) ? bh : null;
-        return null !== Rh && !kh(Rh) && Bh(Rh) ? Rh : null !== (xh = null !== (Vh = null !== (Oh = null !== (vh = Zh.find(Bh)) && void 0 !== vh ? vh : Zh[0]) && void 0 !== Oh ? Oh : Rh) && void 0 !== Vh ? Vh : hh[0]) && void 0 !== xh ? xh : null
+    var pK = iK(2773);
+    const aK = "controllerPadShopOpen",
+      AK = KK => pK.v.includes(KK),
+      XK = KK => Object.values(KK).some((KK => !1 !== KK.canBuy && !KK.isRewardedAd)),
+      VK = (KK, wK, iK) => {
+        var pK, aK, XK, VK;
+        const rK = KK.filter((KK => !AK(KK))),
+          QK = null !== wK && KK.includes(wK) ? wK : null;
+        return null !== QK && !AK(QK) && iK(QK) ? QK : null !== (pK = null !== (aK = null !== (XK = null !== (VK = rK.find(iK)) && void 0 !== VK ? VK : rK[0]) && void 0 !== XK ? XK : QK) && void 0 !== aK ? aK : KK[0]) && void 0 !== pK ? pK : null
       },
-      Zh = hh => hh.userInput || hh.isRewardedAd || "boolean" === typeof hh.isSelected ? null : JSON.stringify([hh.image, hh.cost, hh.currency, hh.amount, hh.customTitle, hh.buyButtonText, hh.description, hh.canBuy])
+      rK = KK => KK.userInput || KK.isRewardedAd || "boolean" === typeof KK.isSelected ? null : JSON.stringify([KK.image, KK.cost, KK.currency, KK.amount, KK.customTitle, KK.buyButtonText, KK.description, KK.canBuy])
   },
-  13648: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => Rh,
-      g: () => nh
+  13907: (KK, wK, iK) => {
+    iK.d(wK, {
+      d: () => QK,
+      e: () => WK
     });
-    var xh = Bh(52),
-      Vh = Bh(1910),
-      kh = Bh(2634),
-      Oh = Bh(1867),
-      vh = Bh(1894),
-      Zh = Bh(1364);
-    const Rh = () => {
-        const hh = (0, Oh.u)();
-        if ((0, xh.useEffect)((() => {
-            (0, Oh.m)()
-          }), []), !hh) return null;
+    var pK = iK(59),
+      aK = iK(1966),
+      AK = iK(2737),
+      XK = iK(1921),
+      VK = iK(1937),
+      rK = iK(1368);
+    const QK = () => {
+        const KK = (0, XK.t)();
+        if ((0, pK.useEffect)((() => {
+            (0, XK.k)()
+          }), []), !KK) return null;
         const {
-          ControllerCategory: bh
-        } = hh;
-        return (0, Zh.jsx)(vh.e, {
-          children: (0, Zh.jsx)(bh, {})
+          ControllerCategory: wK
+        } = KK;
+        return (0, rK.jsx)(VK.c, {
+          children: (0, rK.jsx)(wK, {})
         })
       },
-      nh = () => {
-        var hh;
-        const bh = (0, Oh.u)(),
-          [, Bh] = (0, xh.useReducer)((hh => hh + 1), 0);
-        return (0, Vh.h)(kh.c, Bh), null !== (hh = null === bh || void 0 === bh ? void 0 : bh.hasActivePad()) && void 0 !== hh && hh
+      WK = () => {
+        var KK;
+        const wK = (0, XK.t)(),
+          [, iK] = (0, pK.useReducer)((KK => KK + 1), 0);
+        return (0, aK.f)(AK.c, iK), null !== (KK = null === wK || void 0 === wK ? void 0 : wK.hasActivePad()) && void 0 !== KK && KK
       }
   },
-  13400: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      A: () => Qh,
-      C: () => nh,
-      D: () => ph,
-      G: () => ih,
-      J: () => Yh,
-      K: () => Xh,
-      O: () => Rh,
-      P: () => oh,
-      e: () => Kh,
-      f: () => Lh,
-      i: () => Ch,
-      m: () => lh,
-      n: () => th,
-      o: () => fh,
-      s: () => Th,
-      w: () => Hh
+  13670: (KK, wK, iK) => {
+    iK.d(wK, {
+      A: () => WK,
+      E: () => NK,
+      H: () => IK,
+      I: () => LK,
+      M: () => cK,
+      P: () => QK,
+      Q: () => UK,
+      b: () => PK,
+      e: () => hK,
+      i: () => gK,
+      m: () => qK,
+      p: () => tK,
+      r: () => RK,
+      s: () => sK,
+      v: () => jK,
+      x: () => HK
     });
-    var xh = Bh(23),
-      Vh = Bh(2226),
-      kh = Bh(13402),
-      Oh = Bh(13409),
-      vh = Bh(3212),
-      Zh = Bh(2236);
-    const Rh = hh => (0, Oh.h)(hh),
-      nh = hh => {
-        const bh = hh.getBoundingClientRect();
+    var pK = iK(29),
+      aK = iK(2309),
+      AK = iK(13673),
+      XK = iK(13679),
+      VK = iK(3336),
+      rK = iK(2328);
+    const QK = KK => (0, XK.i)(KK),
+      WK = KK => {
+        const wK = KK.getBoundingClientRect();
         return {
-          x: bh.left + bh.width / 2,
-          y: bh.top + bh.height / 2
+          x: wK.left + wK.width / 2,
+          y: wK.top + wK.height / 2
         }
       },
-      oh = (hh, bh, Bh) => ({
+      UK = (KK, wK, iK) => ({
         bubbles: !0,
         cancelable: !0,
         composed: !0,
         view: window,
-        clientX: hh.x,
-        clientY: hh.y,
-        screenX: hh.x,
-        screenY: hh.y,
-        button: bh,
-        buttons: Bh,
+        clientX: KK.x,
+        clientY: KK.y,
+        screenX: KK.x,
+        screenY: KK.y,
+        button: wK,
+        buttons: iK,
         pointerId: 1,
         pointerType: "mouse",
         isPrimary: !0
       }),
-      Wh = (hh, bh) => {
-        (0, Vh.f)(hh, bh)
+      vK = (KK, wK) => {
+        (0, aK.h)(KK, wK)
       },
-      Th = function(hh, bh) {
-        let Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        const xh = 0 === Bh ? 1 : 2;
-        Wh(hh, new PointerEvent("pointerdown", oh(bh, Bh, xh))), Wh(hh, new MouseEvent("mousedown", oh(bh, Bh, xh)))
+      sK = function(KK, wK) {
+        let iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        const pK = 0 === iK ? 1 : 2;
+        vK(KK, new PointerEvent("pointerdown", UK(wK, iK, pK))), vK(KK, new MouseEvent("mousedown", UK(wK, iK, pK)))
       },
-      Hh = function(hh, bh) {
-        let Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        Wh(hh, new PointerEvent("pointerup", oh(bh, Bh, 0))), Wh(hh, new MouseEvent("mouseup", oh(bh, Bh, 0)))
+      jK = function(KK, wK) {
+        let iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        vK(KK, new PointerEvent("pointerup", UK(wK, iK, 0))), vK(KK, new MouseEvent("mouseup", UK(wK, iK, 0)))
       },
-      th = function(hh, bh) {
-        let Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-        Th(hh, bh, Bh), Hh(hh, bh, Bh), Wh(hh, 0 === Bh ? new MouseEvent("click", oh(bh, 0, 0)) : new MouseEvent("contextmenu", oh(bh, 2, 0)))
+      tK = function(KK, wK) {
+        let iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+        sK(KK, wK, iK), jK(KK, wK, iK), vK(KK, 0 === iK ? new MouseEvent("click", UK(wK, 0, 0)) : new MouseEvent("contextmenu", UK(wK, 2, 0)))
       },
-      fh = function(hh, bh, Bh) {
+      RK = function(KK, wK, iK) {
         let {
-          leaveBelow: xh = null,
-          enterBelow: Vh = null
+          leaveBelow: pK = null,
+          enterBelow: aK = null
         } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-        if (hh !== bh) {
-          if (null !== hh && void 0 !== hh && hh.isConnected) {
-            const Vh = {
-              ...oh(Bh, 0, 0),
-              relatedTarget: bh
+        if (KK !== wK) {
+          if (null !== KK && void 0 !== KK && KK.isConnected) {
+            const aK = {
+              ...UK(iK, 0, 0),
+              relatedTarget: wK
             };
-            Wh(hh, new PointerEvent("pointerout", Vh)), Wh(hh, new MouseEvent("mouseout", Vh));
-            const kh = hh => !!bh && hh.contains(bh) || !!xh && hh.contains(xh);
-            for (let bh = hh; bh && !kh(bh); bh = bh.parentElement) Wh(bh, new PointerEvent("pointerleave", {
-              ...Vh,
+            vK(KK, new PointerEvent("pointerout", aK)), vK(KK, new MouseEvent("mouseout", aK));
+            const AK = KK => !!wK && KK.contains(wK) || !!pK && KK.contains(pK);
+            for (let wK = KK; wK && !AK(wK); wK = wK.parentElement) vK(wK, new PointerEvent("pointerleave", {
+              ...aK,
               bubbles: !1
-            })), Wh(bh, new MouseEvent("mouseleave", {
-              ...Vh,
+            })), vK(wK, new MouseEvent("mouseleave", {
+              ...aK,
               bubbles: !1
             }))
           }
-          if (bh) {
-            const xh = {
-              ...oh(Bh, 0, 0),
-              relatedTarget: hh
+          if (wK) {
+            const pK = {
+              ...UK(iK, 0, 0),
+              relatedTarget: KK
             };
-            Wh(bh, new PointerEvent("pointerover", xh)), Wh(bh, new MouseEvent("mouseover", xh));
-            const kh = [],
-              Oh = bh => !(null === hh || void 0 === hh || !hh.isConnected) && bh.contains(hh) || !!Vh && bh.contains(Vh);
-            for (let hh = bh; hh && !Oh(hh); hh = hh.parentElement) kh.push(hh);
-            for (const hh of kh.reverse()) Wh(hh, new PointerEvent("pointerenter", {
-              ...xh,
+            vK(wK, new PointerEvent("pointerover", pK)), vK(wK, new MouseEvent("mouseover", pK));
+            const AK = [],
+              XK = wK => !(null === KK || void 0 === KK || !KK.isConnected) && wK.contains(KK) || !!aK && wK.contains(aK);
+            for (let KK = wK; KK && !XK(KK); KK = KK.parentElement) AK.push(KK);
+            for (const KK of AK.reverse()) vK(KK, new PointerEvent("pointerenter", {
+              ...pK,
               bubbles: !1
-            })), Wh(hh, new MouseEvent("mouseenter", {
-              ...xh,
+            })), vK(KK, new MouseEvent("mouseenter", {
+              ...pK,
               bubbles: !1
             }));
-            Wh(bh, new PointerEvent("pointermove", oh(Bh, 0, 0))), Wh(bh, new MouseEvent("mousemove", oh(Bh, 0, 0)))
+            vK(wK, new PointerEvent("pointermove", UK(iK, 0, 0))), vK(wK, new MouseEvent("mousemove", UK(iK, 0, 0)))
           }
-        } else bh && (Wh(bh, new PointerEvent("pointermove", oh(Bh, 0, 0))), Wh(bh, new MouseEvent("mousemove", oh(Bh, 0, 0))))
+        } else wK && (vK(wK, new PointerEvent("pointermove", UK(iK, 0, 0))), vK(wK, new MouseEvent("mousemove", UK(iK, 0, 0))))
       },
-      Xh = hh => {
-        xh.i.OW(kh.e, hh)
+      cK = KK => {
+        pK.m.OU(AK.e, KK)
       },
-      Kh = hh => {
-        if (Rh(hh)) return void Xh(hh);
-        const bh = hh.hasAttribute("data-pad-focusable") ? hh.querySelector("a[href]") : null,
-          Bh = null !== bh && void 0 !== bh ? bh : hh;
-        th(Bh, nh(Bh))
+      PK = KK => {
+        if (QK(KK)) return void cK(KK);
+        const wK = KK.hasAttribute("data-pad-focusable") ? KK.querySelector("a[href]") : null,
+          iK = null !== wK && void 0 !== wK ? wK : KK;
+        tK(iK, WK(iK))
       },
-      mh = ".Dropdown-root.is-open",
-      wh = hh => {
-        const bh = hh.querySelector(".Dropdown-control");
-        return (0, Zh.f)((() => {
-          Kh(bh)
-        })), bh
+      uK = ".Dropdown-root.is-open",
+      YK = KK => {
+        const wK = KK.querySelector(".Dropdown-control");
+        return (0, rK.g)((() => {
+          PK(wK)
+        })), wK
       },
-      lh = hh => {
-        var bh;
-        const Bh = null !== (bh = hh.closest(mh)) && void 0 !== bh ? bh : hh.querySelector(mh);
-        return Bh ? wh(Bh) : null
+      qK = KK => {
+        var wK;
+        const iK = null !== (wK = KK.closest(uK)) && void 0 !== wK ? wK : KK.querySelector(uK);
+        return iK ? YK(iK) : null
       },
-      Ch = hh => {
-        for (const bh of document.querySelectorAll(mh)) bh.contains(hh) || wh(bh)
+      gK = KK => {
+        for (const wK of document.querySelectorAll(uK)) wK.contains(KK) || YK(wK)
       },
-      ih = hh => null !== hh.closest("input[type=color], input[type=file], [data-pad-mouse-only]"),
-      Yh = hh => {
-        const bh = hh ? document.elementFromPoint(hh.x, hh.y) : null;
-        return !(null === bh || void 0 === bh || !bh.closest("[data-pad-repeat]"))
+      IK = KK => null !== KK.closest("input[type=color], input[type=file], [data-pad-mouse-only]"),
+      LK = KK => {
+        const wK = KK ? document.elementFromPoint(KK.x, KK.y) : null;
+        return !(null === wK || void 0 === wK || !wK.closest("[data-pad-repeat]"))
       },
-      Qh = hh => {
-        var bh;
-        return null !== (bh = [...hh.querySelectorAll("[data-pad-back]")].find(vh.p)) && void 0 !== bh ? bh : null
+      HK = KK => {
+        var wK;
+        return null !== (wK = [...KK.querySelectorAll("[data-pad-back]")].find(VK.m)) && void 0 !== wK ? wK : null
       },
-      Lh = hh => {
-        const bh = Qh(hh);
-        return !!bh && (Kh(bh), !0)
+      hK = KK => {
+        const wK = HK(KK);
+        return !!wK && (PK(wK), !0)
       },
-      ph = hh => {
-        var bh, Bh, xh, Vh;
-        return null !== (bh = null !== (Bh = null !== (xh = hh.getAttribute("data-pad-key")) && void 0 !== xh ? xh : hh.getAttribute("href")) && void 0 !== Bh ? Bh : null === (Vh = hh.querySelector("a[href]")) || void 0 === Vh ? void 0 : Vh.getAttribute("href")) && void 0 !== bh ? bh : null
+      NK = KK => {
+        var wK, iK, pK, aK;
+        return null !== (wK = null !== (iK = null !== (pK = KK.getAttribute("data-pad-key")) && void 0 !== pK ? pK : KK.getAttribute("href")) && void 0 !== iK ? iK : null === (aK = KK.querySelector("a[href]")) || void 0 === aK ? void 0 : aK.getAttribute("href")) && void 0 !== wK ? wK : null
       }
   },
-  10945: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      b: () => kh,
-      c: () => Oh
+  11262: (KK, wK, iK) => {
+    iK.d(wK, {
+      d: () => AK,
+      g: () => XK
     });
-    var xh = Bh(52);
-    const Vh = new WeakMap,
-      kh = hh => {
-        var bh;
-        const Bh = hh.closest("[data-pad-slider]");
-        return Bh && null !== (bh = Vh.get(Bh)) && void 0 !== bh ? bh : null
+    var pK = iK(59);
+    const aK = new WeakMap,
+      AK = KK => {
+        var wK;
+        const iK = KK.closest("[data-pad-slider]");
+        return iK && null !== (wK = aK.get(iK)) && void 0 !== wK ? wK : null
       },
-      Oh = (hh, bh) => {
-        const Bh = (0, xh.useRef)(bh);
-        Bh.current = bh, (0, xh.useEffect)((() => {
-          if (hh.current) return ((hh, bh) => (Vh.set(hh, bh), () => {
-            Vh.get(hh) === bh && Vh.delete(hh)
-          }))(hh.current, {
-            adjust: hh => {
-              Bh.current.adjust(hh)
+      XK = (KK, wK) => {
+        const iK = (0, pK.useRef)(wK);
+        iK.current = wK, (0, pK.useEffect)((() => {
+          if (KK.current) return ((KK, wK) => (aK.set(KK, wK), () => {
+            aK.get(KK) === wK && aK.delete(KK)
+          }))(KK.current, {
+            adjust: KK => {
+              iK.current.adjust(KK)
             },
-            setFraction: hh => {
-              Bh.current.setFraction(hh)
+            setFraction: KK => {
+              iK.current.setFraction(KK)
             },
             endDrag: () => {
-              Bh.current.endDrag()
+              iK.current.endDrag()
             }
           })
-        }), [hh])
+        }), [KK])
       }
   },
-  13586: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => kh,
-      g: () => Vh
+  13849: (KK, wK, iK) => {
+    iK.d(wK, {
+      c: () => AK,
+      f: () => aK
     });
-    let xh = null;
+    let pK = null;
 
-    function Vh() {
-      xh = performance.now()
+    function aK() {
+      pK = performance.now()
     }
 
-    function kh() {
-      return xh
+    function AK() {
+      return pK
     }
   },
-  13664: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      b: () => Vh,
-      f: () => Oh,
-      j: () => vh,
-      k: () => Zh
+  13912: (KK, wK, iK) => {
+    iK.d(wK, {
+      b: () => aK,
+      f: () => XK,
+      i: () => VK,
+      m: () => rK
     });
-    var xh = Bh(23);
-    const Vh = "touchSprintChanged";
-    let kh = !0;
+    var pK = iK(29);
+    const aK = "touchSprintChanged";
+    let AK = !0;
 
-    function Oh() {
-      return kh
+    function XK() {
+      return AK
     }
 
-    function vh(hh) {
-      hh !== kh && (kh = hh, xh.i.OW(Vh, hh))
+    function VK(KK) {
+      KK !== AK && (AK = KK, pK.m.OU(aK, KK))
     }
 
-    function Zh(hh, bh) {
-      return null !== hh && null !== bh && hh > bh
+    function rK(KK, wK) {
+      return null !== KK && null !== wK && KK > wK
     }
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const KK in modules) Object.freeze(modules[KK]);

@@ -1,30 +1,30 @@
 export const id = 67;
 export const ids = [67];
 export const modules = {
-  8110: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => nh
+  8316: (KK, wK, iK) => {
+    iK.d(wK, {
+      d: () => WK
     });
-    var xh = Bh(19),
-      Vh = Bh(23),
-      kh = Bh(1578),
-      Oh = Bh(2275);
-    const vh = 3e4,
-      Zh = 1e3;
+    var pK = iK(26),
+      aK = iK(29),
+      AK = iK(1610),
+      XK = iK(2373);
+    const VK = 3e4,
+      rK = 1e3;
 
-    function Rh() {
-      return "visible" === document.visibilityState && "inGame" === xh.d.get("gameState") && (0, kh.E)()
+    function QK() {
+      return "visible" === document.visibilityState && "inGame" === pK.e.get("gameState") && (0, AK.z)()
     }
 
-    function nh(hh, bh) {
-      (0, Oh.o)() || function(hh, bh, Bh) {
-        let xh = 0;
-        const Vh = setInterval((() => {
-          bh() && (xh += Zh, xh >= hh && (clearInterval(Vh), Bh()))
-        }), Zh)
-      }(vh, Rh, (() => {
-        bh().then((() => {
-          hh(`saved for the player after ${vh/1e3} s of play`), (0, Oh.G)(), Vh.i.OW("chat", {
+    function WK(KK, wK) {
+      (0, XK.r)() || function(KK, wK, iK) {
+        let pK = 0;
+        const aK = setInterval((() => {
+          wK() && (pK += rK, pK >= KK && (clearInterval(aK), iK()))
+        }), rK)
+      }(VK, QK, (() => {
+        wK().then((() => {
+          KK(`saved for the player after ${VK/1e3} s of play`), (0, XK.E)(), aK.m.OU("chat", {
             content: [{
               str: "Saved a debug file to your downloads: please send it to us with a screenshot of the game.",
               style: {
@@ -36,481 +36,481 @@ export const modules = {
       }))
     }
   },
-  8104: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      installRenderDebug: () => eb,
-      renderDebugPlayable: () => yb,
-      startRenderDebug: () => Gb,
-      waitForDraw: () => Pb
+  8313: (KK, wK, iK) => {
+    iK.r(wK), iK.d(wK, {
+      installRenderDebug: () => Sw,
+      renderDebugPlayable: () => Tw,
+      startRenderDebug: () => mw,
+      waitForDraw: () => Gw
     });
-    var xh = Bh(2329),
-      Vh = Bh(8110),
-      kh = Bh(2275);
-    const Oh = ["+x", "-x", "+y", "-y", "+z", "-z", "dir6", "dir7"];
+    var pK = iK(2434),
+      aK = iK(8316),
+      AK = iK(2373);
+    const XK = ["+x", "-x", "+y", "-y", "+z", "-z", "dir6", "dir7"];
 
-    function vh(hh) {
-      return 7 & hh
+    function VK(KK) {
+      return 7 & KK
     }
 
-    function Zh(hh) {
-      return hh >>> 11 & 1
+    function rK(KK) {
+      return KK >>> 11 & 1
     }
 
-    function Rh(hh) {
-      return [1 + (hh >>> 18 & 63), 1 + (hh >>> 24 & 63)]
+    function QK(KK) {
+      return [1 + (KK >>> 18 & 63), 1 + (KK >>> 24 & 63)]
     }
-    const nh = 9 / 16,
-      oh = 7 / 16,
-      Wh = 9 / 16;
+    const WK = 9 / 16,
+      UK = 7 / 16,
+      vK = 9 / 16;
 
-    function Th(hh, bh) {
-      const [Bh, , xh] = hh, Vh = vh(xh), kh = function(hh, bh, Bh) {
-        return bh + (1 === (22 >>> hh & 1) ? 4 - Bh : Bh) & 3
-      }(Vh, Zh(xh), bh), Oh = Vh >>> 1, [Th, Hh] = Rh(Bh), th = 1 === kh || 2 === kh ? Th : 0, fh = kh >= 2 ? Hh : 0, Xh = [63 & Bh, Bh >>> 6 & 63, Bh >>> 12 & 63], Kh = [...Xh];
-      return Kh[2 === Oh ? 0 : 2] += th, Kh[1 === Oh ? 0 : 1] += fh, Kh[1] += function(hh, bh, Bh) {
-          if (hh >>> 21 & 1) return 0;
-          const xh = bh >>> 1 !== 1;
-          return (xh ? Bh >= 2 : 2 === bh) ? -(hh >>> 12 & 15) / 16 : xh ? (hh >>> 24 & 15) / 16 : 0
-        }(xh, Vh, kh),
-        function(hh, bh, Bh, xh) {
-          if (0 === (hh >>> 21 & 1)) return;
-          const Vh = hh >>> 25 & 15;
-          if (0 !== Vh) {
-            const kh = 3 === (hh >>> 22 & 3),
-              Oh = kh ? (3 + 2 * (3 & Vh)) / 16 : [0, 7 / 16, 9 / 16, 11 / 16][3 & Vh],
-              vh = kh ? (5 + 2 * (Vh >>> 2)) / 16 : [1, 9 / 16, 7 / 16, 5 / 16][Vh >>> 2],
-              Zh = (hh >>> 22 & 1 ? bh >>> 1 === 2 : 1 === (hh >>> 24 & 1)) ? 0 : 2;
-            xh[Zh] = Bh[Zh] + (xh[Zh] > Bh[Zh] ? vh : Oh)
+    function sK(KK, wK) {
+      const [iK, , pK] = KK, aK = VK(pK), AK = function(KK, wK, iK) {
+        return wK + (1 === (22 >>> KK & 1) ? 4 - iK : iK) & 3
+      }(aK, rK(pK), wK), XK = aK >>> 1, [sK, jK] = QK(iK), tK = 1 === AK || 2 === AK ? sK : 0, RK = AK >= 2 ? jK : 0, cK = [63 & iK, iK >>> 6 & 63, iK >>> 12 & 63], PK = [...cK];
+      return PK[2 === XK ? 0 : 2] += tK, PK[1 === XK ? 0 : 1] += RK, PK[1] += function(KK, wK, iK) {
+          if (KK >>> 21 & 1) return 0;
+          const pK = wK >>> 1 !== 1;
+          return (pK ? iK >= 2 : 2 === wK) ? -(KK >>> 12 & 15) / 16 : pK ? (KK >>> 24 & 15) / 16 : 0
+        }(pK, aK, AK),
+        function(KK, wK, iK, pK) {
+          if (0 === (KK >>> 21 & 1)) return;
+          const aK = KK >>> 25 & 15;
+          if (0 !== aK) {
+            const AK = 3 === (KK >>> 22 & 3),
+              XK = AK ? (3 + 2 * (3 & aK)) / 16 : [0, 7 / 16, 9 / 16, 11 / 16][3 & aK],
+              VK = AK ? (5 + 2 * (aK >>> 2)) / 16 : [1, 9 / 16, 7 / 16, 5 / 16][aK >>> 2],
+              rK = (KK >>> 22 & 1 ? wK >>> 1 === 2 : 1 === (KK >>> 24 & 1)) ? 0 : 2;
+            pK[rK] = iK[rK] + (pK[rK] > iK[rK] ? VK : XK)
           }
-          if (hh >>> 22 & 1) xh[bh >>> 1] += 0 === (1 & bh) ? nh : -nh;
-          else if (hh >>> 23 & 1) {
-            const bh = hh >>> 24 & 1 ? 2 : 0;
-            xh[bh] = Bh[bh] + (xh[bh] > Bh[bh] ? Wh : oh)
+          if (KK >>> 22 & 1) pK[wK >>> 1] += 0 === (1 & wK) ? WK : -WK;
+          else if (KK >>> 23 & 1) {
+            const wK = KK >>> 24 & 1 ? 2 : 0;
+            pK[wK] = iK[wK] + (pK[wK] > iK[wK] ? vK : UK)
           }
-        }(xh, Vh, Xh, Kh), Kh
+        }(pK, aK, cK, PK), PK
     }
 
-    function Hh(hh) {
-      const bh = Math.max(...Rh(hh[0]));
-      return 1 === bh ? "1" : bh <= 4 ? "2-4" : bh <= 16 ? "5-16" : "17-64"
+    function jK(KK) {
+      const wK = Math.max(...QK(KK[0]));
+      return 1 === wK ? "1" : wK <= 4 ? "2-4" : wK <= 16 ? "5-16" : "17-64"
     }
-    const th = 16;
+    const tK = 16;
 
-    function fh(hh) {
-      let bh = 2166136261;
-      for (let Bh = 0; Bh < hh.length; Bh++) bh = Math.imul(bh ^ hh[Bh], 16777619);
-      return bh >>> 0
+    function RK(KK) {
+      let wK = 2166136261;
+      for (let iK = 0; iK < KK.length; iK++) wK = Math.imul(wK ^ KK[iK], 16777619);
+      return wK >>> 0
     }
 
-    function Xh(hh, bh) {
-      let Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 12;
-      const xh = Math.max(0, bh - Bh),
-        Vh = Math.min(hh.length, bh + Bh),
-        kh = [];
-      for (let Oh = xh; Oh < Vh; Oh++) {
-        const Bh = hh[Oh].toString(16).padStart(2, "0");
-        kh.push(Oh === bh ? `[${Bh}]` : Bh)
+    function cK(KK, wK) {
+      let iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 12;
+      const pK = Math.max(0, wK - iK),
+        aK = Math.min(KK.length, wK + iK),
+        AK = [];
+      for (let XK = pK; XK < aK; XK++) {
+        const iK = KK[XK].toString(16).padStart(2, "0");
+        AK.push(XK === wK ? `[${iK}]` : iK)
       }
-      return kh.join(" ")
+      return AK.join(" ")
     }
-    var Kh = Bh(8114);
-    class mh {
-      constructor(hh, bh) {
-        this.print = hh, this.now = bh, this.shown = 0, this.held = 0, this.sections = 0, this.second = -1 / 0, this.inSecond = 0, this.ZW = [], this.dropped = 0
+    var PK = iK(8323);
+    class uK {
+      constructor(KK, wK) {
+        this.print = KK, this.now = wK, this.shown = 0, this.held = 0, this.sections = 0, this.second = -1 / 0, this.inSecond = 0, this.fU = [], this.dropped = 0
       }
-      line(hh) {
-        const bh = this.now();
-        if (bh - this.second >= 1e3 && (this.second = bh, this.inSecond = 0), this.shown >= 400 || this.inSecond >= 20) return this.held++, void this.store(hh);
-        this.shown++, this.inSecond++, this.print(400 === this.shown ? `${hh} (the last line here: the rest go to bloxdDebug.save())` : hh)
+      line(KK) {
+        const wK = this.now();
+        if (wK - this.second >= 1e3 && (this.second = wK, this.inSecond = 0), this.shown >= 400 || this.inSecond >= 20) return this.held++, void this.store(KK);
+        this.shown++, this.inSecond++, this.print(400 === this.shown ? `${KK} (the last line here: the rest go to bloxdDebug.save())` : KK)
       }
-      keep(hh) {
-        this.sections++, this.store(hh)
+      keep(KK) {
+        this.sections++, this.store(KK)
       }
-      store(hh) {
-        this.ZW.push(`${new Date(Date.now()).toISOString()} ${hh}`), this.ZW.length > 2e4 && (this.ZW.shift(), this.dropped++)
+      store(KK) {
+        this.fU.push(`${new Date(Date.now()).toISOString()} ${KK}`), this.fU.length > 2e4 && (this.fU.shift(), this.dropped++)
       }
       dump() {
-        return [`${this.shown} lines logged (above); kept here: ${this.held} lines past the console's budget, ${this.sections} sections; ${this.dropped} oldest dropped`, ...this.ZW].join("\n")
+        return [`${this.shown} lines logged (above); kept here: ${this.held} lines past the console's budget, ${this.sections} sections; ${this.dropped} oldest dropped`, ...this.fU].join("\n")
       }
     }
-    let wh = null;
+    let YK = null;
 
-    function lh() {
-      if (null === wh) {
-        const hh = new mh((hh => {
-          (0, kh.h)("render", hh)
+    function qK() {
+      if (null === YK) {
+        const KK = new uK((KK => {
+          (0, AK.l)("render", KK)
         }), (() => performance.now()));
-        (0, kh.f)("render", (() => hh.dump())), wh = hh
+        (0, AK.h)("render", (() => KK.dump())), YK = KK
       }
-      return wh
+      return YK
     }
 
-    function Ch(hh) {
-      lh().line(hh)
+    function gK(KK) {
+      qK().line(KK)
     }
 
-    function ih(hh) {
-      lh().keep(hh)
+    function IK(KK) {
+      qK().keep(KK)
     }
 
-    function Yh(hh) {
-      let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 4096;
-      return hh.length <= bh ? hh : `${hh.slice(0,bh)}... (${hh.length-bh} more characters)`
+    function LK(KK) {
+      let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 4096;
+      return KK.length <= wK ? KK : `${KK.slice(0,wK)}... (${KK.length-wK} more characters)`
     }
 
-    function Qh(hh, bh, Bh, xh, Vh, kh) {
-      const Oh = Kh.H.pendingCheck;
-      if (null === Oh) return;
-      const vh = "undefined" !== typeof WebGL2RenderingContext && hh instanceof WebGL2RenderingContext,
-        Zh = {
-          gl: hh,
-          program: Bh,
-          call: xh,
-          eW: Vh,
-          instances: kh,
+    function HK(KK, wK, iK, pK, aK, AK) {
+      const XK = PK.P.pendingCheck;
+      if (null === XK) return;
+      const VK = "undefined" !== typeof WebGL2RenderingContext && KK instanceof WebGL2RenderingContext,
+        rK = {
+          gl: KK,
+          program: iK,
+          call: pK,
+          bv: aK,
+          instances: AK,
           attributes: [],
           group: -1,
           chunk: "",
           pages: []
         };
-      if (Oh.draws.push(Zh), vh) try {
-        const xh = function(hh) {
-          const bh = [],
-            Bh = new Map,
-            xh = Math.min(16, hh.getParameter(Kh.j.MAX_VERTEX_ATTRIBS));
-          for (let Vh = 0; Vh < xh; Vh++) {
-            if (!hh.getVertexAttrib(Vh, Kh.j.VERTEX_ATTRIB_ARRAY_ENABLED)) continue;
-            const xh = hh.getVertexAttrib(Vh, Kh.j.VERTEX_ATTRIB_ARRAY_BUFFER_BINDING),
-              kh = hh.getVertexAttribOffset(Vh, Kh.j.VERTEX_ATTRIB_ARRAY_POINTER),
-              Oh = hh.getVertexAttrib(Vh, Kh.j.VERTEX_ATTRIB_ARRAY_STRIDE),
-              vh = hh.getVertexAttrib(Vh, Kh.j.VERTEX_ATTRIB_ARRAY_SIZE),
-              Zh = hh.getVertexAttrib(Vh, Kh.j.VERTEX_ATTRIB_ARRAY_TYPE),
-              Rh = "VERTEX_ATTRIB_ARRAY_INTEGER" in hh && hh.getVertexAttrib(Vh, Kh.j.VERTEX_ATTRIB_ARRAY_INTEGER),
-              nh = "VERTEX_ATTRIB_ARRAY_DIVISOR" in hh ? hh.getVertexAttrib(Vh, Kh.j.VERTEX_ATTRIB_ARRAY_DIVISOR) : 0;
-            Bh.set(Vh, {
-              buffer: xh,
-              offset: kh,
-              stride: Oh
-            }), bh.push(`@${Vh} buf#${(0,Kh.I)(xh)} +${kh} stride ${Oh} ${vh}x0x${Zh.toString(16)}${Rh?" int":""} div ${nh}`)
+      if (XK.draws.push(rK), VK) try {
+        const pK = function(KK) {
+          const wK = [],
+            iK = new Map,
+            pK = Math.min(16, KK.getParameter(PK.f.MAX_VERTEX_ATTRIBS));
+          for (let aK = 0; aK < pK; aK++) {
+            if (!KK.getVertexAttrib(aK, PK.f.VERTEX_ATTRIB_ARRAY_ENABLED)) continue;
+            const pK = KK.getVertexAttrib(aK, PK.f.VERTEX_ATTRIB_ARRAY_BUFFER_BINDING),
+              AK = KK.getVertexAttribOffset(aK, PK.f.VERTEX_ATTRIB_ARRAY_POINTER),
+              XK = KK.getVertexAttrib(aK, PK.f.VERTEX_ATTRIB_ARRAY_STRIDE),
+              VK = KK.getVertexAttrib(aK, PK.f.VERTEX_ATTRIB_ARRAY_SIZE),
+              rK = KK.getVertexAttrib(aK, PK.f.VERTEX_ATTRIB_ARRAY_TYPE),
+              QK = "VERTEX_ATTRIB_ARRAY_INTEGER" in KK && KK.getVertexAttrib(aK, PK.f.VERTEX_ATTRIB_ARRAY_INTEGER),
+              WK = "VERTEX_ATTRIB_ARRAY_DIVISOR" in KK ? KK.getVertexAttrib(aK, PK.f.VERTEX_ATTRIB_ARRAY_DIVISOR) : 0;
+            iK.set(aK, {
+              buffer: pK,
+              offset: AK,
+              stride: XK
+            }), wK.push(`@${aK} buf#${(0,PK.Q)(pK)} +${AK} stride ${XK} ${VK}x0x${rK.toString(16)}${QK?" int":""} div ${WK}`)
           }
           return {
-            lines: bh,
-            byLocation: Bh
+            lines: wK,
+            byLocation: iK
           }
-        }(hh);
-        if (Zh.attributes = xh.lines, "inst" === Bh.terrain) {
+        }(KK);
+        if (rK.attributes = pK.lines, "inst" === iK.terrain) {
           const {
-            group: Vh,
-            chunk: vh
-          } = function(hh, bh, Bh) {
-            const xh = bh.get(Kh.c),
-              Vh = hh.getVertexAttrib(Kh.c, Kh.j.CURRENT_VERTEX_ATTRIB),
-              kh = xh ? `+${xh.offset}` : Vh ? Array.from(Vh).slice(0, 3).join(",") : "?";
-            let Oh = Bh.groups.get(kh);
-            return void 0 === Oh && (Oh = Bh.groups.size, Bh.groups.set(kh, Oh)), {
-              group: Oh,
-              chunk: kh
+            group: aK,
+            chunk: VK
+          } = function(KK, wK, iK) {
+            const pK = wK.get(PK.b),
+              aK = KK.getVertexAttrib(PK.b, PK.f.CURRENT_VERTEX_ATTRIB),
+              AK = pK ? `+${pK.offset}` : aK ? Array.from(aK).slice(0, 3).join(",") : "?";
+            let XK = iK.groups.get(AK);
+            return void 0 === XK && (XK = iK.groups.size, iK.groups.set(AK, XK)), {
+              group: XK,
+              chunk: AK
             }
-          }(hh, xh.byLocation, Oh);
-          Zh.group = Vh, Zh.chunk = vh;
-          for (const hh of [Kh.A, Kh.o]) {
-            var Rh;
-            const bh = null === (Rh = xh.byLocation.get(hh)) || void 0 === Rh ? void 0 : Rh.buffer;
-            bh && Zh.pages.push({
+          }(KK, pK.byLocation, XK);
+          rK.group = aK, rK.chunk = VK;
+          for (const KK of [PK.J, PK.n]) {
+            var QK;
+            const wK = null === (QK = pK.byLocation.get(KK)) || void 0 === QK ? void 0 : QK.buffer;
+            wK && rK.pages.push({
               kind: "buf",
-              buffer: bh
+              buffer: wK
             })
-          }! function(hh, bh, Bh, xh, Vh, kh, Oh) {
-            const vh = xh.get(Kh.A),
-              Zh = Oh.parts.get(kh);
-            if (void 0 === Zh && Oh.parts.size >= Kh.p) return;
-            const Rh = Math.min(Vh, Kh.w, Kh.s - (null !== Zh && void 0 !== Zh ? Zh : 0));
-            if (null === vh || void 0 === vh || !vh.buffer || Rh <= 0) return;
-            const nh = Lh(hh, bh, Bh);
-            if (!nh) return;
-            const oh = vh.stride || 12,
-              Wh = Sh(hh, vh.buffer, vh.offset, (Rh - 1) * oh + 12),
-              Th = new DataView(Wh.buffer),
-              Hh = function(hh, bh) {
-                const Bh = function(hh) {
-                    const bh = gh.get(hh);
-                    if (void 0 !== bh && (null === bh || hh.isProgram(bh))) return bh;
-                    Kh.H.inProbe = !0;
-                    let Bh = null;
+          }! function(KK, wK, iK, pK, aK, AK, XK) {
+            const VK = pK.get(PK.J),
+              rK = XK.parts.get(AK);
+            if (void 0 === rK && XK.parts.size >= PK.r) return;
+            const QK = Math.min(aK, PK.D, PK.v - (null !== rK && void 0 !== rK ? rK : 0));
+            if (null === VK || void 0 === VK || !VK.buffer || QK <= 0) return;
+            const WK = hK(KK, wK, iK);
+            if (!WK) return;
+            const UK = VK.stride || 12,
+              vK = JK(KK, VK.buffer, VK.offset, (QK - 1) * UK + 12),
+              sK = new DataView(vK.buffer),
+              jK = function(KK, wK) {
+                const iK = function(KK) {
+                    const wK = dK.get(KK);
+                    if (void 0 !== wK && (null === wK || KK.isProgram(wK))) return wK;
+                    PK.P.inProbe = !0;
+                    let iK = null;
                     try {
-                      Bh = ph(hh, ah, Nh, "fed", "the record feed")
+                      iK = NK(KK, MK, OK, "fed", "the record feed")
                     } finally {
-                      Kh.H.inProbe = !1
+                      PK.P.inProbe = !1
                     }
-                    return gh.set(hh, Bh), Bh
-                  }(hh),
-                  xh = Bh ? Jh(hh, Bh, bh, (() => {
-                    hh.drawArraysInstanced(Kh.j.POINTS, 0, 1, bh)
+                    return dK.set(KK, iK), iK
+                  }(KK),
+                  pK = iK ? DK(KK, iK, wK, (() => {
+                    KK.drawArraysInstanced(PK.f.POINTS, 0, 1, wK)
                   }), "decode probe input (the record feed)") : null;
-                return xh ? new Uint32Array(xh.buffer) : null
-              }(hh, Rh);
-            Hh || Oh.fed.failed++;
-            const th = Jh(hh, nh, 4 * Rh, (() => {
-              hh.drawArraysInstanced(Kh.j.POINTS, 0, 4, Rh)
+                return pK ? new Uint32Array(pK.buffer) : null
+              }(KK, QK);
+            jK || XK.fed.failed++;
+            const tK = DK(KK, WK, 4 * QK, (() => {
+              KK.drawArraysInstanced(PK.f.POINTS, 0, 4, QK)
             }));
-            if (!th) return;
-            Oh.parts.set(kh, (null !== Zh && void 0 !== Zh ? Zh : 0) + Rh);
-            for (let fh = 0; fh < Rh; fh++) {
-              const hh = fh * oh,
-                bh = [Th.getUint32(hh, !0), Th.getUint32(hh + 4, !0), Th.getUint32(hh + 8, !0)],
-                Bh = Hh ? [Hh[3 * fh], Hh[3 * fh + 1], Hh[3 * fh + 2]] : bh;
-              Hh && (Oh.fed.records++, Bh.some(((hh, Bh) => hh !== bh[Bh])) && (Oh.fed.differing++, Oh.fed.first.length < 8 && Oh.fed.first.push(`part ${kh} instance ${fh}: fed ${Bh.map(ch).join(" ")} buffer ${bh.map(ch).join(" ")}`)));
-              for (let xh = 0; xh < 4; xh++) {
-                const hh = 3 * (4 * fh + xh);
-                Oh.vertices.push({
-                  record: Bh,
-                  slot: xh,
-                  group: kh,
-                  gpu: [th[hh], th[hh + 1], th[hh + 2]]
+            if (!tK) return;
+            XK.parts.set(AK, (null !== rK && void 0 !== rK ? rK : 0) + QK);
+            for (let RK = 0; RK < QK; RK++) {
+              const KK = RK * UK,
+                wK = [sK.getUint32(KK, !0), sK.getUint32(KK + 4, !0), sK.getUint32(KK + 8, !0)],
+                iK = jK ? [jK[3 * RK], jK[3 * RK + 1], jK[3 * RK + 2]] : wK;
+              jK && (XK.fed.records++, iK.some(((KK, iK) => KK !== wK[iK])) && (XK.fed.differing++, XK.fed.first.length < 8 && XK.fed.first.push(`part ${AK} instance ${RK}: fed ${iK.map(ZK).join(" ")} buffer ${wK.map(ZK).join(" ")}`)));
+              for (let pK = 0; pK < 4; pK++) {
+                const KK = 3 * (4 * RK + pK);
+                XK.vertices.push({
+                  record: iK,
+                  slot: pK,
+                  group: AK,
+                  gpu: [tK[KK], tK[KK + 1], tK[KK + 2]]
                 })
               }
             }
-          }(hh, bh, Bh, xh.byLocation, kh, Vh, Oh)
+          }(KK, wK, iK, pK.byLocation, AK, aK, XK)
         } else {
-          const xh = Fh(hh, bh, 16),
-            kh = Fh(hh, bh, 8);
-          for (const hh of [xh, kh]) hh && Zh.pages.push({
+          const pK = fK(KK, wK, 16),
+            AK = fK(KK, wK, 8);
+          for (const KK of [pK, AK]) KK && rK.pages.push({
             kind: "tex",
-            texture: hh
+            texture: KK
           });
-          xh && function(hh, bh, Bh, xh, Vh, kh) {
-            if (kh.parts.size >= Kh.p) return;
-            const Oh = Lh(hh, bh, Bh);
-            if (!Oh) return;
-            let vh = 6 * Kh.s;
-            const Zh = [];
-            for (const [Th, Hh] of Vh) {
-              const hh = Math.min(Hh, vh, Math.max(6, 6 * Math.floor(Kh.s / Vh.length)));
-              hh > 0 && (Zh.push([Th, hh]), vh -= hh)
+          pK && function(KK, wK, iK, pK, aK, AK) {
+            if (AK.parts.size >= PK.r) return;
+            const XK = hK(KK, wK, iK);
+            if (!XK) return;
+            let VK = 6 * PK.v;
+            const rK = [];
+            for (const [sK, jK] of aK) {
+              const KK = Math.min(jK, VK, Math.max(6, 6 * Math.floor(PK.v / aK.length)));
+              KK > 0 && (rK.push([sK, KK]), VK -= KK)
             }
-            const Rh = Zh.reduce(((hh, bh) => {
-                let [, Bh] = bh;
-                return hh + Bh
+            const QK = rK.reduce(((KK, wK) => {
+                let [, iK] = wK;
+                return KK + iK
               }), 0),
-              nh = Jh(hh, Oh, Rh, (() => {
-                for (const [bh, Bh] of Zh) hh.drawArrays(Kh.j.POINTS, bh, Bh)
+              WK = DK(KK, XK, QK, (() => {
+                for (const [wK, iK] of rK) KK.drawArrays(PK.f.POINTS, wK, iK)
               }));
-            if (!nh) return;
-            let oh = 0;
-            for (const [Th, Hh] of Zh) {
-              const bh = Math.floor(Th / 6),
-                Bh = Math.floor((Th + Hh - 1) / 6) - bh + 1,
-                Vh = sh(hh, xh, Kh.h, bh, Bh);
-              for (let hh = Th; hh < Th + Hh; hh++, oh++) {
-                var Wh;
-                const Bh = 4 * (Math.floor(hh / 6) - bh),
-                  xh = [Vh[Bh], Vh[Bh + 1], Vh[Bh + 2]];
-                kh.parts.set(Vh[Bh + 3], (null !== (Wh = kh.parts.get(Vh[Bh + 3])) && void 0 !== Wh ? Wh : 0) + (hh % 6 === 0 ? 1 : 0)), kh.vertices.push({
-                  record: xh,
-                  slot: Kh.g[hh % 6],
-                  group: Vh[Bh + 3],
-                  gpu: [nh[3 * oh], nh[3 * oh + 1], nh[3 * oh + 2]]
+            if (!WK) return;
+            let UK = 0;
+            for (const [sK, jK] of rK) {
+              const wK = Math.floor(sK / 6),
+                iK = Math.floor((sK + jK - 1) / 6) - wK + 1,
+                aK = eK(KK, pK, PK.e, wK, iK);
+              for (let KK = sK; KK < sK + jK; KK++, UK++) {
+                var vK;
+                const iK = 4 * (Math.floor(KK / 6) - wK),
+                  pK = [aK[iK], aK[iK + 1], aK[iK + 2]];
+                AK.parts.set(aK[iK + 3], (null !== (vK = AK.parts.get(aK[iK + 3])) && void 0 !== vK ? vK : 0) + (KK % 6 === 0 ? 1 : 0)), AK.vertices.push({
+                  record: pK,
+                  slot: PK.d[KK % 6],
+                  group: aK[iK + 3],
+                  gpu: [WK[3 * UK], WK[3 * UK + 1], WK[3 * UK + 2]]
                 })
               }
             }
-          }(hh, bh, Bh, xh, Vh, Oh)
+          }(KK, wK, iK, pK, aK, XK)
         }
-      } catch (nh) {
-        Ch(`decode probe failed on program ${(0,Kh.Q)(Bh)}: ${String(nh)}`)
+      } catch (WK) {
+        gK(`decode probe failed on program ${(0,PK.W)(iK)}: ${String(WK)}`)
       }
     }
 
-    function Lh(hh, bh, Bh) {
-      if (void 0 !== Bh.probe) return Bh.probe && dh(hh, bh, Bh.probe), Bh.probe;
-      Bh.probe = null, Kh.H.inProbe = !0;
+    function hK(KK, wK, iK) {
+      if (void 0 !== iK.probe) return iK.probe && bK(KK, wK, iK.probe), iK.probe;
+      iK.probe = null, PK.P.inProbe = !0;
       try {
-        Bh.probe = function(hh, bh) {
-          return ph(hh, (0, Kh.M)(bh.vertex), bh.fragment, Kh.t, `program ${(0,Kh.Q)(bh)}'s twin`)
-        }(hh, Bh)
+        iK.probe = function(KK, wK) {
+          return NK(KK, (0, PK.V)(wK.vertex), wK.fragment, PK.z, `program ${(0,PK.W)(wK)}'s twin`)
+        }(KK, iK)
       } finally {
-        Kh.H.inProbe = !1
+        PK.P.inProbe = !1
       }
-      return Bh.probe && dh(hh, bh, Bh.probe), Bh.probe
+      return iK.probe && bK(KK, wK, iK.probe), iK.probe
     }
 
-    function ph(hh, bh, Bh, xh, Vh) {
-      const kh = [hh.createShader(Kh.j.VERTEX_SHADER), hh.createShader(Kh.j.FRAGMENT_SHADER)],
-        Oh = hh.createProgram();
-      if (!Oh || !kh[0] || !kh[1]) return null;
-      hh.shaderSource(kh[0], bh), hh.shaderSource(kh[1], Bh);
-      for (const Zh of kh) hh.compileShader(Zh), hh.attachShader(Oh, Zh);
-      hh.transformFeedbackVaryings(Oh, [xh], Kh.j.INTERLEAVED_ATTRIBS), hh.linkProgram(Oh);
-      for (const Zh of kh) hh.deleteShader(Zh);
-      var vh;
-      return hh.getProgramParameter(Oh, Kh.j.LINK_STATUS) ? Oh : (Ch(`decode probe: ${Vh} failed to link: ${Yh(null!==(vh=hh.getProgramInfoLog(Oh))&&void 0!==vh?vh:"",300)}`), hh.deleteProgram(Oh), null)
+    function NK(KK, wK, iK, pK, aK) {
+      const AK = [KK.createShader(PK.f.VERTEX_SHADER), KK.createShader(PK.f.FRAGMENT_SHADER)],
+        XK = KK.createProgram();
+      if (!XK || !AK[0] || !AK[1]) return null;
+      KK.shaderSource(AK[0], wK), KK.shaderSource(AK[1], iK);
+      for (const rK of AK) KK.compileShader(rK), KK.attachShader(XK, rK);
+      KK.transformFeedbackVaryings(XK, [pK], PK.f.INTERLEAVED_ATTRIBS), KK.linkProgram(XK);
+      for (const rK of AK) KK.deleteShader(rK);
+      var VK;
+      return KK.getProgramParameter(XK, PK.f.LINK_STATUS) ? XK : (gK(`decode probe: ${aK} failed to link: ${LK(null!==(VK=KK.getProgramInfoLog(XK))&&void 0!==VK?VK:"",300)}`), KK.deleteProgram(XK), null)
     }
 
-    function dh(hh, bh, Bh) {
-      const xh = hh.getProgramParameter(bh, Kh.j.ACTIVE_UNIFORM_BLOCKS);
-      for (let vh = 0; vh < xh; vh++) {
-        const xh = hh.getActiveUniformBlockName(bh, vh),
-          Vh = null === xh ? Kh.j.INVALID_INDEX : hh.getUniformBlockIndex(Bh, xh);
-        Vh !== Kh.j.INVALID_INDEX && hh.uniformBlockBinding(Bh, Vh, hh.getActiveUniformBlockParameter(bh, vh, Kh.j.UNIFORM_BLOCK_BINDING))
+    function bK(KK, wK, iK) {
+      const pK = KK.getProgramParameter(wK, PK.f.ACTIVE_UNIFORM_BLOCKS);
+      for (let VK = 0; VK < pK; VK++) {
+        const pK = KK.getActiveUniformBlockName(wK, VK),
+          aK = null === pK ? PK.f.INVALID_INDEX : KK.getUniformBlockIndex(iK, pK);
+        aK !== PK.f.INVALID_INDEX && KK.uniformBlockBinding(iK, aK, KK.getActiveUniformBlockParameter(wK, VK, PK.f.UNIFORM_BLOCK_BINDING))
       }
-      const Vh = hh.getParameter(Kh.j.CURRENT_PROGRAM);
-      hh.useProgram(Bh);
-      const kh = hh.getProgramParameter(bh, Kh.j.ACTIVE_UNIFORMS),
-        Oh = hh.getActiveUniforms(bh, [...Array(kh).keys()], Kh.j.UNIFORM_BLOCK_INDEX);
-      for (let vh = 0; vh < kh; vh++) {
-        const xh = hh.getActiveUniform(bh, vh);
-        if (!xh || -1 !== Oh[vh]) continue;
-        const Vh = xh.name.replace(/\[0\]$/, "");
-        for (let kh = 0; kh < xh.size; kh++) {
-          const Oh = xh.size > 1 ? `${Vh}[${kh}]` : xh.name,
-            vh = hh.getUniformLocation(bh, Oh),
-            Zh = hh.getUniformLocation(Bh, Oh);
-          vh && Zh && Ih(hh, Zh, xh.type, hh.getUniform(bh, vh))
+      const aK = KK.getParameter(PK.f.CURRENT_PROGRAM);
+      KK.useProgram(iK);
+      const AK = KK.getProgramParameter(wK, PK.f.ACTIVE_UNIFORMS),
+        XK = KK.getActiveUniforms(wK, [...Array(AK).keys()], PK.f.UNIFORM_BLOCK_INDEX);
+      for (let VK = 0; VK < AK; VK++) {
+        const pK = KK.getActiveUniform(wK, VK);
+        if (!pK || -1 !== XK[VK]) continue;
+        const aK = pK.name.replace(/\[0\]$/, "");
+        for (let AK = 0; AK < pK.size; AK++) {
+          const XK = pK.size > 1 ? `${aK}[${AK}]` : pK.name,
+            VK = KK.getUniformLocation(wK, XK),
+            rK = KK.getUniformLocation(iK, XK);
+          VK && rK && CK(KK, rK, pK.type, KK.getUniform(wK, VK))
         }
       }
-      hh.useProgram(Vh)
+      KK.useProgram(aK)
     }
 
-    function Ih(hh, bh, Bh, xh) {
-      const Vh = ArrayBuffer.isView(xh) ? Array.from(xh) : [Number(xh)];
-      switch (Bh) {
-        case Kh.j.FLOAT:
-          return void hh.uniform1f(bh, Vh[0]);
-        case Kh.j.FLOAT_VEC2:
-          return void hh.uniform2fv(bh, Vh);
-        case Kh.j.FLOAT_VEC3:
-          return void hh.uniform3fv(bh, Vh);
-        case Kh.j.FLOAT_VEC4:
-          return void hh.uniform4fv(bh, Vh);
-        case Kh.j.FLOAT_MAT3:
-          return void hh.uniformMatrix3fv(bh, !1, Vh);
-        case Kh.j.FLOAT_MAT4:
-          return void hh.uniformMatrix4fv(bh, !1, Vh);
-        case Kh.j.UNSIGNED_INT:
-          return void hh.uniform1ui(bh, Vh[0]);
-        case Kh.j.UNSIGNED_INT_VEC2:
-          return void hh.uniform2uiv(bh, Vh);
-        case Kh.j.UNSIGNED_INT_VEC3:
-          return void hh.uniform3uiv(bh, Vh);
-        case Kh.j.UNSIGNED_INT_VEC4:
-          return void hh.uniform4uiv(bh, Vh);
-        case Kh.j.INT_VEC2:
-          return void hh.uniform2iv(bh, Vh);
-        case Kh.j.INT_VEC3:
-          return void hh.uniform3iv(bh, Vh);
-        case Kh.j.INT_VEC4:
-          return void hh.uniform4iv(bh, Vh);
+    function CK(KK, wK, iK, pK) {
+      const aK = ArrayBuffer.isView(pK) ? Array.from(pK) : [Number(pK)];
+      switch (iK) {
+        case PK.f.FLOAT:
+          return void KK.uniform1f(wK, aK[0]);
+        case PK.f.FLOAT_VEC2:
+          return void KK.uniform2fv(wK, aK);
+        case PK.f.FLOAT_VEC3:
+          return void KK.uniform3fv(wK, aK);
+        case PK.f.FLOAT_VEC4:
+          return void KK.uniform4fv(wK, aK);
+        case PK.f.FLOAT_MAT3:
+          return void KK.uniformMatrix3fv(wK, !1, aK);
+        case PK.f.FLOAT_MAT4:
+          return void KK.uniformMatrix4fv(wK, !1, aK);
+        case PK.f.UNSIGNED_INT:
+          return void KK.uniform1ui(wK, aK[0]);
+        case PK.f.UNSIGNED_INT_VEC2:
+          return void KK.uniform2uiv(wK, aK);
+        case PK.f.UNSIGNED_INT_VEC3:
+          return void KK.uniform3uiv(wK, aK);
+        case PK.f.UNSIGNED_INT_VEC4:
+          return void KK.uniform4uiv(wK, aK);
+        case PK.f.INT_VEC2:
+          return void KK.uniform2iv(wK, aK);
+        case PK.f.INT_VEC3:
+          return void KK.uniform3iv(wK, aK);
+        case PK.f.INT_VEC4:
+          return void KK.uniform4iv(wK, aK);
         default:
-          hh.uniform1i(bh, Vh[0])
+          KK.uniform1i(wK, aK[0])
       }
     }
 
-    function Jh(hh, bh, Bh, xh) {
-      let Vh = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "decode probe";
-      const kh = hh.getParameter(Kh.j.CURRENT_PROGRAM),
-        Oh = hh.getParameter(Kh.j.TRANSFORM_FEEDBACK_BINDING),
-        vh = hh.getParameter(Kh.j.TRANSFORM_FEEDBACK_BUFFER_BINDING),
-        Zh = hh.getParameter(Kh.j.COPY_READ_BUFFER_BINDING),
-        Rh = hh.isEnabled(Kh.j.RASTERIZER_DISCARD),
-        nh = hh.createTransformFeedback(),
-        oh = hh.createBuffer();
-      Kh.H.inProbe = !0;
+    function DK(KK, wK, iK, pK) {
+      let aK = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : "decode probe";
+      const AK = KK.getParameter(PK.f.CURRENT_PROGRAM),
+        XK = KK.getParameter(PK.f.TRANSFORM_FEEDBACK_BINDING),
+        VK = KK.getParameter(PK.f.TRANSFORM_FEEDBACK_BUFFER_BINDING),
+        rK = KK.getParameter(PK.f.COPY_READ_BUFFER_BINDING),
+        QK = KK.isEnabled(PK.f.RASTERIZER_DISCARD),
+        WK = KK.createTransformFeedback(),
+        UK = KK.createBuffer();
+      PK.P.inProbe = !0;
       try {
-        const kh = hh.getError();
-        kh !== Kh.j.NO_ERROR && Ch(`GL error 0x${kh.toString(16)} pending before the decode probe (the renderer's)`), hh.useProgram(bh), hh.bindTransformFeedback(Kh.j.TRANSFORM_FEEDBACK, nh), hh.bindBuffer(Kh.j.TRANSFORM_FEEDBACK_BUFFER, oh), hh.bufferData(Kh.j.TRANSFORM_FEEDBACK_BUFFER, 12 * Bh, Kh.j.STREAM_READ), hh.bindBufferBase(Kh.j.TRANSFORM_FEEDBACK_BUFFER, 0, oh), hh.enable(Kh.j.RASTERIZER_DISCARD), hh.beginTransformFeedback(Kh.j.POINTS), xh(), hh.endTransformFeedback(), hh.bindBufferBase(Kh.j.TRANSFORM_FEEDBACK_BUFFER, 0, null);
-        const Oh = hh.getError();
-        if (Oh !== Kh.j.NO_ERROR) return Ch(`${Vh}: GL error 0x${Oh.toString(16)} on the feedback draw`), null;
-        const vh = new Float32Array(3 * Bh);
-        return hh.bindBuffer(Kh.j.COPY_READ_BUFFER, oh), hh.getBufferSubData(Kh.j.COPY_READ_BUFFER, 0, vh), vh
+        const AK = KK.getError();
+        AK !== PK.f.NO_ERROR && gK(`GL error 0x${AK.toString(16)} pending before the decode probe (the renderer's)`), KK.useProgram(wK), KK.bindTransformFeedback(PK.f.TRANSFORM_FEEDBACK, WK), KK.bindBuffer(PK.f.TRANSFORM_FEEDBACK_BUFFER, UK), KK.bufferData(PK.f.TRANSFORM_FEEDBACK_BUFFER, 12 * iK, PK.f.STREAM_READ), KK.bindBufferBase(PK.f.TRANSFORM_FEEDBACK_BUFFER, 0, UK), KK.enable(PK.f.RASTERIZER_DISCARD), KK.beginTransformFeedback(PK.f.POINTS), pK(), KK.endTransformFeedback(), KK.bindBufferBase(PK.f.TRANSFORM_FEEDBACK_BUFFER, 0, null);
+        const XK = KK.getError();
+        if (XK !== PK.f.NO_ERROR) return gK(`${aK}: GL error 0x${XK.toString(16)} on the feedback draw`), null;
+        const VK = new Float32Array(3 * iK);
+        return KK.bindBuffer(PK.f.COPY_READ_BUFFER, UK), KK.getBufferSubData(PK.f.COPY_READ_BUFFER, 0, VK), VK
       } finally {
-        Rh || hh.disable(Kh.j.RASTERIZER_DISCARD), hh.bindTransformFeedback(Kh.j.TRANSFORM_FEEDBACK, Oh), hh.bindBuffer(Kh.j.TRANSFORM_FEEDBACK_BUFFER, vh), hh.bindBuffer(Kh.j.COPY_READ_BUFFER, Zh), hh.deleteTransformFeedback(nh), hh.deleteBuffer(oh), hh.useProgram(kh), Kh.H.inProbe = !1
+        QK || KK.disable(PK.f.RASTERIZER_DISCARD), KK.bindTransformFeedback(PK.f.TRANSFORM_FEEDBACK, XK), KK.bindBuffer(PK.f.TRANSFORM_FEEDBACK_BUFFER, VK), KK.bindBuffer(PK.f.COPY_READ_BUFFER, rK), KK.deleteTransformFeedback(WK), KK.deleteBuffer(UK), KK.useProgram(AK), PK.P.inProbe = !1
       }
     }
 
-    function Sh(hh, bh, Bh, xh) {
-      const Vh = hh.getParameter(Kh.j.COPY_READ_BUFFER_BINDING),
-        kh = new Uint8Array(xh);
-      return hh.bindBuffer(Kh.j.COPY_READ_BUFFER, bh), hh.getBufferSubData(Kh.j.COPY_READ_BUFFER, Bh, kh), hh.bindBuffer(Kh.j.COPY_READ_BUFFER, Vh), kh
+    function JK(KK, wK, iK, pK) {
+      const aK = KK.getParameter(PK.f.COPY_READ_BUFFER_BINDING),
+        AK = new Uint8Array(pK);
+      return KK.bindBuffer(PK.f.COPY_READ_BUFFER, wK), KK.getBufferSubData(PK.f.COPY_READ_BUFFER, iK, AK), KK.bindBuffer(PK.f.COPY_READ_BUFFER, aK), AK
     }
-    const ah = `#version 300 es\nlayout(location = ${Kh.A}) in uvec3 record;\nflat out uvec3 fed;\nvoid main() {\n\tfed = record;\n\tgl_Position = vec4(0.0);\n\tgl_PointSize = 1.0;\n}\n`,
-      Nh = "#version 300 es\nprecision highp float;\nout vec4 color;\nvoid main() {\n\tcolor = vec4(0.0);\n}\n",
-      gh = new WeakMap;
+    const MK = `#version 300 es\nlayout(location = ${PK.J}) in uvec3 record;\nflat out uvec3 fed;\nvoid main() {\n\tfed = record;\n\tgl_Position = vec4(0.0);\n\tgl_PointSize = 1.0;\n}\n`,
+      OK = "#version 300 es\nprecision highp float;\nout vec4 color;\nvoid main() {\n\tcolor = vec4(0.0);\n}\n",
+      dK = new WeakMap;
 
-    function Fh(hh, bh, Bh) {
-      const xh = hh.getProgramParameter(bh, Kh.j.ACTIVE_UNIFORMS),
-        Vh = hh.getParameter(Kh.j.ACTIVE_TEXTURE);
+    function fK(KK, wK, iK) {
+      const pK = KK.getProgramParameter(wK, PK.f.ACTIVE_UNIFORMS),
+        aK = KK.getParameter(PK.f.ACTIVE_TEXTURE);
       try {
-        for (let Vh = 0; Vh < xh; Vh++) {
-          const xh = hh.getActiveUniform(bh, Vh);
-          if ((null === xh || void 0 === xh ? void 0 : xh.type) !== Kh.j.UNSIGNED_INT_SAMPLER_2D) continue;
-          const kh = hh.getUniformLocation(bh, xh.name),
-            Oh = kh ? hh.getUniform(bh, kh) : -1;
-          if (Oh < 0) continue;
-          hh.activeTexture(Kh.j.TEXTURE0 + Oh);
-          const vh = hh.getParameter(Kh.j.TEXTURE_BINDING_2D);
-          if (vh && Kh.D.get(vh) === Bh) return vh
+        for (let aK = 0; aK < pK; aK++) {
+          const pK = KK.getActiveUniform(wK, aK);
+          if ((null === pK || void 0 === pK ? void 0 : pK.type) !== PK.f.UNSIGNED_INT_SAMPLER_2D) continue;
+          const AK = KK.getUniformLocation(wK, pK.name),
+            XK = AK ? KK.getUniform(wK, AK) : -1;
+          if (XK < 0) continue;
+          KK.activeTexture(PK.f.TEXTURE0 + XK);
+          const VK = KK.getParameter(PK.f.TEXTURE_BINDING_2D);
+          if (VK && PK.M.get(VK) === iK) return VK
         }
         return null
       } finally {
-        hh.activeTexture(Vh)
+        KK.activeTexture(aK)
       }
     }
 
-    function sh(hh, bh, Bh, xh, Vh) {
-      const kh = new Uint32Array(4 * Vh),
-        Oh = hh.getParameter(Kh.j.READ_FRAMEBUFFER_BINDING),
-        vh = hh.createFramebuffer();
-      hh.bindFramebuffer(Kh.j.READ_FRAMEBUFFER, vh), hh.framebufferTexture2D(Kh.j.READ_FRAMEBUFFER, Kh.j.COLOR_ATTACHMENT0, Kh.j.TEXTURE_2D, bh, 0);
+    function eK(KK, wK, iK, pK, aK) {
+      const AK = new Uint32Array(4 * aK),
+        XK = KK.getParameter(PK.f.READ_FRAMEBUFFER_BINDING),
+        VK = KK.createFramebuffer();
+      KK.bindFramebuffer(PK.f.READ_FRAMEBUFFER, VK), KK.framebufferTexture2D(PK.f.READ_FRAMEBUFFER, PK.f.COLOR_ATTACHMENT0, PK.f.TEXTURE_2D, wK, 0);
       try {
-        let bh = 0;
-        for (; bh < Vh;) {
-          const Oh = xh + bh,
-            vh = Oh % Bh,
-            Zh = Math.min(Vh - bh, Bh - vh);
-          hh.readPixels(vh, Math.floor(Oh / Bh), Zh, 1, Kh.j.RGBA_INTEGER, Kh.j.UNSIGNED_INT, kh.subarray(4 * bh, 4 * (bh + Zh))), bh += Zh
+        let wK = 0;
+        for (; wK < aK;) {
+          const XK = pK + wK,
+            VK = XK % iK,
+            rK = Math.min(aK - wK, iK - VK);
+          KK.readPixels(VK, Math.floor(XK / iK), rK, 1, PK.f.RGBA_INTEGER, PK.f.UNSIGNED_INT, AK.subarray(4 * wK, 4 * (wK + rK))), wK += rK
         }
       } finally {
-        hh.bindFramebuffer(Kh.j.READ_FRAMEBUFFER, Oh), hh.deleteFramebuffer(vh)
+        KK.bindFramebuffer(PK.f.READ_FRAMEBUFFER, XK), KK.deleteFramebuffer(VK)
       }
-      return kh
+      return AK
     }
 
-    function qh(hh, bh, Bh) {
-      let xh = 0,
-        Vh = 0;
-      for (let Zh = 0; Zh < bh.bytes.length; Zh += Kh.m) {
-        xh++;
-        const hh = Math.min(Zh + Kh.m, bh.bytes.length);
-        fh(bh.bytes.subarray(Zh, hh)) !== fh(Bh.subarray(Zh, hh)) && Vh++
+    function oK(KK, wK, iK) {
+      let pK = 0,
+        aK = 0;
+      for (let rK = 0; rK < wK.bytes.length; rK += PK.j) {
+        pK++;
+        const KK = Math.min(rK + PK.j, wK.bytes.length);
+        RK(wK.bytes.subarray(rK, KK)) !== RK(iK.subarray(rK, KK)) && aK++
       }
-      const kh = `${hh} ${bh.bytes.length} B cpu ${fh(bh.bytes).toString(16)} gpu ${fh(Bh).toString(16)}, ${Vh}/${xh} blocks differ${bh.missed?`, ${bh.missed} GPU-side writes uncopied`:""}`;
-      if (0 === Vh) return kh;
+      const AK = `${KK} ${wK.bytes.length} B cpu ${RK(wK.bytes).toString(16)} gpu ${RK(iK).toString(16)}, ${aK}/${pK} blocks differ${wK.missed?`, ${wK.missed} GPU-side writes uncopied`:""}`;
+      if (0 === aK) return AK;
       const {
-        count: Oh,
-        offsets: vh
-      } = function(hh, bh) {
-        let Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 8;
-        const xh = Math.min(hh.length, bh.length);
-        let Vh = Math.abs(hh.length - bh.length);
-        const kh = [];
-        for (let Oh = 0; Oh < xh; Oh++) hh[Oh] !== bh[Oh] && (Vh++, kh.length < Bh && kh.push(Oh));
+        count: XK,
+        offsets: VK
+      } = function(KK, wK) {
+        let iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 8;
+        const pK = Math.min(KK.length, wK.length);
+        let aK = Math.abs(KK.length - wK.length);
+        const AK = [];
+        for (let XK = 0; XK < pK; XK++) KK[XK] !== wK[XK] && (aK++, AK.length < iK && AK.push(XK));
         return {
-          count: Vh,
-          offsets: kh
+          count: aK,
+          offsets: AK
         }
-      }(bh.bytes, Bh);
-      return ih([`${kh}: ${Oh} bytes differ`, ...vh.map((hh => `  +${hh}: cpu ${Xh(bh.bytes,hh)} | gpu ${Xh(Bh,hh)}`))].join("\n")), `${kh}: ${Oh} bytes differ, first at ${vh.join(", ")} (context in the saved file)`
+      }(wK.bytes, iK);
+      return IK([`${AK}: ${XK} bytes differ`, ...VK.map((KK => `  +${KK}: cpu ${cK(wK.bytes,KK)} | gpu ${cK(iK,KK)}`))].join("\n")), `${AK}: ${XK} bytes differ, first at ${VK.join(", ")} (context in the saved file)`
     }
 
-    function zh(hh) {
-      if (0 === hh.vertices.length) return void Ch(`decode probe (${hh.reason}): no terrain draw probed (${hh.draws.length} seen)`);
-      const bh = function(hh) {
-          const bh = new Map;
-          for (const xh of hh) {
-            const hh = bh.get(xh.group);
-            hh ? hh.push(xh) : bh.set(xh.group, [xh])
+    function FK(KK) {
+      if (0 === KK.vertices.length) return void gK(`decode probe (${KK.reason}): no terrain draw probed (${KK.draws.length} seen)`);
+      const wK = function(KK) {
+          const wK = new Map;
+          for (const pK of KK) {
+            const KK = wK.get(pK.group);
+            KK ? KK.push(pK) : wK.set(pK.group, [pK])
           }
-          const Bh = {
-            vertices: hh.length,
+          const iK = {
+            vertices: KK.length,
             mismatches: 0,
             byDirection: new Array(8).fill(0),
             byDiagonal: [0, 0],
@@ -518,67 +518,67 @@ export const modules = {
             translations: new Map,
             first: []
           };
-          for (const [xh, Vh] of bh) {
-            const hh = new Map,
-              bh = Vh.map((bh => {
-                const Bh = Th(bh.record, bh.slot),
-                  xh = [bh.gpu[0] - Bh[0], bh.gpu[1] - Bh[1], bh.gpu[2] - Bh[2]],
-                  Vh = xh.map((hh => Math.round(64 * hh))).join(","),
-                  kh = hh.get(Vh);
-                return kh ? kh.count++ : hh.set(Vh, {
+          for (const [pK, aK] of wK) {
+            const KK = new Map,
+              wK = aK.map((wK => {
+                const iK = sK(wK.record, wK.slot),
+                  pK = [wK.gpu[0] - iK[0], wK.gpu[1] - iK[1], wK.gpu[2] - iK[2]],
+                  aK = pK.map((KK => Math.round(64 * KK))).join(","),
+                  AK = KK.get(aK);
+                return AK ? AK.count++ : KK.set(aK, {
                   count: 1,
-                  offset: xh
-                }), Bh
+                  offset: pK
+                }), iK
               }));
-            let kh = [0, 0, 0],
-              Oh = 0;
-            for (const Bh of hh.values()) Bh.count > Oh && (Oh = Bh.count, kh = Bh.offset);
-            Bh.translations.set(xh, kh), Vh.forEach(((hh, xh) => {
-              var Vh;
-              const Oh = [bh[xh][0] + kh[0], bh[xh][1] + kh[1], bh[xh][2] + kh[2]];
-              if (Oh.every(((bh, Bh) => {
-                  return xh = hh.gpu[Bh], Vh = bh, Math.abs(xh - Vh) <= Math.max(.001, 1e-6 * Math.abs(Vh));
-                  var xh, Vh
+            let AK = [0, 0, 0],
+              XK = 0;
+            for (const iK of KK.values()) iK.count > XK && (XK = iK.count, AK = iK.offset);
+            iK.translations.set(pK, AK), aK.forEach(((KK, pK) => {
+              var aK;
+              const XK = [wK[pK][0] + AK[0], wK[pK][1] + AK[1], wK[pK][2] + AK[2]];
+              if (XK.every(((wK, iK) => {
+                  return pK = KK.gpu[iK], aK = wK, Math.abs(pK - aK) <= Math.max(.001, 1e-6 * Math.abs(aK));
+                  var pK, aK
                 }))) return;
-              Bh.mismatches++, Bh.byDirection[vh(hh.record[2])]++, Bh.byDiagonal[Zh(hh.record[2])]++;
-              const Rh = Hh(hh.record);
-              Bh.byBand[Rh] = (null !== (Vh = Bh.byBand[Rh]) && void 0 !== Vh ? Vh : 0) + 1, Bh.first.length < th && Bh.first.push({
-                ...hh,
-                expected: Oh
+              iK.mismatches++, iK.byDirection[VK(KK.record[2])]++, iK.byDiagonal[rK(KK.record[2])]++;
+              const QK = jK(KK.record);
+              iK.byBand[QK] = (null !== (aK = iK.byBand[QK]) && void 0 !== aK ? aK : 0) + 1, iK.first.length < tK && iK.first.push({
+                ...KK,
+                expected: XK
               })
             }))
           }
-          return Bh
-        }(hh.vertices),
-        Bh = bh.byDirection.map(((hh, bh) => hh ? `${Oh[bh]} ${hh}` : "")).filter(Boolean).join(" "),
-        xh = Object.entries(bh.byBand).map((hh => {
-          let [bh, Bh] = hh;
-          return `${bh}: ${Bh}`
+          return iK
+        }(KK.vertices),
+        iK = wK.byDirection.map(((KK, wK) => KK ? `${XK[wK]} ${KK}` : "")).filter(Boolean).join(" "),
+        pK = Object.entries(wK.byBand).map((KK => {
+          let [wK, iK] = KK;
+          return `${wK}: ${iK}`
         })).join(" ");
-      if (Ch(`decode probe (${hh.reason}): ${bh.mismatches}/${bh.vertices} vertices differ from the CPU decode over ${hh.parts.size} parts, in the probe's own transform feedback draw (the frame's draws can still differ)` + (bh.mismatches ? ` by direction [${Bh}] diagonal [0: ${bh.byDiagonal[0]} 1: ${bh.byDiagonal[1]}] extent [${xh}]` : "")), hh.fed.records > 0 || hh.fed.failed > 0) {
-        Ch(`decode probe input: ${hh.fed.differing}/${hh.fed.records} instanced records the vertex input fed differ from the buffer's readback` + (hh.fed.differing ? " (H2: the GPU's vertex copy differs, unless the feed's own integer pass-through is the fault)" : "") + (hh.fed.failed ? `; the feed failed on ${hh.fed.failed} draws, whose decode is held to the buffer's readback` : ""));
-        for (const bh of hh.fed.first) Ch(`  ${bh}`)
+      if (gK(`decode probe (${KK.reason}): ${wK.mismatches}/${wK.vertices} vertices differ from the CPU decode over ${KK.parts.size} parts, in the probe's own transform feedback draw (the frame's draws can still differ)` + (wK.mismatches ? ` by direction [${iK}] diagonal [0: ${wK.byDiagonal[0]} 1: ${wK.byDiagonal[1]}] extent [${pK}]` : "")), KK.fed.records > 0 || KK.fed.failed > 0) {
+        gK(`decode probe input: ${KK.fed.differing}/${KK.fed.records} instanced records the vertex input fed differ from the buffer's readback` + (KK.fed.differing ? " (H2: the GPU's vertex copy differs, unless the feed's own integer pass-through is the fault)" : "") + (KK.fed.failed ? `; the feed failed on ${KK.fed.failed} draws, whose decode is held to the buffer's readback` : ""));
+        for (const wK of KK.fed.first) gK(`  ${wK}`)
       }
-      for (const Vh of bh.first) {
-        const [hh, bh, Bh] = Vh.record;
-        Ch(`  mismatch part ${Vh.group} r0 ${hh.toString(16)} r1 ${bh.toString(16)} r2 ${Bh.toString(16)} slot ${Vh.slot} (${Oh[vh(Bh)]}): expected ${Vh.expected.map(Dh).join(",")} gpu ${Vh.gpu.map(Dh).join(",")}`)
+      for (const aK of wK.first) {
+        const [KK, wK, iK] = aK.record;
+        gK(`  mismatch part ${aK.group} r0 ${KK.toString(16)} r1 ${wK.toString(16)} r2 ${iK.toString(16)} slot ${aK.slot} (${XK[VK(iK)]}): expected ${aK.expected.map(xK).join(",")} gpu ${aK.gpu.map(xK).join(",")}`)
       }
-      ih(`decode probe translations: ${[...bh.translations].map((hh=>{let[bh,Bh]=hh;return`${bh}: ${Bh.map(Dh).join(",")}`})).join("; ")}`)
+      IK(`decode probe translations: ${[...wK.translations].map((KK=>{let[wK,iK]=KK;return`${wK}: ${iK.map(xK).join(",")}`})).join("; ")}`)
     }
 
-    function ch(hh) {
-      return hh.toString(16)
+    function ZK(KK) {
+      return KK.toString(16)
     }
 
-    function Dh(hh) {
-      return Number.isInteger(hh) ? String(hh) : hh.toFixed(3)
+    function xK(KK) {
+      return Number.isInteger(KK) ? String(KK) : KK.toFixed(3)
     }
 
-    function jh(hh) {
-      return null !== Kh.H.pendingCheck ? Promise.resolve() : new Promise((bh => {
-        let Bh = !1;
-        const xh = {
-          reason: hh,
+    function yK(KK) {
+      return null !== PK.P.pendingCheck ? Promise.resolve() : new Promise((wK => {
+        let iK = !1;
+        const pK = {
+          reason: KK,
           terrainDraws: 0,
           draws: [],
           vertices: [],
@@ -591,73 +591,73 @@ export const modules = {
             failed: 0
           }
         };
-        Kh.H.pendingCheck = xh;
-        const Vh = () => {
-            Kh.H.pendingCheck = null;
+        PK.P.pendingCheck = pK;
+        const aK = () => {
+            PK.P.pendingCheck = null;
             try {
-              ! function(hh) {
-                Ch(`draw ranges (${hh.reason}): ${hh.terrainDraws} terrain draws in the frame, the first ${hh.draws.length} here`);
-                for (const bh of hh.draws) {
-                  const hh = bh.eW.slice(0, 8).map((hh => {
-                      let [bh, Bh] = hh;
-                      return `${bh}+${Bh}`
+              ! function(KK) {
+                gK(`draw ranges (${KK.reason}): ${KK.terrainDraws} terrain draws in the frame, the first ${KK.draws.length} here`);
+                for (const wK of KK.draws) {
+                  const KK = wK.bv.slice(0, 8).map((KK => {
+                      let [wK, iK] = KK;
+                      return `${wK}+${iK}`
                     })).join(" "),
-                    Bh = bh.eW.length > 8 ? ` (+${bh.eW.length-8} ranges)` : "";
-                  Ch(`  ${(0,Kh.Q)(bh.program)} ${bh.program.terrain} ${bh.call} ${hh}${Bh} x${bh.instances}${bh.group>=0?` part ${bh.group} chunk ${bh.chunk}`:""} | ${bh.attributes.join(" | ")}`)
+                    iK = wK.bv.length > 8 ? ` (+${wK.bv.length-8} ranges)` : "";
+                  gK(`  ${(0,PK.W)(wK.program)} ${wK.program.terrain} ${wK.call} ${KK}${iK} x${wK.instances}${wK.group>=0?` part ${wK.group} chunk ${wK.chunk}`:""} | ${wK.attributes.join(" | ")}`)
                 }
-              }(xh), zh(xh);
-              xh.draws.some((hh => "undefined" !== typeof WebGL2RenderingContext && hh.gl instanceof WebGL2RenderingContext)) || 0 === xh.draws.length ? function(hh) {
-                const bh = [],
-                  Bh = new Map;
-                for (const xh of hh)
-                  if ("undefined" !== typeof WebGL2RenderingContext && xh.gl instanceof WebGL2RenderingContext)
-                    for (const hh of xh.pages) Bh.set("buf" === hh.kind ? hh.buffer : hh.texture, {
-                      page: hh,
-                      gl: xh.gl
+              }(pK), FK(pK);
+              pK.draws.some((KK => "undefined" !== typeof WebGL2RenderingContext && KK.gl instanceof WebGL2RenderingContext)) || 0 === pK.draws.length ? function(KK) {
+                const wK = [],
+                  iK = new Map;
+                for (const pK of KK)
+                  if ("undefined" !== typeof WebGL2RenderingContext && pK.gl instanceof WebGL2RenderingContext)
+                    for (const KK of pK.pages) iK.set("buf" === KK.kind ? KK.buffer : KK.texture, {
+                      page: KK,
+                      gl: pK.gl
                     });
-                for (const [xh, {
-                    page: Vh,
-                    gl: kh
-                  }] of Bh) {
-                  const hh = Kh.S.get(xh);
-                  if (!hh) {
-                    bh.push(`${Vh.kind}#${(0,Kh.I)(xh)}: no CPU copy (${Kh.H.uncopied} pages over the copy budget)`);
+                for (const [pK, {
+                    page: aK,
+                    gl: AK
+                  }] of iK) {
+                  const KK = PK.Z.get(pK);
+                  if (!KK) {
+                    wK.push(`${aK.kind}#${(0,PK.Q)(pK)}: no CPU copy (${PK.P.uncopied} pages over the copy budget)`);
                     continue
                   }
-                  if ("buf" === Vh.kind) {
-                    bh.push(qh(`buf#${hh.id}`, hh, Sh(kh, Vh.buffer, 0, hh.bytes.length)));
+                  if ("buf" === aK.kind) {
+                    wK.push(oK(`buf#${KK.id}`, KK, JK(AK, aK.buffer, 0, KK.bytes.length)));
                     continue
                   }
-                  const Bh = sh(kh, Vh.texture, hh.width, 0, hh.width * hh.height),
-                    Oh = 16 === hh.texelBytes ? new Uint8Array(Bh.buffer) : new Uint8Array(new Uint16Array(Bh).buffer);
-                  bh.push(qh(`tex#${hh.id} (${16===hh.texelBytes?"records":"light"})`, hh, Oh))
+                  const iK = eK(AK, aK.texture, KK.width, 0, KK.width * KK.height),
+                    XK = 16 === KK.texelBytes ? new Uint8Array(iK.buffer) : new Uint8Array(new Uint16Array(iK).buffer);
+                  wK.push(oK(`tex#${KK.id} (${16===KK.texelBytes?"records":"light"})`, KK, XK))
                 }
-                for (const xh of bh) Ch(`page readback ${xh}`)
-              }(xh.draws) : Ch("page readback: none on WebGL1 (no buffer readback)")
-            } catch (hh) {
-              Ch(`check failed: ${String(hh)}`)
+                for (const pK of wK) gK(`page readback ${pK}`)
+              }(pK.draws) : gK("page readback: none on WebGL1 (no buffer readback)")
+            } catch (KK) {
+              gK(`check failed: ${String(KK)}`)
             }
-            bh()
+            wK()
           },
-          kh = () => {
-            if (xh.draws.length > 0 && !Bh) return Bh = !0, void setTimeout(Vh, 0);
-            Bh || requestAnimationFrame(kh)
+          AK = () => {
+            if (pK.draws.length > 0 && !iK) return iK = !0, void setTimeout(aK, 0);
+            iK || requestAnimationFrame(AK)
           };
-        requestAnimationFrame(kh), setTimeout((() => {
-          Bh || (Bh = !0, Vh())
+        requestAnimationFrame(AK), setTimeout((() => {
+          iK || (iK = !0, aK())
         }), 5e3)
       }))
     }
-    var eh = Bh(8122);
-    let Gh = !1;
-    const yh = new WeakMap,
-      Ph = new WeakMap,
-      rh = new WeakMap,
-      Uh = {
+    var zK = iK(8330);
+    let SK = !1;
+    const mK = new WeakMap,
+      TK = new WeakMap,
+      GK = new WeakMap,
+      EK = {
         gl: 0,
         lost: 0
       };
-    let Ah = {
+    let kK = {
         inst: {
           draws: 0,
           faces: 0
@@ -671,307 +671,307 @@ export const modules = {
           faces: 0
         }
       },
-      Mh = {
+      lK = {
         buffer: 0,
         texture: 0
       },
-      Eh = 0;
+      nK = 0;
 
-    function uh(hh) {
-      let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
-        Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
-      if (hh instanceof ArrayBuffer) return new Uint8Array(hh, bh, Bh || void 0);
-      if (!ArrayBuffer.isView(hh)) return null;
-      const xh = "BYTES_PER_ELEMENT" in hh ? hh.BYTES_PER_ELEMENT : 1,
-        Vh = hh.byteOffset + bh * xh,
-        kh = Bh ? Bh * xh : hh.byteLength - bh * xh;
-      return new Uint8Array(hh.buffer, Vh, Math.max(0, kh))
+    function BK(KK) {
+      let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : 0,
+        iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0;
+      if (KK instanceof ArrayBuffer) return new Uint8Array(KK, wK, iK || void 0);
+      if (!ArrayBuffer.isView(KK)) return null;
+      const pK = "BYTES_PER_ELEMENT" in KK ? KK.BYTES_PER_ELEMENT : 1,
+        aK = KK.byteOffset + wK * pK,
+        AK = iK ? iK * pK : KK.byteLength - wK * pK;
+      return new Uint8Array(KK.buffer, aK, Math.max(0, AK))
     }
 
-    function hb(hh, bh) {
-      const Bh = function(hh) {
-        switch (hh) {
-          case Kh.j.ARRAY_BUFFER:
-            return Kh.j.ARRAY_BUFFER_BINDING;
-          case Kh.j.ELEMENT_ARRAY_BUFFER:
-            return Kh.j.ELEMENT_ARRAY_BUFFER_BINDING;
-          case Kh.j.COPY_READ_BUFFER:
-            return Kh.j.COPY_READ_BUFFER_BINDING;
-          case Kh.j.COPY_WRITE_BUFFER:
-            return Kh.j.COPY_WRITE_BUFFER_BINDING;
-          case Kh.j.UNIFORM_BUFFER:
-            return Kh.j.UNIFORM_BUFFER_BINDING;
-          case Kh.j.PIXEL_UNPACK_BUFFER:
-            return Kh.j.PIXEL_UNPACK_BUFFER_BINDING;
-          case Kh.j.TRANSFORM_FEEDBACK_BUFFER:
-            return Kh.j.TRANSFORM_FEEDBACK_BUFFER_BINDING;
+    function Kw(KK, wK) {
+      const iK = function(KK) {
+        switch (KK) {
+          case PK.f.ARRAY_BUFFER:
+            return PK.f.ARRAY_BUFFER_BINDING;
+          case PK.f.ELEMENT_ARRAY_BUFFER:
+            return PK.f.ELEMENT_ARRAY_BUFFER_BINDING;
+          case PK.f.COPY_READ_BUFFER:
+            return PK.f.COPY_READ_BUFFER_BINDING;
+          case PK.f.COPY_WRITE_BUFFER:
+            return PK.f.COPY_WRITE_BUFFER_BINDING;
+          case PK.f.UNIFORM_BUFFER:
+            return PK.f.UNIFORM_BUFFER_BINDING;
+          case PK.f.PIXEL_UNPACK_BUFFER:
+            return PK.f.PIXEL_UNPACK_BUFFER_BINDING;
+          case PK.f.TRANSFORM_FEEDBACK_BUFFER:
+            return PK.f.TRANSFORM_FEEDBACK_BUFFER_BINDING;
           default:
             return 0
         }
-      }(bh);
-      return Bh ? hh.getParameter(Bh) : null
+      }(wK);
+      return iK ? KK.getParameter(iK) : null
     }
 
-    function bb(hh) {
-      const bh = Kh.S.get(hh);
-      bh && (Kh.H.shadowBytes -= bh.bytes.length, Kh.S.delete(hh))
+    function ww(KK) {
+      const wK = PK.Z.get(KK);
+      wK && (PK.P.shadowBytes -= wK.bytes.length, PK.Z.delete(KK))
     }
 
-    function Bb(hh, bh) {
-      let Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
-        xh = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
-        Vh = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 0;
-      bb(hh), Kh.H.shadowBytes + bh > Kh.C ? Kh.H.uncopied++ : (Kh.H.shadowBytes += bh, Kh.S.set(hh, {
-        id: (0, Kh.I)(hh),
-        bytes: new Uint8Array(bh),
-        width: Bh,
-        height: xh,
-        texelBytes: Vh,
+    function iw(KK, wK) {
+      let iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 0,
+        pK = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0,
+        aK = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : 0;
+      ww(KK), PK.P.shadowBytes + wK > PK.L ? PK.P.uncopied++ : (PK.P.shadowBytes += wK, PK.Z.set(KK, {
+        id: (0, PK.Q)(KK),
+        bytes: new Uint8Array(wK),
+        width: iK,
+        height: pK,
+        texelBytes: aK,
         missed: 0
       }))
     }
 
-    function xb(hh, bh) {
-      for (const Bh of ["deleteBuffer", "deleteTexture"])(0, eh.j)(hh, Bh, (hh => function() {
-        for (var bh = arguments.length, Bh = new Array(bh), xh = 0; xh < bh; xh++) Bh[xh] = arguments[xh];
-        return Bh[0] && bb(Bh[0]), (0, eh.g)(hh, this, Bh)
+    function pw(KK, wK) {
+      for (const iK of ["deleteBuffer", "deleteTexture"])(0, zK.j)(KK, iK, (KK => function() {
+        for (var wK = arguments.length, iK = new Array(wK), pK = 0; pK < wK; pK++) iK[pK] = arguments[pK];
+        return iK[0] && ww(iK[0]), (0, zK.h)(KK, this, iK)
       }));
-      (0, eh.j)(hh, "shaderSource", (hh => function() {
-        for (var bh = arguments.length, Bh = new Array(bh), xh = 0; xh < bh; xh++) Bh[xh] = arguments[xh];
-        return Bh[0] && "string" === typeof Bh[1] && yh.set(Bh[0], Bh[1]), (0, eh.g)(hh, this, Bh)
-      })), (0, eh.j)(hh, "attachShader", (hh => function() {
-        for (var bh, Bh = arguments.length, xh = new Array(Bh), Vh = 0; Vh < Bh; Vh++) xh[Vh] = arguments[Vh];
-        const kh = xh[0],
-          Oh = null !== (bh = Ph.get(kh)) && void 0 !== bh ? bh : [];
-        return Oh.push(xh[1]), Ph.set(kh, Oh), (0, eh.g)(hh, this, xh)
-      })), (0, eh.j)(hh, "linkProgram", (hh => function() {
-        for (var bh = arguments.length, Bh = new Array(bh), xh = 0; xh < bh; xh++) Bh[xh] = arguments[xh];
-        const Vh = (0, eh.g)(hh, this, Bh);
-        return Kh.H.inProbe || function(hh, bh) {
-          var Bh, xh, Vh;
-          "undefined" !== typeof HTMLCanvasElement && hh.canvas instanceof HTMLCanvasElement && function(hh) {
-            if (Rb.has(hh)) return;
-            Rb.add(hh);
-            for (const bh of ["webglcontextlost", "webglcontextrestored", "webglcontextcreationerror"]) hh.addEventListener(bh, (hh => {
-              Uh.lost < eh.e && (Uh.lost++, Ch(`${bh}${"statusMessage"in hh?`: ${String(hh.statusMessage)}`:""}`))
+      (0, zK.j)(KK, "shaderSource", (KK => function() {
+        for (var wK = arguments.length, iK = new Array(wK), pK = 0; pK < wK; pK++) iK[pK] = arguments[pK];
+        return iK[0] && "string" === typeof iK[1] && mK.set(iK[0], iK[1]), (0, zK.h)(KK, this, iK)
+      })), (0, zK.j)(KK, "attachShader", (KK => function() {
+        for (var wK, iK = arguments.length, pK = new Array(iK), aK = 0; aK < iK; aK++) pK[aK] = arguments[aK];
+        const AK = pK[0],
+          XK = null !== (wK = TK.get(AK)) && void 0 !== wK ? wK : [];
+        return XK.push(pK[1]), TK.set(AK, XK), (0, zK.h)(KK, this, pK)
+      })), (0, zK.j)(KK, "linkProgram", (KK => function() {
+        for (var wK = arguments.length, iK = new Array(wK), pK = 0; pK < wK; pK++) iK[pK] = arguments[pK];
+        const aK = (0, zK.h)(KK, this, iK);
+        return PK.P.inProbe || function(KK, wK) {
+          var iK, pK, aK;
+          "undefined" !== typeof HTMLCanvasElement && KK.canvas instanceof HTMLCanvasElement && function(KK) {
+            if (Qw.has(KK)) return;
+            Qw.add(KK);
+            for (const wK of ["webglcontextlost", "webglcontextrestored", "webglcontextcreationerror"]) KK.addEventListener(wK, (KK => {
+              EK.lost < zK.b && (EK.lost++, gK(`${wK}${"statusMessage"in KK?`: ${String(KK.statusMessage)}`:""}`))
             }))
-          }(hh.canvas);
-          Kh.H.context ??= hh;
-          const kh = null !== (Bh = Ph.get(bh)) && void 0 !== Bh ? Bh : [];
-          let Oh = "",
-            vh = "";
-          for (const nh of kh) {
-            var Zh;
-            const hh = null !== (Zh = yh.get(nh)) && void 0 !== Zh ? Zh : "";
-            /\bgl_Position\b/.test(hh) ? Oh = hh : vh = hh
+          }(KK.canvas);
+          PK.P.context ??= KK;
+          const AK = null !== (iK = TK.get(wK)) && void 0 !== iK ? iK : [];
+          let XK = "",
+            VK = "";
+          for (const WK of AK) {
+            var rK;
+            const KK = null !== (rK = mK.get(WK)) && void 0 !== rK ? rK : "";
+            /\bgl_Position\b/.test(KK) ? XK = KK : VK = KK
           }
-          const Rh = {
-            id: (0, Kh.I)(bh),
-            name: null !== (xh = null === (Vh = Kh.y.exec(Oh)) || void 0 === Vh ? void 0 : Vh[1]) && void 0 !== xh ? xh : null,
-            gl: hh,
-            vertex: Oh,
-            fragment: vh,
-            terrain: kb(Oh),
+          const QK = {
+            id: (0, PK.Q)(wK),
+            name: null !== (pK = null === (aK = PK.G.exec(XK)) || void 0 === aK ? void 0 : aK[1]) && void 0 !== pK ? pK : null,
+            gl: KK,
+            vertex: XK,
+            fragment: VK,
+            terrain: Aw(XK),
             checked: !1,
             firstDraw: !1
           };
-          if (rh.set(bh, Rh), Kh.K.push([bh, Rh]), null !== Rh.terrain) {
-            const bh = kh.map((bh => {
-              var Bh;
-              return null !== (Bh = hh.getShaderInfoLog(bh)) && void 0 !== Bh ? Bh : ""
-            })).filter((hh => "" !== hh.trim()));
-            bh.length > 0 && ih(`program ${(0,Kh.Q)(Rh)} (${Rh.terrain}) shader logs:\n${Yh(bh.join("\n"))}`)
+          if (GK.set(wK, QK), PK.U.push([wK, QK]), null !== QK.terrain) {
+            const wK = AK.map((wK => {
+              var iK;
+              return null !== (iK = KK.getShaderInfoLog(wK)) && void 0 !== iK ? iK : ""
+            })).filter((KK => "" !== KK.trim()));
+            wK.length > 0 && IK(`program ${(0,PK.W)(QK)} (${QK.terrain}) shader logs:\n${LK(wK.join("\n"))}`)
           }
-        }(this, Bh[0]), Vh
-      })), (0, eh.j)(hh, "bufferData", (hh => function() {
-        for (var bh = arguments.length, Bh = new Array(bh), xh = 0; xh < bh; xh++) Bh[xh] = arguments[xh];
-        const Vh = (0, eh.g)(hh, this, Bh);
-        if (!Kh.H.inProbe) {
-          const hh = hb(this, Bh[0]);
-          if (hh) {
-            var kh, Oh, vh;
-            const bh = "number" === typeof Bh[1] ? null : uh(Bh[1], null !== (kh = Bh[3]) && void 0 !== kh ? kh : 0, null !== (Oh = Bh[4]) && void 0 !== Oh ? Oh : 0);
-            var Zh;
-            if (Bb(hh, "number" === typeof Bh[1] ? Bh[1] : null !== (vh = null === bh || void 0 === bh ? void 0 : bh.length) && void 0 !== vh ? vh : 0), bh) null === (Zh = Kh.S.get(hh)) || void 0 === Zh || Zh.bytes.set(bh)
-          }
-        }
-        return Vh
-      })), (0, eh.j)(hh, "bufferSubData", (hh => function() {
-        for (var bh = arguments.length, Bh = new Array(bh), xh = 0; xh < bh; xh++) Bh[xh] = arguments[xh];
-        const Vh = (0, eh.g)(hh, this, Bh);
-        if (!Kh.H.inProbe) {
-          var kh, Oh;
-          const hh = hb(this, Bh[0]),
-            bh = hh ? Kh.S.get(hh) : void 0,
-            xh = uh(Bh[2], null !== (kh = Bh[3]) && void 0 !== kh ? kh : 0, null !== (Oh = Bh[4]) && void 0 !== Oh ? Oh : 0);
-          if (bh && xh) {
-            const hh = Bh[1];
-            bh.bytes.set(xh.subarray(0, Math.max(0, bh.bytes.length - hh)), hh), Vb("buffer", bh, hh, xh.length)
+        }(this, iK[0]), aK
+      })), (0, zK.j)(KK, "bufferData", (KK => function() {
+        for (var wK = arguments.length, iK = new Array(wK), pK = 0; pK < wK; pK++) iK[pK] = arguments[pK];
+        const aK = (0, zK.h)(KK, this, iK);
+        if (!PK.P.inProbe) {
+          const KK = Kw(this, iK[0]);
+          if (KK) {
+            var AK, XK, VK;
+            const wK = "number" === typeof iK[1] ? null : BK(iK[1], null !== (AK = iK[3]) && void 0 !== AK ? AK : 0, null !== (XK = iK[4]) && void 0 !== XK ? XK : 0);
+            var rK;
+            if (iw(KK, "number" === typeof iK[1] ? iK[1] : null !== (VK = null === wK || void 0 === wK ? void 0 : wK.length) && void 0 !== VK ? VK : 0), wK) null === (rK = PK.Z.get(KK)) || void 0 === rK || rK.bytes.set(wK)
           }
         }
-        return Vh
-      })), bh && ((0, eh.j)(hh, "copyBufferSubData", (hh => function() {
-        for (var bh = arguments.length, Bh = new Array(bh), xh = 0; xh < bh; xh++) Bh[xh] = arguments[xh];
-        const Vh = (0, eh.g)(hh, this, Bh);
-        if (!Kh.H.inProbe) {
-          const [hh, bh, xh, Vh, kh] = Bh, Oh = hb(this, hh), vh = hb(this, bh), Zh = Oh ? Kh.S.get(Oh) : void 0, Rh = vh ? Kh.S.get(vh) : void 0;
-          Rh && (Zh ? Rh.bytes.set(Zh.bytes.slice(xh, xh + kh), Vh) : Rh.missed++)
-        }
-        return Vh
-      })), (0, eh.j)(hh, "texStorage2D", (hh => function() {
-        for (var bh = arguments.length, Bh = new Array(bh), xh = 0; xh < bh; xh++) Bh[xh] = arguments[xh];
-        const Vh = (0, eh.g)(hh, this, Bh),
-          [, , kh, Oh, vh] = Bh;
-        if (!Kh.H.inProbe && (kh === Kh.j.RGBA32UI || kh === Kh.j.RGBA16UI)) {
-          const hh = this.getParameter(Kh.j.TEXTURE_BINDING_2D),
-            bh = kh === Kh.j.RGBA32UI ? 16 : 8;
-          hh && (Kh.D.set(hh, bh), Bb(hh, Oh * vh * bh, Oh, vh, bh))
-        }
-        return Vh
-      })), (0, eh.j)(hh, "texSubImage2D", (hh => function() {
-        for (var bh = arguments.length, Bh = new Array(bh), xh = 0; xh < bh; xh++) Bh[xh] = arguments[xh];
-        const Vh = (0, eh.g)(hh, this, Bh);
-        return !Kh.H.inProbe && Bh.length >= 9 && Bh[0] === Kh.j.TEXTURE_2D && 0 === Bh[1] && function(hh, bh) {
-          var Bh;
-          const xh = hh.getParameter(Kh.j.TEXTURE_BINDING_2D),
-            Vh = xh ? Kh.S.get(xh) : void 0;
-          if (!Vh) return;
-          const [, , kh, Oh, vh, Zh] = bh;
-          let Rh = uh(bh[8], null !== (Bh = bh[9]) && void 0 !== Bh ? Bh : 0);
-          if (null === Rh && "number" === typeof bh[8]) {
-            const Bh = hb(hh, Kh.j.PIXEL_UNPACK_BUFFER),
-              xh = Bh ? Kh.S.get(Bh) : void 0;
-            Rh = xh ? xh.bytes.subarray(bh[8]) : null
+        return aK
+      })), (0, zK.j)(KK, "bufferSubData", (KK => function() {
+        for (var wK = arguments.length, iK = new Array(wK), pK = 0; pK < wK; pK++) iK[pK] = arguments[pK];
+        const aK = (0, zK.h)(KK, this, iK);
+        if (!PK.P.inProbe) {
+          var AK, XK;
+          const KK = Kw(this, iK[0]),
+            wK = KK ? PK.Z.get(KK) : void 0,
+            pK = BK(iK[2], null !== (AK = iK[3]) && void 0 !== AK ? AK : 0, null !== (XK = iK[4]) && void 0 !== XK ? XK : 0);
+          if (wK && pK) {
+            const KK = iK[1];
+            wK.bytes.set(pK.subarray(0, Math.max(0, wK.bytes.length - KK)), KK), aw("buffer", wK, KK, pK.length)
           }
-          if (null === Rh) return void Vh.missed++;
-          const nh = hh.getParameter(Kh.j.UNPACK_ROW_LENGTH) || vh,
-            oh = hh.getParameter(Kh.j.UNPACK_SKIP_ROWS),
-            Wh = hh.getParameter(Kh.j.UNPACK_SKIP_PIXELS),
-            Th = Vh.texelBytes;
-          for (let Hh = 0; Hh < Zh; Hh++) {
-            const hh = ((oh + Hh) * nh + Wh) * Th,
-              bh = ((Oh + Hh) * Vh.width + kh) * Th;
-            Vh.bytes.set(Rh.subarray(hh, hh + vh * Th), bh)
+        }
+        return aK
+      })), wK && ((0, zK.j)(KK, "copyBufferSubData", (KK => function() {
+        for (var wK = arguments.length, iK = new Array(wK), pK = 0; pK < wK; pK++) iK[pK] = arguments[pK];
+        const aK = (0, zK.h)(KK, this, iK);
+        if (!PK.P.inProbe) {
+          const [KK, wK, pK, aK, AK] = iK, XK = Kw(this, KK), VK = Kw(this, wK), rK = XK ? PK.Z.get(XK) : void 0, QK = VK ? PK.Z.get(VK) : void 0;
+          QK && (rK ? QK.bytes.set(rK.bytes.slice(pK, pK + AK), aK) : QK.missed++)
+        }
+        return aK
+      })), (0, zK.j)(KK, "texStorage2D", (KK => function() {
+        for (var wK = arguments.length, iK = new Array(wK), pK = 0; pK < wK; pK++) iK[pK] = arguments[pK];
+        const aK = (0, zK.h)(KK, this, iK),
+          [, , AK, XK, VK] = iK;
+        if (!PK.P.inProbe && (AK === PK.f.RGBA32UI || AK === PK.f.RGBA16UI)) {
+          const KK = this.getParameter(PK.f.TEXTURE_BINDING_2D),
+            wK = AK === PK.f.RGBA32UI ? 16 : 8;
+          KK && (PK.M.set(KK, wK), iw(KK, XK * VK * wK, XK, VK, wK))
+        }
+        return aK
+      })), (0, zK.j)(KK, "texSubImage2D", (KK => function() {
+        for (var wK = arguments.length, iK = new Array(wK), pK = 0; pK < wK; pK++) iK[pK] = arguments[pK];
+        const aK = (0, zK.h)(KK, this, iK);
+        return !PK.P.inProbe && iK.length >= 9 && iK[0] === PK.f.TEXTURE_2D && 0 === iK[1] && function(KK, wK) {
+          var iK;
+          const pK = KK.getParameter(PK.f.TEXTURE_BINDING_2D),
+            aK = pK ? PK.Z.get(pK) : void 0;
+          if (!aK) return;
+          const [, , AK, XK, VK, rK] = wK;
+          let QK = BK(wK[8], null !== (iK = wK[9]) && void 0 !== iK ? iK : 0);
+          if (null === QK && "number" === typeof wK[8]) {
+            const iK = Kw(KK, PK.f.PIXEL_UNPACK_BUFFER),
+              pK = iK ? PK.Z.get(iK) : void 0;
+            QK = pK ? pK.bytes.subarray(wK[8]) : null
           }
-          Vb("texture", Vh, (Oh * Vh.width + kh) * Th, vh * Zh * Th)
-        }(this, Bh), Vh
-      })), (0, eh.j)(hh, "copyTexSubImage2D", (hh => function() {
-        for (var bh = arguments.length, Bh = new Array(bh), xh = 0; xh < bh; xh++) Bh[xh] = arguments[xh];
-        const Vh = Bh[0] === Kh.j.TEXTURE_2D ? this.getParameter(Kh.j.TEXTURE_BINDING_2D) : null,
-          kh = Vh ? Kh.S.get(Vh) : void 0;
-        return kh && kh.missed++, (0, eh.g)(hh, this, Bh)
+          if (null === QK) return void aK.missed++;
+          const WK = KK.getParameter(PK.f.UNPACK_ROW_LENGTH) || VK,
+            UK = KK.getParameter(PK.f.UNPACK_SKIP_ROWS),
+            vK = KK.getParameter(PK.f.UNPACK_SKIP_PIXELS),
+            sK = aK.texelBytes;
+          for (let jK = 0; jK < rK; jK++) {
+            const KK = ((UK + jK) * WK + vK) * sK,
+              wK = ((XK + jK) * aK.width + AK) * sK;
+            aK.bytes.set(QK.subarray(KK, KK + VK * sK), wK)
+          }
+          aw("texture", aK, (XK * aK.width + AK) * sK, VK * rK * sK)
+        }(this, iK), aK
+      })), (0, zK.j)(KK, "copyTexSubImage2D", (KK => function() {
+        for (var wK = arguments.length, iK = new Array(wK), pK = 0; pK < wK; pK++) iK[pK] = arguments[pK];
+        const aK = iK[0] === PK.f.TEXTURE_2D ? this.getParameter(PK.f.TEXTURE_BINDING_2D) : null,
+          AK = aK ? PK.Z.get(aK) : void 0;
+        return AK && AK.missed++, (0, zK.h)(KK, this, iK)
       })));
-      for (const Bh of ["drawArrays", "drawElements", "drawArraysInstanced", "drawElementsInstanced"])(0, eh.j)(hh, Bh, (hh => function() {
-        for (var bh = arguments.length, xh = new Array(bh), Vh = 0; Vh < bh; Vh++) xh[Vh] = arguments[Vh];
-        const kh = (0, eh.g)(hh, this, xh);
-        return Kh.H.inProbe || vb(this, Bh, xh), kh
+      for (const iK of ["drawArrays", "drawElements", "drawArraysInstanced", "drawElementsInstanced"])(0, zK.j)(KK, iK, (KK => function() {
+        for (var wK = arguments.length, pK = new Array(wK), aK = 0; aK < wK; aK++) pK[aK] = arguments[aK];
+        const AK = (0, zK.h)(KK, this, pK);
+        return PK.P.inProbe || Vw(this, iK, pK), AK
       }));
-      (0, eh.j)(hh, "getExtension", (hh => function() {
-        for (var bh = arguments.length, Bh = new Array(bh), xh = 0; xh < bh; xh++) Bh[xh] = arguments[xh];
-        const Vh = (0, eh.g)(hh, this, Bh);
-        return Vh && "object" === typeof Vh && function(hh, bh, Bh) {
-          const xh = {
+      (0, zK.j)(KK, "getExtension", (KK => function() {
+        for (var wK = arguments.length, iK = new Array(wK), pK = 0; pK < wK; pK++) iK[pK] = arguments[pK];
+        const aK = (0, zK.h)(KK, this, iK);
+        return aK && "object" === typeof aK && function(KK, wK, iK) {
+          const pK = {
             WEBGL_multi_draw: ["multiDrawArraysWEBGL", "multiDrawElementsWEBGL", "multiDrawArraysInstancedWEBGL", "multiDrawElementsInstancedWEBGL"],
             ANGLE_instanced_arrays: ["drawArraysInstancedANGLE", "drawElementsInstancedANGLE"]
           };
-          if (!(bh in xh) || Bh.bloxdRenderDebug) return;
-          Bh.bloxdRenderDebug = !0;
-          for (const Vh of xh[bh]) {
-            const bh = Bh[Vh];
-            "function" === typeof bh && (Bh[Vh] = function() {
-              for (var xh = arguments.length, kh = new Array(xh), Oh = 0; Oh < xh; Oh++) kh[Oh] = arguments[Oh];
-              const vh = (0, eh.g)(bh, Bh, kh);
-              return Kh.H.inProbe || vb(hh, Vh, kh), vh
+          if (!(wK in pK) || iK.bloxdRenderDebug) return;
+          iK.bloxdRenderDebug = !0;
+          for (const aK of pK[wK]) {
+            const wK = iK[aK];
+            "function" === typeof wK && (iK[aK] = function() {
+              for (var pK = arguments.length, AK = new Array(pK), XK = 0; XK < pK; XK++) AK[XK] = arguments[XK];
+              const VK = (0, zK.h)(wK, iK, AK);
+              return PK.P.inProbe || Vw(KK, aK, AK), VK
             })
           }
-        }(this, Bh[0], Vh), Vh
+        }(this, iK[0], aK), aK
       }))
     }
 
-    function Vb(hh, bh, Bh, xh) {
-      Mh[hh] += xh, Eh < 32 && bh.bytes.length >= 1 << 20 && (Eh++, ih(`upload ${hh} #${bh.id} +${Bh} ${xh} B`))
+    function aw(KK, wK, iK, pK) {
+      lK[KK] += pK, nK < 32 && wK.bytes.length >= 1 << 20 && (nK++, IK(`upload ${KK} #${wK.id} +${iK} ${pK} B`))
     }
 
-    function kb(hh) {
-      if (!hh.includes("decodeQuad")) return null;
-      return !/^\s*#version 300 es/.test(hh) || /in uvec3 _p2vs_location0\b/.test(hh) ? "inst" : "tex"
+    function Aw(KK) {
+      if (!KK.includes("decodeQuad")) return null;
+      return !/^\s*#version 300 es/.test(KK) || /in uvec3 _p2vs_location0\b/.test(KK) ? "inst" : "tex"
     }
 
-    function Ob(hh, bh, Bh) {
-      var xh;
-      if (Bh.checked) return;
-      Bh.checked = !0;
-      const Vh = hh.getProgramParameter(bh, Kh.j.LINK_STATUS),
-        kh = (null !== (xh = hh.getProgramInfoLog(bh)) && void 0 !== xh ? xh : "").trim();
-      var Oh;
-      null === Bh.terrain && Vh || (Ch(`program ${(0,Kh.Q)(Bh)} ${null!==(Oh=Bh.terrain)&&void 0!==Oh?Oh:"other"} link ${Vh?"ok":"FAILED"}${kh?`: ${Yh(kh,300)}`:""}`), kh && ih(`program ${(0,Kh.Q)(Bh)} link log:\n${Yh(kh)}`))
+    function Xw(KK, wK, iK) {
+      var pK;
+      if (iK.checked) return;
+      iK.checked = !0;
+      const aK = KK.getProgramParameter(wK, PK.f.LINK_STATUS),
+        AK = (null !== (pK = KK.getProgramInfoLog(wK)) && void 0 !== pK ? pK : "").trim();
+      var XK;
+      null === iK.terrain && aK || (gK(`program ${(0,PK.W)(iK)} ${null!==(XK=iK.terrain)&&void 0!==XK?XK:"other"} link ${aK?"ok":"FAILED"}${AK?`: ${LK(AK,300)}`:""}`), AK && IK(`program ${(0,PK.W)(iK)} link log:\n${LK(AK)}`))
     }
 
-    function vb(hh, bh, Bh) {
-      var xh;
-      const Vh = hh.getParameter(Kh.j.CURRENT_PROGRAM),
-        kh = Vh ? rh.get(Vh) : void 0;
-      if (!Vh || !kh) return;
-      const Oh = null !== (xh = kh.terrain) && void 0 !== xh ? xh : "other",
+    function Vw(KK, wK, iK) {
+      var pK;
+      const aK = KK.getParameter(PK.f.CURRENT_PROGRAM),
+        AK = aK ? GK.get(aK) : void 0;
+      if (!aK || !AK) return;
+      const XK = null !== (pK = AK.terrain) && void 0 !== pK ? pK : "other",
         {
-          eW: vh,
-          instances: Zh
-        } = function(hh, bh) {
-          switch (hh) {
+          bv: VK,
+          instances: rK
+        } = function(KK, wK) {
+          switch (KK) {
             case "drawArrays":
               return {
-                eW: [
-                  [bh[1], bh[2]]
+                bv: [
+                  [wK[1], wK[2]]
                 ], instances: 1
               };
             case "drawArraysInstanced":
             case "drawArraysInstancedANGLE":
               return {
-                eW: [
-                  [bh[1], bh[2]]
-                ], instances: bh[3]
+                bv: [
+                  [wK[1], wK[2]]
+                ], instances: wK[3]
               };
             case "drawElements":
               return {
-                eW: [
-                  [0, bh[1]]
+                bv: [
+                  [0, wK[1]]
                 ], instances: 1
               };
             case "drawElementsInstanced":
             case "drawElementsInstancedANGLE":
               return {
-                eW: [
-                  [0, bh[1]]
-                ], instances: bh[4]
+                bv: [
+                  [0, wK[1]]
+                ], instances: wK[4]
               };
             case "multiDrawArraysWEBGL": {
-              const hh = bh[1],
-                Bh = bh[3],
-                xh = bh[2],
-                Vh = bh[4],
-                kh = [];
-              for (let Oh = 0; Oh < bh[5]; Oh++) kh.push([hh[xh + Oh], Bh[Vh + Oh]]);
+              const KK = wK[1],
+                iK = wK[3],
+                pK = wK[2],
+                aK = wK[4],
+                AK = [];
+              for (let XK = 0; XK < wK[5]; XK++) AK.push([KK[pK + XK], iK[aK + XK]]);
               return {
-                eW: kh,
+                bv: AK,
                 instances: 1
               }
             }
             default:
               return {
-                eW: [], instances: 0
+                bv: [], instances: 0
               }
           }
-        }(bh, Bh),
-        Rh = "inst" === kh.terrain ? Zh : vh.reduce(((hh, bh) => {
-          let [, Bh] = bh;
-          return hh + Bh
+        }(wK, iK),
+        QK = "inst" === AK.terrain ? rK : VK.reduce(((KK, wK) => {
+          let [, iK] = wK;
+          return KK + iK
         }), 0) / 6;
-      if (Ah[Oh].draws++, Ah[Oh].faces += Rh, null === kh.terrain) return;
-      if (Kh.H.context = hh, !kh.firstDraw) {
-        kh.firstDraw = !0, Ob(hh, Vh, kh), Zb || (Zb = !0, Ch(function(hh) {
-          var bh;
-          const Bh = hh.getParameter(Kh.j.DEPTH_FUNC),
-            xh = {
+      if (kK[XK].draws++, kK[XK].faces += QK, null === AK.terrain) return;
+      if (PK.P.context = KK, !AK.firstDraw) {
+        AK.firstDraw = !0, Xw(KK, aK, AK), rw || (rw = !0, gK(function(KK) {
+          var wK;
+          const iK = KK.getParameter(PK.f.DEPTH_FUNC),
+            pK = {
               513: "less",
               514: "equal",
               515: "lequal",
@@ -979,319 +979,319 @@ export const modules = {
               518: "gequal",
               519: "always"
             };
-          let Vh = "default framebuffer";
-          if ("DRAW_FRAMEBUFFER" in hh && hh.getParameter(Kh.j.DRAW_FRAMEBUFFER_BINDING)) {
-            const bh = hh;
-            Vh = bh.getFramebufferAttachmentParameter(Kh.j.DRAW_FRAMEBUFFER, Kh.j.DEPTH_ATTACHMENT, Kh.j.FRAMEBUFFER_ATTACHMENT_OBJECT_TYPE) ? `depth ${String(bh.getFramebufferAttachmentParameter(Kh.j.DRAW_FRAMEBUFFER,Kh.j.DEPTH_ATTACHMENT,Kh.j.FRAMEBUFFER_ATTACHMENT_DEPTH_SIZE))} bits type 0x${Number(bh.getFramebufferAttachmentParameter(Kh.j.DRAW_FRAMEBUFFER,Kh.j.DEPTH_ATTACHMENT,Kh.j.FRAMEBUFFER_ATTACHMENT_COMPONENT_TYPE)).toString(16)}` : "no depth attachment"
+          let aK = "default framebuffer";
+          if ("DRAW_FRAMEBUFFER" in KK && KK.getParameter(PK.f.DRAW_FRAMEBUFFER_BINDING)) {
+            const wK = KK;
+            aK = wK.getFramebufferAttachmentParameter(PK.f.DRAW_FRAMEBUFFER, PK.f.DEPTH_ATTACHMENT, PK.f.FRAMEBUFFER_ATTACHMENT_OBJECT_TYPE) ? `depth ${String(wK.getFramebufferAttachmentParameter(PK.f.DRAW_FRAMEBUFFER,PK.f.DEPTH_ATTACHMENT,PK.f.FRAMEBUFFER_ATTACHMENT_DEPTH_SIZE))} bits type 0x${Number(wK.getFramebufferAttachmentParameter(PK.f.DRAW_FRAMEBUFFER,PK.f.DEPTH_ATTACHMENT,PK.f.FRAMEBUFFER_ATTACHMENT_COMPONENT_TYPE)).toString(16)}` : "no depth attachment"
           }
-          const kh = hh.getParameter(Kh.j.DEPTH_CLEAR_VALUE);
-          return `depth ${null!==(bh=xh[Bh])&&void 0!==bh?bh:`0x${Bh.toString(16)}`} clear ${kh}${516===Bh||518===Bh?" (reverse-Z)":""}, samples ${String(hh.getParameter(Kh.j.SAMPLES))}, ${Vh}`
-        }(hh)));
-        const Bh = hh.getError();
-        Bh !== Kh.j.NO_ERROR && Uh.gl < eh.e && (Uh.gl++, Ch(`GL error 0x${Bh.toString(16)} after program ${(0,Kh.Q)(kh)}'s first terrain draw (${bh})`))
+          const AK = KK.getParameter(PK.f.DEPTH_CLEAR_VALUE);
+          return `depth ${null!==(wK=pK[iK])&&void 0!==wK?wK:`0x${iK.toString(16)}`} clear ${AK}${516===iK||518===iK?" (reverse-Z)":""}, samples ${String(KK.getParameter(PK.f.SAMPLES))}, ${aK}`
+        }(KK)));
+        const iK = KK.getError();
+        iK !== PK.f.NO_ERROR && EK.gl < zK.b && (EK.gl++, gK(`GL error 0x${iK.toString(16)} after program ${(0,PK.W)(AK)}'s first terrain draw (${wK})`))
       }
-      const nh = Kh.H.pendingCheck;
-      null !== nh && (nh.terrainDraws++, nh.draws.length < eh.f && Qh(hh, Vh, kh, bh, vh, Zh))
+      const WK = PK.P.pendingCheck;
+      null !== WK && (WK.terrainDraws++, WK.draws.length < zK.e && HK(KK, aK, AK, wK, VK, rK))
     }
-    let Zb = !1;
-    const Rb = new WeakSet;
-    var nb = Bh(7456),
-      ob = Bh(8126);
-    const Wb = ["maxStorageBuffersPerShaderStage", "maxStorageBufferBindingSize", "maxBufferSize", "maxUniformBufferBindingSize", "minUniformBufferOffsetAlignment", "maxTextureDimension2D", "maxTextureArrayLayers", "maxVertexBuffers", "maxVertexAttributes", "maxVertexBufferArrayStride", "maxBindGroups", "maxColorAttachmentBytesPerSample"];
-    let Tb = !1;
-    const Hb = new WeakSet,
-      tb = new WeakMap,
-      fb = new WeakMap,
-      Xb = {
+    let rw = !1;
+    const Qw = new WeakSet;
+    var Ww = iK(7649),
+      Uw = iK(8342);
+    const vw = ["maxStorageBuffersPerShaderStage", "maxStorageBufferBindingSize", "maxBufferSize", "maxUniformBufferBindingSize", "minUniformBufferOffsetAlignment", "maxTextureDimension2D", "maxTextureArrayLayers", "maxVertexBuffers", "maxVertexAttributes", "maxVertexBufferArrayStride", "maxBindGroups", "maxColorAttachmentBytesPerSample"];
+    let sw = !1;
+    const jw = new WeakSet,
+      tw = new WeakMap,
+      Rw = new WeakMap,
+      Pw = {
         uncaptured: 0,
         compile: 0,
         rejected: 0
       };
-    let Kb = 0,
-      mb = !1,
-      wb = null,
-      lb = {
+    let uw = 0,
+      Yw = !1,
+      qw = null,
+      gw = {
         draws: 0,
         faces: 0
       };
 
-    function Cb(hh) {
-      const bh = globalThis[hh];
-      return null === bh || void 0 === bh ? void 0 : bh.prototype
+    function Iw(KK) {
+      const wK = globalThis[KK];
+      return null === wK || void 0 === wK ? void 0 : wK.prototype
     }
 
-    function ib(hh) {
-      return hh && "function" === typeof hh[Symbol.iterator] ? [...hh].sort().join(" ") : ""
+    function Lw(KK) {
+      return KK && "function" === typeof KK[Symbol.iterator] ? [...KK].sort().join(" ") : ""
     }
 
-    function Yb(hh, bh) {
-      const Bh = null !== hh && void 0 !== hh ? hh : {},
-        xh = null !== bh && void 0 !== bh ? bh : Object.keys(Object.getPrototypeOf(Bh)).concat(Object.keys(Bh));
-      return [...new Set(xh)].filter((hh => "number" === typeof Bh[hh])).map((hh => `${hh} ${String(Bh[hh])}`)).join(", ")
+    function Hw(KK, wK) {
+      const iK = null !== KK && void 0 !== KK ? KK : {},
+        pK = null !== wK && void 0 !== wK ? wK : Object.keys(Object.getPrototypeOf(iK)).concat(Object.keys(iK));
+      return [...new Set(pK)].filter((KK => "number" === typeof iK[KK])).map((KK => `${KK} ${String(iK[KK])}`)).join(", ")
     }
 
-    function Qb(hh, bh) {
-      var Bh;
-      const xh = null !== (Bh = bh.vertex) && void 0 !== Bh ? Bh : {};
-      if (xh.module && Hb.has(xh.module)) {
-        var Vh;
-        const Bh = String(null !== (Vh = xh.entryPoint) && void 0 !== Vh ? Vh : "");
-        if (Bh.startsWith("vs_packed") && tb.set(hh, Bh), !mb) {
-          var kh, Oh, vh, Zh, Rh;
-          mb = !0;
-          const hh = null !== (kh = bh.depthStencil) && void 0 !== kh ? kh : {},
-            xh = null !== (Oh = bh.multisample) && void 0 !== Oh ? Oh : {},
-            Vh = String(null !== (vh = hh.depthCompare) && void 0 !== vh ? vh : "");
-          Ch(`WebGPU terrain pipeline ${Bh}: depth ${String(null!==(Zh=hh.format)&&void 0!==Zh?Zh:"none")} ${Vh}${Vh.startsWith("greater")?" (reverse-Z)":""}, MSAA ${String(null!==(Rh=xh.count)&&void 0!==Rh?Rh:1)}`)
+    function hw(KK, wK) {
+      var iK;
+      const pK = null !== (iK = wK.vertex) && void 0 !== iK ? iK : {};
+      if (pK.module && jw.has(pK.module)) {
+        var aK;
+        const iK = String(null !== (aK = pK.entryPoint) && void 0 !== aK ? aK : "");
+        if (iK.startsWith("vs_packed") && tw.set(KK, iK), !Yw) {
+          var AK, XK, VK, rK, QK;
+          Yw = !0;
+          const KK = null !== (AK = wK.depthStencil) && void 0 !== AK ? AK : {},
+            pK = null !== (XK = wK.multisample) && void 0 !== XK ? XK : {},
+            aK = String(null !== (VK = KK.depthCompare) && void 0 !== VK ? VK : "");
+          gK(`WebGPU terrain pipeline ${iK}: depth ${String(null!==(rK=KK.format)&&void 0!==rK?rK:"none")} ${aK}${aK.startsWith("greater")?" (reverse-Z)":""}, MSAA ${String(null!==(QK=pK.count)&&void 0!==QK?QK:1)}`)
         }
       }
     }
 
-    function Lb(hh) {
-      (0, eh.j)(hh, "setPipeline", (hh => function() {
-        for (var bh = arguments.length, Bh = new Array(bh), xh = 0; xh < bh; xh++) Bh[xh] = arguments[xh];
-        return fb.set(this, Bh[0]), (0, eh.g)(hh, this, Bh)
+    function Nw(KK) {
+      (0, zK.j)(KK, "setPipeline", (KK => function() {
+        for (var wK = arguments.length, iK = new Array(wK), pK = 0; pK < wK; pK++) iK[pK] = arguments[pK];
+        return Rw.set(this, iK[0]), (0, zK.h)(KK, this, iK)
       }));
-      for (const bh of ["draw", "drawIndexed", "drawIndirect", "drawIndexedIndirect"])(0, eh.j)(hh, bh, (hh => function() {
-        const Bh = fb.get(this),
-          xh = Bh ? tb.get(Bh) : void 0;
-        for (var Vh = arguments.length, kh = new Array(Vh), Oh = 0; Oh < Vh; Oh++) kh[Oh] = arguments[Oh];
-        return void 0 !== xh && pb(bh, xh, kh), (0, eh.g)(hh, this, kh)
+      for (const wK of ["draw", "drawIndexed", "drawIndirect", "drawIndexedIndirect"])(0, zK.j)(KK, wK, (KK => function() {
+        const iK = Rw.get(this),
+          pK = iK ? tw.get(iK) : void 0;
+        for (var aK = arguments.length, AK = new Array(aK), XK = 0; XK < aK; XK++) AK[XK] = arguments[XK];
+        return void 0 !== pK && bw(wK, pK, AK), (0, zK.h)(KK, this, AK)
       }))
     }
 
-    function pb(hh, bh, Bh) {
-      var xh;
-      (lb.draws++, "draw" === hh || "drawIndexed" === hh) && (lb.faces += Bh[0] * (null !== (xh = Bh[1]) && void 0 !== xh ? xh : 1) / 6);
-      if (null !== wb && wb.length < eh.f) {
-        const xh = ("draw" === hh ? ["vertices", "instances", "firstVertex", "firstInstance"] : "drawIndexed" === hh ? ["indices", "instances", "firstIndex", "baseVertex", "firstInstance"] : ["indirectOffset"]).map(((bh, xh) => {
-          const Vh = hh.endsWith("Indirect") ? Bh[1] : Bh[xh];
-          return `${bh} ${String(null!==Vh&&void 0!==Vh?Vh:"instances"===bh?1:0)}`
+    function bw(KK, wK, iK) {
+      var pK;
+      (gw.draws++, "draw" === KK || "drawIndexed" === KK) && (gw.faces += iK[0] * (null !== (pK = iK[1]) && void 0 !== pK ? pK : 1) / 6);
+      if (null !== qw && qw.length < zK.e) {
+        const pK = ("draw" === KK ? ["vertices", "instances", "firstVertex", "firstInstance"] : "drawIndexed" === KK ? ["indices", "instances", "firstIndex", "baseVertex", "firstInstance"] : ["indirectOffset"]).map(((wK, pK) => {
+          const aK = KK.endsWith("Indirect") ? iK[1] : iK[pK];
+          return `${wK} ${String(null!==aK&&void 0!==aK?aK:"instances"===wK?1:0)}`
         }));
-        wb.push(`  ${bh} ${hh} ${xh.join(" ")}`)
+        qw.push(`  ${wK} ${KK} ${pK.join(" ")}`)
       }
     }
 
-    function db() {
-      if (Tb || "undefined" === typeof navigator || !("gpu" in navigator)) return;
-      Tb = !0, (0, eh.j)(Cb("GPU"), "requestAdapter", (hh => function() {
-        for (var bh = arguments.length, Bh = new Array(bh), xh = 0; xh < bh; xh++) Bh[xh] = arguments[xh];
-        return (0, eh.g)(hh, this, Bh).then((hh => {
-          var bh;
-          hh ? function(hh) {
-            var bh;
-            const Bh = null !== (bh = hh.info) && void 0 !== bh ? bh : {};
-            Ch(`WebGPU adapter ${["vendor","architecture","device","description"].map((hh=>{var bh;return`${hh} "${String(null!==(bh=Bh[hh])&&void 0!==bh?bh:"")}"`})).join(" ")}${hh.isFallbackAdapter?" (fallback)":""}`), Ch(`WebGPU adapter features ${ib(hh.features)}`), Ch(`WebGPU adapter limits ${Yb(hh.limits,Wb)}`), ih(`WebGPU adapter all limits ${Yb(hh.limits,null)}`)
-          }(hh) : Ch(`WebGPU requestAdapter(${JSON.stringify(null!==(bh=Bh[0])&&void 0!==bh?bh:{})}) gave none`);
-          return hh
+    function Cw() {
+      if (sw || "undefined" === typeof navigator || !("gpu" in navigator)) return;
+      sw = !0, (0, zK.j)(Iw("GPU"), "requestAdapter", (KK => function() {
+        for (var wK = arguments.length, iK = new Array(wK), pK = 0; pK < wK; pK++) iK[pK] = arguments[pK];
+        return (0, zK.h)(KK, this, iK).then((KK => {
+          var wK;
+          KK ? function(KK) {
+            var wK;
+            const iK = null !== (wK = KK.info) && void 0 !== wK ? wK : {};
+            gK(`WebGPU adapter ${["vendor","architecture","device","description"].map((KK=>{var wK;return`${KK} "${String(null!==(wK=iK[KK])&&void 0!==wK?wK:"")}"`})).join(" ")}${KK.isFallbackAdapter?" (fallback)":""}`), gK(`WebGPU adapter features ${Lw(KK.features)}`), gK(`WebGPU adapter limits ${Hw(KK.limits,vw)}`), IK(`WebGPU adapter all limits ${Hw(KK.limits,null)}`)
+          }(KK) : gK(`WebGPU requestAdapter(${JSON.stringify(null!==(wK=iK[0])&&void 0!==wK?wK:{})}) gave none`);
+          return KK
         }))
-      })), (0, eh.j)(Cb("GPUAdapter"), "requestDevice", (hh => function() {
-        for (var bh = arguments.length, Bh = new Array(bh), xh = 0; xh < bh; xh++) Bh[xh] = arguments[xh];
-        return (0, eh.g)(hh, this, Bh).then((hh => (function(hh) {
-          Ch(`WebGPU device features ${ib(hh.features)}`), Ch(`WebGPU device limits ${Yb(hh.limits,Wb)}`), hh.addEventListener("uncapturederror", (hh => {
-            if (Xb.uncaptured < eh.e) {
-              var bh, Bh, xh;
-              Xb.uncaptured++;
-              const Vh = hh.error;
-              Ch(`WebGPU uncaptured ${null!==(bh=null===Vh||void 0===Vh||null===(Bh=Vh.constructor)||void 0===Bh?void 0:Bh.name)&&void 0!==bh?bh:"error"}: ${Yh(String(null!==(xh=null===Vh||void 0===Vh?void 0:Vh.message)&&void 0!==xh?xh:""),600)}`)
+      })), (0, zK.j)(Iw("GPUAdapter"), "requestDevice", (KK => function() {
+        for (var wK = arguments.length, iK = new Array(wK), pK = 0; pK < wK; pK++) iK[pK] = arguments[pK];
+        return (0, zK.h)(KK, this, iK).then((KK => (function(KK) {
+          gK(`WebGPU device features ${Lw(KK.features)}`), gK(`WebGPU device limits ${Hw(KK.limits,vw)}`), KK.addEventListener("uncapturederror", (KK => {
+            if (Pw.uncaptured < zK.b) {
+              var wK, iK, pK;
+              Pw.uncaptured++;
+              const aK = KK.error;
+              gK(`WebGPU uncaptured ${null!==(wK=null===aK||void 0===aK||null===(iK=aK.constructor)||void 0===iK?void 0:iK.name)&&void 0!==wK?wK:"error"}: ${LK(String(null!==(pK=null===aK||void 0===aK?void 0:aK.message)&&void 0!==pK?pK:""),600)}`)
             }
           }));
-          const bh = hh.lost;
-          null === bh || void 0 === bh || bh.then((hh => {
-            var bh;
-            Ch(`WebGPU device lost (${String(hh.reason)}): ${Yh(String(null!==(bh=hh.message)&&void 0!==bh?bh:""),600)}`)
+          const wK = KK.lost;
+          null === wK || void 0 === wK || wK.then((KK => {
+            var wK;
+            gK(`WebGPU device lost (${String(KK.reason)}): ${LK(String(null!==(wK=KK.message)&&void 0!==wK?wK:""),600)}`)
           }))
-        }(hh), hh)), (hh => {
-          throw Ch(`WebGPU requestDevice failed: ${String(hh)}`), hh
+        }(KK), KK)), (KK => {
+          throw gK(`WebGPU requestDevice failed: ${String(KK)}`), KK
         }))
       }));
-      const hh = Cb("GPUDevice");
-      (0, eh.j)(hh, "createShaderModule", (hh => function() {
-        for (var bh, Bh, xh = arguments.length, Vh = new Array(xh), kh = 0; kh < xh; kh++) Vh[kh] = arguments[kh];
-        const Oh = (0, eh.g)(hh, this, Vh);
-        return function(hh, bh) {
-          const Bh = bh.includes("decodeQuad");
-          Bh && Hb.add(hh);
-          const xh = hh.getCompilationInfo;
-          null === xh || void 0 === xh || xh.call(hh).then((hh => {
-            if (0 === hh.messages.length && !Bh) return;
-            const bh = {};
-            for (const Bh of hh.messages) {
-              var xh;
-              bh[String(Bh.type)] = (null !== (xh = bh[String(Bh.type)]) && void 0 !== xh ? xh : 0) + 1
+      const KK = Iw("GPUDevice");
+      (0, zK.j)(KK, "createShaderModule", (KK => function() {
+        for (var wK, iK, pK = arguments.length, aK = new Array(pK), AK = 0; AK < pK; AK++) aK[AK] = arguments[AK];
+        const XK = (0, zK.h)(KK, this, aK);
+        return function(KK, wK) {
+          const iK = wK.includes("decodeQuad");
+          iK && jw.add(KK);
+          const pK = KK.getCompilationInfo;
+          null === pK || void 0 === pK || pK.call(KK).then((KK => {
+            if (0 === KK.messages.length && !iK) return;
+            const wK = {};
+            for (const iK of KK.messages) {
+              var pK;
+              wK[String(iK.type)] = (null !== (pK = wK[String(iK.type)]) && void 0 !== pK ? pK : 0) + 1
             }
-            const Vh = hh.messages.map((hh => `${String(hh.type)} ${String(hh.lineNum)}:${String(hh.linePos)} ${String(hh.message)}`)).join("\n");
-            Xb.compile < eh.e && (Xb.compile++, Ch(`WebGPU ${Bh?"terrain ":""}shader module compiled: ${JSON.stringify(bh)}${Vh?` first: ${Yh(Vh.split("\n")[0],300)}`:""}`)), Vh && ih(`WebGPU shader module messages:\n${Yh(Vh)}`)
+            const aK = KK.messages.map((KK => `${String(KK.type)} ${String(KK.lineNum)}:${String(KK.linePos)} ${String(KK.message)}`)).join("\n");
+            Pw.compile < zK.b && (Pw.compile++, gK(`WebGPU ${iK?"terrain ":""}shader module compiled: ${JSON.stringify(wK)}${aK?` first: ${LK(aK.split("\n")[0],300)}`:""}`)), aK && IK(`WebGPU shader module messages:\n${LK(aK)}`)
           }))
-        }(Oh, String(null !== (bh = (null !== (Bh = Vh[0]) && void 0 !== Bh ? Bh : {}).code) && void 0 !== bh ? bh : "")), Oh
-      })), (0, eh.j)(hh, "createRenderPipeline", (hh => function() {
-        for (var bh, Bh = arguments.length, xh = new Array(Bh), Vh = 0; Vh < Bh; Vh++) xh[Vh] = arguments[Vh];
-        const kh = (0, eh.g)(hh, this, xh);
-        return Qb(kh, null !== (bh = xh[0]) && void 0 !== bh ? bh : {}), kh
-      })), (0, eh.j)(hh, "createRenderPipelineAsync", (hh => function() {
-        for (var bh = arguments.length, Bh = new Array(bh), xh = 0; xh < bh; xh++) Bh[xh] = arguments[xh];
-        return (0, eh.g)(hh, this, Bh).then((hh => {
-          var bh;
-          return Qb(hh, null !== (bh = Bh[0]) && void 0 !== bh ? bh : {}), hh
-        }), (hh => {
-          var bh;
-          throw function(hh, bh) {
-            var Bh, xh, Vh;
-            if (Xb.rejected >= eh.e) return;
-            Xb.rejected++;
+        }(XK, String(null !== (wK = (null !== (iK = aK[0]) && void 0 !== iK ? iK : {}).code) && void 0 !== wK ? wK : "")), XK
+      })), (0, zK.j)(KK, "createRenderPipeline", (KK => function() {
+        for (var wK, iK = arguments.length, pK = new Array(iK), aK = 0; aK < iK; aK++) pK[aK] = arguments[aK];
+        const AK = (0, zK.h)(KK, this, pK);
+        return hw(AK, null !== (wK = pK[0]) && void 0 !== wK ? wK : {}), AK
+      })), (0, zK.j)(KK, "createRenderPipelineAsync", (KK => function() {
+        for (var wK = arguments.length, iK = new Array(wK), pK = 0; pK < wK; pK++) iK[pK] = arguments[pK];
+        return (0, zK.h)(KK, this, iK).then((KK => {
+          var wK;
+          return hw(KK, null !== (wK = iK[0]) && void 0 !== wK ? wK : {}), KK
+        }), (KK => {
+          var wK;
+          throw function(KK, wK) {
+            var iK, pK, aK;
+            if (Pw.rejected >= zK.b) return;
+            Pw.rejected++;
             const {
-              reason: kh,
-              message: Oh
-            } = null !== bh && void 0 !== bh ? bh : {}, vh = String(null !== (Bh = (null !== (xh = hh.vertex) && void 0 !== xh ? xh : {}).entryPoint) && void 0 !== Bh ? Bh : "");
-            Ch(`WebGPU pipeline "${String(null!==(Vh=hh.label)&&void 0!==Vh?Vh:"")}" ${vh} rejected (${String(null!==kh&&void 0!==kh?kh:"no reason")}): ${Yh(String(null!==Oh&&void 0!==Oh?Oh:bh),600)}`)
-          }(null !== (bh = Bh[0]) && void 0 !== bh ? bh : {}, hh), hh
+              reason: AK,
+              message: XK
+            } = null !== wK && void 0 !== wK ? wK : {}, VK = String(null !== (iK = (null !== (pK = KK.vertex) && void 0 !== pK ? pK : {}).entryPoint) && void 0 !== iK ? iK : "");
+            gK(`WebGPU pipeline "${String(null!==(aK=KK.label)&&void 0!==aK?aK:"")}" ${VK} rejected (${String(null!==AK&&void 0!==AK?AK:"no reason")}): ${LK(String(null!==XK&&void 0!==XK?XK:wK),600)}`)
+          }(null !== (wK = iK[0]) && void 0 !== wK ? wK : {}, KK), KK
         }))
-      })), (0, eh.j)(Cb("GPUCanvasContext"), "configure", (hh => function() {
-        for (var bh, Bh = arguments.length, xh = new Array(Bh), Vh = 0; Vh < Bh; Vh++) xh[Vh] = arguments[Vh];
-        const kh = null !== (bh = xh[0]) && void 0 !== bh ? bh : {};
-        var Oh, vh;
-        Kb++ < 3 && Ch(`WebGPU canvas ${String(kh.format)} ${String(null!==(Oh=kh.colorSpace)&&void 0!==Oh?Oh:"srgb")} alpha ${String(null!==(vh=kh.alphaMode)&&void 0!==vh?vh:"opaque")}`);
-        return (0, eh.g)(hh, this, xh)
-      })), Lb(Cb("GPURenderPassEncoder")), Lb(Cb("GPURenderBundleEncoder"))
+      })), (0, zK.j)(Iw("GPUCanvasContext"), "configure", (KK => function() {
+        for (var wK, iK = arguments.length, pK = new Array(iK), aK = 0; aK < iK; aK++) pK[aK] = arguments[aK];
+        const AK = null !== (wK = pK[0]) && void 0 !== wK ? wK : {};
+        var XK, VK;
+        uw++ < 3 && gK(`WebGPU canvas ${String(AK.format)} ${String(null!==(XK=AK.colorSpace)&&void 0!==XK?XK:"srgb")} alpha ${String(null!==(VK=AK.alphaMode)&&void 0!==VK?VK:"opaque")}`);
+        return (0, zK.h)(KK, this, pK)
+      })), Nw(Iw("GPURenderPassEncoder")), Nw(Iw("GPURenderBundleEncoder"))
     }
-    const Ib = 1e4,
-      Jb = 6e4,
-      Sb = 5e3,
-      ab = 3e3,
-      Nb = 100;
-    let gb = null,
-      Fb = !1,
-      sb = {
-        ...nb.d
+    const Dw = 1e4,
+      Jw = 6e4,
+      Mw = 5e3,
+      Ow = 3e3,
+      dw = 100;
+    let fw = null,
+      ew = !1,
+      ow = {
+        ...Ww.d
       },
-      qb = !1,
-      zb = null,
-      cb = 0,
-      Db = () => {};
-    const jb = new Promise((hh => {
-      Db = hh
+      Fw = !1,
+      Zw = null,
+      xw = 0,
+      yw = () => {};
+    const zw = new Promise((KK => {
+      yw = KK
     }));
 
-    function eb() {
-      var hh;
-      Fb || (Fb = !0, sb = Object.assign(window.bloxdRenderDebug ??= {
-        ...nb.d
+    function Sw() {
+      var KK;
+      ew || (ew = !0, ow = Object.assign(window.bloxdRenderDebug ??= {
+        ...Ww.d
       }, {
-        faceCull: "0" === (0, kh.i)("faceCull") ? "0" : "1",
-        adrenoProbe: null !== (hh = (0, kh.i)("adrenoProbe")) && void 0 !== hh ? hh : ""
-      }), Ch("quality steps off while the topic is on (util/weakGpu.ts): no stepped MSAA or scale, no weak-GPU tier"), Gh || "undefined" === typeof window || (Gh = !0, "undefined" !== typeof WebGL2RenderingContext && xb(WebGL2RenderingContext.prototype, !0), "undefined" !== typeof WebGLRenderingContext && xb(WebGLRenderingContext.prototype, !1)), db(), (0, kh.b)("renderProbe", (() => {
-        Ab("console")
-      })), rb(), setInterval(Eb, Sb))
+        faceCull: "0" === (0, AK.m)("faceCull") ? "0" : "1",
+        adrenoProbe: null !== (KK = (0, AK.m)("adrenoProbe")) && void 0 !== KK ? KK : ""
+      }), gK("quality steps off while the topic is on (util/weakGpu.ts): no stepped MSAA or scale, no weak-GPU tier"), SK || "undefined" === typeof window || (SK = !0, "undefined" !== typeof WebGL2RenderingContext && pw(WebGL2RenderingContext.prototype, !0), "undefined" !== typeof WebGLRenderingContext && pw(WebGLRenderingContext.prototype, !1)), Cw(), (0, AK.e)("renderProbe", (() => {
+        lw("console")
+      })), Ew(), setInterval(Bw, Mw))
     }
 
-    function Gb(hh) {
-      var bh, Bh;
-      eb(), gb = null !== (bh = null === hh || void 0 === hh ? void 0 : hh.backend) && void 0 !== bh ? bh : null;
-      const xh = `, renderer param ${null!==(Bh=(0,kh.i)("renderer"))&&void 0!==Bh?Bh:"none"}, faceCull ${"0"===sb.faceCull?"off (whole parts)":"on"}, adrenoProbe ${sb.adrenoProbe||"none"}`;
-      Ch(`${(0,ob.e)(hh)}${null===hh?"":xh}`)
+    function mw(KK) {
+      var wK, iK;
+      Sw(), fw = null !== (wK = null === KK || void 0 === KK ? void 0 : KK.backend) && void 0 !== wK ? wK : null;
+      const pK = `, renderer param ${null!==(iK=(0,AK.m)("renderer"))&&void 0!==iK?iK:"none"}, faceCull ${"0"===ow.faceCull?"off (whole parts)":"on"}, adrenoProbe ${ow.adrenoProbe||"none"}`;
+      gK(`${(0,Uw.b)(KK)}${null===KK?"":pK}`)
     }
 
-    function yb() {
-      const hh = performance.now(),
-        bh = Pb(jb, Ib, Jb).then((bh => Ab(`${Math.round((performance.now()-hh)/1e3)} s after playable${bh?"":", no terrain drawn yet"}`)));
-      (0, Vh.e)(Ch, (async () => {
-        await bh, await zb
+    function Tw() {
+      const KK = performance.now(),
+        wK = Gw(zw, Dw, Jw).then((wK => lw(`${Math.round((performance.now()-KK)/1e3)} s after playable${wK?"":", no terrain drawn yet"}`)));
+      (0, aK.d)(gK, (async () => {
+        await wK, await Zw
       }))
     }
-    async function Pb(hh, bh, Bh) {
-      const Vh = (0, xh.e)(Bh).then((() => !1));
-      return await (0, xh.e)(bh), Promise.race([hh.then((() => !0)), Vh])
+    async function Gw(KK, wK, iK) {
+      const aK = (0, pK.e)(iK).then((() => !1));
+      return await (0, pK.e)(wK), Promise.race([KK.then((() => !0)), aK])
     }
 
-    function rb() {
+    function Ew() {
       requestAnimationFrame((() => {
-        cb++, rb()
+        xw++, Ew()
       }))
     }
 
-    function Ub() {
-      var hh, bh, Bh;
-      if (qb) return;
-      (qb = !0, Ch(`renderer caps ${null!==(hh=sb.caps)&&void 0!==hh?hh:"(not noted)"}; terrain fetch ${null!==(bh=sb.fetch)&&void 0!==bh?bh:"(not noted)"}`), sb.adrenoProbe) && Ch(`adrenoProbe ${sb.adrenoProbe} asked; in force (storage fetch only): ${null!==(Bh=sb.probe)&&void 0!==Bh?Bh:"(not noted)"}`);
-      const xh = Kh.H.context;
-      if (xh) {
-        for (const hh of function(hh) {
-            var bh;
-            const Bh = [],
-              xh = hh.getExtension("WEBGL_debug_renderer_info"),
-              Vh = xh ? hh.getParameter(xh.UNMASKED_VENDOR_WEBGL) : "(masked)",
-              kh = xh ? hh.getParameter(xh.UNMASKED_RENDERER_WEBGL) : "(masked)";
-            Bh.push(`GL ${String(hh.getParameter(hh.VERSION))} | ${String(hh.getParameter(hh.SHADING_LANGUAGE_VERSION))} | ${String(hh.getParameter(hh.VENDOR))} / ${String(hh.getParameter(hh.RENDERER))}`), Bh.push(`GL unmasked ${Vh} / ${kh}`);
-            const Oh = [
-              ["MAX_TEXTURE_SIZE", hh.MAX_TEXTURE_SIZE],
-              ["MAX_VERTEX_ATTRIBS", hh.MAX_VERTEX_ATTRIBS],
-              ["MAX_VERTEX_UNIFORM_VECTORS", hh.MAX_VERTEX_UNIFORM_VECTORS],
-              ["MAX_VERTEX_TEXTURE_IMAGE_UNITS", hh.MAX_VERTEX_TEXTURE_IMAGE_UNITS],
-              ["MAX_COMBINED_TEXTURE_IMAGE_UNITS", hh.MAX_COMBINED_TEXTURE_IMAGE_UNITS],
-              ["MAX_VARYING_VECTORS", hh.MAX_VARYING_VECTORS],
-              ["MAX_RENDERBUFFER_SIZE", hh.MAX_RENDERBUFFER_SIZE]
+    function kw() {
+      var KK, wK, iK;
+      if (Fw) return;
+      (Fw = !0, gK(`renderer caps ${null!==(KK=ow.caps)&&void 0!==KK?KK:"(not noted)"}; terrain fetch ${null!==(wK=ow.fetch)&&void 0!==wK?wK:"(not noted)"}`), ow.adrenoProbe) && gK(`adrenoProbe ${ow.adrenoProbe} asked; in force (storage fetch only): ${null!==(iK=ow.probe)&&void 0!==iK?iK:"(not noted)"}`);
+      const pK = PK.P.context;
+      if (pK) {
+        for (const KK of function(KK) {
+            var wK;
+            const iK = [],
+              pK = KK.getExtension("WEBGL_debug_renderer_info"),
+              aK = pK ? KK.getParameter(pK.UNMASKED_VENDOR_WEBGL) : "(masked)",
+              AK = pK ? KK.getParameter(pK.UNMASKED_RENDERER_WEBGL) : "(masked)";
+            iK.push(`GL ${String(KK.getParameter(KK.VERSION))} | ${String(KK.getParameter(KK.SHADING_LANGUAGE_VERSION))} | ${String(KK.getParameter(KK.VENDOR))} / ${String(KK.getParameter(KK.RENDERER))}`), iK.push(`GL unmasked ${aK} / ${AK}`);
+            const XK = [
+              ["MAX_TEXTURE_SIZE", KK.MAX_TEXTURE_SIZE],
+              ["MAX_VERTEX_ATTRIBS", KK.MAX_VERTEX_ATTRIBS],
+              ["MAX_VERTEX_UNIFORM_VECTORS", KK.MAX_VERTEX_UNIFORM_VECTORS],
+              ["MAX_VERTEX_TEXTURE_IMAGE_UNITS", KK.MAX_VERTEX_TEXTURE_IMAGE_UNITS],
+              ["MAX_COMBINED_TEXTURE_IMAGE_UNITS", KK.MAX_COMBINED_TEXTURE_IMAGE_UNITS],
+              ["MAX_VARYING_VECTORS", KK.MAX_VARYING_VECTORS],
+              ["MAX_RENDERBUFFER_SIZE", KK.MAX_RENDERBUFFER_SIZE]
             ];
-            "MAX_UNIFORM_BLOCK_SIZE" in hh && Oh.push(["MAX_UNIFORM_BLOCK_SIZE", hh.MAX_UNIFORM_BLOCK_SIZE], ["MAX_VERTEX_UNIFORM_BLOCKS", hh.MAX_VERTEX_UNIFORM_BLOCKS], ["MAX_SAMPLES", hh.MAX_SAMPLES], ["MAX_TRANSFORM_FEEDBACK_INTERLEAVED_COMPONENTS", hh.MAX_TRANSFORM_FEEDBACK_INTERLEAVED_COMPONENTS]), Bh.push(`GL limits ${Oh.map((bh=>{let[Bh,xh]=bh;return`${Bh} ${String(hh.getParameter(xh))}`})).join(", ")}`);
-            const vh = (bh, Bh) => {
-              const xh = hh.getShaderPrecisionFormat(bh, hh.HIGH_FLOAT),
-                Vh = hh.getShaderPrecisionFormat(bh, hh.HIGH_INT);
-              return `${Bh} highp float ${xh?`${xh.rangeMin}/${xh.rangeMax}/${xh.precision}`:"?"} int ${Vh?`${Vh.rangeMin}/${Vh.rangeMax}/${Vh.precision}`:"?"}`
+            "MAX_UNIFORM_BLOCK_SIZE" in KK && XK.push(["MAX_UNIFORM_BLOCK_SIZE", KK.MAX_UNIFORM_BLOCK_SIZE], ["MAX_VERTEX_UNIFORM_BLOCKS", KK.MAX_VERTEX_UNIFORM_BLOCKS], ["MAX_SAMPLES", KK.MAX_SAMPLES], ["MAX_TRANSFORM_FEEDBACK_INTERLEAVED_COMPONENTS", KK.MAX_TRANSFORM_FEEDBACK_INTERLEAVED_COMPONENTS]), iK.push(`GL limits ${XK.map((wK=>{let[iK,pK]=wK;return`${iK} ${String(KK.getParameter(pK))}`})).join(", ")}`);
+            const VK = (wK, iK) => {
+              const pK = KK.getShaderPrecisionFormat(wK, KK.HIGH_FLOAT),
+                aK = KK.getShaderPrecisionFormat(wK, KK.HIGH_INT);
+              return `${iK} highp float ${pK?`${pK.rangeMin}/${pK.rangeMax}/${pK.precision}`:"?"} int ${aK?`${aK.rangeMin}/${aK.rangeMax}/${aK.precision}`:"?"}`
             };
-            Bh.push(`GL precision ${vh(hh.VERTEX_SHADER,"VS")}, ${vh(hh.FRAGMENT_SHADER,"FS")}`);
-            const Zh = hh.getContextAttributes();
-            return Bh.push(`GL context ${JSON.stringify(Zh)} drawingBuffer ${hh.drawingBufferWidth}x${hh.drawingBufferHeight}${"drawingBufferFormat"in hh?` format 0x${Number(hh.drawingBufferFormat).toString(16)}`:""}${"drawingBufferColorSpace"in hh?` ${String(hh.drawingBufferColorSpace)}`:""}`), Bh.push(`GL extensions ${(null!==(bh=hh.getSupportedExtensions())&&void 0!==bh?bh:[]).join(" ")}`), Bh
-          }(xh)) Ch(hh);
+            iK.push(`GL precision ${VK(KK.VERTEX_SHADER,"VS")}, ${VK(KK.FRAGMENT_SHADER,"FS")}`);
+            const rK = KK.getContextAttributes();
+            return iK.push(`GL context ${JSON.stringify(rK)} drawingBuffer ${KK.drawingBufferWidth}x${KK.drawingBufferHeight}${"drawingBufferFormat"in KK?` format 0x${Number(KK.drawingBufferFormat).toString(16)}`:""}${"drawingBufferColorSpace"in KK?` ${String(KK.drawingBufferColorSpace)}`:""}`), iK.push(`GL extensions ${(null!==(wK=KK.getSupportedExtensions())&&void 0!==wK?wK:[]).join(" ")}`), iK
+          }(pK)) gK(KK);
         ! function() {
-          if (!Kh.H.context) return;
-          let hh = 0,
-            bh = 0;
-          for (const [Bh, xh] of Kh.K) !xh.gl.isContextLost() && xh.gl.isProgram(Bh) && (bh++, Ob(xh.gl, Bh, xh), null !== xh.terrain && hh++);
-          Ch(`programs: ${bh} live of ${Kh.K.length} linked, ${hh} packed terrain; CPU page copies ${Math.round(Kh.H.shadowBytes/1048576)} MiB (${Kh.H.uncopied} over budget)`)
+          if (!PK.P.context) return;
+          let KK = 0,
+            wK = 0;
+          for (const [iK, pK] of PK.U) !pK.gl.isContextLost() && pK.gl.isProgram(iK) && (wK++, Xw(pK.gl, iK, pK), null !== pK.terrain && KK++);
+          gK(`programs: ${wK} live of ${PK.U.length} linked, ${KK} packed terrain; CPU page copies ${Math.round(PK.P.shadowBytes/1048576)} MiB (${PK.P.uncopied} over budget)`)
         }()
       }
     }
 
-    function Ab(hh) {
-      return zb ??= async function(hh) {
-        Ub(), "webgpu" === gb ? (Mb(), "1" === sb.slotCheck && Ch("slot check: the last request is still unanswered, so the next answer reads the slots as they were then"), sb.slotCheck = "1", await
-          function(hh) {
-            if (null !== wb) return Promise.resolve();
-            const bh = [];
-            return wb = bh, new Promise((Bh => {
+    function lw(KK) {
+      return Zw ??= async function(KK) {
+        kw(), "webgpu" === fw ? (nw(), "1" === ow.slotCheck && gK("slot check: the last request is still unanswered, so the next answer reads the slots as they were then"), ow.slotCheck = "1", await
+          function(KK) {
+            if (null !== qw) return Promise.resolve();
+            const wK = [];
+            return qw = wK, new Promise((iK => {
               setTimeout((() => {
-                wb = null, Ch(`WebGPU draw ranges (${hh}): ${bh.length} terrain draws recorded in a second (first ${eh.f}; bundles replay without new ones)`);
-                for (const hh of bh) Ch(hh);
-                Bh()
+                qw = null, gK(`WebGPU draw ranges (${KK}): ${wK.length} terrain draws recorded in a second (first ${zK.e}; bundles replay without new ones)`);
+                for (const KK of wK) gK(KK);
+                iK()
               }), 1e3)
             }))
-          }(hh), await async function() {
-            if (await (0, nb.g)(sb, "slotCheck", ["1"], ab, Nb), "1" === sb.slotCheck) return void Ch(`slot check: no answer in ${ab} ms (only the storage fetch has one; a later answer logs on its own)`);
-            Mb()
-          }()) : await jh(hh);
-        Ch(`check (${hh}) done: bloxdDebug.save() downloads it all`)
-      }(hh).catch((bh => {
-        Ch(`check (${hh}) failed: ${String(bh)}`)
+          }(KK), await async function() {
+            if (await (0, Ww.h)(ow, "slotCheck", ["1"], Ow, dw), "1" === ow.slotCheck) return void gK(`slot check: no answer in ${Ow} ms (only the storage fetch has one; a later answer logs on its own)`);
+            nw()
+          }()) : await yK(KK);
+        gK(`check (${KK}) done: bloxdDebug.save() downloads it all`)
+      }(KK).catch((wK => {
+        gK(`check (${KK}) failed: ${String(wK)}`)
       })).finally((() => {
-        zb = null
-      })), zb
+        Zw = null
+      })), Zw
     }
 
-    function Mb() {
-      void 0 !== sb.slotCheck && "1" !== sb.slotCheck && (Ch(sb.slotCheck), delete sb.slotCheck)
+    function nw() {
+      void 0 !== ow.slotCheck && "1" !== ow.slotCheck && (gK(ow.slotCheck), delete ow.slotCheck)
     }
 
-    function Eb() {
-      const hh = hh => cb ? (hh / cb).toFixed(1) : "0",
-        bh = function() {
-          const hh = lb;
-          return lb = {
+    function Bw() {
+      const KK = KK => xw ? (KK / xw).toFixed(1) : "0",
+        wK = function() {
+          const KK = gw;
+          return gw = {
             draws: 0,
             faces: 0
-          }, hh
+          }, KK
         }(),
-        Bh = function() {
-          const hh = Ah;
-          return Ah = {
+        iK = function() {
+          const KK = kK;
+          return kK = {
             inst: {
               draws: 0,
               faces: 0
@@ -1304,44 +1304,44 @@ export const modules = {
               draws: 0,
               faces: 0
             }
-          }, hh
+          }, KK
         }(),
-        xh = function() {
-          const hh = Mh;
-          return Mh = {
+        pK = function() {
+          const KK = lK;
+          return lK = {
             buffer: 0,
             texture: 0
-          }, hh
+          }, KK
         }();
-      Mb(), ("webgpu" === gb ? bh.draws : Bh.inst.draws + Bh.tex.draws) > 0 && Db();
-      const Vh = "webgpu" === gb ? [`terrain ${hh(bh.draws)} draws ${hh(bh.faces)} faces a frame (bundles' replays uncounted)`] : ["inst", "tex", "other"].filter((hh => Bh[hh].draws > 0)).map((bh => `${bh} ${hh(Bh[bh].draws)} draws ${hh(Bh[bh].faces)} faces a frame`));
-      Ch(`${cb} frames: ${Vh.join(", ")||"no draws"}; uploaded ${Math.round(xh.buffer/1024)} KiB to buffers, ${Math.round(xh.texture/1024)} KiB to data textures`), cb = 0
+      nw(), ("webgpu" === fw ? wK.draws : iK.inst.draws + iK.tex.draws) > 0 && yw();
+      const aK = "webgpu" === fw ? [`terrain ${KK(wK.draws)} draws ${KK(wK.faces)} faces a frame (bundles' replays uncounted)`] : ["inst", "tex", "other"].filter((KK => iK[KK].draws > 0)).map((wK => `${wK} ${KK(iK[wK].draws)} draws ${KK(iK[wK].faces)} faces a frame`));
+      gK(`${xw} frames: ${aK.join(", ")||"no draws"}; uploaded ${Math.round(pK.buffer/1024)} KiB to buffers, ${Math.round(pK.texture/1024)} KiB to data textures`), xw = 0
     }
   },
-  8114: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      A: () => Oh,
-      C: () => Hh,
-      D: () => wh,
-      H: () => lh,
-      I: () => Yh,
-      K: () => Kh,
-      M: () => kh,
-      Q: () => Xh,
-      S: () => mh,
-      c: () => Zh,
-      g: () => Rh,
-      h: () => nh,
-      j: () => xh,
-      m: () => th,
-      o: () => vh,
-      p: () => oh,
-      s: () => Wh,
-      t: () => Vh,
-      w: () => Th,
-      y: () => fh
+  8323: (KK, wK, iK) => {
+    iK.d(wK, {
+      D: () => sK,
+      G: () => RK,
+      J: () => XK,
+      L: () => jK,
+      M: () => YK,
+      P: () => qK,
+      Q: () => LK,
+      U: () => PK,
+      V: () => AK,
+      W: () => cK,
+      Z: () => uK,
+      b: () => rK,
+      d: () => QK,
+      e: () => WK,
+      f: () => pK,
+      j: () => tK,
+      n: () => VK,
+      r: () => UK,
+      v: () => vK,
+      z: () => aK
     });
-    const xh = {
+    const pK = {
         NO_ERROR: 0,
         POINTS: 0,
         ARRAY_BUFFER: 34962,
@@ -1421,82 +1421,82 @@ export const modules = {
         FLOAT_MAT3: 35675,
         FLOAT_MAT4: 35676
       },
-      Vh = "_vs2fs_location0";
+      aK = "_vs2fs_location0";
 
-    function kh(hh) {
-      return hh.replace(`\nvec3 ${Vh} = vec3(0);\n`, `\nout vec3 ${Vh};\n`)
+    function AK(KK) {
+      return KK.replace(`\nvec3 ${aK} = vec3(0);\n`, `\nout vec3 ${aK};\n`)
     }
-    const Oh = 0,
-      vh = 4,
-      Zh = 6,
-      Rh = [0, 1, 2, 0, 2, 3],
-      nh = 2048,
-      oh = 4,
-      Wh = 256,
-      Th = 64,
-      Hh = 268435456,
-      th = 65536,
-      fh = /^#version [^\n]*\/\/ program (\S+)$/m;
+    const XK = 0,
+      VK = 4,
+      rK = 6,
+      QK = [0, 1, 2, 0, 2, 3],
+      WK = 2048,
+      UK = 4,
+      vK = 256,
+      sK = 64,
+      jK = 268435456,
+      tK = 65536,
+      RK = /^#version [^\n]*\/\/ program (\S+)$/m;
 
-    function Xh(hh) {
-      return null === hh.name ? `#${hh.id}` : `#${hh.id} ${hh.name}`
+    function cK(KK) {
+      return null === KK.name ? `#${KK.id}` : `#${KK.id} ${KK.name}`
     }
-    const Kh = [],
-      mh = new WeakMap,
-      wh = new WeakMap,
-      lh = {
+    const PK = [],
+      uK = new WeakMap,
+      YK = new WeakMap,
+      qK = {
         context: null,
         inProbe: !1,
         pendingCheck: null,
         shadowBytes: 0,
         uncopied: 0
       };
-    let Ch = 1;
-    const ih = new WeakMap;
+    let gK = 1;
+    const IK = new WeakMap;
 
-    function Yh(hh) {
-      if (null === hh) return 0;
-      let bh = ih.get(hh);
-      return void 0 === bh && (bh = Ch++, ih.set(hh, bh)), bh
+    function LK(KK) {
+      if (null === KK) return 0;
+      let wK = IK.get(KK);
+      return void 0 === wK && (wK = gK++, IK.set(KK, wK)), wK
     }
   },
-  8122: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => Vh,
-      f: () => kh,
-      g: () => Oh,
-      j: () => vh
+  8330: (KK, wK, iK) => {
+    iK.d(wK, {
+      b: () => aK,
+      e: () => AK,
+      h: () => XK,
+      j: () => VK
     });
-    var xh = Bh(8124);
-    const Vh = 20,
-      kh = 24,
-      Oh = Reflect.apply;
+    var pK = iK(8333);
+    const aK = 20,
+      AK = 24,
+      XK = Reflect.apply;
 
-    function vh(hh, bh, Bh) {
-      if (!hh) return;
-      const Vh = hh[bh];
-      if ("function" === typeof Vh) {
-        const kh = Bh(Vh);
-        hh[bh] = kh, (0, xh.i)(kh, Vh)
+    function VK(KK, wK, iK) {
+      if (!KK) return;
+      const aK = KK[wK];
+      if ("function" === typeof aK) {
+        const AK = iK(aK);
+        KK[wK] = AK, (0, pK.k)(AK, aK)
       }
     }
   },
-  8126: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => Vh
+  8342: (KK, wK, iK) => {
+    iK.d(wK, {
+      b: () => aK
     });
-    var xh = Bh(6377);
+    var pK = iK(6533);
 
-    function Vh(hh) {
-      var bh;
-      let Bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : (0, xh.f)();
-      if (null === hh) return "backend: none picked (no renderer build)";
-      const Vh = hh.adapter ? `${hh.adapter.vendor}/${hh.adapter.architecture}` : "none",
-        kh = null !== (bh = hh.featureLevel) && void 0 !== bh ? bh : hh.adapter ? "core" : "none",
-        Oh = null === Bh ? "" : `, android_compat_webgpu_v1 ${Bh}`;
-      return `backend ${hh.backend}: reason ${hh.reason}, source ${hh.source}, adapter ${Vh}, featureLevel ${kh}${Oh}`
+    function aK(KK) {
+      var wK;
+      let iK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : (0, pK.c)();
+      if (null === KK) return "backend: none picked (no renderer build)";
+      const aK = KK.adapter ? `${KK.adapter.vendor}/${KK.adapter.architecture}` : "none",
+        AK = null !== (wK = KK.featureLevel) && void 0 !== wK ? wK : KK.adapter ? "core" : "none",
+        XK = null === iK ? "" : `, android_compat_webgpu_v1 ${iK}`;
+      return `backend ${KK.backend}: reason ${KK.reason}, source ${KK.source}, adapter ${aK}, featureLevel ${AK}${XK}`
     }
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const KK in modules) Object.freeze(modules[KK]);

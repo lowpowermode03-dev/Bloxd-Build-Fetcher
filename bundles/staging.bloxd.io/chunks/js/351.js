@@ -1,72 +1,72 @@
 export const id = 351;
 export const ids = [351];
 export const modules = {
-  44847: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      iconPackKib: () => Wh,
-      loadIconPack: () => Zh,
-      packedBlockTexture: () => nh,
-      packedItemSprite: () => oh
+  44871: (KK, wK, iK) => {
+    iK.r(wK), iK.d(wK, {
+      iconPackKib: () => vK,
+      loadIconPack: () => rK,
+      packedBlockTexture: () => WK,
+      packedItemSprite: () => UK
     });
-    let xh = null,
-      Vh = null,
-      kh = null;
-    const Oh = new Map,
-      vh = new Set;
+    let pK = null,
+      aK = null,
+      AK = null;
+    const XK = new Map,
+      VK = new Set;
 
-    function Zh() {
-      const hh = "static/media/iconpack.edc28d1e9c454a49.bin";
-      return kh ??= (async () => {
-        const bh = await fetch(`${Bh.p}${hh}`, {
+    function rK() {
+      const KK = "static/media/iconpack.edc28d1e9c454a49.bin";
+      return AK ??= (async () => {
+        const wK = await fetch(`${iK.p}${KK}`, {
           priority: "low"
         });
-        if (!bh.ok) throw new Error(`HTTP ${bh.status}`);
-        const kh = await bh.blob(),
-          Oh = new DataView(await kh.slice(0, 4).arrayBuffer()).getUint32(0, !0),
-          vh = JSON.parse(await kh.slice(4, 4 + Oh).text());
-        let Zh = 4 + Oh;
-        const Rh = hh => {
-            const bh = new Map;
-            for (const [Bh, xh] of hh) bh.set(Bh, {
-              start: Zh,
-              end: Zh + xh
-            }), Zh += xh;
-            return bh
+        if (!wK.ok) throw new Error(`HTTP ${wK.status}`);
+        const AK = await wK.blob(),
+          XK = new DataView(await AK.slice(0, 4).arrayBuffer()).getUint32(0, !0),
+          VK = JSON.parse(await AK.slice(4, 4 + XK).text());
+        let rK = 4 + XK;
+        const QK = KK => {
+            const wK = new Map;
+            for (const [iK, pK] of KK) wK.set(iK, {
+              start: rK,
+              end: rK + pK
+            }), rK += pK;
+            return wK
           },
-          nh = Rh(vh.blocks),
-          oh = Rh(vh.items);
-        if (Zh !== kh.size) throw new Error(`its header lists ${Zh} bytes of its ${kh.size}`);
-        return xh = kh, Vh = {
-          blocks: nh,
-          items: oh
+          WK = QK(VK.blocks),
+          UK = QK(VK.items);
+        if (rK !== AK.size) throw new Error(`its header lists ${rK} bytes of its ${AK.size}`);
+        return pK = AK, aK = {
+          blocks: WK,
+          items: UK
         }, !0
-      })().catch((hh => (kh = null, console.warn("[bloxd-wasm-client] the packed icon files did not load (the next join fetches them again)", hh), !1))), kh
+      })().catch((KK => (AK = null, console.warn("[bloxd-wasm-client] the packed icon files did not load (the next join fetches them again)", KK), !1))), AK
     }
 
-    function Rh(hh, bh, Bh) {
-      if (null === Bh) return null;
-      const kh = `${hh}/${bh}`;
-      if (null === xh || null === Vh) return vh.add(kh), Bh;
-      const Zh = Oh.get(kh);
-      if (void 0 !== Zh) return Zh;
-      const Rh = Vh[hh].get(bh);
-      if (void 0 === Rh || vh.has(kh)) return Bh;
-      const nh = URL.createObjectURL(xh.slice(Rh.start, Rh.end, "image/png"));
-      return Oh.set(kh, nh), nh
+    function QK(KK, wK, iK) {
+      if (null === iK) return null;
+      const AK = `${KK}/${wK}`;
+      if (null === pK || null === aK) return VK.add(AK), iK;
+      const rK = XK.get(AK);
+      if (void 0 !== rK) return rK;
+      const QK = aK[KK].get(wK);
+      if (void 0 === QK || VK.has(AK)) return iK;
+      const WK = URL.createObjectURL(pK.slice(QK.start, QK.end, "image/png"));
+      return XK.set(AK, WK), WK
     }
 
-    function nh(hh, bh) {
-      return Rh("blocks", hh, bh)
+    function WK(KK, wK) {
+      return QK("blocks", KK, wK)
     }
 
-    function oh(hh, bh) {
-      return Rh("items", hh, bh)
+    function UK(KK, wK) {
+      return QK("items", KK, wK)
     }
 
-    function Wh() {
-      return null === xh ? 0 : Math.round(xh.size / 1024)
+    function vK() {
+      return null === pK ? 0 : Math.round(pK.size / 1024)
     }
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const KK in modules) Object.freeze(modules[KK]);

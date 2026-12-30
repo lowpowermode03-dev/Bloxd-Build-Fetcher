@@ -1,270 +1,270 @@
 export const id = 278;
 export const ids = [278];
 export const modules = {
-  42597: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      isMoreOptionsInFooter: () => yh,
-      isOnboardingShort: () => Ph,
-      showOnboardingPopup: () => rh
+  42576: (KK, wK, iK) => {
+    iK.r(wK), iK.d(wK, {
+      isMoreOptionsInFooter: () => mK,
+      isOnboardingShort: () => TK,
+      showOnboardingPopup: () => GK
     });
-    var xh = Bh(52),
-      Vh = Bh(1326),
-      kh = Bh.n(Vh),
-      Oh = Bh(1467),
-      vh = Bh(1561),
-      Zh = Bh(1804),
-      Rh = Bh(2973),
-      nh = Bh(1924),
-      oh = Bh(1569),
-      Wh = Bh(1114),
-      Th = Bh(7231),
-      Hh = Bh(2022),
-      th = Bh(133),
-      fh = Bh(2017),
-      Xh = Bh(3643),
-      Kh = Bh(1391),
-      mh = Bh(39464),
-      wh = Bh(3636),
-      lh = Bh(3026),
-      Ch = Bh(1388),
-      ih = Bh(1835),
-      Yh = Bh(1364);
-    const Qh = "OnboardingMorePanel";
+    var pK = iK(59),
+      aK = iK(1340),
+      AK = iK.n(aK),
+      XK = iK(1496),
+      VK = iK(1594),
+      rK = iK(1854),
+      QK = iK(3097),
+      WK = iK(1974),
+      UK = iK(1606),
+      vK = iK(1135),
+      sK = iK(7397),
+      jK = iK(2083),
+      tK = iK(146),
+      RK = iK(2076),
+      cK = iK(3748),
+      PK = iK(1403),
+      uK = iK(39494),
+      YK = iK(3745),
+      qK = iK(3165),
+      gK = iK(1397),
+      IK = iK(1884),
+      LK = iK(1368);
+    const HK = "OnboardingMorePanel";
 
-    function Lh(hh) {
+    function hK(KK) {
       let {
-        open: bh,
-        onToggle: Bh
-      } = hh;
+        open: wK,
+        onToggle: iK
+      } = KK;
       const {
-        t: xh
-      } = (0, Oh.D)();
-      return (0, Yh.jsxs)("button", {
+        t: pK
+      } = (0, XK.C)();
+      return (0, LK.jsxs)("button", {
         type: "button",
         className: "OnboardingMoreOptions",
-        "aria-expanded": bh,
-        "aria-controls": bh ? Qh : void 0,
+        "aria-expanded": wK,
+        "aria-controls": wK ? HK : void 0,
         onClick: () => {
-          bh || (0, Th.j)("more"), Bh()
+          wK || (0, sK.m)("more"), iK()
         },
-        children: [xh("homePage:onboardingMoreOptions"), (0, Yh.jsx)(ih.b, {
-          name: bh ? "caret-up" : "caret-down"
+        children: [pK("homePage:onboardingMoreOptions"), (0, LK.jsx)(IK.b, {
+          name: wK ? "caret-up" : "caret-down"
         })]
       })
     }
-    const ph = Object.entries(Hh.d).filter((hh => {
-      let [, bh] = hh;
-      return "default" === bh.cosmeticPack
+    const NK = Object.entries(jK.d).filter((KK => {
+      let [, wK] = KK;
+      return "default" === wK.cosmeticPack
     }));
 
-    function dh(hh) {
-      return fh.c.default.colourGroups[hh].colours.map(((hh, bh) => {
+    function bK(KK) {
+      return RK.c.default.colourGroups[KK].colours.map(((KK, wK) => {
         let {
-          rbg: Bh,
-          order: xh
-        } = hh;
+          rbg: iK,
+          order: pK
+        } = KK;
         return {
-          rbg: Bh,
-          order: xh,
-          index: bh
+          rbg: iK,
+          order: pK,
+          index: wK
         }
-      })).sort(((hh, bh) => hh.order - bh.order))
+      })).sort(((KK, wK) => KK.order - wK.order))
     }
-    const Ih = dh("eyes"),
-      Jh = dh("skin");
+    const CK = bK("eyes"),
+      DK = bK("skin");
 
-    function Sh(hh, bh) {
-      var Bh;
-      if (void 0 === bh || "default" !== (null === (Bh = (0, Xh.j)(hh, bh)) || void 0 === Bh ? void 0 : Bh.cosmeticPack)) return null;
-      const xh = (0, Xh.f)(bh);
-      return xh && [xh[0], Number(xh[1])]
-    }
-
-    function ah(hh, bh, Bh) {
-      return `${hh}_${bh}_${Bh}`
+    function JK(KK, wK) {
+      var iK;
+      if (void 0 === wK || "default" !== (null === (iK = (0, cK.i)(KK, wK)) || void 0 === iK ? void 0 : iK.cosmeticPack)) return null;
+      const pK = (0, cK.f)(wK);
+      return pK && [pK[0], Number(pK[1])]
     }
 
-    function Nh(hh) {
+    function MK(KK, wK, iK) {
+      return `${KK}_${wK}_${iK}`
+    }
+
+    function OK(KK) {
       let {
-        label: bh,
-        colours: Bh,
-        picked: xh,
-        onPick: Vh
-      } = hh;
+        label: wK,
+        colours: iK,
+        picked: pK,
+        onPick: aK
+      } = KK;
       const {
-        t: vh
-      } = (0, Oh.D)();
-      return (0, Yh.jsxs)("div", {
+        t: VK
+      } = (0, XK.C)();
+      return (0, LK.jsxs)("div", {
         className: "OnboardingColours",
-        children: [(0, Yh.jsx)("div", {
+        children: [(0, LK.jsx)("div", {
           className: "OnboardingColoursLabel",
-          children: bh
-        }), (0, Yh.jsx)("div", {
+          children: wK
+        }), (0, LK.jsx)("div", {
           className: "OnboardingSwatches",
           role: "radiogroup",
-          "aria-label": bh,
-          children: Bh.map(((hh, bh) => {
+          "aria-label": wK,
+          children: iK.map(((KK, wK) => {
             let {
-              rbg: Bh,
-              index: Oh
-            } = hh;
-            return (0, Yh.jsx)("button", {
+              rbg: iK,
+              index: XK
+            } = KK;
+            return (0, LK.jsx)("button", {
               type: "button",
-              className: kh()("OnboardingSwatch", {
-                OnboardingSwatchSelected: Oh === xh
+              className: AK()("OnboardingSwatch", {
+                OnboardingSwatchSelected: XK === pK
               }),
               style: {
-                backgroundColor: `rgb(${Bh.join(",")})`
+                backgroundColor: `rgb(${iK.join(",")})`
               },
               role: "radio",
-              "aria-checked": Oh === xh,
-              "aria-label": vh("homePage:onboardingColour", {
-                number: bh + 1
+              "aria-checked": XK === pK,
+              "aria-label": VK("homePage:onboardingColour", {
+                number: wK + 1
               }),
               onClick: () => {
-                Vh(Oh)
+                aK(XK)
               }
-            }, Oh)
+            }, XK)
           }))
         })]
       })
     }
 
-    function gh(hh) {
+    function dK(KK) {
       let {
-        moreOptions: bh,
-        onToggleMoreOptions: Bh,
-        moreOptionsBelowPresets: Vh
-      } = hh;
+        moreOptions: wK,
+        onToggleMoreOptions: iK,
+        moreOptionsBelowPresets: aK
+      } = KK;
       const {
-        t: vh
-      } = (0, Oh.D)(), {
-        userContext: Zh,
-        isUserContextUpdating: Rh
-      } = (0, Ch.e)(), [, nh] = (0, xh.useReducer)((hh => hh + 1), 0), oh = (0, xh.useRef)({}), Wh = (0, xh.useRef)(null), Hh = (0, xh.useRef)({}), fh = (0, lh.b)(), Xh = {
-        ...Zh.getPlayerCosmetics(),
-        ...Wh.current
-      }, ih = (0, xh.useRef)(null);
-      (0, xh.useEffect)((() => {
-        var hh;
-        bh && (null === (hh = ih.current) || void 0 === hh || hh.scrollIntoView({
+        t: VK
+      } = (0, XK.C)(), {
+        userContext: rK,
+        isUserContextUpdating: QK
+      } = (0, gK.c)(), [, WK] = (0, pK.useReducer)((KK => KK + 1), 0), UK = (0, pK.useRef)({}), vK = (0, pK.useRef)(null), jK = (0, pK.useRef)({}), RK = (0, qK.e)(), cK = {
+        ...rK.getPlayerCosmetics(),
+        ...vK.current
+      }, IK = (0, pK.useRef)(null);
+      (0, pK.useEffect)((() => {
+        var KK;
+        wK && (null === (KK = IK.current) || void 0 === KK || KK.scrollIntoView({
           block: "nearest"
         }))
-      }), [bh]);
-      const dh = (hh, bh) => {
-          (0, mh.d)(hh, Object.entries(bh)), fh.current ? nh() : hh.publishUpdateIfCurrent()
+      }), [wK]);
+      const bK = (KK, wK) => {
+          (0, uK.d)(KK, Object.entries(wK)), RK.current ? WK() : KK.publishUpdateIfCurrent()
         },
-        gh = function(hh) {
+        dK = function(KK) {
           let {
-            isDefault: bh = !1
+            isDefault: wK = !1
           } = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : {};
-          const Bh = {
-            ...!Rh && Zh.isLoggedIn() ? Hh.current : Wh.current,
-            ...hh
+          const iK = {
+            ...!QK && rK.isLoggedIn() ? jK.current : vK.current,
+            ...KK
           };
-          if (!Rh) return Wh.current = null, Hh.current = {}, void dh(Zh, Bh);
-          Wh.current = Bh, bh || (Hh.current = {
-            ...Hh.current,
-            ...hh
-          }), nh(), Kh.userContextManager.getCurrentUserContext().then((hh => {
-            if (Wh.current !== Bh) return;
-            Wh.current = null;
-            const bh = Hh.current;
-            Hh.current = {};
-            const xh = hh.isLoggedIn() ? bh : Bh;
-            0 !== Object.keys(xh).length ? dh(hh, xh) : fh.current && nh()
-          })).catch((hh => {
-            console.warn("Couldn't put on the onboarding look held for the account", hh), Wh.current === Bh && (Wh.current = null, Hh.current = {}, fh.current && nh())
+          if (!QK) return vK.current = null, jK.current = {}, void bK(rK, iK);
+          vK.current = iK, wK || (jK.current = {
+            ...jK.current,
+            ...KK
+          }), WK(), PK.userContextManager.getCurrentUserContext().then((KK => {
+            if (vK.current !== iK) return;
+            vK.current = null;
+            const wK = jK.current;
+            jK.current = {};
+            const pK = KK.isLoggedIn() ? wK : iK;
+            0 !== Object.keys(pK).length ? bK(KK, pK) : RK.current && WK()
+          })).catch((KK => {
+            console.warn("Couldn't put on the onboarding look held for the account", KK), vK.current === iK && (vK.current = null, jK.current = {}, RK.current && WK())
           }))
         },
-        Fh = (0, xh.useRef)(!1);
-      (0, xh.useEffect)((() => {
-        Fh.current || (Fh.current = !0, !Rh && Zh.isLoggedIn() || gh((0, th.Hb)(ph)[1].cosmetics, {
+        fK = (0, pK.useRef)(!1);
+      (0, pK.useEffect)((() => {
+        fK.current || (fK.current = !0, !QK && rK.isLoggedIn() || dK((0, tK.Kb)(NK)[1].cosmetics, {
           isDefault: !0
         }))
-      }), []), (0, xh.useEffect)((() => () => {
-        Zh.publishUpdateIfCurrent()
-      }), [Zh]);
-      const sh = Sh("eyes", Xh.eyes),
-        qh = Sh("skin", Xh.skin);
-      return (0, Yh.jsxs)(Yh.Fragment, {
-        children: [(0, Yh.jsx)("div", {
+      }), []), (0, pK.useEffect)((() => () => {
+        rK.publishUpdateIfCurrent()
+      }), [rK]);
+      const eK = JK("eyes", cK.eyes),
+        oK = JK("skin", cK.skin);
+      return (0, LK.jsxs)(LK.Fragment, {
+        children: [(0, LK.jsx)("div", {
           className: "OnboardingPresets",
-          children: ph.map(((hh, bh) => {
-            let [Bh, {
-              cosmetics: xh
-            }] = hh;
-            const Vh = function(hh, bh) {
-              return Object.entries(bh).every((bh => {
-                let [Bh, xh] = bh;
-                return "skin" === Bh || ("eyes" === Bh ? (null === (Vh = Sh("eyes", hh.eyes)) || void 0 === Vh ? void 0 : Vh[0]) === (null === (kh = Sh("eyes", xh)) || void 0 === kh ? void 0 : kh[0]) : hh[Bh] === xh);
-                var Vh, kh
+          children: NK.map(((KK, wK) => {
+            let [iK, {
+              cosmetics: pK
+            }] = KK;
+            const aK = function(KK, wK) {
+              return Object.entries(wK).every((wK => {
+                let [iK, pK] = wK;
+                return "skin" === iK || ("eyes" === iK ? (null === (aK = JK("eyes", KK.eyes)) || void 0 === aK ? void 0 : aK[0]) === (null === (AK = JK("eyes", pK)) || void 0 === AK ? void 0 : AK[0]) : KK[iK] === pK);
+                var aK, AK
               }))
-            }(Xh, xh);
-            return (0, Yh.jsx)("button", {
+            }(cK, pK);
+            return (0, LK.jsx)("button", {
               type: "button",
-              className: kh()("OnboardingPreset", {
-                OnboardingPresetSelected: Vh
+              className: AK()("OnboardingPreset", {
+                OnboardingPresetSelected: aK
               }),
-              "aria-label": vh("homePage:onboardingPreset", {
-                number: bh + 1
+              "aria-label": VK("homePage:onboardingPreset", {
+                number: wK + 1
               }),
-              "aria-pressed": Vh,
+              "aria-pressed": aK,
               onClick: () => {
-                (0, Th.j)(`preset.${Bh}`);
+                (0, sK.m)(`preset.${iK}`);
                 const {
-                  eyes: hh,
-                  skin: bh
-                } = oh.current;
-                gh({
-                  ...xh,
-                  ...void 0 !== hh && {
-                    eyes: ah("eyes", Sh("eyes", xh.eyes)[0], hh)
+                  eyes: KK,
+                  skin: wK
+                } = UK.current;
+                dK({
+                  ...pK,
+                  ...void 0 !== KK && {
+                    eyes: MK("eyes", JK("eyes", pK.eyes)[0], KK)
                   },
-                  ...void 0 !== bh && {
-                    skin: ah("skin", "0", bh)
+                  ...void 0 !== wK && {
+                    skin: MK("skin", "0", wK)
                   }
                 })
               },
-              children: (0, Yh.jsx)("div", {
+              children: (0, LK.jsx)("div", {
                 className: "OnboardingPresetImage",
                 style: {
-                  backgroundImage: `url(/textures/charSkins/previews/character_${Bh}_preview.png)`
+                  backgroundImage: `url(/textures/charSkins/previews/character_${iK}_preview.png)`
                 }
               })
-            }, Bh)
+            }, iK)
           }))
-        }), Vh && (0, Yh.jsx)(Lh, {
-          open: bh,
-          onToggle: Bh
-        }), bh && (0, Yh.jsxs)("div", {
-          ref: ih,
-          id: Qh,
+        }), aK && (0, LK.jsx)(hK, {
+          open: wK,
+          onToggle: iK
+        }), wK && (0, LK.jsxs)("div", {
+          ref: IK,
+          id: HK,
           className: "OnboardingMore",
-          children: [(0, Yh.jsx)("div", {
+          children: [(0, LK.jsx)("div", {
             className: "OnboardingMorePreview",
-            children: (0, Yh.jsx)(wh.e, {
-              cosmetics: Xh
+            children: (0, LK.jsx)(YK.b, {
+              cosmetics: cK
             })
-          }), (0, Yh.jsxs)("div", {
+          }), (0, LK.jsxs)("div", {
             className: "OnboardingMoreColours",
-            children: [(0, Yh.jsx)(Nh, {
-              label: vh("homePage:onboardingEyeColour"),
-              colours: Ih,
-              picked: null === sh || void 0 === sh ? void 0 : sh[1],
-              onPick: hh => {
-                var bh;
-                (0, Th.j)("eyes"), oh.current.eyes = hh, gh({
-                  eyes: ah("eyes", null !== (bh = null === sh || void 0 === sh ? void 0 : sh[0]) && void 0 !== bh ? bh : "0", hh)
+            children: [(0, LK.jsx)(OK, {
+              label: VK("homePage:onboardingEyeColour"),
+              colours: CK,
+              picked: null === eK || void 0 === eK ? void 0 : eK[1],
+              onPick: KK => {
+                var wK;
+                (0, sK.m)("eyes"), UK.current.eyes = KK, dK({
+                  eyes: MK("eyes", null !== (wK = null === eK || void 0 === eK ? void 0 : eK[0]) && void 0 !== wK ? wK : "0", KK)
                 })
               }
-            }), (0, Yh.jsx)(Nh, {
-              label: vh("homePage:onboardingSkinColour"),
-              colours: Jh,
-              picked: null === qh || void 0 === qh ? void 0 : qh[1],
-              onPick: hh => {
-                (0, Th.j)("skin"), oh.current.skin = hh, gh({
-                  skin: ah("skin", "0", hh)
+            }), (0, LK.jsx)(OK, {
+              label: VK("homePage:onboardingSkinColour"),
+              colours: DK,
+              picked: null === oK || void 0 === oK ? void 0 : oK[1],
+              onPick: KK => {
+                (0, sK.m)("skin"), UK.current.skin = KK, dK({
+                  skin: MK("skin", "0", KK)
                 })
               }
             })]
@@ -272,518 +272,518 @@ export const modules = {
         })]
       })
     }
-    var Fh = Bh(790),
-      sh = Bh(2956);
+    var fK = iK(755),
+      eK = iK(3075);
 
-    function qh(hh) {
+    function oK(KK) {
       let {
-        disabled: bh,
-        loading: Bh,
-        onPress: xh,
-        held: Vh
-      } = hh;
+        disabled: wK,
+        loading: iK,
+        onPress: pK,
+        held: aK
+      } = KK;
       const {
-        t: vh
-      } = (0, Oh.D)();
-      return (0, Yh.jsxs)("div", {
-        className: kh()("OnboardingSignIn", {
-          OnboardingSignInHeld: Vh
+        t: VK
+      } = (0, XK.C)();
+      return (0, LK.jsxs)("div", {
+        className: AK()("OnboardingSignIn", {
+          OnboardingSignInHeld: aK
         }),
-        "aria-hidden": Vh || void 0,
-        children: [(0, Yh.jsx)(ih.b, {
+        "aria-hidden": aK || void 0,
+        children: [(0, LK.jsx)(IK.b, {
           className: "OnboardingSignInIcon",
           name: "user"
-        }), (0, Yh.jsx)("div", {
+        }), (0, LK.jsx)("div", {
           className: "OnboardingSignInText",
-          children: vh("appPrompts:signInTitleOptional")
-        }), (0, Yh.jsx)(nh.c, {
+          children: VK("appPrompts:signInTitleOptional")
+        }), (0, LK.jsx)(WK.f, {
           className: "OnboardingSignInButton",
-          disabled: bh || Vh,
-          loading: Bh,
-          onClick: xh,
-          children: vh("appPrompts:signInAction")
+          disabled: wK || aK,
+          loading: iK,
+          onClick: pK,
+          children: VK("appPrompts:signInAction")
         })]
       })
     }
-    var zh = Bh(1535),
-      ch = Bh(19),
-      Dh = Bh(39456),
-      jh = Bh(1937),
-      eh = Bh(2240);
+    var FK = iK(1561),
+      ZK = iK(26),
+      xK = iK(39492),
+      yK = iK(1988),
+      zK = iK(2337);
 
-    function Gh(hh) {
+    function SK(KK) {
       const {
-        t: bh
-      } = (0, Oh.D)(), {
-        userContext: Bh,
-        isUserContextUpdating: Vh
-      } = (0, Ch.e)(), kh = Vh ? null : Bh.getPlayerName(), vh = (0, xh.useRef)(null), [Zh, Rh] = (0, xh.useState)((() => null === kh ? (0, zh.e)() : null)), [oh, Wh] = (0, xh.useState)(null), [Hh, th] = (0, xh.useState)(!1), [fh, Xh] = (0, xh.useState)(!1), Kh = (0, xh.useRef)("ZW"), mh = (0, lh.b)(), wh = (0, xh.useRef)(null !== Zh), Qh = (0, xh.useRef)(!1), Lh = (0, xh.useRef)(null), ph = null !== Zh && void 0 !== Zh ? Zh : kh, dh = (0, xh.useRef)(null), Ih = hh => {
-        vh.current && (vh.current.value = hh), Rh(hh)
-      }, Jh = (0, xh.useRef)(!1);
-      (0, xh.useEffect)((() => {
-        var hh, bh;
-        !fh && Jh.current && (Jh.current = !1, null === (hh = vh.current) || void 0 === hh || hh.focus(), null === (bh = vh.current) || void 0 === bh || bh.select())
-      }), [fh]);
-      const Sh = (0, xh.useRef)(null);
-      (0, xh.useEffect)((() => {
-        var hh;
-        null !== oh && (null === (hh = Sh.current) || void 0 === hh || hh.scrollIntoView({
+        t: wK
+      } = (0, XK.C)(), {
+        userContext: iK,
+        isUserContextUpdating: aK
+      } = (0, gK.c)(), AK = aK ? null : iK.getPlayerName(), VK = (0, pK.useRef)(null), [rK, QK] = (0, pK.useState)((() => null === AK ? (0, FK.d)() : null)), [UK, vK] = (0, pK.useState)(null), [jK, tK] = (0, pK.useState)(!1), [RK, cK] = (0, pK.useState)(!1), PK = (0, pK.useRef)("fU"), uK = (0, qK.e)(), YK = (0, pK.useRef)(null !== rK), HK = (0, pK.useRef)(!1), hK = (0, pK.useRef)(null), NK = null !== rK && void 0 !== rK ? rK : AK, bK = (0, pK.useRef)(null), CK = KK => {
+        VK.current && (VK.current.value = KK), QK(KK)
+      }, DK = (0, pK.useRef)(!1);
+      (0, pK.useEffect)((() => {
+        var KK, wK;
+        !RK && DK.current && (DK.current = !1, null === (KK = VK.current) || void 0 === KK || KK.focus(), null === (wK = VK.current) || void 0 === wK || wK.select())
+      }), [RK]);
+      const JK = (0, pK.useRef)(null);
+      (0, pK.useEffect)((() => {
+        var KK;
+        null !== UK && (null === (KK = JK.current) || void 0 === KK || KK.scrollIntoView({
           block: "nearest"
         }))
-      }), [oh]);
-      const ah = (hh, bh) => {
-        const Bh = document.activeElement === vh.current || Jh.current;
-        Xh(!0), Wh(null), hh.then((hh => {
-          mh.current && (Xh(!1), Jh.current = Bh, bh(hh))
+      }), [UK]);
+      const MK = (KK, wK) => {
+        const iK = document.activeElement === VK.current || DK.current;
+        cK(!0), vK(null), KK.then((KK => {
+          uK.current && (cK(!1), DK.current = iK, wK(KK))
         }))
       };
-      (0, xh.useEffect)((() => {
-        var hh, bh;
-        ch.d.get("isTouchScreen") || (null === (hh = vh.current) || void 0 === hh || hh.focus(), null === (bh = vh.current) || void 0 === bh || bh.select())
+      (0, pK.useEffect)((() => {
+        var KK, wK;
+        ZK.e.get("isTouchScreen") || (null === (KK = VK.current) || void 0 === KK || KK.focus(), null === (wK = VK.current) || void 0 === wK || wK.select())
       }), []);
-      const Nh = () => {
-          (0, Th.l)(Kh.current), hh()
+      const OK = () => {
+          (0, sK.n)(PK.current), KK()
         },
-        gh = (hh, bh) => {
-          var Bh, xh;
-          if (Lh.current === hh) return Kh.current = null !== (Bh = null === (xh = dh.current) || void 0 === xh ? void 0 : xh.outcome) && void 0 !== Bh ? Bh : "ZW", void Nh();
-          Lh.current = hh, Wh(bh)
+        dK = (KK, wK) => {
+          var iK, pK;
+          if (hK.current === KK) return PK.current = null !== (iK = null === (pK = bK.current) || void 0 === pK ? void 0 : pK.outcome) && void 0 !== iK ? iK : "fU", void OK();
+          hK.current = KK, vK(wK)
         },
-        Fh = hh => "refused" === hh.outcome ? hh.message : bh((0, Dh.d)(hh.failure)),
-        sh = hh => !(hh.length >= zh.l) && (Wh({
+        fK = KK => "refused" === KK.outcome ? KK.message : wK((0, xK.f)(KK.failure)),
+        eK = KK => !(KK.length >= FK.j) && (vK({
           kind: "error",
-          message: bh("homePage:changeNameMinLengthError", {
-            length: zh.l
+          message: wK("homePage:changeNameMinLengthError", {
+            length: FK.j
           })
         }), !0),
-        qh = hh => {
-          var xh, Vh, Oh;
-          hh.toLowerCase() !== (null === (xh = null !== (Vh = null === (Oh = dh.current) || void 0 === Oh ? void 0 : Oh.name) && void 0 !== Vh ? Vh : kh) || void 0 === xh ? void 0 : xh.toLowerCase()) ? sh(hh) || ah((0, Dh.c)(Bh, hh), (Bh => {
-            "taken" !== Bh.outcome ? "refused" !== Bh.outcome && "failed" !== Bh.outcome ? Bh.name !== hh ? (Kh.current = "suffixed", dh.current = {
-              name: Bh.name,
-              outcome: Kh.current
-            }, Ih(Bh.name), Wh({
+        oK = KK => {
+          var pK, aK, XK;
+          KK.toLowerCase() !== (null === (pK = null !== (aK = null === (XK = bK.current) || void 0 === XK ? void 0 : XK.name) && void 0 !== aK ? aK : AK) || void 0 === pK ? void 0 : pK.toLowerCase()) ? eK(KK) || MK((0, xK.e)(iK, KK), (iK => {
+            "taken" !== iK.outcome ? "refused" !== iK.outcome && "failed" !== iK.outcome ? iK.name !== KK ? (PK.current = "suffixed", bK.current = {
+              name: iK.name,
+              outcome: PK.current
+            }, CK(iK.name), vK({
               kind: "suffixed",
-              taken: hh,
-              name: Bh.name
-            })) : Nh() : gh(hh, {
+              taken: KK,
+              name: iK.name
+            })) : OK() : dK(KK, {
               kind: "error",
-              message: Fh(Bh)
-            }) : gh(hh, {
+              message: fK(iK)
+            }) : dK(KK, {
               kind: "error",
-              message: bh("homePage:onboardingNameAllTaken")
+              message: wK("homePage:onboardingNameAllTaken")
             })
-          })) : Nh()
+          })) : OK()
         };
-      (0, xh.useEffect)((() => {
-        if (!fh || null !== kh || !Qh.current) return;
-        const hh = setTimeout((() => {
-          Qh.current = !1, Xh(!1), gh(ph, {
+      (0, pK.useEffect)((() => {
+        if (!RK || null !== AK || !HK.current) return;
+        const KK = setTimeout((() => {
+          HK.current = !1, cK(!1), dK(NK, {
             kind: "noAccount"
           })
         }), 2e4);
         return () => {
-          clearTimeout(hh)
+          clearTimeout(KK)
         }
-      }), [fh, kh]), (0, xh.useEffect)((() => {
-        if (null === kh) return;
-        const hh = wh.current && "ZW" === Kh.current && Bh.isLoggedIn();
-        wh.current = !1, Lh.current = null, "noAccount" === (null === oh || void 0 === oh ? void 0 : oh.kind) && Wh(null), hh && Ih(kh), Qh.current && (Qh.current = !1, Xh(!1), qh(hh ? kh : ph))
-      }), [kh]);
-      const Gh = "error" === (null === oh || void 0 === oh ? void 0 : oh.kind) ? oh.message : "noAccount" === (null === oh || void 0 === oh ? void 0 : oh.kind) ? bh("homePage:onboardingNameNoAccount") : null;
+      }), [RK, AK]), (0, pK.useEffect)((() => {
+        if (null === AK) return;
+        const KK = YK.current && "fU" === PK.current && iK.isLoggedIn();
+        YK.current = !1, hK.current = null, "noAccount" === (null === UK || void 0 === UK ? void 0 : UK.kind) && vK(null), KK && CK(AK), HK.current && (HK.current = !1, cK(!1), oK(KK ? AK : NK))
+      }), [AK]);
+      const SK = "error" === (null === UK || void 0 === UK ? void 0 : UK.kind) ? UK.message : "noAccount" === (null === UK || void 0 === UK ? void 0 : UK.kind) ? wK("homePage:onboardingNameNoAccount") : null;
       return {
-        field: (0, Yh.jsxs)("div", {
+        field: (0, LK.jsxs)("div", {
           className: "OnboardingNameField",
-          ref: Sh,
-          onFocus: hh => {
-            hh.target === vh.current && th(!0)
+          ref: JK,
+          onFocus: KK => {
+            KK.target === VK.current && tK(!0)
           },
-          children: [(0, Yh.jsx)("div", {
+          children: [(0, LK.jsx)("div", {
             className: "OnboardingSubtitle",
-            children: bh("general:name")
-          }), null === ph && (0, Yh.jsx)(jh.c, {}), null !== ph && (0, Yh.jsxs)("div", {
+            children: wK("general:name")
+          }), null === NK && (0, LK.jsx)(yK.e, {}), null !== NK && (0, LK.jsxs)("div", {
             className: "OnboardingNameRow",
-            children: [(0, Yh.jsx)(eh.b, {
+            children: [(0, LK.jsx)(zK.d, {
               className: "OnboardingNameInput",
-              ariaLabel: bh("general:name"),
-              maxLength: zh.h,
-              defaultValue: ph,
-              domRef: vh,
-              forcedText: fh ? ph : null,
+              ariaLabel: wK("general:name"),
+              maxLength: FK.h,
+              defaultValue: NK,
+              domRef: VK,
+              forcedText: RK ? NK : null,
               onEnter: () => {
-                var hh;
-                null === (hh = vh.current) || void 0 === hh || hh.blur()
+                var KK;
+                null === (KK = VK.current) || void 0 === KK || KK.blur()
               },
-              onValueChange: hh => {
-                const Bh = (0, zh.t)(hh);
-                Bh !== hh && vh.current && (vh.current.value = Bh), Wh(Bh !== hh ? {
+              onValueChange: KK => {
+                const iK = (0, FK.p)(KK);
+                iK !== KK && VK.current && (VK.current.value = iK), vK(iK !== KK ? {
                   kind: "error",
-                  message: bh("homePage:nameCharacters")
-                } : null), Bh !== ph && (Kh.current = "changed"), Rh(Bh)
+                  message: wK("homePage:nameCharacters")
+                } : null), iK !== NK && (PK.current = "changed"), QK(iK)
               }
-            }), (0, Yh.jsx)(nh.c, {
+            }), (0, LK.jsx)(WK.f, {
               className: "OnboardingRandomName",
-              ariaLabel: bh("homePage:onboardingRandomName"),
-              disabled: fh,
+              ariaLabel: wK("homePage:onboardingRandomName"),
+              disabled: RK,
               onClick: () => {
                 (() => {
-                  if (Wh(null), null === kh || Bh.isLoggedIn()) return Ih((0, zh.e)()), void(Kh.current = "rolled");
-                  ah((0, Dh.h)(Bh), (hh => {
-                    var bh, xh;
-                    if ("refused" === hh.outcome || "failed" === hh.outcome) return Ih(Bh.getPlayerName()), Kh.current = null !== (bh = null === (xh = dh.current) || void 0 === xh ? void 0 : xh.outcome) && void 0 !== bh ? bh : "ZW", void Wh({
+                  if (vK(null), null === AK || iK.isLoggedIn()) return CK((0, FK.d)()), void(PK.current = "rolled");
+                  MK((0, xK.i)(iK), (KK => {
+                    var wK, pK;
+                    if ("refused" === KK.outcome || "failed" === KK.outcome) return CK(iK.getPlayerName()), PK.current = null !== (wK = null === (pK = bK.current) || void 0 === pK ? void 0 : pK.outcome) && void 0 !== wK ? wK : "fU", void vK({
                       kind: "error",
-                      message: Fh(hh)
+                      message: fK(KK)
                     });
-                    Kh.current = "rolled", dh.current = {
-                      name: hh.name,
+                    PK.current = "rolled", bK.current = {
+                      name: KK.name,
                       outcome: "rolled"
-                    }, Ih(hh.name)
+                    }, CK(KK.name)
                   }))
                 })()
               },
-              children: (0, Yh.jsx)(ih.b, {
+              children: (0, LK.jsx)(IK.b, {
                 name: "dice"
               })
             })]
-          }), "suffixed" === (null === oh || void 0 === oh ? void 0 : oh.kind) && (0, Yh.jsx)("div", {
+          }), "suffixed" === (null === UK || void 0 === UK ? void 0 : UK.kind) && (0, LK.jsx)("div", {
             className: "OnboardingNameNote",
-            children: bh("homePage:onboardingNameSuffixed", {
-              taken: oh.taken,
-              name: oh.name
+            children: wK("homePage:onboardingNameSuffixed", {
+              taken: UK.taken,
+              name: UK.name
             })
-          }), null !== Gh && (0, Yh.jsx)("div", {
+          }), null !== SK && (0, LK.jsx)("div", {
             className: "OnboardingNameNote OnboardingNameError",
-            children: Gh
+            children: SK
           })]
         }),
         submit: () => {
-          if (!fh && null !== ph) {
-            if (null === kh) {
-              if (sh(ph)) return;
-              return Jh.current = document.activeElement === vh.current, Qh.current = !0, Xh(!0), void Wh(null)
+          if (!RK && null !== NK) {
+            if (null === AK) {
+              if (eK(NK)) return;
+              return DK.current = document.activeElement === VK.current, HK.current = !0, cK(!0), void vK(null)
             }
-            qh(ph)
+            oK(NK)
           }
         },
-        busy: fh,
-        ready: null !== ph,
-        hadFocus: Hh
+        busy: RK,
+        ready: null !== NK,
+        hadFocus: jK
       }
     }
 
-    function yh(hh) {
-      return hh < 500
+    function mK(KK) {
+      return KK < 500
     }
 
-    function Ph(hh) {
-      return hh < 320
+    function TK(KK) {
+      return KK < 320
     }
 
-    function rh() {
-      const hh = {
+    function GK() {
+      const KK = {
           finished: !1,
           signIn: !1
         },
-        bh = {
+        wK = {
           press: null
         };
-      return Zh.NotificationProvider.showCustomPopup({
-        body: Bh => (0, Yh.jsx)(Uh, {
-          onFinish: bh => {
-            hh.finished || ((0, Th.h)(), bh && (0, Th.u)(), hh.finished = !0, hh.signIn = bh, Bh())
+      return rK.NotificationProvider.showCustomPopup({
+        body: iK => (0, LK.jsx)(EK, {
+          onFinish: wK => {
+            KK.finished || ((0, sK.i)(), wK && (0, sK.w)(), KK.finished = !0, KK.signIn = wK, iK())
           },
-          doneRef: bh
+          doneRef: wK
         }),
         middleScreenPopupClassName: "OnboardingPopup",
         disableExitButton: !0,
         ignoreBackgroundPress: !0,
         aboveTouchKeyboard: !0,
         dismiss: () => {
-          var hh;
-          null === (hh = bh.press) || void 0 === hh || hh.call(bh)
+          var KK;
+          null === (KK = wK.press) || void 0 === KK || KK.call(wK)
         },
         onClose: () => {
-          hh.finished || (0, Th.g)(), hh.signIn && (0, Rh.e)()
+          KK.finished || (0, sK.g)(), KK.signIn && (0, QK.f)()
         }
       })
     }
 
-    function Uh(hh) {
+    function EK(KK) {
       let {
-        onFinish: bh,
-        doneRef: Bh
-      } = hh;
+        onFinish: wK,
+        doneRef: iK
+      } = KK;
       const {
-        t: Vh
-      } = (0, Oh.D)(), [Zh, Rh] = (0, xh.useState)(!1), Hh = (0, xh.useRef)(!1), th = Gh((() => {
-        bh(Hh.current)
-      })), fh = hh => {
-        Hh.current = hh, Rh(hh), th.submit()
+        t: aK
+      } = (0, XK.C)(), [rK, QK] = (0, pK.useState)(!1), jK = (0, pK.useRef)(!1), tK = SK((() => {
+        wK(jK.current)
+      })), RK = KK => {
+        jK.current = KK, QK(KK), tK.submit()
       };
-      (0, xh.useEffect)((() => {
-        !th.busy && Zh && Rh(!1)
-      }), [th.busy, Zh]);
-      const Xh = th.busy ? Zh ? "signIn" : "done" : null,
-        Kh = hh => ({
-          loading: Xh === hh,
-          disabled: !th.ready || null !== Xh && Xh !== hh
+      (0, pK.useEffect)((() => {
+        !tK.busy && rK && QK(!1)
+      }), [tK.busy, rK]);
+      const cK = tK.busy ? rK ? "signIn" : "done" : null,
+        PK = KK => ({
+          loading: cK === KK,
+          disabled: !tK.ready || null !== cK && cK !== KK
         }),
-        mh = th.ready && !th.busy ? () => {
-          fh(!1)
+        uK = tK.ready && !tK.busy ? () => {
+          RK(!1)
         } : null,
-        wh = function() {
-          const hh = "one_screen_signin" === Fh.d.onboarding_popup_v1,
-            [bh, Bh] = (0, xh.useState)(null),
-            Vh = (0, lh.b)();
-          (0, xh.useEffect)((() => {
-            hh && (0, sh.d)().then((hh => {
-              Vh.current && Bh(hh)
+        YK = function() {
+          const KK = "one_screen_signin" === fK.c.onboarding_popup_v1,
+            [wK, iK] = (0, pK.useState)(null),
+            aK = (0, qK.e)();
+          (0, pK.useEffect)((() => {
+            KK && (0, eK.h)().then((KK => {
+              aK.current && iK(KK)
             }))
-          }), [hh, Vh]);
+          }), [KK, aK]);
           const {
-            userContext: kh,
-            isUserContextUpdating: Oh
-          } = (0, Ch.e)(), [vh, Zh] = (0, xh.useState)(!Oh);
-          (0, xh.useEffect)((() => {
-            Oh || Zh(!0)
-          }), [Oh]);
-          const Rh = vh && kh.isLoggedIn(),
-            nh = hh && !0 === bh && vh && !Rh,
-            oh = hh && !1 !== bh && !Rh && (null === bh || !vh),
-            Wh = (0, xh.useRef)(!1);
-          return (0, xh.useEffect)((() => {
-            nh && !Wh.current && (Wh.current = !0, (0, Th.q)())
-          }), [nh]), nh ? "shown" : oh ? "held" : null
+            userContext: AK,
+            isUserContextUpdating: XK
+          } = (0, gK.c)(), [VK, rK] = (0, pK.useState)(!XK);
+          (0, pK.useEffect)((() => {
+            XK || rK(!0)
+          }), [XK]);
+          const QK = VK && AK.isLoggedIn(),
+            WK = KK && !0 === wK && VK && !QK,
+            UK = KK && !1 !== wK && !QK && (null === wK || !VK),
+            vK = (0, pK.useRef)(!1);
+          return (0, pK.useEffect)((() => {
+            WK && !vK.current && (vK.current = !0, (0, sK.u)())
+          }), [WK]), WK ? "shown" : UK ? "held" : null
         }();
-      (0, xh.useEffect)((() => (Bh.press = mh, () => {
-        Bh.press = null
+      (0, pK.useEffect)((() => (iK.press = uK, () => {
+        iK.press = null
       })));
-      const [ih, Qh] = (0, xh.useState)(!1), ph = function(hh) {
-        const [bh, Bh] = (0, xh.useState)(!1);
-        return (0, xh.useLayoutEffect)((() => {
-          if (hh) return (0, vh.e)((hh => {
+      const [IK, HK] = (0, pK.useState)(!1), NK = function(KK) {
+        const [wK, iK] = (0, pK.useState)(!1);
+        return (0, pK.useLayoutEffect)((() => {
+          if (KK) return (0, VK.b)((KK => {
             let {
-              height: bh
-            } = hh;
-            Bh(Ph(bh))
+              height: wK
+            } = KK;
+            iK(TK(wK))
           }))
-        }), [hh]), hh && bh
-      }(th.hadFocus), dh = (0, xh.useRef)(null);
-      (0, xh.useLayoutEffect)((() => {
-        ph && dh.current && (dh.current.scrollTop = 0)
-      }), [ph]);
-      const Ih = (0, Wh.k)(((hh, bh) => yh(bh))) || ph,
-        Jh = () => {
-          Qh(!ih)
+        }), [KK]), KK && wK
+      }(tK.hadFocus), bK = (0, pK.useRef)(null);
+      (0, pK.useLayoutEffect)((() => {
+        NK && bK.current && (bK.current.scrollTop = 0)
+      }), [NK]);
+      const CK = (0, vK.l)(((KK, wK) => mK(wK))) || NK,
+        DK = () => {
+          HK(!IK)
         };
-      return (0, xh.useEffect)((() => {
-        (0, Th.n)()
-      }), []), (0, Yh.jsxs)("div", {
-        className: kh()("Onboarding", {
-          OnboardingShort: ph
+      return (0, pK.useEffect)((() => {
+        (0, sK.r)()
+      }), []), (0, LK.jsxs)("div", {
+        className: AK()("Onboarding", {
+          OnboardingShort: NK
         }),
-        children: [(0, Yh.jsx)(oh.e, {
-          children: Vh("homePage:onboardingTitle")
-        }), (0, Yh.jsxs)("div", {
+        children: [(0, LK.jsx)(UK.d, {
+          children: aK("homePage:onboardingTitle")
+        }), (0, LK.jsxs)("div", {
           className: "OnboardingBody",
-          ref: dh,
-          children: [th.field, null !== wh && (0, Yh.jsx)(qh, {
-            ...Kh("signIn"),
+          ref: bK,
+          children: [tK.field, null !== YK && (0, LK.jsx)(oK, {
+            ...PK("signIn"),
             onPress: () => {
-              fh(!0)
+              RK(!0)
             },
-            held: "held" === wh
-          }), (0, Yh.jsx)(gh, {
-            moreOptions: ih,
-            onToggleMoreOptions: Jh,
-            moreOptionsBelowPresets: !Ih
+            held: "held" === YK
+          }), (0, LK.jsx)(dK, {
+            moreOptions: IK,
+            onToggleMoreOptions: DK,
+            moreOptionsBelowPresets: !CK
           })]
-        }), (0, Yh.jsxs)("div", {
+        }), (0, LK.jsxs)("div", {
           className: "OnboardingFooter",
-          children: [Ih && (0, Yh.jsx)(Lh, {
-            open: ih,
-            onToggle: Jh
-          }), (0, Yh.jsx)(nh.l, {
+          children: [CK && (0, LK.jsx)(hK, {
+            open: IK,
+            onToggle: DK
+          }), (0, LK.jsx)(WK.k, {
             className: "OnboardingPrimaryButton",
             padDefaultFocus: !0,
-            ...Kh("done"),
+            ...PK("done"),
             onClick: () => {
-              fh(!1)
+              RK(!1)
             },
-            children: Vh("homePage:onboardingDone")
+            children: aK("homePage:onboardingDone")
           })]
         })]
       })
     }
   },
-  39464: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => vh,
-      h: () => Oh
+  39494: (KK, wK, iK) => {
+    iK.d(wK, {
+      d: () => VK,
+      f: () => XK
     });
-    var xh = Bh(2639),
-      Vh = Bh(1965);
-    const kh = new class {
+    var pK = iK(2742),
+      aK = iK(2018);
+    const AK = new class {
       constructor() {
         this.pending = new Map, this.userContext = null, this.timer = null, this.lastSentAt = -1 / 0, this.watchingVisibility = !1, this.inFlight = Promise.resolve(!0), this.sendsInFlight = 0, this.heldWaiters = [], this.sends = 0, this.latestSend = new Map, this.unsaved = new Map
       }
-      save(hh, bh) {
-        hh !== this.userContext && (this.sendHeld(), this.latestSend.clear(), this.unsaved.clear()), this.userContext = hh;
-        for (const [xh, Vh] of bh) this.pending.set(xh, Vh);
+      save(KK, wK) {
+        KK !== this.userContext && (this.sendHeld(), this.latestSend.clear(), this.unsaved.clear()), this.userContext = KK;
+        for (const [pK, aK] of wK) this.pending.set(pK, aK);
         if (null !== this.timer) return;
-        const Bh = this.lastSentAt + 1100 - Date.now();
-        Bh <= 0 ? this.send(hh) : (this.timer = setTimeout((() => {
+        const iK = this.lastSentAt + 1100 - Date.now();
+        iK <= 0 ? this.send(KK) : (this.timer = setTimeout((() => {
           this.sendHeld()
-        }), Bh), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
+        }), iK), this.watchingVisibility || (this.watchingVisibility = !0, document.addEventListener("visibilitychange", (() => {
           "hidden" === document.visibilityState && this.sendHeld()
         }))))
       }
       sendHeld() {
         null !== this.timer && null !== this.userContext && (clearTimeout(this.timer), this.timer = null, this.send(this.userContext))
       }
-      send(hh) {
-        const bh = Array.from(this.pending, (hh => {
-          let [bh, Bh] = hh;
+      send(KK) {
+        const wK = Array.from(this.pending, (KK => {
+          let [wK, iK] = KK;
           return {
-            RV: bh,
-            nV: Bh
+            wa: wK,
+            ia: iK
           }
         }));
         this.pending.clear(), this.lastSentAt = Date.now();
-        const Bh = ++this.sends;
+        const iK = ++this.sends;
         for (const {
-            RV: Vh
+            wa: aK
           }
-          of bh) this.latestSend.set(Vh, Bh);
-        const xh = hh => {
+          of wK) this.latestSend.set(aK, iK);
+        const pK = KK => {
             for (const {
-                RV: xh
+                wa: pK
               }
-              of bh) this.latestSend.get(xh) === Bh && (hh ? this.unsaved.delete(xh) : this.unsaved.set(xh, Bh))
+              of wK) this.latestSend.get(pK) === iK && (KK ? this.unsaved.delete(pK) : this.unsaved.set(pK, iK))
           },
-          kh = this.heldWaiters;
+          AK = this.heldWaiters;
         this.heldWaiters = [];
-        const Oh = Vh.c.updateCosmetics(hh, bh).then((() => (xh(!0), !0)), (hh => (console.error("Failed to update cosmetics", hh), xh(!1), !1))),
-          vh = this.sendsInFlight > 0 ? this.inFlight : Promise.resolve(!0);
-        this.sendsInFlight++, this.inFlight = Promise.all([vh, Oh]).then((hh => {
-          let [bh, Bh] = hh;
-          return this.sendsInFlight--, bh && Bh
-        })), this.inFlight.then((hh => {
-          for (const bh of kh) bh(hh)
+        const XK = aK.e.updateCosmetics(KK, wK).then((() => (pK(!0), !0)), (KK => (console.error("Failed to update cosmetics", KK), pK(!1), !1))),
+          VK = this.sendsInFlight > 0 ? this.inFlight : Promise.resolve(!0);
+        this.sendsInFlight++, this.inFlight = Promise.all([VK, XK]).then((KK => {
+          let [wK, iK] = KK;
+          return this.sendsInFlight--, wK && iK
+        })), this.inFlight.then((KK => {
+          for (const wK of AK) wK(KK)
         }))
       }
       get sendCount() {
         return this.sends
       }
-      failedSince(hh) {
-        return [...this.unsaved.values()].some((bh => bh > hh))
+      failedSince(KK) {
+        return [...this.unsaved.values()].some((wK => wK > KK))
       }
       whenSaved() {
-        return null === this.timer ? this.inFlight : new Promise((hh => {
-          this.heldWaiters.push(hh)
+        return null === this.timer ? this.inFlight : new Promise((KK => {
+          this.heldWaiters.push(KK)
         }))
       }
     };
 
-    function Oh() {
-      const hh = kh.sendCount;
+    function XK() {
+      const KK = AK.sendCount;
       return {
         whenSaved: async () => {
-          const bh = await kh.whenSaved();
-          return kh.failedSince(hh) ? "failed" : bh ? "saved" : "unsaved"
+          const wK = await AK.whenSaved();
+          return AK.failedSince(KK) ? "failed" : wK ? "saved" : "unsaved"
         }
       }
     }
 
-    function vh(hh, bh) {
-      for (const [Bh, xh] of bh) hh.setPlayerCosmetics(Bh, xh);
-      if (null === xh.gameBridge.latest("connectedGame").websocketUrl) kh.save(hh, bh);
+    function VK(KK, wK) {
+      for (const [iK, pK] of wK) KK.setPlayerCosmetics(iK, pK);
+      if (null === pK.gameBridge.latest("connectedGame").websocketUrl) AK.save(KK, wK);
       else
-        for (const [Bh, Vh] of bh) xh.gameBridge.send("updateMyCosmetic", {
-          RV: Bh,
-          nV: Vh
+        for (const [iK, aK] of wK) pK.gameBridge.send("updateMyCosmetic", {
+          wa: iK,
+          ia: aK
         })
     }
   },
-  39456: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => Kh,
-      d: () => Rh,
-      e: () => th,
-      h: () => Hh
+  39492: (KK, wK, iK) => {
+    iK.d(wK, {
+      e: () => PK,
+      f: () => QK,
+      g: () => tK,
+      i: () => jK
     });
-    var xh = Bh(395),
-      Vh = Bh(1535),
-      kh = Bh(1473),
-      Oh = Bh(1391),
-      vh = Bh(2372);
-    const Zh = {
+    var pK = iK(414),
+      aK = iK(1561),
+      AK = iK(1505),
+      XK = iK(1403),
+      VK = iK(2471);
+    const rK = {
       offline: "homePage:onboardingNameNoAccount",
       outdated: "general:updatedReloading",
       busy: "homePage:changeNameTooFast",
       server: "homePage:changeNameFailed"
     };
 
-    function Rh(hh) {
-      return Zh[hh]
+    function QK(KK) {
+      return rK[KK]
     }
 
-    function nh(hh) {
-      return (0, vh.b)(hh) ? "outdated" : hh instanceof xh.d ? 429 === hh.httpCode ? "busy" : "server" : "offline"
+    function WK(KK) {
+      return (0, VK.e)(KK) ? "outdated" : KK instanceof pK.b ? 429 === KK.httpCode ? "busy" : "server" : "offline"
     }
 
-    function oh(hh, bh, Bh) {
-      return (0, Oh.postJsonWithMetricsCookiesAndJsonResponse)(`${kh.clientSideServerUrls.indexUrl}${bh}`, Bh, {
+    function UK(KK, wK, iK) {
+      return (0, XK.postJsonWithMetricsCookiesAndJsonResponse)(`${AK.clientSideServerUrls.indexUrl}${wK}`, iK, {
         retries: 3
-      }, hh.getMetricsCookies()).catch((hh => (console.error("Bad response from the server when trying to change name:", bh, hh), {
+      }, KK.getMetricsCookies()).catch((KK => (console.error("Bad response from the server when trying to change name:", wK, KK), {
         outcome: "failed",
-        failure: nh(hh)
+        failure: WK(KK)
       })))
     }
 
-    function Wh(hh) {
-      return "outcome" in hh && "failed" === hh.outcome
+    function vK(KK) {
+      return "outcome" in KK && "failed" === KK.outcome
     }
 
-    function Th(hh) {
-      return console.error("Error when trying to get with new name from DB", hh), {
+    function sK(KK) {
+      return console.error("Error when trying to get with new name from DB", KK), {
         outcome: "refused",
-        message: hh
+        message: KK
       }
     }
-    async function Hh(hh) {
-      const bh = await oh(hh, "/index/name/random", {});
-      return Wh(bh) ? bh : "err" in bh ? Th(bh.err) : (hh.setPlayerName(bh.name), {
+    async function jK(KK) {
+      const wK = await UK(KK, "/index/name/random", {});
+      return vK(wK) ? wK : "err" in wK ? sK(wK.err) : (KK.setPlayerName(wK.name), {
         outcome: "changed",
-        name: bh.name
+        name: wK.name
       })
     }
-    async function th(hh, bh) {
-      const Bh = await oh(hh, "/index/name/update", {
-        name: bh
+    async function tK(KK, wK) {
+      const iK = await UK(KK, "/index/name/update", {
+        name: wK
       });
-      return Wh(Bh) ? Bh : "err" in Bh ? Th(Bh.err) : Bh.nameExists ? {
+      return vK(iK) ? iK : "err" in iK ? sK(iK.err) : iK.nameExists ? {
         outcome: "taken"
-      } : (hh.setPlayerName(bh), {
+      } : (KK.setPlayerName(wK), {
         outcome: "changed",
-        name: bh
+        name: wK
       })
     }
 
-    function fh(hh, bh) {
-      let Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
-      const xh = 1 === bh ? 1 : 10 ** (bh - 1),
-        kh = String(xh + Math.floor(Bh() * (10 ** bh - xh)));
-      return `${hh.slice(0,Vh.h-bh)}${kh}`
+    function RK(KK, wK) {
+      let iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Math.random;
+      const pK = 1 === wK ? 1 : 10 ** (wK - 1),
+        AK = String(pK + Math.floor(iK() * (10 ** wK - pK)));
+      return `${KK.slice(0,aK.h-wK)}${AK}`
     }
-    const Xh = [1, 2, 3, 4];
-    async function Kh(hh, bh) {
-      const Bh = await th(hh, bh);
-      if ("taken" !== Bh.outcome) return Bh;
-      for (const xh of Xh) {
-        const Bh = fh(bh, xh),
-          Vh = await th(hh, Bh);
-        if ("taken" !== Vh.outcome) return Vh
+    const cK = [1, 2, 3, 4];
+    async function PK(KK, wK) {
+      const iK = await tK(KK, wK);
+      if ("taken" !== iK.outcome) return iK;
+      for (const pK of cK) {
+        const iK = RK(wK, pK),
+          aK = await tK(KK, iK);
+        if ("taken" !== aK.outcome) return aK
       }
       return {
         outcome: "taken"
@@ -792,4 +792,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const KK in modules) Object.freeze(modules[KK]);

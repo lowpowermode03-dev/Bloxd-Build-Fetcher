@@ -1,51 +1,51 @@
 export const id = 323;
 export const ids = [323];
 export const modules = {
-  42603: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      showInterestPopup: () => Zh
+  42581: (KK, wK, iK) => {
+    iK.d(wK, {
+      showInterestPopup: () => rK
     });
-    Bh(7593);
-    var xh = Bh(52),
-      Vh = Bh(1804),
-      kh = Bh(7597),
-      Oh = Bh(7236),
-      vh = Bh(1364);
+    iK(7798);
+    var pK = iK(59),
+      aK = iK(1854),
+      AK = iK(7803),
+      XK = iK(7405),
+      VK = iK(1368);
 
-    function Zh() {
-      const hh = {
+    function rK() {
+      const KK = {
         saved: !1
       };
-      return Vh.NotificationProvider.showCustomPopup({
-        body: bh => (0, vh.jsx)(Rh, {
-          onSave: Bh => {
-            hh.saved = !0, (0, Oh.l)(Bh), bh()
+      return aK.NotificationProvider.showCustomPopup({
+        body: wK => (0, VK.jsx)(QK, {
+          onSave: iK => {
+            KK.saved = !0, (0, XK.p)(iK), wK()
           },
-          onSkip: bh
+          onSkip: wK
         }),
         middleScreenPopupClassName: "InterestPopup",
         disableExitButton: !0,
         ignoreBackgroundPress: !0,
         onClose: () => {
-          hh.saved || (0, Oh.n)("popup")
+          KK.saved || (0, XK.q)("popup")
         }
       })
     }
 
-    function Rh(hh) {
+    function QK(KK) {
       let {
-        onSave: bh,
-        onSkip: Bh
-      } = hh;
-      return (0, xh.useEffect)((() => {
-        (0, Oh.k)()
-      }), []), (0, vh.jsx)(kh.b, {
-        onSave: bh,
-        onSkip: Bh,
+        onSave: wK,
+        onSkip: iK
+      } = KK;
+      return (0, pK.useEffect)((() => {
+        (0, XK.m)()
+      }), []), (0, VK.jsx)(AK.d, {
+        onSave: wK,
+        onSkip: iK,
         padDefaultFocus: !0
       })
     }
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const KK in modules) Object.freeze(modules[KK]);

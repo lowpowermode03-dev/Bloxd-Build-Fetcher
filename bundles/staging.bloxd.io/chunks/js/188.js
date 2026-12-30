@@ -1,177 +1,177 @@
 export const id = 188;
 export const ids = [188];
 export const modules = {
-  10639: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      default: () => Ch
+  10946: (KK, wK, iK) => {
+    iK.r(wK), iK.d(wK, {
+      default: () => gK
     });
-    var xh = Bh(52),
-      Vh = Bh(1986),
-      kh = Bh(2639),
-      Oh = Bh(1334),
-      vh = Bh(1467),
-      Zh = Bh(1835),
-      Rh = Bh(1937),
-      nh = Bh(1974),
-      oh = Bh(1924),
-      Wh = Bh(7792),
-      Th = Bh(1388),
-      Hh = Bh(3701),
-      th = Bh(10642),
-      fh = Bh(10770),
-      Xh = Bh(7789),
-      Kh = Bh(10773),
-      mh = Bh(3800),
-      wh = Bh(10755),
-      lh = Bh(1364);
+    var pK = iK(59),
+      aK = iK(2037),
+      AK = iK(2742),
+      XK = iK(1342),
+      VK = iK(1496),
+      rK = iK(1884),
+      QK = iK(1988),
+      WK = iK(2029),
+      UK = iK(1974),
+      vK = iK(8030),
+      sK = iK(1397),
+      jK = iK(3822),
+      tK = iK(10951),
+      RK = iK(11087),
+      cK = iK(8021),
+      PK = iK(11095),
+      uK = iK(3920),
+      YK = iK(11075),
+      qK = iK(1368);
 
-    function Ch() {
-      var hh;
+    function gK() {
+      var KK;
       const {
-        t: bh
-      } = (0, vh.D)(), Bh = (0, nh.useNavigatePreserveSearch)(), Ch = (0, Vh.q)(), {
-        urlId: ih = ""
-      } = (0, Vh.t)(), {
-        userContext: Yh,
-        isUserContextUpdating: Qh
-      } = (0, Th.e)(), [Lh, ph] = (0, xh.useState)({
+        t: wK
+      } = (0, VK.C)(), iK = (0, WK.useNavigatePreserveSearch)(), gK = (0, aK.r)(), {
+        urlId: IK = ""
+      } = (0, aK.z)(), {
+        userContext: LK,
+        isUserContextUpdating: HK
+      } = (0, sK.c)(), [hK, NK] = (0, pK.useState)({
         status: "loading"
-      }), [dh, Ih] = (0, xh.useState)(0), [Jh] = (0, xh.useState)(Date.now);
-      (0, xh.useEffect)((() => {
-        kh.gameBridge.send("leaveGame", {
+      }), [bK, CK] = (0, pK.useState)(0), [DK] = (0, pK.useState)(Date.now);
+      (0, pK.useEffect)((() => {
+        AK.gameBridge.send("leaveGame", {
           reloadPath: null
-        }), Oh.f.close({
+        }), XK.h.close({
           gameState: "landingPage"
         })
-      }), [Ch.key]), (0, xh.useEffect)((() => {
-        if (Qh) return;
-        let hh = !1;
-        return ph({
+      }), [gK.key]), (0, pK.useEffect)((() => {
+        if (HK) return;
+        let KK = !1;
+        return NK({
           status: "loading"
-        }), Hh.d.get(Yh, {
-          urlId: ih
-        }).then((bh => {
-          hh || ph({
+        }), jK.b.get(LK, {
+          urlId: IK
+        }).then((wK => {
+          KK || NK({
             status: "loaded",
-            profile: bh
+            profile: wK
           })
-        }), (bh => {
-          console.warn("Failed to load the profile of a Match history page", bh), hh || ph({
+        }), (wK => {
+          console.warn("Failed to load the profile of a Match history page", wK), KK || NK({
             status: "failed"
           })
         })), () => {
-          hh = !0
+          KK = !0
         }
-      }), [ih, Yh, Qh, dh]);
-      const Sh = "loaded" !== Lh.status || Qh ? null : Lh.profile,
-        ah = null !== (hh = null === Sh || void 0 === Sh ? void 0 : Sh.player.name) && void 0 !== hh ? hh : null,
-        Nh = null !== ah && Yh.getPlayerName().toLowerCase() === ah.toLowerCase(),
-        gh = (0, mh.d)("matchHistory"),
-        Fh = (0, xh.useMemo)((() => null === ah ? null : (0, Kh.b)(Yh, {
-          urlId: ih
-        }, Nh, gh)), [ah, ih, Yh, Nh, gh]),
-        sh = (0, Xh.i)(Ch.pathname),
-        qh = (0, Wh.g)(sh);
-      return (0, lh.jsxs)(fh.f, {
-        title: bh("matchHistory:title"),
-        owner: null === ah || Nh ? null : ah,
-        goBack: qh,
-        children: ["failed" === Lh.status && (0, lh.jsxs)(fh.e, {
-          children: [(0, lh.jsx)(Zh.b, {
+      }), [IK, LK, HK, bK]);
+      const JK = "loaded" !== hK.status || HK ? null : hK.profile,
+        MK = null !== (KK = null === JK || void 0 === JK ? void 0 : JK.player.name) && void 0 !== KK ? KK : null,
+        OK = null !== MK && LK.getPlayerName().toLowerCase() === MK.toLowerCase(),
+        dK = (0, uK.h)("matchHistory"),
+        fK = (0, pK.useMemo)((() => null === MK ? null : (0, PK.c)(LK, {
+          urlId: IK
+        }, OK, dK)), [MK, IK, LK, OK, dK]),
+        eK = (0, cK.e)(gK.pathname),
+        oK = (0, vK.j)(eK);
+      return (0, qK.jsxs)(RK.d, {
+        title: wK("matchHistory:title"),
+        owner: null === MK || OK ? null : MK,
+        goBack: oK,
+        children: ["failed" === hK.status && (0, qK.jsxs)(RK.b, {
+          children: [(0, qK.jsx)(rK.b, {
             name: "face-dizzy"
-          }), (0, lh.jsx)("div", {
-            children: bh("matchHistory:loadFailed")
-          }), (0, lh.jsx)(oh.c, {
+          }), (0, qK.jsx)("div", {
+            children: wK("matchHistory:loadFailed")
+          }), (0, qK.jsx)(UK.f, {
             onClick: () => {
-              Ih(dh + 1)
+              CK(bK + 1)
             },
-            children: bh("general:tryAgain")
+            children: wK("general:tryAgain")
           })]
-        }), "failed" !== Lh.status && (null === ah || null === Fh) && (0, lh.jsx)(fh.e, {
-          children: (0, lh.jsx)(Rh.c, {})
-        }), null !== ah && null !== Fh && (0, lh.jsx)(wh.d, {
-          texts: (0, th.e)(bh, ah, Nh),
-          source: Fh,
-          now: Jh,
-          onOpen: hh => {
-            null !== ah && null !== Fh && (0, th.g)({
-              name: ah,
-              isOwnProfile: Nh,
-              source: Fh,
+        }), "failed" !== hK.status && (null === MK || null === fK) && (0, qK.jsx)(RK.b, {
+          children: (0, qK.jsx)(QK.e, {})
+        }), null !== MK && null !== fK && (0, qK.jsx)(YK.d, {
+          texts: (0, tK.c)(wK, MK, OK),
+          source: fK,
+          now: DK,
+          onOpen: KK => {
+            null !== MK && null !== fK && (0, tK.e)({
+              name: MK,
+              isOwnProfile: OK,
+              source: fK,
               start: {
                 kind: "match",
-                entry: hh
+                entry: KK
               },
-              goTo: Bh
+              goTo: iK
             })
           }
-        }, `${ih}:${String(Nh)}:${String(gh)}`)]
+        }, `${IK}:${String(OK)}:${String(dK)}`)]
       })
     }
   },
-  10770: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      f: () => oh,
-      e: () => Wh
+  11087: (KK, wK, iK) => {
+    iK.d(wK, {
+      d: () => UK,
+      b: () => vK
     });
-    var xh = Bh(1326),
-      Vh = Bh.n(xh),
-      kh = Bh(7724),
-      Oh = Bh(7726),
-      vh = Bh(1467),
-      Zh = Bh(1924),
-      Rh = Bh(7526),
-      nh = Bh(1364);
+    var pK = iK(1340),
+      aK = iK.n(pK),
+      AK = iK(7949),
+      XK = iK(7958),
+      VK = iK(1496),
+      rK = iK(1974),
+      QK = iK(7725),
+      WK = iK(1368);
 
-    function oh(hh) {
+    function UK(KK) {
       let {
-        title: bh,
-        owner: Bh,
-        goBack: xh,
-        children: oh
-      } = hh;
+        title: wK,
+        owner: iK,
+        goBack: pK,
+        children: UK
+      } = KK;
       const {
-        t: Wh
-      } = (0, vh.D)();
-      return (0, Rh.c)(xh), (0, nh.jsxs)("div", {
-        className: Vh()("MatchListPage", (0, kh.o)()),
-        children: [(0, nh.jsx)("div", {
+        t: vK
+      } = (0, VK.C)();
+      return (0, QK.c)(pK), (0, WK.jsxs)("div", {
+        className: aK()("MatchListPage", (0, AK.o)()),
+        children: [(0, WK.jsx)("div", {
           className: "MatchListPageBackground",
-          children: (0, nh.jsx)("div", {
+          children: (0, WK.jsx)("div", {
             className: "MatchListPageBackgroundTexture",
             style: {
-              backgroundImage: `url(${Oh})`
+              backgroundImage: `url(${XK})`
             }
           })
-        }), (0, nh.jsx)("div", {
+        }), (0, WK.jsx)("div", {
           className: "MatchListPageHeader",
-          children: (0, nh.jsx)(Zh.b, {
-            onClick: xh,
-            children: Wh("general:back")
+          children: (0, WK.jsx)(rK.b, {
+            onClick: pK,
+            children: vK("general:back")
           })
-        }), (0, nh.jsxs)("div", {
+        }), (0, WK.jsxs)("div", {
           className: "MatchListPageBody",
-          children: [(0, nh.jsxs)("h1", {
+          children: [(0, WK.jsxs)("h1", {
             className: "MatchListPageTitle FullyFancyText",
-            children: [bh, null !== Bh && (0, nh.jsx)("span", {
+            children: [wK, null !== iK && (0, WK.jsx)("span", {
               className: "MatchListPageOwner SmallTextLight",
-              children: Bh
+              children: iK
             })]
-          }), oh]
+          }), UK]
         })]
       })
     }
 
-    function Wh(hh) {
+    function vK(KK) {
       let {
-        children: bh
-      } = hh;
-      return (0, nh.jsx)("div", {
+        children: wK
+      } = KK;
+      return (0, WK.jsx)("div", {
         className: "MatchListPageMessage",
-        children: bh
+        children: wK
       })
     }
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const KK in modules) Object.freeze(modules[KK]);

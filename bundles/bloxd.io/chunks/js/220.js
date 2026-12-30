@@ -1,46 +1,46 @@
 export const id = 220;
 export const ids = [220];
 export const modules = {
-  11049: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      EmptyBannerSdkAdaptor: () => kh,
-      UnusedBannerSdkAdaptor: () => Oh
+  11348: (KK, wK, iK) => {
+    iK.d(wK, {
+      EmptyBannerSdkAdaptor: () => AK,
+      UnusedBannerSdkAdaptor: () => XK
     });
-    var xh = Bh(2351),
-      Vh = Bh(1746);
-    class kh extends Vh.d {
-      constructor(hh) {
-        super(), this.wrapperDepth = hh, this.name = "emptybanners", this.slots = new WeakMap
+    var pK = iK(2462),
+      aK = iK(1785);
+    class AK extends aK.c {
+      constructor(KK) {
+        super(), this.wrapperDepth = KK, this.name = "emptybanners", this.slots = new WeakMap
       }
-      renderBanner(hh) {
-        var bh;
-        const Bh = document.getElementById(hh.divId);
-        if (null === Bh) return void console.warn(`AD ${hh.divId}: no slot for the empty box`);
-        this.slots.set(hh, Bh);
-        ! function(hh, bh, Bh) {
+      renderBanner(KK) {
+        var wK;
+        const iK = document.getElementById(KK.divId);
+        if (null === iK) return void console.warn(`AD ${KK.divId}: no slot for the empty box`);
+        this.slots.set(KK, iK);
+        ! function(KK, wK, iK) {
           let {
-            width: xh,
-            height: Vh
-          } = bh, kh = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
-          const Oh = document.createElement("iframe");
-          Oh.style.cssText = `display:block;width:${xh}px;height:${Vh}px;border:0`, Bh(Oh);
-          let vh = document.createElement("div");
-          vh.append(Oh);
-          for (let Zh = 0; Zh < kh; Zh++) {
-            const hh = document.createElement("div");
-            hh.append(vh), vh = hh
+            width: pK,
+            height: aK
+          } = wK, AK = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : 0;
+          const XK = document.createElement("iframe");
+          XK.style.cssText = `display:block;width:${pK}px;height:${aK}px;border:0`, iK(XK);
+          let VK = document.createElement("div");
+          VK.append(XK);
+          for (let rK = 0; rK < AK; rK++) {
+            const KK = document.createElement("div");
+            KK.append(VK), VK = KK
           }
-          hh.replaceChildren(vh)
-        }(Bh, null !== (bh = "responsive" === hh.dims ? (0, xh.o)(hh.width, hh.height) : null) && void 0 !== bh ? bh : hh, (hh => {
-          hh.title = "Empty ad place", hh.tabIndex = -1, hh.style.pointerEvents = "none", hh.style.background = "rgba(128, 128, 128, 0.35)"
+          KK.replaceChildren(VK)
+        }(iK, null !== (wK = "responsive" === KK.dims ? (0, pK.l)(KK.width, KK.height) : null) && void 0 !== wK ? wK : KK, (KK => {
+          KK.title = "Empty ad place", KK.tabIndex = -1, KK.style.pointerEvents = "none", KK.style.background = "rgba(128, 128, 128, 0.35)"
         }), this.wrapperDepth)
       }
-      clearBanner(hh) {
-        var bh;
-        null === (bh = this.slots.get(hh)) || void 0 === bh || bh.replaceChildren()
+      clearBanner(KK) {
+        var wK;
+        null === (wK = this.slots.get(KK)) || void 0 === wK || wK.replaceChildren()
       }
     }
-    class Oh extends Vh.d {
+    class XK extends aK.c {
       canShowBloxdAd() {
         return !1
       }
@@ -48,4 +48,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const KK in modules) Object.freeze(modules[KK]);

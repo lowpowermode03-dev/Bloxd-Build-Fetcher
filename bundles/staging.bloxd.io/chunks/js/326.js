@@ -1,320 +1,320 @@
 export const id = 326;
 export const ids = [326];
 export const modules = {
-  42648: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => Vh,
-      e: () => kh
+  42625: (KK, wK, iK) => {
+    iK.d(wK, {
+      d: () => aK,
+      e: () => AK
     });
-    const xh = new WeakMap;
+    const pK = new WeakMap;
 
-    function Vh(hh, bh) {
-      return xh.set(hh, bh), hh
+    function aK(KK, wK) {
+      return pK.set(KK, wK), KK
     }
 
-    function kh(hh) {
-      var bh;
-      return null !== (bh = xh.get(hh)) && void 0 !== bh ? bh : null
+    function AK(KK) {
+      var wK;
+      return null !== (wK = pK.get(KK)) && void 0 !== wK ? wK : null
     }
   },
-  42657: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => vh
+  42627: (KK, wK, iK) => {
+    iK.d(wK, {
+      b: () => VK
     });
-    let xh = function(hh) {
-        return hh[hh.Linear = 0] = "Linear", hh[hh.CatmullRomSpline = 1] = "CatmullRomSpline", hh
+    let pK = function(KK) {
+        return KK[KK.Linear = 0] = "Linear", KK[KK.CatmullRomSpline = 1] = "CatmullRomSpline", KK
       }({}),
-      Vh = function(hh) {
-        return hh[hh.NoLoop = 0] = "NoLoop", hh[hh.LoopOnLastFrame = 1] = "LoopOnLastFrame", hh[hh.HoldOnLastFrame = 2] = "HoldOnLastFrame", hh
+      aK = function(KK) {
+        return KK[KK.NoLoop = 0] = "NoLoop", KK[KK.LoopOnLastFrame = 1] = "LoopOnLastFrame", KK[KK.HoldOnLastFrame = 2] = "HoldOnLastFrame", KK
       }({});
-    var kh = Bh(133),
-      Oh = Bh(2598);
+    var AK = iK(146),
+      XK = iK(2708);
 
-    function vh(hh) {
-      if ("qx" in hh) return Yh.createAnimationScript(hh);
-      return new Rh(hh).createAnimationScript()
+    function VK(KK) {
+      if ("Jp" in KK) return LK.createAnimationScript(KK);
+      return new QK(KK).createAnimationScript()
     }
-    class Zh {
-      createAnimationScript(hh) {
+    class rK {
+      createAnimationScript(KK) {
         const {
-          qx: bh,
-          loop: Bh,
-          Dx: xh
-        } = hh;
+          Jp: wK,
+          loop: iK,
+          Op: pK
+        } = KK;
         return {
-          qx: Math.round(bh),
-          zx: this.createLoopMode(null !== Bh && void 0 !== Bh && Bh),
-          Dx: this.createNodeSkeletonAnimationScript(null !== xh && void 0 !== xh ? xh : null)
+          Jp: Math.round(wK),
+          Mp: this.createLoopMode(null !== iK && void 0 !== iK && iK),
+          Op: this.createNodeSkeletonAnimationScript(null !== pK && void 0 !== pK ? pK : null)
         }
       }
-      createLoopMode(hh) {
-        switch (hh) {
+      createLoopMode(KK) {
+        switch (KK) {
           case !1:
-            return Vh.NoLoop;
+            return aK.NoLoop;
           case !0:
-            return Vh.LoopOnLastFrame;
+            return aK.LoopOnLastFrame;
           case "hold-on-last-frame":
-            return Vh.HoldOnLastFrame
+            return aK.HoldOnLastFrame
         }
-        throw new Error(`Invalid loop mode schema: ${hh}`)
+        throw new Error(`Invalid loop mode schema: ${KK}`)
       }
-      createNodeSkeletonAnimationScript(hh) {
-        if (null === hh) return null;
-        const bh = {};
-        for (const Bh in hh) {
-          const xh = hh[Bh];
-          bh[Bh] = this.createNodeAnimationScript(xh)
+      createNodeSkeletonAnimationScript(KK) {
+        if (null === KK) return null;
+        const wK = {};
+        for (const iK in KK) {
+          const pK = KK[iK];
+          wK[iK] = this.createNodeAnimationScript(pK)
         }
-        return bh
+        return wK
       }
-      createNodeAnimationScript(hh) {
+      createNodeAnimationScript(KK) {
         const {
-          timeline: bh
-        } = hh, Bh = bh.filter((hh => Number.isFinite(hh.timeFraction)));
-        return Bh.sort(((hh, bh) => hh.timeFraction - bh.timeFraction)), {
-          rotation: this.createTimelineFromKeyframes(Bh, "rotation", Wh),
-          position: this.createTimelineFromKeyframes(Bh, "position", Hh),
-          scale: this.createTimelineFromKeyframes(Bh, "scale", Hh, fh)
+          timeline: wK
+        } = KK, iK = wK.filter((KK => Number.isFinite(KK.timeFraction)));
+        return iK.sort(((KK, wK) => KK.timeFraction - wK.timeFraction)), {
+          rotation: this.createTimelineFromKeyframes(iK, "rotation", vK),
+          position: this.createTimelineFromKeyframes(iK, "position", jK),
+          scale: this.createTimelineFromKeyframes(iK, "scale", jK, RK)
         }
       }
-      createTimelineFromKeyframes(hh, bh, Bh) {
-        let xh = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : hh => hh;
-        const Vh = [];
-        for (const Rh of hh) {
-          const hh = Rh[bh];
-          if (hh) {
-            const bh = this.createAnimationFrameWithoutPrecomputes(Rh.timeFraction, hh, xh);
-            nh(bh) && Vh.push(bh)
+      createTimelineFromKeyframes(KK, wK, iK) {
+        let pK = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : KK => KK;
+        const aK = [];
+        for (const QK of KK) {
+          const KK = QK[wK];
+          if (KK) {
+            const wK = this.createAnimationFrameWithoutPrecomputes(QK.timeFraction, KK, pK);
+            WK(wK) && aK.push(wK)
           }
         }
-        const kh = [];
-        for (let Rh = 0; Rh < Vh.length; Rh++) {
-          var Oh, vh, Zh;
-          const hh = Vh[Rh],
-            bh = null !== (Oh = Vh[Rh - 1]) && void 0 !== Oh ? Oh : hh,
-            xh = null !== (vh = Vh[Rh + 1]) && void 0 !== vh ? vh : hh,
-            nh = null !== (Zh = Vh[Rh + 2]) && void 0 !== Zh ? Zh : xh;
-          kh.push({
-            ...hh,
-            ...Bh(bh.post, bh.timeFraction, hh.post, hh.timeFraction, xh.pre, xh.timeFraction, nh.pre, nh.timeFraction)
+        const AK = [];
+        for (let QK = 0; QK < aK.length; QK++) {
+          var XK, VK, rK;
+          const KK = aK[QK],
+            wK = null !== (XK = aK[QK - 1]) && void 0 !== XK ? XK : KK,
+            pK = null !== (VK = aK[QK + 1]) && void 0 !== VK ? VK : KK,
+            WK = null !== (rK = aK[QK + 2]) && void 0 !== rK ? rK : pK;
+          AK.push({
+            ...KK,
+            ...iK(wK.post, wK.timeFraction, KK.post, KK.timeFraction, pK.pre, pK.timeFraction, WK.pre, WK.timeFraction)
           })
         }
-        return kh
+        return AK
       }
-      createAnimationFrameWithoutPrecomputes(hh, bh, Bh) {
-        let xh, Vh, kh = null;
-        var Oh;
-        if ("object" === typeof bh && "point" in bh) kh = null !== (Oh = bh.yx) && void 0 !== Oh ? Oh : null, xh = bh.point, Vh = bh.point;
-        else if ("object" === typeof bh && "pre" in bh) {
-          var vh;
-          kh = null !== (vh = bh.yx) && void 0 !== vh ? vh : null, xh = bh.pre, Vh = bh.post
-        } else xh = bh, Vh = bh;
+      createAnimationFrameWithoutPrecomputes(KK, wK, iK) {
+        let pK, aK, AK = null;
+        var XK;
+        if ("object" === typeof wK && "point" in wK) AK = null !== (XK = wK.ep) && void 0 !== XK ? XK : null, pK = wK.point, aK = wK.point;
+        else if ("object" === typeof wK && "pre" in wK) {
+          var VK;
+          AK = null !== (VK = wK.ep) && void 0 !== VK ? VK : null, pK = wK.pre, aK = wK.post
+        } else pK = wK, aK = wK;
         return {
-          timeFraction: hh,
-          yx: this.createLerpMode(kh),
-          pre: Bh(xh),
-          post: Bh(Vh)
+          timeFraction: KK,
+          ep: this.createLerpMode(AK),
+          pre: iK(pK),
+          post: iK(aK)
         }
       }
-      createLerpMode(hh) {
-        return null === hh ? xh.Linear : Zh.LERP_MODE_SCHEMA_MAPPING[hh]
+      createLerpMode(KK) {
+        return null === KK ? pK.Linear : rK.LERP_MODE_SCHEMA_MAPPING[KK]
       }
     }
-    Zh.LERP_MODE_SCHEMA_MAPPING = {
-      linear: xh.Linear,
-      "catmull-rom-spline": xh.CatmullRomSpline
+    rK.LERP_MODE_SCHEMA_MAPPING = {
+      linear: pK.Linear,
+      "catmull-rom-spline": pK.CatmullRomSpline
     };
-    class Rh {
-      constructor(hh) {
-        this.animationSchema = hh
+    class QK {
+      constructor(KK) {
+        this.animationSchema = KK
       }
       createAnimationScript() {
         const {
-          animation_length: hh,
-          loop: bh,
-          bones: Bh
+          animation_length: KK,
+          loop: wK,
+          bones: iK
         } = this.animationSchema;
         return {
-          qx: Math.round(1e3 * hh),
-          zx: this.createLoopMode(null !== bh && void 0 !== bh && bh),
-          Dx: this.createNodeSkeletonAnimationScript(null !== Bh && void 0 !== Bh ? Bh : null)
+          Jp: Math.round(1e3 * KK),
+          Mp: this.createLoopMode(null !== wK && void 0 !== wK && wK),
+          Op: this.createNodeSkeletonAnimationScript(null !== iK && void 0 !== iK ? iK : null)
         }
       }
-      createLoopMode(hh) {
-        switch (hh) {
+      createLoopMode(KK) {
+        switch (KK) {
           case !1:
-            return Vh.NoLoop;
+            return aK.NoLoop;
           case !0:
-            return Vh.LoopOnLastFrame;
+            return aK.LoopOnLastFrame;
           case "hold_on_last_frame":
-            return Vh.HoldOnLastFrame
+            return aK.HoldOnLastFrame
         }
-        throw new Error(`Invalid Blockbench loop mode schema: ${hh}`)
+        throw new Error(`Invalid Blockbench loop mode schema: ${KK}`)
       }
-      createNodeSkeletonAnimationScript(hh) {
-        if (null === hh) return null;
-        const bh = {};
-        for (const Bh in hh) {
-          const xh = hh[Bh];
-          bh[Bh] = this.createNodeAnimationScript(xh)
+      createNodeSkeletonAnimationScript(KK) {
+        if (null === KK) return null;
+        const wK = {};
+        for (const iK in KK) {
+          const pK = KK[iK];
+          wK[iK] = this.createNodeAnimationScript(pK)
         }
-        return bh
+        return wK
       }
-      createNodeAnimationScript(hh) {
+      createNodeAnimationScript(KK) {
         const {
-          rotation: bh,
-          position: Bh,
-          scale: xh
-        } = hh;
+          rotation: wK,
+          position: iK,
+          scale: pK
+        } = KK;
         return {
-          rotation: this.createAnimationTimeline(null !== bh && void 0 !== bh ? bh : null, Kh, Wh, !0),
-          position: this.createAnimationTimeline(null !== Bh && void 0 !== Bh ? Bh : null, wh, Hh, !1),
-          scale: this.createAnimationTimeline(null !== xh && void 0 !== xh ? xh : null, th, Hh, !1)
+          rotation: this.createAnimationTimeline(null !== wK && void 0 !== wK ? wK : null, PK, vK, !0),
+          position: this.createAnimationTimeline(null !== iK && void 0 !== iK ? iK : null, YK, jK, !1),
+          scale: this.createAnimationTimeline(null !== pK && void 0 !== pK ? pK : null, tK, jK, !1)
         }
       }
-      createAnimationTimeline(hh, bh, Bh, xh) {
-        if (null === hh) return [];
-        (Array.isArray(hh) || "number" === typeof hh) && (hh = {
-          "0.0": hh
+      createAnimationTimeline(KK, wK, iK, pK) {
+        if (null === KK) return [];
+        (Array.isArray(KK) || "number" === typeof KK) && (KK = {
+          "0.0": KK
         });
-        const Vh = Object.entries(hh).map((hh => {
-          let [Bh, xh] = hh;
-          const Vh = Number(Bh) / this.animationSchema.animation_length;
-          return this.createAnimationFrameWithoutPrecomputes(Vh, xh, bh)
-        })).filter(nh);
-        Vh.sort(((hh, bh) => hh.timeFraction - bh.timeFraction)), xh && function(hh) {
-          for (let bh = 1; bh < hh.length; bh++) {
-            const Bh = hh[bh - 1].post,
-              xh = hh[bh],
-              Vh = lh(xh.pre),
-              kh = lh(xh.post),
-              Oh = ih(Bh, xh.pre);
-            ih(Bh, Vh) < Oh && (hh[bh] = {
-              ...xh,
-              pre: Vh,
-              post: kh
+        const aK = Object.entries(KK).map((KK => {
+          let [iK, pK] = KK;
+          const aK = Number(iK) / this.animationSchema.animation_length;
+          return this.createAnimationFrameWithoutPrecomputes(aK, pK, wK)
+        })).filter(WK);
+        aK.sort(((KK, wK) => KK.timeFraction - wK.timeFraction)), pK && function(KK) {
+          for (let wK = 1; wK < KK.length; wK++) {
+            const iK = KK[wK - 1].post,
+              pK = KK[wK],
+              aK = qK(pK.pre),
+              AK = qK(pK.post),
+              XK = IK(iK, pK.pre);
+            IK(iK, aK) < XK && (KK[wK] = {
+              ...pK,
+              pre: aK,
+              post: AK
             })
           }
-        }(Vh);
-        const kh = [];
-        for (let Rh = 0; Rh < Vh.length; Rh++) {
-          var Oh, vh, Zh;
-          const hh = Vh[Rh],
-            bh = null !== (Oh = Vh[Rh - 1]) && void 0 !== Oh ? Oh : hh,
-            xh = null !== (vh = Vh[Rh + 1]) && void 0 !== vh ? vh : hh,
-            nh = null !== (Zh = Vh[Rh + 2]) && void 0 !== Zh ? Zh : xh;
-          kh.push({
-            ...hh,
-            ...Bh(bh.post, bh.timeFraction, hh.post, hh.timeFraction, xh.pre, xh.timeFraction, nh.pre, nh.timeFraction)
+        }(aK);
+        const AK = [];
+        for (let QK = 0; QK < aK.length; QK++) {
+          var XK, VK, rK;
+          const KK = aK[QK],
+            wK = null !== (XK = aK[QK - 1]) && void 0 !== XK ? XK : KK,
+            pK = null !== (VK = aK[QK + 1]) && void 0 !== VK ? VK : KK,
+            WK = null !== (rK = aK[QK + 2]) && void 0 !== rK ? rK : pK;
+          AK.push({
+            ...KK,
+            ...iK(wK.post, wK.timeFraction, KK.post, KK.timeFraction, pK.pre, pK.timeFraction, WK.pre, WK.timeFraction)
           })
         }
-        return kh
+        return AK
       }
-      createAnimationFrameWithoutPrecomputes(hh, bh, Bh) {
-        let xh, Vh, kh = null;
-        if ("object" === typeof bh && "post" in bh) {
-          var Oh;
-          kh = null !== (Oh = bh.lerp_mode) && void 0 !== Oh ? Oh : null, Vh = Bh(bh.post), xh = void 0 !== bh.pre ? Bh(bh.pre) : Vh
+      createAnimationFrameWithoutPrecomputes(KK, wK, iK) {
+        let pK, aK, AK = null;
+        if ("object" === typeof wK && "post" in wK) {
+          var XK;
+          AK = null !== (XK = wK.lerp_mode) && void 0 !== XK ? XK : null, aK = iK(wK.post), pK = void 0 !== wK.pre ? iK(wK.pre) : aK
         } else {
-          const hh = Bh(bh);
-          Vh = hh, xh = hh
+          const KK = iK(wK);
+          aK = KK, pK = KK
         }
         return {
-          timeFraction: hh,
-          yx: this.createLerpMode(kh),
-          pre: xh,
-          post: Vh
+          timeFraction: KK,
+          ep: this.createLerpMode(AK),
+          pre: pK,
+          post: aK
         }
       }
-      createLerpMode(hh) {
-        return null === hh ? xh.Linear : Rh.LERP_MODE_SCHEMA_MAPPING[hh]
+      createLerpMode(KK) {
+        return null === KK ? pK.Linear : QK.LERP_MODE_SCHEMA_MAPPING[KK]
       }
     }
 
-    function nh(hh) {
-      return Number.isFinite(hh.timeFraction) && oh(hh.pre) && oh(hh.post)
+    function WK(KK) {
+      return Number.isFinite(KK.timeFraction) && UK(KK.pre) && UK(KK.post)
     }
 
-    function oh(hh) {
-      return Number.isFinite(hh[0]) && Number.isFinite(hh[1]) && Number.isFinite(hh[2])
+    function UK(KK) {
+      return Number.isFinite(KK[0]) && Number.isFinite(KK[1]) && Number.isFinite(KK[2])
     }
 
-    function Wh(hh, bh, Bh, xh, Vh, kh, Oh, vh) {
-      const Zh = kh - bh,
-        Rh = kh - xh,
-        nh = vh - xh,
-        oh = [null, null, null];
-      for (let Wh = 0; Wh < oh.length; Wh++) oh[Wh] = Th(hh[Wh], Bh[Wh], Vh[Wh], Oh[Wh], Zh, nh);
+    function vK(KK, wK, iK, pK, aK, AK, XK, VK) {
+      const rK = AK - wK,
+        QK = AK - pK,
+        WK = VK - pK,
+        UK = [null, null, null];
+      for (let vK = 0; vK < UK.length; vK++) UK[vK] = sK(KK[vK], iK[vK], aK[vK], XK[vK], rK, WK);
       return {
-        Px: Rh,
-        Ux: oh
+        Fp: QK,
+        Zp: UK
       }
     }
 
-    function Th(hh, bh, Bh, xh, Vh, Oh) {
+    function sK(KK, wK, iK, pK, aK, XK) {
       return {
-        Mx: kh.e.computeShortestRotation(hh, Bh) / Vh,
-        Ex: kh.e.computeShortestRotation(bh, xh) / Oh,
-        delta: kh.e.computeShortestRotation(bh, Bh)
+        yp: AK.b.computeShortestRotation(KK, iK) / aK,
+        zp: AK.b.computeShortestRotation(wK, pK) / XK,
+        delta: AK.b.computeShortestRotation(wK, iK)
       }
     }
 
-    function Hh(hh, bh, Bh, xh, Vh, kh, Oh, vh) {
-      const Zh = kh - bh,
-        Rh = kh - xh,
-        nh = vh - xh,
-        oh = [null, null, null];
-      for (let Wh = 0; Wh < oh.length; Wh++) oh[Wh] = {
-        Mx: (Vh[Wh] - hh[Wh]) / Zh,
-        Ex: (Oh[Wh] - Bh[Wh]) / nh,
-        delta: Vh[Wh] - Bh[Wh]
+    function jK(KK, wK, iK, pK, aK, AK, XK, VK) {
+      const rK = AK - wK,
+        QK = AK - pK,
+        WK = VK - pK,
+        UK = [null, null, null];
+      for (let vK = 0; vK < UK.length; vK++) UK[vK] = {
+        yp: (aK[vK] - KK[vK]) / rK,
+        zp: (XK[vK] - iK[vK]) / WK,
+        delta: aK[vK] - iK[vK]
       };
       return {
-        Px: Rh,
-        Ux: oh
+        Fp: QK,
+        Zp: UK
       }
     }
 
-    function th(hh) {
-      return fh("number" === typeof hh ? [hh, hh, hh] : hh)
+    function tK(KK) {
+      return RK("number" === typeof KK ? [KK, KK, KK] : KK)
     }
 
-    function fh(hh) {
-      return [Xh(hh[0]), Xh(hh[1]), Xh(hh[2])]
+    function RK(KK) {
+      return [cK(KK[0]), cK(KK[1]), cK(KK[2])]
     }
 
-    function Xh(hh) {
-      return Number.isFinite(hh) ? Math.min(16, Math.max(-16, hh)) : hh
+    function cK(KK) {
+      return Number.isFinite(KK) ? Math.min(16, Math.max(-16, KK)) : KK
     }
 
-    function Kh(hh) {
-      const [bh, Bh, xh] = hh, Vh = -(0, Oh.e)(bh), vh = -(0, Oh.e)(Bh), Zh = (0, Oh.e)(xh), Rh = kh.e.quaternionFromEulerZYX(Vh, vh, Zh);
-      return kh.e.eulerYXZFromQuaternion(Rh)
+    function PK(KK) {
+      const [wK, iK, pK] = KK, aK = -(0, XK.g)(wK), VK = -(0, XK.g)(iK), rK = (0, XK.g)(pK), QK = AK.b.quaternionFromEulerZYX(aK, VK, rK);
+      return AK.b.eulerYXZFromQuaternion(QK)
     }
-    Rh.LERP_MODE_SCHEMA_MAPPING = {
-      linear: xh.Linear,
-      catmullrom: xh.CatmullRomSpline
+    QK.LERP_MODE_SCHEMA_MAPPING = {
+      linear: pK.Linear,
+      catmullrom: pK.CatmullRomSpline
     };
-    const mh = 1 / 16;
+    const uK = 1 / 16;
 
-    function wh(hh) {
-      return [-hh[0] * mh, hh[1] * mh, hh[2] * mh]
+    function YK(KK) {
+      return [-KK[0] * uK, KK[1] * uK, KK[2] * uK]
     }
 
-    function lh(hh) {
-      const [bh, Bh, xh] = hh;
-      return [bh >= 0 ? Math.PI - bh : -Math.PI - bh, Ch(Bh + Math.PI), Ch(xh + Math.PI)]
+    function qK(KK) {
+      const [wK, iK, pK] = KK;
+      return [wK >= 0 ? Math.PI - wK : -Math.PI - wK, gK(iK + Math.PI), gK(pK + Math.PI)]
     }
 
-    function Ch(hh) {
-      return kh.e.mod(hh + Math.PI, 2 * Math.PI) - Math.PI
+    function gK(KK) {
+      return AK.b.mod(KK + Math.PI, 2 * Math.PI) - Math.PI
     }
 
-    function ih(hh, bh) {
-      return Math.abs(kh.e.computeShortestRotation(hh[0], bh[0])) + Math.abs(kh.e.computeShortestRotation(hh[1], bh[1])) + Math.abs(kh.e.computeShortestRotation(hh[2], bh[2]))
+    function IK(KK, wK) {
+      return Math.abs(AK.b.computeShortestRotation(KK[0], wK[0])) + Math.abs(AK.b.computeShortestRotation(KK[1], wK[1])) + Math.abs(AK.b.computeShortestRotation(KK[2], wK[2]))
     }
-    const Yh = new Zh
+    const LK = new rK
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const KK in modules) Object.freeze(modules[KK]);

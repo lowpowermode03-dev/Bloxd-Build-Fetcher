@@ -1,1710 +1,1710 @@
 export const id = 352;
 export const ids = [352];
 export const modules = {
-  44978: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => zb
+  45008: (KK, wK, iK) => {
+    iK.d(wK, {
+      b: () => Zw
     });
-    var xh = Bh(52),
-      Vh = Bh(66),
-      kh = Bh(1326),
-      Oh = Bh.n(kh),
-      vh = Bh(5052),
-      Zh = Bh(42566),
-      Rh = Bh(1467),
-      nh = Bh(39557),
-      oh = Bh(2260),
-      Wh = Bh(44987),
-      Th = Bh(44920),
-      Hh = Bh(1924),
-      th = Bh(1815),
-      fh = Bh(1835),
-      Xh = Bh(44996),
-      Kh = Bh(44911),
-      mh = Bh(391),
-      wh = Bh(119);
-    const lh = 5;
+    var pK = iK(59),
+      aK = iK(78),
+      AK = iK(1340),
+      XK = iK.n(AK),
+      VK = iK(5213),
+      rK = iK(42543),
+      QK = iK(1496),
+      WK = iK(39597),
+      UK = iK(2357),
+      vK = iK(45012),
+      sK = iK(44956),
+      jK = iK(1974),
+      tK = iK(1862),
+      RK = iK(1884),
+      cK = iK(45020),
+      PK = iK(44942),
+      uK = iK(407),
+      YK = iK(137);
+    const qK = 5;
 
-    function Ch(hh, bh) {
-      return null !== bh && hh.achName.toLowerCase() === bh.toLowerCase()
+    function gK(KK, wK) {
+      return null !== wK && KK.achName.toLowerCase() === wK.toLowerCase()
     }
-    var ih = Bh(3812),
-      Yh = Bh(3651),
-      Qh = Bh(1388),
-      Lh = Bh(2150),
-      ph = Bh(45002),
-      dh = Bh(1364);
+    var IK = iK(3931),
+      LK = iK(3765),
+      HK = iK(1397),
+      hK = iK(2219),
+      NK = iK(45025),
+      bK = iK(1368);
 
-    function Ih(hh) {
+    function CK(KK) {
       let {
-        friends: bh,
-        achievementKey: Bh,
-        companion: Vh
-      } = hh;
+        friends: wK,
+        achievementKey: iK,
+        companion: aK
+      } = KK;
       const {
-        t: kh,
-        selectedLanguage: vh
-      } = (0, Rh.D)(), {
-        userContext: Zh
-      } = (0, Qh.e)(), [nh, oh] = (0, xh.useState)(null), [Wh, Th] = (0, xh.useState)(null), Hh = (0, xh.useRef)(!0);
-      (0, xh.useEffect)((() => (Hh.current = !0, () => {
-        Hh.current = !1
+        t: AK,
+        selectedLanguage: VK
+      } = (0, QK.C)(), {
+        userContext: rK
+      } = (0, HK.c)(), [WK, UK] = (0, pK.useState)(null), [vK, sK] = (0, pK.useState)(null), jK = (0, pK.useRef)(!0);
+      (0, pK.useEffect)((() => (jK.current = !0, () => {
+        jK.current = !1
       })), []);
-      const th = function(hh, bh, Bh) {
-        const xh = (0, wh.c)(hh.achHeld, bh);
-        if (!xh) return null;
-        const Vh = xh.achNamed.map((bh => hh.achFriends[bh]));
-        null !== xh.achWith && (Vh.push(hh.achFriends[xh.achWith]), Vh.sort(((hh, bh) => hh.achName.localeCompare(bh.achName))));
-        const kh = hh => Ch(hh, Bh),
-          Oh = Vh.some(kh),
-          vh = Oh ? xh.achCount - 1 : xh.achCount;
-        return 0 === vh ? null : {
-          count: vh,
-          named: Vh.filter((hh => !kh(hh))).slice(0, lh),
-          others: Oh
+      const tK = function(KK, wK, iK) {
+        const pK = (0, YK.b)(KK.achHeld, wK);
+        if (!pK) return null;
+        const aK = pK.achNamed.map((wK => KK.achFriends[wK]));
+        null !== pK.achWith && (aK.push(KK.achFriends[pK.achWith]), aK.sort(((KK, wK) => KK.achName.localeCompare(wK.achName))));
+        const AK = KK => gK(KK, iK),
+          XK = aK.some(AK),
+          VK = XK ? pK.achCount - 1 : pK.achCount;
+        return 0 === VK ? null : {
+          count: VK,
+          named: aK.filter((KK => !AK(KK))).slice(0, qK),
+          others: XK
         }
-      }(bh, Bh, Vh);
-      if (!th) return null;
-      const Xh = (null === nh || void 0 === nh ? void 0 : nh.key) === Bh ? function(hh, bh) {
-          return hh.filter((hh => !Ch(hh, bh)))
-        }(nh.friends, Vh) : null,
-        Kh = Xh && Xh.length > 0 ? Xh : null,
-        mh = null !== Kh && void 0 !== Kh ? Kh : th.named,
-        ih = Kh ? 0 : th.count - th.named.length,
-        Yh = Kh ? Kh.length : th.count;
-      return (0, dh.jsxs)("div", {
+      }(wK, iK, aK);
+      if (!tK) return null;
+      const cK = (null === WK || void 0 === WK ? void 0 : WK.key) === iK ? function(KK, wK) {
+          return KK.filter((KK => !gK(KK, wK)))
+        }(WK.friends, aK) : null,
+        PK = cK && cK.length > 0 ? cK : null,
+        uK = null !== PK && void 0 !== PK ? PK : tK.named,
+        IK = PK ? 0 : tK.count - tK.named.length,
+        LK = PK ? PK.length : tK.count;
+      return (0, bK.jsxs)("div", {
         className: "AchievementFriendsLine",
-        children: [(0, dh.jsxs)("span", {
+        children: [(0, bK.jsxs)("span", {
           className: "AchievementFriendsLineCount",
-          children: [(0, dh.jsx)(fh.b, {
+          children: [(0, bK.jsx)(RK.b, {
             name: "user-group"
-          }), Jh(kh, Yh.toLocaleString(vh.code), 1 === Yh, th.others)]
-        }), mh.length > 0 && (0, dh.jsxs)("span", {
-          className: Oh()("AchievementFriendsLineNames", {
-            AchievementFriendsLineEveryone: null !== Kh
+          }), DK(AK, LK.toLocaleString(VK.code), 1 === LK, tK.others)]
+        }), uK.length > 0 && (0, bK.jsxs)("span", {
+          className: XK()("AchievementFriendsLineNames", {
+            AchievementFriendsLineEveryone: null !== PK
           }),
-          children: [mh.map((hh => (0, dh.jsx)(Sh, {
-            friend: hh
-          }, hh.achName))), ih > 0 && (0, dh.jsx)("button", {
+          children: [uK.map((KK => (0, bK.jsx)(JK, {
+            friend: KK
+          }, KK.achName))), IK > 0 && (0, bK.jsx)("button", {
             type: "button",
             className: "AchievementFriendsLineMore",
-            disabled: Wh === Bh,
+            disabled: vK === iK,
             onClick: () => {
-              if (Wh === Bh) return;
-              const hh = Bh;
-              Th(hh), (0, ph.e)(Zh, hh).then((bh => {
-                Hh.current && bh && bh.length > 0 && oh({
-                  key: hh,
-                  friends: bh
+              if (vK === iK) return;
+              const KK = iK;
+              sK(KK), (0, NK.e)(rK, KK).then((wK => {
+                jK.current && wK && wK.length > 0 && UK({
+                  key: KK,
+                  friends: wK
                 })
-              })).catch((hh => {
-                console.error("Failed to load an achievement's friends", hh), Hh.current && Lh.f.showMessage({
+              })).catch((KK => {
+                console.error("Failed to load an achievement's friends", KK), jK.current && hK.i.showMessage({
                   translationKey: "achievements:friendsMoreFailed"
                 })
               })).finally((() => {
-                Hh.current && Th((bh => bh === hh ? null : bh))
+                jK.current && sK((wK => wK === KK ? null : wK))
               }))
             },
-            children: kh("achievements:friendsMore", {
-              count: ih.toLocaleString(vh.code)
+            children: AK("achievements:friendsMore", {
+              count: IK.toLocaleString(VK.code)
             })
           })]
         })]
       })
     }
 
-    function Jh(hh, bh, Bh, xh) {
-      return xh ? Bh ? hh("achievements:otherFriendsHaveOne") : hh("achievements:otherFriendsHaveMany", {
-        count: bh
-      }) : Bh ? hh("achievements:friendsHaveOne") : hh("achievements:friendsHaveMany", {
-        count: bh
+    function DK(KK, wK, iK, pK) {
+      return pK ? iK ? KK("achievements:otherFriendsHaveOne") : KK("achievements:otherFriendsHaveMany", {
+        count: wK
+      }) : iK ? KK("achievements:friendsHaveOne") : KK("achievements:friendsHaveMany", {
+        count: wK
       })
     }
 
-    function Sh(hh) {
+    function JK(KK) {
       let {
-        friend: bh
-      } = hh;
-      const Bh = (0, xh.useRef)(null);
-      return (0, xh.useEffect)((() => () => {
-        Yh.e.release(Bh)
-      }), []), (0, dh.jsx)("button", {
-        ref: Bh,
+        friend: wK
+      } = KK;
+      const iK = (0, pK.useRef)(null);
+      return (0, pK.useEffect)((() => () => {
+        LK.c.release(iK)
+      }), []), (0, bK.jsx)("button", {
+        ref: iK,
         type: "button",
         className: "AchievementFriendName",
-        [Yh.f]: !0,
+        [LK.e]: !0,
         onClick: () => {
-          const hh = (0, ih.d)(bh.achName);
-          Yh.e.toggle(Bh, {
-            playerSocialPreview: null !== hh && void 0 !== hh ? hh : ah(bh),
+          const KK = (0, IK.b)(wK.achName);
+          LK.c.toggle(iK, {
+            playerSocialPreview: null !== KK && void 0 !== KK ? KK : MK(wK),
             isFriend: !0,
-            showLocation: void 0 !== hh,
-            anchor: Bh.current
+            showLocation: void 0 !== KK,
+            anchor: iK.current
           })
         },
-        children: bh.achName
+        children: wK.achName
       })
     }
 
-    function ah(hh) {
+    function MK(KK) {
       return {
         isError: !1,
-        name: hh.achName,
-        urlId: hh.achUrlId,
+        name: KK.achName,
+        urlId: KK.achUrlId,
         ranks: [],
         cosmetics: {},
-        nameColour: mh.b,
+        nameColour: uK.b,
         location: {
           status: "offline"
         }
       }
     }
-    var Nh = Bh(42527),
-      gh = Bh(44915),
-      Fh = Bh(44966),
-      sh = Bh(44902),
-      qh = Bh(44928),
-      zh = Bh(42561),
-      ch = Bh(1546);
+    var OK = iK(42506),
+      dK = iK(44950),
+      fK = iK(44992),
+      eK = iK(44932),
+      oK = iK(44962),
+      FK = iK(42540),
+      ZK = iK(1574);
 
-    function Dh(hh) {
+    function xK(KK) {
       let {
-        badge: bh,
-        snapshot: Bh,
-        context: Vh,
-        shownKey: kh,
-        onShowTier: vh,
-        onClose: Zh,
-        nowMs: nh
-      } = hh;
+        badge: wK,
+        snapshot: iK,
+        context: aK,
+        shownKey: AK,
+        onShowTier: VK,
+        onClose: rK,
+        nowMs: WK
+      } = KK;
       const {
-        t: Wh,
-        selectedLanguage: th
-      } = (0, Rh.D)(), mh = (0, Th.z)(bh, kh), wh = (0, Th.v)(bh, mh), lh = null === mh.unlockedAt, Ch = (0, zh.i)(Wh, mh), ih = lh ? mh : bh.next, Yh = null === ih || null === ih.countsIn || ih.hidden ? null : (0, zh.h)(Wh, ih.countsIn, ih.scope, ih.countsInMaxPerMinute), Qh = Vh.rarities.get(mh.key), Lh = lh || mh.toClaim ? (0, zh.J)(Wh, th.code, mh.xp) : null, ph = (0, gh.l)(Wh, th.code, mh, nh), Jh = (0, xh.useRef)(null), Sh = (0, xh.useRef)(null), {
-        after: ah
-      } = (0, oh.k)(Jh, "y", mh.key), Fh = (0, xh.useRef)(!0);
-      return (0, xh.useEffect)((() => {
-        var hh;
-        null === kh || Fh.current || (null === (hh = Sh.current) || void 0 === hh || hh.focus());
-        Fh.current = !1
-      }), [kh]), (0, dh.jsxs)(ch.c, {
+        t: vK,
+        selectedLanguage: tK
+      } = (0, QK.C)(), uK = (0, sK.u)(wK, AK), YK = (0, sK.q)(wK, uK), qK = null === uK.unlockedAt, gK = (0, FK.j)(vK, uK), IK = qK ? uK : wK.next, LK = null === IK || null === IK.countsIn || IK.hidden ? null : (0, FK.f)(vK, IK.countsIn, IK.scope, IK.countsInMaxPerMinute), HK = aK.rarities.get(uK.key), hK = qK || uK.toClaim ? (0, FK.P)(vK, tK.code, uK.xp) : null, NK = (0, dK.i)(vK, tK.code, uK, WK), DK = (0, pK.useRef)(null), JK = (0, pK.useRef)(null), {
+        after: MK
+      } = (0, UK.f)(DK, "y", uK.key), fK = (0, pK.useRef)(!0);
+      return (0, pK.useEffect)((() => {
+        var KK;
+        null === AK || fK.current || (null === (KK = JK.current) || void 0 === KK || KK.focus());
+        fK.current = !1
+      }), [AK]), (0, bK.jsxs)(ZK.d, {
         level: 3,
         size: "medium",
         surface: "panel",
-        ref: Jh,
-        className: Oh()("AchievementCabinetDetail", (0, Kh.f)(mh.difficulty), {
-          MoreBelow: ah
+        ref: DK,
+        className: XK()("AchievementCabinetDetail", (0, PK.e)(uK.difficulty), {
+          MoreBelow: MK
         }),
-        children: [(0, dh.jsx)(Hh.R, {
+        children: [(0, bK.jsx)(jK.R, {
           className: "AchievementCabinetDetailClose",
-          ariaLabel: Wh("notifications:close"),
-          onClick: Zh,
-          children: (0, dh.jsx)(fh.b, {
+          ariaLabel: vK("notifications:close"),
+          onClick: rK,
+          children: (0, bK.jsx)(RK.b, {
             name: "xmark"
           })
-        }), (0, dh.jsxs)("div", {
-          ref: Sh,
+        }), (0, bK.jsxs)("div", {
+          ref: JK,
           className: "AchievementCabinetDetailHead",
           tabIndex: -1,
-          children: [(0, dh.jsx)(Nh.e, {
+          children: [(0, bK.jsx)(OK.d, {
             className: "AchievementCabinetDetailIcon",
-            scope: mh.scope,
-            id: mh.id,
-            locked: lh,
-            hidden: mh.hidden
-          }), (0, dh.jsxs)("div", {
+            scope: uK.scope,
+            id: uK.id,
+            locked: qK,
+            hidden: uK.hidden
+          }), (0, bK.jsxs)("div", {
             className: "AchievementCabinetDetailHeading",
-            children: [(0, dh.jsx)("span", {
+            children: [(0, bK.jsx)("span", {
               className: "AchievementCabinetDetailTitle",
-              children: (0, zh.x)(Wh, mh)
-            }), (0, dh.jsxs)("span", {
+              children: (0, FK.F)(vK, uK)
+            }), (0, bK.jsxs)("span", {
               className: "AchievementCabinetDetailSub",
-              children: [(0, dh.jsx)("span", {
-                children: (0, zh.t)(Wh, mh.scope)
-              }), mh.tier && (0, dh.jsx)("span", {
-                children: (0, zh.v)(Wh, mh.tier)
-              }), (0, dh.jsx)(Kh.b, {
-                difficulty: mh.difficulty
-              }), null !== Lh && (0, dh.jsx)("span", {
-                children: Lh
-              }), mh.toClaim && (0, dh.jsx)("span", {
+              children: [(0, bK.jsx)("span", {
+                children: (0, FK.w)(vK, uK.scope)
+              }), uK.tier && (0, bK.jsx)("span", {
+                children: (0, FK.y)(vK, uK.tier)
+              }), (0, bK.jsx)(PK.d, {
+                difficulty: uK.difficulty
+              }), null !== hK && (0, bK.jsx)("span", {
+                children: hK
+              }), uK.toClaim && (0, bK.jsx)("span", {
                 className: "AchievementCabinetDetailClaimTag",
-                children: Wh("achievements:toClaimTag")
-              }), null !== ph && (0, dh.jsx)("span", {
-                children: ph
+                children: vK("achievements:toClaimTag")
+              }), null !== NK && (0, bK.jsx)("span", {
+                children: NK
               })]
             })]
           })]
-        }), (Ch || null !== Yh) && (0, dh.jsxs)("p", {
+        }), (gK || null !== LK) && (0, bK.jsxs)("p", {
           className: "AchievementCabinetDetailDescription",
-          children: [Ch, null !== Yh && (0, dh.jsx)(Gh, {
-            text: Yh
+          children: [gK, null !== LK && (0, bK.jsx)(SK, {
+            text: LK
           })]
-        }), (0, dh.jsx)(jh, {
-          view: mh
-        }), Qh && (0, dh.jsx)(qh.e, {
-          rarity: Qh
-        }), null !== mh.companion && (0, dh.jsxs)("span", {
+        }), (0, bK.jsx)(yK, {
+          view: uK
+        }), HK && (0, bK.jsx)(oK.c, {
+          rarity: HK
+        }), null !== uK.companion && (0, bK.jsxs)("span", {
           className: "AchievementCabinetDetailCompanion",
-          children: [(0, dh.jsx)(fh.b, {
+          children: [(0, bK.jsx)(RK.b, {
             name: "user-group"
-          }), Wh("achievements:earnedWith", {
-            name: mh.companion
+          }), vK("achievements:earnedWith", {
+            name: uK.companion
           })]
-        }), Vh.friends && (0, dh.jsx)(Ih, {
-          friends: Vh.friends,
-          achievementKey: mh.key,
-          companion: mh.companion
-        }), (Vh.claims || Vh.saveShowcase) && (0, dh.jsxs)("div", {
-          className: Oh()("AchievementCabinetDetailActions", {
-            Hidden: lh
+        }), aK.friends && (0, bK.jsx)(CK, {
+          friends: aK.friends,
+          achievementKey: uK.key,
+          companion: uK.companion
+        }), (aK.claims || aK.saveShowcase) && (0, bK.jsxs)("div", {
+          className: XK()("AchievementCabinetDetailActions", {
+            Hidden: qK
           }),
-          children: [Vh.claims && (0, dh.jsx)(Xh.d, {
-            badge: bh,
-            claims: Vh.claims,
+          children: [aK.claims && (0, bK.jsx)(cK.f, {
+            badge: wK,
+            claims: aK.claims,
             className: "AchievementCabinetDetailAction",
             failedClassName: "AchievementCabinetDetailActionFailed"
-          }), null !== bh.face.unlockedAt && Vh.saveShowcase && (0, dh.jsx)(yh, {
-            badge: bh,
-            snapshot: Bh,
-            save: Vh.saveShowcase
+          }), null !== wK.face.unlockedAt && aK.saveShowcase && (0, bK.jsx)(mK, {
+            badge: wK,
+            snapshot: iK,
+            save: aK.saveShowcase
           })]
-        }), wh.length > 0 && (0, dh.jsx)("ol", {
+        }), YK.length > 0 && (0, bK.jsx)("ol", {
           className: "AchievementCabinetTiers",
-          children: wh.map((hh => (0, dh.jsx)("li", {
-            children: (0, dh.jsx)(eh, {
-              view: hh,
-              next: hh === bh.next,
+          children: YK.map((KK => (0, bK.jsx)("li", {
+            children: (0, bK.jsx)(zK, {
+              view: KK,
+              next: KK === wK.next,
               onPick: () => {
-                vh(hh.key)
+                VK(KK.key)
               }
             })
-          }, hh.key)))
+          }, KK.key)))
         })]
       })
     }
 
-    function jh(hh) {
+    function yK(KK) {
       let {
-        view: bh
-      } = hh;
+        view: wK
+      } = KK;
       const {
-        t: Bh,
-        selectedLanguage: xh
-      } = (0, Rh.D)();
-      return null !== bh.unlockedAt ? (0, dh.jsx)("span", {
+        t: iK,
+        selectedLanguage: pK
+      } = (0, QK.C)();
+      return null !== wK.unlockedAt ? (0, bK.jsx)("span", {
         className: "AchievementCabinetDetailDate",
-        children: bh.undated ? Bh("achievements:earned") : Bh("achievements:unlockedOn", {
-          date: (0, zh.b)(xh.code, bh.unlockedAt)
+        children: wK.undated ? iK("achievements:earned") : iK("achievements:unlockedOn", {
+          date: (0, FK.c)(pK.code, wK.unlockedAt)
         })
-      }) : bh.hidden ? (0, dh.jsx)("span", {
+      }) : wK.hidden ? (0, bK.jsx)("span", {
         className: "AchievementCabinetDetailSecret",
-        children: Bh("achievements:secretProgress")
-      }) : bh.progress && (0, dh.jsx)(sh.e, {
-        value: bh.progress.value,
-        target: bh.progress.target
+        children: iK("achievements:secretProgress")
+      }) : wK.progress && (0, bK.jsx)(eK.b, {
+        value: wK.progress.value,
+        target: wK.progress.target
       })
     }
 
-    function eh(hh) {
+    function zK(KK) {
       let {
-        view: bh,
-        next: Bh,
-        onPick: xh
-      } = hh;
+        view: wK,
+        next: iK,
+        onPick: pK
+      } = KK;
       const {
-        t: Vh,
-        selectedLanguage: kh
-      } = (0, Rh.D)(), vh = null === bh.unlockedAt, Zh = vh ? (0, zh.J)(Vh, kh.code, bh.xp) : bh.undated ? Vh("achievements:earned") : (0, zh.b)(kh.code, bh.unlockedAt);
-      return (0, dh.jsxs)("button", {
+        t: aK,
+        selectedLanguage: AK
+      } = (0, QK.C)(), VK = null === wK.unlockedAt, rK = VK ? (0, FK.P)(aK, AK.code, wK.xp) : wK.undated ? aK("achievements:earned") : (0, FK.c)(AK.code, wK.unlockedAt);
+      return (0, bK.jsxs)("button", {
         type: "button",
-        className: Oh()("AchievementCabinetTier", (0, Kh.f)(bh.difficulty), {
-          Locked: vh,
-          Next: Bh
+        className: XK()("AchievementCabinetTier", (0, PK.e)(wK.difficulty), {
+          Locked: VK,
+          Next: iK
         }),
-        onClick: xh,
-        children: [(0, dh.jsx)(Nh.e, {
-          scope: bh.scope,
-          id: bh.id,
-          locked: vh,
-          hidden: bh.hidden,
+        onClick: pK,
+        children: [(0, bK.jsx)(OK.d, {
+          scope: wK.scope,
+          id: wK.id,
+          locked: VK,
+          hidden: wK.hidden,
           lockBadge: !1
-        }), (0, dh.jsxs)("span", {
+        }), (0, bK.jsxs)("span", {
           className: "AchievementCabinetTierBody",
-          children: [(0, dh.jsxs)("span", {
+          children: [(0, bK.jsxs)("span", {
             className: "AchievementCabinetTierTitle",
-            children: [(0, dh.jsx)("span", {
-              children: (0, zh.x)(Vh, bh)
-            }), (0, dh.jsxs)("span", {
+            children: [(0, bK.jsx)("span", {
+              children: (0, FK.F)(aK, wK)
+            }), (0, bK.jsxs)("span", {
               className: "AchievementCabinetTierMeta",
-              children: [(0, dh.jsx)(Kh.b, {
-                difficulty: bh.difficulty
-              }), null !== Zh && (0, dh.jsxs)("span", {
-                children: [Zh, bh.toClaim && (0, dh.jsxs)(dh.Fragment, {
-                  children: [" \xb7 ", (0, dh.jsx)("span", {
+              children: [(0, bK.jsx)(PK.d, {
+                difficulty: wK.difficulty
+              }), null !== rK && (0, bK.jsxs)("span", {
+                children: [rK, wK.toClaim && (0, bK.jsxs)(bK.Fragment, {
+                  children: [" \xb7 ", (0, bK.jsx)("span", {
                     className: "AchievementCabinetTierClaim",
-                    children: Vh("achievements:toClaimTag")
+                    children: aK("achievements:toClaimTag")
                   })]
                 })]
               })]
             })]
-          }), (0, dh.jsx)("span", {
+          }), (0, bK.jsx)("span", {
             className: "AchievementCabinetTierDescription",
-            children: (0, zh.i)(Vh, bh)
-          }), Bh && (0, dh.jsx)(jh, {
-            view: bh
+            children: (0, FK.j)(aK, wK)
+          }), iK && (0, bK.jsx)(yK, {
+            view: wK
           })]
         })]
       })
     }
 
-    function Gh(hh) {
+    function SK(KK) {
       let {
-        text: bh
-      } = hh;
-      return (0, dh.jsx)(th.f, {
+        text: wK
+      } = KK;
+      return (0, bK.jsx)(tK.d, {
         delayShow: 0,
         tapToggles: !0,
         edgeGap: 8,
-        tooltipInner: (0, dh.jsx)("div", {
+        tooltipInner: (0, bK.jsx)("div", {
           className: "CircleInfoTooltip",
-          children: bh
+          children: wK
         }),
-        children: (0, dh.jsx)("button", {
+        children: (0, bK.jsx)("button", {
           type: "button",
           className: "AchievementCabinetDetailCountsIn",
-          "aria-label": bh,
-          children: (0, dh.jsx)(fh.b, {
+          "aria-label": wK,
+          children: (0, bK.jsx)(RK.b, {
             name: "circle-question"
           })
         })
       })
     }
 
-    function yh(hh) {
+    function mK(KK) {
       let {
-        badge: bh,
-        snapshot: Bh,
-        save: Vh
-      } = hh;
+        badge: wK,
+        snapshot: iK,
+        save: aK
+      } = KK;
       const {
-        t: kh
-      } = (0, Rh.D)(), [Oh, vh] = (0, xh.useState)(!1), nh = (0, Fh.c)(), [oh, Wh] = (0, xh.useState)(null), Xh = hh => (0, Th.c)(bh, hh), Kh = Bh.showcase.some(Xh), mh = !Kh && Bh.showcase.length >= Zh.d;
-      return (0, dh.jsxs)(dh.Fragment, {
-        children: [(0, dh.jsx)(th.f, {
-          tooltipInner: kh("achievements:showcaseFull"),
-          hideTooltip: !mh,
-          children: (0, dh.jsxs)(Hh._, {
+        t: AK
+      } = (0, QK.C)(), [XK, VK] = (0, pK.useState)(!1), WK = (0, fK.i)(), [UK, vK] = (0, pK.useState)(null), cK = KK => (0, sK.b)(wK, KK), PK = iK.showcase.some(cK), uK = !PK && iK.showcase.length >= rK.f;
+      return (0, bK.jsxs)(bK.Fragment, {
+        children: [(0, bK.jsx)(tK.d, {
+          tooltipInner: AK("achievements:showcaseFull"),
+          hideTooltip: !uK,
+          children: (0, bK.jsxs)(jK._, {
             className: "AchievementCabinetDetailAction",
-            active: Kh,
-            disabled: mh || Oh || nh,
+            active: PK,
+            disabled: uK || XK || WK,
             onClick: () => {
-              const hh = bh.face.key;
-              vh(!0), Wh(null), Vh(Kh ? Bh.showcase.filter((hh => !Xh(hh))) : [...Bh.showcase, hh]).catch((bh => {
-                console.warn("Couldn't save the achievement showcase", bh), Wh(hh)
+              const KK = wK.face.key;
+              VK(!0), vK(null), aK(PK ? iK.showcase.filter((KK => !cK(KK))) : [...iK.showcase, KK]).catch((wK => {
+                console.warn("Couldn't save the achievement showcase", wK), vK(KK)
               })).finally((() => {
-                vh(!1)
+                VK(!1)
               }))
             },
-            children: [(0, dh.jsx)(fh.b, {
+            children: [(0, bK.jsx)(RK.b, {
               name: "star"
-            }), kh(Kh ? "achievements:showcaseRemove" : "achievements:showcaseAdd")]
+            }), AK(PK ? "achievements:showcaseRemove" : "achievements:showcaseAdd")]
           })
-        }), oh === bh.face.key && (0, dh.jsx)("span", {
+        }), UK === wK.face.key && (0, bK.jsx)("span", {
           className: "AchievementCabinetDetailActionFailed",
-          children: kh("achievements:showcaseFailed")
+          children: AK("achievements:showcaseFailed")
         })]
       })
     }
-    var Ph = Bh(133);
-    const rh = (0, xh.memo)((function(hh) {
+    var TK = iK(146);
+    const GK = (0, pK.memo)((function(KK) {
       let {
-        badge: bh,
-        rarities: Bh,
-        picked: xh,
-        onPick: Vh,
-        dragProps: kh,
-        endsIn: vh = null,
-        caption: Zh = null
-      } = hh;
+        badge: wK,
+        rarities: iK,
+        picked: pK,
+        onPick: aK,
+        dragProps: AK,
+        endsIn: VK = null,
+        caption: rK = null
+      } = KK;
       const {
-        t: nh,
-        selectedLanguage: oh
-      } = (0, Rh.D)(), {
-        face: Wh
-      } = bh, Hh = bh.tiers.length > 1, th = Bh.get(Wh.key), fh = (0, Th.n)(bh), Xh = null !== fh, Kh = [(0, zh.x)(nh, Wh), ...th ? [(0, zh.s)(nh, oh.code, th)] : [], ...Xh ? [nh("achievements:toClaimTag")] : [], ...vh ? [(0, zh.n)(nh, oh.code, vh)] : [], ...null !== Zh ? [Zh] : []].join(" \xb7 ");
-      return (0, dh.jsxs)("button", {
-        ...kh,
+        t: WK,
+        selectedLanguage: UK
+      } = (0, QK.C)(), {
+        face: vK
+      } = wK, jK = wK.tiers.length > 1, tK = iK.get(vK.key), RK = (0, sK.i)(wK), cK = null !== RK, PK = [(0, FK.F)(WK, vK), ...tK ? [(0, FK.v)(WK, UK.code, tK)] : [], ...cK ? [WK("achievements:toClaimTag")] : [], ...VK ? [(0, FK.n)(WK, UK.code, VK)] : [], ...null !== rK ? [rK] : []].join(" \xb7 ");
+      return (0, bK.jsxs)("button", {
+        ...AK,
         type: "button",
-        className: Oh()("AchievementCabinetBadge", {
-          Picked: xh,
-          ToClaim: Xh
+        className: XK()("AchievementCabinetBadge", {
+          Picked: pK,
+          ToClaim: cK
         }),
-        "aria-pressed": xh,
-        title: Kh,
-        onClick: hh => {
-          Vh(bh.key, hh.currentTarget)
+        "aria-pressed": pK,
+        title: PK,
+        onClick: KK => {
+          aK(wK.key, KK.currentTarget)
         },
-        children: [(0, dh.jsxs)("span", {
+        children: [(0, bK.jsxs)("span", {
           className: "AchievementCabinetBadgeTile",
-          children: [(0, dh.jsx)(Nh.e, {
-            scope: Wh.scope,
-            id: Wh.id,
-            locked: null === Wh.unlockedAt,
-            hidden: Wh.hidden,
+          children: [(0, bK.jsx)(OK.d, {
+            scope: vK.scope,
+            id: vK.id,
+            locked: null === vK.unlockedAt,
+            hidden: vK.hidden,
             lockBadge: !1
-          }), fh && (0, dh.jsx)("span", {
-            className: Oh()("AchievementCabinetBadgeClaim", {
-              Here: fh.here
+          }), RK && (0, bK.jsx)("span", {
+            className: XK()("AchievementCabinetBadgeClaim", {
+              Here: RK.here
             })
-          }), vh && (0, dh.jsx)("span", {
+          }), VK && (0, bK.jsx)("span", {
             className: "AchievementCabinetBadgeEndsIn",
-            children: (0, zh.w)(nh, oh.code, vh)
-          }), Hh && (0, dh.jsx)("span", {
+            children: (0, FK.B)(WK, UK.code, VK)
+          }), jK && (0, bK.jsx)("span", {
             className: "AchievementCabinetBadgeTiers",
-            children: bh.tiers.map((hh => (0, dh.jsx)("span", {
-              className: Oh()("AchievementCabinetBadgeTier", {
-                Earned: null !== hh.unlockedAt,
-                ToClaim: hh.toClaim
+            children: wK.tiers.map((KK => (0, bK.jsx)("span", {
+              className: XK()("AchievementCabinetBadgeTier", {
+                Earned: null !== KK.unlockedAt,
+                ToClaim: KK.toClaim
               })
-            }, hh.key)))
+            }, KK.key)))
           })]
-        }), null !== Zh && (0, dh.jsx)("span", {
+        }), null !== rK && (0, bK.jsx)("span", {
           className: "AchievementCabinetBadgeCaption",
-          children: Zh
+          children: rK
         })]
       })
-    }), Uh);
+    }), EK);
 
-    function Uh(hh, bh) {
+    function EK(KK, wK) {
       let {
-        endsIn: Bh = null,
-        ...xh
-      } = hh, {
-        endsIn: Vh = null,
-        ...kh
-      } = bh;
-      return (0, Ph.Wc)(xh, kh) && (0, Ph.Wc)(Bh, Vh)
+        endsIn: iK = null,
+        ...pK
+      } = KK, {
+        endsIn: aK = null,
+        ...AK
+      } = wK;
+      return (0, TK.Vc)(pK, AK) && (0, TK.Vc)(iK, aK)
     }
-    var Ah = Bh(44923);
+    var kK = iK(44958);
 
-    function Mh(hh) {
+    function lK(KK) {
       let {
-        snapshot: bh,
-        set: Bh,
-        badges: xh,
-        summary: Vh,
-        retiresAtMs: kh,
-        nowMs: vh,
-        rarities: Zh,
-        picked: nh,
-        onPick: oh,
-        dragProps: Wh,
-        sectionRef: Th
-      } = hh;
+        snapshot: wK,
+        set: iK,
+        badges: pK,
+        summary: aK,
+        retiresAtMs: AK,
+        nowMs: VK,
+        rarities: rK,
+        picked: WK,
+        onPick: UK,
+        dragProps: vK,
+        sectionRef: sK
+      } = KK;
       const {
-        t: Hh,
-        selectedLanguage: th
-      } = (0, Rh.D)(), Xh = th.code, Kh = (0, Ah.s)(bh, Bh.scope), mh = null === kh || Vh.mastered ? null : (0, gh.e)(kh, vh), wh = Hh("achievements:toClaim", {
-        count: Vh.toClaim.toLocaleString(Xh)
+        t: jK,
+        selectedLanguage: tK
+      } = (0, QK.C)(), cK = tK.code, PK = (0, kK.u)(wK, iK.scope), uK = null === AK || aK.mastered ? null : (0, dK.c)(AK, VK), YK = jK("achievements:toClaim", {
+        count: aK.toClaim.toLocaleString(cK)
       });
-      return (0, dh.jsxs)("section", {
-        ref: Th,
+      return (0, bK.jsxs)("section", {
+        ref: sK,
         className: "AchievementCabinetShelf",
-        children: [(0, dh.jsxs)("div", {
+        children: [(0, bK.jsxs)("div", {
           className: "AchievementCabinetShelfLabel",
-          children: [Vh.mastered && (0, dh.jsx)(fh.b, {
+          children: [aK.mastered && (0, bK.jsx)(RK.b, {
             name: "crown"
-          }), (0, dh.jsx)("span", {
-            children: (0, zh.t)(Hh, Bh.scope)
-          }), Kh > 0 && (0, dh.jsx)("span", {
+          }), (0, bK.jsx)("span", {
+            children: (0, FK.w)(jK, iK.scope)
+          }), PK > 0 && (0, bK.jsx)("span", {
             className: "AchievementCabinetShelfSecrets",
-            children: 1 === Kh ? Hh("achievements:secretsEarnedOne") : Hh("achievements:secretsEarnedMany", {
-              count: Kh.toLocaleString(Xh)
+            children: 1 === PK ? jK("achievements:secretsEarnedOne") : jK("achievements:secretsEarnedMany", {
+              count: PK.toLocaleString(cK)
             })
-          }), mh && (0, dh.jsx)("span", {
+          }), uK && (0, bK.jsx)("span", {
             className: "AchievementCabinetShelfEndsIn",
-            children: (0, zh.n)(Hh, Xh, mh)
-          }), (0, dh.jsx)("span", {
-            className: Oh()("AchievementCabinetShelfCount", {
-              Mastered: Vh.mastered
+            children: (0, FK.n)(jK, cK, uK)
+          }), (0, bK.jsx)("span", {
+            className: XK()("AchievementCabinetShelfCount", {
+              Mastered: aK.mastered
             }),
-            children: Hh("achievements:unlockedCount", {
-              unlocked: Vh.unlocked,
-              total: Vh.total
+            children: jK("achievements:unlockedCount", {
+              unlocked: aK.unlocked,
+              total: aK.total
             })
-          }), Vh.toClaim > 0 && (0, dh.jsx)("span", {
+          }), aK.toClaim > 0 && (0, bK.jsx)("span", {
             className: "AchievementCabinetShelfClaim",
-            title: wh,
-            "aria-label": wh,
-            children: Vh.toClaim.toLocaleString(Xh)
+            title: YK,
+            "aria-label": YK,
+            children: aK.toClaim.toLocaleString(cK)
           })]
-        }), (0, dh.jsx)(ch.c, {
+        }), (0, bK.jsx)(ZK.d, {
           level: 3,
           surface: "panel",
           className: "AchievementCabinetShelfItems",
-          children: xh.map((hh => {
-            const bh = (0, gh.h)(hh, vh);
-            return (0, dh.jsx)(rh, {
-              badge: hh,
-              rarities: Zh,
-              picked: hh === nh,
-              onPick: oh,
-              dragProps: Wh(hh),
-              endsIn: null === bh || bh === kh ? null : (0, gh.e)(bh, vh)
-            }, hh.key)
+          children: pK.map((KK => {
+            const wK = (0, dK.g)(KK, VK);
+            return (0, bK.jsx)(GK, {
+              badge: KK,
+              rarities: rK,
+              picked: KK === WK,
+              onPick: UK,
+              dragProps: vK(KK),
+              endsIn: null === wK || wK === AK ? null : (0, dK.c)(wK, VK)
+            }, KK.key)
           }))
         })]
       })
     }
 
-    function Eh(hh) {
+    function nK(KK) {
       let {
-        groups: bh,
-        rarities: Bh,
-        picked: xh,
-        onPick: Vh,
-        dragProps: kh
-      } = hh;
+        groups: wK,
+        rarities: iK,
+        picked: pK,
+        onPick: aK,
+        dragProps: AK
+      } = KK;
       const {
-        t: Oh,
-        selectedLanguage: vh
-      } = (0, Rh.D)();
-      return (0, dh.jsxs)("section", {
+        t: XK,
+        selectedLanguage: VK
+      } = (0, QK.C)();
+      return (0, bK.jsxs)("section", {
         className: "AchievementCabinetShelf AchievementCabinetLimitedTime",
-        children: [(0, dh.jsx)("div", {
+        children: [(0, bK.jsx)("div", {
           className: "AchievementCabinetShelfLabel",
-          children: (0, dh.jsx)("span", {
-            children: Oh("achievements:limitedTime")
+          children: (0, bK.jsx)("span", {
+            children: XK("achievements:limitedTime")
           })
-        }), bh.map((hh => {
-          var bh;
+        }), wK.map((KK => {
+          var wK;
           let {
-            set: Zh,
-            badges: Rh
-          } = hh;
-          return (0, dh.jsxs)("div", {
+            set: rK,
+            badges: QK
+          } = KK;
+          return (0, bK.jsxs)("div", {
             className: "AchievementCabinetLimitedTimeGroup",
-            children: [Zh && (0, dh.jsx)("span", {
+            children: [rK && (0, bK.jsx)("span", {
               className: "AchievementCabinetLimitedTimeGame",
-              children: (0, zh.t)(Oh, Zh.scope)
-            }), (0, dh.jsx)(ch.c, {
+              children: (0, FK.w)(XK, rK.scope)
+            }), (0, bK.jsx)(ZK.d, {
               level: 3,
               surface: "panel",
               className: "AchievementCabinetShelfItems",
-              children: Rh.map((hh => {
-                const bh = (0, gh.p)(hh.face.definition);
-                return (0, dh.jsx)(rh, {
-                  badge: hh,
-                  rarities: Bh,
-                  picked: hh === xh,
-                  onPick: Vh,
-                  dragProps: kh(hh),
-                  caption: null === bh ? null : (0, zh.f)(vh.code, bh)
-                }, hh.key)
+              children: QK.map((KK => {
+                const wK = (0, dK.m)(KK.face.definition);
+                return (0, bK.jsx)(GK, {
+                  badge: KK,
+                  rarities: iK,
+                  picked: KK === pK,
+                  onPick: aK,
+                  dragProps: AK(KK),
+                  caption: null === wK ? null : (0, FK.e)(VK.code, wK)
+                }, KK.key)
               }))
             })]
-          }, null !== (bh = null === Zh || void 0 === Zh ? void 0 : Zh.scope) && void 0 !== bh ? bh : "")
+          }, null !== (wK = null === rK || void 0 === rK ? void 0 : rK.scope) && void 0 !== wK ? wK : "")
         }))]
       })
     }
-    var uh = Bh(45009),
-      hb = Bh(39561);
+    var BK = iK(45027),
+      Kw = iK(39602);
 
-    function bb(hh) {
+    function ww(KK) {
       let {
-        tabs: bh,
-        onPick: Bh
-      } = hh;
-      const Vh = (0, xh.useRef)(null),
-        kh = bh.map((hh => hh.value)).join(),
+        tabs: wK,
+        onPick: iK
+      } = KK;
+      const aK = (0, pK.useRef)(null),
+        AK = wK.map((KK => KK.value)).join(),
         {
-          before: vh,
-          after: Zh
-        } = (0, oh.k)(Vh, "x", kh),
-        Rh = (hh, bh) => {
-          const Bh = Vh.current,
-            xh = hh * Bh.clientWidth * .75,
-            kh = (0, oh.g)(Bh, "x", Bh.scrollLeft + xh),
-            Oh = hh < 0 ? Bh.firstElementChild : Bh.lastElementChild;
-          (hh < 0 ? !kh.before : !kh.after) && Oh instanceof HTMLElement && document.activeElement === bh && bh.matches(":focus-visible") && Oh.focus({
+          before: VK,
+          after: rK
+        } = (0, UK.f)(aK, "x", AK),
+        QK = (KK, wK) => {
+          const iK = aK.current,
+            pK = KK * iK.clientWidth * .75,
+            AK = (0, UK.d)(iK, "x", iK.scrollLeft + pK),
+            XK = KK < 0 ? iK.firstElementChild : iK.lastElementChild;
+          (KK < 0 ? !AK.before : !AK.after) && XK instanceof HTMLElement && document.activeElement === wK && wK.matches(":focus-visible") && XK.focus({
             preventScroll: !0
-          }), Bh.scrollBy({
-            left: xh,
+          }), iK.scrollBy({
+            left: pK,
             behavior: "smooth"
           })
         };
-      return (0, dh.jsxs)("div", {
+      return (0, bK.jsxs)("div", {
         className: "AchievementSetPickerFrame",
-        children: [vh && (0, dh.jsx)(Bb, {
+        children: [VK && (0, bK.jsx)(iw, {
           direction: -1,
-          onClick: Rh
-        }), (0, dh.jsx)("div", {
-          ref: Vh,
-          className: Oh()("AchievementSetPicker", {
-            FadeBefore: vh,
-            FadeAfter: Zh
+          onClick: QK
+        }), (0, bK.jsx)("div", {
+          ref: aK,
+          className: XK()("AchievementSetPicker", {
+            FadeBefore: VK,
+            FadeAfter: rK
           }),
-          children: bh.map((hh => (0, dh.jsxs)("button", {
+          children: wK.map((KK => (0, bK.jsxs)("button", {
             type: "button",
             className: "AchievementSetPickerChip",
-            onMouseDown: Hh.eb,
+            onMouseDown: jK.gb,
             onClick: () => {
-              Bh(hh.value)
+              iK(KK.value)
             },
-            children: [(0, dh.jsx)(hb.c, {
-              icon: hh.icon
-            }), hh.label]
-          }, hh.value)))
-        }), Zh && (0, dh.jsx)(Bb, {
+            children: [(0, bK.jsx)(Kw.b, {
+              icon: KK.icon
+            }), KK.label]
+          }, KK.value)))
+        }), rK && (0, bK.jsx)(iw, {
           direction: 1,
-          onClick: Rh
+          onClick: QK
         })]
       })
     }
 
-    function Bb(hh) {
+    function iw(KK) {
       let {
-        direction: bh,
-        onClick: Bh
-      } = hh;
+        direction: wK,
+        onClick: iK
+      } = KK;
       const {
-        t: xh
-      } = (0, Rh.D)();
-      return (0, dh.jsx)("button", {
+        t: pK
+      } = (0, QK.C)();
+      return (0, bK.jsx)("button", {
         type: "button",
-        className: Oh()("AchievementSetPickerArrow", bh < 0 ? "AchievementSetPickerArrowBefore" : "AchievementSetPickerArrowAfter"),
-        "aria-label": xh(bh < 0 ? "achievements:setsBack" : "achievements:setsMore"),
+        className: XK()("AchievementSetPickerArrow", wK < 0 ? "AchievementSetPickerArrowBefore" : "AchievementSetPickerArrowAfter"),
+        "aria-label": pK(wK < 0 ? "achievements:setsBack" : "achievements:setsMore"),
         "data-pad-ignore": !0,
-        onClick: hh => {
-          Bh(bh, hh.currentTarget)
+        onClick: KK => {
+          iK(wK, KK.currentTarget)
         },
-        children: (0, dh.jsx)(fh.b, {
-          name: bh < 0 ? "caret-left" : "caret-right"
+        children: (0, bK.jsx)(RK.b, {
+          name: wK < 0 ? "caret-left" : "caret-right"
         })
       })
     }
-    var xb = Bh(45012);
-    const Vb = "Held";
+    var pw = iK(45032);
+    const aw = "Held";
 
-    function kb(hh) {
-      return hh.classList.contains(Vb)
+    function Aw(KK) {
+      return KK.classList.contains(aw)
     }
 
-    function Ob(hh) {
-      hh.classList.remove(Vb), hh.style.flexBasis = ""
+    function Xw(KK) {
+      KK.classList.remove(aw), KK.style.flexBasis = ""
     }
 
-    function vb(hh, bh, Bh) {
-      const xh = function(hh, bh, Bh) {
-        const xh = hh.scrollHeight - bh.offsetHeight - Bh;
-        return hh.scrollTop + hh.clientHeight - xh
-      }(hh, bh, Bh);
-      return xh <= 0 ? null : Math.max(0, Math.ceil(xh - Bh))
+    function Vw(KK, wK, iK) {
+      const pK = function(KK, wK, iK) {
+        const pK = KK.scrollHeight - wK.offsetHeight - iK;
+        return KK.scrollTop + KK.clientHeight - pK
+      }(KK, wK, iK);
+      return pK <= 0 ? null : Math.max(0, Math.ceil(pK - iK))
     }
 
-    function Zb(hh, bh) {
-      null !== bh ? (hh.classList.add(Vb), hh.style.flexBasis = `${bh}px`) : Ob(hh)
+    function rw(KK, wK) {
+      null !== wK ? (KK.classList.add(aw), KK.style.flexBasis = `${wK}px`) : Xw(KK)
     }
 
-    function Rb(hh, bh, Bh) {
-      if (!kb(bh)) return;
-      const xh = vb(hh, bh, Bh);
-      (null === xh || xh < bh.offsetHeight) && Zb(bh, xh)
+    function Qw(KK, wK, iK) {
+      if (!Aw(wK)) return;
+      const pK = Vw(KK, wK, iK);
+      (null === pK || pK < wK.offsetHeight) && rw(wK, pK)
     }
 
-    function nb(hh, bh, Bh) {
-      const Vh = (0, xh.useRef)(null),
-        kh = (0, xh.useCallback)((() => parseFloat(getComputedStyle(bh.current).rowGap) || 0), [bh]),
-        Oh = (0, xh.useCallback)((() => {
-          var bh, Bh, xh;
-          bh = hh.current, Bh = Vh.current, xh = kh(), Bh.offsetHeight > 0 && Zb(Bh, vb(bh, Bh, xh))
-        }), [hh, kh]),
-        vh = (0, xh.useCallback)((() => {
-          Ob(Vh.current)
+    function Ww(KK, wK, iK) {
+      const aK = (0, pK.useRef)(null),
+        AK = (0, pK.useCallback)((() => parseFloat(getComputedStyle(wK.current).rowGap) || 0), [wK]),
+        XK = (0, pK.useCallback)((() => {
+          var wK, iK, pK;
+          wK = KK.current, iK = aK.current, pK = AK(), iK.offsetHeight > 0 && rw(iK, Vw(wK, iK, pK))
+        }), [KK, AK]),
+        VK = (0, pK.useCallback)((() => {
+          Xw(aK.current)
         }), []),
-        Zh = (0, xh.useCallback)((() => {
-          kb(Vh.current) && Rb(hh.current, Vh.current, kh())
-        }), [hh, kh]);
-      return (0, xh.useEffect)((() => {
-        const xh = hh.current,
-          Oh = bh.current;
-        if (null === xh || null === Oh) return;
-        let vh = 0;
-        const Zh = new ResizeObserver((() => {
-          cancelAnimationFrame(vh), vh = requestAnimationFrame((() => {
-            const hh = Vh.current;
-            null !== hh && kb(hh) && (window.matchMedia(Bh).matches ? Rb(xh, hh, kh()) : Ob(hh))
+        rK = (0, pK.useCallback)((() => {
+          Aw(aK.current) && Qw(KK.current, aK.current, AK())
+        }), [KK, AK]);
+      return (0, pK.useEffect)((() => {
+        const pK = KK.current,
+          XK = wK.current;
+        if (null === pK || null === XK) return;
+        let VK = 0;
+        const rK = new ResizeObserver((() => {
+          cancelAnimationFrame(VK), VK = requestAnimationFrame((() => {
+            const KK = aK.current;
+            null !== KK && Aw(KK) && (window.matchMedia(iK).matches ? Qw(pK, KK, AK()) : Xw(KK))
           }))
         }));
-        return Zh.observe(xh), Zh.observe(Oh), () => {
-          Zh.disconnect(), cancelAnimationFrame(vh)
+        return rK.observe(pK), rK.observe(XK), () => {
+          rK.disconnect(), cancelAnimationFrame(VK)
         }
-      }), [hh, bh, Bh, kh]), {
-        spaceRef: Vh,
-        closing: Oh,
-        release: vh,
-        onShelvesScroll: Zh
+      }), [KK, wK, iK, AK]), {
+        spaceRef: aK,
+        closing: XK,
+        release: VK,
+        onShelvesScroll: rK
       }
     }
 
-    function ob(hh, bh, Bh) {
-      const xh = [...hh];
-      return Bh < xh.length ? [xh[bh], xh[Bh]] = [xh[Bh], xh[bh]] : xh.push(...xh.splice(bh, 1)), xh
+    function Uw(KK, wK, iK) {
+      const pK = [...KK];
+      return iK < pK.length ? [pK[wK], pK[iK]] = [pK[iK], pK[wK]] : pK.push(...pK.splice(wK, 1)), pK
     }
 
-    function Wb(hh, bh, Bh) {
-      let xh;
-      if ("shelf" === bh.from) {
-        if (null === bh.badge.face.unlockedAt || "off" === Bh) return null;
-        xh = function(hh, bh, Bh) {
-          const xh = hh.findIndex((hh => (0, Th.c)(bh, hh))),
-            Vh = [...hh];
-          return -1 !== xh ? (Vh[xh] = bh.face.key, ob(Vh, xh, Bh)) : (Bh < Vh.length ? Vh[Bh] = bh.face.key : Vh.push(bh.face.key), Vh)
-        }(hh, bh.badge, Bh)
+    function vw(KK, wK, iK) {
+      let pK;
+      if ("shelf" === wK.from) {
+        if (null === wK.badge.face.unlockedAt || "off" === iK) return null;
+        pK = function(KK, wK, iK) {
+          const pK = KK.findIndex((KK => (0, sK.b)(wK, KK))),
+            aK = [...KK];
+          return -1 !== pK ? (aK[pK] = wK.face.key, Uw(aK, pK, iK)) : (iK < aK.length ? aK[iK] = wK.face.key : aK.push(wK.face.key), aK)
+        }(KK, wK.badge, iK)
       } else {
-        if (bh.index < 0 || bh.index >= hh.length) return null;
+        if (wK.index < 0 || wK.index >= KK.length) return null;
         const {
-          index: Vh
-        } = bh;
-        xh = "off" === Bh ? hh.filter(((hh, bh) => bh !== Vh)) : ob(hh, Vh, Bh)
+          index: aK
+        } = wK;
+        pK = "off" === iK ? KK.filter(((KK, wK) => wK !== aK)) : Uw(KK, aK, iK)
       }
-      return xh.length === hh.length && xh.every(((bh, Bh) => bh === hh[Bh])) || xh.length > Zh.d ? null : xh
+      return pK.length === KK.length && pK.every(((wK, iK) => wK === KK[iK])) || pK.length > rK.f ? null : pK
     }
-    const Tb = 400,
-      Hb = 8,
-      tb = 24,
-      fb = 48,
-      Xb = .84,
-      Kb = 50,
-      mb = "data-achievement-drop",
-      wb = {
+    const sw = 400,
+      jw = 8,
+      tw = 24,
+      Rw = 48,
+      Pw = .84,
+      uw = 50,
+      Yw = "data-achievement-drop",
+      qw = {
         phase: "idle"
       },
-      lb = {
+      gw = {
         type: "none"
       };
 
-    function Cb(hh, bh) {
+    function Iw(KK, wK) {
       return {
-        state: hh,
-        effect: bh
+        state: KK,
+        effect: wK
       }
     }
 
-    function ib(hh) {
-      return Cb(wb, "dragging" === hh.phase ? {
+    function Lw(KK) {
+      return Iw(qw, "dragging" === KK.phase ? {
         type: "cancel"
-      } : "pending" === hh.phase ? {
+      } : "pending" === KK.phase ? {
         type: "release"
-      } : lb)
+      } : gw)
     }
 
-    function Yb(hh, bh, Bh) {
-      return Math.hypot(bh - hh.startX, Bh - hh.startY) > Hb
+    function Hw(KK, wK, iK) {
+      return Math.hypot(wK - KK.startX, iK - KK.startY) > jw
     }
 
-    function Qb(hh) {
-      return String(hh)
+    function hw(KK) {
+      return String(KK)
     }
-    var Lb = Bh(13667);
-    const pb = 600,
-      db = 150;
+    var Nw = iK(13919);
+    const bw = 600,
+      Cw = 150;
 
-    function Ib(hh, bh) {
-      var Bh, xh, Vh;
-      return "off" === (Vh = null === (Bh = document.elementFromPoint(hh, bh)) || void 0 === Bh || null === (xh = Bh.closest(`[${mb}]`)) || void 0 === xh ? void 0 : xh.getAttribute(mb)) || "row" === Vh ? Vh : null !== Vh && void 0 !== Vh && /^\d+$/.test(Vh) ? Number(Vh) : null
+    function Dw(KK, wK) {
+      var iK, pK, aK;
+      return "off" === (aK = null === (iK = document.elementFromPoint(KK, wK)) || void 0 === iK || null === (pK = iK.closest(`[${Yw}]`)) || void 0 === pK ? void 0 : pK.getAttribute(Yw)) || "row" === aK ? aK : null !== aK && void 0 !== aK && /^\d+$/.test(aK) ? Number(aK) : null
     }
 
-    function Jb(hh) {
-      const bh = new AbortController;
-      window.addEventListener("click", (Bh => {
-        Bh.target instanceof Node && hh.contains(Bh.target) && (Bh.preventDefault(), Bh.stopPropagation()), bh.abort()
+    function Jw(KK) {
+      const wK = new AbortController;
+      window.addEventListener("click", (iK => {
+        iK.target instanceof Node && KK.contains(iK.target) && (iK.preventDefault(), iK.stopPropagation()), wK.abort()
       }), {
         capture: !0,
-        signal: bh.signal
+        signal: wK.signal
       }), setTimeout((() => {
-        bh.abort()
-      }), pb)
+        wK.abort()
+      }), bw)
     }
 
-    function Sb(hh, bh, Bh, xh, Vh, kh, Oh) {
-      let vh, Zh = wb,
-        Rh = 0,
-        nh = 0,
-        oh = null,
-        Wh = {
-          x: hh.clientX,
-          y: hh.clientY
+    function Mw(KK, wK, iK, pK, aK, AK, XK) {
+      let VK, rK = qw,
+        QK = 0,
+        WK = 0,
+        UK = null,
+        vK = {
+          x: KK.clientX,
+          y: KK.clientY
         },
-        Th = !1,
-        Hh = !1;
-      const th = new AbortController,
-        fh = hh.target instanceof Node && hh.target !== bh ? hh.target : null;
-      null === fh || void 0 === fh || fh.addEventListener("touchmove", Vh, {
+        sK = !1,
+        jK = !1;
+      const tK = new AbortController,
+        RK = KK.target instanceof Node && KK.target !== wK ? KK.target : null;
+      null === RK || void 0 === RK || RK.addEventListener("touchmove", aK, {
         passive: !1,
-        signal: th.signal
+        signal: tK.signal
       });
-      const Xh = () => {
-          if (null === oh) return null;
-          const hh = (bh = Wh.x, Bh = Wh.y, xh = oh.height, {
-            x: bh,
-            y: Bh - tb - xh / 2
+      const cK = () => {
+          if (null === UK) return null;
+          const KK = (wK = vK.x, iK = vK.y, pK = UK.height, {
+            x: wK,
+            y: iK - tw - pK / 2
           });
-          var bh, Bh, xh;
-          oh.moveTo(hh.x, hh.y);
-          const Vh = Ib(hh.x, hh.y);
-          return Hh = "number" === typeof Vh || "row" === Vh, "row" === Vh ? null : Vh
+          var wK, iK, pK;
+          UK.moveTo(KK.x, KK.y);
+          const aK = Dw(KK.x, KK.y);
+          return jK = "number" === typeof aK || "row" === aK, "row" === aK ? null : aK
         },
-        Kh = (hh, bh) => {
-          Wh = {
-            x: hh,
-            y: bh
-          }, kh().over(Bh, Xh())
+        PK = (KK, wK) => {
+          vK = {
+            x: KK,
+            y: wK
+          }, AK().over(iK, cK())
         },
-        mh = hh => {
-          const bh = hh - nh;
-          if (nh = hh, Rh = requestAnimationFrame(mh), null === xh || !Th || Hh) return;
-          const Bh = xh.getBoundingClientRect(),
-            Vh = xh.scrollTop;
-          xh.scrollTop += function(hh, bh, Bh, xh) {
-            const Vh = Math.min(fb, (Bh - bh) / 3);
-            if (Vh <= 0) return 0;
-            const kh = hh < bh + Vh ? -(bh + Vh - hh) : hh > Bh - Vh ? hh - (Bh - Vh) : 0;
-            if (0 === kh) return 0;
-            const Oh = Math.ceil(Xb * Math.min(xh, Kb) * Math.min(1, Math.abs(kh) / Vh));
-            return Math.sign(kh) * Oh
-          }(Wh.y, Bh.top, Bh.bottom, bh), xh.scrollTop !== Vh && Kh(Wh.x, Wh.y)
+        uK = KK => {
+          const wK = KK - WK;
+          if (WK = KK, QK = requestAnimationFrame(uK), null === pK || !sK || jK) return;
+          const iK = pK.getBoundingClientRect(),
+            aK = pK.scrollTop;
+          pK.scrollTop += function(KK, wK, iK, pK) {
+            const aK = Math.min(Rw, (iK - wK) / 3);
+            if (aK <= 0) return 0;
+            const AK = KK < wK + aK ? -(wK + aK - KK) : KK > iK - aK ? KK - (iK - aK) : 0;
+            if (0 === AK) return 0;
+            const XK = Math.ceil(Pw * Math.min(pK, uw) * Math.min(1, Math.abs(AK) / aK));
+            return Math.sign(AK) * XK
+          }(vK.y, iK.top, iK.bottom, wK), pK.scrollTop !== aK && PK(vK.x, vK.y)
         },
-        wh = hh => {
-          var Bh;
-          clearTimeout(vh), cancelAnimationFrame(Rh), th.abort(), null === (Bh = oh) || void 0 === Bh || Bh.remove(), oh = null, hh && Jb(bh), Oh()
+        YK = KK => {
+          var iK;
+          clearTimeout(VK), cancelAnimationFrame(QK), tK.abort(), null === (iK = UK) || void 0 === iK || iK.remove(), UK = null, KK && Jw(wK), XK()
         },
-        lh = hh => {
-          switch (hh.type) {
+        qK = KK => {
+          switch (KK.type) {
             case "none":
               return;
             case "wait":
-              return void(vh = setTimeout((() => {
-                Ch({
+              return void(VK = setTimeout((() => {
+                gK({
                   type: "hold"
                 })
-              }), Tb));
+              }), sw));
             case "release":
-              return void wh(!1);
+              return void YK(!1);
             case "pickUp":
-              return Lb.d.play("badgePickedUp"), oh = function(hh) {
-                var bh, Bh;
-                const xh = null !== (bh = hh.querySelector(".AchievementIcon")) && void 0 !== bh ? bh : hh,
-                  Vh = document.createElement("div");
-                Vh.className = "AchievementShowcaseTouchDragBadge", Vh.style.fontSize = getComputedStyle(hh).fontSize, Vh.append(xh.cloneNode(!0)), (null !== (Bh = hh.closest(".AchievementCabinetView")) && void 0 !== Bh ? Bh : document.body).append(Vh);
-                const kh = Vh.getBoundingClientRect();
+              return Nw.i.play("badgePickedUp"), UK = function(KK) {
+                var wK, iK;
+                const pK = null !== (wK = KK.querySelector(".AchievementIcon")) && void 0 !== wK ? wK : KK,
+                  aK = document.createElement("div");
+                aK.className = "AchievementShowcaseTouchDragBadge", aK.style.fontSize = getComputedStyle(KK).fontSize, aK.append(pK.cloneNode(!0)), (null !== (iK = KK.closest(".AchievementCabinetView")) && void 0 !== iK ? iK : document.body).append(aK);
+                const AK = aK.getBoundingClientRect();
                 return {
-                  height: kh.height,
-                  moveTo: (hh, bh) => {
-                    Vh.style.transform = `translate(${hh-kh.left-kh.width/2}px, ${bh-kh.top-kh.height/2}px)`
+                  height: AK.height,
+                  moveTo: (KK, wK) => {
+                    aK.style.transform = `translate(${KK-AK.left-AK.width/2}px, ${wK-AK.top-AK.height/2}px)`
                   },
                   remove: () => {
-                    Vh.remove()
+                    aK.remove()
                   }
                 }
-              }(bh), kh().pickUp(Bh), Kh(hh.x, hh.y), void(Rh = requestAnimationFrame((hh => {
-                nh = hh, mh(hh)
+              }(wK), AK().pickUp(iK), PK(KK.x, KK.y), void(QK = requestAnimationFrame((KK => {
+                WK = KK, uK(KK)
               })));
             case "drag":
-              return Th = hh.moved, void Kh(hh.x, hh.y);
+              return sK = KK.moved, void PK(KK.x, KK.y);
             case "drop": {
-              Wh = {
-                x: hh.x,
-                y: hh.y
+              vK = {
+                x: KK.x,
+                y: KK.y
               };
-              const bh = Xh();
-              return wh(!0), void kh().drop(Bh, bh)
+              const wK = cK();
+              return YK(!0), void AK().drop(iK, wK)
             }
             case "cancel":
-              return wh(!0), void kh().cancel();
+              return YK(!0), void AK().cancel();
             case "tap":
-              return wh(!1), kh().cancel(), bh.click(), void Jb(bh)
+              return YK(!1), AK().cancel(), wK.click(), void Jw(wK)
           }
         },
-        Ch = hh => {
-          const bh = function(hh, bh) {
-            switch (bh.type) {
+        gK = KK => {
+          const wK = function(KK, wK) {
+            switch (wK.type) {
               case "press": {
-                if ("idle" !== hh.phase) return Cb(hh, lb);
+                if ("idle" !== KK.phase) return Iw(KK, gw);
                 const {
-                  pointerId: Bh,
-                  x: xh,
-                  y: Vh
-                } = bh;
-                return Cb({
+                  pointerId: iK,
+                  x: pK,
+                  y: aK
+                } = wK;
+                return Iw({
                   phase: "pending",
-                  pointerId: Bh,
-                  startX: xh,
-                  startY: Vh,
-                  x: xh,
-                  y: Vh
+                  pointerId: iK,
+                  startX: pK,
+                  startY: aK,
+                  x: pK,
+                  y: aK
                 }, {
                   type: "wait"
                 })
               }
               case "pointerDown":
-                return "idle" === hh.phase || bh.pointerId === hh.pointerId ? Cb(hh, lb) : ib(hh);
+                return "idle" === KK.phase || wK.pointerId === KK.pointerId ? Iw(KK, gw) : Lw(KK);
               case "move": {
-                if ("idle" === hh.phase || bh.pointerId !== hh.pointerId) return Cb(hh, lb);
+                if ("idle" === KK.phase || wK.pointerId !== KK.pointerId) return Iw(KK, gw);
                 const {
-                  x: Bh,
-                  y: xh
-                } = bh;
-                if ("pending" === hh.phase) return Yb(hh, Bh, xh) ? ib(hh) : Cb({
-                  ...hh,
-                  x: Bh,
-                  y: xh
-                }, lb);
-                const Vh = hh.moved || Yb(hh, Bh, xh);
-                return Cb({
-                  ...hh,
-                  moved: Vh
+                  x: iK,
+                  y: pK
+                } = wK;
+                if ("pending" === KK.phase) return Hw(KK, iK, pK) ? Lw(KK) : Iw({
+                  ...KK,
+                  x: iK,
+                  y: pK
+                }, gw);
+                const aK = KK.moved || Hw(KK, iK, pK);
+                return Iw({
+                  ...KK,
+                  moved: aK
                 }, {
                   type: "drag",
-                  x: Bh,
-                  y: xh,
-                  moved: Vh
+                  x: iK,
+                  y: pK,
+                  moved: aK
                 })
               }
               case "hold":
-                return "pending" !== hh.phase ? Cb(hh, lb) : Cb({
+                return "pending" !== KK.phase ? Iw(KK, gw) : Iw({
                   phase: "dragging",
-                  pointerId: hh.pointerId,
-                  startX: hh.startX,
-                  startY: hh.startY,
+                  pointerId: KK.pointerId,
+                  startX: KK.startX,
+                  startY: KK.startY,
                   moved: !1
                 }, {
                   type: "pickUp",
-                  x: hh.x,
-                  y: hh.y
+                  x: KK.x,
+                  y: KK.y
                 });
               case "up":
-                return "idle" === hh.phase || bh.pointerId !== hh.pointerId ? Cb(hh, lb) : "pending" === hh.phase ? Cb(wb, {
+                return "idle" === KK.phase || wK.pointerId !== KK.pointerId ? Iw(KK, gw) : "pending" === KK.phase ? Iw(qw, {
                   type: "release"
-                }) : Cb(wb, hh.moved || Yb(hh, bh.x, bh.y) ? {
+                }) : Iw(qw, KK.moved || Hw(KK, wK.x, wK.y) ? {
                   type: "drop",
-                  x: bh.x,
-                  y: bh.y
+                  x: wK.x,
+                  y: wK.y
                 } : {
                   type: "tap"
                 });
               case "cancel":
-                return "idle" === hh.phase || void 0 !== bh.pointerId && bh.pointerId !== hh.pointerId ? Cb(hh, lb) : ib(hh)
+                return "idle" === KK.phase || void 0 !== wK.pointerId && wK.pointerId !== KK.pointerId ? Iw(KK, gw) : Lw(KK)
             }
-          }(Zh, hh);
-          Zh = bh.state, lh(bh.effect)
+          }(rK, KK);
+          rK = wK.state, qK(wK.effect)
         },
         {
-          signal: ih
-        } = th;
-      return window.addEventListener("pointerdown", (hh => {
-        Ch({
+          signal: IK
+        } = tK;
+      return window.addEventListener("pointerdown", (KK => {
+        gK({
           type: "pointerDown",
-          pointerId: hh.pointerId
+          pointerId: KK.pointerId
         })
       }), {
         capture: !0,
-        signal: ih
-      }), window.addEventListener("pointermove", (hh => {
-        Ch({
+        signal: IK
+      }), window.addEventListener("pointermove", (KK => {
+        gK({
           type: "move",
-          pointerId: hh.pointerId,
-          x: hh.clientX,
-          y: hh.clientY
+          pointerId: KK.pointerId,
+          x: KK.clientX,
+          y: KK.clientY
         })
       }), {
-        signal: ih
-      }), window.addEventListener("pointerup", (hh => {
-        Ch({
+        signal: IK
+      }), window.addEventListener("pointerup", (KK => {
+        gK({
           type: "up",
-          pointerId: hh.pointerId,
-          x: hh.clientX,
-          y: hh.clientY
+          pointerId: KK.pointerId,
+          x: KK.clientX,
+          y: KK.clientY
         })
       }), {
-        signal: ih
-      }), window.addEventListener("pointercancel", (hh => {
-        Ch({
+        signal: IK
+      }), window.addEventListener("pointercancel", (KK => {
+        gK({
           type: "cancel",
-          pointerId: hh.pointerId
+          pointerId: KK.pointerId
         })
       }), {
-        signal: ih
-      }), window.addEventListener("contextmenu", (hh => {
-        hh.preventDefault()
+        signal: IK
+      }), window.addEventListener("contextmenu", (KK => {
+        KK.preventDefault()
       }), {
         capture: !0,
-        signal: ih
+        signal: IK
       }), window.addEventListener("visibilitychange", (() => {
-        document.hidden && Ch({
+        document.hidden && gK({
           type: "cancel"
         })
       }), {
-        signal: ih
+        signal: IK
       }), window.addEventListener("blur", (() => {
-        Ch({
+        gK({
           type: "cancel"
         })
       }), {
-        signal: ih
-      }), Ch({
+        signal: IK
+      }), gK({
         type: "press",
-        pointerId: hh.pointerId,
-        x: hh.clientX,
-        y: hh.clientY
+        pointerId: KK.pointerId,
+        x: KK.clientX,
+        y: KK.clientY
       }), {
-        dispatch: Ch,
-        dragging: () => "dragging" === Zh.phase
+        dispatch: gK,
+        dragging: () => "dragging" === rK.phase
       }
     }
 
-    function ab(hh, bh, Bh) {
-      const [Vh, kh] = (0, xh.useState)(null), [Oh, vh] = (0, xh.useState)(null), [Zh, Rh] = (0, xh.useState)((() => window.matchMedia("(pointer: fine)").matches)), nh = (0, xh.useRef)(void 0), oh = (0, xh.useCallback)((() => {
-        clearTimeout(nh.current), kh(null), vh(null)
-      }), []), Wh = function(hh, bh) {
-        const Bh = (0, xh.useRef)(bh);
-        Bh.current = bh;
-        const Vh = (0, xh.useRef)(null),
-          kh = (0, xh.useCallback)((() => {
-            var hh;
-            null === (hh = Vh.current) || void 0 === hh || hh.dispatch({
+    function Ow(KK, wK, iK) {
+      const [aK, AK] = (0, pK.useState)(null), [XK, VK] = (0, pK.useState)(null), [rK, QK] = (0, pK.useState)((() => window.matchMedia("(pointer: fine)").matches)), WK = (0, pK.useRef)(void 0), UK = (0, pK.useCallback)((() => {
+        clearTimeout(WK.current), AK(null), VK(null)
+      }), []), vK = function(KK, wK) {
+        const iK = (0, pK.useRef)(wK);
+        iK.current = wK;
+        const aK = (0, pK.useRef)(null),
+          AK = (0, pK.useCallback)((() => {
+            var KK;
+            null === (KK = aK.current) || void 0 === KK || KK.dispatch({
               type: "cancel"
             })
           }), []);
-        (0, xh.useEffect)((() => kh), [kh]);
-        const Oh = (0, xh.useRef)({
+        (0, pK.useEffect)((() => AK), [AK]);
+        const XK = (0, pK.useRef)({
           swiped: !1,
           lastScrollAt: -1 / 0
         });
-        (0, xh.useEffect)((() => {
-          const bh = hh.current;
-          if (null === bh) return;
-          const Bh = new AbortController,
+        (0, pK.useEffect)((() => {
+          const wK = KK.current;
+          if (null === wK) return;
+          const iK = new AbortController,
             {
-              signal: xh
-            } = Bh;
-          return bh.addEventListener("scroll", (() => {
-            Oh.current.lastScrollAt = performance.now()
+              signal: pK
+            } = iK;
+          return wK.addEventListener("scroll", (() => {
+            XK.current.lastScrollAt = performance.now()
           }), {
             passive: !0,
-            signal: xh
-          }), bh.addEventListener("pointercancel", (() => {
-            Oh.current.swiped = !0
+            signal: pK
+          }), wK.addEventListener("pointercancel", (() => {
+            XK.current.swiped = !0
           }), {
-            signal: xh
+            signal: pK
           }), window.addEventListener("pointerup", (() => {
-            Oh.current.swiped = !1
+            XK.current.swiped = !1
           }), {
-            signal: xh
+            signal: pK
           }), () => {
-            Bh.abort()
+            iK.abort()
           }
-        }), [hh]);
-        const vh = (0, xh.useCallback)((hh => {
-            var bh;
-            null !== (bh = Vh.current) && void 0 !== bh && bh.dragging() && hh.cancelable && hh.preventDefault()
+        }), [KK]);
+        const VK = (0, pK.useCallback)((KK => {
+            var wK;
+            null !== (wK = aK.current) && void 0 !== wK && wK.dragging() && KK.cancelable && KK.preventDefault()
           }), []),
-          Zh = (0, xh.useCallback)((hh => {
-            null === hh || void 0 === hh || hh.addEventListener("touchmove", vh, {
+          rK = (0, pK.useCallback)((KK => {
+            null === KK || void 0 === KK || KK.addEventListener("touchmove", VK, {
               passive: !1
             })
-          }), [vh]);
+          }), [VK]);
         return {
-          press: (0, xh.useCallback)(((bh, xh, kh) => {
-            if (!bh.isPrimary || null !== Vh.current) return;
-            if (Oh.current.swiped && performance.now() - Oh.current.lastScrollAt < db) return;
-            const Zh = Sb(bh, xh, kh, hh.current, vh, (() => Bh.current), (() => {
-              Vh.current === Zh && (Vh.current = null)
+          press: (0, pK.useCallback)(((wK, pK, AK) => {
+            if (!wK.isPrimary || null !== aK.current) return;
+            if (XK.current.swiped && performance.now() - XK.current.lastScrollAt < Cw) return;
+            const rK = Mw(wK, pK, AK, KK.current, VK, (() => iK.current), (() => {
+              aK.current === rK && (aK.current = null)
             }));
-            Vh.current = Zh
-          }), [hh, vh]),
-          cancel: kh,
-          scrollBlocker: Zh
+            aK.current = rK
+          }), [KK, VK]),
+          cancel: AK,
+          scrollBlocker: rK
         }
-      }(Bh, {
-        pickUp: kh,
-        over: (bh, Bh) => {
-          vh(null !== Bh && null !== Wb(hh, bh, Bh) ? Bh : null)
+      }(iK, {
+        pickUp: AK,
+        over: (wK, iK) => {
+          VK(null !== iK && null !== vw(KK, wK, iK) ? iK : null)
         },
-        drop: (Bh, xh) => {
-          const Vh = null === xh ? null : Wb(hh, Bh, xh);
-          oh(), null !== Vh && (null === bh || void 0 === bh || bh(Vh))
+        drop: (iK, pK) => {
+          const aK = null === pK ? null : vw(KK, iK, pK);
+          UK(), null !== aK && (null === wK || void 0 === wK || wK(aK))
         },
-        cancel: oh
-      }), Th = hh.join("\n"), {
-        cancel: Hh
-      } = Wh;
-      (0, xh.useEffect)((() => {
-        Hh(), clearTimeout(nh.current), kh(null), vh(null)
-      }), [Th, Hh]);
-      const th = bh => null === Vh ? null : Wb(hh, Vh, bh),
-        fh = hh => ({
-          [mb]: Qb(hh),
-          onDragOver: bh => {
-            bh.currentTarget.contains(bh.target) && (bh.stopPropagation(), null !== th(hh) ? (bh.preventDefault(), bh.dataTransfer.dropEffect = "move", vh(hh)) : vh(null))
+        cancel: UK
+      }), sK = KK.join("\n"), {
+        cancel: jK
+      } = vK;
+      (0, pK.useEffect)((() => {
+        jK(), clearTimeout(WK.current), AK(null), VK(null)
+      }), [sK, jK]);
+      const tK = wK => null === aK ? null : vw(KK, aK, wK),
+        RK = KK => ({
+          [Yw]: hw(KK),
+          onDragOver: wK => {
+            wK.currentTarget.contains(wK.target) && (wK.stopPropagation(), null !== tK(KK) ? (wK.preventDefault(), wK.dataTransfer.dropEffect = "move", VK(KK)) : VK(null))
           },
-          onDragLeave: bh => {
-            (function(hh) {
+          onDragLeave: wK => {
+            (function(KK) {
               const {
-                relatedTarget: bh,
-                currentTarget: Bh,
-                clientX: xh,
-                clientY: Vh
-              } = hh;
-              if (bh instanceof Node) return !Bh.contains(bh);
-              const kh = Bh.getBoundingClientRect();
-              return xh < kh.left || xh >= kh.right || Vh < kh.top || Vh >= kh.bottom
-            })(bh) && vh((bh => bh === hh ? null : bh))
+                relatedTarget: wK,
+                currentTarget: iK,
+                clientX: pK,
+                clientY: aK
+              } = KK;
+              if (wK instanceof Node) return !iK.contains(wK);
+              const AK = iK.getBoundingClientRect();
+              return pK < AK.left || pK >= AK.right || aK < AK.top || aK >= AK.bottom
+            })(wK) && VK((wK => wK === KK ? null : wK))
           },
-          onDrop: Bh => {
-            Bh.preventDefault(), Bh.stopPropagation();
-            const xh = th(hh);
-            oh(), null !== xh && (null === bh || void 0 === bh || bh(xh))
+          onDrop: iK => {
+            iK.preventDefault(), iK.stopPropagation();
+            const pK = tK(KK);
+            UK(), null !== pK && (null === wK || void 0 === wK || wK(pK))
           }
         }),
         {
-          press: Xh,
-          scrollBlocker: Kh
-        } = Wh,
-        mh = (0, xh.useCallback)((hh => ({
-          ref: Kh,
-          draggable: Zh,
-          onPointerDown: bh => {
-            Rh("mouse" === bh.pointerType), "mouse" !== bh.pointerType && Xh(bh.nativeEvent, bh.currentTarget, hh)
+          press: cK,
+          scrollBlocker: PK
+        } = vK,
+        uK = (0, pK.useCallback)((KK => ({
+          ref: PK,
+          draggable: rK,
+          onPointerDown: wK => {
+            QK("mouse" === wK.pointerType), "mouse" !== wK.pointerType && cK(wK.nativeEvent, wK.currentTarget, KK)
           },
-          onDragStart: bh => {
-            ! function(hh) {
-              hh.dataTransfer.effectAllowed = "move", hh.dataTransfer.setData("text/plain", "")
-            }(bh), clearTimeout(nh.current), nh.current = setTimeout((() => {
-              kh(hh)
+          onDragStart: wK => {
+            ! function(KK) {
+              KK.dataTransfer.effectAllowed = "move", KK.dataTransfer.setData("text/plain", "")
+            }(wK), clearTimeout(WK.current), WK.current = setTimeout((() => {
+              AK(KK)
             }))
           },
-          onDragEnd: oh
-        })), [Kh, Zh, Xh, oh]),
-        wh = (0, xh.useMemo)((() => {
-          const hh = new WeakMap;
-          return bh => {
-            let Bh = hh.get(bh);
-            return void 0 === Bh && (Bh = mh({
+          onDragEnd: UK
+        })), [PK, rK, cK, UK]),
+        YK = (0, pK.useMemo)((() => {
+          const KK = new WeakMap;
+          return wK => {
+            let iK = KK.get(wK);
+            return void 0 === iK && (iK = uK({
               from: "shelf",
-              badge: bh
-            }), hh.set(bh, Bh)), Bh
+              badge: wK
+            }), KK.set(wK, iK)), iK
           }
-        }), [mh]);
+        }), [uK]);
       return {
-        shelfBadge: hh => null !== bh && null !== hh.face.unlockedAt ? wh(hh) : void 0,
-        slot: (hh, Bh) => ({
-          props: null === bh ? {} : {
-            ...Bh ? mh({
+        shelfBadge: KK => null !== wK && null !== KK.face.unlockedAt ? YK(KK) : void 0,
+        slot: (KK, iK) => ({
+          props: null === wK ? {} : {
+            ...iK ? uK({
               from: "showcase",
-              index: hh
+              index: KK
             }) : {},
-            ...fh(hh)
+            ...RK(KK)
           },
-          dragged: "showcase" === (null === Vh || void 0 === Vh ? void 0 : Vh.from) && Vh.index === hh,
-          target: null !== th(hh),
-          over: Oh === hh
+          dragged: "showcase" === (null === aK || void 0 === aK ? void 0 : aK.from) && aK.index === KK,
+          target: null !== tK(KK),
+          over: XK === KK
         }),
-        row: () => null === bh ? {} : {
-          [mb]: Qb("row"),
-          onDragOver: hh => {
-            hh.stopPropagation(), vh(null)
+        row: () => null === wK ? {} : {
+          [Yw]: hw("row"),
+          onDragOver: KK => {
+            KK.stopPropagation(), VK(null)
           },
-          onDrop: hh => {
-            hh.stopPropagation()
+          onDrop: KK => {
+            KK.stopPropagation()
           }
         },
-        off: () => null === bh ? {} : fh("off")
+        off: () => null === wK ? {} : RK("off")
       }
     }
-    const Nb = "(max-width: 600px), (orientation: portrait) and (max-width: 700px)",
-      gb = .6,
-      Fb = 120,
-      sb = "creatorGames";
+    const dw = "(max-width: 600px), (orientation: portrait) and (max-width: 700px)",
+      fw = .6,
+      ew = 120,
+      ow = "creatorGames";
 
-    function qb(hh, bh) {
-      return bh.offsetHeight + (parseFloat(getComputedStyle(hh).rowGap) || 0)
+    function Fw(KK, wK) {
+      return wK.offsetHeight + (parseFloat(getComputedStyle(KK).rowGap) || 0)
     }
 
-    function zb(hh) {
+    function Zw(KK) {
       let {
-        snapshot: bh,
-        context: Bh,
-        openOnKey: kh = null,
-        tabsInMenuBar: Hh
-      } = hh;
+        snapshot: wK,
+        context: iK,
+        openOnKey: AK = null,
+        tabsInMenuBar: jK
+      } = KK;
       const {
-        t: th
-      } = (0, Rh.D)(), [fh, Xh] = (0, xh.useState)(null), Kh = (0, xh.useRef)(null), mh = (0, xh.useRef)(null), wh = (0, xh.useRef)(null), lh = (0, xh.useRef)(null), Ch = (0, xh.useRef)(null), ih = (0, xh.useRef)(null), Yh = (0, gh.u)(bh.shown.sets), Qh = (0, xh.useMemo)((() => (0, Th.q)(bh, Yh)), [bh, Yh]), Lh = Qh.map((hh => hh.scope)).join(), ph = void 0 === bh.otherPlayer || null !== Bh.saveShowcase, Ih = function(hh, bh) {
-        const [Bh, Vh] = (0, xh.useState)(null), kh = bh && !1 !== Bh, {
-          cabinet: Oh,
-          column: vh,
-          showcase: Zh,
-          shelves: Rh
-        } = hh;
-        (0, xh.useLayoutEffect)((() => {
-          const hh = Oh.current,
-            bh = vh.current,
-            Bh = Zh.current;
-          if (null === hh || null === bh || null === Bh) return;
-          const xh = () => {
-            const xh = window.matchMedia(Nb).matches ? hh.clientHeight * gb : 0;
-            Vh(bh.clientHeight - xh - qb(bh, Bh) >= Fb)
+        t: tK
+      } = (0, QK.C)(), [RK, cK] = (0, pK.useState)(null), PK = (0, pK.useRef)(null), uK = (0, pK.useRef)(null), YK = (0, pK.useRef)(null), qK = (0, pK.useRef)(null), gK = (0, pK.useRef)(null), IK = (0, pK.useRef)(null), LK = (0, dK.q)(wK.shown.sets), HK = (0, pK.useMemo)((() => (0, sK.k)(wK, LK)), [wK, LK]), hK = HK.map((KK => KK.scope)).join(), NK = void 0 === wK.otherPlayer || null !== iK.saveShowcase, CK = function(KK, wK) {
+        const [iK, aK] = (0, pK.useState)(null), AK = wK && !1 !== iK, {
+          cabinet: XK,
+          column: VK,
+          showcase: rK,
+          shelves: QK
+        } = KK;
+        (0, pK.useLayoutEffect)((() => {
+          const KK = XK.current,
+            wK = VK.current,
+            iK = rK.current;
+          if (null === KK || null === wK || null === iK) return;
+          const pK = () => {
+            const pK = window.matchMedia(dw).matches ? KK.clientHeight * fw : 0;
+            aK(wK.clientHeight - pK - Fw(wK, iK) >= ew)
           };
-          xh();
-          const kh = new ResizeObserver(xh);
-          return kh.observe(bh), kh.observe(Bh), () => {
-            kh.disconnect()
+          pK();
+          const AK = new ResizeObserver(pK);
+          return AK.observe(wK), AK.observe(iK), () => {
+            AK.disconnect()
           }
-        }), [Oh, vh, Zh, kh]);
-        const nh = (0, xh.useRef)(null);
-        return (0, xh.useLayoutEffect)((() => {
-          if (null === Bh) return;
-          const hh = nh.current;
-          if (nh.current = kh, !1 !== hh || !kh) return;
-          const bh = vh.current,
-            xh = Zh.current,
-            Vh = Rh.current,
-            Oh = null === Vh || void 0 === Vh ? void 0 : Vh.querySelector(".AchievementCabinetBadge.Picked");
-          if (bh && xh && Vh && Oh) {
-            const hh = Oh.getBoundingClientRect(),
-              Bh = Vh.getBoundingClientRect().top - hh.top;
-            Bh > 0 && Bh < qb(bh, xh) + hh.height && (Vh.scrollTop -= Bh)
+        }), [XK, VK, rK, AK]);
+        const WK = (0, pK.useRef)(null);
+        return (0, pK.useLayoutEffect)((() => {
+          if (null === iK) return;
+          const KK = WK.current;
+          if (WK.current = AK, !1 !== KK || !AK) return;
+          const wK = VK.current,
+            pK = rK.current,
+            aK = QK.current,
+            XK = null === aK || void 0 === aK ? void 0 : aK.querySelector(".AchievementCabinetBadge.Picked");
+          if (wK && pK && aK && XK) {
+            const KK = XK.getBoundingClientRect(),
+              iK = aK.getBoundingClientRect().top - KK.top;
+            iK > 0 && iK < Fw(wK, pK) + KK.height && (aK.scrollTop -= iK)
           }
-        }), [vh, Zh, Rh, kh, Bh]), kh
+        }), [VK, rK, QK, AK, iK]), AK
       }({
-        cabinet: Ch,
-        column: wh,
-        showcase: lh,
-        shelves: Kh
-      }, ph && bh.showcase.length > 0), Jh = (0, xh.useMemo)((() => (0, gh.k)(bh, Yh)), [bh, Yh]), {
-        after: Sh
-      } = (0, oh.k)(Kh, "y", `${Lh}|${Ih}|${Jh.length>0}`), {
-        saveShowcase: ah
-      } = Bh, sh = (0, Fh.c)(), qh = ab(bh.showcase, ah && !sh ? hh => {
-        ah(hh).catch((hh => {
-          console.warn("Couldn't save the achievement showcase", hh)
+        cabinet: gK,
+        column: YK,
+        showcase: qK,
+        shelves: PK
+      }, NK && wK.showcase.length > 0), DK = (0, pK.useMemo)((() => (0, dK.h)(wK, LK)), [wK, LK]), {
+        after: JK
+      } = (0, UK.f)(PK, "y", `${hK}|${CK}|${DK.length>0}`), {
+        saveShowcase: MK
+      } = iK, eK = (0, fK.i)(), oK = Ow(wK.showcase, MK && !eK ? KK => {
+        MK(KK).catch((KK => {
+          console.warn("Couldn't save the achievement showcase", KK)
         }))
-      } : null, Kh), ch = (0, xh.useMemo)((() => Qh.map((hh => ({
-        set: hh,
-        badges: (0, Th.y)(bh, hh, Yh),
-        summary: (0, Ah.y)(bh, hh, Yh),
-        retiresAtMs: (0, gh.q)(hh)
-      })))), [bh, Qh, Yh]), jh = (0, xh.useMemo)((() => [...ch, ...Jh].flatMap((hh => hh.badges))), [ch, Jh]), [eh] = (0, xh.useState)((() => null !== kh && (0, Th.k)(jh, kh) ? kh : null)), [Gh, yh] = (0, xh.useState)((() => {
-        const hh = null === eh ? null : (0, Th.k)(jh, eh);
-        return null === eh || null === hh || hh.face.key === eh ? null : {
-          badgeKey: hh.key,
-          tierKey: eh
+      } : null, PK), ZK = (0, pK.useMemo)((() => HK.map((KK => ({
+        set: KK,
+        badges: (0, sK.r)(wK, KK, LK),
+        summary: (0, kK.y)(wK, KK, LK),
+        retiresAtMs: (0, dK.n)(KK)
+      })))), [wK, HK, LK]), yK = (0, pK.useMemo)((() => [...ZK, ...DK].flatMap((KK => KK.badges))), [ZK, DK]), [zK] = (0, pK.useState)((() => null !== AK && (0, sK.g)(yK, AK) ? AK : null)), [SK, mK] = (0, pK.useState)((() => {
+        const KK = null === zK ? null : (0, sK.g)(yK, zK);
+        return null === zK || null === KK || KK.face.key === zK ? null : {
+          badgeKey: KK.key,
+          tierKey: zK
         }
-      })), [Ph, rh] = (0, xh.useState)(null !== eh), [Uh, hb] = (0, xh.useState)((() => ({
-        withRecord: bh.hasRecord,
-        key: null !== eh && void 0 !== eh ? eh : (0, Th.t)(bh, ch[0].badges)
+      })), [TK, GK] = (0, pK.useState)(null !== zK), [EK, Kw] = (0, pK.useState)((() => ({
+        withRecord: wK.hasRecord,
+        key: null !== zK && void 0 !== zK ? zK : (0, sK.m)(wK, ZK[0].badges)
       })));
-      !Uh.withRecord && bh.hasRecord && hb({
+      !EK.withRecord && wK.hasRecord && Kw({
         withRecord: !0,
-        key: null !== eh && void 0 !== eh ? eh : (0, Th.t)(bh, ch[0].badges)
-      }), (0, xh.useEffect)((() => {
-        if (null === eh) return;
-        const hh = requestAnimationFrame((() => {
-          var hh;
-          const bh = null === (hh = Kh.current) || void 0 === hh ? void 0 : hh.querySelector(".AchievementCabinetBadge.Picked");
-          null === bh || void 0 === bh || bh.scrollIntoView({
-            block: window.matchMedia(Nb).matches ? "start" : "nearest"
+        key: null !== zK && void 0 !== zK ? zK : (0, sK.m)(wK, ZK[0].badges)
+      }), (0, pK.useEffect)((() => {
+        if (null === zK) return;
+        const KK = requestAnimationFrame((() => {
+          var KK;
+          const wK = null === (KK = PK.current) || void 0 === KK ? void 0 : KK.querySelector(".AchievementCabinetBadge.Picked");
+          null === wK || void 0 === wK || wK.scrollIntoView({
+            block: window.matchMedia(dw).matches ? "start" : "nearest"
           })
         }));
         return () => {
-          cancelAnimationFrame(hh)
+          cancelAnimationFrame(KK)
         }
       }), []);
-      const Bb = nb(Kh, mh, Nb),
-        Vb = Bb.release,
-        kb = null !== fh && void 0 !== fh ? fh : Uh.key,
-        Ob = null === kb ? null : (0, Th.k)(jh, kb),
-        vb = (0, xh.useCallback)(((hh, bh) => {
-          Vb(), Xh(hh), yh(null), rh(!0), null !== bh && window.matchMedia(Nb).matches && requestAnimationFrame((() => {
-            bh.scrollIntoView({
+      const iw = Ww(PK, uK, dw),
+        aw = iw.release,
+        Aw = null !== RK && void 0 !== RK ? RK : EK.key,
+        Xw = null === Aw ? null : (0, sK.g)(yK, Aw),
+        Vw = (0, pK.useCallback)(((KK, wK) => {
+          aw(), cK(KK), mK(null), GK(!0), null !== wK && window.matchMedia(dw).matches && requestAnimationFrame((() => {
+            wK.scrollIntoView({
               block: "start",
               behavior: "smooth"
             })
           }))
-        }), [Vb]),
-        Zb = ch.map((hh => {
+        }), [aw]),
+        rw = ZK.map((KK => {
           let {
-            set: bh,
-            summary: Bh
-          } = hh;
+            set: wK,
+            summary: iK
+          } = KK;
           return {
-            value: bh.scope,
-            icon: Bh.mastered ? "crown" : bh.scope === vh.qb ? "user" : "gamepad",
-            label: (0, zh.t)(th, bh.scope)
+            value: wK.scope,
+            icon: iK.mastered ? "crown" : wK.scope === VK.V ? "user" : "gamepad",
+            label: (0, FK.w)(tK, wK.scope)
           }
         }));
-      (0, xb.f)(bh).length > 0 && Zb.push({
-        value: sb,
+      (0, pw.i)(wK).length > 0 && rw.push({
+        value: ow,
         icon: "hammer",
-        label: th("achievements:creatorGames")
+        label: tK("achievements:creatorGames")
       });
-      const Rb = (0, Wh.c)({
-          pages: Zb.map((hh => hh.value)),
-          bodyRef: Kh,
-          innerRef: mh,
-          tabsRef: ih,
-          mountedCount: Zb.length,
+      const Qw = (0, vK.c)({
+          pages: rw.map((KK => KK.value)),
+          bodyRef: PK,
+          innerRef: uK,
+          tabsRef: IK,
+          mountedCount: rw.length,
           lastMounted: null
         }),
-        ob = hh => {
-          if (hh !== sb) {
-            var bh, Bh;
-            const xh = ch.find((bh => bh.set.scope === hh)).badges,
-              Vh = null !== (bh = (0, Th.r)(xh)) && void 0 !== bh ? bh : null === (Bh = xh[0]) || void 0 === Bh ? void 0 : Bh.key;
-            Vh && (Xh(Vh), yh(null))
+        Uw = KK => {
+          if (KK !== ow) {
+            var wK, iK;
+            const pK = ZK.find((wK => wK.set.scope === KK)).badges,
+              aK = null !== (wK = (0, sK.l)(pK)) && void 0 !== wK ? wK : null === (iK = pK[0]) || void 0 === iK ? void 0 : iK.key;
+            aK && (cK(aK), mK(null))
           }
-          Vb(), (0, Vh.flushSync)((() => {
-            rh(!1)
-          })), Rb.jumpTo(hh)
+          aw(), (0, aK.flushSync)((() => {
+            GK(!1)
+          })), Qw.jumpTo(KK)
         },
-        Wb = ph && (0, dh.jsxs)("div", {
-          ...qh.row(),
-          ref: lh,
+        vw = NK && (0, bK.jsxs)("div", {
+          ...oK.row(),
+          ref: qK,
           className: "AchievementCabinetShowcase",
           children: [Array.from({
-            length: Zh.d
-          }, ((hh, Bh) => {
-            const xh = Bh < bh.showcase.length ? (0, Ah.j)(bh, bh.showcase[Bh]) : null,
-              Vh = qh.slot(Bh, null !== xh),
-              kh = {
-                ...Vh.props,
-                className: Oh()("AchievementCabinetShowcaseSlot", {
-                  Dragged: Vh.dragged,
-                  DropTarget: Vh.target,
-                  DropOver: Vh.over
+            length: rK.f
+          }, ((KK, iK) => {
+            const pK = iK < wK.showcase.length ? (0, kK.i)(wK, wK.showcase[iK]) : null,
+              aK = oK.slot(iK, null !== pK),
+              AK = {
+                ...aK.props,
+                className: XK()("AchievementCabinetShowcaseSlot", {
+                  Dragged: aK.dragged,
+                  DropTarget: aK.target,
+                  DropOver: aK.over
                 })
               };
-            return xh ? (0, dh.jsx)("button", {
-              ...kh,
+            return pK ? (0, bK.jsx)("button", {
+              ...AK,
               type: "button",
-              onClick: hh => {
-                vb(xh.key, Ih ? null : hh.currentTarget)
+              onClick: KK => {
+                Vw(pK.key, CK ? null : KK.currentTarget)
               },
-              children: (0, dh.jsx)(Nh.e, {
-                scope: xh.scope,
-                id: xh.id,
+              children: (0, bK.jsx)(OK.d, {
+                scope: pK.scope,
+                id: pK.id,
                 locked: !1
               })
-            }, Bh) : (0, dh.jsx)("span", {
-              ...kh
-            }, Bh)
-          })), (0, dh.jsx)("span", {
+            }, iK) : (0, bK.jsx)("span", {
+              ...AK
+            }, iK)
+          })), (0, bK.jsx)("span", {
             className: "AchievementCabinetShowcaseLabel",
-            children: th("achievements:showcaseLabel")
+            children: tK("achievements:showcaseLabel")
           })]
         });
-      return (0, dh.jsxs)("div", {
-        ref: Ch,
-        className: Oh()("AchievementCabinetView", {
-          SheetOpen: Ph && null !== Ob
+      return (0, bK.jsxs)("div", {
+        ref: gK,
+        className: XK()("AchievementCabinetView", {
+          SheetOpen: TK && null !== Xw
         }),
-        children: [!Hh && (0, dh.jsx)(bb, {
-          tabs: Zb,
-          onPick: ob
-        }), (0, dh.jsxs)("div", {
+        children: [!jK && (0, bK.jsx)(ww, {
+          tabs: rw,
+          onPick: Uw
+        }), (0, bK.jsxs)("div", {
           className: "AchievementCabinetPanes",
-          children: [(0, dh.jsxs)("div", {
-            ...qh.off(),
-            ref: wh,
+          children: [(0, bK.jsxs)("div", {
+            ...oK.off(),
+            ref: YK,
             className: "AchievementCabinetShelvesColumn",
-            children: [Ih && Wb, (0, dh.jsx)("div", {
-              ...Rb.scrollerProps,
+            children: [CK && vw, (0, bK.jsx)("div", {
+              ...Qw.scrollerProps,
               onScroll: () => {
-                Bb.onShelvesScroll(), Rb.scrollerProps.onScroll()
+                iw.onShelvesScroll(), Qw.scrollerProps.onScroll()
               },
-              ref: Kh,
-              className: Oh()("AchievementCabinetShelves", {
-                MoreBelow: Sh
+              ref: PK,
+              className: XK()("AchievementCabinetShelves", {
+                MoreBelow: JK
               }),
-              children: (0, dh.jsxs)("div", {
-                ref: mh,
+              children: (0, bK.jsxs)("div", {
+                ref: uK,
                 className: "AchievementCabinetShelvesInner",
-                children: [Hh && (0, dh.jsx)(nh.d, {
-                  tabs: Zb,
-                  value: Rb.lit,
-                  ariaLabel: th("achievementsTab:name"),
+                children: [jK && (0, bK.jsx)(WK.c, {
+                  tabs: rw,
+                  value: Qw.lit,
+                  ariaLabel: tK("achievementsTab:name"),
                   reselectable: !0,
-                  onChange: ob,
-                  rowRef: ih
-                }), !Ih && Wb, ch.map((hh => {
+                  onChange: Uw,
+                  rowRef: IK
+                }), !CK && vw, ZK.map((KK => {
                   let {
-                    set: xh,
-                    badges: Vh,
-                    summary: kh,
-                    retiresAtMs: Oh
-                  } = hh;
-                  return (0, dh.jsx)(Mh, {
-                    snapshot: bh,
-                    set: xh,
-                    badges: Vh,
-                    summary: kh,
-                    retiresAtMs: Oh,
-                    nowMs: Yh,
-                    rarities: Bh.rarities,
-                    picked: Ob,
-                    onPick: vb,
-                    dragProps: qh.shelfBadge,
-                    sectionRef: Rb.sectionRef(xh.scope)
-                  }, xh.scope)
-                })), Jh.length > 0 && (0, dh.jsx)(Eh, {
-                  groups: Jh,
-                  rarities: Bh.rarities,
-                  picked: Ob,
-                  onPick: vb,
-                  dragProps: qh.shelfBadge
-                }), (0, dh.jsx)("div", {
-                  ref: Rb.sectionRef(sb),
-                  children: (0, dh.jsx)(uh.e, {
-                    snapshot: bh
+                    set: pK,
+                    badges: aK,
+                    summary: AK,
+                    retiresAtMs: XK
+                  } = KK;
+                  return (0, bK.jsx)(lK, {
+                    snapshot: wK,
+                    set: pK,
+                    badges: aK,
+                    summary: AK,
+                    retiresAtMs: XK,
+                    nowMs: LK,
+                    rarities: iK.rarities,
+                    picked: Xw,
+                    onPick: Vw,
+                    dragProps: oK.shelfBadge,
+                    sectionRef: Qw.sectionRef(pK.scope)
+                  }, pK.scope)
+                })), DK.length > 0 && (0, bK.jsx)(nK, {
+                  groups: DK,
+                  rarities: iK.rarities,
+                  picked: Xw,
+                  onPick: Vw,
+                  dragProps: oK.shelfBadge
+                }), (0, bK.jsx)("div", {
+                  ref: Qw.sectionRef(ow),
+                  children: (0, bK.jsx)(BK.e, {
+                    snapshot: wK
                   })
-                }), (0, dh.jsx)("div", {
-                  ref: Bb.spaceRef,
+                }), (0, bK.jsx)("div", {
+                  ref: iw.spaceRef,
                   className: "AchievementCabinetSheetSpace"
                 })]
               })
             })]
-          }), Ob && (0, dh.jsx)(Dh, {
-            badge: Ob,
-            snapshot: bh,
-            context: Bh,
-            shownKey: (null === Gh || void 0 === Gh ? void 0 : Gh.badgeKey) === Ob.key ? Gh.tierKey : null,
-            onShowTier: hh => {
-              yh({
-                badgeKey: Ob.key,
-                tierKey: hh
+          }), Xw && (0, bK.jsx)(xK, {
+            badge: Xw,
+            snapshot: wK,
+            context: iK,
+            shownKey: (null === SK || void 0 === SK ? void 0 : SK.badgeKey) === Xw.key ? SK.tierKey : null,
+            onShowTier: KK => {
+              mK({
+                badgeKey: Xw.key,
+                tierKey: KK
               })
             },
             onClose: () => {
-              Bb.closing(), rh(!1)
+              iw.closing(), GK(!1)
             },
-            nowMs: Yh
-          }, Ob.key)]
+            nowMs: LK
+          }, Xw.key)]
         })]
       })
     }
   },
-  44996: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      b: () => oh,
-      d: () => nh,
-      h: () => Rh
+  45020: (KK, wK, iK) => {
+    iK.d(wK, {
+      e: () => UK,
+      f: () => WK,
+      i: () => QK
     });
-    var xh = Bh(52),
-      Vh = Bh(1467),
-      kh = Bh(1924),
-      Oh = Bh(44920),
-      vh = Bh(42561),
-      Zh = Bh(1364);
+    var pK = iK(59),
+      aK = iK(1496),
+      AK = iK(1974),
+      XK = iK(44956),
+      VK = iK(42540),
+      rK = iK(1368);
 
-    function Rh(hh) {
-      const [bh, Bh] = (0, xh.useState)(null), [Vh, kh] = (0, xh.useState)(null);
+    function QK(KK) {
+      const [wK, iK] = (0, pK.useState)(null), [aK, AK] = (0, pK.useState)(null);
       return {
-        claiming: bh === hh,
-        failed: Vh === hh,
-        send: bh => {
-          Bh(hh), kh(null), bh().catch((bh => {
-            console.warn("Couldn't claim achievements", bh), kh(hh)
+        claiming: wK === KK,
+        failed: aK === KK,
+        send: wK => {
+          iK(KK), AK(null), wK().catch((wK => {
+            console.warn("Couldn't claim achievements", wK), AK(KK)
           })).finally((() => {
-            Bh((bh => bh === hh ? null : bh))
+            iK((wK => wK === KK ? null : wK))
           }))
         }
       }
     }
 
-    function nh(hh) {
+    function WK(KK) {
       let {
-        badge: bh,
-        claims: Bh,
-        className: xh,
-        failedClassName: nh
-      } = hh;
+        badge: wK,
+        claims: iK,
+        className: pK,
+        failedClassName: WK
+      } = KK;
       const {
-        t: oh,
-        selectedLanguage: Wh
-      } = (0, Vh.D)(), Th = Rh(bh.key), Hh = (0, Oh.n)(bh);
-      return Hh ? Hh.here ? (0, Zh.jsxs)(Zh.Fragment, {
-        children: [(0, Zh.jsx)(kh.l, {
-          className: xh,
-          disabled: Th.claiming,
+        t: UK,
+        selectedLanguage: vK
+      } = (0, aK.C)(), sK = QK(wK.key), jK = (0, XK.i)(wK);
+      return jK ? jK.here ? (0, rK.jsxs)(rK.Fragment, {
+        children: [(0, rK.jsx)(AK.k, {
+          className: pK,
+          disabled: sK.claiming,
           onClick: () => {
-            Th.send((() => Bh.claim(Hh.keys)))
+            sK.send((() => iK.claim(jK.keys)))
           },
-          children: [oh("achievements:claim"), ...(0, vh.C)(oh, Wh.code, Hh.xp, Hh.rewards)].join(" \xb7 ")
-        }), Th.failed && (0, Zh.jsx)("span", {
-          className: nh,
-          children: oh("achievements:claimFailed")
+          children: [UK("achievements:claim"), ...(0, VK.K)(UK, vK.code, jK.xp, jK.rewards)].join(" \xb7 ")
+        }), sK.failed && (0, rK.jsx)("span", {
+          className: WK,
+          children: UK("achievements:claimFailed")
         })]
-      }) : (0, Zh.jsx)(kh.l, {
-        className: xh,
+      }) : (0, rK.jsx)(AK.k, {
+        className: pK,
         disabled: !0,
-        children: oh("achievements:claimIn", {
-          game: (0, vh.t)(oh, bh.face.scope)
+        children: UK("achievements:claimIn", {
+          game: (0, VK.w)(UK, wK.face.scope)
         })
       }) : null
     }
 
-    function oh(hh) {
+    function UK(KK) {
       let {
-        snapshot: bh,
-        claims: Bh,
-        className: xh,
-        failedClassName: Oh
-      } = hh;
+        snapshot: wK,
+        claims: iK,
+        className: pK,
+        failedClassName: XK
+      } = KK;
       const {
-        t: vh,
-        selectedLanguage: nh
-      } = (0, Vh.D)(), oh = Rh("all"), Wh = bh.claimable.length;
-      return 0 === Wh ? null : (0, Zh.jsxs)(Zh.Fragment, {
-        children: [(0, Zh.jsx)(kh.l, {
-          className: xh,
-          disabled: oh.claiming,
+        t: VK,
+        selectedLanguage: WK
+      } = (0, aK.C)(), UK = QK("all"), vK = wK.claimable.length;
+      return 0 === vK ? null : (0, rK.jsxs)(rK.Fragment, {
+        children: [(0, rK.jsx)(AK.k, {
+          className: pK,
+          disabled: UK.claiming,
           analyticsClick: {
             id: "achievements.claim_all",
-            value: String(Wh)
+            value: String(vK)
           },
           onClick: () => {
-            oh.send(Bh.claimAll)
+            UK.send(iK.claimAll)
           },
-          children: vh("achievements:claimAll", {
-            count: Wh.toLocaleString(nh.code)
+          children: VK("achievements:claimAll", {
+            count: vK.toLocaleString(WK.code)
           })
-        }), oh.failed && (0, Zh.jsx)("span", {
-          className: Oh,
-          children: vh("achievements:claimFailed")
+        }), UK.failed && (0, rK.jsx)("span", {
+          className: XK,
+          children: VK("achievements:claimFailed")
         })]
       })
     }
   },
-  45009: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => th,
-      i: () => Th
+  45027: (KK, wK, iK) => {
+    iK.d(wK, {
+      e: () => tK,
+      f: () => sK
     });
-    Bh(44905);
-    var xh = Bh(52),
-      Vh = Bh(1326),
-      kh = Bh.n(Vh),
-      Oh = Bh(1467),
-      vh = Bh(1546),
-      Zh = Bh(42527),
-      Rh = Bh(44902),
-      nh = Bh(42561),
-      oh = Bh(45012),
-      Wh = Bh(1364);
+    iK(44935);
+    var pK = iK(59),
+      aK = iK(1340),
+      AK = iK.n(aK),
+      XK = iK(1496),
+      VK = iK(1574),
+      rK = iK(42506),
+      QK = iK(44932),
+      WK = iK(42540),
+      UK = iK(45032),
+      vK = iK(1368);
 
-    function Th() {
+    function sK() {
       const {
-        t: hh
-      } = (0, Oh.D)();
-      return (0, Wh.jsx)("span", {
+        t: KK
+      } = (0, XK.C)();
+      return (0, vK.jsx)("span", {
         className: "AchievementUnverifiedBadge",
-        title: hh("achievements:unverifiedHint"),
-        children: hh("achievements:unverified")
+        title: KK("achievements:unverifiedHint"),
+        children: KK("achievements:unverified")
       })
     }
 
-    function Hh(hh) {
+    function jK(KK) {
       let {
-        snapshot: bh
-      } = hh;
+        snapshot: wK
+      } = KK;
       const {
-        t: Bh,
-        selectedLanguage: xh
-      } = (0, Oh.D)(), Vh = xh.code, vh = (0, oh.f)(bh);
-      return (0, Wh.jsxs)("div", {
+        t: iK,
+        selectedLanguage: pK
+      } = (0, XK.C)(), aK = pK.code, VK = (0, UK.i)(wK);
+      return (0, vK.jsxs)("div", {
         className: "AchievementCreatorGames",
-        children: [(0, Wh.jsx)("p", {
+        children: [(0, vK.jsx)("p", {
           className: "AchievementCreatorGamesNotice",
-          children: 0 === vh.length ? Bh("achievements:creatorGamesEmpty") : Bh((0, nh.O)() ? "achievements:creatorGamesNotice" : "achievements:creatorGamesNoticeNoXp")
-        }), vh.map((hh => (0, Wh.jsxs)("section", {
-          className: kh()("AchievementCreatorGame", {
-            Current: hh.current
+          children: 0 === VK.length ? iK("achievements:creatorGamesEmpty") : iK((0, WK.U)() ? "achievements:creatorGamesNotice" : "achievements:creatorGamesNoticeNoXp")
+        }), VK.map((KK => (0, vK.jsxs)("section", {
+          className: AK()("AchievementCreatorGame", {
+            Current: KK.current
           }),
-          children: [(0, Wh.jsxs)("div", {
+          children: [(0, vK.jsxs)("div", {
             className: "AchievementCreatorGameHeading",
-            children: [(0, Wh.jsx)("span", {
+            children: [(0, vK.jsx)("span", {
               className: "AchievementCreatorGameName",
-              children: hh.name
-            }), (0, Wh.jsx)(Th, {}), (0, Wh.jsx)("span", {
+              children: KK.name
+            }), (0, vK.jsx)(sK, {}), (0, vK.jsx)("span", {
               className: "AchievementCreatorGameCount",
-              children: null === hh.total ? Bh("achievements:creatorUnlockedCount", {
-                count: hh.unlocked.toLocaleString(Vh)
-              }) : Bh("achievements:unlockedCount", {
-                unlocked: hh.unlocked.toLocaleString(Vh),
-                total: hh.total.toLocaleString(Vh)
+              children: null === KK.total ? iK("achievements:creatorUnlockedCount", {
+                count: KK.unlocked.toLocaleString(aK)
+              }) : iK("achievements:unlockedCount", {
+                unlocked: KK.unlocked.toLocaleString(aK),
+                total: KK.total.toLocaleString(aK)
               })
             })]
-          }), hh.achievements.map((hh => (0, Wh.jsx)(fh, {
-            view: hh
-          }, hh.key)))]
-        }, hh.scope)))]
+          }), KK.achievements.map((KK => (0, vK.jsx)(RK, {
+            view: KK
+          }, KK.key)))]
+        }, KK.scope)))]
       })
     }
-    const th = (0, xh.memo)((function(hh) {
+    const tK = (0, pK.memo)((function(KK) {
       let {
-        snapshot: bh
-      } = hh;
+        snapshot: wK
+      } = KK;
       const {
-        t: Bh
-      } = (0, Oh.D)();
-      return 0 === (0, oh.f)(bh).length ? null : (0, Wh.jsxs)("section", {
+        t: iK
+      } = (0, XK.C)();
+      return 0 === (0, UK.i)(wK).length ? null : (0, vK.jsxs)("section", {
         className: "AchievementCreatorGamesSection",
-        children: [(0, Wh.jsx)("h3", {
+        children: [(0, vK.jsx)("h3", {
           className: "AchievementCreatorGamesSectionTitle",
-          children: Bh("achievements:creatorGames")
-        }), (0, Wh.jsx)(Hh, {
-          snapshot: bh
+          children: iK("achievements:creatorGames")
+        }), (0, vK.jsx)(jK, {
+          snapshot: wK
         })]
       })
     }));
 
-    function fh(hh) {
+    function RK(KK) {
       let {
-        view: bh
-      } = hh;
+        view: wK
+      } = KK;
       const {
-        t: Bh,
-        selectedLanguage: xh
-      } = (0, Oh.D)(), Vh = null === bh.unlockedAt;
-      return (0, Wh.jsxs)(vh.c, {
+        t: iK,
+        selectedLanguage: pK
+      } = (0, XK.C)(), aK = null === wK.unlockedAt;
+      return (0, vK.jsxs)(VK.d, {
         level: 2,
-        surface: Vh ? "panel" : "card",
-        className: kh()("AchievementRow", {
-          Locked: Vh
+        surface: aK ? "panel" : "card",
+        className: AK()("AchievementRow", {
+          Locked: aK
         }),
-        children: [(0, Wh.jsx)(Zh.e, {
+        children: [(0, vK.jsx)(rK.d, {
           className: "AchievementRowIcon",
-          scope: bh.scope,
-          id: bh.id,
-          locked: Vh
-        }), (0, Wh.jsxs)("div", {
+          scope: wK.scope,
+          id: wK.id,
+          locked: aK
+        }), (0, vK.jsxs)("div", {
           className: "AchievementRowBody",
-          children: [(0, Wh.jsx)("span", {
+          children: [(0, vK.jsx)("span", {
             className: "AchievementRowTitle",
-            children: bh.title
-          }), (0, Wh.jsx)("span", {
+            children: wK.title
+          }), (0, vK.jsx)("span", {
             className: "AchievementRowDescription",
-            children: bh.description
-          }), (0, Wh.jsxs)("div", {
+            children: wK.description
+          }), (0, vK.jsxs)("div", {
             className: "AchievementRowMeta",
-            children: [bh.progress && (0, Wh.jsx)(Rh.e, {
-              value: bh.progress.value,
-              target: bh.progress.target
-            }), null !== bh.unlockedAt && (0, Wh.jsx)("span", {
-              children: Bh("achievements:unlockedOn", {
-                date: (0, nh.b)(xh.code, bh.unlockedAt)
+            children: [wK.progress && (0, vK.jsx)(QK.b, {
+              value: wK.progress.value,
+              target: wK.progress.target
+            }), null !== wK.unlockedAt && (0, vK.jsx)("span", {
+              children: iK("achievements:unlockedOn", {
+                date: (0, WK.c)(pK.code, wK.unlockedAt)
               })
             })]
           })]
@@ -1712,491 +1712,491 @@ export const modules = {
       })
     }
   },
-  44951: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => nh
+  44983: (KK, wK, iK) => {
+    iK.d(wK, {
+      c: () => WK
     });
-    var xh = Bh(1326),
-      Vh = Bh.n(xh),
-      kh = Bh(42090),
-      Oh = Bh(1467),
-      vh = Bh(1835),
-      Zh = Bh(42561),
-      Rh = Bh(1364);
+    var pK = iK(1340),
+      aK = iK.n(pK),
+      AK = iK(42099),
+      XK = iK(1496),
+      VK = iK(1884),
+      rK = iK(42540),
+      QK = iK(1368);
 
-    function nh(hh) {
+    function WK(KK) {
       let {
-        level: bh,
-        totalXp: Bh,
-        wide: xh = !1
-      } = hh;
+        level: wK,
+        totalXp: iK,
+        wide: pK = !1
+      } = KK;
       const {
-        t: nh,
-        selectedLanguage: oh
-      } = (0, Oh.D)();
-      if (!kh.c) return null;
-      const Wh = oh.code,
-        Th = (0, Zh.M)(nh, Wh, bh);
-      let Hh;
-      return xh ? Hh = Th : void 0 !== Bh && (Hh = nh("achievements:xp", {
-        xp: Bh.toLocaleString(Wh)
-      })), (0, Rh.jsxs)("div", {
-        className: Vh()("AchievementLevelChip", {
-          Wide: xh
+        t: WK,
+        selectedLanguage: UK
+      } = (0, XK.C)();
+      if (!AK.c) return null;
+      const vK = UK.code,
+        sK = (0, rK.S)(WK, vK, wK);
+      let jK;
+      return pK ? jK = sK : void 0 !== iK && (jK = WK("achievements:xp", {
+        xp: iK.toLocaleString(vK)
+      })), (0, QK.jsxs)("div", {
+        className: aK()("AchievementLevelChip", {
+          Wide: pK
         }),
-        title: Th,
-        children: [(0, Rh.jsxs)("span", {
+        title: sK,
+        children: [(0, QK.jsxs)("span", {
           className: "AchievementLevelChipBadge",
           style: {
-            color: (0, kh.f)(bh.level)
+            color: (0, AK.e)(wK.level)
           },
-          children: [(0, Rh.jsx)(vh.b, {
+          children: [(0, QK.jsx)(VK.b, {
             name: "trophy"
-          }), nh("achievements:accountLevel", {
-            level: bh.level.toLocaleString(Wh)
+          }), WK("achievements:accountLevel", {
+            level: wK.level.toLocaleString(vK)
           })]
-        }), (xh || void 0 !== Hh) && (0, Rh.jsxs)("span", {
+        }), (pK || void 0 !== jK) && (0, QK.jsxs)("span", {
           className: "AchievementLevelChipBody",
-          children: [xh && (0, Rh.jsx)("span", {
+          children: [pK && (0, QK.jsx)("span", {
             className: "AchievementLevelChipBar",
-            children: (0, Rh.jsx)("span", {
+            children: (0, QK.jsx)("span", {
               className: "AchievementLevelChipFill",
               style: {
-                width: 100 * bh.xpIntoLevel / bh.xpForNextLevel + "%"
+                width: 100 * wK.xpIntoLevel / wK.xpForNextLevel + "%"
               }
             })
-          }), void 0 !== Hh && (0, Rh.jsx)("span", {
+          }), void 0 !== jK && (0, QK.jsx)("span", {
             className: "AchievementLevelChipText",
-            children: Hh
+            children: jK
           })]
         })]
       })
     }
   },
-  44953: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => Zh
+  44985: (KK, wK, iK) => {
+    iK.d(wK, {
+      d: () => rK
     });
-    const xh = 64;
-    var Vh = Bh(1965),
-      kh = Bh(1391),
-      Oh = Bh(5160),
-      vh = Bh(42568);
-    async function Zh(hh) {
-      const bh = await kh.userContextManager.getCurrentUserContext(),
-        Bh = [];
+    const pK = 64;
+    var aK = iK(2018),
+      AK = iK(1403),
+      XK = iK(5309),
+      VK = iK(42552);
+    async function rK(KK) {
+      const wK = await AK.userContextManager.getCurrentUserContext(),
+        iK = [];
       try {
-        for (let kh = 0; kh < hh.length; kh += xh) {
-          const vh = {
-              achKeys: hh.slice(kh, kh + xh)
+        for (let AK = 0; AK < KK.length; AK += pK) {
+          const VK = {
+              achKeys: KK.slice(AK, AK + pK)
             },
-            Zh = await Vh.c.makeSocialApiRequest("/social/claim-achievements", bh, vh, {
+            rK = await aK.e.makeSocialApiRequest("/social/claim-achievements", wK, VK, {
               retries: 0
             });
-          if (Bh.push(...Zh.achClaimed), Zh.achPass) {
+          if (iK.push(...rK.achClaimed), rK.achPass) {
             const {
-              achPassSeasonId: hh,
-              achPassXp: Bh,
-              achPassGainedXp: xh
-            } = Zh.achPass;
-            Oh.c.noteClaimedXp(bh, hh, Bh, xh)
+              achPassSeasonId: KK,
+              achPassXp: iK,
+              achPassGainedXp: pK
+            } = rK.achPass;
+            XK.c.noteClaimedXp(wK, KK, iK, pK)
           }
         }
       } finally {
-        (0, vh.invalidatePlayerAchievements)()
+        (0, VK.invalidatePlayerAchievements)()
       }
-      return Bh
+      return iK
     }
   },
-  44966: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      b: () => oh,
-      c: () => nh
+  44992: (KK, wK, iK) => {
+    iK.d(wK, {
+      e: () => UK,
+      i: () => WK
     });
-    var xh = Bh(52),
-      Vh = Bh(1965),
-      kh = Bh(1391),
-      Oh = Bh(42568);
-    let vh = 0;
-    const Zh = new Set;
+    var pK = iK(59),
+      aK = iK(2018),
+      AK = iK(1403),
+      XK = iK(42552);
+    let VK = 0;
+    const rK = new Set;
 
-    function Rh(hh) {
-      vh = hh;
-      for (const bh of Zh) bh()
+    function QK(KK) {
+      VK = KK;
+      for (const wK of rK) wK()
     }
 
-    function nh() {
-      const [hh, bh] = (0, xh.useState)(vh > 0);
-      return (0, xh.useEffect)((() => {
-        const hh = () => {
-          bh(vh > 0)
+    function WK() {
+      const [KK, wK] = (0, pK.useState)(VK > 0);
+      return (0, pK.useEffect)((() => {
+        const KK = () => {
+          wK(VK > 0)
         };
-        return hh(), Zh.add(hh), () => {
-          Zh.delete(hh)
+        return KK(), rK.add(KK), () => {
+          rK.delete(KK)
         }
-      }), []), hh
+      }), []), KK
     }
-    async function oh(hh) {
-      Rh(vh + 1);
+    async function UK(KK) {
+      QK(VK + 1);
       try {
-        const bh = {
-            achKeys: [...hh]
+        const wK = {
+            achKeys: [...KK]
           },
-          Bh = await Vh.c.makeSocialApiRequest("/social/set-achievement-showcase", await kh.userContextManager.getCurrentUserContext(), bh, {
+          iK = await aK.e.makeSocialApiRequest("/social/set-achievement-showcase", await AK.userContextManager.getCurrentUserContext(), wK, {
             retries: 0
           });
-        return (0, Oh.invalidatePlayerAchievements)(), Bh.achShowcase
+        return (0, XK.invalidatePlayerAchievements)(), iK.achShowcase
       } finally {
-        Rh(vh - 1)
+        QK(VK - 1)
       }
     }
   },
-  45012: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => Oh,
-      f: () => kh
+  45032: (KK, wK, iK) => {
+    iK.d(wK, {
+      e: () => XK,
+      i: () => AK
     });
-    var xh = Bh(5049);
+    var pK = iK(5207);
 
-    function Vh(hh, bh) {
-      let Bh = 0;
-      for (const kh in hh.unlocks) {
-        var Vh;
-        (null === (Vh = (0, xh.q)(kh)) || void 0 === Vh ? void 0 : Vh.scope) === bh && Bh++
+    function aK(KK, wK) {
+      let iK = 0;
+      for (const AK in KK.unlocks) {
+        var aK;
+        (null === (aK = (0, pK.j)(AK)) || void 0 === aK ? void 0 : aK.scope) === wK && iK++
       }
-      return Bh
+      return iK
     }
 
-    function kh(hh) {
+    function AK(KK) {
       const {
-        creatorSet: bh
-      } = hh, Bh = [];
-      if (bh) {
+        creatorSet: wK
+      } = KK, iK = [];
+      if (wK) {
         const {
-          scope: kh,
-          name: Oh
-        } = bh.game, vh = bh.achievements.map((bh => {
-          const Bh = (0, xh.i)(kh, bh.id),
-            Vh = Object.hasOwn(hh.unlocks, Bh) ? hh.unlocks[Bh] : null,
-            Oh = Object.hasOwn(hh.counters, Bh) ? hh.counters[Bh] : 0;
+          scope: AK,
+          name: XK
+        } = wK.game, VK = wK.achievements.map((wK => {
+          const iK = (0, pK.e)(AK, wK.id),
+            aK = Object.hasOwn(KK.unlocks, iK) ? KK.unlocks[iK] : null,
+            XK = Object.hasOwn(KK.counters, iK) ? KK.counters[iK] : 0;
           return {
-            key: Bh,
-            scope: kh,
-            id: bh.id,
-            title: bh.title,
-            description: bh.description,
-            unlockedAt: Vh,
-            progress: null === Vh && void 0 !== bh.target ? {
-              value: Math.min(Oh, bh.target),
-              target: bh.target
+            key: iK,
+            scope: AK,
+            id: wK.id,
+            title: wK.title,
+            description: wK.description,
+            unlockedAt: aK,
+            progress: null === aK && void 0 !== wK.target ? {
+              value: Math.min(XK, wK.target),
+              target: wK.target
             } : null
           }
         }));
-        Bh.push({
-          scope: kh,
-          name: Oh,
+        iK.push({
+          scope: AK,
+          name: XK,
           current: !0,
-          unlocked: Vh(hh, kh),
-          total: vh.length,
-          achievements: [...vh.filter((hh => null !== hh.unlockedAt)), ...vh.filter((hh => null === hh.unlockedAt))]
+          unlocked: aK(KK, AK),
+          total: VK.length,
+          achievements: [...VK.filter((KK => null !== KK.unlockedAt)), ...VK.filter((KK => null === KK.unlockedAt))]
         })
       }
-      for (const xh of hh.creatorGames) xh.scope !== (null === bh || void 0 === bh ? void 0 : bh.game.scope) && Bh.push({
-        scope: xh.scope,
-        name: xh.name,
+      for (const pK of KK.creatorGames) pK.scope !== (null === wK || void 0 === wK ? void 0 : wK.game.scope) && iK.push({
+        scope: pK.scope,
+        name: pK.name,
         current: !1,
-        unlocked: Vh(hh, xh.scope),
+        unlocked: aK(KK, pK.scope),
         total: null,
         achievements: []
       });
-      return Bh
+      return iK
     }
 
-    function Oh(hh, bh) {
-      const Bh = (0, xh.q)(bh);
-      if (!Bh || !(0, xh.m)(Bh.scope)) return null;
-      const [Vh] = kh(hh), Oh = null !== Vh && void 0 !== Vh && Vh.current && Vh.scope === Bh.scope ? Vh.achievements.find((hh => hh.key === bh)) : void 0;
-      return Oh ? {
-        ...Oh,
-        gameName: Vh.name
+    function XK(KK, wK) {
+      const iK = (0, pK.j)(wK);
+      if (!iK || !(0, pK.i)(iK.scope)) return null;
+      const [aK] = AK(KK), XK = null !== aK && void 0 !== aK && aK.current && aK.scope === iK.scope ? aK.achievements.find((KK => KK.key === wK)) : void 0;
+      return XK ? {
+        ...XK,
+        gameName: aK.name
       } : null
     }
   },
-  45002: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => nh,
-      f: () => Zh
+  45025: (KK, wK, iK) => {
+    iK.d(wK, {
+      e: () => WK,
+      h: () => rK
     });
-    var xh = Bh(52),
-      Vh = Bh(1965),
-      kh = Bh(1388);
-    const Oh = 6e4;
-    let vh = null;
+    var pK = iK(59),
+      aK = iK(2018),
+      AK = iK(1397);
+    const XK = 6e4;
+    let VK = null;
 
-    function Zh() {
+    function rK() {
       const {
-        userContext: hh,
-        isUserContextUpdating: bh
-      } = (0, kh.e)(), [Bh, Zh] = (0, xh.useState)(null);
-      return (0, xh.useEffect)((() => {
-        if (bh) return;
-        let Bh = !0;
-        return Zh(null),
-          function(hh, bh) {
-            var Bh;
-            if ((null === (Bh = vh) || void 0 === Bh ? void 0 : Bh.userContext) === hh && bh - vh.requestedAtMs < Oh) return vh.response;
-            const xh = Vh.c.makeSocialApiRequest("/social/get-friends-achievements", hh, {}),
-              kh = {
-                userContext: hh,
-                response: xh,
-                requestedAtMs: bh
+        userContext: KK,
+        isUserContextUpdating: wK
+      } = (0, AK.c)(), [iK, rK] = (0, pK.useState)(null);
+      return (0, pK.useEffect)((() => {
+        if (wK) return;
+        let iK = !0;
+        return rK(null),
+          function(KK, wK) {
+            var iK;
+            if ((null === (iK = VK) || void 0 === iK ? void 0 : iK.userContext) === KK && wK - VK.requestedAtMs < XK) return VK.response;
+            const pK = aK.e.makeSocialApiRequest("/social/get-friends-achievements", KK, {}),
+              AK = {
+                userContext: KK,
+                response: pK,
+                requestedAtMs: wK
               };
-            return vh = kh, xh.catch((() => {
-              vh === kh && (vh = null)
-            })), xh
-          }(hh, Date.now()).then((hh => {
-            Bh && null !== hh.achHeld && Zh(hh)
-          })).catch((hh => {
-            console.error("Failed to load friends' achievements", hh)
+            return VK = AK, pK.catch((() => {
+              VK === AK && (VK = null)
+            })), pK
+          }(KK, Date.now()).then((KK => {
+            iK && null !== KK.achHeld && rK(KK)
+          })).catch((KK => {
+            console.error("Failed to load friends' achievements", KK)
           })), () => {
-            Bh = !1
+            iK = !1
           }
-      }), [bh, hh]), Bh
+      }), [wK, KK]), iK
     }
-    let Rh = null;
+    let QK = null;
 
-    function nh(hh, bh) {
-      if (Rh) return Rh(bh);
-      const Bh = {
-        achKey: bh
+    function WK(KK, wK) {
+      if (QK) return QK(wK);
+      const iK = {
+        achKey: wK
       };
-      return Vh.c.makeSocialApiRequest("/social/get-achievement-friends", hh, Bh).then((hh => hh.achFriends))
+      return aK.e.makeSocialApiRequest("/social/get-achievement-friends", KK, iK).then((KK => KK.achFriends))
     }
   },
-  44958: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      b: () => nh,
-      d: () => oh,
-      g: () => Wh
+  44990: (KK, wK, iK) => {
+    iK.d(wK, {
+      d: () => WK,
+      h: () => UK,
+      j: () => vK
     });
-    var xh = Bh(52),
-      Vh = Bh(42542),
-      kh = Bh(44869),
-      Oh = Bh(44953),
-      vh = Bh(44966),
-      Zh = Bh(44923),
-      Rh = Bh(44969);
-    const nh = {
-        saveShowcase: vh.b,
-        claim: Oh.e
+    var pK = iK(59),
+      aK = iK(42516),
+      AK = iK(44889),
+      XK = iK(44985),
+      VK = iK(44992),
+      rK = iK(44958),
+      QK = iK(45001);
+    const WK = {
+        saveShowcase: VK.e,
+        claim: XK.d
       },
-      oh = {
+      UK = {
         achAll: !0
       };
 
-    function Wh(hh, bh) {
-      const [Bh, Oh] = (0, xh.useState)(null), vh = (0, xh.useRef)(hh);
-      (0, xh.useEffect)((() => {
-        vh.current = hh
-      }), [hh]);
-      const nh = (0, Rh.d)(),
-        oh = (0, xh.useMemo)((() => {
-          var bh;
-          if (null === hh || void 0 === hh || !hh.achView || !hh.achAll) return null;
-          const xh = (null === Bh || void 0 === Bh ? void 0 : Bh.over) === hh ? Bh : null,
-            Oh = null === (bh = hh.achOwnClaimable) || void 0 === bh ? void 0 : bh.filter((hh => !(null !== xh && void 0 !== xh && xh.claimed.includes(hh))));
-          let vh;
-          if (Oh && hh.achOwnAll) vh = function(hh, bh, Bh, xh) {
-            var Oh;
-            const vh = {
-              ...bh.achClaims
+    function vK(KK, wK) {
+      const [iK, XK] = (0, pK.useState)(null), VK = (0, pK.useRef)(KK);
+      (0, pK.useEffect)((() => {
+        VK.current = KK
+      }), [KK]);
+      const WK = (0, QK.b)(),
+        UK = (0, pK.useMemo)((() => {
+          var wK;
+          if (null === KK || void 0 === KK || !KK.achView || !KK.achAll) return null;
+          const pK = (null === iK || void 0 === iK ? void 0 : iK.over) === KK ? iK : null,
+            XK = null === (wK = KK.achOwnClaimable) || void 0 === wK ? void 0 : wK.filter((KK => !(null !== pK && void 0 !== pK && pK.claimed.includes(KK))));
+          let VK;
+          if (XK && KK.achOwnAll) VK = function(KK, wK, iK, pK) {
+            var XK;
+            const VK = {
+              ...wK.achClaims
             };
-            for (const Vh of Object.keys(bh.achUnlocks)) Object.hasOwn(vh, Vh) || Bh.includes(Vh) || (vh[Vh] = 0);
-            return (0, kh.e)({
-              hasRecord: (null !== (Oh = hh.achView.achXp) && void 0 !== Oh ? Oh : 0) > 0 || Object.keys(bh.achUnlocks).length > 0,
-              releasedScopes: hh.achReleasedScopes,
+            for (const aK of Object.keys(wK.achUnlocks)) Object.hasOwn(VK, aK) || iK.includes(aK) || (VK[aK] = 0);
+            return (0, AK.d)({
+              hasRecord: (null !== (XK = KK.achView.achXp) && void 0 !== XK ? XK : 0) > 0 || Object.keys(wK.achUnlocks).length > 0,
+              releasedScopes: KK.achReleasedScopes,
               scopes: [],
               rewardScopes: [],
-              unlocks: bh.achUnlocks,
-              claims: vh,
-              counters: bh.achCounters,
-              showcase: hh.achView.achShowcase,
+              unlocks: wK.achUnlocks,
+              claims: VK,
+              counters: wK.achCounters,
+              showcase: KK.achView.achShowcase,
               creatorGames: [],
               creatorSet: null,
               companions: {}
-            }, Vh.e, xh)
-          }(hh, hh.achOwnAll, Oh, nh);
+            }, aK.e, pK)
+          }(KK, KK.achOwnAll, XK, WK);
           else {
-            const bh = (0, Zh.c)(hh.achView, hh.achAll, hh.achReleasedScopes);
-            vh = Oh ? function(hh, bh, Bh) {
-              const xh = {
-                ...hh.claims
+            const wK = (0, rK.e)(KK.achView, KK.achAll, KK.achReleasedScopes);
+            VK = XK ? function(KK, wK, iK) {
+              const pK = {
+                ...KK.claims
               };
-              for (const Vh of bh) delete xh[Vh];
-              const kh = bh.filter((hh => Vh.e.givesClaimAt(hh, Bh))),
-                Oh = kh.filter((hh => Vh.e.isClaimableIn(hh, [])));
+              for (const aK of wK) delete pK[aK];
+              const AK = wK.filter((KK => aK.e.givesClaimAt(KK, iK))),
+                XK = AK.filter((KK => aK.e.isClaimableIn(KK, [])));
               return {
-                ...hh,
-                hasRecord: hh.xp > 0 || Object.keys(hh.unlocks).length > 0,
-                claims: xh,
-                unclaimed: kh,
-                claimable: Oh
+                ...KK,
+                hasRecord: KK.xp > 0 || Object.keys(KK.unlocks).length > 0,
+                claims: pK,
+                unclaimed: AK,
+                claimable: XK
               }
-            }(bh, Oh, nh) : bh
+            }(wK, XK, WK) : wK
           }
-          return null !== xh && void 0 !== xh && xh.showcase ? {
-            ...vh,
-            showcase: xh.showcase
-          } : vh
-        }), [hh, Bh, nh]);
-      if (!bh) return {
-        snapshot: oh,
+          return null !== pK && void 0 !== pK && pK.showcase ? {
+            ...VK,
+            showcase: pK.showcase
+          } : VK
+        }), [KK, iK, WK]);
+      if (!wK) return {
+        snapshot: UK,
         saveShowcase: null,
         claims: null
       };
-      const Wh = hh => {
-          const bh = vh.current;
-          bh && Oh((Bh => hh((null === Bh || void 0 === Bh ? void 0 : Bh.over) === bh ? Bh : {
-            over: bh,
+      const vK = KK => {
+          const wK = VK.current;
+          wK && XK((iK => KK((null === iK || void 0 === iK ? void 0 : iK.over) === wK ? iK : {
+            over: wK,
             showcase: null,
             claimed: []
           })))
         },
-        Th = async hh => {
-          if (hh.length > 0) {
-            const Bh = await bh.claim(hh);
-            Wh((hh => ({
-              ...hh,
-              claimed: [...hh.claimed, ...Bh]
+        sK = async KK => {
+          if (KK.length > 0) {
+            const iK = await wK.claim(KK);
+            vK((KK => ({
+              ...KK,
+              claimed: [...KK.claimed, ...iK]
             })))
           }
         };
       return {
-        snapshot: oh,
-        saveShowcase: async hh => {
-          const Bh = await bh.saveShowcase(hh);
-          Wh((hh => ({
-            ...hh,
-            showcase: Bh
+        snapshot: UK,
+        saveShowcase: async KK => {
+          const iK = await wK.saveShowcase(KK);
+          vK((KK => ({
+            ...KK,
+            showcase: iK
           })))
         },
         claims: {
-          claim: Th,
+          claim: sK,
           claimAll: () => {
-            var hh;
-            return Th(null !== (hh = null === oh || void 0 === oh ? void 0 : oh.claimable) && void 0 !== hh ? hh : [])
+            var KK;
+            return sK(null !== (KK = null === UK || void 0 === UK ? void 0 : UK.claimable) && void 0 !== KK ? KK : [])
           }
         }
       }
     }
   },
-  44969: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => Oh
+  45001: (KK, wK, iK) => {
+    iK.d(wK, {
+      b: () => XK
     });
-    var xh = Bh(52),
-      Vh = Bh(44898),
-      kh = Bh(5157);
+    var pK = iK(59),
+      aK = iK(44930),
+      AK = iK(5300);
 
-    function Oh() {
-      const [hh, bh] = (0, xh.useState)(kh.C);
-      return (0, xh.useEffect)((() => (0, Vh.e)((() => {
-        bh((0, kh.C)())
-      }))), []), hh
+    function XK() {
+      const [KK, wK] = (0, pK.useState)(AK.B);
+      return (0, pK.useEffect)((() => (0, aK.b)((() => {
+        wK((0, AK.B)())
+      }))), []), KK
     }
   },
-  44987: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => Vh
+  45012: (KK, wK, iK) => {
+    iK.d(wK, {
+      c: () => aK
     });
-    var xh = Bh(52);
+    var pK = iK(59);
 
-    function Vh(hh) {
+    function aK(KK) {
       let {
-        pages: bh,
-        bodyRef: Bh,
-        innerRef: Vh,
-        tabsRef: kh,
-        mountedCount: Oh,
-        lastMounted: vh,
-        placeFocused: Zh
-      } = hh;
-      const Rh = (0, xh.useRef)(new Map),
-        [nh, oh] = (0, xh.useState)(null),
-        Wh = (0, xh.useRef)(nh),
-        Th = (0, xh.useRef)(0),
-        [Hh, th] = (0, xh.useState)(bh[0]),
-        fh = null !== nh && void 0 !== nh ? nh : bh.includes(Hh) ? Hh : bh[0],
-        Xh = (0, xh.useRef)(Zh);
-      Xh.current = Zh;
-      const Kh = hh => {
-          Wh.current = hh, oh(hh)
+        pages: wK,
+        bodyRef: iK,
+        innerRef: aK,
+        tabsRef: AK,
+        mountedCount: XK,
+        lastMounted: VK,
+        placeFocused: rK
+      } = KK;
+      const QK = (0, pK.useRef)(new Map),
+        [WK, UK] = (0, pK.useState)(null),
+        vK = (0, pK.useRef)(WK),
+        sK = (0, pK.useRef)(0),
+        [jK, tK] = (0, pK.useState)(wK[0]),
+        RK = null !== WK && void 0 !== WK ? WK : wK.includes(jK) ? jK : wK[0],
+        cK = (0, pK.useRef)(rK);
+      cK.current = rK;
+      const PK = KK => {
+          vK.current = KK, UK(KK)
         },
-        mh = hh => {
-          var bh;
-          const xh = Bh.current,
-            Vh = Rh.current.get(hh);
-          void 0 !== Vh && (!0 !== (null === (bh = Xh.current) || void 0 === bh ? void 0 : bh.call(Xh, Vh)) && (null === Vh.previousElementSibling ? xh.scrollTop = 0 : Vh.scrollIntoView({
+        uK = KK => {
+          var wK;
+          const pK = iK.current,
+            aK = QK.current.get(KK);
+          void 0 !== aK && (!0 !== (null === (wK = cK.current) || void 0 === wK ? void 0 : wK.call(cK, aK)) && (null === aK.previousElementSibling ? pK.scrollTop = 0 : aK.scrollIntoView({
             block: "start"
-          })), Th.current = xh.scrollTop)
+          })), sK.current = pK.scrollTop)
         },
-        wh = () => {
-          null !== Wh.current && mh(Wh.current)
+        YK = () => {
+          null !== vK.current && uK(vK.current)
         },
-        lh = () => {
-          const hh = Bh.current,
-            xh = hh.getBoundingClientRect().top,
-            Vh = bh.map((hh => {
-              var bh, Bh;
-              return (null !== (bh = null === (Bh = Rh.current.get(hh)) || void 0 === Bh ? void 0 : Bh.getBoundingClientRect().top) && void 0 !== bh ? bh : 1 / 0) - xh
+        qK = () => {
+          const KK = iK.current,
+            pK = KK.getBoundingClientRect().top,
+            aK = wK.map((KK => {
+              var wK, iK;
+              return (null !== (wK = null === (iK = QK.current.get(KK)) || void 0 === iK ? void 0 : iK.getBoundingClientRect().top) && void 0 !== wK ? wK : 1 / 0) - pK
             })),
-            kh = null === vh && hh.scrollTop + hh.clientHeight >= hh.scrollHeight - 1;
-          th(bh[function(hh, bh) {
-            if (bh) return hh.length - 1;
-            const Bh = hh.findLastIndex((hh => hh <= 1));
-            return Math.max(0, Bh)
-          }(Vh, kh)])
+            AK = null === VK && KK.scrollTop + KK.clientHeight >= KK.scrollHeight - 1;
+          tK(wK[function(KK, wK) {
+            if (wK) return KK.length - 1;
+            const iK = KK.findLastIndex((KK => KK <= 1));
+            return Math.max(0, iK)
+          }(aK, AK)])
         },
-        Ch = () => {
-          null !== Wh.current && (Kh(null), lh())
+        gK = () => {
+          null !== vK.current && (PK(null), qK())
         };
-      (0, xh.useLayoutEffect)((() => {
-        null === Wh.current || bh.includes(Wh.current) || Ch()
-      })), (0, xh.useLayoutEffect)((() => {
-        const hh = Wh.current;
-        null !== hh && (null === vh || bh.indexOf(vh) < bh.indexOf(hh)) && mh(hh)
-      }), [Oh]), (0, xh.useEffect)((() => {
-        const hh = new ResizeObserver(wh);
-        return hh.observe(Bh.current), hh.observe(Vh.current), () => {
-          hh.disconnect()
+      (0, pK.useLayoutEffect)((() => {
+        null === vK.current || wK.includes(vK.current) || gK()
+      })), (0, pK.useLayoutEffect)((() => {
+        const KK = vK.current;
+        null !== KK && (null === VK || wK.indexOf(VK) < wK.indexOf(KK)) && uK(KK)
+      }), [XK]), (0, pK.useEffect)((() => {
+        const KK = new ResizeObserver(YK);
+        return KK.observe(iK.current), KK.observe(aK.current), () => {
+          KK.disconnect()
         }
       }), []);
-      const ih = (0, xh.useRef)(new Map);
+      const IK = (0, pK.useRef)(new Map);
       return {
-        lit: fh,
-        held: nh,
-        jumpTo: hh => {
-          Kh(hh), mh(hh)
+        lit: RK,
+        held: WK,
+        jumpTo: KK => {
+          PK(KK), uK(KK)
         },
-        placeHeld: wh,
-        sectionRef: hh => {
-          let bh = ih.current.get(hh);
-          return void 0 === bh && (bh = bh => {
-            bh ? Rh.current.set(hh, bh) : Rh.current.delete(hh)
-          }, ih.current.set(hh, bh)), bh
+        placeHeld: YK,
+        sectionRef: KK => {
+          let wK = IK.current.get(KK);
+          return void 0 === wK && (wK = wK => {
+            wK ? QK.current.set(KK, wK) : QK.current.delete(KK)
+          }, IK.current.set(KK, wK)), wK
         },
         scrollerProps: {
           onScroll: () => {
-            null === Wh.current ? lh() : Math.abs(Bh.current.scrollTop - Th.current) > 1 && Ch()
+            null === vK.current ? qK() : Math.abs(iK.current.scrollTop - sK.current) > 1 && gK()
           },
-          onClick: hh => {
-            var bh;
-            null !== (bh = kh.current) && void 0 !== bh && bh.contains(hh.target) || Ch()
+          onClick: KK => {
+            var wK;
+            null !== (wK = AK.current) && void 0 !== wK && wK.contains(KK.target) || gK()
           },
-          onFocus: hh => {
-            var bh;
-            const Bh = null === Wh.current ? null : Rh.current.get(Wh.current);
-            !Bh || Bh.contains(hh.target) || null !== (bh = kh.current) && void 0 !== bh && bh.contains(hh.target) || Ch()
+          onFocus: KK => {
+            var wK;
+            const iK = null === vK.current ? null : QK.current.get(vK.current);
+            !iK || iK.contains(KK.target) || null !== (wK = AK.current) && void 0 !== wK && wK.contains(KK.target) || gK()
           }
         }
       }
@@ -2204,4 +2204,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const KK in modules) Object.freeze(modules[KK]);

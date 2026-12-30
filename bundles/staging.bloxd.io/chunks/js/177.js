@@ -1,20 +1,20 @@
 export const id = 177;
 export const ids = [177];
 export const modules = {
-  43695: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      emptyColumnHeight: () => mh,
-      loadHeatmapSchematic: () => wh,
-      readSchematicBlocks: () => lh
+  43706: (KK, wK, iK) => {
+    iK.r(wK), iK.d(wK, {
+      emptyColumnHeight: () => uK,
+      loadHeatmapSchematic: () => YK,
+      readSchematicBlocks: () => qK
     });
-    var xh = Bh(4111),
-      Vh = Bh.n(xh),
-      kh = Bh(4069),
-      Oh = Bh(43702),
-      vh = Bh(889),
-      Zh = Bh(10287),
-      Rh = Bh(43713);
-    const nh = [{
+    var pK = iK(4218),
+      aK = iK.n(pK),
+      AK = iK(4184),
+      XK = iK(43714),
+      VK = iK(866),
+      rK = iK(10591),
+      QK = iK(43725);
+    const WK = [{
         name: "x",
         type: "int"
       }, {
@@ -24,20 +24,20 @@ export const modules = {
         name: "z",
         type: "int"
       }],
-      oh = [{
+      UK = [{
         name: "name",
         type: "string"
       }, {
         name: "startOffset",
         type: {
           type: "record",
-          fields: nh
+          fields: WK
         }
       }, {
         name: "dimensions",
         type: {
           type: "record",
-          fields: nh
+          fields: WK
         }
       }, {
         name: "chunkData",
@@ -45,26 +45,26 @@ export const modules = {
           type: "array",
           items: {
             type: "record",
-            fields: [...nh, {
+            fields: [...WK, {
               name: "rle",
               type: "bytes"
             }]
           }
         }
       }],
-      Wh = Vh().Type.forSchema({
+      vK = aK().Type.forSchema({
         type: "record",
-        fields: oh
+        fields: UK
       }),
-      Th = Vh().Type.forSchema({
+      sK = aK().Type.forSchema({
         type: "record",
-        fields: [...oh, {
+        fields: [...UK, {
           name: "blockData",
           type: {
             type: "array",
             items: {
               type: "record",
-              fields: [...nh, {
+              fields: [...WK, {
                 name: "data",
                 type: "bytes"
               }]
@@ -74,309 +74,309 @@ export const modules = {
           name: "pasteOffset",
           type: {
             type: "record",
-            fields: nh
+            fields: WK
           }
         }]
       }),
-      Hh = 2,
-      th = 6,
-      fh = 16,
-      Xh = 4096,
-      Kh = vh.l.KW,
-      mh = -2147483648;
-    async function wh(hh) {
-      const bh = await (0, Rh.d)(),
-        Bh = await lh(new Uint8Array(await hh.arrayBuffer()), (hh => bh.get(hh)));
+      jK = 2,
+      tK = 6,
+      RK = 16,
+      cK = 4096,
+      PK = VK.k.TU,
+      uK = -2147483648;
+    async function YK(KK) {
+      const wK = await (0, QK.d)(),
+        iK = await qK(new Uint8Array(await KK.arrayBuffer()), (KK => wK.get(KK)));
       return {
-        surface: Bh.surface,
-        topDown: ih(Bh.columnTops)
+        surface: iK.surface,
+        topDown: IK(iK.columnTops)
       }
     }
-    async function lh(hh, bh) {
-      var Bh;
-      if (hh.byteLength < 4) throw new Error("The file is too short to be a schematic.");
-      const xh = new DataView(hh.buffer, hh.byteOffset, hh.byteLength).getUint32(0, !0);
-      if (xh > th) throw new Error("The file isn't a schematic this version of Bloxd can read.");
-      const Vh = (xh >= Hh ? Th : Wh).decode(kh.vW.from(hh.subarray(4)), 0).value;
-      if (!Vh) throw new Error("The file isn't a schematic.");
-      if (0 === Vh.chunkData.length) throw new Error("The schematic has no blocks in it.");
-      const vh = null !== (Bh = Vh.pasteOffset) && void 0 !== Bh ? Bh : {
+    async function qK(KK, wK) {
+      var iK;
+      if (KK.byteLength < 4) throw new Error("The file is too short to be a schematic.");
+      const pK = new DataView(KK.buffer, KK.byteOffset, KK.byteLength).getUint32(0, !0);
+      if (pK > tK) throw new Error("The file isn't a schematic this version of Bloxd can read.");
+      const aK = (pK >= jK ? sK : vK).decode(AK.dU.from(KK.subarray(4)), 0).value;
+      if (!aK) throw new Error("The file isn't a schematic.");
+      if (0 === aK.chunkData.length) throw new Error("The schematic has no blocks in it.");
+      const VK = null !== (iK = aK.pasteOffset) && void 0 !== iK ? iK : {
           x: 0,
           y: 0,
           z: 0
         },
-        Zh = [vh.x, vh.y, vh.z].map((hh => Math.floor(hh / Kh))),
-        Rh = Vh.chunkData.map((hh => ({
-          x: hh.x + Zh[0],
-          y: hh.y + Zh[1],
-          z: hh.z + Zh[2],
-          rle: hh.rle
+        rK = [VK.x, VK.y, VK.z].map((KK => Math.floor(KK / PK))),
+        QK = aK.chunkData.map((KK => ({
+          x: KK.x + rK[0],
+          y: KK.y + rK[1],
+          z: KK.z + rK[2],
+          rle: KK.rle
         }))),
-        nh = new Map;
-      for (const [kh, Wh] of Rh.entries()) {
-        const hh = new Uint16Array(Kh ** 3);
-        Oh.decode(Wh.rle, hh), nh.set(`${Wh.x},${Wh.y},${Wh.z}`, hh), kh % fh === fh - 1 && await Yh()
+        WK = new Map;
+      for (const [AK, vK] of QK.entries()) {
+        const KK = new Uint16Array(PK ** 3);
+        XK.decode(vK.rle, KK), WK.set(`${vK.x},${vK.y},${vK.z}`, KK), AK % RK === RK - 1 && await LK()
       }
-      const oh = (hh, bh, Bh) => hh * Kh * Kh + bh * Kh + Bh,
-        Xh = (hh, bh, Bh) => {
-          var xh, Vh;
-          const kh = Math.floor(hh / Kh),
-            Oh = Math.floor(bh / Kh),
-            vh = Math.floor(Bh / Kh);
-          return null !== (xh = null === (Vh = nh.get(`${kh},${Oh},${vh}`)) || void 0 === Vh ? void 0 : Vh[oh(hh - kh * Kh, bh - Oh * Kh, Bh - vh * Kh)]) && void 0 !== xh ? xh : 0
+      const UK = (KK, wK, iK) => KK * PK * PK + wK * PK + iK,
+        cK = (KK, wK, iK) => {
+          var pK, aK;
+          const AK = Math.floor(KK / PK),
+            XK = Math.floor(wK / PK),
+            VK = Math.floor(iK / PK);
+          return null !== (pK = null === (aK = WK.get(`${AK},${XK},${VK}`)) || void 0 === aK ? void 0 : aK[UK(KK - AK * PK, wK - XK * PK, iK - VK * PK)]) && void 0 !== pK ? pK : 0
         },
-        wh = new Map,
-        lh = [],
-        ih = [];
-      for (const [kh, Oh] of Rh.entries()) {
-        const hh = nh.get(`${Oh.x},${Oh.y},${Oh.z}`),
-          Bh = [Oh.x * Kh, Oh.y * Kh, Oh.z * Kh],
-          xh = (bh, xh, Vh) => bh < 0 || xh < 0 || Vh < 0 || bh >= Kh || xh >= Kh || Vh >= Kh ? Xh(Bh[0] + bh, Bh[1] + xh, Bh[2] + Vh) : hh[oh(bh, xh, Vh)],
-          Vh = `${Oh.x},${Oh.z}`;
-        let vh = wh.get(Vh);
-        void 0 === vh && (vh = {
-          chunkX: Oh.x,
-          chunkZ: Oh.z,
-          heights: new Int32Array(Kh * Kh).fill(mh),
-          colours: new Uint8Array(Kh * Kh * 3)
-        }, wh.set(Vh, vh));
-        for (let kh = 0; kh < Kh; kh++)
-          for (let Vh = 0; Vh < Kh; Vh++)
-            for (let Oh = 0; Oh < Kh; Oh++) {
-              const Zh = hh[oh(kh, Vh, Oh)];
-              if (0 === Zh) continue;
-              const Rh = Bh[0] + kh,
-                nh = Bh[1] + Vh,
-                Wh = Bh[2] + Oh,
-                Th = bh(Zh);
-              if (null === Th) continue;
-              const Hh = Oh * Kh + kh;
-              nh > vh.heights[Hh] && (vh.heights[Hh] = nh, vh.colours.set(Th, 3 * Hh));
-              !Ch(Zh) && (Ch(xh(kh + 1, Vh, Oh)) || Ch(xh(kh - 1, Vh, Oh)) || Ch(xh(kh, Vh + 1, Oh)) || Ch(xh(kh, Vh - 1, Oh)) || Ch(xh(kh, Vh, Oh + 1)) || Ch(xh(kh, Vh, Oh - 1))) && (lh.push(Rh, nh, Wh), ih.push(Th[0], Th[1], Th[2]))
+        YK = new Map,
+        qK = [],
+        IK = [];
+      for (const [AK, XK] of QK.entries()) {
+        const KK = WK.get(`${XK.x},${XK.y},${XK.z}`),
+          iK = [XK.x * PK, XK.y * PK, XK.z * PK],
+          pK = (wK, pK, aK) => wK < 0 || pK < 0 || aK < 0 || wK >= PK || pK >= PK || aK >= PK ? cK(iK[0] + wK, iK[1] + pK, iK[2] + aK) : KK[UK(wK, pK, aK)],
+          aK = `${XK.x},${XK.z}`;
+        let VK = YK.get(aK);
+        void 0 === VK && (VK = {
+          chunkX: XK.x,
+          chunkZ: XK.z,
+          heights: new Int32Array(PK * PK).fill(uK),
+          colours: new Uint8Array(PK * PK * 3)
+        }, YK.set(aK, VK));
+        for (let AK = 0; AK < PK; AK++)
+          for (let aK = 0; aK < PK; aK++)
+            for (let XK = 0; XK < PK; XK++) {
+              const rK = KK[UK(AK, aK, XK)];
+              if (0 === rK) continue;
+              const QK = iK[0] + AK,
+                WK = iK[1] + aK,
+                vK = iK[2] + XK,
+                sK = wK(rK);
+              if (null === sK) continue;
+              const jK = XK * PK + AK;
+              WK > VK.heights[jK] && (VK.heights[jK] = WK, VK.colours.set(sK, 3 * jK));
+              !gK(rK) && (gK(pK(AK + 1, aK, XK)) || gK(pK(AK - 1, aK, XK)) || gK(pK(AK, aK + 1, XK)) || gK(pK(AK, aK - 1, XK)) || gK(pK(AK, aK, XK + 1)) || gK(pK(AK, aK, XK - 1))) && (qK.push(QK, WK, vK), IK.push(sK[0], sK[1], sK[2]))
             }
-        kh % fh === fh - 1 && await Yh()
+        AK % RK === RK - 1 && await LK()
       }
-      if (0 === lh.length) throw new Error("The schematic has no blocks in it.");
+      if (0 === qK.length) throw new Error("The schematic has no blocks in it.");
       return {
-        name: Vh.name,
+        name: aK.name,
         surface: {
-          positions: Int32Array.from(lh),
-          colours: Uint8Array.from(ih),
-          count: lh.length / 3
+          positions: Int32Array.from(qK),
+          colours: Uint8Array.from(IK),
+          count: qK.length / 3
         },
-        columnTops: [...wh.values()]
+        columnTops: [...YK.values()]
       }
     }
 
-    function Ch(hh) {
-      if (0 === hh) return !0;
-      const bh = Zh.l[hh];
-      return void 0 === bh || bh.DW || bh.transTex || !1 === bh.solid
+    function gK(KK) {
+      if (0 === KK) return !0;
+      const wK = rK.k[KK];
+      return void 0 === wK || wK.hv || wK.transTex || !1 === wK.solid
     }
 
-    function ih(hh) {
-      let bh = 1 / 0,
-        Bh = -1 / 0,
-        xh = 1 / 0,
-        Vh = -1 / 0;
+    function IK(KK) {
+      let wK = 1 / 0,
+        iK = -1 / 0,
+        pK = 1 / 0,
+        aK = -1 / 0;
       for (const {
-          chunkX: Hh,
-          chunkZ: th,
-          heights: fh
+          chunkX: jK,
+          chunkZ: tK,
+          heights: RK
         }
-        of hh) fh.forEach(((hh, kh) => {
-        if (hh === mh) return;
-        const Oh = Hh * Kh + kh % Kh,
-          vh = th * Kh + Math.floor(kh / Kh);
-        bh = Math.min(bh, Oh), Bh = Math.max(Bh, Oh), xh = Math.min(xh, vh), Vh = Math.max(Vh, vh)
+        of KK) RK.forEach(((KK, AK) => {
+        if (KK === uK) return;
+        const XK = jK * PK + AK % PK,
+          VK = tK * PK + Math.floor(AK / PK);
+        wK = Math.min(wK, XK), iK = Math.max(iK, XK), pK = Math.min(pK, VK), aK = Math.max(aK, VK)
       }));
-      const kh = Bh - bh + 1,
-        Oh = Vh - xh + 1,
-        vh = Math.max(1, Math.ceil(kh / Xh), Math.ceil(Oh / Xh)),
-        Zh = Math.ceil(kh / vh),
-        Rh = Math.ceil(Oh / vh),
-        nh = document.createElement("canvas");
-      nh.width = Zh, nh.height = Rh;
-      const oh = nh.getContext("2d");
-      if (!oh) throw new Error("Couldn't draw the schematic from above.");
-      const Wh = oh.createImageData(Zh, Rh),
-        Th = new Int32Array(Zh * Rh).fill(mh);
+      const AK = iK - wK + 1,
+        XK = aK - pK + 1,
+        VK = Math.max(1, Math.ceil(AK / cK), Math.ceil(XK / cK)),
+        rK = Math.ceil(AK / VK),
+        QK = Math.ceil(XK / VK),
+        WK = document.createElement("canvas");
+      WK.width = rK, WK.height = QK;
+      const UK = WK.getContext("2d");
+      if (!UK) throw new Error("Couldn't draw the schematic from above.");
+      const vK = UK.createImageData(rK, QK),
+        sK = new Int32Array(rK * QK).fill(uK);
       for (const {
-          chunkX: Hh,
-          chunkZ: th,
-          heights: fh,
-          colours: Xh
+          chunkX: jK,
+          chunkZ: tK,
+          heights: RK,
+          colours: cK
         }
-        of hh) fh.forEach(((hh, bh) => {
-        const Vh = Hh * Kh + bh % Kh,
-          kh = th * Kh + Math.floor(bh / Kh),
-          Oh = Math.floor((kh - xh) / vh) * Zh + Math.floor((Bh - Vh) / vh);
-        hh === mh || hh <= Th[Oh] || (Th[Oh] = hh, Wh.data.set(Xh.subarray(3 * bh, 3 * bh + 3), 4 * Oh), Wh.data[4 * Oh + 3] = 255)
+        of KK) RK.forEach(((KK, wK) => {
+        const aK = jK * PK + wK % PK,
+          AK = tK * PK + Math.floor(wK / PK),
+          XK = Math.floor((AK - pK) / VK) * rK + Math.floor((iK - aK) / VK);
+        KK === uK || KK <= sK[XK] || (sK[XK] = KK, vK.data.set(cK.subarray(3 * wK, 3 * wK + 3), 4 * XK), vK.data[4 * XK + 3] = 255)
       }));
-      return oh.putImageData(Wh, 0, 0), {
-        maxX: Bh,
-        minZ: xh,
-        width: Zh * vh,
-        depth: Rh * vh,
-        canvas: nh
+      return UK.putImageData(vK, 0, 0), {
+        maxX: iK,
+        minZ: pK,
+        width: rK * VK,
+        depth: QK * VK,
+        canvas: WK
       }
     }
 
-    function Yh() {
-      return new Promise((hh => {
-        setTimeout(hh, 0)
+    function LK() {
+      return new Promise((KK => {
+        setTimeout(KK, 0)
       }))
     }
   },
-  43713: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => Vh
+  43725: (KK, wK, iK) => {
+    iK.d(wK, {
+      d: () => aK
     });
-    var xh = Bh(43718);
-    async function Vh() {
+    var pK = iK(43733);
+    async function aK() {
       const {
-        averageColors: hh
-      } = await Bh.e(9).then((() => Bh(40021)));
-      return new xh.e(hh)
+        averageColors: KK
+      } = await iK.e(9).then((() => iK(40069)));
+      return new pK.b(KK)
     }
   },
-  43718: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => vh,
-      g: () => Oh
+  43733: (KK, wK, iK) => {
+    iK.d(wK, {
+      b: () => VK,
+      e: () => XK
     });
-    var xh = Bh(10287);
-    const Vh = {
+    var pK = iK(10591);
+    const aK = {
         Water: [63, 118, 228],
         Lava: [232, 110, 30]
       },
-      kh = [150, 150, 150],
-      Oh = -2147483648;
-    class vh {
-      constructor(hh) {
-        this.averages = hh, this.byId = new Map
+      AK = [150, 150, 150],
+      XK = -2147483648;
+    class VK {
+      constructor(KK) {
+        this.averages = KK, this.byId = new Map
       }
-      get(hh) {
-        var bh, Bh, Oh, vh, Zh;
-        const Rh = this.byId.get(hh);
-        if (void 0 !== Rh) return Rh;
-        const nh = null !== (bh = null === (Bh = xh.l[hh]) || void 0 === Bh ? void 0 : Bh.name) && void 0 !== bh ? bh : "",
-          oh = nh.split("|")[0],
-          Wh = null !== (Oh = this.averages[nh]) && void 0 !== Oh ? Oh : this.averages[oh],
-          Th = null !== (vh = null !== (Zh = null === Wh || void 0 === Wh ? void 0 : Wh[0]) && void 0 !== Zh ? Zh : Vh[oh]) && void 0 !== vh ? vh : 0 === (null === Wh || void 0 === Wh ? void 0 : Wh.length) ? null : kh;
-        return this.byId.set(hh, Th), Th
+      get(KK) {
+        var wK, iK, XK, VK, rK;
+        const QK = this.byId.get(KK);
+        if (void 0 !== QK) return QK;
+        const WK = null !== (wK = null === (iK = pK.k[KK]) || void 0 === iK ? void 0 : iK.name) && void 0 !== wK ? wK : "",
+          UK = WK.split("|")[0],
+          vK = null !== (XK = this.averages[WK]) && void 0 !== XK ? XK : this.averages[UK],
+          sK = null !== (VK = null !== (rK = null === vK || void 0 === vK ? void 0 : vK[0]) && void 0 !== rK ? rK : aK[UK]) && void 0 !== VK ? VK : 0 === (null === vK || void 0 === vK ? void 0 : vK.length) ? null : AK;
+        return this.byId.set(KK, sK), sK
       }
       getDrawnIds() {
-        const hh = new Uint8Array(65536);
-        for (let bh = 1; bh < 65536; bh++) void 0 !== xh.l[bh] && null !== this.get(bh) && (hh[bh] = 1);
-        return hh
+        const KK = new Uint8Array(65536);
+        for (let wK = 1; wK < 65536; wK++) void 0 !== pK.k[wK] && null !== this.get(wK) && (KK[wK] = 1);
+        return KK
       }
-      drawPixel(hh, bh, Bh, xh, Vh, kh) {
-        const vh = function(hh, bh, Bh) {
-            const xh = hh - bh + (hh - Bh);
-            return Math.max(.65, Math.min(1.2, .97 + .055 * xh))
-          }(xh, Vh === Oh ? xh : Vh, kh === Oh ? xh : kh),
-          Zh = this.get(Bh);
-        hh[bh] = Zh[0] * vh, hh[bh + 1] = Zh[1] * vh, hh[bh + 2] = Zh[2] * vh, hh[bh + 3] = 255
+      drawPixel(KK, wK, iK, pK, aK, AK) {
+        const VK = function(KK, wK, iK) {
+            const pK = KK - wK + (KK - iK);
+            return Math.max(.65, Math.min(1.2, .97 + .055 * pK))
+          }(pK, aK === XK ? pK : aK, AK === XK ? pK : AK),
+          rK = this.get(iK);
+        KK[wK] = rK[0] * VK, KK[wK + 1] = rK[1] * VK, KK[wK + 2] = rK[2] * VK, KK[wK + 3] = 255
       }
     }
   },
-  10422: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => Vh,
-      g: () => kh
+  10730: (KK, wK, iK) => {
+    iK.d(wK, {
+      b: () => aK,
+      f: () => AK
     });
-    var xh = Bh(10324);
-    const Vh = "Air",
-      kh = new xh.d(Vh, 0, "", (0, xh.m)(""))
+    var pK = iK(10646);
+    const aK = "Air",
+      AK = new pK.f(aK, 0, "", (0, pK.l)(""))
   },
-  43702: (hh, bh, Bh) => {
-    var xh = Bh(43708);
+  43714: (KK, wK, iK) => {
+    var pK = iK(43721);
 
-    function Vh(hh) {
-      for (var bh, Bh, Vh = 0, kh = hh.length, Oh = 0; Oh < hh.length;) {
-        for (bh = hh[Oh], Bh = 0; Oh < kh && hh[Oh] === bh;) ++Oh, ++Bh;
-        Vh += xh.log2(Bh) / 7 | 0, Vh += xh.log2(bh >>> 0) / 7 | 0, Vh += 2
+    function aK(KK) {
+      for (var wK, iK, aK = 0, AK = KK.length, XK = 0; XK < KK.length;) {
+        for (wK = KK[XK], iK = 0; XK < AK && KK[XK] === wK;) ++XK, ++iK;
+        aK += pK.log2(iK) / 7 | 0, aK += pK.log2(wK >>> 0) / 7 | 0, aK += 2
       }
-      return Vh
+      return aK
     }
-    bh.size = Vh, bh.encode = function(hh, bh) {
-      bh || (bh = new Uint8Array(Vh(hh)));
-      for (var Bh, xh, kh = 0, Oh = bh.length, vh = 0; vh < hh.length;) {
-        for (Bh = hh[vh], xh = 0; vh < hh.length && hh[vh] === Bh;) ++vh, ++xh;
-        for (; kh < Oh && xh >= 128;) bh[kh++] = 128 + (127 & xh), xh >>>= 7;
-        if (kh >= Oh) throw new Error("RLE buffer overflow");
-        for (bh[kh++] = xh, Bh >>>= 0; kh < Oh && Bh >= 128;) bh[kh++] = 128 + (127 & Bh), Bh >>>= 7;
-        if (kh >= Oh) throw new Error("RLE buffer overflow");
-        bh[kh++] = Bh
+    wK.size = aK, wK.encode = function(KK, wK) {
+      wK || (wK = new Uint8Array(aK(KK)));
+      for (var iK, pK, AK = 0, XK = wK.length, VK = 0; VK < KK.length;) {
+        for (iK = KK[VK], pK = 0; VK < KK.length && KK[VK] === iK;) ++VK, ++pK;
+        for (; AK < XK && pK >= 128;) wK[AK++] = 128 + (127 & pK), pK >>>= 7;
+        if (AK >= XK) throw new Error("RLE buffer overflow");
+        for (wK[AK++] = pK, iK >>>= 0; AK < XK && iK >= 128;) wK[AK++] = 128 + (127 & iK), iK >>>= 7;
+        if (AK >= XK) throw new Error("RLE buffer overflow");
+        wK[AK++] = iK
       }
-      return bh
-    }, bh.decode = function(hh, bh) {
-      for (var Bh, xh, Vh, kh, Oh = bh.length, vh = hh.length, Zh = 0, Rh = 0; Rh < vh;) {
-        for (Bh = 0, xh = 0; Rh < vh && hh[Rh] >= 128;) Bh += (127 & hh[Rh++]) << xh, xh += 7;
-        if (Bh += hh[Rh++] << xh, Rh >= vh) throw new Error("RLE buffer underrun");
-        if (Zh + Bh > Oh) throw new Error("Chunk buffer overflow");
-        for (Vh = 0, xh = 0; Rh < vh && hh[Rh] >= 128;) Vh += (127 & hh[Rh++]) << xh, xh += 7;
-        if (Rh >= vh) throw new Error("RLE buffer underrun");
-        for (Vh += hh[Rh++] << xh, kh = 0; kh < Bh; ++kh) bh[Zh++] = Vh
+      return wK
+    }, wK.decode = function(KK, wK) {
+      for (var iK, pK, aK, AK, XK = wK.length, VK = KK.length, rK = 0, QK = 0; QK < VK;) {
+        for (iK = 0, pK = 0; QK < VK && KK[QK] >= 128;) iK += (127 & KK[QK++]) << pK, pK += 7;
+        if (iK += KK[QK++] << pK, QK >= VK) throw new Error("RLE buffer underrun");
+        if (rK + iK > XK) throw new Error("Chunk buffer overflow");
+        for (aK = 0, pK = 0; QK < VK && KK[QK] >= 128;) aK += (127 & KK[QK++]) << pK, pK += 7;
+        if (QK >= VK) throw new Error("RLE buffer underrun");
+        for (aK += KK[QK++] << pK, AK = 0; AK < iK; ++AK) wK[rK++] = aK
       }
-      return bh
+      return wK
     }
   },
-  43708: (hh, bh) => {
-    function Bh(hh) {
-      var bh = 32;
-      return (hh &= -hh) && bh--, 65535 & hh && (bh -= 16), 16711935 & hh && (bh -= 8), 252645135 & hh && (bh -= 4), 858993459 & hh && (bh -= 2), 1431655765 & hh && (bh -= 1), bh
+  43721: (KK, wK) => {
+    function iK(KK) {
+      var wK = 32;
+      return (KK &= -KK) && wK--, 65535 & KK && (wK -= 16), 16711935 & KK && (wK -= 8), 252645135 & KK && (wK -= 4), 858993459 & KK && (wK -= 2), 1431655765 & KK && (wK -= 1), wK
     }
-    bh.INT_BITS = 32, bh.INT_MAX = 2147483647, bh.INT_MIN = -1 << 31, bh.sign = function(hh) {
-      return (hh > 0) - (hh < 0)
-    }, bh.abs = function(hh) {
-      var bh = hh >> 31;
-      return (hh ^ bh) - bh
-    }, bh.min = function(hh, bh) {
-      return bh ^ (hh ^ bh) & -(hh < bh)
-    }, bh.max = function(hh, bh) {
-      return hh ^ (hh ^ bh) & -(hh < bh)
-    }, bh.isPow2 = function(hh) {
-      return !(hh & hh - 1) && !!hh
-    }, bh.log2 = function(hh) {
-      var bh, Bh;
-      return bh = (hh > 65535) << 4, bh |= Bh = ((hh >>>= bh) > 255) << 3, bh |= Bh = ((hh >>>= Bh) > 15) << 2, (bh |= Bh = ((hh >>>= Bh) > 3) << 1) | (hh >>>= Bh) >> 1
-    }, bh.log10 = function(hh) {
-      return hh >= 1e9 ? 9 : hh >= 1e8 ? 8 : hh >= 1e7 ? 7 : hh >= 1e6 ? 6 : hh >= 1e5 ? 5 : hh >= 1e4 ? 4 : hh >= 1e3 ? 3 : hh >= 100 ? 2 : hh >= 10 ? 1 : 0
-    }, bh.popCount = function(hh) {
-      return 16843009 * ((hh = (858993459 & (hh -= hh >>> 1 & 1431655765)) + (hh >>> 2 & 858993459)) + (hh >>> 4) & 252645135) >>> 24
-    }, bh.countTrailingZeros = Bh, bh.nextPow2 = function(hh) {
-      return hh += 0 === hh, --hh, hh |= hh >>> 1, hh |= hh >>> 2, hh |= hh >>> 4, hh |= hh >>> 8, (hh |= hh >>> 16) + 1
-    }, bh.prevPow2 = function(hh) {
-      return hh |= hh >>> 1, hh |= hh >>> 2, hh |= hh >>> 4, hh |= hh >>> 8, (hh |= hh >>> 16) - (hh >>> 1)
-    }, bh.parity = function(hh) {
-      return hh ^= hh >>> 16, hh ^= hh >>> 8, hh ^= hh >>> 4, 27030 >>> (hh &= 15) & 1
+    wK.INT_BITS = 32, wK.INT_MAX = 2147483647, wK.INT_MIN = -1 << 31, wK.sign = function(KK) {
+      return (KK > 0) - (KK < 0)
+    }, wK.abs = function(KK) {
+      var wK = KK >> 31;
+      return (KK ^ wK) - wK
+    }, wK.min = function(KK, wK) {
+      return wK ^ (KK ^ wK) & -(KK < wK)
+    }, wK.max = function(KK, wK) {
+      return KK ^ (KK ^ wK) & -(KK < wK)
+    }, wK.isPow2 = function(KK) {
+      return !(KK & KK - 1) && !!KK
+    }, wK.log2 = function(KK) {
+      var wK, iK;
+      return wK = (KK > 65535) << 4, wK |= iK = ((KK >>>= wK) > 255) << 3, wK |= iK = ((KK >>>= iK) > 15) << 2, (wK |= iK = ((KK >>>= iK) > 3) << 1) | (KK >>>= iK) >> 1
+    }, wK.log10 = function(KK) {
+      return KK >= 1e9 ? 9 : KK >= 1e8 ? 8 : KK >= 1e7 ? 7 : KK >= 1e6 ? 6 : KK >= 1e5 ? 5 : KK >= 1e4 ? 4 : KK >= 1e3 ? 3 : KK >= 100 ? 2 : KK >= 10 ? 1 : 0
+    }, wK.popCount = function(KK) {
+      return 16843009 * ((KK = (858993459 & (KK -= KK >>> 1 & 1431655765)) + (KK >>> 2 & 858993459)) + (KK >>> 4) & 252645135) >>> 24
+    }, wK.countTrailingZeros = iK, wK.nextPow2 = function(KK) {
+      return KK += 0 === KK, --KK, KK |= KK >>> 1, KK |= KK >>> 2, KK |= KK >>> 4, KK |= KK >>> 8, (KK |= KK >>> 16) + 1
+    }, wK.prevPow2 = function(KK) {
+      return KK |= KK >>> 1, KK |= KK >>> 2, KK |= KK >>> 4, KK |= KK >>> 8, (KK |= KK >>> 16) - (KK >>> 1)
+    }, wK.parity = function(KK) {
+      return KK ^= KK >>> 16, KK ^= KK >>> 8, KK ^= KK >>> 4, 27030 >>> (KK &= 15) & 1
     };
-    var xh = new Array(256);
-    ! function(hh) {
-      for (var bh = 0; bh < 256; ++bh) {
-        var Bh = bh,
-          xh = bh,
-          Vh = 7;
-        for (Bh >>>= 1; Bh; Bh >>>= 1) xh <<= 1, xh |= 1 & Bh, --Vh;
-        hh[bh] = xh << Vh & 255
+    var pK = new Array(256);
+    ! function(KK) {
+      for (var wK = 0; wK < 256; ++wK) {
+        var iK = wK,
+          pK = wK,
+          aK = 7;
+        for (iK >>>= 1; iK; iK >>>= 1) pK <<= 1, pK |= 1 & iK, --aK;
+        KK[wK] = pK << aK & 255
       }
-    }(xh), bh.reverse = function(hh) {
-      return xh[255 & hh] << 24 | xh[hh >>> 8 & 255] << 16 | xh[hh >>> 16 & 255] << 8 | xh[hh >>> 24 & 255]
-    }, bh.interleave2 = function(hh, bh) {
-      return (hh = 1431655765 & ((hh = 858993459 & ((hh = 252645135 & ((hh = 16711935 & ((hh &= 65535) | hh << 8)) | hh << 4)) | hh << 2)) | hh << 1)) | (bh = 1431655765 & ((bh = 858993459 & ((bh = 252645135 & ((bh = 16711935 & ((bh &= 65535) | bh << 8)) | bh << 4)) | bh << 2)) | bh << 1)) << 1
-    }, bh.deinterleave2 = function(hh, bh) {
-      return (hh = 65535 & ((hh = 16711935 & ((hh = 252645135 & ((hh = 858993459 & ((hh = hh >>> bh & 1431655765) | hh >>> 1)) | hh >>> 2)) | hh >>> 4)) | hh >>> 16)) << 16 >> 16
-    }, bh.interleave3 = function(hh, bh, Bh) {
-      return hh = 1227133513 & ((hh = 3272356035 & ((hh = 251719695 & ((hh = 4278190335 & ((hh &= 1023) | hh << 16)) | hh << 8)) | hh << 4)) | hh << 2), (hh |= (bh = 1227133513 & ((bh = 3272356035 & ((bh = 251719695 & ((bh = 4278190335 & ((bh &= 1023) | bh << 16)) | bh << 8)) | bh << 4)) | bh << 2)) << 1) | (Bh = 1227133513 & ((Bh = 3272356035 & ((Bh = 251719695 & ((Bh = 4278190335 & ((Bh &= 1023) | Bh << 16)) | Bh << 8)) | Bh << 4)) | Bh << 2)) << 2
-    }, bh.deinterleave3 = function(hh, bh) {
-      return (hh = 1023 & ((hh = 4278190335 & ((hh = 251719695 & ((hh = 3272356035 & ((hh = hh >>> bh & 1227133513) | hh >>> 2)) | hh >>> 4)) | hh >>> 8)) | hh >>> 16)) << 22 >> 22
-    }, bh.nextCombination = function(hh) {
-      var bh = hh | hh - 1;
-      return bh + 1 | (~bh & -~bh) - 1 >>> Bh(hh) + 1
+    }(pK), wK.reverse = function(KK) {
+      return pK[255 & KK] << 24 | pK[KK >>> 8 & 255] << 16 | pK[KK >>> 16 & 255] << 8 | pK[KK >>> 24 & 255]
+    }, wK.interleave2 = function(KK, wK) {
+      return (KK = 1431655765 & ((KK = 858993459 & ((KK = 252645135 & ((KK = 16711935 & ((KK &= 65535) | KK << 8)) | KK << 4)) | KK << 2)) | KK << 1)) | (wK = 1431655765 & ((wK = 858993459 & ((wK = 252645135 & ((wK = 16711935 & ((wK &= 65535) | wK << 8)) | wK << 4)) | wK << 2)) | wK << 1)) << 1
+    }, wK.deinterleave2 = function(KK, wK) {
+      return (KK = 65535 & ((KK = 16711935 & ((KK = 252645135 & ((KK = 858993459 & ((KK = KK >>> wK & 1431655765) | KK >>> 1)) | KK >>> 2)) | KK >>> 4)) | KK >>> 16)) << 16 >> 16
+    }, wK.interleave3 = function(KK, wK, iK) {
+      return KK = 1227133513 & ((KK = 3272356035 & ((KK = 251719695 & ((KK = 4278190335 & ((KK &= 1023) | KK << 16)) | KK << 8)) | KK << 4)) | KK << 2), (KK |= (wK = 1227133513 & ((wK = 3272356035 & ((wK = 251719695 & ((wK = 4278190335 & ((wK &= 1023) | wK << 16)) | wK << 8)) | wK << 4)) | wK << 2)) << 1) | (iK = 1227133513 & ((iK = 3272356035 & ((iK = 251719695 & ((iK = 4278190335 & ((iK &= 1023) | iK << 16)) | iK << 8)) | iK << 4)) | iK << 2)) << 2
+    }, wK.deinterleave3 = function(KK, wK) {
+      return (KK = 1023 & ((KK = 4278190335 & ((KK = 251719695 & ((KK = 3272356035 & ((KK = KK >>> wK & 1227133513) | KK >>> 2)) | KK >>> 4)) | KK >>> 8)) | KK >>> 16)) << 22 >> 22
+    }, wK.nextCombination = function(KK) {
+      var wK = KK | KK - 1;
+      return wK + 1 | (~wK & -~wK) - 1 >>> iK(KK) + 1
     }
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const KK in modules) Object.freeze(modules[KK]);

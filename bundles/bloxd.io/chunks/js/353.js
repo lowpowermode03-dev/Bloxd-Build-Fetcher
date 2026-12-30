@@ -1,194 +1,194 @@
 export const id = 353;
 export const ids = [353];
 export const modules = {
-  45020: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      AchievementsMenuBody: () => ph,
-      AchievementsTabCount: () => lh,
-      AchievementsTabShown: () => Qh,
-      default: () => ih
+  45034: (KK, wK, iK) => {
+    iK.r(wK), iK.d(wK, {
+      AchievementsMenuBody: () => NK,
+      AchievementsTabCount: () => qK,
+      AchievementsTabShown: () => HK,
+      default: () => IK
     });
-    Bh(42515);
-    var xh = Bh(52),
-      Vh = Bh(429),
-      kh = Bh(1334),
-      Oh = Bh(1467),
-      vh = Bh(1950),
-      Zh = Bh(44890),
-      Rh = Bh(44888),
-      nh = Bh(44978),
-      oh = Bh(44996),
-      Wh = Bh(44951),
-      Th = Bh(45002),
-      Hh = Bh(44958),
-      th = Bh(42568),
-      fh = Bh(45023),
-      Xh = Bh(39554),
-      Kh = Bh(7724),
-      mh = Bh(1364);
-    const wh = 9;
+    iK(42496);
+    var pK = iK(59),
+      aK = iK(438),
+      AK = iK(1342),
+      XK = iK(1496),
+      VK = iK(2004),
+      rK = iK(44918),
+      QK = iK(44911),
+      WK = iK(45008),
+      UK = iK(45020),
+      vK = iK(44983),
+      sK = iK(45025),
+      jK = iK(44990),
+      tK = iK(42552),
+      RK = iK(45040),
+      cK = iK(39595),
+      PK = iK(7949),
+      uK = iK(1368);
+    const YK = 9;
 
-    function lh() {
-      var hh, bh;
+    function qK() {
+      var KK, wK;
       const {
-        t: Bh,
-        selectedLanguage: xh
-      } = (0, Oh.D)(), {
-        claimable: Vh
-      } = (0, Rh.d)(), kh = (0, Rh.g)(), vh = (0, th.usePlayerAchievements)(kh ? null : Hh.d), Zh = (0, Hh.g)("loaded" === vh.status ? vh.response : null, null), nh = kh ? Vh.length : null !== (hh = null === (bh = Zh.snapshot) || void 0 === bh ? void 0 : bh.claimable.length) && void 0 !== hh ? hh : 0, oh = xh.code;
-      return 0 === nh ? null : (0, mh.jsx)("span", {
+        t: iK,
+        selectedLanguage: pK
+      } = (0, XK.C)(), {
+        claimable: aK
+      } = (0, QK.c)(), AK = (0, QK.f)(), VK = (0, tK.usePlayerAchievements)(AK ? null : jK.h), rK = (0, jK.j)("loaded" === VK.status ? VK.response : null, null), WK = AK ? aK.length : null !== (KK = null === (wK = rK.snapshot) || void 0 === wK ? void 0 : wK.claimable.length) && void 0 !== KK ? KK : 0, UK = pK.code;
+      return 0 === WK ? null : (0, uK.jsx)("span", {
         className: "AchievementsTabCount",
         role: "img",
-        "aria-label": Bh("achievements:toClaim", {
-          count: nh.toLocaleString(oh)
+        "aria-label": iK("achievements:toClaim", {
+          count: WK.toLocaleString(UK)
         }),
-        children: nh > wh ? `${wh.toLocaleString(oh)}+` : nh.toLocaleString(oh)
+        children: WK > YK ? `${YK.toLocaleString(UK)}+` : WK.toLocaleString(UK)
       })
     }
-    const Ch = {
-      claim: async hh => {
-        if (!Zh.achievementClientState.claim(hh)) throw new Error("The claim request wasn't sent");
-        (0, th.invalidatePlayerAchievements)()
+    const gK = {
+      claim: async KK => {
+        if (!rK.achievementClientState.claim(KK)) throw new Error("The claim request wasn't sent");
+        (0, tK.invalidatePlayerAchievements)()
       },
       claimAll: async () => {
-        if (!Zh.achievementClientState.claimAll(null)) throw new Error("The claim request wasn't sent");
-        (0, th.invalidatePlayerAchievements)()
+        if (!rK.achievementClientState.claimAll(null)) throw new Error("The claim request wasn't sent");
+        (0, tK.invalidatePlayerAchievements)()
       }
     };
 
-    function ih() {
-      const hh = (0, Rh.d)(),
-        bh = !0 === hh.hidden;
-      (0, xh.useEffect)((() => {
-        bh && kh.f.openPage(Vh.o.SETTINGS)
-      }), [bh]);
-      const Bh = (0, Rh.g)(),
-        Oh = (0, Th.f)(),
-        [Zh] = (0, xh.useState)(fh.g);
-      (0, xh.useEffect)((() => {
-        (0, vh.reportAnalyticsClick)({
+    function IK() {
+      const KK = (0, QK.c)(),
+        wK = !0 === KK.hidden;
+      (0, pK.useEffect)((() => {
+        wK && AK.h.openPage(aK.q.SETTINGS)
+      }), [wK]);
+      const iK = (0, QK.f)(),
+        XK = (0, sK.h)(),
+        [rK] = (0, pK.useState)(RK.e);
+      (0, pK.useEffect)((() => {
+        (0, VK.reportAnalyticsClick)({
           id: "achievements.open_menu"
-        }), (0, fh.e)()
+        }), (0, RK.d)()
       }), []);
-      const nh = (0, th.usePlayerAchievements)(Bh ? null : Hh.d),
-        oh = (0, Hh.g)("loaded" === nh.status ? nh.response : null, Hh.b);
-      return Bh || null !== oh.snapshot ? (0, mh.jsx)(ph, {
-        snapshot: Bh ? hh : oh.snapshot,
-        canChange: Bh,
-        saveShowcase: Bh ? Lh : oh.saveShowcase,
-        claims: Bh ? Ch : oh.claims,
-        friends: Oh,
-        openOnKey: Zh
-      }) : "loading" === nh.status ? (0, mh.jsx)(Kh.c, {}) : (0, mh.jsx)(Yh, {})
+      const WK = (0, tK.usePlayerAchievements)(iK ? null : jK.h),
+        UK = (0, jK.j)("loaded" === WK.status ? WK.response : null, jK.d);
+      return iK || null !== UK.snapshot ? (0, uK.jsx)(NK, {
+        snapshot: iK ? KK : UK.snapshot,
+        canChange: iK,
+        saveShowcase: iK ? hK : UK.saveShowcase,
+        claims: iK ? gK : UK.claims,
+        friends: XK,
+        openOnKey: rK
+      }) : "loading" === WK.status ? (0, uK.jsx)(PK.d, {}) : (0, uK.jsx)(LK, {})
     }
 
-    function Yh() {
+    function LK() {
       const {
-        t: hh
-      } = (0, Oh.D)();
-      return (0, mh.jsx)(Xh.d, {
+        t: KK
+      } = (0, XK.C)();
+      return (0, uK.jsx)(cK.d, {
         className: "AchievementsMenu",
-        children: (0, mh.jsx)("div", {
+        children: (0, uK.jsx)("div", {
           className: "AchievementsMenuInner",
-          children: (0, mh.jsx)("div", {
+          children: (0, uK.jsx)("div", {
             className: "AchievementsMenuHeader",
-            children: (0, mh.jsx)("span", {
+            children: (0, uK.jsx)("span", {
               className: "AchievementsMenuNotice",
-              children: hh("achievements:loadFailed")
+              children: KK("achievements:loadFailed")
             })
           })
         })
       })
     }
 
-    function Qh(hh) {
+    function HK(KK) {
       let {
-        children: bh
-      } = hh;
+        children: wK
+      } = KK;
       const {
-        hidden: Bh
-      } = (0, Rh.d)();
-      return !0 === Bh ? null : (0, mh.jsx)(mh.Fragment, {
-        children: bh
+        hidden: iK
+      } = (0, QK.c)();
+      return !0 === iK ? null : (0, uK.jsx)(uK.Fragment, {
+        children: wK
       })
     }
-    async function Lh(hh) {
-      if (!Zh.achievementClientState.setShowcase(hh)) throw new Error("The showcase request wasn't sent")
+    async function hK(KK) {
+      if (!rK.achievementClientState.setShowcase(KK)) throw new Error("The showcase request wasn't sent")
     }
 
-    function ph(hh) {
+    function NK(KK) {
       let {
-        snapshot: bh,
-        canChange: Bh,
-        saveShowcase: xh = (Bh ? Lh : null),
-        claims: Vh = (Bh ? Ch : null),
-        friends: kh,
-        openOnKey: vh = null,
-        tabsInMenuBar: Zh = !0
-      } = hh;
+        snapshot: wK,
+        canChange: iK,
+        saveShowcase: pK = (iK ? hK : null),
+        claims: aK = (iK ? gK : null),
+        friends: AK,
+        openOnKey: VK = null,
+        tabsInMenuBar: rK = !0
+      } = KK;
       const {
-        t: Th
-      } = (0, Oh.D)(), Hh = {
-        claims: Vh,
-        saveShowcase: xh,
-        rarities: (0, Rh.c)(),
-        friends: kh
+        t: sK
+      } = (0, XK.C)(), jK = {
+        claims: aK,
+        saveShowcase: pK,
+        rarities: (0, QK.b)(),
+        friends: AK
       };
-      return (0, mh.jsx)(Xh.d, {
+      return (0, uK.jsx)(cK.d, {
         className: "AchievementsMenu",
-        children: (0, mh.jsxs)("div", {
+        children: (0, uK.jsxs)("div", {
           className: "AchievementsMenuInner",
-          children: [(0, mh.jsxs)("div", {
+          children: [(0, uK.jsxs)("div", {
             className: "AchievementsMenuHeader",
-            children: [(0, mh.jsx)(Wh.e, {
-              level: bh.level,
+            children: [(0, uK.jsx)(vK.c, {
+              level: wK.level,
               wide: !0
-            }), Vh && (0, mh.jsx)(oh.b, {
-              snapshot: bh,
-              claims: Vh,
+            }), aK && (0, uK.jsx)(UK.e, {
+              snapshot: wK,
+              claims: aK,
               className: "AchievementsMenuClaimAll",
               failedClassName: "AchievementsMenuNotice"
-            }), !bh.hasRecord && (0, mh.jsx)("span", {
+            }), !wK.hasRecord && (0, uK.jsx)("span", {
               className: "AchievementsMenuNotice",
-              children: Th("achievements:noRecordYet")
-            }), !Bh && 0 === bh.claimable.length && bh.unclaimed.length > 0 && (0, mh.jsx)("span", {
+              children: sK("achievements:noRecordYet")
+            }), !iK && 0 === wK.claimable.length && wK.unclaimed.length > 0 && (0, uK.jsx)("span", {
               className: "AchievementsMenuNotice",
-              children: Th("achievements:readOnly")
+              children: sK("achievements:readOnly")
             })]
-          }), (0, mh.jsx)(nh.e, {
-            snapshot: bh,
-            context: Hh,
-            openOnKey: vh,
-            tabsInMenuBar: Zh
+          }), (0, uK.jsx)(WK.b, {
+            snapshot: wK,
+            context: jK,
+            openOnKey: VK,
+            tabsInMenuBar: rK
           })]
         })
       })
     }
   },
-  45023: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => vh,
-      g: () => Oh,
-      h: () => kh
+  45040: (KK, wK, iK) => {
+    iK.d(wK, {
+      d: () => VK,
+      e: () => XK,
+      g: () => AK
     });
-    const xh = 5e3;
-    let Vh = null;
+    const pK = 5e3;
+    let aK = null;
 
-    function kh(hh) {
-      Vh = {
-        key: hh,
+    function AK(KK) {
+      aK = {
+        key: KK,
         atMs: performance.now()
       }
     }
 
-    function Oh() {
-      return Vh && performance.now() - Vh.atMs < xh ? Vh.key : null
+    function XK() {
+      return aK && performance.now() - aK.atMs < pK ? aK.key : null
     }
 
-    function vh() {
-      Vh = null
+    function VK() {
+      aK = null
     }
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const KK in modules) Object.freeze(modules[KK]);

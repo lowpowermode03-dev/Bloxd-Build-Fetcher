@@ -1,197 +1,197 @@
 export const id = 174;
 export const ids = [174];
 export const modules = {
-  42804: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => Zh,
-      f: () => th,
-      g: () => nh,
-      j: () => vh,
-      n: () => oh,
-      p: () => Hh,
-      t: () => Oh,
-      u: () => Th
+  42792: (KK, wK, iK) => {
+    iK.d(wK, {
+      d: () => rK,
+      h: () => tK,
+      i: () => WK,
+      j: () => VK,
+      k: () => UK,
+      m: () => jK,
+      n: () => XK,
+      r: () => sK
     });
-    var xh = Bh(7411);
-    let Vh = !1;
-    const kh = new Set;
+    var pK = iK(7609);
+    let aK = !1;
+    const AK = new Set;
 
-    function Oh(hh) {
-      if (hh !== Vh) {
-        Vh = hh;
-        for (const hh of kh) hh()
+    function XK(KK) {
+      if (KK !== aK) {
+        aK = KK;
+        for (const KK of AK) KK()
       }
     }
 
-    function vh(hh) {
-      return kh.add(hh), () => {
-        kh.delete(hh)
+    function VK(KK) {
+      return AK.add(KK), () => {
+        AK.delete(KK)
       }
     }
 
-    function Zh() {
-      return Vh
+    function rK() {
+      return aK
     }
-    const Rh = new Set;
+    const QK = new Set;
 
-    function nh() {
-      for (const hh of Rh) hh()
+    function WK() {
+      for (const KK of QK) KK()
     }
 
-    function oh(hh) {
-      return Rh.add(hh), () => {
-        Rh.delete(hh)
+    function UK(KK) {
+      return QK.add(KK), () => {
+        QK.delete(KK)
       }
     }
-    let Wh = null;
+    let vK = null;
 
-    function Th(hh) {
-      Wh = hh
+    function sK(KK) {
+      vK = KK
     }
 
-    function Hh() {
-      null !== Wh ? Wh() : console.warn("Chat button tapped with no chat box mounted")
+    function jK() {
+      null !== vK ? vK() : console.warn("Chat button tapped with no chat box mounted")
     }
 
-    function th() {
-      let hh = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : document.activeElement;
-      return Vh || (0, xh.j)(hh)
+    function tK() {
+      let KK = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : document.activeElement;
+      return aK || (0, pK.f)(KK)
     }
   },
-  13484: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      b: () => Oh,
-      c: () => kh
+  13751: (KK, wK, iK) => {
+    iK.d(wK, {
+      c: () => XK,
+      d: () => AK
     });
-    var xh = Bh(2613);
-    const Vh = /^(?:Key[A-Z]|Digit[0-9]|Arrow(?:Up|Down|Left|Right)|Space)$/,
-      kh = hh => "string" === typeof hh.icon && "" !== hh.icon && "string" === typeof hh.keycode && Vh.test(hh.keycode),
-      Oh = hh => "Space" === hh ? "_" : xh.h[hh]
+    var pK = iK(2727);
+    const aK = /^(?:Key[A-Z]|Digit[0-9]|Arrow(?:Up|Down|Left|Right)|Space)$/,
+      AK = KK => "string" === typeof KK.icon && "" !== KK.icon && "string" === typeof KK.keycode && aK.test(KK.keycode),
+      XK = KK => "Space" === KK ? "_" : pK.k[KK]
   },
-  42727: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => kh,
-      e: () => Oh,
-      g: () => vh
+  42693: (KK, wK, iK) => {
+    iK.d(wK, {
+      b: () => AK,
+      c: () => XK,
+      g: () => VK
     });
-    let xh = !1;
-    const Vh = [];
+    let pK = !1;
+    const aK = [];
 
-    function kh() {
-      return xh
+    function AK() {
+      return pK
     }
 
-    function Oh(hh) {
-      if (xh === hh) return !1;
-      xh = hh;
-      for (const bh of Vh) bh();
+    function XK(KK) {
+      if (pK === KK) return !1;
+      pK = KK;
+      for (const wK of aK) wK();
       return !0
     }
 
-    function vh(hh) {
-      Vh.push(hh)
+    function VK(KK) {
+      aK.push(KK)
     }
   },
-  43286: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => xh
+  43294: (KK, wK, iK) => {
+    iK.d(wK, {
+      c: () => pK
     });
-    class xh {
-      constructor(hh) {
-        this.events = hh, this.recent = [], this.episode = null, this.sampleSum = 0, this.sampleCount = 0, this.minWindowAvg = null
+    class pK {
+      constructor(KK) {
+        this.events = KK, this.recent = [], this.episode = null, this.sampleSum = 0, this.sampleCount = 0, this.minWindowAvg = null
       }
-      addSample(hh, bh) {
-        if (null === hh) return this.recent.length = 0, void this.endEpisode(bh);
-        if (this.sampleSum += hh, this.sampleCount++, this.recent.push(hh), this.recent.length > 5 && this.recent.shift(), null !== this.episode && (this.episode.minFps = Math.min(this.episode.minFps, hh), this.episode.sum += hh, this.episode.count++), this.recent.length < 5) return;
-        const Bh = function(hh) {
-          let bh = 0;
-          for (const Bh of hh) bh += Bh;
-          return bh / hh.length
+      addSample(KK, wK) {
+        if (null === KK) return this.recent.length = 0, void this.endEpisode(wK);
+        if (this.sampleSum += KK, this.sampleCount++, this.recent.push(KK), this.recent.length > 5 && this.recent.shift(), null !== this.episode && (this.episode.minFps = Math.min(this.episode.minFps, KK), this.episode.sum += KK, this.episode.count++), this.recent.length < 5) return;
+        const iK = function(KK) {
+          let wK = 0;
+          for (const iK of KK) wK += iK;
+          return wK / KK.length
         }(this.recent);
-        this.minWindowAvg = null === this.minWindowAvg ? Bh : Math.min(this.minWindowAvg, Bh), null === this.episode && Bh < 20 ? (this.episode = {
-          startedAtMs: bh - 5e3,
+        this.minWindowAvg = null === this.minWindowAvg ? iK : Math.min(this.minWindowAvg, iK), null === this.episode && iK < 20 ? (this.episode = {
+          startedAtMs: wK - 5e3,
           minFps: Math.min(...this.recent),
-          sum: 5 * Bh,
+          sum: 5 * iK,
           count: 5
-        }, this.events.onEpisodeStarted(Bh)) : null !== this.episode && Bh >= 25 && this.endEpisode(bh)
+        }, this.events.onEpisodeStarted(iK)) : null !== this.episode && iK >= 25 && this.endEpisode(wK)
       }
-      endEpisode(hh) {
+      endEpisode(KK) {
         if (null === this.episode) return;
         const {
-          startedAtMs: bh,
-          minFps: Bh,
-          sum: xh,
-          count: Vh
+          startedAtMs: wK,
+          minFps: iK,
+          sum: pK,
+          count: aK
         } = this.episode;
         this.episode = null, this.events.onEpisodeEnded({
-          startedAtMs: bh,
-          durationMs: hh - bh,
-          minFps: kh(Bh),
-          avgFps: kh(xh / Vh)
+          startedAtMs: wK,
+          durationMs: KK - wK,
+          minFps: AK(iK),
+          avgFps: AK(pK / aK)
         })
       }
       getTags() {
         return null === this.minWindowAvg ? null : {
-          fps_min_bucket: Vh(this.minWindowAvg),
-          fps_avg_bucket: Vh(this.sampleSum / this.sampleCount)
+          fps_min_bucket: aK(this.minWindowAvg),
+          fps_avg_bucket: aK(this.sampleSum / this.sampleCount)
         }
       }
     }
 
-    function Vh(hh) {
-      return hh < 15 ? "<15" : hh < 30 ? "15-30" : hh < 50 ? "30-50" : "50+"
+    function aK(KK) {
+      return KK < 15 ? "<15" : KK < 30 ? "15-30" : KK < 50 ? "30-50" : "50+"
     }
 
-    function kh(hh) {
-      return Math.round(10 * hh) / 10
+    function AK(KK) {
+      return Math.round(10 * KK) / 10
     }
   },
-  43261: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => Vh
+  43263: (KK, wK, iK) => {
+    iK.d(wK, {
+      e: () => aK
     });
-    var xh = Bh(1631);
+    var pK = iK(1656);
 
-    function Vh(hh) {
-      if ("error" === hh.type) {
+    function aK(KK) {
+      if ("error" === KK.type) {
         const {
-          error: bh,
-          filename: Bh
-        } = hh;
-        return bh instanceof Error && (Bh.startsWith(window.location.origin) || Bh.startsWith("wasm://"))
+          error: wK,
+          filename: iK
+        } = KK;
+        return wK instanceof Error && (iK.startsWith(window.location.origin) || iK.startsWith("wasm://"))
       }
-      const bh = hh.reason;
-      if (bh instanceof Error) {
-        var Bh;
-        const hh = `${bh.name}: ${bh.message}`;
-        return !(0, xh.o)(null !== (Bh = bh.stack) && void 0 !== Bh ? Bh : "") && !(0, xh.i)(hh) && !(0, xh.l)(hh)
+      const wK = KK.reason;
+      if (wK instanceof Error) {
+        var iK;
+        const KK = `${wK.name}: ${wK.message}`;
+        return !(0, pK.o)(null !== (iK = wK.stack) && void 0 !== iK ? iK : "") && !(0, pK.k)(KK) && !(0, pK.m)(KK)
       }
-      return "string" === typeof bh && !(0, xh.i)(bh)
+      return "string" === typeof wK && !(0, pK.k)(wK)
     }
   },
-  43263: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => Jh
+  43270: (KK, wK, iK) => {
+    iK.d(wK, {
+      c: () => DK
     });
-    var xh = Bh(19),
-      Vh = Bh(2678),
-      kh = Bh(42727),
-      Oh = Bh(23),
-      vh = Bh(2129),
-      Zh = Bh(43268),
-      Rh = Bh(42804),
-      nh = Bh(13484),
-      oh = Bh(2226),
-      Wh = Bh(4642),
-      Th = Bh(43273),
-      Hh = Bh(2610),
-      th = Bh(34),
-      fh = Bh(43212),
-      Xh = Bh(10179),
-      Kh = Bh(6183),
-      mh = Bh(47);
-    const wh = [...Object.values(mh.i).flat(), "ShiftLeft", "ShiftRight", "Enter", "KeyT", "Slash", "Escape", "Tab", "MetaLeft", "MetaRight", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", "F1", "F5", "F6", "F7", "F11", "F12", "Mouse4", "Mouse5"],
-      lh = {
+    var pK = iK(26),
+      aK = iK(2765),
+      AK = iK(42693),
+      XK = iK(29),
+      VK = iK(2190),
+      rK = iK(43278),
+      QK = iK(42792),
+      WK = iK(13751),
+      UK = iK(2309),
+      vK = iK(4768),
+      sK = iK(43284),
+      jK = iK(2722),
+      tK = iK(36),
+      RK = iK(43205),
+      cK = iK(10465),
+      PK = iK(6341),
+      uK = iK(53);
+    const YK = [...Object.values(uK.k).flat(), "ShiftLeft", "ShiftRight", "Enter", "KeyT", "Slash", "Escape", "Tab", "MetaLeft", "MetaRight", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", "F1", "F5", "F6", "F7", "F11", "F12", "Mouse4", "Mouse5"],
+      qK = {
         forward: "forward",
         backward: "backward",
         left: "left",
@@ -203,34 +203,34 @@ export const modules = {
         "alt-fire": "secondary",
         "mid-fire": "middle"
       };
-    const Ch = [
+    const gK = [
       [1, "Mouse1"],
       [4, "Mouse2"],
       [2, "Mouse3"],
       [8, "Mouse4"],
       [16, "Mouse5"]
     ];
-    class ih {
-      constructor(hh) {
-        this.source = hh, this.keyListeners = [], this.actionsListeners = [], this.pointerLockListeners = [], this.held = new Uint8Array(Xh.b.length), this.heldCount = 0, this.actionBits = 0, this.typing = !1, this.typingTarget = null, this.pointerLocked = !1, this.mouseButtons = 0, this.mouseShortcut = !1, this.gameButtons = 0, this.doc = null, this.playStateChangedAtMs = null, this.lastRecordMs = -1 / 0, this.pointersDown = new Map, this.keyTable = null, hh.onBindingsChanged((() => {
+    class IK {
+      constructor(KK) {
+        this.source = KK, this.keyListeners = [], this.actionsListeners = [], this.pointerLockListeners = [], this.held = new Uint8Array(cK.e.length), this.heldCount = 0, this.actionBits = 0, this.typing = !1, this.typingTarget = null, this.pointerLocked = !1, this.mouseButtons = 0, this.mouseShortcut = !1, this.gameButtons = 0, this.doc = null, this.playStateChangedAtMs = null, this.lastRecordMs = -1 / 0, this.pointersDown = new Map, this.keyTable = null, KK.onBindingsChanged((() => {
           this.keyTable = null
-        })), hh.onPlayStateChanged((() => {
+        })), KK.onPlayStateChanged((() => {
           this.playStateChanged()
         }))
       }
-      onKey(hh) {
-        return Qh(this.keyListeners, hh)
+      onKey(KK) {
+        return HK(this.keyListeners, KK)
       }
-      onUnboundKey(hh) {
-        return this.onKey(((bh, Bh, xh, Vh, kh, Oh) => {
-          Bh && Vh && !xh && hh(bh, Oh)
+      onUnboundKey(KK) {
+        return this.onKey(((wK, iK, pK, aK, AK, XK) => {
+          iK && aK && !pK && KK(wK, XK)
         }))
       }
-      onActions(hh) {
-        return Qh(this.actionsListeners, hh)
+      onActions(KK) {
+        return HK(this.actionsListeners, KK)
       }
-      onPointerLock(hh) {
-        return Qh(this.pointerLockListeners, hh)
+      onPointerLock(KK) {
+        return HK(this.pointerLockListeners, KK)
       }
       getActionBits() {
         return this.actionBits
@@ -240,354 +240,354 @@ export const modules = {
       }
       isHeld() {
         if (0 !== this.actionBits) return !0;
-        const hh = this.source.now();
-        for (const [bh, Bh] of this.pointersDown) {
-          if (hh - Bh < Kh.g) return !0;
-          this.pointersDown.delete(bh)
+        const KK = this.source.now();
+        for (const [wK, iK] of this.pointersDown) {
+          if (KK - iK < PK.k) return !0;
+          this.pointersDown.delete(wK)
         }
         return !1
       }
-      listen(hh, bh) {
-        this.doc = bh, this.typingTarget = bh.activeElement, this.typing = this.source.isTyping(bh.activeElement), this.pointerLocked = null !== bh.pointerLockElement;
-        const Bh = {
+      listen(KK, wK) {
+        this.doc = wK, this.typingTarget = wK.activeElement, this.typing = this.source.isTyping(wK.activeElement), this.pointerLocked = null !== wK.pointerLockElement;
+        const iK = {
           capture: !0,
           passive: !0
         };
-        hh.addEventListener("keydown", (hh => {
-          this.updateTyping(Yh(hh)), hh.isComposing || this.typing || this.keyDown(hh.code, hh.altKey || hh.ctrlKey || hh.metaKey)
-        }), Bh), hh.addEventListener("keyup", (hh => {
-          this.typing || ("MetaLeft" === hh.code || "MetaRight" === hh.code ? this.releaseAll() : this.keyUp((0, Xh.f)(hh.code)))
-        }), Bh);
-        const xh = hh => {
-          if ("pointerdown" === hh.type ? this.pointersDown.set(hh.pointerId, this.source.now()) : "pointerup" === hh.type && this.pointersDown.delete(hh.pointerId), "mouse" === hh.pointerType && hh.isTrusted) {
-            const bh = ("pointerdown" === hh.type || 0 !== this.gameButtons) && this.source.isOnGame(Yh(hh));
-            this.setMouseButtons(hh.buttons, hh.altKey || hh.ctrlKey || hh.metaKey, bh)
+        KK.addEventListener("keydown", (KK => {
+          this.updateTyping(LK(KK)), KK.isComposing || this.typing || this.keyDown(KK.code, KK.altKey || KK.ctrlKey || KK.metaKey)
+        }), iK), KK.addEventListener("keyup", (KK => {
+          this.typing || ("MetaLeft" === KK.code || "MetaRight" === KK.code ? this.releaseAll() : this.keyUp((0, cK.g)(KK.code)))
+        }), iK);
+        const pK = KK => {
+          if ("pointerdown" === KK.type ? this.pointersDown.set(KK.pointerId, this.source.now()) : "pointerup" === KK.type && this.pointersDown.delete(KK.pointerId), "mouse" === KK.pointerType && KK.isTrusted) {
+            const wK = ("pointerdown" === KK.type || 0 !== this.gameButtons) && this.source.isOnGame(LK(KK));
+            this.setMouseButtons(KK.buttons, KK.altKey || KK.ctrlKey || KK.metaKey, wK)
           }
         };
-        hh.addEventListener("pointerdown", xh, Bh), hh.addEventListener("pointermove", xh, Bh), hh.addEventListener("pointerup", xh, Bh), hh.addEventListener("pointercancel", (hh => {
-          this.pointersDown.delete(hh.pointerId)
-        }), Bh), hh.addEventListener("focusin", (hh => {
-          this.updateTyping(Yh(hh))
-        }), Bh), hh.addEventListener("focusout", (hh => {
-          this.updateTyping(hh.relatedTarget)
-        }), Bh), hh.addEventListener("blur", (bh => {
-          bh.target === hh && this.releaseAll()
-        }), Bh), bh.addEventListener("visibilitychange", (() => {
-          bh.hidden && this.releaseAll()
-        })), bh.addEventListener("pointerlockchange", (() => {
-          const hh = null !== bh.pointerLockElement;
-          if (hh !== this.pointerLocked) {
-            this.pointerLocked = hh;
-            const bh = this.source.now();
-            for (const Bh of this.pointerLockListeners) Bh(hh, bh)
+        KK.addEventListener("pointerdown", pK, iK), KK.addEventListener("pointermove", pK, iK), KK.addEventListener("pointerup", pK, iK), KK.addEventListener("pointercancel", (KK => {
+          this.pointersDown.delete(KK.pointerId)
+        }), iK), KK.addEventListener("focusin", (KK => {
+          this.updateTyping(LK(KK))
+        }), iK), KK.addEventListener("focusout", (KK => {
+          this.updateTyping(KK.relatedTarget)
+        }), iK), KK.addEventListener("blur", (wK => {
+          wK.target === KK && this.releaseAll()
+        }), iK), wK.addEventListener("visibilitychange", (() => {
+          wK.hidden && this.releaseAll()
+        })), wK.addEventListener("pointerlockchange", (() => {
+          const KK = null !== wK.pointerLockElement;
+          if (KK !== this.pointerLocked) {
+            this.pointerLocked = KK;
+            const wK = this.source.now();
+            for (const iK of this.pointerLockListeners) iK(KK, wK)
           }
         }))
       }
-      keyDown(hh, bh) {
-        const Bh = (0, Xh.f)(hh);
-        if (0 === this.held[Bh]) {
-          const hh = this.source.now();
-          this.press(Bh, bh, hh) && this.updateActionBits(hh)
+      keyDown(KK, wK) {
+        const iK = (0, cK.g)(KK);
+        if (0 === this.held[iK]) {
+          const KK = this.source.now();
+          this.press(iK, wK, KK) && this.updateActionBits(KK)
         }
       }
-      keyUp(hh) {
-        const bh = this.source.now();
-        this.release(hh, bh) && this.updateActionBits(bh)
+      keyUp(KK) {
+        const wK = this.source.now();
+        this.release(KK, wK) && this.updateActionBits(wK)
       }
-      setMouseButtons(hh, bh, Bh) {
-        const xh = hh ^ this.mouseButtons;
-        if (0 === xh) return;
-        const Vh = xh & hh;
-        this.gameButtons = this.gameButtons & ~Vh & hh | (Bh ? Vh : 0), this.mouseButtons = hh, this.mouseShortcut = bh;
-        for (const [kh, Oh] of Ch) 0 !== (xh & kh) && (0 === (hh & kh) ? this.keyUp((0, Xh.f)(Oh)) : !this.typing && this.source.isInPlay() && this.keyDown(Oh, bh))
+      setMouseButtons(KK, wK, iK) {
+        const pK = KK ^ this.mouseButtons;
+        if (0 === pK) return;
+        const aK = pK & KK;
+        this.gameButtons = this.gameButtons & ~aK & KK | (iK ? aK : 0), this.mouseButtons = KK, this.mouseShortcut = wK;
+        for (const [AK, XK] of gK) 0 !== (pK & AK) && (0 === (KK & AK) ? this.keyUp((0, cK.g)(XK)) : !this.typing && this.source.isInPlay() && this.keyDown(XK, wK))
       }
       reconcile() {
-        const hh = this.playStateChangedAtMs,
-          bh = this.typingTarget;
-        if (this.updateTyping(function(hh) {
-            return !1 === (null === hh || void 0 === hh ? void 0 : hh.isConnected)
-          }(bh) && null !== this.doc ? this.doc.activeElement : bh), this.playStateChangedAtMs = null, this.typing || !this.source.isInPlay()) return;
-        const Bh = Math.max(hh, this.lastRecordMs);
-        for (let xh = 0; xh < this.held.length; xh++) {
-          const hh = this.held[xh] - 1;
-          hh >= 0 && 0 === (2 & hh) && (this.held[xh] = 1 + (8 | hh))
+        const KK = this.playStateChangedAtMs,
+          wK = this.typingTarget;
+        if (this.updateTyping(function(KK) {
+            return !1 === (null === KK || void 0 === KK ? void 0 : KK.isConnected)
+          }(wK) && null !== this.doc ? this.doc.activeElement : wK), this.playStateChangedAtMs = null, this.typing || !this.source.isInPlay()) return;
+        const iK = Math.max(KK, this.lastRecordMs);
+        for (let pK = 0; pK < this.held.length; pK++) {
+          const KK = this.held[pK] - 1;
+          KK >= 0 && 0 === (2 & KK) && (this.held[pK] = 1 + (8 | KK))
         }
-        for (const [xh, Vh] of Ch) {
-          const hh = (0, Xh.f)(Vh);
-          0 !== (this.gameButtons & xh) && 0 === this.held[hh] && this.press(hh, this.mouseShortcut, Bh)
+        for (const [pK, aK] of gK) {
+          const KK = (0, cK.g)(aK);
+          0 !== (this.gameButtons & pK) && 0 === this.held[KK] && this.press(KK, this.mouseShortcut, iK)
         }
-        this.updateActionBits(Bh)
+        this.updateActionBits(iK)
       }
       releaseAll() {
         this.pointersDown.clear();
-        const hh = this.source.now();
-        let bh = !1;
-        for (let Bh = 0; this.heldCount > 0 && Bh < this.held.length; Bh++) bh = this.release(Bh, hh) || bh;
-        this.mouseButtons = 0, this.gameButtons = 0, bh && this.updateActionBits(hh)
+        const KK = this.source.now();
+        let wK = !1;
+        for (let iK = 0; this.heldCount > 0 && iK < this.held.length; iK++) wK = this.release(iK, KK) || wK;
+        this.mouseButtons = 0, this.gameButtons = 0, wK && this.updateActionBits(KK)
       }
-      press(hh, bh, Bh) {
-        const xh = this.source.isInPlay(),
-          Vh = xh ? this.getKeyTable() : null,
-          kh = null === Vh || bh || 1 === Vh.bound[hh],
-          Oh = null !== Vh && 0 !== Vh.actionBits[hh];
-        return this.held[hh] = 1 + (kh ? 1 : 0) + (xh ? 2 : 0) + (Oh ? 4 : 0), this.heldCount++, this.emit(hh, !0, kh, xh, Oh, Bh), Oh
+      press(KK, wK, iK) {
+        const pK = this.source.isInPlay(),
+          aK = pK ? this.getKeyTable() : null,
+          AK = null === aK || wK || 1 === aK.bound[KK],
+          XK = null !== aK && 0 !== aK.actionBits[KK];
+        return this.held[KK] = 1 + (AK ? 1 : 0) + (pK ? 2 : 0) + (XK ? 4 : 0), this.heldCount++, this.emit(KK, !0, AK, pK, XK, iK), XK
       }
       playStateChanged() {
         null === this.playStateChangedAtMs && setTimeout((() => {
           this.reconcile()
         }), 0), this.playStateChangedAtMs = this.source.now()
       }
-      release(hh, bh) {
-        const Bh = this.held[hh];
-        return 0 !== Bh && (this.held[hh] = 0, this.heldCount--, this.emit(hh, !1, 0 !== (Bh - 1 & 1), 0 !== (Bh - 1 & 2), 0 !== (Bh - 1 & 4), bh), 0 !== (Bh - 1 & 10))
+      release(KK, wK) {
+        const iK = this.held[KK];
+        return 0 !== iK && (this.held[KK] = 0, this.heldCount--, this.emit(KK, !1, 0 !== (iK - 1 & 1), 0 !== (iK - 1 & 2), 0 !== (iK - 1 & 4), wK), 0 !== (iK - 1 & 10))
       }
-      updateActionBits(hh) {
-        let bh = 0;
+      updateActionBits(KK) {
+        let wK = 0;
         if (this.heldCount > 0) {
-          const hh = this.getKeyTable().actionBits;
-          for (let Bh = 0; Bh < this.held.length; Bh++) {
-            const xh = this.held[Bh];
-            0 !== xh && 0 !== (xh - 1 & 10) && (bh |= hh[Bh])
+          const KK = this.getKeyTable().actionBits;
+          for (let iK = 0; iK < this.held.length; iK++) {
+            const pK = this.held[iK];
+            0 !== pK && 0 !== (pK - 1 & 10) && (wK |= KK[iK])
           }
         }
-        if (bh !== this.actionBits) {
-          this.actionBits = bh, this.lastRecordMs = Math.max(this.lastRecordMs, hh);
-          for (const Bh of this.actionsListeners) Bh(bh, hh)
+        if (wK !== this.actionBits) {
+          this.actionBits = wK, this.lastRecordMs = Math.max(this.lastRecordMs, KK);
+          for (const iK of this.actionsListeners) iK(wK, KK)
         }
       }
       getKeyTable() {
-        return this.keyTable ??= function(hh, bh) {
-          const Bh = new Uint8Array(Xh.b.length),
-            xh = new Uint16Array(Xh.b.length);
-          Bh[0] = 1;
-          for (const Vh of wh) Bh[(0, Xh.f)(Vh)] = 1;
-          for (const [Vh, kh] of Object.entries(hh)) {
-            if (bh.has(Vh)) continue;
-            const hh = lh[Vh],
-              Oh = void 0 === hh ? 0 : (0, Xh.n)(hh);
-            for (const bh of kh) {
-              const hh = (0, Xh.f)(bh);
-              Bh[hh] = 1, 0 !== hh && (xh[hh] |= Oh)
+        return this.keyTable ??= function(KK, wK) {
+          const iK = new Uint8Array(cK.e.length),
+            pK = new Uint16Array(cK.e.length);
+          iK[0] = 1;
+          for (const aK of YK) iK[(0, cK.g)(aK)] = 1;
+          for (const [aK, AK] of Object.entries(KK)) {
+            if (wK.has(aK)) continue;
+            const KK = qK[aK],
+              XK = void 0 === KK ? 0 : (0, cK.l)(KK);
+            for (const wK of AK) {
+              const KK = (0, cK.g)(wK);
+              iK[KK] = 1, 0 !== KK && (pK[KK] |= XK)
             }
           }
           return {
-            bound: Bh,
-            actionBits: xh
+            bound: iK,
+            actionBits: pK
           }
         }(this.source.getBindings(), this.source.ignoredActions), this.keyTable
       }
-      updateTyping(hh) {
-        this.typingTarget = hh, this.setTyping(this.source.isTyping(hh))
+      updateTyping(KK) {
+        this.typingTarget = KK, this.setTyping(this.source.isTyping(KK))
       }
-      setTyping(hh) {
-        hh && !this.typing ? (this.typing = !0, this.releaseAll()) : !hh && this.typing && this.playStateChanged(), this.typing = hh
+      setTyping(KK) {
+        KK && !this.typing ? (this.typing = !0, this.releaseAll()) : !KK && this.typing && this.playStateChanged(), this.typing = KK
       }
-      emit(hh, bh, Bh, xh, Vh, kh) {
-        const Oh = Xh.b[hh];
-        this.lastRecordMs = Math.max(this.lastRecordMs, kh);
-        for (const vh of this.keyListeners) vh(Oh, bh, Bh, xh, Vh, kh)
+      emit(KK, wK, iK, pK, aK, AK) {
+        const XK = cK.e[KK];
+        this.lastRecordMs = Math.max(this.lastRecordMs, AK);
+        for (const VK of this.keyListeners) VK(XK, wK, iK, pK, aK, AK)
       }
     }
 
-    function Yh(hh) {
-      var bh;
-      return null !== (bh = hh.composedPath()[0]) && void 0 !== bh ? bh : hh.target
+    function LK(KK) {
+      var wK;
+      return null !== (wK = KK.composedPath()[0]) && void 0 !== wK ? wK : KK.target
     }
 
-    function Qh(hh, bh) {
-      return hh.push(bh), () => {
-        const Bh = hh.indexOf(bh); - 1 !== Bh && hh.splice(Bh, 1)
+    function HK(KK, wK) {
+      return KK.push(wK), () => {
+        const iK = KK.indexOf(wK); - 1 !== iK && KK.splice(iK, 1)
       }
     }
-    const Lh = "replayInput",
-      ph = new Set([...Hh.H, ...Hh.l].filter((hh => "replayViewerOpen" !== hh && "toggleFreeCam" !== hh)));
-    let dh = null;
+    const hK = "replayInput",
+      NK = new Set([...jK.E, ...jK.l].filter((KK => "replayViewerOpen" !== KK && "toggleFreeCam" !== KK)));
+    let bK = null;
 
-    function Ih() {
-      var hh;
-      return (null !== (hh = Vh.c.get("customButtons")) && void 0 !== hh ? hh : []).filter(nh.c).map((hh => hh.keycode))
+    function CK() {
+      var KK;
+      return (null !== (KK = aK.e.get("customButtons")) && void 0 !== KK ? KK : []).filter(WK.d).map((KK => KK.keycode))
     }
 
-    function Jh() {
-      return null === dh && "0" !== String(th.e.getItem(Lh)) && (dh = new ih({
-        isInPlay: () => "inGame" === xh.d.get("gameState") && !(0, vh.t)() && !(0, kh.c)() && !(0, Th.e)(),
-        isTyping: Rh.f,
+    function DK() {
+      return null === bK && "0" !== String(tK.f.getItem(hK)) && (bK = new IK({
+        isInPlay: () => "inGame" === pK.e.get("gameState") && !(0, VK.s)() && !(0, AK.b)() && !(0, sK.d)(),
+        isTyping: QK.h,
         getBindings: () => ({
-          ...Hh.A,
-          customButtons: Ih(),
-          pageKeys: (0, Zh.h)()
+          ...jK.A,
+          customButtons: CK(),
+          pageKeys: (0, rK.f)()
         }),
-        ignoredActions: ph,
-        onBindingsChanged: hh => {
-          Oh.i.subscribe("customBindingsChanged", hh), Vh.c.subscribe("customButtons", hh), Vh.c.subscribeReset(hh), (0, Zh.k)(hh)
+        ignoredActions: NK,
+        onBindingsChanged: KK => {
+          XK.m.subscribe("customBindingsChanged", KK), aK.e.subscribe("customButtons", KK), aK.e.subscribeReset(KK), (0, rK.j)(KK)
         },
-        onPlayStateChanged: hh => {
-          (0, Rh.j)(hh), (0, kh.g)(hh), (0, vh.D)(hh), Oh.i.subscribe("appManagerUpdated|gameState", hh)
+        onPlayStateChanged: KK => {
+          (0, QK.j)(KK), (0, AK.g)(KK), (0, VK.I)(KK), XK.m.subscribe("appManagerUpdated|gameState", KK)
         },
-        isOnGame: hh => hh instanceof Element && (0, oh.n)(hh) && !(0, Wh.l)(hh),
-        now: fh.b
-      }), dh.listen(window, document)), dh
+        isOnGame: KK => KK instanceof Element && (0, UK.o)(KK) && !(0, vK.h)(KK),
+        now: RK.e
+      }), bK.listen(window, document)), bK
     }
   },
-  43268: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => Oh,
-      h: () => vh,
-      k: () => Zh
+  43278: (KK, wK, iK) => {
+    iK.d(wK, {
+      b: () => XK,
+      f: () => VK,
+      j: () => rK
     });
-    const xh = new Map,
-      Vh = [];
+    const pK = new Map,
+      aK = [];
 
-    function kh() {
-      for (const hh of Vh) hh()
+    function AK() {
+      for (const KK of aK) KK()
     }
 
-    function Oh(hh) {
-      var bh;
-      return xh.set(hh, (null !== (bh = xh.get(hh)) && void 0 !== bh ? bh : 0) + 1), kh(), () => {
-        const bh = xh.get(hh) - 1;
-        0 === bh ? xh.delete(hh) : xh.set(hh, bh), kh()
+    function XK(KK) {
+      var wK;
+      return pK.set(KK, (null !== (wK = pK.get(KK)) && void 0 !== wK ? wK : 0) + 1), AK(), () => {
+        const wK = pK.get(KK) - 1;
+        0 === wK ? pK.delete(KK) : pK.set(KK, wK), AK()
       }
     }
 
-    function vh() {
-      return [...xh.keys()]
+    function VK() {
+      return [...pK.keys()]
     }
 
-    function Zh(hh) {
-      Vh.push(hh)
+    function rK(KK) {
+      aK.push(KK)
     }
   },
-  43273: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => th,
-      g: () => fh,
-      k: () => Xh,
-      o: () => nh,
-      p: () => Hh,
-      s: () => Wh,
-      v: () => Rh,
-      w: () => Th,
-      y: () => oh
+  43284: (KK, wK, iK) => {
+    iK.d(wK, {
+      d: () => tK,
+      g: () => RK,
+      j: () => cK,
+      n: () => WK,
+      o: () => jK,
+      p: () => vK,
+      s: () => QK,
+      v: () => sK,
+      y: () => UK
     });
-    var xh = Bh(41996);
-    const Vh = {
+    var pK = iK(42027);
+    const aK = {
       memoryBytes: () => 0,
       busy: () => !1
     };
-    let kh = null,
-      Oh = null,
-      vh = null,
-      Zh = Vh;
+    let AK = null,
+      XK = null,
+      VK = null,
+      rK = aK;
 
-    function Rh(hh) {
-      kh = hh
+    function QK(KK) {
+      AK = KK
     }
 
-    function nh() {
-      return kh
+    function WK() {
+      return AK
     }
 
-    function oh(hh) {
-      Oh = hh, Zh = null === hh ? Vh : arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Vh
+    function UK(KK) {
+      XK = KK, rK = null === KK ? aK : arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : aK
     }
 
-    function Wh() {
-      return Oh
+    function vK() {
+      return XK
     }
 
-    function Th(hh) {
-      vh = hh
+    function sK(KK) {
+      VK = KK
     }
 
-    function Hh() {
-      return vh
+    function jK() {
+      return VK
     }
 
-    function th() {
-      var hh, bh;
-      return !0 === (null === (hh = Oh) || void 0 === hh || null === (bh = hh.currentViewer) || void 0 === bh ? void 0 : bh.inPlayback)
+    function tK() {
+      var KK, wK;
+      return !0 === (null === (KK = XK) || void 0 === KK || null === (wK = KK.currentViewer) || void 0 === wK ? void 0 : wK.inPlayback)
     }
 
-    function fh(hh, bh, Bh) {
-      let Vh = "off";
-      return !0 === (null === hh || void 0 === hh ? void 0 : hh.recording) ? Vh = "rec" : bh ? Vh = "busy" : !0 === (null === hh || void 0 === hh ? void 0 : hh.clipping) && (Vh = "clip"), "off" === Vh && 0 === Bh ? null : {
-        recState: Vh,
-        recorderMiB: Math.round(Bh / xh.c)
+    function RK(KK, wK, iK) {
+      let aK = "off";
+      return !0 === (null === KK || void 0 === KK ? void 0 : KK.recording) ? aK = "rec" : wK ? aK = "busy" : !0 === (null === KK || void 0 === KK ? void 0 : KK.clipping) && (aK = "clip"), "off" === aK && 0 === iK ? null : {
+        recState: aK,
+        recorderMiB: Math.round(iK / pK.e)
       }
     }
 
-    function Xh() {
-      var hh, bh;
-      return fh(null !== (hh = null === (bh = Oh) || void 0 === bh ? void 0 : bh.recorder.current) && void 0 !== hh ? hh : null, Zh.busy(), Zh.memoryBytes())
+    function cK() {
+      var KK, wK;
+      return RK(null !== (KK = null === (wK = XK) || void 0 === wK ? void 0 : wK.recorder.current) && void 0 !== KK ? KK : null, rK.busy(), rK.memoryBytes())
     }
   },
-  41996: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      b: () => xh,
-      c: () => Vh,
-      f: () => kh
+  42027: (KK, wK, iK) => {
+    iK.d(wK, {
+      d: () => pK,
+      e: () => aK,
+      h: () => AK
     });
-    const xh = 1024,
-      Vh = 1024 * xh;
+    const pK = 1024,
+      aK = 1024 * pK;
 
-    function kh(hh) {
-      return (hh / Vh).toFixed(1)
+    function AK(KK) {
+      return (KK / aK).toFixed(1)
     }
   },
-  10172: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => xh,
-      h: () => kh,
-      i: () => Vh,
-      k: () => Oh,
-      n: () => Zh,
-      q: () => vh
+  10454: (KK, wK, iK) => {
+    iK.d(wK, {
+      b: () => pK,
+      f: () => AK,
+      h: () => aK,
+      j: () => XK,
+      n: () => rK,
+      r: () => VK
     });
-    const xh = ["page_loaded", "game_loading", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s", "second_game"],
-      Vh = ["joined", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s"],
-      kh = ["unbound_key_burst", "idle_pointer_locked", "menu_toggling", "block_change_refused", "pointer_lock_failed", "rage_quit"],
-      Oh = 3;
+    const pK = ["page_loaded", "game_loading", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s", "second_game"],
+      aK = ["joined", "game_playable", "first_input", "pointer_locked", "first_move", "first_block", "played_60s"],
+      AK = ["unbound_key_burst", "idle_pointer_locked", "menu_toggling", "block_change_refused", "pointer_lock_failed", "rage_quit"],
+      XK = 3;
 
-    function vh(hh) {
-      return void 0 === hh ? -1 : Vh.indexOf(hh)
+    function VK(KK) {
+      return void 0 === KK ? -1 : aK.indexOf(KK)
     }
 
-    function Zh(hh, bh) {
-      return vh(bh) > vh(hh) ? bh : hh
+    function rK(KK, wK) {
+      return VK(wK) > VK(KK) ? wK : KK
     }
   },
-  10179: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      b: () => xh,
-      f: () => kh,
-      j: () => vh,
-      n: () => Rh
+  10465: (KK, wK, iK) => {
+    iK.d(wK, {
+      e: () => pK,
+      g: () => AK,
+      h: () => VK,
+      l: () => QK
     });
-    const xh = ["Unidentified", ...[..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"].map((hh => `Key${hh}`)), ...Array.from({
+    const pK = ["Unidentified", ...[..."ABCDEFGHIJKLMNOPQRSTUVWXYZ"].map((KK => `Key${KK}`)), ...Array.from({
         length: 10
-      }, ((hh, bh) => `Digit${bh}`)), ...Array.from({
+      }, ((KK, wK) => `Digit${wK}`)), ...Array.from({
         length: 12
-      }, ((hh, bh) => `F${bh+1}`)), "Escape", "Tab", "CapsLock", "ShiftLeft", "ShiftRight", "ControlLeft", "ControlRight", "AltLeft", "AltRight", "MetaLeft", "MetaRight", "Space", "Enter", "Backspace", "Delete", "Insert", "Home", "End", "PageUp", "PageDown", "ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight", "Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", ...Array.from({
+      }, ((KK, wK) => `F${wK+1}`)), "Escape", "Tab", "CapsLock", "ShiftLeft", "ShiftRight", "ControlLeft", "ControlRight", "AltLeft", "AltRight", "MetaLeft", "MetaRight", "Space", "Enter", "Backspace", "Delete", "Insert", "Home", "End", "PageUp", "PageDown", "ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight", "Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "ContextMenu", "PrintScreen", "ScrollLock", "Pause", "NumLock", ...Array.from({
         length: 10
-      }, ((hh, bh) => `Numpad${bh}`)), "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal", "NumpadEnter", "Mouse1", "Mouse2", "Mouse3", "Mouse4", "Mouse5"],
-      Vh = new Map(xh.map(((hh, bh) => [hh, bh])));
+      }, ((KK, wK) => `Numpad${wK}`)), "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal", "NumpadEnter", "Mouse1", "Mouse2", "Mouse3", "Mouse4", "Mouse5"],
+      aK = new Map(pK.map(((KK, wK) => [KK, wK])));
 
-    function kh(hh) {
-      var bh;
-      return null !== (bh = Vh.get(hh)) && void 0 !== bh ? bh : 0
+    function AK(KK) {
+      var wK;
+      return null !== (wK = aK.get(KK)) && void 0 !== wK ? wK : 0
     }
-    const Oh = new Set(["Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal"]);
+    const XK = new Set(["Minus", "Equal", "BracketLeft", "BracketRight", "Backslash", "IntlBackslash", "Semicolon", "Quote", "Backquote", "Comma", "Period", "Slash", "NumpadAdd", "NumpadSubtract", "NumpadMultiply", "NumpadDivide", "NumpadDecimal"]);
 
-    function vh(hh) {
-      return /^Key[A-Z]$/.test(hh) ? "letter" : /^(Digit|Numpad)\d$/.test(hh) ? "digit" : Oh.has(hh) ? "symbol" : null
+    function VK(KK) {
+      return /^Key[A-Z]$/.test(KK) ? "letter" : /^(Digit|Numpad)\d$/.test(KK) ? "digit" : XK.has(KK) ? "symbol" : null
     }
-    const Zh = ["forward", "backward", "left", "right", "jump", "sprint", "crouch", "primary", "secondary", "middle"];
+    const rK = ["forward", "backward", "left", "right", "jump", "sprint", "crouch", "primary", "secondary", "middle"];
 
-    function Rh(hh) {
-      return 1 << Zh.indexOf(hh)
+    function QK(KK) {
+      return 1 << rK.indexOf(KK)
     }
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const KK in modules) Object.freeze(modules[KK]);

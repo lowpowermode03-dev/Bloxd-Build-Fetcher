@@ -1,155 +1,155 @@
 export const id = 325;
 export const ids = [325];
 export const modules = {
-  55232: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      PostMatchWinners: () => Th
+  55257: (KK, wK, iK) => {
+    iK.r(wK), iK.d(wK, {
+      PostMatchWinners: () => sK
     });
-    var xh = Bh(52),
-      Vh = Bh(1326),
-      kh = Bh.n(Vh),
-      Oh = Bh(39863),
-      vh = Bh(42646),
-      Zh = Bh(42665),
-      Rh = Bh(2706),
-      nh = Bh(10657),
-      oh = Bh(10654),
-      Wh = Bh(1364);
-    const Th = (0, xh.memo)((function(hh) {
-      var bh, Bh;
+    var pK = iK(59),
+      aK = iK(1340),
+      AK = iK.n(aK),
+      XK = iK(39887),
+      VK = iK(42616),
+      rK = iK(42630),
+      QK = iK(2796),
+      WK = iK(10973),
+      UK = iK(10967),
+      vK = iK(1368);
+    const sK = (0, pK.memo)((function(KK) {
+      var wK, iK;
       let {
-        view: Vh
-      } = hh;
-      const Th = (0, Rh.m)("players"),
-        Hh = (0, xh.useRef)(null),
-        th = Vh.winners.slice(0, (0, nh.A)(Vh)),
-        fh = Vh.winners.length - th.length,
-        Xh = (0, xh.useMemo)((() => th.map((hh => ({
-          cosmetics: (0, nh.f)(hh, Th.byId),
+        view: aK
+      } = KK;
+      const sK = (0, QK.k)("players"),
+        jK = (0, pK.useRef)(null),
+        tK = aK.winners.slice(0, (0, WK.y)(aK)),
+        RK = aK.winners.length - tK.length,
+        cK = (0, pK.useMemo)((() => tK.map((KK => ({
+          cosmetics: (0, WK.h)(KK, sK.byId),
           size: 1.15,
-          QJ: null,
-          animation: vh.g
-        })))), [Vh.report]),
-        Kh = (0, xh.useMemo)((() => ({
-          figures: Xh,
-          shown: Xh.map((() => !0))
-        })), [Xh]);
-      return (0, Zh.d)(Hh, Oh.f, Kh), (0, Wh.jsxs)("div", {
+          zC: null,
+          animation: VK.g
+        })))), [aK.report]),
+        PK = (0, pK.useMemo)((() => ({
+          figures: cK,
+          shown: cK.map((() => !0))
+        })), [cK]);
+      return (0, rK.e)(jK, XK.d, PK), (0, vK.jsxs)("div", {
         className: "PostMatchWinners",
         style: {
-          "--figures": th.length,
-          "--teamColour": null !== (bh = null === (Bh = th[0]) || void 0 === Bh ? void 0 : Bh.colour) && void 0 !== bh ? bh : void 0
+          "--figures": tK.length,
+          "--teamColour": null !== (wK = null === (iK = tK[0]) || void 0 === iK ? void 0 : iK.colour) && void 0 !== wK ? wK : void 0
         },
-        children: [(0, Wh.jsx)("div", {
+        children: [(0, vK.jsx)("div", {
           className: "PostMatchWinnersStage",
-          children: (0, Wh.jsx)("div", {
+          children: (0, vK.jsx)("div", {
             className: "PostMatchWinnersFigures MobPreview",
-            ref: Hh
+            ref: jK
           })
-        }), (0, Wh.jsx)("div", {
+        }), (0, vK.jsx)("div", {
           className: "PostMatchWinnersNames",
-          children: th.map((hh => (0, Wh.jsxs)("div", {
-            className: kh()("PostMatchWinnersName", {
-              IsLocal: hh.isLocal
+          children: tK.map((KK => (0, vK.jsxs)("div", {
+            className: AK()("PostMatchWinnersName", {
+              IsLocal: KK.isLocal
             }),
-            children: [(0, Wh.jsx)("span", {
+            children: [(0, vK.jsx)("span", {
               className: "PostMatchWinnersNameText SmallTextBold",
-              children: hh.name
-            }), (0, Wh.jsx)(oh.d, {
-              row: hh
+              children: KK.name
+            }), (0, vK.jsx)(UK.e, {
+              row: KK
             })]
-          }, hh.index)))
-        }), fh > 0 && (0, Wh.jsxs)("div", {
+          }, KK.index)))
+        }), RK > 0 && (0, vK.jsxs)("div", {
           className: "PostMatchWinnersMore SmallTextBold",
-          children: ["+", fh]
+          children: ["+", RK]
         })]
       })
     }))
   },
-  42665: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => kh
+  42630: (KK, wK, iK) => {
+    iK.d(wK, {
+      e: () => AK
     });
-    var xh = Bh(52),
-      Vh = Bh(6195);
+    var pK = iK(59),
+      aK = iK(6358);
 
-    function kh(hh, bh, Bh) {
-      const kh = (0, xh.useRef)(null),
+    function AK(KK, wK, iK) {
+      const AK = (0, pK.useRef)(null),
         {
-          width: Oh,
-          height: vh
-        } = (0, Vh.d)(hh);
-      (0, xh.useEffect)((() => {
-        const Bh = bh(hh.current);
-        return kh.current = Bh, () => {
-          Bh.close(), kh.current = null
+          width: XK,
+          height: VK
+        } = (0, aK.d)(KK);
+      (0, pK.useEffect)((() => {
+        const iK = wK(KK.current);
+        return AK.current = iK, () => {
+          iK.close(), AK.current = null
         }
-      }), [hh, bh]), (0, xh.useEffect)((() => {
-        Oh <= 0 || vh <= 0 || kh.current.resize(Oh, vh)
-      }), [Oh, vh]), (0, xh.useEffect)((() => {
-        kh.current.show(Bh)
-      }), [Bh])
+      }), [KK, wK]), (0, pK.useEffect)((() => {
+        XK <= 0 || VK <= 0 || AK.current.resize(XK, VK)
+      }), [XK, VK]), (0, pK.useEffect)((() => {
+        AK.current.show(iK)
+      }), [iK])
     }
   },
-  42646: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => Wh,
-      f: () => oh,
-      g: () => Zh
+  42616: (KK, wK, iK) => {
+    iK.d(wK, {
+      e: () => vK,
+      f: () => UK,
+      g: () => rK
     });
-    var xh = Bh(42657),
-      Vh = Bh(42648);
+    var pK = iK(42627),
+      aK = iK(42625);
 
-    function kh(hh, bh) {
-      let [Bh, xh, Vh] = hh;
-      return [0, .5, 1].map((hh => ({
-        timeFraction: hh,
+    function AK(KK, wK) {
+      let [iK, pK, aK] = KK;
+      return [0, .5, 1].map((KK => ({
+        timeFraction: KK,
         rotation: {
-          yx: "catmull-rom-spline",
-          point: [Bh, xh, Vh + (.5 === hh ? bh : 0)]
+          ep: "catmull-rom-spline",
+          point: [iK, pK, aK + (.5 === KK ? wK : 0)]
         }
       })))
     }
 
-    function Oh(hh, bh, Bh) {
+    function XK(KK, wK, iK) {
       return {
-        qx: 3200,
+        Jp: 3200,
         loop: !0,
-        Dx: {
+        Op: {
           Root: {
-            timeline: [0, .5, 1].map((hh => ({
-              timeFraction: hh,
+            timeline: [0, .5, 1].map((KK => ({
+              timeFraction: KK,
               position: {
-                yx: "catmull-rom-spline",
-                point: [0, .5 === hh ? .18 : 0, 0]
+                ep: "catmull-rom-spline",
+                point: [0, .5 === KK ? .18 : 0, 0]
               }
             })))
           },
           HeadMesh: {
-            timeline: [0, .25, .75, 1].map((hh => ({
-              timeFraction: hh,
+            timeline: [0, .25, .75, 1].map((KK => ({
+              timeFraction: KK,
               rotation: {
-                yx: "catmull-rom-spline",
-                point: [0, .25 === hh ? .12 : .75 === hh ? -.12 : 0, 0]
+                ep: "catmull-rom-spline",
+                point: [0, .25 === KK ? .12 : .75 === KK ? -.12 : 0, 0]
               }
             })))
           },
           ArmLeftMesh: {
-            timeline: kh(hh, Bh)
+            timeline: AK(KK, iK)
           },
           ArmRightMesh: {
-            timeline: kh(bh, -Bh)
+            timeline: AK(wK, -iK)
           }
         }
       }
     }
-    const vh = Oh([0, 0, 0], [0, 0, 0], .07),
-      Zh = (0, Vh.c)((0, xh.c)(vh), "mobIdle"),
-      Rh = Oh([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
-      nh = Oh([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
-      oh = (0, Vh.c)((0, xh.c)(Rh), "gunReady"),
-      Wh = (0, Vh.c)((0, xh.c)(nh), "gunAimed")
+    const VK = XK([0, 0, 0], [0, 0, 0], .07),
+      rK = (0, aK.d)((0, pK.b)(VK), "mobIdle"),
+      QK = XK([-.2 * Math.PI, -.15 * Math.PI, 0], [-.1 * Math.PI, .18 * Math.PI, 0], .02),
+      WK = XK([-.4 * Math.PI, -.15 * Math.PI, 0], [-.3 * Math.PI, .18 * Math.PI, 0], .02),
+      UK = (0, aK.d)((0, pK.b)(QK), "gunReady"),
+      vK = (0, aK.d)((0, pK.b)(WK), "gunAimed")
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const KK in modules) Object.freeze(modules[KK]);

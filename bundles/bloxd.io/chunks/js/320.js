@@ -1,146 +1,146 @@
 export const id = 320;
 export const ids = [320];
 export const modules = {
-  42568: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      getPlayerAchievementsRequest: () => lh,
-      invalidatePlayerAchievements: () => th,
-      prefetchPlayerAchievements: () => Ch,
-      usePlayerAchievements: () => ih
+  42552: (KK, wK, iK) => {
+    iK.r(wK), iK.d(wK, {
+      getPlayerAchievementsRequest: () => qK,
+      invalidatePlayerAchievements: () => tK,
+      prefetchPlayerAchievements: () => gK,
+      usePlayerAchievements: () => IK
     });
-    var xh = Bh(52),
-      Vh = Bh(2185),
-      kh = Bh.n(Vh),
-      Oh = Bh(395),
-      vh = Bh(419),
-      Zh = Bh(2419),
-      Rh = Bh(1965),
-      nh = Bh(2198),
-      oh = Bh(2192),
-      Wh = Bh(1388);
-    const Th = new(kh())({
+    var pK = iK(59),
+      aK = iK(2255),
+      AK = iK.n(aK),
+      XK = iK(414),
+      VK = iK(430),
+      rK = iK(2512),
+      QK = iK(2018),
+      WK = iK(2277),
+      UK = iK(2273),
+      vK = iK(1397);
+    const sK = new(AK())({
         ttl: 6e4,
         max: 100
       }),
-      Hh = new Set;
+      jK = new Set;
 
-    function th() {
-      Th.clear();
-      for (const hh of Hh) hh()
+    function tK() {
+      sK.clear();
+      for (const KK of jK) KK()
     }
 
-    function fh(hh) {
-      var bh, Bh, xh;
-      return `${null!==(bh=hh.playerUrlId)&&void 0!==bh?bh:""}|${null!==(Bh=hh.playerLowerCaseName)&&void 0!==Bh?Bh:""}|${null!==(xh=hh.achScope)&&void 0!==xh?xh:""}|${!0===hh.achAll}`
+    function RK(KK) {
+      var wK, iK, pK;
+      return `${null!==(wK=KK.playerUrlId)&&void 0!==wK?wK:""}|${null!==(iK=KK.playerLowerCaseName)&&void 0!==iK?iK:""}|${null!==(pK=KK.achScope)&&void 0!==pK?pK:""}|${!0===KK.achAll}`
     }
-    const Xh = new Set([420, 435]),
-      Kh = new WeakSet;
-    const mh = 1500;
+    const cK = new Set([420, 435]),
+      PK = new WeakSet;
+    const uK = 1500;
 
-    function wh(hh, bh) {
-      const Bh = fh(bh),
-        xh = Th.get(Bh);
-      if ((null === xh || void 0 === xh ? void 0 : xh.userContext) === hh) return xh.response;
-      const Vh = async function(hh, bh) {
+    function YK(KK, wK) {
+      const iK = RK(wK),
+        pK = sK.get(iK);
+      if ((null === pK || void 0 === pK ? void 0 : pK.userContext) === KK) return pK.response;
+      const aK = async function(KK, wK) {
         try {
-          return await hh()
-        } catch (xh) {
-          var Bh;
-          if (!(xh instanceof Oh.d) || 429 !== xh.httpCode) throw xh;
-          if (await (0, vh.P)((0, nh.g)(Math.max(mh, null !== (Bh = xh.retryAfterMs) && void 0 !== Bh ? Bh : 0))), !bh()) throw Kh.add(xh), xh;
-          return hh()
+          return await KK()
+        } catch (pK) {
+          var iK;
+          if (!(pK instanceof XK.b) || 429 !== pK.httpCode) throw pK;
+          if (await (0, VK.Q)((0, WK.g)(Math.max(uK, null !== (iK = pK.retryAfterMs) && void 0 !== iK ? iK : 0))), !wK()) throw PK.add(pK), pK;
+          return KK()
         }
-      }((() => Rh.c.makeSocialApiRequest("/social/get-player-achievements", hh, bh)), (() => {
-        var hh;
-        return (null === (hh = Th.get(Bh)) || void 0 === hh ? void 0 : hh.response) === Vh
-      })).then((hh => function(hh) {
-        var bh, Bh;
-        return null === hh.achView ? hh : {
-          ...hh,
-          achReleasedScopes: null !== (bh = hh.achReleasedScopes) && void 0 !== bh ? bh : [],
-          achOwnAll: null !== (Bh = hh.achOwnAll) && void 0 !== Bh ? Bh : null
+      }((() => QK.e.makeSocialApiRequest("/social/get-player-achievements", KK, wK)), (() => {
+        var KK;
+        return (null === (KK = sK.get(iK)) || void 0 === KK ? void 0 : KK.response) === aK
+      })).then((KK => function(KK) {
+        var wK, iK;
+        return null === KK.achView ? KK : {
+          ...KK,
+          achReleasedScopes: null !== (wK = KK.achReleasedScopes) && void 0 !== wK ? wK : [],
+          achOwnAll: null !== (iK = KK.achOwnAll) && void 0 !== iK ? iK : null
         }
-      }(hh)));
-      return Th.set(Bh, {
-        userContext: hh,
-        response: Vh
-      }), Vh.catch((hh => {
-        var bh;
-        ! function(hh) {
-          hh instanceof Oh.d && Xh.has(hh.httpCode) || hh instanceof Error && Kh.has(hh) || (0, Zh.reportClientError)("uncaught", hh, `achievements_${(0,oh.g)(hh)}`)
-        }(hh), (null === (bh = Th.get(Bh)) || void 0 === bh ? void 0 : bh.response) === Vh && Th.delete(Bh)
-      })), Vh
+      }(KK)));
+      return sK.set(iK, {
+        userContext: KK,
+        response: aK
+      }), aK.catch((KK => {
+        var wK;
+        ! function(KK) {
+          KK instanceof XK.b && cK.has(KK.httpCode) || KK instanceof Error && PK.has(KK) || (0, rK.reportClientError)("uncaught", KK, `achievements_${(0,UK.i)(KK)}`)
+        }(KK), (null === (wK = sK.get(iK)) || void 0 === wK ? void 0 : wK.response) === aK && sK.delete(iK)
+      })), aK
     }
 
-    function lh(hh) {
-      return hh.urlId ? {
-        playerUrlId: hh.urlId
+    function qK(KK) {
+      return KK.urlId ? {
+        playerUrlId: KK.urlId
       } : {
-        playerLowerCaseName: hh.name.toLowerCase()
+        playerLowerCaseName: KK.name.toLowerCase()
       }
     }
 
-    function Ch(hh, bh) {
-      wh(hh, lh(bh))
+    function gK(KK, wK) {
+      YK(KK, qK(wK))
     }
 
-    function ih(hh) {
+    function IK(KK) {
       const {
-        userContext: bh,
-        isUserContextUpdating: Bh
-      } = (0, Wh.e)(), Vh = null === hh || void 0 === hh ? void 0 : hh.playerUrlId, kh = null === hh || void 0 === hh ? void 0 : hh.playerLowerCaseName, Oh = null === hh || void 0 === hh ? void 0 : hh.achScope, vh = null === hh || void 0 === hh ? void 0 : hh.achAll, Zh = hh && fh(hh), [Rh, nh] = (0, xh.useState)({
+        userContext: wK,
+        isUserContextUpdating: iK
+      } = (0, vK.c)(), aK = null === KK || void 0 === KK ? void 0 : KK.playerUrlId, AK = null === KK || void 0 === KK ? void 0 : KK.playerLowerCaseName, XK = null === KK || void 0 === KK ? void 0 : KK.achScope, VK = null === KK || void 0 === KK ? void 0 : KK.achAll, rK = KK && RK(KK), [QK, WK] = (0, pK.useState)({
         key: null,
         userContext: null,
         state: {
           status: "loading"
         }
-      }), [oh, Th] = (0, xh.useState)(0);
-      return (0, xh.useEffect)((() => {
-        const hh = () => {
-          Th((hh => hh + 1))
+      }), [UK, sK] = (0, pK.useState)(0);
+      return (0, pK.useEffect)((() => {
+        const KK = () => {
+          sK((KK => KK + 1))
         };
-        return Hh.add(hh), () => {
-          Hh.delete(hh)
+        return jK.add(KK), () => {
+          jK.delete(KK)
         }
-      }), []), (0, xh.useEffect)((() => {
-        if (null === Zh || Bh) return;
-        let hh = !0;
-        return nh((hh => hh.key === Zh && hh.userContext === bh && "loaded" === hh.state.status ? hh : {
-          key: Zh,
-          userContext: bh,
+      }), []), (0, pK.useEffect)((() => {
+        if (null === rK || iK) return;
+        let KK = !0;
+        return WK((KK => KK.key === rK && KK.userContext === wK && "loaded" === KK.state.status ? KK : {
+          key: rK,
+          userContext: wK,
           state: {
             status: "loading"
           }
-        })), wh(bh, {
-          playerUrlId: Vh,
-          playerLowerCaseName: kh,
-          achScope: Oh,
-          achAll: vh
-        }).then((Bh => {
-          hh && nh({
-            key: Zh,
-            userContext: bh,
+        })), YK(wK, {
+          playerUrlId: aK,
+          playerLowerCaseName: AK,
+          achScope: XK,
+          achAll: VK
+        }).then((iK => {
+          KK && WK({
+            key: rK,
+            userContext: wK,
             state: {
               status: "loaded",
-              response: Bh
+              response: iK
             }
           })
-        })).catch((Bh => {
-          console.error("Failed to load player achievements", Bh), hh && nh({
-            key: Zh,
-            userContext: bh,
+        })).catch((iK => {
+          console.error("Failed to load player achievements", iK), KK && WK({
+            key: rK,
+            userContext: wK,
             state: {
               status: "failed"
             }
           })
         })), () => {
-          hh = !1
+          KK = !1
         }
-      }), [Zh, Bh, bh, oh]), Rh.key === Zh ? Rh.state : {
+      }), [rK, iK, wK, UK]), QK.key === rK ? QK.state : {
         status: "loading"
       }
     }
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const KK in modules) Object.freeze(modules[KK]);

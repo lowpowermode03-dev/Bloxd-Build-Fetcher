@@ -1,385 +1,385 @@
 export const id = 273;
 export const ids = [272, 273];
 export const modules = {
-  55154: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      CharacterPreview: () => Ch
+  55198: (KK, wK, iK) => {
+    iK.r(wK), iK.d(wK, {
+      CharacterPreview: () => gK
     });
-    var xh = Bh(1326),
-      Vh = Bh.n(xh),
-      kh = Bh(52),
-      Oh = Bh(6195),
-      vh = Bh(747),
-      Zh = Bh(5248),
-      Rh = Bh(3675),
-      nh = Bh(39863),
-      oh = Bh(6153),
-      Wh = Bh(87),
-      Th = Bh(42033),
-      Hh = Bh(3689),
-      th = Bh(1600),
-      fh = Bh(3669),
-      Xh = Bh(3680),
-      Kh = Bh(39425),
-      mh = Bh(1364);
+    var pK = iK(1340),
+      aK = iK.n(pK),
+      AK = iK(59),
+      XK = iK(6358),
+      VK = iK(722),
+      rK = iK(5405),
+      QK = iK(3794),
+      WK = iK(39887),
+      UK = iK(6315),
+      vK = iK(96),
+      sK = iK(42055),
+      jK = iK(3815),
+      tK = iK(1625),
+      RK = iK(3786),
+      cK = iK(3797),
+      PK = iK(39456),
+      uK = iK(1368);
 
-    function wh(hh, bh, Bh, xh) {
+    function YK(KK, wK, iK, pK) {
       let {
-        framing: Vh,
-        owner: kh
-      } = Bh;
+        framing: aK,
+        owner: AK
+      } = iK;
       try {
-        (0, th.logClientErrorFromEveryPage)(bh, {
+        (0, tK.logClientErrorFromEveryPage)(wK, {
           site: "characterPreview",
-          step: hh,
-          framing: Vh,
-          owner: kh,
-          client: nh.i.client(),
-          ...null === xh || void 0 === xh ? void 0 : xh()
+          step: KK,
+          framing: aK,
+          owner: AK,
+          client: WK.g.client(),
+          ...null === pK || void 0 === pK ? void 0 : pK()
         })
-      } catch (Oh) {
-        console.warn("Failed to log the character preview's failure", Oh)
+      } catch (XK) {
+        console.warn("Failed to log the character preview's failure", XK)
       }
     }
-    const lh = new Set;
-    const Ch = (0, kh.memo)((0, kh.forwardRef)((function(hh, bh) {
+    const qK = new Set;
+    const gK = (0, AK.memo)((0, AK.forwardRef)((function(KK, wK) {
       let {
-        onReady: Bh,
-        onDrawn: xh,
-        onLateDrawn: th,
-        onSetupFailed: Ch,
-        owner: ih = "other",
-        framing: Yh = "player",
-        forcedCosmetics: Qh,
-        EZ: Lh,
-        emotePlaySeq: ph,
-        turntableFromYaw: dh = null,
-        openingTurn: Ih = 0,
-        nametag: Jh,
-        loadingCover: Sh = !0,
-        loadingOutfit: ah,
-        zoom: Nh,
-        still: gh = !1,
-        KB: Fh = !1
-      } = hh;
-      const sh = (0, kh.useRef)(null),
+        onReady: iK,
+        onDrawn: pK,
+        onLateDrawn: tK,
+        onSetupFailed: gK,
+        owner: IK = "other",
+        framing: LK = "player",
+        forcedCosmetics: HK,
+        Tr: hK,
+        emotePlaySeq: NK,
+        turntableFromYaw: bK = null,
+        openingTurn: CK = 0,
+        nametag: DK,
+        loadingCover: JK = !0,
+        loadingOutfit: MK,
+        zoom: OK,
+        still: dK = !1,
+        ip: fK = !1
+      } = KK;
+      const eK = (0, AK.useRef)(null),
         {
-          width: qh,
-          height: zh
-        } = (0, Oh.d)(sh),
-        ch = Fh && !(0, Wh.isMobile)() && "desktop" === (0, Wh.getPlatformType)() ? Th.e : void 0,
-        Dh = (0, kh.useRef)(null),
-        jh = (0, kh.useRef)({}),
-        eh = (0, kh.useRef)({}),
-        [Gh, yh] = (0, kh.useState)(0),
-        Ph = (0, kh.useRef)(0),
-        rh = Gh > 0,
-        Uh = (0, kh.useRef)(Bh);
-      Uh.current = Bh;
-      const Ah = (0, kh.useRef)(xh);
-      Ah.current = xh;
-      const Mh = (0, kh.useRef)(th);
-      Mh.current = th;
-      const Eh = (0, kh.useRef)(Ch);
-      Eh.current = Ch;
-      const uh = (0, kh.useRef)(null),
-        hb = (0, kh.useRef)(!1),
-        bb = (0, kh.useRef)(Jh);
-      bb.current = Jh;
-      const Bb = (0, kh.useRef)(Ih),
-        xb = (0, kh.useRef)(Nh);
-      xb.current = Nh;
-      const Vb = (0, kh.useRef)(Nh),
-        kb = (0, kh.useRef)(0),
-        Ob = (0, kh.useRef)(!1),
-        [vb, Zb] = (0, kh.useState)(!0),
-        Rb = (0, kh.useRef)(!0),
-        nb = (0, kh.useCallback)((hh => {
-          Rb.current = hh, Zb(hh)
+          width: oK,
+          height: FK
+        } = (0, XK.d)(eK),
+        ZK = fK && !(0, vK.isMobile)() && "desktop" === (0, vK.getPlatformType)() ? sK.g : void 0,
+        xK = (0, AK.useRef)(null),
+        yK = (0, AK.useRef)({}),
+        zK = (0, AK.useRef)({}),
+        [SK, mK] = (0, AK.useState)(0),
+        TK = (0, AK.useRef)(0),
+        GK = SK > 0,
+        EK = (0, AK.useRef)(iK);
+      EK.current = iK;
+      const kK = (0, AK.useRef)(pK);
+      kK.current = pK;
+      const lK = (0, AK.useRef)(tK);
+      lK.current = tK;
+      const nK = (0, AK.useRef)(gK);
+      nK.current = gK;
+      const BK = (0, AK.useRef)(null),
+        Kw = (0, AK.useRef)(!1),
+        ww = (0, AK.useRef)(DK);
+      ww.current = DK;
+      const iw = (0, AK.useRef)(CK),
+        pw = (0, AK.useRef)(OK);
+      pw.current = OK;
+      const aw = (0, AK.useRef)(OK),
+        Aw = (0, AK.useRef)(0),
+        Xw = (0, AK.useRef)(!1),
+        [Vw, rw] = (0, AK.useState)(!0),
+        Qw = (0, AK.useRef)(!0),
+        Ww = (0, AK.useCallback)((KK => {
+          Qw.current = KK, rw(KK)
         }), []),
-        ob = Sh && vb,
-        [Wb, Tb] = (0, kh.useState)(ob),
-        [Hb, tb] = (0, kh.useState)(!1);
-      Wb !== ob && (Tb(ob), tb(!ob && Sh));
-      const fb = (0, kh.useCallback)((() => {
-          tb(!1)
+        Uw = JK && Vw,
+        [vw, sw] = (0, AK.useState)(Uw),
+        [jw, tw] = (0, AK.useState)(!1);
+      vw !== Uw && (sw(Uw), tw(!Uw && JK));
+      const Rw = (0, AK.useCallback)((() => {
+          tw(!1)
         }), []),
-        [Xb, Kb] = (0, kh.useState)(),
-        mb = Object.keys(jh.current).length > 0 ? jh.current : null !== ah && void 0 !== ah ? ah : {},
-        wb = null !== Xb && void 0 !== Xb ? Xb : (0, Xh.s)(mb, Qh),
-        lb = (0, kh.useRef)({
-          framing: Yh,
-          owner: ih
+        [Pw, uw] = (0, AK.useState)(),
+        Yw = Object.keys(yK.current).length > 0 ? yK.current : null !== MK && void 0 !== MK ? MK : {},
+        qw = null !== Pw && void 0 !== Pw ? Pw : (0, cK.w)(Yw, HK),
+        gw = (0, AK.useRef)({
+          framing: LK,
+          owner: IK
         }),
-        Cb = (0, kh.useCallback)((() => {
-          const hh = Dh.current,
-            bh = Boolean(Ah.current) && !hb.current,
-            Bh = Rb.current;
-          if (!hh || !bh && !Bh || !Ob.current) return;
-          const xh = {};
-          uh.current = xh, queueMicrotask((() => {
-            if (uh.current !== xh) return;
-            Bh && Dh.current === hh && Kb((0, Xh.s)(jh.current, eh.current));
-            const Vh = Promise.all(vh.y.map((bh => hh.untilDrawn(bh)))),
-              kh = Vh.then((() => function(hh) {
-                var bh;
-                const Bh = null === (bh = hh.untilShown) || void 0 === bh ? void 0 : bh.call(hh);
-                return Bh ? new Promise((hh => {
-                  const bh = setTimeout(hh, 1e4);
-                  Bh.finally((() => {
-                    clearTimeout(bh), hh()
+        Iw = (0, AK.useCallback)((() => {
+          const KK = xK.current,
+            wK = Boolean(kK.current) && !Kw.current,
+            iK = Qw.current;
+          if (!KK || !wK && !iK || !Xw.current) return;
+          const pK = {};
+          BK.current = pK, queueMicrotask((() => {
+            if (BK.current !== pK) return;
+            iK && xK.current === KK && uw((0, cK.w)(yK.current, zK.current));
+            const aK = Promise.all(VK.t.map((wK => KK.untilDrawn(wK)))),
+              AK = aK.then((() => function(KK) {
+                var wK;
+                const iK = null === (wK = KK.untilShown) || void 0 === wK ? void 0 : wK.call(KK);
+                return iK ? new Promise((KK => {
+                  const wK = setTimeout(KK, 1e4);
+                  iK.finally((() => {
+                    clearTimeout(wK), KK()
                   }))
                 })) : Promise.resolve()
-              }(hh))).then((() => {
-                var bh;
-                return !(null !== (bh = hh.cantDraw) && void 0 !== bh && bh.call(hh))
-              }), (bh => (console.error("Failed to draw the character preview", bh), Dh.current === hh && uh.current === xh && hh.isReady() && wh("draw", bh, lb.current), !1))),
-              Oh = new Promise((hh => {
+              }(KK))).then((() => {
+                var wK;
+                return !(null !== (wK = KK.cantDraw) && void 0 !== wK && wK.call(KK))
+              }), (wK => (console.error("Failed to draw the character preview", wK), xK.current === KK && BK.current === pK && KK.isReady() && YK("draw", wK, gw.current), !1))),
+              XK = new Promise((KK => {
                 setTimeout((() => {
-                  hh("capped")
+                  KK("capped")
                 }), 1e4)
               })),
-              Zh = Vh.then((() => "ended"), (() => "ended"));
-            Promise.race([Zh, Oh]).then((hh => "capped" === hh ? hh : kh)).then((Vh => {
-              if (Dh.current !== hh || uh.current !== xh) return;
-              Bh && Rb.current && nb(!1);
-              const Oh = Ah.current;
-              bh && !hb.current && Oh && (hb.current = !0, "capped" === Vh ? function(hh, bh, Bh, xh, Vh) {
-                lh.has(Bh.owner) || (lh.add(Bh.owner), wh("unfinished", new Error("the character preview hadn't drawn after 10000 ms"), Bh, (() => {
-                  var bh;
+              rK = aK.then((() => "ended"), (() => "ended"));
+            Promise.race([rK, XK]).then((KK => "capped" === KK ? KK : AK)).then((aK => {
+              if (xK.current !== KK || BK.current !== pK) return;
+              iK && Qw.current && Ww(!1);
+              const XK = kK.current;
+              wK && !Kw.current && XK && (Kw.current = !0, "capped" === aK ? function(KK, wK, iK, pK, aK) {
+                qK.has(iK.owner) || (qK.add(iK.owner), YK("unfinished", new Error("the character preview hadn't drawn after 10000 ms"), iK, (() => {
+                  var wK;
                   return {
-                    ...null === (bh = hh.drawWaitState) || void 0 === bh ? void 0 : bh.call(hh),
-                    ...(0, Kh.deviceLogFields)()
+                    ...null === (wK = KK.drawWaitState) || void 0 === wK ? void 0 : wK.call(KK),
+                    ...(0, PK.deviceLogFields)()
                   }
-                }))), xh(!1), bh.then((hh => {
-                  hh && Vh()
+                }))), pK(!1), wK.then((KK => {
+                  KK && aK()
                 }))
-              }(hh, kh, lb.current, Oh, (() => {
-                var bh;
-                Dh.current === hh && uh.current === xh && hh.isReady() && (null === (bh = Mh.current) || void 0 === bh || bh.call(Mh))
-              })) : Oh(Vh))
+              }(KK, AK, gw.current, XK, (() => {
+                var wK;
+                xK.current === KK && BK.current === pK && KK.isReady() && (null === (wK = lK.current) || void 0 === wK || wK.call(lK))
+              })) : XK(aK))
             }))
           }))
-        }), [nb]);
-      return (0, kh.useImperativeHandle)(bh, (() => {
-        const hh = (hh, bh) => {
-          var Bh;
-          (jh.current[hh] = bh, null !== Qh && void 0 !== Qh && Qh[hh]) || (null === (Bh = Dh.current) || void 0 === Bh || Bh.setCosmetic(hh, bh), Cb())
+        }), [Ww]);
+      return (0, AK.useImperativeHandle)(wK, (() => {
+        const KK = (KK, wK) => {
+          var iK;
+          (yK.current[KK] = wK, null !== HK && void 0 !== HK && HK[KK]) || (null === (iK = xK.current) || void 0 === iK || iK.setCosmetic(KK, wK), Iw())
         };
         return {
-          updateCosmetic: hh,
-          setAllCosmetics(bh) {
-            for (const xh of vh.y) {
-              var Bh;
-              hh(xh, null !== (Bh = bh[xh]) && void 0 !== Bh ? Bh : (0, Zh.c)(xh))
+          updateCosmetic: KK,
+          setAllCosmetics(wK) {
+            for (const pK of VK.t) {
+              var iK;
+              KK(pK, null !== (iK = wK[pK]) && void 0 !== iK ? iK : (0, rK.b)(pK))
             }
           },
           isReady() {
-            var hh, bh;
-            return null !== (hh = null === (bh = Dh.current) || void 0 === bh ? void 0 : bh.isReady()) && void 0 !== hh && hh
+            var KK, wK;
+            return null !== (KK = null === (wK = xK.current) || void 0 === wK ? void 0 : wK.isReady()) && void 0 !== KK && KK
           },
           resetCamera() {
-            var hh;
-            null === (hh = Dh.current) || void 0 === hh || hh.resetCamera()
+            var KK;
+            null === (KK = xK.current) || void 0 === KK || KK.resetCamera()
           },
-          setOrbit(hh) {
-            var bh;
-            null === (bh = Dh.current) || void 0 === bh || bh.setOrbit(hh)
+          setOrbit(KK) {
+            var wK;
+            null === (wK = xK.current) || void 0 === wK || wK.setOrbit(KK)
           },
-          turnCamera(hh) {
-            var bh;
-            const Bh = Rh.e[Yh];
-            null === (bh = Dh.current) || void 0 === bh || bh.setOrbit({
-              ...Bh,
-              yaw: Bh.yaw + hh
+          turnCamera(KK) {
+            var wK;
+            const iK = QK.d[LK];
+            null === (wK = xK.current) || void 0 === wK || wK.setOrbit({
+              ...iK,
+              yaw: iK.yaw + KK
             })
           },
-          async ensureReadyForCapture(hh) {
-            var bh;
-            await (null === (bh = Dh.current) || void 0 === bh ? void 0 : bh.untilDrawn(hh))
+          async ensureReadyForCapture(KK) {
+            var wK;
+            await (null === (wK = xK.current) || void 0 === wK ? void 0 : wK.untilDrawn(KK))
           },
           getDevTools() {
-            var hh;
-            return null !== (hh = Dh.current) && void 0 !== hh && hh.isReady() ? Dh.current.dev : null
+            var KK;
+            return null !== (KK = xK.current) && void 0 !== KK && KK.isReady() ? xK.current.dev : null
           },
           hideNametag() {
-            var hh;
-            return kb.current++, null === (hh = Dh.current) || void 0 === hh || hh.setNametag(null), () => {
-              var hh, bh;
-              (kb.current--, 0 === kb.current) && (null === (hh = Dh.current) || void 0 === hh || hh.setNametag(null !== (bh = bb.current) && void 0 !== bh ? bh : null))
+            var KK;
+            return Aw.current++, null === (KK = xK.current) || void 0 === KK || KK.setNametag(null), () => {
+              var KK, wK;
+              (Aw.current--, 0 === Aw.current) && (null === (KK = xK.current) || void 0 === KK || KK.setNametag(null !== (wK = ww.current) && void 0 !== wK ? wK : null))
             }
           }
         }
-      }), [Qh, Yh, Cb]), (0, kh.useEffect)((() => {
-        const hh = oh.d.register(ih);
-        let bh = !0;
+      }), [HK, LK, Iw]), (0, AK.useEffect)((() => {
+        const KK = UK.e.register(IK);
+        let wK = !0;
         return (() => {
-          const hh = nh.i.openCharacter(sh.current, Yh);
-          Dh.current = hh, eh.current = {}, yh(0), hh.ready.then((() => {
-            if (bh && Dh.current === hh) {
-              if (Ph.current++, yh(Ph.current), Vb.current = xb.current, void 0 !== xb.current && hh.setZoom(xb.current), 0 !== Bb.current) {
-                const bh = Rh.e[Yh];
-                hh.setOrbit({
-                  ...bh,
-                  yaw: bh.yaw + Bb.current
+          const KK = WK.g.openCharacter(eK.current, LK);
+          xK.current = KK, zK.current = {}, mK(0), KK.ready.then((() => {
+            if (wK && xK.current === KK) {
+              if (TK.current++, mK(TK.current), aw.current = pw.current, void 0 !== pw.current && KK.setZoom(pw.current), 0 !== iw.current) {
+                const wK = QK.d[LK];
+                KK.setOrbit({
+                  ...wK,
+                  yaw: wK.yaw + iw.current
                 })
               }
-              Uh.current()
+              EK.current()
             }
-          })).catch((Bh => {
-            var xh;
-            (console.error("Failed to set up the character preview", Bh), bh && Dh.current === hh) && (nb(!1), wh("setup", Bh, lb.current), null === (xh = Eh.current) || void 0 === xh || xh.call(Eh))
+          })).catch((iK => {
+            var pK;
+            (console.error("Failed to set up the character preview", iK), wK && xK.current === KK) && (Ww(!1), YK("setup", iK, gw.current), null === (pK = nK.current) || void 0 === pK || pK.call(nK))
           }))
         })(), () => {
-          bh = !1, hh();
-          Dh.current.close(), Dh.current = null
+          wK = !1, KK();
+          xK.current.close(), xK.current = null
         }
-      }), []), (0, kh.useEffect)((() => {
-        Dh.current.setStill(gh)
-      }), [gh]), (0, kh.useEffect)((() => {
-        qh <= 0 || zh <= 0 || Dh.current.resize(qh, zh, ch)
-      }), [qh, zh, ch]), (0, kh.useEffect)((() => {
-        if (!rh || Vb.current === Nh) return;
-        Vb.current = Nh;
-        const hh = Dh.current;
-        void 0 === Nh ? (hh.resetCamera(), hh.setOrbit(Rh.e[Yh])) : hh.setZoom(Nh)
-      }), [Nh, rh, Yh]), (0, kh.useEffect)((() => {
-        if (0 === Gh) return;
-        const hh = eh.current;
-        for (const bh of vh.y) {
-          const Bh = null === Qh || void 0 === Qh ? void 0 : Qh[bh],
-            xh = hh[bh];
-          Bh && Bh !== xh ? Dh.current.setCosmetic(bh, Bh) : !Bh && xh && jh.current[bh] && Dh.current.setCosmetic(bh, jh.current[bh])
+      }), []), (0, AK.useEffect)((() => {
+        xK.current.setStill(dK)
+      }), [dK]), (0, AK.useEffect)((() => {
+        oK <= 0 || FK <= 0 || xK.current.resize(oK, FK, ZK)
+      }), [oK, FK, ZK]), (0, AK.useEffect)((() => {
+        if (!GK || aw.current === OK) return;
+        aw.current = OK;
+        const KK = xK.current;
+        void 0 === OK ? (KK.resetCamera(), KK.setOrbit(QK.d[LK])) : KK.setZoom(OK)
+      }), [OK, GK, LK]), (0, AK.useEffect)((() => {
+        if (0 === SK) return;
+        const KK = zK.current;
+        for (const wK of VK.t) {
+          const iK = null === HK || void 0 === HK ? void 0 : HK[wK],
+            pK = KK[wK];
+          iK && iK !== pK ? xK.current.setCosmetic(wK, iK) : !iK && pK && yK.current[wK] && xK.current.setCosmetic(wK, yK.current[wK])
         }
-        eh.current = {
-          ...Qh
-        }, Ob.current = !0, Cb()
-      }), [Qh, Gh, Cb]), (0, kh.useEffect)((() => {
-        rh && Dh.current.playEmote(null !== Lh && void 0 !== Lh ? Lh : null)
-      }), [Lh, ph, rh]), (0, kh.useEffect)((() => {
-        rh && Dh.current.showScene(Fh)
-      }), [Fh, rh]), (0, kh.useEffect)((() => {
-        rh && 0 === kb.current && Dh.current.setNametag(null !== Jh && void 0 !== Jh ? Jh : null)
-      }), [Jh, rh]), (0, kh.useEffect)((() => {
-        if (!Hb) return;
-        const hh = window.setTimeout(fb, 500);
+        zK.current = {
+          ...HK
+        }, Xw.current = !0, Iw()
+      }), [HK, SK, Iw]), (0, AK.useEffect)((() => {
+        GK && xK.current.playEmote(null !== hK && void 0 !== hK ? hK : null)
+      }), [hK, NK, GK]), (0, AK.useEffect)((() => {
+        GK && xK.current.showScene(fK)
+      }), [fK, GK]), (0, AK.useEffect)((() => {
+        GK && 0 === Aw.current && xK.current.setNametag(null !== DK && void 0 !== DK ? DK : null)
+      }), [DK, GK]), (0, AK.useEffect)((() => {
+        if (!jw) return;
+        const KK = window.setTimeout(Rw, 500);
         return () => {
-          window.clearTimeout(hh)
+          window.clearTimeout(KK)
         }
-      }), [Hb, fb]), (0, kh.useEffect)((() => {
-        if (!rh || null === dh || ob) return;
-        const hh = Dh.current,
+      }), [jw, Rw]), (0, AK.useEffect)((() => {
+        if (!GK || null === bK || Uw) return;
+        const KK = xK.current,
           {
-            pitch: bh,
-            radius: Bh
-          } = Rh.e[Yh];
-        if (hh.setOrbit({
-            yaw: (0, Xh.n)(dh),
-            pitch: bh,
-            radius: Bh
-          }), (0, Hh.d)()) return () => {
-          Dh.current === hh && hh.resetCamera()
+            pitch: wK,
+            radius: iK
+          } = QK.d[LK];
+        if (KK.setOrbit({
+            yaw: (0, cK.q)(bK),
+            pitch: wK,
+            radius: iK
+          }), (0, jK.b)()) return () => {
+          xK.current === KK && KK.resetCamera()
         };
-        const xh = performance.now();
-        let Vh = 0;
-        const kh = Oh => {
-          Dh.current === hh && (hh.setOrbit({
-            yaw: dh + (Oh - xh) / 6e3 * 2 * Math.PI,
-            pitch: bh,
-            radius: Bh
-          }), Vh = requestAnimationFrame(kh))
+        const pK = performance.now();
+        let aK = 0;
+        const AK = XK => {
+          xK.current === KK && (KK.setOrbit({
+            yaw: bK + (XK - pK) / 6e3 * 2 * Math.PI,
+            pitch: wK,
+            radius: iK
+          }), aK = requestAnimationFrame(AK))
         };
-        return Vh = requestAnimationFrame(kh), () => {
-          cancelAnimationFrame(Vh), Dh.current === hh && hh.resetCamera()
+        return aK = requestAnimationFrame(AK), () => {
+          cancelAnimationFrame(aK), xK.current === KK && KK.resetCamera()
         }
-      }), [rh, dh, ob]), (0, mh.jsx)("div", {
-        className: Vh()("CharCustomisationPreview", {
-          CharCustomisationPreviewLoading: ob
+      }), [GK, bK, Uw]), (0, uK.jsx)("div", {
+        className: aK()("CharCustomisationPreview", {
+          CharCustomisationPreviewLoading: Uw
         }),
-        ref: sh,
-        children: (ob || Hb) && (0, mh.jsx)(fh.h, {
-          framing: Yh,
-          turntableFromYaw: dh,
-          openingTurn: Bb.current,
-          zoom: Nh,
-          outfit: wb,
-          leaving: !ob,
-          onGone: fb
+        ref: eK,
+        children: (Uw || jw) && (0, uK.jsx)(RK.g, {
+          framing: LK,
+          turntableFromYaw: bK,
+          openingTurn: iw.current,
+          zoom: OK,
+          outfit: qw,
+          leaving: !Uw,
+          onGone: Rw
         })
       })
     })))
   },
-  39425: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      deviceLogFields: () => Oh
+  39456: (KK, wK, iK) => {
+    iK.r(wK), iK.d(wK, {
+      deviceLogFields: () => XK
     });
-    var xh = Bh(3166),
-      Vh = Bh(933);
+    var pK = iK(3295),
+      aK = iK(905);
 
-    function kh(hh) {
-      return "number" === typeof hh && Number.isFinite(hh) && hh > 0 ? String(hh) : "unknown"
+    function AK(KK) {
+      return "number" === typeof KK && Number.isFinite(KK) && KK > 0 ? String(KK) : "unknown"
     }
 
-    function Oh() {
-      var hh;
+    function XK() {
+      var KK;
       return {
-        gpu: null !== (hh = (0, Vh.y)()) && void 0 !== hh ? hh : "unknown",
-        deviceMemory: kh((0, xh.u)()),
-        cores: kh(navigator.hardwareConcurrency)
+        gpu: null !== (KK = (0, aK.x)()) && void 0 !== KK ? KK : "unknown",
+        deviceMemory: AK((0, pK.m)()),
+        cores: AK(navigator.hardwareConcurrency)
       }
     }
   },
-  39872: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => kh,
-      g: () => Rh
+  39896: (KK, wK, iK) => {
+    iK.d(wK, {
+      d: () => AK,
+      f: () => QK
     });
-    var xh = Bh(2022),
-      Vh = Bh(3675);
+    var pK = iK(2083),
+      aK = iK(3794);
 
-    function kh(hh) {
-      var bh;
+    function AK(KK) {
+      var wK;
       return {
-        ...Vh.e.store,
-        yaw: Vh.e.store.yaw + (null !== (bh = xh.d[hh].previewYaw) && void 0 !== bh ? bh : 0)
+        ...aK.d.store,
+        yaw: aK.d.store.yaw + (null !== (wK = pK.d[KK].previewYaw) && void 0 !== wK ? wK : 0)
       }
     }
 
-    function Oh(hh, bh) {
-      hh instanceof Promise ? hh.then(bh).catch((hh => {
-        console.error("Couldn't open the preview", hh)
-      })) : bh(hh)
+    function XK(KK, wK) {
+      KK instanceof Promise ? KK.then(wK).catch((KK => {
+        console.error("Couldn't open the preview", KK)
+      })) : wK(KK)
     }
-    class vh {
-      constructor(hh) {
-        this.opened = null, this.view = null, this.size = null, this.closed = !1, Oh(hh, (hh => {
-          this.closed ? hh.close() : (this.opened = hh, null !== this.size && hh.resize(this.size.width, this.size.height), null !== this.view && hh.show(this.view))
+    class VK {
+      constructor(KK) {
+        this.opened = null, this.view = null, this.size = null, this.closed = !1, XK(KK, (KK => {
+          this.closed ? KK.close() : (this.opened = KK, null !== this.size && KK.resize(this.size.width, this.size.height), null !== this.view && KK.show(this.view))
         }))
       }
-      show(hh) {
-        var bh;
-        this.view = hh, null === (bh = this.opened) || void 0 === bh || bh.show(hh)
+      show(KK) {
+        var wK;
+        this.view = KK, null === (wK = this.opened) || void 0 === wK || wK.show(KK)
       }
-      resize(hh, bh) {
-        var Bh;
+      resize(KK, wK) {
+        var iK;
         this.size = {
-          width: hh,
-          height: bh
-        }, null === (Bh = this.opened) || void 0 === Bh || Bh.resize(hh, bh)
+          width: KK,
+          height: wK
+        }, null === (iK = this.opened) || void 0 === iK || iK.resize(KK, wK)
       }
       close() {
-        var hh;
-        this.closed = !0, null === (hh = this.opened) || void 0 === hh || hh.close(), this.opened = null
+        var KK;
+        this.closed = !0, null === (KK = this.opened) || void 0 === KK || KK.close(), this.opened = null
       }
     }
-    class Zh {
-      constructor(hh) {
-        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.sceneShown = !1, this.closed = !1, this.ready = Promise.resolve(hh).then((hh => hh.ready)), Oh(hh, (hh => {
-          if (this.closed) hh.close();
+    class rK {
+      constructor(KK) {
+        this.ready = void 0, this.opened = null, this.size = null, this.cosmetics = new Map, this.armour = null, this.parked = !1, this.still = !1, this.sceneShown = !1, this.closed = !1, this.ready = Promise.resolve(KK).then((KK => KK.ready)), XK(KK, (KK => {
+          if (this.closed) KK.close();
           else {
-            this.opened = hh, null !== this.size && hh.resize(...this.size);
-            for (const [bh, Bh] of this.cosmetics) hh.setCosmetic(bh, Bh);
-            null !== this.armour && hh.setArmour(this.armour), this.still && hh.setStill(!0), this.sceneShown && hh.showScene(!0), this.parked && hh.setParked(!0)
+            this.opened = KK, null !== this.size && KK.resize(...this.size);
+            for (const [wK, iK] of this.cosmetics) KK.setCosmetic(wK, iK);
+            null !== this.armour && KK.setArmour(this.armour), this.still && KK.setStill(!0), this.sceneShown && KK.showScene(!0), this.parked && KK.setParked(!0)
           }
         }))
       }
@@ -387,89 +387,89 @@ export const modules = {
         return this.opened.dev
       }
       isReady() {
-        var hh, bh;
-        return null !== (hh = null === (bh = this.opened) || void 0 === bh ? void 0 : bh.isReady()) && void 0 !== hh && hh
+        var KK, wK;
+        return null !== (KK = null === (wK = this.opened) || void 0 === wK ? void 0 : wK.isReady()) && void 0 !== KK && KK
       }
-      setCosmetic(hh, bh) {
-        var Bh;
-        this.cosmetics.set(hh, bh), null === (Bh = this.opened) || void 0 === Bh || Bh.setCosmetic(hh, bh)
+      setCosmetic(KK, wK) {
+        var iK;
+        this.cosmetics.set(KK, wK), null === (iK = this.opened) || void 0 === iK || iK.setCosmetic(KK, wK)
       }
-      setNametag(hh) {
-        var bh;
-        null === (bh = this.opened) || void 0 === bh || bh.setNametag(hh)
+      setNametag(KK) {
+        var wK;
+        null === (wK = this.opened) || void 0 === wK || wK.setNametag(KK)
       }
-      playEmote(hh) {
-        var bh;
-        null === (bh = this.opened) || void 0 === bh || bh.playEmote(hh)
+      playEmote(KK) {
+        var wK;
+        null === (wK = this.opened) || void 0 === wK || wK.playEmote(KK)
       }
-      setArmour(hh) {
-        var bh;
-        this.armour = hh, null === (bh = this.opened) || void 0 === bh || bh.setArmour(hh)
+      setArmour(KK) {
+        var wK;
+        this.armour = KK, null === (wK = this.opened) || void 0 === wK || wK.setArmour(KK)
       }
-      showScene(hh) {
-        var bh;
-        this.sceneShown = hh, null === (bh = this.opened) || void 0 === bh || bh.showScene(hh)
+      showScene(KK) {
+        var wK;
+        this.sceneShown = KK, null === (wK = this.opened) || void 0 === wK || wK.showScene(KK)
       }
-      setParked(hh) {
-        var bh;
-        this.parked = hh, null === (bh = this.opened) || void 0 === bh || bh.setParked(hh)
+      setParked(KK) {
+        var wK;
+        this.parked = KK, null === (wK = this.opened) || void 0 === wK || wK.setParked(KK)
       }
-      setStill(hh) {
-        var bh;
-        this.still = hh, null === (bh = this.opened) || void 0 === bh || bh.setStill(hh)
+      setStill(KK) {
+        var wK;
+        this.still = KK, null === (wK = this.opened) || void 0 === wK || wK.setStill(KK)
       }
-      setOrbit(hh) {
-        var bh;
-        null === (bh = this.opened) || void 0 === bh || bh.setOrbit(hh)
+      setOrbit(KK) {
+        var wK;
+        null === (wK = this.opened) || void 0 === wK || wK.setOrbit(KK)
       }
       resetCamera() {
-        var hh;
-        null === (hh = this.opened) || void 0 === hh || hh.resetCamera()
+        var KK;
+        null === (KK = this.opened) || void 0 === KK || KK.resetCamera()
       }
-      setZoom(hh) {
-        var bh;
-        null === (bh = this.opened) || void 0 === bh || bh.setZoom(hh)
+      setZoom(KK) {
+        var wK;
+        null === (wK = this.opened) || void 0 === wK || wK.setZoom(KK)
       }
-      async untilDrawn(hh) {
-        var bh;
-        await this.ready, await (null === (bh = this.opened) || void 0 === bh ? void 0 : bh.untilDrawn(hh))
+      async untilDrawn(KK) {
+        var wK;
+        await this.ready, await (null === (wK = this.opened) || void 0 === wK ? void 0 : wK.untilDrawn(KK))
       }
       async untilShown() {
-        var hh, bh;
-        await this.ready, await (null === (hh = this.opened) || void 0 === hh || null === (bh = hh.untilShown) || void 0 === bh ? void 0 : bh.call(hh))
+        var KK, wK;
+        await this.ready, await (null === (KK = this.opened) || void 0 === KK || null === (wK = KK.untilShown) || void 0 === wK ? void 0 : wK.call(KK))
       }
       lastShown() {
-        var hh, bh;
-        return null !== (hh = null === (bh = this.opened) || void 0 === bh ? void 0 : bh.lastShown()) && void 0 !== hh ? hh : null
+        var KK, wK;
+        return null !== (KK = null === (wK = this.opened) || void 0 === wK ? void 0 : wK.lastShown()) && void 0 !== KK ? KK : null
       }
       drawWaitState() {
-        var hh, bh, Bh;
+        var KK, wK, iK;
         return null === this.opened ? {
           opened: "false"
-        } : null !== (hh = null === (bh = (Bh = this.opened).drawWaitState) || void 0 === bh ? void 0 : bh.call(Bh)) && void 0 !== hh ? hh : {}
+        } : null !== (KK = null === (wK = (iK = this.opened).drawWaitState) || void 0 === wK ? void 0 : wK.call(iK)) && void 0 !== KK ? KK : {}
       }
       cantDraw() {
-        var hh, bh, Bh;
-        return null !== (hh = null === (bh = this.opened) || void 0 === bh || null === (Bh = bh.cantDraw) || void 0 === Bh ? void 0 : Bh.call(bh)) && void 0 !== hh && hh
+        var KK, wK, iK;
+        return null !== (KK = null === (wK = this.opened) || void 0 === wK || null === (iK = wK.cantDraw) || void 0 === iK ? void 0 : iK.call(wK)) && void 0 !== KK && KK
       }
       resize() {
-        for (var hh, bh = arguments.length, Bh = new Array(bh), xh = 0; xh < bh; xh++) Bh[xh] = arguments[xh];
-        this.size = Bh, null === (hh = this.opened) || void 0 === hh || hh.resize(...Bh)
+        for (var KK, wK = arguments.length, iK = new Array(wK), pK = 0; pK < wK; pK++) iK[pK] = arguments[pK];
+        this.size = iK, null === (KK = this.opened) || void 0 === KK || KK.resize(...iK)
       }
       close() {
-        var hh;
-        this.closed = !0, null === (hh = this.opened) || void 0 === hh || hh.close(), this.opened = null
+        var KK;
+        this.closed = !0, null === (KK = this.opened) || void 0 === KK || KK.close(), this.opened = null
       }
     }
-    const Rh = new class {
+    const QK = new class {
       constructor() {
         this.host = null, this.makeDefault = null
       }
-      setHost(hh) {
-        this.host = hh
+      setHost(KK) {
+        this.host = KK
       }
-      setDefaultHost(hh) {
-        this.makeDefault = hh
+      setDefaultHost(KK) {
+        this.makeDefault = KK
       }
       hostNow() {
         return this.current()
@@ -481,76 +481,76 @@ export const modules = {
         }
         return this.host
       }
-      openMob(hh) {
-        return new vh(this.current().openMob(hh))
+      openMob(KK) {
+        return new VK(this.current().openMob(KK))
       }
-      openPet(hh) {
-        return new vh(this.current().openPet(hh))
+      openPet(KK) {
+        return new VK(this.current().openPet(KK))
       }
-      openMobLineup(hh) {
-        return new vh(this.current().openMobLineup(hh))
+      openMobLineup(KK) {
+        return new VK(this.current().openMobLineup(KK))
       }
       client() {
         return this.current().client
       }
-      openCharacter(hh, bh) {
-        return new Zh(this.current().openCharacter(hh, bh))
+      openCharacter(KK, wK) {
+        return new rK(this.current().openCharacter(KK, wK))
       }
     }
   },
-  39863: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => xh.c,
-      f: () => kh,
-      i: () => xh.g
+  39887: (KK, wK, iK) => {
+    iK.d(wK, {
+      b: () => pK.d,
+      d: () => AK,
+      g: () => pK.f
     });
-    var xh = Bh(39872);
-    class Vh {
+    var pK = iK(39896);
+    class aK {
       constructor() {
         this.client = "wasm"
       }
-      open(hh) {
-        return Bh.e(234).then((() => Bh(13710))).then((hh => hh.loadWasmPreviews())).then((() => {
-          const bh = xh.g.hostNow();
-          if (bh === this) throw new Error("the wasm client's previews set no host");
-          return hh(bh)
+      open(KK) {
+        return iK.e(234).then((() => iK(13959))).then((KK => KK.loadWasmPreviews())).then((() => {
+          const wK = pK.f.hostNow();
+          if (wK === this) throw new Error("the wasm client's previews set no host");
+          return KK(wK)
         }))
       }
-      openMob(hh) {
-        return this.open((bh => bh.openMob(hh)))
+      openMob(KK) {
+        return this.open((wK => wK.openMob(KK)))
       }
-      openPet(hh) {
-        return this.open((bh => bh.openPet(hh)))
+      openPet(KK) {
+        return this.open((wK => wK.openPet(KK)))
       }
-      openMobLineup(hh) {
-        return this.open((bh => bh.openMobLineup(hh)))
+      openMobLineup(KK) {
+        return this.open((wK => wK.openMobLineup(KK)))
       }
-      openCharacter(hh, bh) {
-        return this.open((Bh => Bh.openCharacter(hh, bh)))
+      openCharacter(KK, wK) {
+        return this.open((iK => iK.openCharacter(KK, wK)))
       }
     }
 
-    function kh(hh) {
-      return xh.g.openMobLineup(hh)
+    function AK(KK) {
+      return pK.f.openMobLineup(KK)
     }
-    xh.g.setDefaultHost((() => new Vh))
+    pK.f.setDefaultHost((() => new aK))
   },
-  42033: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => xh,
-      e: () => Vh,
-      g: () => Oh
+  42055: (KK, wK, iK) => {
+    iK.d(wK, {
+      e: () => pK,
+      g: () => aK,
+      j: () => XK
     });
-    const xh = 4e5,
-      Vh = 16e5,
-      kh = 2;
+    const pK = 4e5,
+      aK = 16e5,
+      AK = 2;
 
-    function Oh(hh, bh, Bh) {
-      let [Vh, Oh] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [hh, bh], vh = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : xh, Zh = Math.min(Number.isFinite(Bh) && Bh > 0 ? Bh : 1, kh);
-      const Rh = Math.max(0, Vh, hh) * Math.max(0, Oh, bh) * Zh * Zh;
-      return Rh > vh && (Zh *= Math.sqrt(vh / Rh)), [Math.max(1, Math.floor(Math.max(0, hh) * Zh)), Math.max(1, Math.floor(Math.max(0, bh) * Zh))]
+    function XK(KK, wK, iK) {
+      let [aK, XK] = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : [KK, wK], VK = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : pK, rK = Math.min(Number.isFinite(iK) && iK > 0 ? iK : 1, AK);
+      const QK = Math.max(0, aK, KK) * Math.max(0, XK, wK) * rK * rK;
+      return QK > VK && (rK *= Math.sqrt(VK / QK)), [Math.max(1, Math.floor(Math.max(0, KK) * rK)), Math.max(1, Math.floor(Math.max(0, wK) * rK))]
     }
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const KK in modules) Object.freeze(modules[KK]);

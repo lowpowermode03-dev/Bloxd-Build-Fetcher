@@ -1,34 +1,34 @@
 export const id = 371;
 export const ids = [371];
 export const modules = {
-  55612: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      openSeasonPassRewardsCreditedPopup: () => Oh
+  55662: (KK, wK, iK) => {
+    iK.r(wK), iK.d(wK, {
+      openSeasonPassRewardsCreditedPopup: () => XK
     });
-    var xh = Bh(1804),
-      Vh = Bh(1806),
-      kh = Bh(1364);
+    var pK = iK(1854),
+      aK = iK(1856),
+      AK = iK(1368);
 
-    function Oh(hh) {
-      xh.NotificationProvider.showCustomPopup({
-        body: bh => (0, kh.jsx)(Vh.l, {
+    function XK(KK) {
+      pK.NotificationProvider.showCustomPopup({
+        body: wK => (0, AK.jsx)(aK.j, {
           className: "SeasonPassRewardsCreditedPopup",
           title: "seasonPass:rewardsCreditedTitle",
           subtitle: "seasonPass:rewardsCreditedText",
           confirm: {
             text: "general:ok",
-            onClick: bh
+            onClick: wK
           },
-          children: (0, kh.jsx)("ul", {
+          children: (0, AK.jsx)("ul", {
             className: "SeasonPassRewardsCreditedList",
-            children: hh.map((hh => {
+            children: KK.map((KK => {
               let {
-                name: bh,
-                amount: Bh
-              } = hh;
-              return (0, kh.jsx)("li", {
-                children: `+${Bh.toLocaleString()} ${bh}`
-              }, bh)
+                name: wK,
+                amount: iK
+              } = KK;
+              return (0, AK.jsx)("li", {
+                children: `+${iK.toLocaleString()} ${wK}`
+              }, wK)
             }))
           })
         }),
@@ -38,4 +38,4 @@ export const modules = {
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const KK in modules) Object.freeze(modules[KK]);

@@ -1,166 +1,166 @@
 export const id = 301;
 export const ids = [301];
 export const modules = {
-  40019: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      packDisplayName: () => th,
-      packModelMessage: () => fh,
-      packModelSummary: () => Kh,
-      refusedPackModels: () => Xh
+  40066: (KK, wK, iK) => {
+    iK.r(wK), iK.d(wK, {
+      packDisplayName: () => tK,
+      packModelMessage: () => RK,
+      packModelSummary: () => PK,
+      refusedPackModels: () => cK
     });
-    var xh = Bh(6697),
-      Vh = Bh(6705);
-    const kh = "DRACO",
-      Oh = 0,
-      vh = 1,
-      Zh = 0,
-      Rh = 1,
-      nh = 32768;
+    var pK = iK(6822),
+      aK = iK(6828);
+    const AK = "DRACO",
+      XK = 0,
+      VK = 1,
+      rK = 0,
+      QK = 1,
+      WK = 32768;
 
-    function oh(hh) {
-      const bh = new DataView(hh.buffer, hh.byteOffset, hh.byteLength);
-      let Bh = 0;
-      const xh = () => {
-          if (Bh >= hh.byteLength) throw new RangeError("past the stream");
-          return hh[Bh++]
+    function UK(KK) {
+      const wK = new DataView(KK.buffer, KK.byteOffset, KK.byteLength);
+      let iK = 0;
+      const pK = () => {
+          if (iK >= KK.byteLength) throw new RangeError("past the stream");
+          return KK[iK++]
         },
-        Vh = () => {
-          if (Bh + 4 > hh.byteLength) throw new RangeError("past the stream");
-          const xh = bh.getUint32(Bh, !0);
-          return Bh += 4, xh
+        aK = () => {
+          if (iK + 4 > KK.byteLength) throw new RangeError("past the stream");
+          const pK = wK.getUint32(iK, !0);
+          return iK += 4, pK
         },
-        oh = () => {
-          let hh = 0;
-          for (let bh = 0; bh < 35; bh += 7) {
-            const Bh = xh();
-            if (hh += (127 & Bh) * 2 ** bh, 0 === (128 & Bh)) return hh
+        UK = () => {
+          let KK = 0;
+          for (let wK = 0; wK < 35; wK += 7) {
+            const iK = pK();
+            if (KK += (127 & iK) * 2 ** wK, 0 === (128 & iK)) return KK
           }
           throw new RangeError("varint too long")
         };
       try {
-        for (let hh = 0; hh < kh.length; hh++)
-          if (xh() !== kh.charCodeAt(hh)) return null;
-        const bh = xh(),
-          Wh = xh(),
-          Th = xh(),
-          Hh = xh(),
-          th = xh() | xh() << 8;
-        if (2 !== bh) return null;
-        0 !== (th & nh) && function(hh, bh, Bh) {
-          const xh = () => {
-              bh(Bh())
+        for (let KK = 0; KK < AK.length; KK++)
+          if (pK() !== AK.charCodeAt(KK)) return null;
+        const wK = pK(),
+          vK = pK(),
+          sK = pK(),
+          jK = pK(),
+          tK = pK() | pK() << 8;
+        if (2 !== wK) return null;
+        0 !== (tK & WK) && function(KK, wK, iK) {
+          const pK = () => {
+              wK(iK())
             },
-            Vh = () => {
-              let Bh = 1,
-                Vh = !0;
-              for (; Bh > 0;) {
-                Bh--, Vh || xh(), Vh = !1;
-                const kh = hh();
-                for (let Bh = 0; Bh < kh; Bh++) xh(), bh(hh());
-                Bh += hh()
+            aK = () => {
+              let iK = 1,
+                aK = !0;
+              for (; iK > 0;) {
+                iK--, aK || pK(), aK = !1;
+                const AK = KK();
+                for (let iK = 0; iK < AK; iK++) pK(), wK(KK());
+                iK += KK()
               }
             },
-            kh = hh();
-          for (let Oh = 0; Oh < kh; Oh++) hh(), Vh();
-          Vh()
-        }(oh, (bh => {
-          if (Bh + bh > hh.byteLength) throw new RangeError("past the stream");
-          Bh += bh
-        }), xh);
-        const fh = Wh < 2 ? Vh : oh;
-        if (Th === Oh) return {
+            AK = KK();
+          for (let XK = 0; XK < AK; XK++) KK(), aK();
+          aK()
+        }(UK, (wK => {
+          if (iK + wK > KK.byteLength) throw new RangeError("past the stream");
+          iK += wK
+        }), pK);
+        const RK = vK < 2 ? aK : UK;
+        if (sK === XK) return {
           faces: 0,
-          vertices: Vh(),
-          minor: Wh
+          vertices: aK(),
+          minor: vK
         };
-        if (Th !== vh) return null;
-        if (Hh === Zh) {
+        if (sK !== VK) return null;
+        if (jK === rK) {
           return {
-            faces: fh(),
-            vertices: fh(),
-            minor: Wh
+            faces: RK(),
+            vertices: RK(),
+            minor: vK
           }
         }
-        if (Hh !== Rh) return null;
-        xh(), Wh < 2 && oh();
-        const Xh = oh();
+        if (jK !== QK) return null;
+        pK(), vK < 2 && UK();
+        const cK = UK();
         return {
-          faces: oh(),
-          vertices: Xh,
-          minor: Wh
+          faces: UK(),
+          vertices: cK,
+          minor: vK
         }
       } catch {
         return null
       }
     }
 
-    function Wh(hh, bh, Bh) {
-      var xh, Vh;
-      if (null === (xh = null === (Vh = hh.extensionsUsed) || void 0 === Vh ? void 0 : Vh.includes("KHR_draco_mesh_compression")) || void 0 === xh || !xh) return null;
-      for (const th of null !== (kh = hh.meshes) && void 0 !== kh ? kh : []) {
-        var kh;
-        for (const xh of th.primitives) {
-          var Oh, vh, Zh, Rh, nh, Wh;
-          const Vh = null === (Oh = xh.extensions) || void 0 === Oh ? void 0 : Oh.KHR_draco_mesh_compression;
-          if ("object" !== typeof Vh || null === Vh) continue;
-          const kh = null === (vh = hh.bufferViews) || void 0 === vh ? void 0 : vh[Vh.bufferView];
-          if (null === bh || void 0 === kh) return Th;
-          const th = null !== (Zh = kh.byteOffset) && void 0 !== Zh ? Zh : 0,
-            fh = oh(bh.subarray(th, th + kh.byteLength));
-          if (null === fh && !Bh) continue;
-          const Xh = null !== (Rh = hh.accessors) && void 0 !== Rh ? Rh : [],
-            Kh = null === (nh = Xh[xh.attributes.POSITION]) || void 0 === nh ? void 0 : nh.count,
-            mh = void 0 === xh.indices ? 0 : null === (Wh = Xh[xh.indices]) || void 0 === Wh ? void 0 : Wh.count;
-          if (null === fh || void 0 === Kh || void 0 === mh || 3 * fh.faces !== mh || fh.vertices > Kh) return Th;
-          if (Bh && fh.minor < 2) return Hh
+    function vK(KK, wK, iK) {
+      var pK, aK;
+      if (null === (pK = null === (aK = KK.extensionsUsed) || void 0 === aK ? void 0 : aK.includes("KHR_draco_mesh_compression")) || void 0 === pK || !pK) return null;
+      for (const tK of null !== (AK = KK.meshes) && void 0 !== AK ? AK : []) {
+        var AK;
+        for (const pK of tK.primitives) {
+          var XK, VK, rK, QK, WK, vK;
+          const aK = null === (XK = pK.extensions) || void 0 === XK ? void 0 : XK.KHR_draco_mesh_compression;
+          if ("object" !== typeof aK || null === aK) continue;
+          const AK = null === (VK = KK.bufferViews) || void 0 === VK ? void 0 : VK[aK.bufferView];
+          if (null === wK || void 0 === AK) return sK;
+          const tK = null !== (rK = AK.byteOffset) && void 0 !== rK ? rK : 0,
+            RK = UK(wK.subarray(tK, tK + AK.byteLength));
+          if (null === RK && !iK) continue;
+          const cK = null !== (QK = KK.accessors) && void 0 !== QK ? QK : [],
+            PK = null === (WK = cK[pK.attributes.POSITION]) || void 0 === WK ? void 0 : WK.count,
+            uK = void 0 === pK.indices ? 0 : null === (vK = cK[pK.indices]) || void 0 === vK ? void 0 : vK.count;
+          if (null === RK || void 0 === PK || void 0 === uK || 3 * RK.faces !== uK || RK.vertices > PK) return sK;
+          if (iK && RK.minor < 2) return jK
         }
       }
       return null
     }
-    const Th = "has a Draco stream whose counts don't match its accessors",
-      Hh = "has a Draco stream too old to decode: export it again";
+    const sK = "has a Draco stream whose counts don't match its accessors",
+      jK = "has a Draco stream too old to decode: export it again";
 
-    function th(hh) {
-      var bh;
-      return null !== (bh = hh.name) && void 0 !== bh ? bh : hh.fromFolderName || hh.id
+    function tK(KK) {
+      var wK;
+      return null !== (wK = KK.name) && void 0 !== wK ? wK : KK.fromFolderName || KK.id
     }
 
-    function fh(hh, bh, Bh) {
-      return `Texture pack "${hh}": model "${bh}" was not loaded because it ${Bh}. The default model is used instead.`
+    function RK(KK, wK, iK) {
+      return `Texture pack "${KK}": model "${wK}" was not loaded because it ${iK}. The default model is used instead.`
     }
 
-    function Xh(hh, bh, Bh) {
+    function cK(KK, wK, iK) {
       let {
-        strictDraco: kh = !1
+        strictDraco: AK = !1
       } = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : {};
-      const Oh = {};
-      for (const [vh, Zh] of Object.entries(bh)) {
-        let bh;
-        if (Zh.startsWith("data:")) try {
-          const hh = new Uint8Array((0, Vh.l)(Zh));
-          if (bh = (0, xh.c)(hh), null === bh) {
+      const XK = {};
+      for (const [VK, rK] of Object.entries(wK)) {
+        let wK;
+        if (rK.startsWith("data:")) try {
+          const KK = new Uint8Array((0, aK.m)(rK));
+          if (wK = (0, pK.e)(KK), null === wK) {
             const {
-              json: Bh,
-              bin: xh
-            } = (0, Vh.p)(hh);
-            bh = Wh(Bh, xh, kh)
+              json: iK,
+              bin: pK
+            } = (0, aK.s)(KK);
+            wK = vK(iK, pK, AK)
           }
         } catch {
-          bh = "is not a binary glTF 2.0 file"
-        } else bh = "loads data from outside the file";
-        bh && (Oh[vh] = bh, Bh && console.warn(fh(hh, vh, bh)))
+          wK = "is not a binary glTF 2.0 file"
+        } else wK = "loads data from outside the file";
+        wK && (XK[VK] = wK, iK && console.warn(RK(KK, VK, wK)))
       }
-      return Oh
+      return XK
     }
 
-    function Kh(hh, bh) {
-      const Bh = Object.keys(bh);
-      if (0 === Bh.length) return null;
-      if (1 === Bh.length) return fh(hh, Bh[0], bh[Bh[0]]);
-      const xh = Bh.map((hh => `"${hh}" ${bh[hh]}`)).join("; ");
-      return `Texture pack "${hh}": ${Bh.length} models were not loaded (${xh}). The default models are used instead.`
+    function PK(KK, wK) {
+      const iK = Object.keys(wK);
+      if (0 === iK.length) return null;
+      if (1 === iK.length) return RK(KK, iK[0], wK[iK[0]]);
+      const pK = iK.map((KK => `"${KK}" ${wK[KK]}`)).join("; ");
+      return `Texture pack "${KK}": ${iK.length} models were not loaded (${pK}). The default models are used instead.`
     }
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const KK in modules) Object.freeze(modules[KK]);

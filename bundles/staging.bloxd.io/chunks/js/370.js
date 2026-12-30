@@ -1,91 +1,91 @@
 export const id = 370;
 export const ids = [370];
 export const modules = {
-  55607: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      handleLobbyPromoMessage: () => Kh
+  55654: (KK, wK, iK) => {
+    iK.r(wK), iK.d(wK, {
+      handleLobbyPromoMessage: () => PK
     });
-    var xh = Bh(1736),
-      Vh = Bh(42960),
-      kh = Bh(933),
-      Oh = Bh(2748),
-      vh = Bh(2639),
-      Zh = Bh(1710),
-      Rh = Bh(1757),
-      nh = Bh(4009),
-      oh = Bh(790);
-    let Wh = null;
+    var pK = iK(1774),
+      aK = iK(42947),
+      AK = iK(905),
+      XK = iK(2836),
+      VK = iK(2742),
+      rK = iK(1736),
+      QK = iK(1794),
+      WK = iK(4101),
+      UK = iK(755);
+    let vK = null;
 
-    function Th() {
-      var hh;
-      null === (hh = Wh) || void 0 === hh || hh(), Wh = null
+    function sK() {
+      var KK;
+      null === (KK = vK) || void 0 === KK || KK(), vK = null
     }
-    const Hh = 6e5,
-      th = new Set(["powervr_rogue", "mali_midgard", "mali_bifrost", "mali_valhall", "mali_5th_gen", "other_arm"]);
+    const jK = 6e5,
+      tK = new Set(["powervr_rogue", "mali_midgard", "mali_bifrost", "mali_valhall", "mali_5th_gen", "other_arm"]);
 
-    function fh(hh) {
-      if (null === (0, Vh.i)(hh)) return;
-      const bh = function() {
-        Th();
-        let hh = !1,
-          bh = null;
+    function RK(KK) {
+      if (null === (0, aK.k)(KK)) return;
+      const wK = function() {
+        sK();
+        let KK = !1,
+          wK = null;
         const {
-          websocketUrl: Bh,
-          lobbyName: xh
-        } = vh.gameBridge.latest("connectedGame"), Vh = vh.gameBridge.subscribe("connectedGame", (hh => {
-          hh.websocketUrl === Bh && hh.lobbyName === xh || kh()
+          websocketUrl: iK,
+          lobbyName: pK
+        } = VK.gameBridge.latest("connectedGame"), aK = VK.gameBridge.subscribe("connectedGame", (KK => {
+          KK.websocketUrl === iK && KK.lobbyName === pK || AK()
         }));
 
-        function kh() {
-          var Bh;
-          hh = !0, null === (Bh = bh) || void 0 === Bh || Bh(), Vh()
+        function AK() {
+          var iK;
+          KK = !0, null === (iK = wK) || void 0 === iK || iK(), aK()
         }
-        return Wh = kh, () => {
-          if (hh) return;
-          (0, oh.h)("lobby_promo_v1"), (0, nh.reportAbTestClickOncePerVisit)("lobby_promo_v1", "lobby_promo.exposure");
-          const Bh = performance.now();
-          bh = (0, Rh.u)((hh => {
+        return vK = AK, () => {
+          if (KK) return;
+          (0, UK.h)("lobby_promo_v1"), (0, WK.reportAbTestClickOncePerVisit)("lobby_promo_v1", "lobby_promo.exposure");
+          const iK = performance.now();
+          wK = (0, QK.x)((KK => {
             let {
-              fps: bh,
-              startMs: xh
-            } = hh;
-            xh >= Bh && (kh(), (0, nh.reportAbTestClickOncePerVisit)("lobby_promo_v1", "lobby_promo.fps", bh.toFixed(1)))
+              fps: wK,
+              startMs: pK
+            } = KK;
+            pK >= iK && (AK(), (0, WK.reportAbTestClickOncePerVisit)("lobby_promo_v1", "lobby_promo.fps", wK.toFixed(1)))
           }))
         }
       }();
-      (0, Zh.A)(xh.M, {
-        maxAgeMs: Hh
-      }).catch((() => null)).then((hh => {
-        if (null === hh) return;
-        const Bh = (0, kh.x)(),
-          xh = null !== Bh && th.has(Bh),
-          Vh = hh && (0, Oh.purchasesAllowed)() && !xh;
-        vh.gameBridge.send("setLobbyPromoShown", Vh && "display" === oh.d.lobby_promo_v1), Vh && bh()
+      (0, rK.z)(pK.N, {
+        maxAgeMs: jK
+      }).catch((() => null)).then((KK => {
+        if (null === KK) return;
+        const iK = (0, AK.t)(),
+          pK = null !== iK && tK.has(iK),
+          aK = KK && (0, XK.purchasesAllowed)() && !pK;
+        VK.gameBridge.send("setLobbyPromoShown", aK && "display" === UK.c.lobby_promo_v1), aK && wK()
       }))
     }
-    let Xh = !1;
+    let cK = !1;
 
-    function Kh(hh, bh) {
-      hh === Vh.d ? fh(bh) : hh === Vh.e ? function(hh) {
-        const bh = (0, Vh.i)(hh);
-        null !== bh && (Xh = !0, Bh.e(268).then((() => Bh(66791))).then((hh => {
+    function PK(KK, wK) {
+      KK === aK.c ? RK(wK) : KK === aK.f ? function(KK) {
+        const wK = (0, aK.k)(KK);
+        null !== wK && (cK = !0, iK.e(268).then((() => iK(66827))).then((KK => {
           let {
-            openLobbyPromoPopup: Bh
-          } = hh;
-          Bh(bh.pack)
-        })).catch((hh => {
-          console.error("Lobby promo popup failed to load", hh)
+            openLobbyPromoPopup: iK
+          } = KK;
+          iK(wK.pack)
+        })).catch((KK => {
+          console.error("Lobby promo popup failed to load", KK)
         })))
-      }(bh) : hh === Vh.b && (Th(), Xh && Bh.e(268).then((() => Bh(66791))).then((hh => {
+      }(wK) : KK === aK.b && (sK(), cK && iK.e(268).then((() => iK(66827))).then((KK => {
         let {
-          closeLobbyPromoPopup: bh
-        } = hh;
-        bh()
-      })).catch((hh => {
-        console.error("Lobby promo popup failed to load", hh)
+          closeLobbyPromoPopup: wK
+        } = KK;
+        wK()
+      })).catch((KK => {
+        console.error("Lobby promo popup failed to load", KK)
       })))
     }
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const KK in modules) Object.freeze(modules[KK]);

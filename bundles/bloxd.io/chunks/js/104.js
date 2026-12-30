@@ -1,18 +1,18 @@
 export const id = 104;
 export const ids = [104];
 export const modules = {
-  10431: (hh, bh, Bh) => {
-    if (Bh.d(bh, {
-        e: () => Zh,
-        g: () => Vh,
-        i: () => Oh,
-        m: () => kh,
-        q: () => lh,
-        r: () => Xh
-      }), 56 == Bh.j) var xh = Bh(10438);
-    const Vh = ["Wood", "Stone", "Iron", "Gold", "Diamond", "Moonstone", "Magmasteel", "Sanguine", "Astral"],
-      kh = ["Blade", "Guard", "Handle"],
-      Oh = {
+  10743: (KK, wK, iK) => {
+    if (iK.d(wK, {
+        c: () => rK,
+        d: () => aK,
+        h: () => XK,
+        l: () => AK,
+        n: () => qK,
+        r: () => cK
+      }), 56 == iK.j) var pK = iK(10752);
+    const aK = ["Wood", "Stone", "Iron", "Gold", "Diamond", "Moonstone", "Magmasteel", "Sanguine", "Astral"],
+      AK = ["Blade", "Guard", "Handle"],
+      XK = {
         Wood: {
           material: "Wood",
           baseSword: "Wood Sword",
@@ -131,59 +131,59 @@ export const modules = {
           handleReach: .5
         }
       },
-      vh = 4,
-      Zh = "Coal",
-      Rh = {
+      VK = 4,
+      rK = "Coal",
+      QK = {
         Blade: 1,
         Guard: .6,
         Handle: .4
       },
-      nh = 1.15,
-      oh = 1.35,
-      Wh = .06,
-      Th = {
+      WK = 1.15,
+      UK = 1.35,
+      vK = .06,
+      sK = {
         defence: {
           name: "Bulwark",
           amount: .06,
-          describe: hh => `${Yh(.06*hh)} less damage taken`
+          describe: KK => `${LK(.06*KK)} less damage taken`
         },
         coins: {
           name: "Midas",
           amount: 4,
-          describe: hh => `Mobs you slay drop ${Math.round(4*hh)}+ extra coins`
+          describe: KK => `Mobs you slay drop ${Math.round(4*KK)}+ extra coins`
         },
         crit: {
           name: "Keen Edge",
           chance: .12,
           amount: .6,
-          describe: hh => `${Yh(.12*hh)} chance to strike for +60% damage`
+          describe: KK => `${LK(.12*KK)} chance to strike for +60% damage`
         },
         bossBane: {
           name: "Bossbane",
           amount: .2,
-          describe: hh => `+${Yh(.2*hh)} damage to bosses`
+          describe: KK => `+${LK(.2*KK)} damage to bosses`
         },
         firePool: {
           name: "Magma Pool",
           chance: .15,
           amount: .12,
           cooldownMs: 3e3,
-          describe: hh => `${Yh(.15*hh)} chance to leave a fire pool under the mob that burns for 3s`
+          describe: KK => `${LK(.15*KK)} chance to leave a fire pool under the mob that burns for 3s`
         },
         lifesteal: {
           name: "Bloodthirst",
           amount: .06,
-          describe: hh => `Heal ${Yh(.06*hh)} of the damage you deal`
+          describe: KK => `Heal ${LK(.06*KK)} of the damage you deal`
         },
         starfall: {
           name: "Starfall",
           chance: .1,
           amount: .6,
           cooldownMs: 4e3,
-          describe: hh => `${Yh(.1*hh)} chance to call a falling star that hits nearby mobs and slows them`
+          describe: KK => `${LK(.1*KK)} chance to call a falling star that hits nearby mobs and slows them`
         }
       },
-      Hh = {
+      jK = {
         eclipseField: {
           name: "Eclipse Field",
           description: "Right-click: slow every mob within 6 blocks for 3s",
@@ -225,120 +225,120 @@ export const modules = {
           cooldownMs: 25e3
         }
       },
-      th = 56 == Bh.j ? xh.c : null,
-      fh = "skyblock:forged:";
+      tK = 56 == iK.j ? pK.e : null,
+      RK = "skyblock:forged:";
 
-    function Xh(hh, bh) {
-      return `${hh} ${bh}`
+    function cK(KK, wK) {
+      return `${KK} ${wK}`
     }
-    Vh.flatMap((hh => kh.map((bh => Xh(hh, bh)))));
+    aK.flatMap((KK => AK.map((wK => cK(KK, wK)))));
 
-    function Kh(hh) {
+    function PK(KK) {
       let {
-        blade: bh,
-        guard: Bh,
-        handle: xh
-      } = hh;
-      return `${fh}${bh.toLowerCase()}-${Bh.toLowerCase()}-${xh.toLowerCase()}`
+        blade: wK,
+        guard: iK,
+        handle: pK
+      } = KK;
+      return `${RK}${wK.toLowerCase()}-${iK.toLowerCase()}-${pK.toLowerCase()}`
     }
 
-    function mh(hh) {
-      if (! function(hh) {
-          return "string" === typeof hh && hh.startsWith(fh)
-        }(hh)) return null;
-      const bh = hh.slice(fh.length).split("-").map((hh => Vh.find((bh => bh.toLowerCase() === hh))));
-      return 3 !== bh.length || bh.includes(void 0) ? null : {
-        blade: bh[0],
-        guard: bh[1],
-        handle: bh[2]
+    function uK(KK) {
+      if (! function(KK) {
+          return "string" === typeof KK && KK.startsWith(RK)
+        }(KK)) return null;
+      const wK = KK.slice(RK.length).split("-").map((KK => aK.find((wK => wK.toLowerCase() === KK))));
+      return 3 !== wK.length || wK.includes(void 0) ? null : {
+        blade: wK[0],
+        guard: wK[1],
+        handle: wK[2]
       }
     }
-    const wh = new Map;
+    const YK = new Map;
 
-    function lh(hh) {
-      var bh;
-      let Bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : th;
-      const xh = "string" === typeof hh ? mh(hh) : hh;
-      if (null === xh) return null;
-      const Vh = Kh(xh),
-        Zh = Bh === th ? wh.get(Vh) : void 0;
-      if (void 0 !== Zh) return Zh;
-      const fh = function(hh, bh) {
-        var Bh, xh, Vh, Zh, th, fh, Xh, mh, wh;
+    function qK(KK) {
+      var wK;
+      let iK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : tK;
+      const pK = "string" === typeof KK ? uK(KK) : KK;
+      if (null === pK) return null;
+      const aK = PK(pK),
+        rK = iK === tK ? YK.get(aK) : void 0;
+      if (void 0 !== rK) return rK;
+      const RK = function(KK, wK) {
+        var iK, pK, aK, rK, tK, RK, cK, uK, YK;
         const {
-          blade: lh,
-          guard: Lh,
-          handle: ph
-        } = hh, dh = Oh, Ih = lh === Lh && Lh === ph, Jh = ih((1 + dh[lh].bladeDamage) * (Ih ? 1 + Wh : 1)), Sh = null !== (Bh = bh.damageMultiplier) && void 0 !== Bh ? Bh : Jh, ah = null !== (xh = bh.cooldownMultiplier) && void 0 !== xh ? xh : dh[ph].handleCooldown, Nh = null !== (Vh = bh.knockbackMultiplier) && void 0 !== Vh ? Vh : ih(1 + dh[ph].handleKnockback), gh = null !== (Zh = bh.reachBonus) && void 0 !== Zh ? Zh : dh[ph].handleReach, Fh = null !== (th = bh.damageReduction) && void 0 !== th ? th : dh[Lh].guardReduction, sh = null !== (fh = bh.traits) && void 0 !== fh ? fh : function(hh) {
-          const bh = {},
-            Bh = {};
-          for (const vh of kh) {
-            var xh, Vh;
-            const kh = Oh[Ch(hh, vh)].trait;
-            null !== kh && (bh[kh] = (null !== (xh = bh[kh]) && void 0 !== xh ? xh : 0) + Rh[vh], Bh[kh] = (null !== (Vh = Bh[kh]) && void 0 !== Vh ? Vh : 0) + 1)
+          blade: qK,
+          guard: hK,
+          handle: NK
+        } = KK, bK = XK, CK = qK === hK && hK === NK, DK = IK((1 + bK[qK].bladeDamage) * (CK ? 1 + vK : 1)), JK = null !== (iK = wK.damageMultiplier) && void 0 !== iK ? iK : DK, MK = null !== (pK = wK.cooldownMultiplier) && void 0 !== pK ? pK : bK[NK].handleCooldown, OK = null !== (aK = wK.knockbackMultiplier) && void 0 !== aK ? aK : IK(1 + bK[NK].handleKnockback), dK = null !== (rK = wK.reachBonus) && void 0 !== rK ? rK : bK[NK].handleReach, fK = null !== (tK = wK.damageReduction) && void 0 !== tK ? tK : bK[hK].guardReduction, eK = null !== (RK = wK.traits) && void 0 !== RK ? RK : function(KK) {
+          const wK = {},
+            iK = {};
+          for (const VK of AK) {
+            var pK, aK;
+            const AK = XK[gK(KK, VK)].trait;
+            null !== AK && (wK[AK] = (null !== (pK = wK[AK]) && void 0 !== pK ? pK : 0) + QK[VK], iK[AK] = (null !== (aK = iK[AK]) && void 0 !== aK ? aK : 0) + 1)
           }
-          for (const kh of Object.keys(bh)) {
-            const hh = 3 === Bh[kh] ? oh : 2 === Bh[kh] ? nh : 1;
-            bh[kh] = ih(bh[kh] * hh)
+          for (const AK of Object.keys(wK)) {
+            const KK = 3 === iK[AK] ? UK : 2 === iK[AK] ? WK : 1;
+            wK[AK] = IK(wK[AK] * KK)
           }
-          return bh
-        }(hh), qh = null !== (Xh = bh.ability) && void 0 !== Xh ? Xh : null, zh = void 0 !== bh.name, ch = null !== (mh = bh.name) && void 0 !== mh ? mh : Ih ? `Pure ${lh} Sword` : `${dh[Lh].epithet} ${lh} Sword`, Dh = null !== (wh = bh.lore) && void 0 !== wh ? wh : `Forged by the Forge Mother from a ${lh.toLowerCase()} blade, ${Lh.toLowerCase()} guard and ${ph.toLowerCase()} handle.`, jh = function(hh) {
+          return wK
+        }(KK), oK = null !== (cK = wK.ability) && void 0 !== cK ? cK : null, FK = void 0 !== wK.name, ZK = null !== (uK = wK.name) && void 0 !== uK ? uK : CK ? `Pure ${qK} Sword` : `${bK[hK].epithet} ${qK} Sword`, xK = null !== (YK = wK.lore) && void 0 !== YK ? YK : `Forged by the Forge Mother from a ${qK.toLowerCase()} blade, ${hK.toLowerCase()} guard and ${NK.toLowerCase()} handle.`, yK = function(KK) {
           let {
-            blade: bh,
-            guard: Bh,
-            handle: xh
-          } = hh;
-          const Vh = Oh;
-          return vh * (Vh[bh].value + Vh[Bh].value + Vh[xh].value)
-        }(hh), eh = dh[lh].value + dh[Lh].value + dh[ph].value, Gh = zh ? "Tier 5" : eh <= 4 ? "Tier 1" : eh <= 8 ? "Tier 2" : eh <= 14 ? "Tier 3" : eh <= 22 ? "Tier 4" : "Tier 5", yh = [];
-        1 !== Sh && yh.push(`${Qh(Sh-1)} damage`);
-        1 !== ah && yh.push(`${Yh(1/ah-1)} faster strikes`);
-        1 !== Nh && yh.push(`${Qh(Nh-1)} knockback`);
-        gh > 0 && yh.push(`+${gh} reach`);
-        Fh > 0 && yh.push(`${Yh(Fh)} less damage taken while held`);
-        const Ph = [];
-        for (const kh of Object.keys(sh)) Ph.push(`${Th[kh].name}: ${Th[kh].describe(sh[kh])}`);
-        null !== qh && Ph.push(`${Hh[qh].name}: ${Hh[qh].description}`);
-        return yh.push(...Ph), {
-          id: Kh(hh),
-          parts: hh,
-          baseSword: dh[lh].baseSword,
-          displayName: ch,
-          lore: Dh,
-          properties: yh,
-          effects: Ph,
-          named: zh,
-          damageMultiplier: Sh,
-          cooldownMultiplier: ah,
-          knockbackMultiplier: Nh,
-          reachBonus: gh,
-          damageReduction: Fh,
-          traits: sh,
-          ability: qh,
-          coalCost: jh,
-          enchantmentTier: Gh,
-          powerMultiplier: ih(Sh / ah)
+            blade: wK,
+            guard: iK,
+            handle: pK
+          } = KK;
+          const aK = XK;
+          return VK * (aK[wK].value + aK[iK].value + aK[pK].value)
+        }(KK), zK = bK[qK].value + bK[hK].value + bK[NK].value, SK = FK ? "Tier 5" : zK <= 4 ? "Tier 1" : zK <= 8 ? "Tier 2" : zK <= 14 ? "Tier 3" : zK <= 22 ? "Tier 4" : "Tier 5", mK = [];
+        1 !== JK && mK.push(`${HK(JK-1)} damage`);
+        1 !== MK && mK.push(`${LK(1/MK-1)} faster strikes`);
+        1 !== OK && mK.push(`${HK(OK-1)} knockback`);
+        dK > 0 && mK.push(`+${dK} reach`);
+        fK > 0 && mK.push(`${LK(fK)} less damage taken while held`);
+        const TK = [];
+        for (const AK of Object.keys(eK)) TK.push(`${sK[AK].name}: ${sK[AK].describe(eK[AK])}`);
+        null !== oK && TK.push(`${jK[oK].name}: ${jK[oK].description}`);
+        return mK.push(...TK), {
+          id: PK(KK),
+          parts: KK,
+          baseSword: bK[qK].baseSword,
+          displayName: ZK,
+          lore: xK,
+          properties: mK,
+          effects: TK,
+          named: FK,
+          damageMultiplier: JK,
+          cooldownMultiplier: MK,
+          knockbackMultiplier: OK,
+          reachBonus: dK,
+          damageReduction: fK,
+          traits: eK,
+          ability: oK,
+          coalCost: yK,
+          enchantmentTier: SK,
+          powerMultiplier: IK(JK / MK)
         }
-      }(xh, null !== (bh = Bh[Vh]) && void 0 !== bh ? bh : {});
-      return Bh === th && wh.set(Vh, fh), fh
+      }(pK, null !== (wK = iK[aK]) && void 0 !== wK ? wK : {});
+      return iK === tK && YK.set(aK, RK), RK
     }
 
-    function Ch(hh, bh) {
-      return "Blade" === bh ? hh.blade : "Guard" === bh ? hh.guard : hh.handle
+    function gK(KK, wK) {
+      return "Blade" === wK ? KK.blade : "Guard" === wK ? KK.guard : KK.handle
     }
 
-    function ih(hh) {
-      return Math.round(100 * hh) / 100
+    function IK(KK) {
+      return Math.round(100 * KK) / 100
     }
 
-    function Yh(hh) {
-      return `${Math.round(100*hh)}%`
+    function LK(KK) {
+      return `${Math.round(100*KK)}%`
     }
 
-    function Qh(hh) {
-      return `${hh>=0?"+":""}${Yh(hh)}`
+    function HK(KK) {
+      return `${KK>=0?"+":""}${LK(KK)}`
     }
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const KK in modules) Object.freeze(modules[KK]);

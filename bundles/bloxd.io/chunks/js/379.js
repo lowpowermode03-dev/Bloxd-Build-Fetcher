@@ -1,176 +1,176 @@
 export const id = 379;
 export const ids = [379];
 export const modules = {
-  55703: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      _HDRTextureLoader: () => nh
+  55759: (KK, wK, iK) => {
+    iK.r(wK), iK.d(wK, {
+      _HDRTextureLoader: () => WK
     });
-    var xh = Bh(43880);
-    class Vh {
-      static ConvertPanoramaToCubemap(hh, bh, Bh, xh) {
-        let Vh, kh = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
-          Oh = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
-        if (!hh) throw "ConvertPanoramaToCubemap: input cannot be null";
-        if (hh.length != bh * Bh * 3) {
-          if (hh.length != bh * Bh * 4) throw "ConvertPanoramaToCubemap: input size is wrong";
-          Vh = 4
-        } else Vh = 3;
+    var pK = iK(43891);
+    class aK {
+      static ConvertPanoramaToCubemap(KK, wK, iK, pK) {
+        let aK, AK = arguments.length > 4 && void 0 !== arguments[4] && arguments[4],
+          XK = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
+        if (!KK) throw "ConvertPanoramaToCubemap: input cannot be null";
+        if (KK.length != wK * iK * 3) {
+          if (KK.length != wK * iK * 4) throw "ConvertPanoramaToCubemap: input size is wrong";
+          aK = 4
+        } else aK = 3;
         return {
-          front: this.CreateCubemapTexture(xh, this.FACE_FRONT, hh, bh, Bh, kh, Oh, Vh),
-          back: this.CreateCubemapTexture(xh, this.FACE_BACK, hh, bh, Bh, kh, Oh, Vh),
-          left: this.CreateCubemapTexture(xh, this.FACE_LEFT, hh, bh, Bh, kh, Oh, Vh),
-          right: this.CreateCubemapTexture(xh, this.FACE_RIGHT, hh, bh, Bh, kh, Oh, Vh),
-          up: this.CreateCubemapTexture(xh, this.FACE_UP, hh, bh, Bh, kh, Oh, Vh),
-          down: this.CreateCubemapTexture(xh, this.FACE_DOWN, hh, bh, Bh, kh, Oh, Vh),
-          size: xh,
+          front: this.CreateCubemapTexture(pK, this.FACE_FRONT, KK, wK, iK, AK, XK, aK),
+          back: this.CreateCubemapTexture(pK, this.FACE_BACK, KK, wK, iK, AK, XK, aK),
+          left: this.CreateCubemapTexture(pK, this.FACE_LEFT, KK, wK, iK, AK, XK, aK),
+          right: this.CreateCubemapTexture(pK, this.FACE_RIGHT, KK, wK, iK, AK, XK, aK),
+          up: this.CreateCubemapTexture(pK, this.FACE_UP, KK, wK, iK, AK, XK, aK),
+          down: this.CreateCubemapTexture(pK, this.FACE_DOWN, KK, wK, iK, AK, XK, aK),
+          size: pK,
           type: 1,
           format: 4,
           gammaSpace: !1
         }
       }
-      static CreateCubemapTexture(hh, bh, Bh, xh, Vh, kh, Oh, vh) {
-        const Zh = new ArrayBuffer(hh * hh * 4 * 3),
-          Rh = new Float32Array(Zh),
-          nh = kh ? Math.max(1, Math.round(xh / 4 / hh)) : 1,
-          oh = 1 / nh,
-          Wh = oh * oh,
-          Th = bh[1].subtract(bh[0]).scale(oh / hh),
-          Hh = bh[3].subtract(bh[2]).scale(oh / hh),
-          th = 1 / hh;
-        let fh = 0;
-        for (let Xh = 0; Xh < hh; Xh++)
-          for (let kh = 0; kh < nh; kh++) {
-            let kh = bh[0],
-              Zh = bh[2];
-            for (let bh = 0; bh < hh; bh++)
-              for (let oh = 0; oh < nh; oh++) {
-                const nh = Zh.subtract(kh).scale(fh).add(kh);
-                nh.normalize();
-                const oh = this.CalcProjectionSpherical(nh, Bh, xh, Vh, vh, Oh);
-                Rh[Xh * hh * 3 + 3 * bh + 0] += oh.r * Wh, Rh[Xh * hh * 3 + 3 * bh + 1] += oh.g * Wh, Rh[Xh * hh * 3 + 3 * bh + 2] += oh.b * Wh, kh = kh.add(Th), Zh = Zh.add(Hh)
+      static CreateCubemapTexture(KK, wK, iK, pK, aK, AK, XK, VK) {
+        const rK = new ArrayBuffer(KK * KK * 4 * 3),
+          QK = new Float32Array(rK),
+          WK = AK ? Math.max(1, Math.round(pK / 4 / KK)) : 1,
+          UK = 1 / WK,
+          vK = UK * UK,
+          sK = wK[1].subtract(wK[0]).scale(UK / KK),
+          jK = wK[3].subtract(wK[2]).scale(UK / KK),
+          tK = 1 / KK;
+        let RK = 0;
+        for (let cK = 0; cK < KK; cK++)
+          for (let AK = 0; AK < WK; AK++) {
+            let AK = wK[0],
+              rK = wK[2];
+            for (let wK = 0; wK < KK; wK++)
+              for (let UK = 0; UK < WK; UK++) {
+                const WK = rK.subtract(AK).scale(RK).add(AK);
+                WK.normalize();
+                const UK = this.CalcProjectionSpherical(WK, iK, pK, aK, VK, XK);
+                QK[cK * KK * 3 + 3 * wK + 0] += UK.r * vK, QK[cK * KK * 3 + 3 * wK + 1] += UK.g * vK, QK[cK * KK * 3 + 3 * wK + 2] += UK.b * vK, AK = AK.add(sK), rK = rK.add(jK)
               }
-            fh += th * oh
+            RK += tK * UK
           }
-        return Rh
+        return QK
       }
-      static CalcProjectionSpherical(hh, bh, Bh, xh, Vh, kh) {
-        let Oh = Math.atan2(hh.z, hh.x);
-        const vh = Math.acos(hh.y);
-        for (; Oh < -Math.PI;) Oh += 2 * Math.PI;
-        for (; Oh > Math.PI;) Oh -= 2 * Math.PI;
-        let Zh = Oh / Math.PI;
-        const Rh = vh / Math.PI;
-        Zh = .5 * Zh + .5;
-        let nh = Math.round(Zh * Bh);
-        nh < 0 ? nh = 0 : nh >= Bh && (nh = Bh - 1);
-        let oh = Math.round(Rh * xh);
-        oh < 0 ? oh = 0 : oh >= xh && (oh = xh - 1);
-        const Wh = kh ? xh - oh - 1 : oh;
+      static CalcProjectionSpherical(KK, wK, iK, pK, aK, AK) {
+        let XK = Math.atan2(KK.z, KK.x);
+        const VK = Math.acos(KK.y);
+        for (; XK < -Math.PI;) XK += 2 * Math.PI;
+        for (; XK > Math.PI;) XK -= 2 * Math.PI;
+        let rK = XK / Math.PI;
+        const QK = VK / Math.PI;
+        rK = .5 * rK + .5;
+        let WK = Math.round(rK * iK);
+        WK < 0 ? WK = 0 : WK >= iK && (WK = iK - 1);
+        let UK = Math.round(QK * pK);
+        UK < 0 ? UK = 0 : UK >= pK && (UK = pK - 1);
+        const vK = AK ? pK - UK - 1 : UK;
         return {
-          r: bh[Wh * Bh * Vh + nh * Vh + 0],
-          g: bh[Wh * Bh * Vh + nh * Vh + 1],
-          b: bh[Wh * Bh * Vh + nh * Vh + 2]
+          r: wK[vK * iK * aK + WK * aK + 0],
+          g: wK[vK * iK * aK + WK * aK + 1],
+          b: wK[vK * iK * aK + WK * aK + 2]
         }
       }
     }
 
-    function kh(hh, bh, Bh, xh, Vh, kh) {
-      Vh > 0 ? (Vh = function(hh, bh) {
-        return bh > 1023 ? hh * Math.pow(2, 1023) * Math.pow(2, bh - 1023) : bh < -1074 ? hh * Math.pow(2, -1074) * Math.pow(2, bh + 1074) : hh * Math.pow(2, bh)
-      }(1, Vh - 136), hh[kh + 0] = bh * Vh, hh[kh + 1] = Bh * Vh, hh[kh + 2] = xh * Vh) : (hh[kh + 0] = 0, hh[kh + 1] = 0, hh[kh + 2] = 0)
+    function AK(KK, wK, iK, pK, aK, AK) {
+      aK > 0 ? (aK = function(KK, wK) {
+        return wK > 1023 ? KK * Math.pow(2, 1023) * Math.pow(2, wK - 1023) : wK < -1074 ? KK * Math.pow(2, -1074) * Math.pow(2, wK + 1074) : KK * Math.pow(2, wK)
+      }(1, aK - 136), KK[AK + 0] = wK * aK, KK[AK + 1] = iK * aK, KK[AK + 2] = pK * aK) : (KK[AK + 0] = 0, KK[AK + 1] = 0, KK[AK + 2] = 0)
     }
 
-    function Oh(hh, bh) {
-      let Bh, xh = "";
-      for (let Vh = bh; Vh < hh.length - bh && (Bh = String.fromCharCode(hh[Vh]), "\n" != Bh); Vh++) xh += Bh;
-      return xh
+    function XK(KK, wK) {
+      let iK, pK = "";
+      for (let aK = wK; aK < KK.length - wK && (iK = String.fromCharCode(KK[aK]), "\n" != iK); aK++) pK += iK;
+      return pK
     }
 
-    function vh(hh) {
-      let bh = Oh(hh, 0);
-      if ("#" != bh[0] || "?" != bh[1]) throw "Bad HDR Format.";
-      let Bh = !1,
-        xh = !1,
-        Vh = 0;
+    function VK(KK) {
+      let wK = XK(KK, 0);
+      if ("#" != wK[0] || "?" != wK[1]) throw "Bad HDR Format.";
+      let iK = !1,
+        pK = !1,
+        aK = 0;
       do {
-        Vh += bh.length + 1, bh = Oh(hh, Vh), "FORMAT=32-bit_rle_rgbe" == bh ? xh = !0 : 0 == bh.length && (Bh = !0)
-      } while (!Bh);
-      if (!xh) throw "HDR Bad header format, unsupported FORMAT";
-      Vh += bh.length + 1, bh = Oh(hh, Vh);
-      const kh = /^-Y (.*) \+X (.*)$/g.exec(bh);
-      if (!kh || kh.length < 3) throw "HDR Bad header format, no size";
-      const vh = parseInt(kh[2]),
-        Zh = parseInt(kh[1]);
-      if (vh < 8 || vh > 32767) throw "HDR Bad header format, unsupported size";
-      return Vh += bh.length + 1, {
-        height: Zh,
-        width: vh,
-        dataPosition: Vh
+        aK += wK.length + 1, wK = XK(KK, aK), "FORMAT=32-bit_rle_rgbe" == wK ? pK = !0 : 0 == wK.length && (iK = !0)
+      } while (!iK);
+      if (!pK) throw "HDR Bad header format, unsupported FORMAT";
+      aK += wK.length + 1, wK = XK(KK, aK);
+      const AK = /^-Y (.*) \+X (.*)$/g.exec(wK);
+      if (!AK || AK.length < 3) throw "HDR Bad header format, no size";
+      const VK = parseInt(AK[2]),
+        rK = parseInt(AK[1]);
+      if (VK < 8 || VK > 32767) throw "HDR Bad header format, unsupported size";
+      return aK += wK.length + 1, {
+        height: rK,
+        width: VK,
+        dataPosition: aK
       }
     }
 
-    function Zh(hh, bh) {
-      return function(hh, bh) {
-        let Bh = bh.height;
-        const xh = bh.width;
-        let Vh, Oh, vh, Zh, nh, oh, Wh, Th, Hh = bh.dataPosition;
-        const th = new ArrayBuffer(4 * xh),
-          fh = new Uint8Array(th),
-          Xh = new ArrayBuffer(bh.width * bh.height * 4 * 3),
-          Kh = new Float32Array(Xh);
-        for (; Bh > 0;) {
-          if (Vh = hh[Hh++], Oh = hh[Hh++], vh = hh[Hh++], Zh = hh[Hh++], 2 != Vh || 2 != Oh || 128 & vh || bh.width < 8 || bh.width > 32767) return Rh(hh, bh);
-          if ((vh << 8 | Zh) != xh) throw "HDR Bad header format, wrong scan line width";
-          for (oh = 0, Th = 0; Th < 4; Th++)
-            for (Wh = (Th + 1) * xh; oh < Wh;)
-              if (Vh = hh[Hh++], Oh = hh[Hh++], Vh > 128) {
-                if (nh = Vh - 128, 0 == nh || nh > Wh - oh) throw "HDR Bad Format, bad scanline data (run)";
-                for (; nh-- > 0;) fh[oh++] = Oh
+    function rK(KK, wK) {
+      return function(KK, wK) {
+        let iK = wK.height;
+        const pK = wK.width;
+        let aK, XK, VK, rK, WK, UK, vK, sK, jK = wK.dataPosition;
+        const tK = new ArrayBuffer(4 * pK),
+          RK = new Uint8Array(tK),
+          cK = new ArrayBuffer(wK.width * wK.height * 4 * 3),
+          PK = new Float32Array(cK);
+        for (; iK > 0;) {
+          if (aK = KK[jK++], XK = KK[jK++], VK = KK[jK++], rK = KK[jK++], 2 != aK || 2 != XK || 128 & VK || wK.width < 8 || wK.width > 32767) return QK(KK, wK);
+          if ((VK << 8 | rK) != pK) throw "HDR Bad header format, wrong scan line width";
+          for (UK = 0, sK = 0; sK < 4; sK++)
+            for (vK = (sK + 1) * pK; UK < vK;)
+              if (aK = KK[jK++], XK = KK[jK++], aK > 128) {
+                if (WK = aK - 128, 0 == WK || WK > vK - UK) throw "HDR Bad Format, bad scanline data (run)";
+                for (; WK-- > 0;) RK[UK++] = XK
               } else {
-                if (nh = Vh, 0 == nh || nh > Wh - oh) throw "HDR Bad Format, bad scanline data (non-run)";
-                if (fh[oh++] = Oh, --nh > 0)
-                  for (let bh = 0; bh < nh; bh++) fh[oh++] = hh[Hh++]
-              } for (Th = 0; Th < xh; Th++) Vh = fh[Th], Oh = fh[Th + xh], vh = fh[Th + 2 * xh], Zh = fh[Th + 3 * xh], kh(Kh, Vh, Oh, vh, Zh, (bh.height - Bh) * xh * 3 + 3 * Th);
-          Bh--
+                if (WK = aK, 0 == WK || WK > vK - UK) throw "HDR Bad Format, bad scanline data (non-run)";
+                if (RK[UK++] = XK, --WK > 0)
+                  for (let wK = 0; wK < WK; wK++) RK[UK++] = KK[jK++]
+              } for (sK = 0; sK < pK; sK++) aK = RK[sK], XK = RK[sK + pK], VK = RK[sK + 2 * pK], rK = RK[sK + 3 * pK], AK(PK, aK, XK, VK, rK, (wK.height - iK) * pK * 3 + 3 * sK);
+          iK--
         }
-        return Kh
-      }(hh, bh)
+        return PK
+      }(KK, wK)
     }
 
-    function Rh(hh, bh) {
-      let Bh = bh.height;
-      const xh = bh.width;
-      let Vh, Oh, vh, Zh, Rh, nh = bh.dataPosition;
-      const oh = new ArrayBuffer(bh.width * bh.height * 4 * 3),
-        Wh = new Float32Array(oh);
-      for (; Bh > 0;) {
-        for (Rh = 0; Rh < bh.width; Rh++) Vh = hh[nh++], Oh = hh[nh++], vh = hh[nh++], Zh = hh[nh++], kh(Wh, Vh, Oh, vh, Zh, (bh.height - Bh) * xh * 3 + 3 * Rh);
-        Bh--
+    function QK(KK, wK) {
+      let iK = wK.height;
+      const pK = wK.width;
+      let aK, XK, VK, rK, QK, WK = wK.dataPosition;
+      const UK = new ArrayBuffer(wK.width * wK.height * 4 * 3),
+        vK = new Float32Array(UK);
+      for (; iK > 0;) {
+        for (QK = 0; QK < wK.width; QK++) aK = KK[WK++], XK = KK[WK++], VK = KK[WK++], rK = KK[WK++], AK(vK, aK, XK, VK, rK, (wK.height - iK) * pK * 3 + 3 * QK);
+        iK--
       }
-      return Wh
+      return vK
     }
-    Vh.FACE_LEFT = [new xh.l(-1, -1, -1), new xh.l(1, -1, -1), new xh.l(-1, 1, -1), new xh.l(1, 1, -1)], Vh.FACE_RIGHT = [new xh.l(1, -1, 1), new xh.l(-1, -1, 1), new xh.l(1, 1, 1), new xh.l(-1, 1, 1)], Vh.FACE_FRONT = [new xh.l(1, -1, -1), new xh.l(1, -1, 1), new xh.l(1, 1, -1), new xh.l(1, 1, 1)], Vh.FACE_BACK = [new xh.l(-1, -1, 1), new xh.l(-1, -1, -1), new xh.l(-1, 1, 1), new xh.l(-1, 1, -1)], Vh.FACE_DOWN = [new xh.l(1, 1, -1), new xh.l(1, 1, 1), new xh.l(-1, 1, -1), new xh.l(-1, 1, 1)], Vh.FACE_UP = [new xh.l(-1, -1, -1), new xh.l(-1, -1, 1), new xh.l(1, -1, -1), new xh.l(1, -1, 1)];
-    class nh {
+    aK.FACE_LEFT = [new pK.o(-1, -1, -1), new pK.o(1, -1, -1), new pK.o(-1, 1, -1), new pK.o(1, 1, -1)], aK.FACE_RIGHT = [new pK.o(1, -1, 1), new pK.o(-1, -1, 1), new pK.o(1, 1, 1), new pK.o(-1, 1, 1)], aK.FACE_FRONT = [new pK.o(1, -1, -1), new pK.o(1, -1, 1), new pK.o(1, 1, -1), new pK.o(1, 1, 1)], aK.FACE_BACK = [new pK.o(-1, -1, 1), new pK.o(-1, -1, -1), new pK.o(-1, 1, 1), new pK.o(-1, 1, -1)], aK.FACE_DOWN = [new pK.o(1, 1, -1), new pK.o(1, 1, 1), new pK.o(-1, 1, -1), new pK.o(-1, 1, 1)], aK.FACE_UP = [new pK.o(-1, -1, -1), new pK.o(-1, -1, 1), new pK.o(1, -1, -1), new pK.o(1, -1, 1)];
+    class WK {
       constructor() {
         this.supportCascades = !1
       }
       loadCubeData() {
         throw ".hdr not supported in Cube."
       }
-      loadData(hh, bh, Bh) {
-        const xh = new Uint8Array(hh.buffer, hh.byteOffset, hh.byteLength),
-          Vh = vh(xh),
-          kh = Zh(xh, Vh),
-          Oh = Vh.width * Vh.height,
-          Rh = new Float32Array(4 * Oh);
-        for (let vh = 0; vh < Oh; vh += 1) Rh[4 * vh] = kh[3 * vh], Rh[4 * vh + 1] = kh[3 * vh + 1], Rh[4 * vh + 2] = kh[3 * vh + 2], Rh[4 * vh + 3] = 1;
-        Bh(Vh.width, Vh.height, bh.generateMipMaps, !1, (() => {
-          const hh = bh.NK();
-          bh.type = 1, bh.format = 5, bh._gammaSpace = !1, hh._uploadDataToTextureDirectly(bh, Rh)
+      loadData(KK, wK, iK) {
+        const pK = new Uint8Array(KK.buffer, KK.byteOffset, KK.byteLength),
+          aK = VK(pK),
+          AK = rK(pK, aK),
+          XK = aK.width * aK.height,
+          QK = new Float32Array(4 * XK);
+        for (let VK = 0; VK < XK; VK += 1) QK[4 * VK] = AK[3 * VK], QK[4 * VK + 1] = AK[3 * VK + 1], QK[4 * VK + 2] = AK[3 * VK + 2], QK[4 * VK + 3] = 1;
+        iK(aK.width, aK.height, wK.generateMipMaps, !1, (() => {
+          const KK = wK.RY();
+          wK.type = 1, wK.format = 5, wK._gammaSpace = !1, KK._uploadDataToTextureDirectly(wK, QK)
         }))
       }
     }
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const KK in modules) Object.freeze(modules[KK]);

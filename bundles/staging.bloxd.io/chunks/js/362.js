@@ -1,67 +1,67 @@
 export const id = 362;
 export const ids = [362];
 export const modules = {
-  55235: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      default: () => xx
+  55265: (KK, wK, iK) => {
+    iK.r(wK), iK.d(wK, {
+      default: () => Xp
     });
-    var xh = Bh(55242),
-      Vh = Bh(55287),
-      kh = Bh(55290),
-      Oh = Bh(52),
-      vh = Bh(66),
-      Zh = Bh(55300),
-      Rh = Bh(55304),
-      nh = Bh(8351),
-      oh = Bh(55311),
-      Wh = Bh(2601),
-      Th = Bh(55318),
-      Hh = Bh(55328),
-      th = Bh.n(Hh),
-      fh = Bh(55293),
-      Xh = Bh(55297),
-      Kh = Bh(1937),
-      mh = Bh(42974),
-      wh = Bh(747),
-      lh = Bh(4860),
-      Ch = Bh(42156),
-      ih = Bh(1910),
-      Yh = Bh(419),
-      Qh = Bh(1508),
-      Lh = Bh(55383),
-      ph = Bh(55245),
-      dh = Bh(55253),
-      Ih = Bh(2639),
-      Jh = Bh(4104),
-      Sh = Bh(23),
-      ah = Bh(1391),
-      Nh = Bh(43060);
-    const gh = 1e4,
-      Fh = 250,
-      sh = 250;
-    var qh = Bh(55272);
-    const zh = 50,
-      ch = 100;
-    const Dh = 2e3,
-      jh = ph.z.define(),
-      eh = ph.z.define(),
-      Gh = ph.z.define();
-    class yh extends dh.t {
-      constructor(hh, bh, Bh) {
-        super(), this.colour = hh, this.playerName = bh, this.showName = Bh
+    var pK = iK(55273),
+      aK = iK(55327),
+      AK = iK(55334),
+      XK = iK(59),
+      VK = iK(78),
+      rK = iK(55354),
+      QK = iK(55362),
+      WK = iK(8609),
+      UK = iK(55365),
+      vK = iK(2713),
+      sK = iK(55374),
+      jK = iK(55390),
+      tK = iK.n(jK),
+      RK = iK(55338),
+      cK = iK(55347),
+      PK = iK(1988),
+      uK = iK(42959),
+      YK = iK(722),
+      qK = iK(4988),
+      gK = iK(42153),
+      IK = iK(1966),
+      LK = iK(430),
+      HK = iK(1536),
+      hK = iK(55444),
+      NK = iK(55280),
+      bK = iK(55282),
+      CK = iK(2742),
+      DK = iK(4211),
+      JK = iK(29),
+      MK = iK(1403),
+      OK = iK(43045);
+    const dK = 1e4,
+      fK = 250,
+      eK = 250;
+    var oK = iK(55303);
+    const FK = 50,
+      ZK = 100;
+    const xK = 2e3,
+      yK = NK.E.define(),
+      zK = NK.E.define(),
+      SK = NK.E.define();
+    class mK extends bK.m {
+      constructor(KK, wK, iK) {
+        super(), this.colour = KK, this.playerName = wK, this.showName = iK
       }
       toDOM() {
-        const hh = document.createElement("span");
-        hh.className = "cm-remote-cursor-wrapper", hh.style.borderLeftColor = this.colour;
-        const bh = document.createElement("span");
-        if (bh.className = "cm-remote-cursor", bh.style.borderLeftColor = this.colour, hh.appendChild(bh), this.showName) {
-          const bh = document.createElement("span");
-          bh.className = "cm-remote-cursor-name", bh.style.backgroundColor = this.colour, bh.textContent = this.playerName, hh.appendChild(bh)
+        const KK = document.createElement("span");
+        KK.className = "cm-remote-cursor-wrapper", KK.style.borderLeftColor = this.colour;
+        const wK = document.createElement("span");
+        if (wK.className = "cm-remote-cursor", wK.style.borderLeftColor = this.colour, KK.appendChild(wK), this.showName) {
+          const wK = document.createElement("span");
+          wK.className = "cm-remote-cursor-name", wK.style.backgroundColor = this.colour, wK.textContent = this.playerName, KK.appendChild(wK)
         }
-        return hh
+        return KK
       }
-      eq(hh) {
-        return this.colour === hh.colour && this.playerName === hh.playerName && this.showName === hh.showName
+      eq(KK) {
+        return this.colour === KK.colour && this.playerName === KK.playerName && this.showName === KK.showName
       }
       get estimatedHeight() {
         return -1
@@ -71,136 +71,136 @@ export const modules = {
       }
     }
 
-    function Ph(hh, bh) {
-      const Bh = [],
-        xh = [];
-      for (const [, Oh] of hh) {
-        const hh = bh - Oh.lastMoved < Dh;
-        if (Bh.push({
-            pos: Oh.head,
-            decoration: dh.e.widget({
-              widget: new yh(Oh.colour, Oh.playerName, hh),
+    function TK(KK, wK) {
+      const iK = [],
+        pK = [];
+      for (const [, XK] of KK) {
+        const KK = wK - XK.lastMoved < xK;
+        if (iK.push({
+            pos: XK.head,
+            decoration: bK.b.widget({
+              widget: new mK(XK.colour, XK.playerName, KK),
               side: 1
             })
-          }), Oh.anchor !== Oh.head) {
-          const hh = Math.min(Oh.anchor, Oh.head),
-            bh = Math.max(Oh.anchor, Oh.head);
-          xh.push({
-            from: hh,
-            to: bh,
-            decoration: dh.e.mark({
+          }), XK.anchor !== XK.head) {
+          const KK = Math.min(XK.anchor, XK.head),
+            wK = Math.max(XK.anchor, XK.head);
+          pK.push({
+            from: KK,
+            to: wK,
+            decoration: bK.b.mark({
               class: "cm-remote-selection",
               attributes: {
-                style: `background-color: ${Oh.colour}33`
+                style: `background-color: ${XK.colour}33`
               }
             })
           })
         }
       }
-      const Vh = new ph.s,
-        kh = [];
-      for (const Oh of Bh) kh.push({
+      const aK = new NK.x,
+        AK = [];
+      for (const XK of iK) AK.push({
         bias: 1,
-        deco: Oh.decoration,
-        from: Oh.pos,
-        to: Oh.pos
+        deco: XK.decoration,
+        from: XK.pos,
+        to: XK.pos
       });
-      for (const Oh of xh) kh.push({
+      for (const XK of pK) AK.push({
         bias: 0,
-        deco: Oh.decoration,
-        from: Oh.from,
-        to: Oh.to
+        deco: XK.decoration,
+        from: XK.from,
+        to: XK.to
       });
-      kh.sort(((hh, bh) => hh.from - bh.from || hh.deco.startSide - bh.deco.startSide || hh.bias - bh.bias));
-      for (const Oh of kh) Vh.add(Oh.from, Oh.to, Oh.deco);
-      return Vh.finish()
+      AK.sort(((KK, wK) => KK.from - wK.from || KK.deco.startSide - wK.deco.startSide || KK.bias - wK.bias));
+      for (const XK of AK) aK.add(XK.from, XK.to, XK.deco);
+      return aK.finish()
     }
-    const rh = ph.B.define({
+    const GK = NK.H.define({
       create: () => ({
         cursors: new Map,
-        Cb: dh.e.none
+        Yw: bK.b.none
       }),
-      update(hh, bh) {
-        let Bh = hh.cursors,
-          xh = !1;
-        if (bh.docChanged) {
-          const hh = new Map;
-          for (const [xh, Vh] of Bh) hh.set(xh, {
-            ...Vh,
-            anchor: bh.changes.mapPos(Vh.anchor, 1),
-            head: bh.changes.mapPos(Vh.head, 1)
+      update(KK, wK) {
+        let iK = KK.cursors,
+          pK = !1;
+        if (wK.docChanged) {
+          const KK = new Map;
+          for (const [pK, aK] of iK) KK.set(pK, {
+            ...aK,
+            anchor: wK.changes.mapPos(aK.anchor, 1),
+            head: wK.changes.mapPos(aK.head, 1)
           });
-          Bh = hh, xh = !0
+          iK = KK, pK = !0
         }
-        for (const Vh of bh.effects)
-          if (Vh.is(jh)) {
-            if (!Number.isInteger(Vh.value.anchor) || !Number.isInteger(Vh.value.head)) {
-              console.warn(`Code Editor: ignored player ${Vh.value.playerId}'s cursor at ${Vh.value.anchor}-${Vh.value.head}`);
+        for (const aK of wK.effects)
+          if (aK.is(yK)) {
+            if (!Number.isInteger(aK.value.anchor) || !Number.isInteger(aK.value.head)) {
+              console.warn(`Code Editor: ignored player ${aK.value.playerId}'s cursor at ${aK.value.anchor}-${aK.value.head}`);
               continue
             }
-            const kh = bh.state.doc.length,
-              Oh = {
-                ...Vh.value,
-                anchor: Math.min(Vh.value.anchor, kh),
-                head: Math.min(Vh.value.head, kh)
+            const AK = wK.state.doc.length,
+              XK = {
+                ...aK.value,
+                anchor: Math.min(aK.value.anchor, AK),
+                head: Math.min(aK.value.head, AK)
               };
-            Bh === hh.cursors && (Bh = new Map(Bh)), Bh.set(Oh.playerId, Oh), xh = !0
-          } else Vh.is(eh) ? Bh.has(Vh.value) && (Bh === hh.cursors && (Bh = new Map(Bh)), Bh.delete(Vh.value), xh = !0) : Vh.is(Gh) && (xh = !0);
-        return xh ? {
-          cursors: Bh,
-          Cb: Ph(Bh, Date.now())
-        } : hh
+            iK === KK.cursors && (iK = new Map(iK)), iK.set(XK.playerId, XK), pK = !0
+          } else aK.is(zK) ? iK.has(aK.value) && (iK === KK.cursors && (iK = new Map(iK)), iK.delete(aK.value), pK = !0) : aK.is(SK) && (pK = !0);
+        return pK ? {
+          cursors: iK,
+          Yw: TK(iK, Date.now())
+        } : KK
       },
-      provide: hh => dh.j.Cb.from(hh, (hh => hh.Cb))
+      provide: KK => bK.h.Yw.from(KK, (KK => KK.Yw))
     });
-    const Uh = ph.z.define(),
-      Ah = dh.e.mark({
+    const EK = NK.E.define(),
+      kK = bK.b.mark({
         class: "CodeInsertFlash"
       }),
-      Mh = ph.B.define({
-        create: () => dh.e.none,
-        update(hh, bh) {
-          let Bh = hh.map(bh.changes);
-          for (const xh of bh.effects) xh.is(Uh) && (Bh = xh.value ? dh.e.set(Ah.range(xh.value.from, xh.value.to)) : dh.e.none);
-          return Bh
+      lK = NK.H.define({
+        create: () => bK.b.none,
+        update(KK, wK) {
+          let iK = KK.map(wK.changes);
+          for (const pK of wK.effects) pK.is(EK) && (iK = pK.value ? bK.b.set(kK.range(pK.value.from, pK.value.to)) : bK.b.none);
+          return iK
         },
-        provide: hh => dh.j.Cb.from(hh)
+        provide: KK => bK.h.Yw.from(KK)
       }),
-      Eh = ph.B.define({
+      nK = NK.H.define({
         create: () => !1,
-        update: (hh, bh) => hh || void 0 !== bh.annotation(ph.F.userEvent) && !bh.annotation(ph.F.remote)
+        update: (KK, wK) => KK || void 0 !== wK.annotation(NK.K.userEvent) && !wK.annotation(NK.K.remote)
       }),
-      uh = [Mh, Eh];
+      BK = [lK, nK];
 
-    function hb(hh) {
-      return hh.field(Eh)
+    function Kw(KK) {
+      return KK.field(nK)
     }
-    const bb = ph.z.define(),
-      Bb = ["CodeLineFlash", "CodeLineFlashAgain"].map((hh => dh.e.line({
+    const ww = NK.E.define(),
+      iw = ["CodeLineFlash", "CodeLineFlashAgain"].map((KK => bK.b.line({
         class: "CodeLineFlash",
         attributes: {
-          style: `animation: ${hh} 1500ms ease-out`
+          style: `animation: ${KK} 1500ms ease-out`
         }
       }))),
-      xb = [ph.B.define({
-        create: () => dh.e.none,
-        update(hh, bh) {
-          let Bh = hh.map(bh.changes);
-          for (const xh of bh.effects)
-            if (xh.is(bb)) {
-              const hh = Bb[Bh.iter().value === Bb[0] ? 1 : 0];
-              Bh = null === xh.value ? dh.e.none : dh.e.set(hh.range(xh.value))
-            } return Bh
+      pw = [NK.H.define({
+        create: () => bK.b.none,
+        update(KK, wK) {
+          let iK = KK.map(wK.changes);
+          for (const pK of wK.effects)
+            if (pK.is(ww)) {
+              const KK = iw[iK.iter().value === iw[0] ? 1 : 0];
+              iK = null === pK.value ? bK.b.none : bK.b.set(KK.range(pK.value))
+            } return iK
         },
-        provide: hh => dh.j.Cb.from(hh)
-      }), dh.r.fromClass(class {
-        constructor(hh) {
-          this.view = hh, this.timer = void 0
+        provide: KK => bK.h.Yw.from(KK)
+      }), bK.k.fromClass(class {
+        constructor(KK) {
+          this.view = KK, this.timer = void 0
         }
-        update(hh) {
-          hh.transactions.some((hh => hh.effects.some((hh => hh.is(bb) && null !== hh.value)))) && (window.clearTimeout(this.timer), this.timer = window.setTimeout((() => {
+        update(KK) {
+          KK.transactions.some((KK => KK.effects.some((KK => KK.is(ww) && null !== KK.value)))) && (window.clearTimeout(this.timer), this.timer = window.setTimeout((() => {
             this.view.dispatch({
-              effects: bb.of(null)
+              effects: ww.of(null)
             })
           }), 1500))
         }
@@ -208,331 +208,331 @@ export const modules = {
           window.clearTimeout(this.timer)
         }
       })],
-      Vb = 3e4;
+      aw = 3e4;
 
-    function kb(hh, bh) {
-      const Bh = (0, Oh.useRef)(null);
-      (0, Oh.useEffect)((() => {
-        var hh;
-        (null === (hh = Bh.current) || void 0 === hh ? void 0 : hh.path) !== bh && (Bh.current = null)
-      }), [bh]);
-      const xh = hh => {
-        var xh;
-        const Vh = Bh.current;
-        if (null === hh || void 0 === hh || !hh.dom.isConnected || !Vh || Vh.path !== bh) return;
-        Bh.current = null;
+    function Aw(KK, wK) {
+      const iK = (0, XK.useRef)(null);
+      (0, XK.useEffect)((() => {
+        var KK;
+        (null === (KK = iK.current) || void 0 === KK ? void 0 : KK.path) !== wK && (iK.current = null)
+      }), [wK]);
+      const pK = KK => {
+        var pK;
+        const aK = iK.current;
+        if (null === KK || void 0 === KK || !KK.dom.isConnected || !aK || aK.path !== wK) return;
+        iK.current = null;
         const {
-          ZW: Oh
-        } = Vh;
-        if (Oh && null !== Oh.text && performance.now() - Oh.at < Vb) {
-          const bh = function(hh, bh) {
-            if (hh === bh) return null;
-            const Bh = Math.min(hh.length, bh.length);
-            let xh = 0;
-            for (; xh < Bh && hh[xh] === bh[xh];) xh++;
-            let Vh = 0;
-            for (; Vh < Bh - xh && hh[hh.length - 1 - Vh] === bh[bh.length - 1 - Vh];) Vh++;
+          fU: XK
+        } = aK;
+        if (XK && null !== XK.text && performance.now() - XK.at < aw) {
+          const wK = function(KK, wK) {
+            if (KK === wK) return null;
+            const iK = Math.min(KK.length, wK.length);
+            let pK = 0;
+            for (; pK < iK && KK[pK] === wK[pK];) pK++;
+            let aK = 0;
+            for (; aK < iK - pK && KK[KK.length - 1 - aK] === wK[wK.length - 1 - aK];) aK++;
             return {
-              from: xh,
-              to: hh.length - Vh,
-              insert: bh.slice(xh, bh.length - Vh)
+              from: pK,
+              to: KK.length - aK,
+              insert: wK.slice(pK, wK.length - aK)
             }
-          }(hh.state.doc.toString(), Oh.text);
-          null !== bh && hh.dispatch({
-            changes: bh,
-            userEvent: Oh.placed ? "input" : void 0
+          }(KK.state.doc.toString(), XK.text);
+          null !== wK && KK.dispatch({
+            changes: wK,
+            userEvent: XK.placed ? "input" : void 0
           })
         }
         const {
-          doc: vh
-        } = hh.state, Zh = vh.line(Math.min(Math.max(Vh.line, 1), vh.lines)), Rh = Zh.from + Math.min(null !== (xh = Vh.column) && void 0 !== xh ? xh : 0, Zh.length), nh = [kh.d.scrollIntoView(Rh, {
+          doc: VK
+        } = KK.state, rK = VK.line(Math.min(Math.max(aK.line, 1), VK.lines)), QK = rK.from + Math.min(null !== (pK = aK.column) && void 0 !== pK ? pK : 0, rK.length), WK = [AK.b.scrollIntoView(QK, {
           y: "center"
-        }), ...Oh ? [] : [bb.of(Zh.from)]];
-        hh.dispatch({
+        }), ...XK ? [] : [ww.of(rK.from)]];
+        KK.dispatch({
           selection: {
-            anchor: Rh
+            anchor: QK
           },
-          effects: nh,
-          userEvent: null !== Oh && void 0 !== Oh && Oh.placed ? "select" : void 0
-        }), !1 !== (null === Oh || void 0 === Oh ? void 0 : Oh.focused) && hh.focus()
+          effects: WK,
+          userEvent: null !== XK && void 0 !== XK && XK.placed ? "select" : void 0
+        }), !1 !== (null === XK || void 0 === XK ? void 0 : XK.focused) && KK.focus()
       };
-      return (0, ih.h)("CodeEditorGoToLine", (bh => {
-        Bh.current = bh, xh(hh.current)
-      })), (0, ih.h)("CodeEditorKeepEdits", (() => {
-        const xh = hh.current;
-        if (null === xh || !xh.dom.isConnected || null === bh) return;
+      return (0, IK.f)("CodeEditorGoToLine", (wK => {
+        iK.current = wK, pK(KK.current)
+      })), (0, IK.f)("CodeEditorKeepEdits", (() => {
+        const pK = KK.current;
+        if (null === pK || !pK.dom.isConnected || null === wK) return;
         const {
-          doc: Vh,
-          selection: kh
-        } = xh.state, {
-          head: Oh
-        } = kh.main, vh = Vh.lineAt(Oh), Zh = {
-          text: (0, Lh.k)(xh.state).length > 0 ? Vh.toString() : null,
+          doc: aK,
+          selection: AK
+        } = pK.state, {
+          head: XK
+        } = AK.main, VK = aK.lineAt(XK), rK = {
+          text: (0, hK.i)(pK.state).length > 0 ? aK.toString() : null,
           at: performance.now(),
-          focused: xh.hasFocus,
-          placed: hb(xh.state)
+          focused: pK.hasFocus,
+          placed: Kw(pK.state)
         };
-        Bh.current = {
-          path: bh,
-          line: vh.number,
-          column: Oh - vh.from,
-          ZW: Zh
+        iK.current = {
+          path: wK,
+          line: VK.number,
+          column: XK - VK.from,
+          fU: rK
         }
-      })), hh => {
-        var Vh;
-        const kh = Bh.current;
-        !1 === (null === kh || void 0 === kh || null === (Vh = kh.ZW) || void 0 === Vh ? void 0 : Vh.focused) && kh.path === bh || hh.focus(), xh(hh)
+      })), KK => {
+        var aK;
+        const AK = iK.current;
+        !1 === (null === AK || void 0 === AK || null === (aK = AK.fU) || void 0 === aK ? void 0 : aK.focused) && AK.path === wK || KK.focus(), pK(KK)
       }
     }
-    var Ob = Bh(5993),
-      vb = Bh(1467);
+    var Xw = iK(6135),
+      Vw = iK(1496);
 
-    function Zb(hh, bh) {
+    function rw(KK, wK) {
       const {
-        t: Bh
-      } = (0, vb.D)();
-      (0, ih.h)("CodeEditorInsertText", (xh => {
+        t: iK
+      } = (0, Vw.C)();
+      (0, IK.f)("CodeEditorInsertText", (pK => {
         let {
-          text: Vh,
-          focus: kh
-        } = xh;
-        const Oh = hh.current,
-          vh = null !== Oh && void 0 !== Oh && Oh.dom.isConnected ? function(hh, bh) {
-            if (!hb(hh)) return null;
+          text: aK,
+          focus: AK
+        } = pK;
+        const XK = KK.current,
+          VK = null !== XK && void 0 !== XK && XK.dom.isConnected ? function(KK, wK) {
+            if (!Kw(KK)) return null;
             const {
-              from: Bh,
-              to: xh
-            } = hh.selection.main, Vh = Bh + bh.length;
+              from: iK,
+              to: pK
+            } = KK.selection.main, aK = iK + wK.length;
             return {
               changes: {
-                from: Bh,
-                to: xh,
-                insert: bh
+                from: iK,
+                to: pK,
+                insert: wK
               },
               selection: {
-                anchor: Vh
+                anchor: aK
               },
-              effects: [dh.j.scrollIntoView(Vh, {
+              effects: [bK.h.scrollIntoView(aK, {
                 y: "center"
-              }), Uh.of({
-                from: Bh,
-                to: Vh
+              }), EK.of({
+                from: iK,
+                to: aK
               })],
               userEvent: "input"
             }
-          }(Oh.state, Vh) : null;
-        null !== Oh && null !== vh ? (Oh.dispatch(vh), kh && Oh.focus(), setTimeout((() => {
-          Oh.dom.isConnected && Oh.dispatch({
-            effects: Uh.of(null)
+          }(XK.state, aK) : null;
+        null !== XK && null !== VK ? (XK.dispatch(VK), AK && XK.focus(), setTimeout((() => {
+          XK.dom.isConnected && XK.dispatch({
+            effects: EK.of(null)
           })
-        }), 1500)) : (0, Ob.j)(Vh).then((() => {
-          bh({
-            message: Bh("codeEditorWorld:pickCopied", {
-              coords: Vh
+        }), 1500)) : (0, Xw.h)(aK).then((() => {
+          wK({
+            message: iK("codeEditorWorld:pickCopied", {
+              coords: aK
             }),
             type: "success"
           })
-        }), (hh => {
-          console.error("Pick could not copy the coordinates", hh), bh({
-            message: Bh("codeEditorWorld:pickPlaceCursor", {
-              coords: Vh
+        }), (KK => {
+          console.error("Pick could not copy the coordinates", KK), wK({
+            message: iK("codeEditorWorld:pickPlaceCursor", {
+              coords: aK
             }),
             type: "warning"
           })
         }))
       }))
     }
-    var Rb = Bh(43051);
+    var Qw = iK(43042);
 
-    function nb(hh, bh) {
-      var Bh;
-      if ("ExportDeclaration" === hh.name) {
-        var xh;
-        const Bh = null !== (xh = hh.getChild("FunctionDeclaration")) && void 0 !== xh ? xh : hh.getChild("VariableDeclaration");
-        return Bh ? nb(Bh, bh) : []
+    function Ww(KK, wK) {
+      var iK;
+      if ("ExportDeclaration" === KK.name) {
+        var pK;
+        const iK = null !== (pK = KK.getChild("FunctionDeclaration")) && void 0 !== pK ? pK : KK.getChild("VariableDeclaration");
+        return iK ? Ww(iK, wK) : []
       }
-      if ("FunctionDeclaration" === hh.name || "VariableDeclaration" === hh.name) return hh.getChildren("VariableDefinition");
-      const Vh = "ExpressionStatement" === hh.name ? null === (Bh = hh.getChild("AssignmentExpression")) || void 0 === Bh ? void 0 : Bh.firstChild : null;
-      return "VariableName" === (null === Vh || void 0 === Vh ? void 0 : Vh.name) ? [Vh] : "MemberExpression" === (null === Vh || void 0 === Vh ? void 0 : Vh.name) && "globalThis." === bh(Vh.from, Vh.from + 11) && Vh.lastChild ? [Vh.lastChild] : []
+      if ("FunctionDeclaration" === KK.name || "VariableDeclaration" === KK.name) return KK.getChildren("VariableDefinition");
+      const aK = "ExpressionStatement" === KK.name ? null === (iK = KK.getChild("AssignmentExpression")) || void 0 === iK ? void 0 : iK.firstChild : null;
+      return "VariableName" === (null === aK || void 0 === aK ? void 0 : aK.name) ? [aK] : "MemberExpression" === (null === aK || void 0 === aK ? void 0 : aK.name) && "globalThis." === wK(aK.from, aK.from + 11) && aK.lastChild ? [aK.lastChild] : []
     }
-    var ob = Bh(42957);
-    const Wb = 3e3;
+    var Uw = iK(42943);
+    const vw = 3e3;
 
-    function Tb(hh) {
-      return hh >= 10 ? 5 * Math.round(hh / 5) : Math.max(1, Math.round(hh))
-    }
-
-    function Hb(hh) {
-      return hh < 10 ? Math.round(10 * hh) / 10 : hh < 1e3 ? Math.round(hh) : 100 * Math.round(hh / 100)
+    function sw(KK) {
+      return KK >= 10 ? 5 * Math.round(KK / 5) : Math.max(1, Math.round(KK))
     }
 
-    function tb(hh) {
-      const bh = Math.floor(hh / 1e3);
-      return bh < 60 ? {
+    function jw(KK) {
+      return KK < 10 ? Math.round(10 * KK) / 10 : KK < 1e3 ? Math.round(KK) : 100 * Math.round(KK / 100)
+    }
+
+    function tw(KK) {
+      const wK = Math.floor(KK / 1e3);
+      return wK < 60 ? {
         unit: "s",
-        count: bh
+        count: wK
       } : {
         unit: "min",
-        count: Math.floor(bh / 60)
+        count: Math.floor(wK / 60)
       }
     }
-    var fb = Bh(10099),
-      Xb = Bh(1514);
+    var Rw = iK(10354),
+      Pw = iK(1538);
 
-    function Kb(hh, bh) {
-      return (0, vb.w)(Xb.f.get().getCurrentLanguageCode(), hh, bh)
+    function uw(KK, wK) {
+      return (0, Vw.z)(Pw.g.get().getCurrentLanguageCode(), KK, wK)
     }
 
-    function mb() {
-      return Xb.f.get().getCurrentLanguageCode() === Xb.b.ENGLISH ? fb.s : new Map
+    function Yw() {
+      return Pw.g.get().getCurrentLanguageCode() === Pw.c.ENGLISH ? Rw.p : new Map
     }
 
-    function wb(hh, bh) {
+    function qw(KK, wK) {
       let {
-        agoMs: Bh
-      } = hh;
-      if (null === Bh || Bh < 1e3) return bh("codeEditorWhatRan:justNow");
+        agoMs: iK
+      } = KK;
+      if (null === iK || iK < 1e3) return wK("codeEditorWhatRan:justNow");
       const {
-        unit: xh,
-        count: Vh
-      } = tb(Bh);
-      return bh("s" === xh ? "codeEditorWhatRan:secondsAgo" : "codeEditorWhatRan:minutesAgo", {
-        count: String(Vh)
+        unit: pK,
+        count: aK
+      } = tw(iK);
+      return wK("s" === pK ? "codeEditorWhatRan:secondsAgo" : "codeEditorWhatRan:minutesAgo", {
+        count: String(aK)
       })
     }
 
-    function lb(hh, bh) {
+    function gw(KK, wK) {
       let {
-        errors: Bh
-      } = hh;
-      return 1 === Bh ? bh("codeEditorConsole:activityErrorsOne") : bh("codeEditorConsole:activityErrors", {
-        count: String(Bh)
+        errors: iK
+      } = KK;
+      return 1 === iK ? wK("codeEditorConsole:activityErrorsOne") : wK("codeEditorConsole:activityErrors", {
+        count: String(iK)
       })
     }
 
-    function Cb(hh, bh) {
+    function Iw(KK, wK) {
       let {
-        ms: Bh
-      } = hh;
-      const xh = Hb(Bh);
-      return xh < 1e3 ? bh("codeEditorWhatRan:msTotal", {
-        ms: String(xh)
-      }) : bh("codeEditorWhatRan:secondsTotal", {
-        seconds: (xh / 1e3).toFixed(1)
+        ms: iK
+      } = KK;
+      const pK = jw(iK);
+      return pK < 1e3 ? wK("codeEditorWhatRan:msTotal", {
+        ms: String(pK)
+      }) : wK("codeEditorWhatRan:secondsTotal", {
+        seconds: (pK / 1e3).toFixed(1)
       })
     }
 
-    function ib(hh, bh) {
-      let Bh;
-      return "waiting" === hh.state ? bh("codeEditorWhatRan:notYet") : (Bh = "running" === hh.state ? bh("codeEditorWhatRan:running", {
-        count: String(Tb(hh.perSecond))
-      }) : 1 === hh.runs ? bh("codeEditorWhatRan:ranOnce", {
-        ago: wb(hh, bh)
-      }) : bh("codeEditorWhatRan:ranTimes", {
-        count: String(hh.runs),
-        ago: wb(hh, bh)
-      }), Bh = bh("codeEditorWhatRan:withTotal", {
-        label: Bh,
-        total: Cb(hh, bh)
-      }), hh.errors > 0 ? bh("codeEditorWhatRan:withErrors", {
-        label: Bh,
-        errors: lb(hh, bh)
-      }) : Bh)
+    function Lw(KK, wK) {
+      let iK;
+      return "waiting" === KK.state ? wK("codeEditorWhatRan:notYet") : (iK = "running" === KK.state ? wK("codeEditorWhatRan:running", {
+        count: String(sw(KK.perSecond))
+      }) : 1 === KK.runs ? wK("codeEditorWhatRan:ranOnce", {
+        ago: qw(KK, wK)
+      }) : wK("codeEditorWhatRan:ranTimes", {
+        count: String(KK.runs),
+        ago: qw(KK, wK)
+      }), iK = wK("codeEditorWhatRan:withTotal", {
+        label: iK,
+        total: Iw(KK, wK)
+      }), KK.errors > 0 ? wK("codeEditorWhatRan:withErrors", {
+        label: iK,
+        errors: gw(KK, wK)
+      }) : iK)
     }
 
-    function Yb(hh, bh, Bh) {
-      const xh = Bh.get(hh);
-      return void 0 === xh ? bh("codeEditorWhatRan:waitsForUnknown") : bh("codeEditorWhatRan:waitsFor", {
-        when: xh
+    function Hw(KK, wK, iK) {
+      const pK = iK.get(KK);
+      return void 0 === pK ? wK("codeEditorWhatRan:waitsForUnknown") : wK("codeEditorWhatRan:waitsFor", {
+        when: pK
       })
     }
-    const Qb = 1e3,
-      Lb = 3e3,
-      pb = ph.z.define(),
-      db = ph.B.define({
+    const hw = 1e3,
+      Nw = 3e3,
+      bw = NK.E.define(),
+      Cw = NK.H.define({
         create: () => null,
-        update(hh, bh) {
-          for (const Bh of bh.effects) Bh.is(pb) && (hh = Bh.value);
-          return hh
+        update(KK, wK) {
+          for (const iK of wK.effects) iK.is(bw) && (KK = iK.value);
+          return KK
         }
       });
 
-    function Ib(hh) {
-      var bh;
-      return JSON.stringify(null !== (bh = null === hh || void 0 === hh ? void 0 : hh.map((hh => {
+    function Dw(KK) {
+      var wK;
+      return JSON.stringify(null !== (wK = null === KK || void 0 === KK ? void 0 : KK.map((KK => {
         let {
-          callback: bh,
-          state: Bh,
-          runs: xh,
-          errors: Vh,
-          ms: kh,
-          fresh: Oh,
-          perSecond: vh,
-          agoMs: Zh
-        } = hh;
-        return [bh, Bh, xh, Vh, Hb(kh), Oh, Tb(vh), null === Zh ? null : tb(Zh)]
-      }))) && void 0 !== bh ? bh : null)
+          callback: wK,
+          state: iK,
+          runs: pK,
+          errors: aK,
+          ms: AK,
+          fresh: XK,
+          perSecond: VK,
+          agoMs: rK
+        } = KK;
+        return [wK, iK, pK, aK, jw(AK), XK, sw(VK), null === rK ? null : tw(rK)]
+      }))) && void 0 !== wK ? wK : null)
     }
 
-    function Jb(hh) {
-      var bh;
+    function Jw(KK) {
+      var wK;
       let {
-        source: Bh,
-        now: xh
-      } = hh;
+        source: iK,
+        now: pK
+      } = KK;
       const {
-        activity: Vh,
-        runs: kh
-      } = Bh.getState();
-      return null === Vh || "notStarted" === (null === (bh = (0, Rb.k)(kh)) || void 0 === bh ? void 0 : bh.verdict) ? null : function(hh, bh) {
-        const Bh = Math.max(1, hh.windowMs / 1e3);
-        return hh.callbacks.filter((hh => {
+        activity: aK,
+        runs: AK
+      } = iK.getState();
+      return null === aK || "notStarted" === (null === (wK = (0, Qw.h)(AK)) || void 0 === wK ? void 0 : wK.verdict) ? null : function(KK, wK) {
+        const iK = Math.max(1, KK.windowMs / 1e3);
+        return KK.callbacks.filter((KK => {
           let {
-            callback: bh
-          } = hh;
-          return bh !== ob.h
-        })).map((hh => {
+            callback: wK
+          } = KK;
+          return wK !== Uw.g
+        })).map((KK => {
           let {
-            callback: xh,
-            runs: Vh,
-            recentRuns: kh,
-            errors: Oh,
-            ms: vh,
-            lastRanAt: Zh
-          } = hh;
-          const Rh = null === Zh ? null : Math.max(0, bh - Zh),
-            nh = kh / Bh;
-          let oh = "waiting";
-          return null !== Rh && (oh = nh > 1 ? "running" : "ran"), {
-            callback: xh,
-            state: oh,
-            runs: Vh,
-            errors: Oh,
-            ms: vh,
-            fresh: null !== Rh && Rh <= Wb,
-            perSecond: nh,
-            agoMs: Rh
+            callback: pK,
+            runs: aK,
+            recentRuns: AK,
+            errors: XK,
+            ms: VK,
+            lastRanAt: rK
+          } = KK;
+          const QK = null === rK ? null : Math.max(0, wK - rK),
+            WK = AK / iK;
+          let UK = "waiting";
+          return null !== QK && (UK = WK > 1 ? "running" : "ran"), {
+            callback: pK,
+            state: UK,
+            runs: aK,
+            errors: XK,
+            ms: VK,
+            fresh: null !== QK && QK <= vw,
+            perSecond: WK,
+            agoMs: QK
           }
         }))
-      }(Vh, xh())
+      }(aK, pK())
     }
 
-    function Sb(hh) {
-      return dh.r.fromClass(class {
-        constructor(bh) {
-          this.view = bh, this.shown = void 0, this.clearedAt = null, this.unsubscribe = void 0, this.clock = void 0, this.shown = Ib(bh.state.field(db)), this.unsubscribe = hh.source.subscribe((() => {
+    function Mw(KK) {
+      return bK.k.fromClass(class {
+        constructor(wK) {
+          this.view = wK, this.shown = void 0, this.clearedAt = null, this.unsubscribe = void 0, this.clock = void 0, this.shown = Dw(wK.state.field(Cw)), this.unsubscribe = KK.source.subscribe((() => {
             this.refresh()
           })), this.clock = window.setInterval((() => {
             this.refresh()
-          }), Qb)
+          }), hw)
         }
         refresh() {
-          let bh = Jb(hh);
-          const Bh = this.view.state.field(db);
-          null === bh && null !== Bh ? (this.clearedAt ??= hh.now(), hh.now() - this.clearedAt < Lb && (bh = Bh)) : this.clearedAt = null;
-          const xh = Ib(bh);
-          xh !== this.shown && (this.shown = xh, this.view.dispatch({
-            effects: pb.of(bh)
+          let wK = Jw(KK);
+          const iK = this.view.state.field(Cw);
+          null === wK && null !== iK ? (this.clearedAt ??= KK.now(), KK.now() - this.clearedAt < Nw && (wK = iK)) : this.clearedAt = null;
+          const pK = Dw(wK);
+          pK !== this.shown && (this.shown = pK, this.view.dispatch({
+            effects: bw.of(wK)
           }))
         }
         destroy() {
@@ -540,129 +540,129 @@ export const modules = {
         }
       })
     }
-    class ab extends dh.t {
-      constructor(hh, bh) {
-        super(), this.text = hh, this.className = bh
+    class Ow extends bK.m {
+      constructor(KK, wK) {
+        super(), this.text = KK, this.className = wK
       }
-      eq(hh) {
-        return hh.text === this.text && hh.className === this.className
+      eq(KK) {
+        return KK.text === this.text && KK.className === this.className
       }
       toDOM() {
-        const hh = document.createElement("span");
-        return hh.className = this.className, hh.textContent = this.text, hh
+        const KK = document.createElement("span");
+        return KK.className = this.className, KK.textContent = this.text, KK
       }
     }
-    class Nb extends dh.t {
-      constructor(hh, bh) {
-        super(), this.title = hh, this.text = bh
+    class dw extends bK.m {
+      constructor(KK, wK) {
+        super(), this.title = KK, this.text = wK
       }
-      eq(hh) {
-        return hh.title === this.title && hh.text === this.text
+      eq(KK) {
+        return KK.title === this.title && KK.text === this.text
       }
       toDOM() {
-        const hh = document.createElement("div");
-        hh.className = "WhatRanWaitingBox";
-        const bh = document.createElement("strong");
-        return bh.textContent = this.title, hh.append(bh, ` ${this.text}`), hh
+        const KK = document.createElement("div");
+        KK.className = "WhatRanWaitingBox";
+        const wK = document.createElement("strong");
+        return wK.textContent = this.title, KK.append(wK, ` ${this.text}`), KK
       }
     }
 
-    function gb(hh) {
+    function fw(KK) {
       let {
-        state: bh,
-        fresh: Bh,
-        errors: xh
-      } = hh;
-      return `WhatRan-${bh}${Bh?" WhatRanFresh":""}${xh>0?" WhatRanErrors":""}`
+        state: wK,
+        fresh: iK,
+        errors: pK
+      } = KK;
+      return `WhatRan-${wK}${iK?" WhatRanFresh":""}${pK>0?" WhatRanErrors":""}`
     }
 
-    function Fb(hh, bh) {
+    function ew(KK, wK) {
       let {
-        translate: Bh,
-        plainWords: xh
-      } = bh;
-      const Vh = hh.field(db);
-      if (null === Vh) return dh.e.none;
-      const kh = new Map(Vh.map((hh => [hh.callback, hh]))),
-        Oh = (bh, Bh) => hh.sliceDoc(bh, Bh),
-        vh = xh(),
-        Zh = [];
+        translate: iK,
+        plainWords: pK
+      } = wK;
+      const aK = KK.field(Cw);
+      if (null === aK) return bK.b.none;
+      const AK = new Map(aK.map((KK => [KK.callback, KK]))),
+        XK = (wK, iK) => KK.sliceDoc(wK, iK),
+        VK = pK(),
+        rK = [];
       for (const {
-          callback: Rh,
-          from: nh,
-          to: oh
+          callback: QK,
+          from: WK,
+          to: UK
         }
         of
-        function(hh, bh, Bh) {
-          const xh = new Map;
-          for (let Vh = hh.topNode.firstChild; null !== Vh; Vh = Vh.nextSibling)
-            for (const hh of nb(Vh, bh)) {
-              const kh = bh(hh.from, hh.to);
-              Bh.has(kh) && (xh.delete(kh), xh.set(kh, {
-                callback: kh,
-                from: Vh.from,
-                to: Vh.to
+        function(KK, wK, iK) {
+          const pK = new Map;
+          for (let aK = KK.topNode.firstChild; null !== aK; aK = aK.nextSibling)
+            for (const KK of Ww(aK, wK)) {
+              const AK = wK(KK.from, KK.to);
+              iK.has(AK) && (pK.delete(AK), pK.set(AK, {
+                callback: AK,
+                from: aK.from,
+                to: aK.to
               }))
             }
-          return [...xh.values()]
-        }((0, qh.qb)(hh), Oh, new Set(kh.keys()))) {
-        const bh = kh.get(Rh),
-          xh = gb(bh),
-          Vh = dh.e.line({
-            class: `WhatRanLine ${xh}`
+          return [...pK.values()]
+        }((0, oK.db)(KK), XK, new Set(AK.keys()))) {
+        const wK = AK.get(QK),
+          pK = fw(wK),
+          aK = bK.b.line({
+            class: `WhatRanLine ${pK}`
           }),
-          Oh = hh.doc.lineAt(nh),
-          Wh = hh.doc.lineAt(oh);
-        for (let Bh = Oh.number; Bh <= Wh.number; Bh++) Zh.push(Vh.range(hh.doc.line(Bh).from));
-        const Th = new ab(ib(bh, Bh), `WhatRanLabel ${xh}`);
-        if (Zh.push(dh.e.widget({
-            widget: Th,
+          XK = KK.doc.lineAt(WK),
+          vK = KK.doc.lineAt(UK);
+        for (let iK = XK.number; iK <= vK.number; iK++) rK.push(aK.range(KK.doc.line(iK).from));
+        const sK = new Ow(Lw(wK, iK), `WhatRanLabel ${pK}`);
+        if (rK.push(bK.b.widget({
+            widget: sK,
             side: 1
-          }).range(Oh.to)), "waiting" === bh.state) {
-          const hh = new Nb(Bh("codeEditorWhatRan:waitingTitle"), Yb(Rh, Bh, vh));
-          Zh.push(dh.e.widget({
-            widget: hh,
+          }).range(XK.to)), "waiting" === wK.state) {
+          const KK = new dw(iK("codeEditorWhatRan:waitingTitle"), Hw(QK, iK, VK));
+          rK.push(bK.b.widget({
+            widget: KK,
             block: !0,
             side: 2
-          }).range(Oh.to))
+          }).range(XK.to))
         }
       }
-      return dh.e.set(Zh, !0)
+      return bK.b.set(rK, !0)
     }
 
-    function sb(hh) {
-      return ph.B.define({
-        create: bh => Fb(bh, hh),
-        update: (bh, Bh) => Bh.state.field(db) !== Bh.startState.field(db, !1) || Bh.docChanged || (0, qh.qb)(Bh.state) !== (0, qh.qb)(Bh.startState) ? Fb(Bh.state, hh) : bh,
-        provide: hh => dh.j.Cb.from(hh)
+    function ow(KK) {
+      return NK.H.define({
+        create: wK => ew(wK, KK),
+        update: (wK, iK) => iK.state.field(Cw) !== iK.startState.field(Cw, !1) || iK.docChanged || (0, oK.db)(iK.state) !== (0, oK.db)(iK.startState) ? ew(iK.state, KK) : wK,
+        provide: KK => bK.h.Yw.from(KK)
       })
     }
-    var qb = Bh(55284);
-    const zb = "#e45649",
-      cb = "#383a42",
-      Db = "#696c77",
-      jb = "#986801",
-      eb = "#e5e5e6",
-      Gb = "#fafafa",
-      yb = "#eaeaeb",
-      Pb = "#526fff",
-      rb = dh.j.theme({
+    var Fw = iK(55319);
+    const Zw = "#e45649",
+      xw = "#383a42",
+      yw = "#696c77",
+      zw = "#986801",
+      Sw = "#e5e5e6",
+      mw = "#fafafa",
+      Tw = "#eaeaeb",
+      Gw = "#526fff",
+      Ew = bK.h.theme({
         "&": {
-          color: cb,
-          backgroundColor: Gb
+          color: xw,
+          backgroundColor: mw
         },
         ".cm-content": {
-          caretColor: Pb
+          caretColor: Gw
         },
         ".cm-cursor, .cm-dropCursor": {
-          borderLeftColor: Pb
+          borderLeftColor: Gw
         },
         "&.cm-focused > .cm-scroller > .cm-selectionLayer .cm-selectionBackground, .cm-selectionBackground, .cm-content ::selection": {
           backgroundColor: "#d7d8de"
         },
         ".cm-panels": {
           backgroundColor: "#f0f0f1",
-          color: cb
+          color: xw
         },
         ".cm-panels.cm-panels-top": {
           borderBottom: "2px solid #d4d4d6"
@@ -687,12 +687,12 @@ export const modules = {
           backgroundColor: "#4078f233"
         },
         ".cm-gutters": {
-          backgroundColor: Gb,
-          color: Db,
+          backgroundColor: mw,
+          color: yw,
           border: "none"
         },
         ".cm-activeLineGutter": {
-          backgroundColor: eb
+          backgroundColor: Sw
         },
         ".cm-foldPlaceholder": {
           backgroundColor: "transparent",
@@ -701,88 +701,88 @@ export const modules = {
         },
         ".cm-tooltip": {
           border: "none",
-          backgroundColor: yb
+          backgroundColor: Tw
         },
         ".cm-tooltip .cm-tooltip-arrow:before": {
           borderTopColor: "transparent",
           borderBottomColor: "transparent"
         },
         ".cm-tooltip .cm-tooltip-arrow:after": {
-          borderTopColor: yb,
-          borderBottomColor: yb
+          borderTopColor: Tw,
+          borderBottomColor: Tw
         },
         ".cm-tooltip-autocomplete": {
           "& > ul > li[aria-selected]": {
-            backgroundColor: eb,
-            color: cb
+            backgroundColor: Sw,
+            color: xw
           }
         }
       }, {
         dark: !1
       }),
-      Ub = qh.e.define([{
-        tag: qb.k.keyword,
+      kw = oK.d.define([{
+        tag: Fw.l.keyword,
         color: "#a626a4"
       }, {
-        tag: [qb.k.name, qb.k.deleted, qb.k.character, qb.k.propertyName, qb.k.macroName],
-        color: zb
+        tag: [Fw.l.name, Fw.l.deleted, Fw.l.character, Fw.l.propertyName, Fw.l.macroName],
+        color: Zw
       }, {
-        tag: [qb.k.function(qb.k.variableName), qb.k.labelName],
+        tag: [Fw.l.function(Fw.l.variableName), Fw.l.labelName],
         color: "#4078f2"
       }, {
-        tag: [qb.k.color, qb.k.constant(qb.k.name), qb.k.standard(qb.k.name)],
-        color: jb
+        tag: [Fw.l.color, Fw.l.constant(Fw.l.name), Fw.l.standard(Fw.l.name)],
+        color: zw
       }, {
-        tag: [qb.k.definition(qb.k.name), qb.k.separator],
-        color: cb
+        tag: [Fw.l.definition(Fw.l.name), Fw.l.separator],
+        color: xw
       }, {
-        tag: [qb.k.typeName, qb.k.className, qb.k.number, qb.k.changed, qb.k.annotation, qb.k.modifier, qb.k.self, qb.k.namespace],
+        tag: [Fw.l.typeName, Fw.l.className, Fw.l.number, Fw.l.changed, Fw.l.annotation, Fw.l.modifier, Fw.l.self, Fw.l.namespace],
         color: "#c18401"
       }, {
-        tag: [qb.k.operator, qb.k.operatorKeyword, qb.k.url, qb.k.escape, qb.k.regexp, qb.k.link, qb.k.special(qb.k.string)],
+        tag: [Fw.l.operator, Fw.l.operatorKeyword, Fw.l.url, Fw.l.escape, Fw.l.regexp, Fw.l.link, Fw.l.special(Fw.l.string)],
         color: "#0184bc"
       }, {
-        tag: [qb.k.meta, qb.k.comment],
-        color: Db
+        tag: [Fw.l.meta, Fw.l.comment],
+        color: yw
       }, {
-        tag: qb.k.strong,
+        tag: Fw.l.strong,
         fontWeight: "bold"
       }, {
-        tag: qb.k.emphasis,
+        tag: Fw.l.emphasis,
         fontStyle: "italic"
       }, {
-        tag: qb.k.strikethrough,
+        tag: Fw.l.strikethrough,
         textDecoration: "line-through"
       }, {
-        tag: qb.k.link,
-        color: Db,
+        tag: Fw.l.link,
+        color: yw,
         textDecoration: "underline"
       }, {
-        tag: qb.k.heading,
+        tag: Fw.l.heading,
         fontWeight: "bold",
-        color: zb
+        color: Zw
       }, {
-        tag: [qb.k.atom, qb.k.bool, qb.k.special(qb.k.variableName)],
-        color: jb
+        tag: [Fw.l.atom, Fw.l.bool, Fw.l.special(Fw.l.variableName)],
+        color: zw
       }, {
-        tag: [qb.k.processingInstruction, qb.k.string, qb.k.inserted],
+        tag: [Fw.l.processingInstruction, Fw.l.string, Fw.l.inserted],
         color: "#50a14f"
       }, {
-        tag: qb.k.invalid,
+        tag: Fw.l.invalid,
         color: "#000000"
       }]),
-      Ab = [rb, (0, qh.ib)(Ub)];
-    var Mb = Bh(43078),
-      Eb = Bh(55390);
-    const ub = kh.k.define(),
-      hB = kh.n.define({
+      lw = [Ew, (0, oK.$)(kw)];
+    var nw = iK(43062),
+      Bw = iK(55450);
+    const Ki = AK.d.define(),
+      wi = AK.e.define({
         create: () => !1,
-        update(hh, bh) {
-          for (const Bh of bh.effects) Bh.is(ub) && (hh = Bh.value);
-          return hh
+        update(KK, wK) {
+          for (const iK of wK.effects) iK.is(Ki) && (KK = iK.value);
+          return KK
         }
       }),
-      bB = [{
+      ii = [{
         action: "explain",
         label: "Explain this"
       }, {
@@ -793,661 +793,661 @@ export const modules = {
         label: "Change this\u2026"
       }];
 
-    function BB(hh, bh) {
-      return [hB, kh.r.fromClass(class {
-        constructor(hh) {
-          this.view = hh, this.onDown = hh => {
-            const bh = hh.target instanceof Element && null !== hh.target.closest(".cm-tooltip");
-            0 !== hh.button || bh || this.view.state.field(hB) || this.view.dispatch({
-              effects: ub.of(!0)
+    function ai(KK, wK) {
+      return [wi, AK.f.fromClass(class {
+        constructor(KK) {
+          this.view = KK, this.onDown = KK => {
+            const wK = KK.target instanceof Element && null !== KK.target.closest(".cm-tooltip");
+            0 !== KK.button || wK || this.view.state.field(wi) || this.view.dispatch({
+              effects: Ki.of(!0)
             })
           }, this.onUp = () => {
-            this.view.state.field(hB) && this.view.dispatch({
-              effects: ub.of(!1)
+            this.view.state.field(wi) && this.view.dispatch({
+              effects: Ki.of(!1)
             })
-          }, hh.dom.addEventListener("mousedown", this.onDown), document.addEventListener("mouseup", this.onUp), window.addEventListener("blur", this.onUp)
+          }, KK.dom.addEventListener("mousedown", this.onDown), document.addEventListener("mouseup", this.onUp), window.addEventListener("blur", this.onUp)
         }
         destroy() {
           this.view.dom.removeEventListener("mousedown", this.onDown), document.removeEventListener("mouseup", this.onUp), window.removeEventListener("blur", this.onUp)
         }
-      }), kh.z.compute(["selection", hB], (Bh => function(hh, bh, Bh) {
-        const xh = hh.selection.main;
-        return xh.empty || hh.field(hB) || hh.sliceDoc(xh.from, xh.to).trim().length < 2 ? null : {
-          pos: xh.from,
+      }), AK.o.compute(["selection", wi], (iK => function(KK, wK, iK) {
+        const pK = KK.selection.main;
+        return pK.empty || KK.field(wi) || KK.sliceDoc(pK.from, pK.to).trim().length < 2 ? null : {
+          pos: pK.from,
           above: !0,
-          create: hh => {
-            const xh = document.createElement("div");
-            xh.className = "CodeSelectionActions", xh.setAttribute("role", "toolbar"), xh.setAttribute("aria-label", "AI Helper: picked code");
+          create: KK => {
+            const pK = document.createElement("div");
+            pK.className = "CodeSelectionActions", pK.setAttribute("role", "toolbar"), pK.setAttribute("aria-label", "AI Helper: picked code");
             for (const {
-                action: Vh,
-                label: kh
+                action: aK,
+                label: AK
               }
-              of bB) {
-              if (!Bh && "explain" !== Vh) continue;
-              const Oh = document.createElement("button");
-              Oh.type = "button", Oh.textContent = kh, "change" !== Vh && (Oh.title = Eb.c, Oh.dataset.asksAi = "true"), Oh.addEventListener("mousedown", (hh => {
-                hh.preventDefault()
-              })), Oh.addEventListener("click", (() => {
-                const Bh = hh.state.selection.main;
-                if (Bh.empty) return;
-                const xh = {
-                  action: Vh,
-                  path: bh,
-                  fromLine: hh.state.doc.lineAt(Bh.from).number,
-                  toLine: hh.state.doc.lineAt(Bh.to > Bh.from && hh.state.doc.lineAt(Bh.to).from === Bh.to ? Bh.to - 1 : Bh.to).number,
-                  text: hh.state.sliceDoc(Bh.from, Bh.to)
+              of ii) {
+              if (!iK && "explain" !== aK) continue;
+              const XK = document.createElement("button");
+              XK.type = "button", XK.textContent = AK, "change" !== aK && (XK.title = Bw.b, XK.dataset.asksAi = "true"), XK.addEventListener("mousedown", (KK => {
+                KK.preventDefault()
+              })), XK.addEventListener("click", (() => {
+                const iK = KK.state.selection.main;
+                if (iK.empty) return;
+                const pK = {
+                  action: aK,
+                  path: wK,
+                  fromLine: KK.state.doc.lineAt(iK.from).number,
+                  toLine: KK.state.doc.lineAt(iK.to > iK.from && KK.state.doc.lineAt(iK.to).from === iK.to ? iK.to - 1 : iK.to).number,
+                  text: KK.state.sliceDoc(iK.from, iK.to)
                 };
-                Sh.i.OW("WorldCodeAiSelection", xh), hh.dispatch({
+                JK.m.OU("WorldCodeAiSelection", pK), KK.dispatch({
                   selection: {
-                    anchor: Bh.to
+                    anchor: iK.to
                   }
                 })
-              })), xh.appendChild(Oh)
+              })), pK.appendChild(XK)
             }
             return {
-              dom: xh
+              dom: pK
             }
           }
         }
-      }(Bh, hh, bh)))]
+      }(iK, KK, wK)))]
     }
-    var xB = Bh(43045);
-    const VB = /(?:api|console)\s*\.\s*log\s*\(\s*/y,
-      kB = {
+    var Ai = iK(43036);
+    const Xi = /(?:api|console)\s*\.\s*log\s*\(\s*/y,
+      Vi = {
         n: "\n",
         t: "\t",
         r: "\r"
       };
 
-    function OB(hh, bh) {
-      const Bh = hh[bh];
-      let xh = "",
-        Vh = !1,
-        kh = bh + 1;
-      for (; kh < hh.length && hh[kh] !== Bh && ("`" === Bh || "\n" !== hh[kh]);)
-        if ("\\" !== hh[kh]) "`" === Bh && "$" === hh[kh] && "{" === hh[kh + 1] && (Vh = !0), Vh || (xh += hh[kh]), kh++;
+    function ri(KK, wK) {
+      const iK = KK[wK];
+      let pK = "",
+        aK = !1,
+        AK = wK + 1;
+      for (; AK < KK.length && KK[AK] !== iK && ("`" === iK || "\n" !== KK[AK]);)
+        if ("\\" !== KK[AK]) "`" === iK && "$" === KK[AK] && "{" === KK[AK + 1] && (aK = !0), aK || (pK += KK[AK]), AK++;
         else {
-          var Oh;
-          const bh = null !== (Oh = hh[kh + 1]) && void 0 !== Oh ? Oh : "";
-          var vh;
-          Vh || (xh += null !== (vh = kB[bh]) && void 0 !== vh ? vh : bh), kh += 2
+          var XK;
+          const wK = null !== (XK = KK[AK + 1]) && void 0 !== XK ? XK : "";
+          var VK;
+          aK || (pK += null !== (VK = Vi[wK]) && void 0 !== VK ? VK : wK), AK += 2
         } return {
-        end: kh + 1,
-        text: xh,
-        dynamic: Vh
+        end: AK + 1,
+        text: pK,
+        dynamic: aK
       }
     }
 
-    function vB(hh) {
-      const bh = [],
-        Bh = new Map,
-        xh = [];
-      let Vh = 1,
-        kh = 0;
-      for (; kh < hh.length;) {
-        const vh = hh[kh];
-        if ("\n" === vh) Vh++, kh++;
-        else if ("/" === vh && "/" === hh[kh + 1]) kh = hh.indexOf("\n", kh), kh = -1 === kh ? hh.length : kh;
-        else if ("/" === vh && "*" === hh[kh + 1]) {
-          const bh = hh.indexOf("*/", kh + 2),
-            Bh = -1 === bh ? hh.length : bh + 2;
-          Vh += hh.slice(kh, Bh).split("\n").length - 1, kh = Bh
-        } else if ("'" === vh || '"' === vh || "`" === vh) {
+    function Qi(KK) {
+      const wK = [],
+        iK = new Map,
+        pK = [];
+      let aK = 1,
+        AK = 0;
+      for (; AK < KK.length;) {
+        const VK = KK[AK];
+        if ("\n" === VK) aK++, AK++;
+        else if ("/" === VK && "/" === KK[AK + 1]) AK = KK.indexOf("\n", AK), AK = -1 === AK ? KK.length : AK;
+        else if ("/" === VK && "*" === KK[AK + 1]) {
+          const wK = KK.indexOf("*/", AK + 2),
+            iK = -1 === wK ? KK.length : wK + 2;
+          aK += KK.slice(AK, iK).split("\n").length - 1, AK = iK
+        } else if ("'" === VK || '"' === VK || "`" === VK) {
           const {
-            end: bh
-          } = OB(hh, kh);
-          Vh += hh.slice(kh, bh).split("\n").length - 1, kh = bh
-        } else if ("{" === vh) xh.push(kh++);
-        else if ("}" === vh) {
-          const hh = xh.pop();
-          void 0 !== hh && Bh.set(hh, kh), kh++
+            end: wK
+          } = ri(KK, AK);
+          aK += KK.slice(AK, wK).split("\n").length - 1, AK = wK
+        } else if ("{" === VK) pK.push(AK++);
+        else if ("}" === VK) {
+          const KK = pK.pop();
+          void 0 !== KK && iK.set(KK, AK), AK++
         } else {
-          var Oh;
-          VB.lastIndex = kh;
-          if (!(/[\w$.]/.test(null !== (Oh = hh[kh - 1]) && void 0 !== Oh ? Oh : "") ? null : VB.exec(hh))) {
-            kh++;
+          var XK;
+          Xi.lastIndex = AK;
+          if (!(/[\w$.]/.test(null !== (XK = KK[AK - 1]) && void 0 !== XK ? XK : "") ? null : Xi.exec(KK))) {
+            AK++;
             continue
           }
-          const Bh = VB.lastIndex,
-            xh = hh[Bh],
-            vh = "'" === xh || '"' === xh || "`" === xh ? OB(hh, Bh).text : "";
-          bh.push({
-            pos: kh,
-            line: Vh,
-            literal: "" === vh ? null : vh
-          }), kh = Bh
+          const iK = Xi.lastIndex,
+            pK = KK[iK],
+            VK = "'" === pK || '"' === pK || "`" === pK ? ri(KK, iK).text : "";
+          wK.push({
+            pos: AK,
+            line: aK,
+            literal: "" === VK ? null : VK
+          }), AK = iK
         }
       }
       return {
-        code: hh,
-        logCalls: bh,
-        closingBrace: Bh
+        code: KK,
+        logCalls: wK,
+        closingBrace: iK
       }
     }
 
-    function ZB(hh, bh) {
-      const Bh = new RegExp(`^[ \\t]*(?:export[ \\t]+)?(?:(?:const|let|var|function)[ \\t]+|globalThis[ \\t]*\\.[ \\t]*)?${xh=bh,xh.replace(/[$.*+?^()[\]{}|\\]/g,"\\$&")}[ \\t]*(?:=(?!=)|\\()`, "gm");
-      var xh;
-      const Vh = [...hh.matchAll(Bh)];
-      if (1 !== Vh.length) return;
+    function Wi(KK, wK) {
+      const iK = new RegExp(`^[ \\t]*(?:export[ \\t]+)?(?:(?:const|let|var|function)[ \\t]+|globalThis[ \\t]*\\.[ \\t]*)?${pK=wK,pK.replace(/[$.*+?^()[\]{}|\\]/g,"\\$&")}[ \\t]*(?:=(?!=)|\\()`, "gm");
+      var pK;
+      const aK = [...KK.matchAll(iK)];
+      if (1 !== aK.length) return;
       const {
-        index: kh
-      } = Vh[0];
+        index: AK
+      } = aK[0];
       return {
-        line: hh.slice(0, kh).split("\n").length,
-        index: kh,
-        end: kh + Vh[0][0].length
+        line: KK.slice(0, AK).split("\n").length,
+        index: AK,
+        end: AK + aK[0][0].length
       }
     }
 
-    function RB(hh, bh) {
-      var Bh;
-      return null === (Bh = ZB(hh, bh)) || void 0 === Bh ? void 0 : Bh.line
+    function Ui(KK, wK) {
+      var iK;
+      return null === (iK = Wi(KK, wK)) || void 0 === iK ? void 0 : iK.line
     }
 
-    function nB(hh, bh) {
-      const Bh = ZB(hh.code, bh);
-      if (!Bh) return;
-      const xh = hh.code.indexOf("\n", hh.code.indexOf("\n", Bh.end) + 1),
-        Vh = -1 === xh ? hh.code.length : xh;
-      for (const [kh, Oh] of hh.closingBrace)
-        if (kh >= Bh.end && kh < Vh) return {
-          from: kh,
-          to: Oh
+    function vi(KK, wK) {
+      const iK = Wi(KK.code, wK);
+      if (!iK) return;
+      const pK = KK.code.indexOf("\n", KK.code.indexOf("\n", iK.end) + 1),
+        aK = -1 === pK ? KK.code.length : pK;
+      for (const [AK, XK] of KK.closingBrace)
+        if (AK >= iK.end && AK < aK) return {
+          from: AK,
+          to: XK
         }
     }
 
-    function oB(hh, bh, Bh, xh) {
-      const Vh = new Map;
-      for (const Oh of new Set([...xh, Bh])) {
-        const bh = nB(hh, Oh);
-        bh && Vh.set(Oh, bh)
+    function si(KK, wK, iK, pK) {
+      const aK = new Map;
+      for (const XK of new Set([...pK, iK])) {
+        const wK = vi(KK, XK);
+        wK && aK.set(XK, wK)
       }
-      if (Bh !== ob.h && !Vh.has(Bh)) return;
-      const kh = hh.logCalls.filter((hh => {
-        if (null !== hh.literal && !bh.startsWith(`"${hh.literal}`)) return !1;
-        for (const [bh, xh] of Vh)
-          if (bh !== Bh && hh.pos > xh.from && hh.pos < xh.to) return !1;
+      if (iK !== Uw.g && !aK.has(iK)) return;
+      const AK = KK.logCalls.filter((KK => {
+        if (null !== KK.literal && !wK.startsWith(`"${KK.literal}`)) return !1;
+        for (const [wK, pK] of aK)
+          if (wK !== iK && KK.pos > pK.from && KK.pos < pK.to) return !1;
         return !0
       }));
-      return 1 === kh.length ? kh[0].line : void 0
+      return 1 === AK.length ? AK[0].line : void 0
     }
 
-    function WB(hh) {
-      var bh;
-      const Bh = hh.runs.at(-1);
-      return "pending" === (null === Bh || void 0 === Bh ? void 0 : Bh.verdict) ? null : null !== (bh = null === Bh || void 0 === Bh ? void 0 : Bh.id) && void 0 !== bh ? bh : 0
+    function ji(KK) {
+      var wK;
+      const iK = KK.runs.at(-1);
+      return "pending" === (null === iK || void 0 === iK ? void 0 : iK.verdict) ? null : null !== (wK = null === iK || void 0 === iK ? void 0 : iK.id) && void 0 !== wK ? wK : 0
     }
 
-    function TB(hh, bh) {
-      return "notStarted" === hh.kind || "notStarted" !== (null === bh || void 0 === bh ? void 0 : bh.verdict) && ("error" === hh.kind || "log" === hh.kind)
+    function ti(KK, wK) {
+      return "notStarted" === KK.kind || "notStarted" !== (null === wK || void 0 === wK ? void 0 : wK.verdict) && ("error" === KK.kind || "log" === KK.kind)
     }
 
-    function HB(hh, bh, Bh) {
-      const xh = (0, ob.k)(hh.kind);
+    function Ri(KK, wK, iK) {
+      const pK = (0, Uw.o)(KK.kind);
       return {
-        line: bh,
-        kind: xh ? "error" : "log",
-        anchor: Bh,
-        ...void 0 !== hh.callback ? {
-          callback: hh.callback
+        line: wK,
+        kind: pK ? "error" : "log",
+        anchor: iK,
+        ...void 0 !== KK.callback ? {
+          callback: KK.callback
         } : {},
-        text: xh ? (0, xB.e)(hh.text).text : hh.text,
-        raw: hh.text,
-        count: hh.count,
-        lastAt: hh.lastAt,
-        emptyValue: xh && /\b(?:undefined|null)\b/.test(hh.text),
-        entryIds: [hh.id]
+        text: pK ? (0, Ai.e)(KK.text).text : KK.text,
+        raw: KK.text,
+        count: KK.count,
+        lastAt: KK.lastAt,
+        emptyValue: pK && /\b(?:undefined|null)\b/.test(KK.text),
+        entryIds: [KK.id]
       }
     }
 
-    function tB(hh) {
-      return ("error" === hh.kind ? 2 : 0) + ("line" === hh.anchor ? 1 : 0)
+    function ci(KK) {
+      return ("error" === KK.kind ? 2 : 0) + ("line" === KK.anchor ? 1 : 0)
     }
 
-    function fB(hh, bh, Bh, xh) {
-      var Vh;
-      const kh = hh.runs.at(-1),
-        Oh = null !== (Vh = null === kh || void 0 === kh ? void 0 : kh.callbacks) && void 0 !== Vh ? Vh : [],
-        vh = new Map,
-        Zh = hh => {
-          const bh = vh.get(hh.line);
-          vh.set(hh.line, bh ? function(hh, bh) {
-            const [Bh, xh] = tB(bh) > tB(hh) || tB(bh) === tB(hh) && bh.lastAt >= hh.lastAt ? [bh, hh] : [hh, bh];
+    function Pi(KK, wK, iK, pK) {
+      var aK;
+      const AK = KK.runs.at(-1),
+        XK = null !== (aK = null === AK || void 0 === AK ? void 0 : AK.callbacks) && void 0 !== aK ? aK : [],
+        VK = new Map,
+        rK = KK => {
+          const wK = VK.get(KK.line);
+          VK.set(KK.line, wK ? function(KK, wK) {
+            const [iK, pK] = ci(wK) > ci(KK) || ci(wK) === ci(KK) && wK.lastAt >= KK.lastAt ? [wK, KK] : [KK, wK];
             return {
-              ...Bh,
-              count: Bh.kind === xh.kind ? Bh.count + xh.count : Bh.count,
-              lastAt: Math.max(Bh.lastAt, xh.lastAt),
-              entryIds: [...Bh.entryIds, ...xh.entryIds]
+              ...iK,
+              count: iK.kind === pK.kind ? iK.count + pK.count : iK.count,
+              lastAt: Math.max(iK.lastAt, pK.lastAt),
+              entryIds: [...iK.entryIds, ...pK.entryIds]
             }
-          }(bh, hh) : hh)
+          }(wK, KK) : KK)
         };
-      let Rh;
-      for (const nh of function(hh) {
-          const bh = WB(hh);
-          return hh.entries.filter((hh => hh.runId === bh))
-        }(hh)) {
-        if (!TB(nh, kh) || !((0, ob.k)(nh.kind) ? xh.errors : xh.logs)) continue;
-        if (nh.location) {
-          nh.location.path === bh && Zh(HB(nh, nh.location.line, "line"));
+      let QK;
+      for (const WK of function(KK) {
+          const wK = ji(KK);
+          return KK.entries.filter((KK => KK.runId === wK))
+        }(KK)) {
+        if (!ti(WK, AK) || !((0, Uw.o)(WK.kind) ? pK.errors : pK.logs)) continue;
+        if (WK.location) {
+          WK.location.path === wK && rK(Ri(WK, WK.location.line, "line"));
           continue
         }
-        const hh = nh.codeBlock && bh === Mb.d ? ob.h : nh.callback;
-        if (void 0 === hh) continue;
-        if ("log" === nh.kind) {
-          Rh ??= vB(Bh);
-          const bh = oB(Rh, nh.text, hh, Oh);
-          void 0 !== bh && Zh(HB(nh, bh, "line"));
+        const KK = WK.codeBlock && wK === nw.e ? Uw.g : WK.callback;
+        if (void 0 === KK) continue;
+        if ("log" === WK.kind) {
+          QK ??= Qi(iK);
+          const wK = si(QK, WK.text, KK, XK);
+          void 0 !== wK && rK(Ri(WK, wK, "line"));
           continue
         }
-        const Vh = hh === ob.h ? void 0 : RB(Bh, hh);
-        void 0 !== Vh && Zh(HB(nh, Vh, "callback"))
+        const aK = KK === Uw.g ? void 0 : Ui(iK, KK);
+        void 0 !== aK && rK(Ri(WK, aK, "callback"))
       }
-      return [...vh.values()].sort(((hh, bh) => hh.line - bh.line))
+      return [...VK.values()].sort(((KK, wK) => KK.line - wK.line))
     }
 
-    function XB(hh, bh) {
-      return (0, vb.w)(Xb.f.get().getCurrentLanguageCode(), `codeEditorConsoleNotes:${hh}`, bh)
+    function ui(KK, wK) {
+      return (0, Vw.z)(Pw.g.get().getCurrentLanguageCode(), `codeEditorConsoleNotes:${KK}`, wK)
     }
 
-    function KB(hh, bh, Bh) {
-      const xh = document.createElement(hh);
-      return xh.className = bh, Bh.appendChild(xh), xh
+    function Yi(KK, wK, iK) {
+      const pK = document.createElement(KK);
+      return pK.className = wK, iK.appendChild(pK), pK
     }
-    class mB {
-      constructor(hh) {
+    class qi {
+      constructor(KK) {
         this.dom = document.createElement("div"), this.title = void 0, this.value = void 0, this.count = void 0, this.where = void 0, this.stale = void 0, this.raw = void 0, this.rawText = void 0, this.dom.className = "cm-codeNotePopover", this.dom.setAttribute("role", "dialog");
-        const bh = KB("div", "cm-codeNotePopoverHeader", this.dom);
-        this.title = KB("strong", "cm-codeNotePopoverTitle", bh);
-        const Bh = KB("button", "cm-codeNotePopoverClose", bh);
-        Bh.type = "button", Bh.textContent = "\xd7", Bh.setAttribute("aria-label", XB("close")), Bh.addEventListener("mousedown", (hh => {
-          hh.preventDefault()
-        })), Bh.addEventListener("click", hh), this.value = KB("pre", "cm-codeNotePopoverValue", this.dom), this.count = KB("div", "cm-codeNotePopoverCount", this.dom), this.where = KB("div", "cm-codeNotePopoverWhere", this.dom), this.stale = KB("div", "cm-codeNotePopoverStale", this.dom), this.stale.textContent = XB("stale"), this.raw = KB("details", "cm-codeNotePopoverRaw", this.dom), KB("summary", "", this.raw).textContent = XB("raw"), this.rawText = KB("pre", "", this.raw)
+        const wK = Yi("div", "cm-codeNotePopoverHeader", this.dom);
+        this.title = Yi("strong", "cm-codeNotePopoverTitle", wK);
+        const iK = Yi("button", "cm-codeNotePopoverClose", wK);
+        iK.type = "button", iK.textContent = "\xd7", iK.setAttribute("aria-label", ui("close")), iK.addEventListener("mousedown", (KK => {
+          KK.preventDefault()
+        })), iK.addEventListener("click", KK), this.value = Yi("pre", "cm-codeNotePopoverValue", this.dom), this.count = Yi("div", "cm-codeNotePopoverCount", this.dom), this.where = Yi("div", "cm-codeNotePopoverWhere", this.dom), this.stale = Yi("div", "cm-codeNotePopoverStale", this.dom), this.stale.textContent = ui("stale"), this.raw = Yi("details", "cm-codeNotePopoverRaw", this.dom), Yi("summary", "", this.raw).textContent = ui("raw"), this.rawText = Yi("pre", "", this.raw)
       }
-      show(hh) {
-        var bh;
-        const Bh = "error" === hh.kind;
-        this.dom.classList.toggle("cm-codeNotePopoverError", Bh), this.title.textContent = Bh ? hh.text : XB("logTitle"), this.value.hidden = Bh, this.value.textContent = Bh ? "" : hh.text, this.count.hidden = hh.count < 2, this.count.textContent = XB(Bh ? "happened" : "printed", {
-          count: String(hh.count)
-        }), this.where.textContent = XB(function(hh) {
-          return "log" === hh.kind ? "whereLog" : "callback" === hh.anchor ? "whereCallback" : hh.emptyValue ? "whereEmpty" : "whereLine"
-        }(hh), {
-          callback: null !== (bh = hh.callback) && void 0 !== bh ? bh : ""
-        }), this.stale.hidden = !hh.stale, this.raw.hidden = !Bh || hh.raw === hh.text, this.rawText.textContent = hh.raw
+      show(KK) {
+        var wK;
+        const iK = "error" === KK.kind;
+        this.dom.classList.toggle("cm-codeNotePopoverError", iK), this.title.textContent = iK ? KK.text : ui("logTitle"), this.value.hidden = iK, this.value.textContent = iK ? "" : KK.text, this.count.hidden = KK.count < 2, this.count.textContent = ui(iK ? "happened" : "printed", {
+          count: String(KK.count)
+        }), this.where.textContent = ui(function(KK) {
+          return "log" === KK.kind ? "whereLog" : "callback" === KK.anchor ? "whereCallback" : KK.emptyValue ? "whereEmpty" : "whereLine"
+        }(KK), {
+          callback: null !== (wK = KK.callback) && void 0 !== wK ? wK : ""
+        }), this.stale.hidden = !KK.stale, this.raw.hidden = !iK || KK.raw === KK.text, this.rawText.textContent = KK.raw
       }
     }
-    const wB = 3,
-      lB = 250,
-      CB = new WeakMap,
-      iB = ph.z.define(),
-      YB = ph.z.define();
+    const gi = 3,
+      Ii = 250,
+      Li = new WeakMap,
+      Hi = NK.E.define(),
+      Ni = NK.E.define();
 
-    function QB(hh, bh, Bh) {
-      return bh.notes.flatMap((xh => {
-        const Vh = function(hh, bh, Bh) {
-          if (Bh < 1 || Bh > hh.lines) return null;
+    function bi(KK, wK, iK) {
+      return wK.notes.flatMap((pK => {
+        const aK = function(KK, wK, iK) {
+          if (iK < 1 || iK > KK.lines) return null;
           const {
-            from: xh,
-            to: Vh
-          } = hh.line(Bh);
+            from: pK,
+            to: aK
+          } = KK.line(iK);
           return {
-            pos: bh.mapPos(xh, 1),
-            stale: !1 !== bh.touchesRange(xh, Vh)
+            pos: wK.mapPos(pK, 1),
+            stale: !1 !== wK.touchesRange(pK, aK)
           }
-        }(bh.ran, bh.changes, xh.line);
-        return Vh ? [{
-          ...xh,
-          path: hh,
-          lineNow: Bh.lineAt(Vh.pos).number,
-          stale: Vh.stale || bh.lostEdits
+        }(wK.ran, wK.changes, pK.line);
+        return aK ? [{
+          ...pK,
+          path: KK,
+          lineNow: iK.lineAt(aK.pos).number,
+          stale: aK.stale || wK.lostEdits
         }] : []
       }))
     }
 
-    function LB(hh) {
-      return JSON.stringify(hh.map((hh => {
+    function Ci(KK) {
+      return JSON.stringify(KK.map((KK => {
         let {
-          line: bh,
-          kind: Bh,
-          anchor: xh,
-          count: Vh,
-          text: kh
-        } = hh;
-        return [bh, Bh, xh, Vh, kh]
+          line: wK,
+          kind: iK,
+          anchor: pK,
+          count: aK,
+          text: AK
+        } = KK;
+        return [wK, iK, pK, aK, AK]
       })))
     }
-    class pB extends dh.t {
-      constructor(hh, bh) {
-        super(), this.note = hh, this.toggle = bh
+    class Di extends bK.m {
+      constructor(KK, wK) {
+        super(), this.note = KK, this.toggle = wK
       }
-      eq(hh) {
-        const [bh, Bh] = [this.note, hh.note];
-        return bh.line === Bh.line && bh.kind === Bh.kind && bh.anchor === Bh.anchor && bh.text === Bh.text && bh.count === Bh.count && bh.stale === Bh.stale
+      eq(KK) {
+        const [wK, iK] = [this.note, KK.note];
+        return wK.line === iK.line && wK.kind === iK.kind && wK.anchor === iK.anchor && wK.text === iK.text && wK.count === iK.count && wK.stale === iK.stale
       }
       toDOM() {
         const {
-          note: hh
-        } = this, bh = document.createElement("span");
-        bh.className = `cm-codeNoteChip cm-codeNote-${hh.kind}`, bh.classList.toggle("cm-codeNoteSomewhere", "callback" === hh.anchor), bh.classList.toggle("cm-codeNoteStale", hh.stale), bh.setAttribute("role", "button"), bh.title = hh.text;
-        const Bh = document.createElement("span");
-        if (Bh.className = "cm-codeNoteChipText", Bh.textContent = function(hh) {
-            return "log" === hh.kind ? hh.text : (0, xB.e)(hh.raw, void 0, !1).text.replace(/^Your code hit an error: /, "")
-          }(hh), bh.appendChild(Bh), hh.count > 1) {
-          const Bh = document.createElement("span");
-          Bh.className = "cm-codeNoteChipCount", Bh.textContent = `\xd7${hh.count}`, bh.appendChild(Bh)
+          note: KK
+        } = this, wK = document.createElement("span");
+        wK.className = `cm-codeNoteChip cm-codeNote-${KK.kind}`, wK.classList.toggle("cm-codeNoteSomewhere", "callback" === KK.anchor), wK.classList.toggle("cm-codeNoteStale", KK.stale), wK.setAttribute("role", "button"), wK.title = KK.text;
+        const iK = document.createElement("span");
+        if (iK.className = "cm-codeNoteChipText", iK.textContent = function(KK) {
+            return "log" === KK.kind ? KK.text : (0, Ai.e)(KK.raw, void 0, !1).text.replace(/^Your code hit an error: /, "")
+          }(KK), wK.appendChild(iK), KK.count > 1) {
+          const iK = document.createElement("span");
+          iK.className = "cm-codeNoteChipCount", iK.textContent = `\xd7${KK.count}`, wK.appendChild(iK)
         }
-        return bh.addEventListener("mousedown", (hh => {
-          hh.preventDefault()
-        })), bh.addEventListener("click", (() => {
-          this.toggle(hh.line)
-        })), bh
+        return wK.addEventListener("mousedown", (KK => {
+          KK.preventDefault()
+        })), wK.addEventListener("click", (() => {
+          this.toggle(KK.line)
+        })), wK
       }
     }
-    class dB extends dh.n {
-      constructor(hh) {
-        super(), this.note = hh
+    class Ji extends bK.j {
+      constructor(KK) {
+        super(), this.note = KK
       }
-      eq(hh) {
-        var bh, Bh, xh, Vh, kh, Oh;
-        return (null === (bh = this.note) || void 0 === bh ? void 0 : bh.kind) === (null === (Bh = hh.note) || void 0 === Bh ? void 0 : Bh.kind) && (null === (xh = this.note) || void 0 === xh ? void 0 : xh.anchor) === (null === (Vh = hh.note) || void 0 === Vh ? void 0 : Vh.anchor) && (null === (kh = this.note) || void 0 === kh ? void 0 : kh.stale) === (null === (Oh = hh.note) || void 0 === Oh ? void 0 : Oh.stale)
+      eq(KK) {
+        var wK, iK, pK, aK, AK, XK;
+        return (null === (wK = this.note) || void 0 === wK ? void 0 : wK.kind) === (null === (iK = KK.note) || void 0 === iK ? void 0 : iK.kind) && (null === (pK = this.note) || void 0 === pK ? void 0 : pK.anchor) === (null === (aK = KK.note) || void 0 === aK ? void 0 : aK.anchor) && (null === (AK = this.note) || void 0 === AK ? void 0 : AK.stale) === (null === (XK = KK.note) || void 0 === XK ? void 0 : XK.stale)
       }
       toDOM() {
-        const hh = document.createElement("span"),
+        const KK = document.createElement("span"),
           {
-            note: bh
+            note: wK
           } = this;
-        return hh.className = bh ? `cm-codeNoteDot cm-codeNote-${bh.kind}` : "cm-codeNoteDot", hh.classList.toggle("cm-codeNoteSomewhere", "callback" === (null === bh || void 0 === bh ? void 0 : bh.anchor)), hh.classList.toggle("cm-codeNoteStale", !0 === (null === bh || void 0 === bh ? void 0 : bh.stale)), hh
+        return KK.className = wK ? `cm-codeNoteDot cm-codeNote-${wK.kind}` : "cm-codeNoteDot", KK.classList.toggle("cm-codeNoteSomewhere", "callback" === (null === wK || void 0 === wK ? void 0 : wK.anchor)), KK.classList.toggle("cm-codeNoteStale", !0 === (null === wK || void 0 === wK ? void 0 : wK.stale)), KK
       }
     }
 
-    function IB(hh, bh, Bh) {
-      var xh;
-      if (!bh.errors && !bh.logs) return [];
-      const Vh = null !== (xh = CB.get(Bh)) && void 0 !== xh ? xh : new Map;
-      CB.set(Bh, Vh);
-      const kh = ph.B.define({
-          create(xh) {
-            const kh = Bh.getState(),
-              Oh = WB(kh),
-              vh = Vh.get(hh),
-              Zh = {
-                ran: xh.doc,
-                changes: ph.ChangeSet.empty(xh.doc.length),
+    function Mi(KK, wK, iK) {
+      var pK;
+      if (!wK.errors && !wK.logs) return [];
+      const aK = null !== (pK = Li.get(iK)) && void 0 !== pK ? pK : new Map;
+      Li.set(iK, aK);
+      const AK = NK.H.define({
+          create(pK) {
+            const AK = iK.getState(),
+              XK = ji(AK),
+              VK = aK.get(KK),
+              rK = {
+                ran: pK.doc,
+                changes: NK.ChangeSet.empty(pK.doc.length),
                 lostEdits: !1
               };
-            let Rh = Zh;
-            vh && vh.runKey === Oh && (Rh = vh.changes.apply(vh.ran).eq(xh.doc) ? vh : {
-              ...Zh,
+            let QK = rK;
+            VK && VK.runKey === XK && (QK = VK.changes.apply(VK.ran).eq(pK.doc) ? VK : {
+              ...rK,
               lostEdits: !0
             });
-            const nh = null === Oh ? [] : fB(kh, hh, Rh.ran.toString(), bh),
-              oh = {
-                runKey: Oh,
-                ran: Rh.ran,
-                changes: Rh.changes,
-                lostEdits: Rh.lostEdits,
-                notes: nh,
+            const WK = null === XK ? [] : Pi(AK, KK, QK.ran.toString(), wK),
+              UK = {
+                runKey: XK,
+                ran: QK.ran,
+                changes: QK.changes,
+                lostEdits: QK.lostEdits,
+                notes: WK,
                 openLine: null
               };
             return {
-              ...oh,
-              placed: QB(hh, oh, xh.doc)
+              ...UK,
+              placed: bi(KK, UK, pK.doc)
             }
           },
-          update(bh, Bh) {
-            let xh = bh;
-            Bh.docChanged && (xh = {
-              ...xh,
-              changes: xh.changes.compose(Bh.changes)
+          update(wK, iK) {
+            let pK = wK;
+            iK.docChanged && (pK = {
+              ...pK,
+              changes: pK.changes.compose(iK.changes)
             });
-            for (const hh of Bh.effects)
-              if (hh.is(iB)) {
+            for (const KK of iK.effects)
+              if (KK.is(Hi)) {
                 const {
-                  runKey: bh,
-                  notes: Vh
-                } = hh.value, kh = bh !== xh.runKey;
-                kh && null !== xh.runKey && (xh = {
-                  ...xh,
-                  ran: Bh.state.doc,
-                  changes: ph.ChangeSet.empty(Bh.state.doc.length),
+                  runKey: wK,
+                  notes: aK
+                } = KK.value, AK = wK !== pK.runKey;
+                AK && null !== pK.runKey && (pK = {
+                  ...pK,
+                  ran: iK.state.doc,
+                  changes: NK.ChangeSet.empty(iK.state.doc.length),
                   lostEdits: !1
-                }), xh = {
-                  ...xh,
-                  runKey: bh,
-                  notes: Vh,
-                  openLine: kh ? null : xh.openLine
+                }), pK = {
+                  ...pK,
+                  runKey: wK,
+                  notes: aK,
+                  openLine: AK ? null : pK.openLine
                 }
-              } else hh.is(YB) && (xh = {
-                ...xh,
-                openLine: hh.value
+              } else KK.is(Ni) && (pK = {
+                ...pK,
+                openLine: KK.value
               });
-            return xh === bh ? bh : {
-              ...xh,
-              placed: QB(hh, xh, Bh.state.doc)
+            return pK === wK ? wK : {
+              ...pK,
+              placed: bi(KK, pK, iK.state.doc)
             }
           },
-          provide: hh => dh.ob.compute([hh], (bh => {
+          provide: KK => bK.bb.compute([KK], (wK => {
             const {
-              openLine: Bh,
-              placed: xh
-            } = bh.field(hh), Vh = xh.find((hh => hh.line === Bh));
-            return Vh ? {
-              pos: bh.doc.line(Vh.lineNow).to,
+              openLine: iK,
+              placed: pK
+            } = wK.field(KK), aK = pK.find((KK => KK.line === iK));
+            return aK ? {
+              pos: wK.doc.line(aK.lineNow).to,
               above: !1,
-              create: vh(Vh.line)
+              create: VK(aK.line)
             } : null
           }))
         }),
-        Oh = new Map;
+        XK = new Map;
 
-      function vh(hh) {
-        let bh = Oh.get(hh);
-        return bh || (bh = bh => {
-          const Bh = new mB((() => {
-              bh.dispatch({
-                effects: YB.of(null)
+      function VK(KK) {
+        let wK = XK.get(KK);
+        return wK || (wK = wK => {
+          const iK = new qi((() => {
+              wK.dispatch({
+                effects: Ni.of(null)
               })
             })),
-            xh = bh => {
-              const xh = bh.field(kh).placed.find((bh => bh.line === hh));
-              xh && Bh.show(xh)
+            pK = wK => {
+              const pK = wK.field(AK).placed.find((wK => wK.line === KK));
+              pK && iK.show(pK)
             };
-          return xh(bh.state), {
-            dom: Bh.dom,
-            update: hh => {
-              xh(hh.state)
+          return pK(wK.state), {
+            dom: iK.dom,
+            update: KK => {
+              pK(KK.state)
             }
           }
-        }, Oh.set(hh, bh)), bh
+        }, XK.set(KK, wK)), wK
       }
-      const Zh = dh.r.fromClass(class {
-        constructor(hh) {
-          this.view = hh, this.Cb = void 0, this.timer = null, this.unsubscribe = void 0, this.toggle = hh => {
-            const bh = this.view.state.field(kh).openLine;
+      const rK = bK.k.fromClass(class {
+        constructor(KK) {
+          this.view = KK, this.Yw = void 0, this.timer = null, this.unsubscribe = void 0, this.toggle = KK => {
+            const wK = this.view.state.field(AK).openLine;
             this.view.dispatch({
-              effects: YB.of(bh === hh ? null : hh)
+              effects: Ni.of(wK === KK ? null : KK)
             })
-          }, this.Cb = this.chips(), this.unsubscribe = Bh.subscribe((() => {
+          }, this.Yw = this.chips(), this.unsubscribe = iK.subscribe((() => {
             this.schedule()
           }))
         }
-        update(bh) {
-          const Bh = bh.state.field(kh);
-          (bh.docChanged || bh.viewportChanged || bh.startState.field(kh) !== Bh) && (this.Cb = this.chips()), bh.docChanged && this.schedule(), Vh.set(hh, Bh)
+        update(wK) {
+          const iK = wK.state.field(AK);
+          (wK.docChanged || wK.viewportChanged || wK.startState.field(AK) !== iK) && (this.Yw = this.chips()), wK.docChanged && this.schedule(), aK.set(KK, iK)
         }
         destroy() {
-          var hh;
-          window.clearTimeout(null !== (hh = this.timer) && void 0 !== hh ? hh : void 0), this.unsubscribe()
+          var KK;
+          window.clearTimeout(null !== (KK = this.timer) && void 0 !== KK ? KK : void 0), this.unsubscribe()
         }
         chips() {
           const {
-            state: hh
-          } = this.view, bh = [... function(hh, bh, Bh) {
-            const xh = hh.filter(bh).sort(((hh, bh) => tB(bh) - tB(hh) || hh.line - bh.line));
-            return new Set(xh.slice(0, Bh))
-          }(hh.field(kh).placed, (bh => {
+            state: KK
+          } = this.view, wK = [... function(KK, wK, iK) {
+            const pK = KK.filter(wK).sort(((KK, wK) => ci(wK) - ci(KK) || KK.line - wK.line));
+            return new Set(pK.slice(0, iK))
+          }(KK.field(AK).placed, (wK => {
             const {
-              from: Bh,
-              to: xh
-            } = hh.doc.line(bh.lineNow);
-            return this.view.HBh.some((hh => hh.from <= xh && hh.to >= Bh))
-          }), wB)].map((bh => dh.e.widget({
-            widget: new pB(bh, this.toggle),
+              from: iK,
+              to: pK
+            } = KK.doc.line(wK.lineNow);
+            return this.view.lwK.some((KK => KK.from <= pK && KK.to >= iK))
+          }), gi)].map((wK => bK.b.widget({
+            widget: new Di(wK, this.toggle),
             side: 1
-          }).range(hh.doc.line(bh.lineNow).to)));
-          return dh.e.set(bh, !0)
+          }).range(KK.doc.line(wK.lineNow).to)));
+          return bK.b.set(wK, !0)
         }
         schedule() {
           null === this.timer && (this.timer = window.setTimeout((() => {
             this.timer = null, this.refresh()
-          }), lB))
+          }), Ii))
         }
         refresh() {
-          const xh = Bh.getState(),
-            Vh = WB(xh),
-            Oh = this.view.state.field(kh),
-            vh = Vh !== Oh.runKey && null !== Oh.runKey ? this.view.state.doc : Oh.ran,
-            Zh = null === Vh ? [] : fB(xh, hh, vh.toString(), bh);
-          Vh === Oh.runKey && LB(Zh) === LB(Oh.notes) || this.view.dispatch({
-            effects: iB.of({
-              runKey: Vh,
-              notes: Zh
+          const pK = iK.getState(),
+            aK = ji(pK),
+            XK = this.view.state.field(AK),
+            VK = aK !== XK.runKey && null !== XK.runKey ? this.view.state.doc : XK.ran,
+            rK = null === aK ? [] : Pi(pK, KK, VK.toString(), wK);
+          aK === XK.runKey && Ci(rK) === Ci(XK.notes) || this.view.dispatch({
+            effects: Hi.of({
+              runKey: aK,
+              notes: rK
             })
           })
         }
       }, {
-        provide: hh => dh.j.Cb.of((bh => {
-          var Bh, xh;
-          return null !== (Bh = null === (xh = bh.plugin(hh)) || void 0 === xh ? void 0 : xh.Cb) && void 0 !== Bh ? Bh : dh.e.none
+        provide: KK => bK.h.Yw.of((wK => {
+          var iK, pK;
+          return null !== (iK = null === (pK = wK.plugin(KK)) || void 0 === pK ? void 0 : pK.Yw) && void 0 !== iK ? iK : bK.b.none
         }))
       });
-      return [kh, Zh, (0, dh.H)({
+      return [AK, rK, (0, bK.y)({
         class: "cm-codeNotesGutter",
-        markers: hh => {
+        markers: KK => {
           const {
-            doc: bh
-          } = hh.state, Bh = hh.state.field(kh).placed.map((hh => new dB(hh).range(bh.line(hh.lineNow).from)));
-          return ph.t.of(Bh, !0)
+            doc: wK
+          } = KK.state, iK = KK.state.field(AK).placed.map((KK => new Ji(KK).range(wK.line(KK.lineNow).from)));
+          return NK.B.of(iK, !0)
         },
-        initialSpacer: () => new dB(null),
+        initialSpacer: () => new Ji(null),
         domEventHandlers: {
-          mousedown: (hh, bh, Bh) => {
-            const xh = ((hh, bh) => {
+          mousedown: (KK, wK, iK) => {
+            const pK = ((KK, wK) => {
               const {
-                placed: Bh,
-                openLine: xh
-              } = hh.state.field(kh), Vh = Bh.find((hh => hh.lineNow === bh));
-              return !!Vh && (hh.dispatch({
-                effects: YB.of(xh === Vh.line ? null : Vh.line)
+                placed: iK,
+                openLine: pK
+              } = KK.state.field(AK), aK = iK.find((KK => KK.lineNow === wK));
+              return !!aK && (KK.dispatch({
+                effects: Ni.of(pK === aK.line ? null : aK.line)
               }), !0)
-            })(hh, hh.state.doc.lineAt(bh.from).number);
-            return xh && Bh.preventDefault(), xh
+            })(KK, KK.state.doc.lineAt(wK.from).number);
+            return pK && iK.preventDefault(), pK
           }
         }
       })]
     }
-    var JB = Bh(43021);
+    var Oi = iK(43022);
 
-    function SB(hh, bh, Bh) {
-      const xh = Bh || "\n",
-        Vh = hh.getSourceFile(bh);
-      (null === Vh || void 0 === Vh ? void 0 : Vh.text) !== xh && (Vh && hh.deleteFile(bh), hh.createFile(bh, xh))
+    function di(KK, wK, iK) {
+      const pK = iK || "\n",
+        aK = KK.getSourceFile(wK);
+      (null === aK || void 0 === aK ? void 0 : aK.text) !== pK && (aK && KK.deleteFile(wK), KK.createFile(wK, pK))
     }
-    const aB = new WeakMap;
+    const fi = new WeakMap;
 
-    function NB(hh, bh) {
-      let Bh;
-      const xh = new Map;
-      return Vh => {
-        var kh, Oh, vh;
-        null === (kh = Bh) || void 0 === kh || kh.disconnect(), Bh = new FB;
-        const Zh = Bh.whenVisible,
-          Rh = hh.languageService.getCompletionsAtPosition(bh, Vh.pos, {}),
-          nh = hh.getSourceFile(bh);
-        if (!Rh) return {
-          from: Vh.pos,
+    function ei(KK, wK) {
+      let iK;
+      const pK = new Map;
+      return aK => {
+        var AK, XK, VK;
+        null === (AK = iK) || void 0 === AK || AK.disconnect(), iK = new Fi;
+        const rK = iK.whenVisible,
+          QK = KK.languageService.getCompletionsAtPosition(wK, aK.pos, {}),
+          WK = KK.getSourceFile(wK);
+        if (!QK) return {
+          from: aK.pos,
           options: []
         };
-        let oh = null !== (Oh = null === (vh = Rh.optionalReplacementSpan) || void 0 === vh ? void 0 : vh.start) && void 0 !== Oh ? Oh : Vh.pos;
-        if (!Rh.optionalReplacementSpan) {
-          const hh = Vh.state.doc.sliceString(0, Vh.pos);
-          for (; oh > 0 && /[\w$]/.test(hh[oh - 1]);) oh--
+        let UK = null !== (XK = null === (VK = QK.optionalReplacementSpan) || void 0 === VK ? void 0 : VK.start) && void 0 !== XK ? XK : aK.pos;
+        if (!QK.optionalReplacementSpan) {
+          const KK = aK.state.doc.sliceString(0, aK.pos);
+          for (; UK > 0 && /[\w$]/.test(KK[UK - 1]);) UK--
         }
-        const Wh = Rh.entries.filter((hh => hh.kind !== th().ScriptElementKind.warning));
+        const vK = QK.entries.filter((KK => KK.kind !== tK().ScriptElementKind.warning));
         return {
-          from: oh,
-          options: Wh.map((Bh => {
-            var kh, Oh, vh, Rh;
-            const Wh = null !== (kh = null === (Oh = Bh.replacementSpan) || void 0 === Oh ? void 0 : Oh.start) && void 0 !== kh ? kh : oh,
-              Th = Bh.replacementSpan ? Bh.replacementSpan.start + Bh.replacementSpan.length : Vh.pos,
-              Hh = null !== (vh = Bh.insertText) && void 0 !== vh ? vh : Bh.name;
-            let fh;
-            const Xh = () => (fh || hh.getSourceFile(bh) !== nh || (fh = hh.languageService.getCompletionEntryDetails(bh, Vh.pos, Bh.name, {}, Bh.source, {}, Bh.data)), fh),
-              Kh = {
-                label: Bh.name,
+          from: UK,
+          options: vK.map((iK => {
+            var AK, XK, VK, QK;
+            const vK = null !== (AK = null === (XK = iK.replacementSpan) || void 0 === XK ? void 0 : XK.start) && void 0 !== AK ? AK : UK,
+              sK = iK.replacementSpan ? iK.replacementSpan.start + iK.replacementSpan.length : aK.pos,
+              jK = null !== (VK = iK.insertText) && void 0 !== VK ? VK : iK.name;
+            let RK;
+            const cK = () => (RK || KK.getSourceFile(wK) !== WK || (RK = KK.languageService.getCompletionEntryDetails(wK, aK.pos, iK.name, {}, iK.source, {}, iK.data)), RK),
+              PK = {
+                label: iK.name,
                 info: () => {
-                  var hh;
-                  const bh = th().displayPartsToString(null === (hh = Xh()) || void 0 === hh ? void 0 : hh.documentation);
-                  return bh ? document.createTextNode(bh) : null
+                  var KK;
+                  const wK = tK().displayPartsToString(null === (KK = cK()) || void 0 === KK ? void 0 : KK.documentation);
+                  return wK ? document.createTextNode(wK) : null
                 },
-                apply: hh => {
-                  hh.dispatch({
+                apply: KK => {
+                  KK.dispatch({
                     changes: {
-                      from: Wh,
-                      to: Th,
-                      insert: Hh
+                      from: vK,
+                      to: sK,
+                      insert: jK
                     },
                     selection: {
-                      anchor: Wh + Hh.length
+                      anchor: vK + jK.length
                     }
                   })
                 }
               };
-            return aB.set(Kh, {
-              details: Xh,
-              whenVisible: Zh,
-              knownType: xh,
-              typeKey: `${Bh.name}\0${null!==(Rh=Bh.source)&&void 0!==Rh?Rh:""}`
-            }), Kh
+            return fi.set(PK, {
+              details: cK,
+              whenVisible: rK,
+              knownType: pK,
+              typeKey: `${iK.name}\0${null!==(QK=iK.source)&&void 0!==QK?QK:""}`
+            }), PK
           }))
         }
       }
     }
-    const gB = {
+    const oi = {
       position: 80,
-      render(hh) {
-        const bh = aB.get(hh);
-        if (!bh) return null;
-        const Bh = document.createElement("span");
-        return Bh.className = "cm-completionDetail", Bh.textContent = bh.knownType.get(bh.typeKey) || "\xa0", bh.whenVisible(Bh, (() => {
-          const hh = bh.details();
-          if (hh) {
-            const xh = th().displayPartsToString(hh.displayParts);
-            bh.knownType.set(bh.typeKey, xh), Bh.textContent = xh || "\xa0"
+      render(KK) {
+        const wK = fi.get(KK);
+        if (!wK) return null;
+        const iK = document.createElement("span");
+        return iK.className = "cm-completionDetail", iK.textContent = wK.knownType.get(wK.typeKey) || "\xa0", wK.whenVisible(iK, (() => {
+          const KK = wK.details();
+          if (KK) {
+            const pK = tK().displayPartsToString(KK.displayParts);
+            wK.knownType.set(wK.typeKey, pK), iK.textContent = pK || "\xa0"
           }
-        })), Bh
+        })), iK
       }
     };
-    class FB {
+    class Fi {
       constructor() {
-        this.callbacks = new WeakMap, this.observer = "undefined" === typeof IntersectionObserver ? void 0 : new IntersectionObserver((hh => {
-          for (const xh of hh) {
-            var bh, Bh;
-            if (xh.isIntersecting) null === (bh = this.observer) || void 0 === bh || bh.unobserve(xh.target), null === (Bh = this.callbacks.get(xh.target)) || void 0 === Bh || Bh()
+        this.callbacks = new WeakMap, this.observer = "undefined" === typeof IntersectionObserver ? void 0 : new IntersectionObserver((KK => {
+          for (const pK of KK) {
+            var wK, iK;
+            if (pK.isIntersecting) null === (wK = this.observer) || void 0 === wK || wK.unobserve(pK.target), null === (iK = this.callbacks.get(pK.target)) || void 0 === iK || iK()
           }
-        })), this.whenVisible = (hh, bh) => {
-          this.observer ? (this.callbacks.set(hh, bh), this.observer.observe(hh)) : bh()
+        })), this.whenVisible = (KK, wK) => {
+          this.observer ? (this.callbacks.set(KK, wK), this.observer.observe(KK)) : wK()
         }
       }
       disconnect() {
-        var hh;
-        null === (hh = this.observer) || void 0 === hh || hh.disconnect()
+        var KK;
+        null === (KK = this.observer) || void 0 === KK || KK.disconnect()
       }
     }
-    var sB = Bh(1364);
-    const qB = new Set(["(", "{", "[", "<"]),
-      zB = new Set([")", "}", "]", ">"]),
-      cB = {
+    var Zi = iK(1368);
+    const xi = new Set(["(", "{", "[", "<"]),
+      yi = new Set([")", "}", "]", ">"]),
+      zi = {
         text: "var(--codeTooltipText, white)",
         parameterName: "var(--codeTooltipParameterName, orange)",
         parameter: "var(--codeTooltipParameter, cyan)",
@@ -1455,170 +1455,170 @@ export const modules = {
         docs: "var(--codeTooltipDocs, gray)"
       };
 
-    function DB(hh) {
-      let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
+    function Si(KK) {
+      let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : null;
 
-      function Bh(hh, bh) {
-        let Bh = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
-        const xh = [];
-        for (const Vh of hh) {
-          let hh;
-          hh = "punctuation" === Vh.kind ? cB.text : "parameterName" === Vh.kind ? cB.parameterName : bh, xh.push({
-            str: Vh.text,
+      function iK(KK, wK) {
+        let iK = arguments.length > 2 && void 0 !== arguments[2] && arguments[2];
+        const pK = [];
+        for (const aK of KK) {
+          let KK;
+          KK = "punctuation" === aK.kind ? zi.text : "parameterName" === aK.kind ? zi.parameterName : wK, pK.push({
+            str: aK.text,
             style: {
-              color: hh,
-              opacity: Bh ? .5 : void 0
+              color: KK,
+              opacity: iK ? .5 : void 0
             }
           })
         }
-        return xh
+        return pK
       }
-      const xh = [];
-      if (xh.push(...Bh(hh.prefixDisplayParts, cB.text)), hh.parameters.length > 0) {
-        xh.push("\n");
-        for (let Vh = 0; Vh < hh.parameters.length; Vh++) {
-          const kh = hh.parameters[Vh];
-          xh.push("\t"), xh.push(...Bh(kh.displayParts, cB.parameter, null !== bh && Vh !== bh)), xh.push("\n")
+      const pK = [];
+      if (pK.push(...iK(KK.prefixDisplayParts, zi.text)), KK.parameters.length > 0) {
+        pK.push("\n");
+        for (let aK = 0; aK < KK.parameters.length; aK++) {
+          const AK = KK.parameters[aK];
+          pK.push("\t"), pK.push(...iK(AK.displayParts, zi.parameter, null !== wK && aK !== wK)), pK.push("\n")
         }
       }
-      return xh.push(...Bh(hh.suffixDisplayParts, cB.suffix)), hh.documentation && (xh.push("\n\n"), xh.push(...Bh(hh.documentation, cB.docs))), xh
+      return pK.push(...iK(KK.suffixDisplayParts, zi.suffix)), KK.documentation && (pK.push("\n\n"), pK.push(...iK(KK.documentation, zi.docs))), pK
     }
-    var jB = function(hh) {
-      return hh[hh.VariableDefinedElsewhere = 2304] = "VariableDefinedElsewhere", hh[hh.DuplicateIdentifier = 2300] = "DuplicateIdentifier", hh
-    }(jB || {});
-    const eB = new Set([jB.DuplicateIdentifier]),
-      GB = new Set([jB.VariableDefinedElsewhere]),
-      yB = new Set([]),
-      PB = "/index.js";
+    var mi = function(KK) {
+      return KK[KK.VariableDefinedElsewhere = 2304] = "VariableDefinedElsewhere", KK[KK.DuplicateIdentifier = 2300] = "DuplicateIdentifier", KK
+    }(mi || {});
+    const Ti = new Set([mi.DuplicateIdentifier]),
+      Gi = new Set([mi.VariableDefinedElsewhere]),
+      Ei = new Set([]),
+      ki = "/index.js";
 
-    function rB(hh) {
-      return "/" + hh
-    }
-
-    function UB(hh) {
-      return !!hh && ((0, lh.t)(hh) || (0, lh.p)(hh))
+    function li(KK) {
+      return "/" + KK
     }
 
-    function AB(hh, bh, Bh) {
+    function ni(KK) {
+      return !!KK && ((0, qK.l)(KK) || (0, qK.h)(KK))
+    }
+
+    function Bi(KK, wK, iK) {
       return () => {
-        let xh = [...bh.languageService.getSemanticDiagnostics(Bh), ...bh.languageService.getSyntacticDiagnostics(Bh)];
-        return xh = xh.filter((hh => !(0, Yh.K)(hh.start) && !(0, Yh.K)(hh.length) && !eB.has(hh.code))), hh || (xh = xh.filter((hh => !GB.has(hh.code)))), xh.map((hh => ({
-          from: hh.start,
-          to: hh.start + hh.length,
-          message: "string" === typeof hh.messageText ? hh.messageText : hh.messageText.messageText,
-          severity: yB.has(hh.code) ? "warning" : "error"
+        let pK = [...wK.languageService.getSemanticDiagnostics(iK), ...wK.languageService.getSyntacticDiagnostics(iK)];
+        return pK = pK.filter((KK => !(0, LK.K)(KK.start) && !(0, LK.K)(KK.length) && !Ti.has(KK.code))), KK || (pK = pK.filter((KK => !Gi.has(KK.code)))), pK.map((KK => ({
+          from: KK.start,
+          to: KK.start + KK.length,
+          message: "string" === typeof KK.messageText ? KK.messageText : KK.messageText.messageText,
+          severity: Ei.has(KK.code) ? "warning" : "error"
         })))
       }
     }
 
-    function MB(hh) {
-      return bh => {
-        const Bh = document.createElement("div");
-        Bh.className = "CodeEditorTooltip";
-        let xh = !1;
+    function Kp(KK) {
+      return wK => {
+        const iK = document.createElement("div");
+        iK.className = "CodeEditorTooltip";
+        let pK = !1;
         return queueMicrotask((() => {
-          xh || (vh.render((0, sB.jsx)(Wh.c, {
-            text: hh
-          }), Bh), bh.requestMeasure())
+          pK || (VK.render((0, Zi.jsx)(vK.b, {
+            text: KK
+          }), iK), wK.requestMeasure())
         })), {
-          dom: Bh,
+          dom: iK,
           destroy() {
-            xh = !0, queueMicrotask((() => {
-              vh.unmountComponentAtNode(Bh)
+            pK = !0, queueMicrotask((() => {
+              VK.unmountComponentAtNode(iK)
             }))
           }
         }
       }
     }
 
-    function EB(hh, bh, Bh) {
-      return xh => {
-        var Vh;
-        if (!bh) return [];
-        const kh = null === (Vh = xh.selection.eW[0]) || void 0 === Vh ? void 0 : Vh.head;
-        if (void 0 === kh) return [];
-        const Oh = hh.languageService.getSignatureHelpItems(Bh, kh, {});
-        if (!Oh || !Oh.items.length) return [];
-        const vh = Oh.applicableSpan.start - Oh.items[0].prefixDisplayParts.map((hh => hh.text)).join("").length,
-          Zh = Oh.applicableSpan.start,
-          Rh = xh.doc.lineAt(kh),
-          nh = Rh.from,
-          oh = Math.min(Rh.to, kh);
-        let Wh, Th;
-        return vh < nh ? (Wh = nh, Th = oh) : (Wh = vh, Th = Zh), [{
-          pos: Wh,
-          end: Th,
+    function wp(KK, wK, iK) {
+      return pK => {
+        var aK;
+        if (!wK) return [];
+        const AK = null === (aK = pK.selection.bv[0]) || void 0 === aK ? void 0 : aK.head;
+        if (void 0 === AK) return [];
+        const XK = KK.languageService.getSignatureHelpItems(iK, AK, {});
+        if (!XK || !XK.items.length) return [];
+        const VK = XK.applicableSpan.start - XK.items[0].prefixDisplayParts.map((KK => KK.text)).join("").length,
+          rK = XK.applicableSpan.start,
+          QK = pK.doc.lineAt(AK),
+          WK = QK.from,
+          UK = Math.min(QK.to, AK);
+        let vK, sK;
+        return VK < WK ? (vK = WK, sK = UK) : (vK = VK, sK = rK), [{
+          pos: vK,
+          end: sK,
           above: !1,
-          create: MB(DB(Oh.items[0], Oh.argumentIndex))
+          create: Kp(Si(XK.items[0], XK.argumentIndex))
         }]
       }
     }
 
-    function uB(hh, bh) {
-      return (Bh, xh, Vh) => {
-        const kh = hh.languageService.getQuickInfoAtPosition(bh, xh);
-        if (!kh) return [];
-        const Oh = kh.textSpan.start,
-          vh = kh.textSpan.start + kh.textSpan.length;
-        if (xh < Oh || xh >= vh) return [];
-        if (kh.kind === th().ScriptElementKind.memberFunctionElement || kh.kind === th().ScriptElementKind.variableElement && "declare" === kh.kindModifiers) {
-          const hh = kh.displayParts.findIndex((hh => "space" === hh.kind)); - 1 !== hh && (kh.displayParts = kh.displayParts.slice(hh));
-          const bh = {
+    function ip(KK, wK) {
+      return (iK, pK, aK) => {
+        const AK = KK.languageService.getQuickInfoAtPosition(wK, pK);
+        if (!AK) return [];
+        const XK = AK.textSpan.start,
+          VK = AK.textSpan.start + AK.textSpan.length;
+        if (pK < XK || pK >= VK) return [];
+        if (AK.kind === tK().ScriptElementKind.memberFunctionElement || AK.kind === tK().ScriptElementKind.variableElement && "declare" === AK.kindModifiers) {
+          const KK = AK.displayParts.findIndex((KK => "space" === KK.kind)); - 1 !== KK && (AK.displayParts = AK.displayParts.slice(KK));
+          const wK = {
               prefixDisplayParts: [],
               parameters: [],
               suffixDisplayParts: [],
               documentation: []
             },
-            Bh = kh.displayParts.findIndex((hh => "punctuation" === hh.kind && "(" === hh.text)); - 1 !== Bh && (bh.prefixDisplayParts = kh.displayParts.slice(0, Bh + 1), kh.displayParts = kh.displayParts.slice(Bh + 1));
-          const xh = kh.displayParts.findLastIndex((hh => "punctuation" === hh.kind && ")" === hh.text)); - 1 !== xh && (bh.suffixDisplayParts = kh.displayParts.slice(xh), kh.displayParts = kh.displayParts.slice(0, xh));
-          let Vh = 0,
-            Zh = [];
-          for (const Oh of kh.displayParts)
-            if (qB.has(Oh.text) ? Vh++ : zB.has(Oh.text) && Vh--, "lineBreak" !== Oh.kind) {
-              if ("space" === Oh.kind) {
-                if (0 === Zh.length) continue;
-                Zh.push({
+            iK = AK.displayParts.findIndex((KK => "punctuation" === KK.kind && "(" === KK.text)); - 1 !== iK && (wK.prefixDisplayParts = AK.displayParts.slice(0, iK + 1), AK.displayParts = AK.displayParts.slice(iK + 1));
+          const pK = AK.displayParts.findLastIndex((KK => "punctuation" === KK.kind && ")" === KK.text)); - 1 !== pK && (wK.suffixDisplayParts = AK.displayParts.slice(pK), AK.displayParts = AK.displayParts.slice(0, pK));
+          let aK = 0,
+            rK = [];
+          for (const XK of AK.displayParts)
+            if (xi.has(XK.text) ? aK++ : yi.has(XK.text) && aK--, "lineBreak" !== XK.kind) {
+              if ("space" === XK.kind) {
+                if (0 === rK.length) continue;
+                rK.push({
                   kind: "space",
                   text: " "
                 })
-              } else Zh.push(Oh);
-              0 === Vh && "," === Oh.text && (bh.parameters.push({
-                displayParts: Zh
-              }), Zh = [])
-            } return Zh.length > 0 && bh.parameters.push({
-            displayParts: Zh
-          }), bh.documentation = kh.documentation, [{
-            pos: Oh,
-            end: vh,
+              } else rK.push(XK);
+              0 === aK && "," === XK.text && (wK.parameters.push({
+                displayParts: rK
+              }), rK = [])
+            } return rK.length > 0 && wK.parameters.push({
+            displayParts: rK
+          }), wK.documentation = AK.documentation, [{
+            pos: XK,
+            end: VK,
             above: !0,
-            create: MB(DB(bh))
+            create: Kp(Si(wK))
           }]
         }
-        const Zh = [];
-        for (const hh of kh.displayParts) Zh.push({
-          str: hh.text,
+        const rK = [];
+        for (const KK of AK.displayParts) rK.push({
+          str: KK.text,
           style: {
-            color: cB.text
+            color: zi.text
           }
         });
-        if (kh.documentation) {
-          Zh.push("\n\n");
-          for (const hh of kh.documentation) Zh.push({
-            str: hh.text,
+        if (AK.documentation) {
+          rK.push("\n\n");
+          for (const KK of AK.documentation) rK.push({
+            str: KK.text,
             style: {
-              color: cB.docs
+              color: zi.docs
             }
           })
         }
         return [{
-          pos: Oh,
-          end: vh,
+          pos: XK,
+          end: VK,
           above: !0,
-          create: MB(Zh)
+          create: Kp(rK)
         }]
       }
     }
-    const hx = {
+    const pp = {
       indentSize: 4,
       tabSize: 4,
       newLineCharacter: "\n",
@@ -1637,213 +1637,213 @@ export const modules = {
       insertSpaceAfterTypeAssertion: !1,
       placeOpenBraceOnNewLineForFunctions: !1,
       placeOpenBraceOnNewLineForControlBlocks: !1,
-      semicolons: th().SemicolonPreference.Insert
+      semicolons: tK().SemicolonPreference.Insert
     };
-    const bx = kh.k.define(),
-      Bx = {
+    const ap = AK.d.define(),
+      Ap = {
         lineNumbers: !0,
         tabSize: 4
       };
 
-    function xx(hh) {
+    function Xp(KK) {
       let {
-        isLobbyCode: bh,
-        code: Bh,
-        onChange: vh,
-        canEditCode: Wh,
-        setTemporaryMessage: Hh,
-        onEscape: Yh,
-        showTooltips: yh,
-        lightMode: Ph,
-        collabState: Uh,
-        onRemoteDocChange: Ah,
-        files: Mh,
-        activePath: Eh,
-        pluginName: hb,
-        pluginFile: bb,
-        pluginSource: Bb,
-        setActiveDocReplacer: Vb,
-        showAiHints: Ob,
-        canAiChangeCode: vb = Wh,
-        consoleStore: Rb
-      } = hh;
-      const [nb, ob] = (0, Oh.useState)(null), Wb = null === Uh || void 0 === Uh ? void 0 : Uh.version, Tb = null === Uh || void 0 === Uh ? void 0 : Uh.clientID, Hb = (0, Oh.useRef)({
-        isLobbyCode: bh,
-        files: Mh,
-        code: Bh,
-        activePath: Eh
-      }), tb = (0, Oh.useRef)(Ah);
-      tb.current = Ah;
-      const fb = (0, Oh.useRef)(null),
-        Xb = (0, Oh.useRef)(Uh);
-      Xb.current = Uh;
-      const wb = (0, Oh.useRef)(null),
-        lb = (0, Oh.useRef)(null),
-        Cb = (0, Oh.useRef)(null),
-        ib = (0, Oh.useRef)(Yh);
-      ib.current = Yh;
-      const Yb = (0, Oh.useRef)(Bh);
-      Yb.current = Bh;
-      const Qb = (0, Oh.useRef)(Bb);
-      Qb.current = Bb;
-      const [Lb] = (0, JB.v)(JB.k), [pb] = (0, JB.v)(JB.p), [Ib] = (0, JB.v)(JB.t), ab = function(hh, bh, Bh, xh) {
-        return Bh ? `/plugin-preview/${Bh}/${null!==xh&&void 0!==xh?xh:"index.ts"}` : hh ? rB(null !== bh && void 0 !== bh ? bh : wh.h) : PB
-      }(bh, Eh, hb, bb);
-      (0, Oh.useEffect)((() => {
+        isLobbyCode: wK,
+        code: iK,
+        onChange: VK,
+        canEditCode: vK,
+        setTemporaryMessage: jK,
+        onEscape: LK,
+        showTooltips: mK,
+        lightMode: TK,
+        collabState: EK,
+        onRemoteDocChange: kK,
+        files: lK,
+        activePath: nK,
+        pluginName: Kw,
+        pluginFile: ww,
+        pluginSource: iw,
+        setActiveDocReplacer: aw,
+        showAiHints: Xw,
+        canAiChangeCode: Vw = vK,
+        consoleStore: Qw
+      } = KK;
+      const [Ww, Uw] = (0, XK.useState)(null), vw = null === EK || void 0 === EK ? void 0 : EK.version, sw = null === EK || void 0 === EK ? void 0 : EK.clientID, jw = (0, XK.useRef)({
+        isLobbyCode: wK,
+        files: lK,
+        code: iK,
+        activePath: nK
+      }), tw = (0, XK.useRef)(kK);
+      tw.current = kK;
+      const Rw = (0, XK.useRef)(null),
+        Pw = (0, XK.useRef)(EK);
+      Pw.current = EK;
+      const qw = (0, XK.useRef)(null),
+        gw = (0, XK.useRef)(null),
+        Iw = (0, XK.useRef)(null),
+        Lw = (0, XK.useRef)(LK);
+      Lw.current = LK;
+      const Hw = (0, XK.useRef)(iK);
+      Hw.current = iK;
+      const hw = (0, XK.useRef)(iw);
+      hw.current = iw;
+      const [Nw] = (0, Oi.w)(Oi.m), [bw] = (0, Oi.w)(Oi.q), [Dw] = (0, Oi.w)(Oi.u), Ow = function(KK, wK, iK, pK) {
+        return iK ? `/plugin-preview/${iK}/${null!==pK&&void 0!==pK?pK:"index.ts"}` : KK ? li(null !== wK && void 0 !== wK ? wK : YK.d) : ki
+      }(wK, nK, Kw, ww);
+      (0, XK.useEffect)((() => {
         !async function() {
           const {
-            isLobbyCode: hh,
-            files: bh,
-            code: Bh,
-            activePath: xh
-          } = Hb.current, Vh = {
+            isLobbyCode: KK,
+            files: wK,
+            code: iK,
+            activePath: pK
+          } = jw.current, aK = {
             allowJs: !0,
             checkJs: !1,
             noLib: !0,
             strict: !1,
-            module: th().ModuleKind.ESNext,
-            moduleResolution: th().ModuleResolutionKind.Bundler,
-            target: th().ScriptTarget.ES2015,
+            module: tK().ModuleKind.ESNext,
+            moduleResolution: tK().ModuleResolutionKind.Bundler,
+            target: tK().ScriptTarget.ES2015,
             paths: {
               "@bloxd": ["/node_modules/@bloxd/index.d.ts"],
-              ...Object.fromEntries(Object.values(mh.f).map((hh => [hh.specifier, [hh.typesVfsPath]])))
+              ...Object.fromEntries(Object.values(uK.d).map((KK => [KK.specifier, [KK.typesVfsPath]])))
             }
-          }, kh = new Map, Oh = [];
-          if (hh) {
-            const hh = null !== bh && void 0 !== bh ? bh : {
-              [wh.h]: Bh || "\n"
+          }, AK = new Map, XK = [];
+          if (KK) {
+            const KK = null !== wK && void 0 !== wK ? wK : {
+              [YK.d]: iK || "\n"
             };
-            for (const [bh, Bh] of Object.entries(hh)) {
-              const hh = rB(bh);
-              kh.set(hh, Bh || "\n"), Oh.push(hh)
+            for (const [wK, iK] of Object.entries(KK)) {
+              const KK = li(wK);
+              AK.set(KK, iK || "\n"), XK.push(KK)
             }
-            const Vh = rB(null !== xh && void 0 !== xh ? xh : wh.h);
-            kh.has(Vh) ? kh.set(Vh, Bh || "\n") : (kh.set(Vh, Bh || "\n"), Oh.push(Vh)), kh.set("/node_modules/@bloxd/index.d.ts", nh.default), Oh.push("/node_modules/@bloxd/index.d.ts");
-            for (const bh of Object.values(mh.f)) {
-              kh.set(bh.typesVfsPath, bh.types), Oh.push(bh.typesVfsPath);
-              for (const [hh, Bh] of Object.entries(bh.files)) {
-                const xh = `/plugin-preview/${bh.name}/${hh}`;
-                kh.set(xh, Bh || "\n"), Oh.push(xh)
+            const aK = li(null !== pK && void 0 !== pK ? pK : YK.d);
+            AK.has(aK) ? AK.set(aK, iK || "\n") : (AK.set(aK, iK || "\n"), XK.push(aK)), AK.set("/node_modules/@bloxd/index.d.ts", WK.default), XK.push("/node_modules/@bloxd/index.d.ts");
+            for (const wK of Object.values(uK.d)) {
+              AK.set(wK.typesVfsPath, wK.types), XK.push(wK.typesVfsPath);
+              for (const [KK, iK] of Object.entries(wK.files)) {
+                const pK = `/plugin-preview/${wK.name}/${KK}`;
+                AK.set(pK, iK || "\n"), XK.push(pK)
               }
             }
-          } else kh.set(PB, Bh || "\n"), Oh.push(PB);
-          kh.set("/globals.d.ts", hh ? Rh.c : Zh.c), kh.set("/lib.d.ts", oh.e), Oh.push("/globals.d.ts", "/lib.d.ts");
-          const vh = Th.c(kh),
-            Wh = Th.e(vh, Oh, th(), Vh);
-          ob({
-            lW: Wh,
-            fsMap: kh
+          } else AK.set(ki, iK || "\n"), XK.push(ki);
+          AK.set("/globals.d.ts", KK ? QK.c : rK.b), AK.set("/lib.d.ts", UK.c), XK.push("/globals.d.ts", "/lib.d.ts");
+          const VK = sK.b(AK),
+            vK = sK.e(VK, XK, tK(), aK);
+          Uw({
+            kU: vK,
+            fsMap: AK
           })
         }()
-      }), []), (0, Oh.useEffect)((() => {
-        var hh, xh;
-        if (!nb || !bh) return;
+      }), []), (0, XK.useEffect)((() => {
+        var KK, pK;
+        if (!Ww || !wK) return;
         const {
-          lW: Vh,
-          fsMap: kh
-        } = nb;
-        if (function(hh, bh, Bh) {
-            const xh = new Set;
-            for (const [Vh, kh] of Object.entries(Bh)) {
-              const Bh = rB(Vh);
-              xh.add(Bh);
-              const Oh = kh || "\n";
-              bh.get(Bh) !== Oh && (bh.set(Bh, Oh), SB(hh, Bh, Oh))
+          kU: aK,
+          fsMap: AK
+        } = Ww;
+        if (function(KK, wK, iK) {
+            const pK = new Set;
+            for (const [aK, AK] of Object.entries(iK)) {
+              const iK = li(aK);
+              pK.add(iK);
+              const XK = AK || "\n";
+              wK.get(iK) !== XK && (wK.set(iK, XK), di(KK, iK, XK))
             }
-            for (const Vh of [...bh.keys()]) "/globals.d.ts" === Vh || "/lib.d.ts" === Vh || Vh.startsWith("/node_modules/") || Vh.startsWith("/plugin-preview/") || xh.has(Vh) || (bh.delete(Vh), hh.getSourceFile(Vh) && hh.deleteFile(Vh))
-          }(Vh, kh, null !== Mh && void 0 !== Mh ? Mh : {
-            [wh.h]: Bh || "\n"
-          }), hb) return void SB(Vh, ab, Bb || "\n");
-        const Oh = null !== (hh = null === (xh = fb.current) || void 0 === xh ? void 0 : xh.state.doc.toString()) && void 0 !== hh ? hh : Bh;
-        SB(Vh, ab, Oh || "\n")
-      }), [Mh, Eh, nb, hb, Bb, ab, Bh, bh]), (0, Oh.useEffect)((() => {
-        if (!nb) return;
+            for (const aK of [...wK.keys()]) "/globals.d.ts" === aK || "/lib.d.ts" === aK || aK.startsWith("/node_modules/") || aK.startsWith("/plugin-preview/") || pK.has(aK) || (wK.delete(aK), KK.getSourceFile(aK) && KK.deleteFile(aK))
+          }(aK, AK, null !== lK && void 0 !== lK ? lK : {
+            [YK.d]: iK || "\n"
+          }), Kw) return void di(aK, Ow, iw || "\n");
+        const XK = null !== (KK = null === (pK = Rw.current) || void 0 === pK ? void 0 : pK.state.doc.toString()) && void 0 !== KK ? KK : iK;
+        di(aK, Ow, XK || "\n")
+      }), [lK, nK, Ww, Kw, iw, Ow, iK, wK]), (0, XK.useEffect)((() => {
+        if (!Ww) return;
         const {
-          lW: hh
-        } = nb;
-        SB(hh, ab, (hb ? Bb : Bh) || "\n")
-      }), [Bh, hb, Bb, ab, nb]), (0, Oh.useEffect)((() => () => {
-        lb.current && (lb.current(), lb.current = null)
-      }), []), (0, Oh.useEffect)((() => (Vb(((hh, bh) => {
-        if (hb) return !1;
-        const Bh = fb.current,
-          xh = Xb.current,
-          Vh = xh ? (0, lh.A)(xh.docKey) : null;
-        if (!Bh || !xh || wb.current !== xh.clientID || hh !== Vh) return !1;
-        const kh = Bh.state.doc.toString();
-        return kh !== bh && Bh.dispatch({
+          kU: KK
+        } = Ww;
+        di(KK, Ow, (Kw ? iw : iK) || "\n")
+      }), [iK, Kw, iw, Ow, Ww]), (0, XK.useEffect)((() => () => {
+        gw.current && (gw.current(), gw.current = null)
+      }), []), (0, XK.useEffect)((() => (aw(((KK, wK) => {
+        if (Kw) return !1;
+        const iK = Rw.current,
+          pK = Pw.current,
+          aK = pK ? (0, qK.u)(pK.docKey) : null;
+        if (!iK || !pK || qw.current !== pK.clientID || KK !== aK) return !1;
+        const AK = iK.state.doc.toString();
+        return AK !== wK && iK.dispatch({
           changes: {
             from: 0,
-            to: kh.length,
-            insert: bh
+            to: AK.length,
+            insert: wK
           }
         }), !0
       })), () => {
-        fb.current = null, wb.current = null, Vb(null)
-      })), [Vb, hb]);
-      const Nb = bh ? hb ? null : null !== Eh && void 0 !== Eh ? Eh : wh.h : Mb.d,
-        gb = kb(fb, Nb);
-      Zb(fb, Hh), (0, ih.h)("FormatCode", (() => {
-        if (!nb || !fb.current || hb) return;
+        Rw.current = null, qw.current = null, aw(null)
+      })), [aw, Kw]);
+      const dw = wK ? Kw ? null : null !== nK && void 0 !== nK ? nK : YK.d : nw.e,
+        fw = Aw(Rw, dw);
+      rw(Rw, jK), (0, IK.f)("FormatCode", (() => {
+        if (!Ww || !Rw.current || Kw) return;
         const {
-          lW: hh,
-          fsMap: Bh
-        } = nb, xh = hh.getSourceFile(ab).getFullText();
-        let Vh = 0;
-        if (bh && Mh)
-          for (const [bh, vh] of Object.entries(Mh)) bh !== (null !== Eh && void 0 !== Eh ? Eh : wh.h) && (Vh += vh.length);
-        const kh = function(hh, bh, Bh, xh, Vh) {
-          const kh = hh.languageService.getFormattingEditsForDocument(xh, hx);
-          if (!kh.length) return Qh.c.error("Code is already formatted.");
-          kh.sort(((hh, bh) => bh.span.start - hh.span.start));
-          let Oh = hh.getSourceFile(xh).getFullText();
-          for (const vh of kh) Oh = Oh.slice(0, vh.span.start) + vh.eZ + Oh.slice(vh.span.start + vh.span.length);
-          return Oh !== (Bh ? (0, Ch.n)(Oh, Vh) : (0, Ch.l)(Oh)) ? Qh.c.error("Formatting the code will go beyond the character limit.") : Qh.c.value(Oh)
-        }(hh, 0, bh, ab, Vh);
-        if (kh.isError()) return void Hh({
-          message: kh.asError().message,
+          kU: KK,
+          fsMap: iK
+        } = Ww, pK = KK.getSourceFile(Ow).getFullText();
+        let aK = 0;
+        if (wK && lK)
+          for (const [wK, VK] of Object.entries(lK)) wK !== (null !== nK && void 0 !== nK ? nK : YK.d) && (aK += VK.length);
+        const AK = function(KK, wK, iK, pK, aK) {
+          const AK = KK.languageService.getFormattingEditsForDocument(pK, pp);
+          if (!AK.length) return HK.c.error("Code is already formatted.");
+          AK.sort(((KK, wK) => wK.span.start - KK.span.start));
+          let XK = KK.getSourceFile(pK).getFullText();
+          for (const VK of AK) XK = XK.slice(0, VK.span.start) + VK.dr + XK.slice(VK.span.start + VK.span.length);
+          return XK !== (iK ? (0, gK.o)(XK, aK) : (0, gK.k)(XK)) ? HK.c.error("Formatting the code will go beyond the character limit.") : HK.c.value(XK)
+        }(KK, 0, wK, Ow, aK);
+        if (AK.isError()) return void jK({
+          message: AK.asError().message,
           type: "warning"
         });
-        const Oh = kh.getValue();
-        Oh && (fb.current.dispatch({
+        const XK = AK.getValue();
+        XK && (Rw.current.dispatch({
           changes: {
             from: 0,
-            to: xh.length,
-            insert: Oh
+            to: pK.length,
+            insert: XK
           },
           selection: {
-            anchor: Oh.length
+            anchor: XK.length
           }
-        }), SB(hh, ab, Oh), vh(Oh))
+        }), di(KK, Ow, XK), VK(XK))
       }));
-      const Fb = (0, Oh.useMemo)((() => {
-        if (!nb) return [];
+      const ew = (0, XK.useMemo)((() => {
+        if (!Ww) return [];
         const {
-          lW: hh,
-          fsMap: Bh
-        } = nb;
-        ! function(hh, bh, Bh, xh) {
-          if (hh.getSourceFile(Bh)) return;
-          const Vh = xh || "\n";
-          bh.set(Bh, Vh), hh.createFile(Bh, Vh)
-        }(hh, Bh, ab, (hb ? Qb.current : Yb.current) || "\n");
-        const Oh = bh && UB(hb ? null !== bb && void 0 !== bb ? bb : "index.ts" : Eh),
-          vh = [(0, Vh.e)({
+          kU: KK,
+          fsMap: iK
+        } = Ww;
+        ! function(KK, wK, iK, pK) {
+          if (KK.getSourceFile(iK)) return;
+          const aK = pK || "\n";
+          wK.set(iK, aK), KK.createFile(iK, aK)
+        }(KK, iK, Ow, (Kw ? hw.current : Hw.current) || "\n");
+        const XK = wK && ni(Kw ? null !== ww && void 0 !== ww ? ww : "index.ts" : nK),
+          VK = [(0, aK.e)({
             jsx: !1,
-            typescript: Oh
-          }), kh.h.highest(kh.d.domEventHandlers({
-            keydown: hh => (hh.stopPropagation(), !1)
-          })), kh.h.lowest(kh.d.domEventHandlers({
-            keydown: hh => "Escape" === hh.key && (ib.current(), !0)
-          })), (0, xh.b)({
-            override: [NB(hh, ab)],
-            addToOptions: [gB]
-          }), dh.r.fromClass(class {
-            constructor(hh) {
-              this.view = hh, this.timeout = null, this.scheduleParse()
+            typescript: XK
+          }), AK.c.highest(AK.b.domEventHandlers({
+            keydown: KK => (KK.stopPropagation(), !1)
+          })), AK.c.lowest(AK.b.domEventHandlers({
+            keydown: KK => "Escape" === KK.key && (Lw.current(), !0)
+          })), (0, pK.d)({
+            override: [ei(KK, Ow)],
+            addToOptions: [oi]
+          }), bK.k.fromClass(class {
+            constructor(KK) {
+              this.view = KK, this.timeout = null, this.scheduleParse()
             }
-            update(hh) {
-              (hh.docChanged || hh.viewportChanged) && this.scheduleParse()
+            update(KK) {
+              (KK.docChanged || KK.viewportChanged) && this.scheduleParse()
             }
             destroy() {
               null !== this.timeout && (clearTimeout(this.timeout), this.timeout = null)
@@ -1851,243 +1851,243 @@ export const modules = {
             scheduleParse() {
               null === this.timeout && (this.timeout = setTimeout((() => {
                 this.timeout = null;
-                const hh = this.view.viewport.to;
-                (0, qh.mb)(this.view.state, hh) || (0, qh.L)(this.view, hh, zh) || this.scheduleParse()
-              }), ch))
+                const KK = this.view.viewport.to;
+                (0, oK.bb)(this.view.state, KK) || (0, oK.H)(this.view, KK, FK) || this.scheduleParse()
+              }), ZK))
             }
-          }), ...uh, ...xb, kh.d.lineWrapping, kh.n.define({
-            create: EB(hh, yh, ab),
-            update(bh, Bh) {
-              const xh = Bh.effects.some((hh => hh.is(bx)));
-              return Bh.docChanged || Bh.selection || xh ? (SB(hh, ab, Bh.state.doc.toString()), EB(hh, yh, ab)(Bh.state)) : bh
+          }), ...BK, ...pw, AK.b.lineWrapping, AK.e.define({
+            create: wp(KK, mK, Ow),
+            update(wK, iK) {
+              const pK = iK.effects.some((KK => KK.is(ap)));
+              return iK.docChanged || iK.selection || pK ? (di(KK, Ow, iK.state.doc.toString()), wp(KK, mK, Ow)(iK.state)) : wK
             },
-            provide: hh => kh.z.computeN([hh], (bh => bh.field(hh)))
-          }), (0, kh.v)(uB(hh, ab)), (0, Xh.g)(AB(bh, hh, ab)), kh.r.fromClass(class {
-            constructor(hh) {
-              this.view = hh, this.searchPanel = null
+            provide: KK => AK.o.computeN([KK], (wK => wK.field(KK)))
+          }), (0, AK.m)(ip(KK, Ow)), (0, cK.e)(Bi(wK, KK, Ow)), AK.f.fromClass(class {
+            constructor(KK) {
+              this.view = KK, this.searchPanel = null
             }
-            update(hh) {
-              const bh = hh.view.dom.querySelector(".cm-search");
-              if (bh !== this.searchPanel) {
-                if (this.searchPanel = bh, !this.searchPanel) return;
-                this.searchPanel.addEventListener("keydown", (hh => {
-                  "Escape" === hh.key && (0, fh.e)(this.view), hh.stopPropagation()
+            update(KK) {
+              const wK = KK.view.dom.querySelector(".cm-search");
+              if (wK !== this.searchPanel) {
+                if (this.searchPanel = wK, !this.searchPanel) return;
+                this.searchPanel.addEventListener("keydown", (KK => {
+                  "Escape" === KK.key && (0, RK.c)(this.view), KK.stopPropagation()
                 }))
               }
             }
           })];
-        var Zh;
-        bh && !hb && Ib && vh.push((Zh = {
-          source: Nh.d,
+        var rK;
+        wK && !Kw && Dw && VK.push((rK = {
+          source: OK.c,
           now: Date.now,
-          translate: Kb,
-          plainWords: mb
-        }, [db.init((() => Jb(Zh))), Sb(Zh), sb(Zh)])), Ob && !hb && vh.push(BB(bh ? null !== Eh && void 0 !== Eh ? Eh : wh.h : Mb.d, vb)), Rb && !hb && vh.push(IB(bh ? null !== Eh && void 0 !== Eh ? Eh : wh.h : Mb.d, {
-          errors: Lb,
-          logs: pb
-        }, Rb));
-        const Rh = Xb.current;
-        if (Rh && !hb) {
-          vh.push(... function(hh, bh, Bh, xh, Vh) {
-            let kh = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
-            const Oh = (0, lh.A)(Bh),
-              vh = dh.r.fromClass(class {
-                constructor(hh) {
-                  this.view = hh, this.pushing = !1, this.pushTimeout = null, this.pushDelayTimeout = null, this.cursorTimeout = null, this.lastPushTime = 0, this.pulling = !1, this.pullPending = !1, this.lastCursorSent = 0, this.destroyed = !1, this.subToken = void 0, this.queuedRuns = [], this.runToken = void 0, this.subToken = Sh.i.subscribe("codeCollab", (hh => {
-                    hh.docKey === Oh && hh.type === lh.e.Updates && (hh.updates ? this.applyUpdates(hh.updates) : this.pull())
-                  })), this.runToken = Sh.i.subscribe("codeCollabRun", (hh => {
-                    hh.docKey === Oh && (this.queuedRuns.push({
-                      runId: hh.runId,
+          translate: uw,
+          plainWords: Yw
+        }, [Cw.init((() => Jw(rK))), Mw(rK), ow(rK)])), Xw && !Kw && VK.push(ai(wK ? null !== nK && void 0 !== nK ? nK : YK.d : nw.e, Vw)), Qw && !Kw && VK.push(Mi(wK ? null !== nK && void 0 !== nK ? nK : YK.d : nw.e, {
+          errors: Nw,
+          logs: bw
+        }, Qw));
+        const QK = Pw.current;
+        if (QK && !Kw) {
+          VK.push(... function(KK, wK, iK, pK, aK) {
+            let AK = !(arguments.length > 5 && void 0 !== arguments[5]) || arguments[5];
+            const XK = (0, qK.u)(iK),
+              VK = bK.k.fromClass(class {
+                constructor(KK) {
+                  this.view = KK, this.pushing = !1, this.pushTimeout = null, this.pushDelayTimeout = null, this.cursorTimeout = null, this.lastPushTime = 0, this.pulling = !1, this.pullPending = !1, this.lastCursorSent = 0, this.destroyed = !1, this.subToken = void 0, this.queuedRuns = [], this.runToken = void 0, this.subToken = JK.m.subscribe("codeCollab", (KK => {
+                    KK.docKey === XK && KK.type === qK.c.Updates && (KK.updates ? this.applyUpdates(KK.updates) : this.pull())
+                  })), this.runToken = JK.m.subscribe("codeCollabRun", (KK => {
+                    KK.docKey === XK && (this.queuedRuns.push({
+                      runId: KK.runId,
                       queuedAt: Date.now()
                     }), this.sendRuns())
                   })), this.pull()
                 }
                 sendRuns() {
-                  if ((0, Lh.k)(this.view.state).length > 0) return;
-                  const hh = Date.now() - Nh.c / 2;
+                  if ((0, hK.i)(this.view.state).length > 0) return;
+                  const KK = Date.now() - OK.b / 2;
                   for (const {
-                      runId: bh,
-                      queuedAt: Bh
+                      runId: wK,
+                      queuedAt: iK
                     }
-                    of this.queuedRuns) Bh >= hh && Ih.gameBridge.send("sendCodeCollab", {
-                    Zx: lh.b.Run,
-                    Rx: Oh,
-                    nx: bh
+                    of this.queuedRuns) iK >= KK && CK.gameBridge.send("sendCodeCollab", {
+                    Vp: qK.b.Run,
+                    rp: XK,
+                    Qp: wK
                   });
                   this.queuedRuns = []
                 }
-                applyUpdates(hh) {
-                  const bh = JSON.parse(hh).map((hh => ({
-                    clientID: hh.clientID,
-                    changes: ph.ChangeSet.fromJSON(hh.changes)
+                applyUpdates(KK) {
+                  const wK = JSON.parse(KK).map((KK => ({
+                    clientID: KK.clientID,
+                    changes: NK.ChangeSet.fromJSON(KK.changes)
                   })));
-                  bh.length > 0 && (this.view.dispatch((0, Lh.g)(this.view.state, bh)), Vh && Vh(this.view.state.doc.toString())), this.clearPushState(), this.push(), this.sendRuns()
+                  wK.length > 0 && (this.view.dispatch((0, hK.h)(this.view.state, wK)), aK && aK(this.view.state.doc.toString())), this.clearPushState(), this.push(), this.sendRuns()
                 }
                 clearPushState() {
                   this.pushing = !1, this.pushTimeout && (clearTimeout(this.pushTimeout), this.pushTimeout = null), this.pushDelayTimeout && (clearTimeout(this.pushDelayTimeout), this.pushDelayTimeout = null)
                 }
-                update(hh) {
-                  kh && (hh.docChanged && this.push(), this.sendCursor())
+                update(KK) {
+                  AK && (KK.docChanged && this.push(), this.sendCursor())
                 }
                 push() {
-                  const hh = (0, Lh.k)(this.view.state);
-                  if (this.pushing || !hh.length) return;
-                  const bh = Date.now() - this.lastPushTime;
-                  if (bh < sh) return void(this.pushDelayTimeout || (this.pushDelayTimeout = setTimeout((() => {
+                  const KK = (0, hK.i)(this.view.state);
+                  if (this.pushing || !KK.length) return;
+                  const wK = Date.now() - this.lastPushTime;
+                  if (wK < eK) return void(this.pushDelayTimeout || (this.pushDelayTimeout = setTimeout((() => {
                     this.pushDelayTimeout = null, this.push()
-                  }), sh - bh)));
+                  }), eK - wK)));
                   this.pushing = !0, this.lastPushTime = Date.now(), this.pushTimeout = setTimeout((() => {
                     this.clearPushState(), this.push()
-                  }), gh);
-                  const Bh = (0, Lh.d)(this.view.state),
-                    Vh = hh.map((hh => ({
-                      clientID: hh.clientID,
-                      changes: hh.changes.toJSON()
+                  }), dK);
+                  const iK = (0, hK.g)(this.view.state),
+                    aK = KK.map((KK => ({
+                      clientID: KK.clientID,
+                      changes: KK.changes.toJSON()
                     }))),
-                    kh = JSON.stringify(Vh);
-                  kh.length <= lh.i ? Ih.gameBridge.send("sendCodeCollab", {
-                    Zx: lh.b.Push,
-                    Rx: Oh,
-                    nx: Bh,
-                    Tx: kh
-                  }) : (0, ah.postJsonWithMetricsCookiesAndJsonResponse)(`${xh.gsUrl}/code/collab-push`, Jh.l["collab-push"].toBuffer({
-                    gameNameWithVariation: xh.gameNameWithVariation,
-                    lobbyName: xh.lobbyName,
-                    docKey: Oh,
-                    version: Bh,
-                    updates: kh
+                    AK = JSON.stringify(aK);
+                  AK.length <= qK.d ? CK.gameBridge.send("sendCodeCollab", {
+                    Vp: qK.b.Push,
+                    rp: XK,
+                    Qp: iK,
+                    vp: AK
+                  }) : (0, MK.postJsonWithMetricsCookiesAndJsonResponse)(`${pK.gsUrl}/code/collab-push`, DK.i["collab-push"].toBuffer({
+                    gameNameWithVariation: pK.gameNameWithVariation,
+                    lobbyName: pK.lobbyName,
+                    docKey: XK,
+                    version: iK,
+                    updates: AK
                   }), {
                     retries: 0
-                  }).catch((hh => {
-                    console.error("[CodeCollab] HTTP push failed", hh)
+                  }).catch((KK => {
+                    console.error("[CodeCollab] HTTP push failed", KK)
                   }))
                 }
                 pull() {
                   if (this.destroyed) return;
                   if (this.pulling) return void(this.pullPending = !0);
                   this.pulling = !0, this.pullPending = !1;
-                  const hh = (0, Lh.d)(this.view.state);
-                  (0, ah.postJsonWithMetricsCookiesAndJsonResponse)(`${xh.gsUrl}/code/collab-pull`, Jh.l["collab-pull"].toBuffer({
-                    gameNameWithVariation: xh.gameNameWithVariation,
-                    lobbyName: xh.lobbyName,
-                    docKey: Oh,
-                    fromVersion: hh
+                  const KK = (0, hK.g)(this.view.state);
+                  (0, MK.postJsonWithMetricsCookiesAndJsonResponse)(`${pK.gsUrl}/code/collab-pull`, DK.i["collab-pull"].toBuffer({
+                    gameNameWithVariation: pK.gameNameWithVariation,
+                    lobbyName: pK.lobbyName,
+                    docKey: XK,
+                    fromVersion: KK
                   }), {
                     retries: 1
-                  }).then((hh => {
-                    this.destroyed || (hh.fullDoc ? Sh.i.OW("codeCollabRejoin", {
-                      docKey: Oh,
-                      doc: hh.fullDoc,
-                      version: hh.version
-                    }) : this.applyUpdates(hh.updates))
-                  })).catch((hh => {
-                    console.error("[CodeCollab] Pull failed", hh)
+                  }).then((KK => {
+                    this.destroyed || (KK.fullDoc ? JK.m.OU("codeCollabRejoin", {
+                      docKey: XK,
+                      doc: KK.fullDoc,
+                      version: KK.version
+                    }) : this.applyUpdates(KK.updates))
+                  })).catch((KK => {
+                    console.error("[CodeCollab] Pull failed", KK)
                   })).finally((() => {
                     this.pulling = !1, this.pullPending && this.pull()
                   }))
                 }
                 sendCursor() {
-                  const hh = Date.now();
-                  if (hh - this.lastCursorSent < Fh) return void(this.cursorTimeout || (this.cursorTimeout = setTimeout((() => {
+                  const KK = Date.now();
+                  if (KK - this.lastCursorSent < fK) return void(this.cursorTimeout || (this.cursorTimeout = setTimeout((() => {
                     this.cursorTimeout = null, this.sendCursor()
-                  }), Fh)));
-                  this.lastCursorSent = hh;
-                  const bh = this.view.state.selection.main;
-                  Ih.gameBridge.send("sendCodeCollab", {
-                    Zx: lh.b.Cursor,
-                    Rx: Oh,
-                    mx: bh.anchor,
-                    wx: bh.head
+                  }), fK)));
+                  this.lastCursorSent = KK;
+                  const wK = this.view.state.selection.main;
+                  CK.gameBridge.send("sendCodeCollab", {
+                    Vp: qK.b.Cursor,
+                    rp: XK,
+                    Rp: wK.anchor,
+                    cp: wK.head
                   })
                 }
                 destroy() {
-                  this.destroyed = !0, Sh.i.unsubscribe(this.subToken), Sh.i.unsubscribe(this.runToken), this.clearPushState(), this.cursorTimeout && clearTimeout(this.cursorTimeout)
+                  this.destroyed = !0, JK.m.unsubscribe(this.subToken), JK.m.unsubscribe(this.runToken), this.clearPushState(), this.cursorTimeout && clearTimeout(this.cursorTimeout)
                 }
               });
-            return [(0, Lh.c)({
-              startVersion: hh,
-              clientID: bh
-            }), vh]
-          }(Wb, Tb, Rh.docKey, Rh.httpConfig, (hh => {
-            var bh;
-            null === (bh = tb.current) || void 0 === bh || bh.call(tb, hh)
-          }), Wh));
-          const hh = function(hh, bh) {
-            const Bh = (0, lh.A)(hh);
+            return [(0, hK.d)({
+              startVersion: KK,
+              clientID: wK
+            }), VK]
+          }(vw, sw, QK.docKey, QK.httpConfig, (KK => {
+            var wK;
+            null === (wK = tw.current) || void 0 === wK || wK.call(tw, KK)
+          }), vK));
+          const KK = function(KK, wK) {
+            const iK = (0, qK.u)(KK);
             return {
-              extensions: [rh],
-              connect(hh) {
-                if (bh) {
-                  const Bh = bh.map((hh => jh.of({
-                    playerId: hh.playerId,
-                    playerName: hh.playerName,
-                    colour: hh.colour,
-                    anchor: hh.anchor,
-                    head: hh.head,
+              extensions: [GK],
+              connect(KK) {
+                if (wK) {
+                  const iK = wK.map((KK => yK.of({
+                    playerId: KK.playerId,
+                    playerName: KK.playerName,
+                    colour: KK.colour,
+                    anchor: KK.anchor,
+                    head: KK.head,
                     lastMoved: Date.now()
                   })));
-                  Bh.length > 0 && hh.dispatch({
-                    effects: Bh
+                  iK.length > 0 && KK.dispatch({
+                    effects: iK
                   })
                 }
-                const xh = Sh.i.subscribe("codeCollab", (bh => {
-                    if (bh.docKey === Bh)
-                      if (bh.type === lh.e.RemoteCursor) hh.dispatch({
-                        effects: jh.of({
-                          playerId: bh.playerId,
-                          playerName: bh.playerName,
-                          colour: bh.colour,
-                          anchor: bh.anchor,
-                          head: bh.head,
+                const pK = JK.m.subscribe("codeCollab", (wK => {
+                    if (wK.docKey === iK)
+                      if (wK.type === qK.c.RemoteCursor) KK.dispatch({
+                        effects: yK.of({
+                          playerId: wK.playerId,
+                          playerName: wK.playerName,
+                          colour: wK.colour,
+                          anchor: wK.anchor,
+                          head: wK.head,
                           lastMoved: Date.now()
                         })
                       });
-                      else if (bh.type === lh.e.Presence) {
-                      const Bh = JSON.parse(bh.peers),
-                        xh = new Set(Bh.map((hh => hh.playerId))),
-                        Vh = hh.state.field(rh),
-                        kh = [];
-                      for (const [hh] of Vh.cursors) xh.has(hh) || kh.push(eh.of(hh));
-                      kh.length > 0 && hh.dispatch({
-                        effects: kh
+                      else if (wK.type === qK.c.Presence) {
+                      const iK = JSON.parse(wK.peers),
+                        pK = new Set(iK.map((KK => KK.playerId))),
+                        aK = KK.state.field(GK),
+                        AK = [];
+                      for (const [KK] of aK.cursors) pK.has(KK) || AK.push(zK.of(KK));
+                      AK.length > 0 && KK.dispatch({
+                        effects: AK
                       })
                     }
                   })),
-                  Vh = setInterval((() => {
-                    hh.dom.isConnected ? hh.dispatch({
-                      effects: Gh.of(Date.now())
-                    }) : clearInterval(Vh)
-                  }), Dh);
+                  aK = setInterval((() => {
+                    KK.dom.isConnected ? KK.dispatch({
+                      effects: SK.of(Date.now())
+                    }) : clearInterval(aK)
+                  }), xK);
                 return () => {
-                  Sh.i.unsubscribe(xh), clearInterval(Vh)
+                  JK.m.unsubscribe(pK), clearInterval(aK)
                 }
               }
             }
-          }(Rh.docKey, Rh.existingCursors);
-          vh.push(...hh.extensions), Cb.current = hh.connect
-        } else Cb.current = null;
-        return vh
-      }), [bh, nb, yh, Wb, Tb, ab, Eh, hb, bb, Wh, Ob, vb, Lb, pb, Ib, Rb]);
-      if (!nb || !Uh && !hb) return (0, sB.jsx)("div", {
+          }(QK.docKey, QK.existingCursors);
+          VK.push(...KK.extensions), Iw.current = KK.connect
+        } else Iw.current = null;
+        return VK
+      }), [wK, Ww, mK, vw, sw, Ow, nK, Kw, ww, vK, Xw, Vw, Nw, bw, Dw, Qw]);
+      if (!Ww || !EK && !Kw) return (0, Zi.jsx)("div", {
         className: "CodeEditorContent",
-        children: (0, sB.jsx)(Kh.c, {})
+        children: (0, Zi.jsx)(PK.e, {})
       });
-      const qb = hb ? `plugin-${hb}-${null!==bb&&void 0!==bb?bb:"index.ts"}` : Uh ? `collab-${Uh.clientID}` : `local-${bh}`;
-      return (0, sB.jsx)(kh.u, {
-        value: hb ? null !== Bb && void 0 !== Bb ? Bb : "" : Bh,
-        onChange: vh,
-        extensions: Fb,
+      const Fw = Kw ? `plugin-${Kw}-${null!==ww&&void 0!==ww?ww:"index.ts"}` : EK ? `collab-${EK.clientID}` : `local-${wK}`;
+      return (0, Zi.jsx)(AK.j, {
+        value: Kw ? null !== iw && void 0 !== iw ? iw : "" : iK,
+        onChange: VK,
+        extensions: ew,
         className: "CodeEditorContent",
-        theme: Ph ? Ab : "dark",
-        editable: Wh && !hb,
-        basicSetup: Bx,
-        onCreateEditor: hh => {
-          var bh;
-          fb.current = hh, wb.current = null !== (bh = null === Uh || void 0 === Uh ? void 0 : Uh.clientID) && void 0 !== bh ? bh : null, gb(hh), lb.current && lb.current(), Cb.current && (lb.current = Cb.current(hh))
+        theme: TK ? lw : "dark",
+        editable: vK && !Kw,
+        basicSetup: Ap,
+        onCreateEditor: KK => {
+          var wK;
+          Rw.current = KK, qw.current = null !== (wK = null === EK || void 0 === EK ? void 0 : EK.clientID) && void 0 !== wK ? wK : null, fw(KK), gw.current && gw.current(), Iw.current && (gw.current = Iw.current(KK))
         }
-      }, qb)
+      }, Fw)
     }
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const KK in modules) Object.freeze(modules[KK]);

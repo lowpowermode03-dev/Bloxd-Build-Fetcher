@@ -1,375 +1,375 @@
 (() => {
   (() => {
     if ("undefined" !== typeof __webpack_require__) {
-      var hh = __webpack_require__.u,
-        bh = __webpack_require__.e,
-        Bh = {},
-        xh = {};
-      __webpack_require__.u = function(bh) {
-        return hh(bh) + (Bh.hasOwnProperty(bh) ? "?" + Bh[bh] : "")
-      }, __webpack_require__.e = function(Vh) {
-        return bh(Vh).catch((function(bh) {
-          var kh = xh.hasOwnProperty(Vh) ? xh[Vh] : 4;
-          if (kh < 1) {
-            var Oh = hh(Vh);
-            if (bh.message = "Loading chunk " + Vh + " failed after 4 retries.\n(" + Oh + ")", bh.request = Oh, Bh[Vh] = "cache-bust=" + Date.now(), setTimeout((function() {
-                delete xh[Vh]
-              }), 0), "CSS_CHUNK_LOAD_FAILED" === bh.code) {
-              var vh = __webpack_require__.miniCssF(Vh);
-              bh.message = bh.message.replace("Loading chunk", "Loading CSS chunk").replace(Oh, vh), bh.request = vh, "function" === typeof reportError ? reportError(bh) : console.error(bh);
-              var Zh = [];
-              return __webpack_require__.f.j(Vh, Zh), Promise.all(Zh)
+      var KK = __webpack_require__.u,
+        wK = __webpack_require__.e,
+        iK = {},
+        pK = {};
+      __webpack_require__.u = function(wK) {
+        return KK(wK) + (iK.hasOwnProperty(wK) ? "?" + iK[wK] : "")
+      }, __webpack_require__.e = function(aK) {
+        return wK(aK).catch((function(wK) {
+          var AK = pK.hasOwnProperty(aK) ? pK[aK] : 4;
+          if (AK < 1) {
+            var XK = KK(aK);
+            if (wK.message = "Loading chunk " + aK + " failed after 4 retries.\n(" + XK + ")", wK.request = XK, iK[aK] = "cache-bust=" + Date.now(), setTimeout((function() {
+                delete pK[aK]
+              }), 0), "CSS_CHUNK_LOAD_FAILED" === wK.code) {
+              var VK = __webpack_require__.miniCssF(aK);
+              wK.message = wK.message.replace("Loading chunk", "Loading CSS chunk").replace(XK, VK), wK.request = VK, "function" === typeof reportError ? reportError(wK) : console.error(wK);
+              var rK = [];
+              return __webpack_require__.f.j(aK, rK), Promise.all(rK)
             }
-            throw bh
+            throw wK
           }
-          return new Promise((function(hh) {
-            var bh = 4 - kh + 1;
+          return new Promise((function(KK) {
+            var wK = 4 - AK + 1;
             setTimeout((function() {
-              var bh = "cache-bust=" + Date.now();
-              Bh[Vh] = bh, xh[Vh] = kh - 1, hh(__webpack_require__.e(Vh))
-            }), function(hh) {
-              return 500 * Math.pow(2, hh)
-            }(bh))
+              var wK = "cache-bust=" + Date.now();
+              iK[aK] = wK, pK[aK] = AK - 1, KK(__webpack_require__.e(aK))
+            }), function(KK) {
+              return 500 * Math.pow(2, KK)
+            }(wK))
           }))
         }))
       }
     }
   })();
 
-  function hh(hh) {
-    return hh instanceof Error ? hh.message : String(hh)
+  function KK(KK) {
+    return KK instanceof Error ? KK.message : String(KK)
   }
-  const bh = ArrayBuffer,
-    Bh = Uint8Array,
-    xh = Uint16Array,
-    Vh = Int16Array,
-    kh = Int32Array,
-    Oh = (hh, bh, xh) => {
-      if (Bh.prototype.slice) return Bh.prototype.slice.call(hh, bh, xh);
-      (null == bh || bh < 0) && (bh = 0), (null == xh || xh > hh.length) && (xh = hh.length);
-      const Vh = new Bh(xh - bh);
-      return Vh.set(hh.subarray(bh, xh)), Vh
+  const wK = ArrayBuffer,
+    iK = Uint8Array,
+    pK = Uint16Array,
+    aK = Int16Array,
+    AK = Int32Array,
+    XK = (KK, wK, pK) => {
+      if (iK.prototype.slice) return iK.prototype.slice.call(KK, wK, pK);
+      (null == wK || wK < 0) && (wK = 0), (null == pK || pK > KK.length) && (pK = KK.length);
+      const aK = new iK(pK - wK);
+      return aK.set(KK.subarray(wK, pK)), aK
     },
-    vh = (hh, bh, xh, Vh) => {
-      if (Bh.prototype.fill) return Bh.prototype.fill.call(hh, bh, xh, Vh);
-      for ((null == xh || xh < 0) && (xh = 0), (null == Vh || Vh > hh.length) && (Vh = hh.length); xh < Vh; ++xh) hh[xh] = bh;
-      return hh
+    VK = (KK, wK, pK, aK) => {
+      if (iK.prototype.fill) return iK.prototype.fill.call(KK, wK, pK, aK);
+      for ((null == pK || pK < 0) && (pK = 0), (null == aK || aK > KK.length) && (aK = KK.length); pK < aK; ++pK) KK[pK] = wK;
+      return KK
     },
-    Zh = ["invalid zstd data", "window size too large (>2046MB)", "invalid block type", "FSE accuracy too high", "match distance too far back", "unexpected EOF"],
-    Rh = (hh, bh, Bh) => {
-      const xh = new Error(bh || Zh[hh]);
-      if (xh.code = hh, Error.captureStackTrace && Error.captureStackTrace(xh, Rh), !Bh) throw xh;
-      return xh
+    rK = ["invalid zstd data", "window size too large (>2046MB)", "invalid block type", "FSE accuracy too high", "match distance too far back", "unexpected EOF"],
+    QK = (KK, wK, iK) => {
+      const pK = new Error(wK || rK[KK]);
+      if (pK.code = KK, Error.captureStackTrace && Error.captureStackTrace(pK, QK), !iK) throw pK;
+      return pK
     },
-    nh = (hh, bh, Bh) => {
-      let xh = 0,
-        Vh = 0;
-      for (; xh < Bh; ++xh) Vh |= hh[bh++] << (xh << 3);
-      return Vh
+    WK = (KK, wK, iK) => {
+      let pK = 0,
+        aK = 0;
+      for (; pK < iK; ++pK) aK |= KK[wK++] << (pK << 3);
+      return aK
     },
-    oh = (hh, bh) => {
-      const xh = hh[0] | hh[1] << 8 | hh[2] << 16;
-      if (3126568 == xh && 253 == hh[3]) {
-        const xh = hh[4],
-          Vh = xh >> 5 & 1,
-          Oh = xh >> 2 & 1,
-          vh = 3 & xh,
-          Zh = xh >> 6;
-        8 & xh && Rh(0);
-        let oh = 6 - Vh;
-        const Wh = 3 == vh ? 4 : vh,
-          Th = nh(hh, oh, Wh);
-        oh += Wh;
-        const Hh = Zh ? 1 << Zh : Vh,
-          th = nh(hh, oh, Hh) + (1 == Zh && 256);
-        let fh = th;
-        if (!Vh) {
-          const bh = 1 << 10 + (hh[5] >> 3);
-          fh = bh + (bh >> 3) * (7 & hh[5])
+    UK = (KK, wK) => {
+      const pK = KK[0] | KK[1] << 8 | KK[2] << 16;
+      if (3126568 == pK && 253 == KK[3]) {
+        const pK = KK[4],
+          aK = pK >> 5 & 1,
+          XK = pK >> 2 & 1,
+          VK = 3 & pK,
+          rK = pK >> 6;
+        8 & pK && QK(0);
+        let UK = 6 - aK;
+        const vK = 3 == VK ? 4 : VK,
+          sK = WK(KK, UK, vK);
+        UK += vK;
+        const jK = rK ? 1 << rK : aK,
+          tK = WK(KK, UK, jK) + (1 == rK && 256);
+        let RK = tK;
+        if (!aK) {
+          const wK = 1 << 10 + (KK[5] >> 3);
+          RK = wK + (wK >> 3) * (7 & KK[5])
         }
-        fh > 2145386496 && Rh(1);
-        const Xh = new Bh((1 == bh ? th || fh : bh ? 0 : fh) + 12);
-        return Xh[0] = 1, Xh[4] = 4, Xh[8] = 8, {
-          b: oh + Hh,
+        RK > 2145386496 && QK(1);
+        const cK = new iK((1 == wK ? tK || RK : wK ? 0 : RK) + 12);
+        return cK[0] = 1, cK[4] = 4, cK[8] = 8, {
+          b: UK + jK,
           y: 0,
           l: 0,
-          d: Th,
-          w: bh && 1 != bh ? bh : Xh.subarray(12),
-          e: fh,
-          o: new kh(Xh.buffer, 0, 3),
-          u: th,
-          c: Oh,
-          m: Math.min(131072, fh)
+          d: sK,
+          w: wK && 1 != wK ? wK : cK.subarray(12),
+          e: RK,
+          o: new AK(cK.buffer, 0, 3),
+          u: tK,
+          c: XK,
+          m: Math.min(131072, RK)
         }
       }
-      if (25481893 == (xh >> 4 | hh[3] << 20)) return 8 + (((Vh = hh)[Oh = 4] | Vh[Oh + 1] << 8 | Vh[Oh + 2] << 16 | Vh[Oh + 3] << 24) >>> 0);
-      var Vh, Oh;
-      Rh(0)
+      if (25481893 == (pK >> 4 | KK[3] << 20)) return 8 + (((aK = KK)[XK = 4] | aK[XK + 1] << 8 | aK[XK + 2] << 16 | aK[XK + 3] << 24) >>> 0);
+      var aK, XK;
+      QK(0)
     },
-    Wh = hh => {
-      let bh = 0;
-      for (; 1 << bh <= hh; ++bh);
-      return bh - 1
+    vK = KK => {
+      let wK = 0;
+      for (; 1 << wK <= KK; ++wK);
+      return wK - 1
     },
-    Th = (hh, kh, Oh) => {
-      let vh = 4 + (kh << 3);
-      const Zh = 5 + (15 & hh[kh]);
-      Zh > Oh && Rh(3);
-      const nh = 1 << Zh;
-      let oh = nh,
-        Th = -1,
-        Hh = -1,
-        th = -1,
-        fh = nh;
-      const Xh = new bh(512 + (nh << 2)),
-        Kh = new Vh(Xh, 0, 256),
-        mh = new xh(Xh, 0, 256),
-        wh = new xh(Xh, 512, nh),
-        lh = 512 + (nh << 1),
-        Ch = new Bh(Xh, lh, nh),
-        ih = new Bh(Xh, lh + nh);
-      for (; Th < 255 && oh > 0;) {
-        const bh = Wh(oh + 1),
-          Bh = vh >> 3,
-          xh = (1 << bh + 1) - 1;
-        let Vh = (hh[Bh] | hh[Bh + 1] << 8 | hh[Bh + 2] << 16) >> (7 & vh) & xh;
-        const kh = (1 << bh) - 1,
-          Oh = xh - oh - 1,
-          Zh = Vh & kh;
-        if (Zh < Oh ? (vh += bh, Vh = Zh) : (vh += bh + 1, Vh > kh && (Vh -= Oh)), Kh[++Th] = --Vh, -1 == Vh ? (oh += Vh, Ch[--fh] = Th) : oh -= Vh, !Vh)
+    sK = (KK, AK, XK) => {
+      let VK = 4 + (AK << 3);
+      const rK = 5 + (15 & KK[AK]);
+      rK > XK && QK(3);
+      const WK = 1 << rK;
+      let UK = WK,
+        sK = -1,
+        jK = -1,
+        tK = -1,
+        RK = WK;
+      const cK = new wK(512 + (WK << 2)),
+        PK = new aK(cK, 0, 256),
+        uK = new pK(cK, 0, 256),
+        YK = new pK(cK, 512, WK),
+        qK = 512 + (WK << 1),
+        gK = new iK(cK, qK, WK),
+        IK = new iK(cK, qK + WK);
+      for (; sK < 255 && UK > 0;) {
+        const wK = vK(UK + 1),
+          iK = VK >> 3,
+          pK = (1 << wK + 1) - 1;
+        let aK = (KK[iK] | KK[iK + 1] << 8 | KK[iK + 2] << 16) >> (7 & VK) & pK;
+        const AK = (1 << wK) - 1,
+          XK = pK - UK - 1,
+          rK = aK & AK;
+        if (rK < XK ? (VK += wK, aK = rK) : (VK += wK + 1, aK > AK && (aK -= XK)), PK[++sK] = --aK, -1 == aK ? (UK += aK, gK[--RK] = sK) : UK -= aK, !aK)
           do {
-            const bh = vh >> 3;
-            Hh = (hh[bh] | hh[bh + 1] << 8) >> (7 & vh) & 3, vh += 2, Th += Hh
-          } while (3 == Hh)
-      }(Th > 255 || oh) && Rh(0);
-      let Yh = 0;
-      const Qh = (nh >> 1) + (nh >> 3) + 3,
-        Lh = nh - 1;
-      for (let bh = 0; bh <= Th; ++bh) {
-        const hh = Kh[bh];
-        if (hh < 1) mh[bh] = -hh;
+            const wK = VK >> 3;
+            jK = (KK[wK] | KK[wK + 1] << 8) >> (7 & VK) & 3, VK += 2, sK += jK
+          } while (3 == jK)
+      }(sK > 255 || UK) && QK(0);
+      let LK = 0;
+      const HK = (WK >> 1) + (WK >> 3) + 3,
+        hK = WK - 1;
+      for (let wK = 0; wK <= sK; ++wK) {
+        const KK = PK[wK];
+        if (KK < 1) uK[wK] = -KK;
         else
-          for (th = 0; th < hh; ++th) {
-            Ch[Yh] = bh;
+          for (tK = 0; tK < KK; ++tK) {
+            gK[LK] = wK;
             do {
-              Yh = Yh + Qh & Lh
-            } while (Yh >= fh)
+              LK = LK + HK & hK
+            } while (LK >= RK)
           }
       }
-      for (Yh && Rh(0), th = 0; th < nh; ++th) {
-        const hh = mh[Ch[th]]++,
-          bh = ih[th] = Zh - Wh(hh);
-        wh[th] = (hh << bh) - nh
+      for (LK && QK(0), tK = 0; tK < WK; ++tK) {
+        const KK = uK[gK[tK]]++,
+          wK = IK[tK] = rK - vK(KK);
+        YK[tK] = (KK << wK) - WK
       }
-      return [vh + 7 >> 3, {
-        b: Zh,
-        s: Ch,
-        n: ih,
-        t: wh
+      return [VK + 7 >> 3, {
+        b: rK,
+        s: gK,
+        n: IK,
+        t: YK
       }]
     },
-    Hh = Th(new Bh([81, 16, 99, 140, 49, 198, 24, 99, 12, 33, 196, 24, 99, 102, 102, 134, 70, 146, 4]), 0, 6)[1],
-    th = Th(new Bh([33, 20, 196, 24, 99, 140, 33, 132, 16, 66, 8, 33, 132, 16, 66, 8, 33, 68, 68, 68, 68, 68, 68, 68, 68, 36, 9]), 0, 6)[1],
-    fh = Th(new Bh([32, 132, 16, 66, 102, 70, 68, 68, 68, 68, 36, 73, 2]), 0, 5)[1],
-    Xh = (hh, bh) => {
-      const Bh = hh.length,
-        xh = new kh(Bh);
-      for (let Vh = 0; Vh < Bh; ++Vh) xh[Vh] = bh, bh += 1 << hh[Vh];
-      return xh
+    jK = sK(new iK([81, 16, 99, 140, 49, 198, 24, 99, 12, 33, 196, 24, 99, 102, 102, 134, 70, 146, 4]), 0, 6)[1],
+    tK = sK(new iK([33, 20, 196, 24, 99, 140, 33, 132, 16, 66, 8, 33, 132, 16, 66, 8, 33, 68, 68, 68, 68, 68, 68, 68, 68, 36, 9]), 0, 6)[1],
+    RK = sK(new iK([32, 132, 16, 66, 102, 70, 68, 68, 68, 68, 36, 73, 2]), 0, 5)[1],
+    cK = (KK, wK) => {
+      const iK = KK.length,
+        pK = new AK(iK);
+      for (let aK = 0; aK < iK; ++aK) pK[aK] = wK, wK += 1 << KK[aK];
+      return pK
     },
-    Kh = new Bh(new kh([0, 0, 0, 0, 16843009, 50528770, 134678020, 202050057, 269422093]).buffer, 0, 36),
-    mh = Xh(Kh, 0),
-    wh = new Bh(new kh([0, 0, 0, 0, 0, 0, 0, 0, 16843009, 50528770, 117769220, 185207048, 252579084, 16]).buffer, 0, 53),
-    lh = Xh(wh, 3),
-    Ch = (hh, bh, Bh) => {
-      const xh = hh.length,
-        Vh = bh.length,
-        kh = hh[xh - 1],
-        Oh = (1 << Bh.b) - 1,
-        vh = -Bh.b;
-      kh || Rh(0);
-      let Zh = 0,
-        nh = Bh.b,
-        oh = (xh << 3) - 8 + Wh(kh) - nh,
-        Th = -1;
-      for (; oh > vh && Th < Vh;) {
-        const xh = oh >> 3;
-        Zh = (Zh << nh | (hh[xh] | hh[xh + 1] << 8 | hh[xh + 2] << 16) >> (7 & oh)) & Oh, bh[++Th] = Bh.s[Zh], oh -= nh = Bh.n[Zh]
+    PK = new iK(new AK([0, 0, 0, 0, 16843009, 50528770, 134678020, 202050057, 269422093]).buffer, 0, 36),
+    uK = cK(PK, 0),
+    YK = new iK(new AK([0, 0, 0, 0, 0, 0, 0, 0, 16843009, 50528770, 117769220, 185207048, 252579084, 16]).buffer, 0, 53),
+    qK = cK(YK, 3),
+    gK = (KK, wK, iK) => {
+      const pK = KK.length,
+        aK = wK.length,
+        AK = KK[pK - 1],
+        XK = (1 << iK.b) - 1,
+        VK = -iK.b;
+      AK || QK(0);
+      let rK = 0,
+        WK = iK.b,
+        UK = (pK << 3) - 8 + vK(AK) - WK,
+        sK = -1;
+      for (; UK > VK && sK < aK;) {
+        const pK = UK >> 3;
+        rK = (rK << WK | (KK[pK] | KK[pK + 1] << 8 | KK[pK + 2] << 16) >> (7 & UK)) & XK, wK[++sK] = iK.s[rK], UK -= WK = iK.n[rK]
       }
-      oh == vh && Th + 1 == Vh || Rh(0)
+      UK == VK && sK + 1 == aK || QK(0)
     },
-    ih = (hh, bh, Bh) => {
-      let xh = 6;
-      const Vh = bh.length + 3 >> 2,
-        kh = Vh << 1,
-        Oh = Vh + kh;
-      Ch(hh.subarray(xh, xh += hh[0] | hh[1] << 8), bh.subarray(0, Vh), Bh), Ch(hh.subarray(xh, xh += hh[2] | hh[3] << 8), bh.subarray(Vh, kh), Bh), Ch(hh.subarray(xh, xh += hh[4] | hh[5] << 8), bh.subarray(kh, Oh), Bh), Ch(hh.subarray(xh), bh.subarray(Oh), Bh)
+    IK = (KK, wK, iK) => {
+      let pK = 6;
+      const aK = wK.length + 3 >> 2,
+        AK = aK << 1,
+        XK = aK + AK;
+      gK(KK.subarray(pK, pK += KK[0] | KK[1] << 8), wK.subarray(0, aK), iK), gK(KK.subarray(pK, pK += KK[2] | KK[3] << 8), wK.subarray(aK, AK), iK), gK(KK.subarray(pK, pK += KK[4] | KK[5] << 8), wK.subarray(AK, XK), iK), gK(KK.subarray(pK), wK.subarray(XK), iK)
     },
-    Yh = (hh, bh, Vh) => {
-      let kh = bh.b;
-      const Zh = hh[kh],
-        nh = Zh >> 1 & 3;
-      bh.l = 1 & Zh;
-      const oh = Zh >> 3 | hh[kh + 1] << 5 | hh[kh + 2] << 13,
-        Xh = (kh += 3) + oh;
-      if (1 == nh) {
-        if (kh >= hh.length) return;
-        return bh.b = kh + 1, Vh ? (vh(Vh, hh[kh], bh.y, bh.y += oh), Vh) : vh(new Bh(oh), hh[kh])
+    LK = (KK, wK, aK) => {
+      let AK = wK.b;
+      const rK = KK[AK],
+        WK = rK >> 1 & 3;
+      wK.l = 1 & rK;
+      const UK = rK >> 3 | KK[AK + 1] << 5 | KK[AK + 2] << 13,
+        cK = (AK += 3) + UK;
+      if (1 == WK) {
+        if (AK >= KK.length) return;
+        return wK.b = AK + 1, aK ? (VK(aK, KK[AK], wK.y, wK.y += UK), aK) : VK(new iK(UK), KK[AK])
       }
-      if (!(Xh > hh.length)) {
-        if (0 == nh) return bh.b = Xh, Vh ? (Vh.set(hh.subarray(kh, Xh), bh.y), bh.y += oh, Vh) : Oh(hh, kh, Xh);
-        if (2 == nh) {
-          const Zh = hh[kh],
-            nh = 3 & Zh,
-            oh = Zh >> 2 & 3;
-          let Yh = Zh >> 4,
-            Qh = 0,
-            Lh = 0;
-          nh < 2 ? 1 & oh ? Yh |= hh[++kh] << 4 | (2 & oh && hh[++kh] << 12) : Yh = Zh >> 3 : (Lh = oh, oh < 2 ? (Yh |= (63 & hh[++kh]) << 4, Qh = hh[kh] >> 6 | hh[++kh] << 2) : 2 == oh ? (Yh |= hh[++kh] << 4 | (3 & hh[++kh]) << 12, Qh = hh[kh] >> 2 | hh[++kh] << 6) : (Yh |= hh[++kh] << 4 | (63 & hh[++kh]) << 12, Qh = hh[kh] >> 6 | hh[++kh] << 2 | hh[++kh] << 10)), ++kh;
-          let ph = Vh ? Vh.subarray(bh.y, bh.y + bh.m) : new Bh(bh.m),
-            dh = ph.length - Yh;
-          if (dh < 0 && Rh(0), 0 == nh) ph.set(hh.subarray(kh, kh += Yh), dh);
-          else if (1 == nh) vh(ph, hh[kh++], dh);
+      if (!(cK > KK.length)) {
+        if (0 == WK) return wK.b = cK, aK ? (aK.set(KK.subarray(AK, cK), wK.y), wK.y += UK, aK) : XK(KK, AK, cK);
+        if (2 == WK) {
+          const rK = KK[AK],
+            WK = 3 & rK,
+            UK = rK >> 2 & 3;
+          let LK = rK >> 4,
+            HK = 0,
+            hK = 0;
+          WK < 2 ? 1 & UK ? LK |= KK[++AK] << 4 | (2 & UK && KK[++AK] << 12) : LK = rK >> 3 : (hK = UK, UK < 2 ? (LK |= (63 & KK[++AK]) << 4, HK = KK[AK] >> 6 | KK[++AK] << 2) : 2 == UK ? (LK |= KK[++AK] << 4 | (3 & KK[++AK]) << 12, HK = KK[AK] >> 2 | KK[++AK] << 6) : (LK |= KK[++AK] << 4 | (63 & KK[++AK]) << 12, HK = KK[AK] >> 6 | KK[++AK] << 2 | KK[++AK] << 10)), ++AK;
+          let NK = aK ? aK.subarray(wK.y, wK.y + wK.m) : new iK(wK.m),
+            bK = NK.length - LK;
+          if (bK < 0 && QK(0), 0 == WK) NK.set(KK.subarray(AK, AK += LK), bK);
+          else if (1 == WK) VK(NK, KK[AK++], bK);
           else {
-            let Vh = bh.h;
-            if (2 == nh) {
-              const Oh = ((hh, bh) => {
-                let Vh = 0,
-                  kh = -1;
-                const Oh = new Bh(292),
-                  Zh = hh[bh],
-                  nh = Oh.subarray(0, 256),
-                  oh = Oh.subarray(256, 268),
-                  Hh = new xh(Oh.buffer, 268);
-                if (Zh < 128) {
-                  const [Bh, xh] = Th(hh, bh + 1, 6), Vh = Bh << 3, Oh = hh[bh += Zh];
-                  Oh || Rh(0);
-                  let vh = 0,
-                    oh = 0,
-                    Hh = xh.b,
-                    th = Hh,
-                    fh = (++bh << 3) - 8 + Wh(Oh);
-                  for (; kh > 254 && Rh(0), fh -= Hh, !(fh < Vh);) {
-                    let bh = fh >> 3;
-                    if (vh += (hh[bh] | hh[bh + 1] << 8) >> (7 & fh) & (1 << Hh) - 1, nh[++kh] = xh.s[vh], fh -= th, fh < Vh) break;
-                    bh = fh >> 3, oh += (hh[bh] | hh[bh + 1] << 8) >> (7 & fh) & (1 << th) - 1, nh[++kh] = xh.s[oh], Hh = xh.n[vh], vh = xh.t[vh], th = xh.n[oh], oh = xh.t[oh]
-                  }++kh > 255 && Rh(0)
+            let aK = wK.h;
+            if (2 == WK) {
+              const XK = ((KK, wK) => {
+                let aK = 0,
+                  AK = -1;
+                const XK = new iK(292),
+                  rK = KK[wK],
+                  WK = XK.subarray(0, 256),
+                  UK = XK.subarray(256, 268),
+                  jK = new pK(XK.buffer, 268);
+                if (rK < 128) {
+                  const [iK, pK] = sK(KK, wK + 1, 6), aK = iK << 3, XK = KK[wK += rK];
+                  XK || QK(0);
+                  let VK = 0,
+                    UK = 0,
+                    jK = pK.b,
+                    tK = jK,
+                    RK = (++wK << 3) - 8 + vK(XK);
+                  for (; AK > 254 && QK(0), RK -= jK, !(RK < aK);) {
+                    let wK = RK >> 3;
+                    if (VK += (KK[wK] | KK[wK + 1] << 8) >> (7 & RK) & (1 << jK) - 1, WK[++AK] = pK.s[VK], RK -= tK, RK < aK) break;
+                    wK = RK >> 3, UK += (KK[wK] | KK[wK + 1] << 8) >> (7 & RK) & (1 << tK) - 1, WK[++AK] = pK.s[UK], jK = pK.n[VK], VK = pK.t[VK], tK = pK.n[UK], UK = pK.t[UK]
+                  }++AK > 255 && QK(0)
                 } else {
-                  for (kh = Zh - 127; Vh < kh; Vh += 2) {
-                    const Bh = hh[++bh];
-                    nh[Vh] = Bh >> 4, nh[Vh + 1] = 15 & Bh
-                  }++bh
+                  for (AK = rK - 127; aK < AK; aK += 2) {
+                    const iK = KK[++wK];
+                    WK[aK] = iK >> 4, WK[aK + 1] = 15 & iK
+                  }++wK
                 }
-                let th = 0;
-                for (Vh = 0; Vh < kh; ++Vh) {
-                  const hh = nh[Vh];
-                  hh > 11 && Rh(0), th += hh && 1 << hh - 1
+                let tK = 0;
+                for (aK = 0; aK < AK; ++aK) {
+                  const KK = WK[aK];
+                  KK > 11 && QK(0), tK += KK && 1 << KK - 1
                 }
-                const fh = Wh(th) + 1,
-                  Xh = 1 << fh,
-                  Kh = Xh - th;
-                for (Kh & Kh - 1 && Rh(0), nh[kh++] = Wh(Kh) + 1, Vh = 0; Vh < kh; ++Vh) {
-                  const hh = nh[Vh];
-                  ++oh[nh[Vh] = hh && fh + 1 - hh]
+                const RK = vK(tK) + 1,
+                  cK = 1 << RK,
+                  PK = cK - tK;
+                for (PK & PK - 1 && QK(0), WK[AK++] = vK(PK) + 1, aK = 0; aK < AK; ++aK) {
+                  const KK = WK[aK];
+                  ++UK[WK[aK] = KK && RK + 1 - KK]
                 }
-                const mh = new Bh(Xh << 1),
-                  wh = mh.subarray(0, Xh),
-                  lh = mh.subarray(Xh);
-                for (Hh[fh] = 0, Vh = fh; Vh > 0; --Vh) {
-                  const hh = Hh[Vh];
-                  vh(lh, Vh, hh, Hh[Vh - 1] = hh + oh[Vh] * (1 << fh - Vh))
+                const uK = new iK(cK << 1),
+                  YK = uK.subarray(0, cK),
+                  qK = uK.subarray(cK);
+                for (jK[RK] = 0, aK = RK; aK > 0; --aK) {
+                  const KK = jK[aK];
+                  VK(qK, aK, KK, jK[aK - 1] = KK + UK[aK] * (1 << RK - aK))
                 }
-                for (Hh[0] != Xh && Rh(0), Vh = 0; Vh < kh; ++Vh) {
-                  const hh = nh[Vh];
-                  if (hh) {
-                    const bh = Hh[hh];
-                    vh(wh, Vh, bh, Hh[hh] = bh + (1 << fh - hh))
+                for (jK[0] != cK && QK(0), aK = 0; aK < AK; ++aK) {
+                  const KK = WK[aK];
+                  if (KK) {
+                    const wK = jK[KK];
+                    VK(YK, aK, wK, jK[KK] = wK + (1 << RK - KK))
                   }
                 }
-                return [bh, {
-                  n: lh,
-                  b: fh,
-                  s: wh
+                return [wK, {
+                  n: qK,
+                  b: RK,
+                  s: YK
                 }]
-              })(hh, kh);
-              Qh += kh - (kh = Oh[0]), bh.h = Vh = Oh[1]
-            } else Vh || Rh(0);
-            (Lh ? ih : Ch)(hh.subarray(kh, kh += Qh), ph.subarray(dh), Vh)
+              })(KK, AK);
+              HK += AK - (AK = XK[0]), wK.h = aK = XK[1]
+            } else aK || QK(0);
+            (hK ? IK : gK)(KK.subarray(AK, AK += HK), NK.subarray(bK), aK)
           }
-          let Ih = hh[kh++];
-          if (Ih) {
-            255 == Ih ? Ih = 32512 + (hh[kh++] | hh[kh++] << 8) : Ih > 127 && (Ih = Ih - 128 << 8 | hh[kh++]);
-            const vh = hh[kh++];
-            3 & vh && Rh(0);
-            const Zh = [th, fh, Hh];
-            for (let Vh = 2; Vh > -1; --Vh) {
-              const Oh = vh >> 2 + (Vh << 1) & 3;
-              if (1 == Oh) {
-                const bh = new Bh([0, 0, hh[kh++]]);
-                Zh[Vh] = {
-                  s: bh.subarray(2, 3),
-                  n: bh.subarray(0, 1),
-                  t: new xh(bh.buffer, 0, 1),
+          let CK = KK[AK++];
+          if (CK) {
+            255 == CK ? CK = 32512 + (KK[AK++] | KK[AK++] << 8) : CK > 127 && (CK = CK - 128 << 8 | KK[AK++]);
+            const VK = KK[AK++];
+            3 & VK && QK(0);
+            const rK = [tK, RK, jK];
+            for (let aK = 2; aK > -1; --aK) {
+              const XK = VK >> 2 + (aK << 1) & 3;
+              if (1 == XK) {
+                const wK = new iK([0, 0, KK[AK++]]);
+                rK[aK] = {
+                  s: wK.subarray(2, 3),
+                  n: wK.subarray(0, 1),
+                  t: new pK(wK.buffer, 0, 1),
                   b: 0
                 }
-              } else 2 == Oh ? [kh, Zh[Vh]] = Th(hh, kh, 9 - (1 & Vh)) : 3 == Oh && (bh.t || Rh(0), Zh[Vh] = bh.t[Vh])
+              } else 2 == XK ? [AK, rK[aK]] = sK(KK, AK, 9 - (1 & aK)) : 3 == XK && (wK.t || QK(0), rK[aK] = wK.t[aK])
             }
-            const [nh, oh, Ch] = bh.t = Zh, ih = hh[Xh - 1];
-            ih || Rh(0);
-            let Yh = (Xh << 3) - 8 + Wh(ih) - Ch.b,
-              Qh = Yh >> 3,
-              Lh = 0,
-              Jh = (hh[Qh] | hh[Qh + 1] << 8) >> (7 & Yh) & (1 << Ch.b) - 1;
-            Qh = (Yh -= oh.b) >> 3;
-            let Sh = (hh[Qh] | hh[Qh + 1] << 8) >> (7 & Yh) & (1 << oh.b) - 1;
-            Qh = (Yh -= nh.b) >> 3;
-            let ah = (hh[Qh] | hh[Qh + 1] << 8) >> (7 & Yh) & (1 << nh.b) - 1;
-            for (++Ih; --Ih;) {
-              const Bh = Ch.s[Jh],
-                xh = Ch.n[Jh],
-                Vh = nh.s[ah],
-                kh = nh.n[ah],
-                Oh = oh.s[Sh],
-                vh = oh.n[Sh];
-              Qh = (Yh -= Oh) >> 3;
-              const Zh = 1 << Oh;
-              let Wh = Zh + ((hh[Qh] | hh[Qh + 1] << 8 | hh[Qh + 2] << 16 | hh[Qh + 3] << 24) >>> (7 & Yh) & Zh - 1);
-              Qh = (Yh -= wh[Vh]) >> 3;
-              let Th = lh[Vh] + ((hh[Qh] | hh[Qh + 1] << 8 | hh[Qh + 2] << 16) >> (7 & Yh) & (1 << wh[Vh]) - 1);
-              Qh = (Yh -= Kh[Bh]) >> 3;
-              const Hh = mh[Bh] + ((hh[Qh] | hh[Qh + 1] << 8 | hh[Qh + 2] << 16) >> (7 & Yh) & (1 << Kh[Bh]) - 1);
-              if ((Yh < 0 || dh + Hh > ph.length || Lh + Hh + Th > ph.length) && Rh(0), Qh = (Yh -= xh) >> 3, Jh = Ch.t[Jh] + ((hh[Qh] | hh[Qh + 1] << 8) >> (7 & Yh) & (1 << xh) - 1), Qh = (Yh -= kh) >> 3, ah = nh.t[ah] + ((hh[Qh] | hh[Qh + 1] << 8) >> (7 & Yh) & (1 << kh) - 1), Qh = (Yh -= vh) >> 3, Sh = oh.t[Sh] + ((hh[Qh] | hh[Qh + 1] << 8) >> (7 & Yh) & (1 << vh) - 1), Wh > 3) bh.o[2] = bh.o[1], bh.o[1] = bh.o[0], bh.o[0] = Wh -= 3;
+            const [WK, UK, gK] = wK.t = rK, IK = KK[cK - 1];
+            IK || QK(0);
+            let LK = (cK << 3) - 8 + vK(IK) - gK.b,
+              HK = LK >> 3,
+              hK = 0,
+              DK = (KK[HK] | KK[HK + 1] << 8) >> (7 & LK) & (1 << gK.b) - 1;
+            HK = (LK -= UK.b) >> 3;
+            let JK = (KK[HK] | KK[HK + 1] << 8) >> (7 & LK) & (1 << UK.b) - 1;
+            HK = (LK -= WK.b) >> 3;
+            let MK = (KK[HK] | KK[HK + 1] << 8) >> (7 & LK) & (1 << WK.b) - 1;
+            for (++CK; --CK;) {
+              const iK = gK.s[DK],
+                pK = gK.n[DK],
+                aK = WK.s[MK],
+                AK = WK.n[MK],
+                XK = UK.s[JK],
+                VK = UK.n[JK];
+              HK = (LK -= XK) >> 3;
+              const rK = 1 << XK;
+              let vK = rK + ((KK[HK] | KK[HK + 1] << 8 | KK[HK + 2] << 16 | KK[HK + 3] << 24) >>> (7 & LK) & rK - 1);
+              HK = (LK -= YK[aK]) >> 3;
+              let sK = qK[aK] + ((KK[HK] | KK[HK + 1] << 8 | KK[HK + 2] << 16) >> (7 & LK) & (1 << YK[aK]) - 1);
+              HK = (LK -= PK[iK]) >> 3;
+              const jK = uK[iK] + ((KK[HK] | KK[HK + 1] << 8 | KK[HK + 2] << 16) >> (7 & LK) & (1 << PK[iK]) - 1);
+              if ((LK < 0 || bK + jK > NK.length || hK + jK + sK > NK.length) && QK(0), HK = (LK -= pK) >> 3, DK = gK.t[DK] + ((KK[HK] | KK[HK + 1] << 8) >> (7 & LK) & (1 << pK) - 1), HK = (LK -= AK) >> 3, MK = WK.t[MK] + ((KK[HK] | KK[HK + 1] << 8) >> (7 & LK) & (1 << AK) - 1), HK = (LK -= VK) >> 3, JK = UK.t[JK] + ((KK[HK] | KK[HK + 1] << 8) >> (7 & LK) & (1 << VK) - 1), vK > 3) wK.o[2] = wK.o[1], wK.o[1] = wK.o[0], wK.o[0] = vK -= 3;
               else {
-                const hh = Wh - (0 != Hh);
-                hh ? (Wh = 3 == hh ? bh.o[0] - 1 : bh.o[hh], hh > 1 && (bh.o[2] = bh.o[1]), bh.o[1] = bh.o[0], bh.o[0] = Wh) : Wh = bh.o[0]
+                const KK = vK - (0 != jK);
+                KK ? (vK = 3 == KK ? wK.o[0] - 1 : wK.o[KK], KK > 1 && (wK.o[2] = wK.o[1]), wK.o[1] = wK.o[0], wK.o[0] = vK) : vK = wK.o[0]
               }
-              for (let hh = 0; hh < Hh; ++hh) ph[Lh + hh] = ph[dh + hh];
-              Lh += Hh, dh += Hh;
-              let th = Lh - Wh;
-              if (th < 0) {
-                let hh = -th;
-                const Bh = bh.e + th;
-                Bh < 0 && Rh(4), hh > Th && (hh = Th);
-                for (let xh = 0; xh < hh; ++xh) ph[Lh + xh] = bh.w[Bh + xh];
-                Lh += hh, Th -= hh, th = 0
+              for (let KK = 0; KK < jK; ++KK) NK[hK + KK] = NK[bK + KK];
+              hK += jK, bK += jK;
+              let tK = hK - vK;
+              if (tK < 0) {
+                let KK = -tK;
+                const iK = wK.e + tK;
+                iK < 0 && QK(4), KK > sK && (KK = sK);
+                for (let pK = 0; pK < KK; ++pK) NK[hK + pK] = wK.w[iK + pK];
+                hK += KK, sK -= KK, tK = 0
               }
-              for (let hh = 0; hh < Th; ++hh) ph[Lh + hh] = ph[th + hh];
-              Lh += Th
+              for (let KK = 0; KK < sK; ++KK) NK[hK + KK] = NK[tK + KK];
+              hK += sK
             }
-            if (Lh != dh)
-              for (; dh < ph.length;) ph[Lh++] = ph[dh++];
-            else Lh = ph.length;
-            Vh ? bh.y += Lh : ph = Oh(ph, 0, Lh)
-          } else if (Vh) {
-            if (bh.y += Yh, dh)
-              for (let hh = 0; hh < Yh; ++hh) ph[hh] = ph[dh + hh]
-          } else dh && (ph = Oh(ph, dh));
-          return bh.b = Xh, ph
+            if (hK != bK)
+              for (; bK < NK.length;) NK[hK++] = NK[bK++];
+            else hK = NK.length;
+            aK ? wK.y += hK : NK = XK(NK, 0, hK)
+          } else if (aK) {
+            if (wK.y += LK, bK)
+              for (let KK = 0; KK < LK; ++KK) NK[KK] = NK[bK + KK]
+          } else bK && (NK = XK(NK, bK));
+          return wK.b = cK, NK
         }
-        Rh(2)
+        QK(2)
       }
     };
-  class Qh {
+  class HK {
     output = null;
     decoded = 0;
     done = !1;
@@ -378,102 +378,102 @@
     held = 0;
     needed = 18;
     size;
-    constructor(hh) {
-      this.size = hh
+    constructor(KK) {
+      this.size = KK
     }
-    push(hh) {
+    push(KK) {
       if (this.done) return;
-      if (this.parts.push(hh), this.held += hh.length, this.held < this.needed) return;
-      const bh = ((hh, bh) => {
-        if (1 == hh.length) return hh[0];
-        const xh = new Bh(bh);
-        for (let Bh = 0, Vh = 0; Bh < hh.length; ++Bh) {
-          const bh = hh[Bh];
-          xh.set(bh, Vh), Vh += bh.length
+      if (this.parts.push(KK), this.held += KK.length, this.held < this.needed) return;
+      const wK = ((KK, wK) => {
+        if (1 == KK.length) return KK[0];
+        const pK = new iK(wK);
+        for (let iK = 0, aK = 0; iK < KK.length; ++iK) {
+          const wK = KK[iK];
+          pK.set(wK, aK), aK += wK.length
         }
-        return xh
+        return pK
       })(this.parts, this.held);
-      let xh = this.st;
-      if (!xh) {
-        const hh = oh(bh, new Bh(0));
-        "number" != typeof hh && hh.u === this.size || Rh(0, `not a zstd frame of ${this.size} bytes`), xh = this.st = oh(bh, 1), xh.e = 0, this.output = xh.w
+      let pK = this.st;
+      if (!pK) {
+        const KK = UK(wK, new iK(0));
+        "number" != typeof KK && KK.u === this.size || QK(0, `not a zstd frame of ${this.size} bytes`), pK = this.st = UK(wK, 1), pK.e = 0, this.output = pK.w
       }
       for (;;) {
-        const hh = bh.length - xh.b;
-        if (hh < 3) {
+        const KK = wK.length - pK.b;
+        if (KK < 3) {
           this.needed = 3;
           break
         }
-        const Bh = bh[xh.b],
-          Vh = Bh >> 1 & 3;
-        3 == Vh && Rh(2);
-        const kh = Bh >> 3 | bh[xh.b + 1] << 5 | bh[xh.b + 2] << 13;
-        kh > xh.m && Rh(0), 0 == Vh && xh.y + kh > xh.u && Rh(0);
-        const Oh = 1 == Vh ? 4 : 3 + kh;
-        if (hh < Oh) {
-          this.needed = Oh;
+        const iK = wK[pK.b],
+          aK = iK >> 1 & 3;
+        3 == aK && QK(2);
+        const AK = iK >> 3 | wK[pK.b + 1] << 5 | wK[pK.b + 2] << 13;
+        AK > pK.m && QK(0), 0 == aK && pK.y + AK > pK.u && QK(0);
+        const XK = 1 == aK ? 4 : 3 + AK;
+        if (KK < XK) {
+          this.needed = XK;
           break
         }
-        if (Yh(bh, xh, xh.w) || Rh(5), xh.e = xh.y, (xh.y > xh.u || xh.l && xh.y != xh.u) && Rh(0), xh.l) {
+        if (LK(wK, pK, pK.w) || QK(5), pK.e = pK.y, (pK.y > pK.u || pK.l && pK.y != pK.u) && QK(0), pK.l) {
           this.done = !0;
           break
         }
       }
-      this.decoded = xh.y;
-      const Vh = bh.subarray(xh.b);
-      this.parts = Vh.length ? [Vh] : [], this.held = Vh.length, xh.b = 0
+      this.decoded = pK.y;
+      const aK = wK.subarray(pK.b);
+      this.parts = aK.length ? [aK] : [], this.held = aK.length, pK.b = 0
     }
   }
-  class Lh {
+  class hK {
     post;
     href = "";
-    WW = null;
+    ZU = null;
     given = 0;
     stopped = !1;
-    constructor(hh) {
-      this.post = hh
+    constructor(KK) {
+      this.post = KK
     }
-    take(bh) {
+    take(wK) {
       if (!this.stopped) try {
-        this.answer(bh)
-      } catch (Bh) {
-        this.stop(Bh instanceof RangeError ? `out of memory decoding ${this.href}: ${hh(Bh)}` : `${this.href} did not decode: ${hh(Bh)}`)
+        this.answer(wK)
+      } catch (iK) {
+        this.stop(iK instanceof RangeError ? `out of memory decoding ${this.href}: ${KK(iK)}` : `${this.href} did not decode: ${KK(iK)}`)
       }
     }
-    answer(hh) {
-      if (null === this.WW) {
-        const [bh, Bh] = hh;
-        return this.href = bh, void(this.WW = new Qh(Bh))
+    answer(KK) {
+      if (null === this.ZU) {
+        const [wK, iK] = KK;
+        return this.href = wK, void(this.ZU = new HK(iK))
       }
-      if (null === hh) return void this.stop(`${this.href} ended before its module did`);
-      const bh = this.WW;
-      bh.push(hh);
+      if (null === KK) return void this.stop(`${this.href} ended before its module did`);
+      const wK = this.ZU;
+      wK.push(KK);
       const {
-        output: Bh,
-        decoded: xh
-      } = bh;
-      if (null !== Bh && xh > this.given) {
-        const hh = Bh.slice(this.given, xh).buffer;
-        this.given = xh, this.post(hh, [hh])
+        output: iK,
+        decoded: pK
+      } = wK;
+      if (null !== iK && pK > this.given) {
+        const KK = iK.slice(this.given, pK).buffer;
+        this.given = pK, this.post(KK, [KK])
       }
-      bh.done && this.stop(!0)
+      wK.done && this.stop(!0)
     }
-    stop(hh) {
-      this.stopped = !0, this.post(hh)
+    stop(KK) {
+      this.stopped = !0, this.post(KK)
     }
   }
-  const ph = globalThis.WorkerGlobalScope;
-  if (void 0 !== ph && globalThis instanceof ph) {
-    const hh = globalThis,
-      bh = new Lh((function(bh) {
-        let Bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
-        hh.postMessage(bh, Bh)
+  const NK = globalThis.WorkerGlobalScope;
+  if (void 0 !== NK && globalThis instanceof NK) {
+    const KK = globalThis,
+      wK = new hK((function(wK) {
+        let iK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : [];
+        KK.postMessage(wK, iK)
       }));
-    hh.addEventListener("message", (hh => {
+    KK.addEventListener("message", (KK => {
       let {
-        data: Bh
-      } = hh;
-      bh.take(Bh)
+        data: iK
+      } = KK;
+      wK.take(iK)
     }))
   }
 })();

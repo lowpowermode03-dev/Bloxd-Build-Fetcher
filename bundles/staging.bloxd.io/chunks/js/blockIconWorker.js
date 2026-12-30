@@ -1,523 +1,523 @@
 (() => {
   (() => {
     if ("undefined" !== typeof __webpack_require__) {
-      var hh = __webpack_require__.u,
-        bh = __webpack_require__.e,
-        Bh = {},
-        xh = {};
-      __webpack_require__.u = function(bh) {
-        return hh(bh) + (Bh.hasOwnProperty(bh) ? "?" + Bh[bh] : "")
-      }, __webpack_require__.e = function(Vh) {
-        return bh(Vh).catch((function(bh) {
-          var kh = xh.hasOwnProperty(Vh) ? xh[Vh] : 4;
-          if (kh < 1) {
-            var Oh = hh(Vh);
-            if (bh.message = "Loading chunk " + Vh + " failed after 4 retries.\n(" + Oh + ")", bh.request = Oh, Bh[Vh] = "cache-bust=" + Date.now(), setTimeout((function() {
-                delete xh[Vh]
-              }), 0), "CSS_CHUNK_LOAD_FAILED" === bh.code) {
-              var vh = __webpack_require__.miniCssF(Vh);
-              bh.message = bh.message.replace("Loading chunk", "Loading CSS chunk").replace(Oh, vh), bh.request = vh, "function" === typeof reportError ? reportError(bh) : console.error(bh);
-              var Zh = [];
-              return __webpack_require__.f.j(Vh, Zh), Promise.all(Zh)
+      var KK = __webpack_require__.u,
+        wK = __webpack_require__.e,
+        iK = {},
+        pK = {};
+      __webpack_require__.u = function(wK) {
+        return KK(wK) + (iK.hasOwnProperty(wK) ? "?" + iK[wK] : "")
+      }, __webpack_require__.e = function(aK) {
+        return wK(aK).catch((function(wK) {
+          var AK = pK.hasOwnProperty(aK) ? pK[aK] : 4;
+          if (AK < 1) {
+            var XK = KK(aK);
+            if (wK.message = "Loading chunk " + aK + " failed after 4 retries.\n(" + XK + ")", wK.request = XK, iK[aK] = "cache-bust=" + Date.now(), setTimeout((function() {
+                delete pK[aK]
+              }), 0), "CSS_CHUNK_LOAD_FAILED" === wK.code) {
+              var VK = __webpack_require__.miniCssF(aK);
+              wK.message = wK.message.replace("Loading chunk", "Loading CSS chunk").replace(XK, VK), wK.request = VK, "function" === typeof reportError ? reportError(wK) : console.error(wK);
+              var rK = [];
+              return __webpack_require__.f.j(aK, rK), Promise.all(rK)
             }
-            throw bh
+            throw wK
           }
-          return new Promise((function(hh) {
-            var bh = 4 - kh + 1;
+          return new Promise((function(KK) {
+            var wK = 4 - AK + 1;
             setTimeout((function() {
-              var bh = "cache-bust=" + Date.now();
-              Bh[Vh] = bh, xh[Vh] = kh - 1, hh(__webpack_require__.e(Vh))
-            }), function(hh) {
-              return 500 * Math.pow(2, hh)
-            }(bh))
+              var wK = "cache-bust=" + Date.now();
+              iK[aK] = wK, pK[aK] = AK - 1, KK(__webpack_require__.e(aK))
+            }), function(KK) {
+              return 500 * Math.pow(2, KK)
+            }(wK))
           }))
         }))
       }
     }
   })();
-  const hh = Math.SQRT1_2,
-    bh = Math.SQRT1_2 / 2,
-    Bh = Math.sqrt(3) / 2,
-    xh = 2 * hh,
-    Vh = 2 * bh + Bh;
+  const KK = Math.SQRT1_2,
+    wK = Math.SQRT1_2 / 2,
+    iK = Math.sqrt(3) / 2,
+    pK = 2 * KK,
+    aK = 2 * wK + iK;
 
-  function kh(bh, Bh) {
-    const xh = Bh > 0 ? Bh + 1 : 0,
-      kh = .6 * bh - Bh / hh;
-    return Math.max(0, Math.min(kh, (bh - 2 * xh) / Vh))
+  function AK(wK, iK) {
+    const pK = iK > 0 ? iK + 1 : 0,
+      AK = .6 * wK - iK / KK;
+    return Math.max(0, Math.min(AK, (wK - 2 * pK) / aK))
   }
-  const Oh = [15, 15, 15],
-    vh = {
+  const XK = [15, 15, 15],
+    VK = {
       top: 1,
       left: .85,
       right: .7
     };
 
-  function Zh(hh, bh, Bh, Oh) {
+  function rK(KK, wK, iK, XK) {
     const {
-      vertices: vh,
-      uvs: Zh,
-      indices: Rh,
-      shades: nh
-    } = hh, Wh = function(hh, bh) {
-      const Bh = kh(hh, bh),
-        Oh = xh * Bh,
-        vh = Vh * Bh;
+      vertices: VK,
+      uvs: rK,
+      indices: QK,
+      shades: WK
+    } = KK, vK = function(KK, wK) {
+      const iK = AK(KK, wK),
+        XK = pK * iK,
+        VK = aK * iK;
       return {
-        left: (hh - Oh) / 2,
-        top: (hh - vh) / 2,
-        width: Oh,
-        height: vh
+        left: (KK - XK) / 2,
+        top: (KK - VK) / 2,
+        width: XK,
+        height: VK
       }
-    }(Bh, Oh), Th = new Float32Array(vh.length);
-    for (let xh = 0; xh < vh.length; xh += 3) Th[xh] = Wh.left + vh[xh] * Wh.width, Th[xh + 1] = Wh.top + vh[xh + 1] * Wh.height, Th[xh + 2] = vh[xh + 2];
-    const Hh = new Float32Array(Bh * Bh).fill(-1 / 0),
-      th = new Uint8ClampedArray(Bh * Bh * 4),
-      fh = 255 * hh.alphaCutoff;
-    for (let xh = 0; xh < Rh.length; xh += 3) {
-      const [hh, Vh, kh] = [Rh[xh], Rh[xh + 1], Rh[xh + 2]], [Oh, vh, oh] = [3 * hh, 3 * Vh, 3 * kh], [Wh, Xh, Kh, mh, wh, lh] = [Th[Oh], Th[Oh + 1], Th[vh], Th[vh + 1], Th[oh], Th[oh + 1]], Ch = (Kh - Wh) * (lh - Xh) - (wh - Wh) * (mh - Xh);
-      if (Math.abs(Ch) < 1e-9) continue;
-      const ih = nh[xh / 3],
-        [Yh, Qh, Lh, ph, dh, Ih] = [Zh[2 * hh], Zh[2 * hh + 1], Zh[2 * Vh], Zh[2 * Vh + 1], Zh[2 * kh], Zh[2 * kh + 1]],
-        Jh = Math.max(0, Math.floor(Math.min(Wh, Kh, wh))),
-        Sh = Math.min(Bh - 1, Math.ceil(Math.max(Wh, Kh, wh))),
-        ah = Math.max(0, Math.floor(Math.min(Xh, mh, lh))),
-        Nh = Math.min(Bh - 1, Math.ceil(Math.max(Xh, mh, lh)));
-      for (let xh = ah; xh <= Nh; xh++)
-        for (let hh = Jh; hh <= Sh; hh++) {
-          const [Vh, kh] = [hh + .5, xh + .5], Zh = ((Vh - Wh) * (lh - Xh) - (wh - Wh) * (kh - Xh)) / Ch, Rh = ((Kh - Wh) * (kh - Xh) - (Vh - Wh) * (mh - Xh)) / Ch, nh = 1 - Zh - Rh;
-          if (nh < 0 || Zh < 0 || Rh < 0) continue;
-          const Jh = nh * Th[Oh + 2] + Zh * Th[vh + 2] + Rh * Th[oh + 2],
-            Sh = xh * Bh + hh;
-          if (Jh <= Hh[Sh]) continue;
-          const ah = Math.max(0, Math.min(bh.width - 1, Math.floor((nh * Yh + Zh * Lh + Rh * dh) * bh.width))),
-            Nh = 4 * (Math.max(0, Math.min(bh.height - 1, Math.floor((nh * Qh + Zh * ph + Rh * Ih) * bh.height))) * bh.width + ah);
-          bh.pixels[Nh + 3] < fh || (Hh[Sh] = Jh, th[4 * Sh] = bh.pixels[Nh] * ih, th[4 * Sh + 1] = bh.pixels[Nh + 1] * ih, th[4 * Sh + 2] = bh.pixels[Nh + 2] * ih, th[4 * Sh + 3] = 255)
+    }(iK, XK), sK = new Float32Array(VK.length);
+    for (let pK = 0; pK < VK.length; pK += 3) sK[pK] = vK.left + VK[pK] * vK.width, sK[pK + 1] = vK.top + VK[pK + 1] * vK.height, sK[pK + 2] = VK[pK + 2];
+    const jK = new Float32Array(iK * iK).fill(-1 / 0),
+      tK = new Uint8ClampedArray(iK * iK * 4),
+      RK = 255 * KK.alphaCutoff;
+    for (let pK = 0; pK < QK.length; pK += 3) {
+      const [KK, aK, AK] = [QK[pK], QK[pK + 1], QK[pK + 2]], [XK, VK, UK] = [3 * KK, 3 * aK, 3 * AK], [vK, cK, PK, uK, YK, qK] = [sK[XK], sK[XK + 1], sK[VK], sK[VK + 1], sK[UK], sK[UK + 1]], gK = (PK - vK) * (qK - cK) - (YK - vK) * (uK - cK);
+      if (Math.abs(gK) < 1e-9) continue;
+      const IK = WK[pK / 3],
+        [LK, HK, hK, NK, bK, CK] = [rK[2 * KK], rK[2 * KK + 1], rK[2 * aK], rK[2 * aK + 1], rK[2 * AK], rK[2 * AK + 1]],
+        DK = Math.max(0, Math.floor(Math.min(vK, PK, YK))),
+        JK = Math.min(iK - 1, Math.ceil(Math.max(vK, PK, YK))),
+        MK = Math.max(0, Math.floor(Math.min(cK, uK, qK))),
+        OK = Math.min(iK - 1, Math.ceil(Math.max(cK, uK, qK)));
+      for (let pK = MK; pK <= OK; pK++)
+        for (let KK = DK; KK <= JK; KK++) {
+          const [aK, AK] = [KK + .5, pK + .5], rK = ((aK - vK) * (qK - cK) - (YK - vK) * (AK - cK)) / gK, QK = ((PK - vK) * (AK - cK) - (aK - vK) * (uK - cK)) / gK, WK = 1 - rK - QK;
+          if (WK < 0 || rK < 0 || QK < 0) continue;
+          const DK = WK * sK[XK + 2] + rK * sK[VK + 2] + QK * sK[UK + 2],
+            JK = pK * iK + KK;
+          if (DK <= jK[JK]) continue;
+          const MK = Math.max(0, Math.min(wK.width - 1, Math.floor((WK * LK + rK * hK + QK * bK) * wK.width))),
+            OK = 4 * (Math.max(0, Math.min(wK.height - 1, Math.floor((WK * HK + rK * NK + QK * CK) * wK.height))) * wK.width + MK);
+          wK.pixels[OK + 3] < RK || (jK[JK] = DK, tK[4 * JK] = wK.pixels[OK] * IK, tK[4 * JK + 1] = wK.pixels[OK + 1] * IK, tK[4 * JK + 2] = wK.pixels[OK + 2] * IK, tK[4 * JK + 3] = 255)
         }
     }
-    return oh(th, Bh, Oh), th
+    return UK(tK, iK, XK), tK
   }
-  let Rh = NaN,
-    nh = new Int32Array(0);
+  let QK = NaN,
+    WK = new Int32Array(0);
 
-  function oh(hh, bh, Bh) {
-    let xh = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : bh => 0 !== hh[4 * bh + 3];
-    const Vh = new Uint8Array(bh * bh);
-    for (let Oh = 0; Oh < bh * bh; Oh++) Vh[Oh] = xh(Oh) ? 1 : 0;
-    const kh = (hh, Bh) => hh >= 0 && Bh >= 0 && hh < bh && Bh < bh && 0 === Vh[Bh * bh + hh],
-      vh = new Float32Array(bh * bh).fill(1 / 0),
-      Zh = function(hh) {
-        if (hh !== Rh) {
-          const bh = Math.ceil(hh + 1),
-            Bh = [];
-          for (let xh = -bh; xh <= bh; xh++)
-            for (let Vh = -bh; Vh <= bh; Vh++) {
-              const bh = Vh * Vh + xh * xh;
-              bh > 0 && bh < (hh + 1) ** 2 && Bh.push(Vh, xh, bh)
+  function UK(KK, wK, iK) {
+    let pK = arguments.length > 3 && void 0 !== arguments[3] ? arguments[3] : wK => 0 !== KK[4 * wK + 3];
+    const aK = new Uint8Array(wK * wK);
+    for (let XK = 0; XK < wK * wK; XK++) aK[XK] = pK(XK) ? 1 : 0;
+    const AK = (KK, iK) => KK >= 0 && iK >= 0 && KK < wK && iK < wK && 0 === aK[iK * wK + KK],
+      VK = new Float32Array(wK * wK).fill(1 / 0),
+      rK = function(KK) {
+        if (KK !== QK) {
+          const wK = Math.ceil(KK + 1),
+            iK = [];
+          for (let pK = -wK; pK <= wK; pK++)
+            for (let aK = -wK; aK <= wK; aK++) {
+              const wK = aK * aK + pK * pK;
+              wK > 0 && wK < (KK + 1) ** 2 && iK.push(aK, pK, wK)
             }
-          Rh = hh, nh = Int32Array.from(Bh)
+          QK = KK, WK = Int32Array.from(iK)
         }
-        return nh
-      }(Bh);
-    for (let Oh = 0; Oh < bh; Oh++)
-      for (let hh = 0; hh < bh; hh++) {
-        if (1 === Vh[Oh * bh + hh] && (kh(hh - 1, Oh) || kh(hh + 1, Oh) || kh(hh, Oh - 1) || kh(hh, Oh + 1)))
-          for (let Bh = 0; Bh < Zh.length; Bh += 3) {
-            const xh = hh + Zh[Bh],
-              Vh = Oh + Zh[Bh + 1];
-            if (xh >= 0 && Vh >= 0 && xh < bh && Vh < bh) {
-              const hh = Vh * bh + xh;
-              vh[hh] = Math.min(vh[hh], Zh[Bh + 2])
+        return WK
+      }(iK);
+    for (let XK = 0; XK < wK; XK++)
+      for (let KK = 0; KK < wK; KK++) {
+        if (1 === aK[XK * wK + KK] && (AK(KK - 1, XK) || AK(KK + 1, XK) || AK(KK, XK - 1) || AK(KK, XK + 1)))
+          for (let iK = 0; iK < rK.length; iK += 3) {
+            const pK = KK + rK[iK],
+              aK = XK + rK[iK + 1];
+            if (pK >= 0 && aK >= 0 && pK < wK && aK < wK) {
+              const KK = aK * wK + pK;
+              VK[KK] = Math.min(VK[KK], rK[iK + 2])
             }
           }
       }
-    for (let Rh = 0; Rh < bh * bh; Rh++) 1 !== Vh[Rh] && vh[Rh] !== 1 / 0 && (hh.set(Oh, 4 * Rh), hh[4 * Rh + 3] = Math.round(255 * Math.min(1, Bh + 1 - Math.sqrt(vh[Rh]))))
+    for (let QK = 0; QK < wK * wK; QK++) 1 !== aK[QK] && VK[QK] !== 1 / 0 && (KK.set(XK, 4 * QK), KK[4 * QK + 3] = Math.round(255 * Math.min(1, iK + 1 - Math.sqrt(VK[QK]))))
   }
-  const Wh = {
+  const vK = {
       boxes: [
         [0, 0, 0, 1, 1, 1]
       ],
       cropFaces: !1
     },
-    Th = {
+    sK = {
       boxes: [
         [0, 0, 0, 1, .5, 1]
       ],
       cropFaces: !1
     },
-    Hh = {
+    jK = {
       boxes: [
         [0, 0, 0, 1, .5, 1],
         [0, .5, 0, .5, 1, 1]
       ],
       cropFaces: !0
     },
-    th = {
+    tK = {
       boxes: [
         [0, 0, 7 / 16, 1, 1, 9 / 16]
       ],
       cropFaces: !0,
       frameEdges: !0
     },
-    fh = 1 / 32;
-  const Xh = 1e-6;
+    RK = 1 / 32;
+  const cK = 1e-6;
 
-  function Kh(hh, bh, Bh, xh) {
+  function PK(KK, wK, iK, pK) {
     let {
-      origin: Vh,
-      across: kh,
-      down: Oh,
-      texture: vh,
-      rect: [Zh, Rh, nh, oh],
-      shade: Wh
-    } = xh;
-    const Th = kh.x * Oh.y - kh.y * Oh.x;
-    if (Math.abs(Th) < 1e-9) return;
-    const Hh = [Vh.x, Vh.x + kh.x, Vh.x + Oh.x, Vh.x + kh.x + Oh.x],
-      th = [Vh.y, Vh.y + kh.y, Vh.y + Oh.y, Vh.y + kh.y + Oh.y],
-      fh = Math.max(0, Math.floor(Math.min(...Hh))),
-      Kh = Math.min(Bh - 1, Math.ceil(Math.max(...Hh))),
-      mh = Math.max(0, Math.floor(Math.min(...th))),
-      wh = Math.min(Bh - 1, Math.ceil(Math.max(...th)));
-    for (let lh = mh; lh <= wh; lh++)
-      for (let xh = fh; xh <= Kh; xh++) {
-        const Hh = xh + .5 - Vh.x,
-          th = lh + .5 - Vh.y,
-          fh = (Hh * Oh.y - th * Oh.x) / Th,
-          Kh = (kh.x * th - kh.y * Hh) / Th;
-        if (fh < -Xh || fh > 1 + Xh || Kh < -Xh || Kh > 1 + Xh) continue;
-        const mh = lh * Bh + xh;
-        bh[mh] = 1;
-        const wh = Zh + Math.min(Math.max(fh, 0), 1) * (nh - Zh),
-          Ch = Rh + Math.min(Math.max(Kh, 0), 1) * (oh - Rh),
-          ih = Math.min(vh.width - 1, Math.floor(wh * vh.width)),
-          Yh = 4 * (Math.min(vh.height - 1, Math.floor(Ch * vh.height)) * vh.width + ih),
-          Qh = vh.pixels[Yh + 3] / 255;
-        if (0 === Qh) continue;
-        const Lh = 4 * mh,
-          ph = hh[Lh + 3] / 255 * (1 - Qh),
-          dh = Qh + ph;
-        for (let bh = 0; bh < 3; bh++) hh[Lh + bh] = (vh.pixels[Yh + bh] * Wh * Qh + hh[Lh + bh] * ph) / dh;
-        hh[Lh + 3] = 255 * dh
+      origin: aK,
+      across: AK,
+      down: XK,
+      texture: VK,
+      rect: [rK, QK, WK, UK],
+      shade: vK
+    } = pK;
+    const sK = AK.x * XK.y - AK.y * XK.x;
+    if (Math.abs(sK) < 1e-9) return;
+    const jK = [aK.x, aK.x + AK.x, aK.x + XK.x, aK.x + AK.x + XK.x],
+      tK = [aK.y, aK.y + AK.y, aK.y + XK.y, aK.y + AK.y + XK.y],
+      RK = Math.max(0, Math.floor(Math.min(...jK))),
+      PK = Math.min(iK - 1, Math.ceil(Math.max(...jK))),
+      uK = Math.max(0, Math.floor(Math.min(...tK))),
+      YK = Math.min(iK - 1, Math.ceil(Math.max(...tK)));
+    for (let qK = uK; qK <= YK; qK++)
+      for (let pK = RK; pK <= PK; pK++) {
+        const jK = pK + .5 - aK.x,
+          tK = qK + .5 - aK.y,
+          RK = (jK * XK.y - tK * XK.x) / sK,
+          PK = (AK.x * tK - AK.y * jK) / sK;
+        if (RK < -cK || RK > 1 + cK || PK < -cK || PK > 1 + cK) continue;
+        const uK = qK * iK + pK;
+        wK[uK] = 1;
+        const YK = rK + Math.min(Math.max(RK, 0), 1) * (WK - rK),
+          gK = QK + Math.min(Math.max(PK, 0), 1) * (UK - QK),
+          IK = Math.min(VK.width - 1, Math.floor(YK * VK.width)),
+          LK = 4 * (Math.min(VK.height - 1, Math.floor(gK * VK.height)) * VK.width + IK),
+          HK = VK.pixels[LK + 3] / 255;
+        if (0 === HK) continue;
+        const hK = 4 * uK,
+          NK = KK[hK + 3] / 255 * (1 - HK),
+          bK = HK + NK;
+        for (let wK = 0; wK < 3; wK++) KK[hK + wK] = (VK.pixels[LK + wK] * vK * HK + KK[hK + wK] * NK) / bK;
+        KK[hK + 3] = 255 * bK
       }
   }
-  const mh = {
+  const uK = {
     0: 1,
     2: 3,
     3: 1,
     4: 2,
     6: 4
   };
-  async function wh(hh) {
-    const bh = new DataView(hh.buffer, hh.byteOffset, hh.byteLength);
-    if (hh.length < 33 || 2303741511 !== bh.getUint32(0) || 218765834 !== bh.getUint32(4)) throw new Error("not a PNG");
-    const Bh = bh.getUint32(16),
-      xh = bh.getUint32(20),
-      [Vh, kh, , , Oh] = hh.subarray(24, 29),
-      vh = mh[kh],
-      Zh = 3 === kh;
-    if (void 0 === vh || 0 !== Oh || !(8 === Vh || 1 === vh && [1, 2, 4].includes(Vh))) throw new Error(`a PNG of colour type ${kh}, ${Vh} bits, interlace ${Oh}`);
-    if (Bh < 1 || xh < 1 || Bh * xh > 1048576) throw new Error(`a PNG of ${Bh}x${xh}`);
-    let Rh = new Uint8Array(0);
-    const nh = [];
-    for (let fh = 33; fh + 12 <= hh.length;) {
-      const Bh = bh.getUint32(fh),
-        xh = String.fromCharCode(...hh.subarray(fh + 4, fh + 8)),
-        Vh = hh.slice(fh + 8, fh + 8 + Bh);
-      if ("PLTE" === xh) {
-        Rh = new Uint8Array(Bh / 3 * 4).fill(255);
-        for (let hh = 0; hh < Bh; hh++) Rh[4 * Math.floor(hh / 3) + hh % 3] = Vh[hh]
-      } else if ("tRNS" === xh) {
-        if (!Zh) throw new Error("a PNG with a transparent colour key");
-        for (let hh = 0; hh < Bh; hh++) Rh[4 * hh + 3] = Vh[hh]
-      } else "IDAT" === xh && nh.push(Vh);
-      fh += 12 + Bh
+  async function YK(KK) {
+    const wK = new DataView(KK.buffer, KK.byteOffset, KK.byteLength);
+    if (KK.length < 33 || 2303741511 !== wK.getUint32(0) || 218765834 !== wK.getUint32(4)) throw new Error("not a PNG");
+    const iK = wK.getUint32(16),
+      pK = wK.getUint32(20),
+      [aK, AK, , , XK] = KK.subarray(24, 29),
+      VK = uK[AK],
+      rK = 3 === AK;
+    if (void 0 === VK || 0 !== XK || !(8 === aK || 1 === VK && [1, 2, 4].includes(aK))) throw new Error(`a PNG of colour type ${AK}, ${aK} bits, interlace ${XK}`);
+    if (iK < 1 || pK < 1 || iK * pK > 1048576) throw new Error(`a PNG of ${iK}x${pK}`);
+    let QK = new Uint8Array(0);
+    const WK = [];
+    for (let RK = 33; RK + 12 <= KK.length;) {
+      const iK = wK.getUint32(RK),
+        pK = String.fromCharCode(...KK.subarray(RK + 4, RK + 8)),
+        aK = KK.slice(RK + 8, RK + 8 + iK);
+      if ("PLTE" === pK) {
+        QK = new Uint8Array(iK / 3 * 4).fill(255);
+        for (let KK = 0; KK < iK; KK++) QK[4 * Math.floor(KK / 3) + KK % 3] = aK[KK]
+      } else if ("tRNS" === pK) {
+        if (!rK) throw new Error("a PNG with a transparent colour key");
+        for (let KK = 0; KK < iK; KK++) QK[4 * KK + 3] = aK[KK]
+      } else "IDAT" === pK && WK.push(aK);
+      RK += 12 + iK
     }
-    const oh = new Uint8Array(await new Response(new Blob(nh).stream().pipeThrough(new DecompressionStream("deflate"))).arrayBuffer()),
-      Wh = Math.ceil(Bh * vh * Vh / 8);
-    if (oh.length !== (Wh + 1) * xh) throw new Error(`a PNG's image data is ${oh.length} bytes, not ${(Wh+1)*xh}`);
-    ! function(hh, bh, Bh, xh) {
-      for (let Vh = 0; Vh < Bh; Vh++) {
-        const Bh = Vh * (bh + 1) + 1,
-          kh = hh[Bh - 1];
-        if (kh > 4) throw new Error(`a PNG row filter ${kh}`);
-        for (let Oh = 0; 0 !== kh && Oh < bh; Oh++) {
-          const vh = Oh >= xh ? hh[Bh + Oh - xh] : 0,
-            Zh = Vh > 0 ? hh[Bh + Oh - bh - 1] : 0;
-          let Rh = vh;
-          if (2 === kh) Rh = Zh;
-          else if (3 === kh) Rh = vh + Zh >> 1;
-          else if (4 === kh) {
-            const kh = Oh >= xh && Vh > 0 ? hh[Bh + Oh - bh - 1 - xh] : 0,
-              nh = Math.abs(Zh - kh),
-              oh = Math.abs(vh - kh),
-              Wh = Math.abs(vh + Zh - 2 * kh);
-            Rh = nh <= oh && nh <= Wh ? vh : oh <= Wh ? Zh : kh
+    const UK = new Uint8Array(await new Response(new Blob(WK).stream().pipeThrough(new DecompressionStream("deflate"))).arrayBuffer()),
+      vK = Math.ceil(iK * VK * aK / 8);
+    if (UK.length !== (vK + 1) * pK) throw new Error(`a PNG's image data is ${UK.length} bytes, not ${(vK+1)*pK}`);
+    ! function(KK, wK, iK, pK) {
+      for (let aK = 0; aK < iK; aK++) {
+        const iK = aK * (wK + 1) + 1,
+          AK = KK[iK - 1];
+        if (AK > 4) throw new Error(`a PNG row filter ${AK}`);
+        for (let XK = 0; 0 !== AK && XK < wK; XK++) {
+          const VK = XK >= pK ? KK[iK + XK - pK] : 0,
+            rK = aK > 0 ? KK[iK + XK - wK - 1] : 0;
+          let QK = VK;
+          if (2 === AK) QK = rK;
+          else if (3 === AK) QK = VK + rK >> 1;
+          else if (4 === AK) {
+            const AK = XK >= pK && aK > 0 ? KK[iK + XK - wK - 1 - pK] : 0,
+              WK = Math.abs(rK - AK),
+              UK = Math.abs(VK - AK),
+              vK = Math.abs(VK + rK - 2 * AK);
+            QK = WK <= UK && WK <= vK ? VK : UK <= vK ? rK : AK
           }
-          hh[Bh + Oh] += Rh
+          KK[iK + XK] += QK
         }
       }
-    }(oh, Wh, xh, Math.ceil(vh * Vh / 8));
-    const Th = new Uint8Array(Bh * xh * 4),
-      Hh = (1 << Vh) - 1,
-      th = 255 / Hh;
-    for (let fh = 0, Xh = 0; fh < xh; fh++) {
-      const hh = fh * (Wh + 1) + 1;
-      for (let bh = 0; bh < Bh; bh++, Xh += 4) {
-        if (1 === vh) {
-          const Bh = bh * Vh,
-            xh = oh[hh + (Bh >> 3)] >> 8 - Vh - (7 & Bh) & Hh;
-          if (Zh) {
-            if (4 * xh >= Rh.length) throw new Error("a PNG palette index past its palette");
-            Th.set(Rh.subarray(4 * xh, 4 * xh + 4), Xh)
-          } else Th.fill(xh * th, Xh, Xh + 3), Th[Xh + 3] = 255;
+    }(UK, vK, pK, Math.ceil(VK * aK / 8));
+    const sK = new Uint8Array(iK * pK * 4),
+      jK = (1 << aK) - 1,
+      tK = 255 / jK;
+    for (let RK = 0, cK = 0; RK < pK; RK++) {
+      const KK = RK * (vK + 1) + 1;
+      for (let wK = 0; wK < iK; wK++, cK += 4) {
+        if (1 === VK) {
+          const iK = wK * aK,
+            pK = UK[KK + (iK >> 3)] >> 8 - aK - (7 & iK) & jK;
+          if (rK) {
+            if (4 * pK >= QK.length) throw new Error("a PNG palette index past its palette");
+            sK.set(QK.subarray(4 * pK, 4 * pK + 4), cK)
+          } else sK.fill(pK * tK, cK, cK + 3), sK[cK + 3] = 255;
           continue
         }
-        const Bh = hh + bh * vh,
-          xh = vh > 2;
-        Th[Xh] = oh[Bh], Th[Xh + 1] = oh[xh ? Bh + 1 : Bh], Th[Xh + 2] = oh[xh ? Bh + 2 : Bh], Th[Xh + 3] = vh % 2 === 0 ? oh[Bh + vh - 1] : 255
+        const iK = KK + wK * VK,
+          pK = VK > 2;
+        sK[cK] = UK[iK], sK[cK + 1] = UK[pK ? iK + 1 : iK], sK[cK + 2] = UK[pK ? iK + 2 : iK], sK[cK + 3] = VK % 2 === 0 ? UK[iK + VK - 1] : 255
       }
     }
     return {
-      width: Bh,
-      height: xh,
-      pixels: Th
+      width: iK,
+      height: pK,
+      pixels: sK
     }
   }
 
-  function lh(hh, bh, Bh, xh, Vh) {
-    let [kh, Oh] = bh, [vh, Zh] = xh;
-    const Rh = new Float64Array(7),
-      nh = (bh, Bh, xh, Vh) => {
-        Rh.fill(0);
-        for (let Oh = Bh; Oh < Vh; Oh++)
-          for (let Bh = bh; Bh < xh; Bh++) {
-            const bh = 4 * (Oh * kh + Bh),
-              xh = hh[bh + 3];
-            Rh[3] += xh;
-            for (let Bh = 0; Bh < 3; Bh++) Rh[Bh] += hh[bh + Bh] * xh, Rh[4 + Bh] += hh[bh + Bh]
+  function qK(KK, wK, iK, pK, aK) {
+    let [AK, XK] = wK, [VK, rK] = pK;
+    const QK = new Float64Array(7),
+      WK = (wK, iK, pK, aK) => {
+        QK.fill(0);
+        for (let XK = iK; XK < aK; XK++)
+          for (let iK = wK; iK < pK; iK++) {
+            const wK = 4 * (XK * AK + iK),
+              pK = KK[wK + 3];
+            QK[3] += pK;
+            for (let iK = 0; iK < 3; iK++) QK[iK] += KK[wK + iK] * pK, QK[4 + iK] += KK[wK + iK]
           }
       },
-      oh = (hh, bh, Bh) => Math.floor(Math.max(hh, 0) * Bh / bh),
-      Wh = (hh, bh, Bh) => Math.min(Math.ceil((Math.min(hh, bh - 1) + 1) * Bh / bh), Bh);
-    for (let Th = 0, Hh = 0; Th < Zh; Th++) {
-      const [hh, bh] = [oh(Th, Zh, Oh), Wh(Th, Zh, Oh)];
-      for (let xh = 0; xh < vh; xh++, Hh += 4) {
-        const [th, fh] = [oh(xh, vh, kh), Wh(xh, vh, kh)], Xh = (fh - th) * (bh - hh);
-        nh(th, hh, fh, bh);
-        let [Kh, mh] = [Rh[3], 0];
-        if (Bh[Hh + 3] = Math.round(Kh / Xh), 0 === Kh) {
-          const [hh, bh, Bh] = Rh.subarray(4);
-          Vh && (nh(oh(xh - 2, vh, kh), oh(Th - 2, Zh, Oh), Wh(xh + 2, vh, kh), Wh(Th + 2, Zh, Oh)), Kh = Rh[3]), 0 === Kh && (Rh.set([hh, bh, Bh], 4), [Kh, mh] = [Xh, 4])
+      UK = (KK, wK, iK) => Math.floor(Math.max(KK, 0) * iK / wK),
+      vK = (KK, wK, iK) => Math.min(Math.ceil((Math.min(KK, wK - 1) + 1) * iK / wK), iK);
+    for (let sK = 0, jK = 0; sK < rK; sK++) {
+      const [KK, wK] = [UK(sK, rK, XK), vK(sK, rK, XK)];
+      for (let pK = 0; pK < VK; pK++, jK += 4) {
+        const [tK, RK] = [UK(pK, VK, AK), vK(pK, VK, AK)], cK = (RK - tK) * (wK - KK);
+        WK(tK, KK, RK, wK);
+        let [PK, uK] = [QK[3], 0];
+        if (iK[jK + 3] = Math.round(PK / cK), 0 === PK) {
+          const [KK, wK, iK] = QK.subarray(4);
+          aK && (WK(UK(pK - 2, VK, AK), UK(sK - 2, rK, XK), vK(pK + 2, VK, AK), vK(sK + 2, rK, XK)), PK = QK[3]), 0 === PK && (QK.set([KK, wK, iK], 4), [PK, uK] = [cK, 4])
         }
-        for (let hh = 0; hh < 3; hh++) Bh[Hh + hh] = Math.round(Rh[mh + hh] / Kh)
+        for (let KK = 0; KK < 3; KK++) iK[jK + KK] = Math.round(QK[uK + KK] / PK)
       }
     }
   }
-  async function Ch(hh, bh, Bh) {
-    const xh = await wh(hh);
-    if (bh) {
-      const hh = 4 * xh.width,
-        bh = new Uint8Array(xh.pixels.length);
-      for (let Bh = 0; Bh < xh.height; Bh++) bh.set(xh.pixels.subarray(Bh * hh, (Bh + 1) * hh), (xh.height - 1 - Bh) * hh);
-      xh.pixels = bh
+  async function gK(KK, wK, iK) {
+    const pK = await YK(KK);
+    if (wK) {
+      const KK = 4 * pK.width,
+        wK = new Uint8Array(pK.pixels.length);
+      for (let iK = 0; iK < pK.height; iK++) wK.set(pK.pixels.subarray(iK * KK, (iK + 1) * KK), (pK.height - 1 - iK) * KK);
+      pK.pixels = wK
     }
-    return function(hh, bh) {
+    return function(KK, wK) {
       const {
-        width: Bh,
-        height: xh
-      } = hh, Vh = 32 - Math.clz32(Math.max(Bh, xh)), kh = Array.from({
-        length: Vh
-      }, ((hh, bh) => [Math.max(Bh >> bh, 1), Math.max(xh >> bh, 1)])), Oh = new Uint8Array(kh.reduce(((hh, bh) => {
-        let [Bh, xh] = bh;
-        return hh + Bh * xh * 4
+        width: iK,
+        height: pK
+      } = KK, aK = 32 - Math.clz32(Math.max(iK, pK)), AK = Array.from({
+        length: aK
+      }, ((KK, wK) => [Math.max(iK >> wK, 1), Math.max(pK >> wK, 1)])), XK = new Uint8Array(AK.reduce(((KK, wK) => {
+        let [iK, pK] = wK;
+        return KK + iK * pK * 4
       }), 0));
-      let vh = hh.pixels,
-        Zh = kh[0],
-        Rh = 0;
-      for (const [nh, oh] of kh.entries()) {
-        const hh = Oh.subarray(Rh, Rh + oh[0] * oh[1] * 4);
-        0 !== nh || bh ? lh(vh, Zh, hh, oh, bh) : hh.set(vh), vh = hh, Zh = oh, Rh += hh.length
+      let VK = KK.pixels,
+        rK = AK[0],
+        QK = 0;
+      for (const [WK, UK] of AK.entries()) {
+        const KK = XK.subarray(QK, QK + UK[0] * UK[1] * 4);
+        0 !== WK || wK ? qK(VK, rK, KK, UK, wK) : KK.set(VK), VK = KK, rK = UK, QK += KK.length
       }
       return {
-        width: Bh,
-        height: xh,
-        texels: Oh
+        width: iK,
+        height: pK,
+        texels: XK
       }
-    }(xh, Bh)
+    }(pK, iK)
   }
 
-  function ih(hh, bh, Bh) {
-    const xh = hh.get(bh);
-    if (void 0 === xh) throw new Error(`no ${Bh} was sent for ${bh.slice(0,100)}`);
-    return xh
+  function IK(KK, wK, iK) {
+    const pK = KK.get(wK);
+    if (void 0 === pK) throw new Error(`no ${iK} was sent for ${wK.slice(0,100)}`);
+    return pK
   }
-  const Yh = {
-      pixelsOf(hh) {
-        const bh = new OffscreenCanvas(hh.width, hh.height),
-          Bh = bh.getContext("2d", {
+  const LK = {
+      pixelsOf(KK) {
+        const wK = new OffscreenCanvas(KK.width, KK.height),
+          iK = wK.getContext("2d", {
             willReadFrequently: !0
           });
-        if (!Bh) throw new Error("no 2D context");
-        return Bh.drawImage(hh, 0, 0), hh.close(), {
-          width: bh.width,
-          height: bh.height,
-          pixels: Bh.getImageData(0, 0, bh.width, bh.height).data
+        if (!iK) throw new Error("no 2D context");
+        return iK.drawImage(KK, 0, 0), KK.close(), {
+          width: wK.width,
+          height: wK.height,
+          pixels: iK.getImageData(0, 0, wK.width, wK.height).data
         }
       },
-      async encode(hh, bh) {
-        const Bh = new OffscreenCanvas(bh, bh),
-          xh = Bh.getContext("2d", {
+      async encode(KK, wK) {
+        const iK = new OffscreenCanvas(wK, wK),
+          pK = iK.getContext("2d", {
             willReadFrequently: !0
           });
-        if (!xh) throw new Error("no 2D context");
-        xh.putImageData(new ImageData(hh, bh, bh), 0, 0);
-        const Vh = await Bh.convertToBlob();
-        return new Promise(((hh, bh) => {
-          const Bh = new FileReader;
-          Bh.onload = () => {
-            hh(Bh.result)
-          }, Bh.onerror = () => {
-            var hh;
-            bh(null !== (hh = Bh.error) && void 0 !== hh ? hh : new Error("the icon did not encode"))
-          }, Bh.readAsDataURL(Vh)
+        if (!pK) throw new Error("no 2D context");
+        pK.putImageData(new ImageData(KK, wK, wK), 0, 0);
+        const aK = await iK.convertToBlob();
+        return new Promise(((KK, wK) => {
+          const iK = new FileReader;
+          iK.onload = () => {
+            KK(iK.result)
+          }, iK.onerror = () => {
+            var KK;
+            wK(null !== (KK = iK.error) && void 0 !== KK ? KK : new Error("the icon did not encode"))
+          }, iK.readAsDataURL(aK)
         }))
       }
     },
-    Qh = globalThis.WorkerGlobalScope;
-  void 0 !== Qh && globalThis instanceof Qh && function(xh, Vh) {
-    const Oh = new Map,
-      Rh = new Map,
-      nh = (hh, bh, Bh) => {
+    HK = globalThis.WorkerGlobalScope;
+  void 0 !== HK && globalThis instanceof HK && function(pK, aK) {
+    const XK = new Map,
+      QK = new Map,
+      WK = (KK, wK, iK) => {
         (async () => {
           try {
-            xh.postMessage({
+            pK.postMessage({
               type: "drawn",
-              id: hh,
-              url: await Vh.encode(Bh(), bh)
+              id: KK,
+              url: await aK.encode(iK(), wK)
             })
-          } catch (kh) {
-            xh.postMessage({
+          } catch (AK) {
+            pK.postMessage({
               type: "failed",
-              message: String(kh)
+              message: String(AK)
             })
           }
         })()
       };
-    xh.onmessage = Xh => {
+    pK.onmessage = cK => {
       let {
-        data: mh
-      } = Xh;
-      if ("texture" === mh.type) Oh.set(mh.key, Vh.pixelsOf(mh.bitmap));
-      else if ("sheet" === mh.type) {
+        data: uK
+      } = cK;
+      if ("texture" === uK.type) XK.set(uK.key, aK.pixelsOf(uK.bitmap));
+      else if ("sheet" === uK.type) {
         const {
-          width: hh,
-          pixels: bh
-        } = Vh.pixelsOf(mh.bitmap);
+          width: KK,
+          pixels: wK
+        } = aK.pixelsOf(uK.bitmap);
         for (const {
-            key: Bh,
-            top: xh,
-            size: Vh
+            key: iK,
+            top: pK,
+            size: aK
           }
-          of mh.cells) Oh.set(Bh, {
-          width: Vh,
-          height: Vh,
-          pixels: bh.slice(xh * hh * 4, (xh + Vh) * hh * 4)
+          of uK.cells) XK.set(iK, {
+          width: aK,
+          height: aK,
+          pixels: wK.slice(pK * KK * 4, (pK + aK) * KK * 4)
         })
-      } else if ("model" === mh.type) Rh.set(mh.name, {
-        geometry: mh.geometry,
-        texture: Vh.pixelsOf(mh.bitmap)
+      } else if ("model" === uK.type) QK.set(uK.name, {
+        geometry: uK.geometry,
+        texture: aK.pixelsOf(uK.bitmap)
       });
-      else if ("draw" === mh.type) {
+      else if ("draw" === uK.type) {
         const {
-          id: xh,
-          top: Vh,
-          left: Zh,
-          right: Rh,
-          itemType: Xh,
-          size: wh,
-          outlineWidth: lh
-        } = mh;
-        nh(xh, wh, (() => function(xh, Vh, Oh, Zh) {
-          const Rh = kh(Oh, Zh),
-            nh = Rh * hh,
-            Wh = Rh * bh,
-            Th = Rh * Bh,
-            Hh = Math.max(...Vh.boxes.map((hh => hh[4]))),
-            th = Oh / 2,
-            Xh = Wh + (Oh - Wh - Wh - Hh * Th) / 2,
-            mh = (hh, bh, Bh) => ({
-              x: th + (hh - Bh) * nh,
-              y: Xh - Wh + (hh + Bh) * Wh + (Hh - bh) * Th
+          id: pK,
+          top: aK,
+          left: rK,
+          right: QK,
+          itemType: cK,
+          size: YK,
+          outlineWidth: qK
+        } = uK;
+        WK(pK, YK, (() => function(pK, aK, XK, rK) {
+          const QK = AK(XK, rK),
+            WK = QK * KK,
+            vK = QK * wK,
+            sK = QK * iK,
+            jK = Math.max(...aK.boxes.map((KK => KK[4]))),
+            tK = XK / 2,
+            cK = vK + (XK - vK - vK - jK * sK) / 2,
+            uK = (KK, wK, iK) => ({
+              x: tK + (KK - iK) * WK,
+              y: cK - vK + (KK + iK) * vK + (jK - wK) * sK
             }),
-            wh = (hh, bh, Bh, xh, kh, Oh) => ({
-              origin: hh,
+            YK = (KK, wK, iK, pK, AK, XK) => ({
+              origin: KK,
               across: {
-                x: bh.x - hh.x,
-                y: bh.y - hh.y
+                x: wK.x - KK.x,
+                y: wK.y - KK.y
               },
               down: {
-                x: Bh.x - hh.x,
-                y: Bh.y - hh.y
+                x: iK.x - KK.x,
+                y: iK.y - KK.y
               },
-              texture: xh,
-              rect: Vh.cropFaces ? kh : [0, 0, 1, 1],
-              shade: Oh
+              texture: pK,
+              rect: aK.cropFaces ? AK : [0, 0, 1, 1],
+              shade: XK
             }),
-            lh = new Uint8ClampedArray(Oh * Oh * 4),
-            Ch = new Uint8Array(Oh * Oh),
-            ih = vh;
-          for (const [hh, bh, Bh, kh, vh, oh] of Vh.boxes) {
-            const Zh = wh(mh(kh, vh, oh), mh(kh, vh, Bh), mh(kh, bh, oh), xh.right, Vh.frameEdges ? [0, 1 - vh, fh, 1 - bh] : [1 - oh, 1 - vh, 1 - Bh, 1 - bh], ih.right),
-              Rh = wh(mh(hh, vh, oh), mh(kh, vh, oh), mh(hh, bh, oh), xh.left, [hh, 1 - vh, kh, 1 - bh], ih.left),
-              nh = wh(mh(hh, vh, Bh), mh(kh, vh, Bh), mh(hh, vh, oh), xh.top, Vh.frameEdges ? [hh, .96875, kh, 1] : [hh, Bh, kh, oh], ih.top);
-            for (const hh of [Zh, Rh, nh]) Kh(lh, Ch, Oh, hh)
+            qK = new Uint8ClampedArray(XK * XK * 4),
+            gK = new Uint8Array(XK * XK),
+            IK = VK;
+          for (const [KK, wK, iK, AK, VK, UK] of aK.boxes) {
+            const rK = YK(uK(AK, VK, UK), uK(AK, VK, iK), uK(AK, wK, UK), pK.right, aK.frameEdges ? [0, 1 - VK, RK, 1 - wK] : [1 - UK, 1 - VK, 1 - iK, 1 - wK], IK.right),
+              QK = YK(uK(KK, VK, UK), uK(AK, VK, UK), uK(KK, wK, UK), pK.left, [KK, 1 - VK, AK, 1 - wK], IK.left),
+              WK = YK(uK(KK, VK, iK), uK(AK, VK, iK), uK(KK, VK, UK), pK.top, aK.frameEdges ? [KK, .96875, AK, 1] : [KK, iK, AK, UK], IK.top);
+            for (const KK of [rK, QK, WK]) PK(qK, gK, XK, KK)
           }
-          return oh(lh, Oh, Zh, (hh => 1 === Ch[hh])), lh
+          return UK(qK, XK, rK, (KK => 1 === gK[KK])), qK
         }({
-          top: ih(Oh, Vh, "texture"),
-          left: ih(Oh, Zh, "texture"),
-          right: ih(Oh, Rh, "texture")
-        }, function(hh) {
-          return "SlabBlock" === hh ? Th : "PaneBlock" === hh ? th : "StairsBlock" === hh ? Hh : Wh
-        }(Xh), wh, lh)))
-      } else if ("levels" === mh.type) {
+          top: IK(XK, aK, "texture"),
+          left: IK(XK, rK, "texture"),
+          right: IK(XK, QK, "texture")
+        }, function(KK) {
+          return "SlabBlock" === KK ? sK : "PaneBlock" === KK ? tK : "StairsBlock" === KK ? jK : vK
+        }(cK), YK, qK)))
+      } else if ("levels" === uK.type) {
         const {
-          id: hh,
-          png: bh,
-          flipY: Bh,
-          bleed: Vh
-        } = mh;
-        Ch(bh, Bh, Vh).then((bh => {
-          xh.postMessage({
+          id: KK,
+          png: wK,
+          flipY: iK,
+          bleed: aK
+        } = uK;
+        gK(wK, iK, aK).then((wK => {
+          pK.postMessage({
             type: "levels",
-            id: hh,
-            image: bh
-          }, [bh.texels.buffer])
-        }), (bh => {
-          console.warn("[blockIconWorker] the GPU makes an image's levels", bh), xh.postMessage({
+            id: KK,
+            image: wK
+          }, [wK.texels.buffer])
+        }), (wK => {
+          console.warn("[blockIconWorker] the GPU makes an image's levels", wK), pK.postMessage({
             type: "levels",
-            id: hh,
+            id: KK,
             image: null
           })
         }))
       } else {
         const {
-          id: hh,
-          name: bh,
-          size: Bh,
-          outlineWidth: xh
-        } = mh;
-        nh(hh, Bh, (() => {
+          id: KK,
+          name: wK,
+          size: iK,
+          outlineWidth: pK
+        } = uK;
+        WK(KK, iK, (() => {
           const {
-            geometry: hh,
-            texture: Vh
-          } = ih(Rh, bh, "model");
-          return Zh(hh, Vh, Bh, xh)
+            geometry: KK,
+            texture: aK
+          } = IK(QK, wK, "model");
+          return rK(KK, aK, iK, pK)
         }))
       }
-    }, xh.postMessage({
+    }, pK.postMessage({
       type: "started"
     })
-  }(globalThis, Yh)
+  }(globalThis, LK)
 })();

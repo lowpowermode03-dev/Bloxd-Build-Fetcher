@@ -1,72 +1,72 @@
 export const id = 361;
 export const ids = [361];
 export const modules = {
-  55206: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      fetchAndDecode: () => vh,
-      gunzipped: () => Oh,
-      moduleBuild: () => kh,
-      reportDataLoadFailureLater: () => Zh
+  55226: (KK, wK, iK) => {
+    iK.r(wK), iK.d(wK, {
+      fetchAndDecode: () => VK,
+      gunzipped: () => XK,
+      moduleBuild: () => AK,
+      reportDataLoadFailureLater: () => rK
     });
-    var xh = Bh(423);
-    const Vh = "[bloxd-wasm-client]";
+    var pK = iK(432);
+    const aK = "[bloxd-wasm-client]";
 
-    function kh(hh) {
-      const bh = {
+    function AK(KK) {
+      const wK = {
         wasm: "unknown",
-        client: String(xh.c)
+        client: String(pK.b)
       };
       try {
-        var Bh;
-        bh.wasm = null !== (Bh = null === hh || void 0 === hh ? void 0 : hh.nT()) && void 0 !== Bh ? Bh : bh.wasm
+        var iK;
+        wK.wasm = null !== (iK = null === KK || void 0 === KK ? void 0 : KK.Tv()) && void 0 !== iK ? iK : wK.wasm
       } catch {}
-      return bh
+      return wK
     }
-    async function Oh(hh) {
-      if (hh.length < 2 || 31 !== hh[0] || 139 !== hh[1]) return hh;
+    async function XK(KK) {
+      if (KK.length < 2 || 31 !== KK[0] || 139 !== KK[1]) return KK;
       if ("undefined" === typeof DecompressionStream) {
         const {
-          ungzip: bh
-        } = await Bh.e(332).then((() => Bh(43112)));
-        return bh(hh)
+          ungzip: wK
+        } = await iK.e(332).then((() => iK(43104)));
+        return wK(KK)
       }
-      const bh = new Blob([hh]).stream().pipeThrough(new DecompressionStream("gzip"));
-      return new Uint8Array(await new Response(bh).arrayBuffer())
+      const wK = new Blob([KK]).stream().pipeThrough(new DecompressionStream("gzip"));
+      return new Uint8Array(await new Response(wK).arrayBuffer())
     }
-    async function vh(hh, bh) {
-      let Bh;
+    async function VK(KK, wK) {
+      let iK;
       try {
-        Bh = await hh()
-      } catch (xh) {
+        iK = await KK()
+      } catch (pK) {
         return {
           stage: "fetch",
-          error: xh
+          error: pK
         }
       }
       try {
-        return bh(Bh) ? null : {
+        return wK(iK) ? null : {
           stage: "decode",
           error: null
         }
-      } catch (xh) {
+      } catch (pK) {
         return {
           stage: "decode",
-          error: xh
+          error: pK
         }
       }
     }
 
-    function Zh(hh, bh, xh, kh) {
-      Promise.all([Bh.e(106), Bh.e(308), Bh.e(152), Bh.e(172)]).then((() => Bh(42302))).then((Bh => {
+    function rK(KK, wK, pK, AK) {
+      Promise.all([iK.e(106), iK.e(308), iK.e(152), iK.e(172)]).then((() => iK(42292))).then((iK => {
         let {
-          reportDataLoadFailure: Vh
-        } = Bh;
-        Vh(hh, bh, xh, kh)
-      }), (bh => {
-        console.warn(`${Vh} ${hh} didn't load, and the report couldn't be sent`, xh.error, bh)
+          reportDataLoadFailure: aK
+        } = iK;
+        aK(KK, wK, pK, AK)
+      }), (wK => {
+        console.warn(`${aK} ${KK} didn't load, and the report couldn't be sent`, pK.error, wK)
       }))
     }
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const KK in modules) Object.freeze(modules[KK]);

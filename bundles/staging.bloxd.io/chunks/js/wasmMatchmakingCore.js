@@ -1,46 +1,46 @@
 export const id = 90;
 export const ids = [90];
 export const modules = {
-  42716: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      b: () => vh,
-      d: () => Oh,
-      f: () => Zh,
-      h: () => Rh
+  42679: (KK, wK, iK) => {
+    iK.d(wK, {
+      c: () => VK,
+      e: () => XK,
+      g: () => rK,
+      j: () => QK
     });
-    let xh = 0;
-    const Vh = new Set;
+    let pK = 0;
+    const aK = new Set;
 
-    function kh() {
-      for (const hh of [...Vh]) hh()
+    function AK() {
+      for (const KK of [...aK]) KK()
     }
 
-    function Oh(hh) {
-      let bh = !0;
-      xh++, 1 === xh && kh();
-      const Bh = () => {
-        bh && (bh = !1, null === hh || void 0 === hh || hh.removeEventListener("abort", Bh), xh--, 0 === xh && kh())
+    function XK(KK) {
+      let wK = !0;
+      pK++, 1 === pK && AK();
+      const iK = () => {
+        wK && (wK = !1, null === KK || void 0 === KK || KK.removeEventListener("abort", iK), pK--, 0 === pK && AK())
       };
-      return null !== hh && void 0 !== hh && hh.aborted ? Bh() : null === hh || void 0 === hh || hh.addEventListener("abort", Bh, {
+      return null !== KK && void 0 !== KK && KK.aborted ? iK() : null === KK || void 0 === KK || KK.addEventListener("abort", iK, {
         once: !0
-      }), Bh
+      }), iK
     }
 
-    function vh(hh, bh) {
-      const Bh = Oh(bh);
-      return hh.then(Bh, Bh), hh
+    function VK(KK, wK) {
+      const iK = XK(wK);
+      return KK.then(iK, iK), KK
     }
 
-    function Zh() {
-      return xh > 0
+    function rK() {
+      return pK > 0
     }
 
-    function Rh(hh) {
-      return Vh.add(hh), () => {
-        Vh.delete(hh)
+    function QK(KK) {
+      return aK.add(KK), () => {
+        aK.delete(KK)
       }
     }
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const KK in modules) Object.freeze(modules[KK]);

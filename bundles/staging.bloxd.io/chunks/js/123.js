@@ -1,72 +1,72 @@
 export const id = 123;
 export const ids = [123];
 export const modules = {
-  8393: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      $: () => nb,
-      B: () => Kh,
-      Cb: () => jh,
-      Cc: () => qh,
-      D: () => Xh,
-      Eb: () => Gh,
-      Ec: () => zh,
-      F: () => Sh,
-      G: () => vb,
-      Hc: () => kb,
-      Ib: () => yh,
-      Ic: () => Vh,
-      J: () => Hh,
-      K: () => sh,
-      Kb: () => eh,
-      Lb: () => Ph,
-      M: () => Ob,
-      Mc: () => Rb,
-      N: () => fh,
-      Ob: () => Vb,
-      Q: () => Fh,
-      R: () => gh,
-      Rb: () => Bb,
-      Ub: () => uh,
-      V: () => Oh,
-      W: () => vh,
-      Wb: () => rh,
-      Y: () => xh,
-      Z: () => kh,
-      Zb: () => Mh,
-      _: () => ah,
-      bc: () => Uh,
-      cb: () => Wh,
-      d: () => Yh,
-      eb: () => Th,
-      ec: () => ph,
-      fb: () => oh,
-      g: () => ih,
-      ic: () => dh,
-      jb: () => nh,
-      k: () => lh,
-      l: () => Ch,
-      lb: () => Zh,
-      mc: () => Dh,
-      n: () => mh,
-      nc: () => ch,
-      o: () => wh,
-      pb: () => Nh,
-      pc: () => Ah,
-      q: () => th,
-      t: () => Jh,
-      tb: () => Rh,
-      tc: () => xb,
-      v: () => Ih,
-      vb: () => Lh,
-      wc: () => Eh,
-      xc: () => hb,
-      y: () => Zb,
-      yb: () => Qh,
-      yc: () => bb
+  8645: (KK, wK, iK) => {
+    iK.d(wK, {
+      $: () => dK,
+      $b: () => BK,
+      A: () => PK,
+      Bb: () => OK,
+      Cc: () => Kw,
+      D: () => cK,
+      Db: () => QK,
+      Ec: () => ww,
+      F: () => JK,
+      Hb: () => hK,
+      Hc: () => oK,
+      Ib: () => HK,
+      J: () => Vw,
+      Jb: () => yK,
+      Kc: () => FK,
+      L: () => jK,
+      Lc: () => Aw,
+      Mb: () => SK,
+      N: () => eK,
+      Nc: () => aK,
+      Ob: () => mK,
+      Qc: () => Qw,
+      R: () => Xw,
+      Sb: () => zK,
+      Tb: () => TK,
+      Ub: () => aw,
+      V: () => RK,
+      X: () => fK,
+      Yb: () => iw,
+      ac: () => GK,
+      cb: () => XK,
+      dc: () => lK,
+      e: () => LK,
+      g: () => IK,
+      gb: () => VK,
+      hc: () => EK,
+      i: () => qK,
+      jb: () => pK,
+      k: () => gK,
+      lc: () => NK,
+      mb: () => AK,
+      nb: () => MK,
+      o: () => uK,
+      ob: () => Ww,
+      oc: () => bK,
+      p: () => YK,
+      pc: () => xK,
+      q: () => tK,
+      qb: () => vK,
+      s: () => DK,
+      sc: () => ZK,
+      tb: () => sK,
+      u: () => CK,
+      vb: () => UK,
+      w: () => rw,
+      wc: () => kK,
+      xb: () => WK,
+      xc: () => pw,
+      yb: () => rK,
+      zc: () => nK
     });
-    const xh = 42,
-      Vh = 33.333333333333336,
-      kh = {
+    const pK = 42,
+      aK = 33.333333333333336,
+      AK = {
         AbiVersion: 0,
         Status: 1,
         LastError: 2,
@@ -110,30 +110,30 @@ export const modules = {
         UploadLargestImage: 40,
         GrowthCopyBytes: 41
       },
-      Oh = {
+      XK = {
         NotYet: 0,
         Drawn: 1,
         Backstop: 2,
         HeldBackstop: 3
       },
-      vh = {
+      VK = {
         NotDrawn: 0,
         Drawn: 1,
         Paced: 2
       },
-      Zh = {
+      rK = {
         Refused: 0,
         Drawn: 1,
         Paced: 2,
         NotDrawn: 3
       },
-      Rh = {
+      QK = {
         AheadMask: 15,
         Defaulted: 128,
         LagsShift: 8,
         CountMask: 4095
       },
-      nh = {
+      WK = {
         TerrainDrawn: 1,
         ChunkRequested: 2,
         ChunkStored: 4,
@@ -145,13 +145,13 @@ export const modules = {
         PlacedLateNear: 1024,
         PlacedLateFar: 2048
       },
-      oh = {
+      UK = {
         PlayerBound: 32,
         JoinPreload: 64,
         ProgramsAlone: 4096
       },
-      Wh = 22,
-      Th = {
+      vK = 22,
+      sK = {
         ChunksReceived: 0,
         ChunksStored: 1,
         JobsSent: 2,
@@ -175,13 +175,13 @@ export const modules = {
         ChunksWanted: 20,
         JobsQueued: 21
       },
-      Hh = {
+      jK = {
         Look: 0,
         Remesh: 1,
         CameraSet: 2,
         Break: 3
       },
-      th = {
+      tK = {
         Block: 0,
         CanChange: 1,
         Rule: 2,
@@ -194,27 +194,27 @@ export const modules = {
         BreakHeld: 16,
         Words: 17
       },
-      fh = {
+      RK = {
         Default: 0,
         Cell: 1,
         Area: 2,
         Type: 3
       },
-      Xh = {
+      cK = {
         Length: 1,
         NotFinite: 2,
         ZeroDirection: 3,
         OutOfRange: 4,
         UnknownKind: 5
       },
-      Kh = {
+      PK = {
         SetCamDir: 1,
         SetCameraZoom: 2,
         PlayerZoom: 3,
         ForcedDirection: 4,
         ScriptedPose: 449
       },
-      mh = {
+      uK = {
         Leaves: 1,
         SnowDrop: 2,
         SnowFlurry: 4,
@@ -225,7 +225,7 @@ export const modules = {
         CrystalGlint: 128,
         OreGlint: 256
       },
-      wh = {
+      YK = {
         LabLow: 0,
         Default: 1,
         High: 2,
@@ -233,17 +233,17 @@ export const modules = {
         Phone: 4,
         PhoneLowPack: 5
       },
-      lh = {
+      qK = {
         LowPack: 0,
         Phone: 0,
         PhoneLowPack: 0
       },
-      Ch = 16,
-      ih = 524288,
-      Yh = 1048576,
-      Qh = 8,
-      Lh = 1,
-      ph = {
+      gK = 16,
+      IK = 524288,
+      LK = 1048576,
+      HK = 8,
+      hK = 1,
+      NK = {
         Edit: 0,
         Sent: 1,
         Done: 2,
@@ -254,22 +254,22 @@ export const modules = {
         Stale: 7,
         Audit: 8
       },
-      dh = {
+      bK = {
         Empty: 1,
         OldGeneration: 2,
         Waiting: 4,
         KeptLast: 8
       },
-      Ih = 6,
-      Jh = 1,
-      Sh = {
+      CK = 6,
+      DK = 1,
+      JK = {
         SetCamDir: 0,
         Forced: 1,
         ScriptedTake: 2,
         ScriptedPose: 3,
         ScriptedRelease: 4
       },
-      ah = {
+      MK = {
         KeyDown: 1,
         KeyUp: 2,
         MouseMove: 3,
@@ -297,12 +297,12 @@ export const modules = {
         PadLook: 25,
         EnvPrefs: 32
       },
-      Nh = {
+      OK = {
         Frame: 1,
         Open: 2,
         Close: 3
       },
-      gh = {
+      dK = {
         RawMessage: 1,
         CoreErrors: 2,
         LocalHurt: 16,
@@ -356,7 +356,7 @@ export const modules = {
         RenderReload: 3,
         TerrainTexturesWanted: 4
       },
-      Fh = {
+      fK = {
         EntityInfo: 1,
         EntityTable: 2,
         CoreErrors: 4,
@@ -366,10 +366,10 @@ export const modules = {
         PlayerHud: 64,
         GameCalls: 128
       },
-      sh = 4,
-      qh = 4,
-      zh = 65535,
-      ch = {
+      eK = 4,
+      oK = 4,
+      FK = 65535,
+      ZK = {
         Open: 1,
         TooLarge: 2,
         NothingStaged: 3,
@@ -382,7 +382,7 @@ export const modules = {
         ModuleTrap: 10,
         Port: 11
       },
-      Dh = {
+      xK = {
         Busy: 0,
         Range: 1,
         OtherBody: 2,
@@ -390,12 +390,12 @@ export const modules = {
         Corrupt: 4,
         Ended: 5
       },
-      jh = 88,
-      eh = 0,
-      Gh = 24,
-      yh = 48,
-      Ph = 80,
-      rh = {
+      yK = 88,
+      zK = 0,
+      SK = 24,
+      mK = 48,
+      TK = 80,
+      GK = {
         FilePartDone: 526,
         FileDone: 527,
         Control: 528,
@@ -406,18 +406,18 @@ export const modules = {
         Killfeed: 533,
         Session: 534
       },
-      Uh = {
+      EK = {
         ToggleRecording: 0,
         SaveClip: 1,
         ViewerOpened: 2,
         ViewerClosed: 3
       },
-      Ah = {
+      kK = {
         Clip: 0,
         Recording: 1,
         Edited: 2
       },
-      Mh = {
+      lK = {
         RecordingStarted: 0,
         RecordingStopped: 1,
         RecordingDiscarded: 2,
@@ -435,34 +435,34 @@ export const modules = {
         SaveFailed: 14,
         RecordingTurnedOff: 15
       },
-      Eh = {
+      nK = {
         Cleared: 0,
         Text: 1,
         Int: 2,
         Double: 3
       },
-      uh = 65535,
-      hb = {
+      BK = 65535,
+      Kw = {
         FlyingText: 1,
         PlayerKilled: 2,
         Killfeed: 3
       },
-      bb = {
+      ww = {
         None: 0,
         Paused: 1,
         Playing: 2,
         Cropping: 3,
         Loading: 4
       },
-      Bb = 2,
-      xb = {
+      iw = 2,
+      pw = {
         UiText: 0,
         Environment: 6,
         Hud: 12,
         Count: 19
       },
-      Vb = ["RightInfoText", "middleTextTop", "middleTextUpper", "middleTextLower", "crosshairText", "headerChips", "skyBox", "fogColourOverride", "fogChunkDistanceOverride", "cameraTint", "fogOnSkybox", "fogBlockDistanceOverride", "_health", "_totalMaxHealth", "_shield", "maxShield", "_aura", "auraPerLevel", "maxAuraLevel"],
-      kb = {
+      aw = ["RightInfoText", "middleTextTop", "middleTextUpper", "middleTextLower", "crosshairText", "headerChips", "skyBox", "fogColourOverride", "fogChunkDistanceOverride", "cameraTint", "fogOnSkybox", "fogBlockDistanceOverride", "_health", "_totalMaxHealth", "_shield", "maxShield", "_aura", "auraPerLevel", "maxAuraLevel"],
+      Aw = {
         SkyTable: 600,
         SkyImagesReady: 601,
         SkyTableHeaderBytes: 8,
@@ -476,7 +476,7 @@ export const modules = {
         CubeFaces: 6,
         Failed: 0
       },
-      Ob = {
+      Xw = {
         Bytes: 88,
         Inclination: 0,
         Turbidity: 1,
@@ -503,7 +503,7 @@ export const modules = {
         PresentAt: 80,
         FlagsAt: 84
       },
-      vb = {
+      Vw = {
         None: 0,
         InputOverCapacity: 1,
         InputTruncated: 2,
@@ -661,8 +661,8 @@ export const modules = {
         ReplayDrops: 87,
         ReplayRecorderDrops: 304
       },
-      Zb = 8,
-      Rb = {
+      rw = 8,
+      Qw = {
         GameCodeMessage: 4,
         NewOtherEntitySettings: 23,
         NewClientOptions: 37,
@@ -688,120 +688,120 @@ export const modules = {
         WorldVariation: 5,
         EditItemCraftingRecipes: 78
       },
-      nb = ["interactionPrompt", "showDamageAmounts", "killfeedColour", "colorInLobbyLeaderboard", "lobbyLeaderboardValues", "lobbyLeaderboardTags", "alwaysInInterest"]
+      Ww = ["interactionPrompt", "showDamageAmounts", "killfeedColour", "colorInLobbyLeaderboard", "lobbyLeaderboardValues", "lobbyLeaderboardTags", "alwaysInInterest"]
   },
-  39660: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      b: () => Rh,
-      c: () => nh,
-      d: () => Oh
+  39700: (KK, wK, iK) => {
+    iK.d(wK, {
+      b: () => QK,
+      f: () => WK,
+      i: () => XK
     });
-    var xh = Bh(87),
-      Vh = Bh(777),
-      kh = Bh(6528);
+    var pK = iK(96),
+      aK = iK(746),
+      AK = iK(6655);
 
-    function Oh(hh, bh, Bh) {
-      if ("webgpu" === hh) return Bh ? ((0, xh.seedGpuVendor)(Bh), {
-        vendor: Bh,
+    function XK(KK, wK, iK) {
+      if ("webgpu" === KK) return iK ? ((0, pK.seedGpuVendor)(iK), {
+        vendor: iK,
         renderer: ""
       }) : null;
       try {
-        const Bh = oh(hh, bh);
-        "webgl" === hh && Bh && (0, Vh.H)(Bh);
-        const Oh = null === Bh || void 0 === Bh ? void 0 : Bh.getExtension("WEBGL_debug_renderer_info");
-        if (Bh && Oh) {
-          const hh = String(Bh.getParameter(Oh.UNMASKED_VENDOR_WEBGL)),
-            bh = String(Bh.getParameter(Oh.UNMASKED_RENDERER_WEBGL));
-          return (0, xh.seedGpuVendor)(hh), (0, Vh.L)(hh, bh), (0, kh.o)(bh), {
-            vendor: hh,
-            renderer: bh
+        const iK = UK(KK, wK);
+        "webgl" === KK && iK && (0, aK.v)(iK);
+        const XK = null === iK || void 0 === iK ? void 0 : iK.getExtension("WEBGL_debug_renderer_info");
+        if (iK && XK) {
+          const KK = String(iK.getParameter(XK.UNMASKED_VENDOR_WEBGL)),
+            wK = String(iK.getParameter(XK.UNMASKED_RENDERER_WEBGL));
+          return (0, pK.seedGpuVendor)(KK), (0, aK.C)(KK, wK), (0, AK.k)(wK), {
+            vendor: KK,
+            renderer: wK
           }
         }
-        Bh && (0, Vh.L)(String(Bh.getParameter(Bh.VENDOR)), String(Bh.getParameter(Bh.RENDERER)))
+        iK && (0, aK.C)(String(iK.getParameter(iK.VENDOR)), String(iK.getParameter(iK.RENDERER)))
       } catch {}
-      return (0, kh.x)(), null
+      return (0, AK.t)(), null
     }
-    const vh = !0;
-    let Zh = !1;
+    const VK = !0;
+    let rK = !1;
 
-    function Rh(hh) {
-      const bh = [];
+    function QK(KK) {
+      const wK = [];
       try {
-        const Bh = oh("webgl", hh);
-        if (Bh) {
-          const hh = Bh.getExtension("WEBGL_debug_renderer_info"),
-            xh = [Bh.VENDOR, Bh.RENDERER, ...hh ? [hh.UNMASKED_VENDOR_WEBGL, hh.UNMASKED_RENDERER_WEBGL] : []];
-          bh.push(...xh.map((hh => String(Bh.getParameter(hh)))))
+        const iK = UK("webgl", KK);
+        if (iK) {
+          const KK = iK.getExtension("WEBGL_debug_renderer_info"),
+            pK = [iK.VENDOR, iK.RENDERER, ...KK ? [KK.UNMASKED_VENDOR_WEBGL, KK.UNMASKED_RENDERER_WEBGL] : []];
+          wK.push(...pK.map((KK => String(iK.getParameter(KK)))))
         }
       } catch {}
-      const Bh = bh.join(" ");
-      Zh = vh && /PowerVR|Imagination/.test(Bh) && Bh.includes("ANGLE"), Zh && console.info("[rendererGpu] a PowerVR GPU through ANGLE: images come with their mip levels")
+      const iK = wK.join(" ");
+      rK = VK && /PowerVR|Imagination/.test(iK) && iK.includes("ANGLE"), rK && console.info("[rendererGpu] a PowerVR GPU through ANGLE: images come with their mip levels")
     }
 
-    function nh() {
-      return Zh
+    function WK() {
+      return rK
     }
 
-    function oh(hh, bh) {
-      return "transferControlToOffscreen" in bh ? "webgl" === hh ? bh.getContext("webgl2") : bh.getContext("webgl") : bh.getContext("webgl2")
+    function UK(KK, wK) {
+      return "transferControlToOffscreen" in wK ? "webgl" === KK ? wK.getContext("webgl2") : wK.getContext("webgl") : wK.getContext("webgl2")
     }
   },
-  39674: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => Rh,
-      h: () => Wh,
-      j: () => oh
+  39710: (KK, wK, iK) => {
+    iK.d(wK, {
+      e: () => QK,
+      g: () => vK,
+      k: () => UK
     });
-    var xh = Bh(933),
-      Vh = Bh(6377),
-      kh = Bh(87),
-      Oh = Bh(768),
-      vh = Bh(1020);
-    const Zh = new Set;
+    var pK = iK(905),
+      aK = iK(6533),
+      AK = iK(96),
+      XK = iK(743),
+      VK = iK(1018);
+    const rK = new Set;
 
-    function Rh() {
-      let hh = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : Zh;
-      if (vh.e) return;
-      const bh = (0, kh.pageOperatingSystem)();
-      if ("android" !== bh && "windows" !== bh) return;
-      if ("windows" === bh) {
-        if ((0, vh.b)("webgl_default")) return;
-        return hh => "qualcomm" === (0, kh.normaliseGpuVendor)((0, Oh.e)(hh).vendor)
+    function QK() {
+      let KK = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : rK;
+      if (VK.e) return;
+      const wK = (0, AK.pageOperatingSystem)();
+      if ("android" !== wK && "windows" !== wK) return;
+      if ("windows" === wK) {
+        if ((0, VK.d)("webgl_default")) return;
+        return KK => "qualcomm" === (0, AK.normaliseGpuVendor)((0, XK.d)(KK).vendor)
       }
-      const Bh = (0, xh.t)();
-      return null !== Bh && hh.has(Bh) ? hh => (0, xh.s)((0, Oh.e)(hh).vendor, Bh) : "compat" === (0, Vh.f)() ? function(hh) {
-        if (null !== hh && Vh.b.has(hh)) return;
-        return bh => {
+      const iK = (0, pK.q)();
+      return null !== iK && KK.has(iK) ? KK => (0, pK.p)((0, XK.d)(KK).vendor, iK) : "compat" === (0, aK.c)() ? function(KK) {
+        if (null !== KK && aK.b.has(KK)) return;
+        return wK => {
           const {
-            vendor: Bh,
-            architecture: vh
-          } = (0, Oh.e)(bh);
-          return null !== hh ? function(hh, bh) {
-            return (0, xh.s)(hh, bh) || (0, xh.m)(hh, "") === bh
-          }(Bh, hh) : !nh.has((0, kh.normaliseGpuVendor)(Bh)) && !Vh.b.has((0, xh.m)(Bh, vh))
+            vendor: iK,
+            architecture: VK
+          } = (0, XK.d)(wK);
+          return null !== KK ? function(KK, wK) {
+            return (0, pK.p)(KK, wK) || (0, pK.g)(KK, "") === wK
+          }(iK, KK) : !WK.has((0, AK.normaliseGpuVendor)(iK)) && !aK.b.has((0, pK.g)(iK, VK))
         }
-      }(Bh) : void 0
+      }(iK) : void 0
     }
-    const nh = new Set(["arm", "powervr"]);
+    const WK = new Set(["arm", "powervr"]);
 
-    function oh(hh, bh) {
-      return "override" === hh ? () => !0 : bh()
+    function UK(KK, wK) {
+      return "override" === KK ? () => !0 : wK()
     }
-    async function Wh() {
+    async function vK() {
       try {
-        const hh = Rh(),
-          bh = navigator.gpu;
-        if (void 0 === hh || void 0 === bh) return !1;
-        const Bh = await (0, Oh.o)(bh, {
+        const KK = QK(),
+          wK = navigator.gpu;
+        if (void 0 === KK || void 0 === wK) return !1;
+        const iK = await (0, XK.l)(wK, {
           seed: !1,
-          compatibility: hh
+          compatibility: KK
         });
-        return "string" !== typeof Bh && Bh.compatibility && !(0, Oh.i)(Bh.adapter)
-      } catch (hh) {
-        return console.error("WebGPU compatibility-mode adapter request failed.", hh), !1
+        return "string" !== typeof iK && iK.compatibility && !(0, XK.f)(iK.adapter)
+      } catch (KK) {
+        return console.error("WebGPU compatibility-mode adapter request failed.", KK), !1
       }
     }
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const KK in modules) Object.freeze(modules[KK]);

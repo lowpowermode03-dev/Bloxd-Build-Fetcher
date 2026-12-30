@@ -1,514 +1,514 @@
 export const id = 140;
 export const ids = [140];
 export const modules = {
-  8484: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => Wh
+  8732: (KK, wK, iK) => {
+    iK.d(wK, {
+      d: () => vK
     });
-    var xh = Bh(1326),
-      Vh = Bh.n(xh),
-      kh = Bh(1835),
-      Oh = Bh(1937),
-      vh = Bh(5793),
-      Zh = Bh(810),
-      Rh = Bh(5768),
-      nh = Bh(7014),
-      oh = Bh(1364);
+    var pK = iK(1340),
+      aK = iK.n(pK),
+      AK = iK(1884),
+      XK = iK(1988),
+      VK = iK(5956),
+      rK = iK(775),
+      QK = iK(5933),
+      WK = iK(7173),
+      UK = iK(1368);
 
-    function Wh(hh) {
+    function vK(KK) {
       let {
-        game: bh,
-        defer: Bh = !1
-      } = hh;
-      const xh = (0, Zh.is99NightsCrazyGamesBundle)() ? "large" : "small",
-        Wh = (0, Rh.e)(bh, xh),
-        Th = (0, vh.f)(Wh, {
-          defer: Bh
+        game: wK,
+        defer: iK = !1
+      } = KK;
+      const pK = (0, rK.is99NightsCrazyGamesBundle)() ? "large" : "small",
+        vK = (0, QK.e)(wK, pK),
+        sK = (0, VK.g)(vK, {
+          defer: iK
         }),
-        Hh = void 0 !== Th.blurhash;
-      return (0, oh.jsxs)("div", {
+        jK = void 0 !== sK.blurhash;
+      return (0, UK.jsxs)("div", {
         className: "SchematicImageContainer",
-        children: [Th.isLoading && !Hh && (0, oh.jsx)(Oh.c, {
+        children: [sK.isLoading && !jK && (0, UK.jsx)(XK.e, {
           loaderType: "Secondary"
-        }), !Th.failed && (null !== Th.src || Hh) && (0, oh.jsx)("div", {
-          className: Vh()("SchematicImage", nh.e, {
-            SchematicImageFadeIn: Th.fadeIn && !Hh
+        }), !sK.failed && (null !== sK.src || jK) && (0, UK.jsx)("div", {
+          className: aK()("SchematicImage", WK.j, {
+            SchematicImageFadeIn: sK.fadeIn && !jK
           }),
-          style: (0, nh.d)(Th),
-          children: (0, oh.jsx)(nh.b, {
-            image: Th
+          style: (0, WK.i)(sK),
+          children: (0, UK.jsx)(WK.e, {
+            image: sK
           })
-        }), Th.failed && (0, oh.jsx)("div", {
+        }), sK.failed && (0, UK.jsx)("div", {
           className: "SchematicImageError",
-          children: (0, oh.jsx)(kh.b, {
+          children: (0, UK.jsx)(AK.b, {
             name: "face-dizzy"
           })
         })]
       })
     }
   },
-  10183: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => th,
-      g: () => oh,
-      h: () => Hh,
-      j: () => Th,
-      l: () => Wh
+  10469: (KK, wK, iK) => {
+    iK.d(wK, {
+      d: () => tK,
+      g: () => UK,
+      i: () => jK,
+      m: () => sK,
+      p: () => vK
     });
-    Bh(10190);
-    var xh = Bh(52),
-      Vh = Bh(1981),
-      kh = Bh(1467),
-      Oh = Bh(1835),
-      vh = Bh(1974),
-      Zh = Bh(1388),
-      Rh = Bh(10199),
-      nh = Bh(1364);
-    const oh = (0, xh.createContext)(!1);
+    iK(10476);
+    var pK = iK(59),
+      aK = iK(2032),
+      AK = iK(1496),
+      XK = iK(1884),
+      VK = iK(2029),
+      rK = iK(1397),
+      QK = iK(10478),
+      WK = iK(1368);
+    const UK = (0, pK.createContext)(!1);
 
-    function Wh() {
-      return (0, xh.useContext)(oh)
+    function vK() {
+      return (0, pK.useContext)(UK)
     }
 
-    function Th() {
+    function sK() {
       const {
-        userContext: hh
-      } = (0, Zh.e)(), [bh] = (0, Vh.e)();
-      return bh.get(Rh.q) === Rh.n && hh.playerHasRank("developer")
+        userContext: KK
+      } = (0, rK.c)(), [wK] = (0, aK.f)();
+      return wK.get(QK.l) === QK.i && KK.playerHasRank("developer")
     }
 
-    function Hh(hh) {
+    function jK(KK) {
       let {
-        to: bh
-      } = hh;
+        to: wK
+      } = KK;
       const {
-        t: Bh
-      } = (0, kh.D)();
-      return (0, nh.jsxs)(vh.LinkPreserveSearch, {
+        t: iK
+      } = (0, AK.C)();
+      return (0, WK.jsxs)(VK.LinkPreserveSearch, {
         className: "StudioMonetiseLink StudioMonetiseArrowLink",
-        to: bh,
-        children: [(0, nh.jsx)(Oh.b, {
+        to: wK,
+        children: [(0, WK.jsx)(XK.b, {
           name: "eye"
-        }), Bh("creatorMonetise:viewAsCreator")]
+        }), iK("creatorMonetise:viewAsCreator")]
       })
     }
 
-    function th(hh) {
+    function tK(KK) {
       let {
-        name: bh,
-        exitTo: Bh,
-        tabTo: xh
-      } = hh;
+        name: wK,
+        exitTo: iK,
+        tabTo: pK
+      } = KK;
       const {
-        t: Vh
-      } = (0, kh.D)(), [Zh, Rh] = Vh("creatorMonetise:viewingAs", {
+        t: aK
+      } = (0, AK.C)(), [rK, QK] = aK("creatorMonetise:viewingAs", {
         name: "\x01"
       }).split("\x01");
-      return (0, nh.jsxs)("div", {
+      return (0, WK.jsxs)("div", {
         className: "CreatorViewBar",
-        children: [(0, nh.jsxs)("span", {
+        children: [(0, WK.jsxs)("span", {
           className: "CreatorViewBarText",
-          children: [(0, nh.jsx)(Oh.b, {
+          children: [(0, WK.jsx)(XK.b, {
             name: "eye"
-          }), null === bh && Vh("creatorMonetise:viewingAsCreator"), null !== bh && (0, nh.jsxs)("span", {
-            children: [Zh, void 0 === xh ? bh : (0, nh.jsx)(vh.LinkPreserveSearch, {
+          }), null === wK && aK("creatorMonetise:viewingAsCreator"), null !== wK && (0, WK.jsxs)("span", {
+            children: [rK, void 0 === pK ? wK : (0, WK.jsx)(VK.LinkPreserveSearch, {
               className: "StudioMonetiseLink",
-              to: xh,
-              children: bh
-            }), Rh]
+              to: pK,
+              children: wK
+            }), QK]
           })]
-        }), (0, nh.jsx)(vh.LinkPreserveSearch, {
+        }), (0, WK.jsx)(VK.LinkPreserveSearch, {
           className: "StudioMonetiseLink",
-          to: Bh,
-          children: Vh("creatorMonetise:viewingAsExit")
+          to: iK,
+          children: aK("creatorMonetise:viewingAsExit")
         })]
       })
     }
   },
-  10199: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => Zh,
-      g: () => vh,
-      j: () => Rh,
-      n: () => Oh,
-      q: () => kh
+  10478: (KK, wK, iK) => {
+    iK.d(wK, {
+      e: () => rK,
+      g: () => VK,
+      h: () => QK,
+      i: () => XK,
+      l: () => AK
     });
-    var xh = Bh(1305),
-      Vh = Bh(2007);
-    const kh = "viewAs",
-      Oh = "creator";
+    var pK = iK(1309),
+      aK = iK(2060);
+    const AK = "viewAs",
+      XK = "creator";
 
-    function vh(hh) {
-      let bh = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      const Bh = (0, Vh.l)((0, xh.e)(hh), "monetise");
-      return bh ? `${Bh}&${kh}=${Oh}` : Bh
+    function VK(KK) {
+      let wK = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      const iK = (0, aK.u)((0, pK.c)(KK), "monetise");
+      return wK ? `${iK}&${AK}=${XK}` : iK
     }
 
-    function Zh(hh) {
-      let bh = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-      const Bh = `${Vh.p.monetise}/${encodeURIComponent(hh)}`;
-      return bh ? `${Bh}?${kh}=${Oh}` : Bh
+    function rK(KK) {
+      let wK = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+      const iK = `${aK.B.monetise}/${encodeURIComponent(KK)}`;
+      return wK ? `${iK}?${AK}=${XK}` : iK
     }
-    const Rh = "/docs/how-to-monetise-your-game"
+    const QK = "/docs/how-to-monetise-your-game"
   },
-  10166: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => Zh
+  10438: (KK, wK, iK) => {
+    iK.d(wK, {
+      c: () => rK
     });
-    var xh = Bh(1326),
-      Vh = Bh.n(xh),
-      kh = Bh(734),
-      Oh = Bh(1467),
-      vh = Bh(1364);
+    var pK = iK(1340),
+      aK = iK.n(pK),
+      AK = iK(710),
+      XK = iK(1496),
+      VK = iK(1368);
 
-    function Zh(hh) {
+    function rK(KK) {
       let {
-        ccu: bh
-      } = hh;
+        ccu: wK
+      } = KK;
       const {
-        t: Bh
-      } = (0, Oh.D)();
-      return (0, vh.jsxs)("div", {
-        className: Vh()("StudioLiveCcu", {
-          StudioLiveCcuUnknown: null === bh
+        t: iK
+      } = (0, XK.C)();
+      return (0, VK.jsxs)("div", {
+        className: aK()("StudioLiveCcu", {
+          StudioLiveCcuUnknown: null === wK
         }),
-        children: [(0, vh.jsx)("span", {
+        children: [(0, VK.jsx)("span", {
           className: "StudioLiveCcuDot"
-        }), Bh("studio:liveCcu", {
-          players: null === bh ? "-" : (0, kh.B)(bh)
+        }), iK("studio:liveCcu", {
+          players: null === wK ? "-" : (0, AK.I)(wK)
         })]
       })
     }
   },
-  10051: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => Oh,
-      d: () => kh,
-      g: () => Vh
+  10290: (KK, wK, iK) => {
+    iK.d(wK, {
+      d: () => XK,
+      h: () => AK,
+      k: () => aK
     });
-    var xh = Bh(52);
+    var pK = iK(59);
 
-    function Vh(hh, bh, Bh, Vh) {
+    function aK(KK, wK, iK, aK) {
       let {
-        keepOnReload: kh,
-        keepOnFailedReload: Oh = !1
+        keepOnReload: AK,
+        keepOnFailedReload: XK = !1
       } = arguments.length > 4 && void 0 !== arguments[4] ? arguments[4] : {};
-      const [vh, Zh] = (0, xh.useState)({
+      const [VK, rK] = (0, pK.useState)({
         status: "loading"
       });
-      (0, xh.useEffect)((() => {
-        if (!Bh) return;
-        let bh = !1;
-        return Zh((hh => "loaded" === hh.status && !0 === (null === kh || void 0 === kh ? void 0 : kh(hh.data)) ? hh : {
+      (0, pK.useEffect)((() => {
+        if (!iK) return;
+        let wK = !1;
+        return rK((KK => "loaded" === KK.status && !0 === (null === AK || void 0 === AK ? void 0 : AK(KK.data)) ? KK : {
           status: "loading"
-        })), hh().then((hh => {
-          bh || Zh({
+        })), KK().then((KK => {
+          wK || rK({
             status: "loaded",
-            data: hh
+            data: KK
           })
-        })).catch((hh => {
-          console.error(Vh, hh), bh || Zh((hh => Oh && "loaded" === hh.status ? hh : {
+        })).catch((KK => {
+          console.error(aK, KK), wK || rK((KK => XK && "loaded" === KK.status ? KK : {
             status: "error"
           }))
         })), () => {
-          bh = !0
+          wK = !0
         }
-      }), [Bh, ...bh]);
-      return [vh, (0, xh.useCallback)((hh => {
-        Zh((bh => "loaded" === bh.status ? {
+      }), [iK, ...wK]);
+      return [VK, (0, pK.useCallback)((KK => {
+        rK((wK => "loaded" === wK.status ? {
           status: "loaded",
-          data: hh(bh.data)
-        } : bh))
+          data: KK(wK.data)
+        } : wK))
       }), [])]
     }
 
-    function kh(hh, bh, Bh, xh) {
-      return Vh(hh, bh, Bh, xh)[0]
+    function AK(KK, wK, iK, pK) {
+      return aK(KK, wK, iK, pK)[0]
     }
 
-    function Oh() {
-      for (var hh = arguments.length, bh = new Array(hh), Bh = 0; Bh < hh; Bh++) bh[Bh] = arguments[Bh];
-      return bh.some((hh => "error" === hh.status)) ? "error" : bh.some((hh => "loading" === hh.status)) ? "loading" : "ready"
+    function XK() {
+      for (var KK = arguments.length, wK = new Array(KK), iK = 0; iK < KK; iK++) wK[iK] = arguments[iK];
+      return wK.some((KK => "error" === KK.status)) ? "error" : wK.some((KK => "loading" === KK.status)) ? "loading" : "ready"
     }
   },
-  8471: (hh, bh, Bh) => {
-    function xh(hh) {
+  8714: (KK, wK, iK) => {
+    function pK(KK) {
       return {
-        notAfter: hh
+        notAfter: KK
       }
     }
-    Bh.d(bh, {
-      e: () => Zh,
-      i: () => Rh,
-      k: () => vh,
-      n: () => xh,
-      o: () => Vh,
-      q: () => kh,
-      s: () => Oh,
-      v: () => nh,
-      z: () => oh
+    iK.d(wK, {
+      d: () => rK,
+      e: () => QK,
+      i: () => VK,
+      l: () => pK,
+      m: () => aK,
+      o: () => AK,
+      p: () => XK,
+      r: () => WK,
+      s: () => UK
     });
-    const Vh = xh("\\w$."),
-      kh = xh("\\w.,");
+    const aK = pK("\\w$."),
+      AK = pK("\\w.,");
 
-    function Oh(hh) {
-      return bh => Zh(bh, hh)
+    function XK(KK) {
+      return wK => rK(wK, KK)
     }
 
-    function vh(hh) {
-      return bh => !hh.test(bh.input.slice(0, bh.index))
+    function VK(KK) {
+      return wK => !KK.test(wK.input.slice(0, wK.index))
     }
 
-    function Zh(hh, bh) {
-      return hh.index > 0 && new RegExp(`[${bh}]`).test(hh.input[hh.index - 1])
+    function rK(KK, wK) {
+      return KK.index > 0 && new RegExp(`[${wK}]`).test(KK.input[KK.index - 1])
     }
 
-    function Rh(hh, bh, Bh) {
-      return function(hh) {
-        return void 0 !== hh && "function" !== typeof hh
-      }(Bh) ? function(hh, bh, Bh) {
-        const xh = bh.flags.replace(/[gy]/g, ""),
-          Vh = new RegExp(`[^${Bh}](?:${bh.source})`, `${xh}g`),
-          kh = [],
-          Oh = Bh => {
-            const xh = Bh.index + Bh[0].length;
-            return ("" === Bh[0] ? Wh(hh, bh, xh) : xh) - 1
+    function QK(KK, wK, iK) {
+      return function(KK) {
+        return void 0 !== KK && "function" !== typeof KK
+      }(iK) ? function(KK, wK, iK) {
+        const pK = wK.flags.replace(/[gy]/g, ""),
+          aK = new RegExp(`[^${iK}](?:${wK.source})`, `${pK}g`),
+          AK = [],
+          XK = iK => {
+            const pK = iK.index + iK[0].length;
+            return ("" === iK[0] ? vK(KK, wK, pK) : pK) - 1
           },
-          vh = new RegExp(`(?:${bh.source})`, `${xh}y`).exec(hh);
-        if (vh) {
-          if (kh.push(vh), !bh.global) return kh;
-          Vh.lastIndex = Oh(vh)
+          VK = new RegExp(`(?:${wK.source})`, `${pK}y`).exec(KK);
+        if (VK) {
+          if (AK.push(VK), !wK.global) return AK;
+          aK.lastIndex = XK(VK)
         }
-        for (let Zh = Vh.exec(hh); Zh; Zh = Vh.exec(hh)) {
-          const Bh = Wh(hh, bh, Zh.index) - Zh.index;
-          if (Zh[0] = Zh[0].slice(Bh), Zh.index += Bh, kh.push(Zh), !bh.global) break;
-          Vh.lastIndex = Oh(Zh)
+        for (let rK = aK.exec(KK); rK; rK = aK.exec(KK)) {
+          const iK = vK(KK, wK, rK.index) - rK.index;
+          if (rK[0] = rK[0].slice(iK), rK.index += iK, AK.push(rK), !wK.global) break;
+          aK.lastIndex = XK(rK)
         }
-        return kh
-      }(hh, bh, Bh.notAfter) : function(hh, bh, Bh) {
-        const xh = new RegExp(bh.source, `${bh.flags.replace(/[gy]/g,"")}g`),
-          Vh = [];
-        for (let kh = xh.exec(hh); kh; kh = xh.exec(hh))
-          if (!Bh || Bh(kh)) {
-            if (Vh.push(kh), !bh.global) break;
-            "" === kh[0] && (xh.lastIndex = Wh(hh, bh, xh.lastIndex))
-          } else xh.lastIndex = Wh(hh, bh, kh.index);
-        return Vh
-      }(hh, bh, Bh)
+        return AK
+      }(KK, wK, iK.notAfter) : function(KK, wK, iK) {
+        const pK = new RegExp(wK.source, `${wK.flags.replace(/[gy]/g,"")}g`),
+          aK = [];
+        for (let AK = pK.exec(KK); AK; AK = pK.exec(KK))
+          if (!iK || iK(AK)) {
+            if (aK.push(AK), !wK.global) break;
+            "" === AK[0] && (pK.lastIndex = vK(KK, wK, pK.lastIndex))
+          } else pK.lastIndex = vK(KK, wK, AK.index);
+        return aK
+      }(KK, wK, iK)
     }
 
-    function nh(hh, bh, Bh, xh) {
-      let Vh = "",
-        kh = 0;
-      for (const Oh of Rh(hh, bh, Bh)) Vh += hh.slice(kh, Oh.index) + xh(Oh), kh = Oh.index + Oh[0].length;
-      return Vh + hh.slice(kh)
+    function WK(KK, wK, iK, pK) {
+      let aK = "",
+        AK = 0;
+      for (const XK of QK(KK, wK, iK)) aK += KK.slice(AK, XK.index) + pK(XK), AK = XK.index + XK[0].length;
+      return aK + KK.slice(AK)
     }
 
-    function oh(hh, bh, Bh) {
-      const xh = [];
-      let Vh = 0;
-      for (const kh of Rh(hh, bh, Bh)) xh.push(hh.slice(Vh, kh.index)), Vh = kh.index + kh[0].length;
-      return [...xh, hh.slice(Vh)]
+    function UK(KK, wK, iK) {
+      const pK = [];
+      let aK = 0;
+      for (const AK of QK(KK, wK, iK)) pK.push(KK.slice(aK, AK.index)), aK = AK.index + AK[0].length;
+      return [...pK, KK.slice(aK)]
     }
 
-    function Wh(hh, bh, Bh) {
-      var xh;
-      return Bh + (bh.unicode && (null !== (xh = hh.codePointAt(Bh)) && void 0 !== xh ? xh : 0) > 65535 ? 2 : 1)
+    function vK(KK, wK, iK) {
+      var pK;
+      return iK + (wK.unicode && (null !== (pK = KK.codePointAt(iK)) && void 0 !== pK ? pK : 0) > 65535 ? 2 : 1)
     }
   },
-  10122: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => Oh,
-      i: () => vh,
-      l: () => kh,
-      o: () => Vh
+  10386: (KK, wK, iK) => {
+    iK.d(wK, {
+      c: () => XK,
+      f: () => VK,
+      j: () => AK,
+      l: () => aK
     });
-    var xh = Bh(10064);
+    var pK = iK(10312);
 
-    function Vh(hh) {
-      return hh.split(" / ").pop()
+    function aK(KK) {
+      return KK.split(" / ").pop()
     }
 
-    function kh(hh, bh) {
-      return /^-?\d+$/.test(bh) ? `${hh} ${bh}` : bh
+    function AK(KK, wK) {
+      return /^-?\d+$/.test(wK) ? `${KK} ${wK}` : wK
     }
 
-    function Oh(hh, bh) {
-      for (const [Bh, Vh] of Object.entries(hh))
-        if (Bh !== xh.e)
-          for (const [hh, xh] of Object.entries(Vh)) bh(Bh, hh, xh)
+    function XK(KK, wK) {
+      for (const [iK, aK] of Object.entries(KK))
+        if (iK !== pK.e)
+          for (const [KK, pK] of Object.entries(aK)) wK(iK, KK, pK)
     }
 
-    function vh(hh, bh) {
-      Oh(hh, ((hh, Bh, xh) => {
-        for (const [Vh, kh] of Object.entries(xh)) bh(hh, Bh, Vh, kh)
+    function VK(KK, wK) {
+      XK(KK, ((KK, iK, pK) => {
+        for (const [aK, AK] of Object.entries(pK)) wK(KK, iK, aK, AK)
       }))
     }
   },
-  10125: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      b: () => nh,
-      c: () => Rh,
-      d: () => Zh,
-      f: () => vh,
-      g: () => oh
+  10390: (KK, wK, iK) => {
+    iK.d(wK, {
+      e: () => WK,
+      i: () => QK,
+      l: () => rK,
+      n: () => VK,
+      o: () => UK
     });
-    var xh = Bh(10073),
-      Vh = Bh(10122);
-    const kh = /^(deaths?|died|dies|die|dead|killed|eliminated|elimination)$/,
-      Oh = /^(players?|by|from|the|of|to|in|on|at|other|unknown|none|type|cause|reason)$/;
+    var pK = iK(10318),
+      aK = iK(10386);
+    const AK = /^(deaths?|died|dies|die|dead|killed|eliminated|elimination)$/,
+      XK = /^(players?|by|from|the|of|to|in|on|at|other|unknown|none|type|cause|reason)$/;
 
-    function vh(hh) {
-      return (0, xh.w)(hh).some((hh => kh.test(hh)))
+    function VK(KK) {
+      return (0, pK.x)(KK).some((KK => AK.test(KK)))
     }
 
-    function Zh(hh, bh, Bh) {
-      const xh = new Map(hh.map((hh => [hh.name, hh]))),
-        kh = xh.get((0, Vh.o)(bh)),
-        Oh = xh.get((0, Vh.o)(Bh)),
-        Zh = new Map,
-        Rh = hh.filter((hh => {
-          const bh = Zh.get(hh.type),
-            Bh = null !== bh && void 0 !== bh ? bh : vh(hh.type);
-          return Zh.set(hh.type, Bh), Bh
-        })).sort(((hh, bh) => {
-          var Bh, xh;
-          return (null !== (Bh = bh.players) && void 0 !== Bh ? Bh : -1) - (null !== (xh = hh.players) && void 0 !== xh ? xh : -1) || hh.timeMs - bh.timeMs || hh.name.localeCompare(bh.name)
+    function rK(KK, wK, iK) {
+      const pK = new Map(KK.map((KK => [KK.name, KK]))),
+        AK = pK.get((0, aK.l)(wK)),
+        XK = pK.get((0, aK.l)(iK)),
+        rK = new Map,
+        QK = KK.filter((KK => {
+          const wK = rK.get(KK.type),
+            iK = null !== wK && void 0 !== wK ? wK : VK(KK.type);
+          return rK.set(KK.type, iK), iK
+        })).sort(((KK, wK) => {
+          var iK, pK;
+          return (null !== (iK = wK.players) && void 0 !== iK ? iK : -1) - (null !== (pK = KK.players) && void 0 !== pK ? pK : -1) || KK.timeMs - wK.timeMs || KK.name.localeCompare(wK.name)
         }));
-      if (void 0 === kh || void 0 === Oh || kh.timeMs > Oh.timeMs) return {
+      if (void 0 === AK || void 0 === XK || AK.timeMs > XK.timeMs) return {
         window: null,
         atStep: [],
         elsewhere: []
       };
-      const nh = hh => {
-          var bh;
-          return (null !== (bh = hh.categories) && void 0 !== bh ? bh : [{
-            ...hh,
+      const WK = KK => {
+          var wK;
+          return (null !== (wK = KK.categories) && void 0 !== wK ? wK : [{
+            ...KK,
             name: null
-          }]).some((hh => {
+          }]).some((KK => {
             let {
-              name: bh,
-              timeMs: Bh
-            } = hh;
-            const [xh, Vh] = (hh => {
-              var bh, Bh;
-              const xh = null === (bh = kh.categories) || void 0 === bh ? void 0 : bh.find((bh => {
+              name: wK,
+              timeMs: iK
+            } = KK;
+            const [pK, aK] = (KK => {
+              var wK, iK;
+              const pK = null === (wK = AK.categories) || void 0 === wK ? void 0 : wK.find((wK => {
                   let {
-                    name: Bh
-                  } = bh;
-                  return Bh === hh
+                    name: iK
+                  } = wK;
+                  return iK === KK
                 })),
-                Vh = null === (Bh = Oh.categories) || void 0 === Bh ? void 0 : Bh.find((bh => {
+                aK = null === (iK = XK.categories) || void 0 === iK ? void 0 : iK.find((wK => {
                   let {
-                    name: Bh
-                  } = bh;
-                  return Bh === hh
+                    name: iK
+                  } = wK;
+                  return iK === KK
                 }));
-              return void 0 !== xh && void 0 !== Vh && xh.timeMs <= Vh.timeMs ? [xh.timeMs, Vh.timeMs] : [kh.timeMs, Oh.timeMs]
-            })(bh);
-            return Bh >= xh && Bh <= Vh
+              return void 0 !== pK && void 0 !== aK && pK.timeMs <= aK.timeMs ? [pK.timeMs, aK.timeMs] : [AK.timeMs, XK.timeMs]
+            })(wK);
+            return iK >= pK && iK <= aK
           }))
         },
-        oh = Rh.filter((hh => !nh(hh)));
+        UK = QK.filter((KK => !WK(KK)));
       return {
         window: {
-          from: kh,
-          to: Oh
+          from: AK,
+          to: XK
         },
-        atStep: Rh.filter(nh),
-        elsewhere: oh
+        atStep: QK.filter(WK),
+        elsewhere: UK
       }
     }
 
-    function Rh(hh) {
-      var bh, Bh;
-      const [xh] = hh.atStep, [Vh] = hh.elsewhere;
-      return void 0 === xh ? null : void 0 === Vh || (null !== (bh = xh.players) && void 0 !== bh ? bh : -1) >= (null !== (Bh = Vh.players) && void 0 !== Bh ? Bh : -1) ? xh : null
+    function QK(KK) {
+      var wK, iK;
+      const [pK] = KK.atStep, [aK] = KK.elsewhere;
+      return void 0 === pK ? null : void 0 === aK || (null !== (wK = pK.players) && void 0 !== wK ? wK : -1) >= (null !== (iK = aK.players) && void 0 !== iK ? iK : -1) ? pK : null
     }
 
-    function nh(hh) {
-      const bh = hh => {
-          const bh = hh.name.length > hh.type.length ? (0, xh.w)(hh.name.slice(hh.type.length)).slice(0, 1) : [];
-          return (bh.length > 0 ? bh : (0, xh.w)(hh.type)).filter((hh => !kh.test(hh) && !Oh.test(hh) && !/^\d+$/.test(hh))).map(oh)
+    function WK(KK) {
+      const wK = KK => {
+          const wK = KK.name.length > KK.type.length ? (0, pK.x)(KK.name.slice(KK.type.length)).slice(0, 1) : [];
+          return (wK.length > 0 ? wK : (0, pK.x)(KK.type)).filter((KK => !AK.test(KK) && !XK.test(KK) && !/^\d+$/.test(KK))).map(UK)
         },
-        Bh = new Set(hh.atStep.flatMap(bh));
-      return new Set(hh.elsewhere.flatMap(bh).filter((hh => !Bh.has(hh))))
+        iK = new Set(KK.atStep.flatMap(wK));
+      return new Set(KK.elsewhere.flatMap(wK).filter((KK => !iK.has(KK))))
     }
 
-    function oh(hh) {
-      return hh.length > 3 && hh.endsWith("s") && !hh.endsWith("ss") ? hh.slice(0, -1) : hh
+    function UK(KK) {
+      return KK.length > 3 && KK.endsWith("s") && !KK.endsWith("ss") ? KK.slice(0, -1) : KK
     }
   },
-  10064: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => xh,
-      f: () => kh,
-      g: () => Oh,
-      i: () => Vh,
-      m: () => vh,
-      p: () => nh,
-      r: () => Zh
+  10312: (KK, wK, iK) => {
+    iK.d(wK, {
+      e: () => pK,
+      g: () => AK,
+      i: () => XK,
+      m: () => aK,
+      o: () => VK,
+      s: () => WK,
+      t: () => rK
     });
-    const xh = "All Game Categories",
-      Vh = 120,
-      kh = 200,
-      Oh = 500;
+    const pK = "All Game Categories",
+      aK = 120,
+      AK = 200,
+      XK = 500;
 
-    function vh(hh) {
-      return JSON.stringify([hh.game_category_id, hh.event_type, hh.event_value])
+    function VK(KK) {
+      return JSON.stringify([KK.game_category_id, KK.event_type, KK.event_value])
     }
 
-    function Zh(hh, bh) {
-      const Bh = new Map,
-        xh = new Map;
-      hh.forEach((hh => {
-        Bh.set(hh, 0), xh.set(hh, [])
-      })), bh.forEach((hh => {
-        var bh, Vh;
-        Bh.set(hh.toKey, (null !== (bh = Bh.get(hh.toKey)) && void 0 !== bh ? bh : 0) + 1), null === (Vh = xh.get(hh.fromKey)) || void 0 === Vh || Vh.push(hh.toKey)
+    function rK(KK, wK) {
+      const iK = new Map,
+        pK = new Map;
+      KK.forEach((KK => {
+        iK.set(KK, 0), pK.set(KK, [])
+      })), wK.forEach((KK => {
+        var wK, aK;
+        iK.set(KK.toKey, (null !== (wK = iK.get(KK.toKey)) && void 0 !== wK ? wK : 0) + 1), null === (aK = pK.get(KK.fromKey)) || void 0 === aK || aK.push(KK.toKey)
       }));
-      const Vh = hh.filter((hh => 0 === Bh.get(hh))),
-        kh = [];
-      for (let vh = 0; vh < Vh.length; vh++) {
-        var Oh;
-        const hh = Vh[vh];
-        kh.push(hh), null === (Oh = xh.get(hh)) || void 0 === Oh || Oh.forEach((hh => {
-          const bh = Bh.get(hh) - 1;
-          Bh.set(hh, bh), 0 === bh && Vh.push(hh)
+      const aK = KK.filter((KK => 0 === iK.get(KK))),
+        AK = [];
+      for (let VK = 0; VK < aK.length; VK++) {
+        var XK;
+        const KK = aK[VK];
+        AK.push(KK), null === (XK = pK.get(KK)) || void 0 === XK || XK.forEach((KK => {
+          const wK = iK.get(KK) - 1;
+          iK.set(KK, wK), 0 === wK && aK.push(KK)
         }))
       }
-      return kh.length === Bh.size ? kh : null
+      return AK.length === iK.size ? AK : null
     }
 
-    function Rh(hh) {
-      let bh = 3735928559,
-        Bh = 1103547991;
-      for (let xh = 0; xh < hh.length; xh++) {
-        const Vh = hh.charCodeAt(xh);
-        bh = Math.imul(bh ^ Vh, 2654435761), Bh = Math.imul(Bh ^ Vh, 1597334677)
+    function QK(KK) {
+      let wK = 3735928559,
+        iK = 1103547991;
+      for (let pK = 0; pK < KK.length; pK++) {
+        const aK = KK.charCodeAt(pK);
+        wK = Math.imul(wK ^ aK, 2654435761), iK = Math.imul(iK ^ aK, 1597334677)
       }
-      return bh = Math.imul(bh ^ bh >>> 16, 2246822507) ^ Math.imul(Bh ^ Bh >>> 13, 3266489909), Bh = Math.imul(Bh ^ Bh >>> 16, 2246822507) ^ Math.imul(bh ^ bh >>> 13, 3266489909), (4294967296 * (2097151 & Bh) + (bh >>> 0)).toString(36)
+      return wK = Math.imul(wK ^ wK >>> 16, 2246822507) ^ Math.imul(iK ^ iK >>> 13, 3266489909), iK = Math.imul(iK ^ iK >>> 16, 2246822507) ^ Math.imul(wK ^ wK >>> 13, 3266489909), (4294967296 * (2097151 & iK) + (wK >>> 0)).toString(36)
     }
 
-    function nh(hh, bh) {
-      const Bh = new Map;
-      hh.forEach((hh => {
-        Bh.set(hh, [])
-      })), bh.forEach((hh => {
-        var bh;
-        null === (bh = Bh.get(hh.toKey)) || void 0 === bh || bh.push(hh.fromKey)
+    function WK(KK, wK) {
+      const iK = new Map;
+      KK.forEach((KK => {
+        iK.set(KK, [])
+      })), wK.forEach((KK => {
+        var wK;
+        null === (wK = iK.get(KK.toKey)) || void 0 === wK || wK.push(KK.fromKey)
       }));
-      const xh = new Map;
-      for (const Oh of null !== (Vh = Zh(hh, bh)) && void 0 !== Vh ? Vh : []) {
-        var Vh, kh;
-        const hh = (null !== (kh = Bh.get(Oh)) && void 0 !== kh ? kh : []).map((hh => xh.get(hh))).sort();
-        xh.set(Oh, Rh(JSON.stringify([Oh, hh])))
+      const pK = new Map;
+      for (const XK of null !== (aK = rK(KK, wK)) && void 0 !== aK ? aK : []) {
+        var aK, AK;
+        const KK = (null !== (AK = iK.get(XK)) && void 0 !== AK ? AK : []).map((KK => pK.get(KK))).sort();
+        pK.set(XK, QK(JSON.stringify([XK, KK])))
       }
-      return xh
+      return pK
     }
   },
-  10190: () => {},
-  8482: () => {}
+  10476: () => {},
+  8724: () => {}
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const KK in modules) Object.freeze(modules[KK]);

@@ -1,358 +1,358 @@
 export const id = 55;
 export const ids = [55];
 export const modules = {
-  8137: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      HOTBAR_SELECTOR: () => Yh,
-      POINTER_MARGIN_PX: () => Ch,
-      RECHECK_MS: () => lh,
-      iframeHost: () => Lh,
-      isNear: () => ah,
-      leaveCoverLine: () => Ih,
-      overlaps: () => Sh,
-      resetLeaveCoverDebugForTest: () => Fh,
-      startLeaveCoverDebug: () => qh,
-      startLeaveCoverProbe: () => sh,
-      whereIs: () => dh
+  8358: (KK, wK, iK) => {
+    iK.r(wK), iK.d(wK, {
+      HOTBAR_SELECTOR: () => LK,
+      POINTER_MARGIN_PX: () => gK,
+      RECHECK_MS: () => qK,
+      iframeHost: () => hK,
+      isNear: () => MK,
+      leaveCoverLine: () => CK,
+      overlaps: () => JK,
+      resetLeaveCoverDebugForTest: () => fK,
+      startLeaveCoverDebug: () => oK,
+      startLeaveCoverProbe: () => eK,
+      whereIs: () => bK
     });
-    var xh = Bh(8143),
-      Vh = Bh(2275),
-      kh = Bh(8152),
-      Oh = Bh(2333);
-    const vh = 80;
+    var pK = iK(8362),
+      aK = iK(2373),
+      AK = iK(8369),
+      XK = iK(2440);
+    const VK = 80;
 
-    function Zh(hh) {
-      const bh = hh.trim().replace(/[\s=]+/g, ".").slice(0, vh);
-      return "" === bh ? "-" : bh
+    function rK(KK) {
+      const wK = KK.trim().replace(/[\s=]+/g, ".").slice(0, VK);
+      return "" === wK ? "-" : wK
     }
 
-    function Rh(hh) {
-      const bh = Number.parseFloat(hh.opacity);
-      return Number.isNaN(bh) ? 1 : bh
+    function QK(KK) {
+      const wK = Number.parseFloat(KK.opacity);
+      return Number.isNaN(wK) ? 1 : wK
     }
 
-    function nh(hh, bh) {
-      return String(Number(hh.toFixed(bh)))
+    function WK(KK, wK) {
+      return String(Number(KK.toFixed(wK)))
     }
-    const oh = {
+    const UK = {
       opacity: "-",
       visibility: "-",
       display: "-"
     };
 
-    function Wh(hh, bh) {
-      const Bh = bh.getComputedStyle(hh);
-      let xh = Rh(Bh);
-      for (let Vh = hh.parentElement; null !== Vh; Vh = Vh.parentElement) xh *= Rh(bh.getComputedStyle(Vh));
+    function vK(KK, wK) {
+      const iK = wK.getComputedStyle(KK);
+      let pK = QK(iK);
+      for (let aK = KK.parentElement; null !== aK; aK = aK.parentElement) pK *= QK(wK.getComputedStyle(aK));
       return {
-        opacity: `${Zh(Bh.opacity)}/${nh(xh,2)}`,
-        visibility: Zh(Bh.visibility),
-        display: Zh(Bh.display)
+        opacity: `${rK(iK.opacity)}/${WK(pK,2)}`,
+        visibility: rK(iK.visibility),
+        display: rK(iK.display)
       }
     }
 
-    function Th(hh) {
-      const bh = hh.getBoundingClientRect();
-      return `${Math.round(bh.width)}x${Math.round(bh.height)}`
+    function sK(KK) {
+      const wK = KK.getBoundingClientRect();
+      return `${Math.round(wK.width)}x${Math.round(wK.height)}`
     }
 
-    function Hh() {
-      if ((0, Oh.f)()) return "showing";
-      const hh = (0, Oh.d)();
-      return null === hh ? "-" : fh(hh.endedAt)
+    function jK() {
+      if ((0, XK.f)()) return "showing";
+      const KK = (0, XK.d)();
+      return null === KK ? "-" : RK(KK.endedAt)
     }
 
-    function th() {
-      const hh = (0, Oh.u)();
-      return null === hh ? "-" : nh(hh / 1e3, 1)
+    function tK() {
+      const KK = (0, XK.t)();
+      return null === KK ? "-" : WK(KK / 1e3, 1)
     }
 
-    function fh(hh) {
-      return nh(Math.max(0, performance.now() - hh) / 1e3, 1)
+    function RK(KK) {
+      return WK(Math.max(0, performance.now() - KK) / 1e3, 1)
     }
 
-    function Xh() {
+    function cK() {
       const {
-        waiting: hh,
-        newest: bh
-      } = (0, kh.d)();
-      if (hh) return "waiting";
-      if (null === bh || null === bh.opened) return "-";
-      const Bh = `${bh.opened.why}.${fh(bh.opened.at)}`;
-      return null === bh.shown ? Bh : `${Bh}>${bh.shown.why}.${fh(bh.shown.at)}`
+        waiting: KK,
+        newest: wK
+      } = (0, AK.g)();
+      if (KK) return "waiting";
+      if (null === wK || null === wK.opened) return "-";
+      const iK = `${wK.opened.why}.${RK(wK.opened.at)}`;
+      return null === wK.shown ? iK : `${iK}>${wK.shown.why}.${RK(wK.shown.at)}`
     }
-    const Kh = 3;
+    const PK = 3;
 
-    function mh() {
-      const hh = (0, kh.i)();
-      if (null === hh) return "-";
-      if (0 === hh.length) return "none";
-      const bh = hh.slice(0, Kh).map((hh => `${hh.width}x${hh.height}.${hh.state}.${nh(hh.playedS,1)}`)),
-        Bh = hh.length - bh.length;
-      return bh.join("+") + (Bh > 0 ? `+${Bh}more` : "")
+    function uK() {
+      const KK = (0, AK.m)();
+      if (null === KK) return "-";
+      if (0 === KK.length) return "none";
+      const wK = KK.slice(0, PK).map((KK => `${KK.width}x${KK.height}.${KK.state}.${WK(KK.playedS,1)}`)),
+        iK = KK.length - wK.length;
+      return wK.join("+") + (iK > 0 ? `+${iK}more` : "")
     }
 
-    function wh(hh) {
-      const bh = hh.getElementById(kh.h),
-        Bh = hh.defaultView;
-      if (null === bh || null === Bh) return "-";
-      const xh = Wh(bh, Bh),
-        Vh = Zh(Bh.getComputedStyle(bh).pointerEvents || "auto"),
-        Oh = bh.hasAttribute(kh.k) ? ".waiting" : "";
-      return `${Th(bh)}.${xh.display}.${xh.visibility}.${xh.opacity}.${Vh}${Oh}`
+    function YK(KK) {
+      const wK = KK.getElementById(AK.j),
+        iK = KK.defaultView;
+      if (null === wK || null === iK) return "-";
+      const pK = vK(wK, iK),
+        aK = rK(iK.getComputedStyle(wK).pointerEvents || "auto"),
+        XK = wK.hasAttribute(AK.p) ? ".waiting" : "";
+      return `${sK(wK)}.${pK.display}.${pK.visibility}.${pK.opacity}.${aK}${XK}`
     }
-    const lh = 2e3,
-      Ch = 32,
-      ih = ".EverythingMenuBannerDiv, .InventoryAdOuter",
-      Yh = ".HotBarContainer",
-      Qh = ".DraggedInvenItem, .InvenHoveredItemInfo, .InventoryWrapper";
+    const qK = 2e3,
+      gK = 32,
+      IK = ".EverythingMenuBannerDiv, .InventoryAdOuter",
+      LK = ".HotBarContainer",
+      HK = ".DraggedInvenItem, .InvenHoveredItemInfo, .InventoryWrapper";
 
-    function Lh(hh, bh) {
-      const Bh = hh.getAttribute("src");
-      if (null === Bh || "" === Bh.trim()) return "none";
+    function hK(KK, wK) {
+      const iK = KK.getAttribute("src");
+      if (null === iK || "" === iK.trim()) return "none";
       try {
-        const hh = new URL(Bh, bh);
-        return "http:" === hh.protocol || "https:" === hh.protocol ? hh.hostname : hh.protocol.replace(":", "")
+        const KK = new URL(iK, wK);
+        return "http:" === KK.protocol || "https:" === KK.protocol ? KK.hostname : KK.protocol.replace(":", "")
       } catch {
         return "invalid"
       }
     }
 
-    function ph(hh) {
-      const bh = hh.closest(`#${kh.h}`);
-      return null === bh ? "no" : bh === hh ? "self" : "inside"
+    function NK(KK) {
+      const wK = KK.closest(`#${AK.j}`);
+      return null === wK ? "no" : wK === KK ? "self" : "inside"
     }
 
-    function dh(hh, bh) {
-      return null !== hh.closest(ih) ? "banner" : null !== bh && bh.contains(hh) ? "app" : "body"
+    function bK(KK, wK) {
+      return null !== KK.closest(IK) ? "banner" : null !== wK && wK.contains(KK) ? "app" : "body"
     }
 
-    function Ih(hh, bh, Bh, xh, Vh) {
-      var kh, Oh, vh;
-      if (null === hh || function(hh, bh, Bh) {
-          return hh === bh || bh.contains(hh) || "hotbar" === Bh && null !== hh.closest(Qh)
-        }(hh, bh, Vh)) return null;
-      const Rh = hh.ownerDocument.defaultView,
-        nh = null === Rh || void 0 === Rh ? void 0 : Rh.getComputedStyle(hh),
-        fh = null === Rh ? oh : Wh(hh, Rh),
-        Kh = "IFRAME" === hh.tagName ? hh : hh.contains(bh) ? null : hh.querySelector("iframe"),
-        lh = null === Kh || null === Rh ? oh : Wh(Kh, Rh);
-      var Ch;
-      return `${Vh} covered ${[["trigger",xh],["where",dh(hh,Bh)],["tag",hh.tagName.toLowerCase()],["id",Zh(hh.id)],["class",Zh(null!==(kh=hh.getAttribute("class"))&&void 0!==kh?kh:"")],["z",Zh(null!==(Oh=null===nh||void 0===nh?void 0:nh.zIndex)&&void 0!==Oh?Oh:"")],["position",Zh(null!==(vh=null===nh||void 0===nh?void 0:nh.position)&&void 0!==vh?vh:"")],["size",Th(hh)],["iframe",null===Kh?"-":Zh(Lh(Kh,hh.ownerDocument.baseURI))],["preroll",ph(hh)],["opacity",fh.opacity],["visibility",fh.visibility],["display",fh.display],["frameSize",null===Kh?"-":Th(Kh)],["frameOpacity",lh.opacity],["frameVisibility",lh.visibility],["frameDisplay",lh.display],...(Ch=hh.ownerDocument,[["adEndedAgo",Hh()],["adRequestedAgo",th()],["gate",Xh()],["adVideo",mh()],["prerollLayer",wh(Ch)]])].map((hh=>{let[bh,Bh]=hh;return`${bh}=${Bh}`})).join(" ")}`
+    function CK(KK, wK, iK, pK, aK) {
+      var AK, XK, VK;
+      if (null === KK || function(KK, wK, iK) {
+          return KK === wK || wK.contains(KK) || "hotbar" === iK && null !== KK.closest(HK)
+        }(KK, wK, aK)) return null;
+      const QK = KK.ownerDocument.defaultView,
+        WK = null === QK || void 0 === QK ? void 0 : QK.getComputedStyle(KK),
+        RK = null === QK ? UK : vK(KK, QK),
+        PK = "IFRAME" === KK.tagName ? KK : KK.contains(wK) ? null : KK.querySelector("iframe"),
+        qK = null === PK || null === QK ? UK : vK(PK, QK);
+      var gK;
+      return `${aK} covered ${[["trigger",pK],["where",bK(KK,iK)],["tag",KK.tagName.toLowerCase()],["id",rK(KK.id)],["class",rK(null!==(AK=KK.getAttribute("class"))&&void 0!==AK?AK:"")],["z",rK(null!==(XK=null===WK||void 0===WK?void 0:WK.zIndex)&&void 0!==XK?XK:"")],["position",rK(null!==(VK=null===WK||void 0===WK?void 0:WK.position)&&void 0!==VK?VK:"")],["size",sK(KK)],["iframe",null===PK?"-":rK(hK(PK,KK.ownerDocument.baseURI))],["preroll",NK(KK)],["opacity",RK.opacity],["visibility",RK.visibility],["display",RK.display],["frameSize",null===PK?"-":sK(PK)],["frameOpacity",qK.opacity],["frameVisibility",qK.visibility],["frameDisplay",qK.display],...(gK=KK.ownerDocument,[["adEndedAgo",jK()],["adRequestedAgo",tK()],["gate",cK()],["adVideo",uK()],["prerollLayer",YK(gK)]])].map((KK=>{let[wK,iK]=KK;return`${wK}=${iK}`})).join(" ")}`
     }
 
-    function Jh(hh) {
-      const bh = hh.getBoundingClientRect();
-      return 0 === bh.width || 0 === bh.height ? null : {
-        x: bh.left + bh.width / 2,
-        y: bh.top + bh.height / 2
+    function DK(KK) {
+      const wK = KK.getBoundingClientRect();
+      return 0 === wK.width || 0 === wK.height ? null : {
+        x: wK.left + wK.width / 2,
+        y: wK.top + wK.height / 2
       }
     }
 
-    function Sh(hh, bh) {
-      const Bh = hh.getBoundingClientRect(),
-        xh = bh.getBoundingClientRect();
-      return Math.max(Bh.left, xh.left) < Math.min(Bh.right, xh.right) && Math.max(Bh.top, xh.top) < Math.min(Bh.bottom, xh.bottom)
+    function JK(KK, wK) {
+      const iK = KK.getBoundingClientRect(),
+        pK = wK.getBoundingClientRect();
+      return Math.max(iK.left, pK.left) < Math.min(iK.right, pK.right) && Math.max(iK.top, pK.top) < Math.min(iK.bottom, pK.bottom)
     }
 
-    function ah(hh, bh, Bh, xh) {
-      const Vh = hh.getBoundingClientRect();
-      return bh >= Vh.left - xh && bh <= Vh.right + xh && Bh >= Vh.top - xh && Bh <= Vh.bottom + xh
+    function MK(KK, wK, iK, pK) {
+      const aK = KK.getBoundingClientRect();
+      return wK >= aK.left - pK && wK <= aK.right + pK && iK >= aK.top - pK && iK <= aK.bottom + pK
     }
 
-    function Nh(hh) {
-      (0, Vh.h)("leavecover", hh)
+    function OK(KK) {
+      (0, aK.l)("leavecover", KK)
     }
-    const gh = new Set;
+    const dK = new Set;
 
-    function Fh() {
-      gh.clear()
+    function fK() {
+      dK.clear()
     }
 
-    function sh(hh, bh) {
-      let Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : Nh;
-      const xh = hh.ownerDocument,
-        Vh = xh.defaultView;
-      if (null === Vh) return () => {};
-      const kh = (hh, bh, Vh, kh) => {
-          if (null === hh) return;
-          const Oh = xh.getElementById("root"),
-            vh = `${kh}.${dh(hh,Oh)}`,
-            Zh = Ih(hh, bh, Oh, Vh, kh);
-          null === Zh || gh.has(vh) || (gh.add(vh), Bh(Zh))
+    function eK(KK, wK) {
+      let iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : OK;
+      const pK = KK.ownerDocument,
+        aK = pK.defaultView;
+      if (null === aK) return () => {};
+      const AK = (KK, wK, aK, AK) => {
+          if (null === KK) return;
+          const XK = pK.getElementById("root"),
+            VK = `${AK}.${bK(KK,XK)}`,
+            rK = CK(KK, wK, XK, aK, AK);
+          null === rK || dK.has(VK) || (dK.add(VK), iK(rK))
         },
-        Oh = Bh => {
-          const Vh = hh.isConnected ? Jh(hh) : null;
-          null !== Vh && kh(xh.elementFromPoint(Vh.x, Vh.y), hh, Bh, bh)
+        XK = iK => {
+          const aK = KK.isConnected ? DK(KK) : null;
+          null !== aK && AK(pK.elementFromPoint(aK.x, aK.y), KK, iK, wK)
         };
-      let vh = null;
-      const Zh = hh => {
-          vh = {
-            x: hh.clientX,
-            y: hh.clientY
+      let VK = null;
+      const rK = KK => {
+          VK = {
+            x: KK.clientX,
+            y: KK.clientY
           }
         },
-        Rh = "inventory" === bh || "chest" === bh,
-        nh = (hh, bh, Bh) => {
-          const xh = Jh(bh),
-            Vh = null !== xh && ah(hh, xh.x, xh.y, 0),
-            Oh = vh,
-            Zh = null !== Oh && ah(bh, Oh.x, Oh.y, Ch);
-          Sh(hh, bh) && (Vh || Zh) && kh(hh, bh, "blurIframe", Bh)
+        QK = "inventory" === wK || "chest" === wK,
+        WK = (KK, wK, iK) => {
+          const pK = DK(wK),
+            aK = null !== pK && MK(KK, pK.x, pK.y, 0),
+            XK = VK,
+            rK = null !== XK && MK(wK, XK.x, XK.y, gK);
+          JK(KK, wK) && (aK || rK) && AK(KK, wK, "blurIframe", iK)
         };
-      let oh = null;
-      const Wh = () => {
-          oh = setTimeout((() => {
-            oh = null;
-            const Bh = xh.activeElement;
-            if ("IFRAME" !== (null === Bh || void 0 === Bh ? void 0 : Bh.tagName) || !hh.isConnected) return;
-            nh(Bh, hh, bh);
-            const Vh = Rh ? xh.querySelector(Yh) : null;
-            null !== Vh && nh(Bh, Vh, "hotbar")
+      let UK = null;
+      const vK = () => {
+          UK = setTimeout((() => {
+            UK = null;
+            const iK = pK.activeElement;
+            if ("IFRAME" !== (null === iK || void 0 === iK ? void 0 : iK.tagName) || !KK.isConnected) return;
+            WK(iK, KK, wK);
+            const aK = QK ? pK.querySelector(LK) : null;
+            null !== aK && WK(iK, aK, "hotbar")
           }), 0)
         },
-        Th = Vh.requestAnimationFrame((() => {
-          Oh("open")
+        sK = aK.requestAnimationFrame((() => {
+          XK("open")
         })),
-        Hh = setTimeout((() => {
-          Oh("recheck")
-        }), lh),
-        th = Rh ? hh => {
-          Zh(hh);
-          const bh = xh.querySelector(Yh);
-          null !== bh && ah(bh, hh.clientX, hh.clientY, 0) && kh(xh.elementFromPoint(hh.clientX, hh.clientY), bh, "pointerup" === hh.type ? "pointerup" : "pointerdown", "hotbar")
-        } : Zh;
-      return Vh.addEventListener("pointermove", Zh, {
+        jK = setTimeout((() => {
+          XK("recheck")
+        }), qK),
+        tK = QK ? KK => {
+          rK(KK);
+          const wK = pK.querySelector(LK);
+          null !== wK && MK(wK, KK.clientX, KK.clientY, 0) && AK(pK.elementFromPoint(KK.clientX, KK.clientY), wK, "pointerup" === KK.type ? "pointerup" : "pointerdown", "hotbar")
+        } : rK;
+      return aK.addEventListener("pointermove", rK, {
         capture: !0,
         passive: !0
-      }), Vh.addEventListener("pointerdown", th, {
+      }), aK.addEventListener("pointerdown", tK, {
         capture: !0,
         passive: !0
-      }), Vh.addEventListener("pointerup", th, {
+      }), aK.addEventListener("pointerup", tK, {
         capture: !0,
         passive: !0
-      }), Vh.addEventListener("blur", Wh), () => {
-        Vh.cancelAnimationFrame(Th), clearTimeout(Hh), null !== oh && clearTimeout(oh), Vh.removeEventListener("pointermove", Zh, {
+      }), aK.addEventListener("blur", vK), () => {
+        aK.cancelAnimationFrame(sK), clearTimeout(jK), null !== UK && clearTimeout(UK), aK.removeEventListener("pointermove", rK, {
           capture: !0
-        }), Vh.removeEventListener("pointerdown", th, {
+        }), aK.removeEventListener("pointerdown", tK, {
           capture: !0
-        }), Vh.removeEventListener("pointerup", th, {
+        }), aK.removeEventListener("pointerup", tK, {
           capture: !0
-        }), Vh.removeEventListener("blur", Wh)
+        }), aK.removeEventListener("blur", vK)
       }
     }
 
-    function qh() {
-      (0, xh.i)(((hh, bh) => sh(hh, bh)))
+    function oK() {
+      (0, pK.e)(((KK, wK) => eK(KK, wK)))
     }
   },
-  8143: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => kh,
-      i: () => Vh
+  8362: (KK, wK, iK) => {
+    iK.d(wK, {
+      d: () => AK,
+      e: () => aK
     });
-    let xh = null;
+    let pK = null;
 
-    function Vh(hh) {
-      xh = hh
+    function aK(KK) {
+      pK = KK
     }
 
-    function kh() {
-      return xh
+    function AK() {
+      return pK
     }
   },
-  8152: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => mh,
-      d: () => oh,
-      h: () => Vh,
-      i: () => Wh,
-      k: () => kh,
-      n: () => fh
+  8369: (KK, wK, iK) => {
+    iK.d(wK, {
+      d: () => uK,
+      g: () => UK,
+      j: () => aK,
+      m: () => vK,
+      p: () => AK,
+      q: () => RK
     });
-    var xh = Bh(8155);
-    const Vh = "preroll",
-      kh = "data-preroll-waiting",
-      Oh = 1e4,
-      vh = /click the play icon/i,
-      Zh = 200;
-    let Rh = 0,
-      nh = null;
+    var pK = iK(8378);
+    const aK = "preroll",
+      AK = "data-preroll-waiting",
+      XK = 1e4,
+      VK = /click the play icon/i,
+      rK = 200;
+    let QK = 0,
+      WK = null;
 
-    function oh() {
+    function UK() {
       return {
-        waiting: Rh > 0,
-        newest: nh
+        waiting: QK > 0,
+        newest: WK
       }
     }
 
-    function Wh() {
-      const hh = document.getElementById(Vh);
-      return null === hh ? null : Th(hh).filter(Hh).map((hh => ({
-        width: hh.clientWidth,
-        height: hh.clientHeight,
-        state: hh.ended ? "ended" : th(hh) ? "playing" : "paused",
-        playedS: hh.currentTime
+    function vK() {
+      const KK = document.getElementById(aK);
+      return null === KK ? null : sK(KK).filter(jK).map((KK => ({
+        width: KK.clientWidth,
+        height: KK.clientHeight,
+        state: KK.ended ? "ended" : tK(KK) ? "playing" : "paused",
+        playedS: KK.currentTime
       })))
     }
 
-    function Th(hh) {
-      const bh = [...hh.querySelectorAll("video")];
-      for (const Bh of hh.querySelectorAll("iframe")) {
-        let hh = null;
+    function sK(KK) {
+      const wK = [...KK.querySelectorAll("video")];
+      for (const iK of KK.querySelectorAll("iframe")) {
+        let KK = null;
         try {
-          hh = Bh.contentDocument
+          KK = iK.contentDocument
         } catch {}
-        null !== hh && bh.push(...Th(hh))
+        null !== KK && wK.push(...sK(KK))
       }
-      return bh
+      return wK
     }
 
-    function Hh(hh) {
-      return hh.clientWidth > 1 && hh.clientHeight > 1
+    function jK(KK) {
+      return KK.clientWidth > 1 && KK.clientHeight > 1
     }
 
-    function th(hh) {
-      return !hh.paused && hh.currentTime > 0
+    function tK(KK) {
+      return !KK.paused && KK.currentTime > 0
     }
-    const fh = 6e4,
-      Xh = 1e3,
-      Kh = 5e3;
+    const RK = 6e4,
+      cK = 1e3,
+      PK = 5e3;
 
-    function mh(hh) {
-      let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Oh,
-        Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : fh;
-      const oh = document.getElementById(Vh);
-      if (null === oh) return hh(!0), () => {};
-      const Wh = {
+    function uK(KK) {
+      let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : XK,
+        iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : RK;
+      const UK = document.getElementById(aK);
+      if (null === UK) return KK(!0), () => {};
+      const vK = {
         opened: null,
         shown: null
       };
-      nh = Wh;
-      let mh = !1;
-      const wh = hh => {
-        mh || (mh = !0, Wh.opened = {
-          why: hh,
+      WK = vK;
+      let uK = !1;
+      const YK = KK => {
+        uK || (uK = !0, vK.opened = {
+          why: KK,
           at: performance.now()
-        }, clearTimeout(ch), Rh--, 0 === Rh && oh.removeAttribute(kh))
+        }, clearTimeout(ZK), QK--, 0 === QK && UK.removeAttribute(AK))
       };
-      let lh = !1;
-      const Ch = bh => {
-          if (lh) return;
-          lh = !0, clearInterval(ah), clearTimeout(Dh), Sh.disconnect(), Qh.clear();
-          for (const hh of Fh) hh.removeEventListener("resize", gh);
-          window.removeEventListener("orientationchange", gh), dh.abort();
-          const Bh = mh;
-          wh(bh), "ended" !== bh && (Bh && (Wh.shown = {
-            why: bh,
+      let qK = !1;
+      const gK = wK => {
+          if (qK) return;
+          qK = !0, clearInterval(MK), clearTimeout(xK), JK.disconnect(), HK.clear();
+          for (const KK of fK) KK.removeEventListener("resize", dK);
+          window.removeEventListener("orientationchange", dK), bK.abort();
+          const iK = uK;
+          YK(wK), "ended" !== wK && (iK && (vK.shown = {
+            why: wK,
             at: performance.now()
-          }), hh(!0))
+          }), KK(!0))
         },
-        ih = new WeakSet,
-        Yh = new WeakSet,
-        Qh = new Set,
-        Lh = hh => {
-          Sh.observe(hh, {
+        IK = new WeakSet,
+        LK = new WeakSet,
+        HK = new Set,
+        hK = KK => {
+          JK.observe(KK, {
             subtree: !0,
             childList: !0,
             characterData: !0,
@@ -360,107 +360,107 @@ export const modules = {
             attributeOldValue: !0
           })
         },
-        ph = new WeakSet,
-        dh = new AbortController,
-        Ih = hh => {
-          if (lh) return;
-          ph.has(hh) || (ph.add(hh), hh.addEventListener("load", (() => {
-            Ih(hh)
+        NK = new WeakSet,
+        bK = new AbortController,
+        CK = KK => {
+          if (qK) return;
+          NK.has(KK) || (NK.add(KK), KK.addEventListener("load", (() => {
+            CK(KK)
           }), {
-            signal: dh.signal
+            signal: bK.signal
           }));
-          let bh = null;
+          let wK = null;
           try {
-            bh = hh.contentDocument
+            wK = KK.contentDocument
           } catch {}
-          if (null !== bh && !Qh.has(bh)) {
-            Qh.add(bh), Lh(bh);
-            for (const hh of bh.querySelectorAll("iframe")) Ih(hh)
+          if (null !== wK && !HK.has(wK)) {
+            HK.add(wK), hK(wK);
+            for (const KK of wK.querySelectorAll("iframe")) CK(KK)
           }
         },
-        Jh = hh => {
-          let bh = !1;
-          for (const Vh of hh) {
-            var Bh;
-            "characterData" === Vh.type && vh.test(null !== (Bh = Vh.target.textContent) && void 0 !== Bh ? Bh : "") && (bh = !0), "attributes" === Vh.type && (null === Vh.oldValue || Vh.target.hasAttribute("autoplay") || ih.add(Vh.target));
-            for (const hh of Vh.addedNodes) {
-              var xh;
-              if (vh.test(null !== (xh = hh.textContent) && void 0 !== xh ? xh : "") && (bh = !0), "IFRAME" === hh.nodeName) Ih(hh);
-              else if (hh.nodeType === Node.ELEMENT_NODE)
-                for (const bh of hh.querySelectorAll("iframe")) Ih(bh)
+        DK = KK => {
+          let wK = !1;
+          for (const aK of KK) {
+            var iK;
+            "characterData" === aK.type && VK.test(null !== (iK = aK.target.textContent) && void 0 !== iK ? iK : "") && (wK = !0), "attributes" === aK.type && (null === aK.oldValue || aK.target.hasAttribute("autoplay") || IK.add(aK.target));
+            for (const KK of aK.addedNodes) {
+              var pK;
+              if (VK.test(null !== (pK = KK.textContent) && void 0 !== pK ? pK : "") && (wK = !0), "IFRAME" === KK.nodeName) CK(KK);
+              else if (KK.nodeType === Node.ELEMENT_NODE)
+                for (const wK of KK.querySelectorAll("iframe")) CK(wK)
             }
           }
-          bh && Ch("clickToPlay")
+          wK && gK("clickToPlay")
         },
-        Sh = new MutationObserver(Jh);
-      Lh(oh);
-      for (const xh of oh.querySelectorAll("iframe")) Ih(xh);
-      Rh++, oh.setAttribute(kh, "");
-      const ah = setInterval((() => {
-        if (Jh(Sh.takeRecords()), !lh) {
-          for (const hh of oh.querySelectorAll("iframe")) Ih(hh);
-          if ((0, xh.e)(oh)) Ch("frame");
+        JK = new MutationObserver(DK);
+      hK(UK);
+      for (const pK of UK.querySelectorAll("iframe")) CK(pK);
+      QK++, UK.setAttribute(AK, "");
+      const MK = setInterval((() => {
+        if (DK(JK.takeRecords()), !qK) {
+          for (const KK of UK.querySelectorAll("iframe")) CK(KK);
+          if ((0, pK.e)(UK)) gK("frame");
           else
-            for (const hh of Th(oh))
-              if (hh.autoplay ? Yh.add(hh) : Yh.has(hh) && ih.add(hh), Hh(hh) && (th(hh) || ih.has(hh) && !hh.autoplay)) return void Ch("video")
+            for (const KK of sK(UK))
+              if (KK.autoplay ? LK.add(KK) : LK.has(KK) && IK.add(KK), jK(KK) && (tK(KK) || IK.has(KK) && !KK.autoplay)) return void gK("video")
         }
-      }), Zh);
-      let Nh = -1 / 0;
-      const gh = () => {
-          Nh = Date.now()
+      }), rK);
+      let OK = -1 / 0;
+      const dK = () => {
+          OK = Date.now()
         },
-        Fh = [window, ...window.visualViewport ? [window.visualViewport] : []];
-      for (const xh of Fh) xh.addEventListener("resize", gh);
-      window.addEventListener("orientationchange", gh);
-      const sh = Date.now(),
-        qh = sh + bh + Kh,
-        zh = () => {
-          const bh = Nh + Xh - Date.now();
-          bh > 0 && Date.now() < qh ? ch = setTimeout(zh, Math.min(bh, qh - Date.now())) : (console.warn(`AD: no ad video played in #preroll within ${(Date.now()-sh)/1e3}s, letting it take clicks`), wh("bound"), hh(!1))
+        fK = [window, ...window.visualViewport ? [window.visualViewport] : []];
+      for (const pK of fK) pK.addEventListener("resize", dK);
+      window.addEventListener("orientationchange", dK);
+      const eK = Date.now(),
+        oK = eK + wK + PK,
+        FK = () => {
+          const wK = OK + cK - Date.now();
+          wK > 0 && Date.now() < oK ? ZK = setTimeout(FK, Math.min(wK, oK - Date.now())) : (console.warn(`AD: no ad video played in #preroll within ${(Date.now()-eK)/1e3}s, letting it take clicks`), YK("bound"), KK(!1))
         };
-      let ch = setTimeout(zh, bh);
-      const Dh = setTimeout((() => {
-        Ch("ended")
-      }), Math.max(bh, Bh));
+      let ZK = setTimeout(FK, wK);
+      const xK = setTimeout((() => {
+        gK("ended")
+      }), Math.max(wK, iK));
       return () => {
-        Ch("ended")
+        gK("ended")
       }
     }
   },
-  8155: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => vh,
-      h: () => kh,
-      l: () => xh
+  8378: (KK, wK, iK) => {
+    iK.d(wK, {
+      e: () => VK,
+      f: () => AK,
+      g: () => pK
     });
-    const xh = .05,
-      Vh = .25;
+    const pK = .05,
+      aK = .25;
 
-    function kh(hh, bh) {
-      const Bh = Number.parseFloat(bh.getComputedStyle(hh).opacity);
-      return Number.isNaN(Bh) ? 1 : Bh
+    function AK(KK, wK) {
+      const iK = Number.parseFloat(wK.getComputedStyle(KK).opacity);
+      return Number.isNaN(iK) ? 1 : iK
     }
 
-    function Oh(hh, bh, Bh) {
-      let xh = 1,
-        Vh = hh;
-      for (; null !== Vh;) xh *= kh(Vh, Bh), Vh = Vh === bh ? null : Vh.parentElement;
-      return xh
+    function XK(KK, wK, iK) {
+      let pK = 1,
+        aK = KK;
+      for (; null !== aK;) pK *= AK(aK, iK), aK = aK === wK ? null : aK.parentElement;
+      return pK
     }
 
-    function vh(hh) {
-      const bh = hh.ownerDocument.defaultView;
-      if (null === bh) return !1;
-      const Bh = bh.innerWidth * bh.innerHeight * Vh;
-      for (const Vh of hh.querySelectorAll("iframe")) {
-        var kh;
-        if (!(Vh.clientWidth * Vh.clientHeight < Bh || !1 === (null === (kh = Vh.checkVisibility) || void 0 === kh ? void 0 : kh.call(Vh, {
+    function VK(KK) {
+      const wK = KK.ownerDocument.defaultView;
+      if (null === wK) return !1;
+      const iK = wK.innerWidth * wK.innerHeight * aK;
+      for (const aK of KK.querySelectorAll("iframe")) {
+        var AK;
+        if (!(aK.clientWidth * aK.clientHeight < iK || !1 === (null === (AK = aK.checkVisibility) || void 0 === AK ? void 0 : AK.call(aK, {
             visibilityProperty: !0
-          }))) && Oh(Vh, hh, bh) >= xh) return !0
+          }))) && XK(aK, KK, wK) >= pK) return !0
       }
       return !1
     }
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const KK in modules) Object.freeze(modules[KK]);

@@ -1,558 +1,558 @@
 export const id = 270;
 export const ids = [270];
 export const modules = {
-  42773: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      b: () => dh
+  42758: (KK, wK, iK) => {
+    iK.d(wK, {
+      d: () => bK
     });
-    var xh = Bh(52),
-      Vh = Bh(1326),
-      kh = Bh.n(Vh),
-      Oh = Bh(3808),
-      vh = Bh(23),
-      Zh = Bh(3196),
-      Rh = Bh(3277),
-      nh = Bh(2699),
-      oh = Bh(19),
-      Wh = Bh(2601),
-      Th = Bh(42777),
-      Hh = Bh(3319),
-      th = Bh(3812),
-      fh = Bh(3709),
-      Xh = Bh(3660),
-      Kh = Bh(3651),
-      mh = Bh(3735),
-      wh = Bh(42786),
-      lh = Bh(3166),
-      Ch = Bh(2706),
-      ih = Bh(42804);
-    const Yh = 15e3,
-      Qh = 6e4;
-    Bh(42807);
-    var Lh = Bh(1364);
+    var pK = iK(59),
+      aK = iK(1340),
+      AK = iK.n(aK),
+      XK = iK(3928),
+      VK = iK(29),
+      rK = iK(3319),
+      QK = iK(3384),
+      WK = iK(2789),
+      UK = iK(26),
+      vK = iK(2713),
+      sK = iK(42767),
+      jK = iK(3423),
+      tK = iK(3931),
+      RK = iK(3825),
+      cK = iK(3769),
+      PK = iK(3765),
+      uK = iK(3842),
+      YK = iK(42775),
+      qK = iK(3295),
+      gK = iK(2796),
+      IK = iK(42792);
+    const LK = 15e3,
+      HK = 6e4;
+    iK(42797);
+    var hK = iK(1368);
 
-    function ph(hh) {
-      for (let Bh = hh.length - 1; Bh >= 0; Bh--) {
-        const xh = "string" === typeof(bh = hh[Bh]) ? bh : "str" in bh && "string" === typeof bh.str ? bh.str : "";
-        if ("" !== xh.trim()) return xh
+    function NK(KK) {
+      for (let iK = KK.length - 1; iK >= 0; iK--) {
+        const pK = "string" === typeof(wK = KK[iK]) ? wK : "str" in wK && "string" === typeof wK.str ? wK.str : "";
+        if ("" !== pK.trim()) return pK
       }
-      var bh;
+      var wK;
       return ""
     }
 
-    function dh(hh) {
+    function bK(KK) {
       let {
-        messages: bh,
-        reportedPlayers: Bh,
-        linesLimited: Vh = !1
-      } = hh;
-      const kh = function(hh, bh) {
-        const [Bh, Vh] = (0, xh.useState)(null), [kh, Oh] = (0, xh.useState)(0);
-        (0, xh.useEffect)((() => {
-          if (bh) return (0, ih.n)((() => {
-            Vh(performance.now())
+        messages: wK,
+        reportedPlayers: iK,
+        linesLimited: aK = !1
+      } = KK;
+      const AK = function(KK, wK) {
+        const [iK, aK] = (0, pK.useState)(null), [AK, XK] = (0, pK.useState)(0);
+        (0, pK.useEffect)((() => {
+          if (wK) return (0, IK.k)((() => {
+            aK(performance.now())
           }))
-        }), [bh]);
-        const vh = performance.now(),
-          Zh = null !== Bh && vh - Bh < Qh,
-          Rh = Math.min(Zh ? 6 : 3, hh.length);
-        let nh = 0;
-        for (; nh < Rh && vh - hh[nh].receivedAt < Yh;) nh++;
-        const oh = nh > 0 ? hh[nh - 1].receivedAt + Yh : 1 / 0,
-          Wh = Math.min(oh, Zh ? Bh + Qh : 1 / 0);
-        return (0, xh.useEffect)((() => {
-          if (!bh || Wh === 1 / 0) return;
-          const hh = setTimeout((() => {
-            Oh((hh => hh + 1))
-          }), Math.max(0, Math.ceil(Wh - performance.now())));
+        }), [wK]);
+        const VK = performance.now(),
+          rK = null !== iK && VK - iK < HK,
+          QK = Math.min(rK ? 6 : 3, KK.length);
+        let WK = 0;
+        for (; WK < QK && VK - KK[WK].receivedAt < LK;) WK++;
+        const UK = WK > 0 ? KK[WK - 1].receivedAt + LK : 1 / 0,
+          vK = Math.min(UK, rK ? iK + HK : 1 / 0);
+        return (0, pK.useEffect)((() => {
+          if (!wK || vK === 1 / 0) return;
+          const KK = setTimeout((() => {
+            XK((KK => KK + 1))
+          }), Math.max(0, Math.ceil(vK - performance.now())));
           return () => {
-            clearTimeout(hh)
+            clearTimeout(KK)
           }
-        }), [bh, Wh, kh]), bh ? nh : void 0
-      }(bh, Vh);
-      return (0, Lh.jsx)(Lh.Fragment, {
-        children: bh.map(((hh, bh) => (0, Lh.jsx)(Ih, {
-          message: hh,
-          reportedPlayers: Bh,
-          hidden: void 0 !== kh && bh >= kh
-        }, hh.clientChatMsgId)))
+        }), [wK, vK, AK]), wK ? WK : void 0
+      }(wK, aK);
+      return (0, hK.jsx)(hK.Fragment, {
+        children: wK.map(((KK, wK) => (0, hK.jsx)(CK, {
+          message: KK,
+          reportedPlayers: iK,
+          hidden: void 0 !== AK && wK >= AK
+        }, KK.clientChatMsgId)))
       })
     }
-    const Ih = (0, xh.memo)((function(hh) {
-      var bh;
+    const CK = (0, pK.memo)((function(KK) {
+      var wK;
       let {
-        message: Bh,
-        reportedPlayers: Vh,
-        hidden: ih
-      } = hh;
-      const Yh = (0, xh.useRef)(null),
-        [Qh] = (0, xh.useState)(lh.i),
-        dh = (0, xh.useRef)(!1);
-      dh.current ||= ih;
+        message: iK,
+        reportedPlayers: aK,
+        hidden: IK
+      } = KK;
+      const LK = (0, pK.useRef)(null),
+        [HK] = (0, pK.useState)(qK.f),
+        bK = (0, pK.useRef)(!1);
+      bK.current ||= IK;
       const {
-        author: Ih
-      } = Bh, Jh = null === Ih || void 0 === Ih ? void 0 : Ih.id, Sh = null !== (bh = null === Ih || void 0 === Ih ? void 0 : Ih.name) && void 0 !== bh ? bh : void 0, ah = (0, nh.b)(Sh), Nh = null !== Ih && void 0 !== Ih && Ih.profileEffect ? Hh.d[Ih.profileEffect] : void 0, gh = null !== Ih && !Ih.local, {
-        worldCodeLineId: Fh
-      } = Bh, sh = (0, Ch.j)("hiddenPlayerNames", (hh => (0, th.i)(gh, Sh, hh))), qh = null === Bh.serverChatMsgId || null === Ih ? null : {
-        text: ph(Bh.content),
-        hiddenFromReplay: Bh.hiddenFromReplay,
-        serverChatMsgId: Bh.serverChatMsgId,
-        authorId: Ih.id
-      }, zh = (0, Rh.i)(gh && null !== Sh && void 0 !== Sh ? Sh : null), ch = (0, Kh.g)(Yh);
-      (0, xh.useEffect)((() => () => {
-        Kh.e.closeIfOwner(Yh)
+        author: CK
+      } = iK, DK = null === CK || void 0 === CK ? void 0 : CK.id, JK = null !== (wK = null === CK || void 0 === CK ? void 0 : CK.name) && void 0 !== wK ? wK : void 0, MK = (0, WK.e)(JK), OK = null !== CK && void 0 !== CK && CK.profileEffect ? jK.g[CK.profileEffect] : void 0, dK = null !== CK && !CK.local, {
+        worldCodeLineId: fK
+      } = iK, eK = (0, gK.h)("hiddenPlayerNames", (KK => (0, tK.l)(dK, JK, KK))), oK = null === iK.serverChatMsgId || null === CK ? null : {
+        text: NK(iK.content),
+        hiddenFromReplay: iK.hiddenFromReplay,
+        serverChatMsgId: iK.serverChatMsgId,
+        authorId: CK.id
+      }, FK = (0, QK.h)(dK && null !== JK && void 0 !== JK ? JK : null), ZK = (0, PK.h)(LK);
+      (0, pK.useEffect)((() => () => {
+        PK.c.closeIfOwner(LK)
       }), []);
-      const Dh = null !== Ih && null !== Fh,
-        jh = [];
-      gh && null !== qh && !Vh.includes(Jh) && jh.push({
+      const xK = null !== CK && null !== fK,
+        yK = [];
+      dK && null !== oK && !aK.includes(DK) && yK.push({
         icon: "flag",
-        text: Dh ? "general:reportPlayer" : "general:report",
+        text: xK ? "general:reportPlayer" : "general:report",
         onClick: () => {
-          vh.i.OW("OpenReportMenu", {
-            playerEId: Jh,
-            playerName: Sh,
-            kv: qh,
-            serverChatMsgId: qh.serverChatMsgId
+          VK.m.OU("OpenReportMenu", {
+            playerEId: DK,
+            playerName: JK,
+            EX: oK,
+            serverChatMsgId: oK.serverChatMsgId
           })
         }
-      }), null !== Fh && jh.push({
+      }), null !== fK && yK.push({
         icon: "flag",
-        text: Dh ? "general:reportGameMessage" : "general:report",
+        text: xK ? "general:reportGameMessage" : "general:report",
         onClick: () => {
-          vh.i.OW("OpenReportMenu", {
+          VK.m.OU("OpenReportMenu", {
             playerEId: null,
             playerName: void 0,
-            kv: {
-              text: (0, Oh.e)(Bh.content),
-              hiddenFromReplay: Bh.hiddenFromReplay
+            EX: {
+              text: (0, XK.i)(iK.content),
+              hiddenFromReplay: iK.hiddenFromReplay
             },
-            serverChatMsgId: Fh
+            serverChatMsgId: fK
           })
         }
       });
-      const eh = gh && void 0 !== Sh ? (0, mh.e)(zh, Sh, qh) : [];
-      return (0, Lh.jsxs)("div", {
-        ref: Yh,
-        className: kh()("MessageWrapper", {
-          ChatMsgSelectWrapper: Jh,
-          Still: Qh || dh.current,
-          HiddenLine: ih
+      const zK = dK && void 0 !== JK ? (0, uK.b)(FK, JK, oK) : [];
+      return (0, hK.jsxs)("div", {
+        ref: LK,
+        className: AK()("MessageWrapper", {
+          ChatMsgSelectWrapper: DK,
+          Still: HK || bK.current,
+          HiddenLine: IK
         }),
-        "data-replay-hidden": Bh.hiddenFromReplay ? "" : void 0,
-        onContextMenu: sh ? hh => {
-          (0, fh.h)(Yh, hh, {
-            ...(0, th.g)(Jh, Sh),
+        "data-replay-hidden": iK.hiddenFromReplay ? "" : void 0,
+        onContextMenu: eK ? KK => {
+          (0, RK.f)(LK, KK, {
+            ...(0, tK.h)(DK, JK),
             showLocation: !1,
             status: null,
-            extraActions: jh,
-            moderationActions: (0, wh.d)(Sh),
+            extraActions: yK,
+            moderationActions: (0, YK.e)(JK),
             friendRequestSource: "chat"
-          }, oh.d.get("isTouchScreen"))
+          }, UK.e.get("isTouchScreen"))
         } : void 0,
-        onPointerDown: sh ? hh => {
-          (0, Xh.b)(hh, (() => (0, th.g)(Jh, Sh).playerSocialPreview))
+        onPointerDown: eK ? KK => {
+          (0, cK.e)(KK, (() => (0, tK.h)(DK, JK).playerSocialPreview))
         } : void 0,
-        children: [Nh && (0, Lh.jsx)(Nh, {
+        children: [OK && (0, hK.jsx)(OK, {
           className: "ChatMessageBackground",
           simple: !0
-        }), (gh || null !== Fh) && !ch && (0, Lh.jsx)(Th.e, {
+        }), (dK || null !== fK) && !ZK && (0, hK.jsx)(sK.e, {
           className: "ChatFloatingActions",
-          triggerElementRef: Yh,
-          options: [...jh.map((hh => {
+          triggerElementRef: LK,
+          options: [...yK.map((KK => {
             let {
-              icon: bh,
-              text: Bh,
-              onClick: xh
-            } = hh;
+              icon: wK,
+              text: iK,
+              onClick: pK
+            } = KK;
             return {
-              icon: bh,
-              text: Bh,
-              onPointerDown: xh
+              icon: wK,
+              text: iK,
+              onPointerDown: pK
             }
-          })), ...eh, {
+          })), ...zK, {
             icon: "user-plus",
             text: "socialBar:sendFriendRequest",
-            onPointerDown: hh => {
-              (0, Zh.f)(Sh, "chat")
+            onPointerDown: KK => {
+              (0, rK.h)(JK, "chat")
             },
             analyticsClick: {
               id: "social.add_friend",
               value: "chat"
             },
-            show: sh && "blocked" !== zh
+            show: eK && "blocked" !== FK
           }]
-        }), (0, Lh.jsx)(Wh.c, {
-          text: Bh.content,
-          friendBadgeFor: ah ? Sh : void 0
-        }, Bh.clientChatMsgId)]
-      }, Bh.clientChatMsgId)
+        }), (0, hK.jsx)(vK.b, {
+          text: iK.content,
+          friendBadgeFor: MK ? JK : void 0
+        }, iK.clientChatMsgId)]
+      }, iK.clientChatMsgId)
     }))
   },
-  42942: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      CodeEditor: () => OV
+  42934: (KK, wK, iK) => {
+    iK.r(wK), iK.d(wK, {
+      CodeEditor: () => Wa
     });
-    var xh = Bh(52),
-      Vh = Bh(5993),
-      kh = Bh(23),
-      Oh = Bh(1910),
-      vh = Bh(2639),
-      Zh = Bh(42950),
-      Rh = Bh(42968),
-      nh = Bh(2706),
-      oh = Bh(4104),
-      Wh = Bh(1391),
-      Th = Bh(1546),
-      Hh = Bh(7498),
-      th = Bh(4869),
-      fh = Bh(1924),
-      Xh = Bh(87),
-      Kh = Bh(2610),
-      mh = Bh(1937),
-      wh = Bh(1326),
-      lh = Bh.n(wh),
-      Ch = Bh(1467),
-      ih = Bh(734),
-      Yh = Bh(747),
-      Qh = Bh(4860),
-      Lh = Bh(42986),
-      ph = Bh(128),
-      dh = Bh(42156),
-      Ih = Bh(133),
-      Jh = Bh(1835),
-      Sh = Bh(1806),
-      ah = Bh(1804),
-      Nh = Bh(3636),
-      gh = Bh(1364);
+    var pK = iK(59),
+      aK = iK(6135),
+      AK = iK(29),
+      XK = iK(1966),
+      VK = iK(2742),
+      rK = iK(42936),
+      QK = iK(42951),
+      WK = iK(2796),
+      UK = iK(4211),
+      vK = iK(1403),
+      sK = iK(1574),
+      jK = iK(7700),
+      tK = iK(4996),
+      RK = iK(1974),
+      cK = iK(96),
+      PK = iK(2722),
+      uK = iK(1988),
+      YK = iK(1340),
+      qK = iK.n(YK),
+      gK = iK(1496),
+      IK = iK(710),
+      LK = iK(722),
+      HK = iK(4988),
+      hK = iK(42973),
+      NK = iK(140),
+      bK = iK(42153),
+      CK = iK(146),
+      DK = iK(1884),
+      JK = iK(1856),
+      MK = iK(1854),
+      OK = iK(3745),
+      dK = iK(1368);
 
-    function Fh(hh) {
+    function fK(KK) {
       let {
-        peers: bh
-      } = hh;
-      const [Bh, Vh] = (0, xh.useState)(null), kh = (0, nh.m)("players"), Oh = (0, xh.useRef)(bh);
-      bh.length > 0 && (Oh.current = bh);
-      const vh = Oh.current;
-      return 0 === vh.length ? null : (0, gh.jsx)("div", {
+        peers: wK
+      } = KK;
+      const [iK, aK] = (0, pK.useState)(null), AK = (0, WK.k)("players"), XK = (0, pK.useRef)(wK);
+      wK.length > 0 && (XK.current = wK);
+      const VK = XK.current;
+      return 0 === VK.length ? null : (0, dK.jsx)("div", {
         className: "CodeEditorPresence",
-        children: vh.map((hh => {
-          var bh, xh;
-          const Oh = null !== (bh = null === (xh = kh.byId[hh.playerId]) || void 0 === xh ? void 0 : xh.cosmetics) && void 0 !== bh ? bh : {};
-          return (0, gh.jsxs)("div", {
-            className: lh()("PresenceIcon", {
-              Viewer: !hh.isEditor
+        children: VK.map((KK => {
+          var wK, pK;
+          const XK = null !== (wK = null === (pK = AK.byId[KK.playerId]) || void 0 === pK ? void 0 : pK.cosmetics) && void 0 !== wK ? wK : {};
+          return (0, dK.jsxs)("div", {
+            className: qK()("PresenceIcon", {
+              Viewer: !KK.isEditor
             }),
             style: {
-              backgroundColor: hh.colour
+              backgroundColor: KK.colour
             },
             onMouseEnter: () => {
-              Vh(hh.playerId)
+              aK(KK.playerId)
             },
             onMouseLeave: () => {
-              Vh(null)
+              aK(null)
             },
-            children: [(0, gh.jsx)(Nh.e, {
-              cosmetics: Oh
-            }), Bh === hh.playerId && (0, gh.jsx)("div", {
+            children: [(0, dK.jsx)(OK.b, {
+              cosmetics: XK
+            }), iK === KK.playerId && (0, dK.jsx)("div", {
               className: "PresenceTooltip",
               style: {
-                backgroundColor: hh.colour
+                backgroundColor: KK.colour
               },
-              children: hh.playerName
+              children: KK.playerName
             })]
-          }, hh.playerId)
+          }, KK.playerId)
         }))
       })
     }
-    var sh = Bh(1088),
-      qh = Bh(42974),
-      zh = Bh(42777),
-      ch = Bh(42991);
+    var eK = iK(1105),
+      oK = iK(42959),
+      FK = iK(42767),
+      ZK = iK(42981);
 
-    function Dh(hh) {
-      const bh = hh.split("/"),
-        Bh = [];
-      for (let xh = 1; xh < bh.length; xh++) Bh.push(bh.slice(0, xh).join("/"));
-      return Bh
+    function xK(KK) {
+      const wK = KK.split("/"),
+        iK = [];
+      for (let pK = 1; pK < wK.length; pK++) iK.push(wK.slice(0, pK).join("/"));
+      return iK
     }
 
-    function jh(hh) {
-      return hh.slice(hh.lastIndexOf("/") + 1)
+    function yK(KK) {
+      return KK.slice(KK.lastIndexOf("/") + 1)
     }
-    var eh = Bh(42977);
-    const Gh = (0, xh.memo)((function(hh) {
-      var bh;
+    var zK = iK(42967);
+    const SK = (0, pK.memo)((function(KK) {
+      var wK;
       let {
-        files: Bh,
-        activePath: Vh,
-        canEdit: kh,
-        directoryLinked: Oh,
-        pluginNames: vh,
-        activePluginName: Zh,
-        activePluginFile: Rh,
-        onSelect: nh,
-        onSelectPlugin: oh,
-        onCreate: Wh,
-        onRename: Th,
-        onRenameFolder: Hh,
-        onDelete: th,
-        onToggleDirectorySync: Xh,
-        schematics: Kh,
-        onManageSchematic: mh
-      } = hh;
+        files: iK,
+        activePath: aK,
+        canEdit: AK,
+        directoryLinked: XK,
+        pluginNames: VK,
+        activePluginName: rK,
+        activePluginFile: QK,
+        onSelect: WK,
+        onSelectPlugin: UK,
+        onCreate: vK,
+        onRename: sK,
+        onRenameFolder: jK,
+        onDelete: tK,
+        onToggleDirectorySync: cK,
+        schematics: PK,
+        onManageSchematic: uK
+      } = KK;
       const {
-        t: wh
-      } = (0, Ch.D)(), lh = null !== (bh = (0, Lh.b)(Bh)) && void 0 !== bh ? bh : Yh.h, ih = Object.keys(Bh), [ph, Ih] = (0, xh.useState)((() => new Set)), Sh = function(hh, bh, Bh) {
-        const xh = {
+        t: YK
+      } = (0, gK.C)(), qK = null !== (wK = (0, hK.e)(iK)) && void 0 !== wK ? wK : LK.d, IK = Object.keys(iK), [NK, CK] = (0, pK.useState)((() => new Set)), JK = function(KK, wK, iK) {
+        const pK = {
           folders: new Map,
           files: []
         };
-        for (const Oh of hh) {
-          if (Oh === bh) continue;
-          let hh = xh;
-          for (const bh of Dh(Oh)) {
-            let Bh = hh.folders.get(bh);
-            Bh || (Bh = {
+        for (const XK of KK) {
+          if (XK === wK) continue;
+          let KK = pK;
+          for (const wK of xK(XK)) {
+            let iK = KK.folders.get(wK);
+            iK || (iK = {
               folders: new Map,
               files: []
-            }, hh.folders.set(bh, Bh)), hh = Bh
+            }, KK.folders.set(wK, iK)), KK = iK
           }
-          hh.files.push(Oh)
+          KK.files.push(XK)
         }
-        const Vh = [];
-        hh.includes(bh) && Vh.push({
+        const aK = [];
+        KK.includes(wK) && aK.push({
           kind: "file",
-          path: bh,
-          name: jh(bh),
+          path: wK,
+          name: yK(wK),
           depth: 0
         });
-        const kh = (hh, bh) => {
-          const xh = [...hh.folders.entries()].sort(((hh, bh) => {
-            let [Bh] = hh, [xh] = bh;
-            return Bh.localeCompare(xh)
+        const AK = (KK, wK) => {
+          const pK = [...KK.folders.entries()].sort(((KK, wK) => {
+            let [iK] = KK, [pK] = wK;
+            return iK.localeCompare(pK)
           }));
-          for (const [Oh, vh] of xh) {
-            const hh = Bh.has(Oh);
-            Vh.push({
+          for (const [XK, VK] of pK) {
+            const KK = iK.has(XK);
+            aK.push({
               kind: "folder",
-              path: Oh,
-              name: jh(Oh),
-              depth: bh,
-              collapsed: hh
-            }), hh || kh(vh, bh + 1)
+              path: XK,
+              name: yK(XK),
+              depth: wK,
+              collapsed: KK
+            }), KK || AK(VK, wK + 1)
           }
-          hh.files.sort(((hh, bh) => hh.localeCompare(bh)));
-          for (const Bh of hh.files) Vh.push({
+          KK.files.sort(((KK, wK) => KK.localeCompare(wK)));
+          for (const iK of KK.files) aK.push({
             kind: "file",
-            path: Bh,
-            name: jh(Bh),
-            depth: bh
+            path: iK,
+            name: yK(iK),
+            depth: wK
           })
         };
-        return kh(xh, 0), Vh
-      }(ih, lh, ph);
-      (0, xh.useEffect)((() => {
-        Ih((hh => {
-          const bh = new Set(hh);
-          let Bh = !1;
-          for (const xh of Dh(Vh)) Bh = bh.delete(xh) || Bh;
-          return Bh ? bh : hh
+        return AK(pK, 0), aK
+      }(IK, qK, NK);
+      (0, pK.useEffect)((() => {
+        CK((KK => {
+          const wK = new Set(KK);
+          let iK = !1;
+          for (const pK of xK(aK)) iK = wK.delete(pK) || iK;
+          return iK ? wK : KK
         }))
-      }), [Vh]);
-      const Nh = ih.length >= dh.B,
-        Fh = (hh, bh) => {
-          if (hh.length > Qh.x) return `Path must be at most ${Qh.x} characters`;
-          if (!(0, Qh.u)(hh)) return "Use a relative .js, .ts, or .d.ts path, e.g. lib/util.js";
-          if ("index.d.ts" === hh) return "index.d.ts cannot be the world-code entry";
-          const xh = !!bh && (0, Lh.d)(bh, hh);
-          if (bh && (0, Lh.g)(bh) && !xh) return `Cannot rename ${bh} (only swapping ${Yh.h} and ${Yh.l} is allowed)`;
-          if (hh in Bh) return "A file with that path already exists";
-          if ((0, Lh.g)(hh) && !xh) {
-            if ((hh === Yh.h ? Yh.l : Yh.h) in Bh) return `World code cannot have both ${Yh.h} and ${Yh.l}`
+      }), [aK]);
+      const OK = IK.length >= bK.F,
+        fK = (KK, wK) => {
+          if (KK.length > HK.q) return `Path must be at most ${HK.q} characters`;
+          if (!(0, HK.p)(KK)) return "Use a relative .js, .ts, or .d.ts path, e.g. lib/util.js";
+          if ("index.d.ts" === KK) return "index.d.ts cannot be the world-code entry";
+          const pK = !!wK && (0, hK.i)(wK, KK);
+          if (wK && (0, hK.l)(wK) && !pK) return `Cannot rename ${wK} (only swapping ${LK.d} and ${LK.e} is allowed)`;
+          if (KK in iK) return "A file with that path already exists";
+          if ((0, hK.l)(KK) && !pK) {
+            if ((KK === LK.d ? LK.e : LK.d) in iK) return `World code cannot have both ${LK.d} and ${LK.e}`
           }
           return null
         },
-        sh = hh => {
-          ah.NotificationProvider.showInputPopup({
+        eK = KK => {
+          MK.NotificationProvider.showInputPopup({
             title: "codeEditor:newFile",
             subtitle: "codeEditor:newFilePathHint",
             placeholderText: "lib/util.js",
-            initialValue: void 0 === hh ? void 0 : `${hh}/`,
+            initialValue: void 0 === KK ? void 0 : `${KK}/`,
             submitText: "general:create",
             secondaryButtonText: "general:cancel",
-            middleScreenPopupContainerClassName: `FileTreePathPopup ${eh.c}`,
-            validate: hh => Fh(hh)
-          }).getResult().then((hh => {
-            "notificationTornDown" !== hh && null !== hh && "submit" === hh.type && Wh(hh.value)
+            middleScreenPopupContainerClassName: `FileTreePathPopup ${zK.b}`,
+            validate: KK => fK(KK)
+          }).getResult().then((KK => {
+            "notificationTornDown" !== KK && null !== KK && "submit" === KK.type && vK(KK.value)
           }))
         },
-        zh = hh => {
-          ah.NotificationProvider.showInputPopup({
+        FK = KK => {
+          MK.NotificationProvider.showInputPopup({
             title: "codeEditor:renameFile",
             subtitle: "codeEditor:newFilePathHint",
-            initialValue: hh,
+            initialValue: KK,
             submitText: "codeEditor:rename",
             secondaryButtonText: "general:cancel",
-            middleScreenPopupContainerClassName: `FileTreePathPopup ${eh.c}`,
-            validate: bh => bh === hh ? "That is already the file's path" : Fh(bh, hh)
-          }).getResult().then((bh => {
-            "notificationTornDown" !== bh && null !== bh && "submit" === bh.type && Th(hh, bh.value)
+            middleScreenPopupContainerClassName: `FileTreePathPopup ${zK.b}`,
+            validate: wK => wK === KK ? "That is already the file's path" : fK(wK, KK)
+          }).getResult().then((wK => {
+            "notificationTornDown" !== wK && null !== wK && "submit" === wK.type && sK(KK, wK.value)
           }))
         },
-        Gh = hh => {
-          const bh = hh => hh.replace(/\/+$/, "");
-          ah.NotificationProvider.showInputPopup({
+        SK = KK => {
+          const wK = KK => KK.replace(/\/+$/, "");
+          MK.NotificationProvider.showInputPopup({
             title: "codeEditor:renameFolder",
             subtitle: "codeEditor:renameFolderHint",
-            initialValue: hh,
+            initialValue: KK,
             submitText: "codeEditor:rename",
             secondaryButtonText: "general:cancel",
-            middleScreenPopupContainerClassName: `FileTreePathPopup ${eh.c}`,
-            validate: Bh => {
-              const xh = bh(Bh);
-              if (xh === hh) return "That is already the folder's path";
-              for (const [bh, Vh] of(0, Lh.l)(ih, hh, xh)) {
-                const hh = Fh(Vh, bh);
-                if (null !== hh) return hh
+            middleScreenPopupContainerClassName: `FileTreePathPopup ${zK.b}`,
+            validate: iK => {
+              const pK = wK(iK);
+              if (pK === KK) return "That is already the folder's path";
+              for (const [wK, aK] of(0, hK.q)(IK, KK, pK)) {
+                const KK = fK(aK, wK);
+                if (null !== KK) return KK
               }
               return null
             }
-          }).getResult().then((Bh => {
-            "notificationTornDown" !== Bh && null !== Bh && "submit" === Bh.type && Hh(hh, bh(Bh.value))
+          }).getResult().then((iK => {
+            "notificationTornDown" !== iK && null !== iK && "submit" === iK.type && jK(KK, wK(iK.value))
           }))
         },
-        yh = hh => {
-          ah.NotificationProvider.showPromptPopup({
+        mK = KK => {
+          MK.NotificationProvider.showPromptPopup({
             title: "codeEditor:deleteFile",
             subtitle: "codeEditor:deleteFileConfirm",
             textOpts: {
               subtitle: {
-                path: hh
+                path: KK
               }
             },
             confirmText: "general:delete",
             tone: "destructive",
             cancelText: "general:cancel",
-            middleScreenPopupContainerClassName: eh.c
-          }).getResult().then((bh => {
-            !0 === bh && th(hh)
+            middleScreenPopupContainerClassName: zK.b
+          }).getResult().then((wK => {
+            !0 === wK && tK(KK)
           }))
         };
-      return (0, gh.jsxs)("div", {
+      return (0, dK.jsxs)("div", {
         className: "CodeEditorFileTree",
-        children: [(0, gh.jsxs)("div", {
+        children: [(0, dK.jsxs)("div", {
           className: "FileTreeHeader",
-          children: [(0, gh.jsx)("span", {
+          children: [(0, dK.jsx)("span", {
             children: "Files"
-          }), kh && !Nh && (0, gh.jsx)(fh.r, {
+          }), AK && !OK && (0, dK.jsx)(RK.q, {
             className: "FileTreeHeaderButton",
             onClick: () => {
-              sh()
+              eK()
             },
-            children: (0, gh.jsx)(Jh.b, {
+            children: (0, dK.jsx)(DK.b, {
               name: "plus"
             })
           })]
-        }), (0, gh.jsxs)("div", {
+        }), (0, dK.jsxs)("div", {
           className: "FileTreeList",
-          children: [Sh.map((hh => {
-            const bh = hh.path;
-            if ("folder" === hh.kind) return (0, gh.jsx)(rh, {
-              path: bh,
-              name: hh.name,
-              depth: hh.depth,
-              collapsed: hh.collapsed,
+          children: [JK.map((KK => {
+            const wK = KK.path;
+            if ("folder" === KK.kind) return (0, dK.jsx)(GK, {
+              path: wK,
+              name: KK.name,
+              depth: KK.depth,
+              collapsed: KK.collapsed,
               onToggle: () => {
-                var hh;
-                hh = bh, Ih((bh => {
-                  const Bh = new Set(bh);
-                  return Bh.delete(hh) || Bh.add(hh), Bh
+                var KK;
+                KK = wK, CK((wK => {
+                  const iK = new Set(wK);
+                  return iK.delete(KK) || iK.add(KK), iK
                 }))
               },
-              canCreate: kh && !Nh,
-              canRename: kh,
-              onCreate: sh,
-              onRename: Gh
-            }, `folder:${bh}`);
-            const xh = (0, Lh.g)(bh),
-              Oh = Yh.h in Bh && Yh.l in Bh,
-              vh = !xh || Oh,
-              Rh = null === Zh && bh === Vh;
-            return (0, gh.jsx)(Ah, {
-              path: bh,
-              label: hh.name,
-              depth: hh.depth,
-              isActive: Rh,
-              canRename: kh,
-              onSelect: nh,
-              onRename: zh,
-              onDelete: yh,
-              canDelete: vh && kh
-            }, bh)
-          })), (0, gh.jsxs)("div", {
+              canCreate: AK && !OK,
+              canRename: AK,
+              onCreate: eK,
+              onRename: SK
+            }, `folder:${wK}`);
+            const pK = (0, hK.l)(wK),
+              XK = LK.d in iK && LK.e in iK,
+              VK = !pK || XK,
+              QK = null === rK && wK === aK;
+            return (0, dK.jsx)(kK, {
+              path: wK,
+              label: KK.name,
+              depth: KK.depth,
+              isActive: QK,
+              canRename: AK,
+              onSelect: WK,
+              onRename: FK,
+              onDelete: mK,
+              canDelete: VK && AK
+            }, wK)
+          })), (0, dK.jsxs)("div", {
             className: "FileTreeHeader Secondary",
-            children: [(0, gh.jsxs)("span", {
-              children: ["Schematics (", Object.keys(Kh).length, "/", ch.f, ")"]
-            }), kh && (0, gh.jsx)(fh.r, {
+            children: [(0, dK.jsxs)("span", {
+              children: ["Schematics (", Object.keys(PK).length, "/", ZK.d, ")"]
+            }), AK && (0, dK.jsx)(RK.q, {
               className: "FileTreeHeaderButton",
-              disabled: Object.keys(Kh).length >= ch.f,
+              disabled: Object.keys(PK).length >= ZK.d,
               onClick: () => {
-                mh("")
+                uK("")
               },
-              children: (0, gh.jsx)(Jh.b, {
+              children: (0, dK.jsx)(DK.b, {
                 name: "plus"
               })
             })]
-          }), Object.keys(Kh).sort().map((hh => (0, gh.jsx)(Ah, {
-            path: hh,
+          }), Object.keys(PK).sort().map((KK => (0, dK.jsx)(kK, {
+            path: KK,
             isActive: !1,
             canRename: !1,
             canDelete: !1,
-            onSelect: mh
-          }, hh))), vh.length > 0 && (0, gh.jsxs)(gh.Fragment, {
-            children: [(0, gh.jsx)("div", {
+            onSelect: uK
+          }, KK))), VK.length > 0 && (0, dK.jsxs)(dK.Fragment, {
+            children: [(0, dK.jsx)("div", {
               className: "FileTreeHeader Secondary",
-              children: (0, gh.jsx)("span", {
+              children: (0, dK.jsx)("span", {
                 children: "Plugins"
               })
-            }), vh.map((hh => {
-              var bh;
-              const Bh = qh.f[hh],
-                xh = Object.keys(null !== (bh = null === Bh || void 0 === Bh ? void 0 : Bh.files) && void 0 !== bh ? bh : {
+            }), VK.map((KK => {
+              var wK;
+              const iK = oK.d[KK],
+                pK = Object.keys(null !== (wK = null === iK || void 0 === iK ? void 0 : iK.files) && void 0 !== wK ? wK : {
                   "index.ts": ""
-                }).sort(((hh, bh) => "index.ts" === hh ? -1 : "index.ts" === bh ? 1 : hh.localeCompare(bh)));
-              return (0, gh.jsxs)("div", {
-                children: [(0, gh.jsx)("div", {
+                }).sort(((KK, wK) => "index.ts" === KK ? -1 : "index.ts" === wK ? 1 : KK.localeCompare(wK)));
+              return (0, dK.jsxs)("div", {
+                children: [(0, dK.jsx)("div", {
                   className: "FileTreePluginName",
-                  children: (0, Lh.v)(hh)
-                }), xh.map((bh => (0, gh.jsx)(Ah, {
-                  path: bh,
+                  children: (0, hK.z)(KK)
+                }), pK.map((wK => (0, dK.jsx)(kK, {
+                  path: wK,
                   nested: !0,
-                  isActive: Zh === hh && Rh === bh,
+                  isActive: rK === KK && QK === wK,
                   canRename: !1,
                   onSelect: () => {
-                    oh(hh, bh)
+                    UK(KK, wK)
                   },
                   canDelete: !1
-                }, bh)))]
-              }, hh)
+                }, wK)))]
+              }, KK)
             }))]
           })]
-        }), (0, gh.jsx)("div", {
+        }), (0, dK.jsx)("div", {
           className: "FileTreeFooter",
-          children: (0, gh.jsx)(fh.c, {
+          children: (0, dK.jsx)(RK.f, {
             className: "FileTreeFooterButton",
-            onClick: Xh,
-            children: wh(Oh ? "codeEditor:directorySyncUnlink" : "codeEditor:directorySyncLink")
+            onClick: cK,
+            children: YK(XK ? "codeEditor:directorySyncUnlink" : "codeEditor:directorySyncLink")
           })
         })]
       })
     }));
 
-    function yh(hh) {
-      return hh > 0 ? {
+    function mK(KK) {
+      return KK > 0 ? {
         className: "Indented",
         style: {
-          "--tree-depth": hh
+          "--tree-depth": KK
         }
       } : {
         className: void 0,
@@ -560,283 +560,283 @@ export const modules = {
       }
     }
 
-    function Ph(hh) {
+    function TK(KK) {
       let {
-        depth: bh
-      } = hh;
-      return (0, gh.jsx)(gh.Fragment, {
+        depth: wK
+      } = KK;
+      return (0, dK.jsx)(dK.Fragment, {
         children: Array.from({
-          length: bh
-        }, ((hh, bh) => (0, gh.jsx)("span", {
+          length: wK
+        }, ((KK, wK) => (0, dK.jsx)("span", {
           className: "FileTreeIndentGuide",
           style: {
-            "--guide-level": bh
+            "--guide-level": wK
           }
-        }, bh)))
+        }, wK)))
       })
     }
 
-    function rh(hh) {
+    function GK(KK) {
       let {
-        path: bh,
-        name: Bh,
-        depth: xh,
-        collapsed: Vh,
-        onToggle: kh,
-        canCreate: Oh,
-        canRename: vh,
-        onCreate: Zh,
-        onRename: Rh
-      } = hh;
-      const nh = [];
-      Oh && nh.push({
+        path: wK,
+        name: iK,
+        depth: pK,
+        collapsed: aK,
+        onToggle: AK,
+        canCreate: XK,
+        canRename: VK,
+        onCreate: rK,
+        onRename: QK
+      } = KK;
+      const WK = [];
+      XK && WK.push({
         icon: "plus",
         text: "codeEditor:newFile",
         onPointerDown: () => {
-          Zh(bh)
+          rK(wK)
         }
-      }), vh && nh.push({
+      }), VK && WK.push({
         icon: "pen",
         text: "codeEditor:renameFolder",
         onPointerDown: () => {
-          Rh(bh)
+          QK(wK)
         }
       });
-      const oh = yh(xh);
-      return (0, gh.jsxs)("div", {
-        className: lh()("FileTreeItem FileTreeFolder", oh.className),
-        style: oh.style,
-        children: [(0, gh.jsx)(Ph, {
-          depth: xh
-        }), (0, gh.jsxs)("button", {
+      const UK = mK(pK);
+      return (0, dK.jsxs)("div", {
+        className: qK()("FileTreeItem FileTreeFolder", UK.className),
+        style: UK.style,
+        children: [(0, dK.jsx)(TK, {
+          depth: pK
+        }), (0, dK.jsxs)("button", {
           type: "button",
           className: "FileTreeItemName",
-          "aria-expanded": !Vh,
-          onClick: kh,
-          children: [(0, gh.jsx)(Jh.b, {
+          "aria-expanded": !aK,
+          onClick: AK,
+          children: [(0, dK.jsx)(DK.b, {
             className: "FileTreeFolderCaret",
-            name: Vh ? "caret-right" : "caret-down"
-          }), (0, gh.jsx)(Jh.b, {
+            name: aK ? "caret-right" : "caret-down"
+          }), (0, dK.jsx)(DK.b, {
             className: "FileTreeFolderIcon",
-            name: Vh ? "folder" : "folder-open"
-          }), Bh]
-        }), (0, gh.jsx)(Uh, {
-          path: bh,
-          actions: nh
+            name: aK ? "folder" : "folder-open"
+          }), iK]
+        }), (0, dK.jsx)(EK, {
+          path: wK,
+          actions: WK
         })]
       })
     }
 
-    function Uh(hh) {
+    function EK(KK) {
       let {
-        path: bh,
-        actions: Bh
-      } = hh;
-      const Vh = (0, xh.useRef)(null);
-      return 0 === Bh.length ? null : (0, gh.jsxs)("div", {
-        ref: Vh,
+        path: wK,
+        actions: iK
+      } = KK;
+      const aK = (0, pK.useRef)(null);
+      return 0 === iK.length ? null : (0, dK.jsxs)("div", {
+        ref: aK,
         className: "FileTreeItemActions",
-        children: [(0, gh.jsx)("button", {
+        children: [(0, dK.jsx)("button", {
           type: "button",
           className: "FileTreeActionMenuButton",
-          "aria-label": `Actions for ${bh}`,
-          children: (0, gh.jsx)(Jh.b, {
+          "aria-label": `Actions for ${wK}`,
+          children: (0, dK.jsx)(DK.b, {
             name: "ellipsis"
           })
-        }), (0, gh.jsx)(zh.e, {
-          triggerElementRef: Vh,
-          options: Bh
+        }), (0, dK.jsx)(FK.e, {
+          triggerElementRef: aK,
+          options: iK
         })]
       })
     }
 
-    function Ah(hh) {
+    function kK(KK) {
       let {
-        path: bh,
-        label: Bh = bh,
-        depth: xh = 0,
-        isActive: Vh,
-        canRename: kh,
-        onSelect: Oh,
-        onRename: vh,
-        onDelete: Zh,
-        canDelete: Rh,
-        nested: nh
-      } = hh;
-      const oh = [];
-      kh && vh && oh.push({
+        path: wK,
+        label: iK = wK,
+        depth: pK = 0,
+        isActive: aK,
+        canRename: AK,
+        onSelect: XK,
+        onRename: VK,
+        onDelete: rK,
+        canDelete: QK,
+        nested: WK
+      } = KK;
+      const UK = [];
+      AK && VK && UK.push({
         icon: "pen",
         text: "codeEditor:rename",
         onPointerDown: () => {
-          vh(bh)
+          VK(wK)
         }
-      }), Rh && Zh && oh.push({
+      }), QK && rK && UK.push({
         icon: "xmark",
         text: "general:delete",
         onPointerDown: () => {
-          Zh(bh)
+          rK(wK)
         }
       });
-      const Wh = yh(xh);
-      return (0, gh.jsxs)("div", {
-        className: lh()("FileTreeItem", Wh.className, {
-          Active: Vh,
-          Nested: nh
+      const vK = mK(pK);
+      return (0, dK.jsxs)("div", {
+        className: qK()("FileTreeItem", vK.className, {
+          Active: aK,
+          Nested: WK
         }),
-        style: Wh.style,
-        children: [(0, gh.jsx)(Ph, {
-          depth: xh
-        }), (0, gh.jsx)("button", {
+        style: vK.style,
+        children: [(0, dK.jsx)(TK, {
+          depth: pK
+        }), (0, dK.jsx)("button", {
           type: "button",
           className: "FileTreeItemName",
-          title: Bh === bh ? void 0 : bh,
+          title: iK === wK ? void 0 : wK,
           onClick: () => {
-            Oh(bh)
+            XK(wK)
           },
-          children: Bh
-        }), (0, gh.jsx)(Uh, {
-          path: bh,
-          actions: oh
+          children: iK
+        }), (0, dK.jsx)(EK, {
+          path: wK,
+          actions: UK
         })]
       })
     }
-    async function Mh(hh) {
-      const bh = (0, Lh.b)(hh);
-      if (!bh || "" === hh[bh].trim()) return [];
+    async function lK(KK) {
+      const wK = (0, hK.e)(KK);
+      if (!wK || "" === KK[wK].trim()) return [];
       const {
-        collectImportedWorldCodePluginNames: xh
-      } = await Promise.all([Bh.e(367), Bh.e(368)]).then((() => Bh(55632)));
-      return (0, qh.c)(xh(hh))
+        collectImportedWorldCodePluginNames: pK
+      } = await Promise.all([iK.e(367), iK.e(368)]).then((() => iK(55675)));
+      return (0, oK.b)(pK(KK))
     }
-    var Eh = Bh(42993),
-      uh = Bh(419),
-      hb = Bh(1569);
+    var nK = iK(42988),
+      BK = iK(430),
+      Kw = iK(1606);
 
-    function bb(hh, bh) {
-      const Bh = Object.keys(hh),
-        xh = Object.keys(bh);
-      if (Bh.length !== xh.length) return !1;
-      for (const Vh of Bh)
-        if (!(Vh in bh) || hh[Vh] !== bh[Vh]) return !1;
+    function ww(KK, wK) {
+      const iK = Object.keys(KK),
+        pK = Object.keys(wK);
+      if (iK.length !== pK.length) return !1;
+      for (const aK of iK)
+        if (!(aK in wK) || KK[aK] !== wK[aK]) return !1;
       return !0
     }
 
-    function Bb(hh, bh) {
-      const Bh = [],
-        xh = [],
-        Vh = [];
-      for (const kh of Object.keys(bh)) kh in hh ? hh[kh] !== bh[kh] && Vh.push(kh) : Bh.push(kh);
-      for (const kh of Object.keys(hh)) kh in bh || xh.push(kh);
-      return Bh.sort(), xh.sort(), Vh.sort(), {
-        creates: Bh,
-        deletes: xh,
-        updates: Vh
+    function iw(KK, wK) {
+      const iK = [],
+        pK = [],
+        aK = [];
+      for (const AK of Object.keys(wK)) AK in KK ? KK[AK] !== wK[AK] && aK.push(AK) : iK.push(AK);
+      for (const AK of Object.keys(KK)) AK in wK || pK.push(AK);
+      return iK.sort(), pK.sort(), aK.sort(), {
+        creates: iK,
+        deletes: pK,
+        updates: aK
       }
     }
 
-    function xb(hh, bh) {
-      var Bh;
-      const xh = {
-          ...hh
+    function pw(KK, wK) {
+      var iK;
+      const pK = {
+          ...KK
         },
-        Vh = (0, Lh.b)(bh),
-        kh = (0, Lh.b)(xh);
-      if (Yh.h in xh && Yh.l in xh) {
-        const hh = null !== Vh && void 0 !== Vh ? Vh : Yh.l,
-          Bh = hh === Yh.h ? Yh.l : Yh.h;
-        var Oh;
-        if (!(hh in xh)) xh[hh] = null !== (Oh = bh[hh]) && void 0 !== Oh ? Oh : "";
-        return delete xh[Bh], xh
+        aK = (0, hK.e)(wK),
+        AK = (0, hK.e)(pK);
+      if (LK.d in pK && LK.e in pK) {
+        const KK = null !== aK && void 0 !== aK ? aK : LK.e,
+          iK = KK === LK.d ? LK.e : LK.d;
+        var XK;
+        if (!(KK in pK)) pK[KK] = null !== (XK = wK[KK]) && void 0 !== XK ? XK : "";
+        return delete pK[iK], pK
       }
-      var vh;
-      return Vh && !(Vh in xh) ? (kh || (xh[Vh] = null !== (vh = bh[Vh]) && void 0 !== vh ? vh : ""), xh) : (kh || Vh || (xh[Yh.h] = null !== (Bh = xh[Yh.h]) && void 0 !== Bh ? Bh : "", delete xh[Yh.l]), xh)
+      var VK;
+      return aK && !(aK in pK) ? (AK || (pK[aK] = null !== (VK = wK[aK]) && void 0 !== VK ? VK : ""), pK) : (AK || aK || (pK[LK.d] = null !== (iK = pK[LK.d]) && void 0 !== iK ? iK : "", delete pK[LK.e]), pK)
     }
 
-    function Vb(hh, bh) {
-      const Bh = (0, Lh.b)(bh),
-        xh = Yh.h in bh && Yh.l in bh;
-      return hh.filter((hh => !(0, Lh.g)(hh) || (!!xh || Bh !== hh)))
+    function aw(KK, wK) {
+      const iK = (0, hK.e)(wK),
+        pK = LK.d in wK && LK.e in wK;
+      return KK.filter((KK => !(0, hK.l)(KK) || (!!pK || iK !== KK)))
     }
-    async function kb(hh, bh, xh) {
-      const Vh = hh.getLobbyFiles(),
-        kh = (0, dh.n)(xh, (0, Lh.p)(Vh, bh)),
-        Oh = await hh.ensureJoined(bh),
-        Zh = (0, Qh.A)(Oh.docKey);
-      if (Oh.doc === kh) return;
-      for (let Bh = 0; Bh < 100; Bh++) {
-        const Bh = hh.getCollabSnapshot();
-        if (Bh && (0, Qh.A)(Bh.docKey) === Zh && hh.getActivePath() === bh) {
-          if (hh.replaceActiveDoc(Zh, kh)) return;
-          await (0, uh.P)(40)
-        } else await (0, uh.P)(40)
+    async function Aw(KK, wK, pK) {
+      const aK = KK.getLobbyFiles(),
+        AK = (0, bK.o)(pK, (0, hK.t)(aK, wK)),
+        XK = await KK.ensureJoined(wK),
+        rK = (0, HK.u)(XK.docKey);
+      if (XK.doc === AK) return;
+      for (let iK = 0; iK < 100; iK++) {
+        const iK = KK.getCollabSnapshot();
+        if (iK && (0, HK.u)(iK.docKey) === rK && KK.getActivePath() === wK) {
+          if (KK.replaceActiveDoc(rK, AK)) return;
+          await (0, BK.Q)(40)
+        } else await (0, BK.Q)(40)
       }
       const {
-        ChangeSet: Rh
-      } = await Bh.e(364).then((() => Bh(55245))), nh = hh.getCollabSnapshot(), Th = nh && (0, Qh.A)(nh.docKey) === Zh ? nh : Oh;
-      await async function(hh, bh, Bh, xh) {
-        const Vh = hh.of({
+        ChangeSet: QK
+      } = await iK.e(364).then((() => iK(55280))), WK = KK.getCollabSnapshot(), sK = WK && (0, HK.u)(WK.docKey) === rK ? WK : XK;
+      await async function(KK, wK, iK, pK) {
+        const aK = KK.of({
             from: 0,
-            to: Bh.length,
-            insert: xh
-          }, Bh.length),
-          kh = JSON.stringify([{
-            clientID: bh.clientID,
-            changes: Vh.toJSON()
+            to: iK.length,
+            insert: pK
+          }, iK.length),
+          AK = JSON.stringify([{
+            clientID: wK.clientID,
+            changes: aK.toJSON()
           }]),
-          Oh = (0, Qh.A)(bh.docKey);
-        kh.length <= Qh.i ? vh.gameBridge.send("sendCodeCollab", {
-          Zx: Qh.b.Push,
-          Rx: Oh,
-          nx: bh.version,
-          Tx: kh
-        }) : await (0, Wh.postJsonWithMetricsCookiesAndJsonResponse)(`${bh.httpConfig.gsUrl}/code/collab-push`, oh.l["collab-push"].toBuffer({
-          gameNameWithVariation: bh.httpConfig.gameNameWithVariation,
-          lobbyName: bh.httpConfig.lobbyName,
-          docKey: Oh,
-          version: bh.version,
-          updates: kh
+          XK = (0, HK.u)(wK.docKey);
+        AK.length <= HK.d ? VK.gameBridge.send("sendCodeCollab", {
+          Vp: HK.b.Push,
+          rp: XK,
+          Qp: wK.version,
+          vp: AK
+        }) : await (0, vK.postJsonWithMetricsCookiesAndJsonResponse)(`${wK.httpConfig.gsUrl}/code/collab-push`, UK.i["collab-push"].toBuffer({
+          gameNameWithVariation: wK.httpConfig.gameNameWithVariation,
+          lobbyName: wK.httpConfig.lobbyName,
+          docKey: XK,
+          version: wK.version,
+          updates: AK
         }), {
           retries: 0
         })
-      }(Rh, Th, Th.doc, kh)
+      }(QK, sK, sK.doc, AK)
     }
-    class Ob {
-      constructor(hh) {
-        this.handle = null, this.lastSynced = {}, this.lastLobbySeen = null, this.pendingDocText = new Map, this.flushingDocText = !1, this.recheckingDisk = !1, this.stopWatch = null, this.lobbyPollTimer = null, this.running = !1, this.applying = !1, this.reconcileSettled = !1, this.reconcileInFlight = !1, this.linked = !1, this.scaffoldedPluginNamesKey = null, this.scaffoldingLocalTypes = Promise.resolve(), this.bridge = void 0, this.bridge = hh
+    class Xw {
+      constructor(KK) {
+        this.handle = null, this.lastSynced = {}, this.lastLobbySeen = null, this.pendingDocText = new Map, this.flushingDocText = !1, this.recheckingDisk = !1, this.stopWatch = null, this.lobbyPollTimer = null, this.running = !1, this.applying = !1, this.reconcileSettled = !1, this.reconcileInFlight = !1, this.linked = !1, this.scaffoldedPluginNamesKey = null, this.scaffoldingLocalTypes = Promise.resolve(), this.bridge = void 0, this.bridge = KK
       }
-      async writeLobbyFiles(hh) {
-        const bh = {
+      async writeLobbyFiles(KK) {
+        const wK = {
             ...this.bridge.getLobbyFiles()
           },
-          Bh = {
-            ...bh
+          iK = {
+            ...wK
           };
         for (const {
-            path: kh,
-            text: Oh
+            path: AK,
+            text: XK
           }
-          of hh) Bh[kh] = Oh;
-        if (!hh.every((hh => {
+          of KK) iK[AK] = XK;
+        if (!KK.every((KK => {
             let {
-              path: bh,
-              text: xh
-            } = hh;
-            return (0, dh.n)(xh, (0, Lh.p)(Bh, bh)) === xh
+              path: wK,
+              text: pK
+            } = KK;
+            return (0, bK.o)(pK, (0, hK.t)(iK, wK)) === pK
           }))) return !1;
-        const xh = [];
+        const pK = [];
         try {
           for (const {
-              path: bh,
-              text: Bh
+              path: wK,
+              text: iK
             }
-            of hh) xh.push(bh), bh in this.bridge.getLobbyFiles() || (this.bridge.createFile(bh, {
+            of KK) pK.push(wK), wK in this.bridge.getLobbyFiles() || (this.bridge.createFile(wK, {
             focus: !1
-          }), await this.bridge.waitForLobbyPath(bh, !0)), await kb(this.bridge, bh, Bh)
-        } catch (Vh) {
-          for (const hh of xh) hh in bh ? await kb(this.bridge, hh, bh[hh]).catch((bh => {
-            console.error("World Code AI: couldn't put back", hh, bh)
-          })) : this.bridge.deleteFile(hh);
-          throw Vh
+          }), await this.bridge.waitForLobbyPath(wK, !0)), await Aw(this.bridge, wK, iK)
+        } catch (aK) {
+          for (const KK of pK) KK in wK ? await Aw(this.bridge, KK, wK[KK]).catch((wK => {
+            console.error("World Code AI: couldn't put back", KK, wK)
+          })) : this.bridge.deleteFile(KK);
+          throw aK
         }
         return !0
       }
@@ -845,34 +845,34 @@ export const modules = {
       }
       async linkFolder() {
         if (!this.bridge.canEditCode()) return this.bridge.setMessage(this.bridge.t("codeEditor:directorySyncNeedEdit"), "warning"), !1;
-        const hh = await (0, Eh.t)(this.bridge.getStorageKey());
-        return !!hh && (this.handle = hh, this.linked = !0, this.reconcileSettled = !1, await this.scaffoldLocalTypes(hh), !0)
+        const KK = await (0, nK.r)(this.bridge.getStorageKey());
+        return !!KK && (this.handle = KK, this.linked = !0, this.reconcileSettled = !1, await this.scaffoldLocalTypes(KK), !0)
       }
       async unlinkFolder() {
-        const hh = this.bridge.getStorageKey();
-        this.pendingDocText.clear(), this.stopContinuousSync(), this.handle = null, this.linked = !1, this.reconcileSettled = !1, this.lastSynced = {}, this.lastLobbySeen = null, this.scaffoldedPluginNamesKey = null, await (0, Eh.d)(hh), this.bridge.onUnlinked()
+        const KK = this.bridge.getStorageKey();
+        this.pendingDocText.clear(), this.stopContinuousSync(), this.handle = null, this.linked = !1, this.reconcileSettled = !1, this.lastSynced = {}, this.lastLobbySeen = null, this.scaffoldedPluginNamesKey = null, await (0, nK.b)(KK), this.bridge.onUnlinked()
       }
       async tryRestoreHandle() {
-        const hh = this.bridge.getStorageKey(),
-          bh = await (0, Eh.s)(hh);
-        return !!bh && (!!await (0, Eh.h)(bh, "readwrite") && (this.handle = bh, this.linked = !0, await (0, Eh.B)(hh, bh), await this.scaffoldLocalTypes(bh), !0))
+        const KK = this.bridge.getStorageKey(),
+          wK = await (0, nK.n)(KK);
+        return !!wK && (!!await (0, nK.f)(wK, "readwrite") && (this.handle = wK, this.linked = !0, await (0, nK.D)(KK, wK), await this.scaffoldLocalTypes(wK), !0))
       }
-      scaffoldLocalTypes(hh) {
-        let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.bridge.getLobbyFiles();
+      scaffoldLocalTypes(KK) {
+        let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : this.bridge.getLobbyFiles();
         return this.scaffoldingLocalTypes = this.scaffoldingLocalTypes.then((async () => {
           try {
-            const xh = (await Mh(bh)).map((hh => qh.f[hh])),
-              Vh = xh.map((hh => {
-                var bh;
-                return `${hh.name}:${Object.keys(null!==(bh=null===hh||void 0===hh?void 0:hh.files)&&void 0!==bh?bh:{}).sort().join(",")}`
+            const pK = (await lK(wK)).map((KK => oK.d[KK])),
+              aK = pK.map((KK => {
+                var wK;
+                return `${KK.name}:${Object.keys(null!==(wK=null===KK||void 0===KK?void 0:KK.files)&&void 0!==wK?wK:{}).sort().join(",")}`
               })).join("\0");
-            if (this.scaffoldedPluginNamesKey === Vh) return;
+            if (this.scaffoldedPluginNamesKey === aK) return;
             const {
-              ensureLocalBloxdTypes: kh
-            } = await Promise.all([Bh.e(120), Bh.e(365), Bh.e(372)]).then((() => Bh(55638)));
-            await kh(hh, xh), this.scaffoldedPluginNamesKey = Vh
-          } catch (xh) {
-            console.error("[WorldCodeDirectorySync] Failed to scaffold local @bloxd types", xh)
+              ensureLocalBloxdTypes: AK
+            } = await Promise.all([iK.e(120), iK.e(365), iK.e(372)]).then((() => iK(55684)));
+            await AK(KK, pK), this.scaffoldedPluginNamesKey = aK
+          } catch (pK) {
+            console.error("[WorldCodeDirectorySync] Failed to scaffold local @bloxd types", pK)
           }
         })), this.scaffoldingLocalTypes
       }
@@ -882,32 +882,32 @@ export const modules = {
       stopContinuousSync() {
         this.flushDocTextToDisk(), this.running = !1, this.stopWatch && (this.stopWatch(), this.stopWatch = null), this.lobbyPollTimer && (clearInterval(this.lobbyPollTimer), this.lobbyPollTimer = null)
       }
-      async onLobbyFilesChanged(hh) {
-        this.handle && await this.scaffoldLocalTypes(this.handle, hh), this.running && this.handle && !this.applying && await this.applyRemoteTreeToDisk(hh)
+      async onLobbyFilesChanged(KK) {
+        this.handle && await this.scaffoldLocalTypes(this.handle, KK), this.running && this.handle && !this.applying && await this.applyRemoteTreeToDisk(KK)
       }
-      async onDocTextChanged(hh, bh) {
+      async onDocTextChanged(KK, wK) {
         if (!this.handle) return;
-        const Bh = [this.scaffoldLocalTypes(this.handle, {
+        const iK = [this.scaffoldLocalTypes(this.handle, {
           ...this.bridge.getLobbyFiles(),
-          [hh]: bh
+          [KK]: wK
         })];
-        this.running && (this.pendingDocText.set(hh, bh), Bh.push(this.flushDocTextToDisk())), await Promise.all(Bh)
+        this.running && (this.pendingDocText.set(KK, wK), iK.push(this.flushDocTextToDisk())), await Promise.all(iK)
       }
       async flushDocTextToDisk() {
         if (this.flushingDocText || this.applying || !this.handle || 0 === this.pendingDocText.size) return;
-        const hh = this.handle;
+        const KK = this.handle;
         this.flushingDocText = !0, this.applying = !0;
         try {
           for (; this.pendingDocText.size > 0;) {
-            const bh = [...this.pendingDocText];
+            const wK = [...this.pendingDocText];
             this.pendingDocText.clear();
-            for (const [Bh, xh] of bh) this.lastSynced[Bh] !== xh && (await (0, Eh.L)(hh, Bh, xh), this.lastSynced = {
+            for (const [iK, pK] of wK) this.lastSynced[iK] !== pK && (await (0, nK.N)(KK, iK, pK), this.lastSynced = {
               ...this.lastSynced,
-              [Bh]: xh
+              [iK]: pK
             })
           }
-        } catch (bh) {
-          console.error("[WorldCodeDirectorySync] Failed to write remote doc to disk", bh), this.bridge.setMessage(this.bridge.t("codeEditor:directorySyncError"), "warning")
+        } catch (wK) {
+          console.error("[WorldCodeDirectorySync] Failed to write remote doc to disk", wK), this.bridge.setMessage(this.bridge.t("codeEditor:directorySyncError"), "warning")
         } finally {
           this.flushingDocText = !1, this.applying = !1, this.settleAfterApplying()
         }
@@ -919,9 +919,9 @@ export const modules = {
         if (this.running && this.handle && !this.applying && !this.recheckingDisk) {
           this.recheckingDisk = !0;
           try {
-            await this.onDiskFilesChanged(await (0, Eh.x)(this.handle))
-          } catch (hh) {
-            console.error("[WorldCodeDirectorySync] Failed to re-check disk after sync", hh)
+            await this.onDiskFilesChanged(await (0, nK.u)(this.handle))
+          } catch (KK) {
+            console.error("[WorldCodeDirectorySync] Failed to re-check disk after sync", KK)
           } finally {
             this.recheckingDisk = !1
           }
@@ -931,39 +931,39 @@ export const modules = {
         if (this.handle && !this.reconcileInFlight) {
           this.reconcileInFlight = !0;
           try {
-            if (!await (0, Eh.h)(this.handle, "readwrite")) return this.bridge.setMessage(this.bridge.t("codeEditor:directorySyncPermissionDenied"), "warning"), void(this.reconcileSettled = !0);
+            if (!await (0, nK.f)(this.handle, "readwrite")) return this.bridge.setMessage(this.bridge.t("codeEditor:directorySyncPermissionDenied"), "warning"), void(this.reconcileSettled = !0);
             await this.bridge.pullLobbyFiles();
-            const bh = this.bridge.getLobbyFiles(),
-              Bh = await (0, Eh.x)(this.handle);
-            for (const hh of Object.keys(bh).filter(ch.b)) {
-              if (Bh[hh] === Eh.n) return void this.bridge.setMessage(`Move ${hh} outside the linked folder before syncing its placeholder.`, "warning");
-              Bh[hh] = ch.m
+            const wK = this.bridge.getLobbyFiles(),
+              iK = await (0, nK.u)(this.handle);
+            for (const KK of Object.keys(wK).filter(ZK.b)) {
+              if (iK[KK] === nK.l) return void this.bridge.setMessage(`Move ${KK} outside the linked folder before syncing its placeholder.`, "warning");
+              iK[KK] = ZK.j
             }
-            if (bb(Bh, bh)) {
-              for (const hh of Object.keys(bh).filter(ch.b)) await (0, Eh.L)(this.handle, hh, ch.m);
+            if (ww(iK, wK)) {
+              for (const KK of Object.keys(wK).filter(ZK.b)) await (0, nK.N)(this.handle, KK, ZK.j);
               return this.lastSynced = {
-                ...Bh
+                ...iK
               }, void this.beginWatch()
             }
-            const xh = await this.promptReconcile(function(hh) {
-              return null !== (0, Lh.b)(hh)
-            }(Bh));
-            if ("unlink" === xh) return void await this.unlinkFolder();
-            if ("dismissed" === xh) return void(this.reconcileSettled = !0);
+            const pK = await this.promptReconcile(function(KK) {
+              return null !== (0, hK.e)(KK)
+            }(iK));
+            if ("unlink" === pK) return void await this.unlinkFolder();
+            if ("dismissed" === pK) return void(this.reconcileSettled = !0);
             this.applying = !0;
             try {
-              if ("local" === xh) {
+              if ("local" === pK) {
                 if (!this.bridge.canEditCode()) return this.bridge.setMessage(this.bridge.t("codeEditor:directorySyncNeedEdit"), "warning"), void(this.reconcileSettled = !0);
-                await this.applyLocalTreeToLobby(Bh);
-                for (const hh of Object.keys(bh).filter(ch.b)) await (0, Eh.L)(this.handle, hh, ch.m);
+                await this.applyLocalTreeToLobby(iK);
+                for (const KK of Object.keys(wK).filter(ZK.b)) await (0, nK.N)(this.handle, KK, ZK.j);
                 this.lastSynced = {
-                  ...await (0, Eh.x)(this.handle)
+                  ...await (0, nK.u)(this.handle)
                 }
-              } else await (0, Eh.O)(this.handle, bh), this.lastSynced = {
-                ...bh
+              } else await (0, nK.R)(this.handle, wK), this.lastSynced = {
+                ...wK
               }
-            } catch (hh) {
-              return console.error("[WorldCodeDirectorySync] Reconcile failed", hh), this.bridge.setMessage(this.bridge.t("codeEditor:directorySyncError"), "warning"), void(this.reconcileSettled = !0)
+            } catch (KK) {
+              return console.error("[WorldCodeDirectorySync] Reconcile failed", KK), this.bridge.setMessage(this.bridge.t("codeEditor:directorySyncError"), "warning"), void(this.reconcileSettled = !0)
             } finally {
               this.applying = !1, this.settleAfterApplying()
             }
@@ -973,73 +973,73 @@ export const modules = {
           }
         }
       }
-      async promptReconcile(hh) {
-        return await new Promise((bh => {
-          const Bh = [{
+      async promptReconcile(KK) {
+        return await new Promise((wK => {
+          const iK = [{
               choice: "local",
-              Button: fh.c,
+              Button: RK.f,
               labelKey: "directorySyncUseLocal",
               descriptionKey: "directorySyncUseLocalDescription"
             }, {
               choice: "live",
-              Button: fh.c,
+              Button: RK.f,
               labelKey: "directorySyncUseLive",
               descriptionKey: "directorySyncUseLiveDescription"
             }, {
               choice: "unlink",
-              Button: fh.c,
+              Button: RK.f,
               labelKey: "directorySyncUseUnlink",
               descriptionKey: "directorySyncUseUnlinkDescription"
             }],
-            xh = (0, gh.jsxs)("div", {
+            pK = (0, dK.jsxs)("div", {
               className: "CodeEditorDirectorySyncPrompt",
-              children: [(0, gh.jsx)(hb.e, {
+              children: [(0, dK.jsx)(Kw.d, {
                 children: this.bridge.t("codeEditor:directorySyncDifferTitle")
-              }), (0, gh.jsx)("div", {
+              }), (0, dK.jsx)("div", {
                 className: "CodeEditorDirectorySyncPromptBody",
-                children: hh ? this.bridge.t("codeEditor:directorySyncDifferBody") : this.bridge.t("codeEditor:directorySyncLocalInvalidEntry")
-              }), (0, gh.jsx)("div", {
+                children: KK ? this.bridge.t("codeEditor:directorySyncDifferBody") : this.bridge.t("codeEditor:directorySyncLocalInvalidEntry")
+              }), (0, dK.jsx)("div", {
                 className: "CodeEditorDirectorySyncOptions",
-                children: Bh.filter((bh => "local" !== bh.choice || hh)).map((hh => {
+                children: iK.filter((wK => "local" !== wK.choice || KK)).map((KK => {
                   let {
-                    choice: Bh,
-                    Button: xh,
-                    labelKey: kh,
-                    descriptionKey: Oh
-                  } = hh;
-                  return (0, gh.jsxs)("div", {
+                    choice: iK,
+                    Button: pK,
+                    labelKey: AK,
+                    descriptionKey: XK
+                  } = KK;
+                  return (0, dK.jsxs)("div", {
                     className: "CodeEditorDirectorySyncOption",
-                    children: [(0, gh.jsx)(xh, {
+                    children: [(0, dK.jsx)(pK, {
                       className: "CodeEditorButton",
                       onClick: () => {
-                        (hh => {
-                          Vh.tearDownNotification(), bh(hh)
-                        })(Bh)
+                        (KK => {
+                          aK.tearDownNotification(), wK(KK)
+                        })(iK)
                       },
-                      children: this.bridge.t(`codeEditor:${kh}`)
-                    }), (0, gh.jsx)("div", {
+                      children: this.bridge.t(`codeEditor:${AK}`)
+                    }), (0, dK.jsx)("div", {
                       className: "CodeEditorDirectorySyncOptionDescription",
-                      children: this.bridge.t(`codeEditor:${Oh}`)
+                      children: this.bridge.t(`codeEditor:${XK}`)
                     })]
-                  }, Bh)
+                  }, iK)
                 }))
               })]
             }),
-            Vh = ah.NotificationProvider.showCustomPopup({
-              body: xh,
+            aK = MK.NotificationProvider.showCustomPopup({
+              body: pK,
               disableExitButton: !0,
               disablePressBackgroundToClose: !0,
               unlockPointerKey: "worldCodeDirectorySync",
-              middleScreenPopupContainerClassName: eh.c
+              middleScreenPopupContainerClassName: zK.b
             });
-          Vh.getResult().then((hh => {
-            "notificationTornDown" === hh && bh("dismissed")
+          aK.getResult().then((KK => {
+            "notificationTornDown" === KK && wK("dismissed")
           }))
         }))
       }
       beginWatch() {
-        this.handle && (this.stopContinuousSync(), this.reconcileSettled = !0, this.running = !0, this.stopWatch = (0, Eh.E)(this.handle, (hh => {
-          this.onDiskFilesChanged(hh)
+        this.handle && (this.stopContinuousSync(), this.reconcileSettled = !0, this.running = !0, this.stopWatch = (0, nK.H)(this.handle, (KK => {
+          this.onDiskFilesChanged(KK)
         })), this.lobbyPollTimer = setInterval((() => {
           this.pollRemoteLobbyFiles()
         }), 2e3))
@@ -1047,440 +1047,440 @@ export const modules = {
       async pollRemoteLobbyFiles() {
         if (this.running && !this.applying) try {
           await this.bridge.pullLobbyFiles()
-        } catch (hh) {
-          console.error("[WorldCodeDirectorySync] Lobby poll failed", hh)
+        } catch (KK) {
+          console.error("[WorldCodeDirectorySync] Lobby poll failed", KK)
         }
       }
-      async onDiskFilesChanged(hh) {
+      async onDiskFilesChanged(KK) {
         if (!this.running || !this.handle || this.applying) return;
         if (!this.bridge.canEditCode()) return;
-        const bh = this.bridge.getLobbyFiles();
-        let Bh = xb(hh, this.lastSynced);
-        for (const kh in bh)
-          if ((0, ch.b)(kh) && Bh[kh] === Eh.n) return void this.bridge.setMessage("Move binary schematic files outside the linked folder. Add them through the Code Editor.", "warning");
-        const xh = Object.keys(Bh).filter((hh => (0, ch.b)(hh) && !(hh in bh)));
-        xh.length > 0 && this.bridge.setMessage("Add or rename schematics in the Code Editor. Unknown local schematic files are not uploaded.", "warning");
-        for (const kh of Object.keys(bh).filter(ch.b))(kh in Bh || xh.length > 0 || !(kh in this.lastSynced)) && (Bh[kh] = ch.m);
-        if (!bb(Bh, hh)) {
+        const wK = this.bridge.getLobbyFiles();
+        let iK = pw(KK, this.lastSynced);
+        for (const AK in wK)
+          if ((0, ZK.b)(AK) && iK[AK] === nK.l) return void this.bridge.setMessage("Move binary schematic files outside the linked folder. Add them through the Code Editor.", "warning");
+        const pK = Object.keys(iK).filter((KK => (0, ZK.b)(KK) && !(KK in wK)));
+        pK.length > 0 && this.bridge.setMessage("Add or rename schematics in the Code Editor. Unknown local schematic files are not uploaded.", "warning");
+        for (const AK of Object.keys(wK).filter(ZK.b))(AK in iK || pK.length > 0 || !(AK in this.lastSynced)) && (iK[AK] = ZK.j);
+        if (!ww(iK, KK)) {
           this.applying = !0;
           try {
-            await this.persistEntryRepair(hh, Bh), Bh = xb(await (0, Eh.x)(this.handle), this.lastSynced)
+            await this.persistEntryRepair(KK, iK), iK = pw(await (0, nK.u)(this.handle), this.lastSynced)
           } finally {
             this.applying = !1
           }
         }
-        if (!bb(Bh, this.lastSynced)) {
+        if (!ww(iK, this.lastSynced)) {
           this.applying = !0;
           try {
-            const hh = Bb(this.lastSynced, Bh);
-            if (await this.pushDiskDeltaToLobby(Bh, bh), null !== this.lastLobbySeen)
-              for (const Bh of [...hh.creates, ...hh.updates, ...hh.deletes])(0, ch.b)(Bh) || (Bh in bh ? this.lastLobbySeen[Bh] = bh[Bh] : delete this.lastLobbySeen[Bh]);
+            const KK = iw(this.lastSynced, iK);
+            if (await this.pushDiskDeltaToLobby(iK, wK), null !== this.lastLobbySeen)
+              for (const iK of [...KK.creates, ...KK.updates, ...KK.deletes])(0, ZK.b)(iK) || (iK in wK ? this.lastLobbySeen[iK] = wK[iK] : delete this.lastLobbySeen[iK]);
             this.lastSynced = {
-              ...Bh
+              ...iK
             }
-          } catch (Vh) {
-            console.error("[WorldCodeDirectorySync] Disk\u2192lobby sync failed", Vh), this.bridge.setMessage(this.bridge.t("codeEditor:directorySyncError"), "warning")
+          } catch (aK) {
+            console.error("[WorldCodeDirectorySync] Disk\u2192lobby sync failed", aK), this.bridge.setMessage(this.bridge.t("codeEditor:directorySyncError"), "warning")
           } finally {
             this.applying = !1, this.settleAfterApplying()
           }
         }
       }
-      async persistEntryRepair(hh, bh) {
+      async persistEntryRepair(KK, wK) {
         if (this.handle) {
-          for (const Bh of Object.keys(hh)) Bh in bh || await (0, Eh.z)(this.handle, Bh);
-          for (const [Bh, xh] of Object.entries(bh)) hh[Bh] !== xh && await (0, Eh.L)(this.handle, Bh, xh)
+          for (const iK of Object.keys(KK)) iK in wK || await (0, nK.x)(this.handle, iK);
+          for (const [iK, pK] of Object.entries(wK)) KK[iK] !== pK && await (0, nK.N)(this.handle, iK, pK)
         }
       }
-      async applyRemoteTreeToDisk(hh) {
+      async applyRemoteTreeToDisk(KK) {
         if (!this.handle) return;
-        const bh = this.lastLobbySeen;
-        if (null === bh) return void(this.lastLobbySeen = {
-          ...hh
+        const wK = this.lastLobbySeen;
+        if (null === wK) return void(this.lastLobbySeen = {
+          ...KK
         });
-        const Bh = Object.keys(hh).filter((Bh => bh[Bh] !== hh[Bh])),
-          xh = Object.keys(bh).filter((bh => !(bh in hh)));
-        if (0 !== Bh.length || 0 !== xh.length) {
+        const iK = Object.keys(KK).filter((iK => wK[iK] !== KK[iK])),
+          pK = Object.keys(wK).filter((wK => !(wK in KK)));
+        if (0 !== iK.length || 0 !== pK.length) {
           this.applying = !0;
           try {
-            for (const bh of [...xh, ...Bh]) try {
-              if (bh in hh) await (0, Eh.L)(this.handle, bh, hh[bh]), this.lastSynced = {
+            for (const wK of [...pK, ...iK]) try {
+              if (wK in KK) await (0, nK.N)(this.handle, wK, KK[wK]), this.lastSynced = {
                 ...this.lastSynced,
-                [bh]: hh[bh]
+                [wK]: KK[wK]
               }, this.lastLobbySeen = {
                 ...this.lastLobbySeen,
-                [bh]: hh[bh]
+                [wK]: KK[wK]
               };
               else {
-                await (0, Eh.z)(this.handle, bh);
-                const hh = {
+                await (0, nK.x)(this.handle, wK);
+                const KK = {
                   ...this.lastSynced
                 };
-                delete hh[bh], this.lastSynced = hh;
-                const Bh = {
+                delete KK[wK], this.lastSynced = KK;
+                const iK = {
                   ...this.lastLobbySeen
                 };
-                delete Bh[bh], this.lastLobbySeen = Bh
+                delete iK[wK], this.lastLobbySeen = iK
               }
-            } catch (Vh) {
-              console.error("[WorldCodeDirectorySync] Lobby\u2192disk sync failed", Vh), this.bridge.setMessage(this.bridge.t("codeEditor:directorySyncError"), "warning")
+            } catch (aK) {
+              console.error("[WorldCodeDirectorySync] Lobby\u2192disk sync failed", aK), this.bridge.setMessage(this.bridge.t("codeEditor:directorySyncError"), "warning")
             }
           } finally {
             this.applying = !1, this.settleAfterApplying()
           }
         }
       }
-      async renameLobbyEntryIfSwitched(hh, bh) {
-        const Bh = function(hh, bh) {
-          const Bh = (0, Lh.b)(hh),
-            xh = (0, Lh.b)(bh);
-          return Bh && xh && Bh !== xh ? {
-            from: Bh,
-            to: xh
+      async renameLobbyEntryIfSwitched(KK, wK) {
+        const iK = function(KK, wK) {
+          const iK = (0, hK.e)(KK),
+            pK = (0, hK.e)(wK);
+          return iK && pK && iK !== pK ? {
+            from: iK,
+            to: pK
           } : null
-        }(hh, bh);
-        return !!Bh && (this.bridge.renameFile(Bh.from, Bh.to), await this.bridge.waitForLobbyPath(Bh.to, !0), !0)
+        }(KK, wK);
+        return !!iK && (this.bridge.renameFile(iK.from, iK.to), await this.bridge.waitForLobbyPath(iK.to, !0), !0)
       }
-      async applyLocalTreeToLobby(hh) {
-        var bh;
-        const Bh = this.bridge.getActivePath();
-        await this.renameLobbyEntryIfSwitched(this.bridge.getLobbyFiles(), hh);
-        const xh = this.bridge.getLobbyFiles(),
-          Vh = Bb(xh, hh),
-          kh = Vb(Vh.deletes, xh);
-        for (const Rh of Vh.creates)(0, ch.b)(Rh) || (this.bridge.createFile(Rh, {
+      async applyLocalTreeToLobby(KK) {
+        var wK;
+        const iK = this.bridge.getActivePath();
+        await this.renameLobbyEntryIfSwitched(this.bridge.getLobbyFiles(), KK);
+        const pK = this.bridge.getLobbyFiles(),
+          aK = iw(pK, KK),
+          AK = aw(aK.deletes, pK);
+        for (const QK of aK.creates)(0, ZK.b)(QK) || (this.bridge.createFile(QK, {
           focus: !1
-        }), await this.bridge.waitForLobbyPath(Rh, !0));
-        for (const Rh of kh)(0, ch.b)(Rh) || (this.bridge.deleteFile(Rh), await this.bridge.waitForLobbyPath(Rh, !1));
-        if (!(0, Lh.b)(this.bridge.getLobbyFiles()) && !(0, Lh.b)(hh)) {
-          if (this.bridge.createFile(Yh.h, {
+        }), await this.bridge.waitForLobbyPath(QK, !0));
+        for (const QK of AK)(0, ZK.b)(QK) || (this.bridge.deleteFile(QK), await this.bridge.waitForLobbyPath(QK, !1));
+        if (!(0, hK.e)(this.bridge.getLobbyFiles()) && !(0, hK.e)(KK)) {
+          if (this.bridge.createFile(LK.d, {
               focus: !1
-            }), await this.bridge.waitForLobbyPath(Yh.h, !0), !this.handle) return;
-          await (0, Eh.L)(this.handle, Yh.h, ""), hh = {
-            ...hh,
-            [Yh.h]: ""
+            }), await this.bridge.waitForLobbyPath(LK.d, !0), !this.handle) return;
+          await (0, nK.N)(this.handle, LK.d, ""), KK = {
+            ...KK,
+            [LK.d]: ""
           }
         }
-        const Oh = this.bridge.getLobbyFiles();
-        for (const Rh of Object.keys(hh))(0, ch.b)(Rh) || Oh[Rh] !== hh[Rh] && await kb(this.bridge, Rh, hh[Rh]);
-        const vh = this.bridge.getLobbyFiles(),
-          Zh = Bh in vh ? Bh : null !== (bh = (0, Lh.b)(vh)) && void 0 !== bh ? bh : Yh.h;
-        await this.bridge.ensureJoined(Zh)
+        const XK = this.bridge.getLobbyFiles();
+        for (const QK of Object.keys(KK))(0, ZK.b)(QK) || XK[QK] !== KK[QK] && await Aw(this.bridge, QK, KK[QK]);
+        const VK = this.bridge.getLobbyFiles(),
+          rK = iK in VK ? iK : null !== (wK = (0, hK.e)(VK)) && void 0 !== wK ? wK : LK.d;
+        await this.bridge.ensureJoined(rK)
       }
-      async pushDiskDeltaToLobby(hh, bh) {
-        const Bh = this.bridge.getActivePath(),
-          xh = await this.renameLobbyEntryIfSwitched(bh, hh) ? this.bridge.getLobbyFiles() : bh,
-          Vh = Bb(this.lastSynced, hh),
-          kh = Vb(Vh.deletes, xh).filter((hh => hh in xh));
-        for (const Oh of Vh.creates)(0, ch.b)(Oh) || (Oh in this.bridge.getLobbyFiles() || (this.bridge.createFile(Oh, {
+      async pushDiskDeltaToLobby(KK, wK) {
+        const iK = this.bridge.getActivePath(),
+          pK = await this.renameLobbyEntryIfSwitched(wK, KK) ? this.bridge.getLobbyFiles() : wK,
+          aK = iw(this.lastSynced, KK),
+          AK = aw(aK.deletes, pK).filter((KK => KK in pK));
+        for (const XK of aK.creates)(0, ZK.b)(XK) || (XK in this.bridge.getLobbyFiles() || (this.bridge.createFile(XK, {
           focus: !1
-        }), await this.bridge.waitForLobbyPath(Oh, !0)), await kb(this.bridge, Oh, hh[Oh]));
-        for (const Oh of kh)(0, ch.b)(Oh) ? await this.bridge.deleteSchematic(Oh) : (this.bridge.deleteFile(Oh), await this.bridge.waitForLobbyPath(Oh, !1));
-        for (const Oh of Vh.updates)(0, ch.b)(Oh) || await kb(this.bridge, Oh, hh[Oh]);
-        Bh in this.bridge.getLobbyFiles() && this.bridge.getActivePath() !== Bh && await this.bridge.ensureJoined(Bh)
+        }), await this.bridge.waitForLobbyPath(XK, !0)), await Aw(this.bridge, XK, KK[XK]));
+        for (const XK of AK)(0, ZK.b)(XK) ? await this.bridge.deleteSchematic(XK) : (this.bridge.deleteFile(XK), await this.bridge.waitForLobbyPath(XK, !1));
+        for (const XK of aK.updates)(0, ZK.b)(XK) || await Aw(this.bridge, XK, KK[XK]);
+        iK in this.bridge.getLobbyFiles() && this.bridge.getActivePath() !== iK && await this.bridge.ensureJoined(iK)
       }
     }
-    var vb = Bh(1473);
+    var Vw = iK(1505);
 
-    function Zb() {
+    function rw() {
       const {
-        websocketUrl: hh,
-        gameNameWithVariation: bh,
-        lobbyName: Bh
-      } = vh.gameBridge.latest("connectedGame");
+        websocketUrl: KK,
+        gameNameWithVariation: wK,
+        lobbyName: iK
+      } = VK.gameBridge.latest("connectedGame");
       return {
-        gsUrl: vb.clientSideServerUrls.getHttpUrlFromWebSocketUrl(hh),
-        gameNameWithVariation: bh,
-        lobbyName: Bh
+        gsUrl: Vw.clientSideServerUrls.getHttpUrlFromWebSocketUrl(KK),
+        gameNameWithVariation: wK,
+        lobbyName: iK
       }
     }
-    async function Rb(hh) {
+    async function Qw(KK) {
       const {
-        gsUrl: bh,
-        gameNameWithVariation: Bh,
-        lobbyName: xh
-      } = Zb();
-      return await (0, Wh.postBinaryWithMetricsCookiesAndCustomResponse)(`${bh}/code/schematics`, oh.Mb.schematics.toBuffer({
-        gameNameWithVariation: Bh,
-        lobbyName: xh,
-        request: JSON.stringify(hh)
+        gsUrl: wK,
+        gameNameWithVariation: iK,
+        lobbyName: pK
+      } = rw();
+      return await (0, vK.postBinaryWithMetricsCookiesAndCustomResponse)(`${wK}/code/schematics`, UK.zb.schematics.toBuffer({
+        gameNameWithVariation: iK,
+        lobbyName: pK,
+        request: JSON.stringify(KK)
       }), {
         retries: 0
-      }, Wh.HttpPayloadType.json)
+      }, vK.HttpPayloadType.json)
     }
-    var nb = Bh(395),
-      ob = Bh(2240),
-      Wb = Bh(39404);
+    var Ww = iK(414),
+      Uw = iK(2337),
+      vw = iK(39428);
 
-    function Tb(hh) {
+    function sw(KK) {
       let {
-        path: bh,
-        revision: Bh
-      } = hh;
-      const [Vh, kh] = (0, xh.useState)(""), [Oh, vh] = (0, xh.useState)(!1), [Zh, Rh] = (0, xh.useState)(0);
-      return (0, xh.useEffect)((() => {
-        let hh = !1;
-        return kh(""), vh(!1), Rb({
+        path: wK,
+        revision: iK
+      } = KK;
+      const [aK, AK] = (0, pK.useState)(""), [XK, VK] = (0, pK.useState)(!1), [rK, QK] = (0, pK.useState)(0);
+      return (0, pK.useEffect)((() => {
+        let KK = !1;
+        return AK(""), VK(!1), Qw({
           action: "preview",
-          path: bh
-        }).then((bh => {
-          hh || kh(`data:image/webp;base64,${bh.previewBase64}`)
-        })).catch((bh => {
-          console.error("Could not load schematic preview", bh), hh || vh(!0)
+          path: wK
+        }).then((wK => {
+          KK || AK(`data:image/webp;base64,${wK.previewBase64}`)
+        })).catch((wK => {
+          console.error("Could not load schematic preview", wK), KK || VK(!0)
         })), () => {
-          hh = !0
+          KK = !0
         }
-      }), [bh, Bh, Zh]), (0, gh.jsxs)("div", {
+      }), [wK, iK, rK]), (0, dK.jsxs)("div", {
         className: "SchematicPreview",
-        children: [Vh && (0, gh.jsx)("img", {
-          src: Vh,
-          alt: `Preview of ${bh}`
-        }), !Vh && !Oh && (0, gh.jsx)(mh.c, {
+        children: [aK && (0, dK.jsx)("img", {
+          src: aK,
+          alt: `Preview of ${wK}`
+        }), !aK && !XK && (0, dK.jsx)(uK.e, {
           loaderType: "Secondary"
-        }), Oh && (0, gh.jsxs)(gh.Fragment, {
-          children: [(0, gh.jsx)("div", {
+        }), XK && (0, dK.jsxs)(dK.Fragment, {
+          children: [(0, dK.jsx)("div", {
             className: "SmallTextLight",
             role: "status",
             children: "Preview unavailable."
-          }), (0, gh.jsx)(fh.c, {
+          }), (0, dK.jsx)(RK.f, {
             onClick: () => {
-              Rh(Zh + 1)
+              QK(rK + 1)
             },
             children: "Retry preview"
           })]
         })]
       })
     }
-    var Hb = Bh(6586);
+    var jw = iK(6709);
 
-    function tb(hh) {
-      var bh;
+    function tw(KK) {
+      var wK;
       let {
-        initialPath: Bh,
-        onChanged: Vh,
-        onClose: kh
-      } = hh;
-      const Oh = "" === Bh,
-        [vh, Zh] = (0, xh.useState)(null),
-        [Rh, nh] = (0, xh.useState)(Bh),
-        [oh, Th] = (0, xh.useState)(!1),
-        [Hh, th] = (0, xh.useState)(!1),
-        [Xh, Kh] = (0, xh.useState)(null),
-        [mh, wh] = (0, xh.useState)(!1),
-        [lh, Ch] = (0, xh.useState)(""),
-        ih = (0, xh.useRef)(null),
-        Yh = (0, xh.useRef)(!1),
-        Qh = (0, xh.useRef)(!0);
-      (0, xh.useEffect)((() => (Qh.current = !0, Rb({
+        initialPath: iK,
+        onChanged: aK,
+        onClose: AK
+      } = KK;
+      const XK = "" === iK,
+        [VK, rK] = (0, pK.useState)(null),
+        [QK, WK] = (0, pK.useState)(iK),
+        [UK, sK] = (0, pK.useState)(!1),
+        [jK, tK] = (0, pK.useState)(!1),
+        [cK, PK] = (0, pK.useState)(null),
+        [uK, YK] = (0, pK.useState)(!1),
+        [qK, gK] = (0, pK.useState)(""),
+        IK = (0, pK.useRef)(null),
+        LK = (0, pK.useRef)(!1),
+        HK = (0, pK.useRef)(!0);
+      (0, pK.useEffect)((() => (HK.current = !0, Qw({
         action: "state"
-      }).then((hh => {
-        Qh.current && Zh(hh)
-      })).catch((hh => {
-        console.error("Could not load schematic assets", hh), Qh.current && Ch("Could not load schematics. Reopen this panel to retry.")
+      }).then((KK => {
+        HK.current && rK(KK)
+      })).catch((KK => {
+        console.error("Could not load schematic assets", KK), HK.current && gK("Could not load schematics. Reopen this panel to retry.")
       })), () => {
-        Qh.current = !1
+        HK.current = !1
       })), []);
-      const Lh = null === vh || void 0 === vh ? void 0 : vh.assets[Bh],
-        ph = Object.keys(null !== (bh = null === vh || void 0 === vh ? void 0 : vh.assets) && void 0 !== bh ? bh : {}).length,
-        dh = Rh.trim(),
-        Ih = dh ? (0, ch.b)(dh) ? null !== vh && void 0 !== vh && vh.assets[dh] && (Oh || dh !== Bh) ? "A schematic already uses that path." : "" : "Use a relative path ending in .bloxdschem." : "",
-        Jh = !!dh && !Ih && (Oh ? ph < ch.f : dh !== Bh),
-        Sh = mh || !vh;
-      async function ah(hh) {
-        if (!Yh.current && Qh.current) {
-          Yh.current = !0, wh(!0), Ch("");
+      const hK = null === VK || void 0 === VK ? void 0 : VK.assets[iK],
+        NK = Object.keys(null !== (wK = null === VK || void 0 === VK ? void 0 : VK.assets) && void 0 !== wK ? wK : {}).length,
+        bK = QK.trim(),
+        CK = bK ? (0, ZK.b)(bK) ? null !== VK && void 0 !== VK && VK.assets[bK] && (XK || bK !== iK) ? "A schematic already uses that path." : "" : "Use a relative path ending in .bloxdschem." : "",
+        DK = !!bK && !CK && (XK ? NK < ZK.d : bK !== iK),
+        JK = uK || !VK;
+      async function MK(KK) {
+        if (!LK.current && HK.current) {
+          LK.current = !0, YK(!0), gK("");
           try {
-            const bh = await Rb({
-              ...hh,
-              expectedRevision: vh.revision
+            const wK = await Qw({
+              ...KK,
+              expectedRevision: VK.revision
             });
-            Vh(bh), Qh.current && kh()
-          } catch (Bh) {
-            var bh;
-            if (console.error("Schematic asset operation failed", Bh), Qh.current) Ch(Bh instanceof nb.d ? null !== (bh = Bh.errorMessageForUser) && void 0 !== bh ? bh : Bh.message : String(Bh));
+            aK(wK), HK.current && AK()
+          } catch (iK) {
+            var wK;
+            if (console.error("Schematic asset operation failed", iK), HK.current) gK(iK instanceof Ww.b ? null !== (wK = iK.errorMessageForUser) && void 0 !== wK ? wK : iK.message : String(iK));
             try {
-              const hh = await Rb({
+              const KK = await Qw({
                 action: "state"
               });
-              Vh(hh), Qh.current && Zh(hh)
-            } catch (xh) {
-              console.error("Could not refresh schematic assets", xh)
+              aK(KK), HK.current && rK(KK)
+            } catch (pK) {
+              console.error("Could not refresh schematic assets", pK)
             }
           } finally {
-            Yh.current = !1, Qh.current && wh(!1)
+            LK.current = !1, HK.current && YK(!1)
           }
         }
       }
-      return (0, gh.jsxs)("div", {
+      return (0, dK.jsxs)("div", {
         className: "WorldCodeSchematicPanel InputGenericPopup PromptGenericPopup FileTreePathPopup",
-        children: [(0, gh.jsx)(hb.e, {
-          children: Oh ? "New schematic" : oh ? "Rename schematic" : "Schematic"
-        }), lh && (0, gh.jsx)("div", {
+        children: [(0, dK.jsx)(Kw.d, {
+          children: XK ? "New schematic" : UK ? "Rename schematic" : "Schematic"
+        }), qK && (0, dK.jsx)("div", {
           className: "InputGenericPopupError SmallTextLight",
           role: "alert",
-          children: lh
-        }), !vh && !lh && (0, gh.jsx)("div", {
+          children: qK
+        }), !VK && !qK && (0, dK.jsx)("div", {
           className: "SmallTextLight",
           children: "Loading schematic\u2026"
-        }), (0, gh.jsxs)("fieldset", {
-          disabled: Sh,
-          children: [Oh || oh ? (0, gh.jsxs)("label", {
+        }), (0, dK.jsxs)("fieldset", {
+          disabled: JK,
+          children: [XK || UK ? (0, dK.jsxs)("label", {
             className: "SchematicField",
-            children: [(0, gh.jsx)("span", {
+            children: [(0, dK.jsx)("span", {
               className: "SmallTextBold",
               children: "Project path"
-            }), (0, gh.jsx)("div", {
+            }), (0, dK.jsx)("div", {
               className: "InputGenericPopupInputRow",
-              children: (0, gh.jsx)(ob.b, {
+              children: (0, dK.jsx)(Uw.d, {
                 className: "InputGenericPopupInput",
-                defaultValue: Bh,
+                defaultValue: iK,
                 placeholderText: "maps/arena.bloxdschem",
                 maxLength: 64,
-                onValueChange: nh
-              }, oh ? "rename" : "create")
+                onValueChange: WK
+              }, UK ? "rename" : "create")
             })]
-          }) : (0, gh.jsx)("div", {
+          }) : (0, dK.jsx)("div", {
             className: "SchematicPath SmallTextBold",
-            children: Bh
-          }), (Oh || oh) && Ih && (0, gh.jsx)("div", {
+            children: iK
+          }), (XK || UK) && CK && (0, dK.jsx)("div", {
             className: "InputGenericPopupError SmallTextLight",
             role: "alert",
-            children: Ih
-          }), Oh ? (0, gh.jsxs)(gh.Fragment, {
-            children: [ph >= ch.f && (0, gh.jsxs)("div", {
+            children: CK
+          }), XK ? (0, dK.jsxs)(dK.Fragment, {
+            children: [NK >= ZK.d && (0, dK.jsxs)("div", {
               className: "SmallTextLight",
-              children: ["Delete a schematic before adding another (", ch.f, " maximum)."]
-            }), Hh ? (0, gh.jsxs)(gh.Fragment, {
-              children: [(0, gh.jsx)("div", {
+              children: ["Delete a schematic before adding another (", ZK.d, " maximum)."]
+            }), jK ? (0, dK.jsxs)(dK.Fragment, {
+              children: [(0, dK.jsx)("div", {
                 className: "SmallTextBold",
                 children: "Choose from profile"
-              }), (0, gh.jsx)("div", {
+              }), (0, dK.jsx)("div", {
                 className: "SchematicProfilePicker",
-                "aria-disabled": Sh || !Jh,
-                children: (0, gh.jsx)(Wb.e, {
-                  loading: null === Xh,
-                  schematics: null !== Xh && void 0 !== Xh ? Xh : [],
+                "aria-disabled": JK || !DK,
+                children: (0, dK.jsx)(vw.b, {
+                  loading: null === cK,
+                  schematics: null !== cK && void 0 !== cK ? cK : [],
                   disableAutoExport: !0,
-                  onSchematicPicked: hh => {
-                    !Sh && Jh && ah({
+                  onSchematicPicked: KK => {
+                    !JK && DK && MK({
                       action: "profile",
-                      path: dh,
-                      schematicId: hh.schematicId
+                      path: bK,
+                      schematicId: KK.schematicId
                     })
                   }
                 })
-              }), (0, gh.jsx)("div", {
+              }), (0, dK.jsx)("div", {
                 className: "InputGenericPopupButtons",
-                children: (0, gh.jsx)(fh.c, {
+                children: (0, dK.jsx)(RK.f, {
                   className: "InputGenericPopupButton",
-                  disabled: Sh,
+                  disabled: JK,
                   onClick: () => {
-                    th(!1)
+                    tK(!1)
                   },
                   children: "Back"
                 })
               })]
-            }) : (0, gh.jsxs)("div", {
+            }) : (0, dK.jsxs)("div", {
               className: "InputGenericPopupButtons",
-              children: [(0, gh.jsx)(fh.c, {
+              children: [(0, dK.jsx)(RK.f, {
                 className: "InputGenericPopupButton",
-                disabled: Sh || !Jh,
+                disabled: JK || !DK,
                 onClick: () => {
-                  (0, Hb.g)(ih.current)
+                  (0, jw.c)(IK.current)
                 },
                 children: "Upload Schematic"
-              }), (0, gh.jsx)(fh.c, {
+              }), (0, dK.jsx)(RK.f, {
                 className: "InputGenericPopupButton",
-                disabled: Sh || !Jh,
+                disabled: JK || !DK,
                 onClick: () => {
                   !async function() {
-                    if (th(!0), Ch(""), !Xh) try {
-                      const hh = await (0, Wh.postJsonWithMetricsCookiesAndJsonResponse)(`${vb.clientSideServerUrls.indexUrl}/index/schematic/get-owned-schematics`, {}, {
+                    if (tK(!0), gK(""), !cK) try {
+                      const KK = await (0, vK.postJsonWithMetricsCookiesAndJsonResponse)(`${Vw.clientSideServerUrls.indexUrl}/index/schematic/get-owned-schematics`, {}, {
                         retries: 0,
                         minTimeout: 3e3
                       });
-                      Qh.current && Kh(hh)
-                    } catch (hh) {
-                      console.error("Could not load profile schematics", hh), Qh.current && (th(!1), Ch("Could not load your schematics. Try again."))
+                      HK.current && PK(KK)
+                    } catch (KK) {
+                      console.error("Could not load profile schematics", KK), HK.current && (tK(!1), gK("Could not load your schematics. Try again."))
                     }
                   }()
                 },
                 children: "Choose from profile"
               })]
-            }), (0, gh.jsx)("input", {
-              ref: ih,
+            }), (0, dK.jsx)("input", {
+              ref: IK,
               type: "file",
               accept: ".bloxdschem",
               hidden: !0,
-              onChange: hh => {
-                var bh;
-                const Bh = null === (bh = hh.target.files) || void 0 === bh ? void 0 : bh[0];
-                if (hh.target.value = "", !Bh) return;
-                if (Bh.size > ch.j) return void Ch("The schematic file is too large.");
-                const xh = dh;
-                wh(!0);
-                const Vh = new FileReader;
-                Vh.onload = () => {
-                  ah({
+              onChange: KK => {
+                var wK;
+                const iK = null === (wK = KK.target.files) || void 0 === wK ? void 0 : wK[0];
+                if (KK.target.value = "", !iK) return;
+                if (iK.size > ZK.e) return void gK("The schematic file is too large.");
+                const pK = bK;
+                YK(!0);
+                const aK = new FileReader;
+                aK.onload = () => {
+                  MK({
                     action: "upload",
-                    path: xh,
-                    base64: String(Vh.result).split(",")[1]
+                    path: pK,
+                    base64: String(aK.result).split(",")[1]
                   })
-                }, Vh.onerror = () => {
-                  console.error("Could not read schematic file", Vh.error), Qh.current && (wh(!1), Ch("Could not read the selected file."))
-                }, Vh.readAsDataURL(Bh)
+                }, aK.onerror = () => {
+                  console.error("Could not read schematic file", aK.error), HK.current && (YK(!1), gK("Could not read the selected file."))
+                }, aK.readAsDataURL(iK)
               }
             })]
-          }) : Lh ? (0, gh.jsxs)(gh.Fragment, {
-            children: [!oh && (0, gh.jsx)(Tb, {
-              path: Bh,
-              revision: vh.revision
-            }), !oh && (0, gh.jsxs)("p", {
+          }) : hK ? (0, dK.jsxs)(dK.Fragment, {
+            children: [!UK && (0, dK.jsx)(sw, {
+              path: iK,
+              revision: VK.revision
+            }), !UK && (0, dK.jsxs)("p", {
               className: "SchematicDetails SmallTextLight",
-              children: [Math.ceil(Lh.byteSize / 1024), " KB \xb7 ", Lh.dimensions.join(" \xd7 "), " blocks"]
-            }), (0, gh.jsx)("div", {
+              children: [Math.ceil(hK.byteSize / 1024), " KB \xb7 ", hK.dimensions.join(" \xd7 "), " blocks"]
+            }), (0, dK.jsx)("div", {
               className: "InputGenericPopupButtons",
-              children: oh ? (0, gh.jsxs)(gh.Fragment, {
-                children: [(0, gh.jsx)(fh.c, {
+              children: UK ? (0, dK.jsxs)(dK.Fragment, {
+                children: [(0, dK.jsx)(RK.f, {
                   className: "InputGenericPopupButton",
-                  disabled: Sh || !Jh,
+                  disabled: JK || !DK,
                   onClick: () => {
-                    ah({
+                    MK({
                       action: "rename",
-                      path: Bh,
-                      newPath: dh
+                      path: iK,
+                      newPath: bK
                     })
                   },
                   children: "Rename"
-                }), (0, gh.jsx)(fh.c, {
+                }), (0, dK.jsx)(RK.f, {
                   className: "InputGenericPopupButton",
-                  disabled: Sh,
+                  disabled: JK,
                   onClick: () => {
-                    Th(!1), nh(Bh)
+                    sK(!1), WK(iK)
                   },
                   children: "Cancel"
                 })]
-              }) : (0, gh.jsxs)(gh.Fragment, {
-                children: [(0, gh.jsx)(fh.c, {
+              }) : (0, dK.jsxs)(dK.Fragment, {
+                children: [(0, dK.jsx)(RK.f, {
                   className: "InputGenericPopupButton",
-                  disabled: Sh,
+                  disabled: JK,
                   onClick: () => {
-                    Th(!0)
+                    sK(!0)
                   },
                   children: "Rename"
-                }), (0, gh.jsx)(fh.R, {
+                }), (0, dK.jsx)(RK.R, {
                   className: "InputGenericPopupButton",
-                  disabled: Sh,
+                  disabled: JK,
                   onClick: () => {
-                    ah({
+                    MK({
                       action: "remove",
-                      path: Bh
+                      path: iK
                     })
                   },
                   children: "Delete"
                 })]
               })
             })]
-          }) : vh && (0, gh.jsx)("div", {
+          }) : VK && (0, dK.jsx)("div", {
             className: "SmallTextLight",
             children: "This schematic is no longer in the project."
           })]
@@ -1488,567 +1488,567 @@ export const modules = {
       })
     }
 
-    function fb(hh) {
-      if ("string" !== typeof hh) return null;
+    function Rw(KK) {
+      if ("string" !== typeof KK) return null;
       try {
-        const bh = JSON.parse(hh);
-        return (0, Lh.h)(null === bh || void 0 === bh ? void 0 : bh.worldCodeEngine) && "boolean" === typeof bh.engineLocked && function(hh) {
-          if (null === hh) return !0;
-          const bh = null === hh || void 0 === hh ? void 0 : hh.location;
-          return "string" === typeof(null === hh || void 0 === hh ? void 0 : hh.reason) && (null === bh || "string" === typeof(null === bh || void 0 === bh ? void 0 : bh.path) && Number.isInteger(bh.line))
-        }(bh.fallback) ? bh : (console.error("[CodeCollab] Malformed engine settings", hh), null)
-      } catch (bh) {
-        return console.error("[CodeCollab] Failed to parse engine settings", bh), null
+        const wK = JSON.parse(KK);
+        return (0, hK.m)(null === wK || void 0 === wK ? void 0 : wK.worldCodeEngine) && "boolean" === typeof wK.engineLocked && function(KK) {
+          if (null === KK) return !0;
+          const wK = null === KK || void 0 === KK ? void 0 : KK.location;
+          return "string" === typeof(null === KK || void 0 === KK ? void 0 : KK.reason) && (null === wK || "string" === typeof(null === wK || void 0 === wK ? void 0 : wK.path) && Number.isInteger(wK.line))
+        }(wK.fallback) ? wK : (console.error("[CodeCollab] Malformed engine settings", KK), null)
+      } catch (wK) {
+        return console.error("[CodeCollab] Failed to parse engine settings", wK), null
       }
     }
 
-    function Xb(hh) {
+    function Pw(KK) {
       let {
-        length: bh,
-        worldCodeOtherFilesLength: Bh
-      } = hh;
+        length: wK,
+        worldCodeOtherFilesLength: iK
+      } = KK;
       const {
-        t: xh,
-        selectedLanguage: Vh
-      } = (0, Ch.D)(), kh = void 0 !== Bh, Oh = kh ? (Zh = Bh, (vh = bh) >= (0, dh.A)(Zh) ? "full" : vh + Zh >= 48e4 ? "counter" : "none") : function(hh) {
-        return hh >= dh.h ? "full" : hh >= 3e4 ? "counter" : "none"
-      }(bh);
-      var vh, Zh;
-      const Rh = "full" === Oh ? kh ? "codeEditor:worldCodeFull" : "codeEditor:codeBlockFull" : "codeEditor:codeBlockLength",
-        nh = (0, Ch.p)(Vh.code, Rh),
-        oh = (kh ? dh.E : dh.h).toLocaleString(nh),
-        Wh = kh ? bh + Bh : bh;
-      return (0, gh.jsxs)(gh.Fragment, {
-        children: ["counter" === Oh && (0, gh.jsx)("div", {
+        t: pK,
+        selectedLanguage: aK
+      } = (0, gK.C)(), AK = void 0 !== iK, XK = AK ? (rK = iK, (VK = wK) >= (0, bK.D)(rK) ? "full" : VK + rK >= 48e4 ? "counter" : "none") : function(KK) {
+        return KK >= bK.f ? "full" : KK >= 3e4 ? "counter" : "none"
+      }(wK);
+      var VK, rK;
+      const QK = "full" === XK ? AK ? "codeEditor:worldCodeFull" : "codeEditor:codeBlockFull" : "codeEditor:codeBlockLength",
+        WK = (0, gK.m)(aK.code, QK),
+        UK = (AK ? bK.G : bK.f).toLocaleString(WK),
+        vK = AK ? wK + iK : wK;
+      return (0, dK.jsxs)(dK.Fragment, {
+        children: ["counter" === XK && (0, dK.jsx)("div", {
           className: "CodeEditorLengthNotice CodeEditorLengthCounter",
-          children: xh(Rh, {
-            length: Wh.toLocaleString(nh),
-            max: oh
+          children: pK(QK, {
+            length: vK.toLocaleString(WK),
+            max: UK
           })
-        }), (0, gh.jsx)("div", {
-          className: "full" === Oh ? "CodeEditorLengthNotice" : void 0,
+        }), (0, dK.jsx)("div", {
+          className: "full" === XK ? "CodeEditorLengthNotice" : void 0,
           role: "status",
-          children: "full" === Oh && xh(Rh, {
-            max: oh
+          children: "full" === XK && pK(QK, {
+            max: UK
           })
         })]
       })
     }
 
-    function Kb(hh) {
+    function uw(KK) {
       let {
-        fallback: bh,
-        onGoToLine: Bh
-      } = hh;
+        fallback: wK,
+        onGoToLine: iK
+      } = KK;
       const {
-        t: xh
-      } = (0, Ch.D)(), {
-        location: Vh
-      } = bh;
-      return (0, gh.jsxs)("div", {
+        t: pK
+      } = (0, gK.C)(), {
+        location: aK
+      } = wK;
+      return (0, dK.jsxs)("div", {
         className: "CodeEditorEngineNotice",
-        children: [xh("codeEditorEngine:notice", {
-          reason: bh.reason
-        }), Vh && (0, gh.jsxs)(gh.Fragment, {
-          children: [" ", (0, gh.jsx)("button", {
+        children: [pK("codeEditorEngine:notice", {
+          reason: wK.reason
+        }), aK && (0, dK.jsxs)(dK.Fragment, {
+          children: [" ", (0, dK.jsx)("button", {
             type: "button",
             className: "CodeEditorEngineNoticeLink",
             onClick: () => {
-              Bh(Vh.path, Vh.line)
+              iK(aK.path, aK.line)
             },
-            children: xh("codeEditorEngine:goToLine", {
-              line: String(Vh.line)
+            children: pK("codeEditorEngine:goToLine", {
+              line: String(aK.line)
             })
           })]
         })]
       })
     }
-    var mb = Bh(42957),
-      wb = Bh(8523),
-      lb = Bh(43002),
-      Cb = Bh(7290),
-      ib = Bh(43007),
-      Yb = Bh(43009),
-      Qb = Bh(43021),
-      Lb = Bh(43025),
-      pb = Bh(66),
-      db = Bh(1114),
-      Ib = Bh(43034);
-    const Jb = ["chat", "console", "worldView", "docs", "ai"],
-      Sb = {
+    var Yw = iK(42943),
+      qw = iK(8761),
+      gw = iK(42995),
+      Iw = iK(7487),
+      Lw = iK(43002),
+      Hw = iK(43011),
+      hw = iK(43022),
+      Nw = iK(43026),
+      bw = iK(78),
+      Cw = iK(1135),
+      Dw = iK(43031);
+    const Jw = ["chat", "console", "worldView", "docs", "ai"],
+      Mw = {
         chat: "codeEditorChat:title",
         console: "codeEditorConsole:title",
         worldView: "codeEditorWorld:title",
         docs: "general:docs",
         ai: "codeEditorWorld:aiPane"
       },
-      ab = {
+      Ow = {
         chat: "comment-dots",
         console: "terminal",
         worldView: "globe",
         docs: "file-lines",
         ai: "sparkle"
       },
-      Nb = ["left", "right", "top", "bottom"];
+      dw = ["left", "right", "top", "bottom"];
 
-    function gb(hh) {
+    function fw(KK) {
       return {
-        ids: [hh],
-        active: hh
+        ids: [KK],
+        active: KK
       }
     }
-    const Fb = {
-      left: [gb("chat")],
-      right: [gb("worldView"), gb("docs"), gb("ai")],
+    const ew = {
+      left: [fw("chat")],
+      right: [fw("worldView"), fw("docs"), fw("ai")],
       top: [],
-      bottom: [gb("console")]
+      bottom: [fw("console")]
     };
 
-    function sb(hh) {
-      return "left" === hh || "right" === hh
+    function ow(KK) {
+      return "left" === KK || "right" === KK
     }
 
-    function qb(hh, bh) {
-      return Nb.find((Bh => hh[Bh].some((hh => hh.ids.includes(bh)))))
+    function Fw(KK, wK) {
+      return dw.find((iK => KK[iK].some((KK => KK.ids.includes(wK)))))
     }
 
-    function zb(hh, bh) {
-      return hh[qb(hh, bh)].find((hh => hh.ids.includes(bh)))
+    function Zw(KK, wK) {
+      return KK[Fw(KK, wK)].find((KK => KK.ids.includes(wK)))
     }
 
-    function cb(hh, bh) {
-      return Object.fromEntries(Nb.map((Bh => [Bh, hh[Bh].map(bh).filter((hh => hh.ids.length > 0))])))
+    function xw(KK, wK) {
+      return Object.fromEntries(dw.map((iK => [iK, KK[iK].map(wK).filter((KK => KK.ids.length > 0))])))
     }
 
-    function Db(hh, bh) {
-      const Bh = hh.ids.indexOf(bh);
-      if (-1 === Bh) return hh;
-      const xh = hh.ids.filter((hh => hh !== bh));
+    function yw(KK, wK) {
+      const iK = KK.ids.indexOf(wK);
+      if (-1 === iK) return KK;
+      const pK = KK.ids.filter((KK => KK !== wK));
       return {
-        ids: xh,
-        active: hh.active === bh ? xh[Math.min(Bh, xh.length - 1)] : hh.active
+        ids: pK,
+        active: KK.active === wK ? pK[Math.min(iK, pK.length - 1)] : KK.active
       }
     }
 
-    function jb(hh, bh, Bh) {
-      if ("join" in Bh) return Bh.join === bh ? hh : cb(hh, (hh => {
-        const xh = Db(hh, bh);
-        return xh.ids.includes(Bh.join) ? {
-          ids: [...xh.ids, bh],
-          active: bh
-        } : xh
+    function zw(KK, wK, iK) {
+      if ("join" in iK) return iK.join === wK ? KK : xw(KK, (KK => {
+        const pK = yw(KK, wK);
+        return pK.ids.includes(iK.join) ? {
+          ids: [...pK.ids, wK],
+          active: wK
+        } : pK
       }));
-      const xh = cb(hh, (hh => Db(hh, bh)));
-      return xh[Bh.dock].push(gb(bh)), xh
+      const pK = xw(KK, (KK => yw(KK, wK)));
+      return pK[iK.dock].push(fw(wK)), pK
     }
 
-    function eb(hh, bh) {
-      return zb(hh, bh).active === bh ? hh : cb(hh, (hh => hh.ids.includes(bh) ? {
-        ...hh,
-        active: bh
-      } : hh))
+    function Sw(KK, wK) {
+      return Zw(KK, wK).active === wK ? KK : xw(KK, (KK => KK.ids.includes(wK) ? {
+        ...KK,
+        active: wK
+      } : KK))
     }
 
-    function Gb(hh, bh) {
-      return cb(hh, (hh => {
-        const Bh = hh.ids.filter((hh => bh.includes(hh)));
+    function mw(KK, wK) {
+      return xw(KK, (KK => {
+        const iK = KK.ids.filter((KK => wK.includes(KK)));
         return {
-          ids: Bh,
-          active: Bh.includes(hh.active) ? hh.active : Bh[0]
+          ids: iK,
+          active: iK.includes(KK.active) ? KK.active : iK[0]
         }
       }))
     }
 
-    function yb(hh, bh) {
-      return Nb.every((Bh => hh[Bh].length === bh[Bh].length && hh[Bh].every(((hh, xh) => {
-        const Vh = bh[Bh][xh];
-        return hh.active === Vh.active && hh.ids.length === Vh.ids.length && hh.ids.every(((hh, bh) => Vh.ids[bh] === hh))
+    function Tw(KK, wK) {
+      return dw.every((iK => KK[iK].length === wK[iK].length && KK[iK].every(((KK, pK) => {
+        const aK = wK[iK][pK];
+        return KK.active === aK.active && KK.ids.length === aK.ids.length && KK.ids.every(((KK, wK) => aK.ids[wK] === KK))
       }))))
     }
-    const Pb = new Qb.d("codeEditorPanelDocks", Fb, (function(hh) {
-      if ("object" !== typeof hh || null === hh) return null;
-      const bh = new Set,
-        Bh = Object.fromEntries(Nb.map((Bh => {
-          const xh = hh[Bh],
-            Vh = (Array.isArray(xh) ? xh : []).flatMap((hh => {
-              if ("object" !== typeof hh || null === hh) return [];
+    const Gw = new hw.d("codeEditorPanelDocks", ew, (function(KK) {
+      if ("object" !== typeof KK || null === KK) return null;
+      const wK = new Set,
+        iK = Object.fromEntries(dw.map((iK => {
+          const pK = KK[iK],
+            aK = (Array.isArray(pK) ? pK : []).flatMap((KK => {
+              if ("object" !== typeof KK || null === KK) return [];
               const {
-                ids: Bh,
-                active: xh
-              } = hh, Vh = (Array.isArray(Bh) ? Bh : []).filter((hh => !(!Jb.includes(hh) || bh.has(hh)) && (bh.add(hh), !0)));
-              return 0 === Vh.length ? [] : [{
-                ids: Vh,
-                active: Vh.includes(xh) ? xh : Vh[0]
+                ids: iK,
+                active: pK
+              } = KK, aK = (Array.isArray(iK) ? iK : []).filter((KK => !(!Jw.includes(KK) || wK.has(KK)) && (wK.add(KK), !0)));
+              return 0 === aK.length ? [] : [{
+                ids: aK,
+                active: aK.includes(pK) ? pK : aK[0]
               }]
             }));
-          return [Bh, Vh]
+          return [iK, aK]
         })));
-      for (const xh of Jb) bh.has(xh) || Bh[qb(Fb, xh)].push(gb(xh));
-      return Bh
+      for (const pK of Jw) wK.has(pK) || iK[Fw(ew, pK)].push(fw(pK));
+      return iK
     }));
 
-    function rb(hh) {
-      Pb.set(eb(Pb.get(), hh))
+    function Ew(KK) {
+      Gw.set(Sw(Gw.get(), KK))
     }
 
-    function Ub(hh) {
+    function kw(KK) {
       let {
-        ids: bh,
-        front: Bh,
-        closers: xh,
-        activate: Vh,
-        onPress: kh,
-        consumeClick: Oh
-      } = hh;
+        ids: wK,
+        front: iK,
+        closers: pK,
+        activate: aK,
+        onPress: AK,
+        consumeClick: XK
+      } = KK;
       const {
-        t: vh
-      } = (0, Ch.D)();
-      return (0, gh.jsx)("div", {
+        t: VK
+      } = (0, gK.C)();
+      return (0, dK.jsx)("div", {
         className: "PanelTabStrip",
         role: "tablist",
         "data-pad-tabs": "2",
-        children: bh.map((hh => {
-          const bh = vh(Sb[hh]),
-            Zh = xh[hh],
-            Rh = "worldView" === hh && hh !== Bh;
-          return (0, gh.jsxs)("div", {
-            className: lh()("PanelTab", {
-              Front: hh === Bh,
-              Closable: !!Zh,
-              Paused: Rh
+        children: wK.map((KK => {
+          const wK = VK(Mw[KK]),
+            rK = pK[KK],
+            QK = "worldView" === KK && KK !== iK;
+          return (0, dK.jsxs)("div", {
+            className: qK()("PanelTab", {
+              Front: KK === iK,
+              Closable: !!rK,
+              Paused: QK
             }),
-            children: [(0, gh.jsxs)("button", {
+            children: [(0, dK.jsxs)("button", {
               type: "button",
               className: "PanelTabButton",
               role: "tab",
-              "aria-selected": hh === Bh,
+              "aria-selected": KK === iK,
               "data-pad-tab": !0,
-              "data-pad-selected": hh === Bh ? "true" : "false",
-              "data-pad-key": `panelTab-${hh}`,
-              onPointerDown: kh && (bh => {
-                kh(hh, bh)
+              "data-pad-selected": KK === iK ? "true" : "false",
+              "data-pad-key": `panelTab-${KK}`,
+              onPointerDown: AK && (wK => {
+                AK(KK, wK)
               }),
               onClick: () => {
-                Oh() || Vh(hh)
+                XK() || aK(KK)
               },
-              children: [kh && (0, gh.jsx)(Jh.b, {
+              children: [AK && (0, dK.jsx)(DK.b, {
                 name: "grip-dots-vertical",
                 className: "PanelTabGrip"
-              }), (0, gh.jsx)(Jh.b, {
-                name: Rh ? "pause" : ab[hh]
-              }), (0, gh.jsx)("span", {
+              }), (0, dK.jsx)(DK.b, {
+                name: QK ? "pause" : Ow[KK]
+              }), (0, dK.jsx)("span", {
                 className: "PanelTabTitle",
-                children: Rh ? vh("codeEditorPanels:worldPaused") : bh
+                children: QK ? VK("codeEditorPanels:worldPaused") : wK
               })]
-            }), Zh && (0, gh.jsx)("button", {
+            }), rK && (0, dK.jsx)("button", {
               type: "button",
               className: "PanelTabClose",
-              "aria-label": vh("codeEditorPanels:closeTab", {
-                panel: bh
+              "aria-label": VK("codeEditorPanels:closeTab", {
+                panel: wK
               }),
-              onClick: Zh,
-              children: (0, gh.jsx)(Jh.b, {
+              onClick: rK,
+              children: (0, dK.jsx)(DK.b, {
                 name: "xmark"
               })
             })]
-          }, hh)
+          }, KK)
         }))
       })
     }
-    const Ab = [
+    const lw = [
         ["worldView", "max(18rem, 40%)"],
         ["docs", "40%"],
         ["ai", "max(18rem, 36%)"],
         ["console", "max(18rem, 28%)"],
         ["chat", "max(16rem, 24%)"]
       ],
-      Mb = ["ai", "docs"];
+      nw = ["ai", "docs"];
 
-    function Eb(hh) {
-      return hh.includes("console") ? "max(10rem, 45%)" : hh.some((hh => Mb.includes(hh))) ? "max(18rem, 38%)" : "max(12rem, 30%)"
+    function Bw(KK) {
+      return KK.includes("console") ? "max(10rem, 45%)" : KK.some((KK => nw.includes(KK))) ? "max(18rem, 38%)" : "max(12rem, 30%)"
     }
 
-    function ub(hh) {
+    function Ki(KK) {
       let {
-        id: bh,
-        host: Bh,
-        front: Vh
-      } = hh;
-      const kh = (0, xh.useRef)(null);
-      return (0, xh.useLayoutEffect)((() => {
-        const hh = kh.current;
-        return hh.appendChild(Bh), () => {
-          hh.removeChild(Bh)
+        id: wK,
+        host: iK,
+        front: aK
+      } = KK;
+      const AK = (0, pK.useRef)(null);
+      return (0, pK.useLayoutEffect)((() => {
+        const KK = AK.current;
+        return KK.appendChild(iK), () => {
+          KK.removeChild(iK)
         }
-      }), [Bh]), (0, gh.jsx)("div", {
-        ref: kh,
-        className: lh()("CodeEditorPanelSlot", {
-          Behind: !Vh
+      }), [iK]), (0, dK.jsx)("div", {
+        ref: AK,
+        className: qK()("CodeEditorPanelSlot", {
+          Behind: !aK
         }),
-        "data-panel-id": bh
+        "data-panel-id": wK
       })
     }
 
-    function hB(hh) {
+    function wi(KK) {
       let {
-        dock: bh,
-        groups: Bh,
-        groupKey: xh,
-        size: Vh,
-        hostFor: kh,
-        closers: Oh,
-        worldExpanded: vh,
-        movable: Zh,
-        onPress: Rh,
-        consumeClick: nh,
-        activate: oh,
-        hint: Wh
-      } = hh;
-      const Hh = sb(bh),
-        th = Bh.some((hh => "worldView" === hh.active)),
-        fh = th && vh,
-        Xh = hh => Bh.some((bh => bh.ids.includes(hh)));
-      return (0, gh.jsx)(Ib.c, {
-        side: bh,
-        defaultSize: Vh,
-        covers: fh ? "always" : Xh("worldView") || Xh("ai") ? "narrow" : void 0,
-        className: lh()({
-          HoldsWorld: Xh("worldView")
+        dock: wK,
+        groups: iK,
+        groupKey: pK,
+        size: aK,
+        hostFor: AK,
+        closers: XK,
+        worldExpanded: VK,
+        movable: rK,
+        onPress: QK,
+        consumeClick: WK,
+        activate: UK,
+        hint: vK
+      } = KK;
+      const jK = ow(wK),
+        tK = iK.some((KK => "worldView" === KK.active)),
+        RK = tK && VK,
+        cK = KK => iK.some((wK => wK.ids.includes(KK)));
+      return (0, dK.jsx)(Dw.e, {
+        side: wK,
+        defaultSize: aK,
+        covers: RK ? "always" : cK("worldView") || cK("ai") ? "narrow" : void 0,
+        className: qK()({
+          HoldsWorld: cK("worldView")
         }),
-        children: (0, gh.jsx)("div", {
-          className: lh()("CodeEditorDock", Hh ? "Vertical" : "Horizontal", {
-            WorldInFront: th,
-            WorldExpanded: fh,
-            Movable: Zh
+        children: (0, dK.jsx)("div", {
+          className: qK()("CodeEditorDock", jK ? "Vertical" : "Horizontal", {
+            WorldInFront: tK,
+            WorldExpanded: RK,
+            Movable: rK
           }),
-          "data-dock": bh,
-          children: Bh.map(((hh, bh) => {
-            const Vh = bh === Bh.length - 1,
-              vh = hh.active,
-              th = hh.ids.length > 1,
-              fh = "worldView" === vh && !th && Hh ? void 0 : 100 / Bh.length + "%";
-            return (0, gh.jsx)(Ib.c, {
-              side: Vh ? void 0 : Hh ? "top" : "left",
-              defaultSize: Vh ? void 0 : fh,
-              onClose: th ? void 0 : Oh[vh],
-              className: lh()("CodeEditorDockedPanel", {
-                DockedWorld: "worldView" === vh,
-                Tabbed: th
+          "data-dock": wK,
+          children: iK.map(((KK, wK) => {
+            const aK = wK === iK.length - 1,
+              VK = KK.active,
+              tK = KK.ids.length > 1,
+              RK = "worldView" === VK && !tK && jK ? void 0 : 100 / iK.length + "%";
+            return (0, dK.jsx)(Dw.e, {
+              side: aK ? void 0 : jK ? "top" : "left",
+              defaultSize: aK ? void 0 : RK,
+              onClose: tK ? void 0 : XK[VK],
+              className: qK()("CodeEditorDockedPanel", {
+                DockedWorld: "worldView" === VK,
+                Tabbed: tK
               }),
-              children: (0, gh.jsxs)("div", {
+              children: (0, dK.jsxs)("div", {
                 className: "CodeEditorPanelGroup",
-                "data-group-front": vh,
-                children: [th && (0, gh.jsx)(Ub, {
-                  ids: hh.ids,
-                  front: vh,
-                  closers: Oh,
-                  activate: oh,
-                  onPress: Zh ? Rh : void 0,
-                  consumeClick: nh
-                }), (0, gh.jsx)("div", {
+                "data-group-front": VK,
+                children: [tK && (0, dK.jsx)(kw, {
+                  ids: KK.ids,
+                  front: VK,
+                  closers: XK,
+                  activate: UK,
+                  onPress: rK ? QK : void 0,
+                  consumeClick: WK
+                }), (0, dK.jsx)("div", {
                   className: "CodeEditorPanelGroupBody",
                   "data-pad-tab-panel": !0,
-                  children: hh.ids.map((hh => (0, gh.jsx)(ub, {
-                    id: hh,
-                    host: kh(hh),
-                    front: hh === vh
-                  }, hh)))
-                }), (null === Wh || void 0 === Wh ? void 0 : Wh.front) === vh && (0, gh.jsx)(Th.c, {
+                  children: KK.ids.map((KK => (0, dK.jsx)(Ki, {
+                    id: KK,
+                    host: AK(KK),
+                    front: KK === VK
+                  }, KK)))
+                }), (null === vK || void 0 === vK ? void 0 : vK.front) === VK && (0, dK.jsx)(sK.d, {
                   level: 2,
                   className: "CodeEditorPanelGroupHint",
-                  children: Wh.content
+                  children: vK.content
                 })]
               })
-            }, xh(hh))
+            }, pK(KK))
           }))
         })
       })
     }
-    const bB = 40,
-      BB = {
+    const ii = 40,
+      ai = {
         left: [-1, 0],
         right: [1, 0],
         top: [0, -1],
         bottom: [0, 1]
       };
 
-    function xB(hh) {
-      return [hh.left + hh.width / 2, hh.top + hh.height / 2]
+    function Ai(KK) {
+      return [KK.left + KK.width / 2, KK.top + KK.height / 2]
     }
 
-    function VB(hh) {
-      const [bh, Bh] = xB(hh);
+    function Xi(KK) {
+      const [wK, iK] = Ai(KK);
       return {
-        left: bh - 70,
-        top: Bh - 70,
+        left: wK - 70,
+        top: iK - 70,
         width: 140,
         height: 140
       }
     }
 
-    function kB(hh, bh) {
+    function Vi(KK, wK) {
       const {
-        left: Bh,
-        top: xh,
-        width: Vh,
-        height: kh
-      } = hh;
-      return bh ? {
-        left: Bh,
-        top: xh + kh / 2,
-        width: Vh,
-        height: kh / 2
+        left: iK,
+        top: pK,
+        width: aK,
+        height: AK
+      } = KK;
+      return wK ? {
+        left: iK,
+        top: pK + AK / 2,
+        width: aK,
+        height: AK / 2
       } : {
-        left: Bh + Vh / 2,
-        top: xh,
-        width: Vh / 2,
-        height: kh
+        left: iK + aK / 2,
+        top: pK,
+        width: aK / 2,
+        height: AK
       }
     }
 
-    function OB(hh, bh) {
+    function ri(KK, wK) {
       let {
-        main: Bh,
-        centre: xh
-      } = bh;
-      if (sb(hh)) {
-        const bh = .3 * xh.width;
+        main: iK,
+        centre: pK
+      } = wK;
+      if (ow(KK)) {
+        const wK = .3 * pK.width;
         return {
-          left: "left" === hh ? xh.left : xh.left + xh.width - bh,
-          top: Bh.top,
-          width: bh,
-          height: Bh.height
+          left: "left" === KK ? pK.left : pK.left + pK.width - wK,
+          top: iK.top,
+          width: wK,
+          height: iK.height
         }
       }
-      const Vh = .3 * xh.height;
+      const aK = .3 * pK.height;
       return {
-        left: xh.left,
-        top: "top" === hh ? xh.top : xh.top + xh.height - Vh,
-        width: xh.width,
-        height: Vh
+        left: pK.left,
+        top: "top" === KK ? pK.top : pK.top + pK.height - aK,
+        width: pK.width,
+        height: aK
       }
     }
 
-    function vB(hh, bh, Bh, xh) {
-      return sb(hh) ? Bh.codeWidth + xh - bh.width < 280 : Bh.code.height + xh - bh.height < 160
+    function Qi(KK, wK, iK, pK) {
+      return ow(KK) ? iK.codeWidth + pK - wK.width < 280 : iK.code.height + pK - wK.height < 160
     }
 
-    function ZB(hh, bh, Bh) {
-      const [xh, Vh] = xB(bh), kh = hh.filter((hh => "worldView" !== hh));
-      let Oh = null,
-        vh = 1 / 0;
-      for (const Zh of kh.length > 0 ? kh : hh) {
-        const hh = Bh.groups[Zh];
-        if (hh) {
-          const [bh, Bh] = xB(hh), kh = Math.hypot(bh - xh, Bh - Vh);
-          kh < vh && (Oh = Zh, vh = kh)
+    function Wi(KK, wK, iK) {
+      const [pK, aK] = Ai(wK), AK = KK.filter((KK => "worldView" !== KK));
+      let XK = null,
+        VK = 1 / 0;
+      for (const rK of AK.length > 0 ? AK : KK) {
+        const KK = iK.groups[rK];
+        if (KK) {
+          const [wK, iK] = Ai(KK), AK = Math.hypot(wK - pK, iK - aK);
+          AK < VK && (XK = rK, VK = AK)
         }
       }
-      return Oh
+      return XK
     }
 
-    function RB(hh, bh, Bh, xh) {
-      const Vh = Gb(hh, bh),
-        kh = Nb.flatMap((hh => Vh[hh].filter((hh => !hh.ids.includes(Bh))).map((hh => hh.active)))),
-        Oh = hh => Vh[hh].filter((hh => hh.ids.some((hh => hh !== Bh)))).length + 1,
-        vh = qb(hh, Bh),
-        Zh = 1 === Vh[vh].length && 1 === Vh[vh][0].ids.length && !!xh.docks[vh],
-        Rh = hh => Zh && sb(hh) === sb(vh) ? sb(hh) ? xh.docks[vh].width : xh.docks[vh].height : 0,
-        nh = Vh[vh].some((hh => 1 === hh.ids.length && hh.ids[0] === Bh)),
-        oh = hh => {
-          const bh = xh.docks[hh];
-          if (!bh || hh === vh && nh) return !1;
-          const kh = ((hh, bh) => {
-            const kh = Vh[hh].findIndex((hh => hh.ids.includes("worldView"))),
-              Oh = Vh[hh][kh],
-              vh = null === Oh || void 0 === Oh ? void 0 : Oh.ids.filter((hh => hh !== Bh));
-            return sb(hh) && "worldView" !== Bh && "worldView" === (null === vh || void 0 === vh ? void 0 : vh.join()) ? 1 === Oh.ids.length && kh < Vh[hh].length - 1 ? xh.groups.worldView.height : Math.min(9 * bh.width / 16, bh.height / 2) : 0
-          })(hh, bh);
-          return ((sb(hh) ? bh.height : bh.width) - kh) / (Oh(hh) - (kh > 0 ? 1 : 0)) < 160
+    function Ui(KK, wK, iK, pK) {
+      const aK = mw(KK, wK),
+        AK = dw.flatMap((KK => aK[KK].filter((KK => !KK.ids.includes(iK))).map((KK => KK.active)))),
+        XK = KK => aK[KK].filter((KK => KK.ids.some((KK => KK !== iK)))).length + 1,
+        VK = Fw(KK, iK),
+        rK = 1 === aK[VK].length && 1 === aK[VK][0].ids.length && !!pK.docks[VK],
+        QK = KK => rK && ow(KK) === ow(VK) ? ow(KK) ? pK.docks[VK].width : pK.docks[VK].height : 0,
+        WK = aK[VK].some((KK => 1 === KK.ids.length && KK.ids[0] === iK)),
+        UK = KK => {
+          const wK = pK.docks[KK];
+          if (!wK || KK === VK && WK) return !1;
+          const AK = ((KK, wK) => {
+            const AK = aK[KK].findIndex((KK => KK.ids.includes("worldView"))),
+              XK = aK[KK][AK],
+              VK = null === XK || void 0 === XK ? void 0 : XK.ids.filter((KK => KK !== iK));
+            return ow(KK) && "worldView" !== iK && "worldView" === (null === VK || void 0 === VK ? void 0 : VK.join()) ? 1 === XK.ids.length && AK < aK[KK].length - 1 ? pK.groups.worldView.height : Math.min(9 * wK.width / 16, wK.height / 2) : 0
+          })(KK, wK);
+          return ((ow(KK) ? wK.height : wK.width) - AK) / (XK(KK) - (AK > 0 ? 1 : 0)) < 160
         },
-        Wh = [],
-        Th = (kh, Oh) => {
-          var vh;
-          Oh ? Wh.push({
-            ...kh,
+        vK = [],
+        sK = (AK, XK) => {
+          var VK;
+          XK ? vK.push({
+            ...AK,
             place: {
-              join: Oh
+              join: XK
             },
-            preview: xh.groups[Oh],
+            preview: pK.groups[XK],
             keepsCodeRoom: !0
-          }) : (vh = kh.place, yb(Gb(jb(hh, Bh, vh), bh), Vh) || Wh.push({
-            ...kh,
+          }) : (VK = AK.place, Tw(mw(zw(KK, iK, VK), wK), aK) || vK.push({
+            ...AK,
             keepsCodeRoom: !1
           }))
         },
-        [Hh, th] = xB(xh.main),
-        [fh, Xh] = xB(xh.code),
-        Kh = {
-          left: [xh.main.left + 10 + 20, th],
-          right: [xh.main.left + xh.main.width - 10 - 20, th],
-          top: [Hh, xh.main.top + 10 + 20],
-          bottom: [Hh, xh.main.top + xh.main.height - 10 - 20]
+        [jK, tK] = Ai(pK.main),
+        [RK, cK] = Ai(pK.code),
+        PK = {
+          left: [pK.main.left + 10 + 20, tK],
+          right: [pK.main.left + pK.main.width - 10 - 20, tK],
+          top: [jK, pK.main.top + 10 + 20],
+          bottom: [jK, pK.main.top + pK.main.height - 10 - 20]
         };
-      for (const mh of Nb) {
-        const hh = {
-            dock: mh
+      for (const uK of dw) {
+        const KK = {
+            dock: uK
           },
-          bh = xh.docks[mh],
-          Bh = Oh(mh) > 1 && bh ? kB(bh, sb(mh)) : OB(mh, xh),
-          vh = (0 === Vh[mh].length ? vB(mh, Bh, xh, Rh(mh)) : oh(mh)) ? ZB(kh, Bh, xh) : null,
-          [Zh, nh] = BB[mh];
-        Th({
-          key: `edge-${mh}`,
+          wK = pK.docks[uK],
+          iK = XK(uK) > 1 && wK ? Vi(wK, ow(uK)) : ri(uK, pK),
+          VK = (0 === aK[uK].length ? Qi(uK, iK, pK, QK(uK)) : UK(uK)) ? Wi(AK, iK, pK) : null,
+          [rK, WK] = ai[uK];
+        sK({
+          key: `edge-${uK}`,
           kind: "edge",
-          arrow: mh,
-          x: Kh[mh][0],
-          y: Kh[mh][1],
-          place: hh,
-          preview: Bh
-        }, vh), Th({
-          key: `compass-${mh}`,
+          arrow: uK,
+          x: PK[uK][0],
+          y: PK[uK][1],
+          place: KK,
+          preview: iK
+        }, VK), sK({
+          key: `compass-${uK}`,
           kind: "compass",
-          arrow: mh,
-          x: fh + 44 * Zh,
-          y: Xh + 44 * nh,
-          place: hh,
-          preview: Bh
-        }, vh)
+          arrow: uK,
+          x: RK + 44 * rK,
+          y: cK + 44 * WK,
+          place: KK,
+          preview: iK
+        }, VK)
       }
-      for (const mh of kh) {
-        const hh = xh.groups[mh];
-        if (hh) {
-          const [bh, Bh] = xB(hh);
-          Wh.push({
-            key: `tab-${mh}`,
+      for (const uK of AK) {
+        const KK = pK.groups[uK];
+        if (KK) {
+          const [wK, iK] = Ai(KK);
+          vK.push({
+            key: `tab-${uK}`,
             kind: "tab",
             arrow: null,
-            x: bh,
-            y: Bh,
+            x: wK,
+            y: iK,
             place: {
-              join: mh
+              join: uK
             },
-            preview: hh,
+            preview: KK,
             keepsCodeRoom: !1
           })
         }
       }
-      return Wh
+      return vK
     }
 
-    function nB(hh, bh, Bh) {
-      var xh, Vh;
-      return null !== (xh = null !== (Vh = hh.find((hh => Math.abs(bh - hh.x) <= 20 && Math.abs(Bh - hh.y) <= 20))) && void 0 !== Vh ? Vh : hh.find((hh => "tab" === hh.kind && (hh => {
+    function vi(KK, wK, iK) {
+      var pK, aK;
+      return null !== (pK = null !== (aK = KK.find((KK => Math.abs(wK - KK.x) <= 20 && Math.abs(iK - KK.y) <= 20))) && void 0 !== aK ? aK : KK.find((KK => "tab" === KK.kind && (KK => {
         let {
-          left: xh,
-          top: Vh,
-          width: kh,
-          height: Oh
-        } = hh;
-        return bh >= xh && bh <= xh + kh && Bh >= Vh && Bh <= Vh + Oh
-      })(hh.preview)))) && void 0 !== xh ? xh : null
+          left: pK,
+          top: aK,
+          width: AK,
+          height: XK
+        } = KK;
+        return wK >= pK && wK <= pK + AK && iK >= aK && iK <= aK + XK
+      })(KK.preview)))) && void 0 !== pK ? pK : null
     }
-    const oB = {
+    const si = {
       left: {
         name: "arrow-left"
       },
@@ -2065,3365 +2065,3365 @@ export const modules = {
       }
     };
 
-    function WB(hh) {
+    function ji(KK) {
       let {
-        drag: bh
-      } = hh;
+        drag: wK
+      } = KK;
       const {
-        t: Bh
-      } = (0, Ch.D)(), {
-        main: xh,
-        guides: Vh,
-        target: kh
-      } = bh, Oh = hh => ({
-        left: hh.left - xh.left,
-        top: hh.top - xh.top,
-        width: hh.width,
-        height: hh.height
-      }), vh = Vh.some((hh => "compass" === hh.kind)), Zh = bh.x - xh.left > xh.width - 200;
-      return (0, gh.jsxs)("div", {
+        t: iK
+      } = (0, gK.C)(), {
+        main: pK,
+        guides: aK,
+        target: AK
+      } = wK, XK = KK => ({
+        left: KK.left - pK.left,
+        top: KK.top - pK.top,
+        width: KK.width,
+        height: KK.height
+      }), VK = aK.some((KK => "compass" === KK.kind)), rK = wK.x - pK.left > pK.width - 200;
+      return (0, dK.jsxs)("div", {
         className: "PanelDockGuides",
-        children: [kh && (0, gh.jsx)("div", {
+        children: [AK && (0, dK.jsx)("div", {
           className: "PanelDockPreview",
-          style: Oh(kh.preview)
-        }), vh && (0, gh.jsx)(Th.c, {
+          style: XK(AK.preview)
+        }), VK && (0, dK.jsx)(sK.d, {
           level: 2,
           className: "PanelDockCompassPlate",
-          style: Oh(VB(bh.code))
-        }), Vh.map((hh => {
-          const bh = hh.arrow && oB[hh.arrow];
-          return (0, gh.jsxs)("div", {
-            className: lh()("PanelDockGuide", `PanelDockGuide-${hh.kind}`, {
-              Targeted: hh === kh
+          style: XK(Xi(wK.code))
+        }), aK.map((KK => {
+          const wK = KK.arrow && si[KK.arrow];
+          return (0, dK.jsxs)("div", {
+            className: qK()("PanelDockGuide", `PanelDockGuide-${KK.kind}`, {
+              Targeted: KK === AK
             }),
-            style: Oh({
-              left: hh.x - 20,
-              top: hh.y - 20,
-              width: bB,
-              height: bB
+            style: XK({
+              left: KK.x - 20,
+              top: KK.y - 20,
+              width: ii,
+              height: ii
             }),
-            children: [bh && (0, gh.jsx)(Jh.b, {
-              name: bh.name,
-              flip: bh.flip
-            }), !bh && (0, gh.jsx)(Jh.b, {
+            children: [wK && (0, dK.jsx)(DK.b, {
+              name: wK.name,
+              flip: wK.flip
+            }), !wK && (0, dK.jsx)(DK.b, {
               name: "layer-group"
             })]
-          }, hh.key)
-        })), (0, gh.jsxs)(Th.c, {
+          }, KK.key)
+        })), (0, dK.jsxs)(sK.d, {
           level: 2,
-          className: lh()("PanelDockDragLabel", {
-            Left: Zh
+          className: qK()("PanelDockDragLabel", {
+            Left: rK
           }),
           style: {
-            left: bh.x - xh.left,
-            top: bh.y - xh.top
+            left: wK.x - pK.left,
+            top: wK.y - pK.top
           },
-          children: [Bh(Sb[bh.id]), kh && "join" in kh.place && (0, gh.jsx)("div", {
+          children: [iK(Mw[wK.id]), AK && "join" in AK.place && (0, dK.jsx)("div", {
             className: "PanelDockDragNote",
-            children: Bh(kh.keepsCodeRoom ? "codeEditorPanels:joinsForCode" : "codeEditorPanels:joins", {
-              group: Bh(Sb[kh.place.join])
+            children: iK(AK.keepsCodeRoom ? "codeEditorPanels:joinsForCode" : "codeEditorPanels:joins", {
+              group: iK(Mw[AK.place.join])
             })
           })]
         })]
       })
     }
-    var TB = Bh(2234),
-      HB = Bh(47),
-      tB = Bh(2129),
-      fB = Bh(7411);
+    var ti = iK(2319),
+      Ri = iK(53),
+      ci = iK(2190),
+      Pi = iK(7609);
 
-    function XB(hh, bh) {
-      (0, xh.useEffect)((() => {
-        if (!hh) return;
-        const Bh = hh => {
-          if ("Escape" === hh.key) {
-            if (!(0, tB.y)(bh)) return;
-            hh.stopPropagation(), hh.preventDefault(), bh()
-          } else Bh = hh.code, Object.entries(Kh.A).some((hh => {
-            let [bh, xh] = hh;
-            const Vh = HB.e[bh];
-            return Vh.includes("ui") && !Vh.includes("core") && xh.includes(Bh)
-          })) && !(0, fB.j)(hh.target) && hh.preventDefault();
-          var Bh
+    function ui(KK, wK) {
+      (0, pK.useEffect)((() => {
+        if (!KK) return;
+        const iK = KK => {
+          if ("Escape" === KK.key) {
+            if (!(0, ci.y)(wK)) return;
+            KK.stopPropagation(), KK.preventDefault(), wK()
+          } else iK = KK.code, Object.entries(PK.A).some((KK => {
+            let [wK, pK] = KK;
+            const aK = Ri.h[wK];
+            return aK.includes("ui") && !aK.includes("core") && pK.includes(iK)
+          })) && !(0, Pi.f)(KK.target) && KK.preventDefault();
+          var iK
         };
-        window.addEventListener("keydown", Bh, !0);
-        const xh = (0, tB.s)(bh);
+        window.addEventListener("keydown", iK, !0);
+        const pK = (0, ci.o)(wK);
         return () => {
-          window.removeEventListener("keydown", Bh, !0), xh()
+          window.removeEventListener("keydown", iK, !0), pK()
         }
-      }), [hh, bh])
+      }), [KK, wK])
     }
 
-    function KB(hh) {
+    function Yi(KK) {
       const {
-        left: bh,
-        top: Bh,
-        width: xh,
-        height: Vh
-      } = hh.getBoundingClientRect();
+        left: wK,
+        top: iK,
+        width: pK,
+        height: aK
+      } = KK.getBoundingClientRect();
       return {
-        left: bh,
-        top: Bh,
-        width: xh,
-        height: Vh
+        left: wK,
+        top: iK,
+        width: pK,
+        height: aK
       }
     }
 
-    function mB(hh) {
-      var bh, Bh;
-      const xh = KB(hh.querySelector(".CodeEditorCentreRow")),
-        Vh = {
-          main: KB(hh),
-          centre: KB(hh.querySelector(".CodeEditorCentre")),
-          code: xh,
-          codeWidth: xh.width - (null !== (bh = null === (Bh = hh.querySelector(".CodeEditorCentreRow > .CodeEditorFileTree")) || void 0 === Bh ? void 0 : Bh.getBoundingClientRect().width) && void 0 !== bh ? bh : 0),
+    function qi(KK) {
+      var wK, iK;
+      const pK = Yi(KK.querySelector(".CodeEditorCentreRow")),
+        aK = {
+          main: Yi(KK),
+          centre: Yi(KK.querySelector(".CodeEditorCentre")),
+          code: pK,
+          codeWidth: pK.width - (null !== (wK = null === (iK = KK.querySelector(".CodeEditorCentreRow > .CodeEditorFileTree")) || void 0 === iK ? void 0 : iK.getBoundingClientRect().width) && void 0 !== wK ? wK : 0),
           docks: {},
           groups: {}
         };
-      for (const kh of hh.querySelectorAll("[data-dock]")) Vh.docks[kh.dataset.dock] = KB(kh);
-      for (const kh of hh.querySelectorAll("[data-group-front]")) Vh.groups[kh.dataset.groupFront] = KB(kh);
-      return Vh
+      for (const AK of KK.querySelectorAll("[data-dock]")) aK.docks[AK.dataset.dock] = Yi(AK);
+      for (const AK of KK.querySelectorAll("[data-group-front]")) aK.groups[AK.dataset.groupFront] = Yi(AK);
+      return aK
     }
 
-    function wB(hh, bh, Bh) {
-      const [Vh, kh] = (0, xh.useState)(null), Oh = (0, xh.useRef)({
-        layout: hh,
-        shown: bh,
-        onDrop: Bh
+    function gi(KK, wK, iK) {
+      const [aK, AK] = (0, pK.useState)(null), XK = (0, pK.useRef)({
+        layout: KK,
+        shown: wK,
+        onDrop: iK
       });
-      Oh.current = {
-        layout: hh,
-        shown: bh,
-        onDrop: Bh
+      XK.current = {
+        layout: KK,
+        shown: wK,
+        onDrop: iK
       };
-      const vh = (0, xh.useRef)(null),
-        Zh = (0, xh.useRef)(!1);
-      XB(null !== Vh, (0, xh.useCallback)((() => {
-        var hh;
-        null === (hh = vh.current) || void 0 === hh || hh.call(vh)
+      const VK = (0, pK.useRef)(null),
+        rK = (0, pK.useRef)(!1);
+      ui(null !== aK, (0, pK.useCallback)((() => {
+        var KK;
+        null === (KK = VK.current) || void 0 === KK || KK.call(VK)
       }), []));
-      const Rh = (0, xh.useCallback)(((hh, bh) => {
-        if (0 !== bh.button || vh.current) return;
-        bh.preventDefault();
-        const Bh = bh.currentTarget,
-          xh = Bh.closest(".CodeEditorMainArea"),
+      const QK = (0, pK.useCallback)(((KK, wK) => {
+        if (0 !== wK.button || VK.current) return;
+        wK.preventDefault();
+        const iK = wK.currentTarget,
+          pK = iK.closest(".CodeEditorMainArea"),
           {
-            pointerId: Vh,
-            clientX: Rh,
-            clientY: nh
-          } = bh;
-        let oh = null;
-        Zh.current = !1;
-        const Wh = bh => {
-            if (bh.pointerId === Vh) {
-              if (!oh) {
-                if (Math.hypot(bh.clientX - Rh, bh.clientY - nh) < 6) return;
+            pointerId: aK,
+            clientX: QK,
+            clientY: WK
+          } = wK;
+        let UK = null;
+        rK.current = !1;
+        const vK = wK => {
+            if (wK.pointerId === aK) {
+              if (!UK) {
+                if (Math.hypot(wK.clientX - QK, wK.clientY - WK) < 6) return;
                 const {
-                  layout: Bh,
-                  shown: Vh
-                } = Oh.current, kh = mB(xh);
-                oh = {
-                  id: hh,
+                  layout: iK,
+                  shown: aK
+                } = XK.current, AK = qi(pK);
+                UK = {
+                  id: KK,
                   x: 0,
                   y: 0,
-                  main: kh.main,
-                  code: kh.code,
-                  guides: RB(Bh, Vh, hh, kh),
+                  main: AK.main,
+                  code: AK.code,
+                  guides: Ui(iK, aK, KK, AK),
                   target: null
-                }, Zh.current = !0, (0, TB.m)()
+                }, rK.current = !0, (0, ti.r)()
               }
-              bh.preventDefault(), oh = {
-                ...oh,
-                x: bh.clientX,
-                y: bh.clientY,
-                target: nB(oh.guides, bh.clientX, bh.clientY)
-              }, kh(oh)
+              wK.preventDefault(), UK = {
+                ...UK,
+                x: wK.clientX,
+                y: wK.clientY,
+                target: vi(UK.guides, wK.clientX, wK.clientY)
+              }, AK(UK)
             }
           },
-          Th = bh => {
-            if (bh.pointerId !== Vh) return;
-            const Bh = oh && nB(oh.guides, bh.clientX, bh.clientY);
-            fh(), th(), Bh && Oh.current.onDrop(hh, Bh.place, Bh.keepsCodeRoom)
+          sK = wK => {
+            if (wK.pointerId !== aK) return;
+            const iK = UK && vi(UK.guides, wK.clientX, wK.clientY);
+            RK(), tK(), iK && XK.current.onDrop(KK, iK.place, iK.keepsCodeRoom)
           },
-          Hh = hh => {
-            hh.pointerId === Vh && Xh()
+          jK = KK => {
+            KK.pointerId === aK && cK()
           },
-          th = () => {
+          tK = () => {
             setTimeout((() => {
-              Zh.current = !1
+              rK.current = !1
             }))
           },
-          fh = () => {
-            vh.current = null, window.removeEventListener("pointermove", Wh), window.removeEventListener("pointerup", Th), window.removeEventListener("lostpointercapture", Hh), Bh.isConnected && Bh.hasPointerCapture(Vh) && Bh.releasePointerCapture(Vh), kh(null)
+          RK = () => {
+            VK.current = null, window.removeEventListener("pointermove", vK), window.removeEventListener("pointerup", sK), window.removeEventListener("lostpointercapture", jK), iK.isConnected && iK.hasPointerCapture(aK) && iK.releasePointerCapture(aK), AK(null)
           },
-          Xh = () => {
-            fh(), Zh.current && window.addEventListener("pointerup", th, {
+          cK = () => {
+            RK(), rK.current && window.addEventListener("pointerup", tK, {
               once: !0
             })
           };
-        vh.current = Xh, Bh.setPointerCapture(Vh), window.addEventListener("pointermove", Wh), window.addEventListener("pointerup", Th), window.addEventListener("lostpointercapture", Hh)
+        VK.current = cK, iK.setPointerCapture(aK), window.addEventListener("pointermove", vK), window.addEventListener("pointerup", sK), window.addEventListener("lostpointercapture", jK)
       }), []);
       return {
-        drag: Vh,
-        press: Rh,
-        consumeClick: (0, xh.useCallback)((() => Zh.current), [])
+        drag: aK,
+        press: QK,
+        consumeClick: (0, pK.useCallback)((() => rK.current), [])
       }
     }
 
-    function lB() {
-      const hh = (0, db.k)(Ib.g),
-        [bh, Bh] = (0, Qb.v)(Pb),
-        xh = hh ? Fb : bh,
-        Vh = yb(xh, Fb) ? null : () => {
-          Bh(Fb)
+    function Ii() {
+      const KK = (0, Cw.l)(Dw.i),
+        [wK, iK] = (0, hw.w)(Gw),
+        pK = KK ? ew : wK,
+        aK = Tw(pK, ew) ? null : () => {
+          iK(ew)
         };
       return {
-        narrow: hh,
-        layout: xh,
-        setLayout: Bh,
-        reset: Vh
+        narrow: KK,
+        layout: pK,
+        setLayout: iK,
+        reset: aK
       }
     }
 
-    function CB(hh) {
+    function Li(KK) {
       const {
-        layout: bh
-      } = lB();
-      return function(hh, bh) {
-        const Bh = Gb(hh, bh);
-        return Nb.flatMap((hh => Bh[hh].map((hh => hh.active))))
-      }(bh, hh)
+        layout: wK
+      } = Ii();
+      return function(KK, wK) {
+        const iK = mw(KK, wK);
+        return dw.flatMap((KK => iK[KK].map((KK => KK.active))))
+      }(wK, KK)
     }
 
-    function iB(hh) {
+    function Hi(KK) {
       let {
-        panels: bh,
-        worldExpanded: Bh,
-        children: Vh
-      } = hh;
+        panels: wK,
+        worldExpanded: iK,
+        children: aK
+      } = KK;
       const {
-        t: kh
-      } = (0, Ch.D)(), {
-        narrow: Oh,
-        layout: vh,
-        setLayout: Zh
-      } = lB(), Rh = !Oh && !Bh, nh = Jb.filter((hh => !1 !== bh[hh])), oh = hh => bh[hh], [Wh] = (0, xh.useState)((() => new Map)), Th = (0, xh.useRef)(vh), Hh = (0, xh.useRef)(null);
-      yb(Th.current, vh) || (Hh.current ??= function(hh) {
-        const bh = [],
-          Bh = document.activeElement;
-        let xh = null;
-        for (const Vh of hh) {
-          for (const hh of Vh.querySelectorAll("*")) 0 === hh.scrollTop && 0 === hh.scrollLeft || bh.push([hh, hh.scrollTop, hh.scrollLeft]);
-          Bh instanceof HTMLElement && Vh.contains(Bh) && (xh = () => Bh)
+        t: AK
+      } = (0, gK.C)(), {
+        narrow: XK,
+        layout: VK,
+        setLayout: rK
+      } = Ii(), QK = !XK && !iK, WK = Jw.filter((KK => !1 !== wK[KK])), UK = KK => wK[KK], [vK] = (0, pK.useState)((() => new Map)), sK = (0, pK.useRef)(VK), jK = (0, pK.useRef)(null);
+      Tw(sK.current, VK) || (jK.current ??= function(KK) {
+        const wK = [],
+          iK = document.activeElement;
+        let pK = null;
+        for (const aK of KK) {
+          for (const KK of aK.querySelectorAll("*")) 0 === KK.scrollTop && 0 === KK.scrollLeft || wK.push([KK, KK.scrollTop, KK.scrollLeft]);
+          iK instanceof HTMLElement && aK.contains(iK) && (pK = () => iK)
         }
         return () => {
-          var hh, Bh;
-          for (const [xh, Vh, kh] of bh) xh.scrollTop = Vh, xh.scrollLeft = kh;
-          null === (hh = xh) || void 0 === hh || null === (Bh = hh()) || void 0 === Bh || Bh.focus({
+          var KK, iK;
+          for (const [pK, aK, AK] of wK) pK.scrollTop = aK, pK.scrollLeft = AK;
+          null === (KK = pK) || void 0 === KK || null === (iK = KK()) || void 0 === iK || iK.focus({
             preventScroll: !0
           })
         }
-      }(Wh.values())), (0, xh.useLayoutEffect)((() => {
-        var hh;
-        Th.current = vh, null === (hh = Hh.current) || void 0 === hh || hh.call(Hh), Hh.current = null
-      }), [vh]);
-      const [th, fh] = (0, xh.useState)(null);
-      (0, xh.useEffect)((() => {
-        if (!th) return;
-        const hh = setTimeout((() => {
-          fh(null)
+      }(vK.values())), (0, pK.useLayoutEffect)((() => {
+        var KK;
+        sK.current = VK, null === (KK = jK.current) || void 0 === KK || KK.call(jK), jK.current = null
+      }), [VK]);
+      const [tK, RK] = (0, pK.useState)(null);
+      (0, pK.useEffect)((() => {
+        if (!tK) return;
+        const KK = setTimeout((() => {
+          RK(null)
         }), 5e3);
         return () => {
-          clearTimeout(hh)
+          clearTimeout(KK)
         }
-      }), [th]);
-      const Xh = (0, xh.useCallback)(((hh, bh) => {
-          fh({
-            front: hh,
-            content: kh("codeEditorPanels:joinedForCode", {
-              panel: kh(Sb[hh]),
-              group: kh(Sb[bh])
+      }), [tK]);
+      const cK = (0, pK.useCallback)(((KK, wK) => {
+          RK({
+            front: KK,
+            content: AK("codeEditorPanels:joinedForCode", {
+              panel: AK(Mw[KK]),
+              group: AK(Mw[wK])
             })
           })
-        }), [kh]),
-        Kh = (0, xh.useCallback)(((hh, bh, Bh) => {
-          Zh(jb(Pb.get(), hh, bh)), Bh && "join" in bh && Xh(hh, bh.join)
-        }), [Zh, Xh]),
+        }), [AK]),
+        PK = (0, pK.useCallback)(((KK, wK, iK) => {
+          rK(zw(Gw.get(), KK, wK)), iK && "join" in wK && cK(KK, wK.join)
+        }), [rK, cK]),
         {
-          drag: mh,
-          press: wh,
-          consumeClick: ih
-        } = wB(vh, nh, Kh),
-        Yh = (0, xh.useRef)(null);
-      Yh.current = (hh, bh) => {
-        const Bh = bh.target;
-        Rh && Bh.closest("[data-panel-drag]") && !Bh.closest("button, a, input, textarea, select, label, [role='button'], [data-pad-focusable]") && wh(hh, bh)
+          drag: uK,
+          press: YK,
+          consumeClick: IK
+        } = gi(VK, WK, PK),
+        LK = (0, pK.useRef)(null);
+      LK.current = (KK, wK) => {
+        const iK = wK.target;
+        QK && iK.closest("[data-panel-drag]") && !iK.closest("button, a, input, textarea, select, label, [role='button'], [data-pad-focusable]") && YK(KK, wK)
       };
-      const Qh = hh => {
-          let bh = Wh.get(hh);
-          return bh || (bh = document.createElement("div"), bh.className = "CodeEditorPanelHost", bh.addEventListener("pointerdown", (bh => {
-            Yh.current(hh, bh)
-          })), Wh.set(hh, bh)), bh
+      const HK = KK => {
+          let wK = vK.get(KK);
+          return wK || (wK = document.createElement("div"), wK.className = "CodeEditorPanelHost", wK.addEventListener("pointerdown", (wK => {
+            LK.current(KK, wK)
+          })), vK.set(KK, wK)), wK
         },
-        Lh = (hh, bh) => {
-          const Bh = function(hh, bh, Bh, xh) {
-            const Vh = qb(hh, Bh),
-              kh = Gb(hh, bh)[Vh],
-              Oh = xh.groups[Bh];
-            if (!kh.some((hh => 1 === hh.ids.length && hh.ids[0] === Bh)) || !Oh) return null;
-            const vh = sb(Vh);
-            return (kh.length > 1 ? (vh ? Oh.height : Oh.width) < 160 : vh ? xh.codeWidth < 280 : xh.code.height < 160) ? ZB(Object.keys(xh.groups).filter((hh => hh !== Bh)), Oh, xh) : null
-          }(bh, nh, hh, mB(Qh(hh).closest(".CodeEditorMainArea")));
-          return Bh ? (Xh(hh, Bh), jb(bh, hh, {
-            join: Bh
-          })) : bh
+        hK = (KK, wK) => {
+          const iK = function(KK, wK, iK, pK) {
+            const aK = Fw(KK, iK),
+              AK = mw(KK, wK)[aK],
+              XK = pK.groups[iK];
+            if (!AK.some((KK => 1 === KK.ids.length && KK.ids[0] === iK)) || !XK) return null;
+            const VK = ow(aK);
+            return (AK.length > 1 ? (VK ? XK.height : XK.width) < 160 : VK ? pK.codeWidth < 280 : pK.code.height < 160) ? Wi(Object.keys(pK.groups).filter((KK => KK !== iK)), XK, pK) : null
+          }(wK, WK, KK, qi(HK(KK).closest(".CodeEditorMainArea")));
+          return iK ? (cK(KK, iK), zw(wK, KK, {
+            join: iK
+          })) : wK
         },
-        ph = (0, xh.useRef)(null),
-        dh = nh.join();
-      (0, xh.useLayoutEffect)((() => {
-        const hh = ph.current;
-        ph.current = nh;
-        const bh = nh.filter((bh => hh && !hh.includes(bh)));
-        if (Oh || 0 === bh.length) return;
-        const Bh = Pb.get(),
-          xh = bh.reduce(eb, Bh),
-          Vh = 1 === bh.length ? Lh(bh[0], xh) : xh;
-        yb(Vh, Bh) || Zh(Vh)
-      }), [dh, Oh]);
-      const Ih = Object.fromEntries(nh.map((hh => [hh, oh(hh).close]))),
-        Jh = Gb(vh, nh),
-        Sh = hh => zb(vh, hh.ids[0]).ids[0],
-        ah = function(hh) {
-          const bh = bh => hh[bh].flatMap((hh => hh.ids)),
-            Bh = hh => {
-              const Bh = bh(hh);
-              return Bh.length > 0 ? Ab.find((hh => {
-                let [bh] = hh;
-                return Bh.includes(bh)
+        NK = (0, pK.useRef)(null),
+        bK = WK.join();
+      (0, pK.useLayoutEffect)((() => {
+        const KK = NK.current;
+        NK.current = WK;
+        const wK = WK.filter((wK => KK && !KK.includes(wK)));
+        if (XK || 0 === wK.length) return;
+        const iK = Gw.get(),
+          pK = wK.reduce(Sw, iK),
+          aK = 1 === wK.length ? hK(wK[0], pK) : pK;
+        Tw(aK, iK) || rK(aK)
+      }), [bK, XK]);
+      const CK = Object.fromEntries(WK.map((KK => [KK, UK(KK).close]))),
+        DK = mw(VK, WK),
+        JK = KK => Zw(VK, KK.ids[0]).ids[0],
+        MK = function(KK) {
+          const wK = wK => KK[wK].flatMap((KK => KK.ids)),
+            iK = KK => {
+              const iK = wK(KK);
+              return iK.length > 0 ? lw.find((KK => {
+                let [wK] = KK;
+                return iK.includes(wK)
               }))[1] : "0px"
             },
-            xh = bh("left").some((hh => "chat" !== hh));
+            pK = wK("left").some((KK => "chat" !== KK));
           return {
-            left: Bh("left"),
-            right: xh ? `min(${Bh("right")}, calc(70% - ${Bh("left")}))` : Bh("right"),
-            top: Eb(bh("top")),
-            bottom: Eb(bh("bottom"))
+            left: iK("left"),
+            right: pK ? `min(${iK("right")}, calc(70% - ${iK("left")}))` : iK("right"),
+            top: Bw(wK("top")),
+            bottom: Bw(wK("bottom"))
           }
-        }(Jh),
-        Nh = hh => Jh[hh].length > 0 && (0, gh.jsx)(hB, {
-          dock: hh,
-          groups: Jh[hh],
-          groupKey: Sh,
-          size: ah[hh],
-          hostFor: Qh,
-          closers: Ih,
-          worldExpanded: Bh,
-          movable: Rh,
-          onPress: wh,
-          consumeClick: ih,
-          activate: rb,
-          hint: th
+        }(DK),
+        OK = KK => DK[KK].length > 0 && (0, dK.jsx)(wi, {
+          dock: KK,
+          groups: DK[KK],
+          groupKey: JK,
+          size: MK[KK],
+          hostFor: HK,
+          closers: CK,
+          worldExpanded: iK,
+          movable: QK,
+          onPress: YK,
+          consumeClick: IK,
+          activate: Ew,
+          hint: tK
         });
-      return (0, gh.jsxs)(gh.Fragment, {
-        children: [Nh("left"), (0, gh.jsxs)("div", {
-          className: lh()("CodeEditorCentre", {
-            HoldsWorld: [...Jh.top, ...Jh.bottom].some((hh => hh.ids.includes("worldView")))
+      return (0, dK.jsxs)(dK.Fragment, {
+        children: [OK("left"), (0, dK.jsxs)("div", {
+          className: qK()("CodeEditorCentre", {
+            HoldsWorld: [...DK.top, ...DK.bottom].some((KK => KK.ids.includes("worldView")))
           }),
-          children: [Nh("top"), (0, gh.jsx)("div", {
+          children: [OK("top"), (0, dK.jsx)("div", {
             className: "CodeEditorCentreRow",
-            children: Vh
-          }), Nh("bottom")]
-        }), Nh("right"), mh && (0, gh.jsx)(WB, {
-          drag: mh
-        }), nh.map((hh => (0, pb.createPortal)(oh(hh).content, Qh(hh), hh)))]
+            children: aK
+          }), OK("bottom")]
+        }), OK("right"), uK && (0, dK.jsx)(ji, {
+          drag: uK
+        }), WK.map((KK => (0, bw.createPortal)(UK(KK).content, HK(KK), KK)))]
       })
     }
 
-    function YB(hh) {
+    function Ni(KK) {
       let {
-        label: bh,
-        hint: Bh
-      } = hh;
-      return (0, gh.jsxs)("span", {
+        label: wK,
+        hint: iK
+      } = KK;
+      return (0, dK.jsxs)("span", {
         className: "CodeEditorOptionText",
-        children: [(0, gh.jsx)("span", {
-          children: bh
-        }), (0, gh.jsx)("span", {
+        children: [(0, dK.jsx)("span", {
+          children: wK
+        }), (0, dK.jsx)("span", {
           className: "CodeEditorOptionHint",
-          children: Bh
+          children: iK
         })]
       })
     }
 
-    function QB(hh) {
+    function bi(KK) {
       let {
-        label: bh,
-        hint: Bh,
-        checked: xh,
-        onChange: Vh
-      } = hh;
-      return (0, gh.jsxs)("label", {
+        label: wK,
+        hint: iK,
+        checked: pK,
+        onChange: aK
+      } = KK;
+      return (0, dK.jsxs)("label", {
         className: "CodeEditorMoreOptionsRow CodeEditorOptionSwitch",
-        children: [(0, gh.jsx)(YB, {
-          label: bh,
-          hint: Bh
-        }), (0, gh.jsx)(Cb.c, {
-          checked: xh,
-          onChange: hh => {
-            Vh(hh.target.checked)
+        children: [(0, dK.jsx)(Ni, {
+          label: wK,
+          hint: iK
+        }), (0, dK.jsx)(Iw.d, {
+          checked: pK,
+          onChange: KK => {
+            aK(KK.target.checked)
           }
         })]
       })
     }
 
-    function LB(hh) {
+    function Ci(KK) {
       let {
-        setting: bh,
-        label: Bh,
-        hint: xh
-      } = hh;
-      const [Vh, kh] = (0, Qb.v)(bh);
-      return (0, gh.jsx)(QB, {
-        label: Bh,
-        hint: xh,
-        checked: Vh,
-        onChange: kh
+        setting: wK,
+        label: iK,
+        hint: pK
+      } = KK;
+      const [aK, AK] = (0, hw.w)(wK);
+      return (0, dK.jsx)(bi, {
+        label: iK,
+        hint: pK,
+        checked: aK,
+        onChange: AK
       })
     }
 
-    function pB() {
+    function Di() {
       const {
-        t: hh
-      } = (0, Ch.D)(), bh = (0, lb.b)(), Bh = (0, lb.f)();
-      return bh ? (0, gh.jsx)(gh.Fragment, {
-        children: ["logs", "errors"].map((xh => {
-          var Vh;
-          const kh = mb.m[xh],
-            Oh = bh.state.rules.find((hh => hh.key === kh));
-          return Oh ? (0, gh.jsx)(QB, {
-            label: hh("logs" === xh ? "codeEditorConsole:logsInChat" : "codeEditorConsole:errorsInChat"),
-            hint: hh("codeEditorConsole:inChatHint"),
-            checked: null !== (Vh = Bh.get(kh)) && void 0 !== Vh ? Vh : !0 === Oh.value,
-            onChange: hh => {
-              Bh.hold(kh, hh, bh.send({
+        t: KK
+      } = (0, gK.C)(), wK = (0, gw.e)(), iK = (0, gw.g)();
+      return wK ? (0, dK.jsx)(dK.Fragment, {
+        children: ["logs", "errors"].map((pK => {
+          var aK;
+          const AK = Yw.s[pK],
+            XK = wK.state.rules.find((KK => KK.key === AK));
+          return XK ? (0, dK.jsx)(bi, {
+            label: KK("logs" === pK ? "codeEditorConsole:logsInChat" : "codeEditorConsole:errorsInChat"),
+            hint: KK("codeEditorConsole:inChatHint"),
+            checked: null !== (aK = iK.get(AK)) && void 0 !== aK ? aK : !0 === XK.value,
+            onChange: KK => {
+              iK.hold(AK, KK, wK.send({
                 type: "setRule",
-                key: kh,
-                value: hh
-              }, `rule:${kh}`))
+                key: AK,
+                value: KK
+              }, `rule:${AK}`))
             }
-          }, kh) : null
+          }, AK) : null
         }))
       }) : null
     }
 
-    function dB() {
+    function Ji() {
       const {
-        t: hh
-      } = (0, Ch.D)(), {
-        reset: bh
-      } = lB();
-      return bh ? (0, gh.jsxs)("div", {
+        t: KK
+      } = (0, gK.C)(), {
+        reset: wK
+      } = Ii();
+      return wK ? (0, dK.jsxs)("div", {
         className: "CodeEditorMoreOptionsRow",
-        children: [(0, gh.jsx)(YB, {
-          label: hh("codeEditorPanels:panelLayout"),
-          hint: hh("codeEditorPanels:panelLayoutHint")
-        }), (0, gh.jsx)(fh.f, {
+        children: [(0, dK.jsx)(Ni, {
+          label: KK("codeEditorPanels:panelLayout"),
+          hint: KK("codeEditorPanels:panelLayoutHint")
+        }), (0, dK.jsx)(RK.h, {
           className: "CodeEditorButton",
-          onClick: bh,
-          children: hh("codeEditorPanels:resetLayout")
+          onClick: wK,
+          children: KK("codeEditorPanels:resetLayout")
         })]
       }) : null
     }
 
-    function IB(hh) {
+    function Mi(KK) {
       let {
-        engine: bh,
-        onSetEngine: Bh,
-        aiHints: xh,
-        isWorldCode: Vh,
-        variation: kh
-      } = hh;
+        engine: wK,
+        onSetEngine: iK,
+        aiHints: pK,
+        isWorldCode: aK,
+        variation: AK
+      } = KK;
       const {
-        t: Oh
-      } = (0, Ch.D)(), [vh] = (0, Qb.v)(Qb.h), {
-        answer: Zh,
-        hasPlayer: Rh
-      } = (0, Yb.d)(ib.h);
-      return (0, gh.jsxs)("div", {
+        t: XK
+      } = (0, gK.C)(), [VK] = (0, hw.w)(hw.h), {
+        answer: rK,
+        hasPlayer: QK
+      } = (0, Hw.i)(Lw.m);
+      return (0, dK.jsxs)("div", {
         className: "CodeEditorMoreOptions",
-        children: [(0, gh.jsx)(hb.e, {
-          children: Oh("codeEditor:moreOptions")
-        }), bh && (0, gh.jsx)(QB, {
-          label: Oh("codeEditorEngine:toggle"),
-          hint: Oh("codeEditorEngine:toggleHint"),
-          checked: "ses" === bh,
-          onChange: hh => {
-            Bh(hh ? "ses" : "quickjs")
+        children: [(0, dK.jsx)(Kw.d, {
+          children: XK("codeEditor:moreOptions")
+        }), wK && (0, dK.jsx)(bi, {
+          label: XK("codeEditorEngine:toggle"),
+          hint: XK("codeEditorEngine:toggleHint"),
+          checked: "ses" === wK,
+          onChange: KK => {
+            iK(KK ? "ses" : "quickjs")
           }
-        }), xh && (0, gh.jsx)(QB, {
-          label: Oh("codeEditorAiHints:toggle"),
-          hint: Oh("codeEditorAiHints:toggleHint"),
-          checked: xh.shown,
-          onChange: xh.setShown
-        }), xh && Rh && (0, gh.jsx)(QB, {
-          label: Oh("aiHelperSafetyCheck:toggle"),
-          hint: Oh("aiHelperSafetyCheck:toggleHint"),
-          checked: !0 === Zh,
-          onChange: Lb.f
-        }), xh && Qb.h.canChange && (0, gh.jsx)(QB, {
-          label: Oh("codeEditorAiKeySafetyCheck:toggle"),
-          hint: Oh("codeEditorAiKeySafetyCheck:toggleHint"),
-          checked: vh,
-          onChange: Lb.c
-        }), (0, gh.jsx)(LB, {
-          setting: Qb.k,
-          label: Oh("codeEditorConsole:errorNotes"),
-          hint: Oh("codeEditorConsole:errorNotesHint")
-        }), (0, gh.jsx)(LB, {
-          setting: Qb.p,
-          label: Oh("codeEditorConsole:logNotes"),
-          hint: Oh("codeEditorConsole:logNotesHint")
-        }), Vh && (0, gh.jsx)(LB, {
-          setting: Qb.t,
-          label: Oh("codeEditorWhatRan:toggle"),
-          hint: Oh("codeEditorWhatRan:toggleHint")
-        }), (0, gh.jsx)(pB, {}), (0, gh.jsx)(dB, {}), kh && (0, gh.jsxs)("div", {
+        }), pK && (0, dK.jsx)(bi, {
+          label: XK("codeEditorAiHints:toggle"),
+          hint: XK("codeEditorAiHints:toggleHint"),
+          checked: pK.shown,
+          onChange: pK.setShown
+        }), pK && QK && (0, dK.jsx)(bi, {
+          label: XK("aiHelperSafetyCheck:toggle"),
+          hint: XK("aiHelperSafetyCheck:toggleHint"),
+          checked: !0 === rK,
+          onChange: Nw.e
+        }), pK && hw.h.canChange && (0, dK.jsx)(bi, {
+          label: XK("codeEditorAiKeySafetyCheck:toggle"),
+          hint: XK("codeEditorAiKeySafetyCheck:toggleHint"),
+          checked: VK,
+          onChange: Nw.b
+        }), (0, dK.jsx)(Ci, {
+          setting: hw.m,
+          label: XK("codeEditorConsole:errorNotes"),
+          hint: XK("codeEditorConsole:errorNotesHint")
+        }), (0, dK.jsx)(Ci, {
+          setting: hw.q,
+          label: XK("codeEditorConsole:logNotes"),
+          hint: XK("codeEditorConsole:logNotesHint")
+        }), aK && (0, dK.jsx)(Ci, {
+          setting: hw.u,
+          label: XK("codeEditorWhatRan:toggle"),
+          hint: XK("codeEditorWhatRan:toggleHint")
+        }), (0, dK.jsx)(Di, {}), (0, dK.jsx)(Ji, {}), AK && (0, dK.jsxs)("div", {
           className: "CodeEditorMoreOptionsRow",
-          children: [(0, gh.jsx)(wb.e, {
+          children: [(0, dK.jsx)(qw.h, {
             label: "codeEditor:variationLabel",
-            children: (0, gh.jsx)(ob.b, {
+            children: (0, dK.jsx)(Uw.d, {
               className: "CodeEditorVariationInput",
               maxLength: 32,
-              defaultValue: kh.name,
-              onValueChange: kh.setName,
-              onEnter: kh.reload
+              defaultValue: AK.name,
+              onValueChange: AK.setName,
+              onEnter: AK.reload
             })
-          }), (0, gh.jsx)(fh.G, {
+          }), (0, dK.jsx)(RK.C, {
             className: "CodeEditorButton",
-            onClick: kh.reload,
-            children: Oh("codeEditor:reloadAsVariation")
+            onClick: AK.reload,
+            children: XK("codeEditor:reloadAsVariation")
           })]
         })]
       })
     }
-    var JB = Bh(1815),
-      SB = Bh(39538),
-      aB = Bh(39541);
+    var Oi = iK(1862),
+      di = iK(39565),
+      fi = iK(39573);
 
-    function NB(hh) {
+    function ei(KK) {
       let {
-        close: bh
-      } = hh;
+        close: wK
+      } = KK;
       const {
-        t: Bh
-      } = (0, Ch.D)(), xh = [{
-        name: Bh("codeEditor:welcomeTutorial"),
+        t: iK
+      } = (0, gK.C)(), pK = [{
+        name: iK("codeEditor:welcomeTutorial"),
         tutorial: "welcome"
       }, {
-        name: Bh("codeEditor:docsOverviewTutorial"),
+        name: iK("codeEditor:docsOverviewTutorial"),
         tutorial: "docsOverview"
       }, {
-        name: Bh("codeEditorAiTutorial:tutorialName"),
+        name: iK("codeEditorAiTutorial:tutorialName"),
         tutorial: "aiHelperOverview"
       }];
-      return (0, gh.jsxs)("div", {
+      return (0, dK.jsxs)("div", {
         className: "PromptGenericPopup CodeEditorTutorialsPopup",
-        children: [(0, gh.jsx)(hb.e, {
-          children: Bh("codeEditor:tutorialsTitle")
-        }), (0, gh.jsx)("div", {
+        children: [(0, dK.jsx)(Kw.d, {
+          children: iK("codeEditor:tutorialsTitle")
+        }), (0, dK.jsx)("div", {
           className: "CodeEditorTutorialsList",
-          children: xh.map((hh => (0, gh.jsx)(fh.c, {
+          children: pK.map((KK => (0, dK.jsx)(RK.f, {
             className: "CodeEditorTutorialsListButton",
             onClick: () => {
-              bh(), (0, aB.N)(hh.tutorial)
+              wK(), (0, fi.P)(KK.tutorial)
             },
-            children: hh.name
-          }, hh.tutorial)))
+            children: KK.name
+          }, KK.tutorial)))
         })]
       })
     }
-    var gB = Bh(34);
+    var oi = iK(36);
 
-    function FB() {
+    function Fi() {
       const {
-        t: hh
-      } = (0, Ch.D)();
-      return (0, gh.jsxs)("div", {
+        t: KK
+      } = (0, gK.C)();
+      return (0, dK.jsxs)("div", {
         className: "WinterGameJamDescription",
-        children: [(0, gh.jsx)("p", {
-          children: hh("winterGameJam:enter")
-        }), (0, gh.jsx)("p", {
-          children: hh("winterGameJam:prize")
+        children: [(0, dK.jsx)("p", {
+          children: KK("winterGameJam:enter")
+        }), (0, dK.jsx)("p", {
+          children: KK("winterGameJam:prize")
         })]
       })
     }
-    const sB = "winterGameJamPopupShown",
-      qB = ["welcome", "docsOverview", "aiHelperOverview"];
+    const Zi = "winterGameJamPopupShown",
+      xi = ["welcome", "docsOverview", "aiHelperOverview"];
 
-    function zB(hh) {
+    function yi(KK) {
       let {
-        onExport: bh
-      } = hh;
+        onExport: wK
+      } = KK;
       const {
-        t: Bh
-      } = (0, Ch.D)(), Vh = (0, xh.useRef)(null), kh = (0, xh.useRef)(bh);
-      kh.current = bh;
-      const Oh = () => {
-        gB.e.setItem(sB, !0), Vh.current = function(hh) {
+        t: iK
+      } = (0, gK.C)(), aK = (0, pK.useRef)(null), AK = (0, pK.useRef)(wK);
+      AK.current = wK;
+      const XK = () => {
+        oi.f.setItem(Zi, !0), aK.current = function(KK) {
           let {
-            onPublish: bh
-          } = hh;
-          return ah.NotificationProvider.showCustomPopup({
-            body: hh => (0, gh.jsx)(Sh.l, {
+            onPublish: wK
+          } = KK;
+          return MK.NotificationProvider.showCustomPopup({
+            body: KK => (0, dK.jsx)(JK.j, {
               className: "WinterGameJamPopup",
               title: "winterGameJam:title",
-              subtitle: (0, gh.jsx)(FB, {}),
+              subtitle: (0, dK.jsx)(Fi, {}),
               confirm: {
                 text: "winterGameJam:publish",
                 onClick: () => {
-                  hh(), bh()
+                  KK(), wK()
                 }
               }
             }),
             unlockPointerKey: "winterGameJam",
-            middleScreenPopupContainerClassName: eh.c
+            middleScreenPopupContainerClassName: zK.b
           })
         }({
           onPublish: () => {
-            kh.current("Holiday")
+            AK.current("Holiday")
           }
         })
       };
-      return (0, xh.useEffect)((() => {
-        const hh = () => {
-          !0 === gB.e.getItem(sB) || qB.some((hh => null !== (0, aB.p)(hh))) || ah.NotificationProvider.hasPopup() || Oh()
+      return (0, pK.useEffect)((() => {
+        const KK = () => {
+          !0 === oi.f.getItem(Zi) || xi.some((KK => null !== (0, fi.r)(KK))) || MK.NotificationProvider.hasPopup() || XK()
         };
-        let bh = setTimeout(hh, 0);
-        const Bh = () => {
-            clearTimeout(bh), bh = setTimeout(hh, 0)
+        let wK = setTimeout(KK, 0);
+        const iK = () => {
+            clearTimeout(wK), wK = setTimeout(KK, 0)
           },
-          xh = (0, aB.R)(Bh),
-          kh = ah.NotificationProvider.subscribePopupChanges(Bh);
+          pK = (0, fi.Q)(iK),
+          AK = MK.NotificationProvider.subscribePopupChanges(iK);
         return () => {
-          var hh;
-          clearTimeout(bh), xh(), kh(), null === (hh = Vh.current) || void 0 === hh || hh.tearDownNotification()
+          var KK;
+          clearTimeout(wK), pK(), AK(), null === (KK = aK.current) || void 0 === KK || KK.tearDownNotification()
         }
-      }), []), (0, gh.jsxs)(fh.c, {
+      }), []), (0, dK.jsxs)(RK.f, {
         className: "CodeEditorButton WinterGameJamButton",
-        ariaLabel: Bh("winterGameJam:button"),
-        onClick: Oh,
-        children: [(0, gh.jsx)(Jh.b, {
+        ariaLabel: iK("winterGameJam:button"),
+        onClick: XK,
+        children: [(0, dK.jsx)(DK.b, {
           name: "snowflake"
-        }), (0, gh.jsx)("span", {
+        }), (0, dK.jsx)("span", {
           className: "WinterGameJamButtonLabel",
-          children: Bh("winterGameJam:button")
+          children: iK("winterGameJam:button")
         })]
       })
     }
-    var cB = Bh(757),
-      DB = Bh(2601),
-      jB = Bh(42773),
-      eB = Bh(3770);
-    const GB = (0, xh.forwardRef)((function(hh, bh) {
+    var zi = iK(732),
+      Si = iK(2713),
+      mi = iK(42758),
+      Ti = iK(3886);
+    const Gi = (0, pK.forwardRef)((function(KK, wK) {
       let {
-        value: Bh,
-        onChange: xh,
-        onSubmit: Vh,
-        placeholder: kh,
-        maxLength: Oh,
-        rows: vh = 2,
-        allowNewLines: Zh = !1,
-        onKeyDown: Rh,
-        before: nh
-      } = hh;
+        value: iK,
+        onChange: pK,
+        onSubmit: aK,
+        placeholder: AK,
+        maxLength: XK,
+        rows: VK = 2,
+        allowNewLines: rK = !1,
+        onKeyDown: QK,
+        before: WK
+      } = KK;
       const {
-        t: oh
-      } = (0, Ch.D)(), Wh = "" !== Bh.trim(), Th = () => {
-        Wh && Vh()
+        t: UK
+      } = (0, gK.C)(), vK = "" !== iK.trim(), sK = () => {
+        vK && aK()
       };
-      return (0, gh.jsxs)("div", {
+      return (0, dK.jsxs)("div", {
         className: "PanelPromptInputRow",
-        children: [nh, (0, gh.jsx)("textarea", {
-          ref: bh,
+        children: [WK, (0, dK.jsx)("textarea", {
+          ref: wK,
           className: "PanelPromptInput",
-          value: Bh,
-          maxLength: Oh,
-          rows: vh,
-          placeholder: kh,
+          value: iK,
+          maxLength: XK,
+          rows: VK,
+          placeholder: AK,
           spellCheck: !1,
           autoComplete: "off",
-          onChange: hh => {
-            xh(Zh ? hh.target.value : hh.target.value.replace(/\r?\n/g, " "))
+          onChange: KK => {
+            pK(rK ? KK.target.value : KK.target.value.replace(/\r?\n/g, " "))
           },
-          onKeyDown: hh => {
-            hh.nativeEvent.isComposing || 229 === hh.nativeEvent.keyCode ? hh.stopPropagation() : "Escape" !== hh.key && (hh.stopPropagation(), null === Rh || void 0 === Rh || Rh(hh), hh.defaultPrevented || "Enter" !== hh.key || Zh && hh.shiftKey || (hh.preventDefault(), Th()))
+          onKeyDown: KK => {
+            KK.nativeEvent.isComposing || 229 === KK.nativeEvent.keyCode ? KK.stopPropagation() : "Escape" !== KK.key && (KK.stopPropagation(), null === QK || void 0 === QK || QK(KK), KK.defaultPrevented || "Enter" !== KK.key || rK && KK.shiftKey || (KK.preventDefault(), sK()))
           }
-        }), (0, gh.jsx)(fh.c, {
+        }), (0, dK.jsx)(RK.f, {
           className: "PanelPromptSend",
-          disabled: !Wh,
-          onClick: Th,
-          ariaLabel: oh("codeEditorPanels:send"),
-          children: (0, gh.jsx)(Jh.b, {
+          disabled: !vK,
+          onClick: sK,
+          ariaLabel: UK("codeEditorPanels:send"),
+          children: (0, dK.jsx)(DK.b, {
             name: "arrow-up"
           })
         })]
       })
     }));
 
-    function yB(hh) {
+    function Ei(KK) {
       let {
-        inputRef: bh
-      } = hh;
+        inputRef: wK
+      } = KK;
       const {
-        t: Bh
-      } = (0, Ch.D)(), {
-        messages: Vh,
-        reportedPlayers: kh,
-        channel: Oh
-      } = (0, eB.n)(), [vh, Zh] = (0, xh.useState)(""), Rh = (0, xh.useRef)({
+        t: iK
+      } = (0, gK.C)(), {
+        messages: aK,
+        reportedPlayers: AK,
+        channel: XK
+      } = (0, Ti.l)(), [VK, rK] = (0, pK.useState)(""), QK = (0, pK.useRef)({
         stepsBack: 0,
         text: ""
       });
-      return (0, gh.jsxs)("div", {
+      return (0, dK.jsxs)("div", {
         className: "CodeEditorChatPanel",
         "data-replay-redact": !0,
-        children: [(0, gh.jsx)("div", {
+        children: [(0, dK.jsx)("div", {
           className: "CodeEditorChatHeader",
           "data-panel-drag": !0,
-          children: (0, gh.jsx)("span", {
+          children: (0, dK.jsx)("span", {
             className: "CodeEditorChatTitle",
-            children: Bh("codeEditorChat:title")
+            children: iK("codeEditorChat:title")
           })
-        }), 0 === Vh.length ? (0, gh.jsx)("div", {
+        }), 0 === aK.length ? (0, dK.jsx)("div", {
           className: "CodeEditorChatEmpty",
-          children: Bh("codeEditorChat:empty")
-        }) : (0, gh.jsx)("div", {
+          children: iK("codeEditorChat:empty")
+        }) : (0, dK.jsx)("div", {
           className: "ChatMessages CodeEditorChatMessages",
-          children: (0, gh.jsx)(jB.b, {
-            messages: Vh,
-            reportedPlayers: kh
+          children: (0, dK.jsx)(mi.d, {
+            messages: aK,
+            reportedPlayers: AK
           })
-        }), (0, gh.jsx)(GB, {
-          ref: bh,
-          value: vh,
-          onChange: Zh,
+        }), (0, dK.jsx)(Gi, {
+          ref: wK,
+          value: VK,
+          onChange: rK,
           onSubmit: () => {
-            (0, eB.m)(vh), Zh(""), Rh.current = {
+            (0, Ti.k)(VK), rK(""), QK.current = {
               stepsBack: 0,
               text: ""
             }
           },
-          maxLength: Ih.pc,
+          maxLength: CK.tc,
           rows: 1,
-          placeholder: Oh ? Bh("touchOnly" === (0, cB.b)() ? "codeEditorChat:channelPlaceholderTouch" : "codeEditorChat:channelPlaceholder", {
-            channel: Oh.channelName
-          }) : Bh("codeEditorChat:placeholder"),
-          before: Oh && (0, gh.jsx)("button", {
+          placeholder: XK ? iK("touchOnly" === (0, zi.b)() ? "codeEditorChat:channelPlaceholderTouch" : "codeEditorChat:channelPlaceholder", {
+            channel: XK.channelName
+          }) : iK("codeEditorChat:placeholder"),
+          before: XK && (0, dK.jsx)("button", {
             type: "button",
             className: "CodeEditorChatChannel",
             style: {
-              backgroundColor: Oh.elementBgColor
+              backgroundColor: XK.elementBgColor
             },
             onClick: () => {
-              eB.b.selectNextChannel(), bh.current.focus()
+              Ti.d.selectNextChannel(), wK.current.focus()
             },
-            children: (0, gh.jsx)(DB.c, {
-              text: Oh.elementContent
+            children: (0, dK.jsx)(Si.b, {
+              text: XK.elementContent
             })
           }),
-          onKeyDown: hh => {
-            const bh = vh === Rh.current.text;
-            if ("ArrowUp" !== hh.key && "ArrowDown" !== hh.key || !bh && "" !== vh) "Tab" === hh.key && !hh.shiftKey && Oh && (hh.preventDefault(), eB.b.selectNextChannel());
+          onKeyDown: KK => {
+            const wK = VK === QK.current.text;
+            if ("ArrowUp" !== KK.key && "ArrowDown" !== KK.key || !wK && "" !== VK) "Tab" === KK.key && !KK.shiftKey && XK && (KK.preventDefault(), Ti.d.selectNextChannel());
             else {
-              hh.preventDefault();
-              const Bh = bh ? Rh.current.stepsBack : 0;
-              Rh.current = (0, eB.i)(Bh + ("ArrowUp" === hh.key ? 1 : -1)), Zh(Rh.current.text)
+              KK.preventDefault();
+              const iK = wK ? QK.current.stepsBack : 0;
+              QK.current = (0, Ti.i)(iK + ("ArrowUp" === KK.key ? 1 : -1)), rK(QK.current.text)
             }
           }
         })]
       })
     }
-    var PB = Bh(19),
-      rB = Bh(2607),
-      UB = Bh(1594);
-    class AB {
-      constructor(hh, bh, Bh) {
-        this.measure = hh, this.apply = bh, this.now = Bh, this.last = null, this.resizedAt = -1 / 0, this.resizing = !1, this.stretchedAt = null
+    var ki = iK(26),
+      li = iK(2720),
+      ni = iK(1616);
+    class Bi {
+      constructor(KK, wK, iK) {
+        this.measure = KK, this.apply = wK, this.now = iK, this.last = null, this.resizedAt = -1 / 0, this.resizing = !1, this.stretchedAt = null
       }
       get rect() {
-        var hh, bh;
-        return null !== (hh = null === (bh = this.last) || void 0 === bh ? void 0 : bh.rect) && void 0 !== hh ? hh : null
+        var KK, wK;
+        return null !== (KK = null === (wK = this.last) || void 0 === wK ? void 0 : wK.rect) && void 0 !== KK ? KK : null
       }
       sync() {
-        const hh = function(hh) {
-          const bh = Math.round(hh.left),
-            Bh = Math.round(hh.top);
+        const KK = function(KK) {
+          const wK = Math.round(KK.left),
+            iK = Math.round(KK.top);
           return {
-            left: bh,
-            top: Bh,
-            width: Math.round(hh.right) - bh,
-            height: Math.round(hh.bottom) - Bh
+            left: wK,
+            top: iK,
+            width: Math.round(KK.right) - wK,
+            height: Math.round(KK.bottom) - iK
           }
         }(this.measure());
-        if (hh.width <= 0 || hh.height <= 0) return;
-        const bh = this.now(),
-          Bh = this.last;
-        let xh = {
-          width: hh.width,
-          height: hh.height
+        if (KK.width <= 0 || KK.height <= 0) return;
+        const wK = this.now(),
+          iK = this.last;
+        let pK = {
+          width: KK.width,
+          height: KK.height
         };
-        null === Bh || hh.width === Bh.rect.width && hh.height === Bh.rect.height || (this.resizing = bh - this.resizedAt < 100, this.resizedAt = bh);
-        const Vh = null !== Bh && this.resizing && bh - this.resizedAt < 100 && (hh.width !== Bh.bufferSize.width || hh.height !== Bh.bufferSize.height);
-        Vh && (this.stretchedAt ??= bh), Vh && bh - this.stretchedAt < 250 ? xh = Bh.bufferSize : this.stretchedAt = null;
-        const kh = {
-          rect: hh,
-          bufferSize: xh
+        null === iK || KK.width === iK.rect.width && KK.height === iK.rect.height || (this.resizing = wK - this.resizedAt < 100, this.resizedAt = wK);
+        const aK = null !== iK && this.resizing && wK - this.resizedAt < 100 && (KK.width !== iK.bufferSize.width || KK.height !== iK.bufferSize.height);
+        aK && (this.stretchedAt ??= wK), aK && wK - this.stretchedAt < 250 ? pK = iK.bufferSize : this.stretchedAt = null;
+        const AK = {
+          rect: KK,
+          bufferSize: pK
         };
-        var Oh, vh;
-        null !== Bh && (vh = kh, (Oh = Bh).rect.left === vh.rect.left && Oh.rect.top === vh.rect.top && Oh.rect.width === vh.rect.width && Oh.rect.height === vh.rect.height && Oh.bufferSize.width === vh.bufferSize.width && Oh.bufferSize.height === vh.bufferSize.height) || (this.last = kh, this.apply(kh))
+        var XK, VK;
+        null !== iK && (VK = AK, (XK = iK).rect.left === VK.rect.left && XK.rect.top === VK.rect.top && XK.rect.width === VK.rect.width && XK.rect.height === VK.rect.height && XK.bufferSize.width === VK.bufferSize.width && XK.bufferSize.height === VK.bufferSize.height) || (this.last = AK, this.apply(AK))
       }
       stop() {
         null !== this.last && (this.last = null, this.apply(null))
       }
     }
 
-    function MB(hh) {
+    function Kp(KK) {
       const {
-        style: bh
+        style: wK
       } = document.documentElement;
-      for (const [Bh, xh] of [
-          ["--worldViewLeft", null === hh || void 0 === hh ? void 0 : hh.left],
-          ["--worldViewTop", null === hh || void 0 === hh ? void 0 : hh.top],
-          ["--worldViewWidth", null === hh || void 0 === hh ? void 0 : hh.width],
-          ["--worldViewHeight", null === hh || void 0 === hh ? void 0 : hh.height]
-        ]) void 0 === xh ? bh.removeProperty(Bh) : bh.setProperty(Bh, `${xh}px`)
+      for (const [iK, pK] of [
+          ["--worldViewLeft", null === KK || void 0 === KK ? void 0 : KK.left],
+          ["--worldViewTop", null === KK || void 0 === KK ? void 0 : KK.top],
+          ["--worldViewWidth", null === KK || void 0 === KK ? void 0 : KK.width],
+          ["--worldViewHeight", null === KK || void 0 === KK ? void 0 : KK.height]
+        ]) void 0 === pK ? wK.removeProperty(iK) : wK.setProperty(iK, `${pK}px`)
     }
-    var EB = Bh(1578);
+    var wp = iK(1610);
 
-    function uB(hh) {
-      return (0, EB.u)().some((bh => bh !== hh))
-    }
-
-    function hx(hh, bh) {
-      return hh.map((hh => bh ? String(hh) : hh.toFixed(1))).join(", ")
+    function ip(KK) {
+      return (0, wp.q)().some((wK => wK !== KK))
     }
 
-    function bx(hh) {
+    function pp(KK, wK) {
+      return KK.map((KK => wK ? String(KK) : KK.toFixed(1))).join(", ")
+    }
+
+    function ap(KK) {
       let {
-        freeCamera: bh,
-        picking: Bh,
-        hovered: Vh
-      } = hh;
+        freeCamera: wK,
+        picking: iK,
+        hovered: aK
+      } = KK;
       const {
-        t: kh
-      } = (0, Ch.D)(), Oh = (0, xh.useRef)(null), Zh = (0, xh.useRef)(null);
-      return (0, xh.useEffect)((() => {
-        const hh = (hh, bh) => {
-            hh.textContent !== bh && (hh.textContent = bh)
+        t: AK
+      } = (0, gK.C)(), XK = (0, pK.useRef)(null), rK = (0, pK.useRef)(null);
+      return (0, pK.useEffect)((() => {
+        const KK = (KK, wK) => {
+            KK.textContent !== wK && (KK.textContent = wK)
           },
-          Bh = () => {
-            const Bh = bh ? vh.gameBridge.lookup("freeCameraPos", null) : null;
-            hh(Oh.current, hx(null !== Bh && void 0 !== Bh ? Bh : vh.gameBridge.lookup("localPos", null), !1));
-            const xh = vh.gameBridge.lookup("targetedBlockPos", null);
-            hh(Zh.current, xh ? hx(xh, !0) : "-")
+          iK = () => {
+            const iK = wK ? VK.gameBridge.lookup("freeCameraPos", null) : null;
+            KK(XK.current, pp(null !== iK && void 0 !== iK ? iK : VK.gameBridge.lookup("localPos", null), !1));
+            const pK = VK.gameBridge.lookup("targetedBlockPos", null);
+            KK(rK.current, pK ? pp(pK, !0) : "-")
           };
-        return Bh(), (0, UB.Gb)(Bh)
-      }), [bh]), (0, gh.jsxs)("div", {
+        return iK(), (0, ni.lb)(iK)
+      }), [wK]), (0, dK.jsxs)("div", {
         className: "WorldPanelCoordinates",
-        children: [(0, gh.jsx)("span", {
+        children: [(0, dK.jsx)("span", {
           className: "WorldPanelCoordsLabel",
-          children: kh(bh ? "codeEditorWorld:camera" : "codeEditorWorld:position")
-        }), (0, gh.jsx)("span", {
-          ref: Oh
-        }), (0, gh.jsx)("span", {
+          children: AK(wK ? "codeEditorWorld:camera" : "codeEditorWorld:position")
+        }), (0, dK.jsx)("span", {
+          ref: XK
+        }), (0, dK.jsx)("span", {
           className: "WorldPanelCoordsLabel",
-          children: kh("codeEditorWorld:lookingAt")
-        }), (0, gh.jsx)("span", {
-          ref: Zh,
-          hidden: Bh
-        }), Bh && (0, gh.jsxs)(gh.Fragment, {
-          children: [(0, gh.jsx)("span", {
-            children: Vh ? hx(Vh.pos, !0) : "-"
-          }), Vh && (0, gh.jsx)("span", {
+          children: AK("codeEditorWorld:lookingAt")
+        }), (0, dK.jsx)("span", {
+          ref: rK,
+          hidden: iK
+        }), iK && (0, dK.jsxs)(dK.Fragment, {
+          children: [(0, dK.jsx)("span", {
+            children: aK ? pp(aK.pos, !0) : "-"
+          }), aK && (0, dK.jsx)("span", {
             className: "WorldPanelCoordsName",
-            children: Vh.name
+            children: aK.name
           })]
         })]
       })
     }
-    var Bx = Bh(43039),
-      xx = Bh(1943);
+    var Ap = iK(43034),
+      Xp = iK(1998);
 
-    function Vx(hh) {
-      const bh = hh.currentTarget.getBoundingClientRect();
+    function Vp(KK) {
+      const wK = KK.currentTarget.getBoundingClientRect();
       return {
-        x: (hh.clientX - bh.left) / bh.width,
-        y: (hh.clientY - bh.top) / bh.height
+        x: (KK.clientX - wK.left) / wK.width,
+        y: (KK.clientY - wK.top) / wK.height
       }
     }
 
-    function kx(hh) {
-      const [bh, Bh] = (0, xh.useState)(!1), [Vh, kh] = (0, xh.useState)(null), Oh = (0, xh.useRef)(null);
-      (0, xh.useEffect)((() => {
-        if (!bh) return;
-        let hh = null,
-          Bh = null,
-          xh = 1 / 0;
-        const Vh = (0, UB.Cb)((bh => {
-          xh += bh;
-          const Vh = Oh.current;
-          if (Vh === Bh && xh < 100) return;
-          Bh = Vh, xh = 0;
-          const Zh = Vh && vh.gameBridge.lookup("blockAtViewPoint", Vh);
-          var Rh, nh;
-          (Rh = Zh) === (nh = hh) || null !== Rh && null !== nh && Rh.name === nh.name && (0, Bx.i)(Rh.pos, nh.pos) && (0, Bx.i)(Rh.normal, nh.normal) || (hh = Zh, kh(Zh), vh.gameBridge.send("setBlockHighlight", Zh))
+    function rp(KK) {
+      const [wK, iK] = (0, pK.useState)(!1), [aK, AK] = (0, pK.useState)(null), XK = (0, pK.useRef)(null);
+      (0, pK.useEffect)((() => {
+        if (!wK) return;
+        let KK = null,
+          iK = null,
+          pK = 1 / 0;
+        const aK = (0, ni.fb)((wK => {
+          pK += wK;
+          const aK = XK.current;
+          if (aK === iK && pK < 100) return;
+          iK = aK, pK = 0;
+          const rK = aK && VK.gameBridge.lookup("blockAtViewPoint", aK);
+          var QK, WK;
+          (QK = rK) === (WK = KK) || null !== QK && null !== WK && QK.name === WK.name && (0, Ap.h)(QK.pos, WK.pos) && (0, Ap.h)(QK.normal, WK.normal) || (KK = rK, AK(rK), VK.gameBridge.send("setBlockHighlight", rK))
         }));
         return () => {
-          Vh(), null !== hh && vh.gameBridge.send("setBlockHighlight", null), kh(null)
+          aK(), null !== KK && VK.gameBridge.send("setBlockHighlight", null), AK(null)
         }
-      }), [bh]);
-      const Zh = (0, xh.useCallback)((() => {
-        Bh(!1)
+      }), [wK]);
+      const rK = (0, pK.useCallback)((() => {
+        iK(!1)
       }), []);
-      XB(bh, Zh);
-      const Rh = xh => {
-          if (!bh) return;
-          const Vh = vh.gameBridge.lookup("blockAtViewPoint", Vx(xh));
-          null !== Vh && (Bh(!1), hh(Vh.pos))
+      ui(wK, rK);
+      const QK = pK => {
+          if (!wK) return;
+          const aK = VK.gameBridge.lookup("blockAtViewPoint", Vp(pK));
+          null !== aK && (iK(!1), KK(aK.pos))
         },
-        nh = bh ? (0, xx.f)(Rh, "pointerup") : null,
-        oh = {
-          onPointerDown: hh => {
-            null === nh || void 0 === nh || nh.onPointerDown(hh)
+        WK = wK ? (0, Xp.g)(QK, "pointerup") : null,
+        UK = {
+          onPointerDown: KK => {
+            null === WK || void 0 === WK || WK.onPointerDown(KK)
           },
-          onPointerMove: hh => {
-            Oh.current = Vx(hh)
+          onPointerMove: KK => {
+            XK.current = Vp(KK)
           },
           onPointerLeave: () => {
-            Oh.current = null
+            XK.current = null
           },
-          onPointerUp: null === nh || void 0 === nh ? void 0 : nh.onPointerUp,
-          onClick: hh => {
-            "pointerType" in hh.nativeEvent && "touch" === hh.nativeEvent.pointerType || Rh(hh)
+          onPointerUp: null === WK || void 0 === WK ? void 0 : WK.onPointerUp,
+          onClick: KK => {
+            "pointerType" in KK.nativeEvent && "touch" === KK.nativeEvent.pointerType || QK(KK)
           }
         };
       return {
-        picking: bh,
-        setPicking: Bh,
-        hovered: Vh,
-        slotHandlers: oh
+        picking: wK,
+        setPicking: iK,
+        hovered: aK,
+        slotHandlers: UK
       }
     }
 
-    function Ox(hh) {
-      vh.gameBridge.send("setFreeCameraMovesFly", hh)
+    function Qp(KK) {
+      VK.gameBridge.send("setFreeCameraMovesFly", KK)
     }
 
-    function vx(hh) {
+    function Wp(KK) {
       let {
-        shown: bh,
-        inView: Bh,
-        setShown: Vh,
-        canInsertCode: vh,
-        unlock: Zh
-      } = hh;
+        shown: wK,
+        inView: iK,
+        setShown: aK,
+        canInsertCode: VK,
+        unlock: rK
+      } = KK;
       const {
-        t: Rh
-      } = (0, Ch.D)(), {
-        isTouchScreen: oh
-      } = (0, PB.m)(["isTouchScreen"]), Wh = (0, xh.useRef)(null), Th = (0, xh.useCallback)((() => {
-        var hh;
-        null === (hh = Wh.current.closest(".CodeEditorBg").querySelector(".cm-content")) || void 0 === hh || hh.focus()
+        t: QK
+      } = (0, gK.C)(), {
+        isTouchScreen: UK
+      } = (0, ki.t)(["isTouchScreen"]), vK = (0, pK.useRef)(null), sK = (0, pK.useCallback)((() => {
+        var KK;
+        null === (KK = vK.current.closest(".CodeEditorBg").querySelector(".cm-content")) || void 0 === KK || KK.focus()
       }), []), {
-        control: Hh,
-        take: Xh,
-        release: Kh,
-        blocked: mh
-      } = function(hh, bh) {
-        const [Bh, Vh] = (0, xh.useState)("none"), kh = (0, xh.useRef)("none"), [vh, Zh] = (0, xh.useState)(!1), Rh = hh => {
-          kh.current = hh, Vh(hh)
-        }, nh = (0, xh.useCallback)((() => {
-          const Bh = kh.current;
-          "none" !== Bh && (Rh("none"), (0, EB.C)(bh.request), "mouse" === Bh && hh())
-        }), [hh, bh]), oh = (0, xh.useCallback)((hh => {
-          uB(bh.request) ? Zh(!0) : (Rh("mouse" === hh && "touchOnly" !== (0, cB.b)() ? "mouse" : "touch"), (0, EB.y)(bh.request))
-        }), [bh]);
-        return (0, Oh.h)("pointerLockUpdate", (hh => {
-          hh && "touch" === kh.current && "touchOnly" !== (0, cB.b)() ? Rh("mouse") : hh || "mouse" !== kh.current || nh()
-        })), (0, xh.useEffect)((() => {
-          if (!vh) return;
-          const hh = () => {
-            uB(bh.request) || Zh(!1)
+        control: jK,
+        take: cK,
+        release: PK,
+        blocked: uK
+      } = function(KK, wK) {
+        const [iK, aK] = (0, pK.useState)("none"), AK = (0, pK.useRef)("none"), [VK, rK] = (0, pK.useState)(!1), QK = KK => {
+          AK.current = KK, aK(KK)
+        }, WK = (0, pK.useCallback)((() => {
+          const iK = AK.current;
+          "none" !== iK && (QK("none"), (0, wp.w)(wK.request), "mouse" === iK && KK())
+        }), [KK, wK]), UK = (0, pK.useCallback)((KK => {
+          ip(wK.request) ? rK(!0) : (QK("mouse" === KK && "touchOnly" !== (0, zi.b)() ? "mouse" : "touch"), (0, wp.s)(wK.request))
+        }), [wK]);
+        return (0, XK.f)("pointerLockUpdate", (KK => {
+          KK && "touch" === AK.current && "touchOnly" !== (0, zi.b)() ? QK("mouse") : KK || "mouse" !== AK.current || WK()
+        })), (0, pK.useEffect)((() => {
+          if (!VK) return;
+          const KK = () => {
+            ip(wK.request) || rK(!1)
           };
-          return hh(), (0, EB.n)(hh)
-        }), [vh, bh]), XB("none" !== Bh, nh), (0, xh.useEffect)((() => {
-          if ("none" === Bh) return;
-          const hh = hh => {
-            (0, fB.j)(hh.target) && nh()
+          return KK(), (0, wp.n)(KK)
+        }), [VK, wK]), ui("none" !== iK, WK), (0, pK.useEffect)((() => {
+          if ("none" === iK) return;
+          const KK = KK => {
+            (0, Pi.f)(KK.target) && WK()
           };
-          return document.addEventListener("focusin", hh), () => {
-            document.removeEventListener("focusin", hh)
+          return document.addEventListener("focusin", KK), () => {
+            document.removeEventListener("focusin", KK)
           }
-        }), [Bh, nh]), (0, xh.useEffect)((() => (document.addEventListener("pointerlockerror", nh), () => {
-          document.removeEventListener("pointerlockerror", nh)
-        })), [nh]), (0, xh.useEffect)((() => () => {
-          "none" !== kh.current && bh.wanted() && (0, EB.C)(bh.request)
-        }), [bh]), {
-          control: Bh,
-          take: oh,
-          release: nh,
-          blocked: vh
+        }), [iK, WK]), (0, pK.useEffect)((() => (document.addEventListener("pointerlockerror", WK), () => {
+          document.removeEventListener("pointerlockerror", WK)
+        })), [WK]), (0, pK.useEffect)((() => () => {
+          "none" !== AK.current && wK.wanted() && (0, wp.w)(wK.request)
+        }), [wK]), {
+          control: iK,
+          take: UK,
+          release: WK,
+          blocked: VK
         }
-      }(Th, Zh), wh = (0, db.k)(Ib.g);
-      (0, xh.useEffect)((() => {
-        "touch" !== Hh || "shown" !== bh || wh ? "none" === Hh && "expanded" === bh && Vh("shown") : Vh("expanded")
-      }), [Hh, wh]),
-      function(hh, bh, Bh) {
-        const Vh = (0, xh.useRef)(bh);
-        Vh.current = bh;
-        const kh = (0, xh.useRef)(null);
-        (0, xh.useLayoutEffect)((() => {
-          if (!Bh) return;
-          const bh = new AB((() => hh.current.getBoundingClientRect()), (hh => {
-            var bh;
-            "none" !== Vh.current && MB(null !== (bh = null === hh || void 0 === hh ? void 0 : hh.rect) && void 0 !== bh ? bh : null), (0, UB.Jb)().setGameView(hh)
+      }(sK, rK), YK = (0, Cw.l)(Dw.i);
+      (0, pK.useEffect)((() => {
+        "touch" !== jK || "shown" !== wK || YK ? "none" === jK && "expanded" === wK && aK("shown") : aK("expanded")
+      }), [jK, YK]),
+      function(KK, wK, iK) {
+        const aK = (0, pK.useRef)(wK);
+        aK.current = wK;
+        const AK = (0, pK.useRef)(null);
+        (0, pK.useLayoutEffect)((() => {
+          if (!iK) return;
+          const wK = new Bi((() => KK.current.getBoundingClientRect()), (KK => {
+            var wK;
+            "none" !== aK.current && Kp(null !== (wK = null === KK || void 0 === KK ? void 0 : KK.rect) && void 0 !== wK ? wK : null), (0, ni.sb)().setGameView(KK)
           }), (() => performance.now()));
-          kh.current = bh, bh.sync();
-          const xh = (0, UB.yb)((() => {
-            bh.sync()
+          AK.current = wK, wK.sync();
+          const pK = (0, ni.eb)((() => {
+            wK.sync()
           }));
           return () => {
-            xh(), PB.d.set({
+            pK(), ki.e.set({
               worldPanelHud: null
-            }), bh.stop(), kh.current = null
+            }), wK.stop(), AK.current = null
           }
-        }), [hh, Bh]), (0, xh.useLayoutEffect)((() => {
-          const hh = kh.current;
-          hh && (hh.sync(), MB("none" === bh ? null : hh.rect), PB.d.set({
-            worldPanelHud: bh
+        }), [KK, iK]), (0, pK.useLayoutEffect)((() => {
+          const KK = AK.current;
+          KK && (KK.sync(), Kp("none" === wK ? null : KK.rect), ki.e.set({
+            worldPanelHud: wK
           }))
-        }), [bh, Bh])
-      }(Wh, "touch" === Hh ? "touchControls" : "none", Bh), (0, xh.useEffect)((() => {
-        Bh || Kh()
-      }), [Bh, Kh]);
+        }), [wK, iK])
+      }(vK, "touch" === jK ? "touchControls" : "none", iK), (0, pK.useEffect)((() => {
+        iK || PK()
+      }), [iK, PK]);
       const {
-        picking: ih,
-        setPicking: Yh,
-        hovered: Qh,
+        picking: IK,
+        setPicking: LK,
+        hovered: HK,
         slotHandlers: {
-          onPointerDown: Lh,
-          ...ph
+          onPointerDown: hK,
+          ...NK
         }
-      } = kx((hh => {
-        kh.i.OW("CodeEditorInsertText", {
-          text: `[${hh.join(", ")}]`,
-          focus: !oh
-        }), (0, Ib.g)() && Vh("hidden")
-      })), dh = function() {
+      } = rp((KK => {
+        AK.m.OU("CodeEditorInsertText", {
+          text: `[${KK.join(", ")}]`,
+          focus: !UK
+        }), (0, Dw.i)() && aK("hidden")
+      })), bK = function() {
         const {
-          allowed: hh,
-          movesFly: bh
-        } = (0, nh.m)("freeCamera"), Bh = (0, xh.useRef)(bh), Vh = (0, xh.useRef)(bh);
-        return Vh.current !== bh && (Vh.current = bh, Bh.current = bh), (0, xh.useEffect)((() => () => {
-          Bh.current && Ox(!1)
+          allowed: KK,
+          movesFly: wK
+        } = (0, WK.k)("freeCamera"), iK = (0, pK.useRef)(wK), aK = (0, pK.useRef)(wK);
+        return aK.current !== wK && (aK.current = wK, iK.current = wK), (0, pK.useEffect)((() => () => {
+          iK.current && Qp(!1)
         }), []), {
-          allowed: hh,
-          on: bh,
+          allowed: KK,
+          on: wK,
           toggle: () => {
-            Bh.current = !bh, Ox(!bh)
+            iK.current = !wK, Qp(!wK)
           }
         }
-      }(), Ih = (0, th.h)("hideCoordinates"), Sh = (0, nh.m)("localPlayerAlive"), ah = !Sh || mh;
-      (0, xh.useEffect)((() => {
-        Sh || Kh()
-      }), [Sh, Kh]), (0, xh.useEffect)((() => {
-        !ah && vh && Bh || Yh(!1)
-      }), [ah, vh, Bh, Yh]);
-      const Nh = dh.on ? fh.l : fh.c,
-        Fh = ih ? fh.l : fh.c;
-      return (0, gh.jsxs)("div", {
+      }(), CK = (0, tK.h)("hideCoordinates"), JK = (0, WK.k)("localPlayerAlive"), MK = !JK || uK;
+      (0, pK.useEffect)((() => {
+        JK || PK()
+      }), [JK, PK]), (0, pK.useEffect)((() => {
+        !MK && VK && iK || LK(!1)
+      }), [MK, VK, iK, LK]);
+      const OK = bK.on ? RK.k : RK.f,
+        fK = IK ? RK.k : RK.f;
+      return (0, dK.jsxs)("div", {
         className: "WorldPanel",
-        children: [(0, gh.jsxs)("div", {
+        children: [(0, dK.jsxs)("div", {
           className: "WorldPanelHeader",
           "data-panel-drag": !0,
-          children: [(0, gh.jsx)("span", {
+          children: [(0, dK.jsx)("span", {
             className: "WorldPanelTitle",
-            children: Rh("codeEditorWorld:title")
-          }), "touch" === Hh && !wh && (0, gh.jsx)(fh.c, {
+            children: QK("codeEditorWorld:title")
+          }), "touch" === jK && !YK && (0, dK.jsx)(RK.f, {
             className: "WorldPanelButton",
-            onClick: Kh,
-            children: Rh("codeEditorWorld:backToCode")
-          }), !ah && dh.allowed && !oh && (0, gh.jsx)(JB.f, {
-            tooltipInner: Rh("codeEditorWorld:freeCameraTooltip"),
+            onClick: PK,
+            children: QK("codeEditorWorld:backToCode")
+          }), !MK && bK.allowed && !UK && (0, dK.jsx)(Oi.d, {
+            tooltipInner: QK("codeEditorWorld:freeCameraTooltip"),
             hoverOnly: !0,
-            children: (0, gh.jsx)(Nh, {
+            children: (0, dK.jsx)(OK, {
               className: "WorldPanelButton",
-              ariaPressed: dh.on,
-              ariaLabel: Rh("codeEditorWorld:freeCamera"),
-              onClick: dh.toggle,
-              children: (0, gh.jsx)(Jh.b, {
+              ariaPressed: bK.on,
+              ariaLabel: QK("codeEditorWorld:freeCamera"),
+              onClick: bK.toggle,
+              children: (0, dK.jsx)(DK.b, {
                 name: "video"
               })
             })
-          }), !ah && vh && (0, gh.jsx)(JB.f, {
-            tooltipInner: Rh("codeEditorWorld:pickTooltip"),
+          }), !MK && VK && (0, dK.jsx)(Oi.d, {
+            tooltipInner: QK("codeEditorWorld:pickTooltip"),
             hoverOnly: !0,
-            children: (0, gh.jsxs)(Fh, {
+            children: (0, dK.jsxs)(fK, {
               className: "WorldPanelButton",
-              ariaPressed: ih,
+              ariaPressed: IK,
               onClick: () => {
-                Kh(), Yh(!ih)
+                PK(), LK(!IK)
               },
-              children: [(0, gh.jsx)(Jh.b, {
+              children: [(0, dK.jsx)(DK.b, {
                 name: "crosshairs"
-              }), Rh("codeEditorWorld:pick")]
+              }), QK("codeEditorWorld:pick")]
             })
           })]
-        }), !Ih && (0, gh.jsx)(bx, {
-          freeCamera: dh.on,
-          picking: ih,
-          hovered: Qh
-        }), (0, gh.jsxs)("div", {
-          ref: Wh,
-          className: lh()("WorldPanelSlot", {
-            TouchControl: "touch" === Hh,
-            Picking: ih
+        }), !CK && (0, dK.jsx)(ap, {
+          freeCamera: bK.on,
+          picking: IK,
+          hovered: HK
+        }), (0, dK.jsxs)("div", {
+          ref: vK,
+          className: qK()("WorldPanelSlot", {
+            TouchControl: "touch" === jK,
+            Picking: IK
           }),
-          onPointerDown: hh => {
-            0 !== hh.button || ah || ih || Xh(hh.pointerType), Lh(hh)
+          onPointerDown: KK => {
+            0 !== KK.button || MK || IK || cK(KK.pointerType), hK(KK)
           },
-          ...ph,
-          children: [!ah && !ih && (0, gh.jsx)("div", {
+          ...NK,
+          children: [!MK && !IK && (0, dK.jsx)("div", {
             className: "WorldPanelCrosshair",
             children: "+"
-          }), !ah && "touch" !== Hh && (0, gh.jsxs)("div", {
+          }), !MK && "touch" !== jK && (0, dK.jsxs)("div", {
             className: "WorldPanelHint",
-            children: [ih && Rh(oh ? "codeEditorWorld:tapToPick" : "codeEditorWorld:clickToPick"), !ih && "none" === Hh && !dh.on && Rh(oh ? "codeEditorWorld:tapToPlay" : "codeEditorWorld:clickToPlay"), !ih && "none" === Hh && dh.on && Rh("codeEditorWorld:clickToFly"), "mouse" === Hh && (0, gh.jsxs)(gh.Fragment, {
-              children: [(0, gh.jsx)(rB.e, {
+            children: [IK && QK(UK ? "codeEditorWorld:tapToPick" : "codeEditorWorld:clickToPick"), !IK && "none" === jK && !bK.on && QK(UK ? "codeEditorWorld:tapToPlay" : "codeEditorWorld:clickToPlay"), !IK && "none" === jK && bK.on && QK("codeEditorWorld:clickToFly"), "mouse" === jK && (0, dK.jsxs)(dK.Fragment, {
+              children: [(0, dK.jsx)(li.c, {
                 noaAction: "OpenLobbyLeaderboard"
-              }), Rh("codeEditorWorld:backToCode")]
+              }), QK("codeEditorWorld:backToCode")]
             })]
-          }), ah && (0, gh.jsxs)("div", {
+          }), MK && (0, dK.jsxs)("div", {
             className: "WorldPanelWaiting",
-            children: [(0, gh.jsx)("span", {
-              children: Rh(Sh ? "codeEditorWorld:gameWaiting" : "codeEditorWorld:died")
-            }), (0, gh.jsx)(fh.c, {
-              onClick: tB.k,
-              children: Rh("codeEditorWorld:toGame")
+            children: [(0, dK.jsx)("span", {
+              children: QK(JK ? "codeEditorWorld:gameWaiting" : "codeEditorWorld:died")
+            }), (0, dK.jsx)(RK.f, {
+              onClick: ci.g,
+              children: QK("codeEditorWorld:toGame")
             })]
           })]
         })]
       })
     }
-    var Zx = Bh(5662),
-      Rx = Bh(5441),
-      nx = Bh(43045),
-      ox = Bh(43051);
+    var Up = iK(5819),
+      vp = iK(5614),
+      sp = iK(43036),
+      jp = iK(43042);
 
-    function Wx(hh) {
-      return "notStarted" === hh.verdict || "failed" === hh.verdict || "notRun" === hh.verdict
+    function tp(KK) {
+      return "notStarted" === KK.verdict || "failed" === KK.verdict || "notRun" === KK.verdict
     }
 
-    function Tx(hh, bh) {
-      return "pending" === bh.verdict ? hh("codeEditorConsole:blockRunPending", {
-        n: bh.id
-      }) : "failed" === bh.verdict ? hh("codeEditorConsole:blockRunFailed", {
-        n: bh.id
-      }) : "notRun" === bh.verdict ? void 0 === bh.reason ? hh("codeEditorConsole:blockRunNotRun", {
-        n: bh.id
-      }) : hh("codeEditorConsole:blockRunNotRunBecause", {
-        n: bh.id,
-        reason: bh.reason
-      }) : hh("codeEditorConsole:blockRunRan", {
-        n: bh.id
+    function Rp(KK, wK) {
+      return "pending" === wK.verdict ? KK("codeEditorConsole:blockRunPending", {
+        n: wK.id
+      }) : "failed" === wK.verdict ? KK("codeEditorConsole:blockRunFailed", {
+        n: wK.id
+      }) : "notRun" === wK.verdict ? void 0 === wK.reason ? KK("codeEditorConsole:blockRunNotRun", {
+        n: wK.id
+      }) : KK("codeEditorConsole:blockRunNotRunBecause", {
+        n: wK.id,
+        reason: wK.reason
+      }) : KK("codeEditorConsole:blockRunRan", {
+        n: wK.id
       })
     }
 
-    function Hx(hh, bh) {
-      return "pending" === bh.verdict ? hh("codeEditorConsole:runPending", {
-        n: bh.id
-      }) : Wx(bh) ? hh("failed" === bh.verdict ? "codeEditorConsole:runFailed" : "codeEditorConsole:runNotStarted", {
-        n: bh.id
-      }) : "unchanged" === bh.verdict ? hh("codeEditorConsole:runUnchanged", {
-        n: bh.id
-      }) : bh.callbacks.length > 0 ? hh("codeEditorConsole:runRunning", {
-        n: bh.id,
-        callbacks: bh.callbacks.join(", ")
-      }) : hh("codeEditorConsole:runRunningNoCallbacks", {
-        n: bh.id
+    function cp(KK, wK) {
+      return "pending" === wK.verdict ? KK("codeEditorConsole:runPending", {
+        n: wK.id
+      }) : tp(wK) ? KK("failed" === wK.verdict ? "codeEditorConsole:runFailed" : "codeEditorConsole:runNotStarted", {
+        n: wK.id
+      }) : "unchanged" === wK.verdict ? KK("codeEditorConsole:runUnchanged", {
+        n: wK.id
+      }) : wK.callbacks.length > 0 ? KK("codeEditorConsole:runRunning", {
+        n: wK.id,
+        callbacks: wK.callbacks.join(", ")
+      }) : KK("codeEditorConsole:runRunningNoCallbacks", {
+        n: wK.id
       })
     }
-    const tx = (0, xh.memo)((function(hh) {
+    const Pp = (0, pK.memo)((function(KK) {
       let {
-        entry: bh,
-        goToLine: Bh
-      } = hh;
+        entry: wK,
+        goToLine: iK
+      } = KK;
       const {
-        t: Vh
-      } = (0, Ch.D)(), [kh, Oh] = (0, xh.useState)(!1), vh = (0, mb.k)(bh.kind), {
-        location: Zh
-      } = bh;
-      return (0, gh.jsxs)("div", {
-        className: lh()("ConsoleRow", {
-          ConsoleRowError: vh,
-          ConsoleRowNotice: "notice" === bh.kind,
-          ConsoleRowResult: "result" === bh.kind
+        t: aK
+      } = (0, gK.C)(), [AK, XK] = (0, pK.useState)(!1), VK = (0, Yw.o)(wK.kind), {
+        location: rK
+      } = wK;
+      return (0, dK.jsxs)("div", {
+        className: qK()("ConsoleRow", {
+          ConsoleRowError: VK,
+          ConsoleRowNotice: "notice" === wK.kind,
+          ConsoleRowResult: "result" === wK.kind
         }),
-        children: [(0, gh.jsxs)("div", {
+        children: [(0, dK.jsxs)("div", {
           className: "ConsoleRowMain",
-          children: [void 0 !== bh.callback && (0, gh.jsx)("span", {
+          children: [void 0 !== wK.callback && (0, dK.jsx)("span", {
             className: "ConsoleRowCallback",
-            children: bh.callback
-          }), (0, gh.jsx)("span", {
+            children: wK.callback
+          }), (0, dK.jsx)("span", {
             className: "ConsoleRowText",
-            children: vh ? (0, nx.e)(bh.text, void 0, void 0 === bh.callback).text : bh.text
-          }), bh.count > 1 && (0, gh.jsxs)("span", {
+            children: VK ? (0, sp.e)(wK.text, void 0, void 0 === wK.callback).text : wK.text
+          }), wK.count > 1 && (0, dK.jsxs)("span", {
             className: "ConsoleRowCount",
-            "aria-label": Vh("codeEditorConsole:repeats", {
-              count: bh.count
+            "aria-label": aK("codeEditorConsole:repeats", {
+              count: wK.count
             }),
-            children: ["\xd7", bh.count]
-          }), Zh && (0, gh.jsx)("button", {
+            children: ["\xd7", wK.count]
+          }), rK && (0, dK.jsx)("button", {
             type: "button",
             className: "ConsoleRowLine",
-            "aria-label": bh.codeBlock ? Vh("codeEditorConsole:goToBlockLine", {
-              line: Zh.line
-            }) : Vh("codeEditorConsole:goToLine", {
-              path: Zh.path,
-              line: Zh.line
+            "aria-label": wK.codeBlock ? aK("codeEditorConsole:goToBlockLine", {
+              line: rK.line
+            }) : aK("codeEditorConsole:goToLine", {
+              path: rK.path,
+              line: rK.line
             }),
             onClick: () => {
-              Bh(Zh)
+              iK(rK)
             },
-            children: bh.codeBlock ? Vh("codeEditorConsole:blockLine", {
-              line: Zh.line
-            }) : `${Zh.path}:${Zh.line}`
-          }), vh && (0, gh.jsx)("button", {
+            children: wK.codeBlock ? aK("codeEditorConsole:blockLine", {
+              line: rK.line
+            }) : `${rK.path}:${rK.line}`
+          }), VK && (0, dK.jsx)("button", {
             type: "button",
             className: "ConsoleRowDetails",
-            "aria-expanded": kh,
+            "aria-expanded": AK,
             onClick: () => {
-              Oh(!kh)
+              XK(!AK)
             },
-            children: Vh(kh ? "codeEditorConsole:hideDetails" : "codeEditorConsole:showDetails")
+            children: aK(AK ? "codeEditorConsole:hideDetails" : "codeEditorConsole:showDetails")
           })]
-        }), kh && (0, gh.jsx)("pre", {
+        }), AK && (0, dK.jsx)("pre", {
           className: "ConsoleRowRaw",
-          children: bh.text
+          children: wK.text
         })]
       })
     }));
 
-    function fx(hh) {
-      var bh;
+    function Yp(KK) {
+      var wK;
       let {
-        state: Bh,
-        filter: Vh,
-        codeBlock: kh,
-        goToLine: Oh
-      } = hh;
+        state: iK,
+        filter: aK,
+        codeBlock: AK,
+        goToLine: XK
+      } = KK;
       const {
-        t: vh
-      } = (0, Ch.D)(), Zh = (0, xh.useRef)(null), Rh = (0, xh.useRef)(!0), nh = (0, xh.useRef)(0);
-      (0, xh.useLayoutEffect)((() => {
-        const hh = Zh.current;
-        Rh.current && (hh.scrollTop = hh.scrollHeight)
-      }), [Bh.entries, Bh.runs, Vh]), (0, xh.useEffect)((() => {
-        const hh = Zh.current,
-          bh = new ResizeObserver((() => {
-            Rh.current && (hh.scrollTop = hh.scrollHeight)
+        t: VK
+      } = (0, gK.C)(), rK = (0, pK.useRef)(null), QK = (0, pK.useRef)(!0), WK = (0, pK.useRef)(0);
+      (0, pK.useLayoutEffect)((() => {
+        const KK = rK.current;
+        QK.current && (KK.scrollTop = KK.scrollHeight)
+      }), [iK.entries, iK.runs, aK]), (0, pK.useEffect)((() => {
+        const KK = rK.current,
+          wK = new ResizeObserver((() => {
+            QK.current && (KK.scrollTop = KK.scrollHeight)
           }));
-        return bh.observe(hh), () => {
-          bh.disconnect()
+        return wK.observe(KK), () => {
+          wK.disconnect()
         }
       }), []);
-      const oh = new Map;
-      for (const xh of Bh.entries) {
-        if (!(0, ox.d)(xh, Vh)) continue;
-        const hh = oh.get(xh.runId);
-        hh ? hh.push(xh) : oh.set(xh.runId, [xh])
+      const UK = new Map;
+      for (const pK of iK.entries) {
+        if (!(0, jp.d)(pK, aK)) continue;
+        const KK = UK.get(pK.runId);
+        KK ? KK.push(pK) : UK.set(pK.runId, [pK])
       }
-      const Wh = hh => (0, gh.jsx)(tx, {
-        entry: hh,
-        goToLine: Oh
-      }, hh.id);
-      return (0, gh.jsx)("div", {
+      const vK = KK => (0, dK.jsx)(Pp, {
+        entry: KK,
+        goToLine: XK
+      }, KK.id);
+      return (0, dK.jsx)("div", {
         className: "ConsoleListView",
-        children: (0, gh.jsxs)("div", {
-          ref: Zh,
+        children: (0, dK.jsxs)("div", {
+          ref: rK,
           className: "ConsoleList",
-          onScroll: hh => {
-            const bh = hh.currentTarget,
-              Bh = bh.scrollTop < nh.current;
-            nh.current = bh.scrollTop, Rh.current = bh.scrollHeight - bh.scrollTop - bh.clientHeight < 8 || Rh.current && !Bh
+          onScroll: KK => {
+            const wK = KK.currentTarget,
+              iK = wK.scrollTop < WK.current;
+            WK.current = wK.scrollTop, QK.current = wK.scrollHeight - wK.scrollTop - wK.clientHeight < 8 || QK.current && !iK
           },
-          children: [(null !== (bh = oh.get(0)) && void 0 !== bh ? bh : []).map(Wh), Bh.runs.map((hh => {
-            var bh;
-            return (0, gh.jsxs)(xh.Fragment, {
-              children: [(0, gh.jsx)("div", {
-                className: lh()("ConsoleRunDivider", {
-                  ConsoleRunFailed: Wx(hh)
+          children: [(null !== (wK = UK.get(0)) && void 0 !== wK ? wK : []).map(vK), iK.runs.map((KK => {
+            var wK;
+            return (0, dK.jsxs)(pK.Fragment, {
+              children: [(0, dK.jsx)("div", {
+                className: qK()("ConsoleRunDivider", {
+                  ConsoleRunFailed: tp(KK)
                 }),
-                children: kh ? Tx(vh, hh) : Hx(vh, hh)
-              }), (null !== (bh = oh.get(hh.id)) && void 0 !== bh ? bh : []).map(Wh)]
-            }, hh.id)
+                children: AK ? Rp(VK, KK) : cp(VK, KK)
+              }), (null !== (wK = UK.get(KK.id)) && void 0 !== wK ? wK : []).map(vK)]
+            }, KK.id)
           }))]
         })
       })
     }
 
-    function Xx(hh) {
+    function qp(KK) {
       let {
-        store: bh,
-        codeBlock: Bh,
-        run: Vh,
-        goToLine: kh
-      } = hh;
+        store: wK,
+        codeBlock: iK,
+        run: aK,
+        goToLine: AK
+      } = KK;
       const {
-        t: Oh
-      } = (0, Ch.D)(), vh = (0, Rx.e)(bh), [Zh, Rh] = (0, xh.useState)("all"), nh = 0 === vh.entries.length && 0 === vh.runs.length;
-      return (0, gh.jsxs)("div", {
+        t: XK
+      } = (0, gK.C)(), VK = (0, vp.d)(wK), [rK, QK] = (0, pK.useState)("all"), WK = 0 === VK.entries.length && 0 === VK.runs.length;
+      return (0, dK.jsxs)("div", {
         className: "CodeEditorConsolePanel",
         "data-replay-redact": !0,
-        children: [(0, gh.jsxs)("div", {
+        children: [(0, dK.jsxs)("div", {
           className: "CodeEditorConsoleHeader",
           "data-panel-drag": !0,
-          children: [(0, gh.jsx)("span", {
+          children: [(0, dK.jsx)("span", {
             className: "CodeEditorConsoleTitle",
-            children: Oh("codeEditorConsole:title")
-          }), Vh && (0, gh.jsx)(JB.f, {
-            tooltipInner: Oh(Bh ? "codeEditorConsole:blockRunTooltip" : "codeEditorConsole:runTooltip"),
+            children: XK("codeEditorConsole:title")
+          }), aK && (0, dK.jsx)(Oi.d, {
+            tooltipInner: XK(iK ? "codeEditorConsole:blockRunTooltip" : "codeEditorConsole:runTooltip"),
             hoverOnly: !0,
-            children: (0, gh.jsxs)(fh.l, {
+            children: (0, dK.jsxs)(RK.k, {
               className: "CodeEditorConsoleButton",
-              onClick: Vh,
-              children: [(0, gh.jsx)(Jh.b, {
+              onClick: aK,
+              children: [(0, dK.jsx)(DK.b, {
                 name: "play"
-              }), Oh("codeEditorConsole:run")]
+              }), XK("codeEditorConsole:run")]
             })
-          }), (0, gh.jsx)(JB.f, {
-            tooltipInner: Oh("codeEditorConsole:clearTooltip"),
+          }), (0, dK.jsx)(Oi.d, {
+            tooltipInner: XK("codeEditorConsole:clearTooltip"),
             hoverOnly: !0,
-            children: (0, gh.jsx)(fh.c, {
+            children: (0, dK.jsx)(RK.f, {
               className: "CodeEditorConsoleButton",
-              ariaLabel: Oh("codeEditorConsole:clear"),
+              ariaLabel: XK("codeEditorConsole:clear"),
               onClick: () => {
-                bh.clear()
+                wK.clear()
               },
-              children: (0, gh.jsx)(Jh.b, {
+              children: (0, dK.jsx)(DK.b, {
                 name: "trash-can"
               })
             })
           })]
-        }), (0, gh.jsx)("div", {
+        }), (0, dK.jsx)("div", {
           className: "CodeEditorConsoleFilters",
-          children: (0, gh.jsx)(Zx.d, {
+          children: (0, dK.jsx)(Up.e, {
             options: [{
               value: "all",
-              label: Oh("codeEditorConsole:filterAll")
+              label: XK("codeEditorConsole:filterAll")
             }, {
               value: "errors",
-              label: Oh("codeEditorConsole:filterErrors")
+              label: XK("codeEditorConsole:filterErrors")
             }, {
               value: "logs",
-              label: Oh("codeEditorConsole:filterLogs")
+              label: XK("codeEditorConsole:filterLogs")
             }],
-            value: Zh,
-            onChange: Rh,
-            ariaLabel: Oh("codeEditorConsole:filterLabel"),
+            value: rK,
+            onChange: QK,
+            ariaLabel: XK("codeEditorConsole:filterLabel"),
             keepsFocus: !0
           })
-        }), nh && (0, gh.jsx)("div", {
+        }), WK && (0, dK.jsx)("div", {
           className: "CodeEditorConsoleEmpty",
-          children: Oh(Vh ? Bh ? "codeEditorConsole:blockEmpty" : "codeEditorConsole:empty" : "codeEditorConsole:emptyViewOnly")
-        }), !nh && (0, gh.jsx)(fx, {
-          state: vh,
-          filter: Zh,
-          codeBlock: Bh,
-          goToLine: kh
+          children: XK(aK ? iK ? "codeEditorConsole:blockEmpty" : "codeEditorConsole:empty" : "codeEditorConsole:emptyViewOnly")
+        }), !WK && (0, dK.jsx)(Yp, {
+          state: VK,
+          filter: rK,
+          codeBlock: iK,
+          goToLine: AK
         })]
       })
     }
-    var Kx = Bh(43060);
+    var gp = iK(43045);
 
-    function mx(hh) {
+    function Ip(KK) {
       let {
-        store: bh,
-        codeBlock: Bh,
-        run: Vh,
-        goToLine: kh
-      } = hh;
-      const [Oh, vh] = (0, Qb.v)(Qb.j), Zh = null !== bh && Oh, Rh = (0, xh.useCallback)((() => {
-        vh(!0), rb("console")
-      }), [vh]), nh = (0, xh.useCallback)((() => {
-        vh(!1)
-      }), [vh]), oh = (0, xh.useCallback)((() => {
-        Oh ? nh() : Rh()
-      }), [Oh, nh, Rh]);
-      (0, xh.useEffect)((() => {
-        if (null !== bh) return function(hh, bh, Bh) {
-          var xh, Vh;
-          if (!bh) {
-            let hh = 0;
-            return Kx.d.subscribeErrors((bh => {
+        store: wK,
+        codeBlock: iK,
+        run: aK,
+        goToLine: AK
+      } = KK;
+      const [XK, VK] = (0, hw.w)(hw.l), rK = null !== wK && XK, QK = (0, pK.useCallback)((() => {
+        VK(!0), Ew("console")
+      }), [VK]), WK = (0, pK.useCallback)((() => {
+        VK(!1)
+      }), [VK]), UK = (0, pK.useCallback)((() => {
+        XK ? WK() : QK()
+      }), [XK, WK, QK]);
+      (0, pK.useEffect)((() => {
+        if (null !== wK) return function(KK, wK, iK) {
+          var pK, aK;
+          if (!wK) {
+            let KK = 0;
+            return gp.c.subscribeErrors((wK => {
               let {
-                mine: xh,
-                runId: Vh
-              } = bh;
-              xh && Vh !== hh && !(0, Ib.g)() && (hh = Vh, Bh())
+                mine: pK,
+                runId: aK
+              } = wK;
+              pK && aK !== KK && !(0, Dw.i)() && (KK = aK, iK())
             }))
           }
-          let kh = null !== (xh = null === (Vh = hh.getState().runs.at(-1)) || void 0 === Vh ? void 0 : Vh.id) && void 0 !== xh ? xh : 0;
-          return hh.subscribe((() => {
-            const bh = hh.getState().runs.at(-1);
-            "failed" !== (null === bh || void 0 === bh ? void 0 : bh.verdict) || bh.id === kh || (0, Ib.g)() || (kh = bh.id, Bh())
+          let AK = null !== (pK = null === (aK = KK.getState().runs.at(-1)) || void 0 === aK ? void 0 : aK.id) && void 0 !== pK ? pK : 0;
+          return KK.subscribe((() => {
+            const wK = KK.getState().runs.at(-1);
+            "failed" !== (null === wK || void 0 === wK ? void 0 : wK.verdict) || wK.id === AK || (0, Dw.i)() || (AK = wK.id, iK())
           }))
-        }(bh, Bh, Rh)
-      }), [bh, Bh, Rh]);
-      const Wh = (0, xh.useCallback)((hh => {
+        }(wK, iK, QK)
+      }), [wK, iK, QK]);
+      const vK = (0, pK.useCallback)((KK => {
         let {
-          path: bh,
-          line: Bh,
-          column: xh
-        } = hh;
-        kh(bh, Bh, void 0 === xh ? void 0 : xh - 1)
-      }), [kh]);
+          path: wK,
+          line: iK,
+          column: pK
+        } = KK;
+        AK(wK, iK, void 0 === pK ? void 0 : pK - 1)
+      }), [AK]);
       return {
-        shown: Zh,
-        toggle: oh,
-        close: nh,
-        render: () => bh && (0, gh.jsx)(Xx, {
-          store: bh,
-          codeBlock: Bh,
-          run: Vh,
-          goToLine: Wh
+        shown: rK,
+        toggle: UK,
+        close: WK,
+        render: () => wK && (0, dK.jsx)(qp, {
+          store: wK,
+          codeBlock: iK,
+          run: aK,
+          goToLine: vK
         })
       }
     }
-    var wx = Bh(3808),
-      lx = Bh(42746),
-      Cx = Bh(43078),
-      ix = Bh(43063),
-      Yx = Bh(43072);
+    var Lp = iK(3928),
+      Hp = iK(42725),
+      hp = iK(43062),
+      Np = iK(43052),
+      bp = iK(43059);
 
-    function Qx(hh) {
-      return hh.join(",")
+    function Cp(KK) {
+      return KK.join(",")
     }
-    const Lx = {
+    const Dp = {
       entries: [],
       runs: [],
       activity: null
     };
-    class px {
+    class Jp {
       constructor() {
-        this.state = Lx, this.nextRunId = 1, this.merger = new ix.e, this.listeners = new Set, this.getState = () => this.state, this.subscribe = hh => (this.listeners.add(hh), () => {
-          this.listeners.delete(hh)
+        this.state = Dp, this.nextRunId = 1, this.merger = new Np.d, this.listeners = new Set, this.getState = () => this.state, this.subscribe = KK => (this.listeners.add(KK), () => {
+          this.listeners.delete(KK)
         }), this.clear = () => {
           this.merger.forgetRepeats();
-          const hh = this.state.runs.at(-1);
+          const KK = this.state.runs.at(-1);
           this.setState({
             ...this.state,
             entries: [],
-            runs: this.state.runs.filter((bh => bh === hh || (0, ox.g)(bh)))
+            runs: this.state.runs.filter((wK => wK === KK || (0, jp.e)(wK)))
           })
         }
       }
-      startRun(hh) {
+      startRun(KK) {
         this.merger.forgetRepeats();
-        const bh = {
+        const wK = {
             id: this.nextRunId++,
-            startedAt: hh,
+            startedAt: KK,
             verdict: "pending",
             callbacks: [],
             mine: !0
           },
-          Bh = [...this.state.runs, bh],
-          xh = Bh.length > 50 ? Bh[0].id : null;
+          iK = [...this.state.runs, wK],
+          pK = iK.length > 50 ? iK[0].id : null;
         return this.setState({
           ...this.state,
-          runs: null === xh ? Bh : Bh.slice(1),
-          entries: null === xh ? this.state.entries : this.state.entries.filter((hh => hh.runId > xh))
-        }), bh
+          runs: null === pK ? iK : iK.slice(1),
+          entries: null === pK ? this.state.entries : this.state.entries.filter((KK => KK.runId > pK))
+        }), wK
       }
-      settle(hh, bh) {
-        const Bh = this.state.runs.find((bh => {
+      settle(KK, wK) {
+        const iK = this.state.runs.find((wK => {
           let {
-            id: Bh
-          } = bh;
-          return Bh === hh
+            id: iK
+          } = wK;
+          return iK === KK
         }));
-        Bh && (0, ox.g)(Bh) && this.setState({
+        iK && (0, jp.e)(iK) && this.setState({
           ...this.state,
-          runs: this.state.runs.map((hh => hh === Bh ? {
-            ...hh,
-            ...bh
-          } : hh))
+          runs: this.state.runs.map((KK => KK === iK ? {
+            ...KK,
+            ...wK
+          } : KK))
         })
       }
-      addLine(hh, bh, Bh) {
-        var xh, Vh, kh;
-        const Oh = null === (xh = bh.codeBlock) || void 0 === xh ? void 0 : xh.line,
-          vh = void 0 === Oh ? bh : {
-            ...bh,
+      addLine(KK, wK, iK) {
+        var pK, aK, AK;
+        const XK = null === (pK = wK.codeBlock) || void 0 === pK ? void 0 : pK.line,
+          VK = void 0 === XK ? wK : {
+            ...wK,
             location: {
-              path: Cx.d,
-              line: Oh
+              path: hp.e,
+              line: XK
             }
           },
-          Zh = null !== (Vh = null === (kh = this.state.runs.at(-1)) || void 0 === kh ? void 0 : kh.id) && void 0 !== Vh ? Vh : 0,
+          rK = null !== (aK = null === (AK = this.state.runs.at(-1)) || void 0 === AK ? void 0 : AK.id) && void 0 !== aK ? aK : 0,
           {
-            entries: Rh,
-            runs: nh
-          } = this.merger.add(this.state.entries, this.state.runs, vh, hh, Zh, Bh);
+            entries: QK,
+            runs: WK
+          } = this.merger.add(this.state.entries, this.state.runs, VK, KK, rK, iK);
         this.setState({
           ...this.state,
-          entries: Rh,
-          runs: nh
+          entries: QK,
+          runs: WK
         })
       }
-      setState(hh) {
-        this.state = hh;
-        for (const bh of this.listeners) bh()
+      setState(KK) {
+        this.state = KK;
+        for (const wK of this.listeners) wK()
       }
     }
-    const dx = new class {
-      constructor(hh) {
-        this.deps = hh, this.blocks = new Map, this.leaveArmed = !1, hh.source.subscribeChat((hh => {
-          this.addLine(hh)
-        })), hh.source.subscribeRuns((hh => {
-          this.settleRun(hh)
+    const Mp = new class {
+      constructor(KK) {
+        this.deps = KK, this.blocks = new Map, this.leaveArmed = !1, KK.source.subscribeChat((KK => {
+          this.addLine(KK)
+        })), KK.source.subscribeRuns((KK => {
+          this.settleRun(KK)
         }))
       }
-      forBlock(hh) {
-        return this.blockAt(hh)
+      forBlock(KK) {
+        return this.blockAt(KK)
       }
-      startRun(hh) {
-        const bh = this.blockAt(hh),
-          Bh = bh.startRun(this.deps.now());
+      startRun(KK) {
+        const wK = this.blockAt(KK),
+          iK = wK.startRun(this.deps.now());
         return this.deps.setTimeout((() => {
-          bh.settle(Bh.id, {
+          wK.settle(iK.id, {
             verdict: "notRun"
           })
-        }), Kx.c), Bh.id
+        }), gp.b), iK.id
       }
-      blockAt(hh) {
+      blockAt(KK) {
         this.armLeave();
-        const bh = Qx(hh);
-        let Bh = this.blocks.get(bh);
-        return Bh || (Bh = new px, this.blocks.set(bh, Bh)), Bh
+        const wK = Cp(KK);
+        let iK = this.blocks.get(wK);
+        return iK || (iK = new Jp, this.blocks.set(wK, iK)), iK
       }
       armLeave() {
         this.leaveArmed || (this.leaveArmed = !0, this.deps.onNextLeave((() => {
           this.leaveArmed = !1, this.blocks.clear()
         })))
       }
-      settleRun(hh) {
-        var bh;
-        null === (bh = this.blocks.get(Qx(hh.pos))) || void 0 === bh || bh.settle(hh.runId, {
-          verdict: hh.verdict,
-          ..."notRun" === hh.verdict && null !== hh.reason ? {
-            reason: hh.reason
+      settleRun(KK) {
+        var wK;
+        null === (wK = this.blocks.get(Cp(KK.pos))) || void 0 === wK || wK.settle(KK.runId, {
+          verdict: KK.verdict,
+          ..."notRun" === KK.verdict && null !== KK.reason ? {
+            reason: KK.reason
           } : {}
         })
       }
-      addLine(hh) {
+      addLine(KK) {
         let {
-          content: bh,
-          worldCodeOutput: Bh
-        } = hh;
-        var xh;
-        null !== Bh && void 0 !== Bh && Bh.codeBlock && (null === (xh = this.blocks.get(Qx(Bh.codeBlock.pos))) || void 0 === xh || xh.addLine((0, wx.e)(bh), Bh, this.deps.now()))
+          content: wK,
+          worldCodeOutput: iK
+        } = KK;
+        var pK;
+        null !== iK && void 0 !== iK && iK.codeBlock && (null === (pK = this.blocks.get(Cp(iK.codeBlock.pos))) || void 0 === pK || pK.addLine((0, Lp.i)(wK), iK, this.deps.now()))
       }
     }({
-      source: new Yx.d,
-      onNextLeave: lx.b,
+      source: new bp.e,
+      onNextLeave: Hp.b,
       now: Date.now,
-      setTimeout: (hh, bh) => {
-        window.setTimeout(hh, bh)
+      setTimeout: (KK, wK) => {
+        window.setTimeout(KK, wK)
       }
     });
 
-    function Ix(hh) {
+    function Op(KK) {
       let {
-        IW: bh,
-        setWorld: Bh,
-        toggleWorld: xh,
-        aiShown: Vh,
-        closeAi: kh
-      } = hh;
+        pv: wK,
+        setWorld: iK,
+        toggleWorld: pK,
+        aiShown: aK,
+        closeAi: AK
+      } = KK;
       const {
-        t: Oh
-      } = (0, Ch.D)(), vh = Vh ? "ai" : "hidden" !== bh ? "world" : "code", Zh = [{
+        t: XK
+      } = (0, gK.C)(), VK = aK ? "ai" : "hidden" !== wK ? "world" : "code", rK = [{
         value: "code",
-        label: Oh("codeEditorWorld:codePane")
+        label: XK("codeEditorWorld:codePane")
       }, {
         value: "world",
-        label: Oh("codeEditorWorld:title")
+        label: XK("codeEditorWorld:title")
       }];
-      Vh && Zh.push({
+      aK && rK.push({
         value: "ai",
-        label: Oh("codeEditorWorld:aiPane")
+        label: XK("codeEditorWorld:aiPane")
       });
-      return (0, gh.jsx)("div", {
+      return (0, dK.jsx)("div", {
         className: "CodeEditorPaneSwitch",
-        children: (0, gh.jsx)(Zx.d, {
-          options: Zh,
-          value: vh,
-          onChange: hh => {
-            "world" !== hh ? (Vh && kh(), Bh("hidden")) : "hidden" === bh ? xh() : kh()
+        children: (0, dK.jsx)(Up.e, {
+          options: rK,
+          value: VK,
+          onChange: KK => {
+            "world" !== KK ? (aK && AK(), iK("hidden")) : "hidden" === wK ? pK() : AK()
           },
-          ariaLabel: Oh("codeEditorWorld:panes"),
+          ariaLabel: XK("codeEditorWorld:panes"),
           keepsFocus: !0
         })
       })
     }
-    var Jx = Bh(1559),
-      Sx = Bh(2941);
+    var dp = iK(1591),
+      fp = iK(3060);
 
-    function ax(hh) {
+    function ep(KK) {
       let {
-        forceOpen: bh,
-        children: Bh
-      } = hh;
+        forceOpen: wK,
+        children: iK
+      } = KK;
       const {
-        t: Vh
-      } = (0, Ch.D)(), [kh, Oh] = (0, xh.useState)(!1), vh = kh || bh, Zh = (0, xh.useRef)(null), Rh = (0, xh.useRef)(null), nh = (0, xh.useCallback)((() => {
-        Oh(!1)
+        t: aK
+      } = (0, gK.C)(), [AK, XK] = (0, pK.useState)(!1), VK = AK || wK, rK = (0, pK.useRef)(null), QK = (0, pK.useRef)(null), WK = (0, pK.useCallback)((() => {
+        XK(!1)
       }), []);
-      return (0, Sx.c)(Zh, nh), XB(kh, nh), (0, Jx.t)("popup", Rh, nh, vh), (0, gh.jsxs)("div", {
-        ref: Zh,
+      return (0, fp.c)(rK, WK), ui(AK, WK), (0, dp.m)("popup", QK, WK, VK), (0, dK.jsxs)("div", {
+        ref: rK,
         className: "CodeEditorWindowsMenu",
-        children: [(0, gh.jsx)(JB.f, {
-          tooltipInner: Vh("codeEditorPanels:windowsTooltip"),
+        children: [(0, dK.jsx)(Oi.d, {
+          tooltipInner: aK("codeEditorPanels:windowsTooltip"),
           placement: "top",
-          hideTooltip: vh,
-          children: (0, gh.jsxs)(fh.G, {
+          hideTooltip: VK,
+          children: (0, dK.jsxs)(RK.C, {
             className: "CodeEditorButton",
-            ariaExpanded: vh,
+            ariaExpanded: VK,
             onClick: () => {
-              Oh(!kh)
+              XK(!AK)
             },
-            children: [Vh("codeEditorPanels:windows"), (0, gh.jsx)(Jh.b, {
+            children: [aK("codeEditorPanels:windows"), (0, dK.jsx)(DK.b, {
               name: "caret-up",
               className: "CodeEditorWindowsCaret"
             })]
           })
-        }), vh && (0, gh.jsx)(Th.c, {
+        }), VK && (0, dK.jsx)(sK.d, {
           level: 3,
           surface: "raised",
-          ref: Rh,
+          ref: QK,
           className: "CodeEditorWindowsList",
-          children: Bh
+          children: iK
         })]
       })
     }
-    const Nx = (0, xh.forwardRef)((function(hh, bh) {
+    const op = (0, pK.forwardRef)((function(KK, wK) {
       let {
-        id: Bh,
-        shown: xh,
-        toggle: Vh,
-        className: kh
-      } = hh;
+        id: iK,
+        shown: pK,
+        toggle: aK,
+        className: AK
+      } = KK;
       const {
-        t: Oh
-      } = (0, Ch.D)();
-      return (0, gh.jsxs)("label", {
-        ref: bh,
-        className: lh()("CodeEditorWindowEntry", kh),
+        t: XK
+      } = (0, gK.C)();
+      return (0, dK.jsxs)("label", {
+        ref: wK,
+        className: qK()("CodeEditorWindowEntry", AK),
         "data-pad-focusable": !0,
-        children: [(0, gh.jsx)(Jh.b, {
-          name: ab[Bh]
-        }), (0, gh.jsx)("span", {
+        children: [(0, dK.jsx)(DK.b, {
+          name: Ow[iK]
+        }), (0, dK.jsx)("span", {
           className: "CodeEditorWindowName",
-          children: Oh(Sb[Bh])
-        }), (0, gh.jsx)(Cb.c, {
-          checked: xh,
-          onChange: Vh
+          children: XK(Mw[iK])
+        }), (0, dK.jsx)(Iw.d, {
+          checked: pK,
+          onChange: aK
         })]
       })
     }));
-    var gx = Bh(7055),
-      Fx = Bh(6973),
-      sx = Bh(1334),
-      qx = Bh(1342),
-      zx = Bh(39554),
-      cx = Bh(39551);
-    const Dx = {
-        request: EB.e,
-        wanted: () => (0, qx.i)(sx.f.stack())
+    var Fp = iK(7225),
+      Zp = iK(7133),
+      xp = iK(1342),
+      yp = iK(1353),
+      zp = iK(39595),
+      Sp = iK(39588);
+    const mp = {
+        request: wp.b,
+        wanted: () => (0, yp.f)(xp.h.stack())
       },
-      jx = {
-        request: EB.f,
-        wanted: () => null !== sx.f.topDialog()
+      Tp = {
+        request: wp.e,
+        wanted: () => null !== xp.h.topDialog()
       };
-    var ex = Bh(1901);
+    var Gp = iK(1948);
 
-    function Gx() {
-      return (0, ex.i)({
+    function Ep() {
+      return (0, Gp.l)({
         byPlayer: !0
       }), !0
     }
 
-    function yx(hh, bh) {
-      const Bh = (0, xh.useRef)(bh);
-      Bh.current = bh, (0, xh.useEffect)((() => {
-        if (!hh) return;
-        const bh = hh => {
-          (0, fB.j)(hh.target) && !(0, fB.e)(hh) && (0, Kh.y)(hh.code) && (hh.stopPropagation(), hh.preventDefault(), function(hh) {
-            const bh = Bh => {
-              Bh.code === hh && ("keyup" === Bh.type ? (window.removeEventListener("keydown", bh, !0), window.removeEventListener("keyup", bh, !0)) : Bh.repeat && Bh.stopPropagation())
+    function kp(KK, wK) {
+      const iK = (0, pK.useRef)(wK);
+      iK.current = wK, (0, pK.useEffect)((() => {
+        if (!KK) return;
+        const wK = KK => {
+          (0, Pi.f)(KK.target) && !(0, Pi.b)(KK) && (0, PK.y)(KK.code) && (KK.stopPropagation(), KK.preventDefault(), function(KK) {
+            const wK = iK => {
+              iK.code === KK && ("keyup" === iK.type ? (window.removeEventListener("keydown", wK, !0), window.removeEventListener("keyup", wK, !0)) : iK.repeat && iK.stopPropagation())
             };
-            window.addEventListener("keydown", bh, !0), window.addEventListener("keyup", bh, !0)
-          }(hh.code), Bh.current())
+            window.addEventListener("keydown", wK, !0), window.addEventListener("keyup", wK, !0)
+          }(KK.code), iK.current())
         };
-        window.addEventListener("keydown", bh, !0);
-        const xh = (0, tB.d)(Gx);
+        window.addEventListener("keydown", wK, !0);
+        const pK = (0, ci.c)(Ep);
         return () => {
-          window.removeEventListener("keydown", bh, !0), xh()
+          window.removeEventListener("keydown", wK, !0), pK()
         }
-      }), [hh])
+      }), [KK])
     }
-    var Px = Bh(43081),
-      rx = Bh(1950),
-      Ux = Bh(4858);
-    const Ax = (0, xh.lazy)((() => Promise.all([Bh.e(367), Bh.e(364), Bh.e(366), Bh.e(363), Bh.e(120), Bh.e(365), Bh.e(141), Bh.e(169), Bh.e(362)]).then((() => Bh(55235))))),
-      Mx = (0, xh.lazy)((() => Promise.all([Bh.e(115), Bh.e(117), Bh.e(118), Bh.e(116), Bh.e(369)]).then((() => Bh(55393))))),
-      Ex = (0, xh.lazy)((() => Promise.all([Bh.e(367), Bh.e(366), Bh.e(120), Bh.e(117), Bh.e(118), Bh.e(116), Bh.e(365), Bh.e(141), Bh.e(129)]).then((() => Bh(55397)))));
+    var lp = iK(43067),
+      np = iK(2004),
+      Bp = iK(4986);
+    const Ka = (0, pK.lazy)((() => Promise.all([iK.e(367), iK.e(364), iK.e(366), iK.e(363), iK.e(120), iK.e(365), iK.e(141), iK.e(169), iK.e(362)]).then((() => iK(55265))))),
+      wa = (0, pK.lazy)((() => Promise.all([iK.e(115), iK.e(117), iK.e(118), iK.e(116), iK.e(369)]).then((() => iK(55457))))),
+      ia = (0, pK.lazy)((() => Promise.all([iK.e(367), iK.e(366), iK.e(120), iK.e(117), iK.e(118), iK.e(116), iK.e(365), iK.e(141), iK.e(129)]).then((() => iK(55460)))));
 
-    function ux(hh) {
-      return vh.gameBridge.query("worldCodeAiChunk", hh)
-    }
-
-    function hV() {
-      return vh.gameBridge.query("worldCodeAiGameState", null)
+    function pa(KK) {
+      return VK.gameBridge.query("worldCodeAiChunk", KK)
     }
 
-    function bV(hh) {
+    function aa() {
+      return VK.gameBridge.query("worldCodeAiGameState", null)
+    }
+
+    function Aa(KK) {
       const {
-        gsUrl: bh,
-        gameNameWithVariation: Bh,
-        lobbyName: xh
-      } = Zb();
-      return (0, Wh.postJsonWithMetricsCookiesAndJsonResponse)(`${bh}/code/get-lobby-code`, oh.Mb["get-lobby-code"].toBuffer({
-        gameNameWithVariation: Bh,
-        lobbyName: xh,
-        path: hh
+        gsUrl: wK,
+        gameNameWithVariation: iK,
+        lobbyName: pK
+      } = rw();
+      return (0, vK.postJsonWithMetricsCookiesAndJsonResponse)(`${wK}/code/get-lobby-code`, UK.zb["get-lobby-code"].toBuffer({
+        gameNameWithVariation: iK,
+        lobbyName: pK,
+        path: KK
       }), {
         retries: 1
       })
     }
 
-    function BV(hh) {
-      void 0 !== hh && (0, rx.reportAnalyticsClick)({
+    function Xa(KK) {
+      void 0 !== KK && (0, np.reportAnalyticsClick)({
         id: "code_editor.open",
-        value: hh
+        value: KK
       })
     }
-    let xV = !1;
-    const VV = [],
-      kV = {
+    let Va = !1;
+    const ra = [],
+      Qa = {
         message: "You do not have permission to view the code.",
         type: "warning"
       },
-      OV = (0, xh.memo)((function(hh) {
-        var bh, Bh, wh, Nh;
+      Wa = (0, pK.memo)((function(KK) {
+        var wK, iK, YK, OK;
         let {
-          show: zh,
-          onOpen: Dh,
-          onClose: jh,
-          isLobbyCode: yh
-        } = hh;
-        const Ph = (0, xh.useRef)(""),
-          [rh, Uh] = (0, xh.useState)(null),
-          Ah = (0, xh.useRef)(yh),
-          [hb, bb] = (0, xh.useState)({
+          show: FK,
+          onOpen: xK,
+          onClose: yK,
+          isLobbyCode: mK
+        } = KK;
+        const TK = (0, pK.useRef)(""),
+          [GK, EK] = (0, pK.useState)(null),
+          kK = (0, pK.useRef)(mK),
+          [Kw, ww] = (0, pK.useState)({
             message: null,
             type: null
           }),
-          [Bb, xb] = (0, xh.useState)(""),
-          Vb = hb.message ? hb : {
-            message: Bb,
+          [iw, pw] = (0, pK.useState)(""),
+          aw = Kw.message ? Kw : {
+            message: iw,
             type: "warning"
           },
-          [kb, vb] = (0, xh.useState)(!0),
-          [nb, ob] = (0, Qb.v)(Qb.l),
-          [Wb, Tb] = (0, Qb.v)(Qb.g),
-          [Hb, mb] = (0, xh.useState)(!1),
-          [wb, lb] = (0, xh.useState)(!1),
-          Cb = (0, xh.useRef)(null),
-          ib = (0, xh.useRef)(!1);
-        (0, xh.useEffect)((() => {
-          var hh;
-          wb && ib.current && (ib.current = !1, null === (hh = Cb.current) || void 0 === hh || hh.focus())
-        }), [wb]);
-        const Yb = (0, gx.e)(),
-          Lb = (0, xh.useRef)(null),
-          pb = (0, xh.useRef)(null);
-        (0, xh.useEffect)((() => {
-          zh && (Lb.current = null)
-        }), [zh]);
+          [Aw, Vw] = (0, pK.useState)(!0),
+          [Ww, Uw] = (0, hw.w)(hw.n),
+          [vw, sw] = (0, hw.w)(hw.f),
+          [jw, Yw] = (0, pK.useState)(!1),
+          [qw, gw] = (0, pK.useState)(!1),
+          Iw = (0, pK.useRef)(null),
+          Lw = (0, pK.useRef)(!1);
+        (0, pK.useEffect)((() => {
+          var KK;
+          qw && Lw.current && (Lw.current = !1, null === (KK = Iw.current) || void 0 === KK || KK.focus())
+        }), [qw]);
+        const Hw = (0, Fp.i)(),
+          Nw = (0, pK.useRef)(null),
+          bw = (0, pK.useRef)(null);
+        (0, pK.useEffect)((() => {
+          FK && (Nw.current = null)
+        }), [FK]);
         const {
-          worldPanelHud: db
-        } = (0, PB.m)(["worldPanelHud"]), Sb = (0, sx.k)(qx.w), ab = (0, sx.k)(qx.g), Nb = (0, sx.k)(qx.j), gb = (0, sx.k)(Ux.q), Fb = (0, sx.k)(Ux.p), sb = hh => {
-          !zh || "report" === hh && yh || (yh || (Lb.current = hh), TB.current = !0)
+          worldPanelHud: Cw
+        } = (0, ki.t)(["worldPanelHud"]), Mw = (0, xp.m)(yp.z), Ow = (0, xp.m)(yp.e), dw = (0, xp.m)(yp.g), fw = (0, xp.m)(Bp.r), ew = (0, xp.m)(Bp.o), ow = KK => {
+          !FK || "report" === KK && mK || (mK || (Nw.current = KK), ti.current = !0)
         };
-        (0, Oh.h)("OpenReportMenu", (() => {
-          sb("report")
-        })), (0, Oh.h)("OpenStoreFromCodeEditor", (() => {
-          sb("store")
-        })), (0, xh.useEffect)((() => {
-          const hh = Lb.current;
-          null === hh || "report" === hh && ("makeReport" === Sb || "makeDiscordReport" === Sb) || "store" === hh && ab || (Lb.current = null, Nb ? kh.i.OW("EditCodeBlock", {
-            pos: rh,
-            canChangePos: Ah.current
-          }) : (0, aB.D)())
-        }), [Sb, ab, Nb, rh]);
-        const qb = (0, xh.useRef)(!1);
-        (0, xh.useEffect)((() => {
-          yh && (gb ? zh ? qb.current && (qb.current = !1, pb.current = Bx.current, kh.i.OW("EditLobbyCode", {
-            pos: rh
-          })) : qb.current = !0 : qb.current && (qb.current = !1, (0, aB.D)()))
-        }), [gb, zh, yh, rh]), (0, xh.useEffect)((() => {
-          if (zh) return () => {
-            pb.current = null
+        (0, XK.f)("OpenReportMenu", (() => {
+          ow("report")
+        })), (0, XK.f)("OpenStoreFromCodeEditor", (() => {
+          ow("store")
+        })), (0, pK.useEffect)((() => {
+          const KK = Nw.current;
+          null === KK || "report" === KK && ("makeReport" === Mw || "makeDiscordReport" === Mw) || "store" === KK && Ow || (Nw.current = null, dw ? AK.m.OU("EditCodeBlock", {
+            pos: GK,
+            canChangePos: kK.current
+          }) : (0, fi.J)())
+        }), [Mw, Ow, dw, GK]);
+        const Fw = (0, pK.useRef)(!1);
+        (0, pK.useEffect)((() => {
+          mK && (fw ? FK ? Fw.current && (Fw.current = !1, bw.current = Ap.current, AK.m.OU("EditLobbyCode", {
+            pos: GK
+          })) : Fw.current = !0 : Fw.current && (Fw.current = !1, (0, fi.J)()))
+        }), [fw, FK, mK, GK]), (0, pK.useEffect)((() => {
+          if (FK) return () => {
+            bw.current = null
           }
-        }), [zh]);
-        const [zb, cb] = function() {
-          const [hh, bh] = (0, xh.useState)(xV);
-          return (0, Oh.h)("CodeEditorAiHelperShown", (hh => {
-            bh(hh)
-          })), [hh, (0, xh.useCallback)((hh => {
-            xV = hh, kh.i.OW("CodeEditorAiHelperShown", hh)
+        }), [FK]);
+        const [Zw, xw] = function() {
+          const [KK, wK] = (0, pK.useState)(Va);
+          return (0, XK.f)("CodeEditorAiHelperShown", (KK => {
+            wK(KK)
+          })), [KK, (0, pK.useCallback)((KK => {
+            Va = KK, AK.m.OU("CodeEditorAiHelperShown", KK)
           }), [])]
-        }(), [Db, jb] = (0, xh.useState)(null), [eb, Gb] = (0, xh.useState)([]), [yb, Pb] = (0, xh.useState)(0), [Ub, Ab] = (0, xh.useState)(0), [Mb, Eb] = (0, xh.useState)(""), ub = (0, xh.useRef)(null), [hB, bB] = (0, xh.useState)(yh ? Px.g : null), BB = yh || null !== rh, xB = (0, th.h)("canEditCode"), VB = (0, th.h)("canUseDevCreativeItems"), kB = (0, SB.k)("welcome"), OB = (0, SB.k)("docsOverview"), vB = OB ? "docsOverview" : "welcome", ZB = null !== OB && void 0 !== OB ? OB : kB, RB = !!xB && ("docsButton" === ZB || "hideDocsButton" === ZB), nB = (0, SB.k)("aiHelperOverview"), oB = nB ? "aiHelperOverview" : "welcome", WB = null !== nB && void 0 !== nB ? nB : kB, TB = (0, xh.useRef)(!1), HB = (0, xh.useRef)(!1), fB = (0, xh.useRef)(null), [XB, KB] = (0, xh.useState)(""), [mB, wB] = (0, xh.useState)(!1), [lB, YB] = (0, xh.useState)(null), QB = (0, nh.m)("connectedGame"), LB = yh && xB && "classic" === QB.gameNameWithVariation && !(0, ih.t)(QB.lobbyName), [pB, dB] = (0, xh.useState)(null), [gB, FB] = (0, xh.useState)({
-          [Yh.h]: ""
-        }), [sB, qB] = (0, xh.useState)(void 0), cB = `${QB.gameNameWithVariation}/${QB.lobbyName}`;
-        (0, xh.useEffect)((() => {
-          qB(void 0)
-        }), [cB]);
-        const [DB, jB] = (0, xh.useState)({
+        }(), [yw, zw] = (0, pK.useState)(null), [Sw, mw] = (0, pK.useState)([]), [Tw, Gw] = (0, pK.useState)(0), [kw, lw] = (0, pK.useState)(0), [nw, Bw] = (0, pK.useState)(""), Ki = (0, pK.useRef)(null), [wi, ii] = (0, pK.useState)(mK ? lp.f : null), ai = mK || null !== GK, Ai = (0, tK.h)("canEditCode"), Xi = (0, tK.h)("canUseDevCreativeItems"), Vi = (0, di.p)("welcome"), ri = (0, di.p)("docsOverview"), Qi = ri ? "docsOverview" : "welcome", Wi = null !== ri && void 0 !== ri ? ri : Vi, Ui = !!Ai && ("docsButton" === Wi || "hideDocsButton" === Wi), vi = (0, di.p)("aiHelperOverview"), si = vi ? "aiHelperOverview" : "welcome", ji = null !== vi && void 0 !== vi ? vi : Vi, ti = (0, pK.useRef)(!1), Ri = (0, pK.useRef)(!1), Pi = (0, pK.useRef)(null), [ui, Yi] = (0, pK.useState)(""), [qi, gi] = (0, pK.useState)(!1), [Ii, Ni] = (0, pK.useState)(null), bi = (0, WK.k)("connectedGame"), Ci = mK && Ai && "classic" === bi.gameNameWithVariation && !(0, IK.B)(bi.lobbyName), [Di, Ji] = (0, pK.useState)(null), [oi, Fi] = (0, pK.useState)({
+          [LK.d]: ""
+        }), [Zi, xi] = (0, pK.useState)(void 0), zi = `${bi.gameNameWithVariation}/${bi.lobbyName}`;
+        (0, pK.useEffect)((() => {
+          xi(void 0)
+        }), [zi]);
+        const [Si, mi] = (0, pK.useState)({
           assets: {},
           revision: 0
-        }), eB = (0, xh.useRef)(DB), GB = (0, xh.useCallback)((hh => {
-          var bh;
-          hh.revision < eB.current.revision || (eB.current = hh, jB(hh), xb(hh.startupError ? `Schematics could not load: ${hh.startupError}` : ""), null === (bh = tx.current) || void 0 === bh || bh.onLobbyFilesChanged({
-            ...Zx.current,
-            ...(0, ch.k)(hh.assets)
+        }), Ti = (0, pK.useRef)(Si), Gi = (0, pK.useCallback)((KK => {
+          var wK;
+          KK.revision < Ti.current.revision || (Ti.current = KK, mi(KK), pw(KK.startupError ? `Schematics could not load: ${KK.startupError}` : ""), null === (wK = Pp.current) || void 0 === wK || wK.onLobbyFilesChanged({
+            ...Up.current,
+            ...(0, ZK.i)(KK.assets)
           }))
-        }), []), [rB, UB] = (0, xh.useState)(Yh.h), [AB, MB] = (0, xh.useState)(null), [EB, uB] = (0, xh.useState)(null), hx = (0, xh.useRef)(!1), bx = (0, xh.useRef)(null), Bx = (0, xh.useRef)(rB);
-        Bx.current = rB;
-        const xx = (0, xh.useRef)(AB);
-        xx.current = AB;
-        const Vx = AB ? null : lB,
-          kx = Vx && !Vx.engineLocked ? Vx.worldCodeEngine : null,
-          Ox = (0, xh.useRef)(EB);
-        Ox.current = EB;
-        const Zx = (0, xh.useRef)(gB);
-        Zx.current = gB;
-        const Rx = (0, xh.useRef)(null),
-          nx = (0, xh.useRef)(null),
-          [ox, Wx] = (0, xh.useState)(!1),
-          Tx = (0, Eh.p)(),
-          Hx = (0, xh.useRef)([]),
-          tx = (0, xh.useRef)(null),
-          fx = (0, xh.useRef)(null),
-          Xx = (0, xh.useRef)(null);
+        }), []), [li, ni] = (0, pK.useState)(LK.d), [Bi, Kp] = (0, pK.useState)(null), [wp, ip] = (0, pK.useState)(null), pp = (0, pK.useRef)(!1), ap = (0, pK.useRef)(null), Ap = (0, pK.useRef)(li);
+        Ap.current = li;
+        const Xp = (0, pK.useRef)(Bi);
+        Xp.current = Bi;
+        const Vp = Bi ? null : Ii,
+          rp = Vp && !Vp.engineLocked ? Vp.worldCodeEngine : null,
+          Qp = (0, pK.useRef)(wp);
+        Qp.current = wp;
+        const Up = (0, pK.useRef)(oi);
+        Up.current = oi;
+        const vp = (0, pK.useRef)(null),
+          sp = (0, pK.useRef)(null),
+          [jp, tp] = (0, pK.useState)(!1),
+          Rp = (0, nK.m)(),
+          cp = (0, pK.useRef)([]),
+          Pp = (0, pK.useRef)(null),
+          Yp = (0, pK.useRef)(null),
+          qp = (0, pK.useRef)(null);
 
-        function wx(hh) {
-          bb(hh), clearTimeout(fB.current), fB.current = setTimeout((() => {
-            bb({
+        function Lp(KK) {
+          ww(KK), clearTimeout(Pi.current), Pi.current = setTimeout((() => {
+            ww({
               message: null,
               type: null
             })
           }), 3e3)
         }
-        const lx = (0, xh.useCallback)((function() {
-            let hh = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-            hx.current && bx.current && (vh.gameBridge.send("sendCodeCollab", {
-              Zx: Qh.b.Leave,
-              Rx: (0, Qh.A)(bx.current),
-              iR: !!hh || null
-            }), hx.current = !1, bx.current = null), dB(null)
+        const Hp = (0, pK.useCallback)((function() {
+            let KK = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+            pp.current && ap.current && (VK.gameBridge.send("sendCodeCollab", {
+              Vp: HK.b.Leave,
+              rp: (0, HK.u)(ap.current),
+              cQ: !!KK || null
+            }), pp.current = !1, ap.current = null), Ji(null)
           }), []),
-          ix = (0, xh.useCallback)((hh => {
-            const bh = {
+          Np = (0, pK.useCallback)((KK => {
+            const wK = {
               kind: "lobby",
-              path: hh
+              path: KK
             };
-            bx.current = bh, UB(hh), Ph.current = "", vh.gameBridge.send("sendCodeCollab", {
-              Zx: Qh.b.Join,
-              Rx: (0, Qh.A)(bh)
-            }), hx.current = !0
+            ap.current = wK, ni(KK), TK.current = "", VK.gameBridge.send("sendCodeCollab", {
+              Vp: HK.b.Join,
+              rp: (0, HK.u)(wK)
+            }), pp.current = !0
           }), []),
-          Yx = (0, xh.useCallback)((hh => {
-            var bh;
-            const Bh = null === (bh = fx.current) || void 0 === bh ? void 0 : bh.collabState;
-            return Bh && "lobby" === Bh.docKey.kind && Bh.docKey.path === hh && Bx.current === hh ? Promise.resolve({
-              doc: Bh.doc,
-              version: Bh.version,
-              clientID: Bh.clientID,
-              docKey: Bh.docKey,
-              httpConfig: Bh.httpConfig
-            }) : new Promise(((bh, Bh) => {
-              const xh = setTimeout((() => {
-                  Hx.current = Hx.current.filter((hh => hh !== Vh)), Bh(new Error(`Timed out joining ${hh}`))
+          bp = (0, pK.useCallback)((KK => {
+            var wK;
+            const iK = null === (wK = Yp.current) || void 0 === wK ? void 0 : wK.collabState;
+            return iK && "lobby" === iK.docKey.kind && iK.docKey.path === KK && Ap.current === KK ? Promise.resolve({
+              doc: iK.doc,
+              version: iK.version,
+              clientID: iK.clientID,
+              docKey: iK.docKey,
+              httpConfig: iK.httpConfig
+            }) : new Promise(((wK, iK) => {
+              const pK = setTimeout((() => {
+                  cp.current = cp.current.filter((KK => KK !== aK)), iK(new Error(`Timed out joining ${KK}`))
                 }), 15e3),
-                Vh = Bh => {
-                  "lobby" === Bh.docKey.kind && Bh.docKey.path === hh && (clearTimeout(xh), Hx.current = Hx.current.filter((hh => hh !== Vh)), bh(Bh))
+                aK = iK => {
+                  "lobby" === iK.docKey.kind && iK.docKey.path === KK && (clearTimeout(pK), cp.current = cp.current.filter((KK => KK !== aK)), wK(iK))
                 };
-              Hx.current.push(Vh), Bx.current !== hh ? (lx(!0), ix(hh)) : hx.current || ix(hh)
+              cp.current.push(aK), Ap.current !== KK ? (Hp(!0), Np(KK)) : pp.current || Np(KK)
             }))
-          }), [ix, lx]),
-          Qx = (0, xh.useCallback)((async function(hh, bh) {
-            let Bh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1e4;
-            const xh = Date.now();
-            let Vh = hh in Zx.current;
-            for (; Vh !== bh;) {
-              if (Date.now() - xh > Bh) throw new Error(`Timed out waiting for lobby path ${hh} present=${bh}`);
-              await (0, uh.P)(50), Vh = hh in Zx.current
+          }), [Np, Hp]),
+          Cp = (0, pK.useCallback)((async function(KK, wK) {
+            let iK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : 1e4;
+            const pK = Date.now();
+            let aK = KK in Up.current;
+            for (; aK !== wK;) {
+              if (Date.now() - pK > iK) throw new Error(`Timed out waiting for lobby path ${KK} present=${wK}`);
+              await (0, BK.Q)(50), aK = KK in Up.current
             }
           }), []),
-          Lx = (0, xh.useCallback)((hh => {
-            const bh = Zx.current,
-              Bh = Yh.h in bh && Yh.l in bh;
-            if (!(0, Lh.g)(hh) || Bh) {
-              if (Bx.current === hh) {
-                var xh;
-                const Vh = Bh && (0, Lh.g)(hh) ? hh === Yh.h ? Yh.l : Yh.h : null !== (xh = (0, Lh.b)(bh)) && void 0 !== xh ? xh : Yh.h;
-                nx.current = {
-                  fromPath: hh,
-                  toPath: Vh
-                }, UB(Vh)
+          Dp = (0, pK.useCallback)((KK => {
+            const wK = Up.current,
+              iK = LK.d in wK && LK.e in wK;
+            if (!(0, hK.l)(KK) || iK) {
+              if (Ap.current === KK) {
+                var pK;
+                const aK = iK && (0, hK.l)(KK) ? KK === LK.d ? LK.e : LK.d : null !== (pK = (0, hK.e)(wK)) && void 0 !== pK ? pK : LK.d;
+                sp.current = {
+                  fromPath: KK,
+                  toPath: aK
+                }, ni(aK)
               }
-              vh.gameBridge.send("sendCodeCollab", {
-                Zx: Qh.b.DeleteFile,
-                Rx: (0, Qh.A)({
+              VK.gameBridge.send("sendCodeCollab", {
+                Vp: HK.b.DeleteFile,
+                rp: (0, HK.u)({
                   kind: "lobby",
-                  path: Bx.current
+                  path: Ap.current
                 }),
-                YR: hh
+                uQ: KK
               })
             }
           }), []),
-          px = (0, xh.useCallback)((hh => {
-            pb.current = null, MB(null), uB(null), !yh || hh === Bx.current && hx.current || (lx(!0), ix(hh))
-          }), [yh, lx, ix]),
-          Jx = (0, xh.useCallback)(((hh, bh) => {
-            const Bh = qh.f[hh],
-              xh = Bh && bh in Bh.files ? bh : "index.ts";
-            if (hh !== xx.current || xh !== Ox.current) {
-              var Vh;
-              if (hh !== xx.current) null === (Vh = tx.current) || void 0 === Vh || Vh.stopContinuousSync(), lx(!0);
-              MB(hh), uB(xh)
+          Jp = (0, pK.useCallback)((KK => {
+            bw.current = null, Kp(null), ip(null), !mK || KK === Ap.current && pp.current || (Hp(!0), Np(KK))
+          }), [mK, Hp, Np]),
+          dp = (0, pK.useCallback)(((KK, wK) => {
+            const iK = oK.d[KK],
+              pK = iK && wK in iK.files ? wK : "index.ts";
+            if (KK !== Xp.current || pK !== Qp.current) {
+              var aK;
+              if (KK !== Xp.current) null === (aK = Pp.current) || void 0 === aK || aK.stopContinuousSync(), Hp(!0);
+              Kp(KK), ip(pK)
             }
-          }), [lx]),
-          Sx = (0, xh.useCallback)((hh => {
-            var bh;
-            const Bh = Bx.current,
-              xh = Zx.current[Bh],
-              Vh = hx.current && !xx.current && Bh in hh && void 0 !== xh ? {
-                ...hh,
-                [Bh]: xh
-              } : hh;
-            FB(Vh);
-            const kh = Rx.current;
-            if (kh && kh in hh) Rx.current = null, kh !== Bx.current && px(kh);
-            else if (!(Bx.current in hh) && hx.current && !xx.current) {
-              var Oh;
-              px(null !== (Oh = (0, Lh.b)(hh)) && void 0 !== Oh ? Oh : Yh.h)
+          }), [Hp]),
+          fp = (0, pK.useCallback)((KK => {
+            var wK;
+            const iK = Ap.current,
+              pK = Up.current[iK],
+              aK = pp.current && !Xp.current && iK in KK && void 0 !== pK ? {
+                ...KK,
+                [iK]: pK
+              } : KK;
+            Fi(aK);
+            const AK = vp.current;
+            if (AK && AK in KK) vp.current = null, AK !== Ap.current && Jp(AK);
+            else if (!(Ap.current in KK) && pp.current && !Xp.current) {
+              var XK;
+              Jp(null !== (XK = (0, hK.e)(KK)) && void 0 !== XK ? XK : LK.d)
             }
-            null === (bh = tx.current) || void 0 === bh || bh.onLobbyFilesChanged({
-              ...Vh,
-              ...(0, ch.k)(eB.current.assets)
+            null === (wK = Pp.current) || void 0 === wK || wK.onLobbyFilesChanged({
+              ...aK,
+              ...(0, ZK.i)(Ti.current.assets)
             })
-          }), [px]),
-          ex = (0, xh.useCallback)((() => bV(Bx.current).then((async hh => {
-            if (!hx.current || !hh.files) return null;
-            Sx(hh.files);
-            const bh = await Rb({
+          }), [Jp]),
+          Gp = (0, pK.useCallback)((() => Aa(Ap.current).then((async KK => {
+            if (!pp.current || !KK.files) return null;
+            fp(KK.files);
+            const wK = await Qw({
               action: "state"
             });
-            return GB(bh), {
-              ...hh.files,
-              ...(0, ch.k)(bh.assets)
+            return Gi(wK), {
+              ...KK.files,
+              ...(0, ZK.i)(wK.assets)
             }
-          })).catch((hh => (console.error("[CodeCollab] Failed to fetch lobby files via HTTP", hh), wx({
+          })).catch((KK => (console.error("[CodeCollab] Failed to fetch lobby files via HTTP", KK), Lp({
             message: "Could not refresh the file list",
             type: "warning"
-          }), null)))), [Sx, GB]),
-          rx = () => {
-            jh()
+          }), null)))), [fp, Gi]),
+          np = () => {
+            yK()
           },
-          OV = zh && Fb;
-        yx(OV, rx), (0, xh.useEffect)((() => {
-          if (xb(""), !zh || !yh) return;
-          let hh = !1;
-          return eB.current = {
+          Wa = FK && ew;
+        kp(Wa, np), (0, pK.useEffect)((() => {
+          if (pw(""), !FK || !mK) return;
+          let KK = !1;
+          return Ti.current = {
             assets: {},
             revision: 0
-          }, jB(eB.current), Rb({
+          }, mi(Ti.current), Qw({
             action: "state"
-          }).then((bh => {
-            hh || GB(bh)
-          })).catch((bh => {
-            console.error("Could not load project schematics", bh), hh || xb("Could not load schematics. Reopen the Code Editor to retry.")
+          }).then((wK => {
+            KK || Gi(wK)
+          })).catch((wK => {
+            console.error("Could not load project schematics", wK), KK || pw("Could not load schematics. Reopen the Code Editor to retry.")
           })), () => {
-            hh = !0
+            KK = !0
           }
-        }), [zh, yh, GB]);
-        const vV = (0, xh.useCallback)((function() {
-            let hh = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
-            bx.current && ("lobby" === bx.current.kind && Kx.d.startRun(), vh.gameBridge.send("sendCodeCollab", {
-              Zx: Qh.b.Submit,
-              Rx: (0, Qh.A)(bx.current),
-              ...hh ? {
-                Tx: "keepOpen"
+        }), [FK, mK, Gi]);
+        const Ua = (0, pK.useCallback)((function() {
+            let KK = arguments.length > 0 && void 0 !== arguments[0] && arguments[0];
+            ap.current && ("lobby" === ap.current.kind && gp.c.startRun(), VK.gameBridge.send("sendCodeCollab", {
+              Vp: HK.b.Submit,
+              rp: (0, HK.u)(ap.current),
+              ...KK ? {
+                vp: "keepOpen"
               } : {}
             }))
           }), []),
-          ZV = function() {
-            let hh = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
-            "exportButton" === kB && ((0, aB.h)("exportButton"), TB.current = !0), (0, Zh.i)(hh), HB.current = !0, rx()
+          va = function() {
+            let KK = arguments.length > 0 && void 0 !== arguments[0] ? arguments[0] : null;
+            "exportButton" === Vi && ((0, fi.h)("exportButton"), ti.current = !0), (0, rK.j)(KK), Ri.current = !0, np()
           },
-          RV = (0, xh.useCallback)((() => {
-            if (!bx.current || "lobby" !== bx.current.kind) return;
-            const hh = XB.trim();
-            (0, ph.v)(hh) ? (vh.gameBridge.send("sendCodeCollab", {
-              Zx: Qh.b.ReloadAsVariation,
-              Rx: (0, Qh.A)(bx.current),
-              Tx: hh
-            }), wB(!1)) : wx({
+          sa = (0, pK.useCallback)((() => {
+            if (!ap.current || "lobby" !== ap.current.kind) return;
+            const KK = ui.trim();
+            (0, NK.z)(KK) ? (VK.gameBridge.send("sendCodeCollab", {
+              Vp: HK.b.ReloadAsVariation,
+              rp: (0, HK.u)(ap.current),
+              vp: KK
+            }), gi(!1)) : Lp({
               message: "Variation must be 1-32 characters: A-Z, a-z, 0-9, _, -",
               type: "warning"
             })
-          }), [XB]),
-          nV = (0, xh.useCallback)((hh => {
-            vh.gameBridge.send("sendCodeCollab", {
-              Zx: Qh.b.SetEngine,
-              Rx: (0, Qh.A)({
+          }), [ui]),
+          ja = (0, pK.useCallback)((KK => {
+            VK.gameBridge.send("sendCodeCollab", {
+              Vp: HK.b.SetEngine,
+              rp: (0, HK.u)({
                 kind: "lobby",
-                path: Bx.current
+                path: Ap.current
               }),
-              Tx: hh
+              vp: KK
             })
           }), []),
-          oV = (0, xh.useCallback)((hh => {
-            if (!xx.current && xB && (Ah.current || yh)) {
-              if (yh) {
-                var bh;
-                const Bh = (0, Lh.p)(Zx.current, Bx.current),
-                  xh = (0, dh.n)(hh, Bh);
-                return Ph.current = xh, FB((hh => ({
-                  ...hh,
-                  [Bx.current]: xh
-                }))), void(null === (bh = tx.current) || void 0 === bh || bh.onDocTextChanged(Bx.current, xh))
+          ta = (0, pK.useCallback)((KK => {
+            if (!Xp.current && Ai && (kK.current || mK)) {
+              if (mK) {
+                var wK;
+                const iK = (0, hK.t)(Up.current, Ap.current),
+                  pK = (0, bK.o)(KK, iK);
+                return TK.current = pK, Fi((KK => ({
+                  ...KK,
+                  [Ap.current]: pK
+                }))), void(null === (wK = Pp.current) || void 0 === wK || wK.onDocTextChanged(Ap.current, pK))
               }
-              Ph.current = hh, Eb(hh)
+              TK.current = KK, Bw(KK)
             }
-          }), [xB, yh]);
-        (0, Oh.h)("EditLobbyCode", (hh => {
-          var bh;
+          }), [Ai, mK]);
+        (0, XK.f)("EditLobbyCode", (KK => {
+          var wK;
           let {
-            pos: Bh,
-            source: xh
-          } = hh;
-          Xh.featureFlags.canSeePlayerWrittenText && yh && (lx(), Uh(Bh), Ph.current = "", FB({
-            [Yh.h]: ""
-          }), YB(null), UB(Yh.h), MB(null), uB(null), Rx.current = null, nx.current = null, null === (bh = tx.current) || void 0 === bh || bh.stopContinuousSync(), (0, Ux.q)(sx.f.stack()) || Dh(), BV(xh), ix(Yh.h))
-        })), (0, Oh.h)("EditCodeBlock", (hh => {
+            pos: iK,
+            source: pK
+          } = KK;
+          cK.featureFlags.canSeePlayerWrittenText && mK && (Hp(), EK(iK), TK.current = "", Fi({
+            [LK.d]: ""
+          }), Ni(null), ni(LK.d), Kp(null), ip(null), vp.current = null, sp.current = null, null === (wK = Pp.current) || void 0 === wK || wK.stopContinuousSync(), (0, Bp.r)(xp.h.stack()) || xK(), Xa(pK), Np(LK.d))
+        })), (0, XK.f)("EditCodeBlock", (KK => {
           let {
-            pos: bh,
-            canChangePos: Bh,
-            source: xh
-          } = hh;
-          if (Xh.featureFlags.canSeePlayerWrittenText && !yh)
-            if (lx(), null !== bh && (bh = [...bh]), Uh(bh), Ah.current = Bh, null !== bh) {
-              var Vh;
-              Ph.current = "", Eb(""), Dh(), "codeEditor" === (null === (Vh = sx.f.topDialog()) || void 0 === Vh ? void 0 : Vh.menu) && BV(xh);
-              const hh = {
+            pos: wK,
+            canChangePos: iK,
+            source: pK
+          } = KK;
+          if (cK.featureFlags.canSeePlayerWrittenText && !mK)
+            if (Hp(), null !== wK && (wK = [...wK]), EK(wK), kK.current = iK, null !== wK) {
+              var aK;
+              TK.current = "", Bw(""), xK(), "codeEditor" === (null === (aK = xp.h.topDialog()) || void 0 === aK ? void 0 : aK.menu) && Xa(pK);
+              const KK = {
                   kind: "codeBlock",
-                  pos: bh
+                  pos: wK
                 },
-                kh = (0, Qh.A)(hh);
-              ub.current !== kh && (ub.current = kh, Gb([]), Ab(yb)), bB((0, Px.d)(kh, [bh[0], bh[1], bh[2]], !!Bh)), bx.current = hh, vh.gameBridge.send("sendCodeCollab", {
-                Zx: Qh.b.Join,
-                Rx: (0, Qh.A)(hh)
-              }), hx.current = !0
-            } else zh && jh()
-        })), (0, Oh.h)("codeCollabRejoin", (hh => {
-          const bh = bx.current ? (0, Qh.A)(bx.current) : null;
-          bh && hh.docKey === bh && (Ph.current = hh.doc, yh || Eb(hh.doc), dB((bh => bh ? {
-            ...bh,
-            doc: hh.doc,
-            version: hh.version,
-            clientID: (0, sh.g)()
-          } : bh)))
-        })), (0, Oh.h)("codeCollab", (hh => {
-          var bh;
-          const Bh = bx.current ? (0, Qh.A)(bx.current) : null;
-          if (hh.type === Qh.e.LobbyFilesChanged && yh) {
-            if ("string" !== typeof hh.files) return void ex();
+                AK = (0, HK.u)(KK);
+              Ki.current !== AK && (Ki.current = AK, mw([]), lw(Tw)), ii((0, lp.c)(AK, [wK[0], wK[1], wK[2]], !!iK)), ap.current = KK, VK.gameBridge.send("sendCodeCollab", {
+                Vp: HK.b.Join,
+                rp: (0, HK.u)(KK)
+              }), pp.current = !0
+            } else FK && yK()
+        })), (0, XK.f)("codeCollabRejoin", (KK => {
+          const wK = ap.current ? (0, HK.u)(ap.current) : null;
+          wK && KK.docKey === wK && (TK.current = KK.doc, mK || Bw(KK.doc), Ji((wK => wK ? {
+            ...wK,
+            doc: KK.doc,
+            version: KK.version,
+            clientID: (0, eK.d)()
+          } : wK)))
+        })), (0, XK.f)("codeCollab", (KK => {
+          var wK;
+          const iK = ap.current ? (0, HK.u)(ap.current) : null;
+          if (KK.type === HK.c.LobbyFilesChanged && mK) {
+            if ("string" !== typeof KK.files) return void Gp();
             try {
-              Sx(JSON.parse(hh.files))
-            } catch (Zh) {
-              console.error("[CodeCollab] Failed to parse lobby files", Zh), ex()
+              fp(JSON.parse(KK.files))
+            } catch (rK) {
+              console.error("[CodeCollab] Failed to parse lobby files", rK), Gp()
             }
             return
           }
-          if (hh.type === Qh.e.EngineSettings && yh) return void YB(fb(hh.engineSettings));
-          const xh = hh.type === Qh.e.Joined ? (0, Qh.l)(hh.docKey) : null,
-            Vh = yh && "lobby" === (null === (bh = bx.current) || void 0 === bh ? void 0 : bh.kind) && (0, Lh.g)(bx.current.path) && "lobby" === (null === xh || void 0 === xh ? void 0 : xh.kind) && (0, Lh.g)(xh.path);
-          if (!Bh || hh.docKey === Bh || Vh)
-            if (hh.type !== Qh.e.ForceClose) {
-              if (zh)
-                if (hh.type === Qh.e.Joined) {
-                  var Oh;
-                  const Rh = JSON.parse(hh.peers),
-                    nh = hh.existingCursors ? JSON.parse(hh.existingCursors) : [],
-                    Th = (0, sh.g)(),
-                    Hh = Zb(),
+          if (KK.type === HK.c.EngineSettings && mK) return void Ni(Rw(KK.engineSettings));
+          const pK = KK.type === HK.c.Joined ? (0, HK.e)(KK.docKey) : null,
+            aK = mK && "lobby" === (null === (wK = ap.current) || void 0 === wK ? void 0 : wK.kind) && (0, hK.l)(ap.current.path) && "lobby" === (null === pK || void 0 === pK ? void 0 : pK.kind) && (0, hK.l)(pK.path);
+          if (!iK || KK.docKey === iK || aK)
+            if (KK.type !== HK.c.ForceClose) {
+              if (FK)
+                if (KK.type === HK.c.Joined) {
+                  var XK;
+                  const QK = JSON.parse(KK.peers),
+                    WK = KK.existingCursors ? JSON.parse(KK.existingCursors) : [],
+                    sK = (0, eK.d)(),
+                    jK = rw(),
                     {
-                      gsUrl: th,
-                      gameNameWithVariation: fh,
-                      lobbyName: Xh
-                    } = Hh,
-                    Kh = null !== (Oh = (0, Qh.l)(hh.docKey)) && void 0 !== Oh ? Oh : bx.current;
-                  Kh && (bx.current = Kh, "lobby" === Kh.kind && (UB(Kh.path), Bx.current = Kh.path));
-                  const mh = Kh || (yh ? {
+                      gsUrl: tK,
+                      gameNameWithVariation: RK,
+                      lobbyName: cK
+                    } = jK,
+                    PK = null !== (XK = (0, HK.e)(KK.docKey)) && void 0 !== XK ? XK : ap.current;
+                  PK && (ap.current = PK, "lobby" === PK.kind && (ni(PK.path), Ap.current = PK.path));
+                  const uK = PK || (mK ? {
                     kind: "lobby",
-                    path: Bx.current
+                    path: Ap.current
                   } : {
                     kind: "codeBlock",
-                    pos: rh
+                    pos: GK
                   });
 
-                  function wh(bh) {
-                    var Bh, xh;
-                    if (bh.schematicId && qB(bh.schematicId), !hx.current) return;
-                    const Vh = null !== (Bh = bh.code) && void 0 !== Bh ? Bh : "",
-                      kh = null !== (xh = bh.collabVersion) && void 0 !== xh ? xh : 0;
-                    Ph.current = Vh, yh || Eb(Vh), yh && bh.files ? FB(bh.files) : yh && FB((hh => ({
-                      ...hh,
-                      [Bx.current]: Vh
+                  function YK(wK) {
+                    var iK, pK;
+                    if (wK.schematicId && xi(wK.schematicId), !pp.current) return;
+                    const aK = null !== (iK = wK.code) && void 0 !== iK ? iK : "",
+                      AK = null !== (pK = wK.collabVersion) && void 0 !== pK ? pK : 0;
+                    TK.current = aK, mK || Bw(aK), mK && wK.files ? Fi(wK.files) : mK && Fi((KK => ({
+                      ...KK,
+                      [Ap.current]: aK
                     })));
-                    const Oh = {
-                      doc: Vh,
-                      version: kh,
-                      clientID: Th,
-                      docKey: mh,
-                      peers: Rh,
-                      editorCount: hh.editorCount,
-                      existingCursors: nh,
-                      httpConfig: Hh
+                    const XK = {
+                      doc: aK,
+                      version: AK,
+                      clientID: sK,
+                      docKey: uK,
+                      peers: QK,
+                      editorCount: KK.editorCount,
+                      existingCursors: WK,
+                      httpConfig: jK
                     };
-                    if (dB(Oh), "lobby" === mh.kind) {
-                      var vh;
-                      const hh = {
-                        doc: Vh,
-                        version: kh,
-                        clientID: Th,
-                        docKey: mh,
-                        httpConfig: Hh
+                    if (Ji(XK), "lobby" === uK.kind) {
+                      var VK;
+                      const KK = {
+                        doc: aK,
+                        version: AK,
+                        clientID: sK,
+                        docKey: uK,
+                        httpConfig: jK
                       };
-                      for (const bh of [...Hx.current]) bh(hh);
-                      null === (vh = tx.current) || void 0 === vh || vh.startWhenReady()
+                      for (const wK of [...cp.current]) wK(KK);
+                      null === (VK = Pp.current) || void 0 === VK || VK.startWhenReady()
                     }
-                    bh.canSeeCode ? (clearTimeout(fB.current), bb({
+                    wK.canSeeCode ? (clearTimeout(Pi.current), ww({
                       message: null,
                       type: null
-                    })) : function(hh) {
-                      clearTimeout(fB.current), bb(hh)
-                    }(kV);
-                    const Zh = pb.current;
-                    pb.current = null, yh && Zh && bh.files && Zh in bh.files && Zh !== Bx.current && px(Zh)
+                    })) : function(KK) {
+                      clearTimeout(Pi.current), ww(KK)
+                    }(Qa);
+                    const rK = bw.current;
+                    bw.current = null, mK && rK && wK.files && rK in wK.files && rK !== Ap.current && Jp(rK)
                   }
-                  yh ? bV(Bx.current).then(wh).catch((hh => {
-                    console.error("[CodeCollab] Failed to fetch lobby code via HTTP", hh), lx()
-                  })) : (0, Wh.postJsonWithMetricsCookiesAndJsonResponse)(`${th}/code/get-code-block`, oh.Mb["get-code-block"].toBuffer({
-                    gameNameWithVariation: fh,
-                    lobbyName: Xh,
-                    pos: rh
+                  mK ? Aa(Ap.current).then(YK).catch((KK => {
+                    console.error("[CodeCollab] Failed to fetch lobby code via HTTP", KK), Hp()
+                  })) : (0, vK.postJsonWithMetricsCookiesAndJsonResponse)(`${tK}/code/get-code-block`, UK.zb["get-code-block"].toBuffer({
+                    gameNameWithVariation: RK,
+                    lobbyName: cK,
+                    pos: GK
                   }), {
                     retries: 1
-                  }).then(wh).catch((hh => {
-                    console.error("[CodeCollab] Failed to fetch code block via HTTP", hh), lx()
+                  }).then(YK).catch((KK => {
+                    console.error("[CodeCollab] Failed to fetch code block via HTTP", KK), Hp()
                   }))
-                } else if (hh.type === Qh.e.Presence) {
-                if (!Bh) return;
-                const lh = JSON.parse(hh.peers);
-                dB((bh => bh ? {
-                  ...bh,
-                  peers: lh,
-                  editorCount: hh.editorCount
-                } : bh))
+                } else if (KK.type === HK.c.Presence) {
+                if (!iK) return;
+                const qK = JSON.parse(KK.peers);
+                Ji((wK => wK ? {
+                  ...wK,
+                  peers: qK,
+                  editorCount: KK.editorCount
+                } : wK))
               }
             } else {
-              var vh;
-              if (!Bh) return;
-              zh && yh && "keptOpen" === hh.updates && kh.i.OW("CodeEditorKeepEdits");
-              const Ch = bx.current;
-              hx.current = !1, bx.current = null, dB(null);
-              if (!yh || "close" === hh.updates) return (0, Fx.i)(), void(zh && jh());
-              if (!zh) return;
-              const ih = Zx.current,
-                ph = nx.current;
-              nx.current = null;
-              const dh = "lobby" === (null === Ch || void 0 === Ch ? void 0 : Ch.kind) && Ch.path === (null === ph || void 0 === ph ? void 0 : ph.fromPath),
-                Ih = ph && (dh || ph.toPath in ih || (0, Lh.g)(ph.toPath)) ? ph.toPath : Bx.current in ih ? Bx.current : null !== (vh = (0, Lh.b)(ih)) && void 0 !== vh ? vh : Yh.h;
-              ix(Ih)
+              var VK;
+              if (!iK) return;
+              FK && mK && "keptOpen" === KK.updates && AK.m.OU("CodeEditorKeepEdits");
+              const gK = ap.current;
+              pp.current = !1, ap.current = null, Ji(null);
+              if (!mK || "close" === KK.updates) return (0, Zp.i)(), void(FK && yK());
+              if (!FK) return;
+              const IK = Up.current,
+                NK = sp.current;
+              sp.current = null;
+              const bK = "lobby" === (null === gK || void 0 === gK ? void 0 : gK.kind) && gK.path === (null === NK || void 0 === NK ? void 0 : NK.fromPath),
+                CK = NK && (bK || NK.toPath in IK || (0, hK.l)(NK.toPath)) ? NK.toPath : Ap.current in IK ? Ap.current : null !== (VK = (0, hK.e)(IK)) && void 0 !== VK ? VK : LK.d;
+              Np(CK)
             }
-        })), (0, Oh.h)("WorldLinkedSchematic", (hh => {
-          qB(hh)
-        })), (0, Oh.h)("refetchCode", (() => {
-          Xh.featureFlags.canSeePlayerWrittenText && zh && hx.current && (xB || (lx(), yh ? kh.i.OW("EditLobbyCode", {
-            pos: rh
-          }) : kh.i.OW("EditCodeBlock", {
-            pos: rh,
-            canChangePos: Ah.current
+        })), (0, XK.f)("WorldLinkedSchematic", (KK => {
+          xi(KK)
+        })), (0, XK.f)("refetchCode", (() => {
+          cK.featureFlags.canSeePlayerWrittenText && FK && pp.current && (Ai || (Hp(), mK ? AK.m.OU("EditLobbyCode", {
+            pos: GK
+          }) : AK.m.OU("EditCodeBlock", {
+            pos: GK,
+            canChangePos: kK.current
           })))
         }));
-        const WV = (0, xh.useCallback)((() => {
-            zh && (mb(!1), window.open("/docs", "_blank", "popup=yes,width=1200,height=800"))
-          }), [zh]),
-          TV = (0, xh.useCallback)((() => {
-            mb(!1)
+        const Ra = (0, pK.useCallback)((() => {
+            FK && (Yw(!1), window.open("/docs", "_blank", "popup=yes,width=1200,height=800"))
+          }), [FK]),
+          ca = (0, pK.useCallback)((() => {
+            Yw(!1)
           }), []);
-        (0, xh.useEffect)((() => {
-          zh && xB && ("docsButton" === ZB && Hb ? (0, aB.h)("docsButton") : ZB && aB.l.includes(ZB) && !Hb && (mb(!0), cb(!1)))
-        }), [zh, xB, ZB, Hb, cb]);
-        const HV = (0, xh.useCallback)((() => {
-          cb(!1)
-        }), [cb]);
-        (0, xh.useEffect)((() => {
-          zh && xB && BB && ("aiHelperButton" === WB && zb ? (0, aB.h)("aiHelperButton") : WB && aB.e.includes(WB) && !zb && (cb(!0), mb(!1)))
-        }), [zh, xB, BB, WB, zb, cb]), (0, xh.useEffect)((() => {
-          if (!OV || !xB) return;
-          const hh = yh ? "worldCode" : "codeBlock";
-          return (0, aB.H)(hh, !0), () => {
-            (0, aB.H)(hh, !1)
+        (0, pK.useEffect)((() => {
+          FK && Ai && ("docsButton" === Wi && jw ? (0, fi.h)("docsButton") : Wi && fi.j.includes(Wi) && !jw && (Yw(!0), xw(!1)))
+        }), [FK, Ai, Wi, jw, xw]);
+        const Pa = (0, pK.useCallback)((() => {
+          xw(!1)
+        }), [xw]);
+        (0, pK.useEffect)((() => {
+          FK && Ai && ai && ("aiHelperButton" === ji && Zw ? (0, fi.h)("aiHelperButton") : ji && fi.e.includes(ji) && !Zw && (xw(!0), Yw(!1)))
+        }), [FK, Ai, ai, ji, Zw, xw]), (0, pK.useEffect)((() => {
+          if (!Wa || !Ai) return;
+          const KK = mK ? "worldCode" : "codeBlock";
+          return (0, fi.M)(KK, !0), () => {
+            (0, fi.M)(KK, !1)
           }
-        }), [OV, xB, yh]), (0, xh.useEffect)((() => {
-          if (zh) return () => {
-            TB.current ? TB.current = !1 : (0, aB.D)()
+        }), [Wa, Ai, mK]), (0, pK.useEffect)((() => {
+          if (FK) return () => {
+            ti.current ? ti.current = !1 : (0, fi.J)()
           }
-        }), [zh]), (0, xh.useEffect)((() => {
-          (0, aB.L)("exportButton", !!VB)
-        }), [VB]);
+        }), [FK]), (0, pK.useEffect)((() => {
+          (0, fi.N)("exportButton", !!Xi)
+        }), [Xi]);
         const {
-          t: tV
-        } = (0, Ch.D)(), fV = !zb && yb > Ub, XV = fV ? fh.R : fh.G, KV = (0, xh.useCallback)(((hh, bh, Bh) => {
-          kh.i.OW("CodeEditorGoToLine", {
-            path: hh,
-            line: bh,
-            column: Bh
-          }), yh && px(hh)
-        }), [yh, px]), mV = (0, xh.useMemo)((() => yh ? Kx.d : rh && dx.forBlock(rh)), [yh, rh]), wV = (0, xh.useCallback)((() => {
-          const hh = bx.current;
-          "codeBlock" === (null === hh || void 0 === hh ? void 0 : hh.kind) ? kh.i.OW("codeCollabRun", {
-            docKey: (0, Qh.A)(hh),
-            runId: dx.startRun(hh.pos)
-          }): vV(!0)
-        }), [vV]), lV = !!xB && (yh || !!Ah.current), CV = mx({
-          store: mV,
-          codeBlock: !yh,
-          run: lV ? wV : null,
-          goToLine: KV
-        }), iV = (0, xh.useCallback)((hh => {
-          Xx.current = hh
-        }), []), YV = function(hh, bh) {
-          const [Bh, Vh] = (0, xh.useState)(null);
-          return (0, xh.useEffect)((() => {
-            if (!bh) return void Vh(null);
-            let Bh = !1;
-            return Mh(hh).then((hh => {
-              Bh || Vh(hh)
-            }), (hh => {
-              console.error("[CodeEditor] could not collect the imported plugins", hh), Bh || Vh(null)
+          t: ua
+        } = (0, gK.C)(), Ya = !Zw && Tw > kw, qa = Ya ? RK.R : RK.C, ga = (0, pK.useCallback)(((KK, wK, iK) => {
+          AK.m.OU("CodeEditorGoToLine", {
+            path: KK,
+            line: wK,
+            column: iK
+          }), mK && Jp(KK)
+        }), [mK, Jp]), Ia = (0, pK.useMemo)((() => mK ? gp.c : GK && Mp.forBlock(GK)), [mK, GK]), La = (0, pK.useCallback)((() => {
+          const KK = ap.current;
+          "codeBlock" === (null === KK || void 0 === KK ? void 0 : KK.kind) ? AK.m.OU("codeCollabRun", {
+            docKey: (0, HK.u)(KK),
+            runId: Mp.startRun(KK.pos)
+          }): Ua(!0)
+        }), [Ua]), Ha = !!Ai && (mK || !!kK.current), ha = Ip({
+          store: Ia,
+          codeBlock: !mK,
+          run: Ha ? La : null,
+          goToLine: ga
+        }), Na = (0, pK.useCallback)((KK => {
+          qp.current = KK
+        }), []), ba = function(KK, wK) {
+          const [iK, aK] = (0, pK.useState)(null);
+          return (0, pK.useEffect)((() => {
+            if (!wK) return void aK(null);
+            let iK = !1;
+            return lK(KK).then((KK => {
+              iK || aK(KK)
+            }), (KK => {
+              console.error("[CodeEditor] could not collect the imported plugins", KK), iK || aK(null)
             })), () => {
-              Bh = !0
+              iK = !0
             }
-          }), [hh, bh]), Bh
-        }(gB, zh);
-        (0, xh.useEffect)((() => {
-          YV && AB && !YV.includes(AB) && (MB(null), uB(null), yh && !hx.current && ix(Bx.current))
-        }), [AB, YV, yh, ix]), fx.current = {
-          collabState: pB,
-          ensureJoinedPath: Yx,
-          waitForLobbyPath: Qx,
-          pullLobbyFiles: ex,
-          t: tV,
-          canEditCode: !!xB
-        }, tx.current || (tx.current = new Ob({
+          }), [KK, wK]), iK
+        }(oi, FK);
+        (0, pK.useEffect)((() => {
+          ba && Bi && !ba.includes(Bi) && (Kp(null), ip(null), mK && !pp.current && Np(Ap.current))
+        }), [Bi, ba, mK, Np]), Yp.current = {
+          collabState: Di,
+          ensureJoinedPath: bp,
+          waitForLobbyPath: Cp,
+          pullLobbyFiles: Gp,
+          t: ua,
+          canEditCode: !!Ai
+        }, Pp.current || (Pp.current = new Xw({
           getLobbyFiles: () => ({
-            ...Zx.current,
-            ...(0, ch.k)(eB.current.assets)
+            ...Up.current,
+            ...(0, ZK.i)(Ti.current.assets)
           }),
-          deleteSchematic: async hh => {
-            const bh = await Rb({
+          deleteSchematic: async KK => {
+            const wK = await Qw({
               action: "remove",
-              path: hh,
-              expectedRevision: eB.current.revision
+              path: KK,
+              expectedRevision: Ti.current.revision
             });
-            GB(bh)
+            Gi(wK)
           },
-          getActivePath: () => Bx.current,
+          getActivePath: () => Ap.current,
           getCollabSnapshot: () => {
-            var hh;
-            if (xx.current) return null;
-            const bh = null === (hh = fx.current) || void 0 === hh ? void 0 : hh.collabState;
-            return bh ? {
-              doc: bh.doc,
-              version: bh.version,
-              clientID: bh.clientID,
-              docKey: bh.docKey,
-              httpConfig: bh.httpConfig
+            var KK;
+            if (Xp.current) return null;
+            const wK = null === (KK = Yp.current) || void 0 === KK ? void 0 : KK.collabState;
+            return wK ? {
+              doc: wK.doc,
+              version: wK.version,
+              clientID: wK.clientID,
+              docKey: wK.docKey,
+              httpConfig: wK.httpConfig
             } : null
           },
-          replaceActiveDoc: (hh, bh) => {
-            var Bh, xh;
-            return null !== (Bh = null === (xh = Xx.current) || void 0 === xh ? void 0 : xh.call(Xx, hh, bh)) && void 0 !== Bh && Bh
+          replaceActiveDoc: (KK, wK) => {
+            var iK, pK;
+            return null !== (iK = null === (pK = qp.current) || void 0 === pK ? void 0 : pK.call(qp, KK, wK)) && void 0 !== iK && iK
           },
-          ensureJoined: hh => fx.current.ensureJoinedPath(hh),
-          createFile: (hh, bh) => {
-            !1 !== (null === bh || void 0 === bh ? void 0 : bh.focus) && (Rx.current = hh), vh.gameBridge.send("sendCodeCollab", {
-              Zx: Qh.b.CreateFile,
-              Rx: (0, Qh.A)({
+          ensureJoined: KK => Yp.current.ensureJoinedPath(KK),
+          createFile: (KK, wK) => {
+            !1 !== (null === wK || void 0 === wK ? void 0 : wK.focus) && (vp.current = KK), VK.gameBridge.send("sendCodeCollab", {
+              Vp: HK.b.CreateFile,
+              rp: (0, HK.u)({
                 kind: "lobby",
-                path: Bx.current
+                path: Ap.current
               }),
-              YR: hh
+              uQ: KK
             })
           },
-          renameFile: (hh, bh) => {
-            const Bh = (0, Qh.A)({
+          renameFile: (KK, wK) => {
+            const iK = (0, HK.u)({
               kind: "lobby",
-              path: Bx.current
+              path: Ap.current
             });
-            Bx.current === hh && (nx.current = {
-              fromPath: hh,
-              toPath: bh
-            }, UB(bh)), vh.gameBridge.send("sendCodeCollab", {
-              Zx: Qh.b.RenameFile,
-              Rx: Bh,
-              YR: hh,
-              QR: bh
+            Ap.current === KK && (sp.current = {
+              fromPath: KK,
+              toPath: wK
+            }, ni(wK)), VK.gameBridge.send("sendCodeCollab", {
+              Vp: HK.b.RenameFile,
+              rp: iK,
+              uQ: KK,
+              YQ: wK
             })
           },
-          deleteFile: hh => {
-            Lx(hh)
+          deleteFile: KK => {
+            Dp(KK)
           },
-          waitForLobbyPath: (hh, bh, Bh) => fx.current.waitForLobbyPath(hh, bh, Bh),
-          pullLobbyFiles: () => fx.current.pullLobbyFiles(),
-          setMessage: (hh, bh) => {
-            wx({
-              message: hh,
-              type: bh
+          waitForLobbyPath: (KK, wK, iK) => Yp.current.waitForLobbyPath(KK, wK, iK),
+          pullLobbyFiles: () => Yp.current.pullLobbyFiles(),
+          setMessage: (KK, wK) => {
+            Lp({
+              message: KK,
+              type: wK
             })
           },
           onUnlinked: () => {
-            Wx(!1)
+            tp(!1)
           },
-          t: hh => fx.current.t(hh),
-          canEditCode: () => fx.current.canEditCode,
+          t: KK => Yp.current.t(KK),
+          canEditCode: () => Yp.current.canEditCode,
           getStorageKey: () => {
             const {
-              gameNameWithVariation: hh,
-              lobbyName: bh
-            } = vh.gameBridge.latest("connectedGame");
-            return (0, Eh.e)(hh, bh)
+              gameNameWithVariation: KK,
+              lobbyName: wK
+            } = VK.gameBridge.latest("connectedGame");
+            return (0, nK.d)(KK, wK)
           }
         }));
-        const QV = (0, xh.useCallback)((async hh => {
-            const bh = tx.current;
-            if (!bh) return !1;
+        const Ca = (0, pK.useCallback)((async KK => {
+            const wK = Pp.current;
+            if (!wK) return !1;
             try {
-              return await bh.writeLobbyFiles(hh)
-            } catch (Bh) {
-              return console.error("World Code AI: couldn't write the change", Bh), !1
+              return await wK.writeLobbyFiles(KK)
+            } catch (iK) {
+              return console.error("World Code AI: couldn't write the change", iK), !1
             }
           }), []),
-          LV = (0, xh.useCallback)((async hh => {
-            var bh, Bh;
-            const xh = null === (bh = hh.find((hh => hh.path === Cx.d))) || void 0 === bh ? void 0 : bh.text,
-              Vh = bx.current;
-            return void 0 !== xh && "codeBlock" === (null === Vh || void 0 === Vh ? void 0 : Vh.kind) && (!(null === (Bh = Xx.current) || void 0 === Bh || !Bh.call(Xx, (0, Qh.A)(Vh), xh)) && (Ph.current = xh, Eb(xh), !0))
+          Da = (0, pK.useCallback)((async KK => {
+            var wK, iK;
+            const pK = null === (wK = KK.find((KK => KK.path === hp.e))) || void 0 === wK ? void 0 : wK.text,
+              aK = ap.current;
+            return void 0 !== pK && "codeBlock" === (null === aK || void 0 === aK ? void 0 : aK.kind) && (!(null === (iK = qp.current) || void 0 === iK || !iK.call(qp, (0, HK.u)(aK), pK)) && (TK.current = pK, Bw(pK), !0))
           }), []),
-          pV = (0, xh.useCallback)((async () => {
+          Ja = (0, pK.useCallback)((async () => {
             try {
-              var hh, bh;
-              const Bh = await bV(Yh.h);
-              return !1 === Bh.canSeeCode ? null : null !== (hh = Bh.files) && void 0 !== hh ? hh : {
-                [Yh.h]: null !== (bh = Bh.code) && void 0 !== bh ? bh : ""
+              var KK, wK;
+              const iK = await Aa(LK.d);
+              return !1 === iK.canSeeCode ? null : null !== (KK = iK.files) && void 0 !== KK ? KK : {
+                [LK.d]: null !== (wK = iK.code) && void 0 !== wK ? wK : ""
               }
-            } catch (Bh) {
-              return console.error("World Code AI: couldn't read World Code for a code block", Bh), null
+            } catch (iK) {
+              return console.error("World Code AI: couldn't read World Code for a code block", iK), null
             }
           }), []),
-          dV = (0, xh.useMemo)((() => ({
-            [Cx.d]: Mb
-          })), [Mb]),
-          IV = (0, xh.useCallback)(((hh, bh) => {
-            kh.i.OW("CodeEditorGoToLine", {
-              path: Cx.d,
-              line: bh
+          Ma = (0, pK.useMemo)((() => ({
+            [hp.e]: nw
+          })), [nw]),
+          Oa = (0, pK.useCallback)(((KK, wK) => {
+            AK.m.OU("CodeEditorGoToLine", {
+              path: hp.e,
+              line: wK
             })
           }), []);
-        (0, xh.useEffect)((() => {
-          zb && zh && Ab(yb)
-        }), [zb, zh, yb]);
-        const JV = (0, xh.useCallback)((() => {
-            var hh, bh;
-            vV();
-            const Bh = (0, Xh.isTouchscreen)() ? "open World Code again" : `press ${null!==(hh=null===(bh=Kh.A.OpenCodeEditor)||void 0===bh?void 0:bh[0])&&void 0!==hh?hh:"F8"}`,
-              xh = yh ? `\ud83e\udd16 Try out your change, then ${Bh} to tell the AI Helper how it went.` : "\ud83e\udd16 Click the code block to try your change, then open it again to tell the AI Helper how it went.";
-            kh.i.OW("chat", {
+        (0, pK.useEffect)((() => {
+          Zw && FK && lw(Tw)
+        }), [Zw, FK, Tw]);
+        const da = (0, pK.useCallback)((() => {
+            var KK, wK;
+            Ua();
+            const iK = (0, cK.isTouchscreen)() ? "open World Code again" : `press ${null!==(KK=null===(wK=PK.A.OpenCodeEditor)||void 0===wK?void 0:wK[0])&&void 0!==KK?KK:"F8"}`,
+              pK = mK ? `\ud83e\udd16 Try out your change, then ${iK} to tell the AI Helper how it went.` : "\ud83e\udd16 Click the code block to try your change, then open it again to tell the AI Helper how it went.";
+            AK.m.OU("chat", {
               content: [{
-                str: xh,
+                str: pK,
                 style: {
-                  color: Ih.q.cyanUiText
+                  color: CK.r.cyanUiText
                 }
               }]
             })
-          }), [vV, yh]),
-          SV = (0, xh.useCallback)((hh => {
-            const bh = rh,
-              Bh = Ah.current;
-            yh || !bh || vh.gameBridge.lookup("codeBlockClickable", bh) ? (0, Fx.k)(hh, {
+          }), [Ua, mK]),
+          fa = (0, pK.useCallback)((KK => {
+            const wK = GK,
+              iK = kK.current;
+            mK || !wK || VK.gameBridge.lookup("codeBlockClickable", wK) ? (0, Zp.k)(KK, {
               submit: () => {
-                vV(), kh.i.OW("chat", {
+                Ua(), AK.m.OU("chat", {
                   content: [{
                     str: "\ud83e\udd16 Testing your change. The AI Helper comes back in a moment.",
                     style: {
-                      color: Ih.q.cyanUiText
+                      color: CK.r.cyanUiText
                     }
                   }]
-                }), !yh && bh && setTimeout((() => {
-                  vh.gameBridge.send("clickCodeBlock", bh)
+                }), !mK && wK && setTimeout((() => {
+                  VK.gameBridge.send("clickCodeBlock", wK)
                 }), 1e3)
               },
               reopen: () => {
-                (0, tB.t)() || (yh ? kh.i.OW("EditLobbyCode", {
-                  pos: bh
-                }) : kh.i.OW("EditCodeBlock", {
-                  pos: bh,
-                  canChangePos: Bh
+                (0, ci.s)() || (mK ? AK.m.OU("EditLobbyCode", {
+                  pos: wK
+                }) : AK.m.OU("EditCodeBlock", {
+                  pos: wK,
+                  canChangePos: iK
                 }))
               }
-            }) : JV()
-          }), [vV, yh, rh, JV]),
-          aV = (0, xh.useCallback)((() => {
-            cb(!1)
-          }), [cb]),
-          NV = (0, xh.useRef)(rx);
-        NV.current = rx;
-        const gV = (0, xh.useCallback)((function(hh) {
-            let bh = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
-            kh.i.OW("WorldCodeAiDraft", {
-              text: hh,
-              send: bh
-            }), kh.i.OW("EditLobbyCode", {
-              pos: rh
+            }) : da()
+          }), [Ua, mK, GK, da]),
+          ea = (0, pK.useCallback)((() => {
+            xw(!1)
+          }), [xw]),
+          oa = (0, pK.useRef)(np);
+        oa.current = np;
+        const Fa = (0, pK.useCallback)((function(KK) {
+            let wK = arguments.length > 1 && void 0 !== arguments[1] && arguments[1];
+            AK.m.OU("WorldCodeAiDraft", {
+              text: KK,
+              send: wK
+            }), AK.m.OU("EditLobbyCode", {
+              pos: GK
             })
-          }), [rh]),
-          FV = (0, xh.useCallback)((hh => {
-            hh.codeBlock && !yh && NV.current(), hh.codeBlock ? kh.i.OW("EditCodeBlock", {
-              pos: [...hh.pos],
-              canChangePos: hh.canChangePos
-            }) : kh.i.OW("EditLobbyCode", {
-              pos: rh
+          }), [GK]),
+          Za = (0, pK.useCallback)((KK => {
+            KK.codeBlock && !mK && oa.current(), KK.codeBlock ? AK.m.OU("EditCodeBlock", {
+              pos: [...KK.pos],
+              canChangePos: KK.canChangePos
+            }) : AK.m.OU("EditLobbyCode", {
+              pos: GK
             })
-          }), [rh, yh]);
-        (0, Oh.h)("WorldCodeAiDraft", (hh => {
-          yh && (jb(hh), cb(!0))
+          }), [GK, mK]);
+        (0, XK.f)("WorldCodeAiDraft", (KK => {
+          mK && (zw(KK), xw(!0))
         }));
-        const sV = !!xB && !!ZB && aB.l.includes(ZB),
-          qV = !!xB && !!WB && aB.e.includes(WB);
-        (0, xh.useEffect)((() => {
-          zh && zb && BB && !sV && mb(!1)
-        }), [zh, zb, BB, sV]);
-        const zV = (0, xh.useCallback)((() => {
-            cb(!1), mb(!1)
-          }), [cb]),
+        const xa = !!Ai && !!Wi && fi.j.includes(Wi),
+          ya = !!Ai && !!ji && fi.e.includes(ji);
+        (0, pK.useEffect)((() => {
+          FK && Zw && ai && !xa && Yw(!1)
+        }), [FK, Zw, ai, xa]);
+        const za = (0, pK.useCallback)((() => {
+            xw(!1), Yw(!1)
+          }), [xw]),
           {
-            IW: cV,
-            setWorld: DV,
-            toggleWorld: jV
-          } = function(hh) {
+            pv: Sa,
+            setWorld: ma,
+            toggleWorld: Ta
+          } = function(KK) {
             let {
-              showAi: bh,
-              showDocs: Bh,
-              showChat: Vh,
-              showConsole: kh,
-              hideOtherRightPanels: Oh
-            } = hh;
-            const [vh, Zh] = (0, xh.useState)("hidden"), Rh = (0, xh.useRef)(null), nh = (0, xh.useCallback)((() => {
-              Rh.current = null, Zh((hh => "hidden" === hh ? hh : (0, Ib.g)() ? "hidden" : "shown"))
+              showAi: wK,
+              showDocs: iK,
+              showChat: aK,
+              showConsole: AK,
+              hideOtherRightPanels: XK
+            } = KK;
+            const [VK, rK] = (0, pK.useState)("hidden"), QK = (0, pK.useRef)(null), WK = (0, pK.useCallback)((() => {
+              QK.current = null, rK((KK => "hidden" === KK ? KK : (0, Dw.i)() ? "hidden" : "shown"))
             }), []);
-            (0, xh.useEffect)((() => {
-              (bh || Bh) && nh()
-            }), [bh, Bh, nh]), (0, xh.useEffect)((() => {
-              Vh && nh()
-            }), [Vh, nh]), (0, xh.useEffect)((() => {
-              kh && nh()
-            }), [kh, nh]);
-            const oh = "hidden" !== vh && (0, Ib.g)();
-            (0, xh.useLayoutEffect)((() => {
-              if (oh) {
-                const hh = document.activeElement;
-                hh instanceof HTMLElement && hh.closest(".cm-content") && (Rh.current = hh, hh.blur())
+            (0, pK.useEffect)((() => {
+              (wK || iK) && WK()
+            }), [wK, iK, WK]), (0, pK.useEffect)((() => {
+              aK && WK()
+            }), [aK, WK]), (0, pK.useEffect)((() => {
+              AK && WK()
+            }), [AK, WK]);
+            const UK = "hidden" !== VK && (0, Dw.i)();
+            (0, pK.useLayoutEffect)((() => {
+              if (UK) {
+                const KK = document.activeElement;
+                KK instanceof HTMLElement && KK.closest(".cm-content") && (QK.current = KK, KK.blur())
               } else {
-                var hh;
-                null === (hh = Rh.current) || void 0 === hh || hh.focus(), Rh.current = null
+                var KK;
+                null === (KK = QK.current) || void 0 === KK || KK.focus(), QK.current = null
               }
-            }), [oh]);
-            const Wh = (0, xh.useCallback)((() => {
-              "hidden" === vh ? (Zh("shown"), (0, Ib.g)() && Oh()) : Zh("hidden")
-            }), [vh, Oh]);
+            }), [UK]);
+            const vK = (0, pK.useCallback)((() => {
+              "hidden" === VK ? (rK("shown"), (0, Dw.i)() && XK()) : rK("hidden")
+            }), [VK, XK]);
             return {
-              IW: vh,
-              setWorld: Zh,
-              toggleWorld: Wh
+              pv: VK,
+              setWorld: rK,
+              toggleWorld: vK
             }
           }({
-            showAi: zb,
-            showDocs: Hb,
-            showChat: wb,
-            showConsole: CV.shown,
-            hideOtherRightPanels: zV
+            showAi: Zw,
+            showDocs: jw,
+            showChat: qw,
+            showConsole: ha.shown,
+            hideOtherRightPanels: za
           }),
-          eV = (0, xh.useCallback)((() => {
-            DV("hidden")
-          }), [DV]),
-          GV = (0, xh.useCallback)((() => {
-            lb(!1)
+          Ga = (0, pK.useCallback)((() => {
+            ma("hidden")
+          }), [ma]),
+          Ea = (0, pK.useCallback)((() => {
+            gw(!1)
           }), []),
-          yV = zb && null !== hB && BB,
-          PV = (0, xh.useCallback)((() => {
-            jb(null)
+          ka = Zw && null !== wi && ai,
+          la = (0, pK.useCallback)((() => {
+            zw(null)
           }), []),
-          [rV, UV] = (0, xh.useState)(null);
-        (0, Oh.h)("WorldCodeAiSelection", (hh => {
-          zh && (UV(hh), cb(!0), mb(!1))
+          [na, Ba] = (0, pK.useState)(null);
+        (0, XK.f)("WorldCodeAiSelection", (KK => {
+          FK && (Ba(KK), xw(!0), Yw(!1))
         }));
-        const AV = (0, xh.useCallback)((() => {
-          UV(null)
+        const KA = (0, pK.useCallback)((() => {
+          Ba(null)
         }), []);
-        (0, xh.useEffect)((() => Kx.d.subscribeErrors((hh => {
+        (0, pK.useEffect)((() => gp.c.subscribeErrors((KK => {
           let {
-            text: bh
-          } = hh;
-          (yh || null !== ub.current) && (Gb((hh => [...hh, bh].slice(-10))), Pb((hh => hh + 1)), (0, Fx.f)(bh))
-        }))), [yh]), (0, xh.useEffect)((() => {
-          if (!zh || !yh || !Tx) return;
-          let hh = !1;
-          return (async (bh, Bh) => {
-            const xh = await (null === (bh = tx.current) || void 0 === bh ? void 0 : bh.tryRestoreHandle());
-            !hh && xh && (Wx(!0), null === (Bh = tx.current) || void 0 === Bh || Bh.startWhenReady())
+            text: wK
+          } = KK;
+          (mK || null !== Ki.current) && (mw((KK => [...KK, wK].slice(-10))), Gw((KK => KK + 1)), (0, Zp.f)(wK))
+        }))), [mK]), (0, pK.useEffect)((() => {
+          if (!FK || !mK || !Rp) return;
+          let KK = !1;
+          return (async (wK, iK) => {
+            const pK = await (null === (wK = Pp.current) || void 0 === wK ? void 0 : wK.tryRestoreHandle());
+            !KK && pK && (tp(!0), null === (iK = Pp.current) || void 0 === iK || iK.startWhenReady())
           })(), () => {
-            hh = !0
+            KK = !0
           }
-        }), [zh, yh, Tx]), (0, xh.useEffect)((() => {
-          var hh;
-          zh || (null === (hh = tx.current) || void 0 === hh || hh.stopContinuousSync(), lx(!1), HB.current && (HB.current = !1, (0, Rh.b)()))
-        }), [zh, lx]);
-        const MV = (0, xh.useCallback)((async () => {
-            if (Tx && tx.current) try {
-              if (!await tx.current.linkFolder()) return;
-              Wx(!0), await tx.current.startWhenReady()
-            } catch (hh) {
-              console.error("[WorldCodeDirectorySync] Link failed", hh), wx({
-                message: tV("codeEditor:directorySyncError"),
+        }), [FK, mK, Rp]), (0, pK.useEffect)((() => {
+          var KK;
+          FK || (null === (KK = Pp.current) || void 0 === KK || KK.stopContinuousSync(), Hp(!1), Ri.current && (Ri.current = !1, (0, QK.b)()))
+        }), [FK, Hp]);
+        const wA = (0, pK.useCallback)((async () => {
+            if (Rp && Pp.current) try {
+              if (!await Pp.current.linkFolder()) return;
+              tp(!0), await Pp.current.startWhenReady()
+            } catch (KK) {
+              console.error("[WorldCodeDirectorySync] Link failed", KK), Lp({
+                message: ua("codeEditor:directorySyncError"),
                 type: "warning"
               })
             }
-          }), [Tx, tV]),
-          EV = (0, xh.useCallback)((async () => {
-            tx.current && await tx.current.unlinkFolder()
+          }), [Rp, ua]),
+          iA = (0, pK.useCallback)((async () => {
+            Pp.current && await Pp.current.unlinkFolder()
           }), []),
-          uV = (0, xh.useCallback)((() => {
-            Tx ? ox ? EV() : MV() : ah.NotificationProvider.showAlertPopup({
+          pA = (0, pK.useCallback)((() => {
+            Rp ? jp ? iA() : wA() : MK.NotificationProvider.showAlertPopup({
               title: "codeEditor:directorySyncUnsupported",
               subtitle: "codeEditor:directorySyncUnsupportedBody",
               confirmText: "general:ok",
-              middleScreenPopupContainerClassName: eh.c
+              middleScreenPopupContainerClassName: zK.b
             })
-          }), [Tx, ox, MV, EV]),
-          hk = {
-            chat: wb && Yb,
-            console: CV.shown,
-            worldView: "hidden" !== cV,
-            docs: Hb,
-            ai: yV
+          }), [Rp, jp, wA, iA]),
+          aA = {
+            chat: qw && Hw,
+            console: ha.shown,
+            worldView: "hidden" !== Sa,
+            docs: jw,
+            ai: ka
           },
-          bk = CB(Jb.filter((hh => hk[hh]))),
-          Bk = hh => bk.includes(hh),
-          xk = Bk("worldView") && !(yh && null !== Sb),
-          Vk = hh => hk[hh] && !Bk(hh),
-          kk = (hh, bh) => () => {
-            Vk(hh) ? rb(hh) : bh()
+          AA = Li(Jw.filter((KK => aA[KK]))),
+          XA = KK => AA.includes(KK),
+          VA = XA("worldView") && !(mK && null !== Mw),
+          rA = KK => aA[KK] && !XA(KK),
+          QA = (KK, wK) => () => {
+            rA(KK) ? Ew(KK) : wK()
           },
-          Ok = sV && Vk("docs") ? "docs" : qV && Vk("ai") && "ai";
-        (0, xh.useEffect)((() => {
-          Ok && rb(Ok)
-        }), [Ok]);
-        const vk = (0, gh.jsx)(vx, {
-            shown: cV,
-            inView: xk,
-            setShown: DV,
-            canInsertCode: !!xB && !AB,
-            unlock: yh ? Dx : jx
+          WA = xa && rA("docs") ? "docs" : ya && rA("ai") && "ai";
+        (0, pK.useEffect)((() => {
+          WA && Ew(WA)
+        }), [WA]);
+        const UA = (0, dK.jsx)(Wp, {
+            shown: Sa,
+            inView: VA,
+            setShown: ma,
+            canInsertCode: !!Ai && !Bi,
+            unlock: mK ? mp : Tp
           }),
-          Zk = (0, gh.jsx)(xh.Suspense, {
-            fallback: (0, gh.jsx)("div", {
+          vA = (0, dK.jsx)(pK.Suspense, {
+            fallback: (0, dK.jsx)("div", {
               className: "DocsPanel",
-              children: (0, gh.jsx)(mh.c, {})
+              children: (0, dK.jsx)(uK.e, {})
             }),
-            children: (0, gh.jsx)(Mx, {
-              popOutDocs: WV,
-              hideDocs: TV,
-              tutorialEnabled: !!xB
+            children: (0, dK.jsx)(wa, {
+              popOutDocs: Ra,
+              hideDocs: ca,
+              tutorialEnabled: !!Ai
             })
           }),
-          Rk = yV && (0, gh.jsx)(xh.Suspense, {
-            fallback: (0, gh.jsx)("div", {
+          sA = ka && (0, dK.jsx)(pK.Suspense, {
+            fallback: (0, dK.jsx)("div", {
               className: "CodeEditorPanelLoading",
-              children: (0, gh.jsx)(mh.c, {})
+              children: (0, dK.jsx)(uK.e, {})
             }),
-            children: (0, gh.jsx)(Ex, {
-              target: hB,
-              chatKey: `${QB.gameNameWithVariation}/${QB.lobbyName}/aiHelper`,
-              historyKey: `${QB.gameNameWithVariation}/${QB.lobbyName}/${hB.key}`,
-              schematicId: sB,
-              files: hB.codeBlock ? dV : gB,
-              activePath: hB.codeBlock ? Cx.d : rB,
-              canEdit: !!xB && (hB.codeBlock ? !!Ah.current : !AB),
-              isLoaded: null !== pB,
-              errors: eb,
-              errorCount: yb,
-              applyFiles: hB.codeBlock ? LV : QV,
-              submit: JV,
-              testRun: SV,
-              close: aV,
-              goToLine: hB.codeBlock ? IV : KV,
-              openWorldCode: hB.codeBlock ? gV : void 0,
-              readWorldCode: hB.codeBlock ? pV : void 0,
-              viewChunk: ux,
-              viewGameState: hV,
-              openTarget: xB ? FV : void 0,
-              draft: Db,
-              onDraftUsed: PV,
-              selection: rV,
-              onSelectionUsed: AV
-            }, hB.key)
+            children: (0, dK.jsx)(ia, {
+              target: wi,
+              chatKey: `${bi.gameNameWithVariation}/${bi.lobbyName}/aiHelper`,
+              historyKey: `${bi.gameNameWithVariation}/${bi.lobbyName}/${wi.key}`,
+              schematicId: Zi,
+              files: wi.codeBlock ? Ma : oi,
+              activePath: wi.codeBlock ? hp.e : li,
+              canEdit: !!Ai && (wi.codeBlock ? !!kK.current : !Bi),
+              isLoaded: null !== Di,
+              errors: Sw,
+              errorCount: Tw,
+              applyFiles: wi.codeBlock ? Da : Ca,
+              submit: da,
+              testRun: fa,
+              close: ea,
+              goToLine: wi.codeBlock ? Oa : ga,
+              openWorldCode: wi.codeBlock ? Fa : void 0,
+              readWorldCode: wi.codeBlock ? Ja : void 0,
+              viewChunk: pa,
+              viewGameState: aa,
+              openTarget: Ai ? Za : void 0,
+              draft: yw,
+              onDraftUsed: la,
+              selection: na,
+              onSelectionUsed: KA
+            }, wi.key)
           }),
-          nk = yh && "hidden" !== cV,
-          Wk = {
-            CodeEditorLight: nb,
-            WorldShown: xk,
-            WorldTouchControl: "touchControls" === db
+          jA = mK && "hidden" !== Sa,
+          tA = {
+            CodeEditorLight: Ww,
+            WorldShown: VA,
+            WorldTouchControl: "touchControls" === Cw
           },
-          Tk = (0, gh.jsxs)(gh.Fragment, {
-            children: [(0, gh.jsx)(JB.f, {
-              tooltipInner: tV(VB ? "codeEditor:exportTooltip" : "codeEditor:exportOwnerOnly"),
-              delayShow: VB ? void 0 : 0,
-              hideTooltip: "exportButton" === kB,
-              children: (0, gh.jsx)(SB.h, {
+          RA = (0, dK.jsxs)(dK.Fragment, {
+            children: [(0, dK.jsx)(Oi.d, {
+              tooltipInner: ua(Xi ? "codeEditor:exportTooltip" : "codeEditor:exportOwnerOnly"),
+              delayShow: Xi ? void 0 : 0,
+              hideTooltip: "exportButton" === Vi,
+              children: (0, dK.jsx)(di.l, {
                 tutorial: "welcome",
                 step: "exportButton",
-                text: tV("codeEditor:tutorialExport"),
-                enabled: !!xB,
-                children: (0, gh.jsx)(fh.l, {
+                text: ua("codeEditor:tutorialExport"),
+                enabled: !!Ai,
+                children: (0, dK.jsx)(RK.k, {
                   className: "CodeEditorButton",
-                  disabled: !VB,
+                  disabled: !Xi,
                   onClick: () => {
-                    ZV()
+                    va()
                   },
                   padDestructive: !0,
-                  children: tV("codeEditor:exportWorld")
+                  children: ua("codeEditor:exportWorld")
                 })
               })
-            }), VB && Date.now() < Date.UTC(2027, 0, 1) && (0, gh.jsx)(zB, {
-              onExport: ZV
-            }), (0, gh.jsx)(Ix, {
-              IW: cV,
-              setWorld: DV,
-              toggleWorld: jV,
-              aiShown: yV,
-              closeAi: aV
+            }), Xi && Date.now() < Date.UTC(2027, 0, 1) && (0, dK.jsx)(yi, {
+              onExport: va
+            }), (0, dK.jsx)(Op, {
+              pv: Sa,
+              setWorld: ma,
+              toggleWorld: Ta,
+              aiShown: ka,
+              closeAi: ea
             })]
           }),
-          Hk = xB && (0, gh.jsx)(JB.f, {
-            tooltipInner: tV("codeEditor:helpTooltip"),
-            hideTooltip: "helpButton" === kB,
-            children: (0, gh.jsx)(SB.h, {
+          cA = Ai && (0, dK.jsx)(Oi.d, {
+            tooltipInner: ua("codeEditor:helpTooltip"),
+            hideTooltip: "helpButton" === Vi,
+            children: (0, dK.jsx)(di.l, {
               tutorial: "welcome",
               step: "helpButton",
-              text: tV("codeEditor:tutorialHelpButton"),
+              text: ua("codeEditor:tutorialHelpButton"),
               placement: "bottom",
-              children: (0, gh.jsx)(fh.c, {
+              children: (0, dK.jsx)(RK.f, {
                 className: "CodeEditorHelpButton",
-                ariaLabel: tV("codeEditor:helpTooltip"),
+                ariaLabel: ua("codeEditor:helpTooltip"),
                 onClick: () => {
-                  (0, aB.h)("helpButton"), ah.NotificationProvider.showCustomPopup({
-                    body: hh => (0, gh.jsx)(NB, {
-                      close: hh
+                  (0, fi.h)("helpButton"), MK.NotificationProvider.showCustomPopup({
+                    body: KK => (0, dK.jsx)(ei, {
+                      close: KK
                     }),
                     unlockPointerKey: "codeEditorTutorials",
-                    middleScreenPopupContainerClassName: eh.c
+                    middleScreenPopupContainerClassName: zK.b
                   })
                 },
-                children: (0, gh.jsx)("div", {
+                children: (0, dK.jsx)("div", {
                   className: "CodeEditorHelpButtonInner",
-                  children: (0, gh.jsx)(Jh.b, {
+                  children: (0, dK.jsx)(DK.b, {
                     name: "circle-question"
                   })
                 })
               })
             })
           }),
-          tk = (0, gh.jsxs)(gh.Fragment, {
-            children: [(0, gh.jsx)(SB.b, {
+          PA = (0, dK.jsxs)(dK.Fragment, {
+            children: [(0, dK.jsx)(di.d, {
               tutorial: "welcome",
               step: "codeBlockIntro",
-              text: tV("codeEditor:tutorialCodeBlockIntro"),
-              enabled: !!xB && !yh
-            }), (0, gh.jsx)(SB.b, {
+              text: ua("codeEditor:tutorialCodeBlockIntro"),
+              enabled: !!Ai && !mK
+            }), (0, dK.jsx)(di.d, {
               tutorial: "welcome",
               step: "worldCodeIntro",
-              text: (0, gh.jsxs)(gh.Fragment, {
-                children: [(0, gh.jsx)("p", {
-                  children: tV("codeEditor:tutorialWorldCodeWelcome")
-                }), (0, gh.jsxs)("ul", {
+              text: (0, dK.jsxs)(dK.Fragment, {
+                children: [(0, dK.jsx)("p", {
+                  children: ua("codeEditor:tutorialWorldCodeWelcome")
+                }), (0, dK.jsxs)("ul", {
                   className: "TutorialStepList",
-                  children: [(0, gh.jsx)("li", {
-                    children: tV("codeEditor:tutorialWorldCodeUseSetUp")
-                  }), (0, gh.jsx)("li", {
-                    children: tV("codeEditor:tutorialWorldCodeUseReact")
-                  }), (0, gh.jsx)("li", {
-                    children: tV("codeEditor:tutorialWorldCodeUseRun")
+                  children: [(0, dK.jsx)("li", {
+                    children: ua("codeEditor:tutorialWorldCodeUseSetUp")
+                  }), (0, dK.jsx)("li", {
+                    children: ua("codeEditor:tutorialWorldCodeUseReact")
+                  }), (0, dK.jsx)("li", {
+                    children: ua("codeEditor:tutorialWorldCodeUseRun")
                   })]
                 })]
               }),
-              enabled: !!xB && yh
-            }), (0, gh.jsx)(Fh, {
-              peers: null !== (bh = null === pB || void 0 === pB ? void 0 : pB.peers) && void 0 !== bh ? bh : []
-            }), (0, gh.jsxs)("div", {
-              className: lh()("CodeEditorMainArea", {
-                WorldCovers: xk && "expanded" === cV,
-                WorldCoversWhenNarrow: xk && "shown" === cV
+              enabled: !!Ai && mK
+            }), (0, dK.jsx)(fK, {
+              peers: null !== (wK = null === Di || void 0 === Di ? void 0 : Di.peers) && void 0 !== wK ? wK : []
+            }), (0, dK.jsxs)("div", {
+              className: qK()("CodeEditorMainArea", {
+                WorldCovers: VA && "expanded" === Sa,
+                WorldCoversWhenNarrow: VA && "shown" === Sa
               }),
-              children: [(0, gh.jsxs)(iB, {
+              children: [(0, dK.jsxs)(Hi, {
                 panels: {
-                  chat: hk.chat && {
-                    content: (0, gh.jsx)(yB, {
-                      inputRef: Cb
+                  chat: aA.chat && {
+                    content: (0, dK.jsx)(Ei, {
+                      inputRef: Iw
                     }),
-                    close: GV
+                    close: Ea
                   },
-                  console: hk.console && {
-                    content: CV.render(),
-                    close: CV.close
+                  console: aA.console && {
+                    content: ha.render(),
+                    close: ha.close
                   },
-                  worldView: hk.worldView && {
-                    content: vk,
-                    close: eV
+                  worldView: aA.worldView && {
+                    content: UA,
+                    close: Ga
                   },
-                  docs: hk.docs && {
-                    content: Zk,
-                    close: sV ? void 0 : TV
+                  docs: aA.docs && {
+                    content: vA,
+                    close: xa ? void 0 : ca
                   },
-                  ai: hk.ai && {
-                    content: Rk,
-                    close: qV ? void 0 : aV
+                  ai: aA.ai && {
+                    content: sA,
+                    close: ya ? void 0 : ea
                   }
                 },
-                worldExpanded: "expanded" === cV,
-                children: [yh && (0, gh.jsx)(Gh, {
-                  schematics: DB.assets,
-                  onManageSchematic: hh => {
-                    xB && ah.NotificationProvider.showCustomPopup({
-                      body: bh => (0, gh.jsx)(tb, {
-                        initialPath: hh,
-                        onChanged: GB,
-                        onClose: bh
+                worldExpanded: "expanded" === Sa,
+                children: [mK && (0, dK.jsx)(SK, {
+                  schematics: Si.assets,
+                  onManageSchematic: KK => {
+                    Ai && MK.NotificationProvider.showCustomPopup({
+                      body: wK => (0, dK.jsx)(tw, {
+                        initialPath: KK,
+                        onChanged: Gi,
+                        onClose: wK
                       }),
                       unlockPointerKey: "worldCodeSchematics",
-                      middleScreenPopupContainerClassName: eh.c
+                      middleScreenPopupContainerClassName: zK.b
                     })
                   },
-                  files: gB,
-                  activePath: rB,
-                  canEdit: !!xB,
-                  directoryLinked: ox,
-                  pluginNames: null !== YV && void 0 !== YV ? YV : VV,
-                  activePluginName: AB,
-                  activePluginFile: EB,
-                  onSelect: px,
-                  onSelectPlugin: Jx,
-                  onToggleDirectorySync: uV,
-                  onCreate: hh => {
-                    Rx.current = hh, vh.gameBridge.send("sendCodeCollab", {
-                      Zx: Qh.b.CreateFile,
-                      Rx: (0, Qh.A)({
+                  files: oi,
+                  activePath: li,
+                  canEdit: !!Ai,
+                  directoryLinked: jp,
+                  pluginNames: null !== ba && void 0 !== ba ? ba : ra,
+                  activePluginName: Bi,
+                  activePluginFile: wp,
+                  onSelect: Jp,
+                  onSelectPlugin: dp,
+                  onToggleDirectorySync: pA,
+                  onCreate: KK => {
+                    vp.current = KK, VK.gameBridge.send("sendCodeCollab", {
+                      Vp: HK.b.CreateFile,
+                      rp: (0, HK.u)({
                         kind: "lobby",
-                        path: Bx.current
+                        path: Ap.current
                       }),
-                      YR: hh
+                      uQ: KK
                     })
                   },
-                  onRename: (hh, bh) => {
-                    Bx.current === hh && (nx.current = {
-                      fromPath: hh,
-                      toPath: bh
-                    }, UB(bh)), vh.gameBridge.send("sendCodeCollab", {
-                      Zx: Qh.b.RenameFile,
-                      Rx: (0, Qh.A)({
+                  onRename: (KK, wK) => {
+                    Ap.current === KK && (sp.current = {
+                      fromPath: KK,
+                      toPath: wK
+                    }, ni(wK)), VK.gameBridge.send("sendCodeCollab", {
+                      Vp: HK.b.RenameFile,
+                      rp: (0, HK.u)({
                         kind: "lobby",
-                        path: Bx.current
+                        path: Ap.current
                       }),
-                      YR: hh,
-                      QR: bh
+                      uQ: KK,
+                      YQ: wK
                     })
                   },
-                  onRenameFolder: (hh, bh) => {
-                    const [Bh] = (0, Lh.l)([Bx.current], hh, bh);
-                    Bh && (nx.current = {
-                      fromPath: Bh[0],
-                      toPath: Bh[1]
-                    }, UB(Bh[1])), vh.gameBridge.send("sendCodeCollab", {
-                      Zx: Qh.b.RenameFolder,
-                      Rx: (0, Qh.A)({
+                  onRenameFolder: (KK, wK) => {
+                    const [iK] = (0, hK.q)([Ap.current], KK, wK);
+                    iK && (sp.current = {
+                      fromPath: iK[0],
+                      toPath: iK[1]
+                    }, ni(iK[1])), VK.gameBridge.send("sendCodeCollab", {
+                      Vp: HK.b.RenameFolder,
+                      rp: (0, HK.u)({
                         kind: "lobby",
-                        path: Bx.current
+                        path: Ap.current
                       }),
-                      YR: hh,
-                      QR: bh
+                      uQ: KK,
+                      YQ: wK
                     })
                   },
-                  onDelete: Lx
-                }), (0, gh.jsx)(xh.Suspense, {
-                  fallback: (0, gh.jsx)("div", {
+                  onDelete: Dp
+                }), (0, dK.jsx)(pK.Suspense, {
+                  fallback: (0, dK.jsx)("div", {
                     className: "CodeEditorContent",
-                    children: (0, gh.jsx)(mh.c, {})
+                    children: (0, dK.jsx)(uK.e, {})
                   }),
-                  children: (0, gh.jsx)(Ax, {
-                    isLobbyCode: yh,
-                    code: pB ? pB.doc : Ph.current,
-                    files: yh ? gB : void 0,
-                    activePath: yh ? rB : void 0,
-                    pluginName: AB,
-                    pluginFile: EB,
-                    pluginSource: AB && EB ? null === (Bh = qh.f[AB]) || void 0 === Bh ? void 0 : Bh.files[EB] : void 0,
-                    onChange: oV,
-                    canEditCode: xB,
-                    setTemporaryMessage: wx,
-                    onEscape: Gx,
-                    showTooltips: kb,
-                    lightMode: nb,
-                    collabState: pB,
-                    setActiveDocReplacer: iV,
-                    showAiHints: BB && Wb,
-                    canAiChangeCode: lV,
-                    consoleStore: mV,
-                    onRemoteDocChange: hh => {
-                      var bh;
-                      (Ph.current = hh, yh) ? (FB((bh => ({
-                        ...bh,
-                        [Bx.current]: hh
-                      }))), null === (bh = tx.current) || void 0 === bh || bh.onDocTextChanged(Bx.current, hh)) : Eb(hh)
+                  children: (0, dK.jsx)(Ka, {
+                    isLobbyCode: mK,
+                    code: Di ? Di.doc : TK.current,
+                    files: mK ? oi : void 0,
+                    activePath: mK ? li : void 0,
+                    pluginName: Bi,
+                    pluginFile: wp,
+                    pluginSource: Bi && wp ? null === (iK = oK.d[Bi]) || void 0 === iK ? void 0 : iK.files[wp] : void 0,
+                    onChange: ta,
+                    canEditCode: Ai,
+                    setTemporaryMessage: Lp,
+                    onEscape: Ep,
+                    showTooltips: Aw,
+                    lightMode: Ww,
+                    collabState: Di,
+                    setActiveDocReplacer: Na,
+                    showAiHints: ai && vw,
+                    canAiChangeCode: Ha,
+                    consoleStore: Ia,
+                    onRemoteDocChange: KK => {
+                      var wK;
+                      (TK.current = KK, mK) ? (Fi((wK => ({
+                        ...wK,
+                        [Ap.current]: KK
+                      }))), null === (wK = Pp.current) || void 0 === wK || wK.onDocTextChanged(Ap.current, KK)) : Bw(KK)
                     }
                   })
                 })]
-              }), (0, gh.jsx)("div", {
-                className: lh()("CodeEditorMessage", {
-                  CodeEditorMessageHidden: !Vb.message,
-                  CodeEditorMessageSuccess: "success" === Vb.type
+              }), (0, dK.jsx)("div", {
+                className: qK()("CodeEditorMessage", {
+                  CodeEditorMessageHidden: !aw.message,
+                  CodeEditorMessageSuccess: "success" === aw.type
                 }),
-                children: Vb.message && (0, gh.jsx)(Th.c, {
+                children: aw.message && (0, dK.jsx)(sK.d, {
                   level: 2,
                   className: "CodeEditorMessageText",
-                  children: Vb.message
+                  children: aw.message
                 })
               })]
-            }), !yh && xB && Ah.current && (0, gh.jsx)(Xb, {
-              length: Mb.length
-            }), yh && xB && !AB && (0, gh.jsx)(Xb, {
-              length: null !== (wh = null === (Nh = gB[rB]) || void 0 === Nh ? void 0 : Nh.length) && void 0 !== wh ? wh : 0,
-              worldCodeOtherFilesLength: (0, Lh.p)(gB, rB)
-            }), (null === Vx || void 0 === Vx ? void 0 : Vx.fallback) && (0, gh.jsx)(Kb, {
-              fallback: Vx.fallback,
-              onGoToLine: KV
-            }), (0, gh.jsxs)("div", {
+            }), !mK && Ai && kK.current && (0, dK.jsx)(Pw, {
+              length: nw.length
+            }), mK && Ai && !Bi && (0, dK.jsx)(Pw, {
+              length: null !== (YK = null === (OK = oi[li]) || void 0 === OK ? void 0 : OK.length) && void 0 !== YK ? YK : 0,
+              worldCodeOtherFilesLength: (0, hK.t)(oi, li)
+            }), (null === Vp || void 0 === Vp ? void 0 : Vp.fallback) && (0, dK.jsx)(uw, {
+              fallback: Vp.fallback,
+              onGoToLine: ga
+            }), (0, dK.jsxs)("div", {
               className: "CodeEditorButtons",
               "data-pad-hint-bar-avoid": !0,
-              children: [(0, gh.jsx)(JB.f, {
-                tooltipInner: tV(nb ? "codeEditor:switchToDarkMode" : "codeEditor:switchToLightMode"),
+              children: [(0, dK.jsx)(Oi.d, {
+                tooltipInner: ua(Ww ? "codeEditor:switchToDarkMode" : "codeEditor:switchToLightMode"),
                 placement: "top",
-                children: (0, gh.jsx)(fh.c, {
+                children: (0, dK.jsx)(RK.f, {
                   className: "CodeEditorButton CodeEditorThemeButton",
-                  ariaLabel: tV(nb ? "codeEditor:switchToDarkMode" : "codeEditor:switchToLightMode"),
+                  ariaLabel: ua(Ww ? "codeEditor:switchToDarkMode" : "codeEditor:switchToLightMode"),
                   onClick: () => {
-                    ob(!nb)
+                    Uw(!Ww)
                   },
-                  children: (0, gh.jsx)(Jh.b, {
-                    name: nb ? "moon" : "sun-bright"
+                  children: (0, dK.jsx)(DK.b, {
+                    name: Ww ? "moon" : "sun-bright"
                   })
                 })
-              }), (0, gh.jsx)(JB.f, {
-                tooltipInner: tV(nk ? "codeEditorWorld:submitCodeTooltip" : "codeEditor:submitCodeTooltip"),
+              }), (0, dK.jsx)(Oi.d, {
+                tooltipInner: ua(jA ? "codeEditorWorld:submitCodeTooltip" : "codeEditor:submitCodeTooltip"),
                 placement: "top",
-                children: (0, gh.jsx)(fh.l, {
+                children: (0, dK.jsx)(RK.k, {
                   className: "CodeEditorButton",
                   onClick: () => {
-                    vV(nk), nk && rb("worldView")
+                    Ua(jA), jA && Ew("worldView")
                   },
                   padDefaultFocus: !0,
-                  children: tV("codeEditor:submitCode")
+                  children: ua("codeEditor:submitCode")
                 })
-              }), (0, gh.jsxs)(ax, {
-                forceOpen: RB,
-                children: [(0, gh.jsx)(SB.h, {
-                  tutorial: vB,
-                  step: Hb ? "hideDocsButton" : "docsButton",
-                  text: tV(Hb ? "codeEditor:tutorialHideDocs" : "codeEditor:tutorialDocs"),
-                  enabled: !!xB,
+              }), (0, dK.jsxs)(ep, {
+                forceOpen: Ui,
+                children: [(0, dK.jsx)(di.l, {
+                  tutorial: Qi,
+                  step: jw ? "hideDocsButton" : "docsButton",
+                  text: ua(jw ? "codeEditor:tutorialHideDocs" : "codeEditor:tutorialDocs"),
+                  enabled: !!Ai,
                   placement: "top",
                   waitForClick: !0,
-                  onPrevious: Hb && "welcome" === vB ? TV : void 0,
-                  children: (0, gh.jsx)(Nx, {
+                  onPrevious: jw && "welcome" === Qi ? ca : void 0,
+                  children: (0, dK.jsx)(op, {
                     id: "docs",
-                    shown: Bk("docs"),
-                    toggle: kk("docs", (() => {
-                      (0, aB.h)(Hb ? "hideDocsButton" : "docsButton"), mb(!Hb), cb(!1)
+                    shown: XA("docs"),
+                    toggle: QA("docs", (() => {
+                      (0, fi.h)(jw ? "hideDocsButton" : "docsButton"), Yw(!jw), xw(!1)
                     }))
                   })
-                }), Yb && (0, gh.jsx)(Nx, {
+                }), Hw && (0, dK.jsx)(op, {
                   id: "chat",
-                  shown: Bk("chat"),
-                  toggle: kk("chat", (() => {
-                    ib.current = !wb, lb(!wb)
+                  shown: XA("chat"),
+                  toggle: QA("chat", (() => {
+                    Lw.current = !qw, gw(!qw)
                   }))
-                }), mV && (0, gh.jsx)(Nx, {
+                }), Ia && (0, dK.jsx)(op, {
                   id: "console",
-                  shown: Bk("console"),
-                  toggle: kk("console", CV.toggle)
-                }), (0, gh.jsx)(Nx, {
+                  shown: XA("console"),
+                  toggle: QA("console", ha.toggle)
+                }), (0, dK.jsx)(op, {
                   id: "worldView",
                   className: "CodeEditorWorldEntry",
-                  shown: xk,
-                  toggle: kk("worldView", jV)
+                  shown: VA,
+                  toggle: QA("worldView", Ta)
                 })]
-              }), BB && (0, gh.jsx)(SB.h, {
-                tutorial: oB,
-                step: zb ? "hideAiHelperButton" : "aiHelperButton",
-                text: tV(zb ? "codeEditorAiTutorial:hideAiHelperButton" : "welcome" === oB ? "codeEditorAiTutorial:welcomeAiHelperButton" : "codeEditorAiTutorial:aiHelperButton"),
-                enabled: !!xB,
+              }), ai && (0, dK.jsx)(di.l, {
+                tutorial: si,
+                step: Zw ? "hideAiHelperButton" : "aiHelperButton",
+                text: ua(Zw ? "codeEditorAiTutorial:hideAiHelperButton" : "welcome" === si ? "codeEditorAiTutorial:welcomeAiHelperButton" : "codeEditorAiTutorial:aiHelperButton"),
+                enabled: !!Ai,
                 placement: "top",
                 waitForClick: !0,
-                onPrevious: zb && "welcome" === oB ? HV : void 0,
-                children: (0, gh.jsx)(XV, {
+                onPrevious: Zw && "welcome" === si ? Pa : void 0,
+                children: (0, dK.jsx)(qa, {
                   className: "CodeEditorButton",
-                  onClick: kk("ai", (() => {
-                    (0, aB.h)(zb ? "hideAiHelperButton" : "aiHelperButton"), cb(!zb), mb(!1)
+                  onClick: QA("ai", (() => {
+                    (0, fi.h)(Zw ? "hideAiHelperButton" : "aiHelperButton"), xw(!Zw), Yw(!1)
                   })),
-                  children: zb && !Vk("ai") ? "Hide AI Helper" : fV ? "Fix error with AI" : "AI Helper"
+                  children: Zw && !rA("ai") ? "Hide AI Helper" : Ya ? "Fix error with AI" : "AI Helper"
                 })
-              }), (0, gh.jsx)(JB.f, {
-                tooltipInner: tV("codeEditor:formatCodeTooltip"),
+              }), (0, dK.jsx)(Oi.d, {
+                tooltipInner: ua("codeEditor:formatCodeTooltip"),
                 placement: "top",
-                children: (0, gh.jsx)(fh.c, {
+                children: (0, dK.jsx)(RK.f, {
                   className: "CodeEditorButton",
                   onClick: () => {
-                    kh.i.OW("FormatCode")
+                    AK.m.OU("FormatCode")
                   },
-                  children: tV("codeEditor:formatCode")
+                  children: ua("codeEditor:formatCode")
                 })
-              }), (0, gh.jsx)(JB.f, {
-                tooltipInner: tV("codeEditor:copyCodeTooltip"),
+              }), (0, dK.jsx)(Oi.d, {
+                tooltipInner: ua("codeEditor:copyCodeTooltip"),
                 placement: "top",
-                children: (0, gh.jsx)(fh.c, {
+                children: (0, dK.jsx)(RK.f, {
                   className: "CodeEditorButton",
                   onClick: () => {
-                    (0, Vh.j)(Ph.current).then((() => {
-                      wx({
+                    (0, aK.h)(TK.current).then((() => {
+                      Lp({
                         message: "Successfully copied code to clipboard",
                         type: "success"
                       })
                     })).catch((() => {
-                      wx({
+                      Lp({
                         message: "Failed to copy code to clipboard",
                         type: "warning"
                       })
                     }))
                   },
-                  children: tV("codeEditor:copyCode")
+                  children: ua("codeEditor:copyCode")
                 })
-              }), (0, gh.jsx)(JB.f, {
-                tooltipInner: tV(kb ? "codeEditor:hideTooltipsTooltip" : "codeEditor:showTooltipsTooltip"),
+              }), (0, dK.jsx)(Oi.d, {
+                tooltipInner: ua(Aw ? "codeEditor:hideTooltipsTooltip" : "codeEditor:showTooltipsTooltip"),
                 placement: "top",
-                children: (0, gh.jsx)(fh.c, {
+                children: (0, dK.jsx)(RK.f, {
                   className: "CodeEditorButton",
                   onClick: () => {
-                    vb(!kb)
+                    Vw(!Aw)
                   },
-                  children: tV(kb ? "codeEditor:hideTooltips" : "codeEditor:showTooltips")
+                  children: ua(Aw ? "codeEditor:hideTooltips" : "codeEditor:showTooltips")
                 })
-              }), !yh && (0, gh.jsx)(JB.f, {
-                tooltipInner: tV("codeEditor:worldCodeTooltip"),
+              }), !mK && (0, dK.jsx)(Oi.d, {
+                tooltipInner: ua("codeEditor:worldCodeTooltip"),
                 placement: "top",
-                hideTooltip: "worldCodeButton" === kB,
-                children: (0, gh.jsx)(SB.h, {
+                hideTooltip: "worldCodeButton" === Vi,
+                children: (0, dK.jsx)(di.l, {
                   tutorial: "welcome",
                   step: "worldCodeButton",
-                  text: tV("codeEditor:tutorialWorldCodeButton"),
-                  enabled: !!xB,
+                  text: ua("codeEditor:tutorialWorldCodeButton"),
+                  enabled: !!Ai,
                   placement: "top",
                   waitForClick: !0,
-                  children: (0, gh.jsx)(fh.G, {
+                  children: (0, dK.jsx)(RK.C, {
                     className: "CodeEditorButton",
                     onClick: () => {
-                      "worldCodeButton" === kB && ((0, aB.h)("worldCodeButton"), TB.current = !0), kh.i.OW("EditLobbyCode", {
-                        pos: rh
+                      "worldCodeButton" === Vi && ((0, fi.h)("worldCodeButton"), ti.current = !0), AK.m.OU("EditLobbyCode", {
+                        pos: GK
                       })
                     },
-                    children: tV("codeEditor:worldCode")
+                    children: ua("codeEditor:worldCode")
                   })
                 })
-              }), (yh || kx || BB) && (0, gh.jsx)(JB.f, {
-                tooltipInner: tV("codeEditor:moreOptionsTooltip"),
+              }), (mK || rp || ai) && (0, dK.jsx)(Oi.d, {
+                tooltipInner: ua("codeEditor:moreOptionsTooltip"),
                 placement: "top",
-                children: (0, gh.jsx)(fh.c, {
+                children: (0, dK.jsx)(RK.f, {
                   className: "CodeEditorButton CodeEditorMoreButton",
                   onClick: () => {
-                    wB(!0)
+                    gi(!0)
                   },
-                  children: (0, gh.jsx)(Jh.b, {
+                  children: (0, dK.jsx)(DK.b, {
                     name: "ellipsis"
                   })
                 })
               })]
-            }), mB && (0, gh.jsx)(Sh.d, {
+            }), qi && (0, dK.jsx)(JK.c, {
               middleScreenPopupContainerClassName: "CodeEditorMoreOptionsPopup",
               close: () => {
-                wB(!1)
+                gi(!1)
               },
-              body: (0, gh.jsx)(IB, {
-                engine: kx,
-                onSetEngine: nV,
-                aiHints: BB ? {
-                  shown: Wb,
-                  setShown: Tb
+              body: (0, dK.jsx)(Mi, {
+                engine: rp,
+                onSetEngine: ja,
+                aiHints: ai ? {
+                  shown: vw,
+                  setShown: sw
                 } : null,
-                isWorldCode: yh,
-                variation: LB ? {
-                  name: XB,
-                  setName: KB,
-                  reload: RV
+                isWorldCode: mK,
+                variation: Ci ? {
+                  name: ui,
+                  setName: Yi,
+                  reload: sa
                 } : null
               })
             })]
           });
-        return yh ? zh && (0, gh.jsxs)(zx.d, {
-          className: lh()("CodeEditorBg", Wk),
+        return mK ? FK && (0, dK.jsxs)(zp.d, {
+          className: qK()("CodeEditorBg", tA),
           bleed: !0,
           "data-taps-while-playing": "",
-          children: [(0, gh.jsx)(cx.e, {
-            children: (0, gh.jsxs)("div", {
+          children: [(0, dK.jsx)(Sp.f, {
+            children: (0, dK.jsxs)("div", {
               className: "CodeEditorBarControls",
-              children: [Tk, Hk]
+              children: [RA, cA]
             })
-          }), tk]
-        }) : (0, gh.jsxs)(Hh.c, {
-          className: lh()("CodeEditorBg", Wk),
-          close: rx,
+          }), PA]
+        }) : (0, dK.jsxs)(jK.b, {
+          className: qK()("CodeEditorBg", tA),
+          close: np,
           escDoesExit: !1,
-          show: zh,
+          show: FK,
           togglePointerLock: !1,
           tapsWhilePlaying: !0,
           globallyUniqueKey: "CodeBlockEditor",
-          children: [(0, gh.jsx)("div", {
+          children: [(0, dK.jsx)("div", {
             className: "CodeEditorTitle",
             children: "Code Block"
-          }), (0, gh.jsxs)("div", {
+          }), (0, dK.jsxs)("div", {
             className: "CodeEditorTopBar",
-            children: [(0, gh.jsx)("div", {
+            children: [(0, dK.jsx)("div", {
               className: "CodeEditorTopLeft",
-              children: Tk
-            }), (0, gh.jsxs)("div", {
+              children: RA
+            }), (0, dK.jsxs)("div", {
               className: "CodeEditorTopRight",
-              children: [Hk, (0, gh.jsx)(JB.f, {
-                tooltipInner: tV("codeEditor:closeTooltip"),
-                children: (0, gh.jsx)("div", {
+              children: [cA, (0, dK.jsx)(Oi.d, {
+                tooltipInner: ua("codeEditor:closeTooltip"),
+                children: (0, dK.jsx)("div", {
                   className: "CodeEditorCloseButtonClickZone",
                   "data-click-sound": "on",
                   onClick: () => {
-                    rx()
+                    np()
                   },
-                  children: (0, gh.jsx)(fh.j, {
+                  children: (0, dK.jsx)(RK.j, {
                     className: "CodeEditorCloseButton"
                   })
                 })
               })]
             })]
-          }), tk]
+          }), PA]
         })
       }))
   },
-  43034: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => oh,
-      g: () => nh
+  43031: (KK, wK, iK) => {
+    iK.d(wK, {
+      e: () => UK,
+      i: () => WK
     });
-    var xh = Bh(52),
-      Vh = Bh(1326),
-      kh = Bh.n(Vh),
-      Oh = Bh(1924),
-      vh = Bh(1364);
-    const Zh = 200,
-      Rh = 160;
+    var pK = iK(59),
+      aK = iK(1340),
+      AK = iK.n(aK),
+      XK = iK(1974),
+      VK = iK(1368);
+    const rK = 200,
+      QK = 160;
 
-    function nh() {
+    function WK() {
       return window.matchMedia("(max-width: 900px)").matches
     }
 
-    function oh(hh) {
+    function UK(KK) {
       let {
-        side: bh,
-        defaultSize: Bh,
-        covers: Vh,
-        onClose: nh,
-        className: oh,
-        children: Wh
-      } = hh;
-      const Th = (0, xh.useRef)(null),
-        [Hh, th] = (0, xh.useState)(null),
-        [fh, Xh] = (0, xh.useState)(Bh);
-      fh !== Bh && (Xh(Bh), th(null));
-      const Kh = (0, xh.useRef)(null),
-        mh = "top" === bh || "bottom" === bh,
-        wh = hh => mh ? hh.clientY : hh.clientX,
-        lh = () => {
-          Kh.current = null
+        side: wK,
+        defaultSize: iK,
+        covers: aK,
+        onClose: WK,
+        className: UK,
+        children: vK
+      } = KK;
+      const sK = (0, pK.useRef)(null),
+        [jK, tK] = (0, pK.useState)(null),
+        [RK, cK] = (0, pK.useState)(iK);
+      RK !== iK && (cK(iK), tK(null));
+      const PK = (0, pK.useRef)(null),
+        uK = "top" === wK || "bottom" === wK,
+        YK = KK => uK ? KK.clientY : KK.clientX,
+        qK = () => {
+          PK.current = null
         };
-      return (0, vh.jsxs)("div", {
-        ref: Th,
-        className: kh()("ResizableSidePanel", bh && `ResizableSidePanel-${bh}`, oh, {
-          Covers: "always" === Vh,
-          CoversWhenNarrow: "narrow" === Vh,
-          Dragged: null !== Hh
+      return (0, VK.jsxs)("div", {
+        ref: sK,
+        className: AK()("ResizableSidePanel", wK && `ResizableSidePanel-${wK}`, UK, {
+          Covers: "always" === aK,
+          CoversWhenNarrow: "narrow" === aK,
+          Dragged: null !== jK
         }),
         style: {
-          [mh ? "height" : "width"]: null !== Hh && void 0 !== Hh ? Hh : Bh
+          [uK ? "height" : "width"]: null !== jK && void 0 !== jK ? jK : iK
         },
-        children: [Wh, bh && (0, vh.jsx)("div", {
+        children: [vK, wK && (0, VK.jsx)("div", {
           className: "ResizableSidePanelHandle",
           role: "separator",
-          "aria-orientation": mh ? "horizontal" : "vertical",
-          onPointerDown: hh => {
-            if (0 !== hh.button) return;
-            hh.preventDefault();
-            const bh = Th.current,
-              Bh = Array.from(bh.parentElement.children).reduce(((hh, Bh) => {
-                const xh = getComputedStyle(Bh);
-                if (Bh === bh || "0" === xh.flexGrow) return hh;
-                const Vh = mh ? xh.minHeight : xh.minWidth,
-                  kh = parseFloat(Vh);
-                "auto" === Vh || Vh.endsWith("px") || console.warn(`ResizableSidePanel: a neighbour's minimum ${Vh} isn't a length, so it may be squeezed`);
-                const Oh = Math.max(Rh, kh || 0);
-                return hh + Math.max(0, (hh => mh ? hh.clientHeight : hh.clientWidth)(Bh) - Oh)
+          "aria-orientation": uK ? "horizontal" : "vertical",
+          onPointerDown: KK => {
+            if (0 !== KK.button) return;
+            KK.preventDefault();
+            const wK = sK.current,
+              iK = Array.from(wK.parentElement.children).reduce(((KK, iK) => {
+                const pK = getComputedStyle(iK);
+                if (iK === wK || "0" === pK.flexGrow) return KK;
+                const aK = uK ? pK.minHeight : pK.minWidth,
+                  AK = parseFloat(aK);
+                "auto" === aK || aK.endsWith("px") || console.warn(`ResizableSidePanel: a neighbour's minimum ${aK} isn't a length, so it may be squeezed`);
+                const XK = Math.max(QK, AK || 0);
+                return KK + Math.max(0, (KK => uK ? KK.clientHeight : KK.clientWidth)(iK) - XK)
               }), 0),
-              xh = mh ? bh.offsetHeight : bh.offsetWidth,
-              Vh = Math.min(Zh, xh),
-              kh = Math.max(Vh, xh + Bh);
-            Kh.current = {
-              start: wh(hh),
-              startSize: xh,
-              minSize: Vh,
-              maxSize: kh
-            }, hh.currentTarget.setPointerCapture(hh.pointerId)
+              pK = uK ? wK.offsetHeight : wK.offsetWidth,
+              aK = Math.min(rK, pK),
+              AK = Math.max(aK, pK + iK);
+            PK.current = {
+              start: YK(KK),
+              startSize: pK,
+              minSize: aK,
+              maxSize: AK
+            }, KK.currentTarget.setPointerCapture(KK.pointerId)
           },
-          onPointerMove: hh => {
-            const Bh = Kh.current;
-            if (!Bh) return;
-            const xh = "right" === bh || "bottom" === bh ? Bh.start - wh(hh) : wh(hh) - Bh.start;
-            th(Math.min(Bh.maxSize, Math.max(Bh.minSize, Bh.startSize + xh)))
+          onPointerMove: KK => {
+            const iK = PK.current;
+            if (!iK) return;
+            const pK = "right" === wK || "bottom" === wK ? iK.start - YK(KK) : YK(KK) - iK.start;
+            tK(Math.min(iK.maxSize, Math.max(iK.minSize, iK.startSize + pK)))
           },
-          onPointerUp: lh,
-          onPointerCancel: lh,
-          onLostPointerCapture: lh
-        }), nh && (0, vh.jsx)(Oh.j, {
+          onPointerUp: qK,
+          onPointerCancel: qK,
+          onLostPointerCapture: qK
+        }), WK && (0, VK.jsx)(XK.j, {
           className: "ResizableSidePanelClose",
-          onClick: nh
+          onClick: WK
         })]
       })
     }
   },
-  43045: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => Vh
+  43036: (KK, wK, iK) => {
+    iK.d(wK, {
+      e: () => aK
     });
-    var xh = Bh(42957);
+    var pK = iK(42943);
 
-    function Vh(hh, bh) {
-      var Bh;
-      const xh = kh(hh, !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2]),
-        Vh = null === (Bh = /^([\w$.]+) (?:needs|couldn't|didn't|isn't a function)/.exec(xh)) || void 0 === Bh ? void 0 : Bh[1],
-        Oh = Vh && void 0 !== bh ? function(hh, bh) {
-          const Bh = bh.replace(/[$.]/g, "\\$&"),
-            xh = new RegExp(`(^|[^\\w$.])${Bh}\\s*\\(`),
-            Vh = hh.split("\n").flatMap(((hh, bh) => xh.test(hh) ? [bh + 1] : []));
-          return 1 === Vh.length ? Vh[0] : void 0
-        }(bh, Vh) : void 0;
-      return Oh ? {
-        text: kh(hh, !1),
-        line: Oh
+    function aK(KK, wK) {
+      var iK;
+      const pK = AK(KK, !(arguments.length > 2 && void 0 !== arguments[2]) || arguments[2]),
+        aK = null === (iK = /^([\w$.]+) (?:needs|couldn't|didn't|isn't a function)/.exec(pK)) || void 0 === iK ? void 0 : iK[1],
+        XK = aK && void 0 !== wK ? function(KK, wK) {
+          const iK = wK.replace(/[$.]/g, "\\$&"),
+            pK = new RegExp(`(^|[^\\w$.])${iK}\\s*\\(`),
+            aK = KK.split("\n").flatMap(((KK, wK) => pK.test(KK) ? [wK + 1] : []));
+          return 1 === aK.length ? aK[0] : void 0
+        }(wK, aK) : void 0;
+      return XK ? {
+        text: AK(KK, !1),
+        line: XK
       } : {
-        text: xh
+        text: pK
       }
     }
 
-    function kh(hh, bh) {
-      const Bh = hh.replace(xh.j, ""),
-        [Vh, ...kh] = Bh.split("\n"),
+    function AK(KK, wK) {
+      const iK = KK.replace(pK.k, ""),
+        [aK, ...AK] = iK.split("\n"),
         {
-          when: Oh,
-          rest: vh
-        } = function(hh) {
-          const bh = /^Error in world code init:\s*/.exec(hh);
-          if (bh) return {
+          when: XK,
+          rest: VK
+        } = function(KK) {
+          const wK = /^Error in world code init:\s*/.exec(KK);
+          if (wK) return {
             when: "when your world started",
-            rest: hh.slice(bh[0].length)
+            rest: KK.slice(wK[0].length)
           };
-          const Bh = /^World code (?:error|could not start):\s*/.exec(hh);
-          if (Bh) return {
+          const iK = /^World code (?:error|could not start):\s*/.exec(KK);
+          if (iK) return {
             when: "",
-            rest: hh.slice(Bh[0].length)
+            rest: KK.slice(iK[0].length)
           };
-          const xh = /^World code (\w+):\s*/.exec(hh);
-          return xh ? {
-            when: `in ${xh[1]}`,
-            rest: hh.slice(xh[0].length)
+          const pK = /^World code (\w+):\s*/.exec(KK);
+          return pK ? {
+            when: `in ${pK[1]}`,
+            rest: KK.slice(pK[0].length)
           } : {
             when: "",
-            rest: hh
+            rest: KK
           }
-        }(Vh.trim()),
-        Zh = Oh && bh ? ` ${Oh}` : "",
-        Rh = /(?:ApiError:\s*)?(\w+) didn't work/.exec(vh);
-      if (Rh) {
-        var nh, oh, Wh, Th, Hh;
-        const hh = /^Invalid argument #(\d+)(?:\s*\(([^)]*)\))?:?\s*(.*)$/.exec(null !== (nh = null === (oh = kh[0]) || void 0 === oh ? void 0 : oh.trim()) && void 0 !== nh ? nh : ""),
-          bh = null === (Wh = /^Expected(?: type)?:?\s*(.*)$/.exec(null !== (Th = null === (Hh = kh[1]) || void 0 === Hh ? void 0 : Hh.trim()) && void 0 !== Th ? Th : "")) || void 0 === Wh ? void 0 : Wh[1],
-          Bh = bh ? function(hh) {
-            const bh = hh.split(/\s+or\s+/)[0].trim();
-            return /^(a|an|the)\s/i.test(bh) || !/^[a-z]/i.test(bh) ? bh : `${/^[aeiou]/i.test(bh)?"an":"a"} ${bh}`
-          }(bh) : void 0;
-        return Bh && null !== hh && void 0 !== hh && hh[3] ? `api.${Rh[1]} needs ${Bh}, but it got ${hh[3]}${Zh}.` : hh ? `api.${Rh[1]} couldn't use its ${th=Number(hh[1]),1===th?"first":2===th?"second":3===th?"third":4===th?"fourth":`#${th}`} argument${Zh}.${Bh?` It needs ${Bh}.`:""}` : `api.${Rh[1]} didn't work${Zh}.`
+        }(aK.trim()),
+        rK = XK && wK ? ` ${XK}` : "",
+        QK = /(?:ApiError:\s*)?(\w+) didn't work/.exec(VK);
+      if (QK) {
+        var WK, UK, vK, sK, jK;
+        const KK = /^Invalid argument #(\d+)(?:\s*\(([^)]*)\))?:?\s*(.*)$/.exec(null !== (WK = null === (UK = AK[0]) || void 0 === UK ? void 0 : UK.trim()) && void 0 !== WK ? WK : ""),
+          wK = null === (vK = /^Expected(?: type)?:?\s*(.*)$/.exec(null !== (sK = null === (jK = AK[1]) || void 0 === jK ? void 0 : jK.trim()) && void 0 !== sK ? sK : "")) || void 0 === vK ? void 0 : vK[1],
+          iK = wK ? function(KK) {
+            const wK = KK.split(/\s+or\s+/)[0].trim();
+            return /^(a|an|the)\s/i.test(wK) || !/^[a-z]/i.test(wK) ? wK : `${/^[aeiou]/i.test(wK)?"an":"a"} ${wK}`
+          }(wK) : void 0;
+        return iK && null !== KK && void 0 !== KK && KK[3] ? `api.${QK[1]} needs ${iK}, but it got ${KK[3]}${rK}.` : KK ? `api.${QK[1]} couldn't use its ${tK=Number(KK[1]),1===tK?"first":2===tK?"second":3===tK?"third":4===tK?"fourth":`#${tK}`} argument${rK}.${iK?` It needs ${iK}.`:""}` : `api.${QK[1]} didn't work${rK}.`
       }
-      var th;
-      const fh = /TypeError:\s*(?:(.+?) is )?not a function/.exec(vh);
-      if (fh) return fh[1] ? `${fh[1]} isn't a function${Zh}. Check its name is spelt exactly right.` : `Your code called something that isn't a function${Zh}. Check each name it calls is spelt exactly right.`;
-      const Xh = /ReferenceError:\s*'?([^'\s]+)'? is not defined/.exec(vh);
-      if (Xh) return `${Xh[1]} isn't defined${Zh}. Check the spelling, or create it before using it.`;
-      const Kh = /TypeError:\s*[Cc]annot read propert(?:y|ies) (?:'([^']+)' )?of (undefined|null)(?: \(reading '([^']+)'\))?/.exec(vh);
-      if (Kh) {
-        var mh;
-        const hh = null !== (mh = Kh[1]) && void 0 !== mh ? mh : Kh[3];
-        return `Your code tried to read${hh?` .${hh}`:" something"} from ${Kh[2]}${Zh}: a value it expected wasn't there.`
+      var tK;
+      const RK = /TypeError:\s*(?:(.+?) is )?not a function/.exec(VK);
+      if (RK) return RK[1] ? `${RK[1]} isn't a function${rK}. Check its name is spelt exactly right.` : `Your code called something that isn't a function${rK}. Check each name it calls is spelt exactly right.`;
+      const cK = /ReferenceError:\s*'?([^'\s]+)'? is not defined/.exec(VK);
+      if (cK) return `${cK[1]} isn't defined${rK}. Check the spelling, or create it before using it.`;
+      const PK = /TypeError:\s*[Cc]annot read propert(?:y|ies) (?:'([^']+)' )?of (undefined|null)(?: \(reading '([^']+)'\))?/.exec(VK);
+      if (PK) {
+        var uK;
+        const KK = null !== (uK = PK[1]) && void 0 !== uK ? uK : PK[3];
+        return `Your code tried to read${KK?` .${KK}`:" something"} from ${PK[2]}${rK}: a value it expected wasn't there.`
       }
-      const wh = /TypeError:\s*[Cc]annot set propert(?:y|ies) (?:'([^']+)' )?of (undefined|null)(?: \(setting '([^']+)'\))?/.exec(vh);
-      if (wh) {
-        var lh;
-        const hh = null !== (lh = wh[1]) && void 0 !== lh ? lh : wh[3];
-        return `Your code tried to set ${hh?`.${hh}`:"something"} on ${wh[2]}${Zh}: a value it expected wasn't there.`
+      const YK = /TypeError:\s*[Cc]annot set propert(?:y|ies) (?:'([^']+)' )?of (undefined|null)(?: \(setting '([^']+)'\))?/.exec(VK);
+      if (YK) {
+        var qK;
+        const KK = null !== (qK = YK[1]) && void 0 !== qK ? qK : YK[3];
+        return `Your code tried to set ${KK?`.${KK}`:"something"} on ${YK[2]}${rK}: a value it expected wasn't there.`
       }
-      const Ch = /TypeError:\s*[Cc]annot create property '([^']+)' on (number|string|boolean|bigint) '(.*)'/.exec(vh);
-      if (Ch) {
-        const [, hh, bh, Bh] = Ch, {
-          thing: xh,
-          kind: Vh
-        } = function(hh, bh) {
-          return "string" === hh ? {
-            thing: `the text "${bh}"`,
+      const gK = /TypeError:\s*[Cc]annot create property '([^']+)' on (number|string|boolean|bigint) '(.*)'/.exec(VK);
+      if (gK) {
+        const [, KK, wK, iK] = gK, {
+          thing: pK,
+          kind: aK
+        } = function(KK, wK) {
+          return "string" === KK ? {
+            thing: `the text "${wK}"`,
             kind: "text"
-          } : "boolean" === hh ? {
-            thing: `the value ${bh}`,
+          } : "boolean" === KK ? {
+            thing: `the value ${wK}`,
             kind: "true or false"
           } : {
-            thing: `the number ${bh}`,
+            thing: `the number ${wK}`,
             kind: "a number"
           }
-        }(bh, Bh);
-        return `Your code tried to give ${xh} a .${hh}${Zh}, but ${Vh} can't hold anything.`
+        }(wK, iK);
+        return `Your code tried to give ${pK} a .${KK}${rK}, but ${aK} can't hold anything.`
       }
-      return /RangeError:\s*Maximum call stack size exceeded|InternalError:\s*stack overflow/.test(vh) ? `A function kept calling itself and never stopped${Zh}.` : `Your code hit an error${Zh}: ${vh.replace(/^\w*Error:\s*/,"")}`
+      return /RangeError:\s*Maximum call stack size exceeded|InternalError:\s*stack overflow/.test(VK) ? `A function kept calling itself and never stopped${rK}.` : `Your code hit an error${rK}: ${VK.replace(/^\w*Error:\s*/,"")}`
     }
   },
-  43007: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => Zh,
-      g: () => vh,
-      h: () => Oh
+  43002: (KK, wK, iK) => {
+    iK.d(wK, {
+      e: () => rK,
+      i: () => VK,
+      m: () => XK
     });
-    var xh = Bh(43009),
-      Vh = Bh(43017),
-      kh = Bh(1364);
-    const Oh = new xh.b("aiHelperMistralSafetyCheck"),
-      vh = new Vh.d((() => {
-        Oh.set(!0)
+    var pK = iK(43011),
+      aK = iK(43017),
+      AK = iK(1368);
+    const XK = new pK.e("aiHelperMistralSafetyCheck"),
+      VK = new aK.b((() => {
+        XK.set(!0)
       }), {
         title: "aiHelperSafetyCheck:title",
         confirmText: "aiHelperSafetyCheck:turnOn",
         notice: async () => {
           const {
-            WorldCodeAiMistralNotice: hh
-          } = await Bh.e(194).then((() => Bh(10790)));
-          return (0, kh.jsx)(hh, {})
+            WorldCodeAiMistralNotice: KK
+          } = await iK.e(194).then((() => iK(11118)));
+          return (0, AK.jsx)(KK, {})
         },
         optOut: {
           cancelText: "aiHelperSafetyCheck:noThanks",
           decline: () => {
-            Oh.set(!1)
+            XK.set(!1)
           }
         }
       });
-    async function Zh() {
-      return null !== await Oh.refresh() ? Oh.get() : null === Oh.getPlayer() ? (console.warn("AI Helper: the safety check was asked about while no login was settled"), null) : (await vh.ask(), Oh.get())
+    async function rK() {
+      return null !== await XK.refresh() ? XK.get() : null === XK.getPlayer() ? (console.warn("AI Helper: the safety check was asked about while no login was settled"), null) : (await VK.ask(), XK.get())
     }
   },
-  43017: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => Vh
+  43017: (KK, wK, iK) => {
+    iK.d(wK, {
+      b: () => aK
     });
-    var xh = Bh(42977);
-    class Vh {
-      constructor(hh, bh) {
-        this.accept = hh, this.popup = bh, this.isAsking = !1, this.closePopup = null
+    var pK = iK(42967);
+    class aK {
+      constructor(KK, wK) {
+        this.accept = KK, this.popup = wK, this.isAsking = !1, this.closePopup = null
       }
       async ask() {
         if (this.isAsking) return !1;
         this.isAsking = !0;
         try {
-          var hh, bh;
+          var KK, wK;
           const [{
-            NotificationProvider: kh
-          }, Oh] = await Promise.all([Promise.resolve().then((() => Bh(1804))), this.popup.notice()]), vh = kh.showPromptPopup({
+            NotificationProvider: AK
+          }, XK] = await Promise.all([Promise.resolve().then((() => iK(1854))), this.popup.notice()]), VK = AK.showPromptPopup({
             title: this.popup.title,
-            subtitle: Oh,
+            subtitle: XK,
             confirmText: this.popup.confirmText,
-            cancelText: null !== (hh = null === (bh = this.popup.optOut) || void 0 === bh ? void 0 : bh.cancelText) && void 0 !== hh ? hh : "general:cancel",
+            cancelText: null !== (KK = null === (wK = this.popup.optOut) || void 0 === wK ? void 0 : wK.cancelText) && void 0 !== KK ? KK : "general:cancel",
             tone: void 0 === this.popup.optOut ? "default" : "neutral",
             disablePressBackgroundToClose: void 0 !== this.popup.optOut,
-            middleScreenPopupContainerClassName: xh.c
+            middleScreenPopupContainerClassName: pK.b
           });
-          this.closePopup = vh.tearDownNotification;
-          const Zh = await vh.getResult();
-          if (!0 === Zh) this.accept();
-          else if (!1 === Zh) {
-            var Vh;
-            null === (Vh = this.popup.optOut) || void 0 === Vh || Vh.decline()
+          this.closePopup = VK.tearDownNotification;
+          const rK = await VK.getResult();
+          if (!0 === rK) this.accept();
+          else if (!1 === rK) {
+            var aK;
+            null === (aK = this.popup.optOut) || void 0 === aK || aK.decline()
           }
-          return !0 === Zh
+          return !0 === rK
         } finally {
           this.isAsking = !1, this.closePopup = null
         }
@@ -5433,368 +5433,368 @@ export const modules = {
       }
     }
   },
-  43081: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => Vh,
-      g: () => xh
+  43067: (KK, wK, iK) => {
+    iK.d(wK, {
+      c: () => aK,
+      f: () => pK
     });
-    const xh = {
+    const pK = {
       key: "worldCode",
       label: "World Code",
       codeBlock: !1
     };
 
-    function Vh(hh, bh, Bh) {
+    function aK(KK, wK, iK) {
       return {
-        key: hh,
-        label: `Code block at ${bh.join(", ")}`,
+        key: KK,
+        label: `Code block at ${wK.join(", ")}`,
         codeBlock: !0,
-        pos: bh,
-        canChangePos: Bh
+        pos: wK,
+        canChangePos: iK
       }
     }
   },
-  43078: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => xh,
-      g: () => kh,
-      k: () => Oh,
-      m: () => Vh
+  43062: (KK, wK, iK) => {
+    iK.d(wK, {
+      e: () => pK,
+      h: () => AK,
+      k: () => XK,
+      o: () => aK
     });
-    const xh = "code block",
-      Vh = "World Code/";
+    const pK = "code block",
+      aK = "World Code/";
 
-    function kh(hh) {
-      return hh.trim().toLowerCase().startsWith(Vh.toLowerCase())
+    function AK(KK) {
+      return KK.trim().toLowerCase().startsWith(aK.toLowerCase())
     }
 
-    function Oh(hh) {
-      return hh.trim().slice(Vh.length).replace(/^\.?\//, "")
+    function XK(KK) {
+      return KK.trim().slice(aK.length).replace(/^\.?\//, "")
     }
   },
-  43009: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      b: () => Zh,
-      d: () => nh
+  43011: (KK, wK, iK) => {
+    iK.d(wK, {
+      e: () => rK,
+      i: () => WK
     });
-    var xh = Bh(52),
-      Vh = Bh(23),
-      kh = Bh(34);
-    let Oh = null;
-    async function vh() {
-      var hh, bh;
-      return Oh ??= Promise.resolve().then((() => Bh(1391))).then((hh => hh.userContextManager)), null !== (hh = null === (bh = (await Oh).peekCurrentUserContextOwner()) || void 0 === bh ? void 0 : bh.whamm) && void 0 !== hh ? hh : null
+    var pK = iK(59),
+      aK = iK(29),
+      AK = iK(36);
+    let XK = null;
+    async function VK() {
+      var KK, wK;
+      return XK ??= Promise.resolve().then((() => iK(1403))).then((KK => KK.userContextManager)), null !== (KK = null === (wK = (await XK).peekCurrentUserContextOwner()) || void 0 === wK ? void 0 : wK.whamm) && void 0 !== KK ? KK : null
     }
-    class Zh {
-      constructor(hh) {
-        this.storageKey = hh, this.player = null, this.accountChanges = 0, this.unsaved = new Map, this.listeners = new Set, this.listening = !1, this.subscribe = hh => (this.listen(), this.listeners.add(hh), () => {
-          this.listeners.delete(hh)
+    class rK {
+      constructor(KK) {
+        this.storageKey = KK, this.player = null, this.accountChanges = 0, this.unsaved = new Map, this.listeners = new Set, this.listening = !1, this.subscribe = KK => (this.listen(), this.listeners.add(KK), () => {
+          this.listeners.delete(KK)
         })
       }
       get() {
-        var hh, bh;
-        return null === this.player ? null : null !== (hh = null !== (bh = this.unsaved.get(this.player)) && void 0 !== bh ? bh : this.readAnswers()[this.player]) && void 0 !== hh ? hh : null
+        var KK, wK;
+        return null === this.player ? null : null !== (KK = null !== (wK = this.unsaved.get(this.player)) && void 0 !== wK ? wK : this.readAnswers()[this.player]) && void 0 !== KK ? KK : null
       }
       getPlayer() {
         return this.player
       }
       async refresh() {
         this.listen();
-        const hh = this.accountChanges,
-          bh = await vh().catch((hh => (console.error(`AI Helper: couldn't look up the player for ${this.storageKey}`, hh), null)));
-        return null !== bh && bh !== this.player && hh === this.accountChanges && (this.player = bh, this.notify()), this.get()
+        const KK = this.accountChanges,
+          wK = await VK().catch((KK => (console.error(`AI Helper: couldn't look up the player for ${this.storageKey}`, KK), null)));
+        return null !== wK && wK !== this.player && KK === this.accountChanges && (this.player = wK, this.notify()), this.get()
       }
-      set(hh) {
-        null !== this.player ? (kh.e.setItem(this.storageKey, {
+      set(KK) {
+        null !== this.player ? (AK.f.setItem(this.storageKey, {
           ...this.readAnswers(),
-          [this.player]: hh
-        }) ? this.unsaved.delete(this.player) : this.unsaved.set(this.player, hh), this.notify()) : console.warn(`AI Helper: ${this.storageKey} answered before the player was known`)
+          [this.player]: KK
+        }) ? this.unsaved.delete(this.player) : this.unsaved.set(this.player, KK), this.notify()) : console.warn(`AI Helper: ${this.storageKey} answered before the player was known`)
       }
       readAnswers() {
-        const hh = kh.e.getItem(this.storageKey);
-        return null !== hh && "object" === typeof hh ? hh : {}
+        const KK = AK.f.getItem(this.storageKey);
+        return null !== KK && "object" === typeof KK ? KK : {}
       }
       listen() {
         this.listening || (this.listening = !0, window.addEventListener("storage", (() => {
           this.notify()
-        })), Vh.i.subscribe("userContextUpdated", (() => {
+        })), aK.m.subscribe("userContextUpdated", (() => {
           this.accountChanges++, null !== this.player && (this.player = null, this.notify()), this.refresh()
         })))
       }
       notify() {
-        for (const hh of this.listeners) hh()
+        for (const KK of this.listeners) KK()
       }
     }
 
-    function Rh(hh) {
+    function QK(KK) {
       return {
-        answer: hh.get(),
-        hasPlayer: null !== hh.getPlayer()
+        answer: KK.get(),
+        hasPlayer: null !== KK.getPlayer()
       }
     }
 
-    function nh(hh) {
-      const [bh, Bh] = (0, xh.useState)((() => Rh(hh)));
-      return (0, xh.useEffect)((() => {
-        const bh = hh.subscribe((() => {
-          Bh(Rh(hh))
+    function WK(KK) {
+      const [wK, iK] = (0, pK.useState)((() => QK(KK)));
+      return (0, pK.useEffect)((() => {
+        const wK = KK.subscribe((() => {
+          iK(QK(KK))
         }));
-        return hh.refresh(), bh
-      }), [hh]), bh
+        return KK.refresh(), wK
+      }), [KK]), wK
     }
   },
-  43021: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => Oh,
-      g: () => Rh,
-      h: () => nh,
-      j: () => Hh,
-      k: () => oh,
-      l: () => Zh,
-      p: () => Wh,
-      t: () => Th,
-      v: () => th
+  43022: (KK, wK, iK) => {
+    iK.d(wK, {
+      d: () => XK,
+      f: () => QK,
+      h: () => WK,
+      l: () => jK,
+      m: () => UK,
+      n: () => rK,
+      q: () => vK,
+      u: () => sK,
+      w: () => tK
     });
-    var xh = Bh(52),
-      Vh = Bh(34),
-      kh = Bh(87);
-    class Oh {
-      constructor(hh, bh, Bh) {
-        let xh = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
-        this.storageKey = hh, this.defaultValue = bh, this.parse = Bh, this.canChange = xh, this.value = null, this.listeners = new Set, this.get = () => {
+    var pK = iK(59),
+      aK = iK(36),
+      AK = iK(96);
+    class XK {
+      constructor(KK, wK, iK) {
+        let pK = !(arguments.length > 3 && void 0 !== arguments[3]) || arguments[3];
+        this.storageKey = KK, this.defaultValue = wK, this.parse = iK, this.canChange = pK, this.value = null, this.listeners = new Set, this.get = () => {
           if (!this.canChange) return this.defaultValue;
-          var hh;
-          null === this.value && (this.value = null !== (hh = this.parse(Vh.e.getItem(this.storageKey))) && void 0 !== hh ? hh : this.defaultValue);
+          var KK;
+          null === this.value && (this.value = null !== (KK = this.parse(aK.f.getItem(this.storageKey))) && void 0 !== KK ? KK : this.defaultValue);
           return this.value
-        }, this.set = hh => {
-          this.value = hh, Vh.e.setItem(this.storageKey, hh);
-          for (const bh of this.listeners) bh(hh)
+        }, this.set = KK => {
+          this.value = KK, aK.f.setItem(this.storageKey, KK);
+          for (const wK of this.listeners) wK(KK)
         }
       }
-      subscribe(hh) {
-        return this.listeners.add(hh), () => {
-          this.listeners.delete(hh)
+      subscribe(KK) {
+        return this.listeners.add(KK), () => {
+          this.listeners.delete(KK)
         }
       }
     }
 
-    function vh(hh) {
-      return "boolean" === typeof hh ? hh : null
+    function VK(KK) {
+      return "boolean" === typeof KK ? KK : null
     }
-    const Zh = new Oh("codeEditorLightMode", !1, vh),
-      Rh = new Oh("codeEditorAiHints", !0, vh),
-      nh = new Oh("codeEditorAiKeySafetyCheck", !0, vh, kh.featureFlags.isOwnTopLevelSite),
-      oh = new Oh("codeEditorErrorNotes", !0, vh),
-      Wh = new Oh("codeEditorLogNotes", !1, vh),
-      Th = new Oh("codeEditorWhatRan", !1, vh),
-      Hh = new Oh("codeEditorConsoleShown", !0, vh);
+    const rK = new XK("codeEditorLightMode", !1, VK),
+      QK = new XK("codeEditorAiHints", !0, VK),
+      WK = new XK("codeEditorAiKeySafetyCheck", !0, VK, AK.featureFlags.isOwnTopLevelSite),
+      UK = new XK("codeEditorErrorNotes", !0, VK),
+      vK = new XK("codeEditorLogNotes", !1, VK),
+      sK = new XK("codeEditorWhatRan", !1, VK),
+      jK = new XK("codeEditorConsoleShown", !0, VK);
 
-    function th(hh) {
-      const [bh, Bh] = (0, xh.useState)(hh.get);
-      return (0, xh.useEffect)((() => {
-        const bh = hh.subscribe(Bh);
-        return Bh(hh.get()), bh
-      }), [hh]), [bh, hh.set]
+    function tK(KK) {
+      const [wK, iK] = (0, pK.useState)(KK.get);
+      return (0, pK.useEffect)((() => {
+        const wK = KK.subscribe(iK);
+        return iK(KK.get()), wK
+      }), [KK]), [wK, KK.set]
     }
   },
-  42977: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => xh
+  42967: (KK, wK, iK) => {
+    iK.d(wK, {
+      b: () => pK
     });
-    const xh = "CodeEditorPopup"
+    const pK = "CodeEditorPopup"
   },
-  43025: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => Rh,
-      f: () => Zh
+  43026: (KK, wK, iK) => {
+    iK.d(wK, {
+      b: () => QK,
+      e: () => rK
     });
-    var xh = Bh(1804),
-      Vh = Bh(43007),
-      kh = Bh(43021),
-      Oh = Bh(42977);
+    var pK = iK(1854),
+      aK = iK(43002),
+      AK = iK(43022),
+      XK = iK(42967);
 
-    function vh(hh, bh, Bh) {
-      hh ? Bh(!0) : xh.NotificationProvider.showPromptPopup({
-        title: bh,
+    function VK(KK, wK, iK) {
+      KK ? iK(!0) : pK.NotificationProvider.showPromptPopup({
+        title: wK,
         confirmText: "general:yes",
         tone: "destructive",
         cancelText: "general:no",
-        middleScreenPopupContainerClassName: Oh.c
-      }).getResult().then((hh => {
-        !0 === hh && Bh(!1)
+        middleScreenPopupContainerClassName: XK.b
+      }).getResult().then((KK => {
+        !0 === KK && iK(!1)
       }))
     }
 
-    function Zh(hh) {
-      vh(hh, "aiHelperSafetyCheck:offWarning", (hh => {
-        Vh.h.set(hh)
+    function rK(KK) {
+      VK(KK, "aiHelperSafetyCheck:offWarning", (KK => {
+        aK.m.set(KK)
       }))
     }
 
-    function Rh(hh) {
-      vh(hh, "codeEditorAiKeySafetyCheck:offWarning", kh.h.set)
+    function QK(KK) {
+      VK(KK, "codeEditorAiKeySafetyCheck:offWarning", AK.h.set)
     }
   },
-  43051: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => Vh,
-      g: () => kh,
-      k: () => Oh
+  43042: (KK, wK, iK) => {
+    iK.d(wK, {
+      d: () => aK,
+      e: () => AK,
+      h: () => XK
     });
-    var xh = Bh(42957);
+    var pK = iK(42943);
 
-    function Vh(hh, bh) {
-      return "errors" === bh ? (0, xh.k)(hh.kind) : "logs" !== bh || ("log" === hh.kind || "result" === hh.kind)
+    function aK(KK, wK) {
+      return "errors" === wK ? (0, pK.o)(KK.kind) : "logs" !== wK || ("log" === KK.kind || "result" === KK.kind)
     }
 
-    function kh(hh) {
-      return "pending" === hh.verdict
+    function AK(KK) {
+      return "pending" === KK.verdict
     }
 
-    function Oh(hh) {
-      return hh.findLast((hh => !kh(hh)))
+    function XK(KK) {
+      return KK.findLast((KK => !AK(KK)))
     }
   },
-  43063: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => kh
+  43052: (KK, wK, iK) => {
+    iK.d(wK, {
+      d: () => AK
     });
-    var xh = Bh(42957);
+    var pK = iK(42943);
 
-    function Vh(hh) {
-      var bh;
+    function aK(KK) {
+      var wK;
       let {
-        kind: Bh,
-        text: xh,
-        callback: Vh,
-        codeBlock: kh,
-        location: Oh
-      } = hh;
-      return JSON.stringify([Bh, null !== Vh && void 0 !== Vh ? Vh : null, null !== kh && void 0 !== kh ? kh : null, Oh ? [Oh.path, Oh.line, null !== (bh = Oh.column) && void 0 !== bh ? bh : null] : null, xh])
+        kind: iK,
+        text: pK,
+        callback: aK,
+        codeBlock: AK,
+        location: XK
+      } = KK;
+      return JSON.stringify([iK, null !== aK && void 0 !== aK ? aK : null, null !== AK && void 0 !== AK ? AK : null, XK ? [XK.path, XK.line, null !== (wK = XK.column) && void 0 !== wK ? wK : null] : null, pK])
     }
-    class kh {
+    class AK {
       constructor() {
         this.nextEntryId = 1, this.outputRunEntryIds = new Map
       }
       forgetRepeats() {
         this.outputRunEntryIds.clear()
       }
-      add(hh, bh, Bh, kh, Oh, vh) {
-        var Zh, Rh;
-        const nh = function(hh, bh) {
-            return "log" === hh ? bh.replace(/^Log: /, "") : "error" === hh ? bh.replace(xh.j, "") : bh
-          }(Bh.kind, kh),
-          oh = null !== (Zh = Bh.repeats) && void 0 !== Zh ? Zh : 1,
-          Wh = null === (Rh = Bh.codeBlock) || void 0 === Rh ? void 0 : Rh.pos,
-          Th = Vh({
-            kind: Bh.kind,
-            text: nh,
-            callback: Bh.callback,
-            codeBlock: Wh,
-            location: Bh.location
+      add(KK, wK, iK, AK, XK, VK) {
+        var rK, QK;
+        const WK = function(KK, wK) {
+            return "log" === KK ? wK.replace(/^Log: /, "") : "error" === KK ? wK.replace(pK.k, "") : wK
+          }(iK.kind, AK),
+          UK = null !== (rK = iK.repeats) && void 0 !== rK ? rK : 1,
+          vK = null === (QK = iK.codeBlock) || void 0 === QK ? void 0 : QK.pos,
+          sK = aK({
+            kind: iK.kind,
+            text: WK,
+            callback: iK.callback,
+            codeBlock: vK,
+            location: iK.location
           }),
-          Hh = this.outputRunEntryIds.get(Th),
-          th = void 0 === Hh ? -1 : hh.findIndex((hh => hh.id === Hh));
-        if (-1 !== th) {
-          const Bh = {
-            ...hh[th],
-            count: hh[th].count + oh,
-            lastAt: vh
+          jK = this.outputRunEntryIds.get(sK),
+          tK = void 0 === jK ? -1 : KK.findIndex((KK => KK.id === jK));
+        if (-1 !== tK) {
+          const iK = {
+            ...KK[tK],
+            count: KK[tK].count + UK,
+            lastAt: VK
           };
           return {
-            entries: [...hh.slice(0, th), Bh, ...hh.slice(th + 1)],
-            runs: bh
+            entries: [...KK.slice(0, tK), iK, ...KK.slice(tK + 1)],
+            runs: wK
           }
         }
-        const fh = {
+        const RK = {
           id: this.nextEntryId++,
-          kind: Bh.kind,
-          text: nh,
-          ...void 0 !== Bh.callback ? {
-            callback: Bh.callback
+          kind: iK.kind,
+          text: WK,
+          ...void 0 !== iK.callback ? {
+            callback: iK.callback
           } : {},
-          ...Wh ? {
-            codeBlock: Wh
+          ...vK ? {
+            codeBlock: vK
           } : {},
-          ...Bh.location ? {
-            location: Bh.location
+          ...iK.location ? {
+            location: iK.location
           } : {},
-          count: oh,
-          lastAt: vh,
-          runId: Oh
+          count: UK,
+          lastAt: VK,
+          runId: XK
         };
-        if (this.outputRunEntryIds.set(Th, fh.id), hh.length < 500) return {
-          entries: [...hh, fh],
-          runs: bh
+        if (this.outputRunEntryIds.set(sK, RK.id), KK.length < 500) return {
+          entries: [...KK, RK],
+          runs: wK
         };
-        const Xh = [...hh, fh],
-          Kh = Xh.findIndex((hh => {
+        const cK = [...KK, RK],
+          PK = cK.findIndex((KK => {
             let {
-              kind: bh
-            } = hh;
-            return !(0, xh.k)(bh)
+              kind: wK
+            } = KK;
+            return !(0, pK.o)(wK)
           })),
-          mh = -1 === Kh ? 0 : Kh,
-          wh = Xh[mh],
-          lh = [...Xh.slice(0, mh), ...Xh.slice(mh + 1)],
-          Ch = Vh(wh);
-        return this.outputRunEntryIds.get(Ch) === wh.id && this.outputRunEntryIds.delete(Ch), {
-          entries: lh,
-          runs: bh.filter((hh => hh.id >= lh[0].runId))
+          uK = -1 === PK ? 0 : PK,
+          YK = cK[uK],
+          qK = [...cK.slice(0, uK), ...cK.slice(uK + 1)],
+          gK = aK(YK);
+        return this.outputRunEntryIds.get(gK) === YK.id && this.outputRunEntryIds.delete(gK), {
+          entries: qK,
+          runs: wK.filter((KK => KK.id >= qK[0].runId))
         }
       }
     }
   },
-  43060: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => Rh,
-      d: () => nh
+  43045: (KK, wK, iK) => {
+    iK.d(wK, {
+      b: () => QK,
+      c: () => WK
     });
-    var xh = Bh(42957),
-      Vh = Bh(3808),
-      kh = Bh(42746),
-      Oh = Bh(43063),
-      vh = Bh(43051),
-      Zh = Bh(43072);
-    const Rh = 2e4;
-    const nh = new class {
-      constructor(hh) {
-        this.deps = hh, this.state = {
+    var pK = iK(42943),
+      aK = iK(3928),
+      AK = iK(42725),
+      XK = iK(43052),
+      VK = iK(43042),
+      rK = iK(43059);
+    const QK = 2e4;
+    const WK = new class {
+      constructor(KK) {
+        this.deps = KK, this.state = {
           entries: [],
           runs: [],
           activity: null
-        }, this.listeners = new Set, this.errorListeners = new Set, this.stopListening = [], this.nextRunId = 1, this.entryMerger = new Oh.e, this.outputLoad = null, this.lateRunId = null, this.leaveArmed = !1, this.getState = () => this.state, this.subscribe = hh => (this.listeners.add(hh), this.listen(), () => {
-          this.listeners.delete(hh), this.stopIfUnheard()
-        }), this.subscribeErrors = hh => (this.errorListeners.add(hh), this.listen(), () => {
-          this.errorListeners.delete(hh), this.stopIfUnheard()
+        }, this.listeners = new Set, this.errorListeners = new Set, this.stopListening = [], this.nextRunId = 1, this.entryMerger = new XK.d, this.outputLoad = null, this.lateRunId = null, this.leaveArmed = !1, this.getState = () => this.state, this.subscribe = KK => (this.listeners.add(KK), this.listen(), () => {
+          this.listeners.delete(KK), this.stopIfUnheard()
+        }), this.subscribeErrors = KK => (this.errorListeners.add(KK), this.listen(), () => {
+          this.errorListeners.delete(KK), this.stopIfUnheard()
         })
       }
       startRun() {
         this.addRun("pending", !0), this.deps.setTimeout((() => {
           this.settleUnansweredRuns()
-        }), Rh)
+        }), QK)
       }
       clear() {
-        var hh, bh;
+        var KK, wK;
         this.entryMerger.forgetRepeats();
-        const Bh = null !== (hh = null === (bh = (0, vh.k)(this.state.runs)) || void 0 === bh ? void 0 : bh.id) && void 0 !== hh ? hh : 0,
-          xh = this.state.runs.filter((hh => hh.id >= Bh));
+        const iK = null !== (KK = null === (wK = (0, VK.h)(this.state.runs)) || void 0 === wK ? void 0 : wK.id) && void 0 !== KK ? KK : 0,
+          pK = this.state.runs.filter((KK => KK.id >= iK));
         this.setState({
           ...this.state,
           entries: [],
-          runs: xh
+          runs: pK
         })
       }
       listen() {
-        this.stopListening.length > 0 || (this.stopListening = [this.deps.source.subscribeChat((hh => {
-          this.addLine(hh)
-        })), this.deps.source.subscribeActivity((hh => {
-          this.addActivity(hh)
+        this.stopListening.length > 0 || (this.stopListening = [this.deps.source.subscribeChat((KK => {
+          this.addLine(KK)
+        })), this.deps.source.subscribeActivity((KK => {
+          this.addActivity(KK)
         }))])
       }
       stopIfUnheard() {
         if (!(this.listeners.size > 0 || this.errorListeners.size > 0)) {
-          for (const hh of this.stopListening) hh();
+          for (const KK of this.stopListening) KK();
           this.stopListening = []
         }
       }
@@ -5810,656 +5810,656 @@ export const modules = {
           activity: null
         })
       }
-      withoutEmptyRuns(hh) {
-        const bh = (0, vh.k)(this.state.runs),
-          Bh = new Set(this.state.entries.map((hh => hh.runId)));
-        return hh.filter((hh => (0, vh.g)(hh) || hh === bh || Bh.has(hh.id)))
+      withoutEmptyRuns(KK) {
+        const wK = (0, VK.h)(this.state.runs),
+          iK = new Set(this.state.entries.map((KK => KK.runId)));
+        return KK.filter((KK => (0, VK.e)(KK) || KK === wK || iK.has(KK.id)))
       }
-      addRun(hh, bh) {
+      addRun(KK, wK) {
         this.armLeave();
-        const Bh = "pending" === hh,
-          xh = this.withoutEmptyRuns(this.state.runs),
-          Vh = xh.findIndex(vh.g),
-          kh = Bh || -1 === Vh ? xh.length : Vh,
-          Oh = kh === xh.length ? this.nextRunId : xh[kh].id;
+        const iK = "pending" === KK,
+          pK = this.withoutEmptyRuns(this.state.runs),
+          aK = pK.findIndex(VK.e),
+          AK = iK || -1 === aK ? pK.length : aK,
+          XK = AK === pK.length ? this.nextRunId : pK[AK].id;
         this.nextRunId++;
-        const Zh = {
-            id: Oh,
+        const rK = {
+            id: XK,
             startedAt: this.deps.now(),
-            verdict: hh,
+            verdict: KK,
             callbacks: [],
-            mine: bh
+            mine: wK
           },
-          Rh = xh.slice(kh).map((hh => ({
-            ...hh,
-            id: hh.id + 1
+          QK = pK.slice(AK).map((KK => ({
+            ...KK,
+            id: KK.id + 1
           }))),
-          nh = [...xh.slice(0, kh), Zh, ...Rh];
-        return Bh ? this.setState({
+          WK = [...pK.slice(0, AK), rK, ...QK];
+        return iK ? this.setState({
           ...this.state,
-          runs: nh
-        }) : this.beginOutputRun(nh, hh), Oh
+          runs: WK
+        }) : this.beginOutputRun(WK, KK), XK
       }
-      beginOutputRun(hh, bh) {
+      beginOutputRun(KK, wK) {
         this.entryMerger.forgetRepeats(), this.setState({
           ...this.state,
-          runs: hh,
-          activity: "notStarted" === bh ? this.state.activity : null
+          runs: KK,
+          activity: "notStarted" === wK ? this.state.activity : null
         })
       }
-      updateRun(hh, bh) {
-        const Bh = this.state.runs.map((Bh => Bh.id === hh ? {
-          ...Bh,
-          ...bh
-        } : Bh));
+      updateRun(KK, wK) {
+        const iK = this.state.runs.map((iK => iK.id === KK ? {
+          ...iK,
+          ...wK
+        } : iK));
         this.setState({
           ...this.state,
-          runs: Bh
+          runs: iK
         })
       }
-      answerRun(hh) {
-        var bh, Bh, xh;
-        const Vh = this.state.runs.at(-1),
-          kh = (null === Vh || void 0 === Vh ? void 0 : Vh.id) === this.lateRunId && "unchanged" === Vh.verdict && this.deps.now() - Vh.startedAt < 6e4,
-          Oh = null !== (bh = this.state.runs.findLast(vh.g)) && void 0 !== bh ? bh : kh ? Vh : void 0;
-        if (!Oh) return null;
+      answerRun(KK) {
+        var wK, iK, pK;
+        const aK = this.state.runs.at(-1),
+          AK = (null === aK || void 0 === aK ? void 0 : aK.id) === this.lateRunId && "unchanged" === aK.verdict && this.deps.now() - aK.startedAt < 6e4,
+          XK = null !== (wK = this.state.runs.findLast(VK.e)) && void 0 !== wK ? wK : AK ? aK : void 0;
+        if (!XK) return null;
         this.lateRunId = null;
-        const Zh = null !== (Bh = null === (xh = (0, vh.k)(this.state.runs)) || void 0 === xh ? void 0 : xh.callbacks) && void 0 !== Bh ? Bh : [];
-        return this.beginOutputRun(this.state.runs.map((bh => bh === Oh ? {
-          ...bh,
-          verdict: hh,
+        const rK = null !== (iK = null === (pK = (0, VK.h)(this.state.runs)) || void 0 === pK ? void 0 : pK.callbacks) && void 0 !== iK ? iK : [];
+        return this.beginOutputRun(this.state.runs.map((wK => wK === XK ? {
+          ...wK,
+          verdict: KK,
           callbacks: []
-        } : (0, vh.g)(bh) ? {
-          ...bh,
+        } : (0, VK.e)(wK) ? {
+          ...wK,
           verdict: "unchanged",
-          callbacks: Zh
-        } : bh)), hh), Oh.id
+          callbacks: rK
+        } : wK)), KK), XK.id
       }
       settleUnansweredRuns() {
-        var hh, bh;
-        const Bh = this.deps.now(),
-          xh = this.state.runs.filter((hh => (0, vh.g)(hh) && Bh - hh.startedAt >= Rh));
-        if (0 === xh.length) {
-          const hh = this.state.runs.find(vh.g);
-          return void(hh && this.deps.setTimeout((() => {
+        var KK, wK;
+        const iK = this.deps.now(),
+          pK = this.state.runs.filter((KK => (0, VK.e)(KK) && iK - KK.startedAt >= QK));
+        if (0 === pK.length) {
+          const KK = this.state.runs.find(VK.e);
+          return void(KK && this.deps.setTimeout((() => {
             this.settleUnansweredRuns()
-          }), hh.startedAt + Rh - Bh))
+          }), KK.startedAt + QK - iK))
         }
-        const Vh = null !== (hh = null === (bh = (0, vh.k)(this.state.runs)) || void 0 === bh ? void 0 : bh.callbacks) && void 0 !== hh ? hh : [];
-        this.entryMerger.forgetRepeats(), this.lateRunId = xh[xh.length - 1].id;
-        const kh = this.state.runs.map((hh => xh.includes(hh) ? {
-          ...hh,
+        const aK = null !== (KK = null === (wK = (0, VK.h)(this.state.runs)) || void 0 === wK ? void 0 : wK.callbacks) && void 0 !== KK ? KK : [];
+        this.entryMerger.forgetRepeats(), this.lateRunId = pK[pK.length - 1].id;
+        const AK = this.state.runs.map((KK => pK.includes(KK) ? {
+          ...KK,
           verdict: "unchanged",
-          callbacks: Vh
-        } : hh));
+          callbacks: aK
+        } : KK));
         this.setState({
           ...this.state,
-          runs: kh
+          runs: AK
         })
       }
-      followLoad(hh, bh) {
-        var Bh;
-        const xh = this.outputLoad;
-        if (null !== xh && hh <= xh.load && (null !== xh.runId || !bh)) return this.outputLoad = {
-          ...xh,
-          started: xh.started || bh
+      followLoad(KK, wK) {
+        var iK;
+        const pK = this.outputLoad;
+        if (null !== pK && KK <= pK.load && (null !== pK.runId || !wK)) return this.outputLoad = {
+          ...pK,
+          started: pK.started || wK
         }, this.outputLoad;
-        const Vh = null === xh && !bh && !this.state.runs.some(vh.g) ? null : null !== (Bh = this.answerRun("running")) && void 0 !== Bh ? Bh : this.addRun("running", !1);
+        const aK = null === pK && !wK && !this.state.runs.some(VK.e) ? null : null !== (iK = this.answerRun("running")) && void 0 !== iK ? iK : this.addRun("running", !1);
         return this.outputLoad = {
-          load: hh,
-          runId: Vh,
-          started: bh
+          load: KK,
+          runId: aK,
+          started: wK
         }, this.outputLoad
       }
-      addLine(hh) {
-        var bh;
+      addLine(KK) {
+        var wK;
         let {
-          content: Bh,
-          worldCodeOutput: kh
-        } = hh;
-        if (!kh) return;
+          content: iK,
+          worldCodeOutput: AK
+        } = KK;
+        if (!AK) return;
         this.armLeave();
-        const Oh = void 0 === kh.load ? null : this.followLoad(kh.load, "started" === kh.kind);
-        if ("started" === kh.kind) {
-          var Zh;
-          if (Oh && null !== Oh.runId) this.updateRun(Oh.runId, {
+        const XK = void 0 === AK.load ? null : this.followLoad(AK.load, "started" === AK.kind);
+        if ("started" === AK.kind) {
+          var rK;
+          if (XK && null !== XK.runId) this.updateRun(XK.runId, {
             verdict: "running",
-            callbacks: null !== (Zh = kh.callbacks) && void 0 !== Zh ? Zh : [],
-            mine: !0 === kh.submittedByYou
+            callbacks: null !== (rK = AK.callbacks) && void 0 !== rK ? rK : [],
+            mine: !0 === AK.submittedByYou
           });
           return
         }
-        const Rh = "notStarted" === kh.kind || "error" === kh.kind && kh.callback === xh.h;
-        Oh && null !== Oh.runId && Rh && !Oh.started ? this.updateRun(Oh.runId, {
+        const QK = "notStarted" === AK.kind || "error" === AK.kind && AK.callback === pK.g;
+        XK && null !== XK.runId && QK && !XK.started ? this.updateRun(XK.runId, {
           verdict: "failed",
           callbacks: []
-        }) : "notStarted" !== kh.kind || null !== (null === Oh || void 0 === Oh ? void 0 : Oh.runId) && (Oh || null !== this.answerRun("notStarted")) || this.addRun("notStarted", !1);
-        const nh = (0, Vh.e)(Bh),
-          oh = (0, vh.k)(this.state.runs),
-          Wh = null !== (bh = null === oh || void 0 === oh ? void 0 : oh.id) && void 0 !== bh ? bh : 0,
-          Th = (0, xh.k)(kh.kind),
+        }) : "notStarted" !== AK.kind || null !== (null === XK || void 0 === XK ? void 0 : XK.runId) && (XK || null !== this.answerRun("notStarted")) || this.addRun("notStarted", !1);
+        const WK = (0, aK.i)(iK),
+          UK = (0, VK.h)(this.state.runs),
+          vK = null !== (wK = null === UK || void 0 === UK ? void 0 : UK.id) && void 0 !== wK ? wK : 0,
+          sK = (0, pK.o)(AK.kind),
           {
-            entries: Hh,
-            runs: th
-          } = this.entryMerger.add(this.state.entries, this.state.runs, kh, nh, Wh, this.deps.now());
+            entries: jK,
+            runs: tK
+          } = this.entryMerger.add(this.state.entries, this.state.runs, AK, WK, vK, this.deps.now());
         if (this.setState({
             ...this.state,
-            entries: Hh,
-            runs: th
-          }), Th) {
-          var fh;
-          const hh = {
-            text: nh,
-            runId: Wh,
-            mine: null !== (fh = null === oh || void 0 === oh ? void 0 : oh.mine) && void 0 !== fh && fh
+            entries: jK,
+            runs: tK
+          }), sK) {
+          var RK;
+          const KK = {
+            text: WK,
+            runId: vK,
+            mine: null !== (RK = null === UK || void 0 === UK ? void 0 : UK.mine) && void 0 !== RK && RK
           };
-          for (const bh of this.errorListeners) bh(hh)
+          for (const wK of this.errorListeners) wK(KK)
         }
       }
-      addActivity(hh) {
+      addActivity(KK) {
         let {
-          load: bh,
-          windowMs: Bh,
-          callbacks: xh
-        } = hh;
-        if (this.armLeave(), this.followLoad(bh, !1).load !== bh) return;
-        const Vh = this.deps.now(),
-          kh = {
-            windowMs: Bh,
-            callbacks: xh.map((hh => {
+          load: wK,
+          windowMs: iK,
+          callbacks: pK
+        } = KK;
+        if (this.armLeave(), this.followLoad(wK, !1).load !== wK) return;
+        const aK = this.deps.now(),
+          AK = {
+            windowMs: iK,
+            callbacks: pK.map((KK => {
               let {
-                callback: bh,
-                runs: Bh,
-                recentRuns: xh,
-                errors: kh,
-                ms: Oh,
-                lastRanMsAgo: vh
-              } = hh;
+                callback: wK,
+                runs: iK,
+                recentRuns: pK,
+                errors: AK,
+                ms: XK,
+                lastRanMsAgo: VK
+              } = KK;
               return {
-                callback: bh,
-                runs: Bh,
-                recentRuns: xh,
-                errors: kh,
-                ms: Oh,
-                lastRanAt: null === vh ? null : Vh - vh
+                callback: wK,
+                runs: iK,
+                recentRuns: pK,
+                errors: AK,
+                ms: XK,
+                lastRanAt: null === VK ? null : aK - VK
               }
-            })).sort(((hh, bh) => hh.callback.localeCompare(bh.callback)))
+            })).sort(((KK, wK) => KK.callback.localeCompare(wK.callback)))
           };
         this.setState({
           ...this.state,
-          activity: kh
+          activity: AK
         })
       }
-      setState(hh) {
-        this.state = hh;
-        for (const bh of this.listeners) bh()
+      setState(KK) {
+        this.state = KK;
+        for (const wK of this.listeners) wK()
       }
     }({
-      source: new Zh.d,
-      onNextLeave: kh.b,
+      source: new rK.e,
+      onNextLeave: AK.b,
       now: Date.now,
-      setTimeout: (hh, bh) => {
-        window.setTimeout(hh, bh)
+      setTimeout: (KK, wK) => {
+        window.setTimeout(KK, wK)
       }
     })
   },
-  43072: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => Vh
+  43059: (KK, wK, iK) => {
+    iK.d(wK, {
+      e: () => aK
     });
-    var xh = Bh(23);
-    class Vh {
-      subscribeChat(hh) {
-        return (0, xh.m)("chat", hh)
+    var pK = iK(29);
+    class aK {
+      subscribeChat(KK) {
+        return (0, pK.o)("chat", KK)
       }
-      subscribeActivity(hh) {
-        return (0, xh.m)("worldCodeCallbackActivity", hh)
+      subscribeActivity(KK) {
+        return (0, pK.o)("worldCodeCallbackActivity", KK)
       }
-      subscribeRuns(hh) {
-        return (0, xh.m)("codeBlockRun", hh)
+      subscribeRuns(KK) {
+        return (0, pK.o)("codeBlockRun", KK)
       }
     }
   },
-  42993: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      A: () => Lh,
-      B: () => Wh,
-      E: () => ah,
-      I: () => Yh,
-      L: () => Qh,
-      O: () => Sh,
-      d: () => Hh,
-      e: () => Zh,
-      h: () => th,
-      j: () => ph,
-      n: () => vh,
-      p: () => nh,
-      s: () => Th,
-      t: () => fh,
-      x: () => wh,
-      z: () => dh
+  42988: (KK, wK, iK) => {
+    iK.d(wK, {
+      B: () => hK,
+      D: () => vK,
+      H: () => MK,
+      L: () => LK,
+      N: () => HK,
+      R: () => JK,
+      b: () => jK,
+      d: () => rK,
+      f: () => tK,
+      h: () => NK,
+      l: () => VK,
+      m: () => WK,
+      n: () => sK,
+      r: () => RK,
+      u: () => YK,
+      x: () => bK
     });
-    var xh = Bh(4860),
-      Vh = Bh(42991);
-    const kh = "bloxd-world-code-directory-sync",
-      Oh = "handles",
-      vh = "[INVALID SCHEMATIC PLACEHOLDER]";
+    var pK = iK(4988),
+      aK = iK(42981);
+    const AK = "bloxd-world-code-directory-sync",
+      XK = "handles",
+      VK = "[INVALID SCHEMATIC PLACEHOLDER]";
 
-    function Zh(hh, bh) {
-      return `${hh}::${bh}`
+    function rK(KK, wK) {
+      return `${KK}::${wK}`
     }
-    const Rh = new Set(["node_modules", ".git"]);
+    const QK = new Set(["node_modules", ".git"]);
 
-    function nh() {
+    function WK() {
       return "undefined" !== typeof window && "function" === typeof window.showDirectoryPicker
     }
 
-    function oh() {
-      return new Promise(((hh, bh) => {
-        const Bh = indexedDB.open(kh, 1);
-        Bh.onupgradeneeded = () => {
-          const hh = Bh.result;
-          hh.objectStoreNames.contains(Oh) || hh.createObjectStore(Oh)
-        }, Bh.onsuccess = () => {
-          hh(Bh.result)
-        }, Bh.onerror = () => {
-          var hh;
-          bh(null !== (hh = Bh.error) && void 0 !== hh ? hh : new Error("Failed to open directory sync IndexedDB"))
+    function UK() {
+      return new Promise(((KK, wK) => {
+        const iK = indexedDB.open(AK, 1);
+        iK.onupgradeneeded = () => {
+          const KK = iK.result;
+          KK.objectStoreNames.contains(XK) || KK.createObjectStore(XK)
+        }, iK.onsuccess = () => {
+          KK(iK.result)
+        }, iK.onerror = () => {
+          var KK;
+          wK(null !== (KK = iK.error) && void 0 !== KK ? KK : new Error("Failed to open directory sync IndexedDB"))
         }
       }))
     }
-    async function Wh(hh, bh) {
-      const Bh = await oh();
+    async function vK(KK, wK) {
+      const iK = await UK();
       try {
-        await new Promise(((xh, Vh) => {
-          const kh = Bh.transaction(Oh, "readwrite");
-          kh.objectStore(Oh).put(bh, hh), kh.oncomplete = () => {
-            xh()
-          }, kh.onerror = () => {
-            var hh;
-            Vh(null !== (hh = kh.error) && void 0 !== hh ? hh : new Error("Failed to store directory handle"))
+        await new Promise(((pK, aK) => {
+          const AK = iK.transaction(XK, "readwrite");
+          AK.objectStore(XK).put(wK, KK), AK.oncomplete = () => {
+            pK()
+          }, AK.onerror = () => {
+            var KK;
+            aK(null !== (KK = AK.error) && void 0 !== KK ? KK : new Error("Failed to store directory handle"))
           }
         }))
       } finally {
-        Bh.close()
+        iK.close()
       }
     }
-    async function Th(hh) {
-      const bh = await oh();
+    async function sK(KK) {
+      const wK = await UK();
       try {
-        return await new Promise(((Bh, xh) => {
-          const Vh = bh.transaction(Oh, "readonly").objectStore(Oh).get(hh);
-          Vh.onsuccess = () => {
-            var hh;
-            Bh(null !== (hh = Vh.result) && void 0 !== hh ? hh : null)
-          }, Vh.onerror = () => {
-            var hh;
-            xh(null !== (hh = Vh.error) && void 0 !== hh ? hh : new Error("Failed to load directory handle"))
+        return await new Promise(((iK, pK) => {
+          const aK = wK.transaction(XK, "readonly").objectStore(XK).get(KK);
+          aK.onsuccess = () => {
+            var KK;
+            iK(null !== (KK = aK.result) && void 0 !== KK ? KK : null)
+          }, aK.onerror = () => {
+            var KK;
+            pK(null !== (KK = aK.error) && void 0 !== KK ? KK : new Error("Failed to load directory handle"))
           }
         }))
       } finally {
-        bh.close()
+        wK.close()
       }
     }
-    async function Hh(hh) {
-      const bh = await oh();
+    async function jK(KK) {
+      const wK = await UK();
       try {
-        await new Promise(((Bh, xh) => {
-          const Vh = bh.transaction(Oh, "readwrite");
-          Vh.objectStore(Oh).delete(hh), Vh.oncomplete = () => {
-            Bh()
-          }, Vh.onerror = () => {
-            var hh;
-            xh(null !== (hh = Vh.error) && void 0 !== hh ? hh : new Error("Failed to clear directory handle"))
+        await new Promise(((iK, pK) => {
+          const aK = wK.transaction(XK, "readwrite");
+          aK.objectStore(XK).delete(KK), aK.oncomplete = () => {
+            iK()
+          }, aK.onerror = () => {
+            var KK;
+            pK(null !== (KK = aK.error) && void 0 !== KK ? KK : new Error("Failed to clear directory handle"))
           }
         }))
       } finally {
-        bh.close()
+        wK.close()
       }
     }
-    async function th(hh) {
-      const bh = {
+    async function tK(KK) {
+      const wK = {
         mode: arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : "readwrite"
       };
-      return "granted" === await hh.queryPermission(bh) || "granted" === await hh.requestPermission(bh)
+      return "granted" === await KK.queryPermission(wK) || "granted" === await KK.requestPermission(wK)
     }
-    async function fh(hh) {
-      if (!nh()) return null;
+    async function RK(KK) {
+      if (!WK()) return null;
       try {
-        const bh = await window.showDirectoryPicker({
+        const wK = await window.showDirectoryPicker({
           mode: "readwrite"
         });
-        return await Wh(hh, bh), bh
-      } catch (bh) {
-        if (function(hh) {
-            return hh instanceof DOMException && "AbortError" === hh.name
-          }(bh)) return null;
-        throw bh
+        return await vK(KK, wK), wK
+      } catch (wK) {
+        if (function(KK) {
+            return KK instanceof DOMException && "AbortError" === KK.name
+          }(wK)) return null;
+        throw wK
       }
     }
 
-    function Xh(hh) {
-      return hh.startsWith(".") || Rh.has(hh)
+    function cK(KK) {
+      return KK.startsWith(".") || QK.has(KK)
     }
 
-    function Kh(hh) {
-      if (!hh) return !0;
-      const bh = hh.split("/");
-      for (const Bh of bh)
-        if ("" === Bh || "." === Bh || ".." === Bh) return !1;
+    function PK(KK) {
+      if (!KK) return !0;
+      const wK = KK.split("/");
+      for (const iK of wK)
+        if ("" === iK || "." === iK || ".." === iK) return !1;
       return !0
     }
-    async function mh(hh, bh, Bh) {
-      for await (const [kh, Oh] of hh.entries()) {
-        if ("directory" === Oh.kind) {
-          if (Xh(kh)) continue;
-          const hh = bh ? `${bh}/${kh}` : kh;
-          if (!Kh(hh)) continue;
-          await mh(Oh, hh, Bh);
+    async function uK(KK, wK, iK) {
+      for await (const [AK, XK] of KK.entries()) {
+        if ("directory" === XK.kind) {
+          if (cK(AK)) continue;
+          const KK = wK ? `${wK}/${AK}` : AK;
+          if (!PK(KK)) continue;
+          await uK(XK, KK, iK);
           continue
         }
-        const hh = bh ? `${bh}/${kh}` : kh;
-        if (!(0, xh.u)(hh) && !(0, Vh.b)(hh)) continue;
-        const vh = await Oh.getFile();
-        Bh[hh] = (0, Vh.b)(hh) ? await Ih(vh) : await vh.text()
+        const KK = wK ? `${wK}/${AK}` : AK;
+        if (!(0, pK.p)(KK) && !(0, aK.b)(KK)) continue;
+        const VK = await XK.getFile();
+        iK[KK] = (0, aK.b)(KK) ? await CK(VK) : await VK.text()
       }
     }
-    async function wh(hh) {
-      const bh = {};
-      return await mh(hh, "", bh), bh
+    async function YK(KK) {
+      const wK = {};
+      return await uK(KK, "", wK), wK
     }
 
-    function lh(hh) {
-      return !(!hh || hh !== hh.trim() || hh.startsWith("/") || hh.includes("\\") || hh.includes("\0")) && Kh(hh)
+    function qK(KK) {
+      return !(!KK || KK !== KK.trim() || KK.startsWith("/") || KK.includes("\\") || KK.includes("\0")) && PK(KK)
     }
-    async function Ch(hh, bh, Bh) {
-      const xh = bh.split("/"),
-        Vh = xh[xh.length - 1];
-      let kh = hh;
-      for (let Oh = 0; Oh < xh.length - 1; Oh++) kh = await kh.getDirectoryHandle(xh[Oh], {
-        create: Bh
+    async function gK(KK, wK, iK) {
+      const pK = wK.split("/"),
+        aK = pK[pK.length - 1];
+      let AK = KK;
+      for (let XK = 0; XK < pK.length - 1; XK++) AK = await AK.getDirectoryHandle(pK[XK], {
+        create: iK
       });
       return {
-        dir: kh,
-        fileName: Vh
+        dir: AK,
+        fileName: aK
       }
     }
-    async function ih(hh, bh, Bh) {
-      if (!lh(bh)) throw new Error(`Refusing to write unsafe path: ${bh}`);
+    async function IK(KK, wK, iK) {
+      if (!qK(wK)) throw new Error(`Refusing to write unsafe path: ${wK}`);
       const {
-        dir: xh,
-        fileName: Vh
-      } = await Ch(hh, bh, !0), kh = await xh.getFileHandle(Vh, {
+        dir: pK,
+        fileName: aK
+      } = await gK(KK, wK, !0), AK = await pK.getFileHandle(aK, {
         create: !0
-      }), Oh = await kh.createWritable();
-      await Oh.write(Bh), await Oh.close()
+      }), XK = await AK.createWritable();
+      await XK.write(iK), await XK.close()
     }
-    async function Yh(hh, bh, Bh) {
-      const xh = await async function(hh, bh) {
-        if (!lh(bh)) return null;
+    async function LK(KK, wK, iK) {
+      const pK = await async function(KK, wK) {
+        if (!qK(wK)) return null;
         try {
           const {
-            dir: Bh,
-            fileName: xh
-          } = await Ch(hh, bh, !1), Vh = await Bh.getFileHandle(xh), kh = await Vh.getFile();
-          return await kh.text()
-        } catch (Bh) {
-          if (Bh instanceof DOMException && ("NotFoundError" === Bh.name || "NotAllowedError" === Bh.name)) return null;
-          throw Bh
+            dir: iK,
+            fileName: pK
+          } = await gK(KK, wK, !1), aK = await iK.getFileHandle(pK), AK = await aK.getFile();
+          return await AK.text()
+        } catch (iK) {
+          if (iK instanceof DOMException && ("NotFoundError" === iK.name || "NotAllowedError" === iK.name)) return null;
+          throw iK
         }
-      }(hh, bh);
-      xh !== Bh && await ih(hh, bh, Bh)
+      }(KK, wK);
+      pK !== iK && await IK(KK, wK, iK)
     }
-    async function Qh(hh, bh, Bh) {
-      if (!(0, xh.u)(bh) && !(0, Vh.b)(bh)) throw new Error(`Refusing to write non-allowlisted path: ${bh}`);
-      if ((0, Vh.b)(bh)) {
-        if (await Jh(hh, bh) === vh) throw new Error(`Move the binary schematic ${bh} outside the linked folder before syncing its placeholder`)
+    async function HK(KK, wK, iK) {
+      if (!(0, pK.p)(wK) && !(0, aK.b)(wK)) throw new Error(`Refusing to write non-allowlisted path: ${wK}`);
+      if ((0, aK.b)(wK)) {
+        if (await DK(KK, wK) === VK) throw new Error(`Move the binary schematic ${wK} outside the linked folder before syncing its placeholder`)
       }
-      await ih(hh, bh, Bh)
+      await IK(KK, wK, iK)
     }
-    async function Lh(hh, bh) {
-      if (!lh(bh)) throw new Error(`Refusing to remove unsafe path: ${bh}`);
+    async function hK(KK, wK) {
+      if (!qK(wK)) throw new Error(`Refusing to remove unsafe path: ${wK}`);
       try {
         const {
-          dir: Bh,
-          fileName: xh
-        } = await Ch(hh, bh, !1);
-        await Bh.removeEntry(xh)
-      } catch (Bh) {
-        if (Bh instanceof DOMException && ("NotFoundError" === Bh.name || "NotAllowedError" === Bh.name)) return;
-        throw Bh
+          dir: iK,
+          fileName: pK
+        } = await gK(KK, wK, !1);
+        await iK.removeEntry(pK)
+      } catch (iK) {
+        if (iK instanceof DOMException && ("NotFoundError" === iK.name || "NotAllowedError" === iK.name)) return;
+        throw iK
       }
     }
-    async function ph(hh, bh) {
-      if (!lh(bh)) return null;
+    async function NK(KK, wK) {
+      if (!qK(wK)) return null;
       try {
-        const Bh = bh.split("/");
-        let xh = hh;
-        for (const hh of Bh) xh = await xh.getDirectoryHandle(hh);
-        return xh
-      } catch (Bh) {
-        if (Bh instanceof DOMException && ("NotFoundError" === Bh.name || "NotAllowedError" === Bh.name)) return null;
-        throw Bh
+        const iK = wK.split("/");
+        let pK = KK;
+        for (const KK of iK) pK = await pK.getDirectoryHandle(KK);
+        return pK
+      } catch (iK) {
+        if (iK instanceof DOMException && ("NotFoundError" === iK.name || "NotAllowedError" === iK.name)) return null;
+        throw iK
       }
     }
-    async function dh(hh, bh) {
-      if ((0, xh.u)(bh) || (0, Vh.b)(bh)) {
-        if ((0, Vh.b)(bh)) {
-          if (await Jh(hh, bh) === vh) throw new Error(`Refusing to remove a binary schematic: ${bh}`)
+    async function bK(KK, wK) {
+      if ((0, pK.p)(wK) || (0, aK.b)(wK)) {
+        if ((0, aK.b)(wK)) {
+          if (await DK(KK, wK) === VK) throw new Error(`Refusing to remove a binary schematic: ${wK}`)
         }
-        await Lh(hh, bh)
+        await hK(KK, wK)
       }
     }
-    async function Ih(hh) {
-      if (hh.size > 64) return vh;
-      const bh = await hh.text();
-      return Array.from(bh).some((hh => {
-        const bh = hh.charCodeAt(0);
-        return bh < 9 || bh > 13 && bh < 32 || 65533 === bh
-      })) ? vh : bh
+    async function CK(KK) {
+      if (KK.size > 64) return VK;
+      const wK = await KK.text();
+      return Array.from(wK).some((KK => {
+        const wK = KK.charCodeAt(0);
+        return wK < 9 || wK > 13 && wK < 32 || 65533 === wK
+      })) ? VK : wK
     }
-    async function Jh(hh, bh) {
+    async function DK(KK, wK) {
       try {
         const {
-          dir: Bh,
-          fileName: xh
-        } = await Ch(hh, bh, !1);
-        return await Ih(await (await Bh.getFileHandle(xh)).getFile())
-      } catch (Bh) {
-        if (Bh instanceof DOMException && "NotFoundError" === Bh.name) return null;
-        throw Bh
+          dir: iK,
+          fileName: pK
+        } = await gK(KK, wK, !1);
+        return await CK(await (await iK.getFileHandle(pK)).getFile())
+      } catch (iK) {
+        if (iK instanceof DOMException && "NotFoundError" === iK.name) return null;
+        throw iK
       }
     }
-    async function Sh(hh, bh) {
-      const Bh = await wh(hh);
-      for (const xh of Object.keys(Bh)) xh in bh || (0, Vh.b)(xh) || await dh(hh, xh);
-      for (const [kh, Oh] of Object.entries(bh))((0, xh.u)(kh) || (0, Vh.b)(kh)) && await Qh(hh, kh, Oh)
+    async function JK(KK, wK) {
+      const iK = await YK(KK);
+      for (const pK of Object.keys(iK)) pK in wK || (0, aK.b)(pK) || await bK(KK, pK);
+      for (const [AK, XK] of Object.entries(wK))((0, pK.p)(AK) || (0, aK.b)(AK)) && await HK(KK, AK, XK)
     }
 
-    function ah(hh, bh) {
-      var Bh, xh;
-      let Vh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
-      const kh = null !== (Bh = Vh.debounceMs) && void 0 !== Bh ? Bh : 300,
-        Oh = null !== (xh = Vh.pollMs) && void 0 !== xh ? xh : 1e3;
-      let vh = !1,
-        Zh = null,
-        Rh = null,
-        nh = null;
-      const oh = () => {
-          vh || (Zh && clearTimeout(Zh), Zh = setTimeout((() => {
-            Zh = null, Wh()
-          }), kh))
+    function MK(KK, wK) {
+      var iK, pK;
+      let aK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : {};
+      const AK = null !== (iK = aK.debounceMs) && void 0 !== iK ? iK : 300,
+        XK = null !== (pK = aK.pollMs) && void 0 !== pK ? pK : 1e3;
+      let VK = !1,
+        rK = null,
+        QK = null,
+        WK = null;
+      const UK = () => {
+          VK || (rK && clearTimeout(rK), rK = setTimeout((() => {
+            rK = null, vK()
+          }), AK))
         },
-        Wh = async () => {
-          if (!vh) try {
-            if (!await th(hh, "readwrite")) return;
-            const Bh = await wh(hh);
-            vh || bh(Bh)
-          } catch (Bh) {
-            console.error("[WorldCodeDirectorySync] Failed to read watched directory", Bh)
+        vK = async () => {
+          if (!VK) try {
+            if (!await tK(KK, "readwrite")) return;
+            const iK = await YK(KK);
+            VK || wK(iK)
+          } catch (iK) {
+            console.error("[WorldCodeDirectorySync] Failed to read watched directory", iK)
           }
         };
-      Wh();
-      const Th = window.FileSystemObserver;
-      if (Th) try {
-        nh = new Th((() => {
-          oh()
-        })), nh.observe(hh, {
+      vK();
+      const sK = window.FileSystemObserver;
+      if (sK) try {
+        WK = new sK((() => {
+          UK()
+        })), WK.observe(KK, {
           recursive: !0
         })
-      } catch (Hh) {
-        console.warn("[WorldCodeDirectorySync] FileSystemObserver unavailable, falling back to polling", Hh), nh = null
+      } catch (jK) {
+        console.warn("[WorldCodeDirectorySync] FileSystemObserver unavailable, falling back to polling", jK), WK = null
       }
-      return nh || (Rh = setInterval((() => {
-        oh()
-      }), Oh)), () => {
-        vh = !0, Zh && clearTimeout(Zh), Rh && clearInterval(Rh), nh && nh.disconnect()
+      return WK || (QK = setInterval((() => {
+        UK()
+      }), XK)), () => {
+        VK = !0, rK && clearTimeout(rK), QK && clearInterval(QK), WK && WK.disconnect()
       }
     }
   },
-  42777: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => mh
+  42767: (KK, wK, iK) => {
+    iK.d(wK, {
+      e: () => uK
     });
-    var xh = Bh(1546),
-      Vh = Bh(52),
-      kh = Bh(66),
-      Oh = Bh(1467),
-      vh = Bh(1326),
-      Zh = Bh.n(vh),
-      Rh = Bh(2374),
-      nh = Bh(1835),
-      oh = Bh(1559),
-      Wh = Bh(1950),
-      Th = Bh(2226),
-      Hh = Bh(1943),
-      th = Bh(2234),
-      fh = Bh(1916),
-      Xh = Bh(1364);
-    const Kh = 14;
+    var pK = iK(1574),
+      aK = iK(59),
+      AK = iK(78),
+      XK = iK(1496),
+      VK = iK(1340),
+      rK = iK.n(VK),
+      QK = iK(2477),
+      WK = iK(1884),
+      UK = iK(1591),
+      vK = iK(2004),
+      sK = iK(2309),
+      jK = iK(1998),
+      tK = iK(2319),
+      RK = iK(1969),
+      cK = iK(1368);
+    const PK = 14;
 
-    function mh(hh) {
+    function uK(KK) {
       let {
-        className: bh,
-        triggerElementRef: Bh,
-        options: vh
-      } = hh;
+        className: wK,
+        triggerElementRef: iK,
+        options: VK
+      } = KK;
       const {
-        t: mh
-      } = (0, Oh.D)(), [wh, lh] = (0, Vh.useState)(!1), [Ch, ih] = (0, Vh.useState)({
+        t: uK
+      } = (0, XK.C)(), [YK, qK] = (0, aK.useState)(!1), [gK, IK] = (0, aK.useState)({
         x: 0,
         y: 0
-      }), Yh = (0, Vh.useRef)(null), Qh = vh.filter((hh => !1 !== hh.show)), Lh = (0, Vh.useRef)(!1);
-      return Lh.current = Qh.length > 0, (0, Vh.useEffect)((() => {
-        let hh = null;
-        const bh = bh => {
-            hh = {
-              x: bh.clientX,
-              y: bh.clientY
+      }), LK = (0, aK.useRef)(null), HK = VK.filter((KK => !1 !== KK.show)), hK = (0, aK.useRef)(!1);
+      return hK.current = HK.length > 0, (0, aK.useEffect)((() => {
+        let KK = null;
+        const wK = wK => {
+            KK = {
+              x: wK.clientX,
+              y: wK.clientY
             }
           },
-          xh = bh => {
-            if (null === hh || !(0, Hh.c)(hh, bh)) return;
-            hh = null, Lh.current && (0, th.f)();
-            const Bh = Kh * (0, Rh.getRemInPx)();
-            ih({
-              x: Math.min(bh.clientX, window.innerWidth - Bh - 5),
-              y: bh.clientY
-            }), lh((hh => !hh))
+          pK = wK => {
+            if (null === KK || !(0, jK.d)(KK, wK)) return;
+            KK = null, hK.current && (0, tK.k)();
+            const iK = PK * (0, QK.getRemInPx)();
+            IK({
+              x: Math.min(wK.clientX, window.innerWidth - iK - 5),
+              y: wK.clientY
+            }), qK((KK => !KK))
           },
-          Vh = hh => {
-            var bh;
-            null !== (bh = Yh.current) && void 0 !== bh && bh.contains(hh.relatedTarget) || lh(!1)
+          aK = KK => {
+            var wK;
+            null !== (wK = LK.current) && void 0 !== wK && wK.contains(KK.relatedTarget) || qK(!1)
           },
-          kh = Bh.current;
-        return kh.addEventListener("pointerdown", bh), kh.addEventListener("pointerup", xh), kh.addEventListener("mouseleave", Vh), () => {
-          kh.removeEventListener("pointerdown", bh), kh.removeEventListener("pointerup", xh), kh.removeEventListener("mouseleave", Vh)
+          AK = iK.current;
+        return AK.addEventListener("pointerdown", wK), AK.addEventListener("pointerup", pK), AK.addEventListener("mouseleave", aK), () => {
+          AK.removeEventListener("pointerdown", wK), AK.removeEventListener("pointerup", pK), AK.removeEventListener("mouseleave", aK)
         }
-      }), [Bh]), (0, Vh.useEffect)((() => {
-        if (wh) return (0, Th.e)("pointerdown", (hh => {
-          !Yh.current || Yh.current.contains(hh.target) || Bh.current.contains(hh.target) || lh(!1)
+      }), [iK]), (0, aK.useEffect)((() => {
+        if (YK) return (0, sK.e)("pointerdown", (KK => {
+          !LK.current || LK.current.contains(KK.target) || iK.current.contains(KK.target) || qK(!1)
         }))
-      }), [wh, Bh]), (0, Vh.useLayoutEffect)((() => {
-        if (!wh || !Yh.current) return;
-        const hh = Yh.current.getBoundingClientRect().height,
-          bh = Math.max(5, window.innerHeight - hh - 5);
-        Ch.y > bh && ih({
-          x: Ch.x,
-          y: bh
+      }), [YK, iK]), (0, aK.useLayoutEffect)((() => {
+        if (!YK || !LK.current) return;
+        const KK = LK.current.getBoundingClientRect().height,
+          wK = Math.max(5, window.innerHeight - KK - 5);
+        gK.y > wK && IK({
+          x: gK.x,
+          y: wK
         })
-      }), [wh, Ch]), (0, oh.t)("popup", Yh, (() => {
-        lh(!1)
-      }), wh), wh && 0 !== Qh.length ? (0, kh.createPortal)((0, Xh.jsx)(xh.c, {
+      }), [YK, gK]), (0, UK.m)("popup", LK, (() => {
+        qK(!1)
+      }), YK), YK && 0 !== HK.length ? (0, AK.createPortal)((0, cK.jsx)(pK.d, {
         level: 3,
         surface: "raised",
-        ref: Yh,
-        className: Zh()("FloatingActions", {
-          [bh]: bh
+        ref: LK,
+        className: rK()("FloatingActions", {
+          [wK]: wK
         }),
         style: {
-          width: `${Kh}rem`,
-          top: Ch.y,
-          left: Ch.x
+          width: `${PK}rem`,
+          top: gK.y,
+          left: gK.x
         },
-        children: Qh.map((hh => {
+        children: HK.map((KK => {
           let {
-            icon: bh,
-            text: Bh,
-            onPointerDown: xh,
-            analyticsClick: Vh
-          } = hh;
-          return (0, Xh.jsxs)("div", {
+            icon: wK,
+            text: iK,
+            onPointerDown: pK,
+            analyticsClick: aK
+          } = KK;
+          return (0, cK.jsxs)("div", {
             className: "FloatingAction",
             "data-pad-focusable": !0,
-            onPointerUp: hh => {
-              (0, th.i)(), void 0 !== Vh && (0, Wh.reportAnalyticsClick)(Vh), xh(hh), lh(!1), hh.stopPropagation()
+            onPointerUp: KK => {
+              (0, tK.p)(), void 0 !== aK && (0, vK.reportAnalyticsClick)(aK), pK(KK), qK(!1), KK.stopPropagation()
             },
-            children: [(0, Xh.jsx)(nh.b, {
-              name: bh
-            }), (0, Xh.jsx)("div", {
-              children: mh(Bh)
+            children: [(0, cK.jsx)(WK.b, {
+              name: wK
+            }), (0, cK.jsx)("div", {
+              children: uK(iK)
             })]
-          }, Bh)
+          }, iK)
         }))
-      }), (0, fh.c)()) : null
+      }), (0, RK.e)()) : null
     }
   },
-  42786: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => oh
+  42775: (KK, wK, iK) => {
+    iK.d(wK, {
+      e: () => UK
     });
-    var xh = Bh(2678),
-      Vh = Bh(4893),
-      kh = Bh(42792),
-      Oh = Bh(42798);
-    const vh = {
+    var pK = iK(2765),
+      aK = iK(5021),
+      AK = iK(42781),
+      XK = iK(42790);
+    const VK = {
       kick: "lobbyManageEntry:kicked",
       ban: "lobbyManageEntry:banned",
       unban: "lobbyManageEntry:unbanned"
     };
 
-    function Zh(hh, bh) {
-      return async () => function(hh, bh, Bh) {
-        return null === bh ? {
+    function rK(KK, wK) {
+      return async () => function(KK, wK, iK) {
+        return null === wK ? {
           message: {
             key: "lobbyManageEntry:noAnswer"
           },
           next: null
-        } : bh.ok ? {
+        } : wK.ok ? {
           message: {
-            key: vh[hh.type]
+            key: VK[KK.type]
           },
-          next: Bh
+          next: iK
         } : {
           message: {
-            fromServer: bh.message
+            fromServer: wK.message
           },
           next: null
         }
-      }(hh, await (0, kh.h)(hh), bh())
+      }(KK, await (0, AK.e)(KK), wK())
     }
 
-    function Rh(hh) {
+    function QK(KK) {
       return {
         kind: "act",
         icon: "gavel",
@@ -6470,10 +6470,10 @@ export const modules = {
           id: "lobby_manage.ban",
           value: "profile_card"
         },
-        run: Zh({
+        run: rK({
           type: "ban",
-          name: hh
-        }, (() => function(hh) {
+          name: KK
+        }, (() => function(KK) {
           return {
             kind: "act",
             icon: "user-unlock",
@@ -6484,24 +6484,24 @@ export const modules = {
               id: "lobby_manage.unban",
               value: "profile_card"
             },
-            run: Zh({
+            run: rK({
               type: "unban",
-              name: hh
+              name: KK
             }, (() => null))
           }
-        }(hh)))
+        }(KK)))
       }
     }
 
-    function nh(hh, bh) {
-      if (null === hh) return [];
-      const Bh = [],
-        xh = function(hh, bh) {
-          var Bh, xh;
-          return null !== (Bh = null !== (xh = hh.here.find((hh => hh.name === bh))) && void 0 !== xh ? xh : hh.away.find((hh => hh.name === bh))) && void 0 !== Bh ? Bh : null
-        }(hh, bh);
-      var kh, vh;
-      null !== xh && void 0 !== xh && xh.can.kick && Bh.push((kh = bh, vh = xh.can.ban, {
+    function WK(KK, wK) {
+      if (null === KK) return [];
+      const iK = [],
+        pK = function(KK, wK) {
+          var iK, pK;
+          return null !== (iK = null !== (pK = KK.here.find((KK => KK.name === wK))) && void 0 !== pK ? pK : KK.away.find((KK => KK.name === wK))) && void 0 !== iK ? iK : null
+        }(KK, wK);
+      var AK, VK;
+      null !== pK && void 0 !== pK && pK.can.kick && iK.push((AK = wK, VK = pK.can.ban, {
         kind: "act",
         icon: "person-falling-burst",
         text: "lobbyManageEntry:kick",
@@ -6511,189 +6511,189 @@ export const modules = {
           id: "lobby_manage.kick",
           value: "profile_card"
         },
-        run: Zh({
+        run: rK({
           type: "kick",
-          name: kh
-        }, (() => vh ? Rh(kh) : null))
-      })), null !== xh && void 0 !== xh && xh.can.ban && Bh.push(Rh(bh));
-      const nh = null !== xh && (0, Oh.e)(xh).length > 0;
-      let oh = "lobbyManageEntry:manageLobby";
-      return nh && (oh = "none" === xh.role ? "lobbyManageEntry:giveRole" : "lobbyManageEntry:changeRole"), Bh.push({
+          name: AK
+        }, (() => VK ? QK(AK) : null))
+      })), null !== pK && void 0 !== pK && pK.can.ban && iK.push(QK(wK));
+      const WK = null !== pK && (0, XK.j)(pK).length > 0;
+      let UK = "lobbyManageEntry:manageLobby";
+      return WK && (UK = "none" === pK.role ? "lobbyManageEntry:giveRole" : "lobbyManageEntry:changeRole"), iK.push({
         kind: "leave",
         icon: "users-gear",
-        text: oh,
+        text: UK,
         destructive: !1,
         onClick: () => {
-          (0, Vh.g)({
+          (0, aK.f)({
             page: "players",
-            focusName: bh,
-            source: nh ? "profile_card_role" : "profile_card"
+            focusName: wK,
+            source: WK ? "profile_card_role" : "profile_card"
           })
         }
-      }), Bh
+      }), iK
     }
 
-    function oh(hh) {
-      var bh;
-      return nh(null !== (bh = xh.c.get("lobbyManage")) && void 0 !== bh ? bh : null, hh)
+    function UK(KK) {
+      var wK;
+      return WK(null !== (wK = pK.e.get("lobbyManage")) && void 0 !== wK ? wK : null, KK)
     }
   },
-  42792: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => nh,
-      h: () => Zh
+  42781: (KK, wK, iK) => {
+    iK.d(wK, {
+      c: () => WK,
+      e: () => rK
     });
-    var xh = Bh(1950),
-      Vh = Bh(2678),
-      kh = Bh(2639);
-    const Oh = 1e4;
-    let vh = 0;
+    var pK = iK(2004),
+      aK = iK(2765),
+      AK = iK(2742);
+    const XK = 1e4;
+    let VK = 0;
 
-    function Zh(hh) {
-      const bh = ++vh;
-      return new Promise((Bh => {
-        const vh = bh => {
-            Zh(), clearTimeout(Rh), !1 === (null === bh || void 0 === bh ? void 0 : bh.ok) && (0, xh.reportAnalyticsClick)({
+    function rK(KK) {
+      const wK = ++VK;
+      return new Promise((iK => {
+        const VK = wK => {
+            rK(), clearTimeout(QK), !1 === (null === wK || void 0 === wK ? void 0 : wK.ok) && (0, pK.reportAnalyticsClick)({
               id: "lobby_manage.refused",
-              value: hh.type
-            }), Bh(bh)
+              value: KK.type
+            }), iK(wK)
           },
-          Zh = Vh.c.subscribe("lobbyManage", (hh => {
-            const Bh = function(hh, bh) {
-              var Bh;
-              return null !== (Bh = null === hh || void 0 === hh ? void 0 : hh.results.find((hh => hh.requestId === bh))) && void 0 !== Bh ? Bh : null
-            }(hh, bh);
-            null !== Bh && vh(Bh)
+          rK = aK.e.subscribe("lobbyManage", (KK => {
+            const iK = function(KK, wK) {
+              var iK;
+              return null !== (iK = null === KK || void 0 === KK ? void 0 : KK.results.find((KK => KK.requestId === wK))) && void 0 !== iK ? iK : null
+            }(KK, wK);
+            null !== iK && VK(iK)
           })),
-          Rh = setTimeout((() => {
-            vh(null)
-          }), Oh);
-        kh.gameBridge.send("lobbyManage", {
-          ...hh,
-          requestId: bh
+          QK = setTimeout((() => {
+            VK(null)
+          }), XK);
+        AK.gameBridge.send("lobbyManage", {
+          ...KK,
+          requestId: wK
         })
       }))
     }
-    const Rh = [{
+    const QK = [{
       translationKey: "lobbyManageEntry:noAnswer"
     }];
-    class nh {
-      constructor(hh) {
-        let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Zh;
-        this.onChange = hh, this.sendAction = bh, this.pending = new Map, this.statuses = new Map
+    class WK {
+      constructor(KK) {
+        let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : rK;
+        this.onChange = KK, this.sendAction = wK, this.pending = new Map, this.statuses = new Map
       }
-      send(hh, bh, Bh) {
-        var xh;
-        return this.statuses.delete(bh), this.pending.set(bh, (null !== (xh = this.pending.get(bh)) && void 0 !== xh ? xh : 0) + 1), this.sendAction(hh).then((hh => {
-          var xh;
-          const Vh = null !== hh && void 0 !== hh ? hh : {
+      send(KK, wK, iK) {
+        var pK;
+        return this.statuses.delete(wK), this.pending.set(wK, (null !== (pK = this.pending.get(wK)) && void 0 !== pK ? pK : 0) + 1), this.sendAction(KK).then((KK => {
+          var pK;
+          const aK = null !== KK && void 0 !== KK ? KK : {
               requestId: -1,
               ok: !1,
-              message: Rh
+              message: QK
             },
-            kh = (null !== (xh = this.pending.get(bh)) && void 0 !== xh ? xh : 1) - 1;
-          kh > 0 ? this.pending.set(bh, kh) : this.pending.delete(bh);
-          const Oh = !Vh.ok || Vh.message.length > 0 ? Vh.message : null === Bh ? null : [Bh];
-          return null !== Oh && this.statuses.set(bh, {
-            ok: Vh.ok,
-            text: Oh,
+            AK = (null !== (pK = this.pending.get(wK)) && void 0 !== pK ? pK : 1) - 1;
+          AK > 0 ? this.pending.set(wK, AK) : this.pending.delete(wK);
+          const XK = !aK.ok || aK.message.length > 0 ? aK.message : null === iK ? null : [iK];
+          return null !== XK && this.statuses.set(wK, {
+            ok: aK.ok,
+            text: XK,
             until: Date.now() + 4e3
-          }), this.onChange(), Vh
+          }), this.onChange(), aK
         }))
       }
-      show(hh, bh) {
-        this.statuses.set(hh, {
-          ...bh,
+      show(KK, wK) {
+        this.statuses.set(KK, {
+          ...wK,
           until: Date.now() + 4e3
         }), this.onChange()
       }
-      expire(hh) {
-        for (const [bh, Bh] of this.statuses) Bh.until <= hh && this.statuses.delete(bh)
+      expire(KK) {
+        for (const [wK, iK] of this.statuses) iK.until <= KK && this.statuses.delete(wK)
       }
       nextDeadline() {
-        let hh = null;
-        for (const Bh of this.statuses.values()) {
-          var bh;
-          hh = Math.min(null !== (bh = hh) && void 0 !== bh ? bh : 1 / 0, Bh.until)
+        let KK = null;
+        for (const iK of this.statuses.values()) {
+          var wK;
+          KK = Math.min(null !== (wK = KK) && void 0 !== wK ? wK : 1 / 0, iK.until)
         }
-        return hh
+        return KK
       }
-      statusOf(hh, bh) {
-        const Bh = this.statuses.get(hh);
-        return !Bh || Bh.until <= bh ? null : {
-          ok: Bh.ok,
-          text: Bh.text
+      statusOf(KK, wK) {
+        const iK = this.statuses.get(KK);
+        return !iK || iK.until <= wK ? null : {
+          ok: iK.ok,
+          text: iK.text
         }
       }
-      isPending(hh) {
-        return this.pending.has(hh)
+      isPending(KK) {
+        return this.pending.has(KK)
       }
     }
   },
-  42798: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      b: () => vh,
-      c: () => oh,
-      d: () => nh,
-      e: () => Rh,
-      g: () => Oh,
-      h: () => xh,
-      k: () => kh
+  42790: (KK, wK, iK) => {
+    iK.d(wK, {
+      c: () => VK,
+      e: () => UK,
+      h: () => WK,
+      j: () => QK,
+      n: () => XK,
+      o: () => pK,
+      p: () => AK
     });
-    const xh = 2;
+    const pK = 2;
 
-    function Vh(hh, bh, Bh) {
-      const xh = hh.filter((hh => hh.name !== bh)),
-        Vh = xh.filter((hh => "none" === hh.role)).sort(((hh, bh) => bh.at - hh.at)),
-        kh = xh.filter((hh => "none" !== hh.role)).sort(((hh, bh) => Bh.indexOf(hh.role) - Bh.indexOf(bh.role) || bh.at - hh.at));
-      return [...hh.some((hh => hh.name === bh)) && null !== bh ? [bh] : [], ...[...Vh, ...kh].map((hh => hh.name))]
+    function aK(KK, wK, iK) {
+      const pK = KK.filter((KK => KK.name !== wK)),
+        aK = pK.filter((KK => "none" === KK.role)).sort(((KK, wK) => wK.at - KK.at)),
+        AK = pK.filter((KK => "none" !== KK.role)).sort(((KK, wK) => iK.indexOf(KK.role) - iK.indexOf(wK.role) || wK.at - KK.at));
+      return [...KK.some((KK => KK.name === wK)) && null !== wK ? [wK] : [], ...[...aK, ...AK].map((KK => KK.name))]
     }
 
-    function kh(hh, bh) {
-      const Bh = hh.banned.map((hh => hh.name)),
-        xh = new Set(Bh);
+    function AK(KK, wK) {
+      const iK = KK.banned.map((KK => KK.name)),
+        pK = new Set(iK);
       return {
-        here: Vh(hh.here, bh, hh.roles.map((hh => hh.role))),
-        away: hh.away.filter((hh => !xh.has(hh.name))).map((hh => hh.name)),
-        banned: Bh
+        here: aK(KK.here, wK, KK.roles.map((KK => KK.role))),
+        away: KK.away.filter((KK => !pK.has(KK.name))).map((KK => KK.name)),
+        banned: iK
       }
     }
 
-    function Oh(hh, bh, Bh) {
-      const xh = new Set([...hh.here, ...hh.away, ...hh.banned]),
-        Vh = kh(bh, Bh),
-        Oh = bh => {
-          const Bh = Vh[bh].filter((hh => !xh.has(hh)));
-          for (const hh of Bh) xh.add(hh);
-          return [...hh[bh], ...Bh]
+    function XK(KK, wK, iK) {
+      const pK = new Set([...KK.here, ...KK.away, ...KK.banned]),
+        aK = AK(wK, iK),
+        XK = wK => {
+          const iK = aK[wK].filter((KK => !pK.has(KK)));
+          for (const KK of iK) pK.add(KK);
+          return [...KK[wK], ...iK]
         };
       return {
-        here: Oh("here"),
-        away: Oh("away"),
-        banned: Oh("banned")
+        here: XK("here"),
+        away: XK("away"),
+        banned: XK("banned")
       }
     }
 
-    function vh(hh, bh) {
-      const Bh = hh.here.find((hh => hh.name === bh));
-      if (Bh) return {
+    function VK(KK, wK) {
+      const iK = KK.here.find((KK => KK.name === wK));
+      if (iK) return {
         section: "here",
-        player: Bh
+        player: iK
       };
-      const xh = hh.banned.find((hh => hh.name === bh));
-      if (xh) return {
+      const pK = KK.banned.find((KK => KK.name === wK));
+      if (pK) return {
         section: "banned",
-        bannedAt: xh.at
+        bannedAt: pK.at
       };
-      const Vh = hh.away.find((hh => hh.name === bh));
-      return Vh ? {
+      const aK = KK.away.find((KK => KK.name === wK));
+      return aK ? {
         section: "away",
-        player: Vh
+        player: aK
       } : {
         section: "gone"
       }
     }
-    const Zh = {
+    const rK = {
       gamemode: !1,
       roles: [],
       fixedRole: null,
@@ -6702,677 +6702,677 @@ export const modules = {
       unban: !1
     };
 
-    function Rh(hh) {
-      const bh = hh.can.roles.filter((bh => "none" !== bh || "none" !== hh.role));
-      return bh.some((bh => bh !== hh.role)) ? bh : []
+    function QK(KK) {
+      const wK = KK.can.roles.filter((wK => "none" !== wK || "none" !== KK.role));
+      return wK.some((wK => wK !== KK.role)) ? wK : []
     }
 
-    function nh(hh, bh) {
-      if ("banned" === hh.section) return {
-        ...Zh,
+    function WK(KK, wK) {
+      if ("banned" === KK.section) return {
+        ...rK,
         unban: !0
       };
-      if ("gone" === hh.section) return Zh;
+      if ("gone" === KK.section) return rK;
       const {
-        player: Bh
-      } = hh, xh = "here" === hh.section, Vh = Rh(Bh), kh = xh && bh && null !== Bh.gamemode && Bh.can.gamemode;
+        player: iK
+      } = KK, pK = "here" === KK.section, aK = QK(iK), AK = pK && wK && null !== iK.gamemode && iK.can.gamemode;
       return {
-        gamemode: kh,
-        roles: Vh,
-        fixedRole: 0 !== Vh.length || "none" === Bh.role && !kh ? null : Bh.role,
-        kick: xh && Bh.can.kick,
-        ban: Bh.can.ban,
+        gamemode: AK,
+        roles: aK,
+        fixedRole: 0 !== aK.length || "none" === iK.role && !AK ? null : iK.role,
+        kick: pK && iK.can.kick,
+        ban: iK.can.ban,
         unban: !1
       }
     }
 
-    function oh(hh, bh) {
-      return hh.here.filter((hh => hh.name !== bh && "none" === hh.role && hh.can.kick)).length
+    function UK(KK, wK) {
+      return KK.here.filter((KK => KK.name !== wK && "none" === KK.role && KK.can.kick)).length
     }
   },
-  43002: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      b: () => Oh,
-      f: () => vh
+  42995: (KK, wK, iK) => {
+    iK.d(wK, {
+      e: () => XK,
+      g: () => VK
     });
-    var xh = Bh(52),
-      Vh = Bh(4869),
-      kh = Bh(42792);
+    var pK = iK(59),
+      aK = iK(4996),
+      AK = iK(42781);
 
-    function Oh() {
-      const hh = (0, Vh.h)("lobbyManage"),
-        [bh, Bh] = (0, xh.useReducer)((hh => hh + 1), 0),
-        [Oh] = (0, xh.useState)((() => new kh.e(Bh)));
-      return (0, xh.useEffect)((() => {
-        const hh = Oh.nextDeadline();
-        if (null === hh) return;
-        const bh = setTimeout((() => {
-          Oh.expire(Date.now()), Bh()
-        }), Math.max(0, hh - Date.now()));
+    function XK() {
+      const KK = (0, aK.h)("lobbyManage"),
+        [wK, iK] = (0, pK.useReducer)((KK => KK + 1), 0),
+        [XK] = (0, pK.useState)((() => new AK.c(iK)));
+      return (0, pK.useEffect)((() => {
+        const KK = XK.nextDeadline();
+        if (null === KK) return;
+        const wK = setTimeout((() => {
+          XK.expire(Date.now()), iK()
+        }), Math.max(0, KK - Date.now()));
         return () => {
-          clearTimeout(bh)
+          clearTimeout(wK)
         }
-      })), (0, xh.useMemo)((() => null === hh ? null : {
-        state: hh,
-        send: (hh, bh, xh) => {
-          const Vh = Oh.send(hh, bh, null !== xh && void 0 !== xh ? xh : null);
-          return Bh(), Vh
+      })), (0, pK.useMemo)((() => null === KK ? null : {
+        state: KK,
+        send: (KK, wK, pK) => {
+          const aK = XK.send(KK, wK, null !== pK && void 0 !== pK ? pK : null);
+          return iK(), aK
         },
-        statusOf: hh => Oh.statusOf(hh, Date.now()),
-        showStatus: (hh, bh) => {
-          Oh.show(hh, bh)
+        statusOf: KK => XK.statusOf(KK, Date.now()),
+        showStatus: (KK, wK) => {
+          XK.show(KK, wK)
         },
-        isPending: hh => Oh.isPending(hh)
-      }), [hh, bh, Oh])
+        isPending: KK => XK.isPending(KK)
+      }), [KK, wK, XK])
     }
 
-    function vh() {
-      const [hh, bh] = (0, xh.useState)(new Map);
+    function VK() {
+      const [KK, wK] = (0, pK.useState)(new Map);
       return {
-        get: bh => hh.get(bh),
-        hold: (0, xh.useCallback)(((hh, Bh, xh) => {
-          bh((bh => new Map(bh).set(hh, Bh))), xh.then((() => {
-            bh((bh => {
-              const Bh = new Map(bh);
-              return Bh.delete(hh), Bh
+        get: wK => KK.get(wK),
+        hold: (0, pK.useCallback)(((KK, iK, pK) => {
+          wK((wK => new Map(wK).set(KK, iK))), pK.then((() => {
+            wK((wK => {
+              const iK = new Map(wK);
+              return iK.delete(KK), iK
             }))
           }))
         }), [])
       }
     }
   },
-  39404: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => Wh,
-      h: () => Hh
+  39428: (KK, wK, iK) => {
+    iK.d(wK, {
+      b: () => vK,
+      e: () => jK
     });
-    var xh = Bh(52),
-      Vh = Bh(1804),
-      kh = Bh(1467),
-      Oh = Bh(1937),
-      vh = Bh(6975),
-      Zh = Bh(8513),
-      Rh = Bh(1546),
-      nh = Bh(1569),
-      oh = Bh(1364);
+    var pK = iK(59),
+      aK = iK(1854),
+      AK = iK(1496),
+      XK = iK(1988),
+      VK = iK(7142),
+      rK = iK(8751),
+      QK = iK(1574),
+      WK = iK(1606),
+      UK = iK(1368);
 
-    function Wh(hh) {
+    function vK(KK) {
       let {
-        loading: bh,
-        schematics: Bh,
-        onSchematicPicked: xh,
-        selectedSchematicIdList: Vh = [],
-        disableAutoExport: Zh
-      } = hh;
+        loading: wK,
+        schematics: iK,
+        onSchematicPicked: pK,
+        selectedSchematicIdList: aK = [],
+        disableAutoExport: rK
+      } = KK;
       const {
-        t: Rh
-      } = (0, kh.D)();
-      return (0, oh.jsxs)("div", {
+        t: QK
+      } = (0, AK.C)();
+      return (0, UK.jsxs)("div", {
         className: "SchematicList",
-        children: [bh && (0, oh.jsx)(Oh.c, {}), !bh && 0 === Bh.length && (0, oh.jsx)("div", {
+        children: [wK && (0, UK.jsx)(XK.e, {}), !wK && 0 === iK.length && (0, UK.jsx)("div", {
           className: "NoSchematicsText",
-          children: Rh("worldBuilder:noSavedSchematic")
-        }), !bh && Bh.map((hh => (0, oh.jsx)(vh.g, {
+          children: QK("worldBuilder:noSavedSchematic")
+        }), !wK && iK.map((KK => (0, UK.jsx)(VK.i, {
           source: {
             type: "schematic",
-            schematic: hh
+            schematic: KK
           },
           gameWidth: "25%",
           useLongRatio: !0,
           onClick: () => {
-            xh(hh)
+            pK(KK)
           },
-          isSelected: Vh.includes(hh.schematicId),
+          isSelected: aK.includes(KK.schematicId),
           hideCcu: !0,
           hideFavourites: !0,
           showPublishedChip: !0,
           hideUnpublishedChip: !0,
-          disabled: hh.isAutoExported && Zh,
+          disabled: KK.isAutoExported && rK,
           disabledReason: "worldBuilder:autoExportDisabled"
-        }, hh.schematicId)))]
+        }, KK.schematicId)))]
       })
     }
 
-    function Th(hh) {
+    function sK(KK) {
       let {
-        ownedSchematics: bh,
-        currentWorldSchematicId: Bh,
-        onClose: Vh
-      } = hh;
+        ownedSchematics: wK,
+        currentWorldSchematicId: iK,
+        onClose: aK
+      } = KK;
       const {
-        t: Oh
-      } = (0, kh.D)(), [vh, Th] = (0, xh.useState)(null);
-      return (0, oh.jsxs)("div", {
+        t: XK
+      } = (0, AK.C)(), [VK, sK] = (0, pK.useState)(null);
+      return (0, UK.jsxs)("div", {
         className: "SchematicListWindow",
-        children: [null === vh && (0, oh.jsxs)(oh.Fragment, {
-          children: [(0, oh.jsx)(nh.e, {
+        children: [null === VK && (0, UK.jsxs)(UK.Fragment, {
+          children: [(0, UK.jsx)(WK.d, {
             role: "heading",
             "aria-level": 1,
-            children: Oh("worldBuilder:schematicList")
-          }), (0, oh.jsxs)("div", {
+            children: XK("worldBuilder:schematicList")
+          }), (0, UK.jsxs)("div", {
             className: "SchematicPopupBody",
-            children: [(0, oh.jsx)("h2", {
+            children: [(0, UK.jsx)("h2", {
               className: "SchematicPopupSubtitle",
-              children: Oh("worldBuilder:clickSchematicForOptions")
-            }), (0, oh.jsx)(Rh.c, {
+              children: XK("worldBuilder:clickSchematicForOptions")
+            }), (0, UK.jsx)(QK.d, {
               level: 2,
               className: "SchematicPopupSchematicListContainer",
-              children: (0, oh.jsx)(Wh, {
+              children: (0, UK.jsx)(vK, {
                 loading: !1,
-                schematics: bh,
-                onSchematicPicked: hh => {
-                  Th(hh)
+                schematics: wK,
+                onSchematicPicked: KK => {
+                  sK(KK)
                 },
                 disableAutoExport: !1
               })
             })]
           })]
-        }), null !== vh && (0, oh.jsx)(Zh.g, {
-          schematic: vh,
-          inSourceWorld: vh.schematicId === Bh,
-          onSchematicUpdate: hh => {
-            Th(hh)
+        }), null !== VK && (0, UK.jsx)(rK.h, {
+          schematic: VK,
+          inSourceWorld: VK.schematicId === iK,
+          onSchematicUpdate: KK => {
+            sK(KK)
           },
           onClose: () => {
-            Th(null), Vh()
+            sK(null), aK()
           }
         })]
       })
     }
 
-    function Hh(hh) {
+    function jK(KK) {
       let {
-        ownedSchematics: bh,
-        currentWorldSchematicId: Bh,
-        onClose: xh
-      } = hh;
-      Vh.NotificationProvider.showCustomPopup({
-        body: hh => (0, oh.jsx)(Th, {
-          ownedSchematics: bh,
-          currentWorldSchematicId: Bh,
-          onClose: hh
+        ownedSchematics: wK,
+        currentWorldSchematicId: iK,
+        onClose: pK
+      } = KK;
+      aK.NotificationProvider.showCustomPopup({
+        body: KK => (0, UK.jsx)(sK, {
+          ownedSchematics: wK,
+          currentWorldSchematicId: iK,
+          onClose: KK
         }),
         middleScreenPopupClassName: "SchematicPopup",
-        onClose: xh,
+        onClose: pK,
         unlockPointerKey: "schematicListPopup"
       })
     }
   },
-  39538: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      b: () => Yh,
-      e: () => Ch,
-      h: () => ih,
-      k: () => Hh
+  39565: (KK, wK, iK) => {
+    iK.d(wK, {
+      d: () => LK,
+      h: () => gK,
+      l: () => IK,
+      p: () => jK
     });
-    var xh = Bh(1326),
-      Vh = Bh.n(xh),
-      kh = Bh(52),
-      Oh = Bh(66),
-      vh = Bh(1824),
-      Zh = Bh(1924),
-      Rh = Bh(1815),
-      nh = Bh(1559),
-      oh = Bh(1467),
-      Wh = Bh(39541),
-      Th = Bh(1364);
+    var pK = iK(1340),
+      aK = iK.n(pK),
+      AK = iK(59),
+      XK = iK(78),
+      VK = iK(1865),
+      rK = iK(1974),
+      QK = iK(1862),
+      WK = iK(1591),
+      UK = iK(1496),
+      vK = iK(39573),
+      sK = iK(1368);
 
-    function Hh(hh) {
-      const [bh, Bh] = (0, kh.useState)((() => (0, Wh.p)(hh)));
-      return (0, kh.useEffect)((() => (Bh((0, Wh.p)(hh)), (0, Wh.R)((() => {
-        Bh((0, Wh.p)(hh))
-      })))), [hh]), bh
+    function jK(KK) {
+      const [wK, iK] = (0, AK.useState)((() => (0, vK.r)(KK)));
+      return (0, AK.useEffect)((() => (iK((0, vK.r)(KK)), (0, vK.Q)((() => {
+        iK((0, vK.r)(KK))
+      })))), [KK]), wK
     }
 
-    function th(hh, bh) {
-      "function" === typeof hh ? hh(bh) : hh && (hh.current = bh)
+    function tK(KK, wK) {
+      "function" === typeof KK ? KK(wK) : KK && (KK.current = wK)
     }
 
-    function fh(hh) {
+    function RK(KK) {
       let {
-        tutorial: bh,
-        step: Bh,
-        enabled: xh = !0
-      } = hh;
-      const Vh = Hh(bh);
-      return xh && Vh === Bh
+        tutorial: wK,
+        step: iK,
+        enabled: pK = !0
+      } = KK;
+      const aK = jK(wK);
+      return pK && aK === iK
     }
 
-    function Xh(hh, bh) {
-      const Bh = (0, Wh.r)(hh),
-        xh = Bh.indexOf(bh);
-      return !Bh.slice(xh + 1).some((bh => (0, Wh.A)(hh, bh)))
+    function cK(KK, wK) {
+      const iK = (0, vK.v)(KK),
+        pK = iK.indexOf(wK);
+      return !iK.slice(pK + 1).some((wK => (0, vK.F)(KK, wK)))
     }
 
-    function Kh(hh, bh, Bh, xh) {
+    function PK(KK, wK, iK, pK) {
       let {
-        tutorial: Vh,
-        step: kh,
-        waitForClick: Oh = !1,
-        onPrevious: vh
-      } = hh;
-      const Zh = bh && (0, Wh.y)(Vh, kh),
-        Rh = bh && !Xh(Vh, kh),
-        oh = Oh ? xh : Bh;
-      let Th = null;
-      Zh ? Th = () => {
-        null === vh || void 0 === vh || vh(), (0, Wh.v)(Vh, kh)
-      } : Rh && (Th = () => {
-        (0, Wh.m)(Vh)
-      }), (0, nh.t)("popup", null !== oh && void 0 !== oh ? oh : Bh, Th, bh && null !== oh, null, Zh ? void 0 : "controller:menusSkipTutorial")
+        tutorial: aK,
+        step: AK,
+        waitForClick: XK = !1,
+        onPrevious: VK
+      } = KK;
+      const rK = wK && (0, vK.C)(aK, AK),
+        QK = wK && !cK(aK, AK),
+        UK = XK ? pK : iK;
+      let sK = null;
+      rK ? sK = () => {
+        null === VK || void 0 === VK || VK(), (0, vK.y)(aK, AK)
+      } : QK && (sK = () => {
+        (0, vK.n)(aK)
+      }), (0, WK.m)("popup", null !== UK && void 0 !== UK ? UK : iK, sK, wK && null !== UK, null, rK ? void 0 : "controller:menusSkipTutorial")
     }
 
-    function mh(hh) {
+    function uK(KK) {
       let {
-        tutorial: bh,
-        step: Bh,
-        text: xh,
-        waitForClick: Vh = !1,
-        onPrevious: kh
-      } = hh;
+        tutorial: wK,
+        step: iK,
+        text: pK,
+        waitForClick: aK = !1,
+        onPrevious: AK
+      } = KK;
       const {
-        t: Oh
-      } = (0, oh.D)(), vh = Xh(bh, Bh);
-      return (0, Th.jsxs)(Th.Fragment, {
-        children: [(0, Th.jsx)("div", {
+        t: XK
+      } = (0, UK.C)(), VK = cK(wK, iK);
+      return (0, sK.jsxs)(sK.Fragment, {
+        children: [(0, sK.jsx)("div", {
           className: "TutorialStepText",
-          children: xh
-        }), (0, Th.jsxs)("div", {
+          children: pK
+        }), (0, sK.jsxs)("div", {
           className: "TutorialStepButtons",
-          children: [(0, Wh.y)(bh, Bh) && (0, Th.jsx)(Zh.f, {
+          children: [(0, vK.C)(wK, iK) && (0, sK.jsx)(rK.h, {
             className: "TutorialStepButton",
             onClick: () => {
-              null === kh || void 0 === kh || kh(), (0, Wh.v)(bh, Bh)
+              null === AK || void 0 === AK || AK(), (0, vK.y)(wK, iK)
             },
-            children: Oh("tutorial:back")
-          }), !Vh && (0, Th.jsx)(Zh.c, {
+            children: XK("tutorial:back")
+          }), !aK && (0, sK.jsx)(rK.f, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, Wh.h)(Bh)
+              (0, vK.h)(iK)
             },
             padDefaultFocus: !0,
-            children: Oh(vh ? "tutorial:done" : "tutorial:next")
-          }), !vh && (0, Th.jsx)(Zh.f, {
+            children: XK(VK ? "tutorial:done" : "tutorial:next")
+          }), !VK && (0, sK.jsx)(rK.h, {
             className: "TutorialStepButton",
             onClick: () => {
-              (0, Wh.m)(bh)
+              (0, vK.n)(wK)
             },
-            children: Oh("tutorial:skip")
+            children: XK("tutorial:skip")
           })]
         })]
       })
     }
-    const wh = 6;
+    const YK = 6;
 
-    function lh(hh) {
+    function qK(KK) {
       let {
-        rect: bh,
-        margin: Bh
-      } = hh;
-      const xh = Math.max(0, bh.top - Bh),
-        Vh = bh.bottom + Bh,
-        kh = Math.max(0, bh.left - Bh),
-        Oh = bh.right + Bh;
-      return (0, Th.jsxs)(Th.Fragment, {
-        children: [(0, Th.jsx)("div", {
+        rect: wK,
+        margin: iK
+      } = KK;
+      const pK = Math.max(0, wK.top - iK),
+        aK = wK.bottom + iK,
+        AK = Math.max(0, wK.left - iK),
+        XK = wK.right + iK;
+      return (0, sK.jsxs)(sK.Fragment, {
+        children: [(0, sK.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
             top: 0,
             left: 0,
             right: 0,
-            height: xh
+            height: pK
           }
-        }), (0, Th.jsx)("div", {
+        }), (0, sK.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: Vh,
+            top: aK,
             left: 0,
             right: 0,
             bottom: 0
           }
-        }), (0, Th.jsx)("div", {
+        }), (0, sK.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: xh,
+            top: pK,
             left: 0,
-            width: kh,
-            height: Vh - xh
+            width: AK,
+            height: aK - pK
           }
-        }), (0, Th.jsx)("div", {
+        }), (0, sK.jsx)("div", {
           className: "TutorialSpotlightBackdrop",
           style: {
-            top: xh,
-            left: Oh,
+            top: pK,
+            left: XK,
             right: 0,
-            height: Vh - xh
+            height: aK - pK
           }
         })]
       })
     }
 
-    function Ch(hh) {
+    function gK(KK) {
       let {
-        target: bh,
-        placement: Bh,
-        boxRef: xh,
-        className: Zh,
-        spotlight: nh = !0,
-        spotlightMargin: oh = wh,
-        children: Wh
-      } = hh;
+        target: wK,
+        placement: iK,
+        boxRef: pK,
+        className: rK,
+        spotlight: WK = !0,
+        spotlightMargin: UK = YK,
+        children: vK
+      } = KK;
       const {
-        getArrowProps: Hh,
-        getTooltipProps: th,
-        setTooltipRef: fh,
-        setTriggerRef: Xh,
-        update: Kh
-      } = (0, vh.d)({
-        placement: Bh,
+        getArrowProps: jK,
+        getTooltipProps: tK,
+        setTooltipRef: RK,
+        setTriggerRef: cK,
+        update: PK
+      } = (0, VK.e)({
+        placement: iK,
         trigger: null,
         visible: !0,
         interactive: !0,
         closeOnOutsideClick: !1,
-        offset: [0, oh]
+        offset: [0, UK]
       });
-      (0, kh.useLayoutEffect)((() => {
-        Xh(bh)
-      }), [bh, Xh]);
-      const mh = function(hh, bh) {
-        const [Bh, xh] = (0, kh.useState)(null);
-        return (0, kh.useEffect)((() => {
-          if (!bh || !hh) return void xh(null);
-          let Bh = 0,
-            Vh = null;
-          const kh = () => {
-            const bh = hh.getBoundingClientRect();
-            Vh && bh.left === Vh.left && bh.top === Vh.top && bh.width === Vh.width && bh.height === Vh.height || (Vh = bh, xh(bh)), Bh = requestAnimationFrame(kh)
+      (0, AK.useLayoutEffect)((() => {
+        cK(wK)
+      }), [wK, cK]);
+      const uK = function(KK, wK) {
+        const [iK, pK] = (0, AK.useState)(null);
+        return (0, AK.useEffect)((() => {
+          if (!wK || !KK) return void pK(null);
+          let iK = 0,
+            aK = null;
+          const AK = () => {
+            const wK = KK.getBoundingClientRect();
+            aK && wK.left === aK.left && wK.top === aK.top && wK.width === aK.width && wK.height === aK.height || (aK = wK, pK(wK)), iK = requestAnimationFrame(AK)
           };
-          return kh(), () => {
-            cancelAnimationFrame(Bh)
+          return AK(), () => {
+            cancelAnimationFrame(iK)
           }
-        }), [hh, bh]), Bh
-      }(bh, nh);
-      (0, kh.useEffect)((() => {
-        null === Kh || void 0 === Kh || Kh()
-      }), [mh, Kh]), (0, kh.useEffect)((() => {
-        if (nh || !bh || !Kh) return;
-        const hh = new ResizeObserver((() => {
-          Kh()
+        }), [KK, wK]), iK
+      }(wK, WK);
+      (0, AK.useEffect)((() => {
+        null === PK || void 0 === PK || PK()
+      }), [uK, PK]), (0, AK.useEffect)((() => {
+        if (WK || !wK || !PK) return;
+        const KK = new ResizeObserver((() => {
+          PK()
         }));
-        return hh.observe(bh), bh.parentElement && hh.observe(bh.parentElement), () => {
-          hh.disconnect()
+        return KK.observe(wK), wK.parentElement && KK.observe(wK.parentElement), () => {
+          KK.disconnect()
         }
-      }), [bh, nh, Kh]), (0, kh.useEffect)((() => {
-        nh && (null === bh || void 0 === bh || bh.scrollIntoView({
+      }), [wK, WK, PK]), (0, AK.useEffect)((() => {
+        WK && (null === wK || void 0 === wK || wK.scrollIntoView({
           block: "nearest",
           inline: "nearest"
         }))
-      }), [bh, nh]);
-      const Ch = (0, kh.useCallback)((hh => {
-        fh(hh), xh && (xh.current = hh)
-      }), [fh, xh]);
-      return (0, Oh.createPortal)((0, Th.jsxs)(Th.Fragment, {
-        children: [mh && (0, Th.jsx)(lh, {
-          rect: mh,
-          margin: oh
-        }), (0, Th.jsxs)("div", {
-          ref: Ch,
-          ...th({
-            className: Vh()("tooltip-container SmallTextLight TutorialStep", Zh)
+      }), [wK, WK]);
+      const gK = (0, AK.useCallback)((KK => {
+        RK(KK), pK && (pK.current = KK)
+      }), [RK, pK]);
+      return (0, XK.createPortal)((0, sK.jsxs)(sK.Fragment, {
+        children: [uK && (0, sK.jsx)(qK, {
+          rect: uK,
+          margin: UK
+        }), (0, sK.jsxs)("div", {
+          ref: gK,
+          ...tK({
+            className: aK()("tooltip-container SmallTextLight TutorialStep", rK)
           }),
-          children: [Wh, (0, Th.jsx)("div", {
-            ...Hh({
+          children: [vK, (0, sK.jsx)("div", {
+            ...jK({
               className: "tooltip-arrow"
             })
           })]
         })]
-      }), (0, Rh.j)())
+      }), (0, QK.i)())
     }
-    const ih = (0, kh.forwardRef)((function(hh, bh) {
+    const IK = (0, AK.forwardRef)((function(KK, wK) {
       let {
-        placement: Bh = "right",
-        children: xh,
-        ...Vh
-      } = hh;
-      const Oh = fh(Vh),
-        vh = (0, kh.useRef)(null),
-        Zh = (0, kh.useRef)(null);
-      Kh(Vh, Oh, vh, Zh);
-      const [Rh, nh] = (0, kh.useState)(null), oh = xh.ref, Wh = (0, kh.useCallback)((hh => {
-        Zh.current = hh, nh(hh), th(bh, hh), th(oh, hh)
-      }), [bh, oh]);
-      return (0, Th.jsxs)(Th.Fragment, {
-        children: [(0, kh.cloneElement)(xh, {
-          ref: Wh
-        }), Oh && (0, Th.jsx)(Ch, {
-          target: Rh,
-          placement: Bh,
-          boxRef: vh,
-          children: (0, Th.jsx)(mh, {
-            ...Vh
+        placement: iK = "right",
+        children: pK,
+        ...aK
+      } = KK;
+      const XK = RK(aK),
+        VK = (0, AK.useRef)(null),
+        rK = (0, AK.useRef)(null);
+      PK(aK, XK, VK, rK);
+      const [QK, WK] = (0, AK.useState)(null), UK = pK.ref, vK = (0, AK.useCallback)((KK => {
+        rK.current = KK, WK(KK), tK(wK, KK), tK(UK, KK)
+      }), [wK, UK]);
+      return (0, sK.jsxs)(sK.Fragment, {
+        children: [(0, AK.cloneElement)(pK, {
+          ref: vK
+        }), XK && (0, sK.jsx)(gK, {
+          target: QK,
+          placement: iK,
+          boxRef: VK,
+          children: (0, sK.jsx)(uK, {
+            ...aK
           })
         })]
       })
     }));
 
-    function Yh(hh) {
-      const bh = fh(hh),
-        Bh = (0, kh.useRef)(null);
-      return Kh(hh, bh, Bh, null), bh ? (0, Oh.createPortal)((0, Th.jsx)("div", {
+    function LK(KK) {
+      const wK = RK(KK),
+        iK = (0, AK.useRef)(null);
+      return PK(KK, wK, iK, null), wK ? (0, XK.createPortal)((0, sK.jsx)("div", {
         className: "TutorialCentreBackdrop",
-        children: (0, Th.jsx)("div", {
-          ref: Bh,
+        children: (0, sK.jsx)("div", {
+          ref: iK,
           className: "tooltip-container SmallTextLight TutorialStep TutorialCentreStep",
-          children: (0, Th.jsx)(mh, {
-            ...hh
+          children: (0, sK.jsx)(uK, {
+            ...KK
           })
         })
-      }), (0, Rh.j)()) : null
+      }), (0, QK.i)()) : null
     }
   },
-  42968: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      b: () => Oh
+  42951: (KK, wK, iK) => {
+    iK.d(wK, {
+      b: () => XK
     });
-    var xh = Bh(2687),
-      Vh = Bh(2678),
-      kh = Bh(2639);
+    var pK = iK(2773),
+      aK = iK(2765),
+      AK = iK(2742);
 
-    function Oh() {
-      var hh, bh;
-      const Bh = null === (hh = Vh.c.get("shopInfo")) || void 0 === hh || null === (bh = hh[xh.l]) || void 0 === bh ? void 0 : bh.items[xh.p];
-      !Bh || Bh.hidden ? kh.gameBridge.send("sendChatMessage", {
-        kv: "//export",
+    function XK() {
+      var KK, wK;
+      const iK = null === (KK = aK.e.get("shopInfo")) || void 0 === KK || null === (wK = KK[pK.r]) || void 0 === wK ? void 0 : wK.items[pK.t];
+      !iK || iK.hidden ? AK.gameBridge.send("sendChatMessage", {
+        EX: "//export",
         channelName: null
-      }) : kh.gameBridge.send("buyShopItem", {
-        categoryKey: xh.l,
-        itemKey: xh.p,
+      }) : AK.gameBridge.send("buyShopItem", {
+        categoryKey: pK.r,
+        itemKey: pK.t,
         userInput: ""
       })
     }
   },
-  39541: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      A: () => Qh,
-      D: () => gh,
-      H: () => Fh,
-      L: () => sh,
-      N: () => Nh,
-      R: () => qh,
-      e: () => Zh,
-      h: () => dh,
-      l: () => vh,
-      m: () => ah,
-      p: () => Lh,
-      r: () => Ch,
-      v: () => Sh,
-      y: () => Jh
+  39573: (KK, wK, iK) => {
+    iK.d(wK, {
+      C: () => DK,
+      F: () => HK,
+      J: () => dK,
+      M: () => fK,
+      N: () => eK,
+      P: () => OK,
+      Q: () => oK,
+      e: () => rK,
+      h: () => bK,
+      j: () => VK,
+      n: () => MK,
+      r: () => hK,
+      v: () => gK,
+      y: () => JK
     });
-    var xh = Bh(34);
-    const Vh = {
+    var pK = iK(36);
+    const aK = {
         codeBlock: ["codeBlockIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "worldCodeButton", "exportButton", "helpButton"],
         worldCode: ["worldCodeIntro", "docsButton", "hideDocsButton", "aiHelperButton", "hideAiHelperButton", "exportButton", "helpButton"]
       },
-      kh = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
-      Oh = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
-      vh = kh.filter((hh => "docsButton" !== hh)),
-      Zh = Oh.filter((hh => "aiHelperButton" !== hh)),
-      Rh = "codeEditorTutorials",
-      nh = {
+      AK = ["docsButton", "docsPanel", "docsClientOptionsTab", "docsClientOptions", "docsApiReferenceTab", "docsApiReference", "docsCallbacksTab", "docsCallbacks", "hideDocsButton"],
+      XK = ["aiHelperButton", "aiPanel", "aiAskBox", "aiModelChip", "aiAnswer", "aiEdits", "aiGear", "aiNotes", "aiGameSettings", "hideAiHelperButton"],
+      VK = AK.filter((KK => "docsButton" !== KK)),
+      rK = XK.filter((KK => "aiHelperButton" !== KK)),
+      QK = "codeEditorTutorials",
+      WK = {
         codeBlockIntro: "codeBlockIntroShown",
         worldCodeIntro: "worldCodeIntroShown"
       },
-      oh = {
+      UK = {
         welcome: "welcomeComplete",
         docsOverview: "docsOverviewComplete",
         aiHelperOverview: "aiHelperOverviewComplete"
       };
-    let Wh = null,
-      Th = null;
-    const Hh = new Set,
-      th = new Set;
-    let fh = null;
-    const Xh = new Set,
-      Kh = new Set;
+    let vK = null,
+      sK = null;
+    const jK = new Set,
+      tK = new Set;
+    let RK = null;
+    const cK = new Set,
+      PK = new Set;
 
-    function mh() {
-      Kh.forEach((hh => {
-        hh()
+    function uK() {
+      PK.forEach((KK => {
+        KK()
       }))
     }
 
-    function wh() {
-      if (!Wh) {
-        const hh = xh.e.getItem(Rh);
-        Wh = {
+    function YK() {
+      if (!vK) {
+        const KK = pK.f.getItem(QK);
+        vK = {
           codeBlockIntroShown: !1,
           worldCodeIntroShown: !1,
           welcomeComplete: !1,
           docsOverviewComplete: !1,
           aiHelperOverviewComplete: !1,
-          ..."object" === typeof hh && null !== hh ? hh : {}
+          ..."object" === typeof KK && null !== KK ? KK : {}
         }
       }
-      return Wh
+      return vK
     }
 
-    function lh(hh) {
-      const bh = wh();
-      bh[hh] || (Wh = {
-        ...bh,
-        [hh]: !0
-      }, xh.e.setItem(Rh, Wh))
+    function qK(KK) {
+      const wK = YK();
+      wK[KK] || (vK = {
+        ...wK,
+        [KK]: !0
+      }, pK.f.setItem(QK, vK))
     }
 
-    function Ch(hh) {
-      return "docsOverview" === hh ? kh : "aiHelperOverview" === hh ? Oh : Th ? Vh[Th] : []
+    function gK(KK) {
+      return "docsOverview" === KK ? AK : "aiHelperOverview" === KK ? XK : sK ? aK[sK] : []
     }
 
-    function ih(hh) {
-      return ("worldCodeButton" !== hh || !wh().worldCodeIntroShown) && !Xh.has(hh)
+    function IK(KK) {
+      return ("worldCodeButton" !== KK || !YK().worldCodeIntroShown) && !cK.has(KK)
     }
 
-    function Yh(hh) {
-      var bh;
-      return (null === (bh = fh) || void 0 === bh ? void 0 : bh.name) === hh ? fh.stepsDone : Hh
+    function LK(KK) {
+      var wK;
+      return (null === (wK = RK) || void 0 === wK ? void 0 : wK.name) === KK ? RK.stepsDone : jK
     }
 
-    function Qh(hh, bh) {
-      if (! function(hh) {
-          return fh ? fh.name === hh : "welcome" === hh
-        }(hh) || !ih(bh) || Yh(hh).has(bh)) return !1;
-      if (fh) return !0;
-      const Bh = nh[bh];
-      return Bh ? !wh()[Bh] || th.has(bh) : !wh()[oh[hh]]
+    function HK(KK, wK) {
+      if (! function(KK) {
+          return RK ? RK.name === KK : "welcome" === KK
+        }(KK) || !IK(wK) || LK(KK).has(wK)) return !1;
+      if (RK) return !0;
+      const iK = WK[wK];
+      return iK ? !YK()[iK] || tK.has(wK) : !YK()[UK[KK]]
     }
 
-    function Lh(hh) {
-      var bh;
-      return null !== (bh = Ch(hh).find((bh => Qh(hh, bh)))) && void 0 !== bh ? bh : null
+    function hK(KK) {
+      var wK;
+      return null !== (wK = gK(KK).find((wK => HK(KK, wK)))) && void 0 !== wK ? wK : null
     }
 
-    function ph(hh) {
-      var bh;
-      lh(oh[hh]), (null === (bh = fh) || void 0 === bh ? void 0 : bh.name) === hh && (fh = null)
+    function NK(KK) {
+      var wK;
+      qK(UK[KK]), (null === (wK = RK) || void 0 === wK ? void 0 : wK.name) === KK && (RK = null)
     }
 
-    function dh(hh) {
-      const bh = (fh ? [fh.name] : ["welcome", "docsOverview"]).find((bh => Lh(bh) === hh));
-      if (!bh) return;
-      Yh(bh).add(hh);
-      const Bh = nh[hh];
-      Bh && (lh(Bh), fh || th.add(hh)), null === Lh(bh) && ph(bh), mh()
+    function bK(KK) {
+      const wK = (RK ? [RK.name] : ["welcome", "docsOverview"]).find((wK => hK(wK) === KK));
+      if (!wK) return;
+      LK(wK).add(KK);
+      const iK = WK[KK];
+      iK && (qK(iK), RK || tK.add(KK)), null === hK(wK) && NK(wK), uK()
     }
 
-    function Ih(hh, bh) {
-      const Bh = Ch(hh),
-        xh = Yh(hh);
-      for (let Vh = Bh.indexOf(bh) - 1; Vh >= 0; Vh--)
-        if (xh.has(Bh[Vh]) && ih(Bh[Vh])) return Bh[Vh];
+    function CK(KK, wK) {
+      const iK = gK(KK),
+        pK = LK(KK);
+      for (let aK = iK.indexOf(wK) - 1; aK >= 0; aK--)
+        if (pK.has(iK[aK]) && IK(iK[aK])) return iK[aK];
       return null
     }
 
-    function Jh(hh, bh) {
-      return null !== Ih(hh, bh)
+    function DK(KK, wK) {
+      return null !== CK(KK, wK)
     }
 
-    function Sh(hh, bh) {
-      const Bh = Ih(hh, bh);
-      Bh && (Yh(hh).delete(Bh), mh())
+    function JK(KK, wK) {
+      const iK = CK(KK, wK);
+      iK && (LK(KK).delete(iK), uK())
     }
 
-    function ah(hh) {
-      ph(hh), "welcome" === hh && Ch("welcome").forEach((hh => {
-        const bh = nh[hh];
-        bh && lh(bh)
-      })), mh()
+    function MK(KK) {
+      NK(KK), "welcome" === KK && gK("welcome").forEach((KK => {
+        const wK = WK[KK];
+        wK && qK(wK)
+      })), uK()
     }
 
-    function Nh(hh) {
-      fh = {
-        name: hh,
+    function OK(KK) {
+      RK = {
+        name: KK,
         stepsDone: new Set
-      }, mh()
+      }, uK()
     }
 
-    function gh() {
-      (fh || 0 !== Hh.size || 0 !== th.size) && (fh = null, Hh.clear(), th.clear(), mh())
+    function dK() {
+      (RK || 0 !== jK.size || 0 !== tK.size) && (RK = null, jK.clear(), tK.clear(), uK())
     }
 
-    function Fh(hh, bh) {
-      const Bh = bh ? hh : Th === hh ? null : Th;
-      Bh !== Th && (Th = Bh, mh())
+    function fK(KK, wK) {
+      const iK = wK ? KK : sK === KK ? null : sK;
+      iK !== sK && (sK = iK, uK())
     }
 
-    function sh(hh, bh) {
-      Xh.has(hh) === bh && (bh ? Xh.delete(hh) : Xh.add(hh), mh())
+    function eK(KK, wK) {
+      cK.has(KK) === wK && (wK ? cK.delete(KK) : cK.add(KK), uK())
     }
 
-    function qh(hh) {
-      return Kh.add(hh), () => {
-        Kh.delete(hh)
+    function oK(KK) {
+      return PK.add(KK), () => {
+        PK.delete(KK)
       }
     }
   },
-  42156: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      A: () => mh,
-      B: () => Xh,
-      E: () => Kh,
-      I: () => lh,
-      d: () => Vh,
-      h: () => Hh,
-      k: () => Oh,
-      l: () => th,
-      n: () => wh,
-      o: () => Wh,
-      q: () => Ch,
-      s: () => kh,
-      t: () => nh,
-      w: () => oh
+  42153: (KK, wK, iK) => {
+    iK.d(wK, {
+      A: () => WK,
+      B: () => UK,
+      D: () => uK,
+      F: () => cK,
+      G: () => PK,
+      I: () => qK,
+      c: () => aK,
+      f: () => jK,
+      g: () => XK,
+      k: () => tK,
+      o: () => YK,
+      q: () => vK,
+      s: () => gK,
+      w: () => AK
     });
-    var xh = Bh(2598);
-    const Vh = [{
+    var pK = iK(2708);
+    const aK = [{
       numLines: 7,
       charsPerLine: 16,
       uiFontSize: 3.3,
@@ -7389,78 +7389,78 @@ export const modules = {
       ingameFontSize: 58
     }];
 
-    function kh(hh) {
-      return (0, xh.l)(hh.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
+    function AK(KK) {
+      return (0, pK.k)(KK.toWellFormed().replace(/\uFFFD+/g, "\ufffd"))
     }
 
-    function Oh(hh, bh) {
+    function XK(KK, wK) {
       const {
-        numLines: Bh,
-        charsPerLine: xh
-      } = Vh[bh];
-      return Yh(hh, Bh, xh, !1)
+        numLines: iK,
+        charsPerLine: pK
+      } = aK[wK];
+      return LK(KK, iK, pK, !1)
     }
-    const vh = 7 / 8,
-      Zh = .25,
-      Rh = 8;
+    const VK = 7 / 8,
+      rK = .25,
+      QK = 8;
 
-    function nh(hh, bh) {
+    function WK(KK, wK) {
       return {
-        width: Math.min(hh, Rh) - 2 * Zh,
-        height: Math.min(bh, Rh) - 2 * Zh
+        width: Math.min(KK, QK) - 2 * rK,
+        height: Math.min(wK, QK) - 2 * rK
       }
     }
 
-    function oh(hh, bh, Bh) {
-      const xh = nh(hh, bh),
+    function UK(KK, wK, iK) {
+      const pK = WK(KK, wK),
         {
-          numLines: kh,
-          charsPerLine: Oh
-        } = Vh[Bh];
+          numLines: AK,
+          charsPerLine: XK
+        } = aK[iK];
       return {
-        numLines: Math.max(1, Math.floor(kh / vh * xh.height)),
-        charsPerLine: Math.max(1, Math.floor(Oh * xh.width))
+        numLines: Math.max(1, Math.floor(AK / VK * pK.height)),
+        charsPerLine: Math.max(1, Math.floor(XK * pK.width))
       }
     }
 
-    function Wh(hh, bh, Bh, xh) {
+    function vK(KK, wK, iK, pK) {
       const {
-        numLines: Vh,
-        charsPerLine: kh
-      } = oh(Bh, xh, bh);
-      return Yh(hh, Vh, kh, !1)
+        numLines: aK,
+        charsPerLine: AK
+      } = UK(iK, pK, wK);
+      return LK(KK, aK, AK, !1)
     }
-    const Th = Math.max(...Vh.map(((hh, bh) => {
+    const sK = Math.max(...aK.map(((KK, wK) => {
         const {
-          numLines: Bh,
-          charsPerLine: xh
-        } = oh(Rh, Rh, bh);
-        return Bh * (3 * xh + 1)
+          numLines: iK,
+          charsPerLine: pK
+        } = UK(QK, QK, wK);
+        return iK * (3 * pK + 1)
       }))),
-      Hh = (Math.max(17e3, Th + 1e3), 32e3);
+      jK = (Math.max(17e3, sK + 1e3), 32e3);
 
-    function th(hh) {
-      return hh.slice(0, Hh)
+    function tK(KK) {
+      return KK.slice(0, jK)
     }
-    const fh = 512e3,
-      Xh = 64,
-      Kh = fh;
+    const RK = 512e3,
+      cK = 64,
+      PK = RK;
 
-    function mh(hh) {
-      const bh = Math.max(0, Kh - hh);
-      return Math.min(fh, bh)
+    function uK(KK) {
+      const wK = Math.max(0, PK - KK);
+      return Math.min(RK, wK)
     }
 
-    function wh(hh, bh) {
-      return hh.slice(0, mh(bh))
+    function YK(KK, wK) {
+      return KK.slice(0, uK(wK))
     }
-    const lh = {
+    const qK = {
       book: {
         numLines: 13,
         charsPerLine: 19,
         uiFontSize: 1.95
       },
-      Rv: {
+      BX: {
         numLines: 1,
         charsPerLine: 19,
         uiFontSize: 1.95
@@ -7472,52 +7472,52 @@ export const modules = {
       }
     };
 
-    function Ch(hh, bh) {
+    function gK(KK, wK) {
       const {
-        numLines: Bh,
-        charsPerLine: xh
-      } = lh[bh];
-      return Yh(hh, Bh, xh, !1)
+        numLines: iK,
+        charsPerLine: pK
+      } = qK[wK];
+      return LK(KK, iK, pK, !1)
     }
 
-    function ih(hh, bh) {
-      var Bh;
-      return (null !== (Bh = hh.codePointAt(bh)) && void 0 !== Bh ? Bh : 0) > 65535
+    function IK(KK, wK) {
+      var iK;
+      return (null !== (iK = KK.codePointAt(wK)) && void 0 !== iK ? iK : 0) > 65535
     }
 
-    function Yh(hh, bh, Bh, xh, Vh) {
-      (Vh || xh) && (hh = hh.slice(0, null !== Vh && void 0 !== Vh ? Vh : bh * Bh));
-      const kh = hh.split("\n");
-      if (kh.length > bh && kh.splice(bh, kh.length - bh), !xh)
-        for (let Oh = 0; Oh < kh.length; Oh++) {
-          const hh = kh[Oh];
-          if (hh.length > Bh) {
-            const xh = Bh > 1 && ih(hh, Bh - 1) ? Bh - 1 : Bh;
-            kh[Oh] = hh.substring(0, xh), kh.length < bh && kh.splice(Oh + 1, 0, hh.substring(xh))
+    function LK(KK, wK, iK, pK, aK) {
+      (aK || pK) && (KK = KK.slice(0, null !== aK && void 0 !== aK ? aK : wK * iK));
+      const AK = KK.split("\n");
+      if (AK.length > wK && AK.splice(wK, AK.length - wK), !pK)
+        for (let XK = 0; XK < AK.length; XK++) {
+          const KK = AK[XK];
+          if (KK.length > iK) {
+            const pK = iK > 1 && IK(KK, iK - 1) ? iK - 1 : iK;
+            AK[XK] = KK.substring(0, pK), AK.length < wK && AK.splice(XK + 1, 0, KK.substring(pK))
           }
         }
-      return kh.join("\n")
+      return AK.join("\n")
     }
   },
-  43039: (hh, bh, Bh) => {
-    function xh(hh, bh) {
-      return null === hh || null === bh ? hh === bh : hh[0] === bh[0] && hh[1] === bh[1] && hh[2] === bh[2]
+  43034: (KK, wK, iK) => {
+    function pK(KK, wK) {
+      return null === KK || null === wK ? KK === wK : KK[0] === wK[0] && KK[1] === wK[1] && KK[2] === wK[2]
     }
 
-    function Vh(hh) {
-      return [hh[0] + .5, hh[1] + .5, hh[2] + .5]
+    function aK(KK) {
+      return [KK[0] + .5, KK[1] + .5, KK[2] + .5]
     }
-    Bh.d(bh, {
-      e: () => Vh,
-      i: () => xh
+    iK.d(wK, {
+      d: () => aK,
+      h: () => pK
     })
   },
-  42974: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => Zh,
-      f: () => vh
+  42959: (KK, wK, iK) => {
+    iK.d(wK, {
+      b: () => rK,
+      d: () => VK
     });
-    const xh = {
+    const pK = {
         files: {
           "debugLog.ts": "export function debugLog(message: string): void {\n\tconsole.log(`[debug] ${message}`)\n}\n",
           "index.ts": 'import type { PlayerId } from "@bloxd"\nimport { debugLog } from "./debugLog"\n\nonPlayerJoin = (player: PlayerId) => {\n\tapi.log(`Player ${player} joined - Love from Debug Plugin!`)\n}\n\nexport { debugLog }\n'
@@ -7526,7 +7526,7 @@ export const modules = {
         bundledSource: 'var __defProp = Object.defineProperty;\nvar __getOwnPropDesc = Object.getOwnPropertyDescriptor;\nvar __getOwnPropNames = Object.getOwnPropertyNames;\nvar __hasOwnProp = Object.prototype.hasOwnProperty;\nvar __export = (target, all) => {\n  for (var name in all)\n    __defProp(target, name, { get: all[name], enumerable: true });\n};\nvar __copyProps = (to, from, except, desc) => {\n  if (from && typeof from === "object" || typeof from === "function") {\n    for (let key of __getOwnPropNames(from))\n      if (!__hasOwnProp.call(to, key) && key !== except)\n        __defProp(to, key, { get: () => from[key], enumerable: !(desc = __getOwnPropDesc(from, key)) || desc.enumerable });\n  }\n  return to;\n};\nvar __toCommonJS = (mod) => __copyProps(__defProp({}, "__esModule", { value: true }), mod);\n\n// world-code-plugin:index.ts\nvar index_exports = {};\n__export(index_exports, {\n  debugLog: () => debugLog\n});\nmodule.exports = __toCommonJS(index_exports);\n\n// world-code-plugin:debugLog.ts\nfunction debugLog(message) {\n  console.log(`[debug] ${message}`);\n}\n\n// world-code-plugin:index.ts\nonPlayerJoin = (player) => {\n  api.log(`Player ${player} joined - Love from Debug Plugin!`);\n};\n',
         types: "declare function debugLog(message: string): void;\n\nexport { debugLog };\n"
       },
-      Vh = {
+      aK = {
         files: {
           "index.ts": 'import type { CustomTextStyling, DialogueText, PlayerId, SpeechVoice } from "@bloxd"\nimport { clearTimeout, setTimeout, TimeoutId } from "@plugins/helpers"\n\n/** Long enough to read most lines once they have appeared. */\nconst DEFAULT_DURATION_MS = 6000\n\nexport type DialogueOpts = {\n\t/** Shown above the line, such as a name. */\n\tspeakerName?: string | CustomTextStyling\n\t/** A preset such as "regular" or "gruff", or every synth parameter. Omit for a silent line. */\n\tvoice?: SpeechVoice\n\t/** How long the line stays up, counted from when it starts to appear. Defaults to 6 seconds. */\n\tdurationMs?: number\n}\n\nconst hideTimeouts: Record<PlayerId, TimeoutId> = {}\n\n/**\n * Shows a player a line of dialogue below the crosshair for a while. A new line replaces the one already up.\n * @param playerId - The player to show the line to\n * @param text - The line. `[[Item Name]]` shows the item\'s icon inline\n * @param opts - The speaker\'s name, the voice that reads it out, and how long it stays up\n */\nexport function sayDialogue(playerId: PlayerId, text: DialogueText, opts: DialogueOpts = {}) {\n\tif (hideTimeouts[playerId] !== undefined) {\n\t\tclearTimeout(hideTimeouts[playerId])\n\t\t// Cleared first, so a line said again replays rather than matching the value already set\n\t\tapi.setClientOption(playerId, "dialogue", null)\n\t}\n\tapi.setClientOption(playerId, "dialogue", { line: text, speakerName: opts.speakerName, voice: opts.voice })\n\thideTimeouts[playerId] = setTimeout(\n\t\t() => {\n\t\t\tclearDialogue(playerId)\n\t\t},\n\t\topts.durationMs ?? DEFAULT_DURATION_MS,\n\t\tplayerId,\n\t)\n}\n\n/**\n * Hides the line of dialogue a player is shown.\n * @param playerId - The player shown the line\n */\nexport function clearDialogue(playerId: PlayerId) {\n\tif (hideTimeouts[playerId] === undefined) {\n\t\treturn\n\t}\n\tclearTimeout(hideTimeouts[playerId])\n\tdelete hideTimeouts[playerId]\n\tapi.setClientOption(playerId, "dialogue", null)\n}\n\nonPlayerLeave = (playerId: PlayerId) => {\n\tdelete hideTimeouts[playerId]\n}\n'
         },
@@ -7534,7 +7534,7 @@ export const modules = {
         bundledSource: 'var __defProp = Object.defineProperty;\nvar __getOwnPropDesc = Object.getOwnPropertyDescriptor;\nvar __getOwnPropNames = Object.getOwnPropertyNames;\nvar __hasOwnProp = Object.prototype.hasOwnProperty;\nvar __export = (target, all) => {\n  for (var name in all)\n    __defProp(target, name, { get: all[name], enumerable: true });\n};\nvar __copyProps = (to, from, except, desc) => {\n  if (from && typeof from === "object" || typeof from === "function") {\n    for (let key of __getOwnPropNames(from))\n      if (!__hasOwnProp.call(to, key) && key !== except)\n        __defProp(to, key, { get: () => from[key], enumerable: !(desc = __getOwnPropDesc(from, key)) || desc.enumerable });\n  }\n  return to;\n};\nvar __toCommonJS = (mod) => __copyProps(__defProp({}, "__esModule", { value: true }), mod);\n\n// world-code-plugin:index.ts\nvar index_exports = {};\n__export(index_exports, {\n  clearDialogue: () => clearDialogue,\n  sayDialogue: () => sayDialogue\n});\nmodule.exports = __toCommonJS(index_exports);\nvar import_helpers = require("@plugins/helpers");\nvar DEFAULT_DURATION_MS = 6e3;\nvar hideTimeouts = {};\nfunction sayDialogue(playerId, text, opts = {}) {\n  if (hideTimeouts[playerId] !== void 0) {\n    (0, import_helpers.clearTimeout)(hideTimeouts[playerId]);\n    api.setClientOption(playerId, "dialogue", null);\n  }\n  api.setClientOption(playerId, "dialogue", { line: text, speakerName: opts.speakerName, voice: opts.voice });\n  hideTimeouts[playerId] = (0, import_helpers.setTimeout)(\n    () => {\n      clearDialogue(playerId);\n    },\n    opts.durationMs ?? DEFAULT_DURATION_MS,\n    playerId\n  );\n}\nfunction clearDialogue(playerId) {\n  if (hideTimeouts[playerId] === void 0) {\n    return;\n  }\n  (0, import_helpers.clearTimeout)(hideTimeouts[playerId]);\n  delete hideTimeouts[playerId];\n  api.setClientOption(playerId, "dialogue", null);\n}\nonPlayerLeave = (playerId) => {\n  delete hideTimeouts[playerId];\n};\n',
         types: "import { CustomTextStyling, SpeechVoice, PlayerId, DialogueText } from '@bloxd';\n\ntype DialogueOpts = {\n    /** Shown above the line, such as a name. */\n    speakerName?: string | CustomTextStyling;\n    /** A preset such as \"regular\" or \"gruff\", or every synth parameter. Omit for a silent line. */\n    voice?: SpeechVoice;\n    /** How long the line stays up, counted from when it starts to appear. Defaults to 6 seconds. */\n    durationMs?: number;\n};\n/**\n * Shows a player a line of dialogue below the crosshair for a while. A new line replaces the one already up.\n * @param playerId - The player to show the line to\n * @param text - The line. `[[Item Name]]` shows the item's icon inline\n * @param opts - The speaker's name, the voice that reads it out, and how long it stays up\n */\ndeclare function sayDialogue(playerId: PlayerId, text: DialogueText, opts?: DialogueOpts): void;\n/**\n * Hides the line of dialogue a player is shown.\n * @param playerId - The player shown the line\n */\ndeclare function clearDialogue(playerId: PlayerId): void;\n\nexport { clearDialogue, sayDialogue };\nexport type { DialogueOpts };\n"
       },
-      kh = {
+      AK = {
         files: {
           "chunk.ts": 'import { setTimeout } from "./timers"\n\n/**\n * Forces a chunk to be loaded.\n * @param x - The x coordinate of the chunk\n * @param y - The y coordinate of the chunk\n * @param z - The z coordinate of the chunk\n * @param onLoaded - The function to call when the chunk is loaded\n */\nexport function forceLoadChunk(x: number, y: number, z: number, onLoaded: () => void) {\n\tconst block = api.getBlock(x, y, z)\n\tif (block !== "Unloaded") {\n\t\tonLoaded()\n\t\treturn\n\t}\n\n\tsetTimeout(() => {\n\t\tforceLoadChunk(x, y, z, onLoaded)\n\t}, 100)\n}\n',
           "index.ts": 'import { handleTimers } from "./timers"\n\ntick = () => {\n\thandleTimers()\n}\n\nexport { setTimeout, setInterval, clearTimeout, clearInterval } from "./timers"\nexport type { TimeoutId, IntervalId } from "./timers"\nexport { forceLoadChunk } from "./chunk"\nexport { randomInt, shuffleArray, getRandomItem } from "./random"\n',
@@ -7545,7 +7545,7 @@ export const modules = {
         bundledSource: 'var __defProp = Object.defineProperty;\nvar __getOwnPropDesc = Object.getOwnPropertyDescriptor;\nvar __getOwnPropNames = Object.getOwnPropertyNames;\nvar __hasOwnProp = Object.prototype.hasOwnProperty;\nvar __export = (target, all) => {\n  for (var name in all)\n    __defProp(target, name, { get: all[name], enumerable: true });\n};\nvar __copyProps = (to, from, except, desc) => {\n  if (from && typeof from === "object" || typeof from === "function") {\n    for (let key of __getOwnPropNames(from))\n      if (!__hasOwnProp.call(to, key) && key !== except)\n        __defProp(to, key, { get: () => from[key], enumerable: !(desc = __getOwnPropDesc(from, key)) || desc.enumerable });\n  }\n  return to;\n};\nvar __toCommonJS = (mod) => __copyProps(__defProp({}, "__esModule", { value: true }), mod);\n\n// world-code-plugin:index.ts\nvar index_exports = {};\n__export(index_exports, {\n  clearInterval: () => clearInterval,\n  clearTimeout: () => clearTimeout,\n  forceLoadChunk: () => forceLoadChunk,\n  getRandomItem: () => getRandomItem,\n  randomInt: () => randomInt,\n  setInterval: () => setInterval,\n  setTimeout: () => setTimeout,\n  shuffleArray: () => shuffleArray\n});\nmodule.exports = __toCommonJS(index_exports);\n\n// world-code-plugin:timers.ts\nvar nextTimeoutId = 1;\nvar nextIntervalId = 1;\nvar timeouts = {};\nvar intervals = {};\nfunction setTimeout(callback, delay, playerId) {\n  const id = nextTimeoutId++;\n  timeouts[id] = { callback, callAt: api.now() + delay, playerId };\n  return id;\n}\nfunction setInterval(callback, interval, playerId) {\n  const id = nextIntervalId++;\n  intervals[id] = { callback, callAt: api.now() + interval, interval, playerId };\n  return id;\n}\nfunction clearTimeout(id) {\n  delete timeouts[id];\n}\nfunction clearInterval(id) {\n  delete intervals[id];\n}\nfunction handleTimers() {\n  const now = api.now();\n  for (const timeoutId in timeouts) {\n    const callback = timeouts[timeoutId];\n    if (callback.callAt <= now) {\n      if (!callback.playerId || api.checkValid(callback.playerId)) {\n        try {\n          callback.callback();\n        } catch (e) {\n          api.log(`Error in timeout callback ${timeoutId}: ${e}`);\n        }\n      }\n      delete timeouts[timeoutId];\n    }\n  }\n  for (const intervalId in intervals) {\n    const callback = intervals[intervalId];\n    if (callback.callAt <= now) {\n      if (callback.playerId && !api.checkValid(callback.playerId)) {\n        delete intervals[intervalId];\n        continue;\n      }\n      try {\n        callback.callback();\n      } catch (e) {\n        api.log(`Error in interval callback ${intervalId}: ${e}`);\n      }\n      callback.callAt += callback.interval;\n    }\n  }\n}\n\n// world-code-plugin:chunk.ts\nfunction forceLoadChunk(x, y, z, onLoaded) {\n  const block = api.getBlock(x, y, z);\n  if (block !== "Unloaded") {\n    onLoaded();\n    return;\n  }\n  setTimeout(() => {\n    forceLoadChunk(x, y, z, onLoaded);\n  }, 100);\n}\n\n// world-code-plugin:random.ts\nfunction randomInt(min, max, includeMax = false) {\n  return Math.floor(Math.random() * (max - min + (includeMax ? 1 : 0))) + min;\n}\nfunction shuffleArray(array) {\n  for (let i = 0; i < array.length; i++) {\n    const j = randomInt(i, array.length);\n    [array[i], array[j]] = [array[j], array[i]];\n  }\n  return array;\n}\nfunction getRandomItem(array) {\n  return array[randomInt(0, array.length)];\n}\n\n// world-code-plugin:index.ts\ntick = () => {\n  handleTimers();\n};\n',
         types: 'import { PlayerId } from \'@bloxd\';\n\ndeclare const __brand: unique symbol;\ntype Branded<T, B> = T & {\n    [__brand]: B;\n};\ntype TimeoutId = Branded<number, "TimeoutId">;\ntype IntervalId = Branded<number, "IntervalId">;\n/**\n * Registers a function to be called after a delay.\n * @param callback - The callback to call when the timeout expires\n * @param delay - The delay in milliseconds before the callback is called\n * @param playerId - Optional playerId to tie the timeout to. If the player leaves, this timeout will be cleared\n * @returns The timeout id\n */\ndeclare function setTimeout(callback: () => void, delay: number, playerId?: PlayerId): TimeoutId;\n/**\n * Registers a function to be called repeatedly every interval.\n * @param callback - The callback to call when the interval expires\n * @param interval - The interval in milliseconds before the callback is called\n * @param playerId - Optional playerId to tie the interval to. If the player leaves, this interval will be stopped\n * @returns The interval id\n */\ndeclare function setInterval(callback: () => void, interval: number, playerId?: PlayerId): IntervalId;\n/**\n * Clears a timeout.\n * @param id - The id of the timeout to clear\n */\ndeclare function clearTimeout(id: TimeoutId): void;\n/**\n * Clears an interval.\n * @param id - The id of the interval to clear\n */\ndeclare function clearInterval(id: IntervalId): void;\n\n/**\n * Forces a chunk to be loaded.\n * @param x - The x coordinate of the chunk\n * @param y - The y coordinate of the chunk\n * @param z - The z coordinate of the chunk\n * @param onLoaded - The function to call when the chunk is loaded\n */\ndeclare function forceLoadChunk(x: number, y: number, z: number, onLoaded: () => void): void;\n\n/**\n * Generates a random integer between min and max, inclusive.\n * @param min - The minimum value.\n * @param max - The maximum value.\n * @param includeMax - Whether to include the max value in the range. Defaults to false.\n * @returns A random integer between min and max, inclusive.\n */\ndeclare function randomInt(min: number, max: number, includeMax?: boolean): number;\n/**\n * Shuffles an array in place.\n * @param array - The array to shuffle.\n * @returns The shuffled array.\n */\ndeclare function shuffleArray<T>(array: T[]): T[];\n/**\n * Gets a random item from an array.\n * @param array - The array to get a random item from.\n * @returns A random item from the array.\n */\ndeclare function getRandomItem<T extends readonly any[]>(array: T): T[number];\n\nexport { clearInterval, clearTimeout, forceLoadChunk, getRandomItem, randomInt, setInterval, setTimeout, shuffleArray };\nexport type { IntervalId, TimeoutId };\n'
       },
-      Oh = {
+      XK = {
         files: {
           "MapVoter.ts": 'import { PlayerId } from "@bloxd"\nimport { BaseMapInfo, BaseTeamInfo } from "./types"\nimport { SessionBasedPlayer } from "./SessionBasedPlayer"\nimport { shuffleArray, getRandomItem, setTimeout } from "@plugins/helpers"\n\nconst MAP_VOTING_CATEGORY = "__SBG_MAP_VOTING__"\nconst MAP_VOTING_ITEM_PREFIX = "__SBG_MAP_"\n\nconst MAP_OPTION_COUNT = 4\n\nexport class MapVoter<TeamInfo extends BaseTeamInfo, MapInfo extends BaseMapInfo<TeamInfo>> {\n\tprivate possibleMapOptions: MapInfo[] = []\n\tprivate mapVotes: Record<PlayerId, MapInfo["name"]> = {}\n\tprivate mapVotingActive: boolean = false\n\n\tconstructor(\n\t\treadonly maps: readonly MapInfo[],\n\t\treadonly players: Record<PlayerId, SessionBasedPlayer<TeamInfo, MapInfo>>,\n\t) {}\n\n\tcreateMapVoting(): void {\n\t\tif (this.mapVotingActive) {\n\t\t\treturn\n\t\t}\n\t\tthis.mapVotingActive = true\n\t\tapi.configureShopCategory(MAP_VOTING_CATEGORY, {\n\t\t\tcustomTitle: "Map Voting",\n\t\t\tsortPriority: 0.5,\n\t\t})\n\n\t\t// Delete previous map options\n\t\tfor (const map of this.possibleMapOptions) {\n\t\t\tapi.deleteShopItem(MAP_VOTING_CATEGORY, `${MAP_VOTING_ITEM_PREFIX}${map.name}`)\n\t\t}\n\n\t\tconst possibleOptions = this.maps.slice()\n\t\tshuffleArray(possibleOptions)\n\t\tthis.possibleMapOptions = possibleOptions.slice(0, MAP_OPTION_COUNT)\n\t\tfor (const map of this.possibleMapOptions) {\n\t\t\tapi.createShopItem(MAP_VOTING_CATEGORY, `${MAP_VOTING_ITEM_PREFIX}${map.name}`, {\n\t\t\t\timage: map.icon,\n\t\t\t\tcustomTitle: map.name,\n\t\t\t\tcanBuy: true,\n\t\t\t\tbuyButtonText: "Votes: 0",\n\t\t\t})\n\t\t}\n\n\t\tsetTimeout(() => {\n\t\t\tfor (const playerId in this.players) {\n\t\t\t\tapi.openShop(playerId, false, MAP_VOTING_CATEGORY)\n\t\t\t}\n\t\t}, 100)\n\t}\n\n\tonMapVote(playerId: PlayerId, categoryKey: string, shopItemKey: string) {\n\t\tif (categoryKey !== MAP_VOTING_CATEGORY) {\n\t\t\treturn\n\t\t}\n\t\tif (!this.mapVotingActive) {\n\t\t\treturn\n\t\t}\n\t\tif (!shopItemKey.startsWith(MAP_VOTING_ITEM_PREFIX)) {\n\t\t\treturn\n\t\t}\n\t\tconst mapName = shopItemKey.replace(MAP_VOTING_ITEM_PREFIX, "")\n\t\tif (\n\t\t\t!this.possibleMapOptions.some((map) => {\n\t\t\t\treturn map.name === mapName\n\t\t\t})\n\t\t) {\n\t\t\treturn\n\t\t}\n\t\tconst hadVotedBefore = !!this.mapVotes[playerId]\n\t\tthis.mapVotes[playerId] = mapName\n\t\tthis.updateMapVotingForPlayer(playerId)\n\t\tthis.updateMapCountsForEveryone()\n\t\tif (!hadVotedBefore) {\n\t\t\tapi.openShop(playerId, true)\n\t\t}\n\t}\n\n\tonPlayerJoin(playerId: PlayerId) {\n\t\tif (!this.mapVotingActive) {\n\t\t\treturn\n\t\t}\n\t\tthis.updateMapVotingForPlayer(playerId)\n\t\tsetTimeout(\n\t\t\t() => {\n\t\t\t\tapi.openShop(playerId, false, MAP_VOTING_CATEGORY)\n\t\t\t},\n\t\t\t100,\n\t\t\tplayerId,\n\t\t)\n\t}\n\n\tonPlayerLeave(playerId: PlayerId) {\n\t\tif (!this.mapVotingActive) {\n\t\t\treturn\n\t\t}\n\t\tdelete this.mapVotes[playerId]\n\t\tthis.updateMapCountsForEveryone()\n\t}\n\n\tprivate updateMapCountsForEveryone() {\n\t\tfor (const map of this.possibleMapOptions) {\n\t\t\tconst votes = Object.values(this.mapVotes).filter((v) => {\n\t\t\t\treturn v === map.name\n\t\t\t}).length\n\t\t\tapi.updateShopItem(MAP_VOTING_CATEGORY, `${MAP_VOTING_ITEM_PREFIX}${map.name}`, {\n\t\t\t\tbuyButtonText: `Votes: ${votes}`,\n\t\t\t})\n\t\t}\n\t}\n\tprivate updateMapVotingForPlayer(playerId: PlayerId) {\n\t\tapi.configureShopCategoryForPlayer(playerId, MAP_VOTING_CATEGORY, {\n\t\t\tredDot: !this.mapVotes[playerId],\n\t\t})\n\t\tfor (const map of this.possibleMapOptions) {\n\t\t\tapi.updateShopItemForPlayer(playerId, MAP_VOTING_CATEGORY, `${MAP_VOTING_ITEM_PREFIX}${map.name}`, {\n\t\t\t\tcanBuy: this.mapVotes[playerId] !== map.name,\n\t\t\t\tisSelected: this.mapVotes[playerId] === map.name,\n\t\t\t})\n\t\t}\n\t}\n\n\tendMapVoting() {\n\t\tif (!this.mapVotingActive) {\n\t\t\treturn\n\t\t}\n\t\tthis.mapVotingActive = false\n\t\tfor (const map of this.possibleMapOptions) {\n\t\t\tapi.deleteShopItem(MAP_VOTING_CATEGORY, `${MAP_VOTING_ITEM_PREFIX}${map.name}`)\n\t\t}\n\t\tthis.possibleMapOptions = []\n\t\tthis.mapVotes = {}\n\t}\n\n\tchooseMap(): MapInfo {\n\t\tif (!this.mapVotingActive) {\n\t\t\treturn null\n\t\t}\n\t\tconst votedPlayers = Object.keys(this.mapVotes)\n\t\tif (votedPlayers.length === 0) {\n\t\t\treturn getRandomItem(this.possibleMapOptions)\n\t\t}\n\n\t\tconst randomPlayer = getRandomItem(votedPlayers)\n\t\tconst choice = this.mapVotes[randomPlayer]\n\t\treturn this.maps.find((map) => {\n\t\t\treturn map.name === choice\n\t\t})\n\t}\n}\n',
           "SessionBasedGame.ts": 'import { BaseTeamInfo, BaseMapInfo, SessionBasedGameSetupOptions, MapSource } from "./types"\nimport { SessionBasedPlayer } from "./SessionBasedPlayer"\nimport { BlockName, CustomTextStyling, PlayerId, Pos } from "@bloxd"\nimport { style, getDimensions, getLowHigh, displayMs, getSourceRect } from "./helpers"\nimport { forceLoadChunk, setInterval, setTimeout, shuffleArray, getRandomItem } from "@plugins/helpers"\nimport { MapVoter } from "./MapVoter"\n\nexport class SessionBasedGame<TeamInfo extends BaseTeamInfo, MapInfo extends BaseMapInfo<TeamInfo>, Player extends SessionBasedPlayer<TeamInfo, MapInfo>> {\n\tgamePhase: "beforeGame" | "inGame" | "gameFinished" = "beforeGame"\n\tprivate startingRound = false\n\tprivate players: Record<PlayerId, Player> = {}\n\tmap: MapInfo | null = null\n\tprivate gameStartTime: number = 0\n\tprivate startGameAt: number = Infinity\n\tprivate endGameAt: number = Infinity\n\tprivate mapVoter: MapVoter<TeamInfo, MapInfo>\n\t/** Bumped by each loadMap, so a paste or clear still waiting on a chunk to load can\'t overwrite the next map */\n\tprivate mapLoadGeneration = 0\n\n\tmessageColours = {\n\t\terror: "#ff0000",\n\t\tsuccess: "#00ff00",\n\t\tinfo: "#ffffff",\n\t}\n\n\tprivate get playersForFullLobby() {\n\t\treturn this.gameOptions.teams.reduce((a, b) => {\n\t\t\treturn a + b.maxPlayers\n\t\t}, 0)\n\t}\n\n\tprivate get playerCount() {\n\t\treturn Object.keys(this.players).length\n\t}\n\n\tconstructor(readonly gameOptions: Required<SessionBasedGameSetupOptions<TeamInfo, MapInfo, Player>>) {\n\t\tthis.mapVoter = new MapVoter(this.gameOptions.maps, this.players)\n\t\tthis.resetGame(false)\n\t\tsetInterval(() => {\n\t\t\tthis.sendRightInfoText()\n\t\t}, 1000)\n\t}\n\n\t/**\n\t * Gets the player object for a given player ID.\n\t * @param playerId The player ID to get the player for\n\t */\n\tgetPlayer(playerId: PlayerId) {\n\t\treturn this.players[playerId]\n\t}\n\n\t/**\n\t * Gets all the players in the game, including spectators.\n\t * @returns An iterator of all the players in the game.\n\t */\n\t*getPlayers(): Generator<Player> {\n\t\tfor (const playerId in this.players) {\n\t\t\tyield this.players[playerId]\n\t\t}\n\t}\n\n\tgetStartingInText(): string | CustomTextStyling {\n\t\tif (this.gamePhase !== "beforeGame") {\n\t\t\treturn []\n\t\t}\n\t\tconst timeLeft = this.startGameAt - api.now()\n\t\tif (timeLeft < 0) {\n\t\t\treturn []\n\t\t}\n\t\treturn [\n\t\t\t...style({ translationKey: "sessionBasedGame:startingIn" }, this.messageColours.info),\n\t\t\t" ",\n\t\t\t...style(`${displayMs(timeLeft)}`, timeLeft < 10_000 ? this.messageColours.success : this.messageColours.info),\n\t\t]\n\t}\n\t/**\n\t * Gives all players coloured armour based on their team name. Spectators will get black armour.\n\t * If their team name is not a valid colour, they will be skipped.\n\t */\n\tgiveColouredArmourToEveryone() {\n\t\tfor (const playerId in this.players) {\n\t\t\tconst player = this.players[playerId]\n\t\t\tconst prefix = player.team ? player.team.name : "Black"\n\t\t\ttry {\n\t\t\t\tapi.setItemSlot(playerId, 46, `${prefix} Wood Helmet`)\n\t\t\t\tapi.setItemSlot(playerId, 47, `${prefix} Wood Chestplate`)\n\t\t\t\tapi.setItemSlot(playerId, 48, `${prefix} Wood Gauntlets`)\n\t\t\t\tapi.setItemSlot(playerId, 49, `${prefix} Wood Leggings`)\n\t\t\t\tapi.setItemSlot(playerId, 50, `${prefix} Wood Boots`)\n\t\t\t} catch (e) {\n\t\t\t\tapi.log(`Error giving coloured armour to player ${playerId}: ${e}`)\n\t\t\t}\n\t\t}\n\t}\n\n\tonPlayerJoin(playerId: PlayerId) {\n\t\tthis.players[playerId] = new this.gameOptions.playerConstructor(playerId, this)\n\t\tthis.mapVoter.onPlayerJoin(playerId)\n\t\tthis.updateTimeTillStart()\n\t}\n\n\tonPlayerLeave(playerId: PlayerId) {\n\t\tif (!this.players[playerId]) {\n\t\t\treturn\n\t\t}\n\t\tif (this.gamePhase === "beforeGame") {\n\t\t\tconst requestedTeam = this.players[playerId].requestedTeam\n\t\t\tif (requestedTeam) {\n\t\t\t\tthis.placeTeamPad(requestedTeam.name, false)\n\t\t\t}\n\t\t}\n\t\tdelete this.players[playerId]\n\t\tthis.checkWin()\n\t\tthis.mapVoter.onPlayerLeave(playerId)\n\t}\n\n\tonPlayerDie(playerId: PlayerId) {\n\t\tthis.checkWin()\n\t}\n\n\tcheckWin() {\n\t\tif (this.gamePhase !== "inGame") {\n\t\t\treturn\n\t\t}\n\t\tconst teamsAlive = this.getTeamsAlive()\n\t\tif (teamsAlive.length === 1) {\n\t\t\tthis.makeTeamWin(teamsAlive[0])\n\t\t}\n\t}\n\n\tonPlayerChat(playerId: PlayerId, message: string) {\n\t\treturn this.players[playerId].onMessage()\n\t}\n\n\tonPlayerBoughtShopItem(playerId: PlayerId, categoryKey: string, itemKey: string) {\n\t\tthis.mapVoter.onMapVote(playerId, categoryKey, itemKey)\n\t}\n\n\t/**\n\t * A match\'s spectators may not hit mobs: each new mob turns every player\'s canAttack on for it, so the spectator\'s own\n\t * canAttack settings can\'t stop them. Lobby players, who also carry isSpectating, still may.\n\t */\n\tonPlayerDamagingMob(playerId: PlayerId): "preventDamage" | undefined {\n\t\tif (this.gamePhase !== "beforeGame" && this.players[playerId]?.isSpectating) {\n\t\t\treturn "preventDamage"\n\t\t}\n\t\treturn undefined\n\t}\n\n\ttick() {\n\t\tthis.checkGameTransition()\n\t}\n\n\tprivate getTeamsAlive() {\n\t\tconst teamsAlive: TeamInfo[] = []\n\t\tfor (const playerId in this.players) {\n\t\t\tconst player = this.players[playerId]\n\t\t\tif (player.team && !teamsAlive.includes(player.team)) {\n\t\t\t\tteamsAlive.push(player.team)\n\t\t\t}\n\t\t}\n\t\treturn teamsAlive\n\t}\n\n\tprivate updateTimeTillStart() {\n\t\tif (this.gamePhase === "beforeGame" && this.playerCount >= this.playersForFullLobby) {\n\t\t\tthis.setStartGame(this.gameOptions.fullLobbyStartInSecs)\n\t\t}\n\t}\n\n\tprivate setStartGame(startInSecs: number) {\n\t\tconst newStartAt = api.now() + startInSecs * 1000\n\t\tthis.startGameAt = Math.min(this.startGameAt, newStartAt)\n\t\tapi.broadcastMessage(style(`Starting in ${startInSecs}s...`, this.messageColours.info))\n\t}\n\n\tprivate checkGameTransition() {\n\t\tif (this.gamePhase === "beforeGame") {\n\t\t\tconst timeLeft = this.startGameAt - api.now()\n\t\t\tif (timeLeft < 0) {\n\t\t\t\tif (this.playerCount < 2) {\n\t\t\t\t\tapi.broadcastMessage(style("Not enough players to start game", this.messageColours.error))\n\t\t\t\t\tthis.startGameAt = Infinity\n\t\t\t\t\tthis.setStartGame(this.gameOptions.emptyLobbyStartInSecs)\n\t\t\t\t} else {\n\t\t\t\t\tthis.startGame()\n\t\t\t\t}\n\t\t\t\treturn\n\t\t\t} else if (timeLeft < 5_000) {\n\t\t\t\tconst secsLeft = Math.ceil(timeLeft / 1000)\n\t\t\t\tfor (const playerId in this.players) {\n\t\t\t\t\tapi.setClientOption(playerId, "middleTextUpper", style(`Game starts in ${secsLeft} seconds`, this.messageColours.info))\n\t\t\t\t}\n\t\t\t} else {\n\t\t\t\tfor (const playerId in this.players) {\n\t\t\t\t\tapi.setClientOption(playerId, "middleTextUpper", [])\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t\tif (this.gamePhase === "gameFinished") {\n\t\t\tconst timeLeft = this.endGameAt - api.now()\n\t\t\tif (timeLeft < 0) {\n\t\t\t\tthis.resetGame(true)\n\t\t\t} else if (timeLeft < 5_000) {\n\t\t\t\tconst secsLeft = Math.ceil(timeLeft / 1000)\n\t\t\t\tfor (const playerId in this.players) {\n\t\t\t\t\tapi.setClientOption(playerId, "middleTextUpper", style(`Game ends in ${secsLeft} seconds`, this.messageColours.info))\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t}\n\n\tprivate sendRightInfoText() {\n\t\tfor (const playerId in this.players) {\n\t\t\tconst rightInfoText = this.gameOptions.getRightInfoText(this.players[playerId])\n\t\t\tif (rightInfoText) {\n\t\t\t\tapi.setClientOption(playerId, "RightInfoText", rightInfoText)\n\t\t\t}\n\t\t}\n\t}\n\n\tprivate loadMap(source: MapSource) {\n\t\tconst rect = getSourceRect(source)\n\t\tconst mapDimensions = getDimensions(rect)\n\t\tconst { low: mapLow } = getLowHigh(rect)\n\n\t\tconst { low: playAreaLow, high: playAreaHigh } = getLowHigh(this.gameOptions.playAreaRect)\n\t\tconst generation = ++this.mapLoadGeneration\n\t\tconst isCurrent = () => {\n\t\t\treturn generation === this.mapLoadGeneration\n\t\t}\n\n\t\tfor (let x = 0; x < mapDimensions.l; x += 32) {\n\t\t\tfor (let y = 0; y < mapDimensions.w; y += 32) {\n\t\t\t\tfor (let z = 0; z < mapDimensions.h; z += 32) {\n\t\t\t\t\tconst mapChunkPos: Pos = [mapLow[0] + x, mapLow[1] + y, mapLow[2] + z]\n\t\t\t\t\tconst playAreaChunkPos: Pos = [playAreaLow[0] + x, playAreaLow[1] + y, playAreaLow[2] + z]\n\n\t\t\t\t\tif (source.schematic !== undefined) {\n\t\t\t\t\t\tapi.setChunkAsSchematic(source.schematic, mapChunkPos, playAreaChunkPos)\n\t\t\t\t\t} else {\n\t\t\t\t\t\tforceLoadChunk(mapChunkPos[0], mapChunkPos[1], mapChunkPos[2], () => {\n\t\t\t\t\t\t\tif (isCurrent()) {\n\t\t\t\t\t\t\t\tapi.copyChunk(mapChunkPos, playAreaChunkPos)\n\t\t\t\t\t\t\t}\n\t\t\t\t\t\t})\n\t\t\t\t\t}\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\n\t\t// Replace the rest of the play area with air\n\t\tconst mapEnd: Pos = [playAreaLow[0] + mapDimensions.l, playAreaLow[1] + mapDimensions.w, playAreaLow[2] + mapDimensions.h]\n\t\tclearPlayAreaOutsideSource(playAreaLow, playAreaHigh, mapEnd, isCurrent)\n\t}\n\n\tprivate startGame() {\n\t\tapi.setMaxPlayers(1, this.playersForFullLobby + this.gameOptions.maxSpectators)\n\n\t\tthis.assignTeams()\n\n\t\tthis.map = null\n\t\tif (this.gameOptions.mapVotingEnabled) {\n\t\t\tthis.map = this.mapVoter.chooseMap()\n\t\t\tthis.mapVoter.endMapVoting()\n\t\t}\n\n\t\tif (!this.map) {\n\t\t\tthis.map = getRandomItem(this.gameOptions.maps)\n\t\t}\n\n\t\t// finally: a throw here leaves the game in beforeGame, and a startingRound stuck true\n\t\t// would fade every player in the lobby it resets to\n\t\tthis.startingRound = true\n\t\ttry {\n\t\t\tfor (const playerId in this.players) {\n\t\t\t\tapi.setClientOption(playerId, "middleTextUpper", [])\n\t\t\t\tif (this.players[playerId].team) {\n\t\t\t\t\tthis.players[playerId].startPlaying()\n\t\t\t\t} else {\n\t\t\t\t\tthis.players[playerId].startSpectating()\n\t\t\t\t}\n\t\t\t}\n\n\t\t\tthis.loadMap(this.map.source)\n\n\t\t\tthis.gameStartTime = api.now()\n\t\t\tthis.gamePhase = "inGame"\n\t\t} finally {\n\t\t\tthis.startingRound = false\n\t\t}\n\t\tthis.gameOptions.onStart()\n\t}\n\n\t/**\n\t * Whether spectators should render faded. gamePhase can\'t be read directly: it only flips to\n\t * "inGame" once startGame() has started every player, and the sit-out spectators it makes\n\t * along the way need fading too.\n\t */\n\tspectatorsAreFaded(): boolean {\n\t\treturn this.startingRound || this.gamePhase === "inGame"\n\t}\n\n\tprivate assignTeams() {\n\t\tconst teamCounts = Object.fromEntries(\n\t\t\tthis.gameOptions.teams.map((team) => {\n\t\t\t\treturn [team.name, 0]\n\t\t\t}),\n\t\t) as Record<string, number>\n\t\tconst requestedPlayers: PlayerId[] = []\n\t\tconst unrequestedPlayers: PlayerId[] = []\n\t\tfor (const playerId in this.players) {\n\t\t\tconst player = this.players[playerId]\n\t\t\tif (player.requestedTeam) {\n\t\t\t\trequestedPlayers.push(playerId)\n\t\t\t} else {\n\t\t\t\tunrequestedPlayers.push(playerId)\n\t\t\t}\n\t\t}\n\t\tshuffleArray(unrequestedPlayers)\n\t\tconst playerIds = [...requestedPlayers, ...unrequestedPlayers]\n\t\tfor (const playerId of playerIds) {\n\t\t\tconst player = this.players[playerId]\n\t\t\tif (player.requestedTeam) {\n\t\t\t\tplayer.team = player.requestedTeam\n\t\t\t\tteamCounts[player.requestedTeam.name]++\n\t\t\t\tcontinue\n\t\t\t}\n\t\t\tlet smallestTeamPlayers = Infinity\n\t\t\tlet smallestTeam: TeamInfo | null = null\n\t\t\tfor (const team of this.gameOptions.teams) {\n\t\t\t\tconst numOnTeam = teamCounts[team.name]\n\t\t\t\tif (numOnTeam < smallestTeamPlayers && numOnTeam < team.maxPlayers) {\n\t\t\t\t\tsmallestTeamPlayers = numOnTeam\n\t\t\t\t\tsmallestTeam = team\n\t\t\t\t}\n\t\t\t}\n\t\t\tif (smallestTeam === null) {\n\t\t\t\tcontinue\n\t\t\t}\n\t\t\tthis.players[playerId].team = smallestTeam\n\t\t\tteamCounts[smallestTeam.name]++\n\t\t}\n\t}\n\n\t/**\n\t * Manually sets a team to win the game. Will begin the game reset timer to restart the game.#\n\t * Automatically called when there is only one team left.\n\t * @param winningTeam - The team object that won the game.\n\t */\n\tmakeTeamWin(winningTeam: TeamInfo | null) {\n\t\tif (this.gamePhase !== "inGame") {\n\t\t\treturn\n\t\t}\n\t\tthis.gamePhase = "gameFinished"\n\t\tthis.gameOptions.onFinish(winningTeam)\n\t\tthis.endGameAt = api.now() + this.gameOptions.gameResetInSecs * 1000\n\t}\n\n\tprivate resetGame(restart: boolean) {\n\t\tthis.gamePhase = "beforeGame"\n\t\tthis.startGameAt = Infinity\n\t\tthis.endGameAt = Infinity\n\t\tfor (const playerId in this.players) {\n\t\t\tconst player = this.players[playerId]\n\t\t\tplayer.startSpectating()\n\t\t\tplayer.requestedTeam = null\n\t\t\tif (restart) {\n\t\t\t\tapi.killLifeform(playerId)\n\t\t\t}\n\t\t}\n\t\tapi.setMaxPlayers(this.playersForFullLobby, this.playersForFullLobby + this.gameOptions.maxSpectators)\n\t\tthis.loadMap(this.gameOptions.lobby.source)\n\t\tif (this.gameOptions.lobby.teamPads) {\n\t\t\tthis.placeTeamPads()\n\t\t}\n\t\tthis.setStartGame(this.gameOptions.emptyLobbyStartInSecs)\n\t\tif (this.gameOptions.mapVotingEnabled) {\n\t\t\tthis.mapVoter.createMapVoting()\n\t\t}\n\t}\n\n\tonBlockStandStart(playerId: PlayerId, x: number, y: number, z: number, blockName: BlockName) {\n\t\tif (!this.gameOptions.lobby.teamPads) {\n\t\t\treturn\n\t\t}\n\t\tif (this.gamePhase !== "beforeGame") {\n\t\t\treturn\n\t\t}\n\t\tconst player = this.players[playerId]\n\t\tlet team: TeamInfo | null = null\n\t\tconst { low: playAreaLow, high: playAreaHigh } = getLowHigh(this.gameOptions.playAreaRect)\n\t\tfor (const teamPadName in this.gameOptions.lobby.teamPads) {\n\t\t\tconst teamPadInfo = this.gameOptions.lobby.teamPads[teamPadName]\n\t\t\tconst { low: rectLow, high: rectHigh } = getLowHigh(teamPadInfo.rect)\n\t\t\trectLow[0] += playAreaLow[0]\n\t\t\trectLow[1] += playAreaLow[1]\n\t\t\trectLow[2] += playAreaLow[2]\n\t\t\trectHigh[0] += playAreaLow[0]\n\t\t\trectHigh[1] += playAreaLow[1]\n\t\t\trectHigh[2] += playAreaLow[2]\n\t\t\tif (api.isInsideRect([x, y, z], rectLow, rectHigh)) {\n\t\t\t\tteam = this.gameOptions.teams.find((team) => {\n\t\t\t\t\treturn team.name === teamPadName\n\t\t\t\t})\n\t\t\t\tbreak\n\t\t\t}\n\t\t}\n\t\tif (!team) {\n\t\t\treturn\n\t\t}\n\n\t\tconst oldTeam = player.requestedTeam\n\t\tif (oldTeam === team) {\n\t\t\treturn\n\t\t}\n\n\t\tlet requestCount = 0\n\t\tfor (const playerId in this.players) {\n\t\t\tconst player = this.players[playerId]\n\t\t\tif (player.requestedTeam === team) {\n\t\t\t\trequestCount++\n\t\t\t}\n\t\t}\n\n\t\tif (player.qTextId) {\n\t\t\tapi.removeFromQueue(player.qTextId)\n\t\t}\n\t\tif (requestCount >= team.maxPlayers) {\n\t\t\tif (player.requestedTeam !== team) {\n\t\t\t\tplayer.qTextId = api.queueMiddleTextLower(playerId, style(`${team.name} team is full`, this.messageColours.error), 1000)\n\t\t\t}\n\t\t\t// Unneeded, but nice sanity check\n\t\t\tthis.placeTeamPad(team.name, true)\n\t\t\treturn\n\t\t}\n\n\t\tplayer.requestedTeam = team\n\n\t\tplayer.qTextId = api.queueMiddleTextLower(playerId, style(`${team.name} team selected`, this.messageColours.success), 1000)\n\t\tif (oldTeam !== team) {\n\t\t\tif (oldTeam) {\n\t\t\t\tthis.placeTeamPad(oldTeam.name, false)\n\t\t\t}\n\t\t\tconst isFull = requestCount + 1 >= team.maxPlayers\n\t\t\tthis.placeTeamPad(team.name, isFull)\n\t\t}\n\t}\n\n\tprivate placeTeamPad(teamName: string, full: boolean) {\n\t\tconst { low: playAreaLow } = getLowHigh(this.gameOptions.playAreaRect)\n\t\tconst { rect, emptyBlock, fullBlock } = this.gameOptions.lobby.teamPads[teamName]\n\t\t// Only force load the first chunk - assumes the rest of the chunk is already loaded\n\t\tconst { low: rectLow, high: rectHigh } = getLowHigh(rect)\n\t\tfor (let x = rectLow[0] + playAreaLow[0]; x <= rectHigh[0] + playAreaLow[0]; x += 32) {\n\t\t\tfor (let y = rectLow[1] + playAreaLow[1]; y <= rectHigh[1] + playAreaLow[1]; y += 32) {\n\t\t\t\tfor (let z = rectLow[2] + playAreaLow[2]; z <= rectHigh[2] + playAreaLow[2]; z += 32) {\n\t\t\t\t\tforceLoadChunk(x, y, z, () => {\n\t\t\t\t\t\tconst endX = Math.min(x + 31, rectHigh[0] + playAreaLow[0])\n\t\t\t\t\t\tconst endY = Math.min(y + 31, rectHigh[1] + playAreaLow[1])\n\t\t\t\t\t\tconst endZ = Math.min(z + 31, rectHigh[2] + playAreaLow[2])\n\t\t\t\t\t\tfillBox([x, y, z], [endX, endY, endZ], full ? fullBlock : emptyBlock)\n\t\t\t\t\t})\n\t\t\t\t}\n\t\t\t}\n\t\t}\n\t}\n\n\tprivate placeTeamPads() {\n\t\tfor (const teamName in this.gameOptions.lobby.teamPads) {\n\t\t\tthis.placeTeamPad(teamName, false)\n\t\t}\n\t}\n}\n\n/**\n * Empties the play area outside the pasted source\'s [low, sourceHigh): every chunk of the chunk-aligned [low, high), and the\n * far faces at high, which players may build on too (setCanChangeBlockRect is inclusive). Clears one such chunk block by\n * block and copies it over the rest, as filling every leftover chunk that way could pass World Code\'s init time limit.\n */\nfunction clearPlayAreaOutsideSource(low: Pos, high: Pos, sourceHigh: Pos, isCurrent: () => boolean) {\n\tif (!(low[0] < high[0] && low[1] < high[1] && low[2] < high[2])) {\n\t\treturn\n\t}\n\tfillBox([high[0], low[1], low[2]], [high[0], high[1], high[2]], "Air")\n\tfillBox([low[0], high[1], low[2]], [high[0] - 1, high[1], high[2]], "Air")\n\tfillBox([low[0], low[1], high[2]], [high[0] - 1, high[1] - 1, high[2]], "Air")\n\n\tconst chunks: Pos[] = []\n\tfor (let x = low[0]; x < high[0]; x += 32) {\n\t\tfor (let y = low[1]; y < high[1]; y += 32) {\n\t\t\tfor (let z = low[2]; z < high[2]; z += 32) {\n\t\t\t\tif (x < sourceHigh[0] && y < sourceHigh[1] && z < sourceHigh[2]) {\n\t\t\t\t\tcontinue\n\t\t\t\t}\n\t\t\t\tchunks.push([x, y, z])\n\t\t\t}\n\t\t}\n\t}\n\tif (chunks.length === 0) {\n\t\treturn\n\t}\n\tconst clear = () => {\n\t\tif (!isCurrent()) {\n\t\t\treturn\n\t\t}\n\t\t// copyChunk skips an unloaded source: clear a loaded chunk, or wait for one (copying into an unloaded chunk works)\n\t\tconst emptyChunk = chunks.find((chunk) => {\n\t\t\treturn api.getBlock(chunk[0], chunk[1], chunk[2]) !== "Unloaded"\n\t\t})\n\t\tif (!emptyChunk) {\n\t\t\tsetTimeout(clear, 100)\n\t\t\treturn\n\t\t}\n\t\tfillBox(emptyChunk, [emptyChunk[0] + 31, emptyChunk[1] + 31, emptyChunk[2] + 31], "Air")\n\t\tfor (const chunk of chunks) {\n\t\t\tif (chunk !== emptyChunk) {\n\t\t\t\tapi.copyChunk(emptyChunk, chunk)\n\t\t\t}\n\t\t}\n\t}\n\tclear()\n}\n\nfunction fillBox(pos1: Pos, pos2: Pos, block: BlockName) {\n\t// api.setBlockRect caps at 360 blocks; slice along Z, then Y, then X so each call stays under the cap.\n\tconst maxRectVol = 360\n\tconst {\n\t\tlow: [x1, y1, z1],\n\t\thigh: [x2, y2, z2],\n\t} = getLowHigh([pos1, pos2])\n\tconst zSizeFull = z2 - z1 + 1\n\tconst zStep = Math.min(zSizeFull, maxRectVol)\n\tfor (let z = z1; z <= z2; z += zStep) {\n\t\tconst zEnd = Math.min(z2, z + zStep - 1)\n\t\tconst zSize = zEnd - z + 1\n\t\tconst yStep = Math.max(1, Math.floor(maxRectVol / zSize))\n\t\tfor (let y = y1; y <= y2; y += yStep) {\n\t\t\tconst yEnd = Math.min(y2, y + yStep - 1)\n\t\t\tconst yz = (yEnd - y + 1) * zSize\n\t\t\tconst xStep = Math.max(1, Math.floor(maxRectVol / yz))\n\t\t\tfor (let x = x1; x <= x2; x += xStep) {\n\t\t\t\tconst xEnd = Math.min(x2, x + xStep - 1)\n\t\t\t\tapi.setBlockRect([x, y, z], [xEnd, yEnd, zEnd], block)\n\t\t\t}\n\t\t}\n\t}\n}\n',
@@ -7558,148 +7558,148 @@ export const modules = {
         bundledSource: 'var __defProp = Object.defineProperty;\nvar __getOwnPropDesc = Object.getOwnPropertyDescriptor;\nvar __getOwnPropNames = Object.getOwnPropertyNames;\nvar __hasOwnProp = Object.prototype.hasOwnProperty;\nvar __defNormalProp = (obj, key, value) => key in obj ? __defProp(obj, key, { enumerable: true, configurable: true, writable: true, value }) : obj[key] = value;\nvar __export = (target, all) => {\n  for (var name in all)\n    __defProp(target, name, { get: all[name], enumerable: true });\n};\nvar __copyProps = (to, from, except, desc) => {\n  if (from && typeof from === "object" || typeof from === "function") {\n    for (let key of __getOwnPropNames(from))\n      if (!__hasOwnProp.call(to, key) && key !== except)\n        __defProp(to, key, { get: () => from[key], enumerable: !(desc = __getOwnPropDesc(from, key)) || desc.enumerable });\n  }\n  return to;\n};\nvar __toCommonJS = (mod) => __copyProps(__defProp({}, "__esModule", { value: true }), mod);\nvar __publicField = (obj, key, value) => __defNormalProp(obj, typeof key !== "symbol" ? key + "" : key, value);\n\n// world-code-plugin:index.ts\nvar index_exports = {};\n__export(index_exports, {\n  SessionBasedGame: () => SessionBasedGame2,\n  SessionBasedPlayer: () => SessionBasedPlayer,\n  createGame: () => createGame\n});\nmodule.exports = __toCommonJS(index_exports);\n\n// world-code-plugin:helpers.ts\nfunction style(msg, colour) {\n  return [{ str: msg, style: { colour } }];\n}\nfunction roundOutwardsToChunkBoundary(rect) {\n  const { low, high } = getLowHigh(rect);\n  return [\n    [Math.floor(low[0] / 32) * 32, Math.floor(low[1] / 32) * 32, Math.floor(low[2] / 32) * 32],\n    [Math.ceil(high[0] / 32) * 32, Math.ceil(high[1] / 32) * 32, Math.ceil(high[2] / 32) * 32]\n  ];\n}\nfunction getDimensions(rect) {\n  const [pos1, pos2] = rect;\n  return {\n    l: Math.abs(pos1[0] - pos2[0]),\n    w: Math.abs(pos1[1] - pos2[1]),\n    h: Math.abs(pos1[2] - pos2[2])\n  };\n}\nfunction getLowHigh(rect) {\n  const [pos1, pos2] = rect;\n  return {\n    low: [Math.min(pos1[0], pos2[0]), Math.min(pos1[1], pos2[1]), Math.min(pos1[2], pos2[2])],\n    high: [Math.max(pos1[0], pos2[0]), Math.max(pos1[1], pos2[1]), Math.max(pos1[2], pos2[2])]\n  };\n}\nfunction getSourceRect(source) {\n  if (source.schematic !== void 0) {\n    return roundOutwardsToChunkBoundary([[0, 0, 0], api.getSchematicDimensions(source.schematic)]);\n  }\n  return roundOutwardsToChunkBoundary(source.rect);\n}\nfunction preloadRect(rect) {\n  const { low: mapLow, high: mapHigh } = getLowHigh(rect);\n  for (let x = mapLow[0]; x < mapHigh[0]; x += 32) {\n    for (let y = mapLow[1]; y < mapHigh[1]; y += 32) {\n      for (let z = mapLow[2]; z < mapHigh[2]; z += 32) {\n        api.getBlock(x, y, z);\n      }\n    }\n  }\n}\nfunction numToTwoDigStr(n) {\n  return (n < 10 ? "0" : "") + n;\n}\nfunction displayMs(ms) {\n  const totalS = Math.ceil(ms / 1e3);\n  const hours = Math.floor(totalS / 3600);\n  const min = Math.floor(totalS % 3600 / 60);\n  const sec = Math.floor(totalS % 60);\n  if (hours > 0) {\n    return `${hours}:${numToTwoDigStr(min)}:${numToTwoDigStr(sec)}`;\n  }\n  return `${min}:${numToTwoDigStr(sec)}`;\n}\n\n// world-code-plugin:SessionBasedPlayer.ts\nvar SPECTATOR_OPACITY = 0.5;\nvar SessionBasedPlayer = class {\n  constructor(playerId, game2) {\n    __publicField(this, "playerId", playerId);\n    __publicField(this, "game", game2);\n    __publicField(this, "isSpectating", true);\n    __publicField(this, "team", null);\n    __publicField(this, "requestedTeam", null);\n    __publicField(this, "qTextId", null);\n    api.setPlayerGamemode(this.playerId, "survival");\n    this.startSpectating();\n    this.spawn();\n  }\n  spawn() {\n    const spawnPosition = this.onRespawnRequest();\n    if (spawnPosition) {\n      api.setPosition(this.playerId, spawnPosition);\n    }\n  }\n  /**\n   * Sets the player as playing the game, setting their health, shields, and other settings.\n   * Automatically called at the start of a game for players assigned to a team.\n   */\n  startPlaying() {\n    this.isSpectating = false;\n    const maxHealth = api.getClientOption(this.playerId, "maxHealth");\n    api.setHealth(this.playerId, maxHealth);\n    if (api.getHealth(this.playerId) !== null) {\n      api.setShieldAmount(this.playerId, api.getClientOption(this.playerId, "initialShield"));\n    }\n    api.setClientOptions(this.playerId, {\n      initialHealth: maxHealth,\n      creative: false,\n      canAltAction: true,\n      canChange: false,\n      useFullInventory: true,\n      cantBreakError: "",\n      cantBuildError: [{ str: { translationKey: "general:cantBuildHere" } }],\n      canPickUpItems: true,\n      autoRespawn: true,\n      secsToRespawn: 5,\n      respawnButtonText: "sessionBasedGame:spectate",\n      usePlayAgainButton: true\n    });\n    this.updateOtherEntitySettings(false);\n    api.setCanChangeBlockRect(this.playerId, ...this.game.gameOptions.playAreaRect);\n    if (this.team) {\n      api.setTargetedPlayerSettingForEveryone(this.playerId, "killfeedColour", this.team.colour, true);\n      api.setTargetedPlayerSettingForEveryone(this.playerId, "colorInLobbyLeaderboard", this.team.colour, true);\n    }\n    this.spawn();\n  }\n  /**\n   * Sets the player as spectating the game, resetting their health, shields, and other settings.\n   * Automatically called at the start of a game for players not assigned to a team.\n   * Call this function to turn a player into a spectator (for example, once they die).\n   */\n  startSpectating() {\n    this.isSpectating = true;\n    this.team = null;\n    const isBeforeGame = this.game.gamePhase === "beforeGame";\n    api.setClientOptions(this.playerId, {\n      creative: !isBeforeGame,\n      useFullInventory: false,\n      canAltAction: isBeforeGame,\n      canChange: false,\n      cantBreakError: [\n        { str: { translationKey: "sessionBasedGame:cantChangeBlocksWhileSpectating" }, style: { colour: this.game.messageColours.error } }\n      ],\n      cantBuildError: [\n        { str: { translationKey: "sessionBasedGame:cantChangeBlocksWhileSpectating" }, style: { colour: this.game.messageColours.error } }\n      ],\n      canPickUpItems: true,\n      autoRespawn: false,\n      secsToRespawn: 3,\n      respawnButtonText: isBeforeGame ? "general:respawn" : "sessionBasedGame:spectate",\n      usePlayAgainButton: true\n    });\n    api.setEveryoneSettingForPlayer(this.playerId, "canSee", true);\n    this.updateOtherEntitySettings(true);\n    api.resetCanChangeBlockRect(this.playerId, ...this.game.gameOptions.playAreaRect);\n    for (const effect of api.getEffects(this.playerId)) {\n      api.removeEffect(this.playerId, effect);\n    }\n    api.clearInventory(this.playerId);\n    this.game.checkWin();\n  }\n  updateOtherEntitySettings(isSpectating) {\n    const fadeSpectators = this.game.spectatorsAreFaded();\n    for (const player of this.game.getPlayers()) {\n      const canAttack = !isSpectating && !player.isSpectating && (this.playerId === player.playerId || this.team !== player.team);\n      api.setOtherEntitySetting(this.playerId, player.playerId, "canAttack", canAttack);\n      api.setOtherEntitySetting(player.playerId, this.playerId, "canAttack", canAttack);\n      api.setOtherEntitySetting(this.playerId, player.playerId, "canSee", isSpectating || !player.isSpectating);\n      api.setOtherEntitySetting(player.playerId, this.playerId, "canSee", player.isSpectating || !isSpectating);\n      api.setOtherEntitySetting(player.playerId, this.playerId, "opacity", fadeSpectators && isSpectating ? SPECTATOR_OPACITY : 1);\n      if (player.playerId !== this.playerId && fadeSpectators && player.isSpectating) {\n        api.setOtherEntitySetting(this.playerId, player.playerId, "opacity", SPECTATOR_OPACITY);\n      }\n    }\n  }\n  onMessage() {\n    if (this.game.gamePhase === "beforeGame") {\n      return void 0;\n    }\n    const team = this.team;\n    if (!team) {\n      return [\n        style("[", this.game.messageColours.info),\n        style({ translationKey: "sessionBasedGame:spectator" }, this.game.messageColours.info),\n        style("]", this.game.messageColours.info)\n      ];\n    }\n    return [style("[", team.colour), style(team.name, team.colour), style("]", team.colour)];\n  }\n  onRespawnRequest() {\n    let spawnArea;\n    if (this.team && this.game.map?.teams[this.team.name]) {\n      spawnArea = this.game.map.teams[this.team.name];\n    } else if (this.game.gameOptions.lobby) {\n      spawnArea = this.game.gameOptions.lobby;\n    } else {\n      return void 0;\n    }\n    const { spawn, spawnFacing } = spawnArea;\n    const { low: playAreaLow } = getLowHigh(this.game.gameOptions.playAreaRect);\n    const playAreaSpawn = [playAreaLow[0] + spawn[0] + 0.5, playAreaLow[1] + spawn[1] + 0.5, playAreaLow[2] + spawn[2] + 0.5];\n    api.setVelocity(this.playerId, 0, 0, 0);\n    api.setCameraDirection(this.playerId, spawnFacing);\n    return playAreaSpawn;\n  }\n  /**\n   * Gets the position of the player relative to the play area.\n   * @returns The position of the player relative to the play area.\n   */\n  getPositionInPlayArea() {\n    const { low: playAreaLow } = getLowHigh(this.game.gameOptions.playAreaRect);\n    const position = api.getPosition(this.playerId);\n    return [position[0] - playAreaLow[0], position[1] - playAreaLow[1], position[2] - playAreaLow[2]];\n  }\n};\n\n// world-code-plugin:MapVoter.ts\nvar import_helpers2 = require("@plugins/helpers");\nvar MAP_VOTING_CATEGORY = "__SBG_MAP_VOTING__";\nvar MAP_VOTING_ITEM_PREFIX = "__SBG_MAP_";\nvar MAP_OPTION_COUNT = 4;\nvar MapVoter = class {\n  constructor(maps, players) {\n    __publicField(this, "maps", maps);\n    __publicField(this, "players", players);\n    __publicField(this, "possibleMapOptions", []);\n    __publicField(this, "mapVotes", {});\n    __publicField(this, "mapVotingActive", false);\n  }\n  createMapVoting() {\n    if (this.mapVotingActive) {\n      return;\n    }\n    this.mapVotingActive = true;\n    api.configureShopCategory(MAP_VOTING_CATEGORY, {\n      customTitle: "Map Voting",\n      sortPriority: 0.5\n    });\n    for (const map of this.possibleMapOptions) {\n      api.deleteShopItem(MAP_VOTING_CATEGORY, `${MAP_VOTING_ITEM_PREFIX}${map.name}`);\n    }\n    const possibleOptions = this.maps.slice();\n    (0, import_helpers2.shuffleArray)(possibleOptions);\n    this.possibleMapOptions = possibleOptions.slice(0, MAP_OPTION_COUNT);\n    for (const map of this.possibleMapOptions) {\n      api.createShopItem(MAP_VOTING_CATEGORY, `${MAP_VOTING_ITEM_PREFIX}${map.name}`, {\n        image: map.icon,\n        customTitle: map.name,\n        canBuy: true,\n        buyButtonText: "Votes: 0"\n      });\n    }\n    (0, import_helpers2.setTimeout)(() => {\n      for (const playerId in this.players) {\n        api.openShop(playerId, false, MAP_VOTING_CATEGORY);\n      }\n    }, 100);\n  }\n  onMapVote(playerId, categoryKey, shopItemKey) {\n    if (categoryKey !== MAP_VOTING_CATEGORY) {\n      return;\n    }\n    if (!this.mapVotingActive) {\n      return;\n    }\n    if (!shopItemKey.startsWith(MAP_VOTING_ITEM_PREFIX)) {\n      return;\n    }\n    const mapName = shopItemKey.replace(MAP_VOTING_ITEM_PREFIX, "");\n    if (!this.possibleMapOptions.some((map) => {\n      return map.name === mapName;\n    })) {\n      return;\n    }\n    const hadVotedBefore = !!this.mapVotes[playerId];\n    this.mapVotes[playerId] = mapName;\n    this.updateMapVotingForPlayer(playerId);\n    this.updateMapCountsForEveryone();\n    if (!hadVotedBefore) {\n      api.openShop(playerId, true);\n    }\n  }\n  onPlayerJoin(playerId) {\n    if (!this.mapVotingActive) {\n      return;\n    }\n    this.updateMapVotingForPlayer(playerId);\n    (0, import_helpers2.setTimeout)(\n      () => {\n        api.openShop(playerId, false, MAP_VOTING_CATEGORY);\n      },\n      100,\n      playerId\n    );\n  }\n  onPlayerLeave(playerId) {\n    if (!this.mapVotingActive) {\n      return;\n    }\n    delete this.mapVotes[playerId];\n    this.updateMapCountsForEveryone();\n  }\n  updateMapCountsForEveryone() {\n    for (const map of this.possibleMapOptions) {\n      const votes = Object.values(this.mapVotes).filter((v) => {\n        return v === map.name;\n      }).length;\n      api.updateShopItem(MAP_VOTING_CATEGORY, `${MAP_VOTING_ITEM_PREFIX}${map.name}`, {\n        buyButtonText: `Votes: ${votes}`\n      });\n    }\n  }\n  updateMapVotingForPlayer(playerId) {\n    api.configureShopCategoryForPlayer(playerId, MAP_VOTING_CATEGORY, {\n      redDot: !this.mapVotes[playerId]\n    });\n    for (const map of this.possibleMapOptions) {\n      api.updateShopItemForPlayer(playerId, MAP_VOTING_CATEGORY, `${MAP_VOTING_ITEM_PREFIX}${map.name}`, {\n        canBuy: this.mapVotes[playerId] !== map.name,\n        isSelected: this.mapVotes[playerId] === map.name\n      });\n    }\n  }\n  endMapVoting() {\n    if (!this.mapVotingActive) {\n      return;\n    }\n    this.mapVotingActive = false;\n    for (const map of this.possibleMapOptions) {\n      api.deleteShopItem(MAP_VOTING_CATEGORY, `${MAP_VOTING_ITEM_PREFIX}${map.name}`);\n    }\n    this.possibleMapOptions = [];\n    this.mapVotes = {};\n  }\n  chooseMap() {\n    if (!this.mapVotingActive) {\n      return null;\n    }\n    const votedPlayers = Object.keys(this.mapVotes);\n    if (votedPlayers.length === 0) {\n      return (0, import_helpers2.getRandomItem)(this.possibleMapOptions);\n    }\n    const randomPlayer = (0, import_helpers2.getRandomItem)(votedPlayers);\n    const choice = this.mapVotes[randomPlayer];\n    return this.maps.find((map) => {\n      return map.name === choice;\n    });\n  }\n};\n\n// world-code-plugin:SessionBasedGame.ts\nvar import_helpers4 = require("@plugins/helpers");\nvar SessionBasedGame2 = class {\n  constructor(gameOptions) {\n    __publicField(this, "gameOptions", gameOptions);\n    __publicField(this, "gamePhase", "beforeGame");\n    __publicField(this, "startingRound", false);\n    __publicField(this, "players", {});\n    __publicField(this, "map", null);\n    __publicField(this, "gameStartTime", 0);\n    __publicField(this, "startGameAt", Infinity);\n    __publicField(this, "endGameAt", Infinity);\n    __publicField(this, "mapVoter");\n    /** Bumped by each loadMap, so a paste or clear still waiting on a chunk to load can\'t overwrite the next map */\n    __publicField(this, "mapLoadGeneration", 0);\n    __publicField(this, "messageColours", {\n      error: "#ff0000",\n      success: "#00ff00",\n      info: "#ffffff"\n    });\n    this.mapVoter = new MapVoter(this.gameOptions.maps, this.players);\n    this.resetGame(false);\n    (0, import_helpers4.setInterval)(() => {\n      this.sendRightInfoText();\n    }, 1e3);\n  }\n  get playersForFullLobby() {\n    return this.gameOptions.teams.reduce((a, b) => {\n      return a + b.maxPlayers;\n    }, 0);\n  }\n  get playerCount() {\n    return Object.keys(this.players).length;\n  }\n  /**\n   * Gets the player object for a given player ID.\n   * @param playerId The player ID to get the player for\n   */\n  getPlayer(playerId) {\n    return this.players[playerId];\n  }\n  /**\n   * Gets all the players in the game, including spectators.\n   * @returns An iterator of all the players in the game.\n   */\n  *getPlayers() {\n    for (const playerId in this.players) {\n      yield this.players[playerId];\n    }\n  }\n  getStartingInText() {\n    if (this.gamePhase !== "beforeGame") {\n      return [];\n    }\n    const timeLeft = this.startGameAt - api.now();\n    if (timeLeft < 0) {\n      return [];\n    }\n    return [\n      ...style({ translationKey: "sessionBasedGame:startingIn" }, this.messageColours.info),\n      " ",\n      ...style(`${displayMs(timeLeft)}`, timeLeft < 1e4 ? this.messageColours.success : this.messageColours.info)\n    ];\n  }\n  /**\n   * Gives all players coloured armour based on their team name. Spectators will get black armour.\n   * If their team name is not a valid colour, they will be skipped.\n   */\n  giveColouredArmourToEveryone() {\n    for (const playerId in this.players) {\n      const player = this.players[playerId];\n      const prefix = player.team ? player.team.name : "Black";\n      try {\n        api.setItemSlot(playerId, 46, `${prefix} Wood Helmet`);\n        api.setItemSlot(playerId, 47, `${prefix} Wood Chestplate`);\n        api.setItemSlot(playerId, 48, `${prefix} Wood Gauntlets`);\n        api.setItemSlot(playerId, 49, `${prefix} Wood Leggings`);\n        api.setItemSlot(playerId, 50, `${prefix} Wood Boots`);\n      } catch (e) {\n        api.log(`Error giving coloured armour to player ${playerId}: ${e}`);\n      }\n    }\n  }\n  onPlayerJoin(playerId) {\n    this.players[playerId] = new this.gameOptions.playerConstructor(playerId, this);\n    this.mapVoter.onPlayerJoin(playerId);\n    this.updateTimeTillStart();\n  }\n  onPlayerLeave(playerId) {\n    if (!this.players[playerId]) {\n      return;\n    }\n    if (this.gamePhase === "beforeGame") {\n      const requestedTeam = this.players[playerId].requestedTeam;\n      if (requestedTeam) {\n        this.placeTeamPad(requestedTeam.name, false);\n      }\n    }\n    delete this.players[playerId];\n    this.checkWin();\n    this.mapVoter.onPlayerLeave(playerId);\n  }\n  onPlayerDie(playerId) {\n    this.checkWin();\n  }\n  checkWin() {\n    if (this.gamePhase !== "inGame") {\n      return;\n    }\n    const teamsAlive = this.getTeamsAlive();\n    if (teamsAlive.length === 1) {\n      this.makeTeamWin(teamsAlive[0]);\n    }\n  }\n  onPlayerChat(playerId, message) {\n    return this.players[playerId].onMessage();\n  }\n  onPlayerBoughtShopItem(playerId, categoryKey, itemKey) {\n    this.mapVoter.onMapVote(playerId, categoryKey, itemKey);\n  }\n  /**\n   * A match\'s spectators may not hit mobs: each new mob turns every player\'s canAttack on for it, so the spectator\'s own\n   * canAttack settings can\'t stop them. Lobby players, who also carry isSpectating, still may.\n   */\n  onPlayerDamagingMob(playerId) {\n    if (this.gamePhase !== "beforeGame" && this.players[playerId]?.isSpectating) {\n      return "preventDamage";\n    }\n    return void 0;\n  }\n  tick() {\n    this.checkGameTransition();\n  }\n  getTeamsAlive() {\n    const teamsAlive = [];\n    for (const playerId in this.players) {\n      const player = this.players[playerId];\n      if (player.team && !teamsAlive.includes(player.team)) {\n        teamsAlive.push(player.team);\n      }\n    }\n    return teamsAlive;\n  }\n  updateTimeTillStart() {\n    if (this.gamePhase === "beforeGame" && this.playerCount >= this.playersForFullLobby) {\n      this.setStartGame(this.gameOptions.fullLobbyStartInSecs);\n    }\n  }\n  setStartGame(startInSecs) {\n    const newStartAt = api.now() + startInSecs * 1e3;\n    this.startGameAt = Math.min(this.startGameAt, newStartAt);\n    api.broadcastMessage(style(`Starting in ${startInSecs}s...`, this.messageColours.info));\n  }\n  checkGameTransition() {\n    if (this.gamePhase === "beforeGame") {\n      const timeLeft = this.startGameAt - api.now();\n      if (timeLeft < 0) {\n        if (this.playerCount < 2) {\n          api.broadcastMessage(style("Not enough players to start game", this.messageColours.error));\n          this.startGameAt = Infinity;\n          this.setStartGame(this.gameOptions.emptyLobbyStartInSecs);\n        } else {\n          this.startGame();\n        }\n        return;\n      } else if (timeLeft < 5e3) {\n        const secsLeft = Math.ceil(timeLeft / 1e3);\n        for (const playerId in this.players) {\n          api.setClientOption(playerId, "middleTextUpper", style(`Game starts in ${secsLeft} seconds`, this.messageColours.info));\n        }\n      } else {\n        for (const playerId in this.players) {\n          api.setClientOption(playerId, "middleTextUpper", []);\n        }\n      }\n    }\n    if (this.gamePhase === "gameFinished") {\n      const timeLeft = this.endGameAt - api.now();\n      if (timeLeft < 0) {\n        this.resetGame(true);\n      } else if (timeLeft < 5e3) {\n        const secsLeft = Math.ceil(timeLeft / 1e3);\n        for (const playerId in this.players) {\n          api.setClientOption(playerId, "middleTextUpper", style(`Game ends in ${secsLeft} seconds`, this.messageColours.info));\n        }\n      }\n    }\n  }\n  sendRightInfoText() {\n    for (const playerId in this.players) {\n      const rightInfoText = this.gameOptions.getRightInfoText(this.players[playerId]);\n      if (rightInfoText) {\n        api.setClientOption(playerId, "RightInfoText", rightInfoText);\n      }\n    }\n  }\n  loadMap(source) {\n    const rect = getSourceRect(source);\n    const mapDimensions = getDimensions(rect);\n    const { low: mapLow } = getLowHigh(rect);\n    const { low: playAreaLow, high: playAreaHigh } = getLowHigh(this.gameOptions.playAreaRect);\n    const generation = ++this.mapLoadGeneration;\n    const isCurrent = () => {\n      return generation === this.mapLoadGeneration;\n    };\n    for (let x = 0; x < mapDimensions.l; x += 32) {\n      for (let y = 0; y < mapDimensions.w; y += 32) {\n        for (let z = 0; z < mapDimensions.h; z += 32) {\n          const mapChunkPos = [mapLow[0] + x, mapLow[1] + y, mapLow[2] + z];\n          const playAreaChunkPos = [playAreaLow[0] + x, playAreaLow[1] + y, playAreaLow[2] + z];\n          if (source.schematic !== void 0) {\n            api.setChunkAsSchematic(source.schematic, mapChunkPos, playAreaChunkPos);\n          } else {\n            (0, import_helpers4.forceLoadChunk)(mapChunkPos[0], mapChunkPos[1], mapChunkPos[2], () => {\n              if (isCurrent()) {\n                api.copyChunk(mapChunkPos, playAreaChunkPos);\n              }\n            });\n          }\n        }\n      }\n    }\n    const mapEnd = [playAreaLow[0] + mapDimensions.l, playAreaLow[1] + mapDimensions.w, playAreaLow[2] + mapDimensions.h];\n    clearPlayAreaOutsideSource(playAreaLow, playAreaHigh, mapEnd, isCurrent);\n  }\n  startGame() {\n    api.setMaxPlayers(1, this.playersForFullLobby + this.gameOptions.maxSpectators);\n    this.assignTeams();\n    this.map = null;\n    if (this.gameOptions.mapVotingEnabled) {\n      this.map = this.mapVoter.chooseMap();\n      this.mapVoter.endMapVoting();\n    }\n    if (!this.map) {\n      this.map = (0, import_helpers4.getRandomItem)(this.gameOptions.maps);\n    }\n    this.startingRound = true;\n    try {\n      for (const playerId in this.players) {\n        api.setClientOption(playerId, "middleTextUpper", []);\n        if (this.players[playerId].team) {\n          this.players[playerId].startPlaying();\n        } else {\n          this.players[playerId].startSpectating();\n        }\n      }\n      this.loadMap(this.map.source);\n      this.gameStartTime = api.now();\n      this.gamePhase = "inGame";\n    } finally {\n      this.startingRound = false;\n    }\n    this.gameOptions.onStart();\n  }\n  /**\n   * Whether spectators should render faded. gamePhase can\'t be read directly: it only flips to\n   * "inGame" once startGame() has started every player, and the sit-out spectators it makes\n   * along the way need fading too.\n   */\n  spectatorsAreFaded() {\n    return this.startingRound || this.gamePhase === "inGame";\n  }\n  assignTeams() {\n    const teamCounts = Object.fromEntries(\n      this.gameOptions.teams.map((team) => {\n        return [team.name, 0];\n      })\n    );\n    const requestedPlayers = [];\n    const unrequestedPlayers = [];\n    for (const playerId in this.players) {\n      const player = this.players[playerId];\n      if (player.requestedTeam) {\n        requestedPlayers.push(playerId);\n      } else {\n        unrequestedPlayers.push(playerId);\n      }\n    }\n    (0, import_helpers4.shuffleArray)(unrequestedPlayers);\n    const playerIds = [...requestedPlayers, ...unrequestedPlayers];\n    for (const playerId of playerIds) {\n      const player = this.players[playerId];\n      if (player.requestedTeam) {\n        player.team = player.requestedTeam;\n        teamCounts[player.requestedTeam.name]++;\n        continue;\n      }\n      let smallestTeamPlayers = Infinity;\n      let smallestTeam = null;\n      for (const team of this.gameOptions.teams) {\n        const numOnTeam = teamCounts[team.name];\n        if (numOnTeam < smallestTeamPlayers && numOnTeam < team.maxPlayers) {\n          smallestTeamPlayers = numOnTeam;\n          smallestTeam = team;\n        }\n      }\n      if (smallestTeam === null) {\n        continue;\n      }\n      this.players[playerId].team = smallestTeam;\n      teamCounts[smallestTeam.name]++;\n    }\n  }\n  /**\n   * Manually sets a team to win the game. Will begin the game reset timer to restart the game.#\n   * Automatically called when there is only one team left.\n   * @param winningTeam - The team object that won the game.\n   */\n  makeTeamWin(winningTeam) {\n    if (this.gamePhase !== "inGame") {\n      return;\n    }\n    this.gamePhase = "gameFinished";\n    this.gameOptions.onFinish(winningTeam);\n    this.endGameAt = api.now() + this.gameOptions.gameResetInSecs * 1e3;\n  }\n  resetGame(restart) {\n    this.gamePhase = "beforeGame";\n    this.startGameAt = Infinity;\n    this.endGameAt = Infinity;\n    for (const playerId in this.players) {\n      const player = this.players[playerId];\n      player.startSpectating();\n      player.requestedTeam = null;\n      if (restart) {\n        api.killLifeform(playerId);\n      }\n    }\n    api.setMaxPlayers(this.playersForFullLobby, this.playersForFullLobby + this.gameOptions.maxSpectators);\n    this.loadMap(this.gameOptions.lobby.source);\n    if (this.gameOptions.lobby.teamPads) {\n      this.placeTeamPads();\n    }\n    this.setStartGame(this.gameOptions.emptyLobbyStartInSecs);\n    if (this.gameOptions.mapVotingEnabled) {\n      this.mapVoter.createMapVoting();\n    }\n  }\n  onBlockStandStart(playerId, x, y, z, blockName) {\n    if (!this.gameOptions.lobby.teamPads) {\n      return;\n    }\n    if (this.gamePhase !== "beforeGame") {\n      return;\n    }\n    const player = this.players[playerId];\n    let team = null;\n    const { low: playAreaLow, high: playAreaHigh } = getLowHigh(this.gameOptions.playAreaRect);\n    for (const teamPadName in this.gameOptions.lobby.teamPads) {\n      const teamPadInfo = this.gameOptions.lobby.teamPads[teamPadName];\n      const { low: rectLow, high: rectHigh } = getLowHigh(teamPadInfo.rect);\n      rectLow[0] += playAreaLow[0];\n      rectLow[1] += playAreaLow[1];\n      rectLow[2] += playAreaLow[2];\n      rectHigh[0] += playAreaLow[0];\n      rectHigh[1] += playAreaLow[1];\n      rectHigh[2] += playAreaLow[2];\n      if (api.isInsideRect([x, y, z], rectLow, rectHigh)) {\n        team = this.gameOptions.teams.find((team2) => {\n          return team2.name === teamPadName;\n        });\n        break;\n      }\n    }\n    if (!team) {\n      return;\n    }\n    const oldTeam = player.requestedTeam;\n    if (oldTeam === team) {\n      return;\n    }\n    let requestCount = 0;\n    for (const playerId2 in this.players) {\n      const player2 = this.players[playerId2];\n      if (player2.requestedTeam === team) {\n        requestCount++;\n      }\n    }\n    if (player.qTextId) {\n      api.removeFromQueue(player.qTextId);\n    }\n    if (requestCount >= team.maxPlayers) {\n      if (player.requestedTeam !== team) {\n        player.qTextId = api.queueMiddleTextLower(playerId, style(`${team.name} team is full`, this.messageColours.error), 1e3);\n      }\n      this.placeTeamPad(team.name, true);\n      return;\n    }\n    player.requestedTeam = team;\n    player.qTextId = api.queueMiddleTextLower(playerId, style(`${team.name} team selected`, this.messageColours.success), 1e3);\n    if (oldTeam !== team) {\n      if (oldTeam) {\n        this.placeTeamPad(oldTeam.name, false);\n      }\n      const isFull = requestCount + 1 >= team.maxPlayers;\n      this.placeTeamPad(team.name, isFull);\n    }\n  }\n  placeTeamPad(teamName, full) {\n    const { low: playAreaLow } = getLowHigh(this.gameOptions.playAreaRect);\n    const { rect, emptyBlock, fullBlock } = this.gameOptions.lobby.teamPads[teamName];\n    const { low: rectLow, high: rectHigh } = getLowHigh(rect);\n    for (let x = rectLow[0] + playAreaLow[0]; x <= rectHigh[0] + playAreaLow[0]; x += 32) {\n      for (let y = rectLow[1] + playAreaLow[1]; y <= rectHigh[1] + playAreaLow[1]; y += 32) {\n        for (let z = rectLow[2] + playAreaLow[2]; z <= rectHigh[2] + playAreaLow[2]; z += 32) {\n          (0, import_helpers4.forceLoadChunk)(x, y, z, () => {\n            const endX = Math.min(x + 31, rectHigh[0] + playAreaLow[0]);\n            const endY = Math.min(y + 31, rectHigh[1] + playAreaLow[1]);\n            const endZ = Math.min(z + 31, rectHigh[2] + playAreaLow[2]);\n            fillBox([x, y, z], [endX, endY, endZ], full ? fullBlock : emptyBlock);\n          });\n        }\n      }\n    }\n  }\n  placeTeamPads() {\n    for (const teamName in this.gameOptions.lobby.teamPads) {\n      this.placeTeamPad(teamName, false);\n    }\n  }\n};\nfunction clearPlayAreaOutsideSource(low, high, sourceHigh, isCurrent) {\n  if (!(low[0] < high[0] && low[1] < high[1] && low[2] < high[2])) {\n    return;\n  }\n  fillBox([high[0], low[1], low[2]], [high[0], high[1], high[2]], "Air");\n  fillBox([low[0], high[1], low[2]], [high[0] - 1, high[1], high[2]], "Air");\n  fillBox([low[0], low[1], high[2]], [high[0] - 1, high[1] - 1, high[2]], "Air");\n  const chunks = [];\n  for (let x = low[0]; x < high[0]; x += 32) {\n    for (let y = low[1]; y < high[1]; y += 32) {\n      for (let z = low[2]; z < high[2]; z += 32) {\n        if (x < sourceHigh[0] && y < sourceHigh[1] && z < sourceHigh[2]) {\n          continue;\n        }\n        chunks.push([x, y, z]);\n      }\n    }\n  }\n  if (chunks.length === 0) {\n    return;\n  }\n  const clear = () => {\n    if (!isCurrent()) {\n      return;\n    }\n    const emptyChunk = chunks.find((chunk) => {\n      return api.getBlock(chunk[0], chunk[1], chunk[2]) !== "Unloaded";\n    });\n    if (!emptyChunk) {\n      (0, import_helpers4.setTimeout)(clear, 100);\n      return;\n    }\n    fillBox(emptyChunk, [emptyChunk[0] + 31, emptyChunk[1] + 31, emptyChunk[2] + 31], "Air");\n    for (const chunk of chunks) {\n      if (chunk !== emptyChunk) {\n        api.copyChunk(emptyChunk, chunk);\n      }\n    }\n  };\n  clear();\n}\nfunction fillBox(pos1, pos2, block) {\n  const maxRectVol = 360;\n  const {\n    low: [x1, y1, z1],\n    high: [x2, y2, z2]\n  } = getLowHigh([pos1, pos2]);\n  const zSizeFull = z2 - z1 + 1;\n  const zStep = Math.min(zSizeFull, maxRectVol);\n  for (let z = z1; z <= z2; z += zStep) {\n    const zEnd = Math.min(z2, z + zStep - 1);\n    const zSize = zEnd - z + 1;\n    const yStep = Math.max(1, Math.floor(maxRectVol / zSize));\n    for (let y = y1; y <= y2; y += yStep) {\n      const yEnd = Math.min(y2, y + yStep - 1);\n      const yz = (yEnd - y + 1) * zSize;\n      const xStep = Math.max(1, Math.floor(maxRectVol / yz));\n      for (let x = x1; x <= x2; x += xStep) {\n        const xEnd = Math.min(x2, x + xStep - 1);\n        api.setBlockRect([x, y, z], [xEnd, yEnd, zEnd], block);\n      }\n    }\n  }\n}\n\n// world-code-plugin:index.ts\nvar game = null;\nonPlayerJoin = (playerId) => {\n  game?.onPlayerJoin(playerId);\n};\nonPlayerLeave = (playerId) => {\n  game?.onPlayerLeave(playerId);\n};\ntick = () => {\n  game?.tick();\n};\nonPlayerChat = (playerId, message) => {\n  return game?.onPlayerChat(playerId, message);\n};\nonMobKilledPlayer = (mobId, playerId) => {\n  game?.onPlayerDie(playerId);\n};\nonPlayerKilledOtherPlayer = (killerId, victimId) => {\n  game?.onPlayerDie(victimId);\n};\nonRespawnRequest = (playerId) => {\n  return game?.getPlayer(playerId)?.onRespawnRequest();\n};\nonPlayerDamagingMob = (playerId) => {\n  return game?.onPlayerDamagingMob(playerId);\n};\nonPlayerBoughtShopItem = (playerId, categoryKey, itemKey) => {\n  game?.onPlayerBoughtShopItem(playerId, categoryKey, itemKey);\n};\nonBlockStandStart = (playerId, x, y, z, blockName) => {\n  game?.onBlockStandStart(playerId, x, y, z, blockName);\n};\nfunction createGame(opts) {\n  if (game) {\n    throw new Error("Game already setup");\n  }\n  if (opts.maps.length === 0) {\n    throw new Error("No maps provided");\n  }\n  if (opts.teams.length < 2) {\n    throw new Error(`At least 2 teams are required (got ${opts.teams.length})`);\n  }\n  for (const team of opts.teams) {\n    if (team.maxPlayers < 1) {\n      throw new Error(`Team ${team.name} max players must be at least 1`);\n    }\n  }\n  opts.playAreaRect = roundOutwardsToChunkBoundary(opts.playAreaRect);\n  const playAreaDimensions = getDimensions(opts.playAreaRect);\n  preloadRect(opts.playAreaRect);\n  const newMaps = [];\n  for (const map of opts.maps) {\n    const newMap = {\n      ...map,\n      source: map.source.schematic !== void 0 ? map.source : { ...map.source, rect: roundOutwardsToChunkBoundary(map.source.rect) }\n    };\n    const mapDimensions = getDimensions(getSourceRect(newMap.source));\n    if (mapDimensions.l > playAreaDimensions.l || mapDimensions.w > playAreaDimensions.w || mapDimensions.h > playAreaDimensions.h) {\n      throw new Error(`Map ${map.name} is too large for play area`);\n    }\n    if (newMap.source.schematic === void 0) {\n      preloadRect(newMap.source.rect);\n    }\n    newMaps.push(newMap);\n  }\n  opts.maps = newMaps;\n  opts.lobby = {\n    ...opts.lobby,\n    source: opts.lobby.source.schematic !== void 0 ? opts.lobby.source : { ...opts.lobby.source, rect: roundOutwardsToChunkBoundary(opts.lobby.source.rect) }\n  };\n  const lobbyDimensions = getDimensions(getSourceRect(opts.lobby.source));\n  if (lobbyDimensions.l > playAreaDimensions.l || lobbyDimensions.w > playAreaDimensions.w || lobbyDimensions.h > playAreaDimensions.h) {\n    throw new Error(`Lobby is too large for play area`);\n  }\n  if (opts.lobby.source.schematic === void 0) {\n    preloadRect(opts.lobby.source.rect);\n  }\n  const newGame = new SessionBasedGame2({\n    ...defaultSessionBasedGameSetupOptions,\n    ...opts\n  });\n  game = newGame;\n  return newGame;\n}\nvar defaultSessionBasedGameSetupOptions = {\n  maxSpectators: 10,\n  emptyLobbyStartInSecs: 60,\n  fullLobbyStartInSecs: 10,\n  gameResetInSecs: 10,\n  mapVotingEnabled: false,\n  onStart: () => {\n    api.broadcastMessage(style("Game started", game?.messageColours.success));\n  },\n  onFinish: (winningTeam) => {\n    api.broadcastMessage(style(`${winningTeam.name} won the game`, winningTeam.colour));\n  },\n  getRightInfoText: (player) => {\n    return game?.getStartingInText();\n  },\n  playerConstructor: SessionBasedPlayer\n};\n',
         types: 'import * as _bloxd from \'@bloxd\';\nimport { PlayerId, CustomTextStyling, BlockName, ChatTags, Pos, RecursiveReadonly } from \'@bloxd\';\n\ndeclare class SessionBasedGame<TeamInfo extends BaseTeamInfo, MapInfo extends BaseMapInfo<TeamInfo>, Player extends SessionBasedPlayer<TeamInfo, MapInfo>> {\n    readonly gameOptions: Required<SessionBasedGameSetupOptions<TeamInfo, MapInfo, Player>>;\n    gamePhase: "beforeGame" | "inGame" | "gameFinished";\n    private startingRound;\n    private players;\n    map: MapInfo | null;\n    private gameStartTime;\n    private startGameAt;\n    private endGameAt;\n    private mapVoter;\n    /** Bumped by each loadMap, so a paste or clear still waiting on a chunk to load can\'t overwrite the next map */\n    private mapLoadGeneration;\n    messageColours: {\n        error: string;\n        success: string;\n        info: string;\n    };\n    private get playersForFullLobby();\n    private get playerCount();\n    constructor(gameOptions: Required<SessionBasedGameSetupOptions<TeamInfo, MapInfo, Player>>);\n    /**\n     * Gets the player object for a given player ID.\n     * @param playerId The player ID to get the player for\n     */\n    getPlayer(playerId: PlayerId): Player;\n    /**\n     * Gets all the players in the game, including spectators.\n     * @returns An iterator of all the players in the game.\n     */\n    getPlayers(): Generator<Player>;\n    getStartingInText(): string | CustomTextStyling;\n    /**\n     * Gives all players coloured armour based on their team name. Spectators will get black armour.\n     * If their team name is not a valid colour, they will be skipped.\n     */\n    giveColouredArmourToEveryone(): void;\n    onPlayerJoin(playerId: PlayerId): void;\n    onPlayerLeave(playerId: PlayerId): void;\n    onPlayerDie(playerId: PlayerId): void;\n    checkWin(): void;\n    onPlayerChat(playerId: PlayerId, message: string): _bloxd.ChatTags;\n    onPlayerBoughtShopItem(playerId: PlayerId, categoryKey: string, itemKey: string): void;\n    /**\n     * A match\'s spectators may not hit mobs: each new mob turns every player\'s canAttack on for it, so the spectator\'s own\n     * canAttack settings can\'t stop them. Lobby players, who also carry isSpectating, still may.\n     */\n    onPlayerDamagingMob(playerId: PlayerId): "preventDamage" | undefined;\n    tick(): void;\n    private getTeamsAlive;\n    private updateTimeTillStart;\n    private setStartGame;\n    private checkGameTransition;\n    private sendRightInfoText;\n    private loadMap;\n    private startGame;\n    /**\n     * Whether spectators should render faded. gamePhase can\'t be read directly: it only flips to\n     * "inGame" once startGame() has started every player, and the sit-out spectators it makes\n     * along the way need fading too.\n     */\n    spectatorsAreFaded(): boolean;\n    private assignTeams;\n    /**\n     * Manually sets a team to win the game. Will begin the game reset timer to restart the game.#\n     * Automatically called when there is only one team left.\n     * @param winningTeam - The team object that won the game.\n     */\n    makeTeamWin(winningTeam: TeamInfo | null): void;\n    private resetGame;\n    onBlockStandStart(playerId: PlayerId, x: number, y: number, z: number, blockName: BlockName): void;\n    private placeTeamPad;\n    private placeTeamPads;\n}\n\ndeclare class SessionBasedPlayer<TeamInfo extends BaseTeamInfo, MapInfo extends BaseMapInfo<TeamInfo>> {\n    readonly playerId: PlayerId;\n    readonly game: SessionBasedGame<TeamInfo, MapInfo, SessionBasedPlayer<TeamInfo, MapInfo>>;\n    isSpectating: boolean;\n    team: TeamInfo | null;\n    requestedTeam: TeamInfo | null;\n    qTextId: string | null;\n    constructor(playerId: PlayerId, game: SessionBasedGame<TeamInfo, MapInfo, SessionBasedPlayer<TeamInfo, MapInfo>>);\n    private spawn;\n    /**\n     * Sets the player as playing the game, setting their health, shields, and other settings.\n     * Automatically called at the start of a game for players assigned to a team.\n     */\n    startPlaying(): void;\n    /**\n     * Sets the player as spectating the game, resetting their health, shields, and other settings.\n     * Automatically called at the start of a game for players not assigned to a team.\n     * Call this function to turn a player into a spectator (for example, once they die).\n     */\n    startSpectating(): void;\n    private updateOtherEntitySettings;\n    onMessage(): ChatTags;\n    onRespawnRequest(): Pos | undefined;\n    /**\n     * Gets the position of the player relative to the play area.\n     * @returns The position of the player relative to the play area.\n     */\n    getPositionInPlayArea(): Pos;\n}\n\ntype BaseTeamInfo = RecursiveReadonly<{\n    name: string;\n    maxPlayers: number;\n    colour: string;\n}>;\n/** A world rectangle (rounded outwards to chunk boundaries), or a project schematic path. */\ntype MapSource = RecursiveReadonly<{\n    rect: [Pos, Pos];\n    schematic?: never;\n} | {\n    schematic: string;\n    rect?: never;\n}>;\ntype BaseMapInfo<TeamInfo extends BaseTeamInfo> = RecursiveReadonly<{\n    /** The name of the map */\n    name: string;\n    /** The icon of the map - used in the Map Voting Shop UI */\n    icon: string;\n    source: MapSource;\n}> & {\n    readonly teams: Record<TeamInfo["name"], RecursiveReadonly<{\n        spawn: Pos;\n        spawnFacing: Pos;\n    }>>;\n};\ntype Constructor<T> = new (...args: any[]) => T;\ntype TeamPadInfo = RecursiveReadonly<{\n    rect: [Pos, Pos];\n    emptyBlock: BlockName;\n    fullBlock: BlockName;\n}>;\ntype SessionBasedGameSetupOptions<TeamInfo extends BaseTeamInfo, MapInfo extends BaseMapInfo<TeamInfo>, Player extends SessionBasedPlayer<TeamInfo, MapInfo>> = {\n    teams: readonly TeamInfo[];\n    maps: readonly MapInfo[];\n    /** Lobby area information */\n    lobby: RecursiveReadonly<{\n        source: MapSource;\n        spawn: Pos;\n        spawnFacing: Pos;\n    }> & {\n        /** Block coordinates representing the start and the end of the team pads. Offset from the lowest corner of the map (after rounding outwards). If not provided, team choosing will be disabled. */\n        teamPads?: Record<TeamInfo["name"], TeamPadInfo>;\n    };\n    /** Block coordinates representing the start and the end of the play area. These will be rounded outwards to the nearest chunk boundary */\n    playAreaRect: readonly [Pos, Pos];\n    /** Maximum number of spectators allowed in the game */\n    maxSpectators?: number;\n    /** The number of seconds to wait before resetting the game after the game finishes */\n    emptyLobbyStartInSecs?: number;\n    /** The number of seconds to wait before starting the game when the lobby is full */\n    fullLobbyStartInSecs?: number;\n    /** The number of seconds to wait before resetting the game after the game finishes */\n    gameResetInSecs?: number;\n    /** Enable Map Voting - If enabled, players will be able to vote for the next map to play. */\n    mapVotingEnabled?: boolean;\n    /** Function to call when the game starts */\n    onStart?: () => void;\n    /** Function to call when the game finishes */\n    onFinish?: (winningTeam: TeamInfo) => void;\n    /** Function to get the RightInfoText for a player */\n    getRightInfoText?: (player: SessionBasedPlayer<TeamInfo, MapInfo>) => string | CustomTextStyling | null;\n    /** The constructor for the player class. This should be a class that extends SessionBasedPlayer */\n    playerConstructor?: Constructor<Player>;\n};\n\n/**\n * Create a new SessionBasedGame.\n * @param opts - The options for the game.\n * @param opts.teams - The teams for the game. This should include the team name, max players for this team, and hex colour.\n * @param opts.maps - The maps for the game. This should include the map name, source rectangle or schematic path, and the spawn positions for each team.\n * @param opts.lobby - The lobby area. This should include the source rectangle or schematic path, spawn info, and team pads for team choosing.\n * @param opts.playAreaRect - The play area rectangle. These will be rounded outwards to the nearest chunk boundary\n * @param opts.maxSpectators - The maximum number of spectators allowed in the game.\n * @param opts.emptyLobbyStartInSecs - The number of seconds to wait for the game to start when the lobby isn\'t full yet.\n * @param opts.fullLobbyStartInSecs - The number of seconds to wait for the game to start when the lobby is full.\n * @param opts.gameResetInSecs - The number of seconds to wait before resetting the game after the game finishes.\n * @param opts.mapVotingEnabled - Whether to enable map voting.\n * @param opts.onStart - The function to call when the game starts.\n * @param opts.onFinish - The function to call when the game finishes.\n * @param opts.getRightInfoText - The function to call to get the RightInfoText for the game.\n * @param opts.playerConstructor - The constructor for the player class. This should be a class that extends SessionBasedPlayer\n * @returns The game instance\n */\ndeclare function createGame<TeamInfo extends BaseTeamInfo, MapInfo extends BaseMapInfo<TeamInfo>, Player extends SessionBasedPlayer<TeamInfo, MapInfo>>(opts: SessionBasedGameSetupOptions<TeamInfo, MapInfo, Player>): SessionBasedGame<TeamInfo, MapInfo, Player>;\n\nexport { SessionBasedGame, SessionBasedPlayer, createGame };\nexport type { BaseMapInfo, BaseTeamInfo, MapSource, SessionBasedGameSetupOptions };\n'
       },
-      vh = {
+      VK = {
         debug: {
           name: "debug",
           specifier: "@plugins/debug",
           sourceVfsPath: "/node_modules/@plugins/debug/index.ts",
           typesVfsPath: "/node_modules/@plugins/debug/index.d.ts",
-          files: xh.files,
-          dependencies: xh.dependencies,
-          bundledSource: xh.bundledSource,
-          types: xh.types
+          files: pK.files,
+          dependencies: pK.dependencies,
+          bundledSource: pK.bundledSource,
+          types: pK.types
         },
         dialogue: {
           name: "dialogue",
           specifier: "@plugins/dialogue",
           sourceVfsPath: "/node_modules/@plugins/dialogue/index.ts",
           typesVfsPath: "/node_modules/@plugins/dialogue/index.d.ts",
-          files: Vh.files,
-          dependencies: Vh.dependencies,
-          bundledSource: Vh.bundledSource,
-          types: Vh.types
+          files: aK.files,
+          dependencies: aK.dependencies,
+          bundledSource: aK.bundledSource,
+          types: aK.types
         },
         helpers: {
           name: "helpers",
           specifier: "@plugins/helpers",
           sourceVfsPath: "/node_modules/@plugins/helpers/index.ts",
           typesVfsPath: "/node_modules/@plugins/helpers/index.d.ts",
-          files: kh.files,
-          dependencies: kh.dependencies,
-          bundledSource: kh.bundledSource,
-          types: kh.types
+          files: AK.files,
+          dependencies: AK.dependencies,
+          bundledSource: AK.bundledSource,
+          types: AK.types
         },
         sessionBasedGame: {
           name: "sessionBasedGame",
           specifier: "@plugins/sessionBasedGame",
           sourceVfsPath: "/node_modules/@plugins/sessionBasedGame/index.ts",
           typesVfsPath: "/node_modules/@plugins/sessionBasedGame/index.d.ts",
-          files: Oh.files,
-          dependencies: Oh.dependencies,
-          bundledSource: Oh.bundledSource,
-          types: Oh.types
+          files: XK.files,
+          dependencies: XK.dependencies,
+          bundledSource: XK.bundledSource,
+          types: XK.types
         }
       };
 
-    function Zh(hh) {
-      const bh = [],
-        Bh = new Set,
-        xh = hh => {
-          if (Bh.has(hh)) return;
-          const Vh = vh[hh];
-          if (Vh) {
-            Bh.add(hh);
-            for (const hh of Vh.dependencies) xh(hh);
-            bh.push(hh)
+    function rK(KK) {
+      const wK = [],
+        iK = new Set,
+        pK = KK => {
+          if (iK.has(KK)) return;
+          const aK = VK[KK];
+          if (aK) {
+            iK.add(KK);
+            for (const KK of aK.dependencies) pK(KK);
+            wK.push(KK)
           }
         };
-      for (const Vh of hh) xh(Vh);
-      return bh
+      for (const aK of KK) pK(aK);
+      return wK
     }
   },
-  42986: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      b: () => Zh,
-      d: () => vh,
-      g: () => Oh,
-      h: () => kh,
-      l: () => Rh,
-      p: () => nh,
-      r: () => Hh,
-      s: () => Th,
-      v: () => Wh
+  42973: (KK, wK, iK) => {
+    iK.d(wK, {
+      e: () => rK,
+      i: () => VK,
+      l: () => XK,
+      m: () => AK,
+      q: () => QK,
+      t: () => WK,
+      u: () => jK,
+      x: () => sK,
+      z: () => vK
     });
-    var xh = Bh(747);
-    const Vh = ["quickjs", "ses"];
+    var pK = iK(722);
+    const aK = ["quickjs", "ses"];
 
-    function kh(hh) {
-      return Vh.includes(hh)
+    function AK(KK) {
+      return aK.includes(KK)
     }
 
-    function Oh(hh) {
-      return hh === xh.h || hh === xh.l
+    function XK(KK) {
+      return KK === pK.d || KK === pK.e
     }
 
-    function vh(hh, bh) {
-      return hh === xh.h && bh === xh.l || hh === xh.l && bh === xh.h
+    function VK(KK, wK) {
+      return KK === pK.d && wK === pK.e || KK === pK.e && wK === pK.d
     }
 
-    function Zh(hh) {
-      const bh = xh.l in hh,
-        Bh = xh.h in hh;
-      return bh && Bh ? null : bh ? xh.l : Bh ? xh.h : null
+    function rK(KK) {
+      const wK = pK.e in KK,
+        iK = pK.d in KK;
+      return wK && iK ? null : wK ? pK.e : iK ? pK.d : null
     }
 
-    function Rh(hh, bh, Bh) {
-      const xh = `${bh}/`;
-      return hh.filter((hh => hh.startsWith(xh))).map((hh => [hh, `${Bh}/${hh.slice(xh.length)}`]))
+    function QK(KK, wK, iK) {
+      const pK = `${wK}/`;
+      return KK.filter((KK => KK.startsWith(pK))).map((KK => [KK, `${iK}/${KK.slice(pK.length)}`]))
     }
 
-    function nh(hh, bh) {
-      let Bh = 0;
-      for (const [xh, Vh] of Object.entries(hh)) xh !== bh && (Bh += Vh.length);
-      return Bh
+    function WK(KK, wK) {
+      let iK = 0;
+      for (const [pK, aK] of Object.entries(KK)) pK !== wK && (iK += aK.length);
+      return iK
     }
-    const oh = "@plugins/";
+    const UK = "@plugins/";
 
-    function Wh(hh) {
-      return `${oh}${hh}`
-    }
-
-    function Th(hh, bh) {
-      return `/node_modules/@plugins/${hh}/${bh}`
+    function vK(KK) {
+      return `${UK}${KK}`
     }
 
-    function Hh(hh) {
-      if (!hh.startsWith(oh)) return null;
-      const bh = hh.slice(oh.length);
-      return function(hh) {
-        return /^[a-zA-Z][a-zA-Z0-9_-]*$/.test(hh)
-      }(bh) ? bh : null
+    function sK(KK, wK) {
+      return `/node_modules/@plugins/${KK}/${wK}`
+    }
+
+    function jK(KK) {
+      if (!KK.startsWith(UK)) return null;
+      const wK = KK.slice(UK.length);
+      return function(KK) {
+        return /^[a-zA-Z][a-zA-Z0-9_-]*$/.test(KK)
+      }(wK) ? wK : null
     }
   },
-  42991: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      b: () => vh,
-      f: () => Vh,
-      j: () => Oh,
-      k: () => Zh,
-      m: () => kh
+  42981: (KK, wK, iK) => {
+    iK.d(wK, {
+      b: () => VK,
+      d: () => aK,
+      e: () => XK,
+      i: () => rK,
+      j: () => AK
     });
-    var xh = Bh(4860);
-    const Vh = 5,
-      kh = "[SCHEMATIC]",
-      Oh = 1024e4;
+    var pK = iK(4988);
+    const aK = 5,
+      AK = "[SCHEMATIC]",
+      XK = 1024e4;
 
-    function vh(hh) {
-      return hh.endsWith(".bloxdschem") && (0, xh.u)(hh.slice(0, -11) + ".ts") && hh.length <= 64
+    function VK(KK) {
+      return KK.endsWith(".bloxdschem") && (0, pK.p)(KK.slice(0, -11) + ".ts") && KK.length <= 64
     }
 
-    function Zh(hh) {
-      return Object.fromEntries(Object.keys(hh).map((hh => [hh, kh])))
+    function rK(KK) {
+      return Object.fromEntries(Object.keys(KK).map((KK => [KK, AK])))
     }
   },
-  42807: () => {}
+  42797: () => {}
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const KK in modules) Object.freeze(modules[KK]);

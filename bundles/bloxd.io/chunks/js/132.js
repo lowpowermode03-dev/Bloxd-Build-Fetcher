@@ -1,80 +1,80 @@
 export const id = 132;
 export const ids = [132];
 export const modules = {
-  10657: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      A: () => Oh,
-      d: () => oh,
-      e: () => fh,
-      f: () => Wh,
-      i: () => vh,
-      l: () => Rh,
-      n: () => nh,
-      q: () => Th,
-      u: () => Xh,
-      y: () => th
+  10973: (KK, wK, iK) => {
+    iK.d(wK, {
+      d: () => UK,
+      g: () => RK,
+      h: () => vK,
+      i: () => VK,
+      m: () => QK,
+      q: () => WK,
+      r: () => sK,
+      u: () => cK,
+      x: () => tK,
+      y: () => XK
     });
-    var xh = Bh(133),
-      Vh = Bh(7659);
-    const kh = 4;
+    var pK = iK(146),
+      aK = iK(7886);
+    const AK = 4;
 
-    function Oh(hh) {
-      return Math.min(hh.winners.length, kh)
+    function XK(KK) {
+      return Math.min(KK.winners.length, AK)
     }
 
-    function vh(hh, bh) {
-      var Bh;
-      let Vh = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
-      const kh = new Set(hh.winnerIndices),
-        Oh = new Set(hh.svpIndices),
-        vh = hh.players.map(((Bh, vh) => {
-          var Zh;
+    function VK(KK, wK) {
+      var iK;
+      let aK = arguments.length > 2 && void 0 !== arguments[2] ? arguments[2] : null;
+      const AK = new Set(KK.winnerIndices),
+        XK = new Set(KK.svpIndices),
+        VK = KK.players.map(((iK, VK) => {
+          var rK;
           return {
-            ...Bh,
-            index: vh,
-            isLocal: null !== bh && Bh.id === bh,
-            isViewer: null !== Vh && Vh !== bh && Bh.id === Vh,
-            won: kh.has(vh),
-            isMvp: hh.mvpIndex === vh,
-            isSvp: Oh.has(vh),
-            colour: hh.teams && null !== Bh.team && null !== (Zh = (0, xh.db)(Bh.team)) && void 0 !== Zh ? Zh : null
+            ...iK,
+            index: VK,
+            isLocal: null !== wK && iK.id === wK,
+            isViewer: null !== aK && aK !== wK && iK.id === aK,
+            won: AK.has(VK),
+            isMvp: KK.mvpIndex === VK,
+            isSvp: XK.has(VK),
+            colour: KK.teams && null !== iK.team && null !== (rK = (0, pK.db)(iK.team)) && void 0 !== rK ? rK : null
           }
         })),
-        Rh = null !== (Bh = vh.find((hh => hh.isLocal))) && void 0 !== Bh ? Bh : null,
-        nh = hh.teams ? function(hh) {
-          const bh = new Map;
-          for (const xh of hh) {
-            var Bh;
-            const hh = null !== (Bh = xh.team) && void 0 !== Bh ? Bh : "";
-            let Vh = bh.get(hh);
-            void 0 === Vh && (Vh = {
-              team: hh,
-              colour: xh.colour,
+        QK = null !== (iK = VK.find((KK => KK.isLocal))) && void 0 !== iK ? iK : null,
+        WK = KK.teams ? function(KK) {
+          const wK = new Map;
+          for (const pK of KK) {
+            var iK;
+            const KK = null !== (iK = pK.team) && void 0 !== iK ? iK : "";
+            let aK = wK.get(KK);
+            void 0 === aK && (aK = {
+              team: KK,
+              colour: pK.colour,
               won: !1,
               rows: []
-            }, bh.set(hh, Vh)), Vh.won ||= xh.won, Vh.rows.push(xh)
+            }, wK.set(KK, aK)), aK.won ||= pK.won, aK.rows.push(pK)
           }
-          return [...bh.values()]
-        }(vh) : [{
+          return [...wK.values()]
+        }(VK) : [{
           team: "",
           colour: null,
           won: !1,
-          rows: vh
+          rows: VK
         }];
       return {
-        report: hh,
-        result: Zh(hh, Rh),
-        rows: vh,
-        local: Rh,
-        groups: nh,
-        winners: vh.filter((hh => hh.won && !0 !== hh.left)),
-        winningGroup: hh.teams ? nh.find((hh => hh.won)) : void 0,
-        advanced: Hh(hh, vh)
+        report: KK,
+        result: rK(KK, QK),
+        rows: VK,
+        local: QK,
+        groups: WK,
+        winners: VK.filter((KK => KK.won && !0 !== KK.left)),
+        winningGroup: KK.teams ? WK.find((KK => KK.won)) : void 0,
+        advanced: jK(KK, VK)
       }
     }
 
-    function Zh(hh, bh) {
-      switch (hh.outcome) {
+    function rK(KK, wK) {
+      switch (KK.outcome) {
         case "coop":
           return "coop";
         case "draw":
@@ -82,514 +82,514 @@ export const modules = {
         case "noWinner":
           return "over";
         case "teamWin":
-          return null === bh ? "over" : bh.won ? "victory" : "defeat"
+          return null === wK ? "over" : wK.won ? "victory" : "defeat"
       }
     }
 
-    function Rh(hh) {
-      return hh.players.some((hh => null !== hh.place))
+    function QK(KK) {
+      return KK.players.some((KK => null !== KK.place))
     }
 
-    function nh(hh) {
-      var bh;
-      return !0 === hh.left ? hh.index + 1 : null !== (bh = hh.place) && void 0 !== bh ? bh : hh.index + 1
+    function WK(KK) {
+      var wK;
+      return !0 === KK.left ? KK.index + 1 : null !== (wK = KK.place) && void 0 !== wK ? wK : KK.index + 1
     }
-    const oh = {
+    const UK = {
       ids: [],
       byId: {},
       localId: null
     };
 
-    function Wh(hh, bh) {
-      var Bh, xh;
-      const kh = null === (Bh = bh[hh.id]) || void 0 === Bh ? void 0 : Bh.cosmetics;
-      return kh ? Object.entries((0, Vh.m)(kh)) : null !== (xh = hh.cosmetics) && void 0 !== xh ? xh : []
+    function vK(KK, wK) {
+      var iK, pK;
+      const AK = null === (iK = wK[KK.id]) || void 0 === iK ? void 0 : iK.cosmetics;
+      return AK ? Object.entries((0, aK.n)(AK)) : null !== (pK = KK.cosmetics) && void 0 !== pK ? pK : []
     }
 
-    function Th(hh, bh) {
-      var Bh;
-      const xh = null === (Bh = bh[hh.id]) || void 0 === Bh ? void 0 : Bh.cosmetics;
-      return xh || (void 0 !== hh.cosmetics ? Object.fromEntries(hh.cosmetics) : void 0)
+    function sK(KK, wK) {
+      var iK;
+      const pK = null === (iK = wK[KK.id]) || void 0 === iK ? void 0 : iK.cosmetics;
+      return pK || (void 0 !== KK.cosmetics ? Object.fromEntries(KK.cosmetics) : void 0)
     }
 
-    function Hh(hh, bh) {
-      return hh.advanced.map((hh => ({
-        ...hh,
-        columns: hh.columns.filter((hh => bh.some((bh => {
-          var Bh;
-          return 0 !== (null !== (Bh = bh.stats[hh.key]) && void 0 !== Bh ? Bh : 0)
+    function jK(KK, wK) {
+      return KK.advanced.map((KK => ({
+        ...KK,
+        columns: KK.columns.filter((KK => wK.some((wK => {
+          var iK;
+          return 0 !== (null !== (iK = wK.stats[KK.key]) && void 0 !== iK ? iK : 0)
         }))))
-      }))).filter((hh => hh.columns.length > 0))
+      }))).filter((KK => KK.columns.length > 0))
     }
 
-    function th(hh) {
-      var bh;
-      const Bh = null === (bh = hh.winningGroup) || void 0 === bh ? void 0 : bh.rows;
-      return hh.groups.every((hh => 1 === hh.rows.length)) && 1 === (null === Bh || void 0 === Bh ? void 0 : Bh.length) && !0 !== Bh[0].left ? Bh[0] : void 0
+    function tK(KK) {
+      var wK;
+      const iK = null === (wK = KK.winningGroup) || void 0 === wK ? void 0 : wK.rows;
+      return KK.groups.every((KK => 1 === KK.rows.length)) && 1 === (null === iK || void 0 === iK ? void 0 : iK.length) && !0 !== iK[0].left ? iK[0] : void 0
     }
-    const fh = 3e3;
+    const RK = 3e3;
 
-    function Xh(hh) {
-      return "coop" !== hh.outcome
+    function cK(KK) {
+      return "coop" !== KK.outcome
     }
   },
-  10673: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => Zh,
-      f: () => Rh
+  10979: (KK, wK, iK) => {
+    iK.d(wK, {
+      d: () => rK,
+      h: () => QK
     });
-    var xh = Bh(8428);
-    const Vh = "#35436e",
-      kh = 3,
-      Oh = "#35436e",
-      vh = 4.5;
+    var pK = iK(8677);
+    const aK = "#35436e",
+      AK = 3,
+      XK = "#35436e",
+      VK = 4.5;
 
-    function Zh(hh) {
-      return nh(hh, Vh, kh)
+    function rK(KK) {
+      return WK(KK, aK, AK)
     }
 
-    function Rh(hh) {
-      return nh(hh, Oh, vh)
+    function QK(KK) {
+      return WK(KK, XK, VK)
     }
 
-    function nh(hh, bh, Bh) {
-      const Vh = oh((0, xh.e)(bh)),
-        kh = hh => {
-          return bh = oh(hh), xh = Vh, (Math.max(bh, xh) + .05) / (Math.min(bh, xh) + .05) >= Bh;
-          var bh, xh
+    function WK(KK, wK, iK) {
+      const aK = UK((0, pK.c)(wK)),
+        AK = KK => {
+          return wK = UK(KK), pK = aK, (Math.max(wK, pK) + .05) / (Math.min(wK, pK) + .05) >= iK;
+          var wK, pK
         },
-        Oh = (0, xh.e)(hh);
-      if (kh(Oh)) return hh;
-      for (let vh = 5; vh < 100; vh += 5) {
-        const hh = (0, xh.e)((0, xh.f)(Oh.map((hh => hh + (255 - hh) * vh / 100))));
-        if (kh(hh)) return (0, xh.f)(hh)
+        XK = (0, pK.c)(KK);
+      if (AK(XK)) return KK;
+      for (let VK = 5; VK < 100; VK += 5) {
+        const KK = (0, pK.c)((0, pK.f)(XK.map((KK => KK + (255 - KK) * VK / 100))));
+        if (AK(KK)) return (0, pK.f)(KK)
       }
       return "#ffffff"
     }
 
-    function oh(hh) {
-      const [bh, Bh, xh] = hh.map((hh => {
-        const bh = hh / 255;
-        return bh <= .03928 ? bh / 12.92 : ((bh + .055) / 1.055) ** 2.4
+    function UK(KK) {
+      const [wK, iK, pK] = KK.map((KK => {
+        const wK = KK / 255;
+        return wK <= .03928 ? wK / 12.92 : ((wK + .055) / 1.055) ** 2.4
       }));
-      return .2126 * bh + .7152 * Bh + .0722 * xh
+      return .2126 * wK + .7152 * iK + .0722 * pK
     }
   },
-  10770: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      f: () => oh,
-      e: () => Wh
+  11087: (KK, wK, iK) => {
+    iK.d(wK, {
+      d: () => UK,
+      b: () => vK
     });
-    var xh = Bh(1326),
-      Vh = Bh.n(xh),
-      kh = Bh(7724),
-      Oh = Bh(7726),
-      vh = Bh(1467),
-      Zh = Bh(1924),
-      Rh = Bh(7526),
-      nh = Bh(1364);
+    var pK = iK(1340),
+      aK = iK.n(pK),
+      AK = iK(7949),
+      XK = iK(7958),
+      VK = iK(1496),
+      rK = iK(1974),
+      QK = iK(7725),
+      WK = iK(1368);
 
-    function oh(hh) {
+    function UK(KK) {
       let {
-        title: bh,
-        owner: Bh,
-        goBack: xh,
-        children: oh
-      } = hh;
+        title: wK,
+        owner: iK,
+        goBack: pK,
+        children: UK
+      } = KK;
       const {
-        t: Wh
-      } = (0, vh.D)();
-      return (0, Rh.c)(xh), (0, nh.jsxs)("div", {
-        className: Vh()("MatchListPage", (0, kh.o)()),
-        children: [(0, nh.jsx)("div", {
+        t: vK
+      } = (0, VK.C)();
+      return (0, QK.c)(pK), (0, WK.jsxs)("div", {
+        className: aK()("MatchListPage", (0, AK.o)()),
+        children: [(0, WK.jsx)("div", {
           className: "MatchListPageBackground",
-          children: (0, nh.jsx)("div", {
+          children: (0, WK.jsx)("div", {
             className: "MatchListPageBackgroundTexture",
             style: {
-              backgroundImage: `url(${Oh})`
+              backgroundImage: `url(${XK})`
             }
           })
-        }), (0, nh.jsx)("div", {
+        }), (0, WK.jsx)("div", {
           className: "MatchListPageHeader",
-          children: (0, nh.jsx)(Zh.b, {
-            onClick: xh,
-            children: Wh("general:back")
+          children: (0, WK.jsx)(rK.b, {
+            onClick: pK,
+            children: vK("general:back")
           })
-        }), (0, nh.jsxs)("div", {
+        }), (0, WK.jsxs)("div", {
           className: "MatchListPageBody",
-          children: [(0, nh.jsxs)("h1", {
+          children: [(0, WK.jsxs)("h1", {
             className: "MatchListPageTitle FullyFancyText",
-            children: [bh, null !== Bh && (0, nh.jsx)("span", {
+            children: [wK, null !== iK && (0, WK.jsx)("span", {
               className: "MatchListPageOwner SmallTextLight",
-              children: Bh
+              children: iK
             })]
-          }), oh]
+          }), UK]
         })]
       })
     }
 
-    function Wh(hh) {
+    function vK(KK) {
       let {
-        children: bh
-      } = hh;
-      return (0, nh.jsx)("div", {
+        children: wK
+      } = KK;
+      return (0, WK.jsx)("div", {
         className: "MatchListPageMessage",
-        children: bh
+        children: wK
       })
     }
   },
-  10782: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => Th,
-      h: () => th,
-      l: () => Hh
+  11111: (KK, wK, iK) => {
+    iK.d(wK, {
+      e: () => sK,
+      f: () => tK,
+      j: () => jK
     });
-    Bh(10645);
-    var xh = Bh(52),
-      Vh = Bh(10764),
-      kh = Bh(1467),
-      Oh = Bh(1804),
-      vh = Bh(1950),
-      Zh = Bh(1924),
-      Rh = Bh(1835),
-      nh = Bh(10744),
-      oh = Bh(10738),
-      Wh = Bh(1364);
+    iK(10956);
+    var pK = iK(59),
+      aK = iK(11079),
+      AK = iK(1496),
+      XK = iK(1854),
+      VK = iK(2004),
+      rK = iK(1974),
+      QK = iK(1884),
+      WK = iK(11062),
+      UK = iK(11053),
+      vK = iK(1368);
 
-    function Th(hh) {
+    function sK(KK) {
       let {
-        clips: bh,
-        saver: Bh,
-        goTo: Oh,
-        openFullList: Zh
-      } = hh;
+        clips: wK,
+        saver: iK,
+        goTo: XK,
+        openFullList: rK
+      } = KK;
       const {
-        t: Rh
-      } = (0, kh.D)(), [nh, oh] = (0, xh.useState)(!1), Th = Hh(bh);
-      if (0 === Th.length) return null;
-      const fh = Th.length > Vh.e && !nh;
-      return (0, Wh.jsxs)("div", {
+        t: QK
+      } = (0, AK.C)(), [WK, UK] = (0, pK.useState)(!1), sK = jK(wK);
+      if (0 === sK.length) return null;
+      const RK = sK.length > aK.e && !WK;
+      return (0, vK.jsxs)("div", {
         className: "ProfileMatchList PlayerProfileSavedMatches",
-        children: [(0, Wh.jsx)("div", {
+        children: [(0, vK.jsx)("div", {
           className: "ProfileMatchListTitle SmallTextBold",
-          children: Rh("matchHistory:savedMatches")
-        }), (0, Wh.jsx)(th, {
-          clips: fh ? Th.slice(0, Vh.e) : Th,
-          saver: Bh,
-          goTo: Oh
-        }), fh && (0, Wh.jsx)("button", {
+          children: QK("matchHistory:savedMatches")
+        }), (0, vK.jsx)(tK, {
+          clips: RK ? sK.slice(0, aK.e) : sK,
+          saver: iK,
+          goTo: XK
+        }), RK && (0, vK.jsx)("button", {
           type: "button",
           className: "ProfileMatchListSeeMore SmallTextBold",
           onClick: () => {
-            null === Zh ? oh(!0) : Zh()
+            null === rK ? UK(!0) : rK()
           },
-          ...(0, vh.getAnalyticsClickAttributes)({
+          ...(0, VK.getAnalyticsClickAttributes)({
             id: "profile.saved_matches_see_more"
           }),
-          children: Rh("matchHistory:seeMore")
+          children: QK("matchHistory:seeMore")
         })]
       })
     }
 
-    function Hh(hh) {
+    function jK(KK) {
       const {
-        removed: bh
-      } = (0, nh.n)();
-      return hh.filter((hh => !bh.has(hh.key)))
+        removed: wK
+      } = (0, WK.l)();
+      return KK.filter((KK => !wK.has(KK.key)))
     }
 
-    function th(hh) {
+    function tK(KK) {
       let {
-        clips: bh,
-        saver: Bh,
-        goTo: Vh
-      } = hh;
+        clips: wK,
+        saver: iK,
+        goTo: aK
+      } = KK;
       const {
-        t: Th,
-        selectedLanguage: Hh
-      } = (0, kh.D)(), [th, fh] = (0, xh.useState)(new Set), [Xh] = (0, xh.useState)(Date.now), Kh = (0, kh.p)(Hh.code, "homePage:profileTimeAgo");
-      return (0, Wh.jsx)("div", {
+        t: sK,
+        selectedLanguage: jK
+      } = (0, AK.C)(), [tK, RK] = (0, pK.useState)(new Set), [cK] = (0, pK.useState)(Date.now), PK = (0, AK.m)(jK.code, "homePage:profileTimeAgo");
+      return (0, vK.jsx)("div", {
         className: "MatchHistoryRows",
-        children: bh.map((hh => {
-          const bh = (0, oh.u)(hh.game);
-          return (0, Wh.jsxs)("div", {
+        children: wK.map((KK => {
+          const wK = (0, UK.w)(KK.game);
+          return (0, vK.jsxs)("div", {
             className: "SavedMatchRow",
-            children: [(0, Wh.jsxs)("button", {
+            children: [(0, vK.jsxs)("button", {
               type: "button",
               className: "MatchHistoryRow Result-none",
               onClick: () => {
-                Vh((0, oh.D)(hh.key, hh.game))
+                aK((0, UK.G)(KK.key, KK.game))
               },
-              ...(0, vh.getAnalyticsClickAttributes)({
+              ...(0, VK.getAnalyticsClickAttributes)({
                 id: "profile.watch_saved_match",
-                value: hh.game
+                value: KK.game
               }),
-              children: [(0, Wh.jsx)(Rh.b, {
+              children: [(0, vK.jsx)(QK.b, {
                 name: "play",
                 className: "SavedMatchRowPlay"
-              }), (0, Wh.jsxs)("span", {
+              }), (0, vK.jsxs)("span", {
                 className: "MatchHistoryRowMain",
-                children: [(0, Wh.jsx)("span", {
+                children: [(0, vK.jsx)("span", {
                   className: "MatchHistoryRowTop",
-                  children: null === bh ? hh.game : Th(bh)
-                }), (0, Wh.jsx)("span", {
+                  children: null === wK ? KK.game : sK(wK)
+                }), (0, vK.jsx)("span", {
                   className: "MatchHistoryRowInfo SmallTextLight",
-                  children: Th("homePage:profileTimeAgo", {
-                    time: (0, oh.F)(Kh, hh.at, Xh)
+                  children: sK("homePage:profileTimeAgo", {
+                    time: (0, UK.K)(PK, KK.at, cK)
                   })
                 })]
-              }), (0, Wh.jsx)("span", {
+              }), (0, vK.jsx)("span", {
                 className: "VisuallyHidden",
-                children: Th("matchHistory:watch")
+                children: sK("matchHistory:watch")
               })]
-            }), null !== Bh && (0, Wh.jsx)(Zh.R, {
+            }), null !== iK && (0, vK.jsx)(rK.R, {
               className: "SavedMatchRowRemove",
-              ariaLabel: Th("matchHistory:removeSaved"),
-              title: Th("matchHistory:removeSaved"),
+              ariaLabel: sK("matchHistory:removeSaved"),
+              title: sK("matchHistory:removeSaved"),
               padDestructive: !0,
-              loading: th.has(hh.clipId),
+              loading: tK.has(KK.clipId),
               onClick: () => {
-                !async function(hh, bh) {
+                !async function(KK, wK) {
                   const {
-                    clipId: Bh
-                  } = bh;
-                  if (!0 !== await Oh.NotificationProvider.showPromptPopup({
+                    clipId: iK
+                  } = wK;
+                  if (!0 !== await XK.NotificationProvider.showPromptPopup({
                       title: "matchHistory:removeSavedConfirm",
                       confirmText: "matchHistory:removeSaved",
                       cancelText: "general:cancel",
                       tone: "destructive"
                     }).getResult()) return;
-                  fh((hh => new Set([...hh, Bh])));
-                  const xh = await hh.remove(Bh);
-                  fh((hh => {
-                    const bh = new Set(hh);
-                    return bh.delete(Bh), bh
-                  })), xh ? (0, nh.e)(bh.key) : Oh.NotificationProvider.showAlertPopup({
+                  RK((KK => new Set([...KK, iK])));
+                  const pK = await KK.remove(iK);
+                  RK((KK => {
+                    const wK = new Set(KK);
+                    return wK.delete(iK), wK
+                  })), pK ? (0, WK.e)(wK.key) : XK.NotificationProvider.showAlertPopup({
                     title: "matchHistory:removeSavedFailed",
                     confirmText: "general:ok"
                   })
-                }(Bh, hh)
+                }(iK, KK)
               },
               analyticsClick: {
                 id: "profile.remove_saved_match",
-                value: hh.game
+                value: KK.game
               },
-              children: (0, Wh.jsx)(Rh.b, {
+              children: (0, vK.jsx)(QK.b, {
                 name: "trash-can"
               })
             })]
-          }, hh.clipId)
+          }, KK.clipId)
         }))
       })
     }
   },
-  10780: (hh, bh, Bh) => {
-    Bh.r(bh), Bh.d(bh, {
-      default: () => Ch
+  11103: (KK, wK, iK) => {
+    iK.r(wK), iK.d(wK, {
+      default: () => gK
     });
-    Bh(10645);
-    var xh = Bh(52),
-      Vh = Bh(1986),
-      kh = Bh(10744),
-      Oh = Bh(2639),
-      vh = Bh(1334),
-      Zh = Bh(1467),
-      Rh = Bh(1835),
-      nh = Bh(1937),
-      oh = Bh(1974),
-      Wh = Bh(1924),
-      Th = Bh(7792),
-      Hh = Bh(1388),
-      th = Bh(3701),
-      fh = Bh(10770),
-      Xh = Bh(7789),
-      Kh = Bh(10773),
-      mh = Bh(10738),
-      wh = Bh(10782),
-      lh = Bh(1364);
+    iK(10956);
+    var pK = iK(59),
+      aK = iK(2037),
+      AK = iK(11062),
+      XK = iK(2742),
+      VK = iK(1342),
+      rK = iK(1496),
+      QK = iK(1884),
+      WK = iK(1988),
+      UK = iK(2029),
+      vK = iK(1974),
+      sK = iK(8030),
+      jK = iK(1397),
+      tK = iK(3822),
+      RK = iK(11087),
+      cK = iK(8021),
+      PK = iK(11095),
+      uK = iK(11053),
+      YK = iK(11111),
+      qK = iK(1368);
 
-    function Ch() {
-      var hh;
+    function gK() {
+      var KK;
       const {
-        t: bh
-      } = (0, Zh.D)(), Bh = (0, oh.useNavigatePreserveSearch)(), Ch = (0, Vh.q)(), {
-        urlId: ih = ""
-      } = (0, Vh.t)(), {
-        userContext: Yh,
-        isUserContextUpdating: Qh
-      } = (0, Hh.e)(), [Lh, ph] = (0, xh.useState)({
+        t: wK
+      } = (0, rK.C)(), iK = (0, UK.useNavigatePreserveSearch)(), gK = (0, aK.r)(), {
+        urlId: IK = ""
+      } = (0, aK.z)(), {
+        userContext: LK,
+        isUserContextUpdating: HK
+      } = (0, jK.c)(), [hK, NK] = (0, pK.useState)({
         status: "loading"
-      }), [dh, Ih] = (0, xh.useState)(0), Jh = (0, kh.n)().version, Sh = (0, xh.useRef)(null);
-      (0, xh.useEffect)((() => {
-        Oh.gameBridge.send("leaveGame", {
+      }), [bK, CK] = (0, pK.useState)(0), DK = (0, AK.l)().version, JK = (0, pK.useRef)(null);
+      (0, pK.useEffect)((() => {
+        XK.gameBridge.send("leaveGame", {
           reloadPath: null
-        }), vh.f.close({
+        }), VK.h.close({
           gameState: "landingPage"
         })
-      }), [Ch.key]), (0, xh.useEffect)((() => {
-        if (Qh) return void(Sh.current = null);
-        let hh = !1;
-        const bh = Sh.current,
-          Bh = null !== bh && bh.urlId === ih && bh.userContext === Yh && bh.attempt === dh;
-        return Sh.current = {
-          urlId: ih,
-          userContext: Yh,
-          attempt: dh
-        }, ph((hh => Bh && "loaded" === hh.status ? hh : {
+      }), [gK.key]), (0, pK.useEffect)((() => {
+        if (HK) return void(JK.current = null);
+        let KK = !1;
+        const wK = JK.current,
+          iK = null !== wK && wK.urlId === IK && wK.userContext === LK && wK.attempt === bK;
+        return JK.current = {
+          urlId: IK,
+          userContext: LK,
+          attempt: bK
+        }, NK((KK => iK && "loaded" === KK.status ? KK : {
           status: "loading"
-        })), Jh > 0 && th.d.invalidate({
-          urlId: ih
-        }), th.d.get(Yh, {
-          urlId: ih
-        }).then((bh => {
-          hh || ph({
+        })), DK > 0 && tK.b.invalidate({
+          urlId: IK
+        }), tK.b.get(LK, {
+          urlId: IK
+        }).then((wK => {
+          KK || NK({
             status: "loaded",
-            profile: bh
+            profile: wK
           })
-        }), (bh => {
-          console.warn("Failed to load the profile of a Saved matches page", bh), hh || ph((hh => Bh && "loaded" === hh.status ? hh : {
+        }), (wK => {
+          console.warn("Failed to load the profile of a Saved matches page", wK), KK || NK((KK => iK && "loaded" === KK.status ? KK : {
             status: "failed"
           }))
         })), () => {
-          hh = !0
+          KK = !0
         }
-      }), [ih, Yh, Qh, dh, Jh]);
-      const ah = "loaded" !== Lh.status || Qh ? null : Lh.profile,
-        Nh = null !== (hh = null === ah || void 0 === ah ? void 0 : ah.player.name) && void 0 !== hh ? hh : null,
-        gh = null !== Nh && Yh.getPlayerName().toLowerCase() === Nh.toLowerCase(),
+      }), [IK, LK, HK, bK, DK]);
+      const MK = "loaded" !== hK.status || HK ? null : hK.profile,
+        OK = null !== (KK = null === MK || void 0 === MK ? void 0 : MK.player.name) && void 0 !== KK ? KK : null,
+        dK = null !== OK && LK.getPlayerName().toLowerCase() === OK.toLowerCase(),
         {
-          clips: Fh,
-          saver: sh,
-          sample: qh
-        } = (0, Kh.e)(gh, null === ah ? null : (0, mh.L)(ah)),
-        zh = (0, wh.l)(null !== Fh && void 0 !== Fh ? Fh : []),
-        ch = (0, Xh.i)(Ch.pathname),
-        Dh = (0, Th.g)(ch);
-      return (0, lh.jsxs)(fh.f, {
-        title: bh("matchHistory:savedMatches"),
-        owner: null === Nh || gh ? null : Nh,
-        goBack: Dh,
-        children: ["failed" === Lh.status && (0, lh.jsxs)(fh.e, {
-          children: [(0, lh.jsx)(Rh.b, {
+          clips: fK,
+          saver: eK,
+          sample: oK
+        } = (0, PK.f)(dK, null === MK ? null : (0, uK.T)(MK)),
+        FK = (0, YK.j)(null !== fK && void 0 !== fK ? fK : []),
+        ZK = (0, cK.e)(gK.pathname),
+        xK = (0, sK.j)(ZK);
+      return (0, qK.jsxs)(RK.d, {
+        title: wK("matchHistory:savedMatches"),
+        owner: null === OK || dK ? null : OK,
+        goBack: xK,
+        children: ["failed" === hK.status && (0, qK.jsxs)(RK.b, {
+          children: [(0, qK.jsx)(QK.b, {
             name: "face-dizzy"
-          }), (0, lh.jsx)("div", {
-            children: bh("matchHistory:loadFailed")
-          }), (0, lh.jsx)(Wh.c, {
+          }), (0, qK.jsx)("div", {
+            children: wK("matchHistory:loadFailed")
+          }), (0, qK.jsx)(vK.f, {
             onClick: () => {
-              Ih(dh + 1)
+              CK(bK + 1)
             },
-            children: bh("general:tryAgain")
+            children: wK("general:tryAgain")
           })]
-        }), "failed" !== Lh.status && null === ah && (0, lh.jsx)(fh.e, {
-          children: (0, lh.jsx)(nh.c, {})
-        }), null !== ah && !qh && !0 === ah.savedMatchesHidden && (0, lh.jsx)("div", {
+        }), "failed" !== hK.status && null === MK && (0, qK.jsx)(RK.b, {
+          children: (0, qK.jsx)(WK.e, {})
+        }), null !== MK && !oK && !0 === MK.savedMatchesHidden && (0, qK.jsx)("div", {
           className: "MatchHistoryNote SmallTextLight",
-          children: bh("matchHistory:hidden", {
-            name: ah.player.name
+          children: wK("matchHistory:hidden", {
+            name: MK.player.name
           })
-        }), null !== ah && (qh ? null !== Fh : !0 !== ah.savedMatchesHidden) && 0 === zh.length && (0, lh.jsx)("div", {
+        }), null !== MK && (oK ? null !== fK : !0 !== MK.savedMatchesHidden) && 0 === FK.length && (0, qK.jsx)("div", {
           className: "MatchHistoryNote SmallTextLight",
-          children: bh("matchHistory:savedEmpty")
-        }), zh.length > 0 && (0, lh.jsx)(wh.h, {
-          clips: zh,
-          saver: sh,
-          goTo: Bh
-        }, `${ih}:${String(gh)}:${String(qh)}`)]
+          children: wK("matchHistory:savedEmpty")
+        }), FK.length > 0 && (0, qK.jsx)(YK.f, {
+          clips: FK,
+          saver: eK,
+          goTo: iK
+        }, `${IK}:${String(dK)}:${String(oK)}`)]
       })
     }
   },
-  10686: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      c: () => th,
-      e: () => Hh,
-      h: () => Th,
-      l: () => oh,
-      o: () => Wh
+  10993: (KK, wK, iK) => {
+    iK.d(wK, {
+      b: () => tK,
+      d: () => jK,
+      f: () => sK,
+      h: () => UK,
+      i: () => vK
     });
-    var xh = Bh(10690),
-      Vh = Bh(395),
-      kh = Bh(1965),
-      Oh = Bh(93),
-      vh = Bh(1391),
-      Zh = Bh(10688);
-    const Rh = "~potg",
-      nh = "~start";
+    var pK = iK(11004),
+      aK = iK(414),
+      AK = iK(2018),
+      XK = iK(102),
+      VK = iK(1403),
+      rK = iK(11001);
+    const QK = "~potg",
+      WK = "~start";
 
-    function oh(hh, bh) {
+    function UK(KK, wK) {
       const {
-        from: Bh,
-        followEntityId: Vh
-      } = bh, kh = null !== Vh && xh.e.test(Vh) ? `~${Vh}` : "";
-      return "start" === Bh ? "" === kh ? hh : `${hh}${nh}${kh}` : `${hh}${Rh}${kh}`
+        from: iK,
+        followEntityId: aK
+      } = wK, AK = null !== aK && pK.d.test(aK) ? `~${aK}` : "";
+      return "start" === iK ? "" === AK ? KK : `${KK}${WK}${AK}` : `${KK}${QK}${AK}`
     }
 
-    function Wh() {
-      const hh = Oh.currentUrl.getSearchParam(Oh.MATCH_REPLAY_PARAM);
-      return null === hh ? null : (Oh.currentUrl.removeSearchParam(Oh.MATCH_REPLAY_PARAM), function(hh) {
-        const bh = hh.includes(nh),
-          Bh = bh ? nh : Rh,
-          Vh = hh.indexOf(Bh),
-          kh = Vh < 0 ? hh : hh.slice(0, Vh);
-        if (!(0, xh.k)(kh)) return null;
-        if (Vh < 0) return {
-          key: kh,
+    function vK() {
+      const KK = XK.currentUrl.getSearchParam(XK.MATCH_REPLAY_PARAM);
+      return null === KK ? null : (XK.currentUrl.removeSearchParam(XK.MATCH_REPLAY_PARAM), function(KK) {
+        const wK = KK.includes(WK),
+          iK = wK ? WK : QK,
+          aK = KK.indexOf(iK),
+          AK = aK < 0 ? KK : KK.slice(0, aK);
+        if (!(0, pK.i)(AK)) return null;
+        if (aK < 0) return {
+          key: AK,
           start: {
             from: "start",
             followEntityId: null
           }
         };
-        const Oh = hh.slice(Vh + Bh.length);
-        return "" === Oh || Oh.startsWith("~") ? {
-          key: kh,
+        const XK = KK.slice(aK + iK.length);
+        return "" === XK || XK.startsWith("~") ? {
+          key: AK,
           start: {
-            from: bh ? "start" : "playOfTheGame",
-            followEntityId: xh.e.test(Oh.slice(1)) ? Oh.slice(1) : null
+            from: wK ? "start" : "playOfTheGame",
+            followEntityId: pK.d.test(XK.slice(1)) ? XK.slice(1) : null
           }
         } : null
-      }(hh))
+      }(KK))
     }
 
-    function Th() {
-      return Oh.currentUrl.getSearchParam(Oh.MATCH_REPLAY_PARAM)
+    function sK() {
+      return XK.currentUrl.getSearchParam(XK.MATCH_REPLAY_PARAM)
     }
 
-    function Hh(hh) {
-      let bh = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : Th();
-      if (null === bh) return hh;
-      const Bh = new URL(hh, window.location.origin);
-      return Bh.searchParams.set(Oh.MATCH_REPLAY_PARAM, bh), Bh.pathname + Bh.search + Bh.hash
+    function jK(KK) {
+      let wK = arguments.length > 1 && void 0 !== arguments[1] ? arguments[1] : sK();
+      if (null === wK) return KK;
+      const iK = new URL(KK, window.location.origin);
+      return iK.searchParams.set(XK.MATCH_REPLAY_PARAM, wK), iK.pathname + iK.search + iK.hash
     }
-    async function th(hh) {
-      (0, Zh.j)(Zh.d.matchDownloading);
+    async function tK(KK) {
+      (0, rK.f)(rK.d.matchDownloading);
       try {
         return {
-          bytes: await kh.c.getMatchReplay(await vh.userContextManager.getCurrentUserContext(), hh),
+          bytes: await AK.e.getMatchReplay(await VK.userContextManager.getCurrentUserContext(), KK),
           source: {
-            fileName: hh.slice(hh.lastIndexOf("/") + 1),
-            matchKey: hh
+            fileName: KK.slice(KK.lastIndexOf("/") + 1),
+            matchKey: KK
           }
         }
-      } catch (bh) {
-        const hh = bh instanceof Vh.d && 435 === bh.httpCode && (0, xh.j)(bh.responseBody) ? Zh.d.matchNotKept : Zh.d.matchDownloadFailed;
-        throw new Error(hh.text, {
-          cause: bh
+      } catch (wK) {
+        const KK = wK instanceof aK.b && 435 === wK.httpCode && (0, pK.g)(wK.responseBody) ? rK.d.matchNotKept : rK.d.matchDownloadFailed;
+        throw new Error(KK.text, {
+          cause: wK
         })
       } finally {
-        (0, Zh.h)(Zh.d.matchDownloading)
+        (0, rK.e)(rK.d.matchDownloading)
       }
     }
   },
-  10688: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => Oh,
-      h: () => Rh,
-      j: () => nh,
-      l: () => Zh
+  11001: (KK, wK, iK) => {
+    iK.d(wK, {
+      d: () => XK,
+      e: () => QK,
+      f: () => WK,
+      j: () => rK
     });
-    var xh = Bh(23);
-    const Vh = 1500,
-      kh = 1e3,
-      Oh = {
+    var pK = iK(29);
+    const aK = 1500,
+      AK = 1e3,
+      XK = {
         recordingStarted: {
           text: "Started recording",
           type: "Success"
@@ -698,71 +698,71 @@ export const modules = {
           type: "Error"
         }
       },
-      vh = new Set(Object.values(Oh).filter((hh => "Error" === hh.type)).map((hh => hh.text)));
+      VK = new Set(Object.values(XK).filter((KK => "Error" === KK.type)).map((KK => KK.text)));
 
-    function Zh(hh) {
-      return hh instanceof Error && vh.has(hh.message) ? hh.message : void 0
+    function rK(KK) {
+      return KK instanceof Error && VK.has(KK.message) ? KK.message : void 0
     }
 
-    function Rh(hh) {
-      xh.i.OW("hideBottomMessage", hh.text)
+    function QK(KK) {
+      pK.m.OU("hideBottomMessage", KK.text)
     }
 
-    function nh(hh) {
-      var bh;
-      const Bh = null !== (bh = hh.timeoutMs) && void 0 !== bh ? bh : "Error" === hh.type ? Vh : kh;
-      xh.i.OW("showBottomMessage", {
-        message: hh.text,
-        timeoutLength: Bh,
-        type: hh.type
+    function WK(KK) {
+      var wK;
+      const iK = null !== (wK = KK.timeoutMs) && void 0 !== wK ? wK : "Error" === KK.type ? aK : AK;
+      pK.m.OU("showBottomMessage", {
+        message: KK.text,
+        timeoutLength: iK,
+        type: KK.type
       })
     }
   },
-  8428: (hh, bh, Bh) => {
-    function xh(hh) {
-      return `#${[0,1,2].map((bh=>Math.round(Math.min(255,Math.max(0,hh[bh]))).toString(16).padStart(2,"0"))).join("")}`
+  8677: (KK, wK, iK) => {
+    function pK(KK) {
+      return `#${[0,1,2].map((wK=>Math.round(Math.min(255,Math.max(0,KK[wK]))).toString(16).padStart(2,"0"))).join("")}`
     }
 
-    function Vh(hh) {
-      return [parseInt(hh.slice(1, 3), 16), parseInt(hh.slice(3, 5), 16), parseInt(hh.slice(5, 7), 16)]
+    function aK(KK) {
+      return [parseInt(KK.slice(1, 3), 16), parseInt(KK.slice(3, 5), 16), parseInt(KK.slice(5, 7), 16)]
     }
-    Bh.d(bh, {
-      e: () => Vh,
-      f: () => xh
+    iK.d(wK, {
+      c: () => aK,
+      f: () => pK
     })
   },
-  10690: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      e: () => nh,
-      g: () => Oh,
-      j: () => Vh,
-      k: () => Wh
+  11004: (KK, wK, iK) => {
+    iK.d(wK, {
+      d: () => WK,
+      f: () => XK,
+      g: () => aK,
+      i: () => vK
     });
-    const xh = {
+    const pK = {
       reason: "matchNotKept"
     };
 
-    function Vh(hh) {
-      return "object" === typeof hh && null !== hh && hh.reason === xh.reason
+    function aK(KK) {
+      return "object" === typeof KK && null !== KK && KK.reason === pK.reason
     }
-    const kh = "replays/m/",
-      Oh = 7776e6,
-      vh = "A-Za-z0-9_",
-      Zh = new RegExp(`^${kh.replace(/\//g,"\\/")}\\d{8}\\/[${vh}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
+    const AK = "replays/m/",
+      XK = 7776e6,
+      VK = "A-Za-z0-9_",
+      rK = new RegExp(`^${AK.replace(/\//g,"\\/")}\\d{8}\\/[${VK}]{1,64}\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$`);
 
-    function Rh(hh) {
-      return "string" === typeof hh && Zh.test(hh)
+    function QK(KK) {
+      return "string" === typeof KK && rK.test(KK)
     }
-    const nh = /^[0-9A-Za-z_-]{1,24}$/;
-    const oh = new RegExp("^replays\\/s\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$");
-    new RegExp(`(${Zh.source})|(${oh.source})`), new RegExp("^[A-Za-z0-9_-]{22}$");
+    const WK = /^[0-9A-Za-z_-]{1,24}$/;
+    const UK = new RegExp("^replays\\/s\\/[A-Za-z0-9_-]{22}\\.bloxdreplay$");
+    new RegExp(`(${rK.source})|(${UK.source})`), new RegExp("^[A-Za-z0-9_-]{22}$");
 
-    function Wh(hh) {
-      return Rh(hh) || function(hh) {
-        return "string" === typeof hh && oh.test(hh)
-      }(hh)
+    function vK(KK) {
+      return QK(KK) || function(KK) {
+        return "string" === typeof KK && UK.test(KK)
+      }(KK)
     }
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const KK in modules) Object.freeze(modules[KK]);

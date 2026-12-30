@@ -1,31 +1,31 @@
 export const id = 206;
 export const ids = [206];
 export const modules = {
-  10894: (hh, bh, Bh) => {
-    Bh.d(bh, {
-      d: () => Oh,
-      shaderPackTextures: () => vh
+  11216: (KK, wK, iK) => {
+    iK.d(wK, {
+      d: () => XK,
+      shaderPackTextures: () => VK
     });
-    var xh = Bh(8616);
-    let Vh = null,
-      kh = null;
+    var pK = iK(8877);
+    let aK = null,
+      AK = null;
 
-    function Oh() {
-      return kh ??= Promise.all([Bh.e(102), Bh.e(178)]).then((() => Bh(44317))).then((hh => {
+    function XK() {
+      return AK ??= Promise.all([iK.e(102), iK.e(178)]).then((() => iK(44337))).then((KK => {
         let {
-          FORMER_BLOCK_IMAGE_NAMES: bh,
-          textureNameToIndex: Bh,
-          textureAnimationData: kh
-        } = hh;
-        return Vh ??= (0, xh.h)(Bh, kh, bh), Vh
-      })), kh
+          FORMER_BLOCK_IMAGE_NAMES: wK,
+          textureNameToIndex: iK,
+          textureAnimationData: AK
+        } = KK;
+        return aK ??= (0, pK.h)(iK, AK, wK), aK
+      })), AK
     }
 
-    function vh() {
-      if (null === Vh) throw new Error("Shader pack textures read before loadShaderPackTextures");
-      return Vh
+    function VK() {
+      if (null === aK) throw new Error("Shader pack textures read before loadShaderPackTextures");
+      return aK
     }
   }
 };
 Object.freeze(modules);
-for (const hh in modules) Object.freeze(modules[hh]);
+for (const KK in modules) Object.freeze(modules[KK]);
